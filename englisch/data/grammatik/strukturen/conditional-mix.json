@@ -6,17 +6,66 @@
  "gapTexts": {
   "leicht": [
    {
-    "title": "Three Wishes",
-    "text": "If it ___ (snow) tomorrow, we will build a snowman. If I ___ (have) a magic wand, I would stop the rain. If I ___ (know) about the party, I would have come.",
+    "title": "A Day at the Lake",
+    "text": "We're going to the lake tomorrow. If the sun ___ (shine), we will swim. Sadly, we only have a tiny rubber boat. If we ___ (have) a bigger one, we could all sit in it. Last summer we forgot the picnic. If Dad ___ (remember) it, we wouldn't have been so hungry. And if we forget it again this time, I ___ (be) really cross!",
     "blanks": [
      [
-      "snows"
+      "shines"
      ],
      [
       "had"
      ],
      [
-      "had known"
+      "had remembered"
+     ],
+     [
+      "will be",
+      "'ll be",
+      "am going to be",
+      "'m going to be"
+     ]
+    ]
+   },
+   {
+    "title": "My Little Brother",
+    "text": "My little brother Finn loves asking questions. \"What will you do if it ___ (rain) all weekend?\" I'll play cards with him. \"What would you do if you ___ (be) invisible?\" I would hide from him. \"What would you have done if I ___ (not / be) born?\" That one made me think. If he hadn't been born, I ___ (have) a much quieter life. But who wants a quiet life?",
+    "blanks": [
+     [
+      "rains"
+     ],
+     [
+      "were",
+      "was"
+     ],
+     [
+      "hadn't been"
+     ],
+     [
+      "would have had",
+      "'d have had",
+      "could have had",
+      "might have had"
+     ]
+    ]
+   },
+   {
+    "title": "The School Fair",
+    "text": "Next Saturday is our school fair. If the weather ___ (be) good, we will sell lemonade in the playground. If I ___ (have) a food van, I would sell pancakes too, but I only own a small table. Last year we ran out of lemonade after an hour. If we ___ (make) more, we ___ (earn) twice as much.",
+    "blanks": [
+     [
+      "is"
+     ],
+     [
+      "had"
+     ],
+     [
+      "had made"
+     ],
+     [
+      "would have earned",
+      "'d have earned",
+      "could have earned",
+      "might have earned"
      ]
     ]
    }
@@ -44,7 +93,60 @@
       "had started"
      ],
      [
-      "would have finished"
+      "would have finished",
+      "'d have finished",
+      "could have finished",
+      "might have finished"
+     ]
+    ]
+   },
+   {
+    "title": "The Audition",
+    "text": "Ella has an audition on Monday. If she ___ (get) the part, she ___ (be) on stage in June. She is nervous. \"If I ___ (be) as confident as you, I wouldn't worry,\" she told her friend Jade. Jade laughed. \"If you had seen me at my first audition, you wouldn't say that. I forgot every line. If the director ___ (not / smile) at me, I ___ (run) out of the room.\"",
+    "blanks": [
+     [
+      "gets"
+     ],
+     [
+      "will be",
+      "'ll be"
+     ],
+     [
+      "were",
+      "was"
+     ],
+     [
+      "hadn't smiled",
+      "had not smiled"
+     ],
+     [
+      "would have run",
+      "'d have run",
+      "could have run",
+      "might have run"
+     ]
+    ]
+   },
+   {
+    "title": "A Flat Tyre",
+    "text": "We're stuck at the side of the road with a flat tyre. If Dad ___ (check) the spare wheel before we left, we ___ (be) on our way by now. Mum says that if he ___ (not / hurry), we will miss the ferry. \"If you ___ (can) do it faster, I would let you,\" Dad replies. Then a tractor stops. If the farmer ___ (lend) us a pump, everything will be fine.",
+    "blanks": [
+     [
+      "had checked"
+     ],
+     [
+      "would be",
+      "'d be"
+     ],
+     [
+      "doesn't hurry",
+      "does not hurry"
+     ],
+     [
+      "could"
+     ],
+     [
+      "lends"
      ]
     ]
    }
@@ -60,11 +162,13 @@
      ],
      [
       "would be able to",
+      "'d be able to",
       "could"
      ],
      [
       "didn't hate",
-      "did not hate"
+      "did not hate",
+      "hadn't hated"
      ],
      [
       "would have visited",
@@ -76,6 +180,90 @@
      [
       "will practise",
       "'ll practise"
+     ]
+    ]
+   },
+   {
+    "title": "Without the Internet",
+    "text": "Our teacher asked us to imagine life without the internet. If it ___ (never / be / invent), my mum ___ (not / work) from home today. I ___ (have) to go to the library whenever I wanted to check a fact. On the other hand, if we ___ (spend) less time online from now on, we might sleep better. So tonight, if I ___ (manage) to leave my phone downstairs, I ___ (tell) the class about it.",
+    "blanks": [
+     [
+      "had never been invented"
+     ],
+     [
+      "wouldn't be working",
+      "would not be working",
+      "wouldn't work",
+      "would not work"
+     ],
+     [
+      "would have",
+      "'d have"
+     ],
+     [
+      "spend",
+      "spent"
+     ],
+     [
+      "manage"
+     ],
+     [
+      "will tell",
+      "'ll tell"
+     ]
+    ]
+   },
+   {
+    "title": "Two Degrees",
+    "text": "Scientists warn that if global temperatures ___ (continue) to rise, extreme weather will become more common. Many people argue that if governments ___ (act) decades ago, the situation ___ (be) far less serious today. The past cannot be changed. But if every country ___ (keep) its promises from now on, the worst effects can still be limited. \"If I ___ (not / believe) that,\" one researcher said, \"I would have given up long ago.\"",
+    "blanks": [
+     [
+      "continue"
+     ],
+     [
+      "had acted"
+     ],
+     [
+      "would be",
+      "'d be"
+     ],
+     [
+      "keeps"
+     ],
+     [
+      "didn't believe",
+      "did not believe",
+      "hadn't believed"
+     ]
+    ]
+   }
+  ],
+  "profi": [
+   {
+    "title": "The Founder",
+    "text": "\"___ (ein Wort statt „if“) you known how hard it would be, would you still have started your company?\" the interviewer asked. \"Honestly? If I ___ (realise) how little I knew, I ___ (never / dare). But if I hadn't tried, I ___ (still / sit) in an office now, wondering what might have been.\" \"And should a young person ___ (come) to you with an idea tomorrow?\" \"I'd tell them to go for it, provided they ___ (can) afford to fail.\"",
+    "blanks": [
+     [
+      "had"
+     ],
+     [
+      "had realised"
+     ],
+     [
+      "would never have dared",
+      "'d never have dared"
+     ],
+     [
+      "would still be sitting",
+      "'d still be sitting",
+      "would still sit",
+      "'d still sit"
+     ],
+     [
+      "come"
+     ],
+     [
+      "can"
      ]
     ]
    }
@@ -105,7 +293,8 @@
     {
      "sentence": "If it rains tomorrow, we ___ (stay) inside. (Typ I)",
      "answers": [
-      "will stay"
+      "will stay",
+      "'ll stay"
      ]
     },
     {
@@ -117,7 +306,8 @@
     {
      "sentence": "If I ___ (be) rich, I would travel more. (Typ II)",
      "answers": [
-      "were"
+      "were",
+      "was"
      ]
     }
    ],
@@ -131,7 +321,8 @@
     {
      "sentence": "If I ___ (be) you, I would apologise. (Typ II)",
      "answers": [
-      "were"
+      "were",
+      "was"
      ]
     },
     {
@@ -143,13 +334,106 @@
     {
      "sentence": "If we hurry, we ___ (catch) the bus. (Typ I)",
      "answers": [
-      "will catch"
+      "will catch",
+      "'ll catch"
      ]
     },
     {
-     "sentence": "If I ___ (have) more free time, I would travel. (Typ II)",
+     "sentence": "If our flat ___ (be) bigger, I would get a dog. (Typ II)",
+     "answers": [
+      "were",
+      "was"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "If Grandma visits us next week, she ___ (bake) her apple pie. (Typ I)",
+     "answers": [
+      "will bake",
+      "'ll bake"
+     ]
+    },
+    {
+     "sentence": "If I ___ (be) a cat, I would sleep all day. (Typ II)",
+     "answers": [
+      "were",
+      "was"
+     ]
+    },
+    {
+     "sentence": "If you had watered the flowers, they ___ (not / die). (Typ III)",
+     "answers": [
+      "wouldn't have died",
+      "would not have died",
+      "might not have died",
+      "'d not have died"
+     ]
+    },
+    {
+     "sentence": "If we ___ (miss) the last bus, we'll walk home. (Typ I)",
+     "answers": [
+      "miss"
+     ]
+    },
+    {
+     "sentence": "If Leo ___ (have) a bike, he would ride it to school. (Typ II)",
      "answers": [
       "had"
+     ]
+    },
+    {
+     "sentence": "If I ___ (see) your message, I would have answered. (Typ III)",
+     "answers": [
+      "had seen"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "If you give the dog a treat, he ___ (sit). (Typ I)",
+     "answers": [
+      "will sit",
+      "'ll sit"
+     ]
+    },
+    {
+     "sentence": "If I had a garden, I ___ (plant) tomatoes. (Typ II)",
+     "answers": [
+      "would plant",
+      "'d plant"
+     ]
+    },
+    {
+     "sentence": "If they had asked, we ___ (help) them. (Typ III)",
+     "answers": [
+      "would have helped",
+      "'d have helped",
+      "could have helped",
+      "might have helped"
+     ]
+    },
+    {
+     "sentence": "If it is cold tonight, I ___ (wear) two jumpers in bed. (Typ I)",
+     "answers": [
+      "will wear",
+      "'ll wear"
+     ]
+    },
+    {
+     "sentence": "If she knew the answer, she ___ (put) her hand up. (Typ II)",
+     "answers": [
+      "would put",
+      "'d put"
+     ]
+    },
+    {
+     "sentence": "If he had run faster, he ___ (catch) the ball. (Typ III)",
+     "answers": [
+      "would have caught",
+      "'d have caught",
+      "could have caught",
+      "might have caught"
      ]
     }
    ]
@@ -163,9 +447,9 @@
      ]
     },
     {
-     "sentence": "I would travel the world if I ___ (be) rich. (Typ II)",
+     "sentence": "Mia would join the choir if she ___ (can) sing. (Typ II)",
      "answers": [
-      "were"
+      "could"
      ]
     },
     {
@@ -177,13 +461,17 @@
     {
      "sentence": "If she studies hard, she ___ (pass) the exam. (Typ I)",
      "answers": [
-      "will pass"
+      "will pass",
+      "'ll pass"
      ]
     },
     {
      "sentence": "If we had left earlier, we ___ (not / miss) the bus. (Typ III)",
      "answers": [
-      "wouldn't have missed"
+      "wouldn't have missed",
+      "would not have missed",
+      "might not have missed",
+      "'d not have missed"
      ]
     },
     {
@@ -201,21 +489,28 @@
      ]
     },
     {
-     "sentence": "We wouldn't have been late if we ___ (leave) earlier. (Typ III)",
+     "sentence": "The cake wouldn't have burnt if I ___ (set) a timer. (Typ III)",
      "answers": [
-      "had left"
+      "had set"
      ]
     },
     {
      "sentence": "If she practises, she ___ (improve). (Typ I)",
      "answers": [
-      "will improve"
+      "will improve",
+      "'ll improve",
+      "should improve",
+      "may improve",
+      "might improve"
      ]
     },
     {
      "sentence": "If we had known, we ___ (not / go). (Typ III)",
      "answers": [
-      "wouldn't have gone"
+      "wouldn't have gone",
+      "would not have gone",
+      "might not have gone",
+      "'d not have gone"
      ]
     },
     {
@@ -227,7 +522,108 @@
     {
      "sentence": "If he trains hard, he ___ (succeed). (Typ I)",
      "answers": [
-      "will succeed"
+      "will succeed",
+      "'ll succeed",
+      "may succeed",
+      "might succeed"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "If our Wi-Fi ___ (not / work) tonight, I'll do my research at the library.",
+     "answers": [
+      "doesn't work",
+      "does not work"
+     ]
+    },
+    {
+     "sentence": "If I ___ (not / have) braces, I would eat toffee every day.",
+     "answers": [
+      "didn't have",
+      "did not have"
+     ]
+    },
+    {
+     "sentence": "If the driver had braked a second later, there ___ (be) an accident.",
+     "answers": [
+      "would have been",
+      "'d have been",
+      "could have been",
+      "might have been"
+     ]
+    },
+    {
+     "sentence": "We would go cycling now if my tyre ___ (not / be) flat.",
+     "answers": [
+      "weren't",
+      "wasn't"
+     ]
+    },
+    {
+     "sentence": "If you ___ (not / return) the book by Friday, you'll have to pay a fine.",
+     "answers": [
+      "don't return",
+      "do not return"
+     ]
+    },
+    {
+     "sentence": "If the hotel had been cheaper, we ___ (stay) longer.",
+     "answers": [
+      "would have stayed",
+      "'d have stayed",
+      "could have stayed",
+      "might have stayed"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "Ring me if you ___ (need) a lift.",
+     "answers": [
+      "need"
+     ]
+    },
+    {
+     "sentence": "If I were the coach, I ___ (let) everyone play.",
+     "answers": [
+      "would let",
+      "'d let"
+     ]
+    },
+    {
+     "sentence": "The neighbours ___ (complain) if we turn the music up.",
+     "answers": [
+      "will complain",
+      "'ll complain",
+      "may complain",
+      "might complain"
+     ]
+    },
+    {
+     "sentence": "We ___ (see) the comet if the sky had been clear.",
+     "answers": [
+      "would have seen",
+      "'d have seen",
+      "could have seen",
+      "might have seen"
+     ]
+    },
+    {
+     "sentence": "If my brother cooked more often, Mum ___ (be) delighted.",
+     "answers": [
+      "would be",
+      "'d be"
+     ]
+    },
+    {
+     "sentence": "If you touch that wire, you ___ (get) a shock.",
+     "answers": [
+      "will get",
+      "'ll get",
+      "could get",
+      "may get",
+      "might get"
      ]
     }
    ]
@@ -253,21 +649,23 @@
      ]
     },
     {
-     "sentence": "If I ___ (win) the lottery, I would travel the world.",
+     "sentence": "If you ___ (find) a spider in your shoe, would you scream?",
      "answers": [
-      "won"
+      "found",
+      "were to find"
      ]
     },
     {
-     "sentence": "If you ___ (not / study), you will fail.",
+     "sentence": "Unless it ___ (stop) raining soon, the match will be cancelled.",
      "answers": [
-      "don't study"
+      "stops"
      ]
     },
     {
      "sentence": "If aliens ___ (visit) Earth, would we be ready?",
      "answers": [
-      "visited"
+      "visited",
+      "were to visit"
      ]
     }
    ],
@@ -281,7 +679,8 @@
     {
      "sentence": "If robots ___ (take over), would life be easier?",
      "answers": [
-      "took over"
+      "took over",
+      "were to take over"
      ]
     },
     {
@@ -299,7 +698,102 @@
     {
      "sentence": "If I ___ (be) famous, I would help others.",
      "answers": [
-      "were"
+      "were",
+      "was"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "If you have finished the test, you ___ (can) go.",
+     "answers": [
+      "can",
+      "may"
+     ]
+    },
+    {
+     "sentence": "If you see Amira, ___ (tell) her about the rehearsal.",
+     "answers": [
+      "tell"
+     ]
+    },
+    {
+     "sentence": "If the bus ___ (not / come) soon, we should ring Dad.",
+     "answers": [
+      "doesn't come",
+      "does not come"
+     ]
+    },
+    {
+     "sentence": "If you had asked her politely, she ___ (might / lend) it to you.",
+     "answers": [
+      "might have lent"
+     ]
+    },
+    {
+     "sentence": "If I had a little more time, I ___ (can / finish) this puzzle.",
+     "answers": [
+      "could finish",
+      "would be able to finish",
+      "'d be able to finish"
+     ]
+    },
+    {
+     "sentence": "Don't go out without a coat unless you ___ (want) to catch a cold.",
+     "answers": [
+      "want"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "If I hadn't broken my arm, I ___ (play) in the final tomorrow.",
+     "answers": [
+      "would be playing",
+      "'d be playing",
+      "would play",
+      "'d play",
+      "could play",
+      "could be playing"
+     ]
+    },
+    {
+     "sentence": "If she had saved her pocket money, she ___ (have) enough for the tickets now.",
+     "answers": [
+      "would have",
+      "'d have"
+     ]
+    },
+    {
+     "sentence": "If he weren't so forgetful, he ___ (not / leave) his bag on the train yesterday.",
+     "answers": [
+      "wouldn't have left",
+      "would not have left",
+      "might not have left",
+      "'d not have left"
+     ]
+    },
+    {
+     "sentence": "If we ___ (not / miss) the ferry, we would be in France by now.",
+     "answers": [
+      "hadn't missed",
+      "had not missed"
+     ]
+    },
+    {
+     "sentence": "If I spoke Italian, I ___ (understand) what the waiter said just now.",
+     "answers": [
+      "would have understood",
+      "'d have understood",
+      "could have understood",
+      "might have understood"
+     ]
+    },
+    {
+     "sentence": "You wouldn't be so tired now if you ___ (not / stay) up so late last night.",
+     "answers": [
+      "hadn't stayed",
+      "had not stayed"
      ]
     }
    ]
@@ -335,13 +829,113 @@
      "sentence": "She ___ (come) if you ask her nicely.",
      "answers": [
       "will come",
-      "'ll come"
+      "'ll come",
+      "may come",
+      "might come"
      ]
     },
     {
      "sentence": "If he ___ (be) more careful, he wouldn't have broken the vase.",
      "answers": [
-      "had been"
+      "had been",
+      "were",
+      "was"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "The mayor has made a promise: if the town ___ (get) the money in April, it ___ (build) new cycle lanes this summer.",
+     "blanks": [
+      [
+       "gets"
+      ],
+      [
+       "will build",
+       "'ll build"
+      ]
+     ]
+    },
+    {
+     "sentence": "I haven't got a garden. If I ___ (have) one, I ___ (keep) chickens.",
+     "blanks": [
+      [
+       "had"
+      ],
+      [
+       "would keep",
+       "'d keep"
+      ]
+     ]
+    },
+    {
+     "sentence": "Nobody warned us. If someone ___ (tell) us the road was closed, we ___ (take) the train.",
+     "blanks": [
+      [
+       "had told"
+      ],
+      [
+       "would have taken",
+       "'d have taken",
+       "could have taken",
+       "might have taken"
+      ]
+     ]
+    },
+    {
+     "sentence": "She turned down the job in Oslo. If she ___ (accept) it, she ___ (live) in Norway now.",
+     "blanks": [
+      [
+       "had accepted"
+      ],
+      [
+       "would be living",
+       "'d be living",
+       "would live",
+       "'d live"
+      ]
+     ]
+    },
+    {
+     "sentence": "I'm hopeless at maths. If I ___ (be) better at it, I ___ (not / need) a tutor last year.",
+     "blanks": [
+      [
+       "were",
+       "was"
+      ],
+      [
+       "wouldn't have needed",
+       "would not have needed",
+       "might not have needed",
+       "'d not have needed"
+      ]
+     ]
+    },
+    {
+     "sentence": "Look at those clouds! If we ___ (not / leave) now, we ___ (get) soaked.",
+     "blanks": [
+      [
+       "don't leave",
+       "do not leave"
+      ],
+      [
+       "will get",
+       "'ll get",
+       "are going to get",
+       "'re going to get"
+      ]
+     ]
+    },
+    {
+     "sentence": "He forgot to save the game. If he ___ (save) it, he ___ (not / have to) start all over again tomorrow.",
+     "blanks": [
+      [
+       "had saved"
+      ],
+      [
+       "wouldn't have to",
+       "would not have to"
+      ]
      ]
     }
    ]
@@ -352,44 +946,64 @@
    "title": "Runde 1",
    "items": [
     {
-     "question": "If it rains tomorrow, we ___ stay home. (Typ I)",
+     "question": "If the café is still open, we ___ a hot chocolate.",
      "options": [
-      "will",
-      "would"
+      "would get",
+      "would have got",
+      "will get",
+      "got"
      ],
-     "correctIndex": 0
+     "correctIndex": 2
     },
     {
-     "question": "If I ___ wings, I would fly. (Typ II)",
+     "question": "If I ___ one superpower, I would choose teleporting.",
      "options": [
       "have",
+      "would have",
+      "will have",
       "had"
      ],
-     "correctIndex": 1
+     "correctIndex": 3
     },
     {
-     "question": "If she had studied, she ___ have passed. (Typ III)",
+     "question": "If he had worn gloves, his hands ___ so cold.",
      "options": [
-      "will",
-      "would"
-     ],
-     "correctIndex": 1
-    },
-    {
-     "question": "If you don't hurry, you ___ miss the bus. (Typ I)",
-     "options": [
-      "will",
-      "would"
+      "wouldn't have got",
+      "won't get",
+      "didn't get",
+      "hadn't got"
      ],
      "correctIndex": 0
     },
     {
-     "question": "If I were rich, I ___ travel a lot. (Typ II)",
+     "question": "Your eyes will hurt if you ___ at the screen all day.",
      "options": [
-      "will",
-      "would"
+      "stare",
+      "will stare",
+      "would stare",
+      "had stared"
      ],
-     "correctIndex": 1
+     "correctIndex": 0
+    },
+    {
+     "question": "If my grandparents lived nearer, I ___ them every week.",
+     "options": [
+      "would visit",
+      "will visit",
+      "visit",
+      "had visited"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "___ you help me if I make the sandwiches?",
+     "options": [
+      "Will",
+      "Had",
+      "Did",
+      "Are"
+     ],
+     "correctIndex": 0
     }
    ]
   },
@@ -397,42 +1011,186 @@
    "title": "Runde 2",
    "items": [
     {
-     "question": "If I were rich, I ___ help others. (Typ II)",
+     "question": "If it ___ so foggy yesterday, the plane would have landed.",
      "options": [
-      "will",
-      "would"
+      "wasn't",
+      "isn't",
+      "wouldn't be",
+      "hadn't been"
+     ],
+     "correctIndex": 3
+    },
+    {
+     "question": "If you mix blue and yellow paint, you ___ green.",
+     "options": [
+      "would get",
+      "would have got",
+      "get",
+      "got"
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "She would sing in the show if she ___ so shy.",
+     "options": [
+      "isn't",
+      "weren't",
+      "wouldn't be",
+      "hasn't been"
      ],
      "correctIndex": 1
     },
     {
-     "question": "If it snows, we ___ build a snowman. (Typ I)",
+     "question": "If you had told me earlier, I ___ something else.",
      "options": [
-      "will",
-      "would"
-     ],
-     "correctIndex": 0
-    },
-    {
-     "question": "If he had trained, he ___ have won. (Typ III)",
-     "options": [
-      "will",
-      "would"
+      "can cook",
+      "could have cooked",
+      "will cook",
+      "had cooked"
      ],
      "correctIndex": 1
     },
     {
-     "question": "If you practise, you ___ improve. (Typ I)",
+     "question": "We ___ to the beach on Sunday if it's warm enough.",
      "options": [
-      "will",
-      "would"
+      "would cycle",
+      "had cycled",
+      "will cycle",
+      "cycled"
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "If I were you, I ___ that email again before sending it.",
+     "options": [
+      "will check",
+      "would check",
+      "had checked",
+      "checked"
+     ],
+     "correctIndex": 1
+    }
+   ]
+  },
+  {
+   "title": "Was bedeutet der Satz?",
+   "items": [
+    {
+     "question": "„If I had a ticket, I would go.“",
+     "options": [
+      "I haven't got a ticket.",
+      "I had a ticket and went.",
+      "I am definitely going."
      ],
      "correctIndex": 0
     },
     {
-     "question": "If I were you, I ___ apologise. (Typ II)",
+     "question": "„If I get a ticket, I'll go.“",
      "options": [
-      "will",
-      "would"
+      "I didn't get a ticket.",
+      "I am sure I will never get one.",
+      "It is quite possible that I will go."
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "„If I had got a ticket, I would have gone.“",
+     "options": [
+      "I got one and went.",
+      "I may still go.",
+      "I didn't get one, so I didn't go."
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "„If she had taken the medicine, she would feel better now.“",
+     "options": [
+      "She didn't take it and still feels ill.",
+      "She took it and feels better.",
+      "She is going to take it soon."
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "„He would be a great teacher if he had more patience.“",
+     "options": [
+      "He isn't very patient.",
+      "He used to be a great teacher.",
+      "He will soon be more patient."
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "„Unless you hurry, you'll be late.“",
+     "options": [
+      "You need to hurry to be on time.",
+      "You will be late if you hurry.",
+      "It makes no difference whether you hurry."
+     ],
+     "correctIndex": 0
+    }
+   ]
+  },
+  {
+   "title": "Mischtypen",
+   "items": [
+    {
+     "question": "If I hadn't lost my key, I ___ outside in the cold now.",
+     "options": [
+      "wouldn't have stood",
+      "hadn't stood",
+      "wouldn't be standing",
+      "won't stand"
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "If he ___ more sensible, he wouldn't have climbed onto the roof last night.",
+     "options": [
+      "would be",
+      "were",
+      "has been",
+      "is"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "If they had moved to Spain, their children ___ fluent Spanish today.",
+     "options": [
+      "would speak",
+      "had spoken",
+      "will speak",
+      "spoke"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "Which sentence has a past condition and a present result?",
+     "options": [
+      "If I ate breakfast, I wouldn't be hungry.",
+      "If I had eaten breakfast, I wouldn't have been hungry.",
+      "If I eat breakfast, I won't be hungry.",
+      "If I had eaten breakfast, I wouldn't be hungry now."
+     ],
+     "correctIndex": 3
+    },
+    {
+     "question": "If she weren't afraid of dogs, she ___ Max for a walk yesterday.",
+     "options": [
+      "had taken",
+      "will take",
+      "would have taken",
+      "takes"
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "You'd know the answer now if you ___ to the teacher this morning.",
+     "options": [
+      "would listen",
+      "had listened",
+      "have listened",
+      "listen"
      ],
      "correctIndex": 1
     }
@@ -456,27 +1214,31 @@
      ]
     },
     {
-     "sentence": "If I was a bird, I would fly to Spain.",
+     "sentence": "If I am you, I would ask for help.",
      "wrong": 2,
      "answers": [
-      "were"
+      "were",
+      "was"
      ]
     },
     {
-     "sentence": "If you had asked me, I would help you.",
+     "sentence": "If you had asked me, I would help you with the move last Saturday.",
      "wrong": [
       6,
       7
      ],
      "answers": [
-      "would have helped"
+      "would have helped",
+      "could have helped",
+      "might have helped"
      ]
     },
     {
-     "sentence": "If I have a million euros, I would travel.",
-     "wrong": 2,
+     "sentence": "If I were a bird, I will build my nest on your roof.",
+     "wrong": 6,
      "answers": [
-      "had"
+      "would",
+      "'d"
      ]
     },
     {
@@ -487,10 +1249,15 @@
      ]
     },
     {
-     "sentence": "If we hurry, we would catch the bus.",
-     "wrong": 4,
+     "sentence": "Quick, the bus is coming! If we run, we would catch it.",
+     "wrong": 9,
      "answers": [
-      "will"
+      "will",
+      "'ll",
+      "can",
+      "might",
+      "may",
+      "should"
      ]
     }
    ]
@@ -525,6 +1292,419 @@
      "right": "they would have won. (Typ III)"
     }
    ]
+  },
+  {
+   "format": "order",
+   "title": "Sätze bauen",
+   "subtitle": "Alle drei Typen",
+   "instruction": "Bring die Wörter in die richtige Reihenfolge.",
+   "items": [
+    "If you water the seeds, they will grow quickly.",
+    "If I had a boat, I would sail to Denmark.",
+    "If we had seen the dark clouds, we would have stayed at home.",
+    "If your phone rings during the film, everyone will stare at you.",
+    "If she lived in the mountains, she could ski every day."
+   ]
+  },
+  {
+   "format": "order",
+   "title": "Sätze bauen",
+   "subtitle": "Mischtypen und Fragen",
+   "instruction": "Bring die Wörter in die richtige Reihenfolge.",
+   "items": [
+    "If I had learnt to swim, I would feel safer in this boat.",
+    "If he were more patient, he would have finished the puzzle.",
+    "If the trains are not running, what will you do?",
+    "If we had booked earlier, we would be sitting in the front row now.",
+    "If you see a shooting star, you should make a wish."
+   ]
+  },
+  {
+   "format": "free",
+   "title": "Umformen",
+   "subtitle": "Aus der Situation wird ein if-Satz",
+   "instruction": "Forme den Satz so um, wie es vorne steht, und schreibe den ganzen Satz.",
+   "items": [
+    {
+     "task": "if-Satz: I haven't got a bike, so I can't cycle to school.",
+     "answers": [
+      "If I had a bike, I could cycle to school.",
+      "I could cycle to school if I had a bike.",
+      "If I had a bike, I would be able to cycle to school.",
+      "If I had a bike, I'd be able to cycle to school.",
+      "I would be able to cycle to school if I had a bike.",
+      "I'd be able to cycle to school if I had a bike.",
+      "If I had a bike, I would cycle to school.",
+      "If I had a bike, I'd cycle to school.",
+      "I would cycle to school if I had a bike.",
+      "I'd cycle to school if I had a bike."
+     ]
+    },
+    {
+     "task": "if-Satz: She didn't revise, so she failed the test.",
+     "answers": [
+      "If she had revised, she wouldn't have failed the test.",
+      "If she'd revised, she wouldn't have failed the test.",
+      "She wouldn't have failed the test if she had revised.",
+      "She wouldn't have failed the test if she'd revised.",
+      "If she had revised, she would have passed the test.",
+      "If she had revised, she'd have passed the test.",
+      "If she'd revised, she would have passed the test.",
+      "If she'd revised, she'd have passed the test.",
+      "She would have passed the test if she had revised.",
+      "She would have passed the test if she'd revised.",
+      "She'd have passed the test if she had revised.",
+      "She'd have passed the test if she'd revised.",
+      "If she had revised, she might not have failed the test.",
+      "If she'd revised, she might not have failed the test.",
+      "She might not have failed the test if she had revised.",
+      "She might not have failed the test if she'd revised."
+     ]
+    },
+    {
+     "task": "if-Satz: Maybe it will snow. Then we'll go sledging.",
+     "answers": [
+      "If it snows, we will go sledging.",
+      "We will go sledging if it snows.",
+      "If it snows, we can go sledging.",
+      "We can go sledging if it snows."
+     ]
+    },
+    {
+     "task": "if-Satz: He is so tall that he can reach the top shelf.",
+     "answers": [
+      "If he weren't so tall, he couldn't reach the top shelf.",
+      "He couldn't reach the top shelf if he weren't so tall.",
+      "If he wasn't so tall, he couldn't reach the top shelf.",
+      "He couldn't reach the top shelf if he wasn't so tall.",
+      "If he weren't so tall, he wouldn't be able to reach the top shelf.",
+      "He wouldn't be able to reach the top shelf if he weren't so tall.",
+      "If he wasn't so tall, he wouldn't be able to reach the top shelf.",
+      "He wouldn't be able to reach the top shelf if he wasn't so tall."
+     ]
+    },
+    {
+     "task": "if-Satz: I didn't eat any lunch, so I'm hungry now.",
+     "answers": [
+      "If I had eaten lunch, I wouldn't be hungry now.",
+      "If I'd eaten lunch, I wouldn't be hungry now.",
+      "I wouldn't be hungry now if I had eaten lunch.",
+      "I wouldn't be hungry now if I'd eaten lunch.",
+      "If I had eaten some lunch, I wouldn't be hungry now.",
+      "If I'd eaten some lunch, I wouldn't be hungry now.",
+      "I wouldn't be hungry now if I had eaten some lunch.",
+      "I wouldn't be hungry now if I'd eaten some lunch."
+     ]
+    },
+    {
+     "task": "if-Satz: We live far away, so we didn't visit you.",
+     "answers": [
+      "If we didn't live so far away, we would have visited you.",
+      "If we didn't live so far away, we'd have visited you.",
+      "We would have visited you if we didn't live so far away.",
+      "We'd have visited you if we didn't live so far away.",
+      "If we lived closer, we would have visited you.",
+      "If we lived closer, we'd have visited you.",
+      "We would have visited you if we lived closer.",
+      "We'd have visited you if we lived closer.",
+      "If we didn't live far away, we would have visited you.",
+      "If we didn't live far away, we'd have visited you.",
+      "We would have visited you if we didn't live far away.",
+      "We'd have visited you if we didn't live far away.",
+      "If we lived nearer, we would have visited you.",
+      "If we lived nearer, we'd have visited you.",
+      "We would have visited you if we lived nearer.",
+      "We'd have visited you if we lived nearer."
+     ]
+    }
+   ]
+  },
+  {
+   "format": "free",
+   "title": "Fehler korrigieren",
+   "subtitle": "Typische Fehler",
+   "instruction": "In jedem Satz steckt ein Fehler. Schreibe den Satz richtig.",
+   "items": [
+    {
+     "task": "If I will see him, I will tell him.",
+     "answers": [
+      "If I see him, I will tell him.",
+      "I will tell him if I see him."
+     ]
+    },
+    {
+     "task": "If I would be taller, I could reach that.",
+     "answers": [
+      "If I were taller, I could reach that.",
+      "I could reach that if I were taller.",
+      "If I was taller, I could reach that.",
+      "I could reach that if I was taller."
+     ]
+    },
+    {
+     "task": "If she had asked, I would helped her.",
+     "answers": [
+      "If she had asked, I would have helped her.",
+      "If she had asked, I'd have helped her.",
+      "If she'd asked, I would have helped her.",
+      "If she'd asked, I'd have helped her.",
+      "I would have helped her if she had asked.",
+      "I would have helped her if she'd asked.",
+      "I'd have helped her if she had asked.",
+      "I'd have helped her if she'd asked.",
+      "If she had asked, I could have helped her.",
+      "If she'd asked, I could have helped her.",
+      "I could have helped her if she had asked.",
+      "I could have helped her if she'd asked."
+     ]
+    },
+    {
+     "task": "We will go swimming if it would be hot.",
+     "answers": [
+      "We will go swimming if it is hot.",
+      "If it is hot, we will go swimming.",
+      "We will go swimming if it's hot.",
+      "If it's hot, we will go swimming."
+     ]
+    },
+    {
+     "task": "If he knew the way, he will show us.",
+     "answers": [
+      "If he knew the way, he would show us.",
+      "If he knew the way, he'd show us.",
+      "He would show us if he knew the way.",
+      "He'd show us if he knew the way.",
+      "If he knows the way, he will show us.",
+      "He will show us if he knows the way."
+     ]
+    },
+    {
+     "task": "If you would have come, you had met my cousin.",
+     "answers": [
+      "If you had come, you would have met my cousin.",
+      "If you had come, you'd have met my cousin.",
+      "If you'd come, you would have met my cousin.",
+      "If you'd come, you'd have met my cousin.",
+      "You would have met my cousin if you had come.",
+      "You would have met my cousin if you'd come.",
+      "You'd have met my cousin if you had come.",
+      "You'd have met my cousin if you'd come.",
+      "If you had come, you could have met my cousin.",
+      "If you'd come, you could have met my cousin.",
+      "You could have met my cousin if you had come.",
+      "You could have met my cousin if you'd come."
+     ]
+    }
+   ]
+  },
+  {
+   "format": "free",
+   "title": "Übersetzen",
+   "subtitle": "Alle drei Typen",
+   "instruction": "Übersetze ins Englische.",
+   "items": [
+    {
+     "task": "Wenn du mir hilfst, sind wir in zehn Minuten fertig.",
+     "answers": [
+      "If you help me, we will be finished in ten minutes.",
+      "We will be finished in ten minutes if you help me.",
+      "If you help me, we will be ready in ten minutes.",
+      "We will be ready in ten minutes if you help me.",
+      "If you help me, we will be done in ten minutes.",
+      "We will be done in ten minutes if you help me."
+     ]
+    },
+    {
+     "task": "Wenn ich du wäre, würde ich mit ihr reden.",
+     "answers": [
+      "If I were you, I would talk to her.",
+      "If I were you, I'd talk to her.",
+      "I would talk to her if I were you.",
+      "I'd talk to her if I were you.",
+      "If I were you, I would speak to her.",
+      "If I were you, I'd speak to her.",
+      "I would speak to her if I were you.",
+      "I'd speak to her if I were you.",
+      "If I was you, I would talk to her.",
+      "If I was you, I'd talk to her.",
+      "I would talk to her if I was you.",
+      "I'd talk to her if I was you.",
+      "If I were you, I would talk with her.",
+      "If I were you, I'd talk with her.",
+      "I would talk with her if I were you.",
+      "I'd talk with her if I were you."
+     ]
+    },
+    {
+     "task": "Wenn er nicht so spät angerufen hätte, wäre ich nicht aufgewacht.",
+     "answers": [
+      "If he hadn't called so late, I wouldn't have woken up.",
+      "I wouldn't have woken up if he hadn't called so late.",
+      "If he hadn't rung so late, I wouldn't have woken up.",
+      "I wouldn't have woken up if he hadn't rung so late.",
+      "If he hadn't phoned so late, I wouldn't have woken up.",
+      "I wouldn't have woken up if he hadn't phoned so late."
+     ]
+    },
+    {
+     "task": "Was würdest du machen, wenn du eine Million hättest?",
+     "answers": [
+      "What would you do if you had a million?",
+      "What would you do if you had a million pounds?",
+      "What would you do if you had a million euros?",
+      "What would you do if you had one million?",
+      "What would you do if you'd one million?"
+     ]
+    },
+    {
+     "task": "Wenn wir den Zug nicht verpasst hätten, wären wir jetzt zu Hause.",
+     "answers": [
+      "If we hadn't missed the train, we would be at home now.",
+      "If we hadn't missed the train, we'd be at home now.",
+      "We would be at home now if we hadn't missed the train.",
+      "We'd be at home now if we hadn't missed the train.",
+      "If we hadn't missed the train, we would be home now.",
+      "If we hadn't missed the train, we'd be home now.",
+      "We would be home now if we hadn't missed the train.",
+      "We'd be home now if we hadn't missed the train.",
+      "If we hadn't missed the train, we would now be at home.",
+      "If we hadn't missed the train, we'd now be at home.",
+      "We would now be at home if we hadn't missed the train.",
+      "We'd now be at home if we hadn't missed the train."
+     ]
+    }
+   ]
+  },
+  {
+   "format": "sort",
+   "title": "Zuordnen",
+   "subtitle": "Typ I, II, III oder Mischtyp?",
+   "instruction": "Ordne jeden Satz dem passenden Typ zu.",
+   "categories": [
+    "Typ I",
+    "Typ II",
+    "Typ III",
+    "Mischtyp"
+   ],
+   "items": [
+    {
+     "text": "If he trains hard, he'll make the team.",
+     "cat": 0
+    },
+    {
+     "text": "If I had six arms, I'd tidy my room in seconds.",
+     "cat": 1
+    },
+    {
+     "text": "If they had locked the door, the fox wouldn't have got in.",
+     "cat": 2
+    },
+    {
+     "text": "If I had slept well, I'd feel better now.",
+     "cat": 3
+    },
+    {
+     "text": "If you press this button, the light will flash.",
+     "cat": 0
+    },
+    {
+     "text": "If our school had a pool, we'd swim every day.",
+     "cat": 1
+    },
+    {
+     "text": "If we had taken the map, we wouldn't have got lost.",
+     "cat": 2
+    },
+    {
+     "text": "If she had learnt to drive, she'd have a car by now.",
+     "cat": 3
+    },
+    {
+     "text": "If I weren't so clumsy, I wouldn't have dropped the vase.",
+     "cat": 3
+    }
+   ]
+  },
+  {
+   "format": "spot",
+   "title": "Fehler finden",
+   "subtitle": "Alles durcheinander",
+   "instruction": "Tippe das falsche Wort an und schreibe die Korrektur daneben.",
+   "items": [
+    {
+     "sentence": "If you will need any help, just ask me.",
+     "wrong": [
+      2,
+      3
+     ],
+     "answers": [
+      "need"
+     ]
+    },
+    {
+     "sentence": "If you had phoned last night, I would answer.",
+     "wrong": [
+      7,
+      8
+     ],
+     "answers": [
+      "would have answered"
+     ]
+    },
+    {
+     "sentence": "If he would ask me nicely, I'll think about it.",
+     "wrong": [
+      2,
+      3
+     ],
+     "answers": [
+      "asks"
+     ]
+    },
+    {
+     "sentence": "If we had knew the answer, we would have told you.",
+     "wrong": 3,
+     "answers": [
+      "known"
+     ]
+    },
+    {
+     "sentence": "If it doesn't rain tomorrow, we had a picnic.",
+     "wrong": 6,
+     "answers": [
+      "will have",
+      "'ll have",
+      "can have",
+      "could have",
+      "might have",
+      "may have"
+     ]
+    }
+   ]
   }
- ]
+ ],
+ "exerciseTitles": {
+  "leicht": [
+   "",
+   "",
+   "Zeitwörter helfen beim Typ",
+   "Den Hauptsatz ergänzen"
+  ],
+  "mittel": [
+   "",
+   "",
+   "Erst den Typ bestimmen",
+   "will, would oder would have?"
+  ],
+  "schwer": [
+   "",
+   "",
+   "can, might, Imperativ und unless",
+   "Vergangenheit und Gegenwart mischen"
+  ],
+  "profi": [
+   "",
+   "Zwei Lücken, der Zusammenhang entscheidet"
+  ]
+ }
 }

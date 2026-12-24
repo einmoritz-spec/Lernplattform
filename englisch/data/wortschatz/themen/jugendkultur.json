@@ -18,24 +18,24 @@
    "example": "Baggy trousers are a big [trend] again."
   },
   {
-   "en": "fashion",
-   "de": "Mode",
-   "example": "She follows the latest [fashion] on Instagram."
+   "en": "teenage",
+   "de": "im Teenageralter (vor Nomen)",
+   "example": "She writes stories about [teenage] life in a small town."
   },
   {
-   "en": "to be into sth",
-   "de": "auf etw. stehen, sich für etw. begeistern",
+   "en": "to be into something",
+   "de": "auf etwas stehen, sich für etwas begeistern",
    "example": "My brother is really [into] skateboarding."
   },
   {
-   "en": "fan",
-   "de": "Fan",
-   "example": "He is a huge [fan] of Taylor Swift."
+   "en": "peer group",
+   "de": "Gleichaltrigengruppe",
+   "example": "Your [peer group] can have a big influence on what you wear and do."
   },
   {
-   "en": "band",
-   "de": "Band",
-   "example": "They started a [band] in their garage."
+   "en": "youth club",
+   "de": "Jugendzentrum, Jugendklub",
+   "example": "The [youth club] offers table tennis, music and homework help."
   },
   {
    "en": "gig",
@@ -73,9 +73,9 @@
    "example": "The shopping centre is a popular [hangout] for teens."
   },
   {
-   "en": "to hang out",
-   "de": "abhängen, Zeit verbringen",
-   "example": "We usually [hang out] at the park on Saturdays."
+   "en": "to join a club",
+   "de": "einem Verein beitreten",
+   "example": "You should [join a club] if you want to meet new people."
   },
   {
    "en": "slang",
@@ -103,19 +103,19 @@
    "example": "Thanks, [bro]!"
   },
   {
-   "en": "influencer",
-   "de": "Influencer(in)",
-   "example": "That [influencer] has two million followers."
+   "en": "image",
+   "de": "Ruf, Außenwirkung",
+   "example": "The singer wants to change her [image] and look more serious."
   },
   {
-   "en": "follower",
-   "de": "Follower(in)",
-   "example": "How many [followers] have you got?"
+   "en": "to be in fashion",
+   "de": "in Mode sein",
+   "example": "Wide trousers used to [be in fashion] in the 1970s."
   },
   {
-   "en": "to go viral",
-   "de": "sich rasend schnell verbreiten",
-   "example": "Her dance video [went viral] overnight."
+   "en": "outfit",
+   "de": "Kleidung, die man zusammen trägt",
+   "example": "I love your [outfit] – the jacket goes really well with your boots."
   },
   {
    "en": "meme",
@@ -123,9 +123,9 @@
    "example": "He sent me a funny [meme] about our teacher."
   },
   {
-   "en": "peer pressure",
-   "de": "Gruppenzwang",
-   "example": "Many teens buy expensive trainers because of [peer pressure]."
+   "en": "baggy",
+   "de": "weit geschnitten (Kleidung)",
+   "example": "He always wears [baggy] jeans that are two sizes too big."
   },
   {
    "en": "to fit in",
@@ -138,14 +138,14 @@
    "example": "With her green hair she really [stands out]."
   },
   {
-   "en": "prom",
-   "de": "Abschlussball (USA)",
-   "example": "She is wearing a long dress to the [prom]."
+   "en": "to skateboard",
+   "de": "Skateboard fahren",
+   "example": "They [skateboard] in the car park every afternoon."
   },
   {
-   "en": "homecoming",
-   "de": "Homecoming (USA: Schulfest mit Ball und Football-Spiel)",
-   "example": "The [homecoming] football game is on Friday."
+   "en": "night out",
+   "de": "Ausgehabend, Abend in der Stadt",
+   "example": "After the exams we're having a [night out] in town."
   },
   {
    "en": "sixth form",
@@ -158,14 +158,39 @@
    "example": "Lots of teens in the US have a [part-time job]."
   },
   {
-   "en": "pocket money",
-   "de": "Taschengeld",
-   "example": "I get ten pounds [pocket money] a week."
+   "en": "lifestyle",
+   "de": "Lebensstil",
+   "example": "A healthy [lifestyle] includes exercise and enough sleep."
   },
   {
    "en": "generation",
    "de": "Generation",
    "example": "Every [generation] has its own music."
+  },
+  {
+   "en": "to express yourself",
+   "de": "sich ausdrücken",
+   "example": "Music and clothes are ways to [express yourself]."
+  },
+  {
+   "en": "fan base",
+   "de": "Anhängerschaft",
+   "example": "The young rapper already has a huge [fan base]."
+  },
+  {
+   "en": "to impress",
+   "de": "beeindrucken",
+   "example": "He did some tricks on his bike to [impress] his friends."
+  },
+  {
+   "en": "sleepover",
+   "de": "Übernachtungsparty",
+   "example": "I'm having a [sleepover] on Saturday, so bring your pyjamas."
+  },
+  {
+   "en": "strict",
+   "de": "streng",
+   "example": "My parents are quite [strict]: I have to be home by ten."
   }
  ]
 }

@@ -1,34 +1,224 @@
 {
-  "title": "Formell oder informell?",
-  "type": "sort",
-  "sets": [
+ "title": "Formell oder informell?",
+ "type": "sort",
+ "sets": [
+  {
+   "title": "E-Mail vs. Nachricht an eine Freundin",
+   "categories": [
+    "passt zu einer E-Mail an die Lehrerin",
+    "passt zu einer Nachricht an eine Freundin"
+   ],
+   "items": [
     {
-      "title": "E-Mail vs. Nachricht an eine Freundin",
-      "categories": ["passt zu einer E-Mail an die Lehrerin", "passt zu einer Nachricht an eine Freundin"],
-      "items": [
-        {"text": "Could you possibly help me with my homework?", "cat": 0},
-        {"text": "Gimme a hand with this, please?", "cat": 1},
-        {"text": "I am writing to ask about tomorrow's exam.", "cat": 0},
-        {"text": "Hey, wanna hang out later?", "cat": 1},
-        {"text": "I would be grateful if you could explain this again.", "cat": 0},
-        {"text": "OMG, that test was so hard!", "cat": 1},
-        {"text": "Yours sincerely, Anna Müller", "cat": 0},
-        {"text": "See ya later!", "cat": 1}
-      ]
+     "text": "Could you possibly help me with my homework?",
+     "cat": 0
     },
     {
-      "title": "Höflichkeitsformen",
-      "categories": ["formell / höflich-distanziert", "informell / unter Freunden"],
-      "items": [
-        {"text": "Would you mind opening the window, please?", "cat": 0},
-        {"text": "Open the window, will you?", "cat": 1},
-        {"text": "I would like to inform you that...", "cat": 0},
-        {"text": "Just so you know...", "cat": 1},
-        {"text": "I look forward to hearing from you.", "cat": 0},
-        {"text": "Text me back, okay?", "cat": 1},
-        {"text": "Could I possibly ask you a favour?", "cat": 0},
-        {"text": "Can you do me a favour?", "cat": 1}
-      ]
+     "text": "Gimme a hand with this, please?",
+     "cat": 1
+    },
+    {
+     "text": "I am writing to ask about tomorrow's exam.",
+     "cat": 0
+    },
+    {
+     "text": "Hey, wanna hang out later?",
+     "cat": 1
+    },
+    {
+     "text": "I would be grateful if you could explain this again.",
+     "cat": 0
+    },
+    {
+     "text": "OMG, that test was so hard!",
+     "cat": 1
+    },
+    {
+     "text": "Yours sincerely, Anna Müller",
+     "cat": 0
+    },
+    {
+     "text": "See ya later!",
+     "cat": 1
     }
-  ]
+   ]
+  },
+  {
+   "title": "Höflichkeitsformen",
+   "categories": [
+    "formell / höflich-distanziert",
+    "informell / unter Freunden"
+   ],
+   "items": [
+    {
+     "text": "Would you mind opening the window, please?",
+     "cat": 0
+    },
+    {
+     "text": "Open the window, will you?",
+     "cat": 1
+    },
+    {
+     "text": "I would like to inform you that...",
+     "cat": 0
+    },
+    {
+     "text": "Just so you know...",
+     "cat": 1
+    },
+    {
+     "text": "I look forward to hearing from you.",
+     "cat": 0
+    },
+    {
+     "text": "Text me back, okay?",
+     "cat": 1
+    },
+    {
+     "text": "Could I possibly ask you a favour?",
+     "cat": 0
+    },
+    {
+     "text": "Can you do me a favour?",
+     "cat": 1
+    }
+   ]
+  },
+  {
+   "title": "Brief und Chat: Anfang und Ende",
+   "categories": [
+    "formell",
+    "informell"
+   ],
+   "items": [
+    {
+     "text": "Hiya!",
+     "cat": 1
+    },
+    {
+     "text": "Gotta go now, bye!",
+     "cat": 1
+    },
+    {
+     "text": "Dear Sir or Madam,",
+     "cat": 0
+    },
+    {
+     "text": "I look forward to your reply.",
+     "cat": 0
+    },
+    {
+     "text": "Yours faithfully,",
+     "cat": 0
+    },
+    {
+     "text": "Love, Gran xx",
+     "cat": 1
+    },
+    {
+     "text": "With reference to your advertisement,",
+     "cat": 0
+    },
+    {
+     "text": "Guess what?",
+     "cat": 1
+    }
+   ]
+  },
+  {
+   "title": "Gleicher Sinn, anderer Ton (Klasse 9)",
+   "categories": [
+    "formell",
+    "neutral",
+    "umgangssprachlich"
+   ],
+   "items": [
+    {
+     "text": "Just wondering about …",
+     "cat": 2
+    },
+    {
+     "text": "I want to ask about …",
+     "cat": 1
+    },
+    {
+     "text": "Kindly refrain from smoking.",
+     "cat": 0
+    },
+    {
+     "text": "We regret to inform you that …",
+     "cat": 0
+    },
+    {
+     "text": "Bad news, I'm afraid: …",
+     "cat": 2
+    },
+    {
+     "text": "I would like to enquire about …",
+     "cat": 0
+    },
+    {
+     "text": "I'm sorry to say that …",
+     "cat": 1
+    },
+    {
+     "text": "No smoking, yeah?",
+     "cat": 2
+    },
+    {
+     "text": "Please don't smoke.",
+     "cat": 1
+    }
+   ]
+  },
+  {
+   "title": "Oberstufe: Wortwahl im Essay",
+   "categories": [
+    "passt in einen Essay",
+    "zu umgangssprachlich für einen Essay"
+   ],
+   "items": [
+    {
+     "text": "Children are particularly affected.",
+     "cat": 0
+    },
+    {
+     "text": "The whole thing is a total mess.",
+     "cat": 1
+    },
+    {
+     "text": "Loads of voters just didn't bother.",
+     "cat": 1
+    },
+    {
+     "text": "Furthermore, the evidence is inconclusive.",
+     "cat": 0
+    },
+    {
+     "text": "It could be argued that the law goes too far.",
+     "cat": 0
+    },
+    {
+     "text": "So yeah, that's my take on it.",
+     "cat": 1
+    },
+    {
+     "text": "A considerable proportion of voters stayed at home.",
+     "cat": 0
+    },
+    {
+     "text": "Kids get hit the worst.",
+     "cat": 1
+    },
+    {
+     "text": "This raises a number of questions.",
+     "cat": 0
+    },
+    {
+     "text": "Plus, nobody really has a clue.",
+     "cat": 1
+    }
+   ]
+  }
+ ]
 }

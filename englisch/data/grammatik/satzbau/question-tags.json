@@ -10,16 +10,65 @@
     "text": "\"You're new here, ___?\" — \"Yes, I am. The bus isn't late, ___?\" — \"No, it comes at eight. You live near the park, ___?\" — \"Yes! You can see the park from your window, ___?\"",
     "blanks": [
      [
-      "aren't you"
+      "aren't you",
+      "are you not"
      ],
      [
       "is it"
      ],
      [
-      "don't you"
+      "don't you",
+      "do you not"
      ],
      [
-      "can't you"
+      "can't you",
+      "can you not"
+     ]
+    ]
+   },
+   {
+    "title": "New Neighbours",
+    "text": "\"Your house is the one with the red door, ___?\" — \"That's right.\" — \"You've got a dog, ___?\" — \"Yes, he's called Biscuit. He didn't bark at you, ___?\" — \"No. Your children go to Park School, ___?\" — \"Yes, they do.\"",
+    "blanks": [
+     [
+      "isn't it",
+      "is it not"
+     ],
+     [
+      "haven't you",
+      "have you not"
+     ],
+     [
+      "did he"
+     ],
+     [
+      "don't they",
+      "do they not"
+     ]
+    ]
+   },
+   {
+    "title": "In the Kitchen",
+    "text": "\"We're making pancakes, ___?\" — \"Yes. There are some eggs left, ___?\" — \"Six. Dad doesn't like lemon on them, ___?\" — \"No, only sugar. You can reach the flour, ___?\" — \"Just about. This pan is very old, ___?\"",
+    "blanks": [
+     [
+      "aren't we",
+      "are we not"
+     ],
+     [
+      "aren't there",
+      "are there not"
+     ],
+     [
+      "does he"
+     ],
+     [
+      "can't you",
+      "can you not"
+     ],
+     [
+      "isn't it",
+      "is it not"
      ]
     ]
    }
@@ -30,7 +79,8 @@
     "text": "\"We've packed everything, ___?\" — \"I think so. You didn't forget the tickets, ___?\" — \"Of course not. Let's go, ___?\" — \"Wait — I'm sitting in the front, ___?\" — \"OK. Close the door, ___?\"",
     "blanks": [
      [
-      "haven't we"
+      "haven't we",
+      "have we not"
      ],
      [
       "did you"
@@ -39,14 +89,69 @@
       "shall we"
      ],
      [
-      "aren't I"
+      "aren't I",
+      "am I not"
      ],
      [
       "will you",
       "won't you",
       "would you",
       "can you",
-      "could you"
+      "could you",
+      "will you not"
+     ]
+    ]
+   },
+   {
+    "title": "Before the Match",
+    "text": "\"You've brought your boots, ___?\" — \"Of course. The coach hasn't arrived yet, ___?\" — \"Not yet. Let's warm up, ___?\" — \"Good idea. We lost to this team last year, ___?\" — \"Don't remind me! You won't give up this time, ___?\" — \"Never!\"",
+    "blanks": [
+     [
+      "haven't you",
+      "have you not"
+     ],
+     [
+      "has he",
+      "has she"
+     ],
+     [
+      "shall we"
+     ],
+     [
+      "didn't we",
+      "did we not"
+     ],
+     [
+      "will you"
+     ]
+    ]
+   },
+   {
+    "title": "At the Museum",
+    "text": "\"This mummy is over three thousand years old, ___?\" — \"Yes. People didn't use iron much in Egypt then, ___?\" — \"Hardly at all. There were lots of gold objects, ___?\" — \"Hundreds. I'm standing too close to the glass, ___?\" — \"A bit. Read the sign, ___?\"",
+    "blanks": [
+     [
+      "isn't it",
+      "is it not"
+     ],
+     [
+      "did they"
+     ],
+     [
+      "weren't there",
+      "were there not"
+     ],
+     [
+      "aren't I",
+      "am I not"
+     ],
+     [
+      "will you",
+      "won't you",
+      "would you",
+      "can you",
+      "could you",
+      "will you not"
      ]
     ]
    }
@@ -66,10 +171,102 @@
       "had you"
      ],
      [
-      "didn't they"
+      "didn't they",
+      "did they not"
      ],
      [
       "did it"
+     ]
+    ]
+   },
+   {
+    "title": "Exam Nerves",
+    "text": "\"Nobody has finished revising, ___?\" — \"Hardly. You'd rather not talk about it, ___?\" — \"Not really. Everybody is nervous, ___?\" — \"Of course. There's nothing we can do now, ___?\" — \"We'd better get some sleep, ___?\" — \"You never give up, ___?\"",
+    "blanks": [
+     [
+      "have they"
+     ],
+     [
+      "would you"
+     ],
+     [
+      "aren't they",
+      "are they not"
+     ],
+     [
+      "is there"
+     ],
+     [
+      "hadn't we",
+      "had we not"
+     ],
+     [
+      "do you"
+     ]
+    ]
+   },
+   {
+    "title": "The Lost Key",
+    "text": "\"You had the key this morning, ___?\" — \"I think so. No one else has borrowed it, ___?\" — \"I hope not. It can't just have vanished, ___?\" — \"Let's check the car, ___?\" — \"Wait! That's it in your hand, ___?\" — \"Oh. I'm an idiot, ___?\"",
+    "blanks": [
+     [
+      "didn't you",
+      "did you not"
+     ],
+     [
+      "have they"
+     ],
+     [
+      "can it"
+     ],
+     [
+      "shall we"
+     ],
+     [
+      "isn't it",
+      "is it not"
+     ],
+     [
+      "aren't I",
+      "am I not"
+     ]
+    ]
+   }
+  ],
+  "profi": [
+   {
+    "title": "The Interview",
+    "text": "\"You've worked with children before, ___?\" — \"Yes, at a summer camp.\" — \"Nobody there had any first-aid training, ___?\" — \"Actually, I did. Something could easily go wrong on a trip, ___?\" — \"It could. Few parents complain, ___?\" — \"Very few. You'd prefer to work mornings, ___?\" — \"I would.\" — \"Well, that's everything, ___? Send us your certificates, ___?\"",
+    "blanks": [
+     [
+      "haven't you",
+      "have you not"
+     ],
+     [
+      "did they"
+     ],
+     [
+      "couldn't it",
+      "could it not"
+     ],
+     [
+      "do they"
+     ],
+     [
+      "wouldn't you",
+      "would you not"
+     ],
+     [
+      "isn't it",
+      "is it not"
+     ],
+     [
+      "will you",
+      "won't you",
+      "would you",
+      "can you",
+      "could you",
+      "will you not"
      ]
     ]
    }
@@ -79,9 +276,10 @@
   "leicht": [
    [
     {
-     "sentence": "You like pizza, ___?",
+     "sentence": "Your dad is a nurse, ___?",
      "answers": [
-      "don't you"
+      "isn't he",
+      "is he not"
      ]
     },
     {
@@ -93,7 +291,8 @@
     {
      "sentence": "They can swim, ___?",
      "answers": [
-      "can't they"
+      "can't they",
+      "can they not"
      ]
     },
     {
@@ -105,45 +304,134 @@
     {
      "sentence": "She lives here, ___?",
      "answers": [
-      "doesn't she"
+      "doesn't she",
+      "does she not"
      ]
     },
     {
-     "sentence": "You play football, ___?",
+     "sentence": "We were late, ___?",
      "answers": [
-      "don't you"
+      "weren't we",
+      "were we not"
      ]
     }
    ],
    [
     {
-     "sentence": "He isn't home, ___?",
+     "sentence": "The shops aren't open today, ___?",
      "answers": [
-      "is he"
+      "are they"
      ]
     },
     {
-     "sentence": "She doesn't like fish, ___?",
+     "sentence": "Emma can't ride a horse, ___?",
+     "answers": [
+      "can she"
+     ]
+    },
+    {
+     "sentence": "Your brother plays the drums, ___?",
+     "answers": [
+      "doesn't he",
+      "does he not"
+     ]
+    },
+    {
+     "sentence": "It wasn't a very long film, ___?",
+     "answers": [
+      "was it"
+     ]
+    },
+    {
+     "sentence": "Lucy and Sam went camping, ___?",
+     "answers": [
+      "didn't they",
+      "did they not"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "It's cold today, ___?",
+     "answers": [
+      "isn't it",
+      "is it not"
+     ]
+    },
+    {
+     "sentence": "You're in Year 7, ___?",
+     "answers": [
+      "aren't you",
+      "are you not"
+     ]
+    },
+    {
+     "sentence": "The twins aren't here, ___?",
+     "answers": [
+      "are they"
+     ]
+    },
+    {
+     "sentence": "Your mum can speak Turkish, ___?",
+     "answers": [
+      "can't she",
+      "can she not"
+     ]
+    },
+    {
+     "sentence": "I can't sit there, ___?",
+     "answers": [
+      "can I"
+     ]
+    },
+    {
+     "sentence": "That was fun, ___?",
+     "answers": [
+      "wasn't it",
+      "was it not"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "Your rabbit eats carrots, ___?",
+     "answers": [
+      "doesn't it",
+      "does it not"
+     ]
+    },
+    {
+     "sentence": "We need more chairs, ___?",
+     "answers": [
+      "don't we",
+      "do we not"
+     ]
+    },
+    {
+     "sentence": "Our teacher didn't see us, ___?",
+     "answers": [
+      "did he",
+      "did she"
+     ]
+    },
+    {
+     "sentence": "The boys like swimming, ___?",
+     "answers": [
+      "don't they",
+      "do they not"
+     ]
+    },
+    {
+     "sentence": "Anna doesn't have a pet, ___?",
      "answers": [
       "does she"
      ]
     },
     {
-     "sentence": "He plays tennis, ___?",
+     "sentence": "You forgot your lunch, ___?",
      "answers": [
-      "doesn't he"
-     ]
-    },
-    {
-     "sentence": "He doesn't eat meat, ___?",
-     "answers": [
-      "does he"
-     ]
-    },
-    {
-     "sentence": "They play chess, ___?",
-     "answers": [
-      "don't they"
+      "didn't you",
+      "did you not"
      ]
     }
    ]
@@ -153,7 +441,8 @@
     {
      "sentence": "You've finished your homework, ___?",
      "answers": [
-      "haven't you"
+      "haven't you",
+      "have you not"
      ]
     },
     {
@@ -165,7 +454,8 @@
     {
      "sentence": "I'm right, ___? (Sonderfall)",
      "answers": [
-      "aren't I"
+      "aren't I",
+      "am I not"
      ]
     },
     {
@@ -175,7 +465,8 @@
       "won't you",
       "would you",
       "can you",
-      "could you"
+      "could you",
+      "will you not"
      ]
     },
     {
@@ -185,9 +476,10 @@
      ]
     },
     {
-     "sentence": "You've seen this film, ___?",
+     "sentence": "Your sister has got a new bike, ___?",
      "answers": [
-      "haven't you"
+      "hasn't she",
+      "has she not"
      ]
     }
    ],
@@ -199,9 +491,10 @@
      ]
     },
     {
-     "sentence": "I'm late, ___? (Sonderfall)",
+     "sentence": "We'll see you on Friday, ___?",
      "answers": [
-      "aren't I"
+      "won't we",
+      "will we not"
      ]
     },
     {
@@ -211,29 +504,113 @@
       "won't you",
       "would you",
       "can you",
-      "could you"
+      "could you",
+      "will you not"
      ]
     },
     {
-     "sentence": "Let's try again, ___?",
+     "sentence": "You wouldn't tell anyone, ___?",
      "answers": [
-      "shall we"
+      "would you"
      ]
     },
     {
-     "sentence": "I'm correct, ___? (Sonderfall)",
+     "sentence": "Sam has to leave early, ___?",
      "answers": [
-      "aren't I"
+      "doesn't he",
+      "hasn't he",
+      "does he not",
+      "has he not"
      ]
     },
     {
-     "sentence": "Open the window, ___? (Imperativ)",
+     "sentence": "Don't touch the paint, ___? (Imperativ)",
      "answers": [
-      "will you",
+      "will you"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "They haven't got a garden, ___?",
+     "answers": [
+      "have they"
+     ]
+    },
+    {
+     "sentence": "Grandpa has fixed the radio, ___?",
+     "answers": [
+      "hasn't he",
+      "has he not"
+     ]
+    },
+    {
+     "sentence": "You'll help me move the table, ___?",
+     "answers": [
       "won't you",
-      "would you",
-      "can you",
-      "could you"
+      "will you not"
+     ]
+    },
+    {
+     "sentence": "She won't be angry, ___?",
+     "answers": [
+      "will she"
+     ]
+    },
+    {
+     "sentence": "You'd like to come with us, ___?",
+     "answers": [
+      "wouldn't you",
+      "would you not"
+     ]
+    },
+    {
+     "sentence": "He should apologise, ___?",
+     "answers": [
+      "shouldn't he",
+      "should he not"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "This isn't your coat, ___?",
+     "answers": [
+      "is it"
+     ]
+    },
+    {
+     "sentence": "Those are your glasses, ___?",
+     "answers": [
+      "aren't they",
+      "are they not"
+     ]
+    },
+    {
+     "sentence": "There's a bank near here, ___?",
+     "answers": [
+      "isn't there",
+      "is there not"
+     ]
+    },
+    {
+     "sentence": "There weren't many people, ___?",
+     "answers": [
+      "were there"
+     ]
+    },
+    {
+     "sentence": "The children have gone to bed, ___?",
+     "answers": [
+      "haven't they",
+      "have they not"
+     ]
+    },
+    {
+     "sentence": "Lisa's brother was born in Kiel, ___?",
+     "answers": [
+      "wasn't he",
+      "was he not"
      ]
     }
    ]
@@ -247,15 +624,16 @@
      ]
     },
     {
-     "sentence": "Nobody called, ___?",
+     "sentence": "Nobody knows the answer, ___?",
      "answers": [
-      "did they"
+      "do they"
      ]
     },
     {
      "sentence": "You'd better leave now, ___?",
      "answers": [
-      "hadn't you"
+      "hadn't you",
+      "had you not"
      ]
     },
     {
@@ -265,21 +643,23 @@
      ]
     },
     {
-     "sentence": "Nothing happened, ___?",
+     "sentence": "Everything is ready, ___?",
      "answers": [
-      "did it"
+      "isn't it",
+      "is it not"
      ]
     },
     {
      "sentence": "She had already left, ___?",
      "answers": [
-      "hadn't she"
+      "hadn't she",
+      "had she not"
      ]
     },
     {
-     "sentence": "Nobody answered, ___?",
+     "sentence": "No one wants to miss the party, ___?",
      "answers": [
-      "did they"
+      "do they"
      ]
     }
    ],
@@ -287,13 +667,14 @@
     {
      "sentence": "You'd rather stay, ___?",
      "answers": [
-      "wouldn't you"
+      "wouldn't you",
+      "would you not"
      ]
     },
     {
-     "sentence": "Nothing changed, ___?",
+     "sentence": "You hardly ever watch TV, ___?",
      "answers": [
-      "did it"
+      "do you"
      ]
     },
     {
@@ -303,21 +684,104 @@
      ]
     },
     {
-     "sentence": "Nobody complained, ___?",
+     "sentence": "Somebody has taken my umbrella, ___?",
+     "answers": [
+      "haven't they",
+      "have they not"
+     ]
+    },
+    {
+     "sentence": "Your parents would like a cup of tea, ___?",
+     "answers": [
+      "wouldn't they",
+      "would they not"
+     ]
+    },
+    {
+     "sentence": "She never complains, ___?",
+     "answers": [
+      "does she"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "He's been to Japan, ___?",
+     "answers": [
+      "hasn't he",
+      "has he not"
+     ]
+    },
+    {
+     "sentence": "She's working tonight, ___?",
+     "answers": [
+      "isn't she",
+      "is she not"
+     ]
+    },
+    {
+     "sentence": "You'd already eaten, ___?",
+     "answers": [
+      "hadn't you",
+      "had you not"
+     ]
+    },
+    {
+     "sentence": "They'd love to see you, ___?",
+     "answers": [
+      "wouldn't they",
+      "would they not"
+     ]
+    },
+    {
+     "sentence": "It's got very dark, ___?",
+     "answers": [
+      "hasn't it",
+      "has it not"
+     ]
+    },
+    {
+     "sentence": "We'd better not wait, ___?",
+     "answers": [
+      "had we"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "Few people read the small print, ___?",
+     "answers": [
+      "do they"
+     ]
+    },
+    {
+     "sentence": "He seldom arrives on time, ___?",
+     "answers": [
+      "does he"
+     ]
+    },
+    {
+     "sentence": "There's little point in arguing, ___?",
+     "answers": [
+      "is there"
+     ]
+    },
+    {
+     "sentence": "Neither of them called, ___?",
      "answers": [
       "did they"
      ]
     },
     {
-     "sentence": "You'd better hurry, ___?",
+     "sentence": "You've never tried sushi, ___?",
      "answers": [
-      "hadn't you"
+      "have you"
      ]
     },
     {
-     "sentence": "Nothing happened last night, ___?",
+     "sentence": "Nothing can stop us now, ___?",
      "answers": [
-      "did it"
+      "can it"
      ]
     }
    ]
@@ -333,7 +797,12 @@
     {
      "sentence": "Don't forget to call me, ___?",
      "answers": [
-      "will you"
+      "will you",
+      "won't you",
+      "would you",
+      "can you",
+      "could you",
+      "will you not"
      ]
     },
     {
@@ -345,7 +814,8 @@
     {
      "sentence": "Everyone enjoyed the party, ___?",
      "answers": [
-      "didn't they"
+      "didn't they",
+      "did they not"
      ]
     },
     {
@@ -357,7 +827,55 @@
     {
      "sentence": "She used to live in Spain, ___?",
      "answers": [
-      "didn't she"
+      "didn't she",
+      "did she not"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "I'm not disturbing you, ___?",
+     "answers": [
+      "am I"
+     ]
+    },
+    {
+     "sentence": "Everyone has to wear a helmet, ___?",
+     "answers": [
+      "don't they",
+      "haven't they",
+      "do they not",
+      "have they not"
+     ]
+    },
+    {
+     "sentence": "Let's not tell the others, ___?",
+     "answers": [
+      "shall we"
+     ]
+    },
+    {
+     "sentence": "I think he's lying, ___?",
+     "answers": [
+      "isn't he",
+      "is he not"
+     ]
+    },
+    {
+     "sentence": "I don't think she'll come, ___?",
+     "answers": [
+      "will she"
+     ]
+    },
+    {
+     "sentence": "You ___ sugar in your tea, ___? (not / take)",
+     "blanks": [
+      [
+       "don't take"
+      ],
+      [
+       "do you"
+      ]
      ]
     }
    ]
@@ -368,60 +886,74 @@
    "title": "Runde 1",
    "items": [
     {
-     "question": "You like pizza, ___?",
+     "question": "Your cousin lives in Leeds, ___?",
      "options": [
-      "don't you",
-      "do you"
+      "doesn't she",
+      "isn't she",
+      "does she",
+      "don't she"
      ],
      "correctIndex": 0
     },
     {
-     "question": "She isn't coming, ___?",
+     "question": "The lift isn't working, ___?",
      "options": [
-      "is she",
-      "isn't she"
+      "isn't it",
+      "does it",
+      "is he",
+      "is it"
      ],
-     "correctIndex": 0
+     "correctIndex": 3
     },
     {
-     "question": "Let's go, ___?",
+     "question": "Let's order a pizza, ___?",
      "options": [
-      "shall we",
-      "will we"
+      "will we",
+      "don't we",
+      "do we",
+      "shall we"
      ],
-     "correctIndex": 0
+     "correctIndex": 3
     },
     {
-     "question": "I'm right, ___?",
+     "question": "I'm next, ___?",
      "options": [
       "amn't I",
+      "don't I",
+      "isn't I",
       "aren't I"
      ],
-     "correctIndex": 1
+     "correctIndex": 3
     },
     {
-     "question": "Nobody called, ___?",
+     "question": "Nobody phoned for me, ___?",
      "options": [
+      "didn't they",
+      "did he not",
       "did they",
-      "didn't they"
+      "didn't he"
      ],
-     "correctIndex": 0
+     "correctIndex": 2
     },
     {
-     "question": "He isn't here, ___?",
+     "question": "They weren't at school, ___?",
      "options": [
-      "is he",
-      "isn't he"
+      "weren't they",
+      "was they",
+      "did they",
+      "were they"
      ],
-     "correctIndex": 0
+     "correctIndex": 3
     },
     {
-     "question": "Let's go now, ___?",
+     "question": "Turn the music down, ___?",
      "options": [
-      "shall we",
-      "will we"
+      "do you",
+      "shall you",
+      "are you",
+      "will you"
      ],
-     "correctIndex": 0
+     "correctIndex": 3
     }
    ]
   },
@@ -429,60 +961,204 @@
    "title": "Runde 2",
    "items": [
     {
-     "question": "I'm late, ___?",
+     "question": "I'm on your team, ___?",
      "options": [
-      "amn't I",
-      "aren't I"
+      "am not I",
+      "don't I",
+      "aren't I",
+      "isn't it"
      ],
-     "correctIndex": 1
+     "correctIndex": 2
     },
     {
-     "question": "Nobody left, ___?",
+     "question": "Nothing went wrong, ___?",
      "options": [
+      "didn't it",
       "did they",
-      "didn't they"
+      "was it",
+      "did it"
+     ],
+     "correctIndex": 3
+    },
+    {
+     "question": "Mr Khan teaches art, ___?",
+     "options": [
+      "isn't he",
+      "does he",
+      "don't he",
+      "doesn't he"
+     ],
+     "correctIndex": 3
+    },
+    {
+     "question": "Your shoes were new, ___?",
+     "options": [
+      "wasn't they",
+      "didn't they",
+      "weren't they",
+      "were they"
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "You'd like some more, ___?",
+     "options": [
+      "hadn't you",
+      "didn't you",
+      "wouldn't you",
+      "don't you"
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "There's a problem, ___?",
+     "options": [
+      "isn't it",
+      "is there",
+      "isn't there",
+      "doesn't there"
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "We've got time, ___?",
+     "options": [
+      "don't we got",
+      "aren't we",
+      "haven't we",
+      "have we"
+     ],
+     "correctIndex": 2
+    }
+   ]
+  },
+  {
+   "title": "Modalverben und have",
+   "items": [
+    {
+     "question": "Ali can juggle, ___?",
+     "options": [
+      "can't he",
+      "doesn't he",
+      "can he",
+      "couldn't he"
      ],
      "correctIndex": 0
     },
     {
-     "question": "You know him, ___?",
+     "question": "You won't forget, ___?",
+     "options": [
+      "won't you",
+      "will you",
+      "do you",
+      "are you"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "She has a cat, ___?",
+     "options": [
+      "isn't she",
+      "doesn't she",
+      "does she",
+      "hasn't it"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "We mustn't be late, ___?",
+     "options": [
+      "mustn't we",
+      "must we",
+      "do we",
+      "may we"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "They could have asked, ___?",
+     "options": [
+      "hadn't they",
+      "didn't they",
+      "could they",
+      "couldn't they"
+     ],
+     "correctIndex": 3
+    },
+    {
+     "question": "He's finished, ___?",
+     "options": [
+      "doesn't he",
+      "wasn't he",
+      "hasn't he",
+      "has he"
+     ],
+     "correctIndex": 2
+    }
+   ]
+  },
+  {
+   "title": "Sonderfälle",
+   "items": [
+    {
+     "question": "Somebody left the door open, ___?",
+     "options": [
+      "didn't he it",
+      "didn't they",
+      "did they",
+      "wasn't it"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "You never listen, ___?",
      "options": [
       "don't you",
-      "do you"
-     ],
-     "correctIndex": 0
-    },
-    {
-     "question": "She wasn't there, ___?",
-     "options": [
-      "was she",
-      "wasn't she"
-     ],
-     "correctIndex": 0
-    },
-    {
-     "question": "Let's start, ___?",
-     "options": [
-      "shall we",
-      "will we"
-     ],
-     "correctIndex": 0
-    },
-    {
-     "question": "I'm right, ___?",
-     "options": [
-      "amn't I",
-      "aren't I"
+      "do you",
+      "are you",
+      "have you"
      ],
      "correctIndex": 1
     },
     {
-     "question": "Nobody called, ___?",
+     "question": "Don't be silly, ___?",
      "options": [
-      "did they",
-      "didn't they"
+      "do you",
+      "are you",
+      "will you",
+      "don't you"
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "Everything looks fine, ___?",
+     "options": [
+      "doesn't it",
+      "don't they",
+      "isn't it",
+      "does it"
      ],
      "correctIndex": 0
+    },
+    {
+     "question": "That's your bus, ___?",
+     "options": [
+      "isn't that",
+      "isn't it",
+      "doesn't it",
+      "is it"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "She had a shower, ___?",
+     "options": [
+      "hadn't she not",
+      "didn't she",
+      "did she",
+      "wasn't she"
+     ],
+     "correctIndex": 1
     }
    ]
   }
@@ -535,7 +1211,8 @@
       "can't"
      ]
     }
-   ]
+   ],
+   "subtitle": "Typische Fehler"
   },
   {
    "format": "match",
@@ -566,7 +1243,297 @@
      "left": "I'm right,",
      "right": "aren't I?"
     }
+   ],
+   "subtitle": "Satz und Anhängsel"
+  },
+  {
+   "format": "free",
+   "title": "Umformen",
+   "subtitle": "Aus Fragen werden Vermutungen",
+   "instruction": "Du rechnest mit einem Ja. Mach aus der Frage eine Vermutung mit Question Tag.",
+   "items": [
+    {
+     "task": "Vermute: Do you live here?",
+     "answers": [
+      "You live here, don't you?"
+     ]
+    },
+    {
+     "task": "Vermute: Is Tom ill?",
+     "answers": [
+      "Tom is ill, isn't he?"
+     ]
+    },
+    {
+     "task": "Vermute: Can your sister drive?",
+     "answers": [
+      "Your sister can drive, can't she?"
+     ]
+    },
+    {
+     "task": "Vermute: Did they win the match?",
+     "answers": [
+      "They won the match, didn't they?"
+     ]
+    },
+    {
+     "task": "Vermute: Has the train left?",
+     "answers": [
+      "The train has left, hasn't it?"
+     ]
+    }
+   ]
+  },
+  {
+   "format": "free",
+   "title": "Übersetzen",
+   "subtitle": "Deutsch → Englisch",
+   "instruction": "Übersetze mit einem Question Tag.",
+   "items": [
+    {
+     "task": "Du magst Katzen, oder?",
+     "answers": [
+      "You like cats, don't you?",
+      "You like cats, do you not?"
+     ]
+    },
+    {
+     "task": "Es ist heute kalt, nicht wahr?",
+     "answers": [
+      "It's cold today, isn't it?",
+      "It is cold today, is it not?",
+      "Today it's cold, isn't it?"
+     ]
+    },
+    {
+     "task": "Sie kann nicht schwimmen, oder?",
+     "answers": [
+      "She can't swim, can she?"
+     ]
+    },
+    {
+     "task": "Lass uns anfangen, ja?",
+     "answers": [
+      "Let's start, shall we?",
+      "Let's begin, shall we?",
+      "Let's get started, shall we?"
+     ]
+    },
+    {
+     "task": "Ihr wart gestern im Kino, stimmt's?",
+     "answers": [
+      "You were at the cinema yesterday, weren't you?",
+      "You went to the cinema yesterday, didn't you?",
+      "Yesterday you were at the cinema, weren't you?"
+     ]
+    }
+   ]
+  },
+  {
+   "format": "free",
+   "title": "Fehler korrigieren",
+   "subtitle": "Falsche Anhängsel",
+   "instruction": "In jedem Satz ist das Question Tag falsch. Schreibe den Satz richtig.",
+   "items": [
+    {
+     "task": "You've got a brother, don't you?",
+     "answers": [
+      "You've got a brother, haven't you?"
+     ]
+    },
+    {
+     "task": "She went home, wasn't she?",
+     "answers": [
+      "She went home, didn't she?"
+     ]
+    },
+    {
+     "task": "The film starts at eight, isn't it?",
+     "answers": [
+      "The film starts at eight, doesn't it?"
+     ]
+    },
+    {
+     "task": "Nobody is here, isn't he?",
+     "answers": [
+      "Nobody is here, are they?"
+     ]
+    },
+    {
+     "task": "There are some biscuits, aren't they?",
+     "answers": [
+      "There are some biscuits, aren't there?"
+     ]
+    }
+   ]
+  },
+  {
+   "format": "spot",
+   "title": "Fehler finden",
+   "subtitle": "Hilfsverb und Pronomen",
+   "instruction": "Tippe das falsche Wort an und schreibe die Korrektur daneben.",
+   "items": [
+    {
+     "sentence": "Jenny plays hockey, isn't she?",
+     "wrong": 3,
+     "answers": [
+      "doesn't"
+     ]
+    },
+    {
+     "sentence": "Your parents are out, aren't you?",
+     "wrong": 5,
+     "answers": [
+      "they"
+     ]
+    },
+    {
+     "sentence": "He couldn't see us, can he?",
+     "wrong": 4,
+     "answers": [
+      "could"
+     ]
+    },
+    {
+     "sentence": "Everybody laughed, didn't he?",
+     "wrong": 3,
+     "answers": [
+      "they"
+     ]
+    },
+    {
+     "sentence": "There was a storm, wasn't it?",
+     "wrong": 5,
+     "answers": [
+      "there"
+     ]
+    },
+    {
+     "sentence": "You'd better go, wouldn't you?",
+     "wrong": 3,
+     "answers": [
+      "hadn't"
+     ]
+    }
+   ]
+  },
+  {
+   "format": "order",
+   "title": "Sätze bauen",
+   "subtitle": "Sätze mit Anhängsel",
+   "instruction": "Bring die Wörter in die richtige Reihenfolge.",
+   "items": [
+    "You haven't seen my glasses, have you?",
+    "We should ring Grandma, shouldn't we?",
+    "Nobody told you about it, did they?",
+    "There isn't much to eat, is there?",
+    "Your new teacher seems nice, doesn't she?"
+   ]
+  },
+  {
+   "format": "match",
+   "title": "Satzhälften verbinden",
+   "subtitle": "Welches Anhängsel passt?",
+   "instruction": "Verbinde die Satzanfänge mit dem passenden Ende.",
+   "pairs": [
+    {
+     "left": "It was raining,",
+     "right": "wasn't it?"
+    },
+    {
+     "left": "It hasn't stopped,",
+     "right": "has it?"
+    },
+    {
+     "left": "We can go out later,",
+     "right": "can't we?"
+    },
+    {
+     "left": "Your friends will wait,",
+     "right": "won't they?"
+    },
+    {
+     "left": "Dad doesn't mind,",
+     "right": "does he?"
+    },
+    {
+     "left": "You took an umbrella,",
+     "right": "didn't you?"
+    }
+   ]
+  },
+  {
+   "format": "sort",
+   "title": "Zuordnen",
+   "subtitle": "shall, will oder Hilfsverb?",
+   "instruction": "Welches Tag braucht der Satz?",
+   "categories": [
+    "will you?",
+    "shall we?",
+    "aren't I?"
+   ],
+   "items": [
+    {
+     "text": "Pass me the salt, …",
+     "cat": 0
+    },
+    {
+     "text": "Let's sing, …",
+     "cat": 1
+    },
+    {
+     "text": "I'm in your group, …",
+     "cat": 2
+    },
+    {
+     "text": "Don't run, …",
+     "cat": 0
+    },
+    {
+     "text": "Let's not worry, …",
+     "cat": 1
+    },
+    {
+     "text": "I'm a bit early, …",
+     "cat": 2
+    },
+    {
+     "text": "Wait for me, …",
+     "cat": 0
+    },
+    {
+     "text": "Let's have lunch, …",
+     "cat": 1
+    },
+    {
+     "text": "I'm doing well, …",
+     "cat": 2
+    }
    ]
   }
- ]
+ ],
+ "exerciseTitles": {
+  "leicht": [
+   "",
+   "",
+   "be und can",
+   "do, does, did"
+  ],
+  "mittel": [
+   "",
+   "",
+   "have, will, would",
+   "Pronomen: it, they, there"
+  ],
+  "schwer": [
+   "",
+   "",
+   "'s und 'd",
+   "Versteckte Verneinung"
+  ],
+  "profi": [
+   "",
+   "Gemischte Fallen"
+  ]
+ }
 }

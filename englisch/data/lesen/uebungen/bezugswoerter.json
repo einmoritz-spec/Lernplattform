@@ -1,0 +1,398 @@
+{
+ "title": "Bezugswörter: it, they, this …",
+ "type": "mc",
+ "instruction": "Lies den kurzen Absatz. Worauf bezieht sich das Wort in [eckigen Klammern]?",
+ "grade": 8,
+ "sets": [
+  {
+   "title": "Einstieg: it, they, them",
+   "items": [
+    {
+     "question": "My aunt keeps bees behind her house. In summer [they] visit the flowers in all the gardens nearby. → Worauf bezieht sich [they]?",
+     "options": [
+      "the flowers",
+      "the bees",
+      "the gardens",
+      "my aunt's neighbours"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "Leo put the cake on the table next to the window. A minute later the dog had eaten [it]. → Worauf bezieht sich [it]?",
+     "options": [
+      "the table",
+      "the window",
+      "the cake",
+      "the dog"
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "The players thanked the fans after the match. Without [them], the team said, they could not have won. → Worauf bezieht sich [them]?",
+     "options": [
+      "the players",
+      "the matches",
+      "the trainers",
+      "the fans"
+     ],
+     "correctIndex": 3
+    },
+    {
+     "question": "Sara found an old key in her grandfather's desk. She had no idea what [it] opened. → Worauf bezieht sich [it]?",
+     "options": [
+      "the key",
+      "the desk",
+      "the drawer",
+      "the house"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "Our neighbours have two parrots. [They] are away this week, so we are feeding the birds. → Worauf bezieht sich [They]?",
+     "options": [
+      "the parrots",
+      "the neighbours",
+      "the writer's family",
+      "the birds' cages"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "The museum shows letters written by sailors. Many of [them] never came home, but their words survived. → Worauf bezieht sich [them]?",
+     "options": [
+      "the letters",
+      "the museums",
+      "the sailors",
+      "the words"
+     ],
+     "correctIndex": 2
+    }
+   ]
+  },
+  {
+   "title": "this, that, these",
+   "items": [
+    {
+     "question": "Many pupils skip breakfast. [This] can make it harder to concentrate in the first lessons. → Worauf bezieht sich [This]?",
+     "options": [
+      "the first lesson",
+      "breakfast itself",
+      "concentrating hard",
+      "skipping breakfast"
+     ],
+     "correctIndex": 3
+    },
+    {
+     "question": "The town wants to close the High Street to cars. Shop owners are worried about [this]. → Worauf bezieht sich [this]?",
+     "options": [
+      "the plan to ban cars from the street",
+      "the number of shops in the town",
+      "the cars parked outside their shops",
+      "the owners of other shops"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "Otters, beavers and cranes have returned to the valley. [These] animals had not been seen there for a century. → Worauf bezieht sich [These]?",
+     "options": [
+      "animals that live in zoos",
+      "otters, beavers and cranes",
+      "the people of the valley",
+      "only the cranes"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "Jade practised the speech every evening for a week. [That] was why she sounded so calm. → Worauf bezieht sich [That]?",
+     "options": [
+      "her calm voice",
+      "the last evening",
+      "all her practising",
+      "the length of the speech"
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "The ferry was cancelled, the hotel was full and our phones were dead. [This] was not the start we had hoped for. → Worauf bezieht sich [This]?",
+     "options": [
+      "only the full hotel",
+      "the ferry company",
+      "our mobile phones",
+      "the whole run of bad luck"
+     ],
+     "correctIndex": 3
+    },
+    {
+     "question": "Some scientists sleep in short blocks during long experiments. Doctors do not recommend [this] to anyone else. → Worauf bezieht sich [this]?",
+     "options": [
+      "sleeping in short blocks",
+      "doing long experiments",
+      "becoming a scientist",
+      "visiting a doctor"
+     ],
+     "correctIndex": 0
+    }
+   ]
+  },
+  {
+   "title": "one, ones, so, there, then",
+   "items": [
+    {
+     "question": "I need a new rucksack. The [one] I have is coming apart at the bottom. → Worauf bezieht sich [one]?",
+     "options": [
+      "bottom",
+      "rucksack",
+      "zip",
+      "shop"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "Ravi thinks the film will win a prize, and his sister thinks [so] too. → Worauf bezieht sich [so]?",
+     "options": [
+      "that the film is too long",
+      "that Ravi should get a prize",
+      "that the film will win a prize",
+      "that she will watch the film"
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "We reached the old mill at noon and had our picnic [there]. → Worauf bezieht sich [there]?",
+     "options": [
+      "at noon",
+      "in the car",
+      "at home",
+      "at the old mill"
+     ],
+     "correctIndex": 3
+    },
+    {
+     "question": "The library opens at nine. Come [then] and you will easily find a seat. → Worauf bezieht sich [then]?",
+     "options": [
+      "at nine o'clock",
+      "after the weekend",
+      "when you have time",
+      "at closing time"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "Green apples are sour, but the red [ones] in this box are sweet. → Worauf bezieht sich [ones]?",
+     "options": [
+      "boxes",
+      "apples",
+      "colours",
+      "trees"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "Amy has offered to drive. If she does [so], we can leave an hour later. → Worauf bezieht sich [so]?",
+     "options": [
+      "offer",
+      "leave",
+      "drive",
+      "arrive"
+     ],
+     "correctIndex": 2
+    }
+   ]
+  },
+  {
+   "title": "who, which, whose",
+   "items": [
+    {
+     "question": "Tom lent his tent to a friend of his brother, [who] returned it with a large hole. → Worauf bezieht sich [who]?",
+     "options": [
+      "Tom",
+      "the brother",
+      "the tent",
+      "the brother's friend"
+     ],
+     "correctIndex": 3
+    },
+    {
+     "question": "The council has cut the number of buses, [which] has angered many villagers. → Worauf bezieht sich [which]?",
+     "options": [
+      "the fact that there are fewer buses now",
+      "the council building",
+      "the number of villagers",
+      "the last bus of the day"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "She visited the author of the novel, [whose] house overlooks the sea. → Worauf bezieht sich [whose]?",
+     "options": [
+      "the novel",
+      "the author",
+      "the visitor",
+      "the sea"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "The vase on the shelf in the hall, [which] had belonged to my great-grandmother, fell last night. → Worauf bezieht sich [which]?",
+     "options": [
+      "the shelf",
+      "the hall",
+      "the vase",
+      "the night"
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "Our team lost to a school from the coast, [which] has won the cup five times. → Worauf bezieht sich [which]?",
+     "options": [
+      "our team",
+      "the coast",
+      "the cup",
+      "the school from the coast"
+     ],
+     "correctIndex": 3
+    },
+    {
+     "question": "Dr Shah works with children [whose] parents are in hospital. → Worauf bezieht sich [whose]?",
+     "options": [
+      "the children",
+      "Dr Shah",
+      "the parents",
+      "the hospital"
+     ],
+     "correctIndex": 0
+    }
+   ]
+  },
+  {
+   "title": "the former, the latter, such",
+   "items": [
+    {
+     "question": "The city can build a tram line or a cycle network. [The latter] would be far cheaper. → Worauf bezieht sich [The latter]?",
+     "options": [
+      "the tram line",
+      "the cycle network",
+      "the city",
+      "both projects"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "Both Ada and Grace applied for the post. [The former] had more experience, the latter more enthusiasm. → Worauf bezieht sich [The former]?",
+     "options": [
+      "Grace",
+      "the post",
+      "Ada",
+      "the previous employee"
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "Some websites copy articles and change a few words. [Such] practices damage serious journalism. → Worauf bezieht sich [Such]?",
+     "options": [
+      "reading articles on the internet",
+      "writing serious journalism",
+      "opening new websites",
+      "copying and slightly rewording articles"
+     ],
+     "correctIndex": 3
+    },
+    {
+     "question": "Ministers promised cheaper homes, better schools and shorter waiting lists. So far, only [the second] has happened. → Worauf bezieht sich [the second]?",
+     "options": [
+      "better schools",
+      "cheaper homes",
+      "shorter waiting lists",
+      "the second minister"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "The novel was rejected again and again. [It] is an experience many writers know. → Worauf bezieht sich [It]?",
+     "options": [
+      "the finished novel",
+      "being rejected repeatedly",
+      "the publisher",
+      "the last page"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "Robots can weld car parts, but they struggle to fold laundry. [The former] is repetitive; [the latter] requires constant adjustment. → Worauf bezieht sich [The latter]?",
+     "options": [
+      "welding car parts",
+      "building robots",
+      "folding laundry",
+      "repairing cars"
+     ],
+     "correctIndex": 2
+    }
+   ]
+  },
+  {
+   "title": "Oberstufe: ganze Gedanken als Bezug",
+   "items": [
+    {
+     "question": "It is often claimed that young people no longer care about politics. The turnout at recent climate marches suggests [otherwise]. → Worauf bezieht sich [otherwise]?",
+     "options": [
+      "that the marches were badly attended",
+      "that politics has become less important",
+      "that the claim is usually accepted",
+      "that young people do care about politics"
+     ],
+     "correctIndex": 3
+    },
+    {
+     "question": "Vaccination has made several diseases rare. Paradoxically, [this very success] leads some people to doubt that it is needed. → Worauf bezieht sich [this very success]?",
+     "options": [
+      "the fact that the diseases are now rarely seen",
+      "the doubts that some people express",
+      "the discovery of new diseases",
+      "the cost of vaccination programmes"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "The report recommends longer school days. Teachers' unions have rejected [the proposal], pointing to staff shortages. → Worauf bezieht sich [the proposal]?",
+     "options": [
+      "hiring additional staff",
+      "making school days longer",
+      "writing a further report",
+      "reducing the number of unions"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "We tend to remember events that surprise us and forget routine ones. [The same] applies to news: the unusual stays with us. → Worauf bezieht sich [The same]?",
+     "options": [
+      "that news is mostly forgotten",
+      "that routine is important",
+      "that the unusual is remembered better",
+      "that surprises are unpleasant"
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "Some cities charge drivers to enter the centre. Where [the measure] has been introduced, traffic has often fallen. → Worauf bezieht sich [the measure]?",
+     "options": [
+      "counting the cars in the city",
+      "banning public transport",
+      "building more car parks",
+      "charging drivers to enter the centre"
+     ],
+     "correctIndex": 3
+    },
+    {
+     "question": "The witness insisted she had seen the car at ten. If [that] is true, the suspect's account cannot be. → Worauf bezieht sich [that]?",
+     "options": [
+      "that she saw the car at ten",
+      "that the suspect was telling the truth",
+      "that the car was stolen",
+      "that the witness was asleep"
+     ],
+     "correctIndex": 0
+    }
+   ]
+  }
+ ]
+}

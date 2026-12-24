@@ -10,19 +10,23 @@
     "text": "What a day! My alarm didn't ring, so I didn't have ___ time for breakfast. The bus was ___ full, so I had to walk. It was ___ a long way! At school there were ___ tests, and I had ___ homework. In the evening I was ___ tired that I fell asleep at eight.",
     "blanks": [
      [
-      "enough"
+      "enough",
+      "too much"
      ],
      [
-      "too"
+      "too",
+      "so"
      ],
      [
       "such"
      ],
      [
-      "too many"
+      "too many",
+      "so many"
      ],
      [
-      "too much"
+      "too much",
+      "so much"
      ],
      [
       "so"
@@ -38,12 +42,40 @@
      "such a",
      "enough of"
     ]
-   }
-  ],
-  "mittel": [
+   },
    {
-    "title": "Shopping Problems",
-    "text": "I wanted to buy a jacket, but it was ___ expensive. The cheaper one wasn't warm ___. The shop was ___ crowded that I couldn't breathe. There were ___ people everywhere. It was ___ a waste of time! Next time I'll take ___ money and go on a quieter day.",
+    "title": "The New Kitten",
+    "text": "Our new kitten is ___ cute! She is still ___ small to go outside. Her legs aren't long ___ to climb onto the sofa. She is ___ a curious animal. Yesterday she drank ___ milk and felt sick.",
+    "blanks": [
+     [
+      "so"
+     ],
+     [
+      "too"
+     ],
+     [
+      "enough"
+     ],
+     [
+      "such"
+     ],
+     [
+      "too much"
+     ]
+    ],
+    "words": [
+     "so",
+     "such",
+     "too",
+     "enough",
+     "too much",
+     "too many",
+     "such a"
+    ]
+   },
+   {
+    "title": "At the Swimming Pool",
+    "text": "The water was ___ cold for my little sister. She isn't old ___ to swim without armbands. There were ___ people in the small pool. We had ___ a good time anyway! I was ___ hungry afterwards that I ate two pizzas.",
     "blanks": [
      [
       "too"
@@ -52,7 +84,93 @@
       "enough"
      ],
      [
+      "too many"
+     ],
+     [
+      "such"
+     ],
+     [
       "so"
+     ]
+    ],
+    "words": [
+     "too",
+     "so",
+     "such",
+     "enough",
+     "too many",
+     "too much",
+     "such a"
+    ]
+   }
+  ],
+  "mittel": [
+   {
+    "title": "Shopping Problems",
+    "text": "I wanted to buy a jacket, but it was ___ expensive. The cheaper one wasn't warm ___. The shop was ___ crowded that I couldn't breathe. There were ___ people everywhere. It was ___ a waste of time! Next time I'll take ___ money and go on a quieter day.",
+    "blanks": [
+     [
+      "too",
+      "so"
+     ],
+     [
+      "enough"
+     ],
+     [
+      "so"
+     ],
+     [
+      "too many",
+      "so many"
+     ],
+     [
+      "such"
+     ],
+     [
+      "enough",
+      "more"
+     ]
+    ]
+   },
+   {
+    "title": "Moving Day",
+    "text": "Moving house is ___ hard work! The piano was ___ heavy for us to lift, and the van wasn't big ___ for all the boxes. We had ___ many books that Dad had to drive twice. By the evening everyone was ___ tired that we couldn't find ___ energy to cook. Luckily, our new neighbours are ___ kind people: they brought us soup.",
+    "blanks": [
+     [
+      "such"
+     ],
+     [
+      "too"
+     ],
+     [
+      "enough"
+     ],
+     [
+      "so"
+     ],
+     [
+      "so"
+     ],
+     [
+      "enough"
+     ],
+     [
+      "such"
+     ]
+    ]
+   },
+   {
+    "title": "The Science Fair",
+    "text": "Our robot was meant to water plants, but it used ___ water. The first pot was ___ full that it overflowed. We didn't have ___ time to fix it properly, and there were ___ wires everywhere. Still, the judges said it was ___ a clever idea that we should not give up. Next year we will start early ___.",
+    "blanks": [
+     [
+      "too much"
+     ],
+     [
+      "so"
+     ],
+     [
+      "enough"
      ],
      [
       "too many"
@@ -87,10 +205,111 @@
       "enough"
      ],
      [
-      "too much"
+      "too much",
+      "so much"
      ],
      [
+      "too many",
+      "so many"
+     ]
+    ]
+   },
+   {
+    "title": "Sleep",
+    "text": "Many teenagers do not get ___ sleep. School often starts ___ early that they are still half asleep in the first lesson. Screens are ___ a temptation that some people stay up far ___ late. Scientists say that the blue light is not the only problem: the content is often ___ exciting for the brain to calm down. Even a short nap is not long ___ to make up for it. It is ___ important advice, yet ___ hard to follow: put the phone away.",
+    "blanks": [
+     [
+      "enough"
+     ],
+     [
+      "so"
+     ],
+     [
+      "such"
+     ],
+     [
+      "too"
+     ],
+     [
+      "too"
+     ],
+     [
+      "enough"
+     ],
+     [
+      "such"
+     ],
+     [
+      "so"
+     ]
+    ]
+   },
+   {
+    "title": "A Mountain Hike",
+    "text": "The path was ___ steep that we had to stop every few minutes. We had ___ luggage and not ___ water. The view from the top was ___ a reward that nobody complained. Sadly, the clouds came in ___ quickly that there was hardly ___ time to take a photo. It was ___ dangerous to stay, so we set off again. Never have I had ___ sore feet!",
+    "blanks": [
+     [
+      "so"
+     ],
+     [
+      "too much",
+      "so much"
+     ],
+     [
+      "enough"
+     ],
+     [
+      "such"
+     ],
+     [
+      "so"
+     ],
+     [
+      "enough"
+     ],
+     [
+      "too"
+     ],
+     [
+      "such"
+     ]
+    ]
+   }
+  ],
+  "profi": [
+   {
+    "title": "City Traffic",
+    "text": "In many cities there are simply ___ cars. The air is ___ polluted that some people with asthma avoid going out. Buses are often not frequent ___, and cycle lanes are ___ narrow to feel safe. It is ___ a complex problem that no single measure will solve it. A ban on cars might be ___ radical for some voters, while a small fee may not be ___ of an incentive. Still, ___ much is at stake that doing nothing is hardly an option. Few councils have ___ money, which is ___ a pity.",
+    "blanks": [
+     [
       "too many"
+     ],
+     [
+      "so"
+     ],
+     [
+      "enough"
+     ],
+     [
+      "too"
+     ],
+     [
+      "such"
+     ],
+     [
+      "too"
+     ],
+     [
+      "enough"
+     ],
+     [
+      "so"
+     ],
+     [
+      "enough"
+     ],
+     [
+      "such"
      ]
     ]
    }
@@ -173,6 +392,82 @@
       "too"
      ]
     }
+   ],
+   [
+    {
+     "sentence": "I can't wear this T-shirt. It's ___ small. (too/enough)",
+     "answers": [
+      "too"
+     ]
+    },
+    {
+     "sentence": "Is your room big ___ for two beds? (too/enough)",
+     "answers": [
+      "enough"
+     ]
+    },
+    {
+     "sentence": "We can't play outside. It's ___ wet. (too/enough)",
+     "answers": [
+      "too"
+     ]
+    },
+    {
+     "sentence": "She can't reach the light. She isn't tall ___. (too/enough)",
+     "answers": [
+      "enough"
+     ]
+    },
+    {
+     "sentence": "Have you got ___ money for an ice cream? (too/enough)",
+     "answers": [
+      "enough"
+     ]
+    },
+    {
+     "sentence": "My grandpa says the music is ___ loud. (too/enough)",
+     "answers": [
+      "too"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "Your puppy is ___ sweet! (so/such)",
+     "answers": [
+      "so"
+     ]
+    },
+    {
+     "sentence": "You have ___ a lovely garden! (so/such)",
+     "answers": [
+      "such"
+     ]
+    },
+    {
+     "sentence": "Don't walk ___ slowly! (so/such)",
+     "answers": [
+      "so"
+     ]
+    },
+    {
+     "sentence": "They are ___ good friends. (so/such)",
+     "answers": [
+      "such"
+     ]
+    },
+    {
+     "sentence": "It's ___ boring without you. (so/such)",
+     "answers": [
+      "so"
+     ]
+    },
+    {
+     "sentence": "We had ___ fun at the zoo. (so/such)",
+     "answers": [
+      "such"
+     ]
+    }
    ]
   ],
   "mittel": [
@@ -200,14 +495,19 @@
      "answers": [
       "such a nice",
       "such a beautiful",
-      "such a lovely"
+      "such a lovely",
+      "such a wonderful",
+      "such a great",
+      "such a fine"
      ]
     },
     {
      "sentence": "Das Buch ist so spannend! → The book is ___ !",
      "answers": [
       "so exciting",
-      "so thrilling"
+      "so thrilling",
+      "so gripping",
+      "so fascinating"
      ]
     },
     {
@@ -233,7 +533,9 @@
     {
      "sentence": "Es war so laut, dass ich nichts hören konnte. → It was ___ I couldn't hear anything.",
      "answers": [
-      "so loud that"
+      "so loud that",
+      "so loud",
+      "so noisy that"
      ]
     },
     {
@@ -241,7 +543,12 @@
      "answers": [
       "such great",
       "such cool",
-      "such nice"
+      "such nice",
+      "such fantastic",
+      "such amazing",
+      "such lovely",
+      "such wonderful",
+      "such brilliant"
      ]
     },
     {
@@ -256,6 +563,82 @@
       "old enough to"
      ]
     }
+   ],
+   [
+    {
+     "sentence": "I've eaten ___ cake. (too much/too many)",
+     "answers": [
+      "too much"
+     ]
+    },
+    {
+     "sentence": "There are ___ people in this lift. (too much/too many)",
+     "answers": [
+      "too many"
+     ]
+    },
+    {
+     "sentence": "You spend ___ time on your phone. (too much/too many)",
+     "answers": [
+      "too much"
+     ]
+    },
+    {
+     "sentence": "We've got ___ suitcases for this car. (too much/too many)",
+     "answers": [
+      "too many"
+     ]
+    },
+    {
+     "sentence": "She puts ___ milk in her tea. (too much/too many)",
+     "answers": [
+      "too much"
+     ]
+    },
+    {
+     "sentence": "He makes ___ mistakes when he hurries. (too much/too many)",
+     "answers": [
+      "too many"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "The queue was ___ long that we went home. (so/such)",
+     "answers": [
+      "so"
+     ]
+    },
+    {
+     "sentence": "It was ___ a windy day that my hat blew off. (so/such)",
+     "answers": [
+      "such"
+     ]
+    },
+    {
+     "sentence": "She spoke ___ quietly that nobody heard her. (so/such)",
+     "answers": [
+      "so"
+     ]
+    },
+    {
+     "sentence": "They're ___ noisy neighbours that we can't sleep. (so/such)",
+     "answers": [
+      "such"
+     ]
+    },
+    {
+     "sentence": "There were ___ many wasps that we ate indoors. (so/such)",
+     "answers": [
+      "so"
+     ]
+    },
+    {
+     "sentence": "He told ___ a silly joke that everyone groaned. (so/such)",
+     "answers": [
+      "such"
+     ]
+    }
    ]
   ],
   "schwer": [
@@ -263,7 +646,8 @@
     {
      "sentence": "Verbinde mit too … to: The coffee is very hot. I can't drink it. → The coffee is ___ .",
      "answers": [
-      "too hot to drink"
+      "too hot to drink",
+      "too hot for me to drink"
      ]
     },
     {
@@ -275,13 +659,15 @@
     {
      "sentence": "Verbinde mit so … that: It was very cold. We stayed inside. → It was ___ we stayed inside.",
      "answers": [
-      "so cold that"
+      "so cold that",
+      "so cold"
      ]
     },
     {
      "sentence": "Verbinde mit such … that: It was a very good film. We watched it twice. → It was ___ we watched it twice.",
      "answers": [
-      "such a good film that"
+      "such a good film that",
+      "such a good film"
      ]
     },
     {
@@ -293,7 +679,8 @@
     {
      "sentence": "Verbinde mit too: The test was very difficult. Nobody passed it. → The test was ___ for anyone to pass.",
      "answers": [
-      "too difficult"
+      "too difficult",
+      "too hard"
      ]
     }
    ],
@@ -336,44 +723,207 @@
       "quick enough"
      ]
     }
+   ],
+   [
+    {
+     "sentence": "Er ist zu jung zum Wählen. → He is ___ vote.",
+     "answers": [
+      "too young to"
+     ]
+    },
+    {
+     "sentence": "Wir haben nicht genug Stühle. → We haven't got ___ .",
+     "answers": [
+      "enough chairs",
+      "got enough chairs"
+     ]
+    },
+    {
+     "sentence": "Es war so schlechtes Wetter! → It was ___ !",
+     "answers": [
+      "such bad weather",
+      "such awful weather",
+      "such terrible weather",
+      "such horrible weather",
+      "such nasty weather"
+     ]
+    },
+    {
+     "sentence": "Ich habe so viel zu tun. → I've got ___ to do.",
+     "answers": [
+      "so much"
+     ]
+    },
+    {
+     "sentence": "Sie singt nicht gut genug für den Chor. → She doesn't sing ___ for the choir.",
+     "answers": [
+      "well enough"
+     ]
+    },
+    {
+     "sentence": "Er ist ein so netter Mann. → He is ___ man.",
+     "answers": [
+      "such a nice",
+      "such a kind",
+      "such a lovely"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "I've never met ___ helpful people. (so/such)",
+     "answers": [
+      "such"
+     ]
+    },
+    {
+     "sentence": "Why are there ___ few buses on Sundays? (so/such)",
+     "answers": [
+      "so"
+     ]
+    },
+    {
+     "sentence": "It's ___ good advice that I wrote it down. (so/such)",
+     "answers": [
+      "such"
+     ]
+    },
+    {
+     "sentence": "He isn't ___ of a cook to make a soufflé. (too/enough)",
+     "answers": [
+      "enough"
+     ]
+    },
+    {
+     "sentence": "The offer was ___ good to refuse. (too/enough)",
+     "answers": [
+      "too"
+     ]
+    },
+    {
+     "sentence": "We had ___ little time that we skipped lunch. (so/such)",
+     "answers": [
+      "so"
+     ]
+    }
    ]
   ],
   "profi": [
    [
     {
-     "sentence": "Korrigiere: He isn't enough old to drive. → ___",
-     "answers": [
-      "He isn't old enough to drive."
+     "sentence": "The shoes are ___ expensive for me, and I haven't saved ___ money yet.",
+     "blanks": [
+      [
+       "too"
+      ],
+      [
+       "enough"
+      ]
      ]
     },
     {
-     "sentence": "Korrigiere: It was so a nice day. → ___",
-     "answers": [
-      "It was such a nice day."
+     "sentence": "There was ___ much traffic that we didn't arrive early ___ to get good seats.",
+     "blanks": [
+      [
+       "so"
+      ],
+      [
+       "enough"
+      ]
      ]
     },
     {
-     "sentence": "Korrigiere: There were too much people at the party. → ___",
-     "answers": [
-      "There were too many people at the party."
+     "sentence": "It was ___ an exciting book that I was ___ excited to sleep.",
+     "blanks": [
+      [
+       "such"
+      ],
+      [
+       "too"
+      ]
      ]
     },
     {
-     "sentence": "Korrigiere: We haven't got money enough. → ___",
-     "answers": [
-      "We haven't got enough money."
+     "sentence": "He has ___ many hobbies that he never has ___ time for any of them.",
+     "blanks": [
+      [
+       "so"
+      ],
+      [
+       "enough"
+      ]
      ]
     },
     {
-     "sentence": "Korrigiere: The shoes are too much expensive. → ___",
-     "answers": [
-      "The shoes are too expensive."
+     "sentence": "It was ___ lovely weather that it seemed ___ good to be true.",
+     "blanks": [
+      [
+       "such"
+      ],
+      [
+       "too"
+      ]
      ]
     },
     {
-     "sentence": "Korrigiere: She is such clever. → ___",
+     "sentence": "She's ___ good a swimmer for me to beat. I'm just not fast ___.",
+     "blanks": [
+      [
+       "too"
+      ],
+      [
+       "enough"
+      ]
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "It was so difficult a task that nobody volunteered. = It was ___ difficult task that nobody volunteered.",
      "answers": [
-      "She is so clever."
+      "such a"
+     ]
+    },
+    {
+     "sentence": "The case is too heavy for me to carry. = The case is so heavy that I ___ it.",
+     "answers": [
+      "can't carry",
+      "cannot carry",
+      "am not able to carry"
+     ]
+    },
+    {
+     "sentence": "He isn't old enough to drive. = He is ___ young to drive.",
+     "answers": [
+      "too"
+     ]
+    },
+    {
+     "sentence": "The water was so cold that we couldn't swim. = The water wasn't ___ us to swim in.",
+     "answers": [
+      "warm enough for"
+     ]
+    },
+    {
+     "sentence": "She is such a fast runner that nobody can catch her. = She runs ___ fast ___ nobody can catch her.",
+     "blanks": [
+      [
+       "so"
+      ],
+      [
+       "that"
+      ]
+     ]
+    },
+    {
+     "sentence": "There wasn't enough light for reading. = It was ___ dark ___ read.",
+     "blanks": [
+      [
+       "too"
+      ],
+      [
+       "to"
+      ]
      ]
     }
    ]
@@ -497,6 +1047,136 @@
      "correctIndex": 1
     }
    ]
+  },
+  {
+   "title": "Wohin mit enough?",
+   "items": [
+    {
+     "question": "These boots aren't ___ for the snow.",
+     "options": [
+      "warm enough",
+      "enough warm",
+      "too warm enough",
+      "warmly enough"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "Do we have ___ for everyone?",
+     "options": [
+      "plates enough of",
+      "enough of plates",
+      "so enough plates",
+      "enough plates"
+     ],
+     "correctIndex": 3
+    },
+    {
+     "question": "You didn't write ___.",
+     "options": [
+      "enough clearly",
+      "clear enough",
+      "enough clear",
+      "clearly enough"
+     ],
+     "correctIndex": 3
+    },
+    {
+     "question": "He is ___ to know better.",
+     "options": [
+      "enough old",
+      "too old enough",
+      "old enough",
+      "so old enough"
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "There is ___ sugar in my coffee, thank you.",
+     "options": [
+      "too enough",
+      "enough of",
+      "so enough",
+      "enough"
+     ],
+     "correctIndex": 3
+    },
+    {
+     "question": "I wasn't quick ___ to catch the ball.",
+     "options": [
+      "enough",
+      "too",
+      "so",
+      "such"
+     ],
+     "correctIndex": 0
+    }
+   ]
+  },
+  {
+   "title": "so, such oder too?",
+   "items": [
+    {
+     "question": "I've never seen ___ big spider!",
+     "options": [
+      "so",
+      "such",
+      "a such",
+      "such a"
+     ],
+     "correctIndex": 3
+    },
+    {
+     "question": "The exam was ___ easy that I finished early.",
+     "options": [
+      "such",
+      "too",
+      "enough",
+      "so"
+     ],
+     "correctIndex": 3
+    },
+    {
+     "question": "Don't be ___ silly!",
+     "options": [
+      "such",
+      "so",
+      "such a",
+      "too much"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "It's ___ late to phone her now.",
+     "options": [
+      "too",
+      "enough",
+      "such",
+      "so much"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "What a party! I didn't expect ___ good food.",
+     "options": [
+      "such",
+      "so",
+      "such a",
+      "too"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "He talks ___ much.",
+     "options": [
+      "such",
+      "too",
+      "enough",
+      "very too"
+     ],
+     "correctIndex": 1
+    }
+   ]
   }
  ],
  "more": [
@@ -559,7 +1239,7 @@
   {
    "format": "match",
    "title": "Satzhälften verbinden",
-   "subtitle": "Satzhälften verbinden",
+   "subtitle": "Folge und Grenze",
    "instruction": "Verbinde die Satzanfänge mit dem passenden Ende.",
    "pairs": [
     {
@@ -606,7 +1286,7 @@
    "format": "sort",
    "title": "Sortieren",
    "subtitle": "so oder such?",
-   "instruction": "Steht ein Nomen dabei? Dann such, sonst so.",
+   "instruction": "Vor einem Nomen meist such, sonst so. Achtung: vor much und many steht so.",
    "categories": [
     "so",
     "such"
@@ -669,8 +1349,9 @@
      "task": "The bag is very heavy. I can't carry it. (enough)",
      "answers": [
       "The bag isn't light enough to carry.",
-      "The bag is not light enough for me to carry.",
-      "The bag isn't light enough for me to carry."
+      "The bag isn't light enough for me to carry.",
+      "The bag is not light enough for me to carry it.",
+      "The bag isn't light enough for me to carry it."
      ]
     },
     {
@@ -688,45 +1369,49 @@
    "instruction": "Tippe das falsche Wort an und schreibe die Korrektur daneben.",
    "items": [
     {
-     "sentence": "It was so a cold day that we stayed at home.",
-     "wrong": 2,
-     "answers": [
-      "such"
-     ]
-    },
-    {
-     "sentence": "He is enough old to drive a car.",
-     "wrong": 2,
+     "sentence": "My brother is enough old to stay at home alone.",
+     "wrong": [
+      3,
+      4
+     ],
      "answers": [
       "old enough"
      ]
     },
     {
-     "sentence": "The soup is so hot to eat.",
+     "sentence": "We couldn't sleep because it was such noisy.",
+     "wrong": 6,
+     "answers": [
+      "so",
+      "too"
+     ]
+    },
+    {
+     "sentence": "I've got so many homework this week.",
      "wrong": 3,
+     "answers": [
+      "much"
+     ]
+    },
+    {
+     "sentence": "The top shelf is so high for me to reach.",
+     "wrong": 4,
      "answers": [
       "too"
      ]
     },
     {
-     "sentence": "She was such tired that she fell asleep.",
+     "sentence": "He's got such nice voice.",
      "wrong": 2,
      "answers": [
-      "so"
+      "such a"
      ]
     },
     {
-     "sentence": "We don't have too chairs for everybody.",
-     "wrong": 3,
+     "sentence": "Is there too bread for breakfast?",
+     "wrong": 2,
      "answers": [
       "enough"
-     ]
-    },
-    {
-     "sentence": "They are so nice people.",
-     "wrong": 2,
-     "answers": [
-      "such"
      ]
     }
    ]
@@ -737,12 +1422,111 @@
    "subtitle": "Sätze mit so, such, too",
    "instruction": "Bring die Wörter in die richtige Reihenfolge.",
    "items": [
-    "the box was too heavy for me to carry",
-    "he is old enough to vote",
-    "it was such a good film that we saw it twice",
-    "she ran so fast that nobody could catch her",
-    "there aren't enough chairs for everybody"
+    "The box was too heavy for me to carry.",
+    "He is old enough to vote.",
+    "It was such a good film that we saw it twice.",
+    "She ran so fast that nobody could catch her.",
+    "There aren't enough chairs for everybody."
+   ]
+  },
+  {
+   "format": "free",
+   "title": "Übersetzen",
+   "subtitle": "Deutsch → Englisch",
+   "instruction": "Übersetze ins Englische.",
+   "items": [
+    {
+     "task": "Die Suppe ist zu heiß.",
+     "answers": [
+      "The soup is too hot."
+     ]
+    },
+    {
+     "task": "Ich bin nicht groß genug.",
+     "answers": [
+      "I'm not tall enough.",
+      "I am not big enough."
+     ]
+    },
+    {
+     "task": "Wir haben genug Zeit.",
+     "answers": [
+      "We have enough time.",
+      "We've got enough time."
+     ]
+    },
+    {
+     "task": "Es war so ein langweiliger Film.",
+     "answers": [
+      "It was such a boring film.",
+      "That was such a boring film.",
+      "It was such a boring movie."
+     ]
+    },
+    {
+     "task": "Er hat zu viele Bücher.",
+     "answers": [
+      "He has too many books.",
+      "He has got too many books."
+     ]
+    }
+   ]
+  },
+  {
+   "format": "match",
+   "title": "Satzhälften verbinden",
+   "subtitle": "Was passt zusammen?",
+   "instruction": "Verbinde die Satzanfänge mit dem passenden Ende.",
+   "pairs": [
+    {
+     "left": "I'm not strong enough",
+     "right": "to open this jar."
+    },
+    {
+     "left": "The nights were so hot",
+     "right": "that we slept on the balcony."
+    },
+    {
+     "left": "It's such a small village",
+     "right": "that everybody knows everybody."
+    },
+    {
+     "left": "We've got too much luggage",
+     "right": "for one taxi."
+    },
+    {
+     "left": "She's too shy",
+     "right": "to sing in front of people."
+    },
+    {
+     "left": "Do you earn enough",
+     "right": "to live on?"
+    }
    ]
   }
- ]
+ ],
+ "exerciseTitles": {
+  "leicht": [
+   "",
+   "",
+   "too oder enough?",
+   "so oder such?"
+  ],
+  "mittel": [
+   "",
+   "",
+   "too much oder too many?",
+   "so … that, such … that"
+  ],
+  "schwer": [
+   "",
+   "",
+   "Deutsch im Kopf",
+   "Feinheiten"
+  ],
+  "profi": [
+   "",
+   "Schwere Fälle"
+  ]
+ }
 }

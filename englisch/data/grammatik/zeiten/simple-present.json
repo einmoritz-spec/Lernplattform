@@ -49,26 +49,26 @@
     ]
    },
    {
-    "title": "A school day",
-    "text": "I ___ (get) up at half past six. My brother ___ (get) up later. We ___ (have) breakfast together. Then I ___ (take) the bus, but my brother ___ (walk) to school. Lessons ___ (start) at eight.",
+    "title": "Helping at the animal shelter",
+    "text": "On Saturdays, Nina ___ (help) at an animal shelter. She ___ (feed) the rabbits and ___ (brush) the old dog, Bruno. Bruno ___ (love) her. Two boys from her class ___ (work) there too. They ___ (clean) the cages.",
     "blanks": [
      [
-      "get"
+      "helps"
      ],
      [
-      "gets"
+      "feeds"
      ],
      [
-      "have"
+      "brushes"
      ],
      [
-      "take"
+      "loves"
      ],
      [
-      "walks"
+      "work"
      ],
      [
-      "start"
+      "clean"
      ]
     ]
    }
@@ -94,7 +94,7 @@
    },
    {
     "title": "Hobbies",
-    "text": "My friend Mia ___ (play) handball twice a week. Her team ___ (train) on Tuesdays and Thursdays. ___ you ___ (play) a sport? I ___ (not) like team sports, so I ___ (go) swimming. My dad sometimes ___ (come) with me.",
+    "text": "My friend Mia ___ (play) handball twice a week. Her team ___ (train) on Tuesdays and Thursdays. ___ you ___ (play) a sport? I ___ (not / like) team sports, so I ___ (go) swimming. My dad sometimes ___ (come) with me.",
     "blanks": [
      [
       "plays"
@@ -109,8 +109,8 @@
       "play"
      ],
      [
-      "don't",
-      "do not"
+      "don't like",
+      "do not like"
      ],
      [
       "go"
@@ -172,7 +172,7 @@
    },
    {
     "title": "Life on a farm",
-    "text": "Farmer Jones ___ (get) up before the sun ___ (rise). He ___ (feed) the cows and ___ (check) the fences. His wife ___ (not) work on the farm – she ___ (run) a small café in the village. The children ___ (help) at weekends, but they ___ (not) ___ (enjoy) it much.",
+    "text": "Farmer Jones ___ (get) up before the sun ___ (rise). He ___ (feed) the cows and ___ (check) the fences. His wife ___ (not / work) on the farm – she ___ (run) a small café in the village. The children ___ (help) at weekends, but they ___ (not / enjoy) it much.",
     "blanks": [
      [
       "gets"
@@ -187,8 +187,8 @@
       "checks"
      ],
      [
-      "doesn't",
-      "does not"
+      "doesn't work",
+      "does not work"
      ],
      [
       "runs"
@@ -197,11 +197,8 @@
       "help"
      ],
      [
-      "don't",
-      "do not"
-     ],
-     [
-      "enjoy"
+      "don't enjoy",
+      "do not enjoy"
      ]
     ]
    },
@@ -226,6 +223,56 @@
      ],
      [
       "knows"
+     ]
+    ]
+   }
+  ],
+  "profi": [
+   {
+    "title": "How a recycled bottle gets a second life",
+    "text": "Recycling a plastic bottle ___ (sound) simple, but the process ___ (involve) several stages. First, a lorry ___ (collect) the bottles and ___ (take) them to a sorting centre. There, machines ___ (separate) the different kinds of plastic, because each type ___ (melt) at a different temperature. Next, workers ___ (remove) anything that ___ (not / belong) there. The factory then ___ (chop) the bottles into tiny flakes and ___ (wash) them thoroughly. Why ___ (not / every country / do) this? Mainly because new plastic often ___ (cost) less than recycled material, a fact that ___ (worry) many environmental scientists.",
+    "blanks": [
+     [
+      "sounds"
+     ],
+     [
+      "involves"
+     ],
+     [
+      "collects"
+     ],
+     [
+      "takes"
+     ],
+     [
+      "separate"
+     ],
+     [
+      "melts"
+     ],
+     [
+      "remove"
+     ],
+     [
+      "doesn't belong",
+      "does not belong"
+     ],
+     [
+      "chops"
+     ],
+     [
+      "washes"
+     ],
+     [
+      "doesn't every country do",
+      "does not every country do",
+      "does every country not do"
+     ],
+     [
+      "costs"
+     ],
+     [
+      "worries"
      ]
     ]
    }
@@ -355,9 +402,9 @@
      ]
     },
     {
-     "sentence": "Our teacher ___ (speak) three languages.",
+     "sentence": "My aunt ___ (keep) rabbits.",
      "answers": [
-      "speaks"
+      "keeps"
      ]
     },
     {
@@ -367,9 +414,9 @@
      ]
     },
     {
-     "sentence": "The shop ___ (open) at nine o'clock.",
+     "sentence": "Our neighbour ___ (grow) tomatoes.",
      "answers": [
-      "opens"
+      "grows"
      ]
     }
    ],
@@ -491,10 +538,10 @@
      ]
     },
     {
-     "sentence": "The museum ___ (not / open) on Mondays.",
+     "sentence": "This café ___ (not / accept) credit cards.",
      "answers": [
-      "doesn't open",
-      "does not open"
+      "doesn't accept",
+      "does not accept"
      ]
     }
    ],
@@ -506,14 +553,14 @@
      ]
     },
     {
-     "sentence": "My sister ___ (not / eat) meat.",
+     "sentence": "Vegetarians ___ (not / eat) meat.",
      "answers": [
-      "doesn't eat",
-      "does not eat"
+      "don't eat",
+      "do not eat"
      ]
     },
     {
-     "sentence": "___ your brother play tennis?",
+     "sentence": "___ your hamster sleep during the day?",
      "answers": [
       "does"
      ]
@@ -768,10 +815,9 @@
      ]
     },
     {
-     "sentence": "The Earth ___ (not / stand) still.",
+     "sentence": "The human brain never completely ___ (switch) off.",
      "answers": [
-      "doesn't stand",
-      "does not stand"
+      "switches"
      ]
     },
     {
@@ -781,9 +827,9 @@
      ]
     },
     {
-     "sentence": "My uncle rarely ___ (complain) about anything.",
+     "sentence": "A healthy adult ___ (breathe) about twelve to twenty times a minute.",
      "answers": [
-      "complains"
+      "breathes"
      ]
     }
    ],
@@ -840,10 +886,10 @@
      ]
     },
     {
-     "sentence": "The museum ___ (not / open) on Mondays.",
+     "sentence": "The night ferry ___ (not / sail) on Sundays.",
      "answers": [
-      "doesn't open",
-      "does not open"
+      "doesn't sail",
+      "does not sail"
      ]
     },
     {
@@ -866,15 +912,15 @@
    ],
    [
     {
-     "sentence": "Water ___ (boil) at 100 degrees.",
+     "sentence": "A year on Mars ___ (last) almost twice as long as a year on Earth.",
      "answers": [
-      "boils"
+      "lasts"
      ]
     },
     {
-     "sentence": "The sun ___ (rise) in the east.",
+     "sentence": "Oil ___ (float) on water.",
      "answers": [
-      "rises"
+      "floats"
      ]
     },
     {
@@ -884,9 +930,9 @@
      ]
     },
     {
-     "sentence": "The moon ___ (go) round the earth.",
+     "sentence": "A magnet ___ (attract) iron.",
      "answers": [
-      "goes"
+      "attracts"
      ]
     },
     {
@@ -1073,13 +1119,14 @@
      ]
     },
     {
-     "sentence": "Physics ___ (seem) hard, but Tom ___ (enjoy) it.",
+     "sentence": "The committee's report ___ (suggest) that most teenagers ___ (not / get) enough sleep.",
      "blanks": [
       [
-       "seems"
+       "suggests"
       ],
       [
-       "enjoys"
+       "don't get",
+       "do not get"
       ]
      ]
     }
@@ -1092,7 +1139,8 @@
        "cooks"
       ],
       [
-       "does"
+       "does",
+       "cooks"
       ]
      ]
     },
@@ -1181,11 +1229,11 @@
    "title": "Runde 1",
    "items": [
     {
-     "question": "She ___ to school every day.",
+     "question": "Our dog ___ under the kitchen table at dinner time.",
      "options": [
-      "walk",
-      "walks",
-      "walking"
+      "sit",
+      "sits",
+      "sitting"
      ],
      "correctIndex": 1
     },
@@ -1199,20 +1247,21 @@
      "correctIndex": 0
     },
     {
-     "question": "He ___ football on Sundays.",
+     "question": "My uncle ___ buses in Manchester.",
      "options": [
-      "play",
-      "plays",
-      "playing"
+      "drive",
+      "drives",
+      "driving",
+      "is drive"
      ],
      "correctIndex": 1
     },
     {
-     "question": "My parents ___ in London.",
+     "question": "Giraffes ___ leaves from tall trees.",
      "options": [
-      "live",
-      "lives",
-      "living"
+      "eat",
+      "eats",
+      "eating"
      ],
      "correctIndex": 0
     },
@@ -1235,7 +1284,7 @@
      "correctIndex": 1
     },
     {
-     "question": "___ she speak German?",
+     "question": "___ your new teacher give a lot of homework?",
      "options": [
       "Do",
       "Does",
@@ -1258,7 +1307,7 @@
      "correctIndex": 0
     },
     {
-     "question": "The shop ___ at six.",
+     "question": "The library ___ its doors at five.",
      "options": [
       "close",
       "closes",
@@ -1267,25 +1316,25 @@
      "correctIndex": 1
     },
     {
-     "question": "I ___ tea every morning.",
+     "question": "I ___ my bike to judo practice.",
      "options": [
-      "drink",
-      "drinks",
-      "drinking"
+      "ride",
+      "rides",
+      "riding"
      ],
      "correctIndex": 0
     },
     {
-     "question": "He ___ to the gym twice a week.",
+     "question": "My cousin ___ comics in her free time.",
      "options": [
-      "go",
-      "goes",
-      "going"
+      "draw",
+      "draws",
+      "drawing"
      ],
      "correctIndex": 1
     },
     {
-     "question": "___ they like pizza?",
+     "question": "___ your grandparents have a garden?",
      "options": [
       "Do",
       "Does",
@@ -1294,13 +1343,14 @@
      "correctIndex": 0
     },
     {
-     "question": "She ___ three languages.",
+     "question": "Mr Khan ___ four classes on Tuesdays.",
      "options": [
-      "speak",
-      "speaks",
-      "speaking"
+      "teach",
+      "teachs",
+      "teaches",
+      "teaching"
      ],
-     "correctIndex": 1
+     "correctIndex": 2
     },
     {
      "question": "We ___ our homework every day.",
@@ -1335,13 +1385,14 @@
      "correctIndex": 0
     },
     {
-     "question": "He ___ late for school.",
+     "question": "He ___ for school.",
      "options": [
-      "always is",
-      "is always",
-      "always be"
+      "is always late",
+      "always be late",
+      "always late is",
+      "is late always"
      ],
-     "correctIndex": 1
+     "correctIndex": 0
     },
     {
      "question": "___ your brother play the guitar?",
@@ -1362,11 +1413,12 @@
      "correctIndex": 0
     },
     {
-     "question": "The baby ___ a lot at night.",
+     "question": "My little brother ___ to tidy up every single time.",
      "options": [
-      "crys",
-      "cries",
-      "cry"
+      "trys",
+      "tries",
+      "try",
+      "trying"
      ],
      "correctIndex": 1
     }
@@ -1376,11 +1428,12 @@
    "title": "Verneinung und Fragen",
    "items": [
     {
-     "question": "Tim ___ like spinach.",
+     "question": "Amir ___ mushrooms on his pizza.",
      "options": [
-      "don't",
-      "doesn't",
-      "isn't"
+      "don't want",
+      "doesn't want",
+      "isn't want",
+      "doesn't wants"
      ],
      "correctIndex": 1
     },
@@ -1421,7 +1474,7 @@
      "correctIndex": 1
     },
     {
-     "question": "Where ___ your dad work?",
+     "question": "Where ___ the number 12 bus stop?",
      "options": [
       "do",
       "does",
@@ -1498,8 +1551,8 @@
    "instruction": "Bring die Wörter in die richtige Reihenfolge.",
    "items": [
     "My brother plays football every Saturday.",
-    "Does your sister like pizza?",
-    "We never watch TV in the morning.",
+    "My friends play basketball after school.",
+    "We never wear shoes in the house.",
     "The shop opens at nine o'clock.",
     "He doesn't go to school by bus."
    ]
@@ -1522,9 +1575,9 @@
      ]
     },
     {
-     "task": "he/she/it: I watch TV every evening. (my dad)",
+     "task": "he/she/it: I carry my schoolbag upstairs. (Ben)",
      "answers": [
-      "My dad watches TV every evening."
+      "Ben carries his schoolbag upstairs."
      ]
     },
     {
@@ -1571,15 +1624,16 @@
      ]
     },
     {
-     "task": "He always is late.",
+     "task": "My grandpa reads every morning the newspaper.",
      "answers": [
-      "He is always late."
+      "My grandpa reads the newspaper every morning.",
+      "Every morning my grandpa reads the newspaper."
      ]
     },
     {
-     "task": "Does she plays tennis?",
+     "task": "Does your friends play chess?",
      "answers": [
-      "Does she play tennis?"
+      "Do your friends play chess?"
      ]
     },
     {
@@ -1671,16 +1725,16 @@
    "instruction": "In jedem Satz steckt ein Fehler. Schreibe den Satz richtig.",
    "items": [
     {
-     "task": "She play football every day.",
+     "task": "The children plays in the yard at break.",
      "answers": [
-      "She plays football every day."
+      "The children play in the yard at break.",
+      "At break the children play in the yard."
      ]
     },
     {
-     "task": "He don't like milk.",
+     "task": "Everybody know the answer.",
      "answers": [
-      "He doesn't like milk.",
-      "He does not like milk."
+      "Everybody knows the answer."
      ]
     },
     {
@@ -1690,9 +1744,9 @@
      ]
     },
     {
-     "task": "My brother watchs TV a lot.",
+     "task": "Peter haves a new bike.",
      "answers": [
-      "My brother watches TV a lot."
+      "Peter has a new bike."
      ]
     },
     {
@@ -1715,9 +1769,9 @@
      ]
     },
     {
-     "task": "The baby crys every night.",
+     "task": "My brother isn't like spiders.",
      "answers": [
-      "The baby cries every night."
+      "My brother doesn't like spiders."
      ]
     }
    ]
@@ -1729,7 +1783,7 @@
    "instruction": "Bring die Wörter in die richtige Reihenfolge.",
    "items": [
     "The next bus leaves at ten past four.",
-    "The museum doesn't open on Mondays.",
+    "The sports centre doesn't open before nine.",
     "When does the concert start tonight?",
     "The swimming pool closes at eight in winter.",
     "Our train arrives in Berlin at half past six."
@@ -1741,7 +1795,7 @@
    "subtitle": "Fakten über die Natur",
    "instruction": "Bring die Wörter in die richtige Reihenfolge.",
    "items": [
-    "Water freezes at zero degrees.",
+    "Snow melts in the warm spring sun.",
     "The sun rises in the east.",
     "Most cats don't like cold water.",
     "Penguins live in the Southern Hemisphere.",
@@ -1769,13 +1823,16 @@
     {
      "task": "Mit often: Do you visit your cousins?",
      "answers": [
-      "Do you often visit your cousins?"
+      "Do you often visit your cousins?",
+      "Do you visit your cousins often?"
      ]
     },
     {
      "task": "Mit usually: The bus is full in the morning.",
      "answers": [
-      "The bus is usually full in the morning."
+      "The bus is usually full in the morning.",
+      "Usually the bus is full in the morning.",
+      "Usually, the bus is full in the morning."
      ]
     },
     {

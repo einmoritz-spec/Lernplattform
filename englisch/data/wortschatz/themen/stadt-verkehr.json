@@ -15,7 +15,7 @@
   {
    "en": "crossroads",
    "de": "Kreuzung",
-   "example": "Go straight on at the [crossroads]."
+   "example": "Two roads cross each other at the [crossroads]."
   },
   {
    "en": "pavement",
@@ -78,14 +78,14 @@
    "example": "The [town hall] is in the market square."
   },
   {
-   "en": "sights",
-   "de": "Sehenswürdigkeiten",
-   "example": "We saw all the [sights] in one day."
+   "en": "bridge",
+   "de": "Brücke",
+   "example": "We walked across the [bridge] to the other side of the river."
   },
   {
-   "en": "neighbourhood",
-   "de": "Viertel, Nachbarschaft",
-   "example": "I live in a quiet [neighbourhood]."
+   "en": "suburb",
+   "de": "Vorort",
+   "example": "They live in a [suburb] and take the train into the city centre."
   },
   {
    "en": "rush hour",
@@ -141,6 +141,56 @@
    "en": "corner",
    "de": "Ecke",
    "example": "There's a shop on the [corner]."
+  },
+  {
+   "en": "library",
+   "de": "Bücherei, Bibliothek",
+   "example": "You can borrow books for free at the [library]."
+  },
+  {
+   "en": "post office",
+   "de": "Postamt",
+   "example": "I need to buy stamps at the [post office]."
+  },
+  {
+   "en": "department store",
+   "de": "Kaufhaus",
+   "example": "The [department store] sells clothes, toys and furniture on five floors."
+  },
+  {
+   "en": "fire station",
+   "de": "Feuerwache",
+   "example": "The fire engines are waiting at the [fire station]."
+  },
+  {
+   "en": "church",
+   "de": "Kirche",
+   "example": "The old [church] has a very high tower."
+  },
+  {
+   "en": "car park",
+   "de": "Parkplatz, Parkhaus",
+   "example": "Dad left the car in the [car park] behind the supermarket."
+  },
+  {
+   "en": "to cross",
+   "de": "überqueren",
+   "example": "Look both ways before you [cross] the road."
+  },
+  {
+   "en": "to turn right",
+   "de": "rechts abbiegen",
+   "example": "Don't go left – you have to [turn right] here."
+  },
+  {
+   "en": "straight on",
+   "de": "geradeaus",
+   "example": "Don't turn – just go [straight on] until you see the station."
+  },
+  {
+   "en": "single ticket",
+   "de": "Einzelfahrkarte (nur Hinfahrt)",
+   "example": "I'm not coming back today, so a [single ticket] is enough."
   }
  ]
 }

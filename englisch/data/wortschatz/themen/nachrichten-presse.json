@@ -10,7 +10,7 @@
   {
    "en": "headline",
    "de": "Schlagzeile",
-   "example": "The [headline] was shocking."
+   "example": "The [headline] on the front page was printed in huge letters."
   },
   {
    "en": "article",
@@ -33,9 +33,9 @@
    "example": "The Guardian is a [quality paper]."
   },
   {
-   "en": "journalist",
-   "de": "Journalist(in)",
-   "example": "The [journalist] interviewed the minister."
+   "en": "the press",
+   "de": "die Presse",
+   "example": "The minister refused to speak to [the press]."
   },
   {
    "en": "reporter",
@@ -88,9 +88,9 @@
    "example": "The magazine has a million [readers]."
   },
   {
-   "en": "comment / opinion piece",
-   "de": "Kommentar",
-   "example": "In his [opinion piece], he criticises the plan."
+   "en": "opinion piece",
+   "de": "Meinungsartikel, Kommentar",
+   "example": "In his [opinion piece], he criticises the government's plan."
   },
   {
    "en": "to fact-check",
@@ -101,6 +101,91 @@
    "en": "clickbait",
    "de": "Klickköder",
    "example": "That headline is just [clickbait]."
+  },
+  {
+   "en": "the media",
+   "de": "die Medien",
+   "example": "[The media] have been talking about the scandal all week."
+  },
+  {
+   "en": "front page",
+   "de": "Titelseite",
+   "example": "The story was on the [front page] of every newspaper."
+  },
+  {
+   "en": "current affairs",
+   "de": "aktuelles Zeitgeschehen",
+   "example": "She follows [current affairs] and knows what's going on in politics."
+  },
+  {
+   "en": "correspondent",
+   "de": "Korrespondent(in)",
+   "example": "Our [correspondent] in Washington has the latest news."
+  },
+  {
+   "en": "to broadcast",
+   "de": "senden, ausstrahlen",
+   "example": "The BBC will [broadcast] the speech live at eight o'clock."
+  },
+  {
+   "en": "live coverage",
+   "de": "Liveberichterstattung",
+   "example": "There's [live coverage] of the election on TV tonight."
+  },
+  {
+   "en": "exclusive",
+   "de": "Exklusivbericht",
+   "example": "The magazine paid a lot of money for an [exclusive] about the royal wedding."
+  },
+  {
+   "en": "statement",
+   "de": "öffentliche Erklärung",
+   "example": "The company issued a [statement] to explain what had happened."
+  },
+  {
+   "en": "press conference",
+   "de": "Pressekonferenz",
+   "example": "The coach answered questions at the [press conference]."
+  },
+  {
+   "en": "scandal",
+   "de": "Skandal",
+   "example": "The [scandal] forced the minister to resign."
+  },
+  {
+   "en": "rumour",
+   "de": "Gerücht",
+   "example": "It's only a [rumour], nobody knows if it's true."
+  },
+  {
+   "en": "to announce",
+   "de": "bekannt geben",
+   "example": "The school will [announce] the winners on Friday."
+  },
+  {
+   "en": "subscription",
+   "de": "Abonnement",
+   "example": "My parents have a [subscription] to a weekly magazine."
+  },
+  {
+   "en": "the latest",
+   "de": "das Neueste, die neuesten Nachrichten",
+   "example": "Have you heard [the latest] about the strike?"
+  },
+  {
+   "en": "eyewitness",
+   "de": "Augenzeuge, Augenzeugin",
+   "example": "An [eyewitness] described what happened to the reporter."
+  },
+  {
+   "en": "accurate",
+   "de": "korrekt, genau",
+   "example": "The report wasn't [accurate]: several numbers were wrong."
+  },
+  {
+   "en": "reliability",
+   "de": "Verlässlichkeit",
+   "example": "Readers have doubts about the [reliability] of the website."
   }
  ]
 }

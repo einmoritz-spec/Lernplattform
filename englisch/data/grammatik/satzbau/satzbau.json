@@ -22,7 +22,50 @@
       "How"
      ],
      [
+      "What",
+      "Which"
+     ]
+    ]
+   },
+   {
+    "title": "At the Pet Shop",
+    "text": "___ you got any rabbits? — Yes, we have. ___ much are they? — Twelve pounds each. ___ they like carrots? — They love them! ___ this one a boy or a girl? — A girl. ___ is her name? — She hasn't got one yet.",
+    "blanks": [
+     [
+      "Have"
+     ],
+     [
+      "How"
+     ],
+     [
+      "Do"
+     ],
+     [
+      "Is"
+     ],
+     [
       "What"
+     ]
+    ]
+   },
+   {
+    "title": "A Call from the School Trip",
+    "text": "Hi, Gran! ___ are you? — Fine, thank you. ___ are you ringing from? — From the youth hostel. ___ you having fun? — Yes, lots! ___ the food good? — Not really. ___ are you coming home? — On Friday.",
+    "blanks": [
+     [
+      "How"
+     ],
+     [
+      "Where"
+     ],
+     [
+      "Are"
+     ],
+     [
+      "Is"
+     ],
+     [
+      "When"
      ]
     ]
    }
@@ -46,6 +89,53 @@
      ],
      [
       "How many"
+     ]
+    ]
+   },
+   {
+    "title": "Lost Property",
+    "text": "___ coat is this? — I think it's Sam's. ___ did you find it? — Behind the sports hall. ___ has it been there? — Since Monday, I think. ___ is in the pocket? — A key. ___ didn't Sam ask about it? — Because he's got two coats.",
+    "blanks": [
+     [
+      "Whose"
+     ],
+     [
+      "Where"
+     ],
+     [
+      "How long"
+     ],
+     [
+      "What"
+     ],
+     [
+      "Why"
+     ]
+    ]
+   },
+   {
+    "title": "A New Hobby",
+    "text": "___ did you start climbing? — Last spring. ___ got you interested? — My neighbour. ___ do you go? — Twice a week. ___ do you go with? — With her. ___ it difficult at first? — Yes, very. ___ you ever been scared? — Only once.",
+    "blanks": [
+     [
+      "When"
+     ],
+     [
+      "Who"
+     ],
+     [
+      "How often"
+     ],
+     [
+      "Who",
+      "Whom"
+     ],
+     [
+      "Was",
+      "Is"
+     ],
+     [
+      "Have"
      ]
     ]
    }
@@ -74,6 +164,99 @@
       "Why"
      ]
     ]
+   },
+   {
+    "title": "Planning a Museum Visit",
+    "text": "Hi Ravi! What time ___ the museum ___ (open) tomorrow? And how much ___ a ticket ___ (cost)? ___ you ___ (be) there before? I ___ (not/know) which bus ___ (go) there. And who else ___ (come) with us?",
+    "blanks": [
+     [
+      "does"
+     ],
+     [
+      "open"
+     ],
+     [
+      "does"
+     ],
+     [
+      "cost"
+     ],
+     [
+      "Have"
+     ],
+     [
+      "been"
+     ],
+     [
+      "don't know",
+      "do not know"
+     ],
+     [
+      "goes"
+     ],
+     [
+      "is coming",
+      "comes",
+      "is going to come",
+      "will come"
+     ]
+    ]
+   },
+   {
+    "title": "Questions for an Astronaut",
+    "text": "___ does it feel to float? — A bit like swimming without water. ___ do you sleep? — In a sleeping bag that is fixed to the wall. ___ can't you eat crumbly biscuits? — Because the crumbs float into the machines. ___ times a day does the space station go round the Earth? — About sixteen. ___ takes the rubbish away? — A cargo ship. It burns up on the way down.",
+    "blanks": [
+     [
+      "How"
+     ],
+     [
+      "Where",
+      "How"
+     ],
+     [
+      "Why"
+     ],
+     [
+      "How many"
+     ],
+     [
+      "Who",
+      "What"
+     ]
+    ]
+   }
+  ],
+  "profi": [
+   {
+    "title": "The Inspector's Questions",
+    "text": "Mrs Hill, what ___ you ___ (do) when you ___ (hear) the noise? — I was reading. — And who ___ (open) the door? — My husband did. — ___ he ___ (see) anyone? — No. — Do you know why the dog ___ (not/bark)? — No idea. — Can you tell me where your husband ___ (be) now?",
+    "blanks": [
+     [
+      "were"
+     ],
+     [
+      "doing"
+     ],
+     [
+      "heard"
+     ],
+     [
+      "opened"
+     ],
+     [
+      "Did"
+     ],
+     [
+      "see"
+     ],
+     [
+      "didn't bark",
+      "did not bark"
+     ],
+     [
+      "is"
+     ]
+    ]
    }
   ]
  },
@@ -87,7 +270,7 @@
      ]
     },
     {
-     "sentence": "___ they live in London?",
+     "sentence": "___ your cousins live on a farm?",
      "answers": [
       "do"
      ]
@@ -105,7 +288,7 @@
      ]
     },
     {
-     "sentence": "___ it rain a lot here?",
+     "sentence": "___ this bus stop at the swimming pool?",
      "answers": [
       "does"
      ]
@@ -119,7 +302,7 @@
      ]
     },
     {
-     "sentence": "___ she speak Spanish?",
+     "sentence": "___ your grandma bake cakes at the weekend?",
      "answers": [
       "does"
      ]
@@ -131,7 +314,7 @@
      ]
     },
     {
-     "sentence": "___ he like football?",
+     "sentence": "___ your little brother collect stickers?",
      "answers": [
       "does"
      ]
@@ -151,7 +334,7 @@
      ]
     },
     {
-     "sentence": "___ it usually rain here?",
+     "sentence": "___ your hamster sleep all day?",
      "answers": [
       "does"
      ]
@@ -172,6 +355,82 @@
      "sentence": "___ we start at nine?",
      "answers": [
       "do"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "___ your hamster asleep?",
+     "answers": [
+      "is"
+     ]
+    },
+    {
+     "sentence": "___ I in the right room?",
+     "answers": [
+      "am"
+     ]
+    },
+    {
+     "sentence": "___ your brother like carrots?",
+     "answers": [
+      "does"
+     ]
+    },
+    {
+     "sentence": "___ you and Mia in the same class?",
+     "answers": [
+      "are"
+     ]
+    },
+    {
+     "sentence": "___ the twins walk to school?",
+     "answers": [
+      "do"
+     ]
+    },
+    {
+     "sentence": "___ this your rucksack?",
+     "answers": [
+      "is"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "___ you see the match yesterday?",
+     "answers": [
+      "did"
+     ]
+    },
+    {
+     "sentence": "___ the maths test difficult?",
+     "answers": [
+      "was"
+     ]
+    },
+    {
+     "sentence": "___ your grandparents at the party?",
+     "answers": [
+      "were"
+     ]
+    },
+    {
+     "sentence": "___ the dog eat your sandwich?",
+     "answers": [
+      "did"
+     ]
+    },
+    {
+     "sentence": "___ it cold in Scotland last week?",
+     "answers": [
+      "was"
+     ]
+    },
+    {
+     "sentence": "___ you at home last night?",
+     "answers": [
+      "were"
      ]
     }
    ]
@@ -211,9 +470,9 @@
    ],
    [
     {
-     "sentence": "___ is your best friend? (Person erfragen)",
+     "sentence": "___ is your new hamster called? (Name erfragen)",
      "answers": [
-      "who"
+      "what"
      ]
     },
     {
@@ -229,13 +488,13 @@
      ]
     },
     {
-     "sentence": "___ is that boy? (Person)",
+     "sentence": "___ can I put my wet shoes? (Ort)",
      "answers": [
-      "who"
+      "where"
      ]
     },
     {
-     "sentence": "___ do you need for the trip? (Sache)",
+     "sentence": "___ colour is your new rucksack? (Farbe)",
      "answers": [
       "what"
      ]
@@ -249,19 +508,19 @@
      ]
     },
     {
-     "sentence": "___ did you meet him? (Ort)",
+     "sentence": "___ did you hide the chocolate? (Ort)",
      "answers": [
       "where"
      ]
     },
     {
-     "sentence": "___ is the meeting? (Zeit)",
+     "sentence": "___ do the summer holidays begin? (Zeit)",
      "answers": [
       "when"
      ]
     },
     {
-     "sentence": "___ is your favourite teacher? (Person)",
+     "sentence": "___ wants to walk the dog with me? (Person)",
      "answers": [
       "who"
      ]
@@ -270,6 +529,114 @@
      "sentence": "___ much does it cost? (Preis)",
      "answers": [
       "how"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "___ is your rabbit's name? — Flopsy.",
+     "answers": [
+      "what"
+     ]
+    },
+    {
+     "sentence": "___ is my PE kit? — Under your bed.",
+     "answers": [
+      "where"
+     ]
+    },
+    {
+     "sentence": "___ does the library close? — At five o'clock.",
+     "answers": [
+      "when",
+      "what time"
+     ]
+    },
+    {
+     "sentence": "___ sits next to you in art? — Ben does.",
+     "answers": [
+      "who"
+     ]
+    },
+    {
+     "sentence": "___ are you laughing? — Because the joke is so silly.",
+     "answers": [
+      "why"
+     ]
+    },
+    {
+     "sentence": "___ is your grandad? — He's seventy.",
+     "answers": [
+      "how old"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "___ ___ your cousin live? — In Leeds.",
+     "blanks": [
+      [
+       "where"
+      ],
+      [
+       "does"
+      ]
+     ]
+    },
+    {
+     "sentence": "___ ___ you get up on school days? — At half past six.",
+     "blanks": [
+      [
+       "when",
+       "what time"
+      ],
+      [
+       "do"
+      ]
+     ]
+    },
+    {
+     "sentence": "___ ___ your sisters like for breakfast? — Porridge.",
+     "blanks": [
+      [
+       "what"
+      ],
+      [
+       "do"
+      ]
+     ]
+    },
+    {
+     "sentence": "___ ___ Mum go yesterday? — To the dentist.",
+     "blanks": [
+      [
+       "where"
+      ],
+      [
+       "did"
+      ]
+     ]
+    },
+    {
+     "sentence": "___ ___ you crying? — Because I've lost my ring.",
+     "blanks": [
+      [
+       "why"
+      ],
+      [
+       "are"
+      ]
+     ]
+    },
+    {
+     "sentence": "___ ___ you doing at the moment? — I'm drawing a dragon.",
+     "blanks": [
+      [
+       "what"
+      ],
+      [
+       "are"
+      ]
      ]
     }
    ]
@@ -309,25 +676,25 @@
    ],
    [
     {
-     "sentence": "___ have you lived here? — Since 2015.",
+     "sentence": "___ does the journey to your aunt's house take? — Two hours.",
      "answers": [
       "how long"
      ]
     },
     {
-     "sentence": "___ didn't you come to the party? — I was ill.",
+     "sentence": "___ are you wearing two jumpers? — Because the heating is broken.",
      "answers": [
       "why"
      ]
     },
     {
-     "sentence": "___ do you usually travel to school? — On foot.",
+     "sentence": "___ do you spell your surname? — S-C-H-U-L-Z.",
      "answers": [
       "how"
      ]
     },
     {
-     "sentence": "___ students are in your class? — Twenty-eight.",
+     "sentence": "___ legs has a spider got? — Eight.",
      "answers": [
       "how many"
      ]
@@ -341,19 +708,19 @@
    ],
    [
     {
-     "sentence": "___ have you known each other? — For ages.",
+     "sentence": "___ can a camel go without water? — For many days.",
      "answers": [
       "how long"
      ]
     },
     {
-     "sentence": "___ didn't she answer your message? — Her battery was dead.",
+     "sentence": "___ is the baby crying? — She's hungry.",
      "answers": [
       "why"
      ]
     },
     {
-     "sentence": "___ do you get to work? — I cycle.",
+     "sentence": "___ was the concert? — Brilliant!",
      "answers": [
       "how"
      ]
@@ -365,9 +732,113 @@
      ]
     },
     {
-     "sentence": "___ told you that? — Anna did.",
+     "sentence": "___ lives in the house with the red door? — An old sailor.",
      "answers": [
       "who"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "___ of these two jumpers do you prefer? — The green one.",
+     "answers": [
+      "which"
+     ]
+    },
+    {
+     "sentence": "___ trainers are these? — They're my sister's.",
+     "answers": [
+      "whose"
+     ]
+    },
+    {
+     "sentence": "___ is the weather like in Cornwall? — Sunny but windy.",
+     "answers": [
+      "what"
+     ]
+    },
+    {
+     "sentence": "___ far is it to the coast? — About twelve miles.",
+     "answers": [
+      "how"
+     ]
+    },
+    {
+     "sentence": "___ tall is your dad? — One metre eighty.",
+     "answers": [
+      "how"
+     ]
+    },
+    {
+     "sentence": "___ kind of music do you listen to? — Mostly pop.",
+     "answers": [
+      "what",
+      "which"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "Where ___ your family ___ last summer? (go)",
+     "blanks": [
+      [
+       "did"
+      ],
+      [
+       "go"
+      ]
+     ]
+    },
+    {
+     "sentence": "What ___ you ___ when I rang an hour ago? (do)",
+     "blanks": [
+      [
+       "were"
+      ],
+      [
+       "doing"
+      ]
+     ]
+    },
+    {
+     "sentence": "How long ___ Nina ___ the violin? (play)",
+     "blanks": [
+      [
+       "has"
+      ],
+      [
+       "played",
+       "been playing"
+      ]
+     ]
+    },
+    {
+     "sentence": "___ your brother ___ his room yet? (tidy)",
+     "blanks": [
+      [
+       "has"
+      ],
+      [
+       "tidied"
+      ]
+     ]
+    },
+    {
+     "sentence": "How often ___ your uncle ___ to Canada? (fly)",
+     "blanks": [
+      [
+       "does"
+      ],
+      [
+       "fly"
+      ]
+     ]
+    },
+    {
+     "sentence": "Who ___ this lovely picture? (paint)",
+     "answers": [
+      "painted",
+      "has painted"
      ]
     }
    ]
@@ -412,6 +883,63 @@
       "what"
      ]
     }
+   ],
+   [
+    {
+     "sentence": "Who ___ Emma ___ yesterday? (Emma hat jemanden angerufen: call)",
+     "blanks": [
+      [
+       "did"
+      ],
+      [
+       "call",
+       "phone",
+       "ring"
+      ]
+     ]
+    },
+    {
+     "sentence": "Who ___ Emma yesterday? (jemand hat Emma angerufen: call)",
+     "answers": [
+      "called"
+     ]
+    },
+    {
+     "sentence": "What ___ you looking ___? — My glasses.",
+     "blanks": [
+      [
+       "are"
+      ],
+      [
+       "for"
+      ]
+     ]
+    },
+    {
+     "sentence": "What did you do that ___? — Just for fun.",
+     "answers": [
+      "for"
+     ]
+    },
+    {
+     "sentence": "How many people ___ in your house? (live)",
+     "answers": [
+      "live"
+     ]
+    },
+    {
+     "sentence": "Do you know where ___? (the bus stop / be)",
+     "answers": [
+      "the bus stop is"
+     ]
+    },
+    {
+     "sentence": "Can you tell me what time ___? (the film / start)",
+     "answers": [
+      "the film starts",
+      "the film will start"
+     ]
+    }
    ]
   ]
  },
@@ -420,7 +948,7 @@
    "title": "Runde 1",
    "items": [
     {
-     "question": "___ you like tea?",
+     "question": "___ your cousins like spiders?",
      "options": [
       "Do",
       "Does",
@@ -429,7 +957,7 @@
      "correctIndex": 0
     },
     {
-     "question": "___ did you go yesterday?",
+     "question": "___ did you put my scissors? — In the drawer.",
      "options": [
       "What",
       "Where",
@@ -438,40 +966,40 @@
      "correctIndex": 1
     },
     {
-     "question": "___ is your birthday?",
-     "options": [
-      "When",
-      "Where",
-      "Who"
-     ],
-     "correctIndex": 0
-    },
-    {
-     "question": "___ broke the window? (Subjektfrage)",
+     "question": "___ is the school fair? — Next Saturday.",
      "options": [
       "Who",
-      "Whom",
-      "What did"
+      "When",
+      "What"
      ],
-     "correctIndex": 0
+     "correctIndex": 1
     },
     {
-     "question": "___ long have you lived here?",
+     "question": "___ fed the goldfish this morning? (Subjektfrage)",
+     "options": [
+      "Whom",
+      "What did",
+      "Who"
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "___ long does the journey take? — About an hour.",
      "options": [
       "How",
       "What",
-      "When"
+      "Which"
      ],
      "correctIndex": 0
     },
     {
-     "question": "___ is your birthday? — On 3 May.",
+     "question": "___ is your uncle's job? — He's a vet.",
      "options": [
-      "When",
+      "Who",
       "Where",
-      "Who"
+      "What"
      ],
-     "correctIndex": 0
+     "correctIndex": 2
     }
    ]
   },
@@ -479,7 +1007,7 @@
    "title": "Runde 2",
    "items": [
     {
-     "question": "___ ate the last cookie? (Subjektfrage)",
+     "question": "___ ate the last biscuit? (Subjektfrage)",
      "options": [
       "Who",
       "Whom",
@@ -497,7 +1025,7 @@
      "correctIndex": 0
     },
     {
-     "question": "___ did you buy that? (Ort)",
+     "question": "___ did you buy that cap? — At the market.",
      "options": [
       "What",
       "Where",
@@ -506,7 +1034,7 @@
      "correctIndex": 1
     },
     {
-     "question": "___ is the meeting?",
+     "question": "___ is the next bus? — At ten past three.",
      "options": [
       "When",
       "Where",
@@ -522,6 +1050,140 @@
       "When"
      ],
      "correctIndex": 0
+    }
+   ]
+  },
+  {
+   "title": "Welches Hilfsverb?",
+   "items": [
+    {
+     "question": "___ your sister got a bike?",
+     "options": [
+      "Does",
+      "Has",
+      "Is",
+      "Have"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "___ Grandpa asleep?",
+     "options": [
+      "Does",
+      "Has",
+      "Are",
+      "Is"
+     ],
+     "correctIndex": 3
+    },
+    {
+     "question": "___ penguins live at the North Pole?",
+     "options": [
+      "Does",
+      "Do",
+      "Are",
+      "Is"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "___ your dad cooking tonight?",
+     "options": [
+      "Is",
+      "Does",
+      "Do",
+      "Has"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "___ you ever been to Wales?",
+     "options": [
+      "Did",
+      "Are",
+      "Have",
+      "Has"
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "___ Lena miss the bus this morning?",
+     "options": [
+      "Did",
+      "Was",
+      "Has",
+      "Were"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "___ your neighbours at home yesterday?",
+     "options": [
+      "Did",
+      "Was",
+      "Have",
+      "Were"
+     ],
+     "correctIndex": 3
+    }
+   ]
+  },
+  {
+   "title": "Welche Wortstellung stimmt?",
+   "items": [
+    {
+     "question": "Which question is correct?",
+     "options": [
+      "Where does your aunt work?",
+      "Where works your aunt?",
+      "Where does your aunt works?"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "Which sentence is correct?",
+     "options": [
+      "I play often chess with my dad.",
+      "I play chess often with my dad.",
+      "I often play chess with my dad."
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "Which question is correct?",
+     "options": [
+      "Who you invited?",
+      "Who did you invite?",
+      "Who did you invited?"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "Which sentence is correct?",
+     "options": [
+      "She reads every night comics in bed.",
+      "She reads comics in bed every night.",
+      "She every night reads comics in bed."
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "Which question is correct?",
+     "options": [
+      "Why is your sister angry?",
+      "Why your sister is angry?",
+      "Why does your sister is angry?"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "Which sentence is correct?",
+     "options": [
+      "Our teacher never is late.",
+      "Never our teacher is late.",
+      "Our teacher is never late."
+     ],
+     "correctIndex": 2
     }
    ]
   }
@@ -586,7 +1248,8 @@
       "are you"
      ]
     }
-   ]
+   ],
+   "subtitle": "Fehler in Fragen"
   },
   {
    "format": "match",
@@ -617,7 +1280,369 @@
      "left": "What time does",
      "right": "the film start? — At eight."
     }
+   ],
+   "subtitle": "Fragen und Antworten"
+  },
+  {
+   "format": "order",
+   "title": "Sätze bauen",
+   "subtitle": "Aussagen und Fragen",
+   "instruction": "Bring die Wörter in die richtige Reihenfolge.",
+   "items": [
+    "My sister never eats mushrooms.",
+    "Where do your grandparents live?",
+    "Did you feed the rabbit this morning?",
+    "What time does your swimming lesson start?",
+    "My brother can play the drums very well.",
+    "How many sisters has Olivia got?",
+    "We play table tennis in the garage.",
+    "Why is the baby crying?"
+   ]
+  },
+  {
+   "format": "free",
+   "title": "Umformen",
+   "subtitle": "Fragen und Verneinungen",
+   "instruction": "Forme den Satz so um, wie es vorne steht, und schreibe den ganzen Satz.",
+   "items": [
+    {
+     "task": "Frage: Tom likes cheese.",
+     "answers": [
+      "Does Tom like cheese?"
+     ]
+    },
+    {
+     "task": "Frage: They are in the garden.",
+     "answers": [
+      "Are they in the garden?"
+     ]
+    },
+    {
+     "task": "Frage: Mia went to the zoo.",
+     "answers": [
+      "Did Mia go to the zoo?"
+     ]
+    },
+    {
+     "task": "Verneinung: He plays tennis.",
+     "answers": [
+      "He doesn't play tennis."
+     ]
+    },
+    {
+     "task": "Frage: Your dad can cook.",
+     "answers": [
+      "Can your dad cook?"
+     ]
+    },
+    {
+     "task": "Frage mit where: She lives in York.",
+     "answers": [
+      "Where does she live?"
+     ]
+    },
+    {
+     "task": "Frage mit what: Ben bought a kite.",
+     "answers": [
+      "What did Ben buy?"
+     ]
+    },
+    {
+     "task": "Frage nach Anna: Anna broke the cup.",
+     "answers": [
+      "Who broke the cup?"
+     ]
+    }
+   ]
+  },
+  {
+   "format": "free",
+   "title": "Fehler korrigieren",
+   "subtitle": "Wortstellung",
+   "instruction": "In jedem Satz steckt ein Fehler. Schreibe den Satz richtig.",
+   "items": [
+    {
+     "task": "We go every Friday to the library.",
+     "answers": [
+      "We go to the library every Friday."
+     ]
+    },
+    {
+     "task": "I like very much ice cream.",
+     "answers": [
+      "I like ice cream very much.",
+      "I very much like ice cream.",
+      "I really like ice cream."
+     ]
+    },
+    {
+     "task": "Does your brother plays football?",
+     "answers": [
+      "Does your brother play football?"
+     ]
+    },
+    {
+     "task": "Where is going Dad?",
+     "answers": [
+      "Where is Dad going?"
+     ]
+    },
+    {
+     "task": "Always I do my homework after lunch.",
+     "answers": [
+      "I always do my homework after lunch."
+     ]
+    },
+    {
+     "task": "What means this word?",
+     "answers": [
+      "What does this word mean?"
+     ]
+    },
+    {
+     "task": "Can speak your parrot?",
+     "answers": [
+      "Can your parrot speak?"
+     ]
+    }
+   ]
+  },
+  {
+   "format": "free",
+   "title": "Übersetzen",
+   "subtitle": "Deutsch → Englisch",
+   "instruction": "Übersetze ins Englische.",
+   "items": [
+    {
+     "task": "Wo wohnst du?",
+     "answers": [
+      "Where do you live?"
+     ]
+    },
+    {
+     "task": "Magst du Pferde?",
+     "answers": [
+      "Do you like horses?"
+     ]
+    },
+    {
+     "task": "Wann beginnt der Film?",
+     "answers": [
+      "When does the film start?",
+      "When does the film begin?",
+      "What time does the film start?",
+      "What time does the film begin?"
+     ]
+    },
+    {
+     "task": "Wer hat das Fenster aufgemacht?",
+     "answers": [
+      "Who opened the window?",
+      "Who has opened the window?"
+     ]
+    },
+    {
+     "task": "Wir spielen jeden Samstag im Park Fußball.",
+     "answers": [
+      "We play football in the park every Saturday."
+     ]
+    },
+    {
+     "task": "Wie viele Haustiere hast du?",
+     "answers": [
+      "How many pets have you got?",
+      "How many pets do you have?"
+     ]
+    },
+    {
+     "task": "Warum warst du gestern nicht in der Schule?",
+     "answers": [
+      "Why weren't you at school yesterday?",
+      "Why weren't you in school yesterday?"
+     ]
+    }
+   ]
+  },
+  {
+   "format": "spot",
+   "title": "Fehler finden",
+   "subtitle": "Verb und Wortstellung",
+   "instruction": "Tippe das falsche Wort an und schreibe die Korrektur daneben.",
+   "items": [
+    {
+     "sentence": "Why does the dog barks?",
+     "wrong": 4,
+     "answers": [
+      "bark"
+     ]
+    },
+    {
+     "sentence": "She plays very well the piano.",
+     "wrong": [
+      2,
+      5
+     ],
+     "answers": [
+      "the piano very well"
+     ]
+    },
+    {
+     "sentence": "Do your sister like horses?",
+     "wrong": 0,
+     "answers": [
+      "Does"
+     ]
+    },
+    {
+     "sentence": "Where did you went?",
+     "wrong": 3,
+     "answers": [
+      "go"
+     ]
+    },
+    {
+     "sentence": "Is you hungry?",
+     "wrong": 0,
+     "answers": [
+      "Are"
+     ]
+    },
+    {
+     "sentence": "We not like spinach.",
+     "wrong": 1,
+     "answers": [
+      "don't",
+      "do not"
+     ]
+    },
+    {
+     "sentence": "Has your friends got a tent?",
+     "wrong": 0,
+     "answers": [
+      "Have"
+     ]
+    }
+   ]
+  },
+  {
+   "format": "match",
+   "title": "Satzhälften verbinden",
+   "subtitle": "Kurzantworten",
+   "instruction": "Verbinde jede Frage mit der passenden Kurzantwort.",
+   "pairs": [
+    {
+     "left": "Are you hungry?",
+     "right": "Yes, I am."
+    },
+    {
+     "left": "Does your dad cook?",
+     "right": "Yes, he does."
+    },
+    {
+     "left": "Did the girls win?",
+     "right": "No, they didn't."
+    },
+    {
+     "left": "Can your parrot talk?",
+     "right": "No, it can't."
+    },
+    {
+     "left": "Have you got a pet?",
+     "right": "Yes, I have."
+    },
+    {
+     "left": "Is your mum a nurse?",
+     "right": "Yes, she is."
+    }
+   ]
+  },
+  {
+   "format": "sort",
+   "title": "Zuordnen",
+   "subtitle": "Womit beginnt die Frage?",
+   "instruction": "Welches Hilfsverb gehört in die Lücke? Ordne zu.",
+   "categories": [
+    "Do / Does / Did",
+    "Am / Is / Are",
+    "Have / Has"
+   ],
+   "items": [
+    {
+     "text": "… your sister like olives?",
+     "cat": 0
+    },
+    {
+     "text": "… they hungry?",
+     "cat": 1
+    },
+    {
+     "text": "… you got a spare pen?",
+     "cat": 2
+    },
+    {
+     "text": "… the dog sleeping?",
+     "cat": 1
+    },
+    {
+     "text": "… the film start at six?",
+     "cat": 0
+    },
+    {
+     "text": "… he ever been to Rome?",
+     "cat": 2
+    },
+    {
+     "text": "… we late?",
+     "cat": 1
+    },
+    {
+     "text": "… Lily cycle to school yesterday?",
+     "cat": 0
+    },
+    {
+     "text": "… your uncle got a boat?",
+     "cat": 2
+    },
+    {
+     "text": "… I your partner today?",
+     "cat": 1
+    },
+    {
+     "text": "… it often rain here?",
+     "cat": 0
+    },
+    {
+     "text": "… you seen my glasses?",
+     "cat": 2
+    }
    ]
   }
- ]
+ ],
+ "exerciseTitles": {
+  "leicht": [
+   "do oder does?",
+   "do oder does?",
+   "do oder does?",
+   "do, does oder eine Form von be?",
+   "Vergangenheit: did, was oder were?"
+  ],
+  "mittel": [
+   "",
+   "",
+   "",
+   "Die Antwort verrät das Fragewort",
+   "Zwei Lücken: Fragewort und Hilfsverb"
+  ],
+  "schwer": [
+   "",
+   "",
+   "",
+   "which, whose, what … like und how …",
+   "Baue die Frage mit dem Verb"
+  ],
+  "profi": [
+   "",
+   "Subjektfrage, Objektfrage, indirekte Frage"
+  ]
+ }
 }

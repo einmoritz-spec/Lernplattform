@@ -7,7 +7,7 @@
   "leicht": [
    {
     "title": "A Busy Saturday",
-    "text": "On Saturday I had my hair ___ at the hairdresser's. Then my dad had his car ___ at the garage. My mum had her coat ___. In the afternoon we had a pizza ___. In the evening my brother said he needs to have his eyes ___ because he can't see the TV properly.",
+    "text": "On Saturday I had my hair ___ at the hairdresser's. Then my dad had his car ___ at the garage because the brakes were not working. My mum had her coat ___ at the dry cleaner's. In the evening we had a pizza ___ to our door. My brother said he needed to have his eyes ___ because he couldn't see the TV properly.",
     "blanks": [
      [
       "cut"
@@ -35,15 +35,87 @@
      "repair",
      "clean"
     ]
+   },
+   {
+    "title": "Before the Concert",
+    "text": "The band is getting ready. The singer is having her make-up ___. The drummer had his drum kit ___ yesterday because one part was broken. They had new posters ___, and they are going to have the whole show ___ for their website. After the concert they will have a meal ___ to the dressing room.",
+    "blanks": [
+     [
+      "done"
+     ],
+     [
+      "repaired",
+      "fixed"
+     ],
+     [
+      "printed",
+      "designed",
+      "made"
+     ],
+     [
+      "filmed",
+      "recorded"
+     ],
+     [
+      "delivered",
+      "brought",
+      "sent"
+     ]
+    ],
+    "words": [
+     "done",
+     "repaired",
+     "printed",
+     "filmed",
+     "delivered",
+     "did",
+     "print",
+     "filming"
+    ]
+   },
+   {
+    "title": "A New Home for Grandma",
+    "text": "Grandma is moving into a flat near us. First she had the walls ___. Then she had the old carpet ___. She is having a new shower ___ because she can't climb into the bath any more. Next week she will have her furniture ___ from her old house, and she wants to have the locks ___ too.",
+    "blanks": [
+     [
+      "painted"
+     ],
+     [
+      "removed"
+     ],
+     [
+      "installed",
+      "fitted"
+     ],
+     [
+      "moved",
+      "brought"
+     ],
+     [
+      "changed",
+      "replaced"
+     ]
+    ],
+    "words": [
+     "painted",
+     "removed",
+     "installed",
+     "moved",
+     "changed",
+     "remove",
+     "moving",
+     "paint"
+    ]
    }
   ],
   "mittel": [
    {
     "title": "Moving House",
-    "text": "We are moving next month, so we ___ (gerade: have) the new flat ___ (paint). Last week we ___ (have) the old windows ___ (replace). We still need to ___ (have / the furniture / deliver). My parents ___ (have, Present Perfect, already) the keys ___ (copy).",
+    "text": "We are moving next month, so we ___ (gerade: have) the new flat ___ (paint). Last week we ___ (have) the old windows ___ (replace). We still need to ___ (have / the furniture / deliver). My parents ___ (already / have, Present Perfect) the keys ___ (copy).",
     "blanks": [
      [
-      "are having"
+      "are having",
+      "are getting"
      ],
      [
       "painted"
@@ -59,10 +131,68 @@
       "get the furniture delivered"
      ],
      [
-      "have already had"
+      "have already had",
+      "'ve already had",
+      "have already got"
      ],
      [
       "copied"
+     ]
+    ]
+   },
+   {
+    "title": "The Election Campaign",
+    "text": "A candidate does not do everything herself. Last week she ___ (have / her photo / take) by a professional. At the moment she ___ (have / her website / redesign). She ___ (already / have, Present Perfect) thousands of leaflets ___ (print). Before the TV debate she is going to ___ (have / her speech / check). And she never leaves home without ___ (have / her hair / do).",
+    "blanks": [
+     [
+      "had her photo taken",
+      "got her photo taken"
+     ],
+     [
+      "is having her website redesigned",
+      "is getting her website redesigned"
+     ],
+     [
+      "has already had",
+      "has already got",
+      "'s already had"
+     ],
+     [
+      "printed"
+     ],
+     [
+      "have her speech checked",
+      "get her speech checked"
+     ],
+     [
+      "having her hair done",
+      "getting her hair done"
+     ]
+    ]
+   },
+   {
+    "title": "A Bad Week for Leo",
+    "text": "Leo is not having much luck. On Monday he ___ (have / his bike / steal) outside the library. The next day he ___ (have / his phone / confiscate) because he used it in class. On Wednesday he ___ (have / a tooth / take out). Yesterday he ___ (have / his essay / return) with a long list of corrections. Now he just wants to ___ (have / a large pizza / deliver) and go to bed.",
+    "blanks": [
+     [
+      "had his bike stolen",
+      "got his bike stolen"
+     ],
+     [
+      "had his phone confiscated",
+      "got his phone confiscated"
+     ],
+     [
+      "had a tooth taken out",
+      "got a tooth taken out"
+     ],
+     [
+      "had his essay returned",
+      "got his essay returned"
+     ],
+     [
+      "have a large pizza delivered",
+      "get a large pizza delivered"
      ]
     ]
    }
@@ -73,7 +203,8 @@
     "text": "Our holiday started badly: on the first day, my dad ___ (have / his wallet / steal) at the station. The next day I ___ (have / my phone / break) when someone stepped on it. We ___ (have / it / repair) in a small shop. Before the next trip, we are definitely going to ___ (have / the car / check)!",
     "blanks": [
      [
-      "had his wallet stolen"
+      "had his wallet stolen",
+      "got his wallet stolen"
      ],
      [
       "had my phone broken",
@@ -86,6 +217,104 @@
      [
       "have the car checked",
       "get the car checked"
+     ]
+    ]
+   },
+   {
+    "title": "The Restoration",
+    "text": "The town hall is three hundred years old, and the council ___ (have, Present Progressive / it / restore). First they ___ (have, Simple Past / the walls / examine) by engineers. They discovered that they ___ (need / have) the whole roof ___ (replace). The statues, which ___ (have, Past Perfect / their noses / knock off) during the war, are being repaired in a workshop. By next spring the council hopes ___ (have) everything ___ (finish).",
+    "blanks": [
+     [
+      "is having it restored",
+      "is getting it restored"
+     ],
+     [
+      "had the walls examined",
+      "got the walls examined"
+     ],
+     [
+      "needed to have",
+      "would need to have",
+      "had to have",
+      "would have to have"
+     ],
+     [
+      "replaced"
+     ],
+     [
+      "had had their noses knocked off"
+     ],
+     [
+      "to have"
+     ],
+     [
+      "finished"
+     ]
+    ]
+   },
+   {
+    "title": "Privacy",
+    "text": "Many users do not realise what can happen. You may ___ (have / your photos / copy) without your permission. Some people ___ (have, Present Perfect) entire profiles ___ (imitate) by strangers. A student from our town ___ (have, Simple Past / her account / block) after someone reported fake posts. It took weeks to ___ (get / it / unblock). Experts advise ___ (have) your passwords ___ (manage) by a special program.",
+    "blanks": [
+     [
+      "have your photos copied",
+      "get your photos copied"
+     ],
+     [
+      "have had"
+     ],
+     [
+      "imitated"
+     ],
+     [
+      "had her account blocked",
+      "got her account blocked"
+     ],
+     [
+      "get it unblocked",
+      "have it unblocked"
+     ],
+     [
+      "having"
+     ],
+     [
+      "managed"
+     ]
+    ]
+   }
+  ],
+  "profi": [
+   {
+    "title": "Behind the Scenes of a Magazine",
+    "text": "Readers rarely think about how much a magazine has done by others. Before an issue appears, the editor will ___ (have / every article / proofread). Any sensitive story needs to be looked at: last year the magazine ___ (have / a whole page / remove) by court order, and it does not want to have the same thing ___ (happen) again. The cover model ___ (have, Past Perfect) her picture ___ (retouch) so heavily that she complained. Since then, the magazine ___ (have, Present Perfect) every photo ___ (label) if it has been altered. It seems that having your image ___ (change) without being asked is something few people enjoy.",
+    "blanks": [
+     [
+      "have every article proofread",
+      "get every article proofread"
+     ],
+     [
+      "had a whole page removed",
+      "got a whole page removed"
+     ],
+     [
+      "happen"
+     ],
+     [
+      "had had"
+     ],
+     [
+      "retouched"
+     ],
+     [
+      "has had"
+     ],
+     [
+      "labelled",
+      "labeled"
+     ],
+     [
+      "changed",
+      "altered"
      ]
     ]
    }
@@ -168,6 +397,82 @@
       "cleaned"
      ]
     }
+   ],
+   [
+    {
+     "sentence": "She is having her portrait ___ (paint) by a local artist.",
+     "answers": [
+      "painted"
+     ]
+    },
+    {
+     "sentence": "We have our newspaper ___ (deliver) every morning.",
+     "answers": [
+      "delivered"
+     ]
+    },
+    {
+     "sentence": "He had his suit ___ (clean) before the job interview.",
+     "answers": [
+      "cleaned"
+     ]
+    },
+    {
+     "sentence": "They are going to have a lift ___ (install) in the building.",
+     "answers": [
+      "installed"
+     ]
+    },
+    {
+     "sentence": "I had the documents ___ (translate) into English.",
+     "answers": [
+      "translated"
+     ]
+    },
+    {
+     "sentence": "You should have your brakes ___ (check) before the trip.",
+     "answers": [
+      "checked"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "The reporter had her camera ___ (take) away by security.",
+     "answers": [
+      "taken"
+     ]
+    },
+    {
+     "sentence": "My neighbour had his garage ___ (break) into.",
+     "answers": [
+      "broken"
+     ]
+    },
+    {
+     "sentence": "Several shops had their windows ___ (smash) during the riot.",
+     "answers": [
+      "smashed"
+     ]
+    },
+    {
+     "sentence": "He had his application ___ (reject) three times.",
+     "answers": [
+      "rejected"
+     ]
+    },
+    {
+     "sentence": "The farmer had half of his crops ___ (destroy) by the flood.",
+     "answers": [
+      "destroyed"
+     ]
+    },
+    {
+     "sentence": "She had her account ___ (hack) last week.",
+     "answers": [
+      "hacked"
+     ]
+    }
    ]
   ],
   "mittel": [
@@ -175,7 +480,8 @@
     {
      "sentence": "I ___ (have / my hair / cut) last week.",
      "answers": [
-      "had my hair cut"
+      "had my hair cut",
+      "got my hair cut"
      ]
     },
     {
@@ -232,7 +538,7 @@
      ]
     },
     {
-     "sentence": "We ___ (have / the carpet / clean, Present Perfect).",
+     "sentence": "We ___ (have / the carpet / clean, Present Perfect) this week.",
      "answers": [
       "have had the carpet cleaned",
       "'ve had the carpet cleaned"
@@ -250,6 +556,123 @@
       "had her bag stolen"
      ]
     }
+   ],
+   [
+    {
+     "sentence": "The museum ___ (have / the portrait / examine) by experts at the moment.",
+     "answers": [
+      "is having the portrait examined"
+     ]
+    },
+    {
+     "sentence": "I ___ (have / my eyes / test) twice since January.",
+     "answers": [
+      "have had my eyes tested",
+      "'ve had my eyes tested"
+     ]
+    },
+    {
+     "sentence": "By the time we moved in, we ___ (have / the whole house / rewire).",
+     "answers": [
+      "had had the whole house rewired",
+      "'d had the whole house rewired"
+     ]
+    },
+    {
+     "sentence": "Next week our class ___ (have / its photo / take). (will)",
+     "answers": [
+      "will have its photo taken",
+      "will have their photo taken",
+      "'ll have its photo taken"
+     ]
+    },
+    {
+     "sentence": "He ___ (have / his hair / cut) every four weeks.",
+     "answers": [
+      "has his hair cut",
+      "gets his hair cut"
+     ]
+    },
+    {
+     "sentence": "While she ___ (have / her car / service), she read the whole report.",
+     "answers": [
+      "was having her car serviced"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "___ your heating ___ (check) every year? (have)",
+     "blanks": [
+      [
+       "Do you have",
+       "Do you get"
+      ],
+      [
+       "checked"
+      ]
+     ]
+    },
+    {
+     "sentence": "We ___ (not / have) the windows ___ yet. (clean, Present Perfect)",
+     "blanks": [
+      [
+       "haven't had",
+       "have not had"
+      ],
+      [
+       "cleaned"
+      ]
+     ]
+    },
+    {
+     "sentence": "Why ___ she ___ (have) her nose pierced?",
+     "blanks": [
+      [
+       "did"
+      ],
+      [
+       "have"
+      ]
+     ]
+    },
+    {
+     "sentence": "He ___ (not / want) to have his picture ___ (publish).",
+     "blanks": [
+      [
+       "doesn't want",
+       "does not want",
+       "didn't want",
+       "did not want"
+      ],
+      [
+       "published"
+      ]
+     ]
+    },
+    {
+     "sentence": "___ you ever ___ (have) your palm read? (Present Perfect)",
+     "blanks": [
+      [
+       "Have"
+      ],
+      [
+       "had"
+      ]
+     ]
+    },
+    {
+     "sentence": "You ___ (not / need) to have the letter ___ (sign) by a lawyer.",
+     "blanks": [
+      [
+       "don't need",
+       "do not need"
+      ],
+      [
+       "signed"
+      ]
+     ]
+    }
    ]
   ],
   "schwer": [
@@ -258,7 +681,9 @@
      "sentence": "Übersetze: Ich lasse mir morgen die Haare schneiden. → I'm ___ tomorrow.",
      "answers": [
       "having my hair cut",
-      "getting my hair cut"
+      "getting my hair cut",
+      "going to have my hair cut",
+      "going to get my hair cut"
      ]
     },
     {
@@ -266,28 +691,40 @@
      "answers": [
       "had our car repaired",
       "have had our car repaired",
-      "got our car repaired"
+      "got our car repaired",
+      "have got our car repaired",
+      "had our car fixed",
+      "have had our car fixed",
+      "got our car fixed"
      ]
     },
     {
      "sentence": "Übersetze: Ihm wurde das Fahrrad gestohlen. → He ___.",
      "answers": [
       "had his bike stolen",
-      "had his bicycle stolen"
+      "had his bicycle stolen",
+      "got his bike stolen",
+      "got his bicycle stolen",
+      "has had his bike stolen",
+      "has had his bicycle stolen"
      ]
     },
     {
      "sentence": "Übersetze: Du solltest dir die Augen testen lassen. → You should ___.",
      "answers": [
       "have your eyes tested",
-      "get your eyes tested"
+      "get your eyes tested",
+      "have your eyes checked",
+      "get your eyes checked"
      ]
     },
     {
      "sentence": "Übersetze: Hast du deinen Laptop reparieren lassen? → Did you ___?",
      "answers": [
       "have your laptop repaired",
-      "get your laptop repaired"
+      "get your laptop repaired",
+      "have your laptop fixed",
+      "get your laptop fixed"
      ]
     },
     {
@@ -310,7 +747,10 @@
      "sentence": "Übersetze: Sie ließen das Haus streichen. → They ___.",
      "answers": [
       "had the house painted",
-      "got the house painted"
+      "got the house painted",
+      "have had the house painted",
+      "had their house painted",
+      "got their house painted"
      ]
     },
     {
@@ -318,7 +758,10 @@
      "answers": [
       "have my teeth checked",
       "get my teeth checked",
-      "have my teeth examined"
+      "have my teeth examined",
+      "get my teeth examined",
+      "have my teeth looked at",
+      "get my teeth looked at"
      ]
     },
     {
@@ -326,7 +769,9 @@
      "answers": [
       "have his hair dyed",
       "get his hair dyed",
-      "have his hair coloured"
+      "have his hair coloured",
+      "have his hair colored",
+      "get his hair coloured"
      ]
     },
     {
@@ -334,13 +779,116 @@
      "answers": [
       "have the photo taken",
       "get the photo taken",
-      "have the picture taken"
+      "have the picture taken",
+      "have your photo taken",
+      "get your photo taken",
+      "have that photo taken",
+      "get the picture taken",
+      "have your picture taken"
      ]
     },
     {
      "sentence": "Übersetze: Uns wurde das Auto aufgebrochen. → We ___.",
      "answers": [
-      "had our car broken into"
+      "had our car broken into",
+      "got our car broken into",
+      "have had our car broken into"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "I'm useless with scissors, so I always ___ (have / my hair / cut) at the barber's.",
+     "answers": [
+      "have my hair cut",
+      "get my hair cut"
+     ]
+    },
+    {
+     "sentence": "She is a trained mechanic, so she ___ (repair) her motorbike herself yesterday.",
+     "answers": [
+      "repaired"
+     ]
+    },
+    {
+     "sentence": "The old castle roof was far too high for them, so they ___ (have / it / repair) by a specialist firm last summer.",
+     "answers": [
+      "had it repaired",
+      "got it repaired"
+     ]
+    },
+    {
+     "sentence": "We didn't paint the flat ourselves; we ___ (have / it / paint).",
+     "answers": [
+      "had it painted",
+      "got it painted"
+     ]
+    },
+    {
+     "sentence": "My uncle is a baker and ___ (bake) all his own bread.",
+     "answers": [
+      "bakes"
+     ]
+    },
+    {
+     "sentence": "The band cannot produce videos, so they are going to ___ (have / one / make).",
+     "answers": [
+      "have one made",
+      "get one made"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "A tailor is making a suit for him. → He ___.",
+     "answers": [
+      "is having a suit made",
+      "is getting a suit made",
+      "is having a suit made by a tailor"
+     ]
+    },
+    {
+     "sentence": "Somebody stole her identity online. → She ___ online.",
+     "answers": [
+      "had her identity stolen",
+      "got her identity stolen",
+      "has had her identity stolen"
+     ]
+    },
+    {
+     "sentence": "The dentist is going to take out my wisdom tooth. → I am going to ___.",
+     "answers": [
+      "have my wisdom tooth taken out",
+      "get my wisdom tooth taken out",
+      "have my wisdom tooth removed",
+      "have my wisdom tooth pulled out",
+      "have my wisdom tooth out"
+     ]
+    },
+    {
+     "sentence": "A printer printed 500 leaflets for us. → We ___.",
+     "answers": [
+      "had 500 leaflets printed",
+      "got 500 leaflets printed"
+     ]
+    },
+    {
+     "sentence": "Workers are going to cut down the old tree for the council. → The council is ___.",
+     "answers": [
+      "having the old tree cut down",
+      "going to have the old tree cut down",
+      "getting the old tree cut down",
+      "having the old tree felled",
+      "having the tree cut down",
+      "going to have the tree cut down"
+     ]
+    },
+    {
+     "sentence": "An expert must check the figures for you. → You must ___.",
+     "answers": [
+      "have the figures checked",
+      "get the figures checked",
+      "have the figures checked by an expert"
      ]
     }
    ]
@@ -351,7 +899,8 @@
      "sentence": "I ___ my hair ___ yesterday, but I don't like it. (have / cut)",
      "blanks": [
       [
-       "had"
+       "had",
+       "got"
       ],
       [
        "cut"
@@ -363,7 +912,9 @@
      "blanks": [
       [
        "are having",
-       "'re having"
+       "'re having",
+       "are getting",
+       "'re getting"
       ],
       [
        "repaired"
@@ -378,7 +929,8 @@
        "'s"
       ],
       [
-       "had"
+       "had",
+       "got"
       ],
       [
        "renewed"
@@ -421,6 +973,81 @@
       ]
      ]
     }
+   ],
+   [
+    {
+     "sentence": "The journalist ___ her request for an interview ___ (turn down) twice before the minister finally ___ (agree). (have)",
+     "blanks": [
+      [
+       "had had",
+       "had",
+       "had got"
+      ],
+      [
+       "turned down"
+      ],
+      [
+       "agreed"
+      ]
+     ]
+    },
+    {
+     "sentence": "I ___ this essay ___ (proofread) by a friend before I ___ (hand) it in. (will have)",
+     "blanks": [
+      [
+       "will have"
+      ],
+      [
+       "proofread"
+      ],
+      [
+       "hand"
+      ]
+     ]
+    },
+    {
+     "sentence": "If you don't want to have your data ___ (sell), you should have your privacy settings ___ (check).",
+     "blanks": [
+      [
+       "sold"
+      ],
+      [
+       "checked"
+      ]
+     ]
+    },
+    {
+     "sentence": "___ you ___ (ever / have) anything ___ (steal) while travelling?",
+     "blanks": [
+      [
+       "Have"
+      ],
+      [
+       "ever had"
+      ],
+      [
+       "stolen"
+      ]
+     ]
+    },
+    {
+     "sentence": "By this time next month, we ___ (have / all the walls / insulate).",
+     "answers": [
+      "will have had all the walls insulated",
+      "'ll have had all the walls insulated"
+     ]
+    },
+    {
+     "sentence": "I wouldn't mind ___ (have) my flat ___ (clean) by someone else once a week.",
+     "blanks": [
+      [
+       "having"
+      ],
+      [
+       "cleaned"
+      ]
+     ]
+    }
    ]
   ]
  },
@@ -429,20 +1056,22 @@
    "title": "Runde 1",
    "items": [
     {
-     "question": "I ___ my hair cut yesterday.",
+     "question": "At the salon, she ___ her hair dyed bright red.",
      "options": [
-      "have",
+      "has been",
       "had",
-      "let"
+      "let",
+      "made"
      ],
      "correctIndex": 1
     },
     {
-     "question": "We are having our house ___.",
+     "question": "We are having our office windows ___ this morning.",
      "options": [
-      "paint",
-      "painting",
-      "painted"
+      "clean",
+      "cleaning",
+      "cleaned",
+      "to clean"
      ],
      "correctIndex": 2
     },
@@ -456,29 +1085,32 @@
      "correctIndex": 1
     },
     {
-     "question": "She ___ her bag stolen on the train.",
+     "question": "They ___ their tent blown away in the storm.",
      "options": [
-      "was",
+      "were",
       "had",
-      "let"
+      "let",
+      "made"
      ],
      "correctIndex": 1
     },
     {
-     "question": "You should get your eyes ___.",
+     "question": "You should get that watch ___ before the guarantee runs out.",
      "options": [
-      "test",
-      "tested",
-      "testing"
+      "repair",
+      "repaired",
+      "repairing",
+      "to repair"
      ],
      "correctIndex": 1
     },
     {
-     "question": "Did you ___ your laptop fixed?",
+     "question": "Did you ___ the locks changed after the burglary?",
      "options": [
       "had",
       "have",
-      "having"
+      "having",
+      "has"
      ],
      "correctIndex": 1
     }
@@ -488,38 +1120,42 @@
    "title": "Runde 2",
    "items": [
     {
-     "question": "I need to ___ my passport renewed.",
+     "question": "I need to ___ these documents translated by Friday.",
      "options": [
       "let",
       "make",
-      "get"
+      "get",
+      "give"
      ],
      "correctIndex": 2
     },
     {
-     "question": "They have ___ their windows replaced.",
+     "question": "The school has ___ new solar panels installed.",
      "options": [
       "have",
       "had",
-      "having"
+      "having",
+      "let"
      ],
      "correctIndex": 1
     },
     {
      "question": "Which sentence is about something bad that happened?",
      "options": [
-      "I had my car washed.",
-      "I had my car broken into.",
-      "I had my car painted."
+      "I had my windows cleaned.",
+      "I had my windows smashed.",
+      "I had my windows replaced.",
+      "I had my windows measured."
      ],
      "correctIndex": 1
     },
     {
-     "question": "He is going to have his teeth ___.",
+     "question": "The mayor is going to have his portrait ___.",
      "options": [
-      "clean",
-      "cleaned",
-      "cleaning"
+      "paint",
+      "painted",
+      "painting",
+      "to paint"
      ],
      "correctIndex": 1
     },
@@ -540,6 +1176,136 @@
       "let something do"
      ],
      "correctIndex": 1
+    }
+   ]
+  },
+  {
+   "title": "Wer macht es?",
+   "items": [
+    {
+     "question": "\"Sophie had her portrait painted.\" Who painted it?",
+     "options": [
+      "Sophie",
+      "somebody else",
+      "nobody yet",
+      "we cannot say if anyone did"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "\"I had washed my car.\" Who washed it?",
+     "options": [
+      "Somebody did it for me.",
+      "Nobody did.",
+      "I did.",
+      "A car wash did it for me."
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "Which sentence means \"Ich habe mir den Computer reparieren lassen\"?",
+     "options": [
+      "I have had my computer repaired.",
+      "I have repaired my computer.",
+      "I let my computer repair.",
+      "I had repaired my computer."
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "My grandmother can't read small print, so she has the newspaper ___ to her.",
+     "options": [
+      "reading",
+      "to read",
+      "reads",
+      "read"
+     ],
+     "correctIndex": 3
+    },
+    {
+     "question": "We ___ our kitchen redone at the moment, so we eat out a lot.",
+     "options": [
+      "have",
+      "had had",
+      "are having",
+      "are letting"
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "\"Tom had his nose broken in the match.\" What happened?",
+     "options": [
+      "Someone or something broke his nose.",
+      "He broke another player's nose.",
+      "He asked a doctor to break it.",
+      "His nose was about to break."
+     ],
+     "correctIndex": 0
+    }
+   ]
+  },
+  {
+   "title": "Richtige Form",
+   "items": [
+    {
+     "question": "She had her ears ___ when she was twelve.",
+     "options": [
+      "pierce",
+      "pierced",
+      "piercing",
+      "to pierce"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "How often ___ your teeth checked?",
+     "options": [
+      "have you",
+      "you have",
+      "do you let",
+      "do you have"
+     ],
+     "correctIndex": 3
+    },
+    {
+     "question": "I ___ my phone screen replaced yet.",
+     "options": [
+      "didn't had",
+      "haven't had",
+      "haven't have",
+      "don't had"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "You ought to have that wound ___.",
+     "options": [
+      "see to",
+      "seeing to",
+      "seen to",
+      "saw to"
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "He refused to have the statement ___ in the paper.",
+     "options": [
+      "published",
+      "publish",
+      "publishing",
+      "to publish"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "By Friday they will ___ the new servers installed.",
+     "options": [
+      "has had",
+      "have have",
+      "having had",
+      "have had"
+     ],
+     "correctIndex": 3
     }
    ]
   }
@@ -575,13 +1341,14 @@
      ]
     },
     {
-     "sentence": "I let cut my hair.",
+     "sentence": "We let repair the roof last month.",
      "wrong": [
       1,
       4
      ],
      "answers": [
-      "had my hair cut"
+      "had the roof repaired",
+      "got the roof repaired"
      ]
     },
     {
@@ -630,6 +1397,334 @@
      "right": "your photo taken?"
     }
    ]
+  },
+  {
+   "format": "match",
+   "title": "Satzhälften verbinden",
+   "subtitle": "Wohin und wozu?",
+   "instruction": "Verbinde, was zusammenpasst.",
+   "pairs": [
+    {
+     "left": "I'm going to the optician's",
+     "right": "to have my eyes tested."
+    },
+    {
+     "left": "She took her coat to the dry cleaner's",
+     "right": "to have a stain removed."
+    },
+    {
+     "left": "We called an electrician",
+     "right": "to have the lights repaired."
+    },
+    {
+     "left": "He booked a photographer",
+     "right": "to have some pictures taken."
+    },
+    {
+     "left": "I sent my essay to a friend",
+     "right": "to have the spelling checked."
+    },
+    {
+     "left": "They drove to the garage",
+     "right": "to have the tyres changed."
+    }
+   ]
+  },
+  {
+   "format": "order",
+   "title": "Sätze bauen",
+   "subtitle": "Wortstellung mit have",
+   "instruction": "Bring die Wörter in die richtige Reihenfolge.",
+   "items": [
+    "I am going to have my hair cut tomorrow.",
+    "We had our roof repaired after the storm.",
+    "Have you ever had your wallet stolen?",
+    "You should have that tooth looked at.",
+    "She does not want to have her photo taken.",
+    "Where do you get your bike serviced?"
+   ]
+  },
+  {
+   "format": "free",
+   "title": "Umformen",
+   "subtitle": "Jemand anders macht es",
+   "instruction": "Sag es mit have something done. Beginne mit dem angegebenen Subjekt.",
+   "items": [
+    {
+     "task": "Start with We: A man is cleaning our windows.",
+     "answers": [
+      "We are having our windows cleaned.",
+      "We're having our windows cleaned.",
+      "We are getting our windows cleaned."
+     ]
+    },
+    {
+     "task": "Start with I: A dentist checked my teeth.",
+     "answers": [
+      "I had my teeth checked.",
+      "I got my teeth checked.",
+      "I have had my teeth checked."
+     ]
+    },
+    {
+     "task": "Start with She: A thief stole her handbag.",
+     "answers": [
+      "She had her handbag stolen.",
+      "She got her handbag stolen.",
+      "She has had her handbag stolen."
+     ]
+    },
+    {
+     "task": "Start with They: A firm will build them a garage.",
+     "answers": [
+      "They will have a garage built.",
+      "They are going to have a garage built.",
+      "They will get a garage built."
+     ]
+    },
+    {
+     "task": "Start with He: Someone has just repaired his watch.",
+     "answers": [
+      "He has just had his watch repaired.",
+      "He has just got his watch repaired.",
+      "He just had his watch repaired."
+     ]
+    },
+    {
+     "task": "Start with You: Someone should cut your hair.",
+     "answers": [
+      "You should have your hair cut.",
+      "You should get your hair cut."
+     ]
+    }
+   ]
+  },
+  {
+   "format": "free",
+   "title": "Übersetzen",
+   "subtitle": "Deutsch → Englisch",
+   "instruction": "Übersetze ins Englische mit have something done.",
+   "items": [
+    {
+     "task": "Wir lassen gerade unsere Küche streichen.",
+     "answers": [
+      "We are having our kitchen painted.",
+      "We are getting our kitchen painted.",
+      "We are just having our kitchen painted."
+     ]
+    },
+    {
+     "task": "Lass dir die Haare schneiden!",
+     "answers": [
+      "Have your hair cut!",
+      "Get your hair cut!"
+     ]
+    },
+    {
+     "task": "Meiner Schwester wurde das Handy gestohlen.",
+     "answers": [
+      "My sister had her phone stolen.",
+      "My sister had her mobile phone stolen.",
+      "My sister has had her phone stolen.",
+      "My sister got her phone stolen."
+     ]
+    },
+    {
+     "task": "Wo lässt du dein Fahrrad reparieren?",
+     "answers": [
+      "Where do you have your bike repaired?",
+      "Where do you get your bike repaired?",
+      "Where do you have your bike fixed?",
+      "Where do you get your bike fixed?"
+     ]
+    },
+    {
+     "task": "Ich habe mir noch nie die Haare färben lassen.",
+     "answers": [
+      "I have never had my hair dyed.",
+      "I have never had my hair coloured.",
+      "I've never had my hair dyed."
+     ]
+    }
+   ]
+  },
+  {
+   "format": "spot",
+   "title": "Fehler finden",
+   "subtitle": "Zeitform und Stellung",
+   "instruction": "Tippe das falsche Wort an und schreibe die Korrektur daneben.",
+   "items": [
+    {
+     "sentence": "I have my car repaired last Monday.",
+     "wrong": 1,
+     "answers": [
+      "had"
+     ]
+    },
+    {
+     "sentence": "She is have her nails done right now.",
+     "wrong": 2,
+     "answers": [
+      "having"
+     ]
+    },
+    {
+     "sentence": "Did you have painted your room?",
+     "wrong": [
+      2,
+      5
+     ],
+     "answers": [
+      "have your room painted"
+     ]
+    },
+    {
+     "sentence": "He has had his appendix remove.",
+     "wrong": 5,
+     "answers": [
+      "removed"
+     ]
+    },
+    {
+     "sentence": "We must get the locks change.",
+     "wrong": 5,
+     "answers": [
+      "changed"
+     ]
+    },
+    {
+     "sentence": "How often do you let your eyes tested?",
+     "wrong": 4,
+     "answers": [
+      "have",
+      "get"
+     ]
+    }
+   ]
+  },
+  {
+   "format": "sort",
+   "title": "Zuordnen",
+   "subtitle": "Wer macht die Arbeit?",
+   "instruction": "Macht die Person es selbst, lässt sie es machen, oder ist ihr etwas Unangenehmes passiert?",
+   "categories": [
+    "selbst gemacht",
+    "machen lassen",
+    "Unangenehmes erlebt"
+   ],
+   "items": [
+    {
+     "text": "I had painted the fence.",
+     "cat": 0
+    },
+    {
+     "text": "I had the fence painted.",
+     "cat": 1
+    },
+    {
+     "text": "I had my fence damaged.",
+     "cat": 2
+    },
+    {
+     "text": "She is cutting her hair.",
+     "cat": 0
+    },
+    {
+     "text": "She is having her hair cut.",
+     "cat": 1
+    },
+    {
+     "text": "He had his passport stolen.",
+     "cat": 2
+    },
+    {
+     "text": "We repaired the roof.",
+     "cat": 0
+    },
+    {
+     "text": "We had the roof repaired.",
+     "cat": 1
+    },
+    {
+     "text": "They had their car scratched.",
+     "cat": 2
+    }
+   ]
+  },
+  {
+   "format": "free",
+   "title": "Fehler korrigieren",
+   "subtitle": "Typische Fehler",
+   "instruction": "Jeder Satz enthält einen typischen Fehler. Schreib den ganzen Satz richtig.",
+   "items": [
+    {
+     "task": "I let my bike repair.",
+     "answers": [
+      "I had my bike repaired.",
+      "I got my bike repaired.",
+      "I have had my bike repaired."
+     ]
+    },
+    {
+     "task": "She has cut her hair at the salon every month.",
+     "answers": [
+      "She has her hair cut at the salon every month.",
+      "She gets her hair cut at the salon every month."
+     ]
+    },
+    {
+     "task": "He had stolen his wallet on the bus. (Er wurde bestohlen.)",
+     "answers": [
+      "He had his wallet stolen on the bus.",
+      "He got his wallet stolen on the bus."
+     ]
+    },
+    {
+     "task": "Where did you have repair your phone?",
+     "answers": [
+      "Where did you have your phone repaired?",
+      "Where did you get your phone repaired?"
+     ]
+    },
+    {
+     "task": "We are getting installed a new alarm.",
+     "answers": [
+      "We are getting a new alarm installed.",
+      "We are having a new alarm installed."
+     ]
+    },
+    {
+     "task": "Had you your eyes tested last year?",
+     "answers": [
+      "Did you have your eyes tested last year?",
+      "Did you get your eyes tested last year?"
+     ]
+    }
+   ]
   }
- ]
+ ],
+ "exerciseTitles": {
+  "leicht": [
+   "",
+   "",
+   "Dienstleistungen",
+   "Unangenehme Erlebnisse"
+  ],
+  "mittel": [
+   "",
+   "",
+   "Zeitformen",
+   "Fragen und Verneinung"
+  ],
+  "schwer": [
+   "",
+   "",
+   "have oder selbst machen?",
+   "Umformen: have something done"
+  ],
+  "profi": [
+   "",
+   "get, have und have had"
+  ]
+ }
 }

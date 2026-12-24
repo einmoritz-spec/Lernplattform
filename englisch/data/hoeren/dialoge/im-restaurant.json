@@ -15,8 +15,8 @@
      "who": "you",
      "options": [
       "Yes, please. I'd like the fish and chips.",
-      "Yes. Give me fish and chips.",
-      "Yes, I want have fish and chips."
+      "Yes, please. I'd like to have become the fish and chips.",
+      "Yes, please. I'll to have the fish and chips."
      ],
      "correctIndex": 0
     },
@@ -28,8 +28,8 @@
      "who": "you",
      "options": [
       "No, thank you. Could I have a salad instead?",
-      "No. Salad.",
-      "No, I am not liking peas."
+      "No, thank you. Could I become a salad instead?",
+      "No, thank you. Could I have instead of a salad?"
      ],
      "correctIndex": 0
     },
@@ -41,8 +41,8 @@
      "who": "you",
      "options": [
       "An orange juice, please.",
-      "I would like to drinking orange juice.",
-      "Juice of orange."
+      "I'd like to drinking an orange juice, please.",
+      "An orange's juice, please."
      ],
      "correctIndex": 0
     },
@@ -54,8 +54,8 @@
      "who": "you",
      "options": [
       "No, that's all, thanks.",
-      "No, it is everything.",
-      "Nothing more, go."
+      "No, that was it everything, thanks.",
+      "No, anything else, thanks."
      ],
      "correctIndex": 0
     },
@@ -67,8 +67,8 @@
      "who": "you",
      "options": [
       "Could we have the bill, please?",
-      "We want pay now.",
-      "Bring the money paper."
+      "Could we have the check mark, please?",
+      "Could we become the bill, please?"
      ],
      "correctIndex": 0
     },
@@ -90,8 +90,8 @@
      "who": "you",
      "options": [
       "Yes, we booked a table for four under the name Schmidt.",
-      "Yes, we have booked a table for four with the name Schmidt.",
-      "Yes, we reserve a table for four by Schmidt."
+      "Yes, we booked a table for four on the name from Schmidt.",
+      "Yes, we've reserved a table for four by Schmidt."
      ],
      "correctIndex": 0
     },
@@ -103,8 +103,8 @@
      "who": "you",
      "options": [
       "Outside, please, if that's possible.",
-      "Outside, please, if it is possibly.",
-      "Outside, please, when that's possible."
+      "Outside, please, if that's possibly.",
+      "Outside, please, when it would be possible to."
      ],
      "correctIndex": 0
     },
@@ -116,8 +116,8 @@
      "who": "you",
      "options": [
       "Could we have a jug of water and two lemonades, please?",
-      "Could we have a jug water and two lemonades?",
-      "We want a jug of water and two lemonades."
+      "Could we have a jug water and two lemonades, please?",
+      "Could we become a jug of water and two lemonades, please?"
      ],
      "correctIndex": 0
     },
@@ -128,11 +128,60 @@
     {
      "who": "you",
      "options": [
-      "Thank you. Could you also bring the children's menu, please?",
-      "Thank you. Could you also bring the menu for children?",
-      "Thank you. Please also bring menu of children."
+      "Thank you. Could you also bring us the children's menu, please?",
+      "Thank you. Could you also bring us the childrens menu card, please?",
+      "Thank you. Could you also bring to us the menu of childs, please?"
      ],
      "correctIndex": 0
+    }
+   ]
+  },
+  {
+   "title": "Etwas stimmt nicht",
+   "situation": "Im Restaurant bekommst du das falsche Essen.",
+   "lines": [
+    {
+     "who": "Waiter",
+     "text": "One tomato soup. Enjoy!"
+    },
+    {
+     "who": "you",
+     "options": [
+      "Excuse me, I'm afraid I ordered the chicken soup.",
+      "Excuse me, I'm afraid I have order the chicken soup.",
+      "Excuse me, I'm afraid I was ordering me the chicken soup not."
+     ],
+     "correctIndex": 0
+    },
+    {
+     "who": "Waiter",
+     "text": "Oh, I'm terribly sorry. I'll change it straight away."
+    },
+    {
+     "who": "you",
+     "options": [
+      "Thank you. No problem at all.",
+      "Thank you. It makes nothing.",
+      "Thank you. No thing for that."
+     ],
+     "correctIndex": 0
+    },
+    {
+     "who": "Waiter",
+     "text": "Here's your chicken soup. Is everything all right now?"
+    },
+    {
+     "who": "you",
+     "options": [
+      "Yes, it's lovely. Could I have a spoon, please?",
+      "Yes, it's lovely. Could I become a spoon, please?",
+      "Yes, it tastes lovely. Could I have spoon one, please?"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "who": "Waiter",
+     "text": "Of course. Here you are."
     }
    ]
   }

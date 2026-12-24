@@ -25,6 +25,65 @@
       "in"
      ]
     ]
+   },
+   {
+    "title": "Our Classroom",
+    "text": "___ our classroom there are twenty-four desks. A big map hangs ___ the wall. Our bags are ___ (unter) the desks. The teacher's desk is ___ (neben) the window. Lessons start ___ eight o'clock ___ the morning.",
+    "blanks": [
+     [
+      "In"
+     ],
+     [
+      "on"
+     ],
+     [
+      "under",
+      "underneath"
+     ],
+     [
+      "next to",
+      "beside",
+      "by",
+      "near"
+     ],
+     [
+      "at"
+     ],
+     [
+      "in"
+     ]
+    ]
+   },
+   {
+    "title": "A Busy Week",
+    "text": "___ Monday I play football. ___ Wednesday afternoon I visit my grandad. He lives ___ a small house ___ (neben) the park. ___ the weekend I stay ___ home and read ___ bed.",
+    "blanks": [
+     [
+      "On"
+     ],
+     [
+      "On"
+     ],
+     [
+      "in"
+     ],
+     [
+      "next to",
+      "beside",
+      "by",
+      "near"
+     ],
+     [
+      "At",
+      "On"
+     ],
+     [
+      "at"
+     ],
+     [
+      "in"
+     ]
+    ]
    }
   ],
   "mittel": [
@@ -55,6 +114,63 @@
       "at"
      ]
     ]
+   },
+   {
+    "title": "Finding the Treasure",
+    "text": "Start ___ (bei) the old oak tree. Walk ___ (entlang) the path until you see a bridge. Go ___ (über) the bridge and ___ (durch) the gate. The box is hidden ___ (hinter) the shed, ___ (unter) a flat stone.",
+    "blanks": [
+     [
+      "at",
+      "by"
+     ],
+     [
+      "along"
+     ],
+     [
+      "over",
+      "across"
+     ],
+     [
+      "through"
+     ],
+     [
+      "behind"
+     ],
+     [
+      "under",
+      "underneath",
+      "beneath"
+     ]
+    ]
+   },
+   {
+    "title": "At the Zoo",
+    "text": "We went ___ the zoo ___ Saturday. We travelled there ___ train. ___ the entrance there was a long queue. The monkeys swung ___ one rope ___ another, and one of them was sitting ___ the roof of its house.",
+    "blanks": [
+     [
+      "to"
+     ],
+     [
+      "on"
+     ],
+     [
+      "by"
+     ],
+     [
+      "At",
+      "By"
+     ],
+     [
+      "from"
+     ],
+     [
+      "to"
+     ],
+     [
+      "on",
+      "atop"
+     ]
+    ]
    }
   ],
   "schwer": [
@@ -75,14 +191,129 @@
       "for"
      ],
      [
-      "under"
+      "under",
+      "underneath",
+      "beneath"
      ],
      [
       "between"
      ],
      [
       "next to",
-      "beside"
+      "beside",
+      "by",
+      "near"
+     ]
+    ]
+   },
+   {
+    "title": "Summer in Cornwall",
+    "text": "We've been coming to Cornwall ___ 2018. This year we're staying ___ a fortnight. ___ the day we explore rock pools, and ___ night we play cards. Our cottage is right ___ (an) the sea, and we can see the lighthouse ___ our bedroom window.",
+    "blanks": [
+     [
+      "since"
+     ],
+     [
+      "for"
+     ],
+     [
+      "During",
+      "In"
+     ],
+     [
+      "at"
+     ],
+     [
+      "by",
+      "beside",
+      "next to",
+      "near",
+      "on"
+     ],
+     [
+      "from"
+     ]
+    ]
+   },
+   {
+    "title": "A Message to a New Pen Friend",
+    "text": "Hi! I've lived in Bristol ___ I was born. I've played the cello ___ four years, and I usually practise ___ the evenings. I go to school ___ bike. Lessons go on ___ (bis) half past three. ___ the summer holidays I'm going to stay with my aunt ___ Scotland.",
+    "blanks": [
+     [
+      "since"
+     ],
+     [
+      "for"
+     ],
+     [
+      "in"
+     ],
+     [
+      "by",
+      "on"
+     ],
+     [
+      "until",
+      "till",
+      "to"
+     ],
+     [
+      "In",
+      "During",
+      "Over",
+      "For"
+     ],
+     [
+      "in"
+     ]
+    ]
+   }
+  ],
+  "profi": [
+   {
+    "title": "The Night Train",
+    "text": "Our train left London ___ nine ___ the evening ___ 2 April. We had a tiny cabin with one bed ___ (über) the other. ___ the night I woke up several times. Once we stopped ___ a small station ___ twenty minutes. We arrived ___ Fort William the next morning, just ___ time ___ breakfast. The mountains ___ (rund um) the town were still covered ___ snow.",
+    "blanks": [
+     [
+      "at"
+     ],
+     [
+      "in"
+     ],
+     [
+      "on"
+     ],
+     [
+      "above",
+      "over"
+     ],
+     [
+      "During",
+      "In"
+     ],
+     [
+      "at"
+     ],
+     [
+      "for"
+     ],
+     [
+      "in",
+      "at"
+     ],
+     [
+      "in"
+     ],
+     [
+      "for"
+     ],
+     [
+      "around",
+      "round"
+     ],
+     [
+      "in",
+      "with"
      ]
     ]
    }
@@ -130,7 +361,7 @@
      ]
     },
     {
-     "sentence": "We usually meet ___ Fridays.",
+     "sentence": "Our swimming club meets ___ Friday afternoons.",
      "answers": [
       "on"
      ]
@@ -142,9 +373,9 @@
      ]
     },
     {
-     "sentence": "My sister was born ___ 2014.",
+     "sentence": "We've got a spelling test ___ Thursday morning.",
      "answers": [
-      "in"
+      "on"
      ]
     },
     {
@@ -156,7 +387,7 @@
    ],
    [
     {
-     "sentence": "We celebrate New Year ___ January.",
+     "sentence": "The days are long ___ summer.",
      "answers": [
       "in"
      ]
@@ -174,15 +405,91 @@
      ]
     },
     {
-     "sentence": "The shop closes ___ eight o'clock.",
+     "sentence": "I always feel sleepy ___ the morning.",
      "answers": [
-      "at"
+      "in"
      ]
     },
     {
      "sentence": "We go skiing ___ winter.",
      "answers": [
       "in"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "Owls wake up ___ night.",
+     "answers": [
+      "at"
+     ]
+    },
+    {
+     "sentence": "The school play is ___ 12 July.",
+     "answers": [
+      "on"
+     ]
+    },
+    {
+     "sentence": "The leaves turn brown ___ autumn.",
+     "answers": [
+      "in"
+     ]
+    },
+    {
+     "sentence": "Do you get lots of presents ___ your birthday?",
+     "answers": [
+      "on"
+     ]
+    },
+    {
+     "sentence": "The first train leaves ___ a quarter past five.",
+     "answers": [
+      "at"
+     ]
+    },
+    {
+     "sentence": "My mum often gets home late ___ the evening.",
+     "answers": [
+      "in"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "Grandma isn't ___ home today.",
+     "answers": [
+      "at"
+     ]
+    },
+    {
+     "sentence": "The goldfish are swimming ___ the pond.",
+     "answers": [
+      "in"
+     ]
+    },
+    {
+     "sentence": "Who is that ___ the front door?",
+     "answers": [
+      "at"
+     ]
+    },
+    {
+     "sentence": "The orange juice is ___ the fridge.",
+     "answers": [
+      "in"
+     ]
+    },
+    {
+     "sentence": "You'll find the photo ___ page ten.",
+     "answers": [
+      "on"
+     ]
+    },
+    {
+     "sentence": "A ladybird is sitting ___ my arm.",
+     "answers": [
+      "on"
      ]
     }
    ]
@@ -198,13 +505,15 @@
     {
      "sentence": "I put the keys ___ the drawer. (hinein)",
      "answers": [
-      "in"
+      "in",
+      "into"
      ]
     },
     {
-     "sentence": "We always have dinner ___ 7 o'clock.",
+     "sentence": "Please wait for me ___ the bus stop. (an)",
      "answers": [
-      "at"
+      "at",
+      "by"
      ]
     },
     {
@@ -214,21 +523,22 @@
      ]
     },
     {
-     "sentence": "There are a lot of books ___ that box. (darin)",
+     "sentence": "There's a bench ___ the two apple trees. (zwischen)",
      "answers": [
-      "in"
+      "between"
      ]
     },
     {
-     "sentence": "We always eat ___ half past six.",
+     "sentence": "A helicopter is circling ___ our house. (über)",
      "answers": [
-      "at"
+      "above",
+      "over"
      ]
     },
     {
-     "sentence": "I found my glasses ___ the table. (auf)",
+     "sentence": "The cat is hiding ___ the curtain. (hinter)",
      "answers": [
-      "on"
+      "behind"
      ]
     }
    ],
@@ -240,9 +550,10 @@
      ]
     },
     {
-     "sentence": "There's a poster ___ my bedroom wall.",
+     "sentence": "The car is parked ___ our house. (vor)",
      "answers": [
-      "on"
+      "in front of",
+      "outside"
      ]
     },
     {
@@ -252,9 +563,11 @@
      ]
     },
     {
-     "sentence": "We meet ___ midday every Monday.",
+     "sentence": "Come and sit ___ me, there's a free chair. (neben)",
      "answers": [
-      "at"
+      "next to",
+      "beside",
+      "by"
      ]
     },
     {
@@ -264,9 +577,108 @@
      ]
     },
     {
-     "sentence": "There's some money ___ this envelope. (darin)",
+     "sentence": "Our school is ___ the library. (gegenüber)",
      "answers": [
+      "opposite",
+      "across from",
+      "across the road from",
+      "across the street from"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "We're going ___ the zoo tomorrow.",
+     "answers": [
+      "to"
+     ]
+    },
+    {
+     "sentence": "The frog jumped ___ the water and disappeared. (hinein)",
+     "answers": [
+      "into",
       "in"
+     ]
+    },
+    {
+     "sentence": "The magician pulled a rabbit ___ his hat. (aus … heraus)",
+     "answers": [
+      "out of",
+      "from"
+     ]
+    },
+    {
+     "sentence": "I got this postcard ___ my uncle.",
+     "answers": [
+      "from"
+     ]
+    },
+    {
+     "sentence": "The cat jumped ___ the table onto the floor. (von … herunter)",
+     "answers": [
+      "off",
+      "from",
+      "down from"
+     ]
+    },
+    {
+     "sentence": "We walked ___ the bridge to the other side. (über)",
+     "answers": [
+      "over",
+      "across"
+     ]
+    },
+    {
+     "sentence": "The train goes ___ a long tunnel. (durch)",
+     "answers": [
+      "through"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "Your slippers are ___ the bed. (unter)",
+     "answers": [
+      "under",
+      "underneath",
+      "beneath"
+     ]
+    },
+    {
+     "sentence": "A big lamp hangs ___ the dining table. (über)",
+     "answers": [
+      "over",
+      "above"
+     ]
+    },
+    {
+     "sentence": "I sit ___ Lena and Omar. (zwischen)",
+     "answers": [
+      "between"
+     ]
+    },
+    {
+     "sentence": "Our garage is ___ the house. (hinter)",
+     "answers": [
+      "behind"
+     ]
+    },
+    {
+     "sentence": "The chemist's is ___ the bank. (neben)",
+     "answers": [
+      "next to",
+      "beside",
+      "by"
+     ]
+    },
+    {
+     "sentence": "We had a picnic ___ the lake. (an, bei)",
+     "answers": [
+      "by",
+      "beside",
+      "near",
+      "next to",
+      "at"
      ]
     }
    ]
@@ -318,7 +730,7 @@
      ]
     },
     {
-     "sentence": "We've lived in this town ___ 2016.",
+     "sentence": "The museum has been closed ___ the big fire.",
      "answers": [
       "since"
      ]
@@ -338,13 +750,13 @@
    ],
    [
     {
-     "sentence": "She has studied English ___ three years.",
+     "sentence": "Look, it's been raining ___ hours!",
      "answers": [
       "for"
      ]
     },
     {
-     "sentence": "He hasn't called ___ Tuesday.",
+     "sentence": "I've had this cough ___ the weekend.",
      "answers": [
       "since"
      ]
@@ -356,7 +768,7 @@
      ]
     },
     {
-     "sentence": "They have been married ___ twenty years.",
+     "sentence": "Dad has had the same old car ___ ages.",
      "answers": [
       "for"
      ]
@@ -365,6 +777,101 @@
      "sentence": "I haven't slept well ___ a week.",
      "answers": [
       "for"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "Nobody is allowed to talk ___ the test. (während)",
+     "answers": [
+      "during",
+      "in"
+     ]
+    },
+    {
+     "sentence": "We're staying in Wales ___ Sunday. On Monday we go home. (bis)",
+     "answers": [
+      "until",
+      "till"
+     ]
+    },
+    {
+     "sentence": "Please hand in your project ___ Friday at the latest. (bis spätestens)",
+     "answers": [
+      "by",
+      "before"
+     ]
+    },
+    {
+     "sentence": "The shop is open from nine ___ five.",
+     "answers": [
+      "to",
+      "until",
+      "till"
+     ]
+    },
+    {
+     "sentence": "We moved here three years ___.",
+     "answers": [
+      "ago"
+     ]
+    },
+    {
+     "sentence": "I fell asleep ___ the film. (während)",
+     "answers": [
+      "during",
+      "in"
+     ]
+    },
+    {
+     "sentence": "Be home ___ eight o'clock, not a minute later!",
+     "answers": [
+      "by",
+      "before"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "We go to school ___ bus.",
+     "answers": [
+      "by"
+     ]
+    },
+    {
+     "sentence": "My brother usually goes there ___ foot.",
+     "answers": [
+      "on"
+     ]
+    },
+    {
+     "sentence": "I saw the match ___ television.",
+     "answers": [
+      "on"
+     ]
+    },
+    {
+     "sentence": "Who's the girl ___ this picture?",
+     "answers": [
+      "in"
+     ]
+    },
+    {
+     "sentence": "We're ___ holiday next week.",
+     "answers": [
+      "on"
+     ]
+    },
+    {
+     "sentence": "How do you say this ___ English?",
+     "answers": [
+      "in"
+     ]
+    },
+    {
+     "sentence": "She's talking to Gran ___ the phone.",
+     "answers": [
+      "on"
      ]
     }
    ]
@@ -407,9 +914,14 @@
      ]
     },
     {
-     "sentence": "My grandparents got married ___ 1975.",
-     "answers": [
-      "in"
+     "sentence": "Turn left ___ the traffic lights, and the pool is ___ your right.",
+     "blanks": [
+      [
+       "at"
+      ],
+      [
+       "on"
+      ]
      ]
     },
     {
@@ -419,7 +931,97 @@
        "on"
       ],
       [
+       "in",
+       "of"
+      ]
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "School starts ___ eight, except ___ Fridays.",
+     "blanks": [
+      [
+       "at"
+      ],
+      [
+       "on"
+      ]
+     ]
+    },
+    {
+     "sentence": "___ Christmas we visit Gran, and ___ Christmas Day she always cooks a goose.",
+     "blanks": [
+      [
+       "At",
+       "Over",
+       "For"
+      ],
+      [
+       "on"
+      ]
+     ]
+    },
+    {
+     "sentence": "Our plane leaves ___ six ___ the morning ___ 3 August.",
+     "blanks": [
+      [
+       "at"
+      ],
+      [
        "in"
+      ],
+      [
+       "on"
+      ]
+     ]
+    },
+    {
+     "sentence": "We arrived ___ the airport early, so we had to wait ___ our flight ___ three hours.",
+     "blanks": [
+      [
+       "at"
+      ],
+      [
+       "for"
+      ],
+      [
+       "for"
+      ]
+     ]
+    },
+    {
+     "sentence": "I haven't seen Max ___ last week; he's been ___ bed with flu ___ Tuesday.",
+     "blanks": [
+      [
+       "since"
+      ],
+      [
+       "in"
+      ],
+      [
+       "since"
+      ]
+     ]
+    },
+    {
+     "sentence": "___ the end of the film, everyone was crying. (Zeitpunkt: am Ende)",
+     "blanks": [
+      [
+       "At",
+       "By"
+      ]
+     ]
+    },
+    {
+     "sentence": "Don't get ___ the train before it stops, and wait ___ the platform. (aussteigen: aus … heraus)",
+     "blanks": [
+      [
+       "off",
+       "out of"
+      ],
+      [
+       "on"
       ]
      ]
     }
@@ -431,7 +1033,7 @@
    "title": "Runde 1",
    "items": [
     {
-     "question": "My birthday is ___ May.",
+     "question": "Bonfire Night is ___ November.",
      "options": [
       "at",
       "on",
@@ -440,7 +1042,7 @@
      "correctIndex": 2
     },
     {
-     "question": "We meet ___ Mondays.",
+     "question": "We have art ___ Wednesdays.",
      "options": [
       "at",
       "on",
@@ -458,16 +1060,16 @@
      "correctIndex": 0
     },
     {
-     "question": "He has lived here ___ 2019.",
+     "question": "My uncle has been a pilot ___ 2015.",
      "options": [
       "for",
       "since",
-      "at"
+      "ago"
      ],
      "correctIndex": 1
     },
     {
-     "question": "We waited ___ two hours.",
+     "question": "The baby slept ___ three hours.",
      "options": [
       "for",
       "since",
@@ -476,7 +1078,7 @@
      "correctIndex": 0
     },
     {
-     "question": "She was born ___ 2012.",
+     "question": "Our house was built ___ 1998.",
      "options": [
       "at",
       "on",
@@ -490,7 +1092,7 @@
    "title": "Runde 2",
    "items": [
     {
-     "question": "We've lived here ___ 2018.",
+     "question": "I've had my hamster ___ Easter.",
      "options": [
       "for",
       "since",
@@ -499,7 +1101,7 @@
      "correctIndex": 1
     },
     {
-     "question": "They waited ___ an hour.",
+     "question": "They talked ___ an hour.",
      "options": [
       "for",
       "since",
@@ -508,7 +1110,7 @@
      "correctIndex": 0
     },
     {
-     "question": "The lesson starts ___ nine.",
+     "question": "Bats come out ___ night.",
      "options": [
       "at",
       "on",
@@ -517,7 +1119,7 @@
      "correctIndex": 0
     },
     {
-     "question": "I go swimming ___ Sundays.",
+     "question": "We don't go to school ___ Sundays.",
      "options": [
       "at",
       "on",
@@ -544,6 +1146,151 @@
      "correctIndex": 0
     }
    ]
+  },
+  {
+   "title": "Orte und Richtungen",
+   "items": [
+    {
+     "question": "There's a fly ___ the ceiling.",
+     "options": [
+      "in",
+      "on",
+      "at"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "My grandma lives ___ a village.",
+     "options": [
+      "in",
+      "at",
+      "on"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "Please don't walk ___ the grass!",
+     "options": [
+      "in",
+      "at",
+      "on"
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "The shop is ___ the bank and the café.",
+     "options": [
+      "among",
+      "behind",
+      "between"
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "I'll meet you in ___ of the cinema.",
+     "options": [
+      "before",
+      "front",
+      "ahead"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "The ball rolled ___ the bed, and now I can't reach it.",
+     "options": [
+      "under",
+      "over",
+      "into"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "He jumped ___ the swimming pool.",
+     "options": [
+      "into",
+      "at",
+      "to"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "There was one red tulip ___ hundreds of yellow ones.",
+     "options": [
+      "between",
+      "above",
+      "among"
+     ],
+     "correctIndex": 2
+    }
+   ]
+  },
+  {
+   "title": "Zeit gemischt",
+   "items": [
+    {
+     "question": "Our holidays start ___ 20 July.",
+     "options": [
+      "in",
+      "at",
+      "on"
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "Let's meet ___ Saturday evening.",
+     "options": [
+      "in",
+      "on",
+      "at"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "Dinner will be ready ___ ten minutes.",
+     "options": [
+      "in",
+      "since",
+      "at"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "The castle was built 900 years ___.",
+     "options": [
+      "ago",
+      "before",
+      "since"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "You mustn't eat ___ the lesson.",
+     "options": [
+      "while",
+      "since",
+      "during"
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "Finish your homework ___ Friday, please.",
+     "options": [
+      "until",
+      "by",
+      "since"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "The pool is open ___ six o'clock; then it closes.",
+     "options": [
+      "by",
+      "until",
+      "since"
+     ],
+     "correctIndex": 1
+    }
+   ]
   }
  ],
  "more": [
@@ -553,48 +1300,49 @@
    "instruction": "Tippe das falsche Wort an und schreibe die Korrektur daneben.",
    "items": [
     {
-     "sentence": "My birthday is on May.",
-     "wrong": 3,
+     "sentence": "Our school fair is on June.",
+     "wrong": 4,
      "answers": [
       "in"
      ]
     },
     {
-     "sentence": "We meet in Mondays.",
-     "wrong": 2,
-     "answers": [
-      "on"
-     ]
-    },
-    {
-     "sentence": "The film starts on 8 pm.",
+     "sentence": "The match begins on 3 pm.",
      "wrong": 3,
      "answers": [
       "at"
      ]
     },
     {
-     "sentence": "I have lived here for 2019.",
+     "sentence": "I have piano lessons in Thursdays.",
      "wrong": 4,
+     "answers": [
+      "on"
+     ]
+    },
+    {
+     "sentence": "My aunt has been a doctor for 2019.",
+     "wrong": 6,
      "answers": [
       "since"
      ]
     },
     {
-     "sentence": "She was born at 2012.",
-     "wrong": 3,
+     "sentence": "The school was opened at 1965.",
+     "wrong": 4,
      "answers": [
       "in"
      ]
     },
     {
-     "sentence": "We waited since two hours.",
-     "wrong": 2,
+     "sentence": "They've been chatting since twenty minutes.",
+     "wrong": 3,
      "answers": [
       "for"
      ]
     }
-   ]
+   ],
+   "subtitle": "at, on, in, for, since"
   },
   {
    "format": "match",
@@ -603,11 +1351,11 @@
    "pairs": [
     {
      "left": "The shop opens at",
-     "right": "nine o'clock."
+     "right": "half past eight."
     },
     {
      "left": "We usually go skiing in",
-     "right": "winter."
+     "right": "February."
     },
     {
      "left": "My birthday party is on",
@@ -619,13 +1367,402 @@
     },
     {
      "left": "I haven't seen her since",
-     "right": "Christmas."
+     "right": "we left primary school."
     },
     {
-     "left": "The keys are on",
+     "left": "The keys are lying on",
      "right": "the kitchen table."
+    }
+   ],
+   "subtitle": "Zeit und Ort"
+  },
+  {
+   "format": "order",
+   "title": "Sätze bauen",
+   "subtitle": "Sätze mit Präpositionen",
+   "instruction": "Bring die Wörter in die richtige Reihenfolge.",
+   "items": [
+    "The cat is sleeping under the kitchen table.",
+    "Is your bike behind the garage?",
+    "I was born on the first of June.",
+    "The dog jumped into the river.",
+    "There is a bank opposite the station.",
+    "He has been ill since Monday.",
+    "Our friends are waiting outside the cinema.",
+    "She put the letter into her pocket."
+   ]
+  },
+  {
+   "format": "free",
+   "title": "Umformen",
+   "subtitle": "Anders gesagt",
+   "instruction": "Forme den Satz so um, wie es vorne steht, und schreibe den ganzen Satz.",
+   "items": [
+    {
+     "task": "Mit behind: The house is in front of the tree.",
+     "answers": [
+      "The tree is behind the house."
+     ]
+    },
+    {
+     "task": "Mit in front of: The shed is behind the house.",
+     "answers": [
+      "The house is in front of the shed."
+     ]
+    },
+    {
+     "task": "Mit under: The lamp is above the table.",
+     "answers": [
+      "The table is under the lamp."
+     ]
+    },
+    {
+     "task": "Mit since: I moved here in May. I'm still here.",
+     "answers": [
+      "I have been here since May.",
+      "I have lived here since May.",
+      "I have been living here since May."
+     ]
+    },
+    {
+     "task": "Mit for: Tom got his dog two years ago.",
+     "answers": [
+      "Tom has had his dog for two years."
+     ]
+    },
+    {
+     "task": "Mit by: We go to Spain in our car.",
+     "answers": [
+      "We go to Spain by car."
+     ]
+    },
+    {
+     "task": "Mit on foot: I walk to school.",
+     "answers": [
+      "I go to school on foot.",
+      "I get to school on foot."
+     ]
+    }
+   ]
+  },
+  {
+   "format": "free",
+   "title": "Fehler korrigieren",
+   "subtitle": "Typische Fehler",
+   "instruction": "In jedem Satz steckt ein Fehler. Schreibe den Satz richtig.",
+   "items": [
+    {
+     "task": "I'm going in the cinema tonight.",
+     "answers": [
+      "I'm going to the cinema tonight."
+     ]
+    },
+    {
+     "task": "We arrived to Berlin late.",
+     "answers": [
+      "We arrived in Berlin late."
+     ]
+    },
+    {
+     "task": "She is at home since two hours.",
+     "answers": [
+      "She has been at home for two hours.",
+      "She has been home for two hours."
+     ]
+    },
+    {
+     "task": "I go to school with the bus.",
+     "answers": [
+      "I go to school by bus.",
+      "I go to school on the bus.",
+      "I take the bus to school."
+     ]
+    },
+    {
+     "task": "We'll see you on next Friday.",
+     "answers": [
+      "We'll see you next Friday."
+     ]
+    },
+    {
+     "task": "I saw it in television.",
+     "answers": [
+      "I saw it on television.",
+      "I saw it on TV.",
+      "I saw it on the television.",
+      "I saw it on the TV."
+     ]
+    },
+    {
+     "task": "My birthday is at 3 May.",
+     "answers": [
+      "My birthday is on 3 May.",
+      "My birthday is on 3rd May.",
+      "My birthday is on May 3.",
+      "My birthday is on May 3rd.",
+      "My birthday is on the third of May.",
+      "My birthday is on the 3rd of May."
+     ]
+    }
+   ]
+  },
+  {
+   "format": "free",
+   "title": "Übersetzen",
+   "subtitle": "Zeit und Ort",
+   "instruction": "Übersetze ins Englische.",
+   "items": [
+    {
+     "task": "Die Katze liegt unter dem Bett.",
+     "answers": [
+      "The cat is under the bed.",
+      "The cat is lying under the bed.",
+      "The cat is underneath the bed.",
+      "The cat is lying underneath the bed."
+     ]
+    },
+    {
+     "task": "Wir treffen uns am Montag um vier Uhr.",
+     "answers": [
+      "We are meeting on Monday at four o'clock.",
+      "We are meeting on Monday at four.",
+      "We are meeting at four o'clock on Monday.",
+      "We are meeting at four on Monday.",
+      "We'll meet on Monday at four o'clock.",
+      "We'll meet on Monday at four.",
+      "We'll meet at four o'clock on Monday.",
+      "We'll meet at four on Monday.",
+      "We meet on Monday at four o'clock.",
+      "We meet on Monday at four.",
+      "We meet at four o'clock on Monday.",
+      "We meet at four on Monday.",
+      "We're going to meet on Monday at four o'clock.",
+      "We're going to meet on Monday at four.",
+      "We're going to meet at four o'clock on Monday.",
+      "We're going to meet at four on Monday."
+     ]
+    },
+    {
+     "task": "Ich wohne seit 2019 hier.",
+     "answers": [
+      "I have lived here since 2019.",
+      "I have been living here since 2019."
+     ]
+    },
+    {
+     "task": "Er ist zu Hause.",
+     "answers": [
+      "He is at home.",
+      "He is home."
+     ]
+    },
+    {
+     "task": "Im Winter fahren wir Ski.",
+     "answers": [
+      "We go skiing in winter.",
+      "In winter we go skiing.",
+      "We go skiing in the winter.",
+      "In the winter we go skiing.",
+      "In winter we ski.",
+      "We ski in winter."
+     ]
+    },
+    {
+     "task": "Der Supermarkt ist gegenüber der Schule.",
+     "answers": [
+      "The supermarket is opposite the school.",
+      "The supermarket is across from the school.",
+      "The supermarket is across the road from the school.",
+      "The supermarket is across the street from the school."
+     ]
+    },
+    {
+     "task": "Wir haben zwei Stunden lang gewartet.",
+     "answers": [
+      "We waited for two hours.",
+      "We waited two hours.",
+      "We have waited for two hours.",
+      "We have been waiting for two hours.",
+      "We have waited two hours."
+     ]
+    }
+   ]
+  },
+  {
+   "format": "spot",
+   "title": "Fehler finden",
+   "subtitle": "Ort und Richtung",
+   "instruction": "Tippe das falsche Wort an und schreibe die Korrektur daneben.",
+   "items": [
+    {
+     "sentence": "She is waiting on the bus stop.",
+     "wrong": 3,
+     "answers": [
+      "at"
+     ]
+    },
+    {
+     "sentence": "We are flying in Italy this summer.",
+     "wrong": 3,
+     "answers": [
+      "to"
+     ]
+    },
+    {
+     "sentence": "There is a poster at the ceiling.",
+     "wrong": 4,
+     "answers": [
+      "on"
+     ]
+    },
+    {
+     "sentence": "We go to school per bus.",
+     "wrong": 4,
+     "answers": [
+      "by"
+     ]
+    },
+    {
+     "sentence": "The shop is next of the bank.",
+     "wrong": 4,
+     "answers": [
+      "to"
+     ]
+    },
+    {
+     "sentence": "Look on the picture above.",
+     "wrong": 1,
+     "answers": [
+      "at"
+     ]
+    },
+    {
+     "sentence": "I can't, I'm at holiday.",
+     "wrong": 3,
+     "answers": [
+      "on"
+     ]
+    }
+   ]
+  },
+  {
+   "format": "match",
+   "title": "Satzhälften verbinden",
+   "subtitle": "Was passt zusammen?",
+   "instruction": "Verbinde die Satzanfänge mit dem passenden Ende.",
+   "pairs": [
+    {
+     "left": "My swimming lesson is on",
+     "right": "Thursday afternoon."
+    },
+    {
+     "left": "Owls hunt mainly at",
+     "right": "night."
+    },
+    {
+     "left": "Strawberries are ripe in",
+     "right": "June."
+    },
+    {
+     "left": "The boat sailed under",
+     "right": "the old bridge."
+    },
+    {
+     "left": "The squirrel climbed up",
+     "right": "the tree trunk."
+    },
+    {
+     "left": "The postman pushed the card through",
+     "right": "the letter box."
+    }
+   ]
+  },
+  {
+   "format": "sort",
+   "title": "Zuordnen",
+   "subtitle": "at, on oder in?",
+   "instruction": "Welche Präposition gehört zur Zeitangabe? Ordne zu.",
+   "categories": [
+    "at",
+    "on",
+    "in"
+   ],
+   "items": [
+    {
+     "text": "… Monday",
+     "cat": 1
+    },
+    {
+     "text": "… seven o'clock",
+     "cat": 0
+    },
+    {
+     "text": "… July",
+     "cat": 2
+    },
+    {
+     "text": "… 2030",
+     "cat": 2
+    },
+    {
+     "text": "… night",
+     "cat": 0
+    },
+    {
+     "text": "… my birthday",
+     "cat": 1
+    },
+    {
+     "text": "… the morning",
+     "cat": 2
+    },
+    {
+     "text": "… Friday evening",
+     "cat": 1
+    },
+    {
+     "text": "… the weekend",
+     "cat": 0
+    },
+    {
+     "text": "… 5 June",
+     "cat": 1
+    },
+    {
+     "text": "… spring",
+     "cat": 2
+    },
+    {
+     "text": "… lunchtime",
+     "cat": 0
     }
    ]
   }
- ]
+ ],
+ "exerciseTitles": {
+  "leicht": [
+   "",
+   "",
+   "",
+   "Zeit: at, on oder in?",
+   "Ort: at, on oder in?"
+  ],
+  "mittel": [
+   "",
+   "",
+   "Richtung: to, into, out of, from …",
+   "Wo ist was?"
+  ],
+  "schwer": [
+   "",
+   "",
+   "",
+   "during, until, by und ago",
+   "Feste Wendungen"
+  ],
+  "profi": [
+   "",
+   "Mehrere Lücken"
+  ]
+ }
 }

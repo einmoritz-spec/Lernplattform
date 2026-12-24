@@ -52,9 +52,9 @@
    ],
    [
     {
-     "sentence": "We usually ___ (walk) to school.",
+     "sentence": "We usually ___ (buy) our bread at the bakery.",
      "answers": [
-      "walk"
+      "buy"
      ]
     },
     {
@@ -65,9 +65,9 @@
      ]
     },
     {
-     "sentence": "Look! It ___ (snow).",
+     "sentence": "Shh! My little sister ___ (hide) behind the curtain.",
      "answers": [
-      "is snowing"
+      "is hiding"
      ]
     },
     {
@@ -111,9 +111,9 @@
      ]
     },
     {
-     "sentence": "Look! It ___ (snow).",
+     "sentence": "Look! That man ___ (feed) the swans.",
      "answers": [
-      "is snowing"
+      "is feeding"
      ]
     },
     {
@@ -196,10 +196,10 @@
      ]
     },
     {
-     "sentence": "I ___ (not / understand) this word.",
+     "sentence": "My grandparents ___ (not / own) a computer.",
      "answers": [
-      "don't understand",
-      "do not understand"
+      "don't own",
+      "do not own"
      ]
     },
     {
@@ -272,7 +272,7 @@
      ]
     },
     {
-     "sentence": "This cake ___ (smell) wonderful!",
+     "sentence": "Your new perfume ___ (smell) lovely!",
      "answers": [
       "smells"
      ]
@@ -290,10 +290,10 @@
      ]
     },
     {
-     "sentence": "I ___ (not / see) what you mean.",
+     "sentence": "I ___ (not / agree) with you.",
      "answers": [
-      "don't see",
-      "do not see"
+      "don't agree",
+      "do not agree"
      ]
     }
    ],
@@ -400,15 +400,16 @@
    ],
    [
     {
-     "sentence": "I ___ (know) the answer.",
+     "sentence": "I ___ (prefer) tea to coffee.",
      "answers": [
-      "know"
+      "prefer"
      ]
     },
     {
-     "sentence": "This soup ___ (taste) great.",
+     "sentence": "This mistake ___ (not / matter).",
      "answers": [
-      "tastes"
+      "doesn't matter",
+      "does not matter"
      ]
     },
     {
@@ -480,9 +481,9 @@
   "schwer": [
    [
     {
-     "sentence": "This soup ___ (taste) amazing!",
+     "sentence": "That ___ (sound) like a brilliant idea!",
      "answers": [
-      "tastes"
+      "sounds"
      ]
     },
     {
@@ -512,15 +513,21 @@
      ]
     },
     {
-     "sentence": "This soup ___ (taste) delicious right now.",
+     "sentence": "I can't talk now – I ___ (taste) the soup to see if it needs pepper.",
      "answers": [
-      "tastes"
+      "am tasting"
      ]
     },
     {
-     "sentence": "He ___ (usually / drive) to work, but today he is walking.",
-     "answers": [
-      "usually drives"
+     "sentence": "The library normally ___ (close) at six, but this week it ___ (stay) open until eight.",
+     "blanks": [
+      [
+       "closes"
+      ],
+      [
+       "is staying",
+       "will stay"
+      ]
      ]
     },
     {
@@ -559,36 +566,31 @@
      ]
     },
     {
-     "sentence": "He ___ (usually / not / eat) breakfast, but he ___ (eat) some today.",
+     "sentence": "Our teacher usually ___ (explain) everything twice, but today she ___ (let) us find the answers ourselves.",
      "blanks": [
       [
-       "doesn't usually eat",
-       "does not usually eat",
-       "usually doesn't eat",
-       "usually does not eat"
+       "explains"
       ],
       [
-       "is eating",
-       "'s eating"
+       "is letting"
       ]
      ]
     },
     {
-     "sentence": "The scientists ___ (currently / analyse) the data, which ___ (belong) to a new study.",
+     "sentence": "Mr Ortiz ___ (collect) old maps. At the moment he ___ (look) for one from 1650.",
      "blanks": [
       [
-       "are currently analysing",
-       "are currently analyzing"
+       "collects"
       ],
       [
-       "belongs"
+       "is looking"
       ]
      ]
     },
     {
-     "sentence": "This bread ___ (taste) a bit odd.",
+     "sentence": "This old camera ___ (belong) to my grandfather.",
      "answers": [
-      "tastes"
+      "belongs"
      ]
     }
    ],
@@ -730,9 +732,9 @@
      ]
     },
     {
-     "sentence": "He ___ (usually / arrive) on time.",
+     "sentence": "My neighbour ___ (continually / park) in front of our garage!",
      "answers": [
-      "usually arrives"
+      "is continually parking"
      ]
     }
    ]
@@ -778,7 +780,8 @@
        "has"
       ],
       [
-       "looks"
+       "looks",
+       "is looking"
       ]
      ]
     },
@@ -859,7 +862,8 @@
      "sentence": "She ___ (look) tired because she ___ (work) a lot these days.",
      "blanks": [
       [
-       "looks"
+       "looks",
+       "is looking"
       ],
       [
        "is working",
@@ -870,15 +874,13 @@
    ],
    [
     {
-     "sentence": "This cake ___ (smell) delicious. – I know, I ___ (smell) it right now!",
+     "sentence": "The waiter says the fish ___ (be) very good today, but I ___ (think) of having the risotto.",
      "blanks": [
       [
-       "smells"
+       "is"
       ],
       [
-       "am smelling",
-       "'m smelling",
-       "can smell"
+       "am thinking"
       ]
      ]
     },
@@ -970,58 +972,65 @@
    "title": "Runde 1",
    "items": [
     {
-     "question": "She ___ football every Saturday.",
+     "question": "My grandpa ___ to the market every Saturday.",
      "options": [
-      "plays",
-      "is playing"
+      "walks",
+      "is walking",
+      "walk"
      ],
      "correctIndex": 0
     },
     {
-     "question": "Look! He ___ a cake.",
+     "question": "Sorry, I can't hear you. The neighbours ___ a party.",
      "options": [
-      "bakes",
-      "is baking"
+      "have",
+      "are having",
+      "has"
      ],
      "correctIndex": 1
     },
     {
-     "question": "I ___ the answer.",
+     "question": "Our cat ___ baths. She runs away every time.",
      "options": [
-      "know",
-      "am knowing"
+      "hates",
+      "is hating",
+      "hate"
      ],
      "correctIndex": 0
     },
     {
-     "question": "We usually ___ TV in the evening.",
+     "question": "We usually ___ cards after dinner.",
      "options": [
-      "watch",
-      "are watching"
+      "play",
+      "are playing",
+      "plays"
      ],
      "correctIndex": 0
     },
     {
-     "question": "Listen! Somebody ___ at the door.",
+     "question": "Who ___ at the door? Can you go and see?",
      "options": [
       "knocks",
-      "is knocking"
+      "is knocking",
+      "knock"
      ],
      "correctIndex": 1
     },
     {
-     "question": "He ___ the guitar every evening.",
+     "question": "Mr Lee ___ the flute in an orchestra. It's his job.",
      "options": [
       "plays",
-      "is playing"
+      "is playing",
+      "play"
      ],
      "correctIndex": 0
     },
     {
-     "question": "Look! She ___ a picture.",
+     "question": "Where's Ella? – She ___ her hair.",
      "options": [
-      "draws",
-      "is drawing"
+      "washes",
+      "is washing",
+      "wash"
      ],
      "correctIndex": 1
     }
@@ -1031,50 +1040,56 @@
    "title": "Runde 2",
    "items": [
     {
-     "question": "I ___ what you mean.",
+     "question": "My dad ___ how to repair a bike.",
      "options": [
-      "understand",
-      "am understanding"
+      "knows",
+      "is knowing",
+      "know"
      ],
      "correctIndex": 0
     },
     {
-     "question": "We usually ___ at home on Sundays.",
+     "question": "On Sundays we ___ at home and relax.",
      "options": [
       "stay",
-      "are staying"
+      "are staying",
+      "stays"
      ],
      "correctIndex": 0
     },
     {
-     "question": "Listen! The baby ___.",
+     "question": "Put your coat on. It ___ outside.",
      "options": [
-      "cries",
-      "is crying"
+      "freezes",
+      "is freezing",
+      "freeze"
      ],
      "correctIndex": 1
     },
     {
-     "question": "I ___ this song.",
+     "question": "Look at Tom! He ___ a yellow wig.",
      "options": [
-      "love",
-      "am loving"
+      "wears",
+      "is wearing",
+      "wear"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "Owls normally ___ at night.",
+     "options": [
+      "hunt",
+      "are hunting",
+      "hunts"
      ],
      "correctIndex": 0
     },
     {
-     "question": "We normally ___ breakfast together.",
+     "question": "I'm sorry, Mrs Roy can't come to the phone. She ___ a lesson.",
      "options": [
-      "have",
-      "are having"
-     ],
-     "correctIndex": 0
-    },
-    {
-     "question": "Listen! Someone ___.",
-     "options": [
-      "sings",
-      "is singing"
+      "teaches",
+      "is teaching",
+      "teach"
      ],
      "correctIndex": 1
     }
@@ -1093,11 +1108,11 @@
      "correctIndex": 0
     },
     {
-     "question": "Look! It ___.",
+     "question": "Our dog usually sleeps indoors, but tonight he ___ in the garden.",
      "options": [
-      "snows",
-      "is snowing",
-      "snow"
+      "sleeps",
+      "is sleeping",
+      "sleep"
      ],
      "correctIndex": 1
     },
@@ -1111,11 +1126,11 @@
      "correctIndex": 1
     },
     {
-     "question": "Be quiet! I ___.",
+     "question": "Please turn the radio down. I ___.",
      "options": [
-      "work",
-      "'m working",
-      "works"
+      "study",
+      "'m studying",
+      "studies"
      ],
      "correctIndex": 1
     },
@@ -1129,13 +1144,13 @@
      "correctIndex": 0
     },
     {
-     "question": "Listen! Someone ___ the piano.",
+     "question": "The sun ___ in the west.",
      "options": [
-      "plays",
-      "is playing",
-      "play"
+      "sets",
+      "is setting",
+      "set"
      ],
-     "correctIndex": 1
+     "correctIndex": 0
     }
    ]
   },
@@ -1143,11 +1158,11 @@
    "title": "Zustandsverben",
    "items": [
     {
-     "question": "I ___ what you mean.",
+     "question": "I ___ this answer is correct.",
      "options": [
-      "am understanding",
-      "understand",
-      "understanding"
+      "am supposing",
+      "suppose",
+      "supposes"
      ],
      "correctIndex": 1
     },
@@ -1345,15 +1360,16 @@
      ]
     },
     {
-     "task": "Verneine: He is wearing a jumper today. (usually)",
+     "task": "Gewohnheit verneinen (usually): He is wearing a jumper today.",
      "answers": [
-      "He doesn't usually wear a jumper."
+      "He doesn't usually wear a jumper.",
+      "He usually doesn't wear a jumper."
      ]
     },
     {
-     "task": "Zustandsverb: I am knowing the answer.",
+     "task": "Zustandsverb: She is wanting a hamster.",
      "answers": [
-      "I know the answer."
+      "She wants a hamster."
      ]
     }
    ]
@@ -1364,9 +1380,9 @@
    "instruction": "In jedem Satz steckt ein Fehler. Schreibe den Satz richtig.",
    "items": [
     {
-     "task": "Listen! Somebody sings.",
+     "task": "Shh! Grandma sleeps in the armchair.",
      "answers": [
-      "Listen! Somebody is singing."
+      "Shh! Grandma is sleeping in the armchair."
      ]
     },
     {
@@ -1394,9 +1410,10 @@
      ]
     },
     {
-     "task": "Look, it snows!",
+     "task": "We are visiting our aunt every Easter.",
      "answers": [
-      "Look, it is snowing!"
+      "We visit our aunt every Easter.",
+      "Every Easter we visit our aunt."
      ]
     }
    ]
@@ -1407,7 +1424,7 @@
    "subtitle": "Beide Zeiten",
    "instruction": "Bring die Wörter in die richtige Reihenfolge.",
    "items": [
-    "She usually walks but today she is cycling.",
+    "My sister normally walks, but she is cycling now.",
     "What does your mother do?",
     "What is your mother doing right now?",
     "I don't know the answer.",
@@ -1495,28 +1512,27 @@
      ]
     },
     {
-     "task": "I am knowing the answer.",
+     "task": "This bike is belonging to my sister.",
      "answers": [
-      "I know the answer."
+      "This bike belongs to my sister."
      ]
     },
     {
-     "task": "She is going to school every day.",
+     "task": "My uncle is driving a bus for a living.",
      "answers": [
-      "She goes to school every day."
+      "My uncle drives a bus for a living."
      ]
     },
     {
-     "task": "Listen! The baby cries.",
+     "task": "Why do you cry? What's the matter?",
      "answers": [
-      "Listen! The baby is crying.",
-      "Listen! The baby's crying."
+      "Why are you crying? What's the matter?"
      ]
     },
     {
-     "task": "We are having a dog.",
+     "task": "We are needing a bigger table.",
      "answers": [
-      "We have a dog."
+      "We need a bigger table."
      ]
     },
     {
@@ -1534,9 +1550,9 @@
      ]
     },
     {
-     "task": "I am liking this song.",
+     "task": "Don't switch it off! I watch that programme.",
      "answers": [
-      "I like this song."
+      "Don't switch it off! I am watching that programme."
      ]
     }
    ]
@@ -1560,7 +1576,7 @@
    "subtitle": "Normalerweise – aber heute",
    "instruction": "Bring die Wörter in die richtige Reihenfolge.",
    "items": [
-    "My dad works in a bank, but today he is working from home.",
+    "My dad usually drives to work, but he is walking.",
     "Do you usually take the bus?",
     "Why are you taking a taxi today?",
     "The baby usually sleeps after lunch.",
@@ -1627,7 +1643,8 @@
     {
      "task": "Jetzt: I / sit / on the balcony / now",
      "answers": [
-      "I am sitting on the balcony now."
+      "I am sitting on the balcony now.",
+      "Now I am sitting on the balcony."
      ]
     },
     {
@@ -1652,7 +1669,8 @@
     {
      "task": "Verneinung heute: my sister / not / swim / today",
      "answers": [
-      "My sister isn't swimming today."
+      "My sister isn't swimming today.",
+      "Today my sister isn't swimming."
      ]
     }
    ]
@@ -1862,7 +1880,7 @@
   "leicht": [
    {
     "title": "A Normal Day?",
-    "text": "Ben usually ___ at seven and ___ to school by bike. He always ___ cereal for breakfast. But today is different: it's Saturday, so Ben ___ until ten. Now he ___ cartoons in his pyjamas. His mum ___ at home today, too.",
+    "text": "Ben usually ___ at seven and ___ to school by bike. He always ___ cereal for breakfast. But today is different: it's Saturday. It's nine o'clock, but be quiet, Ben ___. His dad ___ the football results in the kitchen. His mum ___ at home today, too.",
     "blanks": [
      [
       "gets up"
@@ -1874,10 +1892,10 @@
       "eats"
      ],
      [
-      "is sleeping"
+      "is still sleeping"
      ],
      [
-      "is watching"
+      "is reading"
      ],
      [
       "is staying"
@@ -1885,14 +1903,14 @@
     ],
     "words": [
      "gets up",
-     "is sleeping",
+     "is still sleeping",
      "goes",
      "is staying",
      "eats",
-     "is watching",
+     "is reading",
      "sleeps",
      "is eating",
-     "watches"
+     "reads"
     ]
    },
    {
@@ -2101,7 +2119,9 @@
       "does not know"
      ],
      [
-      "is coming"
+      "is coming",
+      "will come",
+      "is going to come"
      ]
     ]
    },
@@ -2129,6 +2149,62 @@
      ],
      [
       "think"
+     ]
+    ]
+   }
+  ],
+  "profi": [
+   {
+    "title": "Letter from a field station",
+    "text": "I ___ (write) this from a tiny research station in the Scottish Highlands, where I ___ (spend) the autumn as a volunteer. Normally I ___ (study) law in Hamburg, so most of this ___ (be) completely new to me. Every morning we ___ (check) the camera traps and ___ (record) whatever has passed by. This week, however, a storm ___ (make) that rather difficult. The team leader, who ___ (know) these hills better than anyone, ___ (believe) that the wildcats ___ (slowly / return) to the valley. As I ___ (type), she ___ (examine) a blurry photograph and ___ (look) unusually excited. I ___ (not / want) to get my hopes up, but it certainly ___ (seem) to have a striped tail.",
+    "blanks": [
+     [
+      "am writing"
+     ],
+     [
+      "am spending"
+     ],
+     [
+      "study"
+     ],
+     [
+      "is"
+     ],
+     [
+      "check"
+     ],
+     [
+      "record"
+     ],
+     [
+      "is making"
+     ],
+     [
+      "knows"
+     ],
+     [
+      "believes"
+     ],
+     [
+      "are slowly returning"
+     ],
+     [
+      "type",
+      "am typing"
+     ],
+     [
+      "is examining"
+     ],
+     [
+      "looks",
+      "is looking"
+     ],
+     [
+      "don't want",
+      "do not want"
+     ],
+     [
+      "seems"
      ]
     ]
    }

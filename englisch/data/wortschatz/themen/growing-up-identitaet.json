@@ -8,9 +8,9 @@
    "example": "Many people find [adolescence] a difficult time."
   },
   {
-   "en": "peer pressure",
-   "de": "Gruppenzwang",
-   "example": "He started smoking because of [peer pressure]."
+   "en": "adulthood",
+   "de": "Erwachsenenalter",
+   "example": "Turning eighteen is an important step into [adulthood]."
   },
   {
    "en": "identity",
@@ -18,9 +18,9 @@
    "example": "Teenagers often search for their own [identity]."
   },
   {
-   "en": "to fit in",
-   "de": "sich einfügen, reinpassen",
-   "example": "She changed schools and found it hard to [fit in]."
+   "en": "to stand up for yourself",
+   "de": "sich behaupten",
+   "example": "As a shy boy, he had to learn to [stand up for yourself]."
   },
   {
    "en": "to rebel against",
@@ -38,9 +38,9 @@
    "example": "My older sister has always been my [role model]."
   },
   {
-   "en": "independence",
-   "de": "Unabhängigkeit",
-   "example": "Getting a job gave her financial [independence]."
+   "en": "self-reliance",
+   "de": "Eigenständigkeit",
+   "example": "Living alone teaches you [self-reliance]: nobody else will do your washing."
   },
   {
    "en": "generation gap",
@@ -108,14 +108,14 @@
    "example": "My [teenage years] were not always easy."
   },
   {
-   "en": "to grow up",
-   "de": "aufwachsen",
-   "example": "I [grew up] in a small village."
+   "en": "to grow apart",
+   "de": "sich auseinanderleben",
+   "example": "Old friends sometimes [grow apart] when they go to different schools."
   },
   {
-   "en": "to make friends",
-   "de": "Freunde finden",
-   "example": "It's hard to [make friends] at a new school."
+   "en": "to bond with",
+   "de": "eine Bindung aufbauen zu",
+   "example": "On the school trip I began to [bond with] my new classmates."
   },
   {
    "en": "curfew",
@@ -123,9 +123,9 @@
    "example": "My [curfew] is ten o'clock."
   },
   {
-   "en": "to argue",
-   "de": "streiten",
-   "example": "I often [argue] with my parents about my phone."
+   "en": "to quarrel",
+   "de": "sich zanken",
+   "example": "My brother and I used to [quarrel] about who got the front seat."
   },
   {
    "en": "to be allowed to",
@@ -148,9 +148,69 @@
    "example": "Social media can harm young people's [body image]."
   },
   {
-   "en": "mental health",
-   "de": "psychische Gesundheit",
-   "example": "Talk about your [mental health]."
+   "en": "insecurity",
+   "de": "Unsicherheit",
+   "example": "His loud behaviour is just a way of hiding his [insecurity]."
+  },
+  {
+   "en": "puberty",
+   "de": "Pubertät (körperliche Entwicklung)",
+   "example": "During [puberty], the body changes and moods can swing."
+  },
+  {
+   "en": "adolescent",
+   "de": "Heranwachsende(r), Jugendliche(r)",
+   "example": "An [adolescent] needs more sleep than an adult."
+  },
+  {
+   "en": "to seek approval",
+   "de": "nach Anerkennung suchen",
+   "example": "Some teenagers [seek approval] by counting their likes."
+  },
+  {
+   "en": "to assert your independence",
+   "de": "seine Unabhängigkeit behaupten",
+   "example": "Dyeing your hair can be a way to [assert your independence] from your parents."
+  },
+  {
+   "en": "self-image",
+   "de": "Selbstbild",
+   "example": "Constant criticism can damage a young person's [self-image]."
+  },
+  {
+   "en": "values",
+   "de": "Wertvorstellungen",
+   "example": "Honesty and respect are [values] that my parents passed on to me."
+  },
+  {
+   "en": "to idolise",
+   "de": "vergöttern",
+   "example": "Some fans [idolise] singers they have never even met."
+  },
+  {
+   "en": "to resemble",
+   "de": "ähneln",
+   "example": "You really [resemble] your father: you are both so stubborn."
+  },
+  {
+   "en": "milestone",
+   "de": "Meilenstein",
+   "example": "Getting your driving licence is a real [milestone]."
+  },
+  {
+   "en": "to set boundaries",
+   "de": "Grenzen setzen",
+   "example": "Parents need to [set boundaries] so that children know what is not acceptable."
+  },
+  {
+   "en": "rebellious",
+   "de": "aufmüpfig, rebellisch",
+   "example": "During his [rebellious] phase, he broke every rule at home."
+  },
+  {
+   "en": "self-conscious",
+   "de": "befangen, verunsichert",
+   "example": "She felt [self-conscious] about her new braces and tried not to smile."
   }
  ]
 }

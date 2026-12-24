@@ -56,7 +56,7 @@
      "options": [
       "a tourist",
       "a commuter",
-      "a passenger pilot"
+      "a passenger"
      ],
      "correctIndex": 1
     }
@@ -193,7 +193,7 @@
      "correctIndex": 0
     },
     {
-     "question": "It's a person who always tells the truth.",
+     "question": "It's a word for someone who always tells the truth.",
      "options": [
       "honest",
       "lazy",
@@ -234,6 +234,201 @@
       "awkward",
       "delicious",
       "enormous"
+     ],
+     "correctIndex": 0
+    }
+   ]
+  },
+  {
+   "title": "Dinge im Alltag",
+   "items": [
+    {
+     "question": "It's a thing you hold over your head when it rains.",
+     "options": [
+      "a raincoat",
+      "a roof",
+      "an umbrella"
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "It's the machine in the kitchen that keeps food cold.",
+     "options": [
+      "a fridge",
+      "an oven",
+      "a kettle"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "It's the soft thing you put your head on in bed.",
+     "options": [
+      "a blanket",
+      "a pillow",
+      "a mattress"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "It's a small thing made of metal that holds sheets of paper together.",
+     "options": [
+      "a rubber band",
+      "a drawing pin",
+      "a paper clip"
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "It's what you use to boil water for tea.",
+     "options": [
+      "a kettle",
+      "a frying pan",
+      "a jug"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "It's the thing on the wall where you plug in a charger.",
+     "options": [
+      "a switch",
+      "a socket",
+      "a cable"
+     ],
+     "correctIndex": 1
+    }
+   ]
+  },
+  {
+   "title": "Welche Umschreibung ist am hilfreichsten?",
+   "items": [
+    {
+     "question": "Du suchst das Wort „Korkenzieher“.",
+     "options": [
+      "It's a thing for the kitchen.",
+      "It's something made of metal.",
+      "It's a tool you use to open a bottle of wine."
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "Du suchst das Wort „Wasserkocher“.",
+     "options": [
+      "It's a machine that heats water, for example for tea.",
+      "It's an electric thing at home.",
+      "It's something you find near the sink."
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "Du suchst das Wort „Schiedsrichter“.",
+     "options": [
+      "It's someone you see at a football match.",
+      "It's the person who makes sure players follow the rules.",
+      "It's a person who wears sports clothes."
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "Du suchst das Wort „Stau“.",
+     "options": [
+      "It's something that happens on roads.",
+      "It's a problem with traffic lights.",
+      "It's when there are so many cars that they can hardly move."
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "Du suchst das Wort „Muskelkater“.",
+     "options": [
+      "It's the pain in your muscles a day after doing sport.",
+      "It's a kind of animal you get from running.",
+      "It's when you are ill and stay in bed."
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "Du suchst das Wort „Ohrwurm“.",
+     "options": [
+      "It's a small animal that lives in the ear.",
+      "It's a tune that you can't get out of your head.",
+      "It's a song that you don't like at all."
+     ],
+     "correctIndex": 1
+    }
+   ]
+  },
+  {
+   "title": "Oberstufe: Gesellschaft und Politik",
+   "items": [
+    {
+     "question": "It's the official count of all the people living in a country.",
+     "options": [
+      "an election",
+      "a referendum",
+      "a census"
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "It's a vote in which people decide directly on one question.",
+     "options": [
+      "a referendum",
+      "a campaign",
+      "a parliament"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "It's an unfair opinion about a group, formed without knowing the facts.",
+     "options": [
+      "a privilege",
+      "a prejudice",
+      "a principle"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "It's money the government gives to lower the price of something.",
+     "options": [
+      "a tariff",
+      "a fine",
+      "a subsidy"
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "It's the movement of people from one country to live in another.",
+     "options": [
+      "migration",
+      "tourism",
+      "commuting"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "It's when the government controls what may be published.",
+     "options": [
+      "sponsorship",
+      "censorship",
+      "citizenship"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "It's a way of using resources so that future generations can still use them.",
+     "options": [
+      "productivity",
+      "availability",
+      "sustainability"
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "It's a signed request that asks an authority to change something.",
+     "options": [
+      "a petition",
+      "a receipt",
+      "a contract"
      ],
      "correctIndex": 0
     }

@@ -31,21 +31,21 @@
      ]
     },
     {
-     "sentence": "We ___ (visit) Rome in 2018.",
+     "sentence": "My aunt ___ (open) a bakery in 2018.",
      "answers": [
-      "visited"
+      "opened"
      ]
     },
     {
-     "sentence": "I ___ (visit) Rome last summer.",
+     "sentence": "I ___ (ride) a camel twice in my life.",
      "answers": [
-      "visited"
+      "have ridden"
      ]
     },
     {
-     "sentence": "She ___ (never / try) sushi.",
+     "sentence": "Our class ___ (go) to the zoo last Friday.",
      "answers": [
-      "has never tried"
+      "went"
      ]
     }
    ],
@@ -75,9 +75,9 @@
      ]
     },
     {
-     "sentence": "She ___ (never / be) on a plane.",
+     "sentence": "Ben ___ (never / see) the sea.",
      "answers": [
-      "has never been"
+      "has never seen"
      ]
     },
     {
@@ -95,16 +95,15 @@
    ],
    [
     {
-     "sentence": "I ___ (see) that film last week.",
+     "sentence": "The bus ___ (leave) five minutes ago.",
      "answers": [
-      "saw"
+      "left"
      ]
     },
     {
-     "sentence": "I ___ (see) that film – it's great!",
+     "sentence": "You don't have to tell me the ending. I ___ (read) the book twice already.",
      "answers": [
-      "have seen",
-      "'ve seen"
+      "have read"
      ]
     },
     {
@@ -136,37 +135,36 @@
    ],
    [
     {
-     "sentence": "Two days ago I ___ (meet) Tom.",
+     "sentence": "Two days ago we ___ (meet) our new neighbours.",
      "answers": [
       "met"
      ]
     },
     {
-     "sentence": "I ___ (already / meet) Tom.",
+     "sentence": "I ___ (already / feed) the rabbits, so you needn't do it.",
      "answers": [
-      "have already met",
-      "'ve already met"
+      "have already fed"
      ]
     },
     {
-     "sentence": "___ you ever ___ (eat) sushi?",
+     "sentence": "___ your parrot ever ___ (say) your name?",
      "blanks": [
       [
-       "Have"
+       "Has"
       ],
       [
-       "eaten"
+       "said"
       ]
      ]
     },
     {
-     "sentence": "When ___ you ___ (eat) sushi for the first time?",
+     "sentence": "When ___ you ___ (get) your first pet?",
      "blanks": [
       [
        "did"
       ],
       [
-       "eat"
+       "get"
       ]
      ]
     },
@@ -221,10 +219,10 @@
      ]
     },
     {
-     "sentence": "We ___ (never / go) out on a school night.",
+     "sentence": "Our cat ___ (not / eat) anything since this morning.",
      "answers": [
-      "have never gone",
-      "'ve never gone"
+      "hasn't eaten",
+      "has not eaten"
      ]
     }
    ]
@@ -239,15 +237,16 @@
      ]
     },
     {
-     "sentence": "I ___ (not / see) her since Monday.",
+     "sentence": "I ___ (not / be) swimming since the summer.",
      "answers": [
-      "haven't seen"
+      "haven't been",
+      "have not been"
      ]
     },
     {
-     "sentence": "When ___ (you / start) learning English?",
+     "sentence": "When ___ (your sister / join) the swimming club?",
      "answers": [
-      "did you start"
+      "did your sister join"
      ]
     },
     {
@@ -271,10 +270,10 @@
    ],
    [
     {
-     "sentence": "I ___ (not / call) her since last week.",
+     "sentence": "Grandpa ___ (not / drive) since his operation.",
      "answers": [
-      "haven't called",
-      "have not called"
+      "hasn't driven",
+      "has not driven"
      ]
     },
     {
@@ -284,18 +283,15 @@
      ]
     },
     {
-     "sentence": "They ___ (leave) early this morning.",
+     "sentence": "I ___ (break) my arm when I was seven.",
      "answers": [
-      "left",
-      "have left",
-      "'ve left"
+      "broke"
      ]
     },
     {
-     "sentence": "I ___ (not / see) that show since April.",
+     "sentence": "Our town ___ (change) a lot in the last few years.",
      "answers": [
-      "haven't seen",
-      "have not seen"
+      "has changed"
      ]
     },
     {
@@ -320,7 +316,7 @@
      ]
     },
     {
-     "sentence": "___ you ___ (finish) your project? – Yes, I finished it on Sunday.",
+     "sentence": "___ you ___ (finish) your project yet? – Yes, I finished it on Sunday.",
      "blanks": [
       [
        "Have"
@@ -433,13 +429,13 @@
      ]
     },
     {
-     "sentence": "Really? What ___ they ___ (call) her?",
+     "sentence": "Really? When ___ she ___ (have) it?",
      "blanks": [
       [
        "did"
       ],
       [
-       "call"
+       "have"
       ]
      ]
     },
@@ -473,25 +469,27 @@
      ]
     },
     {
-     "sentence": "Shakespeare ___ (write) many famous plays.",
+     "sentence": "Jane Austen ___ (complete) six novels before she died.",
      "answers": [
-      "wrote"
+      "completed",
+      "had completed"
      ]
     },
     {
      "sentence": "I ___ (just / receive) an email from my pen pal.",
      "answers": [
-      "have just received"
+      "have just received",
+      "'ve just received"
      ]
     },
     {
-     "sentence": "___ (you / ever / try) sushi? — Yes, I ___ (try) it last summer.",
+     "sentence": "___ (you / ever / be) to the Edinburgh Festival? — Yes, I ___ (perform) there last August.",
      "blanks": [
       [
-       "have you ever tried"
+       "have you ever been"
       ],
       [
-       "tried"
+       "performed"
       ]
      ]
     },
@@ -542,21 +540,28 @@
      ]
     },
     {
-     "sentence": "We ___ (be) neighbours for fifteen years now.",
-     "answers": [
-      "have been"
+     "sentence": "Sales ___ (rise) sharply since the company ___ (launch) its new website.",
+     "blanks": [
+      [
+       "have risen",
+       "have been rising"
+      ],
+      [
+       "launched"
+      ]
      ]
     },
     {
-     "sentence": "Einstein ___ (develop) the theory of relativity.",
+     "sentence": "Marie Curie ___ (receive) two Nobel Prizes.",
      "answers": [
-      "developed"
+      "received"
      ]
     },
     {
-     "sentence": "I ___ (just / submit) my application.",
+     "sentence": "Scientists ___ (not / find) a cure for the common cold yet.",
      "answers": [
-      "have just submitted"
+      "haven't found",
+      "have not found"
      ]
     }
    ],
@@ -730,7 +735,7 @@
      ]
     },
     {
-     "sentence": "Shakespeare ___ (write) 37 plays; my favourite author ___ (write) six novels so far.",
+     "sentence": "Charles Dickens ___ (write) fifteen novels; my favourite living author ___ (write) six so far.",
      "blanks": [
       [
        "wrote"
@@ -742,16 +747,29 @@
      ]
     },
     {
-     "sentence": "When ___ (you / lose) your glasses?",
-     "answers": [
-      "did you lose"
+     "sentence": "This is the best speech I ___ (hear) since the mayor ___ (retire).",
+     "blanks": [
+      [
+       "have heard",
+       "'ve heard"
+      ],
+      [
+       "retired"
+      ]
      ]
     },
     {
-     "sentence": "We ___ (not / see) each other since the summer holidays.",
-     "answers": [
-      "haven't seen",
-      "have not seen"
+     "sentence": "How ___ the debate about school uniforms ___ (change) since it first ___ (begin)?",
+     "blanks": [
+      [
+       "has"
+      ],
+      [
+       "changed"
+      ],
+      [
+       "began"
+      ]
      ]
     },
     {
@@ -845,7 +863,9 @@
        "have learned",
        "have learnt",
        "'ve learned",
-       "'ve learnt"
+       "'ve learnt",
+       "have been learning",
+       "'ve been learning"
       ]
      ]
     },
@@ -922,34 +942,42 @@
    "title": "Runde 1",
    "items": [
     {
-     "question": "I ___ him yesterday.",
+     "question": "Grandma ___ me a postcard last week.",
      "options": [
-      "have seen",
-      "saw"
+      "has sent",
+      "sent",
+      "has send",
+      "sends"
      ],
      "correctIndex": 1
     },
     {
-     "question": "She ___ never been abroad.",
+     "question": "We ___ in this house since I was born.",
      "options": [
-      "has",
-      "have"
+      "live",
+      "lived",
+      "have lived",
+      "are living"
      ],
-     "correctIndex": 0
+     "correctIndex": 2
     },
     {
-     "question": "We ___ to Spain in 2019.",
+     "question": "The film ___ half an hour ago.",
      "options": [
-      "have gone",
-      "went"
+      "has started",
+      "started",
+      "has start",
+      "is starting"
      ],
      "correctIndex": 1
     },
     {
-     "question": "___ you finished your homework yet?",
+     "question": "___ you brushed your teeth yet?",
      "options": [
       "Did",
-      "Have"
+      "Have",
+      "Are",
+      "Do"
      ],
      "correctIndex": 1
     },
@@ -957,7 +985,9 @@
      "question": "He ___ here since 2018.",
      "options": [
       "lived",
-      "has lived"
+      "has lived",
+      "lives",
+      "is living"
      ],
      "correctIndex": 1
     },
@@ -975,44 +1005,52 @@
    "title": "Runde 2",
    "items": [
     {
-     "question": "She ___ never been to Egypt.",
+     "question": "Mia is very nervous. She ___ on a stage before.",
      "options": [
-      "has",
-      "have"
+      "never was",
+      "has never been",
+      "is never",
+      "never has went"
      ],
-     "correctIndex": 0
+     "correctIndex": 1
     },
     {
-     "question": "I ___ him at the party last night.",
+     "question": "I ___ your brother at the party last night.",
      "options": [
       "have met",
-      "met"
+      "met",
+      "have meet",
+      "meet"
      ],
      "correctIndex": 1
     },
     {
-     "question": "She ___ never tried snowboarding.",
+     "question": "How many goals ___ so far this season?",
      "options": [
-      "has",
-      "have"
-     ],
-     "correctIndex": 0
-    },
-    {
-     "question": "I ___ my homework yet.",
-     "options": [
-      "didn't finish",
-      "haven't finished",
-      "don't finish"
+      "did you scored",
+      "have you scored",
+      "do you score",
+      "have you score"
      ],
      "correctIndex": 1
     },
     {
-     "question": "We ___ to Italy in 2019.",
+     "question": "I can't go out. I ___ my room yet.",
      "options": [
-      "have gone",
-      "went",
-      "have been"
+      "didn't tidy",
+      "haven't tidied",
+      "don't tidy",
+      "hasn't tidied"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "My parents ___ each other at university.",
+     "options": [
+      "have met",
+      "met",
+      "have meeted",
+      "meet"
      ],
      "correctIndex": 1
     },
@@ -1031,13 +1069,14 @@
    "title": "Signalwörter",
    "items": [
     {
-     "question": "I ___ him yesterday.",
+     "question": "Look, someone ___ the window! There's glass everywhere.",
      "options": [
-      "have seen",
-      "saw",
-      "see"
+      "has broken",
+      "breaks",
+      "has broke",
+      "was break"
      ],
-     "correctIndex": 1
+     "correctIndex": 0
     },
     {
      "question": "I ___ him since Monday.",
@@ -1067,13 +1106,14 @@
      "correctIndex": 1
     },
     {
-     "question": "We ___ just ___ lunch.",
+     "question": "I'm not hungry, thanks. I ___ lunch.",
      "options": [
-      "did … have",
-      "have … had",
-      "are … having"
+      "have just had",
+      "just have",
+      "am just having",
+      "have just have"
      ],
-     "correctIndex": 1
+     "correctIndex": 0
     },
     {
      "question": "When ___ you arrive?",
@@ -1108,13 +1148,14 @@
      "correctIndex": 1
     },
     {
-     "question": "Oh no, I ___ my homework at home!",
+     "question": "It's the third time you ___ me that today.",
      "options": [
-      "left",
-      "have left",
-      "leave"
+      "have asked",
+      "asked",
+      "ask",
+      "are asking"
      ],
-     "correctIndex": 1
+     "correctIndex": 0
     },
     {
      "question": "I ___ my homework at home yesterday.",
@@ -1369,10 +1410,10 @@
    "instruction": "Forme den Satz so um, wie es vorne steht, und schreibe den ganzen Satz.",
    "items": [
     {
-     "task": "Mit yesterday: I have seen Tom.",
+     "task": "Mit on Sunday: We have played tennis.",
      "answers": [
-      "I saw Tom yesterday.",
-      "Yesterday I saw Tom."
+      "We played tennis on Sunday.",
+      "On Sunday we played tennis."
      ]
     },
     {
@@ -1429,15 +1470,15 @@
    "instruction": "In jedem Satz steckt ein Fehler. Schreibe den Satz richtig.",
    "items": [
     {
-     "task": "I have seen him yesterday.",
+     "task": "She has phoned me an hour ago.",
      "answers": [
-      "I saw him yesterday."
+      "She phoned me an hour ago."
      ]
     },
     {
-     "task": "When have you arrived?",
+     "task": "Where have you been born?",
      "answers": [
-      "When did you arrive?"
+      "Where were you born?"
      ]
     },
     {
@@ -1448,9 +1489,11 @@
      ]
     },
     {
-     "task": "Did you ever eat snails?",
+     "task": "It's the first time I see snow.",
      "answers": [
-      "Have you ever eaten snails?"
+      "It's the first time I have seen snow.",
+      "It's the first time I've seen snow.",
+      "It is the first time I have ever seen snow."
      ]
     },
     {
@@ -1491,7 +1534,7 @@
     "The last time I went there was in 2022.",
     "We stayed in a tiny hotel in Florence.",
     "Have you ever tried real Italian pizza?",
-    "I ate it every day when I was there."
+    "I have never eaten better ice cream."
    ]
   },
   {
@@ -1547,13 +1590,15 @@
     {
      "task": "Nachfrage (Who … with): We have seen that film.",
      "answers": [
-      "Who did you see it with?"
+      "Who did you see it with?",
+      "With whom did you see it?"
      ]
     },
     {
      "task": "Nachfrage (What … like): They have met the new teacher.",
      "answers": [
-      "What was the new teacher like?"
+      "What was the new teacher like?",
+      "What is the new teacher like?"
      ]
     }
    ]
@@ -1609,9 +1654,9 @@
      ]
     },
     {
-     "task": "Did you ever play golf?",
+     "task": "Our school has opened in 1975.",
      "answers": [
-      "Have you ever played golf?"
+      "Our school opened in 1975."
      ]
     },
     {
@@ -1683,43 +1728,43 @@
    ],
    "items": [
     {
-     "text": "yesterday",
+     "text": "the Romans / build this road",
      "cat": 0
     },
     {
-     "text": "in 1999",
-     "cat": 0
-    },
-    {
-     "text": "last Christmas",
-     "cat": 0
-    },
-    {
-     "text": "two days ago",
-     "cat": 0
-    },
-    {
-     "text": "when I was a child",
-     "cat": 0
-    },
-    {
-     "text": "ever",
+     "text": "I / never / break a bone",
      "cat": 1
     },
     {
-     "text": "so far",
+     "text": "Dad / lose his job in May",
+     "cat": 0
+    },
+    {
+     "text": "she / not reply / so far",
      "cat": 1
     },
     {
-     "text": "not … yet",
+     "text": "we / move house at Easter",
+     "cat": 0
+    },
+    {
+     "text": "prices / double since 2015",
      "cat": 1
     },
     {
-     "text": "since Monday",
+     "text": "he / ring ten minutes ago",
+     "cat": 0
+    },
+    {
+     "text": "they / just / announce the winner",
      "cat": 1
     },
     {
-     "text": "just",
+     "text": "I / be shy as a child",
+     "cat": 0
+    },
+    {
+     "text": "you / ever / sleep in a tent?",
      "cat": 1
     }
    ]
@@ -1814,10 +1859,12 @@
       "went"
      ],
      [
-      "visited"
+      "visited",
+      "saw"
      ],
      [
-      "saw"
+      "saw",
+      "visited"
      ],
      [
       "have never seen"
@@ -1946,7 +1993,7 @@
    },
    {
     "title": "The famous singer",
-    "text": "Adele ___ (sell) millions of albums. She ___ (release) her first album in 2008. Since then she ___ (win) many awards. In 2017 she ___ (win) five Grammys in one night. She ___ (not / release) a new album recently.",
+    "text": "Adele ___ (sell) millions of albums. She ___ (release) her first album in 2008. Since then she ___ (win) many awards. In 2017 she ___ (win) five Grammys in one night. I ___ (never / hear) her sing live.",
     "blanks": [
      [
       "has sold",
@@ -1963,8 +2010,8 @@
       "won"
      ],
      [
-      "hasn't released",
-      "has not released"
+      "have never heard",
+      "'ve never heard"
      ]
     ]
    }
@@ -2012,7 +2059,9 @@
      ],
      [
       "have done",
-      "'ve done"
+      "'ve done",
+      "have been doing",
+      "'ve been doing"
      ],
      [
       "have learned",
@@ -2049,6 +2098,47 @@
      ],
      [
       "told"
+     ]
+    ]
+   }
+  ],
+  "profi": [
+   {
+    "title": "Libraries",
+    "text": "Public libraries ___ (change) enormously over the past twenty years. When my mother ___ (be) a student, she ___ (spend) whole afternoons searching a card catalogue. Since then, most of those cabinets ___ (disappear), and many branches ___ (turn) into places where people meet, study and get online. Not everyone ___ (welcome) the change. Last autumn our council ___ (propose) closing the reading room, and more than 3,000 residents ___ (sign) a petition within a week. So far, the councillors ___ (not / reach) a decision.",
+    "blanks": [
+     [
+      "have changed",
+      "have been changing"
+     ],
+     [
+      "was"
+     ],
+     [
+      "spent",
+      "would spend"
+     ],
+     [
+      "have disappeared"
+     ],
+     [
+      "have turned",
+      "have been turned"
+     ],
+     [
+      "has welcomed",
+      "welcomed",
+      "welcomes"
+     ],
+     [
+      "proposed"
+     ],
+     [
+      "signed"
+     ],
+     [
+      "haven't reached",
+      "have not reached"
      ]
     ]
    }

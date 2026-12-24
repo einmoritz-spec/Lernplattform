@@ -11,10 +11,15 @@
      "went"
     ],
     [
-     "in"
+     "in",
+     "at"
     ],
     [
-     "walked"
+     "walked",
+     "went",
+     "wandered",
+     "travelled",
+     "strolled"
     ],
     [
      "and"
@@ -29,13 +34,18 @@
      "the"
     ],
     [
-     "It"
+     "It",
+     "That",
+     "This"
     ],
     [
-     "Next"
+     "Next",
+     "This"
     ],
     [
-     "because"
+     "because",
+     "as",
+     "since"
     ]
    ]
   },
@@ -53,19 +63,28 @@
      "more"
     ],
     [
-     "gift"
+     "gift",
+     "present"
     ],
     [
-     "ceremonies"
+     "ceremonies",
+     "rituals",
+     "services",
+     "practices",
+     "ceremony"
     ],
     [
-     "it"
+     "it",
+     "chocolate"
     ],
     [
      "first"
     ],
     [
-     "eaten"
+     "eaten",
+     "yet",
+     "consumed",
+     "enjoyed"
     ],
     [
      "make"
@@ -104,11 +123,17 @@
      "were"
     ],
     [
-     "lots of"
+     "some",
+     "many",
+     "several",
+     "loads"
     ],
     [
      "had",
-     "ate"
+     "ate",
+     "enjoyed",
+     "bought",
+     "got"
     ],
     [
      "was"
@@ -120,31 +145,46 @@
    "text": "Many teenagers do not get enough sleep. Experts say that young people ___ eight to ten hours every night. ___ you sleep badly, it is hard to concentrate at school. Scientists have found ___ the brain \"cleans\" itself during the night. If you stay up late ___ looking at your phone, the blue light ___ make it harder to fall asleep. ___ you want to sleep better, you should switch off your devices an hour ___ bed. Drinking too much coffee in the afternoon is ___ a bad idea. ___ it takes some time, a regular routine really helps.",
    "blanks": [
     [
-     "need"
+     "need",
+     "require"
     ],
     [
-     "If"
+     "If",
+     "When"
     ],
     [
      "that"
     ],
     [
-     "while"
+     "while",
+     "and"
     ],
     [
-     "can"
+     "can",
+     "may",
+     "might",
+     "will",
+     "could"
     ],
     [
-     "If"
+     "If",
+     "When"
     ],
     [
      "before"
     ],
     [
-     "also"
+     "also",
+     "often",
+     "usually",
+     "probably",
+     "generally"
     ],
     [
-     "Although"
+     "Although",
+     "Though",
+     "While",
+     "Whilst"
     ]
    ]
   },
@@ -156,25 +196,45 @@
      "in"
     ],
     [
-     "would"
+     "would",
+     "do",
+     "must"
     ],
     [
-     "Secondly"
+     "Secondly",
+     "Second",
+     "Furthermore",
+     "Moreover",
+     "Also",
+     "Besides"
     ],
     [
-     "use"
+     "use",
+     "visit",
+     "enjoy"
     ],
     [
      "where"
     ],
     [
-     "will"
+     "will",
+     "would",
+     "could",
+     "may",
+     "might"
     ],
     [
-     "Although"
+     "Although",
+     "Though",
+     "While",
+     "Whilst"
     ],
     [
-     "urge"
+     "urge",
+     "ask",
+     "implore",
+     "encourage",
+     "beg"
     ]
    ]
   }

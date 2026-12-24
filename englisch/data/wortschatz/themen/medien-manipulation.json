@@ -14,8 +14,8 @@
   },
   {
    "en": "propaganda",
-   "de": "Propaganda",
-   "example": "The regime used [propaganda] to control people."
+   "de": "Stimmungsmache, Propaganda",
+   "example": "The regime used [propaganda] to turn people against its enemies."
   },
   {
    "en": "to manipulate",
@@ -43,9 +43,9 @@
    "example": "The [algorithm] decides what appears in your feed."
   },
   {
-   "en": "to go viral",
-   "de": "sich viral verbreiten",
-   "example": "The video [went viral] overnight."
+   "en": "to circulate",
+   "de": "die Runde machen, kursieren",
+   "example": "False stories began to [circulate] on social media."
   },
   {
    "en": "credibility",
@@ -64,8 +64,8 @@
   },
   {
    "en": "deepfake",
-   "de": "Deepfake",
-   "example": "The [deepfake] looked completely real."
+   "de": "KI-gefälschtes Video",
+   "example": "The [deepfake] showed the mayor saying words he had never spoken."
   },
   {
    "en": "censorship",
@@ -78,14 +78,14 @@
    "example": "Schools should teach [media literacy]."
   },
   {
-   "en": "to influence",
-   "de": "beeinflussen",
-   "example": "Adverts [influence] our decisions."
+   "en": "to steer",
+   "de": "(Aufmerksamkeit) lenken",
+   "example": "Clever headlines [steer] our attention towards certain details."
   },
   {
    "en": "target audience",
    "de": "Zielpublikum",
-   "example": "The [target audience] are teenagers."
+   "example": "The [target audience] of the show is teenagers."
   },
   {
    "en": "persuasive techniques",
@@ -108,9 +108,9 @@
    "example": "Don't [spread rumours] online."
   },
   {
-   "en": "anonymity",
-   "de": "Anonymität",
-   "example": "[Anonymity] makes some people cruel online."
+   "en": "confirmation bias",
+   "de": "Bestätigungsfehler",
+   "example": "Because of [confirmation bias], we more easily believe news that fits our views."
   },
   {
    "en": "hate speech",
@@ -126,6 +126,81 @@
    "en": "attention economy",
    "de": "Aufmerksamkeitsökonomie",
    "example": "Apps compete in the [attention economy]."
+  },
+  {
+   "en": "fabricated",
+   "de": "frei erfunden",
+   "example": "The interview was completely [fabricated]; it never took place."
+  },
+  {
+   "en": "to distort",
+   "de": "verzerren",
+   "example": "Cutting the quote short [distorts] what she really said."
+  },
+  {
+   "en": "to mislead the public",
+   "de": "die Öffentlichkeit täuschen",
+   "example": "The company was accused of trying to [mislead the public] about the dangers."
+  },
+  {
+   "en": "to shape public opinion",
+   "de": "die öffentliche Meinung prägen",
+   "example": "Television still has the power to [shape public opinion]."
+  },
+  {
+   "en": "to exert influence",
+   "de": "Einfluss ausüben",
+   "example": "Big advertisers can [exert influence] on what magazines print."
+  },
+  {
+   "en": "to sway",
+   "de": "umstimmen",
+   "example": "The last-minute scandal may [sway] undecided voters."
+  },
+  {
+   "en": "to exaggerate",
+   "de": "übertreiben",
+   "example": "Headlines often [exaggerate] to get more clicks."
+  },
+  {
+   "en": "to conceal",
+   "de": "verheimlichen",
+   "example": "The report tried to [conceal] who had paid for the study."
+  },
+  {
+   "en": "emotive language",
+   "de": "gefühlsbetonte Sprache",
+   "example": "Words like \"flood\" and \"invasion\" are examples of [emotive language]."
+  },
+  {
+   "en": "selective",
+   "de": "einseitig auswählend",
+   "example": "The documentary is very [selective]: it only shows facts that fit its message."
+  },
+  {
+   "en": "trustworthy",
+   "de": "vertrauenswürdig",
+   "example": "Check whether the website is [trustworthy] before you quote it."
+  },
+  {
+   "en": "source criticism",
+   "de": "Quellenkritik",
+   "example": "[Source criticism] means asking who wrote something and why."
+  },
+  {
+   "en": "fact-checker",
+   "de": "Faktenprüfer(in)",
+   "example": "A [fact-checker] compares claims with official figures."
+  },
+  {
+   "en": "broadcaster",
+   "de": "Sender, Rundfunkanstalt",
+   "example": "The BBC is Britain's public service [broadcaster]."
+  },
+  {
+   "en": "advertising revenue",
+   "de": "Werbeeinnahmen",
+   "example": "Free apps depend on [advertising revenue]."
   }
  ]
 }

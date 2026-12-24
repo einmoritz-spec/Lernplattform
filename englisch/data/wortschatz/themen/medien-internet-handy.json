@@ -3,29 +3,29 @@
  "grade": 8,
  "words": [
   {
-   "en": "screen",
-   "de": "Bildschirm",
-   "example": "Don't sit too close to the [screen]."
+   "en": "to reply",
+   "de": "antworten (auf eine Nachricht)",
+   "example": "I sent her a message, but she didn't [reply]."
   },
   {
-   "en": "to download",
-   "de": "herunterladen",
-   "example": "I want to [download] this song."
+   "en": "username",
+   "de": "Benutzername",
+   "example": "Choose a [username] that doesn't contain your real name."
   },
   {
-   "en": "to upload",
-   "de": "hochladen",
-   "example": "Can you [upload] the photos from the trip?"
+   "en": "follower",
+   "de": "Follower(in), Abonnent(in)",
+   "example": "She has 500 [followers] who watch all her videos."
   },
   {
-   "en": "password",
-   "de": "Passwort",
-   "example": "Never tell anyone your [password]."
+   "en": "to subscribe",
+   "de": "abonnieren",
+   "example": "[Subscribe] to my channel so you don't miss the next video!"
   },
   {
-   "en": "device",
-   "de": "Gerät",
-   "example": "A phone is a useful [device]."
+   "en": "software",
+   "de": "Computerprogramme (Sammelbegriff)",
+   "example": "You need to update the [software] on your computer to keep it safe."
   },
   {
    "en": "social media",
@@ -34,7 +34,7 @@
   },
   {
    "en": "to post",
-   "de": "posten/veröffentlichen",
+   "de": "posten, online stellen",
    "example": "She wants to [post] a picture of her dog."
   },
   {
@@ -43,34 +43,34 @@
    "example": "Thanks for the nice [comment] on my video!"
   },
   {
-   "en": "advertisement",
-   "de": "Werbung",
-   "example": "I hate the [advertisements] before videos."
+   "en": "to delete an account",
+   "de": "ein Konto löschen",
+   "example": "You can [delete an account] if you no longer want to use a website."
   },
   {
-   "en": "to search for",
-   "de": "suchen nach",
-   "example": "I have to [search for] information about volcanoes."
+   "en": "to log out",
+   "de": "sich abmelden",
+   "example": "Don't forget to [log out] when you use a computer at the library."
   },
   {
-   "en": "app",
-   "de": "App/Anwendung",
-   "example": "This [app] helps you learn vocabulary."
+   "en": "to refresh",
+   "de": "(eine Seite) neu laden",
+   "example": "If the page doesn't load properly, try to [refresh] it."
   },
   {
-   "en": "to charge (a phone)",
-   "de": "aufladen (Handy)",
-   "example": "I need to [charge] my phone — it's almost dead."
+   "en": "browser",
+   "de": "Internetprogramm (zum Surfen)",
+   "example": "Which [browser] do you use to surf the web?"
   },
   {
-   "en": "battery",
-   "de": "Akku",
-   "example": "My [battery] only lasts half a day."
+   "en": "search engine",
+   "de": "Suchmaschine",
+   "example": "A [search engine] helps you find information on the internet."
   },
   {
-   "en": "to text (someone)",
-   "de": "eine SMS/Nachricht schicken",
-   "example": "I'll [text] you when I'm home."
+   "en": "attachment",
+   "de": "Anhang (einer E-Mail)",
+   "example": "I'm sending you the photos as an [attachment] to this email."
   },
   {
    "en": "to go viral",
@@ -78,9 +78,9 @@
    "example": "The funny video started to [go viral] overnight."
   },
   {
-   "en": "screen time",
-   "de": "Bildschirmzeit",
-   "example": "My parents want to limit my [screen time]."
+   "en": "streaming service",
+   "de": "Streaming-Dienst",
+   "example": "We pay for a [streaming service] so we can watch series."
   },
   {
    "en": "influencer",
@@ -88,14 +88,14 @@
    "example": "That [influencer] has two million followers."
   },
   {
-   "en": "to scroll",
-   "de": "scrollen/wischen",
-   "example": "I [scroll] through my feed every morning."
+   "en": "network coverage",
+   "de": "Netzabdeckung",
+   "example": "There's no [network coverage] in the mountains, so I can't call you."
   },
   {
    "en": "privacy",
    "de": "Privatsphäre",
-   "example": "Apps should respect our [privacy]."
+   "example": "Change your settings to protect your [privacy]."
   },
   {
    "en": "fake news",
@@ -103,19 +103,19 @@
    "example": "Always check the source — it might be [fake news]."
   },
   {
-   "en": "to share",
-   "de": "teilen",
-   "example": "Don't [share] your password."
+   "en": "to forward",
+   "de": "weiterleiten",
+   "example": "Don't [forward] chain messages to all your friends."
   },
   {
-   "en": "to search",
-   "de": "suchen",
-   "example": "[Search] the internet for information."
+   "en": "data allowance",
+   "de": "Datenvolumen",
+   "example": "I've used up my [data allowance], so I need Wi-Fi."
   },
   {
    "en": "reliable source",
    "de": "verlässliche Quelle",
-   "example": "Wikipedia is not always a [reliable source]."
+   "example": "Wikipedia is a good start, but you should also check a second [reliable source]."
   },
   {
    "en": "to block",
@@ -131,6 +131,61 @@
    "en": "addiction",
    "de": "Sucht",
    "example": "Phone [addiction] is a growing problem."
+  },
+  {
+   "en": "to mute",
+   "de": "stummschalten",
+   "example": "Please [mute] your microphone when you aren't speaking."
+  },
+  {
+   "en": "to go online",
+   "de": "ins Internet gehen",
+   "example": "I usually [go online] after dinner to chat with friends."
+  },
+  {
+   "en": "to surf the internet",
+   "de": "im Internet surfen",
+   "example": "She likes to [surf the internet] and look for new recipes."
+  },
+  {
+   "en": "cyberbullying",
+   "de": "Internetmobbing",
+   "example": "[Cyberbullying] can happen day and night through messages and posts."
+  },
+  {
+   "en": "to hack into",
+   "de": "sich einhacken in",
+   "example": "Someone managed to [hack into] the school's computers."
+  },
+  {
+   "en": "spam",
+   "de": "unerwünschte Werbemails",
+   "example": "My inbox is full of [spam] offering me free money."
+  },
+  {
+   "en": "scam",
+   "de": "Betrugsmasche",
+   "example": "That email says you've won a car – it's a [scam]!"
+  },
+  {
+   "en": "blog",
+   "de": "Internettagebuch",
+   "example": "She writes a [blog] about her trip around Asia."
+  },
+  {
+   "en": "emoji",
+   "de": "Bildsymbol (in Nachrichten)",
+   "example": "He added a smiling [emoji] to his message."
+  },
+  {
+   "en": "to tag",
+   "de": "(auf einem Foto) markieren",
+   "example": "Please don't [tag] me in that embarrassing photo."
+  },
+  {
+   "en": "to be offline",
+   "de": "nicht mit dem Internet verbunden sein",
+   "example": "I'll [be offline] all weekend because there's no internet at the cabin."
   }
  ]
 }

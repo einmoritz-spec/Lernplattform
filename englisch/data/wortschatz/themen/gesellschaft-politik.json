@@ -18,9 +18,9 @@
    "example": "In Germany you can [vote] at eighteen."
   },
   {
-   "en": "citizen",
-   "de": "Bürger(in)",
-   "example": "Every [citizen] has the right to free speech."
+   "en": "taxpayer",
+   "de": "Steuerzahler(in)",
+   "example": "The new stadium was paid for by the [taxpayer]."
   },
   {
    "en": "law",
@@ -28,24 +28,24 @@
    "example": "The new [law] protects young workers."
   },
   {
-   "en": "rights",
-   "de": "Rechte",
-   "example": "Children have [rights] too."
+   "en": "to govern",
+   "de": "regieren",
+   "example": "The winner of the election will [govern] the country for four years."
   },
   {
-   "en": "equality",
-   "de": "Gleichberechtigung",
-   "example": "They are fighting for [equality] between men and women."
+   "en": "welfare state",
+   "de": "Sozialstaat, Wohlfahrtsstaat",
+   "example": "In a [welfare state], people who lose their jobs receive support."
   },
   {
-   "en": "discrimination",
-   "de": "Diskriminierung",
-   "example": "[Discrimination] at work is against the law."
+   "en": "subsidy",
+   "de": "staatlicher Zuschuss, Subvention",
+   "example": "Farmers receive a [subsidy] from the government for protecting the landscape."
   },
   {
-   "en": "poverty",
-   "de": "Armut",
-   "example": "Many families live in [poverty]."
+   "en": "homelessness",
+   "de": "Obdachlosigkeit",
+   "example": "[Homelessness] has risen because many people can no longer pay their rent."
   },
   {
    "en": "to protest",
@@ -58,14 +58,14 @@
    "example": "In a [democracy], people choose their leaders."
   },
   {
-   "en": "to be in favour of",
-   "de": "dafür sein",
-   "example": "Most people [are in favour of] the plan."
+   "en": "to introduce",
+   "de": "einführen",
+   "example": "The council plans to [introduce] free bus travel for pupils."
   },
   {
-   "en": "to be against",
-   "de": "dagegen sein",
-   "example": "My parents [are against] the new motorway."
+   "en": "to ban",
+   "de": "verbieten",
+   "example": "Some politicians want to [ban] adverts for sweets on children's TV."
   },
   {
    "en": "issue",
@@ -83,24 +83,24 @@
    "example": "Social media has changed our [society]."
   },
   {
-   "en": "immigrant",
-   "de": "Einwanderer/Einwanderin",
-   "example": "Many [immigrants] came to Britain after the war."
+   "en": "to take office",
+   "de": "das Amt antreten",
+   "example": "The new mayor will [take office] in January."
   },
   {
-   "en": "to raise awareness",
-   "de": "Bewusstsein schaffen",
-   "example": "The campaign wants to [raise awareness] of plastic waste."
+   "en": "to take a stand against",
+   "de": "Stellung beziehen gegen",
+   "example": "The whole school decided to [take a stand against] bullying."
   },
   {
-   "en": "volunteer",
-   "de": "Freiwillige(r)",
-   "example": "The festival is run by [volunteers]."
+   "en": "civil society",
+   "de": "Zivilgesellschaft",
+   "example": "Charities, clubs and trade unions are part of [civil society]."
   },
   {
-   "en": "to make a difference",
-   "de": "etwas bewirken",
-   "example": "Even small actions can [make a difference]."
+   "en": "to have a say",
+   "de": "mitreden dürfen, ein Mitspracherecht haben",
+   "example": "Young people want to [have a say] in decisions about their future."
   },
   {
    "en": "human rights",
@@ -113,19 +113,99 @@
    "example": "Many [refugees] fled the war."
   },
   {
-   "en": "protest",
-   "de": "Protest",
-   "example": "Thousands joined the [protest]."
+   "en": "demonstration",
+   "de": "Kundgebung, Demonstration",
+   "example": "About 5,000 people marched in the [demonstration]."
   },
   {
-   "en": "party",
-   "de": "Partei",
-   "example": "Which [party] will win?"
+   "en": "ruling party",
+   "de": "Regierungspartei",
+   "example": "The [ruling party] lost many votes, so it can no longer govern alone."
   },
   {
-   "en": "to campaign",
-   "de": "sich einsetzen, Wahlkampf machen",
-   "example": "She [campaigns] for animal rights."
+   "en": "to stand up to",
+   "de": "die Stirn bieten",
+   "example": "It takes courage to [stand up to] a powerful government."
+  },
+  {
+   "en": "policy",
+   "de": "politischer Kurs, Richtlinie",
+   "example": "The government's education [policy] has been criticised by many teachers."
+  },
+  {
+   "en": "politician",
+   "de": "Politiker(in)",
+   "example": "A good [politician] listens to voters between elections, too."
+  },
+  {
+   "en": "to elect",
+   "de": "(in ein Amt) wählen",
+   "example": "Every five years, voters [elect] a new European Parliament."
+  },
+  {
+   "en": "contender",
+   "de": "Anwärter(in) auf ein Amt",
+   "example": "There are three [contenders] for the post of mayor."
+  },
+  {
+   "en": "authorities",
+   "de": "Behörden",
+   "example": "The local [authorities] have closed the old bridge for safety reasons."
+  },
+  {
+   "en": "public services",
+   "de": "öffentliche Dienstleistungen",
+   "example": "Schools, libraries and hospitals are important [public services]."
+  },
+  {
+   "en": "petition",
+   "de": "Unterschriftensammlung, Petition",
+   "example": "More than 10,000 people signed the [petition] to save the library."
+  },
+  {
+   "en": "to take action",
+   "de": "handeln, aktiv werden",
+   "example": "We cannot just wait; we have to [take action] now."
+  },
+  {
+   "en": "jobless",
+   "de": "erwerbslos",
+   "example": "After the factory closed, hundreds of workers were suddenly [jobless]."
+  },
+  {
+   "en": "corruption",
+   "de": "Korruption, Bestechlichkeit",
+   "example": "The mayor lost his job after a [corruption] scandal involving secret payments."
+  },
+  {
+   "en": "welfare benefits",
+   "de": "Sozialleistungen",
+   "example": "Families with very low incomes can apply for [welfare benefits]."
+  },
+  {
+   "en": "to reform",
+   "de": "reformieren",
+   "example": "Ministers have promised to [reform] the out-of-date school system."
+  },
+  {
+   "en": "public debate",
+   "de": "öffentliche Debatte",
+   "example": "The new law started a heated [public debate]."
+  },
+  {
+   "en": "integration",
+   "de": "Eingliederung, Integration",
+   "example": "Learning the language is an important step towards [integration]."
+  },
+  {
+   "en": "to strengthen",
+   "de": "stärken",
+   "example": "Lessons about politics can [strengthen] young people's trust in democracy."
+  },
+  {
+   "en": "socially disadvantaged",
+   "de": "sozial benachteiligt",
+   "example": "The scholarship helps students from [socially disadvantaged] families."
   }
  ]
 }

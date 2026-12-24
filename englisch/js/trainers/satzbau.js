@@ -4,7 +4,7 @@ import { tenseTask, TENSES } from '../gen.js';
 
 const GROUPS = { gegenwart: ['simple-present', 'present-progressive', 'present-perfect', 'present-perfect-progressive'],
   vergangenheit: ['simple-past', 'past-progressive', 'past-perfect'], zukunft: ['will-future', 'going-to'] };
-const NAMES = /^(I|Tom|Emma|Jonas|Mia|Grandpa|Mrs|Mr|Lisa|Ben|Mum|Dad|London|New|York|Spain|English|Germany|Leipzig|Christmas)$/;
+const NAMES = /^(I|Tom|Emma|Jonas|Mia|Grandpa|Mrs|Mr|Lisa|Ben|Mum|Dad|London|New|York|Spain|English|Germany|Leipzig|Christmas|Columbus)$/;
 
 function make(f, recent){
   for(let i = 0; i < 30; i++){

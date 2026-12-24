@@ -51,13 +51,13 @@ const VERBS = [
   ['buy', ['some bread', 'a new jacket', 'concert tickets', 'fresh vegetables at the market'], ''],
   ['cook', ['dinner', 'spaghetti', 'a vegetable curry'], 'd'],
   ['clean', ['the kitchen', 'the bathroom', 'the car', '{poss} bike'], 'd'],
-  ['ride', ['a horse', '{poss} bike to school'], 'd'],
+  ['ride', ['a horse', '{poss} bike{pl} to school', '{poss} bike{pl} in the park'], 'd'],
   ['meet', ['{poss} friends', 'the new neighbours', '{poss} cousins in town'], ''],
   ['learn', ['English', 'the new words', 'a poem by heart'], 'd'],
   ['make', ['a cake', 'sandwiches', 'a short video', 'pancakes'], 'd'],
   ['take', ['the bus', 'photos of the lake', 'the dog for a walk'], ''],
   ['listen to', ['music', 'the radio', 'a podcast'], 'd'],
-  ['go', ['to school', 'to the cinema', 'swimming', 'shopping', 'to the gym'], ''],
+  ['go', ['to the cinema', 'swimming', 'shopping', 'to the gym'], ''],
   ['tidy', ['{poss} room', 'the garage'], 'd'],
   ['study', ['for the test', 'history', 'for the exams'], 'd'],
   ['help', ['the neighbours', '{poss} dad in the garden'], 'd'],
@@ -67,7 +67,7 @@ const VERBS = [
   ['draw', ['a picture', 'a map of the town'], 'd'],
   ['wash', ['the dishes', 'the car'], 'd'],
   ['phone', ['{poss} grandpa', 'the doctor'], ''],
-  ['fly', ['to Spain', 'to New York'], ''],
+  ['fly', ['to Spain', 'to New York'], 'p'],
   ['carry', ['the heavy bags', 'the boxes upstairs'], 'd'],
   ['plan', ['a trip to the coast', 'a surprise party'], 'd'],
   ['paint', ['the fence', 'the kitchen walls'], 'd'],
@@ -76,13 +76,12 @@ const VERBS = [
   ['build', ['a treehouse', 'a sandcastle'], 'd'],
   ['repair', ['the bike', 'the old radio'], 'd'],
   ['bake', ['bread', 'cookies'], 'd'],
-  ['wear', ['a blue jacket', '{poss} new trainers'], 'd'],
+  ['wear', ['{a:blue jacket}', '{poss} new trainers'], 'd'],
   ['run', ['in the park', 'along the river'], 'd'],
   ['drive', ['to work', 'the van'], 'd'],
   ['speak', ['English', 'to the head teacher'], 'd'],
   ['climb', ['a tree', 'the hill behind the school'], 'd'],
   ['feed', ['the cat', 'the ducks'], ''],
-  ['grow', ['tomatoes', 'vegetables in the garden'], 'd'],
   ['lose', ['{poss} keys', 'the match'], 'p'],
   ['find', ['a wallet', '{poss} old diary'], 'p'],
   ['break', ['a glass', 'the window'], 'p'],
@@ -107,19 +106,22 @@ const VERBS = [
 ];
 // Lebenserfahrungen (ever / never … before)
 const EXP = [['ride', 'a horse'], ['eat', 'sushi'], ['see', 'a whale'], ['fly', 'in a helicopter'], ['visit', 'New York'], ['swim', 'in the ocean'],
-  ['climb', 'a mountain'], ['meet', 'a famous person'], ['win', 'a prize'], ['break', '{poss} arm'], ['sing', 'on a stage'], ['play', 'golf'],
-  ['cook', 'a three-course meal'], ['see', 'snow in April'], ['lose', '{poss} passport'], ['drive', 'a tractor'], ['build', 'a snowman'], ['write', 'a poem']];
+  ['climb', 'a mountain'], ['meet', 'a famous person'], ['win', 'a prize'], ['break', '{poss} arm{pl}'], ['sing', 'on a stage'], ['play', 'golf'],
+  ['cook', 'a three-course meal'], ['see', 'snow in April'], ['lose', '{poss} passport{pl}'], ['drive', 'a tractor'], ['build', 'a snowman'], ['write', 'a poem']];
 // Pflichten und Freizeit für Sätze mit zwei Handlungen
 const CHORE = [['do', '{poss} homework'], ['tidy', '{poss} room'], ['clean', 'the kitchen'], ['wash', 'the dishes'], ['finish', '{poss} project'],
-  ['write', '{poss} essay'], ['feed', 'the cat'], ['pack', '{poss} bag'], ['take', 'the rubbish out']];
+  ['write', '{poss} essay{pl}'], ['feed', 'the cat'], ['pack', '{poss} bag{pl}'], ['take', 'the rubbish out']];
 const FUN = [['go', 'to bed'], ['watch', 'a film'], ['phone', '{poss} grandma'], ['meet', '{poss} friends'], ['go', 'swimming'], ['play', 'computer games'],
   ['read', 'a comic'], ['listen to', 'music'], ['have', 'a pizza'], ['go', 'for a walk']];
+// Dinge, die man mehrmals im Jahr tun kann (three times this year, How often … this month?)
+const OFTEN = [['visit', '{poss} grandparents'], ['visit', 'the museum'], ['go', 'to the cinema'], ['go', 'swimming'], ['play', 'tennis'],
+  ['cook', 'dinner'], ['clean', '{poss} bike{pl}'], ['bake', 'a cake'], ['meet', '{poss} cousins in town'], ['ride', 'a horse'], ['watch', 'a film']];
 // Vermutungen über die Zukunft
-const FUT = [['win', 'the match'], ['pass', 'the exam'], ['like', 'the new teacher'], ['find', '{poss} keys'], ['enjoy', 'the trip'], ['get', 'a good mark'],
-  ['be', 'late'], ['live', 'on Mars'], ['become', 'a doctor'], ['learn', 'to drive'], ['need', 'help with the project'], ['have', 'a great time'],
+const FUT = [['win', 'the match'], ['pass', 'the exam'], ['like', 'the new teacher'], ['find', '{poss} keys'], ['enjoy', 'the trip'], ['get', '{a:good mark}'],
+  ['be', 'late'], ['live', 'on Mars'], ['become', '{a:doctor}'], ['learn', 'to drive'], ['need', 'help with the project'], ['have', 'a great time'],
   ['remember', 'the answer'], ['visit', 'us again'], ['travel', 'around the world'], ['get', 'the job']];
 // Gewohnheiten und was heute anders ist
-const HAB = [['play', 'football'], ['go', 'swimming'], ['read', 'comics'], ['watch', 'TV'], ['ride', '{poss} bike'], ['meet', '{poss} friends'],
+const HAB = [['play', 'football'], ['go', 'swimming'], ['read', 'comics'], ['watch', 'TV'], ['ride', '{poss} bike{pl}'], ['meet', '{poss} friends'],
   ['walk', 'the dog'], ['play', 'the piano'], ['go', 'to the gym'], ['listen to', 'music']];
 const TODAY = [['tidy', '{poss} room'], ['clean', 'the kitchen'], ['help', '{poss} grandma'], ['study', 'for a test'], ['wash', 'the car'],
   ['paint', 'the fence'], ['wait', 'for the plumber'], ['bake', 'a cake for the party']];
@@ -127,12 +129,34 @@ const TODAY = [['tidy', '{poss} room'], ['clean', 'the kitchen'], ['help', '{pos
 const TIRING = [['work', 'in the garden'], ['study', 'for the exams'], ['carry', 'heavy boxes'], ['run', 'in the park'], ['clean', 'the house'],
   ['paint', 'the fence'], ['help', '{poss} dad in the garden'], ['play', 'tennis'], ['tidy', 'the garage'], ['swim', 'in the lake']];
 // Ereignisse, die eine Handlung unterbrechen
-const EVENT = [['the phone', 'ring', ''], ['it', 'start', 'to rain'], ['the lights', 'go', 'out'], ['somebody', 'knock', 'at the door'],
-  ['the teacher', 'come', 'into the room'], ['a dog', 'start', 'to bark'], ['the fire alarm', 'go', 'off'], ['the doorbell', 'ring', '']];
+// 4. Feld: passt nur drinnen (in), nur draußen (out) oder überall
+const EVENT = [['the phone', 'ring', ''], ['it', 'start', 'to rain', 'out'], ['the lights', 'go', 'out', 'in'], ['somebody', 'knock', 'at the door', 'in'],
+  ['Mum', 'come', 'into the room', 'in'], ['a dog', 'start', 'to bark'], ['the fire alarm', 'go', 'off', 'in'], ['the doorbell', 'ring', '', 'in']];
+const OUTDOOR = /garden|park|river|lake|\bsea\b|mountain|coast|forest|town|hill|tree|fence|for the bus|horse|bike|dog|marathon|penalties|tennis|football|swimming|sandcastle|the car|\bvan\b|to work|castle|with the team/;
+const pickEvent = a => pick(EVENT.filter(e => !e[3] || (e[3] === 'out') === OUTDOOR.test(a.c)));
 const BEFORE = [['the guests', 'arrive', ''], ['the film', 'start', ''], ['the bus', 'come', ''], ['the lesson', 'begin', ''], ['our parents', 'get', 'home'], ['the shop', 'close', '']];
 
 const pick = a => a[Math.floor(Math.random() * a.length)];
 const shuffle = a => a.map(x => [Math.random(), x]).sort((x, y) => x[0] - y[0]).map(x => x[1]);
+
+// ------------------------------------------------------------------ Was passt zusammen?
+const ADULT = /^(My parents|Mr Brown|Mrs Miller|Grandpa|Our neighbours)$/;
+const CHILD = /^(Tom|Emma|Jonas|Mia|My sister|My brother|Lisa and Ben|The twins|My best friend and I)$/;
+// Wer macht gerade was, in welchem Satz? (wird vor dem Ziehen gesetzt)
+let WHO = null, TPL = '';
+function fits(comp){
+  const s = WHO?.s || '';
+  if(ADULT.test(s) && /by heart|school|maths test|exams|for the test|homework|essay|\{poss\} project|new vocabulary|new words|canteen|classroom|teacher|the exam|good mark|doctor|\{poss\} (grand|dad|sister)|dad in the garden/.test(comp)) return false;
+  if(CHILD.test(s) && /to work|the van|tractor|^maths$|the children a song|the job/.test(comp)) return false;
+  if(/sister/.test(s) && /sister/.test(comp)) return false;
+  if(/neighbours/.test(s) && /neighbours/.test(comp)) return false;
+  if(/^(I|We|My best friend and I)$/.test(s) && /us again/.test(comp)) return false;
+  if(/summer/.test(TPL) && /canteen|school|maths test|exams|for the test|new vocabulary|new words|classroom|teacher/.test(comp)) return false;
+  if(/night|tonight|p\.m\.|in the evening|every afternoon|after school|Saturdays|weekend/.test(TPL) && /breakfast|canteen|to school|to work/.test(comp)) return false;
+  if(/I hope|I'm afraid/.test(TPL) && /^(late|on Mars|\{a:doctor\}|help with the project)$/.test(comp)) return false;
+  if(/one day/.test(TPL) && /^(late|help with the project|a great time|\{poss\} keys)$/.test(comp)) return false;
+  return true;
+}
 
 // ------------------------------------------------------------------ Zeitformen
 // form(v, p, kind) → { a: Antwortgruppen für die Lücken, show: Anzeige }
@@ -207,9 +231,9 @@ export const TENSES = {
     neg: ['dur|[At nine o\'clock yesterday] {s} {V} {C}.'],
     q: ['dur|{Q} {s} {V} {C} [at seven o\'clock last night]?', 'dur|What {Q} {s} {V} [this time yesterday]?|0'] },
   'present-perfect': { name: 'Present Perfect', group: 'Gegenwart', topic: 'present-perfect', why: 'Ergebnis oder Erfahrung bis jetzt, ohne genauen Zeitpunkt – already, just, never, ever, yet',
-    aff: ['chore|{S} {A} [already] {V} {C}.', 'chore|{S} {A} [just] {V} {C}.', 'exp|{S} {A} [never] {V} {C} [before].', '{S} {V} {C} [three times this year].', 'exp|{S} {V} {C} [twice] in {poss} life.'],
+    aff: ['chore|{S} {A} [already] {V} {C}.', 'chore|{S} {A} [just] {V} {C}.', 'exp|{S} {A} [never] {V} {C} [before].', 'often|{S} {V} {C} [three times this year].', 'exp|{S} {V} {C} [twice] in {poss} {life}.'],
     neg: ['chore|{S} {V} {C} [yet].', 'exp|{S} {V} {C} [so far].'],
-    q: ['exp|{Q} {s} [ever] {V} {C}?', 'chore|{Q} {s} {V} {C} [yet]?', '[How often] {Q} {s} {V} {C} [this month]?', 'chore|Why {Q} {s} [already] {V} {C}?'] },
+    q: ['exp|{Q} {s} [ever] {V} {C}?', 'chore|{Q} {s} {V} {C} [yet]?', 'often|[How often] {Q} {s} {V} {C} [this month]?', 'chore|Why {Q} {s} [already] {V} {C}?'] },
   'past-perfect': { name: 'Past Perfect', group: 'Vergangenheit', topic: 'past-perfect', why: 'noch früher als eine andere Handlung in der Vergangenheit',
     aff: ['chore|[By the time the guests arrived], {s} {V} {C}.', 'chore|[When Mum got home], {s} {A} [already] {V} {C}.', 'chore|[By ten o\'clock] {s} {A} [already] {V} {C}.', 'exp|{S} {A} [never] {V} {C} [before] that trip.'],
     neg: ['chore|[When the bus arrived], {s} {V} {C} [yet].', 'exp|{S} {V} {C} [before] that day.'],
@@ -219,7 +243,7 @@ export const TENSES = {
     neg: ['dur|{S} {V} {C} [for very long].'],
     q: ['dur|[How long] {Q} {s} {V} {C}?', 'dur|{Q} {s} {V} {C} [all afternoon]?', 'dur|Why {Q} {s} {V} {C} [since this morning]?'] },
   'will-future': { name: 'will-Future', group: 'Zukunft', topic: 'will-future', why: 'Vermutung oder Vorhersage – I think, maybe, probably, I\'m sure',
-    aff: ['fut|[I think] {s} {V} {C}.', 'fut|[Maybe] {s} {V} {C} [next year].', 'fut|[I\'m sure] {s} {V} {C}.', 'fut|[I hope] {s} {V} {C}.'],
+    aff: ['fut|[I think] {s} {V} {C}.', 'fut|[Maybe] {s} {V} {C} [one day].', 'fut|[I\'m sure] {s} {V} {C}.', 'fut|[I hope] {s} {V} {C}.'],
     neg: ['fut|[I\'m afraid] {s} {V} {C}.', 'fut|{S} [probably] {V} {C}.'],
     q: ['fut|{Q} {s} {V} {C}, [do you think]?', 'fut|[Do you think] {s} {V} {C}?|1'] },
   'going-to': { name: 'going to-Future', group: 'Zukunft', topic: 'going-to-future', why: 'Plan oder feste Absicht – schon entschieden',
@@ -228,7 +252,7 @@ export const TENSES = {
     q: ['{Q} {s} {V} {C} [this weekend]?', 'When {Q} {s} {V} {C}?', 'Why {Q} {s} {V} {C} [tomorrow]?'] },
   'future-progressive': { name: 'Future Progressive', group: 'Zukunft', topic: 'future-advanced', why: 'wird zu einem Zeitpunkt in der Zukunft gerade im Gange sein',
     aff: ['dur|[This time tomorrow] {s} {V} {C}.', 'dur|[At eight o\'clock tonight] {s} {V} {C}.', 'dur|[This time next week] {s} {V} {C}.'],
-    neg: ['dur|[At ten tomorrow] {s} {V} {C} – call later.'],
+    neg: ['dur|[At ten tomorrow] {s} {V} {C}, so you can call then.'],
     q: ['dur|{Q} {s} {V} {C} [at seven tonight]?'] },
   'future-perfect': { name: 'Future Perfect', group: 'Zukunft', topic: 'future-advanced', why: 'wird bis zu einem Zeitpunkt in der Zukunft abgeschlossen sein – by …',
     aff: ['chore|[By Friday] {s} {V} {C}.', 'chore|[By the time you arrive], {s} {V} {C}.', 'chore|[By eight o\'clock] {s} {V} {C}.'],
@@ -248,9 +272,9 @@ const HARD = [
   { tenses: ['simple-present', 'present-progressive'], why: 'Gewohnheit (usually → Simple Present) gegen gerade jetzt (today → Present Progressive)',
     make: S => { const a = pickPair(HAB), b = pickPair(TODAY); return [`{S} [usually] ${slot(a, S, 'simple-present')} ${a.c} in the afternoon, but [today] {pro} ${slot(b, S, 'present-progressive')} ${b.c}.`]; } },
   { tenses: ['past-progressive', 'simple-past'], why: 'lief gerade (Past Progressive), als etwas dazwischenkam (Simple Past)',
-    make: S => { const a = pickVerb('dur'), e = pick(EVENT); return [`{S} ${slot(a, S, 'past-progressive')} ${a.c} [when] ${e[0]} ${slotEv(e, 'simple-past')}${e[2] ? ' ' + e[2] : ''}.`]; } },
+    make: S => { const a = pickVerb('dur'), e = pickEvent(a); return [`{S} ${slot(a, S, 'past-progressive')} ${a.c} [when] ${e[0]} ${slotEv(e, 'simple-past')}${e[2] ? ' ' + e[2] : ''}.`]; } },
   { tenses: ['past-progressive', 'simple-past'], why: 'while + Hintergrund (Past Progressive), dann das Ereignis (Simple Past)',
-    make: S => { const a = pickVerb('dur'), e = pick(EVENT); return [`[While] {s} ${slot(a, S, 'past-progressive')} ${a.c}, ${e[0]} ${slotEv(e, 'simple-past')}${e[2] ? ' ' + e[2] : ''}.`]; } },
+    make: S => { const a = pickVerb('dur'), e = pickEvent(a); return [`[While] {s} ${slot(a, S, 'past-progressive')} ${a.c}, ${e[0]} ${slotEv(e, 'simple-past')}${e[2] ? ' ' + e[2] : ''}.`]; } },
   { tenses: ['past-perfect', 'simple-past'], why: 'was vorher fertig war → Past Perfect, das spätere Ereignis → Simple Past',
     make: S => { const a = pickPair(CHORE), e = pick(BEFORE); return [`[By the time] ${e[0]} ${slotEv(e, 'simple-past')}${e[2] ? ' ' + e[2] : ''}, {s} ${slot(a, S, 'past-perfect')} ${a.c}.`]; } },
   { tenses: ['past-perfect', 'simple-past'], why: 'erst das eine (Past Perfect), danach das andere (Simple Past)',
@@ -271,11 +295,11 @@ const HARD = [
 let SLOTS = [];
 const verbParts = verb => { const [v, ...rest] = verb.split(' '); return [v, rest.length ? ' ' + rest.join(' ') : '']; };
 function pickVerb(kind, not){
-  const list = VERBS.filter(x => x[0] !== not && (kind !== 'dur' || x[2] === 'd') && (kind !== 'hab' || x[2] !== 'p'));
+  const list = VERBS.filter(x => x[0] !== not && (kind !== 'dur' || x[2] === 'd') && (kind !== 'hab' || x[2] !== 'p') && x[1].some(fits));
   const [verb, comps] = pick(list);
-  return { verb, c: pick(comps) };
+  return { verb, c: pick(comps.filter(fits)) };
 }
-function pickPair(list){ const raw = pick(list); return { raw, verb: raw[0], c: raw[1] }; }
+function pickPair(list){ const raw = pick(list.filter(x => fits(x[1]))); return { raw, verb: raw[0], c: raw[1] }; }
 // Lücke anlegen und Antwort merken; alt = weitere Zeiten, die hier auch richtig sind
 function slot(a, S, tense, alt, kind = 'aff'){
   const [v, part] = verbParts(a.verb);
@@ -297,8 +321,11 @@ function slotEv(e, tense){
 function slotBe(S){ SLOTS.push({ answers: [be(S.p)], tense: 'simple-present' }); return '___ (be)'; }
 
 function lowerSubj(S){ return S.s === 'I' ? 'I' : S.s.replace(/^(He|She|We|They|You|My|Our|The|Mrs|Mr)\b/, m => /^(Mrs|Mr)$/.test(m) ? m : m.toLowerCase()); }
+// {pl}: Mehrzahl-s, wenn mehrere je eins haben (their bags); {a:…}: „a doctor“ / „doctors“
 function fillTokens(str, S){
-  return str.replace(/\{S\}/g, S.s).replace(/\{s\}/g, lowerSubj(S)).replace(/\{pro\}/g, S.pro).replace(/\{poss\}/g, S.poss)
+  const many = S.p === 4;
+  return str.replace(/\{pl\}/g, many ? 's' : '').replace(/\{a:([^}]+)\}/g, (m, n) => many ? n + 's' : 'a ' + n)
+    .replace(/\{life\}/g, many ? 'lives' : 'life').replace(/\{S\}/g, S.s).replace(/\{s\}/g, lowerSubj(S)).replace(/\{pro\}/g, S.pro).replace(/\{poss\}/g, S.poss)
     .replace(/\{have\}/g, have(S.p === 1 ? 1 : S.p)).replace(/\{be\}/g, be(S.p));
 }
 const strip = s => s.replace(/\[|\]/g, '');
@@ -308,12 +335,15 @@ function single(t, kind){
   const T = TENSES[t];
   let tpl = pick(T[kind]);
   let pool = 'any';
-  const m = tpl.match(/^(exp|dur|chore|fut|hab)\|/); if(m){ pool = m[1]; tpl = tpl.slice(m[0].length); }
+  const m = tpl.match(/^(exp|dur|chore|fut|hab|often)\|/); if(m){ pool = m[1]; tpl = tpl.slice(m[0].length); }
   const flag = (tpl.match(/\|(\w)$/) || [])[1]; tpl = tpl.replace(/\|\w$/, '');
   if(flag === 'exp') pool = 'exp';
-  const S = pick(kind === 'q' ? SUBJ.filter(x => x.p !== 1 && !/ I$/.test(x.s)) : SUBJ);
-  const POOLS = { exp: EXP, chore: CHORE, fut: FUT, hab: HAB };
-  let a = POOLS[pool] ? pickPair(POOLS[pool]) : pickVerb(pool === 'dur' || /progressive/.test(t) ? 'dur' : t === 'simple-present' ? 'hab' : '');
+  // „Look!“ sagt man über andere, nicht über sich selbst
+  const S = pick(kind === 'q' || /Look!/.test(tpl) ? SUBJ.filter(x => x.p !== 1 && !/ I$/.test(x.s)) : SUBJ);
+  WHO = S; TPL = tpl;
+  const POOLS = { exp: EXP, chore: CHORE, fut: FUT, hab: HAB, often: OFTEN };
+  // Pläne und „Wann zuletzt?“ passen nicht zu Verben wie lose oder forget
+  let a = POOLS[pool] ? pickPair(POOLS[pool]) : pickVerb(pool === 'dur' || /progressive/.test(t) ? 'dur' : t === 'simple-present' || t === 'going-to' || /\[last\]/.test(tpl) ? 'hab' : '');
   if(/progressive/.test(t) && VERBS.find(x => x[0] === a.verb)?.[2] === 'p') a = pickVerb('dur');
   const [v, part] = verbParts(a.verb);
   let blanks, sentence = tpl;
@@ -341,6 +371,7 @@ function single(t, kind){
 function hard(h){
   SLOTS = [];
   const S = pick(SUBJ);
+  WHO = S; TPL = '';
   const [raw, opt] = h.make(S);
   let sentence = fillTokens(raw, S), blanks = SLOTS.map(x => x.answers);
   if(opt?.qAux){ sentence = sentence.replace('{Q}', '___'); blanks = [['Have'], ...blanks]; }
@@ -381,7 +412,7 @@ const FIXED = [
   ['will-future', 'aff', 1, 'It\'s cold in here. – I ___ (close) the window.', 'will close'],
   ['will-future', 'aff', 2, 'I promise I ___ (not / tell) anyone.', "won't tell"],
   ['will-future', 'aff', 3, '[If] it rains tomorrow, we ___ (stay) at home.', 'will stay'],
-  ['will-future', 'q', 2, 'The bag is heavy. – ___ I ___ (help) you?', 'shall;help'],
+  ['will-future', 'q', 2, 'The bag is heavy. – ___ I ___ (help) you?', 'shall|should|can;help'],
   ['going-to', 'aff', 1, '[Look at those clouds!] It ___ (rain).', 'is going to rain'],
   ['going-to', 'aff', 2, '[Careful!] You ___ (fall) off that ladder!', 'are going to fall'],
   ['going-to', 'aff', 2, 'We\'ve bought paint because we ___ (paint) the kitchen.', 'are going to paint|are painting'],

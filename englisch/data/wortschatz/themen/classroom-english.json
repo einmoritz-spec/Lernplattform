@@ -5,7 +5,7 @@
   {
    "en": "Can you help me, please?",
    "de": "Kannst du / Können Sie mir bitte helfen?",
-   "example": "[Can you help me, please]? I don't understand the task."
+   "example": "[Can you help me, please]? I'm stuck on number three."
   },
   {
    "en": "How do you say … in English?",
@@ -30,7 +30,7 @@
   {
    "en": "I don't know.",
    "de": "Ich weiß es nicht.",
-   "example": "[I don't know] the answer."
+   "example": "What's the capital of Peru? – [I don't know]."
   },
   {
    "en": "Can I go to the toilet, please?",
@@ -101,6 +101,56 @@
    "en": "I've finished.",
    "de": "Ich bin fertig.",
    "example": "[I've finished]. What should I do now?"
+  },
+  {
+   "en": "Pardon?",
+   "de": "Wie bitte?",
+   "example": "[Pardon]? I didn't hear you."
+  },
+  {
+   "en": "Well done!",
+   "de": "Gut gemacht!",
+   "example": "All your answers are correct. [Well done]!"
+  },
+  {
+   "en": "What's for homework?",
+   "de": "Was haben wir als Hausaufgabe auf?",
+   "example": "The lesson is nearly over. [What's for homework]?"
+  },
+  {
+   "en": "Open your books at page …",
+   "de": "Schlagt eure Bücher auf Seite … auf.",
+   "example": "[Open your books at page] 27, please."
+  },
+  {
+   "en": "to read aloud",
+   "de": "laut vorlesen",
+   "example": "Who would like to [read aloud] the first paragraph?"
+  },
+  {
+   "en": "Take out your books.",
+   "de": "Holt eure Bücher heraus.",
+   "example": "Sit down, please, and [take out your books]."
+  },
+  {
+   "en": "glue stick",
+   "de": "Klebestift",
+   "example": "Use your [glue stick] to stick the picture into your book."
+  },
+  {
+   "en": "worksheet",
+   "de": "Arbeitsblatt",
+   "example": "The teacher gave everyone a [worksheet] with ten questions."
+  },
+  {
+   "en": "folder",
+   "de": "Ordner, Hefter",
+   "example": "Put the loose pages in your [folder]."
+  },
+  {
+   "en": "scissors",
+   "de": "Schere",
+   "example": "I need [scissors] to cut out the picture."
   }
  ]
 }

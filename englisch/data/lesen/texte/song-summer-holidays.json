@@ -1,8 +1,8 @@
 {
  "title": "A Song for the Summer Holidays",
  "grade": 6,
- "text": "Mia and her friends sing this song in the last week before the summer holidays. Verse 1: The school is out, the sun is high, We look up at the summer sky. No more books and no more tests, We run outside, we do our best. Chorus: Summer holidays, here we come! We play and swim and have some fun. Summer holidays, hip hooray! We are free for every day! Verse 2: We go to the beach, we dig in the sand, We eat an ice cream in our hand. The waves are blue, the sea is wide, We swim together, side by side. Chorus: Summer holidays, here we come! We play and swim and have some fun. Summer holidays, hip hooray! We are free for every day!",
- "html": "<p>Mia and her friends sing this song in the last week before the summer holidays.</p><h3>Verse 1</h3><div class='poem'>The school is out, the sun is high,\nWe look up at the summer sky.\nNo more books and no more tests,\nWe run outside, we do our best.</div><h3>Chorus</h3><div class='poem'>Summer holidays, here we come!\nWe play and swim and have some fun.\nSummer holidays, hip hooray!\nWe are free for every day!</div><h3>Verse 2</h3><div class='poem'>We go to the beach, we dig in the sand,\nWe eat an ice cream in our hand.\nThe waves are blue, the sea is wide,\nWe swim together, side by side.</div><h3>Chorus</h3><div class='poem'>Summer holidays, here we come!\nWe play and swim and have some fun.\nSummer holidays, hip hooray!\nWe are free for every day!</div>",
+ "text": "Mia and her friends sing this song in the last week before the summer holidays. Verse 1: The school is out, the sun is high, We look up at the summer sky. No more books and no more tests, We run outside, we do our best. Chorus: Summer holidays, here we come! We play and swim and have some fun. Summer holidays, hip hooray! We are free for every day! Verse 2: We go to the beach, we dig in the sand, We eat an ice cream in our hand. The waves are blue, the sea is wide, We swim together, side by side. Chorus: Summer holidays, here we come! We play and swim and have some fun. Summer holidays, hip hooray! We are free for every day! Verse 3: We build a castle near the sea With shells for Grandpa and for me. At night we watch the stars so bright And tell our stories by their light. Chorus: Summer holidays, here we come! We play and swim and have some fun. Summer holidays, hip hooray! We are free for every day!",
+ "html": "<p>Mia and her friends sing this song in the last week before the summer holidays.</p><h3>Verse 1</h3><div class='poem'>The school is out, the sun is high,\nWe look up at the summer sky.\nNo more books and no more tests,\nWe run outside, we do our best.</div><h3>Chorus</h3><div class='poem'>Summer holidays, here we come!\nWe play and swim and have some fun.\nSummer holidays, hip hooray!\nWe are free for every day!</div><h3>Verse 2</h3><div class='poem'>We go to the beach, we dig in the sand,\nWe eat an ice cream in our hand.\nThe waves are blue, the sea is wide,\nWe swim together, side by side.</div><h3>Chorus</h3><div class='poem'>Summer holidays, here we come!\nWe play and swim and have some fun.\nSummer holidays, hip hooray!\nWe are free for every day!</div><h3>Verse 3</h3><div class='poem'>We build a castle near the sea\nWith shells for Grandpa and for me.\nAt night we watch the stars so bright\nAnd tell our stories by their light.</div><h3>Chorus</h3><div class='poem'>Summer holidays, here we come!\nWe play and swim and have some fun.\nSummer holidays, hip hooray!\nWe are free for every day!</div>",
  "questions": [
   {
    "question": "When do the friends sing the song?",
@@ -53,6 +53,36 @@
     "here and day"
    ],
    "correctIndex": 0
+  },
+  {
+   "question": "What do they do in verse 3?",
+   "options": [
+    "They build a castle near the sea",
+    "They write tests at school",
+    "They climb a mountain with Grandpa",
+    "They swim in a pool at night"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "\"No more books and no more tests.\" Why are the children happy about this?",
+   "options": [
+    "They have lost their school bags",
+    "They have got a new teacher",
+    "They do not like the beach",
+    "School is over for the summer"
+   ],
+   "correctIndex": 3
+  },
+  {
+   "question": "\"The sea is wide.\" What does \"wide\" mean here?",
+   "options": [
+    "It is very cold and dark",
+    "It is very big from one side to the other",
+    "It is very deep and dangerous",
+    "It is very loud"
+   ],
+   "correctIndex": 1
   }
  ],
  "trueFalse": [
@@ -66,7 +96,7 @@
    "correctIndex": 1
   },
   {
-   "question": "The chorus is sung two times.",
+   "question": "The chorus is sung three times.",
    "options": [
     "richtig",
     "falsch",
@@ -123,40 +153,44 @@
  ],
  "keywords": [
   {
-   "en": "holidays",
-   "de": "Ferien"
-  },
-  {
-   "en": "chorus",
-   "de": "Refrain"
-  },
-  {
-   "en": "verse",
-   "de": "Strophe"
-  },
-  {
    "en": "sky",
    "de": "Himmel"
   },
   {
-   "en": "wave",
-   "de": "Welle"
+   "en": "tests",
+   "de": "Tests, Klassenarbeiten"
   },
   {
-   "en": "castle",
-   "de": "Burg"
+   "en": "beach",
+   "de": "Strand"
   },
   {
    "en": "sand",
    "de": "Sand"
   },
   {
-   "en": "free",
-   "de": "frei"
+   "en": "waves",
+   "de": "Wellen"
   },
   {
-   "en": "rhyme",
-   "de": "sich reimen"
+   "en": "wide",
+   "de": "weit, breit"
+  },
+  {
+   "en": "castle",
+   "de": "Burg"
+  },
+  {
+   "en": "shells",
+   "de": "Muscheln"
+  },
+  {
+   "en": "stars",
+   "de": "Sterne"
+  },
+  {
+   "en": "chorus",
+   "de": "Refrain"
   }
  ]
 }

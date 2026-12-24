@@ -1,7 +1,7 @@
 {
  "title": "The Letter She Never Sent",
  "grade": 11,
- "text": "Nora found the letter on a Sunday afternoon, while she was clearing out her grandmother's flat. It was hidden in a cookery book between the pages for apple pie and lemon cake, the envelope yellow with age, the stamp never cancelled. It was addressed to a man called Thomas Hale in Toronto.\n\nShe knew she shouldn't open it. She opened it anyway.\n\n\"Dear Tom,\" it began, in her grandmother's neat, sloping handwriting. \"By the time you read this, I will be married. You asked me to come with you to Canada, and I told you I needed time to think. The truth is that I didn't need time. I knew the moment you asked. I wanted to say yes more than I have ever wanted anything. But my mother is ill, and my father cannot manage the shop alone, and George is a good, kind man who will never leave this town. Sometimes love is not about what you want. It is about who needs you.\"\n\nThe letter was dated 14 June 1961. Nora sat on the floor among the boxes and read it three times. She thought of her grandfather, George, who had always brought her grandmother a cup of tea in bed, every morning for fifty-two years, and who had died the winter before last. She had never once heard her grandmother complain.\n\nThat evening, she typed \"Thomas Hale Toronto\" into a search engine. The first result was an obituary from 2009. Thomas Hale, architect, had died at the age of seventy-four. He had never married. In the last line, it said that he had spent every summer of his life in a small English town that nobody in his family could explain.\n\nNora put the letter back between the pages for apple pie and lemon cake, and closed the book.",
+ "text": "Nora found the letter on a Sunday afternoon, while she was clearing out her grandmother's flat. It was hidden in a cookery book between the pages for apple pie and lemon cake, the envelope yellow with age, the stamp never cancelled. It was addressed to a man called Thomas Hale in Toronto.\n\nShe knew she shouldn't open it. She opened it anyway.\n\n\"Dear Tom,\" it began, in her grandmother's neat, sloping handwriting. \"By the time you read this, I will be married. You asked me to come with you to Canada, and I told you I needed time to think. The truth is that I didn't need time. I knew the moment you asked. I wanted to say yes more than I have ever wanted anything. But my mother is ill, and my father cannot manage the shop alone, and George is a good, kind man who will never leave this town. Sometimes love is not about what you want. It is about who needs you.\"\n\nThe letter was dated 14 June 1961. Nora sat on the floor among the boxes and read it three times. She thought of her grandfather, George, who had always brought her grandmother a cup of tea in bed, every morning for fifty-two years, and who had died the winter before last. She had never once heard her grandmother complain.\n\nThat evening, she typed \"Thomas Hale Toronto\" into a search engine. The first result was an obituary from 2009. Thomas Hale, architect, had died at the age of seventy-four. He had never married. The last line said that he had spent every summer of his life in a small English town, for reasons that nobody in his family could explain.\n\nNora put the letter back between the pages for apple pie and lemon cake, and closed the book.",
  "questions": [
   {
    "question": "Where did Nora find the letter?",
@@ -50,6 +50,36 @@
     "She keeps her grandmother's secret",
     "She is angry with her grandmother",
     "She wants to throw the old book away"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "What does it suggest that the stamp was 'never cancelled'?",
+   "options": [
+    "The letter was sent back from Canada unopened",
+    "The post office had lost the letter for many years",
+    "The letter was stamped but never actually posted",
+    "The stamp had been taken from an older envelope"
+   ],
+   "correctIndex": 2
+  },
+  {
+   "question": "'She knew she shouldn't open it. She opened it anyway.' What is the effect of these two short sentences?",
+   "options": [
+    "They show that Nora did not understand the address",
+    "They suggest that Nora is angry with her grandmother",
+    "They explain why the letter had turned yellow",
+    "They show how curiosity quickly wins over her doubts"
+   ],
+   "correctIndex": 3
+  },
+  {
+   "question": "Why is the detail about George bringing tea every morning important?",
+   "options": [
+    "It proves that the grandmother had been ill for years",
+    "It shows that the marriage was marked by real kindness",
+    "It shows that George knew all about the letter to Tom",
+    "It explains why the couple never travelled to Canada"
    ],
    "correctIndex": 1
   }
@@ -118,6 +148,76 @@
   {
    "question": "\"Sometimes love is not about what you want. It is about who needs you.\" Discuss this statement.",
    "sample": "On the one hand, love often means putting other people first, as the grandmother did for her family. On the other hand, giving up your own happiness completely can lead to lifelong regret, as Thomas's story shows. In my view, a good decision considers both duty and one's own feelings."
+  }
+ ],
+ "keywords": [
+  {
+   "en": "flat",
+   "de": "Wohnung"
+  },
+  {
+   "en": "envelope",
+   "de": "Umschlag"
+  },
+  {
+   "en": "stamp",
+   "de": "Briefmarke"
+  },
+  {
+   "en": "handwriting",
+   "de": "Handschrift"
+  },
+  {
+   "en": "married",
+   "de": "verheiratet"
+  },
+  {
+   "en": "manage",
+   "de": "schaffen, führen"
+  },
+  {
+   "en": "dated",
+   "de": "datiert"
+  },
+  {
+   "en": "boxes",
+   "de": "Kisten, Kartons"
+  },
+  {
+   "en": "complain",
+   "de": "sich beklagen"
+  },
+  {
+   "en": "search",
+   "de": "Suche"
+  },
+  {
+   "en": "obituary",
+   "de": "Nachruf"
+  },
+  {
+   "en": "architect",
+   "de": "Architekt(in)"
+  }
+ ],
+ "examTasks": [
+  {
+   "part": "Comprehension",
+   "prompt": "Outline what Nora learns about her grandmother's past.",
+   "words": "ca. 150 Wörter",
+   "sample": "While sorting out her grandmother's belongings, Nora comes across an old letter hidden in a cookery book. It was written in 1961 to a man called Thomas Hale but never posted.<br><br>From the letter Nora learns that her grandmother had been in love with Tom, who wanted her to move to Canada with him. She had wished to go from the very beginning. However, her mother was ill, her father needed help in the family shop, and she had decided to marry George, a decent man who was rooted in the town. She chose duty rather than her own desire.<br><br>Nora also remembers that her grandfather was very caring and that her grandmother never complained. Finally, an internet search shows that Thomas became an architect in Canada, remained single, spent his summers in a small town in England and died in 2009."
+  },
+  {
+   "part": "Analysis",
+   "prompt": "Analyse how the author creates suspense and leaves important things unsaid.",
+   "words": "ca. 200 Wörter",
+   "sample": "The author releases information little by little and trusts the reader to fill the gaps. The first paragraph presents a mystery: a letter hidden between recipes, with a stamp that was 'never cancelled', addressed to an unknown man. These details raise questions about who he was and why the letter stayed there.<br><br>The short sentences 'She knew she shouldn't open it. She opened it anyway.' increase the tension and draw the reader into Nora's curiosity. The letter itself, quoted in the first person, lets the young grandmother speak directly. The contrast between wanting and being needed reveals her conflict.<br><br>Much remains implicit. We are never told whether she was unhappy or whether George knew anything. Instead, the narrator mentions the cup of tea every morning, which suggests a warm marriage without commenting on it.<br><br>The obituary provides the last clue. The unexplained summers in a small town are something that Nora, and the reader, can explain, although the text never states it. In the final sentence, Nora closes the book without a word. This quiet ending shows that she intends to protect the secret."
+  },
+  {
+   "part": "Evaluation",
+   "prompt": "Comment on whether Nora was right to open and read a letter that was not addressed to her.",
+   "words": "ca. 200 Wörter",
+   "sample": "Nora knows that she should not open the letter, but she does. Was that wrong?<br><br>There are good reasons to criticise her. A letter is private, and this one had been kept hidden for decades. Her grandmother could have destroyed it or shown it to the family, but she did neither. Perhaps she wanted this part of her life to belong to herself alone. Curiosity does not give anyone the right to another person's secrets.<br><br>On the other hand, Nora is clearing out the flat, and somebody has to decide what happens to the things in it. She could hardly have known how personal the content was. Reading the letter also helps her to see her grandmother not just as an old lady but as a young woman who had dreams and made a difficult choice.<br><br>To my mind, opening it was understandable, though not entirely right. What matters is what she does afterwards. She does not post it online or use it to question her grandfather's happiness. By not telling anyone and putting the letter back, she treats the secret with the respect it deserves."
   }
  ]
 }

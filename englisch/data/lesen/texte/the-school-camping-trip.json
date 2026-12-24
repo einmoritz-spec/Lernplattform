@@ -1,7 +1,7 @@
 {
  "title": "The School Camping Trip",
  "grade": 6,
- "text": "In September, our class went on a three-day camping trip in the forest. We travelled there by bus, and the journey took about two hours. When we arrived, we built our tents together in small groups. It was harder than we expected, but our teacher helped us.\n\nIn the evening, everybody sat around a big campfire. We sang songs, told funny stories, and ate sausages and bread. Later, when it got dark, we heard strange noises in the forest. Some students were a little scared, but our teacher explained that it was probably just an owl.\n\nThe next morning, we went on a long hike through the forest and learned about different trees and animals. On the last day, everyone was tired but happy. Most students agreed that it was one of the best school trips ever.",
+ "text": "In September, our class went on a three-day camping trip in the forest. We travelled there by bus, and the journey took about two hours. When we arrived, we put up our tents together in small groups. It was harder than we had expected. Our tent fell down twice because we had forgotten the pegs in the bus! In the end, our teacher, Ms Patel, helped us.\n\nIn the evening, everybody sat around a big campfire. We sang songs, told funny stories and ate sausages with bread. Later, when it was completely dark, we heard strange noises in the trees: \"Hoo-hoo!\" Some pupils were a little scared, and Jack said it was a ghost. But Ms Patel just smiled and explained that it was probably an owl looking for its dinner.\n\nThe next morning, we went on a long hike through the forest and learned about different trees and animals. A ranger showed us the footprints of a deer in the mud. In the afternoon, we had to find our way back to the camp with only a map and a compass. My group took the wrong path and arrived last.\n\nOn the last day, everyone was tired and a bit dirty, but happy. Most pupils agreed that it was one of the best school trips ever.",
  "questions": [
   {
    "question": "How long did the class stay in the forest?",
@@ -52,6 +52,36 @@
     "It was meant as a joke, not as a real answer"
    ],
    "correctIndex": 0
+  },
+  {
+   "question": "Why did the tent fall down?",
+   "options": [
+    "The pegs were still in the bus",
+    "There was a strong wind",
+    "Jack pushed it over",
+    "A deer ran into it"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "What did the pupils use to find their way back to the camp?",
+   "options": [
+    "A mobile phone",
+    "A map and a compass",
+    "The footprints of a deer",
+    "The smoke from the campfire"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "What does \"hike\" mean in this text?",
+   "options": [
+    "A short trip by bus",
+    "A game around the campfire",
+    "A long walk in the countryside",
+    "A kind of tent"
+   ],
+   "correctIndex": 2
   }
  ],
  "trueFalse": [
@@ -99,6 +129,15 @@
     "nicht im Text"
    ],
    "correctIndex": 0
+  },
+  {
+   "question": "Jack's group arrived back at the camp first.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 2
   }
  ],
  "openQuestions": [
@@ -109,6 +148,48 @@
   {
    "question": "What do you think is the most important thing students can learn from a trip like this?",
    "sample": "I think students can learn teamwork, because building tents and dealing with the dark forest together requires everyone to help and support each other."
+  }
+ ],
+ "keywords": [
+  {
+   "en": "journey",
+   "de": "Reise, Fahrt"
+  },
+  {
+   "en": "tents",
+   "de": "Zelte"
+  },
+  {
+   "en": "pegs",
+   "de": "Heringe (fürs Zelt)"
+  },
+  {
+   "en": "campfire",
+   "de": "Lagerfeuer"
+  },
+  {
+   "en": "scared",
+   "de": "verängstigt"
+  },
+  {
+   "en": "owl",
+   "de": "Eule"
+  },
+  {
+   "en": "hike",
+   "de": "Wanderung"
+  },
+  {
+   "en": "footprints",
+   "de": "Spuren, Fußabdrücke"
+  },
+  {
+   "en": "map",
+   "de": "Landkarte"
+  },
+  {
+   "en": "path",
+   "de": "Weg, Pfad"
   }
  ]
 }

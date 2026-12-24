@@ -9,7 +9,7 @@
   },
   {
    "en": "extreme long shot",
-   "de": "Panorama/Weit",
+   "de": "Weit (Panoramaeinstellung)",
    "example": "An [extreme long shot] shows the whole city from above."
   },
   {
@@ -68,9 +68,9 @@
    "example": "The camera [zooms in] on the letter on the table."
   },
   {
-   "en": "cut",
-   "de": "Schnitt",
-   "example": "A sudden [cut] takes us from the party to the hospital."
+   "en": "jump cut",
+   "de": "sichtbarer Bildsprung",
+   "example": "A [jump cut] makes it look as if the character suddenly jumps across the room."
   },
   {
    "en": "fade-out",
@@ -98,9 +98,9 @@
    "example": "A [voice-over] tells us what the character is thinking."
   },
   {
-   "en": "soundtrack",
-   "de": "Filmmusik",
-   "example": "The [soundtrack] creates a sad atmosphere."
+   "en": "theme tune",
+   "de": "Titelmelodie",
+   "example": "Everyone who has seen the series can hum the [theme tune]."
   },
   {
    "en": "lighting",
@@ -126,6 +126,86 @@
    "en": "to create suspense",
    "de": "Spannung erzeugen",
    "example": "Fast cuts and loud music [create suspense]."
+  },
+  {
+   "en": "still",
+   "de": "Standbild",
+   "example": "The poster shows a [still] from the final moments of the film."
+  },
+  {
+   "en": "sequence",
+   "de": "Sequenz (Folge von Einstellungen)",
+   "example": "The chase [sequence] consists of more than sixty shots."
+  },
+  {
+   "en": "camera angle",
+   "de": "Kameraperspektive",
+   "example": "A change of [camera angle] can make the same person look weak or strong."
+  },
+  {
+   "en": "camera movement",
+   "de": "Kamerabewegung",
+   "example": "Pans and zooms are types of [camera movement]."
+  },
+  {
+   "en": "tilt",
+   "de": "vertikaler Schwenk",
+   "example": "A slow [tilt] upwards reveals the full height of the tower."
+  },
+  {
+   "en": "over-the-shoulder shot",
+   "de": "Über-die-Schulter-Einstellung",
+   "example": "The dialogue is filmed as an [over-the-shoulder shot], so we see the listener's back."
+  },
+  {
+   "en": "cross-cutting",
+   "de": "Parallelmontage",
+   "example": "[Cross-cutting] between the bomb and the running hero increases the tension."
+  },
+  {
+   "en": "dissolve",
+   "de": "Überblendung",
+   "example": "In a [dissolve], one image slowly turns into the next."
+  },
+  {
+   "en": "slow motion",
+   "de": "Zeitlupe",
+   "example": "The goal is shown again in [slow motion]."
+  },
+  {
+   "en": "time-lapse",
+   "de": "Zeitraffer",
+   "example": "A [time-lapse] shows the flower opening in only a few seconds."
+  },
+  {
+   "en": "editing",
+   "de": "Schnitttechnik, Montage",
+   "example": "Fast [editing] with very short shots makes the fight feel chaotic."
+  },
+  {
+   "en": "sound effects",
+   "de": "Geräuscheffekte",
+   "example": "Creaking doors and other [sound effects] were added later in the studio."
+  },
+  {
+   "en": "cast",
+   "de": "Besetzung",
+   "example": "The film has an excellent [cast], including two Oscar winners."
+  },
+  {
+   "en": "screenplay",
+   "de": "Drehbuch",
+   "example": "She adapted her own novel and wrote the [screenplay]."
+  },
+  {
+   "en": "to shoot a film",
+   "de": "einen Film drehen",
+   "example": "It took the director three months to [shoot a film] about life in the Arctic."
+  },
+  {
+   "en": "to frame",
+   "de": "(im Bild) einrahmen",
+   "example": "The director uses the doorway to [frame] the heroine as she leaves."
   }
  ]
 }

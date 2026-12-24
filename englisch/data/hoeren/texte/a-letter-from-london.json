@@ -2,62 +2,82 @@
  "title": "A Letter From London",
  "grade": 5,
  "listening": true,
- "text": "Hi! I'm writing to you from London. My family and I arrived here two days ago, and the city is amazing. Yesterday we visited the London Eye, which is a huge wheel with small glass cabins. From the top, you can see the whole city!\n\nToday the weather was cloudy, so we decided to visit a museum instead. In the afternoon, we walked along the river and bought some souvenirs for our friends. Tomorrow we are going to visit the Tower of London. I can't wait to see the old castle and learn about its history. I will write again soon!",
+ "text": "Mum: Sam, there's a letter for you from your cousin Sophie. She's in London!\n\nSam: Oh, great! Can you read it to me, please, Mum? I'm still eating my breakfast.\n\nMum: Of course. “Dear Sam, we arrived in London two days ago, and the city is amazing. Our hotel is small, but I can see a red bus stop from my window. Yesterday we visited the London Eye. It's a huge wheel with glass cabins. We waited for almost an hour, but it was worth it. From the top, you can see the whole city!”\n\nSam: Wow! I want to do that, too.\n\nMum: “Today it was cloudy and rainy, so we went to a museum. My favourite thing there was the skeleton of a very big whale. In the afternoon, the sun came out, and we walked along the river. I bought a key ring for you, but don't tell anyone!”\n\nSam: A key ring? Cool!\n\nMum: “Tomorrow we are going to visit the Tower of London. Dad wants to see the crown jewels, but I want to see the big black ravens. I can't wait! I'll write again soon. Love, Sophie.”\n\nSam: Can I write back to her tonight?\n\nMum: Good idea. You can tell her about your new rabbit.",
  "questions": [
   {
-   "question": "When did the family arrive in London?",
+   "question": "When did Sophie's family get to London?",
    "options": [
-    "Today",
+    "This morning",
     "Yesterday",
     "Two days ago",
-    "Last month, before the holidays"
+    "Last week"
    ],
    "correctIndex": 2
+  },
+  {
+   "question": "What can Sophie see from the hotel window?",
+   "options": [
+    "A place where buses stop",
+    "A big wheel",
+    "A river with boats",
+    "An old castle"
+   ],
+   "correctIndex": 0
   },
   {
    "question": "What is the London Eye?",
    "options": [
-    "An old castle next to the river",
-    "A big wheel with cabins",
-    "A museum about London's history",
-    "A bridge over the Thames"
+    "An old castle",
+    "A very big wheel",
+    "A museum",
+    "A tall clock"
    ],
    "correctIndex": 1
   },
   {
-   "question": "Why did they visit a museum today?",
+   "question": "Why did the family go to a museum today?",
    "options": [
-    "Because it was cloudy",
-    "Because the museum was free",
-    "Because they were tired",
-    "Because it was too hot outside"
+    "The weather was bad",
+    "It was free",
+    "Sophie's dad works there",
+    "The London Eye was closed"
    ],
    "correctIndex": 0
   },
   {
-   "question": "What are they going to do tomorrow?",
+   "question": "What did Sophie like best in the museum?",
    "options": [
-    "Fly home in the morning",
-    "Visit the Tower of London",
-    "Go shopping on Oxford Street",
-    "Go to a school in London"
+    "An old crown",
+    "A painting of boats on a river",
+    "A red bus",
+    "The bones of a huge sea animal"
+   ],
+   "correctIndex": 3
+  },
+  {
+   "question": "What does Sophie want to see at the Tower of London?",
+   "options": [
+    "The crown jewels",
+    "Some large birds",
+    "The soldiers' clothes",
+    "The old kitchen"
    ],
    "correctIndex": 1
   },
   {
-   "question": "What can you infer about the writer's overall feelings about the trip so far?",
+   "question": "What is Sam probably going to write about?",
    "options": [
-    "They are having a great time",
-    "They are disappointed with London so far",
-    "They want to go home earlier than planned",
-    "They find the city boring and too busy"
+    "His trip to London",
+    "His new school",
+    "His new pet",
+    "His breakfast"
    ],
-   "correctIndex": 0
+   "correctIndex": 2
   }
  ],
  "trueFalse": [
   {
-   "question": "The family arrived two days ago.",
+   "question": "Sam is having breakfast while his mum reads.",
    "options": [
     "richtig",
     "falsch",
@@ -66,7 +86,16 @@
    "correctIndex": 0
   },
   {
-   "question": "They visited the London Eye today.",
+   "question": "Sophie had to wait before she could go on the London Eye.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "The family visited the London Eye today.",
    "options": [
     "richtig",
     "falsch",
@@ -75,41 +104,83 @@
    "correctIndex": 1
   },
   {
-   "question": "Because of the clouds, they went to a museum.",
+   "question": "Sophie has bought a present for her mum.",
    "options": [
     "richtig",
     "falsch",
     "nicht im Text"
    ],
-   "correctIndex": 0
+   "correctIndex": 1
   },
   {
-   "question": "Tomorrow they are going to visit the Tower of London.",
-   "options": [
-    "richtig",
-    "falsch",
-    "nicht im Text"
-   ],
-   "correctIndex": 0
-  },
-  {
-   "question": "They are staying in a hotel near the river.",
+   "question": "Sophie's hotel is next to the Tower of London.",
    "options": [
     "richtig",
     "falsch",
     "nicht im Text"
    ],
    "correctIndex": 2
+  },
+  {
+   "question": "Sophie is not looking forward to tomorrow.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 1
   }
  ],
  "openQuestions": [
   {
    "question": "If you visited London, which place would you most like to see, and why?",
-   "sample": "I would like to see the London Eye because you can see the whole city from the top, and it sounds like an exciting way to get an overview of London on your first day."
+   "sample": "I would like to go on the London Eye because you can see the whole city from the top."
   },
   {
-   "question": "Why do you think the writer says 'I can't wait' about visiting the Tower of London?",
-   "sample": "The writer seems very interested in history, and the Tower of London is a very old, famous castle, so the writer is probably excited to learn about its long history."
+   "question": "How do you think Sophie feels in London? Give two examples from the text.",
+   "sample": "I think she is very happy and excited. She says the city is amazing and she can't wait to visit the Tower of London."
+  }
+ ],
+ "keywords": [
+  {
+   "en": "to arrive",
+   "de": "ankommen"
+  },
+  {
+   "en": "amazing",
+   "de": "fantastisch"
+  },
+  {
+   "en": "wheel",
+   "de": "Rad"
+  },
+  {
+   "en": "cabin",
+   "de": "Kabine"
+  },
+  {
+   "en": "cloudy",
+   "de": "bewölkt"
+  },
+  {
+   "en": "skeleton",
+   "de": "Skelett"
+  },
+  {
+   "en": "key ring",
+   "de": "Schlüsselanhänger"
+  },
+  {
+   "en": "crown jewels",
+   "de": "Kronjuwelen"
+  },
+  {
+   "en": "raven",
+   "de": "Rabe"
+  },
+  {
+   "en": "rabbit",
+   "de": "Kaninchen"
   }
  ]
 }

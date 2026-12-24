@@ -34,8 +34,8 @@
   },
   {
    "en": "furthermore",
-   "de": "außerdem",
-   "example": "[Furthermore], it is too expensive."
+   "de": "außerdem, darüber hinaus",
+   "example": "The plan is unfair. [Furthermore], it is far too expensive."
   },
   {
    "en": "however",
@@ -54,7 +54,7 @@
   },
   {
    "en": "as a result",
-   "de": "folglich",
+   "de": "als Folge davon",
    "example": "He didn't revise. [As a result], he failed."
   },
   {
@@ -63,9 +63,9 @@
    "example": "Many jobs, [for instance] in factories, will disappear."
   },
   {
-   "en": "to point out",
-   "de": "darauf hinweisen",
-   "example": "Critics [point out] that the plan is too expensive."
+   "en": "to underline",
+   "de": "nachdrücklich unterstreichen",
+   "example": "I would like to [underline] that nobody is forced to take part."
   },
   {
    "en": "to claim",
@@ -74,7 +74,7 @@
   },
   {
    "en": "argument",
-   "de": "Argument",
+   "de": "Begründung, Argument",
    "example": "That's a strong [argument]."
   },
   {
@@ -126,6 +126,76 @@
    "en": "controversial",
    "de": "umstritten",
    "example": "Animal testing is a [controversial] issue."
+  },
+  {
+   "en": "from my point of view",
+   "de": "aus meiner Sicht",
+   "example": "[From my point of view] as a cyclist, the new road layout is dangerous."
+  },
+  {
+   "en": "to take the view that",
+   "de": "die Ansicht vertreten, dass",
+   "example": "Many experts [take the view that] homework has little effect on young children."
+  },
+  {
+   "en": "to put forward",
+   "de": "(ein Argument) vorbringen",
+   "example": "She [put forward] a convincing case for a later start to the school day."
+  },
+  {
+   "en": "to refute",
+   "de": "widerlegen",
+   "example": "New figures completely [refute] the idea that the scheme has failed."
+  },
+  {
+   "en": "to support your view",
+   "de": "seine Meinung stützen",
+   "example": "You should give examples to [support your view]."
+  },
+  {
+   "en": "counter-argument",
+   "de": "Gegenargument",
+   "example": "A good essay also deals with at least one [counter-argument]."
+  },
+  {
+   "en": "drawback",
+   "de": "Haken, Nachteil",
+   "example": "The only [drawback] of the flat is the noise from the street."
+  },
+  {
+   "en": "benefit",
+   "de": "Nutzen, Vorteil",
+   "example": "One [benefit] of cycling is that it keeps you fit."
+  },
+  {
+   "en": "whereas",
+   "de": "wohingegen",
+   "example": "My sister loves big cities, [whereas] I prefer the countryside."
+  },
+  {
+   "en": "moreover",
+   "de": "zudem (gehoben)",
+   "example": "The hotel was dirty. [Moreover], the staff were rude."
+  },
+  {
+   "en": "consequently",
+   "de": "folglich, infolgedessen",
+   "example": "The last bus had left; [consequently], we had to walk home."
+  },
+  {
+   "en": "on balance",
+   "de": "unterm Strich",
+   "example": "There are risks, but [on balance] the advantages are greater."
+  },
+  {
+   "en": "to a certain extent",
+   "de": "bis zu einem gewissen Grad",
+   "example": "I agree [to a certain extent], but not completely."
+  },
+  {
+   "en": "to jump to conclusions",
+   "de": "voreilige Schlüsse ziehen",
+   "example": "Let's wait for the facts and not [jump to conclusions]."
   }
  ]
 }

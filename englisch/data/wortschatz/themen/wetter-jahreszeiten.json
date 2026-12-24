@@ -55,7 +55,7 @@
   {
    "en": "sun",
    "de": "Sonne",
-   "example": "The [sun] is shining."
+   "example": "Never look straight into the [sun] – it's bad for your eyes."
   },
   {
    "en": "sunny",
@@ -65,7 +65,7 @@
   {
    "en": "rainy",
    "de": "regnerisch",
-   "example": "It's [rainy] today, take an umbrella."
+   "example": "April is often a very [rainy] month."
   },
   {
    "en": "cloudy",

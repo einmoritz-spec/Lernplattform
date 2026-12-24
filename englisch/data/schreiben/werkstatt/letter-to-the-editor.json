@@ -1,16 +1,26 @@
 {
  "title": "Letter to the Editor – Leserbrief",
  "grade": 10,
- "sourceTitle": "Article from the \"Riverside Gazette\"",
+ "sourceTitle": "Article from the \"Riverside Gazette\", 14 March",
  "sourceText": "YOUTH CENTRE TO CLOSE IN JUNE\nThe town council announced yesterday that the Riverside Youth Centre will close at the end of June. Councillor Mark Evans explained that the building needs repairs costing over £200,000, which the town cannot afford. \"Young people today spend most of their free time online anyway,\" he said. \"We would rather invest the money in a new car park for the town centre.\" The centre, which opened in 1998, offers sports, music lessons and homework help to around 150 teenagers every week.",
- "prompt": "Write a letter to the editor of the Riverside Gazette in which you react to the article.",
- "wordCount": "150–200 Wörter",
+ "tasks": [
+  {
+   "prompt": "Write a letter to the editor of the Riverside Gazette in which you react to the article.",
+   "sample": "Dear Editor,<br><br>I am writing in response to your article \"Youth Centre to Close in June\" (Riverside Gazette, 14 March). I was shocked to read that the council wants to close the youth centre in order to build a car park.<br><br>As a 16-year-old who has been going to the centre for four years, I can say from experience that it is much more than a building. Every week, around 150 teenagers meet there to play basketball, make music or get help with their homework. For many of us, it is the only place where we can meet friends without spending money.<br><br>Councillor Evans claims that young people spend all their free time online. In my opinion, this is unfair. If there are no places for us to meet, it is no surprise that we stay at home in front of our screens.<br><br>I would urge the council to look for other solutions, such as applying for national funding or asking local businesses for support. Our town needs places for young people more than it needs another car park.<br><br>Yours faithfully,<br>Mia Hoffmann, Riverside",
+   "words": "150–200 Wörter"
+  },
+  {
+   "prompt": "Write a second letter to the editor. You understand that the council has to save money. Do not simply reject the closure: suggest a realistic compromise.",
+   "sample": "Dear Editor,<br><br>I am writing with reference to your article \"Youth Centre to Close in June\" (14 March). As a parent and a local taxpayer, I understand that the council cannot spend money it does not have. A repair bill of over £200,000 is no small matter.<br><br>However, closing the centre is not the only option. Are all the repairs really urgent? Perhaps the most dangerous problems could be solved first and the rest spread over several years. Local builders might be willing to help at a reduced price, and sports clubs could pay rent to use the rooms in the mornings. If none of this works, the homework club and music lessons could at least move into one of our schools.<br><br>What I cannot accept is the idea that teenagers no longer need such a place because they are online anyway. I therefore call on the council to postpone its decision and to meet young people and parents before June.<br><br>Yours faithfully,<br>David Okoro, Riverside",
+   "words": "150–200 Wörter"
+  }
+ ],
+ "wordCount": "je 150–200 Wörter",
  "timeLimit": "ca. 30 Minuten",
- "sampleSolution": "Dear Editor,<br><br>I am writing in response to your article \"Youth Centre to Close in June\" (Riverside Gazette, 14 March). I was shocked to read that the council wants to close the youth centre in order to build a car park.<br><br>As a 16-year-old who has been going to the centre for four years, I can say from experience that it is much more than a building. Every week, around 150 teenagers meet there to play basketball, make music or get help with their homework. For many of us, it is the only place where we can meet friends without spending money.<br><br>Councillor Evans claims that young people spend all their free time online. In my opinion, this is unfair. If there are no places for us to meet, it is no surprise that we stay at home in front of our screens.<br><br>I would urge the council to look for other solutions, such as applying for national funding or asking local businesses for support. Our town needs places for young people more than it needs another car park.<br><br>Yours faithfully,<br>Mia Hoffmann, Riverside",
  "checklist": [
   "Bezug auf Artikel mit Titel und Datum?",
   "Klare Stellungnahme im ersten Absatz?",
-  "Begründung mit eigener Erfahrung?",
+  "Begründung mit Beispielen oder eigener Erfahrung?",
   "Auf eine Aussage aus dem Artikel eingegangen?",
   "Appell oder Forderung am Ende?",
   "Passende Anrede und Grußformel?"

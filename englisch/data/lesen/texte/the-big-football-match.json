@@ -1,7 +1,7 @@
 {
  "title": "The Big Football Match",
  "grade": 5,
- "text": "Every Saturday, Leon plays football for his school team. Last week, they had a very important match against their biggest rivals. Leon was nervous before the game because a lot of people came to watch.\n\nIn the first half, the other team scored a goal, and Leon's team felt worried. But during the break, their coach gave them a great speech about teamwork. In the second half, Leon's best friend Max scored two goals, and the whole team cheered loudly.\n\nAt the end, Leon's team won three to one. Everyone was really proud, and they celebrated together with pizza after the match. Leon said it was the best day of the whole season.",
+ "text": "Every Saturday, Leon plays football for his school team. Last week, they had a very important match against their biggest rivals, the team from Park School. Leon was nervous before the game because a lot of people came to watch. Even his grandma was there, with a bright green scarf.\n\nIn the first half, the other team scored a goal, and Leon's team felt worried. They ran a lot, but they did not pass the ball to each other. During the break, their coach, Mrs Khan, gave them a short speech. \"You don't have to be heroes,\" she said. \"You only have to help each other.\"\n\nIn the second half, everything changed. After five minutes, Leon passed the ball to his best friend Max, and Max scored. A little later, Max scored again! Just before the end, their goalkeeper made a fantastic save, and then a girl called Aisha shot the third goal. The whole crowd cheered loudly.\n\nSo Leon's team won three–one. Everyone was really proud, and they celebrated together with pizza after the match. Leon said it was the best day of the whole season.",
  "questions": [
   {
    "question": "Who does Leon play football with?",
@@ -52,6 +52,36 @@
     "It criticised individual players in front of everyone"
    ],
    "correctIndex": 0
+  },
+  {
+   "question": "What was the problem in the first half?",
+   "options": [
+    "The players did not pass to each other",
+    "The players did not run at all",
+    "The coach did not come to the match",
+    "The goalkeeper was ill"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "What did Mrs Khan want her players to do?",
+   "options": [
+    "Play alone and be heroes",
+    "Stop and go home",
+    "Only let Max shoot",
+    "Work together as a team"
+   ],
+   "correctIndex": 3
+  },
+  {
+   "question": "The goalkeeper made a fantastic \"save\". What did the goalkeeper do?",
+   "options": [
+    "Kept some money for later",
+    "Scored a goal for the other team",
+    "Stopped the ball from going into the goal",
+    "Gave a speech to the team"
+   ],
+   "correctIndex": 2
   }
  ],
  "trueFalse": [
@@ -99,6 +129,15 @@
     "nicht im Text"
    ],
    "correctIndex": 1
+  },
+  {
+   "question": "Leon's grandma wore a green scarf.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
   }
  ],
  "openQuestions": [
@@ -109,6 +148,44 @@
   {
    "question": "Describe a time when you or a team you were part of overcame a difficult situation.",
    "sample": "Once my class was losing a quiz competition, but our teacher encouraged us to stay calm and focus. We answered the last few questions correctly and almost caught up with the other team."
+  }
+ ],
+ "keywords": [
+  {
+   "en": "rivals",
+   "de": "Rivalen, Gegner"
+  },
+  {
+   "en": "nervous",
+   "de": "nervös"
+  },
+  {
+   "en": "crowd",
+   "de": "Zuschauermenge"
+  },
+  {
+   "en": "break",
+   "de": "Pause"
+  },
+  {
+   "en": "coach",
+   "de": "Trainer/in"
+  },
+  {
+   "en": "goalkeeper",
+   "de": "Torwart, Torhüterin"
+  },
+  {
+   "en": "proud",
+   "de": "stolz"
+  },
+  {
+   "en": "celebrated",
+   "de": "feierten"
+  },
+  {
+   "en": "season",
+   "de": "Saison"
   }
  ]
 }

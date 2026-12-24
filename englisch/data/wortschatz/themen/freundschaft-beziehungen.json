@@ -39,7 +39,7 @@
   },
   {
    "en": "to go out with",
-   "de": "mit jemandem gehen",
+   "de": "mit jemandem zusammen sein",
    "example": "He has been [going out with] Lucy for a month."
   },
   {
@@ -123,9 +123,79 @@
    "example": "Don't [let me down]!"
   },
   {
-   "en": "to stand by somebody",
+   "en": "to stand by (somebody)",
    "de": "zu jemandem halten",
-   "example": "She [stood by] me when I was in trouble."
+   "example": "A true friend will [stand by] you when you are in trouble."
+  },
+  {
+   "en": "friendship",
+   "de": "Freundschaft",
+   "example": "Our [friendship] began when we were five."
+  },
+  {
+   "en": "to get together",
+   "de": "sich treffen, zusammenkommen",
+   "example": "Let's [get together] at the weekend and watch a film."
+  },
+  {
+   "en": "to make friends with",
+   "de": "sich anfreunden mit",
+   "example": "It didn't take long to [make friends with] my new classmates."
+  },
+  {
+   "en": "to have an argument",
+   "de": "Streit haben",
+   "example": "We often [have an argument] about who should do the washing-up."
+  },
+  {
+   "en": "to keep your promise",
+   "de": "sein Versprechen halten",
+   "example": "You said you'd come, so please [keep your promise]."
+  },
+  {
+   "en": "to rely on",
+   "de": "sich verlassen auf",
+   "example": "You can always [rely on] me when you need help."
+  },
+  {
+   "en": "to confide in",
+   "de": "sich jemandem anvertrauen",
+   "example": "It helps to have someone you can [confide in] when you have a problem."
+  },
+  {
+   "en": "to take someone's side",
+   "de": "sich auf jemandes Seite stellen",
+   "example": "I can't [take someone's side] before I've heard both stories."
+  },
+  {
+   "en": "to lose touch",
+   "de": "den Kontakt verlieren",
+   "example": "We promised to write so that we wouldn't [lose touch]."
+  },
+  {
+   "en": "to look up to",
+   "de": "zu jemandem aufschauen",
+   "example": "Little children often [look up to] their older brothers and sisters."
+  },
+  {
+   "en": "to hurt someone's feelings",
+   "de": "jemandes Gefühle verletzen",
+   "example": "It's easy to [hurt someone's feelings] without meaning to."
+  },
+  {
+   "en": "affection",
+   "de": "Zuneigung",
+   "example": "She shows her [affection] by giving everyone a big hug."
+  },
+  {
+   "en": "classmate",
+   "de": "Mitschüler(in)",
+   "example": "A [classmate] lent me her notes because I'd been ill."
+  },
+  {
+   "en": "couple",
+   "de": "Paar",
+   "example": "The young [couple] walked hand in hand along the beach."
   }
  ]
 }

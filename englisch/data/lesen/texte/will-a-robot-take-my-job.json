@@ -52,6 +52,36 @@
     "They all require a university degree from the start"
    ],
    "correctIndex": 2
+  },
+  {
+   "question": "What does the phrase 'made headlines' mean in the second paragraph?",
+   "options": [
+    "was written in very large letters",
+    "was copied from a newspaper",
+    "received a lot of attention in the news",
+    "became the law in several countries"
+   ],
+   "correctIndex": 2
+  },
+  {
+   "question": "Why does the author mention plumbers and nurses?",
+   "options": [
+    "To show that these jobs will be the first to disappear",
+    "To prove that they are better paid than office workers",
+    "To suggest that students should avoid manual work",
+    "To show that some practical jobs are hard for machines to do"
+   ],
+   "correctIndex": 3
+  },
+  {
+   "question": "What can be inferred from the last paragraph?",
+   "options": [
+    "People should expect their work to change and prepare for it",
+    "Robots will definitely take over every job within a few years",
+    "The author advises students not to think about careers yet",
+    "There is nothing individuals can do about new technology"
+   ],
+   "correctIndex": 0
   }
  ],
  "trueFalse": [
@@ -160,6 +190,26 @@
   {
    "en": "lifelong learning",
    "de": "lebenslanges Lernen"
+  }
+ ],
+ "examTasks": [
+  {
+   "part": "Comprehension",
+   "prompt": "Summarise what the text says about the effects of new technologies on the labour market.",
+   "words": "ca. 150 Wörter",
+   "sample": "The text states that machines have been taking over human work for a long time, but that artificial intelligence can now also perform tasks involving language, analysis and creativity. A well-known study from 2013 suggested that almost half of all American jobs might be automated, although critics replied that usually only parts of a job are affected.<br><br>Today, not only factory workers but also people such as translators or programmers face competition from software, while practical and caring professions are safer.<br><br>At the same time, new technology creates work. According to the World Economic Forum, the number of new jobs will probably be greater than the number lost. However, they may appear in other regions and require other people. Experts therefore recommend continuous learning, and some people suggest training schemes or a basic income."
+  },
+  {
+   "part": "Analysis",
+   "prompt": "Examine the way the author uses sources and historical examples to support the argument.",
+   "words": "ca. 200 Wörter",
+   "sample": "The author supports the argument with evidence of different kinds, which makes the article appear well researched and balanced. First, a study by two named researchers at Oxford is quoted. The university's reputation and the precise figure of '47 percent' give the warning weight. Immediately afterwards, the author reports that the study was 'widely criticised'. In this way, readers are not left with a frightening number alone.<br><br>Secondly, a historical example is used. In the case of cash machines, people feared that bank clerks would 'disappear', but their work changed instead. The signal word 'Instead' stresses the contrast between expectation and reality. The sentence 'History suggests that technology also creates work' is carefully phrased: the past offers a hint, not a guarantee.<br><br>Thirdly, the author refers to the World Economic Forum to look into the future. The verb 'predict' again shows that this is not certain knowledge.<br><br>Expressions such as 'experts stress' and 'a few economists' indicate how widely a view is shared. Overall, the sources are used to calm exaggerated fears without denying that serious problems remain."
+  },
+  {
+   "part": "Evaluation",
+   "prompt": "Discuss whether a universal basic income would be a good answer to automation.",
+   "words": "ca. 200 Wörter",
+   "sample": "If machines take over more and more tasks, should the state pay everyone a regular sum without any conditions?<br><br>The idea has attractive sides. People who lose their jobs would not fall into immediate poverty, and they would have time to retrain or to look for suitable work. A basic income could also reward activities that are important but unpaid, such as caring for relatives. It might even make employees braver when they negotiate with employers.<br><br>However, there are serious objections. Paying a sum large enough to live on would be extremely expensive and would probably require much higher taxes. Some people might stop working, while sectors such as care already lack staff. Moreover, a job offers more than money: it gives structure, contact and self-respect.<br><br>It is also unclear how people from other countries would be treated and whether prices would simply rise.<br><br>At present, I think it would be better to invest in training and to support those affected directly. Still, carefully designed experiments with a basic income are worthwhile, so that we do not have to guess if automation advances faster than expected."
   }
  ]
 }

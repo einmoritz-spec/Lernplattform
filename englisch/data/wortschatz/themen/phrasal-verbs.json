@@ -3,9 +3,9 @@
  "grade": 9,
  "words": [
   {
-   "en": "to look after",
-   "de": "sich kümmern um",
-   "example": "Can you [look after] my cat?"
+   "en": "to look round",
+   "de": "sich umsehen, besichtigen",
+   "example": "We had an hour to [look round] the old castle."
   },
   {
    "en": "to look for",
@@ -23,19 +23,19 @@
    "example": "I want to [find out] the truth."
   },
   {
-   "en": "to give up",
-   "de": "aufgeben",
-   "example": "Don't [give up]!"
+   "en": "to sort out",
+   "de": "regeln, in Ordnung bringen",
+   "example": "Don't worry about the tickets, I'll [sort out] the problem."
   },
   {
-   "en": "to turn on",
-   "de": "einschalten",
-   "example": "[Turn on] the light."
+   "en": "to check in",
+   "de": "einchecken",
+   "example": "We have to [check in] two hours before our flight."
   },
   {
-   "en": "to turn off",
-   "de": "ausschalten",
-   "example": "[Turn off] your phone."
+   "en": "to look up",
+   "de": "nachschlagen",
+   "example": "You can [look up] the word online."
   },
   {
    "en": "to turn down",
@@ -53,9 +53,9 @@
    "example": "She [set up] her own business."
   },
   {
-   "en": "to pick up",
-   "de": "abholen; aufheben",
-   "example": "I'll [pick you up] at six."
+   "en": "to drop off",
+   "de": "(mit dem Auto) absetzen",
+   "example": "Dad can [drop off] the children at school on his way to work."
   },
   {
    "en": "to run out of",
@@ -63,14 +63,14 @@
    "example": "We've [run out of] milk."
   },
   {
-   "en": "to get on with",
-   "de": "auskommen mit",
-   "example": "I [get on with] my neighbours."
+   "en": "to take after",
+   "de": "jemandem ähneln (in der Familie)",
+   "example": "Both girls [take after] their mother: they love music."
   },
   {
-   "en": "to make up",
-   "de": "erfinden; sich versöhnen",
-   "example": "He [made up] a story."
+   "en": "to run into",
+   "de": "zufällig treffen",
+   "example": "I might [run into] my old teacher at the market."
   },
   {
    "en": "to break down",
@@ -108,9 +108,9 @@
    "example": "I [grew up] in Leipzig."
   },
   {
-   "en": "to hand in",
-   "de": "abgeben",
-   "example": "[Hand in] your homework on Friday."
+   "en": "to hand out",
+   "de": "austeilen",
+   "example": "Could you [hand out] the worksheets, please?"
   },
   {
    "en": "to take up",
@@ -151,6 +151,46 @@
    "en": "to stand up for",
    "de": "eintreten für",
    "example": "You should [stand up for] your friends."
+  },
+  {
+   "en": "to fall behind",
+   "de": "zurückfallen, nicht mitkommen",
+   "example": "If you miss too many lessons, you'll [fall behind]."
+  },
+  {
+   "en": "to keep up with",
+   "de": "Schritt halten mit",
+   "example": "He walks so fast that I can't [keep up with] him."
+  },
+  {
+   "en": "to go through",
+   "de": "durchmachen (eine schwere Zeit)",
+   "example": "She had to [go through] a difficult time after the accident."
+  },
+  {
+   "en": "to get away with",
+   "de": "ungestraft davonkommen mit",
+   "example": "He cheated in the test, but he won't [get away with] it."
+  },
+  {
+   "en": "to hold on",
+   "de": "warten, dranbleiben (am Telefon)",
+   "example": "[Hold on] a second, I'll fetch her."
+  },
+  {
+   "en": "to cut down on",
+   "de": "einschränken, weniger verbrauchen",
+   "example": "I'm trying to [cut down on] sweets."
+  },
+  {
+   "en": "to end up",
+   "de": "schließlich landen",
+   "example": "If we don't check the map, we'll [end up] in the wrong town."
+  },
+  {
+   "en": "to look into",
+   "de": "untersuchen, prüfen",
+   "example": "The head teacher promised to [look into] the problem."
   }
  ]
 }

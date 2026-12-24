@@ -55,7 +55,7 @@
    "correctIndex": 2
   },
   {
-   "question": "What does Ben say about his bag in panel 5?",
+   "question": "What does Ben tell Mr Green about his bag?",
    "options": [
     "He has looked in it three times",
     "He has never looked inside it",
@@ -63,6 +63,26 @@
     "He has given it to Lily"
    ],
    "correctIndex": 0
+  },
+  {
+   "question": "Why is the paper dirty?",
+   "options": [
+    "Ben has spilled his drink on it",
+    "Somebody has stepped on it",
+    "The dog has had it in its mouth",
+    "It has been out in the rain"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "\"What is the matter, Ben?\" What does Lily want to know?",
+   "options": [
+    "What the homework is about",
+    "What time it is",
+    "What is wrong",
+    "What Ben has in his lunch box"
+   ],
+   "correctIndex": 2
   }
  ],
  "trueFalse": [
@@ -85,7 +105,7 @@
    "correctIndex": 1
   },
   {
-   "question": "Mr Green is the maths teacher.",
+   "question": "Mr Green is more than fifty years old.",
    "options": [
     "richtig",
     "falsch",
@@ -133,32 +153,40 @@
  ],
  "keywords": [
   {
-   "en": "homework",
-   "de": "Hausaufgaben"
-  },
-  {
    "en": "worried",
    "de": "besorgt"
   },
   {
-   "en": "nervous",
-   "de": "nervös"
+   "en": "forget",
+   "de": "vergessen"
   },
   {
    "en": "lost",
    "de": "verloren"
   },
   {
-   "en": "found",
-   "de": "gefunden"
+   "en": "nervous",
+   "de": "nervös"
+  },
+  {
+   "en": "floor",
+   "de": "Fußboden"
   },
   {
    "en": "footprint",
    "de": "Fußabdruck"
   },
   {
-   "en": "floor",
-   "de": "Fußboden"
+   "en": "stepped",
+   "de": "getreten"
+  },
+  {
+   "en": "smiled",
+   "de": "lächelte"
+  },
+  {
+   "en": "mouth",
+   "de": "Maul, Mund"
   },
   {
    "en": "desk",

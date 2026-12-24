@@ -10,7 +10,8 @@
     {
      "task": "Das Haus wurde 1900 gebaut.",
      "answers": [
-      "The house was built in 1900"
+      "The house was built in 1900",
+      "The house was built in the year 1900"
      ]
     },
     {
@@ -18,7 +19,8 @@
      "answers": [
       "English and French are spoken in Canada",
       "in canada, english and french are spoken",
-      "in canada english and french are spoken"
+      "in canada english and french are spoken",
+      "Both English and French are spoken in Canada"
      ]
     },
     {
@@ -26,7 +28,15 @@
      "answers": [
       "The thief hasn't been caught yet",
       "the thief has not been caught yet",
-      "the thief hasn't been caught so far"
+      "the thief hasn't been caught so far",
+      "The thief still hasn't been caught",
+      "The thief still hasn't been arrested",
+      "The thief has still not been caught",
+      "The thief has still not been arrested",
+      "The thief hasn't yet been caught",
+      "The thief hasn't yet been arrested",
+      "The thief hasn't been arrested yet",
+      "The thief has not been arrested yet"
      ]
     },
     {
@@ -35,7 +45,14 @@
       "The homework must be done by Friday",
       "the homework has to be done by friday",
       "the homework must be finished by friday",
-      "the homework has to be finished by friday"
+      "the homework has to be finished by friday",
+      "The homework needs to be done by Friday",
+      "The homework needs to be finished by Friday",
+      "The homework needs to be completed by Friday",
+      "The homework has got to be done by Friday",
+      "The homework has got to be finished by Friday",
+      "The homework has got to be completed by Friday",
+      "The homework must be completed by Friday"
      ]
     },
     {
@@ -45,14 +62,23 @@
       "my bike was stolen",
       "my bicycle has been stolen",
       "my bicycle was stolen",
-      "i had my bike stolen"
+      "i had my bike stolen",
+      "I've had my bike stolen",
+      "I've had my bicycle stolen"
      ]
     },
     {
      "task": "Die Ergebnisse werden morgen veröffentlicht.",
      "answers": [
       "The results will be published tomorrow",
-      "the results are going to be published tomorrow"
+      "the results are going to be published tomorrow",
+      "The results will be released tomorrow",
+      "The results will be announced tomorrow",
+      "The results are going to be released tomorrow",
+      "The results are going to be announced tomorrow",
+      "The results are being published tomorrow",
+      "The results are being released tomorrow",
+      "The results are being announced tomorrow"
      ]
     },
     {
@@ -74,7 +100,48 @@
       "who was elected class rep",
       "who was elected class president",
       "who was elected class speaker",
-      "who was voted class rep"
+      "who was voted class rep",
+      "Who was elected class spokesperson?",
+      "Who was elected as class rep?",
+      "Who was elected as class president?",
+      "Who was elected as class spokesperson?",
+      "Who was chosen class representative?",
+      "Who was chosen class rep?",
+      "Who was chosen class president?",
+      "Who was chosen class spokesperson?",
+      "Who was chosen as class rep?",
+      "Who was chosen as class president?",
+      "Who was chosen as class spokesperson?",
+      "Who was voted class president?",
+      "Who was voted class spokesperson?",
+      "Who was voted as class representative?",
+      "Who was voted as class rep?",
+      "Who was voted as class president?",
+      "Who was voted as class spokesperson?",
+      "Who has been elected class representative?",
+      "Who has been elected class rep?",
+      "Who has been elected class president?",
+      "Who has been elected class spokesperson?",
+      "Who has been elected as class representative?",
+      "Who has been elected as class rep?",
+      "Who has been elected as class president?",
+      "Who has been elected as class spokesperson?",
+      "Who has been chosen class representative?",
+      "Who has been chosen class rep?",
+      "Who has been chosen class president?",
+      "Who has been chosen class spokesperson?",
+      "Who has been chosen as class representative?",
+      "Who has been chosen as class rep?",
+      "Who has been chosen as class president?",
+      "Who has been chosen as class spokesperson?",
+      "Who has been voted class representative?",
+      "Who has been voted class rep?",
+      "Who has been voted class president?",
+      "Who has been voted class spokesperson?",
+      "Who has been voted as class representative?",
+      "Who has been voted as class rep?",
+      "Who has been voted as class president?",
+      "Who has been voted as class spokesperson?"
      ]
     }
    ]
@@ -88,7 +155,12 @@
       "English is spoken all over the world",
       "English is spoken around the world",
       "English is spoken everywhere in the world",
-      "English is spoken throughout the world"
+      "English is spoken throughout the world",
+      "English is spoken round the world",
+      "English is spoken all around the world",
+      "English is spoken across the world",
+      "English is spoken worldwide",
+      "English is spoken in the whole world"
      ]
     },
     {
@@ -111,7 +183,8 @@
     {
      "task": "Das Auto wurde gestern gewaschen.",
      "answers": [
-      "The car was washed yesterday"
+      "The car was washed yesterday",
+      "The car got washed yesterday"
      ]
     },
     {
@@ -129,7 +202,9 @@
       "I was not told anything",
       "I was told nothing",
       "Nobody told me anything",
-      "No one told me anything"
+      "No one told me anything",
+      "I haven't been told anything",
+      "I have not been told anything"
      ]
     }
    ]
@@ -160,7 +235,34 @@
       "The concert is taking place next week – the tickets will be sold tomorrow",
       "The concert will take place next week, the tickets will be sold tomorrow",
       "The concert is next week – the tickets will be sold tomorrow",
-      "The concert will be held next week – the tickets will be sold tomorrow"
+      "The concert will be held next week – the tickets will be sold tomorrow",
+      "The concert will take place next week – the tickets are going to be sold tomorrow",
+      "The concert will take place next week – the tickets are being sold tomorrow",
+      "The concert will take place next week – and the tickets will be sold tomorrow",
+      "The concert will take place next week – and the tickets are going to be sold tomorrow",
+      "The concert will take place next week – and the tickets are being sold tomorrow",
+      "The concert is taking place next week – the tickets are going to be sold tomorrow",
+      "The concert is taking place next week – the tickets are being sold tomorrow",
+      "The concert is taking place next week – and the tickets will be sold tomorrow",
+      "The concert is taking place next week – and the tickets are going to be sold tomorrow",
+      "The concert is taking place next week – and the tickets are being sold tomorrow",
+      "The concert takes place next week – the tickets will be sold tomorrow",
+      "The concert takes place next week – the tickets are going to be sold tomorrow",
+      "The concert takes place next week – the tickets are being sold tomorrow",
+      "The concert takes place next week – and the tickets will be sold tomorrow",
+      "The concert takes place next week – and the tickets are going to be sold tomorrow",
+      "The concert takes place next week – and the tickets are being sold tomorrow",
+      "The concert will be held next week – the tickets are going to be sold tomorrow",
+      "The concert will be held next week – the tickets are being sold tomorrow",
+      "The concert will be held next week – and the tickets will be sold tomorrow",
+      "The concert will be held next week – and the tickets are going to be sold tomorrow",
+      "The concert will be held next week – and the tickets are being sold tomorrow",
+      "The concert is being held next week – the tickets will be sold tomorrow",
+      "The concert is being held next week – the tickets are going to be sold tomorrow",
+      "The concert is being held next week – the tickets are being sold tomorrow",
+      "The concert is being held next week – and the tickets will be sold tomorrow",
+      "The concert is being held next week – and the tickets are going to be sold tomorrow",
+      "The concert is being held next week – and the tickets are being sold tomorrow"
      ]
     },
     {
@@ -186,7 +288,95 @@
       "The windows must be closed",
       "The windows have to be closed",
       "The windows need to be closed",
-      "The windows must be shut"
+      "The windows must be shut",
+      "The windows have to be shut",
+      "The windows need to be shut",
+      "The windows have got to be closed",
+      "The windows have got to be shut"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Gemischte Zeiten",
+   "items": [
+    {
+     "task": "Unsere Schule wurde letztes Jahr renoviert.",
+     "answers": [
+      "Our school was renovated last year",
+      "Our school was refurbished last year",
+      "Our school was done up last year"
+     ]
+    },
+    {
+     "task": "In dieser Fabrik werden Fahrräder hergestellt.",
+     "answers": [
+      "Bikes are made in this factory",
+      "Bikes are produced in this factory",
+      "Bikes are manufactured in this factory",
+      "Bicycles are made in this factory",
+      "Bicycles are produced in this factory",
+      "Bicycles are manufactured in this factory"
+     ]
+    },
+    {
+     "task": "Der Film ist noch nie im Fernsehen gezeigt worden.",
+     "answers": [
+      "The film has never been shown on TV",
+      "The film has never been shown on television",
+      "The film has never been broadcast on TV",
+      "The film has never been broadcast on television"
+     ]
+    },
+    {
+     "task": "Die Gäste werden um sieben Uhr abgeholt werden.",
+     "answers": [
+      "The guests will be picked up at seven",
+      "The guests will be picked up at seven o'clock",
+      "The guests will be picked up at 7",
+      "The guests will be picked up at 7 o'clock",
+      "The guests will be collected at seven",
+      "The guests will be collected at seven o'clock",
+      "The guests will be collected at 7",
+      "The guests will be collected at 7 o'clock"
+     ]
+    },
+    {
+     "task": "Während wir zu Mittag aßen, wurde unser Zimmer geputzt.",
+     "answers": [
+      "While we were having lunch, our room was being cleaned",
+      "While we were having lunch, our room was cleaned",
+      "As we were having lunch, our room was being cleaned",
+      "As we were having lunch, our room was cleaned",
+      "Our room was being cleaned while we were having lunch"
+     ]
+    },
+    {
+     "task": "Er wurde von einem Hund gebissen.",
+     "answers": [
+      "He was bitten by a dog",
+      "He got bitten by a dog"
+     ]
+    },
+    {
+     "task": "Die neue Bibliothek wird im Mai eröffnet.",
+     "answers": [
+      "The new library will be opened in May",
+      "The new library will open in May",
+      "The new library is being opened in May",
+      "The new library is going to be opened in May"
+     ]
+    },
+    {
+     "task": "Uns wurde eine Führung durch das Museum angeboten.",
+     "answers": [
+      "We were offered a tour of the museum",
+      "We were offered a guided tour of the museum",
+      "We were offered a tour around the museum",
+      "We were offered a guided tour around the museum",
+      "We were offered a tour round the museum",
+      "A tour of the museum was offered to us",
+      "A guided tour of the museum was offered to us"
      ]
     }
    ]

@@ -1,7 +1,7 @@
 {
  "title": "A Rainy Day at Home",
  "grade": 5,
- "text": "Last Sunday, it rained all day, so Mia and her little brother Noah could not play outside. At first, they felt a little bored, but then their mother had a great idea.\n\nThey decided to bake a chocolate cake together in the kitchen. Noah mixed the flour and sugar, while Mia cracked the eggs. After the cake was in the oven, they played a board game and listened to music.\n\nIn the afternoon, they built a cosy blanket fort in the living room and watched a film inside it. When the cake was ready, the whole family ate a piece together. Mia said that rainy days can actually be a lot of fun.",
+ "text": "Last Sunday, it rained all day, so Mia and her little brother Noah could not play outside. Big drops ran down the windows and there were puddles everywhere in the garden. At first, they felt bored. Noah asked again and again, \"What can we do now?\" Then their mum had a great idea.\n\nThey decided to bake a chocolate cake together in the kitchen. Noah mixed the flour and sugar, while Mia cracked the eggs. A little bit of flour landed on Noah's nose, and everybody laughed. After the cake was in the oven, they played a board game and listened to music.\n\nIn the afternoon, they built a cosy fort with chairs, pillows and a big blanket in the living room. They took a torch inside and watched a film on Mum's tablet. Soon a wonderful smell came from the kitchen: the cake was ready! The whole family sat on the floor and ate a piece together.\n\nIn the evening, Mia looked out of the window. The rain had stopped, but she didn't mind at all. \"Rainy days can actually be a lot of fun,\" she said.",
  "questions": [
   {
    "question": "Why couldn't Mia and Noah play outside?",
@@ -44,14 +44,34 @@
    "correctIndex": 1
   },
   {
-   "question": "What does the phrase 'cosy blanket fort' suggest about the mood the children created?",
+   "question": "What does the word 'cosy' tell you about the fort?",
    "options": [
-    "It was cold and unpleasant",
-    "It felt warm, comfortable and fun",
-    "It was meant to scare Noah",
-    "It made the living room messy and unusable"
+    "It was cold and uncomfortable",
+    "It was warm and comfortable",
+    "It was very high and dangerous",
+    "It was wet from the rain"
    ],
    "correctIndex": 1
+  },
+  {
+   "question": "Why did everybody laugh in the kitchen?",
+   "options": [
+    "Noah had flour on his nose",
+    "Mia dropped the cake",
+    "Mum sang a funny song",
+    "The eggs fell on the floor"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "How did the family know that the cake was ready?",
+   "options": [
+    "The telephone rang",
+    "Noah opened the window",
+    "They could smell it",
+    "The film on the tablet ended"
+   ],
+   "correctIndex": 2
   }
  ],
  "trueFalse": [
@@ -99,6 +119,15 @@
     "nicht im Text"
    ],
    "correctIndex": 0
+  },
+  {
+   "question": "At the end of the day, Mia was sad that she had not played outside.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 1
   }
  ],
  "openQuestions": [
@@ -109,6 +138,44 @@
   {
    "question": "Why do you think spending time with family can make a 'boring' day better?",
    "sample": "Spending time with family can turn a boring day into a fun one because you can share activities together, talk, and laugh, which makes even simple things like baking a cake feel special."
+  }
+ ],
+ "keywords": [
+  {
+   "en": "bored",
+   "de": "gelangweilt"
+  },
+  {
+   "en": "puddles",
+   "de": "Pfützen"
+  },
+  {
+   "en": "flour",
+   "de": "Mehl"
+  },
+  {
+   "en": "oven",
+   "de": "Backofen"
+  },
+  {
+   "en": "cosy",
+   "de": "gemütlich"
+  },
+  {
+   "en": "blanket",
+   "de": "Decke"
+  },
+  {
+   "en": "torch",
+   "de": "Taschenlampe"
+  },
+  {
+   "en": "smell",
+   "de": "Geruch"
+  },
+  {
+   "en": "piece",
+   "de": "Stück"
   }
  ]
 }

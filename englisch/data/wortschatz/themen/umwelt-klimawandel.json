@@ -3,9 +3,9 @@
  "grade": 9,
  "words": [
   {
-   "en": "environment",
-   "de": "Umwelt",
-   "example": "We should take better care of the [environment]."
+   "en": "emissions",
+   "de": "Ausstoß von Abgasen",
+   "example": "Cars and factories produce harmful [emissions]."
   },
   {
    "en": "climate change",
@@ -13,19 +13,19 @@
    "example": "[Climate change] is a global problem."
   },
   {
-   "en": "pollution",
-   "de": "Verschmutzung",
-   "example": "Air [pollution] is bad for your lungs."
+   "en": "carbon dioxide",
+   "de": "Kohlendioxid",
+   "example": "Trees take [carbon dioxide] out of the air."
   },
   {
-   "en": "to recycle",
-   "de": "recyceln",
-   "example": "We [recycle] paper and glass."
+   "en": "greenhouse effect",
+   "de": "Treibhauseffekt",
+   "example": "Without the natural [greenhouse effect], the earth would be freezing."
   },
   {
-   "en": "waste",
-   "de": "Abfall/Müll",
-   "example": "Please don't leave your [waste] in the park."
+   "en": "ozone layer",
+   "de": "Ozonschicht",
+   "example": "The [ozone layer] protects us from dangerous rays from the sun."
   },
   {
    "en": "renewable energy",
@@ -33,19 +33,19 @@
    "example": "Wind and sun are sources of [renewable energy]."
   },
   {
-   "en": "to reduce",
-   "de": "reduzieren, verringern",
-   "example": "We must [reduce] the amount of plastic we use."
+   "en": "to tackle",
+   "de": "(ein Problem) anpacken, angehen",
+   "example": "Governments must work together to [tackle] climate change."
   },
   {
-   "en": "packaging",
-   "de": "Verpackung",
-   "example": "Why does this toy have so much [packaging]?"
+   "en": "atmosphere",
+   "de": "Atmosphäre",
+   "example": "Gases from burning coal collect in the [atmosphere]."
   },
   {
-   "en": "plastic",
-   "de": "Plastik",
-   "example": "[Plastic] can stay in the sea for hundreds of years."
+   "en": "sea level",
+   "de": "Meeresspiegel",
+   "example": "If the ice melts, the [sea level] will rise."
   },
   {
    "en": "greenhouse gas",
@@ -78,9 +78,9 @@
    "example": "The tiger is an [endangered species]."
   },
   {
-   "en": "to pollute",
-   "de": "verschmutzen",
-   "example": "Factories should not [pollute] the rivers."
+   "en": "glacier",
+   "de": "Gletscher",
+   "example": "The [glacier] in the Alps is getting smaller every year."
   },
   {
    "en": "carbon footprint",
@@ -116,6 +116,81 @@
    "en": "deforestation",
    "de": "Abholzung",
    "example": "[Deforestation] destroys the rainforest."
+  },
+  {
+   "en": "to melt",
+   "de": "schmelzen",
+   "example": "The ice starts to [melt] when the temperature rises above zero."
+  },
+  {
+   "en": "to rise",
+   "de": "ansteigen",
+   "example": "Temperatures are expected to [rise] even further."
+  },
+  {
+   "en": "heatwave",
+   "de": "Hitzewelle",
+   "example": "During the [heatwave] it was over 35 degrees for a week."
+  },
+  {
+   "en": "wildfire",
+   "de": "Waldbrand, Flächenbrand",
+   "example": "A [wildfire] destroyed thousands of trees after the dry summer."
+  },
+  {
+   "en": "extreme weather",
+   "de": "Extremwetter",
+   "example": "Climate change makes [extreme weather] more frequent."
+  },
+  {
+   "en": "natural resources",
+   "de": "Bodenschätze, natürliche Rohstoffe",
+   "example": "Water, wood and oil are [natural resources]."
+  },
+  {
+   "en": "oil spill",
+   "de": "Ölpest",
+   "example": "The [oil spill] killed thousands of seabirds."
+  },
+  {
+   "en": "rainforest",
+   "de": "Regenwald",
+   "example": "The Amazon [rainforest] is home to millions of plants and animals."
+  },
+  {
+   "en": "air quality",
+   "de": "Luftqualität",
+   "example": "Fewer cars in the city centre would improve the [air quality]."
+  },
+  {
+   "en": "biofuel",
+   "de": "Biokraftstoff",
+   "example": "Some buses run on [biofuel] made from plants."
+  },
+  {
+   "en": "to cause",
+   "de": "verursachen",
+   "example": "Burning oil and gas can [cause] air pollution."
+  },
+  {
+   "en": "to cut down",
+   "de": "fällen, abholzen",
+   "example": "People [cut down] trees to make space for fields."
+  },
+  {
+   "en": "to die out",
+   "de": "aussterben",
+   "example": "Some animals may [die out] if their forests disappear."
+  },
+  {
+   "en": "to get rid of",
+   "de": "loswerden, beseitigen",
+   "example": "How can we [get rid of] all the rubbish in the oceans?"
+  },
+  {
+   "en": "environmentally friendly",
+   "de": "umweltfreundlich",
+   "example": "Trains are more [environmentally friendly] than planes."
   }
  ]
 }

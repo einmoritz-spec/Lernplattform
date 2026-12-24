@@ -5,12 +5,13 @@
  "prompt": "Ethan (14) from Leeds is spending three weeks at your school. He doesn't understand German yet. Write him a message in which you explain the most important break rules. (Nicht Wort für Wort übersetzen – nur, was für ihn wichtig ist.)",
  "wordCount": "ca. 100–150 Wörter",
  "timeLimit": "ca. 20 Minuten",
- "sampleSolution": "Hi Ethan, here are the most important rules for the breaks at our school. In the two long breaks (9.35–9.55 and 11.30–11.50) we all have to go outside – only if it rains can we stay in the hall. We aren't allowed to leave the school grounds; only the sixth formers can. Phones must be switched off and stay in your bag all day, unless a teacher says you can use them in class. If you want to play football, you have to go to the small pitch behind the sports hall. There's a kiosk where you can buy snacks in both breaks. Oh, and every class has to take turns picking up litter in the schoolyard! See you tomorrow, Lena",
+ "sampleSolution": "Hi Ethan, here are the most important rules for the breaks at our school. In the two long breaks (9.35–9.55 and 11.30–11.50) we all have to go outside – only if it rains can we stay in the hall. We aren't allowed to leave the school grounds; only students in the sixth form can. Phones must be switched off and stay in your bag all day, unless a teacher says you can use them in class. If you want to play football, you have to go to the small pitch behind the sports hall. There's a kiosk where you can buy snacks in both breaks. Oh, and every class has to take turns picking up litter in the schoolyard! See you tomorrow, Lena",
  "checklist": [
   "Pausenzeiten und Regel „raus auf den Hof“?",
   "Regenregel?",
   "Schulgelände nicht verlassen (nur Oberstufe)?",
   "Handyregel?",
   "Nicht Wort für Wort, sondern sinngemäß und adressatengerecht?"
- ]
+ ],
+ "guide": "<p>Du erklärst Ethan die Pausenregeln. Er ist 14 und nur drei Wochen da: Wähle aus, was ihn betrifft.</p>\n<h4>Aufbau</h4><table><tr><td><strong>Anrede</strong></td><td>Hi Ethan, und ein Satz zum Anlass.</td></tr><tr><td><strong>Mitte</strong></td><td>Die wichtigsten Regeln, nach Themen geordnet: wo man ist, was verboten ist, was man kaufen kann.</td></tr><tr><td><strong>Schluss</strong></td><td>Freundlicher Gruß.</td></tr></table>\n<h4>Redemittel</h4><p style=\"margin:10px 0 2px\"><strong>Müssen</strong></p><ul class=\"phrases\"><li><em>We all have to …</em></li><li><em>You need to …</em></li></ul><p style=\"margin:10px 0 2px\"><strong>Dürfen</strong></p><ul class=\"phrases\"><li><em>You can …</em></li><li><em>You are allowed to …</em></li><li><em>We aren't allowed to …</em></li></ul><p style=\"margin:10px 0 2px\"><strong>Ausnahmen</strong></p><ul class=\"phrases\"><li><em>… unless …</em></li><li><em>Only if it rains …</em></li><li><em>… except …</em></li></ul>\n<h4>Tipps</h4><ul><li>„Oberstufe“ = <em>the sixth form</em> (britisch).</li><li>Erkläre nicht die Paragrafen, sondern den Alltag.</li><li>Die Nummerierung kannst du weglassen.</li></ul>"
 }

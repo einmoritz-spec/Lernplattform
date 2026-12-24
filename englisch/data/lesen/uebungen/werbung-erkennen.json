@@ -110,6 +110,140 @@
     "prompt": "Warum ist es wichtig, dass Influencer Werbung kennzeichnen? Schreibe 1–2 Sätze.",
     "sample": "Wenn Werbung nicht gekennzeichnet ist, glauben Fans, es sei die ehrliche Meinung der Person. Mit einer Kennzeichnung wie #ad können sie selbst entscheiden, ob sie dem Tipp trauen."
    }
+  },
+  {
+   "title": "Rund um die Schule",
+   "categories": [
+    "Werbung",
+    "Information",
+    "versteckte Werbung"
+   ],
+   "items": [
+    {
+     "text": "Back to school! All backpacks 30% off at Carter's until Saturday.",
+     "cat": 0
+    },
+    {
+     "text": "Sports day has been moved to Friday, 14 June, because of the weather forecast.",
+     "cat": 1
+    },
+    {
+     "text": "Need better grades? BrightMind tutoring – book your free trial lesson today!",
+     "cat": 0
+    },
+    {
+     "text": "Taste the new FruitZing juice box. Your lunch break will never be the same!",
+     "cat": 0
+    },
+    {
+     "text": "Honest opinion: the LunchPal box changed my mornings. LunchPal sent it to me, but wow!",
+     "cat": 2
+    },
+    {
+     "text": "Study with me! I only ever use NoteMax pens, seriously. Get yours through the link below.",
+     "cat": 2
+    },
+    {
+     "text": "Pupils who have not returned their library books are asked to do so by Monday.",
+     "cat": 1
+    },
+    {
+     "text": "The canteen will offer a vegetarian dish every day from next term.",
+     "cat": 1
+    }
+   ],
+   "reflection": {
+    "prompt": "Welche Wörter verraten in diesem Set die Werbung am schnellsten? Nenne zwei Beispiele.",
+    "sample": "Zum Beispiel Befehle wie „book“ oder „taste“, Angaben wie „30% off“ und „free“ oder übertriebene Versprechen wie „will never be the same“."
+   }
+  },
+  {
+   "title": "Reisen und Freizeit",
+   "categories": [
+    "Werbung",
+    "Information",
+    "versteckte Werbung"
+   ],
+   "items": [
+    {
+     "text": "The coastal path between the harbour and the lighthouse is closed for repairs.",
+     "cat": 1
+    },
+    {
+     "text": "Splash World: the biggest slides in the county. Family tickets now on sale!",
+     "cat": 0
+    },
+    {
+     "text": "Packing for my trip – this TravelLite suitcase is a lifesaver. Code MIA15 saves you money!",
+     "cat": 2
+    },
+    {
+     "text": "Platform change: the 14.05 to York will now leave from platform 7.",
+     "cat": 1
+    },
+    {
+     "text": "Fly to Lisbon from £29! Book now before the seats are gone.",
+     "cat": 0
+    },
+    {
+     "text": "Woke up to this view! Huge thanks to BlueBay Resort for inviting me. You HAVE to stay here.",
+     "cat": 2
+    },
+    {
+     "text": "Treat yourself. You deserve a weekend at Lakeside Spa.",
+     "cat": 0
+    },
+    {
+     "text": "The leisure centre opens at 7 a.m. on weekdays and at 9 a.m. on Sundays.",
+     "cat": 1
+    }
+   ]
+  },
+  {
+   "title": "Oberstufe: Zwischen den Zeilen",
+   "categories": [
+    "Werbung",
+    "Information",
+    "versteckte Werbung"
+   ],
+   "items": [
+    {
+     "text": "The study was funded by the university and has not yet been reviewed by other experts.",
+     "cat": 1
+    },
+    {
+     "text": "Drivers who care choose Verdo. The electric car that thinks of tomorrow.",
+     "cat": 0
+    },
+    {
+     "text": "Sponsored feature: Five reasons why modern families are switching to PureHome filters",
+     "cat": 2
+    },
+    {
+     "text": "According to the report, sales of electric cars rose by 12 per cent last year.",
+     "cat": 1
+    },
+    {
+     "text": "Because your future deserves more than a savings account. Talk to Northfield Investments.",
+     "cat": 0
+    },
+    {
+     "text": "We tested ten phones and one stood out. This article contains paid links to the winner.",
+     "cat": 2
+    },
+    {
+     "text": "As a doctor, I'm often asked about sleep. What helped me was the DreamBand. (The maker pays me to say so.)",
+     "cat": 2
+    },
+    {
+     "text": "The bank has raised its main interest rate by a quarter of a percentage point.",
+     "cat": 1
+    }
+   ],
+   "reflection": {
+    "prompt": "Warum wirkt Werbung im Gewand eines Artikels oft glaubwürdiger? Schreibe 1–2 Sätze.",
+    "sample": "Sie sieht aus wie unabhängige Berichterstattung oder fachlicher Rat. Deshalb liest man sie weniger kritisch als eine Anzeige, die man sofort erkennt."
+   }
   }
  ]
 }

@@ -79,7 +79,7 @@
   },
   {
    "en": "champion",
-   "de": "Meister(in), Sieger(in)",
+   "de": "Meister(in), Champion",
    "example": "He is the school tennis [champion]."
   },
   {
@@ -151,6 +151,46 @@
    "en": "helmet",
    "de": "Helm",
    "example": "Wear a [helmet] when you cycle."
+  },
+  {
+   "en": "swimming pool",
+   "de": "Schwimmbad, Schwimmbecken",
+   "example": "The [swimming pool] is 50 metres long."
+  },
+  {
+   "en": "gym",
+   "de": "Turnhalle, Fitnessstudio",
+   "example": "My dad lifts weights at the [gym]."
+  },
+  {
+   "en": "racket",
+   "de": "Schläger (Tennis, Badminton)",
+   "example": "You need a [racket] and a ball to play tennis."
+  },
+  {
+   "en": "tournament",
+   "de": "Turnier",
+   "example": "Sixteen teams are playing in the football [tournament]."
+  },
+  {
+   "en": "winner",
+   "de": "Gewinner(in), Sieger(in)",
+   "example": "The [winner] of the race gets a cup."
+  },
+  {
+   "en": "to cheer",
+   "de": "jubeln, anfeuern",
+   "example": "The fans started to [cheer] when we scored."
+  },
+  {
+   "en": "to miss",
+   "de": "verfehlen, nicht treffen",
+   "example": "It was an easy shot, but he [missed] the goal."
+  },
+  {
+   "en": "to do sport",
+   "de": "Sport treiben",
+   "example": "I [do sport] three times a week to stay healthy."
   }
  ]
 }

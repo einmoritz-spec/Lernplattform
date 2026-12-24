@@ -3,9 +3,9 @@
  "grade": 8,
  "words": [
   {
-   "en": "advert / ad",
-   "de": "Werbeanzeige, Werbung",
-   "example": "I saw an [advert] for a new phone."
+   "en": "marketing",
+   "de": "Vermarktung",
+   "example": "Good [marketing] can make an ordinary product look special."
   },
   {
    "en": "commercial",
@@ -35,7 +35,7 @@
   {
    "en": "logo",
    "de": "Logo",
-   "example": "The [logo] is a red circle."
+   "example": "Our club's [logo] is a red lion on a white background."
   },
   {
    "en": "product",
@@ -43,9 +43,9 @@
    "example": "This [product] is new on the market."
   },
   {
-   "en": "customer",
-   "de": "Kunde, Kundin",
-   "example": "The shop has many happy [customers]."
+   "en": "advertising agency",
+   "de": "Werbeagentur",
+   "example": "An [advertising agency] designed the new campaign for the company."
   },
   {
    "en": "target group",
@@ -54,7 +54,7 @@
   },
   {
    "en": "to persuade",
-   "de": "überzeugen, überreden",
+   "de": "überreden, überzeugen",
    "example": "Ads try to [persuade] you to buy things."
   },
   {
@@ -73,24 +73,24 @@
    "example": "The [sponsor] pays for the football club's shirts."
   },
   {
-   "en": "influencer",
-   "de": "Influencer(in)",
-   "example": "The [influencer] has two million followers."
+   "en": "advertising campaign",
+   "de": "Werbekampagne",
+   "example": "The company started a big [advertising campaign] on TV and online."
   },
   {
-   "en": "follower",
-   "de": "Follower(in)",
-   "example": "She has many [followers] on her channel."
+   "en": "to launch a product",
+   "de": "ein Produkt auf den Markt bringen",
+   "example": "It takes months of planning to [launch a product]."
   },
   {
    "en": "product placement",
    "de": "Produktplatzierung",
-   "example": "Product placement is common in films."
+   "example": "When the hero drinks a famous cola in a film, that's [product placement]."
   },
   {
    "en": "hidden advertising",
    "de": "Schleichwerbung",
-   "example": "Hidden advertising is not always easy to see."
+   "example": "A post that praises a product without saying it is paid for is [hidden advertising]."
   },
   {
    "en": "to label",
@@ -103,9 +103,9 @@
    "example": "You get a 10% [discount] with this code."
   },
   {
-   "en": "special offer",
-   "de": "Sonderangebot",
-   "example": "There is a [special offer] on jeans today."
+   "en": "jingle",
+   "de": "Werbemelodie",
+   "example": "I can't get that stupid [jingle] out of my head."
   },
   {
    "en": "free of charge",
@@ -113,9 +113,9 @@
    "example": "The sample is [free of charge]."
   },
   {
-   "en": "sale",
-   "de": "Ausverkauf, Schlussverkauf",
-   "example": "The summer [sale] starts on Monday."
+   "en": "free sample",
+   "de": "Gratisprobe",
+   "example": "The shop is giving away a [free sample] of the new shampoo."
   },
   {
    "en": "poster",
@@ -160,17 +160,42 @@
   {
    "en": "to compare",
    "de": "vergleichen",
-   "example": "[Compare] prices before you buy."
+   "example": "[Compare] the prices in different shops before you decide."
   },
   {
-   "en": "to buy",
-   "de": "kaufen",
-   "example": "Ads make us want to [buy] things."
+   "en": "voucher",
+   "de": "Gutschein",
+   "example": "I got a ten-pound [voucher] for my birthday."
   },
   {
    "en": "consumer",
    "de": "Verbraucher(in)",
    "example": "[Consumers] should think before they buy."
+  },
+  {
+   "en": "to attract attention",
+   "de": "Aufmerksamkeit erregen",
+   "example": "The company used a giant balloon to [attract attention]."
+  },
+  {
+   "en": "to influence",
+   "de": "beeinflussen",
+   "example": "Ads can [influence] what we think is cool."
+  },
+  {
+   "en": "to be worth it",
+   "de": "sich lohnen",
+   "example": "The trainers were expensive, but they turned out to [be worth it]."
+  },
+  {
+   "en": "designer label",
+   "de": "Designermarke",
+   "example": "He only wears clothes with a [designer label]."
+  },
+  {
+   "en": "must-have",
+   "de": "Ding, das man unbedingt haben muss",
+   "example": "This phone case is this summer's [must-have]."
   }
  ]
 }

@@ -9,33 +9,33 @@
   },
   {
    "en": "experiment",
-   "de": "Experiment, Versuch",
+   "de": "Versuch, Experiment",
    "example": "We did an [experiment] with magnets in physics."
   },
   {
-   "en": "scientist",
-   "de": "Wissenschaftler(in)",
-   "example": "She wants to become a [scientist]."
+   "en": "researcher",
+   "de": "Forscher(in)",
+   "example": "A [researcher] at the university is studying how bees communicate."
   },
   {
-   "en": "invention",
-   "de": "Erfindung",
-   "example": "The telephone was a great [invention]."
+   "en": "innovation",
+   "de": "Neuerung, Innovation",
+   "example": "Contactless payment was a major [innovation] in banking."
   },
   {
-   "en": "to invent",
-   "de": "erfinden",
-   "example": "Who [invented] the light bulb?"
+   "en": "to patent",
+   "de": "patentieren lassen",
+   "example": "He decided to [patent] his idea so that nobody could copy it."
   },
   {
-   "en": "to discover",
-   "de": "entdecken",
-   "example": "Penicillin was [discovered] by accident."
+   "en": "to examine",
+   "de": "untersuchen, prüfen",
+   "example": "A team of experts will [examine] the cause of the power cut."
   },
   {
-   "en": "device",
-   "de": "Gerät",
-   "example": "Please switch off all electronic [devices]."
+   "en": "gadget",
+   "de": "technisches Spielzeug, Gerät",
+   "example": "My uncle buys every new [gadget], even a fridge that sends messages."
   },
   {
    "en": "artificial intelligence",
@@ -53,9 +53,9 @@
    "example": "Apps collect a lot of [data] about their users."
   },
   {
-   "en": "renewable energy",
-   "de": "erneuerbare Energie",
-   "example": "Wind and sun are sources of [renewable energy]."
+   "en": "nuclear power",
+   "de": "Atomkraft, Kernenergie",
+   "example": "[Nuclear power] produces little CO2, but it leaves radioactive waste."
   },
   {
    "en": "to develop",
@@ -73,9 +73,9 @@
    "example": "Will machines [replace] teachers one day?"
   },
   {
-   "en": "reliable",
-   "de": "zuverlässig",
-   "example": "Is this website a [reliable] source?"
+   "en": "precise",
+   "de": "präzise, exakt",
+   "example": "The sensor gives very [precise] measurements, right to the millimetre."
   },
   {
    "en": "to store",
@@ -83,9 +83,9 @@
    "example": "You can [store] your photos in the cloud."
   },
   {
-   "en": "risk",
-   "de": "Risiko",
-   "example": "Every new technology has [risks]."
+   "en": "side effect",
+   "de": "Nebenwirkung",
+   "example": "One possible [side effect] of the medicine is tiredness."
   },
   {
    "en": "to predict",
@@ -98,9 +98,9 @@
    "example": "[Space travel] is still very expensive."
   },
   {
-   "en": "to solve",
-   "de": "lösen",
-   "example": "Technology alone cannot [solve] every problem."
+   "en": "to overcome",
+   "de": "überwinden",
+   "example": "Engineers still have to [overcome] several technical problems."
   },
   {
    "en": "to program",
@@ -116,6 +116,86 @@
    "en": "breakthrough",
    "de": "Durchbruch",
    "example": "The discovery was a [breakthrough]."
+  },
+  {
+   "en": "to conduct",
+   "de": "durchführen",
+   "example": "The students will [conduct] a survey about screen time."
+  },
+  {
+   "en": "hypothesis",
+   "de": "Hypothese, Annahme",
+   "example": "The results did not support our [hypothesis], so we had to think again."
+  },
+  {
+   "en": "evidence-based",
+   "de": "wissenschaftlich belegt",
+   "example": "Doctors should give [evidence-based] advice, not rely on rumours."
+  },
+  {
+   "en": "laboratory",
+   "de": "Labor",
+   "example": "The samples are tested in a modern [laboratory]."
+  },
+  {
+   "en": "virtual reality",
+   "de": "virtuelle Realität",
+   "example": "With [virtual reality] glasses you can walk through ancient Rome."
+  },
+  {
+   "en": "to automate",
+   "de": "automatisieren",
+   "example": "The factory wants to [automate] the packing so that machines do it at night."
+  },
+  {
+   "en": "cutting-edge",
+   "de": "hochmodern, auf dem neuesten Stand",
+   "example": "The hospital uses [cutting-edge] technology that few others can offer yet."
+  },
+  {
+   "en": "obsolete",
+   "de": "veraltet, überholt",
+   "example": "Floppy disks became [obsolete] when better ways of saving files appeared."
+  },
+  {
+   "en": "to enable",
+   "de": "ermöglichen",
+   "example": "Video calls [enable] families to stay in touch across continents."
+  },
+  {
+   "en": "to transmit",
+   "de": "übertragen",
+   "example": "Satellites [transmit] signals to receivers all over the world."
+  },
+  {
+   "en": "efficient",
+   "de": "leistungsfähig, effizient",
+   "example": "LED bulbs are far more [efficient] because they waste very little energy."
+  },
+  {
+   "en": "vaccine",
+   "de": "Impfstoff",
+   "example": "Scientists developed a [vaccine] to protect people from the virus."
+  },
+  {
+   "en": "computer scientist",
+   "de": "Informatiker(in)",
+   "example": "As a [computer scientist], she writes software for medical equipment."
+  },
+  {
+   "en": "to simulate",
+   "de": "simulieren, nachstellen",
+   "example": "Pilots use special machines that [simulate] an emergency landing."
+  },
+  {
+   "en": "observation",
+   "de": "Beobachtung",
+   "example": "Darwin's theory was based on years of careful [observation]."
+  },
+  {
+   "en": "to revolutionise",
+   "de": "von Grund auf verändern",
+   "example": "The smartphone [revolutionised] the way we communicate."
   }
  ]
 }

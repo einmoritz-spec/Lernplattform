@@ -1,115 +1,182 @@
 {
-  "title": "An Interview About Part-Time Jobs",
-  "grade": 9,
-  "listening": true,
-  "text": "Interviewer: So, you've had a part-time job since you turned sixteen. What made you decide to start working?\n\nStudent: Well, mainly I wanted a bit more independence. My parents give me some pocket money, but I wanted to be able to buy things without always asking them for cash.\n\nInterviewer: What exactly do you do?\n\nStudent: I work at a small café near my school two afternoons a week, and sometimes on Saturdays. I take orders, serve drinks, and clean the tables. It's not the most exciting job in the world, but the people I work with are really friendly.\n\nInterviewer: Do you think it's difficult to balance schoolwork and a job?\n\nStudent: Honestly, sometimes it is. During exam periods, I usually ask my manager for fewer shifts, and luckily she always understands. I've also learned to manage my time much better than before – I do my homework right after school now instead of leaving it until late at night.\n\nInterviewer: Would you recommend part-time jobs to other students?\n\nStudent: Definitely, as long as it doesn't take over too much of your time. It teaches you responsibility, and it feels great to earn your own money for once.",
-  "questions": [
-    {
-      "question": "Why did the student decide to get a part-time job?",
-      "options": [
-        "To skip school",
-        "For more independence and money",
-        "Because her parents forced her to do it",
-        "To avoid homework"
-      ],
-      "correctIndex": 1
-    },
-    {
-      "question": "Where does the student work?",
-      "options": [
-        "In a supermarket",
-        "At a small café",
-        "At a bookshop",
-        "At a cinema"
-      ],
-      "correctIndex": 1
-    },
-    {
-      "question": "What does she do during exam periods?",
-      "options": [
-        "She quits her job",
-        "She asks for fewer shifts",
-        "She works more hours",
-        "She stops doing homework"
-      ],
-      "correctIndex": 1
-    },
-    {
-      "question": "What does the student say about recommending part-time jobs?",
-      "options": [
-        "She wouldn't recommend it to anybody at all",
-        "Only for adults who have finished school",
-        "Yes, if it doesn't take too much time",
-        "Only during the summer holidays"
-      ],
-      "correctIndex": 2
-    },
-    {
-      "question": "What does the phrase 'take over too much of your time' suggest about the student's view of part-time jobs?",
-      "options": [
-        "Jobs should always come before school",
-        "A job is fine as long as it doesn't harm your studies",
-        "Students shouldn't work while they are at school at all",
-        "Jobs are more important than free time"
-      ],
-      "correctIndex": 1
-    }
-  ],
-  "trueFalse": [
-    {
-      "question": "The student started working at sixteen.",
-      "options": [
-        "richtig",
-        "falsch",
-        "nicht im Text"
-      ],
-      "correctIndex": 0
-    },
-    {
-      "question": "She works at the café every day.",
-      "options": [
-        "richtig",
-        "falsch",
-        "nicht im Text"
-      ],
-      "correctIndex": 1
-    },
-    {
-      "question": "Her manager understands when she needs fewer shifts.",
-      "options": [
-        "richtig",
-        "falsch",
-        "nicht im Text"
-      ],
-      "correctIndex": 0
-    },
-    {
-      "question": "She now does her homework late at night.",
-      "options": [
-        "richtig",
-        "falsch",
-        "nicht im Text"
-      ],
-      "correctIndex": 1
-    },
-    {
-      "question": "She earns ten pounds an hour.",
-      "options": [
-        "richtig",
-        "falsch",
-        "nicht im Text"
-      ],
-      "correctIndex": 2
-    }
-  ],
-  "openQuestions": [
-    {
-      "question": "Do you think teenagers should have part-time jobs while at school? Why or why not?",
-      "sample": "I think it can be a good idea, as long as it doesn't affect schoolwork too much, similar to how the student in the interview asks for fewer shifts during exams instead of quitting entirely."
-    },
-    {
-      "question": "What skills do you think you could learn from having a part-time job?",
-      "sample": "I think a part-time job could teach me time management, since I would need to balance work and school, as well as communication skills from dealing with customers or colleagues."
-    }
-  ]
+ "title": "An Interview About Part-Time Jobs",
+ "grade": 9,
+ "listening": true,
+ "text": "Interviewer: So, Lucy, you've had a part-time job since you turned sixteen. What made you decide to start working?\n\nLucy: Well, mainly I wanted a bit more independence. My parents give me some pocket money, but I wanted to be able to buy things without always asking them for cash.\n\nInterviewer: What exactly do you do?\n\nLucy: I work at a small café near my school two afternoons a week, and sometimes on Saturdays. I take orders, serve drinks, and clean the tables. It's not the most exciting job in the world, but the people I work with are really friendly.\n\nInterviewer: Do you think it's difficult to balance schoolwork and a job?\n\nLucy: Honestly, sometimes it is. During exam periods, I usually ask my manager for fewer shifts, and luckily she always understands. I've also learned to manage my time much better than before – I do my homework right after school now instead of leaving it until late at night.\n\nInterviewer: Would you recommend part-time jobs to other students?\n\nLucy: Definitely, as long as it doesn't take over too much of your time. It teaches you responsibility, and it feels great to earn your own money for once.",
+ "questions": [
+  {
+   "question": "Why did Lucy start working?",
+   "options": [
+    "Her parents told her that she had to",
+    "She wanted to depend less on her parents",
+    "Her friends at school all had jobs too",
+    "She was often bored at the weekends"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "How often does Lucy usually work during the week?",
+   "options": [
+    "Every afternoon",
+    "On two afternoons",
+    "Only in the mornings",
+    "Only on Sundays"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "Which of these is part of her job?",
+   "options": [
+    "Cooking meals",
+    "Taking orders",
+    "Washing windows",
+    "Ordering food"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "What does Lucy like about the job?",
+   "options": [
+    "The work is very exciting",
+    "Her colleagues are nice",
+    "The pay is very high",
+    "She can do homework there"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "How does her manager react when exams are coming?",
+   "options": [
+    "She is rather annoyed about it",
+    "She accepts that Lucy works less",
+    "She gives Lucy some extra shifts",
+    "She helps Lucy with her homework"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "What has changed about Lucy's homework habits?",
+   "options": [
+    "She does it at the café",
+    "She starts it earlier in the day",
+    "She leaves it until the weekend",
+    "She does it late at night"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "What is Lucy's attitude to part-time jobs at the end?",
+   "options": [
+    "Completely against them",
+    "In favour, with one condition",
+    "Unsure and confused",
+    "In favour only for adults"
+   ],
+   "correctIndex": 1
+  }
+ ],
+ "trueFalse": [
+  {
+   "question": "Lucy has had a job since she was sixteen.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "Lucy's parents give her no money at all.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "The café is close to Lucy's school.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "Lucy says balancing school and work is always easy.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "Lucy earns ten pounds an hour.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 2
+  },
+  {
+   "question": "Lucy thinks a job can make you more responsible.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  }
+ ],
+ "openQuestions": [
+  {
+   "question": "Do you think teenagers should have part-time jobs while at school? Why or why not?",
+   "sample": "I think it can be a good idea, as long as it doesn't affect schoolwork too much, similar to how Lucy in the interview asks for fewer shifts during exams instead of quitting entirely."
+  },
+  {
+   "question": "What skills do you think you could learn from having a part-time job?",
+   "sample": "I think a part-time job could teach me time management, since I would need to balance work and school, as well as communication skills from dealing with customers or colleagues."
+  }
+ ],
+ "keywords": [
+  {
+   "en": "part-time job",
+   "de": "Teilzeitjob, Nebenjob"
+  },
+  {
+   "en": "independence",
+   "de": "Unabhängigkeit"
+  },
+  {
+   "en": "to take orders",
+   "de": "Bestellungen aufnehmen"
+  },
+  {
+   "en": "to balance",
+   "de": "in Einklang bringen"
+  },
+  {
+   "en": "exam period",
+   "de": "Prüfungszeit"
+  },
+  {
+   "en": "shift",
+   "de": "Schicht"
+  },
+  {
+   "en": "to manage",
+   "de": "(gut) einteilen, schaffen"
+  },
+  {
+   "en": "responsibility",
+   "de": "Verantwortung"
+  },
+  {
+   "en": "to earn",
+   "de": "verdienen"
+  }
+ ]
 }

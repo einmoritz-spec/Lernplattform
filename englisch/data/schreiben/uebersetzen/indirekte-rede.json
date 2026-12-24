@@ -21,7 +21,14 @@
       "he told me that he had already seen the film",
       "he told me he had seen the film already",
       "he told me he had already seen the movie",
-      "he told me that he had already seen the movie"
+      "he told me that he had already seen the movie",
+      "He told me he had seen the film",
+      "He told me he'd seen the film",
+      "He told me he'd seen the film already",
+      "He told me he had already watched the film",
+      "He told me he'd already watched the film",
+      "He told me he had already watched the film already",
+      "He told me he'd already watched the film already"
      ]
     },
     {
@@ -32,7 +39,33 @@
       "tom asked if i wanted to come along",
       "tom asked whether i wanted to come along",
       "tom asked if i wanted to come with him",
-      "tom asked me if i wanted to come"
+      "tom asked me if i wanted to come",
+      "Tom asked if I wanted to join him",
+      "Tom asked if I would like to come",
+      "Tom asked if I would like to come along",
+      "Tom asked if I would like to join him",
+      "Tom asked if I would like to come with him",
+      "Tom asked whether I wanted to join him",
+      "Tom asked whether I wanted to come with him",
+      "Tom asked whether I would like to come",
+      "Tom asked whether I would like to come along",
+      "Tom asked whether I would like to join him",
+      "Tom asked whether I would like to come with him",
+      "Tom asked me if I wanted to come along",
+      "Tom asked me if I wanted to join him",
+      "Tom asked me if I wanted to come with him",
+      "Tom asked me if I would like to come",
+      "Tom asked me if I would like to come along",
+      "Tom asked me if I would like to join him",
+      "Tom asked me if I would like to come with him",
+      "Tom asked me whether I wanted to come",
+      "Tom asked me whether I wanted to come along",
+      "Tom asked me whether I wanted to join him",
+      "Tom asked me whether I wanted to come with him",
+      "Tom asked me whether I would like to come",
+      "Tom asked me whether I would like to come along",
+      "Tom asked me whether I would like to join him",
+      "Tom asked me whether I would like to come with him"
      ]
     },
     {
@@ -40,7 +73,9 @@
      "answers": [
       "She asked me where I lived",
       "she asked where i lived",
-      "She asked where I lived."
+      "She asked where I lived.",
+      "She asked where I was living",
+      "She asked me where I was living"
      ]
     },
     {
@@ -48,7 +83,12 @@
      "answers": [
       "The teacher told us to be quiet",
       "the teacher told us we should be quiet",
-      "the teacher told us that we should be quiet"
+      "the teacher told us that we should be quiet",
+      "The teacher told us to be silent",
+      "The teacher said we had to be quiet",
+      "The teacher said we had to be silent",
+      "The teacher said we should be quiet",
+      "The teacher said that we should be quiet"
      ]
     },
     {
@@ -58,7 +98,50 @@
       "he said that he would call the next day",
       "he said he would phone the next day",
       "he said he would call the following day",
-      "he said that he would call the following day"
+      "he said that he would call the following day",
+      "He said he would ring the next day",
+      "He said he'd ring the next day",
+      "He said he would ring the following day",
+      "He said he'd ring the following day",
+      "He said he'd phone the next day",
+      "He said he would phone the following day",
+      "He said he'd phone the following day",
+      "He said he'd call the next day",
+      "He said he'd call the following day",
+      "He said that he would ring the next day",
+      "He said that he'd ring the next day",
+      "He said that he would ring the following day",
+      "He said that he'd ring the following day",
+      "He said that he would phone the next day",
+      "He said that he'd phone the next day",
+      "He said that he would phone the following day",
+      "He said that he'd phone the following day",
+      "He said that he'd call the next day",
+      "He said that he'd call the following day",
+      "He said he would call me the next day",
+      "He said he'd call me the next day",
+      "He said he would call me the following day",
+      "He said he'd call me the following day",
+      "He said he would phone me the next day",
+      "He said he'd phone me the next day",
+      "He said he would phone me the following day",
+      "He said he'd phone me the following day",
+      "He said he would ring me the next day",
+      "He said he'd ring me the next day",
+      "He said he would ring me the following day",
+      "He said he'd ring me the following day",
+      "He said that he would call me the next day",
+      "He said that he'd call me the next day",
+      "He said that he would call me the following day",
+      "He said that he'd call me the following day",
+      "He said that he would phone me the next day",
+      "He said that he'd phone me the next day",
+      "He said that he would phone me the following day",
+      "He said that he'd phone me the following day",
+      "He said that he would ring me the next day",
+      "He said that he'd ring me the next day",
+      "He said that he would ring me the following day",
+      "He said that he'd ring me the following day"
      ]
     },
     {
@@ -103,7 +186,19 @@
       "She said that she had no time",
       "She said she didn't have time",
       "She said she didn't have any time",
-      "She said that she didn't have time"
+      "She said that she didn't have time",
+      "She said she hadn't got any time",
+      "She said she hadn't got time",
+      "She said she had not got any time",
+      "She said she'd not got any time",
+      "She said she had not got time",
+      "She said she'd not got time",
+      "She said that she hadn't got any time",
+      "She said that she hadn't got time",
+      "She said that she had not got any time",
+      "She said that she'd not got any time",
+      "She said that she had not got time",
+      "She said that she'd not got time"
      ]
     },
     {
@@ -122,7 +217,15 @@
       "My friend told me that she had moved",
       "My girlfriend told me she had moved",
       "My friend told me she'd moved",
-      "My friend told me she had moved house"
+      "My friend told me she had moved house",
+      "My friend told me she'd moved house",
+      "My friend told me she had moved away",
+      "My friend told me she'd moved away",
+      "My friend told me that she'd moved",
+      "My friend told me that she had moved house",
+      "My friend told me that she'd moved house",
+      "My friend told me that she had moved away",
+      "My friend told me that she'd moved away"
      ]
     },
     {
@@ -132,7 +235,11 @@
       "The doctor said that I had to rest",
       "The doctor said I must rest",
       "The doctor said I needed to rest",
-      "The doctor told me I had to rest"
+      "The doctor told me I had to rest",
+      "The doctor said I had to get some rest",
+      "The doctor said that I had to get some rest",
+      "The doctor told me to rest",
+      "The doctor told me to get some rest"
      ]
     }
    ]
@@ -155,7 +262,9 @@
       "He wanted to know when the train left",
       "He wanted to know when the train was leaving",
       "He wanted to know when the train would leave",
-      "He wanted to know what time the train left"
+      "He wanted to know what time the train left",
+      "He wanted to know when the train was going to leave",
+      "He wanted to know when the train departed"
      ]
     },
     {
@@ -163,7 +272,11 @@
      "answers": [
       "The teacher asked us what we had done",
       "The teacher asked us what we'd done",
-      "The teacher asked what we had done"
+      "The teacher asked what we had done",
+      "The teacher asked us what we had been doing",
+      "The teacher asked us what we'd been doing",
+      "The teacher asked what we had been doing",
+      "The teacher asked what we'd been doing"
      ]
     },
     {
@@ -173,7 +286,21 @@
       "My father asked me to take out the rubbish",
       "My dad asked me to take the rubbish out",
       "My father asked me to take the rubbish out",
-      "My dad asked me to take out the trash"
+      "My dad asked me to take out the trash",
+      "My dad asked me to take the garbage out",
+      "My dad asked me to take the trash out",
+      "My dad asked me to take the bin out",
+      "My dad asked me to take the bins out",
+      "My father asked me to take the garbage out",
+      "My father asked me to take the trash out",
+      "My father asked me to take the bin out",
+      "My father asked me to take the bins out",
+      "My dad asked me to take out the bin",
+      "My dad asked me to take out the bins",
+      "My dad asked me to take out the garbage",
+      "My father asked me to take out the bin",
+      "My father asked me to take out the bins",
+      "My father asked me to take out the garbage"
      ]
     },
     {
@@ -182,7 +309,162 @@
       "She told me not to be so loud",
       "She told me not to be so noisy",
       "She told me I shouldn't be so loud",
-      "She said I shouldn't be so loud"
+      "She said I shouldn't be so loud",
+      "She told me I should not be so loud",
+      "She told me I should not be so noisy"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Gemischte Übung",
+   "items": [
+    {
+     "task": "Er sagte, er könne nicht schwimmen.",
+     "answers": [
+      "He said he couldn't swim",
+      "He said he could not swim",
+      "He said that he couldn't swim",
+      "He said that he could not swim"
+     ]
+    },
+    {
+     "task": "Sie sagte, sie werde uns besuchen.",
+     "answers": [
+      "She said she would visit us",
+      "She said she'd visit us",
+      "She said she would come and see us",
+      "She said she'd come and see us",
+      "She said she would come to see us",
+      "She said she'd come to see us",
+      "She said that she would visit us",
+      "She said that she'd visit us",
+      "She said that she would come and see us",
+      "She said that she'd come and see us",
+      "She said that she would come to see us",
+      "She said that she'd come to see us"
+     ]
+    },
+    {
+     "task": "Mein Bruder fragte, ob ich sein Handy gesehen hätte.",
+     "answers": [
+      "My brother asked if I had seen his phone",
+      "My brother asked if I'd seen his phone",
+      "My brother asked if I had seen his mobile",
+      "My brother asked if I'd seen his mobile",
+      "My brother asked if I had seen his mobile phone",
+      "My brother asked if I'd seen his mobile phone",
+      "My brother asked whether I had seen his phone",
+      "My brother asked whether I'd seen his phone",
+      "My brother asked whether I had seen his mobile",
+      "My brother asked whether I'd seen his mobile",
+      "My brother asked whether I had seen his mobile phone",
+      "My brother asked whether I'd seen his mobile phone",
+      "My brother asked me if I had seen his phone",
+      "My brother asked me if I'd seen his phone",
+      "My brother asked me if I had seen his mobile",
+      "My brother asked me if I'd seen his mobile",
+      "My brother asked me if I had seen his mobile phone",
+      "My brother asked me if I'd seen his mobile phone",
+      "My brother asked me whether I had seen his phone",
+      "My brother asked me whether I'd seen his phone",
+      "My brother asked me whether I had seen his mobile",
+      "My brother asked me whether I'd seen his mobile",
+      "My brother asked me whether I had seen his mobile phone",
+      "My brother asked me whether I'd seen his mobile phone"
+     ]
+    },
+    {
+     "task": "Die Frau fragte uns, woher wir kämen.",
+     "answers": [
+      "The woman asked where we came from",
+      "The woman asked where we were from",
+      "The woman asked us where we came from",
+      "The woman asked us where we were from"
+     ]
+    },
+    {
+     "task": "Er bat mich, ihm zu helfen.",
+     "answers": [
+      "He asked me to help him"
+     ]
+    },
+    {
+     "task": "Sie sagte, sie sei am Tag zuvor in Hamburg gewesen.",
+     "answers": [
+      "She said she had been in Hamburg the day before",
+      "She said she'd been in Hamburg the day before",
+      "She said she had been in Hamburg the previous day",
+      "She said she'd been in Hamburg the previous day",
+      "She said she had been to Hamburg the day before",
+      "She said she'd been to Hamburg the day before",
+      "She said she had been to Hamburg the previous day",
+      "She said she'd been to Hamburg the previous day",
+      "She said that she had been in Hamburg the day before",
+      "She said that she'd been in Hamburg the day before",
+      "She said that she had been in Hamburg the previous day",
+      "She said that she'd been in Hamburg the previous day",
+      "She said that she had been to Hamburg the day before",
+      "She said that she'd been to Hamburg the day before",
+      "She said that she had been to Hamburg the previous day",
+      "She said that she'd been to Hamburg the previous day"
+     ]
+    },
+    {
+     "task": "Die Ärztin riet ihm, mehr Sport zu treiben.",
+     "answers": [
+      "The doctor advised him to do more exercise",
+      "The doctor advised him to do more sport",
+      "The doctor advised him to take more exercise",
+      "The doctor advised him to take more sport",
+      "The doctor advised him to exercise more"
+     ]
+    },
+    {
+     "task": "Wir fragten, wie viel die Karten kosteten.",
+     "answers": [
+      "We asked how much the tickets cost",
+      "We asked how much the tickets were"
+     ]
+    },
+    {
+     "task": "Er versprach, niemandem davon zu erzählen.",
+     "answers": [
+      "He promised not to tell anyone",
+      "He promised not to tell anyone about it",
+      "He promised not to tell anybody",
+      "He promised not to tell anybody about it",
+      "He promised he would not tell anyone",
+      "He promised he'd not tell anyone",
+      "He promised he would not tell anyone about it",
+      "He promised he'd not tell anyone about it",
+      "He promised he would not tell anybody",
+      "He promised he'd not tell anybody",
+      "He promised he would not tell anybody about it",
+      "He promised he'd not tell anybody about it",
+      "He promised that he would not tell anyone",
+      "He promised that he'd not tell anyone",
+      "He promised that he would not tell anyone about it",
+      "He promised that he'd not tell anyone about it",
+      "He promised that he would not tell anybody",
+      "He promised that he'd not tell anybody",
+      "He promised that he would not tell anybody about it",
+      "He promised that he'd not tell anybody about it",
+      "He promised he wouldn't tell anyone",
+      "He promised he wouldn't tell anyone about it",
+      "He promised he wouldn't tell anybody",
+      "He promised he wouldn't tell anybody about it",
+      "He promised that he wouldn't tell anyone",
+      "He promised that he wouldn't tell anyone about it",
+      "He promised that he wouldn't tell anybody",
+      "He promised that he wouldn't tell anybody about it"
+     ]
+    },
+    {
+     "task": "Sie fragte mich, warum ich lache.",
+     "answers": [
+      "She asked why I was laughing",
+      "She asked me why I was laughing"
      ]
     }
    ]

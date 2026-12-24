@@ -2,62 +2,82 @@
  "title": "At the Café",
  "grade": 5,
  "listening": true,
- "text": "Waiter: Hello! What can I get you?\n\nLucy: Hi! Can I have a hot chocolate, please?\n\nWaiter: Of course. Small or large?\n\nLucy: Large, please. With cream.\n\nWaiter: Anything to eat?\n\nLucy: Hmm … how much is the chocolate cake?\n\nWaiter: It's two pounds fifty.\n\nLucy: And the apple pie?\n\nWaiter: The apple pie is two pounds.\n\nLucy: OK, I'll have the apple pie, please. And my brother would like an orange juice and a cheese sandwich.\n\nWaiter: No problem. Is that to eat in or take away?\n\nLucy: To eat in. We're sitting at the table by the window.\n\nWaiter: Great. That's nine pounds altogether.\n\nLucy: Here you are – a ten-pound note.\n\nWaiter: Thank you. Here's your change – one pound. I'll bring everything to your table.\n\nLucy: Thank you very much!",
+ "text": "Waiter: Hello! What can I get you?\n\nLucy: Hi! Can I have a hot chocolate, please?\n\nWaiter: Of course. Small or large?\n\nLucy: Large, please. With cream.\n\nWaiter: Anything to eat?\n\nLucy: Hmm … how much is the chocolate cake?\n\nWaiter: It's two pounds fifty.\n\nLucy: And the apple pie?\n\nWaiter: The apple pie is two pounds. It's still warm.\n\nLucy: Lovely! I'll have the apple pie, please. And my brother would like an orange juice and a cheese sandwich.\n\nWaiter: I'm sorry, we haven't got any orange juice today. We've got apple juice or lemonade.\n\nLucy: Let me ask him … He'd like lemonade, please.\n\nWaiter: No problem. Is that to eat in or take away?\n\nLucy: To eat in. We're sitting at the table by the window.\n\nWaiter: Great. That's nine pounds altogether.\n\nLucy: Here you are – a ten-pound note.\n\nWaiter: Thank you. Here's your change – one pound. I'll bring everything to your table.\n\nLucy: Thank you very much!",
  "questions": [
   {
-   "question": "What does Lucy drink?",
+   "question": "What does Lucy order to drink for herself?",
    "options": [
-    "An orange juice",
-    "A large hot chocolate",
     "A small hot chocolate",
-    "A cup of tea"
+    "A large hot chocolate",
+    "A lemonade",
+    "An apple juice"
    ],
    "correctIndex": 1
   },
   {
-   "question": "How much is the chocolate cake?",
+   "question": "How much is a piece of chocolate cake?",
    "options": [
     "£2.00",
     "£2.50",
-    "£3.00",
-    "£1.50"
+    "£2.15",
+    "£3.50"
    ],
    "correctIndex": 1
   },
   {
-   "question": "What does Lucy eat?",
+   "question": "What does the waiter say about the apple pie?",
    "options": [
-    "Chocolate cake",
-    "A cheese sandwich",
-    "Apple pie",
-    "Nothing"
+    "It is the last piece",
+    "It is very sweet",
+    "It has not got cold yet",
+    "It comes with cream"
    ],
    "correctIndex": 2
   },
   {
-   "question": "Where are they sitting?",
+   "question": "What will Lucy eat?",
    "options": [
-    "Outside",
-    "At the table by the window",
-    "At the bar next to the door",
-    "They take the food away"
+    "Chocolate cake",
+    "A cheese sandwich",
+    "Apple pie",
+    "A cream cake"
+   ],
+   "correctIndex": 2
+  },
+  {
+   "question": "What does Lucy's brother drink in the end?",
+   "options": [
+    "Orange juice",
+    "Apple juice",
+    "Hot chocolate",
+    "Lemonade"
+   ],
+   "correctIndex": 3
+  },
+  {
+   "question": "Where are Lucy and her brother going to eat?",
+   "options": [
+    "Outside in the garden",
+    "Next to the window",
+    "Next to the door",
+    "At home"
    ],
    "correctIndex": 1
   },
   {
-   "question": "How much change does Lucy get?",
+   "question": "How much money does Lucy get back?",
    "options": [
     "50p",
     "£1",
-    "£2",
-    "Nothing"
+    "£9",
+    "£10"
    ],
    "correctIndex": 1
   }
  ],
  "trueFalse": [
   {
-   "question": "Lucy wants her hot chocolate with cream.",
+   "question": "Lucy wants cream on her drink.",
    "options": [
     "richtig",
     "falsch",
@@ -66,7 +86,7 @@
    "correctIndex": 0
   },
   {
-   "question": "Lucy's brother orders a hot chocolate too.",
+   "question": "The apple pie is more expensive than the chocolate cake.",
    "options": [
     "richtig",
     "falsch",
@@ -75,7 +95,7 @@
    "correctIndex": 1
   },
   {
-   "question": "The food is to take away.",
+   "question": "The café has orange juice today.",
    "options": [
     "richtig",
     "falsch",
@@ -84,7 +104,7 @@
    "correctIndex": 1
   },
   {
-   "question": "Lucy pays with a ten-pound note.",
+   "question": "Lucy asks her brother about a different drink.",
    "options": [
     "richtig",
     "falsch",
@@ -93,7 +113,7 @@
    "correctIndex": 0
   },
   {
-   "question": "Lucy's brother is eight years old.",
+   "question": "Lucy's brother is younger than Lucy.",
    "options": [
     "richtig",
     "falsch",
@@ -102,13 +122,13 @@
    "correctIndex": 2
   },
   {
-   "question": "Everything costs nine pounds.",
+   "question": "Lucy takes the food away.",
    "options": [
     "richtig",
     "falsch",
     "nicht im Text"
    ],
-   "correctIndex": 0
+   "correctIndex": 1
   }
  ],
  "openQuestions": [
@@ -119,6 +139,44 @@
   {
    "question": "Write a short dialogue: you order something for yourself and a friend.",
    "sample": "Waiter: What can I get you? – Me: Can I have a lemonade and a muffin, please? And my friend would like a cup of tea."
+  }
+ ],
+ "keywords": [
+  {
+   "en": "waiter",
+   "de": "Kellner"
+  },
+  {
+   "en": "large",
+   "de": "groß"
+  },
+  {
+   "en": "cream",
+   "de": "Sahne"
+  },
+  {
+   "en": "apple pie",
+   "de": "(gedeckter) Apfelkuchen"
+  },
+  {
+   "en": "to take away",
+   "de": "zum Mitnehmen"
+  },
+  {
+   "en": "altogether",
+   "de": "insgesamt"
+  },
+  {
+   "en": "note",
+   "de": "Geldschein"
+  },
+  {
+   "en": "change",
+   "de": "Wechselgeld"
+  },
+  {
+   "en": "lemonade",
+   "de": "Limonade"
   }
  ]
 }

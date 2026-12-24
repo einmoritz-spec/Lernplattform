@@ -8,34 +8,34 @@
    "example": "Canada is an [English-speaking] country – and a French-speaking one, too."
   },
   {
-   "en": "official language",
-   "de": "Amtssprache",
-   "example": "English is an [official language] in India."
+   "en": "the British Isles",
+   "de": "die Britischen Inseln",
+   "example": "Great Britain and Ireland are the two largest of [the British Isles]."
   },
   {
-   "en": "native speaker",
-   "de": "Muttersprachler(in)",
-   "example": "About 400 million people are [native speakers] of English."
+   "en": "Scotland",
+   "de": "Schottland",
+   "example": "Edinburgh is the capital of [Scotland]."
   },
   {
-   "en": "mother tongue",
-   "de": "Muttersprache",
-   "example": "Her [mother tongue] is Zulu, but she speaks perfect English."
+   "en": "Wales",
+   "de": "Wales (Landesteil im Westen Großbritanniens)",
+   "example": "[Wales] has its own language, which you can see on road signs."
   },
   {
-   "en": "the Commonwealth",
-   "de": "das Commonwealth",
-   "example": "Most former British colonies are members of [the Commonwealth]."
+   "en": "koala",
+   "de": "Koala (Beuteltier)",
+   "example": "The [koala] spends most of the day asleep in a eucalyptus tree."
   },
   {
-   "en": "colony",
-   "de": "Kolonie",
-   "example": "Kenya was a British [colony] until 1963."
+   "en": "Caribbean",
+   "de": "karibisch; Karibik",
+   "example": "Jamaica is a [Caribbean] island where people speak English."
   },
   {
-   "en": "independence",
-   "de": "Unabhängigkeit",
-   "example": "Ireland gained its [independence] in 1922."
+   "en": "Kenya",
+   "de": "Kenia",
+   "example": "Nairobi is the capital of [Kenya]."
   },
   {
    "en": "independent",
@@ -53,9 +53,9 @@
    "example": "Dublin is the capital of [the Republic of Ireland]."
   },
   {
-   "en": "Northern Ireland",
-   "de": "Nordirland",
-   "example": "[Northern Ireland] is part of the UK."
+   "en": "Nigeria",
+   "de": "Nigeria",
+   "example": "More than 200 million people live in [Nigeria]."
   },
   {
    "en": "Gaelic",
@@ -75,7 +75,7 @@
   {
    "en": "South Africa",
    "de": "Südafrika",
-   "example": "[South Africa] has eleven official languages."
+   "example": "[South Africa] has twelve official languages."
   },
   {
    "en": "apartheid",
@@ -89,8 +89,8 @@
   },
   {
    "en": "Indigenous",
-   "de": "indigen, eingeboren",
-   "example": "[Indigenous] Australians have lived there for more than 60,000 years."
+   "de": "indigen, zu den Ureinwohnern gehörend",
+   "example": "[Indigenous] Australians have lived there for tens of thousands of years."
   },
   {
    "en": "New Zealand",
@@ -103,9 +103,9 @@
    "example": "[Canada] is the second-largest country in the world."
   },
   {
-   "en": "population",
-   "de": "Bevölkerung",
-   "example": "Nigeria has the biggest [population] in Africa."
+   "en": "kangaroo",
+   "de": "Känguru",
+   "example": "A [kangaroo] carries its baby in a pouch."
   },
   {
    "en": "inhabitant",
@@ -113,9 +113,9 @@
    "example": "London has about nine million [inhabitants]."
   },
   {
-   "en": "capital",
-   "de": "Hauptstadt",
-   "example": "Canberra is the [capital] of Australia."
+   "en": "outback",
+   "de": "das abgelegene Hinterland Australiens",
+   "example": "The Australian [outback] is hot, dry and almost empty."
   },
   {
    "en": "landscape",
@@ -123,14 +123,14 @@
    "example": "The [landscape] in the west of Ireland is wild and green."
   },
   {
-   "en": "coast",
-   "de": "Küste",
-   "example": "Most Australians live on the [coast]."
+   "en": "reef",
+   "de": "Riff",
+   "example": "The Great Barrier [Reef] is famous for its corals and fish."
   },
   {
-   "en": "climate",
-   "de": "Klima",
-   "example": "India has a hot [climate] with a rainy season."
+   "en": "wildlife",
+   "de": "Tierwelt, wild lebende Tiere",
+   "example": "Tourists travel to Africa to see its amazing [wildlife]."
   },
   {
    "en": "diverse",
@@ -143,24 +143,49 @@
    "example": "Music is an important part of Irish [heritage]."
   },
   {
-   "en": "tradition",
-   "de": "Tradition",
-   "example": "St Patrick's Day is an Irish [tradition]."
+   "en": "settler",
+   "de": "Siedler(in)",
+   "example": "The first British [settlers] arrived in Australia by ship."
   },
   {
-   "en": "accent",
-   "de": "Akzent",
-   "example": "She speaks English with a lovely Irish [accent]."
+   "en": "to emigrate",
+   "de": "auswandern",
+   "example": "Many people had to [emigrate] because there was no work at home."
   },
   {
-   "en": "variety",
-   "de": "Varietät, Spielart",
-   "example": "Indian English is a [variety] of English with its own words."
+   "en": "ancestor",
+   "de": "Vorfahre, Vorfahrin",
+   "example": "My [ancestors] came from Ireland, more than a hundred years ago."
   },
   {
-   "en": "lingua franca",
-   "de": "Verkehrssprache",
-   "example": "English is a [lingua franca] for people from many countries."
+   "en": "emigrant",
+   "de": "Auswanderer, Auswanderin",
+   "example": "Thousands of Irish [emigrants] left their country during the famine."
+  },
+  {
+   "en": "famine",
+   "de": "Hungersnot",
+   "example": "The potato [famine] in Ireland began in 1845."
+  },
+  {
+   "en": "rural",
+   "de": "ländlich",
+   "example": "Most of the west of Ireland is very [rural]."
+  },
+  {
+   "en": "spicy",
+   "de": "scharf gewürzt",
+   "example": "Indian food is often very [spicy]."
+  },
+  {
+   "en": "monsoon",
+   "de": "Monsun",
+   "example": "The [monsoon] brings heavy rain to India every summer."
+  },
+  {
+   "en": "safari",
+   "de": "Safari",
+   "example": "We saw elephants and lions on a [safari] in Kenya."
   }
  ]
 }

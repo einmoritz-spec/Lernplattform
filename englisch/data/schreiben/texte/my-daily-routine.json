@@ -4,11 +4,11 @@
  "wordCount": "je 60–110 Wörter",
  "timeLimit": "ca. 15 Minuten",
  "checklist": [
-  "Uhrzeiten genannt (at seven o'clock, at half past …)?",
-  "Simple Present benutzt – mit -s bei he/she/it?",
-  "Häufigkeitswörter wie usually, often, always vor dem Verb?",
-  "Reihenfolge-Wörter wie first, then, after that?",
-  "Morgen, Schule, Nachmittag und Abend beschrieben?"
+  "Alle Fragen der Aufgabe beantwortet?",
+  "Simple Present benutzt, mit -s bei he/she/it?",
+  "Häufigkeitswörter (usually, often, always) vor dem Vollverb?",
+  "Sätze mit and, but, because, then verbunden?",
+  "Uhrzeiten, Wochentage und Namen richtig geschrieben?"
  ],
  "tasks": [
   {
@@ -26,5 +26,6 @@
    "sample": "My best friend is called Lukas. He is twelve years old, and he has short brown hair and green eyes. He is quite tall and very sporty.<br><br>We go to the same class, and after school we often ride our bikes or play computer games. Lukas is funny and always helps me with my homework. I like him because he is honest and never laughs at me.",
    "words": "60–80 Wörter"
   }
- ]
+ ],
+ "guide": "<p>Du beschreibst, was du regelmäßig tust und wer die Menschen um dich sind. Dafür brauchst du das Simple Present.</p>\n<h4>Aufbau</h4><table><tr><td><strong>Anfang</strong></td><td>Worum geht es? (my school day, my weekend, my best friend)</td></tr><tr><td><strong>Mitte</strong></td><td>Der Reihe nach: erst …, dann …, danach …</td></tr><tr><td><strong>Ende</strong></td><td>Was magst du am liebsten?</td></tr></table>\n<h4>Redemittel</h4><p style=\"margin:10px 0 2px\"><strong>Uhrzeiten</strong></p><ul class=\"phrases\"><li><em>at seven o'clock</em></li><li><em>at half past six</em></li><li><em>at quarter past / to eight</em></li></ul><p style=\"margin:10px 0 2px\"><strong>Reihenfolge</strong></p><ul class=\"phrases\"><li><em>First … / Then … / After that …</em></li><li><em>In the morning / afternoon / evening …</em></li><li><em>At the weekend …</em></li></ul><p style=\"margin:10px 0 2px\"><strong>Personen</strong></p><ul class=\"phrases\"><li><em>My best friend is called …</em></li><li><em>He / She has got … hair and … eyes.</em></li><li><em>I like him / her because …</em></li></ul>\n<h4>Tipps</h4><ul><li>he, she, it: das <em>s</em> muss mit: <em>he play<u>s</u>, she watch<u>es</u></em>.</li><li>Häufigkeitswörter stehen vor dem Verb (<em>I often walk</em>), aber nach <em>am, is, are</em> (<em>I am always late</em>).</li><li>Typischer Fehler: <em>I stand up at seven</em>. Aus dem Bett heißt es <em>I get up</em>.</li></ul>"
 }

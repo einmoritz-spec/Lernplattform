@@ -54,7 +54,7 @@
   },
   {
    "en": "a jar of",
-   "de": "ein (Schraub-)Glas (z. B. Marmelade)",
+   "de": "ein Schraubglas (z. B. Marmelade)",
    "example": "Buy [a jar of] jam."
   },
   {
@@ -126,6 +126,61 @@
    "en": "fresh",
    "de": "frisch",
    "example": "The bread is very [fresh]."
+  },
+  {
+   "en": "a bag of",
+   "de": "eine Tüte",
+   "example": "We bought [a bag of] potatoes."
+  },
+  {
+   "en": "a carton of",
+   "de": "ein Karton (z. B. Saft, Milch)",
+   "example": "There's [a carton of] orange juice in the fridge."
+  },
+  {
+   "en": "a bunch of",
+   "de": "ein Bund, eine Staude",
+   "example": "He bought [a bunch of] bananas."
+  },
+  {
+   "en": "a few",
+   "de": "ein paar, einige (zählbar)",
+   "example": "I only need [a few] tomatoes – three or four."
+  },
+  {
+   "en": "a little",
+   "de": "ein wenig, ein bisschen",
+   "example": "Just [a little] milk in my tea, please."
+  },
+  {
+   "en": "a lot of",
+   "de": "viel(e)",
+   "example": "There are [a lot of] people in the supermarket today."
+  },
+  {
+   "en": "enough",
+   "de": "genug",
+   "example": "I haven't got [enough] money for both."
+  },
+  {
+   "en": "half a",
+   "de": "ein halbes, eine halbe",
+   "example": "Can I have [half a] loaf, please? A whole one is too much."
+  },
+  {
+   "en": "flour",
+   "de": "Mehl",
+   "example": "You need [flour], eggs and milk for pancakes."
+  },
+  {
+   "en": "cash",
+   "de": "Bargeld",
+   "example": "Can I pay by card? I haven't got any [cash]."
+  },
+  {
+   "en": "supermarket",
+   "de": "Supermarkt",
+   "example": "We do our weekly shopping at the [supermarket]."
   }
  ]
 }

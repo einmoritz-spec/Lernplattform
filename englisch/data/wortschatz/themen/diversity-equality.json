@@ -63,9 +63,9 @@
    "example": "The [majority] of voters supported the plan."
   },
   {
-   "en": "role model",
-   "de": "Vorbild",
-   "example": "She is a [role model] for young female scientists."
+   "en": "ally",
+   "de": "Verbündete(r)",
+   "example": "You can be an [ally] by speaking up when someone is insulted."
   },
   {
    "en": "representation",
@@ -103,9 +103,9 @@
    "example": "The project aims to [empower] young girls."
   },
   {
-   "en": "to promote",
-   "de": "fördern",
-   "example": "The government wants to [promote] women in science."
+   "en": "to advance",
+   "de": "voranbringen",
+   "example": "The network works to [advance] the careers of women in engineering."
   },
   {
    "en": "to challenge",
@@ -113,14 +113,14 @@
    "example": "It is important to [challenge] old stereotypes."
   },
   {
-   "en": "fair",
-   "de": "gerecht, fair",
-   "example": "Is it [fair] that two people earn different amounts for the same work?"
+   "en": "equitable",
+   "de": "ausgewogen und gerecht",
+   "example": "We need an [equitable] system that gives extra help to those who need it."
   },
   {
-   "en": "unfair",
-   "de": "ungerecht",
-   "example": "The decision felt [unfair] to many employees."
+   "en": "biased against",
+   "de": "voreingenommen gegenüber",
+   "example": "The judges seemed [biased against] the younger competitors."
   },
   {
    "en": "tolerance",
@@ -128,14 +128,14 @@
    "example": "[Tolerance] means accepting people who are different."
   },
   {
-   "en": "to respect",
-   "de": "respektieren, achten",
-   "example": "We should [respect] each other's opinions."
+   "en": "to value",
+   "de": "wertschätzen",
+   "example": "A good team learns to [value] different points of view."
   },
   {
-   "en": "identity",
-   "de": "Identität",
-   "example": "Language is an important part of cultural [identity]."
+   "en": "sexual orientation",
+   "de": "sexuelle Orientierung",
+   "example": "Nobody should be treated differently because of their [sexual orientation]."
   },
   {
    "en": "non-binary",
@@ -168,14 +168,54 @@
    "example": "They [fight for] equal rights."
   },
   {
-   "en": "rights",
-   "de": "Rechte",
-   "example": "Human [rights] apply to everybody."
+   "en": "to marginalise",
+   "de": "an den Rand drängen",
+   "example": "Laws like these [marginalise] people who are already poor."
   },
   {
-   "en": "to belong",
-   "de": "dazugehören",
-   "example": "Everybody should feel that they [belong] in class."
+   "en": "to ostracise",
+   "de": "ächten, ausgrenzen",
+   "example": "His classmates began to [ostracise] him after he reported the bullying."
+  },
+  {
+   "en": "to shed light on",
+   "de": "Licht werfen auf",
+   "example": "The new report aims to [shed light on] everyday racism."
+  },
+  {
+   "en": "to speak out against",
+   "de": "sich öffentlich aussprechen gegen",
+   "example": "Famous athletes often [speak out against] hatred."
+  },
+  {
+   "en": "to stigmatise",
+   "de": "brandmarken",
+   "example": "We should not [stigmatise] people who receive benefits."
+  },
+  {
+   "en": "to exclude",
+   "de": "ausschließen",
+   "example": "The club's rules used to [exclude] women."
+  },
+  {
+   "en": "to integrate",
+   "de": "eingliedern",
+   "example": "The school helps newcomers to [integrate] quickly."
+  },
+  {
+   "en": "privilege",
+   "de": "Vorrecht, Privileg",
+   "example": "Going to university was once the [privilege] of a few."
+  },
+  {
+   "en": "bigotry",
+   "de": "engstirnige Intoleranz",
+   "example": "The speech was full of [bigotry] towards foreigners."
+  },
+  {
+   "en": "affirmative action",
+   "de": "gezielte Förderung Benachteiligter",
+   "example": "Universities have argued about [affirmative action] for decades."
   }
  ]
 }

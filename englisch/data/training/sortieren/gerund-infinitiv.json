@@ -1,42 +1,278 @@
 {
-  "title": "Gerund oder Infinitiv?",
-  "type": "sort",
-  "sets": [
+ "title": "Gerund oder Infinitiv?",
+ "type": "sort",
+ "sets": [
+  {
+   "title": "Gerund oder Infinitiv? — Grundverben",
+   "categories": [
+    "+ -ing (Gerund)",
+    "+ to (Infinitiv)"
+   ],
+   "items": [
     {
-      "title": "Gerund oder Infinitiv? — Grundverben",
-      "categories": ["+ -ing (Gerund)", "+ to (Infinitiv)"],
-      "items": [
-        {"text": "enjoy", "cat": 0},
-        {"text": "avoid", "cat": 0},
-        {"text": "finish", "cat": 0},
-        {"text": "suggest", "cat": 0},
-        {"text": "decide", "cat": 1},
-        {"text": "want", "cat": 1},
-        {"text": "hope", "cat": 1},
-        {"text": "plan", "cat": 1},
-        {"text": "practise", "cat": 0},
-        {"text": "mind", "cat": 0},
-        {"text": "promise", "cat": 1},
-        {"text": "offer", "cat": 1}
-      ]
+     "text": "enjoy",
+     "cat": 0
     },
     {
-      "title": "Gerund, Infinitiv oder beides?",
-      "categories": ["+ -ing", "+ to", "beides — mit anderer Bedeutung"],
-      "items": [
-        {"text": "admit", "cat": 0},
-        {"text": "consider", "cat": 0},
-        {"text": "risk", "cat": 0},
-        {"text": "can't help", "cat": 0},
-        {"text": "afford", "cat": 1},
-        {"text": "refuse", "cat": 1},
-        {"text": "manage", "cat": 1},
-        {"text": "seem", "cat": 1},
-        {"text": "stop", "cat": 2},
-        {"text": "remember", "cat": 2},
-        {"text": "try", "cat": 2},
-        {"text": "forget", "cat": 2}
-      ]
+     "text": "avoid",
+     "cat": 0
+    },
+    {
+     "text": "finish",
+     "cat": 0
+    },
+    {
+     "text": "suggest",
+     "cat": 0
+    },
+    {
+     "text": "decide",
+     "cat": 1
+    },
+    {
+     "text": "want",
+     "cat": 1
+    },
+    {
+     "text": "hope",
+     "cat": 1
+    },
+    {
+     "text": "plan",
+     "cat": 1
+    },
+    {
+     "text": "practise",
+     "cat": 0
+    },
+    {
+     "text": "mind",
+     "cat": 0
+    },
+    {
+     "text": "promise",
+     "cat": 1
+    },
+    {
+     "text": "offer",
+     "cat": 1
     }
-  ]
+   ]
+  },
+  {
+   "title": "Gerund, Infinitiv oder beides?",
+   "categories": [
+    "+ -ing",
+    "+ to",
+    "beides — mit anderer Bedeutung"
+   ],
+   "items": [
+    {
+     "text": "admit",
+     "cat": 0
+    },
+    {
+     "text": "consider",
+     "cat": 0
+    },
+    {
+     "text": "risk",
+     "cat": 0
+    },
+    {
+     "text": "can't help",
+     "cat": 0
+    },
+    {
+     "text": "afford",
+     "cat": 1
+    },
+    {
+     "text": "refuse",
+     "cat": 1
+    },
+    {
+     "text": "manage",
+     "cat": 1
+    },
+    {
+     "text": "seem",
+     "cat": 1
+    },
+    {
+     "text": "stop",
+     "cat": 2
+    },
+    {
+     "text": "remember",
+     "cat": 2
+    },
+    {
+     "text": "try",
+     "cat": 2
+    },
+    {
+     "text": "forget",
+     "cat": 2
+    }
+   ]
+  },
+  {
+   "title": "Verb + Person + Infinitiv?",
+   "categories": [
+    "+ -ing",
+    "+ Person + to",
+    "+ Person + Grundform"
+   ],
+   "items": [
+    {
+     "text": "remind",
+     "cat": 1
+    },
+    {
+     "text": "let",
+     "cat": 2
+    },
+    {
+     "text": "give up",
+     "cat": 0
+    },
+    {
+     "text": "imagine",
+     "cat": 0
+    },
+    {
+     "text": "ask",
+     "cat": 1
+    },
+    {
+     "text": "make",
+     "cat": 2
+    },
+    {
+     "text": "expect",
+     "cat": 1
+    },
+    {
+     "text": "keep",
+     "cat": 0
+    },
+    {
+     "text": "tell",
+     "cat": 1
+    }
+   ]
+  },
+  {
+   "title": "Nach welcher Wendung?",
+   "categories": [
+    "+ -ing",
+    "+ to"
+   ],
+   "items": [
+    {
+     "text": "would like",
+     "cat": 1
+    },
+    {
+     "text": "be interested in",
+     "cat": 0
+    },
+    {
+     "text": "be ready",
+     "cat": 1
+    },
+    {
+     "text": "instead of",
+     "cat": 0
+    },
+    {
+     "text": "be about",
+     "cat": 1
+    },
+    {
+     "text": "be good at",
+     "cat": 0
+    },
+    {
+     "text": "be used to",
+     "cat": 0
+    },
+    {
+     "text": "it's no use",
+     "cat": 0
+    },
+    {
+     "text": "be able",
+     "cat": 1
+    },
+    {
+     "text": "look forward to",
+     "cat": 0
+    },
+    {
+     "text": "can't wait",
+     "cat": 1
+    }
+   ]
+  },
+  {
+   "title": "Oberstufe: Schwierige Fälle",
+   "categories": [
+    "+ -ing",
+    "+ to",
+    "+ -ing oder to, fast ohne Unterschied"
+   ],
+   "items": [
+    {
+     "text": "tend",
+     "cat": 1
+    },
+    {
+     "text": "postpone",
+     "cat": 0
+    },
+    {
+     "text": "deny",
+     "cat": 0
+    },
+    {
+     "text": "start",
+     "cat": 2
+    },
+    {
+     "text": "miss",
+     "cat": 0
+    },
+    {
+     "text": "intend",
+     "cat": 2
+    },
+    {
+     "text": "fancy",
+     "cat": 0
+    },
+    {
+     "text": "threaten",
+     "cat": 1
+    },
+    {
+     "text": "continue",
+     "cat": 2
+    },
+    {
+     "text": "begin",
+     "cat": 2
+    },
+    {
+     "text": "fail",
+     "cat": 1
+    },
+    {
+     "text": "pretend",
+     "cat": 1
+    }
+   ]
+  }
+ ]
 }

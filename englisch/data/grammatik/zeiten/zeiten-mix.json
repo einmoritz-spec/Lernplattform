@@ -16,10 +16,12 @@
       "visited"
      ],
      [
-      "am writing"
+      "am writing",
+      "'m writing"
      ],
      [
-      "have never seen"
+      "have never seen",
+      "'ve never seen"
      ]
     ]
    },
@@ -59,7 +61,9 @@
      ],
      [
       "will watch",
-      "'ll watch"
+      "'ll watch",
+      "are going to watch",
+      "'re going to watch"
      ]
     ]
    }
@@ -76,7 +80,9 @@
       "chose"
      ],
      [
-      "are going to present"
+      "are going to present",
+      "will present",
+      "are presenting"
      ]
     ]
    },
@@ -103,7 +109,11 @@
      ],
      [
       "is going to fly",
-      "'s going to fly"
+      "'s going to fly",
+      "is flying",
+      "'s flying",
+      "will fly",
+      "'ll fly"
      ]
     ]
    },
@@ -129,7 +139,9 @@
      ],
      [
       "will become",
-      "'ll become"
+      "'ll become",
+      "are going to become",
+      "'re going to become"
      ]
     ]
    }
@@ -140,13 +152,20 @@
     "text": "I ___ (never / do) a project like this before. Right now, I ___ (write) the final chapter, and by next week I ___ (finish) everything. Two months ago, I ___ (not / know) anything about this topic!",
     "blanks": [
      [
-      "have never done"
+      "have never done",
+      "'ve never done"
      ],
      [
-      "am writing"
+      "am writing",
+      "'m writing"
      ],
      [
-      "am going to finish"
+      "will have finished",
+      "'ll have finished",
+      "am going to finish",
+      "'m going to finish",
+      "will finish",
+      "'ll finish"
      ],
      [
       "didn't know"
@@ -175,13 +194,17 @@
      ],
      [
       "are taking",
-      "'re taking"
+      "'re taking",
+      "are going to take",
+      "'re going to take",
+      "will take",
+      "'ll take"
      ]
     ]
    },
    {
     "title": "Climate change",
-    "text": "The earth ___ (get) warmer. Since 1900, temperatures ___ (rise) by about one degree. Scientists ___ (believe) that humans ___ (cause) most of this warming. In the past, people ___ (not / know) about the problem. If we don't act now, the situation ___ (get) worse.",
+    "text": "The earth ___ (get) warmer. Since 1900, temperatures ___ (rise) by more than one degree. Scientists ___ (believe) that humans ___ (cause) most of this warming. In the past, people ___ (not / know) about the problem. If we don't act now, the situation ___ (get) worse.",
     "blanks": [
      [
       "is getting"
@@ -193,7 +216,8 @@
       "believe"
      ],
      [
-      "have caused"
+      "have caused",
+      "are causing"
      ],
      [
       "didn't know",
@@ -202,6 +226,53 @@
      [
       "will get",
       "'ll get"
+     ]
+    ]
+   }
+  ],
+  "profi": [
+   {
+    "title": "A night on the night train",
+    "text": "I ___ (write) this on the night train to Vienna, somewhere between two stations whose names I ___ (already / forget). We ___ (travel) for six hours now and my neighbour ___ (not / stop) talking yet. Before we ___ (set off), he ___ (tell) me that he ___ (never / leave) his village until last year; since then he ___ (visit) eleven countries. By the time we ___ (reach) Austria, I expect I ___ (hear) about every single one.",
+    "blanks": [
+     [
+      "am writing",
+      "'m writing"
+     ],
+     [
+      "have already forgotten",
+      "'ve already forgotten"
+     ],
+     [
+      "have been travelling",
+      "'ve been travelling",
+      "have travelled"
+     ],
+     [
+      "hasn't stopped",
+      "has not stopped"
+     ],
+     [
+      "set off",
+      "had set off"
+     ],
+     [
+      "told"
+     ],
+     [
+      "had never left",
+      "'d never left"
+     ],
+     [
+      "has visited",
+      "'s visited"
+     ],
+     [
+      "reach"
+     ],
+     [
+      "will have heard",
+      "'ll have heard"
      ]
     ]
    }
@@ -269,9 +340,10 @@
      ]
     },
     {
-     "sentence": "I ___ (meet) my friends tomorrow. (going to)",
+     "sentence": "Our team ___ (play) a friendly match on Saturday. (going to)",
      "answers": [
-      "am going to meet"
+      "is going to play",
+      "'s going to play"
      ]
     },
     {
@@ -281,24 +353,25 @@
      ]
     },
     {
-     "sentence": "My grandparents ___ (not / have) a car.",
+     "sentence": "My uncle ___ (not / eat) fish.",
      "answers": [
-      "don't have",
-      "do not have"
+      "doesn't eat",
+      "does not eat"
      ]
     }
    ],
    [
     {
-     "sentence": "They ___ (play) tennis every Friday.",
+     "sentence": "The museum ___ (open) at nine every morning.",
      "answers": [
-      "play"
+      "opens"
      ]
     },
     {
-     "sentence": "Listen! Somebody ___ (knock) at the door.",
+     "sentence": "Shh! The twins ___ (sleep).",
      "answers": [
-      "is knocking"
+      "are sleeping",
+      "'re sleeping"
      ]
     },
     {
@@ -314,9 +387,10 @@
      ]
     },
     {
-     "sentence": "She ___ (never / try) Indian food.",
+     "sentence": "We ___ (just / paint) the kitchen. Don't touch the walls!",
      "answers": [
-      "has never tried"
+      "have just painted",
+      "'ve just painted"
      ]
     },
     {
@@ -329,16 +403,16 @@
    ],
    [
     {
-     "sentence": "Every day she ___ (walk) to school.",
+     "sentence": "My cat ___ (sleep) for about sixteen hours a day.",
      "answers": [
-      "walks"
+      "sleeps"
      ]
     },
     {
-     "sentence": "Right now she ___ (walk) to school.",
+     "sentence": "Be quiet, please. Dad ___ (work) from home today.",
      "answers": [
-      "is walking",
-      "'s walking"
+      "is working",
+      "'s working"
      ]
     },
     {
@@ -374,9 +448,9 @@
    ],
    [
     {
-     "sentence": "Yesterday I ___ (go) to the dentist.",
+     "sentence": "We ___ (see) a hedgehog in our garden last night.",
      "answers": [
-      "went"
+      "saw"
      ]
     },
     {
@@ -386,10 +460,10 @@
      ]
     },
     {
-     "sentence": "She ___ (not / come) to school last Monday.",
+     "sentence": "She ___ (not / wear) her helmet on the way home.",
      "answers": [
-      "didn't come",
-      "did not come"
+      "didn't wear",
+      "did not wear"
      ]
     },
     {
@@ -466,27 +540,32 @@
   "mittel": [
    [
     {
-     "sentence": "We ___ (play) tennis every Saturday.",
+     "sentence": "The Earth ___ (go) round the Sun.",
      "answers": [
-      "play"
+      "goes"
      ]
     },
     {
-     "sentence": "At the moment, I ___ (do) my homework.",
+     "sentence": "Sorry, I can't talk. I ___ (look after) my little brother.",
      "answers": [
-      "am doing"
+      "am looking after",
+      "'m looking after"
      ]
     },
     {
-     "sentence": "She ___ (never / try) Thai food before.",
+     "sentence": "We ___ (not / hear) from our exchange partner yet.",
      "answers": [
-      "has never tried"
+      "haven't heard",
+      "have not heard"
      ]
     },
     {
-     "sentence": "Careful, that vase ___ (fall)!",
+     "sentence": "Lena has been practising all week. She ___ (sing) in the concert on Friday. It's all arranged.",
      "answers": [
-      "is going to fall"
+      "is singing",
+      "'s singing",
+      "is going to sing",
+      "'s going to sing"
      ]
     },
     {
@@ -499,15 +578,15 @@
    ],
    [
     {
-     "sentence": "We ___ (go) swimming every summer.",
+     "sentence": "My aunt often ___ (bring) us cake on Sundays.",
      "answers": [
-      "go"
+      "brings"
      ]
     },
     {
-     "sentence": "At the moment, he ___ (write) an email.",
+     "sentence": "These days more and more people ___ (work) from home.",
      "answers": [
-      "is writing"
+      "are working"
      ]
     },
     {
@@ -517,15 +596,21 @@
      ]
     },
     {
-     "sentence": "He ___ (never / see) a whale before.",
-     "answers": [
-      "has never seen"
+     "sentence": "___ you ___ (see) that flash of lightning a moment ago?",
+     "blanks": [
+      [
+       "Did"
+      ],
+      [
+       "see"
+      ]
      ]
     },
     {
-     "sentence": "Careful, the glass ___ (break)!",
+     "sentence": "Careful! You've put the glass right on the edge. It ___ (fall).",
      "answers": [
-      "is going to break"
+      "is going to fall",
+      "'s going to fall"
      ]
     },
     {
@@ -556,9 +641,10 @@
      ]
     },
     {
-     "sentence": "Watch out, you ___ (drop) that plate!",
+     "sentence": "That boat is full of water. It ___ (sink)!",
      "answers": [
-      "are going to drop"
+      "is going to sink",
+      "'s going to sink"
      ]
     },
     {
@@ -584,9 +670,10 @@
      ]
     },
     {
-     "sentence": "At the moment my brother ___ (revise) for a test.",
+     "sentence": "Don't turn it off – I ___ (listen) to that song!",
      "answers": [
-      "is revising"
+      "am listening",
+      "'m listening"
      ]
     },
     {
@@ -605,7 +692,9 @@
      "sentence": "Tomorrow it ___ (probably / snow).",
      "answers": [
       "will probably snow",
-      "'ll probably snow"
+      "'ll probably snow",
+      "is probably going to snow",
+      "probably will snow"
      ]
     }
    ],
@@ -679,7 +768,7 @@
    ],
    [
     {
-     "sentence": "She ___ (not / eat) meat. (nie)",
+     "sentence": "My grandma ___ (not / eat) meat. She never has.",
      "answers": [
       "doesn't eat",
       "does not eat"
@@ -716,10 +805,12 @@
      ]
     },
     {
-     "sentence": "It ___ (not / be) easy tomorrow.",
+     "sentence": "It ___ (not / be) easy to find a parking space tomorrow.",
      "answers": [
       "won't be",
-      "will not be"
+      "will not be",
+      "isn't going to be",
+      "is not going to be"
      ]
     }
    ]
@@ -733,11 +824,14 @@
      ]
     },
     {
-     "sentence": "Next year, my sister ___ (study) French at university.",
+     "sentence": "My sister has got a place at university. She ___ (study) French from October.",
      "answers": [
       "is going to study",
+      "'s going to study",
       "will study",
-      "is studying"
+      "will be studying",
+      "is studying",
+      "'s studying"
      ]
     },
     {
@@ -763,23 +857,24 @@
    ],
    [
     {
-     "sentence": "By the time we arrived, the concert ___ (already / start).",
+     "sentence": "The streets were white when I woke up because it ___ (snow) during the night.",
      "answers": [
-      "had already started"
+      "had snowed"
      ]
     },
     {
-     "sentence": "Yesterday, while I ___ (cook), the phone rang.",
+     "sentence": "I ___ (chop) onions when I cut my finger.",
      "answers": [
-      "was cooking"
+      "was chopping"
      ]
     },
     {
-     "sentence": "Next month, my brother ___ (start) a new job.",
+     "sentence": "I'm afraid Mr Lee can't see you at three. He ___ (teach) then.",
      "answers": [
-      "is going to start",
-      "will start",
-      "is starting"
+      "will be teaching",
+      "'ll be teaching",
+      "is teaching",
+      "'s teaching"
      ]
     },
     {
@@ -789,32 +884,42 @@
      ]
     },
     {
-     "sentence": "By the time we got there, the film ___ (already / start).",
-     "answers": [
-      "had already started"
+     "sentence": "How many times ___ you ___ (move) house so far?",
+     "blanks": [
+      [
+       "have"
+      ],
+      [
+       "moved"
+      ]
      ]
     }
    ],
    [
     {
-     "sentence": "Yesterday, while he ___ (drive) home, he saw an accident.",
+     "sentence": "The driver ___ (not / notice) the red light because he was looking at his phone.",
      "answers": [
-      "was driving"
+      "didn't notice",
+      "did not notice"
      ]
     },
     {
-     "sentence": "Next year, she ___ (move) abroad.",
+     "sentence": "Next spring, the city ___ (build) a new cycle path. The money has already been set aside.",
      "answers": [
-      "is going to move",
-      "will move",
-      "is moving"
+      "is going to build",
+      "'s going to build",
+      "will build",
+      "'ll build",
+      "is building",
+      "'s building",
+      "will be building"
      ]
     },
     {
-     "sentence": "I'm sure things ___ (change) for the better.",
+     "sentence": "This is the third time this week that you ___ (forget) your PE kit!",
      "answers": [
-      "will change",
-      "are going to change"
+      "have forgotten",
+      "'ve forgotten"
      ]
     },
     {
@@ -824,9 +929,12 @@
      ]
     },
     {
-     "sentence": "By the time the guests arrived, we ___ (already / finish) cooking.",
+     "sentence": "By the end of this month, we ___ (live) here for exactly a year.",
      "answers": [
-      "had already finished"
+      "will have lived",
+      "'ll have lived",
+      "will have been living",
+      "'ll have been living"
      ]
     }
    ],
@@ -878,9 +986,9 @@
    ],
    [
     {
-     "sentence": "When we arrived, the film ___ (already / start).",
+     "sentence": "When we got to the station, the last train ___ (already / go).",
      "answers": [
-      "had already started"
+      "had already gone"
      ]
     },
     {
@@ -972,16 +1080,20 @@
   "profi": [
    [
     {
-     "sentence": "I ___ (live) in Berlin since 2020, but before that I ___ (live) in Hamburg for six years.",
+     "sentence": "The café ___ (be) shut since the fire, and nobody ___ (know) when it ___ (reopen).",
      "blanks": [
       [
-       "have lived",
-       "have been living",
-       "'ve lived",
-       "'ve been living"
+       "has been",
+       "'s been"
       ],
       [
-       "lived"
+       "knows"
+      ],
+      [
+       "will reopen",
+       "'ll reopen",
+       "is going to reopen",
+       "is reopening"
       ]
      ]
     },
@@ -1036,14 +1148,21 @@
    ],
    [
     {
-     "sentence": "I ___ (know) Tom for years – we ___ (meet) at primary school.",
+     "sentence": "I ___ (not / realise) how much I ___ (miss) the sea until I ___ (see) it again last week.",
      "blanks": [
       [
-       "have known",
-       "'ve known"
+       "didn't realise",
+       "did not realise",
+       "hadn't realised",
+       "had not realised"
       ],
       [
-       "met"
+       "had missed",
+       "had been missing",
+       "missed"
+      ],
+      [
+       "saw"
       ]
      ]
     },
@@ -1059,13 +1178,17 @@
      ]
     },
     {
-     "sentence": "When I ___ (get) to the station, the train ___ (already / leave).",
+     "sentence": "Once the builders ___ (finish), we ___ (finally / be able to) use our own kitchen again.",
      "blanks": [
       [
-       "got"
+       "have finished",
+       "'ve finished",
+       "finish"
       ],
       [
-       "had already left"
+       "will finally be able to",
+       "'ll finally be able to",
+       "are finally going to be able to"
       ]
      ]
     },
@@ -1082,14 +1205,15 @@
      ]
     },
     {
-     "sentence": "He usually ___ (cycle) to work, but this week he ___ (take) the bus.",
+     "sentence": "The witness said she ___ (never / see) the man before, although he ___ (live) next door for months.",
      "blanks": [
       [
-       "cycles"
+       "had never seen",
+       "'d never seen"
       ],
       [
-       "is taking",
-       "'s taking"
+       "had been living",
+       "had lived"
       ]
      ]
     }
@@ -1099,7 +1223,9 @@
      "sentence": "By the time you ___ (read) this, I ___ (leave).",
      "blanks": [
       [
-       "read"
+       "read",
+       "have read",
+       "'ve read"
       ],
       [
        "will have left",
@@ -1111,7 +1237,8 @@
      "sentence": "She ___ (study) for hours when her friend finally ___ (call).",
      "blanks": [
       [
-       "had been studying"
+       "had been studying",
+       "had studied"
       ],
       [
        "called"
@@ -1146,7 +1273,9 @@
       ],
       [
        "will miss",
-       "'ll miss"
+       "'ll miss",
+       "are going to miss",
+       "'re going to miss"
       ]
      ]
     }
@@ -1189,60 +1318,74 @@
    "title": "Runde 1",
    "items": [
     {
-     "question": "Every day, she ___ to school.",
-     "options": [
-      "walk",
-      "walks"
-     ],
-     "correctIndex": 1
-    },
-    {
-     "question": "Right now, they ___ football.",
-     "options": [
-      "play",
-      "are playing"
-     ],
-     "correctIndex": 1
-    },
-    {
-     "question": "Yesterday, we ___ to the cinema.",
+     "question": "My father ___ to work by bike.",
      "options": [
       "go",
-      "went"
+      "goes",
+      "going",
+      "is go"
      ],
      "correctIndex": 1
     },
     {
-     "question": "I ___ never been to Rome.",
+     "question": "Be careful! The floor is wet – I ___ it.",
      "options": [
-      "have",
-      "has"
+      "am cleaning",
+      "clean",
+      "cleans",
+      "cleaned"
      ],
      "correctIndex": 0
     },
     {
-     "question": "Tomorrow, I ___ visit my aunt. (schon geplant)",
+     "question": "Who ___ this window yesterday?",
      "options": [
-      "will",
-      "am going to"
+      "did break",
+      "broke",
+      "has broken",
+      "was break"
      ],
      "correctIndex": 1
     },
     {
-     "question": "Every morning, he ___ to work.",
+     "question": "Have you ___ your vegetables?",
      "options": [
-      "drive",
-      "drives"
+      "ate",
+      "eaten",
+      "eat",
+      "eating"
      ],
      "correctIndex": 1
     },
     {
-     "question": "Right now, we ___ dinner.",
+     "question": "We've got the tickets. We ___ the match on Sunday.",
      "options": [
-      "cook",
-      "are cooking"
+      "watch",
+      "watched",
+      "are going to watch",
+      "have watched"
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "Where ___ your penguin project? – In my room.",
+     "options": [
+      "is you keep",
+      "do you keep",
+      "are you keep",
+      "keep you"
      ],
      "correctIndex": 1
+    },
+    {
+     "question": "I ___ understand this word. Can you help me?",
+     "options": [
+      "don't",
+      "am not",
+      "haven't",
+      "won't to"
+     ],
+     "correctIndex": 0
     }
    ]
   },
@@ -1250,60 +1393,74 @@
    "title": "Runde 2",
    "items": [
     {
-     "question": "Last night, she ___ a great film.",
+     "question": "She ___ a great film on Netflix last night.",
      "options": [
-      "watch",
-      "watched"
+      "has watched",
+      "watched",
+      "watches",
+      "was watch"
      ],
      "correctIndex": 1
     },
     {
-     "question": "I ___ already finished my homework.",
+     "question": "How long ___ your best friend?",
      "options": [
-      "have",
-      "has"
-     ],
-     "correctIndex": 0
-    },
-    {
-     "question": "Next week, they ___ visit us. (schon geplant)",
-     "options": [
-      "will",
-      "are going to"
+      "do you know",
+      "have you known",
+      "are you knowing",
+      "did you knew"
      ],
      "correctIndex": 1
     },
     {
-     "question": "At the moment, he ___ a letter.",
+     "question": "The baby ___ all night, so we're exhausted.",
      "options": [
-      "writes",
-      "is writing"
+      "cries",
+      "has been crying",
+      "is cry",
+      "had cry"
      ],
      "correctIndex": 1
     },
     {
-     "question": "Two days ago, we ___ to the museum.",
+     "question": "At this time yesterday we ___ over the Alps.",
      "options": [
-      "go",
-      "went"
+      "flew",
+      "were flying",
+      "have flown",
+      "are flying"
      ],
      "correctIndex": 1
     },
     {
-     "question": "They ___ never been abroad.",
+     "question": "The castle was empty. Everybody ___.",
      "options": [
-      "have",
-      "has"
+      "left already",
+      "has already left",
+      "had already left",
+      "already leaves"
      ],
-     "correctIndex": 0
+     "correctIndex": 2
     },
     {
-     "question": "Tomorrow, she ___ start her new job. (schon geplant)",
+     "question": "Water ___ if the temperature falls below zero.",
      "options": [
-      "will",
-      "is going to"
+      "is freezing",
+      "freezes",
+      "froze",
+      "will to freeze"
      ],
      "correctIndex": 1
+    },
+    {
+     "question": "That ladder doesn't look safe. He ___ off!",
+     "options": [
+      "falls",
+      "fell",
+      "is going to fall",
+      "has fallen"
+     ],
+     "correctIndex": 2
     }
    ]
   },
@@ -1356,11 +1513,12 @@
      "correctIndex": 1
     },
     {
-     "question": "Look out! You ___ fall!",
+     "question": "Look out! You ___ into that lamp post!",
      "options": [
-      "will",
-      "are going to",
-      "are"
+      "will to walk",
+      "are going to walk",
+      "walked",
+      "walk"
      ],
      "correctIndex": 1
     }
@@ -1397,13 +1555,14 @@
      "correctIndex": 1
     },
     {
-     "question": "Have you finished ___?",
+     "question": "Have you done your homework ___?",
      "options": [
-      "already",
       "yet",
-      "just"
+      "ago",
+      "since",
+      "last"
      ],
-     "correctIndex": 1
+     "correctIndex": 0
     },
     {
      "question": "___ I was cooking, he set the table.",
@@ -1570,7 +1729,9 @@
      "task": "Past Progressive: I sleep. (at midnight yesterday)",
      "answers": [
       "I was sleeping at midnight yesterday.",
-      "At midnight yesterday I was sleeping."
+      "At midnight yesterday I was sleeping.",
+      "Yesterday at midnight I was sleeping.",
+      "I was sleeping yesterday at midnight."
      ]
     },
     {
@@ -1618,10 +1779,9 @@
      ]
     },
     {
-     "task": "Tomorrow I visit my grandma, I have already planned it.",
+     "task": "Do you can swim?",
      "answers": [
-      "Tomorrow I am going to visit my grandma, I have already planned it.",
-      "Tomorrow I'm visiting my grandma, I have already planned it."
+      "Can you swim?"
      ]
     }
    ]
@@ -1720,9 +1880,9 @@
      ]
     },
     {
-     "task": "I am knowing the answer.",
+     "task": "Did you saw the eclipse?",
      "answers": [
-      "I know the answer."
+      "Did you see the eclipse?"
      ]
     },
     {
@@ -1759,9 +1919,10 @@
      ]
     },
     {
-     "task": "When I arrived, she already left.",
+     "task": "Since we moved, I made lots of new friends.",
      "answers": [
-      "When I arrived, she had already left."
+      "Since we moved, I have made lots of new friends.",
+      "Since we moved, I've made lots of new friends."
      ]
     }
    ]

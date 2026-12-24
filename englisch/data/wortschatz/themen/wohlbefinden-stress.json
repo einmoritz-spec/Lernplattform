@@ -8,9 +8,9 @@
    "example": "Sport is good for your [well-being]."
   },
   {
-   "en": "stress",
-   "de": "Stress",
-   "example": "Exams cause a lot of [stress]."
+   "en": "tension",
+   "de": "Anspannung",
+   "example": "A short walk helps to release the [tension] in your body and mind."
   },
   {
    "en": "stressed out",
@@ -28,19 +28,19 @@
    "example": "How do you [cope with] stress?"
   },
   {
-   "en": "anxious",
-   "de": "ängstlich, besorgt",
-   "example": "She feels [anxious] before tests."
+   "en": "restless",
+   "de": "unruhig, rastlos",
+   "example": "The night before the trip I felt [restless] and couldn't sit still."
   },
   {
-   "en": "to relax",
-   "de": "sich entspannen",
-   "example": "Music helps me [relax]."
+   "en": "to unwind",
+   "de": "abschalten, zur Ruhe kommen",
+   "example": "After a long day, I like to [unwind] with a book."
   },
   {
-   "en": "to take a break",
-   "de": "eine Pause machen",
-   "example": "Remember to [take a break] every hour."
+   "en": "to slow down",
+   "de": "kürzertreten",
+   "example": "The doctor told him to [slow down] and work fewer hours."
   },
   {
    "en": "balance",
@@ -58,9 +58,9 @@
    "example": "It helps to [talk things through] with a friend."
   },
   {
-   "en": "support",
-   "de": "Unterstützung",
-   "example": "Ask for [support] if you need it."
+   "en": "therapy",
+   "de": "Therapie",
+   "example": "He has been having [therapy] to help him deal with his fear of crowds."
   },
   {
    "en": "counsellor",
@@ -68,19 +68,19 @@
    "example": "Our school has a [counsellor]."
   },
   {
-   "en": "self-esteem",
-   "de": "Selbstwertgefühl",
-   "example": "Bullying can damage your [self-esteem]."
+   "en": "self-worth",
+   "de": "Selbstachtung",
+   "example": "Your [self-worth] should not depend on your marks."
   },
   {
-   "en": "lonely",
-   "de": "einsam",
-   "example": "Many old people feel [lonely]."
+   "en": "isolated",
+   "de": "isoliert, abgeschnitten",
+   "example": "Without a bus service, many old people in villages feel [isolated]."
   },
   {
-   "en": "to be exhausted",
-   "de": "erschöpft sein",
-   "example": "After the exams I [was exhausted]."
+   "en": "to be worn out",
+   "de": "völlig fertig sein",
+   "example": "After three night shifts in a row, she must [be worn out]."
   },
   {
    "en": "mindfulness",
@@ -89,13 +89,13 @@
   },
   {
    "en": "routine",
-   "de": "Routine",
+   "de": "fester Tagesablauf",
    "example": "A good daily [routine] helps you sleep."
   },
   {
    "en": "to set goals",
    "de": "sich Ziele setzen",
-   "example": "It helps to [set small goals]."
+   "example": "It helps to [set goals] that you can actually reach."
   },
   {
    "en": "to motivate",
@@ -109,8 +109,8 @@
   },
   {
    "en": "burnout",
-   "de": "Burn-out",
-   "example": "Too much stress can lead to [burnout]."
+   "de": "Ausgebranntsein, Burn-out",
+   "example": "Too much stress over many months can lead to [burnout]."
   },
   {
    "en": "to open up",
@@ -124,8 +124,78 @@
   },
   {
    "en": "positive",
-   "de": "positiv",
-   "example": "Try to stay [positive]."
+   "de": "zuversichtlich, positiv",
+   "example": "Try to stay [positive], even if things go wrong."
+  },
+  {
+   "en": "workload",
+   "de": "Arbeitspensum",
+   "example": "The [workload] in the final year is much heavier than before."
+  },
+  {
+   "en": "to meet a deadline",
+   "de": "eine Frist einhalten",
+   "example": "I had to stay up late to [meet a deadline]."
+  },
+  {
+   "en": "to prioritise",
+   "de": "Prioritäten setzen",
+   "example": "If you have too much to do, you have to [prioritise]."
+  },
+  {
+   "en": "time management",
+   "de": "Zeitmanagement, Zeiteinteilung",
+   "example": "Good [time management] means you don't start revising the night before."
+  },
+  {
+   "en": "to take time out",
+   "de": "sich eine Auszeit nehmen",
+   "example": "Even busy people need to [take time out] for themselves."
+  },
+  {
+   "en": "to boost",
+   "de": "ankurbeln, steigern",
+   "example": "Regular exercise can [boost] your mood."
+  },
+  {
+   "en": "to seek help",
+   "de": "sich Hilfe suchen",
+   "example": "There is nothing shameful about deciding to [seek help]."
+  },
+  {
+   "en": "to suffer from",
+   "de": "leiden unter",
+   "example": "Many people [suffer from] headaches when they are tense."
+  },
+  {
+   "en": "insomnia",
+   "de": "Schlaflosigkeit",
+   "example": "Because of her [insomnia], she often lies awake until three."
+  },
+  {
+   "en": "frustrated",
+   "de": "frustriert",
+   "example": "He got [frustrated] because the program kept crashing."
+  },
+  {
+   "en": "content",
+   "de": "zufrieden",
+   "example": "She is perfectly [content] with her simple life."
+  },
+  {
+   "en": "to worry about",
+   "de": "sich Sorgen machen um",
+   "example": "Try not to [worry about] things you cannot change."
+  },
+  {
+   "en": "to feel up to",
+   "de": "sich in der Lage fühlen zu",
+   "example": "I don't [feel up to] going out tonight; I'm too tired."
+  },
+  {
+   "en": "peace of mind",
+   "de": "Seelenfrieden, innere Ruhe",
+   "example": "Knowing that the children are safe gives parents [peace of mind]."
   }
  ]
 }

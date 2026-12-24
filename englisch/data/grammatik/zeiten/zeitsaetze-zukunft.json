@@ -1,0 +1,1646 @@
+{
+ "id": "zeitsaetze-zukunft",
+ "title": "when, before, until – Zukunft in Zeitsätzen",
+ "grade": 8,
+ "explanation": "zeitsaetze-zukunft.html",
+ "gapTexts": {
+  "leicht": [
+   {
+    "title": "The Puppy Is Coming",
+    "text": "On Saturday we're getting a puppy! When he ___ (arrive), we ___ (show) him his basket. Before he ___ (go) to sleep, my sister will take him into the garden. I ___ (not / leave) him alone until he ___ (feel) at home.",
+    "blanks": [
+     [
+      "arrives"
+     ],
+     [
+      "will show",
+      "'ll show"
+     ],
+     [
+      "goes"
+     ],
+     [
+      "won't leave",
+      "will not leave"
+     ],
+     [
+      "feels",
+      "has felt"
+     ]
+    ]
+   },
+   {
+    "title": "After School",
+    "text": "I ___ (text) you as soon as I ___ (get) home. Before we ___ (meet), I ___ (have) something to eat. When I ___ (be) ready, I'll cycle to your house.",
+    "blanks": [
+     [
+      "will text",
+      "'ll text"
+     ],
+     [
+      "get",
+      "have got",
+      "'ve got"
+     ],
+     [
+      "meet"
+     ],
+     [
+      "will have",
+      "'ll have"
+     ],
+     [
+      "am",
+      "'m"
+     ]
+    ]
+   },
+   {
+    "title": "The Cake",
+    "text": "Mum says we can't eat the cake until Dad ___ (come) home. When he ___ (open) the door, we ___ (shout) “Happy birthday!” After we ___ (sing) for him, he ___ (cut) the cake.",
+    "blanks": [
+     [
+      "comes",
+      "has come"
+     ],
+     [
+      "opens"
+     ],
+     [
+      "will shout",
+      "'ll shout"
+     ],
+     [
+      "sing",
+      "have sung",
+      "'ve sung"
+     ],
+     [
+      "will cut",
+      "'ll cut"
+     ]
+    ]
+   }
+  ],
+  "mittel": [
+   {
+    "title": "Camping in Wales",
+    "text": "We ___ (put up) the tent as soon as we ___ (reach) the campsite. While Dad ___ (cook), Jess and I ___ (look for) wood. We ___ (not / light) a fire before the warden ___ (say) it's safe. If it ___ (rain), we'll play cards inside.",
+    "blanks": [
+     [
+      "will put up",
+      "'ll put up"
+     ],
+     [
+      "reach"
+     ],
+     [
+      "cooks",
+      "is cooking",
+      "'s cooking"
+     ],
+     [
+      "will look for",
+      "'ll look for"
+     ],
+     [
+      "won't light",
+      "will not light"
+     ],
+     [
+      "says",
+      "has said"
+     ],
+     [
+      "rains"
+     ]
+    ]
+   },
+   {
+    "title": "Moving House",
+    "text": "The removal van ___ (come) at eight. Before it ___ (arrive), we ___ (have to) pack the last boxes. When the men ___ (finish) loading, we'll drive to the new flat. I ___ (not / feel) at home there until my posters ___ (be) on the wall.",
+    "blanks": [
+     [
+      "comes",
+      "will come",
+      "'ll come",
+      "is coming"
+     ],
+     [
+      "arrives"
+     ],
+     [
+      "will have to",
+      "'ll have to"
+     ],
+     [
+      "finish",
+      "have finished",
+      "'ve finished"
+     ],
+     [
+      "won't feel",
+      "will not feel"
+     ],
+     [
+      "are"
+     ]
+    ]
+   },
+   {
+    "title": "Exam Week",
+    "text": "“___ you ___ (celebrate) when the exams ___ (be) over?” “Definitely! But until then I ___ (not / go) to any parties. As soon as I ___ (hand in) my last paper, I ___ (sleep) for a whole day.”",
+    "blanks": [
+     [
+      "Will",
+      "Are"
+     ],
+     [
+      "celebrate",
+      "going to celebrate"
+     ],
+     [
+      "are"
+     ],
+     [
+      "won't go",
+      "will not go",
+      "'m not going",
+      "am not going"
+     ],
+     [
+      "hand in",
+      "have handed in",
+      "'ve handed in"
+     ],
+     [
+      "will sleep",
+      "'ll sleep",
+      "am going to sleep",
+      "'m going to sleep"
+     ]
+    ]
+   }
+  ],
+  "schwer": [
+   {
+    "title": "The Space Probe",
+    "text": "The probe ___ (reach) the asteroid next spring. When it ___ (get) there, it ___ (take) thousands of photos. It won't land until scientists ___ (find) a flat spot. After it ___ (collect) a sample, it ___ (begin) the long journey home. By the time it ___ (return), some of the team will have retired.",
+    "blanks": [
+     [
+      "will reach",
+      "'ll reach"
+     ],
+     [
+      "gets"
+     ],
+     [
+      "will take",
+      "'ll take"
+     ],
+     [
+      "find",
+      "have found"
+     ],
+     [
+      "collects",
+      "has collected"
+     ],
+     [
+      "will begin",
+      "'ll begin"
+     ],
+     [
+      "returns"
+     ]
+    ]
+   },
+   {
+    "title": "A Letter to Myself",
+    "text": "Dear future me, when you ___ (read) this, you will probably have left school. I hope you ___ (still / play) the guitar. Before you ___ (throw) this letter away, remember how much you wanted to see Japan. As long as you ___ (not / give up), I'm sure you'll get there. When ___ you ___ (go)? I can't wait to find out!",
+    "blanks": [
+     [
+      "read"
+     ],
+     [
+      "will still play",
+      "'ll still play",
+      "are still playing",
+      "'re still playing",
+      "still play"
+     ],
+     [
+      "throw"
+     ],
+     [
+      "don't give up",
+      "do not give up",
+      "haven't given up",
+      "have not given up"
+     ],
+     [
+      "will",
+      "are"
+     ],
+     [
+      "go",
+      "going to go"
+     ]
+    ]
+   },
+   {
+    "title": "Storm Warning",
+    "text": "The ferry company says nobody ___ (sail) until the storm ___ (pass). As soon as the wind ___ (drop), they ___ (check) the boats. Passengers will get a message when the first ferry ___ (be) ready. If you ___ (not / want) to wait, you can get your money back.",
+    "blanks": [
+     [
+      "will sail",
+      "'ll sail"
+     ],
+     [
+      "passes",
+      "has passed"
+     ],
+     [
+      "drops",
+      "has dropped"
+     ],
+     [
+      "will check",
+      "'ll check"
+     ],
+     [
+      "is",
+      "'s"
+     ],
+     [
+      "don't want",
+      "do not want"
+     ]
+    ]
+   }
+  ],
+  "profi": [
+   {
+    "title": "The School Garden",
+    "text": "Our class ___ (plant) the new garden once the frost ___ (be) over. We don't know yet when that ___ (be). Until the soil ___ (warm up), the seedlings ___ (stay) indoors. We'll water them every day while we ___ (wait). By the time the holidays ___ (begin), we ___ (pick) the first strawberries.",
+    "blanks": [
+     [
+      "will plant",
+      "'ll plant",
+      "is going to plant"
+     ],
+     [
+      "is",
+      "has been"
+     ],
+     [
+      "will be",
+      "'ll be"
+     ],
+     [
+      "warms up",
+      "has warmed up"
+     ],
+     [
+      "will stay",
+      "'ll stay"
+     ],
+     [
+      "wait",
+      "are waiting",
+      "'re waiting"
+     ],
+     [
+      "begin"
+     ],
+     [
+      "will have picked",
+      "'ll have picked"
+     ]
+    ]
+   }
+  ]
+ },
+ "exercises": {
+  "leicht": [
+   [
+    {
+     "sentence": "I'll ring you when the train ___ (stop) in Halle.",
+     "answers": [
+      "stops"
+     ]
+    },
+    {
+     "sentence": "When Grandma ___ (visit) us, we'll make waffles.",
+     "answers": [
+      "visits"
+     ]
+    },
+    {
+     "sentence": "We'll go swimming when the weather ___ (get) warmer.",
+     "answers": [
+      "gets"
+     ]
+    },
+    {
+     "sentence": "When I ___ (be) sixteen, I'll get a summer job.",
+     "answers": [
+      "am",
+      "'m"
+     ]
+    },
+    {
+     "sentence": "She'll wave when she ___ (see) us.",
+     "answers": [
+      "sees"
+     ]
+    },
+    {
+     "sentence": "When the lights ___ (turn) green, we can cross.",
+     "answers": [
+      "turn"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "Wash your hands before you ___ (touch) the food.",
+     "answers": [
+      "touch"
+     ]
+    },
+    {
+     "sentence": "I'll feed the horses before I ___ (have) breakfast.",
+     "answers": [
+      "have"
+     ]
+    },
+    {
+     "sentence": "After the match ___ (end), we'll get chips.",
+     "answers": [
+      "ends",
+      "has ended"
+     ]
+    },
+    {
+     "sentence": "Before the guests ___ (come), Dad will tidy the hall.",
+     "answers": [
+      "come"
+     ]
+    },
+    {
+     "sentence": "We'll watch the film after my brother ___ (go) to bed.",
+     "answers": [
+      "goes",
+      "has gone"
+     ]
+    },
+    {
+     "sentence": "Lock the shed before you ___ (leave).",
+     "answers": [
+      "leave"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "When the bus comes, I ___ (get on) first.",
+     "answers": [
+      "will get on",
+      "'ll get on"
+     ]
+    },
+    {
+     "sentence": "As soon as it gets dark, we ___ (switch on) the fairy lights.",
+     "answers": [
+      "will switch on",
+      "'ll switch on"
+     ]
+    },
+    {
+     "sentence": "Before she flies to Spain, Lea ___ (buy) sun cream.",
+     "answers": [
+      "will buy",
+      "'ll buy"
+     ]
+    },
+    {
+     "sentence": "I ___ (not / say) a word until you tell me to.",
+     "answers": [
+      "won't say",
+      "will not say"
+     ]
+    },
+    {
+     "sentence": "After we finish the poster, we ___ (show) it to the class.",
+     "answers": [
+      "will show",
+      "'ll show"
+     ]
+    },
+    {
+     "sentence": "He ___ (be) surprised when he sees the present.",
+     "answers": [
+      "will be",
+      "'ll be"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "Stay here until I ___ (come) back.",
+     "answers": [
+      "come"
+     ]
+    },
+    {
+     "sentence": "We'll wait until the rain ___ (stop).",
+     "answers": [
+      "stops",
+      "has stopped"
+     ]
+    },
+    {
+     "sentence": "You can't use the pool until the lifeguard ___ (arrive).",
+     "answers": [
+      "arrives",
+      "has arrived"
+     ]
+    },
+    {
+     "sentence": "I won't open my eyes until you ___ (say) so.",
+     "answers": [
+      "say"
+     ]
+    },
+    {
+     "sentence": "Keep stirring until the sauce ___ (be) thick.",
+     "answers": [
+      "is"
+     ]
+    },
+    {
+     "sentence": "The shop will stay open until the last customer ___ (leave).",
+     "answers": [
+      "leaves",
+      "has left"
+     ]
+    }
+   ]
+  ],
+  "mittel": [
+   [
+    {
+     "sentence": "As soon as the results ___ (be) online, I'll check them.",
+     "answers": [
+      "are"
+     ]
+    },
+    {
+     "sentence": "While you ___ (lay) the table, I'll make the salad.",
+     "answers": [
+      "lay",
+      "are laying",
+      "'re laying"
+     ]
+    },
+    {
+     "sentence": "The dog will bark as soon as the postman ___ (ring).",
+     "answers": [
+      "rings"
+     ]
+    },
+    {
+     "sentence": "I'll look after your plants while you ___ (be) away.",
+     "answers": [
+      "are",
+      "'re"
+     ]
+    },
+    {
+     "sentence": "As soon as Mr Hill ___ (sit) down, the meeting will start.",
+     "answers": [
+      "sits",
+      "has sat"
+     ]
+    },
+    {
+     "sentence": "While we ___ (be) in York, we'll visit the old city walls.",
+     "answers": [
+      "are",
+      "'re"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "If you ___ (not / hurry), we'll miss the start.",
+     "answers": [
+      "don't hurry",
+      "do not hurry"
+     ]
+    },
+    {
+     "sentence": "I won't go to bed before I ___ (find) my key.",
+     "answers": [
+      "find",
+      "have found",
+      "'ve found"
+     ]
+    },
+    {
+     "sentence": "We can't leave until everyone ___ (sign) the list.",
+     "answers": [
+      "has signed",
+      "signs"
+     ]
+    },
+    {
+     "sentence": "When she ___ (not / need) the car any more, she'll sell it.",
+     "answers": [
+      "doesn't need",
+      "does not need"
+     ]
+    },
+    {
+     "sentence": "He won't stop asking until you ___ (tell) him the secret.",
+     "answers": [
+      "tell",
+      "have told",
+      "'ve told"
+     ]
+    },
+    {
+     "sentence": "As long as you ___ (not / touch) anything, you may watch.",
+     "answers": [
+      "don't touch",
+      "do not touch"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "I'm sure you ___ (like) our new neighbours when you meet them.",
+     "answers": [
+      "will like",
+      "'ll like"
+     ]
+    },
+    {
+     "sentence": "When you ___ (meet) my cousin, you'll laugh a lot.",
+     "answers": [
+      "meet"
+     ]
+    },
+    {
+     "sentence": "The coach ___ (tell) us the team before we get on the bus.",
+     "answers": [
+      "will tell",
+      "'ll tell",
+      "is going to tell"
+     ]
+    },
+    {
+     "sentence": "Before the coach ___ (choose) the team, she'll watch us train.",
+     "answers": [
+      "chooses"
+     ]
+    },
+    {
+     "sentence": "After the concert we ___ (wait) by the main door.",
+     "answers": [
+      "will wait",
+      "'ll wait"
+     ]
+    },
+    {
+     "sentence": "Don't press the button until the red light ___ (go) out.",
+     "answers": [
+      "goes",
+      "has gone"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "___ it's sunny tomorrow, we might have a picnic.",
+     "answers": [
+      "If"
+     ]
+    },
+    {
+     "sentence": "___ I wake up tomorrow, I'll make pancakes.",
+     "answers": [
+      "When"
+     ]
+    },
+    {
+     "sentence": "I'll lend you my bike ___ you promise to be careful.",
+     "answers": [
+      "if"
+     ]
+    },
+    {
+     "sentence": "My plane lands at six. ___ I get there, I'll take a taxi.",
+     "answers": [
+      "When"
+     ]
+    },
+    {
+     "sentence": "___ our team wins the final, I'll eat my hat!",
+     "answers": [
+      "If"
+     ]
+    },
+    {
+     "sentence": "It's only six now. ___ it gets dark, we'll light the candles.",
+     "answers": [
+      "When"
+     ]
+    }
+   ]
+  ],
+  "schwer": [
+   [
+    {
+     "sentence": "Please hand in your project ___ Friday at the latest.",
+     "answers": [
+      "by"
+     ]
+    },
+    {
+     "sentence": "The library is open ___ seven o'clock.",
+     "answers": [
+      "until",
+      "till"
+     ]
+    },
+    {
+     "sentence": "I'll have read the whole book ___ Sunday.",
+     "answers": [
+      "by"
+     ]
+    },
+    {
+     "sentence": "We're staying with my aunt ___ the end of August.",
+     "answers": [
+      "until",
+      "till"
+     ]
+    },
+    {
+     "sentence": "Can you be back ___ half past nine?",
+     "answers": [
+      "by"
+     ]
+    },
+    {
+     "sentence": "Nobody may leave the room ___ the bell rings.",
+     "answers": [
+      "until",
+      "till"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "You can borrow the game when I ___ (finish) it. (erst fertig sein)",
+     "answers": [
+      "have finished",
+      "'ve finished"
+     ]
+    },
+    {
+     "sentence": "I'll send you the photos once I ___ (sort) them. (erst fertig sein)",
+     "answers": [
+      "have sorted",
+      "'ve sorted"
+     ]
+    },
+    {
+     "sentence": "She won't feel better until she ___ (speak) to him.",
+     "answers": [
+      "has spoken",
+      "speaks"
+     ]
+    },
+    {
+     "sentence": "After you ___ (try) Indian food, you'll want it every week.",
+     "answers": [
+      "have tried",
+      "'ve tried",
+      "try"
+     ]
+    },
+    {
+     "sentence": "We'll decide as soon as we ___ (hear) both sides.",
+     "answers": [
+      "have heard",
+      "'ve heard",
+      "hear"
+     ]
+    },
+    {
+     "sentence": "Don't switch the laptop off before it ___ (save) everything.",
+     "answers": [
+      "has saved",
+      "saves"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "When ___ you ___ (know) your timetable?",
+     "blanks": [
+      [
+       "will",
+       "do"
+      ],
+      [
+       "know"
+      ]
+     ]
+    },
+    {
+     "sentence": "I'll tell you when I ___ (know) my timetable.",
+     "answers": [
+      "know"
+     ]
+    },
+    {
+     "sentence": "Do you know when the shop ___ (open) again? (noch unbekannt)",
+     "answers": [
+      "will open",
+      "'ll open",
+      "is going to open",
+      "opens"
+     ]
+    },
+    {
+     "sentence": "The shop will text us when it ___ (open) again.",
+     "answers": [
+      "opens"
+     ]
+    },
+    {
+     "sentence": "I wonder if they ___ (accept) our idea.",
+     "answers": [
+      "will accept",
+      "'ll accept",
+      "are going to accept"
+     ]
+    },
+    {
+     "sentence": "If they ___ (accept) our idea, we'll start in May.",
+     "answers": [
+      "accept"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "The moment he ___ (walk) in, everyone will clap.",
+     "answers": [
+      "walks"
+     ]
+    },
+    {
+     "sentence": "By the time we ___ (get) there, the best seats will be gone.",
+     "answers": [
+      "get"
+     ]
+    },
+    {
+     "sentence": "Next time you ___ (be) in town, give me a shout.",
+     "answers": [
+      "are",
+      "'re"
+     ]
+    },
+    {
+     "sentence": "I'll be revising all evening, so don't call unless it ___ (be) urgent.",
+     "answers": [
+      "is",
+      "'s"
+     ]
+    },
+    {
+     "sentence": "Whatever she ___ (say) tomorrow, I won't change my mind.",
+     "answers": [
+      "says"
+     ]
+    },
+    {
+     "sentence": "Once the bridge ___ (be) finished, the journey will take ten minutes.",
+     "answers": [
+      "is",
+      "has been"
+     ]
+    }
+   ]
+  ],
+  "profi": [
+   [
+    {
+     "sentence": "I ___ (not / sign) anything before I ___ (read) it.",
+     "blanks": [
+      [
+       "won't sign",
+       "will not sign",
+       "'m not going to sign",
+       "am not going to sign"
+      ],
+      [
+       "read",
+       "have read",
+       "'ve read"
+      ]
+     ]
+    },
+    {
+     "sentence": "As soon as the ice ___ (be) thick enough, people ___ (skate) on the lake.",
+     "blanks": [
+      [
+       "is"
+      ],
+      [
+       "will skate",
+       "'ll skate"
+      ]
+     ]
+    },
+    {
+     "sentence": "He ___ (not / rest) until he ___ (solve) the puzzle.",
+     "blanks": [
+      [
+       "won't rest",
+       "will not rest"
+      ],
+      [
+       "has solved",
+       "solves"
+      ]
+     ]
+    },
+    {
+     "sentence": "While the others ___ (queue) for tickets, I ___ (look after) the bags.",
+     "blanks": [
+      [
+       "queue",
+       "are queuing",
+       "are queueing"
+      ],
+      [
+       "will look after",
+       "'ll look after"
+      ]
+     ]
+    },
+    {
+     "sentence": "When ___ you ___ (let) us know? – As soon as we ___ (can).",
+     "blanks": [
+      [
+       "will"
+      ],
+      [
+       "let"
+      ],
+      [
+       "can"
+      ]
+     ]
+    },
+    {
+     "sentence": "If the parcel ___ (not / come) by Monday, I ___ (complain).",
+     "blanks": [
+      [
+       "hasn't come",
+       "has not come",
+       "doesn't come",
+       "does not come"
+      ],
+      [
+       "will complain",
+       "'ll complain"
+      ]
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "___ (Wenn) you press this key, the file will be deleted, so be careful.",
+     "answers": [
+      "If",
+      "When"
+     ]
+    },
+    {
+     "sentence": "I'll have finished painting ___ (bis) you get back.",
+     "answers": [
+      "by the time",
+      "before"
+     ]
+    },
+    {
+     "sentence": "We can't start ___ (bevor) the referee blows the whistle.",
+     "answers": [
+      "before",
+      "until"
+     ]
+    },
+    {
+     "sentence": "___ (Sobald) she has passed her test, she'll drive us to the sea.",
+     "answers": [
+      "As soon as",
+      "Once"
+     ]
+    },
+    {
+     "sentence": "The offer is valid ___ (bis einschließlich) 30 June, so buy before July.",
+     "answers": [
+      "until",
+      "till"
+     ]
+    },
+    {
+     "sentence": "___ (Solange) you keep your promise, I'll keep your secret.",
+     "answers": [
+      "As long as",
+      "So long as"
+     ]
+    }
+   ]
+  ]
+ },
+ "exerciseTitles": {
+  "leicht": [
+   "when + Simple Present",
+   "before und after",
+   "Hauptsatz mit will",
+   "until: bis"
+  ],
+  "mittel": [
+   "as soon as und while",
+   "Verneinte Nebensätze",
+   "will oder Simple Present?",
+   "when oder if?"
+  ],
+  "schwer": [
+   "by oder until?",
+   "Present Perfect im Nebensatz",
+   "Fragen und Nebensätze",
+   "Zukunft in Zeitsätzen: gemischt"
+  ],
+  "profi": [
+   "Zwei Lücken",
+   "Deutsch „wenn, bis, sobald“"
+  ]
+ },
+ "multipleChoice": [
+  {
+   "title": "Welche Form nach der Konjunktion?",
+   "items": [
+    {
+     "question": "We'll start when everybody ___.",
+     "options": [
+      "is here",
+      "will be here",
+      "would be here"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "I'll lend you my charger before I ___.",
+     "options": [
+      "will go",
+      "go",
+      "going"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "As soon as she ___ her homework, she'll come out.",
+     "options": [
+      "will finish",
+      "finishing",
+      "finishes"
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "Hold the ladder while I ___ the lamp.",
+     "options": [
+      "change",
+      "will change",
+      "changed"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "They won't eat until their mum ___ down.",
+     "options": [
+      "will sit",
+      "sits",
+      "sit"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "After the sun ___ down, it will get chilly.",
+     "options": [
+      "will go",
+      "go",
+      "goes"
+     ],
+     "correctIndex": 2
+    }
+   ]
+  },
+  {
+   "title": "when, if oder until?",
+   "items": [
+    {
+     "question": "I'm going to bed now. ___ I get up, I'll finish the essay.",
+     "options": [
+      "When",
+      "If",
+      "Until"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "___ you don't water the plant, it will die.",
+     "options": [
+      "When",
+      "If",
+      "Until"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "Wait here ___ I call your name.",
+     "options": [
+      "by",
+      "if",
+      "until"
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "___ you see Ravi, could you give him this? I don't know whether you will.",
+     "options": [
+      "If",
+      "Until",
+      "While"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "The water is too cold now. We'll swim ___ it warms up.",
+     "options": [
+      "until",
+      "when",
+      "while"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "I'll keep trying ___ I get it right.",
+     "options": [
+      "by",
+      "when",
+      "until"
+     ],
+     "correctIndex": 2
+    }
+   ]
+  },
+  {
+   "title": "by, until, before, after",
+   "items": [
+    {
+     "question": "The form must arrive ___ 1 March.",
+     "options": [
+      "by",
+      "until",
+      "while"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "I'll be at football practice ___ six, so phone after that.",
+     "options": [
+      "by",
+      "until",
+      "since"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "___ you cross the road, look both ways.",
+     "options": [
+      "After",
+      "Until",
+      "Before"
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "Let's tidy up ___ everyone has gone home.",
+     "options": [
+      "after",
+      "while",
+      "until"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "The museum is closed ___ further notice.",
+     "options": [
+      "by",
+      "until",
+      "while"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "She'll have saved enough money ___ the summer.",
+     "options": [
+      "until",
+      "since",
+      "by"
+     ],
+     "correctIndex": 2
+    }
+   ]
+  },
+  {
+   "title": "Was ist richtig?",
+   "items": [
+    {
+     "question": "Which sentence is correct?",
+     "options": [
+      "I'll call you when I land.",
+      "I'll call you when I will land.",
+      "I call you when I will land."
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "Which sentence is correct?",
+     "options": [
+      "When does the film will start?",
+      "When will the film start?",
+      "When the film will start?"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "Which sentence is correct?",
+     "options": [
+      "I don't know when will he arrive.",
+      "I don't know when does he arrive will.",
+      "I don't know when he'll arrive."
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "Which sentence is correct?",
+     "options": [
+      "We'll wait until you're ready.",
+      "We'll wait until you'll be ready.",
+      "We wait until you will be ready."
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "Which sentence is correct?",
+     "options": [
+      "Before you will leave, please shut the window.",
+      "Before you leave, please shut the window.",
+      "Before to leave, please shut the window."
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "“I'll phone you if I get home.” What does the speaker mean?",
+     "options": [
+      "He will certainly get home.",
+      "He is at home already.",
+      "Perhaps he won't get home."
+     ],
+     "correctIndex": 2
+    }
+   ]
+  }
+ ],
+ "more": [
+  {
+   "format": "order",
+   "title": "Sätze bauen",
+   "subtitle": "Zeitsätze bauen",
+   "instruction": "Bring die Wörter in die richtige Reihenfolge.",
+   "items": [
+    "When the film ends, we'll get the bus home.",
+    "Before you start, read all the questions carefully.",
+    "As soon as I hear anything, I'll let you know.",
+    "After we've had lunch, we'll walk along the beach.",
+    "Until the paint is dry, nobody can sit there.",
+    "While you're in Paris, you should visit the Louvre."
+   ]
+  },
+  {
+   "format": "match",
+   "title": "Satzhälften verbinden",
+   "subtitle": "Was passt zusammen?",
+   "instruction": "Verbinde die Satzanfänge mit dem passenden Ende.",
+   "pairs": [
+    {
+     "left": "I'll put my coat on",
+     "right": "before I step out into the snow."
+    },
+    {
+     "left": "We can't get into the flat",
+     "right": "until someone brings the key."
+    },
+    {
+     "left": "Grandpa will read us a story",
+     "right": "after we've put our pyjamas on."
+    },
+    {
+     "left": "Please feed our cat",
+     "right": "while we're on holiday."
+    },
+    {
+     "left": "The blossom will come out",
+     "right": "once spring arrives."
+    },
+    {
+     "left": "You'll be exhausted tomorrow",
+     "right": "if you stay up all night."
+    }
+   ]
+  },
+  {
+   "format": "free",
+   "title": "Umformen",
+   "subtitle": "Zwei Sätze verbinden",
+   "instruction": "Verbinde die beiden Sätze mit dem Wort vorne und schreibe den ganzen Satz.",
+   "items": [
+    {
+     "task": "when: I'll finish school. Then I'll travel.",
+     "answers": [
+      "When I finish school, I'll travel.",
+      "I'll travel when I finish school.",
+      "When I've finished school, I'll travel.",
+      "I'll travel when I've finished school."
+     ]
+    },
+    {
+     "task": "before: Ben will leave. First he'll say goodbye.",
+     "answers": [
+      "Before Ben leaves, he'll say goodbye.",
+      "Ben will say goodbye before he leaves.",
+      "Before he leaves, Ben will say goodbye."
+     ]
+    },
+    {
+     "task": "after: We'll eat. Then we'll play cards.",
+     "answers": [
+      "After we eat, we'll play cards.",
+      "After we've eaten, we'll play cards.",
+      "We'll play cards after we eat.",
+      "We'll play cards after we've eaten."
+     ]
+    },
+    {
+     "task": "until: The bus will come. We'll wait till then.",
+     "answers": [
+      "We'll wait until the bus comes.",
+      "We'll wait till the bus comes.",
+      "Until the bus comes, we'll wait."
+     ]
+    },
+    {
+     "task": "as soon as: Eva will arrive. We'll start at once.",
+     "answers": [
+      "As soon as Eva arrives, we'll start.",
+      "We'll start as soon as Eva arrives.",
+      "We will start as soon as Eva has arrived.",
+      "As soon as Eva has arrived, we'll start."
+     ]
+    },
+    {
+     "task": "while: You'll be out. I'll clean the kitchen.",
+     "answers": [
+      "While you're out, I'll clean the kitchen.",
+      "I'll clean the kitchen while you're out."
+     ]
+    }
+   ]
+  },
+  {
+   "format": "free",
+   "title": "Fehler korrigieren",
+   "subtitle": "will am falschen Platz?",
+   "instruction": "In jedem Satz steckt ein Fehler. Schreibe den Satz richtig.",
+   "items": [
+    {
+     "task": "I'll send you a card when I will be in Rome.",
+     "answers": [
+      "I'll send you a card when I am in Rome.",
+      "I will send you a card when I get to Rome."
+     ]
+    },
+    {
+     "task": "As soon as the bell will ring, we'll run outside.",
+     "answers": [
+      "As soon as the bell rings, we'll run outside."
+     ]
+    },
+    {
+     "task": "We won't start until everyone will have a partner.",
+     "answers": [
+      "We won't start until everyone has a partner."
+     ]
+    },
+    {
+     "task": "After she will take the test, she'll relax.",
+     "answers": [
+      "After she takes the test, she'll relax.",
+      "After she has taken the test, she'll relax."
+     ]
+    },
+    {
+     "task": "I need to finish this until Thursday.",
+     "answers": [
+      "I need to finish this by Thursday.",
+      "I have to finish this by Thursday."
+     ]
+    },
+    {
+     "task": "If I will see Mr Dale, I'll ask him.",
+     "answers": [
+      "If I see Mr Dale, I'll ask him."
+     ]
+    },
+    {
+     "task": "I'm sure the dog will jump up when you will come home.",
+     "answers": [
+      "I'm sure the dog will jump up when you come home.",
+      "I'm sure the dog will jump up when you get home."
+     ]
+    }
+   ]
+  },
+  {
+   "format": "free",
+   "title": "Übersetzen",
+   "subtitle": "Ins Englische",
+   "instruction": "Übersetze die Sätze ins Englische.",
+   "items": [
+    {
+     "task": "Ich rufe dich an, sobald ich ankomme.",
+     "answers": [
+      "I'll call you as soon as I arrive.",
+      "I'll ring you as soon as I arrive.",
+      "I'll phone you as soon as I arrive.",
+      "I'll call you as soon as I get there.",
+      "I'll ring you as soon as I get there.",
+      "I'll phone you as soon as I get there."
+     ]
+    },
+    {
+     "task": "Bevor du gehst, mach bitte das Licht aus.",
+     "answers": [
+      "Before you go, please turn off the light.",
+      "Before you go, please switch off the light.",
+      "Before you leave, please turn off the light.",
+      "Before you leave, please switch off the light.",
+      "Before you go, please turn the light off.",
+      "Before you go, please switch the light off.",
+      "Before you leave, please turn the light off.",
+      "Before you leave, please switch the light off.",
+      "Please turn off the light before you go.",
+      "Please switch off the light before you go.",
+      "Please turn off the light before you leave.",
+      "Please switch off the light before you leave."
+     ]
+    },
+    {
+     "task": "Wir warten, bis du fertig bist.",
+     "answers": [
+      "We'll wait until you're ready.",
+      "We'll wait till you're ready.",
+      "We'll wait until you're finished.",
+      "We'll wait till you're finished.",
+      "We'll wait until you've finished.",
+      "We'll wait till you've finished."
+     ]
+    },
+    {
+     "task": "Wenn ich achtzehn bin, mache ich den Führerschein.",
+     "answers": [
+      "When I'm eighteen, I'll get my driving licence.",
+      "When I'm eighteen, I'll learn to drive.",
+      "When I am eighteen, I will get a driving licence.",
+      "When I'm eighteen, I'm going to learn to drive.",
+      "When I'm eighteen, I'll take my driving test.",
+      "I'll get my driving licence when I'm eighteen.",
+      "I'll learn to drive when I'm eighteen."
+     ]
+    },
+    {
+     "task": "Du musst das bis Montag erledigen.",
+     "answers": [
+      "You have to do it by Monday.",
+      "You must do it by Monday.",
+      "You have to do this by Monday.",
+      "You must do this by Monday.",
+      "You need to do it by Monday.",
+      "You need to do this by Monday.",
+      "You have to get it done by Monday.",
+      "You must finish it by Monday.",
+      "You have to finish it by Monday.",
+      "You must finish this by Monday.",
+      "You have to finish this by Monday.",
+      "You need to finish it by Monday."
+     ]
+    }
+   ]
+  },
+  {
+   "format": "sort",
+   "title": "Zuordnen",
+   "subtitle": "Steht hier will oder nicht?",
+   "instruction": "Was gehört in die Lücke: will + Grundform oder Simple Present?",
+   "categories": [
+    "will + Grundform",
+    "Simple Present"
+   ],
+   "items": [
+    {
+     "text": "When ___ you be back?",
+     "cat": 0
+    },
+    {
+     "text": "I'll cook when you ___ (be) back.",
+     "cat": 1
+    },
+    {
+     "text": "I don't know when the guests ___ (arrive).",
+     "cat": 0
+    },
+    {
+     "text": "Before the guests ___ (arrive), we'll blow up balloons.",
+     "cat": 1
+    },
+    {
+     "text": "Call me if the baby ___ (wake) up.",
+     "cat": 1
+    },
+    {
+     "text": "I'm sure the baby ___ (wake) up soon.",
+     "cat": 0
+    },
+    {
+     "text": "We can't go until the bill ___ (come).",
+     "cat": 1
+    },
+    {
+     "text": "I expect the bill ___ (be) high.",
+     "cat": 0
+    },
+    {
+     "text": "She'll be thrilled when she ___ (hear) this.",
+     "cat": 1
+    },
+    {
+     "text": "When ___ she hear the news?",
+     "cat": 0
+    }
+   ]
+  },
+  {
+   "format": "spot",
+   "title": "Fehler finden",
+   "subtitle": "Zeitsätze prüfen",
+   "instruction": "Tippe das falsche Wort an und schreibe die Korrektur daneben.",
+   "items": [
+    {
+     "sentence": "We'll have dinner when Dad will get in.",
+     "wrong": [
+      5,
+      6
+     ],
+     "answers": [
+      "gets"
+     ]
+    },
+    {
+     "sentence": "Text me when you will arrive.",
+     "wrong": [
+      4,
+      5
+     ],
+     "answers": [
+      "arrive",
+      "get there"
+     ]
+    },
+    {
+     "sentence": "You can't vote until you will be eighteen.",
+     "wrong": [
+      5,
+      6
+     ],
+     "answers": [
+      "are"
+     ]
+    },
+    {
+     "sentence": "The report must be ready until Friday.",
+     "wrong": 5,
+     "answers": [
+      "by"
+     ]
+    },
+    {
+     "sentence": "Before the plane will take off, switch your phone to flight mode.",
+     "wrong": [
+      3,
+      4
+     ],
+     "answers": [
+      "takes"
+     ]
+    },
+    {
+     "sentence": "If the sun sets this evening, the street lamps will come on.",
+     "wrong": 0,
+     "answers": [
+      "When"
+     ]
+    }
+   ]
+  },
+  {
+   "format": "order",
+   "title": "Sätze bauen",
+   "subtitle": "Pläne und Versprechen",
+   "instruction": "Bring die Wörter in die richtige Reihenfolge.",
+   "items": [
+    "If you wait here, I'll fetch the car.",
+    "Once we've sold all the tickets, we'll close the desk.",
+    "When do you think you will finish?",
+    "By the time you wake up, I'll have left.",
+    "The moment I get any news, I'll text you.",
+    "Unless it rains, we'll eat in the garden."
+   ]
+  },
+  {
+   "format": "sort",
+   "title": "Zuordnen",
+   "subtitle": "by oder until?",
+   "instruction": "Dauert etwas bis dahin an (until) oder muss es bis dahin passiert sein (by)?",
+   "categories": [
+    "by",
+    "until"
+   ],
+   "items": [
+    {
+     "text": "I'll wait here ___ six.",
+     "cat": 1
+    },
+    {
+     "text": "Send me the file ___ six.",
+     "cat": 0
+    },
+    {
+     "text": "The shop is closed ___ Monday.",
+     "cat": 1
+    },
+    {
+     "text": "You must pay ___ Monday.",
+     "cat": 0
+    },
+    {
+     "text": "We'll have finished ___ lunchtime.",
+     "cat": 0
+    },
+    {
+     "text": "I slept ___ lunchtime.",
+     "cat": 1
+    },
+    {
+     "text": "Please be home ___ ten.",
+     "cat": 0
+    },
+    {
+     "text": "He will keep the key ___ July.",
+     "cat": 1
+    }
+   ]
+  }
+ ]
+}

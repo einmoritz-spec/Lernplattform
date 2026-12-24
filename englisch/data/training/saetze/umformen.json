@@ -51,7 +51,8 @@
      "task": "Tom said: \"I am tired.\" → He said",
      "answers": [
       "He was tired",
-      "he said he was tired"
+      "he said he was tired",
+      "that he was tired"
      ]
     },
     {
@@ -74,7 +75,9 @@
       "He would help me",
       "he said he would help me",
       "he would help you",
-      "he said he would help you"
+      "he said he would help you",
+      "that he would help me",
+      "that he would help you"
      ]
     },
     {
@@ -139,7 +142,8 @@
     {
      "task": "Aktiv → Passiv: They are building a new bridge.",
      "answers": [
-      "A new bridge is being built"
+      "A new bridge is being built",
+      "A new bridge is being built by them"
      ]
     },
     {
@@ -195,7 +199,8 @@
      "task": "Indirekte Rede: \"Close the window, please,\" he said to her.",
      "answers": [
       "He asked her to close the window",
-      "He told her to close the window"
+      "He told her to close the window",
+      "He asked her to please close the window"
      ]
     },
     {
@@ -219,6 +224,141 @@
      "answers": [
       "She said (that) she had lost her keys",
       "She said she had lost her keys"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Einstieg: Verneinen und Fragen bilden",
+   "items": [
+    {
+     "task": "Verneine: She likes carrots.",
+     "answers": [
+      "She doesn't like carrots"
+     ]
+    },
+    {
+     "task": "Frage: They are in the garden.",
+     "answers": [
+      "Are they in the garden?"
+     ]
+    },
+    {
+     "task": "Verneine: We played cards.",
+     "answers": [
+      "We didn't play cards"
+     ]
+    },
+    {
+     "task": "Frage: Tom can ride a bike.",
+     "answers": [
+      "Can Tom ride a bike?"
+     ]
+    },
+    {
+     "task": "Frage: Your dad works in a bank.",
+     "answers": [
+      "Does your dad work in a bank?"
+     ]
+    },
+    {
+     "task": "Verneine: I have got a sister.",
+     "answers": [
+      "I haven't got a sister",
+      "I don't have a sister"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Vergleiche und Wunschsätze (Klasse 9–10)",
+   "items": [
+    {
+     "task": "Mit 'not as … as': The film is more exciting than the book.",
+     "answers": [
+      "The book is not as exciting as the film",
+      "The book is not so exciting as the film"
+     ]
+    },
+    {
+     "task": "Mit 'wish': I'm sorry I don't speak Spanish.",
+     "answers": [
+      "I wish I spoke Spanish",
+      "I wish I could speak Spanish"
+     ]
+    },
+    {
+     "task": "Mit 'used to': My grandad smoked, but he doesn't now.",
+     "answers": [
+      "My grandad used to smoke",
+      "My grandad used to smoke, but he doesn't now",
+      "My grandad used to smoke but he doesn't any more"
+     ]
+    },
+    {
+     "task": "Mit 'If': I didn't take a map, so I got lost.",
+     "answers": [
+      "If I had taken a map, I wouldn't have got lost",
+      "If I had taken a map, I would not have got lost"
+     ]
+    },
+    {
+     "task": "Mit 'enough': He is too young to drive.",
+     "answers": [
+      "He is not old enough to drive"
+     ]
+    },
+    {
+     "task": "Mit 'the … the': As you practise more, you get better.",
+     "answers": [
+      "The more you practise, the better you get",
+      "The more you practise, the better you become"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Oberstufe: Passiv mit Berichtsverben und Inversion",
+   "items": [
+    {
+     "task": "Beginne mit 'He is said': People say that he is very rich.",
+     "answers": [
+      "He is said to be very rich"
+     ]
+    },
+    {
+     "task": "Beginne mit 'It is believed': People believe the painting is genuine.",
+     "answers": [
+      "It is believed that the painting is genuine",
+      "It is believed the painting is genuine"
+     ]
+    },
+    {
+     "task": "Beginne mit 'Rarely': I have rarely heard such a weak excuse.",
+     "answers": [
+      "Rarely have I heard such a weak excuse"
+     ]
+    },
+    {
+     "task": "Beginne mit 'Had': If we had known, we would have helped.",
+     "answers": [
+      "Had we known, we would have helped",
+      "Had we known, we'd have helped"
+     ]
+    },
+    {
+     "task": "Mit 'have something done': A mechanic repaired my car.",
+     "answers": [
+      "I had my car repaired",
+      "I had my car repaired by a mechanic",
+      "I got my car repaired"
+     ]
+    },
+    {
+     "task": "Beginne mit 'It was': Maria found the mistake. (betone Maria)",
+     "answers": [
+      "It was Maria who found the mistake",
+      "It was Maria that found the mistake"
      ]
     }
    ]

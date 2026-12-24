@@ -37,9 +37,9 @@
    "question": "Why did Priya stop Jamie from running to the boys?",
    "options": [
     "She wanted to call the police instead",
-    "She was afraid of the dog",
-    "She wanted to take a photo",
-    "She didn't believe it was his bike"
+    "She wanted to talk to the boys herself",
+    "She wanted to take a photo first",
+    "She did not think it was his bike"
    ],
    "correctIndex": 0
   },
@@ -52,6 +52,26 @@
     "Go back to the library"
    ],
    "correctIndex": 2
+  },
+  {
+   "question": "What helped Priya and Jamie to get from the bakery to the skate park?",
+   "options": [
+    "A map on a wall",
+    "The sound of a bell",
+    "Tyre tracks in the mud",
+    "A note from the boy"
+   ],
+   "correctIndex": 2
+  },
+  {
+   "question": "\"The officers didn't believe him.\" Why was the boy's story hard to believe?",
+   "options": [
+    "The boy was not wearing a red hoodie",
+    "The bike had been locked, and the lock was broken",
+    "The bike did not have a bell",
+    "Nobody had seen the boy with the bike"
+   ],
+   "correctIndex": 1
   }
  ],
  "trueFalse": [
@@ -118,6 +138,48 @@
   {
    "question": "Was it a good idea not to confront the boys? Explain your opinion.",
    "sample": "Yes, because the boys were older and it could have been dangerous. It was better to let the police deal with the situation."
+  }
+ ],
+ "keywords": [
+  {
+   "en": "railing",
+   "de": "Geländer"
+  },
+  {
+   "en": "lock",
+   "de": "Schloss"
+  },
+  {
+   "en": "opposite",
+   "de": "gegenüber"
+  },
+  {
+   "en": "hoodie",
+   "de": "Kapuzenpullover"
+  },
+  {
+   "en": "pushing",
+   "de": "schiebend"
+  },
+  {
+   "en": "strange",
+   "de": "seltsam"
+  },
+  {
+   "en": "tracks",
+   "de": "Spuren"
+  },
+  {
+   "en": "mud",
+   "de": "Matsch, Schlamm"
+  },
+  {
+   "en": "stronger",
+   "de": "stärker"
+  },
+  {
+   "en": "detective",
+   "de": "Detektiv/in"
   }
  ]
 }

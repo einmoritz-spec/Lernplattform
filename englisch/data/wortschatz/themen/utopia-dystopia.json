@@ -29,7 +29,7 @@
   },
   {
    "en": "regime",
-   "de": "Regime",
+   "de": "Gewaltherrschaft, Regime",
    "example": "The [regime] controls all newspapers and TV channels."
   },
   {
@@ -38,14 +38,14 @@
    "example": "Cameras on every corner create a society of total [surveillance]."
   },
   {
-   "en": "propaganda",
-   "de": "Propaganda",
-   "example": "The government spreads [propaganda] to control people's thoughts."
+   "en": "indoctrination",
+   "de": "ideologische Schulung, Indoktrination",
+   "example": "From early childhood, [indoctrination] teaches citizens never to question the leader."
   },
   {
-   "en": "censorship",
-   "de": "Zensur",
-   "example": "Under strict [censorship], many books were banned."
+   "en": "to censor",
+   "de": "zensieren",
+   "example": "The state can [censor] any book it dislikes."
   },
   {
    "en": "oppression",
@@ -69,23 +69,23 @@
   },
   {
    "en": "rebellion",
-   "de": "Rebellion, Auflehnung",
+   "de": "Auflehnung, Rebellion",
    "example": "The story ends with a failed [rebellion]."
   },
   {
-   "en": "protagonist",
-   "de": "Hauptfigur",
-   "example": "The [protagonist] slowly realises that her world is a lie."
+   "en": "anti-hero",
+   "de": "Antiheld",
+   "example": "Instead of a brave rescuer, the story has a weak and fearful [anti-hero]."
   },
   {
-   "en": "to manipulate",
-   "de": "manipulieren",
-   "example": "The media are used to [manipulate] public opinion."
+   "en": "to brainwash",
+   "de": "einer Gehirnwäsche unterziehen",
+   "example": "The party tries to [brainwash] children into betraying their own parents."
   },
   {
-   "en": "manipulation",
-   "de": "Manipulation",
-   "example": "Genetic [manipulation] creates a strict class system in \"Brave New World\"."
+   "en": "genetic modification",
+   "de": "genetische Veränderung",
+   "example": "Through [genetic modification], babies are designed for their future class."
   },
   {
    "en": "social order",
@@ -123,9 +123,9 @@
    "example": "Orwell wanted to [warn against] dictatorship."
   },
   {
-   "en": "setting",
-   "de": "Schauplatz",
-   "example": "The [setting] is a ruined America in the future."
+   "en": "fictional world",
+   "de": "erfundene Welt",
+   "example": "The author builds a detailed [fictional world] with its own laws."
   },
   {
    "en": "Big Brother",
@@ -151,6 +151,76 @@
    "en": "resistance",
    "de": "Widerstand",
    "example": "A small group forms a [resistance] movement."
+  },
+  {
+   "en": "dictatorship",
+   "de": "Diktatur",
+   "example": "In a [dictatorship], one person or party holds all the power."
+  },
+  {
+   "en": "dictator",
+   "de": "Gewaltherrscher(in)",
+   "example": "The [dictator] had his portrait hung in every classroom."
+  },
+  {
+   "en": "to seize power",
+   "de": "die Macht an sich reißen",
+   "example": "The army used the chaos to [seize power]."
+  },
+  {
+   "en": "to overthrow",
+   "de": "stürzen (eine Regierung)",
+   "example": "The rebels plan to [overthrow] the government."
+  },
+  {
+   "en": "to suppress",
+   "de": "niederschlagen, unterbinden",
+   "example": "Soldiers were sent to [suppress] the uprising."
+  },
+  {
+   "en": "uprising",
+   "de": "Aufstand",
+   "example": "The [uprising] began when bread prices rose."
+  },
+  {
+   "en": "to obey",
+   "de": "gehorchen",
+   "example": "Those who refuse to [obey] simply disappear."
+  },
+  {
+   "en": "to enslave",
+   "de": "versklaven",
+   "example": "The machines [enslave] the people who once built them."
+  },
+  {
+   "en": "scarcity",
+   "de": "Mangel, Knappheit",
+   "example": "In a world of [scarcity], even clean water is rationed."
+  },
+  {
+   "en": "post-apocalyptic",
+   "de": "nach dem Weltuntergang angesiedelt",
+   "example": "The film shows a [post-apocalyptic] desert where little has survived."
+  },
+  {
+   "en": "to envision",
+   "de": "sich ausmalen",
+   "example": "Thomas More tried to [envision] a perfect island society."
+  },
+  {
+   "en": "bleak",
+   "de": "trostlos, düster",
+   "example": "The novel paints a [bleak] picture of the future."
+  },
+  {
+   "en": "flawed",
+   "de": "fehlerhaft",
+   "example": "The \"perfect\" society turns out to be deeply [flawed]."
+  },
+  {
+   "en": "dehumanisation",
+   "de": "Entmenschlichung",
+   "example": "Replacing names with numbers is a sign of [dehumanisation]."
   }
  ]
 }

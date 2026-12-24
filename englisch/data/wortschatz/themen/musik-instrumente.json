@@ -5,7 +5,7 @@
   {
    "en": "instrument",
    "de": "Instrument",
-   "example": "My favourite [instrument] is the piano."
+   "example": "The triangle is a very simple [instrument]."
   },
   {
    "en": "guitar",
@@ -39,7 +39,7 @@
   },
   {
    "en": "keyboard",
-   "de": "Keyboard, Tasten",
+   "de": "Keyboard",
    "example": "Can you play the [keyboard]?"
   },
   {
@@ -80,7 +80,7 @@
   {
    "en": "audience",
    "de": "Publikum",
-   "example": "The [audience] clapped loudly."
+   "example": "The [audience] stood up to see the band."
   },
   {
    "en": "song",
@@ -113,9 +113,9 @@
    "example": "Do you [play] an instrument?"
   },
   {
-   "en": "to sing",
-   "de": "singen",
-   "example": "We [sing] in music lessons."
+   "en": "to clap",
+   "de": "klatschen",
+   "example": "The audience started to [clap] along with the music."
   },
   {
    "en": "music lesson",
@@ -125,7 +125,7 @@
   {
    "en": "rhythm",
    "de": "Rhythmus",
-   "example": "Clap the [rhythm] with me."
+   "example": "Dancers have to move to the [rhythm] of the music."
   },
   {
    "en": "melody",
@@ -133,14 +133,14 @@
    "example": "The [melody] is easy to remember."
   },
   {
-   "en": "loud",
-   "de": "laut",
-   "example": "Please don't play so [loud]!"
+   "en": "conductor",
+   "de": "Dirigent(in)",
+   "example": "The [conductor] stands in front of the orchestra and shows when to start."
   },
   {
-   "en": "quiet",
-   "de": "leise",
-   "example": "The flute sounds [quiet]."
+   "en": "solo",
+   "de": "Solo",
+   "example": "She played a [solo] while the others listened."
   },
   {
    "en": "to listen to",
@@ -148,9 +148,39 @@
    "example": "I [listen to] music on the bus."
   },
   {
-   "en": "headphones",
-   "de": "Kopfhörer",
-   "example": "I wear [headphones] when I practise."
+   "en": "note",
+   "de": "Note, Ton",
+   "example": "The first [note] of the song is very high."
+  },
+  {
+   "en": "saxophone",
+   "de": "Saxofon",
+   "example": "He plays the [saxophone] in a jazz band."
+  },
+  {
+   "en": "microphone",
+   "de": "Mikrofon",
+   "example": "The singer holds the [microphone] in her hand."
+  },
+  {
+   "en": "drummer",
+   "de": "Schlagzeuger(in)",
+   "example": "The [drummer] sits at the back of the stage."
+  },
+  {
+   "en": "bass guitar",
+   "de": "Bassgitarre",
+   "example": "A [bass guitar] usually has only four thick strings."
+  },
+  {
+   "en": "string",
+   "de": "Saite",
+   "example": "A violin has four [strings]."
+  },
+  {
+   "en": "harmonica",
+   "de": "Mundharmonika",
+   "example": "A [harmonica] is small enough to carry in your pocket."
   }
  ]
 }

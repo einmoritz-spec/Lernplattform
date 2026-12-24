@@ -84,7 +84,9 @@
       "will do"
      ],
      [
-      "will still need"
+      "will still need",
+      "'ll still need",
+      "still will need"
      ]
     ]
    },
@@ -114,7 +116,8 @@
      ],
      [
       "will be",
-      "'ll be"
+      "'ll be",
+      "is"
      ]
     ]
    },
@@ -211,11 +214,60 @@
       "see"
      ],
      [
-      "finish"
+      "finish",
+      "have finished",
+      "'ve finished"
      ],
      [
       "will do",
       "'ll do"
+     ]
+    ]
+   }
+  ],
+  "profi": [
+   {
+    "title": "A letter to my future self",
+    "text": "Dear me, by the time you open this letter you ___ (be) eighteen, and I'm fairly sure you ___ (laugh) at my spelling. I don't suppose you ___ (still / play) the trumpet, but I hope you ___ (not / give up) music altogether. Unless something very strange ___ (happen), Grandad ___ (still / tell) the same three jokes. When you ___ (leave) school, please don't choose a job just because it pays well. If you do, I ___ (never / forgive) you!",
+    "blanks": [
+     [
+      "will be",
+      "'ll be"
+     ],
+     [
+      "will laugh",
+      "'ll laugh"
+     ],
+     [
+      "will still play",
+      "'ll still play",
+      "still play",
+      "are still playing",
+      "'re still playing"
+     ],
+     [
+      "won't have given up",
+      "will not have given up",
+      "haven't given up",
+      "have not given up",
+      "won't give up",
+      "will not give up"
+     ],
+     [
+      "happens"
+     ],
+     [
+      "will still be telling",
+      "'ll still be telling",
+      "will still tell",
+      "'ll still tell"
+     ],
+     [
+      "leave"
+     ],
+     [
+      "will never forgive",
+      "'ll never forgive"
      ]
     ]
    }
@@ -264,9 +316,10 @@
    ],
    [
     {
-     "sentence": "It ___ (be) sunny tomorrow, I hope.",
+     "sentence": "Our new puppy ___ (grow) very big, the vet says.",
      "answers": [
-      "will be"
+      "will grow",
+      "'ll grow"
      ]
     },
     {
@@ -304,10 +357,10 @@
    ],
    [
     {
-     "sentence": "I think it ___ (be) sunny tomorrow.",
+     "sentence": "I'm sure you ___ (love) our new kitten.",
      "answers": [
-      "will be",
-      "'ll be"
+      "will love",
+      "'ll love"
      ]
     },
     {
@@ -362,7 +415,7 @@
      ]
     },
     {
-     "sentence": "She ___ (not / be) late.",
+     "sentence": "The museum ___ (not / be) busy on Monday morning.",
      "answers": [
       "won't be",
       "will not be"
@@ -438,7 +491,7 @@
   "mittel": [
    [
     {
-     "sentence": "Don't worry, I ___ (help) you with your bags.",
+     "sentence": "These boxes look heavy. Wait, I ___ (help) you.",
      "answers": [
       "will help",
       "'ll help"
@@ -470,10 +523,10 @@
      ]
     },
     {
-     "sentence": "Don't worry, I ___ (carry) your bag.",
+     "sentence": "Leave the cage open and I'm sure our hamster ___ (hide) under the sofa again.",
      "answers": [
-      "will carry",
-      "'ll carry"
+      "will hide",
+      "'ll hide"
      ]
     }
    ],
@@ -492,10 +545,10 @@
      ]
     },
     {
-     "sentence": "Don't worry, I ___ (fix) it for you.",
+     "sentence": "I've saved you a seat, so you ___ (not / have to) stand.",
      "answers": [
-      "will fix",
-      "'ll fix"
+      "won't have to",
+      "will not have to"
      ]
     },
     {
@@ -506,9 +559,9 @@
      ]
     },
     {
-     "sentence": "___ (you / turn) off the light, please? (Bitte)",
+     "sentence": "___ (you / lend) me your ruler, please? (Bitte mit will)",
      "answers": [
-      "will you turn"
+      "will you lend"
      ]
     },
     {
@@ -645,10 +698,10 @@
      ]
     },
     {
-     "sentence": "Don't worry, I ___ (be) careful.",
+     "sentence": "I promise the dog ___ (not / sleep) on your bed.",
      "answers": [
-      "will be",
-      "'ll be"
+      "won't sleep",
+      "will not sleep"
      ]
     },
     {
@@ -677,9 +730,11 @@
   "schwer": [
    [
     {
-     "sentence": "I promise I ___ always love you.",
+     "sentence": "One day doctors ___ (probably / be able to) cure many more diseases.",
      "answers": [
-      "will"
+      "will probably be able to",
+      "'ll probably be able to",
+      "probably will be able to"
      ]
     },
     {
@@ -709,9 +764,10 @@
      ]
     },
     {
-     "sentence": "I promise I ___ never forget this day.",
+     "sentence": "I doubt the new bridge ___ (open) before summer.",
      "answers": [
-      "will"
+      "will open",
+      "'ll open"
      ]
     },
     {
@@ -737,21 +793,24 @@
      ]
     },
     {
-     "sentence": "By tomorrow, I ___ (know) the results.",
+     "sentence": "Don't phone him at seven. He ___ (still / be) asleep.",
      "answers": [
-      "will know"
+      "will still be",
+      "'ll still be"
      ]
     },
     {
-     "sentence": "I promise I ___ always be there for you.",
+     "sentence": "The minister says the government ___ (not / raise) taxes next year.",
      "answers": [
-      "will"
+      "won't raise",
+      "will not raise"
      ]
     },
     {
-     "sentence": "Experts predict technology ___ (transform) education.",
+     "sentence": "Some researchers predict that many languages ___ (die out) by 2100.",
      "answers": [
-      "will transform"
+      "will die out",
+      "'ll die out"
      ]
     },
     {
@@ -762,9 +821,10 @@
      ]
     },
     {
-     "sentence": "By the end of the week, I ___ (know) my results.",
+     "sentence": "I wonder who ___ (win) the next election.",
      "answers": [
-      "will know"
+      "will win",
+      "'ll win"
      ]
     }
    ],
@@ -782,10 +842,10 @@
      ]
     },
     {
-     "sentence": "Cars ___ (not / need) drivers.",
+     "sentence": "Perhaps children ___ (not / learn) to write by hand any more.",
      "answers": [
-      "won't need",
-      "will not need"
+      "won't learn",
+      "will not learn"
      ]
     },
     {
@@ -859,13 +919,16 @@
     {
      "sentence": "I'll call you when I ___ (get) home.",
      "answers": [
-      "get"
+      "get",
+      "have got",
+      "'ve got"
      ]
     },
     {
      "sentence": "As soon as the film ___ (finish), we'll go.",
      "answers": [
-      "finishes"
+      "finishes",
+      "has finished"
      ]
     },
     {
@@ -878,7 +941,8 @@
     {
      "sentence": "She'll be happy when she ___ (hear) the news.",
      "answers": [
-      "hears"
+      "hears",
+      "has heard"
      ]
     },
     {
@@ -899,10 +963,16 @@
   "profi": [
    [
     {
-     "sentence": "A: I've forgotten my wallet. — B: Don't worry, I ___ (lend) you some money.",
-     "answers": [
-      "will lend",
-      "'ll lend"
+     "sentence": "A: This author's new novel is over 900 pages long. — B: Then I ___ (wait) until the library ___ (get) it.",
+     "blanks": [
+      [
+       "will wait",
+       "'ll wait"
+      ],
+      [
+       "gets",
+       "has got"
+      ]
      ]
     },
     {
@@ -913,7 +983,8 @@
       ],
       [
        "will probably go",
-       "'ll probably go"
+       "'ll probably go",
+       "probably will go"
       ]
      ]
     },
@@ -924,24 +995,43 @@
      ]
     },
     {
-     "sentence": "I promise I ___ (not / tell) anyone your secret.",
-     "answers": [
-      "won't tell",
-      "will not tell"
+     "sentence": "Unless governments ___ (act) soon, average temperatures ___ (continue) to rise.",
+     "blanks": [
+      [
+       "act"
+      ],
+      [
+       "will continue",
+       "'ll continue"
+      ]
      ]
     },
     {
-     "sentence": "In 2050, most cars ___ (not / need) a driver any more.",
-     "answers": [
-      "won't need",
-      "will not need"
+     "sentence": "I'm afraid you ___ (not / be able to) vote until you ___ (turn) eighteen.",
+     "blanks": [
+      [
+       "won't be able to",
+       "will not be able to"
+      ],
+      [
+       "turn",
+       "have turned",
+       "'ve turned"
+      ]
      ]
     },
     {
-     "sentence": "The phone is ringing. — OK, I ___ (get) it!",
-     "answers": [
-      "will get",
-      "'ll get"
+     "sentence": "There's no point in ringing her now. She ___ (not / hear) her phone while the band ___ (play).",
+     "blanks": [
+      [
+       "won't hear",
+       "will not hear"
+      ],
+      [
+       "is playing",
+       "'s playing",
+       "plays"
+      ]
      ]
     }
    ],
@@ -1049,7 +1139,9 @@
      "sentence": "Why have you got a ladder? – I ___ (clean) the windows.",
      "answers": [
       "am going to clean",
-      "'m going to clean"
+      "'m going to clean",
+      "am cleaning",
+      "'m cleaning"
      ]
     }
    ]
@@ -1088,11 +1180,11 @@
    "title": "Runde 1",
    "items": [
     {
-     "question": "I think it ___ rain later.",
+     "question": "Those clouds are far away. I don't think it ___ here.",
      "options": [
-      "will",
-      "is",
-      "does"
+      "will rain",
+      "will rains",
+      "will to rain"
      ],
      "correctIndex": 0
     },
@@ -1115,29 +1207,32 @@
      "correctIndex": 1
     },
     {
-     "question": "I'm sure she ___ pass the exam.",
+     "question": "My sister ___ ten in June.",
      "options": [
-      "will",
-      "is",
-      "does"
+      "will be",
+      "will is",
+      "wills be",
+      "will been"
      ],
      "correctIndex": 0
     },
     {
-     "question": "We ___ see you tomorrow.",
+     "question": "Who ___ after your rabbit while you're away?",
      "options": [
-      "will",
-      "is",
-      "are"
+      "will look",
+      "will looks",
+      "does will look",
+      "will looking"
      ],
      "correctIndex": 0
     },
     {
-     "question": "I'm sure it ___ get better soon.",
+     "question": "Eat something now, or you ___ hungry in maths.",
      "options": [
-      "will",
-      "is",
-      "does"
+      "'ll be",
+      "'ll are",
+      "'ll being",
+      "'re be"
      ],
      "correctIndex": 0
     },
@@ -1156,29 +1251,32 @@
    "title": "Runde 2",
    "items": [
     {
-     "question": "She ___ not be late, I'm sure.",
+     "question": "Our neighbours are moving. We ___ them very much.",
      "options": [
-      "will",
-      "won't",
-      "don't"
-     ],
-     "correctIndex": 1
-    },
-    {
-     "question": "I think they ___ enjoy the film.",
-     "options": [
-      "will",
-      "is",
-      "does"
+      "'ll miss",
+      "'ll missing",
+      "'ll missed",
+      "will to miss"
      ],
      "correctIndex": 0
     },
     {
-     "question": "I'm sure he ___ arrive on time.",
+     "question": "Where ___ you be at nine o'clock tonight?",
      "options": [
       "will",
-      "is",
-      "does"
+      "are",
+      "do",
+      "shall to"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "A: Would you like tea or juice? B: I ___ juice, please.",
+     "options": [
+      "'ll have",
+      "have",
+      "am having",
+      "will to have"
      ],
      "correctIndex": 0
     },
@@ -1201,20 +1299,22 @@
      "correctIndex": 1
     },
     {
-     "question": "I think she ___ like the gift.",
+     "question": "If you touch that pan, you ___ yourself.",
      "options": [
-      "will",
-      "is",
-      "does"
+      "will burn",
+      "burnt",
+      "burning",
+      "will burning"
      ],
      "correctIndex": 0
     },
     {
-     "question": "We ___ visit you next month.",
+     "question": "I hope the exam ___ too difficult.",
      "options": [
-      "will",
-      "is",
-      "are"
+      "won't be",
+      "doesn't be",
+      "won't being",
+      "isn't be"
      ],
      "correctIndex": 0
     }
@@ -1237,7 +1337,7 @@
      "options": [
       "don't",
       "won't",
-      "willn't"
+      "won't to"
      ],
      "correctIndex": 1
     },
@@ -1328,13 +1428,14 @@
      "correctIndex": 1
     },
     {
-     "question": "Maybe she ___ come later.",
+     "question": "Don't ask me. Perhaps Dad ___ the answer.",
      "options": [
-      "is coming",
-      "will",
-      "is going"
+      "will know",
+      "will knows",
+      "is knowing",
+      "knowing"
      ],
-     "correctIndex": 1
+     "correctIndex": 0
     }
    ]
   },
@@ -1362,18 +1463,18 @@
     {
      "question": "Which sentence is correct?",
      "options": [
-      "If it will rain, we stay home.",
-      "If it rains, we'll stay home.",
-      "If it rains, we stay home tomorrow."
+      "If it will rain, we stay at home.",
+      "If it rains, we'll stay at home.",
+      "If it rains, we stayed at home."
      ],
      "correctIndex": 1
     },
     {
      "question": "I don't think he ___.",
      "options": [
-      "won't come",
+      "comes will",
       "will come",
-      "comes not"
+      "will comes"
      ],
      "correctIndex": 1
     },
@@ -1437,10 +1538,12 @@
      ]
     },
     {
-     "task": "Spontan anbieten: The phone is ringing. (I / answer)",
+     "task": "Spontan anbieten: You look cold. (I / make tea)",
      "answers": [
-      "I'll answer it.",
-      "I will answer it."
+      "I'll make tea.",
+      "I will make tea.",
+      "I'll make some tea.",
+      "I will make some tea."
      ]
     },
     {
@@ -1489,10 +1592,9 @@
      ]
     },
     {
-     "task": "I think he willn't come.",
+     "task": "I think they will to move house.",
      "answers": [
-      "I don't think he will come.",
-      "I think he won't come."
+      "I think they will move house."
      ]
     },
     {
@@ -1509,9 +1611,9 @@
    "subtitle": "Vorhersagen und Versprechen",
    "instruction": "Bring die Wörter in die richtige Reihenfolge.",
    "items": [
-    "I think it will be sunny tomorrow.",
+    "I hope you will have a great birthday.",
     "I promise I won't tell anyone.",
-    "Will you help me with my homework?",
+    "Will your parents let you go camping?",
     "Shall I open the window?",
     "If it rains, we will stay at home.",
     "I'll call you when I get home.",
@@ -1588,31 +1690,27 @@
    "instruction": "In jedem Satz steckt ein Fehler. Schreibe den Satz richtig.",
    "items": [
     {
-     "task": "I will to help you.",
+     "task": "Will she comes to our party?",
      "answers": [
-      "I will help you.",
-      "I'll help you."
+      "Will she come to our party?"
      ]
     },
     {
-     "task": "She wills come tomorrow.",
+     "task": "The twins will are eleven in May.",
      "answers": [
-      "She will come tomorrow.",
-      "She'll come tomorrow."
+      "The twins will be eleven in May."
      ]
     },
     {
-     "task": "It will raining tomorrow.",
+     "task": "Don't worry, I not will forget your key.",
      "answers": [
-      "It will rain tomorrow.",
-      "It'll rain tomorrow."
+      "Don't worry, I won't forget your key."
      ]
     },
     {
-     "task": "If it will rain, we stay at home.",
+     "task": "If you will help me, we will finish early.",
      "answers": [
-      "If it rains, we will stay at home.",
-      "If it rains, we'll stay at home."
+      "If you help me, we will finish early."
      ]
     },
     {
@@ -1623,10 +1721,10 @@
      ]
     },
     {
-     "task": "He willn't come.",
+     "task": "Our team will not to lose.",
      "answers": [
-      "He won't come.",
-      "He will not come."
+      "Our team won't lose.",
+      "Our team will not lose."
      ]
     },
     {
@@ -1678,27 +1776,31 @@
    "instruction": "Forme den Satz so um, wie es vorne steht, und schreibe den ganzen Satz.",
    "items": [
     {
-     "task": "Reaktion: It's cold in here. (I / close the window)",
+     "task": "Reaktion: I can't find my glasses. (I / look for them)",
      "answers": [
-      "I'll close the window."
+      "I'll look for them.",
+      "I will look for them."
      ]
     },
     {
-     "task": "Reaktion: I'm thirsty. (I / get you some water)",
+     "task": "Reaktion: The baby is crying. (I / see what's wrong)",
      "answers": [
-      "I'll get you some water."
+      "I'll see what's wrong.",
+      "I will see what is wrong."
      ]
     },
     {
-     "task": "Reaktion: The phone is ringing. (I / answer it)",
+     "task": "Reaktion: We haven't got any bread. (I / go to the baker's)",
      "answers": [
-      "I'll answer it."
+      "I'll go to the baker's.",
+      "I will go to the baker's."
      ]
     },
     {
-     "task": "Reaktion: This box is heavy. (I / help you)",
+     "task": "Reaktion: I've missed the last bus. (I / drive you home)",
      "answers": [
-      "I'll help you."
+      "I'll drive you home.",
+      "I will drive you home."
      ]
     },
     {
@@ -1762,7 +1864,9 @@
     {
      "task": "When she will finish school, she will travel.",
      "answers": [
-      "When she finishes school, she will travel."
+      "When she finishes school, she will travel.",
+      "When she has finished school, she will travel.",
+      "When she finishes school, she'll travel."
      ]
     },
     {
@@ -1804,9 +1908,10 @@
      ]
     },
     {
-     "task": "Will we go to the cinema tonight?",
+     "task": "What shall the weather be like tomorrow?",
      "answers": [
-      "Shall we go to the cinema tonight?"
+      "What will the weather be like tomorrow?",
+      "What's the weather going to be like tomorrow?"
      ]
     },
     {

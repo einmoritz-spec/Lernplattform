@@ -5,16 +5,16 @@
   {
    "en": "Dear Sir or Madam,",
    "de": "Sehr geehrte Damen und Herren,",
-   "example": "[Dear Sir or Madam], I am writing to apply for …"
+   "example": "[Dear Sir or Madam], my name is Jonas Weber and I am a student from Bonn."
   },
   {
    "en": "I am writing to …",
-   "de": "Ich schreibe Ihnen, um …",
+   "de": "Ich schreibe Ihnen (um …)",
    "example": "[I am writing to] complain about my order."
   },
   {
    "en": "I would be grateful if …",
-   "de": "Ich wäre dankbar, wenn …",
+   "de": "Ich wäre Ihnen dankbar (wenn …)",
    "example": "[I would be grateful if] you could send me a brochure."
   },
   {
@@ -34,7 +34,7 @@
   },
   {
    "en": "Yours faithfully,",
-   "de": "Mit freundlichen Grüßen (Name unbekannt)",
+   "de": "Hochachtungsvoll (Empfänger namentlich unbekannt)",
    "example": "[Yours faithfully], Anna Weber"
   },
   {
@@ -53,9 +53,9 @@
    "example": "I have not yet [received] my order."
   },
   {
-   "en": "to purchase",
-   "de": "kaufen (formell)",
-   "example": "I [purchased] the item on 3 May."
+   "en": "to acquire",
+   "de": "erwerben (formell)",
+   "example": "The museum [acquired] the painting in 1923."
   },
   {
    "en": "to require",
@@ -93,19 +93,19 @@
    "example": "Do you [wanna] come?"
   },
   {
-   "en": "mate",
-   "de": "Kumpel",
-   "example": "Thanks, [mate]!"
+   "en": "to be up for",
+   "de": "Lust haben auf (locker)",
+   "example": "Who wants pizza tonight? – I'd definitely [be up for] that!"
   },
   {
-   "en": "awesome",
-   "de": "super, toll",
-   "example": "The concert was [awesome]!"
+   "en": "brilliant",
+   "de": "klasse, genial (britisch, locker)",
+   "example": "You got us tickets? [Brilliant]!"
   },
   {
-   "en": "to hang out",
-   "de": "abhängen",
-   "example": "Wanna [hang out] later?"
+   "en": "to chill out",
+   "de": "chillen, entspannen (locker)",
+   "example": "Let's just [chill out] on the sofa tonight."
   },
   {
    "en": "No worries.",
@@ -126,6 +126,91 @@
    "en": "contraction",
    "de": "Kurzform",
    "example": "Avoid [contractions] like \"don't\" in formal letters."
+  },
+  {
+   "en": "To whom it may concern,",
+   "de": "An die zuständige Stelle,",
+   "example": "[To whom it may concern], this letter confirms that Ms Lee worked for us until May."
+  },
+  {
+   "en": "Could you possibly …?",
+   "de": "Wäre es Ihnen vielleicht möglich (… zu tun)?",
+   "example": "[Could you possibly] let me know the opening hours?"
+  },
+  {
+   "en": "I am afraid that …",
+   "de": "Leider muss ich mitteilen (dass …)",
+   "example": "[I am afraid that] the course is already fully booked."
+  },
+  {
+   "en": "Further to …",
+   "de": "Bezugnehmend auf …",
+   "example": "[Further to] our telephone conversation, I am sending you the details."
+  },
+  {
+   "en": "Thank you in advance.",
+   "de": "Vielen Dank im Voraus.",
+   "example": "[Thank you in advance]. I look forward to your reply."
+  },
+  {
+   "en": "to assist",
+   "de": "behilflich sein",
+   "example": "Our staff will be happy to [assist] you with your luggage."
+  },
+  {
+   "en": "to inform",
+   "de": "in Kenntnis setzen",
+   "example": "We regret to [inform] you that your application was unsuccessful."
+  },
+  {
+   "en": "to request",
+   "de": "ersuchen um, anfordern",
+   "example": "Visitors are kindly asked to [request] a ticket at the front desk."
+  },
+  {
+   "en": "to obtain",
+   "de": "erlangen (formell)",
+   "example": "You can [obtain] a copy of the form from our office."
+  },
+  {
+   "en": "to commence",
+   "de": "beginnen (formell)",
+   "example": "The ceremony will [commence] at precisely ten o'clock."
+  },
+  {
+   "en": "to participate",
+   "de": "mitwirken, teilnehmen",
+   "example": "We are pleased that you are able to [participate] in the conference."
+  },
+  {
+   "en": "kids",
+   "de": "Kinder (locker)",
+   "example": "The [kids] are playing in the garden again."
+  },
+  {
+   "en": "guy",
+   "de": "Typ, Kerl (locker)",
+   "example": "Who's that [guy] in the yellow jacket?"
+  },
+  {
+   "en": "to reckon",
+   "de": "meinen, schätzen (locker)",
+   "example": "I [reckon] it's going to rain later."
+  },
+  {
+   "en": "a bit",
+   "de": "ein bisschen (locker)",
+   "example": "I'm [a bit] tired, to be honest."
+  },
+  {
+   "en": "Fancy a …?",
+   "de": "Hast du Lust auf …? (locker)",
+   "example": "[Fancy a] cup of tea?"
+  },
+  {
+   "en": "formality",
+   "de": "Förmlichkeit",
+   "example": "The [formality] of the letter shows that the two do not know each other well."
   }
  ]
 }

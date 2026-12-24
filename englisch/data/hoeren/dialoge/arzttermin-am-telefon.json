@@ -15,8 +15,8 @@
      "who": "you",
      "options": [
       "Hello, I'd like to make an appointment, please. I've got toothache.",
-      "Hello, I want a date with the doctor.",
-      "Hello, I have tooth pain since two days."
+      "Hello, I'd like to make a date, please. I've got toothache.",
+      "Hello, I'd like to make an appointment, please. I've had toothache since two days."
      ],
      "correctIndex": 0
     },
@@ -27,9 +27,9 @@
     {
      "who": "you",
      "options": [
-      "I'm afraid I have school then. Is the afternoon possible?",
-      "No, I can't, I'm in school.",
-      "Tomorrow I am going in school."
+      "I'm afraid I've got school then. Would the afternoon be possible?",
+      "I'm afraid I've got school then. Would it go in the afternoon?",
+      "I'm afraid I've got school then. Is it possibly in the afternoon?"
      ],
      "correctIndex": 0
     },
@@ -41,8 +41,8 @@
      "who": "you",
      "options": [
       "Perfect, 4 o'clock suits me.",
-      "Perfect, 4 o'clock fits me.",
-      "Perfect, I come at 4 clock."
+      "Perfect, 4 o'clock fits to me.",
+      "Perfect, I come at 4 o'clock."
      ],
      "correctIndex": 0
     },
@@ -53,9 +53,9 @@
     {
      "who": "you",
      "options": [
-      "It's Ben Schulz – S-C-H-U-L-Z.",
-      "My name is Schulz Ben.",
-      "I am called how Ben Schulz."
+      "It's Ben Schulz. That's S-C-H-U-L-Z.",
+      "I'm called Ben Schulz. One writes it S-C-H-U-L-Z.",
+      "My name is Ben Schulz. You write me S-C-H-U-L-Z."
      ],
      "correctIndex": 0
     },
@@ -77,8 +77,8 @@
      "who": "you",
      "options": [
       "Hello, I'm calling because I need to change my appointment.",
-      "Hello, I call because I must change my appointment.",
-      "Hello, I am calling that I change my appointment."
+      "Hello, I call because I need to change my appointment.",
+      "Hello, I'm calling because I need to change my date."
      ],
      "correctIndex": 0
     },
@@ -90,8 +90,8 @@
      "who": "you",
      "options": [
       "It's Anna Berg, and the appointment is tomorrow at ten.",
-      "I'm Anna Berg, and the appointment is on tomorrow at ten.",
-      "It is Anna Berg, appointment tomorrow ten o'clock."
+      "It's Anna Berg, and the appointment is morning at ten.",
+      "It's Anna Berg, and the appointment is tomorrow by ten o'clock."
      ],
      "correctIndex": 0
     },
@@ -103,8 +103,8 @@
      "who": "you",
      "options": [
       "Thursday afternoon would be fine. What time exactly?",
-      "Thursday afternoon would be fine. At what time exactly?",
-      "Thursday afternoon is fine. Which time is exactly?"
+      "Thursday afternoon would be fine. How late exactly?",
+      "Thursday afternoon would be fine. Which clock is it exactly?"
      ],
      "correctIndex": 0
     },
@@ -115,11 +115,73 @@
     {
      "who": "you",
      "options": [
-      "Perfect. Thank you very much. Could you confirm that by email?",
-      "Perfect. Thank you very much. Can you confirming that per email?",
-      "Perfect. Thanks. Please you send me a email."
+      "Perfect, thank you. Could you confirm that by email?",
+      "Perfect, thank you. Could you confirm me that per email?",
+      "Perfect, thank you. Could you confirm that with a mail letter?"
      ],
      "correctIndex": 0
+    }
+   ]
+  },
+  {
+   "title": "Nachricht hinterlassen",
+   "situation": "Du möchtest deinen Freund Sam anrufen, aber seine Mutter geht ans Telefon.",
+   "lines": [
+    {
+     "who": "Mrs Carter",
+     "text": "Hello?"
+    },
+    {
+     "who": "you",
+     "options": [
+      "Hello, this is Mia. Could I speak to Sam, please?",
+      "Hello, here is Mia. Could I speak Sam, please?",
+      "Hello, I am the Mia. Can I talk Sam, please?"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "who": "Mrs Carter",
+     "text": "I'm afraid he's not in at the moment. He's at football practice."
+    },
+    {
+     "who": "you",
+     "options": [
+      "Oh, I see. Do you know when he'll be back?",
+      "Oh, I see. Do you know when will he be back?",
+      "Oh, so so. Do you know until when he comes back?"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "who": "Mrs Carter",
+     "text": "Around six, I think. Can I take a message?"
+    },
+    {
+     "who": "you",
+     "options": [
+      "Yes, please. Could you ask him to call me back?",
+      "Yes, please. Could you say him that he calls me back?",
+      "Yes, please. Could you ask him for calling me back?"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "who": "Mrs Carter",
+     "text": "Of course. Has he got your number?"
+    },
+    {
+     "who": "you",
+     "options": [
+      "I think so, but I'll give it to you just in case.",
+      "I think yes, but I give it you for the case.",
+      "I believe it, but I'll say it you for safety."
+     ],
+     "correctIndex": 0
+    },
+    {
+     "who": "Mrs Carter",
+     "text": "Right, I've got that. I'll tell him as soon as he gets home."
     }
    ]
   }

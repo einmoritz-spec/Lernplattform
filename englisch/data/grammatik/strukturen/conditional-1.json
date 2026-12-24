@@ -14,14 +14,74 @@
      ],
      [
       "will go",
-      "'ll go"
+      "are going to go",
+      "shall go"
      ],
      [
       "rains"
      ],
      [
       "will watch",
-      "'ll watch"
+      "are going to watch",
+      "shall watch"
+     ]
+    ]
+   },
+   {
+    "title": "Our New Puppy",
+    "text": "We're getting a puppy on Saturday! If he ___ (be) hungry, I ___ (feed) him. If it ___ (be) sunny, we ___ (play) in the garden. Dad says, \"If the puppy ___ (chew) my slippers, you ___ (buy) me new ones!\"",
+    "blanks": [
+     [
+      "is"
+     ],
+     [
+      "will feed",
+      "am going to feed",
+      "shall feed"
+     ],
+     [
+      "is"
+     ],
+     [
+      "will play",
+      "are going to play",
+      "shall play"
+     ],
+     [
+      "chews"
+     ],
+     [
+      "will buy",
+      "are going to buy"
+     ]
+    ]
+   },
+   {
+    "title": "A School Trip",
+    "text": "Tomorrow our class is going to the zoo. If the bus ___ (be) on time, we ___ (arrive) at ten. If we ___ (see) the penguins, I ___ (take) lots of photos. Our teacher ___ (be) angry if anyone ___ (feed) the animals.",
+    "blanks": [
+     [
+      "is"
+     ],
+     [
+      "will arrive",
+      "are going to arrive",
+      "shall arrive"
+     ],
+     [
+      "see"
+     ],
+     [
+      "will take",
+      "am going to take",
+      "shall take"
+     ],
+     [
+      "will be",
+      "is going to be"
+     ],
+     [
+      "feeds"
      ]
     ]
    }
@@ -32,26 +92,94 @@
     "text": "If you ___ (not / revise), you ___ (not / pass) the test. But if you ___ (start) today, you ___ (have) enough time. And if you ___ (need) help, I ___ (explain) it to you.",
     "blanks": [
      [
-      "don't revise",
-      "do not revise"
+      "don't revise"
      ],
      [
       "won't pass",
-      "will not pass"
+      "aren't going to pass"
      ],
      [
       "start"
      ],
      [
       "will have",
-      "'ll have"
+      "are going to have"
      ],
      [
       "need"
      ],
      [
       "will explain",
-      "'ll explain"
+      "am going to explain",
+      "shall explain"
+     ]
+    ]
+   },
+   {
+    "title": "Bake Sale",
+    "text": "Our class is holding a bake sale on Friday. If everyone ___ (bring) a cake, we ___ (have) plenty to sell. We ___ (not / make) much money if we ___ (charge) only 20 cents a slice. If it ___ (not / rain), we ___ (put) the tables in the yard.",
+    "blanks": [
+     [
+      "brings"
+     ],
+     [
+      "will have",
+      "are going to have",
+      "shall have"
+     ],
+     [
+      "won't make",
+      "aren't going to make",
+      "shan't make"
+     ],
+     [
+      "charge"
+     ],
+     [
+      "doesn't rain"
+     ],
+     [
+      "will put",
+      "are going to put",
+      "shall put"
+     ]
+    ]
+   },
+   {
+    "title": "Missing Cat",
+    "text": "Have you seen our cat Pepper? If you ___ (see) her, please ___ (call) us. She is shy, so she ___ (run) away if you ___ (try) to pick her up. If you ___ (put) some food down, she ___ (probably / come) to you. We ___ (not / sleep) until she ___ (be) home again.",
+    "blanks": [
+     [
+      "see"
+     ],
+     [
+      "call",
+      "ring",
+      "phone"
+     ],
+     [
+      "will run",
+      "is going to run"
+     ],
+     [
+      "try"
+     ],
+     [
+      "put"
+     ],
+     [
+      "will probably come",
+      "is probably going to come"
+     ],
+     [
+      "won't sleep",
+      "aren't going to sleep",
+      "shan't sleep"
+     ],
+     [
+      "is",
+      "gets",
+      "comes"
      ]
     ]
    }
@@ -66,21 +194,147 @@
      ],
      [
       "will get",
-      "'ll get"
+      "is going to get"
      ],
      [
       "take"
      ],
      [
       "will be",
-      "'ll be"
+      "is going to be"
      ],
      [
-      "builds"
+      "builds",
+      "has built"
      ],
      [
       "will cycle",
-      "'ll cycle"
+      "am going to cycle",
+      "shall cycle",
+      "will be cycling"
+     ]
+    ]
+   },
+   {
+    "title": "A Summer Job",
+    "text": "Lea wants to work at an ice-cream stall this summer. Unless it ___ (rain) all the time, the stall ___ (be) very busy. If she ___ (get) the job, she ___ (have to) start early. Her boss says she can keep the tips as long as she ___ (be) polite to customers. As soon as she ___ (have) enough money, she ___ (buy) a new bike. She ___ (not / know) whether she likes the work until she ___ (try) it.",
+    "blanks": [
+     [
+      "rains"
+     ],
+     [
+      "will be",
+      "is going to be"
+     ],
+     [
+      "gets"
+     ],
+     [
+      "will have to",
+      "is going to have to"
+     ],
+     [
+      "is"
+     ],
+     [
+      "has",
+      "has got",
+      "has earned",
+      "earns"
+     ],
+     [
+      "will buy",
+      "is going to buy"
+     ],
+     [
+      "won't know",
+      "isn't going to know"
+     ],
+     [
+      "tries",
+      "has tried"
+     ]
+    ]
+   },
+   {
+    "title": "Election Day at School",
+    "text": "Next week we're electing a new student council. If Amir ___ (win), he ___ (try) to get longer lunch breaks. The head teacher ___ (not / agree) unless a clear majority ___ (support) the idea. If Sofia ___ (become) president, ___ (she / keep) her promise about a quiet room? We ___ (find) out when the votes ___ (count, Passiv).",
+    "blanks": [
+     [
+      "wins"
+     ],
+     [
+      "will try",
+      "is going to try"
+     ],
+     [
+      "won't agree",
+      "isn't going to agree"
+     ],
+     [
+      "supports",
+      "support"
+     ],
+     [
+      "becomes"
+     ],
+     [
+      "will she keep",
+      "is she going to keep"
+     ],
+     [
+      "will find",
+      "are going to find",
+      "shall find"
+     ],
+     [
+      "are counted",
+      "have been counted"
+     ]
+    ]
+   }
+  ],
+  "profi": [
+   {
+    "title": "Saving the Reef",
+    "text": "Coral reefs are under threat. If the oceans ___ (keep) warming, more corals ___ (lose) the algae they depend on. Once the water ___ (cool) again, a bleached reef ___ (Modalverb: kann) recover, but only if the stress ___ (not / last) too long. Unless governments ___ (cut) emissions, local protection alone ___ (not / be) enough. If tourists ___ (use) reef-safe sun cream, they ___ (help) a little, although that ___ (not / solve) the main problem.",
+    "blanks": [
+     [
+      "keep",
+      "continue"
+     ],
+     [
+      "will lose",
+      "are going to lose"
+     ],
+     [
+      "cools",
+      "has cooled"
+     ],
+     [
+      "can",
+      "may"
+     ],
+     [
+      "does not last"
+     ],
+     [
+      "cut"
+     ],
+     [
+      "will not be",
+      "is not going to be"
+     ],
+     [
+      "use"
+     ],
+     [
+      "will help",
+      "are going to help"
+     ],
+     [
+      "won't solve",
+      "isn't going to solve"
      ]
     ]
    }
@@ -98,7 +352,8 @@
     {
      "sentence": "If you study hard, you ___ (pass) the exam.",
      "answers": [
-      "will pass"
+      "will pass",
+      "are going to pass"
      ]
     },
     {
@@ -117,7 +372,9 @@
     {
      "sentence": "We ___ (be) late if the bus doesn't come soon.",
      "answers": [
-      "will be"
+      "will be",
+      "are going to be",
+      "shall be"
      ]
     },
     {
@@ -171,9 +428,92 @@
      ]
     },
     {
-     "sentence": "He will text if he ___ (need) anything.",
+     "sentence": "If you ___ (ask) her nicely, she will lend you her bike.",
      "answers": [
-      "needs"
+      "ask"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "If I ___ (give) the rabbit a carrot, it will be happy.",
+     "answers": [
+      "give"
+     ]
+    },
+    {
+     "sentence": "If Mum says yes, we ___ (get) a hamster.",
+     "answers": [
+      "will get",
+      "are going to get",
+      "shall get"
+     ]
+    },
+    {
+     "sentence": "My brother will cry if you ___ (take) his teddy.",
+     "answers": [
+      "take"
+     ]
+    },
+    {
+     "sentence": "If Dad ___ (come) home early, we'll play cards.",
+     "answers": [
+      "comes"
+     ]
+    },
+    {
+     "sentence": "The dog ___ (bark) if a stranger comes to the door.",
+     "answers": [
+      "will bark",
+      "is going to bark"
+     ]
+    },
+    {
+     "sentence": "If you ___ (help) me, I'll help you too.",
+     "answers": [
+      "help"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "I'll show you my new game if you ___ (visit) me.",
+     "answers": [
+      "visit"
+     ]
+    },
+    {
+     "sentence": "If the teacher asks me, I ___ (say) the answer.",
+     "answers": [
+      "will say",
+      "am going to say",
+      "shall say"
+     ]
+    },
+    {
+     "sentence": "If it ___ (be) cold, wear a warm jacket.",
+     "answers": [
+      "is"
+     ]
+    },
+    {
+     "sentence": "We'll miss the film if we ___ (not / go) now.",
+     "answers": [
+      "don't go"
+     ]
+    },
+    {
+     "sentence": "If you eat all those sweets, you ___ (feel) sick.",
+     "answers": [
+      "will feel",
+      "are going to feel"
+     ]
+    },
+    {
+     "sentence": "She ___ (be) sad if her friend moves away.",
+     "answers": [
+      "will be",
+      "is going to be"
      ]
     }
    ]
@@ -183,13 +523,16 @@
     {
      "sentence": "If I ___ (have) time, I will help you.",
      "answers": [
-      "have"
+      "have",
+      "have got"
      ]
     },
     {
      "sentence": "We ___ (miss) the bus if we don't hurry.",
      "answers": [
-      "will miss"
+      "will miss",
+      "are going to miss",
+      "shall miss"
      ]
     },
     {
@@ -205,15 +548,19 @@
      ]
     },
     {
-     "sentence": "If you ___ (not / hurry), you'll be late.",
+     "sentence": "If you ___ (not / water) the plants, they will die.",
      "answers": [
-      "don't hurry"
+      "don't water"
      ]
     },
     {
      "sentence": "We ___ (go) to the beach if it's sunny.",
      "answers": [
-      "will go"
+      "will go",
+      "will be going",
+      "are going to go",
+      "shall go",
+      "are going"
      ]
     },
     {
@@ -225,9 +572,10 @@
    ],
    [
     {
-     "sentence": "You'll pass the test if you ___ (revise) well.",
+     "sentence": "Our cat ___ (hide) under the bed if the doorbell rings.",
      "answers": [
-      "revise"
+      "will hide",
+      "is going to hide"
      ]
     },
     {
@@ -243,9 +591,11 @@
      ]
     },
     {
-     "sentence": "We ___ (stay) home if it rains.",
+     "sentence": "We ___ (stay) at home if it rains.",
      "answers": [
-      "will stay"
+      "will stay",
+      "are going to stay",
+      "shall stay"
      ]
     },
     {
@@ -261,9 +611,95 @@
      ]
     },
     {
-     "sentence": "If it ___ (not / snow), we'll go for a walk.",
+     "sentence": "If the shop ___ (not / have) your size, I'll order it online.",
      "answers": [
-      "doesn't snow"
+      "doesn't have",
+      "hasn't got"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "If you don't wear a helmet, I ___ (not / let) you ride.",
+     "answers": [
+      "won't let",
+      "am not going to let",
+      "shan't let"
+     ]
+    },
+    {
+     "sentence": "If the library ___ (not / be) open, we'll study at my house.",
+     "answers": [
+      "isn't"
+     ]
+    },
+    {
+     "sentence": "He ___ (not / get) a ticket if he waits any longer.",
+     "answers": [
+      "won't get",
+      "isn't going to get"
+     ]
+    },
+    {
+     "sentence": "If my phone ___ (not / work), I'll use my sister's.",
+     "answers": [
+      "doesn't work",
+      "isn't working"
+     ]
+    },
+    {
+     "sentence": "They ___ (not / come) unless you invite them.",
+     "answers": [
+      "won't come",
+      "aren't going to come"
+     ]
+    },
+    {
+     "sentence": "If she ___ (not / like) the present, we can change it.",
+     "answers": [
+      "doesn't like"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "If you ___ (be) thirsty, help yourself to some juice.",
+     "answers": [
+      "are"
+     ]
+    },
+    {
+     "sentence": "If you finish your project, you ___ (dürfen) go home.",
+     "answers": [
+      "can",
+      "may"
+     ]
+    },
+    {
+     "sentence": "If the sky stays clear, we ___ (vielleicht sehen) the comet tonight.",
+     "answers": [
+      "might see",
+      "may see",
+      "could see"
+     ]
+    },
+    {
+     "sentence": "___ (not / forget) your swimming things if you want to come with us.",
+     "answers": [
+      "Don't forget"
+     ]
+    },
+    {
+     "sentence": "If Ben ___ (want), he can borrow my calculator.",
+     "answers": [
+      "wants"
+     ]
+    },
+    {
+     "sentence": "You ___ (solltest) take a coat if you're going to the coast.",
+     "answers": [
+      "should",
+      "ought to"
      ]
     }
    ]
@@ -271,97 +707,162 @@
   "schwer": [
    [
     {
-     "sentence": "You ___ (get) wet if you don't take an umbrella.",
+     "sentence": "Unless the bus ___ (come) soon, we'll have to walk.",
      "answers": [
-      "will get"
+      "comes"
      ]
     },
     {
-     "sentence": "If she ___ (finish) her homework early, she will watch a film.",
+     "sentence": "___ (you / help) me with the dishes if I cook tonight?",
      "answers": [
-      "finishes"
+      "Will you help",
+      "Would you help",
+      "Are you going to help",
+      "Can you help",
+      "Could you help"
      ]
     },
     {
-     "sentence": "If the weather ___ (be) nice tomorrow, we'll go to the beach.",
+     "sentence": "If you ___ (not / feel) better tomorrow, you should see a doctor.",
      "answers": [
-      "is"
+      "don't feel",
+      "aren't feeling"
      ]
     },
     {
-     "sentence": "If they ___ (win) today, they will reach the final.",
+     "sentence": "We ___ (not / start) the game until everybody is here.",
      "answers": [
-      "win"
+      "won't start",
+      "aren't going to start",
+      "aren't starting",
+      "shan't start"
      ]
     },
     {
-     "sentence": "We'll go for a walk if it ___ (stop) raining.",
+     "sentence": "As soon as the rain ___ (stop), we'll go for a walk.",
      "answers": [
-      "stops"
+      "stops",
+      "has stopped"
      ]
     }
    ],
    [
     {
-     "sentence": "You ___ (be) late if you don't leave now.",
-     "answers": [
-      "will be"
-     ]
-    },
-    {
-     "sentence": "If she ___ (finish) early, she'll join us.",
-     "answers": [
-      "finishes"
-     ]
-    },
-    {
-     "sentence": "If the shop ___ (be) open, we can buy some food.",
+     "sentence": "If he ___ (be) still asleep, please don't wake him.",
      "answers": [
       "is"
      ]
     },
     {
-     "sentence": "If they ___ (train) hard, they'll win.",
+     "sentence": "You can stay up late as long as you ___ (not / make) any noise.",
      "answers": [
-      "train"
+      "don't make"
      ]
     },
     {
-     "sentence": "We'll celebrate if we ___ (win) the game.",
+     "sentence": "What ___ (you / do) if they don't let you in?",
      "answers": [
-      "win"
+      "will you do",
+      "are you going to do",
+      "shall you do"
+     ]
+    },
+    {
+     "sentence": "If Grandma ___ (have) her glasses with her, she'll read it to you.",
+     "answers": [
+      "has",
+      "has got"
+     ]
+    },
+    {
+     "sentence": "I ___ (not / tell) anyone unless you want me to.",
+     "answers": [
+      "won't tell",
+      "am not going to tell",
+      "shan't tell"
      ]
     }
    ],
    [
     {
-     "sentence": "You ___ (miss) the train if you don't hurry.",
+     "sentence": "If you ___ (finish) before six, send me a message.",
      "answers": [
-      "will miss"
+      "finish",
+      "have finished"
      ]
     },
     {
-     "sentence": "If he ___ (arrive) on time, we'll start the meeting.",
+     "sentence": "The concert will take place in the hall if the weather ___ (stay) bad.",
      "answers": [
-      "arrives"
+      "stays"
      ]
     },
     {
-     "sentence": "If the weather ___ (improve), we'll travel.",
+     "sentence": "Before you ___ (leave), please switch off all the lights.",
      "answers": [
-      "improves"
+      "leave"
      ]
     },
     {
-     "sentence": "If they ___ (practise), they'll get better.",
+     "sentence": "If nobody ___ (answer) the door, leave the parcel with the neighbours.",
+     "answers": [
+      "answers"
+     ]
+    },
+    {
+     "sentence": "She won't believe it until she ___ (see) it with her own eyes.",
+     "answers": [
+      "sees",
+      "has seen"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "I'll text you as soon as the train ___ (arrive).",
+     "answers": [
+      "arrives",
+      "has arrived"
+     ]
+    },
+    {
+     "sentence": "When the film ___ (finish), we'll go and get a pizza.",
+     "answers": [
+      "finishes",
+      "has finished"
+     ]
+    },
+    {
+     "sentence": "Unless somebody ___ (water) the garden, the tomatoes will die.",
+     "answers": [
+      "waters"
+     ]
+    },
+    {
+     "sentence": "You won't improve unless you ___ (practise) regularly.",
      "answers": [
       "practise"
      ]
     },
     {
-     "sentence": "We'll be happy if it ___ (stop) raining.",
+     "sentence": "I'll wait here until you ___ (come) back.",
      "answers": [
-      "stops"
+      "come",
+      "have come",
+      "get"
+     ]
+    },
+    {
+     "sentence": "If it ___ (still / snow) at seven, school will start later.",
+     "answers": [
+      "is still snowing",
+      "still snows"
+     ]
+    },
+    {
+     "sentence": "Take my number in case you ___ (get) lost.",
+     "answers": [
+      "get"
      ]
     }
    ]
@@ -376,7 +877,7 @@
       ],
       [
        "will miss",
-       "'ll miss"
+       "are going to miss"
       ]
      ]
     },
@@ -389,7 +890,9 @@
       ],
       [
        "will cancel",
-       "'ll cancel"
+       "will have to cancel",
+       "are going to cancel",
+       "shall cancel"
       ]
      ]
     },
@@ -417,18 +920,102 @@
      "sentence": "As soon as I ___ (get) home, I ___ (text) you.",
      "blanks": [
       [
-       "get"
+       "get",
+       "have got",
+       "have gotten"
       ],
       [
        "will text",
-       "'ll text"
+       "am going to text",
+       "shall text"
       ]
      ]
     },
     {
      "sentence": "If you heat water to 100 °C, it ___ (boil).",
      "answers": [
-      "boils"
+      "boils",
+      "will boil"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "If the council ___ (close) the youth club, where ___ (we / meet)?",
+     "blanks": [
+      [
+       "closes"
+      ],
+      [
+       "will we meet",
+       "are we going to meet",
+       "shall we meet"
+      ]
+     ]
+    },
+    {
+     "sentence": "___ (you / be) disappointed if they ___ (not / choose) your design?",
+     "blanks": [
+      [
+       "Will you be",
+       "Are you going to be"
+      ],
+      [
+       "don't choose"
+      ]
+     ]
+    },
+    {
+     "sentence": "Unless he ___ (apologise), she ___ (not / speak) to him again.",
+     "blanks": [
+      [
+       "apologises"
+      ],
+      [
+       "won't speak",
+       "isn't going to speak"
+      ]
+     ]
+    },
+    {
+     "sentence": "When the results ___ (come) out, I ___ (let) you know.",
+     "blanks": [
+      [
+       "come",
+       "have come"
+      ],
+      [
+       "will let",
+       "am going to let",
+       "shall let"
+      ]
+     ]
+    },
+    {
+     "sentence": "If I ___ (not / hear) from you by Friday, I ___ (assume) you aren't coming.",
+     "blanks": [
+      [
+       "don't hear",
+       "haven't heard"
+      ],
+      [
+       "will assume",
+       "am going to assume",
+       "shall assume"
+      ]
+     ]
+    },
+    {
+     "sentence": "Plants ___ (not / grow) if they ___ (not / get) enough light.",
+     "blanks": [
+      [
+       "don't grow",
+       "won't grow",
+       "cannot grow"
+      ],
+      [
+       "don't get"
+      ]
      ]
     }
    ]
@@ -439,44 +1026,49 @@
    "title": "Runde 1",
    "items": [
     {
-     "question": "If it ___, we will stay home.",
+     "question": "If the baby ___, we'll have to be quiet.",
      "options": [
-      "rain",
-      "rains"
+      "will sleep",
+      "sleeps",
+      "slept"
      ],
      "correctIndex": 1
     },
     {
-     "question": "If you study, you ___ pass.",
+     "question": "If you miss the last bus, I ___ you a lift.",
      "options": [
-      "will",
-      "would"
+      "give",
+      "'ll give",
+      "gave"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "Our neighbours will be annoyed if we ___ so much noise.",
+     "options": [
+      "will make",
+      "make",
+      "made"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "If there is time after lunch, we ___ visit the castle.",
+     "options": [
+      "can",
+      "would",
+      "did"
      ],
      "correctIndex": 0
     },
     {
-     "question": "She will be happy if you ___.",
+     "question": "Your ice cream ___ if you don't eat it quickly.",
      "options": [
-      "come",
-      "came"
+      "melt",
+      "melted",
+      "will melt"
      ],
-     "correctIndex": 0
-    },
-    {
-     "question": "If I have time, I ___ help.",
-     "options": [
-      "will",
-      "would"
-     ],
-     "correctIndex": 0
-    },
-    {
-     "question": "We ___ miss the bus if we don't hurry.",
-     "options": [
-      "will",
-      "would"
-     ],
-     "correctIndex": 0
+     "correctIndex": 2
     }
    ]
   },
@@ -484,44 +1076,49 @@
    "title": "Runde 2",
    "items": [
     {
-     "question": "If she ___, she'll catch the train.",
+     "question": "If my cousin ___ to Hamburg, I'll show her the harbour.",
      "options": [
-      "hurry",
-      "hurries"
+      "will come",
+      "comes",
+      "come"
      ],
      "correctIndex": 1
     },
     {
-     "question": "If it ___ sunny, we'll swim.",
+     "question": "If you're tired, ___ to bed.",
      "options": [
-      "is",
-      "was"
+      "you will going",
+      "go",
+      "going"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "I won't go to the party unless you ___ too.",
+     "options": [
+      "don't go",
+      "go",
+      "will go"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "___ you be angry if I borrow your headphones?",
+     "options": [
+      "Will",
+      "Do",
+      "Are"
      ],
      "correctIndex": 0
     },
     {
-     "question": "You'll pass if you ___.",
+     "question": "We'll eat in the garden if it ___ too windy.",
      "options": [
-      "study",
-      "studied"
+      "won't be",
+      "don't be",
+      "isn't"
      ],
-     "correctIndex": 0
-    },
-    {
-     "question": "If we hurry, we ___ arrive on time.",
-     "options": [
-      "will",
-      "would"
-     ],
-     "correctIndex": 0
-    },
-    {
-     "question": "She'll help if you ___ her.",
-     "options": [
-      "ask",
-      "asked"
-     ],
-     "correctIndex": 0
+     "correctIndex": 2
     }
    ]
   },
@@ -529,42 +1126,165 @@
    "title": "Runde 3",
    "items": [
     {
-     "question": "If he ___, he'll pass.",
+     "question": "Which sentence is correct?",
      "options": [
-      "study",
-      "studies"
+      "If she will call, I'll tell her.",
+      "If she calls, I tell her tomorrow.",
+      "If she calls, I'll tell her."
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "Which sentence means 'Wenn ich zu Hause bin, rufe ich dich an'?",
+     "options": [
+      "I'll call you when I get home.",
+      "I'll call you when I will get home.",
+      "I call you if I will be at home."
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "Phone me ___ you have any problems.",
+     "options": [
+      "unless",
+      "until",
+      "if"
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "Which sentence has the correct comma?",
+     "options": [
+      "We'll, go sledging if it snows.",
+      "If it snows, we'll go sledging.",
+      "If it snows we'll, go sledging."
      ],
      "correctIndex": 1
     },
     {
-     "question": "If it ___ cold, we'll stay in.",
+     "question": "If Jonas ___ his key, he'll have to wait outside.",
      "options": [
+      "forget",
+      "forgets",
+      "will forget"
+     ],
+     "correctIndex": 1
+    }
+   ]
+  },
+  {
+   "title": "unless, when, as soon as",
+   "items": [
+    {
+     "question": "You can't go out ___ you tidy your room.",
+     "options": [
+      "if",
+      "unless",
+      "when"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "I'll make some tea ___ the guests arrive.",
+     "options": [
+      "unless",
+      "while not",
+      "as soon as"
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "Unless it ___, we'll walk to school.",
+     "options": [
+      "rains",
+      "doesn't rain",
+      "will rain"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "We won't leave ___ Dad finds his glasses.",
+     "options": [
+      "if",
+      "as soon as",
+      "until"
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "___ it gets dark, the street lights will come on.",
+     "options": [
+      "Unless",
+      "When",
+      "Until"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "You'll be cold ___ you put a jumper on.",
+     "options": [
+      "unless",
+      "if",
+      "when"
+     ],
+     "correctIndex": 0
+    }
+   ]
+  },
+  {
+   "title": "Hauptsatz: will, can, Imperativ",
+   "items": [
+    {
+     "question": "If you want to join the choir, ___ to Ms Hill.",
+     "options": [
+      "you speaking",
+      "speak",
+      "to speak"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "If we save enough, we ___ afford a tent.",
+     "options": [
+      "'ll can",
+      "'ll be able to",
+      "can to"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "If the alarm goes off, ___ the building at once.",
+     "options": [
+      "leave",
+      "leaving",
+      "you left"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "You ___ borrow the camera if you promise to be careful.",
+     "options": [
+      "are",
+      "may",
+      "would have"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "If he keeps training like this, he ___ win a medal.",
+     "options": [
+      "might",
       "is",
-      "was"
+      "did"
      ],
      "correctIndex": 0
     },
     {
-     "question": "You'll succeed if you ___ hard.",
+     "question": "What will you do if your flight ___ cancelled?",
      "options": [
-      "try",
-      "tried"
-     ],
-     "correctIndex": 0
-    },
-    {
-     "question": "If we practise, we ___ improve.",
-     "options": [
-      "will",
-      "would"
-     ],
-     "correctIndex": 0
-    },
-    {
-     "question": "He'll call if he ___ help.",
-     "options": [
-      "need",
-      "needs"
+      "will be",
+      "is",
+      "were"
      ],
      "correctIndex": 1
     }
@@ -628,7 +1348,8 @@
       "will go"
      ]
     }
-   ]
+   ],
+   "subtitle": "will und Simple Present"
   },
   {
    "format": "match",
@@ -656,10 +1377,356 @@
      "right": "as soon as I get home."
     },
     {
-     "left": "If you finish your work early,",
-     "right": "you can leave early."
+     "left": "If you like this song,",
+     "right": "you should hear their new one."
+    }
+   ],
+   "subtitle": "Bedingung und Folge"
+  },
+  {
+   "format": "order",
+   "title": "Sätze bauen",
+   "subtitle": "Bedingungen bauen",
+   "instruction": "Bring die Wörter in die richtige Reihenfolge.",
+   "items": [
+    "If it rains, we'll play inside.",
+    "If we don't run, we'll be late.",
+    "If you feed the ducks, they will follow you.",
+    "What will you do if you don't pass?",
+    "Unless you finish your homework, you can't watch TV.",
+    "As soon as I land, I'll ring you."
+   ]
+  },
+  {
+   "format": "order",
+   "title": "Sätze bauen",
+   "subtitle": "Fragen und Aufforderungen",
+   "instruction": "Bring die Wörter in die richtige Reihenfolge.",
+   "items": [
+    "If you see a wasp, don't move.",
+    "If we invite her, will she come?",
+    "If the hotel is full, where will you stay?",
+    "If the phone rings, can you answer it?",
+    "Unless you hurry, there won't be any seats left."
+   ]
+  },
+  {
+   "format": "free",
+   "title": "Übersetzen",
+   "subtitle": "Deutsch → Englisch",
+   "instruction": "Übersetze ins Englische.",
+   "items": [
+    {
+     "task": "Wenn es morgen regnet, bleiben wir zu Hause.",
+     "answers": [
+      "If it rains tomorrow, we'll stay at home.",
+      "If it rains tomorrow, we are going to stay at home.",
+      "We'll stay at home if it rains tomorrow.",
+      "If it rains tomorrow, we'll stay home.",
+      "We'll stay home if it rains tomorrow."
+     ]
+    },
+    {
+     "task": "Wenn du mir hilfst, helfe ich dir.",
+     "answers": [
+      "If you help me, I'll help you.",
+      "I'll help you if you help me."
+     ]
+    },
+    {
+     "task": "Du wirst den Bus verpassen, wenn du dich nicht beeilst.",
+     "answers": [
+      "You'll miss the bus if you don't hurry.",
+      "You'll miss the bus if you don't hurry up.",
+      "You'll miss the bus unless you hurry.",
+      "You'll miss the bus unless you hurry up.",
+      "If you don't hurry, you'll miss the bus.",
+      "If you don't hurry up, you'll miss the bus.",
+      "Unless you hurry, you'll miss the bus."
+     ]
+    },
+    {
+     "task": "Ich rufe dich an, wenn ich zu Hause bin.",
+     "answers": [
+      "I'll call you when I get home.",
+      "I'll ring you when I get home.",
+      "I'll phone you when I get home.",
+      "I'll call you when I'm at home.",
+      "I'll ring you when I'm at home.",
+      "I'll phone you when I'm at home.",
+      "I'll call you when I'm home.",
+      "When I get home, I'll call you.",
+      "I'll give you a call when I get home.",
+      "I'll call you as soon as I get home."
+     ]
+    },
+    {
+     "task": "Wenn du Hunger hast, nimm dir einen Apfel.",
+     "answers": [
+      "If you're hungry, take an apple.",
+      "If you are hungry, have an apple.",
+      "If you're hungry, help yourself to an apple.",
+      "Take an apple if you're hungry.",
+      "Have an apple if you're hungry.",
+      "Help yourself to an apple if you're hungry."
+     ]
+    }
+   ]
+  },
+  {
+   "format": "free",
+   "title": "Umformen",
+   "subtitle": "Mit unless",
+   "instruction": "Schreibe den Satz mit „unless“ neu.",
+   "items": [
+    {
+     "task": "If you don't water it, the plant will die.",
+     "answers": [
+      "Unless you water it, the plant will die.",
+      "The plant will die unless you water it."
+     ]
+    },
+    {
+     "task": "We'll be late if we don't leave now.",
+     "answers": [
+      "We'll be late unless we leave now.",
+      "Unless we leave now, we'll be late."
+     ]
+    },
+    {
+     "task": "If she doesn't apologise, I won't talk to her.",
+     "answers": [
+      "Unless she apologises, I won't talk to her.",
+      "I won't talk to her unless she apologises."
+     ]
+    },
+    {
+     "task": "You can't come in if you don't have a ticket.",
+     "answers": [
+      "You can't come in unless you have a ticket.",
+      "Unless you have a ticket, you can't come in."
+     ]
+    },
+    {
+     "task": "If it doesn't snow, we can't go skiing.",
+     "answers": [
+      "Unless it snows, we can't go skiing.",
+      "We can't go skiing unless it snows."
+     ]
+    }
+   ]
+  },
+  {
+   "format": "free",
+   "title": "Fehler korrigieren",
+   "subtitle": "Zwei Fehlerquellen: will und s",
+   "instruction": "In jedem Satz steckt ein Fehler. Schreibe den Satz richtig.",
+   "items": [
+    {
+     "task": "If he will ask me, I'll say yes.",
+     "answers": [
+      "If he asks me, I'll say yes."
+     ]
+    },
+    {
+     "task": "If she miss the train, she'll take a taxi.",
+     "answers": [
+      "If she misses the train, she'll take a taxi.",
+      "If she misses the train, she will get a taxi."
+     ]
+    },
+    {
+     "task": "I help you if you want.",
+     "answers": [
+      "I'll help you if you want.",
+      "I can help you if you want."
+     ]
+    },
+    {
+     "task": "We'll go out when the rain will stop.",
+     "answers": [
+      "We'll go out when the rain stops.",
+      "We'll go out when the rain has stopped."
+     ]
+    },
+    {
+     "task": "Unless you don't try it, you won't know.",
+     "answers": [
+      "Unless you try it, you won't know.",
+      "If you don't try it, you won't know."
+     ]
+    }
+   ]
+  },
+  {
+   "format": "spot",
+   "title": "Fehler finden",
+   "subtitle": "Versteckte Fehler",
+   "instruction": "Tippe das falsche Wort an und schreibe die Korrektur daneben.",
+   "items": [
+    {
+     "sentence": "I'll send you a card when I will arrive in Rome.",
+     "wrong": [
+      7,
+      8
+     ],
+     "answers": [
+      "arrive",
+      "get there",
+      "have arrived"
+     ]
+    },
+    {
+     "sentence": "If the dog bark at night, the neighbours will complain.",
+     "wrong": 3,
+     "answers": [
+      "barks"
+     ]
+    },
+    {
+     "sentence": "You can have dessert if you will eat your vegetables.",
+     "wrong": [
+      6,
+      7
+     ],
+     "answers": [
+      "eat",
+      "have eaten"
+     ]
+    },
+    {
+     "sentence": "If we take the short cut, we are be there in ten minutes.",
+     "wrong": 7,
+     "answers": [
+      "'ll",
+      "will",
+      "can",
+      "should",
+      "may",
+      "might"
+     ]
+    },
+    {
+     "sentence": "She won't go to bed until her mum will read her a story.",
+     "wrong": [
+      8,
+      9
+     ],
+     "answers": [
+      "reads",
+      "has read"
+     ]
+    },
+    {
+     "sentence": "If it gets any hotter, the chocolate melting in your bag.",
+     "wrong": 7,
+     "answers": [
+      "will melt",
+      "is going to melt",
+      "melts"
+     ]
+    }
+   ]
+  },
+  {
+   "format": "match",
+   "title": "Satzhälften verbinden",
+   "subtitle": "Was passiert dann?",
+   "instruction": "Verbinde die Satzanfänge mit dem passenden Ende.",
+   "pairs": [
+    {
+     "left": "If you leave milk in the sun,",
+     "right": "it will go sour."
+    },
+    {
+     "left": "If you're looking for the scissors,",
+     "right": "try the kitchen drawer."
+    },
+    {
+     "left": "Unless we book early,",
+     "right": "there won't be any tickets left."
+    },
+    {
+     "left": "When spring comes,",
+     "right": "the swallows will return."
+    },
+    {
+     "left": "If my alarm doesn't go off,",
+     "right": "I'll oversleep."
+    },
+    {
+     "left": "If you want to borrow my bike,",
+     "right": "just ask."
+    }
+   ]
+  },
+  {
+   "format": "sort",
+   "title": "Zuordnen",
+   "subtitle": "Richtig oder falsch?",
+   "instruction": "Ordne die Sätze ein: Ist der Typ-I-Satz richtig gebildet?",
+   "categories": [
+    "richtig",
+    "falsch"
+   ],
+   "items": [
+    {
+     "text": "If he rings, I'll answer.",
+     "cat": 0
+    },
+    {
+     "text": "If he will ring, I'll answer.",
+     "cat": 1
+    },
+    {
+     "text": "I'll stay unless you want me to go.",
+     "cat": 0
+    },
+    {
+     "text": "We go to the lake if it will be warm.",
+     "cat": 1
+    },
+    {
+     "text": "Call me if you need anything.",
+     "cat": 0
+    },
+    {
+     "text": "If she study, she'll pass.",
+     "cat": 1
+    },
+    {
+     "text": "When I'm older, I'll travel a lot.",
+     "cat": 0
+    },
+    {
+     "text": "Unless you don't stop, I'll shout.",
+     "cat": 1
     }
    ]
   }
- ]
+ ],
+ "exerciseTitles": {
+  "leicht": [
+   "",
+   "",
+   "Pets und Familie",
+   "Komma und Reihenfolge"
+  ],
+  "mittel": [
+   "",
+   "",
+   "Verneinungen",
+   "can, might, Imperativ"
+  ],
+  "schwer": [
+   "",
+   "",
+   "",
+   "if, when, unless, as soon as"
+  ],
+  "profi": [
+   "",
+   "Mehrere Lücken"
+  ]
+ }
 }

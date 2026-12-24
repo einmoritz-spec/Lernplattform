@@ -115,7 +115,7 @@
   {
    "en": "carpet",
    "de": "Teppich",
-   "example": "There's a red [carpet] in the hall."
+   "example": "I sit on the soft [carpet] and play with my cat."
   },
   {
    "en": "upstairs",
@@ -148,9 +148,49 @@
    "example": "What's your [address]?"
   },
   {
-   "en": "neighbour",
-   "de": "Nachbar(in)",
-   "example": "Our [neighbours] are very nice."
+   "en": "balcony",
+   "de": "Balkon",
+   "example": "Our flat hasn't got a garden, but it has a small [balcony]."
+  },
+  {
+   "en": "hall",
+   "de": "Flur, Diele",
+   "example": "Leave your shoes in the [hall], next to the front door."
+  },
+  {
+   "en": "roof",
+   "de": "Dach",
+   "example": "The cat is sitting on the [roof] of the house."
+  },
+  {
+   "en": "mirror",
+   "de": "Spiegel",
+   "example": "She looked at herself in the [mirror]."
+  },
+  {
+   "en": "curtain",
+   "de": "Vorhang",
+   "example": "Close the [curtains] – it's getting dark outside."
+  },
+  {
+   "en": "cooker",
+   "de": "Herd",
+   "example": "Be careful, the [cooker] is still hot."
+  },
+  {
+   "en": "sink",
+   "de": "Spüle, Waschbecken",
+   "example": "Put the dirty cups in the [sink]."
+  },
+  {
+   "en": "to lay the table",
+   "de": "den Tisch decken",
+   "example": "Can you [lay the table]? Dinner is nearly ready."
+  },
+  {
+   "en": "to move house",
+   "de": "umziehen",
+   "example": "We're going to [move house] next month."
   }
  ]
 }

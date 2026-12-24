@@ -1,0 +1,1622 @@
+{
+ "id": "grammatik-mix-abitur",
+ "title": "Grammatik-Mix fürs Abitur",
+ "grade": 12,
+ "explanation": "grammatik-mix-abitur.html",
+ "gapTexts": {
+  "leicht": [
+   {
+    "title": "The Old Cinema",
+    "text": "The cinema in our town ___ (build) in 1928. It ___ (close) since 2019. Last spring a group of students ___ (start) a campaign. They have been ___ (collect) money ever since. If they ___ (get) enough, the doors ___ (open) again next year.",
+    "blanks": [
+     [
+      "was built"
+     ],
+     [
+      "has been closed",
+      "has been shut"
+     ],
+     [
+      "started",
+      "began"
+     ],
+     [
+      "collecting"
+     ],
+     [
+      "get",
+      "receive"
+     ],
+     [
+      "will open",
+      "will be opened"
+     ]
+    ]
+   },
+   {
+    "title": "A Message from Abroad",
+    "text": "By the time you read this, I ___ (arrive) in Toronto. I ___ (look, gerade) forward to meeting my host family. My host mother says she ___ (prepare) my room all week. If I ___ (have) more courage, I would ring her now. I promise I ___ (write) as soon as I ___ (land).",
+    "blanks": [
+     [
+      "will have arrived"
+     ],
+     [
+      "am looking"
+     ],
+     [
+      "has been preparing",
+      "has prepared"
+     ],
+     [
+      "had"
+     ],
+     [
+      "will write",
+      "will be writing"
+     ],
+     [
+      "land"
+     ]
+    ]
+   },
+   {
+    "title": "Volunteers",
+    "text": "___ (Finish – schon beendet) their exams, Ali and Rosa decided ___ (help) at a food bank. They enjoy ___ (meet) new people. The food ___ (donate, regelmäßig) by local shops. The manager said they ___ (can) start on Monday.",
+    "blanks": [
+     [
+      "Having finished"
+     ],
+     [
+      "to help"
+     ],
+     [
+      "meeting"
+     ],
+     [
+      "is donated"
+     ],
+     [
+      "could"
+     ]
+    ]
+   }
+  ],
+  "mittel": [
+   {
+    "title": "Science Fair",
+    "text": "Never ___ (I / see, Past Perfect) so many inventions in one room. A boy ___ (explain) his solar oven attracted a crowd. He said he ___ (work) on it for months. If the judges ___ (ignore) him, I would have been furious. His oven is said ___ (cost) less than ten pounds.",
+    "blanks": [
+     [
+      "had I seen"
+     ],
+     [
+      "explaining"
+     ],
+     [
+      "had been working",
+      "had worked"
+     ],
+     [
+      "had ignored"
+     ],
+     [
+      "to have cost"
+     ]
+    ]
+   },
+   {
+    "title": "Interview",
+    "text": "\"I avoid ___ (read) reviews,\" the author said. She admitted that she ___ (once / throw) a newspaper out of the window. Her new novel, ___ (set) in 1960s Glasgow, ___ (praise) by many critics. \"Had I known how hard it would be, I ___ (never / start).\"",
+    "blanks": [
+     [
+      "reading"
+     ],
+     [
+      "had once thrown",
+      "once threw"
+     ],
+     [
+      "set"
+     ],
+     [
+      "has been praised"
+     ],
+     [
+      "would never have started",
+      "would never have begun"
+     ]
+    ]
+   },
+   {
+    "title": "Flood",
+    "text": "The river ___ (rise) for days before the town ___ (evacuate). Residents were advised ___ (take) only essential items. ___ (not / want) to leave her dog, one woman refused ___ (go). Had the dam ___ (break), the whole valley would have been flooded.",
+    "blanks": [
+     [
+      "had been rising"
+     ],
+     [
+      "was evacuated"
+     ],
+     [
+      "to take"
+     ],
+     [
+      "Not wanting",
+      "Not wishing"
+     ],
+     [
+      "to go"
+     ],
+     [
+      "broken",
+      "burst"
+     ]
+    ]
+   }
+  ],
+  "schwer": [
+   {
+    "title": "Democracy and Youth",
+    "text": "It ___ (often / argue – Passiv, Present Perfect) that young people are not interested in politics. Yet, ___ (face) with issues such as climate change, many ___ (take, bis heute) to the streets. Only when their voices ___ (hear) will they trust institutions. Were parliament ___ (lower) the voting age, turnout might well rise. Not only ___ (this / benefit, would) the young, it would also renew public debate.",
+    "blanks": [
+     [
+      "has often been argued"
+     ],
+     [
+      "faced"
+     ],
+     [
+      "have taken"
+     ],
+     [
+      "are heard"
+     ],
+     [
+      "to lower"
+     ],
+     [
+      "would this benefit"
+     ]
+    ]
+   },
+   {
+    "title": "A Literary Discovery",
+    "text": "The manuscript, ___ (believe) to have been lost, ___ (turn up) in an attic last year. Experts suspect it ___ (be) genuine. Hardly ___ (the news / break) when offers began to pour in. The owner, ___ (Relativpronomen) grandmother had kept the box, says she has no intention of ___ (sell) it. She would rather it ___ (display) in a library.",
+    "blanks": [
+     [
+      "believed"
+     ],
+     [
+      "turned up"
+     ],
+     [
+      "to be"
+     ],
+     [
+      "had the news broken"
+     ],
+     [
+      "whose"
+     ],
+     [
+      "selling"
+     ],
+     [
+      "were displayed",
+      "was displayed"
+     ]
+    ]
+   },
+   {
+    "title": "Artificial Intelligence",
+    "text": "By 2040, machines ___ (take over) many routine tasks. ___ (witness) earlier revolutions, historians warn against panic. It is essential that workers ___ (retrain, Passiv). If governments ___ (act) sooner, fewer people would be worried now. The question is no longer whether change ___ (come) but how we cope with ___.",
+    "blanks": [
+     [
+      "will have taken over"
+     ],
+     [
+      "Having witnessed"
+     ],
+     [
+      "be retrained",
+      "should be retrained"
+     ],
+     [
+      "had acted"
+     ],
+     [
+      "will come"
+     ],
+     [
+      "it"
+     ]
+    ]
+   }
+  ],
+  "profi": [
+   {
+    "title": "Commentary: The Right to Repair",
+    "text": "Little ___ (we / suspect) that a phone ___ (buy) today might be useless in three years. Manufacturers are accused ___ (make) repairs deliberately difficult. Had lawmakers ___ (intervene) earlier, mountains of waste ___ (could / avoid, Passiv). Consumers, ___ (pay) high prices, deserve better. It is high time the industry ___ (be) held to account. Far from ___ (harm) innovation, such rules would encourage it.",
+    "blanks": [
+     [
+      "did we suspect"
+     ],
+     [
+      "bought"
+     ],
+     [
+      "of making"
+     ],
+     [
+      "intervened"
+     ],
+     [
+      "could have been avoided",
+      "might have been avoided"
+     ],
+     [
+      "having paid"
+     ],
+     [
+      "was",
+      "were"
+     ],
+     [
+      "harming"
+     ]
+    ]
+   }
+  ]
+ },
+ "exercises": {
+  "leicht": [
+   [
+    {
+     "sentence": "I ___ (live) here since 2015.",
+     "answers": [
+      "have lived",
+      "have been living"
+     ]
+    },
+    {
+     "sentence": "While we ___ (watch) the film, the lights went out.",
+     "answers": [
+      "were watching",
+      "watched"
+     ]
+    },
+    {
+     "sentence": "By the time the police arrived, the thief ___ (escape).",
+     "answers": [
+      "had escaped"
+     ]
+    },
+    {
+     "sentence": "Look at those clouds! It ___ (rain).",
+     "answers": [
+      "is going to rain"
+     ]
+    },
+    {
+     "sentence": "This time tomorrow we ___ (fly) to Rome.",
+     "answers": [
+      "will be flying"
+     ]
+    },
+    {
+     "sentence": "She ___ (visit) Japan twice so far.",
+     "answers": [
+      "has visited",
+      "has been to"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "If it ___ (rain), the match will be cancelled.",
+     "answers": [
+      "rains"
+     ]
+    },
+    {
+     "sentence": "If I ___ (know) her address, I would write to her.",
+     "answers": [
+      "knew"
+     ]
+    },
+    {
+     "sentence": "If they had left earlier, they ___ (not / miss) the train.",
+     "answers": [
+      "would not have missed",
+      "wouldn't have missed",
+      "might not have missed",
+      "could not have missed"
+     ]
+    },
+    {
+     "sentence": "Unless you ___ (hurry), you will be late.",
+     "answers": [
+      "hurry"
+     ]
+    },
+    {
+     "sentence": "If water ___ (freeze), it expands.",
+     "answers": [
+      "freezes"
+     ]
+    },
+    {
+     "sentence": "I'd have helped you if you ___ (ask).",
+     "answers": [
+      "had asked"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "The letter ___ (send) yesterday.",
+     "answers": [
+      "was sent"
+     ]
+    },
+    {
+     "sentence": "English ___ (speak) all over the world.",
+     "answers": [
+      "is spoken"
+     ]
+    },
+    {
+     "sentence": "The bridge ___ (repair) at the moment.",
+     "answers": [
+      "is being repaired"
+     ]
+    },
+    {
+     "sentence": "The winner ___ (announce) tomorrow.",
+     "answers": [
+      "will be announced",
+      "is going to be announced",
+      "is to be announced"
+     ]
+    },
+    {
+     "sentence": "My bike ___ (steal) – it's gone!",
+     "answers": [
+      "has been stolen"
+     ]
+    },
+    {
+     "sentence": "The work must ___ (finish) by Friday.",
+     "answers": [
+      "be finished"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "She said she ___ (be) tired. (indirekte Rede)",
+     "answers": [
+      "was",
+      "had been"
+     ]
+    },
+    {
+     "sentence": "He told me he ___ (see) the film before.",
+     "answers": [
+      "had seen"
+     ]
+    },
+    {
+     "sentence": "Mum asked me where I ___ (be) the night before.",
+     "answers": [
+      "had been"
+     ]
+    },
+    {
+     "sentence": "I enjoy ___ (cook) for friends.",
+     "answers": [
+      "cooking"
+     ]
+    },
+    {
+     "sentence": "We can't afford ___ (buy) a new car.",
+     "answers": [
+      "to buy"
+     ]
+    },
+    {
+     "sentence": "___ (smoke) is not allowed here.",
+     "answers": [
+      "Smoking"
+     ]
+    }
+   ]
+  ],
+  "mittel": [
+   [
+    {
+     "sentence": "When I met her, she ___ (wait) for two hours.",
+     "answers": [
+      "had been waiting"
+     ]
+    },
+    {
+     "sentence": "How long ___ you ___ (know) each other?",
+     "blanks": [
+      [
+       "have"
+      ],
+      [
+       "known"
+      ]
+     ]
+    },
+    {
+     "sentence": "I ___ (not / see) him since he moved away.",
+     "answers": [
+      "have not seen",
+      "haven't seen"
+     ]
+    },
+    {
+     "sentence": "The Smiths ___ (live) in York for ten years before they moved.",
+     "answers": [
+      "had lived",
+      "had been living"
+     ]
+    },
+    {
+     "sentence": "By next June, I ___ (finish) school.",
+     "answers": [
+      "will have finished"
+     ]
+    },
+    {
+     "sentence": "He ___ (always / leave) his things everywhere – it drives me mad!",
+     "answers": [
+      "is always leaving",
+      "always leaves"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "___ (not / know) what to say, I kept quiet.",
+     "answers": [
+      "Not knowing"
+     ]
+    },
+    {
+     "sentence": "The girl ___ (sit) next to me is from Peru.",
+     "answers": [
+      "sitting"
+     ]
+    },
+    {
+     "sentence": "Cars ___ (make) in this factory are exported to China.",
+     "answers": [
+      "made"
+     ]
+    },
+    {
+     "sentence": "___ (see) from the air, the city looks tiny.",
+     "answers": [
+      "Seen"
+     ]
+    },
+    {
+     "sentence": "___ (finish) her homework, she went out. (nacheinander)",
+     "answers": [
+      "Having finished"
+     ]
+    },
+    {
+     "sentence": "There were lots of people ___ (queue) outside.",
+     "answers": [
+      "queuing",
+      "queueing"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "Never ___ I heard such nonsense.",
+     "answers": [
+      "have"
+     ]
+    },
+    {
+     "sentence": "Not until midnight ___ we reach the hotel.",
+     "answers": [
+      "did"
+     ]
+    },
+    {
+     "sentence": "Only then ___ he understand his mistake.",
+     "answers": [
+      "did"
+     ]
+    },
+    {
+     "sentence": "No sooner had she sat down ___ the phone rang.",
+     "answers": [
+      "than"
+     ]
+    },
+    {
+     "sentence": "Under no circumstances ___ you leave the children alone.",
+     "answers": [
+      "should",
+      "must",
+      "may"
+     ]
+    },
+    {
+     "sentence": "So tired ___ I that I fell asleep at once.",
+     "answers": [
+      "was"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "The man is said ___ (be) a millionaire.",
+     "answers": [
+      "to be"
+     ]
+    },
+    {
+     "sentence": "He is believed ___ (leave) the country last week.",
+     "answers": [
+      "to have left"
+     ]
+    },
+    {
+     "sentence": "It ___ (report) that the talks have failed.",
+     "answers": [
+      "is reported",
+      "has been reported",
+      "was reported",
+      "is being reported"
+     ]
+    },
+    {
+     "sentence": "She denied ___ (take) the money.",
+     "answers": [
+      "taking",
+      "having taken"
+     ]
+    },
+    {
+     "sentence": "Remember ___ (lock) the door when you go.",
+     "answers": [
+      "to lock"
+     ]
+    },
+    {
+     "sentence": "I regret ___ (not / study) harder at school.",
+     "answers": [
+      "not studying",
+      "not having studied"
+     ]
+    }
+   ]
+  ],
+  "schwer": [
+   [
+    {
+     "sentence": "If he had taken my advice, he ___ (not / be) in trouble now.",
+     "answers": [
+      "would not be",
+      "wouldn't be"
+     ]
+    },
+    {
+     "sentence": "If she were more organised, she ___ (not / forget) the meeting yesterday.",
+     "answers": [
+      "would not have forgotten",
+      "wouldn't have forgotten"
+     ]
+    },
+    {
+     "sentence": "___ I known about the strike, I would have stayed at home.",
+     "answers": [
+      "Had"
+     ]
+    },
+    {
+     "sentence": "___ you change your mind, let us know.",
+     "answers": [
+      "Should"
+     ]
+    },
+    {
+     "sentence": "___ it not for her support, I'd give up.",
+     "answers": [
+      "Were"
+     ]
+    },
+    {
+     "sentence": "But for your warning, we ___ (walk) straight into the trap.",
+     "answers": [
+      "would have walked",
+      "would've walked",
+      "might have walked"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "She suggested ___ (take) a later train.",
+     "answers": [
+      "taking"
+     ]
+    },
+    {
+     "sentence": "He threatened ___ (call) the police.",
+     "answers": [
+      "to call"
+     ]
+    },
+    {
+     "sentence": "They accused him of ___ (lie) to the court.",
+     "answers": [
+      "lying",
+      "having lied"
+     ]
+    },
+    {
+     "sentence": "I'm not used to ___ (get) up so early.",
+     "answers": [
+      "getting"
+     ]
+    },
+    {
+     "sentence": "There's no point in ___ (complain).",
+     "answers": [
+      "complaining"
+     ]
+    },
+    {
+     "sentence": "She was made ___ (apologise) in front of everyone.",
+     "answers": [
+      "to apologise"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "\"Don't go out alone,\" she said. → She warned me ___ out alone. (go)",
+     "answers": [
+      "not to go"
+     ]
+    },
+    {
+     "sentence": "\"I broke the vase.\" → He admitted ___ the vase. (break)",
+     "answers": [
+      "breaking",
+      "having broken"
+     ]
+    },
+    {
+     "sentence": "\"Will you be here tomorrow?\" → He asked if I ___ there the next day. (be)",
+     "answers": [
+      "would be"
+     ]
+    },
+    {
+     "sentence": "\"We must leave.\" → They said they ___ to leave. (have)",
+     "answers": [
+      "had"
+     ]
+    },
+    {
+     "sentence": "\"Why did you do it?\" → She asked me why I ___ it. (do)",
+     "answers": [
+      "had done",
+      "did"
+     ]
+    },
+    {
+     "sentence": "\"I'll pay you back.\" → He promised ___ me back. (pay)",
+     "answers": [
+      "to pay"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "He is thought to ___ (work) abroad at present.",
+     "answers": [
+      "be working"
+     ]
+    },
+    {
+     "sentence": "The painting is believed to ___ (steal) during the war.",
+     "answers": [
+      "have been stolen"
+     ]
+    },
+    {
+     "sentence": "I don't mind ___ (interrupt) if it's important. (Passiv)",
+     "answers": [
+      "being interrupted"
+     ]
+    },
+    {
+     "sentence": "She'd like ___ (tell) the truth years ago. (Passiv, Vergangenheit)",
+     "answers": [
+      "to have been told"
+     ]
+    },
+    {
+     "sentence": "The patient was lucky ___ (see) by a specialist so quickly. (Passiv)",
+     "answers": [
+      "to be seen",
+      "to have been seen"
+     ]
+    },
+    {
+     "sentence": "___ (tell) so many times, he ought to know the rule by now. (Passiv, Partizip)",
+     "answers": [
+      "Having been told",
+      "Told"
+     ]
+    }
+   ]
+  ],
+  "profi": [
+   [
+    {
+     "sentence": "Had the warning ___ (take) seriously, the disaster ___ (could / prevent).",
+     "blanks": [
+      [
+       "been taken"
+      ],
+      [
+       "could have been prevented"
+      ]
+     ]
+    },
+    {
+     "sentence": "Not only ___ the company ___ (ignore) the reports, but it also dismissed the man who had written them.",
+     "blanks": [
+      [
+       "did"
+      ],
+      [
+       "ignore"
+      ]
+     ]
+    },
+    {
+     "sentence": "___ (grow) up near the sea, she says she cannot imagine ___ (live) inland.",
+     "blanks": [
+      [
+       "Having grown",
+       "Growing"
+      ],
+      [
+       "living"
+      ]
+     ]
+    },
+    {
+     "sentence": "He claimed ___ (never / meet) the woman, although witnesses said they ___ (see) them together.",
+     "blanks": [
+      [
+       "never to have met",
+       "to have never met"
+      ],
+      [
+       "had seen"
+      ]
+     ]
+    },
+    {
+     "sentence": "If the law ___ (pass) last year, fewer species ___ (be) at risk today.",
+     "blanks": [
+      [
+       "had been passed"
+      ],
+      [
+       "would be",
+       "might be"
+      ]
+     ]
+    },
+    {
+     "sentence": "The suspect is reported ___ (arrest) while ___ (try) to board a plane.",
+     "blanks": [
+      [
+       "to have been arrested"
+      ],
+      [
+       "trying"
+      ]
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "By the end of the century, sea levels ___ (rise) considerably, ___ (force) millions to move.",
+     "blanks": [
+      [
+       "will have risen",
+       "may have risen",
+       "could have risen"
+      ],
+      [
+       "forcing"
+      ]
+     ]
+    },
+    {
+     "sentence": "Scarcely ___ the speaker ___ (begin) when somebody interrupted her.",
+     "blanks": [
+      [
+       "had"
+      ],
+      [
+       "begun"
+      ]
+     ]
+    },
+    {
+     "sentence": "She would rather we ___ (not / mention) the matter, which ___ (discuss) behind closed doors at the moment.",
+     "blanks": [
+      [
+       "did not mention",
+       "didn't mention"
+      ],
+      [
+       "is being discussed"
+      ]
+     ]
+    },
+    {
+     "sentence": "Much ___ I admire his courage, I cannot approve of his ___ (break) the law.",
+     "blanks": [
+      [
+       "as"
+      ],
+      [
+       "breaking"
+      ]
+     ]
+    },
+    {
+     "sentence": "The report, ___ findings ___ (publish) last week, calls for urgent action.",
+     "blanks": [
+      [
+       "whose"
+      ],
+      [
+       "were published"
+      ]
+     ]
+    },
+    {
+     "sentence": "It's high time we ___ (stop) ___ (pretend) that nothing is wrong.",
+     "blanks": [
+      [
+       "stopped"
+      ],
+      [
+       "pretending"
+      ]
+     ]
+    }
+   ]
+  ]
+ },
+ "exerciseTitles": {
+  "leicht": [
+   "Zeiten",
+   "Conditionals",
+   "Passiv",
+   "Reported Speech und Gerund"
+  ],
+  "mittel": [
+   "Zeiten im Zusammenhang",
+   "Partizipien",
+   "Inversion",
+   "Berichtsverben und Gerund"
+  ],
+  "schwer": [
+   "Mixed Conditionals und Inversion",
+   "Gerund oder Infinitiv?",
+   "Direkte Rede umformen",
+   "Infinitiv- und Passivformen"
+  ],
+  "profi": [
+   "Alles in einem Satz",
+   "Endspurt"
+  ]
+ },
+ "multipleChoice": [
+  {
+   "title": "Zeiten",
+   "items": [
+    {
+     "question": "I ___ this book for weeks and I'm still not through.",
+     "options": [
+      "have been reading",
+      "am reading",
+      "read",
+      "had read"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "When we reached the station, the train ___.",
+     "options": [
+      "has already left",
+      "had already left",
+      "already leaves",
+      "was already leave"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "Next Friday at this time I ___ on a beach.",
+     "options": [
+      "will have lain",
+      "lie",
+      "will be lying",
+      "am lain"
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "She ___ to Paris last autumn.",
+     "options": [
+      "moved",
+      "has moved",
+      "had been moving",
+      "moves"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "Water ___ at 100 degrees Celsius at sea level.",
+     "options": [
+      "is boiling",
+      "boils",
+      "has boiled",
+      "will be boil"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "Once you ___ the form, we will contact you.",
+     "options": [
+      "will complete",
+      "completed",
+      "have completed",
+      "will have completed"
+     ],
+     "correctIndex": 2
+    }
+   ]
+  },
+  {
+   "title": "Conditionals und Passiv",
+   "items": [
+    {
+     "question": "If I ___ you, I would accept the offer.",
+     "options": [
+      "had been",
+      "were",
+      "would be",
+      "am"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "If she had caught the bus, she ___ here by now.",
+     "options": [
+      "will be",
+      "had been",
+      "would be",
+      "is"
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "The new stadium ___ next year.",
+     "options": [
+      "will open be",
+      "is opening it",
+      "will be opening by",
+      "will be opened"
+     ],
+     "correctIndex": 3
+    },
+    {
+     "question": "He was seen ___ the building at midnight.",
+     "options": [
+      "leave",
+      "to leave",
+      "left",
+      "that he left"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "I had my bike ___ yesterday.",
+     "options": [
+      "repair",
+      "to repair",
+      "repaired",
+      "repairing"
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "The house is said ___ in 1600.",
+     "options": [
+      "to be building",
+      "having built",
+      "that it was built",
+      "to have been built"
+     ],
+     "correctIndex": 3
+    }
+   ]
+  },
+  {
+   "title": "Partizipien und Inversion",
+   "items": [
+    {
+     "question": "___ by the noise, the baby started to cry.",
+     "options": [
+      "Waking",
+      "Having woken",
+      "Woken",
+      "To wake"
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "___ all the evidence, the jury reached a verdict.",
+     "options": [
+      "Heard",
+      "Been hearing",
+      "Having been heard",
+      "Having heard"
+     ],
+     "correctIndex": 3
+    },
+    {
+     "question": "Rarely ___ such a moving speech.",
+     "options": [
+      "have I heard",
+      "I have heard",
+      "I heard",
+      "heard I"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "Only after the meeting ___ how serious the situation was.",
+     "options": [
+      "she realised",
+      "she did realise",
+      "did she realise",
+      "realised she"
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "The students ___ in the hall are waiting for their results.",
+     "options": [
+      "sat down",
+      "who sitting",
+      "are sitting",
+      "sitting"
+     ],
+     "correctIndex": 3
+    },
+    {
+     "question": "Not until 1928 ___ all British women get equal voting rights with men.",
+     "options": [
+      "did",
+      "had",
+      "were",
+      "have"
+     ],
+     "correctIndex": 0
+    }
+   ]
+  },
+  {
+   "title": "Fehlerfallen",
+   "items": [
+    {
+     "question": "Which sentence is correct?",
+     "options": [
+      "I have known her for five years.",
+      "I know her since five years.",
+      "I have known her since five years."
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "Which sentence is correct?",
+     "options": [
+      "If he would have asked, I would have helped.",
+      "If he had asked, I would have helped.",
+      "If he asked, I would had helped."
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "Which sentence is correct?",
+     "options": [
+      "She said me that she was busy.",
+      "She told to me she was busy.",
+      "She told me that she was busy."
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "Which sentence is correct?",
+     "options": [
+      "I'm looking forward to see you.",
+      "I'm looking forward to seeing you.",
+      "I look forward seeing you."
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "Which sentence is correct?",
+     "options": [
+      "The informations are useful.",
+      "The information are useful.",
+      "The information is useful."
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "Which sentence is correct?",
+     "options": [
+      "I did my homework before I went out.",
+      "I made my homework before I went out.",
+      "I have done my homework before I went out."
+     ],
+     "correctIndex": 0
+    }
+   ]
+  }
+ ],
+ "more": [
+  {
+   "format": "spot",
+   "title": "Fehler finden",
+   "subtitle": "Klausurfehler 1: Zeiten",
+   "instruction": "Tippe das falsche Wort an und schreibe die Korrektur daneben.",
+   "items": [
+    {
+     "sentence": "I am living in Halle since 2012.",
+     "wrong": [
+      1,
+      2
+     ],
+     "answers": [
+      "have been living",
+      "have lived"
+     ]
+    },
+    {
+     "sentence": "Yesterday we have visited the museum.",
+     "wrong": [
+      2,
+      3
+     ],
+     "answers": [
+      "visited"
+     ]
+    },
+    {
+     "sentence": "If I will have time, I'll call you.",
+     "wrong": [
+      2,
+      3
+     ],
+     "answers": [
+      "have"
+     ]
+    },
+    {
+     "sentence": "She works here for three years now.",
+     "wrong": 1,
+     "answers": [
+      "has worked",
+      "has been working"
+     ]
+    },
+    {
+     "sentence": "When I arrived, they already left.",
+     "wrong": 5,
+     "answers": [
+      "had left"
+     ]
+    },
+    {
+     "sentence": "He said he will come the following day.",
+     "wrong": 3,
+     "answers": [
+      "would"
+     ]
+    }
+   ]
+  },
+  {
+   "format": "spot",
+   "title": "Fehler finden",
+   "subtitle": "Klausurfehler 2: Formen",
+   "instruction": "Tippe das falsche Wort an und schreibe die Korrektur daneben.",
+   "items": [
+    {
+     "sentence": "I'm interested to learn about other cultures.",
+     "wrong": [
+      2,
+      3
+     ],
+     "answers": [
+      "in learning"
+     ]
+    },
+    {
+     "sentence": "The police is looking for the driver.",
+     "wrong": 2,
+     "answers": [
+      "are"
+     ]
+    },
+    {
+     "sentence": "He gave me some good advices.",
+     "wrong": 5,
+     "answers": [
+      "advice"
+     ]
+    },
+    {
+     "sentence": "My grandma was born 1950.",
+     "wrong": 3,
+     "answers": [
+      "born in"
+     ]
+    },
+    {
+     "sentence": "Despite she was tired, she carried on.",
+     "wrong": 0,
+     "answers": [
+      "Although",
+      "Even though",
+      "Though"
+     ]
+    },
+    {
+     "sentence": "Since I did not knew the answer, I guessed.",
+     "wrong": 4,
+     "answers": [
+      "know"
+     ]
+    }
+   ]
+  },
+  {
+   "format": "free",
+   "title": "Umformen",
+   "subtitle": "Abitur-Werkzeuge",
+   "instruction": "Forme um, wie es vorne steht, und schreibe den ganzen Satz.",
+   "items": [
+    {
+     "task": "Passiv: Somebody has broken the window",
+     "answers": [
+      "The window has been broken.",
+      "The window has been broken by somebody."
+     ]
+    },
+    {
+     "task": "Partizip: Because he felt ill, he went home",
+     "answers": [
+      "Feeling ill, he went home.",
+      "He went home, feeling ill."
+     ]
+    },
+    {
+     "task": "Reported: \"I am leaving,\" she said",
+     "answers": [
+      "She said that she was leaving."
+     ]
+    },
+    {
+     "task": "Had …: If I had seen you, I'd have waved",
+     "answers": [
+      "Had I seen you, I'd have waved.",
+      "Had I seen you, I would have waved."
+     ]
+    },
+    {
+     "task": "Gerund: It is useless to argue (It is no …)",
+     "answers": [
+      "It is no use arguing.",
+      "It's no use arguing.",
+      "It is no good arguing."
+     ]
+    },
+    {
+     "task": "Never: I have never been so happy",
+     "answers": [
+      "Never have I been so happy."
+     ]
+    },
+    {
+     "task": "He is said: People say that he lives abroad",
+     "answers": [
+      "He is said to live abroad."
+     ]
+    }
+   ]
+  },
+  {
+   "format": "free",
+   "title": "Fehler korrigieren",
+   "subtitle": "Ganze Sätze",
+   "instruction": "In jedem Satz steckt ein typischer Klausurfehler. Schreibe den Satz richtig.",
+   "items": [
+    {
+     "task": "The book who I read was great.",
+     "answers": [
+      "The book that I read was great.",
+      "The book which I read was great.",
+      "The book I read was great."
+     ]
+    },
+    {
+     "task": "He suggested me to take a taxi.",
+     "answers": [
+      "He suggested that I take a taxi.",
+      "He suggested that I should take a taxi.",
+      "He suggested I take a taxi.",
+      "He suggested taking a taxi.",
+      "He suggested I should take a taxi."
+     ]
+    },
+    {
+     "task": "If she would study more, she would pass.",
+     "answers": [
+      "If she studied more, she would pass."
+     ]
+    },
+    {
+     "task": "Despite it was late, we stayed.",
+     "answers": [
+      "Although it was late, we stayed.",
+      "Even though it was late, we stayed.",
+      "Despite the fact that it was late, we stayed.",
+      "Though it was late, we stayed."
+     ]
+    },
+    {
+     "task": "The people in Britain drinks a lot of tea.",
+     "answers": [
+      "The people in Britain drink a lot of tea.",
+      "People in Britain drink a lot of tea."
+     ]
+    },
+    {
+     "task": "Tell me where do you live.",
+     "answers": [
+      "Tell me where you live."
+     ]
+    }
+   ]
+  },
+  {
+   "format": "free",
+   "title": "Übersetzen",
+   "subtitle": "Typische Stolperstellen",
+   "instruction": "Übersetze ins Englische.",
+   "items": [
+    {
+     "task": "Ich lerne seit fünf Jahren Englisch.",
+     "answers": [
+      "I have been learning English for five years.",
+      "I have been studying English for five years.",
+      "I have learnt English for five years.",
+      "I have studied English for five years."
+     ]
+    },
+    {
+     "task": "Wenn ich das gewusst hätte, wäre ich gekommen.",
+     "answers": [
+      "If I had known that, I would have come.",
+      "If I had known, I would have come.",
+      "If I had known that, I'd have come.",
+      "Had I known that, I would have come.",
+      "If I had known this, I would have come."
+     ]
+    },
+    {
+     "task": "Er soll sehr reich sein.",
+     "answers": [
+      "He is said to be very rich.",
+      "He is supposed to be very rich.",
+      "He is said to be very wealthy."
+     ]
+    },
+    {
+     "task": "Ich freue mich darauf, dich zu sehen.",
+     "answers": [
+      "I am looking forward to seeing you.",
+      "I look forward to seeing you."
+     ]
+    },
+    {
+     "task": "Das Haus wird gerade gestrichen.",
+     "answers": [
+      "The house is being painted.",
+      "The house is being painted at the moment.",
+      "The house is just being painted."
+     ]
+    }
+   ]
+  },
+  {
+   "format": "order",
+   "title": "Sätze bauen",
+   "subtitle": "Anspruchsvolle Sätze",
+   "instruction": "Bring die Wörter in die richtige Reihenfolge.",
+   "items": [
+    "Had we left earlier, we would have arrived in time.",
+    "The man accused of the theft denied everything.",
+    "No sooner had we sat down than the lights went out.",
+    "She is believed to have moved to Canada.",
+    "Having lost his keys, he had to climb through the window.",
+    "What surprised me most was the silence."
+   ]
+  },
+  {
+   "format": "match",
+   "title": "Satzhälften verbinden",
+   "subtitle": "Conditionals und Zeiten",
+   "instruction": "Verbinde die Satzanfänge mit dem passenden Ende.",
+   "pairs": [
+    {
+     "left": "If you heat ice,",
+     "right": "it melts."
+    },
+    {
+     "left": "If I were the headteacher,",
+     "right": "I would start lessons later."
+    },
+    {
+     "left": "If we had booked in advance,",
+     "right": "we would have got a seat."
+    },
+    {
+     "left": "If he had not stayed up so late,",
+     "right": "he would feel better now."
+    },
+    {
+     "left": "By this time next year,",
+     "right": "I will have left school."
+    },
+    {
+     "left": "No sooner had I closed my eyes",
+     "right": "than my alarm rang."
+    }
+   ]
+  },
+  {
+   "format": "sort",
+   "title": "Zuordnen",
+   "subtitle": "Welches Phänomen?",
+   "instruction": "Ordne jeden Satz dem Grammatikthema zu, das er zeigt.",
+   "categories": [
+    "Passiv",
+    "Partizip",
+    "Inversion",
+    "Gerund"
+   ],
+   "items": [
+    {
+     "text": "The road was closed.",
+     "cat": 0
+    },
+    {
+     "text": "He has been arrested.",
+     "cat": 0
+    },
+    {
+     "text": "Shocked, she sat down.",
+     "cat": 1
+    },
+    {
+     "text": "Walking home, I saw a fox.",
+     "cat": 1
+    },
+    {
+     "text": "Never have I laughed so much.",
+     "cat": 2
+    },
+    {
+     "text": "Only then did I notice it.",
+     "cat": 2
+    },
+    {
+     "text": "Swimming keeps you fit.",
+     "cat": 3
+    },
+    {
+     "text": "I can't stand waiting.",
+     "cat": 3
+    }
+   ]
+  },
+  {
+   "format": "sort",
+   "title": "Zuordnen",
+   "subtitle": "Gerund oder Infinitiv?",
+   "instruction": "Welche Form folgt auf das Verb?",
+   "categories": [
+    "+ -ing",
+    "+ to + Grundform"
+   ],
+   "items": [
+    {
+     "text": "avoid",
+     "cat": 0
+    },
+    {
+     "text": "deny",
+     "cat": 0
+    },
+    {
+     "text": "suggest",
+     "cat": 0
+    },
+    {
+     "text": "enjoy",
+     "cat": 0
+    },
+    {
+     "text": "risk",
+     "cat": 0
+    },
+    {
+     "text": "give up",
+     "cat": 0
+    },
+    {
+     "text": "refuse",
+     "cat": 1
+    },
+    {
+     "text": "manage",
+     "cat": 1
+    },
+    {
+     "text": "decide",
+     "cat": 1
+    },
+    {
+     "text": "hope",
+     "cat": 1
+    },
+    {
+     "text": "promise",
+     "cat": 1
+    },
+    {
+     "text": "afford",
+     "cat": 1
+    }
+   ]
+  }
+ ]
+}

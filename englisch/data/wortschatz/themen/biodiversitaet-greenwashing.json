@@ -8,9 +8,9 @@
    "example": "Rainforests have a very high [biodiversity]."
   },
   {
-   "en": "species",
-   "de": "Art, Spezies (Sg. und Pl.)",
-   "example": "Thousands of [species] disappear every year."
+   "en": "invasive species",
+   "de": "eingeschleppte Art",
+   "example": "The grey squirrel is an [invasive species] that has pushed out the native red one."
   },
   {
    "en": "endangered",
@@ -48,14 +48,14 @@
    "example": "Many farmers use [pesticides] that also kill insects."
   },
   {
-   "en": "deforestation",
-   "de": "Abholzung",
-   "example": "[Deforestation] in the Amazon has increased again."
+   "en": "to clear-cut",
+   "de": "kahlschlagen, komplett roden",
+   "example": "If companies [clear-cut] a forest, many animals lose their home."
   },
   {
-   "en": "wildlife",
-   "de": "Tierwelt, wild lebende Tiere",
-   "example": "The national park protects the local [wildlife]."
+   "en": "fauna and flora",
+   "de": "Tier- und Pflanzenwelt",
+   "example": "The national park protects the local [fauna and flora]."
   },
   {
    "en": "to conserve",
@@ -73,14 +73,14 @@
    "example": "[Rewilding] projects bring wolves and beavers back."
   },
   {
-   "en": "carbon footprint",
-   "de": "CO₂-Fußabdruck",
-   "example": "Flying increases your [carbon footprint]."
+   "en": "food chain",
+   "de": "Nahrungskette",
+   "example": "If insects die out, the whole [food chain] is affected."
   },
   {
-   "en": "emissions",
-   "de": "Emissionen, Ausstoß",
-   "example": "The company wants to cut its [emissions] by half."
+   "en": "to emit",
+   "de": "(Abgase) ausstoßen",
+   "example": "Cars with petrol engines [emit] carbon dioxide."
   },
   {
    "en": "carbon neutral",
@@ -94,7 +94,7 @@
   },
   {
    "en": "greenwashing",
-   "de": "Greenwashing",
+   "de": "Grünfärberei",
    "example": "Calling plastic bottles \"eco-friendly\" is pure [greenwashing]."
   },
   {
@@ -103,9 +103,9 @@
    "example": "These shoes are made of [eco-friendly] materials."
   },
   {
-   "en": "sustainable",
-   "de": "nachhaltig",
-   "example": "We need a more [sustainable] way of producing food."
+   "en": "resource",
+   "de": "Ressource, Rohstoffquelle",
+   "example": "Fresh water is a precious [resource]."
   },
   {
    "en": "sustainability",
@@ -113,19 +113,19 @@
    "example": "[Sustainability] is now a big topic in business."
   },
   {
-   "en": "misleading",
-   "de": "irreführend",
-   "example": "The advert was [misleading] – the product isn't green at all."
+   "en": "vague",
+   "de": "schwammig, ungenau",
+   "example": "Words like \"natural\" are so [vague] that they prove nothing."
   },
   {
-   "en": "claim",
-   "de": "Behauptung",
-   "example": "Check if a company's green [claims] are true."
+   "en": "certification",
+   "de": "Zertifizierung, Prüfzeichen",
+   "example": "Independent [certification] shows that the wood comes from well-managed forests."
   },
   {
-   "en": "label",
-   "de": "Siegel, Etikett",
-   "example": "The organic [label] shows that no pesticides were used."
+   "en": "eco-label",
+   "de": "Umweltsiegel",
+   "example": "The [eco-label] shows that no pesticides were used."
   },
   {
    "en": "transparency",
@@ -133,9 +133,9 @@
    "example": "Consumers want more [transparency] about where products come from."
   },
   {
-   "en": "consumer",
-   "de": "Verbraucher(in)",
-   "example": "[Consumers] are becoming more aware of environmental issues."
+   "en": "shopper",
+   "de": "Käufer(in)",
+   "example": "A careful [shopper] reads the small print before putting something in the basket."
   },
   {
    "en": "to mislead",
@@ -143,19 +143,59 @@
    "example": "Some companies [mislead] customers with green colours and leaves."
   },
   {
-   "en": "renewable",
-   "de": "erneuerbar",
-   "example": "Wind and solar power are [renewable] energies."
+   "en": "native",
+   "de": "heimisch",
+   "example": "Gardeners should plant [native] flowers that local insects know."
   },
   {
-   "en": "fossil fuels",
-   "de": "fossile Brennstoffe",
-   "example": "Coal, oil and gas are [fossil fuels]."
+   "en": "wetland",
+   "de": "Feuchtgebiet",
+   "example": "Draining a [wetland] destroys the home of many frogs and birds."
   },
   {
-   "en": "to reduce",
-   "de": "verringern",
-   "example": "We can [reduce] waste by buying less."
+   "en": "to deplete",
+   "de": "erschöpfen, aufbrauchen",
+   "example": "Huge trawlers could soon [deplete] the stocks of cod."
+  },
+  {
+   "en": "coral reef",
+   "de": "Korallenriff",
+   "example": "Warmer oceans are bleaching the [coral reef]."
+  },
+  {
+   "en": "overfishing",
+   "de": "Überfischung",
+   "example": "[Overfishing] means that fish are caught faster than they can breed."
+  },
+  {
+   "en": "to dwindle",
+   "de": "schwinden, immer weniger werden",
+   "example": "The number of hedgehogs in our gardens continues to [dwindle]."
+  },
+  {
+   "en": "to restore",
+   "de": "wiederherstellen",
+   "example": "The project wants to [restore] the river to its natural course."
+  },
+  {
+   "en": "nature reserve",
+   "de": "Naturschutzgebiet",
+   "example": "Dogs must be kept on a lead in the [nature reserve]."
+  },
+  {
+   "en": "soil",
+   "de": "Erdboden",
+   "example": "Healthy [soil] is full of worms and tiny organisms."
+  },
+  {
+   "en": "monoculture",
+   "de": "Monokultur",
+   "example": "Growing only maize year after year, a [monoculture], exhausts the land."
+  },
+  {
+   "en": "organic farming",
+   "de": "ökologische Landwirtschaft",
+   "example": "[Organic farming] avoids artificial chemicals."
   }
  ]
 }

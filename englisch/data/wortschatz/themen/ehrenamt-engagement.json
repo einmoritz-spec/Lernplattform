@@ -68,9 +68,9 @@
    "example": "Our school organised a [sponsored run]."
   },
   {
-   "en": "to support",
-   "de": "unterstützen",
-   "example": "We [support] a school in Kenya."
+   "en": "to lend a hand",
+   "de": "mit anpacken, helfen",
+   "example": "We need people to [lend a hand] with setting up the tents."
   },
   {
    "en": "rewarding",
@@ -78,9 +78,9 @@
    "example": "Volunteering is very [rewarding]."
   },
   {
-   "en": "experience",
-   "de": "Erfahrung",
-   "example": "It was a great [experience]."
+   "en": "sense of achievement",
+   "de": "Erfolgserlebnis",
+   "example": "Finishing the garden gave the volunteers a real [sense of achievement]."
   },
   {
    "en": "responsibility",
@@ -93,14 +93,109 @@
    "example": "Nurses [care for] patients."
   },
   {
-   "en": "gap year",
-   "de": "Auszeit nach der Schule",
-   "example": "She did voluntary work in her [gap year]."
+   "en": "voluntary service",
+   "de": "Freiwilligendienst",
+   "example": "After school, he did a year of [voluntary service] in a kindergarten."
   },
   {
    "en": "social commitment",
    "de": "soziales Engagement",
    "example": "Employers value [social commitment]."
+  },
+  {
+   "en": "fundraiser",
+   "de": "Spendenaktion",
+   "example": "The cake sale was a successful [fundraiser] for the animal shelter."
+  },
+  {
+   "en": "non-profit organisation",
+   "de": "gemeinnützige Organisation",
+   "example": "A [non-profit organisation] does not keep its profits but spends them on its aims."
+  },
+  {
+   "en": "campaigner",
+   "de": "Aktivist(in), Vorkämpfer(in)",
+   "example": "She is a well-known [campaigner] for the rights of disabled people."
+  },
+  {
+   "en": "soup kitchen",
+   "de": "Suppenküche",
+   "example": "Every evening the [soup kitchen] serves hot meals to people who have nowhere else to go."
+  },
+  {
+   "en": "animal shelter",
+   "de": "Tierheim",
+   "example": "The dog waited at the [animal shelter] for a new owner."
+  },
+  {
+   "en": "care home",
+   "de": "Pflegeheim",
+   "example": "My great-grandmother lives in a [care home], where nurses look after her."
+  },
+  {
+   "en": "neighbourhood help",
+   "de": "Nachbarschaftshilfe",
+   "example": "[Neighbourhood help] means doing the shopping for the old lady next door."
+  },
+  {
+   "en": "in need",
+   "de": "bedürftig, in Not",
+   "example": "The collection is for families [in need]."
+  },
+  {
+   "en": "to be of use to",
+   "de": "von Nutzen sein für",
+   "example": "Your computer skills could [be of use to] our club."
+  },
+  {
+   "en": "to commit yourself to",
+   "de": "sich verpflichten zu",
+   "example": "If you [commit yourself to] the project, you have to turn up every week."
+  },
+  {
+   "en": "to run a stall",
+   "de": "einen Stand betreuen",
+   "example": "Several parents offered to [run a stall] at the summer fair."
+  },
+  {
+   "en": "to organise",
+   "de": "organisieren",
+   "example": "Who is going to [organise] the Christmas collection this year?"
+  },
+  {
+   "en": "to distribute",
+   "de": "verteilen",
+   "example": "Volunteers [distribute] food parcels every Friday."
+  },
+  {
+   "en": "to collect signatures",
+   "de": "Unterschriften sammeln",
+   "example": "We stood outside the town hall to [collect signatures] for a new youth centre."
+  },
+  {
+   "en": "selfless",
+   "de": "selbstlos",
+   "example": "It was a [selfless] act: she gave up her holiday to help the flood victims."
+  },
+  {
+   "en": "committed",
+   "de": "engagiert",
+   "example": "He is so [committed] to the club that he trains the children three times a week."
+  },
+  {
+   "en": "voluntary",
+   "de": "freiwillig, ehrenamtlich",
+   "example": "The work is completely [voluntary], so nobody gets paid."
+  },
+  {
+   "en": "to sign up for",
+   "de": "sich anmelden für",
+   "example": "Twenty pupils decided to [sign up for] the reading project."
+  },
+  {
+   "en": "to set up a project",
+   "de": "ein Projekt ins Leben rufen",
+   "example": "Two students wanted to [set up a project] that brings old and young people together."
   }
  ]
 }

@@ -7,29 +7,30 @@
   "leicht": [
    {
     "title": "Shopping List",
-    "text": "Mum: We need ___ bread and ___ milk. Have we got ___ eggs? Tom: No, there aren't ___ eggs left. Mum: How ___ eggs do we need for the cake? Tom: Six. And we haven't got ___ sugar either. Mum: OK, we have to buy ___ things today!",
+    "text": "Mum: I want to make a cake, but we need ___ eggs. Tom: There aren't ___ eggs in the fridge. Mum: And have we got ___ sugar? Tom: Yes, but not ___. Mum: OK, let's go shopping. How ___ eggs do we need? Tom: Six. And can we buy ___ chocolate, please?",
     "blanks": [
      [
-      "some"
+      "some",
+      "a few"
      ],
      [
-      "some"
+      "any",
+      "many"
      ],
      [
-      "any"
+      "any",
+      "much"
      ],
      [
-      "any"
+      "much",
+      "a lot"
      ],
      [
       "many"
      ],
      [
-      "much"
-     ],
-     [
-      "a lot of",
-      "lots of"
+      "some",
+      "a little"
      ]
     ],
     "words": [
@@ -37,8 +38,80 @@
      "any",
      "much",
      "many",
+     "a few",
+     "a little"
+    ]
+   },
+   {
+    "title": "At the Pet Shop",
+    "text": "Lily: Have you got ___ rabbits? Man: No, sorry, I haven't. But I've got ___ lovely guinea pigs. Lily: Oh, good! How ___ food does a guinea pig eat? Man: Not ___. But it needs fresh water every day. Lily: Have you got ___ for it to play with? Man: Yes, look: here's a little wooden house.",
+    "blanks": [
+     [
+      "any"
+     ],
+     [
+      "some",
+      "a few",
+      "two"
+     ],
+     [
+      "much"
+     ],
+     [
+      "much",
+      "a lot"
+     ],
+     [
+      "anything",
+      "something"
+     ]
+    ],
+    "words": [
+     "some",
+     "any",
+     "much",
+     "many",
+     "anything",
+     "a little"
+    ]
+   },
+   {
+    "title": "My School Bag",
+    "text": "My school bag is very heavy today. There are ___ books in it: seven! I've also got ___ pens, but I haven't got ___ paper. \"Can you give me ___ paper, Sam?\" \"Sure. How ___ sheets do you need?\" \"Only ___: two or three.\"",
+    "blanks": [
+     [
+      "a lot of",
+      "lots of",
+      "many"
+     ],
+     [
+      "some",
+      "a few",
+      "a lot of",
+      "lots of"
+     ],
+     [
+      "any",
+      "much"
+     ],
+     [
+      "some",
+      "a little"
+     ],
+     [
+      "many"
+     ],
+     [
+      "a few"
+     ]
+    ],
+    "words": [
+     "some",
+     "any",
+     "much",
+     "many",
+     "a few",
      "a lot of",
-     "few",
      "a little"
     ]
    }
@@ -71,6 +144,66 @@
       "some"
      ]
     ]
+   },
+   {
+    "title": "A Picnic by the Lake",
+    "text": "We want to have a picnic, so we need ___ (etwas) bread and cheese. How ___ (viele) people are coming? Only ___ (ein paar): Maya, her cousin and me. I haven't got ___ (viel) money, but that's OK. We can take ___ (etwas) juice from home. Is there ___ (irgendjemand) else who wants to come? Let's meet ___ (irgendwo) near the lake.",
+    "blanks": [
+     [
+      "some"
+     ],
+     [
+      "many"
+     ],
+     [
+      "a few"
+     ],
+     [
+      "much",
+      "a lot of"
+     ],
+     [
+      "some",
+      "a little",
+      "a bit of"
+     ],
+     [
+      "anybody",
+      "anyone"
+     ],
+     [
+      "somewhere"
+     ]
+    ]
+   },
+   {
+    "title": "The New Girl",
+    "text": "Nina is new at our school. At first she had ___ (wenige) friends and felt a bit lonely. Now she has ___ (viele) friends. She is very good at art and has ___ (ein paar) great ideas for our school magazine. Yesterday she drew ___ (etwas) funny for the first page. It didn't take her ___ (viel) time. If you have ___ (irgendwelche) questions about drawing, just ask her!",
+    "blanks": [
+     [
+      "few",
+      "very few"
+     ],
+     [
+      "a lot of",
+      "lots of",
+      "many"
+     ],
+     [
+      "a few",
+      "some"
+     ],
+     [
+      "something"
+     ],
+     [
+      "much",
+      "a lot of"
+     ],
+     [
+      "any"
+     ]
+    ]
    }
   ],
   "schwer": [
@@ -79,13 +212,18 @@
     "text": "There aren't ___ (viele) shops in our town, and there isn't ___ (viel) traffic. ___ (kaum) tourists come here, which is a pity. Still, there are ___ (ein paar) nice cafés. If you need ___ (irgendetwas), you can ask ___ (irgendjemanden) – people are very friendly. I can't think of ___ (irgendwo) I would rather live. Is there ___ you would like to know?",
     "blanks": [
      [
-      "many"
+      "many",
+      "a lot of",
+      "lots of"
      ],
      [
-      "much"
+      "much",
+      "a lot of"
      ],
      [
-      "Few"
+      "Few",
+      "Very few",
+      "Hardly any"
      ],
      [
       "a few"
@@ -101,7 +239,120 @@
       "anywhere"
      ],
      [
-      "anything"
+      "anything",
+      "something"
+     ]
+    ]
+   },
+   {
+    "title": "Moving House",
+    "text": "Our new flat is bigger than the old one, but we haven't got ___ (viel) furniture yet. There are ___ (viele) boxes everywhere, and I can't find ___ (irgendwelche) of my things. There's ___ (kaum) time to unpack before school starts, so we have to be quick. Mum gave us ___ (ein paar) good advice: open one box at a time. Luckily, ___ (einige) of our new neighbours have offered to help.",
+    "blanks": [
+     [
+      "much",
+      "a lot of"
+     ],
+     [
+      "a lot of",
+      "lots of",
+      "many",
+      "so many"
+     ],
+     [
+      "any"
+     ],
+     [
+      "little",
+      "very little",
+      "hardly any"
+     ],
+     [
+      "some",
+      "a bit of"
+     ],
+     [
+      "some",
+      "a few",
+      "several"
+     ]
+    ]
+   },
+   {
+    "title": "A Rainy Week",
+    "text": "We had ___ (kaum, negativ) sunshine on our holiday. There was ___ (fast nichts: hardly …) to do outside, and there weren't ___ (viele) other children at the campsite. We played ___ (sehr viele) card games. One afternoon ___ (jemand) knocked on our caravan door. It was a boy with a big bag. \"Would you like ___ (etwas) cake?\" he asked. \"My mum has made too ___ (viel)!\"",
+    "blanks": [
+     [
+      "little",
+      "very little",
+      "hardly any"
+     ],
+     [
+      "hardly anything"
+     ],
+     [
+      "many",
+      "a lot of"
+     ],
+     [
+      "a lot of",
+      "lots of",
+      "loads of"
+     ],
+     [
+      "somebody",
+      "someone"
+     ],
+     [
+      "some",
+      "a piece of",
+      "a bit of"
+     ],
+     [
+      "much"
+     ]
+    ]
+   }
+  ],
+  "profi": [
+   {
+    "title": "Planning the Class Party",
+    "text": "We've got ___ (einige) ideas for the party, but ___ (sehr wenig) money. ___ (viele) of us can bake, so we won't need to buy ___ (viele) cakes. Unfortunately, ___ (kaum jemand) wants to do the washing-up. The head teacher says we mustn't make too ___ (viel) noise. If ___ (irgendjemand) has a better idea, please write it on the list: there's still ___ (ein wenig) space.",
+    "blanks": [
+     [
+      "some",
+      "a few",
+      "several"
+     ],
+     [
+      "very little"
+     ],
+     [
+      "Many",
+      "A lot",
+      "Lots"
+     ],
+     [
+      "many",
+      "a lot of",
+      "any"
+     ],
+     [
+      "hardly anybody",
+      "hardly anyone"
+     ],
+     [
+      "much"
+     ],
+     [
+      "anybody",
+      "anyone",
+      "somebody",
+      "someone"
+     ],
+     [
+      "a little",
+      "some",
+      "a bit of"
      ]
     ]
    }
@@ -184,6 +435,82 @@
       "some"
      ]
     }
+   ],
+   [
+    {
+     "sentence": "We need ___ eggs for breakfast. (some/any)",
+     "answers": [
+      "some"
+     ]
+    },
+    {
+     "sentence": "I'm sorry, we haven't got ___ strawberries today. (some/any)",
+     "answers": [
+      "any"
+     ]
+    },
+    {
+     "sentence": "Are there ___ bananas in that box? (some/any)",
+     "answers": [
+      "any"
+     ]
+    },
+    {
+     "sentence": "Dad buys ___ cheese at the market every Saturday. (some/any)",
+     "answers": [
+      "some"
+     ]
+    },
+    {
+     "sentence": "Could I have ___ crisps, please? (some/any)",
+     "answers": [
+      "some"
+     ]
+    },
+    {
+     "sentence": "There aren't ___ biscuits left in the tin. (some/any)",
+     "answers": [
+      "any"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "How ___ rabbits have you got? (much/many)",
+     "answers": [
+      "many"
+     ]
+    },
+    {
+     "sentence": "How ___ water does a horse drink? (much/many)",
+     "answers": [
+      "much"
+     ]
+    },
+    {
+     "sentence": "My hamster doesn't make ___ noise. (much/many)",
+     "answers": [
+      "much"
+     ]
+    },
+    {
+     "sentence": "Are there ___ frogs in your pond? (much/many)",
+     "answers": [
+      "many"
+     ]
+    },
+    {
+     "sentence": "Grandpa doesn't drink ___ coffee. (much/many)",
+     "answers": [
+      "much"
+     ]
+    },
+    {
+     "sentence": "I can't see ___ stars tonight. (much/many)",
+     "answers": [
+      "many"
+     ]
+    }
    ]
   ],
   "mittel": [
@@ -210,7 +537,8 @@
     {
      "sentence": "She has ___ friends – only two. (wenige, negativ)",
      "answers": [
-      "few"
+      "few",
+      "very few"
      ]
     },
     {
@@ -267,6 +595,90 @@
       "anyone"
      ]
     }
+   ],
+   [
+    {
+     "sentence": "I've got ___ for you. Close your eyes! (etwas)",
+     "answers": [
+      "something"
+     ]
+    },
+    {
+     "sentence": "Has ___ seen my glasses? (irgendjemand)",
+     "answers": [
+      "anybody",
+      "anyone"
+     ]
+    },
+    {
+     "sentence": "Let's do ___ nice on Sunday. (irgendetwas)",
+     "answers": [
+      "something"
+     ]
+    },
+    {
+     "sentence": "There isn't ___ good on TV tonight. (irgendetwas)",
+     "answers": [
+      "anything"
+     ]
+    },
+    {
+     "sentence": "___ has eaten my sandwich! (jemand)",
+     "answers": [
+      "Somebody",
+      "Someone"
+     ]
+    },
+    {
+     "sentence": "Did you go ___ in the holidays? (irgendwohin)",
+     "answers": [
+      "anywhere"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "I've got ___ pocket money left, so we can buy two ice creams. (ein bisschen)",
+     "answers": [
+      "a little",
+      "some",
+      "a bit of"
+     ]
+    },
+    {
+     "sentence": "___ people know this path, so it is always very quiet. (wenige)",
+     "answers": [
+      "Few",
+      "Very few"
+     ]
+    },
+    {
+     "sentence": "Can I ask you ___ questions about your dog? (ein paar)",
+     "answers": [
+      "a few",
+      "some"
+     ]
+    },
+    {
+     "sentence": "The soup needs ___ salt. (ein bisschen)",
+     "answers": [
+      "a little",
+      "a bit of",
+      "some"
+     ]
+    },
+    {
+     "sentence": "He speaks very ___ English, so we use our hands. (wenig)",
+     "answers": [
+      "little"
+     ]
+    },
+    {
+     "sentence": "We're staying in Edinburgh for ___ days. (ein paar)",
+     "answers": [
+      "a few"
+     ]
+    }
    ]
   ],
   "schwer": [
@@ -275,8 +687,7 @@
      "sentence": "She gave me ___ good advice. (ein paar Ratschläge)",
      "answers": [
       "some",
-      "a lot of",
-      "lots of"
+      "a bit of"
      ]
     },
     {
@@ -288,22 +699,23 @@
     {
      "sentence": "Only ___ people came to the concert, so it was quite empty. (wenige)",
      "answers": [
-      "a few",
-      "few"
+      "a few"
      ]
     },
     {
      "sentence": "___ students understood the question – it was too difficult. (kaum)",
      "answers": [
       "Few",
-      "Very few"
+      "Very few",
+      "Hardly any"
      ]
     },
     {
      "sentence": "There's ___ coffee left, so we'd better buy some. (kaum noch)",
      "answers": [
       "little",
-      "very little"
+      "very little",
+      "hardly any"
      ]
     },
     {
@@ -318,7 +730,9 @@
      "sentence": "If ___ calls, tell them I'm out. (irgendjemand)",
      "answers": [
       "anybody",
-      "anyone"
+      "anyone",
+      "somebody",
+      "someone"
      ]
     },
     {
@@ -352,6 +766,88 @@
       "somewhere"
      ]
     }
+   ],
+   [
+    {
+     "sentence": "How ___ homework did Mr Khan give you?",
+     "answers": [
+      "much"
+     ]
+    },
+    {
+     "sentence": "Let me give you a ___ of advice. (ein Rat)",
+     "answers": [
+      "piece",
+      "bit",
+      "word"
+     ]
+    },
+    {
+     "sentence": "The news ___ very good today. (sein, Gegenwart)",
+     "answers": [
+      "is"
+     ]
+    },
+    {
+     "sentence": "There ___ too much furniture in my room. (sein, Gegenwart)",
+     "answers": [
+      "is"
+     ]
+    },
+    {
+     "sentence": "We haven't got ___ information about the trip yet. (viel)",
+     "answers": [
+      "much",
+      "a lot of"
+     ]
+    },
+    {
+     "sentence": "Can you buy two ___ of bread? (Laibe)",
+     "answers": [
+      "loaves"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "There's hardly ___ room on this bus.",
+     "answers": [
+      "any"
+     ]
+    },
+    {
+     "sentence": "We don't need to hurry. We've got ___ of time. (jede Menge)",
+     "answers": [
+      "plenty",
+      "lots",
+      "loads"
+     ]
+    },
+    {
+     "sentence": "Our team has got too ___ players, so we can't play on Saturday. (wenige)",
+     "answers": [
+      "few"
+     ]
+    },
+    {
+     "sentence": "You've put too ___ salt in the sauce!",
+     "answers": [
+      "much"
+     ]
+    },
+    {
+     "sentence": "I know hardly ___ at my new judo club. (irgendjemanden)",
+     "answers": [
+      "anybody",
+      "anyone"
+     ]
+    },
+    {
+     "sentence": "There's ___ wrong with your bike. It's fine. (nichts)",
+     "answers": [
+      "nothing"
+     ]
+    }
    ]
   ],
   "profi": [
@@ -360,10 +856,14 @@
      "sentence": "There isn't ___ juice left, but there's ___ water in the fridge.",
      "blanks": [
       [
-       "any"
+       "any",
+       "much"
       ],
       [
-       "some"
+       "some",
+       "plenty of",
+       "a lot of",
+       "lots of"
       ]
      ]
     },
@@ -397,7 +897,9 @@
        "not enough"
       ],
       [
-       "some"
+       "some",
+       "a few",
+       "several"
       ]
      ]
     },
@@ -411,20 +913,97 @@
       [
        "a lot of",
        "lots of",
-       "plenty of"
+       "plenty of",
+       "so much",
+       "loads of"
       ]
      ]
     },
     {
-     "sentence": "Can you give me ___ information or ___ advice?",
+     "sentence": "I haven't got ___ luggage, just ___ small bags. (viel / ein paar)",
      "blanks": [
       [
-       "some",
+       "much",
+       "a lot of"
+      ],
+      [
+       "a few",
+       "some"
+      ]
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "There isn't ___ bread, but there are ___ rolls left. (irgendwelches / ein paar)",
+     "blanks": [
+      [
        "any"
       ],
       [
-       "some",
-       "any"
+       "a few",
+       "some"
+      ]
+     ]
+    },
+    {
+     "sentence": "How ___ work have you got, and how ___ exercises is that? (viel / viele)",
+     "blanks": [
+      [
+       "much"
+      ],
+      [
+       "many"
+      ]
+     ]
+    },
+    {
+     "sentence": "___ of my friends play chess, but ___ of them are really good at it. (viele / nur wenige)",
+     "blanks": [
+      [
+       "Many",
+       "A lot",
+       "Lots"
+      ],
+      [
+       "few",
+       "very few",
+       "not many"
+      ]
+     ]
+    },
+    {
+     "sentence": "I didn't have ___ breakfast, so can I have ___ to eat now? (viel / etwas)",
+     "blanks": [
+      [
+       "much"
+      ],
+      [
+       "something"
+      ]
+     ]
+    },
+    {
+     "sentence": "If you need ___ help, just ask: there's always ___ in the office. (irgendwelche / jemand)",
+     "blanks": [
+      [
+       "any",
+       "some"
+      ],
+      [
+       "somebody",
+       "someone"
+      ]
+     ]
+    },
+    {
+     "sentence": "We've had ___ rain this week that hardly ___ has dried. (so viel / irgendetwas)",
+     "blanks": [
+      [
+       "so much"
+      ],
+      [
+       "anything"
       ]
      ]
     }
@@ -448,7 +1027,7 @@
      "question": "Would you like ___ cake?",
      "options": [
       "some",
-      "any",
+      "a few",
       "many"
      ],
      "correctIndex": 0
@@ -495,11 +1074,12 @@
    "title": "Runde 2",
    "items": [
     {
-     "question": "Is there ___ in the box?",
+     "question": "I've checked the box: there isn't ___ in it.",
      "options": [
       "something",
       "anything",
-      "some"
+      "nothing",
+      "any"
      ],
      "correctIndex": 1
     },
@@ -544,9 +1124,140 @@
      "options": [
       "anybody",
       "somebody",
-      "anything"
+      "anything",
+      "any"
      ],
      "correctIndex": 1
+    }
+   ]
+  },
+  {
+   "title": "Runde 3",
+   "items": [
+    {
+     "question": "___ milk do you take in your tea?",
+     "options": [
+      "How many",
+      "How much",
+      "How few",
+      "How"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "We can't go yet: we've still got ___ things to pack.",
+     "options": [
+      "a little",
+      "much",
+      "any",
+      "a few"
+     ],
+     "correctIndex": 3
+    },
+    {
+     "question": "I'm bored. There's ___ to do here.",
+     "options": [
+      "nothing",
+      "anything",
+      "any",
+      "nobody"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "Would you like ___ else?",
+     "options": [
+      "many",
+      "much",
+      "anything",
+      "any"
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "My sister has got ___ of comics.",
+     "options": [
+      "many",
+      "a lot",
+      "much",
+      "lot"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "Which sentence is correct?",
+     "options": [
+      "We haven't got much furniture.",
+      "We haven't got many furniture.",
+      "We haven't got much furnitures.",
+      "We haven't got a few furniture."
+     ],
+     "correctIndex": 0
+    }
+   ]
+  },
+  {
+   "title": "Runde 4",
+   "items": [
+    {
+     "question": "Hurry up! We've got very ___ time.",
+     "options": [
+      "few",
+      "little",
+      "a little",
+      "a few"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "It's quiet in our street: there are only ___ cars.",
+     "options": [
+      "a little",
+      "much",
+      "any",
+      "a few"
+     ],
+     "correctIndex": 3
+    },
+    {
+     "question": "Which noun can you count?",
+     "options": [
+      "coin",
+      "money",
+      "homework",
+      "music"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "Can I have ___ of cake, please?",
+     "options": [
+      "a few",
+      "some",
+      "a piece",
+      "any"
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "Nobody was very hungry, so there's ___ pizza left.",
+     "options": [
+      "many",
+      "a lot of",
+      "a few",
+      "any"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "I don't need ___ help, thanks. I'm fine.",
+     "options": [
+      "any",
+      "no",
+      "many",
+      "a few"
+     ],
+     "correctIndex": 0
     }
    ]
   }
@@ -561,7 +1272,8 @@
      "sentence": "I haven't got some money.",
      "wrong": 3,
      "answers": [
-      "any"
+      "any",
+      "much"
      ]
     },
     {
@@ -576,7 +1288,8 @@
      "wrong": 2,
      "answers": [
       "many",
-      "a lot of"
+      "a lot of",
+      "lots of"
      ]
     },
     {
@@ -587,10 +1300,10 @@
      ]
     },
     {
-     "sentence": "Have you got some questions?",
+     "sentence": "We haven't got something to eat.",
      "wrong": 3,
      "answers": [
-      "any"
+      "anything"
      ]
     },
     {
@@ -632,6 +1345,367 @@
      "right": "any bread left."
     }
    ]
+  },
+  {
+   "format": "order",
+   "title": "Sätze bauen",
+   "subtitle": "Mengen im Satz",
+   "instruction": "Bring die Wörter in die richtige Reihenfolge.",
+   "items": [
+    "How much pocket money do you get?",
+    "There isn't any milk in the fridge.",
+    "Would you like something to drink?",
+    "My grandma has got a lot of old photos.",
+    "We have only got a few minutes left.",
+    "I can't find my phone anywhere.",
+    "Somebody is waiting for you outside."
+   ]
+  },
+  {
+   "format": "free",
+   "title": "Umformen",
+   "subtitle": "some, any, how many",
+   "instruction": "Forme den Satz so um, wie es vorne steht, und schreibe den ganzen Satz.",
+   "items": [
+    {
+     "task": "Verneine: I've got some stickers.",
+     "answers": [
+      "I haven't got any stickers.",
+      "I don't have any stickers.",
+      "I've got no stickers.",
+      "I have no stickers."
+     ]
+    },
+    {
+     "task": "Verneine: There is some juice in the jug.",
+     "answers": [
+      "There isn't any juice in the jug.",
+      "There is no juice in the jug."
+     ]
+    },
+    {
+     "task": "Frage: She has got some pets.",
+     "answers": [
+      "Has she got any pets?",
+      "Does she have any pets?",
+      "Has she got some pets?"
+     ]
+    },
+    {
+     "task": "Verneine: I can see someone in the garden.",
+     "answers": [
+      "I can't see anyone in the garden.",
+      "I can't see anybody in the garden.",
+      "I can see no one in the garden.",
+      "I can see nobody in the garden."
+     ]
+    },
+    {
+     "task": "Frage: There are a lot of sharks in this sea.",
+     "answers": [
+      "Are there a lot of sharks in this sea?",
+      "Are there many sharks in this sea?",
+      "Are there lots of sharks in this sea?"
+     ]
+    },
+    {
+     "task": "Frage nach der Zahl: I've got three cousins.",
+     "answers": [
+      "How many cousins have you got?",
+      "How many cousins do you have?"
+     ]
+    }
+   ]
+  },
+  {
+   "format": "free",
+   "title": "Fehler korrigieren",
+   "subtitle": "Typische Fehler",
+   "instruction": "In jedem Satz steckt ein Fehler. Schreibe den Satz richtig.",
+   "items": [
+    {
+     "task": "She's got much friends at school.",
+     "answers": [
+      "She's got a lot of friends at school.",
+      "She has got a lot of friends at school.",
+      "She's got lots of friends at school.",
+      "She's got many friends at school.",
+      "She has a lot of friends at school."
+     ]
+    },
+    {
+     "task": "I haven't got no time.",
+     "answers": [
+      "I haven't got any time.",
+      "I've got no time.",
+      "I have no time.",
+      "I don't have any time."
+     ]
+    },
+    {
+     "task": "Can you give me an advice?",
+     "answers": [
+      "Can you give me some advice?",
+      "Can you give me a piece of advice?",
+      "Can you give me any advice?",
+      "Can you give me a bit of advice?"
+     ]
+    },
+    {
+     "task": "We have a lot of homeworks today.",
+     "answers": [
+      "We have a lot of homework today.",
+      "We have lots of homework today.",
+      "We've got a lot of homework today.",
+      "We've got lots of homework today."
+     ]
+    },
+    {
+     "task": "There are only a little biscuits left.",
+     "answers": [
+      "There are only a few biscuits left."
+     ]
+    },
+    {
+     "task": "Anybody has taken my pen.",
+     "answers": [
+      "Somebody has taken my pen.",
+      "Someone has taken my pen."
+     ]
+    }
+   ]
+  },
+  {
+   "format": "free",
+   "title": "Übersetzen",
+   "subtitle": "Deutsch → Englisch",
+   "instruction": "Schreibe den Satz auf Englisch.",
+   "items": [
+    {
+     "task": "Ich habe nicht viel Zeit.",
+     "answers": [
+      "I haven't got much time.",
+      "I don't have much time.",
+      "I haven't got a lot of time.",
+      "I don't have a lot of time."
+     ]
+    },
+    {
+     "task": "Wie viele Geschwister hast du?",
+     "answers": [
+      "How many brothers and sisters have you got?",
+      "How many brothers and sisters do you have?",
+      "How many siblings have you got?",
+      "How many siblings do you have?",
+      "How many sisters and brothers have you got?",
+      "How many sisters and brothers do you have?"
+     ]
+    },
+    {
+     "task": "Möchtest du etwas Kuchen?",
+     "answers": [
+      "Would you like some cake?",
+      "Do you want some cake?",
+      "Would you like a piece of cake?"
+     ]
+    },
+    {
+     "task": "Im Kühlschrank ist keine Milch.",
+     "answers": [
+      "There isn't any milk in the fridge.",
+      "There is no milk in the fridge.",
+      "There's no milk in the fridge.",
+      "In the fridge there is no milk."
+     ]
+    },
+    {
+     "task": "Wir haben ein paar Fragen.",
+     "answers": [
+      "We've got a few questions.",
+      "We have a few questions.",
+      "We've got some questions.",
+      "We have some questions."
+     ]
+    },
+    {
+     "task": "Ist jemand zu Hause?",
+     "answers": [
+      "Is anybody at home?",
+      "Is anyone at home?",
+      "Is anybody home?",
+      "Is anyone home?",
+      "Is somebody at home?",
+      "Is someone at home?"
+     ]
+    }
+   ]
+  },
+  {
+   "format": "sort",
+   "title": "Zuordnen",
+   "subtitle": "many oder much?",
+   "instruction": "Kann man das Nomen zählen? Ordne zu.",
+   "categories": [
+    "zählbar (many)",
+    "nicht zählbar (much)"
+   ],
+   "items": [
+    {
+     "text": "chair",
+     "cat": 0
+    },
+    {
+     "text": "furniture",
+     "cat": 1
+    },
+    {
+     "text": "coin",
+     "cat": 0
+    },
+    {
+     "text": "money",
+     "cat": 1
+    },
+    {
+     "text": "song",
+     "cat": 0
+    },
+    {
+     "text": "music",
+     "cat": 1
+    },
+    {
+     "text": "loaf",
+     "cat": 0
+    },
+    {
+     "text": "bread",
+     "cat": 1
+    },
+    {
+     "text": "suitcase",
+     "cat": 0
+    },
+    {
+     "text": "luggage",
+     "cat": 1
+    },
+    {
+     "text": "idea",
+     "cat": 0
+    },
+    {
+     "text": "advice",
+     "cat": 1
+    }
+   ]
+  },
+  {
+   "format": "spot",
+   "title": "Fehler finden",
+   "subtitle": "Mengenwörter",
+   "instruction": "Tippe das falsche Wort an und schreibe die Korrektur daneben.",
+   "items": [
+    {
+     "sentence": "There isn't some sugar in my tea.",
+     "wrong": 2,
+     "answers": [
+      "any"
+     ]
+    },
+    {
+     "sentence": "Would you like a few water?",
+     "wrong": 4,
+     "answers": [
+      "little",
+      "bit of"
+     ]
+    },
+    {
+     "sentence": "Dad gave me a good advice.",
+     "wrong": 3,
+     "answers": [
+      "some"
+     ]
+    },
+    {
+     "sentence": "I didn't buy something in town.",
+     "wrong": 3,
+     "answers": [
+      "anything"
+     ]
+    },
+    {
+     "sentence": "How many bread do you need?",
+     "wrong": 1,
+     "answers": [
+      "much"
+     ]
+    },
+    {
+     "sentence": "Only a little people came to the meeting.",
+     "wrong": 2,
+     "answers": [
+      "few"
+     ]
+    }
+   ]
+  },
+  {
+   "format": "match",
+   "title": "Satzhälften verbinden",
+   "subtitle": "Frage und Antwort",
+   "instruction": "Verbinde jede Frage mit der passenden Antwort.",
+   "pairs": [
+    {
+     "left": "How much is this T-shirt?",
+     "right": "It's only five pounds."
+    },
+    {
+     "left": "How many legs has a spider got?",
+     "right": "Eight, of course."
+    },
+    {
+     "left": "Have you got any pets?",
+     "right": "Yes, I've got a rabbit."
+    },
+    {
+     "left": "Is there any juice left?",
+     "right": "No, but there's some lemonade."
+    },
+    {
+     "left": "Would you like some more soup?",
+     "right": "No, thank you. I'm full."
+    },
+    {
+     "left": "Is anybody in the kitchen?",
+     "right": "Yes, my uncle is."
+    }
+   ]
   }
- ]
+ ],
+ "exerciseTitles": {
+  "leicht": [
+   "",
+   "",
+   "Im Supermarkt",
+   "much oder many?"
+  ],
+  "mittel": [
+   "",
+   "",
+   "something, anything und Co.",
+   "few, a few, little, a little"
+  ],
+  "schwer": [
+   "",
+   "",
+   "Nicht zählbar: Achtung!",
+   "hardly, too, plenty"
+  ],
+  "profi": [
+   "",
+   "Gemischte Fallen"
+  ]
+ }
 }

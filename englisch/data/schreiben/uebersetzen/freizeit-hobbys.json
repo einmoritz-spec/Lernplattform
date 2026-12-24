@@ -15,7 +15,11 @@
       "my sister enjoys playing the guitar",
       "my sister loves playing the guitar",
       "my sister likes playing guitar",
-      "my sister loves to play the guitar"
+      "my sister loves to play the guitar",
+      "My sister loves playing guitar",
+      "My sister enjoys playing guitar",
+      "My sister likes to play guitar",
+      "My sister loves to play guitar"
      ]
     },
     {
@@ -29,7 +33,11 @@
      "task": "Er geht jeden Sonntag angeln.",
      "answers": [
       "He goes fishing every Sunday",
-      "He goes fishing on Sundays."
+      "He goes fishing on Sundays.",
+      "He goes fishing each Sunday",
+      "He goes angling every Sunday",
+      "He goes angling on Sundays",
+      "He goes angling each Sunday"
      ]
     },
     {
@@ -39,7 +47,12 @@
       "she likes to relax in the garden",
       "she enjoys relaxing in the garden",
       "she loves relaxing in the garden",
-      "she loves to relax in the garden"
+      "she loves to relax in the garden",
+      "She likes chilling in the garden",
+      "She loves chilling in the garden",
+      "She enjoys chilling in the garden",
+      "She likes to chill in the garden",
+      "She loves to chill in the garden"
      ]
     }
    ]
@@ -54,7 +67,9 @@
       "We often go to the cinema on Saturday",
       "We often go to the cinema on Saturdays",
       "On Saturday we often go to the cinema",
-      "We often go to the movies on Saturdays"
+      "We often go to the movies on Saturdays",
+      "On Saturdays we often go to the movies",
+      "On Saturday we often go to the movies"
      ]
     },
     {
@@ -74,7 +89,25 @@
       "I meet up with friends in the afternoon",
       "I meet up with my friends in the afternoon",
       "In the afternoon I meet my friends",
-      "In the afternoon I meet friends"
+      "In the afternoon I meet friends",
+      "I meet friends in the afternoons",
+      "I meet my friends in the afternoons",
+      "I meet up with friends in the afternoons",
+      "I meet up with my friends in the afternoons",
+      "I see friends in the afternoon",
+      "I see friends in the afternoons",
+      "I see my friends in the afternoon",
+      "I see my friends in the afternoons",
+      "In the afternoon I meet up with friends",
+      "In the afternoon I meet up with my friends",
+      "In the afternoon I see friends",
+      "In the afternoon I see my friends",
+      "In the afternoons I meet friends",
+      "In the afternoons I meet my friends",
+      "In the afternoons I meet up with friends",
+      "In the afternoons I meet up with my friends",
+      "In the afternoons I see friends",
+      "In the afternoons I see my friends"
      ]
     },
     {
@@ -83,7 +116,8 @@
       "She doesn't like dancing",
       "She does not like dancing",
       "She doesn't like to dance",
-      "She does not like to dance"
+      "She does not like to dance",
+      "She doesn't enjoy dancing"
      ]
     },
     {
@@ -94,7 +128,35 @@
       "We go cycling at the lake every summer",
       "Every summer we go cycling at the lake",
       "We ride bikes at the lake every summer",
-      "We cycle at the lake every summer"
+      "We cycle at the lake every summer",
+      "We ride our bikes at the lake each summer",
+      "We ride our bikes by the lake every summer",
+      "We ride our bikes by the lake each summer",
+      "We ride our bikes around the lake every summer",
+      "We ride our bikes around the lake each summer",
+      "We ride our bikes round the lake every summer",
+      "We ride our bikes round the lake each summer",
+      "We go cycling at the lake each summer",
+      "We go cycling by the lake every summer",
+      "We go cycling by the lake each summer",
+      "We go cycling around the lake every summer",
+      "We go cycling around the lake each summer",
+      "We go cycling round the lake every summer",
+      "We go cycling round the lake each summer",
+      "We cycle at the lake each summer",
+      "We cycle by the lake every summer",
+      "We cycle by the lake each summer",
+      "We cycle around the lake every summer",
+      "We cycle around the lake each summer",
+      "We cycle round the lake every summer",
+      "We cycle round the lake each summer",
+      "We ride bikes at the lake each summer",
+      "We ride bikes by the lake every summer",
+      "We ride bikes by the lake each summer",
+      "We ride bikes around the lake every summer",
+      "We ride bikes around the lake each summer",
+      "We ride bikes round the lake every summer",
+      "We ride bikes round the lake each summer"
      ]
     }
    ]
@@ -108,7 +170,11 @@
       "I'm in a swimming club",
       "I am in a swimming club",
       "I'm a member of a swimming club",
-      "I am a member of a swimming club"
+      "I am a member of a swimming club",
+      "I am in a swim club",
+      "I am a member of a swim club",
+      "I'm in a swim club",
+      "I'm a member of a swim club"
      ]
     },
     {
@@ -116,7 +182,22 @@
      "answers": [
       "We train twice a week",
       "We practise twice a week",
-      "We practice twice a week"
+      "We practice twice a week",
+      "We train twice per week",
+      "We train twice every week",
+      "We train two times a week",
+      "We train two times per week",
+      "We train two times every week",
+      "We practise twice per week",
+      "We practise twice every week",
+      "We practise two times a week",
+      "We practise two times per week",
+      "We practise two times every week",
+      "We practice twice per week",
+      "We practice twice every week",
+      "We practice two times a week",
+      "We practice two times per week",
+      "We practice two times every week"
      ]
     },
     {
@@ -133,7 +214,9 @@
       "Do you want to play tennis?",
       "Would you like to play tennis?",
       "Do you feel like playing tennis?",
-      "Do you fancy playing tennis?"
+      "Do you fancy playing tennis?",
+      "Would you like a game of tennis",
+      "Do you fancy a game of tennis"
      ]
     },
     {
@@ -143,7 +226,265 @@
       "We have an important match on Sunday",
       "We have an important game on Sunday",
       "On Sunday we have an important game",
-      "We've got an important match on Sunday"
+      "We've got an important match on Sunday",
+      "We've got an important game on Sunday",
+      "We have got an important match on Sunday",
+      "We have got an important game on Sunday",
+      "On Sunday we've got an important match",
+      "On Sunday we've got an important game",
+      "On Sunday we have got an important match",
+      "On Sunday we have got an important game"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Musik, Bücher und Basteln",
+   "items": [
+    {
+     "task": "Ich höre gern Musik.",
+     "answers": [
+      "I like listening to music",
+      "I love listening to music",
+      "I enjoy listening to music",
+      "I like to listen to music",
+      "I love to listen to music"
+     ]
+    },
+    {
+     "task": "Mein Freund zeichnet gern Tiere.",
+     "answers": [
+      "My friend likes drawing animals",
+      "My friend loves drawing animals",
+      "My friend enjoys drawing animals",
+      "My friend likes to draw animals",
+      "My friend loves to draw animals"
+     ]
+    },
+    {
+     "task": "Sie liest vor dem Schlafen ein Buch.",
+     "answers": [
+      "She reads a book before going to bed",
+      "She reads a book before bed",
+      "She reads a book before she goes to bed",
+      "She reads a book before going to sleep",
+      "She reads a book before she goes to sleep",
+      "She reads a book before sleeping",
+      "She reads a book before sleep",
+      "Before going to bed, she reads a book",
+      "Before she goes to bed, she reads a book",
+      "Before going to sleep, she reads a book"
+     ]
+    },
+    {
+     "task": "Wir singen in einem Chor.",
+     "answers": [
+      "We sing in a choir",
+      "We are singing in a choir"
+     ]
+    },
+    {
+     "task": "Magst du Computerspiele?",
+     "answers": [
+      "Do you like computer games?",
+      "Do you like video games?"
+     ]
+    },
+    {
+     "task": "Er kocht gern mit seiner Mutter.",
+     "answers": [
+      "He likes cooking with his mum",
+      "He likes cooking with his mother",
+      "He loves cooking with his mum",
+      "He loves cooking with his mother",
+      "He enjoys cooking with his mum",
+      "He enjoys cooking with his mother",
+      "He likes to cook with his mum",
+      "He likes to cook with his mother",
+      "He loves to cook with his mum",
+      "He loves to cook with his mother"
+     ]
+    },
+    {
+     "task": "Ich spiele nicht gern Schach.",
+     "answers": [
+      "I don't like playing chess",
+      "I don't enjoy playing chess",
+      "I dislike playing chess",
+      "I hate playing chess",
+      "I don't like to play chess"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Draußen und unterwegs",
+   "items": [
+    {
+     "task": "Im Sommer gehen wir gern zelten.",
+     "answers": [
+      "In summer we like camping",
+      "In summer we like going camping",
+      "In summer we love camping",
+      "In summer we love going camping",
+      "In summer we enjoy camping",
+      "In summer we enjoy going camping",
+      "In summer we like to go camping",
+      "In summer we like to camp",
+      "In summer we love to go camping",
+      "In summer we love to camp",
+      "In the summer we like going camping",
+      "In the summer we love going camping",
+      "In the summer we enjoy going camping"
+     ]
+    },
+    {
+     "task": "Mein Onkel wandert gern in den Bergen.",
+     "answers": [
+      "My uncle likes hiking in the mountains",
+      "My uncle likes walking in the mountains",
+      "My uncle likes going hiking in the mountains",
+      "My uncle loves hiking in the mountains",
+      "My uncle loves walking in the mountains",
+      "My uncle loves going hiking in the mountains",
+      "My uncle enjoys hiking in the mountains",
+      "My uncle enjoys walking in the mountains",
+      "My uncle enjoys going hiking in the mountains",
+      "My uncle likes to hike in the mountains",
+      "My uncle likes to walk in the mountains",
+      "My uncle likes to go hiking in the mountains",
+      "My uncle loves to hike in the mountains",
+      "My uncle loves to walk in the mountains",
+      "My uncle loves to go hiking in the mountains"
+     ]
+    },
+    {
+     "task": "Sie reitet jeden Mittwoch.",
+     "answers": [
+      "She goes riding every Wednesday",
+      "She goes riding on Wednesdays",
+      "She goes horse riding every Wednesday",
+      "She goes horse riding on Wednesdays",
+      "She rides every Wednesday",
+      "She rides on Wednesdays",
+      "She rides a horse every Wednesday",
+      "She rides a horse on Wednesdays",
+      "She rides her horse every Wednesday",
+      "She rides her horse on Wednesdays",
+      "She goes horseback riding every Wednesday",
+      "She goes horseback riding on Wednesdays",
+      "Every Wednesday she goes riding",
+      "Every Wednesday she goes horse riding",
+      "Every Wednesday she rides",
+      "On Wednesdays she goes riding",
+      "On Wednesdays she goes horse riding",
+      "On Wednesdays she rides"
+     ]
+    },
+    {
+     "task": "Ich fahre lieber Skateboard als Fahrrad.",
+     "answers": [
+      "I prefer skateboarding to cycling",
+      "I prefer skateboarding more than cycling",
+      "I like skateboarding to cycling",
+      "I like skateboarding more than cycling",
+      "I'd rather skateboard than cycle",
+      "I'd rather skateboard than ride a bike",
+      "I'd rather skateboard than ride my bike",
+      "I prefer riding my skateboard to riding my bike",
+      "I prefer riding my skateboard to my bike",
+      "I prefer my skateboard to riding my bike",
+      "I prefer my skateboard to my bike"
+     ]
+    },
+    {
+     "task": "Wir sehen uns gern Fußballspiele an.",
+     "answers": [
+      "We like watching football matches",
+      "We like watching football games",
+      "We love watching football matches",
+      "We love watching football games",
+      "We enjoy watching football matches",
+      "We enjoy watching football games",
+      "We like to watch football matches",
+      "We like to watch football games",
+      "We love to watch football matches",
+      "We love to watch football games"
+     ]
+    },
+    {
+     "task": "Er hat viele Muscheln in seinem Zimmer.",
+     "answers": [
+      "He has a lot of shells in his room",
+      "He has a lot of shells in his bedroom",
+      "He has a lot of seashells in his room",
+      "He has a lot of seashells in his bedroom",
+      "He has lots of shells in his room",
+      "He has lots of shells in his bedroom",
+      "He has lots of seashells in his room",
+      "He has lots of seashells in his bedroom",
+      "He has many shells in his room",
+      "He has many shells in his bedroom",
+      "He has many seashells in his room",
+      "He has many seashells in his bedroom",
+      "He has got a lot of shells in his room",
+      "He has got a lot of shells in his bedroom",
+      "He has got a lot of seashells in his room",
+      "He has got a lot of seashells in his bedroom",
+      "He has got lots of shells in his room",
+      "He has got lots of shells in his bedroom",
+      "He has got lots of seashells in his room",
+      "He has got lots of seashells in his bedroom",
+      "He has got many shells in his room",
+      "He has got many shells in his bedroom",
+      "He has got many seashells in his room",
+      "He has got many seashells in his bedroom",
+      "He keeps a lot of shells in his room",
+      "He keeps a lot of shells in his bedroom",
+      "He keeps a lot of seashells in his room",
+      "He keeps a lot of seashells in his bedroom",
+      "He keeps lots of shells in his room",
+      "He keeps lots of shells in his bedroom",
+      "He keeps lots of seashells in his room",
+      "He keeps lots of seashells in his bedroom",
+      "He keeps many shells in his room",
+      "He keeps many shells in his bedroom",
+      "He keeps many seashells in his room",
+      "He keeps many seashells in his bedroom",
+      "He collects a lot of shells in his room",
+      "He collects a lot of shells in his bedroom",
+      "He collects a lot of seashells in his room",
+      "He collects a lot of seashells in his bedroom",
+      "He collects lots of shells in his room",
+      "He collects lots of shells in his bedroom",
+      "He collects lots of seashells in his room",
+      "He collects lots of seashells in his bedroom",
+      "He collects many shells in his room",
+      "He collects many shells in his bedroom",
+      "He collects many seashells in his room",
+      "He collects many seashells in his bedroom",
+      "There are a lot of shells in his room",
+      "There are a lot of shells in his bedroom",
+      "There are a lot of seashells in his room",
+      "There are a lot of seashells in his bedroom",
+      "There are lots of shells in his room",
+      "There are lots of shells in his bedroom",
+      "There are lots of seashells in his room",
+      "There are lots of seashells in his bedroom",
+      "There are many shells in his room",
+      "There are many shells in his bedroom",
+      "There are many seashells in his room",
+      "There are many seashells in his bedroom"
+     ]
+    },
+    {
+     "task": "Gehst du gern schwimmen?",
+     "answers": [
+      "Do you like going swimming?",
+      "Do you like swimming?",
+      "Do you like to go swimming?",
+      "Do you enjoy going swimming?",
+      "Do you enjoy swimming?"
      ]
     }
    ]

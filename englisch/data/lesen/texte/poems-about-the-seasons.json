@@ -53,6 +53,26 @@
     "cold"
    ],
    "correctIndex": 0
+  },
+  {
+   "question": "Why do the days and nights in the autumn poem feel different from the summer poem?",
+   "options": [
+    "The days are long and the nights are warm",
+    "It snows every day and every night",
+    "The child goes swimming until late",
+    "The days are short and the nights are cold"
+   ],
+   "correctIndex": 3
+  },
+  {
+   "question": "In the winter poem, the snowman is \"big and round\". What shape does \"round\" describe?",
+   "options": [
+    "Like a box",
+    "Like a stick",
+    "Like a triangle",
+    "Like a ball"
+   ],
+   "correctIndex": 3
   }
  ],
  "trueFalse": [
@@ -123,40 +143,44 @@
  ],
  "keywords": [
   {
-   "en": "spring",
-   "de": "Frühling"
+   "en": "flowers",
+   "de": "Blumen"
   },
   {
-   "en": "summer",
-   "de": "Sommer"
+   "en": "lambs",
+   "de": "Lämmer"
   },
   {
-   "en": "autumn",
-   "de": "Herbst"
+   "en": "hay",
+   "de": "Heu"
   },
   {
-   "en": "winter",
-   "de": "Winter"
+   "en": "holidays",
+   "de": "Ferien"
   },
   {
    "en": "leaves",
    "de": "Blätter"
   },
   {
-   "en": "lamb",
-   "de": "Lamm"
+   "en": "coat",
+   "de": "Mantel"
   },
   {
-   "en": "rhyme",
-   "de": "sich reimen"
-  },
-  {
-   "en": "poem",
-   "de": "Gedicht"
+   "en": "stars",
+   "de": "Sterne"
   },
   {
    "en": "snowman",
    "de": "Schneemann"
+  },
+  {
+   "en": "shining",
+   "de": "leuchtend, scheinend"
+  },
+  {
+   "en": "summer",
+   "de": "Sommer"
   }
  ]
 }

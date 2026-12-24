@@ -2,62 +2,91 @@
  "title": "Losing a Football Match",
  "grade": 7,
  "listening": true,
- "text": "Hey! I have to tell you about our football match yesterday. We played against the strongest team in the league, and honestly, we lost quite badly — the final score was four to one.\n\nAt first, everyone on the team felt really disappointed, especially because we had trained so hard all month. Our coach called us together after the match and said that losing is also part of learning to play better.\n\nInstead of feeling sad for too long, we decided to watch a video of the match together today to see our mistakes. My coach says that the best players are the ones who learn from their losses instead of giving up. Next week we have another match, and I'm already looking forward to it.",
+ "text": "Sophie: Hey, Ryan! How was the big match yesterday?\n\nRyan: Don't ask.\n\nSophie: That bad?\n\nRyan: We played against the Hill Road Tigers, the strongest team in the league, and we lost four to one.\n\nSophie: Oh no. What happened?\n\nRyan: Actually, we started really well. After ten minutes, I passed the ball to Liam, and he scored! We were winning, and everyone was going crazy.\n\nSophie: And then?\n\nRyan: Then it started to pour with rain. Our goalkeeper slipped, and they got their first goal. After that, we just stopped talking to each other. Everybody tried to do everything alone.\n\nSophie: Was your coach angry?\n\nRyan: I thought she would be. We had trained so hard all month! But she didn't shout at all. She gave us hot tea and said that losing is part of learning to play better. She also said the first ten minutes were the best football we've ever played.\n\nSophie: That's nice. So what now?\n\nRyan: This afternoon, the whole team is going to watch a video of the match to find our mistakes. I'm not looking forward to seeing my missed penalty.\n\nSophie: You missed a penalty?\n\nRyan: Yeah. It hit the post. I couldn't sleep last night.\n\nSophie: Come on, even professionals miss penalties. When's your next match?\n\nRyan: Next Saturday, at home. Will you come and watch?\n\nSophie: Of course. But I'm bringing an umbrella!",
  "questions": [
   {
-   "question": "What was the final score?",
+   "question": "What does Ryan's first answer show?",
    "options": [
-    "One to one",
-    "Four to one",
-    "Two to zero",
-    "Three to three"
+    "He did not hear the question properly",
+    "He doesn't really want to talk about it",
+    "He was not at the match",
+    "He is angry with Sophie"
    ],
    "correctIndex": 1
   },
   {
-   "question": "How did the team feel after losing?",
+   "question": "Who scored Ryan's team's goal?",
    "options": [
-    "Happy",
-    "Disappointed",
-    "They didn't care",
-    "Proud"
+    "Ryan",
+    "Liam",
+    "The goalkeeper",
+    "A player from the Tigers"
    ],
    "correctIndex": 1
   },
   {
-   "question": "What did the coach say about losing?",
+   "question": "How did the Tigers get their first goal?",
    "options": [
-    "It means you should quit",
-    "It's part of learning to play better",
-    "It's always the referee's fault",
-    "It doesn't matter at all if you lose"
+    "With a penalty",
+    "After a player lost his footing",
+    "With a long shot from midfield",
+    "From a corner kick"
    ],
    "correctIndex": 1
   },
   {
-   "question": "What did the team do the next day?",
+   "question": "What was the team's problem after that goal?",
    "options": [
-    "Stopped playing football",
-    "Watched a video of the match together",
-    "Changed coach",
-    "Played another match immediately after that"
+    "They were too tired to run",
+    "They no longer played together",
+    "They shouted at the coach",
+    "They had too few players"
    ],
    "correctIndex": 1
   },
   {
-   "question": "What attitude towards failure does the coach encourage in this story?",
+   "question": "How did the coach react?",
    "options": [
-    "Give up as soon as you lose a match",
-    "Blame others rather than reflecting on mistakes",
-    "Learn from mistakes instead of giving up",
-    "Losing never matters at all"
+    "She was furious",
+    "She was calm and encouraging",
+    "She said nothing at all",
+    "She blamed the goalkeeper"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "Why couldn't Ryan sleep?",
+   "options": [
+    "The rain was too loud",
+    "He was excited about Saturday",
+    "He kept thinking about his miss",
+    "He had drunk too much tea"
    ],
    "correctIndex": 2
+  },
+  {
+   "question": "What is Sophie going to bring to the next match?",
+   "options": [
+    "A flask of hot tea",
+    "Her new video camera",
+    "A spare football",
+    "Something to keep her dry"
+   ],
+   "correctIndex": 3
   }
  ],
  "trueFalse": [
   {
-   "question": "The team lost 4–1.",
+   "question": "Ryan's team played against a weak team.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "Ryan's team was in front at one point.",
    "options": [
     "richtig",
     "falsch",
@@ -66,25 +95,7 @@
    "correctIndex": 0
   },
   {
-   "question": "They played against the weakest team in the league.",
-   "options": [
-    "richtig",
-    "falsch",
-    "nicht im Text"
-   ],
-   "correctIndex": 1
-  },
-  {
-   "question": "The coach was angry with the players.",
-   "options": [
-    "richtig",
-    "falsch",
-    "nicht im Text"
-   ],
-   "correctIndex": 1
-  },
-  {
-   "question": "The team is going to watch a video of the match.",
+   "question": "The weather got worse during the match.",
    "options": [
     "richtig",
     "falsch",
@@ -93,23 +104,83 @@
    "correctIndex": 0
   },
   {
-   "question": "Their next match is in two weeks.",
+   "question": "The coach said the whole match had been terrible.",
    "options": [
     "richtig",
     "falsch",
     "nicht im Text"
    ],
    "correctIndex": 1
+  },
+  {
+   "question": "Ryan scored from the penalty.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "Sophie plays in a football team herself.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 2
   }
  ],
  "openQuestions": [
   {
    "question": "Do you agree that losing can help you improve? Why or why not?",
-   "sample": "Yes, I agree, because losing can show you exactly what went wrong, like watching the video of the match did for the team. Without that kind of honest feedback, it's harder to know what to practise."
+   "sample": "Yes, I agree, because a defeat shows you what went wrong. If you talk about your mistakes, you know what to practise."
   },
   {
    "question": "Describe a time when you learned something from a failure or mistake.",
-   "sample": "Once I failed a maths test because I didn't study enough. Afterwards, I changed how I prepared for tests, and my grades improved, similar to how the football team changed their approach after losing."
+   "sample": "Once I failed a maths test because I hadn't revised. After that, I started to practise a little every day and my marks got better."
+  }
+ ],
+ "keywords": [
+  {
+   "en": "match",
+   "de": "Spiel"
+  },
+  {
+   "en": "league",
+   "de": "Liga"
+  },
+  {
+   "en": "to score",
+   "de": "ein Tor schießen"
+  },
+  {
+   "en": "to pour",
+   "de": "in Strömen regnen"
+  },
+  {
+   "en": "to slip",
+   "de": "ausrutschen"
+  },
+  {
+   "en": "goalkeeper",
+   "de": "Torwart"
+  },
+  {
+   "en": "coach",
+   "de": "Trainer(in)"
+  },
+  {
+   "en": "mistake",
+   "de": "Fehler"
+  },
+  {
+   "en": "penalty",
+   "de": "Elfmeter"
+  },
+  {
+   "en": "post",
+   "de": "Pfosten"
   }
  ]
 }

@@ -52,6 +52,36 @@
     "Tap water is dirty and full of plastic"
    ],
    "correctIndex": 1
+  },
+  {
+   "question": "Why does the writer mention remote islands?",
+   "options": [
+    "To recommend them for a clean holiday",
+    "To show that islanders produce most waste",
+    "To explain where plastic is recycled",
+    "To show that plastic travels very far"
+   ],
+   "correctIndex": 3
+  },
+  {
+   "question": "Why is “soup” a better image than “island” for the Garbage Patch?",
+   "options": [
+    "The water there is very warm",
+    "The pieces are spread out in the water",
+    "The plastic is used to make food",
+    "The area is small and round"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "What is the main message of the text?",
+   "options": [
+    "Cleaning beaches will solve the problem",
+    "Plastic must be stopped before it reaches the sea",
+    "Fishermen are responsible for most plastic",
+    "Recycling is useless in growing countries"
+   ],
+   "correctIndex": 1
   }
  ],
  "trueFalse": [
@@ -118,6 +148,76 @@
   {
    "question": "What can young people do against plastic pollution? Give at least three ideas.",
    "sample": "Young people can carry reusable bottles and bags, avoid products with a lot of packaging and take part in beach or river clean-ups. They can also tell others about the problem on social media and ask their school to stop selling drinks in plastic bottles."
+  }
+ ],
+ "keywords": [
+  {
+   "en": "surface",
+   "de": "Oberfläche"
+  },
+  {
+   "en": "disappear",
+   "de": "verschwinden"
+  },
+  {
+   "en": "mistake",
+   "de": "fälschlich halten (für)"
+  },
+  {
+   "en": "digest",
+   "de": "verdauen"
+  },
+  {
+   "en": "currents",
+   "de": "Strömungen"
+  },
+  {
+   "en": "rubbish",
+   "de": "Müll"
+  },
+  {
+   "en": "gigantic",
+   "de": "riesig"
+  },
+  {
+   "en": "founded",
+   "de": "gründete"
+  },
+  {
+   "en": "single-use",
+   "de": "Einweg-"
+  },
+  {
+   "en": "recycling",
+   "de": "Wiederverwertung"
+  },
+  {
+   "en": "reusable",
+   "de": "wiederverwendbar"
+  },
+  {
+   "en": "packaging",
+   "de": "Verpackung"
+  }
+ ],
+ "examTasks": [
+  {
+   "part": "Comprehension",
+   "prompt": "Summarise the solutions to plastic pollution presented in the text.",
+   "words": "ca. 80–100 Wörter",
+   "sample": "The text presents two kinds of solutions. The first is to remove plastic which is already in the water. An organisation founded by Boyan Slat develops systems for this, and some projects pay fishermen for the plastic from their nets.<br><br>The second, which experts consider more important, is to prevent plastic from getting into the sea. Countries can ban single-use products and improve recycling and waste collection. Individuals can use reusable bags and bottles, buy less packaging and take their rubbish home."
+  },
+  {
+   "part": "Analysis",
+   "prompt": "Explain how the writer uses images and comparisons to make the problem easier to understand.",
+   "words": "ca. 80–100 Wörter",
+   "sample": "The writer turns large amounts into pictures. Instead of only mentioning millions of tonnes, the text describes 'a rubbish truck full of plastic' emptied into the sea every minute. Readers can easily imagine this.<br><br>The metaphor of a 'soup' corrects the wrong idea of a solid island, and the comparison with the size of Germany shows how large the area is. The final quotation about a 'mop' and a running 'tap' uses a situation everyone knows: cleaning is pointless if new dirt keeps coming."
+  },
+  {
+   "part": "Evaluation",
+   "prompt": "Comment on the idea that all single-use plastic should be banned.",
+   "words": "ca. 80–100 Wörter",
+   "sample": "A ban on all single-use plastic would certainly reduce waste. Many things such as straws, cups or plates can easily be replaced, and people quickly get used to new habits.<br><br>However, some single-use products are very important, for example in hospitals, where they protect patients from infections. Replacements may also need a lot of energy or water. In my view, governments should ban unnecessary products first, allow clear exceptions for medicine and support research into better materials. A complete ban would go too far."
   }
  ]
 }

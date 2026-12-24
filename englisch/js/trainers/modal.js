@@ -8,16 +8,16 @@ const SIT = [
   ['___ I (dürfen) open the window, please?', 'May|Can|Could'],
   ['You look tired. You ___ (sollten) go to bed earlier.', 'should|ought to'],
   ['My grandma is 85, but she ___ (können) still run a mile.', 'can|is able to'],
-  ['Drivers ___ (müssen) stop at a red light.', 'must|have to'],
-  ['You ___ (nicht sollten) eat so many sweets.', "shouldn't|should not"],
+  ['Drivers ___ (müssen) stop at a red light.', 'must|have to|need to|have got to'],
+  ['You ___ (nicht sollten) eat so many sweets.', "shouldn't|should not|ought not to"],
   ['___ you (können) help me with this box?', 'Can|Could'],
   ['It ___ (könnte) rain later – take an umbrella.', 'might|could|may'],
   ['We ___ (nicht müssen) get up early tomorrow – it\'s Sunday!', "don't have to|needn't|don't need to"],
-  ['Visitors ___ (nicht dürfen) feed the animals.', "mustn't|are not allowed to|aren't allowed to|may not"],
+  ['Visitors ___ (nicht dürfen) feed the animals.', "mustn't|are not allowed to|aren't allowed to|may not|can't"],
   ['I ___ (nicht können) find my keys anywhere.', "can't|cannot"],
-  ['You ___ (müssen) wear a helmet when you ride a bike.', 'must|have to'],
-  ['That ___ (kann nicht) be true – I saw him five minutes ago!', "can't|cannot"],
-  ['She has been working all day. She ___ (muss) be exhausted.', 'must'],
+  ['You ___ (müssen) wear a helmet when you ride a bike.', 'must|have to|need to|have got to'],
+  ['That ___ (kann nicht) be true – I saw him five minutes ago!', "can't|cannot|couldn't"],
+  ['She has been working all day. She ___ (muss) be exhausted.', 'must|has to'],
   ['___ we (sollen) take a taxi?', 'Shall|Should'],
   ['Students ___ (dürfen) use a dictionary in this exam.', 'may|can|are allowed to'],
   ['You ___ (sollten) see a doctor about that cough.', 'should|ought to'],
@@ -25,12 +25,16 @@ const SIT = [
   ['___ you (können) speak more slowly, please?', 'Could|Can'],
   ['Children under 12 ___ (nicht dürfen) watch this film.', "mustn't|are not allowed to|aren't allowed to|can't|may not"],
   ['I think it ___ (könnte) snow tonight.', 'might|could|may'],
-  ['You ___ (müssen) be 18 to vote in Germany.', 'must|have to'],
+  ['You ___ (müssen) be 18 to vote in Germany.', 'must|have to|need to|have got to'],
   ['We ___ (sollten) recycle more plastic.', 'should|ought to']
 ];
 const SUBJ = [['I', 1], ['You', 2], ['He', 3], ['She', 3], ['We', 4], ['They', 4], ['Tom', 3], ['My sister', 3], ['My parents', 4], ['The children', 4]];
 const SKILL = ['swim', 'ride a bike', 'speak Spanish', 'play the guitar', 'read', 'drive a car', 'cook pasta', 'ski'];
-const DUTY = ['get up at six', 'do the dishes', 'wear a uniform', 'walk to school', 'tidy {poss} room', 'help in the garden', 'take the bus', 'work on Saturday'];
+const DUTY = ['get up at six', 'do the dishes', 'wear a uniform', 'walk to school', 'tidy {poss} room', 'help in the garden', 'take the bus', 'work late'];
+// Wer passt zu welcher Ersatzform? (Eltern fragen nicht um Erlaubnis, „as a child“ nicht bei Kindern)
+const fits = (bed, zeit, S, x) => !(S === 'My parents' && (bed === 'dürfen' || bed === 'nicht dürfen' || (bed === 'können' && zeit !== 'Vergangenheit') || /school|uniform|room/.test(x)))
+  && !(bed === 'können' && zeit === 'Vergangenheit' && (S === 'Tom' || S === 'The children' || x === 'drive a car'))
+  && !(S === 'The children' && x === 'drive a car');
 const ALLOW = ['stay up late', 'go to the party', 'use the computer', 'watch TV', 'have a sleepover', 'go out at night'];
 const POSS = { I: 'my', You: 'your', He: 'his', She: 'her', We: 'our', They: 'their', Tom: 'his', 'My sister': 'her', 'My parents': 'their', 'The children': 'their' };
 // Ersatzformen: [Bedeutung, deutscher Hinweis, Zeit, Signal, Lösungen(p), Liste]
@@ -60,7 +64,9 @@ function make(f, recent){
     }
     if(task === 'ersatz'){
       const E = pick(ERS.filter(e => f.zeiten.includes(e[1]))); if(!E) continue;
-      const [S, p] = pick(SUBJ), x = pick(E[4]).replace('{poss}', POSS[S]);
+      const [S, p] = pick(SUBJ), raw = pick(E[4]);
+      if(!fits(E[0], E[1], S, raw)) continue;
+      const x = raw.replace('{poss}', POSS[S]);
       const sent = E[2].replace('{S}', S).replace('{s}', low(S)).replace('{s2}', PRO[S]).replace('{x}', x);
       t = { type: 'blanks', sentence: sent.charAt(0).toUpperCase() + sent.slice(1), blanks: [E[3](p)], badge: `${E[0]} – ${E[1]}`, info: 'Ersatzformen: can → be able to, must → have to, may → be allowed to' };
     }

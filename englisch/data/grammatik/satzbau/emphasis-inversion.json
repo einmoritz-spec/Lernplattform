@@ -7,7 +7,7 @@
   "leicht": [
    {
     "title": "I Really Do!",
-    "text": "\"You never tidy your room!\" – \"That's not true. I ___ tidy it – every Sunday!\" \"And you didn't feed the cat.\" – \"I ___ feed her! It ___ Ben ___ forgot.\" \"Well, what this house needs ___ a cleaning plan.\"",
+    "text": "\"You never tidy your room!\" – \"That's not true. I ___ tidy it – every Sunday!\" \"And you didn't feed the cat.\" – \"I ___ feed her! It ___ Ben ___ forgot to feed the dog.\" \"Well, what this house needs ___ a rota.\"",
     "blanks": [
      [
       "do"
@@ -19,7 +19,8 @@
       "was"
      ],
      [
-      "who"
+      "who",
+      "that"
      ],
      [
       "is"
@@ -32,6 +33,72 @@
      "is",
      "was",
      "who"
+    ]
+   },
+   {
+    "title": "The Missing Sandwich",
+    "text": "\"Did you eat my sandwich?\" – \"No! I ___ see it in the fridge, but I didn't touch it.\" \"Well, somebody ___. It was cheese and pickle, and it's the pickle ___ I miss most.\" \"Ask Grandpa. He ___ love pickle.\" \"Grandpa! ___ you did was very unfair!\"",
+    "blanks": [
+     [
+      "did"
+     ],
+     [
+      "did"
+     ],
+     [
+      "that",
+      "which"
+     ],
+     [
+      "does"
+     ],
+     [
+      "What"
+     ]
+    ],
+    "words": [
+     "did",
+     "do",
+     "does",
+     "that",
+     "What",
+     "Who",
+     "is"
+    ]
+   },
+   {
+    "title": "Why I Cycle",
+    "text": "People think I cycle to save money. I ___ save money, but that isn't the reason. ___ I really enjoy ___ the quiet of the early morning. It ___ my aunt ___ gave me my first proper bike. All I need now ___ better gloves!",
+    "blanks": [
+     [
+      "do"
+     ],
+     [
+      "What"
+     ],
+     [
+      "is"
+     ],
+     [
+      "was"
+     ],
+     [
+      "who",
+      "that"
+     ],
+     [
+      "is",
+      "are"
+     ]
+    ],
+    "words": [
+     "do",
+     "What",
+     "is",
+     "was",
+     "who",
+     "are",
+     "did"
     ]
    }
   ],
@@ -50,16 +117,64 @@
       "What"
      ],
      [
-      "is"
+      "is",
+      "was"
      ],
      [
       "was"
      ],
      [
-      "who"
+      "who",
+      "that"
      ],
      [
       "did"
+     ]
+    ]
+   },
+   {
+    "title": "The School Play",
+    "text": "Never ___ our drama group performed in front of so many people. Not only ___ the hall full, but people were also standing at the back. Hardly had the curtain gone up ___ a phone began to ring. Little ___ we know that it was part of the headteacher's surprise. Only at the end ___ we understand.",
+    "blanks": [
+     [
+      "had"
+     ],
+     [
+      "was"
+     ],
+     [
+      "when",
+      "before"
+     ],
+     [
+      "did"
+     ],
+     [
+      "did"
+     ]
+    ]
+   },
+   {
+    "title": "Island Life",
+    "text": "Rarely ___ anything happen on our island. Once a week the ferry arrives, and it is this boat ___ brings our post. ___ visitors notice first is the silence. No sooner have they unpacked ___ they start looking for something to do. Under no circumstances ___ you tell them there is a cinema, because there isn't!",
+    "blanks": [
+     [
+      "does"
+     ],
+     [
+      "that",
+      "which"
+     ],
+     [
+      "What"
+     ],
+     [
+      "than"
+     ],
+     [
+      "should",
+      "must",
+      "may"
      ]
     ]
    }
@@ -86,6 +201,85 @@
      ],
      [
       "was"
+     ]
+    ]
+   },
+   {
+    "title": "A Speech for Clean Air",
+    "text": "Never before ___ (we / know) so much about the air we breathe. Not only ___ (pollution / damage) our lungs, but it also affects the heart. Yet only recently ___ (our town / begin) to measure it. ___ we need is not another report ___ action. On no account ___ (we / should) wait another ten years.",
+    "blanks": [
+     [
+      "have we known"
+     ],
+     [
+      "does pollution damage"
+     ],
+     [
+      "has our town begun",
+      "did our town begin"
+     ],
+     [
+      "What"
+     ],
+     [
+      "but"
+     ],
+     [
+      "should we"
+     ]
+    ]
+   },
+   {
+    "title": "The Night of the Storm",
+    "text": "No sooner ___ (the storm / break) than the power failed. So strong ___ (be) the wind that two trees came down. It was not the darkness ___ frightened me, but the noise. Only when the sun rose ___ (we / see) the damage. ___ surprised everyone was that nobody ___ (be) hurt.",
+    "blanks": [
+     [
+      "had the storm broken"
+     ],
+     [
+      "was"
+     ],
+     [
+      "that",
+      "which"
+     ],
+     [
+      "did we see"
+     ],
+     [
+      "What"
+     ],
+     [
+      "was",
+      "had been"
+     ]
+    ]
+   }
+  ],
+  "profi": [
+   {
+    "title": "The Discovery",
+    "text": "Seldom ___ a school project caused such excitement. When two pupils began digging in the school garden, little ___ (they / imagine) that they would find a tin box full of letters. Not until the history teacher opened it ___ (anyone / realise) how old they were. It was the dates, not the handwriting, ___ gave the answer. So moving ___ (be) some of the letters that she read them aloud. ___ the pupils found most surprising was how familiar the worries sounded. Had they not decided to plant potatoes that day, the box might never have been found.",
+    "blanks": [
+     [
+      "had",
+      "has"
+     ],
+     [
+      "did they imagine"
+     ],
+     [
+      "did anyone realise"
+     ],
+     [
+      "that",
+      "which"
+     ],
+     [
+      "were"
+     ],
+     [
+      "What"
      ]
     ]
    }
@@ -166,9 +360,86 @@
      ]
     },
     {
-     "sentence": "___ we need now is a good plan.",
+     "sentence": "___ surprised me most was the silence.",
      "answers": [
       "What"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "\"You never help!\" – \"That's not fair. I ___ help when you ask.\"",
+     "answers": [
+      "do"
+     ]
+    },
+    {
+     "sentence": "I didn't see the match, but I ___ hear the result.",
+     "answers": [
+      "did"
+     ]
+    },
+    {
+     "sentence": "My brother hates vegetables, but he ___ eat carrots.",
+     "answers": [
+      "does"
+     ]
+    },
+    {
+     "sentence": "I left my sandwiches on the bus, although I ___ remember to pack them.",
+     "answers": [
+      "did"
+     ]
+    },
+    {
+     "sentence": "She may look shy, but she ___ enjoy performing.",
+     "answers": [
+      "does"
+     ]
+    },
+    {
+     "sentence": "We don't often go to the theatre, but we ___ love a good concert.",
+     "answers": [
+      "do"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "It was the neighbour's cat ___ knocked over the flowerpot.",
+     "answers": [
+      "that",
+      "which"
+     ]
+    },
+    {
+     "sentence": "It ___ my sister who taught me to swim.",
+     "answers": [
+      "was"
+     ]
+    },
+    {
+     "sentence": "___ I can't understand is why he left.",
+     "answers": [
+      "What"
+     ]
+    },
+    {
+     "sentence": "It was on Monday ___ the accident happened.",
+     "answers": [
+      "that"
+     ]
+    },
+    {
+     "sentence": "What we really want ___ a longer lunch break.",
+     "answers": [
+      "is"
+     ]
+    },
+    {
+     "sentence": "The one thing she needs ___ more confidence.",
+     "answers": [
+      "is"
      ]
     }
    ]
@@ -176,13 +447,13 @@
   "mittel": [
    [
     {
-     "sentence": "Never ___ I seen such a mess! (Present Perfect)",
+     "sentence": "Never ___ I heard such a silly excuse! (Present Perfect)",
      "answers": [
       "have"
      ]
     },
     {
-     "sentence": "Rarely ___ she complain about anything.",
+     "sentence": "Rarely ___ she complain about anything. (Simple Present)",
      "answers": [
       "does"
      ]
@@ -194,7 +465,7 @@
      ]
     },
     {
-     "sentence": "Seldom ___ we see such talent.",
+     "sentence": "Seldom ___ we see such talent nowadays.",
      "answers": [
       "do"
      ]
@@ -240,13 +511,95 @@
     {
      "sentence": "Never before ___ the town been so crowded.",
      "answers": [
-      "had"
+      "had",
+      "has"
      ]
     },
     {
      "sentence": "At no time ___ the passengers in danger. (be, Past)",
      "answers": [
       "were"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "Never in all my years as a nurse ___ I seen such a recovery.",
+     "answers": [
+      "have",
+      "had"
+     ]
+    },
+    {
+     "sentence": "On no account ___ visitors touch the paintings. (sollen)",
+     "answers": [
+      "should",
+      "must",
+      "may"
+     ]
+    },
+    {
+     "sentence": "Not until the next morning ___ we hear the news. (Past)",
+     "answers": [
+      "did"
+     ]
+    },
+    {
+     "sentence": "Nowhere else ___ you find such friendly people. (Zukunft)",
+     "answers": [
+      "will"
+     ]
+    },
+    {
+     "sentence": "Seldom ___ he arrive on time when he was a student. (Past)",
+     "answers": [
+      "did"
+     ]
+    },
+    {
+     "sentence": "Only after the exam ___ she able to relax.",
+     "answers": [
+      "was"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "Hardly ___ the bus left the station when it broke down.",
+     "answers": [
+      "had"
+     ]
+    },
+    {
+     "sentence": "No sooner had they moved in ___ the roof began to leak.",
+     "answers": [
+      "than"
+     ]
+    },
+    {
+     "sentence": "Scarcely had I closed my eyes ___ the alarm went off.",
+     "answers": [
+      "when",
+      "before"
+     ]
+    },
+    {
+     "sentence": "Not only ___ the castle built on a cliff, but it was also surrounded by water.",
+     "answers": [
+      "was"
+     ]
+    },
+    {
+     "sentence": "Never before ___ so many people signed a petition in our town.",
+     "answers": [
+      "had",
+      "have"
+     ]
+    },
+    {
+     "sentence": "Rarely ___ a young author praised so highly. (Present)",
+     "answers": [
+      "is"
      ]
     }
    ]
@@ -275,7 +628,9 @@
      "sentence": "Umformen: You must not tell anyone. → Under no circumstances ___ anyone.",
      "answers": [
       "must you tell",
-      "should you tell"
+      "should you tell",
+      "may you tell",
+      "are you to tell"
      ]
     },
     {
@@ -325,10 +680,89 @@
      ]
     },
     {
-     "sentence": "Umformen: You really must try this cake! (betont) → You ___ try this cake!",
+     "sentence": "Umformen: I like your new haircut. (betont mit do) → I ___ your new haircut.",
      "answers": [
-      "really must",
-      "must"
+      "do like",
+      "really do like",
+      "do really like"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "Umformen: We have seldom had such a warm April. → Seldom ___ such a warm April.",
+     "answers": [
+      "have we had"
+     ]
+    },
+    {
+     "sentence": "Umformen: He realised his error only when it was too late. → Only when it was too late ___ his error.",
+     "answers": [
+      "did he realise"
+     ]
+    },
+    {
+     "sentence": "Umformen: You will not find a better bakery anywhere. → Nowhere ___ a better bakery.",
+     "answers": [
+      "will you find"
+     ]
+    },
+    {
+     "sentence": "Umformen: I didn't suspect for a moment that she was lying. → Not for a moment ___ that she was lying.",
+     "answers": [
+      "did I suspect"
+     ]
+    },
+    {
+     "sentence": "Umformen: The pupils may not use phones under any circumstances. → Under no circumstances ___ phones.",
+     "answers": [
+      "may the pupils use",
+      "can the pupils use"
+     ]
+    },
+    {
+     "sentence": "Umformen: As soon as we had started eating, the doorbell rang. → No sooner ___ eating than the doorbell rang.",
+     "answers": [
+      "had we started"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "Umformen: The film was so sad that half the audience cried. → So sad ___ that half the audience cried.",
+     "answers": [
+      "was the film"
+     ]
+    },
+    {
+     "sentence": "Umformen: Her anger was such that she could not speak. → Such ___ that she could not speak.",
+     "answers": [
+      "was her anger"
+     ]
+    },
+    {
+     "sentence": "Umformen: If I had known, I would have helped. → ___ known, I would have helped.",
+     "answers": [
+      "Had I"
+     ]
+    },
+    {
+     "sentence": "Umformen: If you should need any help, just call. → ___ need any help, just call.",
+     "answers": [
+      "Should you"
+     ]
+    },
+    {
+     "sentence": "Umformen: He not only forgot the tickets, he also lost his wallet. → Not only ___ the tickets, but he also lost his wallet.",
+     "answers": [
+      "did he forget"
+     ]
+    },
+    {
+     "sentence": "Umformen: We didn't get an answer until Friday. → Not until Friday ___ an answer.",
+     "answers": [
+      "did we get",
+      "did we receive"
      ]
     }
    ]
@@ -339,10 +773,12 @@
      "sentence": "Not only ___ (she / win) the match, but she ___ (also / break) the record.",
      "blanks": [
       [
-       "did she win"
+       "did she win",
+       "had she won"
       ],
       [
-       "also broke"
+       "also broke",
+       "had also broken"
       ]
      ]
     },
@@ -351,7 +787,8 @@
      "blanks": [
       [
        "have I been",
-       "had I been"
+       "had I been",
+       "was I"
       ],
       [
        "gave"
@@ -362,18 +799,19 @@
      "sentence": "It ___ (be) the teachers ___ (organise) the protest, not the students.",
      "blanks": [
       [
-       "was"
+       "was",
+       "is"
       ],
       [
        "who organised",
        "that organised",
-       "who organized",
-       "that organized"
+       "who had organised",
+       "that had organised"
       ]
      ]
     },
     {
-     "sentence": "What ___ (worry) me ___ (be) the lack of time.",
+     "sentence": "What ___ (worry) me now ___ (be) the lack of time.",
      "blanks": [
       [
        "worries"
@@ -395,9 +833,85 @@
      ]
     },
     {
-     "sentence": "Under no circumstances ___ (you / should / leave) the building during the exam.",
-     "answers": [
-      "should you leave"
+     "sentence": "Only after the guests ___ (leave) ___ (I / notice) the broken window.",
+     "blanks": [
+      [
+       "had left",
+       "left"
+      ],
+      [
+       "did I notice"
+      ]
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "Not until she ___ (read) the letter ___ (she / understand) why he had gone.",
+     "blanks": [
+      [
+       "had read",
+       "read"
+      ],
+      [
+       "did she understand"
+      ]
+     ]
+    },
+    {
+     "sentence": "So quickly ___ (the fire / spread) that there ___ (be) no time to save anything.",
+     "blanks": [
+      [
+       "did the fire spread"
+      ],
+      [
+       "was"
+      ]
+     ]
+    },
+    {
+     "sentence": "___ you ___ (need) further information, please do not hesitate to contact us. (falls)",
+     "blanks": [
+      [
+       "Should"
+      ],
+      [
+       "need"
+      ]
+     ]
+    },
+    {
+     "sentence": "It is not money ___ makes people happy; what really ___ (matter) is time.",
+     "blanks": [
+      [
+       "that",
+       "which"
+      ],
+      [
+       "matters"
+      ]
+     ]
+    },
+    {
+     "sentence": "No sooner ___ (the minister / finish) speaking than journalists ___ (begin) to shout questions.",
+     "blanks": [
+      [
+       "had the minister finished"
+      ],
+      [
+       "began"
+      ]
+     ]
+    },
+    {
+     "sentence": "Only by working together ___ (we / can) solve a problem that ___ (affect) us all.",
+     "blanks": [
+      [
+       "can we"
+      ],
+      [
+       "affects"
+      ]
      ]
     }
    ]
@@ -412,7 +926,8 @@
      "options": [
       "I have seen",
       "have I seen",
-      "I saw"
+      "I saw",
+      "I did see"
      ],
      "correctIndex": 1
     },
@@ -421,7 +936,8 @@
      "options": [
       "he was",
       "was he",
-      "he is"
+      "he is",
+      "did he be"
      ],
      "correctIndex": 1
     },
@@ -430,7 +946,8 @@
      "options": [
       "do",
       "am",
-      "does"
+      "does",
+      "have"
      ],
      "correctIndex": 0
     },
@@ -439,7 +956,8 @@
      "options": [
       "which",
       "who",
-      "what"
+      "what",
+      "whom"
      ],
      "correctIndex": 1
     },
@@ -448,7 +966,8 @@
      "options": [
       "That",
       "Which",
-      "What"
+      "What",
+      "Why"
      ],
      "correctIndex": 2
     },
@@ -457,7 +976,8 @@
      "options": [
       "we hear",
       "do we hear",
-      "we do hear"
+      "we do hear",
+      "hear we"
      ],
      "correctIndex": 1
     }
@@ -471,7 +991,8 @@
      "options": [
       "than",
       "when",
-      "then"
+      "then",
+      "that"
      ],
      "correctIndex": 1
     },
@@ -480,7 +1001,8 @@
      "options": [
       "when",
       "than",
-      "as"
+      "as",
+      "then"
      ],
      "correctIndex": 1
     },
@@ -489,7 +1011,8 @@
      "options": [
       "you should open",
       "should you open",
-      "you open"
+      "you open",
+      "should open you"
      ],
      "correctIndex": 1
     },
@@ -498,7 +1021,8 @@
      "options": [
       "Never I have been so happy.",
       "Never have I been so happy.",
-      "Never have been I so happy."
+      "Never have been I so happy.",
+      "Never I was so happy."
      ],
      "correctIndex": 1
     },
@@ -507,7 +1031,8 @@
      "options": [
       "informal and chatty",
       "formal and emphatic",
-      "old-fashioned only"
+      "like a question",
+      "old-fashioned and childish"
      ],
      "correctIndex": 1
     },
@@ -516,7 +1041,138 @@
      "options": [
       "she knew",
       "did she know",
-      "knew she"
+      "knew she",
+      "she did know"
+     ],
+     "correctIndex": 1
+    }
+   ]
+  },
+  {
+   "title": "Hervorheben",
+   "items": [
+    {
+     "question": "It was in 1969 ___ humans first walked on the Moon.",
+     "options": [
+      "that",
+      "who",
+      "what",
+      "which"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "\"Why didn't you lock the door?\" – \"I ___ lock it!\"",
+     "options": [
+      "do",
+      "did",
+      "was",
+      "had"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "___ annoys me is people who talk in the cinema.",
+     "options": [
+      "That",
+      "Which",
+      "What",
+      "It"
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "It's not the heat that bothers me, ___ the humidity.",
+     "options": [
+      "it's",
+      "there's",
+      "that's why",
+      "what's"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "The only thing I want ___ a quiet evening.",
+     "options": [
+      "is",
+      "are",
+      "be",
+      "being"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "She ___ look tired this morning. Is she all right?",
+     "options": [
+      "does",
+      "do",
+      "is",
+      "has"
+     ],
+     "correctIndex": 0
+    }
+   ]
+  },
+  {
+   "title": "Inversion für Fortgeschrittene",
+   "items": [
+    {
+     "question": "Only when the lights came on ___ how dirty the room was.",
+     "options": [
+      "we realised",
+      "did we realise",
+      "realised we",
+      "we did realise"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "Not until midnight ___ home.",
+     "options": [
+      "he came",
+      "came he",
+      "did he come",
+      "he did come"
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "On no account ___ this medicine with alcohol.",
+     "options": [
+      "should you take",
+      "you should take",
+      "you take",
+      "should take you"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "Which sentence has the normal word order?",
+     "options": [
+      "Seldom have I laughed so much.",
+      "I have seldom laughed so much.",
+      "Never before had I laughed so much.",
+      "Only once have I laughed so much."
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "So loud ___ that nobody could sleep.",
+     "options": [
+      "the music was",
+      "was the music",
+      "did the music be",
+      "the music did"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "Nowhere ___ better coffee than in this little shop.",
+     "options": [
+      "you will find",
+      "will you find",
+      "find you will",
+      "you find will"
      ],
      "correctIndex": 1
     }
@@ -561,7 +1217,8 @@
      "sentence": "That I need is a holiday.",
      "wrong": 0,
      "answers": [
-      "What"
+      "What",
+      "All"
      ]
     },
     {
@@ -581,7 +1238,8 @@
       "should you"
      ]
     }
-   ]
+   ],
+   "subtitle": "Inversion und Spaltsätze"
   },
   {
    "format": "match",
@@ -589,30 +1247,391 @@
    "instruction": "Verbinde die Satzanfänge mit dem passenden Ende.",
    "pairs": [
     {
-     "left": "Never have I",
-     "right": "seen such a beautiful place."
+     "left": "Never in my life have I",
+     "right": "eaten anything so spicy."
     },
     {
-     "left": "Not only did she win,",
-     "right": "but she also broke the record."
+     "left": "Not only is the flat tiny,",
+     "right": "but it is also very dark."
     },
     {
-     "left": "It was my sister",
-     "right": "who told me the news."
+     "left": "It was the noise",
+     "right": "that finally drove them out."
     },
     {
-     "left": "What I really need",
-     "right": "is a long holiday."
+     "left": "What the town really needs",
+     "right": "is a second bridge."
     },
     {
-     "left": "No sooner had I sat down",
-     "right": "than the phone rang."
+     "left": "No sooner had the match started",
+     "right": "than the floodlights failed."
     },
     {
-     "left": "Little did he know",
-     "right": "that he was being watched."
+     "left": "Little did the passengers suspect",
+     "right": "that the pilot was only nineteen."
+    }
+   ],
+   "subtitle": "Betonte Sätze"
+  },
+  {
+   "format": "order",
+   "title": "Sätze bauen",
+   "subtitle": "Inversion am Satzanfang",
+   "instruction": "Bring die Wörter in die richtige Reihenfolge.",
+   "items": [
+    "Never have I met such a generous person.",
+    "Rarely does our neighbour leave the house.",
+    "Not only can she sing, but she can also act.",
+    "Hardly had he sat down when the bell rang.",
+    "Under no circumstances should you feed the monkeys.",
+    "Only then did I see the mistake."
+   ]
+  },
+  {
+   "format": "free",
+   "title": "Umformen",
+   "subtitle": "Inversion bilden",
+   "instruction": "Forme den Satz wie angegeben um und schreibe den ganzen Satz.",
+   "items": [
+    {
+     "task": "Beginne mit Never: I have never read such nonsense.",
+     "answers": [
+      "Never have I read such nonsense."
+     ]
+    },
+    {
+     "task": "Beginne mit Seldom: We seldom get the chance to relax.",
+     "answers": [
+      "Seldom do we get the chance to relax."
+     ]
+    },
+    {
+     "task": "Nutze No sooner: As soon as I had paid, the price fell.",
+     "answers": [
+      "No sooner had I paid than the price fell."
+     ]
+    },
+    {
+     "task": "Nutze Not only: He lied and he stole the money.",
+     "answers": [
+      "Not only did he lie, but he also stole the money.",
+      "Not only did he lie, he also stole the money.",
+      "Not only did he lie, but he stole the money too.",
+      "Not only did he lie but he stole the money as well."
+     ]
+    },
+    {
+     "task": "Beginne mit Little: She had no idea what was coming.",
+     "answers": [
+      "Little did she know what was coming.",
+      "Little did she suspect what was coming.",
+      "Little did she realise what was coming."
+     ]
+    },
+    {
+     "task": "Beginne mit Only after: I understood after I left.",
+     "answers": [
+      "Only after I left did I understand.",
+      "Only after I had left did I understand."
+     ]
     }
    ]
+  },
+  {
+   "format": "free",
+   "title": "Umformen",
+   "subtitle": "Spaltsätze bilden",
+   "instruction": "Forme den Satz wie angegeben um und schreibe den ganzen Satz.",
+   "items": [
+    {
+     "task": "Betone Lena mit It: Lena found the key.",
+     "answers": [
+      "It was Lena who found the key.",
+      "It was Lena that found the key."
+     ]
+    },
+    {
+     "task": "Betone on Friday mit It: We leave on Friday.",
+     "answers": [
+      "It is on Friday that we leave.",
+      "It's on Friday that we leave.",
+      "It is on Friday we leave."
+     ]
+    },
+    {
+     "task": "Beginne mit What: I hate the waiting.",
+     "answers": [
+      "What I hate is the waiting."
+     ]
+    },
+    {
+     "task": "Beginne mit All: I only want an apology.",
+     "answers": [
+      "All I want is an apology.",
+      "All that I want is an apology."
+     ]
+    },
+    {
+     "task": "Betone das Verb mit did: He sent the email.",
+     "answers": [
+      "He did send the email."
+     ]
+    },
+    {
+     "task": "Beginne mit The thing: His laugh annoys me.",
+     "answers": [
+      "The thing that annoys me is his laugh.",
+      "The thing which annoys me is his laugh.",
+      "The thing annoying me is his laugh."
+     ]
+    }
+   ]
+  },
+  {
+   "format": "spot",
+   "title": "Fehler finden",
+   "subtitle": "Betonung mit kleinen Fehlern",
+   "instruction": "Tippe das falsche Wort an und schreibe die Korrektur daneben.",
+   "items": [
+    {
+     "sentence": "She did called you yesterday evening.",
+     "wrong": 2,
+     "answers": [
+      "call"
+     ]
+    },
+    {
+     "sentence": "Rarely we see such kindness.",
+     "wrong": 1,
+     "answers": [
+      "do we"
+     ]
+    },
+    {
+     "sentence": "No sooner had I left when it began to hail.",
+     "wrong": 5,
+     "answers": [
+      "than"
+     ]
+    },
+    {
+     "sentence": "It was only yesterday than I heard the news.",
+     "wrong": 4,
+     "answers": [
+      "that"
+     ]
+    },
+    {
+     "sentence": "Never before the museum had attracted so many visitors.",
+     "wrong": [
+      2,
+      4
+     ],
+     "answers": [
+      "had the museum"
+     ]
+    },
+    {
+     "sentence": "What we need are more time.",
+     "wrong": 3,
+     "answers": [
+      "is"
+     ]
+    }
+   ]
+  },
+  {
+   "format": "sort",
+   "title": "Zuordnen",
+   "subtitle": "Welche Art der Betonung?",
+   "instruction": "Ordne jeden Satz der passenden Art der Hervorhebung zu.",
+   "categories": [
+    "do / does / did",
+    "It-Spaltsatz",
+    "What- / All-Spaltsatz",
+    "Inversion"
+   ],
+   "items": [
+    {
+     "text": "I do appreciate your help.",
+     "cat": 0
+    },
+    {
+     "text": "Seldom has a film moved me so much.",
+     "cat": 3
+    },
+    {
+     "text": "It was the dog that ate the sausages.",
+     "cat": 1
+    },
+    {
+     "text": "What she loves is gardening.",
+     "cat": 2
+    },
+    {
+     "text": "All he did was complain.",
+     "cat": 2
+    },
+    {
+     "text": "They did warn us about the ice.",
+     "cat": 0
+    },
+    {
+     "text": "Only later did we learn the truth.",
+     "cat": 3
+    },
+    {
+     "text": "It is Mars that interests me most.",
+     "cat": 1
+    },
+    {
+     "text": "He does look like his father.",
+     "cat": 0
+    },
+    {
+     "text": "On no account must the gate be left open.",
+     "cat": 3
+    },
+    {
+     "text": "It was last spring that we moved.",
+     "cat": 1
+    },
+    {
+     "text": "What I miss most is the sea.",
+     "cat": 2
+    }
+   ]
+  },
+  {
+   "format": "free",
+   "title": "Übersetzen",
+   "subtitle": "Nachdrücklich auf Englisch",
+   "instruction": "Übersetze den Satz ins Englische und schreibe ihn ganz auf.",
+   "items": [
+    {
+     "task": "Ich habe noch nie so etwas gesehen. (Beginne mit Never)",
+     "answers": [
+      "Never have I seen anything like it.",
+      "Never have I seen anything like that.",
+      "Never have I seen anything like this.",
+      "Never have I seen such a thing.",
+      "Never have I seen something like this.",
+      "Never have I seen something like that."
+     ]
+    },
+    {
+     "task": "Es war mein Vater, der das Fenster reparierte. (It-Satz)",
+     "answers": [
+      "It was my father who repaired the window.",
+      "It was my father who fixed the window.",
+      "It was my father who mended the window.",
+      "It was my father that repaired the window.",
+      "It was my father that fixed the window.",
+      "It was my father that mended the window.",
+      "It was my dad who repaired the window.",
+      "It was my dad who fixed the window.",
+      "It was my dad who mended the window.",
+      "It was my dad that repaired the window.",
+      "It was my dad that fixed the window.",
+      "It was my dad that mended the window."
+     ]
+    },
+    {
+     "task": "Was ich brauche, ist eine Pause. (What-Satz)",
+     "answers": [
+      "What I need is a break.",
+      "What I need is a rest."
+     ]
+    },
+    {
+     "task": "Ich habe die Tür wirklich abgeschlossen! (mit did)",
+     "answers": [
+      "I did lock the door",
+      "I did lock the door!",
+      "I really did lock the door.",
+      "I did really lock the door.",
+      "I did actually lock the door."
+     ]
+    },
+    {
+     "task": "Sie ist nicht nur klug, sondern auch witzig. (Beginne mit Not only)",
+     "answers": [
+      "Not only is she clever, but she is also funny.",
+      "Not only is she clever, but she is also witty.",
+      "Not only is she clever, but she's also funny.",
+      "Not only is she clever, but she's also witty.",
+      "Not only is she clever, she is also funny.",
+      "Not only is she clever, she is also witty.",
+      "Not only is she clever, she's also funny.",
+      "Not only is she clever, she's also witty.",
+      "Not only is she intelligent, but she is also funny.",
+      "Not only is she intelligent, but she is also witty.",
+      "Not only is she intelligent, but she's also funny.",
+      "Not only is she intelligent, but she's also witty.",
+      "Not only is she intelligent, she is also funny.",
+      "Not only is she intelligent, she is also witty.",
+      "Not only is she intelligent, she's also funny.",
+      "Not only is she intelligent, she's also witty.",
+      "Not only is she smart, but she is also funny.",
+      "Not only is she smart, but she is also witty.",
+      "Not only is she smart, but she's also funny.",
+      "Not only is she smart, but she's also witty.",
+      "Not only is she smart, she is also funny.",
+      "Not only is she smart, she is also witty.",
+      "Not only is she smart, she's also funny.",
+      "Not only is she smart, she's also witty.",
+      "Not only is she clever, but she is funny too.",
+      "Not only is she clever, but she is funny as well.",
+      "Not only is she clever, but she is witty too.",
+      "Not only is she clever, but she is witty as well.",
+      "Not only is she intelligent, but she is funny too.",
+      "Not only is she intelligent, but she is funny as well.",
+      "Not only is she intelligent, but she is witty too.",
+      "Not only is she intelligent, but she is witty as well.",
+      "Not only is she smart, but she is funny too.",
+      "Not only is she smart, but she is funny as well.",
+      "Not only is she smart, but she is witty too.",
+      "Not only is she smart, but she is witty as well."
+     ]
+    }
+   ]
+  },
+  {
+   "format": "order",
+   "title": "Sätze bauen",
+   "subtitle": "Spaltsätze und Betonung",
+   "instruction": "Bring die Wörter in die richtige Reihenfolge.",
+   "items": [
+    "It was the final question that confused me.",
+    "She does know how to make people laugh.",
+    "It is your attitude that worries me.",
+    "He did phone you twice this morning.",
+    "I did remember to water your plants."
+   ]
   }
- ]
+ ],
+ "exerciseTitles": {
+  "leicht": [
+   "",
+   "",
+   "do, does, did",
+   "It is … that und What …"
+  ],
+  "mittel": [
+   "",
+   "",
+   "Verneinung am Anfang",
+   "Past Perfect und Passiv"
+  ],
+  "schwer": [
+   "",
+   "",
+   "Ganze Umstellung",
+   "So, Such und Had"
+  ],
+  "profi": [
+   "",
+   "Gemischte Strukturen"
+  ]
+ }
 }

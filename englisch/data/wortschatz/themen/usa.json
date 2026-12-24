@@ -38,9 +38,9 @@
    "example": "On [Independence Day] there are fireworks."
   },
   {
-   "en": "coast",
-   "de": "Küste",
-   "example": "Los Angeles is on the West [Coast]."
+   "en": "the Rocky Mountains",
+   "de": "die Rocky Mountains",
+   "example": "[The Rocky Mountains] go from Canada down to New Mexico."
   },
   {
    "en": "desert",
@@ -151,6 +151,46 @@
    "en": "huge",
    "de": "riesig",
    "example": "Everything in Texas seems [huge]."
+  },
+  {
+   "en": "downtown",
+   "de": "in der Innenstadt (USA)",
+   "example": "We took the bus [downtown] to see the big shops."
+  },
+  {
+   "en": "sidewalk",
+   "de": "Gehweg (amerikanisch)",
+   "example": "In American English, a pavement is called a [sidewalk]."
+  },
+  {
+   "en": "school bus",
+   "de": "Schulbus",
+   "example": "Many American pupils ride a yellow [school bus]."
+  },
+  {
+   "en": "American football",
+   "de": "American Football",
+   "example": "The Super Bowl is the biggest game in [American football]."
+  },
+  {
+   "en": "cheerleader",
+   "de": "Cheerleader",
+   "example": "The [cheerleaders] danced and shouted for their team."
+  },
+  {
+   "en": "ranch",
+   "de": "große Farm mit Viehzucht",
+   "example": "Cowboys work with cows and horses on a [ranch]."
+  },
+  {
+   "en": "pioneer",
+   "de": "Pionier(in)",
+   "example": "The [pioneers] travelled west in wagons to find new land."
+  },
+  {
+   "en": "Gold Rush",
+   "de": "Goldrausch",
+   "example": "Thousands of people went to California during the [Gold Rush]."
   }
  ]
 }

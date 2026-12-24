@@ -14,9 +14,9 @@
     {
      "who": "you",
      "options": [
-      "Of course. I'm 16 and I'm in Year 10 at a grammar school in Germany.",
-      "I am Lisa and I am born in 2010.",
-      "Not much to say, really."
+      "Of course. I'm 16 and I'm in Year 11 at a grammar school in Germany.",
+      "Of course. I have 16 years and I visit the 11th class of a gymnasium in Germany.",
+      "Of course. I'm 16 years and I go in the 11th class of a high school in Germany."
      ],
      "correctIndex": 0
     },
@@ -28,8 +28,8 @@
      "who": "you",
      "options": [
       "I'm interested in tourism, and I'd like to improve my English by working with international guests.",
-      "Because I need money and I like Scotland.",
-      "I want to make an experience."
+      "I'm interesting in tourism, and I'd like to improve my English by working with international guests.",
+      "I interest myself for tourism, and I'd like to improve my English through work with international guests."
      ],
      "correctIndex": 0
     },
@@ -41,8 +41,8 @@
      "who": "you",
      "options": [
       "Yes, I've been helping out in my aunt's café on Saturdays for a year.",
-      "Yes, I help since one year in a café.",
-      "No, but I learn fast, I think so."
+      "Yes, I'm helping out in my aunt's café on Saturdays since one year.",
+      "Yes, I help out in my aunt's café on Saturdays for one year ago."
      ],
      "correctIndex": 0
     },
@@ -54,8 +54,8 @@
      "who": "you",
      "options": [
       "Sometimes I'm a bit impatient, but I'm learning to plan my time better.",
-      "I have no weaknesses.",
-      "My weakness is that I am too perfect."
+      "Sometimes I'm a bit unpatient, but I learn to plan my time better since.",
+      "Sometimes I'm a bit impatient, but I'm learning better to plan me the time."
      ],
      "correctIndex": 0
     },
@@ -66,9 +66,9 @@
     {
      "who": "you",
      "options": [
-      "Yes – what would a typical day look like for an intern?",
-      "No. When do I get the money?",
-      "Yes, how is the weather in Edinburgh?"
+      "Yes. What would a typical day look like for an intern?",
+      "Yes. How would a typical day look like for a practicant?",
+      "Yes. What would look a typical day like for an intern?"
      ],
      "correctIndex": 0
     }
@@ -86,8 +86,8 @@
      "who": "you",
      "options": [
       "I like working with people, and I'd love to practise my English.",
-      "I like to work with people, and I would love practise my English.",
-      "I like people and I want to practice English much."
+      "I like working with people, and I'd love practise my English.",
+      "I like to working with people, and I'd love to practise my English."
      ],
      "correctIndex": 0
     },
@@ -100,7 +100,7 @@
      "options": [
       "No, but I'm a fast learner and I'm very reliable.",
       "No, but I'm a fast learner and I'm very reliably.",
-      "No, but I learn fastly and I am reliable."
+      "No, but I learn fastly and I'm very reliable."
      ],
      "correctIndex": 0
     },
@@ -112,8 +112,8 @@
      "who": "you",
      "options": [
       "Yes, I'm available on Saturdays and Sundays.",
-      "Yes, I am available at Saturdays and Sundays.",
-      "Yes, I have free on the weekends."
+      "Yes, I'm available at Saturdays and Sundays.",
+      "Yes, I have free time to the weekends."
      ],
      "correctIndex": 0
     },
@@ -125,8 +125,8 @@
      "who": "you",
      "options": [
       "I could start on the first of July.",
-      "I can started on the first of July.",
-      "I start by first July."
+      "I could to start on the first of July.",
+      "I could start by the first July on."
      ],
      "correctIndex": 0
     },
@@ -139,9 +139,71 @@
      "options": [
       "Thank you very much. I look forward to hearing from you.",
       "Thank you very much. I look forward to hear from you.",
-      "Thank you much. I wait for your answer."
+      "Thank you very much. I'm looking forward on your answer."
      ],
      "correctIndex": 0
+    }
+   ]
+  },
+  {
+   "title": "Freiwilligendienst im Ausland",
+   "situation": "In einem Videointerview bewirbst du dich für einen Freiwilligendienst bei einem Umweltprojekt in Irland.",
+   "lines": [
+    {
+     "who": "Coordinator",
+     "text": "What made you apply for our project?"
+    },
+    {
+     "who": "you",
+     "options": [
+      "I've been a member of a conservation group for three years, and I'd like to gain experience abroad.",
+      "I'm a member of a conservation group since three years, and I'd like to make experiences abroad.",
+      "I've been member in a conservation group for three years, and I'd like to collect experiences in the foreign."
+     ],
+     "correctIndex": 0
+    },
+    {
+     "who": "Coordinator",
+     "text": "The work can be hard, and the weather isn't always kind. How would you cope with that?"
+    },
+    {
+     "who": "you",
+     "options": [
+      "I'm used to working outdoors, and I don't mind getting wet.",
+      "I'm used to work outdoors, and it doesn't make me anything to get wet.",
+      "I used to working outdoors, and I don't mind to get wet."
+     ],
+     "correctIndex": 0
+    },
+    {
+     "who": "Coordinator",
+     "text": "Tell me about a time when you had to solve a problem in a team."
+    },
+    {
+     "who": "you",
+     "options": [
+      "Last year our group fell behind schedule, so I suggested splitting the tasks differently.",
+      "Last year our group came behind the schedule, so I suggested to split the tasks differently.",
+      "Last year our group was in delay, so I proposed them that we should splitting the tasks differently."
+     ],
+     "correctIndex": 0
+    },
+    {
+     "who": "Coordinator",
+     "text": "Is there anything you'd like to ask us?"
+    },
+    {
+     "who": "you",
+     "options": [
+      "Yes. What kind of training do volunteers receive before they start?",
+      "Yes. What kind of training do volunteers become before they start?",
+      "Yes. Which kind of training receive volunteers before they are starting?"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "who": "Coordinator",
+     "text": "Good question. There's a two-week induction course."
     }
    ]
   }

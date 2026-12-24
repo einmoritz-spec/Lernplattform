@@ -1,124 +1,186 @@
 {
-  "title": "Debate: Votes at Sixteen?",
-  "grade": 10,
-  "listening": true,
-  "text": "Moderator: Welcome to our school debate. Today's question is: should young people be allowed to vote at sixteen? In Germany, sixteen-year-olds can already vote in some local and state elections and in European elections, but not in federal elections. Sophie, you're in favour. Why?\n\nSophie: Because many decisions made today will affect my generation for the longest time — think of climate policy or pensions. At sixteen you can work, pay taxes and leave school. I think people who are affected by laws should have a say in them. Studies from places that lowered the voting age also suggest that people who vote early are more likely to keep voting later in life.\n\nModerator: Thank you. Daniel, you're against it.\n\nDaniel: I don't doubt that many sixteen-year-olds are interested in politics. But the law treats sixteen-year-olds as minors in many areas — they can't sign most contracts, for example. I think it's more logical to keep the voting age where adult rights and responsibilities begin, at eighteen. Also, I'm worried that young voters could be influenced more easily by social media campaigns.\n\nSophie: But adults are influenced by social media, too! That's an argument for better political education, not against voting.\n\nDaniel: That's a fair point. Maybe we agree that schools should do more to prepare students — whatever the voting age is.\n\nModerator: That sounds like a good place to stop. Now it's your turn, audience: please vote — with your hands!",
-  "questions": [
-    {
-      "question": "According to the moderator, in which elections can sixteen-year-olds NOT vote in Germany?",
-      "options": [
-        "Local elections",
-        "European elections",
-        "Federal elections",
-        "All elections"
-      ],
-      "correctIndex": 2
-    },
-    {
-      "question": "Which argument does Sophie use?",
-      "options": [
-        "Young people pay no taxes",
-        "Today's decisions affect young people the longest",
-        "Sixteen-year-olds are not interested in politics",
-        "Voting should be compulsory for everyone over sixteen"
-      ],
-      "correctIndex": 1
-    },
-    {
-      "question": "What is Daniel's main argument?",
-      "options": [
-        "Young people don't understand politics well enough",
-        "Voting should start when other adult rights start",
-        "Elections are too expensive for the state",
-        "Only parents should vote for their children"
-      ],
-      "correctIndex": 1
-    },
-    {
-      "question": "How does Sophie respond to Daniel's worry about social media?",
-      "options": [
-        "She agrees with him completely",
-        "She says adults are influenced too",
-        "She changes the topic to climate change",
-        "She says social media should be banned for teens"
-      ],
-      "correctIndex": 1
-    },
-    {
-      "question": "What do Sophie and Daniel agree on at the end?",
-      "options": [
-        "The voting age should be sixteen",
-        "The voting age should stay at eighteen for ever",
-        "Schools should do more political education",
-        "Debates are a waste of time"
-      ],
-      "correctIndex": 2
-    }
-  ],
-  "trueFalse": [
-    {
-      "question": "Sophie is against votes at sixteen.",
-      "options": [
-        "richtig",
-        "falsch",
-        "nicht im Text"
-      ],
-      "correctIndex": 1
-    },
-    {
-      "question": "Daniel thinks sixteen-year-olds are not interested in politics.",
-      "options": [
-        "richtig",
-        "falsch",
-        "nicht im Text"
-      ],
-      "correctIndex": 1
-    },
-    {
-      "question": "Sophie mentions studies about people who vote early.",
-      "options": [
-        "richtig",
-        "falsch",
-        "nicht im Text"
-      ],
-      "correctIndex": 0
-    },
-    {
-      "question": "Daniel says sixteen-year-olds can sign most contracts.",
-      "options": [
-        "richtig",
-        "falsch",
-        "nicht im Text"
-      ],
-      "correctIndex": 1
-    },
-    {
-      "question": "The audience votes by raising their hands.",
-      "options": [
-        "richtig",
-        "falsch",
-        "nicht im Text"
-      ],
-      "correctIndex": 0
-    },
-    {
-      "question": "Sophie and Daniel are in the same class.",
-      "options": [
-        "richtig",
-        "falsch",
-        "nicht im Text"
-      ],
-      "correctIndex": 2
-    }
-  ],
-  "openQuestions": [
-    {
-      "question": "Which argument in the debate do you find the strongest? Explain why.",
-      "sample": "I find Sophie's argument strongest that people who are affected by decisions for the longest time should have a say, because laws on climate or pensions will matter to young people for decades."
-    },
-    {
-      "question": "Summarise the debate in three sentences for someone who didn't hear it.",
-      "sample": "Sophie and Daniel discussed whether sixteen-year-olds should be allowed to vote. Sophie argued that young people are affected by political decisions for longest and that early voters keep voting, while Daniel thought the voting age should stay at eighteen, where other adult rights begin. In the end, they agreed that schools should offer better political education."
-    }
-  ]
+ "title": "Debate: Votes at Sixteen?",
+ "grade": 10,
+ "listening": true,
+ "text": "Moderator: Welcome to our school debate. Today's question is: should young people be allowed to vote at sixteen? In Germany, sixteen-year-olds can already vote in some local and state elections and in European elections, but not in federal elections. Sophie, you're in favour. Why?\n\nSophie: Because many decisions made today will affect my generation for the longest time — think of climate policy or pensions. At sixteen you can work, pay taxes and leave school. I think people who are affected by laws should have a say in them. Studies from places that lowered the voting age also suggest that people who vote early are more likely to keep voting later in life.\n\nModerator: Thank you. Daniel, you're against it.\n\nDaniel: I don't doubt that many sixteen-year-olds are interested in politics. But the law treats sixteen-year-olds as minors in many areas — they can't sign most contracts, for example. I think it's more logical to keep the voting age where adult rights and responsibilities begin, at eighteen. Also, I'm worried that young voters could be influenced more easily by social media campaigns.\n\nSophie: But adults are influenced by social media, too! That's an argument for better political education, not against voting.\n\nDaniel: That's a fair point. Maybe we agree that schools should do more to prepare students — whatever the voting age is.\n\nModerator: That sounds like a good place to stop. Now it's your turn, audience: please vote — with your hands!",
+ "questions": [
+  {
+   "question": "Which elections in Germany are still closed to sixteen-year-olds?",
+   "options": [
+    "Some local ones",
+    "Some state ones",
+    "The national ones",
+    "The European ones"
+   ],
+   "correctIndex": 2
+  },
+  {
+   "question": "Why does Sophie mention climate policy and pensions?",
+   "options": [
+    "She is studying both topics at school just now",
+    "They will shape her generation's lives for years",
+    "They are the only topics that young people know",
+    "Daniel has just brought them up in the debate"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "What do studies suggest about people who start voting early?",
+   "options": [
+    "They change their party more often",
+    "They tend to go on voting when older",
+    "They know less about politics",
+    "They vote by post more often"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "What does Daniel admit at the start?",
+   "options": [
+    "Sophie is right about taxes",
+    "Many teenagers do care about politics",
+    "The voting age is too high",
+    "Adults know little about politics"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "Why does Daniel mention contracts?",
+   "options": [
+    "To show that teenagers have no money",
+    "To show that sixteen-year-olds are not yet treated as adults",
+    "To show that voting is a contract",
+    "To show that laws are too complicated for most young people"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "What is Sophie's solution to the problem of social media?",
+   "options": [
+    "A ban for young users",
+    "Better teaching about politics",
+    "A higher voting age",
+    "Fewer election campaigns"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "How does the debate end?",
+   "options": [
+    "With a shouting match",
+    "Daniel gives up his position",
+    "With some common ground and a show of hands",
+    "With Daniel changing his mind completely"
+   ],
+   "correctIndex": 2
+  }
+ ],
+ "trueFalse": [
+  {
+   "question": "Sophie argues against lowering the voting age.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "Sophie says that at sixteen you can already have a job and pay taxes.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "Daniel believes teenagers have no interest in politics.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "Daniel fears that online campaigns could affect young voters more.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "Daniel thinks Sophie's answer about social media has a point.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "Sophie and Daniel go to the same class.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 2
+  }
+ ],
+ "openQuestions": [
+  {
+   "question": "Which argument in the debate do you find the strongest? Explain why.",
+   "sample": "I find Sophie's argument strongest that people who are affected by decisions for the longest time should have a say, because laws on climate or pensions will matter to young people for decades."
+  },
+  {
+   "question": "Summarise the debate in three sentences for someone who didn't hear it.",
+   "sample": "Sophie and Daniel discussed whether sixteen-year-olds should be allowed to vote. Sophie argued that young people are affected by political decisions for longest and that early voters keep voting, while Daniel thought the voting age should stay at eighteen, where other adult rights begin. In the end, they agreed that schools should offer better political education."
+  }
+ ],
+ "keywords": [
+  {
+   "en": "voting age",
+   "de": "Wahlalter"
+  },
+  {
+   "en": "federal elections",
+   "de": "Bundestagswahlen"
+  },
+  {
+   "en": "in favour of",
+   "de": "für, dafür"
+  },
+  {
+   "en": "pension",
+   "de": "Rente"
+  },
+  {
+   "en": "to affect",
+   "de": "betreffen"
+  },
+  {
+   "en": "to have a say",
+   "de": "mitreden dürfen"
+  },
+  {
+   "en": "minor",
+   "de": "Minderjährige(r)"
+  },
+  {
+   "en": "contract",
+   "de": "Vertrag"
+  },
+  {
+   "en": "campaign",
+   "de": "(Wahl-)Kampagne"
+  },
+  {
+   "en": "political education",
+   "de": "politische Bildung"
+  }
+ ]
 }

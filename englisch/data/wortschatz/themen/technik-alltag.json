@@ -8,24 +8,24 @@
    "example": "I need to [charge] my phone."
   },
   {
-   "en": "charger",
-   "de": "Ladegerät",
-   "example": "Have you got a [charger]?"
+   "en": "cable",
+   "de": "Kabel",
+   "example": "You need a [cable] to connect the camera to the computer."
   },
   {
-   "en": "battery",
-   "de": "Akku, Batterie",
-   "example": "My [battery] is almost empty."
+   "en": "socket",
+   "de": "Steckdose",
+   "example": "Is there a free [socket] where I can plug in the lamp?"
   },
   {
-   "en": "screen",
-   "de": "Bildschirm",
-   "example": "The [screen] is broken."
+   "en": "alarm clock",
+   "de": "Wecker",
+   "example": "My [alarm clock] rings at half past six."
   },
   {
-   "en": "keyboard",
-   "de": "Tastatur",
-   "example": "The [keyboard] is in German."
+   "en": "button",
+   "de": "Knopf (zum Drücken)",
+   "example": "Press the green [button] to start the machine."
   },
   {
    "en": "to type",
@@ -38,9 +38,9 @@
    "example": "[Click] on the link."
   },
   {
-   "en": "to log in",
-   "de": "sich anmelden",
-   "example": "You need a password to [log in]."
+   "en": "to switch off",
+   "de": "ausschalten",
+   "example": "Don't forget to [switch off] the computer when you've finished."
   },
   {
    "en": "to save",
@@ -78,9 +78,9 @@
    "example": "I [video call] my grandparents every week."
   },
   {
-   "en": "headphones",
-   "de": "Kopfhörer",
-   "example": "Use [headphones] on the bus, please."
+   "en": "to restart",
+   "de": "neu starten",
+   "example": "If the computer is very slow, try to [restart] it."
   },
   {
    "en": "printer",
@@ -105,7 +105,7 @@
   {
    "en": "to fix",
    "de": "reparieren",
-   "example": "Can you [fix] my bike?"
+   "example": "My computer is broken. Can you [fix] it?"
   },
   {
    "en": "user",
@@ -113,9 +113,9 @@
    "example": "The app has a million [users]."
   },
   {
-   "en": "online",
-   "de": "online",
-   "example": "I bought it [online]."
+   "en": "to print",
+   "de": "drucken",
+   "example": "Can you [print] two copies of this page for me?"
   },
   {
    "en": "to scroll",
@@ -126,6 +126,61 @@
    "en": "notification",
    "de": "Benachrichtigung",
    "example": "Turn off [notifications] when you study."
+  },
+  {
+   "en": "memory stick",
+   "de": "USB-Stick",
+   "example": "I saved my presentation on a [memory stick] and took it to school."
+  },
+  {
+   "en": "to copy",
+   "de": "kopieren",
+   "example": "You can [copy] the text and use it in another document."
+  },
+  {
+   "en": "to paste",
+   "de": "einfügen (nach dem Kopieren)",
+   "example": "Copy the picture and then [paste] it into your document."
+  },
+  {
+   "en": "to crash",
+   "de": "abstürzen",
+   "example": "I hope the computer doesn't [crash] before I've saved my work."
+  },
+  {
+   "en": "calculator",
+   "de": "Taschenrechner",
+   "example": "You may use a [calculator] in the maths test."
+  },
+  {
+   "en": "to connect",
+   "de": "verbinden",
+   "example": "You need a password to [connect] to the Wi-Fi."
+  },
+  {
+   "en": "smartwatch",
+   "de": "Smartwatch",
+   "example": "My [smartwatch] counts how many steps I walk."
+  },
+  {
+   "en": "screenshot",
+   "de": "Bildschirmfoto",
+   "example": "Take a [screenshot] of the error message and send it to me."
+  },
+  {
+   "en": "speaker",
+   "de": "Lautsprecher",
+   "example": "Connect your phone to the [speaker] so that everyone can hear the music."
+  },
+  {
+   "en": "volume",
+   "de": "Lautstärke",
+   "example": "The music is too loud. Please turn down the [volume]."
+  },
+  {
+   "en": "settings",
+   "de": "Einstellungen",
+   "example": "You can change the language in the [settings]."
   }
  ]
 }

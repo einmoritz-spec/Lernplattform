@@ -31,9 +31,10 @@
      ]
     },
     {
-     "sentence": "At 8 pm tonight, we ___ (watch) the final match.",
+     "sentence": "At 8 p.m. tonight our choir ___ (sing) on stage.",
      "answers": [
-      "will be watching"
+      "will be singing",
+      "'ll be singing"
      ]
     }
    ],
@@ -45,9 +46,10 @@
      ]
     },
     {
-     "sentence": "By next month, he ___ (finish) his training.",
+     "sentence": "By the end of July, the swallows ___ (leave) their nest.",
      "answers": [
-      "will have finished"
+      "will have left",
+      "'ll have left"
      ]
     },
     {
@@ -57,23 +59,26 @@
      ]
     },
     {
-     "sentence": "By 2030, they ___ (complete) the new bridge.",
+     "sentence": "By Sunday, the bean plant ___ (grow) another ten centimetres.",
      "answers": [
-      "will have completed"
+      "will have grown",
+      "'ll have grown"
      ]
     },
     {
-     "sentence": "This time next week, she ___ (relax) on holiday.",
+     "sentence": "This time on Friday, Mia ___ (perform) in the school play.",
      "answers": [
-      "will be relaxing"
+      "will be performing",
+      "'ll be performing"
      ]
     }
    ],
    [
     {
-     "sentence": "This time tomorrow, I ___ (land) in New York.",
+     "sentence": "Come at seven and Dad ___ (still / cook).",
      "answers": [
-      "will be landing"
+      "will still be cooking",
+      "'ll still be cooking"
      ]
     },
     {
@@ -83,23 +88,24 @@
      ]
     },
     {
-     "sentence": "At 9 pm tonight, they ___ (watch) the game.",
+     "sentence": "At nine tomorrow morning the vet ___ (examine) our rabbit.",
      "answers": [
-      "will be watching"
+      "will be examining",
+      "'ll be examining"
      ]
     },
     {
-     "sentence": "By next year, I ___ (learn) three languages.",
+     "sentence": "By the summer holidays, we ___ (read) five English books.",
      "answers": [
-      "will have learned",
-      "will have learnt"
+      "will have read",
+      "'ll have read"
      ]
     },
     {
-     "sentence": "This time next month, he ___ (travel) around Europe.",
+     "sentence": "This time next month, the storks ___ (fly) south.",
      "answers": [
-      "will be travelling",
-      "will be traveling"
+      "will be flying",
+      "'ll be flying"
      ]
     }
    ],
@@ -128,12 +134,12 @@
      ]
     },
     {
-     "sentence": "Next Monday she ___ (start) her new job.",
+     "sentence": "Wear something red so I can find you. I ___ (wait) by the entrance.",
      "answers": [
-      "will be starting",
-      "'ll be starting",
-      "will start",
-      "'ll start"
+      "will be waiting",
+      "'ll be waiting",
+      "will wait",
+      "'ll wait"
      ]
     },
     {
@@ -144,7 +150,7 @@
      ]
     },
     {
-     "sentence": "In an hour he ___ (sleep).",
+     "sentence": "Don't ring the bell at two – the baby ___ (sleep).",
      "answers": [
       "will be sleeping",
       "'ll be sleeping"
@@ -191,7 +197,9 @@
      "sentence": "In June we ___ (live) here for ten years.",
      "answers": [
       "will have lived",
-      "'ll have lived"
+      "'ll have lived",
+      "will have been living",
+      "'ll have been living"
      ]
     }
    ],
@@ -243,21 +251,28 @@
   "mittel": [
    [
     {
-     "sentence": "Don't call at 8 pm — we ___ (have) dinner then.",
+     "sentence": "I can't meet you at five. I ___ (help) at the animal shelter then.",
      "answers": [
-      "will be having"
+      "will be helping",
+      "'ll be helping",
+      "am helping",
+      "'m helping"
      ]
     },
     {
      "sentence": "By the time you arrive, I ___ (already / leave).",
      "answers": [
-      "will already have left"
+      "will already have left",
+      "'ll already have left",
+      "will have already left",
+      "'ll have already left"
      ]
     },
     {
-     "sentence": "By the end of the year, she ___ (save) enough money for a trip.",
+     "sentence": "By the end of the week, the workers ___ (repair) the roof.",
      "answers": [
-      "will have saved"
+      "will have repaired",
+      "'ll have repaired"
      ]
     },
     {
@@ -267,9 +282,12 @@
      ]
     },
     {
-     "sentence": "By the end of the year, he ___ (finish) his book.",
+     "sentence": "By the time she is sixteen, my sister ___ (play) the cello for ten years.",
      "answers": [
-      "will have finished"
+      "will have played",
+      "'ll have played",
+      "will have been playing",
+      "'ll have been playing"
      ]
     },
     {
@@ -282,15 +300,17 @@
    ],
    [
     {
-     "sentence": "By next month, I ___ (save) enough for a new bike.",
+     "sentence": "Hurry up! By the time we get there, all the seats ___ (go).",
      "answers": [
-      "will have saved"
+      "will have gone",
+      "'ll have gone"
      ]
     },
     {
-     "sentence": "Don't disturb us at eight — we ___ (eat) dinner then.",
+     "sentence": "You can't miss him at the station: he ___ (wear) a bright yellow jacket.",
      "answers": [
-      "will be eating"
+      "will be wearing",
+      "'ll be wearing"
      ]
     },
     {
@@ -427,17 +447,17 @@
    ],
    [
     {
-     "sentence": "This time next week I ___ (lie) on a beach.",
+     "sentence": "This time next week I ___ (ski) in the Alps.",
      "answers": [
-      "will be lying",
-      "'ll be lying"
+      "will be skiing",
+      "'ll be skiing"
      ]
     },
     {
-     "sentence": "This time tomorrow they ___ (fly) over the Atlantic.",
+     "sentence": "At midnight on New Year's Eve we ___ (watch) the fireworks.",
      "answers": [
-      "will be flying",
-      "'ll be flying"
+      "will be watching",
+      "'ll be watching"
      ]
     },
     {
@@ -464,7 +484,8 @@
     {
      "sentence": "In ten years' time robots ___ (drive) our cars.",
      "answers": [
-      "will be driving"
+      "will be driving",
+      "'ll be driving"
      ]
     }
    ]
@@ -472,65 +493,87 @@
   "schwer": [
    [
     {
-     "sentence": "In fifty years, people ___ (find) a cure for many diseases.",
+     "sentence": "By the middle of the century, the world's population ___ (probably / pass) nine billion.",
      "answers": [
-      "will have found"
+      "will probably have passed",
+      "'ll probably have passed"
      ]
     },
     {
-     "sentence": "This time next week, we ___ (sit) on a beach in Portugal.",
+     "sentence": "Sorry, you can't see the director at three. She ___ (interview) candidates all afternoon.",
      "answers": [
-      "will be sitting"
+      "will be interviewing",
+      "'ll be interviewing",
+      "is interviewing",
+      "'s interviewing"
      ]
     },
     {
-     "sentence": "In a hundred years, people ___ (live) very differently.",
+     "sentence": "By the time today's toddlers leave school, many of today's jobs ___ (disappear).",
      "answers": [
-      "will be living"
+      "will have disappeared",
+      "'ll have disappeared"
      ]
     },
     {
      "sentence": "By the time you get this message, I ___ (already / land).",
      "answers": [
-      "will already have landed"
+      "will already have landed",
+      "'ll already have landed",
+      "will have already landed",
+      "'ll have already landed"
      ]
     },
     {
-     "sentence": "This time next week, we ___ (celebrate) at the party.",
+     "sentence": "I ___ (see) Ms Novak at the conference anyway, so I can give her your letter.",
      "answers": [
-      "will be celebrating"
+      "will be seeing",
+      "'ll be seeing",
+      "am seeing",
+      "'m seeing",
+      "am going to see",
+      "'m going to see"
      ]
     }
    ],
    [
     {
-     "sentence": "In thirty years, doctors ___ (find) cures for many diseases.",
+     "sentence": "By the time the new vaccine is approved, researchers ___ (test) it for almost a decade.",
      "answers": [
-      "will have found"
+      "will have been testing",
+      "'ll have been testing",
+      "will have tested",
+      "'ll have tested"
      ]
     },
     {
-     "sentence": "This time next month, we ___ (live) in our new house.",
+     "sentence": "Please don't move my notes. I ___ (need) them again tomorrow.",
      "answers": [
-      "will be living"
+      "will be needing",
+      "'ll be needing",
+      "will need",
+      "'ll need"
      ]
     },
     {
-     "sentence": "In a decade, most people ___ (drive) electric cars.",
+     "sentence": "By the end of this decade, the company ___ (not / achieve) its climate targets.",
      "answers": [
-      "will be driving"
+      "won't have achieved",
+      "will not have achieved"
      ]
     },
     {
-     "sentence": "This time next year, they ___ (study) abroad.",
+     "sentence": "Just think: this time next year you ___ (not / sit) in a classroom any more.",
      "answers": [
-      "will be studying"
+      "won't be sitting",
+      "will not be sitting"
      ]
     },
     {
-     "sentence": "In twenty years, scientists ___ (develop) new forms of energy.",
+     "sentence": "Before the century is over, sea levels ___ (rise) considerably.",
      "answers": [
-      "will have developed"
+      "will have risen",
+      "'ll have risen"
      ]
     }
    ],
@@ -695,17 +738,17 @@
   "profi": [
    [
     {
-     "sentence": "By the time you get home, I ___ (cook) dinner.",
+     "sentence": "By the time this trial reaches a verdict, the witnesses ___ (forget) half of what they saw.",
      "answers": [
-      "will have cooked",
-      "'ll have cooked"
+      "will have forgotten",
+      "'ll have forgotten"
      ]
     },
     {
-     "sentence": "Don't phone me at nine — I ___ (watch) the final.",
+     "sentence": "Ring me after the weekend; by then I ___ (have a chance) to look at your draft.",
      "answers": [
-      "will be watching",
-      "'ll be watching"
+      "will have had a chance",
+      "'ll have had a chance"
      ]
     },
     {
@@ -715,22 +758,23 @@
      ]
     },
     {
-     "sentence": "This time tomorrow, we ___ (fly) over the Atlantic.",
+     "sentence": "While you're enjoying your breakfast in Vancouver, we ___ (get ready) for bed.",
      "answers": [
-      "will be flying",
-      "'ll be flying"
+      "will be getting ready",
+      "'ll be getting ready"
      ]
     },
     {
-     "sentence": "By 2040, scientists ___ (probably / find) a cure for many diseases.",
+     "sentence": "At this rate, we ___ (spend) the entire budget before the roof is even finished.",
      "answers": [
-      "will probably have found"
+      "will have spent",
+      "'ll have spent"
      ]
     },
     {
-     "sentence": "___ (you / use) the car this evening? I need it.",
+     "sentence": "___ (you / go) past the library this afternoon? I've got a book that's overdue.",
      "answers": [
-      "will you be using"
+      "will you be going"
      ]
     }
    ],
@@ -749,15 +793,15 @@
      ]
     },
     {
-     "sentence": "Don't phone at eight – we ___ (eat), but by nine we ___ (finish).",
+     "sentence": "The orchestra ___ (rehearse) all weekend, so by Monday they ___ (play) the symphony dozens of times.",
      "blanks": [
       [
-       "will be eating",
-       "'ll be eating"
+       "will be rehearsing",
+       "'ll be rehearsing"
       ],
       [
-       "will have finished",
-       "'ll have finished"
+       "will have played",
+       "'ll have played"
       ]
      ]
     },
@@ -818,16 +862,19 @@
      ]
     },
     {
-     "sentence": "This time next week she ___ (relax) in Spain.",
+     "sentence": "There's no point asking him on Friday: he ___ (not / make up) his mind by then.",
      "answers": [
-      "will be relaxing",
-      "'ll be relaxing"
+      "won't have made up",
+      "will not have made up"
      ]
     },
     {
-     "sentence": "By 2040 scientists ___ (find) a cure for many diseases.",
+     "sentence": "By the time the last volume appears, readers ___ (wait) for it for twelve years.",
      "answers": [
-      "will have found"
+      "will have been waiting",
+      "'ll have been waiting",
+      "will have waited",
+      "'ll have waited"
      ]
     },
     {
@@ -873,58 +920,72 @@
    "title": "Runde 1",
    "items": [
     {
-     "question": "This time tomorrow, I ___ flying to Spain.",
+     "question": "Don't phone at eight. I ___ the children to bed.",
      "options": [
-      "will be",
-      "am"
+      "'ll be putting",
+      "'ll have put",
+      "put",
+      "'ll being put"
      ],
      "correctIndex": 0
     },
     {
-     "question": "By next year, she ___ finished university.",
+     "question": "By next spring she ___ her driving licence.",
      "options": [
-      "will have",
-      "will be"
+      "will be get",
+      "will have got",
+      "will have get",
+      "gets"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "What ___ you be doing at this time next Sunday?",
+     "options": [
+      "will",
+      "are",
+      "do",
+      "have"
      ],
      "correctIndex": 0
     },
     {
-     "question": "___ you be sleeping at midnight?",
+     "question": "In May my grandparents ___ married for fifty years.",
      "options": [
-      "Will",
-      "Are"
+      "are",
+      "will have been",
+      "will being",
+      "have been will"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "We can't use the hall on Friday – the Year 10s ___ exams in there.",
+     "options": [
+      "will be taking",
+      "will have taken",
+      "take will",
+      "will taken"
      ],
      "correctIndex": 0
     },
     {
-     "question": "By 2030, we ___ found new solutions.",
+     "question": "I ___ this essay by Tuesday, I promise.",
      "options": [
-      "will have",
-      "will be"
+      "will be finish",
+      "will have finished",
+      "am finishing have",
+      "will finished"
      ],
-     "correctIndex": 0
+     "correctIndex": 1
     },
     {
-     "question": "This time next week, we ___ sitting on a beach.",
+     "question": "This time on Monday the new pupils ___ round the school.",
      "options": [
-      "will be",
-      "will have"
-     ],
-     "correctIndex": 0
-    },
-    {
-     "question": "This time tomorrow, we ___ flying home.",
-     "options": [
-      "will be",
-      "are"
-     ],
-     "correctIndex": 0
-    },
-    {
-     "question": "By next week, she ___ finished the project.",
-     "options": [
-      "will have",
-      "will be"
+      "will be looking",
+      "will have looking",
+      "will looked",
+      "are look"
      ],
      "correctIndex": 0
     }
@@ -934,50 +995,62 @@
    "title": "Runde 2",
    "items": [
     {
-     "question": "___ you be studying at ten tonight?",
+     "question": "___ you be passing the chemist's on your way home?",
      "options": [
       "Will",
-      "Are"
+      "Are",
+      "Do",
+      "Have"
      ],
      "correctIndex": 0
     },
     {
-     "question": "This time next month, they ___ travelling.",
+     "question": "By the time the film ends, we ___ all the popcorn.",
      "options": [
-      "will be",
-      "will have"
+      "will be eat",
+      "will have eaten",
+      "will have ate",
+      "are eating"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "At midnight the night shift ___ still ___.",
+     "options": [
+      "has … work",
+      "will … be working",
+      "will … have work",
+      "is … worked"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "By 2035, the city ___ its new tram line.",
+     "options": [
+      "builds",
+      "will have built",
+      "will be built",
+      "will building"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "Look for me at the gate. I ___ a green umbrella.",
+     "options": [
+      "'ll be carrying",
+      "'ll have carried",
+      "will carried",
+      "have carried"
      ],
      "correctIndex": 0
     },
     {
-     "question": "This time tomorrow, I ___ working.",
+     "question": "How many countries ___ you have visited by the time you're thirty?",
      "options": [
-      "will be",
-      "am"
-     ],
-     "correctIndex": 0
-    },
-    {
-     "question": "By next year, he ___ finished his studies.",
-     "options": [
-      "will have",
-      "will be"
-     ],
-     "correctIndex": 0
-    },
-    {
-     "question": "By 2040, scientists ___ discovered new cures.",
-     "options": [
-      "will have",
-      "will be"
-     ],
-     "correctIndex": 0
-    },
-    {
-     "question": "This time next week, we ___ relaxing.",
-     "options": [
-      "will be",
-      "will have"
+      "will",
+      "do",
+      "are",
+      "would be"
      ],
      "correctIndex": 0
     }
@@ -1123,11 +1196,11 @@
      "correctIndex": 1
     },
     {
-     "question": "Which is a polite question about plans?",
+     "question": "Which is a polite question about someone's plans?",
      "options": [
       "Will you be coming to the party?",
-      "Will you come to the party, or else!",
-      "Do you come to the party?"
+      "Will you be come to the party?",
+      "Are you come to the party?"
      ],
      "correctIndex": 0
     },
@@ -1233,7 +1306,7 @@
      ]
     },
     {
-     "task": "By 2030 I will finish university.",
+     "task": "By 2030 I will have finish university.",
      "answers": [
       "By 2030 I will have finished university."
      ]
@@ -1271,11 +1344,11 @@
    "subtitle": "Zukunft im Verlauf und abgeschlossen",
    "instruction": "Bring die Wörter in die richtige Reihenfolge.",
    "items": [
-    "This time tomorrow I will be flying to London.",
-    "By Friday we will have finished the project.",
-    "Will you be using the car tonight?",
-    "She won't have arrived by six.",
-    "At midnight everyone will be sleeping.",
+    "Who will be looking after your dog?",
+    "The painters will have left by lunchtime.",
+    "I will be thinking of you during your exam.",
+    "We won't have unpacked all the boxes by Christmas.",
+    "Our neighbours will be having a barbecue tonight.",
     "By next year they will have built the bridge.",
     "What will you be doing at eight?",
     "By June I will have lived here for ten years."
@@ -1323,10 +1396,11 @@
      ]
     },
     {
-     "task": "Future Perfect mit by 2030: Scientists find a cure.",
+     "task": "Future Perfect mit by midnight: The last guests leave.",
      "answers": [
-      "Scientists will have found a cure by 2030.",
-      "By 2030 scientists will have found a cure."
+      "By midnight the last guests will have left.",
+      "The last guests will have left by midnight.",
+      "By midnight the last guests will have gone."
      ]
     },
     {
@@ -1351,10 +1425,9 @@
    "instruction": "In jedem Satz steckt ein Fehler. Schreibe den Satz richtig.",
    "items": [
     {
-     "task": "This time tomorrow I will lying on the beach.",
+     "task": "At six the chef will be prepare the food.",
      "answers": [
-      "This time tomorrow I will be lying on the beach.",
-      "This time tomorrow I'll be lying on the beach."
+      "At six the chef will be preparing the food."
      ]
     },
     {
@@ -1372,16 +1445,15 @@
      ]
     },
     {
-     "task": "Will you be use the car tonight?",
+     "task": "How long will you has been here by July?",
      "answers": [
-      "Will you be using the car tonight?"
+      "How long will you have been here by July?"
      ]
     },
     {
-     "task": "She will have went home by then.",
+     "task": "Will they have builded the school by then?",
      "answers": [
-      "She will have gone home by then.",
-      "She'll have gone home by then."
+      "Will they have built the school by then?"
      ]
     },
     {
@@ -1440,9 +1512,9 @@
    "instruction": "Forme den Satz so um, wie es vorne steht, und schreibe den ganzen Satz.",
    "items": [
     {
-     "task": "Höfliche Frage: Will you use the printer later?",
+     "task": "Höfliche Frage: Will you return to Ireland next summer?",
      "answers": [
-      "Will you be using the printer later?"
+      "Will you be returning to Ireland next summer?"
      ]
     },
     {
@@ -1484,9 +1556,10 @@
      ]
     },
     {
-     "task": "Bilanz (by 2030): Scientists / find / a cure",
+     "task": "Bilanz (by Christmas): Our class / collect / 500 euros",
      "answers": [
-      "By 2030 scientists will have found a cure."
+      "By Christmas our class will have collected 500 euros.",
+      "Our class will have collected 500 euros by Christmas."
      ]
     },
     {
@@ -1528,9 +1601,10 @@
      ]
     },
     {
-     "task": "By the time you come, I will cook dinner.",
+     "task": "We can't go out by the rain stops.",
      "answers": [
-      "By the time you come, I will have cooked dinner."
+      "We can't go out until the rain stops.",
+      "We cannot go out until the rain stops."
      ]
     },
     {
@@ -1560,9 +1634,10 @@
      ]
     },
     {
-     "task": "By June she will be finishing her studies.",
+     "task": "By next May we will be living here for ten years.",
      "answers": [
-      "By June she will have finished her studies."
+      "By next May we will have been living here for ten years.",
+      "By next May we will have lived here for ten years."
      ]
     },
     {
@@ -1633,7 +1708,11 @@
      ],
      [
       "will have cooked",
-      "'ll have cooked"
+      "'ll have cooked",
+      "will cook",
+      "'ll cook",
+      "will be cooking",
+      "'ll be cooking"
      ]
     ]
    },
@@ -1669,7 +1748,10 @@
       "will have traveled"
      ],
      [
-      "will be working"
+      "will be working",
+      "'ll be working",
+      "will work",
+      "'ll work"
      ],
      [
       "will probably be sitting",
@@ -1687,7 +1769,9 @@
      ],
      [
       "will be checking",
-      "'ll be checking"
+      "'ll be checking",
+      "will check",
+      "'ll check"
      ],
      [
       "will have boarded",
@@ -1709,16 +1793,20 @@
      ],
      [
       "will be living",
-      "'ll be living"
+      "'ll be living",
+      "will live",
+      "'ll live"
      ],
      [
-      "will be driving"
+      "will be driving",
+      "will drive"
      ],
      [
       "will have found"
      ],
      [
-      "will be spending"
+      "will be spending",
+      "will spend"
      ]
     ]
    }
@@ -1729,7 +1817,8 @@
     "text": "In ten years' time, the first astronauts ___ (live) on the Moon. By then, engineers ___ (build) a small base near the South Pole. The crew ___ (train, Dauer) for several years before the launch. During the mission, they ___ (grow) vegetables and ___ (test) new machines. By the end of the mission, they ___ (collect) hundreds of rock samples.",
     "blanks": [
      [
-      "will be living"
+      "will be living",
+      "will live"
      ],
      [
       "will have built"
@@ -1738,10 +1827,13 @@
       "will have been training"
      ],
      [
-      "will be growing"
+      "will be growing",
+      "will grow"
      ],
      [
-      "will be testing"
+      "will be testing",
+      "testing",
+      "will test"
      ],
      [
       "will have collected"
@@ -1759,7 +1851,10 @@
       "will have been studying"
      ],
      [
-      "will be working"
+      "will be working",
+      "will work",
+      "'ll be working",
+      "'ll work"
      ],
      [
       "will have become"
@@ -1771,7 +1866,8 @@
     "text": "On Sunday at 9 a.m. thousands of runners ___ (start) the Berlin Marathon. By noon the fastest runners ___ (cross) the finish line. My dad ___ (run) too. By the time he finishes, he ___ (run) for about four hours.",
     "blanks": [
      [
-      "will be starting"
+      "will be starting",
+      "will start"
      ],
      [
       "will have crossed"
@@ -1781,6 +1877,53 @@
      ],
      [
       "will have been running"
+     ]
+    ]
+   }
+  ],
+  "profi": [
+   {
+    "title": "The observatory",
+    "text": "By the time you read this, our team ___ (leave) for the observatory in northern Chile. For the next six months we ___ (work) at night and sleeping during the day. While most people at home ___ (have) lunch, I ___ (probably / still / dream). By March the telescope ___ (collect) more data than we could analyse in a lifetime, and by April I ___ (look) at the same patch of sky for over five hundred hours. Don't worry about me: I ___ (send) you a message every Sunday. And if all goes well, we ___ (discover) something that nobody has seen before.",
+    "blanks": [
+     [
+      "will have left",
+      "'ll have left"
+     ],
+     [
+      "will be working",
+      "'ll be working"
+     ],
+     [
+      "are having",
+      "'re having",
+      "will be having"
+     ],
+     [
+      "will probably still be dreaming",
+      "'ll probably still be dreaming"
+     ],
+     [
+      "will have collected",
+      "'ll have collected"
+     ],
+     [
+      "will have been looking",
+      "'ll have been looking",
+      "will have looked",
+      "'ll have looked"
+     ],
+     [
+      "will be sending",
+      "'ll be sending",
+      "will send",
+      "'ll send"
+     ],
+     [
+      "will have discovered",
+      "'ll have discovered",
+      "will discover",
+      "'ll discover"
      ]
     ]
    }

@@ -53,24 +53,24 @@
    "example": "It's considered [rude] to point at people."
   },
   {
-   "en": "to queue",
-   "de": "Schlange stehen",
-   "example": "The British love to [queue]."
+   "en": "hospitality",
+   "de": "Gastfreundschaft",
+   "example": "We were touched by the [hospitality] of the family, who gave us their best room."
   },
   {
    "en": "small talk",
-   "de": "Smalltalk",
-   "example": "British people make [small talk] about the weather."
+   "de": "lockeres Geplauder",
+   "example": "British people often make [small talk] about the weather."
   },
   {
-   "en": "misunderstanding",
-   "de": "Missverständnis",
-   "example": "The gesture led to a [misunderstanding]."
+   "en": "to gesticulate",
+   "de": "gestikulieren",
+   "example": "We had to [gesticulate] wildly to explain what we wanted."
   },
   {
-   "en": "stereotype",
+   "en": "cliché",
    "de": "Klischee",
-   "example": "Not all Germans are punctual – that's a [stereotype]."
+   "example": "The idea that all Britons drink tea all day is a [cliché]."
   },
   {
    "en": "open-minded",
@@ -88,9 +88,9 @@
    "example": "Students from outside the EU need a [residence permit]."
   },
   {
-   "en": "currency",
-   "de": "Währung",
-   "example": "The [currency] in the UK is the pound."
+   "en": "visa",
+   "de": "Visum",
+   "example": "You need a [visa] to work in Australia."
   },
   {
    "en": "to exchange money",
@@ -114,18 +114,93 @@
   },
   {
    "en": "work and travel",
-   "de": "Work and Travel",
-   "example": "Many young Germans do [work and travel] in New Zealand."
+   "de": "Jobben und Reisen im Ausland",
+   "example": "Many young Germans do [work and travel] in New Zealand after school."
   },
   {
    "en": "au pair",
-   "de": "Au-pair",
-   "example": "She worked as an [au pair] in London."
+   "de": "Au-pair (Kinderbetreuung im Ausland)",
+   "example": "As an [au pair] in London, she looked after two children and lived with their family."
   },
   {
-   "en": "to experience",
-   "de": "erleben",
-   "example": "I wanted to [experience] a different culture."
+   "en": "to immerse yourself in",
+   "de": "eintauchen in",
+   "example": "The best way to learn is to [immerse yourself in] the language."
+  },
+  {
+   "en": "cultural awareness",
+   "de": "interkulturelles Bewusstsein",
+   "example": "The course aims to develop students' [cultural awareness]."
+  },
+  {
+   "en": "intercultural",
+   "de": "interkulturell",
+   "example": "The youth camp offers [intercultural] workshops for young people from ten countries."
+  },
+  {
+   "en": "to strike up a conversation",
+   "de": "ein Gespräch anknüpfen",
+   "example": "It is easy to [strike up a conversation] with strangers in an Irish pub."
+  },
+  {
+   "en": "to feel at home",
+   "de": "sich wie zu Hause fühlen",
+   "example": "My host parents did everything to make me [feel at home]."
+  },
+  {
+   "en": "to settle in",
+   "de": "sich einleben",
+   "example": "It took me a few weeks to [settle in] at my new school."
+  },
+  {
+   "en": "to keep an open mind",
+   "de": "unvoreingenommen bleiben",
+   "example": "Try to [keep an open mind] when you meet new customs."
+  },
+  {
+   "en": "broad-minded",
+   "de": "weltoffen",
+   "example": "My grandparents are very [broad-minded] and accept all kinds of lifestyles."
+  },
+  {
+   "en": "etiquette",
+   "de": "Umgangsformen, Etikette",
+   "example": "Table [etiquette] differs from country to country."
+  },
+  {
+   "en": "to greet",
+   "de": "begrüßen",
+   "example": "In France, friends often [greet] each other with a kiss on the cheek."
+  },
+  {
+   "en": "to bow",
+   "de": "sich verbeugen",
+   "example": "In Japan, people [bow] instead of shaking hands."
+  },
+  {
+   "en": "to offend",
+   "de": "kränken, beleidigen",
+   "example": "I didn't mean to [offend] you with my question."
+  },
+  {
+   "en": "unfamiliar",
+   "de": "ungewohnt, fremd",
+   "example": "Everything felt [unfamiliar], even the light switches."
+  },
+  {
+   "en": "to mix with",
+   "de": "in Kontakt kommen mit",
+   "example": "Join a sports club if you want to [mix with] local people."
+  },
+  {
+   "en": "departure",
+   "de": "Abreise, Abflug",
+   "example": "Please arrive at the airport two hours before [departure]."
+  },
+  {
+   "en": "destination",
+   "de": "Reiseziel",
+   "example": "Scotland is a popular [destination] for hikers."
   }
  ]
 }

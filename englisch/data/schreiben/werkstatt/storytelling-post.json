@@ -17,11 +17,11 @@
  "tasks": [
   {
    "prompt": "Look at the picture description. Write a caption for a post (40–70 words) that tells a short story about the girl at the lake. Add three hashtags.",
-   "sample": "It was five o'clock in the morning when I left the house. I wanted to see the herons at the lake, and suddenly there was one, standing quietly in the mist. I held my breath and watched it for ten minutes. Some mornings are worth getting up for. Have you ever seen a bird like this?\n#sunrise #birdwatching #lakelife"
+   "sample": "It was five o'clock in the morning when I left the house. I wanted to see the herons at the lake, and suddenly there was one, standing quietly in the mist. I held my breath and watched it for ten minutes. Some mornings are worth getting up for. Have you ever seen a bird like this?<br>#sunrise #birdwatching #lakelife"
   },
   {
    "prompt": "Imagine you have a photo of your best day this summer. Write a caption for it (40–70 words) with a small story and two or three hashtags. Do not use any private data.",
-   "sample": "Last Saturday we cycled to the river with our class. First it rained, and we were all wet and cold. Then the sun came out, and we jumped into the water and laughed for an hour. Best day of the summer! What was your best day?\n#summerdays #friends #cycling"
+   "sample": "Last Saturday we cycled to the river with our class. First it rained, and we were all wet and cold. Then the sun came out, and we jumped into the water and laughed for an hour. Best day of the summer! What was your best day?<br>#summerdays #friends #cycling"
   }
  ]
 }

@@ -5,16 +5,16 @@
  "timeLimit": "ca. 30 Minuten",
  "checklist": [
   "Einleitung mit Thema vorhanden?",
-  "Mindestens zwei Pro-Argumente genannt?",
-  "Mindestens zwei Contra-Argumente genannt?",
+  "Mindestens zwei Argumente begründet?",
+  "Die Gegenseite berücksichtigt?",
   "Eigene Meinung klar geäußert und begründet?",
-  "Schlusssatz/Fazit vorhanden?",
+  "Schlusssatz oder Fazit vorhanden?",
   "Verbindungswörter benutzt (on the one hand, however, in my opinion …)?"
  ],
  "tasks": [
   {
    "prompt": "Write an opinion essay about whether students should wear school uniforms. Give at least two arguments for and two arguments against, then state and explain your own opinion.",
-   "sample": "Nowadays, many schools around the world are discussing whether students should wear uniforms. There are good arguments on both sides.<br><br>On the one hand, uniforms can make school more equal, because nobody can tell who has expensive clothes and who doesn't. They can also save time in the morning, since students don't have to choose what to wear.<br><br>On the other hand, uniforms take away students' freedom to express their own style and personality. Some students also say that uniforms are uncomfortable or simply not practical for sports and other activities.<br><br>In my opinion, schools should not force all students to wear the exact same uniform, but they could introduce a simple dress code instead. This way, students would still have some freedom, while extreme differences between rich and poor students would be less visible. A good compromise seems better than either extreme.",
+   "sample": "Nowadays, many schools around the world are discussing whether students should wear uniforms. There are good arguments on both sides.<br><br>On the one hand, uniforms can make school more equal, because nobody can tell who has expensive clothes and who doesn't. They can also save time in the morning, since students don't have to choose what to wear. Some people also argue that a uniform creates a sense of belonging.<br><br>On the other hand, uniforms take away students' freedom to express their own style and personality. Some students also say that uniforms are uncomfortable or simply not practical for sports and other activities.<br><br>In my opinion, schools should not force all students to wear the exact same uniform, but they could introduce a simple dress code instead. This way, students would still have some freedom, while extreme differences between rich and poor students would be less visible. A good compromise seems better than either extreme.",
    "words": "150–200 Wörter"
   },
   {
@@ -27,5 +27,6 @@
    "sample": "Zoos are a controversial topic. Personally, I think that modern zoos can be useful, but only if they treat their animals well.<br><br>On the one hand, good zoos protect endangered species and give children the chance to learn about animals. On the other hand, many animals do not have enough space, and some become stressed in captivity.<br><br>Although it is wonderful to see a tiger in real life, nature films can also teach us a lot. In conclusion, I would support zoos that breed endangered animals, but I would close those that keep animals in small cages.",
    "words": "80–110 Wörter"
   }
- ]
+ ],
+ "guide": "<p>In einem <em>opinion essay</em> vertrittst du eine eigene Meinung und begründest sie. Die Gegenseite nennst du kurz und antwortest darauf.</p>\n<h4>Aufbau</h4><table><tr><td><strong>Introduction</strong></td><td>Thema vorstellen; du darfst deine Meinung schon nennen</td></tr><tr><td><strong>Main part</strong></td><td>Je Absatz ein Argument mit Begründung oder Beispiel</td></tr><tr><td><strong>Other side</strong></td><td>Ein Gegenargument aufgreifen und entkräften</td></tr><tr><td><strong>Conclusion</strong></td><td>Meinung mit anderen Worten wiederholen, eventuell ein Vorschlag</td></tr></table>\n<h4>Redemittel</h4><p style=\"margin:10px 0 2px\"><strong>Meinung</strong></p><ul class=\"phrases\"><li><em>In my opinion, … / Personally, I think that …</em></li><li><em>I am convinced that …</em></li></ul><p style=\"margin:10px 0 2px\"><strong>Argumente</strong></p><ul class=\"phrases\"><li><em>Firstly, … Secondly, … Finally, …</em></li><li><em>This means that …</em></li><li><em>For example, …</em></li></ul><p style=\"margin:10px 0 2px\"><strong>Gegenseite und Schluss</strong></p><ul class=\"phrases\"><li><em>Some people argue that … However, …</em></li><li><em>Although …, I still believe that …</em></li><li><em>To sum up, … / In conclusion, …</em></li></ul>\n<h4>Tipps</h4><ul><li><em>because</em> leitet einen Nebensatz ein, <em>because of</em> steht vor einem Nomen.</li><li>Typischer Fehler: <em>after my opinion</em>. Richtig: <em>in my opinion</em>.</li><li>Wiederhole nicht dasselbe Argument mit anderen Worten.</li></ul>"
 }

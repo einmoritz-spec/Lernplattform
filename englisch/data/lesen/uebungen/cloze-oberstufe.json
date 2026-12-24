@@ -1,0 +1,187 @@
+{
+ "title": "Cloze-Tests Oberstufe",
+ "type": "gaptext",
+ "instruction": "Setze in jede Lücke genau ein passendes Wort ein.",
+ "grade": 11,
+ "sets": [
+  {
+   "title": "The Attention Economy",
+   "text": "Most of the apps on our phones cost nothing to download. This does not mean, however, ___ they are free. What we pay with is our attention, ___ is then sold to advertisers. The longer we stay, the ___ money a company makes. Designers have therefore become experts ___ keeping us scrolling. Videos start automatically, and there is no natural point at ___ a feed comes to an end. None of this makes users helpless, but it does mean that the contest is ___ an equal one. A single person ___ to resist a system built by hundreds of specialists is at a clear disadvantage. ___ than relying on willpower alone, it may be wiser to change one's surroundings, for ___ by leaving the phone in another room. Small obstacles of this kind often achieve ___ good intentions cannot.",
+   "blanks": [
+    [
+     "that"
+    ],
+    [
+     "which"
+    ],
+    [
+     "more"
+    ],
+    [
+     "at",
+     "in"
+    ],
+    [
+     "which"
+    ],
+    [
+     "not",
+     "hardly",
+     "scarcely"
+    ],
+    [
+     "trying",
+     "attempting",
+     "struggling"
+    ],
+    [
+     "Rather"
+    ],
+    [
+     "instance",
+     "example"
+    ],
+    [
+     "what"
+    ]
+   ]
+  },
+  {
+   "title": "Can Forests Be Replaced?",
+   "text": "When an old forest is cut down, companies often promise to plant new trees elsewhere. On paper, the loss is ___ made good. Ecologists, however, are far ___ convinced. A forest is much more ___ a collection of trunks. Over centuries it develops layers of soil, fungi and dead wood on ___ countless species depend. Young trees planted in neat rows offer ___ of this variety. They may also take decades before they absorb ___ much carbon dioxide as was released. This is not to say that planting is pointless. On land ___ has lain bare for years, new woodland can bring great benefits. It should not, ___, be treated as a licence to destroy what already exists. Protecting an old forest is almost always better than trying to ___ a new one and hoping for the ___.",
+   "blanks": [
+    [
+     "thus",
+     "therefore",
+     "then",
+     "simply",
+     "easily"
+    ],
+    [
+     "from",
+     "less"
+    ],
+    [
+     "than"
+    ],
+    [
+     "which"
+    ],
+    [
+     "little",
+     "none"
+    ],
+    [
+     "as",
+     "so"
+    ],
+    [
+     "that",
+     "which"
+    ],
+    [
+     "however",
+     "though"
+    ],
+    [
+     "create",
+     "grow",
+     "plant",
+     "make",
+     "build"
+    ],
+    [
+     "best"
+    ]
+   ]
+  },
+  {
+   "title": "Why We Still Read Fiction",
+   "text": "In an age of instant information, spending hours on events that never happened might seem a strange use of time. Yet people go ___ doing it. One explanation is that stories allow us to try ___ lives other than our own without paying the price. We can feel what ___ is like to be betrayed, exiled or in love, and then close the book. Some researchers have argued that regular readers of fiction are better ___ understanding other people, ___ the evidence is still debated. It may be that empathetic people are simply more drawn ___ novels in the first place. Whatever the truth, a good story does something a list of facts ___: it makes us care. We remember a single character ___ after the statistics have faded. Perhaps that is ___ so many political movements have had novels or poems ___ their side.",
+   "blanks": [
+    [
+     "on"
+    ],
+    [
+     "out",
+     "on"
+    ],
+    [
+     "it"
+    ],
+    [
+     "at"
+    ],
+    [
+     "although",
+     "though",
+     "but",
+     "yet"
+    ],
+    [
+     "to",
+     "towards"
+    ],
+    [
+     "cannot",
+     "can't",
+     "doesn't"
+    ],
+    [
+     "long",
+     "well",
+     "even"
+    ],
+    [
+     "why"
+    ],
+    [
+     "on"
+    ]
+   ]
+  },
+  {
+   "title": "The Gap Year Question",
+   "text": "Every summer, thousands of school leavers face the same choice: should they go straight to university or take a year ___ first? Those in favour point ___ that a year of work or travel can provide experience which no lecture hall offers. Students who have earned their own money often know better ___ they want to study, and they are less ___ to give up halfway through. Others are not so sure. Without a clear plan, twelve months can easily slip ___. There is also the matter of cost: not everyone can ___ to spend a year volunteering abroad, and programmes that charge high fees may benefit the participant far more than the community ___ question. In ___, a gap year is neither a waste of time nor a magic solution. Its value depends ___ on what one does with it than on the fact ___ having taken it.",
+   "blanks": [
+    [
+     "out",
+     "off"
+    ],
+    [
+     "out"
+    ],
+    [
+     "what"
+    ],
+    [
+     "likely",
+     "inclined",
+     "apt"
+    ],
+    [
+     "away",
+     "by",
+     "past"
+    ],
+    [
+     "afford"
+    ],
+    [
+     "in"
+    ],
+    [
+     "short",
+     "sum",
+     "brief"
+    ],
+    [
+     "more"
+    ],
+    [
+     "of"
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,512 @@
+{
+ "title": "Formeller Ton: aus locker wird sachlich",
+ "intro": "An Lehrkräfte, Firmen oder Zeitungen schreibst du anders als an Freunde. Schreib jeden Text höflich und sachlich neu. Der Inhalt bleibt gleich.",
+ "tips": [
+  "Keine Kurzformen: I am statt I'm, cannot statt can't.",
+  "Keine Umgangssprache: children oder young people statt kids, because statt cos, want to statt wanna.",
+  "Höflich bitten: Could you please …? / I would be grateful if you could …",
+  "Briefschluss: Kennst du den Namen, dann „Yours sincerely“, sonst „Yours faithfully“."
+ ],
+ "itemTitle": "Text",
+ "help": [
+  "formell",
+  "argumentieren"
+ ],
+ "items": [
+  {
+   "title": "E-Mail an einen Lehrer",
+   "given": "Hey Mr Brown, I can't come to school tomorrow cos I've got a dentist thing. Can you send me the homework? Thanks, Max",
+   "rows": 7,
+   "checks": [
+    {
+     "t": "Keine Kurzformen (I'm, can't, don't …)",
+     "none": [
+      "i'm",
+      "i've",
+      "i'd",
+      "i'll",
+      "can't",
+      "don't",
+      "doesn't",
+      "isn't",
+      "aren't",
+      "won't",
+      "it's",
+      "that's",
+      "they're",
+      "we're",
+      "haven't",
+      "didn't"
+     ]
+    },
+    {
+     "t": "Keine Umgangssprache (hey, cos, wanna, kids …)",
+     "none": [
+      "hey",
+      "hi",
+      "hiya",
+      "cos",
+      "'cause",
+      "cuz",
+      "gonna",
+      "wanna",
+      "gotta",
+      "kids",
+      "stuff",
+      "loads",
+      "gross",
+      "thanks",
+      "cheers",
+      "sort it out",
+      "bye",
+      "ok",
+      "okay",
+      "thing"
+     ]
+    },
+    {
+     "t": "Anrede (Dear …)",
+     "any": [
+      "dear"
+     ]
+    },
+    {
+     "t": "Höfliche Bitte (Could you …, I would be grateful …)",
+     "any": [
+      "could you",
+      "would you",
+      "i would be grateful",
+      "i would appreciate",
+      "would it be possible"
+     ]
+    },
+    {
+     "t": "Formeller Schluss (Yours sincerely / faithfully, Kind regards)",
+     "any": [
+      "yours sincerely",
+      "yours faithfully",
+      "kind regards",
+      "best regards"
+     ]
+    },
+    {
+     "t": "Mindestens 30 Wörter",
+     "min": 30
+    }
+   ],
+   "samples": [
+    "Dear Mr Brown,\nI am afraid I will not be able to attend school tomorrow because I have a dentist's appointment. Could you please send me the homework?\nThank you very much.\nKind regards,\nMax"
+   ]
+  },
+  {
+   "title": "Beschwerde",
+   "given": "Hi, the headphones I got from you are total rubbish. They broke after two days!! I want my money back now.",
+   "rows": 7,
+   "checks": [
+    {
+     "t": "Keine Kurzformen (I'm, can't, don't …)",
+     "none": [
+      "i'm",
+      "i've",
+      "i'd",
+      "i'll",
+      "can't",
+      "don't",
+      "doesn't",
+      "isn't",
+      "aren't",
+      "won't",
+      "it's",
+      "that's",
+      "they're",
+      "we're",
+      "haven't",
+      "didn't"
+     ]
+    },
+    {
+     "t": "Keine Umgangssprache (hey, cos, wanna, kids …)",
+     "none": [
+      "hey",
+      "hi",
+      "hiya",
+      "cos",
+      "'cause",
+      "cuz",
+      "gonna",
+      "wanna",
+      "gotta",
+      "kids",
+      "stuff",
+      "loads",
+      "gross",
+      "thanks",
+      "cheers",
+      "sort it out",
+      "bye",
+      "ok",
+      "okay",
+      "total rubbish"
+     ]
+    },
+    {
+     "t": "Anrede (Dear …)",
+     "any": [
+      "dear"
+     ]
+    },
+    {
+     "t": "Höfliche Bitte (Could you …, I would be grateful …)",
+     "any": [
+      "could you",
+      "would you",
+      "i would be grateful",
+      "i would appreciate",
+      "would it be possible"
+     ]
+    },
+    {
+     "t": "Formeller Schluss (Yours sincerely / faithfully, Kind regards)",
+     "any": [
+      "yours sincerely",
+      "yours faithfully",
+      "kind regards",
+      "best regards"
+     ]
+    },
+    {
+     "t": "Mindestens 30 Wörter",
+     "min": 30
+    }
+   ],
+   "samples": [
+    "Dear Sir or Madam,\nI am writing to complain about the headphones which I bought from your shop. Unfortunately, they stopped working after only two days. I would be grateful if you could refund the money.\nYours faithfully,\nLena Koch"
+   ]
+  },
+  {
+   "title": "Anfrage nach einem Ferienjob",
+   "given": "Hi there, I saw your ad and I really wanna work at your café this summer. How much do you pay? Write back soon!",
+   "rows": 7,
+   "checks": [
+    {
+     "t": "Keine Kurzformen (I'm, can't, don't …)",
+     "none": [
+      "i'm",
+      "i've",
+      "i'd",
+      "i'll",
+      "can't",
+      "don't",
+      "doesn't",
+      "isn't",
+      "aren't",
+      "won't",
+      "it's",
+      "that's",
+      "they're",
+      "we're",
+      "haven't",
+      "didn't"
+     ]
+    },
+    {
+     "t": "Keine Umgangssprache (hey, cos, wanna, kids …)",
+     "none": [
+      "hey",
+      "hi",
+      "hiya",
+      "cos",
+      "'cause",
+      "cuz",
+      "gonna",
+      "wanna",
+      "gotta",
+      "kids",
+      "stuff",
+      "loads",
+      "gross",
+      "thanks",
+      "cheers",
+      "sort it out",
+      "bye",
+      "ok",
+      "okay"
+     ]
+    },
+    {
+     "t": "Anrede (Dear …)",
+     "any": [
+      "dear"
+     ]
+    },
+    {
+     "t": "Höfliche Bitte (Could you …, I would be grateful …)",
+     "any": [
+      "could you",
+      "would you",
+      "i would be grateful",
+      "i would appreciate",
+      "would it be possible"
+     ]
+    },
+    {
+     "t": "Formeller Schluss (Yours sincerely / faithfully, Kind regards)",
+     "any": [
+      "yours sincerely",
+      "yours faithfully",
+      "kind regards",
+      "best regards"
+     ]
+    },
+    {
+     "t": "Mindestens 30 Wörter",
+     "min": 30
+    }
+   ],
+   "samples": [
+    "Dear Sir or Madam,\nI have seen your advertisement and I am very interested in working at your café this summer. Could you please tell me how much the job pays? I look forward to hearing from you.\nYours faithfully,\nJonas Weber"
+   ]
+  },
+  {
+   "title": "Satz für einen Leserbrief",
+   "given": "Loads of kids are glued to their phones all day and stuff. That's really bad.",
+   "rows": 5,
+   "checks": [
+    {
+     "t": "Keine Kurzformen (I'm, can't, don't …)",
+     "none": [
+      "i'm",
+      "i've",
+      "i'd",
+      "i'll",
+      "can't",
+      "don't",
+      "doesn't",
+      "isn't",
+      "aren't",
+      "won't",
+      "it's",
+      "that's",
+      "they're",
+      "we're",
+      "haven't",
+      "didn't"
+     ]
+    },
+    {
+     "t": "Keine Umgangssprache (hey, cos, wanna, kids …)",
+     "none": [
+      "hey",
+      "hi",
+      "hiya",
+      "cos",
+      "'cause",
+      "cuz",
+      "gonna",
+      "wanna",
+      "gotta",
+      "kids",
+      "stuff",
+      "loads",
+      "gross",
+      "thanks",
+      "cheers",
+      "sort it out",
+      "bye",
+      "ok",
+      "okay"
+     ]
+    },
+    {
+     "t": "Meinung sachlich einleiten",
+     "any": [
+      "in my opinion",
+      "in my view",
+      "i believe",
+      "i am convinced",
+      "it seems to me"
+     ]
+    },
+    {
+     "t": "Mindestens 2 Sätze",
+     "sentences": 2
+    },
+    {
+     "t": "Mindestens 18 Wörter",
+     "min": 18
+    }
+   ],
+   "samples": [
+    "A large number of young people spend most of the day looking at their phones. In my opinion, this is a serious problem."
+   ]
+  },
+  {
+   "title": "Bitte an die Schulleitung",
+   "given": "We think the school should get more bins cos the yard looks gross. Can you sort it out?",
+   "rows": 7,
+   "checks": [
+    {
+     "t": "Keine Kurzformen (I'm, can't, don't …)",
+     "none": [
+      "i'm",
+      "i've",
+      "i'd",
+      "i'll",
+      "can't",
+      "don't",
+      "doesn't",
+      "isn't",
+      "aren't",
+      "won't",
+      "it's",
+      "that's",
+      "they're",
+      "we're",
+      "haven't",
+      "didn't"
+     ]
+    },
+    {
+     "t": "Keine Umgangssprache (hey, cos, wanna, kids …)",
+     "none": [
+      "hey",
+      "hi",
+      "hiya",
+      "cos",
+      "'cause",
+      "cuz",
+      "gonna",
+      "wanna",
+      "gotta",
+      "kids",
+      "stuff",
+      "loads",
+      "gross",
+      "thanks",
+      "cheers",
+      "sort it out",
+      "bye",
+      "ok",
+      "okay"
+     ]
+    },
+    {
+     "t": "Anrede (Dear …)",
+     "any": [
+      "dear"
+     ]
+    },
+    {
+     "t": "Höfliche Bitte (Could you …, I would be grateful …)",
+     "any": [
+      "could you",
+      "would you",
+      "i would be grateful",
+      "i would appreciate",
+      "would it be possible"
+     ]
+    },
+    {
+     "t": "Formeller Schluss (Yours sincerely / faithfully, Kind regards)",
+     "any": [
+      "yours sincerely",
+      "yours faithfully",
+      "kind regards",
+      "best regards"
+     ]
+    },
+    {
+     "t": "Mindestens 28 Wörter",
+     "min": 28
+    }
+   ],
+   "samples": [
+    "Dear Mrs Lange,\nWe would like to suggest that the school provides more bins because the schoolyard often looks very untidy. Would it be possible to discuss this at the next meeting?\nYours sincerely,\nThe student council"
+   ]
+  },
+  {
+   "title": "Frage an ein Museum",
+   "given": "Hi, I'm writing 'cause I wanna know if you do student tickets and when you're open. Cheers, Kim",
+   "rows": 7,
+   "checks": [
+    {
+     "t": "Keine Kurzformen (I'm, can't, don't …)",
+     "none": [
+      "i'm",
+      "i've",
+      "i'd",
+      "i'll",
+      "can't",
+      "don't",
+      "doesn't",
+      "isn't",
+      "aren't",
+      "won't",
+      "it's",
+      "that's",
+      "they're",
+      "we're",
+      "haven't",
+      "didn't"
+     ]
+    },
+    {
+     "t": "Keine Umgangssprache (hey, cos, wanna, kids …)",
+     "none": [
+      "hey",
+      "hi",
+      "hiya",
+      "cos",
+      "'cause",
+      "cuz",
+      "gonna",
+      "wanna",
+      "gotta",
+      "kids",
+      "stuff",
+      "loads",
+      "gross",
+      "thanks",
+      "cheers",
+      "sort it out",
+      "bye",
+      "ok",
+      "okay"
+     ]
+    },
+    {
+     "t": "Anrede (Dear …)",
+     "any": [
+      "dear"
+     ]
+    },
+    {
+     "t": "Höfliche Bitte (Could you …, I would be grateful …)",
+     "any": [
+      "could you",
+      "would you",
+      "i would be grateful",
+      "i would appreciate",
+      "would it be possible"
+     ]
+    },
+    {
+     "t": "Formeller Schluss (Yours sincerely / faithfully, Kind regards)",
+     "any": [
+      "yours sincerely",
+      "yours faithfully",
+      "kind regards",
+      "best regards"
+     ]
+    },
+    {
+     "t": "Mindestens 30 Wörter",
+     "min": 30
+    }
+   ],
+   "samples": [
+    "Dear Sir or Madam,\nI am writing to ask whether you offer reduced tickets for students. Could you also tell me your opening hours? Thank you in advance for your help.\nYours faithfully,\nKim Schulz"
+   ]
+  }
+ ]
+}

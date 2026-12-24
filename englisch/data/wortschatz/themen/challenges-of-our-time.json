@@ -13,9 +13,9 @@
    "example": "[Social inequality] is growing in many countries."
   },
   {
-   "en": "the Global South",
-   "de": "der Globale Süden",
-   "example": "Many countries in [the Global South] suffer most from climate change."
+   "en": "food security",
+   "de": "Ernährungssicherheit",
+   "example": "Droughts threaten [food security] in many regions."
   },
   {
    "en": "developing country",
@@ -23,9 +23,9 @@
    "example": "Fair trade helps farmers in [developing countries]."
   },
   {
-   "en": "sustainable",
-   "de": "nachhaltig",
-   "example": "We need a more [sustainable] way of life."
+   "en": "resilient",
+   "de": "widerstandsfähig, krisenfest",
+   "example": "Coastal towns must become more [resilient] to storms."
   },
   {
    "en": "urbanisation",
@@ -39,18 +39,18 @@
   },
   {
    "en": "migration",
-   "de": "Migration",
+   "de": "Wanderungsbewegung, Migration",
    "example": "Climate change may lead to more [migration]."
   },
   {
-   "en": "refugee",
-   "de": "Flüchtling",
-   "example": "Millions of [refugees] have fled their homes."
+   "en": "asylum seeker",
+   "de": "Asylbewerber(in)",
+   "example": "An [asylum seeker] is waiting for a decision on whether he may stay."
   },
   {
-   "en": "artificial intelligence",
-   "de": "künstliche Intelligenz",
-   "example": "[Artificial intelligence] raises many ethical questions."
+   "en": "automation of work",
+   "de": "Automatisierung der Arbeit",
+   "example": "The [automation of work] may leave many people without a job."
   },
   {
    "en": "genetic engineering",
@@ -58,14 +58,14 @@
    "example": "[Genetic engineering] could help to cure diseases."
   },
   {
-   "en": "surveillance",
-   "de": "Überwachung",
-   "example": "Some people fear constant digital [surveillance]."
+   "en": "cyberattack",
+   "de": "Hackerangriff",
+   "example": "A [cyberattack] shut down the hospital's computers."
   },
   {
-   "en": "privacy",
-   "de": "Privatsphäre",
-   "example": "Social networks are often criticised for not protecting users' [privacy]."
+   "en": "data security",
+   "de": "Datensicherheit",
+   "example": "Weak passwords put your [data security] at risk."
   },
   {
    "en": "ethical",
@@ -78,9 +78,9 @@
    "example": "Some companies [exploit] workers in poor countries."
   },
   {
-   "en": "poverty",
-   "de": "Armut",
-   "example": "Education is one of the best ways out of [poverty]."
+   "en": "malnutrition",
+   "de": "Unterernährung",
+   "example": "[Malnutrition] stops millions of children from growing properly."
   },
   {
    "en": "consumption",
@@ -88,9 +88,9 @@
    "example": "Our energy [consumption] must be reduced."
   },
   {
-   "en": "to tackle",
-   "de": "angehen (ein Problem)",
-   "example": "Governments must [tackle] climate change together."
+   "en": "to confront",
+   "de": "sich (einem Problem) stellen",
+   "example": "Governments can no longer look away; they must [confront] the crisis."
   },
   {
    "en": "in the long run",
@@ -113,9 +113,9 @@
    "example": "Child labour is a form of [exploitation]."
   },
   {
-   "en": "affordable housing",
-   "de": "bezahlbarer Wohnraum",
-   "example": "Cities need more [affordable housing]."
+   "en": "overpopulation",
+   "de": "Überbevölkerung",
+   "example": "Some people fear [overpopulation], but growth is slowing in most countries."
   },
   {
    "en": "life expectancy",
@@ -126,6 +126,76 @@
    "en": "sustainable development",
    "de": "nachhaltige Entwicklung",
    "example": "The UN promotes [sustainable development]."
+  },
+  {
+   "en": "pandemic",
+   "de": "weltweite Seuche, Pandemie",
+   "example": "The [pandemic] closed schools all over the world."
+  },
+  {
+   "en": "armed conflict",
+   "de": "bewaffneter Konflikt",
+   "example": "Many families are fleeing from [armed conflict]."
+  },
+  {
+   "en": "water scarcity",
+   "de": "Wasserknappheit",
+   "example": "[Water scarcity] forces farmers to leave their fields."
+  },
+  {
+   "en": "to pose a threat to",
+   "de": "eine Gefahr darstellen für",
+   "example": "Rising sea levels [pose a threat to] millions of homes."
+  },
+  {
+   "en": "to address",
+   "de": "sich befassen mit",
+   "example": "The conference will [address] the causes of poverty."
+  },
+  {
+   "en": "to alleviate",
+   "de": "lindern",
+   "example": "Food aid can [alleviate] suffering, but it does not remove the causes."
+  },
+  {
+   "en": "to displace",
+   "de": "vertreiben, verdrängen",
+   "example": "The new dam will [displace] thousands of villagers."
+  },
+  {
+   "en": "to curb",
+   "de": "eindämmen",
+   "example": "New rules are meant to [curb] the spread of disinformation."
+  },
+  {
+   "en": "cooperation",
+   "de": "Zusammenarbeit",
+   "example": "Without international [cooperation], these problems cannot be solved."
+  },
+  {
+   "en": "ageing society",
+   "de": "alternde Gesellschaft",
+   "example": "In an [ageing society], fewer young people pay for more pensions."
+  },
+  {
+   "en": "scarce",
+   "de": "knapp",
+   "example": "Clean drinking water is becoming [scarce]."
+  },
+  {
+   "en": "unprecedented",
+   "de": "beispiellos, noch nie dagewesen",
+   "example": "The floods caused damage on an [unprecedented] scale."
+  },
+  {
+   "en": "to mitigate",
+   "de": "abmildern",
+   "example": "Planting trees can help to [mitigate] the effects of heatwaves."
+  },
+  {
+   "en": "disaster relief",
+   "de": "Katastrophenhilfe",
+   "example": "After the earthquake, [disaster relief] arrived within hours."
   }
  ]
 }

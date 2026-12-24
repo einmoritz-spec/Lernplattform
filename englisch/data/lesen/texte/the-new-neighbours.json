@@ -26,7 +26,7 @@
   {
    "question": "How did the narrator feel before visiting the neighbours?",
    "options": [
-    "Angry with his parents",
+    "Angry with Mum",
     "Bored",
     "A bit nervous",
     "Very tired"
@@ -47,9 +47,29 @@
    "question": "What is true at the end of the story?",
    "options": [
     "The animals never get on",
-    "Amira moved away again",
-    "The two girls are best friends",
+    "Amira has moved away again",
+    "The narrator and Amira are best friends",
     "Amira goes to another school"
+   ],
+   "correctIndex": 2
+  },
+  {
+   "question": "\"Pepper wasn't impressed.\" What does this tell you about the cat?",
+   "options": [
+    "She was very frightened",
+    "She wanted to play with the dog",
+    "She was not afraid of the dog",
+    "She did not like the new girl"
+   ],
+   "correctIndex": 2
+  },
+  {
+   "question": "Why was it useful for Amira that the narrator showed her around?",
+   "options": [
+    "She had lost her dog in the town",
+    "She had to find a job",
+    "She did not know the town or anyone there",
+    "She was going back to Manchester soon"
    ],
    "correctIndex": 2
   }
@@ -118,6 +138,48 @@
   {
    "question": "Imagine you have new neighbours. What would you do to welcome them?",
    "sample": "I would bring them some biscuits and offer to show them around the area, for example the supermarket and the bus stop."
+  }
+ ],
+ "keywords": [
+  {
+   "en": "neighbours",
+   "de": "Nachbarn"
+  },
+  {
+   "en": "empty",
+   "de": "leer, unbewohnt"
+  },
+  {
+   "en": "lorry",
+   "de": "Lastwagen"
+  },
+  {
+   "en": "carried",
+   "de": "trugen"
+  },
+  {
+   "en": "fence",
+   "de": "Zaun"
+  },
+  {
+   "en": "bark",
+   "de": "bellen"
+  },
+  {
+   "en": "impressed",
+   "de": "beeindruckt"
+  },
+  {
+   "en": "nervous",
+   "de": "nervös"
+  },
+  {
+   "en": "smile",
+   "de": "Lächeln"
+  },
+  {
+   "en": "job",
+   "de": "Arbeitsstelle"
   }
  ]
 }

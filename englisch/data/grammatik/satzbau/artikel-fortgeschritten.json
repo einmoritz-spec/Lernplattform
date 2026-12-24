@@ -1,0 +1,1503 @@
+{
+ "id": "artikel-fortgeschritten",
+ "title": "the oder kein Artikel? – Fortgeschritten",
+ "grade": 10,
+ "explanation": "artikel-fortgeschritten.html",
+ "gapTexts": {
+  "leicht": [
+   {
+    "title": "A Weekend in the Capital",
+    "text": "We travelled to London by ___ (train). ___ (hotel) where we stayed was near ___ (Hyde Park). On Saturday we walked along ___ (Thames) and visited ___ (British Museum). My sister loves ___ (art), so she didn't want to leave.",
+    "blanks": [
+     [
+      "train"
+     ],
+     [
+      "The hotel"
+     ],
+     [
+      "Hyde Park"
+     ],
+     [
+      "the Thames"
+     ],
+     [
+      "the British Museum"
+     ],
+     [
+      "art"
+     ]
+    ]
+   },
+   {
+    "title": "My Family at Work",
+    "text": "My mother is ___ (dentist) and my father works as ___ (engineer). My uncle is in ___ (hospital) at the moment, because he broke his leg. We go to ___ (hospital) on Sundays to see him. He says ___ (food) there isn't bad.",
+    "blanks": [
+     [
+      "a dentist"
+     ],
+     [
+      "an engineer"
+     ],
+     [
+      "hospital"
+     ],
+     [
+      "the hospital"
+     ],
+     [
+      "the food"
+     ]
+    ]
+   },
+   {
+    "title": "Green Holidays",
+    "text": "___ (nature) is what my parents love most. Last year we spent two weeks in ___ (Alps). We swam in ___ (Lake Constance) on the way there. ___ (weather) was perfect, and I learned a lot about ___ (wild animals).",
+    "blanks": [
+     [
+      "Nature"
+     ],
+     [
+      "the Alps"
+     ],
+     [
+      "Lake Constance"
+     ],
+     [
+      "The weather"
+     ],
+     [
+      "wild animals"
+     ]
+    ]
+   }
+  ],
+  "mittel": [
+   {
+    "title": "A School Debate",
+    "text": "Does ___ (technology) make us happier? ___ (most / people) in our class think so. But ___ (most / the speakers) in yesterday's debate disagreed. They argued that ___ (modern society) depends too much on screens. ___ (young) often find it hard to switch off.",
+    "blanks": [
+     [
+      "technology"
+     ],
+     [
+      "Most people"
+     ],
+     [
+      "most of the speakers"
+     ],
+     [
+      "modern society"
+     ],
+     [
+      "The young"
+     ]
+    ]
+   },
+   {
+    "title": "Island Hopping",
+    "text": "Our ferry crossed ___ (Irish Sea) in the night. ___ (Ireland) is greener than I had expected. We climbed ___ (Carrauntoohil), the highest mountain in the country, and later flew to ___ (Canary Islands). There we sailed around ___ (Tenerife) and swam in ___ (Atlantic).",
+    "blanks": [
+     [
+      "the Irish Sea"
+     ],
+     [
+      "Ireland"
+     ],
+     [
+      "Carrauntoohil"
+     ],
+     [
+      "the Canary Islands"
+     ],
+     [
+      "Tenerife"
+     ],
+     [
+      "the Atlantic"
+     ]
+    ]
+   },
+   {
+    "title": "Changing Jobs",
+    "text": "My cousin used to be ___ (nurse). Now he is at ___ (university) again, because he wants to become ___ (history teacher). He says ___ (history) helps us understand the present. He is especially interested in ___ (history) of the Roman Empire.",
+    "blanks": [
+     [
+      "a nurse"
+     ],
+     [
+      "university"
+     ],
+     [
+      "a history teacher"
+     ],
+     [
+      "history"
+     ],
+     [
+      "the history"
+     ]
+    ]
+   }
+  ],
+  "schwer": [
+   {
+    "title": "Protecting the Planet",
+    "text": "___ (environment) has become a major political issue. Scientists warn that ___ (climate change) threatens ___ (nature) as we know it. ___ (poor) will suffer most, although they have done the least damage. If ___ (society) wants to act, ___ (government) cannot wait.",
+    "blanks": [
+     [
+      "The environment"
+     ],
+     [
+      "climate change"
+     ],
+     [
+      "nature"
+     ],
+     [
+      "The poor"
+     ],
+     [
+      "society"
+     ],
+     [
+      "the government",
+      "governments"
+     ]
+    ]
+   },
+   {
+    "title": "A Life Story",
+    "text": "Born in ___ (poverty), she left ___ (school) at fifteen. She found work as ___ (cleaner) and studied at night. ___ (life) she describes in her autobiography was not easy. In 1998 she was elected ___ (mayor), and ___ (school) she had once left was renamed in her honour.",
+    "blanks": [
+     [
+      "poverty"
+     ],
+     [
+      "school"
+     ],
+     [
+      "a cleaner"
+     ],
+     [
+      "The life"
+     ],
+     [
+      "mayor",
+      "the mayor"
+     ],
+     [
+      "the school"
+     ]
+    ]
+   },
+   {
+    "title": "Commuting",
+    "text": "I usually go to work on ___ (foot), but in winter I take ___ (bus). My neighbour travels by ___ (car) and spends an hour a day in ___ (traffic). She says she would rather be at ___ (home) with a book. ___ (car) she drives is older than I am.",
+    "blanks": [
+     [
+      "foot"
+     ],
+     [
+      "the bus"
+     ],
+     [
+      "car"
+     ],
+     [
+      "traffic"
+     ],
+     [
+      "home"
+     ],
+     [
+      "The car"
+     ]
+    ]
+   }
+  ],
+  "profi": [
+   {
+    "title": "On Human Nature",
+    "text": "Philosophers have long asked whether ___ (man) is good by nature. ___ (history) offers evidence for both views. ___ (kindness) shown by strangers after disasters suggests that ___ (human beings) are cooperative. Yet ___ (violence) of the last century cannot be ignored. Perhaps ___ (truth) is that ___ (society) we grow up in shapes us more than we think.",
+    "blanks": [
+     [
+      "man"
+     ],
+     [
+      "History"
+     ],
+     [
+      "The kindness"
+     ],
+     [
+      "human beings"
+     ],
+     [
+      "the violence"
+     ],
+     [
+      "the truth"
+     ],
+     [
+      "the society"
+     ]
+    ]
+   }
+  ]
+ },
+ "exercises": {
+  "leicht": [
+   [
+    {
+     "sentence": "___ (music) helps me to relax.",
+     "answers": [
+      "Music"
+     ]
+    },
+    {
+     "sentence": "___ (music) at the party was far too loud.",
+     "answers": [
+      "The music"
+     ]
+    },
+    {
+     "sentence": "I'm not very keen on ___ (coffee).",
+     "answers": [
+      "coffee"
+     ]
+    },
+    {
+     "sentence": "Could you pass me ___ (sugar), please?",
+     "answers": [
+      "the sugar"
+     ]
+    },
+    {
+     "sentence": "___ (dogs) need a lot of exercise.",
+     "answers": [
+      "Dogs"
+     ]
+    },
+    {
+     "sentence": "___ (dogs) next door bark all night.",
+     "answers": [
+      "The dogs"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "My aunt is ___ (pilot).",
+     "answers": [
+      "a pilot"
+     ]
+    },
+    {
+     "sentence": "He wants to be ___ (architect).",
+     "answers": [
+      "an architect"
+     ]
+    },
+    {
+     "sentence": "She works as ___ (translator).",
+     "answers": [
+      "a translator"
+     ]
+    },
+    {
+     "sentence": "Is your father ___ (electrician)?",
+     "answers": [
+      "an electrician"
+     ]
+    },
+    {
+     "sentence": "I'd never make a good actor, but my brother is ___ (excellent one).",
+     "answers": [
+      "an excellent one"
+     ]
+    },
+    {
+     "sentence": "Both of my parents are ___ (teachers).",
+     "answers": [
+      "teachers"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "We usually travel to Italy by ___ (plane).",
+     "answers": [
+      "plane"
+     ]
+    },
+    {
+     "sentence": "I go to school on ___ (foot).",
+     "answers": [
+      "foot"
+     ]
+    },
+    {
+     "sentence": "She takes ___ (tram) to the city centre.",
+     "answers": [
+      "the tram",
+      "a tram"
+     ]
+    },
+    {
+     "sentence": "It's quicker by ___ (bike).",
+     "answers": [
+      "bike"
+     ]
+    },
+    {
+     "sentence": "I left my umbrella on ___ (train) this morning.",
+     "answers": [
+      "the train",
+      "a train"
+     ]
+    },
+    {
+     "sentence": "How long does it take by ___ (underground)?",
+     "answers": [
+      "underground"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "___ (Mount Snowdon) is the highest mountain in Wales.",
+     "answers": [
+      "Mount Snowdon"
+     ]
+    },
+    {
+     "sentence": "The Nile flows into ___ (Mediterranean).",
+     "answers": [
+      "the Mediterranean"
+     ]
+    },
+    {
+     "sentence": "We're going to ___ (Netherlands) in May.",
+     "answers": [
+      "the Netherlands"
+     ]
+    },
+    {
+     "sentence": "They have a house near ___ (Lake Windermere).",
+     "answers": [
+      "Lake Windermere"
+     ]
+    },
+    {
+     "sentence": "Have you ever seen ___ (Rocky Mountains)?",
+     "answers": [
+      "the Rocky Mountains"
+     ]
+    },
+    {
+     "sentence": "My pen friend lives in ___ (South Africa).",
+     "answers": [
+      "South Africa"
+     ]
+    }
+   ]
+  ],
+  "mittel": [
+   [
+    {
+     "sentence": "___ (patience) is a useful quality.",
+     "answers": [
+      "Patience"
+     ]
+    },
+    {
+     "sentence": "I admired ___ (patience) of our guide.",
+     "answers": [
+      "the patience"
+     ]
+    },
+    {
+     "sentence": "Money can't buy ___ (happiness).",
+     "answers": [
+      "happiness"
+     ]
+    },
+    {
+     "sentence": "___ (love) between the two sisters is obvious.",
+     "answers": [
+      "The love"
+     ]
+    },
+    {
+     "sentence": "Many countries are still fighting for ___ (freedom).",
+     "answers": [
+      "freedom"
+     ]
+    },
+    {
+     "sentence": "___ (freedom) to say what you think matters to me.",
+     "answers": [
+      "The freedom"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "___ (die meisten / children) enjoy being read to.",
+     "answers": [
+      "Most children"
+     ]
+    },
+    {
+     "sentence": "___ (die meisten / the children) in my sister's class can already swim.",
+     "answers": [
+      "Most of the children"
+     ]
+    },
+    {
+     "sentence": "___ (die meisten / cheese) is made from cow's milk.",
+     "answers": [
+      "Most cheese"
+     ]
+    },
+    {
+     "sentence": "___ (das meiste / the cheese) in our fridge has gone off.",
+     "answers": [
+      "Most of the cheese"
+     ]
+    },
+    {
+     "sentence": "___ (die meisten / Germans) own a bike.",
+     "answers": [
+      "Most Germans"
+     ]
+    },
+    {
+     "sentence": "I've read ___ (die meisten / these books).",
+     "answers": [
+      "most of these books",
+      "most of the books"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "The thief was sent to ___ (prison) for two years.",
+     "answers": [
+      "prison"
+     ]
+    },
+    {
+     "sentence": "Her father is a plumber. He went to ___ (prison) to repair a pipe.",
+     "answers": [
+      "the prison"
+     ]
+    },
+    {
+     "sentence": "Some families go to ___ (church) every Sunday.",
+     "answers": [
+      "church"
+     ]
+    },
+    {
+     "sentence": "The tourists stopped to photograph ___ (church).",
+     "answers": [
+      "the church"
+     ]
+    },
+    {
+     "sentence": "After her A levels she wants to go to ___ (university).",
+     "answers": [
+      "university"
+     ]
+    },
+    {
+     "sentence": "The bus stops right outside ___ (university).",
+     "answers": [
+      "the university"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "I'd love to live closer to ___ (nature).",
+     "answers": [
+      "nature"
+     ]
+    },
+    {
+     "sentence": "We studied ___ (nature) of the problem.",
+     "answers": [
+      "the nature"
+     ]
+    },
+    {
+     "sentence": "___ (history) often repeats itself.",
+     "answers": [
+      "History"
+     ]
+    },
+    {
+     "sentence": "She is writing about ___ (history) of photography.",
+     "answers": [
+      "the history"
+     ]
+    },
+    {
+     "sentence": "Crime is a danger to ___ (society).",
+     "answers": [
+      "society"
+     ]
+    },
+    {
+     "sentence": "We are shaped by ___ (society) in which we live.",
+     "answers": [
+      "the society"
+     ]
+    }
+   ]
+  ],
+  "schwer": [
+   [
+    {
+     "sentence": "The new tax will mainly affect ___ (reich / Gruppe).",
+     "answers": [
+      "the rich"
+     ]
+    },
+    {
+     "sentence": "The charity provides meals for ___ (obdachlos / Gruppe).",
+     "answers": [
+      "the homeless"
+     ]
+    },
+    {
+     "sentence": "___ (jung / Gruppe) are often blamed for things they didn't do.",
+     "answers": [
+      "The young"
+     ]
+    },
+    {
+     "sentence": "The paramedics looked after ___ (verletzt / Gruppe).",
+     "answers": [
+      "the injured"
+     ]
+    },
+    {
+     "sentence": "___ (Französisch / das Volk) are proud of their cuisine.",
+     "answers": [
+      "The French"
+     ]
+    },
+    {
+     "sentence": "The job of ___ (arbeitslos / Gruppe) is to find work, said the minister, but someone has to offer it.",
+     "answers": [
+      "the unemployed",
+      "the jobless"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "Visiting hours are over, so I'm not going back to ___ (hospital) tonight. I'll just phone the nurses there.",
+     "answers": [
+      "the hospital"
+     ]
+    },
+    {
+     "sentence": "My gran had a fall and is still in ___ (hospital) as a patient.",
+     "answers": [
+      "hospital"
+     ]
+    },
+    {
+     "sentence": "The two neighbours had to go to ___ (court) because of a fence.",
+     "answers": [
+      "court"
+     ]
+    },
+    {
+     "sentence": "The tourists took a photo of ___ (court), a fine old building.",
+     "answers": [
+      "the court"
+     ]
+    },
+    {
+     "sentence": "Our ship was at ___ (sea) for three weeks.",
+     "answers": [
+      "sea"
+     ]
+    },
+    {
+     "sentence": "We could see ___ (sea) from our window.",
+     "answers": [
+      "the sea"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "___ (Buckingham Palace) is open to visitors in summer.",
+     "answers": [
+      "Buckingham Palace"
+     ]
+    },
+    {
+     "sentence": "The hotel is at the far end of ___ (Oxford Street).",
+     "answers": [
+      "Oxford Street"
+     ]
+    },
+    {
+     "sentence": "We queued for an hour to get into ___ (Tower of London).",
+     "answers": [
+      "the Tower of London"
+     ]
+    },
+    {
+     "sentence": "___ (Isle of Wight) is popular with sailors.",
+     "answers": [
+      "The Isle of Wight"
+     ]
+    },
+    {
+     "sentence": "Ferries to ___ (Sicily) leave twice a day.",
+     "answers": [
+      "Sicily"
+     ]
+    },
+    {
+     "sentence": "The oldest paintings are in ___ (National Gallery).",
+     "answers": [
+      "the National Gallery"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "She was elected ___ (president) of the club.",
+     "answers": [
+      "president",
+      "the president"
+     ]
+    },
+    {
+     "sentence": "We'd like to speak to ___ (president) of the club.",
+     "answers": [
+      "the president"
+     ]
+    },
+    {
+     "sentence": "He has been made ___ (captain) of the team.",
+     "answers": [
+      "captain",
+      "the captain"
+     ]
+    },
+    {
+     "sentence": "The nurse comes twice ___ (week).",
+     "answers": [
+      "a week"
+     ]
+    },
+    {
+     "sentence": "These apples cost two pounds ___ (kilo).",
+     "answers": [
+      "a kilo"
+     ]
+    },
+    {
+     "sentence": "What ___ (pity) you can't come!",
+     "answers": [
+      "a pity"
+     ]
+    }
+   ]
+  ],
+  "profi": [
+   [
+    {
+     "sentence": "___ (life) is short, but ___ (life) of a mayfly is shorter.",
+     "blanks": [
+      [
+       "Life"
+      ],
+      [
+       "the life"
+      ]
+     ]
+    },
+    {
+     "sentence": "___ (most / people) support the plan, but ___ (most / the people) at the meeting were against it.",
+     "blanks": [
+      [
+       "Most people"
+      ],
+      [
+       "most of the people"
+      ]
+     ]
+    },
+    {
+     "sentence": "While her son was in ___ (hospital), she slept in a chair at ___ (hospital) every night.",
+     "blanks": [
+      [
+       "hospital"
+      ],
+      [
+       "the hospital"
+      ]
+     ]
+    },
+    {
+     "sentence": "___ (society) expects a lot of ___ (old).",
+     "blanks": [
+      [
+       "Society"
+      ],
+      [
+       "the old"
+      ]
+     ]
+    },
+    {
+     "sentence": "In ___ (future) I'll be more careful; nobody knows what ___ (future) will bring.",
+     "blanks": [
+      [
+       "future",
+       "the future"
+      ],
+      [
+       "the future"
+      ]
+     ]
+    },
+    {
+     "sentence": "___ (English) are said to talk about ___ (weather) all the time.",
+     "blanks": [
+      [
+       "The English"
+      ],
+      [
+       "the weather"
+      ]
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "___ (man) has always been fascinated by ___ (space).",
+     "blanks": [
+      [
+       "Man"
+      ],
+      [
+       "space"
+      ]
+     ]
+    },
+    {
+     "sentence": "She plays ___ (cello) and her brother plays ___ (hockey).",
+     "blanks": [
+      [
+       "the cello"
+      ],
+      [
+       "hockey"
+      ]
+     ]
+    },
+    {
+     "sentence": "After ___ (breakfast) we thanked our hosts for ___ (wonderful breakfast).",
+     "blanks": [
+      [
+       "breakfast"
+      ],
+      [
+       "the wonderful breakfast",
+       "a wonderful breakfast"
+      ]
+     ]
+    },
+    {
+     "sentence": "___ (Lake Victoria) is bigger than many countries, and ___ (Sahara) is bigger still.",
+     "blanks": [
+      [
+       "Lake Victoria"
+      ],
+      [
+       "the Sahara"
+      ]
+     ]
+    },
+    {
+     "sentence": "He is such ___ (liar) that I find it ___ (pity) to waste time on him.",
+     "blanks": [
+      [
+       "a liar"
+      ],
+      [
+       "a pity"
+      ]
+     ]
+    },
+    {
+     "sentence": "___ (prices) have risen, and ___ (inflation) is now a topic at every kitchen table.",
+     "blanks": [
+      [
+       "Prices"
+      ],
+      [
+       "inflation"
+      ]
+     ]
+    }
+   ]
+  ]
+ },
+ "exerciseTitles": {
+  "leicht": [
+   "Allgemein oder bestimmt?",
+   "Berufe mit a und an",
+   "Verkehrsmittel",
+   "Geografische Namen"
+  ],
+  "mittel": [
+   "Abstrakte Nomen",
+   "most oder most of the",
+   "Institutionen: mit oder ohne the?",
+   "Gesellschaft, Natur, Geschichte"
+  ],
+  "schwer": [
+   "the rich, the poor …",
+   "Feine Unterschiede",
+   "Gebäude, Straßen, Inseln",
+   "Amt, Rolle, Zahl"
+  ],
+  "profi": [
+   "Zwei Lücken, zwei Entscheidungen",
+   "Fallen für Deutschsprachige"
+  ]
+ },
+ "multipleChoice": [
+  {
+   "title": "Abstrakt und allgemein",
+   "items": [
+    {
+     "question": "___ is more important than winning.",
+     "options": [
+      "Fairness",
+      "The fairness",
+      "A fairness"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "___ of the referee was never in doubt.",
+     "options": [
+      "Fairness",
+      "The fairness",
+      "A fairness"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "Scientists are still trying to understand ___.",
+     "options": [
+      "human brain",
+      "a human brains",
+      "the human brain"
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "I'm writing an essay on ___ in the nineteenth century.",
+     "options": [
+      "childhood",
+      "the childhood",
+      "a childhood"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "She never talks about ___ she had in Chile.",
+     "options": [
+      "childhood",
+      "the childhood",
+      "a childhoods"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "___ can be a powerful teacher.",
+     "options": [
+      "The failure of",
+      "A failures",
+      "Failure"
+     ],
+     "correctIndex": 2
+    }
+   ]
+  },
+  {
+   "title": "Menschengruppen",
+   "items": [
+    {
+     "question": "___ should pay more tax, the speaker claimed.",
+     "options": [
+      "The rich",
+      "Rich",
+      "The riches"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "___ worry about their pensions.",
+     "options": [
+      "The most people",
+      "Most people",
+      "Most of people"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "___ I spoke to were very helpful.",
+     "options": [
+      "Most people of",
+      "The most people",
+      "Most of the people"
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "___ need more than sympathy.",
+     "options": [
+      "The unemployed",
+      "The unemployeds",
+      "Unemployed"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "___ are famous for their punctual trains.",
+     "options": [
+      "The Swisses",
+      "The Swiss",
+      "Swisses"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "___ of my friends are vegetarians.",
+     "options": [
+      "The most",
+      "The most part",
+      "Most"
+     ],
+     "correctIndex": 2
+    }
+   ]
+  },
+  {
+   "title": "Namen auf der Landkarte",
+   "items": [
+    {
+     "question": "Which is correct?",
+     "options": [
+      "the Danube",
+      "Danube",
+      "a Danube"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "Which is correct?",
+     "options": [
+      "the Mount Kilimanjaro",
+      "Mount Kilimanjaro",
+      "the Kilimanjaro Mount"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "Which is correct?",
+     "options": [
+      "Himalayas",
+      "a Himalayas",
+      "the Himalayas"
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "We spent our honeymoon in ___.",
+     "options": [
+      "the Bahamas",
+      "Bahamas",
+      "a Bahamas"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "___ is the largest ocean on Earth.",
+     "options": [
+      "Pacific",
+      "The Pacific",
+      "A Pacific"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "They went for a picnic in ___.",
+     "options": [
+      "the Central Park",
+      "a Central Park",
+      "Central Park"
+     ],
+     "correctIndex": 2
+    }
+   ]
+  },
+  {
+   "title": "Was bedeutet der Unterschied?",
+   "items": [
+    {
+     "question": "“Ben is at school.” means …",
+     "options": [
+      "He is there as a pupil, probably in lessons.",
+      "He is visiting the building.",
+      "He is a teacher's friend."
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "“Mum has gone to the school.” suggests …",
+     "options": [
+      "She has become a pupil again.",
+      "She has a reason to visit the building.",
+      "She goes there for lessons every day."
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "“He is in prison.” means …",
+     "options": [
+      "He works there as a guard.",
+      "He is visiting someone.",
+      "He is a prisoner."
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "“She went to sea at sixteen.” means …",
+     "options": [
+      "She became a sailor.",
+      "She went to the beach.",
+      "She travelled to the coast by bus."
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "“They are in hospital.” means …",
+     "options": [
+      "They are visitors.",
+      "They are patients.",
+      "They are standing outside the building."
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "“The poor” refers to …",
+     "options": [
+      "one particular poor man",
+      "poverty as an idea",
+      "poor people as a group"
+     ],
+     "correctIndex": 2
+    }
+   ]
+  }
+ ],
+ "more": [
+  {
+   "format": "order",
+   "title": "Sätze bauen",
+   "subtitle": "Sätze mit und ohne Artikel",
+   "instruction": "Bring die Wörter in die richtige Reihenfolge.",
+   "items": [
+    "Most of the students go home by bus.",
+    "My sister wants to become a vet.",
+    "The rich should help the poor.",
+    "Life in the countryside can be very quiet.",
+    "Her grandfather was taken to hospital last night.",
+    "We had a wonderful view of the Alps."
+   ]
+  },
+  {
+   "format": "match",
+   "title": "Satzhälften verbinden",
+   "subtitle": "Satzhälften",
+   "instruction": "Verbinde die Satzanfänge mit dem passenden Ende.",
+   "pairs": [
+    {
+     "left": "Most of",
+     "right": "the guests had left before midnight."
+    },
+    {
+     "left": "Most",
+     "right": "children love ice cream."
+    },
+    {
+     "left": "The history",
+     "right": "of jazz is closely linked to New Orleans."
+    },
+    {
+     "left": "History",
+     "right": "is my favourite school subject."
+    },
+    {
+     "left": "My uncle is in hospital",
+     "right": "with a broken leg."
+    },
+    {
+     "left": "My uncle works at the hospital",
+     "right": "as a porter."
+    }
+   ]
+  },
+  {
+   "format": "free",
+   "title": "Umformen",
+   "subtitle": "Allgemein oder bestimmt?",
+   "instruction": "Forme den Satz so um, wie es vorne steht, und schreibe den ganzen Satz.",
+   "items": [
+    {
+     "task": "Mit most: Nearly all teenagers own a phone.",
+     "answers": [
+      "Most teenagers own a phone."
+     ]
+    },
+    {
+     "task": "Mit Gruppenname: Old people often feel lonely.",
+     "answers": [
+      "The old often feel lonely.",
+      "The elderly often feel lonely."
+     ]
+    },
+    {
+     "task": "Beruf nennen: He repairs cars for a living. (mechanic)",
+     "answers": [
+      "He is a mechanic.",
+      "He is a car mechanic."
+     ]
+    },
+    {
+     "task": "Mit history of: Aviation has a fascinating history.",
+     "answers": [
+      "The history of aviation is fascinating."
+     ]
+    },
+    {
+     "task": "Mit on: I usually walk to work.",
+     "answers": [
+      "I usually go to work on foot.",
+      "I usually get to work on foot."
+     ]
+    },
+    {
+     "task": "Mit by: We drove to Vienna.",
+     "answers": [
+      "We went to Vienna by car.",
+      "We travelled to Vienna by car.",
+      "We got to Vienna by car."
+     ]
+    }
+   ]
+  },
+  {
+   "format": "free",
+   "title": "Fehler korrigieren",
+   "subtitle": "the zu viel, a vergessen",
+   "instruction": "In jedem Satz steckt ein Fehler. Schreibe den Satz richtig.",
+   "items": [
+    {
+     "task": "The nature is important for our health.",
+     "answers": [
+      "Nature is important for our health."
+     ]
+    },
+    {
+     "task": "My mother is doctor.",
+     "answers": [
+      "My mother is a doctor."
+     ]
+    },
+    {
+     "task": "The most people hate waiting.",
+     "answers": [
+      "Most people hate waiting."
+     ]
+    },
+    {
+     "task": "In the modern society, stress is common.",
+     "answers": [
+      "In modern society, stress is common."
+     ]
+    },
+    {
+     "task": "We go to the school by the bus.",
+     "answers": [
+      "We go to school by bus."
+     ]
+    },
+    {
+     "task": "She has always been interested in the politics.",
+     "answers": [
+      "She has always been interested in politics."
+     ]
+    },
+    {
+     "task": "Alps are beautiful in winter.",
+     "answers": [
+      "The Alps are beautiful in winter."
+     ]
+    }
+   ]
+  },
+  {
+   "format": "free",
+   "title": "Übersetzen",
+   "subtitle": "Ins Englische",
+   "instruction": "Übersetze die Sätze ins Englische.",
+   "items": [
+    {
+     "task": "Die Natur ist wunderschön.",
+     "answers": [
+      "Nature is beautiful.",
+      "Nature is wonderful."
+     ]
+    },
+    {
+     "task": "Die meisten Menschen mögen Musik.",
+     "answers": [
+      "Most people like music."
+     ]
+    },
+    {
+     "task": "Er ist Ingenieur von Beruf.",
+     "answers": [
+      "He is an engineer.",
+      "He's an engineer by profession.",
+      "He is an engineer by trade.",
+      "He works as an engineer."
+     ]
+    },
+    {
+     "task": "Die Armen brauchen unsere Hilfe.",
+     "answers": [
+      "The poor need our help."
+     ]
+    },
+    {
+     "task": "Sie liegt im Krankenhaus.",
+     "answers": [
+      "She is in hospital."
+     ]
+    },
+    {
+     "task": "Die Menschheitsgeschichte ist voller Überraschungen.",
+     "answers": [
+      "Human history is full of surprises.",
+      "The history of mankind is full of surprises.",
+      "The history of humankind is full of surprises.",
+      "The history of humanity is full of surprises."
+     ]
+    }
+   ]
+  },
+  {
+   "format": "spot",
+   "title": "Fehler finden",
+   "subtitle": "Artikelfehler finden",
+   "instruction": "Tippe das falsche Wort an und schreibe die Korrektur daneben.",
+   "items": [
+    {
+     "sentence": "The life is full of surprises.",
+     "wrong": [
+      0,
+      1
+     ],
+     "answers": [
+      "Life"
+     ]
+    },
+    {
+     "sentence": "The most visitors come in August.",
+     "wrong": [
+      0,
+      1
+     ],
+     "answers": [
+      "Most"
+     ]
+    },
+    {
+     "sentence": "My cousin works as the waiter at weekends.",
+     "wrong": 4,
+     "answers": [
+      "a"
+     ]
+    },
+    {
+     "sentence": "We crossed a Atlantic by ship.",
+     "wrong": 2,
+     "answers": [
+      "the"
+     ]
+    },
+    {
+     "sentence": "The Mount Etna is still active.",
+     "wrong": [
+      0,
+      2
+     ],
+     "answers": [
+      "Mount Etna"
+     ]
+    },
+    {
+     "sentence": "Rich should not be the only ones with a voice.",
+     "wrong": 0,
+     "answers": [
+      "The rich"
+     ]
+    },
+    {
+     "sentence": "She wants to become the vet one day.",
+     "wrong": 4,
+     "answers": [
+      "a"
+     ]
+    }
+   ]
+  },
+  {
+   "format": "sort",
+   "title": "Zuordnen",
+   "subtitle": "the oder kein Artikel?",
+   "instruction": "Steht im allgemeinen Sinn the davor oder nicht?",
+   "categories": [
+    "mit the",
+    "ohne Artikel"
+   ],
+   "items": [
+    {
+     "text": "Netherlands",
+     "cat": 0
+    },
+    {
+     "text": "Thames",
+     "cat": 0
+    },
+    {
+     "text": "rich (als Gruppe)",
+     "cat": 0
+    },
+    {
+     "text": "environment",
+     "cat": 0
+    },
+    {
+     "text": "Black Forest",
+     "cat": 0
+    },
+    {
+     "text": "British Museum",
+     "cat": 0
+    },
+    {
+     "text": "Mount Everest",
+     "cat": 1
+    },
+    {
+     "text": "Lake Garda",
+     "cat": 1
+    },
+    {
+     "text": "society (allgemein)",
+     "cat": 1
+    },
+    {
+     "text": "nature (allgemein)",
+     "cat": 1
+    },
+    {
+     "text": "Hyde Park",
+     "cat": 1
+    },
+    {
+     "text": "most people",
+     "cat": 1
+    }
+   ]
+  },
+  {
+   "format": "order",
+   "title": "Sätze bauen",
+   "subtitle": "Feine Unterschiede",
+   "instruction": "Bring die Wörter in die richtige Reihenfolge.",
+   "items": [
+    "The history of this castle is full of mysteries.",
+    "Most of the money was spent on new computers.",
+    "His mother went to the school to see the head.",
+    "Nature has always inspired painters and poets.",
+    "The unemployed need more than good advice.",
+    "She was the first woman to be elected mayor."
+   ]
+  },
+  {
+   "format": "sort",
+   "title": "Zuordnen",
+   "subtitle": "most oder most of?",
+   "instruction": "Geht es um alle überhaupt (most) oder um eine bestimmte Gruppe (most of)?",
+   "categories": [
+    "most",
+    "most of"
+   ],
+   "items": [
+    {
+     "text": "___ children like stories.",
+     "cat": 0
+    },
+    {
+     "text": "___ the children in this photo are my cousins.",
+     "cat": 1
+    },
+    {
+     "text": "___ cats hate water.",
+     "cat": 0
+    },
+    {
+     "text": "___ my cats sleep all day.",
+     "cat": 1
+    },
+    {
+     "text": "___ plastic can be recycled.",
+     "cat": 0
+    },
+    {
+     "text": "___ this plastic goes into the sea.",
+     "cat": 1
+    },
+    {
+     "text": "___ people need eight hours of sleep.",
+     "cat": 0
+    },
+    {
+     "text": "___ these people are volunteers.",
+     "cat": 1
+    }
+   ]
+  }
+ ]
+}

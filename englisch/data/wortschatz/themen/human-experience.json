@@ -3,14 +3,14 @@
  "grade": 11,
  "words": [
   {
-   "en": "to conform to",
-   "de": "sich anpassen an",
-   "example": "Many teenagers feel pressure to [conform to] what their friends think."
+   "en": "to live up to",
+   "de": "(Erwartungen) erfüllen",
+   "example": "It is hard to [live up to] a brilliant older sister."
   },
   {
-   "en": "rebellion",
-   "de": "Auflehnung, Rebellion",
-   "example": "Punk music was a form of [rebellion] against society."
+   "en": "defiance",
+   "de": "Trotz",
+   "example": "He slammed the door in an act of [defiance]."
   },
   {
    "en": "nonconformist",
@@ -23,9 +23,9 @@
    "example": "He decided to [defy] his parents and become an actor."
   },
   {
-   "en": "generation gap",
-   "de": "Generationenkonflikt",
-   "example": "The [generation gap] is often visible in attitudes to technology."
+   "en": "bond",
+   "de": "Bindung",
+   "example": "The [bond] between the twins was unusually strong."
   },
   {
    "en": "to clash",
@@ -43,9 +43,9 @@
    "example": "It takes a lot of patience to [raise children]."
   },
   {
-   "en": "relationship",
-   "de": "Beziehung",
-   "example": "Their [relationship] lasted for more than forty years."
+   "en": "companionship",
+   "de": "Gesellschaft, Kameradschaft",
+   "example": "Old people often keep a dog for [companionship]."
   },
   {
    "en": "to fall in love with",
@@ -68,9 +68,9 @@
    "example": "She felt that her best friend had [betrayed] her."
   },
   {
-   "en": "peer group",
-   "de": "Gleichaltrigengruppe",
-   "example": "For teenagers, the [peer group] is often more important than the family."
+   "en": "to share your worries",
+   "de": "seine Sorgen anvertrauen",
+   "example": "It helps to [share your worries] with someone you trust."
   },
   {
    "en": "to aspire to",
@@ -78,14 +78,14 @@
    "example": "Many young people [aspire to] a career that is meaningful."
   },
   {
-   "en": "qualification",
-   "de": "Abschluss, Qualifikation",
-   "example": "Without a [qualification], it is hard to find a good job."
+   "en": "vocation",
+   "de": "Berufung",
+   "example": "For her, nursing is not just a job but a [vocation]."
   },
   {
-   "en": "apprenticeship",
-   "de": "Ausbildung, Lehre",
-   "example": "He started an [apprenticeship] as an electrician after school."
+   "en": "ambition",
+   "de": "Ehrgeiz",
+   "example": "His [ambition] is to run his own company before he is thirty."
   },
   {
    "en": "gap year",
@@ -103,14 +103,14 @@
    "example": "Education is the key to [social mobility]."
   },
   {
-   "en": "to come of age",
-   "de": "erwachsen werden",
-   "example": "The novel tells the story of a boy who [comes of age] during the war."
+   "en": "to grieve",
+   "de": "trauern",
+   "example": "It takes time to [grieve] for someone you have lost."
   },
   {
-   "en": "coming-of-age story",
-   "de": "Entwicklungsgeschichte",
-   "example": "\"The Catcher in the Rye\" is a famous [coming-of-age story]."
+   "en": "loss of innocence",
+   "de": "Verlust der Unschuld",
+   "example": "The novel is about a child's [loss of innocence] in wartime."
   },
   {
    "en": "to be torn between",
@@ -123,14 +123,84 @@
    "example": "For many people, work is a source of [self-fulfilment]."
   },
   {
-   "en": "expectations",
-   "de": "Erwartungen",
-   "example": "He could never live up to his father's [expectations]."
+   "en": "disappointment",
+   "de": "Enttäuschung",
+   "example": "To my great [disappointment], the concert was cancelled."
   },
   {
    "en": "to take something for granted",
    "de": "etwas für selbstverständlich halten",
    "example": "Be thankful and never [take something for granted]."
+  },
+  {
+   "en": "mortality",
+   "de": "Sterblichkeit",
+   "example": "The death of his friend made him think about his own [mortality]."
+  },
+  {
+   "en": "solitude",
+   "de": "Alleinsein (gewollt)",
+   "example": "The poet went to the mountains in search of peace and [solitude]."
+  },
+  {
+   "en": "loneliness",
+   "de": "Einsamkeit",
+   "example": "[Loneliness] can affect people even in a crowd."
+  },
+  {
+   "en": "compassion",
+   "de": "Mitgefühl",
+   "example": "The nurse treated every patient with great [compassion]."
+  },
+  {
+   "en": "forgiveness",
+   "de": "Vergebung",
+   "example": "After the quarrel, he asked for her [forgiveness]."
+  },
+  {
+   "en": "to long for",
+   "de": "sich sehnen nach",
+   "example": "Far from home, she began to [long for] her mother's cooking."
+  },
+  {
+   "en": "to overcome adversity",
+   "de": "Widrigkeiten meistern",
+   "example": "The film tells how a family manages to [overcome adversity]."
+  },
+  {
+   "en": "to endure",
+   "de": "ertragen, erdulden",
+   "example": "The prisoners had to [endure] terrible conditions."
+  },
+  {
+   "en": "to cherish",
+   "de": "in Ehren halten",
+   "example": "I will always [cherish] the memory of that summer."
+  },
+  {
+   "en": "to regret",
+   "de": "bereuen",
+   "example": "You will [regret] it if you don't at least try."
+  },
+  {
+   "en": "conscience",
+   "de": "Gewissen",
+   "example": "My [conscience] would not let me keep the money I had found."
+  },
+  {
+   "en": "temptation",
+   "de": "Versuchung",
+   "example": "The [temptation] to read her diary was strong, but he resisted it."
+  },
+  {
+   "en": "dignity",
+   "de": "Würde",
+   "example": "Even in poverty, the old man kept his [dignity]."
+  },
+  {
+   "en": "fate",
+   "de": "Schicksal",
+   "example": "Was it chance or [fate] that they met again after thirty years?"
   }
  ]
 }

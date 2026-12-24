@@ -1,0 +1,1632 @@
+{
+ "id": "formeller-stil",
+ "title": "Formeller Stil und Nominalstil",
+ "grade": 12,
+ "explanation": "formeller-stil.html",
+ "gapTexts": {
+  "leicht": [
+   {
+    "title": "Asking for Information",
+    "text": "Dear Sir or Madam, I am writing to ___ (sich erkundigen) about your summer course. I would be ___ (dankbar) if you could send me further details. Could you also tell me ___ (ob) accommodation is ___ (bereitstellen)? I look forward to ___ (hear) from you.",
+    "blanks": [
+     [
+      "enquire",
+      "inquire"
+     ],
+     [
+      "grateful"
+     ],
+     [
+      "whether",
+      "if"
+     ],
+     [
+      "provided"
+     ],
+     [
+      "hearing"
+     ]
+    ]
+   },
+   {
+    "title": "School Notice",
+    "text": "Pupils are ___ (bitten, förmlich) to leave their bicycles behind the gym. Bicycles left at the entrance will be ___ (entfernen). The school ___ (kann nicht) accept responsibility for lost items. Further ___ (Informationen) is ___ (erhältlich) from the office.",
+    "blanks": [
+     [
+      "requested",
+      "asked",
+      "required"
+     ],
+     [
+      "removed"
+     ],
+     [
+      "cannot",
+      "can not"
+     ],
+     [
+      "information"
+     ],
+     [
+      "available"
+     ]
+    ]
+   },
+   {
+    "title": "A Short Report",
+    "text": "The survey was ___ (durchführen) in May. A total of 200 students ___ (teilnehmen). The ___ (Mehrheit) preferred a later start. ___ (jedoch), some ___ (ausdrücken) concerns about bus times.",
+    "blanks": [
+     [
+      "conducted",
+      "carried out"
+     ],
+     [
+      "participated",
+      "took part"
+     ],
+     [
+      "majority"
+     ],
+     [
+      "However",
+      "Nevertheless"
+     ],
+     [
+      "expressed"
+     ]
+    ]
+   }
+  ],
+  "mittel": [
+   {
+    "title": "Too Much Homework?",
+    "text": "It is often ___ (behaupten) that pupils receive too much homework. This ___ (scheinen) to be true in some schools. A ___ (reduce, Nomen) in homework would ___ (wohl) leave more time for sport. However, the ___ (introduce, Nomen) of such a rule ___ (erfordern) careful planning.",
+    "blanks": [
+     [
+      "argued",
+      "claimed",
+      "said"
+     ],
+     [
+      "appears",
+      "seems"
+     ],
+     [
+      "reduction"
+     ],
+     [
+      "arguably",
+      "possibly",
+      "probably"
+     ],
+     [
+      "introduction"
+     ],
+     [
+      "requires"
+     ]
+    ]
+   },
+   {
+    "title": "Plastic Waste",
+    "text": "The ___ (produce, Nomen) of plastic has risen dramatically. Much of it is ___ (wegwerfen, förmlich) after a single use. There ___ a growing ___ (aware, Nomen) of the problem. Consumers ___ (neigen) to welcome bans on plastic bags, but their ___ (effective, Nomen) is still debated.",
+    "blanks": [
+     [
+      "production"
+     ],
+     [
+      "discarded"
+     ],
+     [
+      "is"
+     ],
+     [
+      "awareness"
+     ],
+     [
+      "tend"
+     ],
+     [
+      "effectiveness"
+     ]
+    ]
+   },
+   {
+    "title": "Screen Time",
+    "text": "___ is widely believed that screens harm sleep. Research ___ (nahelegen) that the ___ (Wirkung) depends on the ___ (Einzelne). One ___ (kann nicht) therefore conclude that all use is harmful. Further ___ (investigate, Nomen) is ___ (nötig).",
+    "blanks": [
+     [
+      "It"
+     ],
+     [
+      "suggests",
+      "indicates"
+     ],
+     [
+      "effect"
+     ],
+     [
+      "individual"
+     ],
+     [
+      "cannot",
+      "can not"
+     ],
+     [
+      "investigation"
+     ],
+     [
+      "needed",
+      "required",
+      "necessary"
+     ]
+    ]
+   }
+  ],
+  "schwer": [
+   {
+    "title": "Urban Development",
+    "text": "The rapid ___ (grow, Nomen) of cities has led to a severe ___ (Mangel) of affordable housing. It could be argued that the ___ (fail, Nomen) to build enough homes is largely political. Rents ___ to rise fastest where demand is highest. The ___ (implement, Nomen) of rent controls ___ (könnte) offer relief, ___ (wenn auch) only in the short term.",
+    "blanks": [
+     [
+      "growth",
+      "expansion"
+     ],
+     [
+      "shortage"
+     ],
+     [
+      "failure"
+     ],
+     [
+      "tend"
+     ],
+     [
+      "implementation"
+     ],
+     [
+      "may",
+      "might",
+      "could"
+     ],
+     [
+      "albeit"
+     ]
+    ]
+   },
+   {
+    "title": "A Lost Language",
+    "text": "The ___ (disappear, Nomen) of a language is not merely a linguistic matter. With it, a whole body of knowledge is ___ (wahrscheinlich) to vanish. There is ___ (kaum) doubt that the ___ (preserve, Nomen) of minority languages ___ (verlangen) public funding. To ___ extent such measures succeed remains ___ (ungewiss).",
+    "blanks": [
+     [
+      "disappearance"
+     ],
+     [
+      "likely"
+     ],
+     [
+      "little"
+     ],
+     [
+      "preservation"
+     ],
+     [
+      "requires",
+      "demands"
+     ],
+     [
+      "what"
+     ],
+     [
+      "uncertain",
+      "unclear"
+     ]
+    ]
+   },
+   {
+    "title": "Energy",
+    "text": "___ appears to be broad agreement that fossil fuels must be phased out. The ___ (Übergang), however, is ___ (sich erweisen) more costly than ___ (erwartet). Governments are ___ (widerwillig) to ___ (erhöhen) taxes, which is, to some ___, understandable.",
+    "blanks": [
+     [
+      "There"
+     ],
+     [
+      "transition"
+     ],
+     [
+      "proving"
+     ],
+     [
+      "anticipated",
+      "expected"
+     ],
+     [
+      "reluctant"
+     ],
+     [
+      "raise"
+     ],
+     [
+      "extent",
+      "degree"
+     ]
+    ]
+   }
+  ],
+  "profi": [
+   {
+    "title": "Abstract",
+    "text": "This essay ___ (untersuchen) the ___ (Ausmaß) to which social media influence elections. It is ___ (argue) that their impact has ___ (wohl) been overstated. While there is evidence to ___ (suggest) that false reports spread quickly, this does not ___ (zwangsläufig) imply that they change votes. The ___ (find, Nomen) should therefore be ___ (interpret) with caution.",
+    "blanks": [
+     [
+      "examines",
+      "investigates"
+     ],
+     [
+      "extent"
+     ],
+     [
+      "argued"
+     ],
+     [
+      "arguably",
+      "perhaps",
+      "possibly"
+     ],
+     [
+      "suggest"
+     ],
+     [
+      "necessarily"
+     ],
+     [
+      "findings"
+     ],
+     [
+      "interpreted"
+     ]
+    ]
+   }
+  ]
+ },
+ "exercises": {
+  "leicht": [
+   [
+    {
+     "sentence": "The scientists ___ an experiment. (carry out → ein Verb mit c)",
+     "answers": [
+      "conducted"
+     ]
+    },
+    {
+     "sentence": "We need to ___ more data. (get → ein Verb mit o)",
+     "answers": [
+      "obtain"
+     ]
+    },
+    {
+     "sentence": "The company will ___ the cause of the fire. (look into)",
+     "answers": [
+      "investigate",
+      "examine"
+     ]
+    },
+    {
+     "sentence": "Ticket prices will ___ next year. (go up → ein Verb mit i)",
+     "answers": [
+      "increase"
+     ]
+    },
+    {
+     "sentence": "The meeting was ___ until Friday. (put off → ein Verb mit p)",
+     "answers": [
+      "postponed"
+     ]
+    },
+    {
+     "sentence": "Please ___ the enclosed form. (fill in → ein Verb mit c)",
+     "answers": [
+      "complete"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "The government must ___ this problem. (deal with → ein Verb mit t)",
+     "answers": [
+      "tackle"
+     ]
+    },
+    {
+     "sentence": "Scientists have ___ a new species. (find out about → ein Verb mit d)",
+     "answers": [
+      "discovered"
+     ]
+    },
+    {
+     "sentence": "Many people ___ the new law. (be against → ein Verb mit o)",
+     "answers": [
+      "oppose"
+     ]
+    },
+    {
+     "sentence": "The figures ___ a clear trend. (show → ein Verb mit r)",
+     "answers": [
+      "reveal"
+     ]
+    },
+    {
+     "sentence": "The club was ___ in 1920. (set up → ein Verb mit f oder e)",
+     "answers": [
+      "founded",
+      "established"
+     ]
+    },
+    {
+     "sentence": "We cannot ___ this behaviour. (put up with → ein Verb mit t)",
+     "answers": [
+      "tolerate"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "I would be ___ if you could reply soon. (dankbar)",
+     "answers": [
+      "grateful"
+     ]
+    },
+    {
+     "sentence": "I am writing to ___ about the job. (sich erkundigen)",
+     "answers": [
+      "enquire",
+      "inquire"
+     ]
+    },
+    {
+     "sentence": "Please do not ___ to contact me. (zögern)",
+     "answers": [
+      "hesitate"
+     ]
+    },
+    {
+     "sentence": "I ___ forward to your reply. (freue mich: … forward)",
+     "answers": [
+      "look"
+     ]
+    },
+    {
+     "sentence": "___ faithfully (Briefschluss nach „Dear Sir or Madam“)",
+     "answers": [
+      "Yours"
+     ]
+    },
+    {
+     "sentence": "We ___ to inform you that the event has been cancelled. (bedauern)",
+     "answers": [
+      "regret"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "It ___ that prices are rising. (scheinen)",
+     "answers": [
+      "seems",
+      "appears"
+     ]
+    },
+    {
+     "sentence": "Young people ___ to sleep less. (neigen)",
+     "answers": [
+      "tend"
+     ]
+    },
+    {
+     "sentence": "The results ___ that the method works. (nahelegen)",
+     "answers": [
+      "suggest",
+      "indicate"
+     ]
+    },
+    {
+     "sentence": "This is ___ the best film of the year. (wohl, ein Wort mit a)",
+     "answers": [
+      "arguably"
+     ]
+    },
+    {
+     "sentence": "It is ___ that the number will fall. (wahrscheinlich)",
+     "answers": [
+      "likely",
+      "probable"
+     ]
+    },
+    {
+     "sentence": "___ students prefer online courses. (manche)",
+     "answers": [
+      "Some"
+     ]
+    }
+   ]
+  ],
+  "mittel": [
+   [
+    {
+     "sentence": "The ___ (decide) was taken after a long debate.",
+     "answers": [
+      "decision"
+     ]
+    },
+    {
+     "sentence": "The ___ (destroy) of the rainforest continues.",
+     "answers": [
+      "destruction"
+     ]
+    },
+    {
+     "sentence": "There has been a sharp ___ (rise) in unemployment.",
+     "answers": [
+      "rise"
+     ]
+    },
+    {
+     "sentence": "The ___ (develop) of new medicines takes years.",
+     "answers": [
+      "development"
+     ]
+    },
+    {
+     "sentence": "Her ___ (refuse) to answer surprised everyone.",
+     "answers": [
+      "refusal"
+     ]
+    },
+    {
+     "sentence": "The ___ (pollute) of rivers is a serious issue.",
+     "answers": [
+      "pollution"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "The ___ (arrive) of the internet changed everything.",
+     "answers": [
+      "arrival"
+     ]
+    },
+    {
+     "sentence": "His ___ (able) to listen is remarkable.",
+     "answers": [
+      "ability"
+     ]
+    },
+    {
+     "sentence": "The ___ (survive) of many species is at risk.",
+     "answers": [
+      "survival"
+     ]
+    },
+    {
+     "sentence": "We welcome the ___ (abolish) of the fee.",
+     "answers": [
+      "abolition"
+     ]
+    },
+    {
+     "sentence": "The ___ (consume) of meat has declined.",
+     "answers": [
+      "consumption"
+     ]
+    },
+    {
+     "sentence": "The ___ (analyse) of the data took a month.",
+     "answers": [
+      "analysis"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "It ___ widely believed that exercise improves memory.",
+     "answers": [
+      "is"
+     ]
+    },
+    {
+     "sentence": "___ can be argued that exams are unfair.",
+     "answers": [
+      "It"
+     ]
+    },
+    {
+     "sentence": "___ is no evidence to support this view.",
+     "answers": [
+      "There"
+     ]
+    },
+    {
+     "sentence": "It has ___ suggested that the voting age be lowered.",
+     "answers": [
+      "been"
+     ]
+    },
+    {
+     "sentence": "___ should not assume that all teenagers are alike. (man)",
+     "answers": [
+      "One"
+     ]
+    },
+    {
+     "sentence": "It ___ be noted that the sample was small. (muss/sollte)",
+     "answers": [
+      "should",
+      "must",
+      "has to",
+      "ought to",
+      "needs to"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "The plan would ___ to be too expensive. (scheinen)",
+     "answers": [
+      "appear",
+      "seem"
+     ]
+    },
+    {
+     "sentence": "This may, to some ___, explain the decline. (bis zu einem gewissen Grad)",
+     "answers": [
+      "extent",
+      "degree"
+     ]
+    },
+    {
+     "sentence": "The data ___ suggest a link, but they do not prove it. (tatsächlich, betont)",
+     "answers": [
+      "do",
+      "does"
+     ]
+    },
+    {
+     "sentence": "It is ___ that the reform will succeed. (unwahrscheinlich)",
+     "answers": [
+      "unlikely",
+      "improbable",
+      "doubtful"
+     ]
+    },
+    {
+     "sentence": "___ speaking, girls outperform boys in reading. (allgemein)",
+     "answers": [
+      "Generally",
+      "Broadly"
+     ]
+    },
+    {
+     "sentence": "There are ___ a number of reasons for this. (wohl, ein Wort)",
+     "answers": [
+      "arguably",
+      "probably",
+      "presumably",
+      "likely",
+      "perhaps",
+      "possibly"
+     ]
+    }
+   ]
+  ],
+  "schwer": [
+   [
+    {
+     "sentence": "Because the population grew rapidly, … → The rapid ___ (grow) of the population …",
+     "answers": [
+      "growth"
+     ]
+    },
+    {
+     "sentence": "The government failed to act. → The government's ___ (fail) to act …",
+     "answers": [
+      "failure"
+     ]
+    },
+    {
+     "sentence": "Scientists proved that … → Scientists provided ___ (prove) that …",
+     "answers": [
+      "proof"
+     ]
+    },
+    {
+     "sentence": "The climate is changing and this affects farming. → Climate change has an ___ on farming. (Nomen: Auswirkung)",
+     "answers": [
+      "impact",
+      "effect",
+      "influence"
+     ]
+    },
+    {
+     "sentence": "People are becoming aware. → There is growing ___ (aware) among people.",
+     "answers": [
+      "awareness"
+     ]
+    },
+    {
+     "sentence": "They removed the statue, which caused anger. → The ___ (remove) of the statue caused anger.",
+     "answers": [
+      "removal"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "The findings ___ further research. (verlangen, rechtfertigen; Verb mit w)",
+     "answers": [
+      "warrant"
+     ]
+    },
+    {
+     "sentence": "This ___ the question of who should pay. (aufwerfen)",
+     "answers": [
+      "raises"
+     ]
+    },
+    {
+     "sentence": "The policy has ___ rise to widespread criticism. (führen zu: give … to)",
+     "answers": [
+      "given"
+     ]
+    },
+    {
+     "sentence": "The report ___ light on the causes of the crisis. (Licht werfen)",
+     "answers": [
+      "sheds",
+      "throws"
+     ]
+    },
+    {
+     "sentence": "We must take these concerns into ___ . (berücksichtigen)",
+     "answers": [
+      "account",
+      "consideration"
+     ]
+    },
+    {
+     "sentence": "The author draws ___ to the plight of refugees. (Aufmerksamkeit)",
+     "answers": [
+      "attention"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "___ is little doubt that the climate is warming.",
+     "answers": [
+      "There"
+     ]
+    },
+    {
+     "sentence": "___ remains to be seen whether the measure will work.",
+     "answers": [
+      "It"
+     ]
+    },
+    {
+     "sentence": "It is generally ___ (accept) that smoking causes cancer.",
+     "answers": [
+      "accepted"
+     ]
+    },
+    {
+     "sentence": "The suspect is believed to ___ left the country.",
+     "answers": [
+      "have"
+     ]
+    },
+    {
+     "sentence": "The new law is expected ___ reduce crime.",
+     "answers": [
+      "to"
+     ]
+    },
+    {
+     "sentence": "___ is worth noting that the figures exclude children.",
+     "answers": [
+      "It"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "The results would seem ___ confirm the theory.",
+     "answers": [
+      "to"
+     ]
+    },
+    {
+     "sentence": "This is, in ___ respects, a remarkable achievement. (vielerlei)",
+     "answers": [
+      "many"
+     ]
+    },
+    {
+     "sentence": "The evidence points, if anything, in the ___ direction. (entgegengesetzt)",
+     "answers": [
+      "opposite"
+     ]
+    },
+    {
+     "sentence": "Such claims should be treated with ___. (Vorsicht)",
+     "answers": [
+      "caution",
+      "scepticism",
+      "skepticism",
+      "care"
+     ]
+    },
+    {
+     "sentence": "It is by no ___ certain that the trend will continue. (keineswegs)",
+     "answers": [
+      "means"
+     ]
+    },
+    {
+     "sentence": "The assumption is not ___ its problems. (nicht unproblematisch: not … its problems)",
+     "answers": [
+      "without"
+     ]
+    }
+   ]
+  ],
+  "profi": [
+   [
+    {
+     "sentence": "The city built more roads, but traffic did not fall. → The ___ (construct) of more roads did not lead to any ___ (reduce) in traffic.",
+     "blanks": [
+      [
+       "construction"
+      ],
+      [
+       "reduction"
+      ]
+     ]
+    },
+    {
+     "sentence": "People expect that the minister will resign soon. → The minister is expected ___ soon.",
+     "answers": [
+      "to resign"
+     ]
+    },
+    {
+     "sentence": "It ___ be argued that the benefits ___ (outweigh) the risks. (könnte wohl)",
+     "blanks": [
+      [
+       "could",
+       "might",
+       "may",
+       "can"
+      ],
+      [
+       "outweigh"
+      ]
+     ]
+    },
+    {
+     "sentence": "The ___ (introduce) of school uniforms has met with considerable ___ (resist).",
+     "blanks": [
+      [
+       "introduction"
+      ],
+      [
+       "resistance"
+      ]
+     ]
+    },
+    {
+     "sentence": "___ appears to be a link between poverty and health, ___ the exact nature of it is unclear.",
+     "blanks": [
+      [
+       "There"
+      ],
+      [
+       "although",
+       "though",
+       "but",
+       "even though"
+      ]
+     ]
+    },
+    {
+     "sentence": "They cannot agree, so talks have broken down. → Their ___ (able) to agree has led to the ___ (break down) of talks.",
+     "blanks": [
+      [
+       "inability"
+      ],
+      [
+       "breakdown"
+      ]
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "___ the report to be believed, the situation ___ (deteriorate) considerably since May. (förmliche Inversion)",
+     "blanks": [
+      [
+       "Were"
+      ],
+      [
+       "has deteriorated"
+      ]
+     ]
+    },
+    {
+     "sentence": "The study ___ (not / claim) to be exhaustive; ___ does it offer any solution.",
+     "blanks": [
+      [
+       "does not claim"
+      ],
+      [
+       "nor",
+       "neither"
+      ]
+     ]
+    },
+    {
+     "sentence": "Far from being ___ (resolve), the dispute shows every sign of ___ (intensify).",
+     "blanks": [
+      [
+       "resolved"
+      ],
+      [
+       "intensifying"
+      ]
+     ]
+    },
+    {
+     "sentence": "It is imperative that the findings ___ (make) public and that no names ___ (mention).",
+     "blanks": [
+      [
+       "be made",
+       "should be made"
+      ],
+      [
+       "be mentioned",
+       "should be mentioned"
+      ]
+     ]
+    },
+    {
+     "sentence": "Not until the ___ (publish) of the data did the scale of the problem become ___ (appear).",
+     "blanks": [
+      [
+       "publication"
+      ],
+      [
+       "apparent"
+      ]
+     ]
+    },
+    {
+     "sentence": "The measure, ___ well-intentioned, is likely to prove ___ (effect).",
+     "blanks": [
+      [
+       "however",
+       "though",
+       "although",
+       "while",
+       "albeit"
+      ],
+      [
+       "ineffective"
+      ]
+     ]
+    }
+   ]
+  ]
+ },
+ "exerciseTitles": {
+  "leicht": [
+   "Lateinische Verben statt Phrasal Verbs",
+   "Noch mehr förmliche Verben",
+   "Der förmliche Brief",
+   "Vorsichtig formulieren"
+  ],
+  "mittel": [
+   "Nominalisierung",
+   "Noch mehr Nomen",
+   "Unpersönlich schreiben",
+   "Hedging"
+  ],
+  "schwer": [
+   "Vom Satz zum Nomen",
+   "Feste Wendungen",
+   "Unpersönliche Konstruktionen",
+   "Nuancen"
+  ],
+  "profi": [
+   "Umbauen",
+   "Höchstes Register"
+  ]
+ },
+ "multipleChoice": [
+  {
+   "title": "Förmlich oder nicht?",
+   "items": [
+    {
+     "question": "Which verb is more formal than „find out“?",
+     "options": [
+      "ascertain",
+      "check out",
+      "figure out",
+      "dig up"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "Which sentence fits a formal essay?",
+     "options": [
+      "This doesn't solve the problem.",
+      "This does not solve the problem.",
+      "This won't sort it out."
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "Which phrase fits a formal letter?",
+     "options": [
+      "I wanna apply for …",
+      "I'm after …",
+      "I would like to apply for …"
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "Which word is too informal for an essay?",
+     "options": [
+      "loads of",
+      "numerous",
+      "a number of",
+      "considerable"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "„Lots of people think that …“ – more formally:",
+     "options": [
+      "Loads reckon that …",
+      "Everyone's saying that …",
+      "It is widely held that …"
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "Which closing is correct after „Dear Ms Grant“?",
+     "options": [
+      "Yours sincerely",
+      "Yours faithfully",
+      "See you soon"
+     ],
+     "correctIndex": 0
+    }
+   ]
+  },
+  {
+   "title": "Das förmliche Verb",
+   "items": [
+    {
+     "question": "„put off“ a meeting →",
+     "options": [
+      "cancel",
+      "postpone",
+      "prevent",
+      "continue"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "„go up“ (prices) →",
+     "options": [
+      "enlarge",
+      "raise",
+      "increase",
+      "lift"
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "„get rid of“ a tax →",
+     "options": [
+      "delete",
+      "dismiss",
+      "resign",
+      "abolish"
+     ],
+     "correctIndex": 3
+    },
+    {
+     "question": "„point out“ a mistake →",
+     "options": [
+      "appoint",
+      "indicate",
+      "pretend",
+      "excite"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "„turn down“ an offer →",
+     "options": [
+      "resist",
+      "object",
+      "reject",
+      "deny"
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "„make up“ 20 per cent →",
+     "options": [
+      "construct",
+      "consist",
+      "compose of",
+      "constitute"
+     ],
+     "correctIndex": 3
+    }
+   ]
+  },
+  {
+   "title": "Vorsichtig behaupten",
+   "items": [
+    {
+     "question": "Which sentence hedges the claim?",
+     "options": [
+      "Video games increase aggression.",
+      "Video games always increase aggression.",
+      "Video games may increase aggression."
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "„Arguably“ bedeutet …",
+     "options": [
+      "man könnte durchaus sagen",
+      "unbestreitbar",
+      "streitsüchtig"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "„This tends to happen.“ heißt:",
+     "options": [
+      "Das passiert immer.",
+      "Das passiert meist.",
+      "Das soll passieren."
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "Young people ___ to use their phones more.",
+     "options": [
+      "trend",
+      "tender",
+      "tend",
+      "use"
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "The results appear ___ the theory.",
+     "options": [
+      "supporting",
+      "that support",
+      "support",
+      "to support"
+     ],
+     "correctIndex": 3
+    },
+    {
+     "question": "Which is the most cautious statement?",
+     "options": [
+      "This proves a link.",
+      "This shows a clear link.",
+      "This might suggest a link."
+     ],
+     "correctIndex": 2
+    }
+   ]
+  },
+  {
+   "title": "Nominalstil und Unpersönliches",
+   "items": [
+    {
+     "question": "Which sentence uses a nominal style?",
+     "options": [
+      "The rejection of the plan caused protests.",
+      "People protested because they rejected the plan.",
+      "They rejected the plan, so people protested."
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "The noun from „to maintain“ is …",
+     "options": [
+      "maintenance",
+      "maintainance",
+      "maintention",
+      "maintainment"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "The noun from „to pronounce“ is …",
+     "options": [
+      "pronounciation",
+      "pronunciation",
+      "pronouncation",
+      "pronunce"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "___ is said that history repeats itself.",
+     "options": [
+      "There",
+      "This",
+      "What",
+      "It"
+     ],
+     "correctIndex": 3
+    },
+    {
+     "question": "___ has been a dramatic increase in cyber crime.",
+     "options": [
+      "There",
+      "It",
+      "Here",
+      "One"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "Smoking is thought ___ many diseases.",
+     "options": [
+      "that causes",
+      "to cause",
+      "causing",
+      "cause"
+     ],
+     "correctIndex": 1
+    }
+   ]
+  }
+ ],
+ "more": [
+  {
+   "format": "spot",
+   "title": "Fehler finden",
+   "subtitle": "Zu locker oder falsch",
+   "instruction": "Tippe das falsche Wort an und schreibe die Korrektur daneben.",
+   "items": [
+    {
+     "sentence": "Schools should fix this problem without delay.",
+     "wrong": 2,
+     "answers": [
+      "address",
+      "tackle",
+      "resolve",
+      "solve"
+     ]
+    },
+    {
+     "sentence": "The results were kind of surprising.",
+     "wrong": [
+      3,
+      4
+     ],
+     "answers": [
+      "somewhat",
+      "rather",
+      "quite"
+     ]
+    },
+    {
+     "sentence": "Loads of studies support this view.",
+     "wrong": [
+      0,
+      1
+     ],
+     "answers": [
+      "Numerous",
+      "Many",
+      "A large number of",
+      "A great many"
+     ]
+    },
+    {
+     "sentence": "Air pollution is a huge deal in our cities.",
+     "wrong": [
+      4,
+      5
+     ],
+     "answers": [
+      "serious problem",
+      "major problem",
+      "serious issue",
+      "major issue"
+     ]
+    },
+    {
+     "sentence": "The number of users has went up sharply.",
+     "wrong": [
+      5,
+      6
+     ],
+     "answers": [
+      "risen",
+      "increased",
+      "gone up"
+     ]
+    },
+    {
+     "sentence": "There is a growing aware of the issue.",
+     "wrong": 4,
+     "answers": [
+      "awareness"
+     ]
+    },
+    {
+     "sentence": "The research suggest that sleep matters.",
+     "wrong": 2,
+     "answers": [
+      "suggests",
+      "indicates"
+     ]
+    }
+   ]
+  },
+  {
+   "format": "free",
+   "title": "Umformen",
+   "subtitle": "Vom Verb zum Nomen",
+   "instruction": "Forme den Satz in den Nominalstil um. Die Wörter in Klammern zeigen den Anfang.",
+   "items": [
+    {
+     "task": "Nominalstil: They criticised the plan strongly. (There was …)",
+     "answers": [
+      "There was strong criticism of the plan."
+     ]
+    },
+    {
+     "task": "Nominalstil: Sales declined sharply. (There was …)",
+     "answers": [
+      "There was a sharp decline in sales.",
+      "There was a sharp fall in sales.",
+      "There was a sharp drop in sales.",
+      "There was a sharp decline in the sales."
+     ]
+    },
+    {
+     "task": "Nominalstil: Unemployment rose slightly. (There was …)",
+     "answers": [
+      "There was a slight rise in unemployment.",
+      "There was a slight increase in unemployment."
+     ]
+    },
+    {
+     "task": "Nominalstil: They arrived late, which caused chaos. (Their late …)",
+     "answers": [
+      "Their late arrival caused chaos."
+     ]
+    },
+    {
+     "task": "Nominalstil: Prices rose fast, which hit families. (The rapid …)",
+     "answers": [
+      "The rapid rise in prices hit families.",
+      "The rapid increase in prices hit families."
+     ]
+    }
+   ]
+  },
+  {
+   "format": "free",
+   "title": "Umformen",
+   "subtitle": "Unpersönlich",
+   "instruction": "Beginne mit dem Wort in Klammern und schreibe den ganzen Satz um.",
+   "items": [
+    {
+     "task": "Passiv mit It: People say that he is rich (It …)",
+     "answers": [
+      "It is said that he is rich."
+     ]
+    },
+    {
+     "task": "Passiv mit Person: People say that he is rich (He …)",
+     "answers": [
+      "He is said to be rich."
+     ]
+    },
+    {
+     "task": "Passiv mit It: Experts believe the ice is melting (It …)",
+     "answers": [
+      "It is believed that the ice is melting.",
+      "It is believed by experts that the ice is melting."
+     ]
+    },
+    {
+     "task": "seem: I think the plan is flawed (The plan …)",
+     "answers": [
+      "The plan seems to be flawed.",
+      "The plan appears to be flawed.",
+      "The plan seems flawed.",
+      "The plan appears flawed."
+     ]
+    },
+    {
+     "task": "tend: Boys usually read less (Boys …)",
+     "answers": [
+      "Boys tend to read less."
+     ]
+    },
+    {
+     "task": "There: Many people agree on this (There …)",
+     "answers": [
+      "There is wide agreement on this.",
+      "There is widespread agreement on this.",
+      "There is broad agreement on this.",
+      "There is general agreement on this."
+     ]
+    }
+   ]
+  },
+  {
+   "format": "free",
+   "title": "Übersetzen",
+   "subtitle": "Sachlich auf Englisch",
+   "instruction": "Übersetze förmlich ins Englische.",
+   "items": [
+    {
+     "task": "Es wird oft behauptet, dass Noten ungerecht sind.",
+     "answers": [
+      "It is often claimed that marks are unfair.",
+      "It is often argued that marks are unfair.",
+      "It is often claimed that grades are unfair.",
+      "It is often argued that grades are unfair.",
+      "It is often said that marks are unfair.",
+      "It is often said that grades are unfair."
+     ]
+    },
+    {
+     "task": "Es gibt wenig Zweifel daran.",
+     "answers": [
+      "There is little doubt about it.",
+      "There is little doubt about this.",
+      "There is little doubt about that."
+     ]
+    },
+    {
+     "task": "Dies scheint zu stimmen.",
+     "answers": [
+      "This seems to be true.",
+      "This appears to be true.",
+      "This seems to be correct.",
+      "This appears to be correct.",
+      "This would seem to be true."
+     ]
+    },
+    {
+     "task": "Man könnte argumentieren, dass das zu teuer ist.",
+     "answers": [
+      "It could be argued that this is too expensive.",
+      "It might be argued that this is too expensive.",
+      "It could be argued that it is too expensive.",
+      "It might be argued that it is too expensive.",
+      "One could argue that this is too expensive.",
+      "One could argue that it is too expensive.",
+      "One might argue that this is too expensive."
+     ]
+    },
+    {
+     "task": "Weitere Forschung ist nötig.",
+     "answers": [
+      "Further research is needed.",
+      "Further research is required.",
+      "Further research is necessary.",
+      "More research is needed.",
+      "More research is required."
+     ]
+    }
+   ]
+  },
+  {
+   "format": "match",
+   "title": "Satzhälften verbinden",
+   "subtitle": "Locker und förmlich",
+   "instruction": "Verbinde die Satzanfänge mit dem passenden Ende.",
+   "pairs": [
+    {
+     "left": "find out",
+     "right": "ascertain"
+    },
+    {
+     "left": "put off",
+     "right": "postpone"
+    },
+    {
+     "left": "get rid of",
+     "right": "eliminate"
+    },
+    {
+     "left": "look into",
+     "right": "investigate"
+    },
+    {
+     "left": "bring up",
+     "right": "raise"
+    },
+    {
+     "left": "carry on",
+     "right": "continue"
+    },
+    {
+     "left": "use up",
+     "right": "exhaust"
+    }
+   ]
+  },
+  {
+   "format": "match",
+   "title": "Satzhälften verbinden",
+   "subtitle": "Verb und Nomen",
+   "instruction": "Verbinde die Satzanfänge mit dem passenden Ende.",
+   "pairs": [
+    {
+     "left": "to maintain",
+     "right": "maintenance"
+    },
+    {
+     "left": "to assume",
+     "right": "assumption"
+    },
+    {
+     "left": "to persist",
+     "right": "persistence"
+    },
+    {
+     "left": "to approve",
+     "right": "approval"
+    },
+    {
+     "left": "to emit",
+     "right": "emission"
+    },
+    {
+     "left": "to acquire",
+     "right": "acquisition"
+    },
+    {
+     "left": "to deny",
+     "right": "denial"
+    }
+   ]
+  },
+  {
+   "format": "order",
+   "title": "Sätze bauen",
+   "subtitle": "Förmliche Sätze",
+   "instruction": "Bring die Wörter in die richtige Reihenfolge.",
+   "items": [
+    "It is widely believed that the economy will recover.",
+    "There appears to be no simple solution.",
+    "The results should be interpreted with caution.",
+    "It could be argued that the law is outdated.",
+    "Little evidence has been found to support this claim.",
+    "The number of applicants is likely to increase."
+   ]
+  },
+  {
+   "format": "sort",
+   "title": "Zuordnen",
+   "subtitle": "Welches Register?",
+   "instruction": "Passt das ins förmliche Essay oder ist es zu locker?",
+   "categories": [
+    "förmlich",
+    "zu locker"
+   ],
+   "items": [
+    {
+     "text": "a considerable number",
+     "cat": 0
+    },
+    {
+     "text": "nevertheless",
+     "cat": 0
+    },
+    {
+     "text": "to obtain",
+     "cat": 0
+    },
+    {
+     "text": "children",
+     "cat": 0
+    },
+    {
+     "text": "it would appear that",
+     "cat": 0
+    },
+    {
+     "text": "loads of",
+     "cat": 1
+    },
+    {
+     "text": "anyway",
+     "cat": 1
+    },
+    {
+     "text": "to get",
+     "cat": 1
+    },
+    {
+     "text": "kids",
+     "cat": 1
+    },
+    {
+     "text": "you can't deny",
+     "cat": 1
+    }
+   ]
+  },
+  {
+   "format": "sort",
+   "title": "Zuordnen",
+   "subtitle": "Welches Mittel?",
+   "instruction": "Ordne jedes Beispiel dem Stilmittel zu.",
+   "categories": [
+    "Hedging",
+    "Nominalisierung",
+    "unpersönlich"
+   ],
+   "items": [
+    {
+     "text": "This may well be true.",
+     "cat": 0
+    },
+    {
+     "text": "Numbers tend to fall.",
+     "cat": 0
+    },
+    {
+     "text": "It is arguably unfair.",
+     "cat": 0
+    },
+    {
+     "text": "the destruction of habitats",
+     "cat": 1
+    },
+    {
+     "text": "a rise in crime",
+     "cat": 1
+    },
+    {
+     "text": "the failure to act",
+     "cat": 1
+    },
+    {
+     "text": "It is said that …",
+     "cat": 2
+    },
+    {
+     "text": "There is reason to think …",
+     "cat": 2
+    },
+    {
+     "text": "One might object that …",
+     "cat": 2
+    }
+   ]
+  }
+ ]
+}

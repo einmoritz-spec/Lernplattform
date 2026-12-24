@@ -7,7 +7,7 @@
   "leicht": [
    {
     "title": "Homework Trouble",
-    "text": "I have to ___ (make/do) my homework, but I ___ (make/do) a mistake. Can you ___ (lend/borrow) me your rubber? I'll ___ (say/tell) you a secret if you help me.",
+    "text": "Yesterday I had to ___ (make/do) my homework, and I ___ (make/do) a big mistake. 'Can you ___ (lend/borrow) me your rubber?' I asked Mia. 'I'll ___ (say/tell) you a secret if you help me.'",
     "blanks": [
      [
       "do"
@@ -20,6 +20,47 @@
      ],
      [
       "tell"
+     ]
+    ]
+   },
+   {
+    "title": "Saturday Morning",
+    "text": "On Saturdays I help at home. First I ___ (make/do) my bed. Then Dad and I ___ (make/do) the shopping. In the afternoon I ___ (make/do) a cake with my sister. She always ___ (say/tell) me that I ___ (make/do) too much noise!",
+    "blanks": [
+     [
+      "make"
+     ],
+     [
+      "do"
+     ],
+     [
+      "make",
+      "bake"
+     ],
+     [
+      "tells"
+     ],
+     [
+      "make"
+     ]
+    ]
+   },
+   {
+    "title": "The Lost Key",
+    "text": "'I can't get in,' Sam ___ (say/tell). 'Can you ___ (lend/borrow) me your phone? I have to ___ (make/do) a call.' Sam's mum answered and ___ (say/tell) him to wait at the neighbours' house.",
+    "blanks": [
+     [
+      "says",
+      "said"
+     ],
+     [
+      "lend"
+     ],
+     [
+      "make"
+     ],
+     [
+      "told"
      ]
     ]
    }
@@ -42,7 +83,51 @@
       "bring"
      ],
      [
-      "said"
+      "said",
+      "says"
+     ]
+    ]
+   },
+   {
+    "title": "Camping",
+    "text": "Last August we went camping. We ___ (lend/borrow) a big tent from our uncle. He ___ (teach/learn) us how to put it up. At night we lay in our sleeping bags and ___ (hear/listen) to the rain. Suddenly we ___ (hear/listen) something scratching outside. My sister switched on her torch and ___ (look/see) out. It was only a hedgehog!",
+    "blanks": [
+     [
+      "borrowed"
+     ],
+     [
+      "taught"
+     ],
+     [
+      "listened"
+     ],
+     [
+      "heard"
+     ],
+     [
+      "looked"
+     ]
+    ]
+   },
+   {
+    "title": "A Note for the Babysitter",
+    "text": "Dear Jo, please ___ (remember/remind) Max to brush his teeth. He can ___ (watch/see) one cartoon, but no more. If he asks you to ___ (say/tell) him a story, choose a short one. Don't let him ___ (make/do) a mess in the kitchen. When you go, please ___ (bring/take) the spare key with you and give it to the neighbours.",
+    "blanks": [
+     [
+      "remind"
+     ],
+     [
+      "watch"
+     ],
+     [
+      "tell",
+      "read"
+     ],
+     [
+      "make"
+     ],
+     [
+      "take"
      ]
     ]
    }
@@ -70,6 +155,87 @@
      ],
      [
       "listened"
+     ]
+    ]
+   },
+   {
+    "title": "The School Play",
+    "text": "Our drama teacher ___ (teach/learn) us that good actors ___ (hear/listen) to each other. On the big night, I was so nervous that I couldn't ___ (remember/remind) my first line. Luckily, Priya, who was standing next to me, ___ (say/tell) it very quietly. When the curtain fell, the audience ___ (rise/raise) to their feet.",
+    "blanks": [
+     [
+      "taught",
+      "teaches"
+     ],
+     [
+      "listen"
+     ],
+     [
+      "remember"
+     ],
+     [
+      "said",
+      "whispered"
+     ],
+     [
+      "rose"
+     ]
+    ]
+   },
+   {
+    "title": "A Neighbourly Problem",
+    "text": "Mr Green often ___ (lend/borrow) things from us and forgets to ___ (bring/take) them back. Last week he asked if we could ___ (lend/borrow) him our ladder. Mum ___ (say/tell) yes, but this time she ___ (make/do) a note on the calendar to ___ (remember/remind) herself.",
+    "blanks": [
+     [
+      "borrows"
+     ],
+     [
+      "bring"
+     ],
+     [
+      "lend"
+     ],
+     [
+      "said"
+     ],
+     [
+      "made"
+     ],
+     [
+      "remind"
+     ]
+    ]
+   }
+  ],
+  "profi": [
+   {
+    "title": "An Exchange Student",
+    "text": "When Lucía came to stay with us, I thought I would have to ___ (teach/learn) her everything about Britain. In fact, I ___ (learn/teach) a lot from her. She ___ (say/tell) me about festivals in her town and showed me how to ___ (make/do) a proper tortilla. In return, I ___ (lend/borrow) her my old bike so that we could explore. We didn't ___ (watch/see) much television. Instead we sat in the garden, ___ (listen/hear) to music and talked. I still ___ (remember/remind) the day she left.",
+    "blanks": [
+     [
+      "teach"
+     ],
+     [
+      "learnt",
+      "learned"
+     ],
+     [
+      "told"
+     ],
+     [
+      "make",
+      "cook"
+     ],
+     [
+      "lent"
+     ],
+     [
+      "watch"
+     ],
+     [
+      "listened"
+     ],
+     [
+      "remember"
      ]
     ]
    }
@@ -103,7 +269,7 @@
      ]
     },
     {
-     "sentence": "We ___ a mistake in the report. (make/do)",
+     "sentence": "Last week we ___ a mistake in our report. (make/do)",
      "answers": [
       "made"
      ]
@@ -146,18 +312,97 @@
       "do"
      ]
     }
+   ],
+   [
+    {
+     "sentence": "Let's ___ a cake for Dad's birthday. (make/do)",
+     "answers": [
+      "make",
+      "bake"
+     ]
+    },
+    {
+     "sentence": "I usually ___ my homework after lunch. (make/do)",
+     "answers": [
+      "do"
+     ]
+    },
+    {
+     "sentence": "My brother ___ the washing-up on Sundays. (make/do)",
+     "answers": [
+      "does"
+     ]
+    },
+    {
+     "sentence": "Can I ___ a phone call? (make/do)",
+     "answers": [
+      "make"
+     ]
+    },
+    {
+     "sentence": "We ___ a lot of sport at our school. (make/do)",
+     "answers": [
+      "do",
+      "did"
+     ]
+    },
+    {
+     "sentence": "Just ___ your best! (make/do)",
+     "answers": [
+      "do"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "Please ___ hello to your parents from me. (say/tell)",
+     "answers": [
+      "say"
+     ]
+    },
+    {
+     "sentence": "Can you ___ me your name, please? (say/tell)",
+     "answers": [
+      "tell"
+     ]
+    },
+    {
+     "sentence": "Grandpa often ___ us stories about his school days. (say/tell)",
+     "answers": [
+      "tells",
+      "told"
+     ]
+    },
+    {
+     "sentence": "You should always ___ sorry if you hurt somebody. (say/tell)",
+     "answers": [
+      "say"
+     ]
+    },
+    {
+     "sentence": "Don't ___ lies! (say/tell)",
+     "answers": [
+      "tell"
+     ]
+    },
+    {
+     "sentence": "How do you ___ 'Eichhörnchen' in English? (say/tell)",
+     "answers": [
+      "say"
+     ]
+    }
    ]
   ],
   "mittel": [
    [
     {
-     "sentence": "Could you ___ me your bike for an hour?",
+     "sentence": "Could you ___ me your bike for an hour? (lend/borrow)",
      "answers": [
       "lend"
      ]
     },
     {
-     "sentence": "Can I ___ your bike for an hour?",
+     "sentence": "Can I ___ your skateboard for a while? (lend/borrow)",
      "answers": [
       "borrow"
      ]
@@ -175,20 +420,19 @@
      ]
     },
     {
-     "sentence": "He ___ me his umbrella so I wouldn't get wet.",
+     "sentence": "It was raining, so he ___ me his umbrella. (lend/borrow)",
      "answers": [
       "lent"
      ]
     },
     {
-     "sentence": "I ___ a strange smell, but I ignored it. (unbewusst)",
+     "sentence": "Uncle Ray ___ us a funny story about his dog. (say/tell)",
      "answers": [
-      "smelled",
-      "smelt"
+      "told"
      ]
     },
     {
-     "sentence": "___ closely — can you see the difference? (bewusst)",
+     "sentence": "___ closely. Can you see the difference? (look/see)",
      "answers": [
       "Look"
      ]
@@ -196,46 +440,124 @@
    ],
    [
     {
-     "sentence": "She ___ him how to cook. (bringt es ihm bei)",
+     "sentence": "We ___ a lot about volcanoes in Geography last week. (learn/teach)",
      "answers": [
-      "taught"
+      "learnt",
+      "learned"
      ]
     },
     {
-     "sentence": "Can I ___ your bike this afternoon?",
+     "sentence": "Can you ___ me what this word means? (say/tell)",
      "answers": [
-      "borrow"
+      "tell"
      ]
     },
     {
-     "sentence": "I ___ something burning, but didn't check. (unbewusst)",
+     "sentence": "Please ___ these empty bottles back to the shop. (bring/take)",
      "answers": [
-      "smelled",
-      "smelt"
+      "take"
      ]
     },
     {
-     "sentence": "___ carefully at the map before we leave. (bewusst)",
+     "sentence": "___ carefully at the map before we leave. (look/see)",
      "answers": [
       "Look"
      ]
     },
     {
-     "sentence": "He ___ his son to ride a bike. (bringt es ihm bei)",
+     "sentence": "Sorry, what did you ___? The music is too loud. (say/tell)",
      "answers": [
-      "taught"
+      "say"
      ]
     },
     {
-     "sentence": "Could you ___ me some money until Friday?",
+     "sentence": "Could you ___ me some money until Friday? (lend/borrow)",
      "answers": [
       "lend"
      ]
     },
     {
-     "sentence": "Can I ___ your notes for the exam?",
+     "sentence": "Can I ___ your calculator for the maths test? (lend/borrow)",
      "answers": [
       "borrow"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "I've forgotten my pencil case. Can I ___ a pen from you? (lend/borrow)",
+     "answers": [
+      "borrow"
+     ]
+    },
+    {
+     "sentence": "My cousin never ___ anybody her headphones. (lend/borrow)",
+     "answers": [
+      "lends",
+      "lent"
+     ]
+    },
+    {
+     "sentence": "Don't forget to ___ your library books back to the library. (bring/take)",
+     "answers": [
+      "take"
+     ]
+    },
+    {
+     "sentence": "I'm thirsty. Could you ___ me a glass of water? (bring/take)",
+     "answers": [
+      "bring",
+      "get"
+     ]
+    },
+    {
+     "sentence": "We ___ a tent from our neighbours last summer. (lend/borrow)",
+     "answers": [
+      "borrowed"
+     ]
+    },
+    {
+     "sentence": "It might rain, so ___ an umbrella with you. (bring/take)",
+     "answers": [
+      "take"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "Shall we ___ TV or play a game? (watch/see)",
+     "answers": [
+      "watch"
+     ]
+    },
+    {
+     "sentence": "Can you ___ that bird on the roof? (look/see)",
+     "answers": [
+      "see"
+     ]
+    },
+    {
+     "sentence": "Please ___ at the board now. (look/see)",
+     "answers": [
+      "look"
+     ]
+    },
+    {
+     "sentence": "___ to me! This is important. (hear/listen)",
+     "answers": [
+      "Listen"
+     ]
+    },
+    {
+     "sentence": "I'm sorry, I can't ___ you. The line is very bad. (hear/listen)",
+     "answers": [
+      "hear"
+     ]
+    },
+    {
+     "sentence": "We stood at the window and ___ the snow fall for an hour. (watch/look)",
+     "answers": [
+      "watched"
      ]
     }
    ]
@@ -256,32 +578,31 @@
      ]
     },
     {
-     "sentence": "___ at this photo — isn't it beautiful? (bewusst hinsehen)",
+     "sentence": "___ at this photo. Isn't it beautiful? (look/see)",
      "answers": [
-      "look"
+      "Look"
      ]
     },
     {
-     "sentence": "I ___ someone knock on the door, but I didn't answer. (unbewusst)",
+     "sentence": "We ___ to the radio while we were cooking. (hear/listen)",
      "answers": [
-      "heard"
+      "listened"
      ]
     },
     {
-     "sentence": "She ___ her little brother to read. (bringt es ihm bei)",
+     "sentence": "My big sister ___ me to read before I started school. (learn/teach)",
      "answers": [
       "taught"
      ]
     },
     {
-     "sentence": "We ___ an interesting documentary yesterday.",
+     "sentence": "Don't ___ so much noise. The baby is asleep! (make/do)",
      "answers": [
-      "watched",
-      "saw"
+      "make"
      ]
     },
     {
-     "sentence": "I ___ my name being called, but I wasn't sure.",
+     "sentence": "I suddenly ___ somebody calling my name. (hear/listen)",
      "answers": [
       "heard"
      ]
@@ -289,46 +610,123 @@
    ],
    [
     {
-     "sentence": "She ___ her sister French. (bringt es ihr bei)",
+     "sentence": "Grandma ___ me that she had once met the Queen. (say/tell)",
+     "answers": [
+      "told"
+     ]
+    },
+    {
+     "sentence": "Who ___ you to ride a horse like that? (learn/teach)",
      "answers": [
       "taught"
      ]
     },
     {
-     "sentence": "He ___ a strange noise in the night.",
-     "answers": [
-      "heard"
-     ]
-    },
-    {
-     "sentence": "We ___ a great match at the stadium.",
+     "sentence": "We ___ a great match on TV last night. (watch/look)",
      "answers": [
       "watched",
       "saw"
      ]
     },
     {
-     "sentence": "I ___ footsteps behind me, but didn't turn around.",
+     "sentence": "Excuse me, can you ___ me the way to the museum? (say/tell)",
      "answers": [
-      "heard"
+      "tell",
+      "show"
      ]
     },
     {
-     "sentence": "Please ___ these letters to the office. (take/bring)",
+     "sentence": "I'm going to the office, so I can ___ these letters with me. (take/bring)",
      "answers": [
       "take"
      ]
     },
     {
-     "sentence": "He ___ his brother to swim. (bringt es ihm bei)",
+     "sentence": "Could I ___ your dictionary for a minute? (lend/borrow)",
+     "answers": [
+      "borrow"
+     ]
+    },
+    {
+     "sentence": "Please ___ me to feed the fish before we leave. (remember/remind)",
+     "answers": [
+      "remind"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "Our coach ___ us a new trick yesterday. (learn/teach)",
      "answers": [
       "taught"
      ]
     },
     {
-     "sentence": "She ___ a knock at the door.",
+     "sentence": "I ___ my sister ten pounds, and she still hasn't paid me back. (lend/borrow)",
      "answers": [
-      "heard"
+      "lent"
+     ]
+    },
+    {
+     "sentence": "He ___ nothing all evening. (say/tell)",
+     "answers": [
+      "said"
+     ]
+    },
+    {
+     "sentence": "Ben proudly ___ his whole class about the trip. (say/tell)",
+     "answers": [
+      "told"
+     ]
+    },
+    {
+     "sentence": "Dad ___ me a T-shirt back from his trip to Japan. (bring/take)",
+     "answers": [
+      "brought"
+     ]
+    },
+    {
+     "sentence": "We ___ a lot of mistakes in that game. (make/do)",
+     "answers": [
+      "made"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "Do you ___ our first day at this school? (remember/remind)",
+     "answers": [
+      "remember"
+     ]
+    },
+    {
+     "sentence": "This song always ___ me of our holiday. (remember/remind)",
+     "answers": [
+      "reminds"
+     ]
+    },
+    {
+     "sentence": "The sun ___ in the east. (raise/rise)",
+     "answers": [
+      "rises"
+     ]
+    },
+    {
+     "sentence": "If you have a question, please ___ your hand. (raise/rise)",
+     "answers": [
+      "raise"
+     ]
+    },
+    {
+     "sentence": "I can't ___ where I put my keys. (remember/remind)",
+     "answers": [
+      "remember"
+     ]
+    },
+    {
+     "sentence": "Prices ___ again last month. (raise/rise)",
+     "answers": [
+      "rose"
      ]
     }
    ]
@@ -343,13 +741,18 @@
      ]
     },
     {
-     "sentence": "Can I ___ your notes? I'll give them back tomorrow.",
-     "answers": [
-      "borrow"
+     "sentence": "The bank wouldn't ___ him the money, so he had to ___ it from his aunt. (lend / borrow)",
+     "blanks": [
+      [
+       "lend"
+      ],
+      [
+       "borrow"
+      ]
      ]
     },
     {
-     "sentence": "Don't forget to ___ your swimming things when you come to my house.",
+     "sentence": "I haven't got any games here, so please ___ some when you come to my house. (take/bring)",
      "answers": [
       "bring"
      ]
@@ -374,7 +777,7 @@
      ]
     },
     {
-     "sentence": "We ___ the dishes and then ___ a cup of tea. (do / make)",
+     "sentence": "After dinner last night we ___ the dishes and then ___ some plans for the weekend. (do / make)",
      "blanks": [
       [
        "did"
@@ -384,7 +787,102 @@
       ]
      ]
     }
+   ],
+   [
+    {
+     "sentence": "Can you ___ me how to ___ this dish? My guests arrive at seven. (say/tell – make/do)",
+     "blanks": [
+      [
+       "tell"
+      ],
+      [
+       "make",
+       "cook"
+      ]
+     ]
+    },
+    {
+     "sentence": "If you ___ me your notes, I'll ___ them back on Monday. (lend/borrow – bring/take)",
+     "blanks": [
+      [
+       "lend"
+      ],
+      [
+       "bring",
+       "take"
+      ]
+     ]
+    },
+    {
+     "sentence": "He ___ he was sorry, but he didn't ___ us why he was late. (say/tell)",
+     "blanks": [
+      [
+       "said"
+      ],
+      [
+       "tell"
+      ]
+     ]
+    },
+    {
+     "sentence": "I was ___ TV when I suddenly ___ a crash in the kitchen. (watch/look – hear/listen)",
+     "blanks": [
+      [
+       "watching"
+      ],
+      [
+       "heard"
+      ]
+     ]
+    },
+    {
+     "sentence": "My aunt ___ me to swim, and I ___ very quickly. (teach/learn)",
+     "blanks": [
+      [
+       "taught"
+      ],
+      [
+       "learnt",
+       "learned"
+      ]
+     ]
+    },
+    {
+     "sentence": "___ me to ___ my camera with me when I leave. (remember/remind – bring/take)",
+     "blanks": [
+      [
+       "Remind"
+      ],
+      [
+       "take"
+      ]
+     ]
+    }
    ]
+  ]
+ },
+ "exerciseTitles": {
+  "leicht": [
+   "",
+   "",
+   "make oder do?",
+   "say oder tell?"
+  ],
+  "mittel": [
+   "",
+   "",
+   "lend, borrow, bring, take",
+   "see, look, watch, hear, listen"
+  ],
+  "schwer": [
+   "",
+   "",
+   "Verben in der Vergangenheit",
+   "remember oder remind? raise oder rise?"
+  ],
+  "profi": [
+   "",
+   "Zwei Verben, eine Entscheidung"
   ]
  },
  "multipleChoice": [
@@ -392,44 +890,49 @@
    "title": "Runde 1",
    "items": [
     {
-     "question": "I have to ___ my homework.",
+     "question": "Our teacher says we have to ___ this exercise again.",
      "options": [
       "make",
-      "do"
+      "do",
+      "take"
      ],
      "correctIndex": 1
     },
     {
-     "question": "She always ___ mistakes.",
+     "question": "Please try not to ___ so many mistakes this time.",
      "options": [
-      "makes",
-      "does"
+      "do",
+      "take",
+      "make"
      ],
-     "correctIndex": 0
+     "correctIndex": 2
     },
     {
-     "question": "Can you ___ me the truth?",
+     "question": "Nobody will ___ us why the pool is closed.",
      "options": [
+      "tell",
       "say",
-      "tell"
-     ],
-     "correctIndex": 1
-    },
-    {
-     "question": "Could you ___ me your pen?",
-     "options": [
-      "lend",
-      "borrow"
+      "speak"
      ],
      "correctIndex": 0
     },
     {
-     "question": "My sister ___ me how to swim.",
+     "question": "If you like, I can ___ you my bike for the weekend.",
      "options": [
-      "learned",
+      "borrow",
+      "lend",
+      "lean"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "Who ___ you to play chess?",
+     "options": [
+      "learnt",
+      "explained",
       "taught"
      ],
-     "correctIndex": 1
+     "correctIndex": 2
     }
    ]
   },
@@ -437,36 +940,185 @@
    "title": "Runde 2",
    "items": [
     {
-     "question": "Can I ___ your notes?",
+     "question": "You can ___ three books from the school library at a time.",
      "options": [
+      "borrow",
       "lend",
-      "borrow"
-     ],
-     "correctIndex": 1
-    },
-    {
-     "question": "We need to ___ a decision.",
-     "options": [
-      "make",
-      "do"
+      "land"
      ],
      "correctIndex": 0
     },
     {
-     "question": "He always ___ his best.",
+     "question": "It's hard to ___ a decision when both jackets are nice.",
      "options": [
-      "makes",
-      "does"
+      "do",
+      "make",
+      "find out"
      ],
      "correctIndex": 1
     },
     {
-     "question": "She ___ her sister to cook.",
+     "question": "Don't worry about the result. Just ___ your best.",
      "options": [
-      "learned",
-      "taught"
+      "make",
+      "give out",
+      "do"
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "In this club we ___ children how to stay safe in the water.",
+     "options": [
+      "teach",
+      "learn",
+      "study"
+     ],
+     "correctIndex": 0
+    }
+   ]
+  },
+  {
+   "title": "Runde 3",
+   "items": [
+    {
+     "question": "Could you ___ the dog for a walk, please?",
+     "options": [
+      "bring",
+      "take",
+      "carry out"
      ],
      "correctIndex": 1
+    },
+    {
+     "question": "When you come to our party, can you ___ some crisps?",
+     "options": [
+      "take",
+      "fetch away",
+      "bring"
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "I love to ___ to the birds in the morning.",
+     "options": [
+      "listen",
+      "hear",
+      "overhear"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "Did you ___ that strange noise?",
+     "options": [
+      "listen",
+      "hear",
+      "sound"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "___ at these old shoes. They're full of holes!",
+     "options": [
+      "See",
+      "Watch out",
+      "Look"
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "We stayed up to ___ the football final on TV.",
+     "options": [
+      "watch",
+      "look",
+      "view at"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "Please ___ me to buy some stamps.",
+     "options": [
+      "remember",
+      "remind",
+      "recall"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "I'll always ___ my first day at the seaside.",
+     "options": [
+      "remind",
+      "memory",
+      "remember"
+     ],
+     "correctIndex": 2
+    }
+   ]
+  },
+  {
+   "title": "Runde 4",
+   "items": [
+    {
+     "question": "He didn't ___ a word during the whole journey.",
+     "options": [
+      "say",
+      "tell",
+      "talk"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "Can you ___ the time yet, Lily?",
+     "options": [
+      "say",
+      "tell",
+      "speak"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "My brother never ___ any housework.",
+     "options": [
+      "makes",
+      "takes",
+      "does"
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "The workers want their boss to ___ their pay.",
+     "options": [
+      "raise",
+      "rise",
+      "arise"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "The river began to ___ after three days of rain.",
+     "options": [
+      "raise",
+      "rise",
+      "lift"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "Would you like to ___ friends with our new classmate?",
+     "options": [
+      "do",
+      "find out",
+      "make"
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "Can I ___ your sharpener for a second?",
+     "options": [
+      "borrow",
+      "lend",
+      "rent out"
+     ],
+     "correctIndex": 0
     }
    ]
   }
@@ -679,7 +1331,7 @@
    "instruction": "Tippe das falsche Wort an und schreibe die Korrektur daneben.",
    "items": [
     {
-     "sentence": "Can you lend some money from me?",
+     "sentence": "Can I lend some money from you?",
      "wrong": 2,
      "answers": [
       "borrow"
@@ -693,10 +1345,11 @@
      ]
     },
     {
-     "sentence": "She learned me how to knit.",
-     "wrong": 1,
+     "sentence": "I'm going to do a cake for Mum.",
+     "wrong": 3,
      "answers": [
-      "taught"
+      "make",
+      "bake"
      ]
     },
     {
@@ -731,11 +1384,158 @@
    "subtitle": "Sätze mit verwechselten Verben",
    "instruction": "Bring die Wörter in die richtige Reihenfolge.",
    "items": [
-    "could you lend me your pen for a moment",
-    "she borrowed a book from the library",
-    "i usually take the bus to school",
-    "please bring me a glass of water",
-    "he taught himself how to cook"
+    "Could you lend me your dictionary for a moment?",
+    "She borrowed a comic from the library.",
+    "I usually take the bus to school.",
+    "Please bring me a glass of water.",
+    "He taught himself how to cook."
+   ]
+  },
+  {
+   "format": "free",
+   "title": "Übersetzen",
+   "subtitle": "Deutsch → Englisch",
+   "instruction": "Übersetze den Satz ins Englische.",
+   "items": [
+    {
+     "task": "Kannst du mir deinen Stift leihen?",
+     "answers": [
+      "Can you lend me your pen?",
+      "Could you lend me your pen?",
+      "Will you lend me your pen?",
+      "Can I borrow your pen?",
+      "Could I borrow your pen?",
+      "May I borrow your pen?"
+     ]
+    },
+    {
+     "task": "Ich muss meine Hausaufgaben machen.",
+     "answers": [
+      "I have to do my homework.",
+      "I must do my homework.",
+      "I have got to do my homework.",
+      "I've got to do my homework.",
+      "I need to do my homework."
+     ]
+    },
+    {
+     "task": "Sie hat mir die Wahrheit gesagt.",
+     "answers": [
+      "She told me the truth.",
+      "She has told me the truth."
+     ]
+    },
+    {
+     "task": "Er hat mir Schach beigebracht.",
+     "answers": [
+      "He taught me to play chess.",
+      "He taught me how to play chess.",
+      "He taught me chess.",
+      "He has taught me to play chess.",
+      "He has taught me how to play chess."
+     ]
+    },
+    {
+     "task": "Bring bitte dein Fahrrad mit!",
+     "answers": [
+      "Please bring your bike!",
+      "Bring your bike, please!",
+      "Please bring your bike with you!",
+      "Bring your bike with you, please!"
+     ]
+    },
+    {
+     "task": "Erinnere mich bitte daran, Oma anzurufen.",
+     "answers": [
+      "Please remind me to call Grandma.",
+      "Please remind me to ring Grandma.",
+      "Please remind me to phone Grandma.",
+      "Remind me to call Grandma, please.",
+      "Remind me to ring Grandma, please.",
+      "Remind me to phone Grandma, please."
+     ]
+    }
+   ]
+  },
+  {
+   "format": "free",
+   "title": "Fehler korrigieren",
+   "subtitle": "Typisch deutsche Fehler",
+   "instruction": "Schreibe den Satz richtig auf.",
+   "items": [
+    {
+     "task": "I must make my exercises for Monday.",
+     "answers": [
+      "I must do my exercises for Monday."
+     ]
+    },
+    {
+     "task": "She said me that she was tired.",
+     "answers": [
+      "She told me that she was tired.",
+      "She said to me that she was tired.",
+      "She said that she was tired."
+     ]
+    },
+    {
+     "task": "Can I lend your ruler, please?",
+     "answers": [
+      "Can I borrow your ruler, please?"
+     ]
+    },
+    {
+     "task": "Our neighbour learns us French.",
+     "answers": [
+      "Our neighbour teaches us French.",
+      "Our neighbour is teaching us French."
+     ]
+    },
+    {
+     "task": "I like to hear music in my room.",
+     "answers": [
+      "I like to listen to music in my room.",
+      "I like listening to music in my room."
+     ]
+    },
+    {
+     "task": "We looked a film yesterday evening.",
+     "answers": [
+      "We watched a film yesterday evening.",
+      "We saw a film yesterday evening."
+     ]
+    }
+   ]
+  },
+  {
+   "format": "match",
+   "title": "Satzhälften verbinden",
+   "subtitle": "Wie geht der Satz weiter?",
+   "instruction": "Verbinde die passenden Satzhälften.",
+   "pairs": [
+    {
+     "left": "If you lend me your pen,",
+     "right": "I'll give it back after the lesson."
+    },
+    {
+     "left": "I borrowed this DVD",
+     "right": "from my cousin."
+    },
+    {
+     "left": "Please take these magazines",
+     "right": "to Mrs Hill next door."
+    },
+    {
+     "left": "Could you bring me",
+     "right": "a towel from upstairs?"
+    },
+    {
+     "left": "Grandpa taught me",
+     "right": "how to tie a knot."
+    },
+    {
+     "left": "The music was so loud that",
+     "right": "I couldn't hear the doorbell."
+    }
    ]
   }
  ]

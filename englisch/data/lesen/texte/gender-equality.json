@@ -62,6 +62,26 @@
     "It has already been achieved."
    ],
    "correctIndex": 2
+  },
+  {
+   "question": "Why does the author mention a girl who rarely sees a woman programmer on screen?",
+   "options": [
+    "To prove that girls are not interested in computers at all",
+    "To show how a lack of role models can limit career ideas",
+    "To criticise a particular film about the computer industry",
+    "To show that programming is mainly learnt from television"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "What does the question 'So are we there yet?' remind the reader of?",
+   "options": [
+    "An exam that students have just failed to pass",
+    "A meeting that has been going on for far too long",
+    "A competition that one side has already clearly won",
+    "A journey whose destination has not been reached"
+   ],
+   "correctIndex": 3
   }
  ],
  "trueFalse": [
@@ -119,6 +139,76 @@
   {
    "question": "Analyse how the author presents the different perspectives on gender equality.",
    "sample": "The author gives a balanced view. Each topic is introduced with facts, such as the pay gap and the number of female leaders, and then followed by different opinions, for example supporters and critics of quotas or people who stress free choice and people who stress expectations. The author also mentions the problems of men, which shows that the text does not take sides. The language is neutral and the author avoids exact figures, so the text sounds objective and careful rather than emotional."
+  }
+ ],
+ "keywords": [
+  {
+   "en": "vote",
+   "de": "wählen"
+  },
+  {
+   "en": "profession",
+   "de": "Beruf"
+  },
+  {
+   "en": "earnings",
+   "de": "Verdienst, Einkommen"
+  },
+  {
+   "en": "illegal",
+   "de": "verboten, gesetzwidrig"
+  },
+  {
+   "en": "sectors",
+   "de": "Branchen, Wirtschaftszweige"
+  },
+  {
+   "en": "quotas",
+   "de": "Quoten"
+  },
+  {
+   "en": "gender",
+   "de": "Geschlecht"
+  },
+  {
+   "en": "stereotypes",
+   "de": "Klischees, Stereotype"
+  },
+  {
+   "en": "childcare",
+   "de": "Kinderbetreuung"
+  },
+  {
+   "en": "leave",
+   "de": "Urlaub, Freistellung"
+  },
+  {
+   "en": "minority",
+   "de": "Minderheit"
+  },
+  {
+   "en": "competition",
+   "de": "Wettbewerb"
+  }
+ ],
+ "examTasks": [
+  {
+   "part": "Comprehension",
+   "prompt": "Summarise the explanations the text gives for the differences between men and women in pay and top positions.",
+   "words": "ca. 150 Wörter",
+   "sample": "The text states that women still earn less than men on average in both Britain and the United States. This does not usually mean that they are paid less for identical work, since that would be against the law. Instead, the gap has several causes. Women are more likely to work part-time, many are employed in badly paid areas, and relatively few reach the most senior posts.<br><br>Family responsibilities also play an important part. Women tend to do more of the unpaid work at home and often reduce their hours after having a child, especially if affordable childcare is not available. Although shared parental leave exists in some countries, few fathers take it.<br><br>Furthermore, stereotypes influence career choices from an early age. Children who only see certain jobs done by men or by women may never consider other possibilities for themselves."
+  },
+  {
+   "part": "Analysis",
+   "prompt": "Examine the rhetorical means the author uses to keep the reader engaged in a factual discussion.",
+   "words": "ca. 200 Wörter",
+   "sample": "Although the article deals with statistics and policy, the author uses several means to keep it lively. The title, 'Are We There Yet?', sounds like the question of an impatient child on a long car journey. It turns a social process into a journey and includes the reader through the pronoun 'We'.<br><br>The introduction first lists impressive achievements, 'to vote, to study at university and to work', and then asks 'So is the job done?'. The short answer 'not yet' creates curiosity and leads into the main part.<br><br>Each following paragraph has a clear topic, often announced at the beginning: the pay gap, representation, stereotypes and unpaid work. Phrases such as 'This leads to the question of representation' connect the sections smoothly. Opposing positions are introduced with parallel expressions like 'Supporters' and 'Critics reply' or 'Some argue' and 'Others answer', so that the debate sounds like a dialogue.<br><br>Concrete examples, for instance the girl who never sees a female programmer, make abstract ideas easy to imagine. At the end, the author returns to the opening question. This circular structure gives the text unity and leaves the reader with a task for the future."
+  },
+  {
+   "part": "Evaluation",
+   "prompt": "Discuss whether schools should do more to encourage pupils to choose careers that are unusual for their gender.",
+   "words": "ca. 200 Wörter",
+   "sample": "Most nurses are women and most engineers are men. Should schools try to change this?<br><br>There are strong reasons to do so. Teenagers often choose what seems normal to them. A day in a laboratory or a nursery can show them talents they did not know they had. Society benefits, too, because many sectors are looking for staff, and it makes little sense to search in only half of the population. Boys who like caring for others should not be laughed at.<br><br>However, encouragement must not turn into pressure. A girl who wants to become a hairdresser is not making a worse choice than one who studies physics. If special projects suggest that traditional jobs are second-class, they create new prejudices. Some people also believe that interests differ for personal reasons which schools should respect.<br><br>In my view, schools should widen the choice rather than steer it. All pupils should try out a range of jobs, meet people who break stereotypes and receive neutral careers advice. After that, the decision must be their own, whether it surprises anyone or not."
   }
  ]
 }

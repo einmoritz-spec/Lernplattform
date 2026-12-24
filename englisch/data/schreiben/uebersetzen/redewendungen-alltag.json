@@ -1,0 +1,352 @@
+{
+ "title": "Redewendungen im Alltag",
+ "type": "free",
+ "instruction": "Übersetze nicht Wort für Wort. Suche die Wendung, die ein Muttersprachler benutzen würde.",
+ "grade": 10,
+ "sets": [
+  {
+   "title": "Höflich sein",
+   "items": [
+    {
+     "task": "Drück mir die Daumen!",
+     "answers": [
+      "Keep your fingers crossed for me!",
+      "Keep your fingers crossed!",
+      "Cross your fingers for me!",
+      "Cross your fingers!",
+      "Wish me luck!"
+     ]
+    },
+    {
+     "task": "Gern geschehen! (Antwort auf Danke)",
+     "answers": [
+      "You're welcome!",
+      "My pleasure!",
+      "Not at all!",
+      "Don't mention it!",
+      "No problem!",
+      "No worries!"
+     ]
+    },
+    {
+     "task": "Das macht nichts. (Antwort auf eine Entschuldigung)",
+     "answers": [
+      "It doesn't matter",
+      "That's all right",
+      "That's alright",
+      "That's OK",
+      "Never mind",
+      "No problem",
+      "Don't worry",
+      "Don't worry about it",
+      "It's fine",
+      "It's OK"
+     ]
+    },
+    {
+     "task": "Bleib bitte am Apparat. (am Telefon)",
+     "answers": [
+      "Hold on, please",
+      "Hang on, please",
+      "Please hold on",
+      "Please hold the line",
+      "Please hang on",
+      "Please hold",
+      "Please stay on the line"
+     ]
+    },
+    {
+     "task": "Ich freue mich darauf, dich zu sehen.",
+     "answers": [
+      "I am looking forward to seeing you",
+      "I'm looking forward to seeing you",
+      "I look forward to seeing you"
+     ]
+    },
+    {
+     "task": "Schöne Grüße an deine Eltern! (look oder give)",
+     "answers": [
+      "Give my regards to your parents",
+      "Give my love to your parents",
+      "Give my best wishes to your parents",
+      "Say hello to your parents for me",
+      "Say hello to your parents from me",
+      "Say hi to your parents for me",
+      "Say hi to your parents from me"
+     ]
+    },
+    {
+     "task": "Fühl dich wie zu Hause.",
+     "answers": [
+      "Make yourself at home"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Gefühle und Zustände",
+   "items": [
+    {
+     "task": "Ich habe die Nase voll. (mit fed up)",
+     "answers": [
+      "I'm fed up",
+      "I'm really fed up",
+      "I'm completely fed up",
+      "I am fed up",
+      "I am really fed up",
+      "I am completely fed up",
+      "I have had enough",
+      "I've had enough",
+      "I'm fed up with it",
+      "I'm really fed up with it",
+      "I am fed up with it",
+      "I am really fed up with it",
+      "I have had enough of it"
+     ]
+    },
+    {
+     "task": "Er ist schlecht gelaunt.",
+     "answers": [
+      "He is in a bad mood"
+     ]
+    },
+    {
+     "task": "Mach dir keine Sorgen.",
+     "answers": [
+      "Don't worry",
+      "Do not worry",
+      "Don't worry about it",
+      "Do not worry about it"
+     ]
+    },
+    {
+     "task": "Sie ist total aus dem Häuschen. (vor Freude)",
+     "answers": [
+      "She is over the moon",
+      "She is thrilled",
+      "She is delighted",
+      "She is so excited",
+      "She is really excited",
+      "She is beside herself with joy"
+     ]
+    },
+    {
+     "task": "Ich bin todmüde.",
+     "answers": [
+      "I'm dead tired",
+      "I'm exhausted",
+      "I'm worn out",
+      "I'm shattered",
+      "I'm knackered",
+      "I'm dead on my feet",
+      "I am dead tired",
+      "I am exhausted",
+      "I am worn out",
+      "I am shattered",
+      "I am knackered",
+      "I am dead on my feet"
+     ]
+    },
+    {
+     "task": "Das geht mir auf die Nerven. (mit nerves)",
+     "answers": [
+      "That gets on my nerves",
+      "That is getting on my nerves",
+      "That grates on my nerves",
+      "It gets on my nerves",
+      "It is getting on my nerves",
+      "It grates on my nerves",
+      "This gets on my nerves",
+      "This is getting on my nerves",
+      "This grates on my nerves"
+     ]
+    },
+    {
+     "task": "Reg dich nicht auf!",
+     "answers": [
+      "Calm down!",
+      "Take it easy!",
+      "Don't get upset!",
+      "Don't get so upset!",
+      "Don't get worked up!",
+      "Keep calm!",
+      "Stay calm!",
+      "Don't get all worked up!"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Unterhaltungen",
+   "items": [
+    {
+     "task": "Was ist los?",
+     "answers": [
+      "What's wrong?",
+      "What's the matter?",
+      "What's up?",
+      "What is wrong?",
+      "What is the matter?",
+      "What's going on?",
+      "What is going on?"
+     ]
+    },
+    {
+     "task": "Es kommt darauf an.",
+     "answers": [
+      "It depends",
+      "That depends"
+     ]
+    },
+    {
+     "task": "Ich habe keine Ahnung.",
+     "answers": [
+      "I have no idea",
+      "I have no clue",
+      "I haven't got a idea",
+      "I haven't got a clue",
+      "I don't have a idea",
+      "I don't have a clue",
+      "I've no idea"
+     ]
+    },
+    {
+     "task": "Du hast recht.",
+     "answers": [
+      "You are right",
+      "You are quite right",
+      "You are absolutely right",
+      "You're right",
+      "You're quite right",
+      "You're absolutely right"
+     ]
+    },
+    {
+     "task": "Ich sehe das auch so.",
+     "answers": [
+      "I agree",
+      "I think so too",
+      "I totally agree",
+      "I see it that way too",
+      "I feel the same way"
+     ]
+    },
+    {
+     "task": "Lass uns eine Pause machen.",
+     "answers": [
+      "Let's take a break",
+      "Let's have a break"
+     ]
+    },
+    {
+     "task": "Das ist nicht mein Ding.",
+     "answers": [
+      "It's not my thing",
+      "It's not my cup of tea",
+      "That's not my thing",
+      "That's not my cup of tea",
+      "It is not my thing",
+      "It is not my cup of tea",
+      "That is not my thing",
+      "That is not my cup of tea",
+      "It isn't my thing",
+      "It isn't my cup of tea",
+      "That isn't my thing",
+      "That isn't my cup of tea"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Bildlich gesprochen",
+   "items": [
+    {
+     "task": "Es regnet in Strömen.",
+     "answers": [
+      "It's pouring",
+      "It's pouring down",
+      "It's pouring with rain",
+      "It's raining cats and dogs",
+      "It's bucketing down",
+      "It's raining heavily",
+      "It is pouring",
+      "It is pouring down",
+      "It is pouring with rain",
+      "It is raining cats and dogs",
+      "It is raining heavily"
+     ]
+    },
+    {
+     "task": "Das war ein Kinderspiel.",
+     "answers": [
+      "That was a piece of cake",
+      "That was child's play",
+      "That was a walk in the park",
+      "That was a doddle",
+      "It was a piece of cake",
+      "It was child's play",
+      "It was a walk in the park",
+      "It was a doddle",
+      "That was easy as pie",
+      "That was as easy as pie",
+      "That was dead easy",
+      "It was easy as pie",
+      "It was as easy as pie",
+      "It was dead easy"
+     ]
+    },
+    {
+     "task": "Ich verstehe nur Bahnhof.",
+     "answers": [
+      "It's all Greek to me",
+      "It is all Greek to me",
+      "That's all Greek to me",
+      "I don't understand a word",
+      "I don't understand a thing",
+      "I do not understand a word",
+      "I do not understand a thing",
+      "I can't understand a word",
+      "I can't understand it",
+      "I can't make head or tail of a word",
+      "I can't make head or tail of it"
+     ]
+    },
+    {
+     "task": "Er hat das Geheimnis verraten. (mit cat)",
+     "answers": [
+      "He let the cat out of the bag",
+      "He has let the cat out of the bag"
+     ]
+    },
+    {
+     "task": "Wir sitzen alle im selben Boot.",
+     "answers": [
+      "We are all in the same boat",
+      "We're all in the same boat"
+     ]
+    },
+    {
+     "task": "Das kostet ein Vermögen.",
+     "answers": [
+      "That costs a fortune",
+      "That costs a bomb",
+      "It costs a fortune",
+      "It costs a bomb",
+      "This costs a fortune",
+      "This costs a bomb",
+      "That costs an arm and a leg",
+      "It costs an arm and a leg",
+      "This costs an arm and a leg"
+     ]
+    },
+    {
+     "task": "Sie hat den Nagel auf den Kopf getroffen.",
+     "answers": [
+      "She has hit the nail on the head",
+      "She hit the nail on the head"
+     ]
+    }
+   ]
+  }
+ ]
+}

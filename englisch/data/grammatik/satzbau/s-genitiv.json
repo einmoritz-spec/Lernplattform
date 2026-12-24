@@ -7,7 +7,7 @@
   "leicht": [
    {
     "title": "My Family",
-    "text": "This is my family. My sister is called Anna. ___ room is next to mine. My brother ___ bike is red. My ___ bedroom is upstairs. Our ___ name is Rocky. On Sundays we have lunch at my ___ house.",
+    "text": "This is my family. My sister is called Anna and my brother is called Ben. ___ room is next to mine. ___ bike is red. My mum and dad are upstairs a lot: my ___ bedroom is there. We've got a dog. Our ___ name is Rocky. On Sundays we have lunch at my ___ house.",
     "blanks": [
      [
       "Anna's"
@@ -35,6 +35,48 @@
      "parent's",
      "dogs'"
     ]
+   },
+   {
+    "title": "Our Pets",
+    "text": "We've got a lot of animals at home. The ___ (dog) basket is in the kitchen. My ___ (sister) rabbit lives in the garden. The two ___ (cats) favourite place is the sofa. ___ (Dad) fish are in the living room, and the ___ (hamster) cage is in my room.",
+    "blanks": [
+     [
+      "dog's"
+     ],
+     [
+      "sister's"
+     ],
+     [
+      "cats'"
+     ],
+     [
+      "Dad's"
+     ],
+     [
+      "hamster's"
+     ]
+    ]
+   },
+   {
+    "title": "A Birthday on the Farm",
+    "text": "Today is ___ (Ella) birthday. The party is at her ___ (uncle) farm. Her ___ (mum) cake has got eleven candles. The ___ (children) games are in the garden. At the end, everybody takes photos on the ___ (farmer) old tractor.",
+    "blanks": [
+     [
+      "Ella's"
+     ],
+     [
+      "uncle's"
+     ],
+     [
+      "mum's"
+     ],
+     [
+      "children's"
+     ],
+     [
+      "farmer's"
+     ]
+    ]
    }
   ],
   "mittel": [
@@ -61,12 +103,69 @@
       "baker's"
      ]
     ]
+   },
+   {
+    "title": "A Visit to the Museum",
+    "text": "Our ___ (Klasse) trip to the museum was great. We saw a ___ (König) crown and a ___ (Königin) dress. The walls ___ old castle room were made of stone. The ___ (Ritter, Mehrzahl) swords were very heavy. In the ___ (Kinder) corner we could try on old hats. The name ___ our guide was Mr Patel.",
+    "blanks": [
+     [
+      "class's",
+      "class'"
+     ],
+     [
+      "king's"
+     ],
+     [
+      "queen's"
+     ],
+     [
+      "of the",
+      "of an"
+     ],
+     [
+      "knights'"
+     ],
+     [
+      "children's"
+     ],
+     [
+      "of"
+     ]
+    ]
+   },
+   {
+    "title": "Summer with Grandpa",
+    "text": "Every summer I stay at my ___ (Großeltern). My ___ (Opa) garden is huge. The ___ (Nachbarn, Mehrzahl) children often come to play. The door ___ the shed is always open. We walk to the ___ (Metzger) to buy sausages, and in the evening Grandpa reads ___ (gestern) newspaper because he is always one day behind.",
+    "blanks": [
+     [
+      "grandparents'",
+      "grandparents' house"
+     ],
+     [
+      "grandpa's",
+      "grandad's",
+      "granddad's",
+      "grandfather's"
+     ],
+     [
+      "neighbours'"
+     ],
+     [
+      "of"
+     ],
+     [
+      "butcher's"
+     ],
+     [
+      "yesterday's"
+     ]
+    ]
    }
   ],
   "schwer": [
    {
     "title": "A Lost Wallet",
-    "text": "Yesterday I found a wallet on the floor ___ bus. Inside were a photo and a ___ (Frau) ID card. I took it to the ___ (Fahrer) seat. He said: \"It must be one of ___ (heute) passengers.\" In the end the owner, Mrs Jones, came back. It was her ___ (Ehemann) birthday present, and she was very happy to have ___ contents back. She even invited me to her ___ (Söhne, Plural) party.",
+    "text": "Yesterday I found a wallet on the floor ___ bus. Inside were a photo and a ___ (Frau) ID card. I walked to the front, next to the ___ (Fahrer) seat, and showed it to him. He said: \"It must be one of ___ (heute) passengers.\" In the end the owner, Mrs Jones, came back. It was her ___ (Ehemann) birthday present, and she was very happy to have ___ contents back. She even invited me to her ___ (Söhne, Plural) party.",
     "blanks": [
      [
       "of the"
@@ -88,6 +187,101 @@
      ],
      [
       "sons'"
+     ]
+    ]
+   },
+   {
+    "title": "The School Play",
+    "text": "Last Friday was the first night ___ our school play. The ___ (Eltern) seats were at the front. Sara played the ___ (Prinzessin) part, and the ___ (Jungen, Mehrzahl) costumes were made by Mr Hill. In the middle ___ second act, the ___ (Hexe) hat fell off. Everyone laughed! ___ (diese Woche) school magazine has got two pages about it, and there are photos on the ___ (Schule) website.",
+    "blanks": [
+     [
+      "of"
+     ],
+     [
+      "parents'"
+     ],
+     [
+      "princess's",
+      "princess'"
+     ],
+     [
+      "boys'"
+     ],
+     [
+      "of the"
+     ],
+     [
+      "witch's"
+     ],
+     [
+      "This week's"
+     ],
+     [
+      "school's"
+     ]
+    ]
+   },
+   {
+    "title": "The New House",
+    "text": "We're moving into my ___ (Tante und Onkel) old house. The rooms ___ first floor are small but bright. My ___ (Schwestern, Mehrzahl) room has a view ___ the park. In the hall there is an old dog basket with ___ (sein) blanket still inside. It's only a five-___ (Minute) walk to the ___ (Frauen) football club where Mum plays.",
+    "blanks": [
+     [
+      "aunt and uncle's"
+     ],
+     [
+      "of the",
+      "on the"
+     ],
+     [
+      "sisters'"
+     ],
+     [
+      "of"
+     ],
+     [
+      "its"
+     ],
+     [
+      "minute"
+     ],
+     [
+      "women's"
+     ]
+    ]
+   }
+  ],
+  "profi": [
+   {
+    "title": "A Letter to a Pen Friend",
+    "text": "Dear Mika, my ___ (Eltern) shop is in the centre ___ town. It used to be my ___ (Urgroßvater) bakery, but now it sells ___ (Kinder) clothes. My ___ (zwei Brüder) bedroom is above the shop, and mine looks out on the ___ (die Familie Jones: the …) garden. The shop even has ___ (sein) own cat. Write back soon and send me ___ (heute) news!",
+    "blanks": [
+     [
+      "parents'"
+     ],
+     [
+      "of"
+     ],
+     [
+      "great-grandfather's",
+      "great grandfather's",
+      "great-grandpa's",
+      "great-grandad's"
+     ],
+     [
+      "children's"
+     ],
+     [
+      "brothers'"
+     ],
+     [
+      "Joneses'",
+      "Jones family's"
+     ],
+     [
+      "its"
+     ],
+     [
+      "today's"
      ]
     ]
    }
@@ -170,6 +364,83 @@
       "cat's"
      ]
     }
+   ],
+   [
+    {
+     "sentence": "Where is the ___ office? (head teacher)",
+     "answers": [
+      "head teacher's",
+      "headteacher's"
+     ]
+    },
+    {
+     "sentence": "___ desk is next to mine. (Ben)",
+     "answers": [
+      "Ben's"
+     ]
+    },
+    {
+     "sentence": "Our ___ name is Mrs Lee. (teacher)",
+     "answers": [
+      "teacher's"
+     ]
+    },
+    {
+     "sentence": "I've borrowed my ___ ruler. (friend)",
+     "answers": [
+      "friend's"
+     ]
+    },
+    {
+     "sentence": "The ___ coats are on the hooks. (pupils)",
+     "answers": [
+      "pupils'"
+     ]
+    },
+    {
+     "sentence": "Our ___ hall is very big. (school)",
+     "answers": [
+      "school's"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "The ___ ears are very long. (rabbit)",
+     "answers": [
+      "rabbit's"
+     ]
+    },
+    {
+     "sentence": "The ___ nest is in that tree. (bird)",
+     "answers": [
+      "bird's"
+     ]
+    },
+    {
+     "sentence": "___ horse is called Star. (Emma)",
+     "answers": [
+      "Emma's"
+     ]
+    },
+    {
+     "sentence": "The two ___ bed is by the window. (dogs)",
+     "answers": [
+      "dogs'"
+     ]
+    },
+    {
+     "sentence": "The ___ house is made of wood. (guinea pig)",
+     "answers": [
+      "guinea pig's"
+     ]
+    },
+    {
+     "sentence": "Don't touch the ___ eggs! (ducks)",
+     "answers": [
+      "ducks'"
+     ]
+    }
    ]
   ],
   "mittel": [
@@ -197,7 +468,9 @@
      "answers": [
       "my grandma's",
       "my granny's",
-      "my grandmother's"
+      "my grandmother's",
+      "my gran's",
+      "my nan's"
      ]
     },
     {
@@ -250,6 +523,85 @@
       "friend's"
      ]
     }
+   ],
+   [
+    {
+     "sentence": "We're going in ___ tonight. (das Auto meines Onkels)",
+     "answers": [
+      "my uncle's car"
+     ]
+    },
+    {
+     "sentence": "What's the price ___ this game?",
+     "answers": [
+      "of"
+     ]
+    },
+    {
+     "sentence": "___ is broken. (das Bein des Tisches)",
+     "answers": [
+      "The leg of the table",
+      "The table leg",
+      "The table's leg"
+     ]
+    },
+    {
+     "sentence": "I'd like to meet ___. (die Schwester von Lisa)",
+     "answers": [
+      "Lisa's sister"
+     ]
+    },
+    {
+     "sentence": "We sat at the back ___ the bus.",
+     "answers": [
+      "of"
+     ]
+    },
+    {
+     "sentence": "Do you know ___? (den Titel des Buches)",
+     "answers": [
+      "the title of the book",
+      "the book's title"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "The ___ bikes are in the shed. (children)",
+     "answers": [
+      "children's"
+     ]
+    },
+    {
+     "sentence": "This shop only sells ___ shoes. (men)",
+     "answers": [
+      "men's"
+     ]
+    },
+    {
+     "sentence": "The ___ changing room is on the right. (women)",
+     "answers": [
+      "women's"
+     ]
+    },
+    {
+     "sentence": "Look at these ___ footprints! (mice)",
+     "answers": [
+      "mice's"
+     ]
+    },
+    {
+     "sentence": "I like hearing other ___ ideas. (people)",
+     "answers": [
+      "people's"
+     ]
+    },
+    {
+     "sentence": "The ___ wool is very thick in winter. (sheep, Mehrzahl)",
+     "answers": [
+      "sheep's"
+     ]
+    }
    ]
   ],
   "schwer": [
@@ -282,7 +634,10 @@
     {
      "sentence": "I'm staying at ___ tonight. (bei Anna)",
      "answers": [
-      "Anna's"
+      "Anna's",
+      "Anna's house",
+      "Anna's place",
+      "Anna's flat"
      ]
     },
     {
@@ -329,6 +684,90 @@
       "of"
      ]
     }
+   ],
+   [
+    {
+     "sentence": "Did you watch ___ match? (gestern)",
+     "answers": [
+      "yesterday's"
+     ]
+    },
+    {
+     "sentence": "We've got two ___ holiday in October. (weeks)",
+     "answers": [
+      "weeks'"
+     ]
+    },
+    {
+     "sentence": "The airport is half an ___ drive away. (hour)",
+     "answers": [
+      "hour's"
+     ]
+    },
+    {
+     "sentence": "Mum is at the ___. (Zahnarzt)",
+     "answers": [
+      "dentist's",
+      "dentist"
+     ]
+    },
+    {
+     "sentence": "We can play at ___ after school. (bei Oliver)",
+     "answers": [
+      "Oliver's",
+      "Oliver's house",
+      "Oliver's place",
+      "Oliver's flat"
+     ]
+    },
+    {
+     "sentence": "___ party was great fun. (vom letzten Samstag)",
+     "answers": [
+      "Last Saturday's",
+      "Saturday's"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "My two ___ names are Leo and Max. (brothers)",
+     "answers": [
+      "brothers'"
+     ]
+    },
+    {
+     "sentence": "This is my ___ car. (der Freund meiner Schwester)",
+     "answers": [
+      "sister's boyfriend's",
+      "sister's friend's"
+     ]
+    },
+    {
+     "sentence": "___ bikes are both new. (Tom und Anna, jeder hat ein eigenes Rad)",
+     "answers": [
+      "Tom's and Anna's"
+     ]
+    },
+    {
+     "sentence": "The dog is licking ___ paws. (seine)",
+     "answers": [
+      "its"
+     ]
+    },
+    {
+     "sentence": "___ raining, so take an umbrella. (es)",
+     "answers": [
+      "It's",
+      "It is"
+     ]
+    },
+    {
+     "sentence": "My ___ name is Mr Grant. (boss)",
+     "answers": [
+      "boss's",
+      "boss'"
+     ]
+    }
    ]
   ],
   "profi": [
@@ -345,7 +784,7 @@
      ]
     },
     {
-     "sentence": "___ weather will be better than ___ . (heute / gestern)",
+     "sentence": "___ weather will be better than ___. (heute / gestern)",
      "blanks": [
       [
        "Today's"
@@ -367,7 +806,7 @@
      ]
     },
     {
-     "sentence": "The end ___ the story is in the ___ book. (Charles)",
+     "sentence": "At the end ___ the party we drove to ___ house. (Charles)",
      "blanks": [
       [
        "of"
@@ -379,13 +818,14 @@
      ]
     },
     {
-     "sentence": "The cat hurt ___ paw, so we took it to the ___ . (seine / Tierarzt)",
+     "sentence": "The cat hurt ___ paw, so we took it to the ___. (seine / Tierarzt)",
      "blanks": [
       [
        "its"
       ],
       [
-       "vet's"
+       "vet's",
+       "vet"
       ]
      ]
     },
@@ -400,6 +840,80 @@
       ]
      ]
     }
+   ],
+   [
+    {
+     "sentence": "___ a pity that the old cinema has closed ___ doors. (es ist / seine)",
+     "blanks": [
+      [
+       "It's",
+       "It is"
+      ],
+      [
+       "its"
+      ]
+     ]
+    },
+    {
+     "sentence": "The ___ coats are here, but where is the ___ coat? (Mädchen, Mehrzahl / Junge, Einzahl)",
+     "blanks": [
+      [
+       "girls'"
+      ],
+      [
+       "boy's"
+      ]
+     ]
+    },
+    {
+     "sentence": "At the end ___ the holidays we spent a night at my ___. (Tante)",
+     "blanks": [
+      [
+       "of"
+      ],
+      [
+       "aunt's",
+       "aunt's house",
+       "aunt's flat",
+       "aunt's place"
+      ]
+     ]
+    },
+    {
+     "sentence": "___ dog is much bigger than ___. (Chris / der Hund von James)",
+     "blanks": [
+      [
+       "Chris's",
+       "Chris'"
+      ],
+      [
+       "James's",
+       "James'"
+      ]
+     ]
+    },
+    {
+     "sentence": "The ___ toys were lying in the ___ garden. (babies / neighbours)",
+     "blanks": [
+      [
+       "babies'"
+      ],
+      [
+       "neighbours'"
+      ]
+     ]
+    },
+    {
+     "sentence": "After two ___ work I only got to the second page ___ my essay. (hours)",
+     "blanks": [
+      [
+       "hours'"
+      ],
+      [
+       "of"
+      ]
+     ]
+    }
    ]
   ]
  },
@@ -410,9 +924,10 @@
     {
      "question": "This is ___ bike.",
      "options": [
-      "the bike of Tom",
+      "Tom",
       "Tom's",
-      "Toms"
+      "Toms",
+      "Toms'"
      ],
      "correctIndex": 1
     },
@@ -430,7 +945,8 @@
      "options": [
       "childrens'",
       "children's",
-      "childs'"
+      "childs'",
+      "childrens"
      ],
      "correctIndex": 1
     },
@@ -521,6 +1037,136 @@
      "correctIndex": 1
     }
    ]
+  },
+  {
+   "title": "Runde 3",
+   "items": [
+    {
+     "question": "Where are ___ shoes?",
+     "options": [
+      "Daniels",
+      "Daniel's",
+      "Daniels'",
+      "the Daniel"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "My three ___ rooms are upstairs.",
+     "options": [
+      "sister's",
+      "sisters",
+      "sisters's",
+      "sisters'"
+     ],
+     "correctIndex": 3
+    },
+    {
+     "question": "We couldn't see the top ___.",
+     "options": [
+      "of the hill",
+      "the hill's of",
+      "from hill",
+      "the hill"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "The ___ faces were very happy.",
+     "options": [
+      "peoples'",
+      "peoples",
+      "people's",
+      "people"
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "Is this pencil ___?",
+     "options": [
+      "your's",
+      "yours",
+      "yours'",
+      "your"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "I'm going to the ___ to get some medicine.",
+     "options": [
+      "chemist's",
+      "chemists'",
+      "chemists",
+      "chemistry"
+     ],
+     "correctIndex": 0
+    }
+   ]
+  },
+  {
+   "title": "Runde 4",
+   "items": [
+    {
+     "question": "The girls share one room. Which sentence is correct?",
+     "options": [
+      "It's the girl's room.",
+      "It's the girls' room.",
+      "It's the girls room.",
+      "Its the girls' room."
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "It's only ten ___ walk from here.",
+     "options": [
+      "minute's",
+      "minutes's",
+      "minute",
+      "minutes'"
+     ],
+     "correctIndex": 3
+    },
+    {
+     "question": "___ lesson was really funny.",
+     "options": [
+      "Yesterday's",
+      "Yesterdays",
+      "The yesterday's",
+      "Of yesterday"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "The ___ mum picked us up after football.",
+     "options": [
+      "twins's",
+      "twin's'",
+      "twins'",
+      "twins"
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "Grandpa painted the ___.",
+     "options": [
+      "chair's of the legs",
+      "legs of the chair",
+      "legs chair",
+      "chairs leg's"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "My ___ bike is blue.",
+     "options": [
+      "cousin's",
+      "cousins's",
+      "cousins",
+      "cousin"
+     ],
+     "correctIndex": 0
+    }
+   ]
   }
  ],
  "more": [
@@ -532,7 +1178,7 @@
     {
      "sentence": "This is the bike of Tom.",
      "wrong": [
-      3,
+      2,
       5
      ],
      "answers": [
@@ -583,7 +1229,7 @@
    "pairs": [
     {
      "left": "My sister's room",
-     "right": "is next to mine."
+     "right": "has got pink walls."
     },
     {
      "left": "The end of",
@@ -606,6 +1252,342 @@
      "right": "at my grandma's."
     }
    ]
+  },
+  {
+   "format": "order",
+   "title": "Sätze bauen",
+   "subtitle": "s-Genitiv und of im Satz",
+   "instruction": "Bring die Wörter in die richtige Reihenfolge.",
+   "items": [
+    "Our neighbour's dog is very friendly.",
+    "Have you seen my sister's new glasses?",
+    "The end of the story was a surprise.",
+    "We are going to my uncle's farm.",
+    "The children's room is very tidy today.",
+    "Tom's parents work at the same school.",
+    "What is the name of your cat?"
+   ]
+  },
+  {
+   "format": "free",
+   "title": "Umformen",
+   "subtitle": "Aus of wird 's",
+   "instruction": "Schreibe die Wortgruppe mit dem s-Genitiv.",
+   "items": [
+    {
+     "task": "s-Genitiv: the kite of Oliver",
+     "answers": [
+      "Oliver's kite"
+     ]
+    },
+    {
+     "task": "s-Genitiv: the toys of the baby",
+     "answers": [
+      "the baby's toys"
+     ]
+    },
+    {
+     "task": "s-Genitiv: the ball of the boys",
+     "answers": [
+      "the boys' ball"
+     ]
+    },
+    {
+     "task": "s-Genitiv: the games of the children",
+     "answers": [
+      "the children's games"
+     ]
+    },
+    {
+     "task": "s-Genitiv: the programme of today",
+     "answers": [
+      "today's programme",
+      "today's program"
+     ]
+    },
+    {
+     "task": "s-Genitiv: the house of my aunt and uncle",
+     "answers": [
+      "my aunt and uncle's house"
+     ]
+    }
+   ]
+  },
+  {
+   "format": "free",
+   "title": "Fehler korrigieren",
+   "subtitle": "Apostroph richtig setzen",
+   "instruction": "In jedem Satz steckt ein Fehler. Schreibe den Satz richtig.",
+   "items": [
+    {
+     "task": "The mans' room is over there.",
+     "answers": [
+      "The men's room is over there."
+     ]
+    },
+    {
+     "task": "Our cat likes it's new basket.",
+     "answers": [
+      "Our cat likes its new basket."
+     ]
+    },
+    {
+     "task": "That is the car of Mrs Brown.",
+     "answers": [
+      "That is Mrs Brown's car."
+     ]
+    },
+    {
+     "task": "My two sister's names are Amy and Zoe.",
+     "answers": [
+      "My two sisters' names are Amy and Zoe."
+     ]
+    },
+    {
+     "task": "We had a great time at Toms party.",
+     "answers": [
+      "We had a great time at Tom's party."
+     ]
+    },
+    {
+     "task": "The door's of the car are open.",
+     "answers": [
+      "The doors of the car are open.",
+      "The car doors are open.",
+      "The car's doors are open."
+     ]
+    }
+   ]
+  },
+  {
+   "format": "free",
+   "title": "Übersetzen",
+   "subtitle": "Deutsch → Englisch",
+   "instruction": "Schreibe den Satz auf Englisch.",
+   "items": [
+    {
+     "task": "Das ist das Fahrrad meines Bruders.",
+     "answers": [
+      "That is my brother's bike.",
+      "This is my brother's bike.",
+      "It is my brother's bike."
+     ]
+    },
+    {
+     "task": "Die Zimmer der Kinder sind klein.",
+     "answers": [
+      "The children's rooms are small."
+     ]
+    },
+    {
+     "task": "Wie heißt der Hund deiner Oma?",
+     "answers": [
+      "What is your grandma's dog called?",
+      "What's your grandma's dog called?",
+      "What is the name of your grandma's dog?",
+      "What's the name of your grandma's dog?",
+      "What is your granny's dog called?",
+      "What's your gran's dog called?",
+      "What is your grandmother's dog called?",
+      "What's your grandma's dog's name?",
+      "What is your grandma's dog's name?"
+     ]
+    },
+    {
+     "task": "Am Ende des Films habe ich geweint.",
+     "answers": [
+      "At the end of the film I cried.",
+      "I cried at the end of the film."
+     ]
+    },
+    {
+     "task": "Die Tasche meiner Eltern ist im Auto.",
+     "answers": [
+      "My parents' bag is in the car."
+     ]
+    },
+    {
+     "task": "Ich bin heute bei Lena.",
+     "answers": [
+      "I am at Lena's today.",
+      "I'm at Lena's house today.",
+      "I'm at Lena's place today.",
+      "I'm at Lena's flat today.",
+      "Today I'm at Lena's."
+     ]
+    }
+   ]
+  },
+  {
+   "format": "sort",
+   "title": "Zuordnen",
+   "subtitle": "s-Genitiv oder of?",
+   "instruction": "Wie verbindest du die beiden Wörter normalerweise?",
+   "categories": [
+    "mit Apostroph",
+    "mit of"
+   ],
+   "items": [
+    {
+     "text": "my friend + bike",
+     "cat": 0
+    },
+    {
+     "text": "the film + end",
+     "cat": 1
+    },
+    {
+     "text": "the girl + bag",
+     "cat": 0
+    },
+    {
+     "text": "the page + top",
+     "cat": 1
+    },
+    {
+     "text": "Peter + house",
+     "cat": 0
+    },
+    {
+     "text": "the street + name",
+     "cat": 1
+    },
+    {
+     "text": "the children + clothes",
+     "cat": 0
+    },
+    {
+     "text": "the road + side",
+     "cat": 1
+    },
+    {
+     "text": "today + weather",
+     "cat": 0
+    },
+    {
+     "text": "the story + beginning",
+     "cat": 1
+    },
+    {
+     "text": "my mum + car",
+     "cat": 0
+    },
+    {
+     "text": "the month + middle",
+     "cat": 1
+    }
+   ]
+  },
+  {
+   "format": "spot",
+   "title": "Fehler finden",
+   "subtitle": "Apostrophe und of",
+   "instruction": "Tippe das falsche Wort an und schreibe die Korrektur daneben.",
+   "items": [
+    {
+     "sentence": "My brothers bike is broken.",
+     "wrong": 1,
+     "answers": [
+      "brother's",
+      "brothers'"
+     ]
+    },
+    {
+     "sentence": "The womens' team won the match.",
+     "wrong": 1,
+     "answers": [
+      "women's"
+     ]
+    },
+    {
+     "sentence": "Look at that bird! It's wing is hurt.",
+     "wrong": 4,
+     "answers": [
+      "Its"
+     ]
+    },
+    {
+     "sentence": "We're staying at our aunts for a week.",
+     "wrong": 4,
+     "answers": [
+      "aunt's",
+      "aunts'"
+     ]
+    },
+    {
+     "sentence": "Have you got todays timetable?",
+     "wrong": 3,
+     "answers": [
+      "today's"
+     ]
+    },
+    {
+     "sentence": "The teddy of the baby is soft.",
+     "wrong": [
+      0,
+      4
+     ],
+     "answers": [
+      "The baby's teddy"
+     ]
+    }
+   ]
+  },
+  {
+   "format": "match",
+   "title": "Satzhälften verbinden",
+   "subtitle": "Wer ist wer in der Familie?",
+   "instruction": "Verbinde die Satzanfänge mit dem passenden Ende.",
+   "pairs": [
+    {
+     "left": "My mum's brother",
+     "right": "is my uncle."
+    },
+    {
+     "left": "My dad's mother",
+     "right": "is my grandma."
+    },
+    {
+     "left": "My uncle's children",
+     "right": "are my cousins."
+    },
+    {
+     "left": "My parents' son",
+     "right": "is my brother."
+    },
+    {
+     "left": "My mum's sister",
+     "right": "is my aunt."
+    },
+    {
+     "left": "My parents' daughter",
+     "right": "is my sister."
+    }
+   ]
   }
- ]
+ ],
+ "exerciseTitles": {
+  "leicht": [
+   "",
+   "",
+   "In der Schule",
+   "Tiere"
+  ],
+  "mittel": [
+   "",
+   "",
+   "of oder s-Genitiv?",
+   "Mehrzahl ohne -s"
+  ],
+  "schwer": [
+   "",
+   "",
+   "Zeiten und Orte",
+   "Wem gehört was?"
+  ],
+  "profi": [
+   "",
+   "Apostroph-Fallen"
+  ]
+ }
 }

@@ -11,8 +11,8 @@
      "who": "you",
      "options": [
       "Good evening, everyone, and welcome to tonight's discussion.",
-      "Hi guys, let's start talking.",
-      "Good evening, today we make a discussion."
+      "Good evening to all together and welcome to the discussion of today evening.",
+      "Good evening, everyone, and welcome by our discussion tonight."
      ],
      "correctIndex": 0
     },
@@ -20,8 +20,8 @@
      "who": "you",
      "options": [
       "Let me briefly introduce our guests: Ms Patel, a social worker, and Mr Hughes, a local politician.",
-      "Here are two people.",
-      "Our guests are presenting themselves now alone."
+      "Let me shortly present you our guests: Ms Patel, social worker, and Mr Hughes, local politician.",
+      "Let me briefly introduce to our guests: Ms Patel, a social worker, and Mr Hughes, a local politician."
      ],
      "correctIndex": 0
     },
@@ -33,8 +33,8 @@
      "who": "you",
      "options": [
       "Thank you, Mr Hughes. Ms Patel, would you agree with that?",
-      "Ms Patel, you are against it, right?",
-      "Thank you. Next one."
+      "Thank you, Mr Hughes. Ms Patel, would you be agree with that?",
+      "Thank you, Mr Hughes. Ms Patel, would you accept to that?"
      ],
      "correctIndex": 0
     },
@@ -46,8 +46,8 @@
      "who": "you",
      "options": [
       "That's an interesting point. Could you elaborate on that?",
-      "Interesting. Say more.",
-      "Wrong, I think."
+      "That's an interesting point. Could you go nearer into that?",
+      "That's an interesting point. Could you explain that more precise to us?"
      ],
      "correctIndex": 0
     },
@@ -59,8 +59,8 @@
      "who": "you",
      "options": [
       "I'm afraid we're running out of time. Let me sum up the main arguments.",
-      "Time is over, bye.",
-      "We have no more time, so nobody won."
+      "I'm afraid the time runs us away. Let me summarise up the main arguments.",
+      "I'm afraid we're running out from time. Let me sum the main arguments together."
      ],
      "correctIndex": 0
     }
@@ -77,9 +77,9 @@
     {
      "who": "you",
      "options": [
-      "Let's start with Ben. What is your opinion on this question?",
-      "Let us start with Ben. What is your opinion to this question?",
-      "Start we with Ben. How is your opinion?"
+      "Let's start with Ben. What's your opinion on this question?",
+      "Let's start with Ben. What's your meaning to this question?",
+      "Let's start by Ben. How is your opinion about this question?"
      ],
      "correctIndex": 0
     },
@@ -91,8 +91,8 @@
      "who": "you",
      "options": [
       "Thank you, Ben. Lena, would you like to respond to that?",
-      "Thank you, Ben. Lena, will you respond on that?",
-      "Thanks, Ben. Lena, you must respond."
+      "Thank you, Ben. Lena, would you like to answer on that?",
+      "Thank you, Ben. Lena, would you like to react at that?"
      ],
      "correctIndex": 0
     },
@@ -104,8 +104,8 @@
      "who": "you",
      "options": [
       "That's an interesting point. Could you give us an example?",
-      "That's an interesting point. Can you give us a example?",
-      "That is interesting point. Give us example."
+      "That's an interesting point. Could you name us a example?",
+      "That's an interesting point. Could you make us an example?"
      ],
      "correctIndex": 0
     },
@@ -117,8 +117,66 @@
      "who": "you",
      "options": [
       "Thank you both. Let's open the discussion to the audience.",
-      "Thank you both. Let us open the discussion for the audience.",
-      "Thanks both. Now audience can talk."
+      "Thank you both. Let's open the discussion for the publicum.",
+      "Thank you both. Let us to open the discussion to the audience."
+     ],
+     "correctIndex": 0
+    }
+   ]
+  },
+  {
+   "title": "Publikumsfragen",
+   "situation": "Du moderierst eine Podiumsdiskussion. Jetzt darf das Publikum Fragen stellen, und es wird lebhaft.",
+   "lines": [
+    {
+     "who": "you",
+     "options": [
+      "We now have about ten minutes for questions from the floor.",
+      "We have now about ten minutes for questions out of the floor.",
+      "Now we have still ten minutes time for questions from the publicum."
+     ],
+     "correctIndex": 0
+    },
+    {
+     "who": "Audience member",
+     "text": "I'd like to ask Mr Hughes who is going to pay for all this."
+    },
+    {
+     "who": "you",
+     "options": [
+      "Thank you for your question. Mr Hughes, would you like to take that one?",
+      "Thank you for your question. Mr Hughes, would you like taking over that one?",
+      "Thank you for your question. Mr Hughes, would you like to overtake that?"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "who": "Mr Hughes",
+     "text": "The costs would be shared between the government and local councils."
+    },
+    {
+     "who": "Ms Patel",
+     "text": "But that money is desperately needed elsewhere! Look at our schools …"
+    },
+    {
+     "who": "you",
+     "options": [
+      "Ms Patel, if I could just stop you there. Let Mr Hughes finish his point first.",
+      "Ms Patel, may I interrupt you there short? Let Mr Hughes first finish to talk.",
+      "Ms Patel, I must break you off there. Let Mr Hughes speak out first."
+     ],
+     "correctIndex": 0
+    },
+    {
+     "who": "Mr Hughes",
+     "text": "Thank you. As I was saying, the long-term benefits outweigh the costs."
+    },
+    {
+     "who": "you",
+     "options": [
+      "That brings us to the end of tonight's discussion. Thank you all for coming.",
+      "That brings us by the end of the discussion of tonight. Thank you all for coming.",
+      "So we are coming at the end of tonight's discussion. Thank you all that you came."
      ],
      "correctIndex": 0
     }

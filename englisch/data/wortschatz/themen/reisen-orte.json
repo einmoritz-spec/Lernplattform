@@ -59,7 +59,7 @@
   },
   {
    "en": "trip",
-   "de": "Ausflug, Reise",
+   "de": "Ausflug, Fahrt",
    "example": "Our class went on a [trip] to London."
   },
   {
@@ -90,7 +90,7 @@
   {
    "en": "ticket",
    "de": "Fahrkarte",
-   "example": "I bought a return [ticket]."
+   "example": "Show me your [ticket], please – you can only get on the train with one."
   },
   {
    "en": "passport",
@@ -200,7 +200,7 @@
   {
    "en": "to take photos",
    "de": "Fotos machen",
-   "example": "I [took lots of photos] in London."
+   "example": "We [took photos] of the Eiffel Tower."
   }
  ]
 }

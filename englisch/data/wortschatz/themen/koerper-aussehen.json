@@ -30,7 +30,7 @@
   {
    "en": "tooth / teeth",
    "de": "Zahn / Zähne",
-   "example": "Brush your [teeth] twice a day."
+   "example": "I've got a loose [tooth]."
   },
   {
    "en": "neck",
@@ -70,17 +70,17 @@
   {
    "en": "foot / feet",
    "de": "Fuß / Füße",
-   "example": "My [feet] are cold."
+   "example": "I stood on a stone and hurt my left [foot]."
   },
   {
    "en": "back",
    "de": "Rücken",
-   "example": "I have [back] pain."
+   "example": "Lifting heavy boxes is bad for your [back]."
   },
   {
    "en": "stomach",
    "de": "Bauch, Magen",
-   "example": "I have a [stomach] ache."
+   "example": "I can't eat any more – my [stomach] is full."
   },
   {
    "en": "to hurt",
@@ -88,9 +88,9 @@
    "example": "My tooth [hurts]."
   },
   {
-   "en": "ill / sick",
+   "en": "ill",
    "de": "krank",
-   "example": "I feel [ill] today."
+   "example": "She can't come to school because she is [ill]."
   },
   {
    "en": "headache",
@@ -134,7 +134,7 @@
   },
   {
    "en": "to look like",
-   "de": "aussehen wie",
+   "de": "aussehen wie, ähnlich sehen",
    "example": "You [look like] your mother."
   },
   {
@@ -151,6 +151,46 @@
    "en": "body",
    "de": "Körper",
    "example": "Sport is good for your [body]."
+  },
+  {
+   "en": "thumb",
+   "de": "Daumen",
+   "example": "A baby often sucks its [thumb]."
+  },
+  {
+   "en": "toe",
+   "de": "Zeh",
+   "example": "I kicked the chair and hurt my big [toe]."
+  },
+  {
+   "en": "elbow",
+   "de": "Ellbogen",
+   "example": "Don't put your [elbows] on the table."
+  },
+  {
+   "en": "tongue",
+   "de": "Zunge",
+   "example": "The doctor said, \"Show me your [tongue].\""
+  },
+  {
+   "en": "chin",
+   "de": "Kinn",
+   "example": "She rested her [chin] on her hand."
+  },
+  {
+   "en": "to smile",
+   "de": "lächeln",
+   "example": "Please [smile] for the photo!"
+  },
+  {
+   "en": "to shake hands",
+   "de": "sich die Hand geben",
+   "example": "In a job interview, people often [shake hands]."
+  },
+  {
+   "en": "to touch",
+   "de": "berühren, anfassen",
+   "example": "Please don't [touch] the paintings in the museum."
   }
  ]
 }

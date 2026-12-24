@@ -15,8 +15,8 @@
      "who": "you",
      "options": [
       "Yes, I bought these headphones yesterday, but the left side doesn't work.",
-      "Yes, your headphones are rubbish.",
-      "Yes, I have bought these headphones yesterday."
+      "Yes, I've bought these headphones yesterday, but the left side doesn't work.",
+      "Yes, I bought this headphones yesterday, but the left side doesn't function not."
      ],
      "correctIndex": 0
     },
@@ -29,7 +29,7 @@
      "options": [
       "Yes, here it is.",
       "Yes, here is the recipe.",
-      "No, but you must believe me."
+      "Yes, here you have him."
      ],
      "correctIndex": 0
     },
@@ -41,8 +41,8 @@
      "who": "you",
      "options": [
       "I'd prefer a new pair, please.",
-      "I would like that you give me new ones.",
-      "Both, please."
+      "I'd prefer to become a new pair, please.",
+      "I'd rather to have a new pair, please."
      ],
      "correctIndex": 0
     },
@@ -54,8 +54,8 @@
      "who": "you",
      "options": [
       "Thanks, that's very kind of you.",
-      "Thanks, that's very nice from you.",
-      "Finally."
+      "Thanks, that's very kind from you.",
+      "Thanks, that's very sympathetic of you."
      ],
      "correctIndex": 0
     }
@@ -74,7 +74,7 @@
      "options": [
       "Hello. I ordered a jumper last week, but it doesn't fit.",
       "Hello. I have ordered a jumper last week, but it doesn't fit.",
-      "Hello. I order a jumper last week, but it not fits."
+      "Hello. I ordered a jumper last week, but it doesn't pass me."
      ],
      "correctIndex": 0
     },
@@ -86,8 +86,8 @@
      "who": "you",
      "options": [
       "I ordered a medium, but it seems to be a small.",
-      "I ordered a medium, but it seems to be small one.",
-      "I ordered medium, but it seems like a small."
+      "I ordered a medium, but it seems that it's to be a small.",
+      "I ordered a medium, but it shines to be a small."
      ],
      "correctIndex": 0
     },
@@ -99,8 +99,8 @@
      "who": "you",
      "options": [
       "I'd prefer an exchange, please. Do you have the same jumper in a large?",
-      "I would prefer an exchange, please. Have you the same jumper in large?",
-      "I prefer exchange. Have you the jumper in large?"
+      "I'd prefer an exchange, please. Is there the same jumper in great?",
+      "I'd prefer to exchange, please. Do you have the same jumper in big size number?"
      ],
      "correctIndex": 0
     },
@@ -112,10 +112,72 @@
      "who": "you",
      "options": [
       "Thank you. How long will the exchange take?",
-      "Thank you. How long takes the exchange?",
-      "Thank you. How much time is the exchange?"
+      "Thank you. How long will the exchange need?",
+      "Thank you. How long takes the exchange?"
      ],
      "correctIndex": 0
+    }
+   ]
+  },
+  {
+   "title": "Beschwerde an der Hotelrezeption",
+   "situation": "In eurem Hotelzimmer funktioniert die Heizung nicht. Du sprichst an der Rezeption vor.",
+   "lines": [
+    {
+     "who": "Receptionist",
+     "text": "Good evening. Is everything all right with your room?"
+    },
+    {
+     "who": "you",
+     "options": [
+      "I'm afraid not. The heating doesn't seem to be working.",
+      "I'm afraid not. The heating seems not functioning.",
+      "I'm afraid no. The heater seems to don't work."
+     ],
+     "correctIndex": 0
+    },
+    {
+     "who": "Receptionist",
+     "text": "I'm very sorry. I can send someone up tomorrow morning."
+    },
+    {
+     "who": "you",
+     "options": [
+      "I'd appreciate it if someone could look at it tonight. It's freezing in there.",
+      "I'd appreciate if someone can look after it today evening. It's freezing in there.",
+      "I would be thankful when someone would look it at tonight. It freezes in there."
+     ],
+     "correctIndex": 0
+    },
+    {
+     "who": "Receptionist",
+     "text": "I understand. Unfortunately, our technician has already gone home."
+    },
+    {
+     "who": "you",
+     "options": [
+      "In that case, would it be possible to change rooms?",
+      "In that case, would it be possible to change the rooms me?",
+      "In this fall, would it be possible that we become another room?"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "who": "Receptionist",
+     "text": "Let me check. Yes, room 214 is free."
+    },
+    {
+     "who": "you",
+     "options": [
+      "That's great. Thank you for sorting it out so quickly.",
+      "That's great. Thank you for sorting out it so quick.",
+      "That's great. Thank you that you have sorted it out so fast."
+     ],
+     "correctIndex": 0
+    },
+    {
+     "who": "Receptionist",
+     "text": "You're welcome. Here's your new key."
     }
    ]
   }

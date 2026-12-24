@@ -7,7 +7,7 @@
   "leicht": [
    {
     "title": "Chocolate",
-    "text": "Chocolate ___ (make) from cocoa beans. The beans ___ (grow) in hot countries. Then they ___ (send) to factories all over the world.",
+    "text": "Chocolate ___ (make) from cocoa beans. The beans ___ (grow) in hot countries. Then they ___ (send) to factories all over the world. Finally, the chocolate bars ___ (sell) in shops.",
     "blanks": [
      [
       "is made"
@@ -17,6 +17,51 @@
      ],
      [
       "are sent"
+     ],
+     [
+      "are sold"
+     ]
+    ]
+   },
+   {
+    "title": "At the Bakery",
+    "text": "At our bakery, the dough ___ (make) very early. The rolls ___ (bake) before six o'clock. Then they ___ (put) into baskets. The shop ___ (open) at half past six, and the first customer ___ (usually / serve) a few seconds later.",
+    "blanks": [
+     [
+      "is made"
+     ],
+     [
+      "are baked"
+     ],
+     [
+      "are put"
+     ],
+     [
+      "is opened"
+     ],
+     [
+      "is usually served"
+     ]
+    ]
+   },
+   {
+    "title": "The School Trip",
+    "text": "Last Friday our class went to a farm. We ___ (meet) at the gate by the farmer. The cows ___ (milk) in front of us, and some fresh butter ___ (make). The little goats ___ (feed) by the children. At the end, a photo ___ (take) of everyone.",
+    "blanks": [
+     [
+      "were met"
+     ],
+     [
+      "were milked"
+     ],
+     [
+      "was made"
+     ],
+     [
+      "were fed"
+     ],
+     [
+      "was taken"
      ]
     ]
    }
@@ -24,7 +69,7 @@
   "mittel": [
    {
     "title": "Our School",
-    "text": "Our school ___ (build) in 1965. Last year a new sports hall ___ (open). Next year the old classrooms ___ (repair). At the moment, lunch ___ (cook) by parents every day, and the school garden ___ (just / plant).",
+    "text": "Our school ___ (build) in 1965. Last year a new sports hall ___ (open). Next year the old classrooms ___ (repair). Every day, lunch ___ (cook) by parents, and the school garden ___ (just / plant).",
     "blanks": [
      [
       "was built"
@@ -33,13 +78,60 @@
       "was opened"
      ],
      [
-      "will be repaired"
+      "will be repaired",
+      "are going to be repaired"
      ],
      [
       "is cooked"
      ],
      [
       "has just been planted"
+     ]
+    ]
+   },
+   {
+    "title": "How a Book Is Born",
+    "text": "First, the story ___ (write) by the author. Then it ___ (send) to a publisher. If it ___ (accept), every page ___ (check) carefully. Later, a cover ___ (design), and finally thousands of copies ___ (print).",
+    "blanks": [
+     [
+      "is written"
+     ],
+     [
+      "is sent"
+     ],
+     [
+      "is accepted"
+     ],
+     [
+      "is checked"
+     ],
+     [
+      "is designed"
+     ],
+     [
+      "are printed"
+     ]
+    ]
+   },
+   {
+    "title": "A New Skate Park",
+    "text": "A new skate park ___ (just / open) in our town. It ___ (pay) for by local companies last year. The design ___ (choose) by young people. Next spring, more lights ___ (add), so the park ___ (can / use) in the evenings too.",
+    "blanks": [
+     [
+      "has just been opened"
+     ],
+     [
+      "was paid"
+     ],
+     [
+      "was chosen"
+     ],
+     [
+      "will be added",
+      "are going to be added"
+     ],
+     [
+      "can be used"
      ]
     ]
    }
@@ -50,7 +142,8 @@
     "text": "A famous painting ___ (steal) from the city museum. It ___ (take) during the night. The thief ___ (see) by a guard, but he escaped. The museum ___ (search) by the police right now. The painting ___ (must / find) quickly, because it ___ (say) to be worth millions.",
     "blanks": [
      [
-      "has been stolen"
+      "has been stolen",
+      "was stolen"
      ],
      [
       "was taken"
@@ -68,6 +161,93 @@
       "is said"
      ]
     ]
+   },
+   {
+    "title": "Power Cut",
+    "text": "The town centre is completely dark tonight. Electricity ___ (cut off) at about seven o'clock. Since then, hundreds of calls ___ (receive) by the energy company. At the moment, the damaged cable ___ (repair). Residents ___ (advise) to keep their fridges closed. Power ___ (expect) to return before midnight.",
+    "blanks": [
+     [
+      "was cut off"
+     ],
+     [
+      "have been received"
+     ],
+     [
+      "is being repaired"
+     ],
+     [
+      "are advised",
+      "are being advised",
+      "have been advised"
+     ],
+     [
+      "is expected"
+     ]
+    ]
+   },
+   {
+    "title": "The Lost Manuscript",
+    "text": "For decades, the poet's last notebook ___ (think) to be lost. It ___ (discover) last year in an attic that ___ (not / open) since the war. Several pages ___ (damage) by water, but most of the poems ___ (can / still / read). The notebook ___ (now / study) by experts.",
+    "blanks": [
+     [
+      "was thought",
+      "had been thought",
+      "has been thought"
+     ],
+     [
+      "was discovered"
+     ],
+     [
+      "hadn't been opened",
+      "had not been opened",
+      "hasn't been opened",
+      "has not been opened"
+     ],
+     [
+      "had been damaged",
+      "have been damaged",
+      "were damaged",
+      "are damaged"
+     ],
+     [
+      "can still be read"
+     ],
+     [
+      "is now being studied"
+     ]
+    ]
+   }
+  ],
+  "profi": [
+   {
+    "title": "Plastic in the Ocean",
+    "text": "Every year, millions of tonnes of plastic ___ (dump) into the sea. Some of it ___ (carry) thousands of kilometres by currents. Although the problem ___ (know) about for decades, too little ___ (do) so far. Experts argue that stricter laws ___ (must / introduce) and that companies ___ (should / make) to pay. If nothing changes, far more sea animals ___ (harm) in future.",
+    "blanks": [
+     [
+      "are dumped"
+     ],
+     [
+      "is carried"
+     ],
+     [
+      "has been known"
+     ],
+     [
+      "has been done",
+      "is being done"
+     ],
+     [
+      "must be introduced",
+      "have to be introduced"
+     ],
+     [
+      "should be made"
+     ],
+     [
+      "will be harmed",
+      "are going to be harmed"
+     ]
+    ]
    }
   ]
  },
@@ -75,9 +255,8 @@
   "leicht": [
    [
     {
-     "sentence": "The letter ___ (write) by Tom.",
+     "sentence": "The letter ___ (write) by Tom last week.",
      "answers": [
-      "is written",
       "was written"
      ]
     },
@@ -94,25 +273,21 @@
      ]
     },
     {
-     "sentence": "This cake ___ (make) with fresh strawberries.",
+     "sentence": "This cake ___ (make) with fresh strawberries every Friday.",
      "answers": [
-      "is made",
-      "was made"
+      "is made"
      ]
     },
     {
-     "sentence": "The cake ___ (eat) already.",
+     "sentence": "A lot of coffee ___ (grow) in Brazil.",
      "answers": [
-      "has been eaten",
-      "was eaten",
-      "was already eaten",
-      "has already been eaten"
+      "is grown"
      ]
     },
     {
-     "sentence": "The cake ___ (bake) every morning.",
+     "sentence": "The animals at the zoo ___ (feed) twice a day.",
      "answers": [
-      "is baked"
+      "are fed"
      ]
     }
    ],
@@ -125,10 +300,9 @@
      ]
     },
     {
-     "sentence": "This song ___ (sing) by a famous artist.",
+     "sentence": "This song ___ (sing) by the choir at every school concert.",
      "answers": [
-      "is sung",
-      "was sung"
+      "is sung"
      ]
     },
     {
@@ -147,7 +321,87 @@
     {
      "sentence": "The room ___ (clean) this morning.",
      "answers": [
-      "was cleaned"
+      "was cleaned",
+      "has been cleaned"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "Our windows ___ (clean) twice a year.",
+     "answers": [
+      "are cleaned"
+     ]
+    },
+    {
+     "sentence": "The dog ___ (walk) by my sister every morning.",
+     "answers": [
+      "is walked"
+     ]
+    },
+    {
+     "sentence": "These photos ___ (take) on my last birthday.",
+     "answers": [
+      "were taken"
+     ]
+    },
+    {
+     "sentence": "Dinner ___ (usually / cook) by my dad.",
+     "answers": [
+      "is usually cooked"
+     ]
+    },
+    {
+     "sentence": "The fish ___ (not / feed) yesterday.",
+     "answers": [
+      "wasn't fed",
+      "was not fed"
+     ]
+    },
+    {
+     "sentence": "Our house ___ (paint) last summer.",
+     "answers": [
+      "was painted"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "The bell ___ (ring) at eight o'clock every day.",
+     "answers": [
+      "is rung"
+     ]
+    },
+    {
+     "sentence": "Two new pupils ___ (welcome) by our class last Monday.",
+     "answers": [
+      "were welcomed"
+     ]
+    },
+    {
+     "sentence": "French ___ (teach) in room 12.",
+     "answers": [
+      "is taught"
+     ]
+    },
+    {
+     "sentence": "The tests ___ (not / mark) by a computer. Our teacher marks them herself.",
+     "answers": [
+      "aren't marked",
+      "are not marked"
+     ]
+    },
+    {
+     "sentence": "My pencil case ___ (find) under the desk an hour ago.",
+     "answers": [
+      "was found"
+     ]
+    },
+    {
+     "sentence": "Mobile phones ___ (not / allow) in class.",
+     "answers": [
+      "aren't allowed",
+      "are not allowed"
      ]
     }
    ]
@@ -183,19 +437,21 @@
     {
      "sentence": "New rules ___ (introduce) next term.",
      "answers": [
-      "will be introduced"
+      "will be introduced",
+      "are going to be introduced"
      ]
     },
     {
      "sentence": "This film ___ (show) in cinemas next month.",
      "answers": [
-      "will be shown"
+      "will be shown",
+      "is going to be shown"
      ]
     },
     {
-     "sentence": "The bridge ___ (repair) last year.",
+     "sentence": "Twenty trees ___ (plant) in the park last spring.",
      "answers": [
-      "was repaired"
+      "were planted"
      ]
     }
    ],
@@ -216,13 +472,15 @@
     {
      "sentence": "New products ___ (launch) next season.",
      "answers": [
-      "will be launched"
+      "will be launched",
+      "are going to be launched"
      ]
     },
     {
      "sentence": "This app ___ (update) next week.",
      "answers": [
-      "will be updated"
+      "will be updated",
+      "is going to be updated"
      ]
     },
     {
@@ -238,9 +496,103 @@
      ]
     },
     {
-     "sentence": "New rules ___ (introduce) soon.",
+     "sentence": "The winners ___ (announce) at tonight's ceremony.",
      "answers": [
-      "will be introduced"
+      "will be announced",
+      "are going to be announced",
+      "are to be announced"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "The museum ___ (visit) by two million people last year.",
+     "answers": [
+      "was visited"
+     ]
+    },
+    {
+     "sentence": "Look! The old factory ___ (pull) down.",
+     "answers": [
+      "is being pulled"
+     ]
+    },
+    {
+     "sentence": "My laptop ___ (just / repair), so I can use it again.",
+     "answers": [
+      "has just been repaired",
+      "was just repaired",
+      "has been repaired"
+     ]
+    },
+    {
+     "sentence": "The parcels ___ (deliver) tomorrow morning.",
+     "answers": [
+      "will be delivered",
+      "are going to be delivered",
+      "are being delivered"
+     ]
+    },
+    {
+     "sentence": "___ (the mail / deliver) on Sundays in your country?",
+     "answers": [
+      "Is the mail delivered"
+     ]
+    },
+    {
+     "sentence": "The road was closed because a new pipe ___ (lay).",
+     "answers": [
+      "was being laid"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "When ___ (this castle / build)?",
+     "answers": [
+      "was this castle built"
+     ]
+    },
+    {
+     "sentence": "I ___ (not / invite) to the party, so I stayed at home.",
+     "answers": [
+      "wasn't invited",
+      "was not invited",
+      "haven't been invited",
+      "have not been invited",
+      "hadn't been invited",
+      "had not been invited",
+      "'d not been invited"
+     ]
+    },
+    {
+     "sentence": "___ (the new library / open) yet?",
+     "answers": [
+      "Has the new library been opened"
+     ]
+    },
+    {
+     "sentence": "Dogs ___ (must not / bring) into the shop.",
+     "answers": [
+      "must not be brought",
+      "mustn't be brought"
+     ]
+    },
+    {
+     "sentence": "How many tickets ___ (sell) so far?",
+     "answers": [
+      "have been sold"
+     ]
+    },
+    {
+     "sentence": "The broken chair ___ (not / use) again.",
+     "answers": [
+      "won't be used",
+      "will not be used",
+      "isn't going to be used",
+      "is not going to be used",
+      "hasn't been used",
+      "has not been used"
      ]
     }
    ]
@@ -278,9 +630,9 @@
      ]
     },
     {
-     "sentence": "Spanish ___ (speak) in many countries.",
+     "sentence": "The Summer Olympic Games ___ (hold) every four years.",
      "answers": [
-      "is spoken"
+      "are held"
      ]
     }
    ],
@@ -310,15 +662,101 @@
      ]
     },
     {
-     "sentence": "German ___ (speak) in several countries.",
+     "sentence": "The telephone ___ (invent) in the nineteenth century.",
      "answers": [
-      "is spoken"
+      "was invented"
      ]
     },
     {
-     "sentence": "This problem ___ (can / solve) easily.",
+     "sentence": "The match ___ (may / cancel) if the storm gets worse.",
      "answers": [
-      "can be solved"
+      "may be cancelled"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "Two people ___ (rescue) from a burning house last night.",
+     "answers": [
+      "were rescued"
+     ]
+    },
+    {
+     "sentence": "The causes of the fire ___ (still / investigate).",
+     "answers": [
+      "are still being investigated"
+     ]
+    },
+    {
+     "sentence": "A new cycle path ___ (plan) for next year.",
+     "answers": [
+      "is planned",
+      "is being planned",
+      "has been planned"
+     ]
+    },
+    {
+     "sentence": "By the time the police arrived, the paintings ___ (already / remove).",
+     "answers": [
+      "had already been removed"
+     ]
+    },
+    {
+     "sentence": "Since January, more than 500 trees ___ (cut) down.",
+     "answers": [
+      "have been cut"
+     ]
+    },
+    {
+     "sentence": "The children ___ (look after) by neighbours while their parents were in hospital.",
+     "answers": [
+      "were looked after",
+      "were being looked after"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "Every visitor ___ (give) a free map at the entrance.",
+     "answers": [
+      "is given",
+      "will be given"
+     ]
+    },
+    {
+     "sentence": "We ___ (show) round the factory by an engineer yesterday.",
+     "answers": [
+      "were shown"
+     ]
+    },
+    {
+     "sentence": "She ___ (offer) a job in Dublin last week, but she turned it down.",
+     "answers": [
+      "was offered"
+     ]
+    },
+    {
+     "sentence": "I ___ (never / ask) for my opinion before. You're the first!",
+     "answers": [
+      "have never been asked"
+     ]
+    },
+    {
+     "sentence": "The players ___ (tell) to arrive early tomorrow.",
+     "answers": [
+      "have been told",
+      "were told",
+      "are being told",
+      "will be told",
+      "are told"
+     ]
+    },
+    {
+     "sentence": "He ___ (promise) a pay rise, but he never got it.",
+     "answers": [
+      "was promised",
+      "had been promised",
+      "'d been promised"
      ]
     }
    ]
@@ -346,7 +784,8 @@
     {
      "sentence": "The results ___ (publish) next week.",
      "answers": [
-      "will be published"
+      "will be published",
+      "are going to be published"
      ]
     },
     {
@@ -362,7 +801,150 @@
       "should be solved"
      ]
     }
+   ],
+   [
+    {
+     "sentence": "While the hall ___ (paint), lessons ___ (hold) in the library.",
+     "blanks": [
+      [
+       "was being painted"
+      ],
+      [
+       "were held",
+       "were being held"
+      ]
+     ]
+    },
+    {
+     "sentence": "The thieves ___ (catch) yesterday, but the jewels ___ (not / find) yet.",
+     "blanks": [
+      [
+       "were caught"
+      ],
+      [
+       "haven't been found",
+       "have not been found"
+      ]
+     ]
+    },
+    {
+     "sentence": "Your order ___ (send) as soon as the money ___ (receive).",
+     "blanks": [
+      [
+       "will be sent"
+      ],
+      [
+       "has been received",
+       "is received"
+      ]
+     ]
+    },
+    {
+     "sentence": "English ___ (speak) here, so you needn't worry if German ___ (not / understand).",
+     "blanks": [
+      [
+       "is spoken"
+      ],
+      [
+       "isn't understood",
+       "is not understood"
+      ]
+     ]
+    },
+    {
+     "sentence": "The letter ___ (should / post) last week. Why ___ (it / not / send)?",
+     "blanks": [
+      [
+       "should have been posted"
+      ],
+      [
+       "wasn't it sent",
+       "was it not sent",
+       "hasn't it been sent",
+       "has it not been sent"
+      ]
+     ]
+    },
+    {
+     "sentence": "When we got there, we found that the concert ___ (cancel) and nobody ___ (tell).",
+     "blanks": [
+      [
+       "had been cancelled",
+       "was cancelled"
+      ],
+      [
+       "had been told",
+       "was told"
+      ]
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "Somebody has eaten my sandwich. → My sandwich ___.",
+     "answers": [
+      "has been eaten"
+     ]
+    },
+    {
+     "sentence": "They are building two new schools. → Two new schools ___.",
+     "answers": [
+      "are being built"
+     ]
+    },
+    {
+     "sentence": "People must not park cars here. → Cars ___ here.",
+     "answers": [
+      "must not be parked",
+      "mustn't be parked"
+     ]
+    },
+    {
+     "sentence": "A dog bit the postman. → The postman ___ by a dog.",
+     "answers": [
+      "was bitten",
+      "got bitten"
+     ]
+    },
+    {
+     "sentence": "Somebody was following us. → We ___.",
+     "answers": [
+      "were being followed"
+     ]
+    },
+    {
+     "sentence": "The neighbours will take care of the cat. → The cat ___ by the neighbours.",
+     "answers": [
+      "will be taken care of",
+      "is going to be taken care of"
+     ]
+    }
    ]
+  ]
+ },
+ "exerciseTitles": {
+  "leicht": [
+   "",
+   "",
+   "Zu Hause",
+   "In der Schule"
+  ],
+  "mittel": [
+   "",
+   "",
+   "Zeitformen mischen",
+   "Fragen und Verneinungen"
+  ],
+  "schwer": [
+   "",
+   "",
+   "Nachrichten",
+   "Zwei Objekte"
+  ],
+  "profi": [
+   "",
+   "Zwei Lücken",
+   "Vom Aktiv zum Passiv"
   ]
  },
  "multipleChoice": [
@@ -370,58 +952,65 @@
    "title": "Runde 1",
    "items": [
     {
-     "question": "The letter ___ by Tom.",
+     "question": "The first email ___ more than fifty years ago.",
      "options": [
-      "writes",
-      "was written"
+      "was sent",
+      "sent",
+      "has sent"
      ],
-     "correctIndex": 1
+     "correctIndex": 0
     },
     {
-     "question": "English ___ in many countries.",
+     "question": "Portuguese ___ in Brazil.",
      "options": [
       "speaks",
-      "is spoken"
+      "is spoken",
+      "is speaking"
      ],
      "correctIndex": 1
     },
     {
-     "question": "The homework must ___ by Friday.",
+     "question": "All essays must ___ by Friday.",
      "options": [
-      "finish",
-      "be finished"
+      "be handed in",
+      "hand in",
+      "been handed in"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "This radio station ___ by thousands of drivers every morning.",
+     "options": [
+      "listens to",
+      "is listened",
+      "is listened to"
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "Several roofs ___ in last night's storm.",
+     "options": [
+      "damaged",
+      "were damaged",
+      "have damaged"
      ],
      "correctIndex": 1
     },
     {
-     "question": "This song ___ on the radio every day.",
+     "question": "The bins ___ every Tuesday.",
      "options": [
-      "plays",
-      "is played"
+      "are emptied",
+      "empty",
+      "are emptying"
      ],
-     "correctIndex": 1
+     "correctIndex": 0
     },
     {
-     "question": "The window ___ during the storm.",
+     "question": "A report on the accident must ___ today.",
      "options": [
-      "broke",
-      "was broken"
-     ],
-     "correctIndex": 1
-    },
-    {
-     "question": "This cake ___ every day.",
-     "options": [
-      "bakes",
-      "is baked"
-     ],
-     "correctIndex": 1
-    },
-    {
-     "question": "The report must ___ today.",
-     "options": [
-      "finish",
-      "be finished"
+      "write",
+      "be written",
+      "be writing"
      ],
      "correctIndex": 1
     }
@@ -431,52 +1020,194 @@
    "title": "Runde 2",
    "items": [
     {
-     "question": "This app ___ next month.",
+     "question": "Her next album ___ next month.",
      "options": [
-      "updates",
-      "will be updated"
+      "will release",
+      "will be released",
+      "releases it"
      ],
      "correctIndex": 1
     },
     {
-     "question": "The door ___ yesterday.",
+     "question": "The vase ___ when the cat jumped onto the shelf.",
      "options": [
-      "broke",
-      "was broken"
+      "got broken",
+      "got break",
+      "was breaking"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "I can't use the lift. It ___ .",
+     "options": [
+      "is being repaired",
+      "is repairing",
+      "repairs"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "Nothing ___ since you left.",
+     "options": [
+      "has been change",
+      "is been changed",
+      "has been changed"
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "English breakfast tea ___ with milk by many people.",
+     "options": [
+      "is drank",
+      "drinks",
+      "is drunk"
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "The prisoners ___ to leave their cells.",
+     "options": [
+      "weren't allowed",
+      "didn't allowed",
+      "weren't allow"
+     ],
+     "correctIndex": 0
+    }
+   ]
+  },
+  {
+   "title": "Welche Zeit?",
+   "items": [
+    {
+     "question": "Rice ___ in many parts of Asia.",
+     "options": [
+      "grows it",
+      "is growing",
+      "is grown"
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "The first modern Olympics ___ in Athens in 1896.",
+     "options": [
+      "were held",
+      "are held",
+      "have been held"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "Wait a moment, your table ___ right now.",
+     "options": [
+      "is being prepared",
+      "is preparing",
+      "prepares"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "Don't worry, the dishes ___ already.",
+     "options": [
+      "have washed",
+      "have been washed",
+      "were being washed"
      ],
      "correctIndex": 1
     },
     {
-     "question": "This bread ___ fresh daily.",
+     "question": "The new timetable ___ next week.",
      "options": [
-      "bakes",
-      "is baked"
+      "will be published",
+      "will publish",
+      "publishes"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "Helmets ___ on the building site at all times.",
+     "options": [
+      "must wear",
+      "must be wear",
+      "must be worn"
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "The room smelled of paint because it ___ the day before.",
+     "options": [
+      "has been painted",
+      "had been painted",
+      "had painted"
+     ],
+     "correctIndex": 1
+    }
+   ]
+  },
+  {
+   "title": "Aktiv oder Passiv?",
+   "items": [
+    {
+     "question": "A lot of bikes ___ outside our school.",
+     "options": [
+      "park",
+      "are parking them",
+      "are parked"
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "The accident ___ on the corner of our street.",
+     "options": [
+      "was happened",
+      "happened",
+      "has been happened"
      ],
      "correctIndex": 1
     },
     {
-     "question": "The task must ___ soon.",
+     "question": "Which sentence is passive?",
      "options": [
-      "complete",
-      "be completed"
+      "The house was sold in May.",
+      "The man sold his house in May.",
+      "The house is very old."
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "Active: \"They gave Sam a medal.\" Passive: …",
+     "options": [
+      "Sam has given a medal.",
+      "Sam was given a medal.",
+      "A medal was given Sam by."
      ],
      "correctIndex": 1
     },
     {
-     "question": "This song ___ next year.",
+     "question": "This photo was taken ___ a famous war reporter.",
      "options": [
-      "releases",
-      "will be released"
+      "by",
+      "from",
+      "of"
      ],
-     "correctIndex": 1
+     "correctIndex": 0
     },
     {
-     "question": "The window ___ last night.",
+     "question": "The baby ___ by her grandparents while we were out.",
      "options": [
-      "broke",
-      "was broken"
+      "was looked after",
+      "looked after",
+      "was looked"
      ],
-     "correctIndex": 1
+     "correctIndex": 0
+    },
+    {
+     "question": "Who ___ by?",
+     "options": [
+      "did the telephone invent",
+      "the telephone was invented",
+      "was the telephone invented"
+     ],
+     "correctIndex": 2
     }
    ]
   }
@@ -555,7 +1286,7 @@
     },
     {
      "left": "English is spoken",
-     "right": "all over the world."
+     "right": "in many countries, including Australia."
     },
     {
      "left": "At the moment, a new bridge",
@@ -563,15 +1294,323 @@
     },
     {
      "left": "My bike has been",
-     "right": "stolen!"
+     "right": "stolen, so I have to walk."
     },
     {
-     "left": "The results will be",
-     "right": "published tomorrow."
+     "left": "Our exam marks will be",
+     "right": "announced next week."
     },
     {
-     "left": "The homework must be",
-     "right": "finished by Friday."
+     "left": "Your essay must be",
+     "right": "handed in by Friday."
+    }
+   ]
+  },
+  {
+   "format": "order",
+   "title": "Sätze bauen",
+   "subtitle": "Passivsätze",
+   "instruction": "Bring die Wörter in die richtige Reihenfolge.",
+   "items": [
+    "The window was broken by a football.",
+    "Our car is being repaired at the moment.",
+    "When was the Berlin Wall built?",
+    "The keys have not been found yet.",
+    "All homework must be handed in on Friday.",
+    "The visitors were shown round the old castle."
+   ]
+  },
+  {
+   "format": "free",
+   "title": "Umformen",
+   "subtitle": "Aktiv wird Passiv",
+   "instruction": "Schreibe den Satz im Passiv. Die by-Angabe brauchst du nur, wenn sie in der Lösung wichtig ist: bei Namen ja, bei „somebody“ oder „they“ nein.",
+   "items": [
+    {
+     "task": "Passiv: Somebody stole my umbrella.",
+     "answers": [
+      "My umbrella was stolen."
+     ]
+    },
+    {
+     "task": "Passiv: They sell fresh eggs here.",
+     "answers": [
+      "Fresh eggs are sold here."
+     ]
+    },
+    {
+     "task": "Passiv: Emma painted this picture.",
+     "answers": [
+      "This picture was painted by Emma."
+     ]
+    },
+    {
+     "task": "Passiv: Workers are repairing the roof.",
+     "answers": [
+      "The roof is being repaired.",
+      "The roof is being repaired by workers."
+     ]
+    },
+    {
+     "task": "Passiv: Someone has cleaned the kitchen.",
+     "answers": [
+      "The kitchen has been cleaned."
+     ]
+    },
+    {
+     "task": "Passiv: They will open the pool in May.",
+     "answers": [
+      "The pool will be opened in May.",
+      "In May the pool will be opened."
+     ]
+    },
+    {
+     "task": "Passiv: You must switch off all phones.",
+     "answers": [
+      "All phones must be switched off.",
+      "All phones have to be switched off."
+     ]
+    }
+   ]
+  },
+  {
+   "format": "free",
+   "title": "Fehler korrigieren",
+   "subtitle": "Passiv richtig bilden",
+   "instruction": "In jedem Satz steckt ein Fehler. Schreibe den Satz richtig.",
+   "items": [
+    {
+     "task": "The cake was baken by my aunt.",
+     "answers": [
+      "The cake was baked by my aunt."
+     ]
+    },
+    {
+     "task": "This bridge built in 1932.",
+     "answers": [
+      "This bridge was built in 1932."
+     ]
+    },
+    {
+     "task": "The documents are been checked at the moment.",
+     "answers": [
+      "The documents are being checked at the moment."
+     ]
+    },
+    {
+     "task": "A lot of money have been spent.",
+     "answers": [
+      "A lot of money has been spent."
+     ]
+    },
+    {
+     "task": "The problem must solved today.",
+     "answers": [
+      "The problem must be solved today."
+     ]
+    },
+    {
+     "task": "When was built your house?",
+     "answers": [
+      "When was your house built?"
+     ]
+    },
+    {
+     "task": "The thief was arrested from the police.",
+     "answers": [
+      "The thief was arrested by the police."
+     ]
+    }
+   ]
+  },
+  {
+   "format": "free",
+   "title": "Übersetzen",
+   "subtitle": "Passiv auf Englisch",
+   "instruction": "Übersetze ins Englische.",
+   "items": [
+    {
+     "task": "Hier wird Englisch gesprochen.",
+     "answers": [
+      "English is spoken here."
+     ]
+    },
+    {
+     "task": "Mein Fahrrad wurde gestern gestohlen.",
+     "answers": [
+      "My bike was stolen yesterday.",
+      "Yesterday my bike was stolen.",
+      "My bike got stolen yesterday."
+     ]
+    },
+    {
+     "task": "Das Haus wird gerade gestrichen.",
+     "answers": [
+      "The house is being painted.",
+      "The house is being painted at the moment.",
+      "The house is being painted right now.",
+      "The house is just being painted.",
+      "The house is currently being painted."
+     ]
+    },
+    {
+     "task": "Mir wurde ein Job angeboten.",
+     "answers": [
+      "I was offered a job.",
+      "I have been offered a job.",
+      "A job was offered to me.",
+      "A job has been offered to me."
+     ]
+    },
+    {
+     "task": "Die Fenster sind noch nicht geputzt worden.",
+     "answers": [
+      "The windows haven't been cleaned yet.",
+      "The windows have not yet been cleaned."
+     ]
+    },
+    {
+     "task": "Der Brief muss heute abgeschickt werden.",
+     "answers": [
+      "The letter must be sent today.",
+      "The letter has to be sent today.",
+      "The letter must be posted today.",
+      "The letter has to be posted today.",
+      "The letter needs to be sent today.",
+      "The letter needs to be posted today."
+     ]
+    }
+   ]
+  },
+  {
+   "format": "sort",
+   "title": "Zuordnen",
+   "subtitle": "Aktiv oder Passiv?",
+   "instruction": "Steht der Satz im Aktiv oder im Passiv?",
+   "categories": [
+    "Aktiv",
+    "Passiv"
+   ],
+   "items": [
+    {
+     "text": "The children are feeding the ducks.",
+     "cat": 0
+    },
+    {
+     "text": "My aunt has sold her car.",
+     "cat": 0
+    },
+    {
+     "text": "The police will question him.",
+     "cat": 0
+    },
+    {
+     "text": "She was reading the news.",
+     "cat": 0
+    },
+    {
+     "text": "The ducks are being fed.",
+     "cat": 1
+    },
+    {
+     "text": "The car has been sold.",
+     "cat": 1
+    },
+    {
+     "text": "He will be questioned.",
+     "cat": 1
+    },
+    {
+     "text": "The news was read at six.",
+     "cat": 1
+    }
+   ]
+  },
+  {
+   "format": "spot",
+   "title": "Fehler finden",
+   "subtitle": "Aktiv und Passiv verwechselt",
+   "instruction": "Tippe das falsche Wort an und schreibe die Korrektur daneben.",
+   "items": [
+    {
+     "sentence": "My grandfather was born in a village and was grow up there.",
+     "wrong": [
+      8,
+      9
+     ],
+     "answers": [
+      "grew"
+     ]
+    },
+    {
+     "sentence": "The songs are record in a small studio.",
+     "wrong": 3,
+     "answers": [
+      "recorded"
+     ]
+    },
+    {
+     "sentence": "A new hospital will built next year.",
+     "wrong": 4,
+     "answers": [
+      "be built"
+     ]
+    },
+    {
+     "sentence": "The match was cancel because of the snow.",
+     "wrong": 3,
+     "answers": [
+      "cancelled"
+     ]
+    },
+    {
+     "sentence": "These computers have been using for years.",
+     "wrong": 4,
+     "answers": [
+      "used"
+     ]
+    },
+    {
+     "sentence": "The accident was happened at midnight.",
+     "wrong": [
+      2,
+      3
+     ],
+     "answers": [
+      "happened"
+     ]
+    }
+   ]
+  },
+  {
+   "format": "match",
+   "title": "Satzhälften verbinden",
+   "subtitle": "Was passt zusammen?",
+   "instruction": "Verbinde die Satzanfänge mit dem passenden Ende.",
+   "pairs": [
+    {
+     "left": "Penicillin",
+     "right": "was discovered by Alexander Fleming."
+    },
+    {
+     "left": "The pyramids at Giza",
+     "right": "were built as tombs for kings."
+    },
+    {
+     "left": "Most of the world's cocoa",
+     "right": "is grown in West Africa."
+    },
+    {
+     "left": "\"Romeo and Juliet\"",
+     "right": "was written by Shakespeare."
+    },
+    {
+     "left": "Your parcel",
+     "right": "will be delivered between nine and twelve."
+    },
+    {
+     "left": "Visitors",
+     "right": "are asked not to touch the paintings."
     }
    ]
   }

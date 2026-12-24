@@ -2,30 +2,40 @@
  "title": "A Day at the Zoo",
  "grade": 5,
  "listening": true,
- "text": "Last weekend, my family and I went to the zoo. It was a sunny day, so a lot of people were there. First, we visited the elephants, which were having a bath in a big pool of water.\n\nAfter that, we walked to the monkey area. The monkeys were very funny — one of them tried to steal a banana from a visitor's bag! My little sister loved the penguins the most because they were swimming so fast.\n\nAt midday, we had lunch at a small café inside the zoo. In the afternoon, we watched a show with parrots that could say a few words. Before we went home, we bought some postcards from the gift shop. It was a wonderful day for the whole family.",
+ "text": "Ben: Hi Anna! What did you do at the weekend?\n\nAnna: Oh, it was great! My family and I went to the zoo on Saturday. It was a sunny day, so there were lots of people there. We had to wait at the entrance for half an hour!\n\nBen: What did you see first?\n\nAnna: The elephants. They were having a bath in a big pool of water. The baby elephant splashed my dad, and his shirt got completely wet.\n\nBen: Poor man!\n\nAnna: He laughed about it. After that, we walked to the monkeys. They were very funny. One of them tried to steal a banana from a woman's bag!\n\nBen: Really? And did your little sister like the zoo?\n\nAnna: She loved it, especially the penguins, because they were swimming so fast. She didn't want to leave them.\n\nBen: Did you have lunch there?\n\nAnna: Yes, at midday we had sandwiches at a small café inside the zoo. In the afternoon, we watched a show with parrots. One parrot said “Hello” and then “Goodbye”.\n\nBen: Did you buy anything?\n\nAnna: Just some postcards from the gift shop. This one is for you. It's got a penguin on it!\n\nBen: Wow, thank you!",
  "questions": [
   {
-   "question": "What were the elephants doing?",
+   "question": "Why were there lots of people at the zoo?",
    "options": [
-    "Sleeping",
-    "Eating leaves",
-    "Having a bath",
-    "Walking around"
+    "The weather was nice",
+    "Tickets were free that day",
+    "There was a new baby animal",
+    "It was a school trip"
    ],
-   "correctIndex": 2
+   "correctIndex": 0
+  },
+  {
+   "question": "What happened to Anna's dad at the elephant pool?",
+   "options": [
+    "He got very wet",
+    "He fell into the water",
+    "He lost his shirt",
+    "He dropped his camera"
+   ],
+   "correctIndex": 0
   },
   {
    "question": "What did one monkey try to do?",
    "options": [
-    "Climb the highest tree",
-    "Steal a banana",
-    "Run away",
-    "Sleep"
+    "Climb on Anna's dad",
+    "Take a woman's fruit",
+    "Jump out of the zoo",
+    "Open the café door"
    ],
    "correctIndex": 1
   },
   {
-   "question": "Which animal did the little sister love most?",
+   "question": "Which animals did Anna's little sister like best?",
    "options": [
     "The elephants",
     "The monkeys",
@@ -35,29 +45,39 @@
    "correctIndex": 2
   },
   {
-   "question": "Where did they buy postcards?",
+   "question": "What did the family have for lunch?",
    "options": [
-    "At the café",
-    "At the entrance",
-    "At the gift shop",
-    "They didn't buy any"
+    "Pizza",
+    "Fish and chips",
+    "Soup",
+    "Sandwiches"
+   ],
+   "correctIndex": 3
+  },
+  {
+   "question": "What could one of the parrots do?",
+   "options": [
+    "Count to ten",
+    "Sing a whole song",
+    "Say two words",
+    "Ride a small bike"
    ],
    "correctIndex": 2
   },
   {
-   "question": "What does the monkey trying to steal a banana suggest about monkeys at the zoo?",
+   "question": "What does Anna give Ben?",
    "options": [
-    "They are usually very dangerous towards visitors",
-    "They can be mischievous and curious around people",
-    "They are typically asleep during the day",
-    "They generally avoid contact with visitors"
+    "A photo of her sister",
+    "A card with a bird on it",
+    "A toy elephant",
+    "A ticket for the zoo"
    ],
    "correctIndex": 1
   }
  ],
  "trueFalse": [
   {
-   "question": "It was a rainy day.",
+   "question": "Anna's family went to the zoo on a rainy day.",
    "options": [
     "richtig",
     "falsch",
@@ -66,7 +86,7 @@
    "correctIndex": 1
   },
   {
-   "question": "A monkey tried to steal a banana.",
+   "question": "They had to wait before they could get in.",
    "options": [
     "richtig",
     "falsch",
@@ -75,7 +95,7 @@
    "correctIndex": 0
   },
   {
-   "question": "The narrator's sister liked the penguins best.",
+   "question": "Anna's dad was not angry about his wet shirt.",
    "options": [
     "richtig",
     "falsch",
@@ -84,7 +104,16 @@
    "correctIndex": 0
   },
   {
-   "question": "They had lunch at a restaurant outside the zoo.",
+   "question": "One monkey was interested in a banana.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "They had lunch in a restaurant outside the zoo.",
    "options": [
     "richtig",
     "falsch",
@@ -93,13 +122,13 @@
    "correctIndex": 1
   },
   {
-   "question": "The parrots could say a few words.",
+   "question": "The postcards cost one pound each.",
    "options": [
     "richtig",
     "falsch",
     "nicht im Text"
    ],
-   "correctIndex": 0
+   "correctIndex": 2
   }
  ],
  "openQuestions": [
@@ -108,8 +137,50 @@
    "sample": "I would like to see the penguins, like the little sister in the text, because I find it fascinating how fast and graceful they are in water, even though they look a bit clumsy on land."
   },
   {
-   "question": "Do you think keeping animals in zoos is a good idea? Why or why not?",
-   "sample": "I think it depends on the zoo. Good zoos can help protect endangered animals and teach visitors about nature, but animals also need enough space to feel comfortable, which isn't always the case."
+   "question": "Do you think it is a good idea to keep animals in zoos? Why or why not?",
+   "sample": "I think good zoos are OK because they help rare animals and children can learn about them. But the animals need a lot of space."
+  }
+ ],
+ "keywords": [
+  {
+   "en": "zoo",
+   "de": "Zoo"
+  },
+  {
+   "en": "entrance",
+   "de": "Eingang"
+  },
+  {
+   "en": "elephant",
+   "de": "Elefant"
+  },
+  {
+   "en": "to splash",
+   "de": "nass spritzen"
+  },
+  {
+   "en": "monkey",
+   "de": "Affe"
+  },
+  {
+   "en": "to steal",
+   "de": "stehlen"
+  },
+  {
+   "en": "penguin",
+   "de": "Pinguin"
+  },
+  {
+   "en": "midday",
+   "de": "Mittag"
+  },
+  {
+   "en": "parrot",
+   "de": "Papagei"
+  },
+  {
+   "en": "gift shop",
+   "de": "Andenkenladen"
   }
  ]
 }

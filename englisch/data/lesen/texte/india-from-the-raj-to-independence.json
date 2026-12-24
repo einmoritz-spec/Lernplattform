@@ -1,7 +1,7 @@
 {
  "title": "India – From the Raj to Independence",
  "grade": 11,
- "text": "At midnight on 15 August 1947, Jawaharlal Nehru, soon to be India's first Prime Minister, spoke to the Constituent Assembly in Delhi. \"At the stroke of the midnight hour,\" he said, \"when the world sleeps, India will awake to life and freedom.\" After almost two hundred years of British rule, India was independent. But the moment of triumph was also the beginning of a tragedy.\n\nBritish influence in India began not with soldiers of the Crown but with a trading company. The East India Company arrived around 1600 to buy spices, cotton and tea. After winning the Battle of Plassey in 1757, it gradually took control of large parts of the subcontinent, with its own army and tax system. After a large-scale uprising in 1857, which the British called the \"Indian Mutiny\" and many Indians call the \"First War of Independence\", the British government took over direct control. The period that followed, until 1947, is known as the British Raj.\n\nThe Raj brought railways, a postal system and English-language universities, and the British liked to present their rule as a civilising mission. Indian historians, however, point out that the colony was run mainly in Britain's interest. Local industries such as cotton weaving were destroyed by cheap British imports, taxes were high, and millions of people died in famines that colonial policies made worse.\n\nIn the twentieth century, the independence movement grew stronger. Its most famous leader, Mahatma Gandhi, developed a strategy of non-violent resistance. In 1930 he led the Salt March, walking almost 400 kilometres to the sea to make salt himself and break the British salt monopoly. Tens of thousands followed his example and were arrested. After the Second World War, Britain was exhausted and could no longer hold on to its empire.\n\nIndependence, however, came with partition. The subcontinent was divided into a mainly Hindu India and a mainly Muslim Pakistan. The borders were drawn in a hurry, and millions of people found themselves on the \"wrong\" side. In one of the largest migrations in history, an estimated 10 to 20 million people fled, and between several hundred thousand and two million were killed in violence between religious groups.\n\nThe legacy of British rule is still visible today. India is the world's largest democracy and a member of the Commonwealth. English remains an official language alongside Hindi and is the language of higher education, business and the courts – and a key reason why Indian professionals are so successful on the global job market. At the same time, debates about the colonial past continue, for example about artefacts in British museums and about whether Britain should apologise for crimes committed under its rule.",
+ "text": "Shortly before midnight on 14 August 1947, Jawaharlal Nehru, soon to be India's first Prime Minister, spoke to the Constituent Assembly in Delhi. \"At the stroke of the midnight hour,\" he said, \"when the world sleeps, India will awake to life and freedom.\" After almost two hundred years of British rule, India was independent. But the moment of triumph was also the beginning of a tragedy.\n\nBritish influence in India began not with soldiers of the Crown but with a trading company. The East India Company arrived around 1600 to buy spices, cotton and silk. After winning the Battle of Plassey in 1757, it gradually took control of large parts of the subcontinent, with its own army and tax system. After a large-scale uprising in 1857, which the British called the \"Indian Mutiny\" and many Indians call the \"First War of Independence\", the British government took over direct control. The period that followed, until 1947, is known as the British Raj.\n\nThe Raj brought railways, a postal system and English-language universities, and the British liked to present their rule as a civilising mission. Indian historians, however, point out that the colony was run mainly in Britain's interest. Local industries such as cotton weaving were destroyed by cheap British imports, taxes were high, and millions of people died in famines that colonial policies made worse.\n\nIn the twentieth century, the independence movement grew stronger. Its most famous leader, Mahatma Gandhi, developed a strategy of non-violent resistance. In 1930 he led the Salt March, walking almost 400 kilometres to the sea to make salt himself and break the British salt monopoly. Tens of thousands followed his example and were arrested. After the Second World War, Britain was exhausted and could no longer hold on to its empire.\n\nIndependence, however, came with partition. The subcontinent was divided into a mainly Hindu India and a mainly Muslim Pakistan. The borders were drawn in a hurry, and millions of people found themselves on the \"wrong\" side. In one of the largest migrations in history, an estimated 10 to 20 million people fled, and between several hundred thousand and two million were killed in violence between religious groups.\n\nThe legacy of British rule is still visible today. India is the world's largest democracy and a member of the Commonwealth. English remains an official language alongside Hindi and is the language of higher education, business and the courts – and a key reason why Indian professionals are so successful on the global job market. At the same time, debates about the colonial past continue, for example about artefacts in British museums and about whether Britain should apologise for crimes committed under its rule.",
  "questions": [
   {
    "question": "How did British influence in India begin?",
@@ -52,11 +52,41 @@
     "The postal system"
    ],
    "correctIndex": 2
+  },
+  {
+   "question": "Why does the author quote Nehru at the beginning?",
+   "options": [
+    "To prove that Nehru had been against the partition of India",
+    "To show that the British wrote his speech for the occasion",
+    "To explain how the East India Company first came to India",
+    "To capture the hope of the moment before turning to the tragedy"
+   ],
+   "correctIndex": 3
+  },
+  {
+   "question": "What does the author suggest by writing that the British 'liked to present' their rule as a civilising mission?",
+   "options": [
+    "This self-image did not necessarily match the reality",
+    "The British were not at all interested in how others saw them",
+    "Indian historians fully agreed with this description",
+    "The British openly admitted that they only wanted profit"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "In the last paragraph, the word 'legacy' refers to …",
+   "options": [
+    "the money Britain still pays to India",
+    "a law passed by the Indian parliament",
+    "what British rule has left behind",
+    "the British royal family's property"
+   ],
+   "correctIndex": 2
   }
  ],
  "trueFalse": [
   {
-   "question": "Nehru gave his famous speech at midnight on 15 August 1947.",
+   "question": "Nehru spoke to the Assembly as India was about to become independent.",
    "options": [
     "richtig",
     "falsch",
@@ -160,6 +190,26 @@
   {
    "en": "apologise",
    "de": "sich entschuldigen"
+  }
+ ],
+ "examTasks": [
+  {
+   "part": "Comprehension",
+   "prompt": "Outline the stages by which British control over India developed and ended.",
+   "words": "ca. 150 Wörter",
+   "sample": "British involvement in India started with trade. Around 1600 the East India Company arrived in order to buy goods such as spices and cotton. Following its victory at Plassey in 1757, the company gained power over large areas and ran them with its own soldiers and taxes.<br><br>A major uprising in 1857 led to an important change: the British government replaced the company and ruled India directly. This period, the Raj, lasted until 1947.<br><br>In the twentieth century, resistance to foreign rule increased. Gandhi became the best-known leader of the movement and used non-violent methods, for instance the Salt March of 1930, which caused many Indians to follow him. After the Second World War, Britain no longer had the strength to keep its empire. India became independent in August 1947, but at the same time the subcontinent was split into India and Pakistan."
+  },
+  {
+   "part": "Analysis",
+   "prompt": "Analyse how the author contrasts different views of British rule in India.",
+   "words": "ca. 200 Wörter",
+   "sample": "The author shows that the history of British India can be told in more than one way. Already the names of the events of 1857 make this clear: what the British called the 'Indian Mutiny' is for many Indians the 'First War of Independence'. A mutiny is a rebellion against legitimate authority, whereas a war of independence is a just fight against foreign power. By placing both terms side by side, the author reveals how language reflects a point of view.<br><br>The paragraph on the Raj is built on a similar contrast. First, three achievements are listed: railways, a postal system and universities. Then the cautious phrase 'liked to present' casts doubt on the idea of a 'civilising mission'. The word 'however' introduces the Indian perspective. It is supported by concrete examples: ruined industries, high taxes and deadly famines. These take up more space than the advantages and carry more emotional weight.<br><br>The final paragraph again balances positive aspects, such as the role of English, with unresolved debates about museum objects and an apology. The author therefore avoids an open judgement, but the selection of details leaves the reader with a critical picture of colonial rule."
+  },
+  {
+   "part": "Evaluation",
+   "prompt": "Comment on the view that Gandhi's strategy of non-violent resistance could still be successful today.",
+   "words": "ca. 200 Wörter",
+   "sample": "Gandhi showed that people without weapons can challenge a mighty empire. But would his method work today?<br><br>In my opinion, it still has great strengths. Peaceful action allows people of all ages to take part. When protesters remain calm and the authorities use force, public sympathy usually turns to the protesters. Violence, by contrast, often frightens off possible supporters. Today, mobile phones can also spread such images around the world within seconds. A simple, symbolic action like the Salt March could attract enormous attention.<br><br>Nevertheless, there are limits. Non-violence works best when a government cares about its reputation or depends on the cooperation of the people. A ruthless dictatorship may control the media, switch off the internet and arrest thousands without fear of consequences. It should also not be forgotten that Britain was weakened by the Second World War, so Gandhi's success had more than one cause.<br><br>All in all, non-violent resistance is no guarantee of victory. However, it gives a movement moral authority and makes a peaceful future more likely afterwards. That is why it remains the choice I would defend, even when progress is slow."
   }
  ]
 }

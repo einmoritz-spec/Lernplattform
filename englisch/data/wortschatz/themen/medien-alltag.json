@@ -35,7 +35,7 @@
   {
    "en": "keyboard",
    "de": "Tastatur",
-   "example": "The [keyboard] has a new key for emojis."
+   "example": "I can type quite fast on this [keyboard]."
   },
   {
    "en": "mouse",
@@ -54,7 +54,7 @@
   },
   {
    "en": "to play games",
-   "de": "spielen (Computerspiele)",
+   "de": "am Computer spielen",
    "example": "I'm allowed to [play games] for one hour a day."
   },
   {
@@ -98,9 +98,9 @@
    "example": "Can you [send] me the photo?"
   },
   {
-   "en": "to call",
-   "de": "anrufen",
-   "example": "I'll [call] you after dinner."
+   "en": "to switch over",
+   "de": "umschalten",
+   "example": "This film is boring. Let's [switch over] to the other channel."
   },
   {
    "en": "password",
@@ -156,6 +156,31 @@
    "en": "screen time",
    "de": "Bildschirmzeit",
    "example": "My parents say I have too much [screen time]."
+  },
+  {
+   "en": "remote control",
+   "de": "Fernbedienung",
+   "example": "Where's the [remote control]? I want to change the channel."
+  },
+  {
+   "en": "to record",
+   "de": "aufnehmen",
+   "example": "Can you [record] the film? I'll watch it later."
+  },
+  {
+   "en": "email",
+   "de": "E-Mail",
+   "example": "I sent my teacher an [email] with my homework."
+  },
+  {
+   "en": "webcam",
+   "de": "Webcam",
+   "example": "We can see each other because my laptop has a [webcam]."
+  },
+  {
+   "en": "file",
+   "de": "Datei",
+   "example": "I saved the [file] on my computer."
   }
  ]
 }
