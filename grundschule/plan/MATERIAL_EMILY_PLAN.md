@@ -367,7 +367,7 @@ Vorgabe von Moritz: nur wirklich Gutes. Übernommen sind Ideen, neu gebaut, kein
 
 **Eingebaut:** Die durstige Blume (23) und Der Weg zum Licht (34) in „Pflanzen – Aufbau und Wachstum“, Das Geheimnis des schwarzen Filzstifts (8) in „Materialien“, Wandernde Farben (20) in „Wasser“, Luftballonrakete (16) in „Luft“ (vorher nur ein Stichwort).
 
-**Schon in der App (gleich oder besser):** 1, 3–7, 9–15, 18, 19, 22, 26–28, 30, 31, 33, 35–40.
+**Schon in der App (als Versuch, Idee, Station oder Beispielstunde):** 1, 3–7, 9–15, 18, 19, 22, 26–28, 30, 31, 33, 35–40.
 
 **Bewusst nicht:** Gesichtsfeld (2, keine freie Quelle mit Anleitung gefunden), Kartoffelbatterie (17, laut Karte unzuverlässig), Regenbogen im Glas (21, Dichte zeigt das schwimmende Ei einfacher), Ball im Luftstrom (29, Föhn, Erklärung zu schwer).
 
