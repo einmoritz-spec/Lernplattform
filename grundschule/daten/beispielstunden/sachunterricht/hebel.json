@@ -542,7 +542,7 @@
    "s": {
     "titel": "Der Lineal-Hebel",
     "groesse": 15,
-    "lin": "4",
+    "lin": "3",
     "klasse": "3"
    },
    "bs": [
@@ -631,7 +631,7 @@
      "anw": "Vergleiche Aufbau 1 und 3. Was ist bei Aufbau 1 besser, was ist schlechter?",
      "loesung": "Besser: Ich brauche weniger Kraft. Schlechter: Mein Finger muss weiter nach unten.",
      "niveau": 2,
-     "z": 3,
+     "z": 2,
      "lin": "",
      "typ": "aufgabe"
     },
@@ -639,7 +639,7 @@
      "anw": "Die Kiste ist schwer. Wohin legst du den Klotz unter die Latte? Begründe.",
      "loesung": "Nah an die Kiste. Dann ist mein Kraftarm lang und ich brauche weniger Kraft.",
      "niveau": 3,
-     "z": 3,
+     "z": 2,
      "lin": "",
      "typ": "aufgabe"
     },
@@ -659,7 +659,7 @@
    "s": {
     "titel": "Hebel-Detektive",
     "groesse": 15,
-    "lin": "4",
+    "lin": "3",
     "klasse": "3"
    },
    "bs": [
@@ -683,7 +683,7 @@
      "anw": "Schreibe auf: Was ist in A, B, C und D der Drehpunkt?",
      "loesung": "A: die Niete in der Mitte. B: der Klotz. C: das vordere Ende oben auf dem Deckel. D: die Mitte der Scheibe.",
      "niveau": 1,
-     "z": 3,
+     "z": 2,
      "lin": "",
      "typ": "aufgabe"
     },
@@ -691,7 +691,7 @@
      "anw": "Wo fasst du die Klinke D an, damit es leicht geht? Begründe mit dem Kraftarm.",
      "loesung": "Weit außen, weit weg vom Drehpunkt. Dann ist der Kraftarm lang und ich brauche weniger Kraft.",
      "niveau": 3,
-     "z": 3,
+     "z": 2,
      "lin": "",
      "typ": "aufgabe"
     }

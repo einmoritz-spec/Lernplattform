@@ -597,12 +597,13 @@
      "zl": 6,
      "sp": 2,
      "kopf": true,
-     "zh": 10,
+     "zh": 12,
      "align": "links",
      "breiten": "inhalt",
      "linien": "alle",
      "farbe": "grau",
-     "typ": "tabelle"
+     "typ": "tabelle",
+     "kh": 9
     },
     {
      "anw": "Kreise im Bild drei Gefahren ein.",
@@ -613,16 +614,16 @@
      "typ": "aufgabe"
     },
     {
-     "src": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 240 150' width='960' height='600' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M8 118H232M24 118v26M216 118v26'/%3E%3Cpath d='M58 118l10-16h92l-10 16z'/%3E%3Ctext x='88' y='114' font-family='sans-serif' font-size='11' text-anchor='middle' fill='black' stroke='none'%3EZEITUNG%3C/text%3E%3Cpath d='M114 108V66h18v42z' fill='white'/%3E%3Cpath d='M123 64c-10.8-1.8-12.6-14.4-5.4-23.4c0.9 6.3 4.5 7.2 5.4 5.4c-1.8-9 1.8-14.4 6.3-18c-0.9 10.8 9.9 15.3 8.1 25.2c-0.9 7.2-7.2 10.8-14.4 10.8z'/%3E%3Cpath d='M134 6h70M136 6q14 26-2 56t6 46M158 6q16 30-2 60t6 34M182 6q12 34 0 62t4 34M204 6v100'/%3E%3Cpath d='M20 118v-14h36v14M20 104l-4-16h36l4 16'/%3E%3Cpath d='M26 104l8-22M36 104l6-24M46 104l12-20'/%3E%3Ccircle cx='34' cy='82' r='3' fill='black'/%3E%3Ccircle cx='42' cy='80' r='3' fill='black'/%3E%3Ccircle cx='58' cy='84' r='3' fill='black'/%3E%3C/svg%3E",
-     "ratio": 0.625,
-     "breite": 60,
+     "src": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 260 150' width='1040' height='600' fill='none' stroke='%23111' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 122H254M20 122v24M240 122v24'/%3E%3Cpath d='M16 122v-16h52v16' fill='white'/%3E%3Cpath d='M16 106l8-10h52l-8 10zM68 122l8-10V96' fill='white'/%3E%3Cpath d='M28 104l6-30M42 104l2-32M54 104l10-28' stroke-width='3'/%3E%3Cg fill='%23111'%3E%3Ccircle cx='34' cy='73' r='4'/%3E%3Ccircle cx='44' cy='71' r='4'/%3E%3Ccircle cx='64' cy='75' r='4'/%3E%3C/g%3E%3Cpath d='M88 121l18-20h100l-14 20z' fill='white'/%3E%3Cpath d='M108 106h30' stroke-width='4'/%3E%3Cpath d='M103 112h38M99 117h38M167 106h28M164 111h27M160 116h27' stroke-width='1.3'/%3E%3Cpath d='M144 113V66h18v47q-9 5-18 0z' fill='white'/%3E%3Cpath d='M153 66v-6'/%3E%3Cpath d='M153 61c-11-1-13-13-6-22c1 6 4 7 6 5c-2-10 2-16 8-20c-2 11 9 16 7 26c-1 7-7 11-15 11z' fill='white'/%3E%3Cpath d='M158 8h94' stroke-width='4'/%3E%3Cpath d='M180 8c4 20-10 30-12 46c6 6 8 14 6 24c12-6 16-2 14 14c14-10 20-6 22 4c10-10 22-8 34-2V8z' fill='white'/%3E%3Cpath d='M196 10c2 30-14 46-10 68M216 10c2 30-10 48-6 76M236 10c2 34-6 56-2 80'/%3E%3C/svg%3E",
+     "ratio": 0.577,
+     "breite": 72,
      "align": "mitte",
      "rahmen": true,
      "unter": "",
      "typ": "bild"
     },
     {
-     "anw": "Was ist gefährlich?",
+     "anw": "Schreibe die drei Gefahren auf.",
      "loesung": "Vorhang an der Flamme, Kerze auf Zeitung, offene Schachtel.",
      "niveau": 0,
      "z": 2,
@@ -636,7 +637,7 @@
      "anw": "Male ein sicheres Lagerfeuer: Steine rundherum, Holz in der Mitte, ein Eimer Wasser.",
      "loesung": "Holz in der Mitte, ein Ring aus Steinen, daneben ein Eimer Wasser.",
      "niveau": 0,
-     "z": 10,
+     "z": 14,
      "lin": "0",
      "typ": "aufgabe"
     },

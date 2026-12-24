@@ -740,7 +740,7 @@
      "anw": "Schreibe den Satz zu deinem Schritt.",
      "loesung": "Zum Beispiel: Dann werden die Möhren gewaschen.",
      "niveau": 0,
-     "z": 1,
+     "z": 2,
      "lin": "2",
      "typ": "aufgabe"
     },
@@ -754,7 +754,7 @@
     },
     {
      "anw": "Male, womit ihr euer Geräusch macht.",
-     "loesung": "Eigene Zeichnung.",
+     "loesung": "",
      "niveau": 0,
      "z": 0,
      "lin": "",

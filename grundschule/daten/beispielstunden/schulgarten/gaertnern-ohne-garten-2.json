@@ -217,7 +217,7 @@
     "kommentar": "Die Größen werden mit den eigenen Messwerten gefüllt. Große Gefäße werden in Eimern gedacht, das verbindet Zehnerrechnen mit Anschauung.",
     "auftrag": [
      "10 Minuten",
-     "Ordnet die Gefäße, zählt die Eimer im Kübel und kreuzt die Größe an.",
+     "Ordnet die Gefäße, zählt die Eimer im Kübel und tragt die Größe ein.",
      "Klasse und Gruppe",
      "Größenschilder und Eimer",
      "Fertig, wenn jedes Gefäß eine Größe hat.",
@@ -620,7 +620,7 @@
    "name": "Messblatt: Wer passt in welches Gefäß?",
    "s": {
     "titel": "Wie viel Erde passt hinein?",
-    "groesse": 14,
+    "groesse": 15,
     "lin": "3",
     "klasse": "3"
    },
@@ -744,7 +744,7 @@
      "anw": "Unser Schild: Gefäß, Größe, Liter und Pflanze.",
      "loesung": "Beispiel: Eimer D, Größe S, 10 Liter, 1 Kopfsalat",
      "niveau": 0,
-     "z": 3,
+     "z": 2,
      "lin": "",
      "typ": "aufgabe"
     },

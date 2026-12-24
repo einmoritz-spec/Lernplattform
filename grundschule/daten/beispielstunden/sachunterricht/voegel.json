@@ -606,8 +606,8 @@
    "name": "Forscherbogen: Welcher Schnabel passt?",
    "s": {
     "titel": "Welcher Schnabel passt?",
-    "groesse": 14,
-    "lin": "4",
+    "groesse": 15,
+    "lin": "3",
     "klasse": "3"
    },
    "bs": [
@@ -615,7 +615,7 @@
      "anw": "Welches Werkzeug ist für welches Futter am besten? Schreibe deine Vermutung.",
      "loesung": "Ich vermute, dass die Pinzette am besten für die Würmer ist, weil sie spitz ist.",
      "niveau": 0,
-     "z": 3,
+     "z": 2,
      "lin": "",
      "typ": "aufgabe"
     },
@@ -674,7 +674,7 @@
      "anw": "Kreise in jeder Spalte die größte Summe ein. Welches Werkzeug war wofür am besten?",
      "loesung": "Zum Beispiel: Löffel für Körner, Pinzette für Würmer, Sieb für Futter im Wasser.",
      "niveau": 1,
-     "z": 3,
+     "z": 2,
      "lin": "",
      "typ": "aufgabe"
     },
@@ -682,7 +682,7 @@
      "anw": "Gibt es ein Werkzeug, das für alles gut ist? Begründe.",
      "loesung": "Nein. Jedes Werkzeug ist nur für manches Futter gut, weil seine Form nicht zu allem passt.",
      "niveau": 2,
-     "z": 3,
+     "z": 2,
      "lin": "",
      "typ": "aufgabe"
     }
@@ -694,7 +694,7 @@
    "s": {
     "titel": "Schnabel und Futter",
     "groesse": 15,
-    "lin": "4",
+    "lin": "3",
     "klasse": "3"
    },
    "bs": [
@@ -721,23 +721,23 @@
      "anw": "Welches Werkzeug aus dem Versuch passt am besten zum Schnabel des Rotkehlchens?",
      "loesung": "Die Pinzette, denn beide sind spitz.",
      "niveau": 1,
-     "z": 2,
+     "z": 1,
      "lin": "",
      "typ": "aufgabe"
     },
     {
      "anw": "Wähle einen Vogel. Warum passt sein Schnabel zu seinem Futter?",
-     "loesung": "Zum Beispiel: Der Schnabel des Neuntöters passt, weil er gekrümmt und scharf ist. Damit kann er Beute festhalten und zerteilen.",
+     "loesung": "Zum Beispiel: Der Neuntöter hat einen scharfen Haken. Damit zerteilt er Beute.",
      "niveau": 2,
-     "z": 3,
+     "z": 2,
      "lin": "",
      "typ": "aufgabe"
     },
     {
      "anw": "Vergleiche zwei Schnäbel. Was ist verschieden und warum?",
-     "loesung": "Zum Beispiel: Der Pinzetten-Schnabel ist spitz und spießt Würmer auf. Der Meißelschnabel ist stark, damit stochert der Grünspecht im Boden.",
+     "loesung": "Zum Beispiel: Der eine ist spitz und spießt Würmer. Der andere ist stark und stochert.",
      "niveau": 3,
-     "z": 3,
+     "z": 2,
      "lin": "",
      "typ": "aufgabe"
     }

@@ -671,12 +671,14 @@
      "zl": 7,
      "sp": 3,
      "kopf": true,
-     "zh": 26,
+     "zh": 29,
      "align": "mitte",
-     "breiten": "gleich",
+     "breiten": "eigen",
      "linien": "alle",
      "farbe": "gruen",
-     "typ": "tabelle"
+     "typ": "tabelle",
+     "kh": 14,
+     "spB": "32, 0, 55"
     }
    ]
   }

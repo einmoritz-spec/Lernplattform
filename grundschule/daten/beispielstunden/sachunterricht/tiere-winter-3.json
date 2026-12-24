@@ -571,8 +571,8 @@
    "name": "Versuchsprotokoll Mäuse",
    "s": {
     "titel": "Protokoll: Welche Maus kühlt zuerst aus?",
-    "groesse": 14,
-    "lin": "4",
+    "groesse": 15,
+    "lin": "3",
     "klasse": "3"
    },
    "bs": [
@@ -580,8 +580,8 @@
      "anw": "Gleich bei allen Mäusen ist:",
      "loesung": "Gläschen, Wassermenge, Starttemperatur, Platz und Zeit",
      "niveau": 0,
-     "z": 3,
-     "lin": "4",
+     "z": 2,
+     "lin": "3",
      "typ": "aufgabe"
     },
     {
@@ -632,31 +632,24 @@
      "zl": 6,
      "sp": 5,
      "kopf": true,
-     "zh": 14,
+     "zh": 16,
      "align": "links",
      "breiten": "inhalt",
      "linien": "alle",
      "farbe": "grau",
-     "typ": "tabelle"
+     "typ": "tabelle",
+     "kh": 14
     },
     {
      "anw": "Rechne: Start minus Nach dem Frieren ist der Unterschied. Beispiel: 40 − 28 = 12",
      "loesung": "Die Werte hängen von der Messung ab.",
      "niveau": 0,
-     "z": 3,
-     "lin": "4",
+     "z": 9,
+     "lin": "k5",
      "typ": "aufgabe"
     },
     {
      "typ": "umbruch"
-    },
-    {
-     "anw": "Male die Säulen. Ein Kästchen steht für 2 Grad.",
-     "loesung": "Die nackte Maus hat die höchste Säule.",
-     "niveau": 0,
-     "z": 1,
-     "lin": "0",
-     "typ": "aufgabe"
     },
     {
      "zellen": [
@@ -768,27 +761,29 @@
      "zl": 13,
      "sp": 6,
      "kopf": true,
-     "zh": 8,
+     "zh": 7,
      "align": "links",
      "breiten": "gleich",
      "linien": "alle",
      "farbe": "grau",
-     "typ": "tabelle"
+     "typ": "tabelle",
+     "kh": 9,
+     "anw": "Male die Säulen. Ein Kästchen steht für 2 Grad."
     },
     {
      "anw": "Am wärmsten blieb die Maus mit …, weil … Luft …",
-     "loesung": "Beispiel: Am wärmsten blieb die Maus mit Watte, weil die Watte viel Luft festhält. So geht die Wärme langsamer weg.",
+     "loesung": "Beispiel: Am wärmsten blieb die Maus mit Watte, weil die Watte viel Luft festhält.",
      "niveau": 0,
-     "z": 4,
-     "lin": "4",
+     "z": 2,
+     "lin": "3",
      "typ": "aufgabe"
     },
     {
      "anw": "★★ Die nasse Maus wurde …, weil … Darum brauchen Tiere …",
-     "loesung": "Beispiel: Sie wurde viel kälter, weil Wasser die Luft verdrängt. Darum brauchen Tiere Deckhaar oder Deckfedern, die innen alles trocken halten.",
+     "loesung": "Beispiel: Sie wurde viel kälter, weil Wasser die Luft verdrängt. Darum brauchen Tiere Deckhaar, das innen alles trocken hält.",
      "niveau": 0,
-     "z": 4,
-     "lin": "4",
+     "z": 3,
+     "lin": "3",
      "typ": "aufgabe"
     }
    ]

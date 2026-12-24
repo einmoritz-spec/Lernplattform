@@ -664,10 +664,11 @@
      "kopf": true,
      "zh": 15,
      "align": "links",
-     "breiten": "inhalt",
+     "breiten": "eigen",
      "linien": "alle",
      "farbe": "grau",
-     "typ": "tabelle"
+     "typ": "tabelle",
+     "spB": "32, 29, 45, 0, 21"
     },
     {
      "anw": "Vermutung: Wo ist das Salz, wenn man es nicht mehr sieht?",

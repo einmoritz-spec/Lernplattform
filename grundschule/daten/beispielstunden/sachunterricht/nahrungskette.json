@@ -494,7 +494,7 @@
    "s": {
     "titel": "Wer wird von wem gefressen?",
     "groesse": 15,
-    "lin": "4",
+    "lin": "3",
     "klasse": "3"
    },
    "bs": [
@@ -542,24 +542,24 @@
      "anw": "Was bedeutet der erste Pfeil? Schreibe den Satz zu Ende: Die Haselnuss …",
      "loesung": "Die Haselnuss wird von der Maus gefressen. Oder: … vom Eichhörnchen gefressen.",
      "niveau": 1,
-     "z": 3,
-     "lin": "4",
+     "z": 2,
+     "lin": "",
      "typ": "aufgabe"
     },
     {
      "anw": "Auch die Wildkatze frisst Mäuse. Schreibe diese Kette auf.",
      "loesung": "Haselnuss → Maus → Wildkatze",
      "niveau": 2,
-     "z": 3,
-     "lin": "4",
+     "z": 2,
+     "lin": "",
      "typ": "aufgabe"
     },
     {
      "anw": "Stell dir vor, in einem Herbst wachsen fast keine Haselnüsse. Was kann das für den Waldkauz bedeuten? Begründe mit der Kette.",
      "loesung": "Die Mäuse finden weniger Nüsse. Vielleicht gibt es dann weniger Mäuse, und der Waldkauz findet weniger Futter. Vielleicht frisst die Maus auch etwas anderes.",
      "niveau": 3,
-     "z": 5,
-     "lin": "4",
+     "z": 4,
+     "lin": "",
      "typ": "aufgabe"
     }
    ]

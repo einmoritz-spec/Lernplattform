@@ -504,7 +504,7 @@
    "bs": [
     {
      "anw": "Welche Seite geht runter? Kreuze an, dann prüfe.",
-     "loesung": "a) gerade, b) links, c) rechts.",
+     "loesung": "",
      "niveau": 0,
      "z": 0,
      "lin": "",
@@ -548,16 +548,17 @@
      "zl": 4,
      "sp": 6,
      "kopf": true,
-     "zh": 10,
+     "zh": 12,
      "align": "mitte",
      "breiten": "inhalt",
      "linien": "alle",
      "farbe": "grau",
-     "typ": "tabelle"
+     "typ": "tabelle",
+     "kh": 9
     },
     {
      "anw": "Wohin muss die rechte Scheibe, damit die Wippe gerade bleibt?",
-     "loesung": "a) Platz 4, b) Platz 1.",
+     "loesung": "",
      "niveau": 0,
      "z": 0,
      "lin": "",
@@ -587,16 +588,17 @@
      "zl": 3,
      "sp": 4,
      "kopf": true,
-     "zh": 10,
+     "zh": 15,
      "align": "mitte",
      "breiten": "inhalt",
      "linien": "alle",
      "farbe": "grau",
-     "typ": "tabelle"
+     "typ": "tabelle",
+     "kh": 9
     },
     {
      "anw": "Schnelle: Links liegen 2 auf Platz 3. Finde rechts zwei Lösungen. Nicht 2 auf Platz 3!",
-     "loesung": "Zum Beispiel: 3 auf Platz 2. Oder 1 auf Platz 4 und 1 auf Platz 2. Auch 6 auf Platz 1 geht.",
+     "loesung": "3 auf Platz 2 oder 6 auf Platz 1.",
      "niveau": 3,
      "z": 0,
      "lin": "",
@@ -630,12 +632,13 @@
      "zl": 2,
      "sp": 9,
      "kopf": true,
-     "zh": 14,
+     "zh": 16,
      "align": "mitte",
      "breiten": "gleich",
      "linien": "alle",
      "farbe": "grau",
-     "typ": "tabelle"
+     "typ": "tabelle",
+     "kh": 9
     },
     {
      "zellen": [
@@ -665,12 +668,13 @@
      "zl": 2,
      "sp": 9,
      "kopf": true,
-     "zh": 14,
+     "zh": 16,
      "align": "mitte",
      "breiten": "gleich",
      "linien": "alle",
      "farbe": "grau",
-     "typ": "tabelle"
+     "typ": "tabelle",
+     "kh": 9
     },
     {
      "typ": "umbruch"
@@ -711,18 +715,19 @@
      "zl": 2,
      "sp": 9,
      "kopf": true,
-     "zh": 30,
+     "zh": 45,
      "align": "mitte",
      "breiten": "gleich",
      "linien": "alle",
      "farbe": "grau",
-     "typ": "tabelle"
+     "typ": "tabelle",
+     "kh": 10
     },
     {
      "anw": "Unsere Frage an die Nachbarn:",
      "loesung": "Zum Beispiel: Welche Seite geht runter?",
      "niveau": 0,
-     "z": 3,
+     "z": 2,
      "lin": "",
      "typ": "aufgabe"
     },
@@ -730,7 +735,7 @@
      "anw": "Das kleine Kind gewinnt, wenn …",
      "loesung": "… es weit genug von der Mitte weg sitzt.",
      "niveau": 0,
-     "z": 3,
+     "z": 2,
      "lin": "",
      "typ": "aufgabe"
     }

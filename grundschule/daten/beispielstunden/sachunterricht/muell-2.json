@@ -612,7 +612,7 @@
    "s": {
     "titel": "Unsere Müllforschung",
     "groesse": 15,
-    "lin": "4",
+    "lin": "3",
     "klasse": "3"
    },
    "bs": [
@@ -784,7 +784,7 @@
      "anw": "Am häufigsten ist … Am schwersten ist …",
      "loesung": "Hängt von eurer Sammlung ab, zum Beispiel: Am häufigsten sind Folien. Am schwersten sind die Trinkpäckchen.",
      "niveau": 1,
-     "z": 3,
+     "z": 2,
      "lin": "",
      "typ": "aufgabe"
     },
@@ -792,7 +792,7 @@
      "anw": "Warum muss das Häufigste nicht das Schwerste sein?",
      "loesung": "Es kommt darauf an, wie viele es sind und wie schwer jedes Ding ist. Wenige schwere Dinge können mehr wiegen als viele leichte.",
      "niveau": 2,
-     "z": 5,
+     "z": 3,
      "lin": "",
      "typ": "aufgabe"
     },
@@ -800,7 +800,7 @@
      "anw": "Unser Versuch für eine Woche. Das können alle, weil …",
      "loesung": "Zum Beispiel: Wir bringen eine Dose statt Folie mit. Das können alle, weil fast jeder eine Dose nehmen kann.",
      "niveau": 2,
-     "z": 5,
+     "z": 3,
      "lin": "",
      "typ": "aufgabe"
     },
@@ -808,7 +808,7 @@
      "anw": "Häufigste Sorte heute: … Stück. In einer Woche: … Stück.",
      "loesung": "Die Zahlen aus eurer Zählung.",
      "niveau": 1,
-     "z": 3,
+     "z": 2,
      "lin": "",
      "typ": "aufgabe"
     },
@@ -816,9 +816,20 @@
      "anw": "Male: So sieht unsere Pause mit weniger Müll aus.",
      "loesung": "Zum Beispiel eine Brotdose und eine Trinkflasche.",
      "niveau": 1,
-     "z": 4,
+     "z": 0,
      "lin": "",
      "typ": "aufgabe"
+    },
+    {
+     "typ": "zeichnen",
+     "n": 1,
+     "h": 55,
+     "fb": 0,
+     "rahmen": "voll",
+     "grund": "",
+     "titel": "",
+     "z": 0,
+     "lin": ""
     }
    ]
   }

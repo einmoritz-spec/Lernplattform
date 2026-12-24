@@ -208,11 +208,11 @@
     "teile": [
      {
       "n": "Basis",
-      "t": "Legt die Karten der Kletterhilfen vor sich, kreuzt an und begründet mit „Die Pflanze braucht …, weil sie …“ (Aufgabe 1)."
+      "t": "Legt die Karten der Kletterhilfen vor sich, kreuzt an und begründet mit „Die Pflanze braucht …, weil sie …“ (Aufgabe 2)."
      },
      {
       "n": "Erweitert",
-      "t": "Kreuzt ohne Karten an und plant in Aufgabe 3 eine Wand oder einen Zaun der Schule."
+      "t": "Kreuzt ohne Karten an und plant in Aufgabe 4 eine Wand oder einen Zaun der Schule."
      }
     ]
    },
@@ -247,7 +247,7 @@
    }
   ],
   "material": "Je Vierergruppe: Blatt 1, ein runder Stab, Karten Kletterhilfen\nJe Kind: Blatt 2\nLehrkraft: ein Stab, ein Draht, ein Stück Gitter\nWenn möglich: echte Ranke oder Stangenbohne zum Ansehen",
-  "notizen": "Plan B\n– Zeit knapp: nur Aufgabe 1 auf Blatt 2, die Wandplanung wird in der Gartenstunde nachgeholt.\n– Keine echte Kletterpflanze da: die Fotos genügen.\nErwartetes Ergebnis\n– Vier Organe an vier Fotos, vier passende Kletterhilfen. Bei der Wandplanung sind viele Lösungen richtig, wenn die Begründung zur Art passt.\nOrganisation\n– Gurke und Kürbis greifen mit Ranken, die Stangenbohne windet. Bei Nachfragen so unterscheiden.\nSicherheit\n– Pflanzenteile nicht in den Mund. Efeu und Blauregen sind giftig. Nach dem Anfassen Hände waschen.\n– Vorsicht an den Stacheln der Kletterrose.",
+  "notizen": "Plan B\n– Zeit knapp: nur Aufgabe 1 und 2 auf Blatt 2, die Wandplanung wird in der Gartenstunde nachgeholt.\n– Keine echte Kletterpflanze da: die Fotos genügen.\nErwartetes Ergebnis\n– Vier Organe an vier Fotos, vier passende Kletterhilfen. Bei der Wandplanung sind viele Lösungen richtig, wenn die Begründung zur Art passt.\nOrganisation\n– Gurke und Kürbis greifen mit Ranken, die Stangenbohne windet. Bei Nachfragen so unterscheiden.\nSicherheit\n– Pflanzenteile nicht in den Mund. Efeu und Blauregen sind giftig. Nach dem Anfassen Hände waschen.\n– Vorsicht an den Stacheln der Kletterrose.",
   "sachanalyse": "Warum Pflanzen klettern\n– Kletterpflanzen erobern senkrechte Strukturen und sind sehr effektive „Lichtjäger“ [[lkb 107]]\n– Sie nutzen verschiedene Kletterstrategien und wachsen meist sehr schnell [[lkb 107]]\n– Weil sie vorhandene Stützen nutzen, bauen sie viel weniger Festigungsgewebe auf als Gehölze [[lkb 107]]\nStrategien und Beispiele\n– Winder und Schlinger sind zum Beispiel Stangenbohne, Hopfen und Blauregen [[lkb 110]]\n– Blattranker und Blattstielranker sind zum Beispiel Erbse, Duftwicke und Waldrebe [[lkb 110]]\n– Haftkletterer sind zum Beispiel Efeu, Jungfernrebe und Kletterhortensie [[lkb 110]]\n– Spreizklimmer wie Kletterrose und Brombeere klettern an einem Gerüst [[lkb 110]]\nKletterorgane\n– Efeu und Kletterhortensie haben Haftwurzeln, die Jungfernrebe Haftscheiben, die Kletterrose Stacheln [[lkb 108]]\n– Das Zimbelkraut ist ein Spaltenkletterer an Mauern [[lkb 110]]\n– Die Stangenbohne braucht eine Stange, die Erbse ein Seil oder einen Draht [[lkb 110]]\n– Eine Kürbisranke rollt sich etwa 10 Minuten nach einer Berührung mit dem Finger ein [[lkb 108]]",
   "lernvoraussetzungen": "Die Kinder haben schon Pflanzen an Zäunen, Wänden oder Stangen gesehen. Dass Pflanzen auf unterschiedliche Weise klettern und bestimmte Organe dafür haben, ist für viele neu. Arbeiten mit Fotos in der Gruppe und ein kurzes Lesen von Erklärungen sind bekannt.",
   "lv": {
@@ -542,7 +542,7 @@
    "s": {
     "titel": "Die richtige Kletterhilfe",
     "groesse": 15,
-    "lin": "4",
+    "lin": "3",
     "klasse": "3"
    },
    "bs": [
@@ -592,7 +592,8 @@
      "breiten": "inhalt",
      "linien": "alle",
      "farbe": "gruen",
-     "typ": "tabelle"
+     "typ": "tabelle",
+     "anw": "Kreuze an: Welche Kletterhilfe braucht die Pflanze?"
     },
     {
      "anw": "Wähle eine Pflanze aus der Tabelle. Begründe, warum ihre Kletterhilfe passt.",
@@ -604,7 +605,7 @@
     },
     {
      "anw": "Ben will eine Stangenbohne an einer glatten Wand ziehen. Was fehlt ihr? Erkläre.",
-     "loesung": "Sie braucht eine Stange zum Umwickeln. An der glatten Wand findet sie nichts zum Festhalten.",
+     "loesung": "Sie braucht eine Stange. An der glatten Wand findet sie keinen Halt.",
      "niveau": 2,
      "z": 2,
      "lin": "",
@@ -612,9 +613,9 @@
     },
     {
      "anw": "Plane für eine Wand oder einen Zaun an unserer Schule: Welche Kletterpflanze? Welche Kletterhilfe? Warum?",
-     "loesung": "Zum Beispiel: eine Kletterrose an einem Gerüst vor der Wand, sie hakt sich mit ihren Stacheln ein. Jede begründete Lösung zählt.",
+     "loesung": "Zum Beispiel: eine Kletterrose an einem Gerüst. Sie hakt sich mit Stacheln ein.",
      "niveau": 3,
-     "z": 6,
+     "z": 4,
      "lin": "",
      "typ": "aufgabe"
     }

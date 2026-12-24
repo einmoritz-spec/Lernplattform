@@ -572,7 +572,7 @@
      "sym": [
       "malen"
      ],
-     "liste": "Leitungswasser = 0\nLimonade = 9\nEistee = 6\nApfelsaft = 12\nSaftschorle 1 : 3 = 3",
+     "liste": "Leitungswasser = 0\nLimonade = 9\nEistee = 6\nApfelsaft = 12\nApfelschorle 1 : 3 = 3",
      "wuerfel": 3,
      "angabe": true,
      "typ": "zucker"

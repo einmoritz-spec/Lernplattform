@@ -630,7 +630,7 @@
     },
     {
      "titel": "Pflanzen für das neue Beet",
-     "text": "Klee: Mai bis September\nTaubnessel: April bis Juni\nLavendel: Juli bis September\nSonnenblume: Juli bis September\nKapuzinerkresse: Juli bis Oktober\nAster: August bis November",
+     "text": "Klee: Mai bis September · Taubnessel: April bis Juni\nLavendel: Juli bis September · Sonnenblume: Juli bis September\nKapuzinerkresse: Juli bis Oktober · Aster: August bis November",
      "stil": "info",
      "align": "links",
      "typ": "kasten"
@@ -703,7 +703,7 @@
      "zl": 5,
      "sp": 9,
      "kopf": true,
-     "zh": 9,
+     "zh": 11,
      "align": "mitte",
      "breiten": "inhalt",
      "linien": "alle",
@@ -724,7 +724,7 @@
    },
    "bs": [
     {
-     "anw": "Setze ein.",
+     "anw": "Setze die Wörter ein.",
      "text": "Die Biene sammelt [Nektar] und Pollen. Dabei bleiben Pollen an ihr hängen und wandern zur nächsten [Blüte]. Nur so tragen Apfelbäume [Früchte]. Deshalb soll im Garten von März bis [Oktober] etwas blühen.",
      "speicher": true,
      "laenge": "gleich",

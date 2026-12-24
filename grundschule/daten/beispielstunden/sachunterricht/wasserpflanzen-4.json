@@ -688,12 +688,30 @@
      "typ": "umbruch"
     },
     {
-     "anw": "Zeichne deine Frucht. Kreise ein: fliegen, mitreisen, festhalten.",
+     "anw": "Zeichne deine Frucht. Kreise ein, was sie kann.",
      "loesung": "",
      "niveau": 0,
-     "z": 8,
-     "lin": "0",
+     "z": 0,
+     "lin": "",
      "typ": "aufgabe"
+    },
+    {
+     "text": "fliegen            mitreisen            festhalten",
+     "align": "mitte",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "n": 1,
+     "h": 55,
+     "fb": 0,
+     "rahmen": "voll",
+     "grund": "",
+     "titel": "",
+     "z": 0,
+     "lin": "",
+     "typ": "zeichnen"
     },
     {
      "anw": "Teste deine Frucht und kreuze an.",

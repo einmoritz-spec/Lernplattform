@@ -736,11 +736,22 @@
     },
     {
      "anw": "Zeichne ein Tier, das du gefunden hast.",
-     "loesung": "freie Zeichnung",
+     "loesung": "",
      "niveau": 0,
-     "z": 5,
-     "lin": "0",
+     "z": 0,
+     "lin": "",
      "typ": "aufgabe"
+    },
+    {
+     "n": 1,
+     "h": 45,
+     "fb": 0,
+     "rahmen": "voll",
+     "grund": "",
+     "titel": "",
+     "z": 0,
+     "lin": "",
+     "typ": "zeichnen"
     },
     {
      "anw": "Wie bewegt sich dein Tier? Schreibe einen Satz.",
@@ -826,8 +837,8 @@
      "anw": "Eine Plastiktüte liegt ein Jahr im Kompost. Was ist mit ihr passiert?",
      "loesung": "Sie ist fast noch wie vorher. Kunststoff bleibt sehr lange unverändert.",
      "niveau": 3,
-     "z": 1,
-     "lin": "",
+     "z": 2,
+     "lin": "2",
      "typ": "aufgabe"
     }
    ]

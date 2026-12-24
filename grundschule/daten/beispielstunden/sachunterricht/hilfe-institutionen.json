@@ -646,7 +646,7 @@
    "s": {
     "titel": "Hochwasser in Lindenbach",
     "groesse": 14,
-    "lin": "4",
+    "lin": "3",
     "klasse": "3"
    },
    "bs": [
@@ -687,12 +687,14 @@
      "zl": 5,
      "sp": 3,
      "kopf": true,
-     "zh": 32,
+     "zh": 28,
      "align": "links",
      "breiten": "gleich",
      "linien": "alle",
      "farbe": "grau",
-     "typ": "tabelle"
+     "typ": "tabelle",
+     "kh": 10,
+     "anw": "Schreibe zu jeder Organisation zwei Aufgaben."
     },
     {
      "anw": "Mein Satz für die Stammgruppe: In Lindenbach braucht man uns, wenn …",
@@ -761,10 +763,13 @@
      "kopf": true,
      "zh": 15,
      "align": "links",
-     "breiten": "gleich",
+     "breiten": "eigen",
      "linien": "alle",
      "farbe": "grau",
-     "typ": "tabelle"
+     "typ": "tabelle",
+     "kh": 10,
+     "spB": "70,45,0",
+     "anw": "Wer hilft bei welcher Meldung? Schreibe auf."
     },
     {
      "anw": "Welche Meldung braucht zwei Helfende? Begründe.",

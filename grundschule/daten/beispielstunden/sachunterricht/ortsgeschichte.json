@@ -624,7 +624,7 @@
    },
    "bs": [
     {
-     "text": "Unsere Gruppe:",
+     "text": "Unsere Gruppe: ______________________",
      "align": "links",
      "gr": "normal",
      "zeilenNr": false,
@@ -637,20 +637,7 @@
        "Das sehen wir",
        "Das vermuten wir",
        "Das wollen wir wissen"
-      ]
-     ],
-     "zl": 1,
-     "sp": 4,
-     "kopf": true,
-     "zh": 0,
-     "align": "links",
-     "breiten": "gleich",
-     "linien": "alle",
-     "farbe": "grau",
-     "typ": "tabelle"
-    },
-    {
-     "zellen": [
+      ],
       [
        "1",
        "",
@@ -670,16 +657,18 @@
        ""
       ]
      ],
-     "zl": 3,
+     "zl": 4,
      "sp": 4,
-     "kopf": false,
-     "zh": 58,
+     "kopf": true,
+     "zh": 54,
      "align": "links",
      "breiten": "gleich",
      "linien": "alle",
      "farbe": "grau",
      "typ": "tabelle",
-     "senk": "oben"
+     "senk": "oben",
+     "kh": 18,
+     "anw": "Schreibt und zeichnet zu jeder Spur."
     }
    ]
   },

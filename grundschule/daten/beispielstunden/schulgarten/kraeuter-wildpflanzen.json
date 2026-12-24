@@ -608,13 +608,14 @@
      "zl": 5,
      "sp": 3,
      "kopf": true,
-     "zh": 27,
+     "zh": 34,
      "align": "mitte",
      "breiten": "gleich",
      "linien": "alle",
      "farbe": "gruen",
      "typ": "tabelle",
-     "kopfSp": true
+     "kopfSp": true,
+     "kh": 9
     },
     {
      "anw": "Für Profis: Vergleiche zwei Kräuter.",

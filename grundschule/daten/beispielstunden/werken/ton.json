@@ -676,21 +676,27 @@
    },
    "bs": [
     {
-     "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20380%20110%22%20width%3D%22380%22%20height%3D%22110%22%20font-family%3D%22Arial%2Csans-serif%22%3E%3Cpath%20d%3D%22M40%2015%20L58%2015%20Q60%2057%2095%2057%20Q130%2057%20132%2015%20L150%2015%20Q148%2083%2095%2083%20Q42%2083%2040%2015%20Z%22%20fill%3D%22%23c9754a%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%223%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%20/%3E%3Cpath%20d%3D%22M47%2015%20l8%2016%20l-9%2010%20l10%2016%20M141%2015%20l-7%2014%20l8%2010%22%20fill%3D%22none%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%223.5%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%20/%3E%3Cpath%20d%3D%22M230%2015%20L248%2015%20Q250%2057%20285%2057%20Q320%2057%20322%2015%20L340%2015%20Q338%2083%20285%2083%20Q232%2083%20230%2015%20Z%22%20fill%3D%22%23c9754a%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%223%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%20/%3E%3Ctext%20x%3D%2295%22%20y%3D%22108%22%20font-size%3D%2224%22%20text-anchor%3D%22middle%22%20fill%3D%22%231e2633%22%20font-weight%3D%22bold%22%3EA%3C/text%3E%3Ctext%20x%3D%22285%22%20y%3D%22108%22%20font-size%3D%2224%22%20text-anchor%3D%22middle%22%20fill%3D%22%231e2633%22%20font-weight%3D%22bold%22%3EB%3C/text%3E%3C/svg%3E",
-     "ratio": 0.2895,
-     "breite": 62,
-     "align": "mitte",
-     "rahmen": false,
-     "unter": "Kreise die gut geformte Schale ein: A oder B?",
-     "typ": "bild"
-    },
-    {
-     "anw": "Kreise ein, wie sich Ton anfühlt: weich, hart, kühl, heiß, feucht, trocken",
-     "loesung": "weich, kühl, feucht",
-     "niveau": 1,
+     "anw": "Welche Schale ist gut geformt? Kreise ein: A oder B.",
+     "loesung": "B",
+     "niveau": 0,
      "z": 0,
      "lin": "",
      "typ": "aufgabe"
+    },
+    {
+     "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20380%20110%22%20width%3D%22380%22%20height%3D%22110%22%20font-family%3D%22Arial%2Csans-serif%22%3E%3Cpath%20d%3D%22M40%2015%20L58%2015%20Q60%2057%2095%2057%20Q130%2057%20132%2015%20L150%2015%20Q148%2083%2095%2083%20Q42%2083%2040%2015%20Z%22%20fill%3D%22%23c9754a%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%223%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%20/%3E%3Cpath%20d%3D%22M47%2015%20l8%2016%20l-9%2010%20l10%2016%20M141%2015%20l-7%2014%20l8%2010%22%20fill%3D%22none%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%223.5%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%20/%3E%3Cpath%20d%3D%22M230%2015%20L248%2015%20Q250%2057%20285%2057%20Q320%2057%20322%2015%20L340%2015%20Q338%2083%20285%2083%20Q232%2083%20230%2015%20Z%22%20fill%3D%22%23c9754a%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%223%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%20/%3E%3Ctext%20x%3D%2295%22%20y%3D%22108%22%20font-size%3D%2224%22%20text-anchor%3D%22middle%22%20fill%3D%22%231e2633%22%20font-weight%3D%22bold%22%3EA%3C/text%3E%3Ctext%20x%3D%22285%22%20y%3D%22108%22%20font-size%3D%2224%22%20text-anchor%3D%22middle%22%20fill%3D%22%231e2633%22%20font-weight%3D%22bold%22%3EB%3C/text%3E%3C/svg%3E",
+     "ratio": 0.2895,
+     "breite": 46,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "typ": "bild"
+    },
+    {
+     "anw": "Wie fühlt sich Ton an? Kreuze an.",
+     "text": "+ weich\n- hart\n+ kühl\n- heiß\n+ feucht\n- trocken",
+     "nebeneinander": true,
+     "typ": "auswahl"
     },
     {
      "anw": "Warum drückst du langsam und mit nassen Fingern?",
@@ -726,7 +732,7 @@
      "zl": 4,
      "sp": 3,
      "kopf": true,
-     "zh": 10,
+     "zh": 9,
      "align": "links",
      "breiten": "inhalt",
      "linien": "alle",

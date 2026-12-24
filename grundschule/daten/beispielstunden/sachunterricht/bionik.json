@@ -561,12 +561,13 @@
      "zl": 5,
      "sp": 3,
      "kopf": true,
-     "zh": 10,
+     "zh": 18,
      "align": "links",
      "breiten": "inhalt",
      "linien": "alle",
      "farbe": "grau",
-     "typ": "tabelle"
+     "typ": "tabelle",
+     "kh": 16
     },
     {
      "anw": "Ergänze: Wellpappe ist stark, weil …",
@@ -602,7 +603,7 @@
     },
     {
      "n": 2,
-     "h": 75,
+     "h": 115,
      "rahmen": "voll",
      "grund": "",
      "titel": "So planen wir sie\nSo sieht sie am Ende aus",

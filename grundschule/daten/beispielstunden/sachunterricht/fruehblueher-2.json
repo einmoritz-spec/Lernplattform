@@ -597,12 +597,13 @@
      "zl": 2,
      "sp": 2,
      "kopf": true,
-     "zh": 12,
+     "zh": 15,
      "align": "links",
      "breiten": "gleich",
      "linien": "alle",
      "farbe": "grau",
-     "typ": "tabelle"
+     "typ": "tabelle",
+     "kh": 9
     },
     {
      "text": "Zeichne, was du siehst.",
@@ -621,7 +622,7 @@
      "zl": 1,
      "sp": 2,
      "kopf": false,
-     "zh": 48,
+     "zh": 42,
      "align": "links",
      "breiten": "gleich",
      "linien": "alle",

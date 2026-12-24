@@ -574,8 +574,8 @@
      "typ": "aufgabe"
     },
     {
-     "anw": "Mein Rätsel: Was war es? Was ist klein, was ist groß? Welches Tor baue ich?",
-     "loesung": "Beispiel: ein kleiner oder ein großer Stein. Mein Tor ist so groß, dass nur der kleine Stein passt.",
+     "anw": "Mein Rätsel: Welche zwei Dinge nimmst du? Welches passt durch dein Tor?",
+     "loesung": "Zum Beispiel: ein kleiner und ein großer Stein. Nur der kleine Stein passt durch.",
      "niveau": 2,
      "z": 2,
      "lin": "",
@@ -583,7 +583,7 @@
     },
     {
      "anw": "Drei Mäuse: klein, mittel, groß. Drei Tore. Wie findest du es mit zwei Versuchen heraus?",
-     "loesung": "Zuerst das mittlere Tor. Käse noch da: die große Maus. Käse weg: dann das kleine Tor. Weg heißt klein, noch da heißt mittel.",
+     "loesung": "Erst das mittlere Tor. Käse da: große Maus. Sonst noch das kleine Tor.",
      "niveau": 3,
      "z": 2,
      "lin": "",

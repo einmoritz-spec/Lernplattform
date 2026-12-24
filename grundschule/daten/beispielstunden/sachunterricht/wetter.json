@@ -662,12 +662,13 @@
      "zl": 4,
      "sp": 2,
      "kopf": true,
-     "zh": 14,
+     "zh": 15,
      "align": "links",
      "breiten": "gleich",
      "linien": "alle",
      "farbe": "grau",
-     "typ": "tabelle"
+     "typ": "tabelle",
+     "kh": 9
     },
     {
      "anw": "Wo war es wärmer? Wie viel Grad ist der Unterschied?",

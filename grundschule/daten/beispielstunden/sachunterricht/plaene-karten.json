@@ -602,7 +602,7 @@
    },
    "bs": [
     {
-     "anw": "Stellt die Klötze auf. Fahrt herum. Nehmt die Klötze weg. Erklärt eure Zeichen.",
+     "anw": "Stellt die Klötze auf und umfahrt sie. Malt in jeden Umriss ein Zeichen.",
      "loesung": "",
      "niveau": 1,
      "z": 0,
@@ -612,7 +612,7 @@
     {
      "src": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='700' height='530' viewBox='0 0 700 530' font-family='Arial, sans-serif' fill='%231d2733'><rect x='3' y='3' width='694' height='520' rx='10' fill='none' stroke='%231d2733' stroke-width='3' /><text x='350' y='40' font-size='24' text-anchor='middle' >Hier stellt ihr eure Klötze auf.</text><rect x='3' y='523' width='694' height='0.1' fill='none' /><rect x='290' y='509' width='120' height='14' rx='2' fill='%231d2733' /><text x='350' y='498' font-size='22' text-anchor='middle' >Hier sitze ich.</text></svg>",
      "ratio": 0.7571,
-     "breite": 100,
+     "breite": 84,
      "align": "mitte",
      "rahmen": false,
      "unter": "",
@@ -644,12 +644,14 @@
      "zl": 5,
      "sp": 2,
      "kopf": true,
-     "zh": 12,
+     "zh": 15,
      "align": "mitte",
      "breiten": "gleich",
      "linien": "alle",
      "farbe": "grau",
-     "typ": "tabelle"
+     "typ": "tabelle",
+     "kh": 9,
+     "anw": "Schreibt eure Zeichen auf."
     }
    ]
   },
@@ -664,7 +666,7 @@
    },
    "bs": [
     {
-     "anw": "Kreise den Plan ein, der zum Bauplatz passt.",
+     "anw": "So steht der Bauplatz. Kreise den passenden Plan ein.",
      "loesung": "Plan B passt.",
      "niveau": 2,
      "z": 0,
@@ -672,9 +674,9 @@
      "typ": "aufgabe"
     },
     {
-     "src": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='750' height='450' viewBox='0 0 750 450' font-family='Arial, sans-serif' fill='%231d2733'><text x='10' y='28' font-size='26' text-anchor='start' font-weight='bold'>So steht der Bauplatz:</text><path d='M150.0 230.0 L380.0 230.0 L451.5 158.5 L221.5 158.5 Z' fill='%23efece4' stroke='%231d2733' stroke-width='2' stroke-linecap='round' stroke-linejoin='round' /><path d='M208.5 191.5 L258.5 191.5 L258.5 141.5 L208.5 141.5 Z' fill='%23e8776c' stroke='%231d2733' stroke-width='2' stroke-linecap='round' stroke-linejoin='round' /><path d='M258.5 191.5 L286.0 164.0 L286.0 114.0 L258.5 141.5 Z' fill='%23e8776c' stroke='%231d2733' stroke-width='2' stroke-linecap='round' stroke-linejoin='round' /><path d='M208.5 141.5 L258.5 141.5 L286.0 114.0 L236.0 114.0 Z' fill='%23e8776c' stroke='%231d2733' stroke-width='2' stroke-linecap='round' stroke-linejoin='round' /><path d='M305.5 180.5 V118.5 H353.5 V180.5 A24 11 0 0 1 305.5 180.5 Z' fill='%237ea6e0' stroke='%231d2733' stroke-width='2' stroke-linecap='round' stroke-linejoin='round' /><ellipse cx='329.5' cy='118.5' rx='24' ry='11' fill='%23b8d0f0' stroke='%231d2733' stroke-width='2'/><path d='M288.2 221.8 L368.2 221.8 L368.2 199.8 L288.2 199.8 Z' fill='%238ccf8f' stroke='%231d2733' stroke-width='2' stroke-linecap='round' stroke-linejoin='round' /><path d='M368.2 221.8 L384.8 205.2 L384.8 183.2 L368.2 199.8 Z' fill='%238ccf8f' stroke='%231d2733' stroke-width='2' stroke-linecap='round' stroke-linejoin='round' /><path d='M288.2 199.8 L368.2 199.8 L384.8 183.2 L304.8 183.2 Z' fill='%238ccf8f' stroke='%231d2733' stroke-width='2' stroke-linecap='round' stroke-linejoin='round' /><rect x='10' y='270' width='230' height='130' rx='4' fill='%23fff' stroke='%231d2733' stroke-width='2' /><text x='125' y='435' font-size='28' text-anchor='middle' font-weight='bold'>A</text><rect x='30' y='280' width='50' height='50' rx='2' fill='%23e8776c' stroke='%231d2733' stroke-width='2.5' /><rect x='140' y='355' width='80' height='30' rx='2' fill='%238ccf8f' stroke='%231d2733' stroke-width='2.5' /><rect x='116' y='280' width='48' height='70' rx='2' fill='%237ea6e0' stroke='%231d2733' stroke-width='2.5' /><ellipse cx='140' cy='280' rx='24' ry='8' fill='%23b8d0f0' stroke='%231d2733' stroke-width='2'/><rect x='260' y='270' width='230' height='130' rx='4' fill='%23fff' stroke='%231d2733' stroke-width='2' /><text x='375' y='435' font-size='28' text-anchor='middle' font-weight='bold'>B</text><rect x='280' y='280' width='50' height='50' rx='2' fill='%23e8776c' stroke='%231d2733' stroke-width='2.5' /><rect x='390' y='355' width='80' height='30' rx='2' fill='%238ccf8f' stroke='%231d2733' stroke-width='2.5' /><circle cx='390' cy='310' r='24' fill='%237ea6e0' stroke='%231d2733' stroke-width='2.5'/><rect x='510' y='270' width='230' height='130' rx='4' fill='%23fff' stroke='%231d2733' stroke-width='2' /><text x='625' y='435' font-size='28' text-anchor='middle' font-weight='bold'>C</text><rect x='670' y='280' width='50' height='50' rx='2' fill='%23e8776c' stroke='%231d2733' stroke-width='2.5' /><rect x='530' y='355' width='80' height='30' rx='2' fill='%238ccf8f' stroke='%231d2733' stroke-width='2.5' /><circle cx='610' cy='310' r='24' fill='%237ea6e0' stroke='%231d2733' stroke-width='2.5'/></svg>",
-     "ratio": 0.6,
-     "breite": 94,
+     "src": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='750' height='365' viewBox='0 85 750 365' font-family='Arial, sans-serif' fill='%231d2733'><path d='M150.0 230.0 L380.0 230.0 L451.5 158.5 L221.5 158.5 Z' fill='%23efece4' stroke='%231d2733' stroke-width='2' stroke-linecap='round' stroke-linejoin='round' /><path d='M208.5 191.5 L258.5 191.5 L258.5 141.5 L208.5 141.5 Z' fill='%23e8776c' stroke='%231d2733' stroke-width='2' stroke-linecap='round' stroke-linejoin='round' /><path d='M258.5 191.5 L286.0 164.0 L286.0 114.0 L258.5 141.5 Z' fill='%23e8776c' stroke='%231d2733' stroke-width='2' stroke-linecap='round' stroke-linejoin='round' /><path d='M208.5 141.5 L258.5 141.5 L286.0 114.0 L236.0 114.0 Z' fill='%23e8776c' stroke='%231d2733' stroke-width='2' stroke-linecap='round' stroke-linejoin='round' /><path d='M305.5 180.5 V118.5 H353.5 V180.5 A24 11 0 0 1 305.5 180.5 Z' fill='%237ea6e0' stroke='%231d2733' stroke-width='2' stroke-linecap='round' stroke-linejoin='round' /><ellipse cx='329.5' cy='118.5' rx='24' ry='11' fill='%23b8d0f0' stroke='%231d2733' stroke-width='2'/><path d='M288.2 221.8 L368.2 221.8 L368.2 199.8 L288.2 199.8 Z' fill='%238ccf8f' stroke='%231d2733' stroke-width='2' stroke-linecap='round' stroke-linejoin='round' /><path d='M368.2 221.8 L384.8 205.2 L384.8 183.2 L368.2 199.8 Z' fill='%238ccf8f' stroke='%231d2733' stroke-width='2' stroke-linecap='round' stroke-linejoin='round' /><path d='M288.2 199.8 L368.2 199.8 L384.8 183.2 L304.8 183.2 Z' fill='%238ccf8f' stroke='%231d2733' stroke-width='2' stroke-linecap='round' stroke-linejoin='round' /><rect x='10' y='270' width='230' height='130' rx='4' fill='%23fff' stroke='%231d2733' stroke-width='2' /><text x='125' y='435' font-size='28' text-anchor='middle' font-weight='bold'>A</text><rect x='30' y='280' width='50' height='50' rx='2' fill='%23e8776c' stroke='%231d2733' stroke-width='2.5' /><rect x='140' y='355' width='80' height='30' rx='2' fill='%238ccf8f' stroke='%231d2733' stroke-width='2.5' /><rect x='116' y='280' width='48' height='70' rx='2' fill='%237ea6e0' stroke='%231d2733' stroke-width='2.5' /><ellipse cx='140' cy='280' rx='24' ry='8' fill='%23b8d0f0' stroke='%231d2733' stroke-width='2'/><rect x='260' y='270' width='230' height='130' rx='4' fill='%23fff' stroke='%231d2733' stroke-width='2' /><text x='375' y='435' font-size='28' text-anchor='middle' font-weight='bold'>B</text><rect x='280' y='280' width='50' height='50' rx='2' fill='%23e8776c' stroke='%231d2733' stroke-width='2.5' /><rect x='390' y='355' width='80' height='30' rx='2' fill='%238ccf8f' stroke='%231d2733' stroke-width='2.5' /><circle cx='390' cy='310' r='24' fill='%237ea6e0' stroke='%231d2733' stroke-width='2.5'/><rect x='510' y='270' width='230' height='130' rx='4' fill='%23fff' stroke='%231d2733' stroke-width='2' /><text x='625' y='435' font-size='28' text-anchor='middle' font-weight='bold'>C</text><rect x='670' y='280' width='50' height='50' rx='2' fill='%23e8776c' stroke='%231d2733' stroke-width='2.5' /><rect x='530' y='355' width='80' height='30' rx='2' fill='%238ccf8f' stroke='%231d2733' stroke-width='2.5' /><circle cx='610' cy='310' r='24' fill='%237ea6e0' stroke='%231d2733' stroke-width='2.5'/></svg>",
+     "ratio": 0.4867,
+     "breite": 100,
      "align": "mitte",
      "rahmen": false,
      "unter": "",

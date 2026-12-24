@@ -641,7 +641,7 @@
      "anw": "Welcher Fleck passt zum Winter bei uns? Begründe.",
      "loesung": "Der flache. Im Winter steht die Sonne tief, das Licht verteilt sich auf mehr Fläche.",
      "niveau": 1,
-     "z": 4,
+     "z": 3,
      "lin": "",
      "typ": "aufgabe"
     },
@@ -649,7 +649,7 @@
      "anw": "Mia sagt: „Im Winter ist die Sonne weiter weg.“ Warum passt das nicht zu Australien?",
      "loesung": "Wenn die ganze Erde weiter weg wäre, müsste auch Australien Winter haben. Dort ist aber Sommer.",
      "niveau": 2,
-     "z": 5,
+     "z": 3,
      "lin": "",
      "typ": "aufgabe"
     },
@@ -657,9 +657,20 @@
      "anw": "Zeichne zwei Erdkugeln mit schiefer Achse und die Sonne dazwischen: Sommer und Winter bei uns.",
      "loesung": "Sommer: Die obere Hälfte neigt sich zur Sonne. Winter: Sie neigt sich von der Sonne weg. Beide Achsen zeigen in dieselbe Richtung.",
      "niveau": 3,
-     "z": 8,
-     "lin": "0",
+     "z": 0,
+     "lin": "",
      "typ": "aufgabe"
+    },
+    {
+     "typ": "zeichnen",
+     "n": 2,
+     "h": 90,
+     "fb": 0,
+     "rahmen": "voll",
+     "grund": "",
+     "titel": "Sommer bei uns\nWinter bei uns",
+     "z": 0,
+     "lin": ""
     }
    ]
   }

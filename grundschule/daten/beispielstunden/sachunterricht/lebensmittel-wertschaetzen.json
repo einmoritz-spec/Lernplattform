@@ -729,6 +729,13 @@
    },
    "bs": [
     {
+     "text": "Prüfe Joghurt und Knäckebrot. Trage nach jedem Schritt ein.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
      "zellen": [
       [
        "Prüfschritt",

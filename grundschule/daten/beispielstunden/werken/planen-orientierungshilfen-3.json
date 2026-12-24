@@ -519,16 +519,16 @@
    "bs": [
     {
      "anw": "Schau den Fangbecher an. Schreibe die Anzahl ins Kästchen. Streiche durch, was du nicht brauchst.",
-     "loesung": "Becher 1, Perle 1, Schnur 1, Schere 1, Prickelnadel 1, Unterlage 1. Durchgestrichen: Klebestift, Pinsel, Buntpapier.",
+     "loesung": "Je 1: Becher, Perle, Schnur, Schere, Nadel, Unterlage. Der Rest ist durchgestrichen.",
      "niveau": 0,
      "z": 0,
      "lin": "",
      "typ": "aufgabe"
     },
     {
-     "src": "data:image/svg+xml;charset=utf-8,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgNjAwIDYwMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDAsMCkiPjxyZWN0IHg9IjYiIHk9IjYiIHdpZHRoPSIxODgiIGhlaWdodD0iMTg4IiByeD0iMTAiIGZpbGw9IiNmZmYiIHN0cm9rZT0iIzk5OSIgc3Ryb2tlLXdpZHRoPSIyIi8+PGcgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjMiPjxwYXRoIGQ9Ik03MCAzMCBMMTMwIDMwIEwxMTggMTEwIEw4MiAxMTAgWiIvPjwvZz48dGV4dCB4PSIxMDAiIHk9IjE0OCIgZm9udC1zaXplPSIyMiIgdGV4dC1hbmNob3I9Im1pZGRsZSI+QmVjaGVyPC90ZXh0Pjx0ZXh0IHg9IjMwIiB5PSIxODAiIGZvbnQtc2l6ZT0iMjAiPkFuemFobDo8L3RleHQ+PHJlY3QgeD0iMTEyIiB5PSIxNTgiIHdpZHRoPSI0OCIgaGVpZ2h0PSIzMCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjIiLz48L2c+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMjAwLDApIj48cmVjdCB4PSI2IiB5PSI2IiB3aWR0aD0iMTg4IiBoZWlnaHQ9IjE4OCIgcng9IjEwIiBmaWxsPSIjZmZmIiBzdHJva2U9IiM5OTkiIHN0cm9rZS13aWR0aD0iMiIvPjxnIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzAwMCIgc3Ryb2tlLXdpZHRoPSIzIj48Y2lyY2xlIGN4PSIxMDAiIGN5PSI3MCIgcj0iMzAiLz48Y2lyY2xlIGN4PSIxMDAiIGN5PSI3MCIgcj0iNyIvPjwvZz48dGV4dCB4PSIxMDAiIHk9IjE0OCIgZm9udC1zaXplPSIyMiIgdGV4dC1hbmNob3I9Im1pZGRsZSI+UGVybGU8L3RleHQ+PHRleHQgeD0iMzAiIHk9IjE4MCIgZm9udC1zaXplPSIyMCI+QW56YWhsOjwvdGV4dD48cmVjdCB4PSIxMTIiIHk9IjE1OCIgd2lkdGg9IjQ4IiBoZWlnaHQ9IjMwIiBmaWxsPSJub25lIiBzdHJva2U9IiMwMDAiIHN0cm9rZS13aWR0aD0iMiIvPjwvZz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSg0MDAsMCkiPjxyZWN0IHg9IjYiIHk9IjYiIHdpZHRoPSIxODgiIGhlaWdodD0iMTg4IiByeD0iMTAiIGZpbGw9IiNmZmYiIHN0cm9rZT0iIzk5OSIgc3Ryb2tlLXdpZHRoPSIyIi8+PGcgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjMiPjxwYXRoIGQ9Ik00MCA5MCBDNjAgMjAgOTAgMTMwIDExMCA2MCBTMTUwIDQwIDE2MCA4MCIgLz48L2c+PHRleHQgeD0iMTAwIiB5PSIxNDgiIGZvbnQtc2l6ZT0iMjIiIHRleHQtYW5jaG9yPSJtaWRkbGUiPlNjaG51cjwvdGV4dD48dGV4dCB4PSIzMCIgeT0iMTgwIiBmb250LXNpemU9IjIwIj5BbnphaGw6PC90ZXh0PjxyZWN0IHg9IjExMiIgeT0iMTU4IiB3aWR0aD0iNDgiIGhlaWdodD0iMzAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzAwMCIgc3Ryb2tlLXdpZHRoPSIyIi8+PC9nPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDAsMjAwKSI+PHJlY3QgeD0iNiIgeT0iNiIgd2lkdGg9IjE4OCIgaGVpZ2h0PSIxODgiIHJ4PSIxMCIgZmlsbD0iI2ZmZiIgc3Ryb2tlPSIjOTk5IiBzdHJva2Utd2lkdGg9IjIiLz48ZyBmaWxsPSJub25lIiBzdHJva2U9IiMwMDAiIHN0cm9rZS13aWR0aD0iMyI+PGNpcmNsZSBjeD0iNjUiIGN5PSI1MCIgcj0iMTQiLz48Y2lyY2xlIGN4PSI2NSIgY3k9Ijk1IiByPSIxNCIvPjxwYXRoIGQ9Ik03NyA1NyBMMTYwIDkyIE03NyA4OCBMMTYwIDUzIi8+PC9nPjx0ZXh0IHg9IjEwMCIgeT0iMTQ4IiBmb250LXNpemU9IjIyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5TY2hlcmU8L3RleHQ+PHRleHQgeD0iMzAiIHk9IjE4MCIgZm9udC1zaXplPSIyMCI+QW56YWhsOjwvdGV4dD48cmVjdCB4PSIxMTIiIHk9IjE1OCIgd2lkdGg9IjQ4IiBoZWlnaHQ9IjMwIiBmaWxsPSJub25lIiBzdHJva2U9IiMwMDAiIHN0cm9rZS13aWR0aD0iMiIvPjwvZz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgyMDAsMjAwKSI+PHJlY3QgeD0iNiIgeT0iNiIgd2lkdGg9IjE4OCIgaGVpZ2h0PSIxODgiIHJ4PSIxMCIgZmlsbD0iI2ZmZiIgc3Ryb2tlPSIjOTk5IiBzdHJva2Utd2lkdGg9IjIiLz48ZyBmaWxsPSJub25lIiBzdHJva2U9IiMwMDAiIHN0cm9rZS13aWR0aD0iMyI+PHJlY3QgeD0iNDUiIHk9IjU4IiB3aWR0aD0iNTUiIGhlaWdodD0iMjQiIHJ4PSIxMCIvPjxwYXRoIGQ9Ik0xMDAgNzAgTDE2NSA3MCIvPjwvZz48dGV4dCB4PSIxMDAiIHk9IjE0OCIgZm9udC1zaXplPSIyMiIgdGV4dC1hbmNob3I9Im1pZGRsZSI+UHJpY2tlbG5hZGVsPC90ZXh0Pjx0ZXh0IHg9IjMwIiB5PSIxODAiIGZvbnQtc2l6ZT0iMjAiPkFuemFobDo8L3RleHQ+PHJlY3QgeD0iMTEyIiB5PSIxNTgiIHdpZHRoPSI0OCIgaGVpZ2h0PSIzMCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjIiLz48L2c+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoNDAwLDIwMCkiPjxyZWN0IHg9IjYiIHk9IjYiIHdpZHRoPSIxODgiIGhlaWdodD0iMTg4IiByeD0iMTAiIGZpbGw9IiNmZmYiIHN0cm9rZT0iIzk5OSIgc3Ryb2tlLXdpZHRoPSIyIi8+PGcgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjMiPjxwYXRoIGQ9Ik01MCA0NSBMMTcwIDQ1IEwxNDUgMTA1IEwyNSAxMDUgWiIvPjxwYXRoIGQ9Ik0yNSAxMDUgTDI1IDExNSBMMTQ1IDExNSBMMTcwIDU1Ii8+PC9nPjx0ZXh0IHg9IjEwMCIgeT0iMTQ4IiBmb250LXNpemU9IjIyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5VbnRlcmxhZ2U8L3RleHQ+PHRleHQgeD0iMzAiIHk9IjE4MCIgZm9udC1zaXplPSIyMCI+QW56YWhsOjwvdGV4dD48cmVjdCB4PSIxMTIiIHk9IjE1OCIgd2lkdGg9IjQ4IiBoZWlnaHQ9IjMwIiBmaWxsPSJub25lIiBzdHJva2U9IiMwMDAiIHN0cm9rZS13aWR0aD0iMiIvPjwvZz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgwLDQwMCkiPjxyZWN0IHg9IjYiIHk9IjYiIHdpZHRoPSIxODgiIGhlaWdodD0iMTg4IiByeD0iMTAiIGZpbGw9IiNmZmYiIHN0cm9rZT0iIzk5OSIgc3Ryb2tlLXdpZHRoPSIyIi8+PGcgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjMiPjxyZWN0IHg9Ijc1IiB5PSI0NSIgd2lkdGg9IjUwIiBoZWlnaHQ9IjY4IiByeD0iNiIvPjxyZWN0IHg9IjgwIiB5PSIyNSIgd2lkdGg9IjQwIiBoZWlnaHQ9IjIwIi8+PC9nPjx0ZXh0IHg9IjEwMCIgeT0iMTQ4IiBmb250LXNpemU9IjIyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5LbGViZXN0aWZ0PC90ZXh0Pjx0ZXh0IHg9IjMwIiB5PSIxODAiIGZvbnQtc2l6ZT0iMjAiPkFuemFobDo8L3RleHQ+PHJlY3QgeD0iMTEyIiB5PSIxNTgiIHdpZHRoPSI0OCIgaGVpZ2h0PSIzMCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjIiLz48L2c+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMjAwLDQwMCkiPjxyZWN0IHg9IjYiIHk9IjYiIHdpZHRoPSIxODgiIGhlaWdodD0iMTg4IiByeD0iMTAiIGZpbGw9IiNmZmYiIHN0cm9rZT0iIzk5OSIgc3Ryb2tlLXdpZHRoPSIyIi8+PGcgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjMiPjxwYXRoIGQ9Ik00MCAxMDUgTDEyMCA1NSIvPjxwYXRoIGQ9Ik0xMTggNjIgTDExMiA1MCBMMTUwIDI1IEwxNTggNDAgWiIvPjwvZz48dGV4dCB4PSIxMDAiIHk9IjE0OCIgZm9udC1zaXplPSIyMiIgdGV4dC1hbmNob3I9Im1pZGRsZSI+UGluc2VsPC90ZXh0Pjx0ZXh0IHg9IjMwIiB5PSIxODAiIGZvbnQtc2l6ZT0iMjAiPkFuemFobDo8L3RleHQ+PHJlY3QgeD0iMTEyIiB5PSIxNTgiIHdpZHRoPSI0OCIgaGVpZ2h0PSIzMCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjIiLz48L2c+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoNDAwLDQwMCkiPjxyZWN0IHg9IjYiIHk9IjYiIHdpZHRoPSIxODgiIGhlaWdodD0iMTg4IiByeD0iMTAiIGZpbGw9IiNmZmYiIHN0cm9rZT0iIzk5OSIgc3Ryb2tlLXdpZHRoPSIyIi8+PGcgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjMiPjxyZWN0IHg9IjYwIiB5PSIyOCIgd2lkdGg9IjcwIiBoZWlnaHQ9Ijg1Ii8+PHJlY3QgeD0iNzUiIHk9IjQwIiB3aWR0aD0iNzAiIGhlaWdodD0iODUiLz48L2c+PHRleHQgeD0iMTAwIiB5PSIxNDgiIGZvbnQtc2l6ZT0iMjIiIHRleHQtYW5jaG9yPSJtaWRkbGUiPkJ1bnRwYXBpZXI8L3RleHQ+PHRleHQgeD0iMzAiIHk9IjE4MCIgZm9udC1zaXplPSIyMCI+QW56YWhsOjwvdGV4dD48cmVjdCB4PSIxMTIiIHk9IjE1OCIgd2lkdGg9IjQ4IiBoZWlnaHQ9IjMwIiBmaWxsPSJub25lIiBzdHJva2U9IiMwMDAiIHN0cm9rZS13aWR0aD0iMiIvPjwvZz48L3N2Zz4=",
+     "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22600%22%20height%3D%22600%22%20viewBox%3D%220%200%20600%20600%22%20font-family%3D%22Arial%2C%20sans-serif%22%3E%3Cg%20transform%3D%22translate%280%2C0%29%22%3E%3Crect%20x%3D%225%22%20y%3D%225%22%20width%3D%22190%22%20height%3D%22190%22%20rx%3D%2212%22%20fill%3D%22%23fff%22%20stroke%3D%22%23999%22%20stroke-width%3D%222%22/%3E%3Cpath%20d%3D%22M55%2028%20H145%20L130%20128%20H70%20Z%22%20fill%3D%22%23f4b84a%22%20stroke%3D%22%23222%22%20stroke-width%3D%224%22%20stroke-linejoin%3D%22round%22%20stroke-linecap%3D%22round%22/%3E%3Crect%20x%3D%2248%22%20y%3D%2220%22%20width%3D%22104%22%20height%3D%2214%22%20rx%3D%226%22%20fill%3D%22%23f8cd79%22%20stroke%3D%22%23222%22%20stroke-width%3D%224%22%20stroke-linejoin%3D%22round%22%20stroke-linecap%3D%22round%22/%3E%3Ctext%20x%3D%2214%22%20y%3D%22171%22%20font-size%3D%2223%22%20fill%3D%22%23222%22%3EBecher%3C/text%3E%3Crect%20x%3D%22136%22%20y%3D%22140%22%20width%3D%2250%22%20height%3D%2246%22%20fill%3D%22%23fff%22%20stroke%3D%22%23222%22%20stroke-width%3D%222.5%22/%3E%3C/g%3E%3Cg%20transform%3D%22translate%28200%2C0%29%22%3E%3Crect%20x%3D%225%22%20y%3D%225%22%20width%3D%22190%22%20height%3D%22190%22%20rx%3D%2212%22%20fill%3D%22%23fff%22%20stroke%3D%22%23999%22%20stroke-width%3D%222%22/%3E%3Ccircle%20cx%3D%22100%22%20cy%3D%2275%22%20r%3D%2242%22%20fill%3D%22%23e0533f%22%20stroke%3D%22%23222%22%20stroke-width%3D%224%22%20stroke-linejoin%3D%22round%22%20stroke-linecap%3D%22round%22/%3E%3Cellipse%20cx%3D%22100%22%20cy%3D%2266%22%20rx%3D%2211%22%20ry%3D%229%22%20fill%3D%22%23fff%22%20stroke%3D%22%23222%22%20stroke-width%3D%224%22%20stroke-linejoin%3D%22round%22%20stroke-linecap%3D%22round%22/%3E%3Cpath%20d%3D%22M72%2068%20Q76%2050%2092%2044%22%20fill%3D%22none%22%20stroke%3D%22%23fff%22%20stroke-width%3D%225%22%20stroke-linecap%3D%22round%22/%3E%3Ctext%20x%3D%2214%22%20y%3D%22171%22%20font-size%3D%2223%22%20fill%3D%22%23222%22%3EPerle%3C/text%3E%3Crect%20x%3D%22136%22%20y%3D%22140%22%20width%3D%2250%22%20height%3D%2246%22%20fill%3D%22%23fff%22%20stroke%3D%22%23222%22%20stroke-width%3D%222.5%22/%3E%3C/g%3E%3Cg%20transform%3D%22translate%28400%2C0%29%22%3E%3Crect%20x%3D%225%22%20y%3D%225%22%20width%3D%22190%22%20height%3D%22190%22%20rx%3D%2212%22%20fill%3D%22%23fff%22%20stroke%3D%22%23999%22%20stroke-width%3D%222%22/%3E%3Cpath%20d%3D%22M30%20110%20C40%2020%20110%2020%20110%2070%20C110%20120%2040%20110%2065%2065%20C90%2025%20165%2035%20170%20100%22%20fill%3D%22none%22%20stroke%3D%22%232f6bd8%22%20stroke-width%3D%227%22%20stroke-linecap%3D%22round%22/%3E%3Ctext%20x%3D%2214%22%20y%3D%22171%22%20font-size%3D%2223%22%20fill%3D%22%23222%22%3ESchnur%3C/text%3E%3Crect%20x%3D%22136%22%20y%3D%22140%22%20width%3D%2250%22%20height%3D%2246%22%20fill%3D%22%23fff%22%20stroke%3D%22%23222%22%20stroke-width%3D%222.5%22/%3E%3C/g%3E%3Cg%20transform%3D%22translate%280%2C200%29%22%3E%3Crect%20x%3D%225%22%20y%3D%225%22%20width%3D%22190%22%20height%3D%22190%22%20rx%3D%2212%22%20fill%3D%22%23fff%22%20stroke%3D%22%23999%22%20stroke-width%3D%222%22/%3E%3Cpath%20d%3D%22M80%2092%20L150%2022%20M120%2092%20L50%2022%22%20fill%3D%22none%22%20stroke%3D%22%23777%22%20stroke-width%3D%2211%22%20stroke-linecap%3D%22round%22/%3E%3Ccircle%20cx%3D%2266%22%20cy%3D%22108%22%20r%3D%2220%22%20fill%3D%22none%22%20stroke%3D%22%232f6bd8%22%20stroke-width%3D%2211%22/%3E%3Ccircle%20cx%3D%22134%22%20cy%3D%22108%22%20r%3D%2220%22%20fill%3D%22none%22%20stroke%3D%22%232f6bd8%22%20stroke-width%3D%2211%22/%3E%3Ccircle%20cx%3D%22100%22%20cy%3D%2272%22%20r%3D%225%22%20fill%3D%22%23222%22/%3E%3Ctext%20x%3D%2214%22%20y%3D%22171%22%20font-size%3D%2223%22%20fill%3D%22%23222%22%3ESchere%3C/text%3E%3Crect%20x%3D%22136%22%20y%3D%22140%22%20width%3D%2250%22%20height%3D%2246%22%20fill%3D%22%23fff%22%20stroke%3D%22%23222%22%20stroke-width%3D%222.5%22/%3E%3C/g%3E%3Cg%20transform%3D%22translate%28200%2C200%29%22%3E%3Crect%20x%3D%225%22%20y%3D%225%22%20width%3D%22190%22%20height%3D%22190%22%20rx%3D%2212%22%20fill%3D%22%23fff%22%20stroke%3D%22%23999%22%20stroke-width%3D%222%22/%3E%3Cg%20transform%3D%22rotate%28-35%20100%2075%29%22%3E%3Crect%20x%3D%2230%22%20y%3D%2261%22%20width%3D%2285%22%20height%3D%2228%22%20rx%3D%2214%22%20fill%3D%22%23c98a4b%22%20stroke%3D%22%23222%22%20stroke-width%3D%224%22%20stroke-linejoin%3D%22round%22%20stroke-linecap%3D%22round%22/%3E%3Crect%20x%3D%22112%22%20y%3D%2267%22%20width%3D%2214%22%20height%3D%2216%22%20fill%3D%22%23aaa%22%20stroke%3D%22%23222%22%20stroke-width%3D%224%22%20stroke-linejoin%3D%22round%22%20stroke-linecap%3D%22round%22/%3E%3Cpath%20d%3D%22M126%2071%20L178%2075%20L126%2079%20Z%22%20fill%3D%22%23888%22%20stroke%3D%22%23222%22%20stroke-width%3D%222%22/%3E%3C/g%3E%3Ctext%20x%3D%2214%22%20y%3D%22171%22%20font-size%3D%2220%22%20fill%3D%22%23222%22%3EPrickelnadel%3C/text%3E%3Crect%20x%3D%22136%22%20y%3D%22140%22%20width%3D%2250%22%20height%3D%2246%22%20fill%3D%22%23fff%22%20stroke%3D%22%23222%22%20stroke-width%3D%222.5%22/%3E%3C/g%3E%3Cg%20transform%3D%22translate%28400%2C200%29%22%3E%3Crect%20x%3D%225%22%20y%3D%225%22%20width%3D%22190%22%20height%3D%22190%22%20rx%3D%2212%22%20fill%3D%22%23fff%22%20stroke%3D%22%23999%22%20stroke-width%3D%222%22/%3E%3Cpath%20d%3D%22M50%2035%20H180%20L150%20115%20H20%20Z%22%20fill%3D%22%237fbf7a%22%20stroke%3D%22%23222%22%20stroke-width%3D%224%22%20stroke-linejoin%3D%22round%22%20stroke-linecap%3D%22round%22/%3E%3Cpath%20d%3D%22M20%20115%20V127%20H150%20L180%2047%20V35%20L150%20115%20Z%22%20fill%3D%22%235a9c57%22%20stroke%3D%22%23222%22%20stroke-width%3D%224%22%20stroke-linejoin%3D%22round%22%20stroke-linecap%3D%22round%22/%3E%3Ctext%20x%3D%2214%22%20y%3D%22171%22%20font-size%3D%2223%22%20fill%3D%22%23222%22%3EUnterlage%3C/text%3E%3Crect%20x%3D%22136%22%20y%3D%22140%22%20width%3D%2250%22%20height%3D%2246%22%20fill%3D%22%23fff%22%20stroke%3D%22%23222%22%20stroke-width%3D%222.5%22/%3E%3C/g%3E%3Cg%20transform%3D%22translate%280%2C400%29%22%3E%3Crect%20x%3D%225%22%20y%3D%225%22%20width%3D%22190%22%20height%3D%22190%22%20rx%3D%2212%22%20fill%3D%22%23fff%22%20stroke%3D%22%23999%22%20stroke-width%3D%222%22/%3E%3Crect%20x%3D%2274%22%20y%3D%2245%22%20width%3D%2252%22%20height%3D%2286%22%20rx%3D%228%22%20fill%3D%22%23e0533f%22%20stroke%3D%22%23222%22%20stroke-width%3D%224%22%20stroke-linejoin%3D%22round%22%20stroke-linecap%3D%22round%22/%3E%3Crect%20x%3D%2274%22%20y%3D%2272%22%20width%3D%2252%22%20height%3D%2230%22%20fill%3D%22%23fff%22%20stroke%3D%22%23222%22%20stroke-width%3D%224%22%20stroke-linejoin%3D%22round%22%20stroke-linecap%3D%22round%22/%3E%3Crect%20x%3D%2280%22%20y%3D%2218%22%20width%3D%2240%22%20height%3D%2227%22%20rx%3D%224%22%20fill%3D%22%23eee%22%20stroke%3D%22%23222%22%20stroke-width%3D%224%22%20stroke-linejoin%3D%22round%22%20stroke-linecap%3D%22round%22/%3E%3Ctext%20x%3D%2214%22%20y%3D%22171%22%20font-size%3D%2223%22%20fill%3D%22%23222%22%3EKlebestift%3C/text%3E%3Crect%20x%3D%22136%22%20y%3D%22140%22%20width%3D%2250%22%20height%3D%2246%22%20fill%3D%22%23fff%22%20stroke%3D%22%23222%22%20stroke-width%3D%222.5%22/%3E%3C/g%3E%3Cg%20transform%3D%22translate%28200%2C400%29%22%3E%3Crect%20x%3D%225%22%20y%3D%225%22%20width%3D%22190%22%20height%3D%22190%22%20rx%3D%2212%22%20fill%3D%22%23fff%22%20stroke%3D%22%23999%22%20stroke-width%3D%222%22/%3E%3Cg%20transform%3D%22rotate%28-35%20100%2075%29%22%3E%3Crect%20x%3D%2220%22%20y%3D%2268%22%20width%3D%22100%22%20height%3D%2214%22%20rx%3D%227%22%20fill%3D%22%23f4b84a%22%20stroke%3D%22%23222%22%20stroke-width%3D%224%22%20stroke-linejoin%3D%22round%22%20stroke-linecap%3D%22round%22/%3E%3Crect%20x%3D%22118%22%20y%3D%2262%22%20width%3D%2224%22%20height%3D%2226%22%20fill%3D%22%23bbb%22%20stroke%3D%22%23222%22%20stroke-width%3D%224%22%20stroke-linejoin%3D%22round%22%20stroke-linecap%3D%22round%22/%3E%3Cpath%20d%3D%22M142%2062%20Q170%2060%20188%2075%20Q170%2090%20142%2088%20Z%22%20fill%3D%22%236b4a32%22%20stroke%3D%22%23222%22%20stroke-width%3D%224%22%20stroke-linejoin%3D%22round%22%20stroke-linecap%3D%22round%22/%3E%3C/g%3E%3Ctext%20x%3D%2214%22%20y%3D%22171%22%20font-size%3D%2223%22%20fill%3D%22%23222%22%3EPinsel%3C/text%3E%3Crect%20x%3D%22136%22%20y%3D%22140%22%20width%3D%2250%22%20height%3D%2246%22%20fill%3D%22%23fff%22%20stroke%3D%22%23222%22%20stroke-width%3D%222.5%22/%3E%3C/g%3E%3Cg%20transform%3D%22translate%28400%2C400%29%22%3E%3Crect%20x%3D%225%22%20y%3D%225%22%20width%3D%22190%22%20height%3D%22190%22%20rx%3D%2212%22%20fill%3D%22%23fff%22%20stroke%3D%22%23999%22%20stroke-width%3D%222%22/%3E%3Crect%20x%3D%2242%22%20y%3D%2218%22%20width%3D%2280%22%20height%3D%2296%22%20fill%3D%22%23e0533f%22%20stroke%3D%22%23222%22%20stroke-width%3D%224%22%20stroke-linejoin%3D%22round%22%20stroke-linecap%3D%22round%22%20transform%3D%22rotate%28-8%2082%2066%29%22/%3E%3Crect%20x%3D%2266%22%20y%3D%2226%22%20width%3D%2280%22%20height%3D%2296%22%20fill%3D%22%23f4d24a%22%20stroke%3D%22%23222%22%20stroke-width%3D%224%22%20stroke-linejoin%3D%22round%22%20stroke-linecap%3D%22round%22/%3E%3Crect%20x%3D%2286%22%20y%3D%2236%22%20width%3D%2280%22%20height%3D%2296%22%20fill%3D%22%235aa0e0%22%20stroke%3D%22%23222%22%20stroke-width%3D%224%22%20stroke-linejoin%3D%22round%22%20stroke-linecap%3D%22round%22%20transform%3D%22rotate%288%20126%2084%29%22/%3E%3Ctext%20x%3D%2214%22%20y%3D%22171%22%20font-size%3D%2223%22%20fill%3D%22%23222%22%3EBuntpapier%3C/text%3E%3Crect%20x%3D%22136%22%20y%3D%22140%22%20width%3D%2250%22%20height%3D%2246%22%20fill%3D%22%23fff%22%20stroke%3D%22%23222%22%20stroke-width%3D%222.5%22/%3E%3C/g%3E%3C/svg%3E",
      "ratio": 1,
-     "breite": 82,
+     "breite": 86,
      "align": "mitte",
      "rahmen": false,
      "unter": "",
@@ -549,13 +549,13 @@
    "name": "Packzettel für Profis",
    "s": {
     "titel": "Mein Packzettel für Profis",
-    "groesse": 14,
+    "groesse": 15,
     "lin": "2",
     "klasse": "2"
    },
    "bs": [
     {
-     "anw": "Schau den Fangbecher genau an. Was steckt darin? Das ist Material.",
+     "anw": "Was steckt im Fangbecher? Das ist Material. Womit baust du ihn? Das sind Werkzeug und Hilfsmittel.",
      "loesung": "",
      "niveau": 0,
      "z": 0,
@@ -566,66 +566,40 @@
      "zellen": [
       [
        "Material",
-       "Wie viele?"
-      ],
-      [
-       "[Becher]",
-       "[1]"
-      ],
-      [
-       "[Perle]",
-       "[1]"
-      ],
-      [
-       "[Schnur]",
-       "[1]"
-      ]
-     ],
-     "zl": 4,
-     "sp": 2,
-     "kopf": true,
-     "zh": 9,
-     "align": "links",
-     "breiten": "gleich",
-     "linien": "alle",
-     "farbe": "grau",
-     "typ": "tabelle"
-    },
-    {
-     "anw": "Womit hat man gebaut? Das ist Werkzeug und Hilfsmittel.",
-     "loesung": "",
-     "niveau": 0,
-     "z": 0,
-     "lin": "",
-     "typ": "aufgabe"
-    },
-    {
-     "zellen": [
-      [
+       "Wie viele?",
        "Werkzeug und Hilfsmittel",
        "Wie viele?"
       ],
       [
+       "[Becher]",
+       "[1]",
        "[Schere]",
        "[1]"
       ],
       [
+       "[Perle]",
+       "[1]",
        "[Prickelnadel]",
        "[1]"
       ],
       [
+       "[Schnur]",
+       "[1]",
        "[Unterlage]",
        "[1]"
       ]
      ],
      "zl": 4,
-     "sp": 2,
+     "sp": 4,
      "kopf": true,
-     "zh": 9,
+     "zh": 16,
+     "kh": 13,
      "align": "links",
-     "breiten": "gleich",
+     "breiten": "eigen",
+     "spB": "55, 28, 68, 0",
      "linien": "alle",
      "farbe": "grau",
+     "ganz": true,
      "typ": "tabelle"
     },
     {

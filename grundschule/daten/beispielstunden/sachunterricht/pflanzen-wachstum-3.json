@@ -569,7 +569,7 @@
    },
    "bs": [
     {
-     "text": "1. Der Docht-Test",
+     "text": "Der Docht-Test",
      "stufe": "2",
      "align": "links",
      "typ": "ueberschrift"
@@ -616,12 +616,12 @@
      "anw": "Unser Docht ist … Wir nehmen ihn, weil …",
      "loesung": "Zum Beispiel: Unser Docht ist der Fensterputzlappen. Er zieht das Wasser am höchsten.",
      "niveau": 0,
-     "z": 1,
+     "z": 2,
      "lin": "",
      "typ": "aufgabe"
     },
     {
-     "text": "2. Unser Bauplan",
+     "text": "Unser Bauplan",
      "stufe": "2",
      "align": "links",
      "typ": "ueberschrift"
@@ -662,7 +662,7 @@
      "typ": "umbruch"
     },
     {
-     "text": "3. Vorhersage und Messung",
+     "text": "Vorhersage und Messung",
      "stufe": "2",
      "align": "links",
      "typ": "ueberschrift"

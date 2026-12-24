@@ -625,7 +625,7 @@
    "name": "Schattentagebuch",
    "s": {
     "titel": "Mein Schattentagebuch",
-    "groesse": 13,
+    "groesse": 14,
     "lin": "3",
     "klasse": "3"
    },
@@ -666,19 +666,21 @@
      "zl": 6,
      "sp": 3,
      "kopf": true,
-     "zh": 10,
+     "zh": 11,
      "align": "links",
      "breiten": "gleich",
      "linien": "alle",
      "farbe": "grau",
      "typ": "tabelle",
-     "kopfSp": true
+     "kopfSp": true,
+     "kh": 12,
+     "anw": "Miss den Schatten und trage die Zahlen ein."
     },
     {
      "anw": "Was hat der Schatten von 8 bis 11 Uhr gemacht?",
      "loesung": "Er ist kürzer geworden und hat sich gedreht.",
      "niveau": 0,
-     "z": 2,
+     "z": 1,
      "lin": "3",
      "typ": "aufgabe"
     },
@@ -694,7 +696,7 @@
      "anw": "Warum wandert der Schatten?",
      "loesung": "Die Erde dreht sich. Deshalb sieht es so aus, als wandere die Sonne, und der Schatten wandert mit.",
      "niveau": 3,
-     "z": 3,
+     "z": 2,
      "lin": "3",
      "typ": "aufgabe"
     },
@@ -702,7 +704,7 @@
      "anw": "Wann zeigt deine Sonnenuhr nichts an?",
      "loesung": "Bei Wolken und in der Nacht.",
      "niveau": 0,
-     "z": 2,
+     "z": 1,
      "lin": "3",
      "typ": "aufgabe"
     }

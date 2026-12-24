@@ -521,8 +521,8 @@
    "name": "Werkstattblatt: Samen und Börsengericht",
    "s": {
     "titel": "Unsere Saatgutbörse",
-    "groesse": 13,
-    "lin": "4",
+    "groesse": 15,
+    "lin": "3",
     "klasse": "3"
    },
    "bs": [
@@ -548,8 +548,8 @@
      "typ": "kasten"
     },
     {
-     "titel": "Auf die Tüte gehört",
-     "text": "Art · Sorte · Erntejahr",
+     "titel": "",
+     "text": "**Auf die Tüte gehört:** Art · Sorte · Erntejahr",
      "stil": "merk",
      "align": "links",
      "typ": "kasten"
@@ -558,7 +558,7 @@
      "anw": "Schreibe auf, was auf deine Tüte kommt: Art, Sorte und Erntejahr.",
      "loesung": "Beispiel: Gartenbohne, Saxa, dieses Jahr",
      "niveau": 0,
-     "z": 2,
+     "z": 1,
      "lin": "",
      "typ": "aufgabe"
     },
@@ -572,6 +572,13 @@
     },
     {
      "typ": "umbruch"
+    },
+    {
+     "text": "**Börsengericht:** Darf die Tüte auf den Tisch? Schreibe Ja oder Nein und warum.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
      "zellen": [
@@ -614,7 +621,7 @@
      "zl": 7,
      "sp": 3,
      "kopf": true,
-     "zh": 12,
+     "zh": 13,
      "align": "links",
      "breiten": "inhalt",
      "linien": "alle",
@@ -626,7 +633,7 @@
      "anw": "Warum lohnt es sich nicht, Samen aus einer F1-Tomate zu sammeln?",
      "loesung": "Die neuen Pflanzen haben andere Eigenschaften als die Mutterpflanze.",
      "niveau": 1,
-     "z": 3,
+     "z": 2,
      "lin": "",
      "typ": "aufgabe"
     },
@@ -634,7 +641,7 @@
      "anw": "Warum baut man im Saatgutbeet von jeder Art nur eine Sorte an?",
      "loesung": "Sonst entstehen Kreuzungen zwischen den Sorten.",
      "niveau": 2,
-     "z": 3,
+     "z": 2,
      "lin": "",
      "typ": "aufgabe"
     },

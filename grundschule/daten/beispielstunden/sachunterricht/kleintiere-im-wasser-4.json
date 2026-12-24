@@ -632,12 +632,12 @@
    "bs": [
     {
      "anw": "Warum geht der Wasserläufer nicht unter? Kreuze deine Vermutung an.",
-     "text": "Meine Vermutung:\n- Er ist ganz leicht, das reicht.\n+ Oben hat das Wasser eine Art Haut.\n- Er paddelt immer ganz schnell.",
+     "text": "- Er ist ganz leicht, das reicht.\n+ Oben hat das Wasser eine Art Haut.\n- Er paddelt immer ganz schnell.",
      "nebeneinander": false,
      "typ": "auswahl"
     },
     {
-     "anw": "Male die Büroklammer und das Wasser darunter, so wie du es von der Seite siehst.",
+     "anw": "Male die Büroklammer auf dem Wasser. Schau von der Seite.",
      "loesung": "",
      "niveau": 0,
      "z": 0,
@@ -647,7 +647,7 @@
     {
      "src": "data:image/svg+xml;utf8,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 140\" fill=\"none\" stroke=\"%23222\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"%3E%3Cpath d=\"M20 30v75q0 25 30 25h200q30 0 30-25V30\"/%3E%3Cpath d=\"M22 70h256\" stroke-dasharray=\"6 8\" stroke=\"%23888\" stroke-width=\"2\"/%3E%3C/svg%3E",
      "ratio": 0.467,
-     "breite": 46,
+     "breite": 62,
      "align": "mitte",
      "rahmen": false,
      "unter": "",
@@ -672,15 +672,15 @@
     },
     {
      "anw": "Was hat das Spülmittel gemacht?",
-     "loesung": "Sie schwächt die Haut.",
+     "loesung": "Es macht die Haut schwach.",
      "niveau": 1,
      "z": 1,
      "lin": "",
      "typ": "aufgabe"
     },
     {
-     "anw": "Warum ist Seife im Teich gefährlich? Schreibe eine Regel dazu.",
-     "loesung": "Keine Seife in den Teich.",
+     "anw": "Schreibe eine Regel für den Teich.",
+     "loesung": "Keine Seife in den Teich!",
      "niveau": 3,
      "z": 1,
      "lin": "",

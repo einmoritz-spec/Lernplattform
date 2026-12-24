@@ -653,13 +653,15 @@
      "zl": 9,
      "sp": 4,
      "kopf": true,
-     "zh": 11,
+     "zh": 12,
      "align": "links",
-     "breiten": "inhalt",
+     "breiten": "eigen",
      "linien": "alle",
      "farbe": "grau",
      "typ": "tabelle",
-     "kopfSp": false
+     "kopfSp": false,
+     "kh": 9,
+     "spB": "12, 0, 24, 52"
     },
     {
      "anw": "Meine Forscherfrage zu einem leeren Jahr:",

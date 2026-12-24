@@ -569,20 +569,15 @@
      "typ": "aufgabe"
     },
     {
-     "zellen": [
-      [
-       ""
-      ]
-     ],
-     "zl": 1,
-     "sp": 1,
-     "kopf": false,
-     "zh": 75,
-     "align": "links",
-     "breiten": "gleich",
-     "linien": "alle",
-     "farbe": "grau",
-     "typ": "tabelle"
+     "n": 1,
+     "h": 90,
+     "fb": 0,
+     "rahmen": "voll",
+     "grund": "",
+     "titel": "",
+     "z": 0,
+     "lin": "",
+     "typ": "zeichnen"
     },
     {
      "anw": "Was passiert nacheinander? Schreibe 1 bis 5.",
@@ -618,12 +613,13 @@
      "zl": 5,
      "sp": 2,
      "kopf": false,
-     "zh": 10,
+     "zh": 15,
      "align": "links",
      "breiten": "inhalt",
      "linien": "alle",
      "farbe": "grau",
-     "typ": "tabelle"
+     "typ": "tabelle",
+     "senk": "mitte"
     },
     {
      "typ": "umbruch"
@@ -649,8 +645,8 @@
      "anw": "In welcher Woche können wir ernten? Es dauert etwa 90 Tage.",
      "loesung": "13 · 7 = 91 Tage. In der 13. Woche.",
      "niveau": 3,
-     "z": 3,
-     "lin": "2",
+     "z": 4,
+     "lin": "k7",
      "typ": "aufgabe"
     },
     {
@@ -670,7 +666,7 @@
      "zl": 1,
      "sp": 1,
      "kopf": false,
-     "zh": 30,
+     "zh": 45,
      "align": "links",
      "breiten": "gleich",
      "linien": "alle",

@@ -504,11 +504,13 @@
      "kopf": true,
      "zh": 40,
      "align": "mitte",
-     "breiten": "gleich",
+     "breiten": "eigen",
      "linien": "alle",
      "farbe": "rot",
      "typ": "tabelle",
-     "kopfSp": true
+     "kopfSp": true,
+     "spB": "36, 56, 34, 0",
+     "kh": 14
     }
    ]
   },

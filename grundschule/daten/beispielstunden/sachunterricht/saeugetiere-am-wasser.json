@@ -541,7 +541,7 @@
    "s": {
     "titel": "Warum baut der Biber einen Damm?",
     "groesse": 15,
-    "lin": "4",
+    "lin": "3",
     "klasse": "3"
    },
    "bs": [
@@ -594,8 +594,8 @@
    "name": "Der Biber, ein Baumeister",
    "s": {
     "titel": "Der Biber, ein Baumeister",
-    "groesse": 15,
-    "lin": "4",
+    "groesse": 14,
+    "lin": "3",
     "klasse": "3"
    },
    "bs": [
@@ -620,7 +620,7 @@
     },
     {
      "anw": "Kreuze an: richtig oder falsch?",
-     "text": "Der Biber frisst vor allem Fische. = f\nIm Herbst fällt der Biber Bäume. = r\nDer Eingang der Burg liegt unter Wasser. = r\nDer Biber hat einen breiten, flachen Schwanz. = r\nDer Biber schläft nachts und ist am Tag unterwegs. = f",
+     "text": "Der Biber frisst vor allem Fische. = f\nIm Herbst fällt der Biber Bäume. = r\nDer Eingang der Burg liegt unter Wasser. = r\nDer Biber schläft nachts und ist am Tag unterwegs. = f",
      "typ": "richtigfalsch"
     },
     {
@@ -632,7 +632,7 @@
      "typ": "aufgabe"
     },
     {
-     "anw": "Warum ist es für den Biber gut, wenn er zu seinen Futterplätzen schwimmen kann? Vermute.",
+     "anw": "Warum will der Biber zum Futter schwimmen? Vermute.",
      "loesung": "Vermutung: Er schwimmt und taucht gut und muss nicht weit an Land laufen.",
      "niveau": 2,
      "z": 2,
@@ -640,7 +640,7 @@
      "typ": "aufgabe"
     },
     {
-     "anw": "Nenne zwei Dinge, die an eurem Modell anders sind als an einem echten Biberbach.",
+     "anw": "Was ist bei einem echten Biberbach anders? Nenne zwei Dinge.",
      "loesung": "Zum Beispiel: Unser Damm ist viel kleiner. Wir haben ihn mit den Händen gebaut.",
      "niveau": 3,
      "z": 2,

@@ -501,7 +501,7 @@
     {
      "src": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%2220%200%20620%20600%22%20fill%3D%22none%22%20stroke%3D%22%23000%22%20stroke-width%3D%222.5%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Ccircle%20cx%3D%22330%22%20cy%3D%22300%22%20r%3D%22290%22/%3E%3Ccircle%20cx%3D%22330%22%20cy%3D%22300%22%20r%3D%2260%22/%3E%3Cpath%20d%3D%22M330%20240L330%2010%22/%3E%3Ctext%20x%3D%22420%22%20y%3D%22116%22%20text-anchor%3D%22middle%22%20font-family%3D%22sans-serif%22%20font-size%3D%2226%22%20fill%3D%22%23000%22%20stroke%3D%22none%22%3EAufstehen%3C/text%3E%3Cpath%20d%3D%22M378%20134h34l-5%2052h-24z%22/%3E%3Cpath%20d%3D%22M428%20134h34l-5%2052h-24z%22/%3E%3Cpath%20d%3D%22M382%20270L581%20155%22/%3E%3Ctext%20x%3D%22510%22%20y%3D%22272%22%20text-anchor%3D%22middle%22%20font-family%3D%22sans-serif%22%20font-size%3D%2226%22%20fill%3D%22%23000%22%20stroke%3D%22none%22%3EFr%C3%BChst%C3%BCck%3C/text%3E%3Cpath%20d%3D%22M468%20290h34l-5%2052h-24z%22/%3E%3Cpath%20d%3D%22M518%20290h34l-5%2052h-24z%22/%3E%3Cpath%20d%3D%22M382%20330L581%20445%22/%3E%3Ctext%20x%3D%22420%22%20y%3D%22428%22%20text-anchor%3D%22middle%22%20font-family%3D%22sans-serif%22%20font-size%3D%2226%22%20fill%3D%22%23000%22%20stroke%3D%22none%22%3EPause%3C/text%3E%3Cpath%20d%3D%22M378%20446h34l-5%2052h-24z%22/%3E%3Cpath%20d%3D%22M428%20446h34l-5%2052h-24z%22/%3E%3Cpath%20d%3D%22M330%20360L330%20590%22/%3E%3Ctext%20x%3D%22240%22%20y%3D%22428%22%20text-anchor%3D%22middle%22%20font-family%3D%22sans-serif%22%20font-size%3D%2226%22%20fill%3D%22%23000%22%20stroke%3D%22none%22%3EMittag%3C/text%3E%3Cpath%20d%3D%22M198%20446h34l-5%2052h-24z%22/%3E%3Cpath%20d%3D%22M248%20446h34l-5%2052h-24z%22/%3E%3Cpath%20d%3D%22M278%20330L79%20445%22/%3E%3Ctext%20x%3D%22150%22%20y%3D%22272%22%20text-anchor%3D%22middle%22%20font-family%3D%22sans-serif%22%20font-size%3D%2226%22%20fill%3D%22%23000%22%20stroke%3D%22none%22%3ENachmittag%3C/text%3E%3Cpath%20d%3D%22M108%20290h34l-5%2052h-24z%22/%3E%3Cpath%20d%3D%22M158%20290h34l-5%2052h-24z%22/%3E%3Cpath%20d%3D%22M278%20270L79%20155%22/%3E%3Ctext%20x%3D%22240%22%20y%3D%22116%22%20text-anchor%3D%22middle%22%20font-family%3D%22sans-serif%22%20font-size%3D%2226%22%20fill%3D%22%23000%22%20stroke%3D%22none%22%3EAbend%3C/text%3E%3Cpath%20d%3D%22M198%20134h34l-5%2052h-24z%22/%3E%3Cpath%20d%3D%22M248%20134h34l-5%2052h-24z%22/%3E%3Ctext%20x%3D%22330%22%20y%3D%22310%22%20text-anchor%3D%22middle%22%20font-family%3D%22sans-serif%22%20font-size%3D%2228%22%20fill%3D%22%23000%22%20stroke%3D%22none%22%3Egestern%3C/text%3E%3C/svg%3E",
      "ratio": 0.97,
-     "breite": 82,
+     "breite": 100,
      "align": "mitte",
      "rahmen": false,
      "unter": "",
@@ -526,30 +526,21 @@
        "Pause"
       ],
       [
-       "",
-       "",
-       ""
-      ],
-      [
        "Mittag",
        "Nachmittag",
        "Abend"
-      ],
-      [
-       "",
-       "",
-       ""
       ]
      ],
-     "zl": 4,
+     "zl": 2,
      "sp": 3,
      "kopf": false,
-     "zh": 26,
-     "align": "links",
+     "zh": 48,
+     "align": "mitte",
      "breiten": "gleich",
      "linien": "alle",
      "farbe": "grau",
-     "typ": "tabelle"
+     "typ": "tabelle",
+     "senk": "oben"
     },
     {
      "anw": "Warum trinke ich nicht alles auf einmal am Abend?",

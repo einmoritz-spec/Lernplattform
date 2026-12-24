@@ -596,11 +596,12 @@
      "typ": "bild"
     },
     {
-     "text": "Was passiert zuerst? Schreibe die Zahlen 1 bis 4 in die Kästen.",
-     "align": "links",
-     "gr": "normal",
-     "zeilenNr": false,
-     "typ": "text"
+     "anw": "Was passiert zuerst? Schreibe die Zahlen 1 bis 4 in die Kästen.",
+     "loesung": "",
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
      "zellen": [
@@ -666,7 +667,7 @@
     {
      "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%2020%20300%2075%22%20width%3D%22300%22%20height%3D%2275%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M14%2050%20L98%2050%22%20fill%3D%22none%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%2212%22/%3E%3Cpath%20d%3D%22M14%2050%20L98%2050%22%20fill%3D%22none%22%20stroke%3D%22%23e2513b%22%20stroke-width%3D%227.5%22/%3E%3Cpath%20d%3D%22M18%2046L22%2054%22%20fill%3D%22none%22%20stroke%3D%22%23a8321f%22%20stroke-width%3D%221.4%22/%3E%3Cpath%20d%3D%22M25%2046L29%2054%22%20fill%3D%22none%22%20stroke%3D%22%23a8321f%22%20stroke-width%3D%221.4%22/%3E%3Cpath%20d%3D%22M32%2046L36%2054%22%20fill%3D%22none%22%20stroke%3D%22%23a8321f%22%20stroke-width%3D%221.4%22/%3E%3Cpath%20d%3D%22M39%2046L43%2054%22%20fill%3D%22none%22%20stroke%3D%22%23a8321f%22%20stroke-width%3D%221.4%22/%3E%3Cpath%20d%3D%22M46%2046L50%2054%22%20fill%3D%22none%22%20stroke%3D%22%23a8321f%22%20stroke-width%3D%221.4%22/%3E%3Cpath%20d%3D%22M53%2046L57%2054%22%20fill%3D%22none%22%20stroke%3D%22%23a8321f%22%20stroke-width%3D%221.4%22/%3E%3Cpath%20d%3D%22M60%2046L64%2054%22%20fill%3D%22none%22%20stroke%3D%22%23a8321f%22%20stroke-width%3D%221.4%22/%3E%3Cpath%20d%3D%22M67%2046L71%2054%22%20fill%3D%22none%22%20stroke%3D%22%23a8321f%22%20stroke-width%3D%221.4%22/%3E%3Cpath%20d%3D%22M74%2046L78%2054%22%20fill%3D%22none%22%20stroke%3D%22%23a8321f%22%20stroke-width%3D%221.4%22/%3E%3Cpath%20d%3D%22M81%2046L85%2054%22%20fill%3D%22none%22%20stroke%3D%22%23a8321f%22%20stroke-width%3D%221.4%22/%3E%3Cpath%20d%3D%22M88%2046L92%2054%22%20fill%3D%22none%22%20stroke%3D%22%23a8321f%22%20stroke-width%3D%221.4%22/%3E%3Cpath%20d%3D%22M98%2050%20C120%2047.6%20136%2038%20160%2038%22%20fill%3D%22none%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%226%22/%3E%3Cpath%20d%3D%22M98%2050%20C120%2047.6%20136%2038%20160%2038%22%20fill%3D%22none%22%20stroke%3D%22%23f07a66%22%20stroke-width%3D%223%22/%3E%3Cpath%20d%3D%22M98%2050%20C120%2050.0%20136%2050%20160%2050%22%20fill%3D%22none%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%226%22/%3E%3Cpath%20d%3D%22M98%2050%20C120%2050.0%20136%2050%20160%2050%22%20fill%3D%22none%22%20stroke%3D%22%23f07a66%22%20stroke-width%3D%223%22/%3E%3Cpath%20d%3D%22M98%2050%20C120%2052.4%20136%2062%20160%2062%22%20fill%3D%22none%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%226%22/%3E%3Cpath%20d%3D%22M98%2050%20C120%2052.4%20136%2062%20160%2062%22%20fill%3D%22none%22%20stroke%3D%22%23f07a66%22%20stroke-width%3D%223%22/%3E%3Cpath%20d%3D%22M184%2034%20C200%2037.6%20220%2037.6%20240%2031.3%22%20fill%3D%22none%22%20stroke%3D%22%23f07a66%22%20stroke-width%3D%221.4%22/%3E%3Cpath%20d%3D%22M184%2037%20C200%2033.7%20220%2039.7%20240%2038.4%22%20fill%3D%22none%22%20stroke%3D%22%23f07a66%22%20stroke-width%3D%221.4%22/%3E%3Cpath%20d%3D%22M184%2040%20C200%2041.4%20220%2038.5%20240%2040.6%22%20fill%3D%22none%22%20stroke%3D%22%23f07a66%22%20stroke-width%3D%221.4%22/%3E%3Cpath%20d%3D%22M184%2043%20C200%2043.9%20220%2043.6%20240%2041.0%22%20fill%3D%22none%22%20stroke%3D%22%23f07a66%22%20stroke-width%3D%221.4%22/%3E%3Cpath%20d%3D%22M184%2046%20C200%2045.4%20220%2045.1%20240%2047.3%22%20fill%3D%22none%22%20stroke%3D%22%23f07a66%22%20stroke-width%3D%221.4%22/%3E%3Cpath%20d%3D%22M184%2049%20C200%2053.0%20220%2052.6%20240%2049.3%22%20fill%3D%22none%22%20stroke%3D%22%23f07a66%22%20stroke-width%3D%221.4%22/%3E%3Cpath%20d%3D%22M184%2052%20C200%2051.6%20220%2050.1%20240%2049.2%22%20fill%3D%22none%22%20stroke%3D%22%23f07a66%22%20stroke-width%3D%221.4%22/%3E%3Cpath%20d%3D%22M184%2055%20C200%2051.2%20220%2054.7%20240%2053.9%22%20fill%3D%22none%22%20stroke%3D%22%23f07a66%22%20stroke-width%3D%221.4%22/%3E%3Cpath%20d%3D%22M184%2058%20C200%2057.0%20220%2061.1%20240%2058.2%22%20fill%3D%22none%22%20stroke%3D%22%23f07a66%22%20stroke-width%3D%221.4%22/%3E%3Cpath%20d%3D%22M184%2061%20C200%2061.5%20220%2058.9%20240%2058.1%22%20fill%3D%22none%22%20stroke%3D%22%23f07a66%22%20stroke-width%3D%221.4%22/%3E%3Cpath%20d%3D%22M184%2064%20C200%2062.6%20220%2061.1%20240%2064.1%22%20fill%3D%22none%22%20stroke%3D%22%23f07a66%22%20stroke-width%3D%221.4%22/%3E%3Cpath%20d%3D%22M184%2067%20C200%2071.0%20220%2068.4%20240%2065.1%22%20fill%3D%22none%22%20stroke%3D%22%23f07a66%22%20stroke-width%3D%221.4%22/%3E%3Ctext%20x%3D%2256%22%20y%3D%2280%22%20font-family%3D%22sans-serif%22%20font-weight%3D%22bold%22%20font-size%3D%2211%22%20text-anchor%3D%22middle%22%20fill%3D%22%231e2633%22%3EGarn%3C/text%3E%3Ctext%20x%3D%22134%22%20y%3D%2280%22%20font-family%3D%22sans-serif%22%20font-weight%3D%22bold%22%20font-size%3D%2211%22%20text-anchor%3D%22middle%22%20fill%3D%22%231e2633%22%3EEinzelf%C3%A4den%3C/text%3E%3Ctext%20x%3D%22212%22%20y%3D%2280%22%20font-family%3D%22sans-serif%22%20font-weight%3D%22bold%22%20font-size%3D%2211%22%20text-anchor%3D%22middle%22%20fill%3D%22%231e2633%22%3EFasern%3C/text%3E%3C/svg%3E",
      "ratio": 0.25,
-     "breite": 60,
+     "breite": 52,
      "align": "mitte",
      "rahmen": false,
      "unter": "",
@@ -700,7 +701,8 @@
      "breiten": "gleich",
      "linien": "alle",
      "farbe": "grau",
-     "typ": "tabelle"
+     "typ": "tabelle",
+     "kh": 9
     },
     {
      "text": "**Teil 2:** Ziehe vorsichtig. Was passiert?",
@@ -727,12 +729,13 @@
      "zl": 3,
      "sp": 2,
      "kopf": true,
-     "zh": 12,
+     "zh": 15,
      "align": "mitte",
      "breiten": "gleich",
      "linien": "alle",
      "farbe": "grau",
-     "typ": "tabelle"
+     "typ": "tabelle",
+     "kh": 9
     },
     {
      "anw": "Setze ein.",

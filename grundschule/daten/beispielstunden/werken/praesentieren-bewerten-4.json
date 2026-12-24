@@ -470,9 +470,9 @@
      "zellen": [
       [
        "Prüffrage",
-       "hoch ↑",
-       "quer →",
-       "runter ↓"
+       "ja",
+       "fast",
+       "noch nicht"
       ],
       [
        "Bleibt sie zu? (10-mal schütteln)",
@@ -501,7 +501,8 @@
      "breiten": "inhalt",
      "linien": "alle",
      "farbe": "grau",
-     "typ": "tabelle"
+     "typ": "tabelle",
+     "anw": "Prüfe die Rassel. Kreuze an."
     },
     {
      "anw": "Unser Tipp: Bitte …",
@@ -533,6 +534,13 @@
    "bs": [
     {
      "text": "Rassel von: …………………   Geprüft von: …………………",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "text": "Kreise einen Daumen ein: hoch heißt **ja**, quer heißt **fast**, runter heißt **noch nicht**.",
      "align": "links",
      "gr": "normal",
      "zeilenNr": false,
@@ -587,14 +595,7 @@
      "typ": "bild"
     },
     {
-     "text": "Kreise einen Daumen ein: hoch heißt **ja**, quer heißt **fast**, runter heißt **noch nicht**.",
-     "align": "links",
-     "gr": "normal",
-     "zeilenNr": false,
-     "typ": "text"
-    },
-    {
-     "anw": "Male: Hier muss noch etwas fest werden.",
+     "anw": "Male, wo noch etwas fest werden muss.",
      "loesung": "Zum Beispiel: ein Bild der Rassel mit einem Kreis um den Deckel.",
      "niveau": 0,
      "z": 0,

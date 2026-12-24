@@ -583,14 +583,14 @@
    "name": "Hofprotokoll",
    "s": {
     "titel": "Hofprotokoll: Wohin läuft das Wasser?",
-    "groesse": 15,
-    "lin": "4",
+    "groesse": 14,
+    "lin": "3",
     "klasse": "3"
    },
    "bs": [
     {
      "titel": "So messen wir fair",
-     "text": "Kreidekreis malen · 1 Becher bis zum Strich · aus Kniehöhe langsam in den Kreis gießen · Uhr starten · höchstens 2 Minuten warten",
+     "text": "Kreidekreis malen · 1 Becher voll bis zum Strich\nAus Kniehöhe langsam hineingießen · Uhr starten\nHöchstens 2 Minuten warten",
      "stil": "info",
      "align": "links",
      "typ": "kasten"
@@ -636,40 +636,41 @@
      "zl": 5,
      "sp": 5,
      "kopf": true,
-     "zh": 13,
+     "zh": 11,
      "align": "links",
      "breiten": "gleich",
      "linien": "alle",
      "farbe": "grau",
      "typ": "tabelle",
-     "kopfSp": true
+     "kopfSp": true,
+     "kh": 9
     },
     {
-     "text": "**grün:** weg in weniger als 1 Minute · **gelb:** weg in 1 bis 2 Minuten · **rot:** nach 2 Minuten noch da oder weggeflossen",
+     "text": "**grün:** weg in unter 1 Minute · **gelb:** 1 bis 2 Minuten · **rot:** noch da oder weggeflossen",
      "align": "links",
      "gr": "normal",
      "zeilenNr": false,
      "typ": "text"
     },
     {
-     "anw": "Am schnellsten verschwand das Wasser hier: … Am längsten blieb es hier: …",
-     "loesung": "Beispiel: im Sand am schnellsten, auf dem Asphalt am längsten.",
+     "anw": "Am schnellsten war das Wasser weg: … Am längsten blieb es: …",
+     "loesung": "Beispiel: am schnellsten im Sand, am längsten auf dem Asphalt.",
      "niveau": 1,
      "z": 2,
      "lin": "",
      "typ": "aufgabe"
     },
     {
-     "anw": "Gieße auf dem Rasen oder im Sand ein zweites Mal an dieselbe Stelle. Vergleiche die Zeiten. Erkläre.",
-     "loesung": "Beispiel: Beim zweiten Mal dauerte es länger, weil der Boden schon nass war.",
+     "anw": "Gieße auf Rasen oder Sand noch einmal. Vergleiche die Zeiten und erkläre.",
+     "loesung": "Beispiel: Es dauerte länger, weil der Boden schon nass war.",
      "niveau": 3,
      "z": 2,
      "lin": "",
      "typ": "aufgabe"
     },
     {
-     "anw": "Unser Vorschlag: Hier könnte der Hof mehr Wasser aufnehmen. Weil …",
-     "loesung": "Beispiel: Ein Beet am Zaun statt Asphalt, weil dort niemand Ball spielt.",
+     "anw": "Hier könnte der Hof mehr Wasser aufnehmen: … Weil …",
+     "loesung": "Beispiel: ein Beet am Zaun, weil dort niemand Ball spielt.",
      "niveau": 0,
      "z": 2,
      "lin": "",

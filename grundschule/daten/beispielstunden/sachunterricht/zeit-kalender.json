@@ -493,15 +493,16 @@
      "zl": 3,
      "sp": 2,
      "kopf": true,
-     "zh": 26,
+     "zh": 20,
      "align": "links",
      "breiten": "gleich",
      "linien": "alle",
      "farbe": "grau",
-     "typ": "tabelle"
+     "typ": "tabelle",
+     "kh": 9
     },
     {
-     "anw": "Welche Minute kam dir länger vor? Schreibe: Länger war sie beim … . Oder: Beide waren gleich.",
+     "anw": "Welche Minute kam dir länger vor: beim Warten, beim Malen oder beide gleich?",
      "loesung": "Jede eigene Antwort gilt.",
      "niveau": 1,
      "z": 1,
@@ -512,7 +513,7 @@
      "anw": "Die Sanduhr lief beide Male gleich lang. Warum fühlt es sich verschieden an?",
      "loesung": "Beim Warten achtet man auf die Zeit.",
      "niveau": 2,
-     "z": 1,
+     "z": 2,
      "lin": "",
      "typ": "aufgabe"
     },

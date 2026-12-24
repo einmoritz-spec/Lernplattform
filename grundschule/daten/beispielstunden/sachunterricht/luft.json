@@ -616,7 +616,7 @@
    "name": "Forscherbogen: Taschentuch im Glas",
    "s": {
     "titel": "Ist das Glas wirklich leer?",
-    "groesse": 13,
+    "groesse": 15,
     "lin": "2",
     "klasse": "2"
    },
@@ -626,9 +626,7 @@
      "versuch": "luft",
      "modus": "protokoll",
      "teile": [
-      "frage",
       "vermutung",
-      "material",
       "durchfuehrung",
       "beobachtung"
      ],
@@ -673,7 +671,7 @@
     },
     {
      "anw": "Du hältst das Glas im Wasser schräg. Was siehst du? Erkläre.",
-     "loesung": "Es steigen Blasen auf. Die Luft geht aus dem Glas heraus und das Wasser kommt hinein.",
+     "loesung": "Blasen steigen auf. Die Luft geht raus, Wasser kommt rein.",
      "niveau": 1,
      "z": 2,
      "lin": "",
@@ -681,7 +679,7 @@
     },
     {
      "anw": "Ein Trichter sitzt ganz dicht auf einer Flasche. Du gießt Wasser hinein. Warum läuft es nicht in die Flasche? Was kannst du ändern?",
-     "loesung": "In der Flasche ist Luft. Sie kann nicht heraus, darum hat das Wasser keinen Platz. Wenn ich den Trichter etwas anhebe, kann die Luft heraus und das Wasser läuft hinein.",
+     "loesung": "In der Flasche ist noch Luft. Ich hebe den Trichter an. Dann kann die Luft heraus.",
      "niveau": 2,
      "z": 3,
      "lin": "",

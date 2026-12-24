@@ -679,10 +679,10 @@
      "anw": "Verbinde: Was wird woraus?",
      "text": "Zuckerrübe = Zucker\nRaps = Öl\nMais = Popcorn\nKartoffel = Pommes",
      "reihe": [
-      3,
       2,
-      1,
-      0
+      0,
+      3,
+      1
      ],
      "typ": "zuordnen"
     },
@@ -720,12 +720,13 @@
      "zl": 4,
      "sp": 3,
      "kopf": true,
-     "zh": 14,
+     "zh": 15,
      "align": "links",
      "breiten": "gleich",
      "linien": "alle",
      "farbe": "grau",
-     "typ": "tabelle"
+     "typ": "tabelle",
+     "kh": 9
     },
     {
      "anw": "Das hat mich überrascht: Aus … wird …",
@@ -736,7 +737,7 @@
      "typ": "aufgabe"
     },
     {
-     "anw": "Zu Hause gefunden:",
+     "anw": "Schreibe auf, was du zu Hause gefunden hast.",
      "loesung": "Beispiel: Rapsöl in der Küche",
      "niveau": 0,
      "z": 1,

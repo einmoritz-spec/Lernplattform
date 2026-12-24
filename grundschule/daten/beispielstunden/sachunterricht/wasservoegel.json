@@ -555,7 +555,7 @@
      "speicher": true,
      "luecken": "vokale",
      "kart": "paare",
-     "gr": 20,
+     "gr": 34,
      "gross": "normal",
      "spalten": "0",
      "anordnung": "oben",
@@ -660,37 +660,34 @@
      "zl": 4,
      "sp": 2,
      "kopf": true,
-     "zh": 9,
-     "align": "links",
-     "breiten": "gleich",
-     "linien": "alle",
-     "farbe": "grau",
-     "typ": "tabelle"
-    },
-    {
-     "zellen": [
-      [
-       "Male: Eine Ente gründelt.",
-       "Male: Eine Ente taucht."
-      ]
-     ],
-     "zl": 1,
-     "sp": 2,
-     "kopf": false,
-     "zh": 24,
+     "zh": 15,
      "align": "links",
      "breiten": "gleich",
      "linien": "alle",
      "farbe": "grau",
      "typ": "tabelle",
-     "senk": "oben"
+     "kh": 9
+    },
+    {
+     "typ": "umbruch"
+    },
+    {
+     "n": 2,
+     "h": 130,
+     "fb": 0,
+     "rahmen": "voll",
+     "grund": "",
+     "titel": "Male: Eine Ente gründelt.\nMale: Eine Ente taucht.",
+     "z": 0,
+     "lin": "",
+     "typ": "zeichnen"
     },
     {
      "anw": "Das Blässhuhn taucht, gründelt und grast. Trage es ein und erkläre.",
      "loesung": "Es kann beides, darum in beide Spalten.",
      "niveau": 3,
-     "z": 1,
-     "lin": "",
+     "z": 3,
+     "lin": "2",
      "typ": "aufgabe"
     }
    ]

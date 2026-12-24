@@ -722,7 +722,7 @@
    },
    "bs": [
     {
-     "text": "**Team:** ………   ☺ Das hilft schon.   ! Das fehlt.",
+     "text": "**Team:** ___________________",
      "align": "links",
      "gr": "normal",
      "zeilenNr": false,
@@ -732,8 +732,8 @@
      "zellen": [
       [
        "Ort",
-       "☺",
-       "!"
+       "☺ Das hilft schon",
+       "! Das fehlt"
       ],
       [
        "1",
@@ -771,10 +771,13 @@
      "kopf": true,
      "zh": 30,
      "align": "links",
-     "breiten": "gleich",
+     "breiten": "eigen",
      "linien": "alle",
      "farbe": "grau",
-     "typ": "tabelle"
+     "typ": "tabelle",
+     "anw": "Schreibt an jedem Ort auf, was ihr seht.",
+     "kh": 10,
+     "spB": "42, 69, 0"
     }
    ]
   }

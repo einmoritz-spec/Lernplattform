@@ -632,7 +632,8 @@
      "linien": "alle",
      "farbe": "grau",
      "typ": "tabelle",
-     "senk": "mitte"
+     "senk": "mitte",
+     "kh": 9
     },
     {
      "anw": "Was ist an allen Stationen gleich? Schreibe.",

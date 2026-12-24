@@ -566,12 +566,12 @@
     {
      "zellen": [
       [
-       "⭐⭐ Ich drehe die Pedale 1 Mal.",
+       "",
        "Gang A",
        "Gang B"
       ],
       [
-       "So oft dreht sich das Hinterrad:",
+       "Hinterrad",
        "",
        ""
       ]
@@ -579,12 +579,14 @@
      "zl": 2,
      "sp": 3,
      "kopf": true,
-     "zh": 0,
+     "zh": 16,
      "align": "links",
      "breiten": "gleich",
      "linien": "alle",
      "farbe": "grau",
-     "typ": "tabelle"
+     "typ": "tabelle",
+     "anw": "⭐⭐ Drehe die Pedale einmal. Wie oft dreht sich das Hinterrad?",
+     "kh": 9
     }
    ]
   },
