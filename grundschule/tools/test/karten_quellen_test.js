@@ -27,7 +27,7 @@ let gut = 0, fehler = 0; const ok = (was, ja, info = "") => { if (ja) gut++; els
   }
   const eigen = await p.evaluate(async l => { const f = document.createElement("iframe"); f.srcdoc = `<base href="${location.origin + location.pathname.replace(/[^/]*$/, "")}"><script src="js/blatt/bildquellen-daten.js"><\/script><script src="js/blatt/bildquellen.js"><\/script>`; await new Promise(r => { f.onload = r; document.body.append(f); }); const b = f.contentWindow.AB.bq; return l.filter(x => b.appQuelle(x)?.a !== "eigen"); }, [...ohne]);
   console.log(`${saetze.length} Kartensätze, ${karten} Karten mit App-Bild; Quelle unbekannt: ${eigen.join(", ") || "keine"}`);
-  ok("Quelle nur bei Bienenfotos offen", eigen.every(x => /\/bienen\//.test(x)), eigen); ok("Karten gefunden", karten > 500, karten);
+  ok("Keine Quelle offen", !eigen.length, eigen); ok("Karten gefunden", karten > 500, karten);
   if (FOTOS) { const k = saetze.find(k => k.gr === "mittel" && k.liste.filter(x => /^bilder\/.*webp$/.test(x.bild || "")).length > 5); await druck([k]); await p.waitForTimeout(400); await p.locator("#pkDruck").screenshot({ path: path.join(FOTOS, "druckkarten.png") }); }
   /* Schalter im Kartenfenster */
   const s = await p.evaluate(k => { document.querySelector("#pkDruck")?.remove(); k = structuredClone(k); let n = 0; window.PlanKarten.oeffnen(k, { aendern: () => n++ }); const c = document.querySelector(".pk-qs input"), an = c.checked; c.click(); const aus = k.quelleAus; document.querySelector(".pk-qs input").click(); return { an, aus, wieder: !("quelleAus" in k), n, saetze: k.saetze }; }, { ...saetze[0], saetze: 2 });
