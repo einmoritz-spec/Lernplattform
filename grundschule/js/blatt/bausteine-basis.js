@@ -259,6 +259,46 @@ baustein("linie", {
 });
 
 /* ---------- Abstand / Seitenumbruch ---------- */
+/* ---------- Zeichenfeld ----------
+   Freier Platz zum Zeichnen: 1 bis 4 Felder nebeneinander, Höhe am Rand ziehbar, auf Wunsch mit Überschriften und Schreibzeilen darunter */
+const ZF_GRUND = [["", "Leer"], ["punkte", "Punkte"], ["karo", "Kästchen"]];
+function zeichenGrund(art, x0, y0, w, h) {
+  if (!art) return "";
+  // ganze 5-mm-Schritte, mittig im Feld; Punkte bleiben vom Rahmen weg
+  const rand = art === "karo" ? .5 : 5, nx = Math.floor((w - rand) / 5), ny = Math.floor((h - rand) / 5), ax = x0 + (w - nx * 5) / 2, ay = y0 + (h - ny * 5) / 2;
+  let p = "";
+  if (art === "karo") {
+    for (let i = 0; i <= nx; i++) p += `M${r2(ax + i * 5)} ${r2(ay)}v${ny * 5}`;
+    for (let i = 0; i <= ny; i++) p += `M${r2(ax)} ${r2(ay + i * 5)}h${nx * 5}`;
+    return `<path d="${p}" fill="none" stroke="#c3cad3" stroke-width=".18"/>`;
+  }
+  for (let j = 0; j <= ny; j++) for (let i = 0; i <= nx; i++) p += `M${r2(ax + i * 5)} ${r2(ay + j * 5)}h.01`;
+  return `<path d="${p}" fill="none" stroke="#98a1ac" stroke-width=".55" stroke-linecap="round"/>`;
+}
+baustein("zeichnen", {
+  name: "Zeichenfeld", kat: "text", such: "malen zeichnen skizze malfeld rahmen platz bild vorher nachher", ic: "M4 5h16v14H4zM8 15.5l1-3 5.5-5.5 2 2L11 14.5z",
+  neu: () => ({ n: 1, h: 70, rahmen: "voll", grund: "", titel: "", z: 0, lin: "" }),
+  anw: "Zeichne.",
+  f: [{ t: "lang", k: "titel", l: "Überschriften (eine Zeile je Feld)", zeilen: 2 },
+    { t: "zahl", k: "n", l: "Felder nebeneinander", min: 1, max: 4 }, { t: "zahl", k: "z", l: "Schreibzeilen darunter", min: 0, max: 8, gruppe: "umfang" },
+    { t: "zahl", k: "h", l: "Höhe (mm)", min: 20, max: 220, step: 5 },
+    { t: "wahl", k: "rahmen", l: "Rahmen", o: [["voll", "Linie"], ["strich", "Gestrichelt"], ["ohne", "Ohne"]] },
+    { t: "wahl", k: "grund", l: "Hintergrund", o: ZF_GRUND, gruppe: "aussehen" }, LIN()],
+  render(d, c) {
+    const n = Math.max(1, Math.min(4, d.n || 1)), lue = 5, w = (c.w - lue * (n - 1)) / n, h = Math.max(20, d.h || 70), o = { fam: c.fam, size: c.size };
+    const titel = String(d.titel || "").split("\n").slice(0, n).map(t => t.trim()), art = linArt(d, c);
+    const kopf = titel.map(t => t ? satz([{ t, b: true }], { w, ...o, lh: 1.25 }) : null), kh = Math.max(0, ...kopf.map(s => s ? s.h + 1.5 : 0));
+    let svg = "", unten = kh + h;
+    for (let i = 0; i < n; i++) {
+      const x0 = i * (w + lue);
+      if (kopf[i]) svg += `<g transform="translate(${r2(x0)} ${r2(kh - 1.5 - kopf[i].h)})">${kopf[i].svg}</g>`;
+      svg += zeichenGrund(d.grund, x0, kh, w, h);
+      if (d.rahmen !== "ohne") svg += S.rect(x0 + .2, kh + .2, w - .4, h - .4, { farbe: FARBE.linie, fill: "none", d: .4, rx: 2, strich: d.rahmen === "strich" ? "2 1.5" : "" });
+      if (d.z > 0) { const L = lineatur(art, w, d.z); svg += `<g transform="translate(${r2(x0)} ${r2(kh + h + 3)})">${L.svg}</g>`; unten = kh + h + 3 + L.h; }
+    }
+    return { h: unten, svg, zieh: { k: "h", min: 20, max: 220, schritt: 1, name: "Höhe (mm)" } };
+  },
+});
 baustein("abstand", {
   name: "Abstand", kat: "text", ic: "M5 3h14M5 21h14M12 7v10M9 9.5l3-3 3 3M9 14.5l3 3 3-3",
   neu: () => ({ h: 15 }),

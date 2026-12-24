@@ -122,7 +122,7 @@ Größte Lücke (bisher nur Forscherbogen, Steckbrief). Allgemein gehaltene Form
 ### Etappe 5 – Text und Gestaltung  (Datei `bausteine-gestaltung.js`, kat `text`)
 - [ ] **Sprech- und Denkblase** (`blase`) – Blase mit Text oder leer, Zipfelrichtung wählbar; auch frei platzierbar wie freies Bild prüfen (`doc.frei`).
 - [ ] **Hilfe zum Umknicken / Lösungsstreifen** (`hilfe`) – Streifen am Rand mit gestrichelter Knicklinie und „Hier knicken“, Inhalt auf dem Kopf (Tipp oder Lösungen eines anderen Bausteins auf dem Blatt auswählen).
-- [ ] **Zeichenfeld** (`zeichnen`) – Rahmen (durchgezogen/gestrichelt/abgerundet), optional Aufforderung „Male …“ und Linien darunter; Höhe ziehbar.
+- [x] **Zeichenfeld** (`zeichnen`, in `bausteine-basis.js`) – Rahmen (durchgezogen/gestrichelt/abgerundet), optional Aufforderung „Male …“ und Linien darunter; Höhe ziehbar.
 - [ ] **Schneidekarten** (`schneiden`) – Raster aus Karten mit Schnittlinien (gestrichelt, Schere), Inhalt: Wörter, Zahlen, Bilder, eigene; Größe/Anzahl einstellbar (Grundlage für Etappe 4 „Karten“ – gemeinsam bauen).
 - [ ] **Erledigt-Leiste** (`erledigt`) – Kästchen/Stempelfelder mit Nummern oder Stationsnamen, für Wochenplan/Stationen.
 
