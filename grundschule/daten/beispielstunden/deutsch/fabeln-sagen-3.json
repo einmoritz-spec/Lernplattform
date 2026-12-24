@@ -230,7 +230,7 @@
    },
    {
     "phase": "Gruppenprobe an den Tischen",
-    "min": 10,
+    "min": 9,
     "soz": [
      "ga"
     ],
@@ -264,7 +264,7 @@
     "kommentar": "Am Tisch üben alle acht Gruppen gleichzeitig, ohne am Tuch Schlange zu stehen. Der Rollentausch lässt jedes Kind den Fuchs oder den Raben von innen erleben.",
     "kommentarAp": "In der Dreiergruppe traut sich auch ein stilles Kind zu sprechen. Jede Rolle hat eine eigene Aufgabe, so steht niemand daneben.",
     "auftrag": [
-     "10 Minuten",
+     "9 Minuten",
      "Rollen spielen und tauschen",
      "zu dritt",
      "Ablaufbilder und Rollenkarten",
@@ -285,7 +285,7 @@
    },
    {
     "phase": "Vorhang auf: Wir führen vor",
-    "min": 8,
+    "min": 10,
     "soz": [
      "ga",
      "kl"
@@ -299,7 +299,7 @@
      2,
      3
     ],
-    "lehrer": "Ruft die Gruppen nacheinander hinter das Tuch. Die Ablaufbilder liegen für die Spielenden bereit.\nGibt dem Publikum einen Auftrag: „Legt den Finger auf die Nase, wenn der Fuchs schmeichelt.“\nFragt nach den Stern-Enden kurz: „Woran hat dein Rabe den Trick gemerkt?“\nHält jedes Spiel knapp, etwa 45 Sekunden. Klatscht mit allen.",
+    "lehrer": "Ruft die Gruppen nacheinander hinter das Tuch. Die nächste Gruppe stellt sich schon bereit. Die Ablaufbilder liegen für die Spielenden da.\nGibt dem Publikum einen Auftrag: „Legt den Finger auf die Nase, wenn der Fuchs schmeichelt.“\nFragt nach den Stern-Enden kurz: „Woran hat dein Rabe den Trick gemerkt?“\nHält jedes Spiel knapp, etwa 45 Sekunden. Klatscht mit allen.",
     "kinder": "Spielen zu dritt hinter dem Tuch.\nSchauen zu und legen beim Schmeicheln den Finger an die Nase.\nStern-Gruppen erklären: „Er will nur meinen Käse, das merke ich.“\nKlatschen und wechseln zügig.",
     "medien": [
      {
@@ -317,7 +317,7 @@
    },
    {
     "phase": "Reflexion: Nette Worte, echt oder Trick?",
-    "min": 7,
+    "min": 6,
     "soz": [
      "kl"
     ],
@@ -329,8 +329,8 @@
     "tz": [
      4
     ],
-    "lehrer": "Zeigt die Schnabel-Hand: „Was sagt ihr dem Raben für das nächste Mal?“\nNennt zwei Sätze, die Kinder zeigen Daumen hoch für „echt nett“ oder Daumen quer für „Vorsicht“: „Oma sagt: Dein Bild ist schön.“ und „Du bist der Beste! Gibst du mir deine Kekse?“\nFragt: „Ist jedes nette Wort ein Trick? Warum nicht?“\nLädt ein: „Hat jemand schon einmal etwas Nettes gesagt, um etwas zu bekommen? Du darfst auch ein Beispiel erfinden.“\nFasst zusammen: „Nette Worte sind schön. Wenn jemand dafür etwas will: erst denken, dann Schnabel auf.“",
-    "kinder": "Raten: „Erst essen!“, „Nicht alles glauben!“\nZeigen den Daumen und sagen dazu, warum.\nMeinen: „Oma will nichts von mir.“, „Der andere will die Kekse.“\nErzählen freiwillig oder erfinden ein Beispiel.\nSprechen den Merksatz mit der Schnabel-Hand nach.",
+    "lehrer": "Zeigt die Schnabel-Hand: „Was sagt ihr dem Raben für das nächste Mal?“\nNennt zwei Sätze, die Kinder zeigen Daumen hoch für „echt nett“ oder Daumen quer für „Vorsicht“: „Oma sagt: Dein Bild ist schön.“ und „Du bist der Beste! Gibst du mir deine Kekse?“\nFragt: „Ist jedes nette Wort ein Trick? Warum nicht?“\nLädt ein: „Erfindet ein Beispiel: Wer sagt etwas Nettes, weil er etwas haben will?“\nFasst zusammen: „Nette Worte sind schön. Wenn jemand dafür etwas will: erst denken, dann Schnabel auf.“",
+    "kinder": "Raten: „Erst essen!“, „Nicht alles glauben!“\nZeigen den Daumen und sagen dazu, warum.\nMeinen: „Oma will nichts von mir.“, „Der andere will die Kekse.“\nErfinden ein Beispiel, etwa: „Du hast tolle Stifte. Leihst du mir den roten?“\nSprechen den Merksatz mit der Schnabel-Hand nach.",
     "medien": [
      {
       "typ": "frei",
@@ -397,19 +397,19 @@
     "saetze": 8,
     "liste": [
      {
-      "v": "Fuchs: „Sing doch für mich!“",
+      "v": "Fuchs",
       "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200'><g fill='black'><path d='M60 165 C20 175 5 140 18 108 C24 92 40 88 36 72 C62 92 62 120 52 135 C50 145 62 150 75 148 Z'/><path d='M70 170 C60 130 80 95 118 92 L150 100 C155 125 140 140 138 170 L150 170 L150 180 L122 180 L118 148 L100 170 L105 180 L70 180 Z'/><path d='M112 100 L112 40 L128 62 L146 60 L162 36 L165 72 L196 92 L165 104 C150 114 120 116 112 100 Z'/></g><circle cx='150' cy='80' r='4' fill='white'/></svg>"
      },
      {
-      "v": "Rabe: „Krah!“",
+      "v": "Rabe",
       "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200'><g fill='black'><path d='M20 150 L60 118 C62 90 90 78 120 82 C122 50 160 40 172 66 L198 58 L175 76 L196 88 L170 86 C172 130 145 155 105 150 L78 140 L40 165 Z'/><path d='M100 148 L96 182 L82 186 L112 186 L104 182 L109 148 Z M125 145 L128 182 L114 186 L146 186 L136 182 L134 144 Z'/></g><circle cx='153' cy='66' r='5' fill='white'/></svg>"
      },
      {
-      "v": "Geräusche und Käse",
-      "bild": "zeichen:hoeren"
+      "v": "Käse und Geräusche",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200'><path d='M20 120 L180 70 L180 150 L20 160 Z' fill='black'/><g fill='white'><circle cx='70' cy='135' r='10'/><circle cx='120' cy='118' r='13'/><circle cx='155' cy='135' r='7'/></g></svg>"
      },
      {
-      "v": "★ Neues Ende: Der Rabe merkt den Trick.",
+      "v": "★",
       "bild": "zeichen:fragen"
      }
     ]
@@ -423,16 +423,16 @@
     "saetze": 8,
     "liste": [
      {
-      "v": "1 Der Rabe hat den Käse.",
-      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200'><g fill='black'><path d='M20 150 L60 118 C62 90 90 78 120 82 C122 50 160 40 172 66 L198 58 L175 76 L196 88 L170 86 C172 130 145 155 105 150 L78 140 L40 165 Z'/><path d='M100 148 L96 182 L82 186 L112 186 L104 182 L109 148 Z M125 145 L128 182 L114 186 L146 186 L136 182 L134 144 Z'/></g><circle cx='153' cy='66' r='5' fill='white'/></svg>"
+      "v": "1",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200'><g transform='translate(0 20) scale(.8)'><g fill='black'><path d='M20 150 L60 118 C62 90 90 78 120 82 C122 50 160 40 172 66 L198 58 L175 76 L196 88 L170 86 C172 130 145 155 105 150 L78 140 L40 165 Z'/><path d='M100 148 L96 182 L82 186 L112 186 L104 182 L109 148 Z M125 145 L128 182 L114 186 L146 186 L136 182 L134 144 Z'/></g><circle cx='153' cy='66' r='5' fill='white'/></g><g transform='translate(145 55) scale(.3)'><path d='M20 120 L180 70 L180 150 L20 160 Z' fill='black'/><g fill='white'><circle cx='70' cy='135' r='10'/><circle cx='120' cy='118' r='13'/><circle cx='155' cy='135' r='7'/></g></g></svg>"
      },
      {
-      "v": "2 Der Fuchs lobt den Raben.",
-      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200'><g fill='black'><path d='M60 165 C20 175 5 140 18 108 C24 92 40 88 36 72 C62 92 62 120 52 135 C50 145 62 150 75 148 Z'/><path d='M70 170 C60 130 80 95 118 92 L150 100 C155 125 140 140 138 170 L150 170 L150 180 L122 180 L118 148 L100 170 L105 180 L70 180 Z'/><path d='M112 100 L112 40 L128 62 L146 60 L162 36 L165 72 L196 92 L165 104 C150 114 120 116 112 100 Z'/></g><circle cx='150' cy='80' r='4' fill='white'/></svg>"
+      "v": "2",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200'><g transform='translate(0 85) scale(.55)'><g fill='black'><path d='M60 165 C20 175 5 140 18 108 C24 92 40 88 36 72 C62 92 62 120 52 135 C50 145 62 150 75 148 Z'/><path d='M70 170 C60 130 80 95 118 92 L150 100 C155 125 140 140 138 170 L150 170 L150 180 L122 180 L118 148 L100 170 L105 180 L70 180 Z'/><path d='M112 100 L112 40 L128 62 L146 60 L162 36 L165 72 L196 92 L165 104 C150 114 120 116 112 100 Z'/></g><circle cx='150' cy='80' r='4' fill='white'/></g><g transform='translate(100 0) scale(.5)'><g fill='black'><path d='M20 150 L60 118 C62 90 90 78 120 82 C122 50 160 40 172 66 L198 58 L175 76 L196 88 L170 86 C172 130 145 155 105 150 L78 140 L40 165 Z'/><path d='M100 148 L96 182 L82 186 L112 186 L104 182 L109 148 Z M125 145 L128 182 L114 186 L146 186 L136 182 L134 144 Z'/></g><circle cx='153' cy='66' r='5' fill='white'/></g><path d='M95 120Q108 95 122 90M110 133Q130 118 145 112M80 110Q84 90 96 75' stroke='black' stroke-width='5' fill='none'/></svg>"
      },
      {
-      "v": "3 „Krah!“ Der Käse fällt.",
-      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200'><path d='M20 120 L180 70 L180 150 L20 160 Z' fill='black'/><g fill='white'><circle cx='70' cy='135' r='10'/><circle cx='120' cy='118' r='13'/><circle cx='155' cy='135' r='7'/></g></svg>"
+      "v": "3",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200'><g transform='translate(75 0) scale(.6)'><g fill='black'><path d='M20 150 L60 118 C62 90 90 78 120 82 C122 50 160 40 172 66 L198 58 L175 76 L196 88 L170 86 C172 130 145 155 105 150 L78 140 L40 165 Z'/><path d='M100 148 L96 182 L82 186 L112 186 L104 182 L109 148 Z M125 145 L128 182 L114 186 L146 186 L136 182 L134 144 Z'/></g><circle cx='153' cy='66' r='5' fill='white'/></g><g transform='translate(130 115) scale(.3)'><path d='M20 120 L180 70 L180 150 L20 160 Z' fill='black'/><g fill='white'><circle cx='70' cy='135' r='10'/><circle cx='120' cy='118' r='13'/><circle cx='155' cy='135' r='7'/></g></g><path d='M145 100V115M175 95V118' stroke='black' stroke-width='5'/><g transform='translate(0 80) scale(.55)'><g fill='black'><path d='M60 165 C20 175 5 140 18 108 C24 92 40 88 36 72 C62 92 62 120 52 135 C50 145 62 150 75 148 Z'/><path d='M70 170 C60 130 80 95 118 92 L150 100 C155 125 140 140 138 170 L150 170 L150 180 L122 180 L118 148 L100 170 L105 180 L70 180 Z'/><path d='M112 100 L112 40 L128 62 L146 60 L162 36 L165 72 L196 92 L165 104 C150 114 120 116 112 100 Z'/></g><circle cx='150' cy='80' r='4' fill='white'/></g></svg>"
      }
     ]
    },
@@ -446,11 +446,11 @@
     "id": "k4",
     "name": "Spielplan und Tafelbild",
     "art": "text",
-    "text": "An der Tafel drei Zeichen nebeneinander: Rabe mit Käse, Fuchs mit offenem Maul, Käse am Boden.\nDarunter ein Schnabel zu und der Merksatz: Erst denken, dann Schnabel auf.\n\nSätze zum Nachsprechen:\nFuchs: „Du bist so schön! Sing doch für mich!“\nRabe: „Krah!“\nGeräusche: Wind „Hui“, Schritte leise klopfen, Käse „Plumps!“\n\nNeues Ende (Beispiel):\nDer Rabe legt den Käse auf den Ast, stellt einen Fuß darauf und singt: „Krah! Und der Käse bleibt bei mir.“"
+    "text": "An der Tafel drei Zeichen nebeneinander: Rabe mit Käse, Fuchs mit offenem Maul, Käse am Boden.\nDarunter ein Schnabel zu und der Merksatz: Erst denken, dann Schnabel auf.\n\nSätze zum Nachsprechen:\nFuchs: „Du bist so schön! Sing doch für mich!“\nRabe: „Krah!“\nGeräusche: Wind „Hui“, Schritte leise klopfen, Käse „Plumps!“\n\nNeues Ende (Beispiel):\nDer Rabe legt den Käse auf den Ast, stellt einen Fuß darauf und singt: „Krah! Und der Käse bleibt bei mir.“\n\nRollenkarten: Fuchs sagt „Sing doch für mich!“, Rabe ruft „Krah!“, das dritte Kind führt den Käse und macht die Geräusche. Die ★-Karte heißt: neues Ende, der Rabe merkt den Trick."
    }
   ],
-  "sachanalyse": "Was eine Fabel ausmacht\n– Die Figuren der Fabel sind Tiere, die sprechen und sich wie Menschen benehmen [[khm 62, 65–66]]\n– Eine Fabel ist sehr kurz und hält etwas zum Lernen bereit [[khm 62, 65–66]]\n– Jedes Fabeltier hat eine feste Eigenschaft, der Fuchs etwa gilt als schlau [[lfbfab]]\n– Die Gattung ist sehr alt: Schon vor über 2500 Jahren wurden Fabeln erzählt [[khm 63]]\nFuchs und Rabe\n– Von „Der Fuchs und der Rabe“ gibt es eine Fassung Lessings, in der das Fleisch des Raben vergiftet ist [[spin06hpo 248]]\n– Lessing wollte, dass Schüler nach alten Vorbildern eigene Fabeln erfinden [[spin06hpo 248]]\nSpielen und Verstehen\n– Tierfiguren eignen sich, um Erfundenes und Wirkliches zu unterscheiden, denn im Rollenspiel kennen Kinder das Erfinden schon [[spin06ll 10–11]]\n– Den Begriff einer Gattung bauen Kinder an typischen Beispielen auf, nicht an auswendig gelernten Merkmalen [[spin06ll 13]]\n– Gestik, Bild und Szene sind Wege, eine Erfahrung mit anderen zu teilen [[duncker99 16–17]]",
-  "material": "1 Schattentuch (weißes Laken) mit Leine oder zwei Ständern, 1 LED-Lampe, Verdunkelung nur leicht\nEisstiele oder Pappstreifen (27), Pappe, Klebestifte, Klebeband zum Befestigen des Lampenkabels",
+  "sachanalyse": "Was eine Fabel ausmacht\n– Die Figuren der Fabel sind Tiere, die sprechen und sich wie Menschen benehmen [[khm 62, 65–66]]\n– Eine Fabel ist sehr kurz und hält etwas zum Lernen bereit [[khm 62, 65–66]]\n– Jedes Fabeltier hat eine feste Eigenschaft, der Fuchs etwa gilt als schlau [[lfbfab]]\n– Die Gattung ist sehr alt: Schon vor über 2500 Jahren wurden Fabeln erzählt [[khm 63]]\nFuchs und Rabe\n– Von „Der Fuchs und der Rabe“ gibt es eine Fassung Lessings, in der das Fleisch des Raben vergiftet ist [[spin06hpo 248]]\n– Lessing wollte, dass Schüler nach alten Vorbildern eigene Fabeln erfinden [[spin06hpo 248]]\nSpielen und Verstehen\n– Erfundenes und Wirkliches zu trennen fällt Kindern noch schwer, aus dem Rollenspiel kennen sie das Erfinden aber, Tierfiguren sind dafür ein gutes Feld [[spin06ll 10–11]]\n– Den Begriff einer Gattung bauen Kinder an typischen Beispielen auf, nicht an auswendig gelernten Merkmalen [[spin06ll 13]]\n– Gestik, Bild und Szene sind Wege, eine Erfahrung mit anderen zu teilen [[duncker99 16–17]]",
+  "material": "1 Schattentuch (weißes Laken) mit Leine oder zwei Ständern, 1 LED-Lampe\n27 Eisstiele oder Pappstreifen, Pappe, Klebestifte, Klebeband für das Lampenkabel\n9 Umschläge für die Figurensätze\nRaum, der sich leicht abdunkeln lässt",
   "notizen": "Plan B\n– Kein Tuch oder zu hell: Die Figuren vor einer hellen Wand oder als Stabpuppen über einer umgekippten Tischplatte spielen.\n– Zeit knapp: Nur vier Gruppen führen vor, die anderen spielen an ihrem Tisch ein zweites Mal für eine Nachbargruppe.\nErwartete Ergebnisse\n– Der Fuchs lobt, damit der Rabe den Schnabel öffnet und den Käse verliert.\n– Neue Enden: Käse ablegen, nicht antworten, erst aufessen.\nSicherheit\n– Lampenkabel festkleben, nur LED verwenden, nicht in die Lampe schauen.\n– Stäbe nicht ins Gesicht halten, keine spitzen Holzspieße.\nOrganisation\n– Gruppen vorher festlegen, Figurensätze in 9 Umschläge packen (einer für die Lehrkraft).",
   "lernvoraussetzungen": "Die Kinder können einer kurzen Erzählung zuhören, sich in einer Kleingruppe auf Rollen einigen und einzelne Sätze nachsprechen. Lesen ist nicht nötig, die Karten tragen Bilder.",
   "lv": {

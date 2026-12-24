@@ -1,7 +1,7 @@
 {
  "thema": "deutsch/vortragen",
  "titel": "Mein Knettier steigt aufs Podest",
- "kurz": "Jedes Kind knetet ein erfundenes Tier, lernt drei Vortragszeichen aus einer missglückten Vorführung und stellt sein Tier in der Kleingruppe vor.",
+ "kurz": "Jedes Kind knetet ein erfundenes Tier, findet beim Tier-Rätsel drei Vorstellzeichen und stellt sein Tier in der Kleingruppe vor.",
  "klasse": "1",
  "dauer": 45,
  "funktion": "Einführung",
@@ -96,7 +96,7 @@
   "phasen": [
    {
     "phase": "Kneten: Ein Tier, das es nicht gibt",
-    "min": 12,
+    "min": 10,
     "soz": [
      "ea"
     ],
@@ -108,7 +108,7 @@
     "tz": [
      1
     ],
-    "lehrer": "Zeigt eine Kugel Knete und sagt: „Heute erfindet jedes Kind ein Tier, das es noch nicht gibt.“\nSagt: „Gib ihm eine Sache, die kein anderes Tier hat.“\nGeht herum und fragt: „Was kann dein Tier? Zeig mir das Besondere.“\nGibt nach zehn Minuten das Zeichen zum Aufräumen und lässt jedes Tier auf ein Stück Pappe setzen.",
+    "lehrer": "Zeigt eine Kugel Knete und sagt: „Heute erfindet jedes Kind ein Tier, das es noch nicht gibt.“\nSagt: „Gib ihm eine Sache, die kein anderes Tier hat.“\nGeht herum und fragt: „Was kann dein Tier? Zeig mir das Besondere.“\nGibt nach acht Minuten das Zeichen zum Aufräumen und lässt jedes Tier auf ein Stück Pappe setzen.",
     "kinder": "Kneten ihr Tier.\nErfinden etwas Besonderes, etwa einen Schwanz wie eine Leiter.\nErzählen der Lehrkraft in einem Satz, was das Tier kann.\nWer schnell ist, gibt dem Tier einen Namen oder ein Nest.",
     "medien": [
      {
@@ -128,7 +128,7 @@
     "kommentar": "Ein selbst gemachtes Tier gibt jedem Kind etwas Eigenes, über das es sicher sprechen kann, weil es alles selbst entschieden hat.",
     "kommentarAp": "Kneten ist für alle möglich und beruhigt. Es gibt kein falsches Tier.",
     "auftrag": [
-     "12 Minuten",
+     "10 Minuten",
      "Knete ein Tier, das es noch nicht gibt, mit etwas Besonderem.",
      "Allein, am Platz",
      "Knete und dein Kopf",
@@ -138,34 +138,35 @@
     ]
    },
    {
-    "phase": "Die Vorführung, die schiefgeht",
-    "min": 8,
+    "phase": "Tier-Rätsel: Welches meine ich?",
+    "min": 9,
     "soz": [
      "kl"
     ],
     "ort": "Halbkreis",
     "methoden": [
-     "Vormachen",
+     "Lernspiel",
      "Unterrichtsgespräch"
     ],
     "tz": [
      1,
      2
     ],
-    "lehrer": "Stellt das eigene Tier mit dem Rücken zur Klasse vor und flüstert.\nFragt: „Was habt ihr gesehen? Was habt ihr gehört? Was soll ich anders machen?“\nMalt zu jedem Tipp ein Bildzeichen an die Tafel: ein Auge, ein Mund, ein Zeigefinger.\nStellt das Tier noch einmal richtig vor und lässt die Kinder auf die Zeichen zeigen, die gelingen.",
-    "kinder": "Sehen den Rücken und hören nichts, sie protestieren.\nSagen: „Dreh dich um!“, „Lauter!“, „Zeig doch, wo!“\nOrdnen jeden Tipp dem Zeichen zu.\nNicken und zeigen den Daumen bei jedem gelungenen Zeichen.",
+    "lehrer": "Stellt drei ähnliche Knettiere vor sich auf: „Ich meine eines davon. Welches?“\nSchaut auf den Boden und murmelt: „Das da. Das ist schön.“\nFragt: „Warum könnt ihr nicht raten? Was braucht ihr von mir?“\nHängt zu jedem Tipp ein Zeichen auf: Auge, Mund, Finger.\nStellt nun dasselbe Tier richtig vor: „Es hat einen langen Schwanz“, zeigt darauf und lässt raten. Lässt die Kinder auf die Zeichen zeigen, die gelungen sind.",
+    "kinder": "Raten durcheinander und merken, dass sie es nicht wissen können.\nSagen: „Welches denn?“, „Lauter!“, „Zeig doch!“, „Schau uns an!“\nOrdnen jeden Tipp einem Zeichen zu.\nErraten das Tier beim zweiten Mal und zeigen den Daumen.",
     "medien": [
      {
       "typ": "frei",
-      "name": "Knettier der Lehrkraft"
+      "name": "3 ähnliche Knettiere der Lehrkraft"
      },
      {
-      "typ": "frei",
-      "name": "Tafel mit den drei Bildzeichen"
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Drei Zeichen"
      }
     ],
-    "kommentar": "Die Fehlervorführung macht die drei Regeln erlebbar, ohne sie nur zu verkünden. Die Zeichen bleiben als Gedächtnishilfe ohne Lesen.",
-    "kommentarAp": "Der komische Anfang lockert auf. Niemand wird bloßgestellt, weil die Lehrkraft selbst den Fehler macht."
+    "kommentar": "Beim Rätsel hängt die Lösung davon ab, ob die Lehrkraft laut spricht und zeigt. So erleben die Kinder die drei Zeichen als Hilfe für die Zuhörer und nicht als Vorschrift.",
+    "kommentarAp": "Ein Rätsel will man lösen. Niemand wird vorgeführt, denn nur die Lehrkraft macht es absichtlich schwer."
    },
    {
     "phase": "Sechserkreise: Sprecher, Zeiger, Hörer",
@@ -183,20 +184,27 @@
      2,
      3
     ],
-    "lehrer": "Setzt vier Gruppen zu sechs an je einen Kreis mit einem Stuhl als Sprecherthron.\nVerteilt drei Karten: Mund (Sprecher), Zeigefinger (Zeiger), Ohr (Hörer).\nMacht die Reihenfolge vor: Sprecher sagt „Das ist … . Es kann … . Besonders ist … .“, Zeiger zeigt, ein Hörer sagt „Mir gefällt, dass …“.\nGibt ein Klangzeichen: Die Karten wandern im Uhrzeigersinn weiter.\nGeht herum, hört bei den Stillen mit und hilft mit dem Satzanfang.",
-    "kinder": "Setzen sich in den Kreis.\nDas Sprecherkind setzt sich auf den Thron und stellt sein Tier vor.\nDas Zeigekind zeigt auf den genannten Teil.\nEin Hörer lobt, die Karten wandern, alle sechs kommen dran.\nErweitert-Kinder werden danach gefragt und antworten.",
+    "lehrer": "Setzt vier Gruppen zu je sechs Kindern in Kreise mit einem Stuhl als Sprecherthron.\nVerteilt drei Karten: Mund (Sprecher), Finger (Zeiger), Ohr (Lober). Sie liegen bei drei Nachbarn.\nMacht es vor: Sprecher sagt „Das ist … . Es kann … . Besonders ist … .“, Zeiger zeigt, der Lober sagt „Mir gefällt, dass …“.\nGibt ein Klangzeichen: Die Karten wandern einen Platz im Uhrzeigersinn weiter.\nGeht herum, hört bei den Stillen mit und hilft mit dem Satzanfang.",
+    "kinder": "Sitzen im Kreis.\nDas Sprecherkind setzt sich auf den Thron und stellt sein Tier vor.\nDas Zeigekind zeigt auf den genannten Teil.\nDer Lober sagt, was ihm gefällt, die anderen hören zu. Dann wandern die Karten, bis alle sechs dran waren.",
     "medien": [
      {
       "typ": "frei",
-      "name": "je Gruppe ein Stuhl mit Tuch, Karten „Mund, Finger, Ohr“"
+      "name": "je Gruppe ein Stuhl mit Tuch, Klangschale"
      },
      {
-      "typ": "frei",
-      "name": "Klangschale oder Triangel"
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Rollenkarten"
      },
      {
-      "typ": "frei",
-      "name": "Fragekarte für Erweitert"
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Satzbilder"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Fragekarte"
      }
     ],
     "kommentar": "Feste Rollen mit Karten geben jedem Kind eine Aufgabe, auch beim Zuhören. Die drei Zeichen werden sofort geübt.",
@@ -205,15 +213,25 @@
      "12 Minuten",
      "Stell dein Tier vor. Ein Kind zeigt, eines lobt.",
      "In der Gruppe zu sechst",
-     "Drei Bildzeichen, Satzanfänge als Karte mit Bild",
+     "Drei Zeichen und Satzbilder",
      "Fertig, wenn jedes Kind einmal gesprochen hat oder die Karte weitergegeben hat.",
      "Die Hörer sagen, ob sie das Tier verstanden haben.",
      "Drei Sätze zu deinem Tier"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Sagt „Das ist …“ und zeigt aufs Tier, auch nur zu einem Partnerkind, oder ist nur Zeiger."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Sagt drei Sätze, erzählt eine kleine Geschichte und antwortet auf eine Frage von der Fragekarte."
+     }
     ]
    },
    {
     "phase": "Das Podest",
-    "min": 5,
+    "min": 6,
     "soz": [
      "kl"
     ],
@@ -255,8 +273,9 @@
     "kinder": "Legen einen Muggelstein auf das Zeichen.\nSagen: „Er hat mich angeschaut.“, „Sie hat gezeigt.“\nAntworten in einem Wort.",
     "medien": [
      {
-      "typ": "frei",
-      "name": "drei Blätter mit den Zeichen am Boden"
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Drei Zeichen"
      },
      {
       "typ": "frei",
@@ -267,8 +286,8 @@
     "kommentarAp": "Jedes Kind entscheidet selbst. Die Steine sind still und sicher."
    }
   ],
-  "material": "Knete (je Kind eine Portion), 24 Pappstücke, feuchte Tücher\nEigenes Knettier der Lehrkraft, Tafel mit Auge, Mund, Zeigefinger\nJe Gruppe ein Stuhl mit Tuch, Karten „Mund, Finger, Ohr“, Fragekarte mit Bildern; Klangschale\nSchuhkarton mit Tuch, 24 Muggelsteine, drei Zeichenblätter; Werkzeug der App: Timer",
-  "notizen": "Didaktischer Schwerpunkt\n– Eine Fertigkeit: Beim Vorstellen die anderen anschauen, laut genug sprechen und auf das zeigen, wovon man redet.\nSprechsätze\n– „Das ist … .“ – „Es kann … .“ – „Besonders ist … .“\n– Lob: „Mir gefällt, dass …“\nDie drei Karten je Gruppe\n– Mund (Sprecher), Zeigefinger (Zeiger), Ohr (Hörer). Vier Hörer bleiben übrig und hören zu, einer lobt.\nDie Fragekarte für Erweitert (mit Bild)\n– Was frisst dein Tier? Wo schläft es? Was macht es am liebsten?\nAblauf in der Gruppe\n– Sechs Runden mit je etwa eineinhalb Minuten. Sprecher wandert im Uhrzeigersinn, Zeiger ist der linke Nachbar.\nRücksicht\n– Stottert ein Kind oder spricht es nicht vor anderen, darf es nur im Zweiergespräch sprechen oder nur zeigen. Nie drängen und nicht nach Sitzordnung aufrufen.\nDifferenzierung\n– Basis: ein Satz und Zeigen, auch nur in der Zweiergruppe.\n– Erweitert: eine Frage beantworten und das Tier in einer kleinen Geschichte vorstellen.\nWenn die Zeit knapp wird\n– Podest nur mit einem Kind, das Kneten auf 10 Minuten kürzen.",
+  "material": "Knete (je Kind eine Portion), 24 Pappstücke, feuchte Tücher\n3 ähnliche Knettiere der Lehrkraft\n4 Stühle mit Tuch, Klangschale oder Triangel\n1 Schuhkarton mit Tuch, 24 Muggelsteine\nTimer",
+  "notizen": "Plan B\n– Ist keine Knete da, falten oder malen die Kinder ein Tier auf eine Karte.\n– Wird die Zeit knapp, stellt nur ein Kind sein Tier auf das Podest.\nErwartete Ergebnisse\n– Jedes Kind hat ein Tier und hat in der Gruppe gesprochen, gezeigt oder gelobt.\nSicherheit\n– Knete nicht in den Mund. Weizenunverträglichkeit vorher klären. Nach dem Kneten Hände reinigen.\nRücksicht\n– Stottert ein Kind oder spricht es nicht vor anderen, spricht es nur zu zweit oder zeigt nur. Nie drängen, nicht nach Sitzordnung aufrufen.\nOrganisation\n– Sechs Runden zu je etwa eineinhalb Minuten.\n– Die Tiere bleiben bis zum Ende auf der Pappe und kommen dann ins Regal.",
   "sachanalyse": "Was das Vorstellen leisten kann\n– Beim Vorstellen werden Werke gewürdigt und zum Gespräch gemacht [[sks 76]]\n– Zwischen Gestaltenden und Betrachtenden entsteht ein Austausch, der Toleranz und Akzeptanz fordert [[sks 76]]\n– Sprachliche Hilfen können dabei eine wertvolle Unterstützung sein [[sks 76]]\nRollen und Hilfen\n– Ein Werk in der Mitte erhöht zu platzieren, bündelt die Aufmerksamkeit [[sks 77]]\n– Mit Auftragskarten für Sprecher, Zeiger und Hörer lässt sich eine Präsentation aufteilen [[sks 77]]\n– Das Sprecherkind darf auf dem Sprecherthron Satzanfänge nutzen [[sks 77]]\n– Hörerkinder prüfen, ob alles stimmt und ob die Regeln eingehalten werden [[sks 77]]\nKinder, denen das Sprechen schwerfällt\n– Bei Stottern Methoden mit hohem Erwartungsdruck vermeiden, zu zweit oder in Kleingruppen üben [[sks 82]]\n– Kinder mit selektivem Mutismus nicht unter Druck setzen und nicht in den Mittelpunkt stellen [[sks 83]]",
   "lernvoraussetzungen": "Die Kinder kennen den Sitzkreis und erzählen gern kurz von sich. Vor anderen zusammenhängend zu sprechen, ist ihnen noch wenig vertraut. Lesen wird nicht gebraucht, Kneten haben sie schon gemacht.",
   "lv": {
@@ -331,7 +350,157 @@
    "Die Schülerinnen und Schüler können vor ihrer Kleingruppe gut hörbar ihr Tier mit ein bis drei Sätzen vorstellen.",
    "Die Schülerinnen und Schüler können als Zeigekind passend zum Gehörten auf die genannten Teile des Tieres zeigen.",
    "Die Schülerinnen und Schüler können als Hörerin oder Hörer freundlich mit einem Lobsatz eine Rückmeldung formulieren."
-  ]
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Tier-Rätsel für Kinder",
+   "min": 5,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Lernspiel"
+   ],
+   "tz": [
+    1,
+    2
+   ],
+   "lehrer": "Sagt: „Stellt eure Tiere nebeneinander. Ein Kind beschreibt eines, ohne zu zeigen. Das andere zeigt, welches gemeint ist.“\nFragt: „Welches Wort hat dir geholfen?“",
+   "kinder": "Beschreiben zum Beispiel: „Es hat drei Beine und einen Hut.“\nZeigen auf das passende Tier und tauschen.",
+   "medien": [],
+   "kommentar": "Lohnt sich, wenn die Kreise früh fertig sind. Ohne Zeigen des Sprechers muss das besondere Merkmal genau benannt werden."
+  },
+  "vorher": [
+   {
+    "t": "Knete besorgen und auf Weizen als Zutat prüfen, bei Unverträglichkeit weizenfreie Knete nehmen",
+    "tage": 3
+   },
+   {
+    "t": "Drei ähnliche Knettiere formen, die sich nur in einem Merkmal unterscheiden",
+    "tage": 1
+   },
+   {
+    "t": "Karten drucken und schneiden, Schuhkarton und Tücher bereitlegen",
+    "tage": 1
+   },
+   {
+    "t": "Vier Sechsergruppen festlegen und vier Stühle mit Tuch stellen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Drei Zeichen",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Schau",
+      "r": "",
+      "bild": "zeichen:schauen"
+     },
+     {
+      "v": "Laut",
+      "r": "",
+      "bild": "zeichen:sprechen"
+     },
+     {
+      "v": "Zeig",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M22 58V36l-8-8 6-5 8 8V8a4 4 0 018 0v20h12q8 0 8 10v8q0 12-14 12z'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Rollenkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 4,
+    "liste": [
+     {
+      "v": "Mund",
+      "r": "",
+      "bild": "zeichen:sprechen"
+     },
+     {
+      "v": "Finger",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M22 58V36l-8-8 6-5 8 8V8a4 4 0 018 0v20h12q8 0 8 10v8q0 12-14 12z'/></svg>"
+     },
+     {
+      "v": "Ohr",
+      "r": "",
+      "bild": "zeichen:hoeren"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Satzbilder",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 4,
+    "liste": [
+     {
+      "v": "Das ist …",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M14 40q0-12 14-12h12l6-10 8 6-4 8v10M18 40v14M28 42v12M40 42v12M46 42v12M14 38Q4 34 6 22'/></svg>"
+     },
+     {
+      "v": "Es kann …",
+      "r": "",
+      "bild": "zeichen:bewegen"
+     },
+     {
+      "v": "Besonders ist …",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M32 6l7 18 19 1-15 12 5 19-16-11-16 11 5-19L6 25l19-1z'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Fragekarte",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "erw",
+    "saetze": 4,
+    "liste": [
+     {
+      "v": "Was frisst es?",
+      "r": "",
+      "bild": "zeichen:essen"
+     },
+     {
+      "v": "Wo wohnt es?",
+      "r": "",
+      "bild": "zeichen:haus"
+     },
+     {
+      "v": "Was spielt es?",
+      "r": "",
+      "bild": "zeichen:bewegen"
+     }
+    ]
+   }
+  ],
+  "dida": {
+   "exemplar": "Das Knettier steht für alles, was ein Kind gemacht hat und anderen zeigen will. Wer es vorstellt, muss die Zuhörer führen: hinschauen, hörbar sprechen, auf die gemeinte Stelle zeigen. Diese drei Handlungen tragen später jedes Vorstellen von Bild, Bauwerk oder Fund.",
+   "gegenwart": "Schulanfänger zeigen gern, was sie gemalt oder gebaut haben, meist mit „Guck mal, das da“. Im Stuhlkreis wird daraus schnell leises Murmeln zum eigenen Schoß. An dieser Erfahrung setzt das Rätsel an.",
+   "zukunft": "Aus drei Sätzen mit Zeigen wachsen in Klasse 2 der Bericht mit fester Reihenfolge und ab Klasse 3 der Vortrag mit Stichwörtern. Die Rollen Sprecher, Zeiger und Hörer kehren in Präsentationen aller Fächer wieder.",
+   "struktur": "Sprecher und Zuhörer teilen am Anfang kein Wissen. Die Stimme macht den Satz erreichbar, der Blick zeigt, für wen gesprochen wird, und der Finger verbindet das Wort mit dem Ding. Fehlt eines, muss der Zuhörer raten.",
+   "zugang": "Das selbst erfundene Tier ist das Thema, das nur dieses Kind kennt, und es kann nichts Falsches darüber sagen. Das Rätsel mit drei Tieren verlangt kein Lesen und macht Zuhören zu einer Aufgabe mit Lösung. Die Satzbilder erinnern an die drei Sätze ohne Schrift.",
+   "reduktion": "Verlangt sind bis zu drei Sätze und drei Zeichen. Betonung, Pausen und Gliederung bleiben weg. „Schau die anderen an“ ist eine Vereinfachung: Wem Blickkontakt unangenehm ist, der darf sich den Zuhörern zuwenden und auf sein Tier schauen.",
+   "methodik": "Geknetet wird zuerst, damit beim Sprechen etwas in der Hand liegt. Die Regeln entstehen aus einem Rätsel und nicht aus einer Ansage. In Sechserkreisen kommt jedes Kind zu Wort, und die Rollenkarten beschäftigen auch die Wartenden. Das Podest für alle wäre zu lang, darum ist es freiwillig und kurz.",
+   "diff": "Alle kneten, sind einmal Zeiger und hören zu. Basis sagt einen Satz mit Zeigen, notfalls nur zu einem Partnerkind. Erweitert sagt drei Sätze, erzählt eine kleine Geschichte und beantwortet eine Frage von der Fragekarte. Die Lehrkraft entscheidet beim Kneten anhand des Satzes, den das Kind ihr zum Tier sagt, wem sie die Fragekarte gibt.",
+   "schwierig": "Ein Tier gelingt nicht oder zerbricht: eine Kugel mit einem besonderen Teil genügt. Kinder kneten im Kreis weiter: Tiere auf die Pappe, Hände in den Schoß, nur der Sprecher hält seines. Ein Kind bleibt stumm: Es zeigt, das Partnerkind darf den Satzanfang mitsprechen."
+  }
  },
  "blaetter": []
 }

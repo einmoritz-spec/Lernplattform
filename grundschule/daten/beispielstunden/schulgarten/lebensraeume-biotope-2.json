@@ -243,12 +243,17 @@
     "tz": [
      2
     ],
-    "lehrer": "Zeichnet an der Tafel ein Säulenfeld mit sechs Teams, je eine Säule für Rasen und Ecke, ein Kästchen für eine Sorte.\nLässt jedes Team seine zwei Zahlen ausmalen.\nFragt: „Bei wie vielen Teams hat die Ecke mehr Sorten?“\nFragt: „Ein Team hat im Rasen mehr. Woran kann das liegen?“\nZählt zum Vergleich die Tierstriche beider Flächen zusammen.",
-    "kinder": "Malen ihre Säulen aus und beschriften sie.\nLesen ab: „Bei fünf von sechs Teams hat die Ecke mehr.“\nÜberlegen: „Vielleicht lag ihr Quadrat bei lauter Gras.“\nSchreiben einen Vergleichssatz unter die Tabelle.",
+    "lehrer": "Zeichnet an der Tafel das Säulenfeld mit sechs Teams, je eine Säule für Rasen und Ecke.\nLässt jedes Team seine zwei Zahlen ausmalen, die übrigen Kinder zählen ihre Tierstriche zusammen.\nFragt: „Bei wie vielen Teams hat die Ecke mehr Sorten?“\nFragt: „Gibt es ein Team, bei dem es anders ist? Woran kann das liegen?“\nZählt die Tierstriche beider Flächen zusammen.",
+    "kinder": "Malen ihre Säulen aus und beschriften sie.\nLesen ab, zum Beispiel: „Bei fünf von sechs Teams hat die Ecke mehr.“\nÜberlegen: „Vielleicht lag ihr Quadrat bei lauter Gras.“\nSchreiben einen Vergleichssatz unter die Tabelle.",
     "medien": [
      {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Säulenfeld"
+     },
+     {
       "typ": "frei",
-      "name": "Säulenfeld an der Tafel oder auf Plakatpapier mit Kästchen, 2 Farbstifte"
+      "name": "Plakatpapier mit Kästchen, 2 Farbstifte"
      }
     ],
     "kommentar": "Zwölf Säulen machen die Streuung sichtbar: Nicht jedes Quadrat sagt dasselbe, erst die vielen zusammen zeigen ein Muster. Diese Einsicht schützt vor vorschnellen Schlüssen."
@@ -278,8 +283,18 @@
       "ref": "b1"
      },
      {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Wortkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Erwartete Antworten"
+     },
+     {
       "typ": "frei",
-      "name": "je Team 1 Lageplan auf A3, Wortkarten"
+      "name": "je Team 1 Lageplan auf A3"
      }
     ],
     "kommentar": "Die Kinder wenden ihre Zahlen auf eine echte Entscheidung an und wägen Nutzung und Lebensraum ab. Der Text korrigiert die verbreitete Idee, Nichtstun genüge.",
@@ -291,6 +306,16 @@
      "Fertig, wenn der Plan zwei Bereiche und einen Satz mit weil hat.",
      "Ein anderes Team prüft: Ist das Heu erklärt?",
      "Lageplan und Mähvorschlag"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Legt auf dem Lageplan mit den Wortkarten fest, wo oft und wo selten gemäht wird, und sagt einen Grund."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Liest den Kasten zum Abmagern, erklärt ihn dem Team und prüft, ob der Vorschlag das Heu berücksichtigt."
+     }
     ]
    },
    {
@@ -319,9 +344,9 @@
     "kommentar": "Der falsche Satz prüft die zentrale Einsicht auf neuem Weg. Die Zielscheibe lässt jedes Kind das eigene Arbeiten einschätzen."
    }
   ],
-  "material": "Für jedes Paar (12): 1 Schnur von 4 m mit Knoten nach jedem Meter, 4 Stäbe, 1 weißes Blatt A3, 1 Lupe\nFür jedes Kind: Blatt „Rasen gegen Wildnis“, Schreibunterlage, Bleistift\nFür jedes Team (6): 1 Lageplan der Rasenfläche auf A3 (selbst gezeichnet), Wortkarten „Mähen“, „Heu wegräumen“, „viele Jahre“\nFür die Klasse: Plakat mit Kästchen, 2 Farbstifte, Zielscheibe und Klebepunkte, Timer\nVorher: Rasenfläche und ungemähte Ecke (die Ecke mindestens 20 m², damit sechs Quadrate mit Platz zum Drumherumhocken hineinpassen) festlegen",
-  "notizen": "Didaktischer Schwerpunkt\n– Eine Einsicht: Häufig gemähter Rasen bietet weniger Arten Platz als eine selten gemähte Fläche, und eine artenreiche Wiese entsteht erst auf magerem Boden über Jahre.\n– Die Zahl zählt Sorten von Pflanzen, nicht Einzelpflanzen. Namen sind nicht Thema.\n– Gebaut wird heute nichts, die Stunde beurteilt die Pflege zweier Flächen.\nVorher unbedingt ausprobieren (Mai oder Juni)\n– Selbst in beiden Flächen je ein Quadrat zählen. Die Ecke muss deutlich mehr Sorten haben.\n– Ist die Ecke fast nur Gras und Löwenzahn, eine andere Stelle suchen. Oder das Ergebnis nutzen: Auf nährstoffreichem Boden bringt Nichtmähen wenig [[lkb 78]].\n– Giftige Pflanzen, Brennnesseln, Hundekot, Scherben und Zeckengebiete ausschließen.\nSäulenfeld\n– Überschrift: Wie viele Sorten auf einem Quadratmeter?\n– Zwölf Säulen: Team 1 bis 6, jeweils Rasen (eine Farbe) und Ecke (andere Farbe).\n– Darunter die Summe der Tierstriche je Fläche.\nErwartete Antworten\n– Warum nicht reicht: Im Boden sind noch viele Mineralstoffe, zuerst herrschen Löwenzahn und Gräser vor.\n– Was hilft: zweimal im Jahr mähen und das Heu entfernen, dann wird der Boden magerer. Es kann mehr als zehn Jahre dauern.\n– Mähvorschlag: kurz an Spielflächen und Wegen, selten in einer Randecke, mit Grund.\nDifferenzierung\n– Basis: Blätter erst nach Formen sortieren, auf dem Blatt die Aufgabe mit einem Stern, Vergleichssatz als Muster, Wortkarten beim Vorschlag.\n– Erweitert: feinere Unterschiede beim Sammeln, Kasten zum Abmagern lesen und erklären, Aufgabe mit drei Sternen.\n– Alle sammeln, zählen, beobachten und schlagen etwas vor.\nSicherheit\n– Nach dem Gras Zecken an Beinen und Armen absuchen, lange Hosen empfehlen, Eltern informieren.\n– Allergien gegen Bienen und Wespen erfragen, Insekten nicht anfassen.\n– Nichts in den Mund nehmen, Hände waschen. Nur Blätter pflücken, die die Lehrkraft freigibt.\nWenn die Zeit knapp wird\n– Nur zwei Tiergruppen zählen (Ameisen und alle anderen).\n– Die Vorstellung der Teams auf einen Galerieblick beschränken.",
-  "sachanalyse": "Vom Rasen zur Blumenwiese\n– Nur das häufige Mähen einzustellen genügt nicht [[lkb 78]]\n– Im Boden sind noch so viele Mineralstoffe, dass zuerst Löwenzahn und Gräser vorherrschen [[lkb 78]]\n– Artenreiche Wiesen entstehen nur auf nährstoffarmen Böden [[lkb 78]]\n– Abgemagert wird durch zweimaliges Mähen im Jahr, bei dem das Heu entfernt wird [[lkb 78]]\n– Bis die Artenvielfalt merklich steigt, können mehr als zehn Jahre vergehen [[lkb 78]]\n– Alternativ wird der mineralstoffreiche Oberboden entfernt und eine passende Wildwiesenmischung gesät [[lkb 78]]\nLebensräume im Schulgarten\n– Artenreiche Heuwiesen gehören zu den Biotopen, die man im Schulgarten anlegen kann [[lkb 78]]\n– Anlage und Pflege sind ein langfristiger Prozess, der Geduld und Ausdauer braucht [[lkb 78]]",
+  "material": "Je Paar 1 Schnur von 4 m mit Knoten nach jedem Meter, 4 Stäbe, 1 weißes Blatt A3, 1 Lupe\nJe Kind Schreibunterlage und Bleistift\nJe Team 1 Lageplan der Rasenfläche auf A3\nPlakat mit Kästchen, 2 Farbstifte, Zielscheibe, Klebepunkte, Timer",
+  "notizen": "Plan B\n– Regen: Am Vortag sammelt eine kleine Gruppe die Blätter beider Quadrate, die Stunde vergleicht sie drinnen.\n– Ist die Ecke fast nur Gras und Löwenzahn, wird genau das zum Thema: Auf nährstoffreichem Boden bringt Nichtmähen wenig.\n– Zeit knapp: Nur Ameisen und alle anderen Tiere zählen, die Teams stellen ihre Pläne im Vorbeigehen aus.\nErwartete Ergebnisse\n– Meist mehr Sorten in der Ecke, nicht bei jedem Quadrat.\n– Mähvorschlag mit zwei Bereichen und einem Grund.\nSicherheit\n– Nach dem Gras Beine und Arme auf Zecken absuchen.\n– Insekten nicht anfassen, nichts in den Mund nehmen, Hände waschen.\n– Nur Blätter pflücken, die die Lehrkraft freigibt.\nOrganisation\n– Alle Gräser zählen als eine Sorte. Namen sind nicht nötig.",
+  "sachanalyse": "Vom Rasen zur Blumenwiese\n– Nur das häufige Mähen einzustellen genügt nicht [[lkb 78]]\n– Im Boden sind noch so viele Mineralstoffe, dass zuerst Löwenzahn und Gräser vorherrschen [[lkb 78]]\n– Artenreiche Wiesen entstehen nur auf nährstoffarmen Böden [[lkb 78]]\n– Abgemagert wird durch zweimaliges Mähen im Jahr, bei dem das Heu entfernt wird [[lkb 78]]\n– Bis die Artenvielfalt merklich steigt, können mehr als zehn Jahre vergehen [[lkb 78]]\n– Alternativ wird der mineralstoffreiche Oberboden entfernt und eine passende Wildwiesenmischung gesät [[lkb 78]]\n– Viele Handelsmischungen bringen ein buntes erstes Jahr mit einjährigen Arten wie Klatschmohn, die später verschwinden [[lkb 78]]\nLebensräume im Schulgarten\n– Artenreiche Heuwiesen gehören zu den Biotopen, die man im Schulgarten anlegen kann [[lkb 78]]\n– Anlage und Pflege sind ein langfristiger Prozess, der Geduld und Ausdauer braucht [[lkb 78]]",
   "lernvoraussetzungen": "Die Kinder kennen Rasen und Wiese aus dem Alltag und haben vielleicht schon beim Mähen zugesehen. Gezählt und dargestellt haben sie Daten im Mathematikunterricht. Verschiedene Pflanzensorten genau unterschieden haben viele noch nicht.",
   "lv": {
    "vw": [
@@ -400,7 +425,146 @@
    "Die Schülerinnen und Schüler können anhand der Säulen aller Teams mit Zahlen Rasen und ungemähte Ecke vergleichen.",
    "Die Schülerinnen und Schüler können mit dem Wissen über den Boden in eigenen Worten erklären, warum „nicht mehr mähen“ allein noch keine Blumenwiese macht.",
    "Die Schülerinnen und Schüler können für den Schulgarten begründet einen Mähvorschlag entwickeln."
-  ]
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Wortkarten Mähvorschlag",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Mähen",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Heu wegräumen",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "viele Jahre",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "oft mähen",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "selten mähen",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "weil …",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Säulenfeld",
+    "art": "text",
+    "text": "Wie viele Sorten auf einem Quadratmeter?\n\nTeam      1      2      3      4      5      6\nRasen   (Säulen in Farbe 1, 1 Kästchen = 1 Sorte)\nEcke    (Säulen in Farbe 2)\n\nTierstriche zusammen     Rasen: ____     Ecke: ____"
+   },
+   {
+    "id": "k3",
+    "name": "Erwartete Antworten",
+    "art": "text",
+    "text": "Warum reicht Nichtmähen nicht? Im Boden sind noch viele Mineralstoffe. Zuerst herrschen Löwenzahn und Gräser vor.\nWas hilft? Zweimal im Jahr mähen und das Heu entfernen. Der Boden wird magerer. Es kann mehr als zehn Jahre dauern.\nMähvorschlag: kurz an Spielflächen und Wegen, selten in einer Randecke, mit Grund."
+   },
+   {
+    "id": "k4",
+    "name": "Ratgeberkarte",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Kim sagt: „Wir streuen eine bunte Samentüte in den Rasen. Dann haben wir für immer eine Blumenwiese.“",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Gärtnerwissen: Viele gekaufte Mischungen sind vor allem im ersten Jahr bunt. Arten wie Klatschmohn verschwinden später wieder.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Gärtnerwissen: Man kann auch den nährstoffreichen Oberboden abtragen und dann Wildblumen säen.",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Die Samentüte",
+   "min": 7,
+   "soz": [
+    "ga"
+   ],
+   "ort": "Tischgruppen",
+   "methoden": [
+    "Think-Pair-Share"
+   ],
+   "tz": [
+    3
+   ],
+   "lehrer": "Gibt jedem Team die drei Ratgeberkarten: „Kim hat eine Idee. Antwortet ihr mit dem Gärtnerwissen und dem, was ihr heute gelernt habt.“\nFragt danach: „Welcher Weg braucht mehr Arbeit, welcher mehr Geduld?“",
+   "kinder": "Lesen Kims Satz und die zwei Wissenskarten.\nAntworten zum Beispiel: „Die Blumen aus der Tüte verschwinden vielleicht wieder, weil der Boden noch zu nährstoffreich ist.“\nVergleichen Abmagern durch Mähen mit dem Abtragen des Bodens.",
+   "medien": [
+    {
+     "typ": "karten",
+     "ref": "k4",
+     "name": "Ratgeberkarten"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn die Pläne früh stehen. Die scheinbar schnelle Lösung zwingt die Kinder, die Bedeutung des Bodens auf einen neuen Fall anzuwenden."
+  },
+  "vorher": [
+   {
+    "t": "Rasenfläche und ungemähte Ecke (mindestens 20 m²) festlegen und mit dem Hausmeister absprechen, dass dort nicht gemäht wird",
+    "tage": 42
+   },
+   {
+    "t": "Allergien gegen Bienen- und Wespenstiche erfragen, Eltern über Zecken informieren und lange Hosen empfehlen",
+    "tage": 7
+   },
+   {
+    "t": "Selbst in beiden Flächen je ein Quadrat zählen. Die Ecke muss mehr Sorten haben, sonst andere Stelle suchen",
+    "tage": 5
+   },
+   {
+    "t": "12 Schnüre knoten, Lagepläne zeichnen, Blatt kopieren, Karten schneiden",
+    "tage": 2
+   },
+   {
+    "t": "Beide Flächen auf Brennnesseln, giftige Pflanzen, Hundekot und Scherben prüfen",
+    "tage": 0
+   }
+  ],
+  "dida": {
+   "exemplar": "Das Mähen steht für die vielen Pflegeentscheidungen, mit denen Menschen im Garten bestimmen, wer dort leben kann. An Rasen und wilder Ecke lässt sich untersuchen, was sonst nur behauptet wird.",
+   "gegenwart": "Viertklässler kennen kurz gemähte Spielrasen und hören von Blühwiesen und Insektenschutz. Ob seltener mähen wirklich etwas ändert, haben sie selbst noch nicht nachgezählt.",
+   "zukunft": "Zählen auf gleich großen Flächen und Vergleichen vieler Ergebnisse tragen spätere Untersuchungen an Teich und Hecke. Die Abwägung zwischen Nutzung und Lebensraum kehrt bei jeder Planung des Schulgeländes wieder.",
+   "struktur": "Häufiges Mähen lässt nur wenige Pflanzen bestehen, seltenes Mähen mehr. Die Vielfalt hängt aber auch vom Boden ab: Sind viele Mineralstoffe darin, setzen sich Löwenzahn und Gräser durch. Erst wenn das Heu jedes Mal weggeräumt wird, magert der Boden über Jahre ab.",
+   "zugang": "Zwei gleich große Schnurquadrate nebeneinander stellen die Frage ohne Worte. Die eigene Schätzung macht gespannt, ob das Zählen sie bestätigt.",
+   "bildung": "Die Kinder erfahren, dass eine gewohnte Pflege eine Entscheidung mit Folgen ist, die man untersuchen und verantworten kann. Sie erleben, dass ihr Vorschlag für das Schulgelände Gründe braucht, die auch andere überzeugen.",
+   "reduktion": "Gezählt werden Pflanzensorten nach Blattform, Gräser als eine Sorte, Tiere nur grob nach Gruppen. Artnamen, Nahrungsnetze und Samenbank bleiben weg. Die Zahl der Sorten steht vereinfacht für Vielfalt. Häufigkeit zählt nicht, für den Vergleich zweier Flächen genügt das.",
+   "lernaufgabe": "„Findet heraus, was auf Rasen und Wildnis lebt, und sagt, wo unsere Schule seltener mähen sollte.“ Die Daten dienen einer echten Entscheidung, und der Vorschlag muss Spielen, Wege und Lebensraum abwägen.",
+   "methodik": "Erst schätzen, dann nach gleichen Regeln sammeln, dann alle Werte nebeneinander stellen: So lernen die Kinder, einem Einzelergebnis zu misstrauen. Ein Sachtext über Blumenwiesen kommt erst danach, damit er eine gemessene Beobachtung erklärt und nicht das Ergebnis vorwegnimmt.",
+   "diff": "Alle sammeln, zählen, beobachten und entwerfen den Vorschlag. Basis sortiert die Blätter nach rund, schmal und gezackt und arbeitet mit Wortkarten. Erweitert unterscheidet Rand und Behaarung, liest den Kasten zum Abmagern und begründet, warum das Heu weg muss.",
+   "schwierig": "Kinder legen mehrere Blätter derselben Pflanze hin: Das zweite Paar sucht nach Doppelten. Sie schließen aus einem Quadrat auf alle: Die Säulen aller Teams werden verglichen. Sie meinen, Nichtmähen genüge: Die Lehrkraft fragt, was mit den Stoffen im Boden geschieht.",
+   "momente": "Beim Sortieren zeigt sich, welches Merkmal ein Kind zum Unterscheiden nutzt. Am Säulenfeld wird hörbar, wer mit einem Einzelwert oder mit allen argumentiert. In der Antwort auf den Satz vom schnellen Blumenmeer zeigt sich, ob der Boden mitgedacht wird."
+  }
  },
  "blaetter": [
   {

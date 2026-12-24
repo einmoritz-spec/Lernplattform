@@ -18,7 +18,7 @@
     "t": "Gespräche führen"
    }
   },
-  "grobziel2": "Beim Zuhören ein Gespräch nach einem Auftrag beobachten und gezielt nachfragen",
+  "grobziel2": "Gehörte Gesprächsbeiträge nach einem Auftrag prüfen und beurteilen",
   "grobMeta2": {
    "th": [
     "methode",
@@ -26,8 +26,8 @@
    ],
    "kb": "Zuhören",
    "quelle": {
-    "id": "th10-d-4",
-    "t": "gezielt nachfragen"
+    "id": "th26-d-6",
+    "t": "Gehörte Inhalte kritisch reflektieren und beurteilen"
    }
   },
   "kinderziel": "Heute leiten wir ein Gespräch so, dass alle drankommen und am Ende eine Abmachung steht.",
@@ -131,8 +131,13 @@
     "kinder": "Hören das Anliegen.\nMurmeln zu zweit und sagen: „Alle rufen durcheinander.“, „Die Lauten gewinnen.“, „Am Ende weiß keiner, was gilt.“\nSchlagen eine Leitung und eine Liste vor.",
     "medien": [
      {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Anliegen für die Klassenratsbox"
+     },
+     {
       "typ": "frei",
-      "name": "Klassenratsbox mit dem Anliegen auf einem Zettel"
+      "name": "Klassenratsbox"
      }
     ],
     "kommentar": "Das Anliegen ist nah und kontrovers. Die Kinder benennen selbst, wozu eine Gesprächsleitung da ist.",
@@ -153,7 +158,7 @@
      1,
      2
     ],
-    "lehrer": "Stellt die vier Rollen an der Leitungskarte vor und macht die Leitung einmal mit zwei Kindern vor: aufrufen, zusammenfassen, nicht entscheiden.\nSammelt drei Satzanfänge zum Anknüpfen und hängt die Karten auf.\nBildet zwei Halbkreise zu je 12, verteilt Rollen und Beobachtungsbögen.",
+    "lehrer": "Stellt die vier Rollen an der Leitungskarte vor und macht die Leitung einmal mit zwei Kindern vor: aufrufen, zusammenfassen, nicht entscheiden.\nHängt die Satzanfänge auf und lässt zwei davon ausprobieren.\nBildet zwei Gruppen zu je 12: Die erste sitzt innen, die zweite außen. Innen bekommen vier Kinder eine Rollenkarte, außen jedes Kind einen Beobachtungsbogen und eine Zeile.",
     "kinder": "Lesen die Leitungskarte mit.\nProbieren: „Ich habe zwei Vorschläge gehört: …“ und „Ich sehe das wie Emil, und ich füge hinzu …“\nNehmen Rollenkarte oder Beobachtungsbogen und setzen sich innen oder außen.",
     "medien": [
      {
@@ -196,7 +201,7 @@
      3
     ],
     "lehrer": "Setzt sich außerhalb des Kreises und greift nur ein, wenn jemand verletzt wird.\nStartet die Uhr: 9 Minuten.\nNotiert sich Sätze, die gelungen sind, für die Rückmeldung.",
-    "kinder": "Die Leitung eröffnet: „Unser Anliegen ist die Torwand. Wer beginnt?“\nDie Kinder innen melden sich, stehen auf der Redeliste und knüpfen an: „Ich sehe das anders als …, weil …“\nDie Leitung fasst am Ende zusammen: „Ich habe diese Vorschläge gehört: …“\nDas Protokoll schreibt die Vorschläge auf die Rückseite seines Bogens. Außen werden Striche gesetzt.",
+    "kinder": "Die Leitung eröffnet: „Unser Anliegen ist die Torwand. Wer beginnt?“\nDie Kinder innen melden sich, die Redeliste hält die Reihenfolge fest, sie knüpfen an: „Ich sehe das anders als …, weil …“\nDie Leitung fasst am Ende zusammen: „Ich habe diese Vorschläge gehört: …“\nDas Protokoll schreibt die Vorschläge auf seinen Bogen. Außen werden Striche gesetzt.",
     "medien": [
      {
       "typ": "karten",
@@ -227,7 +232,7 @@
     "teile": [
      {
       "n": "Innen: Basis",
-      "t": "Redeliste führen (Namen in Reihenfolge) oder Zeit ansagen: bei halber Zeit und 1 Minute vor Schluss. Beide sprechen auch mit."
+      "t": "Redeliste führen (Namen in Reihenfolge), Zeit ansagen oder Protokoll mit Stichwörtern. Alle drei sprechen auch mit."
      },
      {
       "n": "Innen: Erweitert",
@@ -235,7 +240,7 @@
      },
      {
       "n": "Außen",
-      "t": "Jedes Kind beobachtet eine Zeile des Bogens und macht bei jedem Treffer einen Strich."
+      "t": "Jedes Kind beobachtet eine Zeile des Bogens und macht bei jedem Treffer einen Strich. Wer sicher ist, notiert ein Beispiel."
      }
     ]
    },
@@ -285,7 +290,7 @@
      2,
      4
     ],
-    "lehrer": "Die Kreise tauschen. Die neue Leitung bekommt das Protokoll.\nGibt 6 Minuten zum Abwägen, dann 3 Minuten zum Abstimmen und Formulieren mit allen 24 Kindern.\nFragt nur nach, wenn die Abmachung unklar ist: „Woran merkt ihr in einer Woche, ob sie klappt?“",
+    "lehrer": "Die Gruppen tauschen die Plätze. Die neue Leitung bekommt das Protokoll.\nGibt 6 Minuten zum Abwägen, dann 4 Minuten zum Formulieren und Abstimmen mit allen 24 Kindern.\nFragt nur nach, wenn die Abmachung unklar ist: „Woran merkt ihr in einer Woche, ob sie klappt?“",
     "kinder": "Der neue Innenkreis prüft die Vorschläge: „Was spricht dafür? Wer hat noch nichts gesagt?“\nDie Leitung fasst zusammen und fragt nach einem Kompromiss.\nAlle stimmen per Handzeichen ab. Das Protokoll und alle schreiben die Abmachung mit Termin auf den Bogen.",
     "medien": [
      {
@@ -306,7 +311,7 @@
     "kommentar": "Die zweite Runde baut auf den Vorschlägen der ersten auf. Alle entscheiden, damit die Abmachung von der ganzen Klasse getragen wird.",
     "kommentarAp": "Jede Hälfte ist einmal innen. Auch wer beim ersten Mal nur zugehört hat, bestimmt jetzt mit.",
     "auftrag": [
-     "9 Minuten",
+     "10 Minuten",
      "Wägt ab, stimmt ab und schreibt die Abmachung auf.",
      "Neuer Innenkreis, dann alle",
      "Protokoll, Leitungskarte",
@@ -345,24 +350,25 @@
      1,
      4
     ],
-    "lehrer": "Liest die Abmachung vor und trägt den Prüftermin in den Kalender ein.\nZeichnet eine Zielscheibe: „Sind alle drangekommen? Wurde zusammengefasst? Ist klar, was gilt?“\nFragt die beiden Leitungen: „Was war das Schwerste am Leiten?“",
+    "lehrer": "Liest die Abmachung vor und trägt den Prüftermin in den Kalender ein.\nZeigt das Plakat mit der Zielscheibe in drei Feldern: „Sind alle drangekommen? Wurde zusammengefasst? Ist klar, was gilt?“\nFragt die beiden Leitungen, wenn sie mögen: „Was war das Schwerste am Leiten?“",
     "kinder": "Kleben je Frage einen Punkt auf die Zielscheibe.\nDie Leitungen erzählen: „Nicht selbst mitreden war schwer.“\nNennen, welche Rolle sie beim nächsten Mal übernehmen möchten.",
     "medien": [
      {
       "typ": "frei",
-      "name": "Plakat mit Zielscheibe, Klebepunkte"
+      "name": "Plakat mit Zielscheibe, Klebepunkte, Klassenkalender"
      },
      {
-      "typ": "frei",
-      "name": "Klassenkalender"
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Anliegen für die Klassenratsbox"
      }
     ],
     "kommentar": "Der Prüftermin macht aus dem Gespräch ein echtes Ergebnis. Die Zielscheibe sammelt die Sicht aller in kurzer Zeit.",
     "kommentarAp": "Die Leitungen dürfen über Schwierigkeiten sprechen, ohne bewertet zu werden. Jede Rolle wird gewürdigt."
    }
   ],
-  "material": "Klassenratsbox mit dem Anliegen\nJe Kind 1 Beobachtungsbogen\nUhr oder Timer, Klebepunkte (je Kind 3), 1 Plakat mit Zielscheibe, Klassenkalender\nStifte, Klemmbretter für den Außenkreis",
-  "notizen": "Didaktischer Schwerpunkt\n– Kern: Die Leitung führt durch Redeliste, Nachfragen und Zusammenfassen zu einer Abmachung, ohne selbst zu bestimmen.\n– Beim Leiten muss die Leitung Meinungen zurückhalten. Das ist für Viertklässler schwer und darf misslingen.\n– Die Lehrkraft greift nur bei Verletzungen oder Beschuldigungen ein.\nDifferenzierung\n– Basis: Redeliste oder Zeit mit festem Auftrag, Striche beim Beobachten.\n– Erweitert: Leitung, Zusammenfassung in zwei Sätzen, Kompromiss, wörtliche Beispiele.\n– Die zweite Leitung ist ein anderes Kind. Alle sprechen oder beobachten.\nSensibles\n– Wird eine Gruppe im Anliegen kritisiert, spricht man über die Torwand und die Pause, nicht über Namen.\nWenn die Zeit knapp wird\n– Rückmeldung auf zwei Zeilen beschränken. Die Abstimmung per Handzeichen ohne Aussprache durchführen, wenn die Zeit drängt.",
+  "material": "Klassenratsbox\nJe Kind 1 Beobachtungsbogen, Stift, Klemmbrett für den Außenkreis\nUhr oder Timer, 72 Klebepunkte, 1 Plakat mit Zielscheibe, Klassenkalender",
+  "notizen": "Plan B\n– Traut sich niemand zu leiten, leiten zwei Kinder gemeinsam mit geteilter Karte.\n– Bei Zeitnot berichten nur zwei Außenkinder, die Abstimmung läuft ohne Aussprache.\nErwartete Ergebnisse\n– Mindestens drei Vorschläge, eine Abmachung mit Termin, zum Beispiel: Jeden Tag hat eine andere Klasse die Torwand. Wir prüfen es am Freitag.\nSensibles\n– Es wird über die Torwand und die Pause gesprochen, nicht über Namen. Die Lehrkraft greift nur bei Verletzungen oder Beschuldigungen ein.\n– Niemand muss leiten oder Persönliches berichten.\nOrganisation\n– Bei 23 oder 25 Kindern bekommt der Außenkreis eine Zeile doppelt.\n– Die Leitung des zweiten Kreises ist ein anderes Kind.",
   "sachanalyse": "Ein Gespräch führen\n– Zur Gesprächsführung gehört, Äußerungen in einer Unterhaltung zu ordnen und zu gliedern, mit Regeln und Zuhörverhalten [[sks 11]]\n– Ab etwa 7 Jahren erwerben Kinder Fähigkeiten zum Debattieren und Argumentieren [[sks 12]]\n– Ab etwa 7 Jahren reparieren Kinder Missverständnisse von sich aus und beachten dabei, was das Gegenüber braucht [[sks 12]]\nRückmeldung geben\n– Wertschätzende Kommunikation heißt, jeden Beitrag zu würdigen und Lob genau zu formulieren [[sks 41]]\n– Rückmeldungen können mit „Mir gefällt gut, dass …“ oder „Ich gebe dir noch einen Tipp: …“ beginnen [[sks 41]]\nZuhören und Kommentieren\n– Formulierungen wie „Für mich klang es so, als ob …“ helfen, Äußerungen anderer einzuschätzen [[sks 65]]\n– Vor einem Klassengespräch hilft eine Murmelphase zu zweit oder in der Kleingruppe [[sks 69]]\nBeobachten\n– Ein Beobachtungsbogen fragt, ob ein Kind vereinbarte Regeln einhält und den Sprecherwechsel beachtet [[sks 13]]\n– Ein Urteil über das Gesprächsverhalten braucht viele Beobachtungen, nicht nur eine [[sks 91]]",
   "lernvoraussetzungen": "Die Kinder kennen die Gesprächsregeln der Klasse, das Melden und den Klassenrat in einfacher Form. Sie können eine Liste führen und kurze Notizen schreiben.",
   "lv": {
@@ -425,16 +431,16 @@
   },
   "vorher": [
    {
-    "t": "Das Anliegen auf einen Zettel schreiben und in die Klassenratsbox legen",
+    "t": "Anliegen auf einen Zettel schreiben und in die Klassenratsbox legen",
     "tage": 1
    },
    {
-    "t": "Leitungskarte, Satzanfänge und Rollenkarten drucken und schneiden",
+    "t": "Leitungskarte zweimal, Satzanfänge und Rollenkarten drucken und schneiden, Beobachtungsbogen kopieren",
     "tage": 1
    },
    {
-    "t": "Zielscheibe auf ein Plakat zeichnen, Prüftermin im Kalender vorbereiten",
-    "tage": 0
+    "t": "Zielscheibe mit drei Feldern auf ein Plakat zeichnen, Prüftermin im Kalender vorbereiten",
+    "tage": 1
    },
    {
     "t": "Stuhlkreis in zwei Ringen stellen",
@@ -497,21 +503,27 @@
       "bild": ""
      },
      {
-      "v": "Redeliste: Namen in der Reihenfolge notieren und der Leitung zeigen",
+      "v": "Redeliste: Namen der Reihe nach notieren",
       "r": "",
       "bild": ""
      },
      {
-      "v": "Zeit: bei der Hälfte und eine Minute vor Schluss Bescheid geben",
+      "v": "Zeit: nach der Hälfte und kurz vor Schluss rufen",
       "r": "",
       "bild": ""
      },
      {
-      "v": "Protokoll: Vorschläge und die Abmachung notieren",
+      "v": "Protokoll: Vorschläge und Abmachung notieren",
       "r": "",
       "bild": ""
      }
     ]
+   },
+   {
+    "id": "k4",
+    "name": "Anliegen für die Klassenratsbox",
+    "art": "text",
+    "text": "In jeder Pause belegt dieselbe Gruppe die Torwand. Andere wollen auch schießen. Was können wir tun?\n\n(Ausgedachtes Anliegen. Liegt ein echtes, harmloses Anliegen in der Box, nimmt man dieses. Keine Namen nennen.)"
    }
   ],
   "ziele": [
@@ -519,7 +531,37 @@
    "Die Schülerinnen und Schüler können im Innenkreis passend an den Beitrag eines anderen Kindes anknüpfen.",
    "Die Schülerinnen und Schüler können von außen mit dem Beobachtungsbogen genau einen Teil der Gesprächsführung beobachten.",
    "Die Schülerinnen und Schüler können am Ende des Gesprächs genau eine Abmachung mit Prüftermin formulieren."
-  ]
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Was wäre, wenn die Abmachung nicht klappt?",
+   "min": 6,
+   "soz": [
+    "pa",
+    "kl"
+   ],
+   "ort": "Sitzkreis",
+   "methoden": [
+    "Think-Pair-Share"
+   ],
+   "tz": [
+    4
+   ],
+   "lehrer": "Fragt: „Nächste Woche belegt wieder dieselbe Gruppe die Torwand. Was sagt ihr dann im Klassenrat?“\nLässt zwei Minuten zu zweit beraten und sammelt Sätze. Fragt: „Welcher Satz macht es leichter, noch einmal zu reden?“",
+   "kinder": "Beraten zu zweit und nennen Sätze, zum Beispiel: „Unsere Abmachung hat nicht geklappt. Lasst uns schauen, woran es lag.“\nVergleichen Sätze mit Vorwurf und ohne Vorwurf.",
+   "medien": [],
+   "kommentar": "Lohnt sich, wenn die Abstimmung schnell geht. Die Kinder erleben eine Abmachung als etwas, das geprüft und geändert werden darf, und üben einen Gesprächsanfang ohne Vorwurf."
+  },
+  "dida": {
+   "exemplar": "Der Streit um die Torwand steht für jedes Anliegen, das eine Gruppe nur gemeinsam regeln kann. Die Kinder üben nicht diesen Fall, sondern das Verfahren: Vorschläge sammeln, abwägen, zusammenfassen, abmachen und prüfen. Es passt auf den Klassenrat, die Gruppenarbeit und später auf jede Sitzung.",
+   "gegenwart": "Viertklässler erleben, dass in Pausen und Teams oft die Lautesten entscheiden. Viele kennen den Klassenrat, aber die Leitung liegt häufig noch bei Erwachsenen. Hier übernehmen sie selbst die Verantwortung dafür, dass alle zu Wort kommen.",
+   "zukunft": "Wer leiten und zusammenfassen kann, kann in der weiterführenden Schule Gruppenarbeit moderieren und in Diskussionen Positionen ordnen. Das Protokoll mit Prüftermin bereitet vor, Beschlüsse schriftlich festzuhalten und später zu überprüfen.",
+   "struktur": "Ein geleitetes Gespräch trennt zwei Aufgaben: Inhalt beisteuern und den Ablauf steuern. Die Leitung steuert und entscheidet nicht selbst. Erst wenn Vorschläge gesammelt sind, wird abgewogen, und erst das Abwägen trägt eine Abmachung. Ein Termin macht daraus eine Vereinbarung, die man prüfen kann.",
+   "zugang": "Die Torwand ist ein Konflikt, zu dem fast jedes Kind eine Meinung hat. Die Frage, was ohne Leitung schiefgeht, lässt die Kinder die Rollen selbst begründen. Wer noch nicht reden mag, hat mit Bogen oder Redeliste einen Platz im Gespräch.",
+   "reduktion": "Beschränkt ist auf ein Anliegen, vier Rollen und vier Beobachtungspunkte. Abstimmungsarten, Minderheitenschutz und Tagesordnungen bleiben weg. Dass am Ende eine Mehrheit per Handzeichen entscheidet, ist vereinfacht. Darum wird vorher nach einem Kompromiss gefragt.",
+   "methodik": "Zwei Kreise nacheinander statt eines großen Kreises, weil in 24er-Runden die meisten nur warten. Sammeln und Entscheiden sind auf zwei Runden verteilt, damit niemand den ersten Vorschlag sofort abstimmt. Der Außenkreis hat eine einzige Zeile, so bleibt das Zuhören genau. Die Lehrkraft sitzt außerhalb, weil Kinder sonst zu ihr statt zueinander sprechen.",
+   "diff": "Alle sind einmal innen und einmal außen. Basis hat innen Redeliste, Zeit oder Protokoll mit festem Auftrag und außen Striche in einer Zeile. Erweitert leitet, fasst zusammen, fragt nach Kompromissen und notiert außen Beispiele. Die Lehrkraft fragt beim Verteilen, wer leiten möchte, und stellt einem unsicheren Leiter ein Kind mit der Redeliste zur Seite.",
+   "schwierig": "Die Leitung bringt ihre eigene Meinung ein: auf den Merksatz der Leitungskarte zeigen. Das Gespräch wird zum Vorwurf gegen eine Gruppe: unterbrechen und an das Anliegen statt an Namen erinnern. Lange Pause: aushalten, dann darf die Leitung still auf die Satzanfänge zeigen."
+  }
  },
  "blaetter": [
   {
@@ -571,6 +613,14 @@
      "sp": 3,
      "kopf": true,
      "zh": 13
+    },
+    {
+     "anw": "Nur Protokoll: Unsere Vorschläge",
+     "loesung": "Zum Beispiel: Jede Klasse hat einen Tag. Wer schießt, wechselt nach fünf Schüssen.",
+     "niveau": 0,
+     "z": 4,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
      "typ": "aufgabe",

@@ -143,8 +143,9 @@
       "name": "Plättchenstreifen aus Pappe mit 5 roten und 3 blauen Plättchen"
      },
      {
-      "typ": "frei",
-      "name": "Karten „ja“, „nein“, „nicht immer“"
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Meinungskarten"
      }
     ],
     "kommentar": "Die Behauptung mit dem Wort „immer“ fordert zum Prüfen heraus. Die Vermutungen bleiben sichtbar hängen, damit sich jedes Kind am Ende neu entscheiden kann."
@@ -180,6 +181,11 @@
       "typ": "werkz",
       "ref": "timer",
       "name": "Timer"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Satzstreifen"
      }
     ],
     "kommentar": "Beim Drehen ändert sich nur die Reihenfolge, kein Plättchen kommt dazu oder weg. Diese Handlung trägt die Begründung. Beim Minus erleben die Kinder am Material, dass Tauschen nicht geht, und müssen es nicht auswendig lernen [[pkepkov]].",
@@ -187,10 +193,20 @@
      "15 Minuten",
      "Legt, dreht und rechnet. Prüft dann Tilos Trick auch beim Minusrechnen.",
      "Mit dem Nachbarkind, ein Kind legt, das andere schreibt, dann tauschen",
-     "Plättchen, Pappstreifen, Satzanfang auf dem Blatt",
+     "Plättchen, Pappstreifen, Satzstreifen mit „weil“ an der Tafel",
      "Fertig, wenn ihr beide Behauptungen geprüft und euren Satz aufgeschrieben habt.",
      "Vergleicht: Stimmt das Ergebnis, wenn das andere Kind noch einmal legt?",
      "Forscherblatt „Tilo prüfen“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Dreht den fertigen Streifen, legt zur Minusaufgabe 3 Plättchen hin und versucht, 8 wegzunehmen. Beendet den Satz vom Satzstreifen mündlich oder schreibt ihn."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Wählt eigene Zahlen bis 100, findet ein zweites Minusbeispiel und schreibt auf, bei welchen Aufgaben man tauschen darf."
+     }
     ]
    },
    {
@@ -208,7 +224,7 @@
      2,
      3
     ],
-    "lehrer": "Bittet ein Paar, seinen Streifen zu drehen und zu erklären. Fragt: „Kommt ein Plättchen dazu? Geht eins weg?“\nBittet ein zweites Paar, 3 − 8 mit Plättchen zu zeigen.\nEntwickelt an der Tafel das Merkplakat: Plus darf tauschen, Minus darf nicht tauschen.\nFragt zurück: „Was würdest du Tilo jetzt sagen?“",
+    "lehrer": "Bittet ein Paar, seinen Streifen zu drehen und zu erklären. Fragt: „Kommt ein Plättchen dazu? Geht eins weg?“\nBittet ein zweites Paar, 3 − 8 mit Plättchen zu zeigen.\nEntwickelt an der Tafel das Merkbild zu den beiden Sätzen und hängt danach das Merkplakat daneben.\nFragt zurück: „Was würdest du Tilo jetzt sagen?“",
     "kinder": "Erklären: „Es sind immer noch 8 Plättchen. Ich habe nur anders herum geschaut.“\nZeigen: „Von 3 kann ich nicht 8 wegnehmen.“\nSagen Tilo: „Beim Plus darfst du tauschen, beim Minus nicht.“",
     "medien": [
      {
@@ -218,6 +234,11 @@
      {
       "typ": "frei",
       "name": "große Magnetplättchen und ein Pappstreifen mit Magnet"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Tafelbild und Lösungen"
      }
     ],
     "kommentar": "Die Frage nach dazu und weg lenkt den Blick auf den Grund: Die Anzahl bleibt, nur die Reihenfolge ändert sich. So wird aus den Beispielen eine Begründung, ohne dass ein Fachbegriff nötig ist [[pkarsv 28]]."
@@ -250,7 +271,7 @@
       "name": "Timer"
      }
     ],
-    "kommentar": "Hier wird das Tauschen nützlich: Wer mit der großen Zahl beginnt oder zwei Zahlen zum Zehner verbindet, rechnet kürzer. Die Drei-Sterne-Aufgabe prüft die Regel beim Malrechnen und führt zur nächsten Stunde.",
+    "kommentar": "Hier wird das Tauschen nützlich: Wer mit der großen Zahl beginnt oder zwei Zahlen zum Zehner verbindet, rechnet kürzer. Die Drei-Sterne-Aufgabe lässt schnelle Kinder prüfen, ob der Trick auch am Punktefeld beim Malrechnen hält.",
     "auftrag": [
      "7 Minuten",
      "Rechne geschickt: Tausche, bevor du rechnest.",
@@ -277,7 +298,7 @@
      3,
      4
     ],
-    "lehrer": "Holt Tilo zurück. Er sagt: „Dann ist 9 − 4 dasselbe wie 4 − 9, oder?“\nLässt die Kinder ihr Namensschild erneut zu den Karten legen und eine Begründung nennen.\nDaumenprobe: „Ich kann erklären, warum ich beim Plusrechnen tauschen darf.“\nGibt den Ausblick: „Darf man beim Malrechnen tauschen? Das prüfen wir das nächste Mal.“",
+    "lehrer": "Holt Tilo zurück. Er sagt: „Dann ist 9 − 4 dasselbe wie 4 − 9, oder?“\nLässt die Kinder ihr Namensschild erneut zu den Karten legen und eine Begründung nennen.\nDaumenprobe: „Ich kann erklären, warum ich beim Plusrechnen tauschen darf.“\nGibt den Ausblick: „Manche haben schon beim Malrechnen getauscht. Ob das immer geht, prüfen wir das nächste Mal alle zusammen.“",
     "kinder": "Antworten: „Nein, von 4 kann ich nicht 9 wegnehmen.“\nEntscheiden sich neu, meist für „nicht immer“, und vergleichen mit der Vermutung vom Anfang.\nSchätzen sich mit dem Daumen ein und nennen, womit sie beim Rechnen jetzt anfangen.",
     "medien": [
      {
@@ -285,15 +306,16 @@
       "name": "Handpuppe Tilo"
      },
      {
-      "typ": "frei",
-      "name": "Karten „ja“, „nein“, „nicht immer“"
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Meinungskarten"
      }
     ],
     "kommentar": "Der Rückgriff auf die Vermutung macht den Lernzuwachs sichtbar. Das neue Beispiel zeigt, ob die Kinder die Grenze der Regel übertragen können."
    }
   ],
-  "material": "Handpuppe Tilo, Karten „ja“, „nein“, „nicht immer“, Namensschilder\nPappstreifen mit 5 roten und 3 blauen Plättchen, große Magnetplättchen\nJe Paar: etwa 20 Plättchen in zwei Farben und ein leerer Pappstreifen\nJe Kind: Forscherblatt „Tilo prüfen“, Blatt „Geschickt tauschen“\nFür die Tafel: Merkplakat ausdrucken, Timer",
-  "notizen": "Didaktischer Schwerpunkt\n– Eine Einsicht: Beim Plusrechnen darf man tauschen, weil keine Anzahl verändert wird. Beim Minusrechnen geht das nicht.\n– Das Wort Kommutativgesetz wird nicht von den Kindern verlangt.\n\nDifferenzierung\n– Basis: fertiger Streifen zum Drehen, Plättchen, Satzanfang, Aufgaben mit einem Stern.\n– Erweitert: eigene Zahlen bis 100, drei Zahlen geschickt verbinden, Tauschen beim Malrechnen prüfen.\n– Sprache: Die Satzmuster „Ich darf tauschen, weil …“ und „Ich darf nicht tauschen, weil …“ hängen an der Tafel.\n– Kinder, die unsicher zählen, arbeiten mit Zehnerstreifen und legen die Plättchen in Fünfern.\n\nWenn die Zeit knapp wird\n– In der Übungsphase reichen die Aufgaben mit einem Stern. Die Reflexion bleibt.",
+  "material": "Handpuppe oder Bild von Tilo, Namensschilder\nPappstreifen mit 5 roten und 3 blauen Plättchen, große Magnetplättchen, Pappstreifen mit Magnet\nJe Paar: etwa 20 Plättchen in zwei Farben, 1 leerer Pappstreifen\nJe Kind: Forscherblatt „Tilo prüfen“, Blatt „Geschickt tauschen“\nMerkplakat, Timer",
+  "notizen": "Plan B\n– Wenn die Zeit knapp wird: In der Übung reichen die Aufgaben mit einem Stern, die Reflexion bleibt.\n– Fehlt die Handpuppe, liest die Lehrkraft Tilos Sätze von einem Zettel vor.\n\nErwartete Ergebnisse\n– Beim Plus darf man tauschen, weil sich die Anzahl nicht ändert. Beim Minus geht 3 − 8 mit Plättchen nicht.\n– Sagt ein Kind, dass 3 − 8 unter null führt: bestätigen, das Ergebnis ist trotzdem ein anderes als bei 8 − 3.\n\nOrganisation\n– Kinder, die unsicher zählen, legen die Plättchen in Fünfern.\n– Das Wort Kommutativgesetz wird von den Kindern nicht verlangt.",
   "sachanalyse": "Aufgabenbeziehungen nutzen\n– Kinder nutzen Beziehungen zwischen Aufgaben, das ist Voraussetzung für Ableitungs- und Rechenstrategien [[pkabk 8]]\n– Die Rechengesetze lassen sich verwenden, ohne sie in allgemeiner Form zu kennen [[pkarsv 28]]\n– Die Gesetze durchziehen über das Einspluseins hinaus den gesamten Rechenunterricht [[pkarsv 40]]\nTauschen und Verbinden\n– Beim Addieren dürfen die Summanden vertauscht werden, ohne dass sich das Ergebnis ändert, zum Beispiel 9 + 2 und 2 + 9 [[pkarsv 28]]\n– Die Summanden einer mehrgliedrigen Plusaufgabe dürfen beliebig verbunden werden, zum Beispiel (6 + 8) + 2 und 6 + (8 + 2) [[pkarsv 28]]\n– Auch die Faktoren einer Malaufgabe dürfen vertauscht werden, zum Beispiel 8 · 2 und 2 · 8 [[pkarsv 28]]\nGrenzen des Tauschens\n– Beim Subtrahieren und Dividieren gilt das Tauschen nicht, zum Beispiel ist 7 − 3 ungleich 3 − 7 [[pkarsv 28]]\n– Kinder übertragen das Tauschen häufig auf das Minusrechnen und müssen inhaltlich verstehen, warum es dort nicht geht, statt es auswendig zu lernen [[pkepkov]]\nDarstellen und Entdecken\n– Eine Darstellung verändern und fragen „Was ändert sich, wenn …“ lenkt den Blick auf Beziehungen [[pkarsv 29]]",
   "lernvoraussetzungen": "Die Kinder lösen Plus- und Minusaufgaben bis 20 sicher und kennen Plättchen als Rechenmaterial. Manche haben beim Üben schon bemerkt, dass zwei Aufgaben dasselbe Ergebnis haben. Neu ist, die Behauptung zu prüfen und zu begründen, auch für das Minusrechnen.",
   "lv": {
@@ -368,7 +390,105 @@
    "Der Schüler kann am umgedrehten Plättchenstreifen mit eigenen Worten begründen, warum beim Plusrechnen das Ergebnis gleich bleibt.",
    "Der Schüler kann am Beispiel 8 − 3 mit Plättchen nachvollziehbar die Behauptung zum Tauschen beim Minusrechnen prüfen.",
    "Der Schüler kann beim Addieren von zwei oder drei Zahlen sinnvoll das Tauschen zum geschickten Rechnen nutzen."
-  ]
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Meinungskarten",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "ja",
+      "bild": "zeichen:ja"
+     },
+     {
+      "v": "nein",
+      "bild": "zeichen:nein"
+     },
+     {
+      "v": "nicht immer",
+      "bild": "zeichen:fragen"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Satzstreifen",
+    "art": "karten",
+    "gr": "streifen",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Ich darf tauschen, weil …"
+     },
+     {
+      "v": "Ich darf nicht tauschen, weil …"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Tafelbild und Lösungen",
+    "art": "text",
+    "text": "Darf man immer tauschen?\n\nPlus:   5 + 3 = 8     3 + 5 = 8     gleich viele Plättchen\nMinus:  8 − 3 = 5     3 − 8         geht mit Plättchen nicht\n\nForscherblatt: 5 + 3 = 8 und 3 + 5 = 8. Eigener Streifen frei.\nGeschickt: 17 + 2 = 19, 14 + 3 = 17, 25 + 4 = 29, 63 + 5 = 68.\n7 + 3 + 8 = 18, 6 + 4 + 9 = 19, 5 + 5 + 17 = 27, 12 + 8 + 9 = 29.\n3 · 4 = 4 · 3 = 12"
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Drei Summanden, ein Streifen",
+   "min": 6,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Erkunden"
+   ],
+   "tz": [
+    4
+   ],
+   "lehrer": "Schreibt 6 + 9 + 4 an und lässt jedes Paar die drei Zahlen als drei Plättchenreihen legen.\nSagt: „Schiebt die Reihen so zusammen, dass zuerst ein Zehner entsteht. Ist es am Ende gleich viel?“",
+   "kinder": "Legen 6 rote, 9 blaue und noch 4 rote Plättchen.\nSchieben die 6 und die 4 zusammen: ein voller Zehner, dann 9 dazu.\nSagen: „Wir haben nur umgestellt, es sind immer 19.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "je Paar etwa 20 Plättchen"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn das Übungsblatt früh fertig ist. Am Material wird sichtbar, dass auch drei Zahlen ihren Platz wechseln dürfen, solange kein Plättchen verschwindet."
+  },
+  "vorher": [
+   {
+    "t": "Meinungskarten und Satzstreifen drucken",
+    "tage": 2
+   },
+   {
+    "t": "Forscherblatt und „Geschickt tauschen“ je 24-mal kopieren, Merkplakat ausdrucken",
+    "tage": 1
+   },
+   {
+    "t": "Pappstreifen mit 5 roten und 3 blauen Plättchen kleben; je Paar 20 Plättchen in zwei Farben abzählen",
+    "tage": 1
+   },
+   {
+    "t": "Namensschilder bereitlegen",
+    "tage": 0
+   }
+  ],
+  "dida": {
+   "exemplar": "Tilos Behauptung steht für jede Regel, die aus richtigen Beispielen zu schnell verallgemeinert wird. Die Kinder erfahren, dass man eine Regel für eine Rechenart begründen und für die nächste neu prüfen muss. Das Tauschen beim Plus ist dafür das erste gut überschaubare Gesetz.",
+   "gegenwart": "Zweitklässler nutzen Tauschaufgaben beim Üben oft schon, ohne zu sagen, warum das erlaubt ist. Im Rechenalltag bis 100 hilft ihnen das Tauschen sofort, etwa bei 3 + 46.",
+   "zukunft": "Beim Einmaleins halbiert die Tauschaufgabe die Zahl der zu merkenden Aufgaben, beim Rechnen mit großen Zahlen trägt das Verbinden zu Zehnern und Hundertern. Wer die Grenze beim Minus früh geprüft hat, schreibt später bei 52 − 38 nicht Einer für Einer die größere minus die kleinere.",
+   "struktur": "Beim Plus werden zwei Teile zu einem Ganzen gelegt, das Ganze hängt nicht davon ab, welcher Teil zuerst kommt. Beim Minus sind die beiden Zahlen nicht gleichberechtigt: Von der ersten wird die zweite weggenommen. Darum bleibt beim Drehen des Streifens alles gleich, beim Vertauschen von 8 und 3 aber nicht.",
+   "zugang": "Die Puppe behauptet etwas mit dem Wort „immer“, und die Kinder stellen sich sichtbar zu ja, nein oder nicht immer. Der Streifen mit zwei Farben lässt sich vor ihren Augen um eine halbe Drehung wenden. Beim Minus zeigt die leere Hand, dass von 3 Plättchen keine 8 genommen werden können.",
+   "reduktion": "Geprüft wird nur an Plus und Minus mit kleinen Zahlen, das Malrechnen bleibt Zusatz. Negative Zahlen werden nicht eingeführt; „geht mit Plättchen nicht“ ist in diesem Rahmen ehrlich und lässt das spätere Rechnen unter null offen. Fachnamen der Gesetze fehlen, die Sätze mit „tauschen“ sagen dasselbe.",
+   "methodik": "Die Kinder legen sich zuerst fest und prüfen dann zu zweit, damit die Präsentation eine Antwort auf ihre eigene Vermutung ist. Ein Kind legt und eines schreibt, beide wechseln, so handelt jedes selbst. Geübt wird erst nach der Begründung, sonst würde auch beim Minus getauscht, bevor die Grenze klar ist.",
+   "diff": "Alle drehen Streifen, prüfen 8 − 3 und begründen einen Satz. Basis arbeitet mit dem fertigen Streifen und dem Satzanfang, Erweitert mit eigenen Zahlen bis 100, drei Summanden und dem Punktefeld zum Malrechnen. Die Lehrkraft schaut beim ersten Streifen, ob ein Kind die Tauschaufgabe neu auszählt; dann bleibt es beim Basisweg.",
+   "schwierig": "Manche Kinder zählen nach dem Drehen alle Plättchen neu; die Lehrkraft fragt: „Ist eins dazugekommen?“ Manche rechnen 3 − 8 einfach als 5; dann legen sie wirklich 3 Plättchen hin und nehmen einzeln weg. Die Begründung „weil es gleich rauskommt“ wird mit dem Streifen weitergeführt: „Zeig, warum.“"
+  }
  },
  "blaetter": [
   {

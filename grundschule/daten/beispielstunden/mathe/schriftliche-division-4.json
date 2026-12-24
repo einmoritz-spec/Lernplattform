@@ -174,6 +174,11 @@
       "typ": "karten",
       "ref": "k1",
       "name": "Sprungkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Einmaleins-Streifen"
      }
     ],
     "kommentar": "Jedes Kind hat eine Aufgabe und eine wartende Gruppe prüft. So entsteht zu jeder Sprungfolge gleich die Umkehraufgabe.",
@@ -244,6 +249,11 @@
      {
       "typ": "blatt",
       "ref": "b1"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Einmaleins-Streifen"
      }
     ],
     "kommentar": "Der Bogen ist die gezeichnete Form des Sprungs. Die Kinder wechseln vom Körper zum Bild und behalten dieselbe Frage: Wie oft passt es?",
@@ -294,7 +304,7 @@
     "kommentar": "Die drei Aufgaben lassen sich im Kopf entscheiden. Wer die Reihe nutzt, hat den Sprung als Vielfaches verstanden."
    }
   ],
-  "material": "4 Zahlenstrahle 0 bis 40 (Kreide oder Kreppband, je 6 m, Felder 15 cm, Zahlen groß daneben)\n40 flache Steine oder Bierdeckel als Sprungmarken\nJe Kind: Blatt „Sprungkarte“, Bleistift, ein Einmaleins-Streifen (auf Kästchenpapier abgeschrieben)",
+  "material": "4 Zahlenstrahle 0 bis 40 (Kreide oder Kreppband, je 6 m, Felder 15 cm, Zahlen groß daneben)\n40 flache Steine oder Bierdeckel als Sprungmarken\nJe Kind: Blatt „Sprungkarte“, Bleistift",
   "notizen": "Plan B\n– Regen: Strahle im Flur oder in der Turnhalle kleben; notfalls zwei Strahle und Gruppen zu sechst.\n– Sprung von 5 Feldern zu weit: große Schritte statt Sprünge.\nErwartete Ergebnisse\n– 20 : 4 = 5, 35 : 5 = 7, 24 : 3 = 8, 18 : 2 = 9, 30 : 5 = 6, 38 : 5: 7 Sprünge, 3 übrig.\n– Basis: 12 : 2 = 6, 20 : 5 = 4, 16 : 2 = 8, 15 : 5 = 3. Erweitert: 39 : 3 = 13, 36 : 4 = 9.\nSicherheit\n– Nur auf trockenem, ebenem Boden springen, Schuhe zu. Steine flach legen, nicht werfen. Kein Drängeln an den Strahlen.\nOrganisation\n– Draußen vorher Treffpunkt und Zeichen zum Zurückkommen vereinbaren.",
   "sachanalyse": "Teilen als Passen\n– Beim Aufteilen ist die Größe der Gruppe bekannt, gesucht wird, wie viele Gruppen entstehen [[pkarsv 24]]\n– Kinder sprechen dabei in Gruppensprache, zum Beispiel „Drei Fünfer passen in die 15“ [[pkaw100dv]]\n– 24 : 8 lässt sich als wiederholtes Abziehen lösen, bis die Null erreicht ist: 24 − 8 − 8 − 8 [[pka1d1 1]]\nVom Springen zum Rechnen\n– Mit der Umkehraufgabe lässt sich prüfen, ob das Ergebnis stimmt: 3 · 8 = 24 [[pka1d1 1]]\n– Wiederholtes Abziehen ist bei großen Zahlen mühsam und fehleranfällig, darum sollen später geschicktere Wege folgen [[pka1d1 1]]\nSpäter im Verfahren\n– Auch beim schriftlichen Teilen wird an jeder Stelle gefragt, welches größte Vielfache noch passt [[pkbsr 6]]\n– Eine Liste der Vielfachen, etwa 7, 14, 21, hilft beim ersten Zugang [[pkemhdiv2 3]]\n– Am Ende kann ein Rest bleiben, der nicht mehr durch den Teiler teilbar ist und eigens notiert wird [[pkemhdivw]]",
   "lernvoraussetzungen": "Die Kinder kennen den Zahlenstrahl bis 40, das Rückwärtszählen in Schritten und die Einmaleinsreihen von 2, 3 und 5 in Teilen. Geteiltaufgaben sind noch neu.",
@@ -403,32 +413,32 @@
       "bild": ""
      },
      {
-      "v": "★ 12 : 2",
+      "v": "★\n12 : 2",
       "r": "",
       "bild": ""
      },
      {
-      "v": "★ 20 : 5",
+      "v": "★\n20 : 5",
       "r": "",
       "bild": ""
      },
      {
-      "v": "★ 16 : 2",
+      "v": "★\n16 : 2",
       "r": "",
       "bild": ""
      },
      {
-      "v": "★ 15 : 5",
+      "v": "★\n15 : 5",
       "r": "",
       "bild": ""
      },
      {
-      "v": "★★ 39 : 3",
+      "v": "★★\n39 : 3",
       "r": "",
       "bild": ""
      },
      {
-      "v": "★★ 36 : 4",
+      "v": "★★\n36 : 4",
       "r": "",
       "bild": ""
      }
@@ -438,7 +448,37 @@
     "id": "k2",
     "name": "Tafelbild",
     "art": "text",
-    "text": "Wie oft passt die Zahl?\n\n20 : 4 = 5, denn 5 · 4 = 20.\nSprünge: 20, 16, 12, 8, 4, 0\n\n38 : 5: 7 Sprünge, 3 bleiben übrig.\n\nReflexion: 24 : 3 = 8 ; 25 : 3: 8 Sprünge, 1 bleibt übrig ; 30 : 3 = 10\n\nEinmaleins-Streifen zum Abschreiben\nZweier: 2 4 6 8 10 12 14 16 18 20\nDreier: 3 6 9 12 15 18 21 24 27 30\nVierer: 4 8 12 16 20 24 28 32 36 40\nFünfer: 5 10 15 20 25 30 35 40"
+    "text": "Wie oft passt die Zahl?\n\n20 : 4 = 5, denn 5 · 4 = 20.\nSprünge: 20, 16, 12, 8, 4, 0\n\n38 : 5: 7 Sprünge, 3 bleiben übrig.\n\nReflexion: 24 : 3 = 8 ; 25 : 3: 8 Sprünge, 1 bleibt übrig ; 30 : 3 = 10"
+   },
+   {
+    "id": "k3",
+    "name": "Einmaleins-Streifen",
+    "art": "karten",
+    "gr": "streifen",
+    "stufe": "",
+    "saetze": 12,
+    "liste": [
+     {
+      "v": "Zweier: 2 4 6 8 10 12 14 16 18 20",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Dreier: 3 6 9 12 15 18 21 24 27 30",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Vierer: 4 8 12 16 20 24 28 32 36 40",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Fünfer: 5 10 15 20 25 30 35 40",
+      "r": "",
+      "bild": ""
+     }
+    ]
    }
   ],
   "reserve": {

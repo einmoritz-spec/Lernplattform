@@ -1,511 +1,572 @@
 {
-"thema": "deutsch/kleine-wortarten",
-"titel": "Unter, über, hinter: Du sagst, wohin ich turne",
-"kurz": "In der Halle hören die Kinder auf kleine Lagewörter, sagen einander an, wohin es geht, und führen ein Paar über ihren eigenen Weg.",
-"klasse": "1",
-"dauer": 45,
-"funktion": "Einführung",
-"plan": {
-"grobziel": "Lagewörter genau anhören und die gehörte Ansage in Bewegung umsetzen",
-"grobMeta": {
-"th": [
-"sach"
-],
-"kb": "Zuhören",
-"quelle": {
-"id": "th26-d-6",
-"t": "jemanden verstehen, der etwas mündlich beschreibt oder erzählt"
-}
-},
-"grobziel2": "Einem Partnerkind Lagen und Wege mit dem passenden kleinen Wort verständlich beschreiben",
-"grobMeta2": {
-"th": [
-"sach",
-"sozial"
-],
-"kb": "Sprechen",
-"quelle": {
-"id": "th26-d-2",
-"t": "einfache Sachverhalte beschreiben"
-}
-},
-"kinderziel": "Heute sage ich ganz genau, wohin du turnen sollst.",
-"zieleMeta": [
-{
-"teile": {
-"subj": "Die Schülerinnen und Schüler",
-"bed": "am eigenen Reifen",
-"mass": "richtig",
-"inhalt": "die Ansagen mit „in“, „neben“, „vor“, „hinter“ und „über“",
-"op": "ausführen"
-},
-"th": [
-"sach"
-],
-"ab": "I",
-"kb": "Zuhören",
-"diff": {
-"an": true,
-"basis": "nachdem die Lehrkraft das Handzeichen dazu gezeigt hat",
-"erw": "ohne Handzeichen und mit geschlossenen Augen beim Zuhören"
-}
-},
-{
-"teile": {
-"subj": "Die Schülerinnen und Schüler",
-"bed": "beim Turnen nach einer Ansage",
-"mass": "genau",
-"inhalt": "auf die kleinen Wörter",
-"op": "achten"
-},
-"th": [
-"selbst"
-],
-"ab": "II",
-"kb": "Zuhören",
-"diff": {
-"an": true,
-"basis": "bei einer Ansage mit einem Lagewort",
-"erw": "bei drei Ansagen hintereinander"
-}
-},
-{
-"teile": {
-"subj": "Die Schülerinnen und Schüler",
-"bed": "mit den Bildkarten am Gerät",
-"mass": "verständlich",
-"inhalt": "dem Partnerkind eine Lage",
-"op": "ansagen"
-},
-"th": [
-"sach",
-"sozial"
-],
-"ab": "II",
-"kb": "Sprechen",
-"diff": {
-"an": true,
-"basis": "mit einer gezogenen Karte und einem Satz wie „Setz dich neben die Bank.“",
-"erw": "mit drei Karten, die es sich merkt und in einem Zug ansagt"
-}
-},
-{
-"teile": {
-"subj": "Die Schülerinnen und Schüler",
-"bed": "bei einer unmöglichen Ansage",
-"mass": "mit eigenen Worten",
-"inhalt": "das falsche kleine Wort",
-"op": "berichtigen"
-},
-"th": [
-"sach",
-"methode"
-],
-"ab": "III",
-"kb": "Sprechen",
-"diff": {
-"an": true,
-"basis": "durch Rufen von „Halt!“ und Vormachen, wie es geht",
-"erw": "mit einem neuen, möglichen Satz und einer Begründung"
-}
-}
-],
-"phasen": [
-{
-"phase": "Aktivierungsphase: Auf der Bank oder hinter der Bank?",
-"min": 8,
-"soz": [
-"kl"
-],
-"ort": "Sitzkreis",
-"methoden": [
-"Rollenspiel",
-"Unterrichtsgespräch"
-],
-"tz": [
-2
-],
-"lehrer": "Stellt eine Bank in die Kreismitte. Zu einem Kind: „Setz dich auf die Bank.“ Dann: „Jetzt hinter die Bank.“\nFragt: „Was habe ich anders gesagt?“\nHolt fünf weitere Kinder und sagt je ein Wort an: unter, neben, vor, über, zwischen (Bank und Kasten).\nZeigt zu jedem Wort die Bildkarte und erfindet mit der Klasse ein Handzeichen.",
-"kinder": "Ein Kind setzt sich, steht auf und geht hinter die Bank.\nRufen: „Ein Wort! Hinter!“\nPrüfen an jedem Kind: „Ja, das ist unter.“\nMachen alle das Handzeichen mit.",
-"medien": [
-{
-"typ": "frei",
-"name": "1 Langbank, 1 kleiner Kasten, Sandsäckchen"
-},
-{
-"typ": "karten",
-"ref": "k1",
-"name": "Lagekarten für die Stationen"
-},
-{
-"typ": "karten",
-"ref": "k2",
-"name": "Große Lagekarten für den Kreis"
-}
-],
-"kommentar": "Zwei fast gleiche Sätze zeigen die Einsicht sofort: Ein einziges Wort ändert den Platz.",
-"kommentarAp": "Das Vormachen durch Kinder macht neugierig. Wer die Wörter noch nicht kennt, liest die Lage am Körper der anderen ab."
-},
-{
-"phase": "Erarbeitung: Mein Reifen und ich",
-"min": 7,
-"soz": [
-"kl"
-],
-"ort": "im Schulhaus",
-"methoden": [
-"Lernspiel",
-"Vormachen"
-],
-"tz": [
-1
-],
-"lehrer": "Legt für jedes Kind einen Reifen aus, an jedem klebt zur Lehrkraft hin ein Klebestreifen: „Da ist vorne.“\nSagt an und zeigt das Handzeichen: „Stell dich in den Reifen.“ „Stell dich neben den Reifen.“ „Vor.“ „Hinter.“ „Halte den Reifen über deinen Kopf.“\nLässt jedes Wort im Chor wiederholen.\nLässt ab der zweiten Runde das Zeichen weg.",
-"kinder": "Alle bewegen sich gleichzeitig und sprechen dabei: „Ich stehe neben dem Reifen.“\nSchauen kurz nach rechts und links und verbessern sich selbst.",
-"medien": [
-{
-"typ": "frei",
-"name": "24 Reifen"
-},
-{
-"typ": "karten",
-"ref": "k1",
-"name": "Lagekarten für die Stationen"
-}
-],
-"kommentar": "Alle handeln gleichzeitig, niemand wartet. Die Lehrkraft sieht auf einen Blick, welches Wort noch wackelt.",
-"kommentarAp": "Das Spiel hat ein festes Ritual: hören, tun, sprechen. Das gibt Sicherheit in der Halle.",
-"auftrag": [
-"7 Minuten",
-"Höre den Satz bis zum Ende, dann bewege dich.",
-"Jedes Kind mit seinem Reifen",
-"Handzeichen, Nachbarkinder",
-"Fertig nach allen fünf Wörtern in zwei Runden",
-"Die Lehrkraft schaut, alle sprechen den Satz.",
-"Spiel „Mein Reifen“"
-],
-"teile": [
-{
-"n": "Basis",
-"t": "Schaut auf das Handzeichen und bewegt sich mit der Gruppe."
-},
-{
-"n": "Erweitert",
-"t": "Schließt die Augen, hört nur und bewegt sich dann."
-}
-]
-},
-{
-"phase": "Übung: Du sagst, ich turne",
-"min": 11,
-"soz": [
-"pa",
-"ga"
-],
-"ort": "an Stationen",
-"methoden": [
-"Lernspiel",
-"Rollenspiel"
-],
-"tz": [
-2,
-3
-],
-"lehrer": "Macht mit einem Kind vor: Karte ziehen, Satz sagen, das Kind turnt, Daumen hoch.\nTeilt 6 Stationen mit je zwei Paaren ein. Jedes Paar hat die linke oder rechte Hälfte der Bank oder des Kastens. Ein Klebestreifen zeigt für alle, wo vorne ist.\n„Nach drei Karten tauscht ihr.“\nGeht herum und fragt Turnende: „Wo bist du jetzt?“",
-"kinder": "Ansagekind zieht eine Karte und sagt zum Beispiel: „Leg dein Säckchen unter die Bank.“\nTurnkind handelt und antwortet: „Es liegt unter der Bank.“\nAnsagekind vergleicht mit dem Bild.\nNach drei Karten Rollentausch.",
-"medien": [
-{
-"typ": "frei",
-"name": "3 Langbänke, 3 kleine Kästen, 12 Reifen, 12 Sandsäckchen, Klebeband"
-},
-{
-"typ": "karten",
-"ref": "k1",
-"name": "Lagekarten für die Stationen"
-},
-{
-"typ": "werkz",
-"ref": "timer",
-"name": "Timer"
-}
-],
-"kommentar": "Ansagen und Ausführen wechseln sich ab. Die Bildkarte entlastet das Gedächtnis und macht die Prüfung möglich.",
-"kommentarAp": "In der Ansagerolle erlebt jedes Kind, dass die anderen auf sein Wort hören. Das stärkt auch leise Kinder.",
-"auftrag": [
-"11 Minuten",
-"Sage mit der Karte an, wohin dein Partnerkind turnen oder das Säckchen legen soll.",
-"Zu zweit an eurer Seite der Station",
-"Bildkarten, Handzeichen",
-"Fertig, wenn jedes Kind zweimal angesagt hat.",
-"Ansagekind vergleicht Körper und Bild.",
-"Spiel „Du sagst, ich turne“"
-],
-"teile": [
-{
-"n": "Basis",
-"t": "Zieht eine Karte und sagt einen Satz mit einem Lagewort."
-},
-{
-"n": "Erweitert",
-"t": "Zieht drei Karten, merkt sie sich, dreht sie um und sagt alles auf einmal. Danach gemeinsam prüfen."
-}
-]
-},
-{
-"phase": "Anwendung: Unser Weg",
-"min": 11,
-"soz": [
-"ga"
-],
-"ort": "an Stationen",
-"methoden": [
-"Lernwerkstatt",
-"Präsentation"
-],
-"tz": [
-2,
-3
-],
-"lehrer": "„Jedes Paar erfindet einen Weg mit drei Schritten. Legt die drei Karten in eine Reihe.“\nGibt 4 Minuten zum Erfinden und Ausprobieren.\nGibt dann das Zeichen: „Führt das andere Paar an eurer Station.“\nHört zu und fragt nach: „Vor oder hinter?“",
-"kinder": "Paare wählen drei Karten, legen sie von links nach rechts und turnen ihren Weg.\nSagen dem anderen Paar Schritt für Schritt an, zum Beispiel: „Zuerst über die Bank steigen.“\nDas andere Paar turnt und sagt am Ende: „Angekommen!“\nWechsel.",
-"medien": [
-{
-"typ": "frei",
-"name": "Stationen wie vorher"
-},
-{
-"typ": "karten",
-"ref": "k1",
-"name": "Lagekarten für die Stationen"
-},
-{
-"typ": "werkz",
-"ref": "timer",
-"name": "Timer"
-}
-],
-"kommentar": "Der eigene Weg ist das Ergebnis der Stunde. Er verlangt, drei Lagen zu planen und in der richtigen Folge anzusagen.",
-"kommentarAp": "Zwei Paare werden Partner. Beide dürfen einmal führen, Fehler werden gemeinsam am Gerät geklärt.",
-"auftrag": [
-"11 Minuten",
-"Erfindet einen Weg mit drei Schritten und führt ein anderes Paar.",
-"Zu zweit, dann mit dem zweiten Paar",
-"Die drei gelegten Karten",
-"Fertig, wenn beide Paare beide Wege geturnt haben.",
-"Das Paar vergleicht mit seinen Karten.",
-"„Unser Weg“"
-],
-"teile": [
-{
-"n": "Basis",
-"t": "Wählt drei Karten und sagt jeden Schritt einzeln an."
-},
-{
-"n": "Erweitert",
-"t": "Sagt zwei Schritte in einem Satz an und baut „zwischen“ ein."
-}
-]
-},
-{
-"phase": "Reflexion: Quatsch-Ansagen",
-"min": 8,
-"soz": [
-"kl"
-],
-"ort": "Halbkreis",
-"methoden": [
-"Kreisgespräch",
-"Daumenprobe"
-],
-"tz": [
-4
-],
-"lehrer": "Sagt mit ernster Miene Quatsch: „Stell dein Bein unter den Boden.“ „Setz dich zwischen die Bank.“ „Leg das Säckchen auf die Decke der Halle.“\nFragt: „Was stimmt nicht? Wie muss es heißen?“\nFragt: „Welches kleine Wort war heute für dich schwer?“\nDaumenprobe: „Ich höre genau hin.“",
-"kinder": "Rufen „Halt!“ und erklären: „Zwischen braucht zwei Sachen. Zwischen die Bank und den Kasten.“\nMachen die verbesserte Ansage vor.\nNennen ihr schweres Wort und zeigen mit dem Daumen.",
-"medien": [
-{
-"typ": "frei",
-"name": "Bank, Kasten, Sandsäckchen"
-}
-],
-"kommentar": "Am Unsinn wird die Bedeutung bewusst: Die Kinder begründen, warum ein Wort nicht passt, ohne Grammatikbegriffe.",
-"kommentarAp": "Das Lachen über die Fehler der Lehrkraft entlastet. Berichtigt wird nicht ein Kind, sondern die erwachsene Person."
-}
-],
-"material": "Turnhalle oder Bewegungsraum: 3 Langbänke, 3 kleine Kästen, 36 Reifen (24 für die Kinder, 12 für die Stationen; die Stationsreifen erst nach Phase 2 umlegen), 12 Sandsäckchen",
-"notizen": "Didaktischer Schwerpunkt\n– Ein kleines Wort entscheidet, wo man landet. Darum genau hören und genau sagen.\n– Kein Fachbegriff, keine Fälle. Die Kinder sprechen die Sätze so, wie die Lehrkraft sie richtig vorspricht.\n– Bei falscher Form („neben der Bank setzen“) den Satz beiläufig richtig wiederholen.\nDifferenzierung\n– Basis: ein Lagewort, Bildkarte und Handzeichen.\n– Erweitert: drei Ansagen merken, „zwischen“ verwenden, ohne Zeichen hören.\nSicherheit\n– Hallenschuhe, kein Schmuck. Nur auf Bank und niedrigen Kasten setzen oder darübersteigen, nichts überspringen.\n– „Unter“ heißt Säckchen, Hand oder Fuß darunter, nicht durchkriechen.\n– Freeze-Zeichen: Pfiff bedeutet stehen bleiben.\nWenn die Zeit knapp wird\n– „Unser Weg“ nur mit zwei Schritten.\nPlan B ohne Halle\n– Im Klassenraum mit Stuhl und Säckchen, sonst gleich.",
-"sachanalyse": "Wörter, die ihre Form nicht verändern\n– Präpositionen gehören mit Adverbien, Konjunktionen und Fragewörtern zu den Wörtern, die ihre Form nicht verändern [[gsg 125]]\n– Präpositionen stehen immer mit einem anderen Wort und sagen, wie Menschen oder Dinge zueinander stehen [[gsg 62–65]]\nOrt und Richtung\n– Auf, unter, über, vor, hinter und neben können Ort oder Richtung angeben [[gsg 62–65]]\n– Bei diesen Wörtern unterscheidet man die Lage (Wo?) von der Richtung (Wohin?) [[gsg 62–65]]\n– Auch Adverbien des Ortes wie oben, unten oder hinten nennen einen Ort, ein Ziel oder die Herkunft [[gsg 67]]\n– Adverbien stehen oft beim Verb, etwa bei links abbiegen [[gsg 67]]",
-"lernvoraussetzungen": "Die Kinder verstehen die meisten Lagewörter im Alltag, verwenden sie aber unterschiedlich sicher, besonders Kinder mit wenig Deutsch. Lesen ist nicht nötig. Regeln in der Halle und das Stoppzeichen sind bekannt.",
-"lv": {
-"vw": [
-{
-"t": "Ansagen bis zum Ende anhören",
-"kb": "selbst",
-"tz": [
-1,
-2
-]
-},
-{
-"t": "die Lagen am eigenen Körper zeigen",
-"kb": "sach",
-"tz": [
-1,
-3
-]
-},
-{
-"t": "zu zweit abwechselnd eine Rolle übernehmen",
-"kb": "selbst",
-"tz": [
-3
-]
-}
-],
-"vst": [
-{
-"t": "Vor und hinter werden vertauscht."
-},
-{
-"t": "Man kann raten, was gemeint ist, ohne auf das kleine Wort zu hören."
-},
-{
-"t": "Zwischen geht auch mit nur einer Sache."
-}
-],
-"kons": [
-{
-"t": "Basiskinder ziehen nur eine Karte und dürfen Handzeichen nutzen",
-"art": "diff"
-},
-{
-"t": "Sichere sagen drei Schritte aus dem Gedächtnis an",
-"art": "diff"
-},
-{
-"t": "Jedes Lagewort mit Bild und Handzeichen einführen, Satzmuster vorsprechen",
-"art": "sprache"
-},
-{
-"t": "Halle vorbereiten, Stationen vorher markieren",
-"art": "orga"
-}
-],
-"er": [],
-"erT": ""
-},
-"vorher": [
-{
-"t": "Turnhalle oder Bewegungsraum für die Stunde sichern.",
-"tage": 3
-},
-{
-"t": "Lagekarten 6-mal drucken und schneiden (je Station ein Satz).",
-"tage": 1
-},
-{
-"t": "Bänke und Kästen an 6 Plätzen mit Abstand aufstellen, Klebestreifen für vorne an Reifen, Bänken und Kästen anbringen.",
-"tage": 0
-}
-],
-"karten": [
-{
-"id": "k1",
-"name": "Lagekarten für die Stationen",
-"art": "karten",
-"gr": "mittel",
-"stufe": "",
-"saetze": 6,
-"liste": [
-{
-"v": "auf",
-"r": "",
-"bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 200' width='300' height='200'><rect x='55' y='88' width='190' height='30' fill='white' stroke='black' stroke-width='6'/><path d='M72 118V168M228 118V168' stroke='black' stroke-width='9'/><path d='M20 170H280' stroke='black' stroke-width='3'/><circle cx='150' cy='62' r='24' fill='red' stroke='black' stroke-width='3'/></svg>"
-},
-{
-"v": "unter",
-"r": "",
-"bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 200' width='300' height='200'><rect x='55' y='88' width='190' height='30' fill='white' stroke='black' stroke-width='6'/><path d='M72 118V168M228 118V168' stroke='black' stroke-width='9'/><path d='M20 170H280' stroke='black' stroke-width='3'/><circle cx='150' cy='143' r='24' fill='red' stroke='black' stroke-width='3'/></svg>"
-},
-{
-"v": "neben",
-"r": "",
-"bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 200' width='300' height='200'><rect x='55' y='88' width='190' height='30' fill='white' stroke='black' stroke-width='6'/><path d='M72 118V168M228 118V168' stroke='black' stroke-width='9'/><path d='M20 170H280' stroke='black' stroke-width='3'/><circle cx='32' cy='143' r='22' fill='red' stroke='black' stroke-width='3'/></svg>"
-},
-{
-"v": "vor",
-"r": "",
-"bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 200' width='300' height='200'><rect x='55' y='88' width='190' height='30' fill='white' stroke='black' stroke-width='6'/><path d='M72 118V168M228 118V168' stroke='black' stroke-width='9'/><path d='M20 170H280' stroke='black' stroke-width='3'/><circle cx='150' cy='160' r='32' fill='red' stroke='black' stroke-width='3'/></svg>"
-},
-{
-"v": "hinter",
-"r": "",
-"bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 200' width='300' height='200'><circle cx='150' cy='82' r='26' fill='red' stroke='black' stroke-width='3'/><rect x='55' y='88' width='190' height='30' fill='white' stroke='black' stroke-width='6'/><path d='M72 118V168M228 118V168' stroke='black' stroke-width='9'/><path d='M20 170H280' stroke='black' stroke-width='3'/></svg>"
-},
-{
-"v": "über",
-"r": "",
-"bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 200' width='300' height='200'><rect x='55' y='88' width='190' height='30' fill='white' stroke='black' stroke-width='6'/><path d='M72 118V168M228 118V168' stroke='black' stroke-width='9'/><path d='M20 170H280' stroke='black' stroke-width='3'/><circle cx='150' cy='30' r='24' fill='red' stroke='black' stroke-width='3'/></svg>"
-},
-{
-"v": "zwischen",
-"r": "",
-"bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 200' width='300' height='200'><ellipse cx='60' cy='140' rx='50' ry='22' fill='none' stroke='black' stroke-width='8'/><ellipse cx='240' cy='140' rx='50' ry='22' fill='none' stroke='black' stroke-width='8'/><circle cx='150' cy='140' r='24' fill='red' stroke='black' stroke-width='3'/></svg>"
-}
-]
-},
-{
-"id": "k2",
-"name": "Große Lagekarten für den Kreis",
-"art": "karten",
-"gr": "gross",
-"stufe": "",
-"saetze": 1,
-"liste": [
-{
-"v": "auf",
-"r": "",
-"bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 200' width='300' height='200'><rect x='55' y='88' width='190' height='30' fill='white' stroke='black' stroke-width='6'/><path d='M72 118V168M228 118V168' stroke='black' stroke-width='9'/><path d='M20 170H280' stroke='black' stroke-width='3'/><circle cx='150' cy='62' r='24' fill='red' stroke='black' stroke-width='3'/></svg>"
-},
-{
-"v": "unter",
-"r": "",
-"bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 200' width='300' height='200'><rect x='55' y='88' width='190' height='30' fill='white' stroke='black' stroke-width='6'/><path d='M72 118V168M228 118V168' stroke='black' stroke-width='9'/><path d='M20 170H280' stroke='black' stroke-width='3'/><circle cx='150' cy='143' r='24' fill='red' stroke='black' stroke-width='3'/></svg>"
-},
-{
-"v": "neben",
-"r": "",
-"bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 200' width='300' height='200'><rect x='55' y='88' width='190' height='30' fill='white' stroke='black' stroke-width='6'/><path d='M72 118V168M228 118V168' stroke='black' stroke-width='9'/><path d='M20 170H280' stroke='black' stroke-width='3'/><circle cx='32' cy='143' r='22' fill='red' stroke='black' stroke-width='3'/></svg>"
-},
-{
-"v": "vor",
-"r": "",
-"bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 200' width='300' height='200'><rect x='55' y='88' width='190' height='30' fill='white' stroke='black' stroke-width='6'/><path d='M72 118V168M228 118V168' stroke='black' stroke-width='9'/><path d='M20 170H280' stroke='black' stroke-width='3'/><circle cx='150' cy='160' r='32' fill='red' stroke='black' stroke-width='3'/></svg>"
-},
-{
-"v": "hinter",
-"r": "",
-"bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 200' width='300' height='200'><circle cx='150' cy='82' r='26' fill='red' stroke='black' stroke-width='3'/><rect x='55' y='88' width='190' height='30' fill='white' stroke='black' stroke-width='6'/><path d='M72 118V168M228 118V168' stroke='black' stroke-width='9'/><path d='M20 170H280' stroke='black' stroke-width='3'/></svg>"
-},
-{
-"v": "über",
-"r": "",
-"bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 200' width='300' height='200'><rect x='55' y='88' width='190' height='30' fill='white' stroke='black' stroke-width='6'/><path d='M72 118V168M228 118V168' stroke='black' stroke-width='9'/><path d='M20 170H280' stroke='black' stroke-width='3'/><circle cx='150' cy='30' r='24' fill='red' stroke='black' stroke-width='3'/></svg>"
-},
-{
-"v": "zwischen",
-"r": "",
-"bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 200' width='300' height='200'><ellipse cx='60' cy='140' rx='50' ry='22' fill='none' stroke='black' stroke-width='8'/><ellipse cx='240' cy='140' rx='50' ry='22' fill='none' stroke='black' stroke-width='8'/><circle cx='150' cy='140' r='24' fill='red' stroke='black' stroke-width='3'/></svg>"
-}
-]
-}
-],
-"ziele": [
-"Die Schülerinnen und Schüler können am eigenen Reifen richtig die Ansagen mit „in“, „neben“, „vor“, „hinter“ und „über“ ausführen.",
-"Die Schülerinnen und Schüler können beim Turnen nach einer Ansage genau auf die kleinen Wörter achten.",
-"Die Schülerinnen und Schüler können mit den Bildkarten am Gerät verständlich dem Partnerkind eine Lage ansagen.",
-"Die Schülerinnen und Schüler können bei einer unmöglichen Ansage mit eigenen Worten das falsche kleine Wort berichtigen."
-]
-},
-"blaetter": []
+ "thema": "deutsch/kleine-wortarten",
+ "titel": "Unter, über, hinter: Du sagst, wohin ich turne",
+ "kurz": "In der Halle hören die Kinder auf kleine Lagewörter, sagen einander an, wohin es geht, und führen ein Paar über ihren eigenen Weg.",
+ "klasse": "1",
+ "dauer": 45,
+ "funktion": "Einführung",
+ "plan": {
+  "grobziel": "Lagewörter genau anhören und die gehörte Ansage in Bewegung umsetzen",
+  "grobMeta": {
+   "th": [
+    "sach"
+   ],
+   "kb": "Zuhören",
+   "quelle": {
+    "id": "th26-d-6",
+    "t": "jemanden verstehen, der etwas mündlich beschreibt oder erzählt"
+   }
+  },
+  "grobziel2": "Einem Partnerkind Lagen und Wege mit dem passenden kleinen Wort verständlich beschreiben",
+  "grobMeta2": {
+   "th": [
+    "sach",
+    "sozial"
+   ],
+   "kb": "Sprechen",
+   "quelle": {
+    "id": "th26-d-2",
+    "t": "einfache Sachverhalte beschreiben"
+   }
+  },
+  "kinderziel": "Heute sage ich ganz genau, wohin du turnen sollst.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "am eigenen Reifen",
+     "mass": "richtig",
+     "inhalt": "die Ansagen mit „in“, „neben“, „vor“, „hinter“ und „über“",
+     "op": "ausführen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "kb": "Zuhören",
+    "diff": {
+     "an": true,
+     "basis": "nachdem die Lehrkraft das Handzeichen dazu gezeigt hat",
+     "erw": "ohne Handzeichen und mit geschlossenen Augen beim Zuhören"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Turnen nach einer Ansage",
+     "mass": "genau",
+     "inhalt": "auf die kleinen Wörter",
+     "op": "achten"
+    },
+    "th": [
+     "selbst"
+    ],
+    "ab": "II",
+    "kb": "Zuhören",
+    "diff": {
+     "an": true,
+     "basis": "bei einer Ansage mit einem Lagewort",
+     "erw": "bei drei Ansagen hintereinander"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit den Bildkarten am Gerät",
+     "mass": "verständlich",
+     "inhalt": "dem Partnerkind eine Lage",
+     "op": "ansagen"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "II",
+    "kb": "Sprechen",
+    "diff": {
+     "an": true,
+     "basis": "mit einer gezogenen Karte und einem Satz wie „Setz dich neben die Bank.“",
+     "erw": "mit drei Karten, die es sich merkt und in einem Zug ansagt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "bei einer unmöglichen Ansage",
+     "mass": "mit eigenen Worten",
+     "inhalt": "das falsche kleine Wort",
+     "op": "berichtigen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "III",
+    "kb": "Sprechen",
+    "diff": {
+     "an": true,
+     "basis": "durch Rufen von „Halt!“ und Vormachen, wie es geht",
+     "erw": "mit einem neuen, möglichen Satz und einer Begründung"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Aktivierungsphase: Auf der Bank oder hinter der Bank?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Rollenspiel",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Stellt Bank und kleinen Kasten in die Kreismitte, klebt einen Streifen zur eigenen Seite: „Da ist vorne.“\nZu einem Kind: „Setz dich auf die Bank.“ Dann: „Jetzt hinter die Bank.“ Fragt: „Was habe ich anders gesagt?“\nHolt fünf weitere Kinder und sagt je eine Ansage mit: unter, neben, vor, über, zwischen (Sätze auf Karte „Sätze für den Kreis“).\nZeigt zu jedem Wort, auch zu in und auf, die große Bildkarte und erfindet mit der Klasse ein Handzeichen.",
+    "kinder": "Ein Kind setzt sich auf die Bank, steht auf und geht hinter die Bank.\nRufen: „Ein Wort! Hinter!“\nPrüfen an jedem Kind: „Ja, das Säckchen ist unter der Bank.“\nMachen alle das Handzeichen mit.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 Langbank, 1 kleiner Kasten, Sandsäckchen, Klebeband"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Große Lagekarten für den Kreis"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Sätze für den Kreis"
+     }
+    ],
+    "kommentar": "Zwei fast gleiche Sätze zeigen die Einsicht sofort: Ein einziges Wort ändert den Platz.",
+    "kommentarAp": "Das Vormachen durch Kinder macht neugierig. Wer die Wörter noch nicht kennt, liest die Lage am Körper der anderen ab."
+   },
+   {
+    "phase": "Erarbeitung: Mein Reifen und ich",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "im Schulhaus",
+    "methoden": [
+     "Lernspiel",
+     "Vormachen"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Legt für jedes Kind einen Reifen aus, an jedem klebt zur Lehrkraft hin ein Klebestreifen: „Da ist vorne.“\nSagt an und zeigt das Handzeichen: „Stell dich in den Reifen.“ „Stell dich neben den Reifen.“ „Vor den Reifen.“ „Hinter den Reifen.“ „Halte den Reifen über deinen Kopf.“\nLässt jedes Wort im Chor wiederholen.\nLässt ab der zweiten Runde das Zeichen weg.",
+    "kinder": "Alle bewegen sich gleichzeitig und sprechen dabei: „Ich stehe neben dem Reifen.“\nSchauen kurz nach rechts und links und verbessern sich selbst.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "24 Reifen, Klebeband"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Sätze für den Kreis"
+     }
+    ],
+    "kommentar": "Alle handeln gleichzeitig, niemand wartet. Die Lehrkraft sieht auf einen Blick, welches Wort noch wackelt.",
+    "kommentarAp": "Das Spiel hat ein festes Ritual: hören, tun, sprechen. Das gibt Sicherheit in der Halle.",
+    "auftrag": [
+     "7 Minuten",
+     "Höre den Satz bis zum Ende, dann bewege dich.",
+     "Jedes Kind mit seinem Reifen",
+     "Handzeichen, Nachbarkinder",
+     "Fertig nach allen fünf Wörtern in zwei Runden",
+     "Die Lehrkraft schaut, alle sprechen den Satz.",
+     "Spiel „Mein Reifen“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Schaut auf das Handzeichen und bewegt sich mit der Gruppe."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Schließt die Augen, hört nur und bewegt sich dann."
+     }
+    ]
+   },
+   {
+    "phase": "Übung: Du sagst, ich turne",
+    "min": 11,
+    "soz": [
+     "pa",
+     "ga"
+    ],
+    "ort": "an Stationen",
+    "methoden": [
+     "Lernspiel",
+     "Rollenspiel"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Macht mit einem Kind vor: Karte ziehen, Satz sagen, das Kind turnt, Daumen hoch.\nTeilt 6 Stationen mit je zwei Paaren ein. Jede Station hat eine Bank oder einen Kasten und zwei Reifen. Jedes Paar hat eine Hälfte und einen eigenen Kartensatz. Ein Klebestreifen zeigt für alle, wo vorne ist.\n„Nach drei Karten tauscht ihr.“\nGeht herum und fragt Turnende: „Wo bist du jetzt?“",
+    "kinder": "Ansagekind zieht eine Karte und sagt zum Beispiel: „Leg dein Säckchen unter die Bank.“\nTurnkind handelt und antwortet: „Es liegt unter der Bank.“\nAnsagekind vergleicht mit dem Bild.\nNach drei Karten Rollentausch.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "3 Langbänke, 3 kleine Kästen, 12 Reifen, 12 Sandsäckchen, Klebeband"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Lagekarten für die Paare"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Ansagen und Ausführen wechseln sich ab. Die Bildkarte entlastet das Gedächtnis und macht die Prüfung möglich.",
+    "kommentarAp": "In der Ansagerolle erlebt jedes Kind, dass die anderen auf sein Wort hören. Das stärkt auch leise Kinder.",
+    "auftrag": [
+     "11 Minuten",
+     "Sage mit der Karte an, wohin dein Partnerkind turnen oder das Säckchen legen soll.",
+     "Zu zweit an eurer Seite der Station",
+     "Bildkarten, Handzeichen",
+     "Fertig, wenn jedes Kind zweimal angesagt hat.",
+     "Ansagekind vergleicht Körper und Bild.",
+     "Spiel „Du sagst, ich turne“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Zieht eine Karte und sagt einen Satz mit einem Lagewort."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Zieht drei Karten, merkt sie sich, dreht sie um und sagt alles auf einmal. Danach gemeinsam prüfen."
+     }
+    ]
+   },
+   {
+    "phase": "Anwendung: Unser Weg",
+    "min": 11,
+    "soz": [
+     "ga"
+    ],
+    "ort": "an Stationen",
+    "methoden": [
+     "Lernwerkstatt",
+     "Präsentation"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "„Jedes Paar erfindet einen Weg mit drei Schritten. Legt die drei Karten in eine Reihe.“\nGibt 4 Minuten zum Erfinden und Ausprobieren.\nGibt dann das Zeichen: „Führt das andere Paar an eurer Station.“\nHört zu und fragt nach: „Vor oder hinter?“",
+    "kinder": "Paare wählen drei Karten, legen sie von links nach rechts und turnen ihren Weg.\nSagen dem anderen Paar Schritt für Schritt an, zum Beispiel: „Zuerst über die Bank steigen.“\nDas andere Paar turnt und sagt am Ende: „Angekommen!“\nWechsel.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Stationen wie vorher"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Lagekarten für die Paare"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Der eigene Weg ist das Ergebnis der Stunde. Er verlangt, drei Lagen zu planen und in der richtigen Folge anzusagen.",
+    "kommentarAp": "Zwei Paare werden Partner. Beide dürfen einmal führen, Fehler werden gemeinsam am Gerät geklärt.",
+    "auftrag": [
+     "11 Minuten",
+     "Erfindet einen Weg mit drei Schritten und führt ein anderes Paar.",
+     "Zu zweit, dann mit dem zweiten Paar",
+     "Die drei gelegten Karten",
+     "Fertig, wenn beide Paare beide Wege geturnt haben.",
+     "Das Paar vergleicht mit seinen Karten.",
+     "„Unser Weg“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Wählt drei Karten und sagt jeden Schritt einzeln an."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Sagt zwei Schritte in einem Satz an und baut „zwischen“ ein."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Quatsch-Ansagen",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Sagt mit ernster Miene Quatsch und turnt selbst: „Setz dich zwischen die Bank.“ „Setz dich in die Bank.“ „Halte das Säckchen in deinen Kopf.“\nFragt jedes Mal: „Was stimmt nicht? Wie muss es heißen?“\nFragt: „Welches kleine Wort war heute für dich schwer?“\nDaumenprobe: „Ich höre genau hin.“",
+    "kinder": "Rufen „Halt!“ und erklären: „Zwischen braucht zwei Sachen. Zwischen die Bank und den Kasten.“ oder „Nicht in, auf die Bank!“\nMachen die verbesserte Ansage vor.\nNennen ihr schweres Wort und zeigen mit dem Daumen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Bank, Kasten, Sandsäckchen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Quatsch-Ansagen"
+     }
+    ],
+    "kommentar": "Am Unsinn wird die Bedeutung bewusst: Die Kinder begründen, warum ein Wort nicht passt, ohne Grammatikbegriffe.",
+    "kommentarAp": "Das Lachen über die Fehler der Lehrkraft entlastet. Berichtigt wird nicht ein Kind, sondern die erwachsene Person."
+   }
+  ],
+  "material": "3 Langbänke, 3 kleine Kästen\n24 Reifen (für jedes Kind einer, danach je Station 2 davon)\n12 Sandsäckchen, Klebeband\nPfeife, Timer",
+  "notizen": "Plan B\n– Ohne Halle: im Klassenraum mit Stuhl, Säckchen und freiem Platz, sonst gleich.\n– Zeit knapp: „Unser Weg“ nur mit zwei Schritten.\nSicherheit\n– Hallenschuhe, kein Schmuck. Auf Bank und niedrigen Kasten nur setzen oder darübersteigen, nichts überspringen, nicht stehen und springen.\n– „Unter“ heißt Säckchen, Hand oder Fuß darunter, nicht durchkriechen.\n– Pfiff bedeutet stehen bleiben.\nOrganisation\n– Die Stationsreifen erst nach der zweiten Phase umlegen.\n– Bei falscher Form („neben der Bank setzen“) den Satz beiläufig richtig wiederholen.",
+  "sachanalyse": "Wörter, die ihre Form nicht verändern\n– Präpositionen gehören mit Adverbien, Konjunktionen und Fragewörtern zu den Wörtern, die ihre Form nicht verändern [[gsg 125]]\n– Präpositionen stehen immer mit einem anderen Wort und sagen, wie Menschen oder Dinge zueinander stehen [[gsg 62–65]]\nOrt und Richtung\n– Auf, unter, über, vor, hinter und neben können Ort oder Richtung angeben [[gsg 62–65]]\n– Bei diesen Wörtern unterscheidet man die Lage (Wo?) von der Richtung (Wohin?) [[gsg 62–65]]\n– Auch Adverbien des Ortes wie oben, unten oder hinten nennen einen Ort, ein Ziel oder die Herkunft [[gsg 67]]\n– Adverbien stehen oft beim Verb, etwa bei links abbiegen [[gsg 67]]",
+  "lernvoraussetzungen": "Die Kinder verstehen die meisten Lagewörter im Alltag, verwenden sie aber unterschiedlich sicher, besonders Kinder mit wenig Deutsch. Lesen ist nicht nötig. Regeln in der Halle und das Stoppzeichen sind bekannt.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Ansagen bis zum Ende anhören",
+     "kb": "selbst",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "die Lagen am eigenen Körper zeigen",
+     "kb": "sach",
+     "tz": [
+      1,
+      3
+     ]
+    },
+    {
+     "t": "zu zweit abwechselnd eine Rolle übernehmen",
+     "kb": "selbst",
+     "tz": [
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Vor und hinter werden vertauscht."
+    },
+    {
+     "t": "Man kann raten, was gemeint ist, ohne auf das kleine Wort zu hören."
+    },
+    {
+     "t": "Zwischen geht auch mit nur einer Sache."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Basiskinder ziehen nur eine Karte und dürfen Handzeichen nutzen",
+     "art": "diff"
+    },
+    {
+     "t": "Sichere sagen drei Schritte aus dem Gedächtnis an",
+     "art": "diff"
+    },
+    {
+     "t": "Jedes Lagewort mit Bild und Handzeichen einführen, Satzmuster vorsprechen",
+     "art": "sprache"
+    },
+    {
+     "t": "Halle vorbereiten, Stationen vorher markieren",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Turnhalle oder Bewegungsraum für die Stunde sichern",
+    "tage": 3
+   },
+   {
+    "t": "Lagekarten 12-mal drucken und schneiden (je Paar ein Satz), große Karten einmal",
+    "tage": 1
+   },
+   {
+    "t": "Bänke und Kästen an 6 Plätzen mit Abstand aufstellen, Klebestreifen für vorne anbringen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Lagekarten für die Stationen",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 12,
+    "liste": [
+     {
+      "v": "auf",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 200' width='300' height='200'><rect x='55' y='88' width='190' height='30' fill='white' stroke='black' stroke-width='6'/><path d='M72 118V168M228 118V168' stroke='black' stroke-width='9'/><path d='M20 170H280' stroke='black' stroke-width='3'/><circle cx='150' cy='62' r='24' fill='red' stroke='black' stroke-width='3'/></svg>"
+     },
+     {
+      "v": "in",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='20 40 260 140'><path d='M60 60V165H240V60' fill='none' stroke='black' stroke-width='8'/><circle cx='150' cy='136' r='24' fill='red' stroke='black' stroke-width='3'/></svg>"
+     },
+     {
+      "v": "unter",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 200' width='300' height='200'><rect x='55' y='88' width='190' height='30' fill='white' stroke='black' stroke-width='6'/><path d='M72 118V168M228 118V168' stroke='black' stroke-width='9'/><path d='M20 170H280' stroke='black' stroke-width='3'/><circle cx='150' cy='143' r='24' fill='red' stroke='black' stroke-width='3'/></svg>"
+     },
+     {
+      "v": "neben",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 200' width='300' height='200'><rect x='55' y='88' width='190' height='30' fill='white' stroke='black' stroke-width='6'/><path d='M72 118V168M228 118V168' stroke='black' stroke-width='9'/><path d='M20 170H280' stroke='black' stroke-width='3'/><circle cx='32' cy='143' r='22' fill='red' stroke='black' stroke-width='3'/></svg>"
+     },
+     {
+      "v": "vor",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 200' width='300' height='200'><rect x='55' y='88' width='190' height='30' fill='white' stroke='black' stroke-width='6'/><path d='M72 118V168M228 118V168' stroke='black' stroke-width='9'/><path d='M20 170H280' stroke='black' stroke-width='3'/><circle cx='150' cy='160' r='32' fill='red' stroke='black' stroke-width='3'/></svg>"
+     },
+     {
+      "v": "hinter",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 200' width='300' height='200'><circle cx='150' cy='82' r='26' fill='red' stroke='black' stroke-width='3'/><rect x='55' y='88' width='190' height='30' fill='white' stroke='black' stroke-width='6'/><path d='M72 118V168M228 118V168' stroke='black' stroke-width='9'/><path d='M20 170H280' stroke='black' stroke-width='3'/></svg>"
+     },
+     {
+      "v": "über",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 200' width='300' height='200'><rect x='55' y='88' width='190' height='30' fill='white' stroke='black' stroke-width='6'/><path d='M72 118V168M228 118V168' stroke='black' stroke-width='9'/><path d='M20 170H280' stroke='black' stroke-width='3'/><circle cx='150' cy='30' r='24' fill='red' stroke='black' stroke-width='3'/></svg>"
+     },
+     {
+      "v": "zwischen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 200' width='300' height='200'><ellipse cx='60' cy='140' rx='50' ry='22' fill='none' stroke='black' stroke-width='8'/><ellipse cx='240' cy='140' rx='50' ry='22' fill='none' stroke='black' stroke-width='8'/><circle cx='150' cy='140' r='24' fill='red' stroke='black' stroke-width='3'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Große Lagekarten für den Kreis",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "auf",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 200' width='300' height='200'><rect x='55' y='88' width='190' height='30' fill='white' stroke='black' stroke-width='6'/><path d='M72 118V168M228 118V168' stroke='black' stroke-width='9'/><path d='M20 170H280' stroke='black' stroke-width='3'/><circle cx='150' cy='62' r='24' fill='red' stroke='black' stroke-width='3'/></svg>"
+     },
+     {
+      "v": "in",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='20 40 260 140'><path d='M60 60V165H240V60' fill='none' stroke='black' stroke-width='8'/><circle cx='150' cy='136' r='24' fill='red' stroke='black' stroke-width='3'/></svg>"
+     },
+     {
+      "v": "unter",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 200' width='300' height='200'><rect x='55' y='88' width='190' height='30' fill='white' stroke='black' stroke-width='6'/><path d='M72 118V168M228 118V168' stroke='black' stroke-width='9'/><path d='M20 170H280' stroke='black' stroke-width='3'/><circle cx='150' cy='143' r='24' fill='red' stroke='black' stroke-width='3'/></svg>"
+     },
+     {
+      "v": "neben",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 200' width='300' height='200'><rect x='55' y='88' width='190' height='30' fill='white' stroke='black' stroke-width='6'/><path d='M72 118V168M228 118V168' stroke='black' stroke-width='9'/><path d='M20 170H280' stroke='black' stroke-width='3'/><circle cx='32' cy='143' r='22' fill='red' stroke='black' stroke-width='3'/></svg>"
+     },
+     {
+      "v": "vor",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 200' width='300' height='200'><rect x='55' y='88' width='190' height='30' fill='white' stroke='black' stroke-width='6'/><path d='M72 118V168M228 118V168' stroke='black' stroke-width='9'/><path d='M20 170H280' stroke='black' stroke-width='3'/><circle cx='150' cy='160' r='32' fill='red' stroke='black' stroke-width='3'/></svg>"
+     },
+     {
+      "v": "hinter",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 200' width='300' height='200'><circle cx='150' cy='82' r='26' fill='red' stroke='black' stroke-width='3'/><rect x='55' y='88' width='190' height='30' fill='white' stroke='black' stroke-width='6'/><path d='M72 118V168M228 118V168' stroke='black' stroke-width='9'/><path d='M20 170H280' stroke='black' stroke-width='3'/></svg>"
+     },
+     {
+      "v": "über",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 200' width='300' height='200'><rect x='55' y='88' width='190' height='30' fill='white' stroke='black' stroke-width='6'/><path d='M72 118V168M228 118V168' stroke='black' stroke-width='9'/><path d='M20 170H280' stroke='black' stroke-width='3'/><circle cx='150' cy='30' r='24' fill='red' stroke='black' stroke-width='3'/></svg>"
+     },
+     {
+      "v": "zwischen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 200' width='300' height='200'><ellipse cx='60' cy='140' rx='50' ry='22' fill='none' stroke='black' stroke-width='8'/><ellipse cx='240' cy='140' rx='50' ry='22' fill='none' stroke='black' stroke-width='8'/><circle cx='150' cy='140' r='24' fill='red' stroke='black' stroke-width='3'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Sätze für den Kreis und die Stationen",
+    "art": "text",
+    "text": "Vorne ist immer da, wo der Klebestreifen ist.\n\nKreis (ein Kind handelt, alle prüfen):\nSetz dich auf die Bank.\nStell dich hinter die Bank.\nStell dich vor die Bank.\nSetz dich neben die Bank.\nLeg das Säckchen unter die Bank.\nLeg das Säckchen in den Kasten (oben offen) oder in den Reifen.\nHalte das Säckchen über die Bank.\nStell dich zwischen die Bank und den Kasten."
+   },
+   {
+    "id": "k4",
+    "name": "Quatsch-Ansagen mit Auflösung",
+    "art": "text",
+    "text": "Setz dich zwischen die Bank.  (zwischen braucht zwei Sachen: zwischen die Bank und den Kasten)\nSetz dich in die Bank.  (auf die Bank)\nHalte das Säckchen in deinen Kopf.  (auf oder über deinen Kopf)\nStell dich unter das Säckchen.  (auf, neben oder hinter das Säckchen)"
+   }
+  ],
+  "ziele": [
+   "Die Schülerinnen und Schüler können am eigenen Reifen richtig die Ansagen mit „in“, „neben“, „vor“, „hinter“ und „über“ ausführen.",
+   "Die Schülerinnen und Schüler können beim Turnen nach einer Ansage genau auf die kleinen Wörter achten.",
+   "Die Schülerinnen und Schüler können mit den Bildkarten am Gerät verständlich dem Partnerkind eine Lage ansagen.",
+   "Die Schülerinnen und Schüler können bei einer unmöglichen Ansage mit eigenen Worten das falsche kleine Wort berichtigen."
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Wo ist es jetzt?",
+   "min": 5,
+   "soz": [
+    "pa"
+   ],
+   "ort": "an Stationen",
+   "methoden": [
+    "Lernspiel"
+   ],
+   "tz": [
+    3
+   ],
+   "lehrer": "Dreht das Spiel um: „Ein Kind legt heimlich das Säckchen hin, während das andere die Augen zuhält. Das andere schaut und sagt, wo es ist.“",
+   "kinder": "Legen das Säckchen an Bank, Kasten oder Reifen.\nSagen zum Beispiel: „Es liegt hinter der Bank.“ Das erste Kind nickt oder spricht den Satz richtig vor. Dann Wechsel.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "je Paar 1 Sandsäckchen"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn alle Paare ihren Weg schon geführt haben. Jetzt gibt es keine Ansage mehr: Die Kinder müssen das passende Wort selbst finden."
+  },
+  "dida": {
+   "exemplar": "Bank, Kasten und Reifen machen an wenigen Wörtern erfahrbar, dass Sprache Lagen genau unterscheidet: Dasselbe Säckchen liegt je nach Wort woanders. Wer das erlebt hat, hört auch bei Arbeitsaufträgen und beim Suchen auf das kleine Wort und nicht nur auf die Namen der Dinge.",
+   "gegenwart": "„Leg das Heft unter das Lesebuch“, „Stell dich hinter Ali“: Solche Aufträge hören Erstklässler den ganzen Tag. Wer nur „Heft“ und „Buch“ aufschnappt, macht es falsch und weiß nicht, warum.",
+   "zukunft": "Genaue Lagewörter braucht es für Wegbeschreibungen, für das Orientieren auf der Heftseite und im Sachunterricht. In Klasse 3 und 4 heißen sie Präpositionen und bestimmen den Fall, dafür wird hier der sichere Gebrauch gelegt.",
+   "struktur": "Eine Lage ist immer eine Beziehung zwischen zwei Dingen: dem, das bewegt wird, und dem, woran man sich orientiert. Das kleine Wort nennt die Art dieser Beziehung. „Vor“ und „hinter“ hängen zusätzlich davon ab, wo vorne ist, „zwischen“ braucht zwei Bezugsdinge.",
+   "zugang": "Zwei fast gleiche Ansagen führen ein Kind an zwei verschiedene Plätze, das sehen alle sofort. Danach bewegt sich jedes Kind selbst und gibt später einem anderen die Ansage. Lesen ist nicht nötig, weil Bild und Handzeichen jedes Wort tragen.",
+   "reduktion": "Sieben Lagewörter und „auf“ reichen, andere wie „an“ oder „gegenüber“ bleiben weg. Es gibt keinen Fachbegriff und keine Regel zum Fall, die Lehrkraft spricht richtige Formen vor. Damit „vor“ und „hinter“ eindeutig sind, legt ein Klebestreifen vorne fest. Das ist eine Setzung für die Halle, im Alltag hängt es oft vom Blickwinkel ab.",
+   "methodik": "Erst hören und handeln alle gleichzeitig, dann sagt jedes Kind selbst an, erst danach plant das Paar einen eigenen Weg. So wird jedes Wort mehrfach verstanden, bevor es gebraucht werden muss. Die Halle ersetzt das Arbeitsblatt, weil man an der eigenen Lage spürt, was ein Ankreuzen nur behauptet.",
+   "diff": "Alle führen Ansagen aus, sagen an und gehen ihren Weg. Basis: eine Karte, ein Satz, das Handzeichen als Hilfe. Erweitert: ohne Zeichen hören, drei Ansagen merken und „zwischen“ einbauen. Die Lehrkraft entscheidet nach der zweiten Runde im Reifen: Wer ohne Seitenblick richtig steht, bekommt an der Station drei Karten.",
+   "schwierig": "Vor und hinter werden vertauscht: auf den Klebestreifen zeigen und das Kind den Satz selbst sagen lassen. Kinder schauen nur zum Nachbarn: in der zweiten Runde die Augen schließen beim Zuhören. Ein Kind sagt „da hin“ und zeigt: die Karte hinlegen und den Satzanfang vorsprechen."
+  }
+ },
+ "blaetter": []
 }

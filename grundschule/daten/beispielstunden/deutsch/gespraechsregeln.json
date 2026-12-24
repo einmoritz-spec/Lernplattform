@@ -18,15 +18,15 @@
     "t": "an Gesprächsbeiträge anderer anknüpfen"
    }
   },
-  "grobziel2": "Beim Zuhören im Gespräch gezielt nachfragen",
+  "grobziel2": "Bei Unklarheit im Gespräch nachfragen",
   "grobMeta2": {
    "th": [
     "methode"
    ],
    "kb": "Zuhören",
    "quelle": {
-    "id": "th10-d-4",
-    "t": "gezielt nachfragen"
+    "id": "th26-d-6",
+    "t": "bei (inhaltlichem oder akustischem) Unverständnis nachfragen bzw. Medium mehrmals hören"
    }
   },
   "kinderziel": "Heute üben wir, so zu reden, dass man merkt: Ich habe dir zugehört.",
@@ -118,7 +118,7 @@
   "phasen": [
    {
     "phase": "Einstieg",
-    "min": 8,
+    "min": 6,
     "soz": [
      "kl"
     ],
@@ -130,16 +130,21 @@
     "tz": [
      1
     ],
-    "lehrer": "Stellt eine Kiste in die Mitte: „Wir bekommen eine Pausenkiste für Regentage. Nur zwei Dinge passen hinein.“\nSpielt mit zwei Handfiguren vor. Figur 1: „Ich will einen Ball.“ Figur 2: „Ich male gern.“ Figur 1: „Gestern war ich im Zoo.“\nFragt: „Haben die beiden miteinander gesprochen?“\nSpielt dasselbe neu. Figur 2: „Du möchtest einen Ball. Ich sehe das anders, weil man im Klassenraum nicht gut werfen kann.“\nFragt: „Was war jetzt anders?“",
-    "kinder": "Schauen zu und vermuten, was in die Kiste passt.\nBemerken: „Die haben gar nicht zugehört.“ oder „Jeder redet nur von sich.“\nBeschreiben den Unterschied: „Die zweite Figur hat erst gesagt, was die erste meint, und dann geantwortet.“",
+    "lehrer": "Stellt die Kiste in die Mitte: „Wir planen eine Pausenkiste für Regentage. Nur zwei Dinge passen hinein.“\nSpielt mit zwei Handfiguren das erste Gespräch vor (Vorspieltext).\nFragt: „Haben die beiden miteinander gesprochen?“\nSpielt das zweite Gespräch. Fragt: „Was war jetzt anders?“\nNennt das Ziel: „Heute üben wir, so zu antworten, dass man merkt: Ich habe dir zugehört.“",
+    "kinder": "Schauen zu und vermuten, was in die Kiste passt.\nBemerken: „Die haben gar nicht zugehört.“ oder „Jeder redet nur von sich.“\nBeschreiben den Unterschied: „Die zweite Figur hat erst gesagt, was die erste will, und dann geantwortet.“",
     "medien": [
      {
       "typ": "frei",
-      "name": "Kiste oder Karton mit der Aufschrift Pausenkiste"
+      "name": "Kiste mit der Aufschrift Pausenkiste"
      },
      {
       "typ": "frei",
       "name": "zwei Handfiguren"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Vorspiel der zwei Figuren"
      }
     ],
     "kommentar": "Der Vergleich zweier fast gleicher Gespräche macht das Anknüpfen sichtbar. Die Kinder finden den Unterschied selbst, bevor es einen Namen bekommt.",
@@ -147,7 +152,7 @@
    },
    {
     "phase": "Erarbeitung",
-    "min": 8,
+    "min": 11,
     "soz": [
      "kl",
      "ea"
@@ -161,16 +166,22 @@
      1,
      2
     ],
-    "lehrer": "Sammelt: „Wie kann ich zeigen, dass ich zugehört habe?“ Ordnet die Antworten zu vier Satzanfängen an der Tafel: „Ich sehe das wie …, weil …“, „Ich sehe das anders als …, weil …“, „Ich möchte zu … noch etwas sagen: …“, „Meinst du, dass …?“\nTeilt das erste Blatt aus: „Entscheide zuerst für dich: Welche zwei Dinge sollen in die Kiste? Du hast drei Minuten.“",
-    "kinder": "Nennen Ideen, zum Beispiel „Man kann sagen, ob man auch so denkt.“ oder „Man kann nachfragen.“\nLesen die Satzanfänge gemeinsam.\nSchreiben ihre Wahl und eine Begründung mit „weil“ auf.",
+    "lehrer": "Sammelt: „Wie kann ich zeigen, dass ich zugehört habe?“ Ordnet die Antworten an der Tafel vier Satzstreifen zu und liest sie vor.\nTeilt Blatt 1 aus: „Löse Aufgabe 1 allein. Du hast drei Minuten.“\nDann: „Jetzt Aufgabe 2. Ein Kind will den Ball. Antworte mit einem Satzanfang.“ Lässt drei Antworten vorlesen und fragt jeweils: „Woran hört man, dass du auf den Ball-Wunsch antwortest?“",
+    "kinder": "Nennen Ideen, zum Beispiel: „Man kann sagen, ob man auch so denkt.“ oder „Man kann nachfragen.“\nSchreiben ihre Wahl der zwei Dinge mit „weil“ auf.\nAntworten schriftlich auf den Ball-Wunsch, lesen vor und zeigen die Stelle, an der sie an das Gehörte anknüpfen.",
     "medien": [
      {
       "typ": "blatt",
       "ref": "b1"
      },
      {
-      "typ": "frei",
-      "name": "Tafel mit den vier Satzanfängen"
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Satzstreifen zum Anknüpfen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Dingekarten"
      },
      {
       "typ": "werkz",
@@ -178,12 +189,31 @@
       "name": "Timer"
      }
     ],
-    "kommentar": "Wer seine Meinung vorher aufgeschrieben hat, muss im Gespräch nicht mehr überlegen, was er will, und kann auf die anderen achten.",
-    "kommentarAp": "Die stille Minute gibt auch langsameren und zurückhaltenden Kindern eine sichere Ausgangslage."
+    "kommentar": "Wer seine Meinung vorher aufgeschrieben hat, muss im Gespräch nicht überlegen, was er will, und kann auf die anderen achten. Aufgabe 2 übt das Anknüpfen einmal in Ruhe, bevor es schnell gehen muss.",
+    "kommentarAp": "Die stille Minute gibt auch langsameren und zurückhaltenden Kindern eine sichere Ausgangslage.",
+    "auftrag": [
+     "8 Minuten",
+     "Schreibe deine Wahl auf und antworte dem Ball-Kind.",
+     "Allein",
+     "Satzstreifen an der Tafel und Kasten auf dem Blatt",
+     "Fertig, wenn Aufgabe 1 und 2 gelöst sind.",
+     "Drei Antworten werden vorgelesen.",
+     "Blatt „Meine Sätze für das Gespräch“, Aufgabe 1 und 2"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Wählt mit den Dingekarten, schreibt eine kurze Begründung und antwortet mit „Ich sehe das anders als du, weil …“."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Schreibt zwei verschiedene Antworten auf den Ball-Wunsch, eine davon als Nachfrage."
+     }
+    ]
    },
    {
     "phase": "Übung",
-    "min": 15,
+    "min": 14,
     "soz": [
      "ga"
     ],
@@ -196,16 +226,17 @@
      2,
      3
     ],
-    "lehrer": "Erklärt die Rollen an einer Gruppe: drei Kinder sprechen, eines beobachtet. „Nur wer den Redestein hat, spricht. Jeder Satz beginnt mit einem Satzanfang.“\nStartet Runde 1 (6 Minuten) und stellt die Lautstärke-Ampel ein. Geht herum und erinnert leise: „Was hat das Kind vor dir gesagt?“\nLässt nach Runde 1 die Rolle wechseln und startet Runde 2. Fordert am Ende: „Einigt euch auf zwei Dinge.“",
-    "kinder": "Verteilen die Rollen und sprechen reihum über die Pausenkiste, zum Beispiel: „Ich sehe das wie Lea, weil Malsachen leise sind.“ oder „Meinst du, dass wir den Ball nur draußen nehmen?“\nDas beobachtende Kind macht Striche im Bogen und sagt nach der Runde, was gelungen ist.\nEinigen sich in Runde 2 auf zwei Dinge.",
+    "lehrer": "Zeigt an einer Gruppe: Drei Kinder sprechen, eines beobachtet. „Nur wer den Redestein hat, spricht. Beginnt mit einem Satzanfang.“\nStartet Runde 1 (5 Minuten): „Erzählt, was ihr gewählt habt, und geht aufeinander ein.“ Geht herum und erinnert leise: „Was hat das Kind vor dir gesagt?“\nNach Runde 1 sagt das beobachtende Kind einen gelungenen Satz. Dann wechselt die Rolle.\nStartet Runde 2 (5 Minuten): „Jetzt einigt euch auf zwei Dinge.“",
+    "kinder": "Verteilen die Rollen und sprechen mit dem Redestein, zum Beispiel: „Ich sehe das wie Lea, weil Malsachen leise sind.“ oder „Meinst du, dass wir den Ball nur draußen nehmen?“\nDas beobachtende Kind macht Striche im Bogen.\nEinigen sich in Runde 2 auf zwei Dinge und schreiben sie auf den Gruppenzettel.",
     "medien": [
      {
       "typ": "blatt",
-      "ref": "b1"
+      "ref": "b2"
      },
      {
-      "typ": "blatt",
-      "ref": "b2"
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Satzstreifen zum Anknüpfen"
      },
      {
       "typ": "frei",
@@ -214,7 +245,7 @@
      {
       "typ": "werkz",
       "ref": "laut",
-      "name": "Lautstärke-Ampel"
+      "name": "Lautstärke-Anzeige"
      },
      {
       "typ": "werkz",
@@ -222,20 +253,30 @@
       "name": "Timer"
      }
     ],
-    "kommentar": "Kleine Gruppen geben jedem Kind viel Sprechzeit. Die Beobachterrolle zwingt zum genauen Hinhören und macht das Ziel zählbar. Ein Redestein stützt den Sprecherwechsel [[sks 65]].",
+    "kommentar": "Kleine Gruppen geben jedem Kind viel Sprechzeit. Die Beobachterrolle zwingt zum genauen Hinhören und macht das Anknüpfen zählbar. Der Redestein hält den Sprecherwechsel sichtbar.",
     "kommentarAp": "Klare Rollen entlasten die Gruppe und verhindern, dass dieselben Kinder alles bestimmen.",
     "auftrag": [
-     "12 Minuten, zwei Runden zu je 6 Minuten",
-     "Sprecht mit dem Redestein und beginnt jeden Satz mit einem Satzanfang.",
+     "14 Minuten, zwei Runden zu je 5 Minuten",
+     "Sprecht mit dem Redestein und geht aufeinander ein.",
      "Zu viert: drei sprechen, eines beobachtet",
      "Satzanfänge auf dem Blatt und an der Tafel",
      "Fertig, wenn ihr euch auf zwei Dinge geeinigt habt.",
-     "Der Beobachtungsbogen zeigt, wie oft ihr angeknüpft habt.",
-     "Gesprächsrunde zur Pausenkiste mit Beobachtungsbogen"
+     "Der Beobachtungsbogen zeigt, wie ihr angeknüpft habt.",
+     "Gesprächsrunde zur Pausenkiste"
+    ],
+    "teile": [
+     {
+      "n": "Sprechen",
+      "t": "Drei Kinder führen das Gespräch. Wer Hilfe braucht, benutzt nur „Ich sehe das wie …“ und „Ich sehe das anders als …“."
+     },
+     {
+      "n": "Beobachten",
+      "t": "Ein Kind macht Striche. Basis: nur die Spalten „sieht es auch so“ und „sieht es anders“. Erweitert: alle vier Spalten und ein wörtlich notierter Satz."
+     }
     ]
    },
    {
-    "phase": "Präsentation",
+    "phase": "Bewährungsprobe in der Mitte",
     "min": 6,
     "soz": [
      "kl"
@@ -249,20 +290,21 @@
      2,
      3
     ],
-    "lehrer": "Bittet eine Gruppe, in der Mitte zwei Minuten weiterzusprechen: „Ihr anderen hört: Wo knüpft jemand an?“\nFragt danach: „Welcher Satz hat dem Gespräch geholfen?“",
-    "kinder": "Die Gruppe spricht in der Mitte über ihren Kompromiss.\nDie anderen nennen gelungene Sätze, zum Beispiel „Tom hat gefragt, was Sami meint. Dann haben sie sich geeinigt.“",
+    "lehrer": "Bittet eine Gruppe in die Mitte und ändert die Lage: „Die Kiste ist kleiner. Nur noch ein Ding passt hinein.“\nGibt der Gruppe drei Minuten. Die anderen hören: „Wo knüpft jemand an? Wer fragt nach?“\nFragt danach: „Welcher Satz hat die Gruppe weitergebracht?“ und hält ihn an der Tafel fest.",
+    "kinder": "Die Gruppe streitet fair um das eine Ding und sucht eine Lösung, zum Beispiel: „Ich verstehe, dass du malen willst. Vielleicht malen wir mit Stiften aus dem Ranzen.“\nDie anderen nennen gelungene Sätze, zum Beispiel: „Tom hat gefragt, was Sami meint. Dann haben sie sich geeinigt.“",
     "medien": [
-     {
-      "typ": "blatt",
-      "ref": "b2"
-     },
      {
       "typ": "frei",
       "name": "Redestein"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Satzstreifen zum Anknüpfen"
      }
     ],
-    "kommentar": "Am Beispiel einer Gruppe wird sichtbar, wie ein Anknüpfen oder Nachfragen ein Gespräch zu einer Entscheidung führt.",
-    "kommentarAp": "Die Gruppe wählt selbst, ob sie vorspielt. Gelobt wird immer ein bestimmter Satz, nicht die Person."
+    "kommentar": "Die neue Lage erzwingt ein echtes Gespräch statt eines nachgespielten. Die Klasse hört, welcher Satz eine Einigung möglich macht.",
+    "kommentarAp": "Die Gruppe geht freiwillig in die Mitte. Gelobt wird immer ein bestimmter Satz, nicht die Person."
    },
    {
     "phase": "Reflexion",
@@ -278,20 +320,20 @@
     "tz": [
      4
     ],
-    "lehrer": "Lässt jede Gruppe einen Zettel mit ihren zwei Dingen in die Kiste legen.\nFragt: „Wann hast du gemerkt, dass dir jemand zugehört hat?“\nLässt mit dem Daumen einschätzen: „Ich habe heute an einen Beitrag angeknüpft.“\nBittet jede Gruppe um einen Satz mit „Mir gefällt, dass …“.\nGibt den Ausblick: Aus den vier Satzanfängen wird eine Gesprächsregel für den Klassenrat.",
+    "lehrer": "Lässt jede Gruppe den Zettel mit ihren zwei Dingen in die Kiste legen und sagt: „Was wirklich hineinkommt, entscheidet der Klassenrat.“\nFragt: „Wann hast du gemerkt, dass dir jemand zugehört hat?“\nLässt mit dem Daumen einschätzen: „Ich habe heute an einen Beitrag angeknüpft.“\nBittet in jeder Gruppe um eine Rückmeldung mit „Mir gefällt, dass du …“.\nZeigt auf die Satzstreifen: „Diese vier bleiben als Gesprächshilfe hängen.“",
     "kinder": "Legen den Zettel in die Kiste.\nBerichten von Momenten, in denen auf ihren Satz geantwortet wurde.\nZeigen mit dem Daumen ihre Einschätzung und sagen einem Kind der Gruppe: „Mir gefällt, dass du nachgefragt hast.“",
     "medien": [
      {
       "typ": "frei",
-      "name": "Kiste mit den gewählten Dingen auf Zetteln"
+      "name": "Kiste und Gruppenzettel"
      }
     ],
     "kommentar": "Die Rückmeldung mit festem Satzanfang lenkt den Blick auf das Verhalten. Der Ausblick verbindet die Übung mit dem Klassenleben.",
     "kommentarAp": "Zum Schluss hört jedes Kind, dass sein Beitrag wahrgenommen wurde. Das stärkt die Bereitschaft, beim nächsten Mal wieder mitzureden."
    }
   ],
-  "material": "Für jedes Kind: Blatt „Meine Sätze für das Gespräch“\nFür jede Gruppe: Blatt „Beobachtungsbogen“, ein Redestein, ein Zettel für die zwei gewählten Dinge\nFür die Lehrkraft: Kiste oder Karton, zwei Handfiguren, Tafel mit vier Satzanfängen, Lautstärke-Ampel und Timer\nVorher: Die Gruppen zu viert einteilen.",
-  "notizen": "Didaktischer Schwerpunkt\n– Eine Fertigkeit steht im Mittelpunkt: erst auf den Vorredner antworten, dann die eigene Meinung begründen.\n– Melden und Ausredenlassen werden vorausgesetzt und nur erinnert.\n\nDifferenzierung\n– Basis: zwei Satzanfänge (wie und anders), Wahl aus den Dingen auf dem Blatt, nur zwei Spalten des Beobachtungsbogens.\n– Erweitert: nachfragen und einen Kompromiss vorschlagen, als beobachtendes Kind einen Satz wörtlich notieren.\n– Sprache: Die Satzanfänge stehen an der Tafel und auf dem Blatt, neu in Deutsch lernende Kinder dürfen auf das Ding zeigen.\n– Ein Kind, das nicht sprechen möchte, übernimmt die Beobachtung und wird nicht zum Reden gedrängt.\n\nWenn die Zeit knapp wird\n– Die Präsentation entfällt, ein gelungener Satz wird in der Reflexion genannt.",
+  "material": "Für jedes Kind: Blatt 1. Für jede Gruppe: Beobachtungsbogen, 1 Redestein, 1 kleiner Zettel\n1 Kiste mit der Aufschrift „Pausenkiste“, 2 Handfiguren\nTafel, Magnete, Timer",
+  "notizen": "Plan B\n– Wenn die Zeit knapp wird, entfällt Runde 1 des Beobachtens nicht, sondern die Probe in der Mitte wird auf 3 Minuten gekürzt.\n– Ohne Handfiguren spielt die Lehrkraft beide Rollen und wechselt dabei den Platz.\nErwartete Ergebnisse\n– Aufgabe 2 zum Beispiel: „Ich sehe das anders als du, weil man drinnen nicht gut Ball spielen kann.“\n– Jede Gruppe nennt zwei Dinge. Welche, ist offen.\nOrganisation\n– Bei 23 oder 25 Kindern arbeitet eine Gruppe zu dritt oder zu fünft mit zwei Beobachtern.\n– Ein Kind, das nicht sprechen möchte, übernimmt die Beobachtung und wird nicht gedrängt.\n– Neu Deutsch lernende Kinder dürfen auf die Dingekarte zeigen und ein Wort sagen.",
   "sachanalyse": "Gespräche führen\n– Gesprächsführung gehört zum sprachlichen Handeln: Äußerungen werden in der Interaktion organisiert, etwa durch Gesprächsregeln und Zuhörverhalten [[sks 11]]\n– Zu den Gesprächskonventionen gehören der Sprecherwechsel sowie das Beginnen, Aufrechterhalten und Beenden von Gesprächen [[sks 12]]\n– Fähigkeiten zum Debattieren und Argumentieren werden ab etwa 7 Jahren erworben [[sks 12]]\nRegeln und Rückmeldung\n– Typische Regeln sind deutlich und zusammenhängend sprechen, ansehen, Äußerungen folgen und ausreden lassen, dazu Blickkontakt und Sprecherwechsel [[sks 38]]\n– Förderlich ist, Gesprächsregeln zu erarbeiten und einzuhalten und Rückfragen an die Sitznachbarn zu ermöglichen [[sks 41]]\n– Zur wertschätzenden Kommunikation gehört, jeden Beitrag zu würdigen und Lob genau zu formulieren [[sks 41]]\nStützen im Unterricht\n– Ein Redestein unterstützt den Sprecherwechsel [[sks 65]]\n– Sätze wie „Könnte es sein, dass …“ helfen, die Äußerungen anderer zu kommentieren [[sks 65]]\n– Eine Murmelphase zu zweit oder in der Kleingruppe kann dem Klassengespräch vorausgehen [[sks 69]]\nBeobachten\n– Beobachtet wird unter anderem, ob ein Kind vereinbarte Regeln einhält und den Sprecherwechsel beachtet [[sks 13]]\n– Urteile brauchen viele Beobachtungen und berücksichtigen, was in der Kultur des Kindes als üblich gilt [[sks 91]]",
   "lernvoraussetzungen": "Die Kinder kennen erste Gesprächsregeln wie sich melden und ausreden lassen und haben Erfahrung mit Gruppenarbeit. Dass man auf den Beitrag davor eingeht, gelingt vielen noch nicht von selbst.",
   "lv": {
@@ -366,7 +408,128 @@
    "Die Schülerinnen und Schüler können mit Hilfe von vier Satzanfängen passend zum Vorredner an den Beitrag eines anderen Kindes anknüpfen.",
    "Die Schülerinnen und Schüler können auf dem Beobachtungsbogen mit Strichen an der richtigen Stelle die Anknüpfungen in einer Gesprächsrunde festhalten.",
    "Die Schülerinnen und Schüler können nach der Gesprächsrunde ehrlich und freundlich einschätzen, wie gut das Anknüpfen gelungen ist."
-  ]
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Kompromiss gesucht",
+   "min": 6,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Rollenspiel",
+    "Schreiben"
+   ],
+   "tz": [
+    2
+   ],
+   "lehrer": "Sagt: „Ein Kind will den Ball, eines will Ruhe zum Lesen. Spielt das Gespräch zu zweit. Fragt erst nach, dann sucht eine Lösung.“\nLässt die Lösung bei Aufgabe 3 aufschreiben und fragt zwei Paare: „Ist wirklich jeder zufrieden? Woran merkst du das?“",
+   "kinder": "Fragen zum Beispiel: „Meinst du, du brauchst Bewegung?“\nSchlagen vor: „Den Ball nehmen wir nur auf dem Hof, drinnen gibt es die Leseecke.“\nSchreiben den Kompromiss auf.",
+   "medien": [
+    {
+     "typ": "blatt",
+     "ref": "b1"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn die Gruppen sich rasch geeinigt haben. Die Kinder müssen zwei Wünsche zugleich festhalten und merken, dass Anknüpfen die Voraussetzung für einen Kompromiss ist."
+  },
+  "vorher": [
+   {
+    "t": "Kiste oder Karton mit „Pausenkiste“ beschriften und zwei Handfiguren bereitlegen",
+    "tage": 1
+   },
+   {
+    "t": "Blätter kopieren: Blatt 1 für jedes Kind, Beobachtungsbogen je Gruppe",
+    "tage": 1
+   },
+   {
+    "t": "Satzstreifen und 6 Sätze Dingekarten drucken und schneiden",
+    "tage": 1
+   },
+   {
+    "t": "Sechs Vierergruppen einteilen, je Gruppe Redestein und kleinen Zettel bereitlegen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Satzstreifen zum Anknüpfen",
+    "art": "karten",
+    "gr": "streifen",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Ich sehe das wie …, weil …",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Ich sehe das anders als …, weil …",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Ich möchte zu … noch etwas sagen: …",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Meinst du, dass …?",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Dingekarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Ball",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='32' cy='32' r='26'/><path d='M8 24q24 14 48 0M8 42q24-14 48 0'/></svg>"
+     },
+     {
+      "v": "Bücher",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M10 12h12v42H10zM24 16h12v38H24zM40 14l12-2 6 40-12 2z'/></svg>"
+     },
+     {
+      "v": "Kartenspiel",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M10 16l20-6 10 34-20 6zM30 12h22v38H40'/><path d='M24 24l5 8-5 8-5-8z'/></svg>"
+     },
+     {
+      "v": "Malsachen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M14 50l4-12L44 12l8 8-26 26zM38 18l8 8M14 50l12-4'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Vorspiel der zwei Figuren",
+    "art": "text",
+    "text": "Erstes Gespräch\nFigur 1: „Ich will einen Ball.“\nFigur 2: „Ich male gern.“\nFigur 1: „Gestern war ich im Zoo.“\nFigur 2: „Malen ist toll.“\n\nZweites Gespräch\nFigur 1: „Ich will einen Ball, weil ich mich bewegen möchte.“\nFigur 2: „Du möchtest dich bewegen. Ich sehe das anders als du, weil man drinnen nicht gut werfen kann.“\nFigur 1: „Meinst du, wir nehmen den Ball nur für draußen?“\nFigur 2: „Ja, und für drinnen etwas Leises.“"
+   }
+  ],
+  "dida": {
+   "exemplar": "Die Pausenkiste steht für jede Entscheidung, bei der viele Wünsche und wenig Platz zusammentreffen. An ihr zeigt sich, was ein Gespräch von einer Reihe einzelner Ansagen unterscheidet: Ein Beitrag nimmt den vorigen auf. Dieselbe Bewegung brauchen die Kinder im Klassenrat, in der Gruppenarbeit und beim Streit auf dem Hof.",
+   "gegenwart": "Kinder dieser Klasse verhandeln täglich, wer was spielt und welches Spiel dran ist. Oft wiederholt dabei jeder lauter den eigenen Wunsch. Die Kiste gibt ihnen eine Lage, in der sie erleben, dass ein aufgenommener Wunsch leichter zu einer Einigung führt.",
+   "zukunft": "Aus dem Anknüpfen wird später das Erörtern: ein Argument wiedergeben, ihm zustimmen oder widersprechen und begründen. Darauf bauen Klassenrat, Schreibkonferenz und in höheren Klassen die Diskussion mit Pro und Kontra auf.",
+   "struktur": "Ein anknüpfender Beitrag hat zwei Teile: Er zeigt, worauf er sich bezieht (Name oder Sache), und fügt etwas hinzu (Zustimmung, Widerspruch, Ergänzung oder Frage). Fehlt der erste Teil, reden die Kinder nebeneinander. Die Begründung mit „weil“ macht den zweiten Teil prüfbar.",
+   "zugang": "Zwei fast gleiche Gespräche mit Handfiguren machen den Unterschied hörbar, ohne dass ein Kind kritisiert wird. Vier Dinge und nur zwei Plätze erzeugen sofort verschiedene Meinungen. Wer noch wenig Deutsch spricht, kann mit der Dingekarte zeigen, was er wählt.",
+   "reduktion": "Melden und Ausreden werden vorausgesetzt und nur durch den Redestein erinnert. Von den vielen Gesprächshandlungen sind vier ausgewählt, jede mit einem festen Satzanfang. Im echten Gespräch knüpft man auch ohne solche Formeln an. Die Vereinfachung ist vertretbar, weil die Formel nur den Bezug sichtbar macht und später wegfallen darf.",
+   "methodik": "Die Meinung wird zuerst allein aufgeschrieben, damit in der Gruppe die Aufmerksamkeit für die anderen frei ist. Vierergruppen statt Klassengespräch, weil dort jedes Kind oft drankommt. Die kleinere Kiste am Ende ersetzt das übliche Vorstellen der Ergebnisse: Ein Ergebnisbericht zeigt nicht, ob die Kinder anknüpfen, ein neues Gespräch zeigt es.",
+   "diff": "Alle wählen, begründen, sprechen und knüpfen an. Basis hält die Dingekarten und nutzt die zwei Satzanfänge mit einem Stern. Erweitert fragt nach, schlägt einen Kompromiss vor und notiert als Beobachter einen Satz wörtlich. Die Lehrkraft entscheidet nach Aufgabe 2: Wer dort nur die eigene Meinung wiederholt, beginnt in der Gruppe mit „Ich sehe das anders als …“.",
+   "schwierig": "Kinder lesen den Satzanfang ab und reden dann über etwas anderes: nachfragen „Was genau sieht Lea?“. Eine Gruppe einigt sich sofort ohne Austausch: fragen, welches Ding nicht gewählt wurde und was dafür spricht. Ein Kind redet ohne Stein: still auf den Stein zeigen, nicht unterbrechen lassen, was gerade gesagt wird."
+  }
  },
  "blaetter": [
   {

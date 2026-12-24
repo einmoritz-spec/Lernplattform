@@ -94,7 +94,7 @@
     "ab": "III",
     "diff": {
      "an": true,
-     "basis": "mit dem Satz „Die Daune hält warm, weil …“ und Zeigen am Beutel",
+     "basis": "mit dem Satz „Die Daune hält warm, weil …“ und Zeigen am Daunenbeutel",
      "erw": "mit einem Vergleich zum Aufplustern im Winter"
     }
    }
@@ -141,12 +141,18 @@
      1,
      4
     ],
-    "lehrer": "Verteilt je Zweierteam eine Deckfeder, eine Daune, eine Schwungfeder und den Forscherbogen. Jede Vierergruppe bekommt eine Steuerfeder und die Kälteprobe.\nMacht jede Probe einmal vor (Notizen) und sagt: „Erst vermuten, dann probieren, dann ankreuzen.“\nFragt bei der Daune: „Was spürt ihr beim Pusten?“ Bei der Schwungfeder: „Was macht die Luft mit dem Papier?“\nFragt bei der Kälteprobe: „In welchem Beutel friert die Hand mehr?“\nLässt Teams, die fertig sind, die Federfahne unter der Lupe ansehen.",
-    "kinder": "Tropfen Wasser auf die Deckfeder und kreuzen an.\nPusten vorsichtig durch die Daune.\nFächeln mit der Schwungfeder Papierschnipsel weg.\nZiehen die Federfahne auseinander und streichen sie wieder glatt.\nStecken nacheinander die Hand in beide Beutel über dem Kühlakku.",
+    "lehrer": "Verteilt je Zweierteam eine Deckfeder, eine Daune, eine Schwungfeder und den Forscherbogen. Jede Vierergruppe bekommt eine Steuerfeder und die Kälteprobe.\nMacht jede Probe einmal vor und heftet dazu die Probenkarte an.\nSagt: „Erst vermuten, dann probieren, dann ankreuzen.“\nFragt bei der Daune: „Was passiert beim Pusten?“ Bei der Schwungfeder: „Was macht die Luft mit dem Papier?“\nFragt bei der Kälteprobe: „Unter welcher Hand wird es schneller kalt?“\nLässt fertige Teams die Federfahne unter der Lupe ansehen.",
+    "kinder": "Tropfen Wasser auf die Deckfeder und kreuzen an.\nPusten vorsichtig durch die Daune.\nWedeln mit der Schwungfeder über Papierschnipsel.\nZiehen die Federfahne auseinander und streichen sie wieder glatt.\nLegen je eine Hand auf den Daunenbeutel und den leeren Beutel und zählen bis zehn.",
     "medien": [
      {
       "typ": "blatt",
-      "ref": "b1"
+      "ref": "b1",
+      "name": "b1"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Probenkarten"
      },
      {
       "typ": "frei",
@@ -184,7 +190,7 @@
    },
    {
     "phase": "Wo sitzt welche Feder?",
-    "min": 14,
+    "min": 12,
     "soz": [
      "ea",
      "kl"
@@ -197,32 +203,43 @@
     "tz": [
      2
     ],
-    "lehrer": "Zeigt das Vogelbild auf dem Bogen: „Schreibt an die drei Striche, welche Feder dort sitzt.“\nFragt nach dem Vergleich: „Und die Daune? Warum sehen wir sie nicht?“\nHeftet am großen Umriss mit den Kindern die vier Federn an ihren Platz.",
-    "kinder": "Beschriften das Bild mit Deckfeder, Schwungfeder, Steuerfeder.\nVergleichen mit dem Nachbarkind.\nAntworten: „Die Daune liegt unter den anderen Federn.“",
+    "lehrer": "Zeigt das Vogelbild auf dem Bogen: „Schreibt an die drei Striche, welche Feder dort sitzt.“\nFragt nach dem Vergleich: „Und die Daune? Warum sehen wir sie nicht?“\nHeftet mit den Kindern die vier Federn und Namen an den großen Umriss.",
+    "kinder": "Beschriften das Bild mit Deckfeder, Schwungfeder und Steuerfeder.\nVergleichen mit dem Nachbarkind.\nAntworten: „Die Daune liegt unter den anderen Federn.“",
     "medien": [
      {
       "typ": "blatt",
-      "ref": "b1"
+      "ref": "b1",
+      "name": "b1"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Federnamen"
      },
      {
       "typ": "frei",
-      "name": "Vogelumriss, 4 Federn mit Klebeband"
+      "name": "Vogelumriss A1, 4 Federn mit Klebeband"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Tafelbild"
      }
     ],
     "kommentar": "Der Ort wird selbst aufgeschrieben und am großen Vogel nachgeprüft. Die versteckte Daune braucht eine Erklärung, nicht nur einen Strich.",
     "auftrag": [
-     "14 Minuten",
-     "Schreibe die Federn an die Striche und zeige sie dann am großen Vogel.",
+     "12 Minuten",
+     "Schreibe die Federn an die Striche und zeige sie am großen Vogel.",
      "Allein, dann mit dem Nachbarkind",
-     "Wortspeicher auf dem Bild",
-     "Fertig, wenn drei Federn stehen.",
+     "Wortspeicher auf dem Blatt",
+     "Fertig, wenn drei Federn stehen und Aufgabe 2 gelöst ist.",
      "Vergleicht am großen Vogel.",
      "Beschriftetes Vogelbild"
     ]
    },
    {
     "phase": "Klappbuch bauen",
-    "min": 28,
+    "min": 30,
     "soz": [
      "ea",
      "ga"
@@ -235,27 +252,38 @@
     "tz": [
      3
     ],
-    "lehrer": "Verteilt die vorbereiteten Klappbücher (Schranktür mit vier Klappen) und zeigt ein fertiges Muster.\nSagt: „Vorne auf die Klappe kommt der Name der Feder. Innen die Feder oder ihre Zeichnung und zwei Sätze.“\nGibt den Basisteams die Wortkarten.\nFragt: „Was wäre, wenn ein Vogel schwere Federn hätte?“\nHilft beim Kleben der Federn mit Klebeband.",
-    "kinder": "Schreiben die vier Namen auf die Klappen.\nKleben Daune und Schwungfeder ein, zeichnen Deck- und Steuerfeder.\nSchreiben Ort und Aufgabe oder kleben Wortkarten.\nLesen ihr Buch einem Partnerkind vor.",
+    "lehrer": "Verteilt die vorbereiteten Klappbücher mit vier Klappen und zeigt ein fertiges Muster.\nSagt: „Vorne auf die Klappe kommt der Name. Innen kommt die Feder oder ihre Zeichnung, dann wo sie sitzt und was sie kann.“\nGibt den Basiskindern die Wortkarten.\nFragt am Tisch: „Was wäre, wenn ein Vogel schwere Federn hätte?“",
+    "kinder": "Schreiben die Federnamen auf die Klappen.\nKleben Daune und Schwungfeder ein, zeichnen Deckfeder und Steuerfeder.\nSchreiben Ort und Aufgabe oder kleben Wortkarten.\nLesen ihr Buch einem Partnerkind vor.",
     "medien": [
-     {
-      "typ": "blatt",
-      "ref": "b2"
-     },
      {
       "typ": "frei",
       "name": "je Kind: Klappbuch aus Tonpapier, 1 Daune, 1 Schwungfeder, Klebestift, Klebeband"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Wortkarten Klappbuch"
      }
     ],
     "kommentar": "Im Klappbuch bindet jedes Kind Ort, Aufgabe und echte Feder zusammen. Die Klappen lassen sich zum Selbsttest zudecken.",
     "auftrag": [
-     "28 Minuten",
+     "30 Minuten",
      "Klebe deine Federn ein und schreibe zu jeder Klappe, wo sie sitzt und was sie kann.",
      "Jedes Kind sein Buch, am Tisch hilft man sich",
-     "Forscherbogen, Vogelumriss, Muster",
+     "Forscherbogen, Vogelumriss, Muster, Wortkarten",
      "Fertig, wenn alle Klappen gefüllt sind.",
      "Ein Partnerkind fragt: Was steckt unter dieser Klappe?",
      "Federklappbuch"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Füllen zuerst die Klappen Daune und Schwungfeder mit den Wortkarten. Bei Deck- und Steuerfeder reicht Name und Zeichnung."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Schreiben zu allen vier Federn zwei eigene Sätze und eine Vermutung, warum Leichtsein beim Fliegen hilft."
+     }
     ]
    },
    {
@@ -273,19 +301,24 @@
      3,
      4
     ],
-    "lehrer": "Hält eine Feder hoch und fragt: „Welche ist das und was kann sie?“\nFragt: „Warum hilft es dem Vogel, dass Federn so leicht sind?“\nZeigt die Beutel: „Was hat die Kälteprobe gezeigt?“\nErinnert: „Federn, die wir draußen finden, lassen wir liegen.“",
+    "lehrer": "Hält eine Feder hoch und fragt: „Welche ist das und was kann sie?“\nZeigt die Beutel: „Was hat die Kälteprobe gezeigt? Was heißt das für einen Vogel im Winter?“\nSagt dazu: „Federn bestehen aus Horn und sind sehr leicht. Warum hilft das beim Fliegen?“\nErinnert: „Federn, die wir draußen finden, lassen wir liegen.“",
     "kinder": "Antworten im Kreis: „Die Schwungfeder, mit ihr fliegt er.“\nErklären: „Leichtes kann besser fliegen.“\nBerichten von den Händen.\nZeigen den Daumen.",
     "medien": [
      {
       "typ": "frei",
       "name": "Federn, Klappbücher, Kälteprobe"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Tafelbild"
      }
     ],
     "kommentar": "Die Kinder erklären an echten Federn, was sie gelernt haben. Die Regel für Fundfedern schützt vor Keimen und zeigt Achtung."
    }
   ],
-  "material": "Gereinigte Federn aus dem Bastel- oder Lehrmittelhandel, keine Fundfedern: 36 Daunen, 36 Schwungfedern, 12 Deckfedern, 6 Steuerfedern (zur Not Bild)\nJe Team: 1 Pipette oder Trinkhalm, 1 Becher Wasser, Unterlage, Häufchen Papierschnipsel, Forscherbogen\nJe Gruppe: Lupe; Kälteprobe: 1 Kühlakku auf Handtuch, 2 gleiche Gefrierbeutel, einer dicht mit Daunen gefüllt und zugeklebt, einer leer; dazu eine Tüte Daunen zum Füllen (etwa 100 g)\nVogelumriss A1; 2 Stoffbeutel\nJe Kind: Klappbuch (A4 Tonpapier, beide Seiten zur Mitte gefaltet, jede Tür einmal quer eingeschnitten), Klebestift, Klebeband, Stifte\nBlatt b1 je Kind, Blatt b2 zum Halbieren: je ein Blatt für zwei Basiskinder",
-  "notizen": "Didaktischer Schwerpunkt\n– Verschiedene Federn sehen verschieden aus, weil sie verschiedene Aufgaben haben.\n– „Steuerfeder“ sagt im Namen, was sie tut: Sie hilft beim Lenken.\nVorher ausprobieren (mit den gekauften Federn)\n– Wasser: Die Tropfen müssen auf der Deckfeder liegen bleiben und abrollen. Gefärbte oder gewaschene Federn können Wasser aufsaugen.\n– Kälteprobe: Mit Daunenbeutel spürt die Hand die Kälte klar später als mit leerem Beutel. Sonst mehr Daunen einfüllen.\n– Federfahne: auseinanderziehen und glattstreichen, die Fahne hängt wieder zusammen.\nProben so vormachen\n– 1 Ein Tropfen auf die Deckfeder, leicht kippen. 2 Daune ans Kinn halten und vorsichtig hindurchpusten. 3 Mit der Schwungfeder über Papierschnipsel wedeln. 4 Fahne trennen und von unten nach oben glattstreichen. Kälteprobe: Hand in den Beutel, auf den Kühlakku legen, bis zehn zählen.\nErwartete Ergebnisse\n– Tropfen rollen ab, Daune bewegt sich leicht, Papier fliegt weg, die Fahne schließt sich, der Daunenbeutel hält die Kälte besser ab.\nDifferenzierung\n– Basis: Proben mit Daune und Schwungfeder, Wortkarten zu beiden Federn ins Klappbuch kleben, Deck- und Steuerfeder nur benennen.\n– Erweitert: alle vier Federn beschreiben, Daune am Bild erklären und in einem Satz sagen, warum leicht beim Fliegen hilft.\n– Alle probieren alle Proben aus und kleben ihr Buch.\nSicherheit\n– Vorher Eltern nach Federallergie fragen; betroffene Kinder schauen und schreiben, ohne Federn zu berühren.\n– Federn nicht in den Mund, nach der Stunde Hände waschen. Kühlakku nur mit Handtuch, Hand höchstens kurz.\nWenn die Zeit knapp wird\n– Die Federfahne und die Lupe weglassen, Klappbuch zu Hause oder in Deutsch beenden.",
+  "material": "36 Daunen, 36 Schwungfedern, 12 Deckfedern, 6 Steuerfedern (zur Not Bild), keine Fundfedern\nJe Team: 1 Pipette, 1 Becher Wasser, Unterlage, Papierschnipsel\nJe Gruppe: Lupe, 2 Kühlakkus auf einem Handtuch, 1 verschlossener Daunenbeutel, 1 flacher leerer Beutel\n2 Stoffbeutel, Vogelumriss A1\nJe Kind: Klappbuch aus A4-Tonpapier, Klebestift, Klebeband, Stifte, Forscherbogen",
+  "notizen": "Plan B\n– Federn lassen Wasser einziehen: ehrlich ankreuzen und besprechen, dass gewaschene Federn ihr Fett verlieren können.\n– Zeit knapp: Fahne und Lupe weglassen, Klappbuch später beenden.\nErwartete Ergebnisse\n– Tropfen rollen ab, die Daune bewegt sich leicht, Papier fliegt weg, die Fahne schließt sich, auf dem Daunenbeutel bleibt die Hand länger warm.\nSicherheit\n– Kinder mit Federallergie schauen und schreiben, ohne Federn zu berühren. Daunenbeutel bleiben zu.\n– Federn nicht in den Mund, nachher Hände waschen. Kühlakkus nie mit bloßer Haut.\nOrganisation\n– Proben: 1 ein Tropfen auf die Deckfeder, leicht kippen. 2 Daune vor den Mund halten, sanft pusten. 3 mit der Schwungfeder über Schnipsel wedeln. 4 Fahne trennen und glattstreichen. Kälte: beide Beutel auf die Akkus, je eine Hand locker darauf.",
   "sachanalyse": "Vier Federn, vier Aufgaben\n– Deckfedern bedecken den Körper [[spkon]]\n– Mit den Schwungfedern an den Flügeln kann der Vogel fliegen [[spsch]]\n– Die Steuerfedern sitzen am Schwanz [[spkon]]\n– Daunen sind weich, liegen unter den anderen Federn und halten warm [[spdun]]\nLeicht gebaut\n– Federn bestehen aus Horn und wiegen sehr wenig [[spvoe]] [[anlvoe 1–2]]\n– Viele Knochen sind hohl mit Luftkammern, darum leicht und trotzdem fest [[spvoe]] [[anlvoe 1–2]]\n– Vögel halten ihre Körperwärme selbst gleich [[bwvog]]\nFedern pflegen und im Winter\n– Mit dem Schnabel putzen Vögel ihr Gefieder, man spricht von Gefiederpflege [[wrb 129]]\n– Enten und Gänse fetten ihr Gefieder mit dem Sekret der Bürzeldrüse ein [[gwf 67]]\n– Vögel, die im Winter bleiben, plustern sich bei der Futtersuche auf [[wrb 243, 260]]",
   "lernvoraussetzungen": "Die Kinder kennen Vögel und haben Federn schon gefunden oder gesehen. Dass Federn verschiedene Namen und Aufgaben haben, ist den meisten neu. Sie können zu zweit nach Schritten probieren, ankreuzen und kurze Sätze schreiben.",
   "lv": {
@@ -332,19 +365,19 @@
    ],
    "kons": [
     {
-     "t": "Basis arbeitet mit Daune und Schwungfeder und klebt Wortkarten",
+     "t": "Wortkarten für Kinder, die wenig schreiben",
      "art": "diff"
     },
     {
-     "t": "Erweitert beschreibt vier Federn und erklärt das Leichtsein",
+     "t": "Eigene Sätze und Erklärung des Leichtseins für schnelle Kinder",
      "art": "diff"
     },
     {
-     "t": "Federnamen mit Bild und echter Feder an die Tafel",
+     "t": "Federnamen mit Bild an der Tafel",
      "art": "sprache"
     },
     {
-     "t": "Federn kaufen, Kälteprobe und Klappbücher vorbereiten",
+     "t": "Federn testen, Beutel und Klappbücher vorbereiten, Allergien klären",
      "art": "orga"
     }
    ],
@@ -356,7 +389,206 @@
    "Der Schüler kann am Vogelbild richtig Deckfeder, Schwungfeder und Steuerfeder ihrem Platz zuordnen.",
    "Der Schüler kann im Klappbuch in eigenen Worten zu den Federn Ort und Aufgabe aufschreiben.",
    "Der Schüler kann mit dem Ergebnis der Kälteprobe nachvollziehbar begründen, warum Daunen für den Vogel wichtig sind."
-  ]
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Einer Federsorte fehlt",
+   "min": 6,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Think-Pair-Share"
+   ],
+   "tz": [
+    3,
+    4
+   ],
+   "lehrer": "Gibt jedem Paar eine Fehlt-Karte: „Stellt euch vor, einem Vogel fehlt genau diese Federsorte. Was wird für ihn schwer? Welche Probe zeigt das?“\nHört zwei Paare mit verschiedenen Karten an.",
+   "kinder": "Überlegen zu zweit und zeigen auf die passende Probe.\nSagen zum Beispiel: „Ohne Daunen friert er. Das hat der Beutel gezeigt.“",
+   "medien": [
+    {
+     "typ": "karten",
+     "ref": "k4",
+     "name": "Fehlt-Karten"
+    }
+   ],
+   "kommentar": "Der gedachte Ausfall verlangt, Aufgabe und Beleg zu verbinden. Das lohnt sich, wenn die Klappbücher früh fertig sind; für das Stundenziel ist es nicht nötig."
+  },
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Probenkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "1. Tropfen",
+      "r": "",
+      "bild": "zeichen:wasser"
+     },
+     {
+      "v": "2. Pusten",
+      "r": "",
+      "bild": "zeichen:wind"
+     },
+     {
+      "v": "3. Wedeln",
+      "r": "",
+      "bild": "zeichen:bewegen"
+     },
+     {
+      "v": "4. Glattstreichen",
+      "r": "",
+      "bild": "zeichen:fuehlen"
+     },
+     {
+      "v": "Kälte fühlen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M32 6v52M10 19l44 26M54 19L10 45M26 10l6 6 6-6M26 54l6-6 6 6'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Federnamen",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Deckfeder",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M32 62V14'/><path d='M32 12C48 18 52 36 32 52C12 36 16 18 32 12Z'/><path d='M32 24l10 6M32 34l10 6M32 24l-10 6M32 34l-10 6'/></svg>"
+     },
+     {
+      "v": "Daune",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M32 60V36'/><path d='M32 38C20 36 14 26 16 14M32 36C26 26 26 16 30 6M32 36C38 26 40 16 48 10M32 38C44 36 52 30 54 20M32 40C22 44 14 42 8 36M32 40C42 44 50 44 58 36'/></svg>"
+     },
+     {
+      "v": "Schwungfeder",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M20 62L44 6'/><path d='M44 6C54 16 52 34 28 48M44 6C36 10 26 26 24 48'/><path d='M37 22l11 2M33 31l12 3M29 40l9 3M36 23l-7 3M32 32l-6 3'/></svg>"
+     },
+     {
+      "v": "Steuerfeder",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M32 62V6'/><path d='M32 6C42 8 44 16 44 26V44L32 52L20 44V26C20 16 22 8 32 6Z'/><path d='M32 18l12 8M32 30l12 8M32 18l-12 8M32 30l-12 8'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Wortkarten Klappbuch",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "basis",
+    "saetze": 10,
+    "liste": [
+     {
+      "v": "Daune",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Schwungfeder",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "unter den Federn",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "am Flügel",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "hält warm",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "hilft beim Fliegen",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Fehlt-Karten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 4,
+    "liste": [
+     {
+      "v": "Keine Daunen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M32 60V36'/><path d='M32 38C20 36 14 26 16 14M32 36C26 26 26 16 30 6M32 36C38 26 40 16 48 10M32 38C44 36 52 30 54 20M32 40C22 44 14 42 8 36M32 40C42 44 50 44 58 36'/></svg>"
+     },
+     {
+      "v": "Keine Schwungfedern",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M20 62L44 6'/><path d='M44 6C54 16 52 34 28 48M44 6C36 10 26 26 24 48'/><path d='M37 22l11 2M33 31l12 3M29 40l9 3M36 23l-7 3M32 32l-6 3'/></svg>"
+     },
+     {
+      "v": "Keine Steuerfedern",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M32 62V6'/><path d='M32 6C42 8 44 16 44 26V44L32 52L20 44V26C20 16 22 8 32 6Z'/><path d='M32 18l12 8M32 30l12 8M32 18l-12 8M32 30l-12 8'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k5",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Was kann welche Feder?\n\nDeckfeder       bedeckt den Körper\nDaune           liegt darunter, hält warm\nSchwungfeder    am Flügel, zum Fliegen\nSteuerfeder     am Schwanz, zum Lenken\n\nAlle Federn sind sehr leicht."
+   }
+  ],
+  "vorher": [
+   {
+    "t": "Gereinigte Federn aus dem Handel besorgen: 36 Daunen, 36 Schwungfedern, 12 Deckfedern, 6 Steuerfedern und etwa 100 g lose Daunen",
+    "tage": 14
+   },
+   {
+    "t": "Eltern nach Federallergien fragen",
+    "tage": 14
+   },
+   {
+    "t": "Proben mit genau diesen Federn testen: Tropfen müssen auf der Deckfeder abrollen, die Fahne muss sich wieder schließen, der Daunenbeutel muss die Kälte deutlich länger abhalten",
+    "tage": 5
+   },
+   {
+    "t": "6 Daunenbeutel dicht füllen und zukleben, 6 leere Beutel flach verschließen, 12 Kühlakkus ins Gefrierfach legen",
+    "tage": 1
+   },
+   {
+    "t": "24 Klappbücher falten und einschneiden, ein Muster füllen, Karten drucken",
+    "tage": 1
+   }
+  ],
+  "dida": {
+   "exemplar": "An den Federn wird sichtbar, dass ein Körperteil in mehreren Bauweisen vorkommt und jede zu einer Aufgabe passt. Dieses Muster trägt auch für Zähne, Haare oder Füße. Vier Federsorten sind überschaubar und doch deutlich verschieden.",
+   "gegenwart": "Fast jedes Kind hat schon eine Feder gefunden und aufgehoben, manche schlafen unter Daunen oder tragen eine Daunenjacke. Dass die Fundfeder einen bestimmten Platz am Vogel hatte, ist den meisten neu.",
+   "zukunft": "Bau und Aufgabe zu verbinden, ist eine Grundfigur des Sachunterrichts und der Biologie. Wärmedämmung kehrt bei Kleidung, Tieren im Winter und später in Physik wieder, der Luftwiderstand bei Fallschirm und Flugzeug.",
+   "struktur": "Lage, Bau und Aufgabe gehören zusammen: Außen liegen Deckfedern, darunter die lockeren Daunen, an Flügel und Schwanz die festen Federn. Die lockere Daune hält warm, die geschlossene Fahne schiebt Luft. Alle sind leicht, was dem Fliegen nützt.",
+   "zugang": "Das Fühlen im Beutel stellt vor dem Sehen die Frage, warum zwei Federn so verschieden sind. Die Proben geben jedem Unterschied eine Handlung. Die Kälteprobe macht Wärmeschutz an der eigenen Hand spürbar.",
+   "reduktion": "Ausgewählt sind vier Federsorten mit je einer Hauptaufgabe. Schmuck, Tarnung, Mauser und der Feinbau aus Ästen und Häkchen bleiben weg oder werden nur an der Fahne berührt. „Eine Feder, eine Aufgabe“ ist vereinfacht: Deckfedern wärmen auch mit. Die Hauptaufgabe zu nennen, bleibt richtig.",
+   "bildung": "Die Kinder erfahren, dass hinter einem unscheinbaren Fundstück eine sinnvolle Bauweise steckt, die man durch Ausprobieren erschließen kann. Sie erleben, dass ihre Beobachtung als Beleg zählt und dass Achtung vor dem Tier auch heißt, Fundfedern liegen zu lassen.",
+   "lernaufgabe": "„Finde mit den Proben heraus, was jede Feder kann, und baue ein Klappbuch, mit dem du andere abfragen kannst.“ Die Proben liefern Belege, das Buch verlangt, sie mit Name und Ort zu ordnen. Das Abfragen zeigt dem Kind selbst, was es sicher weiß.",
+   "methodik": "Proben kommen vor den Namen am Vogelbild, damit der Platz eine Bedeutung hat. Zu zweit macht ein Kind und das andere sagt an, dann wird getauscht. Die Kälteprobe vergleicht beide Hände gleichzeitig und kommt ohne lose Daunen aus. Das Klappbuch steht am Ende, weil Verdecken und Aufklappen das Erinnern üben.",
+   "diff": "Alle führen die Proben durch, beschriften das Vogelbild und bauen ein Klappbuch. Basis schreibt mit Wortkarten zuerst zu Daune und Schwungfeder. Erweitert schreibt zu allen vier Federn eigene Sätze und erklärt das Leichtsein. Die Lehrkraft entscheidet am Forscherbogen: Wer den Satz zur Daune selbst schreibt, arbeitet ohne Wortkarten.",
+   "schwierig": "Federn werden beim Probieren zerzaust oder nass: Ersatz bereithalten und die Wasserprobe nur an der Deckfeder machen. Kinder spüren bei der Kälteprobe wenig Unterschied: länger zählen und nachsehen, ob der Daunenbeutel dick genug ist. „Die Daune ist zu dünn zum Wärmen“: zurück zum Beutel und vergleichen, welche Hand warm blieb.",
+   "momente": "Beim Pusten und Wedeln zeigt sich, ob ein Kind die Beobachtung beschreibt oder nur das Kreuz setzt. Am großen Vogel wird sichtbar, ob die Daune als verdeckte Feder verstanden ist. Bei der Warum-Frage zur Kälte hört man, ob Beobachtung und Aufgabe mit „weil“ verbunden werden."
+  }
  },
  "blaetter": [
   {
@@ -375,44 +607,33 @@
     },
     {
      "typ": "text",
-     "text": "**Deckfeder mit Wasser:**  ☐ Tropfen rollen ab   ☐ Tropfen ziehen ein\n**Daune, pusten:**  ☐ sie bewegt sich leicht   ☐ sie bleibt steif\n**Schwungfeder wedeln:**  ☐ Papier fliegt weg   ☐ Papier liegt still\n**Fahne streichen:**  ☐ sie hält wieder zusammen   ☐ sie bleibt offen\n**Kälte:**  ☐ Daunenbeutel hält Kälte ab   ☐ kein Unterschied"
+     "text": "**Deckfeder nass:**  ☐ Tropfen rollt ab  ☐ zieht ein\n**Daune pusten:**  ☐ wackelt leicht  ☐ bleibt steif\n**Feder wedeln:**  ☐ Papier fliegt  ☐ liegt still\n**Fahne streichen:**  ☐ geht zu  ☐ bleibt offen\n**Kälte:**  ☐ Daunen wärmen  ☐ gleich"
     },
     {
      "typ": "beschriften",
      "anw": "Welche Feder sitzt hier? Schreibe an die Striche.",
      "bildart": "eigen",
-     "src": "bilder/sachunterricht/tpw/voegel/stockente-a.webp",
-     "pkte": "Deckfeder | 54 | 52\nSchwungfeder | 32 | 40\nSteuerfeder | 14 | 46",
+     "src": "bilder/sachunterricht/vogel.svg",
+     "pkte": "Deckfeder | 61 | 40\nSchwungfeder | 33 | 55\nSteuerfeder | 20 | 71",
      "modus": "wort",
-     "ratio": 0.5
+     "ratio": 1.5,
+     "breite": 100
     },
     {
      "typ": "aufgabe",
      "anw": "Die Daune sieht man nicht. Wo sitzt sie und was tut sie?",
      "loesung": "Unter den anderen Federn. Sie hält warm.",
      "niveau": 0,
-     "z": 2,
+     "z": 1,
      "lin": "2"
-    }
-   ]
-  },
-  {
-   "id": "b2",
-   "name": "Wortkarten für das Klappbuch",
-   "s": {
-    "titel": "Wörter zum Ausschneiden (für zwei Kinder)",
-    "groesse": 16,
-    "lin": "2",
-    "klasse": "2"
-   },
-   "bs": [
+    },
     {
-     "typ": "wortkarten",
-     "woerter": "Daune, Schwungfeder, unter den Federn, am Flügel, hält warm, hilft beim Fliegen, Daune, Schwungfeder, unter den Federn, am Flügel, hält warm, hilft beim Fliegen",
-     "art": "karte",
-     "proZeile": 2,
-     "artikel": false,
-     "groesse": 2.4
+     "typ": "aufgabe",
+     "anw": "Schreibe zu einer Feder, was du beobachtet hast.",
+     "loesung": "Die Daune bewegt sich schon beim Pusten.",
+     "niveau": 2,
+     "z": 1,
+     "lin": "2"
     }
    ]
   }

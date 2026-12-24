@@ -57,7 +57,7 @@
      "subj": "Die Schülerinnen und Schüler",
      "bed": "zu zweit",
      "mass": "mit dem Verb am Ende des zweiten Teils",
-     "inhalt": "einen Satz mit „bevor“",
+     "inhalt": "einen Satz mit „bevor“ oder „während“",
      "op": "sprechen"
     },
     "th": [
@@ -68,8 +68,8 @@
     "kb": "Sprechen",
     "diff": {
      "an": true,
-     "basis": "durch Zusammenlegen und Vorlesen der Satzstreifen",
-     "erw": "mit „Bevor“ am Anfang"
+     "basis": "durch Zusammenlegen und Vorlesen der Satzstreifen und mit Vorspielen",
+     "erw": "auch mit „Bevor“ am Anfang"
     }
    },
    {
@@ -89,13 +89,13 @@
     "diff": {
      "an": true,
      "basis": "durch Vormachen und „Das geht nicht, weil …“",
-     "erw": "und dabei sagen, welches Wort wohin gerückt ist"
+     "erw": "und dabei sagen, welche Handlungen die Plätze getauscht haben"
     }
    },
    {
     "teile": {
      "subj": "Die Schülerinnen und Schüler",
-     "bed": "im Heft",
+     "bed": "auf einem gefalteten Blatt",
      "mass": "mit passendem Bild",
      "inhalt": "einen richtigen Satz und einen Quatschsatz",
      "op": "aufschreiben"
@@ -108,8 +108,8 @@
     "kb": "Schreiben",
     "diff": {
      "an": true,
-     "basis": "durch Abschreiben von den Satzstreifen",
-     "erw": "mit einem eigenen Satz mit „während“"
+     "basis": "mit den Streifen zu Socken und Schuhen, für den Quatschsatz zwei Wörter tauschen",
+     "erw": "mit eigenen Sätzen, auch mit „während“"
     }
    }
   ],
@@ -128,7 +128,7 @@
     "tz": [
      1
     ],
-    "lehrer": "Spielt stumm einen Morgen: zieht den Schuh an und will dann die Socke darüberziehen, trocknet trockene Hände ab und wäscht sie danach, beißt in die ungeschälte Banane.\nWartet auf die „Halt!“-Rufe.\nFragt: „Was ist verkehrt? Wie ist es richtig?“\nHält an der Tafel fest: „Erst … dann …“ und sagt: „Heute lernen wir ein neues Wort dafür: bevor.“",
+    "lehrer": "Spielt stumm einen Morgen: zieht den Schuh an und will die Socke darüberziehen, trocknet die Hände ab und wäscht sie danach, tut so, als beiße sie in die ungeschälte Banane.\nWartet auf die „Halt!“-Rufe.\nFragt: „Was ist verkehrt? Wie ist es richtig?“\nSagt: „Erst die Socke, dann der Schuh. Man kann auch sagen: Ich ziehe die Socken an, bevor ich die Schuhe anziehe.“ Lässt „bevor“ nachsprechen.",
     "kinder": "Lachen und rufen „Halt!“.\nSagen: „Erst die Socke, dann der Schuh!“, „Erst waschen, dann abtrocknen!“\nSprechen das neue Wort nach: „bevor“.",
     "medien": [
      {
@@ -155,8 +155,8 @@
      2,
      3
     ],
-    "lehrer": "Macht einmal vor: legt zwei Bildkarten und sagt: „Ich ziehe die Socken an, bevor ich die Schuhe anziehe.“ Klopft auf „anziehe“.\nGibt jedem Paar einen Umschlag mit zwei Handlungspaaren und den Streifen.\nSagt: „Legt und sprecht. Dann tauscht die Karten. Stimmt der Satz noch?“\nGeht herum und fragt: „Welches Tuwort steht ganz hinten?“",
-    "kinder": "Legen die Karten in die Reihe und sprechen den Satz.\nTauschen die Karten und lachen über den Quatsch: „Ich ziehe die Schuhe an, bevor ich die Socken anziehe.“\nErklären, warum das nicht geht.\nZeigen auf das Tuwort am Ende.",
+    "lehrer": "Macht einmal vor: legt zwei Bildkarten, sagt den Satz und klopft auf „anziehe“.\nGibt jedem Paar einen Umschlag: „Legt und sprecht. Dann tauscht nur die zwei Bilder. Stimmt der Satz noch?“\nGeht herum und fragt: „Welches Tuwort steht ganz hinten? Geht das wirklich so?“\nLässt zum Schluss drei Paare einen richtigen Satz und einen Quatschsatz vorsprechen.",
+    "kinder": "Legen die Karten nebeneinander und sprechen den Satz.\nTauschen die Bilder und lachen über den Quatsch: „Ich ziehe die Schuhe an, bevor ich die Socken anziehe.“\nErklären, warum das nicht geht, und zeigen auf das Tuwort am Ende.",
     "medien": [
      {
       "typ": "karten",
@@ -183,11 +183,11 @@
     "teile": [
      {
       "n": "Basis",
-      "t": "Legt Bildkarten und die zwei Streifen zusammen und liest den Satz vor."
+      "t": "Legt Bildkarten und Streifen zusammen und liest vor. Dann tauscht es die Bilder und spielt den Quatschsatz vor."
      },
      {
       "n": "Erweitert",
-      "t": "Sagt den Satz auch mit „Bevor“ am Anfang und hört, dass das Tuwort „ziehe“ nach vorn rückt: „Bevor ich die Schuhe anziehe, ziehe ich die Socken an.“"
+      "t": "Sagt jeden Satz auch mit „Bevor“ am Anfang und hört, dass „ziehe“ dann gleich nach dem ersten Teil kommt."
      }
     ]
    },
@@ -195,7 +195,8 @@
     "phase": "Spielphase: Während ich … Ratet!",
     "min": 9,
     "soz": [
-     "kl"
+     "kl",
+     "pa"
     ],
     "ort": "Halbkreis",
     "methoden": [
@@ -203,19 +204,24 @@
      "Lernspiel"
     ],
     "tz": [
-     3
+     2
     ],
-    "lehrer": "Geht auf der Stelle und summt dabei: „Ich summe, während ich gehe.“\nSchreibt „während“ an die Tafel.\nRuft nacheinander vier Kinder nach vorn. Jedes zieht eine Karte „Zwei auf einmal“ und spielt beides zugleich, danach erfinden Kinder eigene Paare.\nLässt die Zuschauer den Satz bauen und das Tuwort hinten hören.",
-    "kinder": "Spielen zum Beispiel winken und hüpfen oder lesen und essen.\nDie anderen raten: „Du hüpfst, während du winkst.“\nBewegen sich kurz mit und machen nach.",
+    "lehrer": "Geht auf der Stelle und summt: „Ich summe, während ich gehe.“\nSchreibt „während“ an und fragt: „Geht das nacheinander?“\nLässt zwei Kinder eine Karte „Zwei auf einmal“ vorspielen und die Klasse den Satz bauen.\nDann spielen alle zu zweit: „Eines macht zwei Dinge zugleich, das andere sagt den Satz. Dann tauscht.“\nRuft am Ende zwei Paare nach vorn.",
+    "kinder": "Raten beim Vorspielen: „Du hüpfst, während du winkst.“\nDenken sich zu zweit eigene Paare aus, spielen und sprechen im Wechsel.\nHören, dass das Tuwort nach „während“ wieder hinten steht.",
     "medien": [
      {
       "typ": "karten",
       "ref": "k3",
       "name": "Zwei auf einmal"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Tafelbild"
      }
     ],
-    "kommentar": "Gleichzeitigkeit lässt sich nur spielen, nicht in eine Reihe legen. Der Gegensatz zu „bevor“ wird körperlich spürbar.",
-    "kommentarAp": "Wer nicht vorn spielen mag, rät nur. Die Bewegung lockert nach der Partnerarbeit."
+    "kommentar": "Gleichzeitigkeit kann man nicht in eine Reihe legen, aber spielen. In der Paarrunde spricht jedes Kind selbst mehrere Sätze, statt nur vier Kindern zuzusehen.",
+    "kommentarAp": "Wer nicht vor der Klasse spielen mag, spielt nur mit dem Partnerkind. Die Bewegung lockert nach der Partnerarbeit."
    },
    {
     "phase": "Schreibphase: Richtig und Quatsch",
@@ -231,7 +237,7 @@
     "tz": [
      4
     ],
-    "lehrer": "Gibt jedem Paar ein A4-Blatt, quer, in der Mitte geknickt.\nSagt: „Links ein richtiger Satz mit Bild, rechts ein Quatschsatz mit Bild.“\nZeigt an der Tafel: Komma vor „bevor“ und „während“.\nHilft beim Abschreiben und lässt leise vorlesen.",
+    "lehrer": "Gibt jedem Paar ein geknicktes Blatt: „Links ein richtiger Satz mit Bild, rechts ein Quatschsatz mit Bild.“\nZeigt an der Tafel das Komma vor „bevor“ und „während“.\nHilft beim Schreiben und lässt leise vorlesen.",
     "kinder": "Malen und schreiben gemeinsam: Ein Kind schreibt links, das andere rechts, beide malen.\nLesen ihre Sätze leise vor.\nWer früh fertig ist, schreibt ein drittes Paar mit „während“.",
     "medien": [
      {
@@ -241,12 +247,12 @@
      },
      {
       "typ": "karten",
-      "ref": "k1",
-      "name": "Handlungskarten"
+      "ref": "k4",
+      "name": "Tafelbild"
      },
      {
       "typ": "frei",
-      "name": "A4-Blätter, Bleistifte, Buntstifte"
+      "name": "12 geknickte A4-Blätter, Bleistifte, Buntstifte"
      }
     ],
     "kommentar": "Das Nebeneinander von richtig und verkehrt hält die Einsicht fest. Das Komma wird gezeigt, aber noch nicht als Regel abgefragt.",
@@ -263,11 +269,11 @@
     "teile": [
      {
       "n": "Basis",
-      "t": "Wählt ein Streifenpaar, schreibt es ab und malt dazu."
+      "t": "Schreibt links den Satz von den Streifen zu Socken und Schuhen ab. Rechts schreibt es ihn noch einmal und tauscht dabei „Socken“ und „Schuhe“."
      },
      {
       "n": "Erweitert",
-      "t": "Schreibt eigene Sätze, einen davon mit „Bevor“ am Anfang oder mit „während“."
+      "t": "Schreibt eigene Sätze, einen mit „Bevor“ am Anfang oder mit „während“."
      }
     ]
    },
@@ -286,8 +292,8 @@
      2,
      3
     ],
-    "lehrer": "Hängt vier Blätter auf und liest je einen Satz vor.\nBittet: „Daumen hoch, wenn es geht, Daumen runter bei Quatsch.“\nFragt: „Wann sage ich bevor, wann während?“\nSammelt: bevor heißt nacheinander, während heißt gleichzeitig.",
-    "kinder": "Zeigen mit dem Daumen und begründen: „Man kann nicht essen, bevor man schält.“\nSagen: „Bevor ist zuerst das eine, dann das andere. Während ist zusammen.“",
+    "lehrer": "Hängt vier Blätter auf und liest je einen Satz vor.\nBittet: „Daumen hoch, wenn es so geht, Daumen runter bei Quatsch.“ Fragt jeweils: „Warum?“\nFragt: „Wann sage ich bevor, wann während?“\nSammelt: bevor heißt nacheinander, während heißt gleichzeitig.",
+    "kinder": "Zeigen mit dem Daumen und begründen: „Erst muss man die Banane schälen, dann kann man sie essen.“\nSagen: „Bevor ist erst das eine, dann das andere. Während ist zusammen.“",
     "medien": [
      {
       "typ": "karten",
@@ -303,9 +309,9 @@
     "kommentarAp": "Alle Blätter kommen später in die Klassen-Bilderreihe."
    }
   ],
-  "material": "Für den Einstieg: 1 Schuh, 1 Socke, 1 Handtuch, 1 Banane\n12 Umschläge mit Karten (je 2 Handlungspaare und Streifen), 12 A4-Blätter, Magnete",
-  "notizen": "Didaktischer Schwerpunkt\n– „bevor“ ordnet zwei Handlungen nacheinander, „während“ sagt, dass sie gleichzeitig geschehen.\n– Im Teil mit dem Bindewort steht das Tuwort am Ende. Das wird gehört und gezeigt, nicht als Regel auswendig gelernt.\nDifferenzierung\n– Basis: Bildkarten und Satzstreifen zusammenlegen, abschreiben.\n– Erweitert: mit „Bevor“ beginnen, eigener während-Satz.\n– Kinder mit wenig Deutsch sprechen die Sätze mit den Karten nach und machen die Handlung vor.\nUmschläge\n– Je Umschlag zwei verschiedene Paare. So hat jedes Paar mehrere Sätze, und in der Klasse kommen alle fünf vor.\nWenn die Zeit knapp wird\n– Nur den richtigen Satz schreiben, den Quatschsatz mündlich sagen.",
-  "sachanalyse": "Zeit ausdrücken\n– Bindewörter wie seit, als, nachdem, während und bevor ordnen Zeit ein [[gsg 117–119]]\n– Ein Hauptsatz und ein Nebensatz bilden einen zusammengesetzten Satz, etwa mit „während“ [[gsg 114]]\nBau des Satzes\n– Das gebeugte Verb rückt im Nebensatz ans Ende [[gsg 116]]\n– Im Hauptsatz bleibt es an der zweiten Stelle [[gsg 115]]\n– Der Teil mit dem Bindewort darf auch zuerst kommen, dann wird er hervorgehoben [[gsg 123]]\n– Zwischen beide Teile gehört ein Komma [[gsg 123]]\nWas Kinder können\n– Einsprachige Kinder bringen die Verbstellung beim Schuleintritt meist mit [[sks 20]]\n– Kinder, die Deutsch als Zweitsprache lernen, brauchen dafür oft mehr Zeit [[sks 20]]",
+  "material": "1 Schuh, 1 Socke, 1 Handtuch, 1 Banane\n12 Umschläge, 12 A4-Blätter, Magnete\nBleistifte und Buntstifte",
+  "notizen": "Plan B\n– Wird die Zeit knapp, schreiben die Paare nur den richtigen Satz und sagen den Quatschsatz mündlich.\n– Ist die Klasse beim Spielen zu laut, spielen nur vier Kinder nacheinander vorn und alle sprechen den Satz im Chor.\nErwartete Ergebnisse\n– „Ich trage Zahnpasta auf, bevor ich die Zähne putze.“\n– Quatsch: „Ich esse das Brot, bevor ich es schmiere.“\n– „Ich summe, während ich gehe.“\nOrganisation\n– Je Umschlag zwei verschiedene Kartenpaare mit passenden Streifen. In der Klasse kommen alle fünf vor.\nSicherheit und Hygiene\n– Die Banane wird nur zum Schein angebissen. Beim Vorspielen Abstand zu Tischen halten.",
+  "sachanalyse": "Zeit ausdrücken\n– Bindewörter wie seit, als, nachdem, während und bevor ordnen Zeit ein [[gsg 117–119]]\n– Ein Hauptsatz und ein Nebensatz bilden einen zusammengesetzten Satz, etwa mit „während“ [[gsg 114]]\nBau des Satzes\n– Das gebeugte Verb rückt im Nebensatz ans Ende [[gsg 116]]\n– Im Hauptsatz bleibt es an der zweiten Stelle [[gsg 115]]\n– Der Teil mit dem Bindewort darf auch zuerst kommen, dann wird er hervorgehoben [[gsg 123]]\n– Zwischen beide Teile gehört ein Komma [[gsg 123]]\nWas Kinder können\n– Einsprachige Kinder bringen die Verbstellung beim Schuleintritt meist mit [[sks 20]]\n– Kinder, die Deutsch als Zweitsprache lernen, können zu Schulbeginn mit Nebensätzen noch Schwierigkeiten haben, man beobachtet die Entwicklung [[sks 20]]",
   "lernvoraussetzungen": "Die Kinder lesen kurze Sätze, schreiben einfache Sätze ab und kennen Abläufe wie Anziehen und Waschen aus dem Alltag. Partnerarbeit mit Karten ist vertraut.",
   "lv": {
    "vw": [
@@ -519,12 +525,12 @@
       "bild": ""
      },
      {
-      "v": "lesen und essen (Pantomime)",
+      "v": "lesen und essen",
       "r": "",
       "bild": ""
      },
      {
-      "v": "klatschen und sich drehen",
+      "v": "klatschen und drehen",
       "r": "",
       "bild": ""
      }
@@ -539,10 +545,46 @@
   ],
   "ziele": [
    "Die Schülerinnen und Schüler können mit zwei Bildkarten in der Reihenfolge des Geschehens zwei Handlungen aus dem Alltag ordnen.",
-   "Die Schülerinnen und Schüler können zu zweit mit dem Verb am Ende des zweiten Teils einen Satz mit „bevor“ sprechen.",
+   "Die Schülerinnen und Schüler können zu zweit mit dem Verb am Ende des zweiten Teils einen Satz mit „bevor“ oder „während“ sprechen.",
    "Die Schülerinnen und Schüler können beim Umstellen der Bildkarten durch Vergleichen erklären, warum ein umgestellter Satz mit „bevor“ Quatsch sein kann.",
-   "Die Schülerinnen und Schüler können im Heft mit passendem Bild einen richtigen Satz und einen Quatschsatz aufschreiben."
-  ]
+   "Die Schülerinnen und Schüler können auf einem gefalteten Blatt mit passendem Bild einen richtigen Satz und einen Quatschsatz aufschreiben."
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Satz drehen oder Bilder tauschen?",
+   "min": 5,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Unterrichtsgespräch"
+   ],
+   "tz": [
+    2,
+    3
+   ],
+   "lehrer": "Legt an der Tafel die zwei Streifen zum Zähneputzen um: „Bevor ich die Zähne putze, trage ich Zahnpasta auf.“\nFragt: „Ist das jetzt auch Quatsch? Macht es mit euren Karten.“",
+   "kinder": "Drehen ihre Streifen um, sprechen und spielen die Handlung.\nStellen fest: „Die Teile sind getauscht, aber ich mache es in derselben Reihenfolge. Es ist kein Quatsch.“",
+   "medien": [
+    {
+     "typ": "karten",
+     "ref": "k2",
+     "name": "Satzstreifen bevor"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn die Schreibblätter früh fertig sind. Die Kinder unterscheiden zwei Arten des Umstellens: Die Sätze zu drehen ändert den Sinn nicht, die Handlungen zu tauschen schon."
+  },
+  "dida": {
+   "exemplar": "An „bevor“ und „während“ wird sichtbar, dass ein kleines Wort die Reihenfolge von Ereignissen festlegt, unabhängig davon, was man zuerst sagt. Dieses Prinzip kehrt bei „nachdem“, „bis“ und „als“ wieder. Wer es an Socken und Schuhen geprüft hat, kann auch Anleitungen und Rezepte genau lesen.",
+   "gegenwart": "Zweitklässler hören Zeitsätze jeden Tag: Hände waschen, bevor ihr esst. Oft wird nur der erste Teil verstanden und in der gehörten Reihenfolge gehandelt. In der Stunde prüfen sie mit Bildern, was wirklich zuerst kommt.",
+   "zukunft": "Vorgangsbeschreibungen in Klasse 3 und 4 verlangen Reihenfolge und Gleichzeitigkeit in Sätzen. Die Kommasetzung vor dem Bindewort wird dort zur Regel, hier ist sie nur zu sehen. Auch Versuchsanleitungen im Sachunterricht arbeiten mit „bevor“.",
+   "struktur": "Zwei Handlungen stehen in einem zeitlichen Verhältnis, das Bindewort benennt es. Bei „bevor“ geschieht die Handlung im Hauptsatz zuerst, bei „während“ laufen beide zugleich. Die Stellung der Satzteile kann man wechseln, ohne das Verhältnis zu ändern.",
+   "zugang": "Ein sichtbar verkehrter Morgen fordert Widerspruch heraus, und der Widerspruch braucht Sprache. Mit den Bildkarten können die Kinder den Fehler selbst herstellen und wieder reparieren. Dass Quatsch erlaubt ist, macht das Ausprobieren ungefährlich.",
+   "reduktion": "Aus den Zeitwörtern sind nur „bevor“ und „während“ gewählt, weil eines ein Nacheinander und eines ein Zugleich zeigt. „Nachdem“ bleibt weg, weil es zusätzlich eine andere Zeitform verlangt. Das Komma wird geschrieben, aber nicht als Regel geprüft, Begriffe wie Nebensatz fallen nicht.",
+   "methodik": "Erst handeln und sprechen, dann spielen, zuletzt schreiben: Der Satz ist mehrfach im Mund gewesen, bevor er aufs Blatt soll. Der Tausch der Bilder ist der eigentliche Versuch, er verändert nur die Bedeutung und lässt den Satzbau stehen. Ein Lückentext würde das Wort abfragen, ohne die Folge prüfbar zu machen.",
+   "diff": "Alle legen, sprechen, tauschen und gestalten ein Blatt. Die Basis hat Streifen als Vorlage, spielt den Quatsch vor und tauscht beim Schreiben nur zwei Wörter. Erweitert beginnt Sätze mit „Bevor“ und erfindet während-Sätze. Entschieden wird beim Legen: Wer den Satz ohne Streifen richtig sagt, arbeitet erweitert weiter.",
+   "schwierig": "Kinder meinen, das zuerst Gesagte geschehe zuerst: Die Lehrkraft lässt den Satz mit „Bevor“ am Anfang vorspielen. Nach „bevor“ rutscht das Tuwort nach vorn: Sie spricht den Satz richtig vor und klopft auf das letzte Wort. Beim Quatschsatz bleiben manche beim richtigen Satz: Dann werden die beiden Bildkarten noch einmal sichtbar getauscht."
+  }
  },
  "blaetter": []
 }

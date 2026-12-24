@@ -113,13 +113,16 @@
      "Stummer Impuls",
      "Unterrichtsgespräch"
     ],
-    "tz": [],
-    "lehrer": "Heftet drei Karten ungeordnet an die Tafel: Auto, Buchdruck, Computer.\nFragt: „Was gab es zuerst? Wie weit liegen die Erfindungen auseinander?“\nLässt drei Kinder die Karten auf einem Tafelstrich anordnen und lässt die Lage zunächst so stehen.",
+    "tz": [
+     2
+    ],
+    "lehrer": "Heftet drei große Karten ungeordnet an die Tafel: Auto, Buchdruck, Computer.\nFragt: „Was gab es zuerst? Wie weit liegen die Erfindungen auseinander?“\nLässt drei Kinder die Karten auf einem Tafelstrich mit der Marke „heute“ anordnen und lässt die Lage so stehen.\nSchreibt die Forscherfrage darüber und nennt das Ziel: „Wir finden heraus, wie alt Erfindungen wirklich sind.“",
     "kinder": "Vermuten die Reihenfolge und die Abstände, zum Beispiel „Der Buchdruck ist viel älter als das Auto“.\nHängen die Karten um und erklären, warum.",
     "medien": [
      {
-      "typ": "blatt",
-      "ref": "b1"
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Tafelkarten"
      },
      {
       "typ": "frei",
@@ -143,16 +146,21 @@
      1,
      2
     ],
-    "lehrer": "Spannt die sechs Meter lange Schnur durch den Raum und markiert ein Ende mit „heute“.\nErklärt den Maßstab: „Ein Meter ist 1 000 Jahre. Zehn Zentimeter sind 100 Jahre. Ein Zentimeter sind 10 Jahre.“\nLegt die Meterstellen gemeinsam fest und hängt die Karte Rad bei fünf Metern auf.\nRechnet am Buchdruck laut vor: „2027 minus 1450 sind 577, gerundet 580 Jahre. Das sind 58 Zentimeter.“",
-    "kinder": "Messen die Meterstellen mit dem Maßband und zählen die Jahrtausende mit.\nRechnen beim Buchdruck mit und zeigen 58 Zentimeter am Maßband.",
+    "lehrer": "Spannt die sechs Meter lange Schnur durch den Raum und markiert ein Ende mit „heute“.\nErklärt den Maßstab: „Ein Meter ist 1 000 Jahre. Zehn Zentimeter sind 100 Jahre. Ein Zentimeter sind 10 Jahre.“\nLegt die Meterstellen gemeinsam fest und hängt die Karte Rad bei fünf Metern auf.\nRechnet am Buchdruck laut vor: „2027 minus 1450 sind 577, gerundet 580 Jahre. Das sind 58 Zentimeter.“\nHängt den Buchdruck auf und fragt: „Wo ist jetzt das meiste Stück Schnur, vor oder nach dem Buchdruck?“",
+    "kinder": "Messen die Meterstellen mit dem Maßband und zählen die Jahrtausende mit.\nRechnen beim Buchdruck mit und zeigen 58 Zentimeter am Maßband.\nSehen: „Zwischen Rad und Buchdruck sind mehr als vier Meter. Bis heute ist es nur ein kurzes Stück.“",
     "medien": [
      {
       "typ": "blatt",
       "ref": "b1"
      },
      {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Tafelbild"
+     },
+     {
       "typ": "frei",
-      "name": "Schnur, mindestens 6 m, Maßband, Wäscheklammern"
+      "name": "Schnur mindestens 6 m, Maßband, Wäscheklammern"
      }
     ],
     "kommentar": "Erst ein gemeinsames Beispiel, dann eigene Rechnungen. Der Maßstab verbindet Zeit mit einer Länge, die man sehen und abschreiten kann."
@@ -171,8 +179,8 @@
      1,
      2
     ],
-    "lehrer": "Teilt sechs Gruppen je eine Erfindungskarte aus: Dampfmaschine, Laufmaschine, Telefon, Auto, Computer, Smartphone.\nStellt das Blatt „Unser Platz auf der Zeitschnur“ vor und klärt „runden auf Zehner“.\nBerät beim Rechnen und lässt jede Gruppe erst rechnen, dann messen, dann aufhängen.",
-    "kinder": "Rechnen aus, wie lange ihre Erfindung her ist, runden und bestimmen die Zentimeter.\nMessen vom Ende „heute“ aus und hängen ihre Karte auf.\nSchnelle Gruppen suchen eine Marke für ihr eigenes Geburtsjahr.",
+    "lehrer": "Teilt sechs Gruppen je eine Erfindungskarte aus: Dampfmaschine, Laufmaschine, Telefon, Auto, Computer, Smartphone.\nStellt das Blatt „Unser Platz auf der Zeitschnur“ vor und klärt „runden auf Zehner“.\nZeigt den Trick gegen das Gedränge: „Die Klammer sitzt genau an eurer Stelle. Die Karte hängt darunter an einem Faden.“ Gibt jeder Gruppe einen anderen Faden.\nBerät beim Rechnen und lässt jede Gruppe erst rechnen, dann messen, dann aufhängen.",
+    "kinder": "Rechnen aus, wie lange ihre Erfindung her ist, runden und bestimmen die Zentimeter.\nMessen vom Ende „heute“ aus, klammern die Stelle und lassen ihre Karte am Faden hängen.\nDie Nachbargruppe misst nach.",
     "medien": [
      {
       "typ": "blatt",
@@ -183,12 +191,21 @@
       "ref": "b1"
      },
      {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Lösungen"
+     },
+     {
+      "typ": "frei",
+      "name": "6 Klammern mit verschieden langen Fäden"
+     },
+     {
       "typ": "werkz",
       "ref": "timer",
       "name": "Timer"
      }
     ],
-    "kommentar": "Jede Gruppe verantwortet eine Karte, die am Ende gebraucht wird. Die Rechnung wird durch das Messen geprüft: Liegen Karten an unerwarteter Stelle, lohnt das Nachrechnen.",
+    "kommentar": "Jede Gruppe verantwortet eine Karte, die am Ende gebraucht wird. Das Nachmessen durch die Nachbarn prüft Rechnung und Maßstab. Die Fäden halten die genaue Stelle fest, obwohl sechs Karten auf 26 Zentimeter zusammenrücken.",
     "auftrag": [
      "15 Minuten",
      "Rechnet, messt und hängt eure Karte auf.",
@@ -197,6 +214,16 @@
      "Fertig, wenn eure Karte an der Schnur hängt und die Zahlen auf dem Blatt stehen.",
      "Die Nachbargruppe misst nach.",
      "Blatt „Unser Platz auf der Zeitschnur“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Rechnet die vorgegebene Aufgabe „2027 minus Jahr“ mit den Zahlen stellengerecht untereinander und misst zu zweit am Maßband ab (Aufgaben 1, 2, 4)."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Bestimmt zusätzlich den Abstand zum Buchdruck (Aufgabe 3) und setzt eine eigene kleine Klammer für das Geburtsjahr eines Kindes, das das möchte, oder für das Jahr 2017."
+     }
     ]
    },
    {
@@ -214,12 +241,18 @@
      2,
      3
     ],
-    "lehrer": "Lässt jede Gruppe ihre Karte nennen, in der Reihenfolge von früher nach heute.\nFragt: „Was fällt euch auf?“ und „Warum passen die Karten ganz rechts kaum nebeneinander?“\nZeigt die Vermutung vom Anfang und lässt sie verbessern.\nHält fest: „Das Rad ist sehr alt. Viele Erfindungen, die wir kennen, sind noch jung.“",
-    "kinder": "Stellen ihre Karte vor, zum Beispiel „Unser Auto gibt es seit ungefähr 140 Jahren“.\nBemerken: „Zwischen Rad und Buchdruck ist viel Platz, danach wird es eng.“\nOrdnen die Tafelkarten neu und begründen.",
+    "lehrer": "Lässt jede Gruppe ihre Karte nennen, in der Reihenfolge von früher nach heute.\nFragt: „Was fällt euch auf?“ und „Warum brauchten wir ganz rechts verschieden lange Fäden?“\nZeigt die Vermutung vom Anfang und lässt sie verbessern.\nHält den Merksatz an der Tafel fest: „Das Rad ist sehr alt. Viele Erfindungen, die wir kennen, sind noch jung.“",
+    "kinder": "Stellen ihre Karte vor, zum Beispiel „Unser Auto gibt es seit ungefähr 140 Jahren“.\nBemerken: „Zwischen Rad und Buchdruck ist viel Platz, danach wird es eng.“\nOrdnen die Tafelkarten neu und begründen mit dem Abstand.",
     "medien": [
      {
-      "typ": "blatt",
-      "ref": "b1"
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Tafelkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Tafelbild"
      },
      {
       "typ": "frei",
@@ -260,8 +293,8 @@
      3,
      4
     ],
-    "lehrer": "Fragt: „Was wurde durch eure Erfindung leichter? Was wurde schwieriger?“\nGibt ein Beispiel: „Durch den Buchdruck gab es mehr Lesestoff. Der Beruf des Setzers ist später weggefallen.“\nVerteilt die Zeitleiste als Lupe für die letzten Jahrhunderte und fragt: „Wo läge hier das Rad?“\nLässt nach der Stillarbeit in der Gruppe die Vor- und Nachteile vergleichen.",
-    "kinder": "Schreiben zuerst allein einen Vorteil und einen Nachteil ihrer Erfindung auf.\nVergleichen in der Gruppe und einigen sich auf den wichtigsten Punkt.\nTragen die Erfindungen in die Zeitleiste ein und begründen: „Das Rad passt nicht auf die Leiste, es läge weit links.“",
+    "lehrer": "Fragt: „Was wurde durch eure Erfindung leichter? Was wurde schwieriger? Und für wen?“\nGibt ein Beispiel: „Durch den Buchdruck gab es mehr Lesestoff. Der Beruf des Setzers ist später weggefallen.“\nLässt erst allein schreiben (Blatt, Aufgaben 4 bis 6), dann in der Gruppe den wichtigsten Vorteil und Nachteil auf zwei Satzstreifen schreiben.\nVerteilt danach die Lupe: „Hier sind die letzten 600 Jahre viel größer. Wo läge das Rad?“",
+    "kinder": "Schreiben zuerst allein Vorteil, Nachteil und eine Verbesserung auf.\nEinigen sich in der Gruppe und beschriften die zwei Satzstreifen.\nTragen die Erfindungen in die Lupe ein, rechnen einen Abstand aus und begründen: „Das Rad passt nicht auf die Leiste, es läge weit links.“",
     "medien": [
      {
       "typ": "blatt",
@@ -270,17 +303,36 @@
      {
       "typ": "blatt",
       "ref": "b3"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Satzstreifen"
+     },
+     {
+      "typ": "frei",
+      "name": "dicke Stifte"
      }
     ],
     "kommentar": "Die Kinder bewerten nicht nur, ob eine Erfindung „gut“ ist, sondern für wen und womit. So erleben sie, dass dieselbe Erfindung Vorteile und Nachteile haben kann.",
     "auftrag": [
-     "20 Minuten",
-     "Schreibt Folgen auf und füllt die Zeitleiste aus.",
+     "25 Minuten",
+     "Schreibt Folgen auf, gebt eurer Gruppe zwei Streifen und füllt die Lupe aus.",
      "Erst allein, dann in der Gruppe",
-     "Stichwörter auf dem Blatt, Wortspeicher der Zeitleiste",
-     "Fertig, wenn ein Vorteil, ein Nachteil und die Zeitleiste ausgefüllt sind.",
+     "Stichwörter auf dem Blatt, Satzstreifen, Wortspeicher der Lupe",
+     "Fertig, wenn zwei Streifen beschriftet und die Lupe ausgefüllt sind.",
      "Vergleicht in der Gruppe, ob der Nachteil wirklich zu eurer Erfindung passt.",
      "Blätter „Unser Platz auf der Zeitschnur“ (Folgen) und „Die Lupe“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Wählt ein Stichwort (Arbeit, Wege, Nachrichten, Energie, Berufe) und schreibt dazu je einen Satz mit dem Satzanfang. Füllt in der Lupe zuerst die Kästchen aus."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Schreibt eine Verbesserung auf, die einen Nachteil kleiner macht, und erklärt, ob sie dabei einen neuen Nachteil bringt."
+     }
     ]
    },
    {
@@ -298,19 +350,24 @@
      3,
      4
     ],
-    "lehrer": "Fragt: „Was hat dich an der Schnur überrascht?“\nFragt weiter: „Welche Erfindung möchtest du verbessern und warum?“\nLässt mit dem Daumen einschätzen: „Ich kann erklären, wie ich eine Karte an die richtige Stelle hänge.“",
-    "kinder": "Antworten zum Beispiel: „Dass das Auto noch gar nicht so alt ist.“\nNennen eine Verbesserung, zum Beispiel ein Auto, das weniger Energie braucht.\nSchätzen sich ein.",
+    "lehrer": "Geht mit der Klasse zur Schnur. Jede Gruppe klemmt ihre zwei Satzstreifen unter ihre Karte und liest sie vor.\nFragt: „Gilt der Vorteil für alle Menschen gleich?“\nFragt weiter: „Was hat dich an der Schnur überrascht?“\nLässt mit dem Daumen einschätzen: „Ich kann erklären, wie ich eine Karte an die richtige Stelle hänge.“",
+    "kinder": "Lesen ihre Streifen vor, zum Beispiel „Ein Vorteil ist, dass man mit dem Auto schnell weit kommt.“\nWenden ein: „Wer kein Auto hat, hat davon weniger, hört aber den Lärm.“\nAntworten: „Dass das Smartphone nur drei Zentimeter von heute weg ist.“\nSchätzen sich ein.",
     "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Satzstreifen"
+     },
      {
       "typ": "frei",
       "name": "Zeitschnur"
      }
     ],
-    "kommentar": "Das Blitzlicht sichert die Einsicht in eigenen Worten. Die Daumenprobe zeigt, wer beim Maßstab noch Unterstützung braucht."
+    "kommentar": "Die Streifen unter den Karten sichern die Folgen für alle und hängen dort, wo die Erfindung zeitlich steht. Die Frage nach den verschiedenen Menschen verhindert ein bloßes „gut“ oder „schlecht“."
    }
   ],
-  "material": "Blatt „Erfindungskarten“ einmal gedruckt und ausgeschnitten, Karten Auto, Buchdruck und Computer zusätzlich für die Tafel\nSchnur oder Wäscheleine, mindestens 6 m, Wäscheklammern, Maßbänder oder Meterstäbe\nBlätter „Unser Platz auf der Zeitschnur“ und „Die Lupe“ je Kind\nVorher: Raum oder Flur mit 6 m Länge freiräumen, ein Ende als „heute“ kennzeichnen\nDie Rechnungen gelten für das Jahr 2027. In einem anderen Jahr die Jahreszahl und die Ergebnisse auf dem Blatt „Unser Platz auf der Zeitschnur“ ersetzen",
-  "notizen": "Didaktischer Schwerpunkt\n– Im Mittelpunkt stehen die Abstände in der Zeit: Die Reihenfolge allein zeigt nicht, wie weit die Erfindungen auseinander liegen. Erst der Maßstab macht das sichtbar.\n– Die Folgen werden an einer Erfindung abgewogen, nicht an allen.\n– Beim Rad genügt die Angabe „über 5 000 Jahre“, die Karte hängt bei fünf Metern.\n\nDifferenzierung\n– Basis: vorgegebene Rechnung, Zahlen stellengerecht untereinander schreiben, Messen mit Partner, Stichwörter für die Folgen.\n– Erweitert: Abstand zweier Erfindungen berechnen, eigenes Geburtsjahr einordnen, Verbesserung für einen Nachteil erfinden.\n– Sprache: „vor ungefähr … Jahren“, „länger her als“, „ein Vorteil ist, dass …“ an der Tafel.\n\nWenn die Zeit knapp wird\n– Die Lupe wird zur Hausaufgabe, die Folgen werden nur mündlich in der Gruppe besprochen.",
+  "material": "Schnur oder Wäscheleine, mindestens 6 m\n6 Maßbänder oder Meterstäbe\n20 Wäscheklammern, 6 Wollfäden von 10 bis 60 cm\n6 dicke Stifte, Timer",
+  "notizen": "Plan B\n– Kein 6 m langer Platz: Schnur im Zickzack zwischen Stühlen spannen oder auf den Flur gehen.\n– Zeit knapp: Die Lupe wird Hausaufgabe, die Satzstreifen bleiben.\nErwartete Ergebnisse\n– Zahlen im Lösungsblatt. Beim Rad genügt „über 5 000 Jahre“, die Karte hängt bei fünf Metern.\n– Folgen zum Beispiel: Telefon bringt schnelle Nachrichten, braucht aber Strom.\nOrganisation\n– Schnur auf Schulterhöhe der Kinder spannen, damit niemand darüber stolpert.\n– Geburtsjahr nur auf freiwilliger Basis nennen.",
   "sachanalyse": "Zeit ordnen\n– Kinder lernen, Erfindungen auf einer Zeitleiste einzuordnen und ihre Folgen für Lebensweise und Umwelt zu bewerten [[lpslsa26 30]]\n– Ein Zeitstrahl hilft, zeitliche Abfolgen geordnet darzustellen [[lpslsa26 13]]\n– Ein Jahrhundert sind 100 Jahre, das 20. Jahrhundert umfasst die Jahre 1901 bis 2000 [[chjh]]\n– Ein Jahrtausend sind 1 000 Jahre [[chjt]]\nDie Erfindungen der Stunde\n– Das Rad gibt es seit dem 4. Jahrtausend v. Chr., es ermöglichte den Transport mit dem Wagen [[lmhbc]] [[dpbrad]]\n– Johannes Gutenberg entwickelte um 1450 in Mainz den Buchdruck mit beweglichen Lettern [[pwbuch]]\n– James Watt verbesserte die Dampfmaschine, sein Patent stammt von 1769 [[dmwat]]\n– Karl von Drais fuhr 1817 erstmals mit seiner Laufmaschine, dem Ursprung des Fahrrads [[spfahr]]\n– Philipp Reis baute um 1860 das erste funktionierende Telefon [[goeerf]]\n– Carl Benz baute 1886 das erste funktionsfähige Automobil mit Verbrennungsmotor [[dmben]]\n– Konrad Zuses Z3 von 1941 gilt als erster funktionsfähiger, frei programmierbarer Computer [[dpmazu]]\n– Das erste Smartphone kam 1994 auf den Markt [[tfsmart]]\nFolgen von Erfindungen\n– Erfindungen erleichtern Arbeit und Transport und verbreiten Informationen [[prsu13 68]]\n– Sie können die Umwelt durch höheren Energiebedarf belasten oder Berufe wegfallen lassen, etwa den Setzer [[prsu13 68]]\n– Nach dem Buchdruck wurde bald an rund 250 Orten in Europa gedruckt, auf Messen und Märkten gab es Lesestoff zu kaufen [[dnbau]]",
   "lernvoraussetzungen": "Die Kinder können im Zahlenraum bis 10 000 schriftlich oder halbschriftlich subtrahieren, auf Zehner runden und mit dem Maßband messen. Eine Zeitleiste zum eigenen Leben ist oft bekannt, große Zeiträume sind dagegen schwer vorstellbar.",
   "lv": {
@@ -378,7 +435,127 @@
    "Der Schüler kann an der sechs Meter langen Zeitschnur maßstabsgerecht die Karte einer Erfindung einordnen.",
    "Der Schüler kann an der fertigen Zeitschnur mit einem Beispiel erklären, dass viele bekannte Erfindungen erst wenige hundert Jahre alt sind.",
    "Der Schüler kann am Beispiel der eigenen Erfindung begründet die Folgen für Menschen und Umwelt bewerten."
-  ]
+  ],
+  "vorher": [
+   {
+    "t": "Jahreszahl prüfen: Die Rechnungen gelten für 2027. Sonst Jahr und Ergebnisse auf den Blättern, den Karten und dem Lösungsblatt ändern",
+    "tage": 7
+   },
+   {
+    "t": "Raum oder Flur mit 6 m freier Länge finden und Haken oder Stühle zum Spannen der Schnur klären",
+    "tage": 2
+   },
+   {
+    "t": "Blatt „Erfindungskarten“ einmal drucken und ausschneiden, große Tafelkarten und Satzstreifen drucken",
+    "tage": 1
+   },
+   {
+    "t": "6 Wollfäden zwischen 10 und 60 cm schneiden und an je eine Wäscheklammer knoten",
+    "tage": 1
+   },
+   {
+    "t": "Schnur spannen und das rechte Ende mit „heute“ beschriften",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Tafelkarten für die Vermutung",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Auto",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Buchdruck",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Computer",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Satzstreifen für Vorteil und Nachteil",
+    "art": "karten",
+    "gr": "streifen",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Ein Vorteil ist, dass …",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Ein Nachteil ist, dass …",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Unser Maßstab\n1 m = 1 000 Jahre\n10 cm = 100 Jahre\n1 cm = 10 Jahre\n\nSo rechnen wir\nBuchdruck: 2027 − 1450 = 577\ngerundet 580 Jahre, also 58 cm\n\nMerksatz\nDas Rad ist sehr alt. Viele Erfindungen, die wir kennen, sind noch jung."
+   },
+   {
+    "id": "k4",
+    "name": "Lösungen zur Zeitschnur (Jahr 2027)",
+    "art": "text",
+    "text": "Jahr der Erfindung, Alter (gerundet), Abstand von „heute“\nRad: 4. Jahrtausend v. Chr., über 5 000 Jahre, etwa 5 m\nBuchdruck: um 1450, 580 Jahre, 58 cm\nDampfmaschine: 1769, 260 Jahre, 26 cm\nLaufmaschine: 1817, 210 Jahre, 21 cm\nTelefon: um 1860, 170 Jahre, 17 cm\nAuto: 1886, 140 Jahre, 14 cm\nComputer: 1941, 90 Jahre, 9 cm\nSmartphone: 1994, 30 Jahre, 3 cm\n\nBlatt „Unser Platz“, Aufgabe 3 (Abstand zum Buchdruck)\nDampfmaschine 32 cm, Laufmaschine 37 cm, Telefon 41 cm, Auto 44 cm, Computer 49 cm, Smartphone 55 cm\n\nBlatt „Die Lupe“, Aufgabe 3\nAuto 1886 minus Laufmaschine 1817 = 69 Jahre"
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Wenn ein Jahr ein Zentimeter wäre",
+   "min": 8,
+   "soz": [
+    "ga"
+   ],
+   "ort": "im Schulhaus",
+   "methoden": [
+    "Think-Pair-Share",
+    "Unterrichtsgespräch"
+   ],
+   "tz": [
+    2,
+    3
+   ],
+   "lehrer": "Stellt die neue Frage: „Jetzt ist ein Jahr ein Zentimeter. Wie lang muss die Schnur bis zum Rad sein? Wo hängt das Smartphone?“\nLässt in der Gruppe rechnen und dann vom Zimmer aus in den Flur 50 Meter schätzen.\nFragt: „Was wird nun leichter zu sehen, was geht verloren?“",
+   "kinder": "Rechnen: 5 000 Jahre sind 5 000 Zentimeter, also 50 Meter. Das Smartphone hängt 33 Zentimeter von „heute“ entfernt, der Computer 86 Zentimeter.\nSchätzen die 50 Meter mit großen Schritten ab.\nSagen: „Vorn sieht man alles genau, aber die ganze Schnur passt nicht mehr ins Zimmer.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "Maßband, freier Flur"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn Blätter und Streifen früh fertig sind. Die Kinder erfahren, dass ein Maßstab gewählt wird und dass er entscheidet, was man sehen kann."
+  },
+  "dida": {
+   "exemplar": "Acht Erfindungen stehen für die Frage, wie man große Zeiträume ordnet, die niemand erlebt hat. Was die Kinder am Maßstab lernen, gilt für jede andere Zeitleiste, etwa zur Stadtgeschichte. Am Rad und am Smartphone zeigt sich außerdem, dass eine Erfindung zugleich nützt und etwas kostet.",
+   "gegenwart": "Smartphone, Auto und Computer gehören zum Alltag der Viertklässler und wirken, als habe es sie immer gegeben. Die Eltern haben die Zeit vor dem Smartphone noch erlebt. An den eigenen Geräten lässt sich die Frage „Seit wann gibt es das?“ sofort stellen.",
+   "zukunft": "Auf dem Rechnen mit Jahreszahlen und auf dem maßstäblichen Zeitstrahl baut der Geschichtsunterricht ab Klasse 5 auf, dort mit Zahlen vor Christus. Das Abwägen von Folgen kehrt bei jeder neuen Technik wieder, auch bei den Geräten, die es noch nicht gibt.",
+   "struktur": "Drei Größen hängen zusammen: das Jahr der Erfindung, der Abstand zu heute und die Länge auf der Schnur. Aus der Jahreszahl wird durch Subtraktion eine Zeitspanne und durch den Maßstab eine Strecke. Unabhängig davon hat jede Erfindung Folgen, die je nach Mensch und Zweck verschieden ausfallen.",
+   "zugang": "Die drei ungeordneten Karten an der Tafel fordern zur Vermutung heraus, die jedes Kind wagen kann. Die Schnur macht Jahre zu Längen, die man abschreiten und mit den Händen messen kann. Fragwürdig wird die Sache, wenn die jungen Erfindungen sich am Ende drängen.",
+   "bildung": "Bildungsinhalt ist, dass die Dinge um uns eine Geschichte haben und von Menschen gemacht wurden. Die Kinder erfahren, dass ihre eigene Lebenszeit auf der Schnur nur ein kurzes Stück ist. Sie erleben sich als Menschen, die über den Gebrauch einer Erfindung mitentscheiden können.",
+   "reduktion": "Ausgewählt sind acht Erfindungen mit gut belegten Jahreszahlen, meist aus Europa. Erfindungen aus anderen Weltgegenden wie Papier oder Kompass bleiben weg und sollten später folgen. „Um 1450“ und „über 5 000 Jahre“ werden als ungefähre Angaben behandelt, das Runden auf Zehner ändert die Lage auf der Schnur höchstens um einen halben Zentimeter.",
+   "lernaufgabe": "„Wo auf sechs Metern gehört eure Erfindung hin? Rechnet, messt und hängt sie auf, und sagt, was sie verändert hat.“ Die Aufgabe hat ein sichtbares Ergebnis, das von anderen nachgemessen wird. Aus der Enge am Ende der Schnur entstehen eigene Fragen, etwa warum gerade so viel so Neues dort hängt.",
+   "methodik": "Die Vermutung steht vor jeder Zahl, damit die Kinder ihr eigenes Bild von den Abständen später prüfen können. Ein gemeinsames Rechenbeispiel am Buchdruck geht der Gruppenarbeit voraus, weil Rechnen, Runden und Messen sonst gleichzeitig neu wären. Eine Schnur statt eines gezeichneten Strahls, weil nur auf sechs Metern das Rad und das Smartphone zugleich Platz haben. Die Folgen kommen nach der Zeitleiste, damit beides nicht vermischt wird.",
+   "diff": "Alle rechnen, messen, hängen auf und nennen Vorteil und Nachteil. Basis hat die vorgegebene Rechnung, ein Partnerkind am Maßband und Stichwörter mit Satzanfängen. Erweitert berechnet Abstände zwischen Erfindungen und prüft, ob eine Verbesserung neue Nachteile bringt. Die Lehrkraft entscheidet beim ersten Rechnen: Wer die Subtraktion richtig angesetzt hat, bekommt den Zusatzauftrag.",
+   "schwierig": "Kinder messen vom falschen Ende: auf das Schild „heute“ zeigen und dort die Null des Maßbandes anlegen lassen. Zentimeter und Jahre werden verwechselt: die Tabelle 1 cm = 10 Jahre an der Tafel stehen lassen und laut mitsprechen. Eine Gruppe findet ihre Erfindung nur gut: nach einem Menschen fragen, der davon einen Nachteil hat.",
+   "momente": "Beim Umhängen der Tafelkarten zeigt sich, ob ein Kind mit Abständen begründet oder nur mit der Reihenfolge. Beim Messen: Legt es das Maßband bei „heute“ an? An den Satzstreifen: Nennt es, für wen der Nachteil gilt?"
+  }
  },
  "blaetter": [
   {
@@ -497,6 +674,14 @@
      "loesung": "Gar nicht auf dem Blatt. Es ist über 5 000 Jahre alt und läge weit links von 1450.",
      "niveau": 3,
      "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Wie viele Jahre liegen zwischen Laufmaschine und Auto? Schreibe deine Rechnung auf.",
+     "loesung": "1886 − 1817 = 69 Jahre",
+     "niveau": 2,
+     "z": 2,
      "lin": "",
      "typ": "aufgabe"
     }

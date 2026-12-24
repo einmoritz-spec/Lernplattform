@@ -199,8 +199,8 @@
      2,
      3
     ],
-    "lehrer": "Verteilt zehn Karten mit 1 bis 10 Zehnerstreifen und ruft die Kinder einzeln nach vorn.\nSagt: „Du rufst dein Zehnerwort. Alle anderen füllen die Zahlen dazwischen.“\nMischt die Karten: „Stellt euch richtig auf. Wer hat mehr Streifen?“",
-    "kinder": "Stellen sich mit den Karten von wenig nach viel auf.\nRufen „zwanzig“, die Klasse spricht „einundzwanzig … neunundzwanzig“, dann ruft die nächste Karte.\nSagen: „Nach sechzig kommt siebzig, weil es sieben Streifen sind.“",
+    "lehrer": "Verteilt zehn Karten mit 1 bis 10 Zehnerstreifen.\nMischt: „Stellt euch richtig auf. Wer hat mehr Streifen?“\nSagt: „Du rufst dein Zehnerwort. Alle anderen sprechen die Zahlen dazwischen.“\nLässt zwei Durchgänge sprechen, beim zweiten bekommen andere Kinder die Karten.",
+    "kinder": "Stellen sich mit den Karten von wenig nach viel auf.\nRufen „zehn“, „zwanzig“, die Klasse spricht die Zahlen bis zur Neun, dann ruft die nächste Karte.\nSagen: „Nach sechzig kommt siebzig, weil es sieben Streifen sind.“",
     "medien": [
      {
       "typ": "karten",
@@ -208,15 +208,15 @@
       "name": "Zehnerkarten"
      }
     ],
-    "kommentar": "Die Streifen geben jedem Zehnerwort einen festen Platz, ohne dass Ziffern nötig sind.",
+    "kommentar": "Die Streifen geben jedem Zehnerwort einen festen Platz, ohne dass Ziffern nötig sind. Weil die ganze Klasse die Zahlen dazwischen spricht, warten die übrigen Kinder nicht.",
     "teile": [
      {
       "n": "Basis",
-      "t": "Hält eine Zehnerkarte und ruft an der richtigen Stelle sein Wort."
+      "t": "Hält eine Zehnerkarte oder zeigt auf die nächste Karte und ruft an der richtigen Stelle das Zehnerwort."
      },
      {
       "n": "Erweitert",
-      "t": "Zählt rückwärts über einen Zehner, zum Beispiel von 62 bis 58 und von 41 bis 38."
+      "t": "Zählt am Ende rückwärts über einen Zehner, zum Beispiel von 62 bis 58 und von 41 bis 38."
      }
     ]
    },
@@ -234,7 +234,7 @@
      2,
      4
     ],
-    "lehrer": "Sagt: „Jetzt rappe ich. Hört ihr einen Fehler, stampft ihr.“\nSpricht die vier Fehlerzeilen nacheinander und dazwischen eine richtige.\nBittet nach jedem Stampfen: „Wie muss es heißen? Sag die letzten drei Zahlen noch einmal.“",
+    "lehrer": "Hängt die Zehnerkarten der Reihe nach auf.\nSagt: „Jetzt rappe ich. Hört ihr einen Fehler, stampft ihr.“\nSpricht die fünf Zeilen, eine davon ist richtig.\nBittet nach jedem Stampfen: „Wie muss es heißen? Sag die letzten drei Zahlen noch einmal.“",
     "kinder": "Hören gespannt zu und stampfen beim Fehler.\nVerbessern: „Nach neununddreißig kommt vierzig, nicht dreißig.“",
     "medien": [
      {
@@ -245,7 +245,7 @@
      {
       "typ": "karten",
       "ref": "k1",
-      "name": "Zehnerkarten"
+      "name": "Zehnerkarten an der Tafel"
      }
     ],
     "kommentar": "Fremde Fehler schärfen das Ohr für die Stelle, an der die meisten stolpern."
@@ -263,7 +263,7 @@
     "tz": [
      3
     ],
-    "lehrer": "Bildet 8 Dreiergruppen und gibt jeder die Karte eines Zehners von 20 bis 90.\nSagt: „Übt euren Zehner, bis er im Takt sitzt. Er endet mit der Neun.“\nHört bei jeder Gruppe kurz zu und gibt den Takt.",
+    "lehrer": "Bildet 8 Dreiergruppen und gibt jeder die Karte eines Zehners von 20 bis 90.\nSagt: „Übt euren Zehner, bis er im Takt sitzt. Er endet mit der Neun.“\nGeht von Gruppe zu Gruppe, hört zu und gibt den Takt.",
     "kinder": "Üben ihre zehn Zahlwörter dreimal mit Klatschen.\nEinigen sich, wer die Karte hält und wer anzählt.",
     "medien": [
      {
@@ -272,7 +272,7 @@
       "name": "Zehnerkarten"
      }
     ],
-    "kommentar": "Jede Gruppe wird für ein Stück der Reihe verantwortlich. Alle sprechen, niemand wartet.",
+    "kommentar": "Jede Gruppe wird für ein Stück der Reihe verantwortlich, das sie gleich in der Aufnahme braucht. Zu dritt kommt jedes Kind oft zum Sprechen.",
     "teile": [
      {
       "n": "Basis",
@@ -325,7 +325,7 @@
     "kommentar": "Das gemeinsame Ergebnis gibt dem Üben ein Ziel. Die Schlussfrage zeigt, ob der Wechsel auch ohne Rap gelingt."
    }
   ],
-  "material": "1 Klangholzpaar oder eine Trommel\n1 Aufnahmegerät oder Tablet mit Lautsprecher\nfreier Platz zum Aufstehen und Springen",
+  "material": "1 Klangholzpaar oder 1 Trommel\n1 Aufnahmegerät oder Tablet mit Lautsprecher\nMagnete für die 10 Zehnerkarten\nfreier Platz zum Aufstehen und Springen",
   "vorher": [
    {
     "t": "Zehnerkarten und Fehlerrap drucken",
@@ -404,7 +404,7 @@
     "text": "Zeile 1 (Fehler): sechsunddreißig, siebenunddreißig, achtunddreißig, neununddreißig, dreißig\nRichtig: vierzig\n\nZeile 2 (richtig): siebenundvierzig, achtundvierzig, neunundvierzig, fünfzig\n\nZeile 3 (Fehler): siebenundfünfzig, achtundfünfzig, neunundfünfzig, fünfzig\nRichtig: sechzig\n\nZeile 4 (Fehler): achtundsechzig, neunundsechzig, sechzig\nRichtig: siebzig\n\nZeile 5 (Fehler): achtundachtzig, neunundachtzig, hundert\nRichtig: neunzig"
    }
   ],
-  "sachanalyse": "Die Zahlwortreihe\n– Zum Zählen gehört, die Zahlwortreihe zu beherrschen, auch vorwärts und rückwärts von beliebigen Zahlen aus [[pkazlh 1]]\n– Am Anfang steht das rhythmische Zählen mit seinem wiederkehrenden, rituellen Klang [[gallin12 10–11]]\n– Die Zahlen bilden eine Reihe, für die Ordnung der Zahlen ist das sichere Aufsagen zentral [[pkarsv 18]]\nDeutsche Zahlwörter\n– Bei den meisten zweistelligen Zahlen hört man zuerst den Einer, dann den Zehner [[padbenz21 82]]\n– Dreißig und siebzig weichen vom Muster ab, sie heißen nicht dreizig oder siebenzig [[pkarsv 32]]\n– Die unregelmäßigen Wörter werden ausdrücklich angesprochen [[pkabk 9]]\nZiele\n– Kinder sollen die Zahlen von 1 bis 100 in der richtigen Reihenfolge benennen können [[pkaw100zv]]\n– Vorwärts und rückwärts zählen setzt voraus, die Abfolge und den Aufbau mit Zehnern zu kennen [[pka100s pka100s:1]]",
+  "sachanalyse": "Die Zahlwortreihe\n– Zum Zählen gehört, die Zahlwortreihe zu beherrschen, auch vorwärts und rückwärts von beliebigen Zahlen aus [[pkazlh 1]]\n– Am Anfang des Zählenlernens steht das rhythmische Zählen mit seiner Wiederholung und seinem rituellen Charakter [[gallin12 10–11]]\n– Zahlen bilden eine Reihe. Damit sich dieses Verständnis weiterentwickelt, muss die Zahlwortreihe sicher aufgesagt werden [[pkarsv 18]]\nDeutsche Zahlwörter\n– Bei den meisten zweistelligen Zahlen hört man zuerst den Einer, dann den Zehner [[padbenz21 82]]\n– Dreißig und siebzig weichen vom Muster ab, sie heißen nicht dreizig oder siebenzig [[pkarsv 32]]\n– Die unregelmäßigen Wörter werden ausdrücklich angesprochen [[pkabk 9]]\nZiele\n– Kinder sollen die Zahlen von 1 bis 100 in der richtigen Reihenfolge benennen können [[pkaw100zv]]\n– Wer vorwärts und rückwärts zählt und Nachbarzahlen bestimmt, braucht die Abfolge der Zahlen und Einsicht in das Stellenwertsystem [[pka100s pka100s:1]]",
   "lernvoraussetzungen": "Die Kinder zählen sicher bis 20 und sprechen in der Gruppe im Takt mit. Manche zählen schon weiter.",
   "lv": {
    "vw": [
@@ -461,13 +461,48 @@
    "er": [],
    "erT": ""
   },
-  "notizen": "Didaktischer Schwerpunkt\n– Eins bis Neun kehren in jedem Zehner wieder. Nach der Neun kommt ein neues Zehnerwort.\n– Es geht nur um das Sprechen und Hören. Ziffern, Bündeln und Stellenwerte kommen heute nicht vor.\nZu den Streifenkarten\n– Die Streifen sind nur ein Platzhalter für „mehr“. Wer nach Kästchen fragt, darf sie zählen.\nTakt\n– Langsam beginnen. Lange Wörter wie siebenundsiebzig brauchen einen ganzen Schlag.\nDifferenzierung\n– Basis: Zehnerwort rufen und klatschen. Erweitert: an beliebiger Stelle einsteigen, rückwärts, anzählen.\n– Alle sprechen den ganzen Rap mit.\nSicherheit\n– Vor dem Springen Stühle wegschieben, auf Abstand achten.\nAufnahme\n– Nur Stimmen, keine Namen, nach dem Anhören in der Klasse löschen.\nWenn die Zeit knapp wird\n– Ohne Aufnahme nur die Zehnerwechsel als Staffel sprechen.",
+  "notizen": "Plan B\n– Zeit knapp: keine Aufnahme, nur die Zehnerwechsel als Staffel sprechen.\n– Kein Platz zum Springen: aufstehen statt springen.\nErwartete Ergebnisse\n– Fehlerrap: In Zeile 1, 3, 4 und 5 wird gestampft, Zeile 2 ist richtig.\nOrganisation\n– Langsam beginnen. Wörter wie siebenundsiebzig brauchen einen ganzen Schlag.\n– Die Streifen sind nur ein Platzhalter für „mehr“. Wer nach den Kästchen fragt, darf sie zählen.\n– Bei anderer Kinderzahl üben Zweier- oder Vierergruppen.\nSicherheit\n– Vor dem Springen Stühle wegschieben, auf Abstand achten.\n– Aufnahme: nur Stimmen, keine Namen, nach dem Anhören löschen.",
   "ziele": [
    "Der Schüler kann im Sprechgesang in der richtigen Reihenfolge die Zahlwörter bis 100 mitsprechen.",
    "Der Schüler kann nach einer Zahl mit neun sicher das nächste Zehnerwort nennen.",
    "Der Schüler kann in der Dreiergruppe im gemeinsamen Takt die Zahlwörter des eigenen Zehners vortragen.",
    "Der Schüler kann beim Fehlerrap aufmerksam einen falschen Zehnerwechsel berichtigen."
-  ]
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Welche Zahl kommt davor?",
+   "min": 5,
+   "soz": [
+    "kl"
+   ],
+   "ort": "Halbkreis",
+   "methoden": [
+    "Lernspiel"
+   ],
+   "tz": [
+    2
+   ],
+   "lehrer": "Sagt: „Meine Zahl kommt gleich vor fünfzig.“\nFragt danach: „vor dreißig, vor achtzig, vor hundert?“\nLässt das Kind mit der Karte des genannten Zehners aufstehen, während alle die gesuchte Zahl rufen.",
+   "kinder": "Rufen „neunundvierzig“, „neunundzwanzig“, „neunundsiebzig“, „neunundneunzig“.\nZur Probe sprechen alle: „neunundvierzig, fünfzig“.",
+   "medien": [
+    {
+     "typ": "karten",
+     "ref": "k1",
+     "name": "Zehnerkarten"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn der Rap früh aufgenommen ist. Die Kinder gehen die schwierige Stelle jetzt vom neuen Zehner aus rückwärts an."
+  },
+  "dida": {
+   "exemplar": "Die Zahlwortreihe bis 100 zeigt, dass Sprache eine Ordnung mit Wiederholung hat: Eins bis Neun kehren in jedem Zehner wieder, dann kommt ein neues Zehnerwort. Am Wechsel nach der Neun wird diese Regel gebraucht. Dieselbe Ordnung trägt später jeden weiteren Hunderter.",
+   "gegenwart": "Erstklässlerinnen und Erstklässler zählen beim Verstecken, beim Seilspringen und beim Sammeln weit über zwanzig hinaus. Viele kommen bis neunundzwanzig und stocken dann. Genau diese Stelle ist heute das Rätsel, und am Ende steht ein Rap, den die ganze Klasse bis hundert kann.",
+   "zukunft": "In Klasse 2 werden die Zehnerwörter mit Bündeln und Ziffern verbunden, dann muss die Reihe ohne Nachdenken laufen. Vorgänger und Nachfolger bauen auf dem sicheren Weitersprechen auf. Das Weiter- und Rückwärtszählen von beliebigen Zahlen aus bereitet das Rechnen vor.",
+   "struktur": "Zwei Folgen greifen ineinander: die kurze Folge der Einer und die lange Folge der Zehnerwörter. Innerhalb eines Zehners ändert sich nur der Anfang des Wortes, nach der Neun wechselt das Ende. Die Zehnerwörter selbst klingen meist wie die Einer, dreißig und siebzig weichen etwas ab.",
+   "zugang": "Der Takt bricht nach neunundzwanzig mitten im Schwung ab, sodass die Kinder weitersprechen wollen und sich entscheiden müssen. Klatschen und Springen machen das Wiederkehrende und den Wechsel am Körper spürbar. Die Streifenkarten zeigen ohne Ziffern, welcher Zehner mehr ist.",
+   "reduktion": "Es geht nur um Sprechen und Hören, Ziffern, Stellenwert und Rechnen bleiben weg, weil die Klasse diese erst später braucht. Die Streifen stehen für „ein Zehner mehr“, ihre Kästchen müssen nicht gezählt werden. Die Einer vorn im Wort werden gesprochen, aber nicht erklärt.",
+   "methodik": "Zuerst sprechen alle gemeinsam, damit unsichere Kinder die Reihe im Chor hören. Danach kommen Bild und Ordnung der Zehner, erst dann das Fehlerhören, das die Regel schon voraussetzt. Gruppen mit je einem Zehner sind dem Einzelaufsagen vorzuziehen, weil niemand allein vor der Klasse stocken muss.",
+   "diff": "Alle klatschen und sprechen den ganzen Rap. Basis hält eine Zehnerkarte und ruft das Zehnerwort. Erweitert steigt an beliebiger Stelle ein, zählt rückwärts und zählt die Gruppe an. Wer beim Springen erst nach den anderen abhebt, bekommt in der Gruppe die Karte und das Zehnerwort als feste Aufgabe.",
+   "schwierig": "Nach neunundzwanzig rufen Kinder „zwanzigzehn“: Die Lehrkraft lässt die Zehnerkarten zeigen und das nächste Wort gemeinsam suchen. Nach neununddreißig beginnen manche wieder bei dreißig: Sie zeigen auf die nächste Karte, bevor sie sprechen. Lange Wörter bringen den Takt durcheinander: Der Schlag wird langsamer."
+  }
  },
  "blaetter": []
 }

@@ -1,6 +1,6 @@
 {
  "thema": "schulgarten/forschen-im-garten",
- "titel": "Wer wächst schneller, meine Sonnenblume oder ich?",
+ "titel": "Wer wächst schneller, unsere Sonnenblume oder wir?",
  "kurz": "Die Kinder ordnen drei Töpfe nach dem Alter, schneiden Messstreifen an ihrer Sonnenblume ab und beginnen eine Wachstumsleiste.",
  "klasse": "1",
  "dauer": 45,
@@ -56,7 +56,7 @@
     "diff": {
      "an": true,
      "basis": "als Halterin oder Schneider mit markierter Messstelle",
-     "erw": "zusätzlich mit Steckwürfeln, die am Streifen gezählt und verglichen werden"
+     "erw": "zusätzlich mit Steckwürfeln, die am Streifen gelegt und gezählt werden"
     }
    },
    {
@@ -64,7 +64,7 @@
      "subj": "Die Schülerinnen und Schüler",
      "bed": "mit Bleistift und Buntstift",
      "mass": "nach genauem Hinsehen",
-     "inhalt": "die eigene Sonnenblume",
+     "inhalt": "die Sonnenblume der Gruppe",
      "op": "zeichnen"
     },
     "th": [
@@ -118,10 +118,10 @@
     "medien": [
      {
       "typ": "frei",
-      "name": "2 Fotos der Lehrkraft, 1 Sonnenblumenkern, 1 Topf mit Keimling"
+      "name": "2 Fotos der Lehrkraft (als Baby und heute), 1 Sonnenblumenkern, 1 Topf mit Keimling"
      }
     ],
-    "kommentar": "Das eigene Wachsen ist der Anker. Die Kinder merken, dass man Wachsen nicht sehen, aber festhalten kann."
+    "kommentar": "Am eigenen Wachsen merken die Kinder, dass man Wachsen nicht zusehen, es aber später sehen kann. Daraus folgt die Frage, wie man sich die Größe von heute merkt."
    },
    {
     "phase": "Töpfe ordnen",
@@ -137,12 +137,17 @@
     "tz": [
      1
     ],
-    "lehrer": "Stellt drei Töpfe durcheinander in die Mitte: vor einer, zwei und drei Wochen gesät. Fragt: „Welche ist am jüngsten?“\nLässt drei Kinder die Töpfe ordnen. Fragt: „Woran habt ihr das gesehen?“\nLegt unter die Töpfe die Bilder Kern, klein, groß.",
+    "lehrer": "Stellt drei Töpfe durcheinander in die Mitte. Fragt: „Welche Sonnenblume ist am jüngsten?“\nLässt drei Kinder die Töpfe ordnen. Fragt: „Woran habt ihr das gesehen?“\nLegt die Bilder Kern, klein, groß daneben: „So hat jede angefangen.“",
     "kinder": "Betrachten die Töpfe aus der Nähe.\nOrdnen und zeigen Merkmale, zum Beispiel „mehr Blätter“, „längerer Stängel“.\nSprechen mit: „jung, älter, am ältesten“.",
     "medien": [
      {
       "typ": "frei",
-      "name": "3 Sonnenblumentöpfe mit Saat vor 1, 2 und 3 Wochen, 3 Bildkarten Kern, klein, groß"
+      "name": "3 Sonnenblumentöpfe, gesät vor 1, 2 und 3 Wochen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Bildkarten zum Wachsen"
      }
     ],
     "kommentar": "Drei Pflanzen verschiedenen Alters zeigen die Entwicklung sofort, die eine Pflanze erst über Wochen. Das weckt Erwartung für die eigene."
@@ -162,12 +167,21 @@
      2,
      4
     ],
-    "lehrer": "Macht vor: Streifen unten an die Erde am roten Punkt stellen, an der höchsten Spitze einen Strich auf den Streifen machen, dort abschneiden.\nMacht es dann absichtlich falsch: Streifen vom Tisch aus. Legt beide Streifen nebeneinander und fragt: „Welcher stimmt? Ist die Pflanze gewachsen?“\nVerteilt jeder Gruppe ihren Topf, den Streifen und die vier Rollenkärtchen mit Bild: Halten, Gucken, Markieren, Schneiden.\nGibt Gruppen, die fertig sind, Steckwürfel: „Wie viele Würfel ist euer Streifen lang? Und der Streifen, der so lang ist wie die jüngste Pflanze?“",
-    "kinder": "Sehen zu.\nSehen, dass der zweite Streifen viel länger ist, obwohl die Pflanze gleich blieb. Sagen: „Du hast unten falsch angefangen.“\nVerteilen die Rollen, legen den Streifen am roten Punkt an und schneiden an der Spitze ab.\nLegen Würfel am Streifen entlang und zählen.",
+    "lehrer": "Macht vor: Streifen am roten Punkt auf die Erde stellen, an der höchsten Spitze einen Strich machen, dort abschneiden.\nMacht es dann absichtlich falsch und beginnt an der Tischplatte. Legt beide Streifen nebeneinander und fragt: „Ist die Blume gewachsen?“\nVerteilt je Gruppe Topf, Streifen und vier Rollenkarten.\nGibt fertigen Gruppen Steckwürfel: „Wie viele Würfel ist euer Streifen lang?“",
+    "kinder": "Sehen zu.\nSehen, dass der zweite Streifen länger ist, obwohl die Blume gleich blieb. Sagen: „Du hast unten falsch angefangen.“\nVerteilen die Rollen, halten den Streifen am roten Punkt an, markieren die Spitze und schneiden ab.\nHalten den Streifen noch einmal zur Probe an.",
     "medien": [
      {
       "typ": "frei",
-      "name": "6 Gruppentöpfe (vor 3 Wochen gesät) mit rotem Punkt am Rand, 6 Papierstreifen, 6 Scheren, 24 Rollenkärtchen, Steckwürfel, 3 Vergleichsstreifen vom jüngsten Topf"
+      "name": "je Gruppe 1 Topf mit rotem Punkt, 1 Papierstreifen, 1 Kinderschere"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Rollenkarten"
+     },
+     {
+      "typ": "frei",
+      "name": "Steckwürfel, 3 Vergleichsstreifen"
      }
     ],
     "kommentar": "Jedes der vier Kinder hat eine Handlung, so wartet niemand. Der absichtlich falsche Streifen macht die feste Messstelle zum Problem, das die Kinder selbst lösen.",
@@ -175,10 +189,28 @@
      "12 Minuten",
      "Schneidet einen Streifen genau so hoch wie eure Sonnenblume.",
      "Zu viert: halten, gucken, markieren, schneiden",
-     "Rollenkärtchen, roter Punkt, Vorführstreifen",
+     "Rollenkarten, roter Punkt, Vorführstreifen",
      "Fertig, wenn euer Streifen auf dem Tisch liegt.",
      "Haltet den Streifen noch einmal an die Pflanze.",
      "Messstreifen"
+    ],
+    "teile": [
+     {
+      "n": "Halten",
+      "t": "Stellt den Streifen auf die Erde am roten Punkt und hält ihn gerade."
+     },
+     {
+      "n": "Gucken",
+      "t": "Schaut in Augenhöhe, wo die höchste Spitze ist."
+     },
+     {
+      "n": "Markieren",
+      "t": "Macht dort einen Strich."
+     },
+     {
+      "n": "Schneiden",
+      "t": "Schneidet am Strich ab."
+     }
     ]
    },
    {
@@ -197,15 +229,34 @@
      2,
      3
     ],
-    "lehrer": "Ruft Gruppe für Gruppe nach vorn: Streifen auf die Grundlinie kleben. Die anderen zeichnen währenddessen ihre Pflanze.\nKlebt am Rand einen Streifen so lang wie ein freiwilliges Kind dazu (nur ein Kind, ohne Vergleich zwischen Kindern).\nSagt nach dem Kleben: „Tippt: Wie lang ist euer Streifen nächste Woche? Klebt euren Tippstreifen daneben.“",
-    "kinder": "Kleben den Streifen an die Grundlinie.\nZeichnen die Pflanze auf ihr Blatt: Stängel, Blätter, Spitze.\nEinigen sich in der Gruppe, legen den Tippstreifen an und kleben ihn daneben.",
+    "lehrer": "Ruft Gruppe für Gruppe nach vorn: Streifen auf die Grundlinie kleben. Die anderen zeichnen währenddessen.\nKlebt am Rand einen Streifen so lang wie ein Kind dazu, das freiwillig mitmacht.\nSagt: „Wie lang ist eure Sonnenblume nächste Woche? Zeigt es auf dem bunten Streifen, schneidet dort ab und klebt ihn daneben.“",
+    "kinder": "Kleben den Streifen an die Grundlinie.\nZeichnen die Sonnenblume der Gruppe: Stängel, Blätter, Spitze.\nEinigen sich in der Gruppe, schneiden den Tippstreifen und kleben ihn daneben.",
     "medien": [
      {
       "typ": "frei",
       "name": "Plakat mit dicker Grundlinie und 6 Gruppenfeldern, Klebstoff, 24 Zeichenblätter, 6 andersfarbige Tippstreifen"
      }
     ],
-    "kommentar": "Alle Streifen beginnen auf derselben Linie, nur so lassen sie sich vergleichen. Die Zeichnung hält fest, was der Streifen nicht zeigt: Blätter und Form."
+    "kommentar": "Alle Streifen beginnen auf derselben Linie, nur so lassen sie sich vergleichen. Die Zeichnung hält fest, was der Streifen nicht zeigt: Blätter und Form.",
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Zeichnen Stängel und Blätter groß."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Zählen vor dem Zeichnen die Blätter, zeichnen so viele und auch die Ränder und kleinen Haare."
+     }
+    ],
+    "auftrag": [
+     "10 Minuten",
+     "Zeichne eure Sonnenblume. Klebt Streifen und Tippstreifen auf.",
+     "Jedes Kind zeichnet, die Gruppe klebt",
+     "Topf auf dem Tisch",
+     "Fertig, wenn Zeichnung und beide Streifen da sind.",
+     "Zeig: Wo ist die Spitze?",
+     "Zeichnung und Wachstumsleiste"
+    ]
    },
    {
     "phase": "Reflexion",
@@ -221,19 +272,24 @@
     "tz": [
      4
     ],
-    "lehrer": "Zeigt die Wachstumsleiste. Fragt: „Wer ist heute länger: der Kinderstreifen oder unsere Sonnenblumen?“\nZeigt zwei Streifen, einen vom Tisch, einen von der Erde: „Warum messen wir immer von der Erde am roten Punkt?“\nHängt das Sonnenblumen-Zeichen in den Kalender zum Messtag und bestimmt den Gießdienst.\nLässt mit dem Daumen zeigen: „Ich weiß, wo ich anlege.“",
-    "kinder": "Vergleichen die Streifen.\nAntworten: „Weil man sonst nicht sieht, ob sie gewachsen ist.“\nMerken sich den Messtag.\nZeigen den Daumen.",
+    "lehrer": "Zeigt die Wachstumsleiste. Fragt: „Wer ist heute länger, der Kinderstreifen oder unsere Sonnenblumen?“\nZeigt die zwei Vorführstreifen: „Warum fangen wir immer auf der Erde am roten Punkt an?“\nFragt: „Und wer wächst schneller? Wann wissen wir das?“\nHängt das Sonnenblumenzeichen in den Kalender zum nächsten Messtag und bestimmt den Gießdienst.\nLässt mit dem Daumen zeigen: „Ich weiß, wo ich anfange.“",
+    "kinder": "Vergleichen die Streifen auf der Leiste.\nAntworten: „Weil man sonst nicht sieht, ob sie gewachsen ist.“\nVermuten: „Das sehen wir erst, wenn wir wieder messen.“\nMerken sich den Messtag.\nZeigen den Daumen.",
     "medien": [
      {
       "typ": "frei",
-      "name": "Wachstumsleiste, 2 Beispielstreifen, Kalender, Sonnenblumen-Zeichen"
+      "name": "Wachstumsleiste, 2 Vorführstreifen vom falschen und vom richtigen Messen, Kalender"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Sonnenblumenzeichen für den Kalender"
      }
     ],
-    "kommentar": "Die offene Frage des Titels bleibt bewusst offen. Sie wird in den nächsten Wochen mit neuen Streifen beantwortet."
+    "kommentar": "Die Frage aus dem Titel bleibt mit Absicht offen. So bekommt das nächste Messen einen Grund, den die Kinder selbst nennen können."
    }
   ],
-  "material": "6 Gruppentöpfe mit Sonnenblumen, etwa 3 Wochen vorher gesät (dazu 2 Ersatztöpfe), an jedem Topfrand ein roter Punkt über der Erde\n3 Vorführtöpfe: gesät vor 3, 2 und 1 Woche (der einwöchige auch für den Vergleich der Würfelzahlen), 1 Sonnenblumenkern\n14 Papierstreifen 3 cm breit und 50 cm lang (6 Messstreifen, 6 andersfarbige Tippstreifen, 2 Vorführstreifen), 1 Streifen in Kinderlänge (Kreppband oder Rolle)\n3 Vergleichsstreifen, so hoch wie die Pflanze im einwöchigen Topf\n24 Rollenkärtchen mit Bild: Hand (Halten), Auge (Gucken), Stift (Markieren), Schere (Schneiden)\nPlakat etwa 1,5 m hoch mit Grundlinie unten und 6 Gruppenfeldern (Gruppenzeichen), Klebstoff\n24 Zeichenblätter A5, Stifte, 6 Scheren, etwa 100 Steckwürfel\n3 Bildkarten (Kern, klein, groß), 2 Fotos der Lehrkraft, Kalender mit Sonnenblumen-Zeichen",
-  "notizen": "Didaktischer Schwerpunkt\n– Wachsen wird sichtbar, wenn man an derselben Stelle misst und die Streifen aufbewahrt. Zahlen und Schrift sind nicht nötig.\n– Die Frage „Wer wächst schneller?“ wird heute nur gestellt. Antwort gibt die Leiste nach mehreren Wochen.\nSo geht es weiter\n– Jede Woche am selben Tag: neuer Streifen neben den alten, Kinderstreifen bei Bedarf alle paar Wochen neu.\n– Sind die Pflanzen stark genug, nach dem 15. Mai auspflanzen. Dann kann auch draußen weitergemessen werden.\nVorher vorbereiten\n– Kerne in Töpfe säen, hell stellen. Im Warmen werden Stängel lang und wackelig, darum möglichst ans hellste Fenster. Bei Bedarf Stab dazu.\n– Der Streifen vom Tisch muss deutlich länger sein als der von der Erde: Ein hoher Topf hilft.\nDifferenzierung\n– Basis: Halten oder Schneiden an der markierten Stelle, beim Ordnen auf jüngste und älteste Pflanze zeigen.\n– Erweitert: Steckwürfel entlang des Streifens zählen, mit dem Vergleichsstreifen der einwöchigen Pflanze vergleichen, „so viele Würfel mehr“ sagen.\n– Alle zeichnen die eigene Pflanze und kleben mit.\nSicherheit\n– Kinderscheren, sitzend schneiden. Sonnenblumenkerne aus der Saattüte nicht essen. Nach der Arbeit Hände waschen.\nWenn die Zeit knapp wird\n– Die Zeichnung in der nächsten Stunde; heute nur Streifen und Tippstreifen.",
+  "material": "6 Gruppentöpfe mit Sonnenblumen (dazu 2 Ersatz), roter Punkt am Topfrand\n3 Vorführtöpfe (1, 2, 3 Wochen), 1 Sonnenblumenkern\n14 Papierstreifen 3 × 50 cm (6 zum Messen, 6 bunte zum Tippen, 2 zum Vorführen), 1 Streifen in Kinderlänge, 3 Vergleichsstreifen in Höhe des jüngsten Topfes\nPlakat etwa 1,5 m mit Grundlinie, Klebstoff, 6 Kinderscheren, etwa 100 Steckwürfel\n24 Zeichenblätter A5, Stifte, 2 Fotos der Lehrkraft, Kalender\nReserve: keine weiteren Dinge",
+  "notizen": "Plan B\n– Töpfe zu klein oder geknickt: Ersatztopf nehmen.\n– Zeit knapp: Zeichnen in die nächste Stunde legen, heute nur Streifen und Tippstreifen.\nErwartetes Ergebnis\n– Die Streifen sind verschieden lang, der Kinderstreifen ist viel länger. In den nächsten Wochen wächst die Sonnenblume sichtbar weiter, das Kind kaum.\nOrganisation\n– Jede Woche am selben Tag einen neuen Streifen daneben kleben. Sind die Pflanzen kräftig, nach Mitte Mai auspflanzen und draußen weitermessen.\nSicherheit\n– Kinderscheren, sitzend schneiden. Kerne aus der Saattüte nicht essen. Danach Hände waschen.",
   "sachanalyse": "Wachsen sichtbar machen\n– Das Wachstum ist für jüngere Kinder besonders interessant, weil sie es mit ihrem eigenen vergleichen können [[lkb 141]]\n– Eine Sonnenblume überragt ein Kind im Sommer um Längen [[lkb 141]]\n– Fotos in regelmäßigen Abständen mit dem Kind als Maßstab ergeben eine Zeitleiste, die Zeit bewusst macht [[lkb 141]]\n– Kinder mit solchen Erlebnissen bezeichnen Pflanzen nicht als leblos [[lkb 141]]\n– Keimung und Wachstum gehören zu den Beobachtungen, die man über längere Zeit verfolgt [[lkb 149]]\nWas die Pflanze zum Messen mitbringt\n– Eine Pflanze hat die Grundorgane Sprossachse, Wurzel und Blatt [[lkb 146]]\n– Aus dem Vorrat im Samen bilden sich zuerst die Wurzel, dann die Sprossachse, dann die Blätter [[lkb 32–33]]\n– Bei hoher Zimmertemperatur werden Stängel oft lang und instabil, direkte Sonne kann austrocknen [[lkb 34]]",
   "lernvoraussetzungen": "Die Kinder wissen, dass Pflanzen und Kinder größer werden. Längen direkt nebeneinander vergleichen und in kleinen Gruppen Aufgaben übernehmen wird angebahnt. Lesen und Zahlen sind für die Stunde nicht nötig, gezählt wird höchstens bis 20.",
   "lv": {
@@ -296,9 +352,136 @@
   "ziele": [
    "Die Schülerinnen und Schüler können am Beispiel von drei unterschiedlich alten Töpfen richtig die Pflanzen nach ihrem Alter ordnen.",
    "Die Schülerinnen und Schüler können mit einem Papierstreifen genau an derselben Stelle in der Vierergruppe die Höhe der Sonnenblume messen.",
-   "Die Schülerinnen und Schüler können mit Bleistift und Buntstift nach genauem Hinsehen die eigene Sonnenblume zeichnen.",
+   "Die Schülerinnen und Schüler können mit Bleistift und Buntstift nach genauem Hinsehen die Sonnenblume der Gruppe zeichnen.",
    "Die Schülerinnen und Schüler können an zwei verschieden angelegten Streifen mit eigenen Worten erklären, warum man jede Woche an derselben Stelle misst."
-  ]
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Bildkarten zum Wachsen",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Kern",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M32 8C14 22 16 48 32 56c16-8 18-34 0-48M26 26l4 22M38 26l-4 22'/></svg>"
+     },
+     {
+      "v": "klein",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M16 56h32M32 56V34M32 40c-10 2-16-4-16-10 10-2 16 2 16 10M32 36c10 2 16-4 16-10-10-2-16 2-16 10'/></svg>"
+     },
+     {
+      "v": "groß",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M14 60h36M32 60V26M32 46l-14-8M32 40l14-8'/><circle cx='32' cy='16' r='8'/><path d='M32 3v5M32 24v4M19 16h5M40 16h5M23 7l4 4M41 7l-4 4M23 25l4-4M41 25l-4-4'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Rollenkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Halten",
+      "r": "",
+      "bild": "zeichen:fuehlen"
+     },
+     {
+      "v": "Gucken",
+      "r": "",
+      "bild": "zeichen:schauen"
+     },
+     {
+      "v": "Markieren",
+      "r": "",
+      "bild": "zeichen:schreiben"
+     },
+     {
+      "v": "Schneiden",
+      "r": "",
+      "bild": "zeichen:schneiden"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Sonnenblumenzeichen für den Kalender",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Messtag",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M14 60h36M32 60V26M32 46l-14-8M32 40l14-8'/><circle cx='32' cy='16' r='8'/><path d='M32 3v5M32 24v4M19 16h5M40 16h5M23 7l4 4M41 7l-4 4M23 25l4-4M41 25l-4-4'/></svg>"
+     }
+    ]
+   }
+  ],
+  "vorher": [
+   {
+    "t": "3 Vorführtöpfe im Abstand von je einer Woche besäen, den ersten zuerst",
+    "tage": 21
+   },
+   {
+    "t": "6 Gruppentöpfe und 2 Ersatztöpfe säen und so hell wie möglich stellen",
+    "tage": 21
+   },
+   {
+    "t": "Probemessen: Ist der Streifen vom Tisch deutlich länger als der von der Erde? Sonst höheren Topf nehmen. Wackelige Stängel an einen Stab binden.",
+    "tage": 2
+   },
+   {
+    "t": "Streifen schneiden, roten Punkt auf jeden Topfrand kleben, Plakat mit Grundlinie vorbereiten, Karten schneiden",
+    "tage": 1
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Wir wachsen wie ein Kern",
+   "min": 5,
+   "soz": [
+    "kl"
+   ],
+   "ort": "Halbkreis",
+   "methoden": [
+    "Rollenspiel"
+   ],
+   "tz": [
+    1
+   ],
+   "lehrer": "Sagt: „Ihr seid ein Kern in der Erde.“ Erzählt langsam: „Zuerst wächst eine Wurzel nach unten. Dann schiebt sich der Stängel nach oben. Dann kommen die Blätter.“\nZeigt danach den jüngsten Topf: „Was war bei ihr schon da, bevor wir sie sehen konnten?“",
+   "kinder": "Kauern klein, strecken einen Fuß nach vorn als Wurzel, richten sich langsam auf und öffnen die Arme als Blätter.\nAntworten: „Die Wurzel, unten in der Erde.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "jüngster Vorführtopf"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn die Leiste früh fertig ist. Sie ergänzt, was der Messstreifen nicht erfasst: Das Wachsen beginnt unsichtbar unter der Erde."
+  },
+  "dida": {
+   "exemplar": "Die Sonnenblume steht für alles Wachsen, das zu langsam ist, um es zu sehen. An ihr lernen die Kinder, einen Zustand festzuhalten und später zu vergleichen. Sie eignet sich, weil ihr Zuwachs schon nach einer Woche am Streifen auffällt.",
+   "gegenwart": "Die Kinder wachsen selbst und hören oft „Du bist aber groß geworden“. Zu kurze Hosen und Striche am Türrahmen kennen viele. Dass auch eine Pflanze so gemessen werden kann, ist für sie neu.",
+   "zukunft": "Gleicher Anfangspunkt und gleiche Grundlinie sind die Vorstufe des Messens mit dem Lineal in Mathematik. Die Wachstumsleiste ist das erste Diagramm, das die Kinder selbst herstellen, und Vorbild für spätere Versuchsprotokolle.",
+   "struktur": "Die Höhe zu einem Zeitpunkt wird zu einem Streifen. Mehrere Streifen auf einer Linie zeigen die Veränderung in der Zeit. Das stimmt nur, wenn jedes Mal am selben Punkt begonnen und an der höchsten Spitze geschnitten wird.",
+   "zugang": "Die Frage „Wer wächst schneller?“ betrifft die Kinder selbst. Die drei verschieden alten Töpfe zeigen an einem Tag, was Wochen dauert. Fragwürdig wird das Messen durch den falschen Streifen, der die Blume scheinbar wachsen lässt.",
+   "bildung": "Die Kinder erfahren, dass eine Sonnenblume lebt und sich verändert, auch wenn man beim Hinschauen nichts sieht. Sie erleben, dass sie selbst dafür sorgen können, sich später genau zu erinnern, und dass Gießen dazugehört.",
+   "reduktion": "Gemessen wird ohne Zentimeter, der Streifen selbst ist das Maß. Warum die Pflanze wächst und was sie dafür braucht, bleibt außer beim Gießen offen. Das ist richtig, weil der direkte Längenvergleich dieselbe Aussage liefert wie eine Zahl.",
+   "lernaufgabe": "„Findet einen Weg, euch genau zu merken, wie groß eure Sonnenblume heute ist, damit wir nächste Woche sehen, ob sie gewachsen ist.“ Die Kinder müssen dafür festlegen, wo der Streifen anfängt und wo er endet.",
+   "methodik": "Die Lehrkraft gibt den Streifen als Werkzeug vor, lässt aber die Regel am Fehler finden. Ein Lineal würde Zahlen verlangen, die noch nicht sicher sind. In der Vierergruppe hat jedes Kind genau einen Handgriff, sodass an einer kleinen Pflanze niemand zieht oder wartet.",
+   "diff": "Alle ordnen, messen mit und zeichnen. Die Basis übernimmt Halten oder Schneiden am markierten Punkt und zeigt beim Ordnen auf jüngste und älteste. Erweiterte Kinder legen Würfel an und zählen Blätter. Die Rolle Gucken bekommt ein Kind, das schon genau auf die Spitze achten kann.",
+   "schwierig": "Kinder ziehen die Pflanze am Streifen gerade: Vorher sagen „Die Blume wird nicht angefasst“. Der höchste Punkt ist ein hängendes Blatt oder die Stängelspitze: gemeinsam auf Augenhöhe schauen. Der Kinderstreifen führt zu Vergleichen zwischen Kindern: Es wird nur ein freiwilliges Kind gemessen und nur mit den Blumen verglichen.",
+   "momente": "Beim falschen Streifen: Erklärt das Kind den Unterschied mit dem Anfangspunkt oder glaubt es an Wachsen? Beim Messen: Setzt es den Streifen ohne Hilfe auf die Erde? Beim Tippen zeigt sich, ob der Tippstreifen länger ausfällt als der von heute."
+  }
  },
  "blaetter": []
 }

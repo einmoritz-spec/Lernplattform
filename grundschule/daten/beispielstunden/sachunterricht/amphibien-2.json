@@ -6,15 +6,15 @@
  "dauer": 45,
  "funktion": "Erarbeitung",
  "plan": {
-  "grobziel": "Die Wanderung der Amphibien zum Laichgewässer beschreiben und Maßnahmen zu ihrem Schutz benennen und begründen",
+  "grobziel": "Die Wanderung der Erdkröte zum Laichgewässer beschreiben und daraus Maßnahmen zum verantwortungsvollen Umgang mit ihr ableiten",
   "grobMeta": {
    "th": [
     "sach",
     "selbst"
    ],
    "quelle": {
-    "id": "th15-s-6",
-    "t": "Maßnahmen zum Schutz der Natur benennen"
+    "id": "th26-s-2",
+    "t": "Maßnahmen zur artgerechten Haltung und zum verantwortungsvollen Umgang ableiten,"
    }
   },
   "kinderziel": "Heute finden wir heraus, wie wir Kröten sicher über die Straße helfen können.",
@@ -114,12 +114,22 @@
     "tz": [
      1
     ],
-    "lehrer": "Die Spielfläche ist schon aufgebaut: zwei Seile als Straße, Matten als „Teich“.\nLegt das Bild einer Kröte mitten zwischen die Seile und wartet.\nFragt: „Es ist Nacht. Warum sitzt eine Kröte mitten auf der Straße?“\nZeigt auf die blauen Matten und erzählt den Text „Die Nacht der Kröte“ (in den Notizen).\nFragt: „Wohin will die Kröte? Was will sie dort?“",
+    "lehrer": "Die Spielfläche ist schon aufgebaut: zwei Seile als Straße, Matten als „Teich“.\nLegt das Bild der Kröte mitten zwischen die Seile und wartet.\nFragt: „Es ist Nacht. Warum sitzt eine Kröte mitten auf der Straße?“\nZeigt auf die blauen Matten und erzählt „Die Nacht der Kröte“.\nFragt: „Wohin will die Kröte? Was will sie dort?“\nSagt: „Heute finden wir heraus, wie wir ihr helfen können.“",
     "kinder": "Schauen auf Bild, Seile und Matten.\nVermuten, zum Beispiel „Sie hat sich verlaufen“, „Sie sucht Futter“.\nHören zu.\nAntworten: „Zum Teich. Dort legt sie ihre Eier.“",
     "medien": [
      {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Bild der Erdkröte"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Vorlesetext"
+     },
+     {
       "typ": "frei",
-      "name": "Bild einer Erdkröte (mindestens A4), zwei Seile, blaue Matten"
+      "name": "2 Seile, blaue Matten"
      }
     ],
     "kommentar": "Das Bild auf der Straße wirft eine Frage auf, die die Kinder erst selbst beantworten wollen. Weil die Straße schon zwischen Wald und Teich liegt, sehen sie das Problem im Raum, bevor es erklärt wird."
@@ -144,11 +154,17 @@
     "medien": [
      {
       "typ": "frei",
-      "name": "3 Gymnastikreifen, Randbank, 3 Klemmbretter mit Strichlistenblatt"
+      "name": "3 Gymnastikreifen, Randbank, 3 Klemmbretter"
      },
      {
-      "typ": "frei",
-      "name": "Tafel oder großes Papier mit der Zähltabelle"
+      "typ": "karten",
+      "ref": "k6",
+      "name": "Zettel für Beobachter"
+     },
+     {
+      "typ": "karten",
+      "ref": "k7",
+      "name": "Zähltabelle"
      }
     ],
     "kommentar": "Die Kinder erleben, warum Langsamsein an der Straße gefährlich ist, ohne dass etwas Schlimmes gezeigt wird. Die Zahlen halten das Erlebnis fest und werden in Runde 2 gebraucht.",
@@ -177,12 +193,22 @@
      2,
      3
     ],
-    "lehrer": "Fragt die Spaziergänger: „Welche Hilfe schlagt ihr vor?“\nZeigt ein Bild oder eine Skizze vom Krötenzaun und erklärt: Die Tiere fallen an ihm in eingegrabene Eimer, Menschen tragen sie über die Straße.\nStellt mit den Kindern Bänke als Zaun an den Waldrand der Straße, mit vier schmalen Lücken. Vor jede Lücke kommt eine Teppichfliese als Eimer.\nSagt: „Die Spaziergänger sind jetzt Helfer. Schaut nach beiden Seiten und geht nur, wenn kein Auto nah ist. Nur eine Kröte an der Hand.“\nStartet Runde 2 mit denselben 14 Kröten und 3 Autos, danach wird wieder gezählt.",
-    "kinder": "Schlagen vor, zum Beispiel „Wir tragen sie“, „Ein Zaun“, „Ein Schild“.\nSchauen das Bild an.\nBauen Bänke und Fliesen auf.\nKröten gehen zum Zaun und warten auf der nächsten freien Fliese. Helfer führen sie einzeln durch die Lücke hinüber, Autos fahren weiter.\nZählen wieder und vergleichen: „Jetzt sind mehr (oder weniger) am Teich.“",
+    "lehrer": "Fragt die Spaziergänger: „Welche Hilfe schlagt ihr vor?“\nZeigt das Bild vom Krötenzaun und erklärt: Die Tiere fallen an ihm in eingegrabene Eimer, Menschen tragen sie über die Straße.\nStellt mit den Kindern Bänke als Zaun an den Waldrand der Straße, mit vier schmalen Lücken. Vor jede Lücke kommt eine Teppichfliese als Eimer.\nSagt: „Die Spaziergänger sind jetzt Helfer. Schaut nach beiden Seiten und geht nur, wenn kein Auto nah ist. Nur eine Kröte an der Hand. Mit Helfer geht die Kröte normal schnell, als würde sie getragen.“\nStartet Runde 2 mit denselben 14 Kröten und 3 Autos, danach wird wieder gezählt.",
+    "kinder": "Schlagen vor, zum Beispiel „Wir tragen sie“, „Ein Zaun“, „Ein Schild“.\nSchauen das Bild an.\nBauen Bänke und Fliesen auf.\nKröten gehen zum Zaun und stellen sich an einer Fliese an. Helfer führen sie einzeln durch die Lücke hinüber, Autos fahren weiter.\nZählen wieder und vergleichen: „Jetzt sind mehr am Teich“ oder „weniger“.",
     "medien": [
      {
       "typ": "frei",
-      "name": "3 bis 4 Langbänke, 4 Teppichfliesen, 4 Warnwesten für die Helfer, Bild oder Tafelskizze eines Krötenzauns"
+      "name": "3 bis 4 Langbänke, 4 Teppichfliesen, 4 Warnwesten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Krötenzaun"
+     },
+     {
+      "typ": "karten",
+      "ref": "k7",
+      "name": "Zähltabelle"
      },
      {
       "typ": "werkz",
@@ -207,19 +233,29 @@
     "soz": [
      "ga"
     ],
-    "ort": "an Stationen",
+    "ort": "draußen",
     "methoden": [
      "Aufgaben bearbeiten"
     ],
     "tz": [
      3
     ],
-    "lehrer": "Legt sechs Straßenstücke (A3) aus: oben Wald, in der Mitte die Straße, unten Teich.\nGibt den Auftrag: „Schützt die drei Papierkröten an eurem Straßenstück mit Zaun, Eimern oder Tunnel.“\nFragt: „Wo steht euer Zaun, vor oder hinter der Straße? Warum?“\nFragt die Verkehrsbeobachter mit der Tunnelkarte: „Wann ist ein Tunnel besser als Eimer?“\nSchiebt am Ende alle sechs Stücke zu einer langen Straße aneinander.",
-    "kinder": "Setzen sich in Vierergruppen um ihr Blatt.\nStellen Bausteine als Zaun auf, Becher als Eimer, eine halbe Papprolle als Tunnel.\nBegründen: „Vor der Straße, sonst sind die Kröten schon drauf.“\nÜberlegen etwa: „Durch den Tunnel kommen sie auch, wenn gerade niemand hilft.“\nStellen sich um die lange Straße und schauen die Lösungen an.",
+    "lehrer": "Legt sechs Straßenstücke (A3) aus: oben Wald, in der Mitte die Straße, unten Teich.\nGibt den Auftrag: „Schützt die drei Papierkröten an eurem Straßenstück.“\nFragt: „Wo steht euer Zaun, vor oder hinter der Straße? Warum?“\nFragt die Gruppen mit Tunnelkarte: „Wann ist ein Tunnel besser als Eimer?“\nSchiebt am Ende alle sechs Stücke zu einer langen Straße aneinander und lässt zwei Gruppen ihren Weg zeigen.",
+    "kinder": "Setzen sich in Vierergruppen um ihr Blatt.\nStellen Bausteine als Zaun auf, Becher als Eimer, eine halbe Papprolle als Tunnel.\nBegründen: „Vor der Straße, sonst sind die Kröten schon drauf.“\nÜberlegen: „Durch den Tunnel kommen sie auch, wenn gerade niemand hilft.“\nStellen sich um die lange Straße und hören zu.",
     "medien": [
      {
       "typ": "frei",
-      "name": "je Gruppe Straßenblatt, Bausteine, 2 Becher, halbe Papprolle, 3 Papierkröten, 2 Bildkarten, 1 Tunnelkarte"
+      "name": "je Gruppe Straßenblatt, Bausteine, 2 Becher, halbe Papprolle, 3 Papierkröten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Bildkarten Zaun und Eimer"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Tunnelkarte"
      }
     ],
     "kommentar": "Jede Gruppe überträgt das Spiel in ein Modell und muss dabei entscheiden, wo die Hilfe stehen soll. Sechs kleine Stücke halten alle Hände beschäftigt und werden doch zu einem gemeinsamen Plan.",
@@ -231,6 +267,16 @@
      "Fertig, wenn keine Kröte mehr ungeschützt auf die Straße kommt.",
      "Ein Kind fährt mit dem Finger den Weg jeder Kröte nach.",
      "Schutzplan"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Gruppen ohne Beobachter bauen Zaun und Eimer nach den Bildkarten und sagen: „Der Zaun hilft, weil …“"
+     },
+     {
+      "n": "Erweitert",
+      "t": "Die drei Gruppen mit den Verkehrsbeobachtern bekommen die Tunnelkarte, bauen auch einen Tunnel und begründen, wann er besser ist."
+     }
     ]
    },
    {
@@ -253,15 +299,20 @@
     "kinder": "Antworten: „Der Zaun und die Helfer.“\nNennen etwa: „Echte Autos sind viel schneller“, „Es ist dunkel“, „Kröten warten nicht auf einer Fliese.“\nHören zu.\nSagen: „Zaun aufbauen, Eimer anschauen, hinübertragen. Ich nur mit Erwachsenen.“\nSagen ihren Satz oder geben weiter.",
     "medien": [
      {
+      "typ": "karten",
+      "ref": "k7",
+      "name": "Zähltabelle"
+     },
+     {
       "typ": "frei",
-      "name": "Zähltabelle, ein Straßenstück aus der Gruppenarbeit"
+      "name": "ein Straßenstück aus der Gruppenarbeit"
      }
     ],
     "kommentar": "Der Blick auf die Grenzen des Spiels verhindert, dass die Kinder das Modell für die Wirklichkeit halten. Die Regel zum eigenen Verhalten schützt sie selbst."
    }
   ],
-  "material": "Spielfläche (Turnhalle oder Schulhof, etwa 10 mal 10 m): 2 Seile (je 10 m) als Straße, 3 m auseinander; 3 blaue Matten oder Tücher als Teich; eine Linie als Waldrand\nSpiel: 3 Gymnastikreifen, 1 Randbank, 3 bis 4 Langbänke als Zaun, 4 Teppichfliesen als Eimer, 4 Warnwesten, 3 Klemmbretter mit Stift und je einem Zettel: „angekommen“, „am Rand“, „Auto durchgefahren“\nTafel oder Plakat: Tabelle mit den Zeilen „Runde 1 ohne Hilfe“ und „Runde 2 mit Hilfe“, Spalten „am Teich“ und „am Rand“\nSchutzplan, je Gruppe (6): 1 A3-Blatt mit quer gemalter Straße, oben „Wald“, unten „Teich“; 8 Bausteine (Zaun), 2 Becher (Eimer), 1 halbe Papprolle (Tunnel), 3 Papierkröten; 2 Bildkarten: „Zaun“ (Skizze: Kröte läuft an einem Zaun entlang) und „Eimer“ (Skizze: Eimer in der Erde, eine Hand holt die Kröte)\nVerkehrsbeobachter (in drei Gruppen): 1 Tunnelkarte: „Ein Tunnel führt unter der Straße durch. Wann ist er besser als Eimer? Braucht er einen Zaun?“\nBild einer Erdkröte und Bild eines Krötenzauns (aus dem Thema Amphibien oder einem Buch)",
-  "notizen": "Didaktischer Schwerpunkt\n– Es geht um die erwachsenen Tiere: Sie wandern, die Straße liegt im Weg, Menschen können helfen. Die Verwandlung des Laichs ist eine eigene Stunde.\n– Das Spiel ist ein Modell. Die Reflexion sagt ausdrücklich, was darin nicht stimmt.\n– Nicht von toten Tieren im Spiel sprechen: Wer berührt wird, „kommt nicht an“ und zählt am Rand mit.\nText zum Vorlesen: Die Nacht der Kröte\n– „Es ist März. Der Schnee ist weg, es hat geregnet, die Nacht ist mild. Unter dem Laub im Wald rührt sich eine Erdkröte. Den ganzen Winter saß sie still. Jetzt will sie los, zu dem Teich, in dem sie selbst einmal geschlüpft ist. Sie setzt einen Fuß vor den anderen, ganz gemächlich. Da kommt etwas Hartes und Glattes unter ihre Füße. Es brummt, und zwei helle Lichter kommen näher.“\nRollen für 24 Kinder\n– 14 Kröten, 3 Autos, 4 Spaziergänger (Runde 2: Helfer), 3 Verkehrsbeobachter. Bei anderer Zahl nur die Kröten ändern.\n– Autos starten nacheinander, sodass immer eines unterwegs ist.\n– Die Zahlen der Runden stehen vorher nicht fest. Kommen in Runde 2 nicht mehr Kröten an, gemeinsam klären: Sind Helfer gegangen, obwohl ein Auto nah war?\nDifferenzierung\n– Basis: Rolle mit klarer Bewegung (Kröte, Auto, Helfer), beim Schutzplan die zwei Bildkarten und der Satz „Der Zaun hilft, weil …“.\n– Erweitert: Verkehrsbeobachter mit Strichliste, beim Schutzplan die Tunnelkarte.\n– Wer nicht an der Hand geführt werden möchte, geht dicht neben dem Helfer.\nSicherheit\n– Alle gehen, niemand rennt. Reifen nur um den eigenen Bauch halten, nicht werfen oder stoßen. Turnschuhe tragen.\n– Bänke nur zu viert tragen, niemand steigt darüber.\n– Echte Kröten: Kinder gehen nie allein und nie im Dunkeln ohne Erwachsene an die Straße.\nWenn die Zeit knapp wird\n– Die Bänke schon vorher an den Rand legen, beim Schutzplan nur Zaun und Eimer verwenden.",
+  "material": "2 Seile je 10 m, 3 blaue Matten, 1 Linie als Waldrand\n3 Gymnastikreifen, 1 Randbank, 4 Langbänke, 4 Teppichfliesen, 4 Warnwesten\n3 Klemmbretter mit Stift\nTafel oder Plakat für die Zähltabelle\nJe Gruppe (6): 1 A3-Straßenblatt, 8 Bausteine, 2 Becher, 1 halbe Papprolle, 3 Papierkröten\nTimer\nFür die Reserve: 12 Sätze Wetterkarten",
+  "notizen": "Plan B\n– Keine Halle, kein trockener Hof: Stühle zur Seite und auf 6 mal 6 m spielen.\n– Zeit knapp: Bänke vorher an den Rand legen, beim Schutzplan nur Zaun und Eimer.\nRollen für 24 Kinder\n– 14 Kröten, 3 Autos, 4 Spaziergänger (Runde 2 Helfer), 3 Verkehrsbeobachter. Bei anderer Zahl nur die Kröten ändern. Autos starten nacheinander.\nErwartetes Ergebnis\n– Die Zahlen beider Runden stehen nicht vorher fest. Am Teich und am Rand sind zusammen 14.\nSicherheit\n– Alle gehen, niemand rennt. Reifen nur um den eigenen Bauch halten.\n– Bänke zu viert tragen, niemand steigt darüber.\n– Echte Kröten: nie allein und nie im Dunkeln an die Straße.\n– Wer nicht an der Hand gehen möchte, geht dicht neben dem Helfer.",
   "sachanalyse": "Die Wanderung zum Laichgewässer\n– Erdkröten versammeln sich jedes Frühjahr an ihrem Geburtsgewässer, um sich fortzupflanzen [[tpw 48]] [[tpw 122–127]]\n– Zu den Sommerlebensräumen entfernen sie sich bis zu 3 km vom Laichgewässer und gehen dabei meist langsam [[tpw 48]] [[tpw 122–127]]\n– Wann die Wanderung beginnt, ist oft von Jahr zu Jahr verschieden [[tpw 48]] [[tpw 122–127]]\n– Wenn es im Spätwinter und Frühjahr wärmer wird und die Nächte feucht sind, wandern Kröten, Frösche und Molche zu ihren Laichgewässern [[nabukw]]\nGefahr und Hilfe an der Straße\n– Auf dem Weg müssen die Tiere oft Straßen überqueren [[nabukw]]\n– Bei 60 Autos pro Stunde können 90 % der wandernden Kröten überfahren werden [[gwf 89]]\n– Krötenzäune und Amphibientunnel helfen [[gwf 89]]\n– An Krötenzäunen fallen die Tiere in eingegrabene Eimer und werden von Helferinnen und Helfern über die Straße getragen [[nabuas]]\nSchutz\n– Alle heimischen Amphibien stehen unter Naturschutz [[tpw 48]] [[tpw 120–129]]",
   "lernvoraussetzungen": "Viele Kinder haben schon Kröten oder Frösche gesehen und kennen Regeln zum Überqueren der Straße. Dass Amphibien zum Laichen wandern, wissen nicht alle. Bewegungsspiele mit festen Rollen und Stopp-Zeichen sind bekannt.",
   "lv": {
@@ -326,6 +377,195 @@
    "Der Schüler kann mit den gezählten Kröten aus beiden Spielrunden richtig die Ergebnisse ohne und mit Zaun und Helfern vergleichen.",
    "Der Schüler kann beim Legen des Schutzplans in der Gruppe nachvollziehbar eine Schutzmaßnahme für die Kröten begründen.",
    "Der Schüler kann im Gespräch über echte Krötenhilfe in einem Satz eine Regel für das eigene Verhalten an der Straße nennen."
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Vorlesetext: Die Nacht der Kröte",
+    "art": "text",
+    "text": "Es ist März. Der Schnee ist weg, es hat geregnet, die Nacht ist mild.\nUnter dem Laub im Wald rührt sich eine Erdkröte. Den ganzen Winter saß sie still.\nJetzt will sie los, zu dem Teich, in dem sie selbst einmal geschlüpft ist.\nSie setzt einen Fuß vor den anderen, ganz gemächlich.\nDa kommt etwas Hartes und Glattes unter ihre Füße.\nEs brummt, und zwei helle Lichter kommen näher."
+   },
+   {
+    "id": "k2",
+    "name": "Bild der Erdkröte",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Erdkröte",
+      "r": "",
+      "bild": "bilder/sachunterricht/tpw/amphibien/erdkroete.webp"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Krötenzaun mit Eimern",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Zaun und Eimer: Die Kröte läuft am Zaun entlang und fällt in den Eimer.",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 -4 96 66' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><path d='M2 40h92M2 58h92' stroke-dasharray='6 5'/><path d='M4 28V14M20 28V14M36 28V14M52 28V14M68 28V14M84 28V14M4 14h88M4 24h88'/><path d='M22 30l2 8h8l2-8zM62 30l2 8h8l2-8z'/><ellipse cx='46' cy='8' rx='8' ry='5' fill='black'/><circle cx='42' cy='3' r='2.5' fill='black'/><circle cx='50' cy='3' r='2.5' fill='black'/><path d='M39 8l-5 5M53 8l5 5'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Bildkarten für den Schutzplan",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Zaun",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 26 64 38' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><path d='M2 44h60'/><path d='M4 44V30M16 44V30M28 44V30M40 44V30M52 44V30M4 30h48'/><ellipse cx='50' cy='52' rx='9' ry='6'/><circle cx='57' cy='49' r='3'/><path d='M44 56l-4 5M55 56l4 5M36 52H16M22 47l-7 5 7 5'/></svg>"
+     },
+     {
+      "v": "Eimer",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 62' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><path d='M2 30h14M48 30h14'/><path d='M16 30l4 28h24l4-28z'/><ellipse cx='32' cy='50' rx='8' ry='5'/><circle cx='29' cy='44' r='2.5'/><circle cx='35' cy='44' r='2.5'/><path d='M24 6v14M30 4v16M36 4v16M42 8v14M24 20q2 8 10 6 8-1 8-4M42 22l8-6'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k5",
+    "name": "Tunnelkarte",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "erw",
+    "saetze": 3,
+    "liste": [
+     {
+      "v": "Ein Tunnel führt unter der Straße durch. Wann ist er besser als Eimer? Braucht er einen Zaun?",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k6",
+    "name": "Zettel für die Verkehrsbeobachter",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Ich zähle: Kröte angekommen",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Ich zähle: Kröte am Rand",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Ich zähle: Auto durchgefahren",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k7",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Die Kröte wandert im Frühling vom Wald zum Teich.\n\n                      am Teich        am Rand\nRunde 1 ohne Hilfe     ______          ______\nRunde 2 mit Hilfe      ______          ______\n\nHilfen: Zaun und Eimer, Tunnel, Helfer\nIch gehe nur mit Erwachsenen an die Straße."
+   },
+   {
+    "id": "k8",
+    "name": "Wetterkarten für die Reserve",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Februar, Nacht: Es friert. Alles ist trocken.",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><path d='M32 6v52M10 19l44 26M54 19L10 45M26 10l6 6 6-6M26 54l6-6 6 6'/></svg>"
+     },
+     {
+      "v": "März, Abend: Es ist mild. Es hat geregnet.",
+      "r": "",
+      "bild": "zeichen:wasser"
+     },
+     {
+      "v": "Juli, Mittag: Die Sonne ist heiß.",
+      "r": "",
+      "bild": "zeichen:sonne"
+     }
+    ]
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: In welcher Nacht müssen die Helfer raus?",
+   "min": 6,
+   "soz": [
+    "pa"
+   ],
+   "ort": "draußen",
+   "methoden": [
+    "Think-Pair-Share"
+   ],
+   "tz": [
+    1
+   ],
+   "lehrer": "Gibt jedem Paar die drei Wetterkarten: „In welcher Nacht sollen die Helfer bereitstehen? Warum?“\nFragt: „Warum hilft ein Blick in den Kalender allein nicht?“",
+   "kinder": "Wählen die milde, nasse Märznacht und begründen: „Dann ist es warm und feucht.“\nVermuten: „Es ist nicht jedes Jahr am selben Tag warm.“",
+   "medien": [
+    {
+     "typ": "karten",
+     "ref": "k8",
+     "name": "Wetterkarten"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn die Gruppen früh fertig sind. Die Kinder verbinden die Wanderung mit dem Wetter und verstehen, dass Helfer beobachten müssen, statt einen festen Tag zu wählen."
+  },
+  "dida": {
+   "exemplar": "Die Erdkröte auf der Straße zeigt an einem Fall, dass Tiere mehr als einen Lebensraum brauchen und dass Menschen den Weg dazwischen zerschneiden können. Dieselbe Frage lässt sich später an Frosch und Molch und an jeden Weg stellen, den ein Tier zurücklegen muss.",
+   "gegenwart": "Schilder mit einer Kröte und Zäune am Straßenrand haben manche Kinder auf Fahrten im Frühling gesehen. Selbst an der Straße zu gehen und auf Autos zu achten, gehört zu ihrem Alltag. Beides trifft sich in dieser Stunde.",
+   "zukunft": "Später erarbeiten die Kinder Zielkonflikte zwischen Verkehr und Naturschutz und suchen Lösungen für beide. Dafür brauchen sie die Einsicht, dass eine Maßnahme dort ansetzen muss, wo die Gefahr entsteht.",
+   "struktur": "Die Kröte überwintert an Land und laicht im Wasser. Liegt eine Straße dazwischen, muss sie hinüber, und weil sie langsam ist, bleibt sie lange in der Gefahr. Zaun, Eimer, Tunnel und Helfer unterbrechen genau diesen Weg auf die Fahrbahn.",
+   "zugang": "Ein Tierbild mitten auf der aufgebauten Spielstraße wirft die Frage auf, ohne dass etwas erklärt wird. Im Krötenschritt spüren die Kinder die Langsamkeit am eigenen Körper, während die Autos weiterfahren.",
+   "reduktion": "Gezeigt wird nur die Hinwanderung der erwachsenen Erdkröte. Rückwanderung, Jungtiere und andere Arten bleiben weg. Das Spiel macht aus dem Tod an der Straße ein Ausscheiden auf die Bank, die Zahl 9 von 10 wird erst am Schluss und sachlich genannt.",
+   "methodik": "Zwei Runden mit gleich vielen Kröten und Autos machen die Wirkung der Hilfe zählbar. Die Kinder schlagen die Hilfe selbst vor, bevor sie den Zaun sehen. Erst danach bauen sie ein Modell, weil sie dann wissen, wovor der Zaun schützen soll.",
+   "diff": "Alle spielen, bauen und sagen einen Satz. Basis hat eine feste Rolle und die Bildkarten Zaun und Eimer. Erweitert zählt als Verkehrsbeobachter und prüft mit der Tunnelkarte. Die Beobachterrolle bekommt, wer beim Vermuten schon sicher begründet und Striche verlässlich setzt.",
+   "schwierig": "Im Spiel wird das Überfahren zum Spaß: ruhig abbrechen, an die Regel erinnern und vom Nicht-Ankommen sprechen. In Runde 2 kommen nicht mehr Kröten an: fragen, ob ein Helfer bei nahem Auto ging. Der Zaun steht hinter der Straße: die Papierkröte den Weg laufen lassen.",
+   "bildung": "Die Kinder erfahren, dass menschliche Wege die Wege von Tieren kreuzen und dass man daran etwas ändern kann. Sie erleben sich als Menschen, die helfen können und dabei zuerst auf die eigene Sicherheit achten müssen.",
+   "lernaufgabe": "„Schützt die drei Papierkröten an eurem Straßenstück und erklärt, warum eure Hilfe dort steht.“ Die Gruppe muss den Weg der Tiere durchdenken, sich auf einen Ort einigen und ihn gegen Fragen verteidigen.",
+   "momente": "Nach Runde 1: Nennt ein Kind die Langsamkeit als Grund? Beim Schutzplan: Stellt die Gruppe den Zaun zwischen Wald und Fahrbahn und kann sie sagen warum? Beim Satz am Ende: Nennt das Kind eine Hilfe für die Kröte oder eine Regel für sich selbst?"
+  },
+  "vorher": [
+   {
+    "t": "Spielort klären (Turnhalle oder Schulhof), Bänke, Fliesen, Reifen und Warnwesten bereitstellen",
+    "tage": 3
+   },
+   {
+    "t": "Sechs A3-Blätter mit quer gemalter Straße vorbereiten, oben Wald, unten Teich",
+    "tage": 2
+   },
+   {
+    "t": "Bild der Erdkröte, Krötenzaun, Bildkarten, Tunnelkarte, Zettel und Wetterkarten drucken",
+    "tage": 1
+   },
+   {
+    "t": "18 Papierkröten ausschneiden, Bausteine, Becher und halbe Papprollen in 6 Kisten packen",
+    "tage": 1
+   },
+   {
+    "t": "Spielfläche mit Seilen und Matten aufbauen",
+    "tage": 0
+   }
   ]
  },
  "blaetter": []

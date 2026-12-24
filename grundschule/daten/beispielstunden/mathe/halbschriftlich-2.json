@@ -137,11 +137,12 @@
     "kinder": "Lesen die Rechnung still und überlegen.\nÜberschlagen zu zweit: „10 · 23 sind schon 230, also sind 212 zu wenig.“\nErklären: „200 ist 10 · 20, 12 ist 4 · 3.“\nVermuten, was fehlt, ohne es schon zu klären.",
     "medien": [
      {
-      "typ": "frei",
-      "name": "Tafel mit Tareks Rechnung"
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Tafelbild: Tareks Rechnung"
      }
     ],
-    "kommentar": "Der Überschlag zeigt ohne genaues Rechnen, dass etwas fehlen muss. Damit entsteht eine Frage, die das Rechteck gleich beantwortet. Tarek überträgt, was beim Plusrechnen klappt, auf das Malnehmen."
+    "kommentar": "Der Überschlag zeigt ohne genaues Rechnen, dass etwas fehlen muss. So entsteht eine Frage, die erst das Rechteck beantwortet. Weil der Fehler einem erfundenen Kind gehört, darf man ihn offen zerlegen."
    },
    {
     "phase": "Untersuchung",
@@ -158,8 +159,8 @@
      1,
      2
     ],
-    "lehrer": "Zeigt an der Tafel nur die Seiten eines Rechtecks: „14 Kästchen hoch, 23 Kästchen breit.“\nSagt: „Trennt die 14 in 10 und 4, die 23 in 20 und 3. Das sind genau zwei Schnitte.“\nVerteilt jedem Kind Befundbogen und Kästchenpapier, an jedes Kind der Basis-Paare statt des Papiers ein Blatt Patientenfelder.\nFragt beim Herumgehen: „Zeig mir die 200. Und was rechnet das Stück daneben?“\nBei sechs Teilen: „Du darfst die zwei Zehner der 23 zusammenlassen. Lege die Stücke nebeneinander.“\nFragt Erweitert-Paare: „Bei welcher Aufgabe wäre ein anderer Weg klüger als vier Teile?“",
-    "kinder": "Jedes Kind zeichnet sein Rechteck, das Partnerkind zählt die Kästchen nach, dann folgen die zwei Schnitte.\nKleben die vier Teile auf den eigenen Bogen und beschriften sie.\nMarkieren 10 · 3 und 4 · 20 rot und zählen zusammen: 110 fehlen, richtig sind 322.\nBesprechen den Befund zu zweit, dann schreibt jedes Kind Befund und Rat auf seinen Bogen.\nFertige Paare rechnen 14 · 23 zusätzlich so: 10 · 23 = 230 und 4 · 23 = 92.",
+    "lehrer": "Zeigt an der Tafel nur die Seiten eines Rechtecks: „14 Kästchen hoch, 23 Kästchen breit.“\nSagt: „Trennt die 14 in 10 und 4, die 23 in 20 und 3. Das sind genau zwei Schnitte.“\nVerteilt Befundbogen und Kästchenpapier, an die Basis-Paare statt des Papiers die Patientenfelder.\nFragt beim Herumgehen: „Zeig mir die 200. Und was rechnet das Stück daneben?“\nBei mehr als vier Teilen: „Lege die Stücke, die zu 20 gehören, wieder zusammen.“\nLegt nach 12 Minuten die Frage nach: „Was rätst du Tarek?“",
+    "kinder": "Jedes Kind zeichnet oder nimmt sein Rechteck, das Partnerkind zählt die Kästchen nach, dann folgen die zwei Schnitte.\nKleben die vier Teile mit Abstand auf den eigenen Bogen und beschriften sie.\nKreisen 10 · 3 und 4 · 20 rot ein und zählen zusammen: 110 fehlen, richtig sind 322.\nBesprechen den Befund zu zweit, dann schreibt jedes Kind Befund und Rat auf.",
     "medien": [
      {
       "typ": "blatt",
@@ -171,15 +172,20 @@
      },
      {
       "typ": "frei",
-      "name": "je Kind: Kästchenpapier 5 mm, Schere, Kleber, Rotstift"
+      "name": "Kästchenpapier 5 mm, Scheren, Klebestifte, Rotstifte"
      },
      {
       "typ": "werkz",
       "ref": "timer",
       "name": "Timer"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Lösungen"
      }
     ],
-    "kommentar": "Am Rechteck wird jeder Teil zu einem sichtbaren Stück, und jeder Stellenwert wird mit jedem malgenommen [[pkbhr 4]]. Nichts kann verschwinden, denn die vier Stücke ergeben zusammen das ganze Feld. Zwei feste Schnitte verhindern, dass Kinder jeden Zehner einzeln abtrennen.",
+    "kommentar": "Am Rechteck ist jede Teilaufgabe ein Stück Fläche, das man nicht wegreden kann: Fehlt eines, ist das Feld nicht vollständig. Zwei festgelegte Schnitte verhindern, dass die Zeit in immer kleinere Stücke fließt.",
     "auftrag": [
      "18 Minuten",
      "Zerschneidet das Rechteck 14 mal 23 und schreibt den Befund für Tarek.",
@@ -188,6 +194,16 @@
      "Fertig, wenn vier Teile kleben, die vergessenen rot sind und Befund und Rat dastehen.",
      "Zählt die vier Ergebnisse zweimal zusammen, jedes Kind einmal.",
      "Befundbogen"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Auf den Patientenfeldern zuerst 12 · 13 beschriften und zusammenzählen, dann Tareks vorgezeichnetes Feld ausschneiden, zerschneiden und aufkleben."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Das Rechteck als Skizze ohne Kästchen mit vier Teilen in das Klebefeld zeichnen. Danach eine Aufgabe suchen, bei der ein anderer Weg klüger ist, zum Beispiel 19 · 23, und begründen."
+     }
     ]
    },
    {
@@ -208,24 +224,24 @@
      2,
      3
     ],
-    "lehrer": "Setzt je zwei Paare zusammen: „Ein Paar ist das Ärzteteam, das andere spielt Tarek. Nach 4 Minuten tauscht ihr.“\nSchreibt Tareks Rückfragen an: „Warum reicht meine Rechnung nicht?“, „Wo sehe ich die 30?“, „Was soll ich morgen anders machen?“\nHört zu und notiert einen Satz, der den Fehler besonders gut erklärt.\nLegt vorn vier große Teile aus, schiebt die beiden oberen und die beiden unteren zusammen und fragt: „Welche zwei Aufgaben seht ihr jetzt?“",
-    "kinder": "Das Ärzteteam zeigt am Bogen und erklärt, jedes Kind mindestens eine Antwort.\n„Tarek“ fragt nach und sagt am Ende, ob er es verstanden hat.\nLesen an den zusammengeschobenen Teilen: „Oben 10 · 23 = 230, unten 4 · 23 = 92, zusammen 322.“\nVergleichen: „Da habe ich nur die 14 zerlegt und nur zwei Teile.“",
+    "lehrer": "Setzt je zwei Paare zusammen: „Ein Paar ist das Ärzteteam, das andere spielt Tarek. Nach 4 Minuten tauscht ihr.“\nLegt die Rückfragen auf die Tische.\nHört zu und merkt sich einen Satz, der den Fehler besonders gut erklärt.\nHängt nach 8 Minuten vier große Teile an, schiebt die beiden oberen und die beiden unteren zusammen und fragt: „Welche zwei Aufgaben seht ihr jetzt?“",
+    "kinder": "Das Ärzteteam zeigt am Bogen und erklärt, jedes Kind beantwortet mindestens eine Frage.\n„Tarek“ fragt nach und wiederholt am Ende den Rat.\nLesen an den zusammengeschobenen Teilen: „Oben 10 · 23 = 230, unten 4 · 23 = 92, zusammen 322.“\nVergleichen: „Jetzt ist nur die 14 zerlegt, und es sind nur zwei Teile. Es fehlt trotzdem nichts.“",
     "medien": [
      {
       "typ": "blatt",
       "ref": "b1"
      },
      {
-      "typ": "frei",
-      "name": "vier große Papierteile: 10 mal 20, 10 mal 3, 4 mal 20, 4 mal 3"
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Tareks Rückfragen"
      },
      {
-      "typ": "werkz",
-      "ref": "timer",
-      "name": "Timer"
+      "typ": "frei",
+      "name": "vier große Papierteile mit Magneten"
      }
     ],
-    "kommentar": "Wer erklären muss, merkt, ob er das Bild wirklich lesen kann. Die Rückfragen geben auch den Zuhörenden eine Aufgabe. Das Zusammenschieben zeigt den zweiten Weg, bei dem nur eine Zahl zerlegt wird [[pkbhr 7]], als richtigen Weg neben dem ersten.",
+    "kommentar": "Die Rückfragen geben dem zuhörenden Paar eine Aufgabe und zwingen die Erklärenden, auf eine Stelle im Bild zu zeigen. Das Zusammenschieben verhindert den Schluss, es müssten immer vier Teile sein.",
     "auftrag": [
      "2 mal 4 Minuten",
      "Erklärt Tarek euren Befund und beantwortet seine Fragen.",
@@ -252,15 +268,20 @@
      3,
      4
     ],
-    "lehrer": "Sagt: „Nachkontrolle: Jetzt stellt jede und jeder selbst eine Diagnose.“ Gibt 4 Minuten für 13 · 24. Basis-Kinder streichen die Zahlen durch und rechnen 12 · 14.\nLässt ein Kind die Skizze anzeichnen und die vier Ergebnisse nennen.\nFragt: „Was würdet ihr Tarek in einem Satz mitgeben?“\nDaumenprobe: „Ich weiß bei meiner Skizze, ob noch ein Teil fehlt.“",
+    "lehrer": "Sagt: „Nachkontrolle: Jetzt stellt jede und jeder selbst eine Diagnose.“ Gibt 4 Minuten für 13 · 24. Basis-Kinder streichen die Zahlen durch und rechnen 12 · 14.\nLässt ein Kind die Skizze anzeichnen und die vier Ergebnisse nennen.\nFragt: „Was gebt ihr Tarek in einem Satz mit?“\nDaumenprobe: „Ich sehe an meiner Skizze, ob noch ein Teil fehlt.“",
     "kinder": "Skizzieren vier Teile und rechnen allein.\nVergleichen: 200 + 40 + 60 + 12 = 312, an der Basis 100 + 40 + 20 + 8 = 168.\nSagen zum Beispiel: „Zähle deine Teile: Wenn du beide Zahlen zerlegst, müssen es vier sein.“\nZeigen ihre Einschätzung mit dem Daumen.",
     "medien": [
      {
       "typ": "blatt",
       "ref": "b1"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Lösungen"
      }
     ],
-    "kommentar": "Die neue Aufgabe zeigt, ob jedes Kind ohne Zerschneiden an alle vier Teile denkt. Wer noch zwei Teile rechnet, bekommt in der nächsten Stunde wieder Feld und Schere.",
+    "kommentar": "Die neue Aufgabe ohne Schere zeigt, ob das Bild im Kopf angekommen ist. Wer noch zwei Teile rechnet, bekommt in der nächsten Stunde wieder Feld und Schere.",
     "auftrag": [
      "4 Minuten",
      "Rechne die Nachkontrolle mit einer Skizze.",
@@ -272,8 +293,8 @@
     ]
    }
   ],
-  "material": "Je Kind: 1 Befundbogen (24 Stück, zwei Seiten). Jedes Kind klebt seine Teile auf den eigenen Bogen und schreibt Befund, Rat und Nachkontrolle selbst\nJe Paar: 1 Blatt Kästchenpapier 5 mm, 2 Scheren, 1 Klebestift, 1 Rotstift\nBasis-Kinder: je 1 Blatt „Patientenfelder“ statt des Kästchenpapiers\nErweitert-Paare: kein Kästchenpapier, sie zeichnen die Skizze mit vier Teilen in das Klebefeld\nVorn: vier große Papierteile, 40 cm mal 80 cm, 40 cm mal 12 cm, 16 cm mal 80 cm, 16 cm mal 12 cm, Magnete, Timer",
-  "notizen": "Didaktischer Schwerpunkt\n– Eine Einsicht: Werden beide Zahlen zerlegt, muss jeder Teil der einen mit jedem Teil der anderen malgenommen werden. Das Rechteck macht die fehlenden 110 sichtbar.\n– Der Fehler gehört einem erfundenen Kind. So kann man ihn ohne Bloßstellen untersuchen.\nZahlen zum Nachsehen\n– 14 · 23 = 200 + 30 + 80 + 12 = 322. Nur eine Zahl zerlegt: 230 + 92 = 322.\n– 12 · 13 = 100 + 30 + 20 + 6 = 156. 12 · 14 = 100 + 40 + 20 + 8 = 168. 13 · 24 = 200 + 40 + 60 + 12 = 312.\n– Auf 5-mm-Papier ist das Rechteck 7 cm hoch und 11,5 cm breit. Das kleinste Teil misst 2 cm mal 1,5 cm, die Aufgabe darf daneben stehen.\nDifferenzierung\n– Basis: Blatt „Patientenfelder“: zuerst 12 · 13 beschriften, dann Tareks vorgezeichnetes Feld ausschneiden. Satzanfänge stehen auf dem Blatt. Nachkontrolle 12 · 14.\n– Erweitert: nur eine Skizze mit vier Teilen, ohne Kästchen. Danach eine Aufgabe finden, bei der ein anderer Weg klüger ist, und begründen.\n– Mögliche Funde: 19 · 23 = 20 · 23 − 23 = 437 (Hilfsaufgabe). 25 · 16 = 50 · 8 = 400 (halbieren und verdoppeln).\nWenn die Zeit knapp wird\n– Die großen Teile werden nur gezeigt, die Rückfragen auf eine beschränkt: „Wo sehe ich die 30?“\n– Die Nachkontrolle bleibt, sie ist der Lernstand.",
+  "material": "12 Blätter Kästchenpapier 5 mm\n24 Scheren oder je Paar 2, 12 Klebestifte, 12 Rotstifte\nVier große Papierteile (40×80, 40×12, 16×80, 16×12 cm), Magnete\n1 Timer",
+  "notizen": "Plan B\n– Keine Scheren: Die vier Teile im Kästchenfeld mit vier Farben ausmalen und beschriften.\n– Wird die Zeit knapp, nur die Rückfrage „Wo sehe ich die 30?“ stellen. Die Nachkontrolle bleibt.\nErwartet\n– Viele sehen die fehlenden Teile erst beim Aufkleben. Die Begründung gelingt oft erst im Gespräch.\nMaße\n– Auf 5-mm-Papier ist das Rechteck 7 cm hoch und 11,5 cm breit, das kleinste Teil 2 cm mal 1,5 cm. Die Malaufgabe darf daneben stehen.\nOrganisation\n– Papierreste gleich nach dem Kleben einsammeln, damit kein Teil verloren geht oder vertauscht wird.",
   "sachanalyse": "Malnehmen mit zerlegten Zahlen\n– Beim stellenweisen Rechnen werden beide Zahlen nach Stellenwerten zerlegt, die Teilergebnisse werden am Ende addiert [[pkbhr 3]]\n– Beim Malnehmen wird jeder Stellenwert der einen Zahl mit jedem der anderen multipliziert: Z · Z, Z · E, E · Z, E · E [[pkbhr 4]]\n– Beim schrittweisen Malnehmen wird nur ein Faktor zerlegt, die Teilwerte werden mit dem anderen malgenommen und die Ergebnisse addiert [[pkbhr 7]]\nAndere Wege\n– Beim Vereinfachen wird ein Faktor malgenommen und der andere durch denselben Wert geteilt, etwa halbieren und verdoppeln [[pkbhr 12]]\n– Eine Hilfsaufgabe bietet sich an, wenn Zahlen nahe an glatten Stellenwerten liegen [[pkbhr 8]]\nFehler und Unterricht\n– Kinder vergessen Rechenschritte oder setzen eine Strategie nicht durchgehend um, weil ihnen das Verständnis der Schritte fehlt [[pkbhsadd 4]]\n– Beim Addieren können Fehler in Teilergebnissen auch daher kommen, dass das kleine Einspluseins noch nicht sitzt oder das Operationsverständnis fehlt [[pkbhsadd 3]]\n– Material wie Punktefeld oder Würfel sichert das Verständnis, Vorteile und Nachteile der Wege werden besprochen [[pkbhr 2]]\n– Bei Verständnisschwierigkeiten hilft es, zuerst im kleineren Zahlenraum zu fördern [[pkbhr 2]]",
   "lernvoraussetzungen": "Die Kinder können das Einmaleins und das Malnehmen mit Zehnerzahlen wie 10 · 20 oder 4 · 20 und haben Malaufgaben mit einer einstelligen Zahl schon zerlegt. Ein Rechteck aus Kästchen haben sie als Bild einer Malaufgabe kennen gelernt. Dass beim Zerlegen beider Zahlen vier Teile entstehen, ist neu.",
   "lv": {
@@ -347,6 +368,94 @@
    "Der Schüler kann mit den zerschnittenen Teilen nachvollziehbar begründen, warum Zehner mal Zehner und Einer mal Einer zusammen nicht genügen.",
    "Der Schüler kann im Gespräch mit einem anderen Paar verständlich den eigenen Befund erklären.",
    "Der Schüler kann bei einer neuen Aufgabe mit Hilfe einer Skizze selbstständig das Produkt berechnen."
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Wie viele Teile?",
+   "min": 5,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Think-Pair-Share"
+   ],
+   "tz": [
+    1,
+    4
+   ],
+   "lehrer": "Schreibt an: 3 · 24, 13 · 24 und 13 · 124.\nFragt: „Nur skizzieren, nicht ausrechnen: In wie viele Teile zerfällt jedes Rechteck, wenn ihr jede Zahl nach Stellenwerten zerlegt?“\nFragt Schnelle: „Rechnet 13 · 124 an eurer Skizze.“",
+   "kinder": "Skizzieren auf der Rückseite und finden: 2 Teile, 4 Teile, 6 Teile.\nBegründen: „Jeder Teil der einen Zahl trifft jeden Teil der anderen. Zwei mal drei Teile.“\nSchnelle rechnen: 1000 + 200 + 40 + 300 + 60 + 12 = 1612.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "Rückseite des Befundbogens"
+    }
+   ],
+   "kommentar": "Die Kinder lösen sich von der Zahl vier und sehen, woher sie kommt. Das lohnt sich, wenn die Sprechstunde zügig war. Für das Stundenziel fehlt ohne sie nichts."
+  },
+  "dida": {
+   "exemplar": "An 14 · 23 zeigt sich, was beim Malnehmen mit zerlegten Zahlen immer gilt: Jeder Teil des einen Faktors wird mit jedem Teil des anderen verrechnet. Die Zahlen sind klein genug, dass man das ganze Feld zeichnen und zerschneiden kann.",
+   "gegenwart": "Die Kinder rechnen Malaufgaben mit einer einstelligen Zahl durch Zerlegen und kennen vom Plus, dass Zehner zu Zehnern und Einer zu Einern kommen. Rechtecke aus Feldern sehen sie bei Schokoladentafeln, Fliesen und Eierkartons.",
+   "zukunft": "Auf den vier Teilprodukten ruht das schriftliche Malnehmen mit zweistelligen Zahlen, bei dem sie zu zwei Zeilen zusammengefasst werden. Später kehrt dasselbe Rechteck beim Flächeninhalt und beim Ausmultiplizieren von Klammern wieder.",
+   "struktur": "Das Produkt ist die Fläche des Rechtecks. Wird jede Seite in zwei Stücke geteilt, entstehen aus zwei Schnitten vier Flächen, deren Summe wieder das Ganze ergibt. Tareks Rechnung nimmt nur die beiden Flächen auf der Diagonalen.",
+   "zugang": "Tarek rechnet so, wie es beim Plus richtig wäre, das macht seinen Fehler glaubwürdig. Der Überschlag mit 10 · 23 erschüttert das Ergebnis, ehe jemand den richtigen Weg kennt, und das zerschnittene Feld zeigt, wo die fehlenden 110 liegen.",
+   "reduktion": "Verlangt wird nur das Zerlegen in Zehner und Einer mit zwei Zahlen zwischen 10 und 30. Das schriftliche Verfahren, Überträge und größere Zahlen bleiben weg. Andere Wege wie die Hilfsaufgabe tauchen nur bei schnellen Paaren auf, damit die eine Frage nach den fehlenden Teilen nicht verschwimmt.",
+   "methodik": "Jedes Kind zerschneidet ein eigenes Feld, damit es den Befund an eigenen Stücken belegen kann. Das Rollenspiel folgt erst auf das Schreiben, weil sonst nur die Schnellen reden. Die großen Teile an der Tafel machen für alle zugleich sichtbar, was vorher auf zwölf Tischen lag.",
+   "diff": "Alle beschriften vier Teile, schreiben Befund und Rat und rechnen eine Nachkontrolle allein. Basis beginnt mit dem vorgezeichneten Feld 12 · 13 und hat Satzanfänge, Erweitert zeichnet ohne Kästchen und sucht klügere Wege. Wer in den ersten drei Minuten die Kästchen nicht richtig abzählt, bekommt die Patientenfelder.",
+   "schwierig": "Kinder trennen jeden Zehner einzeln ab und erhalten sechs Teile: Sie legen die beiden Zehnerstücke wieder zusammen. Beim Beschriften wird 10 · 3 als 10 · 23 gelesen: Die Seiten dieses einen Stücks werden mit dem Finger nachgefahren. Manche addieren die Seiten statt malzunehmen: Sie zählen an einem kleinen Stück die Kästchen."
+  },
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Tafelbild: Tareks Rechnung",
+    "art": "text",
+    "text": "Patient Tarek\n\n14 · 23 = 200 + 12 = 212     ?\n\nUnsere Forscherfrage: Welche Teile von 14 · 23 fehlen bei Tarek?"
+   },
+   {
+    "id": "k2",
+    "name": "Tareks Rückfragen",
+    "art": "karten",
+    "gr": "streifen",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Warum reicht meine Rechnung nicht?",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Wo sehe ich die 30?",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Was soll ich morgen anders machen?",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Lösungen und große Teile",
+    "art": "text",
+    "text": "14 · 23 = 10·20 + 10·3 + 4·20 + 4·3 = 200 + 30 + 80 + 12 = 322\nTarek fehlen 30 + 80 = 110.\nNur eine Zahl zerlegt: 230 + 92 = 322\n12 · 13 = 156     12 · 14 = 168     13 · 24 = 312\nSchnelle: 19 · 23 = 460 − 23 = 437     25 · 16 = 50 · 8 = 400\n\nGroße Teile für die Tafel: 40 cm × 80 cm (10 · 20), 40 cm × 12 cm (10 · 3), 16 cm × 80 cm (4 · 20), 16 cm × 12 cm (4 · 3)"
+   }
+  ],
+  "vorher": [
+   {
+    "t": "Befundbogen (24) und Patientenfelder für die Basis-Paare drucken",
+    "tage": 1
+   },
+   {
+    "t": "Vier große Papierteile für die Tafel zuschneiden und beschriften",
+    "tage": 1
+   },
+   {
+    "t": "Kästchenpapier 5 mm besorgen und Rückfragen schneiden",
+    "tage": 2
+   }
   ]
  },
  "blaetter": [

@@ -6,15 +6,15 @@
  "dauer": 90,
  "funktion": "Erarbeitung",
  "plan": {
-  "grobziel": "Den Jahreslauf der Vögel an Gewässern mit Reisetypen beschreiben und Aussagen dazu beurteilen",
+  "grobziel": "Den Jahreslauf der Vögel an Gewässern mit Reisetypen beschreiben und ihre Lebensbedingungen beurteilen",
   "grobMeta": {
    "th": [
     "sach",
     "methode"
    ],
    "quelle": {
-    "id": "th15-s-4",
-    "t": "Lebensweise in verschiedenen Jahreszeiten"
+    "id": "th26-s-2",
+    "t": "Lebensbedingungen ausgewählter Tiere analysieren und beurteilen."
    }
   },
   "kinderziel": "Heute finde ich heraus, wer wann am See ist und woher die Vögel kommen.",
@@ -89,7 +89,7 @@
     "ab": "III",
     "diff": {
      "an": true,
-     "basis": "an zwei Fällen mit den Urteilen „sicher“, „möglich“ oder „nein“",
+     "basis": "an drei Fällen mit den Urteilen „sicher“, „möglich“ oder „nein“",
      "erw": "an allen Fällen einschließlich des Vergleichs der Flugstrecken"
     }
    },
@@ -140,7 +140,7 @@
      {
       "typ": "karten",
       "ref": "k4",
-      "name": "Tafelbild und große Jahresuhr"
+      "name": "Schätzfrage und Tafelbild"
      }
     ],
     "kommentar": "Die große Zahl weckt die Frage nach den Gründen. Die Wintervermutung wird am Ende geprüft."
@@ -160,7 +160,7 @@
      1
     ],
     "lehrer": "Teilt die Klasse in vier Expertengruppen zu sechs Kindern und gibt jeder die Expertenkarte.\nLegt Fragekarten aus: „Klärt diese drei Fragen.“\nGeht herum und fragt: „Ist euer Vogel im Juli da? Warum?“",
-    "kinder": "Lesen die Karte reihum, klären Fragen und Wörter.\nSchreiben zwei Sätze auf das Blatt.\nÜben zu zweit das Vorstellen.",
+    "kinder": "Lesen die Karte reihum, klären Fragen und Wörter.\nSchreiben zwei Sätze auf das Blatt.\nÜben zu zweit das Vorstellen und fragen nach.",
     "medien": [
      {
       "typ": "karten",
@@ -170,7 +170,7 @@
      {
       "typ": "karten",
       "ref": "k2",
-      "name": "Forscherfragen für die Expertengruppe"
+      "name": "Forscherfragen"
      },
      {
       "typ": "blatt",
@@ -260,7 +260,7 @@
     "tz": [
      3
     ],
-    "lehrer": "Lässt eine Reihe in Keilform hintereinander „fliegen“, die Spitze wechselt. Fragt kurz: „Wer zieht so?“",
+    "lehrer": "Lässt je sechs Kinder in Keilform hintereinander „fliegen“, die Spitze wechselt. Fragt kurz: „Wer zieht so?“",
     "kinder": "Fliegen in Keilform und nennen Kranich, Graugans oder Goldregenpfeifer.",
     "medien": [],
     "kommentar": "Die Form wird mit dem Körper erinnert und nebenbei benannt."
@@ -279,7 +279,7 @@
     "tz": [
      4
     ],
-    "lehrer": "Zeigt am ersten Fall, wie man begründet: Urteil, dann „weil“.\nTeilt Partner zu und lässt die Basis die Fälle 1 und 2 zuerst bearbeiten.\nFragt bei Fall 1: „Kennt ihr mehr als eine Schwanenart?“",
+    "lehrer": "Zeigt am ersten Fall, wie man begründet: Urteil, dann „weil“.\nTeilt Partner zu und lässt die Basis die Fälle 1 bis 3 bearbeiten.\nFragt bei Fall 1: „Kennt ihr mehr als eine Schwanenart?“\nLegt die Lösungen für schnelle Paare ans Pult.",
     "kinder": "Urteilen zu zweit, schreiben die Begründung und vergleichen mit den Expertenkarten.\nStreiten über „möglich“ oder „nein“.",
     "medien": [
      {
@@ -294,7 +294,7 @@
      {
       "typ": "karten",
       "ref": "k3",
-      "name": "Lösungen zu den Prüffällen"
+      "name": "Lösungen für das Lehrerpult"
      }
     ],
     "kommentar": "„Möglich“ zwingt zum genauen Denken: Nicht jedes Urteil ist sicher. So lernen die Kinder, Aussagen an Belegen zu messen.",
@@ -332,13 +332,13 @@
     "tz": [
      3
     ],
-    "lehrer": "Legt Plakat und Weltkarte aus.\nRuft die Expertengruppen nacheinander: Vogelbild in die richtigen Viertel legen, Faden auf der Karte spannen.\nFragt: „Wessen Faden ist der längste? Wer hat gar keinen langen?“",
-    "kinder": "Kleben Bilder in die Viertel und spannen Fäden.\nVergleichen: „Die Küstenseeschwalbe fliegt am weitesten.“",
+    "lehrer": "Legt Plakat und Weltkarte aus.\nRuft die Expertengruppen nacheinander: die Expertenkarte mit dem Vogelbild an die richtigen Viertel legen, Faden auf der Karte spannen.\nFragt: „Wessen Faden ist der längste? Wer hat gar keinen langen?“",
+    "kinder": "Legen ihre Karten an die Viertel, schreiben den Vogelnamen hinein und spannen Fäden.\nVergleichen: „Die Küstenseeschwalbe fliegt am weitesten.“",
     "medien": [
      {
       "typ": "karten",
       "ref": "k4",
-      "name": "Tafelbild und große Jahresuhr"
+      "name": "Plan der großen Jahresuhr"
      },
      {
       "typ": "frei",
@@ -347,7 +347,7 @@
      {
       "typ": "karten",
       "ref": "k1",
-      "name": "Expertenkarten"
+      "name": "Vogelbilder"
      }
     ],
     "kommentar": "Die Ergebnisse aller Gruppen werden zu einem Bild. Die Fäden machen die verschieden langen Wege sichtbar."
@@ -373,7 +373,7 @@
      {
       "typ": "karten",
       "ref": "k4",
-      "name": "Tafelbild und große Jahresuhr"
+      "name": "Tafelbild"
      },
      {
       "typ": "frei",
@@ -383,8 +383,8 @@
     "kommentar": "Der Rückbezug schließt die Frage. Der Schutzgedanke ergibt sich daraus, dass rastende und überwinternde Vögel auf den See angewiesen sind."
    }
   ],
-  "material": "1 Weltkarte (groß), 1 Plakat mit Jahresuhr, 4 Fäden in vier Farben, Klebestift, Reißzwecken oder Klebeband, 1 Foto der Küstenseeschwalbe (Projektion oder Ausdruck), 24 Zettel, Timer",
-  "notizen": "Didaktischer Schwerpunkt\n– Kern: Am Wasser wechseln sich Langstreckenzieher, Wintergäste, Durchzügler und Jahresvögel ab. Darum ist der Winter nicht leer.\n– Jahreszeiten statt genauer Monate: Ankunft und Abflug unterscheiden sich je nach Art und Jahr.\nDifferenzierung\n– Basis: drei Sätze auf der Expertenkarte, markierter Ort, Satzanfang, Fälle 1 bis 3.\n– Erweitert: zweiten Vogel vergleichen, frei vortragen, alle Fälle mit Streckenvergleich.\n– Jedes Kind ist Experte, stellt in der Mischgruppe vor und füllt die Tabelle.\nGruppengröße\n– Sechs Mischgruppen zu vier. Fehlt ein Kind, übernimmt ein zweites Kind derselben Expertengruppe zusätzlich die Karte.\nSchnelle Kinder\n– Sie suchen auf der Weltkarte, welcher Faden am längsten ist, und erklären ihn.\nWenn die Zeit knapp wird\n– Fall 4 und 5 entfallen. Die große Jahresuhr wird nur mit den Bildern gelegt, die Fäden spannt die Lehrkraft.",
+  "material": "1 große Weltkarte, 1 Plakat mit Jahresuhr, 4 Fäden in vier Farben, Klebestift, Klebeband\n1 Foto der Küstenseeschwalbe (Projektion oder Ausdruck)\nJe Kind Blatt „Wer ist wann da?“ und „Prüffälle vom See“\n24 Zettel, Timer\nFür die Reserve: 12 Rastplatzkarten",
+  "notizen": "Plan B\n– Zeit knapp: Fall 4 und 5 entfallen. Die große Jahresuhr wird nur mit Bildern gelegt, die Fäden spannt die Lehrkraft.\n– Ein Kind fehlt: Ein zweites Kind derselben Expertengruppe übernimmt in der Mischgruppe mit.\nErwartetes Ergebnis\n– Weißstorch Frühling und Sommer, Singschwan Winter, Knutt Frühling und Herbst, Bartmeise ganzjährig.\n– Im Winter ist der See nicht leer, weil Wintergäste kommen und Jahresvögel bleiben.\nOrganisation\n– Vier Expertengruppen zu sechs, sechs Mischgruppen zu vier.\n– Schnelle Kinder suchen auf der Weltkarte den längsten Faden und erklären ihn.\nSicherheit\n– Fäden beim Spannen mit Klebeband befestigen, Reißzwecken nur durch die Lehrkraft.",
   "sachanalyse": "Unterwegs zu bestimmten Zeiten\n– Zugvögel fliegen im Herbst nach Süden, Langstreckenzieher überwintern dabei südlich der Sahara [[nabzu]]\n– Standvögel bleiben das ganze Jahr im Brutgebiet [[nabzu]]\n– Teilzieher sind Arten, bei denen nur manche Tiere fortziehen [[nabwb]]\n– Zum Finden des Weges nutzen Vögel Sonne, Sterne und das Magnetfeld der Erde [[mpgzug]]\nRasten und Keilform am Wasser\n– Graugans, Kranich und Goldregenpfeifer fliegen in Keilform [[tpw 64–65]] [[tpw 84–85]] [[tpw 92–93]]\n– Tausende Kraniche rasten auf dem Zug im Havelland, auf dem Darß und auf Rügen und schlafen gern in flachem Wasser [[tpw 84–85]]\n– Im Frühjahr und Herbst rasten im Wattenmeer riesige Schwärme, etwa vom Knutt [[tpw 68–69]] [[tpw 80–81]] [[tpw 94–95]]\n– Kalte Winter und Hochwasser in der Brutzeit treffen den Eisvogel hart [[tpw 112–113]]\nRücksicht\n– Wer Wasservögel an ihren Nestern stört, gefährdet ihren Bruterfolg [[tpw 48]] [[tpw 51–52]]",
   "lernvoraussetzungen": "Die Kinder kennen einige Vögel am Wasser und wissen, dass manche Vögel im Herbst wegziehen. Sie können kurze Sachtexte lesen und in Gruppen etwas vorstellen.",
   "lv": {
@@ -466,6 +466,10 @@
    {
     "t": "Tische für vier Expertengruppen stellen und Lösungsblatt ausdrucken",
     "tage": 0
+   },
+   {
+    "t": "Reservekarten zum Rastplatz drucken",
+    "tage": 1
    }
   ],
   "karten": [
@@ -478,22 +482,22 @@
     "saetze": 6,
     "liste": [
      {
-      "v": "Langstreckenzieher: Der Weißstorch überwintert weit weg im tropischen Afrika. Im Frühling und Sommer ist er bei uns. Die Uferschwalbe ist nur von April bis September hier. Die Küstenseeschwalbe fliegt rund 40 000 km im Jahr, zwischen Afrika und Antarktis. Karte: Faden nach Afrika.",
+      "v": "Langstreckenzieher: Der Weißstorch überwintert im tropischen Afrika. Im Frühling und Sommer ist er bei uns. Die Uferschwalbe ist nur von April bis September hier. Die Küstenseeschwalbe fliegt rund 40 000 km im Jahr. Auf der Weltkarte: Faden nach Afrika.",
       "r": "",
       "bild": "bilder/sachunterricht/tpw/voegel/weissstorch.webp"
      },
      {
-      "v": "Wintergast: Der Singschwan kommt aus dem Norden und verbringt den Winter an unseren Küsten und Seen. Ringelgans und Pfeifente sind auch Wintergäste. Selten brütet ein Singschwan bei uns. Karte: Faden von Norden.",
+      "v": "Wintergast: Der Singschwan kommt aus dem Norden und verbringt den Winter an unseren Küsten und Seen. Auch Ringelgans und Pfeifente sind Wintergäste. Auf der Weltkarte: Faden von Norden zu uns.",
       "r": "",
       "bild": "bilder/sachunterricht/tpw/voegel/singschwan.webp"
      },
      {
-      "v": "Durchzügler: Der Knutt rastet nur kurz bei uns, im Frühjahr und Herbst in riesigen Schwärmen im Wattenmeer. Dann fliegt er weiter. Auch der Goldregenpfeifer ist ein Durchzügler. Er zieht in Keilform. Karte: Punkt am Wattenmeer.",
+      "v": "Durchzügler: Der Knutt rastet nur kurz bei uns, im Frühjahr und Herbst in riesigen Schwärmen im Wattenmeer. Dann fliegt er weiter. Auch der Goldregenpfeifer zieht durch. Auf der Weltkarte: Punkt am Wattenmeer.",
       "r": "",
       "bild": "bilder/sachunterricht/tpw/voegel/knutt.webp"
      },
      {
-      "v": "Jahresvogel: Die Bartmeise lebt das ganze Jahr im Schilf. Der Haubentaucher zieht im Winter auf eisfreie Seen oder ans Meer. Der Höckerschwan wandert im Herbst oft an feste Winterplätze. Karte: kleiner Ring bei uns.",
+      "v": "Jahresvogel: Die Bartmeise lebt das ganze Jahr im Schilf. Der Haubentaucher weicht im Winter auf eisfreie Seen oder ans Meer aus. Der Höckerschwan wandert oft an feste Winterplätze. Auf der Weltkarte: kleiner Ring bei uns.",
       "r": "",
       "bild": "bilder/sachunterricht/tpw/voegel/bartmeise-a.webp"
      }
@@ -501,7 +505,7 @@
    },
    {
     "id": "k2",
-    "name": "Forscherfragen für die Expertengruppe",
+    "name": "Forscherfragen für die Expertengruppen",
     "art": "karten",
     "gr": "mittel",
     "stufe": "",
@@ -518,7 +522,7 @@
       "bild": ""
      },
      {
-      "v": "Was muss man wissen, um ihn nicht zu stören?",
+      "v": "Was braucht er, um bei uns zu leben oder zu rasten?",
       "r": "",
       "bild": ""
      }
@@ -528,15 +532,69 @@
     "id": "k3",
     "name": "Lösungen zu den Prüffällen",
     "art": "text",
-    "text": "1 möglich: Höckerschwäne können bleiben oder an Winterplätze wandern, Singschwäne sind Wintergäste. Aus dem Bild allein weiß man es nicht.\n2 nein: Der Knutt ist ein Durchzügler und rastet nur kurz.\n3 nein: Der Haubentaucher weicht auf eisfreie Seen und ans Meer aus.\n4 sicher: Die Uferschwalbe ist nur von April bis September hier und kommt im Frühling aus dem Winterquartier zurück.\n5 Zahlen: 40 000 km gegen 12 500 km. Nicht gut vergleichbar, weil das eine ein ganzes Jahr ist und das andere nur der Hinflug."
+    "text": "1: möglich: Höckerschwäne können bleiben oder an Winterplätze wandern, Singschwäne sind Wintergäste. Aus dem Bild allein weiß man es nicht.\n2: nein: Der Knutt ist ein Durchzügler und rastet nur kurz.\n3: nein: Der Haubentaucher weicht auf eisfreie Seen und ans Meer aus.\n4: sicher: Die Uferschwalbe ist nur von April bis September hier und kommt im Frühling aus dem Winterquartier zurück.\n5: Nicht direkt vergleichbar, 40 000 km gegen 12 500 km, weil das eine ein ganzes Jahr ist und das andere nur der Hinflug."
    },
    {
     "id": "k4",
     "name": "Tafelbild und große Jahresuhr",
     "art": "text",
     "text": "Plakat: ein großer Kreis mit vier Vierteln Frühling, Sommer, Herbst, Winter und vier Ringen: Langstrecke, Wintergast, Durchzügler, Jahresvogel.\nSatz an der Tafel: Am Wasser ist das ganze Jahr jemand da, weil … .\nSchätzfrage: Wie weit fliegt eine Küstenseeschwalbe in einem Jahr? (rund 40 000 km, etwa so weit wie einmal um die Erde)\nRegel: Rastende und brütende Vögel nicht stören, mit dem Fernglas beobachten."
+   },
+   {
+    "id": "k5",
+    "name": "Reservekarte Rastplatz",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 12,
+    "liste": [
+     {
+      "v": "Kraniche rasten hier. Zum Schlafen stehen sie gern im flachen Wasser. Ein Verein will genau dort einen Badesteg bauen. Was ratet ihr? Nennt zwei Gründe.",
+      "r": "",
+      "bild": "zeichen:wasser"
+     }
+    ]
    }
-  ]
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Ein Badesteg am Rastplatz?",
+   "min": 8,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Think-Pair-Share"
+   ],
+   "tz": [
+    4,
+    5
+   ],
+   "lehrer": "Gibt jedem Paar die Karte zum Rastplatz: „Was ratet ihr dem Verein? Begründet.“\nSammelt Vorschläge und fragt: „Gäbe es eine Lösung für Kraniche und Badende?“",
+   "kinder": "Urteilen zu zweit: „Dort schlafen die Kraniche. Menschen würden sie stören.“\nSchlagen vor: „Den Steg an einer anderen Stelle bauen“ oder „In der Zugzeit nicht baden“.\nPrüfen, ob der Vorschlag den Vögeln wirklich hilft.",
+   "medien": [
+    {
+     "typ": "karten",
+     "ref": "k5",
+     "name": "Reservekarte Rastplatz"
+    }
+   ],
+   "kommentar": "Lohnt sich für Paare, die alle Fälle gelöst haben, oder am Ende. Die Kinder wenden das Wissen über Rastzeiten auf einen Streit an, in dem es auch einen berechtigten Wunsch der Menschen gibt."
+  },
+  "dida": {
+   "exemplar": "An vier Reisetypen am Wasser lernen die Kinder, dass die Bewohner eines Ortes mit der Jahreszeit wechseln. Dasselbe Raster ordnet die Vögel am Futterhaus und macht verständlich, warum Schutz auch ferne Orte betrifft.",
+   "gegenwart": "Ziehende Gänse in Keilform, Störche im Sommer und Enten auf dem Teich im Winter haben viele Kinder dieser Klasse gesehen. Warum manche bleiben und andere verschwinden, ist für sie meist offen.",
+   "zukunft": "Zeiträume vergleichen, Daten in einer Tabelle ordnen und zwischen sicher und möglich unterscheiden gehört zu jedem späteren Forschen. Die Sicht auf Rastplätze und Winterquartiere bereitet Fragen zu Klima und Naturschutz vor.",
+   "struktur": "Ob ein Vogel zu einer Zeit hier ist, hängt davon ab, wo er brütet und wo er den Winter verbringt. Daraus ergeben sich die Reisetypen. Weil Abflug und Ankunft verschiedener Arten sich überschneiden, ist das Gewässer nie nur von einer Gruppe bewohnt.",
+   "zugang": "Die Zahl von 40 000 Kilometern übersteigt jede Alltagsvorstellung und weckt Nachfragen. Jahresuhr und Fäden auf der Weltkarte machen Zeit und Weg sichtbar.",
+   "reduktion": "Vier Reisetypen mit je einem Hauptvogel genügen. Teilzieher, Orientierung beim Flug und genaue Monate bleiben weg. Jahreszeiten sind gröber als die Wirklichkeit, denn Ankunft und Abflug schwanken. Das wird bei den Prüffällen als „möglich“ offen gehalten.",
+   "methodik": "Erst werden alle in einem Reisetyp sicher, dann mischen sich die Gruppen, damit jedes Kind etwas erklären muss, was die anderen noch nicht wissen. Die Prüffälle folgen auf die Tabelle, weil dort angewendet statt abgeschrieben wird. Die große Jahresuhr führt die Ergebnisse zum Gesamtbild zusammen.",
+   "diff": "Alle werden Experten, stellen vor, füllen die Tabelle und urteilen. Basis hat die ersten Sätze der Karte, einen Satzanfang und die Fälle 1 bis 3. Erweitert vergleicht mit dem zweiten Vogel, trägt frei vor und prüft die Flugstrecken. Die Lehrkraft entscheidet beim ersten lauten Lesen in der Expertengruppe.",
+   "schwierig": "Kinder halten „zieht“ für „fliegt nach Afrika“: auf den Singschwan und den Knutt zeigen, die anders reisen. In der Mischgruppe wird nur abgeschrieben: verlangen, dass erst erzählt und dann eingetragen wird. „Möglich“ gilt als falsch: an Fall 1 zwei mögliche Schwanenarten nebeneinanderstellen.",
+   "bildung": "Die Kinder erfahren, dass ein Gewässer mit weit entfernten Orten verbunden ist und dass Tiere auf beides angewiesen sind. Sie erleben, dass ein ehrliches Urteil auch „Das weiß man so nicht“ heißen kann.",
+   "lernaufgabe": "„Ist unser See im Winter leer? Findet heraus, wer wann da ist, und beweist eure Antwort.“ Die Frage wird am Anfang nur vermutet und lässt sich erst beantworten, wenn die Ergebnisse aller vier Expertengruppen zusammenkommen.",
+   "momente": "In der Expertengruppe: Fragt das Kind nach unbekannten Wörtern? In der Mischgruppe: Erklärt es den Reisetyp mit Ort und Zeit? Bei den Prüffällen: Nennt es einen Beleg von der Karte und wählt es „möglich“, wo die Angaben nicht reichen?"
+  }
  },
  "blaetter": [
   {

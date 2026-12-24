@@ -116,17 +116,20 @@
      "Stummer Impuls",
      "Unterrichtsgespräch"
     ],
-    "tz": [],
+    "tz": [
+     1
+    ],
     "lehrer": "Gibt jedem Paar eine Fühlkarte: ein Feld glattes Papier, ein Feld Wellpappe, ein Feld mit dick zerknülltem Papier. Ein Kind fühlt mit geschlossenen Augen, dann wird getauscht.\nFragt: „Stellt euch vor, ein Riese streicht mit der Hand über Deutschland. Wo fühlt er glatt, wo hügelig, wo sehr hoch?“\nHängt eine leere Umrisskarte auf und lässt drei Kinder ihre Vermutung mit den Wörtern „flach“, „hügelig“, „hoch“ anheften.\nNennt die Leitfrage: „Wo ist Deutschland hoch, und wohin fließt das Wasser?“",
     "kinder": "Fühlen die drei Felder und benennen sie: glatt, wellig, hoch und zackig.\nVermuten, zum Beispiel „Am Meer ist es flach“ oder „Unten sind die Alpen“.\nHeften die Wortkarten an und sagen, woher sie das wissen, etwa aus dem Urlaub.\nSprechen die Leitfrage nach.",
     "medien": [
      {
       "typ": "frei",
-      "name": "12 Fühlkarten"
+      "name": "12 Fühlkarten, große Umrisskarte"
      },
      {
-      "typ": "frei",
-      "name": "große Umrisskarte mit den Wortkarten „flach“, „hügelig“, „hoch“"
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Wortkarten flach, hügelig, hoch"
      }
     ],
     "kommentar": "Die Hand erlebt den Unterschied, den die Karte nur mit Farben zeigt. Die angehefteten Vermutungen bleiben hängen und werden am Ende überprüft."
@@ -146,16 +149,17 @@
     "tz": [
      1
     ],
-    "lehrer": "Zeigt eine Höhenkarte (Atlas oder Wandkarte) und fragt: „Ist Grün hier eine Wiese?“\nKlärt an der Legende: Grün ist Tiefland, Gelb und Braun sind Hügelland und Gebirge, Blau ist Meer.\nLässt Paare im Atlas je eine grüne, eine gelbe und eine braune Stelle suchen.\nZeigt die Höhentafel (Notizen) und fragt: „Welcher Berg braucht den höchsten Turm?“ Stellt die Stäbchen 4, 2 und 1½ cm nebeneinander.",
+    "lehrer": "Zeigt eine Höhenkarte (Atlas oder Wandkarte) und fragt: „Ist Grün hier eine Wiese?“\nKlärt an der Legende: Grün ist Tiefland, Gelb und Braun sind Hügelland und Gebirge, Blau ist Meer.\nLässt Paare im Atlas je eine grüne, eine gelbe und eine braune Stelle suchen.\nZeigt die drei Stäbchen mit der Höhentafel und fragt: „Welcher Berg braucht den höchsten Turm?“ Stellt die Stäbchen 4, 2 und 1½ cm nebeneinander.",
     "kinder": "Überlegen und antworten, etwa „Ich dachte, da wächst Gras“.\nLesen die Legende mit dem Finger ab.\nZeigen sich gegenseitig die Stellen und nennen die Lage: im Norden, in der Mitte, im Süden.\nOrdnen: Zugspitze, Feldberg, Brocken.",
     "medien": [
      {
       "typ": "frei",
-      "name": "Atlanten, je Paar einer"
+      "name": "Atlanten, 3 Höhenstäbchen"
      },
      {
-      "typ": "frei",
-      "name": "Höhentafel, 3 Höhenstäbchen"
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Höhentafel"
      }
     ],
     "kommentar": "Vor dem Bauen muss klar sein, dass die Kartenfarbe eine Höhe meint und keine Bepflanzung. Die Stäbchen übersetzen Meterzahlen in etwas, das man vergleichen kann."
@@ -200,6 +204,16 @@
      "Fertig, wenn Alpen, Alpenvorland und Mittelgebirge stehen und das Tiefland gemalt ist.",
      "Fühlt mit geschlossenen Augen von Norden nach Süden: Geht es aufwärts?",
      "Knetmodell"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Malt und knetet nach der Farbschablone: Grün bleibt flach, die gelben Flecken werden kleine Höhenzüge, der braune Südrand wird hoch."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Arbeitet nur mit der Höhenkarte, unterscheidet die einzelnen Mittelgebirge und begründet nach dem Messen eine Verbesserung."
+     }
     ]
    },
    {
@@ -212,7 +226,9 @@
     "methoden": [
      "Bewegungspause"
     ],
-    "tz": [],
+    "tz": [
+     1
+    ],
     "lehrer": "Sagt Orte an: „Küste!“ (flach in die Hocke), „Mittelgebirge!“ (halb aufrichten), „Alpen!“ (auf Zehenspitzen, Arme hoch).\nSchließt mit: „Ein Wassertropfen rollt von den Alpen bis ganz nach unten.“",
     "kinder": "Zeigen die Höhen mit dem ganzen Körper.\nSinken langsam von oben nach unten.",
     "medien": [],
@@ -234,16 +250,17 @@
      3,
      4
     ],
-    "lehrer": "Lässt Wasser aus der Pipette auf ein schräg gestelltes Backblech tropfen und pustet leicht dagegen. Fragt: „Wer bestimmt, wohin der Tropfen läuft?“\nVerteilt je Kind einen blauen Wollfaden und eine Flusskarte: Rhein, Elbe, Donau (Basis oder Erweitert laut Notizen) und Oder.\nSagt: „Legt vom Start zum Ziel. Euer Fluss darf nie auf einen Berg hinauf.“\nFragt an den Tischen: „Rhein und Donau starten beide im Süden. Warum treffen sie nicht dasselbe Meer?“",
+    "lehrer": "Lässt Wasser aus der Pipette auf ein schräg gestelltes Backblech tropfen und pustet leicht dagegen. Fragt: „Wer bestimmt, wohin der Tropfen läuft?“\nVerteilt je Kind einen blauen Wollfaden und eine Flusskarte.\nSagt: „Legt vom Start zum Ziel. Euer Fluss darf nie auf einen Berg hinauf.“\nFragt an den Tischen: „Rhein und Donau beginnen beide im Süden. Warum treffen sie nicht dasselbe Meer?“",
     "kinder": "Beobachten: Der Tropfen läuft zur tiefen Seite, auch wenn leicht gepustet wird.\nLegen den Faden, fahren mit dem Finger nach und schieben ihn um Berge herum.\nErklären etwa: „Beim Rhein wird es nach Norden tiefer, bei der Donau nach Osten.“\nKleben ein Fähnchen mit dem Flussnamen an das Ziel und eines an den eigenen Wohnort.",
     "medien": [
      {
       "typ": "frei",
-      "name": "Backblech, Buch als Unterlage, Pipette, Tuch"
+      "name": "Backblech, Buch, Pipette, Tuch, je Gruppe 4 Wollfäden und Fähnchen"
      },
      {
-      "typ": "frei",
-      "name": "je Gruppe 4 Wollfäden, 4 Flusskarten, Fähnchen aus Zahnstochern und Klebezettel"
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Flusskarten"
      }
     ],
     "kommentar": "Der Tropfenversuch setzt der verbreiteten Erklärung durch den Wind eine Beobachtung entgegen [[schubert18 149–150]]. Jedes Kind verantwortet einen Fluss und muss Gefälle und Ziel zusammenbringen.",
@@ -255,6 +272,16 @@
      "Fertig, wenn vier Fäden liegen und jeder ein Fähnchen hat.",
      "Ein anderes Kind fährt mit dem Finger nach: Geht es nirgends bergauf?",
      "Flussfäden"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Legt den Rhein oder die Elbe mit der Flusskarte: Start, zwei Städte, Ziel. Erklärt mit „Wasser fließt bergab, darum …“."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Legt die Donau oder die Oder ohne eingezeichneten Verlauf, vergleicht die Richtung mit dem Rhein und erklärt, warum nicht der Wind die Flüsse antreibt."
+     }
     ]
    },
    {
@@ -276,11 +303,12 @@
     "medien": [
      {
       "typ": "frei",
-      "name": "Klebezettel"
+      "name": "Klebezettel, die 6 Modelle"
      },
      {
-      "typ": "frei",
-      "name": "die 6 Modelle"
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Prüffragen"
      }
     ],
     "kommentar": "Fremde Modelle schärfen den Blick für die Höhenfolge. Die Nachbesserung zeigt, dass ein Modell an der Karte geprüft und verändert wird.",
@@ -315,11 +343,12 @@
     "medien": [
      {
       "typ": "frei",
-      "name": "Tafel"
+      "name": "Tafel, Hefte"
      },
      {
-      "typ": "frei",
-      "name": "Hefte"
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Tafelbild"
      }
     ],
     "kommentar": "Der Schnitt von der Seite ergänzt die Draufsicht der Karte und hält die eine Einsicht fest.",
@@ -363,8 +392,8 @@
     "kommentar": "Die Frage nach dem Fehler im Modell zeigt, dass ein Modell etwas absichtlich übertreibt, damit man es sehen kann."
    }
   ],
-  "material": "Je Gruppe (6 Gruppen): 1 Umrissblatt A3, etwa 500 g Knete oder fester Salzteig in Braun und Gelb, 1 Höhenkarte oder Atlas, 3 Höhenstäbchen (Strohhalmstücke 4 cm, 2 cm, 1½ cm), Buntstifte, 4 blaue Wollfäden (etwa 45 cm), 4 Flusskarten, Zahnstocher und Klebezettel für Fähnchen\n12 Fühlkarten, eine je Paar (Karton A5 mit glattem Papier, Wellpappe, zerknülltem Papier)\n4 bis 6 Farbschablonen (Basis): Kopie des Umrisses, Norden grün, Mitte mit gelben Flecken, Südrand braun\nLehrkraft: Höhenkarte zum Zeigen, große Umrisskarte mit Wortkarten „flach“, „hügelig“, „hoch“, Atlanten je Paar, Backblech, Buch, Pipette, Wasser, Tuch, Höhentafel\nUmrissblatt: Deutschland aus dem Atlas übertragen, 1 cm für 25 km, also etwa 35 cm hoch und 26 cm breit. Mit Bleistift die Lage von Brocken, Fichtelberg, Wasserkuppe, Großem Arber, Feldberg und Zugspitze markieren, dazu je Fluss einen Startpunkt und einen Zielpfeil.\nFlusskarten: Rhein (Basis): „Start beim Bodensee. Vorbei an Mainz und Köln. Ziel: die Grenze zu den Niederlanden. Dahinter mündet er in die Nordsee.“ Elbe (Basis): „Start an der Grenze zu Tschechien. Vorbei an Dresden und Hamburg. Ziel: Nordsee.“ Donau (Erweitert): „Start im Schwarzwald. Verlasse Deutschland bei Passau Richtung Schwarzes Meer. Warum nicht zur Nordsee?“ Oder (Erweitert): „Suche die Oder am Ostrand. In welches Meer fließt sie?“\nVorher ausprobieren: Der Tropfen muss auf dem schrägen Blech auch bei leichtem Pusten abwärts laufen.",
-  "notizen": "Didaktischer Schwerpunkt\n– Eine Einsicht: Deutschland ist im Norden tief und im Süden hoch, und Wasser fließt dorthin, wo es tiefer wird.\n– Bundesländer und Hauptstädte sind nicht Thema.\n– Das Südwestdeutsche Stufenland wird beim Kneten zum Mittelgebirge gezählt. Gesprochen wird von Tiefland, Mittelgebirge, Alpenvorland, Alpen.\n\nHöhentafel\n– 1 cm Stäbchen steht für etwa 750 m Höhe.\n– Zugspitze 2 962 m: 4 cm. Feldberg 1 493 m und Großer Arber 1 456 m: 2 cm.\n– Fichtelberg 1 215 m und Brocken 1 142 m: 1½ cm. Wasserkuppe 950 m: etwas niedriger als 1½ cm.\n– Alpenvorland: etwa 1 cm an den Alpen, zur Donau hin ½ cm.\n\nFlüsse und Lösungen\n– Rhein und Elbe: Nordsee, das Land wird nach Norden tiefer.\n– Donau: Sie fließt in ihrem Tal nach Osten, dorthin wird es tiefer; am Ende liegt das Schwarze Meer.\n– Oder: Ostsee. Die Städte auf den Karten im Atlas zeigen lassen.\n– Gruppen zu viert: je ein Kind Rhein, Elbe, Donau, Oder. Bei 23 oder 25 Kindern übernimmt ein Kind zwei Fäden oder zwei teilen sich einen.\n\nTafelbild\n– Überschrift: Hoch im Süden, flach im Norden\n– Schnitt von links (Norden) nach rechts (Süden): Meer, Tiefland, Mittelgebirge, Alpenvorland, Alpen\n– „Rhein und Elbe fließen in die Nordsee.“\n– „Die Donau fließt nach Osten zum Schwarzen Meer.“\n\nDifferenzierung\n– Basis: Farbschablone beim Kneten, Flusskarte Rhein oder Elbe, Satzanfang „Wasser fließt bergab, darum …“.\n– Erweitert: nur Höhenkarte, Flusskarte Donau oder Oder, begründet die Verbesserung am Modell und erklärt, warum nicht der Wind die Flüsse antreibt.\n– Schnelle Gruppen: Weser oder Main mit einem weiteren Faden suchen (Weser zur Nordsee, Main zum Rhein).\n\nSicherheit\n– Zahnstocher nur als Fähnchen verwenden, stumpfe Spitze nach oben.\n– Bei Salzteig: nicht probieren. Nach dem Kneten Hände waschen, verschüttetes Wasser aufwischen.\n\nWenn die Zeit knapp wird\n– Nur Rhein, Elbe und Donau legen.\n– Beim Vergleich nur ein Nachbarmodell prüfen, den Hefteintrag auf die Zeichnung mit einem Satz kürzen.",
+  "material": "Je Gruppe (6): Umrissblatt A3, etwa 500 g Knete oder fester Salzteig, Höhenkarte oder Atlas, 3 Höhenstäbchen, Buntstifte, 4 blaue Wollfäden (etwa 45 cm), Zahnstocher und Klebezettel\n12 Fühlkarten, 4 bis 6 Farbschablonen\nLehrkraft: Höhenkarte, große Umrisskarte, Backblech, Buch, Pipette, Wasser, Tuch",
+  "notizen": "Plan B\n– Zeit knapp: nur Rhein, Elbe und Donau legen, beim Galeriegang ein Nachbarmodell prüfen, Hefteintrag auf Zeichnung und einen Satz kürzen.\n– Knete reicht nicht: nur die Höhen ab Gelb kneten, alles andere malen.\nErwartete Ergebnisse\n– Rhein und Elbe: Nordsee. Donau: nach Osten zum Schwarzen Meer. Oder: Ostsee.\n– Weser zur Nordsee und Main zum Rhein als Zusatz für schnelle Gruppen.\nSicherheit\n– Zahnstocher nur als Fähnchen, Spitze in die Knete. Salzteig nicht probieren. Hände waschen, Wasser aufwischen.\nOrganisation\n– Je Kind ein Fluss. Bei 23 oder 25 Kindern teilen zwei einen Faden oder ein Kind legt zwei.",
   "sachanalyse": "Höhen und Landschaften\n– Von der Küste bis zu den Alpen lassen sich fünf Großlandschaften unterscheiden: Norddeutsches Tiefland mit Küsten, Mittelgebirge, Südwestdeutsches Mittelgebirgs- und Stufenland, Alpenvorland und Alpen [[bfngl]] [[tudland]]\n– Der Norden ist flach, im Süden liegen mit den Alpen hohe Berge [[hlld]]\n– Höchster Berg ist die Zugspitze (2 962 m), Feldberg (1 493 m) und Brocken (1 142 m) sind niedriger [[dsberg]]\n– Auf physischen Karten steht Grün für Tiefland, Gelb und Braun für Hügelland und Gebirge, Blau für Meer [[spekthoehe]]\n– Von Norden nach Süden misst Deutschland 876 km, von Westen nach Osten 640 km [[tudland]]\n\nFlüsse\n– Rhein, Ems, Weser und Elbe münden in die Nordsee, die Oder fließt in die Ostsee, die Donau entwässert zum Schwarzen Meer [[ubafl]]\n– Große Flüsse sind Rhein, Elbe und Donau: Innerhalb Deutschlands sind sie 865 km, 700 km und 647 km lang, Stand 2007 [[dsflu]]\n\nVorstellungen der Kinder\n– Als Ursache des Fließens nennen viele den Wind und wenige das Gefälle, manche lassen Flüsse vom Meer ins Land fließen (Studie in England, Klasse 5) [[schubert18 149–150]]\n– Berge zeichnen Kinder sehr häufig steil und spitz, wie Gebirge entstehen, kann die Mehrheit nicht erklären [[schubert18 148]]",
   "lernvoraussetzungen": "Die Kinder kennen aus Urlaub und Alltag Berge, Meer und Flüsse und wissen, dass eine Karte einen Raum von oben zeigt. Höhenfarben und Gefälle sind für viele noch neu. Arbeit in Vierergruppen ist bekannt.",
   "lv": {
@@ -438,6 +467,159 @@
    "Der Schüler kann in der Vierergruppe mit Knete und Höhenstäbchen in der richtigen Höhenfolge ein Landschaftsmodell von Deutschland bauen.",
    "Der Schüler kann am eigenen Modell mit einem Wollfaden richtig den Lauf eines großen Flusses bis zu seinem Meer zeigen.",
    "Der Schüler kann am Beispiel von Rhein und Donau mit eigenen Worten begründen, warum die Flüsse in verschiedene Meere münden."
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Wortkarten Höhe",
+    "art": "karten",
+    "gr": "streifen",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "flach",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "hügelig",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "hoch",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Höhentafel (nur Lehrkraft)",
+    "art": "text",
+    "text": "1 cm Stäbchen steht für etwa 750 m Höhe.\nZugspitze 2 962 m: 4 cm\nFeldberg 1 493 m und Großer Arber 1 456 m: 2 cm\nFichtelberg 1 215 m und Brocken 1 142 m: 1½ cm\nWasserkuppe 950 m: etwas niedriger als 1½ cm\nAlpenvorland: an den Alpen etwa 1 cm, zur Donau hin ½ cm"
+   },
+   {
+    "id": "k3",
+    "name": "Flusskarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Rhein: Start beim Bodensee. Vorbei an Mainz und Köln. Ziel: die Grenze zu den Niederlanden. Dahinter fließt er in die Nordsee.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Elbe: Start an der Grenze zu Tschechien. Vorbei an Dresden und Hamburg. Ziel: die Nordsee.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Donau: Start im Schwarzwald. Sie verlässt Deutschland bei Passau und fließt zum Schwarzen Meer. Warum nicht zur Nordsee?",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Oder: Suche sie am Ostrand. Beginne bei Frankfurt an der Oder. In welches Meer fließt sie?",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Prüffragen und Satzanfang",
+    "art": "karten",
+    "gr": "streifen",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Stimmt die Höhenfolge?",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Kommt jeder Fluss ohne Bergauf ans Ziel?",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Wasser fließt bergab, darum …",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k5",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Hoch im Süden, flach im Norden\n\nNorden                                                        Süden\nMeer   Tiefland   Mittelgebirge   Alpenvorland   Alpen\n(als Schnitt von der Seite zeichnen, nach rechts höher)\n\nRhein und Elbe fließen in die Nordsee.\nDie Donau fließt nach Osten zum Schwarzen Meer."
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Zwei Tropfen im Schwarzwald",
+   "min": 6,
+   "soz": [
+    "pa"
+   ],
+   "ort": "Tischgruppen",
+   "methoden": [
+    "Think-Pair-Share"
+   ],
+   "tz": [
+    4
+   ],
+   "lehrer": "Zeigt am Modell die Stelle im Schwarzwald, an der die Donau beginnt.\nErzählt: „Ein Regentropfen fällt hier in die junge Donau. Ein zweiter fällt ein Stück weiter westlich und läuft zum Rhein. Sehen sie sich wieder?“\nFragt: „Was hat über den Weg entschieden?“",
+   "kinder": "Fahren beide Wege mit dem Finger nach, zu zweit, ein Kind je Tropfen.\nSagen zum Beispiel: „Nein. Einer kommt in die Nordsee, einer ins Schwarze Meer. Entschieden hat, auf welcher Seite es bergab geht.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "eigenes Knetmodell"
+    }
+   ],
+   "kommentar": "Am Grenzfall zeigt sich die Regel am schärfsten: Fast derselbe Startpunkt, verschiedenes Gefälle, verschiedenes Meer. Lohnt sich, wenn die Modelle früh verbessert sind."
+  },
+  "dida": {
+   "exemplar": "Deutschland mit seinem flachen Norden und hohen Süden steht für jede Landschaft, in der die Höhe bestimmt, wohin Wasser läuft. Derselbe Schluss vom Gefälle auf den Lauf gilt für den Bach am Schulort.",
+   "gegenwart": "Drittklässler kennen flaches Land am Meer oder Berge aus Ferien und Ausflügen und haben Pfützen und Rinnen bergab laufen sehen. Höhenfarben im Atlas lesen viele noch als Wiese und Wald.",
+   "zukunft": "Höhenschichten, Profile und Flussnetze kehren bei Thüringen, Europa und den Kontinenten wieder. Wer einmal ein Modell an der Karte geprüft hat, liest später Reliefkarten mit mehr Vorsicht und Genauigkeit.",
+   "struktur": "Die Höhe nimmt von Süden nach Norden im Großen ab. Wasser folgt dem Gefälle. Daraus folgt, warum Rhein und Elbe zur Nordsee fließen. Die Donau zeigt, dass es nicht um Norden oder Süden geht, sondern um die Richtung, in die es tiefer wird.",
+   "zugang": "Die Fühlkarten geben dem Wort „Höhe“ ein Tastgefühl. Das Kneten zwingt zu entscheiden, wo etwas aufragt. Der Wollfaden, der nirgends bergauf darf, macht aus der Frage nach dem Meer eine prüfbare Aufgabe.",
+   "bildung": "Die Kinder erfahren, dass die Gestalt eines Landes Folgen hat, die man aus ihr ablesen kann. Sie erleben, dass sie mit einem eigenen Modell etwas erklären und es an einer Quelle überprüfen und verbessern können.",
+   "reduktion": "Vier Höhenstufen ersetzen die fünf Großlandschaften, das Stufenland zählt zu den Mittelgebirgen. Vier Flüsse genügen. Die Berge sind stark überhöht, sonst wäre nichts zu fühlen, und genau das wird am Ende offen besprochen.",
+   "lernaufgabe": "„Baut Deutschland so, dass man Flachland und Berge fühlen kann, und legt euren Fluss vom Start bis zum Meer, ohne dass er bergauf muss.“ Die Kinder müssen Karte, Modell und Wasser zusammendenken und finden Fehler selbst, weil der Faden an einem Berg hängen bleibt.",
+   "methodik": "Erst die Farben, dann die Knete: Wer baut, ohne die Legende zu kennen, knetet Wälder statt Höhen. Ein selbst gebautes Modell statt einer fertigen Reliefkarte, weil jede Höhe entschieden werden muss. Der Vergleich im Galeriegang kommt nach den Flüssen, damit zwei Prüffragen zur Verfügung stehen.",
+   "diff": "Alle lesen die Farben, kneten, legen einen Fluss und zeichnen den Schnitt. Basis hat Farbschablone, Rhein oder Elbe und Satzanfang. Erweitert baut nach der Höhenkarte und übernimmt Donau oder Oder. Entschieden wird beim Farbenlesen: Wer Grün und Braun sicher in Höhen übersetzt, braucht keine Schablone.",
+   "schwierig": "„Unten auf der Karte ist es tief“: am Modell mit dem Finger Norden und Süden zeigen und die Stäbchen vergleichen. Die Alpen kippen oder die Knete reicht nicht: Sockel breiter formen. Der Faden läuft über einen Berg: nachfragen, ob Wasser das kann, und eine Lücke öffnen.",
+   "momente": "Beim Atlas zeigt sich, ob ein Kind Grün als Höhe deutet. Beim Messen mit dem Stäbchen ist zu sehen, ob es Höhen vergleicht oder nach Gefühl formt. Beim Donaufaden zeigt die Begründung, ob es „nach unten auf der Karte“ von „bergab“ trennt."
+  },
+  "vorher": [
+   {
+    "t": "Tropfen auf dem schrägen Backblech ausprobieren: Er muss auch bei leichtem Pusten abwärts laufen",
+    "tage": 5
+   },
+   {
+    "t": "6 Umrissblätter A3 nach Atlas zeichnen (1 cm für 25 km), Lage von Brocken, Fichtelberg, Wasserkuppe, Großem Arber, Feldberg und Zugspitze und je Fluss Start und Ziel markieren",
+    "tage": 5
+   },
+   {
+    "t": "12 Fühlkarten (A5 mit glattem Papier, Wellpappe, zerknülltem Papier) und 4 bis 6 Farbschablonen herstellen",
+    "tage": 3
+   },
+   {
+    "t": "18 Höhenstäbchen aus Strohhalmen schneiden (4 cm, 2 cm, 1½ cm), Knete oder Salzteig bereitstellen",
+    "tage": 2
+   },
+   {
+    "t": "Karten drucken und schneiden",
+    "tage": 1
+   }
   ]
  },
  "blaetter": []

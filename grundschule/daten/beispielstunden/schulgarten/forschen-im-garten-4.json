@@ -25,9 +25,9 @@
    {
     "teile": {
      "subj": "Die Schülerinnen und Schüler",
-     "bed": "an frischen Blattproben",
-     "mass": "mit allen Sinnen außer dem Mund",
-     "inhalt": "Merkmale, in denen sich die Pflanzen unterscheiden",
+     "bed": "an frischen Blattproben mit Augen, Händen und Nase",
+     "mass": "genau",
+     "inhalt": "Merkmale, in denen sich die Pflanzen unterscheiden,",
      "op": "beschreiben"
     },
     "th": [
@@ -132,12 +132,12 @@
     "tz": [
      4
     ],
-    "lehrer": "Stellt acht Pflanzenproben mit Nummern in die Mitte: Schnittlauch, Salbei, Pfefferminze, Erdbeere, Petersilie, Löwenzahn, Gänseblümchen, Kapuzinerkresse. Sagt: „Ich denke an eine davon. Ihr dürft nur fragen, was ich mit Ja oder Nein beantworten kann.“\nSpielt zwei Runden. Schreibt jede Frage auf einen Streifen an die Tafel und zählt, wie viele Pflanzen danach noch übrig sind.\nFragt: „Welche Fragen haben uns weit gebracht? Welche gar nicht?“\nNennt das Ziel: „Heute erfindet ihr einen Weg aus Fragen, mit dem jedes Kind eine unbekannte Pflanze findet.“",
+    "lehrer": "Stellt acht nummerierte Pflanzenproben in die Mitte: Schnittlauch, Salbei, Pfefferminze, Erdbeere, Petersilie, Löwenzahn, Gänseblümchen, Kapuzinerkresse. Sagt: „Ich denke an eine davon. Fragt nur so, dass ich mit Ja oder Nein antworten kann.“\nSpielt zwei Runden. Schreibt jede Frage auf einen Streifen und zählt, wie viele Pflanzen danach noch übrig sind.\nFragt: „Welche Fragen haben uns weit gebracht? Welche gar nicht?“\nNennt das Ziel: „Ihr erfindet einen Weg aus Fragen, mit dem jedes Kind eine unbekannte Pflanze findet.“",
     "kinder": "Sehen und riechen an den Proben, ohne etwas abzureißen.\nStellen Fragen, zum Beispiel „Hat sie eine Blüte?“, „Riecht sie stark?“\nUrteilen: „Die Frage mit ‚lange Röhre‘ hat alle bis auf eine weggestrichen.“\nHören zu.",
     "medien": [
      {
       "typ": "frei",
-      "name": "8 Proben mit Nummern 1 bis 8, Tafelstreifen"
+      "name": "8 Vorzeigeproben mit Nummern 1 bis 8, Tafelstreifen aus Papier"
      }
     ],
     "kommentar": "Das Ratespiel lässt die Kinder selbst erleben, was eine gute Frage ausmacht: Sie trennt viele Pflanzen und hat eine eindeutige Antwort."
@@ -157,12 +157,22 @@
      1,
      5
     ],
-    "lehrer": "Liest die Forscherregel vor: „Nichts Unbekanntes in den Mund. Nur schauen, fühlen und vorsichtig reiben. Löwenzahn nicht knicken.“\nVerteilt je Gruppe eine Probenschale mit allen acht Pflanzen und Lupen. Auftrag: „Sucht bei jeder Pflanze zwei Merkmale, die nicht jede hat.“\nGibt Impulse: „Wie sieht der Rand aus? Wie viele Teile hat das Blatt? Wo sitzt der Stiel?“\nSammelt an der Tafel Merkmalwörter: Röhre, rund, gezackt, drei Blättchen, viele Zipfel, samtig, gegenüber.",
-    "kinder": "Wiederholen die Regel.\nLegen Proben nebeneinander, betrachten sie mit der Lupe, reiben ein Blatt und riechen.\nSprechen reihum über je eine Pflanze und halten die Merkmale fest.\nErgänzen die Wörter.",
+    "lehrer": "Liest die Forscherregel vor und hängt sie auf.\nVerteilt je Gruppe eine Probenschale mit allen acht Pflanzen und Lupen: „Sucht bei jeder Pflanze zwei Merkmale, die nicht jede hat.“\nGibt Impulse: „Wie sieht der Rand aus? Aus wie vielen Teilen besteht das Blatt? Wo sitzt der Stiel?“\nSammelt Merkmalwörter an der Tafel: Röhre, rund, gezackt, drei Blättchen, viele Teile, samtig, gegenüber.",
+    "kinder": "Wiederholen die Regel.\nLegen die Proben nebeneinander, betrachten sie mit der Lupe, reiben ein Blatt und riechen.\nBeschreiben reihum je eine Pflanze.\nNennen ihre Wörter für die Tafel.",
     "medien": [
      {
       "typ": "frei",
-      "name": "6 Schalen mit je 8 Proben, 12 Lupen, Regelkarte, Merkmalkarte"
+      "name": "6 Probenschalen mit je 8 Proben, 12 Lupen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Forscherregel"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Merkmalwörter"
      },
      {
       "typ": "werkz",
@@ -170,7 +180,26 @@
       "name": "Timer"
      }
     ],
-    "kommentar": "Erst die Pflanzen, dann die Fragen. Wer die Merkmale an echten Blättern gesehen hat, findet Fragen, die man wirklich beantworten kann."
+    "kommentar": "Erst die Pflanzen, dann die Fragen. Wer die Merkmale an echten Blättern gesehen hat, findet Fragen, die man wirklich beantworten kann.",
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Untersuchen Schnittlauch, Kapuzinerkresse, Erdbeere und Salbei und legen die Merkmalwörter dazu."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Untersuchen alle acht Proben und suchen eigene, genauere Wörter."
+     }
+    ],
+    "auftrag": [
+     "13 Minuten",
+     "Sucht bei jeder Pflanze zwei Merkmale, die nicht jede hat.",
+     "In der Vierergruppe, reihum",
+     "Lupe, Merkmalwörter",
+     "Fertig, wenn jede Pflanze zwei Wörter hat.",
+     "Ein Kind beschreibt, die anderen zeigen auf die Pflanze.",
+     "Blattproben untersuchen"
+    ]
    },
    {
     "phase": "Gute und schlechte Fragen",
@@ -187,12 +216,22 @@
      2,
      4
     ],
-    "lehrer": "Hängt vier Fragen an die Tafel: „Ist sie schön?“, „Ist sie groß?“, „Sind es drei Blättchen?“, „Ist das Blatt eine Röhre?“\nLässt zwei Kinder die gleiche Pflanze getrennt beurteilen: „Ist sie groß?“\nFragt: „Warum bekommen wir zwei Antworten? Was muss eine Frage haben?“\nEntwickelt das Tafelbild mit drei Regeln für gute Fragen (siehe Notizen) und zeigt mit Ja- und Nein-Karte die erste Weggabelung.",
+    "lehrer": "Hängt die vier Fragen an die Tafel.\nLässt zwei Kinder dieselbe Pflanze getrennt beurteilen: „Ist sie groß?“\nFragt: „Warum bekommen wir zwei Antworten? Was muss eine Frage haben?“\nEntwickelt das Tafelbild mit drei Regeln und zeigt mit Ja- und Nein-Karte die erste Weggabelung.",
     "kinder": "Lesen die Fragen.\nAntworten verschieden: „Ja, finde ich schon.“, „Nein!“\nErklären: „Groß ist für jeden anders.“\nLegen die erste Gabelung mit.",
     "medien": [
      {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Vier Fragen für die Tafel"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Tafelbild"
+     },
+     {
       "typ": "frei",
-      "name": "4 Satzstreifen, Ja- und Nein-Karte, Tafel"
+      "name": "Ja-Karte, Nein-Karte"
      }
     ],
     "kommentar": "Der Widerspruch zweier Kinder macht sichtbar, dass Meinungsfragen nicht trennen. Daraus entstehen die Regeln, an denen später getestet wird."
@@ -213,16 +252,21 @@
      2,
      5
     ],
-    "lehrer": "Zeigt am Boden eine Gabelung: Frage in die Mitte, Ja nach links, Nein nach rechts. Ein Weg endet, wenn nur noch eine Pflanze übrig ist.\nVerteilt Schnur, Fragekarten, Ja- und Nein-Zettel. Sagt: „Jede Karte nur eine Frage.“\nGeht herum: „Könnte jemand anderes anders antworten?“ Unterstützt Basisgruppen mit drei vorgegebenen Fragen.\nGibt schnellen Gruppen den Rosmarin: „Baut ihn ein, ohne den ganzen Weg neu zu legen.“",
-    "kinder": "Hören zu und wiederholen die Bauweise.\nEinigen sich auf eine erste Frage, die die Proben gut teilt, und legen den Weg am Boden.\nÄndern Fragen, wenn bei einer Pflanze Streit entsteht.\nGehen mit dem Rosmarin den Weg ab und schieben an der passenden Stelle eine neue Frage ein.",
+    "lehrer": "Legt am Boden eine Gabelung vor: Frage in die Mitte, Ja nach links, Nein nach rechts. Ein Weg endet, wenn nur noch eine Pflanze übrig ist.\nVerteilt das Material: „Auf jede Karte nur eine Frage.“\nGeht herum und fragt: „Könnte jemand anders anders antworten? Probiert es an der Pflanze.“\nGibt schnellen Gruppen den Rosmarin: „Baut ihn ein, ohne alles neu zu legen.“",
+    "kinder": "Hören zu und wiederholen die Bauweise.\nEinigen sich auf eine erste Frage und legen den Weg am Boden.\nGehen mit jeder Pflanze einmal durch den Weg.\nÄndern Fragen, bei denen Streit entsteht.",
     "medien": [
-     {
-      "typ": "frei",
-      "name": "je Gruppe: 3 m Schnur, 10 leere Fragekarten, 16 Ja/Nein-Zettel, 8 Proben mit Namensschild, für schnelle Gruppen 1 Rosmarinzweig"
-     },
      {
       "typ": "blatt",
       "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "je Gruppe 3 m Schnur, 10 leere Kärtchen, 16 Ja- und Nein-Zettel, 8 Proben mit Namensschild, 1 Rosmarinzweig"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Drei Fragekarten"
      }
     ],
     "kommentar": "Der Weg am Boden lässt sich verschieben, bis er stimmt. Die Gruppe muss sich auf eine Reihenfolge einigen, weil jede Frage auf die vorige aufbaut.",
@@ -230,10 +274,20 @@
      "22 Minuten",
      "Legt einen Fragenweg, der zu jeder Pflanze führt.",
      "In der Vierergruppe: Fragen erfinden, legen, prüfen",
-     "Merkmalkarte, Tafelbild, Beispielgabelung, drei Fragekarten (Basis)",
-     "Fertig, wenn jede Pflanze am Ende genau eines Weges liegt.",
+     "Tafelbild, Beispielgabelung, Fragekarten für die Basis",
+     "Fertig, wenn jede Pflanze allein am Ende eines Weges liegt.",
      "Ein Kind geht mit einer Pflanze den Weg nach.",
-     "Bestimmungsweg"
+     "Bestimmungsweg am Boden"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Bauen den Weg für vier Pflanzen mit den drei fertigen Fragekarten. Die vierte Pflanze bleibt am Ende übrig."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Erfinden eigene Fragen für acht Pflanzen und bauen danach den Rosmarin als neunte Pflanze mit nur einer neuen Frage ein."
+     }
     ]
    },
    {
@@ -251,12 +305,12 @@
      2,
      3
     ],
-    "lehrer": "Bildet Paare von Gruppen. Entfernt die Namensschilder vom Weg und verteilt an jede Gruppe zwei Proben mit Nummer, ohne Namen.\nSagt: „Geht den Weg der anderen. Landet ihr falsch oder kommt nicht weiter, sagt der Gruppe genau, bei welcher Frage.“\nFragt: „Ist die Frage falsch, unklar oder die Pflanze anders als gedacht?“",
-    "kinder": "Tauschen die Plätze.\nGehen mit der Probe Frage für Frage mit und antworten.\nVerbessern die Frage, die für die anderen unklar war, zum Beispiel „gezackt“ zu „tiefe Zacken fast bis zur Mitte“.",
+    "lehrer": "Lässt je zwei Gruppen mit gleich großem Weg tauschen. Lässt die Namensschilder umdrehen und gibt jeder Gruppe zwei Proben nur mit Nummer.\nSagt: „Geht den Weg der anderen. Landet ihr falsch oder kommt nicht weiter, zeigt genau auf die Frage.“\nFragt: „Ist die Frage falsch, unklar oder sieht diese Probe anders aus als gedacht?“",
+    "kinder": "Tauschen die Plätze.\nGehen mit der Probe Frage für Frage und prüfen mit dem umgedrehten Schild.\nMelden unklare Fragen.\nVerbessern die eigene Frage, zum Beispiel „gezackt“ zu „tiefe, spitze Zacken“.",
     "medien": [
      {
       "typ": "frei",
-      "name": "die gelegten Wege, Proben mit Nummern 1 bis 8, Ersatz-Fragekarten"
+      "name": "die gelegten Wege, Proben mit Nummern, leere Ersatzkärtchen"
      }
     ],
     "kommentar": "Erst fremde Augen zeigen, ob eine Frage für alle gleich verstanden wird. Die eigene Gruppe überhört Unklarheiten, weil sie weiß, was gemeint ist."
@@ -277,15 +331,34 @@
      2,
      3
     ],
-    "lehrer": "Verteilt den Bogen. „Schreibt den getesteten Weg in die Tabelle. Jede Zeile ist eine Gabelung.“\nZeigt an der Tafel die erste Zeile.\nErinnert: verbesserte Frage, vorher und nachher.",
-    "kinder": "Lesen die Spalten.\nEin Kind diktiert, die anderen schreiben mit, dann wechseln sie.\nNotieren die Änderung und die Gründe.",
+    "lehrer": "Verteilt den Bogen. „Schreibt euren getesteten Weg in die Tabelle. Jede Zeile ist eine Gabelung.“\nZeigt an der Tafel die erste Zeile.\nErinnert an die verbesserte Frage, vorher und nachher.",
+    "kinder": "Lesen die Spalten.\nDiktieren reihum je eine Zeile, alle schreiben mit.\nNotieren die Änderung und beantworten die Frage zu „groß“.",
     "medien": [
      {
       "typ": "blatt",
       "ref": "b1"
      }
     ],
-    "kommentar": "Aus dem Boden-Spiel wird eine Bestimmungshilfe, die man auch morgen noch benutzen kann."
+    "kommentar": "Aus dem Boden-Spiel wird eine Bestimmungshilfe, die man auch morgen noch benutzen kann.",
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Tragen die drei Fragen ihres Weges ein und lösen Aufgabe 2."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Tragen alle Fragen ein und lösen auch die Rosmarin-Aufgabe."
+     }
+    ],
+    "auftrag": [
+     "10 Minuten",
+     "Schreibt euren Weg in die Tabelle.",
+     "Jedes Kind sein Blatt, die Gruppe diktiert reihum",
+     "Der Weg am Boden",
+     "Fertig, wenn jede Gabelung eine Zeile hat.",
+     "Vergleicht mit dem Weg am Boden.",
+     "Blatt „Unser Bestimmungsweg“"
+    ]
    },
    {
     "phase": "Reflexion",
@@ -308,15 +381,15 @@
     "medien": [
      {
       "typ": "frei",
-      "name": "1 Probe, die Bestimmungswege"
+      "name": "1 Löwenzahnprobe, die Bestimmungswege"
      }
     ],
     "kommentar": "Der Ernstfall-Satz verbindet das Bestimmen mit dem Grund, warum Genauigkeit zählt: Verwechslungen können gefährlich sein."
    }
   ],
-  "material": "Arbeitsblatt „Unser Bestimmungsweg“ (24 Stück)\n6 Probenschalen, je 8 Proben: 1 Halm Schnittlauch, 1 Zweigspitze Salbei, 1 Stängel Pfefferminze mit Blattpaaren, 1 Erdbeerblatt, 1 Petersilienstiel, 1 Löwenzahnblatt mit tiefen Zacken, 1 Gänseblümchenblatt, 1 Kapuzinerkresseblatt mit Stiel; dazu 6 Rosmarinzweige\nEine Vorzeigeprobe je Art für die Mitte mit Nummer 1 bis 8, 6 Sätze Namensschilder\nJe Gruppe: 3 m Schnur, 10 leere Fragekarten, 16 Zettel „Ja“ und „Nein“, 2 Lupen\n6 Regelkarten, 6 Merkmalkarten (Röhre, rund, Stiel in der Mitte, drei Blättchen, viele Zipfel, samtig, graugrün, gegenüber, Zacken, riecht)\nBasis: 3 fertige Fragekarten „Ist das Blatt eine Röhre?“, „Sitzt der Stiel mitten im Blatt?“, „Sind es drei Blättchen?“\n4 Satzstreifen für die Tafel: „Ist sie schön?“, „Ist sie groß?“, „Sind es drei Blättchen?“, „Ist das Blatt eine Röhre?“",
-  "notizen": "Didaktischer Schwerpunkt\n– Ein Merkmal hilft nur, wenn alle es gleich beurteilen. Nicht die Namen, sondern die Fragen sind das Lernziel.\n– Kein fertiger Schlüssel: Verschiedene Wege sind richtig, wenn jede Pflanze genau an einem Ende liegt.\nTafelbild\n– Überschrift: Gute Fragen führen zur Pflanze.\n– Nur Ja oder Nein. Jeder antwortet gleich. Man kann es an der Pflanze prüfen.\n– Skizze: eine Frage, links Ja, rechts Nein.\nMusterweg (in der Lösung des Blattes)\n– Röhre, Stiel in der Mitte, drei Blättchen, viele Zipfel, gegenüber, graugrün und samtig, tiefe Zacken.\n– Proben vorher prüfen: Jede Frage muss an genau diesen Proben eindeutig sein.\nDifferenzierung\n– Basis: nur Schnittlauch, Kapuzinerkresse, Erdbeere, Salbei mit den drei Fragekarten. Die vierte Pflanze bleibt übrig.\n– Erweitert: acht Pflanzen mit eigenen Fragen, dann Rosmarin mit nur einer neuen Frage einbauen.\n– Alle testen den Weg einer anderen Gruppe.\nSicherheit\n– Nur die ausgegebenen Pflanzen anfassen, nichts essen. Vorher Allergien erfragen. Milchsaft von Löwenzahn nicht an Augen und Mund.\n– Nur Proben von Flächen ohne Spritzmittel sammeln, keine unbekannten Pflanzen. Danach Hände waschen.\nWenn die Zeit knapp wird\n– Mit sechs Pflanzen arbeiten (ohne Petersilie und Gänseblümchen) und das Aufzeichnen nur für die ersten vier Fragen.",
-  "sachanalyse": "Pflanzen nach Merkmalen unterscheiden\n– Die Systematik befasst sich mit Einteilung, Benennung und Bestimmung der Lebewesen [[lkb 144–146]]\n– Weil es bei der Kreuzbarkeit Ausnahmen gibt, unterscheidet man Arten meist nach Merkmalen [[lkb 144–146]]\n– Pflanzen haben die Grundorgane Sprossachse, Wurzel und Blatt [[lkb 146]]\n– Die Grundschulzeit ist eine sensible Phase für die Formenkenntnis [[lkb 141]]\n– Wer regelmäßig im Schulgarten ist, kennt deutlich mehr Pflanzen [[lkb 141]]\nGeruch und Vorsicht\n– Kräuter wie Salbei und Rosmarin lassen sich am Duft erkennen, wenn man ein Blatt zwischen den Fingern reibt [[lkbm 4.12]]\n– Man isst nur, was man sicher kennt, sonst gilt: nur schauen, nicht kauen [[lkb 115–116]]\n– Schwere Vergiftungen entstehen eher durch Verwechslungen ähnlicher Pflanzen [[lkb 115–116]]",
+  "material": "6 Schalen mit je 1 Halm Schnittlauch, Zweigspitze Salbei, Stängel Pfefferminze mit Blattpaaren, Erdbeerblatt, Petersilienstiel, Löwenzahnblatt mit tiefen Zacken, Gänseblümchenblatt, Kapuzinerkresseblatt mit Stiel; dazu 6 Rosmarinzweige\n8 Vorzeigeproben mit Nummer 1 bis 8, 6 Sätze Namensschilder\nJe Gruppe: 3 m Schnur, 10 leere Kärtchen, 16 Zettel Ja und Nein, 2 Lupen",
+  "notizen": "Plan B\n– Eine Art fehlt: weglassen und die Zeile im Weg streichen.\n– Zeit knapp: sechs Pflanzen (ohne Petersilie und Gänseblümchen), Aufzeichnen nur für die ersten vier Fragen.\nErwartete Ergebnisse\n– Verschiedene Wege sind richtig, wenn jede Pflanze allein an einem Ende liegt.\n– Musterweg in der Blattlösung: Röhre, Stiel mitten im Blatt, drei Blättchen, viele Teile, gegenüber, graugrün und samtig, tiefe Zacken.\nOrganisation\n– Wege mit Abstand legen, sonst tritt man beim Testen hinein.\nSicherheit\n– Nur die ausgegebenen Pflanzen anfassen, nichts essen. Milchsaft von Löwenzahn nicht an Augen und Mund. Danach Hände waschen.",
+  "sachanalyse": "Pflanzen nach Merkmalen unterscheiden\n– Die Systematik befasst sich mit Einteilung, Benennung und Bestimmung der Lebewesen [[lkb 144–146]]\n– Weil es bei der Kreuzbarkeit Ausnahmen gibt, unterscheidet man Arten meist nach Merkmalen [[lkb 144–146]]\n– Pflanzen haben die Grundorgane Sprossachse, Wurzel und Blatt [[lkb 146]]\n– Die Grundschulzeit ist eine sensible Phase für die Formenkenntnis [[lkb 141]]\n– Wer regelmäßig im Schulgarten ist, kennt deutlich mehr Pflanzen [[lkb 141]]\nGeruch und Vorsicht\n– Mittelmeerkräuter wie Salbei und Rosmarin duften jeweils anders, daran kann man sie erkennen [[lkbm 4.12]]\n– Man isst nur, was man sicher kennt, sonst gilt: nur schauen, nicht kauen [[lkb 115–116]]\n– Tödliche Vergiftungen entstehen eher durch Verwechslungen ähnlicher Pflanzen [[lkb 115–116]]",
   "lernvoraussetzungen": "Die Kinder kennen einige Kräuter und Wiesenpflanzen mit Namen, aber nicht sicher. Sie können in Vierergruppen arbeiten, sich einigen und kurze Fragen schreiben. Entscheidungsbäume sind neu.",
   "lv": {
    "vw": [
@@ -377,12 +450,206 @@
    "erT": ""
   },
   "ziele": [
-   "Die Schülerinnen und Schüler können an frischen Blattproben mit allen Sinnen außer dem Mund Merkmale, in denen sich die Pflanzen unterscheiden beschreiben.",
+   "Die Schülerinnen und Schüler können an frischen Blattproben mit Augen, Händen und Nase genau Merkmale, in denen sich die Pflanzen unterscheiden, beschreiben.",
    "Die Schülerinnen und Schüler können in der Vierergruppe mit Schnur und Fragekarten mit eindeutigen Ja-Nein-Fragen einen Bestimmungsweg erstellen.",
    "Die Schülerinnen und Schüler können beim Testlauf einer anderen Gruppe sachlich unklare Fragen verbessern.",
    "Die Schülerinnen und Schüler können an den Fragen „Ist sie schön?“ und „Ist sie groß?“ mit eigenen Worten begründen, warum solche Fragen beim Bestimmen nicht helfen.",
    "Die Schülerinnen und Schüler können beim Umgang mit den Pflanzenproben zuverlässig die Regel, nichts Unbekanntes in den Mund zu nehmen, einhalten."
-  ]
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Forscherregel",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Schauen, fühlen, riechen. Nichts in den Mund!",
+      "r": "",
+      "bild": "zeichen:nein"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Merkmalwörter",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Röhre",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "rund",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Stiel in der Mitte",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "drei Blättchen",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "viele Teile",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "samtig",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "graugrün",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "gegenüber",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Zacken",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "riecht",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Vier Fragen für die Tafel",
+    "art": "karten",
+    "gr": "streifen",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Ist sie schön?",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Ist sie groß?",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Sind es genau drei Blättchen?",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Ist das Blatt eine Röhre?",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Gute Fragen führen zur Pflanze\n\n1. Man antwortet nur mit Ja oder Nein.\n2. Jedes Kind antwortet gleich.\n3. Man kann es an der Pflanze sehen, fühlen oder zählen.\n\n              Frage?\n         Ja          Nein"
+   },
+   {
+    "id": "k5",
+    "name": "Drei Fragekarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "basis",
+    "saetze": 2,
+    "liste": [
+     {
+      "v": "Ist das Blatt eine Röhre?",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Sitzt der Stiel mitten im Blatt?",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Sind es genau drei Blättchen?",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   }
+  ],
+  "vorher": [
+   {
+    "t": "Eltern nach Pflanzenallergien fragen, Sammelstellen ohne Spritzmittel festlegen",
+    "tage": 7
+   },
+   {
+    "t": "Probeweg mit echten Blättern legen: Ist jede Frage des Musterwegs an jeder Probe eindeutig? Sonst Probe oder Frage tauschen.",
+    "tage": 3
+   },
+   {
+    "t": "Karten drucken, Schnur, leere Kärtchen und Namensschilder richten",
+    "tage": 1
+   },
+   {
+    "t": "Proben frisch schneiden, feucht halten und auf 6 Schalen verteilen",
+    "tage": 0
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Was sagt das Bestimmungsbuch?",
+   "min": 8,
+   "soz": [
+    "ga"
+   ],
+   "ort": "Tischgruppen",
+   "methoden": [
+    "Recherche"
+   ],
+   "tz": [
+    1,
+    3
+   ],
+   "lehrer": "Gibt jeder Gruppe ein Bestimmungsbuch mit markierter Seite zu einer ihrer Pflanzen: „Welche Merkmale nennt das Buch? Welche habt ihr auch benutzt?“\nSammelt je Gruppe ein Merkmal, das neu ist.",
+   "kinder": "Suchen Bild und Text, vergleichen mit ihrer Frage und der echten Probe.\nSagen zum Beispiel „Das Buch beschreibt auch den Rand. Den haben wir nicht gefragt.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "6 Bestimmungsbücher mit Lesezeichen"
+    }
+   ],
+   "kommentar": "Lohnt sich für schnelle Klassen. Der eigene Weg wird an einer gedruckten Bestimmungshilfe gemessen, und die Kinder sehen, dass dort dieselbe Art von Merkmalen zählt."
+  },
+  "dida": {
+   "exemplar": "Acht Blätter stehen für die Aufgabe, aus vielen Lebewesen eines sicher herauszufinden. Der Weg aus Ja-Nein-Fragen ist das Grundprinzip gedruckter Bestimmungsschlüssel. Die Kinder bauen es selbst, bevor sie es in Büchern benutzen.",
+   "gegenwart": "Ratespiele mit Ja und Nein kennen die Kinder gut. Im Garten und am Wegrand sehen sie Löwenzahn, Gänseblümchen und Küchenkräuter, verwechseln aber manche. Die Frage, was man essen darf, stellt sich ihnen dort ganz praktisch.",
+   "zukunft": "Wer weiß, wie ein Schlüssel gebaut ist, kann Bestimmungsbücher und Apps kritisch benutzen. Das verzweigte Ordnen begegnet später wieder bei Tieren und in der Systematik der Biologie.",
+   "struktur": "Jede Frage teilt eine Menge in zwei Teile, bis in jedem Ast eine Pflanze bleibt. Die Reihenfolge der Fragen bildet den Weg. Die Frage funktioniert nur, wenn das Merkmal an der Pflanze prüfbar ist und alle gleich antworten.",
+   "zugang": "Das Ratespiel zeigt ohne Erklärung, dass manche Fragen viel und manche nichts bringen. Echte Blätter geben jedem Kind etwas zum Anfassen und Riechen. Fragwürdig wird die Sache, sobald zwei Kinder auf dieselbe Frage verschieden antworten.",
+   "bildung": "Die Kinder erfahren, dass Ordnung in der Natur auf beobachtbaren Unterschieden beruht und von Menschen gebaut wird. Sie erleben, dass ihr eigener Weg erst taugt, wenn andere ihn ohne Erklärung gehen können.",
+   "reduktion": "Der Weg gilt nur für diese acht Proben, nicht für alle Pflanzen. Familien und Verwandtschaft bleiben weg, gefragt wird nach Merkmalen am Blatt. Das ist richtig, weil auch gedruckte Schlüssel nur für eine bestimmte Gruppe von Pflanzen gelten.",
+   "lernaufgabe": "„Baut aus Ja-Nein-Fragen einen Weg, auf dem eine fremde Gruppe jede eurer Pflanzen findet, ohne euch zu fragen.“ Die Gruppe muss Merkmale auswählen, ordnen und so genau benennen, dass Außenstehende sie verstehen.",
+   "methodik": "Untersuchen kommt vor dem Fragenbauen, damit die Fragen aus Gesehenem stammen. Der Weg liegt aus Schnur und Kärtchen am Boden, weil man ihn so umbauen kann, ohne etwas durchzustreichen. Ein fertiger Schlüssel zum Abarbeiten würde das Urteil über gute Fragen ersparen.",
+   "diff": "Alle untersuchen, bauen, testen und schreiben auf. Die Basis hat vier deutlich verschiedene Pflanzen und drei fertige Fragekarten, muss sie aber selbst in eine Reihenfolge bringen. Erweiterte Gruppen erfinden Fragen für acht Pflanzen und bauen eine neunte ein. Die Einteilung richtet sich danach, wer beim Einstieg trennende Fragen gestellt hat.",
+   "schwierig": "Gruppen fragen direkt „Ist es Salbei?“: an die Aufgabe erinnern, dass niemand den Namen kennen muss. Eine Probe passt nicht zur Frage, weil ein Blatt anders gewachsen ist: die Frage am Exemplar prüfen und genauer fassen. Ein Kind will kosten: sofort stoppen und die Regelkarte zeigen.",
+   "momente": "Beim Bauen: Prüft die Gruppe eine neue Frage an allen Proben oder nur an einer? Beim Test: Kann das Kind die unklare Stelle benennen? Bei der Frage nach „groß“ zeigt sich, ob es Meinung und Merkmal trennt."
+  }
  },
  "blaetter": [
   {
@@ -424,13 +691,13 @@
       ],
       [
        "3",
-       "[Sind es drei Blättchen an einem Stiel?]",
+       "[Sind es genau drei Blättchen?]",
        "[Erdbeere]",
        "[Frage 4]"
       ],
       [
        "4",
-       "[Hat das Blatt viele kleine Zipfel?]",
+       "[Ist das Blatt in viele Teile mit Stielchen geteilt?]",
        "[Petersilie]",
        "[Frage 5]"
       ],

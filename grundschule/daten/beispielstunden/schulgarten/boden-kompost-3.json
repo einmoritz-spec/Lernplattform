@@ -6,7 +6,7 @@
  "dauer": 45,
  "funktion": "Einführung",
  "plan": {
-  "grobziel": "Den Boden als wichtigen Teil des Gartens mit allen Sinnen untersuchen",
+  "grobziel": "Den Boden als wichtige Ressource des Gartens untersuchen und benennen, was darin steckt",
   "grobMeta": {
    "th": [
     "sach",
@@ -116,6 +116,11 @@
      {
       "typ": "frei",
       "name": "2 große Gläser mit Wasser, 1 trockener Erdklumpen, 1 glatter Stein"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Sätze für die Lehrkraft"
      }
     ],
     "kommentar": "Die Blasen überraschen und stellen die Vorstellung „Erde ist nur Dreck“ in Frage. Der Stein daneben zeigt, dass die Luft aus den Lücken der Erde kommt."
@@ -135,7 +140,7 @@
      1,
      3
     ],
-    "lehrer": "Macht an einem Tablett vor: ein Häufchen Erde mit dem Löffel auseinanderziehen, mit der Lupe schauen, einen Fund in die Mulde legen.\nZeigt die Tierregeln an den Auftragskarten: nur mit dem Löffel, leise, in den Becher mit feuchter Erde.\nGeht von Gruppe zu Gruppe und fragt: „Was ist das? Ist es hart? War es eine Pflanze?“\nHilft, wenn ein Tier kommt: schaut gemeinsam, setzt es in den Rückkehreimer und legt die passende Tierkarte neben das Tablett.",
+    "lehrer": "Macht an einem Tablett vor: ein Häufchen Erde mit dem Löffel auseinanderziehen, mit der Lupe schauen, einen Fund in die Mulde legen.\nZeigt die Auftragskarten und spricht die Tierregeln vor.\nGeht von Gruppe zu Gruppe und fragt: „Was ist das? Ist es hart? War es einmal eine Pflanze?“\nHilft, wenn ein Tier kommt: schaut gemeinsam, legt die passende Tierkarte ans Tablett und lässt das Tier in den Eimer setzen.\nHält nach 10 Minuten eine Mulde hoch: „Was liegt bei dir unter hart, was unter Pflanze?“",
     "kinder": "Zupfen jedes an seinem Häufchen und rufen die anderen, wenn sie etwas finden.\nLegen Steinchen in „hart“, Wurzeln und Blattreste in „Pflanze“, Unbekanntes in „Rätsel“.\nSetzen Tiere vorsichtig mit dem Löffel in die Becherlupe, schauen kurz und geben sie in den Eimer.\nLegen die Tierkarte zum Tablett.",
     "medien": [
      {
@@ -162,7 +167,7 @@
       "name": "Tierkarten"
      }
     ],
-    "kommentar": "Ein eigenes Häufchen für jedes Kind verhindert Zuschauen. Das echte Muster in jeder Mulde ersetzt das Lesen.",
+    "kommentar": "Ein eigenes Häufchen für jedes Kind verhindert Zuschauen. Das echte Muster in jeder Mulde zeigt ohne Lesen, was hineingehört. Die kurze Runde sichert das Sortieren, bevor die Funde bewegt werden.",
     "auftrag": [
      "12 Minuten",
      "Zupft die Erde auseinander und sortiert eure Funde.",
@@ -205,7 +210,7 @@
       "name": "je Gruppe: 4 Blätter Küchenpapier, 1 Becher, 1 Schale trockene Erde, feuchte Erde vom Tablett"
      }
     ],
-    "kommentar": "Der nasse Fleck macht Wasser sichtbar, das man beim bloßen Anschauen nicht bemerkt.",
+    "kommentar": "Wasser sieht man der Erde nicht an. Der dunkle Fleck auf dem weißen Papier macht es sichtbar, und die trockene Erde daneben liefert den Vergleich.",
     "auftrag": [
      "7 Minuten",
      "Drückt Erde auf das Papier und fühlt feuchte und trockene Erde.",
@@ -295,18 +300,23 @@
     "medien": [
      {
       "typ": "frei",
-      "name": "Stein, Wurzel, Tierkarte, nasses Küchenpapier, Blubbglas"
+      "name": "Stein, Wurzel, nasses Küchenpapier, Blubbglas"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Tierkarten"
      },
      {
       "typ": "frei",
-      "name": "Waschbecken, Seife, Handtücher"
+      "name": "2 Waschschüsseln, Seife, Handtücher"
      }
     ],
-    "kommentar": "Die echten Dinge in der Mitte sind das Tafelbild zum Anfassen. Das Zurückbringen zeigt, dass die Tiere in den Boden gehören."
+    "kommentar": "Die echten Dinge in der Mitte sind das Tafelbild zum Anfassen, jedes Wort hat einen Gegenstand. Das Zurückbringen der Tiere zeigt, dass der Boden ihr Zuhause ist."
    }
   ],
-  "material": "6 weiße Tabletts, etwa 8 Liter frische Gartenerde, 1 Schale trockene Erde je Gruppe, 24 Löffel, 12 Lupen, 6 Becherlupen, 6 Eierkartons auf je 3 Mulden geschnitten\nJe Muldensatz 1 echter Stein und 1 Wurzelstück als Muster, etwas Sand für Erweitert\n1 Eimer mit feuchter Erde, 2 große Gläser mit Wasser, 2 trockene Erdklumpen, 2 glatte Steine\nKüchenpapier, 6 Becher, 6 weiße Zettel, Gong, Seife, Handtücher, für Kinder mit Wunden dünne Handschuhe",
-  "notizen": "Didaktischer Schwerpunkt\n– Kern: Erde ist nicht nur Dreck. Darin stecken Steinchen, Pflanzenreste, Tiere, Wasser und Luft.\n– Keine Bodenarten und kein Kompost. Die Kinder benennen nur, was sie selbst sehen und fühlen.\nDifferenzierung\n– Basis sortiert in zwei Mulden mit echtem Muster und zeigt.\n– Erweitert führt die Rätselmulde, vergleicht mit Sand und begründet in einem Satz.\nSicherheit\n– Erde vorher sieben oder durchsehen (Scherben, Hundekot, spitze Teile). Offene Wunden abdecken oder Handschuhe tragen.\n– Hände nicht ins Gesicht. Nach der Stunde gründlich waschen.\n– Tiere höchstens wenige Minuten in der Becherlupe, nie in die Sonne oder in den Eierkarton.\nWer früher fertig ist\n– Ordnet seine Funde von klein nach groß auf dem Tablettrand.\nWenn die Zeit knapp wird\n– Im Museum ohne Tausch: jede Gruppe zeigt ihren Fund kurz im Stehen.\nWenn keine Tiere auftauchen\n– Das ist möglich. Die Tierkarten zeigen dann, wer in der Erde leben kann, im Gespräch klar als Möglichkeit benennen.",
+  "material": "6 weiße Tabletts, etwa 8 Liter frische Gartenerde, je Gruppe 1 Schale trockene Erde, 24 Löffel, 12 Lupen, 6 Becherlupen, 6 Eierkartons auf je 3 Mulden geschnitten\nJe Muldensatz 1 echter Stein und 1 Wurzelstück als Muster, etwas Sand\n1 Eimer mit feuchter Erde, 2 große Gläser mit Wasser, 2 trockene Erdklumpen, 2 glatte Steine\nKüchenpapier, 6 Becher, 6 weiße Zettel, Gong, 2 Waschschüsseln, Seife, Handtücher, dünne Handschuhe\nReserve: 12 durchsichtige Becher, trockener Sand, 6 glatte Steine",
+  "notizen": "Plan B\n– Keine Tiere gefunden: Das ist möglich. Die Tierkarten dann klar als Möglichkeit zeigen: „Diese Tiere können in der Erde leben.“\n– Zeit knapp: Museum ohne Tausch, jede Gruppe zeigt ihren Fund kurz im Stehen.\nErwartete Funde\n– Steinchen, Wurzeln, Blattreste, Würmer, Asseln, Schneckenhäuser.\nSicherheit\n– Erde vorher auf Scherben, Hundekot und spitze Teile durchsehen.\n– Offene Wunden abdecken oder Handschuhe tragen. Hände nicht ins Gesicht, danach gründlich waschen.\n– Tiere nur wenige Minuten in der Becherlupe, nie in die Sonne.\nOrganisation\n– Wer früher fertig ist, ordnet die Funde von klein nach groß.",
   "sachanalyse": "Was in der Erde steckt\n– Boden gibt den Pflanzen Platz für die Wurzeln und dazu Wasser, Mineralstoffe und Luft [[lkb 23]]\n– Neben verwittertem Gestein enthält natürlicher Boden meist Humus und zahlreiche Lebewesen [[lkb 23]]\n– Ein gut durchlüfteter Boden besteht etwa zu einem Viertel seines Raums aus Luft [[lkbm 1.8]]\nLeben im Boden\n– Zu den Bodentieren gehören zum Beispiel Regenwürmer, Schnecken, Milben, Spinnen und Schnurfüßer [[lkb 26]]\n– Manche Gliederfüßer im Boden sind höchstens 2 mm groß [[lkb 25–26]]\n– Tiere, die totes Material zerkleinern, beschleunigen den Abbau stark [[lkb 27]]\n– Regenwürmer und Asseln graben und durchmischen den Boden [[lkb 27]]\n– Wer sich mit den kleinen Tieren beschäftigt, baut Vorbehalte gegen sie ab [[lkb 60–61]]\nWas Kinder mitbringen\n– Ob etwas Boden ist, entscheiden Kinder oft nach der Farbe [[schubert18 148]]\n– Manche Kinder meinen, im Boden gebe es keine Luft [[schubert18 148]]",
   "lernvoraussetzungen": "Die Kinder kennen Erde aus dem Garten, dem Sandkasten oder vom Spielen. Lesen ist nicht nötig. Arbeiten in der Vierergruppe wird angeleitet.",
   "lv": {
@@ -372,7 +382,7 @@
     "tage": 7
    },
    {
-    "t": "Blubbversuch ausprobieren: Beim Erdklumpen müssen deutlich Blasen aufsteigen, beim glatten Stein fast keine",
+    "t": "Blubbversuch ausprobieren: Beim Erdklumpen müssen deutlich Blasen aufsteigen, beim glatten Stein fast keine. Auch Sand testen.",
     "tage": 5
    },
    {
@@ -408,6 +418,11 @@
       "bild": "zeichen:leise"
      },
      {
+      "v": "Tier auf den Löffel",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><ellipse cx='22' cy='38' rx='18' ry='12'/><path d='M40 38h22'/><path d='M13 36q5-9 10-1t10-1'/></svg>"
+     },
+     {
       "v": "In der Gruppe",
       "r": "",
       "bild": "zeichen:gruppe"
@@ -430,17 +445,17 @@
      {
       "v": "hart",
       "r": "",
-      "bild": ""
+      "bild": "zeichen:stein"
      },
      {
       "v": "Pflanze",
       "r": "",
-      "bild": "bilder/sachunterricht/keimling.svg"
+      "bild": "zeichen:pflanze"
      },
      {
       "v": "Rätsel",
       "r": "",
-      "bild": ""
+      "bild": "zeichen:fragen"
      }
     ]
    },
@@ -475,7 +490,7 @@
      {
       "v": "anderes Tier",
       "r": "",
-      "bild": ""
+      "bild": "zeichen:lupe"
      }
     ]
    },
@@ -491,7 +506,45 @@
    "Die Schülerinnen und Schüler können nach dem Blubbglas und der Küchenpapierprobe mit einem Wort oder durch Zeigen Wasser und Luft als Teile der Erde benennen.",
    "Die Schülerinnen und Schüler können beim Umgang mit den Bodentieren rücksichtsvoll die Tierregeln einhalten.",
    "Die Schülerinnen und Schüler können am Ausstellungstablett in einem kurzen Satz den spannendsten Fund der Gruppe beschreiben."
-  ]
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Blubbert auch Sand?",
+   "min": 6,
+   "soz": [
+    "ga"
+   ],
+   "ort": "Tischgruppen",
+   "methoden": [
+    "Versuch",
+    "Beobachten"
+   ],
+   "tz": [
+    2
+   ],
+   "lehrer": "Gibt jeder Gruppe 2 durchsichtige Becher Wasser, 1 Löffel trockenen Sand und 1 glatten Stein.\nSagt: „Erst raten: Daumen hoch, wenn es blubbert.“\nLässt Sand und Stein hineingeben und fragt: „Wo kamen Blasen? Was war wohl zwischen den Körnern?“",
+   "kinder": "Raten mit dem Daumen.\nGeben Sand und Stein ins Wasser und schauen von der Seite.\nSagen: „Beim Sand kommen kleine Blasen. Da war Luft dazwischen.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "je Gruppe 2 durchsichtige Becher mit Wasser, 1 Löffel trockener Sand, 1 glatter Stein"
+    }
+   ],
+   "kommentar": "Die Kinder übertragen die Erklärung vom Erdklumpen auf ein neues Material und raten vorher. Lohnt sich, wenn das Museum schnell geht; das Stundenziel ist auch ohne den Versuch erreicht."
+  },
+  "dida": {
+   "exemplar": "Eine Handvoll Gartenerde steht für jeden Boden, über den die Kinder laufen. An ihr erfahren sie, dass etwas Unscheinbares aus vielen verschiedenen Teilen besteht, die man durch genaues Hinsehen und Prüfen findet. Mit derselben Haltung lässt sich später Waldboden oder Sand untersuchen.",
+   "gegenwart": "Erstklässler graben, matschen und bauen mit Erde, oft mit der Ermahnung, sich nicht schmutzig zu machen. Sie kennen Regenwürmer vom Schulweg nach dem Regen. Die Stunde erlaubt ihnen, in der Erde zu wühlen, und gibt dem, was sie dabei finden, Namen.",
+   "zukunft": "Wurzelraum, Wasser, Luft und Bodentiere sind die Stichworte, auf denen später Kompost, Bodenarten und Pflanzenpflege aufbauen. Die Tierregeln gelten bei jeder weiteren Beobachtung. Das Sortieren nach einem Merkmal wird in Mathe und Sachunterricht wieder gebraucht.",
+   "struktur": "Erde ist eine Mischung. Feste Teile wie Steinchen und Pflanzenreste liegen nebeneinander, dazwischen sind Lücken mit Wasser und Luft, und darin leben Tiere. Weil es die Lücken gibt, blubbert der Klumpen, und weil Wasser darin haftet, wird das Papier dunkel.",
+   "zugang": "Die Blasen sind eine Überraschung, die ohne jedes Wort eine Frage stellt: Woher kommt das? Danach ist alles mit Händen und Augen zugänglich. Lesen müssen die Kinder nicht, weil Muster, Bildzeichen und echte Dinge die Schrift ersetzen.",
+   "reduktion": "Ausgewählt sind fünf Bestandteile, die die Kinder selbst sehen oder sichtbar machen können: Steinchen, Pflanzenreste, Tiere, Wasser, Luft. Humus, Mineralstoffe, Bodenarten und Bakterien bleiben weg. „In der Erde ist Luft“ vereinfacht die Poren, ist aber richtig, denn die Blasen kommen aus den Zwischenräumen.",
+   "methodik": "Der Versuch steht am Anfang, damit die Kinder mit einer Frage an die Tabletts gehen. Jedes Kind zupft an einem eigenen Häufchen, die Vierergruppe teilt Lupen und Becherlupe. Das Museum lässt jedes Kind denselben kurzen Satz mehrmals sprechen. Ein Arbeitsblatt würde in dieser Klasse Zeit am Schreiben binden, die dem Schauen fehlt.",
+   "diff": "Alle zupfen, drücken, reiben und zeigen einen Fund. Basis: zwei Mulden mit echtem Muster, Zeigen statt Erklären, Museumssatz vorgesprochen. Erweitert: Rätselmulde, Vergleich mit Sand, Begründung mit „weil“. Wer nach zwei Minuten noch nichts in die Mulde gelegt hat, bekommt zuerst nur den Auftrag, ein hartes Teil zu suchen.",
+   "schwierig": "Ein Kind möchte die Erde nicht anfassen: Es arbeitet mit Löffel oder Handschuhen und übernimmt die Lupe. Ein Tier löst Aufregung aus: leise werden, gemeinsam schauen, dann in den Eimer. Kinder sagen beim Blubbern „Da atmet ein Tier“: die Vermutung stehen lassen und am Stein und am zweiten Klumpen prüfen.",
+   "bildung": "Die Kinder erfahren, dass unter ihren Füßen etwas Lebendiges ist, das Pflanzen und Tiere brauchen. Sie erleben, dass sie selbst etwas entdecken können, wenn sie langsam genug hinschauen. Bildungsziel ist, Erde nicht als Dreck abzutun und mit ihren Bewohnern behutsam umzugehen.",
+   "lernaufgabe": "„Findet heraus, was alles in eurer Erde steckt, und zeigt den anderen euren besten Fund.“ Die Aufgabe hat keine vorgegebene Lösung, jedes Häufchen ist anders. Sie führt zum Fragen, weil Unbekanntes in der Rätselmulde landet und im Museum besprochen wird.",
+   "momente": "Beim Sortieren: Legt das Kind nach dem Muster, oder wirft es alles in eine Mulde? Beim Küchenpapier: Sagt es von sich aus „nass“, und zeigt es dabei auf den Fleck? In der Schlussrunde: Nennt es Wasser oder Luft, obwohl beides nicht als Gegenstand in der Mitte liegt?"
+  }
  },
  "blaetter": []
 }

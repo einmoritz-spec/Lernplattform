@@ -105,7 +105,7 @@
   ],
   "phasen": [
    {
-    "phase": "Einstieg: Was steckt wohl drin?",
+    "phase": "Einstieg: Was klappert da?",
     "min": 7,
     "soz": [
      "kl"
@@ -118,15 +118,15 @@
     "tz": [
      1
     ],
-    "lehrer": "Dunkelt ab und leuchtet mit einer Taschenlampe an die Decke. Schaltet aus und hält die Lampe geschlossen hoch.\nFragt: „Was ist wohl drin, damit sie leuchtet?“\nSchreibt die Vermutungen an die Tafel.\nSagt die Regel: „Wir nehmen nur Batterien. Die Steckdose ist tabu.“",
-    "kinder": "Vermuten: „Batterien“, „eine Birne“, „ein Draht“, „ein Schalter“.\nSprechen die Regel nach.",
+    "lehrer": "Schaltet eine Taschenlampe an und wieder aus und schüttelt eine zweite, in der die Batterien klappern.\nLässt einige Kinder die geschlossene Lampe in die Hand nehmen: „Was ist wohl drin, damit sie leuchtet?“\nSchreibt die Vermutungen an die Tafel.\nSagt die Regel: „Wir nehmen nur Batterien. Die Steckdose ist tabu.“",
+    "kinder": "Schauen und hören genau hin und fühlen das Gewicht.\nVermuten: „Batterien“, „eine Birne“, „ein Draht“, „ein Schalter“.\nSprechen die Regel nach.",
     "medien": [
      {
       "typ": "frei",
-      "name": "1 Taschenlampe"
+      "name": "1 Taschenlampe mit losen Batterien und 1 heile Taschenlampe"
      }
     ],
-    "kommentar": "Die Vermutungen sind die Liste, die das Aufschrauben gleich prüft."
+    "kommentar": "Das Klappern verrät, dass etwas darin liegt, ohne es zu zeigen. Die angeschriebenen Vermutungen sind die Liste, die das Aufschrauben gleich prüft."
    },
    {
     "phase": "Aufschrauben und auslegen",
@@ -143,7 +143,7 @@
      1,
      2
     ],
-    "lehrer": "Gibt je Paar eine Taschenlampe und ein Tuch.\nSagt: „Dreht vorsichtig auf. Legt jedes Teil nebeneinander auf das Tuch. Nichts auseinanderbrechen.“\nGeht herum und fragt: „Wie heißt das? Wohin gehört es?“",
+    "lehrer": "Gibt je Paar eine Taschenlampe und ein Tuch.\nSagt: „Dreht vorsichtig auf. Legt jedes Teil nebeneinander auf das Tuch. Nichts auseinanderbrechen. Was nicht von selbst aufgeht, bleibt zu.“\nGeht herum und fragt: „Wie heißt das? Wohin gehört es?“",
     "kinder": "Schrauben Kappe und Kopf ab und nehmen die Batterien heraus.\nLegen die Teile in eine Reihe und legen die Teilekarten daneben.\nSuchen Plus und Minus an Batterien und Fach.",
     "medien": [
      {
@@ -191,16 +191,30 @@
     "tz": [
      1
     ],
-    "lehrer": "Gibt das Blatt aus: „Ordnet Namen und Aufgaben zu.“\nZeigt am Bild: „Das ist eure Lampe in Teilen. Die Zahlen sind eure Schildchen.“\nLiest die Aufgaben vor.",
+    "lehrer": "Gibt das Blatt aus: „Schreibt die Namen zu den Nummern und verbindet Teil und Aufgabe.“\nZeigt am Bild: „Das ist eine Lampe in Teilen. Vergleicht sie mit eurer.“\nLiest die Aufgaben vor.",
     "kinder": "Schreiben die Namen zu den Zahlen.\nVerbinden Teil und Aufgabe.\nVergleichen mit dem Partnerkind. Wer früher fertig ist, zeichnet auf Seite 2 die eigene Lampe mit Namen.",
     "medien": [
      {
       "typ": "blatt",
-      "ref": "b1",
-      "name": "Forscherblatt Taschenlampe"
+      "ref": "b1"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Teilekarten"
      }
     ],
-    "kommentar": "Das Blatt hält fest, was eben in der Hand lag. Die Aufgaben trennen Teil und Funktion."
+    "kommentar": "Das Blatt hält fest, was eben in der Hand lag. Die Aufgaben trennen Teil und Funktion.",
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Legt die Teilekarten auf die Zeichnung und schreibt die Namen ab, dann verbindet es."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Schreibt ohne Karten und zeichnet auf Seite 2 die eigene Lampe mit Namen."
+     }
+    ]
    },
    {
     "phase": "Zusammensetzen und Probe",
@@ -217,13 +231,12 @@
      3,
      4
     ],
-    "lehrer": "Sagt: „Setzt zusammen, bis sie leuchtet. Achtet auf Plus und Minus.“\nDann: „Nun eine Probe: Lasst ein Teil weg oder dreht eine Batterie. Erst vermuten, dann prüfen.“\nStellt klar: Nur kurz probieren, dann wieder richtig einlegen.",
+    "lehrer": "Sagt: „Setzt zusammen, bis die Lampe leuchtet. Achtet auf Plus und Minus.“\nDann: „Nun eine Probe: Öffnet die Kappe, nehmt eine Batterie heraus oder dreht eine um. Erst vermuten, dann prüfen.“\nStellt klar: „Nur kurz probieren, dann wieder richtig einlegen.“",
     "kinder": "Setzen die Lampe zusammen und schalten an.\nVermuten, tragen die Vermutung ein, prüfen und schreiben das Ergebnis.\nSagen: „Ohne die Batterie bleibt sie dunkel.“",
     "medien": [
      {
       "typ": "blatt",
-      "ref": "b1",
-      "name": "Forscherblatt Taschenlampe"
+      "ref": "b1"
      },
      {
       "typ": "karten",
@@ -244,11 +257,11 @@
     "teile": [
      {
       "n": "Basis",
-      "t": "Mit der Bildfolge zusammensetzen, dann das Lämpchenteil oder eine Batterie weglassen."
+      "t": "Setzt mit der Bildfolge zusammen, macht dann eine Probe: Kappe offen oder eine Batterie fehlt."
      },
      {
       "n": "Erweitert",
-      "t": "Ohne Bildfolge zusammensetzen, alle drei Proben machen und erklären."
+      "t": "Setzt ohne Bildfolge zusammen, macht alle drei Proben und erklärt jede."
      }
     ]
    },
@@ -272,15 +285,20 @@
     "medien": [
      {
       "typ": "frei",
-      "name": "1 zerlegte Lampe, Tafel mit Vermutungen, Kiste"
+      "name": "1 zerlegte Lampe, Kiste"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Teilekarten"
      }
     ],
     "kommentar": "Die Sätze sichern die Funktion jedes Teils am Gegenstand."
    }
   ],
-  "material": "Je Paar (12, dazu 2 Ersatz): 1 Taschenlampe mit Schraubkappe, Schalter und 2 AA-Batterien, 1 Tuch; Plus und Minus auf Aufklebern im Fach\nErweitert (4 Paare): zweite Lampe mit anderem Schalter\nLehrkraft: 1 Lampe zum Zeigen, Ersatzbatterien, Kiste; je Kind 1 Blatt, Stift",
-  "notizen": "Didaktischer Schwerpunkt\n– Kern: Batterien liefern, Lämpchen leuchtet, Schalter macht an und aus, Gehäuse hält zusammen.\n– Auch die Schraubkappe gehört zum Stromweg. Ohne sie bleibt es dunkel, das bei Ihren Lampen prüfen.\n– Eine verkehrte Batterie hebt die andere auf, darum bleibt es bei zwei Batterien dunkel.\nDifferenzierung\n– Basis: Teilekarten und Bildfolge, ein Teil weglassen.\n– Erweitert: zweiter Schalter, alle Proben, Begründung.\n– Alle schrauben, legen und schalten selbst.\nSicherheit\n– Keine Knopfzellen, keine Akkus, keine alten oder ausgelaufenen Batterien.\n– Die verkehrte Batterie nur kurz testen. Wird etwas warm, sofort herausnehmen.\n– Nichts aufbrechen. Glühlämpchen fallen lassen ist gefährlich, Splitter nur von der Lehrkraft aufheben.\nWenn die Zeit knapp wird\n– Das Verbinden mündlich, nur eine Probe.",
-  "sachanalyse": "Stromkreis in der Lampe\n– Ein Stromkreis besteht aus Energiequelle, Leitungen und Verbraucher und geht nur, wenn er geschlossen ist [[bfstrom]]\n– Ein Schalter unterbricht den Stromfluss [[bfstrom]]\n– Ein Lämpchen muss an beiden Kontakten anliegen, am Fußkontakt und am Sockel [[leifrag]]\n– Viele Kinder halten eine dunkle Lampe für kaputt, obwohl nur eine Verbindung fehlt [[moeller18 165]]\n– Der Strom wird in der Lampe nicht verbraucht, die Lampe bekommt Energie [[haifoe 473]]\nWerkstück und Sicherheit\n– Licht kann Werkstücke beleuchten, zum Beispiel Laternen oder Schatztruhen [[lpwe10 26]]\n– Steckdosenstrom ist für Versuche verboten [[bfstrom]]\n– Batteriepole nie direkt verbinden, die Batterie kann sehr heiß werden [[scilu 1]]\n– Beschädigte Geräte werden nicht benutzt [[dshweb]]",
+  "material": "Je Paar (12, dazu 2 Ersatz): 1 Taschenlampe mit Schraubkappe, Schalter und 2 AA-Batterien, 1 Tuch, Plus und Minus als Aufkleber im Fach\nErweitert (4 Paare): zweite Lampe mit anderem Schalter\nLehrkraft: 2 Lampen zum Zeigen, Ersatzbatterien, Kiste; je Kind 1 Blatt und Stift",
+  "notizen": "Plan B\n– Zeit knapp: Das Verbinden mündlich, nur eine Probe.\n– Lampe bleibt nach dem Zusammensetzen dunkel: Batterien drehen, Kappe fest, Schalter prüfen, dann Ersatzbatterie.\nErwartete Ergebnisse\n– Bei allen drei Proben bleibt die Lampe dunkel. Eine verkehrte Batterie wirkt gegen die andere. Das vorher an den eigenen Lampen prüfen.\nSicherheit\n– Keine Knopfzellen, keine Akkus, keine alten oder ausgelaufenen Batterien.\n– Die verkehrte Batterie nur kurz testen. Wird etwas warm, sofort herausnehmen.\n– Nichts aufbrechen. Splitter hebt nur die Lehrkraft auf.\nOrganisation\n– Am Ende Lampen und Batterien zählen.",
+  "sachanalyse": "Stromkreis in der Lampe\n– Ein Stromkreis besteht aus Energiequelle, Leitungen und Verbraucher und geht nur, wenn er geschlossen ist [[bfstrom]]\n– Ein Schalter unterbricht den Stromfluss [[bfstrom]]\n– Ein Lämpchen muss an beiden Kontakten anliegen, am Fußkontakt und am Sockel [[leifrag]]\n– Viele Kinder verbinden Lampe und Batterie nur mit einer Leitung und vermuten bei dunkler Lampe einen Defekt [[moeller18 165]]\n– Der Strom wird in der Lampe nicht verbraucht, die Lampe bekommt Energie [[haifoe 473]]\nWerkstück und Sicherheit\n– Licht kann Werkstücke beleuchten, zum Beispiel Laternen oder Schatztruhen [[lpwe10 26]]\n– Steckdosenstrom ist für Versuche verboten [[bfstrom]]\n– Batteriepole nie direkt verbinden, die Batterie kann sehr heiß werden [[scilu 1]]\n– Beschädigte Geräte werden nicht benutzt [[dshweb]]",
   "lernvoraussetzungen": "Die Kinder haben Taschenlampen schon benutzt und können kurze Sätze lesen und schreiben. Plus und Minus sind für manche neu.",
   "lv": {
    "vw": [
@@ -365,34 +383,34 @@
     "id": "k1",
     "name": "Teilekarten",
     "art": "karten",
-    "gr": "klein",
+    "gr": "mittel",
     "stufe": "",
     "saetze": 12,
     "liste": [
      {
       "v": "Batterie",
       "r": "",
-      "bild": ""
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><rect x='10' y='20' width='38' height='24' rx='3'/><path d='M48 27h6v10h-6M15 32h8M37 28v8M33 32h8'/></svg>"
      },
      {
       "v": "Lämpchen",
       "r": "",
-      "bild": ""
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='32' cy='24' r='15'/><path d='M25 37v17h14V37M25 44h14M25 49h14'/></svg>"
      },
      {
       "v": "Schalter",
       "r": "",
-      "bild": ""
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><rect x='8' y='32' width='48' height='20' rx='5'/><path d='M22 32V20h20v12'/></svg>"
      },
      {
       "v": "Gehäuse",
       "r": "",
-      "bild": ""
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M8 24h32l16-8v32l-16-8H8zM40 24v16'/></svg>"
      },
      {
       "v": "Kappe",
       "r": "",
-      "bild": ""
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><rect x='18' y='18' width='28' height='28' rx='5'/><path d='M25 18v28M32 18v28M39 18v28'/></svg>"
      }
     ]
    },
@@ -405,23 +423,58 @@
     "saetze": 6,
     "liste": [
      {
-      "v": "1 Batterien einlegen: Plus und Minus beachten",
+      "v": "1 Batterien: Plus und Minus beachten",
       "r": "",
-      "bild": "zeichen:bauen"
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><rect x='10' y='20' width='38' height='24' rx='3'/><path d='M48 27h6v10h-6M15 32h8M37 28v8M33 32h8'/></svg>"
      },
      {
       "v": "2 Kappe zuschrauben",
       "r": "",
-      "bild": "zeichen:bauen"
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><rect x='18' y='18' width='28' height='28' rx='5'/><path d='M25 18v28M32 18v28M39 18v28'/></svg>"
      },
      {
       "v": "3 Schalter an",
       "r": "",
-      "bild": "zeichen:ja"
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><rect x='8' y='32' width='48' height='20' rx='5'/><path d='M22 32V20h20v12'/></svg>"
      }
     ]
    }
-  ]
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Was habe ich verändert?",
+   "min": 5,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Lernspiel",
+    "Partnerkontrolle"
+   ],
+   "tz": [
+    4
+   ],
+   "lehrer": "Sagt: „Ein Kind schließt die Augen. Das andere macht an der Lampe genau eine Sache so, dass sie nicht mehr leuchtet, und schraubt wieder zu.“\nFragt: „Woher weißt du, was es war?“",
+   "kinder": "Verändern abwechselnd eine Sache: Batterie fehlt, Batterie verkehrt, Kappe locker oder Schalter aus.\nDas andere Kind prüft zuerst den Schalter, dann die Kappe, dann die Batterien und sagt: „Ohne … bleibt sie dunkel.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "die eigenen Taschenlampen"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn die Proben schnell fertig sind. Die Kinder gehen den umgekehrten Weg und schließen von der dunklen Lampe auf die Ursache."
+  },
+  "dida": {
+   "exemplar": "Die Taschenlampe ist ein Gerät, das sich ohne Werkzeug öffnen lässt und in dem jedes Teil eine erkennbare Aufgabe hat. An ihr lernen die Kinder, ein Ding nach Teilen und Funktionen zu befragen, und das gilt für viele Gegenstände des Alltags.",
+   "gegenwart": "Taschenlampen nutzen Zweitklässlerinnen und Zweitklässler beim Zelten, unter der Bettdecke oder bei Stromausfall. Sie wissen, dass Batterien leer werden können, aber selten, warum es auf die Richtung beim Einlegen ankommt.",
+   "zukunft": "Die Frage, welches Teil was tut und was ohne es geschieht, führt später zum Stromkreis mit Schaltplan und zum Suchen von Fehlern. Sorgsames Zerlegen und Zusammensetzen brauchen die Kinder beim Reparieren und Montieren.",
+   "struktur": "Batterien, Lämpchen, Schalter und leitende Verbindungen bilden einen Weg, den Gehäuse und Kappe zusammenhalten. Fehlt ein Glied oder ist der Weg offen, bleibt es dunkel. Zwei Batterien müssen in dieselbe Richtung zeigen, sonst heben sie einander auf.",
+   "zugang": "Von außen sieht man nur eine Röhre mit Schalter, innen klappert es. Die Neugier, was darin liegt, dürfen die Kinder mit den Händen befriedigen. Aus dem Auslegen auf dem Tuch entsteht eine Ordnung, über die man sprechen kann.",
+   "reduktion": "Benannt werden Batterien, Lämpchen, Schalter, Gehäuse und Kappe. Federn, Kontaktbleche und Reflektor dürfen vorkommen, werden aber nicht verlangt. Spannung bleibt weg; „eine verkehrte Batterie arbeitet gegen die andere“ beschreibt richtig, warum es bei zwei gleichen Batterien dunkel bleibt.",
+   "methodik": "Zerlegt wird vor dem Benennen auf dem Blatt, weil die Wörter dann an Teilen hängen, die das Kind eben gehalten hat. Vor jeder Probe wird vermutet, damit das dunkle Ergebnis etwas bestätigt oder widerlegt. Die Proben liegen am Ende, denn erst die heile, wieder leuchtende Lampe macht den Vergleich möglich.",
+   "diff": "Alle schrauben, ordnen die Namen zu, setzen zusammen und machen mindestens eine Probe. Basis: Teilekarten auf der Zeichnung, Bildfolge, eine Probe. Erweitert: zweiter Schalter, alle drei Proben mit Begründung, ohne Bildfolge. Die Lehrkraft gibt die zweite Lampe, wenn alle Teile richtig bei ihren Karten liegen.",
+   "schwierig": "Batterien rollen weg: auf dem Tuch in eine Falte legen lassen. Die Lampe bleibt dunkel und das Paar gibt auf: die Plus- und Minus-Aufkleber mit den Batterien Stück für Stück vergleichen. Kinder sagen „kaputt“: fragen, welches Teil fehlt oder falsch liegt, und erst dann die Lehrkraft prüfen lassen."
+  }
  },
  "blaetter": [
   {
@@ -521,7 +574,7 @@
     {
      "typ": "aufgabe",
      "anw": "Ergänze: Ohne … bleibt die Lampe dunkel, weil …",
-     "loesung": "Zum Beispiel: Ohne Batterie bleibt die Lampe dunkel, weil kein Strom da ist.",
+     "loesung": "Zum Beispiel: Ohne Kappe bleibt die Lampe dunkel, weil der Stromkreis offen ist.",
      "z": 3,
      "niveau": 2
     },
@@ -541,7 +594,7 @@
      "zl": 1,
      "sp": 1,
      "kopf": false,
-     "zh": 38
+     "zh": 60
     }
    ]
   }

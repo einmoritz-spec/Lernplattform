@@ -230,13 +230,18 @@
     "tz": [
      4
     ],
-    "lehrer": "Legt die große Bildkarte „Feuerzeug“ auf einen Stuhl: „Das ist unser Sofa. Du findest das. Was machst du?“\nSpielt mit einem Kind vor: nicht anfassen, zu einer erwachsenen Person gehen, sagen: „Da liegt ein Feuerzeug.“\nSpricht den Merkspruch vor: „Liegen lassen, Bescheid sagen.“ Ergänzt: „Brennt schon etwas, gehst du weg und rufst laut. Erwachsene rufen die 112.“\nLässt alle Paare gleichzeitig spielen und dann tauschen.",
+    "lehrer": "Legt die große Bildkarte „Feuerzeug“ auf einen Stuhl: „Das ist unser Sofa. Du findest das. Was machst du?“\nSpielt mit einem Kind vor: nicht anfassen, zu einer erwachsenen Person gehen, sagen: „Da liegt ein Feuerzeug.“\nSpricht den Merkspruch vor: „Liegen lassen, Bescheid sagen.“ Ergänzt: „Brennt schon etwas, gehst du weg und rufst laut. Erwachsene rufen die 112.“\nGibt jedem Paar eine kleine Feuerzeugkarte für den Stuhl, lässt alle Paare gleichzeitig spielen und dann tauschen.",
     "kinder": "Schauen beim Vorspielen zu und sprechen den Merkspruch nach, mit Stoppzeichen der Hand.\nSpielen zu zweit: Ein Kind findet die Karte, das andere ist die erwachsene Person. Dann wechseln sie.\nZwei Paare spielen vor, die Klasse zeigt mit dem Daumen, ob das Kind die Karte angefasst hat.",
     "medien": [
      {
       "typ": "karten",
       "ref": "k4",
       "name": "Feuerzeugkarten und Merkbilder"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Feuerzeugkarte für jedes Paar"
      }
     ],
     "kommentar": "Ein Verhalten, das im Ernstfall gelingen soll, wird getan und nicht nur besprochen. Echte Feuerzeuge bleiben aus dem Spiel.",
@@ -338,7 +343,7 @@
   ],
   "material": "1 Kerze im hohen Glas, 1 feuerfeste Steinplatte, 1 Langstielfeuerzeug nur für die Lehrkraft, 1 Becher Wasser\n24 Muggelsteine, 1 Redestein\nJe Gruppe (6 Gruppen): 2 Pappteller mit lachendem und traurigem Gesicht\n1 Plakat A1 mit großer Flamme, 24 Papierflammen (etwa A6), Buntstifte, Klebestifte",
   "notizen": "Plan B\n– Kerze darf im Raum nicht brennen: Foto oder Video einer Kerzenflamme zeigen, Sinne aus der Erinnerung nennen.\n– Zeit knapp: Die Feuerbilder malen die Kinder später in einer freien Zeit.\nErwartete Ergebnisse\n– Freund: Ofen, Geburtstagskerze, Lagerfeuer. Feind: Brandfleck, brennendes Haus, meist auch Rauch. Begründete Zwischenlagen gelten.\nSicherheit\n– Die Kerze brennt nur im Einstieg und nie unbeaufsichtigt. Abstand zur Flamme mindestens 1,5 Meter.\n– Kein echtes Feuerzeug in Kinderhand, auch kein leeres.\n– Hat ein Kind einen Brand erlebt, darf es schweigen oder neben der Lehrkraft sitzen. Niemand muss erzählen.",
-  "sachanalyse": "Feuer wahrnehmen\n– Feuer zeigt sich als Licht, als Wärme und an den Spuren wie Asche, Brandflecken und Rauch [[lfr 17]]\n– Augen sehen Flammen und Rauch, die Nase riecht den Rauch, die Haut spürt Wärme, die Ohren hören das Knistern [[lfr 63]] [[lfr 65]]\nFreund und Feind\n– Menschen nutzen Feuer für Licht, Wärme, Kochen und Schutz vor Tieren, es bringt aber auch Gefahren [[lfr 17]]\n– Feuer kann Verbrennungen und Blasen auf der Haut verursachen und die Augen schädigen [[lfr 66]]\n– Brandrauch ist noch gefährlicher als die Flammen selbst [[lfr 80]]\n– Ein brennender Papierkorb kann in etwa einer Minute Vorhang und Zimmer erfassen, der Rauch wird immer dichter [[lfr 78–79]]\nSicher handeln\n– Zu offenem Feuer gehören eine feuerfeste Unterlage, ein sicherer Stand der Kerze und Löschmittel [[lfr 41]]\n– Im Brandfall holt man Erwachsene zu Hilfe oder ruft die Feuerwehr unter 112 [[lfr 111]]",
+  "sachanalyse": "Feuer wahrnehmen\n– Feuer zeigt sich als Licht, als Wärme und an den Spuren wie Asche, Brandflecken und Rauch [[lfr 17]]\n– Augen sehen Flammen und Rauch, die Nase riecht den Rauch, die Haut spürt Wärme, die Ohren hören das Knistern [[lfr 63]] [[lfr 65]]\nFreund und Feind\n– Menschen nutzen Feuer für Licht, Wärme, Kochen und Schutz vor Tieren, es bringt aber auch Gefahren [[lfr 17]]\n– Feuer kann Verbrennungen und Blasen auf der Haut verursachen und die Augen schädigen [[lfr 66]]\n– Brandrauch ist noch gefährlicher als die Flammen selbst [[lfr 80]]\n– Bei einem brennenden Papierkorb brennt nach etwa 40 Sekunden der Vorhang, nach etwa einer Minute wird der Rauch immer dichter [[lfr 78–79]]\nSicher handeln\n– Zu offenem Feuer gehören eine feuerfeste Unterlage, ein sicherer Stand der Kerze und Löschmittel [[lfr 41]]\n– Im Brandfall holt man Erwachsene zu Hilfe oder ruft die Feuerwehr unter 112 [[lfr 111]]",
   "lernvoraussetzungen": "Die Kinder kennen Kerzen und haben Erfahrungen mit Feuer aus dem Alltag. Sie können im Sitzkreis bleiben und einander kurz zuhören. Lesen ist nicht nötig.",
   "lv": {
    "vw": [
@@ -402,7 +407,7 @@
     "tage": 7
    },
    {
-    "t": "Karten drucken und schneiden, Plakat mit großer Flamme zeichnen, 24 Papierflammen ausschneiden",
+    "t": "Karten drucken und schneiden (12 kleine Feuerzeugkarten), Plakat mit großer Flamme zeichnen, 24 Papierflammen ausschneiden",
     "tage": 1
    },
    {
@@ -462,12 +467,12 @@
      {
       "v": "Brandfleck",
       "r": "",
-      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' width='400' height='400' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M8 80h84L76 40H24z'/%3E%3Cpath d='M42 54q10-6 18 2t-2 14q-14 6-20-2t4-14z' fill='black'/%3E%3C/svg%3E"
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M6 20h52v34H6z'/><path fill='black' d='M24 30l6 3 5-5 2 7 8 1-6 6 4 6-9-1-3 6-4-6-8 3 3-8-5-4 8-2z'/></svg>"
      },
      {
       "v": "Rauch",
       "r": "",
-      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' width='400' height='400' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='34' cy='68' r='14'/%3E%3Ccircle cx='54' cy='52' r='18'/%3E%3Ccircle cx='44' cy='32' r='13'/%3E%3Ccircle cx='68' cy='28' r='16'/%3E%3Cpath d='M20 94q6-10 10-14'/%3E%3C/svg%3E"
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M10 58h44'/><path d='M20 52c-8-8 8-12 0-20s8-12 0-22'/><path d='M34 52c-10-10 10-14 0-26s10-12 2-22'/><path d='M48 52c-8-8 8-12 0-20s8-12 0-20'/></svg>"
      },
      {
       "v": "Das Haus brennt",
@@ -514,6 +519,21 @@
       "v": "Bescheid sagen",
       "r": "",
       "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' width='400' height='400' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='36' cy='20' r='10'/%3E%3Cpath d='M36 30v34M36 40L20 54M36 40l20 6M36 64L24 92M36 64l12 28'/%3E%3Ccircle cx='72' cy='46' r='8'/%3E%3Cpath d='M72 54v22M72 62l-16-16M72 76l-8 16M72 76l8 16'/%3E%3C/svg%3E"
+     }
+    ]
+   },
+   {
+    "id": "k5",
+    "name": "Feuerzeugkarte für jedes Paar",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 12,
+    "liste": [
+     {
+      "v": "Feuerzeug",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' width='400' height='400' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Crect x='34' y='38' width='30' height='54' rx='5'/%3E%3Crect x='34' y='26' width='30' height='12'/%3E%3Ccircle cx='42' cy='24' r='7'/%3E%3Cpath d='M54 26v-8h10v8'/%3E%3C/svg%3E"
      }
     ]
    }

@@ -135,11 +135,12 @@
      },
      {
       "typ": "frei",
-      "name": "drei Bildkarten"
+      "name": "24 Muggelsteine"
      },
      {
-      "typ": "frei",
-      "name": "24 Muggelsteine"
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Große Sortenkarten"
      }
     ],
     "kommentar": "Der Haufen ist eine echte Unordnung, die die Kinder selbst erzeugt haben. Die Vermutung mit dem Stein gibt jedem Kind einen Grund, später genau hinzusehen."
@@ -172,6 +173,11 @@
      {
       "typ": "frei",
       "name": "10 Pappen im Format A4"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Erzähltext"
      }
     ],
     "kommentar": "Der absichtliche Fehler macht sichtbar, wofür Startlinie und gleiche Felder gut sind. Weil die Kinder widersprechen, ist die Regel ihre eigene Lösung und keine Vorschrift."
@@ -191,24 +197,31 @@
      1,
      2
     ],
-    "lehrer": "Legt die drei Bildkarten untereinander ans Startseil und daneben je eine Reihe leerer Pappen.\nRuft Sorte für Sorte: „Wer einen Klettschuh hat, kommt nacheinander.“\nFragt bei jedem dritten Kind: „Steht der Schuh richtig?“\nZählt mit allen jede Reihe und lässt die Zahlenkarte ans Reihenende legen.\nFotografiert das fertige Diagramm von oben.",
+    "lehrer": "Legt die drei großen Sortenkarten untereinander ans Startseil und daneben je eine Reihe leerer Pappen.\nRuft Sorte für Sorte: „Wer einen Klettschuh hat, kommt nacheinander.“\nFragt bei jedem dritten Kind: „Steht der Schuh richtig?“\nZählt mit allen jede Reihe und lässt ein Kind die Zahlenkarte ans Reihenende legen.\nFotografiert das fertige Diagramm von oben, ohne Gesichter.",
     "kinder": "Suchen ihren Schuh im Haufen und behalten ihn in der Hand.\nStellen ihn in das nächste freie Feld, die Spitze zeigt immer in dieselbe Richtung.\nAntworten: „Ja“ oder „Da ist ein Feld frei geblieben.“\nZählen laut mit und legen die passende Zahlenkarte.\nSchauen ihr Werk an.",
     "medien": [
-     {
-      "typ": "frei",
-      "name": "drei Bildkarten"
-     },
      {
       "typ": "frei",
       "name": "48 Pappen im Format A4"
      },
      {
       "typ": "frei",
-      "name": "Zahlenkarten 0 bis 20"
+      "name": "Kamera oder Schultablet"
      },
      {
-      "typ": "frei",
-      "name": "Kamera oder Schultablet"
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Große Sortenkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Kleine Sortenkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Zahlenkarten"
      }
     ],
     "kommentar": "Jedes Kind ist mit seinem eigenen Ding Teil der Darstellung. Ein Schuh je Feld ist die einfachste Form von einem Kästchen für ein Kind.",
@@ -216,10 +229,20 @@
      "10 Minuten",
      "Stelle deinen Schuh in ein Feld.",
      "Alle zusammen, nacheinander",
-     "Bildkarte am Anfang der Reihe",
+     "Sortenkarte am Anfang der Reihe, Partnerblick auf Seil und Feld",
      "Fertig, wenn kein Schuh mehr im Haufen liegt.",
      "Das Kind nach dir prüft Seil und Feld.",
      "Unser Schuhdiagramm am Boden"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Hält die kleine Sortenkarte in der Hand, legt sie auf die gleiche große Karte und stellt den Schuh in das nächste freie Feld dieser Reihe."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Stellt den eigenen Schuh ohne Karte hin und prüft beim nächsten Kind, ob die Reihe am Seil beginnt und kein Feld frei bleibt."
+     }
     ]
    },
    {
@@ -271,6 +294,11 @@
      {
       "typ": "frei",
       "name": "24 Klebepunkte"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Sortenkarten am Plakat"
      }
     ],
     "kommentar": "Aus den Dingen wird ein Bild, das bleibt. Weil Schuh für Schuh durch Punkt für Punkt ersetzt wird, sehen die Kinder, dass beides dasselbe erzählt."
@@ -300,13 +328,18 @@
      {
       "typ": "frei",
       "name": "Tafel und Kreide"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Tafelbild"
      }
     ],
     "kommentar": "Die neue Aufgabe prüft, ob die Kinder die Regel auch ohne Schuhe anwenden. Die Daumenprobe zeigt der Lehrkraft in Sekunden, wer noch nach der Länge urteilt."
    }
   ],
-  "material": "Je Kind: ein Straßenschuh aus der Garderobe, 1 Muggelstein, 1 Klebepunkt\nFür den Boden: alte Zeitung, ein Seil von etwa 2 m als Startlinie, 58 Pappen im Format A4 (48 für das Diagramm, 10 für den Stiefelstreich)\nDifferenzierung: Basis hält eine kleine Bildkarte der eigenen Schuhsorte (24 Stück, je 8 pro Sorte), Erweitert bekommt etwa 20 rote Pappen\nLehrkraft: 3 große Stiefel, 5 kleine Hausschuhe, 3 große Bildkarten (Klettverschluss, Schnürsenkel, anderer Schuh), Zahlenkarten 0 bis 20, Plakat mit 3 Kästchenreihen, Kamera\nRaum: eine freie Fläche von etwa 5 m mal 3 m, zum Beispiel im Flur",
-  "notizen": "Didaktischer Schwerpunkt\n– Nur eine Einsicht: Wer Anzahlen an Reihen ablesen will, braucht eine gemeinsame Startlinie und gleich große Felder.\n– Die Schuhe selbst sind das Diagramm. Fachwörter wie Säule oder Achse kommen nicht vor.\n\nAblauf im Raum\n– Alle sitzen um die freie Fläche. Die Reihen liegen nebeneinander, die Pappen stoßen mit der langen Seite aneinander.\n– Die Pappen vor der Stunde stapelweise neben die Fläche legen.\n– Wird eine Sorte größer als 20, die Sorte teilen, zum Beispiel Klettschuhe mit einem und mit zwei Riemen.\n\nBildkarten\n– Groß (A5), je ein gezeichneter Schuh: Klett mit zwei Riemen, Schnürschuh mit Schleife, Stiefel für „anderer Schuh“.\n– Unter den drei Karten an der Tafel stehen dieselben Bilder auf dem Plakat.\n\nDifferenzierung\n– Basis: kleine Bildkarte der eigenen Sorte in der Hand, legt sie neben die große Karte und findet so die Reihe. Zeigt die längste Reihe mit dem Finger.\n– Erweitert: prüft beim Nachbarkind Seil und Feld, ermittelt mit roten Pappen, wie viele Schuhe fehlen.\n– Alle Kinder stellen einen Schuh, kleben einen Punkt und flüstern ihre Antwort.\n\nWenn die Zeit knapp wird\n– Auswertung auf die Frage nach den meisten und wenigsten kürzen.\n– Die Punkte später am Tag kleben, dafür das Foto als Vorlage nutzen.\n\nSicherheit\n– Schuhe nur am Boden bewegen, niemand wirft. Die Pappen liegen auf rutschfestem Boden, niemand läuft darüber.",
+  "material": "Je Kind: 1 Straßenschuh aus der Garderobe, 1 Muggelstein, 1 Klebepunkt\n1 alte Zeitung, 1 Seil (etwa 2 m), 58 Pappen A4, etwa 20 rote Pappen\n3 große Stiefel, 5 kleine Hausschuhe\n1 Plakat mit 3 Kästchenreihen, Kamera, Tafel\nReserve: 15 Muggelsteine",
+  "notizen": "Plan B\n– Wenn die Zeit knapp wird: Auswertung auf „am meisten“ und „am wenigsten“ kürzen, Punkte später nach dem Foto kleben.\n– Ist kein Platz am Boden, stehen die Schuhe auf zwei langen Tischreihen.\n\nErwartete Ergebnisse\n– Die Anzahlen hängen von der Klasse ab. Die Sicherung gilt für jede Verteilung.\n– Beim Stiefelstreich bleiben zwei Hausschuhe ohne Partner.\n\nOrganisation\n– Die Reihen liegen nebeneinander, die Felder stoßen mit der langen Seite aneinander.\n– Wird eine Sorte größer als 16, wird sie geteilt, etwa Klettschuhe mit einem und mit zwei Riemen.\n\nSicherheit\n– Schuhe nur am Boden bewegen, niemand wirft. Die Pappen liegen rutschfest, niemand tritt darauf.\n– Niemand muss einen Schuh ausziehen; es genügt der Garderobenschuh oder eine Bildkarte.",
   "sachanalyse": "Warum eine Ordnung nötig ist\n– Eine ungeordnete Sammlung wie eine Urliste unterscheidet sich von geordneten Formen wie Tabelle und Diagramm [[pkdfm15 17]]\n– Dass alle Säulen an der Grundlinie beginnen und von dort nach oben wachsen, soll ausdrücklich besprochen werden [[pkdcheck pkdcheck:1]]\n– Typisch sind Säulen ohne gemeinsame Grundlinie, ungleiche Abstände und fehlende Beschriftung [[pkdfehler pkdfehler:1]]\n\nVom Ding zum Bild\n– Mit Steckwürfeln, Perlen oder Klebezetteln wird zuerst gehandelt, das sichert das Verständnis und wird dann schrittweise abstrakter [[pkdcheck pkdcheck:1]]\n– Antworten lassen sich mit Gegenständen wie Muggelsteinen oder Klebezetteln sammeln und in verschiedenen Darstellungen vergleichen [[pkdkosammeln 5–6]]\n– Die Fragen sollen das Interesse der Kinder treffen, in Klasse 1 zum Beispiel zur eigenen Familie [[pkdfm15 13]]\n\nAblesen\n– Am Anfang hilft es, die Säulen zuerst einzeln zu betrachten [[pkdkolesen 3–6]]\n– Bei „Wie viel mehr?“ denken manche Kinder nur an die höchste Säule, gemeint ist aber der Unterschied zwischen zwei Säulen [[pkdkolesen 3]]\n– Zum Einstieg reichen wenige Merkmale und kleine Zahlen [[pkdkosammeln 3]]",
   "lernvoraussetzungen": "Die Kinder können Gegenstände nach einem sichtbaren Merkmal sortieren, bis 20 zählen und zwei Anzahlen durch Zuordnen vergleichen. Lesen und Schreiben werden nicht vorausgesetzt.",
   "lv": {
@@ -379,7 +412,191 @@
    "Der Schüler kann an den Schuhreihen richtig die Sorte mit den meisten und die mit den wenigsten Schuhen benennen.",
    "Der Schüler kann am Beispiel der großen Stiefel in eigenen Worten begründen, warum die längere Reihe nicht immer mehr Schuhe hat.",
    "Der Schüler kann zum eigenen Schuh genau einen Klebepunkt in das nächste Kästchen der passenden Reihe kleben."
-  ]
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Große Sortenkarten",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 130 84\"><path d='M8 20Q28 34 48 18Q70 46 108 50Q124 54 122 70H8Z' fill='none' stroke='#000' stroke-width='4' stroke-linejoin='round' stroke-linecap='round'/><path d='M8 70H122V80H8Z' fill='none' stroke='#000' stroke-width='4' stroke-linejoin='round' stroke-linecap='round'/><path d='M50 24L40 42L52 48L64 32M68 36L58 52L72 56L82 42' fill='none' stroke='#000' stroke-width='4' stroke-linejoin='round' stroke-linecap='round'/></svg>"
+     },
+     {
+      "v": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 130 84\"><path d='M8 20Q28 34 48 18Q70 46 108 50Q124 54 122 70H8Z' fill='none' stroke='#000' stroke-width='4' stroke-linejoin='round' stroke-linecap='round'/><path d='M8 70H122V80H8Z' fill='none' stroke='#000' stroke-width='4' stroke-linejoin='round' stroke-linecap='round'/><path d='M56 30L50 42M68 36L62 48M80 42L74 54' fill='none' stroke='#000' stroke-width='4' stroke-linejoin='round' stroke-linecap='round'/><path d='M52 22Q34 2 30 14Q34 26 54 24Q66 0 78 8Q78 22 56 24' fill='none' stroke='#000' stroke-width='4' stroke-linejoin='round' stroke-linecap='round'/></svg>"
+     },
+     {
+      "v": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 112\"><path d='M14 6H54V62Q64 76 86 80Q94 84 92 98H14Z' fill='none' stroke='#000' stroke-width='4' stroke-linejoin='round' stroke-linecap='round'/><path d='M14 98H92V108H14ZM14 20H54' fill='none' stroke='#000' stroke-width='4' stroke-linejoin='round' stroke-linecap='round'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Kleine Sortenkarten für die Hand",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "basis",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 130 84\"><path d='M8 20Q28 34 48 18Q70 46 108 50Q124 54 122 70H8Z' fill='none' stroke='#000' stroke-width='4' stroke-linejoin='round' stroke-linecap='round'/><path d='M8 70H122V80H8Z' fill='none' stroke='#000' stroke-width='4' stroke-linejoin='round' stroke-linecap='round'/><path d='M50 24L40 42L52 48L64 32M68 36L58 52L72 56L82 42' fill='none' stroke='#000' stroke-width='4' stroke-linejoin='round' stroke-linecap='round'/></svg>",
+      "n": 8
+     },
+     {
+      "v": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 130 84\"><path d='M8 20Q28 34 48 18Q70 46 108 50Q124 54 122 70H8Z' fill='none' stroke='#000' stroke-width='4' stroke-linejoin='round' stroke-linecap='round'/><path d='M8 70H122V80H8Z' fill='none' stroke='#000' stroke-width='4' stroke-linejoin='round' stroke-linecap='round'/><path d='M56 30L50 42M68 36L62 48M80 42L74 54' fill='none' stroke='#000' stroke-width='4' stroke-linejoin='round' stroke-linecap='round'/><path d='M52 22Q34 2 30 14Q34 26 54 24Q66 0 78 8Q78 22 56 24' fill='none' stroke='#000' stroke-width='4' stroke-linejoin='round' stroke-linecap='round'/></svg>",
+      "n": 8
+     },
+     {
+      "v": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 112\"><path d='M14 6H54V62Q64 76 86 80Q94 84 92 98H14Z' fill='none' stroke='#000' stroke-width='4' stroke-linejoin='round' stroke-linecap='round'/><path d='M14 98H92V108H14ZM14 20H54' fill='none' stroke='#000' stroke-width='4' stroke-linejoin='round' stroke-linecap='round'/></svg>",
+      "n": 8
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Zahlenkarten 0 bis 20",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "0"
+     },
+     {
+      "v": "1"
+     },
+     {
+      "v": "2"
+     },
+     {
+      "v": "3"
+     },
+     {
+      "v": "4"
+     },
+     {
+      "v": "5"
+     },
+     {
+      "v": "6"
+     },
+     {
+      "v": "7"
+     },
+     {
+      "v": "8"
+     },
+     {
+      "v": "9"
+     },
+     {
+      "v": "10"
+     },
+     {
+      "v": "11"
+     },
+     {
+      "v": "12"
+     },
+     {
+      "v": "13"
+     },
+     {
+      "v": "14"
+     },
+     {
+      "v": "15"
+     },
+     {
+      "v": "16"
+     },
+     {
+      "v": "17"
+     },
+     {
+      "v": "18"
+     },
+     {
+      "v": "19"
+     },
+     {
+      "v": "20"
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Erzähltext und Tafelbild",
+    "art": "text",
+    "text": "Stiefelstreich: „Schaut mal! Meine Stiefelreihe ist länger als die Hausschuhreihe. Also habe ich mehr Stiefel!“\n\nTafel in der Reflexion (mit Strich links):\n|  ● ● ● ● ● ●\n|        ● ● ● ● ●\nTilo sagt: „Unten sind mehr.“\n\nErwartet: Oben sind 6, unten nur 5. Unten muss am Strich beginnen."
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Welcher Schuh fehlt?",
+   "min": 5,
+   "soz": [
+    "kl"
+   ],
+   "ort": "Sitzkreis",
+   "methoden": [
+    "Lernspiel"
+   ],
+   "tz": [
+    2
+   ],
+   "lehrer": "Legt aus Muggelsteinen drei Reihen ab einem Seil, je Sorte eine, mit 5, 3 und 1 Stein.\nLässt alle die Augen schließen und nimmt aus einer Reihe einen Stein weg.\nFragt: „Welche Reihe ist kürzer geworden? Und hat sich geändert, wovon es am meisten gibt?“",
+   "kinder": "Schließen die Augen, schauen dann genau hin.\nZeigen die veränderte Reihe und sagen: „Jetzt sind es 4.“\nVergleichen: „Die obere Reihe hat immer noch die meisten.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "15 gleich große Muggelsteine und das Seil"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn das Kleben schneller ging. Die Kinder lesen dieselbe Anordnung ohne Schuhe ab und merken, dass sich die Antwort auf „am meisten“ erst ändert, wenn eine andere Reihe länger wird."
+  },
+  "vorher": [
+   {
+    "t": "Sortenkarten und Zahlenkarten drucken und schneiden",
+    "tage": 2
+   },
+   {
+    "t": "58 Pappen im Format A4 besorgen und stapeln",
+    "tage": 2
+   },
+   {
+    "t": "Plakat mit drei Reihen zu je 20 Kästchen von 5 cm und den Sortenkarten vorbereiten",
+    "tage": 1
+   },
+   {
+    "t": "3 große Stiefel und 5 kleine Hausschuhe mitbringen",
+    "tage": 1
+   },
+   {
+    "t": "Freie Fläche von etwa 5 m mal 3 m räumen und das Seil auslegen",
+    "tage": 0
+   }
+  ],
+  "dida": {
+   "exemplar": "Das Schuhdiagramm steht für jede Darstellung von Anzahlen in Reihen: Vergleichen darf man die Länge nur, wenn alle Reihen am selben Strich beginnen und jedes Ding gleich viel Platz bekommt. Große Stiefel neben kleinen Hausschuhen zeigen, warum ohne diese Regel das Auge getäuscht wird.",
+   "gegenwart": "Erstklässler vergleichen täglich, wer die längere Schlange, den höheren Turm oder die längere Reihe Sammelkarten hat. Oft urteilen sie nach der Länge. Ihre eigenen Schuhe geben ihnen einen Fall, in dem sie das selbst prüfen können.",
+   "zukunft": "Aus dem Feld mit Schuh wird in Klasse 2 das Kästchen im Säulendiagramm, aus dem Startseil die Grundlinie. Wer beides am Boden gelegt hat, muss die Regeln beim Zeichnen nicht als Vorschrift lernen.",
+   "struktur": "Jedes Kind, jeder Schuh, jedes Feld und jeder Klebepunkt entsprechen einander genau einmal. Darum kann der Schuh durch den Punkt ersetzt werden, ohne dass sich die Antwort ändert. Die Größe der Dinge spielt dann keine Rolle mehr.",
+   "zugang": "Die Stunde beginnt mit einem Haufen, in dem man nicht sieht, wovon es am meisten gibt, und jedes Kind legt sich mit einem Stein fest. Die Behauptung zur Stiefelreihe ist offensichtlich verdächtig und reizt zum Widerspruch. Am Ende wird der eigene Tipp am Diagramm geprüft.",
+   "reduktion": "Es gibt nur drei Sorten, die man ohne Lesen unterscheiden kann, und Anzahlen bis höchstens 16. Säule, Achse und Strichliste werden nicht eingeführt, eine Frage nach Unterschieden bleibt an die roten Pappen gebunden. „Die längste Reihe hat die meisten“ stimmt hier, weil Start und Felder gleich sind, genau das wird mitgesagt.",
+   "methodik": "Alles geschieht im Kreis am Boden, weil jedes Kind sein eigenes Ding in die Darstellung stellt und von dort aus alle Reihen sieht. Die Regel entsteht aus einem vorgemachten Fehler, nicht aus einer Ansage. Das Punktebild kommt erst danach und wird Schuh für Schuh gefüllt, damit niemand den Zusammenhang erraten muss.",
+   "diff": "Alle stellen einen Schuh, flüstern ihre Antwort und kleben einen Punkt. Basis hat die kleine Sortenkarte in der Hand und findet damit die Reihe, Erweitert prüft Seil und Feld beim nächsten Kind und legt rote Pappen für „wie viele fehlen“. Die Lehrkraft gibt die roten Pappen Kindern, die beim Stiefelstreich sofort mit den fehlenden Partnern argumentiert haben.",
+   "schwierig": "Manche Kinder stellen den Schuh in die Mitte statt ins nächste freie Feld; die Lehrkraft lässt mit dem Finger vom Seil aus Feld für Feld zeigen. Bei „Wie viele mehr?“ nennen manche die ganze längere Reihe und zählen dann nur die roten Pappen. Beim Warten auf die eigene Sorte hilft die Aufgabe, still mitzuzählen und die Zahl mit den Fingern zu zeigen."
+  }
  },
  "blaetter": []
 }

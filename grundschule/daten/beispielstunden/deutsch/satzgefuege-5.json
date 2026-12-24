@@ -1,6 +1,6 @@
 {
  "thema": "deutsch/satzgefuege",
- "titel": "Welchen Hund meinst du? Der, der das Halsband trägt",
+ "titel": "Welchen Hund meinst du? Den, der das Halsband trägt",
  "kurz": "Im Spiel hinter dem Sichtschutz beschreiben die Kinder genau und bauen Sätze mit „der“, „die“ oder „das“ für eigene Suchbilder.",
  "klasse": "3",
  "dauer": 45,
@@ -133,8 +133,8 @@
     "kinder": "Stutzen und fragen: „Welchen denn?“\nZählen drei Hunde mit Ball.\nSchlagen vor: „Den mit Ball und Hut.“\nVermuten, dass man mehr sagen muss.",
     "medien": [
      {
-      "typ": "blatt",
-      "ref": "b1"
+      "typ": "frei",
+      "name": "Hundebild auf A3, Magnete"
      }
     ],
     "kommentar": "Die Rückfrage entsteht von selbst und gibt dem genauen Bestimmen einen Zweck.",
@@ -154,12 +154,13 @@
     "tz": [
      1
     ],
-    "lehrer": "Stellt zwischen die Partner eine Mappe als Sichtschutz.\nErklärt: „Ein Kind wählt heimlich eine Nummer und schreibt sie auf einen Zettel. Dann beginnt es: Ich meine den Hund, der … Das andere zeigt. Zettel aufdecken. Dann tauschen.“\nSpricht ein Muster vor: „Ich meine den Hund, der einen Hut trägt und einen Ball hat.“\nSammelt Fehlgriffe: „Was hat gefehlt?“",
-    "kinder": "Wählen heimlich einen Hund.\nBeschreiben mit „der …“ und zeigen.\nFragen nach: „Welchen Hund mit Hut?“\nMerken sich, was beim ersten Versuch gefehlt hat.\nSpielen mehrere Runden.",
+    "lehrer": "Stellt zwischen die Partner eine Mappe als Sichtschutz, jedes Kind hat das Hundeblatt vor sich.\nErklärt: „Ein Kind wählt heimlich eine Nummer und schreibt sie auf einen Zettel. Dann sagt es: Ich meine den Hund, der … Das andere zeigt auf seinem Blatt. Zettel aufdecken. Dann tauschen.“\nSpricht vor: „Ich meine den Hund, der einen Hut trägt und einen Ball hat.“\nSammelt nach der Spielzeit zwei Fehlgriffe: „Was hat im Satz gefehlt?“",
+    "kinder": "Wählen heimlich einen Hund.\nBeschreiben mit „der …“, das Partnerkind zeigt.\nFragen nach: „Welchen Hund mit Hut?“\nNennen, was beim Fehlgriff gefehlt hat: „Ich habe nur den Hut gesagt, den haben vier.“",
     "medien": [
      {
       "typ": "blatt",
-      "ref": "b1"
+      "ref": "b1",
+      "name": "Welchen Hund meinst du?"
      },
      {
       "typ": "karten",
@@ -208,7 +209,7 @@
     "tz": [
      2
     ],
-    "lehrer": "Schreibt: „Ich suche das Mädchen. Es hat zwei Zöpfe.“\nFragt: „Wie wird daraus ein Satz?“ Lässt erst zu zweit sprechen.\nHeftet darunter: „Ich suche das Mädchen, das zwei Zöpfe hat.“\nUnterstreicht „das“ und „hat“ und zeigt das Komma.\nGibt die Satzpaare zum Verbinden aus.",
+    "lehrer": "Schreibt: „Ich suche das Mädchen. Es hat zwei Zöpfe.“\nFragt: „Wie wird daraus ein Satz?“ Lässt erst zu zweit sprechen.\nSchreibt darunter: „Ich suche das Mädchen, das zwei Zöpfe hat.“\nUnterstreicht „das“ und „hat“ und zeigt das Komma.\nGibt die Satzpaare aus und lässt zum Schluss drei Lösungen vorlesen.",
     "kinder": "Probieren mündlich mit dem Partner.\nVergleichen: „‚Es‘ ist weg, dafür steht ‚das‘.“, „‚hat‘ ist ans Ende gewandert.“\nVerbinden die Satzpaare und lesen sie vor.\nMerken: Das Wort richtet sich nach dem Ding davor: der Hund, die Katze, das Mädchen.",
     "medien": [
      {
@@ -260,16 +261,17 @@
      3,
      4
     ],
-    "lehrer": "Zeigt Seite 2 und macht vor: drei Fische, die sich nur in den Streifen unterscheiden.\nSagt: „Zeichne drei ähnliche Figuren. Schreibe einen Satz, der nur auf eine passt. Den Buchstaben der Figur schreibst du auf einen Zettel.“\nNach 8 Minuten: „Tauscht. Das Partnerkind prüft, ob genau eine Figur passt.“",
+    "lehrer": "Zeigt Seite 2 und macht an der Tafel vor: drei Fische, die sich nur in den Streifen unterscheiden.\nSagt: „Zeichne drei ähnliche Figuren, schlicht und schnell. Schreibe einen Satz, der nur auf eine passt. Ihren Buchstaben schreibst du auf einen Zettel.“\nNach 8 Minuten: „Tauscht. Das Partnerkind zeigt und prüft, ob genau eine Figur passt.“",
     "kinder": "Zeichnen drei Figuren.\nSchreiben ihren Suchsatz.\nTauschen die Blätter, zeigen die passende Figur und prüfen den Zettel.\nVerbessern den Satz, wenn zwei Figuren passen.",
     "medien": [
      {
       "typ": "blatt",
-      "ref": "b1"
+      "ref": "b1",
+      "name": "Mein Suchbild"
      },
      {
       "typ": "frei",
-      "name": "Bleistifte, kleine Zettel"
+      "name": "kleine Zettel"
      }
     ],
     "kommentar": "Eigene Figuren zwingen dazu, die Unterschiede vorher zu überlegen. Die Probe durch ein anderes Kind prüft den Satz, nicht die Schrift.",
@@ -326,7 +328,7 @@
    }
   ],
   "material": "1 vergrößertes Hundebild (Blatt Seite 1 auf A3), 12 Mappen als Sichtschutz, 24 kleine Zettel, Magnete",
-  "notizen": "Didaktischer Schwerpunkt\n– Ein angehängter Satz mit „der“, „die“ oder „das“ bestimmt genau, wen oder was ich meine. Das Fachwort Relativsatz folgt erst in Klasse 4.\n– Die 12 Hunde unterscheiden sich in zwei Dingen: was neben ihnen liegt und was sie tragen oder haben. Ein Merkmal allein passt auf drei oder vier Hunde.\nDifferenzierung\n– Basis: Merkmalkarten, Muster „den Hund, der …“, mündlich.\n– Erweitert: zwei Merkmale, „neben dem“ oder „auf dem“, Komma setzen.\n– Kinder mit wenig Deutsch zeigen zuerst und sprechen den Satz mit dem Partner nach. „den Hund, der“ wird als ganze Wendung geübt.\nStolperstelle\n– „neben dem“ ist schwerer als „der“. Niemand muss es verwenden.\nWenn die Zeit knapp wird\n– Satzpaare nur mündlich. Beim Suchbild genügt ein Satz und ein Tausch.",
+  "notizen": "Plan B\n– Wird die Zeit knapp, bleiben die Satzpaare mündlich und beim Suchbild genügen ein Satz und ein Tausch.\n– Fehlen Mappen als Sichtschutz, halten die Kinder das Blatt aufrecht.\nErwartete Ergebnisse\n– Ein Merkmal passt auf drei oder vier Hunde, zwei Merkmale auf genau einen.\n– Zum Beispiel Hund 10: „der einen Hut trägt und einen Ball hat“.\nOrganisation\n– Die Hunde unterscheiden sich in dem, was neben ihnen liegt (Knochen, Stock, Ball, Napf), und in dem, was sie haben (Hut, Halsband, Fleck).\n– Kinder mit wenig Deutsch zeigen zuerst und sprechen den Satz mit dem Partnerkind nach.",
   "sachanalyse": "Der angehängte Satz\n– Ein Relativsatz ist ein Nebensatz, der mit der, die oder das beginnt [[gsg 120]]\n– Er bezieht sich auf ein Wort im Hauptsatz, oft steht er direkt danach [[gsg 120]]\n– Das Einleitungswort stimmt in Geschlecht und Zahl mit diesem Wort überein [[gsg 120]]\n– Welcher Fall es ist, hängt von der Aufgabe im Nebensatz ab, daher gibt es auch den und dem [[gsg 120]]\n– Vor dem Einleitungswort kann ein Verhältniswort stehen, wie in „auf dem“ [[gsg 120]]\nSatzbau und Zeichen\n– Ein zusammengesetzter Satz besteht aus Hauptsatz und Nebensatz [[gsg 114]]\n– Die gebeugte Verbform steht im Nebensatz am Ende [[gsg 116]]\n– Komma trennt Haupt- und Nebensatz [[gsg 123]]",
   "lernvoraussetzungen": "Die Kinder beschreiben Gegenstände mit Adjektiven und Nomen, kennen „der, die, das“ und schreiben kurze Sätze. Partnerarbeit mit Sichtschutz wird angeleitet.",
   "lv": {
@@ -499,7 +501,43 @@
    "Die Schülerinnen und Schüler können aus zwei kurzen Sätzen mit Komma und dem Verb am Ende einen Satz mit „der“, „die“ oder „das“ bilden.",
    "Die Schülerinnen und Schüler können zum selbst gezeichneten Suchbild eindeutig einen Suchsatz aufschreiben.",
    "Die Schülerinnen und Schüler können beim Prüfen der Suchbilder an den drei Figuren begründen, ob ein Satz genau eine Figur bestimmt."
-  ]
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Hunde-Detektiv mit Ja und Nein",
+   "min": 6,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Lernspiel"
+   ],
+   "tz": [
+    1,
+    4
+   ],
+   "lehrer": "Sagt: „Jetzt fragt das suchende Kind: Ist es ein Hund, der …? Die Antwort ist nur ja oder nein. Wie wenige Fragen braucht ihr?“\nFragt danach: „Welche Frage hat viele Hunde auf einmal weggeschickt?“",
+   "kinder": "Fragen: „Ist es ein Hund, der einen Hut trägt?“ Streichen mit dem Finger die Hunde weg, die nicht mehr passen.\nSagen: „Bei nein bleiben trotzdem acht übrig. Ich brauche noch ein zweites Merkmal.“",
+   "medien": [
+    {
+     "typ": "blatt",
+     "ref": "b1",
+     "name": "Welchen Hund meinst du?"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn die Suchbilder schnell geprüft sind. Die Rollen drehen sich um: Jetzt muss das suchende Kind den angehängten Satz selbst bauen und nach jeder Antwort überlegen, was noch fehlt."
+  },
+  "dida": {
+   "exemplar": "Zwölf ähnliche Hunde stehen für jede Lage, in der ein Nomen allein nicht reicht: das Buch, die Jacke, der Platz. Der angehängte Satz mit „der“, „die“ oder „das“ wählt aus einer Menge genau eines aus. Diese Leistung des Relativsatzes ist das, was die Kinder mitnehmen sollen.",
+   "gegenwart": "Drittklässler suchen täglich Dinge und Personen: „die blaue Flasche“ oder „der Junge von vorhin“, und oft versteht das Gegenüber falsch. Dann wird gezeigt statt gesprochen. Hinter dem Sichtschutz geht Zeigen nicht, also muss die Sprache es leisten.",
+   "zukunft": "In Klasse 4 bekommt der Satz den Namen Relativsatz, und Fälle wie „dem“ und „dessen“ kommen dazu. Beschreibungen und Suchanzeigen werden genauer. Auch beim Lesen langer Sätze hilft die Frage, auf welches Wort sich „der“ bezieht.",
+   "struktur": "„Der“, „die“ oder „das“ greift ein Nomen aus dem ersten Teil auf und richtet sich nach ihm in Geschlecht und Zahl. Welche Form es im angehängten Satz hat, hängt von seiner Aufgabe dort ab, deshalb heißt es „den Hund, der“ und „den Hund, neben dem“. Das gebeugte Verb steht am Ende.",
+   "zugang": "Die eilige Bitte „Bring mir den Hund“ ruft die Rückfrage hervor, die die Stunde trägt. Ob eine Beschreibung reicht, sieht man sofort am Finger des Partnerkindes. Die Hunde unterscheiden sich nur in zwei Merkmalen, so lässt sich jede Unklarheit nachzählen.",
+   "reduktion": "Geübt wird vor allem „der, die, das“, „neben dem“ und „auf dem“ sind ein Angebot für Schnelle. Der Begriff Relativsatz, die Fälle und eingeschobene Sätze bleiben weg. Dass „der“ in „der einen Hut trägt“ Subjekt ist, wird nicht benannt, die Kinder hören es am Muster.",
+   "methodik": "Zuerst wird gespielt und beschrieben, erst danach verglichen und erklärt: Die Kinder haben die Form schon benutzt, wenn sie an der Tafel sichtbar wird. Die eigenen Figuren kommen zuletzt, weil man Unterschiede dafür selbst planen muss. Ein Arbeitsblatt mit Lücken für „der, die, das“ würde nicht zeigen, ob der Satz etwas bestimmt.",
+   "diff": "Alle beschreiben, verbinden und lassen einen Suchsatz prüfen. Die Basis hat Merkmalkarten, das Muster „den Hund, der …“ und drei Satzpaare mündlich. Erweitert beschreibt ohne Karten, verbindet alle sechs Paare und wagt die Sternaufgabe. Die Lehrkraft schaut nach den ersten zwei Runden: Wer ohne Karte zwei Merkmale nennt, legt sie weg.",
+   "schwierig": "Kinder nennen ein Merkmal und wundern sich: Das Partnerkind zeigt nacheinander auf alle passenden Hunde. Das Verb bleibt an zweiter Stelle („der hat einen Hut“): Die Lehrkraft wiederholt mit „der einen Hut hat“ und betont das letzte Wort. Beim Zeichnen gehen Minuten verloren: Nur Umrisse und ein oder zwei Merkmale sind verlangt."
+  }
  },
  "blaetter": [
   {
@@ -508,7 +546,7 @@
    "s": {
     "titel": "Welchen Hund meinst du?",
     "groesse": 14,
-    "lin": "4",
+    "lin": "3",
     "klasse": "3"
    },
    "bs": [
@@ -523,7 +561,7 @@
      "typ": "bild",
      "src": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 450 520' width='450' height='520' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cdefs%3E%3Cg id='h'%3E%3Cellipse cx='82' cy='82' rx='32' ry='19'/%3E%3Ccircle cx='112' cy='55' r='17'/%3E%3Cpath d='M100 42q-14 4-9 22M124 42q14 4 9 22M50 80q-14-4-12-22M62 97v18M76 101v14M94 101v14M106 96v19M106 52h1M118 52h1M110 62h5'/%3E%3C/g%3E%3C/defs%3E%3Cg transform='translate%280 0%29'%3E%3Crect x='2' y='2' width='146' height='126' stroke-width='1'/%3E%3Ctext x='10' y='22' font-size='18' fill='black' stroke='none'%3E1%3C/text%3E%3Cuse href='%23h'/%3E%3Cpath d='M95 41h34l-8-4V18h-18v19z' fill='black'/%3E%3Ccircle cx='17' cy='101' r='6'/%3E%3Ccircle cx='17' cy='111' r='6'/%3E%3Ccircle cx='43' cy='101' r='6'/%3E%3Ccircle cx='43' cy='111' r='6'/%3E%3Crect x='17' y='102' width='26' height='8' fill='white' stroke='none'/%3E%3Cpath d='M22 102h16M22 110h16'/%3E%3C/g%3E%3Cg transform='translate%28150 0%29'%3E%3Crect x='2' y='2' width='146' height='126' stroke-width='1'/%3E%3Ctext x='10' y='22' font-size='18' fill='black' stroke='none'%3E2%3C/text%3E%3Cuse href='%23h'/%3E%3Cellipse cx='78' cy='80' rx='13' ry='9' fill='black'/%3E%3Cpath d='M10 116l40-24M24 108l-4-12M38 99l12 4'/%3E%3C/g%3E%3Cg transform='translate%28300 0%29'%3E%3Crect x='2' y='2' width='146' height='126' stroke-width='1'/%3E%3Ctext x='10' y='22' font-size='18' fill='black' stroke='none'%3E3%3C/text%3E%3Cuse href='%23h'/%3E%3Cpath d='M99 71q13 9 26 0' stroke-width='7'/%3E%3Ccircle cx='28' cy='104' r='12'/%3E%3Cpath d='M17 100q11 9 22 0'/%3E%3C/g%3E%3Cg transform='translate%280 130%29'%3E%3Crect x='2' y='2' width='146' height='126' stroke-width='1'/%3E%3Ctext x='10' y='22' font-size='18' fill='black' stroke='none'%3E4%3C/text%3E%3Cuse href='%23h'/%3E%3Cpath d='M95 41h34l-8-4V18h-18v19z' fill='black'/%3E%3Cpath d='M12 98h34l-6 17H18zM12 98q17-9 34 0'/%3E%3C/g%3E%3Cg transform='translate%28150 130%29'%3E%3Crect x='2' y='2' width='146' height='126' stroke-width='1'/%3E%3Ctext x='10' y='22' font-size='18' fill='black' stroke='none'%3E5%3C/text%3E%3Cuse href='%23h'/%3E%3Cellipse cx='78' cy='80' rx='13' ry='9' fill='black'/%3E%3Ccircle cx='28' cy='104' r='12'/%3E%3Cpath d='M17 100q11 9 22 0'/%3E%3C/g%3E%3Cg transform='translate%28300 130%29'%3E%3Crect x='2' y='2' width='146' height='126' stroke-width='1'/%3E%3Ctext x='10' y='22' font-size='18' fill='black' stroke='none'%3E6%3C/text%3E%3Cuse href='%23h'/%3E%3Cpath d='M99 71q13 9 26 0' stroke-width='7'/%3E%3Cpath d='M12 98h34l-6 17H18zM12 98q17-9 34 0'/%3E%3C/g%3E%3Cg transform='translate%280 260%29'%3E%3Crect x='2' y='2' width='146' height='126' stroke-width='1'/%3E%3Ctext x='10' y='22' font-size='18' fill='black' stroke='none'%3E7%3C/text%3E%3Cuse href='%23h'/%3E%3Cpath d='M99 71q13 9 26 0' stroke-width='7'/%3E%3Ccircle cx='17' cy='101' r='6'/%3E%3Ccircle cx='17' cy='111' r='6'/%3E%3Ccircle cx='43' cy='101' r='6'/%3E%3Ccircle cx='43' cy='111' r='6'/%3E%3Crect x='17' y='102' width='26' height='8' fill='white' stroke='none'/%3E%3Cpath d='M22 102h16M22 110h16'/%3E%3C/g%3E%3Cg transform='translate%28150 260%29'%3E%3Crect x='2' y='2' width='146' height='126' stroke-width='1'/%3E%3Ctext x='10' y='22' font-size='18' fill='black' stroke='none'%3E8%3C/text%3E%3Cuse href='%23h'/%3E%3Cpath d='M95 41h34l-8-4V18h-18v19z' fill='black'/%3E%3Cpath d='M10 116l40-24M24 108l-4-12M38 99l12 4'/%3E%3C/g%3E%3Cg transform='translate%28300 260%29'%3E%3Crect x='2' y='2' width='146' height='126' stroke-width='1'/%3E%3Ctext x='10' y='22' font-size='18' fill='black' stroke='none'%3E9%3C/text%3E%3Cuse href='%23h'/%3E%3Cellipse cx='78' cy='80' rx='13' ry='9' fill='black'/%3E%3Cpath d='M12 98h34l-6 17H18zM12 98q17-9 34 0'/%3E%3C/g%3E%3Cg transform='translate%280 390%29'%3E%3Crect x='2' y='2' width='146' height='126' stroke-width='1'/%3E%3Ctext x='10' y='22' font-size='18' fill='black' stroke='none'%3E10%3C/text%3E%3Cuse href='%23h'/%3E%3Cpath d='M95 41h34l-8-4V18h-18v19z' fill='black'/%3E%3Ccircle cx='28' cy='104' r='12'/%3E%3Cpath d='M17 100q11 9 22 0'/%3E%3C/g%3E%3Cg transform='translate%28150 390%29'%3E%3Crect x='2' y='2' width='146' height='126' stroke-width='1'/%3E%3Ctext x='10' y='22' font-size='18' fill='black' stroke='none'%3E11%3C/text%3E%3Cuse href='%23h'/%3E%3Cpath d='M99 71q13 9 26 0' stroke-width='7'/%3E%3Cpath d='M10 116l40-24M24 108l-4-12M38 99l12 4'/%3E%3C/g%3E%3Cg transform='translate%28300 390%29'%3E%3Crect x='2' y='2' width='146' height='126' stroke-width='1'/%3E%3Ctext x='10' y='22' font-size='18' fill='black' stroke='none'%3E12%3C/text%3E%3Cuse href='%23h'/%3E%3Cellipse cx='78' cy='80' rx='13' ry='9' fill='black'/%3E%3Ccircle cx='17' cy='101' r='6'/%3E%3Ccircle cx='17' cy='111' r='6'/%3E%3Ccircle cx='43' cy='101' r='6'/%3E%3Ccircle cx='43' cy='111' r='6'/%3E%3Crect x='17' y='102' width='26' height='8' fill='white' stroke='none'/%3E%3Cpath d='M22 102h16M22 110h16'/%3E%3C/g%3E%3C/svg%3E",
      "ratio": 1.156,
-     "breite": 85,
+     "breite": 100,
      "align": "mitte",
      "rahmen": false,
      "unter": ""
@@ -550,7 +588,7 @@
      "zl": 1,
      "sp": 3,
      "kopf": false,
-     "zh": 60,
+     "zh": 90,
      "align": "mitte",
      "breiten": "gleich",
      "linien": "alle",
@@ -562,16 +600,16 @@
      "anw": "Schreibe einen Suchsatz, der nur auf eine Figur passt: Ich suche …, der (die, das) …",
      "loesung": "Beispiel: Ich suche den Fisch, der drei Streifen hat.",
      "niveau": 1,
-     "z": 2,
-     "lin": "4"
+     "z": 3,
+     "lin": "3"
     },
     {
      "typ": "aufgabe",
      "anw": "Schreibe einen Suchsatz mit zwei Merkmalen oder mit „neben dem“ oder „auf dem“. Setze das Komma.",
      "loesung": "Beispiel: Ich suche das Haus, auf dem eine Katze sitzt.",
      "niveau": 3,
-     "z": 2,
-     "lin": "4"
+     "z": 3,
+     "lin": "3"
     },
     {
      "typ": "kasten",

@@ -161,17 +161,21 @@
      1,
      3
     ],
-    "lehrer": "Teilt Würfel, Kippfeld und Lagezettel aus. Lässt die Ausgangslage einstellen.\nSagt: „Kippt einmal nach rechts, links, vorn und hinten. Stellt jedes Mal neu ein. Was bleibt liegen, was wandert?“\nErklärt „vorn“ als „zu dir hin“.\nFragt nach: „Addiert oben und unten. Was fällt auf?“",
-    "kinder": "Kippen, lesen ab und notieren auf dem Lagezettel oben, vorn, rechts.\nEntdecken: Beim Kippen nach rechts oder links bleibt vorn gleich. Beim Kippen nach vorn oder hinten bleibt rechts gleich.\nStellen fest: Gegenüber liegende Seiten ergeben zusammen 7.",
+    "lehrer": "Teilt Würfel, Kippfeld und je Kind das Protokollblatt aus. Lässt die Ausgangslage einstellen.\nSagt: „Kippt einmal nach rechts, links, vorn und hinten. Stellt jedes Mal neu ein. Was bleibt liegen, was wandert?“\nErklärt „vorn“ als „zu dir hin“.\nSammelt nach dem Kippen die Entdeckungen und fragt: „Addiert oben und unten. Was fällt auf?“",
+    "kinder": "Kippen, lesen ab und tragen oben, vorn und rechts in die Tabelle ein.\nEntdecken: Beim Kippen nach rechts oder links bleibt vorn gleich. Beim Kippen nach vorn oder hinten bleibt rechts gleich.\nStellen fest: Gegenüberliegende Seiten ergeben zusammen 7.",
     "medien": [
      {
-      "typ": "frei",
-      "name": "je Paar 1 Würfel, 1 Kippfeld, 1 Lagezettel"
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Tafelbild"
      },
      {
-      "typ": "karten",
-      "ref": "k2",
-      "name": "Lagezettel zum Abschreiben"
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "je Paar 1 Würfel und 1 Kippfeld"
      }
     ],
     "kommentar": "Die zwei Entdeckungen (eine Seite bleibt, gegenüber ergibt 7) sind das Werkzeug für alle Vorhersagen.",
@@ -179,19 +183,19 @@
      "9 Minuten",
      "Kippt in alle vier Richtungen und notiert, wo die Zahlen landen.",
      "Zu zweit: ein Kind kippt, eins notiert, dann tauschen",
-     "Kippregeln an der Tafel",
+     "Start an der Tafel, das Kippfeld",
      "Fertig, wenn alle vier Zeilen ausgefüllt sind.",
      "Jede Zeile noch einmal nachkippen",
-     "Forscherauftrag Kippen"
+     "Kipp-Protokoll"
     ],
     "teile": [
      {
       "n": "Basis",
-      "t": "Kippt und spricht dabei: „Die … geht nach …“. Notiert oben, vorn, rechts."
+      "t": "Kippt und spricht dabei: „Die … geht nach …“. Füllt die Spalten oben, vorn und rechts aus."
      },
      {
       "n": "Erweitert",
-      "t": "Notiert alle sechs Seiten und sagt die vierte Richtung voraus, bevor gekippt wird."
+      "t": "Füllt alle sechs Spalten aus und sagt die Zeile „hinten“ voraus, bevor gekippt wird."
      }
     ]
    },
@@ -210,8 +214,8 @@
      2,
      3
     ],
-    "lehrer": "Zeigt eine Karte: „Verschränkt die Arme. Fahrt die Bahn nur mit den Augen. Nennt die Zahl, dann erst kippt.“\nLegt die Kartenstapel aus.\nNach 8 Minuten: „Blindrunde: Stellt den Würfel ein, Becher darüber. Das Partnerkind liest die Bahn vor.“\nFragt bei Fehlern: „Nach welchem Schritt ging es auseinander?“",
-    "kinder": "Ziehen abwechselnd eine Karte, sagen die Zahl voraus und kippen zur Probe. Die Lösung steht auf der Rückseite.\nSpielen die Blindrunde, heben den Becher und prüfen.\nSuchen bei Abweichung den falschen Schritt.",
+    "lehrer": "Zeigt eine Karte: „Verschränkt die Arme. Fahrt die Bahn nur mit den Augen. Nennt die Zahl, dann erst kippt.“\nLegt die Kartenstapel aus und schreibt an: „Erst sagen, dann erklären, dann kippen.“\nSagt nach 8 Minuten: „Blindrunde: Stellt den Würfel ein, Becher darüber. Das Partnerkind liest die Bahn vor.“\nFragt bei Fehlern: „Nach welchem Schritt ging es auseinander?“",
+    "kinder": "Ziehen abwechselnd eine Karte, sagen die Zahl voraus, erklären ihren Merkweg und kippen zur Probe. Die Lösung steht auf der Rückseite.\nSpielen die Blindrunde, heben den Becher und prüfen.\nSuchen bei Abweichung gemeinsam den falschen Schritt.",
     "medien": [
      {
       "typ": "karten",
@@ -225,12 +229,12 @@
      },
      {
       "typ": "frei",
-      "name": "je Paar 1 Becher"
+      "name": "je Paar 1 Würfel, 1 Kippfeld, 1 Becher"
      },
      {
       "typ": "werkz",
       "ref": "timer",
-      "name": "Timer"
+      "name": "Duellzeit (12 Minuten)"
      }
     ],
     "kommentar": "Die verschränkten Arme halten das Handeln zurück, der Würfel bleibt Kontrolle. Mit dem Becher muss die Lage ganz behalten werden.",
@@ -267,27 +271,27 @@
     "tz": [
      4
     ],
-    "lehrer": "Sagt: „Zeichnet auf Karopapier ein Startfeld und Pfeile. Schreibt darunter: Start 1 oben, 2 vorn. Die Lösung kommt auf die Rückseite.“\nLässt die Zettel mit dem Nachbarpaar tauschen.",
-    "kinder": "Zeichnen eine Bahn, prüfen die Lösung mit dem Würfel und tauschen.\nLösen die fremde Bahn ohne Würfel und kontrollieren danach.",
+    "lehrer": "Sagt: „Zeichne auf dein Blatt ein Startfeld und Pfeile. Start ist wie immer: 1 oben, 2 vorn. Prüfe mit dem Würfel und merke dir die Zahl.“\nLässt die Blätter mit dem Nachbarpaar tauschen. Die eigene Lösung steht auf einem kleinen Zettel verdeckt daneben.",
+    "kinder": "Zeichnen eine Bahn, prüfen die Lösung mit dem Würfel und tauschen.\nLösen die fremde Bahn ohne Würfel, kontrollieren danach durch Kippen und vergleichen mit dem Lösungszettel.",
     "medien": [
      {
-      "typ": "frei",
-      "name": "kariertes Papier, Stifte"
+      "typ": "blatt",
+      "ref": "b1"
      },
      {
       "typ": "frei",
-      "name": "Würfel"
+      "name": "je Paar 1 Würfel"
      }
     ],
     "kommentar": "Wer die Lösung selbst festlegt, muss die Bahn noch einmal genau prüfen.",
     "auftrag": [
      "9 Minuten",
-     "Zeichne eine Kippbahn und löse die Bahn eines anderen Paars.",
-     "Erst zu zweit zeichnen, dann tauschen",
+     "Zeichne eine Kippbahn und löse die Bahn eines anderen Kindes.",
+     "Erst allein zeichnen, dann mit dem Nachbarpaar tauschen",
      "Würfel zur Kontrolle",
      "Fertig, wenn eine eigene Bahn getauscht und eine fremde gelöst ist.",
-     "Rückseite ansehen und nachkippen",
-     "Rätselkarte"
+     "Lösungszettel ansehen und nachkippen",
+     "Rätselbahn"
     ],
     "teile": [
      {
@@ -319,14 +323,19 @@
     "medien": [
      {
       "typ": "frei",
-      "name": "großer Würfel, 1 Karton als Sichtschutz"
+      "name": "1 großer Würfel, 1 Karton als Sichtschutz"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Tafelbild"
      }
     ],
     "kommentar": "Aus den Einzelfällen wird eine Regel, die ohne Würfel trägt."
    }
   ],
-  "material": "Je Paar: 1 Spielwürfel (Kante etwa 3 cm) in gleicher Zahlenanordnung, 1 Pappe als Kippfeld mit 5 mal 5 Feldern in Würfelgröße und markiertem Startfeld in der Mitte, 1 Becher, kariertes Papier\nLehrkraft: 1 großer Würfel aus Karton mit derselben Anordnung",
-  "notizen": "Didaktischer Schwerpunkt\n– Kern: Aus Startlage und Weg lässt sich die Endlage vorhersagen. Nicht der eigene Standort ändert sich, sondern der Gegenstand.\nWürfelanordnung\n– Ausgangslage: 1 oben, 2 vorn, 3 rechts, also 6 unten, 5 hinten, 4 links. Es gibt auch Würfel, bei denen die 3 links liegt. Diese vorher aussortieren, sonst stimmen die Kartenlösungen nicht.\n– Lösung zum Lagezettel (oben, vorn, rechts): rechts 4, 2, 1. links 3, 2, 6. vorn 5, 1, 3. hinten 2, 6, 3.\nRichtungen\n– rechts und links aus Sicht der Kinder, vorn heißt zu dir hin, hinten heißt von dir weg.\nDifferenzierung\n– Basis: kurze Bahnen, Finger fährt mit, Würfel sichtbar.\n– Erweitert: lange Bahnen, Becher, zwei Wege zum selben Feld.\nSchnelle Paare\n– Suchen eine Bahn mit mindestens drei Schritten, nach der wieder die 1 oben liegt (zum Beispiel rechts, vorn, links).\nWenn die Zeit knapp wird\n– Die Rätselbahn als Hausaufgabe, die Reflexion bleibt.",
+  "material": "Je Paar: 1 Spielwürfel (Kante etwa 3 cm, 3 rechts bei 1 oben und 2 vorn), 1 Kippfeld aus Pappe mit 5 mal 5 Feldern in Würfelgröße, 1 Becher\nJe Kind: Blatt „Mein Kipp-Protokoll“\nLehrkraft: 1 großer Würfel aus Karton (Kante etwa 30 cm), 1 Karton als Sichtschutz\nKariertes Papier, kleine Lösungszettel",
+  "notizen": "Plan B\n– Zu wenige passende Würfel: Holzwürfel mit Klebepunkten beschriften. Würfel, bei denen die 3 links liegt, aussortieren, sonst stimmen die Kartenlösungen nicht.\n– Zeit knapp: Die Rätselbahn wird Hausaufgabe, die Reflexion bleibt.\nErwartetes Ergebnis\n– Protokoll (oben, vorn, rechts): rechts 4, 2, 1. links 3, 2, 6. vorn 5, 1, 3. hinten 2, 6, 3.\n– Unten, hinten, links: rechts 3, 5, 6. links 4, 5, 1. vorn 2, 6, 4. hinten 5, 1, 4.\n– Beim Kippen nach vorn oder hinten bleiben die rechte und die linke Zahl liegen.\nOrganisation\n– Rechts und links gelten aus Sicht der Kinder. Lehrkraft kniet beim Zeigen mit Blick in dieselbe Richtung wie die Kinder.",
   "sachanalyse": "Bewegen in der Vorstellung\n– Sich die Drehung eines ganzen Gegenstands schnell und genau vorzustellen, heißt mentale Rotation [[pkcsom 2]]\n– Als räumliches Denken gilt das gedankliche Operieren mit Objekten, die nicht mehr vorhanden sind [[pkcgag 15]]\n– Raumvorstellung bildet Vorstellungsbilder, die auch ohne den Gegenstand verfügbar sind [[pkcgag 16]]\n– Körper in der Vorstellung zu bewegen und das Ergebnis vorherzusagen, ist ein Ziel des Unterrichts [[pkcwrv]]\nWarum es sich lohnt\n– Zwischen 7 und 13 Jahren entwickelt sich die Raumvorstellung besonders stark [[pkcsom 1]]\n– Gedanklich vorwegzunehmen, wie Dinge eingepackt oder transportiert werden, ist im Alltag wichtig [[pkcsom 1]]\nVom Handeln zum Denken\n– Handlungen am Material und in Gedanken machen Lageänderungen erfahrbar [[pkcwro]]",
   "lernvoraussetzungen": "Die Kinder kennen die Augenbilder des Würfels, unterscheiden rechts und links sicher und haben schon nach Pfeilen gezeichnet.",
   "lv": {
@@ -398,6 +407,14 @@
     "tage": 2
    },
    {
+    "t": "Karten drucken: Vorderseite Bahn, Rückseite Lösung, und schneiden",
+    "tage": 1
+   },
+   {
+    "t": "Protokollblatt 26-mal kopieren",
+    "tage": 1
+   },
+   {
     "t": "Alle Kartenlösungen einmal mit dem eigenen Würfel nachkippen",
     "tage": 1
    }
@@ -405,15 +422,9 @@
   "karten": [
    {
     "id": "k1",
-    "name": "Würfellage und Kippregeln",
+    "name": "Tafelbild: Würfellage und Kippregeln",
     "art": "text",
-    "text": "Ausgangslage: 1 oben, 2 vorn (zu dir), 3 rechts.\nUnten 6, hinten 5, links 4.\nKippen: Der Würfel rollt über eine Kante ein Feld weiter.\nrechts, links, vorn (zu dir), hinten (weg von dir)"
-   },
-   {
-    "id": "k2",
-    "name": "Lagezettel zum Abschreiben",
-    "art": "text",
-    "text": "Nach dem Kippen liegt\nrechts: oben …, vorn …, rechts …\nlinks: oben …, vorn …, rechts …\nvorn: oben …, vorn …, rechts …\nhinten: oben …, vorn …, rechts …"
+    "text": "Start:   oben 1   vorn 2   rechts 3\n         unten 6  hinten 5  links 4\nKippen:  Der Würfel rollt über eine Kante ein Feld weiter.\nvorn:    zu dir hin\nhinten:  von dir weg\n\nNach dem Erkunden ergänzen:\nOben und unten sind zusammen 7.\nVorn und hinten auch. Rechts und links auch."
    },
    {
     "id": "k3",
@@ -521,7 +532,143 @@
    "Der Schüler kann auf einer Kippbahn mit zwei und drei Schritten vor dem Kippen die obere Augenzahl voraussagen.",
    "Der Schüler kann im Austausch mit dem Partnerkind nachvollziehbar einen Merkweg erklären.",
    "Der Schüler kann auf Karopapier lösbar und mit richtiger Lösung eine eigene Kippbahn entwerfen."
-  ]
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Rundweg zur 1",
+   "min": 7,
+   "soz": [
+    "pa"
+   ],
+   "ort": "Tischgruppen",
+   "methoden": [
+    "Erkunden"
+   ],
+   "tz": [
+    2,
+    4
+   ],
+   "lehrer": "Sagt: „Findet eine Bahn mit mindestens drei Schritten, nach der wieder die 1 oben liegt. Ein Schritt darf nicht sofort zurückgenommen werden.“\nFragt: „Liegt auch die 2 wieder vorn? Ist der Würfel also wirklich wie am Start?“",
+   "kinder": "Probieren auf dem Kippfeld, zeichnen gefundene Bahnen auf.\nEntdecken zum Beispiel: rechts, vorn, links. Oben liegt die 1, vorn aber die 4.\nVergleichen mit dem Nachbarpaar.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "je Paar 1 Würfel, 1 Kippfeld, kariertes Papier"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn beide Kartenstapel Fehler nur noch selten zeigen. Die Kinder merken, dass „oben gleich“ noch nicht „Lage gleich“ heißt, und müssen die ganze Lage mitdenken."
+  },
+  "dida": {
+   "exemplar": "Das Kippen eines Spielwürfels steht für das gedankliche Bewegen eines Körpers: Aus der Anfangslage und der Bewegung folgt die Endlage, ohne dass man nachsehen muss. Der Würfel eignet sich, weil jede Seite eine eigene Zahl trägt und jede Voraussage sofort eindeutig prüfbar ist.",
+   "gegenwart": "Spielwürfel kennen die Kinder aus Brettspielen, dort zählt aber nur, was zufällig oben liegt. Dass die anderen Seiten dabei geordnet wandern, haben die wenigsten beachtet. Auch Kisten und Kartons werden im Alltag gekippt, wenn man sie nicht tragen kann.",
+   "zukunft": "In Klasse 4 folgen Würfelnetze, Ansichten von Körpern und das gedankliche Drehen und Falten. Wer beim Kippen eine Seite im Blick behält und weiß, was liegen bleibt, hat dafür eine erste Strategie. Auch das Voraussagen vor dem Prüfen wird dort weiter verlangt.",
+   "struktur": "Beim Kippen über eine Kante bleiben zwei gegenüberliegende Seiten in ihrer Richtung, die vier anderen tauschen reihum die Plätze. Gegenüberliegende Augenzahlen ergeben 7, deshalb bestimmt jede abgelesene Seite eine zweite mit. Die Reihenfolge der Schritte zählt: rechts und dann vorn führt zu einer anderen Lage als vorn und dann rechts.",
+   "zugang": "Die Frage, welche Zahl gleich oben liegt, kann jedes Kind beantworten, zunächst durch Raten. Der Würfel widerlegt oder bestätigt die Antwort sofort und macht so neugierig auf eine sichere Methode. Die Ausgangslage ist für alle gleich, deshalb lassen sich die Antworten vergleichen.",
+   "reduktion": "Gekippt wird nur auf einem Raster in vier Richtungen und aus derselben Startlage. Drehen auf der Stelle, andere Körper und Würfelnetze bleiben weg. Die Anordnung mit 3 rechts ist eine Festlegung: Es gibt auch gespiegelte Würfel, die vorher aussortiert werden.",
+   "methodik": "Erst wird gekippt und notiert, dann vorhergesagt, zuletzt selbst erfunden. Die Hände werden im Duell absichtlich verschränkt, damit der Würfel vom Werkzeug zur Kontrolle wird. Ein Video oder eine Zeichnung am Platz wäre ordentlicher, ließe die Kinder aber den eigenen Irrtum nicht am Gegenstand nachstellen.",
+   "diff": "Alle erkunden, sagen voraus und zeichnen eine Bahn. Die Basis beobachtet drei Seiten, spielt Karten mit einem und zwei Schritten und fährt mit dem Finger mit. Erweitert füllt sechs Spalten, nutzt Karten bis vier Schritte und den Becher. Gewechselt wird, wenn ein Kind drei Karten hintereinander richtig vorhersagt.",
+   "schwierig": "Der Würfel wird gedreht statt gekippt: Eine Kante bleibt auf dem Tisch liegen, mit zwei Fingern zeigen. Nach zwei Schritten wird von der Startlage aus weitergerechnet: nach jedem Schritt die neue Zahl oben laut nennen. Vorn und hinten werden vertauscht: „vorn heißt zu deinem Bauch“ mit einem Zettel am Feldrand sichtbar machen."
+  }
  },
- "blaetter": []
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Kipp-Protokoll",
+   "s": {
+    "titel": "Mein Kipp-Protokoll",
+    "groesse": 13,
+    "lin": "4",
+    "klasse": "3"
+   },
+   "bs": [
+    {
+     "typ": "text",
+     "text": "**Start:** oben 1, vorn 2, rechts 3. Stelle den Würfel vor jedem Kippen wieder so hin.",
+     "align": "links",
+     "gr": "normal"
+    },
+    {
+     "typ": "tabelle",
+     "zellen": [
+      [
+       "gekippt nach",
+       "oben",
+       "vorn",
+       "rechts",
+       "unten",
+       "hinten",
+       "links"
+      ],
+      [
+       "rechts",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "links",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "vorn",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "hinten",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ]
+     ],
+     "zl": 5,
+     "sp": 7,
+     "kopf": true,
+     "zh": 13,
+     "align": "links",
+     "breiten": "inhalt",
+     "linien": "alle",
+     "farbe": "grau"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Beim Kippen nach rechts oder links bleibt eine Zahl vorn. Was bleibt beim Kippen nach vorn oder hinten liegen?",
+     "loesung": "Die Zahl rechts bleibt rechts und die Zahl links bleibt links.",
+     "niveau": 1,
+     "z": 2,
+     "lin": "4"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Zeichne deine Kippbahn: ein Startfeld und Pfeile. Die Lösung sagst du erst nach dem Tausch.",
+     "loesung": "Eigene Bahn. Prüfen durch Kippen.",
+     "niveau": 2,
+     "z": 9,
+     "lin": "k5"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Für Profis: Zeichne zwei Wege zum selben Feld, bei denen verschiedene Zahlen oben liegen.",
+     "loesung": "Beispiel: rechts, vorn: oben 5. vorn, rechts: oben 4.",
+     "niveau": 3,
+     "z": 6,
+     "lin": "k5"
+    }
+   ]
+  }
+ ]
 }

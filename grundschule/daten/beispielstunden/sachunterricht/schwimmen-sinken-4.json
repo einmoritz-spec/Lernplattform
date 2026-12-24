@@ -258,7 +258,7 @@
     ]
    },
    {
-    "phase": "Bewegungspause: Schwimmen, sinken, schweben",
+    "phase": "Bewegungspause: Oben, unten, knapp",
     "min": 5,
     "soz": [
      "kl"
@@ -268,15 +268,15 @@
      "Bewegungspause"
     ],
     "tz": [],
-    "lehrer": "Nennt Dinge mit Gewicht: „Dose mit Sand“, „Dose mit Watte“, „Wasserdose“. Zeigt: oben strecken, unten hocken, halb in der Hocke schweben.",
-    "kinder": "Bewegen sich passend und begründen beim dritten Mal laut: „Sinkt, weil schwerer als Wasser.“",
+    "lehrer": "Nennt Dosen: „Dose mit Watte“, „Dose mit Sand“, „Wasserdose“. Zeigt dazu: hoch strecken für schwimmt, hocken für sinkt, halb in die Hocke für schwimmt ganz tief.",
+    "kinder": "Bewegen sich passend. Beim dritten Durchgang rufen sie den Grund dazu, zum Beispiel: „Sinkt, weil schwerer als gleich viel Wasser.“",
     "medien": [
      {
       "typ": "frei",
       "name": "freie Fläche"
      }
     ],
-    "kommentar": "Die Kinder üben die Regel im Bewegen und hören sie mehrfach."
+    "kommentar": "Die Ergebnisse werden im Bewegen wiederholt, und die knappe Lage der Wasserdose bekommt eine eigene Haltung."
    },
    {
     "phase": "Turnier: Die Überraschungsdosen",
@@ -784,14 +784,14 @@
      "anw": "Erkläre mit unserer Regel: Warum bleibt das Ei im Salzwasser oben?",
      "loesung": "Gleich viel Salzwasser ist schwerer als Leitungswasser. Das Ei ist jetzt leichter als gleich viel Flüssigkeit.",
      "niveau": 2,
-     "z": 4
+     "z": 6
     },
     {
      "typ": "aufgabe",
      "anw": "Warum schwimmt man im Meer leichter? Warum sinkt ein Schiff aus Stahl nicht?",
      "loesung": "Meerwasser ist salzig und darum dichter. Ein Stahlschiff ist hohl: Mit der Luft darin ist es leichter als gleich viel Wasser.",
      "niveau": 3,
-     "z": 6
+     "z": 9
     },
     {
      "typ": "selbst",

@@ -9,7 +9,7 @@
   "mathe/einmaleins"
  ],
  "plan": {
-  "grobziel": "Verdoppeln als Vervielfachen in Handlungen erkennen, mit Material darstellen und in Gruppen sprechen",
+  "grobziel": "In Handlungen verdoppeln, mit Material darstellen und in Gruppen sprechen",
   "grobMeta": {
    "th": [
     "sach",
@@ -132,7 +132,7 @@
      1,
      4
     ],
-    "lehrer": "Zeigt den Karton: „Das ist meine Maschine. Sie kann etwas Besonderes.“\nSchiebt langsam 2 Steine hinein und zählt mit. Das versteckte Kind schiebt 4 heraus.\nLegt „rein“ und „raus“ in zwei Reihen untereinander. Noch einmal mit 3.\nFragt: „Was macht die Maschine?“ Sammelt Ideen und greift auf: „noch einmal genauso viele“.\nSagt dazu: „Aus 1 Dreiergruppe werden 2 Dreier.“",
+    "lehrer": "Zeigt den Karton: „Das ist meine Maschine. Sie kann etwas Besonderes.“\nSteckt langsam 2 Steine hinein und lässt mitzählen. Heraus kommen 4.\nLegt „rein“ und „raus“ in zwei Reihen untereinander. Macht dasselbe mit 3.\nFragt: „Was macht die Maschine?“ Greift auf: „noch einmal genauso viele“.\nSagt dazu: „Aus 1 Dreiergruppe werden 2 Dreier.“",
     "kinder": "Sehen zu und zählen laut mit: „1, 2.“\nZählen die herausgekommenen Steine: „4!“\nVermuten: „Sie macht mehr.“ „Sie macht doppelt.“\nLegen die Hände erst als eine Gruppe, dann als zweite daneben.\nSprechen nach: „2 Dreier sind 6.“",
     "medien": [
      {
@@ -145,7 +145,7 @@
       "name": "Geschichte und Sätze"
      }
     ],
-    "kommentar": "Die unsichtbare Maschine macht neugierig auf die Regel. Die zwei Reihen machen sichtbar, dass die zweite Gruppe gleich groß ist."
+    "kommentar": "Zwei Beispiele genügen für eine Vermutung, aber noch nicht für Sicherheit. Die zwei Reihen zeigen, dass die neue Gruppe so groß ist wie die alte."
    },
    {
     "phase": "Was kommt heraus? Wir sagen vorher",
@@ -162,7 +162,7 @@
     "tz": [
      1
     ],
-    "lehrer": "Kündigt an: „Gleich werfe ich 4 Steine ein. Legt mit Plättchen, was herauskommt.“\nZeigt 4, wartet, lässt dann erst die Maschine arbeiten. Prüft gemeinsam: Stein neben Stein.\nWiederholt mit 1 und mit 5.\nFragt nach jeder Runde: „Wie viele Gruppen sind es? Wie viele in jeder?“",
+    "lehrer": "Kündigt an: „Gleich stecke ich 4 Steine hinein. Legt mit Plättchen, was herauskommt.“\nZeigt 4, wartet, lässt dann erst die Maschine arbeiten und prüft Stein neben Stein.\nWiederholt mit 1 und mit 5.\nFragt nach jeder Runde: „Wie viele Gruppen? Wie viele in jeder?“",
     "kinder": "Legen zu zweit zwei gleiche Reihen.\nVergleichen ihre Reihen mit den Steinen aus der Maschine.\nLegen für 1 und für 5 neue Reihen.\nAntworten: „2 Gruppen. In jeder 5. Zusammen 10.“",
     "medien": [
      {
@@ -170,7 +170,7 @@
       "name": "Maschine, je Paar 12 Plättchen"
      }
     ],
-    "kommentar": "Vor dem Ergebnis legt sich jedes Paar fest. Die Plättchen halten die Vorhersage fest und erlauben Stein für Stein zu prüfen.",
+    "kommentar": "Jedes Paar legt sich vor dem Ergebnis fest. Die gelegten Reihen bleiben liegen und lassen sich Stein für Stein mit der Ausgabe vergleichen.",
     "auftrag": [
      "8 Minuten",
      "Lege in zwei Reihen, was die Maschine herausgeben wird.",
@@ -206,8 +206,8 @@
      1,
      2
     ],
-    "lehrer": "Teilt sechs Vierergruppen ein. Jede hat eine kleine Schachtel als Maschine und 20 Steckwürfel.\nZeigt die vier Rollenkarten: Fütterer, Maschine, Prüfer, Ansager.\nMacht eine Runde mit einer Gruppe vor. Die Zahlenkarten liegen umgedreht.\nGibt alle zwei Minuten das Zeichen: „Rollenkarte weitergeben.“",
-    "kinder": "Gehen in ihre Gruppe.\nNehmen eine Rolle und hören zu.\nFütterer zieht eine Karte und gibt so viele Steine ein. Maschine gibt doppelt so viele heraus. Prüfer legt Stein an Stein darunter. Ansager sagt „2 Dreier sind 6“.\nTauschen die Rollenkarte im Uhrzeigersinn.",
+    "lehrer": "Teilt sechs Vierergruppen ein. Jede hat eine Schachtel als Maschine und 20 Steckwürfel.\nZeigt die vier Rollenkarten und macht mit einer Gruppe eine Runde vor: Die Maschine nimmt die Steine aus der Schachtel und legt genauso viele aus ihrem Vorrat dazu.\nGibt nach jeweils zwei bis drei Minuten das Zeichen: „Karte weitergeben.“",
+    "kinder": "Gehen in ihre Gruppe und nehmen eine Rollenkarte.\nDer Fütterer zieht eine Zahlenkarte und steckt so viele Steine in die Schachtel.\nDie Maschine legt doppelt so viele heraus.\nDer Prüfer legt sie in zwei Reihen. Der Ansager sagt: „2 Dreier sind 6.“\nGeben die Rollenkarte im Uhrzeigersinn weiter.",
     "medien": [
      {
       "typ": "frei",
@@ -224,7 +224,7 @@
       "name": "Zahlenkarten"
      }
     ],
-    "kommentar": "Jede Runde braucht alle vier Kinder. In vier Runden übernimmt jedes Kind jede Rolle und spricht die Gruppensprache.",
+    "kommentar": "Bei vier Wechseln übernimmt jedes Kind jede Rolle. Als Prüfer muss es selbst nachsehen, ob beide Reihen gleich lang sind, und als Ansager in Gruppen sprechen.",
     "auftrag": [
      "11 Minuten",
      "Füttert die Maschine und prüft, was herauskommt.",
@@ -267,7 +267,7 @@
       "name": "24 gefaltete A4-Blätter, Fingerfarbe in 2 Farben, feuchte Tücher"
      }
     ],
-    "kommentar": "Gestempelt wird, was vorher gelegt wurde. Die Klappe lässt andere das Ergebnis vorhersagen, bevor sie es sehen.",
+    "kommentar": "Gestempelt wird, was vorher mit Steinen gelegt wurde, jetzt als bleibendes Bild. Die Klappe lässt ein anderes Paar das Doppelte vorhersagen, bevor es das sieht.",
     "auftrag": [
      "11 Minuten",
      "Stempelt links eine Gruppe und rechts das Doppelte.",
@@ -315,11 +315,11 @@
       "name": "Plan für die Maschine"
      }
     ],
-    "kommentar": "Die falsche Ausgabe lässt prüfen statt glauben: Beide Reihen müssen gleich sein. Die leere Eingabe zeigt den Sonderfall Null ohne neues Zeichen."
+    "kommentar": "Die falsche Ausgabe verlangt eine Prüfung an zwei Reihen statt bloßen Glaubens. Die leere Eingabe zeigt den Sonderfall, dass zweimal nichts wieder nichts ist."
    }
   ],
-  "material": "1 großer Karton als Maschine mit Ein- und Ausgabeschlitz, Tuch als Sichtschutz\n6 kleine Schachteln, 150 Steckwürfel (30 vorn, 6 mal 20 für die Gruppen)\n12 mal 12 Plättchen\n24 gefaltete A4-Blätter (Klappe über der rechten Hälfte), Fingerfarbe in 2 Farben, feuchte Tücher",
-  "notizen": "Didaktischer Schwerpunkt\n– Kern: Verdoppeln heißt, es kommt noch einmal eine gleich große Gruppe dazu, das sind 2 Vierer.\n– Kein Malzeichen und kein Verfahren. Gesprochen wird „2 Fünfer sind 10“.\n– Die Maschine zeigt eine Regel, die die Kinder selbst prüfen.\nDifferenzierung\n– Basis: verdoppelt bis 5 und legt die zweite Reihe Stein an Stein.\n– Erweitert: sagt rückwärts, was hineinging, und warum 7 nie herauskommt.\n– Alle haben alle vier Rollen.\nWenn die Zeit knapp wird\n– Nur ein Stempelblatt je Paar, ein Paar lässt raten.\nFür frühe Kinder\n– Aus einer Menge wie 8, 10 oder 12 Steinen erraten, was hineinging.",
+  "material": "1 großer Karton als Maschine mit zwei Schlitzen, 1 Tuch als Sichtschutz\n6 kleine Schachteln, 150 Steckwürfel (30 vorn, je Gruppe 20)\nJe Paar 12 Plättchen\n24 gefaltete A4-Blätter (Klappe über der rechten Hälfte), Fingerfarbe in 2 Farben, feuchte Tücher",
+  "notizen": "Plan B\n– Niemand kann in der Maschine sitzen: vor der Stunde je einen Becher mit 4, 6, 8, 2 und 10 Steinen verdeckt in den Karton stellen und in dieser Reihenfolge herausholen.\n– Zeit knapp: nur ein Stempelblatt je Paar, ein Paar lässt raten.\nErwartete Ergebnisse\n– Zu 1 bis 6 gehören 2, 4, 6, 8, 10 und 12. Aus 7 falschen Steinen werden durch 1 weiteren 8.\nSicherheit\n– Steckwürfel nicht in den Mund. Vor dem Stempeln nach Hautunverträglichkeiten fragen.\nOrganisation\n– Stempelblätter zum Trocknen auslegen, erst danach aufhängen.",
   "sachanalyse": "Gruppen verdoppeln\n– Malnehmen heißt mit gleich großen Gruppen handeln, die Sprache „3 Vierer“ kommt vor „3 mal 4“ [[pkarsv 44]]\n– Zur Vorstellung des Wiederholens gehört, gleich große Gruppen nacheinander zusammenzufassen [[pkarsv 24]]\n– Aufgaben mit dem Faktor 2 hängen direkt mit dem Verdoppeln beim Addieren zusammen [[pkamkh 1]]\nWarum das früh beginnt\n– Im schriftlichen Verfahren wird am Ende nur im kleinen Einmaleins gerechnet [[pkbsr 5]]\n– Das Verfahren setzt später einen sicheren Umgang mit Zerlegungen wie im Malkreuz voraus [[pkbmsk8a 153]]\nDie Null\n– Manche Lernende behandeln eine Malaufgabe mit Null wie eine mit Eins [[pkbmsk8a 156]]\n– Manche Lernende halten das Ergebnis einer Malaufgabe mit 1 für immer 1 [[pkbmsk8a 156]]",
   "lernvoraussetzungen": "Die Kinder zählen sicher bis 12, können Mengen mit Steinen legen und in einer Vierergruppe abwechselnd handeln. Lesen ist nicht nötig.",
   "lv": {
@@ -392,11 +392,11 @@
     "tage": 2
    },
    {
-    "t": "Ein Kind oder eine Helferin als Maschine einweisen: nicht sprechen, immer doppelt so viele herausgeben",
-    "tage": 0
+    "t": "Eine erwachsene Person oder ein älteres Kind als Maschine gewinnen und einweisen: still sein, immer doppelt so viele herausgeben",
+    "tage": 3
    },
    {
-    "t": "Rollen- und Zahlenkarten drucken, 24 A4-Blätter falten",
+    "t": "Rollen- und Zahlenkarten drucken und schneiden, 24 A4-Blätter falten",
     "tage": 1
    }
   ],
@@ -483,7 +483,43 @@
     "art": "text",
     "text": "Versteckter Helfer: Er bekommt die Steine durch den Schlitz und gibt doppelt so viele zurück.\nEinstieg: 2 rein, 4 raus. 3 rein, 6 raus.\nVorhersage: 4 rein, 8 raus. 1 rein, 2 raus. 5 rein, 10 raus.\nReflexion: 4 rein, 7 raus (absichtlich falsch). Nichts rein, nichts raus."
    }
-  ]
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Was ging hinein?",
+   "min": 5,
+   "soz": [
+    "kl",
+    "pa"
+   ],
+   "ort": "Sitzkreis",
+   "methoden": [
+    "Lernspiel"
+   ],
+   "tz": [
+    1,
+    4
+   ],
+   "lehrer": "Legt 8 Steine vor die Maschine: „Die sind gerade herausgekommen. Was habe ich hineingesteckt?“\nLässt danach mit 10 und mit 6 raten.\nFragt: „Können auch 5 herauskommen?“",
+   "kinder": "Legen die Steine in zwei gleiche Reihen und sagen: „4 hinein.“\nMerken bei 5: „Ein Stein bleibt allein. Das geht nicht.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "Maschine und 10 Steckwürfel"
+    }
+   ],
+   "kommentar": "Die Frage dreht die Maschine um, das Halbieren wird ohne neues Wort vorbereitet. Lohnt sich, wenn alle gestempelt haben."
+  },
+  "dida": {
+   "exemplar": "Die Maschine steht für eine Regel, die auf jede Eingabe gleich wirkt: noch einmal so viele. Verdoppeln ist der erste Fall des Vervielfachens, den Kinder mit beiden Händen überblicken. An ihm wird die Sprache von gleich großen Gruppen eingeführt, die später jedes Malnehmen trägt.",
+   "gegenwart": "Erstklässler verdoppeln ohne das Wort: zwei Hände, zwei Schuhreihen, Augen beim Würfeln, gerechtes Spiegeln beim Bauen. Viele sagen „doppelt“ auch, wenn sie nur „mehr“ meinen. Hier wird das Wort an eine prüfbare Bedingung gebunden.",
+   "zukunft": "In Klasse 2 werden aus 2 Dreiern die Aufgabe 2 · 3 und aus dem Verdoppeln Ableitungen wie 4 · 3 aus 2 · 3. Auf dem sicheren Einmaleins baut in Klasse 4 das schriftliche Verfahren auf. Die Rückfrage, was hineinging, bereitet das Halbieren vor.",
+   "struktur": "Zur Eingabe gehört genau eine Ausgabe. Die Ausgabe besteht aus zwei gleich großen Gruppen, deshalb bleibt bei ihr nie ein Stein allein. Die erste Gruppe ist die Eingabe selbst, die zweite kommt neu dazu.",
+   "zugang": "Der geschlossene Karton verbirgt, was passiert, und macht die Regel zum Rätsel. Die Kinder werden selbst zur Maschine und erleben, dass sie dafür genau zählen müssen. Die absichtlich falsche Ausgabe mit 7 reizt zum Widerspruch.",
+   "reduktion": "Eingaben nur von 0 bis 6, kein Malzeichen, keine Gleichung. Dass wirklich eine Maschine rechnet, bleibt als Spiel stehen, die Regel ist trotzdem echt. Andere Regeln wie „eins mehr“ kommen nicht vor, damit „doppelt“ klar bleibt.",
+   "methodik": "Auf das Zusehen folgt das Vorhersagen, erst dann spielen die Kinder selbst, weil sie die Regel kennen müssen, um sie auszuführen. Vierergruppen mit Rollen geben jedem Kind Steine in die Hand, was im Sitzkreis nicht geht. Das Stempeln hält am Ende fest, was sonst wieder abgebaut wird.",
+   "diff": "Alle haben alle vier Rollen. Basis legt die zweite Reihe Stein an Stein und bleibt bis 5. Erweitert sagt die Ausgabe vor dem Legen, nimmt die 6 dazu und errät die Eingabe. Die Lehrkraft entscheidet in der Vorhersagerunde: Wer die zweite Reihe schätzt, legt Stein an Stein.",
+   "schwierig": "Ein Kind gibt nur die zusätzlichen Steine heraus oder legt nur eine Reihe: auf beide Reihen zeigen und „rein“ und „noch einmal“ sprechen. „Doppelt“ wird als „ein paar mehr“ verstanden: Reihen nebeneinander legen und die Lücke suchen lassen. In der Gruppe hantieren alle gleichzeitig: Steine darf nur bewegen, wessen Rolle dran ist."
+  }
  },
  "blaetter": []
 }

@@ -40,9 +40,9 @@
    {
     "teile": {
      "subj": "Der Schüler",
-     "bed": "mit gleich viel Knete",
-     "mass": "durch gezieltes Verändern",
-     "inhalt": "sein Knetboot",
+     "bed": "mit immer gleich viel Knete",
+     "mass": "gezielt",
+     "inhalt": "die Form seines Knetboots",
      "op": "verbessern"
     },
     "th": [
@@ -117,7 +117,7 @@
     "diff": {
      "an": true,
      "basis": "mit einer festen Aufgabe auf einer Rollenkarte",
-     "erw": "mit der Zusatzaufgabe, die Gruppenergebnisse zusammenzutragen"
+     "erw": "mit der Zusatzaufgabe, die Ergebnisse beider Paare am Tisch zu vergleichen"
     }
    }
   ],
@@ -146,14 +146,14 @@
      },
      {
       "typ": "frei",
-      "name": "Foto oder Zeichnung eines großen Schiffs"
+      "name": "Bild eines großen Schiffs"
      },
      {
       "typ": "blatt",
       "ref": "b1"
      }
     ],
-    "kommentar": "Die sinkende Kugel und das schwimmende Schiff passen scheinbar nicht zusammen. Die Sprechblasen greifen die häufigen Erklärungen auf, ohne sie zu bewerten [[moelsw 35]]."
+    "kommentar": "Die sinkende Kugel und das schwimmende Schiff passen scheinbar nicht zusammen. Die Sprechblasen greifen die häufigen Erklärungen auf, ohne sie zu bewerten."
    },
    {
     "phase": "Erarbeitung: Wasser wird weggedrückt",
@@ -178,7 +178,7 @@
       "name": "durchsichtiges Gefäß, in das das Boot passt, Klebestreifen, Kugel aus 200 g Knete am Faden"
      }
     ],
-    "kommentar": "Zuerst wird die Verdrängung sichtbar, erst danach geht es um das Schwimmen: Diese Reihenfolge hilft nachweislich beim Verstehen [[kleickm12 10]]."
+    "kommentar": "Zuerst wird die Verdrängung sichtbar, erst danach geht es um das Schwimmen. So haben die Kinder beim Bauen schon eine Größe, auf die sie achten können."
    },
    {
     "phase": "Forschen: Knetboote",
@@ -195,8 +195,8 @@
      2,
      5
     ],
-    "lehrer": "Verteilt an jede Gruppe gleich viel Knete, Murmeln und eine Wanne. Liest die Aufgaben vor und weist auf das Handtuch hin.\nGeht herum und fragt: „Was hast du am Boot verändert? Trägt es jetzt mehr?“\nBittet, die Knete zwischen den Versuchen trocken zu tupfen.",
-    "kinder": "Formen das erste Boot, setzen es vorsichtig aufs Wasser und legen Murmeln einzeln hinein.\nZählen, notieren und ändern Form oder Rand.\nBauen bis zu drei Boote mit derselben Knete und vergleichen die Zahlen.",
+    "lehrer": "Verteilt an jeden Tisch eine Wanne, 50 Murmeln, ein Handtuch und an jedes der zwei Paare 100 g Knete und eine Rollenkarte je Kind.\nLiest die Aufgabe vor und sagt: „Die Paare testen abwechselnd. Die Knete bleibt immer dieselbe, nichts dazu, nichts weg.“\nGeht herum und fragt: „Was habt ihr am Boot verändert? Trägt es jetzt mehr?“\nBittet, die Knete vor dem Umformen trocken zu tupfen.",
+    "kinder": "Formen als Paar das erste Boot, setzen es vorsichtig aufs Wasser und legen Murmeln einzeln hinein.\nZählen, bis es sinkt, und notieren die Zahl ohne die letzte Murmel.\nÄndern eine Sache an Form oder Rand und testen wieder.\nVergleichen am Ende mit dem anderen Paar am Tisch.",
     "medien": [
      {
       "typ": "blatt",
@@ -204,7 +204,17 @@
      },
      {
       "typ": "frei",
-      "name": "je Gruppe: gleich viel Knete, 30 Murmeln, Wanne mit Wasser, Handtuch"
+      "name": "je Tisch: Wanne mit Wasser, Handtuch, 50 Murmeln, 2 mal 100 g Knete"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Rollenkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Tippkarte"
      },
      {
       "typ": "werkz",
@@ -212,15 +222,25 @@
       "name": "Timer"
      }
     ],
-    "kommentar": "Weil alle gleich viel Knete bekommen, kann nur die Form den Unterschied machen [[moelsw 25]]. Das Zählen der Murmeln macht den Erfolg jedes Umbaus messbar.",
+    "kommentar": "Weil alle gleich viel Knete bekommen, kann nur die Form den Unterschied machen. Das Zählen der Murmeln macht den Erfolg jedes Umbaus messbar.",
     "auftrag": [
      "30 Minuten",
-     "Baut, zählt die Murmeln und verändert euer Boot.",
-     "In der Gruppe mit den Aufgaben Bauen, Zählen, Schreiben und Material",
-     "Bootsbild an der Tafel, Tippkarte „Mache den Boden breit und den Rand hoch“",
+     "Baut ein Boot, zählt die Murmeln und verbessert es.",
+     "Zu zweit, zwei Paare teilen sich eine Wanne",
+     "Tippkarte mit Bootsbild",
      "Fertig, wenn ihr zwei oder drei Boote verglichen habt.",
-     "Vergleicht eure Murmelzahlen und erklärt den Unterschied.",
+     "Vergleicht eure Zahlen mit dem anderen Paar.",
      "Blatt „Unser Boot aus Knete“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Bootsbild von der Tippkarte nachformen, dann jeweils nur eine Sache ändern: Boden breiter oder Rand höher."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Vor jedem Test eine Murmelzahl voraussagen und am Ende die Ergebnisse beider Paare am Tisch vergleichen."
+     }
     ]
    },
    {
@@ -243,14 +263,15 @@
     "medien": [
      {
       "typ": "frei",
-      "name": "Messgefäß mit zwei Klebestreifen, Knetboot"
+      "name": "Messgefäß mit zwei Klebestreifen, Kugel aus 200 g Knete"
      },
      {
-      "typ": "frei",
-      "name": "Tafelbild mit Kugel, Boot und zwei Wasserständen"
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Tafelbild"
      }
     ],
-    "kommentar": "Derselbe Stoff, dieselbe Menge, zwei Ergebnisse: So wird Verdrängung als Erklärung zwingend, ohne dass Gewicht oder Material eine Rolle spielen [[moelsw 22]]."
+    "kommentar": "Derselbe Stoff, dieselbe Menge, zwei Ergebnisse: So wird Verdrängung als Erklärung zwingend, ohne dass Gewicht oder Material eine Rolle spielen."
    },
    {
     "phase": "Sicherung und Übung",
@@ -279,7 +300,7 @@
       "name": "Porzellandose mit Deckel, Wasserwanne"
      }
     ],
-    "kommentar": "Die Porzellandose ist voller Luft und sinkt trotzdem. Sie prüft die hartnäckige Erklärung mit der Luft [[moelsw 35]].",
+    "kommentar": "Die Porzellandose ist voller Luft und sinkt trotzdem. Sie prüft die hartnäckige Erklärung mit der Luft.",
     "auftrag": [
      "7 Minuten",
      "Setze die Wörter ein und löse eine Sternaufgabe.",
@@ -288,6 +309,16 @@
      "Fertig, wenn der Text voll ist und eine Sternaufgabe gelöst ist.",
      "Vergleiche mit dem Nachbarkind.",
      "Blatt „Warum schwimmt das Boot?“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Lückentext mit Wortspeicher, dann die Aufgabe mit einem Stern."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Nach dem Lückentext die Aufgaben mit zwei oder drei Sternen, die dritte an der Porzellandose prüfen."
+     }
     ]
    },
    {
@@ -316,8 +347,8 @@
     "kommentar": "Der Vergleich mit der ersten Wahl macht den Lernweg sichtbar. Wer noch bei Motor oder Luft bleibt, bekommt in der nächsten Stunde einen eigenen Versuch."
    }
   ],
-  "material": "Für die Lehrkraft: Wanne, durchsichtiges Gefäß (möglichst schmal, aber breit genug für das Boot), Klebestreifen in zwei Farben, 200 g Knete (erst Kugel, dann Boot), Faden, Porzellandose mit Deckel, Bild eines Schiffs\nFür jede Tischgruppe: Wanne mit Wasser, gleich viel Knete (etwa 100 g), 30 Murmeln, Handtuch, Rollenkarten\nBlätter: „Warum schwimmt das Schiff?“, „Unser Boot aus Knete“ und „Warum schwimmt das Boot?“ je Kind\nVorher ausprobieren: Die Kugel sinkt, das Boot schwimmt, und der Wasserstand steigt beim Boot sichtbar höher.",
-  "notizen": "Didaktischer Schwerpunkt\n– Ein einziger Gedanke: Das Boot drückt mehr Wasser weg als die Kugel. Material, Dichte und Auftriebskraft sind eigene Stunden.\n– Die Verdrängung kommt vor dem Schwimmen [[kleickm12 10]].\n– Die Kinder sagen „Wasser wegdrücken“ statt „leichter“ oder „Luft“.\n\nDifferenzierung\n– Basis: Bootsbild, Tippkarte, Rollenkarten, Lückentext mit Wortspeicher.\n– Erweitert: Voraussagen vor dem Bauen, Aufgaben mit zwei und drei Sternen, Porzellandose.\n– Sprache: Wasserstand, höher, wegdrücken, sinken und schwimmen hängen mit Bild an der Tafel.\n\nSicherheit\n– Wasser auf dem Boden sofort aufwischen, Rutschgefahr; Handtücher bereitlegen.\n– Murmeln nicht in den Mund nehmen.\n\nWenn die Zeit knapp wird\n– Zwei statt drei Boote bauen; die Porzellandose in die nächste Stunde verlegen.",
+  "material": "Lehrkraft: 1 Wanne, 1 durchsichtiges schmales Gefäß (breit genug für das Boot), Klebestreifen in 3 Farben, 200 g Knete am Faden, 1 Porzellandose mit Deckel, 1 Bild eines großen Schiffs aus Stahl\nJe Tisch (6): 1 Wanne, 1 Handtuch, 50 Murmeln, 2 mal 100 g Knete\nFür die Reserve: 20 Murmeln",
+  "notizen": "Plan B\n– Zeit knapp: zwei statt drei Boote, die Porzellandose entfällt.\n– Steigt das Wasser im Gefäß kaum sichtbar, die Stände mit dem Lineal messen.\nErwartete Ergebnisse\n– Breite Boote mit hohem, dichtem Rand tragen die meisten Murmeln.\n– Beim Boot steht das Wasser höher als bei der Kugel.\nSicherheit\n– Wasser auf dem Boden sofort aufwischen, Rutschgefahr.\n– Murmeln nicht in den Mund nehmen. Die Porzellandose kann zerbrechen, nur die Lehrkraft setzt sie ins Wasser.\nOrganisation\n– Je Tisch testen die zwei Paare abwechselnd.",
   "sachanalyse": "Verdrängung und Auftrieb\n– Ein eingetauchter Gegenstand verdrängt Wasser und wird nach oben gedrückt [[leiau]]\n– Die Auftriebskraft ist so groß wie die Gewichtskraft des verdrängten Wassers, das besagt das Gesetz des Archimedes [[leiau]]\n– Wie viel Wasser verdrängt wird, hängt vom Volumen des eingetauchten Teils ab, nicht vom Gewicht [[moelsw 21]]\n– Ein Schiff aus Metall verdrängt mehr Wasser als ein gleich schwerer Metallwürfel [[moelsw 22]]\nForm, Boot und Schiff\n– Eine Kugel aus Knete sinkt, zum Boot geformt schwimmt sie, obwohl sie gleich schwer geblieben ist [[moelsw 25]]\n– Ein Boot schwimmt, wenn das verdrängte Wasser so schwer ist wie das Boot [[moelsw 25]]\n– Ein Stahlschiff schwimmt, weil es hohl ist und im Mittel leichter als gleich viel Wasser [[leist]]\n– Ein Schiff sinkt so tief ein, bis das verdrängte Wasser so schwer ist wie das Schiff [[leist]]\n– Ein Quader aus Stahl geht dagegen unter [[leist]]\nWas Kinder mitbringen\n– Viele Kinder nehmen an, dass schwere Körper mehr Wasser verdrängen als leichte [[moelsw 21]]\n– Beim Eisenschiff nennen sie Kapitän, Motor, spitze Form oder Luft; die Erklärung mit der Luft hält sich am längsten [[moelsw 35]]\n– Eine dickwandige Porzellandose mit Deckel enthält Luft und sinkt trotzdem [[moelsw 35]]\n– Widersprechende Ergebnisse passen Kinder oft an ihre Vorstellung an, statt sie aufzugeben [[sodkoe11 22]]",
   "lernvoraussetzungen": "Die Kinder haben Erfahrungen mit Schwimmen und Sinken in der Badewanne und kennen die Wörter schwimmen und sinken. Dass ein Gegenstand Wasser wegdrückt, ist vielen nicht bewusst. Arbeiten in Gruppen mit Wasser kennen sie aus früheren Versuchen.",
   "lv": {
@@ -399,10 +430,113 @@
   },
   "ziele": [
    "Der Schüler kann anhand der Sprechblasen zum Eisenschiff mit einem Grund eine eigene Vermutung formulieren.",
-   "Der Schüler kann mit gleich viel Knete durch gezieltes Verändern sein Knetboot verbessern.",
+   "Der Schüler kann mit immer gleich viel Knete gezielt die Form seines Knetboots verbessern.",
    "Der Schüler kann am markierten Wasserstand im Messgefäß genau die weggedrückte Wassermenge von Kugel und Boot vergleichen.",
    "Der Schüler kann am Beispiel der Knete mit den Wörtern „Wasser wegdrücken“ begründen, warum das Boot schwimmt und die Kugel sinkt.",
    "Der Schüler kann in der Forschergruppe zuverlässig seine Aufgabe mit Wasser und Material ausführen."
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Das beladene Boot",
+   "min": 7,
+   "soz": [
+    "kl"
+   ],
+   "ort": "Halbkreis",
+   "methoden": [
+    "Vormachen",
+    "Unterrichtsgespräch"
+   ],
+   "tz": [
+    3
+   ],
+   "lehrer": "Setzt das Knetboot wieder ins Gefäß mit den zwei Streifen und fragt: „Ich lege 20 Murmeln hinein. Was macht das Boot, und was macht das Wasser?“\nLegt die Murmeln einzeln hinein und klebt einen dritten Streifen.\nFragt: „Warum drückt das volle Boot mehr Wasser weg?“",
+   "kinder": "Sagen erst voraus und zeigen mit dem Finger die erwartete Höhe.\nBeobachten: Das Boot taucht tiefer ein, das Wasser steigt weiter.\nErklären: „Es ist schwerer geworden, darum muss es mehr Wasser wegdrücken, damit es getragen wird.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "Messgefäß, Knetboot, 20 Murmeln, dritter Klebestreifen"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn die Auswertung schnell gelingt. Die Kinder sehen, dass ein schwimmendes Boot mit mehr Ladung tiefer sinkt und mehr Wasser verdrängt."
+  },
+  "dida": {
+   "exemplar": "Am Knetboot lässt sich zeigen, dass ein Körper, der für sich sinkt, in anderer Form schwimmen kann, weil er dann mehr Wasser wegdrückt. Dasselbe gilt für Schiffe aus Stahl und für jede hohle Form. Die Kinder lernen an einem Fall, den sie selbst verändern können, nach dem verdrängten Wasser zu fragen.",
+   "gegenwart": "Drittklässler haben in der Badewanne Becher und Schüsseln schwimmen lassen und Schiffe auf Flüssen, Seen oder im Film gesehen. Dass beim Hineinsteigen in die Wanne das Wasser steigt, haben viele erlebt. Selten haben sie beides miteinander verbunden.",
+   "zukunft": "In Klasse 4 wird mit Dichte verglichen, was gleich viel Wasser wiegt, und später wird der Auftrieb als Kraft beschrieben. Beides setzt voraus, dass ein eingetauchter Körper Wasser verdrängt. Das Vorgehen, immer nur eine Sache zu ändern, gehört zu jedem weiteren Versuch.",
+   "struktur": "Jeder eingetauchte Teil eines Körpers schiebt Wasser beiseite, der Wasserstand steigt. Die Kugel hat wenig Raum und drückt wenig Wasser weg, das Boot mit derselben Knete umschließt mehr Raum und drückt mehr weg. Reicht das weggedrückte Wasser aus, um das Gewicht zu tragen, schwimmt der Körper.",
+   "zugang": "Die sinkende Kugel und das Bild des großen Eisenschiffs passen für die Kinder nicht zusammen. Die Sprechblasen bieten Erklärungen an, zu denen man Stellung nehmen muss. Beim Bauen wird aus der Frage eine Aufgabe mit zählbarem Erfolg, und die Klebestreifen machen das weggedrückte Wasser sichtbar.",
+   "bildung": "Die Kinder erfahren, dass nicht allein das Gewicht entscheidet und dass man die Welt durch gezieltes Verändern befragen kann. Sie erleben, dass ein untergegangenes Boot eine Auskunft ist. Schiffe erscheinen danach als durchdachte Formen und nicht als Wunder.",
+   "reduktion": "Gefasst wird nur: Das Boot drückt mehr Wasser weg als die Kugel und wird darum getragen. Die Auftriebskraft, das Gesetz des Archimedes und die Dichte bleiben unbenannt. „Mehr Wasser weg“ ist eine richtige Vorstufe, weil beim schwimmenden Boot das verdrängte Wasser tatsächlich so schwer ist wie das Boot.",
+   "lernaufgabe": "„Baut aus eurer Knete ein Boot, das möglichst viele Murmeln trägt, und sagt, was euer bestes Boot anders macht als das erste.“ Die Paare entscheiden selbst, was sie ändern, und das Wasser prüft jede Entscheidung. Aus den Unterschieden entsteht die Frage, warum breite Boote mit hohem Rand mehr tragen.",
+   "methodik": "Die Verdrängung wird vor dem Bauen an der Kugel gezeigt, damit die Kinder beim Bauen schon wissen, worauf sie schauen können. Gebaut wird zu zweit, damit vier Hände an zwei Booten statt an einem arbeiten. Der Vergleich im Messgefäß bleibt vorn bei der Lehrkraft, weil er ein schmales Gefäß und ruhiges Ablesen braucht.",
+   "diff": "Alle bauen, zählen und erklären den Unterschied der Wasserstände. Basis hat das Bootsbild, die Tippkarte und den Wortspeicher. Erweitert sagt Murmelzahlen voraus und prüft die Porzellandose. Die Lehrkraft entscheidet am ersten Boot: Schwimmt es nicht, bekommt das Paar die Tippkarte, trägt es schon viele Murmeln, den Auftrag zur Voraussage.",
+   "schwierig": "Das Boot läuft voll, weil der Rand ein Loch hat: gegen das Licht schauen und die Stelle zudrücken lassen. Kinder sagen, das Boot sei leichter als die Kugel: die Kugel formt man vor ihren Augen zum Boot, ohne etwas wegzunehmen. Sie erklären alles mit Luft: die Porzellandose danebenlegen und fragen, warum sie sinkt.",
+   "momente": "Beim ersten Kreuz an der Sprechblase zeigt sich, welche Erklärung ein Kind mitbringt. Beim Umbauen ist zu hören, ob es eine Änderung begründet oder wahllos knetet. An den zwei Klebestreifen wird deutlich, ob es den höheren Stand mit dem weggedrückten Wasser verbindet."
+  },
+  "vorher": [
+   {
+    "t": "Knete, Murmeln, Wannen und Porzellandose besorgen",
+    "tage": 7
+   },
+   {
+    "t": "Ausprobieren: Die Kugel aus 200 g Knete sinkt, als Boot schwimmt sie, und im Gefäß steht das Wasser beim Boot sichtbar höher. Sonst ein schmaleres Gefäß nehmen.",
+    "tage": 3
+   },
+   {
+    "t": "Die Porzellandose testen: mit Deckel und leer muss sie untergehen",
+    "tage": 3
+   },
+   {
+    "t": "Knete in Portionen zu 100 g abwiegen, Blätter kopieren, Karten drucken",
+    "tage": 1
+   },
+   {
+    "t": "Wannen halb füllen, Handtücher auslegen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Rollenkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 12,
+    "liste": [
+     {
+      "v": "Baumeister: formt das Boot",
+      "r": "",
+      "bild": "zeichen:bauen"
+     },
+     {
+      "v": "Zähler: legt und zählt Murmeln",
+      "r": "",
+      "bild": "zeichen:plus"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Tippkarte Boot",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "basis",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Boden breit, Rand hoch, keine Löcher",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 120' width='200' height='120' fill='none' stroke='%23222' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M15 40h170l-30 55H45z' fill='%23d9d9d9'/%3E%3Cpath d='M15 40h170'/%3E%3Ccircle cx='75' cy='75' r='12'/%3E%3Ccircle cx='103' cy='75' r='12'/%3E%3Ccircle cx='131' cy='75' r='12'/%3E%3Cpath d='M5 85q12-9 24 0M171 85q12-9 24 0' stroke='%231769aa'/%3E%3C/svg%3E"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Tafelbild und Satzmuster",
+    "art": "text",
+    "text": "Gleich viel Knete\n\nKugel:  drückt wenig Wasser weg    sinkt\nBoot:   drückt viel Wasser weg     schwimmt\n\nDas Boot drückt mehr Wasser weg als die Kugel."
+   }
   ]
  },
  "blaetter": [

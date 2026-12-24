@@ -90,8 +90,8 @@
     "ab": "I",
     "diff": {
      "an": true,
-     "basis": "mit je einem Zeichen für jeden Strauch",
-     "erw": "mit allen drei Zeichen und den passenden Tieren"
+     "basis": "mit einem passenden Zeichen am eigenen Strauch",
+     "erw": "mit allen passenden Zeichen und einem Tier samt Begründung"
     }
    }
   ],
@@ -268,8 +268,8 @@
     "tz": [
      4
     ],
-    "lehrer": "Legt drei Fries-Bahnen mit je vier gezeichneten Sträuchern aus, je vier Paare arbeiten an einer.\nGibt jedem Paar Zeichenkärtchen und sagt: „Klebt an jeden Strauch, was er gibt.“",
-    "kinder": "Kleben Futter, Nest und Versteck an die Sträucher.\nZeichnen ein Tier dazu.",
+    "lehrer": "Legt drei Fries-Bahnen mit je vier gezeichneten Sträuchern aus, an jeder Bahn arbeiten vier Paare, jedes Paar an einem Strauch.\nGibt jedem Paar die Zeichenkärtchen: „Klebt an euren Strauch, was er gibt.“",
+    "kinder": "Kleben an ihren Strauch die passenden Zeichen.\nMalen ein Tier dazu, das diesen Strauch braucht.",
     "medien": [
      {
       "typ": "frei",
@@ -284,21 +284,21 @@
     "kommentar": "Der Fries sichert, was im Spiel gesprochen wurde, und bleibt in der Klasse hängen.",
     "auftrag": [
      "6 Minuten",
-     "Klebt die Zeichen an die Sträucher und malt ein Tier dazu.",
+     "Klebt die passenden Zeichen an euren Strauch und malt ein Tier dazu.",
      "Zu zweit",
-     "Strauchkarten am Fries",
-     "Fertig, wenn jeder Strauch ein Zeichen hat.",
+     "Strauchkarte am Fries",
+     "Fertig, wenn euer Strauch ein Zeichen und ein Tier hat.",
      "Vergleich mit dem Paar daneben",
      "Heckenfries"
     ],
     "teile": [
      {
       "n": "Basis",
-      "t": "Je Strauch ein Zeichen kleben."
+      "t": "Klebt ein passendes Zeichen an den eigenen Strauch und malt ein Tier dazu."
      },
      {
       "n": "Erweitert",
-      "t": "Alle drei Zeichen je Strauch kleben und ein passendes Tier dazumalen."
+      "t": "Klebt alle Zeichen, die zum Strauch passen, und sagt dem Nachbarpaar, warum beim Holunder nur eines klebt oder beim Weißdorn drei."
      }
     ]
    },
@@ -328,8 +328,8 @@
     "kommentar": "Der Dank aus Tiersicht fasst Angebot und Nutzen in einem Satz zusammen."
    }
   ],
-  "material": "Decke, trockenes Laub in einer Schale, 3 Haselnüsse, Nussknacker\n3 Fries-Bahnen: je 1,50 m Packpapier mit vier großen Strauchumrissen (Hasel, Hunds-Rose, Weißdorn, Schwarzer Holunder) und Namen\nKlebestifte, Buntstifte, Platz zum Stehen für 24 Kinder",
-  "notizen": "Didaktischer Schwerpunkt\n– Kern: Eine Hecke aus verschiedenen heimischen Sträuchern gibt Tieren Futter, Nistplatz und Versteck.\n– Kein Totholz und kein Zählen: Es geht um das Zusammenleben in der Hecke.\nDifferenzierung\n– Basis: kurzer Satz, Zeichen zeigen, ein Zeichen je Strauch.\n– Erweitert: eigener Satz, Begründung zur Vielfalt, alle Zeichen.\nSicherheit\n– Holunderbeeren sind roh giftig: nur ansehen, nie probieren. Auch andere Beeren an Hecken werden nicht gegessen.\n– Im Spiel nicht stoßen, die Zweige sind die eigenen Arme.\nWer früher fertig ist\n– Malt ein Nest in den Strauch, der die dichtesten Zweige hat.\nWenn die Zeit knapp wird\n– Das Heckenspiel ohne Rollentausch, dafür bekommen die Sträucher am Fries die erste Wahl.\nFür Rückfragen\n– Ein schonender Pflegeschnitt ist gesetzlich ganzjährig erlaubt. Im Spiel geht es um das kurze Abschneiden, auf das man zur Brutzeit verzichtet.",
+  "material": "Decke, trockenes Laub in einer Schale, 3 Haselnüsse, Nussknacker\n3 Fries-Bahnen (Packpapier, je 1,50 m) mit vier Strauchumrissen und Namen: Hasel, Hunds-Rose, Weißdorn, Schwarzer Holunder\nKlebestifte, Buntstifte, Platz zum Stehen für 24 Kinder",
+  "notizen": "Plan B\n– Regen: Das Heckenspiel in der Turnhalle oder im freigeräumten Klassenraum.\n– Zeit knapp: Heckenspiel ohne Rollentausch.\n– Früher fertig: Ein Nest in den Strauch am Fries malen.\nErwartete Ergebnisse\n– Hasel: Futter, Nest, Versteck. Hunds-Rose und Weißdorn: Futter, Nest, Versteck. Holunder: Futter.\n– Satz: „Die Hecke bleibt stehen, weil Vögel brüten.“\nSicherheit\n– Holunderbeeren sind roh giftig. Keine Beeren von Hecken essen.\n– Im Spiel nicht stoßen, die Zweige sind die eigenen Arme.\nFür Rückfragen\n– Ein schonender Pflegeschnitt ist ganzjährig erlaubt. Im Spiel geht es um das starke Abschneiden, auf das man zur Brutzeit verzichtet.",
   "sachanalyse": "Die Hecke als Wohnung\n– Das dichte Außenkleid der Hecke ist ein idealer Nistplatz für Vögel [[lkb 84]]\n– Viele Gehölze sind Bienenweide oder tragen Früchte für Vögel und Kleinsäuger [[lkb 84]]\n– Viele Insekten profitieren von der Hecke und sind selbst Nahrung für andere Tiere [[lkb 84]]\n– Hecken aus einheimischen Gehölzen sind wichtige Garanten für die Artenvielfalt [[lkb 84]]\nVier heimische Sträucher\n– Hasel: Die Nüsse sind vielseitig verwendbar, am Strauch leben zum Beispiel 33 Säugetierarten [[lkb 86–87]]\n– Hunds-Rose: hat Stacheln, ist Bienenweide und trägt Hagebutten [[lkb 86–87]]\n– Weißdorn: hat spitze Dornen, von ihm leben besonders viele Insektenarten [[lkb 86–87]]\n– Schwarzer Holunder: Von ihm leben die meisten Vogelarten, die Früchte sind roh giftig [[lkb 86–87]]\nPflege\n– Um brütende Vögel zu schonen, verzichtet man vom 1. März bis zum 30. September auf den Heckenschnitt [[lkb 84]]",
   "lernvoraussetzungen": "Die Kinder lesen kurze Sätze. Sie kennen Vögel, Igel und Maus und haben schon im Rollenspiel mitgemacht.",
   "lv": {
@@ -388,16 +388,20 @@
   },
   "vorher": [
    {
-    "t": "Fries zeichnen und beschriften, Karten drucken und schneiden",
-    "tage": 1
+    "t": "Nussallergien erfragen. Bei Allergie keine Nüsse mitbringen, nur das Bild zeigen",
+    "tage": 14
+   },
+   {
+    "t": "Platz im Freien oder in der Turnhalle klären",
+    "tage": 3
    },
    {
     "t": "Trockenes Laub sammeln, Haselnüsse besorgen",
     "tage": 2
    },
    {
-    "t": "Platz im Freien oder in der Turnhalle klären",
-    "tage": 3
+    "t": "3 Fries-Bahnen zeichnen und beschriften, Karten drucken und schneiden",
+    "tage": 1
    }
   ],
   "karten": [
@@ -411,7 +415,7 @@
     "id": "k2",
     "name": "Strauchkarten",
     "art": "karten",
-    "gr": "mittel",
+    "gr": "gross",
     "stufe": "",
     "saetze": 1,
     "liste": [
@@ -423,15 +427,15 @@
      {
       "v": "Ich bin die Hunds-Rose. Ich habe Blüten für Bienen und Hagebutten. Meine Stacheln schützen Nest und Versteck.",
       "r": "",
-      "bild": ""
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 80' fill='none' stroke='#1d2433' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'><circle cx='50' cy='40' r='8'/><ellipse cx='50' cy='18' rx='13' ry='15' transform='rotate(0 50 40)'/><ellipse cx='50' cy='18' rx='13' ry='15' transform='rotate(72 50 40)'/><ellipse cx='50' cy='18' rx='13' ry='15' transform='rotate(144 50 40)'/><ellipse cx='50' cy='18' rx='13' ry='15' transform='rotate(216 50 40)'/><ellipse cx='50' cy='18' rx='13' ry='15' transform='rotate(288 50 40)'/></svg>"
      },
      {
-      "v": "Ich bin der Weißdorn. Viele Insekten leben an mir. Meine Dornen schützen Nest und Versteck.",
+      "v": "Ich bin der Weißdorn. Ich habe Blüten. Viele Insekten leben an mir. Meine Dornen schützen Nest und Versteck.",
       "r": "",
-      "bild": ""
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 80' fill='none' stroke='#1d2433' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'><path d='M10 66C36 56 62 34 90 14'/><path d='M30 56L22 38M46 46L58 62M62 36L52 18M76 25L90 38'/><circle cx='20' cy='60' r='3'/></svg>"
      },
      {
-      "v": "Ich bin der Schwarze Holunder. Viele Vögel fressen meine Beeren. Roh sind sie für Menschen giftig.",
+      "v": "Ich bin der Schwarze Holunder. Ich habe Blüten und Beeren für viele Vögel. Roh sind sie für Menschen giftig.",
       "r": "",
       "bild": "bilder/sachunterricht/wald/holunderbeere.webp"
      }
@@ -473,7 +477,7 @@
     "art": "karten",
     "gr": "klein",
     "stufe": "",
-    "saetze": 16,
+    "saetze": 12,
     "liste": [
      {
       "v": "Futter",
@@ -497,6 +501,12 @@
     "name": "Text zum Heckenschnitt",
     "art": "text",
     "text": "Ein Nachbar nimmt die Schere. Er sagt: „Im Mai schneide ich die Hecke kurz.“\nZwei Sträucher setzen sich.\nTiere, sucht noch einmal. Was findet ihr jetzt nicht mehr?\nRegel: Vom 1. März bis zum 30. September schneiden wir die Hecke nicht ab."
+   },
+   {
+    "id": "k6",
+    "name": "Zwei Hecken zum Vergleichen",
+    "art": "text",
+    "text": "Ein Nachbar pflanzt eine neue Hecke: nur Hasel, immer wieder Hasel.\nTiere, was findet ihr hier? Wem fehlt etwas?\nDann steht wieder die bunte Hecke aus vier Sträuchern. Was ist jetzt anders?"
    }
   ],
   "ziele": [
@@ -504,7 +514,57 @@
    "Die Schülerinnen und Schüler können im Heckenspiel in der eigenen Rolle einen Wunsch oder ein Angebot äußern.",
    "Die Schülerinnen und Schüler können nach dem Heckenschnitt im Spiel in einem Satz mit „weil“ erklären, warum die Hecke zur Brutzeit stehen bleibt.",
    "Die Schülerinnen und Schüler können am Heckenfries sorgsam zu zweit die Zeichen zu den Sträuchern kleben."
-  ]
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Nur Hasel oder bunt gemischt?",
+   "min": 6,
+   "soz": [
+    "kl"
+   ],
+   "ort": "draußen",
+   "methoden": [
+    "Rollenspiel",
+    "Unterrichtsgespräch"
+   ],
+   "tz": [
+    1,
+    2
+   ],
+   "lehrer": "Lässt nur die Hasel-Gruppe stehen, die anderen Sträucher stellen sich als Hasel dazu und bieten nur an, was die Hasel hat.\nStartet: „Tiere, sucht, was ihr braucht.“\nStellt danach die bunte Hecke wieder auf und fragt: „Welche Hecke würdet ihr pflanzen? Warum?“",
+   "kinder": "Die Tiere fragen nach Futter, Nest und Versteck. Die Biene findet keine Blüten.\nSagen zum Beispiel: „Bei vier verschiedenen Sträuchern findet jedes Tier etwas.“",
+   "medien": [
+    {
+     "typ": "karten",
+     "ref": "k2",
+     "name": "Strauchkarten"
+    },
+    {
+     "typ": "karten",
+     "ref": "k3",
+     "name": "Tierkarten"
+    },
+    {
+     "typ": "karten",
+     "ref": "k6",
+     "name": "Zwei Hecken"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn der Fries früh fertig ist. Der Vergleich zeigt im Spiel, was die Mischung bewirkt, und ist eine Vorstufe zum Begründen der Vielfalt."
+  },
+  "dida": {
+   "exemplar": "Die Hecke steht für einen Lebensraum, in dem viele Ansprüche nebeneinander erfüllt werden. An vier heimischen Sträuchern wird deutlich, dass Vielfalt im Angebot Vielfalt an Tieren ermöglicht.",
+   "gegenwart": "Zweitklässler hören Spatzen im Gebüsch am Schulzaun und sehen, wie Hecken gestutzt werden. Dass im Gebüsch gewohnt wird, ist ihnen beim Vorbeigehen selten bewusst.",
+   "zukunft": "Aus dem Spiel von Angebot und Bedarf wachsen später Nahrungsbeziehungen und die Pflege nach Jahreszeit. Die Regel zum Heckenschnitt begegnet ihnen als Gartenkinder und Nachbarn wieder.",
+   "struktur": "Tiere brauchen Futter, Nistplatz und Versteck. Sträucher bieten davon Verschiedenes, deshalb ergänzen sie sich. Fällt die Hecke zur Brutzeit weg, verlieren Tiere alle drei Angebote zugleich.",
+   "zugang": "Geräusche hinter einer Decke machen Tiere vorstellbar, bevor sie gezeigt werden. Die Frage, wo alles zugleich passieren kann, führt zur Hecke.",
+   "bildung": "Die Kinder erfahren, dass Lebewesen aufeinander angewiesen sind und dass der Zeitpunkt menschlicher Arbeit über Schutz oder Schaden entscheidet. Sie erleben, dass sie dabei mitreden können.",
+   "reduktion": "Vier Sträucher und vier Tiere reichen. Nahrungsketten, Gesetzeswortlaut und viele weitere Arten bleiben weg. Dass im Spiel die ganze Hecke zur Brutzeit stehen bleibt, vereinfacht: Schonende Pflegeschnitte sind erlaubt.",
+   "lernaufgabe": "„Spielt eine Hecke, in der jedes Tier findet, was es braucht, und probiert aus, was ein Schnitt im Mai ändert.“ Die Kinder müssen Bedarf und Angebot selbst aussprechen und am eigenen Verlust die Regel begründen.",
+   "methodik": "Jedes Kind ist einmal Strauch und einmal Tier und erlebt beide Seiten. Der Schnitt wird gespielt statt erklärt, weil sichtbare Lücken die Frage nach dem Warum auslösen. Ein Bild von einer Hecke ließe keine Lücke spüren.",
+   "diff": "Alle sprechen in einer Rolle und kleben am Fries. Basis nutzt den Satz auf der Karte und ein Zeichen. Erweitert spricht frei, erklärt Vielfalt und klebt alle passenden Zeichen. Die Lehrkraft entscheidet beim Üben der Karten, wer frei sprechen kann.",
+   "schwierig": "Kinder spielen Raufen statt Suchen: Zweige bleiben an ihrem Platz, Tiere gehen langsam. Kinder meinen, die Hecke wachse wieder, also sei Schneiden egal: Die Frage nach dem Nest jetzt lenkt auf die Brutzeit. Ein Kind will die Beeren probieren: die Regel klar wiederholen.",
+   "momente": "Im Spiel zeigt sich, ob Tiere gezielt den passenden Strauch ansprechen. Beim Schnitt wird hörbar, wer den Verlust mit Futter, Nest oder Versteck benennt. Am Fries sieht man, ob die Zeichen zum jeweiligen Strauch passen."
+  }
  },
  "blaetter": []
 }

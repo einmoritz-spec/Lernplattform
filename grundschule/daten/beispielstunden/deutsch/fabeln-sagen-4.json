@@ -451,7 +451,7 @@
      1,
      4
     ],
-    "lehrer": "Liest eine Bonuskarte vor und fragt: „Hättet ihr das vorhersagen können? Wie?“\nZeigt das Bild vom Fuchs: „Sind echte Füchse auch immer schlau?“\nFragt: „Und wenn in einer Fabel der Fuchs einmal dumm ist, was wäre dann?“\nLässt jedes Kind reihum sagen: „Mein Lieblingstier ist …, es ist …“\nSagt: „In Fabeln bleibt die Eigenschaft gleich, darum könnt ihr raten. Menschen können sich ändern.“",
+    "lehrer": "Liest eine Bonuskarte vor und fragt: „Hättet ihr das vorhersagen können? Wie?“\nZeigt das Bild vom Fuchs: „Sind echte Füchse auch immer schlau?“\nFragt: „Und wenn in einer Fabel der Fuchs einmal dumm ist, was wäre dann?“\nLässt jedes Kind reihum sagen: „Mein Lieblingstier ist …, es ist …“\nSagt: „In vielen Fabeln hat ein Tier immer dieselbe Eigenschaft, darum konntet ihr raten. Menschen können sich ändern.“",
     "kinder": "Erklären: „Weil wir wissen, wie der Fuchs ist.“\nUnterscheiden: „Im Wald weiß man das nicht, das ist nur in Geschichten so.“\nÜberlegen: „Dann wäre es eine Überraschung.“\nSagen ihren Satz im Blitzlicht oder geben weiter.",
     "medien": [
      {
@@ -575,7 +575,7 @@
     "art": "karten",
     "gr": "klein",
     "stufe": "basis",
-    "saetze": 3,
+    "saetze": 6,
     "liste": [
      {
       "v": "schlau"
@@ -617,7 +617,7 @@
     "art": "karten",
     "gr": "mittel",
     "stufe": "",
-    "saetze": 2,
+    "saetze": 6,
     "liste": [
      {
       "v": "Ein Apfel hängt sehr hoch.",

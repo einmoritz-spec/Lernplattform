@@ -15,7 +15,7 @@
    "leitidee": "Zahl und Operation",
    "quelle": {
     "id": "th26-m-3",
-    "t": "die schriftlichen Verfahren der Addition (mit bis zu drei Summanden), Subtraktion (mit bis zu zwei Subtrahenden), Multiplikation (mit mehrstelligen Faktoren)"
+    "t": "die schriftlichen Verfahren der Addition (mit bis zu drei Summanden), Subtraktion (mit bis zu zwei Subtrahenden), Multiplikation (mit mehrstelligen Faktoren) und Division (durch einstellige und wichtige zweistellige Divisoren) verständig ausführen und geläufig rechnen"
    }
   },
   "amk": [
@@ -153,19 +153,20 @@
     "tz": [
      1
     ],
-    "lehrer": "Zeigt das Bild einer Aula mit Stuhlreihen und schreibt: 23 Reihen mit je 14 Stühlen.\nFragt: „Wie viele Stühle sind das? Schätzt und überschlagt zuerst.“\nLässt einen Rechenweg nennen, den die Kinder schon kennen.\nSchreibt die Forscherfrage an: Wo steckt das Malkreuz in der Rechnung untereinander?",
-    "kinder": "Überschlagen zu zweit, zum Beispiel „20 mal 14 sind 280“.\nSchlagen das Malkreuz vor und erklären, wie man die Zahlen zerlegt.",
+    "lehrer": "Zeigt das Plakat mit den Stuhlreihen der Aula und schreibt: 23 Reihen mit je 14 Stühlen.\nFragt: „Wie viele Stühle sind das? Überschlagt zuerst.“\nLässt einen bekannten Rechenweg nennen.\nSchreibt die Forscherfrage an: „Wo steckt das Malkreuz in der Rechnung untereinander?“",
+    "kinder": "Überschlagen zu zweit, zum Beispiel: „20 mal 14 sind 280. Es sind mehr, weil wir 3 Reihen weggelassen haben.“\nSchlagen das Malkreuz vor: „23 zerlegen in 20 und 3, 14 in 10 und 4.“",
     "medien": [
      {
       "typ": "frei",
-      "name": "Bild oder Skizze: 23 Reihen mit je 14 Stühlen"
+      "name": "Plakat mit 23 Reihen zu 14 Stühlen"
      },
      {
-      "typ": "frei",
-      "name": "Tafel mit Forscherfrage"
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Tafelbild Einstieg"
      }
     ],
-    "kommentar": "Die Stuhlreihen geben der Aufgabe eine Vorstellung, der Überschlag eine Kontrolle. Die Kinder starten mit dem Malkreuz, das sie verständig beherrschen sollten [[pkbmsk8a 153]]."
+    "kommentar": "Der Überschlag steht vor jeder Rechnung und bleibt an der Tafel. Er ist später das Werkzeug, mit dem die Kinder die Fehlerrechnung entlarven."
    },
    {
     "phase": "Erarbeitung",
@@ -182,8 +183,8 @@
      1,
      2
     ],
-    "lehrer": "Teilt das Forscherblatt aus: „Füllt das Malkreuz für 23 mal 14. Rechnet dann die beiden Zeilen zusammen.“\nGeht herum und fragt: „Welche Aufgabe steckt in diesem Feld? Was bedeutet die 200?“\nZeigt an der Tafel zum ersten Mal die Rechnung untereinander, spricht jeden Schritt laut: „Ich fange mit der 1 an, das ist ein Zehner.“",
-    "kinder": "Füllen die vier Felder: 200, 30, 80, 12.\nRechnen die Zeilen: 230 und 92, zusammen 322.\nVergleichen mit dem Überschlag.\nSehen die Rechnung an der Tafel und suchen bekannte Zahlen darin.",
+    "lehrer": "Teilt das Forscherblatt aus: „Füllt das Malkreuz für 23 mal 14. Rechnet die Zeilen und dann das Ergebnis.“\nGeht herum und fragt: „Welche Aufgabe steckt in diesem Feld? Was bedeutet die 200?“\nRuft nach 15 Minuten zusammen und lässt Ergebnis und Überschlag vergleichen.\nSchreibt dann die Rechnung untereinander vollständig neben das Malkreuz: „So schreiben Erwachsene das auf. Welche Zahlen kennt ihr wieder?“",
+    "kinder": "Füllen die vier Felder: 200, 30, 80, 12.\nRechnen die Zeilen: 230 und 92, zusammen 322.\nVergleichen: „322 liegt über 280, das passt.“\nSuchen in der neuen Rechnung bekannte Zahlen und vermuten: „Die 92 ist die untere Zeile.“",
     "medien": [
      {
       "typ": "blatt",
@@ -197,9 +198,14 @@
       "typ": "werkz",
       "ref": "timer",
       "name": "Timer"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Tafelbild Malkreuz und Rechnung"
      }
     ],
-    "kommentar": "Das Malkreuz zeigt jede der vier Teilaufgaben als Zahl. So hat die Ziffernrechnung später eine Grundlage, die die Kinder schon verstehen [[pkbsr 5]].",
+    "kommentar": "Alle vier Teilaufgaben stehen als ganze Zahlen da, bevor die kurze Schreibweise erscheint. So können die Kinder in der fremden Rechnung nach etwas suchen, das sie selbst ausgerechnet haben.",
     "auftrag": [
      "15 Minuten",
      "Rechnet 23 mal 14 im Malkreuz.",
@@ -226,8 +232,8 @@
      2,
      3
     ],
-    "lehrer": "Schreibt 23 mal 14 untereinander und lässt die Kinder die Schritte mitsprechen.\nStellt den Forscherauftrag: „Färbt gleiche Teilergebnisse im Malkreuz und in der Rechnung.“\nFragt: „Wo ist die 200 und die 30? Warum steht 23 eine Stelle weiter links?“\nHält fest: Die 1 steht für einen Zehner, darum gehört ihr Ergebnis in die Zehnerstelle.",
-    "kinder": "Rechnen selbst: 23 mal 1 und 23 mal 4, dann addieren.\nMarkieren: 230 ist die Zehnerzeile (200 und 30), 92 die Einerzeile (80 und 12).\nErklären mit den Satzanfängen, warum die Null nicht geschrieben werden muss.",
+    "lehrer": "Stellt sich neben Malkreuz und Rechnung an die Tafel und spricht mit den Kindern jede Zeile: „Die 1 ist ein Zehner. 23 mal 1.“\nStellt den Forscherauftrag: „Färbt Gleiches in Malkreuz und Rechnung gleich.“\nFragt: „Wo sind die 200 und die 30? Warum steht die 23 eine Stelle weiter links?“\nHält fest: „23 Zehner sind 230. Die Null denken wir uns.“",
+    "kinder": "Rechnen selbst untereinander: 23 mal 1, dann 23 mal 4 mit gemerktem Übertrag, dann addieren.\nMarkieren: 230 ist die Zehnerzeile (200 und 30), 92 die Einerzeile (80 und 12).\nErklären mit dem Satzanfang: „230 steht weiter links, weil …“",
     "medien": [
      {
       "typ": "blatt",
@@ -238,7 +244,7 @@
       "name": "Tafel mit farbigen Kreiden"
      }
     ],
-    "kommentar": "Gleiche Farben machen die Verbindung sichtbar [[pkbmsk8a 153]]. Die Fragen nach den weggelassenen Nullen und dem Versetzen treffen den Kern des Verfahrens [[pkbmsk8a 153]].",
+    "kommentar": "Zwei Farben für zwei Zeilen reichen, um vier Felder auf zwei Teilergebnisse abzubilden. Der Satzanfang zwingt dazu, das Wort Zehner zu benutzen.",
     "auftrag": [
      "10 Minuten",
      "Rechne untereinander und färbe Gleiches gleich.",
@@ -260,10 +266,10 @@
      "Bewegungspause"
     ],
     "tz": [],
-    "lehrer": "Ruft Zehner und Einer: „Zehner stehen auf, Einer hocken!“",
-    "kinder": "Stehen bei einem Zehner und hocken bei einem Einer.",
+    "lehrer": "Ruft Zahlen mit Stellenwert: „3 Zehner! 4 Einer!“\nZum Schluss: „23 Zehner!“",
+    "kinder": "Stehen bei Zehnern auf und strecken sich je Zehner einmal, hocken bei Einern und klopfen je Einer einmal auf den Boden.\nRufen bei „23 Zehner“ die Zahl 230.",
     "medien": [],
-    "kommentar": "Die Bewegung wiederholt den Unterschied zwischen Zehner und Einer, der für das Versetzen entscheidend ist."
+    "kommentar": "Der Schluss mit 23 Zehnern wiederholt genau den Gedanken, warum die erste Zeile für 230 steht."
    },
    {
     "phase": "Übung",
@@ -281,8 +287,8 @@
      4,
      5
     ],
-    "lehrer": "Stellt die drei Sternstufen vor: „Beginnt dort, wo ihr sicher seid.“\nLässt unsichere Kinder zuerst im Malkreuz rechnen und dann untereinander.\nFragt: „Welche Stelle gehört zu diesem Teilergebnis?“\nSpricht Kinder, die Überträge vergessen, auf die Finger-Merkhilfe an.",
-    "kinder": "Wählen eine Sternstufe und überschlagen zuerst.\nRechnen untereinander und merken sich Überträge mit den Fingern.\nKontrollieren mit dem Malkreuz oder dem Überschlag und vergleichen zu zweit.",
+    "lehrer": "Stellt die Sternstufen vor: „Beginnt dort, wo ihr sicher seid. Erst überschlagen, dann rechnen.“\nRuft Kinder, die zögern, zu einer kurzen Runde an die Tafel.\nFragt beim Herumgehen: „Zu welcher Stelle gehört diese Ziffer?“",
+    "kinder": "Wählen eine Sternstufe, überschlagen und rechnen untereinander.\nMerken sich Überträge mit den Fingern.\nPrüfen mit Überschlag oder Malkreuz und vergleichen zu zweit.",
     "medien": [
      {
       "typ": "blatt",
@@ -297,9 +303,14 @@
       "typ": "werkz",
       "ref": "laut",
       "name": "Lautstärke"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Ziffernkarten"
      }
     ],
-    "kommentar": "Der Aufbau ohne Übertrag, mit Übertrag und mit Null folgt der Abfolge für das Üben [[pkbmsk8a 154]]. Der Übertrag wird mit den Fingern gemerkt, statt ihn zu notieren, weil Notizen zu Fehlern führen können [[pkbmsk8a 153]].",
+    "kommentar": "Die erste Stufe kommt ohne Übertrag aus, sodass nur die neue Notation geübt wird. Überträge und Nullen folgen erst danach.",
     "auftrag": [
      "18 Minuten",
      "Überschlage, rechne untereinander und prüfe.",
@@ -308,6 +319,16 @@
      "Fertig, wenn eine Sternstufe vollständig und geprüft ist.",
      "Vergleiche mit Malkreuz und Überschlag.",
      "Übungsblatt „Untereinander mit Sternen“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Aufgabe 1 (ein Stern). Jede Aufgabe zuerst im Malkreuz am Rand, dann untereinander. Wer zwei sicher hat, versucht 46 · 23 aus Aufgabe 2."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Aufgaben 2 und 3, Kontrolle mit dem Überschlag. Danach Aufgabe 4 mit den Ziffernkarten 1 bis 4."
+     }
     ]
    },
    {
@@ -325,15 +346,20 @@
      3,
      5
     ],
-    "lehrer": "Schreibt eine Rechnung an, bei der 23 und 92 direkt untereinander stehen und 115 als Ergebnis.\nFragt nach einer Denkpause: „Kann das stimmen? Prüft mit dem Überschlag.“\nLässt erklären, was verrutscht ist, und die Rechnung richtig schreiben.",
+    "lehrer": "Schreibt die Fehlerrechnung an: 23 und 92 stehen direkt untereinander, darunter 115.\nFragt nach einer stillen Minute: „Kann das stimmen? Prüft mit unserem Überschlag.“\nLässt ein Kind erklären, was verrutscht ist, und die Rechnung richtig schreiben.",
     "kinder": "Überschlagen: „20 mal 14 sind 280, 115 ist viel zu klein.“\nEntdecken: Die 23 gehört zum Zehner und muss eine Stelle weiter links stehen.\nRechnen richtig: 322.",
     "medien": [
      {
       "typ": "frei",
       "name": "Tafel mit der Fehlerrechnung zu 23 mal 14"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Fehlerrechnung"
      }
     ],
-    "kommentar": "Nicht stellengerecht notierte Teilergebnisse sind ein typischer Fehler [[pkbmsk8a 155]]. Der Überschlag deckt ihn auf, ohne alles neu zu rechnen."
+    "kommentar": "Der Fehler wird an fremden Zahlen besprochen, niemand steht mit seinem eigenen bloß. Alle müssen mit Überschlag und Stellenwert argumentieren, nicht nur nachrechnen."
    },
    {
     "phase": "Reflexion",
@@ -351,20 +377,25 @@
      3,
      4
     ],
-    "lehrer": "Gibt jedem Kind einen Zettel: „Rechne 12 mal 13 untereinander und schreibe einen Satz: Warum steht das erste Ergebnis weiter links?“\nFragt zum Schluss: „Wann würdet ihr lieber das Malkreuz nehmen?“",
-    "kinder": "Rechnen 156 und schreiben ihren Satz.\nNennen Aufgaben, bei denen das Malkreuz oder der Kopf schneller ist.",
+    "lehrer": "Gibt jedem Kind einen Zettel: „Rechne 12 mal 13 untereinander. Schreibe einen Satz: Warum steht das erste Ergebnis weiter links?“\nFragt zum Schluss und zeigt auf die Forscherfrage: „Wo steckt das Malkreuz? Wann nehmt ihr lieber das Malkreuz oder den Kopf?“",
+    "kinder": "Rechnen 12 und 36, Ergebnis 156, und schreiben ihren Satz.\nAntworten: „Jede Zeile ist eine Zeile vom Malkreuz.“\nNennen Aufgaben, die im Kopf schneller gehen, zum Beispiel 20 mal 30.",
     "medien": [
      {
       "typ": "frei",
       "name": "Exit-Ticket: kleiner Zettel je Kind"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Lösungen"
      }
     ],
-    "kommentar": "Das Ticket zeigt, wer das Versetzen verstanden hat. Die Frage nach dem besten Weg erinnert daran, dass das Verfahren nur eine Rechenmethode unter mehreren ist [[pkbhsm 1]]."
+    "kommentar": "Der Zettel trennt Rechnen und Begründen und zeigt, wem nur die Regel und wem der Grund klar ist. Danach plant die Lehrkraft die nächste Übungsstunde."
    }
   ],
-  "material": "Je Kind: Forscherblatt, Übungsblatt mit Sternstufen, zwei Farbstifte, kleiner Zettel für das Exit-Ticket\nFür die Tafel: Bild oder Skizze der Stuhlreihen, farbige Kreiden, Fehlerrechnung zu 23 mal 14, für schnelle Kinder Ziffernkarten 1 bis 4",
-  "notizen": "Didaktischer Schwerpunkt\n– Eine Einsicht: Die schriftliche Rechnung enthält dieselben Teilprodukte wie das Malkreuz, nur stellengerecht und kürzer notiert.\n– Die Kinder rechnen erst im Malkreuz und vergleichen dann, die Regel wird nicht vorweg erklärt.\n\nDifferenzierung\n– Basis: Ein-Stern-Aufgaben ohne Übertrag, zuerst Malkreuz, dann untereinander.\n– Erweitert: Nullen im Faktor, dreistellige erste Faktoren, Ziffernkarten-Aufgabe zum größten Produkt.\n– Sprache: Wortspeicher mit Faktor, Teilergebnis, Zehnerstelle, Einerstelle.\n\nWenn die Zeit knapp wird\n– Die Bewegungspause bleibt, die Ziffernkarten-Aufgabe wird Zusatz für zu Hause.\n– Die Reflexion mit Exit-Ticket bleibt.",
-  "sachanalyse": "Das Verfahren\n– Die Faktoren stehen nebeneinander, jede Ziffer des zweiten Faktors wird mit jeder Ziffer des ersten multipliziert [[pkbsr 5]]\n– Begonnen wird mit dem größten Stellenwert des zweiten Faktors, die Teilprodukte stehen stellengerecht darunter [[pkbsr 5]]\n– Gerechnet wird nur im kleinen Einmaleins [[pkbsr 5]]\nMalkreuz und schriftliche Rechnung\n– Beim halbschriftlichen Rechnen stehen die Teilaufgaben als ganze Zahlen im Malkreuz, schriftlich wird ziffernweise notiert [[pkbsr 5]]\n– Beim Vergleich klären sich Fragen wie: Warum kann man die Nullen weglassen, und warum schreibt man die Produkte versetzt? [[pkbmsk8a 153]]\n– Beide Rechnungen nebeneinander mit gleichen Farben für gleiche Teilprodukte zeigen die Verbindung [[pkbmsk8a 153]]\nBesonderheiten und Üben\n– Die Multiplikation ist komplexer als Plus und Minus, weil die Verrechnung der Stellenwerte nicht sichtbar bleibt [[pkbmsk8a 153]]\n– Zur Kontrolle rechnet man dieselbe Aufgabe mit Malkreuz und schriftlich [[pkbmsk8a 153]]\n– Geübt wird erst ohne, dann mit Übertrag, dann mit Null im Faktor [[pkbmsk8a 154]]\nTypische Fehler\n– Stellenwerte werden beim Notieren der Teilergebnisse vertauscht [[pkbmsk8a 155]]\n– Überträge werden vergessen oder nicht verrechnet [[pkbmsk8a 156]]",
+  "material": "1 Plakat mit 23 Reihen zu 14 Stühlen\nJe Kind: Forscherblatt, Übungsblatt, zwei Farbstifte, 1 kleiner Zettel\nTafel mit farbiger Kreide, Timer",
+  "notizen": "Plan B\n– Zu wenig Zeit: Die Ziffernkarten-Aufgabe entfällt. Fehlerrechnung und Zettel bleiben.\n– Das Malkreuz mit Zehnerzahlen stockt: 23 · 14 gemeinsam an der Tafel füllen und die Farben gleich mitsetzen.\nErwartete Ergebnisse\n– Malkreuz 200, 30, 80, 12, Zeilen 230 und 92, Ergebnis 322. Alle weiteren auf der Karte Lösungen.\nOrganisation\n– Malkreuz und Rechnung bleiben die ganze Stunde an der Tafel stehen.\n– Die Schreibweise mit den Zehnern zuerst mit dem Kollegium abgleichen. Beginnt die Schule mit den Einern, die Zeilen in dieser Reihenfolge schreiben.",
+  "sachanalyse": "Das Verfahren\n– Die Faktoren stehen nebeneinander, jede Ziffer des zweiten Faktors wird mit jeder Ziffer des ersten multipliziert [[pkbsr 5]]\n– Begonnen wird mit dem größten Stellenwert des zweiten Faktors, die Teilprodukte stehen stellengerecht darunter [[pkbsr 5]]\n– Gerechnet wird nur im kleinen Einmaleins [[pkbsr 5]]\nMalkreuz und schriftliche Rechnung\n– Beim halbschriftlichen Rechnen stehen die Teilaufgaben als ganze Zahlen im Malkreuz, schriftlich wird ziffernweise notiert [[pkbsr 5]]\n– Beim Vergleich lassen sich Fragen besprechen wie: Warum kann man die Nullen weglassen, und warum schreibt man die Produkte versetzt? [[pkbmsk8a 153]]\n– Beide Rechnungen nebeneinander mit gleichen Farben für gleiche Teilprodukte zeigen die Verbindung [[pkbmsk8a 153]]\nBesonderheiten und Üben\n– Die Multiplikation ist komplexer als Plus und Minus, weil die Verrechnung der Stellenwerte nicht sichtbar bleibt [[pkbmsk8a 153]]\n– Zur Kontrolle rechnet man dieselbe Aufgabe mit Malkreuz und schriftlich [[pkbmsk8a 153]]\n– Geübt wird erst ohne, dann mit Übertrag, dann mit Null im Faktor [[pkbmsk8a 154]]\nTypische Fehler\n– Stellenwerte werden beim Notieren der Teilergebnisse vertauscht [[pkbmsk8a 155]]\n– Überträge werden vergessen oder nicht verrechnet [[pkbmsk8a 156]]",
   "lernvoraussetzungen": "Die Kinder beherrschen das kleine Einmaleins, das Multiplizieren mit Zehnerzahlen, das halbschriftliche Malkreuz und die schriftliche Addition.",
   "lv": {
    "vw": [
@@ -452,7 +483,113 @@
    "Der Schüler kann am Beispiel 23 mal 14 mit den Wörtern Zehner und Stellenwert begründen, warum das erste Teilergebnis eine Stelle weiter links steht.",
    "Der Schüler kann mit der Schrittfolge an der Tafel stellengerecht Malaufgaben mit zweistelligem zweiten Faktor schriftlich rechnen.",
    "Der Schüler kann mit Überschlag und Malkreuz selbstständig das eigene Ergebnis prüfen."
-  ]
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Vertauschte Faktoren",
+   "min": 7,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Aufgaben bearbeiten",
+    "Think-Pair-Share"
+   ],
+   "tz": [
+    2,
+    3
+   ],
+   "lehrer": "Schreibt an: 31 · 12 und 12 · 31.\nSagt: „Ein Kind rechnet die eine, eines die andere Aufgabe untereinander. Vergleicht dann eure Teilergebnisse.“\nFragt: „Warum kommt dasselbe heraus, obwohl die Zeilen ganz anders aussehen?“",
+   "kinder": "Rechnen 31 und 62 sowie 36 und 12, beide Male 372.\nZeichnen oder zeigen am Malkreuz: „Die Felder sind dieselben. Sie sind nur anders zu Zeilen zusammengefasst.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "Heft oder Karopapier"
+    }
+   ],
+   "kommentar": "Die Kinder übertragen den Zusammenhang von Feld und Zeile auf einen neuen Fall. Lohnt sich, wenn viele Paare die Sternstufen geschafft haben."
+  },
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Tafelbild Einstieg",
+    "art": "text",
+    "text": "23 Reihen mit je 14 Stühlen\nÜberschlag: 20 · 14 = 280\nForscherfrage: Wo steckt das Malkreuz in der Rechnung untereinander?"
+   },
+   {
+    "id": "k2",
+    "name": "Tafelbild Malkreuz und Rechnung",
+    "art": "text",
+    "text": "·     20     3\n10    200    30        230\n 4     80    12         92\n                       322\n\n  2 3 · 1 4\n      2 3        23 Zehner\n        9 2      92 Einer\n      3 2 2\n\nWörter: Faktor, Teilergebnis, Zehnerstelle, Einerstelle, Übertrag\nSatzanfang: 230 steht weiter links, weil …"
+   },
+   {
+    "id": "k3",
+    "name": "Ziffernkarten",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "1",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "2",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "3",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "4",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Fehlerrechnung",
+    "art": "text",
+    "text": "  2 3 · 1 4\n      2 3\n      9 2\n    1 1 5\n\nKann das stimmen?"
+   },
+   {
+    "id": "k5",
+    "name": "Lösungen",
+    "art": "text",
+    "text": "Sternstufe 1: 273, 384, 462\nSternstufe 2: 46 · 23 = 1058, 57 · 34 = 1938, 68 · 25 = 1700\nSternstufe 3: 35 · 20 = 700, 204 · 13 = 2652, 146 · 32 = 4672\nZiffernkarten: 41 · 32 = 1312\nFehlerrechnung richtig: 322\nExit-Zettel: 12 · 13 = 156\nReserve: 31 · 12 = 12 · 31 = 372"
+   }
+  ],
+  "vorher": [
+   {
+    "t": "Plakat mit 23 Reihen zu je 14 Stühlen zeichnen, Kästchen oder Punkte genügen",
+    "tage": 2
+   },
+   {
+    "t": "Ziffernkarten 1 bis 4 sechsmal drucken und schneiden",
+    "tage": 1
+   },
+   {
+    "t": "Forscherblatt und Übungsblatt für 24 Kinder kopieren",
+    "tage": 1
+   }
+  ],
+  "dida": {
+   "exemplar": "Die Aufgabe 23 · 14 steht für jedes Malnehmen mit zweistelligem zweiten Faktor. Sie hat vier Teilaufgaben und zwei Teilergebnisse, mit dreistelligen Faktoren kommen nur weitere Felder dazu. Wer hier sieht, wie das Malkreuz in zwei Zeilen zusammenschrumpft, hat den Bau des Verfahrens.",
+   "gegenwart": "Kinder der vierten Klasse begegnen solchen Mengen bei Sitzplänen, Kästen mit Flaschen oder Fliesen. Das Malkreuz beherrschen viele, die kurze Schreibweise kennen manche schon von zu Hause, oft ohne sie erklären zu können. Die Stunde nimmt beides auf.",
+   "zukunft": "In Klasse 5 wird mit größeren Zahlen und Kommazahlen auf dieselbe Weise gerechnet, später werden Klammern nach demselben Muster ausmultipliziert. Dafür muss klar sein, dass jeder Teil des einen Faktors jeden Teil des anderen trifft. Die schriftliche Division setzt sicheres Malnehmen voraus.",
+   "struktur": "Jede Ziffer des zweiten Faktors wird mit jeder Ziffer des ersten malgenommen. Die Stelle einer Ziffer im zweiten Faktor bestimmt, an welcher Stelle ihr Teilergebnis beginnt. Die Summe der Teilergebnisse ist das Produkt. Die weggelassene Null verändert die Schreibweise, nicht den Wert.",
+   "zugang": "Die fertige Rechnung neben dem selbst gefüllten Malkreuz ist zunächst rätselhaft: 230 steht nirgends, nur 23. Die Kinder suchen ihre eigenen Zahlen darin. Die Fehlerrechnung mit 115 macht am Ende fragwürdig, ob der Platz einer Zahl wirklich wichtig ist.",
+   "reduktion": "Behandelt wird ein Verfahren mit Beginn beim Zehner des zweiten Faktors, Überträge werden mit den Fingern gemerkt. Mehrstellige zweite Faktoren ab drei Ziffern und Kommazahlen bleiben weg. Die Regel „eine Stelle weiter links“ ersetzt die Null nur in der Schreibweise, darum bleibt die Vereinfachung richtig.",
+   "methodik": "Erst rechnen alle im vertrauten Malkreuz, dann zeigt die Lehrkraft die kurze Form, denn eine solche Schreibweise ist eine Vereinbarung und wird kaum von allein gefunden. Das Färben folgt sofort, damit die neue Form nicht als zweiter, unverbundener Weg stehen bleibt. Geübt wird erst nach dem Begründen.",
+   "diff": "Alle füllen dasselbe Malkreuz, färben und rechnen den Zettel. Basis übt ohne Übertrag und hat das Malkreuz als Stütze, Erweitert rechnet mit Überträgen, Nullen und dreistelligen Faktoren. Die Lehrkraft entscheidet beim Färben: Wer die 200 und 30 nicht in der 23 wiederfindet, bleibt in der Basisaufgabe.",
+   "schwierig": "Teilergebnisse stehen bündig untereinander: Überschlag befragen und die Null vorübergehend mitschreiben lassen. Der Übertrag bei 3 · 4 geht verloren: laut mitsprechen und den Finger ausstrecken. Kinder rechnen nur 20 · 10 und 3 · 4: die leeren Felder des Malkreuzes zeigen lassen."
+  }
  },
  "blaetter": [
   {
@@ -467,20 +604,39 @@
    "bs": [
     {
      "anw": "Fülle das Malkreuz für 23 · 14.",
-     "op": "·",
-     "max": 10,
-     "maxL": 10,
-     "zeilen": 2,
-     "spalten": 2,
-     "typ": "rechentabelle",
-     "oben": [
-      20,
-      3
+     "loesung": "",
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "·",
+       "20",
+       "3"
+      ],
+      [
+       "10",
+       "[200]",
+       "[30]"
+      ],
+      [
+       "4",
+       "[80]",
+       "[12]"
+      ]
      ],
-     "links": [
-      10,
-      4
-     ]
+     "zl": 3,
+     "sp": 3,
+     "kopf": true,
+     "zh": 12,
+     "align": "mitte",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
      "anw": "Rechne die beiden Zeilen zusammen und dann das Ergebnis.",
@@ -516,7 +672,7 @@
      "anw": "Warum steht das erste Teilergebnis eine Stelle weiter links?",
      "loesung": "Die 1 in der 14 ist ein Zehner. 23 mal 10 sind 230, darum gehört die 23 in die Zehnerstelle.",
      "niveau": 0,
-     "z": 2,
+     "z": 3,
      "lin": "",
      "typ": "aufgabe"
     },
@@ -524,7 +680,7 @@
      "anw": "Wo steht die Null, die man sich denken kann?",
      "loesung": "Rechts neben der 23 an der Einerstelle: 230.",
      "niveau": 0,
-     "z": 2,
+     "z": 3,
      "lin": "",
      "typ": "aufgabe"
     }

@@ -6,15 +6,15 @@
  "dauer": 45,
  "funktion": "Erarbeitung",
  "plan": {
-  "grobziel": "An Versuchen und Bildern Tiere nach dem Bau ihrer Füße unterscheiden",
+  "grobziel": "An Schwimmhäuten ein Vorbild aus der Tierwelt mit Versuchen erklären und in der Schwimmflosse wiederfinden",
   "grobMeta": {
    "th": [
     "sach",
     "methode"
    ],
    "quelle": {
-    "id": "th26-s-2",
-    "t": "verschiedene Tier- und Pflanzenarten der Schul- oder Wohnumgebung unterscheiden"
+    "id": "th26-s-10",
+    "t": "das Prinzip der Bionik anhand ausgewählter Phänomene aus dem Pflanzen- und Tierreich erklären und deren Übertragung auf die Technik beschreiben"
    }
   },
   "kinderziel": "Heute spüre ich, warum Haut zwischen den Zehen beim Schwimmen hilft.",
@@ -43,9 +43,8 @@
      "subj": "Der Schüler",
      "bed": "am Ende des Versuchs",
      "mass": "mit Worten oder der Hand",
-     "inhalt": "",
-     "op": "erklären",
-     "nach": "warum Haut zwischen den Zehen beim Schwimmen hilft"
+     "inhalt": "warum Haut zwischen den Zehen und eine Schwimmflosse beim Schwimmen helfen",
+     "op": "erklären"
     },
     "th": [
      "sach"
@@ -53,7 +52,7 @@
     "ab": "III",
     "diff": {
      "an": true,
-     "basis": "durch Zeigen auf die Haut zwischen den Zehen",
+     "basis": "durch Zeigen auf die Haut zwischen den Zehen und auf die Flosse",
      "erw": "auch für die Schwimmborsten der Wasserspitzmaus, geprüft mit dem Pinsel"
     }
    },
@@ -110,7 +109,7 @@
     "tz": [
      2
     ],
-    "lehrer": "Legt die zwei großen Fußbilder in die Mitte, ohne Namen zu sagen.\nFragt: „Was ist gleich? Was ist anders?“\nNennt dann: Biberfuß und Katzenpfote. Fragt: „Wer von beiden schwimmt öfter? Woran siehst du das?“\nSchreibt nichts an, hält die Vermutungen mit Stein oder Muschel auf dem Bild fest.",
+    "lehrer": "Legt die zwei großen Fußbilder in die Mitte, ohne Namen zu sagen.\nFragt: „Was ist gleich? Was ist anders?“\nNennt dann: Hinterfuß vom Biber und Pfote von der Katze. Fragt: „Wer von beiden schwimmt öfter? Woran siehst du das?“\nBittet jedes Kind, seinen Stein an ein Bild zu legen.",
     "kinder": "Schauen und beschreiben: „Beide haben Zehen“, „Da ist was dazwischen“.\nVermuten: „Der Biber, weil er Haut hat.“\nLegen ihren Stein auf ein Bild.",
     "medien": [
      {
@@ -244,8 +243,8 @@
     "tz": [
      4
     ],
-    "lehrer": "Zeigt das gefaltete Blatt: links ohne Schwimmhaut, rechts mit.\nMacht vor: vier Fingerkuppen für die Zehen, dann rechts fünf und die Haut dazwischen mit dem Finger ausmalen.\nGeht herum und fragt: „Welcher Fuß ist zum Schwimmen?“",
-    "kinder": "Stempeln links eine Pfote ohne Haut.\nStempeln rechts einen Fuß und malen die Haut dazwischen aus.\nErzählen ihrem Nachbarkind, welcher Fuß der Biberfuß ist.",
+    "lehrer": "Zeigt das gefaltete Blatt: links kommt die Katzenpfote hin, rechts der Biberfuß.\nMacht vor: links vier Fingerkuppen als Zehen und ein Ballen. Rechts fünf lange Zehen, dann die Haut dazwischen mit dem Finger ausmalen.\nGeht herum und fragt: „Welcher Fuß ist zum Schwimmen?“\nLässt nach 7 Minuten die Finger abwischen.",
+    "kinder": "Stempeln links eine Pfote ohne Haut.\nStempeln rechts einen Fuß mit fünf Zehen und malen die Haut dazwischen aus.\nErzählen dem Nachbarkind, welcher Fuß der Biberfuß ist, und wischen die Finger ab.",
     "medien": [
      {
       "typ": "frei",
@@ -303,18 +302,18 @@
      {
       "typ": "karten",
       "ref": "k1",
-      "name": "Zwei Füße im Vergleich"
+      "name": "Fußbilder"
      },
      {
       "typ": "frei",
       "name": "1 Kinderschwimmflosse"
      }
     ],
-    "kommentar": "Die Flosse zeigt, dass Menschen dasselbe Prinzip nutzen. Der Stein vom Anfang macht den Lernzuwachs sichtbar."
+    "kommentar": "Der Stein vom Anfang macht sichtbar, wer seine Meinung geändert oder jetzt begründen kann. Die Flosse zeigt, dass Menschen sich die breite Fläche zunutze machen."
    }
   ],
-  "material": "Je Vierergruppe: 1 Wanne oder große Auflaufform (halb voll, lauwarm), 1 Korken, 4 Gefrierbeutel (3 Liter), 4 weiche Haargummis, 2 Handtücher, 1 Löffel, 1 Borstenpinsel\nJe Kind: 1 gefaltetes A4-Blatt, 1 Stein\nFür die Klasse: abwaschbare Fingerfarbe, Lappen, 1 Kinderschwimmflosse",
-  "notizen": "Didaktischer Schwerpunkt\n– Kern: Die Haut zwischen den Zehen macht den Fuß breit wie ein Paddel. Damit kommt ein Tier im Wasser gut voran.\n– Damm, Burg und Spurensuche bleiben außen vor, es geht um ein einziges Körpermerkmal.\n– Die Tütenhand ist ein Modell. Sagen: „Die Tüte macht es so ähnlich wie die Haut beim Biber.“\nDifferenzierung\n– Basis: leicht und schwer vergleichen, drei Tiere zuordnen, Stempeln nach Kreisen.\n– Erweitert: Züge zählen, Pinseltest, Flossen und Borsten erklären.\nSicherheit\n– Beutel nie über Kopf oder Gesicht, sie werden gezählt und eingesammelt. Haargummi nur locker.\n– Ärmel hoch, verschüttetes Wasser sofort wischen. Kinder mit Pflaster oder gereizter Haut tragen den Beutel an der anderen Hand.\nPlan B\n– Bewegt sich der Korken bei manchen Gruppen kaum, zählt nur das Gefühl: leicht oder schwer.\nWenn die Zeit knapp wird\n– Nur drei Tierkarten sortieren.",
+  "material": "Je Vierergruppe: 1 Wanne oder große Auflaufform (halb voll, lauwarm), 1 Korken, 4 Gefrierbeutel (3 Liter), 4 weiche Haargummis, 2 Handtücher, 1 Löffel, 1 Borstenpinsel\nJe Kind: 1 gefaltetes A4-Blatt, 1 Stein\nFür die Klasse: abwaschbare Fingerfarbe, Lappen, 1 Kinderschwimmflosse\nSchon gefaltet und für Basis mit Zehenkreisen: die Stempelblätter",
+  "notizen": "Plan B\n– Bewegt sich der Korken bei manchen Gruppen kaum oder zu wild, zählt nur das Gefühl: leicht oder schwer.\n– Wird die Zeit knapp, werden nur drei Tierkarten sortiert.\nErwartete Ergebnisse\n– Mit der Tütenhand drückt das Wasser mehr gegen die Hand, der Korken kommt meist mit weniger Zügen an.\n– Fragt ein Kind nach der Haut in der Seehundflosse: Ja, bei ihm ist der ganze Fuß zur Flosse geworden.\nSicherheit\n– Beutel nie über Kopf oder Gesicht, sie werden gezählt und eingesammelt. Haargummi nur locker.\n– Ärmel hoch, verschüttetes Wasser sofort wischen. Kinder mit Pflaster oder gereizter Haut nehmen die andere Hand.\nOrganisation\n– Die Tüte ist ein Modell: „Die Tüte macht es so ähnlich wie die Haut beim Biber.“",
   "sachanalyse": "Füße und Flossen\n– Biber, Bisam und Nutria haben Schwimmhäute an den Hinterfüßen [[tpw 56–63]]\n– Beim Fischotter sitzen Schwimmhäute zwischen den Zehen [[tpw 56–63]]\n– Die Wasserspitzmaus hat Schwimmborsten an der Unterseite des Schwanzes und an den Hinterfüßen [[tpw 58–59]]\n– Beim Seehund sind die Gliedmaßen zu Flossen umgeformt [[tpw 56–63]]\n– Der Schweinswal hat einen stromlinienförmigen Körper [[tpw 56–63]]\nSchwimmen und Tauchen\n– Fast alle Säugetiere am Wasser schwimmen und tauchen gut, die Wasserfledermaus jagt dagegen fliegend dicht darüber [[tpw 56–63]]\n– Die Schermaus nutzt beim Schwimmen alle vier Füße und beim Tauchen nur die Hinterfüße [[tpw 58–59]]\n– Der Biber schwimmt und taucht gut, sein breiter flacher Schwanz heißt Kelle [[tpw 56–57]]",
   "lernvoraussetzungen": "Die Kinder haben schon im Wasser geplanscht oder sind geschwommen und kennen Katzen oder Hunde. Die Tiernamen sind zum Teil neu. Lesen ist nicht nötig.",
   "lv": {
@@ -372,7 +371,7 @@
   },
   "ziele": [
    "Der Schüler kann an der Wanne mit und ohne Gefrierbeutel vorsichtig und genau den Druck des Wassers auf die Hand vergleichen.",
-   "Der Schüler kann am Ende des Versuchs mit Worten oder der Hand erklären, warum Haut zwischen den Zehen beim Schwimmen hilft.",
+   "Der Schüler kann am Ende des Versuchs mit Worten oder der Hand warum Haut zwischen den Zehen und eine Schwimmflosse beim Schwimmen helfen erklären.",
    "Der Schüler kann mit den Tierkarten richtig Tiere mit Schwimmhäuten von anders gebauten Tieren unterscheiden.",
    "Der Schüler kann mit Fingerfarbe sorgfältig einen Fuß ohne und einen Fuß mit Schwimmhaut stempeln."
   ],
@@ -474,9 +473,69 @@
     "id": "k4",
     "name": "Lösung und Forschersätze",
     "art": "text",
-    "text": "Schwimmhäute: Biber, Nutria, Fischotter\nAnders gebaut: Seehund (Flossen), Wasserspitzmaus (steife Haare, die Schwimmborsten)\n\nForschersätze:\n„Mit der Tüte schiebt meine Hand mehr Wasser.“\n„Die Haut zwischen den Zehen macht den Fuß breit, wie ein Paddel.“"
+    "text": "Schwimmhäute: Biber, Nutria, Fischotter\nAnders gebaut: Seehund (Flossen), Wasserspitzmaus (steife Haare, die Schwimmborsten)\n\nForschersätze:\n„Mit der Tüte schiebt meine Hand mehr Wasser.“\n„Die Haut zwischen den Zehen macht den Fuß breit, wie ein Paddel.“\n„Die Flosse macht meinen Fuß auch breit.“"
+   },
+   {
+    "id": "k5",
+    "name": "Entenfuß",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Wer ist das?",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 160 162' width='160' height='162' fill='none' stroke='%23222' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M70 34Q45 70 18 122Q45 108 80 148Q115 108 142 122Q115 70 90 34z' fill='%23f8b45a' stroke='%23d9731a'/%3E%3Cpath d='M80 40Q45 70 18 122M80 40v108M80 40Q115 70 142 122' stroke='%23d9731a' stroke-width='7'/%3E%3Cpath d='M71 6v30h18V6' fill='%23f8b45a' stroke='%23d9731a'/%3E%3Cpath d='M18 122l-7 10M80 148v10M142 122l7 10' stroke-width='5'/%3E%3C/svg%3E"
+     }
+    ]
    }
-  ]
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Ein neuer Fuß",
+   "min": 5,
+   "soz": [
+    "kl"
+   ],
+   "ort": "Sitzkreis",
+   "methoden": [
+    "Stummer Impuls",
+    "Kreisgespräch"
+   ],
+   "tz": [
+    2,
+    3
+   ],
+   "lehrer": "Zeigt die Karte mit dem Entenfuß, ohne das Tier zu nennen.\nFragt: „Unter welches Schild gehört dieser Fuß? Warum?“\nVerrät erst danach: „Das ist der Fuß einer Ente.“ Fragt: „Ist die Ente ein Biber?“",
+   "kinder": "Vergleichen den Fuß mit dem Biberfuß und zeigen die Haut zwischen den Zehen.\nOrdnen ihn unter „Schwimmhäute“ ein.\nSagen: „Die Ente ist ein Vogel und hat trotzdem Haut zwischen den Zehen.“",
+   "medien": [
+    {
+     "typ": "karten",
+     "ref": "k5",
+     "name": "Entenfuß"
+    },
+    {
+     "typ": "karten",
+     "ref": "k3",
+     "name": "Sortierfelder"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn die Gruppen sicher sortiert haben. Das Merkmal wird an einem Tier geprüft, das kein Säugetier ist, und zeigt: Entscheidend ist der Bau des Fußes."
+  },
+  "dida": {
+   "exemplar": "Schwimmhäute sind ein gut sichtbares und fühlbares Beispiel dafür, dass der Bau eines Körperteils zu dem passt, was ein Tier damit tut. Wer das einmal selbst gespürt hat, kann auch bei Flossen oder Borsten fragen, wozu sie gut sind. Die Schwimmflosse zeigt, dass Menschen sich solche Formen abschauen können.",
+   "gegenwart": "Viele Kinder planschen gern, manche beginnen gerade schwimmen zu lernen. Sie haben schon erlebt, dass Wasser sich schwerer schieben lässt als Luft, und kennen Schwimmflossen aus dem Bad. Katzenpfoten kennen sie oft vom Streicheln.",
+   "zukunft": "In Klasse 3 und 4 untersuchen die Kinder, wie Lebewesen an ihren Lebensraum angepasst sind, und lernen Erfindungen nach dem Vorbild der Natur kennen. Dafür hilft die frühe Erfahrung, Form und Nutzen zusammen zu betrachten. Das Vergleichen mit und ohne ist außerdem ihr erster fairer Versuch.",
+   "struktur": "Ein Schwimmer kommt voran, indem er Wasser nach hinten schiebt. Eine breitere Fläche schiebt mehr Wasser auf einmal. Die Haut zwischen gespreizten Zehen macht die Fläche breit, und die Tüte um die Hand tut im Versuch dasselbe.",
+   "zugang": "Zwei große Fußbilder werfen die Frage auf, wozu die Haut da ist. Die Antwort kommt zuerst durch die eigene Hand: Mit Tüte drückt das Wasser spürbar anders als ohne. Zählen, Sortieren und Stempeln brauchen keine geschriebenen Wörter.",
+   "bildung": "Die Kinder erfahren, dass man an einem Körper ablesen kann, wie ein Tier lebt. Sie erleben ihre eigene Hand als Messgerät und merken, dass ein Vergleich eine Vermutung prüfen kann. Außerdem sehen sie, dass Tiere und Menschen dasselbe Problem auf ähnliche Weise lösen.",
+   "reduktion": "Ausgewählt ist allein die breite Fläche beim Paddeln. Fell, Atmung, Tauchzeiten und Nahrung bleiben weg. Dass die Tüte eine Haut ist wie beim Biber, ist vereinfacht, denn seine Haut sitzt nur zwischen den Zehen und der Fuß klappt beim Vorziehen zusammen; die Wirkung der breiten Fläche zeigt sie richtig.",
+   "lernaufgabe": "„Bringt den Korken mit der Fingerhand und mit der Tütenhand hinüber und findet heraus, mit welcher Hand es besser geht.“ Die Kinder müssen selbst hinspüren, zählen und vergleichen. Die Frage, warum die Tütenhand mehr schafft, führt zurück zum Biberfuß.",
+   "methodik": "Erst wird vermutet, dann gefühlt, dann geordnet und gestempelt, so geht das Erlebnis den Namen der Tiere voraus. Die Vierergruppe am Wasser gibt jedem Kind beide Hände zum Ausprobieren. Ein Film schwimmender Biber läge nahe, ließe die Kinder den Widerstand des Wassers aber nicht spüren.",
+   "diff": "Alle schieben mit beiden Händen, sortieren und stempeln. Basis sagt „leicht“ oder „schwer“, legt die drei Tiere mit Schwimmhäuten und stempelt auf vorgezeichnete Kreise. Erweitert zählt Züge und prüft Borsten mit dem Pinsel. Die Lehrkraft gibt die Zählaufgabe, sobald ein Kind den Unterschied von selbst benennt.",
+   "schwierig": "Der Korken treibt kreuz und quer: nur auf das Gefühl in der Hand achten lassen. Kinder klatschen auf das Wasser: die Hand ganz eintauchen und langsam schieben. Sie meinen, alle Wassertiere hätten Schwimmhäute: die Karte mit dem Seehund in die Hand geben und fragen, womit er paddelt.",
+   "momente": "Beim ersten Schieben zeigt das Gesicht und das Wort, ob ein Kind den Unterschied spürt. Beim Sortieren ist zu sehen, ob es auf die Füße schaut oder auf die Größe des Tieres. An der Schwimmflosse wird hörbar, ob es „breit“ als Grund nennt."
+  }
  },
  "blaetter": []
 }

@@ -6,15 +6,15 @@
  "dauer": 90,
  "funktion": "Erarbeitung",
  "plan": {
-  "grobziel": "Säugetiere am Gewässer nach Körperbau und Lebensweise vergleichen und unterscheiden",
+  "grobziel": "Säugetiere am Gewässer nach Merkmalen ihrer Anpassung an den Lebensraum vergleichen und mit Indizien bestimmen",
   "grobMeta": {
    "th": [
     "sach",
     "methode"
    ],
    "quelle": {
-    "id": "pr-nawi-tb4",
-    "t": "morphologische Merkmale von Pflanzen (Teile der Pflanze) und Tieren (Körperbau) untersuchen, benennen, beschreiben und vergleichen"
+    "id": "th26-s-4",
+    "t": "erkennen, wie ausgewählte Lebewesen an ihren Lebensraum angepasst sind"
    }
   },
   "kinderziel": "Heute ermitteln wir mit Beweisen, wer am Mühlteich wohnt.",
@@ -113,13 +113,30 @@
      "Erzählen",
      "Brainstorming"
     ],
-    "tz": [],
-    "lehrer": "Spielt mit dem Telefon am Ohr den Anruf (Text in den Notizen): Frau Yildiz hat am Mühlteich Spuren und eine Höhle im Ufer gefunden.\nFragt: „Wer könnte das gewesen sein? Welche Tiere am Wasser kennt ihr?“\nSchreibt die Verdächtigen an und ergänzt fehlende Bildkarten: Biber, Bisam, Nutria, Fischotter, Wasserspitzmaus.\nStellt die zwei Fragen der Akte: „Wer wohnt in der Höhle? Wer war außerdem am Ufer?“",
+    "tz": [
+     1,
+     3
+    ],
+    "lehrer": "Spielt mit dem Telefon am Ohr den Anruf von Frau Yildiz (Vorlesetext).\nFragt: „Wer könnte das gewesen sein? Welche Tiere am Wasser kennt ihr?“\nHängt zu jedem genannten Namen die Bildkarte auf und ergänzt fehlende: Biber, Bisam, Nutria, Fischotter, Wasserspitzmaus.\nStellt die zwei Fragen der Akte: „Wer wohnt in der Höhle? Wer war außerdem am Ufer?“",
     "kinder": "Hören zu.\nNennen Verdächtige, zum Beispiel „Ein Biber!“, „Vielleicht eine Ratte“.\nOrdnen Namen den Bildkarten zu.\nSagen, was sie über die Tiere schon wissen, und was sie noch nicht wissen.",
     "medien": [
      {
       "typ": "frei",
-      "name": "Telefon, fünf Bildkarten der Tiere"
+      "name": "1 Telefon"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Anruf vom Mühlteich"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Verdächtige"
+     },
+     {
+      "typ": "frei",
+      "name": "große Zeichnung vom Mühlteich"
      }
     ],
     "kommentar": "Der Anruf gibt einen Grund, genau hinzusehen: Vermutungen genügen nicht, es braucht Merkmale. Der Biber liegt nahe und wird später durch Indizien ausgeschlossen."
@@ -138,7 +155,7 @@
     "tz": [
      1
     ],
-    "lehrer": "Teilt jedem Kind die Kartei aus und gibt die Teamfarbe: drei Teams Grün (Biber, Bisam, Nutria), drei Teams Gold (alle fünf).\nLässt die Zeilen im Team aufteilen. Grün: Drei Kinder lesen je eine Tierzeile, das vierte den Kasten „Wann sie wach sind“. Gold: Vier Kinder teilen sich die fünf Zeilen, wer zuerst fertig ist, liest die fünfte. Jedes Kind stellt seinen Teil vor.\nErklärt „nicht notiert“: „Das wissen wir aus der Akte nicht. Es heißt nicht, dass es das nicht gibt.“\nZeigt vier Pappschwänze und fragt: „Welcher ist seitlich zusammengedrückt, welcher drehrund?“",
+    "lehrer": "Teilt jedem Kind die Kartei aus und gibt jedem Team seine Farbkarte.\nLässt die Zeilen im Team aufteilen.\nErklärt „nicht notiert“: „Das wissen wir aus der Akte nicht. Es heißt nicht, dass es das nicht gibt.“\nZeigt die vier Pappschwänze und fragt: „Welcher ist seitlich zusammengedrückt, welcher drehrund?“",
     "kinder": "Lesen ihre Zeile, unterstreichen zwei Merkmale und erzählen sie im Team.\nBefühlen die Pappschwänze und benennen die Formen.\nFragen nach unbekannten Wörtern.",
     "medien": [
      {
@@ -147,7 +164,12 @@
      },
      {
       "typ": "frei",
-      "name": "Pappschwänze: breit und flach, seitlich zusammengedrückt, drehrund, spitz zulaufend"
+      "name": "4 Pappschwänze"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Teamkarten"
      }
     ],
     "kommentar": "Vor den Stationen kennt jedes Team seine Verdächtigen. Wer ein Tier vorstellt, muss die Merkmale selbst verstehen, und die Pappschwänze machen die schwierigen Wörter begreifbar.",
@@ -159,6 +181,16 @@
      "Fertig, wenn jedes Tier deines Teams vorgestellt ist.",
      "Das Team wiederholt je ein Merkmal.",
      "Verdächtigenkartei"
+    ],
+    "teile": [
+     {
+      "n": "Team Grün",
+      "t": "Drei Teams lesen die Zeilen Biber, Bisam und Nutria. Drei Kinder stellen je ein Tier vor, das vierte liest den Kasten „Wann sie wach sind“ vor."
+     },
+     {
+      "n": "Team Gold",
+      "t": "Drei Teams lesen alle fünf Zeilen. Vier Kinder teilen sie sich, wer zuerst fertig ist, liest die fünfte."
+     }
     ]
    },
    {
@@ -175,16 +207,26 @@
     "tz": [
      2
     ],
-    "lehrer": "Schickt jedes Team an eine der sechs Stationen, fünf Indizien und ein Aktentisch. Gibt je 4 Minuten und ein Wechselzeichen.\nFragt an Station 1: „Welches Tier zeigt beim Schwimmen den ganzen Rücken?“\nFragt an Station 4: „Schafft das ein Tier mit 7 bis 10 cm?“\nFragt an Station 5: „Wer hinterlässt so etwas? Nur einer?“\nErinnert: „Unten auf dem Bogen ist Platz für ‚vielleicht‘.“",
+    "lehrer": "Schickt jedes Team an eine der sechs Stationen, fünf Indizien und ein Aktentisch. Gibt je 4 Minuten und ein Wechselzeichen im Uhrzeigersinn.\nFragt an Station 1: „Welches Tier zeigt beim Schwimmen den ganzen Rücken?“\nFragt an Station 4: „Schafft das ein Tier mit 7 bis 10 cm?“\nFragt an Station 5: „Wer hinterlässt so etwas? Nur einer?“\nErinnert: „Wenn zwei passen, schreibt beide auf.“",
     "kinder": "Lesen die Indizienkarte, vergleichen mit der Kartei und tragen ein, wer passt und wer ausscheidet.\nEinigen sich und schreiben je ein Stichwort als Grund.\nAm Aktentisch prüfen sie ihre Einträge noch einmal an der Kartei.\nLegen die Karte wieder so hin, wie sie war.",
     "medien": [
      {
-      "typ": "frei",
-      "name": "sechs Stationen (Karten in den Notizen)"
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Stationskarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Wortkarten für Team Grün"
      },
      {
       "typ": "blatt",
       "ref": "b2"
+     },
+     {
+      "typ": "frei",
+      "name": "4 Pappschwänze an Station 2"
      },
      {
       "typ": "werkz",
@@ -201,6 +243,16 @@
      "Fertig, wenn zu allen fünf Indizien ein Eintrag steht.",
      "Am Aktentisch vergleicht ihr mit der Kartei.",
      "Ermittlerbogen"
+    ],
+    "teile": [
+     {
+      "n": "Team Grün",
+      "t": "Prüft jedes Indiz an Biber, Bisam und Nutria. Passt keiner, schreibt das Team „keiner der drei“. An Station 5 legt es die Wortkarten „Bisam“ und „Wasserspitzmaus“ neben die Schalen."
+     },
+     {
+      "n": "Team Gold",
+      "t": "Prüft jedes Indiz an allen fünf Tieren und setzt hinter unsichere Einträge ein Fragezeichen, weil die Akte dazu nichts sagt."
+     }
     ]
    },
    {
@@ -219,7 +271,7 @@
      3,
      4
     ],
-    "lehrer": "Legt jedem Team fünf kleine Indizienkärtchen und eine Schnur hin: „Legt nur die Indizien an die Schnur, die euren Höhlenbewohner beweisen.“\nLässt dann jedes Kind seine Antwort auf dem Bogen schreiben.\nFragt: „Was ist mit den Schalen? Gehören sie an die Schnur?“\nGibt Teams, die fertig sind, die Frage: „Was würdet ihr noch beobachten, um sicher zu sein?“",
+    "lehrer": "Legt jedem Team die fünf Indizienkärtchen und eine Schnur hin: „An die Schnur kommt nur, was beweist, wer in der Höhle wohnt.“\nLässt dann jedes Kind seine Antwort auf dem Bogen schreiben.\nFragt: „Gehören die Schalen an die Schnur? Gehören die Fischreste dazu?“\nGibt Teams, die fertig sind, die Frage: „Was würdet ihr noch beobachten, um sicher zu sein?“",
     "kinder": "Legen die Indizien an die Schnur und streiten, welche wirklich beweisen.\nSchreiben ihre Begründung mit zwei Indizien.\nGold: notieren, wer außerdem am Ufer war, und warum die Schalen nichts beweisen.\nBestimmen, wer das Urteil vorträgt.",
     "medien": [
      {
@@ -227,8 +279,18 @@
       "ref": "b2"
      },
      {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Indizienkärtchen"
+     },
+     {
       "typ": "frei",
-      "name": "je Team fünf Indizienkärtchen und eine Schnur"
+      "name": "je Team 1 Schnur"
+     },
+     {
+      "typ": "karten",
+      "ref": "k6",
+      "name": "Satzanfänge"
      }
     ],
     "kommentar": "Die Schnur trennt beweisende Indizien von anderen. So wird aus gesammelten Treffern eine Argumentation, und das schwache Indiz wird bewusst beiseitegelegt.",
@@ -240,6 +302,16 @@
      "Fertig, wenn zwei Indizien und das Urteil auf dem Bogen stehen.",
      "Lest euch die Begründung im Team vor.",
      "Beweiskette"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Zwei Indizien an die Schnur legen und die Aufgabe mit einem Stern mit dem Satzanfang „Es war …, weil …“ schreiben."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Danach die Aufgaben mit zwei und drei Sternen: Warum beweisen die Schalen nichts, und wer war außerdem am Ufer?"
+     }
     ]
    },
    {
@@ -263,7 +335,17 @@
     "medien": [
      {
       "typ": "frei",
-      "name": "große Zeichnung vom Mühlteich, fünf Indizienkarten in groß"
+      "name": "große Zeichnung vom Mühlteich"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Indizien zum Aufhängen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k7",
+      "name": "Lösung"
      }
     ],
     "kommentar": "Widerspruch wird an der Kartei entschieden. Das schwache Indiz zeigt, dass Fachleute auch sagen müssen, was sie nicht wissen."
@@ -283,19 +365,24 @@
      3,
      4
     ],
-    "lehrer": "Liest eine neue Mini-Meldung vor: „Ich sah nur einen Kopf im Wasser, am Ufer liegt ein gefällter Baum.“ Jedes Kind schreibt Tier und Grund auf einen Zettel.\nFragt: „Was hat euch beim Ermitteln geholfen?“\nErinnert: „Am echten Ufer nur ansehen, nichts anfassen.“",
+    "lehrer": "Liest die neue Meldung vor. Jedes Kind schreibt Tier und Grund auf einen Zettel.\nFragt: „Was hat euch beim Ermitteln geholfen?“\nErinnert: „Am echten Ufer nur ansehen, nichts anfassen und nie allein ans Wasser.“",
     "kinder": "Schreiben, zum Beispiel „Biber, weil nur der Kopf zu sehen ist und er Bäume fällt“.\nNennen eine Hilfe, zum Beispiel „Die Schwanzformen“.\nGeben ihre Zettel beim Hinausgehen ab.",
     "medien": [
      {
       "typ": "frei",
-      "name": "kleine Zettel"
+      "name": "24 kleine Zettel"
+     },
+     {
+      "typ": "karten",
+      "ref": "k6",
+      "name": "neue Meldung"
      }
     ],
     "kommentar": "Der neue Fall prüft, ob die Kinder Merkmale übertragen, ohne Kartei abzuschreiben. Die Zettel zeigen, wer noch Hilfe braucht."
    }
   ],
-  "material": "1 Telefon (Spielzeug), 5 Bildkarten der Tiere (Biber, Bisam, Nutria, Fischotter, Wasserspitzmaus), 1 große Zeichnung „Mühlteich“ für die Tafel\n4 Pappschwänze (für jedes Vierer-Team reichen sie nacheinander): breit und flach, hoch und schmal (seitlich zusammengedrückt), rund wie eine Rolle, lang und spitz zulaufend\nJe Kind: 1 Verdächtigenkartei (Blatt b1), 1 Ermittlerbogen (Blatt b2), Bleistift, 1 kleiner Zettel\nJe Team (6): 5 Indizienkärtchen (Nummer und ein Stichwort), 1 Schnur, 1 Teamkarte „Grün“ oder „Gold“, für die Teams Grün zusätzlich die Wortkarten „Bisam“ und „Wasserspitzmaus“\n5 Indizienkarten für die Stationen und 1 Karte für den Aktentisch (Wortlaut in den Notizen), Timer\nBasis (Team Grün): untersucht die drei Nagetiere, liest die oberen drei Zeilen der Kartei. Erweitert (Team Gold): alle fünf Tiere, Zusatzfrage nach dem zweiten Tier und dem Indiz ohne Beweiskraft.",
-  "notizen": "Didaktischer Schwerpunkt\n– Tiere werden an Merkmalen und Lebensweise unterschieden. Ein Urteil braucht Belege, und manche Indizien passen zu mehreren Tieren.\n– Die Bauleistung des Bibers war Thema der anderen Beispielstunde und wird nicht wiederholt.\nText zum Vorlesen (Anruf)\n– „Guten Morgen, hier spricht Frau Yildiz vom Mühlteich. In der Dämmerung schwamm hier ein Tier. Im steilen Ufer ist eine Höhle, und am Land liegen Fischreste. Könnt ihr herausfinden, wer hier wohnt?“\nKarten an den Stationen (groß, je mit kleiner Zeichnung)\n– 1: „Zeugin: In der Dämmerung sah ich im Wasser ein Tier. Ich sah den ganzen Rücken. Vom Schwanz war nichts zu sehen.“\n– 2: „Zeugin: Der Schwanz sah aus, als hätte man ihn von beiden Seiten zusammengedrückt.“ Dazu die vier Pappschwänze.\n– 3: Zeichnung: steiles Ufer, Wasserlinie, der Höhleneingang liegt darunter. „Der Eingang liegt unter Wasser.“\n– 4: „An Land liegen die Reste eines großen Fisches. Daneben die Spur eines langen, spitz zulaufenden Schwanzes.“\n– 5: „Am Steg liegen angefressene Schneckenschalen.“\n– Aktentisch: „Vergleicht eure Einträge mit der Kartei. Wo seid ihr unsicher? Habt ihr noch keinen Eintrag? Dann sucht bei jedem Tier ein Merkmal, das nur dieses Tier hat.“\nLösung\n– 1: Bisam. Biber zeigt nur den Kopf, Nutria auch den Schwanz. 2: Bisam. 3: Biber oder Bisam, nicht Nutria.\n– 4: Fischotter. Für Grün: passt zu keinem der drei. 5: Bisam im Winter oder Wasserspitzmaus. Allein kein Beweis.\n– Höhle: Bisam (Indizien 1, 2, 3). Außerdem am Ufer: Fischotter (Indiz 4).\nDifferenzierung\n– Basis: Team Grün mit drei Tieren. Satzanfang „Es war …, weil …“.\n– Erweitert: Team Gold mit fünf Tieren, Aufgabe mit drei Sternen.\n– Alle ermitteln an denselben Stationen und sprechen in der Gerichtsrunde.\nWenn die Zeit knapp wird\n– An den Stationen 3 statt 4 Minuten. Die Schnur entfällt, die Beweise werden nur im Bogen angekreuzt.",
+  "material": "1 Telefon (Spielzeug), 1 große Zeichnung „Mühlteich“\n4 Pappschwänze, sie wandern nach der Karteiphase zu Station 2\nJe Kind: Verdächtigenkartei, Ermittlerbogen, Bleistift, 1 kleiner Zettel\nJe Team (6): 1 Schnur; für die Reserve 1 Zettel",
+  "notizen": "Plan B\n– Zeit knapp: an den Stationen 3 statt 4 Minuten. Die Schnur entfällt, die Teams nennen ihre zwei Beweise mündlich.\n– Ein Team kommt nicht voran: die Lehrkraft liest die Zeile mit und deckt die anderen Zeilen ab.\nErwartete Ergebnisse\n– Höhle: Bisam. Außerdem am Ufer: Fischotter. Schalen: offen.\n– Neue Meldung: Biber, weil nur der Kopf zu sehen ist und er Bäume fällt.\nSicherheit\n– Wege zwischen den Stationen frei räumen.\n– Am echten Ufer nur ansehen und nichts anfassen, nie allein ans Wasser.\nOrganisation\n– Sechs Teams zu vier Kindern, Vorlesen und Schreiben wechseln an jeder Station.",
   "sachanalyse": "Die drei Nager unterscheiden\n– Beim Schwimmen ist vom Biber nur der Kopf zu sehen, vom Bisam der ganze Rücken, von der Nutria Kopf, Rücken und Schwanz [[tpw 56–57]]\n– Der Schwanz des Bisams ist seitlich zusammengedrückt, der der Nutria drehrund [[tpw 56–57]]\n– Die Eingänge des Bisams liegen unter Wasser, die der Nutria immer über der Wasserlinie [[tpw 56–57]]\n– Der Bisam ist trotz seines Namens Bisamratte eine Wühlmaus [[tpw 56–57]]\n– Bisam und Nutria sind vom Menschen eingeführte Tierarten [[tpw 56–57]]\nWeitere Verdächtige\n– Der Fischotter ist ein kurzbeiniger Marder mit spitz zulaufendem Schwanz, der größere Fische an Land frisst [[gwf 60–61]] [[tpw 60–61]]\n– Er ist sehr selten und gefährdet [[gwf 60–61]] [[tpw 60–61]]\n– Die Wasserspitzmaus ist mit 7 bis 10 cm die größte europäische Spitzmaus [[tpw 58–59]]\n– Angefressene Schneckenschalen und Fischgräten am Ufer sind Spuren der Wasserspitzmaus [[tpw 58–59]]\nSpuren suchen\n– Am Ufer werden Spuren nur angesehen, nichts wird angefasst [[tpw 56–59]]",
   "lernvoraussetzungen": "Biber und vielleicht Otter sind vielen Kindern bekannt, Bisam und Nutria oft nicht. Merkmale von Tieren haben sie schon beschrieben. Eine Tabelle zeilenweise zu lesen und eine Entscheidung zu begründen, wird vorausgesetzt.",
   "lv": {
@@ -368,6 +455,235 @@
    "Der Schüler kann an fünf Indizienstationen sachgerecht jedes Indiz den passenden Verdächtigen zuordnen.",
    "Der Schüler kann anhand des ausgefüllten Ermittlerbogens mit mindestens zwei Indizien begründen, warum nach den Indizien nur ein Tier als Bewohner der Uferhöhle infrage kommt.",
    "Der Schüler kann am Beispiel der Schneckenschalen mit eigenen Worten erklären, warum ein einzelnes Indiz nicht immer einen Täter beweist."
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Ein eigener Fall",
+   "min": 8,
+   "soz": [
+    "ga"
+   ],
+   "ort": "Tischgruppen",
+   "methoden": [
+    "Schreiben",
+    "Lernspiel"
+   ],
+   "tz": [
+    1,
+    3
+   ],
+   "lehrer": "Sagt: „Schreibt einen neuen Fall mit zwei Indizien. Er ist gut, wenn am Ende nur ein Tier übrig bleibt.“\nLässt die Zettel mit dem Nachbarteam tauschen.\nFragt: „Passt wirklich nur eines? Welches Indiz trennt die Tiere?“",
+   "kinder": "Wählen heimlich ein Tier aus der Kartei und schreiben zwei Indizien, zum Beispiel „am Tag unterwegs“ und „Schwanz drehrund“.\nLösen den Fall des Nachbarteams und prüfen an der Kartei, ob ein zweites Tier auch passt.",
+   "medien": [
+    {
+     "typ": "blatt",
+     "ref": "b1"
+    },
+    {
+     "typ": "frei",
+     "name": "je Team 1 Zettel"
+    }
+   ],
+   "kommentar": "Lohnt sich für die Zeit nach der Gerichtsrunde. Wer einen eindeutigen Fall baut, muss wissen, welche Merkmale ein Tier von allen anderen trennen."
+  },
+  "dida": {
+   "exemplar": "Die fünf Tiere leben am selben Gewässer und sehen sich im Wasser ähnlich. An ihnen lässt sich lernen, dass Arten sich in Körperbau, Wohnung, Nahrung und Aktivzeit unterscheiden. Das Vorgehen, aus Spuren auf ein Tier zu schließen und die Grenzen des Schlusses zu nennen, gilt für jede Naturbeobachtung.",
+   "gegenwart": "Ratefälle und Detektivgeschichten kennen die Kinder aus Büchern und Hörspielen. An Teichen und Flüssen sehen manche ein schwimmendes Tier und nennen es Ratte oder Biber. Mit den Schwimmbildern können sie beim nächsten Spaziergang genauer hinschauen.",
+   "zukunft": "In weiteren Schuljahren bestimmen die Kinder Lebewesen mit Schlüsseln, die genau so Merkmale nacheinander ausschließen. Dass zwei Indizien zusammen mehr sagen als eines, gehört zu jedem Versuch und jeder Recherche. Auch eingeführte Tierarten werden später wieder zum Thema.",
+   "struktur": "Jedes Indiz steht für ein Merkmal: Schwimmbild, Schwanzform, Lage des Eingangs, Nahrungsreste. Manche Merkmale hat nur ein Tier, andere teilen mehrere. Erst die Verbindung mehrerer Indizien schließt alle bis auf eines aus, und ein Rest wie die Schalen kann offen bleiben.",
+   "zugang": "Der Anruf stellt eine Frage, die man nicht durch Meinen beantworten kann. Pappschwänze machen die Formen anfassbar, die als Wörter schwer sind. Der naheliegende Verdacht Biber scheitert an den Indizien und zwingt zum genauen Lesen der Kartei.",
+   "bildung": "Die Kinder erfahren, dass am Gewässer mehr verschiedene Tiere leben, als man auf den ersten Blick meint. Sie erleben, dass ein Urteil Belege braucht und dass „das wissen wir nicht“ eine richtige Antwort sein kann. Widerspruch wird an der Sache entschieden und nicht an der lautesten Stimme.",
+   "reduktion": "Die Kartei nennt je Tier nur Merkmale, die für den Fall gebraucht werden. Iltis, Schermaus, Wanderratte, Fledermaus und die Tiere im Meer bleiben weg. Die Fälle sind erfunden und glatter als echte Spurensuche, denn draußen lässt sich ein Tier selten so klar zuordnen; die Merkmale selbst stimmen.",
+   "lernaufgabe": "„Findet heraus, wer in der Uferhöhle wohnt und wer außerdem am Ufer war, und belegt euer Urteil mit der Kartei.“ Die Teams müssen selbst entscheiden, welches Indiz wie viel beweist. Die Schalen lassen zwei Antworten zu und lösen die Frage aus, was man noch beobachten müsste.",
+   "methodik": "Die Kartei wird vor den Stationen gelesen, damit an den Tatorten verglichen und nicht entziffert wird. Stationen mit je einem Indiz lenken den Blick auf immer nur ein Merkmal, erst die Schnur fügt sie zusammen. Eine Recherche in Büchern läge nahe, würde bei fünf Tieren aber die Zeit vor allem mit Suchen füllen.",
+   "diff": "Alle ermitteln an denselben Stationen und begründen ein Urteil. Team Grün vergleicht drei Nagetiere, Team Gold fünf Tiere und vermerkt Lücken der Akte. Die Lehrkraft teilt die Farben nach dem Lesen kurzer Sachtexte ein und wechselt ein Team, das an der Kartei beim ersten Vorstellen stockt, zu Grün.",
+   "schwierig": "Ein Kind hält die Fischreste für einen Beweis gegen den Höhlenbewohner: fragen, ob Reste an Land sagen, wer in der Höhle schläft. „Nicht notiert“ wird als „nein“ gelesen: an den Satz über der Kartei erinnern. Das Team schreibt nur ein passendes Tier auf: jede Zeile der Kartei mit dem Finger prüfen lassen.",
+   "momente": "Beim Vorstellen der Zeile zeigt sich, ob ein Kind die Wörter zur Schwanzform mit dem Pappschwanz verbinden kann. An der Schnur ist zu hören, ob es zwischen „passt“ und „beweist“ unterscheidet. Beim Zettel zur neuen Meldung wird sichtbar, wer Tier und Grund ohne Hilfe zusammenbringt."
+  },
+  "vorher": [
+   {
+    "t": "Blätter Kartei und Ermittlerbogen je Kind kopieren",
+    "tage": 1
+   },
+   {
+    "t": "Vier Pappschwänze ausschneiden: breit und flach, seitlich zusammengedrückt, drehrund, spitz zulaufend",
+    "tage": 3
+   },
+   {
+    "t": "Karten drucken und schneiden, Indizienkärtchen je Team in einen Umschlag legen",
+    "tage": 2
+   },
+   {
+    "t": "Zeichnung „Mühlteich“ mit steilem Ufer und Steg anfertigen",
+    "tage": 2
+   },
+   {
+    "t": "Sechs Stationstische nummerieren und Karten auslegen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Anruf zum Vorlesen",
+    "art": "text",
+    "text": "„Guten Morgen, hier spricht Frau Yildiz vom Mühlteich. In der Dämmerung schwamm hier ein Tier. Im steilen Ufer ist eine Höhle, und am Land liegen Fischreste. Könnt ihr herausfinden, wer hier wohnt?“\n\n(Der Fall ist erfunden.)"
+   },
+   {
+    "id": "k2",
+    "name": "Verdächtige",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Biber",
+      "r": "",
+      "bild": "bilder/sachunterricht/tpw/saeugetiere/biber-b.webp"
+     },
+     {
+      "v": "Bisam",
+      "r": "",
+      "bild": "bilder/sachunterricht/tpw/saeugetiere/bisam.webp"
+     },
+     {
+      "v": "Nutria",
+      "r": "",
+      "bild": "bilder/sachunterricht/tpw/saeugetiere/nutria.webp"
+     },
+     {
+      "v": "Fischotter",
+      "r": "",
+      "bild": "bilder/sachunterricht/tpw/saeugetiere/fischotter.webp"
+     },
+     {
+      "v": "Wasserspitzmaus",
+      "r": "",
+      "bild": "bilder/sachunterricht/tpw/saeugetiere/wasserspitzmaus.webp"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Team- und Wortkarten",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Team Grün",
+      "r": "",
+      "bild": "",
+      "n": 3
+     },
+     {
+      "v": "Team Gold",
+      "r": "",
+      "bild": "",
+      "n": 3
+     },
+     {
+      "v": "Bisam",
+      "r": "",
+      "bild": "",
+      "n": 3
+     },
+     {
+      "v": "Wasserspitzmaus",
+      "r": "",
+      "bild": "",
+      "n": 3
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Stationskarten",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "1: Eine Zeugin sah in der Dämmerung ein Tier schwimmen. Zu sehen war der ganze Rücken. Vom Schwanz war nichts zu sehen.",
+      "r": "",
+      "bild": "zeichen:schauen"
+     },
+     {
+      "v": "2: Ein Zeuge sagt: Der Schwanz sah aus, als hätte man ihn von beiden Seiten zusammengedrückt.",
+      "r": "",
+      "bild": "zeichen:fragen"
+     },
+     {
+      "v": "3: Der Eingang der Höhle liegt unter der Wasserlinie.",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 120' width='200' height='120' fill='none' stroke='%23222' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 30h70l25 80h95'/%3E%3Cpath d='M80 55q10-7 20 0t20 0t20 0t20 0t20 0t20 0' stroke='%231769aa'/%3E%3Cellipse cx='88' cy='82' rx='13' ry='11' fill='%23444'/%3E%3C/svg%3E"
+     },
+     {
+      "v": "4: An Land liegen Reste eines großen Fisches, daneben die Spur eines langen, spitz zulaufenden Schwanzes.",
+      "r": "",
+      "bild": "zeichen:lupe"
+     },
+     {
+      "v": "5: Am Steg liegen angefressene Schneckenschalen.",
+      "r": "",
+      "bild": "zeichen:lupe"
+     },
+     {
+      "v": "Aktentisch: Prüft eure Einträge an der Kartei. Wo seid ihr unsicher? Sucht für jedes Tier ein Merkmal, das nur dieses hat.",
+      "r": "",
+      "bild": "zeichen:lesen"
+     }
+    ]
+   },
+   {
+    "id": "k5",
+    "name": "Indizienkärtchen",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "1 ganzer Rücken",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "2 Schwanz zusammengedrückt",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "3 Eingang unter Wasser",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "4 Fischreste",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "5 Schneckenschalen",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k6",
+    "name": "Satzanfänge und neue Meldung",
+    "art": "text",
+    "text": "Für die Tafel:\nEs war …, weil …\nDas Indiz … beweist nichts, weil …\nAußerdem war … am Ufer.\n\nMeldung für die Reflexion:\n„Ich sah nur einen Kopf im Wasser. Am Ufer liegt ein gefällter Baum.“\nSchreibt Tier und Grund auf euren Zettel."
+   },
+   {
+    "id": "k7",
+    "name": "Lösung",
+    "art": "text",
+    "text": "1: Bisam. Vom Biber sieht man nur den Kopf, von der Nutria auch den Schwanz.\n2: Bisam.\n3: Biber oder Bisam, nicht Nutria. Zu Fischotter und Wasserspitzmaus verrät die Akte nichts Genaues.\n4: Fischotter. Team Grün: keiner der drei.\n5: Wasserspitzmaus oder Bisam im Winter. Allein kein Beweis.\n\nIn der Höhle wohnt der Bisam (Indizien 1, 2, 3).\nAußerdem am Ufer war der Fischotter (Indiz 4). Er ist sehr selten und gefährdet.\nMeldung am Ende: Biber."
+   }
   ]
  },
  "blaetter": [
@@ -492,7 +808,7 @@
       [
        "2 Schwanz",
        "[Bisam]",
-       "[die Schwänze der anderen sehen anders aus]"
+       "[Biber: breit und flach; Nutria: drehrund]"
       ],
       [
        "3 Höhleneingang",

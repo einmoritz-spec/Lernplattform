@@ -144,7 +144,7 @@
       "name": "Rahmen und Sätze"
      }
     ],
-    "kommentar": "Am großen Feld wird geklärt, was ein erlaubter Schnitt ist. Gezählt wird in Reihen, nicht einzeln, damit die Teilaufgaben entstehen."
+    "kommentar": "An einer großen Tafel wird geklärt, was ein erlaubter Schnitt ist, bevor Papier zerschnitten wird. Gezählt wird in Reihen, damit nach dem Schnitt Malaufgaben sichtbar sind."
    },
    {
     "phase": "Schneidewerkstatt",
@@ -221,8 +221,8 @@
      3,
      4
     ],
-    "lehrer": "Lässt von verschiedenen Paaren je einen Schnitt 4 mal 6 vorn an die Tafel heften.\nFragt: „Wie können wir sehen, ob einer fehlt?“\nOrdnet mit den Kindern von ganz links nach ganz rechts, dann die Querschnitte darunter von oben nach unten.\nFragt: „Was bleibt immer gleich? Was ändert sich?“",
-    "kinder": "Heften ihre Schnitte an.\nSchlagen vor: „Nach der Größe vom linken Teil.“\nSchieben die Blätter in eine Reihe und finden Lücken: 1, 2, 3, 4, 5 Spalten.\nAntworten: „Immer 24. Links wird größer, rechts kleiner.“",
+    "lehrer": "Lässt von verschiedenen Paaren je einen Schnitt 4 mal 6 an die Tafel heften.\nFragt: „Wie sehen wir, ob einer fehlt?“\nOrdnet mit den Kindern die Längsschnitte nach dem linken Teil, darunter die Querschnitte nach dem oberen Teil.\nHeftet daneben die Schnitte am Feld 3 mal 4 der anderen Paare: „Geht die Ordnung dort auch?“\nFragt: „Was bleibt gleich? Was ändert sich?“",
+    "kinder": "Heften ihre Schnitte an.\nSchlagen vor: „Nach der Größe vom linken Teil.“\nFinden Lücken: links 1, 2, 3, 4, 5 Spalten, oben 1, 2, 3 Reihen.\nDie Paare mit dem kleinen Feld ordnen ihre Schnitte daneben.\nAntworten: „Immer 24. Links wird größer, rechts kleiner.“ „Beim kleinen Feld immer 12.“",
     "medien": [
      {
       "typ": "frei",
@@ -263,8 +263,8 @@
    }
   ],
   "material": "1 Papp-Schokolade 4 mal 6 Stücke (A3), 1 Lineal\n12 Scheren, 12 Klebestifte, 12 Blätter A3, Magnete, 24 kleine Zettel",
-  "notizen": "Didaktischer Schwerpunkt\n– Kern: Ein Punktefeld lässt sich an jeder Reihenkante teilen, beide Teile zusammen sind das Ganze.\n– Das bereitet das Malkreuz vor. Stellenwerte kommen noch nicht vor.\n– Geschrieben werden drei Rechnungen. Die Gleichung in einer Zeile ist nur für Erweitert.\nDifferenzierung\n– Basis: Feld 3 mal 4, Teile zur Kontrolle zählen.\n– Erweitert: 6 mal 8 über Kreuz mit vier Teilaufgaben.\n– Alle heften einen Schnitt an die Ordnung.\nSicherheit\n– Schere nur am Platz, beim Weitergeben Griff voran.\nWenn die Zeit knapp wird\n– Nur die senkrechten Schnitte ordnen.\nFür frühe Kinder\n– Ein Feld zweimal schneiden und prüfen, ob alle Teile zusammen noch 24 ergeben.",
-  "sachanalyse": "Vom Punktefeld zum Malkreuz\n– Das Malkreuz ist eine abstrakte Form davon, Punktefelder in Teilfelder zu zerlegen [[pkbhsm 1]]\n– Beim Malkreuz wird jeder Teil des einen Faktors mit jedem Teil des anderen malgenommen [[pkbhsm 1]]\n– Sicheres Arbeiten mit dem Malkreuz ist Voraussetzung für das schriftliche Verfahren [[pkbmsk8a 153]]\n– Im schriftlichen Verfahren trifft jede Ziffer des einen Faktors auf jede des anderen [[pkbsr 5]]\nAbleiten über Teile\n– Gesprochen als Gruppen: 6 Vierer sind 5 Vierer und noch 1 Vierer [[pkarsv 46]]\n– Beim Zerlegen in Kernaufgaben entstehen Teilaufgaben, etwa 8 · 4 als 5 · 4 und 3 · 4 [[pkarsv 45]]\n– Kernaufgaben mit 1, 2, 5 und 10 merken sich Kinder vergleichsweise schnell [[pkarsv 44]]",
+  "notizen": "Plan B\n– Schneiden dauert zu lang: Die Paare ziehen mit dem Stift eine dicke Linie, statt zu schneiden.\n– Zeit knapp: nur die Längsschnitte ordnen.\nErwartete Ergebnisse\n– Feld 4 mal 6 hat 8 Schnitte, immer 24. Feld 3 mal 4 hat 5 Schnitte, immer 12. Alle Aufgaben stehen auf der Karte Lösungen.\nSicherheit\n– Schere nur am Platz, beim Weitergeben Griff voran.\nOrganisation\n– Basis, Kern und Erweitert sind je vier Paare. Reste sofort in eine Schale je Tisch.",
+  "sachanalyse": "Vom Punktefeld zum Malkreuz\n– Das Malkreuz ist eine abstrakte Form davon, Punktefelder in Teilfelder zu zerlegen [[pkbhsm 1]]\n– Beim Malkreuz wird jeder Teil des einen Faktors mit jedem Teil des anderen malgenommen [[pkbhsm 1]]\n– Sicheres Arbeiten mit dem Malkreuz ist Voraussetzung für das schriftliche Verfahren [[pkbmsk8a 153]]\n– Im schriftlichen Verfahren trifft jede Ziffer des einen Faktors auf jede des anderen [[pkbsr 5]]\nAbleiten über Teile\n– In Gruppensprache ist die Zerlegung leichter zu verstehen: 6 Vierer sind 5 Vierer und 1 Vierer [[pkarsv 46]]\n– Beim Zerlegen in Kernaufgaben entstehen Teilaufgaben, etwa 8 · 4 als 5 · 4 und 3 · 4 [[pkarsv 45]]\n– Kernaufgaben mit 1, 2, 5 und 10 merken sich Kinder vergleichsweise schnell [[pkarsv 44]]",
   "lernvoraussetzungen": "Die Kinder kennen das Malzeichen am Punktefeld, rechnen Grundaufgaben mit 1 bis 5 und addieren bis 50.",
   "lv": {
    "vw": [
@@ -331,12 +331,12 @@
   ],
   "vorher": [
    {
-    "t": "Felderblätter kopieren: 4 mal 6 für 8 Paare, 3 mal 4 für 4 Basis-Paare, 6 mal 8 für 4 Erweitert-Paare",
-    "tage": 1
+    "t": "Papp-Schokolade mit 4 mal 6 Stücken basteln",
+    "tage": 2
    },
    {
-    "t": "Papp-Schokolade mit 24 Stücken basteln",
-    "tage": 2
+    "t": "Kopieren: Blatt 4 mal 6 für 8 Paare, Blatt 3 mal 4 für 4 Paare, Blatt 6 mal 8 für 4 Paare",
+    "tage": 1
    }
   ],
   "karten": [
@@ -352,7 +352,42 @@
     "art": "text",
     "text": "4 mal 6, senkrecht (Spalten): 4·1+4·5, 4·2+4·4, 4·3+4·3, 4·4+4·2, 4·5+4·1.\nWaagerecht (Reihen): 1·6+3·6, 2·6+2·6, 3·6+1·6. Zusammen 8 Schnitte, immer 24.\n3 mal 4: 3·1+3·3, 3·2+3·2, 3·3+3·1, 1·4+2·4, 2·4+1·4. Immer 12.\n6 mal 8 über Kreuz, Beispiel nach 3 Reihen und 5 Spalten: 3·5=15, 3·3=9, 3·5=15, 3·3=9, zusammen 48.\n\nTafel: Das Ganze bleibt gleich. Die Teile ändern sich."
    }
-  ]
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Wo würdest du schneiden?",
+   "min": 6,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Think-Pair-Share"
+   ],
+   "tz": [
+    2,
+    4
+   ],
+   "lehrer": "Zeichnet ein Feld mit 7 Reihen zu 6 Punkten an die Tafel: „7 mal 6 weißt du vielleicht noch nicht. Wo schneidest du, damit beide Teile leicht sind?“\nFragt nach verschiedenen Vorschlägen: „Welcher Schnitt hilft dir am meisten?“",
+   "kinder": "Schlagen vor: „Nach 5 Reihen.“\nRechnen 5 · 6 = 30, 2 · 6 = 12, zusammen 42.\nVergleichen mit anderen Schnitten und begründen ihre Wahl.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "Tafel"
+    }
+   ],
+   "kommentar": "Jetzt wird der Schnitt gezielt gewählt statt nur gefunden. Lohnt sich, wenn die Ordnung an der Tafel schnell steht."
+  },
+  "dida": {
+   "exemplar": "Das Zerschneiden eines Punktefeldes steht für das Verteilungsgesetz: Ein Faktor darf in Teile zerlegt werden, wenn jeder Teil mit dem anderen Faktor malgenommen wird. An 4 mal 6 ist das noch zählbar. Dieselbe Handlung trägt später das Malkreuz.",
+   "gegenwart": "Zweitklässler teilen Schokolade, Kuchenbleche und Bausteinplatten und wissen, dass dabei nichts verschwindet, solange niemand nascht. Beim Einmaleins begegnen ihnen gerade Aufgaben, die sie noch nicht auswendig wissen. Der Schnitt gibt ihnen dafür ein Werkzeug.",
+   "zukunft": "In Klasse 2 und 3 werden schwere Einmaleinsaufgaben aus Kernaufgaben abgeleitet, danach Aufgaben wie 6 · 47 über Zehner und Einer zerlegt. Malkreuz und schriftliches Verfahren sind Fortsetzungen derselben Zerlegung. Vorbereitet wird nur der Gedanke, keine Schreibweise davon.",
+   "struktur": "Ein gerader Schnitt ändert entweder die Zahl der Reihen oder die Länge der Reihen in beiden Teilen, die andere Zahl bleibt. Beide Teilprodukte zusammen ergeben das ursprüngliche Produkt. Die Zahl der möglichen Schnitte hängt von den Zwischenräumen ab: 5 längs und 3 quer.",
+   "zugang": "Zwei Kinder wollen teilen, das ist sofort verständlich und lässt viele Lösungen zu. Die Frage „Habt ihr alle?“ macht aus dem Schneiden ein Forschen. Fragwürdig wird dabei, ob zwei verschiedene Rechnungen wirklich immer dieselbe Summe haben.",
+   "reduktion": "Nur gerade Schnitte von Rand zu Rand, nur zwei Teile, nur für Erweitert vier. Die Klammerschreibweise und der Name des Gesetzes fehlen bewusst. Notiert werden drei einzelne Rechnungen, das ist vollständig und für Klasse 2 lesbar.",
+   "methodik": "Die Schere macht die Zerlegung endgültig sichtbar, ein bloß gezogener Strich wird leicht überlesen. Partnerarbeit mit getauschten Aufgaben hält Handeln und Schreiben zusammen. Geordnet wird erst im Plenum, weil einzelne Paare selten alle Schnitte haben.",
+   "diff": "Alle schneiden, kleben, rechnen und heften an. Basis arbeitet am Feld 3 mal 4 und darf Punkte zählen, der Kern am Feld 4 mal 6, Erweitert schneidet zusätzlich 6 mal 8 über Kreuz. Die Lehrkraft teilt nach dem Einstieg zu: Wer die Stücke dort einzeln zählt, beginnt am kleinen Feld.",
+   "schwierig": "Die Teile werden verschieden beschriftet, etwa 2 · 4 statt 4 · 2: beides gelten lassen und am Teil zeigen, was Reihe und Spalte ist. Ein Kind addiert die Malaufgaben falsch: die Punkte beider Teile nachzählen. Ein gedrehtes Teil verwirrt: die Stücke so aufkleben, wie sie im Feld lagen."
+  }
  },
  "blaetter": [
   {

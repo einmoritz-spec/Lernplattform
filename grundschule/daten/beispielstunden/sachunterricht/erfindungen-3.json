@@ -147,7 +147,7 @@
     "tz": [
      1
     ],
-    "lehrer": "Macht an einer Bahn vor: Seilschlaufe um einen Finger, langsam bis zum zweiten Klebestreifen ziehen. „Tut es weh oder geht es nicht, nimm einen Finger dazu.“\nZeigt die drei Daumenzeichen: runter für schwer, quer für mittel, hoch für leicht.\nGeht von Bahn zu Bahn: „Wie viele Finger? Zeig sie mir.“",
+    "lehrer": "Macht an einer Bahn vor: einen Finger in die Seilschlaufe hängen, langsam bis zum zweiten Klebestreifen ziehen. „Tut es weh oder geht es nicht, nimm einen Finger dazu.“\nZeigt die drei Daumenzeichen: runter für schwer, quer für mittel, hoch für leicht.\nGeht von Bahn zu Bahn: „Wie viele Finger? Zeig sie mir.“",
     "kinder": "Ziehen nacheinander die Kiste von Strich zu Strich. Die anderen gehen daneben mit und zählen die Finger.\nZeigen danach ihre Finger und den Daumen, zum Beispiel vier Finger, Daumen runter.\nSagen: „Das bremst.“",
     "medien": [
      {
@@ -350,7 +350,7 @@
    }
   ],
   "material": "Je Gruppe (6 Gruppen): 1 stabile Klappkiste mit Grifflöchern und etwa 10 Büchern, 1 Springseil, 4 gleich dicke Gymnastikstäbe, 1 Spielzeugauto mit sichtbaren Achsen\nIm Flur oder freien Raum: 6 Bahnen von 2 m, Kreppband\nLehrkraft: 1 Rollbrett, 1 Kamera\nJe Kind: 1 Blatt A4, Buntstifte",
-  "notizen": "Didaktischer Schwerpunkt\n– Die Kinder spüren den Unterschied selbst. Das Wort „Reibung“ muss nicht fallen.\n– Das Rad ist eine Erfindung, die Menschen die Arbeit leichter macht.\nDifferenzierung\n– Basis: Finger zählen, Daumen zeigen, Räder an eine Sache malen.\n– Erweitert: am Spielzeugauto die Achse finden und mit den Stäben vergleichen, in der Zeichnung Achse und Griff ergänzen.\n– Alle ziehen, holen und legen.\nWenn etwas anders läuft\n– Ist der Boden sehr glatt, ist der Unterschied klein. Dann mehr Bücher laden, aber nur so viele, dass zwei Kinder die Kiste anheben können.\n– Frühe Gruppen ziehen die Bahn rückwärts noch einmal.\nSicherheit\n– Langsam ziehen, niemand setzt oder stellt sich auf Kiste oder Rollbrett.\n– Stäbe nur an den Enden anfassen, keine Finger unter die Kiste. Lose Stäbe liegen nie im Gehweg und kommen nach der Probe sofort zurück.\n– Die Kiste immer zu zweit anheben.\nWenn die Zeit knapp wird\n– Das Zeichnen verkürzen, die Sache nur benennen und später malen.",
+  "notizen": "Plan B\n– Zeit knapp: Die Sache nur benennen und später malen.\n– Boden sehr glatt: mehr Bücher laden, aber nur so viele, dass zwei Kinder die Kiste anheben können.\nErwartete Ergebnisse\n– Ohne Rollen mehrere Finger, auf Stäben und Rädern meist einer.\nSicherheit\n– Langsam ziehen, niemand setzt oder stellt sich auf Kiste oder Rollbrett.\n– Stäbe nur an den Enden anfassen, keine Finger unter die Kiste. Lose Stäbe liegen nie im Gehweg.\n– Die Kiste immer zu zweit anheben.\nOrganisation\n– Frühe Gruppen ziehen die Bahn rückwärts noch einmal.",
   "sachanalyse": "Das Rad und seine Vorläufer\n– Das Rad ist seit dem 4. Jahrtausend v. Chr. bekannt und machte den Transport mit dem Wagen möglich [[lmhbc]] [[dpbrad]]\n– Liegt eine Kiste auf Rollen, lässt sie sich viel leichter bewegen als beim Schieben über den Boden [[moelkg 40–41]]\n– Weil Rollen ständig wieder nach vorn müssen, war das Rad an der Achse ein großer Fortschritt [[moelkg 41–42]]\nRäder im Alltag\n– Auch Einkaufswagen, Sackkarre, Kinderwagen, Tretroller und Dreirad sind Fahrzeuge [[lpwe10 21]]\n– Karl von Drais fuhr 1817 erstmals mit seiner Laufmaschine, aus der das Fahrrad wurde [[spfahr]]\n– Carl Benz baute 1886 das erste funktionsfähige Automobil mit Verbrennungsmotor [[dmben]]\nWas Erfindungen verändern\n– Erfindungen verändern, wie Menschen leben, arbeiten und reisen [[lpslsa26 30]]\n– Sie machen Arbeit und Transport leichter [[prsu13 68]]\n– Fahrzeuge brauchen aber Energie, das kann die Umwelt belasten [[prsu13 68]]",
   "lernvoraussetzungen": "Die Kinder kennen Fahrzeuge aus ihrem Alltag und haben schon etwas geschoben oder gezogen. Sie können einfache mündliche Aufträge mit Zeichen befolgen. Lesen ist nicht nötig.",
   "lv": {
@@ -426,6 +426,10 @@
    },
    {
     "t": "Probelauf mit einer vollen Kiste auf dem vorgesehenen Boden: Ohne Stäbe muss das Ziehen mit einem Finger deutlich schwerer sein als mit Stäben",
+    "tage": 3
+   },
+   {
+    "t": "Für die Reserve ausprobieren, ob das Ziehen auf Teppich oder Matte spürbar schwerer ist als auf dem glatten Boden",
     "tage": 3
    },
    {
@@ -515,7 +519,7 @@
      {
       "v": "Schlitten",
       "r": "",
-      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 80' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M15 62h60c14 0 14-16 6-18M22 40h52M28 40v22M66 40v22'/></svg>"
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M4 50h44q14 0 12-14q-1-8-9-6'/><path d='M16 30l-3 20M38 30l3 20'/><path d='M8 28h38' stroke-width='8'/></svg>"
      }
     ]
    },
@@ -550,7 +554,46 @@
     "art": "text",
     "text": "Die Bücher ziehen um\n\nohne Rollen: Daumen runter\nauf Stäben: Daumen hoch, aber Stäbe holen\nauf Rädern: Daumen hoch\n\nMit Rädern geht es leichter."
    }
-  ]
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Räder auf dem Teppich",
+   "min": 5,
+   "soz": [
+    "kl"
+   ],
+   "ort": "Halbkreis",
+   "methoden": [
+    "Versuch",
+    "Unterrichtsgespräch"
+   ],
+   "tz": [
+    1,
+    3
+   ],
+   "lehrer": "Schiebt einen Teppich oder eine dünne Matte an das Ende der Bahn und stellt die Kiste auf dem Rollbrett davor.\nFragt: „Geht es auch hier mit einem Finger? Zeigt erst mit dem Daumen, was ihr glaubt.“\nLässt zwei Kinder nacheinander ziehen und fragt: „Was brauchen Räder, damit sie gut helfen?“",
+   "kinder": "Vermuten mit dem Daumen und ziehen auf den Teppich.\nZeigen die Finger und sagen: „Hier brauche ich mehr.“\nSagen: „Räder mögen einen festen, glatten Weg.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "Rollbrett mit Kiste, 1 Teppich oder dünne Matte"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn die Bilder früh fertig sind. Die Kinder merken, dass Räder viel helfen, aber auch vom Weg abhängen, und vergleichen wieder mit ihren Fingern. Vorher ausprobieren, ob der Unterschied spürbar ist."
+  },
+  "dida": {
+   "exemplar": "Die Bücherkiste steht für jede Last, die für ein Kind allein zu schwer ist. An ihr erfahren die Kinder, was Werkzeuge und Geräte tun: Sie nehmen uns nicht das Ziel ab, aber sie machen den Weg leichter. Das Rad ist dafür das Beispiel, das sie später überall wiederfinden.",
+   "gegenwart": "Erstklässler fahren Roller und Fahrrad, ziehen Ranzenwagen und sitzen im Einkaufswagen. Sie benutzen Räder, ohne darüber nachzudenken. Dass man eine schwere Sache ziehen kann, die man nicht tragen darf, erleben sie beim Aufräumen und beim Einkauf.",
+   "zukunft": "Aus der Erfahrung mit Rollen und Rädern wachsen später das Bauen von Fahrzeugen mit Achsen, die Untersuchung von Reibung und die Frage, wie Erfindungen das Leben verändert haben. Das Zählen der Finger ist ein erster fairer Vergleich.",
+   "struktur": "Wie schwer das Ziehen fällt, hängt davon ab, ob die Kiste über den Boden schleift oder rollt. Stäbe rollen, bleiben aber zurück und müssen nach vorn. Räder an einer Achse rollen und fahren mit. Aus diesem Unterschied folgt, warum das Rad am Fahrzeug praktisch ist.",
+   "zugang": "Das Problem, die Bücher in die Leseecke zu bringen, ist echt und sofort verständlich. Der eigene Finger in der Schlaufe macht „schwer“ und „leicht“ spürbar und zählbar. Fragwürdig wird es, wenn die Stäbe hinten herauskommen und geholt werden müssen.",
+   "bildung": "Bildungsinhalt ist, dass Menschen sich die Arbeit durch Erfindungen leichter machen und dass man das selbst nachprüfen kann. Die Kinder erleben, dass ihre Finger ein Messergebnis liefern und dass sie zu viert eine Last bewegen, die einem allein zu viel ist.",
+   "reduktion": "Verglichen werden nur Schleifen, Rollen auf Stäben und Räder an einer Achse. Die Wörter Reibung und Kraft bleiben weg, die Fingerzahl ersetzt jede Messung in Einheiten. Die Achse wird nur gezeigt, nicht gebaut. Dass Menschen vor sehr langer Zeit Wagen bauten, genügt als Zeitangabe.",
+   "lernaufgabe": "„Bringt die schwere Kiste in die Leseecke. Womit geht es am leichtesten?“ Die Aufgabe hat ein Ziel, das alle sehen, und lässt mehrere Wege offen. Weil das Nachlegen der Stäbe nervt, fragen die Kinder selbst nach etwas Besserem.",
+   "methodik": "Zuerst wird ohne Hilfe gezogen, denn nur so gibt es etwas zu vergleichen. Die Stäbe kommen vor dem Rollbrett, damit der Vorteil der Achse als Lösung eines erlebten Ärgers erscheint. Vier feste Aufgaben mit Bildkarten halten die Vierergruppe in Bewegung. Ein Film über die Geschichte des Rades könnte die eigene Fingerprobe nicht ersetzen.",
+   "diff": "Alle heben an, ziehen, holen Stäbe und malen. Basis zeigt Finger und Daumen und malt Kreise als Räder an eine Sache. Erweitert sucht am Spielzeugauto die Achse und zeichnet Achse und Griff. Die Lehrkraft entscheidet in der Stäbe-Phase: Wer die Rolle „Stab holen“ ohne Zuruf schafft, bekommt das Auto.",
+   "schwierig": "Kinder ziehen ruckartig und die Kiste rutscht von den Stäben: mit ihnen langsam bis fünf zählen. Die Stäbe liegen schräg oder werden vergessen: anhalten lassen und das Schau-Kind fragen, was es sieht. Ein Kind sagt, die Stäbe seien Räder: fragen, ob sie mit der Kiste mitfahren.",
+   "momente": "Beim zweiten Ziehen: Sagt das Kind von sich aus, dass es weniger Finger braucht? Am Spielzeugauto: Zeigt es auf die Achse, wenn gefragt wird, was die Räder festhält? Beim Zeichnen: Sitzen die Räder unten an der Sache, sodass sie rollen könnte?"
+  }
  },
  "blaetter": []
 }

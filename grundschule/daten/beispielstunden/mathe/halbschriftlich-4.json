@@ -130,7 +130,7 @@
     "tz": [
      4
     ],
-    "lehrer": "Hängt Kims Zettel an die Tafel: „38 + 25“ und darunter nur „50   13   63“. Wartet ab.\nFragt: „Kim hat richtig gerechnet. Was hat Kim gemacht?“\nGibt eine halbe Minute allein, dann zu zweit.\nSammelt Deutungen und fragt jedes Mal nach: „Woran siehst du das? Oder rätst du?“\nKündigt an: „Heute geht Rechenpost durch die Klasse. Wer sie bekommt, darf nicht nachfragen.“",
+    "lehrer": "Hängt Kims Zettel an die Tafel: „38 + 25“ und darunter nur „50   13   63“. Wartet ab.\nFragt: „Kim hat richtig gerechnet. Was hat Kim gemacht?“\nGibt eine halbe Minute allein, dann zu zweit.\nSammelt Deutungen und fragt jedes Mal nach: „Woran siehst du das? Oder rätst du?“\nKündigt an: „Heute geht Rechenpost durch die Klasse. Wer sie bekommt, darf nicht nachfragen.“\nNennt das Ziel: „Am Ende schreibst du so, dass niemand raten muss.“",
     "kinder": "Vermuten: „63 ist das Ergebnis.“ „50 ist vielleicht 30 und 20.“\nBesprechen zu zweit und merken: Man muss viel raten.\nSagen zum Beispiel: „Da fehlen die Zeichen.“",
     "medien": [
      {
@@ -155,7 +155,7 @@
     "tz": [
      1
     ],
-    "lehrer": "Teilt die Rollen: In jedem Paar bekommt ein Kind Post A, das andere Post B. Die Aufgabe bleibt bis zum Tausch verdeckt.\nSagt: „Schreib so, dass dein Partnerkind alles nachrechnen kann. Du darfst Zahlen, Rechenzeichen, Wörter und einen Rechenstrich benutzen.“\nGeht herum und fragt: „Was hast du zuerst gerechnet? Steht das schon da?“",
+    "lehrer": "Teilt die Rollen: In jedem Paar rechnet ein Kind Post A, das andere Post B, und kreist den Buchstaben ein.\nSagt: „Stell ein Heft dazwischen. Schreib so, dass dein Partnerkind alles nachrechnen kann. Du darfst Zahlen, Rechenzeichen, Wörter und einen Rechenstrich benutzen.“\nGeht herum und fragt: „Was hast du zuerst gerechnet? Steht das schon da?“",
     "kinder": "Rechnen A: 38 + 25 oder B: 63 − 27 auf ihre Art.\nSchreiben jeden Schritt auf, mit Zahlen, Zeichen oder am Rechenstrich.\nManche legen zuerst mit Zehnerstangen.",
     "medien": [
      {
@@ -168,10 +168,15 @@
      },
      {
       "typ": "frei",
-      "name": "je Kind Zehnerstangen und Einerwürfel bei Bedarf, ein Heft als Sichtschutz"
+      "name": "Zehnerstangen und Einerwürfel, Hefte als Sichtschutz"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Lösungen"
      }
     ],
-    "kommentar": "Zwei verschiedene Aufgaben je Paar sorgen dafür, dass das Partnerkind den Weg wirklich lesen muss. Die Form der Notiz bleibt frei.",
+    "kommentar": "Weil die beiden Kinder verschiedene Aufgaben rechnen, kennt keines den Weg des anderen und muss ihn später wirklich lesen. Die freie Schreibweise sorgt dafür, dass es überhaupt etwas zu vergleichen gibt.",
     "teile": [
      {
       "n": "Basis",
@@ -220,7 +225,12 @@
      },
      {
       "typ": "frei",
-      "name": "je Kind ein grüner Stift"
+      "name": "grüne Stifte"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Lösungen"
      }
     ],
     "kommentar": "Die Rückmeldung zeigt genau auf eine Stelle. Kein Kind muss alles neu schreiben, und Fehler werden als Lesehilfe genutzt.",
@@ -258,12 +268,12 @@
     "tz": [
      4
     ],
-    "lehrer": "Wählt drei verschiedene Zettel aus, möglichst einen mit Rechenstrich, und hängt sie ohne Namenschild auf.\nFragt bei jedem: „Was ist zuerst passiert? Was hilft dir beim Lesen?“\nSchreibt die Antworten als Tipps auf das Plakat und ergänzt, was noch fehlt.",
+    "lehrer": "Wählt drei verschiedene Zettel aus, möglichst einen mit Rechenstrich, knickt die Namenszeile nach hinten und hängt sie auf. Fragt vorher die Kinder, ob ihr Zettel gezeigt werden darf.\nFragt bei jedem: „Was ist zuerst passiert? Was hilft dir beim Lesen?“\nSchreibt die Antworten als Tipps auf das Plakat und ergänzt, was noch fehlt.",
     "kinder": "Lesen fremde Wege laut vor und zeigen die Reihenfolge.\nNennen Tipps: „Jeder Schritt in eine neue Zeile.“ „Plus oder Minus dazuschreiben.“ „Das Ergebnis unterstreichen.“\nWer seinen Zettel erkennt, darf etwas dazu sagen.",
     "medien": [
      {
       "typ": "frei",
-      "name": "Dokumentenkamera oder Magnete, 1 Plakat, dicker Stift"
+      "name": "3 Zettel, 1 Plakat, dicker Stift, Magnete"
      },
      {
       "typ": "karten",
@@ -301,19 +311,24 @@
       "typ": "karten",
       "ref": "k2",
       "name": "Tipp-Plakat"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Lösungen"
      }
     ],
     "kommentar": "Am selben Zettel wie zu Beginn zeigt jedes Kind, was es jetzt anders aufschreibt. Die Blätter werden eingesammelt."
    }
   ],
-  "material": "je Paar Zehnerstangen und Einerwürfel (6 Zehner, 20 Einer je Kind reichen)\nje Kind ein grüner Stift, ein Heft als Sichtschutz\n1 Plakat, dicker Stift, Magnete oder Dokumentenkamera",
+  "material": "Zehnerstangen (6 je Kind) und Einerwürfel (20 je Kind) für die Kinder, die legen\nJe Kind 1 grüner Stift, je Paar 1 Heft als Sichtschutz\n1 Plakat, dicker Stift, Magnete",
   "vorher": [
    {
     "t": "Blatt „Rechenpost“ drucken, für Basis-Kinder das Blatt mit Raster, und je Paar festlegen, wer A und wer B rechnet",
     "tage": 1
    },
    {
-    "t": "Kims Zettel groß auf ein Blatt schreiben",
+    "t": "Kims Zettel groß auf ein Blatt schreiben, zwischen den drei Zahlen breite Lücken lassen",
     "tage": 1
    }
   ],
@@ -322,16 +337,22 @@
     "id": "k1",
     "name": "Kims Zettel",
     "art": "text",
-    "text": "An die Tafel, groß, zwischen den drei Zahlen unten breite Lücken:\n\n38 + 25\n\n50      13      63\n\nBedeutung für die Lehrkraft: 30 + 20 = 50, 8 + 5 = 13, 50 + 13 = 63."
+    "text": "38 + 25\n\n50          13          63"
    },
    {
     "id": "k2",
     "name": "Tipp-Plakat",
     "art": "text",
-    "text": "So kann man meinen Weg lesen\n\n1. Die Aufgabe steht oben.\n2. Jeder Schritt steht in einer neuen Zeile.\n3. Plus und Minus sind dabei.\n4. Die Reihenfolge ist klar.\n5. Das Ergebnis ist unterstrichen.\n\nPost A: 38 + 25 = 63\nPost B: 63 − 27 = 36\nBeispielwege B: 63 − 20 = 43, 43 − 7 = 36 oder 63 − 30 = 33, 33 + 3 = 36"
+    "text": "So kann man meinen Weg lesen\n\n1. Die Aufgabe steht oben.\n2. Jeder Schritt steht in einer neuen Zeile.\n3. Plus und Minus sind dabei.\n4. Die Reihenfolge ist klar.\n5. Das Ergebnis ist unterstrichen."
+   },
+   {
+    "id": "k3",
+    "name": "Lösungen",
+    "art": "text",
+    "text": "Kims Weg: 30 + 20 = 50, 8 + 5 = 13, 50 + 13 = 63\nPost A: 38 + 25 = 63, zum Beispiel 38 + 20 = 58, 58 + 5 = 63\nPost B: 63 − 27 = 36, zum Beispiel 63 − 20 = 43, 43 − 7 = 36 oder 63 − 30 = 33, 33 + 3 = 36\nLückenzettel: 46 + 30 = 76, 76 + 7 = 83 und 72 − 40 = 32, 32 − 5 = 27"
    }
   ],
-  "sachanalyse": "Rechenwege aufschreiben\n– Beim halbschriftlichen Rechnen gibt es keine feste Schreibweise, die Kinder entscheiden selbst, welche Schritte sie als Merkhilfe notieren [[pkbhr 2]]\n– Solche Notizen sind gut gemeint, für Lesende aber oft schwer zu entschlüsseln [[gallin12 26, 28–29]]\n– Eine Kette von Gleichungen kann jeden Weg für Mitschüler lesbar machen [[gallin12 26]]\n– Dafür muss man das Gleichheitszeichen in beide Richtungen lesen können [[gallin12 22]]\nStolperstellen\n– Kinder lassen Rechenschritte aus, wenn ihnen die Schritte einer Strategie nicht klar sind [[pkbhsadd 4]]\n– Das Endergebnis fehlt oder wird aus den Zwischenergebnissen falsch gebildet [[pkbhsadd 4]]\nVoneinander lernen\n– Kinder rechnen „wie ein anderes Kind“ und übertragen den Weg auf weitere Aufgaben [[pkbhsadd 2]]\n– In einer Mathekonferenz tauschen sie sich über ihre Wege aus, geleitet von klaren Aufträgen [[pkbhsplanadd 1–2]]\n– Kinder erklären sich eine Strategie gegenseitig und geben sich Rückmeldung [[pkbhsplanadd 3]]",
+  "sachanalyse": "Rechenwege aufschreiben\n– Beim halbschriftlichen Rechnen gibt es keine feste Schreibweise, die Kinder entscheiden selbst, welche Schritte sie als Merkhilfe notieren [[pkbhr 2]]\n– Gallin hält solche Notizen für didaktisch gut gemeint, für Lesende aber oft schwer zu entschlüsseln [[gallin12 26, 28–29]]\n– Eine Kette von Gleichungen kann jeden Weg für Mitschüler lesbar machen [[gallin12 26]]\n– Dafür muss man das Gleichheitszeichen in beide Richtungen lesen können [[gallin12 22]]\nStolperstellen\n– Kinder lassen Rechenschritte aus, wenn ihnen die Schritte einer Strategie nicht klar sind [[pkbhsadd 4]]\n– Das Endergebnis fehlt oder wird aus den Zwischenergebnissen falsch gebildet [[pkbhsadd 4]]\nVoneinander lernen\n– Kinder rechnen „wie ein anderes Kind“ und übertragen den Weg auf weitere Aufgaben [[pkbhsadd 2]]\n– In einer Mathekonferenz tauschen sie sich über ihre Wege aus, geleitet von klaren Aufträgen [[pkbhsplanadd 1–2]]\n– Kinder erklären sich eine Strategie gegenseitig und geben sich Rückmeldung [[pkbhsplanadd 3]]",
   "lernvoraussetzungen": "Die Kinder rechnen Plus und Minus bis 100, auch über den Zehner, zumindest mit Material, und schreiben einfache Rechnungen auf.",
   "lv": {
    "vw": [
@@ -391,13 +412,54 @@
    "er": [],
    "erT": ""
   },
-  "notizen": "Didaktischer Schwerpunkt\n– Ein Rechenweg ist gut aufgeschrieben, wenn ein anderes Kind jeden Schritt nachrechnen kann.\n– Keine Strategie ist vorgeschrieben. Bewertet wird die Lesbarkeit.\n– Fehler im Rechnen findet das Partnerkind beim Nachrechnen. Auch dort steht ein Fragezeichen.\nBeim Zuschauen\n– 63 − 27 stellenweise führt zu 3 minus 7. Wer so beginnt, legt die 63 mit Stangen und tauscht eine Stange in zehn Einer.\nDifferenzierung\n– Basis: Raster, Zehnerstangen, jeden Schritt legen.\n– Erweitert: zweiter Weg, den kürzeren begründen. Alle schreiben, prüfen und verbessern.\nBasis-Kinder im Paar\n– Ein Basis-Kind rechnet auch den Weg eines starken Kindes nach, mit Material. Bei zwei Wegen genügt einer.\nWenn die Zeit knapp wird\n– Nur zwei Zettel an der Tafel vergleichen. Kims Zettel mündlich retten.",
+  "notizen": "Plan B\n– Wird die Zeit knapp, nur zwei Zettel an der Tafel vergleichen und Kims Zettel mündlich retten.\n– Ist ein Paar unvollständig, prüft das dritte Kind einen Zettel der Lehrkraft.\nErwartet\n– Viele Zettel haben das Ergebnis, aber nicht alle Zeichen. Genau das soll die Rückmeldung zeigen.\n– Rechenfehler findet das Partnerkind beim Nachrechnen und setzt auch dort ein Fragezeichen.\nOrganisation\n– Die Blätter werden eingesammelt. Kein Zettel wird ohne Einverständnis des Kindes aufgehängt.",
   "ziele": [
    "Der Schüler kann bei einer Aufgabe wie 38 + 25 Schritt für Schritt den eigenen Rechenweg aufschreiben.",
    "Der Schüler kann am Zettel des Partnerkindes sorgfältig jeden Schritt nachrechnen.",
    "Der Schüler kann nach der Rückmeldung gezielt die unklare Stelle im eigenen Rechenweg überarbeiten.",
    "Der Schüler kann mit Hilfe von drei Beispielen an der Tafel mit eigenen Worten beschreiben, was einen Rechenweg lesbar macht."
-  ]
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Der Zettel mit der Lücke",
+   "min": 5,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Aufgaben bearbeiten",
+    "Partnerkontrolle"
+   ],
+   "tz": [
+    2,
+    4
+   ],
+   "lehrer": "Schreibt an: „46 + 37.   46 + 30 = 76.   ______.   83.“\nFragt: „Welche Zeile fehlt?“\nSagt dann: „Rechne 72 − 45, lass eine Zeile frei und gib den Zettel weiter.“",
+   "kinder": "Ergänzen: „76 + 7 = 83.“\nSchreiben zum Beispiel 72 − 40 = 32 und lassen den nächsten Schritt frei.\nDas Partnerkind füllt die Lücke und sagt, woran es den Schritt erkannt hat.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "Rückseite des Blattes"
+    },
+    {
+     "typ": "karten",
+     "ref": "k3",
+     "name": "Lösungen"
+    }
+   ],
+   "kommentar": "Eine Lücke lässt sich nur füllen, wenn die anderen Zeilen klar sind, das prüft die Lesbarkeit von einer neuen Seite. Lohnt sich, wenn Tipp-Plakat und Kims Zettel früh fertig sind."
+  },
+  "dida": {
+   "exemplar": "Der Zettel zu 38 + 25 steht für jede Notiz, die jemand anderes lesen soll. An ihr wird deutlich, dass ein richtiges Ergebnis noch nicht zeigt, wie man dazu gekommen ist.",
+   "gegenwart": "Die Kinder schreiben Zettel, Wunschlisten und erste Nachrichten und merken, wenn jemand nachfragen muss. In Mathematik schreiben sie oft nur für sich oder zum Abhaken.",
+   "zukunft": "Nachvollziehbare Wege braucht man in jeder Rechenkonferenz und später bei mehrschrittigen Sachaufgaben. Auch das Prüfen und Berichtigen eines fremden Weges setzt voraus, dass die Schritte sichtbar sind.",
+   "struktur": "Ein Rechenweg besteht aus Ausgangsaufgabe, Teilschritten in einer Reihenfolge und Ergebnis. Jeder Schritt braucht sein Rechenzeichen, und die Zahl, mit der er weiterrechnet, muss vorher entstanden sein. Fehlt eines davon, muss der Leser raten.",
+   "zugang": "Kims Zettel ist ein kleines Rätsel mit richtigem Ergebnis, bei dem selbst sichere Rechner nur vermuten können. Die Rechenpost macht danach aus dem Aufschreiben eine Sache mit Empfänger.",
+   "reduktion": "Vorgegeben ist keine Strategie und keine Schreibweise. Es bleiben zwei Aufgaben mit Zehnerübergang bis 100, eine Plus und eine Minus. Gleichungsketten in einer Zeile werden nicht verlangt, weil das Gleichheitszeichen dafür sehr sicher sein muss.",
+   "methodik": "Erst allein schreiben, dann prüfen lassen: So zeigt jeder Zettel den eigenen Weg und nicht den gemeinsam besprochenen. Haken und Fragezeichen geben eine Rückmeldung, die auch Kinder mit wenig Schreibsprache geben können. Die Tipps entstehen erst danach aus echten Zetteln, sonst würde nur eine Vorlage abgeschrieben.",
+   "diff": "Alle schreiben einen Weg, prüfen einen fremden und verbessern den eigenen. Basis legt jeden Schritt mit Zehnerstangen und schreibt ins Raster, Erweitert schreibt frei und sucht einen zweiten Weg. Wer nach drei Minuten noch keinen Anfang hat, bekommt das Blatt mit Raster.",
+   "schwierig": "Bei 63 − 27 wird aus 3 minus 7 eine 4: Die 63 wird mit Stangen gelegt und eine Stange in zehn Einer getauscht. Das Partnerkind hakt alles ungelesen ab: Es liest eine Zeile laut vor und sagt, woher die erste Zahl kommt. Ein Kind will nach der Rückmeldung alles löschen: Es ergänzt nur die eine Stelle in anderer Farbe."
+  }
  },
  "blaetter": [
   {
@@ -455,7 +517,7 @@
    "s": {
     "titel": "Rechenpost",
     "groesse": 15,
-    "lin": "2",
+    "lin": "k7",
     "klasse": "2"
    },
    "bs": [
@@ -478,32 +540,24 @@
      "anw": "Zuerst:",
      "loesung": "A: 38 + 20 = 58. B: 63 − 20 = 43.",
      "niveau": 0,
-     "z": 2,
-     "lin": "2"
+     "z": 3,
+     "lin": "k7"
     },
     {
      "typ": "aufgabe",
      "anw": "Dann:",
      "loesung": "A: 58 + 5 = 63. B: 43 − 7 = 36.",
      "niveau": 0,
-     "z": 2,
-     "lin": "2"
-    },
-    {
-     "typ": "aufgabe",
-     "anw": "Vielleicht noch:",
-     "loesung": "Nur wenn ein dritter Schritt nötig ist.",
-     "niveau": 0,
-     "z": 1,
-     "lin": "2"
+     "z": 4,
+     "lin": "k7"
     },
     {
      "typ": "aufgabe",
      "anw": "Am Ende habe ich:",
      "loesung": "A: 63. B: 36.",
      "niveau": 0,
-     "z": 1,
-     "lin": "2"
+     "z": 2,
+     "lin": "k7"
     },
     {
      "typ": "kasten",

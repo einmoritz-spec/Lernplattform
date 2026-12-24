@@ -218,7 +218,7 @@
     "soz": [
      "pa"
     ],
-    "ort": "Halbkreis",
+    "ort": "Sitzkreis",
     "methoden": [
      "Kugellager"
     ],
@@ -226,7 +226,7 @@
      1,
      2
     ],
-    "lehrer": "Stellt zwei Kreise gegenüber auf, innen und außen.\nZeigt die Zeichenkarten: Winken, Nicken, Lächeln, Faust an Faust, ohne Anfassen. Macht alle vor.\nMacht mit einem Kind vor: „Wie möchtest du begrüßt werden?“ Das Kind zeigt auf eine Karte, dann grüßt man so und sagt dazu einen der Grüße.\nGibt ein Zeichen zum Wechseln; der Außenkreis rückt einen Platz weiter. Macht vier Runden.",
+    "lehrer": "Stellt die Kinder in zwei Kreisen auf, innen und außen, je zwölf, sodass sich immer zwei ansehen.\nZeigt die Zeichenkarten: Winken, Nicken, Lächeln, Faust an Faust, ohne Anfassen. Macht alle vor.\nMacht mit einem Kind vor: „Wie möchtest du begrüßt werden?“ Das Kind zeigt auf eine Karte, dann grüßt man so und sagt dazu einen der Grüße.\nGibt ein Zeichen zum Wechseln; der Außenkreis rückt einen Platz weiter. Macht vier Runden.",
     "kinder": "Fragen das Gegenüber und warten auf die Antwort.\nGrüßen in der gewünschten Art und sagen ein Grußwort.\nSagen auch Nein: „Lieber ohne Anfassen.“\nRücken beim Zeichen weiter.",
     "medien": [
      {
@@ -283,7 +283,7 @@
      },
      {
       "typ": "frei",
-      "name": "Buntstifte, Scheren sind nicht nötig"
+      "name": "Buntstifte"
      }
     ],
     "kommentar": "Jedes Kind entscheidet in Ruhe für sich. Das Bild ersetzt Schrift und macht den Wunsch für andere sichtbar.",
@@ -322,7 +322,7 @@
      1,
      4
     ],
-    "lehrer": "Befestigt die Zeichenkarten in der Mitte der Papiertür, rundherum die gemalten Karten der Kinder.\nZeigt auf zwei Zeichen: „Welches ist der richtige Gruß?“\nFragt: „Was mache ich, wenn jemand nicht berührt werden will?“\nErklärt den Türdienst: „Morgen steht ein Kind an der Tür. Du zeigst auf ein Zeichen und wirst so begrüßt.“\nVerabschiedet mit einem Gruß aus der Stunde.",
+    "lehrer": "Klebt oben an die Papiertür die fünf Grußkarten, in die Mitte die Zeichenkarten, rundherum die gemalten Karten der Kinder.\nZeigt auf zwei Zeichen: „Welches ist der richtige Gruß?“\nFragt: „Was mache ich, wenn jemand nicht berührt werden will?“\nErklärt den Türdienst: „Morgen steht ein Kind an der Tür. Du zeigst auf ein Zeichen und wirst so begrüßt.“\nVerabschiedet mit einem Gruß aus der Stunde.",
     "kinder": "Antworten: „Beide sind richtig, es kommt darauf an, was der andere mag.“\nSagen: „Dann winke ich nur.“\nProbieren an der Tür den Gruß ihrer Wahl.",
     "medien": [
      {
@@ -333,13 +333,18 @@
       "typ": "karten",
       "ref": "k2",
       "name": "Zeichenkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Grußkarten"
      }
     ],
     "kommentar": "Die Tür wird am nächsten Morgen benutzt und hält so die Stunde in Gebrauch. Die Frage nach dem richtigen Gruß führt zum Kern."
    }
   ],
   "reserve": {
-   "phase": "Didaktische Reserve: Wer bin ich beim Grüßen?",
+   "phase": "Didaktische Reserve: Welcher Gruß passt?",
    "min": 5,
    "soz": [
     "kl"
@@ -354,12 +359,7 @@
    ],
    "lehrer": "Nennt nacheinander drei Situationen, „Oma am Bahnhof“, „ein neues Kind in der Klasse“, „ein Freund, der traurig ist“: „Welchen Gruß würdest du anbieten? Und wie fragst du?“",
    "kinder": "Spielen zu zweit die Begrüßung vor und fragen zuerst.",
-   "medien": [
-    {
-     "typ": "frei",
-     "name": "die drei Situationen aus dem Lehrerimpuls"
-    }
-   ],
+   "medien": [],
    "kommentar": "Lohnt sich, wenn das Malen schnell geht. Die Kinder merken, dass der passende Gruß von Person und Lage abhängt und dass Fragen immer geht. Für das Ziel ist sie nicht nötig."
   },
   "vorher": [
@@ -452,7 +452,7 @@
     "saetze": 1,
     "liste": [
      {
-      "v": "So begrüße mich:",
+      "v": "So grüßt du mich:",
       "r": "",
       "bild": "malen",
       "n": 24

@@ -18,16 +18,16 @@
     "t": "das Alphabet als Ordnungsprinzip nutzen sowie Wörter analog und digital nachschlagen, überprüfen und berichtigen"
    }
   },
-  "grobziel2": "Schreibungen mit Arbeitstechniken kontrollieren, berichtigen und eine begründete Empfehlung schreiben",
+  "grobziel2": "Analoge und digitale Rechtschreibhilfen unterscheiden und zur Frage passend verwenden",
   "grobMeta2": {
    "th": [
     "sach",
     "methode"
    ],
-   "kb": "Schreiben",
+   "kb": "Sich mit Texten und anderen Medien auseinandersetzen",
    "quelle": {
-    "id": "th26-d-11",
-    "t": "Arbeitstechniken zum Kontrollieren und Berichtigen verwenden"
+    "id": "th26-d-medienangebot",
+    "t": "analoge und digitale Text- und Medienformate unterscheiden und zweckgerecht verwenden"
    }
   },
   "kinderziel": "Heute teste ich, welches Werkzeug bei welcher Frage hilft.",
@@ -45,7 +45,7 @@
      "sozial"
     ],
     "ab": "II",
-    "kb": "Sprache und Sprachgebrauch untersuchen",
+    "kb": "Sich mit Texten und anderen Medien auseinandersetzen",
     "diff": {
      "an": true,
      "basis": "durch Auswahl aus den Prüfpunktkarten",
@@ -65,7 +65,7 @@
      "methode"
     ],
     "ab": "II",
-    "kb": "Schreiben",
+    "kb": "Sprache und Sprachgebrauch untersuchen",
     "diff": {
      "an": true,
      "basis": "mit drei Testfällen und Ankreuzen",
@@ -128,7 +128,7 @@
     "tz": [
      3
     ],
-    "lehrer": "Schreibt auf dem Tablet, mit dem Beamer sichtbar: „Er ist einen Apfel.“\nWartet, bis die Kinder die Prüfung ansehen: Kein roter Strich.\nFragt: „Stimmt der Satz also?“ und lässt zu zweit beraten.\nSammelt Vermutungen und schreibt an die Tafel: „Welches Werkzeug hilft wann?“",
+    "lehrer": "Schreibt auf dem Tablet, mit dem Beamer sichtbar: „Er ist einen Apfel.“\nWartet, bis die Kinder hinsehen: Kein roter Strich.\nFragt: „Stimmt der Satz also?“ und lässt zu zweit beraten.\nSchreibt die Frage an die Tafel: „Welches Werkzeug hilft wann?“ und sagt: „Am Ende schreibt ihr der Klasse 3 eine Empfehlung.“",
     "kinder": "Lesen den Satz und sehen keine Markierung.\nMerken: „Er isst einen Apfel, da fehlt ein s.“\nVermuten: „Die Prüfung kennt das Wort ist, also sagt sie nichts.“",
     "medien": [
      {
@@ -141,7 +141,7 @@
       "name": "Testsatz und Forschungsfrage"
      }
     ],
-    "kommentar": "Der Fehler ist klein, die Folge groß. Die Kinder merken, dass ein Werkzeug nicht alles prüft.",
+    "kommentar": "Ein Fehler, den die Technik nicht meldet, erschüttert das Vertrauen in den fehlenden roten Strich. Daraus wird die Forschungsfrage der Stunde.",
     "kommentarAp": "Alle können den Satz beurteilen. Dass die Technik etwas übersieht, macht neugierig."
    },
    {
@@ -176,7 +176,7 @@
       "name": "6 Placemat-Bögen A3"
      }
     ],
-    "kommentar": "Wer die Kriterien selbst wählt, kann sie später begründen und prüft nicht nur nach Gefühl.",
+    "kommentar": "Wer Prüfpunkte vor dem Test festlegt, kann danach nicht nur nach Gefallen urteilen. Jedes Kind schreibt erst allein, bevor das Team sich einigt.",
     "kommentarAp": "Die Placemat gibt jedem Kind zuerst eine eigene Stimme.",
     "auftrag": [
      "12 Minuten",
@@ -235,7 +235,7 @@
       "name": "Timer"
      }
     ],
-    "kommentar": "Dieselben Fälle für alle Werkzeuge machen den Vergleich fair. Die Rollen halten jedes Kind im Tun.",
+    "kommentar": "Dieselben Fälle an allen drei Werkzeugen machen die Ergebnisse vergleichbar. Die wechselnden Rollen sorgen dafür, dass jedes Kind jedes Werkzeug bedient.",
     "kommentarAp": "Die Rollen wechseln, so dominiert niemand das Tablet. Fehlschläge zählen als Ergebnis.",
     "auftrag": [
      "30 Minuten",
@@ -283,11 +283,13 @@
     "methoden": [
      "Bewegungspause"
     ],
-    "tz": [],
+    "tz": [
+     4
+    ],
     "lehrer": "Ruft Werkzeugfragen: „Ich weiß nicht, wie ritt heißt.“ Die Kinder zeigen Buch (Arme wie Seiten), Tablet (Tippen) oder Kopf (Finger an die Stirn).\nMacht vier Runden.",
     "kinder": "Stehen auf und zeigen ihre Wahl mit einer Geste.",
     "medien": [],
-    "kommentar": "Die Werkzeugwahl wird spielerisch geübt, während sich alle bewegen.",
+    "kommentar": "Die Gesten verlangen nach der langen Testarbeit eine schnelle Wahl und bereiten die Empfehlung vor.",
     "kommentarAp": "Bewegung nach der langen Testarbeit."
    },
    {
@@ -318,7 +320,7 @@
       "name": "Erwartete Ergebnisse"
      }
     ],
-    "kommentar": "Strittige Ergebnisse werden am Buch belegt. So wird Glauben durch Nachprüfen ersetzt.",
+    "kommentar": "Wo zwei Werkzeuge Verschiedenes sagen, zählt der Beleg. Die Kinder zeigen die Stelle und lesen sie vor.",
     "kommentarAp": "Kritik an Ergebnissen, nicht an Kindern."
    },
    {
@@ -354,7 +356,7 @@
       "name": "Plakat A2, dicke Stifte"
      }
     ],
-    "kommentar": "Die Empfehlung an Jüngere verlangt, das Urteil verständlich zu formulieren.",
+    "kommentar": "Eine Empfehlung für Jüngere zwingt dazu, aus einzelnen Testergebnissen eine allgemeine Aussage mit Grund zu machen.",
     "kommentarAp": "Jedes Kind schreibt selbst, bevor die Gruppe auswählt.",
     "auftrag": [
      "14 Minuten",
@@ -403,12 +405,12 @@
       "name": "Testsatz und Forschungsfrage"
      }
     ],
-    "kommentar": "Zum Schluss wird aus dem Test eine Gewohnheit: Frage, Werkzeug, Prüfen.",
+    "kommentar": "Die Rückkehr zum Apfelsatz prüft, ob die Kinder jetzt selbst lesen und gezielt nachschlagen würden.",
     "kommentarAp": "Die Zielscheibe erlaubt auch leisen Kindern eine Antwort."
    }
   ],
   "material": "6 Grundschulwörterbücher\n6 Tablets mit Stoppuhr, Textprogramm und vorher geprüftem Online-Wörterbuch\n1 Tablet mit Beamer für die Lehrkraft\n6 Placemat-Bögen A3, 1 Plakat A2, Tafel\nArbeitsblatt für 24 Kinder, 24 Klebepunkte",
-  "notizen": "Didaktischer Schwerpunkt\n– Kern: Verschiedene Werkzeuge helfen verschieden gut. Man wählt nach der Frage und prüft.\n– Das Nachschlagen selbst wird vorausgesetzt.\nSicherheit und Datenschutz\n– Nur eine vorher geprüfte Seite ohne Anmeldung und möglichst ohne Werbung. Keine Namen eingeben.\nDifferenzierung\n– Basis: drei Testfälle, Ankreuzen, Satzbausteine.\n– Erweitert: vierter Fall, eigene Falle, Warnung formulieren.\nPlan B ohne Internet\n– Nur Buch und Textprogramm vergleichen und die Online-Spalte streichen.\nWenn die Zeit knapp wird\n– Die Empfehlung gemeinsam an der Tafel formulieren.",
+  "notizen": "Plan B\n– Ohne Internet nur Buch und Textprogramm vergleichen, die Online-Spalte streichen.\n– Markiert die Prüfung den Apfelsatz, den Satz „Ich sehe das Mehr.“ zeigen.\nErwartete Ergebnisse\n– Stehen auf der Karte. Was die Online-Seite zeigt, hängt von der gewählten Seite ab.\nOrganisation\n– Sechs Teams zu vier Kindern, Rollen wechseln nach jedem Fall.\nSicherheit und Datenschutz\n– Nur eine vorher geprüfte Seite ohne Anmeldung und möglichst ohne Werbung. Keine Namen eingeben.\nWenn die Zeit knapp wird\n– Die Empfehlung gemeinsam an der Tafel formulieren.\n– Jedes Team testet nur drei Fälle.",
   "sachanalyse": "Was das Wörterbuch kann\n– Wenn man unsicher ist, wie ein Wort geschrieben wird, hilft das Nachschlagen, dort stehen die Wörter korrekt [[gwb 204]]\n– Verben sucht man in der Grundform, etwa „sie ist geritten“ bei reiten [[gwb 5–7]]\n– Ein Pfeil führt bei manchen Verben zum Grundwort, ein Strich zeigt, wie man trennt [[gwb 3]]\n– Hinten gibt es unter anderem Merkwörter, schwierige Verbformen und „Sag es besser“ [[gwb 3]]\nKontrollieren\n– Nach dem Schreiben liest man noch einmal genau durch und prüft Wort für Wort, auch rückwärts [[gwb 205]]\n– Bei Unsicherheit markiert man das Wort, sucht eine Strategie und schlägt nach, etwa bei Kängurus [[gwb 205]]\n– Schwierige Wörter schlägt man immer wieder nach und prüft die Schreibung [[ssf 58]]\n– Ein Grundschulwörterbuch enthält rund 11 500 Wörter [[gwb 4]]",
   "lernvoraussetzungen": "Die Kinder schlagen selbstständig nach und bilden die Grundform. Sie schreiben kurze Texte am Tablet und arbeiten in Teams.",
   "lv": {
@@ -606,7 +608,41 @@
      }
     ]
    }
-  ]
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Der Fehlersatz für die Nachbarn",
+   "min": 8,
+   "soz": [
+    "ga"
+   ],
+   "ort": "Tischgruppen",
+   "methoden": [
+    "Lernspiel"
+   ],
+   "tz": [
+    3
+   ],
+   "lehrer": "Sagt: „Schreibt einen Satz mit genau einem Fehler, den die Prüfung nicht merkt. Testet ihn selbst.“\nLässt die Sätze zwischen den Teams tauschen: „Findet den Fehler und belegt die richtige Schreibung im Buch.“",
+   "kinder": "Erfinden zum Beispiel „Ich habe das Rat repariert.“ und prüfen ihn am Tablet.\nTauschen, suchen den Fehler und zeigen die Stelle im Wörterbuch.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "Tablets, Wörterbücher, 6 Zettel"
+    }
+   ],
+   "kommentar": "Lohnt sich für schnelle Teams. Wer eine Falle baut, muss verstanden haben, was die Prüfung überhaupt vergleichen kann."
+  },
+  "dida": {
+   "exemplar": "Der Vergleich von Buch, Online-Wörterbuch und Prüfung steht für jede Wahl eines Hilfsmittels. Die Kinder erfahren an wenigen Fällen, dass ein Werkzeug nur beantwortet, wofür es gebaut ist, und dass ein fehlender Hinweis kein Beweis ist.",
+   "gegenwart": "Viertklässler tippen auf Tablets und Telefonen und sehen rote Striche und Wortvorschläge. Viele halten einen Text ohne Markierung für richtig und wählen den ersten Vorschlag.",
+   "zukunft": "Ab Klasse 5 entstehen Referate und längere Texte am Rechner. Dort müssen die Kinder selbst entscheiden, wann sie der Prüfung folgen, wann sie nachschlagen und wie sie eine Quelle vergleichen.",
+   "struktur": "Jedes Werkzeug verlangt eine andere Eingabe und gibt eine andere Art von Antwort. Die Prüfung vergleicht, was schon dasteht, das Wörterbuch braucht die Suchform und erklärt das Wort. Deshalb hängt die richtige Wahl davon ab, welche Frage man hat.",
+   "zugang": "Ein falscher Satz ohne roten Strich widerspricht der Erwartung der Kinder. Der Warentest gibt ihnen eine vertraute Form, das Problem selbst zu untersuchen.",
+   "reduktion": "Verglichen werden drei Hilfen an vier Fällen. Wie eine Prüfsoftware arbeitet, Spracheingabe und Suchmaschinen bleiben weg. „Die Prüfung erkennt nur unbekannte Wörter“ wäre zu einfach, denn manche Programme prüfen auch Grammatik, deshalb wird jeder Fall vorher ausprobiert und jedes Ergebnis als Ergebnis dieses Geräts behandelt.",
+   "methodik": "Erst werden Prüfpunkte festgelegt, dann wird getestet, dann geurteilt, so entsteht das Urteil aus Befunden. Ein Lehrervortrag über Vor- und Nachteile wäre viel kürzer, ließe aber nicht erleben, dass die Prüfung schweigt. Gearbeitet wird in Viererteams mit Rollen, weil pro Team nur ein Tablet und ein Buch nötig sind.",
+   "diff": "Alle testen an denselben Werkzeugen und formulieren eine Empfehlung. Basis testet drei Fälle und nutzt die Satzanfänge, Erweitert testet den vierten Fall, erfindet eine Falle und erklärt sie. Die Lehrkraft gibt die vierte Aufgabe frei, wenn ein Team die ersten drei Fälle mit Beleg eingetragen hat.",
+   "schwierig": "Teams tippen „er ritt“ ins Online-Wörterbuch und finden nichts Passendes, dann fragt die Lehrkraft nach der Grundform. Ein Kind hält das Tablet für alle, hier greift der Rollenwechsel nach jedem Fall. Beim Urteil heißt es schnell „Das Tablet ist besser“, die Lehrkraft fragt dann: bei welcher Frage und nach welchem Prüfpunkt."
+  }
  },
  "blaetter": [
   {

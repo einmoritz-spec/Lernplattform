@@ -6,7 +6,7 @@
  "dauer": 90,
  "funktion": "Erarbeitung",
  "plan": {
-  "grobziel": "Die Bedeutung des Wassers und des gesunden Bodens für das erfolgreiche und nachhaltige Gärtnern erklären",
+  "grobziel": "Die Bedeutung des Wassers und eines gesunden Bodens für das Gärtnern erklären",
   "grobMeta": {
    "th": [
     "sach",
@@ -54,7 +54,7 @@
     "diff": {
      "an": true,
      "basis": "mit den Rollen Gießen oder Uhr und dem Eintragen der Milliliter",
-     "erw": "mit den Rollen Ablesen oder Prüfen und einer beschrifteten Schichtenzeichnung"
+     "erw": "mit den Rollen Ablesen oder Aufschreiben und einer beschrifteten Schichtenzeichnung"
     }
    },
    {
@@ -113,20 +113,28 @@
      "Erzählen",
      "Kreisgespräch"
     ],
-    "tz": [],
-    "lehrer": "Stellt drei Schalen mit trockener Erde auf ein weißes Tuch, beschriftet nur mit A, B und C. Wartet.\nLiest die Meldung vor: „Gestern habe ich drei Beete gleich gegossen. Heute ist eines schon wieder knochentrocken. Wer hilft? Eure Gärtnerin Frau Okafor.“\nFragt: „In welcher Erde bleibt das Wasser wohl am längsten? Woran willst du das sehen?“\nSchreibt die Vermutungen mit Strichen an und hält die Forscherfrage fest: Welche Erde hält das Wasser, welche lässt es weg?",
+    "tz": [
+     3
+    ],
+    "lehrer": "Stellt drei Schalen mit trockener Erde auf ein weißes Tuch, beschriftet nur mit A, B und C. Wartet.\nLiest die Meldung vor: „Gestern habe ich drei Beete gleich gegossen. Heute ist eines schon wieder knochentrocken. Wer hilft?“\nSagt: „Ich habe euch drei Erden mitgebracht. In welcher bleibt das Wasser wohl am längsten? Woran willst du das sehen?“\nSchreibt die Vermutungen mit Strichen an und hält die Forscherfrage fest: Welche Erde hält das Wasser, welche lässt es durch?",
     "kinder": "Schauen und beschreiben, ohne anzufassen: „B ist dunkler“, „A sieht aus wie Sand“.\nHören die Meldung.\nVermuten und nennen ein Merkmal, zum Beispiel Farbe oder Körner.\nMelden sich für A, B oder C.",
     "medien": [
      {
       "typ": "frei",
-      "name": "3 Schalen mit den trockenen Proben A, B, C"
+      "name": "3 Schalen mit den trockenen Proben A, B, C auf einem weißen Tuch"
      },
      {
-      "typ": "frei",
-      "name": "Tafel"
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Meldung der Gärtnerin"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Tafelbild"
      }
     ],
-    "kommentar": "Die verdeckte Herkunft verhindert, dass die Kinder nur ihr Vorwissen über Sand aufsagen. Die Vermutung nach der Farbe wird festgehalten, weil sie später überprüft wird."
+    "kommentar": "Die Herkunft bleibt verdeckt, damit die Kinder die Erde ansehen statt ein Wort wie „Sand“ aufzurufen. Die Vermutung nach der Farbe wird festgehalten, weil sie später geprüft wird."
    },
    {
     "phase": "Schlämmprobe ansetzen",
@@ -142,12 +150,12 @@
     "tz": [
      2
     ],
-    "lehrer": "Zeigt an einer Flasche: knapp zur Hälfte Erde, Wasser bis kurz unter den Rand, fest zudrehen.\nGibt je Gruppe eine Flasche und eine Probe: Gruppen 1 und 2 nehmen A, 3 und 4 B, 5 und 6 C.\nGibt das Zeichen zum Schütteln und stoppt nach einer Minute.\nSagt: „Jetzt stellt die Flaschen auf die Fensterbank. Ab jetzt berührt sie niemand mehr.“",
-    "kinder": "Sehen zu und nennen die Schritte.\nFüllen mit Löffel und Messbecher ein und beschriften die Flasche.\nSchütteln reihum, jedes Kind etwa 15 Sekunden.\nStellen die sechs Flaschen nach A, B, C geordnet ab.",
+    "lehrer": "Zeigt an einer Flasche: knapp zur Hälfte Erde, Wasser bis kurz unter den Rand, fest zudrehen.\nGibt je Gruppe eine Flasche und eine Probe: Gruppen 1 und 2 nehmen A, 3 und 4 B, 5 und 6 C.\nGibt das Zeichen zum Schütteln und stoppt nach einer Minute.\nSagt: „Stellt die Flaschen auf die Fensterbank. Ab jetzt berührt sie niemand mehr.“",
+    "kinder": "Sehen zu und nennen die Schritte.\nFüllen mit Löffel und Trichter ein und beschriften die Flasche.\nSchütteln reihum, jedes Kind etwa 15 Sekunden.\nStellen die sechs Flaschen nach A, B, C geordnet ab.",
     "medien": [
      {
       "typ": "frei",
-      "name": "6 durchsichtige Plastikflaschen 0,5 l mit Deckel, Trichter aus Papier, Wasser"
+      "name": "6 durchsichtige Flaschen 0,5 l mit Deckel, Trichter aus Papier, Löffel, Wasser"
      },
      {
       "typ": "werkz",
@@ -155,7 +163,7 @@
       "name": "Timer"
      }
     ],
-    "kommentar": "Die Probe braucht Ruhe und steht deshalb am Anfang. Die Kinder lesen sie erst viel später ab und haben bis dahin eine echte offene Frage.",
+    "kommentar": "Die Schichten brauchen Ruhe, deshalb wird zuerst angesetzt. Bis zum Ablesen bleibt eine echte offene Frage im Raum.",
     "auftrag": [
      "8 Minuten",
      "Füllt ein, schüttelt eine Minute und stellt die Flasche ruhig ab.",
@@ -180,8 +188,8 @@
     "tz": [
      1
     ],
-    "lehrer": "Macht vor: eine walnussgroße, leicht feuchte Probe zur Kugel drücken, dann eine Wurst rollen, halb so dick wie ein Bleistift.\nSchreibt die Hilfe an: bröselt und Körner deutlich fühlbar: viel Sand. Wurst wird rissig: eher Lehm. Glänzt und fühlt sich wie Butter an: viel Ton.\nVerteilt Protokoll und die feuchten Proben.\nFragt an den Tischen: „Was fühlst du zwischen den Fingern? Knirscht es, wenn du die Erde zwischen den Fingern reibst?“",
-    "kinder": "Sehen zu und beschreiben die drei Merkmale.\nLesen die Tafelhilfe.\nJedes Kind prüft nacheinander A, B und C und wischt dazwischen die Finger am Tuch ab.\nVergleichen in der Gruppe, prüfen Uneinigkeiten noch einmal und tragen ein.",
+    "lehrer": "Macht vor: eine walnussgroße, leicht feuchte Probe zur Kugel drücken, dann eine Wurst rollen, halb so dick wie ein Bleistift.\nZeigt die Tafelhilfe und spricht die drei Merkmale.\nVerteilt Protokoll und die feuchten Proben.\nFragt an den Tischen: „Was fühlst du zwischen den Fingern? Knirscht es? Woran erkennst du das?“\nLässt am Ende jede Gruppe für A, B und C ein Wort sagen und schreibt es in die Tafeltabelle.",
+    "kinder": "Sehen zu und beschreiben die drei Merkmale.\nJedes Kind prüft nacheinander A, B und C und wischt dazwischen die Finger am Tuch ab.\nVergleichen in der Gruppe, rollen bei Streit neu und tragen ein.\nNennen ihr Ergebnis für die Tafel.",
     "medien": [
      {
       "typ": "blatt",
@@ -192,19 +200,20 @@
       "name": "je Gruppe die feuchten Proben A, B, C und ein altes Tuch"
      },
      {
-      "typ": "frei",
+      "typ": "karten",
+      "ref": "k4",
       "name": "Tafelbild"
      }
     ],
-    "kommentar": "Die Hand liefert eine erste Spur, die ohne Geräte auskommt. Alle prüfen selbst, denn die Unterschiede lassen sich nicht durch Zuschauen lernen.",
+    "kommentar": "Die Unterschiede sitzen in den Fingern und lassen sich nicht durch Zusehen lernen. Die Tafeltabelle legt die erste Spur offen, bevor die Messung sie bestätigen oder stören kann.",
     "auftrag": [
      "18 Minuten",
      "Fühlt, rollt und entscheidet.",
      "Zu viert, jedes Kind fühlt selbst",
      "Tafelhilfe mit den drei Merkmalen",
      "Fertig, wenn für A, B und C eine Bodenart eingetragen ist.",
-     "Zwei Kinder vergleichen ihr Ergebnis, bei Streit wird neu gerollt.",
-     "Fingerprobe im Bodenlabor"
+     "Jede Gruppe nennt ihr Wort für die Tafel.",
+     "Fingerprobe"
     ]
    },
    {
@@ -223,10 +232,10 @@
     "medien": [
      {
       "typ": "frei",
-      "name": "Seife, Handtücher"
+      "name": "Waschbecken oder 3 Waschschüsseln, Seife, Handtücher, 18 vorbereitete Flaschentrichter"
      }
     ],
-    "kommentar": "Nach der Arbeit mit Erde ist Waschen nötig. Die Pause überbrückt das Warten am Becken und schafft Zeit für den Umbau."
+    "kommentar": "Nach der Arbeit mit Erde muss gewaschen werden. Das Spiel überbrückt das Warten und wiederholt die Fühlmerkmale, während die Trichter aufgebaut werden."
    },
    {
     "phase": "Spur 2: Die Durchlaufprobe",
@@ -242,8 +251,8 @@
     "tz": [
      2
     ],
-    "lehrer": "Zeigt den Aufbau: Filtertüte in den Flaschentrichter, 100 ml trockene Erde hinein.\nFragt: „Was muss bei allen drei Proben gleich sein, damit der Vergleich fair ist?“\nVerteilt die Rollen: Gießen, Uhr, Ablesen, Aufschreiben.\nLässt gleichzeitig je 100 ml Wasser langsam aufgießen und startet 5 Minuten.\nFragt in der Wartezeit: „Wo tropft es zuerst? Wo ist das restliche Wasser geblieben?“",
-    "kinder": "Füllen die drei Trichter.\nAntworten: „Gleich viel Erde, gleich viel Wasser, gleich lange warten.“\nÜbernehmen ihre Rolle.\nGießen, beobachten die Tropfen und gießen nach 5 Minuten das Durchgelaufene in den Messbecher.\nTragen die Milliliter ein und vermuten: „Der Rest steckt noch in der Erde.“",
+    "lehrer": "Zeigt den Aufbau: Filtertüte in den Flaschentrichter, 100 ml trockene Erde hinein.\nFragt: „Was muss bei allen drei Proben gleich sein, damit der Vergleich fair ist?“\nVerteilt die Rollenkarten.\nLässt gleichzeitig je 100 ml Wasser langsam aufgießen und startet 5 Minuten.\nFragt in der Wartezeit: „Wo tropft es zuerst? Steht oben noch Wasser? Wo ist das übrige Wasser?“",
+    "kinder": "Füllen die drei Trichter.\nAntworten: „Gleich viel Erde, gleich viel Wasser, gleich lange warten.“\nÜbernehmen ihre Rolle.\nGießen, beobachten die Tropfen und gießen nach 5 Minuten das Durchgelaufene in den Messbecher.\nTragen die Milliliter ein, notieren, ob oben noch Wasser steht, und vermuten: „Der Rest steckt noch in der Erde.“",
     "medien": [
      {
       "typ": "blatt",
@@ -251,7 +260,12 @@
      },
      {
       "typ": "frei",
-      "name": "je Gruppe 3 Flaschentrichter, 3 Kaffeefilter, je 100 ml trockene Erde A, B, C, Messbecher"
+      "name": "je Gruppe 3 Flaschentrichter, 3 Kaffeefilter, je 100 ml trockene Erde A, B, C, 3 Becher mit 100 ml Wasser, 1 Messbecher"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Rollenkarten"
      },
      {
       "typ": "werkz",
@@ -259,15 +273,25 @@
       "name": "Timer"
      }
     ],
-    "kommentar": "Gleiche Mengen und gleiche Zeit machen den Vergleich fair. Die Differenz zwischen aufgegossenem und durchgelaufenem Wasser zeigt, was die Erde festhält.",
+    "kommentar": "Gleiche Mengen und gleiche Zeit machen die Zahlen vergleichbar. Die Frage nach dem Wasser oben verhindert, dass „läuft langsam“ und „bleibt für immer drin“ verwechselt werden.",
     "auftrag": [
      "16 Minuten",
      "Gießt gleich viel Wasser auf, wartet 5 Minuten und messt.",
      "Zu viert mit festen Rollen",
-     "Rollen an der Tafel, Messbecher mit Strichen",
+     "Rollenkarten, Messbecher mit Strichen",
      "Fertig, wenn drei Zahlen in Millilitern eingetragen sind.",
-     "Das Ablesekind zeigt den Strich, ein zweites Kind liest nach.",
+     "Ein Kind liest ab, ein zweites liest nach.",
      "Durchlaufprobe"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Rolle Gießen oder Uhr: langsam aufgießen oder die 5 Minuten überwachen und die Milliliter eintragen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Rolle Ablesen oder Aufschreiben: genau ablesen und erklären, wo die fehlenden Milliliter sind."
+     }
     ]
    },
    {
@@ -286,8 +310,8 @@
      2,
      3
     ],
-    "lehrer": "Bittet die Gruppen nacheinander zur Fensterbank, ohne die Flaschen zu heben.\nErklärt: „Grobes sinkt zuerst. Unten liegt Sand, darüber Schluff, ganz oben Ton. Ist das Wasser noch trüb, schwebt dort noch Ton.“\nSammelt an der Tafel je Probe drei Spuren: Finger, Milliliter, Flasche.\nFragt: „Passen alle drei Spuren zusammen? Wo widersprechen sie sich, und woran könnte das liegen?“\nDeckt die Herkunft auf: A Sandkasten, B Beet, C lehmige Stelle.",
-    "kinder": "Sehen sich die Flaschen an und zeichnen für A, B und C je eine Flasche ab.\nZeigen die Schichten.\nJede Gruppe nennt eine Spur.\nErklären zum Beispiel: „B fühlt sich sandig an, hält aber viel Wasser. Vielleicht hilft die dunkle Erde.“\nVergleichen mit ihrer Vermutung vom Anfang.",
+    "lehrer": "Bittet die Gruppen nacheinander zur Fensterbank, ohne die Flaschen zu heben. Die anderen füllen ihr Protokoll aus und überlegen, welche Probe zuerst trocken wird.\nErklärt: „Grobes sinkt zuerst. Unten liegt Sand, darüber Schluff, oben Ton. Ist das Wasser noch trüb, schwebt dort noch Ton.“\nSammelt an der Tafel je Probe drei Spuren: Finger, Milliliter, Flasche.\nFragt: „Passen alle drei Spuren zusammen? Wo nicht, und woran könnte das liegen?“\nDeckt die Herkunft auf: A Sandkasten, so ähnlich wie ein sehr sandiges Beet. B unser Beet. C eine lehmige Stelle.",
+    "kinder": "Sehen sich die Flaschen an und zeichnen die Schichten für A, B und C.\nJede Gruppe nennt eine Spur.\nErklären zum Beispiel: „B fühlt sich sandig an, hält aber viel Wasser. Vielleicht hilft die dunkle Erde.“\nVergleichen mit ihrer Vermutung vom Anfang.",
     "medien": [
      {
       "typ": "blatt",
@@ -298,11 +322,12 @@
       "name": "die 6 Flaschen auf der Fensterbank"
      },
      {
-      "typ": "frei",
-      "name": "Tabelle an der Tafel"
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Tafelbild"
      }
     ],
-    "kommentar": "Erst der Vergleich dreier Spuren macht aus Einzelbeobachtungen ein Urteil. Widersprüche werden nicht glattgezogen, sie führen zum Humus."
+    "kommentar": "Erst wenn drei Spuren nebeneinander an der Tafel stehen, wird aus Einzelbeobachtungen ein Urteil. Ein Widerspruch wird nicht glattgezogen, er führt zum Humus."
    },
    {
     "phase": "Rat an die Gärtnerin",
@@ -320,8 +345,8 @@
      3,
      4
     ],
-    "lehrer": "Liest die Meldung noch einmal vor.\nSagt: „Schreibe Frau Okafor: Welches Beet braucht am öftesten Wasser? Woher weißt du das? Was kann sie für den Boden tun?“\nLegt ein Glas dunkle Komposterde dazu und erklärt: „Humus ist der dunkle Teil. Er hält Wasser fest.“\nSchreibt zwei Vorschläge an: Kompost einarbeiten, mit Stroh abdecken.",
-    "kinder": "Hören zu.\nSchreiben den Rat mit zwei Spuren.\nSehen sich die Farbe der Komposterde an.\nLesen dem Nachbarkind vor, prüfen den Grund und bessern nach.",
+    "lehrer": "Liest die Meldung noch einmal vor.\nSagt: „Schreibe der Gärtnerin: Welche Erde braucht am öftesten Wasser? Woher weißt du das? Was kann sie für diesen Boden tun?“\nZeigt ein Glas dunkle Komposterde: „Der dunkle Teil heißt Humus. Er hält Wasser fest.“\nZeigt die zwei Vorschläge an der Tafel: Kompost einarbeiten, mit Stroh abdecken.",
+    "kinder": "Hören zu.\nSchreiben die Aufgaben 1 und 2 mit zwei Spuren und einer Pflegemaßnahme.\nLesen dem Nachbarkind vor, prüfen den Grund und bessern nach.\nSchnelle Kinder bearbeiten Aufgabe 3.",
     "medien": [
      {
       "typ": "blatt",
@@ -329,18 +354,38 @@
      },
      {
       "typ": "frei",
-      "name": "ein Glas Komposterde"
+      "name": "1 Glas Komposterde"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Meldung der Gärtnerin"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Tafelbild"
      }
     ],
-    "kommentar": "Die Messung bekommt einen Zweck: eine gärtnerische Entscheidung. Jedes Kind begründet selbst, die Partnerkontrolle prüft nur, ob ein Grund aus den Proben genannt ist.",
+    "kommentar": "Die Messung bekommt einen Zweck: eine Entscheidung im Garten. Die Partnerkontrolle prüft nur, ob ein Grund aus den Proben genannt ist, das Urteil bleibt beim Kind.",
     "auftrag": [
      "10 Minuten",
      "Schreibe deinen Rat mit Begründung.",
      "Allein, dann mit dem Nachbarkind",
      "Protokoll mit den drei Spuren, Satzanfang an der Tafel",
      "Fertig, wenn Probe, Grund und Pflegevorschlag dastehen.",
-     "Das Nachbarkind sucht zwei Spuren im Satz.",
-     "Rat an Frau Okafor"
+     "Das Nachbarkind sucht zwei Spuren im Text.",
+     "Rat an die Gärtnerin"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Aufgaben 1 und 2 mit dem Satzanfang und den zwei Vorschlägen an der Tafel."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Zusätzlich Aufgabe 3: den Widerspruch erklären oder den Sandboden mit Humus verbessern."
+     }
     ]
    },
    {
@@ -358,19 +403,20 @@
      3,
      4
     ],
-    "lehrer": "Zeigt auf die Vermutungsstriche und fragt: „Hat die Farbe gereicht, um richtig zu raten?“\nFragt: „Welcher Spur traust du am meisten? Warum reicht eine allein nicht?“\nLässt mit dem Daumen einschätzen: „Ich kann begründen, welche Erde oft Wasser braucht.“\nFragt: „Was müssten wir im Garten noch beachten?“",
-    "kinder": "Vergleichen Vermutung und Ergebnis.\nNennen Stärken und Grenzen, zum Beispiel „Die Finger sind schnell, die Milliliter genauer“.\nZeigen den Daumen.\nNennen zum Beispiel Sonne, Schatten oder Regen.",
+    "lehrer": "Zeigt auf die Vermutungsstriche: „Hat die Farbe gereicht, um richtig zu raten?“\nFragt: „Welcher Spur traust du am meisten? Warum reicht eine allein nicht?“\nFragt: „Durch den Klimawandel kann es öfter lange trocken und heiß sein. Was bedeutet das für unsere drei Erden?“\nDaumenprobe: „Ich kann begründen, welche Erde oft Wasser braucht.“",
+    "kinder": "Vergleichen Vermutung und Ergebnis.\nNennen Stärken und Grenzen, zum Beispiel „Die Finger sind schnell, die Milliliter genauer“.\nSagen zum Beispiel „Sandige Erde trocknet dann noch schneller aus. Kompost und eine Decke helfen.“\nZeigen den Daumen.",
     "medien": [
      {
-      "typ": "frei",
+      "typ": "karten",
+      "ref": "k4",
       "name": "Tafelbild"
      }
     ],
-    "kommentar": "Die Kinder bewerten ihre Methoden und sehen, dass der Boden nur einer von mehreren Gründen für trockene Beete ist."
+    "kommentar": "Die Kinder bewerten ihre eigenen Methoden. Die Klimafrage gibt dem Ergebnis eine Folge für das Gärtnern, ohne Angst zu machen, weil sie auf Handeln zielt."
    }
   ],
-  "material": "Erdproben A, B, C: je etwa 2 Liter trocken und je Gruppe eine kleine Dose leicht feucht\n3 Schalen zum Zeigen, weißes Tuch\n6 durchsichtige Plastikflaschen 0,5 l mit Deckel, Trichter aus Papier, Löffel\n18 Flaschentrichter, 18 Kaffeefilter, 6 Messbecher, 18 Becher mit je 100 ml Wasser (vorher abgefüllt), Wasser in Kannen\n24 Protokolle, Stifte, alte Tücher, Zeitung als Unterlage\nSeife, Handtücher, Handschuhe, Glas Komposterde, Timer\nMeldung der Gärtnerin (Wortlaut im Einstieg)",
-  "notizen": "Didaktischer Schwerpunkt\n– Eine Einsicht: Erden bestehen aus verschieden groben Teilen. Das entscheidet mit, wie gut sie Wasser halten.\n– Drei Spuren statt einer: Finger, Milliliter, Schichten.\nVorher (unbedingt ausprobieren)\n– Proben holen: A sauberer Sand aus der Tiefe des Sandkastens, B dunkle Beeterde, C lehmige Stelle. Steine und Wurzeln absammeln.\n– Je Probe etwa 2 Liter einige Tage auf Zeitung trocknen, dazu je eine kleine Dose leicht angefeuchtet verschlossen aufheben.\n– Trichter: 18 Flaschen 0,5 l durchschneiden, Kanten abkleben, Oberteil kopfüber ins Unterteil stellen.\n– Probelauf: Nach 5 Minuten muss aus A deutlich mehr Wasser durchgelaufen sein als aus C. Sonst für C eine lehmigere Stelle suchen.\n– Probeflasche: Nach 45 Minuten müssen unten erkennbare Schichten liegen. Die Schichten sind oft unscharf.\nTafelbild\n– Überschrift: Welche Erde hält das Wasser?\n– Tabelle: Zeilen A, B, C. Spalten Finger, durchgelaufen in ml, Flasche, Herkunft.\n– Satzanfang: „Probe … muss oft gegossen werden, weil …“\n– Merksatz: Durch grobe Körner läuft Wasser schnell. Feine Teile und Humus halten es länger fest.\nErwartete Ergebnisse (die eigenen Zahlen zählen)\n– A: körnig, bröselt, viel Wasser läuft durch, dicke untere Schicht. A muss am häufigsten gegossen werden.\n– C: lässt sich formen, rissig oder glänzend, wenig Wasser läuft durch, Wasser bleibt lange trüb.\n– B: dunkel, meist dazwischen. Weicht es ab, gilt die Beobachtung, und man sucht Gründe.\nDifferenzierung\n– Basis: Tafelhilfe zur Fingerprobe, Rolle Gießen oder Uhr, Sternaufgaben 1 und 2 mit Satzanfang und den zwei Pflegevorschlägen an der Tafel.\n– Erweitert: Rolle Ablesen oder Prüfen, zusätzlich Sternaufgabe 3 (Widerspruch erklären oder Sandboden verbessern).\n– Früher fertig: auf der Rückseite aufschreiben, wie man einen vierten Boden fair prüfen würde.\nSicherheit\n– Erde vorher auf Scherben, spitze Teile und Tierkot prüfen. Kinder mit offenen Wunden tragen Handschuhe.\n– Nichts in den Mund, nicht mit Erdfingern ins Gesicht. Danach Hände mit Seife waschen.\n– Flaschen schneidet nur eine erwachsene Person vorher.\nWenn die Zeit knapp wird\n– Fingerprobe nur an A und C. Die Schlämmflaschen am nächsten Tag ansehen und das Glas nur als dritte Spur nachtragen.",
+  "material": "Erdproben A, B, C: je etwa 2 Liter trocken, je Gruppe eine kleine Dose leicht feucht\n3 Schalen, weißes Tuch, 1 Glas Komposterde\n6 durchsichtige Flaschen 0,5 l mit Deckel, Trichter aus Papier, Löffel\n18 Flaschentrichter, 18 Kaffeefilter, 6 Messbecher, 18 Becher mit je 100 ml Wasser, Wasserkannen\n24 Stifte, alte Tücher, Zeitung als Unterlage, Handschuhe, Seife, Handtücher, Timer\nReserve: je Gruppe 1 Trichter, 1 Filter, 1 Becher Wasser, gesiebter Kompost",
+  "notizen": "Erwartete Ergebnisse (die eigenen Zahlen zählen)\n– A: körnig, bröselt, viel läuft durch, dicke untere Schicht. A muss am häufigsten gegossen werden.\n– C: lässt sich formen, wenig läuft durch oder Wasser steht noch obenauf, lange trüb.\n– B: dunkel, meist dazwischen. Weicht es ab, gilt die Beobachtung, und man sucht Gründe.\nPlan B\n– Zeit knapp: Fingerprobe nur an A und C. Die Flaschen am nächsten Tag als dritte Spur ansehen.\nSicherheit\n– Erde auf Scherben und Tierkot prüfen. Offene Wunden: Handschuhe.\n– Nichts in den Mund, nicht mit Erdfingern ins Gesicht, danach Hände mit Seife waschen.\nOrganisation\n– Rollen: bei 5 Kindern liest und kontrolliert das fünfte nach.\n– Früher fertig: auf der Rückseite einen fairen Test für eine vierte Erde planen.",
   "sachanalyse": "Woraus Boden besteht\n– Natürliche Böden entstehen durch Verwitterung der Gesteine und enthalten in der Regel Humus, Lebewesen, Luft, Wasser und gelöste Mineralstoffe [[lkb 23]]\n– Nach den Anteilen von Sand, Schluff und Ton werden die Bodenarten benannt [[lkb 23–24]]\n– Je feiner die Bodenteilchen sind, desto mehr Wasser kann der Boden binden [[lkb 23–24]]\n– Die Feldkapazität ist der Wassergehalt, den ein durchnässter Boden gegen die Schwerkraft noch halten kann [[lkb 24]]\nUntersuchen\n– Bei der Fühlprobe sind Sandkörner deutlich fühlbar, Schluff ist mehlartig, Ton feucht glatt und butterartig, Lehm eine Mischung [[lkbm 1.1]]\n– Bei der Schlämmprobe wird Erde mit Wasser eine Minute geschüttelt, nach dem Absetzen ordnet man die Schichten Sand, Schluff und Ton zu [[lkbm 1.2]]\nHumus und Pflege\n– Böden mit viel organischer Substanz speichern durch den Humus mehr Wasser als rein mineralische Böden [[lkb 24]]\n– Je dunkler ein leicht feuchter Boden ist, desto mehr Humus enthält er ungefähr [[lkb 24]]\n– Beschattung gleicht Klimaextreme aus und sorgt für einen ausgeglichenen Wasserhaushalt [[lkb 25]]\n– Reifkompost wird gesiebt und in den oberen Boden eingearbeitet, günstig ist etwa ein Eimer je Quadratmeter und Jahr [[lkb 60]]",
   "lernvoraussetzungen": "Die Kinder kennen Erde aus Garten und Sandkasten und wissen, dass Pflanzen Wasser brauchen. Mengen in Millilitern können sie am Messbecher ablesen, sind darin aber unterschiedlich sicher. Arbeit in der Gruppe mit festen Rollen ist ihnen vertraut.",
   "lv": {
@@ -443,7 +489,124 @@
    "Die Schülerinnen und Schüler können bei Durchlaufprobe und Schlämmprobe sorgfältig und mit gleichen Mengen Beobachtungen zum Wasser und zu den Schichten protokollieren.",
    "Die Schülerinnen und Schüler können in der Forscherkonferenz mit mindestens zwei Spuren aus den Proben begründen, welche Gartenstelle am häufigsten gegossen werden muss.",
    "Die Schülerinnen und Schüler können am Ergebnis der Bodenproben in einem vollständigen Satz eine Pflegemaßnahme für den Boden vorschlagen."
-  ]
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Sand mit Kompost verbessern",
+   "min": 9,
+   "soz": [
+    "ga"
+   ],
+   "ort": "Tischgruppen",
+   "methoden": [
+    "Versuch",
+    "Beobachten"
+   ],
+   "tz": [
+    2,
+    4
+   ],
+   "lehrer": "Sagt: „Ihr habt behauptet, Humus hält Wasser fest. Prüft es.“\nJede Gruppe mischt 50 ml trockene Erde A mit 50 ml gesiebtem Kompost, füllt die Mischung in einen neuen Filter und gießt 100 ml Wasser auf.\nFragt nach 5 Minuten: „Vergleicht mit Probe A. Hält die Mischung mehr? Was würdet ihr der Gärtnerin jetzt raten?“",
+   "kinder": "Vermuten zuerst.\nMischen, gießen, messen und vergleichen mit der Zahl für A.\nSagen zum Beispiel „Es ist weniger durchgelaufen, der Kompost hält Wasser fest“ oder suchen bei anderem Ergebnis nach Gründen.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "je Gruppe 1 Flaschentrichter, 1 Filter, 50 ml Erde A, 50 ml gesiebter Kompost, 1 Becher mit 100 ml Wasser"
+    }
+   ],
+   "kommentar": "Der Rat aus der Stunde wird selbst geprüft, mit demselben Verfahren wie zuvor. Lohnt sich, wenn die Gruppen ihre Protokolle früh fertig haben; das Stundenziel ist auch ohne den Zusatz erreicht."
+  },
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Meldung der Gärtnerin",
+    "art": "text",
+    "text": "Liebe Bodendetektive,\ngestern habe ich drei Beete gleich gegossen.\nHeute ist eines schon wieder knochentrocken.\nWelche Erde hält das Wasser am schlechtesten? Und was kann ich tun?\nEure Gärtnerin Frau Okafor"
+   },
+   {
+    "id": "k2",
+    "name": "Rollenkarten",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Gießen: 100 ml langsam",
+      "r": "",
+      "bild": "zeichen:wasser"
+     },
+     {
+      "v": "Uhr: 5 Minuten",
+      "r": "",
+      "bild": "uhr:12:05"
+     },
+     {
+      "v": "Ablesen: Strich am Becher",
+      "r": "",
+      "bild": "zeichen:schauen"
+     },
+     {
+      "v": "Aufschreiben: Zahl eintragen",
+      "r": "",
+      "bild": "zeichen:schreiben"
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Welche Erde hält das Wasser?\n\n            Finger      durchgelaufen (ml)      Flasche      Herkunft\nA\nB\nC\n\nFingerprobe\nbröselt, Körner deutlich fühlbar: viel Sand\nWurst wird rissig: eher Lehm\nglänzt, fühlt sich wie Butter an: viel Ton\n\nSatzanfang: „Probe … muss oft gegossen werden, weil …“\nPflege: Kompost einarbeiten. Mit Stroh abdecken.\nMerke: Durch grobe Körner läuft Wasser schnell. Feine Teile und Humus halten es länger fest."
+   }
+  ],
+  "vorher": [
+   {
+    "t": "Proben holen: A sauberer Sand aus der Tiefe des Sandkastens, B dunkle Beeterde, C lehmige Stelle. Steine, Wurzeln, Scherben absammeln.",
+    "tage": 10
+   },
+   {
+    "t": "Je Probe etwa 2 Liter einige Tage auf Zeitung trocknen.",
+    "tage": 7
+   },
+   {
+    "t": "18 Flaschen durchschneiden, Kanten abkleben, Oberteil kopfüber ins Unterteil stellen (nur Erwachsene).",
+    "tage": 5
+   },
+   {
+    "t": "Probelauf Durchlauf: Nach 5 Minuten muss aus A deutlich mehr Wasser kommen als aus C. Perlt Wasser von trockener Erde B ab, B vorher leicht vorfeuchten, dann alle drei gleich.",
+    "tage": 4
+   },
+   {
+    "t": "Probeflasche schütteln: Nach 45 Minuten müssen unten erkennbare Schichten liegen.",
+    "tage": 4
+   },
+   {
+    "t": "Je Gruppe A, B, C leicht anfeuchten und verschlossen aufheben. Karten drucken, Blätter kopieren.",
+    "tage": 1
+   },
+   {
+    "t": "Für die Reserve etwas Kompost sieben und trocken bereitstellen.",
+    "tage": 2
+   },
+   {
+    "t": "Becher mit je 100 ml Wasser abfüllen.",
+    "tage": 0
+   }
+  ],
+  "dida": {
+   "exemplar": "Drei Erden aus der Umgebung stehen für die Frage, die sich an jedem Beet stellt: Wie viel Wasser hält dieser Boden? An ihnen lernen die Kinder, einen Boden nicht nach dem Aussehen, sondern durch Prüfen zu beurteilen. Dasselbe Vorgehen lässt sich an jeder neuen Stelle im Garten anwenden.",
+   "gegenwart": "Die Kinder gießen im Schulgarten oder auf dem Balkon und erleben, dass Erde nach einem heißen Tag unterschiedlich trocken ist. Meist erklären sie das nur mit der Sonne. Die Stunde fügt einen zweiten Grund hinzu, den sie mit den eigenen Händen prüfen können.",
+   "zukunft": "Aus dem Zusammenhang zwischen Korngröße, Humus und Wasser folgen später Entscheidungen über Mulchen, Kompost und Standortwahl. Trockene Sommer machen diese Fragen für das Gärtnern wichtiger. Das faire Vergleichen mit gleichen Mengen brauchen die Kinder in jedem weiteren Versuch.",
+   "struktur": "Die Größe der Teile bestimmt, wie viel Wasser ein Boden festhält: Durch grobe Körner läuft es rasch, feine Teile und Humus binden mehr. Fingerprobe, Messung und Schlämmflasche zeigen dieselbe Eigenschaft auf drei Wegen. Daraus folgt, wie oft man gießen muss und was man ändern kann.",
+   "zugang": "Die Meldung liefert ein echtes Problem, die verdeckten Buchstaben halten das Ergebnis offen. Anschaulich wird der Unterschied zuerst an den Fingern, dann an der Zahl im Messbecher und zuletzt an den Schichten. Fragwürdig wird die Sache dort, wo die Spuren nicht zueinander passen.",
+   "reduktion": "Ausgewählt sind Sand, Lehm und Ton als grobe Einteilung und der Humus als dunkler Teil. Das Bodenartendreieck, Kapillarkräfte und der Begriff Feldkapazität bleiben weg. „Wasser festhalten“ vereinfacht: Gemeint ist, was nach dem Durchlaufen im Boden bleibt. Pflanzen können nicht alles davon nutzen, für die Gießfrage reicht der Vergleich trotzdem.",
+   "methodik": "Die Flasche wird zuerst angesetzt, weil sie Ruhe braucht, und zuletzt abgelesen. Die Finger kommen vor dem Messen, damit die Kinder eine eigene Erwartung haben, die die Zahl prüfen kann. Gruppen mit festen Rollen teilen die Handgriffe, das Urteil schreibt aber jedes Kind allein. Ein Vorführversuch der Lehrkraft würde nur eine Zahl liefern, über die niemand streiten kann.",
+   "diff": "Alle fühlen drei Proben, messen und schreiben einen Rat. Basis: Tafelhilfe mit drei Merkmalen, Rolle Gießen oder Uhr, Satzanfang und zwei Pflegevorschläge. Erweitert: Rolle Ablesen oder Aufschreiben, beschriftete Schichten, Aufgabe 3. Wer nach der Forscherkonferenz keine Spur nennen kann, bekommt die Tafeltabelle mit dem Finger auf die Zeile A gezeigt.",
+   "schwierig": "Kinder halten dunkle Erde für nass oder gut, ohne zu prüfen: dann auf Milliliter und Fingerprobe verweisen. Die Schichten bleiben unscharf: nur „grob unten, fein oben“ festhalten und das trübe Wasser als Zeichen für feine Teile deuten. Aus C tropft nach 5 Minuten fast nichts, weil Wasser noch oben steht: stehen lassen und später noch einmal messen.",
+   "bildung": "Die Kinder erfahren, dass Boden nicht gleich Boden ist und dass sich dieser Unterschied untersuchen lässt. Sie erleben sich als Menschen, die ein Urteil auf Beobachtungen stützen und es ändern, wenn eine Spur widerspricht. Bildungsziel ist ein Gärtnern, das erst prüft und dann gießt.",
+   "lernaufgabe": "„Schreibe der Gärtnerin: Welche Erde braucht am öftesten Wasser, woher weißt du das und was kann sie für den Boden tun?“ Die Aufgabe lässt sich nur mit den eigenen Ergebnissen lösen. Sie verlangt, drei Spuren abzuwägen und daraus eine Handlung abzuleiten.",
+   "momente": "Beim Rollen der Wurst: Nennt das Kind ein Merkmal oder nur einen Namen? Beim Messen: Erklärt es die fehlenden Milliliter mit der Erde oder mit Verschütten? Im Rat an die Gärtnerin: Steht dort eine Beobachtung als Grund, oder nur „weil es Sand ist“?"
+  }
  },
  "blaetter": [
   {
@@ -516,16 +679,22 @@
        ""
       ],
       [
+       "Steht oben noch Wasser?",
+       "",
+       "",
+       ""
+      ],
+      [
        "Schichten in der Flasche (zeichne)",
        "",
        "",
        ""
       ]
      ],
-     "zl": 3,
+     "zl": 4,
      "sp": 4,
      "kopf": true,
-     "zh": 18,
+     "zh": 15,
      "align": "links",
      "breiten": "gleich",
      "linien": "alle",

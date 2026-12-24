@@ -6,7 +6,7 @@
  "dauer": 90,
  "funktion": "Erarbeitung",
  "plan": {
-  "grobziel": "Sich Regeln der Kompostierung erarbeiten und diese umsetzen",
+  "grobziel": "Regeln der Kompostierung erarbeiten und beim Befüllen des Komposts umsetzen",
   "grobMeta": {
    "th": [
     "sach",
@@ -22,9 +22,9 @@
    {
     "teile": {
      "subj": "Die Schülerinnen und Schüler",
-     "bed": "mit Hilfe der Lupe und der Bilder",
+     "bed": "an Tieren aus der Kompostprobe mit Lupe und Bildern",
      "mass": "richtig",
-     "inhalt": "Tiere aus dem Kompost",
+     "inhalt": "mindestens zwei Komposttiere",
      "op": "benennen"
     },
     "th": [
@@ -34,8 +34,8 @@
     "ab": "I",
     "diff": {
      "an": true,
-     "basis": "mit dem Wortspeicher und dem Vergleich Bild an Tier",
-     "erw": "mit der Beschreibung, wie viele Beine das Tier hat und wie es sich bewegt"
+     "basis": "durch Vergleichen von Tier und Bild auf den Tierkarten",
+     "erw": "mit einem Satz dazu, wie sich das Tier bewegt und wie viele Beine es hat"
     }
    },
    {
@@ -52,8 +52,8 @@
     "ab": "II",
     "diff": {
      "an": true,
-     "basis": "mit den echten Abfällen zum Anfassen und vier Beispielen an der Tafel",
-     "erw": "mit einer Begründung für zwei schwierige Fälle"
+     "basis": "mit den Abfällen zum Anfassen und den Regelkarten mit Ja und Nein",
+     "erw": "mit einer Begründung für gekochte Nudeln und für die Plastiktüte"
     },
     "quelle": {
      "id": "th26-sg-4",
@@ -76,8 +76,8 @@
     "ab": "II",
     "diff": {
      "an": true,
-     "basis": "mit der Regelkarte mit Bildern und einer festen Aufgabe im Team",
-     "erw": "mit der Kontrolle der Abfälle eines anderen Teams"
+     "basis": "mit den Regelkarten und den Rollen Zerkleinern oder Abdecken",
+     "erw": "mit der Kontrolle der Schale eines anderen Teams"
     },
     "quelle": {
      "id": "th26-sg-4",
@@ -99,8 +99,8 @@
     "ab": "III",
     "diff": {
      "an": true,
-     "basis": "mit den Bildern vom Kreislauf und dem Satzanfang „Zuerst …, dann …“",
-     "erw": "mit dem Satz, warum der Kompost auch Nährstoffe in den Garten zurückbringt"
+     "basis": "mit den fünf Stationskarten und den Satzanfängen „Zuerst …, dann …“",
+     "erw": "mit dem Satz, warum reifer Kompost den Pflanzen Nährstoffe zurückbringt"
     }
    }
   ],
@@ -116,20 +116,18 @@
      "Stummer Impuls",
      "Unterrichtsgespräch"
     ],
-    "tz": [],
-    "lehrer": "Stellt ein Glas mit frischen Apfelschalen neben ein Glas mit dunkler, fertiger Komposterde.\nWartet und fragt: „Vor vielen Monaten waren hier auch Schalen drin. Wo sind sie hin?“\nSammelt Ideen ohne zu werten.\nSchreibt die Forscherfrage auf: Wer macht aus Abfall neue Erde?",
-    "kinder": "Betrachten und riechen an beiden Gläsern, ohne zu kosten.\nVermuten, zum Beispiel „Die Schalen sind vertrocknet“ oder „Tiere haben sie gefressen“.\nLesen die Forscherfrage gemeinsam.",
+    "tz": [
+     4
+    ],
+    "lehrer": "Stellt ein Glas mit frischen Apfelschalen neben ein Glas mit dunkler, fertiger Komposterde. Wartet.\nSagt: „In dieser Erde steckten einmal Schalen und Blätter. Wo sind sie hin?“\nSammelt Vermutungen an der Tafel, ohne zu werten.\nSchreibt die Forscherfrage dazu: Wer macht aus Abfall neue Erde?",
+    "kinder": "Betrachten beide Gläser und riechen daran, ohne etwas zu kosten.\nVermuten, zum Beispiel „Die Schalen sind vertrocknet“ oder „Tiere haben sie gefressen“.\nLesen die Forscherfrage gemeinsam.",
     "medien": [
      {
       "typ": "frei",
-      "name": "Glas mit frischen Apfelschalen, Glas mit reifem Kompost"
-     },
-     {
-      "typ": "frei",
-      "name": "Tafel oder Klemmbrett mit der Forscherfrage"
+      "name": "2 Gläser: frische Apfelschalen, reife Komposterde"
      }
     ],
-    "kommentar": "Die Gegenüberstellung macht den Wandel sichtbar. Kompost ist kein bloßer Abfallhaufen, sondern die Recyclingstation des Gartens [[lkb 58]]."
+    "kommentar": "Zwischen den beiden Gläsern fehlt sichtbar ein Schritt. Diese Lücke ist die Frage, die die Stunde beantwortet. Die notierten Vermutungen werden am Ende geprüft."
    },
    {
     "phase": "Komposttiere entdecken",
@@ -145,21 +143,21 @@
     "tz": [
      1
     ],
-    "lehrer": "Zeigt, wie man eine Probe vorsichtig in eine flache Schale legt und Tiere mit dem Pinsel oder Löffel aufnimmt.\nGibt den Auftrag: „Sucht Tiere und schaut mit der Lupe.“\nFragt in den Gruppen: „Wie bewegt sich dein Tier? Was liegt neben ihm?“\nAchtet darauf, dass die Tiere feucht bleiben und bald zurückkommen.",
-    "kinder": "Suchen in der Kompostprobe und setzen Tiere in eine Becherlupe.\nVergleichen sie mit den Bildern und tragen die Namen ein.\nZählen Beine, zeichnen ein Tier und legen die Tiere danach vorsichtig zurück.",
+    "lehrer": "Zeigt an einer Schale: Probe flach verteilen, ein Tier mit dem Pinsel auf den Löffel schieben, in die Becherlupe setzen, kurz anschauen.\nLegt die Regeln fest: nie drücken, nie in die Sonne, Hundertfüßer nur mit dem Pinsel.\nFragt in den Gruppen: „Wie bewegt sich dein Tier? Sieht es aus wie eines auf den Karten? Was liegt neben ihm?“\nBittet nach 15 Minuten jede Gruppe, ein Tier hochzuhalten und zu benennen. Zeigt an den Krümeln und Blattresten: „Was könnten die Tiere hier gemacht haben?“\nLässt alle Tiere in die Probe zurücksetzen und die Proben zurück an den Kompost bringen.",
+    "kinder": "Suchen in der Kompostprobe und setzen Tiere vorsichtig in die Becherlupe.\nVergleichen mit den Tierkarten, schreiben die Namen unter die Bilder und zeichnen ein Tier.\nSagen zum Beispiel „Die Assel läuft“, „Der Wurm streckt sich und zieht sich zusammen“.\nJede Gruppe zeigt ein Tier und nennt den Namen.\nSetzen die Tiere zurück.",
     "medien": [
      {
       "typ": "blatt",
       "ref": "b1"
      },
      {
-      "typ": "frei",
-      "name": "je Gruppe: flache Schale mit Kompost, Becherlupe, Pinsel, Löffel, Handschuhe"
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Tierkarten"
      },
      {
-      "typ": "thema",
-      "ref": "schulgarten/boden-kompost?abschnitt=ideen",
-      "name": "Ideen der App: Komposttiere fangen und beobachten"
+      "typ": "frei",
+      "name": "je Gruppe: flache Schale mit Kompost, Becherlupe, Pinsel, Löffel, Handschuhe"
      },
      {
       "typ": "werkz",
@@ -167,14 +165,14 @@
       "name": "Timer"
      }
     ],
-    "kommentar": "Echte Tiere bauen Vorbehalte ab und wecken Neugier [[lkb 60–61]]. So ist sichtbar, wer im Kompost lebt, bevor über die Arbeit der Tiere gesprochen wird.",
+    "kommentar": "Erst wer die Tiere selbst findet, glaubt, dass im Kompost etwas lebt und arbeitet. Die Runde am Ende sichert die Namen, solange die Tiere noch da sind.",
     "auftrag": [
      "15 Minuten",
-     "Sucht Komposttiere, schaut sie mit der Lupe an und schreibt ihre Namen auf.",
+     "Sucht Komposttiere, schaut sie mit der Lupe an und schreibt Namen auf.",
      "In der Vierergruppe",
-     "Bilder und Wörter auf dem Blatt",
-     "Fertig, wenn ihr drei Tiere benannt und eines gezeichnet habt.",
-     "Vergleicht mit den Bildern.",
+     "Tierkarten und Wörter auf dem Blatt",
+     "Fertig, wenn ihr zwei Tiere benannt und eines gezeichnet habt.",
+     "Jede Gruppe zeigt ein Tier und nennt den Namen.",
      "Blatt „Wer wohnt im Kompost?“"
     ]
    },
@@ -189,10 +187,10 @@
      "Bewegungspause"
     ],
     "tz": [],
-    "lehrer": "Ruft Tiere auf: „Regenwurm“, „Assel“, „Schnurfüßer“.",
-    "kinder": "Kriechen lang gestreckt wie ein Regenwurm, rollen sich klein wie eine Kugelassel und trippeln wie ein Schnurfüßer.",
+    "lehrer": "Ruft nacheinander Tiere auf: „Regenwurm!“, „Kugelassel!“, „Schnurfüßer!“\nZum Schluss: „Komposthaufen!“ Alle rücken eng zusammen.",
+    "kinder": "Strecken sich lang und ziehen sich zusammen wie ein Regenwurm.\nRollen sich klein wie eine Kugelassel.\nTrippeln in einer Schlange wie ein Schnurfüßer.",
     "medien": [],
-    "kommentar": "Die Pause wiederholt die Tiernamen und lockert nach dem stillen Beobachten."
+    "kommentar": "Nach dem stillen Beobachten brauchen die Kinder Bewegung. Jede Bewegung wiederholt ein Merkmal eines Tieres."
    },
    {
     "phase": "Kompostregeln erarbeiten",
@@ -209,8 +207,8 @@
     "tz": [
      2
     ],
-    "lehrer": "Legt echte Abfälle aus: Apfelschale, Eierschale, Teebeutel, Unkraut, gekochte Nudeln, Plastiktüte, Glasflasche, ein Bild von Wurst.\nFragt: „Was können die Tiere und die winzigen Lebewesen verarbeiten? Was lockt Ratten an?“\nHält mit den Kindern die Regeln an der Tafel fest.",
-    "kinder": "Sortieren zu zweit und kreuzen an.\nBegründen, zum Beispiel „Plastik bleibt lange so, wie es ist“.\nNennen die Regeln: rohe Obst-, Gemüse- und Pflanzenreste und Eierschalen dürfen drauf, keine gekochten Reste, kein Fleisch, kein Plastik, kein Glas.",
+    "lehrer": "Verteilt das Blatt und zeigt die echten Abfälle auf dem Sortiertisch.\nSagt: „Erst denkst du allein, dann vergleichst du mit dem Partnerkind. Was können die Helfer im Kompost verarbeiten?“\nGeht herum und lässt Unsichere den Gegenstand anfassen.\nLegt danach zwei Reifen oder Zettel mit „darf drauf“ und „darf nicht drauf“ aus. Lässt acht Kinder je einen Abfall einsortieren und begründen.\nErgänzt die zwei Gründe, die man nicht sehen kann: „Gekochtes Essen und Fleisch locken Ratten an. Plastik und Glas verrotten nicht in unserer Zeit.“\nHängt die Regelkarten auf.",
+    "kinder": "Kreuzen erst allein an, dann vergleichen sie zu zweit und klären Unterschiede.\nSortieren die echten Abfälle und begründen, zum Beispiel „Plastik bleibt so, wie es ist“.\nBearbeiten die Sternaufgaben.\nSprechen die Regeln: Rohe Obst- und Gemüsereste, Eierschalen, Teebeutel und gejätete Pflanzen dürfen drauf. Gekochtes, Fleisch, Wurst, Plastik, Glas und kranke Pflanzen nicht.",
     "medien": [
      {
       "typ": "blatt",
@@ -218,18 +216,33 @@
      },
      {
       "typ": "frei",
-      "name": "echte Abfälle und Bildkarten"
+      "name": "Sortiertisch: Apfelschale, Eierschale, Teebeutel, Unkraut, gekochte Nudeln, Plastiktüte, Glasflasche, Bild einer Wurst"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Regelkarten"
      }
     ],
-    "kommentar": "Die Regeln entstehen aus dem, was die Kinder gesehen haben: Lebewesen zersetzen Pflanzenreste. Die schwierigen Fälle gekochtes Essen und Plastik werden bewusst besprochen.",
+    "kommentar": "Die schwierigen Fälle Nudeln und Plastik werden nicht einfach vorgegeben. Die Kinder halten eine eigene Vermutung dagegen, bevor sie den Grund hören.",
     "auftrag": [
      "12 Minuten",
      "Kreuze an, was auf den Kompost darf.",
      "Erst allein, dann mit dem Partnerkind",
-     "Echte Abfälle zum Anfassen, Regeln an der Tafel",
+     "Echte Abfälle zum Anfassen",
      "Fertig, wenn jede Zeile ein Kreuz hat.",
-     "Vergleicht zu zweit.",
+     "Gemeinsam am Sortiertisch",
      "Blatt „Darf das auf den Kompost?“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Kreuzt an, fasst die Abfälle an und bearbeitet die Aufgabe mit einem Stern."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Bearbeitet zusätzlich die Aufgaben mit zwei und drei Sternen und begründet am Sortiertisch."
+     }
     ]
    },
    {
@@ -246,19 +259,43 @@
     "tz": [
      3
     ],
-    "lehrer": "Zeigt den Kompost und das Prinzip: kleine Stücke, dann eine dünne Schicht Gartenerde.\nVerteilt je Gruppe eine Aufgabe: prüfen, zerkleinern, einfüllen, abdecken.\nFragt: „Warum machen wir große Stücke klein?“",
-    "kinder": "Prüfen die mitgebrachten Reste mit der Regelkarte.\nZerkleinern mit den Händen oder stumpfen Kinderscheren und legen sie auf den Kompost.\nStreuen eine dünne Schicht Gartenerde darauf und waschen sich die Hände.",
+    "lehrer": "Zeigt am Kompost: kleine Stücke einfüllen, dann eine dünne Schicht Gartenerde darüber.\nGibt jeder Gruppe eine Schale mit gemischten Resten am Tisch, darunter ein Stück Plastik und eine gekochte Nudel.\nSagt: „Erst aussortieren, dann klein machen. Wer klein gemacht hat, tauscht die Schale mit der Nachbargruppe und prüft sie.“\nRuft die Gruppen nacheinander zum Kompost und fragt: „Warum machen wir große Stücke klein? Warum kommt Erde darüber?“\nSchickt die Gruppen danach zum Händewaschen.",
+    "kinder": "Sortieren mit den Regelkarten aus, was nicht hineindarf.\nZerkleinern die Reste mit den Händen oder mit der Kinderschere.\nPrüfen die Schale der Nachbargruppe.\nFüllen am Kompost ein und streuen eine dünne Schicht Erde darüber.\nAntworten: „Kleine Stücke schaffen die Helfer besser“, „In der Erde sind noch mehr Helfer.“\nWaschen die Hände und beenden Blatt „Wer wohnt im Kompost?“.",
     "medien": [
      {
       "typ": "frei",
-      "name": "Kompost oder Kompostsilo, rohe Obst- und Gemüsereste, Eimer mit Gartenerde, Regelkarte mit Bildern"
+      "name": "Kompostsilo, je Gruppe 1 Schale mit rohen Resten, Plastikstück und Nudel, 1 Eimer Gartenerde, Kinderscheren, Handschuhe"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Regelkarten"
      },
      {
       "typ": "frei",
-      "name": "Handschuhe, Seife, Handtuch"
+      "name": "Seife, Handtücher"
      }
     ],
-    "kommentar": "Die Regeln werden gleich angewendet. Zerkleinern und die Erdschicht helfen, weil mit der Erde kleine Lebewesen auf den Haufen kommen [[gaf 46]]."
+    "kommentar": "Plastik und Nudel in der Schale zwingen dazu, die Regel beim Handeln wirklich anzuwenden. Weil die Gruppen nacheinander an den Kompost gehen und vorher die Nachbarschale prüfen, steht niemand nur an.",
+    "auftrag": [
+     "17 Minuten",
+     "Sortiert aus, macht klein, füllt ein und deckt ab.",
+     "In der Vierergruppe: zwei sortieren und zerkleinern, eins füllt ein, eins deckt ab",
+     "Regelkarten",
+     "Fertig, wenn eure Schale im Kompost ist und Erde darüber liegt.",
+     "Die Nachbargruppe prüft die Schale.",
+     "Kompost füttern"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Zerkleinern und mit Erde abdecken, die Regelkarte mit Ja und Nein daneben."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Die Schale der Nachbargruppe prüfen und erklären, was noch heraus muss."
+     }
+    ]
    },
    {
     "phase": "Sicherung",
@@ -274,19 +311,29 @@
     "tz": [
      4
     ],
-    "lehrer": "Legt fünf Bildkarten im Kreis aus und fragt: „Was passiert zuerst mit der Apfelschale?“\nErgänzt: „Winzige Lebewesen, die wir nicht sehen, und die Tiere arbeiten lange daran, ein halbes Jahr oder länger.“",
-    "kinder": "Legen die Karten in die richtige Reihenfolge und erzählen den Weg der Apfelschale.\nSchreiben die Stationen in den Kreislauf.",
+    "lehrer": "Legt fünf große Stationskarten ungeordnet in den Kreis und fragt: „Was passiert zuerst, was danach?“\nHilft bei der vierten Station: „Die Tiere helfen. Auch ganz winzige Lebewesen, die wir nicht sehen, zersetzen die Schale. Das dauert ein halbes Jahr oder länger.“\nLegt den Finger von „Neue Erde“ zurück zu „Apfel wächst“: „Was hat die neue Erde mit dem nächsten Apfel zu tun?“\nVerteilt das Kreislaufblatt.",
+    "kinder": "Ordnen die Karten zum Kreis und erzählen den Weg der Apfelschale mit „zuerst“ und „dann“.\nSagen: „Die neue Erde kommt wieder zum Baum.“\nSchreiben die Stationen in den Kreislauf.\nSchnelle Kinder beantworten Aufgabe 2.",
     "medien": [
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Stationen des Kreislaufs"
+     },
      {
       "typ": "blatt",
       "ref": "b3"
-     },
-     {
-      "typ": "frei",
-      "name": "fünf große Bildkarten mit Kreislaufstationen"
      }
     ],
-    "kommentar": "Der Kreislauf zeigt, dass nichts verschwindet: Aus Pflanzenresten wird wieder Erde für neue Pflanzen [[lkb 59]]."
+    "kommentar": "Erst der geschlossene Kreis verbindet die Tiere, die Regeln und das Füttern zu einem Gedanken. Die beweglichen Karten lassen Irrtümer ohne Radieren korrigieren.",
+    "auftrag": [
+     "5 Minuten",
+     "Schreibe den Weg der Apfelschale in den Kreislauf.",
+     "Allein, mit Blick auf die Karten",
+     "Wortspeicher",
+     "Fertig, wenn alle fünf Kästchen beschrieben sind.",
+     "Vergleich mit den Karten im Kreis",
+     "Blatt „Der Weg der Apfelschale“"
+    ]
    },
    {
     "phase": "Reflexion",
@@ -302,21 +349,21 @@
     "tz": [
      4
     ],
-    "lehrer": "Hält wieder beide Gläser hoch und fragt: „Wer macht aus Abfall neue Erde?“\nLässt mit dem Daumen zeigen: „Ich weiß, was ich zu Hause auf den Kompost lege.“",
-    "kinder": "Antworten in einem Satz, zum Beispiel „Die Tiere und winzige Lebewesen zersetzen die Schalen“.\nSchätzen sich ein und erzählen, was sie überrascht hat.",
+    "lehrer": "Hält wieder beide Gläser hoch: „Wer macht aus Abfall neue Erde?“\nZeigt die Vermutungen an der Tafel: „Was davon stimmt, was würdet ihr jetzt anders sagen?“\nDaumenprobe: „Ich kann sagen, was auf den Kompost darf.“\nHält zur Probe eine Bananenschale hoch.",
+    "kinder": "Antworten in einem Satz, zum Beispiel „Tiere und winzige Lebewesen zersetzen die Schalen“.\nVergleichen mit ihren Vermutungen.\nZeigen mit dem Daumen und entscheiden bei der Bananenschale mit Begründung.",
     "medien": [
      {
       "typ": "frei",
-      "name": "beide Gläser vom Anfang"
+      "name": "die beiden Gläser vom Anfang, 1 Bananenschale"
      }
     ],
-    "kommentar": "Die Rückkehr zur Forscherfrage macht den Lernzuwachs hörbar und zeigt, wer beim Sortieren noch Hilfe braucht."
+    "kommentar": "Der Rückgriff auf die eigenen Vermutungen macht sichtbar, was sich geändert hat. Die Bananenschale zeigt, ob die Regel auch auf einen neuen Fall passt."
    }
   ],
-  "material": "Für jede Vierergruppe: flache Schale mit einer Probe aus dem Kompost, Becherlupe, Pinsel, Löffel, Handschuhe, Blätter\nFür die Lehrkraft: Glas mit frischen Apfelschalen, Glas mit reifem Kompost, echte Abfälle zum Sortieren, Bildkarten (darunter Wurst), fünf Bildkarten zum Kreislauf, Regelkarte mit Bildern, Eimer mit Gartenerde\nDazu: Kompost oder Kompostsilo, mitgebrachte rohe Obst- und Gemüsereste, Kinderscheren, Handschuhe, Seife, Handtuch, Arbeitsblätter, Timer\nVorher prüfen: Gibt es in der Probe genug Tiere? Die Probe feucht und schattig halten.",
-  "notizen": "Didaktischer Schwerpunkt\n– Eine Einsicht: Bodentiere und winzige Lebewesen machen aus Pflanzenresten neue Erde. Darum gehört nur auf den Kompost, was sie verarbeiten können.\n– Die Kinder handeln selbst: beobachten, sortieren, den Kompost füttern.\n– Dass Bakterien und Pilze mitarbeiten, wird nur kurz genannt, denn man kann sie nicht sehen.\n\nDifferenzierung\n– Basis: Wortspeicher, echte Abfälle zum Anfassen, feste Rolle beim Füttern, Sternaufgabe 1.\n– Erweitert: Beine zählen, Sternaufgaben 2 und 3, Abfälle eines anderen Teams kontrollieren.\n– Sprache: Wörter Kompost, Regenwurm, Assel, zersetzen und Erde hängen mit Bild aus.\n\nWenn die Zeit knapp wird\n– Kreislauf nur mündlich mit den Bildkarten, das Blatt später.\n\nSicherheit\n– Handschuhe tragen, nach der Arbeit Hände mit Seife waschen. Nicht am Kompost ins Gesicht fassen.\n– Keine verschimmelten oder kranken Pflanzenteile anfassen oder kompostieren. Kein Fleisch und kein Katzen- oder Hundekot.\n– Tiere vorsichtig behandeln und noch in der Stunde zurücksetzen.\n– Nur Kinderscheren. Häcksler bedient nur eine erwachsene Person.",
+  "material": "6 flache Schalen mit Kompostprobe, 6 Becherlupen, 6 Pinsel, 6 Löffel, Handschuhe für alle\nGlas mit Apfelschalen, Glas mit Komposterde, 1 Bananenschale\nSortiertisch: Apfelschale, Eierschale, Teebeutel, Unkraut, gekochte Nudeln, Plastiktüte, Glasflasche, Bild einer Wurst\n6 Schalen mit rohen Resten, Kinderscheren, 1 Eimer Gartenerde, Kompost oder Kompostsilo\nSeife, Handtücher, Timer, 24 Stifte",
+  "notizen": "Plan B\n– Kein eigener Kompost: eine große Kiste mit Erde, Laub und Resten als Klassenkompost ansetzen.\n– Keine Tiere in der Probe: Tierkarten nutzen und am Kompost gemeinsam unter einem Brett suchen.\n– Zeit knapp: Kreislauf nur mit den Karten legen, das Blatt später.\nErwartete Ergebnisse\n– Darf drauf: Apfelschale, Eierschale, Teebeutel, Unkraut. Nicht: gekochte Nudeln, Wurst, Plastiktüte, Glasflasche.\n– Kreislauf: Apfel wächst, wir essen ihn, Schale auf den Kompost, Helfer zersetzen sie, neue Erde.\nSicherheit\n– Handschuhe tragen, danach Hände mit Seife waschen. Nicht ins Gesicht fassen.\n– Nichts Schimmeliges oder Krankes anfassen. Kein Kot von Hund oder Katze.\n– Häcksler nur durch Erwachsene.\nOrganisation\n– Tiere nach der Beobachtung sofort zurücksetzen.",
   "sachanalyse": "Der Kompost\n– Der Kompost ist die „Recyclingstation“ des Gartens: Ernte- und Schnittabfälle werden gesammelt und kontrolliert verrottet [[lkb 58]]\n– Zuerst bauen Bakterien und Pilze leicht verwertbare Stoffe ab, der Haufen erwärmt sich auf über 60 °C [[lkb 58–59]]\n– In der Nachrotte zerkleinern Bodentiere und Mikroorganismen weiter, nach etwa einem halben bis einem Jahr ist es Reifkompost [[lkb 59]]\nTiere im Kompost\n– Regenwürmer sind taub und blind, atmen durch die Haut und sorgen für lockere, nährstoffreiche Erde [[gaf 56–57]]\n– Asseln fressen vor allem modernde Pflanzenteile und sind im Kompost sehr nützlich [[gaf 56–57]]\nWas darauf darf\n– Rohe Gemüse- und Obstreste, Eierschalen, Teebeutel und Pflanzen vom Jäten dürfen auf den Kompost [[lkb 59]]\n– Fleisch und gekochte Essensreste gehören nicht darauf, weil sie Ratten anlocken [[lkb 59]]\n– Kunststoffe bleiben sehr lange unverändert und gehören nicht auf den Kompost [[lkb 60]]\n– Glas und Metall sind ebenfalls ungeeignet [[ubakf]]\nKreislauf und reifer Kompost\n– Pflanzen wachsen, werden geerntet, die Reste kommen auf den Kompost und der Reifkompost bringt Mineralstoffe teilweise zurück [[lkb 59]]\n– Reifer Kompost ist krümelig und riecht nach Walderde [[gaf 47]]",
-  "lernvoraussetzungen": "Die Kinder kennen Abfälle aus dem Alltag und manche haben zu Hause einen Kompost oder eine Biotonne. Dass winzige Lebewesen und Tiere Pflanzenreste zersetzen, ist für viele neu. Beobachten mit der Lupe wird in dieser Stunde angeleitet.",
+  "lernvoraussetzungen": "Die Kinder kennen Abfälle aus dem Alltag, manche auch Biotonne oder Komposthaufen. Dass Lebewesen Pflanzenreste zersetzen, ist für viele neu. Kurze Wörter können sie lesen und abschreiben.",
   "lv": {
    "vw": [
     {
@@ -388,11 +435,217 @@
    "erT": ""
   },
   "ziele": [
-   "Die Schülerinnen und Schüler können mit Hilfe der Lupe und der Bilder richtig Tiere aus dem Kompost benennen.",
+   "Die Schülerinnen und Schüler können an Tieren aus der Kompostprobe mit Lupe und Bildern richtig mindestens zwei Komposttiere benennen.",
    "Die Schülerinnen und Schüler können anhand der Kompostregeln richtig Abfälle in „darf drauf“ und „darf nicht drauf“ sortieren.",
    "Die Schülerinnen und Schüler können beim Befüllen des Komposts sorgsam die Regeln zum Kompostieren anwenden.",
    "Die Schülerinnen und Schüler können am Beispiel der Apfelschale mit eigenen Worten erklären, wie daraus mit der Zeit neue Erde wird."
-  ]
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Knifflige Fälle am Sortiertisch",
+   "min": 7,
+   "soz": [
+    "pa"
+   ],
+   "ort": "Tischgruppen",
+   "methoden": [
+    "Think-Pair-Share"
+   ],
+   "tz": [
+    2
+   ],
+   "lehrer": "Gibt jedem Paar eine Fallkarte und sagt: „Darf das drauf? Sucht in unseren Regeln den Grund.“\nSammelt die Fälle und ergänzt: „Alufolie ist Metall. Ein Zweig darf drauf, wenn er in kurze Stücke geschnitten ist. Das macht ein Erwachsener.“",
+   "kinder": "Entscheiden zu zweit und legen die Karte zu „darf drauf“ oder „darf nicht drauf“.\nBegründen, zum Beispiel „Die Kartoffel ist gekocht, das lockt Ratten an.“",
+   "medien": [
+    {
+     "typ": "karten",
+     "ref": "k4",
+     "name": "Fallkarten"
+    }
+   ],
+   "kommentar": "Die Fälle standen nicht auf dem Blatt. Die Kinder müssen den Grund der Regel nutzen und nicht nur die Liste erinnern. Lohnt sich, wenn das Füttern schnell geht; das Stundenziel ist auch ohne die Fälle erreicht."
+  },
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Tierkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Regenwurm",
+      "r": "",
+      "bild": "bilder/schulgarten/fibel/regenwurm.webp"
+     },
+     {
+      "v": "Assel",
+      "r": "",
+      "bild": "bilder/schulgarten/fibel/assel.webp"
+     },
+     {
+      "v": "Kugelassel",
+      "r": "",
+      "bild": "bilder/schulgarten/nuetzlinge/kugelassel.webp"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Regelkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Rohes Obst und Gemüse",
+      "r": "",
+      "bild": "zeichen:ja"
+     },
+     {
+      "v": "Eierschalen, Teebeutel",
+      "r": "",
+      "bild": "zeichen:ja"
+     },
+     {
+      "v": "Gejätete Pflanzen",
+      "r": "",
+      "bild": "zeichen:ja"
+     },
+     {
+      "v": "Gekochtes und Fleisch",
+      "r": "",
+      "bild": "zeichen:nein"
+     },
+     {
+      "v": "Plastik, Glas, Metall",
+      "r": "",
+      "bild": "zeichen:nein"
+     },
+     {
+      "v": "Kranke Pflanzen",
+      "r": "",
+      "bild": "zeichen:nein"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Stationen des Kreislaufs",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Apfel wächst",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Wir essen den Apfel",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Schale auf den Kompost",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Tiere fressen die Schale",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Neue Erde",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Fallkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "erw",
+    "saetze": 2,
+    "liste": [
+     {
+      "v": "Kaffeefilter",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "gekochte Kartoffel",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Alufolie",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "welkes Salatblatt",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "dicker Zweig",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "krankes Tomatenblatt",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   }
+  ],
+  "vorher": [
+   {
+    "t": "Kompost oder Kompostsilo ansehen: Gibt es in einer Schaufel Probe mehrere Tiere? Sonst eine Probe unter Laub suchen.",
+    "tage": 5
+   },
+   {
+    "t": "Ein Glas reife, dunkle Komposterde besorgen.",
+    "tage": 3
+   },
+   {
+    "t": "Kinder bitten, rohe Obst- und Gemüsereste mitzubringen. Selbst Reserve bereithalten.",
+    "tage": 2
+   },
+   {
+    "t": "Karten drucken und schneiden, Blätter kopieren.",
+    "tage": 1
+   },
+   {
+    "t": "6 Schalen Kompostprobe holen, feucht und schattig abstellen.",
+    "tage": 0
+   },
+   {
+    "t": "Sortiertisch aufbauen und 6 Schalen mit gemischten Resten, je 1 Plastikstück und 1 gekochten Nudel füllen.",
+    "tage": 0
+   }
+  ],
+  "dida": {
+   "exemplar": "Die Apfelschale steht für alle Pflanzenreste, die im Garten anfallen. An ihr lernen die Kinder einen Zusammenhang, der auch für Laub, Salatblätter und gejätetes Kraut gilt: Lebewesen bauen Reste ab, und daraus wird wieder Erde. Die Regeln des Kompostierens folgen aus diesem Zusammenhang.",
+   "gegenwart": "Die Kinder werfen jeden Tag Obstreste in eine Tonne, in eine Schale am Platz oder zu Hause auf den Kompost. Meist entscheidet dabei ein Erwachsener, was wohin kommt. Nach der Stunde können sie selbst begründen, warum die Schale in den Kompost darf und die Nudel nicht.",
+   "zukunft": "Wer weiß, dass Kompost Nährstoffe zurückbringt, versteht in Klasse 3 und 4, warum man mit Kompost düngt und den Boden pflegt. Auch Mülltrennung und der Kreislauf im Wald bauen auf demselben Gedanken auf. Das Beobachten mit der Lupe kehrt bei jeder Untersuchung von Kleintieren wieder.",
+   "struktur": "Drei Dinge hängen zusammen: die Reste, die Lebewesen und die Zeit. Nur was die Lebewesen verarbeiten können, wird zu Erde. Deshalb bestimmt die Antwort auf die Frage, wer im Kompost arbeitet, auch die Antwort auf die Frage, was hinein darf.",
+   "zugang": "Zwei Gläser zeigen Anfang und Ende, das Dazwischen fehlt. Die Kinder füllen die Lücke zuerst mit Vermutungen und dann mit den Tieren, die sie selbst in der Probe finden. So bekommt ein Vorgang, der Monate dauert, etwas Greifbares.",
+   "reduktion": "Ausgewählt sind wenige sichtbare Tiere, eine kurze Regelliste und der Kreislauf in fünf Stationen. Vorrotte, Temperatur und Nährstoffnamen bleiben weg. Bakterien und Pilze heißen „winzige Lebewesen“, weil man sie nicht sehen kann. „Tiere fressen die Schale“ vereinfacht die Zersetzung, ist aber richtig, solange die winzigen Lebewesen mitgenannt werden.",
+   "methodik": "Die Tiere kommen vor den Regeln, damit die Kinder wissen, für wen die Regeln gelten. Sortiert wird zuerst allein auf dem Blatt und dann gemeinsam an echten Dingen, denn ein Kreuz legt jedes Kind fest. Das Füttern folgt direkt auf die Regeln, weil eine Regel erst beim Anwenden auf eine gemischte Schale geprüft wird. Der Kreislauf kommt zum Schluss, wenn alle Stationen erlebt sind.",
+   "diff": "Alle suchen Tiere, sortieren, füttern den Kompost und legen den Kreislauf. Basis: Tierkarten zum Vergleichen, Abfälle zum Anfassen, Rolle Zerkleinern oder Abdecken, Wortspeicher. Erweitert: Sternaufgaben 2 und 3, Prüfen der Nachbarschale, Fallkarten. Wer beim Ankreuzen nach zwei Minuten zögert, bekommt den Gegenstand in die Hand.",
+   "schwierig": "Manche Kinder ekeln sich vor den Tieren: Sie dürfen zuerst nur durch die Becherlupe schauen und zeichnen. Unkraut halten einige für Müll, der nicht in den Kompost gehört: dann an die Pflanzenreste erinnern, kranke Pflanzen davon trennen. Teebeutel und Eierschale überraschen, weil man sie nicht isst: Frage ist nicht „essbar?“, sondern „können die Lebewesen das verarbeiten?“.",
+   "bildung": "Die Kinder erfahren, dass in der Natur etwas verschwindet, ohne verloren zu gehen. Sie erleben auch, dass ihre eigene Entscheidung beim Wegwerfen Folgen für Tiere und Erde hat. Bildungsziel ist, Reste nicht nur als Müll zu sehen und beim Sortieren mit einem Grund zu handeln.",
+   "lernaufgabe": "„Unsere Schale mit Resten soll zu neuer Erde werden. Was darf hinein, und wie füttern wir den Kompost richtig?“ Die Kinder müssen dafür fragen, wer die Arbeit übernimmt, selbst aussortieren und ihre Entscheidung vor einer anderen Gruppe vertreten. Die Aufgabe endet mit etwas, das wirklich im Kompost liegt.",
+   "momente": "Beim Suchen: Beschreibt das Kind nur „ein Tier“ oder ein Merkmal wie Bewegung und Beine? Beim Sortieren: Begründet es mit „ist Essen“ oder mit dem, was die Lebewesen schaffen und was Ratten anlockt? Beim Kreislauf: Führt der letzte Pfeil zurück zum Apfelbaum, oder endet der Weg bei der Erde?"
+  }
  },
  "blaetter": [
   {
@@ -428,18 +681,6 @@
      "zeilen": 2,
      "loesText": true,
      "typ": "nuetzlinge",
-     "perm": [
-      3,
-      0,
-      1,
-      2
-     ],
-     "perm2": [
-      1,
-      2,
-      0,
-      3
-     ],
      "mix": [
       0.21614968607026497,
       0.06127353248422396,

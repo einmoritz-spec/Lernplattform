@@ -1,12 +1,12 @@
 {
  "thema": "deutsch/gespraechsregeln",
- "titel": "Tut tut, hier ist Mia! Am Dosentelefon anfangen und aufhören",
- "kurz": "Am selbst gebundenen Dosentelefon üben die Kinder, ein Gespräch höflich zu beginnen und zu beenden, auch wenn jemand anderes abhebt.",
+ "titel": "Wer hat da angerufen? Am Dosentelefon anfangen und aufhören",
+ "kurz": "Aus einem halb gehörten Telefongespräch erschließen die Kinder Anfang und Ende und üben beides am selbst gebauten Dosentelefon.",
  "klasse": "2",
  "dauer": 45,
  "funktion": "Übung",
  "plan": {
-  "grobziel": "Gespräche mit passenden Gebrauchsformen beginnen und beenden",
+  "grobziel": "Sich aktiv an Gesprächen beteiligen und sie passend beginnen und beenden",
   "grobMeta": {
    "th": [
     "sach",
@@ -14,11 +14,11 @@
    ],
    "kb": "Sprechen",
    "quelle": {
-    "id": "th10-d-4",
-    "t": "Gebrauchsformen verwenden"
+    "id": "th26-d-3",
+    "t": "sich aktiv an Gesprächen beteiligen"
    }
   },
-  "grobziel2": "Beim Zuhören ohne Blickkontakt auf das Gehörte reagieren und Nichtverstehen mitteilen",
+  "grobziel2": "Beim Zuhören ohne Blickkontakt bei Unverständnis nachfragen",
   "grobMeta2": {
    "th": [
     "sach",
@@ -26,8 +26,8 @@
    ],
    "kb": "Zuhören",
    "quelle": {
-    "id": "th26-d-3",
-    "t": "auf Gehörtes/Gesehenes reagieren und Verstehen bzw. Nichtverstehen zum Ausdruck bringen"
+    "id": "th26-d-6",
+    "t": "bei (inhaltlichem oder akustischem) Unverständnis nachfragen bzw. Medium mehrmals hören"
    }
   },
   "kinderziel": "Heute übe ich, wie man am Telefon gut anfängt und gut aufhört.",
@@ -35,11 +35,11 @@
    {
     "teile": {
      "subj": "Die Schülerinnen und Schüler",
-     "bed": "am Beispiel eines abgebrochenen Anrufs",
+     "bed": "am Beispiel eines nur halb gehörten Telefongesprächs",
      "mass": "mit eigenen Worten",
      "inhalt": "",
-     "op": "erklären",
-     "nach": "was dem Gegenüber ohne Anfang und Ende fehlt"
+     "op": "erschließen",
+     "nach": "was am Anfang und am Ende gesagt wurde"
     },
     "th": [
      "sach"
@@ -48,8 +48,8 @@
     "kb": "Zuhören",
     "diff": {
      "an": true,
-     "basis": "mit der Frage „Was weiß Oma nicht?“ als Hilfe",
-     "erw": "mit dem Grund, warum das Gegenüber am Telefon nichts sehen kann"
+     "basis": "mit der Frage „Wer ist am Telefon?“ als Hilfe",
+     "erw": "mit dem Grund, warum man am Telefon alles aussprechen muss"
     }
    },
    {
@@ -115,29 +115,34 @@
   ],
   "phasen": [
    {
-    "phase": "Einstieg: Der seltsame Anruf",
+    "phase": "Einstieg: Das halbe Telefongespräch",
     "min": 8,
     "soz": [
      "kl"
     ],
     "ort": "Sitzkreis",
     "methoden": [
-     "Vormachen",
-     "Stummer Impuls"
+     "Stummer Impuls",
+     "Unterrichtsgespräch"
     ],
     "tz": [
      1
     ],
-    "lehrer": "Nimmt das Dosentelefon, wartet, bis eine eingeweihte Handpuppe als Oma „Ja?“ sagt, ruft: „Bring den Ball mit.“ und stellt den Becher weg.\nWartet still und schaut in die Runde.\nFragt: „Was weiß Oma jetzt alles nicht?“\nSpielt den Anruf noch einmal und lässt die Kinder bei jeder Lücke „Stopp!“ rufen.",
-    "kinder": "Schauen verdutzt oder lachen.\nSagen: „Wer war das?“, „Wohin soll sie den Ball bringen?“, „Wann?“\nRufen „Stopp!“ und schlagen vor: „Erst Hallo sagen!“, „Sag, wie du heißt!“, „Sag Tschüss!“",
+    "lehrer": "Sagt: „Ich telefoniere gleich. Ihr hört nur mich. Findet heraus, was der andere sagt.“\nSpielt das halbe Gespräch mit Pausen und liest es danach ein zweites Mal.\nFragt: „Wer war dran? Was wollte die Person? Was hat sie ganz am Anfang gesagt? Woher wisst ihr das?“\nSammelt an der Tafel und kündigt an: „Heute übt ihr, wie man am Telefon anfängt und aufhört.“",
+    "kinder": "Hören genau zu und raten nach den Pausen.\nSagen zum Beispiel: „Das war Oma Rosi. Sie hat ihren Namen gesagt, weil du Hallo, Oma Rosi gesagt hast.“\nErschließen: „Am Schluss haben beide Tschüss gesagt und den Tag ausgemacht.“",
     "medien": [
      {
       "typ": "frei",
-      "name": "1 Dosentelefon und 1 Handpuppe als Oma"
+      "name": "altes Telefon oder ein Becher als Hörer"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Das halbe Telefongespräch"
      }
     ],
-    "kommentar": "Der verunglückte Anruf macht sichtbar, dass das Gegenüber nur hört. Die Kinder verlangen Anfang und Ende selbst.",
-    "kommentarAp": "Eine Puppe als Angerufene schützt jedes Kind davor, bloßgestellt zu werden. Das Stopp-Rufen macht alle zu Mitspielern."
+    "kommentar": "Weil eine Seite fehlt, müssen die Kinder aus den Antworten erschließen, was gesagt worden ist. Dabei wird die Reihenfolge Gruß, Name, Anliegen, Abschied zum gesuchten Ergebnis statt zur Vorgabe.",
+    "kommentarAp": "Rätseln macht alle zu Mitspielern und stellt niemanden bloß, weil nur die Lehrkraft spielt."
    },
    {
     "phase": "Die drei Schritte: Unsere Telefonkarte",
@@ -177,6 +182,16 @@
      "Fertig, wenn alle drei Felder ein Zeichen haben.",
      "Tippe deinem Nachbarkind die Felder vor",
      "Telefonkarte"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Malt die Zeichen von der Tafel ab und spricht zu jedem Feld den Satzanfang."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Erfindet eigene Zeichen und übt einen Anruf, bei dem das Nachbarkind nachfragt."
+     }
     ]
    },
    {
@@ -194,8 +209,8 @@
      2,
      4
     ],
-    "lehrer": "Zeigt an einer Gruppe die drei Rollen: Anruf, Antwort, Lauschkind.\nVerteilt Telefone und Anrufkarten. Die beiden Telefonierenden sitzen Rücken an Rücken mit straffer Schnur.\nStoppt nach etwa 2 Minuten und ruft: „Rollen weitergeben!“\nHört mit und hilft nur bei Bedarf: „Weiß dein Freund jetzt, wer du bist?“",
-    "kinder": "Das anrufende Kind liest seine Anrufkarte und führt das Gespräch.\nDas angerufene Kind meldet sich, fragt nach, wenn es etwas nicht versteht, und verabschiedet sich.\nDas Lauschkind tippt jeden gehörten Schritt auf der Telefonkarte an und sagt am Ende, was fehlte.\nTauschen dreimal, bis jedes Kind jede Rolle hatte.",
+    "lehrer": "Zeigt an einer Gruppe die drei Rollen: Anrufer, Angerufener und Lauschkind.\nVerteilt Telefone und Anrufkarten. Die Telefonierenden stehen 3 Meter auseinander, Schnur gespannt, sie schauen nicht zueinander. Das Lauschkind steht in der Mitte, ohne die Schnur zu berühren.\nRuft nach etwa 3 Minuten: „Rollen weitergeben!“\nHört mit und hilft nur bei Bedarf: „Weiß dein Freund jetzt, wer du bist?“",
+    "kinder": "Das anrufende Kind liest seine Anrufkarte und führt das Gespräch.\nDas angerufene Kind meldet sich, fragt nach, wenn es etwas nicht versteht, und verabschiedet sich.\nDas Lauschkind tippt jeden gehörten Schritt auf der Telefonkarte an und sagt am Ende, was fehlte.\nSo hat nach drei Wechseln jedes Kind jede Rolle gehabt.",
     "medien": [
      {
       "typ": "frei",
@@ -212,7 +227,7 @@
       "name": "Timer"
      }
     ],
-    "kommentar": "Ohne Blickkontakt können Nicken und Zeigen nicht helfen, alles muss gesagt werden. Drei Rollen geben jedem Kind eine klare Aufgabe.",
+    "kommentar": "Weil sich die Kinder nicht ansehen, helfen Nicken und Zeigen nicht. Alles muss gesagt werden. Drei Rollen geben jedem eine klare Aufgabe.",
     "kommentarAp": "In der kleinen Gruppe traut sich auch ein stilles Kind. Das feste Weitergeben macht das Warten kurz und gerecht.",
     "auftrag": [
      "9 Minuten",
@@ -249,7 +264,7 @@
      2,
      3
     ],
-    "lehrer": "Unterbricht mit dem Klingelton: „Jetzt hebt jemand anderes ab.“\nStellt vor der Klasse die Frage: „Sagt ihr zu Frau Sommer im Sekretariat auch ‚Tschüss, du‘?“ Sammelt du, Sie und „Entschuldigung“.\nVerteilt die neuen Karten. Legt je eine Überraschungskarte verdeckt bereit, für Anrufe der sicheren Kinder.\nLässt Gruppen mitten im Spiel kurz eine gelungene Stelle wiederholen.",
+    "lehrer": "Lässt das Klingeln hören: „Jetzt hebt jemand anderes ab.“\nFragt: „Sagt ihr zu Frau Sommer im Sekretariat auch Tschüss, du?“ Sammelt du, Sie und Entschuldigung.\nVerteilt die neuen Karten: „Der Anrufer zeigt sie vorher dem Angerufenen. Dann weiß er, wer er ist.“ Bei „Falsch verbunden“ meldet sich das angerufene Kind als Frau Klein.\nGibt sicheren Kindern eine Überraschungskarte verdeckt an das angerufene Kind.",
     "kinder": "Überlegen: Zu Erwachsenen, die man nicht kennt, sagt man Sie. Beim falschen Anschluss entschuldigt man sich.\nZiehen eine Karte: Sekretariat, Oma oder Opa, falsch verbunden. Sie telefonieren und wechseln die Rollen.\nReagieren auf die Überraschung, zum Beispiel: Auf „Er ist nicht da.“ folgt: „Dann rufe ich später an. Danke, auf Wiederhören!“",
     "medien": [
      {
@@ -305,20 +320,20 @@
      3,
      4
     ],
-    "lehrer": "Bittet zwei Kinder, erst ein missglücktes und dann ein verbessertes Gespräch vorzuspielen.\nFragt: „Was wusste das Gegenüber beim zweiten Mal?“\nFragt weiter: „Bei wem sagt ihr Sie? Was macht ihr, wenn ihr etwas nicht versteht?“\nLässt jedes Kind ein Smiley in die Telefonkarte malen: So sicher fühle ich mich.",
-    "kinder": "Spielen beide Fassungen. Die anderen tippen beim zweiten Mal die drei Felder an.\nAntworten: „Sie weiß, wer anruft und wann sie kommen soll.“\nNennen Beispiele: „Die Frau im Sekretariat.“ Und: „Wie bitte?“\nMalen das Smiley und nehmen die Karte mit.",
+    "lehrer": "Bittet zwei Kinder, die mögen, ein Gespräch vorzuspielen. Die anderen tippen die drei Felder an.\nFragt: „Was wusste das Gegenüber nach dem Anfang?“\nFragt weiter: „Bei wem sagt ihr Sie? Was macht ihr, wenn ihr etwas nicht versteht?“\nLässt jedes Kind ein Smiley auf die Telefonkarte malen: So sicher fühle ich mich.",
+    "kinder": "Zwei Kinder telefonieren. Die anderen tippen mit.\nAntworten: „Sie weiß, wer anruft und wann sie kommen soll.“\nNennen Beispiele: „Die Frau im Sekretariat.“ und „Wie bitte?“\nMalen das Smiley und nehmen die Karte mit.",
     "medien": [
      {
       "typ": "frei",
       "name": "1 Dosentelefon, Telefonkarten der Kinder"
      }
     ],
-    "kommentar": "Der direkte Vergleich greift den Anruf vom Anfang auf und zeigt den Zuwachs. Die Karte geht als Merkhilfe mit.",
+    "kommentar": "Die drei Felder vom Anfang werden jetzt beim Zuhören genutzt und zeigen den Zuwachs. Die Karte geht als Merkhilfe mit nach Hause.",
     "kommentarAp": "Vorspielen ist freiwillig. Das Smiley gibt jedem Kind eine stille Rückmeldung, ohne dass es etwas sagen muss."
    }
   ],
-  "material": "10 Dosentelefone (2 saubere Becher aus Pappe, 4 m Paketschnur, 2 Büroklammern), davon 2 als Ersatz\n1 Handpuppe\nJe Kind 1 Kärtchen (A6) mit 3 leeren Feldern, Buntstifte\nTafel, Timer",
-  "notizen": "Didaktischer Schwerpunkt\n– Kern: Ein Gespräch braucht einen Anfang (Gruß, Name) und ein Ende (abmachen, danken, verabschieden).\n– Am Telefon sieht man sich nicht. Darum muss alles gesagt werden, was sonst Blick und Hand zeigen.\n– Die Sie-Form ist für manche noch neu. Vormachen genügt, niemand wird verbessert, während es spielt.\nDifferenzierung\n– Basis: Telefonkarte in der Hand, vertraute Personen.\n– Erweitert: Sie-Form, Rückfragen, Überraschungskarten.\n– Alle sind einmal Anrufer, Angerufene und Lauschkind.\nSprache und Beteiligung\n– Ein stotterndes Kind wird nicht unterbrochen. Ein Kind, das nicht sprechen mag, kann Lauschkind bleiben.\nWenn die Zeit knapp wird\n– In Runde 2 nur die Karten Sekretariat und Oma spielen, Überraschungen weglassen.\nBei ungerader Zahl\n– Eine Vierergruppe bekommt ein zweites Lauschkind.",
+  "material": "10 Dosentelefone (je 2 Becher aus Pappe, 3 m Paketschnur, 2 Büroklammern), davon 2 als Ersatz\n1 altes Telefon oder 1 Becher als Hörer\nJe Kind 1 Kärtchen (A6) mit 3 leeren Feldern, Buntstifte\nTafel, Timer",
+  "notizen": "Plan B\n– Funktionieren die Dosentelefone nicht, stehen die Kinder Rücken an Rücken und telefonieren mit der Hand am Ohr.\n– Bei Zeitnot spielt Runde 2 nur Oma und Sekretariat.\nErwartete Ergebnisse\n– Jedes Gespräch hat Gruß mit Namen, Anliegen und Abschied.\nSicherheit\n– Die Schnüre in Brusthöhe halten. Niemand läuft hindurch, niemand legt sie um den Hals. Nach dem Gong wird sofort aufgewickelt.\n– Becher mit Namen oder Nummer beschriften, nicht in den Mund nehmen.\nOrganisation\n– Bei ungerader Zahl bekommt eine Gruppe ein zweites Lauschkind.\n– Die Sie-Form ist für manche neu. Niemand wird während des Spiels verbessert.\n– Ein Kind, das nicht sprechen mag, bleibt Lauschkind.",
   "sachanalyse": "Ein Gespräch hat Anfang und Ende\n– Zu den Gesprächskonventionen, die Kinder beherrschen lernen, gehören das Initiieren und das Beenden eines Gesprächs [[sks 12]]\n– Grüßen, Entschuldigen, Bitte, Danke und Telefonieren sind Gebrauchsformen, an denen man passende Ein- und Ausstiege üben kann [[sks 38]]\nDas Gegenüber mitdenken\n– Anrede und Höflichkeit passend einzusetzen wird gelernt, das Duzen und Siezen dann, wenn soziale Rollen verstanden sind [[sks 12]]\n– Manche Kinder berücksichtigen nicht oder falsch, was ihr Gegenüber schon weiß [[sks 11]]\n– Ab etwa 7 Jahren beginnen Kinder, ein Gespräch selbst zu reparieren und dabei auf die Bedürfnisse des Gegenübers zu achten [[sks 12]]\nUnterschiede unter Kindern\n– Wer erst kurz viel Deutsch hört, folgt beim Sprechen vielleicht noch stärker den Gewohnheiten der Herkunftssprache [[sks 12]]\n– Bei einem stotternden Kind wartet man ohne Zeitdruck ab und geht dann auf den Inhalt ein [[sks 82]]",
   "lernvoraussetzungen": "Die Kinder kennen Grußwörter und haben Erwachsene telefonieren sehen. Sie können zu dritt nach festen Rollen arbeiten und kurze Sätze lesen.",
   "lv": {
@@ -382,15 +397,19 @@
   "vorher": [
    {
     "t": "Pappbecher, Paketschnur und Büroklammern besorgen",
-    "tage": 3
+    "tage": 7
    },
    {
-    "t": "10 Dosentelefone bauen und eines ausprobieren: Loch in den Boden, Schnur durch, innen an der Büroklammer verknoten. Bei straffer Schnur muss man eine leise Stimme hören.",
+    "t": "10 Dosentelefone mit 3 m Schnur bauen: Loch in den Becherboden, Schnur durch, innen an der Büroklammer verknoten. Eines ausprobieren: Bei straffer, frei hängender Schnur hört man eine leise Stimme.",
     "tage": 2
    },
    {
-    "t": "Anrufkarten und Überraschungskarten drucken, schneiden und je Gruppe bündeln",
+    "t": "Anrufkarten und Überraschungskarten drucken, schneiden und je Gruppe bündeln, Kärtchen A6 mit 3 Feldern vorzeichnen",
     "tage": 1
+   },
+   {
+    "t": "Acht Dreiergruppen festlegen und in Flur oder Klassenraum acht Bahnen freiräumen",
+    "tage": 0
    }
   ],
   "karten": [
@@ -398,7 +417,7 @@
     "id": "k1",
     "name": "Tafelbild",
     "art": "text",
-    "text": "So telefoniere ich\n\n1. (winkende Hand) Hallo, hier ist …\n2. (Fragezeichen) Ich rufe an, weil …\n3. (Tür) Also bis …, tschüss!\n\nFreund, Oma, Opa: du\nFremde Erwachsene: Sie, Auf Wiederhören\nFalsch verbunden: Entschuldigung!"
+    "text": "So telefoniere ich\n\n1. (winkende Hand)   Hallo, hier ist …\n2. (Fragezeichen)    Ich rufe an, weil …\n3. (Tür)             Also bis …, tschüss!\n\nFreund, Oma, Opa:      du\nFremde Erwachsene:     Sie, auf Wiederhören\nFalsch verbunden:      Entschuldigung!"
    },
    {
     "id": "k2",
@@ -409,19 +428,19 @@
     "saetze": 8,
     "liste": [
      {
-      "v": "Lade ein Kind zum Spielen ein. Sag wann und wo.",
+      "v": "Lade ein Kind zum Spielen ein. Sag wann.",
       "r": "",
-      "bild": ""
+      "bild": "zeichen:zuzweit"
      },
      {
-      "v": "Frag, ob du dir ein Buch leihen darfst.",
+      "v": "Frag, ob du ein Buch leihen darfst.",
       "r": "",
-      "bild": ""
+      "bild": "zeichen:lesen"
      },
      {
-      "v": "Sag, dass du heute später zum Sport kommst.",
+      "v": "Sag, dass du später zum Sport kommst.",
       "r": "",
-      "bild": ""
+      "bild": "zeichen:bewegen"
      }
     ]
    },
@@ -434,19 +453,19 @@
     "saetze": 8,
     "liste": [
      {
-      "v": "Sekretariat, Frau Sommer: Du hast deinen Turnbeutel in der Schule vergessen. Frag danach.",
+      "v": "Sekretariat: Dein Turnbeutel fehlt. Frag.",
       "r": "",
-      "bild": ""
+      "bild": "zeichen:fragen"
      },
      {
-      "v": "Oma oder Opa: Du möchtest am Sonntag zu Besuch kommen.",
+      "v": "Oma oder Opa: Du willst Sonntag kommen.",
       "r": "",
-      "bild": ""
+      "bild": "zeichen:haus"
      },
      {
-      "v": "Falsch verbunden: Du willst Ben sprechen, aber eine fremde Frau hebt ab.",
+      "v": "Falsch verbunden: Du willst Ben sprechen.",
       "r": "",
-      "bild": ""
+      "bild": "zeichen:nein"
      }
     ]
    },
@@ -464,7 +483,7 @@
       "bild": ""
      },
      {
-      "v": "Sag: „Wie bitte? Ich habe dich nicht verstanden.“",
+      "v": "Sag: „Wie bitte? Noch einmal, bitte.“",
       "r": "",
       "bild": ""
      },
@@ -474,14 +493,50 @@
       "bild": ""
      }
     ]
+   },
+   {
+    "id": "k5",
+    "name": "Das halbe Telefongespräch",
+    "art": "text",
+    "text": "Nur die Lehrkraft spricht. Bei … eine Pause von drei Sekunden.\n\n„Müller, hallo? …\nAch, hallo Oma Rosi! …\nAm Samstag? … Um drei? …\nJa, ich bringe den Ball mit. …\nGerne. Dann bis Samstag. Tschüss, Oma!“"
    }
   ],
   "ziele": [
-   "Die Schülerinnen und Schüler können am Beispiel eines abgebrochenen Anrufs mit eigenen Worten erklären, was dem Gegenüber ohne Anfang und Ende fehlt.",
+   "Die Schülerinnen und Schüler können am Beispiel eines nur halb gehörten Telefongesprächs mit eigenen Worten erschließen, was am Anfang und am Ende gesagt wurde.",
    "Die Schülerinnen und Schüler können am Dosentelefon in der richtigen Reihenfolge ein Gespräch mit Gruß, Namen, Anliegen und Abschied führen.",
    "Die Schülerinnen und Schüler können je nach Person am anderen Ende passend du oder Sie und die höflichen Wörter wählen.",
    "Die Schülerinnen und Schüler können als Lauschkind am Telefon genau die drei Schritte eines gehörten Gesprächs prüfen."
-  ]
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Nachricht auf den Anrufbeantworter",
+   "min": 5,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Rollenspiel"
+   ],
+   "tz": [
+    2,
+    4
+   ],
+   "lehrer": "Sagt: „Oma ist nicht da. Ihr hört einen Piep. Sprecht eure Nachricht.“\nMacht „Piep“ vor. Fragt nach jeder Nachricht das Partnerkind: „Weißt du, wer angerufen hat und was du tun sollst?“",
+   "kinder": "Sprechen zum Beispiel: „Hallo, hier ist Mia. Ich komme am Sonntag. Ruf bitte zurück. Tschüss!“\nDas Partnerkind prüft mit den drei Feldern der Telefonkarte.",
+   "medien": [],
+   "kommentar": "Lohnt sich, wenn alle Karten gespielt sind. Beim Anrufbeantworter antwortet niemand, darum muss die Nachricht allein vollständig sein."
+  },
+  "dida": {
+   "exemplar": "Das Telefongespräch steht für Gespräche, in denen nichts gezeigt werden kann und alles gesagt werden muss. An ihm lassen sich die Gebrauchsformen Begrüßen, Vorstellen und Verabschieden in ihrer Aufgabe erleben: Sie sagen dem anderen, wer spricht und wann Schluss ist.",
+   "gegenwart": "Manche Kinder rufen Großeltern an oder nehmen zu Hause einen Anruf an, andere kennen vor allem Sprachnachrichten. In beiden Fällen sieht der Empfänger nichts. Die Lage, dass man sich für ein vergessenes Ding im Sekretariat meldet, gehört zum Schulalltag.",
+   "zukunft": "Dieselben drei Schritte tragen später die Sprachnachricht, die Frage am Schalter und den Brief mit Anrede und Gruß. Die Unterscheidung von du und Sie wird mit jeder neuen Rolle gebraucht.",
+   "struktur": "Ein Gespräch hat einen Rahmen und einen Inhalt. Der Anfang klärt, wer spricht und warum, das Ende klärt, was gilt. Die Wörter im Rahmen hängen vom Gegenüber ab, die Reihenfolge bleibt gleich. Genau das prüfen Runde 1 und Runde 2 nacheinander.",
+   "zugang": "Vom halben Gespräch hören die Kinder nur eine Seite und wollen die andere wissen. Das Dosentelefon ist ein Gegenstand, der sofort zum Sprechen auffordert. Selbst gemalte Zeichen ersetzen beim Spielen das Nachlesen.",
+   "reduktion": "Vom Telefonieren bleiben Gruß mit Namen, Anliegen und Abschied. Wählen, Notruf und Regeln zur Handynutzung gehören nicht dazu. Die Regel „Fremde siezen“ ist eine Vereinfachung, weil Kinder andere Kinder duzen. Darum werden nur fremde Erwachsene genannt.",
+   "methodik": "Erst das Rätsel, dann die selbst gemalte Karte, dann zwei Spielrunden: Der Wechsel des Gegenübers kommt, wenn die Reihenfolge sitzt. Gespielt wird zu dritt, weil ein Zuhörer ohne eigene Rede die Schritte prüfen kann. Ein Arbeitsblatt würde genau das auslassen, was zu üben ist, nämlich das Sprechen ohne Sichtkontakt.",
+   "diff": "Alle sind einmal Anrufer, Angerufene und Lauschkind. Basis behält die Telefonkarte in der Hand und ruft Freund oder Oma an. Erweitert spricht ohne Karte, nimmt die Sie-Form und reagiert auf eine Überraschungskarte. Die Lehrkraft entscheidet nach Runde 1 beim Zuhören: Wer alle drei Schritte ohne Antippen schafft, bekommt das Sekretariat.",
+   "schwierig": "Die Schnur hängt durch oder berührt einen Stuhl, dann hört man nichts: neu spannen und das Problem laut benennen. Kinder sagen nur „Hallo“ und dann sofort das Anliegen: Lauschkind fragt „Wer bist du?“. Acht Gespräche zugleich werden laut: die Gruppen weit auseinander stellen, notfalls in zwei Hälften nacheinander telefonieren."
+  }
  },
  "blaetter": []
 }

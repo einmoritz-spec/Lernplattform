@@ -124,13 +124,20 @@
      "Stummer Impuls",
      "Unterrichtsgespräch"
     ],
-    "tz": [],
+    "tz": [
+     1
+    ],
     "lehrer": "Stellt zwei Packungen Müsliriegel mit Preisschildern hin: 6 Stück für 1,80 €, 12 Stück für 3,90 €.\nFragt: „Welche würdest du kaufen? Stell dich auf diese Seite.“\nLässt je zwei Kinder ihre Wahl begründen.\nFragt: „Woher wissen wir, wer recht hat?“ Schreibt die Forscherfrage an: Ist groß immer günstiger?",
     "kinder": "Lesen die Preisschilder.\nStellen sich links oder rechts auf.\nBegründen: „Große sind immer billiger“ oder „3,90 € sind viel Geld“.\nVermuten: „Wir müssen rechnen.“",
     "medien": [
      {
       "typ": "frei",
-      "name": "2 Packungen Müsliriegel (oder leere Schachteln) mit Preisschildern"
+      "name": "2 Packungen Müsliriegel oder leere Schachteln mit Schildern"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Schilder für den Warentisch"
      }
     ],
     "kommentar": "Die Aufstellung macht die Vermutung sichtbar, dass Großpackungen sparen. Die Auflösung bleibt offen und kommt erst aus der eigenen Rechnung."
@@ -178,7 +185,7 @@
      1,
      2
     ],
-    "lehrer": "Teilt zu: Gruppen 1 bis 4 stellen später A bis D vor, Gruppen 5 und 6 die Sternpaare E und F.\nFragt: „Wie viele kleine Packungen sind so viel wie eine große?“\nFragt Gruppen 5 und 6: „250 g passt nicht glatt in 400 g. Welche Menge passt in beide?“\nLässt jedes Kind vor dem Vergleich in der Gruppe selbst rechnen.",
+    "lehrer": "Teilt zu: Gruppen 1 bis 4 stellen später A bis D vor, die Gruppen 5 und 6 die Sternpaare E und F.\nFragt: „Wie oft musst du die kleine Packung nehmen, damit es so viel ist wie in der großen?“\nFragt bei den Sternpaaren: „250 g passt nicht glatt in 400 g. Welche Menge passt in beide?“\nLässt jedes Kind erst allein rechnen, dann vergleichen.",
     "kinder": "Lesen die Warenpaare auf dem Prüfbogen.\nRechnen zum Beispiel 2 · 60 ct = 1,20 € und vergleichen mit 1,30 €.\nFinden 50 g: 1,50 € : 5 = 30 ct und 2,80 € : 8 = 35 ct.\nVergleichen ihre Rechnungen, legen bei Unsicherheit mit Spielgeld nach und bereiten eine Karte für ihr Paar vor: Rechnung und Urteil.",
     "medien": [
      {
@@ -187,12 +194,22 @@
      },
      {
       "typ": "frei",
-      "name": "je Gruppe Spielgeld, 1 Karte A5, dicker Stift; Warentisch mit den 6 Paaren als Packungen oder Schildern"
+      "name": "je Gruppe Spielgeld, 1 Karte A5, dicker Stift"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Schilder für den Warentisch"
      },
      {
       "typ": "werkz",
       "ref": "timer",
       "name": "Timer"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Lösungen"
      }
     ],
     "kommentar": "Mal ist groß, mal klein günstiger. Keine Gruppe kann raten, jedes Paar muss geprüft werden. Die Paare mit glatten Vielfachen und die 50-g-Paare bieten zwei Zugänge zur selben Frage.",
@@ -204,6 +221,16 @@
      "Fertig, wenn A bis D (Gruppen 5 und 6 auch E und F) geprüft sind und eure Karte geschrieben ist.",
      "Vergleicht in der Gruppe jede Rechnung.",
      "Prüfbogen Warentisch"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Paare A bis D prüfen. Beide Preise mit Spielgeld legen und die kleine Packung so oft, bis gleich viel da ist. Die Gruppen 1 bis 4 stellen je eines dieser Paare vor."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Nach A bis D die Sternpaare E und F über den Preis für 50 g prüfen und einen zweiten Weg suchen. Die Gruppen 5 und 6 stellen E und F vor."
+     }
     ]
    },
    {
@@ -241,12 +268,22 @@
     "kinder": "Schauen auf die Tische.\nStellen Rechnung und Urteil vor und legen ihre Karte auf einen Tisch: A, C, E auf den Mogeltisch.\nSagen: „Die 12 Riegel kosten mehr als zweimal 6.“\nErklären die 50-g-Stücke.\nAntworten: „Immer erst gleich viel, dann die Preise vergleichen.“",
     "medien": [
      {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Schilder für die zwei Tische"
+     },
+     {
       "typ": "frei",
-      "name": "2 Tische mit Schildern, Gruppenkarten"
+      "name": "Gruppenkarten"
      },
      {
       "typ": "blatt",
       "ref": "b1"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Lösungen"
      }
     ],
     "kommentar": "Der Mogeltisch sammelt die Ausnahmen sichtbar und zeigt, dass Menge und Preis beim Einkaufen nicht sicher im gleichen Verhältnis wachsen."
@@ -266,7 +303,7 @@
     "tz": [
      3
     ],
-    "lehrer": "Sagt: „Schreibt für jemanden, der heute fehlt, wie man Preise vergleicht, in drei Schritten.“\nGibt Basis-Paaren die drei Satzstreifen (Material).\nLässt drei Paare vorlesen und baut mit der Klasse das Plakat „So vergleichst du Preise“.\nFragt: „Gilt der Leitfaden auch für 3 Stück und 5 Stück?“",
+    "lehrer": "Sagt: „Schreibt für ein Kind, das heute fehlt, in drei Schritten auf, wie man Preise vergleicht.“\nGibt Basis-Paaren die drei Satzstreifen gemischt.\nLässt drei Paare vorlesen und baut mit der Klasse das Plakat „So vergleichst du Preise“.\nFragt: „Gilt der Leitfaden auch für 3 Stück und 5 Stück?“",
     "kinder": "Überlegen allein, dann zu zweit.\nBasis-Paare ordnen die Streifen und schreiben sie ab, die anderen formulieren selbst auf dem Prüfbogen.\nLesen vor und einigen sich auf drei Schritte.\nÜberlegen: „15 Stück passt zu beiden.“",
     "medien": [
      {
@@ -275,7 +312,12 @@
      },
      {
       "typ": "frei",
-      "name": "Plakat, je Basis-Paar 3 Satzstreifen"
+      "name": "Plakat, dicker Stift"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Satzstreifen zum Leitfaden"
      }
     ],
     "kommentar": "Aus den Rechnungen wird ein Vorgehen, das für neue Fälle taugt. Das Plakat bleibt in der Klasse.",
@@ -287,6 +329,16 @@
      "Fertig, wenn drei Schritte in ganzen Sätzen dastehen.",
      "Probiert die Schritte an einem Paar vom Mogeltisch aus.",
      "Leitfaden"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Die drei Satzstreifen in die richtige Reihenfolge legen, an einem Warenpaar ausprobieren und abschreiben."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Die drei Schritte selbst formulieren und einen Tipp für Mengen ergänzen, die nicht glatt ineinander passen."
+     }
     ]
    },
    {
@@ -307,15 +359,21 @@
     "kinder": "Rechnen: 2 · 1,20 € = 2,40 €, also ist groß je Menge günstiger.\nZeigen meist auf klein: „Ich zahle nur 1,20 € statt 2,00 €.“\nSagen: „Wenn wir alles aufessen oder etwas einfrieren können.“",
     "medien": [
      {
-      "typ": "frei",
-      "name": "Schild mit den zwei Quarkpreisen"
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Quarkschild"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Lösungen"
      }
     ],
     "kommentar": "Der günstigste Preis je Menge ist nicht immer der beste Kauf. Die Kinder wägen Rechnung und Lebenssituation ab."
    }
   ],
-  "material": "Einstieg: 2 Packungen Müsliriegel oder leere Schachteln mit Schildern „6 Stück 1,80 €“ und „12 Stück 3,90 €“\nWarentisch, je ein Paar Schilder: A Apfelschorle 0,5 l 60 ct, 1 l 1,30 €; B Gummitiere 100 g 90 ct, 300 g 2,40 €; C die Müsliriegel; D Nudeln 500 g 1,20 €, 1000 g 2,10 €; E Kekse 250 g 1,50 €, 400 g 2,80 €; F Kakao 250 g 2,00 €, 400 g 2,80 €\nJe Kind: Prüfbogen Warentisch\nJe Gruppe: Spielgeld, 1 Karte A5, dicker Stift\nFür Basis 6 Sätze mit je 3 Satzstreifen: „Schau, wie viel in jeder Packung ist.“ – „Rechne aus, was dieselbe Menge kostet.“ – „Vergleiche die beiden Preise.“\n2 Schilder „Groß spart“ und „Mogeltisch: Groß spart nicht“, Plakat, Schild mit den Quarkpreisen",
-  "notizen": "Didaktischer Schwerpunkt\n– Preise vergleicht man bei gleicher Menge. Die Verdopplungsregel gilt beim Einkaufen nicht von selbst.\nLösungen\n– A: 2 · 60 ct = 1,20 €, klein ist günstiger. B: 3 · 90 ct = 2,70 €, groß ist günstiger.\n– C: 2 · 1,80 € = 3,60 €, klein. D: 2 · 1,20 € = 2,40 €, groß.\n– E: 50 g kosten 30 ct (klein) und 35 ct (groß), klein. F: 40 ct (klein) und 35 ct (groß), groß.\n– Anderer Weg für E und F: 2000 g sind 8 kleine oder 5 große Packungen (E: 12 € und 14 €, F: 16 € und 14 €).\nDifferenzierung\n– Basis: Paare A bis D, Spielgeld, Satzstreifen für den Leitfaden.\n– Erweitert: zusätzlich E und F, Vergleich beider Rechenwege, Tipp für „schwierige“ Mengen.\n– Sprache: „günstiger“, „teurer“, „je 50 g“, „doppelt so viel“ an die Tafel.\nSicherheit\n– Nur verschlossene oder leere Packungen verwenden, nichts wird gegessen (Allergien).\nHinweise\n– Die Preise sind für die Stunde erdacht. Markennamen abkleben.\nWenn die Zeit knapp wird\n– Gruppen 1 bis 4 prüfen nur ihr Paar und ein zweites, der Leitfaden entsteht direkt gemeinsam am Plakat.",
+  "material": "2 Packungen Müsliriegel oder leere Schachteln\nWarentisch mit Packungen oder Attrappen zu A bis F\nJe Kind 1 Prüfbogen Warentisch\nJe Gruppe Spielgeld, 1 Karte A5, dicker Stift\n2 Tische für das Sortieren, 1 Plakat, 1 Timer",
+  "notizen": "Plan B\n– Ohne Packungen reichen die Schilder auf dem Warentisch.\n– Wird die Zeit knapp, prüft jede Gruppe nur ihr Paar und ein zweites, der Leitfaden entsteht direkt am Plakat.\nErwartet\n– Paare mit glatten Vielfachen gelingen fast allen. Bei E und F brauchen viele den Hinweis auf 50 g.\nSicherheit\n– Nur verschlossene oder leere Packungen verwenden, nichts wird gegessen (Allergien).\nOrganisation\n– Die Preise sind für die Stunde erdacht. Nicht über die Einkäufe zu Hause abfragen.",
   "sachanalyse": "Mogelpackung oder Sonderangebot\n– Die Leitfrage lautet, ob sich die größere Packung lohnt oder das vermeintliche Sonderangebot gar nicht günstiger ist [[pkepkmogm pkepkmogm:1]]\n– Bei manchen Waren ist die größere, bei anderen die kleinere Packung günstiger [[pkepkmogm pkepkmogm:1]]\n– Kinder erarbeiten Vorgehensweisen zum Preisvergleich und erstellen daraus einen Leitfaden [[pkepkmogm pkepkmogm:1]]\n– Am Warentisch liegen Waren mit Preisen; die Mogelpackungen kommen auf einen Extratisch [[pkepkmogm pkepkmogm:1]]\nMenge und Preis\n– Ware und Preis verhalten sich nur selten proportional, etwa wegen Mengenrabatt [[pkemige1]]\n– Oft wird ohne Prüfen angenommen, größere Verpackungen seien verhältnismäßig günstiger [[pkepkmogm pkepkmogm:1]]\nKinder und Angebote\n– Zu viele Informationen auf einmal können Kinder überfordern, deshalb hilft es, Preisangebote einzeln auszuschneiden [[pkdfrihinw 1]]\n– Kinder können auch selbst ein Lockangebot entwickeln und auf Plakaten vorstellen [[pkdfrivergl 3]]",
   "lernvoraussetzungen": "Die Kinder rechnen mit Geldbeträgen in Euro und Cent, verdoppeln und verdreifachen sicher und teilen glatte Beträge durch einstellige Zahlen.",
   "lv": {
@@ -388,6 +446,190 @@
    "Der Schüler kann am geprüften Warenpaar mit Rechnung und Antwortsatz das Ergebnis der Gruppe erklären.",
    "Der Schüler kann aus den Wegen der Gruppen allgemein verständlich einen Leitfaden zum Preisvergleich formulieren.",
    "Der Schüler kann an einem Angebot mit verderblicher Ware mit einem Grund beurteilen, ob sich die günstigere Großpackung auch wirklich lohnt."
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Die eigene Mogelpackung",
+   "min": 10,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Schreiben",
+    "Partnerkontrolle"
+   ],
+   "tz": [
+    1,
+    3
+   ],
+   "lehrer": "Sagt: „Erfindet ein Angebot: 2 Sticker kosten 30 ct. Macht eine große Packung, die nach Sparen aussieht und doch teurer ist.“\nLässt das Nachbarpaar mit dem Leitfaden prüfen.",
+   "kinder": "Erfinden zum Beispiel „Vorteilspack: 8 Sticker 1,30 €“.\nDas Nachbarpaar rechnet 4 · 30 ct = 1,20 € und entlarvt das Angebot.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "Zettel und Stifte"
+    },
+    {
+     "typ": "karten",
+     "ref": "k4",
+     "name": "Lösungen"
+    }
+   ],
+   "kommentar": "Wer selbst eine Mogelpackung baut, muss vom gleichen Verhältnis ausgehen und bewusst davon abweichen. Lohnt sich, wenn der Leitfaden früh steht. Ohne die Reserve ist das Ziel erreicht."
+  },
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Schilder für den Warentisch",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "A Apfelschorle\n0,5 l: 60 ct",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "A Apfelschorle\n1 l: 1,30 €",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "B Gummitiere\n100 g: 90 ct",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "B Gummitiere\n300 g: 2,40 €",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "C Müsliriegel\n6 Stück: 1,80 €",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "C Müsliriegel\n12 Stück: 3,90 €",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "D Nudeln\n500 g: 1,20 €",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "D Nudeln\n1000 g: 2,10 €",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "E Kekse\n250 g: 1,50 €",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "E Kekse\n400 g: 2,80 €",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "F Kakao\n250 g: 2,00 €",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "F Kakao\n400 g: 2,80 €",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Schilder für die zwei Tische",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Groß spart",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Mogeltisch: Groß spart nicht",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Satzstreifen zum Leitfaden",
+    "art": "karten",
+    "gr": "streifen",
+    "stufe": "basis",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Schau, wie viel in jeder Packung ist.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Rechne aus, was dieselbe Menge kostet.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Vergleiche die beiden Preise.",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Lösungen",
+    "art": "text",
+    "text": "A: 2 · 60 ct = 1,20 €, klein ist günstiger.\nB: 3 · 90 ct = 2,70 €, groß ist günstiger.\nC: 2 · 1,80 € = 3,60 €, klein ist günstiger.\nD: 2 · 1,20 € = 2,40 €, groß ist günstiger.\nE: 50 g kosten 30 ct (klein) und 35 ct (groß), klein ist günstiger.\nF: 50 g kosten 40 ct (klein) und 35 ct (groß), groß ist günstiger.\nAnderer Weg: 2000 g sind 8 kleine oder 5 große Packungen (E: 12 € und 14 €, F: 16 € und 14 €).\nQuark: 2 · 1,20 € = 2,40 €, je Menge ist 1000 g günstiger.\nSticker: 4 · 30 ct = 1,20 €."
+   },
+   {
+    "id": "k5",
+    "name": "Quarkschild",
+    "art": "text",
+    "text": "500 g Quark   1,20 €\n1000 g Quark   2,00 €\n\nDu brauchst 500 g. Der Rest wird schlecht."
+   }
+  ],
+  "dida": {
+   "exemplar": "Die sechs Warenpaare stehen für jede Frage, in der zwei Angebote mit verschiedenen Mengen verglichen werden. Das Verfahren, auf eine gemeinsame Menge umzurechnen, ist bei Schorle dasselbe wie bei Kakao.",
+   "gegenwart": "Die Kinder sehen beim Einkaufen Familienpackungen und Vorteilspacks und entscheiden beim Taschengeld selbst zwischen klein und groß. Viele haben gehört, dass die große Packung spart.",
+   "zukunft": "Das Umrechnen auf eine gemeinsame Menge führt zum Grundpreis, den sie später an Preisschildern lesen und berechnen. Auch Geschwindigkeiten und Anteile vergleicht man so.",
+   "struktur": "Bei gleichem Verhältnis müsste die dreifache Menge genau das Dreifache kosten. Der Vergleich prüft, ob der große Preis darüber oder darunter liegt. Ob sich der Kauf lohnt, hängt zusätzlich davon ab, wie viel man wirklich braucht.",
+   "zugang": "Die Kinder legen sich mit dem eigenen Körper auf eine Seite fest, ehe gerechnet wird. Weil die Packungen echt dastehen und mal die große, mal die kleine gewinnt, kann keine Faustregel die Rechnung ersetzen.",
+   "reduktion": "Verglichen wird nur der Preis bei gleicher Menge, mit glatten Vielfachen oder mit 50 g als gemeinsamem Schritt. Der Preis je Kilogramm, Qualität und Müll bleiben weg. Die Preise sind für die Stunde erfunden, damit die Rechnungen aufgehen.",
+   "methodik": "Sechs Gruppen prüfen parallel dieselben Paare, damit am Mogeltisch jede Rechnung Gegenleser hat. Das eine Übungsbeispiel zeigt nur die Idee der gleichen Menge, den Weg finden die Gruppen selbst. Der Leitfaden wird nach den Rechnungen geschrieben, weil er ein erlebtes Vorgehen ordnen soll.",
+   "diff": "Alle prüfen A bis D und halten das Vorgehen fest. Basis legt mit Spielgeld und ordnet Satzstreifen, Erweitert nimmt E und F, vergleicht zwei Wege und formuliert frei. Wer beim Paar A nur 60 ct mit 1,30 € vergleicht, legt die zweite kleine Flasche dazu.",
+   "schwierig": "Der kleinere Preis wird für günstiger gehalten: Die Frage „Wie viel bekommst du dafür?“ und das Danebenstellen der zweiten kleinen Packung klären das. Euro und Cent werden gemischt: Beide Preise in Cent schreiben lassen. Bei 250 g und 400 g wird verdoppelt: Am Strich werden 50-g-Stücke für beide Packungen eingetragen."
+  },
+  "vorher": [
+   {
+    "t": "Leere Packungen oder Schachteln sammeln und Markennamen abkleben",
+    "tage": 7
+   },
+   {
+    "t": "Schilder, Satzstreifen und Prüfbögen drucken",
+    "tage": 1
+   },
+   {
+    "t": "Warentisch mit den 6 Warenpaaren aufbauen und je Gruppe Spielgeld packen",
+    "tage": 0
+   }
   ]
  },
  "blaetter": [

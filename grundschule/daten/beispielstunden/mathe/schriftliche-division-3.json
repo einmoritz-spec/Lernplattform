@@ -281,8 +281,8 @@
      2,
      3
     ],
-    "lehrer": "Legt das Plakat „So finden wir es gerecht“ in die Mitte, die Blätter daran.\nFragt: „Was ist auf allen Bildern gleich?“ und „Wo sind sie verschieden?“\nNimmt 8 Kekse und fragt: „Reicht es für drei Bären noch einmal, wenn jeder schon zwei hat?“\nBlitzlicht: „Gerecht ist für mich, wenn …“",
-    "kinder": "Vergleichen: Auf allen Bildern hat jeder Bär zwei Kekse, der siebte ist verschieden.\nPrüfen an den acht Keksen: „Nein, zwei sind übrig, drei Bären wollen.“\nBeenden den Satz mit eigenen Worten.",
+    "lehrer": "Legt das Plakat „So finden wir es gerecht“ in die Mitte, die Blätter daran.\nFragt: „Auf welchen Bildern hat jeder Bär gleich viele Kekse?“ und „Wo ist der siebte Keks gelandet?“\nNimmt 8 Kekse und fragt: „Reicht es für drei Bären noch einmal, wenn jeder schon zwei hat?“\nBlitzlicht: „Gerecht ist für mich, wenn …“",
+    "kinder": "Vergleichen: Auf vielen Bildern hat jeder Bär zwei Kekse, der siebte liegt jedes Mal anders. Wer anders verteilt hat, nennt seinen Grund.\nPrüfen an den acht Keksen: „Nein, zwei sind übrig, drei Bären wollen.“\nBeenden den Satz mit eigenen Worten.",
     "medien": [
      {
       "typ": "frei",
@@ -399,7 +399,7 @@
     "art": "karten",
     "gr": "klein",
     "stufe": "",
-    "saetze": 12,
+    "saetze": 24,
     "liste": [
      {
       "v": "",

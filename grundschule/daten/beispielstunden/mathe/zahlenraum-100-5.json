@@ -135,7 +135,7 @@
       "name": "13 Stäbchen, 2 Gummiringe"
      }
     ],
-    "kommentar": "Die Kinder erfinden die Schreibweise selbst. 23 meint hier 13, das macht neugierig."
+    "kommentar": "Die Kinder erfinden die Schreibweise selbst. Dass „23“ plötzlich 13 Stäbchen meint, macht fraglich, was Ziffern eigentlich sagen."
    },
    {
     "phase": "47 Stäbchen nach Handregel",
@@ -229,8 +229,8 @@
     "tz": [
      1
     ],
-    "lehrer": "Ruft: „Immer fünf Kinder halten sich an den Händen.“\nZählt mit der Klasse, was übrig bleibt, und stellt sich bei Bedarf selbst dazu.\nRuft: „Fünf Fünfer bilden einen Kreis.“",
-    "kinder": "Bilden Fünfergruppen, bei 24 Kindern vier Gruppen und vier einzelne: „44“.\nMit der Lehrkraft werden es fünf Gruppen, also ein großes Bündel: „100“.",
+    "lehrer": "Ruft: „Immer fünf Kinder halten sich an den Händen.“\nFragt: „Wie viele Fünfer, wie viele Einzelne?“\nStellt sich dazu, bis die Kinderzahl wechselt, und ruft: „Fünf Fünfer bilden einen großen Kreis.“",
+    "kinder": "Bilden Fünfergruppen, bei 24 Kindern vier Gruppen und vier Einzelne, gesprochen „vier, vier“.\nMit der Lehrkraft werden es fünf Gruppen, also ein großes Bündel: „eins, null, null“.",
     "medien": [],
     "kommentar": "Kinder werden selbst Bündel und spüren den Übergang zum großen Bündel."
    },
@@ -264,17 +264,17 @@
      {
       "typ": "karten",
       "ref": "k3",
-      "name": "Zahlenkarten (Basis)"
+      "name": "Zahlenkarten Basis"
      },
      {
       "typ": "karten",
       "ref": "k4",
-      "name": "Zahlenkarten (Weiter)"
+      "name": "Zahlenkarten Weiter"
      },
      {
       "typ": "karten",
       "ref": "k5",
-      "name": "Rechenkarten (Erweitert)"
+      "name": "Rechenkarten"
      },
      {
       "typ": "karten",
@@ -282,15 +282,15 @@
       "name": "Lösungen"
      }
     ],
-    "kommentar": "Beide Richtungen im Heft zeigen, ob die Stellen wirklich verstanden sind.",
+    "kommentar": "Mit den Punktkarten hat jedes Paar die Bündel vor sich, ohne hundert Stäbchen zu brauchen. Das Hin- und Zurückübersetzen zeigt, ob der Platz einer Ziffer gelesen und nicht nur abgeschrieben wird.",
     "teile": [
      {
       "n": "Basis",
-      "t": "Karten bis 24, mit Bündelkarten legen, in zwei Spalten (5 und 1) eintragen, dann eine Zahl zurückübersetzen."
+      "t": "Zieht Karten bis 24, legt sie mit Bündelkarten, trägt sie in zwei Spalten (5 und 1) ein und übersetzt Handzahl 24 und Handzahl 31 zurück."
      },
      {
       "n": "Erweitert",
-      "t": "Karten bis 100 mit drei Spalten. Dann Rechenkarten in Handzahlen rechnen und am Material erklären, wann gebündelt wird."
+      "t": "Zieht Karten bis 100 und nutzt drei Spalten. Rechnet danach die Rechenkarten in Handzahlen und erklärt am Material, wann gebündelt wird."
      }
     ],
     "auftrag": [
@@ -379,7 +379,7 @@
     "kommentar": "Der Zettel mit der Null in der Mitte zeigt, wer die Stellen verstanden hat."
    }
   ],
-  "material": "je Vierergruppe 47 Stäbchen und 12 Gummiringe, insgesamt 300 Stäbchen\n13 Stäbchen und 2 Ringe für den Einstieg\nje Kind 1 A4-Blatt, 1 Zettel",
+  "material": "Je Vierergruppe (6 Gruppen): 47 Stäbchen, 12 Gummiringe\nEinstieg: 13 Stäbchen, 2 Gummiringe\nDreierbündel und Reserve: die Stäbchen der Gruppe\nJe Kind: 1 A4-Blatt, 1 kleiner Zettel",
   "vorher": [
    {
     "t": "300 Stäbchen und Gummiringe in Beutel zu 47 abzählen",
@@ -461,7 +461,7 @@
     "art": "karten",
     "gr": "klein",
     "stufe": "basis",
-    "saetze": 4,
+    "saetze": 6,
     "liste": [
      {
       "v": "7",
@@ -485,6 +485,16 @@
      },
      {
       "v": "24",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Handzahl 24",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Handzahl 31",
       "r": "",
       "bild": ""
      }
@@ -579,7 +589,7 @@
     "id": "k6",
     "name": "Lösungen",
     "art": "text",
-    "text": "Zehnerzahl zu Handzahl:\n7 = 12, 12 = 22, 18 = 33, 21 = 41, 24 = 44\n25 = 100, 31 = 111, 38 = 123, 50 = 200, 77 = 302, 99 = 344, 100 = 400\n\nHandzahl zu Zehnerzahl:\n42 = 22, 132 = 42, 203 = 53\n\nRechnen in Handzahlen:\n34 + 3 = 42 (19 + 3 = 22)\n44 + 1 = 100 (24 + 1 = 25)\n143 + 12 = 210 (48 + 7 = 55)"
+    "text": "Zehnerzahl zu Handzahl:\n7 = 12, 12 = 22, 18 = 33, 21 = 41, 24 = 44\n25 = 100, 31 = 111, 38 = 123, 50 = 200, 77 = 302, 99 = 344, 100 = 400\n\nHandzahl zu Zehnerzahl:\n24 = 14, 31 = 16, 42 = 22, 132 = 42, 203 = 53\n\nRechnen in Handzahlen:\n34 + 3 = 42 (19 + 3 = 22)\n44 + 1 = 100 (24 + 1 = 25)\n143 + 12 = 210 (48 + 7 = 55)\n\nReserve: Handzahl 11 = 6 (gerade), 12 = 7 (ungerade), 13 = 8 (gerade)."
    }
   ],
   "sachanalyse": "Bündeln und Stellen\n– Gebündelt wird fortgesetzt, bis kein neues Bündel mehr voll wird, umgekehrt kann entbündelt werden [[pkarsv 30]]\n– Die Position einer Ziffer gibt die Bündeleinheit an, die Ziffer die Anzahl dieser Bündel [[pkarsv 30]]\n– Anfangs können auch Zweier-, Dreier- oder Sechserbündel genutzt werden [[padbenz21 75–76]]\n– Die Schreibweise führt von der Angabe der Bündel zur reinen Ziffernfolge, die erst durch die Stellenabmachung lesbar ist [[padbenz21 77–78]]\nNull und Sprechen\n– Ein Ziel ist, unbesetzte Stellen und die Rolle der Null erklären zu können [[pkaw100sw]]\n– Handeln am Material reicht allein nicht, darüber muss gemeinsam nachgedacht und gesprochen werden [[pkabk 9]]\nDarstellungen vernetzen\n– Beim Übersetzen zwischen Darstellungen wird gefragt, warum es passt und was gleich oder verschieden ist [[pkarsv 32]]",
@@ -639,13 +649,48 @@
    "er": [],
    "erT": ""
   },
-  "notizen": "Didaktischer Schwerpunkt\n– Jede Stellenschreibweise folgt derselben Regel. Die Größe der Bündel ist frei gewählt.\n– Handzahlen werden Ziffer für Ziffer gesprochen. „Hundertzweiundvierzig“ wäre irreführend.\nMaterial\n– Die fertigen Bündel aus der zweiten Phase bleiben als Anschauung liegen.\n– In der Partnerarbeit ersetzen Punktkarten die Bündel, sonst bräuchte jedes Paar über 100 Stäbchen.\nDifferenzierung\n– Basis: bis 24, zwei Spalten. Erweitert: bis 100, rechnen, Dreierbündel.\n– Alle bündeln, übersetzen und formulieren die Regel mit.\nSicherheit\n– Stäbchen nicht zum Stechen oder Werfen nutzen, Stäbchenspitzen abrunden.\n– Beim Menschenbündeln Platz schaffen, niemanden ziehen.\nFrühe Paare\n– Die größte Zahl mit drei Handzahl-Stellen suchen: 444, das sind 124.\nWenn die Zeit knapp wird\n– Die Rechenkarten weglassen, die Konferenz auf die Ziffern beschränken.",
+  "notizen": "Plan B\n– Zeit knapp: Rechenkarten weglassen, die Konferenz auf die Ziffern beschränken.\n– Bündeln dauert zu lange: Die Gruppe legt das zweite Säckchen nicht neu, sondern übersetzt mit Bündelkarten.\nErwartete Ergebnisse\n– 13 = 23, 47 = 142, 25 = 100, 100 = 400, Zettel: 27 = 102.\nOrganisation\n– Die Bündel aus Phase 2 bleiben als Anschauung liegen.\n– Frühe Paare suchen die größte Zahl mit drei Stellen: 444, das sind 124.\n– Bei anderer Kinderzahl im Menschenbündel zuerst die Rechnung klären: Bei 25 Personen entsteht genau ein großes Bündel.\nSicherheit\n– Stäbchen mit stumpfen Enden, nicht werfen.\n– Beim Menschenbündeln Platz schaffen, niemanden ziehen. Wer nicht an die Hand will, fasst einen Stift oder Schal an.",
   "ziele": [
    "Der Schüler kann mit Stäbchen und Gummiringen vollständig eine Menge in Bündel zu fünf und fünfundzwanzig ordnen.",
    "Der Schüler kann mit Hilfe der Stellentafel 25, 5, 1 richtig Zahlen zwischen Zehnerzahlen und Handzahlen übersetzen.",
    "Der Schüler kann am Beispiel der Handzahl 400 mit den Wörtern Bündel und Stelle die Bedeutung der Nullen erklären.",
    "Der Schüler kann am Vergleich der beiden Schreibweisen gemeinsam in der Gruppe die Regel, die in beiden gilt, formulieren."
-  ]
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Verrät die letzte Ziffer, ob eine Zahl gerade ist?",
+   "min": 8,
+   "soz": [
+    "ga"
+   ],
+   "ort": "Tischgruppen",
+   "methoden": [
+    "Erkunden",
+    "Mathekonferenz"
+   ],
+   "tz": [
+    4
+   ],
+   "lehrer": "Schreibt die Handzahlen 11, 12 und 13 an: „Welche sind gerade? Prüft mit Stäbchen in Zweierreihen.“\nFragt: „Stimmt bei Handzahlen die Regel mit der letzten Ziffer?“\nFragt weiter: „Warum klappt sie bei uns?“",
+   "kinder": "Übersetzen: 11 sind 6 Stäbchen, 12 sind 7, 13 sind 8.\nLegen Paare und stellen fest: 11 und 13 sind gerade, 12 ist ungerade.\nBegründen: „Ein Fünfer lässt sich nicht in Paare teilen, ein Zehner schon.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "je Gruppe 8 Stäbchen"
+    }
+   ],
+   "kommentar": "Lohnt sich für Klassen, die den Vergleich rasch abschließen. Eine vertraute Regel erweist sich als Eigenschaft der Bündelgröße."
+  },
+  "dida": {
+   "exemplar": "Die Handzahlen sind ein zweites Stellenwertsystem neben dem gewohnten. Erst der Vergleich zeigt, was am Zehnersystem Vereinbarung ist und was in jedem Stellensystem gilt: bündeln, solange ein Bündel voll wird, und die Einheit am Platz der Ziffer ablesen. Wer das trennen kann, versteht auch die eigene Schreibweise genauer.",
+   "gegenwart": "Viertklässler schreiben Zahlen bis zur Million meist ohne nachzudenken, gerade deshalb fällt ihnen die Regel dahinter kaum noch auf. Zählen mit den Fingern einer Hand oder Strichlisten im Fünferblock kennen sie. Die Frage nach Menschen mit nur einer Zählhand knüpft daran an.",
+   "zukunft": "Das Entbündeln beim schriftlichen Subtrahieren und das Verschieben der Ziffern beim Malnehmen mit 10 beruhen auf dem Stellenwert. In der weiterführenden Schule begegnen die Kinder Zweiersystem und Potenzen. Die Spalten 1, 5 und 25 bereiten diese Sicht vor.",
+   "struktur": "Bündelgröße, Stellen und Ziffernvorrat hängen zusammen. Bündelt man zu fünft, haben die Stellen die Werte 1, 5 und 25, und es genügen die Ziffern 0 bis 4. Die Null hält den Platz frei, wenn von einer Einheit kein Bündel übrig ist. Die Menge selbst ändert sich durch die Schreibweise nicht.",
+   "zugang": "Eine kurze Gedankengeschichte liefert den Grund für die neue Bündelgröße. Die Kinder schreiben für 13 Stäbchen „23“ und erleben, dass vertraute Zeichen etwas anderes bedeuten können. Beim Menschenbündeln werden sie selbst zum großen Bündel.",
+   "reduktion": "Gebündelt wird nur zu fünft, höchstens bis zur Stelle 25, Dreierbündel prüft nur die Erweiterung. Handzahlen heißen nicht Fünfersystem und Potenzen werden nicht genannt. Sie werden Ziffer für Ziffer gesprochen, weil Wörter wie „hundert“ eine Zehnerbündelung behaupten würden. Die Regel bleibt damit dieselbe wie im Fachbegriff, nur ohne ihn.",
+   "methodik": "Gebündelt wird zuerst mit Stäbchen, weil das zweite Bündeln sonst nur ein Rechenschritt bleibt. Danach ordnet die Stellentafel das Gelegte, erst dann wird ohne Stäbchen übersetzt. Die Regel wird am Schluss selbst formuliert, denn eine vorgegebene Regel ließe sich anwenden, ohne die beiden Schriften zu vergleichen.",
+   "diff": "Alle bündeln 47 Stäbchen mit ihrer Gruppe, übersetzen in beide Richtungen und schreiben den Regelsatz. Basis arbeitet bis 24 in zwei Spalten und behält die Bündelkarten. Erweitert nutzt drei Spalten, rechnet in Handzahlen und prüft Dreierbündel. Wer nach der Stellentafel eine 5 in eine Spalte schreiben will, legt zunächst mit Stäbchen weiter.",
+   "schwierig": "Kinder lesen 142 als Hundertzweiundvierzig: Sie sprechen Ziffer für Ziffer und zeigen auf die Spaltenwerte. Die Null wird weggelassen und aus 102 wird 12: Beide Zahlen werden gelegt und verglichen. Fünf Fünfer bleiben als fünf Bündel liegen: Die Frage „Ist wieder ein Bündel voll?“ führt zum großen Bündel."
+  }
  },
  "blaetter": []
 }

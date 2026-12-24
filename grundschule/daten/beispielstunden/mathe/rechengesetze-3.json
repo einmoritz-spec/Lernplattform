@@ -113,6 +113,11 @@
      {
       "typ": "frei",
       "name": "2 Seile (je 4 m), 1 Kreppbandstreifen als Treppe"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Erzähltext"
      }
     ],
     "kommentar": "Der Umsteiger ist als Person sichtbar. Niemand kommt dazu, niemand geht weg, das lässt sich miterleben, bevor gelegt wird."
@@ -205,6 +210,11 @@
      {
       "typ": "frei",
       "name": "Klebepunkte in einer Farbe, etwa 130"
+     },
+     {
+      "typ": "karten",
+      "ref": "k6",
+      "name": "Lösungen und Tafelbild"
      }
     ],
     "kommentar": "Erst die geordnete Reihe zeigt alle Verteilungen auf einmal. Aus den Seiten wird das Bus-Buch der Klasse.",
@@ -281,12 +291,22 @@
       "name": "Zehnerfelder"
      }
     ],
-    "kommentar": "Das verdeckte Stockwerk zeigt, ob Kinder die gleiche Gesamtzahl zum Schließen nutzen."
+    "kommentar": "Das verdeckte Stockwerk zeigt, ob Kinder die gleiche Gesamtzahl zum Schließen nutzen.",
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Zeigt am Bus, ob jemand ausgestiegen ist, und ergänzt den verdeckten Stock mit Plättchen auf der Bus-Matte."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Legt 9 und 4 auf die Zehnerfelder, schiebt ein Plättchen hinüber und erklärt, warum 10 und 3 gleich viel ist."
+     }
+    ]
    }
   ],
   "material": "2 Seile (je 4 m), Kreppband\nJe Paar 8 Wendeplättchen (Basis-Paare 6), für die Erweitert-Paare zusätzlich 13\nEtwa 130 Klebepunkte in einer Farbe\n1 Hefter oder Schnellhefter für das Bus-Buch",
-  "notizen": "Didaktischer Schwerpunkt\n– Wechselt einer das Stockwerk, ändern sich beide Teile gegensinnig, die Summe bleibt.\n– Die Wörter Summand, Summe und Konstanzgesetz braucht Klasse 1 hier nicht.\nDifferenzierung\n– Basis: 6 Fahrgäste, jedes Mal nachzählen, eigenes kleines Buch.\n– Erweitert: zwei Umsteiger vorhersagen, 9 und 4 in 10 und 3 verwandeln.\n– Alle spielen, legen und kleben.\nPlan B und frühe Kinder\n– Ist kein Platz für Seile, genügen zwei Stuhlreihen.\n– Wer früh fertig ist, deckt dem Partner ein Stockwerk zu und lässt raten.\nWenn die Zeit knapp wird\n– Die Falle wird nur an der Bus-Matte gezeigt. Das Bus-Buch bleibt.",
-  "sachanalyse": "Gleich viel bleibt gleich viel\n– Eine Plusaufgabe behält ihr Ergebnis, wenn eine Zahl größer und die andere entsprechend kleiner wird, etwa 9 + 5 und 10 + 4 [[pkarsv 28]]\n– Kinder können solche Gesetze nutzen, ohne sie allgemein formulieren zu müssen [[pkarsv 28]]\n– Aus 9 + 4 wird so die leichtere Aufgabe 10 + 3 [[pkarsv 38]]\nMuster sehen und darstellen\n– Aufgabenreihen wie 10 + 2, 9 + 3, 8 + 4 eignen sich, um diese Gesetzmäßigkeit aufzudecken [[pkarsv 29]]\n– Eine Darstellung zu verändern und zu fragen, was sich dann ändert, lenkt den Blick auf Beziehungen [[pkarsv 29]]\n– Beobachtet wird, ob ein Kind Beziehungen zwischen Aufgaben erkennt, sie veranschaulicht und beim Rechnen nutzt [[pkarsv 29]]\nWozu das später dient\n– Beziehungen zwischen Aufgaben zu nutzen, ist Voraussetzung für Ableitungsstrategien [[pkabk 8]]",
+  "notizen": "Plan B\n– Ist kein Platz für Seile, genügen zwei Stuhlreihen.\n– Wenn die Zeit knapp wird: die Falle nur an der Bus-Matte zeigen, das Bus-Buch bleibt.\n\nErwartete Ergebnisse\n– Solange niemand ein- oder aussteigt, bleiben es zusammen gleich viele.\n– Unten immer einer weniger, oben immer einer mehr.\n\nSicherheit\n– Seile flach legen, die Kinder steigen mit großen Schritten darüber und rennen nicht.\n\nOrganisation\n– Die Rolle Mia bekommt nur ein Kind, das gern aussteigt; heißt ein Kind der Klasse so, wird der Name getauscht.\n– Frühe Kinder decken dem Partner ein Stockwerk zu und lassen raten.",
+  "sachanalyse": "Gleich viel bleibt gleich viel\n– Eine Plusaufgabe behält ihr Ergebnis, wenn eine Zahl größer und die andere entsprechend kleiner wird, etwa 9 + 5 und 10 + 4 [[pkarsv 28]]\n– Kinder können solche Gesetze nutzen, ohne sie allgemein formulieren zu müssen [[pkarsv 28]]\n– Aus 9 + 4 wird so die leichtere Aufgabe 10 + 3 [[pkarsv 38]]\nMuster sehen und darstellen\n– Aufgabenreihen wie 10 + 2, 9 + 3, 8 + 4 eignen sich, um diese Gesetzmäßigkeit aufzudecken [[pkarsv 29]]\n– Eine Darstellung zu verändern und zu fragen, was sich dann ändert, lenkt den Blick auf Beziehungen [[pkarsv 29]]\n– Beobachtet wird, ob ein Kind Beziehungen zwischen Aufgaben erkennt, sie veranschaulicht und beim Rechnen nutzt [[pkarsv 29]]\n– Beim Entdecken an Aufgabenreihen beschreiben Kinder, wie sich die Summanden verändern, und begründen die Auswirkung auf das Ergebnis [[pkarsv 29]]\n\nWozu das später dient\n– Beziehungen zwischen Aufgaben zu nutzen, ist Voraussetzung für Ableitungsstrategien [[pkabk 8]]",
   "lernvoraussetzungen": "Die Kinder zählen sicher bis 10, kennen die Plussprechweise „und … sind …“ und können zu zweit Plättchen schieben. Lesen ist nicht nötig.",
   "lv": {
    "vw": [
@@ -458,11 +478,53 @@
      {
       "v": "",
       "r": "",
-      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 260 84'><rect x='10' y='20' width='22' height='22' fill='none' stroke='black' stroke-width='1.5'/><rect x='10' y='42' width='22' height='22' fill='none' stroke='black' stroke-width='1.5'/><rect x='32' y='20' width='22' height='22' fill='none' stroke='black' stroke-width='1.5'/><rect x='32' y='42' width='22' height='22' fill='none' stroke='black' stroke-width='1.5'/><rect x='54' y='20' width='22' height='22' fill='none' stroke='black' stroke-width='1.5'/><rect x='54' y='42' width='22' height='22' fill='none' stroke='black' stroke-width='1.5'/><rect x='76' y='20' width='22' height='22' fill='none' stroke='black' stroke-width='1.5'/><rect x='76' y='42' width='22' height='22' fill='none' stroke='black' stroke-width='1.5'/><rect x='98' y='20' width='22' height='22' fill='none' stroke='black' stroke-width='1.5'/><rect x='98' y='42' width='22' height='22' fill='none' stroke='black' stroke-width='1.5'/><rect x='140' y='20' width='22' height='22' fill='none' stroke='black' stroke-width='1.5'/><rect x='140' y='42' width='22' height='22' fill='none' stroke='black' stroke-width='1.5'/><rect x='162' y='20' width='22' height='22' fill='none' stroke='black' stroke-width='1.5'/><rect x='162' y='42' width='22' height='22' fill='none' stroke='black' stroke-width='1.5'/><rect x='184' y='20' width='22' height='22' fill='none' stroke='black' stroke-width='1.5'/><rect x='184' y='42' width='22' height='22' fill='none' stroke='black' stroke-width='1.5'/><rect x='206' y='20' width='22' height='22' fill='none' stroke='black' stroke-width='1.5'/><rect x='206' y='42' width='22' height='22' fill='none' stroke='black' stroke-width='1.5'/><rect x='228' y='20' width='22' height='22' fill='none' stroke='black' stroke-width='1.5'/><rect x='228' y='42' width='22' height='22' fill='none' stroke='black' stroke-width='1.5'/></svg>"
+      "bild": "data:image/svg+xml;utf8,<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 104 92\"><rect x='2' y='2' width='20' height='20' fill='none' stroke='#000' stroke-width='1.2'/><rect x='22' y='2' width='20' height='20' fill='none' stroke='#000' stroke-width='1.2'/><rect x='42' y='2' width='20' height='20' fill='none' stroke='#000' stroke-width='1.2'/><rect x='62' y='2' width='20' height='20' fill='none' stroke='#000' stroke-width='1.2'/><rect x='82' y='2' width='20' height='20' fill='none' stroke='#000' stroke-width='1.2'/><rect x='2' y='22' width='20' height='20' fill='none' stroke='#000' stroke-width='1.2'/><rect x='22' y='22' width='20' height='20' fill='none' stroke='#000' stroke-width='1.2'/><rect x='42' y='22' width='20' height='20' fill='none' stroke='#000' stroke-width='1.2'/><rect x='62' y='22' width='20' height='20' fill='none' stroke='#000' stroke-width='1.2'/><rect x='82' y='22' width='20' height='20' fill='none' stroke='#000' stroke-width='1.2'/><rect x='2' y='50' width='20' height='20' fill='none' stroke='#000' stroke-width='1.2'/><rect x='22' y='50' width='20' height='20' fill='none' stroke='#000' stroke-width='1.2'/><rect x='42' y='50' width='20' height='20' fill='none' stroke='#000' stroke-width='1.2'/><rect x='62' y='50' width='20' height='20' fill='none' stroke='#000' stroke-width='1.2'/><rect x='82' y='50' width='20' height='20' fill='none' stroke='#000' stroke-width='1.2'/><rect x='2' y='70' width='20' height='20' fill='none' stroke='#000' stroke-width='1.2'/><rect x='22' y='70' width='20' height='20' fill='none' stroke='#000' stroke-width='1.2'/><rect x='42' y='70' width='20' height='20' fill='none' stroke='#000' stroke-width='1.2'/><rect x='62' y='70' width='20' height='20' fill='none' stroke='#000' stroke-width='1.2'/><rect x='82' y='70' width='20' height='20' fill='none' stroke='#000' stroke-width='1.2'/></svg>"
      }
     ]
+   },
+   {
+    "id": "k5",
+    "name": "Erzähltext",
+    "art": "text",
+    "text": "„Unser Doppeldecker fährt los. Unten sitzen 5 Fahrgäste, oben 3. An jeder Haltestelle darf einer die Treppe hinaufgehen. Niemand steigt ein, niemand steigt aus.“\n\nAm Ende: „Endstation für Mia. Sie steigt aus.“"
+   },
+   {
+    "id": "k6",
+    "name": "Lösungen und Tafelbild",
+    "art": "text",
+    "text": "Tafel (mit Busbild): „… unten und … oben sind …“\n\nBus mit 8: unten 8, 7, 6, 5, 4, 3, 2, 1, 0 und oben 0, 1, 2, 3, 4, 5, 6, 7, 8. Zusammen immer 8.\nBasisbuch mit 6: unten 6 bis 0, oben 0 bis 6.\n9 + 4 wird 10 + 3 = 13.\nFalle: Nach dem Aussteigen sind es 7."
    }
-  ]
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Wer ist wo? Fingerbus",
+   "min": 5,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Lernspiel"
+   ],
+   "tz": [
+    2,
+    3
+   ],
+   "lehrer": "Zeigt 8 Finger: „So viele sind im Bus.“\nMacht vor: Ein Kind knickt einige Finger ab, das sind die Fahrgäste oben. Das andere sagt, wie viele unten sitzen und wie viele es zusammen sind.\nSagt nach zwei Runden: „Jetzt geht einer nach oben.“",
+   "kinder": "Halten beide Hände mit 8 Fingern hoch, knicken einige ab.\nRaten: „Oben 3, unten 5, zusammen 8.“\nKnicken einen weiteren Finger und sagen die neue Aufgabe.",
+   "medien": [],
+   "kommentar": "Lohnt sich, wenn alle Seiten schnell im Bus-Buch sind. Ohne Plättchen müssen die Kinder die gleichbleibende Anzahl aus der Vorstellung nutzen."
+  },
+  "dida": {
+   "exemplar": "Der Umsteiger im Doppeldecker steht für jedes Umverteilen zwischen zwei Teilen eines Ganzen: Was einem weggenommen wird, bekommt der andere. Die Kinder erleben das an Personen, die sie anschauen und zählen können, bevor es an Plättchen und Zahlen auftaucht.",
+   "gegenwart": "Erstklässler verteilen Bausteine auf zwei Kisten oder sich selbst auf zwei Bänke und meinen beim Umsetzen leicht, es seien nun mehr geworden. Das Spiel gibt ihnen einen Anlass, das nachzuprüfen.",
+   "zukunft": "Aus dem Umsteigen wird später das Ergänzen zum Zehner, etwa 9 + 4 als 10 + 3, und das geschickte Verändern bei größeren Zahlen. Auch die Zerlegungen der Zahl 8, die sie für das Einsminuseins brauchen, werden hier geordnet sichtbar.",
+   "struktur": "Die Gesamtzahl hängt davon ab, ob jemand ein- oder aussteigt, nicht davon, in welchem Stockwerk die Fahrgäste sitzen. Wechselt genau einer, sinkt der eine Teil um 1 und steigt der andere um 1. Geordnet bilden alle Verteilungen eine Treppe.",
+   "zugang": "Im abgeseilten Bus sind die Kinder selbst die Fahrgäste und zeigen vor dem Umsteigen mit den Fingern ihre Vorhersage. Die falsche Behauptung beim Aussteigen provoziert lauten Widerspruch. So wird die Bedingung „niemand verlässt den Bus“ ausgesprochen.",
+   "reduktion": "Gearbeitet wird mit 8 Fahrgästen, in der Basis mit 6, und immer nur ein Fahrgast wechselt. Gleichungen mit Variablen, Fachwörter und das Gegenstück beim Minus bleiben weg. Die Aussage „zusammen bleiben es gleich viele“ ist mit der genannten Bedingung vollständig richtig.",
+   "methodik": "Erst spielt der ganze Kreis, dann zu zweit mit Matte, danach werden die Verteilungen aufgeklebt und geordnet. Die Reihenfolge führt vom Erleben über das eigene Handeln zum Muster, das erst im Vergleich vieler Seiten sichtbar wird. Ein Bus mit zwei Stockwerken trennt die beiden Teile deutlicher als eine Schale mit zwei Farben.",
+   "diff": "Alle spielen mit, legen an der Bus-Matte und kleben eine Seite. Basis fährt mit 6 Fahrgästen und zählt nach jedem Halt alles nach, Erweitert sagt zwei Umsteiger voraus und wandelt 9 und 4 in 10 und 3 um. Die Lehrkraft wechselt ein Paar zur Erweiterung, wenn es zweimal hintereinander die Zahlen nennt, ohne zu zählen.",
+   "schwierig": "Manche Kinder zählen nach dem Umsteigen einen mehr, weil sie den Wandernden doppelt zählen; dann legen sie das Plättchen erst weg und dann oben ab. Beim Aufkleben verwechseln einige unten und oben, die Lehrkraft zeigt auf die Räder. Wer beim Spielen warten muss, zählt mit den Fingern die oberen Fahrgäste mit."
+  }
  },
  "blaetter": []
 }

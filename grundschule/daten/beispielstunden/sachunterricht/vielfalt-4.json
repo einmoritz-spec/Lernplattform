@@ -221,7 +221,7 @@
     "tz": [
      1
     ],
-    "lehrer": "Gibt jedem Paar die Fallkarten und die drei Merkkarten.\nSagt: „Sortiert: Streit, Mobbing oder noch unklar. Jedes Mal nennt ihr das Merkmal.“\nLässt nach der Sortierung zwei Paare vergleichen und greift den Grenzfall auf.",
+    "lehrer": "Gibt jedem Paar die Fallkarten und die drei Merkkarten.\nSagt: „Sortiert: Streit, Mobbing, Spaß oder noch unklar. Jedes Mal nennt ihr das Merkmal.“\nLässt nach der Sortierung zwei Paare vergleichen und greift den Grenzfall auf.",
     "kinder": "Lesen die Fälle und sortieren sie.\nBegründen: „Fall 2 ist Streit, weil es nur einmal war.“\nDiskutieren den Grenzfall und sagen, was sie noch wissen müssten.",
     "medien": [
      {
@@ -233,12 +233,17 @@
       "typ": "karten",
       "ref": "k3",
       "name": "Merkkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k8",
+      "name": "Ablagekarten"
      }
     ],
     "kommentar": "Das Sortieren schärft den Unterschied an Merkmalen statt am Gefühl. Ein offener Fall zeigt, dass man manchmal nachfragen muss.",
     "auftrag": [
      "12 Minuten",
-     "Sortiert die Fälle nach Streit, Mobbing und unklar.",
+     "Sortiert die Fälle nach Streit, Mobbing, Spaß und unklar.",
      "Zu zweit",
      "Die drei Merkkarten",
      "Fertig, wenn jede Karte mit Begründung liegt.",
@@ -710,16 +715,46 @@
     "saetze": 1,
     "liste": [
      {
-      "v": "Ins Feld: Das kann ich tun. Zu dieser Person gehe ich.",
+      "v": "Das kann ich tun. Zu dieser Person gehe ich.",
       "r": "",
       "bild": "malen",
       "n": 24
      }
     ]
+   },
+   {
+    "id": "k8",
+    "name": "Ablagekarten",
+    "art": "karten",
+    "gr": "streifen",
+    "stufe": "",
+    "saetze": 12,
+    "liste": [
+     {
+      "v": "Streit",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Mobbing",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Spaß für alle",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "noch unklar",
+      "r": "",
+      "bild": ""
+     }
+    ]
    }
   ],
   "material": "4 Stühle mit je 1 Turnbeutel, 2 Plakate, dicke Stifte, 24 Klebepunkte für die Zielscheibe",
-  "notizen": "Plan B\n– Die Gruppe ist unruhig: nur ein Standbild im Kreis mit Freiwilligen, die anderen sind Beobachtende.\n– Ein Kind berichtet von eigenem Erleben: freundlich stoppen, „Darüber sprechen wir in Ruhe zu zweit“, und zeitnah nachgehen.\nErwartetes Ergebnis\n– Fall 1 und 3 Mobbing, Fall 2 Streit, Fall 4 gemeinsamer Spaß, Fall 5 noch unklar, weil „immer wieder“ fehlt, aber sofort ernst nehmen.\nSicherheit\n– Keine Berührungen im Standbild ohne Zustimmung, Stopp-Regel. Niemand spielt die betroffene Person.\nOrganisation\n– Gruppen vorher nach Vertrautheit mischen, Kinder mit aktuellem Konflikt nicht zusammen.",
+  "notizen": "Plan B\n– Die Gruppe ist unruhig: nur ein Standbild im Kreis mit Freiwilligen, die anderen sind Beobachtende.\n– Ein Kind berichtet von eigenem Erleben: freundlich stoppen, „Darüber sprechen wir in Ruhe zu zweit“, und zeitnah nachgehen.\nErwartetes Ergebnis\n– Fall 1 und 3 Mobbing, Fall 2 Streit, Fall 4 Spaß für alle, weil Tom mitlacht, Fall 5 noch unklar, weil „immer wieder“ fehlt, aber sofort ernst nehmen.\nSicherheit\n– Keine Berührungen im Standbild ohne Zustimmung, Stopp-Regel. Niemand spielt die betroffene Person.\nOrganisation\n– Gruppen vorher nach Vertrautheit mischen, Kinder mit aktuellem Konflikt nicht zusammen.",
   "dida": {
    "exemplar": "Die Turnbeutelszene steht für Ausgrenzung, die aus kleinen, scheinbar harmlosen Handlungen besteht und durch Publikum erhalten wird. Dieselben Rollen finden sich auf dem Pausenhof, im Bus oder in Chatgruppen. Wer sie einmal unterscheiden kann, sieht auch dort, wer etwas ändern könnte.",
    "gegenwart": "Drittklässler erleben Spott, Verstecken von Sachen und Ausschließen vom Spiel. Viele waren schon Zuschauende und wussten nicht, was sie tun sollten. Die Grenze zwischen Spaß und Verletzung ist in diesem Alter ständig Gegenstand von Streit.",
@@ -727,7 +762,7 @@
    "struktur": "Die Person, die anfängt, die Lachenden, die Wegschauenden und die betroffene Person stehen in einem Geflecht: Lachen ermutigt, Wegschauen lässt geschehen, Eingreifen verschiebt die Kräfte. Entscheidend sind Wiederholung und Richtung gegen dieselbe Person, nicht die einzelne Handlung.",
    "zugang": "Der leere Stuhl mit dem Turnbeutel macht die Abwesenheit spürbar. Im Standbild erleben die Kinder Abstand und Blickrichtung am eigenen Körper und sehen, dass Wegschauen eine Haltung ist. Die Gedankenfrage bringt zur Sprache, was sonst unsichtbar bleibt.",
    "bildung": "Die Kinder erfahren, dass Gemeinschaft von dem gemacht wird, was jede und jeder tut oder lässt. Sie erleben sich als Menschen mit Einfluss, auch wenn sie nicht angefangen haben, und als solche, die sich Hilfe holen dürfen, wenn ein Schritt allein zu schwer ist.",
-   "reduktion": "Gezeigt wird ein erfundener Fall mit fünf Rollen und wenigen Handlungen. Ursachen bei dem, der anfängt, Gruppendynamik über Monate, Cybermobbing und Rechtsfragen bleiben weg. „Immer wieder gegen dieselbe Person“ vereinfacht die Definition, ist aber für Kinder die entscheidende Unterscheidung vom Streit.",
+   "reduktion": "Gezeigt wird ein erfundener Fall mit fünf Rollen und wenigen Handlungen. Gründe dessen, der anfängt, und Rechtsfragen bleiben weg. Die Klassengruppe kommt nur als eine Fallkarte vor, ohne Technik. „Immer wieder gegen dieselbe Person“ vereinfacht die Definition, ist aber für Kinder die entscheidende Unterscheidung vom Streit.",
    "lernaufgabe": "„Verändert genau eine Figur, sodass es für Jonas anders wird. Zeigt, was sie tut und sagt, und prüft, wie schwer das für sie ist.“ Die Aufgabe hat mehrere Lösungen, verlangt Begründung und führt vom Verstehen der Lage zum eigenen Handeln.",
    "methodik": "Die Fallkarten klären vor dem Spielen den Begriff, damit im Bild nicht jeder Streit als Mobbing gilt. Das Standbild hält eine Szene an, sodass man sie in Ruhe lesen kann; ein Rollenspiel mit Dialog würde die Kinder ins Nachspielen der Gemeinheit ziehen. Die betroffene Person wird bewusst nicht gespielt. Die eigene Karte bleibt privat.",
    "diff": "Alle sortieren, stellen dar und finden einen Schritt. Basis hat Merk-, Rollen- und Hilfekarten und Satzanfänge. Erweitert bearbeitet den Grenzfall, führt Regie und begründet, warum ein Schritt verschieden schwer ist. Die Lehrkraft teilt nach dem Sortieren zu: Wer die Merkmale selbst nennt, übernimmt die Regie.",

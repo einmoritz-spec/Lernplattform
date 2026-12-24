@@ -329,7 +329,17 @@
       "name": "Timer"
      }
     ],
-    "kommentar": "Halbe und halbe sorgt dafür, dass jedes Kind erklärt und fragt. Die feste Frage lenkt auf Problem und Lösung statt auf Schönheit."
+    "kommentar": "Halbe und halbe sorgt dafür, dass jedes Kind erklärt und fragt. Die feste Frage lenkt auf Problem und Lösung statt auf Schönheit.",
+    "teile": [
+     {
+      "n": "Sonne: erste 7 Minuten",
+      "t": "Jedes Paar bleibt an seinem Platz, zeigt Ärger, Helfer und Test und antwortet auf die Fragekarten."
+     },
+     {
+      "n": "Stein: erste 7 Minuten",
+      "t": "Jedes Paar geht mit den Fragekarten zu mindestens drei Ständen, fragt und probiert den Test aus. Dann wird getauscht."
+     }
+    ]
    },
    {
     "phase": "Reflexion: Morgen besser als heute",
@@ -358,8 +368,8 @@
     "kommentar": "Die Frage nach morgen verbindet die eigene Entscheidung heute mit ihrer Wirkung. Die fünf Schritte bleiben als Plan für neue Probleme."
    }
   ],
-  "material": "Materialtisch: je Paar etwa 2 Stücke Wellkarton (A5), 2 Papprohre, 5 Büroklammern, 4 Wäscheklammern, 2 Schnüre von 30 cm, Klebeband (6 Rollen)\nJe Paar: 1 Schere, 5 Stifte\nFür die Basis-Paare: je 1 Kipp-Halter (Toilettenpapierrolle auf Karton 5 cm mal 5 cm geklebt) und 1 Lineal von 30 cm\nFür die Tests: volle Turnbeutel, Radiergummis\n1 Buch, 1 runder Bleistift",
-  "notizen": "Didaktischer Schwerpunkt\n– Erfinden beginnt beim Problem und lebt vom Verbessern. Ein schlichter Helfer, der den Test besteht, ist ein Erfolg.\nDifferenzierung\n– Basis: vorgegebener Halter, der kippt, mit Tipp-Streifen.\n– Erweitert: eigener Ärger möglich, Nachteil und nächste Version.\n– Alle planen, bauen, testen und erklären.\nBei Hängern\n– Die Lehrkraft fragt nur: „Was geht schief?“ und legt den Tipp-Streifen hin.\n– Sehr frühe Paare testen den Helfer eines anderen Paares und geben eine Rückmeldung.\nSicherheit\n– Schere nur am Platz und geschlossen weitergeben.\n– Schnüre höchstens 30 cm, nie um den Hals, nichts quer über Gänge spannen.\n– Aufgehängte Beutel nur an Tischkanten oder Haken, nicht an Regalen.\nWenn die Zeit knapp wird\n– Die Bewegungspause verkürzen, nie den zweiten Test streichen.",
+  "material": "Materialtisch: je Paar etwa 2 Stücke Wellkarton (A5), 2 Papprohre, 5 Büroklammern, 4 Wäscheklammern, 2 Schnüre von 30 cm, Klebeband (6 Rollen)\nJe Paar: 1 Schere, 5 Stifte\nFür die Basis-Paare: je 1 Kipp-Halter (Toilettenpapierrolle auf Karton 5 cm mal 5 cm geklebt) und 1 Lineal von 30 cm\nFür die Tests: Turnbeutel mit Shirt und Hose, Radiergummis\n1 Buch, 1 runder Bleistift",
+  "notizen": "Plan B\n– Zeit knapp: Bewegungspause kürzen, nie den zweiten Test streichen.\n– Ein Paar hängt fest: nur fragen „Was geht schief?“ und den Tipp-Streifen hinlegen.\n– Sehr frühe Paare testen den Helfer eines anderen Paares.\nErwartete Ergebnisse\n– Rinnen, Taschen aus Karton, Klammerhalter, breitere Böden. Nicht jeder Helfer besteht beide Tests.\nSicherheit\n– Schere nur am Platz und geschlossen weitergeben.\n– Schnüre höchstens 30 cm, nie um den Hals, nichts quer über Gänge spannen.\n– Beutel nur an Tischkanten oder Haken, nicht an Regalen.",
   "sachanalyse": "Erfinden heißt auch verbessern\n– Die ersten Dampfmaschinen von Newcomen pumpten Wasser aus Bergwerken [[dmkt77]]\n– James Watt verbesserte sie, seine Maschine brauchte 60 % weniger Brennstoff [[dmwat]]\n– Die Laufmaschine von Karl von Drais gilt als Ursprung des Fahrrads [[spfahr]]\n– Beim Telefon baute Philipp Reis um 1860 das erste funktionierende Gerät [[goeerf]]\n– Alexander Graham Bell bekam 1876 in den USA das Patent für das Telefon [[goetel]]\nVom Problem zum Modell\n– Beim Konstruieren löst man ein technisches Problem, es wird entworfen, gebaut und verbessert [[swk 5]]\n– Dazu gehören: Problem erfassen, Lösungen suchen und vergleichen, planen, ein Modell bauen, testen und verbessern [[swk 37]]\nWirkung auf den Alltag\n– Erfindungen verändern, wie Menschen leben und arbeiten [[lpslsa26 30]]\n– Sie haben Vorteile, können aber auch Nachteile haben, etwa für die Umwelt [[prsu13 68]]",
   "lernvoraussetzungen": "Die Kinder können mit Schere und Klebeband umgehen, kurze Sätze lesen und schreiben und zu zweit arbeiten. Bauen nach eigener Idee ist vielen neu.",
   "lv": {
@@ -439,6 +449,10 @@
     "tage": 3
    },
    {
+    "t": "Selbst einen Halter für den Turnbeutel aus dem Material bauen und an der Tischkante prüfen. Hält nichts, die Beutel nur mit einem Shirt füllen",
+    "tage": 3
+   },
+   {
     "t": "Erfinderplan kopieren, Ärger-, Prüf-, Tipp- und Fragekarten drucken und schneiden",
     "tage": 1
    },
@@ -459,22 +473,22 @@
      {
       "v": "Stifte rollen weg",
       "r": "",
-      "bild": "zeichen:schlecht"
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M6 40l40-20' stroke-width='7'/><path d='M46 20l10-5-5 10'/><path d='M4 46l56 12'/><path d='M14 56l-6-2M26 60l-6-2' /></svg>"
      },
      {
       "v": "Turnbeutel am Boden",
       "r": "",
-      "bild": "zeichen:schlecht"
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M18 36h28l6 22H12z'/><path d='M24 36q8-14 16 0'/><path d='M4 60h56'/><path d='M32 6v14M25 14l7 8 7-8'/></svg>"
      },
      {
       "v": "Radiergummi weg",
       "r": "",
-      "bild": "zeichen:fragen"
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M8 44l12-14h18L26 44zM8 44v8h18l12-14v-8'/><path d='M44 14q0-8 8-8t8 8q0 5-8 9v5'/><circle cx='52' cy='38' r='1.5' fill='black'/></svg>"
      },
      {
       "v": "Stiftehalter kippt",
       "r": "",
-      "bild": "zeichen:schlecht"
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M18 26l10 30 18-6-10-30z'/><path d='M24 24L10 4M32 22L22 2M38 20L34 2'/><path d='M8 60h50'/><path d='M50 30q10 10 4 22M58 46l-4 7-6-4'/></svg>"
      }
     ]
    },
@@ -484,30 +498,30 @@
     "art": "karten",
     "gr": "mittel",
     "stufe": "",
-    "saetze": 6,
+    "saetze": 3,
     "liste": [
      {
-      "v": "Stifte: Legt 5 Stifte in oder an den Helfer. Klopft zweimal auf den Tisch. Kein Stift darf wegrollen.",
+      "v": "Stifte: 5 Stifte hinein. Zweimal klopfen. Keiner rollt weg.",
       "r": "",
       "bild": "zeichen:klopfen"
      },
      {
-      "v": "Turnbeutel: Hängt den vollen Beutel dreimal auf. Zählt jedes Mal bis 10. Er muss hängen bleiben.",
+      "v": "Beutel: 3-mal aufhängen. Bis 10 zählen. Er hängt noch.",
       "r": "",
       "bild": "zeichen:warten"
      },
      {
-      "v": "Radiergummi: Legt ihn in den Helfer. Wackelt am Tisch. Er muss drin bleiben und mit einem Griff zu holen sein.",
+      "v": "Radiergummi: Hineinlegen. Am Tisch wackeln. Er bleibt drin.",
       "r": "",
       "bild": "zeichen:lupe"
      },
      {
-      "v": "Kipp-Halter: Steckt 5 Stifte und das lange Lineal alle auf eine Seite. Lasst los. Der Halter muss stehen bleiben.",
+      "v": "Kipp-Halter: Stifte und Lineal auf eine Seite. Er steht noch.",
       "r": "",
       "bild": "zeichen:schauen"
      },
      {
-      "v": "Eigener Ärger: Sagt vorher, was klappen muss. Dann probiert es dreimal.",
+      "v": "Eigenes: Sagt, was klappen muss. Probiert es 3-mal.",
       "r": "",
       "bild": "zeichen:fragen"
      }
@@ -559,7 +573,45 @@
     "art": "text",
     "text": "So wird aus Ärger eine Erfindung\n1. Ärger\n2. Idee und Zeichnung\n3. bauen\n4. testen\n5. eine Sache verbessern"
    }
-  ]
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Unser Klassenzimmer in einem Monat",
+   "min": 8,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Think-Pair-Share",
+    "Aufgaben bearbeiten"
+   ],
+   "tz": [
+    4
+   ],
+   "lehrer": "Fragt: „Euer Helfer steht ab morgen hier. Wie sieht es in einem Monat aus? Malt, was dann besser ist und was vielleicht neu nervt.“\nFragt zwei Paare: „Was müsst ihr heute entscheiden, damit es gut wird?“",
+   "kinder": "Falten ein Blatt und malen links „besser“, rechts „neu nervig“.\nSagen zum Beispiel: „Die Stifte liegen alle in der Rinne. Aber jemand muss sie wieder ausleeren. Wir machen einen Dienst aus.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "je Paar 1 Blatt A4, Stifte"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn Messe und Gespräch früh enden. Die Kinder sehen, dass eine Entscheidung von heute Folgen für später hat und dass man diese mitplanen kann."
+  },
+  "dida": {
+   "exemplar": "Ein Helfer gegen wegrollende Stifte ist eine kleine Erfindung, an der alle Schritte einer großen vorkommen: ein Ärger, eine Idee, ein Modell, ein Test und eine Verbesserung. Die Kinder lernen an ihm, dass Technik Antworten auf Probleme gibt und selten beim ersten Mal gelingt.",
+   "gegenwart": "Zweitklässler suchen Radiergummis, heben Turnbeutel auf und sammeln Stifte vom Boden. Diesen Ärger haben sie selbst, hier und jetzt. Ein Helfer, der den Test besteht, kann schon am nächsten Morgen benutzt werden.",
+   "zukunft": "Die Schritte vom Problem zum geprüften Modell kehren im Werken und in jeder späteren Konstruktionsaufgabe wieder. Die Frage, was sich durch eine Entscheidung morgen ändert, bereitet das Nachdenken über größere Erfindungen und ihre Folgen vor.",
+   "struktur": "Der Ärger bestimmt, was der Helfer können muss. Daraus folgt der Test, und das Testergebnis bestimmt, was geändert wird. Ändert man nur eine Sache, lässt sich sagen, ob gerade sie geholfen hat.",
+   "zugang": "Ein Bleistift rollt vom schrägen Buch und ein Beutel fällt: Die Kinder erkennen ihren Alltag wieder und nennen sofort eigene Beispiele. Das knappe Material macht aus der Wunschidee eine Aufgabe, die man wirklich lösen kann.",
+   "bildung": "Bildungsinhalt ist, dass der Alltag nicht fest vorgegeben ist, sondern von Menschen verändert werden kann. Die Kinder erfahren, dass ein Fehlschlag sagt, was noch fehlt, und dass auch sie etwas bauen können, das anderen nützt.",
+   "reduktion": "Zur Wahl stehen vier überschaubare Ärgernisse und sechs Materialien. Werkzeuge, die schneiden oder heiß werden, außer der Schere, und alles mit Strom bleiben weg. Die Geschichte von James Watt wird auf den Satz verkürzt, dass er eine vorhandene Maschine verbessert hat.",
+   "lernaufgabe": "„Erfindet einen Helfer gegen einen Ärger in unserer Klasse, testet ihn und macht eine Sache besser.“ Die Aufgabe beginnt bei einem eigenen Problem und lässt viele Lösungen zu. Der Test gibt eine Antwort, die nicht von der Lehrkraft kommt, und wirft die nächste Frage auf.",
+   "methodik": "Gezeichnet wird vor dem Bauen, damit die Paare sich auf eine Idee einigen, bevor Klebeband im Spiel ist. Der zweite Test ist fest eingeplant, weil Verbessern sonst wegfällt. Die Messe läuft in zwei Hälften, so erklärt jedes Kind und niemand wartet in einer Schlange. Ein fertiger Bausatz würde die eigene Entscheidung ersetzen.",
+   "diff": "Alle planen, bauen, testen, ändern und erklären. Basis arbeitet am Kipp-Halter, der sicher ein Problem hat, und wählt eine Änderung vom Tipp-Streifen. Erweitert darf einen eigenen Ärger wählen und beschreibt einen Nachteil und die nächste Version. Die Lehrkraft entscheidet beim Erfinderplan: Wer nach fünf Minuten noch keine Idee gezeichnet hat, bekommt den Kipp-Halter.",
+   "schwierig": "Ein Paar will ein Gerät, das sich nicht bauen lässt: nach dem einen Teil fragen, das man aus Karton machen kann. Der Turnbeutelhalter reißt ab: an der Tischkante befestigen und nach der Stelle fragen, die nachgibt. Zwei Kinder streiten über die Idee: beide Ideen zeichnen und mit der Prüfkarte entscheiden lassen.",
+   "momente": "Beim Planen: Passt die gezeichnete Lösung zum angekreuzten Ärger? Nach dem ersten Test: Benennt das Kind die schwache Stelle oder sagt es nur „geht nicht“? Auf der Messe: Erzählt es, was vorher war und was jetzt anders ist?"
+  }
  },
  "blaetter": [
   {

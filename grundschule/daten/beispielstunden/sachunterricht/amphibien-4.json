@@ -6,15 +6,15 @@
  "dauer": 90,
  "funktion": "Erarbeitung",
  "plan": {
-  "grobziel": "Ansprüche von Amphibien an ihren Lebensraum erschließen und Maßnahmen zu ihrem Schutz begründen",
+  "grobziel": "Lebensbedingungen verschiedener Amphibienarten analysieren und Pläne für ihre Gewässer begründet beurteilen",
   "grobMeta": {
    "th": [
     "sach",
     "selbst"
    ],
    "quelle": {
-    "id": "th15-s-6",
-    "t": "Maßnahmen zum Schutz der Natur begründen"
+    "id": "th26-s-2",
+    "t": "Lebensbedingungen ausgewählter Tiere analysieren und beurteilen."
    }
   },
   "kinderziel": "Heute planen wir Gewässer, in denen verschiedene Amphibien wirklich leben können.",
@@ -115,7 +115,7 @@
     "tz": [
      4
     ],
-    "lehrer": "Erzählt: „Am Dorfrand von Lindenau wird eine Wiese frei. Rechts daneben läuft eine Straße. Die Gemeinde will etwas für Amphibien tun.“\nLiest den Brief von Herrn Sommer vor (Text in den Notizen): Er wünscht sich „einen tiefen Teich mit Goldfischen für alle Tiere“.\nFragt: „Ist das eine gute Idee? Schreibt eure erste Meinung allein auf, ohne zu reden.“\nHolt vier kurze Meinungen ein, ohne zu werten. Sagt: „Am Ende schreibt ihr Herrn Sommer. Bis dahin seid ihr Planungsbüros.“",
+    "lehrer": "Erzählt: „Stellt euch ein Dorf vor. Am Rand wird eine Wiese frei. Rechts daneben läuft eine Straße. Die Gemeinde will etwas für Amphibien tun.“\nLiest den Brief von Herrn Sommer vor.\nFragt: „Ist das eine gute Idee? Schreibt eure erste Meinung allein auf, ohne zu reden.“\nHolt vier kurze Meinungen ein, ohne zu werten.\nSagt: „Am Ende schreibt ihr Herrn Sommer. Bis dahin seid ihr Planungsbüros.“",
     "kinder": "Hören die Geschichte.\nSchreiben in Aufgabe 1 auf dem Planungsbogen „Ja“, „Nein“ oder „Teils“ und einen Grund.\nÄußern sich, etwa „Ein Teich ist immer gut“, „Fische passen nicht zu Kröten“.\nBilden sechs Planungsbüros zu vier.",
     "medien": [
      {
@@ -123,7 +123,8 @@
       "ref": "b1"
      },
      {
-      "typ": "frei",
+      "typ": "karten",
+      "ref": "k3",
       "name": "Brief von Herrn Sommer"
      }
     ],
@@ -138,17 +139,23 @@
     "ort": "Tischgruppen",
     "methoden": [
      "Textarbeit",
-     "Gruppenpuzzle"
+     "Aufgaben bearbeiten"
     ],
     "tz": [
      1
     ],
-    "lehrer": "Gibt jedem Büro seinen Satz Artkarten (Büros 1 und 2: drei Karten, Büros 3 bis 6: fünf Karten und die Tümpelkarte).\nSagt: „Jedes Kind wird Gutachterin oder Gutachter für ein oder zwei Arten. Lest still und erklärt dann den anderen, was eure Art braucht.“ Bei drei Karten lesen zwei Kinder eine gemeinsam.\nFragt beim Herumgehen: „Braucht deine Art flaches Wasser? Fische in der Nähe: ja oder nein? Wie weit geht sie an Land?“\nLässt in der Tabelle die Spalte „Das braucht sie“ ausfüllen.",
+    "lehrer": "Gibt jedem Büro seinen Kartensatz: Büros 1 und 2 drei Karten, Büros 3 bis 6 fünf Karten und die Tümpelkarte.\nSagt: „Jedes Kind wird Gutachterin oder Gutachter für mindestens eine Karte. Lest still und erklärt dann den anderen, was eure Art braucht.“ Bei drei Karten lesen zwei Kinder eine gemeinsam.\nFragt beim Herumgehen: „Braucht deine Art flaches Wasser? Fische in der Nähe: ja oder nein? Wie weit geht sie an Land?“\nLässt in der Tabelle die Spalte „Das braucht sie“ ausfüllen.",
     "kinder": "Verteilen die Karten.\nLesen still und markieren mit dem Finger, was die Art braucht.\nBerichten reihum: „Meine Art ist die Kreuzkröte. Sie braucht flaches, sonniges Wasser.“\nTragen Stichwörter ein, jedes Kind auf seinem Bogen.",
     "medien": [
      {
-      "typ": "frei",
-      "name": "Artkarten je Büro, Tümpelkarte"
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Artkarten für alle"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Artkarten 2, 5 und Tümpel"
      },
      {
       "typ": "blatt",
@@ -180,12 +187,17 @@
      1,
      2
     ],
-    "lehrer": "Gibt je Büro ein A3-Blatt mit der Straße am rechten Rand und liest die Planungsregeln vor (Notizen).\nSagt: „Ihr habt höchstens drei Gewässer. Beschriftet jedes: Form, Sonne oder Schatten, Fische ja oder nein.“\nFragt: „Wo überwintert und versteckt sich eure Art? Muss sie über die Straße?“\nVerweist schnelle Büros auf die Erweiterung: Was passiert, wenn der Sommer trocken ist?",
+    "lehrer": "Gibt je Büro ein A3-Blatt mit der Straße am rechten Rand und liest die Planungsregeln vor.\nSagt: „Ihr habt höchstens drei Gewässer.“\nFragt: „Wo überwintert und versteckt sich eure Art? Muss sie über die Straße?“\nFragt schnelle Büros: „Was passiert in eurem Plan, wenn der Sommer trocken ist?“",
     "kinder": "Einigen sich, welches Gewässer welche Art bekommt.\nZeichnen Gewässer, Sonne, Schatten, Verstecke an Land und beschriften.\nErgänzen in der Tabelle Spalte „Sie kann hier leben, weil …“.\nBüros mit fünf Arten überlegen, ob ein Gewässer zwei Arten reicht.",
     "medien": [
      {
       "typ": "frei",
-      "name": "je Büro 1 A3-Plan, Stifte, Buntstifte"
+      "name": "je Büro 1 A3-Plan, Stifte"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Planungsregeln"
      },
      {
       "typ": "blatt",
@@ -197,15 +209,25 @@
       "name": "Timer"
      }
     ],
-    "kommentar": "Die Grenze von drei Gewässern zwingt zum Abwägen: Die Arten stellen verschiedene Ansprüche und lassen sich nicht alle in einen Teich setzen. Die Begründungszeile bindet jede Zeichnung an eine Artkarte.",
+    "kommentar": "Drei Gewässer für bis zu fünf Arten zwingen zum Abwägen. Die Begründungszeile bindet jede Zeichnung an eine Angabe von der Karte.",
     "auftrag": [
      "22 Minuten",
      "Plant höchstens drei Gewässer und Verstecke, sodass eure Arten dort leben können.",
      "Im Büro zu viert, Rollen Zeichnen, Beschriften, Kartenwache, Zeitwache",
      "Artkarten, Planungsregeln an der Tafel",
-     "Fertig, wenn jede Art eines Gewässer hat und in der Tabelle ein Satz steht.",
+     "Fertig, wenn jede Art ein Gewässer hat und in der Tabelle ein Satz steht.",
      "Kartenwache liest jede Karte noch einmal und hakt ab.",
      "Lageplan mit Begründungen"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Büros 1 und 2 planen für Gelbbauchunke, Bergmolch und Grasfrosch und füllen drei Zeilen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Büros 3 bis 6 planen für fünf Arten mit höchstens drei Gewässern, nutzen die Tümpelkarte und zeichnen eine Hilfe an der Straße ein."
+     }
     ]
    },
    {
@@ -218,11 +240,13 @@
     "methoden": [
      "Bewegungspause"
     ],
-    "tz": [],
+    "tz": [
+     2
+    ],
     "lehrer": "Sagt an: „Ihr seid Erdkröten. Ganz langsam im Krötenschritt zum Fenster und zurück. Bei ‚Straße‘ bleibt ihr stehen und schaut nach rechts und links.“",
     "kinder": "Gehen langsam, halten an und setzen sich wieder.",
     "medien": [],
-    "kommentar": "Nach dem langen Zeichnen tut Bewegung gut, und der langsame Gang erinnert daran, warum die Straße für die Tiere so gefährlich ist."
+    "kommentar": "Nach langem Sitzen kommt Bewegung. Der langsame Krötengang erinnert an die Straße im Plan, die manche Büros noch ohne Hilfe gezeichnet haben."
    },
    {
     "phase": "Planungskonferenz",
@@ -244,7 +268,17 @@
     "medien": [
      {
       "typ": "frei",
-      "name": "die Pläne, Artkarten"
+      "name": "die Pläne"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Artkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Prüffrage"
      },
      {
       "typ": "blatt",
@@ -285,6 +319,11 @@
      {
       "typ": "frei",
       "name": "Lageplan des Büros"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Lösungen für die Lehrkraft"
      }
     ],
     "kommentar": "Erst die Einzelarbeit zeigt, ob jedes Kind den Zusammenhang selbst begründen kann. Der echte Adressat gibt dem Schreiben Zweck und Ton.",
@@ -324,9 +363,9 @@
     "kommentar": "Der Vergleich mit der ersten Meinung macht den Lernzuwachs sichtbar. Die Erdkrötenfrage zeigt eine Grenze jeder Planung und führt zum Schutz bestehender Gewässer."
    }
   ],
-  "material": "Je Kind: Planungsbogen (b1)\n6 Büros zu 4 Kindern; je Büro 1 A3-Blatt mit gezeichneter Straße am rechten Rand, Stifte, Buntstifte\nArtkarten (A6, je Büro ein Satz; Büros 1 und 2 nur Karten 1, 3, 4):\n– 1 Gelbbauchunke: „Ich lege meine Eier gern in Pfützen, Gräben und Fahrspuren voll Wasser. Ich bin nur 3 bis 5 cm groß.“\n– 2 Kreuzkröte: „Ich laiche in flachen, sonnigen Kleingewässern. Ich wandere sehr viel umher.“\n– 3 Bergmolch: „Ich laiche in Kleingewässern, oft in Tümpeln. Ich lebe in der Nähe von Gewässern ohne Fische. Jedes Ei wickle ich einzeln in eine Wasserpflanze. Im Sommer gehe ich an Land.“\n– 4 Grasfrosch: „Ich laiche gern in Tümpeln, Weihern und Teichen. Mein Laich ist ein Ballen mit 1000 bis 4000 Eiern.“\n– 5 Erdkröte: „Jedes Frühjahr komme ich an das Gewässer zurück, in dem ich geboren wurde. Meine Laichschnüre hefte ich an Wasserpflanzen. An Land bin ich bis zu 3 km davon entfernt.“\n– Tümpelkarte (nur Büros 3 bis 6): „Ein Tümpel trocknet manchmal aus. Fische überleben dort nicht dauerhaft. Für seltene Amphibien ist er ein wichtiger Laichplatz.“\nTimer; Brief von Herrn Sommer (Text in den Notizen)",
-  "notizen": "Didaktischer Schwerpunkt\n– Arten stellen verschiedene Ansprüche. Ein Teich für alle gibt es nicht, mehrere verschiedene Gewässer helfen mehr.\n– Geplant wird auf Papier. Niemand setzt Tiere um oder holt Laich.\n– Fische nur so weit, wie die Karten es sagen: Der Bergmolch lebt nahe fischfreier Gewässer. Nicht behaupten, Goldfische seien für alle Arten tödlich.\nBrief von Herrn Sommer\n– „Liebes Planungsbüro, baut auf der Wiese bitte einen tiefen Teich mit Goldfischen für alle Tiere. Goldfische sind schön, und die Frösche freuen sich über Gesellschaft. Viele Grüße, Herr Sommer“\nPlanungsregeln an der Tafel\n– Höchstens drei Gewässer. Jedes bekommt: Form (Pfütze, flacher Tümpel, Teich), Sonne oder Schatten, Fische ja oder nein.\n– Verstecke an Land einzeichnen (Steine, Laub, Holz).\n– Die Straße rechts bleibt. Wer Wege über die Straße braucht, zeichnet eine Hilfe ein, etwa einen Krötenzaun.\nErwartete Einträge „Das braucht sie“\n– Unke: Pfützen, Gräben, Fahrspuren. Bergmolch: Tümpel, keine Fische in der Nähe. Grasfrosch: Tümpel, Weiher, Teich. Kreuzkröte: flach und sonnig. Erdkröte: Geburtsgewässer mit Wasserpflanzen, Weg an Land.\nErwartete Pläne (Beispiel)\n– Eine Fahrspur oder Pfütze für die Unke, ein flacher sonniger Tümpel für Kreuzkröte und Bergmolch ohne Fische, ein Weiher für Grasfrosch und Erdkröte mit Wasserpflanzen.\n– Auch andere Lösungen gelten, wenn jede Art eine Zeile hat, die zu ihrer Karte passt.\nAntwort an Herrn Sommer (Muster)\n– „Wir bauen nicht nur einen tiefen Teich. Die Unke braucht Pfützen, die Kreuzkröte flaches Wasser. Der Bergmolch lebt nahe Gewässern ohne Fische. Darum setzen wir keine Goldfische ein.“\nDifferenzierung\n– Basis: Büros 1 und 2 planen für Gelbbauchunke, Bergmolch und Grasfrosch. In der Tabelle füllen sie drei Zeilen, für den Brief nutzen sie die Satzanfänge.\n– Erweitert: Büros 3 bis 6 planen für fünf Arten, nutzen die Tümpelkarte und erklären im Brief, warum ein austrocknender Tümpel nützt. Die Zeilen mit ★ gehören dazu.\nSicherheit\n– Beim Gang an echte Gewässer (falls im Anschluss) nur mit Erwachsenen, nichts fangen, nichts entnehmen.\nWenn die Zeit knapp wird\n– Beim Nachbessern nur eine Änderung; den Brief als erste drei Sätze beginnen und in Deutsch beenden.",
-  "sachanalyse": "Verschiedene Arten, verschiedene Gewässer\n– Gelbbauchunken legen ihre Eier gern in Fahrspuren, die voll Wasser stehen [[tpw 16–18]]\n– Die Kreuzkröte laicht in flachen Kleingewässern, die von der Sonne beschienen werden [[tpw 122–127]]\n– Beim Bergmolch gehört zum Lebensraum, dass fischfreie Gewässer in der Nähe sind [[tpw 122–127]]\n– Ein Tümpel fällt zeitweise trocken, deshalb halten sich Fische dort nicht, für seltene Amphibien ist er aber ein wichtiger Laichplatz [[tpw 16–18]]\n– In und an Weihern und Teichen leben Amphibien neben Fischen, Vögeln und Säugetieren; Grasfrösche laichen gern auch dort [[tpw 16–18]]\n– Erdkröten hängen ihre meterlangen Laichschnüre an Wasserpflanzen auf [[tpw 124–127]]\nLeben an Land und Wandern\n– Erdkröten kehren jedes Frühjahr an das Gewässer zurück, in dem sie selbst geboren wurden [[tpw 48]] [[tpw 122–127]]\n– Kreuzkröten sind sehr wanderfreudig [[tpw 48]] [[tpw 122–127]]\n– Bergmolche verlassen ihr Laichgewässer irgendwann zwischen Mai und August [[tpw 48]] [[tpw 122–127]]\nSchutz\n– Bei Straßen helfen Krötenzäune und Amphibientunnel [[gwf 89]]\n– Amphibien sind geschützt, man fängt sie nicht, sondern beobachtet sie aus sicherer Entfernung [[tpw 48]] [[tpw 122–123]]",
+  "material": "Je Kind 1 Planungsbogen (b1)\nJe Büro 1 A3-Blatt mit Straße, Bleistifte, Buntstifte, 1 Kartenumschlag\nTimer\nFür die Reserve: 6 Sommerkarten",
+  "notizen": "Plan B\n– Zeit knapp: beim Nachbessern nur eine Änderung; den Brief mit drei Sätzen beginnen und in Deutsch beenden.\n– Ungleiche Kinderzahl: Büros zu drei lassen eine Rolle doppeln.\nErwartetes Ergebnis\n– Verschiedene Pläne. Entscheidend ist, dass jede Art ein passendes Gewässer mit Begründung hat (Beispiel auf der Lösungskarte).\nOrganisation\n– Rollen im Büro: Zeichnen, Beschriften, Kartenwache, Zeitwache.\n– Konferenz zwischen Büro 1 und 2, 3 und 4, 5 und 6.\n– Geplant wird nur auf Papier. Niemand setzt Tiere um oder holt Laich.\nSicherheit\n– Bei einem späteren Gang an Gewässer nur mit Erwachsenen, nichts fangen oder entnehmen.",
+  "sachanalyse": "Verschiedene Arten, verschiedene Gewässer\n– Gelbbauchunken legen ihre Eier gern in Fahrspuren, die voll Wasser stehen [[tpw 16–18]]\n– Die Kreuzkröte laicht in flachen Kleingewässern, die von der Sonne beschienen werden [[tpw 122–127]]\n– Beim Bergmolch gehört zum Lebensraum, dass fischfreie Gewässer in der Nähe sind [[tpw 122–127]]\n– Ein Tümpel fällt zeitweise trocken, deshalb halten sich Fische dort nicht, für seltene Amphibien ist er aber ein wichtiger Laichplatz [[tpw 16–18]]\n– In und an Weihern und Teichen leben Amphibien neben Fischen, Vögeln und Säugetieren; Grasfrösche laichen gern auch dort [[tpw 16–18]]\n– Erdkröten hängen ihre meterlangen Laichschnüre an Wasserpflanzen auf [[tpw 124–127]]\nLeben an Land und Wandern\n– Beim Grasfrosch schlüpfen nach 3 bis 4 Wochen die Kaulquappen, nach weiteren 2 bis 3 Monaten werden kleine Frösche daraus [[tpw 126–127]]\n– Grasfrösche suchen im zeitigen Frühjahr Gewässer zum Laichen auf [[tpw 48]] [[tpw 122–127]]\n– Erdkröten kehren jedes Frühjahr an das Gewässer zurück, in dem sie selbst geboren wurden [[tpw 48]] [[tpw 122–127]]\n– Kreuzkröten sind sehr wanderfreudig [[tpw 48]] [[tpw 122–127]]\n– Bergmolche verlassen ihr Laichgewässer irgendwann zwischen Mai und August [[tpw 48]] [[tpw 122–127]]\nSchutz\n– Bei Straßen helfen Krötenzäune und Amphibientunnel [[gwf 89]]\n– Amphibien sind geschützt, man fängt sie nicht, sondern beobachtet sie aus sicherer Entfernung [[tpw 48]] [[tpw 122–123]]",
   "lernvoraussetzungen": "Die Kinder kennen Frosch und Kröte, oft auch den Laich und die Kaulquappe. Dass Arten verschiedene Gewässer brauchen, haben viele noch nicht bedacht. Sie können kurze Sachtexte lesen, in Vierergruppen mit Rollen arbeiten und einen kurzen Brief schreiben.",
   "lv": {
    "vw": [
@@ -398,6 +437,149 @@
    "Der Schüler kann in der Planungsgruppe passend zu den Artkarten auf einem Lageplan Gewässer und Verstecke für die Amphibien planen.",
    "Der Schüler kann als Prüfgruppe mit den Artkarten nachvollziehbar an einem fremden Plan prüfen, welche Art leer ausgeht.",
    "Der Schüler kann in einem Brief an den Anwohner mit Gründen aus den Artkarten begründen, warum ein tiefer Teich mit Goldfischen nicht allen Arten hilft."
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Artkarten 1, 3 und 4 (alle Büros)",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Gelbbauchunke: Ich lege meine Eier gern in Pfützen, Gräben und Fahrspuren voll Wasser. Ich bin nur 3 bis 5 cm groß.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Bergmolch: Ich laiche in Kleingewässern, oft in Tümpeln. Ich lebe nahe Gewässern ohne Fische. Jedes Ei wickle ich in eine Wasserpflanze. Im Sommer gehe ich an Land.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Grasfrosch: Ich laiche gern in Tümpeln, Weihern und Teichen. Mein Laich ist ein Ballen mit 1000 bis 4000 Eiern.",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Artkarten 2, 5 und Tümpel (Büros 3 bis 6)",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "erw",
+    "saetze": 4,
+    "liste": [
+     {
+      "v": "Kreuzkröte: Ich laiche in flachen, sonnigen Kleingewässern. Ich wandere sehr viel umher.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Erdkröte: Jedes Frühjahr komme ich an mein Geburtsgewässer zurück. Meine Laichschnüre hefte ich an Wasserpflanzen. Ich wandere an Land bis zu 3 km weit.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Tümpel: Er trocknet manchmal aus. Fische überleben dort nicht dauerhaft. Für seltene Amphibien ist er ein wichtiger Laichplatz.",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Brief von Herrn Sommer",
+    "art": "text",
+    "text": "Liebes Planungsbüro,\nbaut auf der Wiese bitte einen tiefen Teich mit Goldfischen für alle Tiere.\nGoldfische sind schön, und die Frösche freuen sich über Gesellschaft.\nViele Grüße\nHerr Sommer"
+   },
+   {
+    "id": "k4",
+    "name": "Planungsregeln und Tafelbild",
+    "art": "text",
+    "text": "Unsere Planungsregeln\n1. Höchstens drei Gewässer.\n2. Jedes bekommt: Form (Pfütze, Tümpel, Teich), Sonne oder Schatten, Fische ja oder nein.\n3. Verstecke an Land einzeichnen (Steine, Laub, Holz).\n4. Die Straße rechts bleibt. Muss ein Tier hinüber, zeichnet eine Hilfe ein.\n\nPrüffrage: Welche Art geht leer aus? Wo steht das auf der Karte?"
+   },
+   {
+    "id": "k5",
+    "name": "Erwartete Lösungen",
+    "art": "text",
+    "text": "Das braucht sie\nUnke: Pfützen, Gräben, Fahrspuren. Bergmolch: Tümpel, keine Fische in der Nähe. Grasfrosch: Tümpel, Weiher, Teich. Kreuzkröte: flach und sonnig. Erdkröte: Geburtsgewässer mit Wasserpflanzen, Weg an Land.\n\nBeispielplan\nFahrspur oder Pfütze für die Unke. Flacher, sonniger Tümpel für Kreuzkröte und Bergmolch ohne Fische. Weiher mit Wasserpflanzen für Grasfrosch und Erdkröte.\nAuch andere Pläne gelten, wenn jede Art eine begründete Zeile hat.\n\nAntwort an Herrn Sommer (Muster)\nWir bauen nicht nur einen tiefen Teich. Die Unke braucht Pfützen, die Kreuzkröte flaches Wasser. Der Bergmolch lebt nahe Gewässern ohne Fische. Darum setzen wir keine Goldfische ein."
+   },
+   {
+    "id": "k6",
+    "name": "Sommerkarte für die Reserve",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Der Grasfrosch laicht im zeitigen Frühjahr. Nach 3 bis 4 Wochen schlüpfen die Kaulquappen. Nach weiteren 2 bis 3 Monaten sind es kleine Frösche. In eurem Jahr laicht er Anfang März. Ende Mai ist der Tümpel trocken.",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Ein trockener Sommer",
+   "min": 8,
+   "soz": [
+    "ga"
+   ],
+   "ort": "Tischgruppen",
+   "methoden": [
+    "Aufgaben bearbeiten",
+    "Unterrichtsgespräch"
+   ],
+   "tz": [
+    2,
+    3
+   ],
+   "lehrer": "Gibt jedem Büro die Sommerkarte: „Schaffen es die kleinen Grasfrösche? Rechnet nach.“\nFragt: „Was ändert ihr an eurem Plan? Muss jeder Tümpel das ganze Jahr Wasser haben?“",
+   "kinder": "Rechnen: Von Anfang März sind es mit 3 bis 4 Wochen und 2 bis 3 Monaten Ende Mai bis Anfang Juli.\nUrteilen: „Wenn es Ende Mai trocken ist, schaffen es die meisten nicht.“\nPrüfen, ob ein zweites Gewässer länger Wasser hält, und bedenken, dass dort dann auch Fische leben könnten.",
+   "medien": [
+    {
+     "typ": "karten",
+     "ref": "k6",
+     "name": "Sommerkarte"
+    }
+   ],
+   "kommentar": "Lohnt sich für Büros, die vor der Konferenz oder nach dem Brief Zeit haben. Die Rechnung zeigt, dass Vorteil und Risiko eines Tümpels zusammengehören: keine Fische, aber vielleicht zu früh trocken."
+  },
+  "dida": {
+   "exemplar": "Am Planen von Laichgewässern erfahren die Kinder, wie man Naturschutz denkt: erst fragen, wer was braucht, dann gestalten. Derselbe Weg gilt für eine Wiese, eine Hecke oder den Schulgarten.",
+   "gegenwart": "Gartenteiche mit Zierfischen kennen viele Kinder, und manche wünschen sich selbst einen. Auch dass Gemeinden über freie Flächen entscheiden, begegnet ihnen. Der Brief von Herrn Sommer greift den gut gemeinten Wunsch auf, den sie vermutlich teilen.",
+   "zukunft": "Ansprüche verschiedener Gruppen abzuwägen und ein Urteil schriftlich zu begründen, brauchen die Kinder bei jedem späteren Nutzungskonflikt. Die Sicht auf Lebensraum als Bündel von Bedingungen trägt in die Ökologie der weiterführenden Schule.",
+   "struktur": "Jede Art stellt eigene Ansprüche an Größe, Sonne und Fischfreiheit des Gewässers und an das Land ringsum. Ein Merkmal, das einer Art hilft, kann einer anderen schaden. Deshalb folgt aus vielen Arten die Forderung nach mehreren verschiedenen Gewässern.",
+   "zugang": "Die Sache wird an einer Meinung fragwürdig, der man zunächst gern zustimmt: ein Teich für alle. Als Planungsbüro mit Lageplan und Auftraggeber haben die Kinder einen Grund, die Artkarten genau zu lesen.",
+   "reduktion": "Fünf Arten mit je wenigen Merkmalen genügen für den Zielkonflikt. Wasserwerte, Pflanzenzonen, Baurecht und Pflege bleiben weg. Goldfische werden nur so weit beurteilt, wie die Karten es tragen: Der Bergmolch lebt nahe fischfreier Gewässer. Ob sie jeder Art schaden, bleibt offen.",
+   "methodik": "Die erste Meinung wird aufgeschrieben, damit sie am Ende wirklich verglichen werden kann. Jedes Kind trägt eine eigene Karte ins Büro, sodass niemand nur zuschaut. Die Prüfung durch ein anderes Büro liegt vor dem Brief, weil erst ein geprüfter Plan gute Gründe liefert. Den Brief schreibt jedes Kind allein.",
+   "diff": "Alle lesen Karten, planen, prüfen und schreiben an Herrn Sommer. Basisbüros haben drei Karten und drei Tabellenzeilen. Erweiterte Büros haben fünf Arten, die Tümpelkarte und die Straße. Welche Büros fünf Arten bekommen, entscheidet die Lehrkraft nach der Lesesicherheit der Gruppe.",
+   "schwierig": "Büros zeichnen den schönsten Teich und schreiben danach Gründe dazu: nach der Zeile auf der Karte fragen. Ein Gewässer soll alles sein: die beiden Karten nebeneinanderlegen, die sich widersprechen. Kritik wird persönlich genommen: nur Sätze mit „Auf der Karte steht“ zulassen.",
+   "bildung": "Die Kinder erfahren, dass gut gemeinte Eingriffe Lebewesen auch ausschließen können und dass Schutz Wissen über ihre Lebensbedingungen verlangt. Sie erleben sich als Personen, die ein Urteil ändern dürfen und einem Erwachsenen begründet widersprechen können.",
+   "lernaufgabe": "„Plant höchstens drei Gewässer, in denen eure Arten wirklich leben können, und erklärt Herrn Sommer euer Urteil über seinen Wunsch.“ Die Aufgabe hat keine einzige richtige Lösung, aber jede Lösung muss sich an den Karten messen lassen.",
+   "momente": "Beim Gutachten: Erklärt das Kind die Karte in eigenen Worten? Beim Planen: Wird um ein Gewässer gestritten, weil zwei Arten Verschiedenes brauchen? Im Brief: Stehen Gründe von den Karten oder nur „weil das besser ist“?"
+  },
+  "vorher": [
+   {
+    "t": "Artkarten und Sommerkarte drucken und in Büroumschläge sortieren",
+    "tage": 2
+   },
+   {
+    "t": "Sechs A3-Blätter mit Straße am rechten Rand vorzeichnen",
+    "tage": 1
+   },
+   {
+    "t": "Planungsbögen kopieren, Planungsregeln an die Tafel oder auf ein Plakat schreiben",
+    "tage": 1
+   },
+   {
+    "t": "Tische für sechs Planungsbüros stellen",
+    "tage": 0
+   }
   ]
  },
  "blaetter": [

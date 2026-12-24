@@ -230,7 +230,26 @@
       "name": "Tafelbild und Lösungen"
      }
     ],
-    "kommentar": "Erst aus dem Bild wird die Schreibweise. Die zweite Zerlegung zeigt, dass man nicht immer beide Zahlen zerlegen muss."
+    "kommentar": "Erst aus dem Bild wird die Schreibweise. Die zweite Zerlegung zeigt, dass man nicht immer beide Zahlen zerlegen muss.",
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Legt die vier Papierstücke an ihren Platz, sagt zu jedem die Malaufgabe und trägt sie in die Tabelle ein."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Schreibt zusätzlich die Zeile für die zweite Zerlegung 10 · 23 + 6 · 23 und erklärt, welche Zahl dabei ganz bleibt."
+     }
+    ],
+    "auftrag": [
+     "8 Minuten",
+     "Ordnet die vier Stücke und tragt sie in die Tabelle ein.",
+     "Zu zweit, am Gruppentisch",
+     "Die eigenen Papierstücke und das Tafelbild",
+     "Fertig, wenn die Summe 368 in der Tabelle steht.",
+     "Mit dem Tafelbild vergleichen",
+     "Blatt „Lieber Rechenfehler, so nicht“, Aufgaben 1 und 2"
+    ]
    },
    {
     "phase": "Bewegungspause",
@@ -388,7 +407,7 @@
    }
   ],
   "material": "Je Paar: 1 Schere, 2 Farbstifte, Karopapier\n6 Tablets mit Stativ oder Bücherstapel als Halter\nBeamer, Magnete",
-  "notizen": "Didaktischer Schwerpunkt\n– Kern ist das Verteilen: jeder Teil der einen Zahl mit jedem Teil der anderen. Das Rechteck begründet es.\n– Jontes Weg ist beim Plusrechnen richtig. Das ausdrücklich würdigen, der Fehler liegt im Übertragen.\nDifferenzierung\n– Basis: erst 23 · 4 mit zwei Stücken, Satzanfänge im Film.\n– Erweitert: Klammerschreibweise, eigene Fachsprache, Prüfung beim Teilen.\n– Die Filmrollen werden nicht nach Leistung vergeben.\nPlan B und frühe Kinder\n– Ohne Tablets führen die Gruppen ihren Film live unter der Dokumentenkamera vor.\n– Frühe Gruppen erklären in einem Nachspann, ob Jontes Weg bei 40 · 30 zufällig stimmt. Er stimmt, weil beide Einer 0 sind.\nWenn die Zeit knapp wird\n– Nur ein Film in der Reflexion, Aufgabe 4 wird Hausaufgabe.",
+  "notizen": "Plan B\n– Ohne Tablets führen die Gruppen ihren Film live unter der Dokumentenkamera vor.\n– Wenn die Zeit knapp wird: nur ein Film in der Reflexion, Aufgabe 4 wird Hausaufgabe.\n\nErwartete Ergebnisse\n– 23 · 16 = 368, Jonte fehlen 150 Kästchen (120 und 30). Weitere Lösungen stehen beim Tafelbild.\n\nSicherheit und Datenschutz\n– Scheren nur sitzend benutzen. Im Film nur Hände und Papier, keine Gesichter und keine Namen. Filme nach der Stunde nach den Regeln der Schule löschen.\n\nOrganisation\n– Die Filmrollen werden nicht nach Leistung vergeben.\n– Jontes Weg ist beim Plusrechnen richtig. Das ausdrücklich würdigen.",
   "sachanalyse": "Das Distributivgesetz\n– Eine Summe wird mit einem Faktor malgenommen, indem jeder Summand mit ihm multipliziert und die Ergebnisse addiert werden [[pkarsv 28]]\n– Das gilt auch mit einer Differenz, etwa 9 · 8 = 10 · 8 − 1 · 8 [[pkarsv 28]]\n– Zerlegen lässt sich bei der Multiplikation auch der zweite Faktor [[pkarsv 28]]\n– Beim Teilen lässt sich der Dividend zerlegen, etwa 84 : 7 = 70 : 7 + 14 : 7 [[pkarsv 28]]\n– Den Divisor zu zerlegen, funktioniert in der Regel nicht [[pkarsv 28]]\nDer typische Fehler\n– Kinder rechnen bei 14 · 23 nur Zehner mal Zehner und Einer mal Einer und erhalten 212, weil sie das Vorgehen vom Addieren übertragen [[pkabk 3]]\n– Nötig sind vier Teilprodukte, also auch Zehner mal Einer und Einer mal Zehner [[pkabk 3]]\nBedeutung\n– Beziehungen zwischen Aufgaben zu nutzen, ist Grundlage für Ableitungs- und Rechenstrategien [[pkabk 8]]\n– Mit Hilfsaufgaben lassen sich durch kleine Veränderungen weitere Aufgaben berechnen [[pkarsv 53]]",
   "lernvoraussetzungen": "Die Kinder beherrschen das Einmaleins, rechnen mit Zehnerzahlen im Kopf und deuten eine Malaufgabe als Rechteck. Ein Tablet zum Filmen haben sie schon bedient.",
   "lv": {
@@ -542,7 +561,42 @@
     "art": "text",
     "text": "23 · 16 = (20 + 3) · (10 + 6)\n= 20 · 10 + 20 · 6 + 3 · 10 + 3 · 6\n= 200 + 120 + 30 + 18 = 368\n\nJonte: 200 + 18 = 218. Es fehlen 120 + 30 = 150.\n\nNur eine Zahl zerlegt: 10 · 23 + 6 · 23 = 230 + 138 = 368\n\nMerksatz: Jeder Teil der einen Zahl wird mit jedem Teil der anderen malgenommen.\n\n19 · 23 = 10 · 23 + 9 · 23 = 230 + 207 = 437\n19 · 23 = 20 · 23 − 23 = 460 − 23 = 437\n\n84 : 12 = 7\nErste Zahl zerlegt: 60 : 12 + 24 : 12 = 5 + 2 = 7\nBeide Zahlen zerlegt: 80 : 10 + 4 : 2 = 8 + 2 = 10, das ist falsch."
    }
-  ]
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Jontes Regel im Test",
+   "min": 8,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Aufgaben bearbeiten"
+   ],
+   "tz": [
+    2,
+    4
+   ],
+   "lehrer": "Schreibt an: „Wann liefert Jontes Weg trotzdem das richtige Ergebnis?“\nGibt die Aufgaben 40 · 30, 40 · 23 und 23 · 16.\nLässt die Paare an Skizzen zeigen, welche Stücke leer bleiben.",
+   "kinder": "Rechnen Jontes Weg und alle vier Stücke: 1200 und 1200, 800 gegen 920, 218 gegen 368.\nZeigen an der Skizze: Bei 40 · 30 haben die Einer-Streifen keine Breite.\nSagen: „Jontes Weg stimmt nur, wenn die fehlenden Stücke leer sind.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "Karopapier für Skizzen"
+    }
+   ],
+   "kommentar": "Lohnt sich für Klassen, die zügig gedreht haben. Die Kinder prüfen den Geltungsbereich eines Fehlerwegs und begründen ihn mit den fehlenden Rechtecken."
+  },
+  "dida": {
+   "exemplar": "Jontes 218 steht für den verbreiteten Fehler, eine Regel vom Addieren auf das Malnehmen zu übertragen. An ihm wird das Distributivgesetz nicht als Formel gebraucht, sondern als Begründung dafür, warum vier Teilrechnungen nötig sind.",
+   "gegenwart": "Viertklässler multiplizieren gerade mit zweistelligen Faktoren und machen dabei genau Jontes Fehler oder vergessen eine Zeile. Sie können an einem fremden Kind üben, ihn zu finden, ohne selbst bloßgestellt zu werden.",
+   "zukunft": "Das schriftliche Verfahren mit zwei Zeilen fasst die vier Stücke nur anders zusammen. In der Sekundarstufe wird aus (20 + 3) · (10 + 6) das Ausmultiplizieren von Klammern mit Variablen, und das Rechteck bleibt die Begründung.",
+   "struktur": "Die Rechteckfläche ist das Produkt, ein Schnitt je Faktor zerlegt sie in vier Teilflächen. Jede Teilfläche ist ein Produkt aus einem Teil der einen und einem Teil der anderen Zahl. Jonte hat nur die beiden Stücke auf der Diagonale gerechnet, die anderen zwei liegen daneben.",
+   "zugang": "Ein Brief bittet um Hilfe, und der Überschlag zeigt sofort, dass 218 zu klein ist. Warum, bleibt offen, bis die Kinder das Rechteck zerschneiden. Der Legefilm gibt dem Erklären einen Empfänger, der nur sehen und hören kann.",
+   "reduktion": "Zerlegt wird nur in Zehner und Einer, mit Zahlen unter 25, sodass das Rechteck auf ein Blatt passt. Das schriftliche Verfahren wird nicht geübt, das Teilen kommt nur als Gegenprobe vor. „Jeder Teil mit jedem Teil“ gilt für die Zerlegung in Summen und auch mit Differenzen, wie 19 = 20 − 1 zeigt.",
+   "methodik": "Zuerst wird nur geschätzt, damit der Fehler als Rätsel stehen bleibt. Das Schneiden kommt vor der Rechenzeile, weil die fehlenden Stücke sonst nur behauptet würden. Feste Filmrollen verteilen Legen, Sprechen, Technik und Prüfen, und die Prüfrolle sorgt dafür, dass die Rechnung vor dem Ansehen kontrolliert ist.",
+   "diff": "Alle zerschneiden, ordnen die vier Stücke und übernehmen eine Filmrolle. Basis beginnt am schmalen Rechteck 23 · 4 mit nur zwei Stücken und spricht mit Satzanfängen, Erweitert schreibt Klammern und prüft das Zerlegen beim Teilen. Die Lehrkraft entscheidet bei Aufgabe 1 im Einstieg: Wer den Überschlag nicht findet, startet mit 23 · 4.",
+   "schwierig": "Manche Kinder schneiden irgendwo und erhalten Stücke, die schwer zu rechnen sind; dann wird an den Zehnerlinien nachgeschnitten oder zusammengelegt. Bei 3 · 10 und 20 · 6 werden Zeilen und Spalten vertauscht, die Kinder zählen eine Seite am Stück mit dem Finger ab. Beim Filmen wird gern gespielt statt erklärt, die Prüfliste bringt die Gruppe zurück."
+  }
  },
  "blaetter": [
   {

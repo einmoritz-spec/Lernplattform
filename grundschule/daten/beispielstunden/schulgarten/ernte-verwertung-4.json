@@ -276,7 +276,7 @@
     "medien": [
      {
       "typ": "frei",
-      "name": "je Gruppe 3 Becher, feuchter Sand, 3 Möhren, 1 Schüssel Wasser, Küchentuch"
+      "name": "je Gruppe 3 große Becher, feuchter Sand, 3 kleine Möhren, 1 Schüssel Wasser, Küchentuch"
      },
      {
       "typ": "blatt",
@@ -352,8 +352,8 @@
      4,
      5
     ],
-    "lehrer": "Zeigt noch einmal die drei Funde: „Was hätte jedem geholfen?“\nFragt: „Welche Regel war für dich neu?“\nLässt mit dem Daumen einschätzen: „Ich weiß, wo mein Gemüse den Winter übersteht.“\nKündigt an: „In zwei Wochen öffnen wir die Lagerprobe.“",
-    "kinder": "Antworten: „Die Kartoffel ins Dunkle, die Möhre in den feuchten Sand, die Zwiebel ins Netz.“\nNennen eine neue Regel.\nZeigen mit dem Daumen und nennen, was noch unsicher ist.",
+    "lehrer": "Zeigt noch einmal die drei Funde: „Was hätte jedem geholfen?“\nStellt die Frage vom Anfang: „Wie kommt unsere Ernte heil durch den Winter?“ und lässt mit zwei Sätzen mit „weil“ antworten.\nLässt mit dem Daumen einschätzen: „Ich weiß, wo mein Gemüse den Winter übersteht.“\nKündigt an: „In zwei Wochen öffnen wir die Lagerprobe.“",
+    "kinder": "Antworten: „Die Kartoffel kommt ins Dunkle, weil sie im Licht grün und giftig wird.“ „Die Möhre kommt in feuchten Sand, weil sie dort nicht vertrocknet.“\nZeigen mit dem Daumen und nennen, was noch unsicher ist.",
     "medien": [
      {
       "typ": "frei",
@@ -363,8 +363,8 @@
     "kommentar": "Der Rückbezug zu den verdorbenen Funden zeigt, dass jede Regel eine Ursache hat."
    }
   ],
-  "material": "Funde: 1 grün gewordene Kartoffel, 1 schrumpelige Möhre, 1 schimmlige Zwiebel im verschlossenen Beutel\nErntekisten für 6 Gruppen (zweimal Möhren, zweimal Kartoffeln je 12 bis 16 Stück, einmal Zwiebeln, einmal 4 kleine Kürbisse), dazu je einige angeschlagene Stücke\n18 Möhren und 18 Becher für die Lagerprobe, 2 Eimer und feuchter Sand, 2 Kisten mit Deckel, 1 Netz, Zeitung oder Stroh, 3 Thermometer, Zettel, Stifte\n24 Arbeitsblätter, Kalender, 1 Messer für die Lehrkraft, Küchentücher, Schüssel",
-  "notizen": "Didaktischer Schwerpunkt\n– Jedes Lagergemüse braucht seinen Platz, und nur heile Stücke halten durch.\n– Die Ernte bleibt roh und lebendig, deshalb zählt die Kontrolle über Wochen.\nDifferenzierung\n– Basis: mit Sortierkarten prüfen und nach Karte einlagern.\n– Erweitert: Orte messen und begründen, Zweifelsfälle schriftlich erklären.\nSicherheit\n– Schimmel nur im geschlossenen Beutel zeigen, Faules mit Handschuh von der Lehrkraft entfernen. Schimmelallergie vorher erfragen.\n– Grüne Kartoffeln werden nicht gegessen. Nach der Arbeit Hände waschen. Das Messer führt nur die Lehrkraft.\nLagerprobe\n– Die Probe ist offen. Sieht ein Becher anders aus als vermutet, wird genau das aufgeschrieben und gefragt, woran es liegen kann. Bei Schimmel kommt der Becher zu und auf den Kompost.\nWenn die Zeit knapp wird\n– Die Lagerprobe wird nur von zwei Gruppen angesetzt, die anderen schauen zu.",
+  "material": "1 grün gewordene Kartoffel, 1 schrumpelige Möhre, 1 schimmlige Zwiebel im verschlossenen Beutel\nErntekisten für 6 Gruppen (zweimal Möhren und zweimal Kartoffeln je 12 bis 16 Stück, einmal Zwiebeln, einmal 4 kleine Kürbisse), darunter einige angeschlagene Stücke\n18 kleine Möhren und 18 große Becher, 2 Eimer und feuchter Sand, 2 Kisten mit Deckel, 1 Netz, Zeitung oder Stroh, 3 Thermometer, Zettel, Stifte\nKalender, 1 Messer für die Lehrkraft, Handschuhe, Küchentücher, Schüssel",
+  "notizen": "Plan B\n– Kein kühler, frostfreier Ort: Die Gruppen richten das Lager trotzdem ein, die Ernte wird bald verbraucht und nur die Probe bleibt stehen.\n– Zeit knapp: Nur zwei Gruppen setzen die Lagerprobe an, die anderen schauen zu.\nErwartete Ergebnisse\n– Möhre: feuchter Sand, kühl. Kartoffel: dunkel, kühl. Zwiebel: trocken, luftig. Kürbis: heil und trocken.\n– Lagerprobe: offen. Sieht ein Becher anders aus als vermutet, wird genau das aufgeschrieben. Bei Schimmel kommt der Becher zu und auf den Kompost.\nSicherheit\n– Schimmel nur im geschlossenen Beutel zeigen, Faules entfernt die Lehrkraft mit Handschuh.\n– Grüne Kartoffeln werden nicht gegessen. Nach der Arbeit Hände waschen.\n– Das Messer führt nur die Lehrkraft.\nOrganisation\n– Der Kontrolltag und die zuständige Gruppe stehen im Kalender der Klasse.",
   "sachanalyse": "Ernte für den Winter\n– Wird mehr geerntet als sofort verbraucht, muss die richtige Lagerung gesichert sein [[lkb 47]]\n– Kürbisse, Karotten, Sellerie und Rote Bete müssen vor dem ersten Frost geerntet werden [[lkb 49]]\n– Vorräte anzulegen war früher selbstverständlich, heute ist die Verwendung saisonaler Produkte ein Thema der Nachhaltigkeit [[lkb 49]]\nLagerplätze\n– Wurzelgemüse überwintert in Eimern mit feuchtem Sand, kühl und frostfrei, am besten im ungeheizten Keller [[lkb 49]]\n– Zwiebeln und Knoblauch kann man zusammengeflochten und regengeschützt in der Gartenhütte aufhängen [[lkb 49]]\n– Kürbisse lagern gut [[lkb 49]]\nHeil bleiben\n– Gemüse, das gelagert werden soll, wäscht man nicht, weil oberflächliche Verletzungen leicht faulen [[lkb 48]]\n– Gelagert wird nur unverletztes Gemüse, faulige Stücke werden sofort aussortiert, damit sie nichts anstecken [[lkb 50]]\n– Grün gewordene Kartoffeln sind durch falsche Lagerung giftig [[lkb 115–116]]\n– Überwinterte Karotten und Kartoffeln können im Frühling wieder ins Beet und zum Blühen gebracht werden [[lkb 50]]",
   "lernvoraussetzungen": "Die Kinder haben bereits Gemüse geerntet oder in der Küche gesehen und lesen kurze Sachtexte. Lagern kennen viele nur vom Kühlschrank.",
   "lv": {
@@ -509,7 +509,7 @@
      {
       "v": "verletzt: bald essen",
       "r": "",
-      "bild": ""
+      "bild": "zeichen:essen"
      },
      {
       "v": "faul oder grün: zum Kompost",
@@ -523,8 +523,77 @@
     "name": "Tafelbild",
     "art": "text",
     "text": "Wie kommt die Ernte heil durch den Winter?\n\nMöhre: feuchter Sand, kühl, nicht waschen\nKartoffel: dunkel, kühl\nZwiebel: trocken, luftig, im Netz\nKürbis: heil, trocken\n\nIns Lager nur, was heil ist. Faules sofort heraus.\n\nKontrolle 1: ______  Gruppe ___\nKontrolle 2: ______  Gruppe ___\nbis Kontrolle 6"
+   },
+   {
+    "id": "k4",
+    "name": "Beratungskarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Frau Berg hat Rote Bete im Beet. Bald kommt der erste Frost.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Herr Kurt hat einen heilen Kohlkopf mit Strunk und einen Keller.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Im Beet steht Lauch. Frau Ada fragt: Muss er vor dem Winter heraus?",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Jana hat Möhren gewaschen. Eine hat einen Riss. Alle sollen in den Keller.",
+      "r": "",
+      "bild": ""
+     }
+    ]
    }
-  ]
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Gartenberatung",
+   "min": 7,
+   "soz": [
+    "ga"
+   ],
+   "ort": "Tischgruppen",
+   "methoden": [
+    "Think-Pair-Share"
+   ],
+   "tz": [
+    1,
+    4
+   ],
+   "lehrer": "Gibt jeder Gruppe eine Beratungskarte: „Diese Leute fragen euch um Rat. Was sagt ihr und warum? Die Regeln von heute helfen, manchmal braucht ihr noch eine neue.“\nErgänzt bei Bedarf: Rote Bete muss vor dem Frost heraus, Kohlköpfe hängt man im Keller am Strunk auf, Lauch ist winterhart und bleibt im Beet.",
+   "kinder": "Lesen die Karte, beraten und antworten mit „Wir raten …, weil …“.\nPrüfen, welche Regel aus der Stunde passt und wo sie nicht reicht.",
+   "medien": [
+    {
+     "typ": "karten",
+     "ref": "k4",
+     "name": "Beratungskarten"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn das Lager früh steht. Neue Fälle zeigen, ob die Kinder die Regel begründen können oder nur ihr eigenes Gemüse kennen."
+  },
+  "dida": {
+   "exemplar": "Möhre, Kartoffel, Zwiebel und Kürbis stehen für vier Ansprüche an ein Lager: feucht, dunkel, luftig, trocken. An ihnen lernt man, dass Erntegut lebt und nach seinen Eigenschaften behandelt werden muss, nicht nach einem Einheitsrezept.",
+   "gegenwart": "Drittklässler sehen zu Hause grüne Kartoffeln, keimende Zwiebeln und schrumpelige Möhren. Nach der Herbsternte im Schulgarten entscheidet sich, ob die Ernte im Dezember noch da ist oder im Abfall liegt.",
+   "zukunft": "Die Lagerprobe mit nur einem Unterschied je Becher ist ein erster fairer Versuch, an den spätere Keim- und Konservierungsversuche anknüpfen. Die Frage nach saisonalen Vorräten führt in Klasse 4 zum nachhaltigen Konsum.",
+   "struktur": "Die Lagerbedingung folgt aus dem, was dem Gemüse schadet: Licht macht Kartoffeln giftig, trockene Luft lässt Möhren schrumpeln, Nässe lässt Zwiebeln schimmeln. Verletzungen öffnen den Weg für Fäulnis, und ein faules Stück steckt andere an. Deshalb gehören Sortieren und Kontrollieren zum Lagern.",
+   "zugang": "Drei verdorbene Funde, die einmal gute Ernte waren, werfen die Frage nach der Ursache auf. Jeder Schaden sieht anders aus und lässt eine andere Vermutung zu.",
+   "bildung": "Die Kinder erfahren, dass eine Ernte nicht mit dem Herausholen endet, sondern Fürsorge über Wochen braucht. Sie erleben Verantwortung, die sich an einem Kalender ablesen lässt, und sehen, dass Vorratshaltung eigenes Essen rettet.",
+   "reduktion": "Vier Gemüse und vier Bedingungen reichen. Atmung, Reifegase und genaue Temperaturbereiche bleiben weg. „Kühl“ wird an drei Orten gemessen und verglichen. Dass Feuchte, Licht und Verletzung getrennt wirken, ist vereinfacht, denn im Keller kommen sie zusammen.",
+   "lernaufgabe": "„Richtet für euer Gemüse ein Winterlager ein und findet heraus, ob unsere Regel stimmt.“ Die Kinder müssen Stücke beurteilen, die Bedingungen der Karte in Handlungen übersetzen und eine Vermutung stehen lassen, die erst in Wochen entschieden wird.",
+   "methodik": "Sortiert wird vor dem Einlagern, weil sich daran entscheidet, was überhaupt ins Lager darf. Jede Gruppe betreut nur ein Gemüse, damit sie es gründlich tut. Ein Lückentext zur Lagerung wäre schneller, erzeugt aber weder einen Vorrat noch eine prüfbare Frage.",
+   "diff": "Alle sortieren, lagern ein und setzen die Probe an. Basis arbeitet mit den drei Sortierkarten und zeigt den Platz auf der Lagerkarte. Erweitert begründet Zweifelsfälle und misst die Orte. Die Lehrkraft wählt für das Messteam Kinder, die nach dem Sortieren ihre Karte sicher wiedergeben.",
+   "schwierig": "Kinder waschen die Möhren aus Gewohnheit: Die Lagerkarte wird gemeinsam gelesen und die Bürste weggelegt. Erde wird für eine Verletzung gehalten: trocken abstreifen und erneut ansehen. Sie erwarten ein Ergebnis noch am selben Tag: Der Kalender zeigt, wann nachgesehen wird.",
+   "momente": "Beim Sortieren zeigt sich an den Zweifelsfällen, ob ein Kind nach Verletzung und Fäulnis urteilt oder nach Schmutz. Bei der Lagerprobe wird sichtbar, wer versteht, warum sich nur eine Sache unterscheiden darf. Im Weil-Satz am Ende zeigt sich, ob Regel und Ursache verbunden sind."
+  }
  },
  "blaetter": [
   {

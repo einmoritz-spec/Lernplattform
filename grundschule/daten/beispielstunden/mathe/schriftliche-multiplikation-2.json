@@ -6,7 +6,7 @@
  "dauer": 90,
  "funktion": "Erarbeitung",
  "plan": {
-  "grobziel": "Mit Neperschen Streifen multiplizieren und die Rechenschritte am Malkreuz erklären",
+  "grobziel": "Mit Neperschen Streifen multiplizieren und den Rechenweg durch den Vergleich mit dem Malkreuz erklären",
   "grobMeta": {
    "th": [
     "sach",
@@ -14,8 +14,8 @@
    ],
    "leitidee": "Zahl und Operation",
    "quelle": {
-    "id": "th10-m-6",
-    "t": "die Rechenschritte der schriftlichen Addition, Subtraktion, Multiplikation und Division an Aufgabenbeispielen erklären"
+    "id": "th26-m-3",
+    "t": "verschiedene Rechenwege beschreiben, vergleichen und bewerten"
    }
   },
   "amk": [
@@ -155,10 +155,15 @@
     "medien": [
      {
       "typ": "frei",
-      "name": "Große Streifen für die Tafel (Plakatkarton), Abdeckblätter"
+      "name": "Große Streifen für die Tafel mit Abdeckblättern"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Tafelbild"
      }
     ],
-    "kommentar": "Das Staunen richtet den Blick auf zwei Fragen: Was steht in den Feldern, und wie wird abgelesen? Die Papierstreifen gehen auf Neper zurück [[pkbhsm 1]]."
+    "kommentar": "Die Kinder wählen die Zahl selbst, deshalb kann das Ergebnis nicht vorbereitet sein. Daraus entstehen die zwei Fragen der Stunde: Was steht in den Feldern, und warum liest man schräg?"
    },
    {
     "phase": "Maschine bauen",
@@ -174,8 +179,8 @@
     "tz": [
      1
     ],
-    "lehrer": "Zeigt ein Feld: „7 mal 4 ist 28, die 2 oben links, die 8 unten rechts.“ Fragt: „Und 2 mal 4?“\nVerteilt die Vorlage je Paar: „Schneidet sie zuerst zwischen den Streifen 6 und 7 durch.“ Ein Kind füllt 3, 4, 6, das andere 7, 8, 9.\nGibt Basis-Paaren die fertigen Streifen 7, 8 und 9 zum Ausschneiden, sie füllen nur 3, 4, 6 gemeinsam.\nVor dem Schneiden: „Tauscht und prüft drei Felder mit der Umkehraufgabe.“",
-    "kinder": "Antworten: „0 oben, 8 unten.“\nFüllen die Streifen aus und prüfen sich gegenseitig.\nSchneiden entlang der Lücken alle Streifen aus und legen sie in ihren Umschlag.\nFrühfertige rechnen mit den ersten Streifen 4 · 36.",
+    "lehrer": "Zeigt ein Feld: „7 mal 4 ist 28, die 2 oben links, die 8 unten rechts.“ Fragt: „Und 2 mal 4?“\nVerteilt je Paar die Vorlage: „Schneidet zuerst zwischen den Streifen 6 und 7 durch.“\nPrüft beim Herumgehen Felder mit Nullen oben, zum Beispiel 2 mal 4.",
+    "kinder": "Antworten: „0 oben, 8 unten.“\nFüllen ihre Streifen aus. Vor dem Schneiden tauschen sie und prüfen drei Felder mit der Umkehraufgabe.\nSchneiden alle Streifen aus und legen sie in den Umschlag.",
     "medien": [
      {
       "typ": "blatt",
@@ -187,7 +192,7 @@
      },
      {
       "typ": "frei",
-      "name": "je Paar: Schere, Briefumschlag, Bleistift"
+      "name": "je Paar Schere, Umschlag, Bleistift"
      },
      {
       "typ": "werkz",
@@ -204,6 +209,16 @@
      "Fertig, wenn alle Streifen geprüft im Umschlag liegen.",
      "Das Partnerkind prüft drei Felder.",
      "Streifenvorlage"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Ein Kind füllt Streifen 3 und 4, das andere Streifen 6. Die Streifen 7, 8 und 9 schneiden sie fertig vom Blatt „Fertige Streifen“ aus."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Jedes Kind füllt drei Streifen (3, 4, 6 oder 7, 8, 9). Frühfertige legen schon 4 · 36 und lesen ab."
+     }
     ]
    },
    {
@@ -220,8 +235,8 @@
     "tz": [
      2
     ],
-    "lehrer": "Legt mit den großen Streifen 6 · 34 und spricht: „Rechts unten allein, dann die nächste Schräge. Ab 10 wandert 1 weiter.“\nTeilt das Blatt aus: „Beginnt bei euren Sternen, überschlagt zuerst.“\nFragt bei 6 · 507: „Was macht der Streifen 0? Darfst du ihn weglassen?“\nFragt bei 23 · 478: „Für welche Zahl steht die 2? Was heißt das für Zeile 2?“",
-    "kinder": "Legen „mal“-Streifen und Zahlenstreifen nebeneinander und lesen abwechselnd ab.\nMerken sich den Übertrag mit den Fingern.\nAntworten: „Ohne den Nullstreifen rutscht die 5 an die falsche Stelle.“\nErweiterte: „Die 2 sind 2 Zehner, also hängt an 956 eine 0.“",
+    "lehrer": "Legt mit den großen Streifen 6 · 34 und spricht: „Rechts unten allein, dann die nächste Schräge. Ab 10 wandert 1 weiter.“\nTeilt das Blatt aus: „Beginnt bei euren Sternen, überschlagt zuerst.“\nFragt bei 6 · 507: „Was macht der Streifen 0? Darfst du ihn weglassen?“",
+    "kinder": "Legen den „mal“-Streifen und die Zahlenstreifen nebeneinander und lesen abwechselnd ab.\nMerken sich den Übertrag mit den Fingern.\nAntworten: „Ohne den Nullstreifen rutscht die 5 an die falsche Stelle.“",
     "medien": [
      {
       "typ": "blatt",
@@ -232,7 +247,7 @@
       "name": "die ausgeschnittenen Streifen"
      }
     ],
-    "kommentar": "Der Übertrag und die Null sind bekannte Fehlerstellen [[pkbmsk8a 156]], deshalb kommen beide gezielt vor.",
+    "kommentar": "Die Aufgaben steigen vom Ablesen ohne Übertrag zu Übertrag und Null. Ein Kind legt und eines liest, so muss jede Ziffer laut benannt werden.",
     "auftrag": [
      "18 Minuten",
      "Lege die Streifen und lies schräg ab.",
@@ -241,6 +256,16 @@
      "Fertig, wenn die Aufgaben deiner Sterne gerechnet sind.",
      "Vergleicht mit dem Überschlag und mit dem Nachbarpaar.",
      "Blatt „So rechnet die Malmaschine“, Aufgaben 1 bis 3"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Aufgabe 1 (ein Stern), dann 4 · 278 aus Aufgabe 2. Ein Lineal deckt die Zeilen unter der gesuchten ab."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Aufgaben 2 und 3. Bei 23 · 478 erklären sie, warum an das Ergebnis der Zeile 2 eine Null kommt."
+     }
     ]
    },
    {
@@ -257,7 +282,7 @@
     "lehrer": "Ruft Ergebnisse wie 28: Die Kinder klatschen die Zehner über dem Kopf und stampfen die Einer.",
     "kinder": "Klatschen und stampfen, bei 6 gibt es nur Stampfer.",
     "medien": [],
-    "kommentar": "Die Trennung in Zehner und Einer wird körperlich wiederholt, bevor sie erklärt werden muss."
+    "kommentar": "Nach 40 Minuten Sitzen kommt Bewegung. Getrennte Zeichen für Zehner und Einer eines Feldes bereiten die Frage vor, wohin diese Ziffern beim Addieren gehören."
    },
    {
     "phase": "Warum rechnet die Maschine richtig?",
@@ -274,8 +299,8 @@
     "tz": [
      3
     ],
-    "lehrer": "Stellt den Auftrag: „Rechnet 4 · 278 auch im Malkreuz. Sucht 800, 280 und 32 auf den Streifen.“\nGibt jeder Zahl eine Farbe und lässt sie im fertigen Streifenbild an der Tafel markieren.\nFragt: „Im Feld steht 28. Warum ist das hier 280?“ Und: „Welche Ziffern stehen in einer Schräge?“\nHält fest: In einer Schräge stehen Ziffern mit demselben Stellenwert.",
-    "kinder": "Füllen das Malkreuz: 800, 280, 32, zusammen 1112.\nFinden 08 auf Streifen 2, 28 auf Streifen 7, 32 auf Streifen 8.\nErklären: „Streifen 7 steht an der Zehnerstelle, darum sind es 28 Zehner.“\nErklären: „Die 3 von 32 und die 8 von 28 sind beide Zehner, darum addiert man sie.“",
+    "lehrer": "Stellt den Auftrag: „Rechnet 4 · 278 im Malkreuz. Sucht 800, 280 und 32 auf den Streifen.“\nGibt jeder Zahl eine Farbe und lässt sie im Streifenbild an der Tafel markieren.\nFragt: „Im Feld steht 28. Warum ist das hier 280?“ Und: „Welche Ziffern stehen in einer Schräge?“\nHält fest: „In einer Schräge stehen Ziffern mit demselben Stellenwert.“",
+    "kinder": "Füllen erst allein das Malkreuz: 800, 280, 32, zusammen 1112.\nSuchen zu zweit 08 auf Streifen 2, 28 auf Streifen 7, 32 auf Streifen 8.\nErklären: „Streifen 7 steht an der Zehnerstelle, darum sind es 28 Zehner.“ „Die 3 von 32 und die 8 von 28 sind beide Zehner.“",
     "medien": [
      {
       "typ": "blatt",
@@ -288,9 +313,14 @@
      {
       "typ": "frei",
       "name": "Buntstifte in drei Farben"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Tafelbild"
      }
     ],
-    "kommentar": "Die Verrechnung der Stellenwerte ist beim schriftlichen Multiplizieren nicht direkt sichtbar [[pkbmsk8a 153]]. Die Farben verbinden Malkreuz und Streifen.",
+    "kommentar": "Die Kinder rechnen dieselbe Aufgabe auf einem vertrauten Weg und finden dessen Zahlen in der Maschine wieder. So wird aus dem Ablesetrick eine begründbare Rechnung.",
     "auftrag": [
      "16 Minuten",
      "Sucht die Teilergebnisse des Malkreuzes auf den Streifen.",
@@ -317,12 +347,17 @@
      4,
      5
     ],
-    "lehrer": "Sagt: „Die Parallelklasse hat die Streifen, aber weiß nicht, was sie tun soll.“\nSchreibt vier Satzanfänge an: „Zuerst lege ich … Dann suche ich … Danach addiere ich … Wenn es 10 oder mehr sind, …“\nFordert nach 8 Minuten zum Tausch auf: „Rechne 3 · 265 nur so, wie es dort steht.“",
+    "lehrer": "Sagt: „Die Parallelklasse hat die Streifen, aber weiß nicht, was sie tun soll.“\nZeigt die vier Satzanfänge an der Tafel.\nFordert nach 8 Minuten zum Tausch auf: „Rechne 3 · 265 nur so, wie es dort steht.“",
     "kinder": "Schreiben ihre Anleitung.\nTauschen, folgen Schritt für Schritt und markieren unklare Stellen: „Bei Schritt 3 wusste ich nicht, wo ich anfange.“\nVerbessern ihren Text.",
     "medien": [
      {
       "typ": "blatt",
       "ref": "b3"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Tafelbild"
      }
     ],
     "kommentar": "Ob eine Anleitung trägt, zeigt sich erst, wenn ein anderes Kind danach rechnet.",
@@ -351,19 +386,24 @@
     "tz": [
      3
     ],
-    "lehrer": "Zeigt Streifen 6 und 9 mit Zeile 7 (4|2 und 6|3). „Lies 7 · 69 ab und schreibe einen Satz: Welche Ziffern hast du zusammengezählt und warum?“\nFragt: „Ist die Maschine klug, oder wo steckt das Rechnen?“",
-    "kinder": "Rechnen 483 und schreiben: „6 und 2 sind beide Zehner.“\nAntworten etwa: „Wir haben das Einmaleins vorher hineingeschrieben.“",
+    "lehrer": "Heftet die Streifen 6 und 9 an und deckt Zeile 7 auf (42 und 63). „Lies 7 · 69 ab. Schreibe: Welche Ziffern hast du zusammengezählt und warum?“\nFragt: „Ist die Maschine klug, oder wo steckt das Rechnen?“",
+    "kinder": "Lesen 483 ab und schreiben: „Die 2 und die 6 sind beide Zehner.“\nAntworten etwa: „Wir haben das Einmaleins vorher hineingeschrieben.“",
     "medien": [
      {
       "typ": "frei",
       "name": "kleine Zettel, große Streifen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Lösungen"
      }
     ],
-    "kommentar": "Die Antwort zeigt, ob der Grund verstanden ist. Die Maschine nimmt das Merken ab, nicht das Denken in Stellenwerten."
+    "kommentar": "Am Ticket sieht man, wer die Schräge mit dem Stellenwert begründet. Die Schlussfrage rückt zurecht, dass die Streifen nur das Einmaleins speichern."
    }
   ],
-  "material": "Je Paar (12): Streifenvorlage, Schere, Briefumschlag; Basis-Paare dazu ein Blatt „Fertige Streifen“, aus dem sie 7, 8 und 9 ausschneiden\nJe Kind: Blatt „So rechnet die Malmaschine“, Bleistift, drei Buntstifte\nTafel: große Streifen „mal“, 2, 3, 4, 6, 7, 8, 9 aus Plakatkarton (Feld 8 mal 8 cm), Abdeckblätter, 1 vergrößertes Blatt „Fertige Streifen“\nKleine Zettel für die Reflexion, Timer",
-  "notizen": "Didaktischer Schwerpunkt\n– Die Streifen speichern die Einmaleinsergebnisse. Beim Ablesen werden gleiche Stellenwerte zusammengezählt.\n– Jede Ziffer kommt auf der Vorlage nur einmal vor. Darum haben alle Aufgaben der großen Zahl verschiedene Ziffern.\nAblesen am Beispiel 4 · 278 (Zeile 4: 0|8, 2|8, 3|2)\n– Einer 2. Zehner 3 + 8 = 11, schreibe 1, merke 1. Hunderter 2 + 8 + 1 = 11, schreibe 1, merke 1. Tausender 0 + 1 = 1. Ergebnis 1112.\nLösungen\n– 4 · 36 = 144, 3 · 42 = 126, 6 · 34 = 204, 4 · 278 = 1112, 6 · 507 = 3042, 7 · 465 = 3255, 23 · 478 = 10 994, 3 · 265 = 795, 7 · 69 = 483\nDifferenzierung\n– Basis: füllt 3, 4 und 6, bekommt 7, 8 und 9 fertig; rechnet die Aufgaben mit einem Stern; Anleitung mit den vier Satzanfängen.\n– Erweitert: füllt alle sechs leeren Streifen; rechnet 23 · 478 aus zwei Zeilen und vergleicht mit dem Normalverfahren, falls schon bekannt, sonst mit dem Malkreuz.\nSicherheit\n– Scheren am Platz lassen, mit geschlossener Spitze weitergeben.\nVorbereiten\n– Die Streifenvorlage und das Blatt „Fertige Streifen“ beide auf A3 vergrößert drucken. Dann schreibt es sich leichter und die Felder sind gleich groß.\nWenn die Zeit knapp wird\n– Alle Paare bekommen 7, 8 und 9 fertig.\n– Die Bewegungspause bleibt kurz, der Tausch der Anleitung findet in der nächsten Stunde statt.",
+  "material": "1 Satz große Tafelstreifen mit Abdeckblättern\nJe Paar: 1 Streifenvorlage (A3), Schere, Briefumschlag; Basis-Paare zusätzlich 1 Blatt „Fertige Streifen“\nJe Kind: Blatt „So rechnet die Malmaschine“, Bleistift, 3 Buntstifte, 1 Lineal, 1 Zettel\nTimer",
+  "notizen": "Plan B\n– Das Ausfüllen dauert länger: Alle Paare bekommen 7, 8 und 9 fertig.\n– Zeit knapp: Der Tausch der Anleitungen findet in der nächsten Stunde statt.\nErwartete Ergebnisse\n– Siehe Karte Lösungen. Jede Ziffer gibt es nur einmal als Streifen, darum haben alle Aufgaben verschiedene Ziffern.\nSicherheit\n– Scheren bleiben am Platz und werden mit geschlossener Spitze weitergegeben.\nOrganisation\n– Umschläge mit Namen beschriften, die Streifen werden weiter gebraucht.",
   "sachanalyse": "Die Neperschen Streifen\n– John Neper (1550 bis 1617) erfand ein Rechenmittel aus Holzstäben, heute nutzt man eine Papierversion [[pkbhsm 1]]\n– Stellenwertweise wird multipliziert und dann stellengerecht schräg addiert [[pkbhsm 1]]\n– Die Papierversion passt zum Malkreuz und ist zugleich ein schriftliches Verfahren [[pkbhsm 1]]\nEinordnung der Rechenwege\n– Schriftliches Rechnen ist Ziffernrechnen nach festen Regeln, halbschriftliches nutzt ganze Zahlen [[pkbhsm 1]]\n– Beim Malkreuz wird jeder Teilsummand mit jedem anderen multipliziert [[pkbhsm 1]]\n– Schriftliche Verfahren sind Konventionen, die Kinder meist nur bei starker Steuerung entdecken [[pkbhsm 1]]\n– Das schriftliche Verfahren soll eine Methode unter mehreren sein, nicht die Krönung [[pkbhsm 2]]\nSchwierigkeiten\n– Überträge werden vergessen oder nicht beim richtigen Stellenwert verrechnet [[pkbmsk8a 156]]\n– Multiplikation mit 0 wird zum Teil wie Multiplikation mit 1 behandelt [[pkbmsk8a 156]]\n– Voraussetzung ist ein sicherer, verständiger Umgang mit dem Malkreuz [[pkbmsk8a 153]]",
   "lernvoraussetzungen": "Die Kinder beherrschen das kleine Einmaleins weitgehend, kennen Stellenwerte und haben Aufgaben mit dem Malkreuz gerechnet. Das schriftliche Normalverfahren muss für diese Stunde nicht sicher sein.",
   "lv": {
@@ -438,7 +478,70 @@
    "Der Schüler kann am Vergleich mit dem Malkreuz nachvollziehbar erklären, warum die Maschine schräg addiert.",
    "Der Schüler kann in einer Anleitung für die Parallelklasse in der richtigen Reihenfolge die Schritte der Malmaschine beschreiben.",
    "Der Schüler kann beim Nachrechnen nach der fremden Anleitung hilfsbereit dem anderen Kind eine unklare Stelle nennen."
-  ]
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Größtes Ergebnis mit drei Streifen",
+   "min": 7,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Aufgaben bearbeiten"
+   ],
+   "tz": [
+    2,
+    3
+   ],
+   "lehrer": "Sagt: „Legt nur die Streifen 3, 4 und 6. Ordnet sie so, dass in Zeile 9 das größte Ergebnis entsteht. Jede Reihenfolge ist erlaubt.“\nFragt: „Warum gehört die 6 nach links?“",
+   "kinder": "Vertauschen die Streifen und lesen ab, zum Beispiel 9 · 463 = 4167, 9 · 634 = 5706, 9 · 643 = 5787.\nBegründen: „Links sind die Hunderter. Dort zählt die größte Ziffer am meisten.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "die ausgeschnittenen Streifen"
+    }
+   ],
+   "kommentar": "Die Streifen werden zum Forschungsgerät: Das Umlegen zeigt, was die Stelle einer Ziffer ausmacht. Lohnt sich, wenn die Anleitungen früh fertig sind."
+  },
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Zehner oben links, Einer unten rechts.\n4 · 278 = 800 + 280 + 32 = 1112\nIn einer Schräge stehen Ziffern mit demselben Stellenwert.\n\nWörter: Zeile, Schräge, Stelle, Übertrag\n\nSatzanfänge für die Anleitung:\nZuerst lege ich …\nDann suche ich …\nDanach addiere ich …\nWenn es 10 oder mehr sind, …"
+   },
+   {
+    "id": "k2",
+    "name": "Lösungen",
+    "art": "text",
+    "text": "4 · 36 = 144, 3 · 42 = 126, 6 · 34 = 204\n4 · 278 = 1112, 6 · 507 = 3042, 7 · 465 = 3255\n23 · 478: 9560 + 1434 = 10 994\n3 · 265 = 795, 7 · 69 = 483\n\nAblesen bei 4 · 278 (Felder 08, 28, 32):\nEiner 2. Zehner 3 + 8 = 11, schreibe 1, merke 1.\nHunderter 2 + 8 + 1 = 11, schreibe 1, merke 1. Tausender 1.\n\nReserve: größtes Ergebnis 9 · 643 = 5787"
+   }
+  ],
+  "vorher": [
+   {
+    "t": "Große Streifen mal, 2, 3, 4, 6, 7, 8, 9 aus Plakatkarton herstellen (Feld 8 mal 8 cm), dazu Abdeckblätter",
+    "tage": 3
+   },
+   {
+    "t": "Streifenvorlage und Blatt „Fertige Streifen“ auf A3 vergrößert kopieren, je Paar eine Vorlage, für Basis-Paare ein fertiges Blatt",
+    "tage": 2
+   },
+   {
+    "t": "Ein Blatt „Fertige Streifen“ für die Tafel vergrößern",
+    "tage": 2
+   }
+  ],
+  "dida": {
+   "exemplar": "Die Streifen stehen für Rechenhilfsmittel, die einen Teil der Arbeit speichern und einen anderen dem Menschen lassen. Gespeichert ist das kleine Einmaleins, zu leisten bleibt das Zusammenzählen nach Stellenwerten. Genau dieser zweite Teil trägt auch das schriftliche Normalverfahren.",
+   "gegenwart": "Viertklässler nutzen Taschenrechner und Tabellen, die Ergebnisse liefern, ohne den Weg zu zeigen. Hier bauen sie das Werkzeug selbst und können hineinsehen. Der Auftrag, es einer Parallelklasse zu erklären, gibt dem Aufschreiben einen wirklichen Empfänger.",
+   "zukunft": "Das stellengerechte Addieren von Teilergebnissen kehrt bei mehrstelligen Faktoren und Kommazahlen wieder. Anleitungen zu schreiben, denen andere folgen können, braucht es später beim Beschreiben von Algorithmen. Wer Feld und Stellenwert verbindet, prüft Rechenwege auch in Klasse 5 auf ihren Grund.",
+   "struktur": "Jedes Feld zerlegt ein Produkt in Zehner und Einer. Die Lage der Streifen nebeneinander gibt jedem Feld einen Stellenwert. Dadurch geraten die Einer eines Feldes und die Zehner des rechten Nachbarn in dieselbe Schräge. Ab zehn geht ein Übertrag nach links.",
+   "zugang": "Das Ergebnis erscheint ohne sichtbares Rechnen, das weckt Zweifel und Neugier. Fragwürdig wird die Schräge, sobald im Malkreuz 280 steht und auf dem Streifen nur 28. Selbst ausgefüllte Felder machen die Maschine durchschaubar.",
+   "reduktion": "Gerechnet wird mit einstelligem Faktor, nur die Dreisternaufgabe nutzt zwei Zeilen. Die Ausgangsstreifen 0, 1, 2 und 5 sind vorgedruckt, weil ihr Ausfüllen nichts Neues bringt. Jede Ziffer gibt es nur einmal, das begrenzt die Zahlen, ändert aber nichts am Prinzip.",
+   "methodik": "Bauen, Benutzen, Begründen folgen nacheinander: Erst wer die Maschine bedient hat, hat Grund zu fragen, warum sie stimmt. Das Malkreuz kommt deshalb nicht am Anfang. Die Anleitung steht nach dem Begründen und wird von einem anderen Kind erprobt, statt nur vorgelesen zu werden.",
+   "diff": "Alle Paare bauen und lesen ab, alle begründen an 4 · 278. Basis hat drei Streifen fertig, deckt Zeilen mit dem Lineal ab und nutzt die Satzanfänge. Erweitert füllt alle leeren Streifen und rechnet mit zwei Zeilen. Die Lehrkraft entscheidet nach den ersten Feldern, wer fertige Streifen bekommt.",
+   "schwierig": "Ein Kind addiert 28 und 32 als ganze Zahlen: die Schräge mit dem Finger nachfahren und nach der Stelle fragen. Der Übertrag geht verloren: von rechts beginnen und ihn mit dem Finger halten. Streifen liegen in falscher Reihenfolge: die große Zahl in der Kopfzeile laut vorlesen lassen."
+  }
  },
  "blaetter": [
   {
@@ -585,7 +688,7 @@
      "anw": "Schreibe eine Anleitung für die Parallelklasse: So bedienst du die Malmaschine.",
      "loesung": "1. Lege neben den Mal-Streifen die Streifen der großen Zahl. 2. Suche die Zeile der kleinen Zahl. 3. Addiere schräg von rechts nach links. 4. Ab 10 wandert ein Übertrag nach links.",
      "niveau": 0,
-     "z": 10,
+     "z": 12,
      "lin": "",
      "typ": "aufgabe"
     },
@@ -593,7 +696,7 @@
      "anw": "Gib deine Anleitung einem anderen Kind. Es rechnet 3 · 265 genau nach deinen Schritten. Ergebnis:",
      "loesung": "795",
      "niveau": 0,
-     "z": 2,
+     "z": 4,
      "lin": "",
      "typ": "aufgabe"
     },
@@ -601,7 +704,7 @@
      "anw": "★★ Wann nimmst du lieber die Streifen, wann das Kopfrechnen? Gib ein Beispiel.",
      "loesung": "Zum Beispiel: 3 · 200 rechne ich im Kopf, 7 · 465 mit den Streifen.",
      "niveau": 0,
-     "z": 3,
+     "z": 5,
      "lin": "",
      "typ": "aufgabe"
     }

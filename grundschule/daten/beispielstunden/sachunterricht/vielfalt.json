@@ -89,17 +89,21 @@
      "Erzählen",
      "Unterrichtsgespräch"
     ],
-    "tz": [],
+    "tz": [
+     2
+    ],
     "lehrer": "Kündigt ein Rätsel an: „Ich kenne ein Kind. Es spielt am liebsten Fußball. Stellt euch das Kind vor.“\nFragt: „Wen seht ihr vor euch?“ und lässt kurz sammeln.\nDreht die große Karte um: Das Kind heißt Mia. Fragt: „Wer hat an ein Mädchen gedacht? Warum habt ihr so gedacht?“\nSchreibt die Forscherfrage an die Tafel: Stimmt das für alle?",
     "kinder": "Stellen sich das Kind vor und beschreiben es, viele werden vermutlich an einen Jungen denken.\nStaunen über die Auflösung und überlegen, woher ihr Bild kam, zum Beispiel „Weil im Fernsehen meistens Männer Fußball spielen“.\nLesen die Forscherfrage.",
     "medien": [
      {
-      "typ": "frei",
-      "name": "große Namenskarte „Mia“ (vergrößert von den Kinderkarten)"
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Große Karte Mia"
      },
      {
-      "typ": "frei",
-      "name": "Tafel mit der Forscherfrage"
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Rätsel und Tafelbild"
      }
     ],
     "kommentar": "Das Rätsel lässt das schnelle Bild im eigenen Kopf erleben, ohne ein Kind der Klasse vorzuführen. Die Frage nach der Herkunft des Bildes legt das Stereotyp offen, statt es zu verbieten [[adaerde18 217]]."
@@ -120,11 +124,17 @@
      2
     ],
     "lehrer": "Hängt drei Sätze an: „Alle Jungen spielen gern Fußball.“ „Alle Mädchen tanzen gern.“ „Alle Kinder mit Brille lesen am liebsten.“\nZeigt am ersten Satz, wie man eine Karte nach links (passt) oder rechts (passt nicht) legt.\nGeht herum und fragt: „Wie viele Kinder müssen anders sein, damit „alle“ nicht mehr stimmt?“",
-    "kinder": "Schneiden die Karten aus oder nehmen die vorbereiteten Karten, lesen sie vor und legen sie zu jedem Satz in zwei Haufen.\nSchreiben die Namen in die Tabelle.\nEntscheiden bei jedem Satz: Stimmt „alle“?",
+    "kinder": "Lesen die Kinderkarten reihum vor und legen sie zu jedem Satz in zwei Haufen: passt, passt nicht. Karten, zu denen der Satz nichts sagt, bleiben daneben.\nSchreiben die Namen in die Tabelle.\nEntscheiden bei jedem Satz: Stimmt „alle“?",
     "medien": [
      {
-      "typ": "blatt",
-      "ref": "b1"
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Kinderkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Die drei Sätze"
      },
      {
       "typ": "blatt",
@@ -140,11 +150,21 @@
     "auftrag": [
      "10 Minuten",
      "Legt zu jedem Satz die Karten in zwei Haufen und schreibt die Namen auf.",
-     "In der Tischgruppe, abwechselnd liest jedes Kind eine Karte vor.",
+     "In der Tischgruppe, abwechselnd liest jedes Kind eine Karte vor",
      "Kinderkarten, Beispiel am ersten Satz",
      "Fertig, wenn bei jedem Satz „ja“ oder „nein“ steht.",
      "Vergleicht mit einer Nachbargruppe.",
      "Blatt „Stimmt das wirklich?“ mit Kinderkarten"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Prüft den Satz über die Jungen mit den Karten Ben, Jonas, Paul und Emil und begründet mit „Das stimmt nicht, denn …“."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Prüft alle drei Sätze mit allen Karten und überlegt beim Brillen-Satz, welche Karten überhaupt zählen."
+     }
     ]
    },
    {
@@ -171,8 +191,9 @@
       "name": "Handpuppe"
      },
      {
-      "typ": "frei",
-      "name": "Satzkarten „Das weißt du doch gar nicht.“ und „Frag doch erst.“"
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Satzkarten"
      },
      {
       "typ": "blatt",
@@ -188,6 +209,16 @@
      "Fertig, wenn jedes Kind einmal geantwortet und eine Sternaufgabe gelöst hat.",
      "Zwei Paare spielen vor, die Klasse sagt, was freundlich war.",
      "Rollenspiel, danach eine Aufgabe mit Sternen"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Übt die Antwort mit einer Satzkarte und löst die Aufgabe mit einem Stern."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Erfindet eine Antwort, die zum Mitmachen einlädt, und löst die Aufgabe mit drei Sternen."
+     }
     ]
    },
    {
@@ -209,15 +240,16 @@
     "kinder": "Antworten in einem Satz, zum Beispiel „Ich frage das Kind.“\nSchätzen sich ein und nennen einen Satz, den sie prüfen wollen, wenn sie möchten.",
     "medien": [
      {
-      "typ": "frei",
-      "name": "große Namenskarte „Mia“"
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Große Karte Mia"
      }
     ],
     "kommentar": "Der Rückgriff auf das Rätsel schließt den Bogen. Die freiwillige letzte Frage überträgt die Einsicht auf den Alltag, ohne Kinder zu Persönlichem zu drängen."
    }
   ],
-  "material": "Für jede Tischgruppe: ausgeschnittene Kinderkarten und das Blatt „Stimmt das wirklich?“ für jedes Kind\nFür die Lehrkraft: große Namenskarte „Mia“, Handpuppe, Satzkarten, drei Sätze auf Streifen, Timer\nVorher: Karten auf festes Papier drucken und prüfen, ob ein Name in der Klasse vorkommt, dann den Namen ändern.",
-  "notizen": "Didaktischer Schwerpunkt\n– Eine einzige Einsicht: Ein „Alle“-Satz über eine Gruppe stimmt nicht, wenn auch nur ein Kind anders ist. Was jemand mag oder kann, erfährt man durch Fragen.\n– Die Kinderkarten sind erfunden. Kein Kind der Klasse wird nach seiner Gruppe befragt, Beiträge über eigene Erlebnisse sind freiwillig.\n\nDifferenzierung\n– Basis: ein Satz mit vier Jungen-Karten (Ben, Jonas, Paul, Emil), Satzanfang „Das stimmt nicht, denn …“, Satzkarten im Rollenspiel.\n– Erweitert: alle drei Sätze, eigener „Alle“-Satz mit Prüfweg, eigene Antwort mit Einladung zum Mitmachen.\n– Sprache: Die Wörter alle, manche, niemand, Vorurteil hängen mit Beispiel an der Tafel.\n\nWenn die Zeit knapp wird\n– Die Gruppen prüfen nur die ersten beiden Sätze, der Brillen-Satz wird gemeinsam geprüft.",
+  "material": "6 Umschläge für die Kinderkarten, 1 Handpuppe, Timer, Magnete",
+  "notizen": "Plan B\n– Zeit knapp: die Gruppen prüfen die ersten zwei Sätze, der Brillen-Satz wird gemeinsam geprüft.\n– Keine Handpuppe: die Lehrkraft spricht den Satz zu einer erfundenen „Lea“ auf einem leeren Stuhl.\nErwartete Ergebnisse\n– „Alle“ stimmt bei keinem der drei Sätze. Lösung beim Tafelbild.\nOrganisation\n– Gesprächsregel vorab: Wir reden über Sätze, nicht über Kinder unserer Klasse.\n– Eigene Erlebnisse sind freiwillig.",
   "sachanalyse": "Vorurteile und Stereotype\n– Vorurteile sind vorschnelle, feste Urteile über Menschen ohne Prüfung, nur weil sie zu einer Gruppe gehören [[hlvor]]\n– Kinder lernen, Vorurteile in Medien und im Alltag zu erkennen [[lpsth26 33]]\n– Dazu gehört, eigene Vorurteile und feste Wahrnehmungsmuster zu prüfen [[lpslsa26 28]]\n– Stereotype ordnen viele Eindrücke und sind nicht einfach falsch, problematisch werden sie, wenn sie zu Vorurteilen erstarren [[adaerde18 217]]\n– Empfohlen wird, sie offenzulegen: Woher kommt das Bild, wer zeigt es so, was fehlt [[adaerde18 217]]\n\nVerschieden und gleichberechtigt\n– Menschen unterscheiden sich zum Beispiel in Aussehen, Sprache, Herkunft, Religion, Familie, Fähigkeiten und Interessen [[lpslsa26 28]]\n– Vor dem Gesetz sind alle Menschen gleich [[gg3]]\n– Niemand darf wegen seiner Behinderung benachteiligt werden [[gg3]]\n\nWenn aus Urteilen Ausgrenzung wird\n– Bei Mobbing wird jemand über längere Zeit schikaniert, ausgegrenzt oder verletzt [[hlmob]]\n– Kinder erproben, wie man Ausgrenzung vorbeugt und eingreift [[lpslsa26 28]]",
   "lernvoraussetzungen": "Die Kinder kennen aus dem Alltag Sätze wie „Jungen machen das so“. Sie können kurze Sätze lesen, Karten sortieren und in einer Gruppe abwechselnd vorlesen. Über Ausgrenzung wurde nicht unbedingt schon gesprochen, die Stunde braucht deshalb eine wertschätzende Gesprächsregel.",
   "lv": {
@@ -286,36 +318,184 @@
    "Der Schüler kann anhand der Kinderkarten sorgfältig Beispiele und Gegenbeispiele zu einem „Alle“-Satz zuordnen.",
    "Der Schüler kann mit Hilfe eines Gegenbeispiels nachvollziehbar begründen, warum ein „Alle“-Satz über eine Gruppe nicht stimmt.",
    "Der Schüler kann in einer Spielsituation respektvoll eine Antwort auf einen Satz, der ein Kind ausschließt, formulieren."
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Kinderkarten (erfunden)",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Mia: Mädchen. Spielt am liebsten Fußball. Tanzt nicht gern. Trägt eine Brille.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Ben: Junge. Spielt gern Fußball. Backt gern Kuchen.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Lea: Mädchen. Tanzt gern. Repariert gern Fahrräder.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Jonas: Junge. Tanzt gern. Mag Fußball nicht.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Ayla: Mädchen. Liest am liebsten. Tanzt nicht gern. Trägt eine Brille.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Paul: Junge. Spielt gern Fußball. Spricht zu Hause auch Polnisch.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Nele: Mädchen. Tanzt gern. Schwimmt im Verein.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Emil: Junge. Klettert am liebsten. Mag Fußball nicht. Trägt eine Brille.",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Große Karte Mia",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Mia",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Die drei Sätze",
+    "art": "karten",
+    "gr": "streifen",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Alle Jungen spielen gern Fußball.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Alle Mädchen tanzen gern.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Alle Kinder mit Brille lesen am liebsten.",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Satzkarten zum Antworten",
+    "art": "karten",
+    "gr": "streifen",
+    "stufe": "basis",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Das weißt du doch gar nicht.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Frag doch erst.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Das stimmt nicht, denn …",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k5",
+    "name": "Rätsel, Tafelbild und Lösung",
+    "art": "text",
+    "text": "Rätsel: „Ich kenne ein Kind. Es spielt am liebsten Fußball. Stellt euch das Kind vor.“\nAuf die Rückseite der großen Karte: Mia.\n\nTafel: Stimmt das für alle?\nalle    manche    niemand\nEin Kind, das anders ist, reicht. Dann stimmt „alle“ nicht.\nWas jemand mag, erfährst du durch Fragen.\n\nLösung (passt | passt nicht)\nSatz 1: Ben, Paul | Jonas, Emil\nSatz 2: Lea, Nele | Mia, Ayla\nSatz 3: Ayla | Mia, Emil"
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Reichen zwei Beispiele?",
+   "min": 6,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Think-Pair-Share"
+   ],
+   "tz": [
+    2
+   ],
+   "lehrer": "Legt nur die Karten Ben und Paul hin und sagt: „Beide Jungen spielen gern Fußball. Also spielen alle Jungen gern Fußball. Richtig?“\nFragt weiter: „Wie viele passende Karten bräuchtest du, um sicher zu sein?“",
+   "kinder": "Überlegen zu zweit und widersprechen: „Vielleicht kommt ein Junge, der es nicht mag.“\nSagen zum Beispiel: „Man müsste alle fragen. Aber ein anderes Kind reicht, dann stimmt es nicht.“",
+   "medien": [
+    {
+     "typ": "karten",
+     "ref": "k1",
+     "name": "Kinderkarten Ben und Paul"
+    }
+   ],
+   "kommentar": "Die Kinder erfahren den Unterschied zwischen Bestätigen und Widerlegen: Viele passende Fälle beweisen „alle“ nicht, ein einziger unpassender widerlegt es. Lohnt sich, wenn die Sternaufgaben gelöst sind."
+  },
+  "dida": {
+   "exemplar": "Die drei Sätze über Jungen, Mädchen und Brillenkinder stehen für jede Behauptung, die aus einer Gruppe auf alle Menschen darin schließt. Das Prüfverfahren mit dem Gegenbeispiel lässt sich auf Sätze über Herkunft, Religion oder Alter übertragen.",
+   "gegenwart": "Viertklässler hören und sagen solche Sätze auf dem Pausenhof, beim Wählen von Mannschaften und bei Geburtstagsgeschenken. Werbung und Spielzeugregale zeigen ihnen fertige Bilder, was Jungen und Mädchen angeblich mögen.",
+   "zukunft": "Später geht es um Vorurteile in Medien, um Migration und um das Zusammenleben. Wer „alle“ von „manche“ trennt und nach Gegenbeispielen sucht, kann dort Behauptungen prüfen, statt sie nur abzulehnen.",
+   "struktur": "Ein Satz mit „alle“ verlangt, dass er auf jeden Einzelnen zutrifft. Passende Beispiele machen ihn glaubhaft, beweisen ihn aber nicht. Ein Gegenbeispiel genügt zum Widerlegen. Vorurteile übergehen genau diesen Unterschied.",
+   "zugang": "Das Rätsel lässt jedes Kind ein Bild im eigenen Kopf erzeugen, das die Auflösung stört. So wird erfahrbar, dass man ergänzt, was niemand gesagt hat. Die Frage, ob das für alle stimmt, entsteht aus diesem Stutzen.",
+   "bildung": "Die Kinder erfahren, dass Zugehörigkeit zu einer Gruppe wenig darüber sagt, was ein Mensch mag oder kann. Sie erleben, dass auch ihr eigenes erstes Bild daneben liegen kann und dass sie jemanden schützen können, indem sie nachfragen.",
+   "reduktion": "Geprüft werden Vorlieben erfundener Kinder, nicht Herkunft oder Religion, damit niemand in der Klasse Beispiel wird. Das Wort Stereotyp bleibt weg. Dass es Häufigkeiten geben kann, wird mit „manche“ zugelassen, nur „alle“ wird bestritten.",
+   "lernaufgabe": "„Prüft mit den Kinderkarten: Stimmt „alle“ wirklich?“ Die Kinder müssen Belege sortieren und aus ihnen urteilen. Ein einzelner Haufen „passt nicht“ zwingt, den Satz zu verändern, und führt zur Frage, wie man eigene Sätze prüfen könnte.",
+   "methodik": "Sortiert wird mit Karten statt diskutiert, so liegt das Gegenbeispiel sichtbar auf dem Tisch und lässt sich nicht wegreden. Erfundene Kinder ersetzen eine Umfrage in der Klasse, die Einzelne festlegen würde. Die Puppe kommt erst nach der Prüfung, damit die Antwort auf einem Grund steht.",
+   "diff": "Alle legen Karten, urteilen und üben eine Antwort. Basis prüft einen Satz mit vier Karten und nutzt Satzkarten. Erweitert prüft alle drei Sätze und erfindet einen eigenen mit Prüfweg. Die Lehrkraft entscheidet nach dem ersten Satz: Wer das Gegenbeispiel selbst nennt, arbeitet allein weiter.",
+   "schwierig": "„Aber die meisten Jungen mögen Fußball“: zustimmen, dass es viele sein können, und auf das Wort „alle“ zeigen. Kinder ordnen beim Brillen-Satz Karten ohne Brille ein: fragen, über wen der Satz spricht. Ein Kind der Klasse wird als Beispiel genannt: sofort zu den Karten zurückführen.",
+   "momente": "Beim Rätsel zeigt sich, ob ein Kind sein Bild begründet. Beim Sortieren ist zu sehen, ob es nur passende Karten sammelt oder gezielt nach unpassenden sucht. In der Puppenszene zeigt die Antwort, ob sie den Grund nennt oder nur zurückschimpft."
+  },
+  "vorher": [
+   {
+    "t": "Prüfen, ob ein Name der Kinderkarten in der Klasse vorkommt, dann ändern",
+    "tage": 5
+   },
+   {
+    "t": "Kinderkarten 6-mal drucken (festes Papier), schneiden und je Gruppe in einen Umschlag legen",
+    "tage": 2
+   },
+   {
+    "t": "Große Karte, Satzstreifen und Blatt für 24 Kinder drucken, Handpuppe bereitlegen",
+    "tage": 1
+   }
   ]
  },
  "blaetter": [
-  {
-   "id": "b1",
-   "name": "Kinderkarten",
-   "s": {
-    "kopf": {
-     "name": false,
-     "datum": false,
-     "klasse": false,
-     "nr": false
-    },
-    "titel": "Kinderkarten",
-    "groesse": 17,
-    "klasse": "4",
-    "lin": "4"
-   },
-   "bs": [
-    {
-     "karten": "Mia | Mädchen. Spielt am liebsten Fußball. Tanzt nicht gern. Trägt eine Brille.\nBen | Junge. Spielt gern Fußball. Backt gern Kuchen.\nLea | Mädchen. Tanzt gern. Repariert gern Fahrräder.\nJonas | Junge. Tanzt gern. Mag Fußball nicht.\nAyla | Mädchen. Liest am liebsten. Tanzt nicht gern. Trägt eine Brille.\nPaul | Junge. Spielt gern Fußball. Spricht zu Hause auch Polnisch.\nNele | Mädchen. Tanzt gern. Schwimmt im Verein.\nEmil | Junge. Klettert am liebsten. Mag Fußball nicht. Trägt eine Brille.",
-     "inhalt": "worterkl",
-     "proSeite": "8",
-     "artikel": false,
-     "schnitt": true,
-     "quelle": false,
-     "typ": "begriffskarten"
-    }
-   ]
-  },
   {
    "id": "b2",
    "name": "Stimmt das wirklich?",
@@ -328,7 +508,7 @@
    "bs": [
     {
      "anw": "Prüfe jeden Satz mit den Kinderkarten. Schreibe die Namen auf.",
-     "loesung": "Siehe Tabelle. „Alle“ stimmt nie.",
+     "loesung": "Siehe Tabelle. „Alle“ stimmt bei keinem der drei Sätze.",
      "niveau": 0,
      "z": 0,
      "lin": "",

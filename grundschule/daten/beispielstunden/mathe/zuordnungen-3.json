@@ -130,7 +130,7 @@
     "tz": [
      1
     ],
-    "lehrer": "Erzählt die Geschichte mit dem Bild eines Huhns.\nFragt: „1 Huhn. Wie viele Stiefel braucht es?“ Lässt zwei Kinder Stiefel-Plättchen dazulegen.\nStellt ein zweites Huhn dazu: „Und jetzt?“ Danach ein drittes.\nZeigt ein Schaf: „Und bei einem Schaf? Zeig mit den Fingern.“",
+    "lehrer": "Erzählt die Geschichte mit dem Bild eines Huhns.\nFragt: „1 Huhn. Wie viele Stiefel braucht es?“ Lässt zwei Kinder Stiefel-Plättchen dazulegen.\nStellt ein zweites Huhn dazu: „Und jetzt?“ Danach ein drittes.\nZeigt ein Schaf: „Und bei einem Schaf? Zeig mit den Fingern.“\nNennt das Ziel: „Heute finden wir heraus, wie viele Beine dazukommen, wenn noch ein Tier kommt.“",
     "kinder": "Hören zu und sehen das Huhn.\nLegen 2 Plättchen zum Huhn: „2 Stiefel.“\nZählen: „4“, dann „6“.\nZeigen 4 Finger.",
     "medien": [
      {
@@ -227,6 +227,11 @@
      {
       "typ": "frei",
       "name": "Klebepunkte 8 mm, Bleistifte"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Lösungen"
      }
     ],
     "kommentar": "Jede Zeile baut auf der vorigen auf. Die Kreise in zwei Zehnerreihen helfen beim Zählen der wachsenden Menge.",
@@ -304,8 +309,8 @@
     "kommentar": "Die Kinder sagen die Änderung voraus, statt alles neu zu zählen. Das ist der erste Schritt zur Zuordnung."
    }
   ],
-  "material": "Knete für 12 Paare, etwa 180 Halmstücke von 3 cm (Trinkhalme zerschnitten)\nKlebepunkte 8 mm: etwa 450, 12 Bleistifte\n8 große Plättchen, 1 Kartonstreifen als Zaun, 4 Knethühner zum Vorzeigen",
-  "notizen": "Didaktischer Schwerpunkt\n– Kern: Zu jedem Tier gehören gleich viele Beine, also wächst die Anzahl der Beine gleichmäßig.\n– Zahlen bleiben bis 20. Keine Malaufgaben, keine Pfeilschreibweise.\n– Die Tabelle wird gebaut, geklebt und erst danach besprochen.\nDifferenzierung\n– Basis: Hühner, fünf Zeilen, Beine einzeln zählen.\n– Erweitert: Schafe mit 4 Beinen, graue Zeile ohne Bauen vorhersagen.\n– Alle beschreiben am Ende, was dazukommt.\nSicherheit\n– Keine spitzen Stäbchen, nur Halmstücke. Knete nicht in den Mund, Hände danach waschen.\nWenn die Zeit knapp wird\n– Nur vier Hühnerzeilen und drei Schafzeilen kleben.\nFür frühe Kinder\n– Das 8-Beine-Rätsel schon am Platz mit den Knettieren auf zwei Arten legen.",
+  "material": "Knete für 12 Paare, etwa 180 Halmstücke von 3 cm\nKlebepunkte 8 mm: etwa 450, 12 Bleistifte\n8 große Plättchen, 1 Kartonstreifen als Zaun, 4 Knethühner, 3 Kieselsteine\nJe 6 Blätter „Hühner und Beine“ und „Schafe und Beine“",
+  "notizen": "Plan B\n– Ohne Knete werden die Tiere aus Papierkreisen und Halmstücken gelegt.\n– Wird die Zeit knapp, nur vier Hühnerzeilen und drei Schafzeilen kleben.\nErwartet\n– „Immer 2 dazu“ finden die meisten. Beim Rätsel nennen viele zuerst 4 Hühner.\nSicherheit\n– Keine spitzen Stäbchen, nur Halmstücke. Knete nicht in den Mund, Hände danach waschen.\nOrganisation\n– Schnelle Kinder legen das 8-Beine-Rätsel schon am Platz auf zwei Arten.",
   "sachanalyse": "Je mehr, desto mehr\n– Ein typisches Beispiel für eine gleichmäßige Zuordnung ist Menge und Preis [[flpmlsa]]\n– Kinder lesen solche Zusammenhänge an Tabellen ab und beschreiben sie mit „je mehr, desto mehr“ [[flpmlsa]]\n– Wer Zusammenhänge untersucht, muss genau beachten, welche Größen aufeinander bezogen sind [[pkdfrisach 1]]\nDarstellen und wechseln\n– Handlungen mit Material, Bilder, Sprache und Mathesprache sollen immer wieder wechselseitig vernetzt werden [[pkarsv 20]]\n– Auch von einem Material zum anderen wird übersetzt, etwa von Plättchen zu Kastanien [[pkazwf pkazwf:1]]\nZählen\n– Beim Zählen gehört zu jedem Ding genau ein Zahlwort, und das letzte nennt die Anzahl [[pkazlh 1]]\n– Das Zählen in Zweierschritten ist eine wichtige Fertigkeit [[pkazlh 1]]",
   "lernvoraussetzungen": "Die Kinder zählen sicher bis 20, schreiben die Ziffern und können Knete formen. Lesen ist nicht nötig.",
   "lv": {
@@ -438,7 +443,43 @@
     "art": "text",
     "text": "Hühner: 1 Huhn 2 Beine, 2 4, 3 6, 4 8, 5 10, 6 12.\nSchafe: 1 Schaf 4 Beine, 2 8, 3 12, 4 16, 5 20.\n8 Beine: 4 Hühner oder 2 Schafe oder 2 Hühner und 1 Schaf."
    }
-  ]
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Jetzt kommen Käfer",
+   "min": 5,
+   "soz": [
+    "kl"
+   ],
+   "ort": "Sitzkreis",
+   "methoden": [
+    "Vormachen",
+    "Unterrichtsgespräch"
+   ],
+   "tz": [
+    1,
+    3
+   ],
+   "lehrer": "Legt einen Kieselstein als Käfer in die Mitte: „Ein Käfer hat 6 Beine.“ Legt 6 Halmstücke an.\nStellt einen zweiten dazu: „Wie viele Beine kommen dazu? Zeig mit den Fingern, bevor wir legen.“\nMacht bis zum dritten Käfer weiter.",
+   "kinder": "Zeigen 6 Finger und legen mit.\nSagen: „6, dann 12, dann 18. Immer 6 dazu.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "3 Kieselsteine, 18 Halmstücke"
+    }
+   ],
+   "kommentar": "Die Kinder sagen den Schritt für ein neues Tier voraus, das sie noch nicht gebaut haben. Sinnvoll, wenn das Rätsel schnell gelöst ist. Das Stundenziel braucht die Käfer nicht."
+  },
+  "dida": {
+   "exemplar": "Huhn und Bein stehen für jede Zuordnung, bei der zu jedem Ding gleich viele andere gehören, etwa Räder zu Fahrrädern oder Schuhe zu Kindern. Mit zwei und vier Beinen erleben die Kinder zwei verschiedene gleichmäßige Schritte.",
+   "gegenwart": "Die Kinder decken den Tisch mit einem Teller für jeden, ziehen zwei Handschuhe an und zählen Räder an Fahrzeugen. Dass dabei die eine Anzahl von der anderen abhängt, sprechen sie selten aus.",
+   "zukunft": "Aus dem „immer 2 dazu“ wird in Klasse 2 die Malaufgabe und später die Preistabelle. Wer heute eine Zeile aus der vorigen bildet, kann dann Werte vorhersagen.",
+   "struktur": "Es gibt zwei Anzahlen, die der Tiere und die der Beine. Zu jedem Tier gehört dieselbe Beinzahl, deshalb wächst die zweite in gleichen Schritten. Umgekehrt kann man zu einer Beinzahl auf die Tiere schließen, bei gemischten Tieren auf mehrere Arten.",
+   "zugang": "Die Gummistiefel geben dem Zählen einen Anlass, und beim Bauen setzt jedes Kind jedes Bein selbst. Die Frage nach den 8 Beinen hinter dem Zaun lädt zum Raten ein und lässt sich mit den Tieren prüfen.",
+   "reduktion": "Es geht nur um ganze Tiere und höchstens 20 Beine. Malzeichen, Pfeile und das Wort Zuordnung bleiben weg. Dass es auch ungleichmäßige Zusammenhänge gibt, wird in Klasse 1 nicht thematisiert.",
+   "methodik": "Vom gemeinsamen Legen geht es zum Bauen und erst dann zum Kleben, damit jeder Punkt für ein gebautes Bein steht. Die halbe Klasse arbeitet mit Hühnern, die andere mit Schafen, damit beim Vergleich zwei Reihen vorliegen. Geklebt statt geschrieben wird, weil die wachsende Menge so ohne Zahlschrift sichtbar ist.",
+   "diff": "Alle bauen, kleben und sagen, was dazukommt. Basis sind die Hühnerpaare mit Schritten zu 2, Erweitert die Schafpaare mit Schritten zu 4 und einer Zeile zum Vorhersagen. Wer beim Stecken die Beine nicht sicher mitzählt, bekommt die Hühner.",
+   "schwierig": "Kinder kleben in jeder Zeile nur die Beine des neuen Tieres: Alle Tiere der Zeile werden hingestellt und ihre Beine angetippt. Sie verlieren beim Zählen den Faden: Nach fünf Punkten beginnt die zweite Kreisreihe als Halt. Beim Rätsel wird eine zweite Lösung abgelehnt: Beide Lösungen werden nebeneinander aufgebaut und gezählt."
+  }
  },
  "blaetter": [
   {

@@ -109,7 +109,9 @@
      "Stummer Impuls",
      "Brainstorming"
     ],
-    "tz": [],
+    "tz": [
+     3
+    ],
     "lehrer": "Legt das große Kalenderblatt „3. Oktober“ mit roter Zahl in die Mitte und wartet.\nFragt: „Warum ist die Zahl rot?“ und „Welche anderen freien Tage kennt ihr? Was feiert man da?“\nSagt: „Am 3. Oktober hat ein ganzes Land Geburtstag, so ähnlich. Heute findet ihr heraus, warum.“",
     "kinder": "Vermuten: „Da ist frei“, „Ein Feiertag“.\nNennen zum Beispiel Weihnachten, Ostern, Neujahr, Zuckerfest und sagen kurz, was man da macht.\nRaten, was am 3. Oktober gefeiert wird.",
     "medien": [
@@ -136,8 +138,8 @@
     "tz": [
      1
     ],
-    "lehrer": "Kündigt an: „Wir spielen kurz eine Regel, die es wirklich einmal gab. Wer nicht mitmachen mag, ist Beobachter. Wer Stopp sagt, ist sofort frei.“\nKlebt ein breites Kreppband durch den Raum. Zwei befreundete Kinder wählen freiwillig je eine Seite.\nSagt: „Niemand darf über das Band. Ihr dürft winken, aber nicht besuchen.“ Lässt 2 Minuten spielen: auf jeder Seite einen Turm bauen, den die andere Seite nicht anfassen darf.\nRuft alle an ihren Platz neben das Band: „Wie war das? Was hättet ihr gern gemacht?“",
-    "kinder": "Stellen sich auf eine Seite.\nWinken, rufen leise, bauen aus Bausteinen einen Turm.\nSagen zum Beispiel: „Blöd, ich wollte zu Ben“, „Mir war das egal, weil es nur ein Spiel war.“",
+    "lehrer": "Kündigt an: „Wir spielen kurz eine Regel, die es wirklich einmal gab. Wer nicht mitmachen mag, schaut zu. Wer Stopp sagt, ist sofort frei.“\nKlebt ein breites Kreppband durch den Raum. Jedes Kind sucht sich ein Partnerkind, eines geht auf die linke, eines auf die rechte Seite.\nSagt: „Niemand darf über das Band. Ihr dürft winken, aber nicht besuchen.“ Beide Seiten bauen zwei Minuten lang an einem Turm und wollen ihn dem Partner zeigen.\nFragt am Band: „Wie war das? Was hättet ihr gern gemacht?“",
+    "kinder": "Stellen sich zu zweit auf, dann geht je ein Kind auf eine Seite.\nBauen mit den Kindern ihrer Seite einen Turm, winken und rufen leise hinüber.\nSagen zum Beispiel: „Blöd, ich wollte zu Ben“ oder „Mir war das egal, weil es nur ein Spiel war.“",
     "medien": [
      {
       "typ": "frei",
@@ -148,7 +150,7 @@
     "auftrag": [
      "2 Minuten Spiel",
      "Baut auf eurer Seite einen Turm. Über das Band darf niemand.",
-     "Zu zweit auf jeder Seite",
+     "Alle Kinder einer Seite zusammen",
      "Die Stopp-Regel: Wer Stopp sagt, ist frei",
      "Fertig, wenn die Lehrkraft klingelt.",
      "Gespräch am Band",
@@ -157,11 +159,11 @@
     "teile": [
      {
       "n": "Basis",
-      "t": "Spielen mit und sagen danach ein Gefühlswort."
+      "t": "Spielt mit und sagt danach ein Gefühlswort."
      },
      {
       "n": "Erweitert",
-      "t": "Spielen als Beobachter mit: Sie merken sich, was die beiden Seiten nicht konnten, und berichten."
+      "t": "Schaut als Beobachter zu, merkt sich, was die beiden Seiten nicht konnten, und berichtet."
      }
     ]
    },
@@ -179,7 +181,7 @@
     "tz": [
      2
     ],
-    "lehrer": "Erzählt die Geschichte vom Erzählzettel und hängt dabei nacheinander die drei großen Bilder an die Tafel.\nFragt nach dem zweiten Bild: „Was haben die Menschen getan, als die Mauer offen war?“\nNimmt am Ende mit zwei Kindern gemeinsam das Band weg: „So war es am 3. Oktober 1990: wieder ein Land.“\nZeigt die Flagge Schwarz-Rot-Gold und spielt kurz die Melodie der Nationalhymne ohne Gesang. Niemand muss aufstehen oder singen.",
+    "lehrer": "Erzählt die Geschichte vom Erzählzettel langsam und hängt dabei nacheinander die drei großen Bilder an die Tafel.\nFragt nach dem zweiten Bild: „Was haben die Menschen getan, als die Mauer offen war?“\nNimmt am Ende mit zwei Kindern gemeinsam das Band weg: „So war es am 3. Oktober 1990: wieder ein Land.“\nZeigt die Flagge Schwarz-Rot-Gold und spielt kurz die Melodie der Nationalhymne ohne Gesang. Niemand muss aufstehen oder singen.",
     "kinder": "Hören zu und vergleichen mit dem Bandspiel: „Wie bei uns mit dem Band.“\nVermuten: „Die haben sich umarmt“, „Die haben gefeiert.“\nHelfen, das Band zu entfernen, und umarmen sich freiwillig oder winken.\nNennen die Farben der Flagge und hören die Melodie.",
     "medien": [
      {
@@ -275,8 +277,8 @@
    }
   ],
   "sachanalyse": "Von der Teilung zur Einheit\n– Nach dem Krieg teilten 1945 die Siegermächte das Land in vier Besatzungszonen, aus denen 1949 zwei deutsche Staaten hervorgingen [[bpbtd]]\n– Die Bundesrepublik hatte Bonn als Hauptstadt, die DDR in der sowjetisch verwalteten Zone Ost-Berlin [[bpbtd]]\n– 1961 entstand die Berliner Mauer, sie fiel im November 1989 [[bpbtd]]\n– Die Wiedervereinigung gilt seit dem 3. Oktober 1990 [[bpbtd]]\n– In der DDR, die von 1949 bis 1990 bestand, gab es keine freien Wahlen, sie war eine Diktatur [[hlddr]]\nWie das Land feiert\n– Der 3. Oktober heißt Tag der Deutschen Einheit und ist Nationalfeiertag, der Einigungsvertrag macht ihn zum gesetzlichen Feiertag [[einigv2]]\n– Zur Bundesflagge gehören die Farben Schwarz, Rot und Gold [[gg22]]\n– Als Nationalhymne wird die dritte Strophe des „Lieds der Deutschen“ gesungen, mit der Melodie von Joseph Haydn [[bregh]]",
-  "material": "Breites Kreppband (etwa 6 m), zwei Kisten Bausteine, eine Klingel\nDeutschlandflagge oder ein Bild davon, Abspielgerät mit einer Aufnahme der Nationalhymne ohne Gesang\nJe Kind: Blatt „3. Oktober“, Stifte in Schwarz, Rot und Gelb",
-  "notizen": "Didaktischer Schwerpunkt\n– Kern: Deutschland war zwei Staaten, die Menschen wurden getrennt, seit dem 3. Oktober 1990 ist es wieder ein Land.\n– Keine Ursachen des Krieges und keine Staatsformen. „Diktatur“ ist nur Wissen für die Lehrkraft.\n– Das Spiel ist kein Nachspielen der Mauer. Es zeigt nur, dass man nicht hinüber darf. Gefahr, Gewalt und Flucht kommen nicht vor.\n– Fragt ein Kind, ob Menschen an der Mauer gestorben sind: ehrlich und kurz mit „Ja, das ist passiert“ antworten und später Zeit anbieten.\nDifferenzierung\n– Basis: Beobachten oder Mitspielen, Satz ergänzen, Erzählbilder zum Legen als Hilfe.\n– Erweitert: Beobachterauftrag im Spiel, eigener Satz mit Vorher und Nachher.\n– Alle ordnen die Bilder und malen die Fahne.\nWenn die Zeit knapp wird\n– Die Fahne als Hausaufgabe ausmalen, die Hymne weglassen.",
+  "material": "Breites Kreppband (etwa 6 m), zwei Kisten Bausteine, eine Klingel\nDeutschlandflagge oder ein Bild davon, Abspielgerät mit der Nationalhymne ohne Gesang\nJe Kind: Stifte in Schwarz, Rot und Gelb",
+  "notizen": "Plan B\n– Zeit knapp: Fahne als Hausaufgabe, Hymne weglassen.\n– Das Spiel wird unruhig: früher abbrechen und gleich am Band sprechen.\nErwartete Ergebnisse\n– Reihenfolge der Bilder auf dem Blatt: 3, 1, 2.\n– Damals: zwei Staaten, Mauer in Berlin. Heute: ein Land, Freunde dürfen sich besuchen.\nSicherheit\n– Über das Band wird nicht gesprungen oder gestoßen. Stopp gilt sofort.\nOrganisation\n– Das Spiel zeigt nur, dass man nicht hinüber darf. Gefahr und Flucht werden nicht gespielt.\n– Fragt ein Kind, ob an der Mauer Menschen gestorben sind: kurz und ehrlich mit „Ja, das ist passiert“ antworten und später Zeit anbieten.",
   "lernvoraussetzungen": "Die Kinder kennen Feiertage aus dem eigenen Leben und können einfache Sätze schreiben. Vom geteilten Deutschland wissen viele nichts oder nur einzelne Erzählungen.",
   "lv": {
    "vw": [
@@ -337,11 +339,11 @@
     "tage": 3
    },
    {
-    "t": "Überlegen, ob Kinder eigene Erfahrungen mit Flucht oder Grenzen haben, und ihnen die Beobachterrolle anbieten",
+    "t": "Überlegen, welche Kinder eigene Erfahrungen mit Flucht oder Grenzen haben, und ihnen die Beobachterrolle anbieten",
     "tage": 2
    },
    {
-    "t": "Große Erzählbilder und Kalenderblatt drucken, Blatt für 24 Kinder kopieren",
+    "t": "Erzählbilder, Kalenderblatt und Satzkarten drucken, Blatt für 24 Kinder kopieren",
     "tage": 1
    },
    {
@@ -394,7 +396,37 @@
     "id": "k3",
     "name": "Erzählzettel",
     "art": "text",
-    "text": "Bild 1:\n„Vor langer Zeit war ein großer Krieg. Danach bestimmten andere Länder über Deutschland. Bald gab es zwei deutsche Staaten. Im Westen die Bundesrepublik, im Osten die DDR. Thüringen gehörte zur DDR.\nIn der Stadt Berlin wurde eine Mauer gebaut. Die Menschen aus der DDR durften nicht einfach in den Westen reisen. Familien und Freunde konnten sich nur schwer oder gar nicht sehen.“\n\nBild 2:\n„Viele Menschen in der DDR wollten das nicht mehr. Sie gingen gemeinsam auf die Straße, ohne Gewalt. Im November 1989 ging die Mauer auf. Fremde Menschen lagen sich in den Armen.“\n\nBild 3:\n„Am 3. Oktober 1990 wurden aus zwei Staaten wieder ein Land. Darum ist der 3. Oktober ein Feiertag. Er heißt Tag der Deutschen Einheit.“\n\nWörter für die Tafel: Grenze, Mauer, zwei Staaten, ein Land, Fest"
+    "text": "Bild 1:\n„Vor langer Zeit war ein großer Krieg. Danach bestimmten andere Länder über Deutschland. Bald gab es zwei deutsche Staaten. Im Westen die Bundesrepublik, im Osten die DDR. Auch das Gebiet von Thüringen gehörte zur DDR.\nIn der Stadt Berlin wurde eine Mauer gebaut. Die Menschen aus der DDR durften nicht einfach in den Westen reisen. Familien und Freunde konnten sich nur schwer oder gar nicht sehen.“\n\nBild 2:\n„Viele Menschen in der DDR wollten das nicht mehr. Sie gingen gemeinsam auf die Straße, ohne Gewalt. Im November 1989 ging die Mauer auf. Fremde Menschen lagen sich in den Armen.“\n\nBild 3:\n„Am 3. Oktober 1990 wurden aus zwei Staaten wieder ein Land. Darum ist der 3. Oktober ein Feiertag. Er heißt Tag der Deutschen Einheit.“\n\nWörter für die Tafel: Grenze, Mauer, zwei Staaten, ein Land, Fest"
+   },
+   {
+    "id": "k4",
+    "name": "Damals oder heute?",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 12,
+    "liste": [
+     {
+      "v": "Zwei deutsche Staaten",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Eine Mauer in Berlin",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Ein gemeinsames Land",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Freunde dürfen sich besuchen",
+      "r": "",
+      "bild": ""
+     }
+    ]
    }
   ],
   "ziele": [
@@ -402,7 +434,46 @@
    "Der Schüler kann nach der Erzählung auf dem Blatt in der richtigen Reihenfolge die drei Bilder zu Teilung, offener Mauer und Fest ordnen.",
    "Der Schüler kann auf der Festkarte in eigenen Worten erklären, warum wir am 3. Oktober feiern.",
    "Der Schüler kann in der Schlussrunde freiwillig eine Frage an Erwachsene zur Zeit der Teilung formulieren."
-  ]
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Damals oder heute?",
+   "min": 5,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Think-Pair-Share"
+   ],
+   "tz": [
+    2,
+    3
+   ],
+   "lehrer": "Legt jedem Paar die vier Satzkarten hin: „Was war damals, als Deutschland geteilt war? Was ist heute?“\nFragt: „Welcher Satz sagt am besten, warum wir feiern?“",
+   "kinder": "Lesen die Karten zu zweit und legen zwei Haufen: damals und heute.\nWählen eine Heute-Karte und begründen: „Weil wir wieder ein Land sind.“",
+   "medien": [
+    {
+     "typ": "karten",
+     "ref": "k4",
+     "name": "Damals oder heute?"
+    }
+   ],
+   "kommentar": "Das Vorher und Nachher wird in Sätzen statt in Bildern geordnet und stützt die Erklärung auf der Festkarte. Lohnt sich, wenn die Karten früh fertig sind."
+  },
+  "dida": {
+   "exemplar": "Der 3. Oktober zeigt, dass ein Feiertag an ein Ereignis erinnert, das Menschen erlebt haben. Dieselbe Frage, woran ein roter Tag erinnert, lässt sich an andere Feste richten.",
+   "gegenwart": "Zweitklässler erleben den 3. Oktober als schulfreien Tag, oft mit Festen im Fernsehen und in der Stadt. In Thüringen leben viele Erwachsene, die die Teilung selbst erlebt haben oder davon erzählen können, ohne dass Kinder danach gefragt hätten.",
+   "zukunft": "In Klasse 3 und 4 folgen Zeitleisten, Zeitzeugen und die Geschichte des eigenen Ortes. Die Reihenfolge geteilt, offen, vereint ist dafür das erste Gerüst, an das Jahreszahlen später andocken.",
+   "struktur": "Drei Zustände folgen aufeinander: getrennt, Öffnung, ein Land. Der Feiertag ergibt sich aus dem dritten, und warum er ein Grund zur Freude ist, ergibt sich aus dem ersten.",
+   "zugang": "Die rote Zahl im Kalender ist sichtbar und erklärungsbedürftig. Das Kreppband lässt für zwei Minuten spüren, dass man jemanden sehen und trotzdem nicht besuchen kann. Die Erzählung knüpft an diese Erfahrung an.",
+   "bildung": "Die Kinder erfahren, dass Grenzen von Menschen gemacht und auch wieder aufgehoben werden können. Sie erleben, dass Dinge, die für sie selbstverständlich sind, wie ein Besuch bei Freunden, es nicht immer waren.",
+   "reduktion": "Ausgewählt sind Teilung, Mauer, Öffnung und Einheit. Kriegsursachen, Staatsformen, Flucht und Gewalt an der Grenze bleiben weg. „Die Mauer“ steht für die ganze Grenze. Das ist vereinfacht, die Erzählung nennt deshalb die Mauer ausdrücklich als Mauer in Berlin.",
+   "lernaufgabe": "„Schreibe auf deine Festkarte, warum wir feiern.“ Die Karte richtet sich an andere, deshalb muss der Grund verständlich sein. Die Kinder müssen aus der Geschichte auswählen, was den Tag besonders macht.",
+   "methodik": "Das Spiel kommt vor der Erzählung, weil das Wort „getrennt“ sonst leer bleibt, und bleibt kurz, damit niemand die Teilung für ein Spiel hält. Erzählt wird mit drei Bildern statt Film, so kann die Lehrkraft Tempo und Wörter an die Klasse anpassen. Die Frage an Erwachsene steht am Schluss, weil erst jetzt jedes Kind etwas fragen kann.",
+   "diff": "Alle erleben oder beobachten das Band, hören die Geschichte, ordnen die Bilder und malen die Fahne. Basis ergänzt den begonnenen Satz. Erweitert beobachtet im Spiel und schreibt, was den Menschen gefehlt hat. Die Lehrkraft entscheidet nach der Erzählung: Wer das Vorher in eigenen Worten nennt, nimmt die Aufgabe mit drei Sternen.",
+   "schwierig": "Kinder streiten darum, wer „schuld“ am Band ist: daran erinnern, dass die Regel von oben kam und gemeinsam endet. „Die Mauer ging um ganz Deutschland“: an der Karte zeigen, dass die Grenze durch das Land lief. Ein Kind erzählt von eigener Trennung oder Flucht: zuhören, nicht ausfragen, später ansprechen.",
+   "momente": "Am Band zeigt sich, ob ein Kind benennt, was nicht ging. Beim Nummerieren ist zu sehen, ob die offene Mauer zwischen Teilung und Fest liegt. Der Satz auf der Festkarte zeigt, ob das Kind einen Grund nennt oder nur „weil Feiertag ist“."
+  }
  },
  "blaetter": [
   {
@@ -426,7 +497,7 @@
      "typ": "bild",
      "src": "data:image/svg+xml;utf8,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 250\" fill=\"none\" stroke=\"%23222\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"%3E%3Cg transform=\"translate%280 0%29\"%3E%3Crect x=\"4\" y=\"4\" width=\"192\" height=\"242\" rx=\"8\" fill=\"%23fff\"/%3E%3Ccircle cx=\"55\" cy=\"105\" r=\"8\"/%3E%3Cpath d=\"M55 113v28M55 141l-10 22M55 141l10 22\"/%3E%3Cpath d=\"M55 122l-14 -14M55 122l14 -14\"/%3E%3Ccircle cx=\"145\" cy=\"105\" r=\"8\"/%3E%3Cpath d=\"M145 113v28M145 141l-10 22M145 141l10 22\"/%3E%3Cpath d=\"M145 122l-14 -14M145 122l14 -14\"/%3E%3Cpath d=\"M41 91V55M159 91V55\"/%3E%3Crect x=\"13\" y=\"55\" width=\"28\" height=\"9\" fill=\"%23222\"/%3E%3Crect x=\"13\" y=\"64\" width=\"28\" height=\"9\" fill=\"%23c22\"/%3E%3Crect x=\"13\" y=\"73\" width=\"28\" height=\"9\" fill=\"%23e8b400\"/%3E%3Crect x=\"159\" y=\"55\" width=\"28\" height=\"9\" fill=\"%23222\"/%3E%3Crect x=\"159\" y=\"64\" width=\"28\" height=\"9\" fill=\"%23c22\"/%3E%3Crect x=\"159\" y=\"73\" width=\"28\" height=\"9\" fill=\"%23e8b400\"/%3E%3Cpath d=\"M100 22v18M100 52v18M76 46h18M106 46h18M84 30l10 10M106 52l10 10M116 30l-10 10M94 52 84 62M15 180h170\"/%3E%3Crect x=\"80\" y=\"200\" width=\"40\" height=\"38\"/%3E%3C/g%3E%3Cg transform=\"translate%28200 0%29\"%3E%3Crect x=\"4\" y=\"4\" width=\"192\" height=\"242\" rx=\"8\" fill=\"%23fff\"/%3E%3Cpath d=\"M80 60h40v130H80zM80 92h40M80 125h40M80 158h40M100 60v32M90 92v33M110 125v33M100 158v32\"/%3E%3Ccircle cx=\"40\" cy=\"115\" r=\"8\"/%3E%3Cpath d=\"M40 123v28M40 151l-10 22M40 151l10 22\"/%3E%3Cpath d=\"M40 132l-14 -14M40 132l14 -14\"/%3E%3Ccircle cx=\"160\" cy=\"115\" r=\"8\"/%3E%3Cpath d=\"M160 123v28M160 151l-10 22M160 151l10 22\"/%3E%3Cpath d=\"M160 132l-14 -14M160 132l14 -14\"/%3E%3Crect x=\"80\" y=\"200\" width=\"40\" height=\"38\"/%3E%3C/g%3E%3Cg transform=\"translate%28400 0%29\"%3E%3Crect x=\"4\" y=\"4\" width=\"192\" height=\"242\" rx=\"8\" fill=\"%23fff\"/%3E%3Cpath d=\"M80 60h40v35H80zM80 165h40v25H80zM100 60v35M100 165v25\"/%3E%3Ccircle cx=\"45\" cy=\"105\" r=\"8\"/%3E%3Cpath d=\"M45 113v28M45 141l-10 22M45 141l10 22\"/%3E%3Cpath d=\"M45 122l-14 -14M45 122l14 -14\"/%3E%3Ccircle cx=\"100\" cy=\"108\" r=\"8\"/%3E%3Cpath d=\"M100 116v28M100 144l-10 22M100 144l10 22\"/%3E%3Cpath d=\"M100 125l-14 -14M100 125l14 -14\"/%3E%3Ccircle cx=\"155\" cy=\"105\" r=\"8\"/%3E%3Cpath d=\"M155 113v28M155 141l-10 22M155 141l10 22\"/%3E%3Cpath d=\"M155 122l-14 -14M155 122l14 -14\"/%3E%3Crect x=\"80\" y=\"200\" width=\"40\" height=\"38\"/%3E%3C/g%3E%3C/svg%3E",
      "ratio": 0.417,
-     "breite": 76
+     "breite": 68
     },
     {
      "typ": "aufgabe",
@@ -438,7 +509,7 @@
     {
      "typ": "aufgabe",
      "anw": "Festkarte: Schreibe, warum wir feiern und was den Menschen vorher gefehlt hat.",
-     "loesung": "Zwei Staaten wurden ein Land. Viele konnten sich nicht besuchen.",
+     "loesung": "Wir sind ein Land. Früher waren Familien getrennt.",
      "niveau": 3,
      "z": 2
     },
@@ -453,7 +524,7 @@
      "typ": "bild",
      "src": "data:image/svg+xml;utf8,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 280 200\" fill=\"none\" stroke=\"%23222\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"%3E%3Cpath d=\"M20 10v180\"/%3E%3Cpath d=\"M20 14h240v144H20zM20 62h240M20 110h240\"/%3E%3C/svg%3E",
      "ratio": 0.714,
-     "breite": 18
+     "breite": 14
     }
    ]
   }

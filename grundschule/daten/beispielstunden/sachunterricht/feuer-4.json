@@ -252,7 +252,7 @@
      },
      {
       "typ": "frei",
-      "name": "Prüftisch: 1 Kerze auf Steinplatte, 1 Schachtel, 40 Streichhölzer, 6 lange Kaminhölzer, Teller für abgebrannte Hölzer, 1 Eimer Wasser, Löschdecke"
+      "name": "Prüftisch: 1 Kerze auf Steinplatte, 1 Schachtel, 60 Streichhölzer, 6 lange Kaminhölzer, Teller für abgebrannte Hölzer, 1 Eimer Wasser, Löschdecke"
      },
      {
       "typ": "werkz",
@@ -336,12 +336,17 @@
       "typ": "karten",
       "ref": "k3",
       "name": "Führerscheine"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Elternbrief zum Nachlesen"
      }
     ],
     "kommentar": "Der Führerschein könnte als Freibrief missverstanden werden. Darum spricht jedes Kind seine Grenze selbst aus."
    }
   ],
-  "material": "Prüftisch: 1 Kerze mit sicherem Stand auf einer Steinplatte, 1 Schachtel, 40 Streichhölzer, 6 lange Kaminhölzer, 1 Teller für abgebrannte Hölzer, 1 Eimer Wasser, 1 Löschdecke, 6 Haargummis\nVorne zum Vormachen: 1 Kerze, 1 Steinplatte, 1 Becher Wasser\nJe Paar (12 Paare): 1 Schachtel mit abgeklebter Reibefläche, 2 Holzstäbchen ohne Zündkopf, 1 Unterlage aus Pappe\nJe Kind: Blatt, Stifte",
+  "material": "Prüftisch: 1 Kerze mit sicherem Stand auf einer Steinplatte, 1 Schachtel, 60 Streichhölzer, 6 lange Kaminhölzer, 1 Teller für abgebrannte Hölzer, 1 Eimer Wasser, 1 Löschdecke, 6 Haargummis\nVorne zum Vormachen: 1 Kerze, 1 Steinplatte, 1 Becher Wasser\nJe Paar (12 Paare): 1 Schachtel mit abgeklebter Reibefläche, 2 Holzstäbchen ohne Zündkopf, 1 Unterlage aus Pappe\nJe Kind: Blatt, Stifte",
   "notizen": "Plan B\n– Feuer im Raum nicht erlaubt: Prüftisch draußen im Windschatten oder nur Trockenübung, dann keinen Führerschein, sondern eine Übungskarte.\n– Zeit am Prüftisch zu knapp: Die letzte Gruppe kommt in der nächsten Stunde dran.\nErwartete Ergebnisse\n– Aufgabe 1 von oben: 3, 1, 5, 2, 4. Aufgaben 2 und 3: Vorhang an der Flamme, Kerze auf Zeitung, offene Schachtel.\nSicherheit\n– Nur am Prüftisch brennt etwas. Schachtel und Hölzer bleiben bei der Lehrkraft und werden am Ende gezählt.\n– Haare zusammenbinden, Ärmel hoch, keine Schals.\n– Bei kleiner Brandwunde sofort mit kühlem Wasser kühlen.\n– Ein Kind mit Brandangst muss nichts anzünden.",
   "sachanalyse": "Ein Streichholz sicher anzünden\n– Zuerst ein Holz aus der Schachtel nehmen und die Schachtel schließen [[lfr 39]]\n– Das Holz wird zwischen Daumen und Zeigefinger gehalten und vom Körper weg über die Reibefläche gestrichen [[lfr 39]]\n– Das brennende Holz bleibt waagrecht und zeigt weder nach oben noch nach unten [[lfr 39]]\n– Nach dem Auspusten kurz warten und das Holz auf eine feuerfeste Unterlage legen [[lfr 39]]\n– Kurze, abgebrannte oder zerbrochene Zündhölzer werden nicht mehr verwendet [[lfr 48]]\nSichere Umgebung\n– Lange Haare werden zusammengebunden, Löschmittel stehen bereit, die Kerze steht fest [[lfr 41]]\n– Ein sicheres Lagerfeuer hat einen Ring aus Steinen, trockenes Holz in der Mitte und daneben einen Eimer Wasser [[lfr 46–47]]\n– Am Ende wird die Glut gelöscht, damit sich nachts nichts neu entzündet [[lfr 69]]\nIm Unterricht\n– Beim Streichholz-Führerschein zünden Kinder in Partner- oder Gruppenarbeit unter Aufsicht eine Kerze an [[lfr lfr:1]]",
   "lernvoraussetzungen": "Die Kinder können kurze Sätze lesen und eine kleine Bewegung mit zwei Fingern gezielt ausführen. Sie kennen die Regel, dass Feuer nur mit Erwachsenen benutzt wird, unterschiedlich gut.",
@@ -409,7 +414,7 @@
     "tage": 14
    },
    {
-    "t": "Elternbrief austeilen: Jedes Kind zündet einzeln unter Aufsicht eine Kerze an, der Führerschein erlaubt kein Zündeln allein, bitte keine weiten Ärmel und Schals. Zustimmung per Unterschrift einsammeln",
+    "t": "Elternbrief kopieren und austeilen, die Antworten einsammeln. Kinder ohne Zustimmung sind am Prüftisch Prüfer",
     "tage": 10
    },
    {
@@ -496,6 +501,12 @@
     "name": "Tafelbild Sichere Kerze",
     "art": "text",
     "text": "Sichere Kerze\n\n1. feuerfeste Unterlage\n2. nichts Brennbares daneben\n3. Streichholzschachtel zu\n4. Wasser bereit\n5. ein Erwachsener ist da"
+   },
+   {
+    "id": "k5",
+    "name": "Elternbrief",
+    "art": "text",
+    "text": "Liebe Eltern,\n\nam ______ üben wir in der Klasse, ein Streichholz sicher anzuzünden. Jedes Kind zündet einzeln eine Kerze an. Ich sitze die ganze Zeit daneben, Wasser und Löschdecke stehen bereit.\n\nDer „Streichholz-Führerschein“ erlaubt nicht, allein zu zündeln. Bitte sprechen Sie zu Hause darüber.\n\nBitte geben Sie Ihrem Kind an diesem Tag keine weiten Ärmel und keinen Schal mit.\n\nMit freundlichen Grüßen\n\n- - - - - - - - - - - - - - - - - - - -\nMein Kind ______________ darf unter Aufsicht eine Kerze anzünden.     ja / nein\n\nDatum, Unterschrift: ______________"
    }
   ],
   "reserve": {
@@ -601,7 +612,7 @@
     },
     {
      "typ": "bild",
-     "src": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 240 150' width='960' height='600' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M8 118H232M24 118v26M216 118v26'/%3E%3Cpath d='M58 112h86v30H58z'/%3E%3Ctext x='101' y='133' font-family='sans-serif' font-size='15' text-anchor='middle' fill='black' stroke='none'%3EZEITUNG%3C/text%3E%3Cpath d='M90 114V72h18v42'/%3E%3Cpath d='M99 70c-10.8 -1.8 -12.6 -14.4 -5.4 -23.400000000000002c0.9 6.3 4.5 7.2 5.4 5.4c-1.8 -9.0 1.8 -14.4 6.3 -18.0c-0.9 10.8 9.9 15.3 8.1 25.2c-0.9 7.2 -7.2 10.8 -14.4 10.8z'/%3E%3Cpath d='M110 6h70M112 6q14 26-2 56t6 52M132 6q16 30-2 60t6 48M156 6q12 34 0 62t4 46M178 6v108'/%3E%3Cpath d='M34 118V104h36v14M34 104l-4-16h36l4 16'/%3E%3Cpath d='M40 104l8-22M50 104l6-24M60 104l12-20'/%3E%3Ccircle cx='48' cy='82' r='3' fill='black'/%3E%3Ccircle cx='56' cy='80' r='3' fill='black'/%3E%3Ccircle cx='72' cy='84' r='3' fill='black'/%3E%3C/svg%3E",
+     "src": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 240 150' width='960' height='600' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M8 118H232M24 118v26M216 118v26'/%3E%3Cpath d='M58 118l10-16h92l-10 16z'/%3E%3Ctext x='88' y='114' font-family='sans-serif' font-size='11' text-anchor='middle' fill='black' stroke='none'%3EZEITUNG%3C/text%3E%3Cpath d='M114 108V66h18v42z' fill='white'/%3E%3Cpath d='M123 64c-10.8-1.8-12.6-14.4-5.4-23.4c0.9 6.3 4.5 7.2 5.4 5.4c-1.8-9 1.8-14.4 6.3-18c-0.9 10.8 9.9 15.3 8.1 25.2c-0.9 7.2-7.2 10.8-14.4 10.8z'/%3E%3Cpath d='M134 6h70M136 6q14 26-2 56t6 46M158 6q16 30-2 60t6 34M182 6q12 34 0 62t4 34M204 6v100'/%3E%3Cpath d='M20 118v-14h36v14M20 104l-4-16h36l4 16'/%3E%3Cpath d='M26 104l8-22M36 104l6-24M46 104l12-20'/%3E%3Ccircle cx='34' cy='82' r='3' fill='black'/%3E%3Ccircle cx='42' cy='80' r='3' fill='black'/%3E%3Ccircle cx='58' cy='84' r='3' fill='black'/%3E%3C/svg%3E",
      "ratio": 0.625,
      "breite": 60,
      "align": "mitte",

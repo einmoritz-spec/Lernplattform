@@ -117,7 +117,7 @@
     "medien": [
      {
       "typ": "frei",
-      "name": "1 Apfel, Foto oder Zweig mit Apfelblüten"
+      "name": "1 Apfel, 1 Foto oder Zweig mit Apfelblüten"
      }
     ],
     "kommentar": "Die Frage lässt sich heute nicht beantworten. Das begründet die lange Beobachtung."
@@ -141,10 +141,20 @@
     "medien": [
      {
       "typ": "frei",
-      "name": "12 Wollfäden (30 cm), 12 Nummernschilder, Apfelbäume oder Johannisbeersträucher in Blüte"
+      "name": "12 rote Wollfäden (30 cm), 12 Nummernschilder, Obstbäume oder Johannisbeersträucher in Blüte"
      }
     ],
-    "kommentar": "Der eigene Faden macht aus einem Baum einen eigenen Ast. Locker gebunden wächst der Zweig ungestört."
+    "kommentar": "Der eigene Faden macht aus einem Baum einen eigenen Ast. Locker gebunden wächst der Zweig ungestört.",
+    "teile": [
+     {
+      "n": "Halten",
+      "t": "Hält den Zweig ruhig, ohne ihn zu ziehen."
+     },
+     {
+      "n": "Knoten",
+      "t": "Bindet den Faden locker, ein Finger passt darunter. Dann prüft das andere Kind mit dem Finger."
+     }
+    ]
    },
    {
     "phase": "Zählen und zeichnen am Ast",
@@ -170,7 +180,7 @@
      },
      {
       "typ": "frei",
-      "name": "je Kind Klemmbrett und Bleistift, Lupen"
+      "name": "je Kind Klemmbrett und Bleistift, je Paar 1 Lupe"
      }
     ],
     "kommentar": "Zählen mit Zeigen verhindert, dass Blüten doppelt gezählt werden. Die Zeichnung zwingt zum genauen Hinsehen.",
@@ -209,7 +219,7 @@
     "tz": [
      4
     ],
-    "lehrer": "Schreibt das Datum an die Tafel und den Satz „An unserem Ast sind … Blüten.“\nGibt jedem Paar einen Wettzettel: „Wie viele Früchte hängen im Juni und im September an eurem Ast?“\nSammelt die Zettel in einem Umschlag, klebt ihn zu und trägt mit den Kindern beide Besuchstage in den Klassenkalender ein.",
+    "lehrer": "Schreibt das Datum an die Tafel und den Satz „An unserem Ast sind … Blüten.“\nGibt jedem Paar einen Wettzettel: „Wie viele Früchte hängen im Juni und wie viele im September an eurem Ast?“\nSammelt die Zettel im Umschlag, klebt ihn zu und trägt mit den Kindern beide Besuchstage in den Klassenkalender ein.",
     "kinder": "Schreiben Datum, Zahl und Satz.\nEinigen sich auf zwei Zahlen und nennen einen Grund.\nSchreiben die Zahlen auf den Wettzettel und stecken ihn in den Umschlag.",
     "medien": [
      {
@@ -262,8 +272,8 @@
      1,
      4
     ],
-    "lehrer": "Kommt zu den Skizzen an der Tafel zurück: „Was wissen wir schon, was müssen wir abwarten?“\nLässt drei Paare Blütenzahl und Wette ohne Geheimnis erzählen: nur, ob sie viele oder wenige erwarten.\nFragt: „Was kann bis September passieren?“\nSagt: „Im Juni öffnen wir den Umschlag noch nicht, wir zählen und vergleichen erst im September.“",
-    "kinder": "Sagen: „Wir wissen, wie viele Blüten da sind.“, „Ob Äpfel kommen, sehen wir später.“\nVermuten: „Wind, Frost, Vögel, zu wenige Bienen.“\nNennen ein Wort dazu, worauf sie beim nächsten Besuch achten.",
+    "lehrer": "Kommt zu den Skizzen an der Tafel zurück: „Was wissen wir schon, was müssen wir abwarten?“\nLässt drei Paare erzählen, ob sie viele oder wenige Früchte erwarten.\nFragt: „Was kann bis zur Ernte passieren?“\nSagt: „Im Juni zählen wir. Den Umschlag öffnen wir erst im September.“",
+    "kinder": "Sagen: „Wir wissen, wie viele Blüten da sind.“, „Ob Früchte kommen, sehen wir später.“\nErzählen ihre Erwartung.\nVermuten: „Wind, Frost, Vögel, zu wenige Bienen.“\nNennen ein Wort, worauf sie beim nächsten Besuch achten.",
     "medien": [
      {
       "typ": "frei",
@@ -273,8 +283,8 @@
     "kommentar": "Die Trennung von Wissen und Vermuten ist der Ertrag der Stunde. Die offenen Gründe geben den Besuchen ein Ziel."
    }
   ],
-  "material": "1 Apfel, 1 Foto oder Zweig mit Blüten, 12 rote Wollfäden (30 cm), 12 Nummernschilder\nJe Kind: Klemmbrett, Bleistift; je Paar: 1 Lupe\nApfelbäume oder Johannisbeersträucher mit mindestens 12 blühenden Zweigen in Augenhöhe, 1 Umschlag, Klassenkalender",
-  "notizen": "Didaktischer Schwerpunkt\n– Kern: Aus einer Blüte kann im Lauf des Jahres eine Frucht werden. Ob das bei jeder geschieht, zeigt erst die Beobachtung.\n– Heute wird nichts erklärt, was die Kinder noch sehen können.\nDifferenzierung\n– Basis: ein Zweig, Striche, große Zeichnung, Satz mit Zahl.\n– Erweitert: zweiter Zweig mit Lichtvergleich und Begründung der Wette.\n– Alle binden, zählen, zeichnen und wetten.\nSicherheit\n– Vorher nach Allergien gegen Insektenstiche fragen und Notfallplan klären. Bienen nicht anfassen und nicht verscheuchen.\n– Nicht auf Bäume oder Bänke klettern.\nWenn die Zeit knapp wird\n– Die Zeichnung wird am Platz nach dem Gedächtnis mit dem Foto beendet.\nPlan B\n– Ohne Obstbaum in der Nähe Johannisbeeren im Kübel oder Schulgarten nehmen.\nWeiterführen\n– Im Juni und im September je zehn Minuten am Ast: zählen, zeichnen, eintragen. Heft doppelseitig drucken.",
+  "material": "1 Apfel, 1 Foto oder Zweig mit Apfelblüten, 12 rote Wollfäden (30 cm), 12 Nummernschilder\nJe Kind: Klemmbrett, Bleistift. Je Paar: 1 Lupe\nMindestens 12 blühende Zweige in Augenhöhe an Apfelbäumen oder Johannisbeersträuchern, 1 Umschlag, Klassenkalender",
+  "notizen": "Plan B\n– Kein Obstbaum: Johannisbeersträucher nehmen. Ihre Beeren sind schon um Ende Juni reif. Dann auf dem Heft und dem Wettzettel „Juni“ zu „Ende Mai“ und „September“ zu „Ende Juni“ ändern.\n– Regen: am Platz mit Foto zeichnen, zählen am nächsten Tag.\nErwartete Ergebnisse\n– Die Zahlen sind von Ast zu Ast sehr verschieden. Aus vielen Blüten werden später weniger Früchte.\nOrganisation\n– Zwei Folgebesuche von je etwa 10 Minuten: zählen, zeichnen, eintragen. Heft doppelseitig drucken.\nSicherheit\n– Vorher nach Allergien gegen Insektenstiche fragen und Notfallplan klären. Bienen nicht anfassen. Nicht auf Bäume oder Bänke klettern.",
   "sachanalyse": "Blüte und Frucht\n– In einer Baumpatenschaft werden markierte Knospen wiederholt beobachtet, gezeichnet oder fotografiert [[lkb 149]]\n– Die Obstbäume blühen im April nacheinander, der Apfel gehört zu den letzten [[lkbm 6.1]]\n– Äpfel brauchen den Pollen einer anderen Pflanze, sonst entstehen keine Früchte [[lkb 99]]\n– Meist stehen im Umkreis von 300 m weitere Apfelbäume [[lkb 99]]\nBäume und Sträucher an der Schule\n– Ein Bäumchen auf schwach wachsender Unterlage blüht vielleicht schon ein Jahr nach der Pflanzung und lässt sich leicht beobachten [[lkb 98]]\n– Johannisbeeren reifen etwa um den 24. Juni, im Norden und in höheren Lagen später [[lkb 105]]\n– Eine erste Ernte wird gefeiert, auch ein kleiner Ertrag reicht zum Kosten [[lkb 100]]",
   "lernvoraussetzungen": "Die Kinder kennen Äpfel und Blüten, können bis 100 zählen und einen kurzen Satz schreiben. Sie arbeiten zu zweit.",
   "lv": {
@@ -370,13 +380,82 @@
     "saetze": 12,
     "liste": [
      {
-      "v": "Ast Nummer ____   Im Juni: ____ Früchte. Im September: ____ Früchte.",
+      "v": "Ast Nr. ____   Juni: ____   September: ____",
       "r": "",
       "bild": "zeichen:fragen"
      }
     ]
+   },
+   {
+    "id": "k2",
+    "name": "Bildkarten vom Ast",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 12,
+    "liste": [
+     {
+      "v": "Knospe",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M32 60V38M32 38c-14-4-10-24 0-32 10 8 14 28 0 32M32 38V14'/></svg>"
+     },
+     {
+      "v": "Blüte",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='32' cy='30' r='6'/><circle cx='32' cy='13' r='10'/><circle cx='49' cy='26' r='10'/><circle cx='42' cy='46' r='10'/><circle cx='22' cy='46' r='10'/><circle cx='15' cy='26' r='10'/></svg>"
+     },
+     {
+      "v": "kleine Frucht",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M8 14h48M32 14v18'/><circle cx='32' cy='42' r='10'/></svg>"
+     },
+     {
+      "v": "reife Frucht",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M32 18c-30-12-32 40-8 42 6 0 5-3 8-3s2 3 8 3c24-2 22-54-8-42M32 18V5'/></svg>"
+     }
+    ]
    }
-  ]
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Unser Ast in Bildern",
+   "min": 6,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Think-Pair-Share"
+   ],
+   "tz": [
+    1,
+    4
+   ],
+   "lehrer": "Gibt jedem Paar die vier Bildkarten: „Legt sie so, wie es eurem Ast im Lauf des Jahres gehen kann.“\nFragt: „Wo seid ihr sicher, wo vermutet ihr nur?“",
+   "kinder": "Legen Knospe, Blüte, kleine Frucht, reife Frucht in eine Reihe und erzählen dazu.\nSagen zum Beispiel „Die Blüte haben wir gesehen, die Frucht vermuten wir.“",
+   "medien": [
+    {
+     "typ": "karten",
+     "ref": "k2",
+     "name": "Bildkarten vom Ast"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn Einträge und Wette früh fertig sind. Die Reihenfolge gibt den Kindern ein Bild davon, was sie bei den Besuchen suchen."
+  },
+  "dida": {
+   "exemplar": "Ein Zweig mit rotem Faden steht für die Entwicklung von der Blüte zur Frucht bei vielen Pflanzen. An ihm lernen die Kinder, eine Stelle wiederzufinden, zu zählen und über Monate zu vergleichen.",
+   "gegenwart": "Blühende Obstbäume sehen die Kinder im Frühling auf dem Schulweg, Äpfel essen sie das ganze Jahr. Dass beides dieselbe Stelle am Baum zu verschiedenen Zeiten ist, haben viele noch nicht verfolgt.",
+   "zukunft": "Die eigene Beobachtungsreihe bereitet den Kreislauf von Blüte, Bestäubung und Frucht in Klasse 4 vor. Zählen, Datum und Zeichnung sind die Bausteine späterer Versuchsprotokolle.",
+   "struktur": "Am selben Zweig folgen Blüte, kleine Frucht und reife Frucht aufeinander. Nicht aus jeder Blüte wird eine Frucht. Ob und wie viele, hängt unter anderem von Bestäubung und Wetter ab und zeigt sich erst mit der Zeit.",
+   "zugang": "Apfel und Blütenfoto nebeneinander werfen die Frage auf, die niemand sofort beantworten kann. Der selbst gebundene Faden macht aus einem Baum den eigenen Ast. Die verschlossene Wette gibt dem Warten eine Spannung.",
+   "bildung": "Die Kinder erfahren, dass Natur ihre eigene Zeit hat und man Antworten manchmal erst nach Monaten bekommt. Sie erleben sich als genaue Beobachtende, die einem Lebewesen dabei nicht schaden.",
+   "reduktion": "Bestäubung, Befruchtung und Fruchtfall werden heute nicht erklärt. Die Kinder halten fest, was zu sehen ist, und wetten über das Übrige. Die Aussage „aus Blüten können Früchte werden“ bleibt richtig, ohne die Vorgänge im Inneren zu nennen.",
+   "lernaufgabe": "„Sucht euch einen Ast, zählt seine Blüten und wettet, was später daran hängt.“ Die Wette verlangt eine begründete Vorhersage, die die Kinder bei den Besuchen selbst überprüfen.",
+   "methodik": "Gearbeitet wird am echten Zweig statt an einer Bilderfolge, weil nur dort offen ist, wie es ausgeht. Zu zweit zeigt ein Kind jede Blüte, während das andere Striche macht. Gewettet wird nach dem Zählen, damit die Schätzung eine Ausgangszahl hat.",
+   "diff": "Alle binden, zählen, zeichnen und wetten. Die Basis arbeitet an einem Zweig mit Strichen in Fünferbündeln und dem vorgegebenen Satz. Erweiterte Paare zählen einen zweiten Zweig an anderer Stelle und begründen ihre Wette mit dem Vergleich. Wer mit dem ersten Zählen früh fertig ist, bekommt den zweiten Zweig.",
+   "schwierig": "Kinder verzählen sich in dichten Büscheln: Büschel für Büschel zählen und je einen Finger daran lassen. Jemand erwartet so viele Früchte wie Blüten: die Vermutung stehen lassen, sie wird beim Besuch geprüft. Ein Faden sitzt zu fest: sofort lockern, weil der Zweig noch dicker wird.",
+   "momente": "Beim Zählen: Zeigt das Kind auf jede Blüte einmal? Beim Zeichnen: Sind Blütenblätter und Mitte unterschieden? Beim Wetten zeigt sich, ob es „jede Blüte wird eine Frucht“ annimmt oder mit Verlusten rechnet."
+  }
  },
  "blaetter": [
   {

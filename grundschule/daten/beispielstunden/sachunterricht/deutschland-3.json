@@ -299,7 +299,7 @@
   ],
   "sachanalyse": "Räume, die ineinanderliegen\n– Deutschland ist ein Bundesstaat: Seine 16 Länder bilden gemeinsam die Bundesrepublik [[bpbbl]]\n– Thüringen ist eines dieser Länder und nennt sich Freistaat, alle 16 Länder sind gleichberechtigt [[bpbbl]]\n– Die Landeshauptstadt von Thüringen ist Erfurt [[hdk 1]]\nDeutschland als Ganzes\n– Deutschland liegt in der Mitte Europas, mit Nordsee und Ostsee im Norden und den Alpen im Süden [[tudgeo]]\n– Rundherum grenzen neun Nachbarländer an [[tudgeo]]\n– Die Bundesflagge hat die Farben Schwarz, Rot und Gold [[gg22]]\nWas Kinder mitbringen\n– Kinder kennen vom eigenen Land oft nur einzelne Orte, etwa von Verwandten oder aus dem Urlaub, und diese sind noch wenig verbunden [[adaerde18 224]]",
   "material": "1 Gymnastikreifen, 3 Seile (etwa 6 m, 10 m und 14 m) oder Kreppband, freie Fläche von etwa 6 mal 6 m (Mehrzweckraum, Turnhalle oder Klassenraum mit Tischen an der Wand)\nJe Kind: 4 Papierkreise (Durchmesser 20, 15, 10 und 5 cm, jede Größe in eigener Farbe), Kleber, Buntstifte\nFür Basis: 6 Sätze Kreise mit vorgezeichneten Zeichen",
-  "notizen": "Didaktischer Schwerpunkt\n– Kern ist das Ineinander: Haus im Ort, Ort in Thüringen, Thüringen in Deutschland. Hauptstädte, Flüsse und Länderumrisse kommen nicht vor.\n– Die Kreise zeigen nur, was in was liegt. Sie zeigen nicht die wahre Größe oder Lage. Sagt ein Kind das, loben und auf die Karte verweisen, die es später kennenlernt.\n– An den Schulort anpassen: Liegt die Schule in Erfurt, heißt der Ortskreis „Erfurt“, die Nachbarstadt ist zum Beispiel Weimar. Die Nachbarstadt muss in Thüringen liegen.\n– Wohnen Kinder in einem anderen Ort, bekommt dieser ein eigenes kleines Seil im Thüringen-Kreis.\n– Hat ein Kind zwei Zuhause, sucht es sich für heute eines aus.\nDifferenzierung\n– Basis: Karten aus dem eigenen Alltag, vorgezeichnete Kreise, Satz nachsprechen.\n– Erweitert: Karten aus der weiteren Welt, eigene Rufspielfragen, Begründung im Rätsel.\n– Alle stellen sich in die Kreise, legen eine Karte und kleben ein Bild.\nWenn die Zeit knapp wird\n– Im Ringbild nur Haus und Fahne malen, die anderen Zeichen später.",
+  "notizen": "Plan B\n– Kein freier Platz: die Kreise mit Kreide auf dem Hof ziehen.\n– Zeit knapp: im Ringbild nur Haus und Fahne malen, die anderen Zeichen später.\nErwartete Ergebnisse\n– Meer, Alpen und Fahne liegen im äußeren Ring, Nachbarstadt und grünes Herz im Thüringen-Ring.\n– Rätsel 1 stimmt, Rätsel 2 nicht.\nOrganisation\n– An den Schulort anpassen: Liegt die Schule in Erfurt, heißt der Ortskreis „Erfurt“. Die Nachbarstadt muss in Thüringen liegen.\n– Wohnt ein Kind in einem anderen Ort, bekommt dieser ein eigenes kleines Seil.\n– Hat ein Kind zwei Zuhause, wählt es für heute eines.\n– Die Kreise zeigen nicht die wahre Größe oder Lage. Sagt ein Kind das, loben und auf die Karte verweisen.",
   "lernvoraussetzungen": "Die Kinder kennen den Namen ihres Ortes oder hören ihn in dieser Stunde sicher. Lesen ist nicht nötig. Kleben und einfaches Zeichnen gelingen.",
   "lv": {
    "vw": [
@@ -511,7 +511,45 @@
    "Der Schüler kann mit der eigenen Bildkarte an den Seilkreisen passend das Bild einem Kreis zuordnen.",
    "Der Schüler kann mit vier Papierkreisen von groß nach klein das eigene Ringbild gestalten.",
    "Der Schüler kann am eigenen Ringbild in eigenen Worten erklären, dass der eigene Ort in Thüringen und Thüringen in Deutschland liegt."
-  ]
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Drinnen und draußen",
+   "min": 5,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Lernspiel"
+   ],
+   "tz": [
+    1,
+    4
+   ],
+   "lehrer": "Macht vor: Legt einen Finger in einen Ring eines Ringbildes und sagt: „Mein Finger ist in Deutschland, aber nicht in Thüringen. Wo kann er sein?“\nLässt die Paare abwechselnd raten und zeigen.\nFragt am Ende: „Gibt es einen Platz im Ort, der nicht in Thüringen ist?“",
+   "kinder": "Ein Kind sagt „in …, aber nicht in …“, das andere legt den Finger in den passenden Streifen.\nStellen fest: „Was im Ort ist, ist immer auch in Thüringen.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "die Ringbilder"
+    }
+   ],
+   "kommentar": "Das Spiel dreht die Frage um: Aus einem Satz muss der Platz gefunden werden. Die letzte Frage hat die Antwort Nein und prüft das Ineinander. Lohnt sich, wenn die Ringbilder früh kleben."
+  },
+  "dida": {
+   "exemplar": "Haus, Ort, Land, Staat sind ein Beispiel dafür, dass ein Raum in einem größeren liegen kann. Dieselbe Ordnung findet sich bei Klasse, Klassenstufe und Schule. Am eigenen Zuhause wird sie begreifbar, weil jedes Kind darin vorkommt.",
+   "gegenwart": "Erstklässler hören „Thüringen“ und „Deutschland“ beim Wetter, im Sport und von Erwachsenen. Viele können ihren Ort nennen, halten die größeren Namen aber für andere Orte irgendwo daneben.",
+   "zukunft": "Auf dem Ineinander bauen Pläne, Landkreis, Bundesländer, Europa und Kontinente auf. Wer weiß, dass ein Punkt zugleich in mehreren Räumen liegt, liest später Karten mit verschiedenen Maßstäben ohne Widerspruch.",
+   "struktur": "Jeder Raum ist ganz im nächstgrößeren enthalten. Daraus folgt eine Richtung: Wer in unserem Ort wohnt, wohnt in Thüringen. Umgekehrt stimmt es nicht. Diese Einbahnstraße ist der eigentliche Inhalt.",
+   "zugang": "Ein Kind steht im Reifen, und Kreis um Kreis wird darum gelegt. Die eigenen Füße beantworten die Frage, wo man steht. Meer und Alpen im äußeren Ring machen fragwürdig, ob alles in Deutschland auch in Thüringen ist.",
+   "bildung": "Die Kinder erfahren, dass ihr Zuhause zu etwas Größerem gehört, das sie mit vielen anderen teilen. Sie erleben sich zugleich als Bewohnerin oder Bewohner eines Hauses, eines Ortes, eines Landes und eines Staates.",
+   "reduktion": "Vier Kreise, ohne Landkreis und Europa. Größe, Form und Lage der Gebiete bleiben weg, die Kreise zeigen nur das Enthaltensein. Das ist richtig, weil jeder kleinere Raum ganz im größeren liegt.",
+   "lernaufgabe": "„Lege dein Bild in den Kreis, in den es gehört.“ Jedes Kind muss für ein Ding entscheiden, wie weit innen es liegt, und bei Alpen oder Nachbarstadt begründen, warum nicht weiter innen. Die anderen prüfen mit und stellen Widersprüche selbst fest.",
+   "methodik": "Erst gehen die Kinder selbst in die Kreise, dann legen sie Bilder, zuletzt kleben sie das Ineinander auf Papier. Seilkreise statt Karte, weil Erstklässler auf einer Karte Form und Lage mitdenken müssten. Das Ringbild liegt nach dem Legen, damit die Zeichen eine Erinnerung ordnen.",
+   "diff": "Alle stehen in den Kreisen, legen eine Karte und kleben das Ringbild. Basis hat Karten aus dem Alltag und vorgezeichnete Zeichen. Erweitert hat Karten aus der weiteren Welt und stellt eigene Rufspielfragen. Entschieden wird im Rufspiel: Wer am äußeren Ring das Nein begründet, bekommt Alpen, Meer oder Nachbarstadt.",
+   "schwierig": "„Thüringen ist eine Stadt“: im Thüringen-Ring mehrere Orte zeigen. Ein Kind wohnt in einem anderen Ort: ein eigenes kleines Seil in den Thüringen-Kreis legen. Beim Kleben liegt der große Kreis oben: vor dem Kleber erst alle vier aufeinanderlegen lassen.",
+   "momente": "Im Rufspiel zeigt sich, ob ein Kind den größeren Namen selbst findet oder nachruft. Beim Legen ist zu hören, ob es mit „weil“ oder nur mit Zeigen antwortet. Beim zweiten Rätsel zeigt der Daumen, ob es die Richtung verstanden hat."
+  }
  },
  "blaetter": []
 }

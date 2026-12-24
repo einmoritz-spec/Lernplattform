@@ -131,17 +131,12 @@
     "tz": [
      1
     ],
-    "lehrer": "Klärt: „Wer darf keinen Apfelsaft trinken?“\nMischt vor allen: 2 Messbecher Apfelsaft und 1 Messbecher Wasser in 1 Glas.\nFragt: „Wie heißt das Rezept in Zahlen?“ Schreibt eine Tabelle an: Gläser 1, Saft 2, Wasser 1.\nKündigt an: „Heute brauchen wir das Rezept für viele Kinder.“",
+    "lehrer": "Klärt: „Wer darf keinen Apfelsaft trinken?“\nMischt vor allen: 2 Messbecher Apfelsaft und 1 Messbecher Wasser in 1 Glas.\nFragt: „Wie heißt das Rezept in Zahlen?“ Schreibt eine Tabelle an: Gläser 1, Saft 2, Wasser 1.\nNennt das Ziel: „Heute finden wir heraus, wie das Rezept für viele Kinder geht, so dass es gleich schmeckt.“",
     "kinder": "Melden Unverträglichkeiten.\nZählen mit: 1, 2 Becher Saft, 1 Becher Wasser.\nLesen die Tabelle: „Zu 1 Glas gehören 2 Becher Saft.“\nVermuten, was bei mehr Gläsern passiert.",
     "medien": [
      {
       "typ": "frei",
       "name": "Apfelsaft, Wasser, Messbecher 30 ml, Glas, Tafel"
-     },
-     {
-      "typ": "karten",
-      "ref": "k1",
-      "name": "Regeln für die Getränkeküche"
      }
     ],
     "kommentar": "Das Grundrezept wird sinnlich eingeführt und gleich als Zahlen festgehalten. Jede spätere Menge bezieht sich darauf."
@@ -166,7 +161,12 @@
     "medien": [
      {
       "typ": "frei",
-      "name": "je Gruppe Saft, Wasser, Messbecher, Glas, 4 Kostbecher"
+      "name": "je Gruppe ein Tablett mit Saft, Wasser, Messbecher, Glas, 4 Kostbechern"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Regeln für die Getränkeküche"
      },
      {
       "typ": "karten",
@@ -210,7 +210,7 @@
     "tz": [
      3
     ],
-    "lehrer": "Liest vor: „Für 2 Gläser nehme ich 4 Saft und immer noch 1 Wasser.“\nFragt: „Schmeckt das wie vorher? Vermutet.“ Lässt die Vermutungen mit Daumen zeigen.\nLässt jede Gruppe Tilos Kanne mischen und mit dem Rest vom Grundrezept vergleichen.\nFragt: „Was ist anders? Was muss stimmen, damit es gleich schmeckt?“",
+    "lehrer": "Liest vor: „Für 2 Gläser nehme ich 4 Saft und immer noch 1 Wasser.“\nFragt: „Schmeckt das wie vorher? Vermutet.“ Lässt die Vermutungen mit Daumen zeigen.\nLässt jede Gruppe Tilos Kanne mischen und mit dem Rest vom Grundrezept vergleichen.\nFragt: „Was ist anders? Was muss stimmen, damit es gleich schmeckt?“\nSchmeckt eine Gruppe keinen Unterschied, stellt sie die beiden Mischungen nebeneinander und lässt Farbe und Becherzahl vergleichen: „Wie viel Wasser gehört zu jedem Saftbecher?“",
     "kinder": "Hören Tilos Rezept.\nZeigen Daumen: „Schmeckt gleich“ oder „schmeckt anders“.\nMischen 4 Becher Saft und 1 Becher Wasser und kosten aus frischen Bechern.\nSagen: „Viel süßer. Das Wasser muss auch doppelt sein.“",
     "medien": [
      {
@@ -221,6 +221,11 @@
      {
       "typ": "frei",
       "name": "je Gruppe ein zweites Glas oder eine kleine Kanne, frische Kostbecher"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Becherkarten"
      }
     ],
     "kommentar": "Die falsche Verdopplung wird geschmeckt, nicht nur behauptet. So wird klar, dass beide Zutaten zusammen wachsen müssen.",
@@ -259,17 +264,27 @@
      2,
      4
     ],
-    "lehrer": "Gibt jeder Gruppe ein Plakat mit der Tabelle Gläser, Saft, Wasser.\nSagt: „Schreibt erst die Zahlen für 2 und 4 Gläser auf und mischt dann.“\nGeht herum: „Von 2 Gläsern zu 4: Was passiert mit Saft und Wasser?“\nLässt das Rezept für 4 Gläser in der Kanne mischen und in 4 Gläser ausschenken. Niemand muss austrinken.",
+    "lehrer": "Gibt jeder Gruppe ein Plakat mit der Tabelle Gläser, Saft, Wasser.\nSagt: „Schreibt erst die Zahlen für 2 und 4 Gläser auf und mischt dann.“\nGeht herum: „Von 2 Gläsern zu 4: Was passiert mit Saft und Wasser?“\nLässt das Rezept für 4 Gläser in der Kanne mischen und in 4 Gläser ausschenken. Zusammen sind das 24 Gläser, eines für jedes Kind. Niemand muss austrinken.",
     "kinder": "Lesen die Tabelle an der Tafel.\nSchreiben 2 Gläser: 4 Saft, 2 Wasser und 4 Gläser: 8 Saft, 4 Wasser.\nAntworten: „Beides wird doppelt.“\nMischen 8 Becher Saft und 4 Becher Wasser und füllen 4 Gläser.",
     "medien": [
      {
       "typ": "frei",
-      "name": "Tabellenplakate, Messbecher, Saft, Wasser, Gläser"
+      "name": "Tabellenplakate, Messbecher, Saft, Wasser, je Gruppe 4 Gläser"
      },
      {
       "typ": "karten",
       "ref": "k4",
       "name": "Becherkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Rollenkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Lösungen"
      }
     ],
     "kommentar": "Die Tabelle entsteht vor dem Mischen. So wird die Regel zuerst gedacht und dann geprüft.",
@@ -360,7 +375,7 @@
     ]
    },
    {
-    "phase": "Nachdenken: Wird alles doppelt?",
+    "phase": "Nachdenken: Was wird doppelt?",
     "min": 11,
     "soz": [
      "kl"
@@ -373,15 +388,15 @@
     "tz": [
      3
     ],
-    "lehrer": "Stellt eine Kanne hin: „Wir nehmen doppelt so viel Saft und doppelt so viel Wasser.“\nFragt nacheinander: „Wird die Menge doppelt? Der Geschmack? Die Zeit zum Umrühren?“\nLässt zwei Kinder begründen.\nFasst zusammen: „Die Mengen werden doppelt, der Geschmack bleibt.“",
-    "kinder": "Antworten mit Daumen.\nSagen: „Die Menge ja, der Geschmack nein, er bleibt gleich.“\nBegründen: „Sonst wäre es ja ein anderes Getränk.“ Beim Umrühren sind sie unsicher und vermuten.\nSprechen den Satz mit.",
+    "lehrer": "Stellt ein Glas und daneben eine Kanne mit doppelt so viel Saft und Wasser hin.\nFragt nacheinander und lässt jedes Mal erst vermuten: „Ist in der Kanne doppelt so viel Getränk? Schmeckt es doppelt so süß? Wird ein Glas aus der Kanne voller als vorher?“\nGießt ein Glas aus der Kanne ein und stellt es neben das erste.\nFasst mit den Kindern zusammen: „Saft, Wasser und Gläser werden mehr. Geschmack und ein volles Glas bleiben gleich.“",
+    "kinder": "Antworten mit Daumen und begründen: „Es sind 2 Gläser statt 1.“\nSagen: „Süßer wird es nicht, weil auch mehr Wasser drin ist.“\nVergleichen die beiden Gläser: „Gleich voll und gleiche Farbe.“\nSprechen den Satz mit.",
     "medien": [
      {
       "typ": "frei",
-      "name": "1 große Kanne"
+      "name": "1 Glas Schorle nach Grundrezept, 1 große Kanne mit dem doppelten Rezept, 2 gleiche Gläser"
      }
     ],
-    "kommentar": "Die Kinder unterscheiden, welche Größen mitwachsen. So wird Proportionalität nicht zur Regel für alles."
+    "kommentar": "Die Kinder trennen, was mitwächst, von dem, was gleich bleibt. Am Glas aus der Kanne lässt sich jede Vermutung mit den Augen prüfen."
    },
    {
     "phase": "Reflexion: Rezept für zu Hause",
@@ -410,8 +425,8 @@
     "kommentar": "Die Zahl 3 lässt sich nicht verdoppeln und prüft, ob die Kinder pro Glas rechnen."
    }
   ],
-  "material": "4 Liter Apfelsaft, Wasser\n6 Messbecher mit 30-ml-Strich, 30 Trinkgläser (je Gruppe 1 für das Grundrezept und 4 zum Ausschenken), 6 kleine Kannen, etwa 72 Kostbecher\n6 Tabletts, Lappen, 1 Tuch für die Lehrkraft\n6 Plakate mit der Tabelle Gläser, Saft, Wasser (Zeilen 1, 2, 4), 1 Plakat für die Rezeptkarte, 24 Zettel",
-  "notizen": "Didaktischer Schwerpunkt\n– Kern: Damit etwas gleich schmeckt, muss man bei mehr Gläsern Saft und Wasser gleich vervielfachen.\n– Gerechnet wird durch Verdoppeln und Zusammensetzen, nicht durch Malnehmen mit 24.\n– Zahlen bis 48.\nDifferenzierung\n– Basis: legt je Glas die Becherkarten und zählt.\n– Erweitert: rechnet rückwärts von 10 Bechern Saft und sucht zweite Wege.\n– Alle haben in der Gruppe eine Rolle und kosten.\nSicherheit und Hygiene\n– Vorab Allergien, Unverträglichkeiten und Verbote aus religiösen oder gesundheitlichen Gründen erfragen.\n– Hände waschen, saubere Gefäße, jeder Becher nur für ein Kind. Verschüttetes sofort aufwischen.\nWenn die Zeit knapp wird\n– Tilos Kanne nur als Vorführung mischen, Phase 6 auf zwei Fragen kürzen.\nFür frühe Kinder\n– Das Rezept für 6 Gläser finden.",
+  "material": "4 Liter Apfelsaft, Wasser\n7 Messbecher mit 30-ml-Strich, 30 Trinkgläser, 6 kleine Kannen und 1 große, etwa 100 Kostbecher\n6 Tabletts, Lappen\n6 Tabellenplakate (Gläser, Saft, Wasser; Zeilen 1, 2, 4), 1 Plakat für die Rezeptkarte, 24 Zettel",
+  "notizen": "Plan B\n– Ohne Lebensmittel wird mit Wasser und gefärbtem Wasser gemischt und die Farbe verglichen, nichts wird getrunken.\n– Wird die Zeit knapp, mischt nur die Lehrkraft Tilos Kanne.\nErwartet\n– Beim Kosten urteilen nicht alle gleich. Entscheidend ist die Begründung mit den Bechern.\nSicherheit und Hygiene\n– Vorab Allergien, Unverträglichkeiten und Verbote erfragen. Wer nicht trinken darf, misst und vergleicht mit den Augen.\n– Hände waschen, saubere Gefäße, jeder Becher nur für ein Kind, Verschüttetes sofort aufwischen.",
   "sachanalyse": "Menge und Verhältnis\n– Kinder lesen Zusammenhänge zwischen Größen aus Tabellen und sprechen mit „je mehr, desto mehr“ darüber [[flpmlsa]]\n– Menge und Preis ist ein typisches Beispiel für eine gleichmäßige Zuordnung [[flpmlsa]]\n– Nicht jede Zuordnung wächst gleichmäßig, ein nach Alter gestaffelter Preis ist ein Beispiel [[pkdfrivergl 2]]\n– Größere Packungen sind nicht immer verhältnismäßig günstiger, deshalb wird geprüft [[pkepkmog 1]]\nMessen und Gefäße\n– Messen mit Bechern zeigt das Prinzip des Messens gut [[pkepkmk]]\n– Beim Umfüllen bleibt die Menge gleich, auch wenn das Gefäß anders aussieht [[pkepkums 1]]\n– Ablesen ist immer ungenau, daher zählt der Füllstrich sorgfältig [[pkepkmk]]",
   "lernvoraussetzungen": "Die Kinder können verdoppeln bis 50, einen Messbecher bis zum Strich füllen und eine kleine Tabelle lesen.",
   "lv": {
@@ -482,7 +497,11 @@
     "tage": 7
    },
    {
-    "t": "Apfelsaft, Becher, Messbecher und Kannen besorgen, Messbecher bei 30 ml markieren",
+    "t": "Ausprobieren, ob der Unterschied zwischen 2 Saft zu 1 Wasser und 4 Saft zu 1 Wasser mit diesem Saft zu schmecken ist. Naturtrüben Saft wählen, wenn auch die Farbe helfen soll.",
+    "tage": 3
+   },
+   {
+    "t": "Apfelsaft, Becher, Gläser und Kannen besorgen, Messbecher bei 30 ml markieren",
     "tage": 2
    },
    {
@@ -565,64 +584,16 @@
     "saetze": 6,
     "liste": [
      {
-      "v": "Saft 1",
+      "v": "Saft",
       "r": "",
-      "bild": ""
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linejoin='round'><path d='M10 6l7 52h30l7-52z'/><path d='M14 24h36'/><circle cx='32' cy='41' r='9'/><path d='M32 32q1-6 7-6'/></svg>",
+      "n": 8
      },
      {
-      "v": "Saft 2",
+      "v": "Wasser",
       "r": "",
-      "bild": ""
-     },
-     {
-      "v": "Saft 3",
-      "r": "",
-      "bild": ""
-     },
-     {
-      "v": "Saft 4",
-      "r": "",
-      "bild": ""
-     },
-     {
-      "v": "Saft 5",
-      "r": "",
-      "bild": ""
-     },
-     {
-      "v": "Saft 6",
-      "r": "",
-      "bild": ""
-     },
-     {
-      "v": "Saft 7",
-      "r": "",
-      "bild": ""
-     },
-     {
-      "v": "Saft 8",
-      "r": "",
-      "bild": ""
-     },
-     {
-      "v": "Wasser 1",
-      "r": "",
-      "bild": ""
-     },
-     {
-      "v": "Wasser 2",
-      "r": "",
-      "bild": ""
-     },
-     {
-      "v": "Wasser 3",
-      "r": "",
-      "bild": ""
-     },
-     {
-      "v": "Wasser 4",
-      "r": "",
-      "bild": ""
+      "bild": "zeichen:wasser",
+      "n": 4
      }
     ]
    },
@@ -632,7 +603,47 @@
     "art": "text",
     "text": "Tabelle (Gläser, Saft, Wasser): 1, 2, 1 | 2, 4, 2 | 4, 8, 4 | 8, 16, 8 | 16, 32, 16 | 24, 48, 24.\n10 Becher Saft: 5 Gläser, 5 Becher Wasser.\n3 Gläser: 6 Becher Saft, 3 Becher Wasser."
    }
-  ]
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Der Krug mit 15 Bechern",
+   "min": 7,
+   "soz": [
+    "pa"
+   ],
+   "ort": "Tischgruppen",
+   "methoden": [
+    "Aufgaben bearbeiten"
+   ],
+   "tz": [
+    2
+   ],
+   "lehrer": "Sagt: „In meinen Krug passen 15 Messbecher. Wie viele davon sind Saft, wie viele Wasser? Legt mit den Karten.“\nFragt: „Für wie viele Gläser reicht das?“",
+   "kinder": "Legen Gruppen aus 2 Saft und 1 Wasser, bis es 15 Karten sind.\nZählen: „5 Gläser, 10 Becher Saft und 5 Becher Wasser.“",
+   "medien": [
+    {
+     "typ": "karten",
+     "ref": "k4",
+     "name": "Becherkarten"
+    },
+    {
+     "typ": "karten",
+     "ref": "k5",
+     "name": "Lösungen"
+    }
+   ],
+   "kommentar": "Gegeben ist die Gesamtmenge, gesucht sind beide Teile. Das verlangt, das Grundrezept als Paket zu denken, und lohnt sich, wenn das Klassenrezept zügig stand. Für das Stundenziel ist es nicht nötig."
+  },
+  "dida": {
+   "exemplar": "Die Schorle aus 2 Teilen Saft und 1 Teil Wasser steht für alle Rezepte und Mischungen, bei denen mehrere Zutaten gemeinsam wachsen müssen. Am Geschmack lässt sich merken, ob das Verhältnis erhalten blieb.",
+   "gegenwart": "Die Kinder mischen Schorle oder Sirup, helfen beim Backen und kennen „zu süß“ und „zu dünn“. Wie man ein Rezept für mehr Leute umrechnet, haben sie höchstens bei Erwachsenen gesehen.",
+   "zukunft": "Rezepte umrechnen, Farben mischen und später Maßstab und Dreisatz beruhen auf demselben Gedanken. Das Zusammensetzen von Tabellenzeilen bereitet das Malnehmen mit zerlegten Zahlen vor.",
+   "struktur": "Gläserzahl, Saftbecher und Wasserbecher bilden drei Reihen. Für jedes Glas kommen 2 Saft und 1 Wasser dazu, deshalb verdoppeln sich beim Verdoppeln alle drei, und zwei Zeilen lassen sich addieren. Der Geschmack hängt nur davon ab, wie Saft und Wasser zueinander stehen.",
+   "zugang": "Zuerst schmecken die Kinder das richtige Glas und haben damit einen eigenen Maßstab. Tilos Vorschlag klingt vernünftig, weil er ja mehr Saft nimmt, und wird am Becher überprüfbar.",
+   "reduktion": "Gemessen wird in Messbechern, nicht in Millilitern. Das Wort Verhältnis und die Schreibweise 2 zu 1 bleiben weg, gesprochen wird von „zu jedem Glas“. Die Zahlen reichen bis 48 und entstehen durch Verdoppeln und Addieren.",
+   "methodik": "Erst wird gemischt und gekostet, dann die falsche Verdopplung geprüft, erst danach die Tabelle geschrieben: Die Zeilen bekommen so einen erlebten Sinn. Beim Rezept für vier Gläser dreht sich die Reihenfolge um, die Zahlen kommen vor dem Gießen. Rollen in der Vierergruppe verhindern, dass ein Kind allein misst.",
+   "diff": "Alle haben eine Rolle, kosten und füllen die Tabelle. Basis legt je Glas 2 Saftkarten und 1 Wasserkarte, Erweitert sagt Mengen vorab an, rechnet von den Saftbechern zurück und sucht zweite Wege. Wer bei 4 Gläsern um 1 oder 2 weiterzählt, legt wieder Karten.",
+   "schwierig": "Nur der Saft wird vermehrt: Je Glas ein Kartenpäckchen legen und die Wasserkarten zählen. Von 16 auf 24 Gläser wird nochmals verdoppelt: Die Zeile für 8 Gläser wird neben die für 16 gelegt. Die Becher werden verschieden voll gefüllt: Der Prüfer schaut in Augenhöhe auf den Strich."
+  }
  },
  "blaetter": []
 }

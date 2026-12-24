@@ -158,7 +158,7 @@
     "medien": [
      {
       "typ": "frei",
-      "name": "Rechengeld: 6 Hunderter, 2 Zehner, 4 Einer"
+      "name": "Rechengeld: 6 Hunderterscheine, 2 Zehnerscheine, 4 Ein-Euro-Münzen"
      },
      {
       "typ": "frei",
@@ -189,13 +189,18 @@
       "ref": "b1"
      },
      {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Rollenkarten"
+     },
+     {
       "typ": "frei",
-      "name": "je Gruppe: Rechengeld mit 7 Hundertern, 35 Zehnern und 35 Einern"
+      "name": "je Gruppe Rechengeld: 7 Hunderter, 35 Zehner, 35 Einer"
      },
      {
       "typ": "werkz",
       "ref": "timer",
-      "name": "Timer"
+      "name": "Verteilzeit (18 Minuten)"
      }
     ],
     "kommentar": "Die Kinder führen das Wechseln selbst aus, bevor es eine Schreibweise dafür gibt. Das Protokoll hält für jede Stelle dieselben vier Fragen fest und bereitet so die Zeilen der schriftlichen Rechnung vor. Erwartete Schwierigkeit: Manche wollen die Einer vor den Zehnern verteilen. Dann wird die Regel am Geld besprochen.",
@@ -207,6 +212,16 @@
      "Fertig, wenn jede Klasse gleich viel hat und alle Zeilen ausgefüllt sind.",
      "Zählt die vier Anteile zusammen. Kommt 624 heraus?",
      "Verteilprotokoll"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Verteilt 624 Euro. Im Protokoll steht die erste Angabe schon da, die Rollen bleiben fest."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Verteilt danach 732 Euro und sagt vor jedem Wechseln voraus, wie viele Scheine danach in der Kasse liegen."
+     }
     ]
    },
    {
@@ -228,12 +243,13 @@
     "kinder": "Zeigen das Verteilen und erklären das Wechseln.\nOrdnen zu: „Die 1 im Ergebnis ist der Hunderterschein für jede Klasse.“ „Die 2 sind die übrigen Hunderter.“\nSprechen den letzten Teil der Rechnung selbst: „6 mal 4 ist 24, 24 minus 24 ist 0.“",
     "medien": [
      {
-      "typ": "frei",
-      "name": "großes Demonstrationsgeld oder Magnetgeld"
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Tafelbild"
      },
      {
       "typ": "frei",
-      "name": "Tafel mit H, Z, E über den Ziffern"
+      "name": "großes Demonstrationsgeld oder Magnetgeld"
      }
     ],
     "kommentar": "Jede Zeile der Rechnung bekommt eine Handlung, die die Kinder gerade selbst gemacht haben. Eine feste Sprechweise hilft, alle Schritte in der richtigen Reihenfolge auszuführen [[pkemhdivw]]."
@@ -248,7 +264,9 @@
     "methoden": [
      "Bewegungspause"
     ],
-    "tz": [],
+    "tz": [
+     4
+    ],
     "lehrer": "Ruft Aufgaben zum Teilen in vier Teile: „Klatscht 12 geteilt durch 4.“ „Hüpft 20 geteilt durch 4.“",
     "kinder": "Klatschen, hüpfen und nennen die Ergebnisse. Schütteln Arme und Beine aus.",
     "medien": [],
@@ -270,7 +288,7 @@
      3
     ],
     "lehrer": "Verteilt das Blatt und sagt: „Timo und Aiko teilen 852 durch 3. Sie schreiben es ganz verschieden auf.“\nFragt: „Wo findest du Timos Rechenschritte in Aikos Rechnung wieder?“\nSammelt kurz: „Was rechnet Aiko statt 600 : 3 = 200? Warum geht das auch?“",
-    "kinder": "Markieren zuerst allein, dann zu zweit, zusammengehörige Schritte in derselben Farbe.\nErklären: „Aiko rechnet 6 : 3 = 2. Die 2 steht an der Hunderterstelle, darum sind es 200.“\nNennen den Unterschied: „Timo muss am Ende plus rechnen, bei Aiko steht das Ergebnis schon da.“",
+    "kinder": "Markieren zuerst allein, dann zu zweit, zusammengehörige Schritte in derselben Farbe.\nErklären: „Aiko fragt nur: Wie oft passt die 3 in die 8? Zweimal, sie nimmt 6 weg. Die 2 steht bei den Hundertern, darum sind es 200.“\nNennen den Unterschied: „Timo muss am Ende plus rechnen, bei Aiko steht das Ergebnis schon da.“",
     "medien": [
      {
       "typ": "blatt",
@@ -278,7 +296,7 @@
      },
      {
       "typ": "frei",
-      "name": "drei Buntstifte je Kind"
+      "name": "je Kind Buntstifte in Blau, Rot und Grün"
      }
     ],
     "kommentar": "Die Kinder knüpfen an das schrittweise Rechnen an, das sie kennen [[pkbsr 6]]. Der Vergleich zeigt, dass beim Verfahren dieselben Teilaufgaben gerechnet werden, nur ziffernweise notiert.",
@@ -322,7 +340,7 @@
      {
       "typ": "werkz",
       "ref": "timer",
-      "name": "Timer"
+      "name": "Übungszeit (18 Minuten)"
      }
     ],
     "kommentar": "Die Aufgaben steigen von Zahlen ohne Rest über die kleine erste Ziffer und die Null im Ergebnis bis zum Rest. Besonders die Null lassen Kinder häufig weg [[pkemhdiv3 pkemhdiv3:1]]. Geübt werden wenige Aufgaben mit Verständnis statt vieler Päckchen.",
@@ -334,6 +352,16 @@
      "Fertig, wenn deine Sternstufe gerechnet und eine Probe gemacht ist.",
      "Probe: Ergebnis mal Divisor, dann vergleichen.",
      "Übungsblatt „Schriftlich dividieren“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Rechnet Aufgabe 1 und die Probe, bei Bedarf am Lehrertisch mit Rechengeld und mit H, Z, E über den Ziffern."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Rechnet Aufgabe 2 und 3, prüft Marvins Rechnung und erfindet eine Aufgabe mit einer Null im Ergebnis."
+     }
     ]
    },
    {
@@ -366,8 +394,8 @@
     "kommentar": "Am fremden Fehler zeigt sich, ob die Kinder den Sinn der Schritte verstanden haben. Die Daumenprobe gibt Hinweise, wer in der nächsten Stunde noch mit Geld weiterarbeitet."
    }
   ],
-  "material": "Je Vierergruppe: Rechengeld (7 Hunderter, 35 Zehner, 35 Einer), Verteilprotokoll für jedes Kind\nJedes Kind: Blatt „Timo und Aiko“, Übungsblatt „Schriftlich dividieren“, drei Buntstifte\nFür die Tafel: großes Demonstrationsgeld oder Magnetgeld\nTimer",
-  "notizen": "Didaktischer Schwerpunkt\n– Eine Einsicht: Es wird von der größten Stelle aus geteilt, und was übrig bleibt, wird in die nächstkleinere Stelle gewechselt.\n– Erst handeln, dann aufschreiben, dann vergleichen, dann üben. Das Verständnis hat Vorrang vor Tempo.\n\nDifferenzierung\n– Basis: vorausgefülltes Protokoll, Rechengeld auch in der Übung, Aufgaben ohne Rest, Stellenwerte H Z E über den Ziffern.\n– Erweitert: 732 Euro verteilen, Aufgaben mit zwei und drei Sternen, Marvins Fehler erklären.\n– Sprache: Die Wörter verteilen, übrig, wechseln und Stelle hängen mit Beispiel an der Tafel.\n– Kinder, die beim Einsdurcheins unsicher sind, legen sich eine Vielfachenliste an.\n\nWenn die Zeit knapp wird\n– Die Aufgabe 732 : 4 entfällt, in der Übung reichen zwei Sternstufen.\n– Die Reflexion mit Marvins Rechnung bleibt.",
+  "material": "Je Vierergruppe: Rechengeld (7 Hunderterscheine, 35 Zehnerscheine, 35 Ein-Euro-Münzen)\nJe Kind: Verteilprotokoll, Blatt „Timo und Aiko“, Übungsblatt „Schriftlich dividieren“, Buntstifte in Blau, Rot und Grün\nFür die Tafel: großes Demonstrationsgeld oder Magnetgeld\nTimer",
+  "notizen": "Plan B\n– Kein Rechengeld: Stellenwertmaterial (Platten, Stangen, Würfel) verteilen.\n– Zeit knapp: 732 : 4 entfällt, in der Übung reichen zwei Sternstufen. Die Reflexion mit Marvins Rechnung bleibt.\nErwartete Ergebnisse\n– 624 : 4 = 156. 732 : 4 = 183. 852 : 3 = 284.\n– Übung: 234, 242, 142. 589, 520. 1 249 R 5, 312 R 1. Marvin: richtig ist 786.\nOrganisation\n– Kinder, die beim Einsdurcheins unsicher sind, schreiben sich vor der Übung eine Vielfachenliste.\n– Das Geld vor der Bewegungspause zurück in die Tüten.",
   "sachanalyse": "Das Verfahren\n– Begonnen wird beim größten Stellenwert des Dividenden: Für jede Stelle wird geprüft, welches größtmögliche Vielfache des Divisors hineinpasst [[pkbsr 6]]\n– Bei 624 : 4 passt die 4 einmal in die 6 Hunderter, 2 Hunderter bleiben übrig [[pkbsmdm 5]]\n– Die übrigen Hunderter werden in 20 Zehner entbündelt und mit den 2 Zehnern zu 22 Zehnern zusammengefasst, ebenso geht es bei den Einern weiter [[pkbsmdm 5–6]]\n– Bleibt an der letzten Stelle etwas übrig, wird es als Rest hinter das Ergebnis geschrieben [[pkemhdivw]]\nVerbindung zum schrittweisen Rechnen\n– Das Verfahren knüpft an die halbschriftliche Strategie „Schrittweise“ an, notiert wird aber ziffernweise [[pkbsr 6]]\n– Beim schrittweisen Rechnen wird die Zerlegung frei gewählt, beim schriftlichen sind die Teildividenden vorgegeben [[pkbsr 6]]\n– Beim schrittweisen Rechnen müssen die Teilergebnisse am Ende addiert werden, zum Beispiel 100 + 50 + 6 [[pkbsmdm 6]]\nSchwierige Stellen und typische Fehler\n– Die schriftliche Division gilt als das schwierigste schriftliche Verfahren, Verständnis soll wichtiger sein als langes Automatisieren [[pkemhdivw]]\n– Wird nicht das größte Vielfache des Divisors genutzt, wird das Ergebnis häufig zu groß [[pkemhdiv4 1–4]]\n– Nullen, die im Ergebnis notiert werden müssen, lassen Kinder häufig weg [[pkemhdiv3 pkemhdiv3:1]]\n– Ist die erste Ziffer kleiner als der Divisor, wird die nächstkleinere Stelle gleich dazugenommen [[pkemhdiv2 2–3]]\nHilfen\n– Stellenwerte T H Z E und Pfeile unterstützen am Anfang die stellengerechte Notation [[pkemhdiv2 1]]\n– Mit der Umkehraufgabe, also schriftlicher Multiplikation, wird das Ergebnis geprüft [[pkemhdiv2 2–3]]",
   "lernvoraussetzungen": "Die Kinder beherrschen die Grundaufgaben der Multiplikation und Division, kennen Hunderter, Zehner und Einer und das Wechseln von Geld, haben halbschriftlich schrittweise dividiert und schriftlich subtrahiert. Die schriftliche Notation der Division ist neu.",
   "lv": {
@@ -449,6 +477,92 @@
    "Der Schüler kann durch den Vergleich von Timos und Aikos Rechnung zutreffend Timos Rechenschritte den Zeilen der schriftlichen Rechnung zuordnen.",
    "Der Schüler kann mit der Sprechweise auf dem Blatt richtig schriftliche Divisionen durch einstellige Zahlen berechnen.",
    "Der Schüler kann am Beispiel von Marvins Rechnung nachvollziehbar einen Fehler beim schriftlichen Dividieren erklären."
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Rollenkarten fürs Verteilen",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Klasse 1",
+      "r": "",
+      "bild": "zeichen:holen"
+     },
+     {
+      "v": "Klasse 2",
+      "r": "",
+      "bild": "zeichen:holen"
+     },
+     {
+      "v": "Klasse 3",
+      "r": "",
+      "bild": "zeichen:holen"
+     },
+     {
+      "v": "Bank und Klasse 4",
+      "r": "",
+      "bild": "zeichen:tauschen"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Tafelbild: Verteilen und aufschreiben",
+    "art": "text",
+    "text": "624 : 4 = 156        H Z E über die Ziffern\n\nSo sprichst du:\nIch beginne mit der größten Stelle.\n4 passt 1-mal in die 6.  1 · 4 = 4.  6 − 4 = 2.\nIch hole die 2 herunter: 22.\n4 passt 5-mal in die 22.  5 · 4 = 20.  22 − 20 = 2.\nIch hole die 4 herunter: 24.\n4 passt 6-mal in die 24.  6 · 4 = 24.  24 − 24 = 0.\nProbe: 156 · 4 = 624\n\nWörter: verteilen, übrig, wechseln, Stelle"
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Wie viele Stellen hat das Ergebnis?",
+   "min": 8,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Think-Pair-Share"
+   ],
+   "tz": [
+    4
+   ],
+   "lehrer": "Schreibt an: 842 : 2, 148 : 4, 2 812 : 4, 936 : 9.\nSagt: „Rechnet noch nicht. Sagt voraus, wie viele Stellen jedes Ergebnis hat, und begründet es. Dann prüft mit der Rechnung.“",
+   "kinder": "Überlegen erst allein, dann zu zweit, zum Beispiel: „Die 4 passt nicht in die 1 Hunderter. Also nur Zehner und Einer.“\nRechnen zur Probe: 421, 37, 703 und 104.\nFinden bei 703 und 104 die Null in der Mitte.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "Tafel mit den vier Aufgaben"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn die Übung früh fertig ist. Wer die Stellenzahl vorher festlegt, hat eine Kontrolle gegen ausgelassene Nullen und überflüssige Ziffern."
+  },
+  "dida": {
+   "exemplar": "An 624 : 4 lässt sich das ganze Verfahren zeigen: Bei Hundertern und Zehnern bleibt jeweils etwas übrig, das gewechselt werden muss, und am Ende geht es auf. Dieselben vier Schritte gelten für jede noch so große Zahl mit einstelligem Teiler.",
+   "gegenwart": "Geld gerecht aufzuteilen kennen Viertklässler von der Klassenkasse, vom Taschengeld oder vom gemeinsamen Geschenk. Sie wissen, dass man einen Hunderter in Zehner wechseln kann, verbinden das aber noch nicht mit einer Rechnung auf dem Papier.",
+   "zukunft": "Das Verfahren wird in der weiterführenden Schule auf mehrstellige Teiler, Kommazahlen und das Umwandeln von Brüchen ausgedehnt. Auch dort gilt: verteilen, Rest in die nächstkleinere Einheit wechseln, weiter verteilen.",
+   "struktur": "Geteilt wird von der größten Stelle aus. Jeder Schritt hängt vom vorigen ab, weil dessen Rest, mal zehn genommen, zur nächsten Ziffer dazukommt. Malnehmen und Abziehen stellen fest, was verteilt wurde und was übrig ist.",
+   "zugang": "Sechs Hunderter für vier Klassen gehen sichtbar nicht auf. Diese Störung liegt stumm in der Kreismitte, bevor eine Schreibweise erscheint. Das Wechseln bei der Bank ist eine Handlung, die die Kinder selbst vorschlagen können.",
+   "reduktion": "Der Teiler ist einstellig, das Geld bildet Hunderter, Zehner und Einer ab. Null in der Mitte des Ergebnisses kommt beim Verteilen noch nicht vor, erst beim Üben und in der Reserve. Das Geld veranschaulicht nur das Verteilen; beim Aufteilen in Gruppen wäre eine andere Deutung nötig, die hier bewusst wegbleibt.",
+   "methodik": "Die Reihenfolge ist Handeln, Protokoll, Schreibweise, Vergleich mit dem schrittweisen Rechnen, Üben. Würde die Lehrkraft das Verfahren zuerst vormachen, hätten die Zeilen keine Bedeutung. Vierergruppen mit festen Rollen passen zu vier Klassen, und das Protokoll zwingt nach jeder Stelle zum Anhalten.",
+   "diff": "Alle verteilen 624 Euro, vergleichen Timo und Aiko und rechnen schriftlich. Die Basis hat Rechengeld auch in der Übung und die Aufgaben mit einem Stern. Erweitert verteilt 732 Euro, rechnet mit Rest und erfindet eine Aufgabe. Entschieden wird nach dem Verteilen: Wer das Wechseln nicht erklären kann, beginnt die Übung am Lehrertisch.",
+   "schwierig": "Die Gruppe beginnt bei den Einern: die Ein-Euro-Münzen liegen lassen und fragen, was mit übrigen Hundertern dann geschieht. Die heruntergeholte Ziffer wird als Rest gelesen: am Protokoll zeigen, dass aus 2 Hundertern 20 Zehner werden und erst dann die 2 dazukommen. Beim Üben rutschen die Ziffern: ins Karo schreiben, je Ziffer ein Kästchen."
+  },
+  "vorher": [
+   {
+    "t": "Rechengeld je Gruppe abzählen (7 Hunderter, 35 Zehner, 35 Einer) und in Tüten packen",
+    "tage": 2
+   },
+   {
+    "t": "Verteilprotokoll, Timo und Aiko und Übungsblatt für jedes Kind kopieren",
+    "tage": 1
+   },
+   {
+    "t": "Rollenkarten drucken und schneiden, Demonstrationsgeld bereitlegen",
+    "tage": 1
+   }
   ]
  },
  "blaetter": [
@@ -523,7 +637,7 @@
      "anw": "Jede Klasse bekommt … Euro. Prüft: Zählt die vier Anteile zusammen.",
      "loesung": "Jede Klasse bekommt 156 Euro. 156 + 156 + 156 + 156 = 624",
      "niveau": 0,
-     "z": 2,
+     "z": 4,
      "lin": "",
      "typ": "aufgabe"
     },
@@ -581,7 +695,7 @@
      "anw": "Was macht ihr, wenn an einer Stelle etwas übrig bleibt?",
      "loesung": "Was übrig ist, wechseln wir in die nächstkleinere Stelle und verteilen weiter.",
      "niveau": 0,
-     "z": 2,
+     "z": 4,
      "lin": "",
      "typ": "aufgabe"
     }
@@ -598,7 +712,7 @@
    },
    "bs": [
     {
-     "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22600%22%20height%3D%22250%22%20viewBox%3D%220%200%20600%20250%22%20font-family%3D%22Arial%2C%20sans-serif%22%20fill%3D%22%231d2733%22%3E%3Crect%20x%3D%222%22%20y%3D%222%22%20width%3D%22280%22%20height%3D%22246%22%20rx%3D%2210%22%20fill%3D%22none%22%20stroke%3D%22%239aa3ad%22%20stroke-width%3D%221.5%22/%3E%3Ctext%20x%3D%22142.0%22%20y%3D%2228%22%20font-size%3D%2219%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%3ETimo%3C/text%3E%3Ctext%20x%3D%22142.0%22%20y%3D%2248%22%20font-size%3D%2214%22%20font-weight%3D%22normal%22%20text-anchor%3D%22middle%22%3Erechnet%20schrittweise%3C/text%3E%3Ctext%20x%3D%22150%22%20y%3D%2290%22%20font-size%3D%2221%22%20font-weight%3D%22normal%22%20text-anchor%3D%22end%22%3E600%20%3A%203%20%3D%3C/text%3E%3Ctext%20x%3D%22215%22%20y%3D%2290%22%20font-size%3D%2221%22%20font-weight%3D%22normal%22%20text-anchor%3D%22end%22%3E200%3C/text%3E%3Ctext%20x%3D%22150%22%20y%3D%22128%22%20font-size%3D%2221%22%20font-weight%3D%22normal%22%20text-anchor%3D%22end%22%3E240%20%3A%203%20%3D%3C/text%3E%3Ctext%20x%3D%22215%22%20y%3D%22128%22%20font-size%3D%2221%22%20font-weight%3D%22normal%22%20text-anchor%3D%22end%22%3E80%3C/text%3E%3Ctext%20x%3D%22150%22%20y%3D%22166%22%20font-size%3D%2221%22%20font-weight%3D%22normal%22%20text-anchor%3D%22end%22%3E12%20%3A%203%20%3D%3C/text%3E%3Ctext%20x%3D%22215%22%20y%3D%22166%22%20font-size%3D%2221%22%20font-weight%3D%22normal%22%20text-anchor%3D%22end%22%3E4%3C/text%3E%3Ctext%20x%3D%22150%22%20y%3D%22214%22%20font-size%3D%2221%22%20font-weight%3D%22normal%22%20text-anchor%3D%22middle%22%3E200%20%2B%2080%20%2B%204%20%3D%20284%3C/text%3E%3Crect%20x%3D%22318%22%20y%3D%222%22%20width%3D%22280%22%20height%3D%22246%22%20rx%3D%2210%22%20fill%3D%22none%22%20stroke%3D%22%239aa3ad%22%20stroke-width%3D%221.5%22/%3E%3Ctext%20x%3D%22458.0%22%20y%3D%2228%22%20font-size%3D%2219%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%3EAiko%3C/text%3E%3Ctext%20x%3D%22458.0%22%20y%3D%2248%22%20font-size%3D%2214%22%20font-weight%3D%22normal%22%20text-anchor%3D%22middle%22%3Erechnet%20schriftlich%3C/text%3E%3Ctext%20x%3D%22410%22%20y%3D%2282%22%20font-size%3D%2221%22%20font-weight%3D%22normal%22%20text-anchor%3D%22middle%22%3E2%3C/text%3E%3Ctext%20x%3D%22390%22%20y%3D%2282%22%20font-size%3D%2221%22%20font-weight%3D%22normal%22%20text-anchor%3D%22middle%22%3E5%3C/text%3E%3Ctext%20x%3D%22370%22%20y%3D%2282%22%20font-size%3D%2221%22%20font-weight%3D%22normal%22%20text-anchor%3D%22middle%22%3E8%3C/text%3E%3Ctext%20x%3D%22438.0%22%20y%3D%2282%22%20font-size%3D%2221%22%20font-weight%3D%22normal%22%20text-anchor%3D%22middle%22%3E%3A%3C/text%3E%3Ctext%20x%3D%22458.0%22%20y%3D%2282%22%20font-size%3D%2221%22%20font-weight%3D%22normal%22%20text-anchor%3D%22middle%22%3E3%3C/text%3E%3Ctext%20x%3D%22482.0%22%20y%3D%2282%22%20font-size%3D%2221%22%20font-weight%3D%22normal%22%20text-anchor%3D%22middle%22%3E%3D%3C/text%3E%3Ctext%20x%3D%22550%22%20y%3D%2282%22%20font-size%3D%2221%22%20font-weight%3D%22normal%22%20text-anchor%3D%22middle%22%3E4%3C/text%3E%3Ctext%20x%3D%22530%22%20y%3D%2282%22%20font-size%3D%2221%22%20font-weight%3D%22normal%22%20text-anchor%3D%22middle%22%3E8%3C/text%3E%3Ctext%20x%3D%22510%22%20y%3D%2282%22%20font-size%3D%2221%22%20font-weight%3D%22normal%22%20text-anchor%3D%22middle%22%3E2%3C/text%3E%3Ctext%20x%3D%22370%22%20y%3D%22107%22%20font-size%3D%2221%22%20font-weight%3D%22normal%22%20text-anchor%3D%22middle%22%3E6%3C/text%3E%3Ctext%20x%3D%22350%22%20y%3D%22107%22%20font-size%3D%2221%22%20font-weight%3D%22normal%22%20text-anchor%3D%22middle%22%3E%E2%88%92%3C/text%3E%3Cline%20x1%3D%22341%22%20y1%3D%22113%22%20x2%3D%22379%22%20y2%3D%22113%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%221.6%22/%3E%3Ctext%20x%3D%22390%22%20y%3D%22132%22%20font-size%3D%2221%22%20font-weight%3D%22normal%22%20text-anchor%3D%22middle%22%3E5%3C/text%3E%3Ctext%20x%3D%22370%22%20y%3D%22132%22%20font-size%3D%2221%22%20font-weight%3D%22normal%22%20text-anchor%3D%22middle%22%3E2%3C/text%3E%3Ctext%20x%3D%22390%22%20y%3D%22157%22%20font-size%3D%2221%22%20font-weight%3D%22normal%22%20text-anchor%3D%22middle%22%3E4%3C/text%3E%3Ctext%20x%3D%22370%22%20y%3D%22157%22%20font-size%3D%2221%22%20font-weight%3D%22normal%22%20text-anchor%3D%22middle%22%3E2%3C/text%3E%3Ctext%20x%3D%22350%22%20y%3D%22157%22%20font-size%3D%2221%22%20font-weight%3D%22normal%22%20text-anchor%3D%22middle%22%3E%E2%88%92%3C/text%3E%3Cline%20x1%3D%22341%22%20y1%3D%22163%22%20x2%3D%22399%22%20y2%3D%22163%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%221.6%22/%3E%3Ctext%20x%3D%22410%22%20y%3D%22182%22%20font-size%3D%2221%22%20font-weight%3D%22normal%22%20text-anchor%3D%22middle%22%3E2%3C/text%3E%3Ctext%20x%3D%22390%22%20y%3D%22182%22%20font-size%3D%2221%22%20font-weight%3D%22normal%22%20text-anchor%3D%22middle%22%3E1%3C/text%3E%3Ctext%20x%3D%22410%22%20y%3D%22207%22%20font-size%3D%2221%22%20font-weight%3D%22normal%22%20text-anchor%3D%22middle%22%3E2%3C/text%3E%3Ctext%20x%3D%22390%22%20y%3D%22207%22%20font-size%3D%2221%22%20font-weight%3D%22normal%22%20text-anchor%3D%22middle%22%3E1%3C/text%3E%3Ctext%20x%3D%22370%22%20y%3D%22207%22%20font-size%3D%2221%22%20font-weight%3D%22normal%22%20text-anchor%3D%22middle%22%3E%E2%88%92%3C/text%3E%3Cline%20x1%3D%22361%22%20y1%3D%22213%22%20x2%3D%22419%22%20y2%3D%22213%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%221.6%22/%3E%3Ctext%20x%3D%22410%22%20y%3D%22232%22%20font-size%3D%2221%22%20font-weight%3D%22normal%22%20text-anchor%3D%22middle%22%3E0%3C/text%3E%3C/svg%3E",
+     "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22600%22%20height%3D%22250%22%20viewBox%3D%220%200%20600%20250%22%20font-family%3D%22Arial%2C%20sans-serif%22%20fill%3D%22%231d2733%22%3E%3Crect%20x%3D%222%22%20y%3D%222%22%20width%3D%22280%22%20height%3D%22246%22%20rx%3D%2210%22%20fill%3D%22none%22%20stroke%3D%22%239aa3ad%22%20stroke-width%3D%221.5%22/%3E%3Ctext%20x%3D%22142.0%22%20y%3D%2228%22%20font-size%3D%2219%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%3ETimo%3C/text%3E%3Ctext%20x%3D%22142.0%22%20y%3D%2248%22%20font-size%3D%2214%22%20text-anchor%3D%22middle%22%3Erechnet%20schrittweise%3C/text%3E%3Ctext%20x%3D%22150%22%20y%3D%2290%22%20font-size%3D%2221%22%20text-anchor%3D%22end%22%3E600%20%3A%203%20%3D%3C/text%3E%3Ctext%20x%3D%22215%22%20y%3D%2290%22%20font-size%3D%2221%22%20text-anchor%3D%22end%22%3E200%3C/text%3E%3Ctext%20x%3D%22150%22%20y%3D%22128%22%20font-size%3D%2221%22%20text-anchor%3D%22end%22%3E240%20%3A%203%20%3D%3C/text%3E%3Ctext%20x%3D%22215%22%20y%3D%22128%22%20font-size%3D%2221%22%20text-anchor%3D%22end%22%3E80%3C/text%3E%3Ctext%20x%3D%22150%22%20y%3D%22166%22%20font-size%3D%2221%22%20text-anchor%3D%22end%22%3E12%20%3A%203%20%3D%3C/text%3E%3Ctext%20x%3D%22215%22%20y%3D%22166%22%20font-size%3D%2221%22%20text-anchor%3D%22end%22%3E4%3C/text%3E%3Ctext%20x%3D%22150%22%20y%3D%22214%22%20font-size%3D%2221%22%20text-anchor%3D%22middle%22%3E200%20%2B%2080%20%2B%204%20%3D%20284%3C/text%3E%3Crect%20x%3D%22318%22%20y%3D%222%22%20width%3D%22280%22%20height%3D%22246%22%20rx%3D%2210%22%20fill%3D%22none%22%20stroke%3D%22%239aa3ad%22%20stroke-width%3D%221.5%22/%3E%3Ctext%20x%3D%22458.0%22%20y%3D%2228%22%20font-size%3D%2219%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%3EAiko%3C/text%3E%3Ctext%20x%3D%22458.0%22%20y%3D%2248%22%20font-size%3D%2214%22%20text-anchor%3D%22middle%22%3Erechnet%20schriftlich%3C/text%3E%3Ctext%20x%3D%22410%22%20y%3D%2282%22%20font-size%3D%2221%22%20text-anchor%3D%22middle%22%3E2%3C/text%3E%3Ctext%20x%3D%22390%22%20y%3D%2282%22%20font-size%3D%2221%22%20text-anchor%3D%22middle%22%3E5%3C/text%3E%3Ctext%20x%3D%22370%22%20y%3D%2282%22%20font-size%3D%2221%22%20text-anchor%3D%22middle%22%3E8%3C/text%3E%3Ctext%20x%3D%22438.0%22%20y%3D%2282%22%20font-size%3D%2221%22%20text-anchor%3D%22middle%22%3E%3A%3C/text%3E%3Ctext%20x%3D%22458.0%22%20y%3D%2282%22%20font-size%3D%2221%22%20text-anchor%3D%22middle%22%3E3%3C/text%3E%3Ctext%20x%3D%22482.0%22%20y%3D%2282%22%20font-size%3D%2221%22%20text-anchor%3D%22middle%22%3E%3D%3C/text%3E%3Ctext%20x%3D%22550%22%20y%3D%2282%22%20font-size%3D%2221%22%20text-anchor%3D%22middle%22%3E4%3C/text%3E%3Ctext%20x%3D%22530%22%20y%3D%2282%22%20font-size%3D%2221%22%20text-anchor%3D%22middle%22%3E8%3C/text%3E%3Ctext%20x%3D%22510%22%20y%3D%2282%22%20font-size%3D%2221%22%20text-anchor%3D%22middle%22%3E2%3C/text%3E%3Ctext%20x%3D%22370%22%20y%3D%22107%22%20font-size%3D%2221%22%20text-anchor%3D%22middle%22%3E6%3C/text%3E%3Ctext%20x%3D%22350%22%20y%3D%22107%22%20font-size%3D%2221%22%20text-anchor%3D%22middle%22%3E%E2%88%92%3C/text%3E%3Cline%20x1%3D%22341%22%20y1%3D%22113%22%20x2%3D%22379%22%20y2%3D%22113%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%221.6%22/%3E%3Ctext%20x%3D%22390%22%20y%3D%22132%22%20font-size%3D%2221%22%20text-anchor%3D%22middle%22%3E5%3C/text%3E%3Ctext%20x%3D%22370%22%20y%3D%22132%22%20font-size%3D%2221%22%20text-anchor%3D%22middle%22%3E2%3C/text%3E%3Ctext%20x%3D%22390%22%20y%3D%22157%22%20font-size%3D%2221%22%20text-anchor%3D%22middle%22%3E4%3C/text%3E%3Ctext%20x%3D%22370%22%20y%3D%22157%22%20font-size%3D%2221%22%20text-anchor%3D%22middle%22%3E2%3C/text%3E%3Ctext%20x%3D%22350%22%20y%3D%22157%22%20font-size%3D%2221%22%20text-anchor%3D%22middle%22%3E%E2%88%92%3C/text%3E%3Cline%20x1%3D%22341%22%20y1%3D%22163%22%20x2%3D%22399%22%20y2%3D%22163%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%221.6%22/%3E%3Ctext%20x%3D%22410%22%20y%3D%22182%22%20font-size%3D%2221%22%20text-anchor%3D%22middle%22%3E2%3C/text%3E%3Ctext%20x%3D%22390%22%20y%3D%22182%22%20font-size%3D%2221%22%20text-anchor%3D%22middle%22%3E1%3C/text%3E%3Ctext%20x%3D%22410%22%20y%3D%22207%22%20font-size%3D%2221%22%20text-anchor%3D%22middle%22%3E2%3C/text%3E%3Ctext%20x%3D%22390%22%20y%3D%22207%22%20font-size%3D%2221%22%20text-anchor%3D%22middle%22%3E1%3C/text%3E%3Ctext%20x%3D%22370%22%20y%3D%22207%22%20font-size%3D%2221%22%20text-anchor%3D%22middle%22%3E%E2%88%92%3C/text%3E%3Cline%20x1%3D%22361%22%20y1%3D%22213%22%20x2%3D%22419%22%20y2%3D%22213%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%221.6%22/%3E%3Ctext%20x%3D%22410%22%20y%3D%22232%22%20font-size%3D%2221%22%20text-anchor%3D%22middle%22%3E0%3C/text%3E%3C/svg%3E",
      "ratio": 0.4167,
      "breite": 90,
      "align": "mitte",
@@ -616,9 +730,9 @@
     },
     {
      "anw": "Was rechnet Aiko statt 600 : 3 = 200? Warum geht das auch?",
-     "loesung": "Aiko rechnet 6 : 3 = 2. Die 2 steht an der Hunderterstelle und bedeutet 200.",
+     "loesung": "Sie fragt: Wie oft passt die 3 in die 8? 2-mal, denn 6 : 3 = 2. Die 2 steht bei den Hundertern, also 200.",
      "niveau": 1,
-     "z": 2,
+     "z": 3,
      "lin": "",
      "typ": "aufgabe"
     },
@@ -626,7 +740,7 @@
      "anw": "Was ist bei beiden gleich? Was ist verschieden?",
      "loesung": "Gleich: Beide teilen zuerst die Hunderter, dann die Zehner, dann die Einer und bekommen 284. Verschieden: Timo schreibt ganze Zahlen und rechnet am Ende plus. Aiko schreibt einzelne Ziffern.",
      "niveau": 2,
-     "z": 2,
+     "z": 4,
      "lin": "",
      "typ": "aufgabe"
     },
@@ -634,7 +748,7 @@
      "anw": "Timo könnte 852 auch anders zerlegen, Aiko nicht. Finde eine andere Zerlegung für Timo.",
      "loesung": "Zum Beispiel 750 : 3 = 250 und 102 : 3 = 34, zusammen 284.",
      "niveau": 3,
-     "z": 1,
+     "z": 3,
      "lin": "",
      "typ": "aufgabe"
     }
@@ -755,18 +869,18 @@
      ]
     },
     {
-     "anw": "Marvin rechnet 2 358 : 3 = 6 186. Überschlage, finde seinen Fehler und gib ihm einen Tipp.",
-     "loesung": "Überschlag: 2 400 : 3 = 800. Richtig ist 786. Marvin hat in die 23 die 3 nur 6-mal genommen, der Rest 5 ist größer als 3. Tipp: Der Rest muss immer kleiner als der Divisor sein.",
-     "niveau": 3,
-     "z": 3,
-     "lin": "",
-     "typ": "aufgabe"
-    },
-    {
      "anw": "Probe: Rechne jedes Ergebnis aus Aufgabe 1 mal die Zahl, durch die du geteilt hast. Kommt wieder die erste Zahl heraus?",
      "loesung": "234 · 4 = 936, 242 · 3 = 726, 142 · 6 = 852",
      "niveau": 1,
      "z": 4,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Marvin rechnet 2 358 : 3 = 6 186. Überschlage, finde seinen Fehler und gib ihm einen Tipp.",
+     "loesung": "Überschlag: 2 400 : 3 = 800. Richtig ist 786. Marvin hat in die 23 die 3 nur 6-mal genommen, der Rest 5 ist größer als 3. Tipp: Der Rest muss immer kleiner als der Divisor sein.",
+     "niveau": 3,
+     "z": 3,
      "lin": "",
      "typ": "aufgabe"
     },

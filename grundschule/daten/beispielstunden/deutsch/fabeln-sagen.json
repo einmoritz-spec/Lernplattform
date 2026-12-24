@@ -1,12 +1,12 @@
 {
  "thema": "deutsch/fabeln-sagen",
  "titel": "Der Löwe und die Maus: Was lernen wir Menschen daraus?",
- "kurz": "Die Kinder ordnen die Fabel, beschreiben die Tiere und formulieren eine Lehre, die auch für Menschen gilt, ohne nur nachzuerzählen.",
+ "kurz": "Die Kinder ordnen die Fabel, beschreiben die Tiere und formulieren selbst eine Lehre, die auch für Menschen gilt.",
  "klasse": "3",
  "dauer": 45,
  "funktion": "Erarbeitung",
  "plan": {
-  "grobziel": "Typische Merkmale einer Fabel beschreiben und exemplarische Texte zuordnen",
+  "grobziel": "Merkmale einer Fabel am Beispiel „Der Löwe und die Maus“ beschreiben",
   "grobMeta": {
    "th": [
     "sach"
@@ -17,7 +17,7 @@
     "t": "typische Merkmale unterschiedlicher Textsorten beschreiben und exemplarische Texte zuordnen"
    }
   },
-  "grobziel2": "Eine Fabel auf ihre zentrale Aussage reduzieren und wiedergeben",
+  "grobziel2": "Eine Fabel aus ihren Sätzen rekonstruieren und die Rollen der Tiere mit Textstellen belegen",
   "grobMeta2": {
    "th": [
     "sach",
@@ -25,8 +25,8 @@
    ],
    "kb": "Lesen",
    "quelle": {
-    "id": "th10-d-6",
-    "t": "einen Text auf zentrale Textaussagen reduzieren und wiedergeben"
+    "id": "th26-d-15",
+    "t": "Texte rekonstruieren"
    }
   },
   "kinderziel": "Heute finden wir heraus, was wir Menschen von einer kleinen Maus lernen können.",
@@ -132,12 +132,14 @@
     "kinder": "Betrachten die Karten und nennen Eigenschaften, zum Beispiel „Der Löwe ist stark und gefährlich“ oder „Die Maus ist klein und flink“.\nVermuten: „Der Löwe hilft der Maus, weil er stärker ist.“ oder „Vielleicht hilft die Maus.“\nWiederholen das Ziel in eigenen Worten.",
     "medien": [
      {
-      "typ": "frei",
+      "typ": "karten",
+      "ref": "k1",
       "name": "Bildkarten Löwe und Maus"
      },
      {
-      "typ": "frei",
-      "name": "Tafel mit dem Kinderziel"
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Tafelbild"
      }
     ],
     "kommentar": "Die Vermutung „Nur der Starke kann helfen“ wird bewusst hervorgeholt. Die Fabel widerspricht ihr, dadurch entsteht ein echter Grund zum Lesen.",
@@ -159,7 +161,7 @@
      1,
      2
     ],
-    "lehrer": "Teilt das Blatt „Der Löwe und die Maus“ aus und klärt drei schwere Wörter: entgegnen (antworten), verschonen (nichts antun), sich erkenntlich zeigen (sich bedanken).\nLiest die Fabel für die Kinder am Gruppentisch mit Hilfebedarf einmal vor und setzt mit ihnen die Nummern 1 und 2. Alle anderen beginnen sofort selbst.\nGeht herum und fragt: „Woher weißt du, dass dieser Satz danach kommt?“\nWer fertig ist, erzählt dem Partnerkind die Fabel ohne Blatt.",
+    "lehrer": "Teilt das Blatt „Der Löwe und die Maus“ aus und klärt drei Wörter: entgegnen (antworten), verschonen (nichts antun), sich erkenntlich zeigen (sich bedanken).\nHolt die Kinder mit Hilfebedarf an einen Tisch, liest die Sätze leise vor und setzt mit ihnen die Nummern 1 und 2. Alle anderen beginnen sofort.\nGeht herum und fragt: „Woher weißt du, dass dieser Satz danach kommt?“\nLässt ein Paar, das fertig ist, sich die Fabel ohne Blatt erzählen.",
     "kinder": "Lesen die zehn Sätze, nummerieren sie zu zweit und lesen die Fabel dann in der neuen Reihenfolge leise vor.\nBegründen ihre Entscheidungen, zum Beispiel „Erst muss die Maus den Löwen wecken, dann wird er böse.“\nSchreiben auf, wie Löwe und Maus sind, und vergleichen mit dem Partnerkind.",
     "medien": [
      {
@@ -170,6 +172,16 @@
       "typ": "werkz",
       "ref": "timer",
       "name": "Timer"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Wörter und Prüffragen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Lösungen für die Lehrkraft"
      }
     ],
     "kommentar": "Beim Ordnen müssen die Kinder die Handlung nachvollziehen: Jede Entscheidung braucht einen Zusammenhang zwischen zwei Sätzen. Die Aufgabe zu den Eigenschaften lenkt den Blick auf das, was später für die Lehre wichtig ist.",
@@ -182,13 +194,22 @@
      "Fertig, wenn alle zehn Sätze eine Nummer haben und beide Tiere beschrieben sind.",
      "Lest die Fabel in eurer Reihenfolge vor und prüft, ob sie Sinn ergibt.",
      "Blatt „Der Löwe und die Maus“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Hört die Sätze am Tisch vorgelesen, setzt die ersten beiden Nummern gemeinsam und wählt die Wörter zu Löwe und Maus aus dem Wortspeicher."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Ordnet ohne Hilfe, schreibt zu einem Wort die Satznummer als Beleg (Aufgabe 3) und erzählt die Fabel ohne Blatt."
+     }
     ]
    },
    {
     "phase": "Verstehensphase: die Lehre",
     "min": 10,
     "soz": [
-     "ea",
      "pa",
      "kl"
     ],
@@ -201,20 +222,35 @@
      2,
      3
     ],
-    "lehrer": "Lässt ein Paar die Fabel in der richtigen Reihenfolge vorlesen und fragt: „Wer war am Anfang der Stärkere, wer am Ende?“\nTeilt das zweite Blatt aus und stellt die zwei Prüffragen vor: „Kommt ein Tier darin vor? Gilt der Satz auch für uns Menschen?“\nFragt nach dem Austausch: „Warum ist der Satz mit dem Netz noch keine Lehre?“\nHält an der Tafel fest: Fabel: kurz, Tiere reden wie Menschen, eine Lehre.",
-    "kinder": "Lesen vor und erklären: „Am Ende braucht der Löwe die Maus.“\nKreuzen erst allein an, vergleichen dann zu zweit und prüfen jeden Satz mit den beiden Fragen.\nErklären: „Das mit dem Netz erzählt nur, was passiert ist. Die Lehre gilt auch für uns.“\nNennen die drei Merkmale der Fabel am Beispiel.",
+    "lehrer": "Lässt ein Paar die Fabel in der richtigen Reihenfolge vorlesen und fragt: „Wer war am Anfang der Stärkere, wer am Ende?“\nSagt: „Was kann ein Mensch daraus lernen? Findet zu zweit einen Satz, in dem kein Tier vorkommt. Schreibt ihn auf die Rückseite.“\nTeilt dann Blatt 2 aus, stellt die zwei Prüffragen vor und lässt Aufgabe 1 ankreuzen und den eigenen Satz prüfen.\nFragt: „Warum ist der Satz mit dem Netz noch keine Lehre?“\nHält an der Tafel fest: Fabel: kurz, Tiere reden wie Menschen, man lernt etwas.",
+    "kinder": "Lesen vor und erklären: „Am Ende braucht der Löwe die Maus.“\nFormulieren zu zweit, zum Beispiel: „Auch Kleine können helfen.“\nKreuzen an und prüfen beide Sätze mit den Fragen.\nErklären: „Das mit dem Netz erzählt nur, was passiert ist. Die Lehre gilt auch für uns.“\nNennen die drei Merkmale der Fabel am Beispiel.",
     "medien": [
      {
       "typ": "blatt",
       "ref": "b2"
      },
      {
-      "typ": "frei",
-      "name": "Tafelbild: Merkmale der Fabel"
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Wörter und Prüffragen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Tafelbild"
      }
     ],
-    "kommentar": "Die Lehre wird leicht nur nacherzählt. Der Vergleich eines nacherzählenden mit einem allgemeinen Satz macht den Unterschied sichtbar, die Prüffragen geben ein Werkzeug, das auch bei anderen Fabeln trägt.",
-    "kommentarAp": "Erst allein, dann zu zweit, dann in der Klasse: So kann sich auch ein zurückhaltendes Kind auf eine geprüfte Antwort stützen."
+    "kommentar": "Die Lehre wird leicht nur nacherzählt. Weil die Paare erst selbst formulieren und dann prüfen, merken sie am eigenen Satz, ob er noch von der Maus oder schon von Menschen handelt.",
+    "kommentarAp": "Erst allein, dann zu zweit, dann in der Klasse: So kann sich auch ein zurückhaltendes Kind auf eine geprüfte Antwort stützen.",
+    "auftrag": [
+     "10 Minuten",
+     "Findet eine Lehre ohne Tiere, dann kreuzt an und prüft.",
+     "Zu zweit, dann in der Klasse",
+     "Prüffragen auf Blatt 2",
+     "Fertig, wenn euer Satz und ein Kreuz dastehen.",
+     "Prüft beide Sätze mit den zwei Fragen.",
+     "Eigene Lehre und Aufgabe 1 auf Blatt 2"
+    ]
    },
    {
     "phase": "Anschlussphase",
@@ -231,12 +267,17 @@
      3,
      4
     ],
-    "lehrer": "Stellt die Aufgaben mit einem, zwei und drei Sternen vor: „Alle beginnen mit einem Stern, danach wählt ihr weiter.“\nHilft mit Beispielen: „Wann hat dir schon einmal jemand geholfen, dem du das nicht zugetraut hast?“\nFragt Schnelle: „Fällt dir ein Fall ein, in dem die Lehre nicht stimmt?“",
-    "kinder": "Schreiben ein Beispiel aus ihrem Alltag auf, finden eine zweite Lehre oder prüfen, ob die Lehre immer stimmt.\nÄußern zum Beispiel „Mein kleiner Bruder hat meinen Schlüssel gefunden.“ oder „Nicht immer, weil manchmal wirklich niemand helfen kann.“",
+    "lehrer": "Stellt die Aufgaben 2 bis 4 mit einem, zwei und drei Sternen vor: „Alle beginnen mit einem Stern, danach wählt ihr weiter.“\nHilft mit Beispielen: „Wann hat jemand geholfen, dem man das nicht zugetraut hätte? Du darfst auch etwas erfinden.“\nFragt Schnelle: „Fällt dir ein Fall ein, in dem die Lehre nicht stimmt?“",
+    "kinder": "Schreiben ein erlebtes oder erdachtes Beispiel auf, finden eine zweite Lehre oder prüfen, ob die Lehre immer stimmt.\nSchreiben zum Beispiel „Mein kleiner Bruder hat meinen Schlüssel gefunden.“ oder „Nicht immer, weil manche Dinge zu schwer für Kleine sind.“",
     "medien": [
      {
       "typ": "blatt",
       "ref": "b2"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Lösungen für die Lehrkraft"
      }
     ],
     "kommentar": "Erst die Übertragung auf eigene Erfahrungen zeigt, ob die Lehre als allgemeine Aussage gemeint ist. Die Frage, ob sie immer stimmt, verhindert, dass Lehren einfach übernommen werden.",
@@ -270,17 +311,23 @@
     "kinder": "Teilen Beispiele und Meinungen und gehen aufeinander ein: „Ich sehe das anders, weil …“\nEntscheiden bei jedem Satz und begründen.\nBemerken: „Auch die kleine Maus konnte helfen.“\nSchätzen sich mit dem Daumen ein.",
     "medien": [
      {
-      "typ": "frei",
-      "name": "Tafel mit den Vermutungen vom Anfang"
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Prüfsätze für die Reflexion"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Tafelbild"
      }
     ],
     "kommentar": "Die drei Prüfsätze zeigen schnell, wer Lehre und Nacherzählung noch verwechselt. Der Rückgriff auf den Anfang macht den Lernzuwachs erlebbar.",
     "kommentarAp": "Im Kreis hören sich die Kinder gegenseitig zu. Die Daumenprobe ist schnell und erlaubt eine ehrliche Antwort."
    }
   ],
-  "material": "Für jedes Kind: Blatt „Der Löwe und die Maus“ und Blatt „Was lernen wir daraus?“\nTafel: Bildkarten Löwe und Maus (selbst gezeichnet oder gedruckt), drei Wörterklärungen, die zwei Prüffragen, Satzanfang „Das stimmt (nicht) immer, weil …“\nFür die Lehrkraft: drei Prüfsätze für die Reflexion, Timer",
-  "notizen": "Didaktischer Schwerpunkt\n– Eine Fertigkeit steht im Mittelpunkt: aus einer Geschichte mit Tieren eine Lehre für Menschen gewinnen.\n– Sagen und Märchen werden in dieser Stunde nur abgegrenzt, wenn Kinder danach fragen. Sie folgen in eigenen Stunden.\n\nDifferenzierung\n– Basis: Vorlesen der Fabel in der Kleingruppe, zwei gemeinsam gesetzte Nummern, Wortspeicher, Auswahl der Lehre aus drei Sätzen, Aufgabe mit einem Stern.\n– Erweitert: Nacherzählen ohne Blatt, Satznummer als Beleg, zweite Lehre finden, prüfen, ob die Lehre immer stimmt.\n– Sprache: entgegnen, verschonen und sich erkenntlich zeigen stehen mit kurzer Erklärung an der Tafel.\n– Kinder mit wenig Deutsch zeigen die Handlung mit Gesten.\n\nWenn die Zeit knapp wird\n– In der Anschlussphase genügt die Aufgabe mit einem Stern. Die Frage, ob die Lehre immer stimmt, wird mündlich in der Reflexion besprochen.",
-  "sachanalyse": "Die Fabel\n– In der Fabel verhalten sich und reden Tiere wie Menschen [[khm 62, 65–66]]\n– Aus einer Fabel kann man etwas lernen [[khm 62, 65–66]]\n– Fabeln sind sehr kurz [[khm 62, 65–66]]\n– Die Tiere haben feste Eigenschaften, zum Beispiel ist der Fuchs schlau und der Esel dumm [[lfbfab]]\n– „Der Löwe und die Maus“ kann in zehn Sätzen geordnet und dann mit eigenen Worten nacherzählt werden [[khm 33]]\nHerkunft und bekannte Dichter\n– Fabeln gibt es seit über 2500 Jahren, ein bekannter Dichter ist Äsop im alten Griechenland [[khm 63]]\n– Jean de La Fontaine schrieb im 17. Jahrhundert Fabeln [[spfab]]\n– Gotthold Ephraim Lessing wollte im 18. Jahrhundert, dass Schüler nach überlieferten Vorbildern selbst neue Fabeln erfinden [[spin06hpo 248]]\n– In seiner Fassung von „Der Fuchs und der Rabe“ ist das Fleisch vergiftet, die Fabel nimmt eine andere Wendung [[spin06hpo 248]]\nAbgrenzung zu Sage und Märchen\n– Die Sage greift wirkliche Ereignisse auf, schmückt sie fantasievoll aus und nennt Hinweise auf Zeit und Ort [[khm 62, 65–66]]\n– Im Märchen gibt es Zauberdinge und Wunder, das Gute siegt, Zeit und Ort bleiben ungenau [[khm 62, 65–66]]\n– Sagen wurden zuerst mündlich weitererzählt und sind sehr alt [[khm 66]]",
+  "material": "Je Kind Blatt 1 „Der Löwe und die Maus“ und Blatt 2 „Was lernen wir daraus?“, Bleistift\nTafel, Magnete, Timer",
+  "notizen": "Plan B\n– Zeit knapp: in der Anschlussphase genügt Aufgabe 2. Ob die Lehre immer stimmt, wird mündlich in der Reflexion besprochen.\n– Ordnen gelingt nicht: Sätze 1, 3, 8 und 9 gemeinsam setzen, den Rest zu zweit.\nErwartete Ergebnisse\n– Lehre ohne Tiere, zum Beispiel: Auch wer klein ist, kann einem Großen helfen.\nOrganisation\n– Partner sind die Sitznachbarn. Der Vorlesetisch steht am Rand.\n– Kinder mit wenig Deutsch zeigen die Handlung mit Gesten.",
+  "sachanalyse": "Die Fabel\n– Aus einer Fabel kann man etwas lernen [[khm 62, 65–66]]\n– In der Fabel verhalten sich und reden Tiere wie Menschen [[khm 62, 65–66]]\n– Fabeln sind sehr kurz [[khm 62, 65–66]]\n– Die Tiere haben feste Eigenschaften, zum Beispiel ist der Fuchs schlau und der Esel dumm [[lfbfab]]\n– „Der Löwe und die Maus“ kann in zehn Sätzen geordnet und dann mit eigenen Worten nacherzählt werden [[khm 33]]\nHerkunft und bekannte Dichter\n– Fabeln gibt es seit über 2500 Jahren, ein bekannter Dichter ist Äsop im alten Griechenland [[khm 63]]\n– Jean de La Fontaine schrieb im 17. Jahrhundert Fabeln [[spfab]]\n– Gotthold Ephraim Lessing wollte im 18. Jahrhundert, dass Schüler nach überlieferten Vorbildern selbst neue Fabeln erfinden [[spin06hpo 248]]\nAbgrenzung zu Sage und Märchen\n– Die Sage greift wirkliche Ereignisse auf, schmückt sie fantasievoll aus und nennt Hinweise auf Zeit und Ort [[khm 62, 65–66]]\n– Im Märchen gibt es Zauberdinge und Wunder, das Gute siegt, Zeit und Ort bleiben ungenau [[khm 62, 65–66]]",
   "lernvoraussetzungen": "Die Kinder können kurze Texte sinnverstehend lesen, haben Erfahrung mit Geschichten, in denen Tiere sprechen, und kennen Partnerarbeit. Was eine Lehre ist und dass sie auch für Menschen gilt, ist für viele neu.",
   "lv": {
    "vw": [
@@ -350,6 +397,92 @@
    "Die Schülerinnen und Schüler können mit Hilfe von Textstellen aus der Fabel passend die Eigenschaften von Löwe und Maus benennen.",
    "Die Schülerinnen und Schüler können mit Hilfe von zwei Prüffragen in einem allgemeingültigen Satz die Lehre der Fabel formulieren.",
    "Die Schülerinnen und Schüler können an Beispielen aus dem eigenen Alltag nachvollziehbar begründen, ob die Lehre immer stimmt."
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Neue Tiere, gleiche Lehre",
+   "min": 7,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Rollenspiel"
+   ],
+   "tz": [
+    3
+   ],
+   "lehrer": "Sagt: „Die Lehre soll bleiben: Auch Kleine können Großen helfen. Welche zwei Tiere könnten die Geschichte spielen? Erzählt sie in vier Sätzen: Treffen, Versprechen, Not, Hilfe.“\nLässt ein Paar erzählen und fragt: „Womit kann euer kleines Tier wirklich helfen?“",
+   "kinder": "Wählen zum Beispiel Elefant und Ameise oder Bär und Vogel und erzählen.\nBegründen: „Der Vogel sieht von oben, wo der Weg ist.“",
+   "medien": [],
+   "kommentar": "Lohnt sich für Klassen, die die Lehre schnell sicher haben. Wer die Tiere austauschen kann, ohne die Lehre zu verlieren, hat beide voneinander getrennt."
+  },
+  "dida": {
+   "exemplar": "„Der Löwe und die Maus“ zeigt den Bau vieler Fabeln besonders klar: zwei ungleiche Tiere, eine Begegnung, eine Umkehr. Weil die Umkehr so sichtbar ist, lässt sich an diesem Text der Schritt von der Geschichte zur Lehre üben, den die Kinder bei jeder weiteren Fabel brauchen.",
+   "gegenwart": "In der dritten Klasse erleben Kinder, dass Größe und Alter zählen: beim Sport, auf dem Schulhof, unter Geschwistern. Oft wird ihnen nicht zugetraut zu helfen, oder sie trauen es Jüngeren nicht zu.",
+   "zukunft": "Eine Aussage von den Figuren abzulösen ist die Grundlage für das Deuten späterer Texte, auch von Parabeln und Gedichten. Das Belegen mit Satznummern bereitet das Zitieren mit Textstellen vor.",
+   "struktur": "Die Fabel hat zwei Ebenen. Auf der ersten handeln Löwe und Maus, auf der zweiten ist von Menschen die Rede. Verbunden sind beide durch die Eigenschaften: Stark und klein am Anfang, hilflos und geschickt am Ende. Aus diesem Tausch folgt die Lehre.",
+   "zugang": "Vor dem Lesen legen sich die Kinder fest, wer wem helfen kann. Meist trauen sie das dem Löwen zu, die Fabel widerspricht. Dieser Widerspruch macht das Ordnen der Sätze spannend und gibt der Frage nach der Lehre ein Ziel.",
+   "reduktion": "Gelesen wird eine kurze Fassung in zehn Sätzen ohne Dichternamen. Herkunft der Fabel, Sage und Märchen bleiben weg. Von der Lehre wird nur verlangt, dass kein Tier vorkommt und dass sie für Menschen gilt. Das ist vereinfacht, denn Fabeln lassen mehrere Lehren zu, und genau das greift Aufgabe 3 auf.",
+   "methodik": "Ordnen statt nur Lesen zwingt dazu, die Zusammenhänge zwischen den Sätzen zu prüfen. Die Lehre wird erst selbst formuliert und dann mit den Auswahlsätzen verglichen, weil Ankreuzen allein nur das Wiedererkennen prüft. Ein Rollenspiel hätte die Handlung lebendig gemacht, aber den Schritt zur Verallgemeinerung nicht.",
+   "diff": "Alle ordnen, beschreiben die Tiere, prüfen eine Lehre und sprechen über ihre Gültigkeit. Basis: Vorlesetisch, Wortspeicher, Auswahl der Lehre, Aufgabe 2. Erweitert: Satznummer als Beleg, zweite Lehre, Prüfen an Gegenbeispielen. Die Lehrkraft holt an den Tisch, wer nach zwei Minuten noch keine Nummer gesetzt hat.",
+   "schwierig": "Die Lehre wird nacherzählt: die Frage „Kommt ein Tier vor?“ am eigenen Satz stellen lassen. „Wer groß ist, braucht keine Hilfe“ wird angekreuzt: am Netz zeigen, was dem Löwen geschah. Sätze 7 und 8 werden vertauscht: fragen, woher die Maus weiß, dass der Löwe Hilfe braucht."
+  },
+  "vorher": [
+   {
+    "t": "Blatt 1 und Blatt 2 für jedes Kind kopieren",
+    "tage": 1
+   },
+   {
+    "t": "Bildkarten Löwe und Maus drucken",
+    "tage": 1
+   },
+   {
+    "t": "Wörterklärungen, Prüffragen und Satzanfang an die Tafel schreiben",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Bildkarten Löwe und Maus",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "liste": [
+     {
+      "v": "Löwe",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200'><circle cx='100' cy='100' r='88' fill='black'/><circle cx='100' cy='108' r='56' fill='white'/><circle cx='55' cy='55' r='18' fill='white'/><circle cx='145' cy='55' r='18' fill='white'/><circle cx='80' cy='95' r='7'/><circle cx='120' cy='95' r='7'/><path d='M86 115H114L100 130Z'/><path d='M100 130V143M100 143Q85 155 74 142M100 143Q115 155 126 142M70 128L32 122M70 136L34 144M130 128L168 122M130 136L166 144' stroke='black' stroke-width='4' fill='none'/></svg>"
+     },
+     {
+      "v": "Maus",
+      "bild": "bilder/sachunterricht/landwirtschaft/feldmaus.webp"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Wörter und Prüffragen",
+    "art": "text",
+    "text": "entgegnen = antworten\nverschonen = nichts antun\nsich erkenntlich zeigen = sich bedanken\n\nSo prüfst du eine Lehre:\nKommt ein Tier darin vor?\nGilt der Satz auch für uns Menschen?\n\nSatzanfang: Das stimmt (nicht) immer, weil ..."
+   },
+   {
+    "id": "k3",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Löwe: ...                          Maus: ...\n\nAm Anfang:  der Löwe ist stärker\nAm Ende:    der Löwe braucht die Maus\n\nFabel:\nkurz\nTiere reden wie Menschen\nman kann etwas lernen"
+   },
+   {
+    "id": "k4",
+    "name": "Lösungen für die Lehrkraft",
+    "art": "text",
+    "text": "Blatt 1, Reihenfolge von oben nach unten:\n1, 2, 4, 5, 10, 3, 6, 9, 8, 7\nAufgabe 2: Löwe: stark, mächtig. Maus: klein, geschickt. Auch andere Wörter gelten, wenn eine Textstelle passt.\n\nBlatt 2\n1: Auch wer klein ist, kann einem Großen helfen.\n3 (Beispiel): Wer gut zu anderen ist, bekommt oft Hilfe zurück.\n4 (Beispiel): Nicht immer, weil Kleine manche Dinge nicht schaffen."
+   },
+   {
+    "id": "k5",
+    "name": "Prüfsätze für die Reflexion",
+    "art": "text",
+    "text": "Daumen hoch: Lehre. Daumen zur Seite: nur nacherzählt.\n\n1 Der Löwe ließ die Maus laufen.\n2 Wer gut zu anderen ist, bekommt oft Hilfe zurück.\n3 Die Maus nagte das Netz durch."
+   }
   ]
  },
  "blaetter": [

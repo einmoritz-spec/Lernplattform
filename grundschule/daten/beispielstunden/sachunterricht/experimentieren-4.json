@@ -6,15 +6,15 @@
  "dauer": 45,
  "funktion": "Erarbeitung",
  "plan": {
-  "grobziel": "Vermutungen über einen Test prüfen und gemeinsam klären, welcher Versuch eine Frage wirklich beantwortet",
+  "grobziel": "Zu einem Rätsel eine Frage durch einen Versuch klären und beurteilen, welcher Versuch die Frage beantwortet",
   "grobMeta": {
    "th": [
     "methode",
     "sozial"
    ],
    "quelle": {
-    "id": "th15-s-13",
-    "t": "Vermutungen der Mitschüler prüfen und diskutieren"
+    "id": "th26-s-8",
+    "t": "aus Phänomenen sinnvolle Fragen ableiten und die Bedeutung des Experimentierens für das Erforschen von naturwissenschaftlichen Zusammenhängen erkennen (BO)"
    }
   },
   "kinderziel": "Heute baue ich eine Falle, die mir verrät, welche Maus da war.",
@@ -212,7 +212,7 @@
      3
     ],
     "lehrer": "Erklärt und spielt eine Runde mit einem Kind vor: „Eine Maus ist versteckt. Du darfst nur ein Tor hinstellen. Dann schaust du nur auf den Käse.“\nStellt ein Buch als Sichtwand auf.\nGeht herum und fragt: „Was weißt du jetzt sicher? Woher?“\nHält nach sechs Minuten an und fragt: „Wer hat das große Tor gewählt? Was hast du erfahren?“",
-    "kinder": "Spielen: Das eine Kind versteckt eine Maus, das andere stellt ein Tor auf. Hinter der Sichtwand bleibt der Käse liegen oder verschwindet.\nSagen: „Der Käse ist noch da. Es war die große.“ Oder beim großen Tor: „Ich weiß es nicht.“\nTauschen nach jeder Runde.",
+    "kinder": "Spielen: Das eine Kind versteckt eine Maus, das andere stellt ein Tor auf. Hinter der Sichtwand bleibt der Käse liegen oder verschwindet, die Maus kommt zurück in die Hand.\nSagen: „Der Käse ist noch da. Es war die große.“ Oder beim großen Tor: „Ich weiß es nicht.“\nTauschen nach jeder Runde.",
     "medien": [
      {
       "typ": "karten",
@@ -355,7 +355,7 @@
   ],
   "material": "Lehrkraft: 2 Schuhkartons als Häuschen (Tor 4 × 4 cm und 12 × 12 cm), 1 kleine und 1 große Papiermaus, gelbes Papier, 1 Stoffsack, 2 Stäbe (7 cm und 18 cm), 2 schmale Kisten mit Deckel (10 cm und 22 cm innen lang)\nJe Paar (12 Paare): 2 Türkarten aus Pappe (Tor 3 × 3 cm und 7 × 7 cm), 1 Papiermaus 2,5 cm breit und 1 Papiermaus 6 cm breit, 1 Käsestück aus Papier, 1 Buch, 1 Streifen Tonkarton, 1 Schere\nFür Erweitert (etwa 6 Paare): 1 Tor 5 × 5 cm, 1 Maus 4,5 cm breit\nKiste mit Paaren von Dingen in zwei Größen (Bausteine, Steine, Knöpfe, Korken), je Sorte mindestens 4 Paare",
   "notizen": "Plan B\n– Zeit knapp: das Tor für die Rätselfalle schon vorgeschnitten ausgeben, die Kinder wählen nur, welches passt.\n– Schneiden gelingt nicht: Zwei Bücher als Torpfosten im passenden Abstand aufstellen.\nErwartete Ergebnisse\n– Kleines Tor: kleine Maus, Käse weg. Große Maus, Käse noch da.\n– Großes Tor: Käse immer weg.\n– Kurze Kiste: nur der kurze Stab erlaubt den geschlossenen Deckel.\n– Drei Mäuse: mittleres Tor zuerst. Käse noch da heißt groß. Käse weg: kleines Tor, dann klein oder mittel.\nSicherheit\n– Scheren nur am Platz benutzen. Stab nicht zum Fechten, er bleibt bei der Lehrkraft.",
-  "sachanalyse": "Schlüssige Tests\n– Um zu erfahren, ob eine große oder eine kleine Maus den Käse holt, wählen über 60 % der Erstklässler die Falle mit der kleinen Öffnung [[leuch17 49]]\n– Fast alle Zweitklässler wählten in dieser Studie den schlüssigen Test und begründeten ihn. Geprüft wurde eine einfache Tatsachenannahme, keine Ursache [[sodkoe11 23]]\n– Sind Belege leicht zu gewinnen und ist die Annahme klar prüfbar, schlagen auch jüngere Kinder einen Test vor [[sodkoe11 31–32]]\nDenken mit Wenn und Dann\n– Schlussfolgern mit Wenn und Dann ist für das Experimentieren und das Deuten von Beobachtungen unverzichtbar [[leuch17 46]]\n– Wie schwer ein Schluss fällt, hängt auch vom Inhalt und von der Darbietung ab [[leuch17 46]]\nWo es schwer wird\n– Von den Zweitklässlern konnte nur etwa ein Viertel Ergebnisse nennen, die gegen eine Annahme sprächen [[sodkoe11 24]]\n– Zuerst soll gesichert werden, dass Kinder beurteilen können, ob Ergebnisse zu einer Vermutung passen [[sodkoe11 32]]\n– Gelingt das Planen des eigenen Vorgehens, ist es eine Strategie, die jüngeren Kindern schwerer fällt als anderes [[leuch17 48]]",
+  "sachanalyse": "Schlüssige Tests\n– Um zu erfahren, ob eine große oder eine kleine Maus den Käse holt, wählen über 60 % der Erstklässler die Falle mit der kleinen Öffnung [[leuch17 49]]\n– Fast alle Zweitklässler wählten in dieser Studie den schlüssigen Test und begründeten ihn. Geprüft wurde eine einfache Tatsachenannahme, keine Ursache [[sodkoe11 23]]\n– Sind Belege leicht zu gewinnen und ist die Annahme klar prüfbar, schlagen auch jüngere Kinder einen Test vor [[sodkoe11 31–32]]\nDenken mit Wenn und Dann\n– Schlussfolgern mit Wenn und Dann ist für das Experimentieren und das Deuten von Beobachtungen unverzichtbar [[leuch17 46]]\n– Wie schwer ein Schluss fällt, hängt auch vom Inhalt und von der Darbietung ab [[leuch17 46]]\nWo es schwer wird\n– Von den Zweitklässlern konnte nur etwa ein Viertel Ergebnisse nennen, die gegen eine Annahme sprächen [[sodkoe11 24]]\n– Zuerst soll gesichert werden, dass Kinder beurteilen können, ob Ergebnisse zu einer Vermutung passen [[sodkoe11 32]]\n– Das Planen des eigenen Vorgehens gelingt Drei- bis Sechsjährigen wegen des noch kleinen Arbeitsgedächtnisses weniger gut [[leuch17 48]]",
   "lernvoraussetzungen": "Die Kinder lesen kurze Sätze und schreiben einzelne Wörter. Sie können mit der Schere an einer Linie schneiden und zu zweit abwechseln. Vergleiche wie größer und kleiner gelingen.",
   "lv": {
    "vw": [
@@ -458,7 +458,7 @@
     "id": "k2",
     "name": "Spielregel Geheimspiel",
     "art": "text",
-    "text": "Geheimspiel\n1. Stellt ein Buch als Sichtwand auf.\n2. Kind A versteckt heimlich eine Maus.\n3. Kind B stellt ein Tor mit Käse hinter das Buch. Nur ein Tor!\n4. Kind A schiebt seine Maus zum Tor. Passt sie durch, nimmt A den Käse weg.\n5. Das Buch geht weg. B schaut nur auf den Käse und sagt: „Jetzt weiß ich …“ oder „Ich weiß es noch nicht.“\n6. Tauschen."
+    "text": "Geheimspiel\n1. Stellt ein Buch als Sichtwand auf.\n2. Kind A versteckt heimlich eine Maus.\n3. Kind B stellt ein Tor mit Käse hinter das Buch. Nur ein Tor!\n4. Kind A schiebt seine Maus zum Tor. Passt sie durch, nimmt A den Käse weg. Dann nimmt A die Maus wieder in die Hand.\n5. Das Buch geht weg. B schaut nur auf den Käse und sagt: „Jetzt weiß ich …“ oder „Ich weiß es noch nicht.“\n6. Tauschen."
    },
    {
     "id": "k3",

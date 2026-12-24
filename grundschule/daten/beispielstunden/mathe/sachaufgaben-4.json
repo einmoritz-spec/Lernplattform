@@ -106,7 +106,7 @@
     ],
     "diff": {
      "an": true,
-     "basis": "mit der angefangenen Angabe „Letztes Jahr war er …“",
+     "basis": "mit der angefangenen Angabe „Vor genau einem Jahr war er …“",
      "erw": "mit zwei eigenen Angaben"
     }
    },
@@ -316,7 +316,7 @@
      4,
      5
     ],
-    "lehrer": "Liest noch einmal die Busfahrerfrage: „In welche Ecke gehört sie?“\nFragt: „Was müsste man dazu erzählen, damit wir rechnen können?“\nSchreibt an: „Letztes Jahr war er 40 Jahre alt.“\nKlebt ein Plakat „Kann ich das rechnen?“ auf, jedes Paar sagt eine Frage, drei werden angeklebt.\nDaumenprobe zum Kinderziel.",
+    "lehrer": "Liest noch einmal die Busfahrerfrage: „In welche Ecke gehört sie?“\nFragt: „Was müsste man dazu erzählen, damit wir rechnen können?“\nSchreibt an: „Vor genau einem Jahr war er 40 Jahre alt.“\nKlebt ein Plakat „Kann ich das rechnen?“ auf, jedes Paar sagt eine Frage, drei werden angeklebt.\nDaumenprobe zum Kinderziel.",
     "kinder": "Gehen in Gedanken in die Ecke „weiß keiner“.\nSchlagen Angaben vor: „Wie alt er letztes Jahr war.“\nRechnen 40 + 1 = 41.\nNennen ihre Fragen und zeigen mit dem Daumen.",
     "medien": [
      {
@@ -334,7 +334,7 @@
   ],
   "material": "3 Eckenschilder, je Paar 20 Plättchen, Plakat mit den Spalten rechnen, nachsehen, weiß keiner, Klebeband",
   "notizen": "Plan B\n– Kein Platz für drei Ecken: Die Kinder zeigen 1, 2 oder 3 Finger.\n– Zeit knapp: am Teich nur zwei Fragen.\nErwartetes Ergebnis\n– A rechnen (12), B nachsehen, C weiß keiner, D rechnen (14), E nachsehen, F weiß keiner.\nOrganisation\n– Vor dem Ecken-Spiel Wege freiräumen. Gehen, nicht rennen.",
-  "sachanalyse": "Fragen und Angaben\n– Gute Sachaufgaben dürfen unterbestimmt oder überbestimmt sein, damit Kinder das Wichtige selbst einholen oder herausfiltern [[pkdsach 2]]\n– Bei Fragen lässt sich prüfen, ob der Text sie beantworten kann und ob dafür gerechnet werden muss [[pkdausfhinw 2]]\n– Aussagen auf ihre Bedeutung prüfen und Unwichtiges streichen hilft beim Erfassen [[pkdausfhinw 2]]\n– Kapitänsaufgaben ohne passende Angaben wirken gegen das Festhängen an Zahlen [[pkdwerfassen]] [[pkdbearb 3]]\nTypische Schwierigkeiten\n– Manche Kinder verknüpfen die Zahlen mit der gerade geübten Rechenart [[pkdbearb 1]]\n– Lange oder fremde Sachverhalte erschweren das Lösen [[pkdbearb 1]]\nTexte erschließen\n– Beim Lesen helfen Fragen zum Text und das Entwickeln eigener Fragen [[pkdbearb 3]]",
+  "sachanalyse": "Fragen und Angaben\n– Gute Sachaufgaben sollen unterbestimmt oder überbestimmt sein, damit Kinder das Wichtige selbst einholen oder herausfiltern [[pkdsach 2]]\n– Bei Fragen lässt sich prüfen, ob der Text sie beantworten kann und ob dafür gerechnet werden muss [[pkdausfhinw 2]]\n– Aussagen auf ihre Bedeutung prüfen und Unwichtiges streichen hilft beim Erfassen [[pkdausfhinw 2]]\n– Kapitänsaufgaben ohne passende Angaben wirken gegen das Festhängen an Zahlen [[pkdwerfassen]] [[pkdbearb 3]]\nTypische Schwierigkeiten\n– Manche Kinder verknüpfen die Zahlen mit der gerade geübten Rechenart [[pkdbearb 1]]\n– Lange oder fremde Sachverhalte erschweren das Lösen [[pkdbearb 1]]\nTexte erschließen\n– Beim Lesen helfen Fragen zum Text und das Entwickeln eigener Fragen [[pkdbearb 3]]",
   "lernvoraussetzungen": "Kurze Sätze werden gelesen, Plus und Minus bis 20 gerechnet. Fragesätze mit „Wie viele“ sind bekannt. Arbeiten zu zweit nach Schritten ist geübt.",
   "lv": {
    "vw": [
@@ -415,7 +415,7 @@
     "id": "k1",
     "name": "Tafelbild",
     "art": "text",
-    "text": "Kann ich das rechnen?\n\nrechnen          nachsehen          weiß keiner\n\nWie alt ist der Busfahrer?\nLetztes Jahr war er 40 Jahre alt.\n40 + 1 = 41"
+    "text": "Kann ich das rechnen?\n\nrechnen          nachsehen          weiß keiner\n\nWie alt ist der Busfahrer?\nVor genau einem Jahr war er 40 Jahre alt.\n40 + 1 = 41"
    },
    {
     "id": "k2",
@@ -579,7 +579,7 @@
      "zl": 7,
      "sp": 4,
      "kopf": true,
-     "zh": 14,
+     "zh": 20,
      "align": "links",
      "breiten": "inhalt",
      "linien": "alle",
@@ -631,7 +631,7 @@
     {
      "typ": "aufgabe",
      "anw": "Deine Trickfrage:",
-     "loesung": "Zum Beispiel: 9 Enten und 1 Frosch: Wie alt ist der Frosch?",
+     "loesung": "9 Enten, 1 Frosch: Wie alt ist der Frosch?",
      "niveau": 3,
      "z": 1,
      "lin": ""

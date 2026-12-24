@@ -135,7 +135,7 @@
     "tz": [
      1
     ],
-    "lehrer": "Verdunkelt den Raum und zeigt an einem Paar: Papprohr auf die Lampe, der Pappstreifen misst 5 cm vom Rohr zum Papier. Einmal senkrecht, einmal mit dem 30-Grad-Dreieck.\nErinnert: „Eins hält, eins umrandet. Dann tauschen. Nie in die Lampe schauen.“\nFragt beim Herumgehen: „Was ändert sich am Fleck, wenn ihr das Rohr kippt? Und was bleibt gleich?“",
+    "lehrer": "Verdunkelt den Raum und zeigt an einem Paar: Papprohr auf die Lampe, der Pappstreifen misst 5 cm von der Mitte der Rohröffnung zum Papier. Einmal senkrecht, einmal mit dem 30-Grad-Dreieck. Der flache Fleck wird auf dem Blatt von oben nach unten lang.\nErinnert: „Eins hält, eins umrandet. Dann tauschen. Nie in die Lampe schauen.“\nFragt beim Herumgehen: „Was ändert sich am Fleck, wenn ihr das Rohr kippt? Und was bleibt gleich?“",
     "kinder": "Halten das Rohr ruhig und umranden den hellen Fleck mit Bleistift, links steil, rechts flach.\nZählen die Kästchen, die mehr als halb im Fleck liegen, und tragen beide Zahlen ein.\nVergleichen: „Der flache Fleck ist länger, das sind fast doppelt so viele.“",
     "medien": [
      {
@@ -229,7 +229,7 @@
     "tz": [
      3
     ],
-    "lehrer": "Stellt die Lampe ohne Schirm in die Mitte: „Das ist die Sonne. Nie direkt hineinschauen.“\nGibt jedem Paar einen Ball mit Spieß als Achse und Punkt für Thüringen: „Die Spitze zeigt immer zur selben Wand, zur Fensterwand.“\nLässt alle langsam eine Runde gehen und dreimal anhalten. Fragt: „Wohin neigt sich euer Punkt?“\nHält auf der Fensterseite und gegenüber: „Wo trifft das Licht bei Thüringen steiler? Wo ist bei uns Sommer?“\nLässt an beiden Stellen den Ball einmal um den Spieß drehen: „Was ist mit dem Tag?“",
+    "lehrer": "Stellt die Lampe ohne Schirm in die Mitte: „Das ist die Sonne. Nie direkt hineinschauen.“\nGibt jedem Paar einen Ball mit Spieß als Achse und Punkt für Thüringen: „Die Spitze zeigt immer schräg nach oben zur selben Wand, zur Fensterwand. Haltet den Ball auf Höhe der Lampe.“\nLässt alle langsam eine Runde gehen und dreimal anhalten. Fragt: „Wohin neigt sich euer Punkt?“\nHält auf der Fensterseite und gegenüber: „Wo trifft das Licht bei Thüringen steiler? Wo ist bei uns Sommer?“\nLässt an beiden Stellen den Ball einmal um den Spieß drehen: „Was ist mit dem Tag?“",
     "kinder": "Gehen im Kreis um die Lampe und halten den Spieß immer schräg zur Fensterwand.\nBeobachten: Gegenüber der Fensterwand ist die Nordhälfte zur Lampe geneigt, auf der Fensterseite weg davon.\nSagen: „Gegenüber ist bei uns Sommer, an der Fensterseite Winter.“\nDrehen die Kugel: „Die Achse bleibt schief.“",
     "medien": [
      {
@@ -273,7 +273,7 @@
      4
     ],
     "lehrer": "Gibt jeder Gruppe ein A2-Blatt und die Wortkarten. Zeigt am Tafelbild, was darauf muss: zwei Flecke, zwei Erdkugeln, ein Satz zum Abstand.\nReicht der Gruppe die Australien-Karte: „Passt die Abstands-Idee noch?“\nHängt nach 15 Minuten die Plakate auf und lässt je Gruppe ein Nachbarplakat mit einem Lob und einer Frage besuchen.",
-    "kinder": "Verteilen Rollen: zeichnen, schreiben, Wörter legen, prüfen.\nKleben ihre Bögen auf und zeichnen die Erdkugeln.\nPrüfen die Aussage: „In Australien ist jetzt Sommer, obwohl die Erde gleich weit von der Sonne weg ist.“\nGehen zum Nachbarplakat.",
+    "kinder": "Verteilen Rollen: zeichnen, schreiben, Wörter legen, prüfen.\nKleben ihre Bögen auf und zeichnen die Erdkugeln.\nPrüfen die Aussage: „Wenn bei uns Winter ist, ist in Australien Sommer, obwohl es dieselbe Erde ist.“\nGehen zum Nachbarplakat.",
     "medien": [
      {
       "typ": "karten",
@@ -341,8 +341,8 @@
     "kommentar": "Der Rückgriff auf die eigene Vermutung macht sichtbar, ob sich die Vorstellung wirklich geändert hat."
    }
   ],
-  "material": "Je Paar (12 Paare): 1 Taschenlampe mit Papprohr (Küchenrolle, etwa 4,5 cm dick), 1 Pappstreifen 5 cm, 1 Winkeldreieck 30 Grad, 1 Ball (etwa 8 cm), 1 Holzspieß, 1 Klebepunkt\nFür alle: 1 Lampe ohne Schirm auf Stuhl, Verlängerungskabel, Verdunkelung, 24 Klebezettel\nJe Gruppe: 1 A2-Blatt, dicke Stifte, Kleber\nJe Kind: Lichtflecken-Bogen\nFür die Reserve: 1 Globus",
-  "notizen": "Plan B\n– Raum nicht dunkel: Versuch unter dem Tisch oder in einer Ecke mit Tuch.\n– Zu wenige Taschenlampen: Vierergruppen mit den Rollen halten, messen, umranden, zählen.\nErwartete Ergebnisse\n– Der flache Fleck ist deutlich länger, oft etwa doppelt so viele Kästchen. Die Zahlen hängen von Lampe und Rohr ab.\n– Lückensatz: mehr, weniger.\nSicherheit\n– Nie in Lampen oder in die Sonne schauen.\n– Spieße vorher an den Enden stumpf schneiden, Kabel festkleben, die Lampe wird heiß: nur die Lehrkraft fasst sie an.\nOrganisation\n– Bälle mit Spießen vor der Stunde vorbereiten.",
+  "material": "Je Paar (12 Paare): 1 Taschenlampe mit Papprohr (etwa 3 cm dick, aus Karton gerollt), 1 Pappstreifen 5 cm, 1 Winkeldreieck 30 Grad, 1 Ball (etwa 8 cm), 1 Holzspieß, 1 Klebepunkt\nFür alle: 1 Lampe ohne Schirm auf Stuhl, Verlängerungskabel, Verdunkelung, 24 Klebezettel\nJe Gruppe: 1 A2-Blatt, dicke Stifte, Kleber\nJe Kind: Lichtflecken-Bogen\nFür die Reserve: 1 Globus",
+  "notizen": "Plan B\n– Raum nicht dunkel: Versuch unter dem Tisch oder in einer Ecke mit Tuch.\n– Zu wenige Taschenlampen: Vierergruppen mit den Rollen halten, messen, umranden, zählen.\nErwartete Ergebnisse\n– Der flache Fleck ist deutlich länger, oft etwa doppelt so viele Kästchen. Die Zahlen hängen von Lampe und Rohr ab.\n– Lückensatz: mehr, weniger.\nSicherheit\n– Nie in Lampen oder in die Sonne schauen.\n– Spieße vorher an den Enden stumpf schneiden, Kabel festkleben, die Lampe wird heiß: nur die Lehrkraft fasst sie an.\nOrganisation\n– Für die Lehrkraft: Die Erde ist Anfang Januar der Sonne sogar etwas näher als im Juli.\n– Bälle mit Spießen vor der Stunde vorbereiten.",
   "sachanalyse": "Was die Jahreszeiten macht\n– Die Erde läuft in einem Jahr einmal um die Sonne [[esajah]]\n– Weil die Erdachse geneigt ist, bekommen Nord- und Südhalbkugel abwechselnd mehr Sonne [[dlrerm]]\n– Im Winter treffen die Strahlen flacher auf, der Abstand zur Sonne ist nicht der Grund [[dlrjan]]\n– Die Erde dreht sich in 24 Stunden einmal um ihre Achse [[dlrerm]]\n– Die Drehrichtung ist von Westen nach Osten [[esajah]]\nWas Kinder denken\n– Die Erklärung mit dem Abstand zur Sonne ist sehr verbreitet und hält sich hartnäckig [[schubert18 141–142]]\n– In einer australischen Studie nannten auch nach dem Unterricht 85 % der Siebtklässler den Abstand [[schubert18 141–142]]\n– Wer die schräge Achse richtig nennt, hat den Zusammenhang noch nicht unbedingt verstanden [[schubert18 141–142]]",
   "lernvoraussetzungen": "Die Kinder wissen, dass die Erde eine Kugel ist und sich dreht. Sie können Kästchen zählen und zwei Zahlen vergleichen. Die Vorstellung von der Erdbahn ist noch ungeordnet.",
   "lv": {
@@ -408,7 +408,7 @@
   },
   "vorher": [
    {
-    "t": "Mit einer der Lampen und dem Rohr ausprobieren: Der flache Fleck muss deutlich größer sein, etwa doppelt so viele Kästchen",
+    "t": "Mit einer der Lampen und dem Rohr ausprobieren: Der flache Fleck muss etwa doppelt so viele Kästchen haben und noch in das Feld passen",
     "tage": 5
    },
    {
@@ -434,7 +434,7 @@
     "saetze": 12,
     "liste": [
      {
-      "v": "Spitze des Spießes immer zur Fensterwand.\nFensterseite der Lampe: bei uns Winter.\nGegenüber: bei uns Sommer.",
+      "v": "Spitze des Spießes schräg nach oben zur Fensterwand.\nFensterseite der Lampe: bei uns Winter.\nGegenüber: bei uns Sommer.",
       "r": "",
       "bild": ""
      }
@@ -541,7 +541,7 @@
    "kommentar": "Lohnt sich, wenn die Plakate früh fertig sind. Der Globus gibt dem Ball-Modell die echten Länder."
   },
   "dida": {
-   "exemplar": "An den Jahreszeiten lernen die Kinder, dass eine Erscheinung, die jeder kennt, eine andere Ursache haben kann als die naheliegende. Der Weg aus Vermutung, Messung und Modell lässt sich auf Schattenlängen, Mondphasen oder Gezeiten anwenden.",
+   "exemplar": "An den Jahreszeiten lernen die Kinder, dass eine Erscheinung, die jeder kennt, eine andere Ursache haben kann als die naheliegende. Der Weg aus Vermutung, Messung und Modell lässt sich auf Schattenlängen oder Mondphasen anwenden.",
    "gegenwart": "Drittklässler frieren im Januar auf dem Schulweg und schwitzen in den Ferien im Juli. Sie sehen die tiefe Wintersonne, die ins Klassenzimmer scheint, und deuten die Kälte oft mit der Entfernung. Diese Erfahrung wird zum Anlass, genauer hinzusehen.",
    "zukunft": "Der Zusammenhang zwischen Einfallswinkel und Erwärmung wird in der Geografie bei Klimazonen wieder wichtig. Dass man eine Idee mit einem Gegenbeispiel prüft, gehört zu jedem weiteren Forschen.",
    "struktur": "Die schiefe Achse zeigt das ganze Jahr in dieselbe Richtung. Deshalb neigt sich auf der einen Bahnseite unsere Hälfte zur Sonne, auf der anderen von ihr weg. Die Neigung bestimmt den Einfallswinkel, der Winkel die Fläche und damit, wie viel Licht jede Stelle erhält.",
