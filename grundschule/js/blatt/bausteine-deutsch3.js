@@ -371,7 +371,7 @@ baustein("rede", {
   anw: RD_ANW.zeichen,
   f: [{ t: "wahl", k: "modus", l: "Aufgabe", o: [["zeichen", "Satzzeichen einsetzen"], ["umstellen", "Begleitsatz umstellen"]], gen: true },
     { t: "wahl", k: "stellung", l: "Begleitsatz", o: [["vorne", "Vorne"], ["hinten", "Hinten"], ["gemischt", "Gemischt"]], gen: true, wenn: d => d.modus === "zeichen" },
-    { t: "lin", k: "lin", l: "Lineatur", wenn: d => d.modus === "umstellen" },
+    { t: "lin", k: "lin", l: "Lineatur", wenn: d => d.modus === "umstellen" }, { t: "zahl", k: "sh", l: "Kästchengröße (mm, 0 = passend)", min: 0, max: 15, gruppe: "aussehen", wenn: d => d.modus === "zeichen" },
     { t: "zahl", k: "n", l: "Anzahl", min: 1, max: 15, gen: true }, { t: "wuerfel" }],
   eigen: {
     ohne: ["n", "stellung"],
@@ -390,7 +390,7 @@ baustein("rede", {
   gen: redeGen,
   render(d, c) {
     if (!d.items) redeGen(d);
-    let svg = "", y = 0; const br = [], kb = c.size * PT * 1.25;
+    let svg = "", y = 0; const br = [], kb = +d.sh > 0 ? Math.max(4, +d.sh) / 1.2 : c.size * PT * 1.25;
     d.items.forEach((it, i) => {
       const [w, v, r, zz] = it.r;
       if (d.modus === "umstellen") {
@@ -403,7 +403,7 @@ baustein("rede", {
       const sp = { t: " " };
       const runs = it.vorn ? [{ t: `${i + 1}. `, b: true }, { t: `${gross(w)} ${v}` }, sp, box(":„"), sp, { t: r }, sp, box(zz + "“")]
         : [{ t: `${i + 1}. `, b: true }, box("„"), sp, { t: r }, sp, box(zz === "." ? "“," : zz + "“,"), sp, { t: `${v} ${w}` }, sp, box(".")];
-      const s = satz(runs, { w: c.w, size: c.size, fam: c.fam, y0: y, lh: 1.8, loes: c.loes }); svg += s.svg; y += s.h + 1; br.push(y);
+      const s = satz(runs, { w: c.w, size: c.size, fam: c.fam, y0: y, lh: +d.sh > 0 ? Math.max(1.8, (+d.sh + 3) / (c.size * PT)) : 1.8, loes: c.loes, boxH: +d.sh || 0 }); svg += s.svg; y += s.h + 1; br.push(y);
     });
     return { h: y, svg, br };
   },

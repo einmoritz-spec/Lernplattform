@@ -142,7 +142,7 @@ function ueberlappt(svg, br = []) {
   messSvg.innerHTML = svg;
   try {
     const oben = messSvg.getBoundingClientRect().top / 10, seite = q => { const y = (q.o + q.u) / 2 - oben; let n = 0; while (n < br.length && br[n] <= y) n++; return n; };
-    const T = [...messSvg.querySelectorAll("text")].map(el => { const q = el.getBoundingClientRect(); return { t: el.textContent, l: q.left / 10, r: q.right / 10, o: q.top / 10, u: q.bottom / 10 }; }).filter(q => q.t.trim().length > 1 && q.r - q.l > .8);
+    const T = [...messSvg.querySelectorAll("text")].filter(el => !el.closest("[data-svgbild]")).map(el => { const q = el.getBoundingClientRect(); return { t: el.textContent, l: q.left / 10, r: q.right / 10, o: q.top / 10, u: q.bottom / 10 }; }).filter(q => q.t.trim().length > 1 && q.r - q.l > .8);
     for (let i = 0; i < T.length; i++) for (let j = i + 1; j < T.length; j++) {
       const a = T[i], b = T[j]; if (br.length && seite(a) !== seite(b)) continue;
       const ix = Math.min(a.r, b.r) - Math.max(a.l, b.l), iy = Math.min(a.u, b.u) - Math.max(a.o, b.o);
@@ -165,7 +165,7 @@ function lesemass(svg, br = []) {
     try {
       let pt = Infinity, ueber = 0; const T = [], oben = messSvg.getBoundingClientRect().top / 10;
       for (const el of messSvg.querySelectorAll("text")) {
-        if (!el.textContent.trim()) continue;
+        if (!el.textContent.trim() || el.closest("[data-svgbild]")) continue;
         const q = el.getBoundingClientRect(), m = el.getScreenCTM(), fs = parseFloat(el.getAttribute("font-size"));
         if (m && fs > 0) pt = Math.min(pt, fs * Math.hypot(m.a, m.b) / 10 / PT);
         const h = q.height / 10, o = q.top / 10 - oben;
