@@ -2,13 +2,23 @@
  "title": "Tagebucheintrag – innerer Monolog",
  "grade": 10,
  "sourceTitle": "Text: The Last Bus (siehe „Geschichte weiterschreiben“)",
- "sourceText": "Lucy checked her phone again. 11:47 p.m. The last bus was supposed to leave at 11:40, but the stop was empty, and the street lamps were flickering in the rain. Her battery showed three per cent. She should have left the party earlier, as she had promised her mum. Now she was standing alone at the edge of town, two miles from home, with no money for a taxi.",
- "prompt": "Imagine you are Lucy. Write her diary entry for that night after she has finally arrived home.",
- "wordCount": "150–200 Wörter",
+ "sourceText": "Lucy checked her phone again. 11:47 p.m. The last bus was supposed to leave at 11:40, but the stop was empty, and the street lamps were flickering in the rain. Her battery showed three per cent. She should have left the party earlier, as she had promised her mum. Now she was standing alone at the edge of town, two miles from home, with no money for a taxi.\n\nThen she heard footsteps behind her. Slow, heavy footsteps that stopped just a few metres away.\n\n\"Excuse me,\" said a deep voice. \"Are you waiting for the 47?\"",
+ "tasks": [
+  {
+   "prompt": "Imagine you are Lucy. Write her diary entry for that night after she has finally arrived home.",
+   "sample": "Saturday, 14 October, 1:15 a.m.<br><br>Dear Diary,<br><br>What a night! I'm finally in bed, but I can't sleep. My hands are still cold, and my heart is still racing.<br><br>Why didn't I leave the party at eleven, like I promised Mum? I was having fun, and I just forgot the time. When I got to the bus stop and saw that the last bus had gone, I felt sick. Three per cent battery, no money, and two miles of dark road ahead of me. I have never felt so stupid and so alone.<br><br>And then those footsteps behind me … I honestly thought something terrible was going to happen. Part of me wanted to run, but my legs wouldn't move. It turned out to be Mr Patel from the hospital – the nicest man in the world. I could have hugged him!<br><br>Mum didn't say much when I came in, but her face said everything. I feel so guilty. Tomorrow I'm going to apologise properly – and from now on, I'm always charging my phone before I go out. Lesson learned.",
+   "words": "150–200 Wörter"
+  },
+  {
+   "prompt": "Imagine you are Lucy's mum. Write her diary entry for the same night, after Lucy has gone to bed.",
+   "sample": "Saturday, 14 October, 1:40 a.m.<br><br>She's asleep at last. I've just looked into her room, as I used to when she was little.<br><br>Where do I even start? At quarter to twelve I was still telling myself not to worry. By midnight I had rung her six times, and every call went straight to voicemail. I kept walking to the window and back again. What if something had happened to her? What if she had got into a stranger's car? I have seen too much on night shifts to stay calm.<br><br>When I heard her key in the door, I wanted to hug her and shout at her at the same time. In the end I did neither. I just looked at her, wet and pale, and I couldn't get a single word out.<br><br>Am I too strict? Or not strict enough? She is growing up, and I can't walk beside her everywhere.<br><br>Tomorrow we'll talk, calmly. I'm not going to ban parties. But I am going to buy her a power bank.",
+   "words": "150–200 Wörter"
+  }
+ ],
+ "wordCount": "je 150–200 Wörter",
  "timeLimit": "ca. 30 Minuten",
- "sampleSolution": "Saturday, 14 October, 1:15 a.m.<br><br>Dear Diary,<br><br>What a night! I'm finally in bed, but I can't sleep. My hands are still cold, and my heart is still racing.<br><br>Why didn't I leave the party at eleven, like I promised Mum? I was having fun, and I just forgot the time. When I got to the bus stop and saw that the last bus had gone, I felt sick. Three per cent battery, no money, and two miles of dark road ahead of me. I have never felt so stupid and so alone.<br><br>And then those footsteps behind me … I honestly thought something terrible was going to happen. Part of me wanted to run, but my legs wouldn't move. It turned out to be Mr Patel from the hospital – the nicest man in the world. I could have hugged him!<br><br>Mum didn't say much when I came in, but her face said everything. I feel so guilty. Tomorrow I'm going to apologise properly – and from now on, I'm always charging my phone before I go out. Lesson learned.",
  "checklist": [
-  "Datum und Anrede (Dear Diary)?",
+  "Datum und passender Tagebuchbeginn?",
   "Ich-Perspektive der Figur?",
   "Gefühle und Gedanken statt nur Handlung?",
   "Rhetorische Fragen oder Ausrufe?",

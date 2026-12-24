@@ -82,8 +82,9 @@
     },
     {
      "t": "Wörtliche Rede in Anführungszeichen",
-     "any": [
-      "\""
+     "count": [
+      "\"",
+      2
      ]
     },
     {
@@ -96,7 +97,7 @@
     }
    ],
    "samples": [
-    "Emma was scared. She took her phone and switched on the torch. Slowly she walked into the kitchen. Something was moving under the table! \"Who's there?\" she whispered. Then she saw two green eyes. It was the neighbour's cat. It came in through the open window and knocked over a cup. Emma laughed. In the end she gave the cat some milk and waited for her parents."
+    "Emma was scared. She took her phone and switched on the torch. Slowly she walked into the kitchen. Something was moving under the table! \"Who's there?\" she whispered. Then she saw two green eyes. It was the neighbour's cat. It had come in through the open window and knocked over a cup. Emma laughed. In the end she gave the cat some milk and waited for her parents."
    ]
   },
   {

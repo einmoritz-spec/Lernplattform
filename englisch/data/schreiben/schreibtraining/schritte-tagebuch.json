@@ -1,6 +1,6 @@
 {
  "title": "Tagebucheintrag: Ein verrückter Tag",
- "words": "ca. 70–90 Wörter",
+ "words": "ca. 70–100 Wörter",
  "grammar": "Simple Past",
  "task": "Schreib einen Tagebucheintrag über einen Tag, an dem alles schiefging – oder alles super lief. Erzähl, was passiert ist und wie du dich gefühlt hast.",
  "ideas": [
@@ -113,6 +113,6 @@
    "min": 70
   }
  ],
- "model": "Monday, 3rd March\nDear Diary,\nWhat a day! First my alarm didn't ring, so I woke up twenty minutes late. I ran to the bus stop, but the bus was already gone. To make things worse, it started to rain.\nAt school I noticed that I forgot my English homework at home. I was so embarrassed because Mrs Brown checked it today.\nLuckily the afternoon was better. In PE we played basketball and I scored three times! I felt really proud.\nI hope tomorrow will be a normal day.\nGood night!",
+ "model": "Monday, 3rd March\nDear Diary,\nWhat a day! First my alarm didn't ring, so I woke up twenty minutes late. I ran to the bus stop, but the bus had already gone. To make things worse, it started to rain.\nAt school I noticed that I had forgotten my English homework. I was so embarrassed because Mrs Brown wanted to see it today.\nLuckily the afternoon was better. In PE we played basketball and I scored three times! I felt really proud.\nI hope tomorrow will be a normal day.\nGood night!",
  "kind": "steps"
 }

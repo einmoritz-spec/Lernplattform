@@ -3,19 +3,19 @@
  "grade": 11,
  "words": [
   {
-   "en": "the United Kingdom",
-   "de": "das Vereinigte Königreich",
-   "example": "England, Scotland, Wales and Northern Ireland form [the United Kingdom]."
+   "en": "royal assent",
+   "de": "königliche Zustimmung (zu einem Gesetz)",
+   "example": "A bill only becomes law once it has received [royal assent]."
   },
   {
-   "en": "monarchy",
-   "de": "Monarchie",
-   "example": "Britain is a constitutional [monarchy]."
+   "en": "sovereign",
+   "de": "Monarch(in) (förmliches Wort mit s), Staatsoberhaupt",
+   "example": "The [sovereign] formally opens each new session of Parliament."
   },
   {
-   "en": "Parliament",
-   "de": "Parlament",
-   "example": "Laws are passed by [Parliament] in Westminster."
+   "en": "backbencher",
+   "de": "Abgeordnete(r) ohne Regierungsamt",
+   "example": "As a [backbencher], she has no post in the government."
   },
   {
    "en": "the House of Commons",
@@ -23,9 +23,9 @@
    "example": "Members of [the House of Commons] are elected."
   },
   {
-   "en": "Prime Minister",
-   "de": "Premierminister(in)",
-   "example": "The [Prime Minister] lives at 10 Downing Street."
+   "en": "Chancellor of the Exchequer",
+   "de": "Finanzminister(in) (GB; voller Amtstitel)",
+   "example": "The [Chancellor of the Exchequer] presents the budget."
   },
   {
    "en": "devolution",
@@ -43,19 +43,19 @@
    "example": "At its height, [the British Empire] covered a quarter of the world."
   },
   {
-   "en": "colony",
-   "de": "Kolonie",
-   "example": "India was a British [colony] until 1947."
+   "en": "colonial rule",
+   "de": "Kolonialherrschaft",
+   "example": "India gained its freedom after nearly a century of British [colonial rule]."
   },
   {
-   "en": "the Commonwealth",
-   "de": "das Commonwealth",
-   "example": "Canada and Australia are members of [the Commonwealth]."
+   "en": "imperialism",
+   "de": "Imperialismus",
+   "example": "Historians study how British [imperialism] affected Africa and Asia."
   },
   {
-   "en": "multicultural",
-   "de": "multikulturell",
-   "example": "London is one of the most [multicultural] cities in the world."
+   "en": "ethnic",
+   "de": "ethnisch",
+   "example": "London is home to hundreds of [ethnic] groups."
   },
   {
    "en": "immigration",
@@ -78,9 +78,9 @@
    "example": "Shakespeare wrote many of his plays during [the Elizabethan Age]."
   },
   {
-   "en": "Brexit",
-   "de": "Brexit",
-   "example": "After [Brexit], the UK left the European Union in 2020."
+   "en": "to leave the European Union",
+   "de": "aus der Europäischen Union austreten (ohne Abkürzung)",
+   "example": "In 2016, a majority voted to [leave the European Union]."
   },
   {
    "en": "national identity",
@@ -88,9 +88,9 @@
    "example": "Many Scots have a strong [national identity]."
   },
   {
-   "en": "heritage",
-   "de": "Erbe",
-   "example": "Castles are part of Britain's cultural [heritage]."
+   "en": "legacy",
+   "de": "Vermächtnis, Erbe (Nachwirkung)",
+   "example": "The English language is part of the [legacy] of the Empire."
   },
   {
    "en": "the Troubles",
@@ -100,7 +100,8 @@
   {
    "en": "to be divided",
    "de": "gespalten sein",
-   "example": "The country was deeply [divided] over Brexit."
+   "example": "After the vote, the country seemed to [be divided] into two camps.",
+   "hint": "nicht mit „split“"
   },
   {
    "en": "House of Lords",
@@ -118,14 +119,87 @@
    "example": "Each [constituency] elects one MP."
   },
   {
-   "en": "independence",
-   "de": "Unabhängigkeit",
-   "example": "Scotland voted against [independence] in 2014."
+   "en": "Home Rule",
+   "de": "Selbstverwaltung",
+   "example": "Irish politicians campaigned for [Home Rule] long before the island was divided."
   },
   {
    "en": "NHS",
    "de": "staatlicher Gesundheitsdienst (GB)",
    "example": "The [NHS] was founded in 1948."
+  },
+  {
+   "en": "to devolve",
+   "de": "(Befugnisse) an eine Region übertragen (Fachwort mit d)",
+   "example": "The government agreed to [devolve] more powers to Wales."
+  },
+  {
+   "en": "to reign",
+   "de": "herrschen (als Monarch)",
+   "example": "Queen Victoria [reigned] for more than sixty years."
+  },
+  {
+   "en": "to succeed to the throne",
+   "de": "die Thronfolge antreten",
+   "example": "The eldest child is first in line to [succeed to the throne].",
+   "hint": "nicht mit „inherit“"
+  },
+  {
+   "en": "coronation",
+   "de": "Krönung",
+   "example": "The [coronation] of Charles III took place in Westminster Abbey."
+  },
+  {
+   "en": "ceremonial",
+   "de": "zeremoniell, rein repräsentativ",
+   "example": "The King's role is largely [ceremonial]; he does not make political decisions."
+  },
+  {
+   "en": "upper class",
+   "de": "Oberschicht (Einzahl)",
+   "example": "Fox hunting was once a typical pastime of the [upper class]."
+  },
+  {
+   "en": "working class",
+   "de": "Arbeiterschicht",
+   "example": "Many people in this part of Glasgow belong to the [working class]."
+  },
+  {
+   "en": "social divide",
+   "de": "soziale Kluft",
+   "example": "The [social divide] between rich and poor areas remains large.",
+   "hint": "nicht mit „gap“"
+  },
+  {
+   "en": "austerity",
+   "de": "Sparpolitik",
+   "example": "Years of [austerity] led to cuts in libraries and youth clubs."
+  },
+  {
+   "en": "to unite",
+   "de": "vereinen",
+   "example": "The Acts of Union were meant to [unite] England and Scotland."
+  },
+  {
+   "en": "to colonise",
+   "de": "kolonisieren",
+   "example": "European powers set out to [colonise] large parts of Africa."
+  },
+  {
+   "en": "to decline",
+   "de": "an Bedeutung verlieren",
+   "example": "Britain's role as a world power began to [decline] after 1945.",
+   "hint": "Wort mit d"
+  },
+  {
+   "en": "Anglo-Saxon",
+   "de": "angelsächsisch",
+   "example": "Many short everyday words in English are of [Anglo-Saxon] origin."
+  },
+  {
+   "en": "life peer",
+   "de": "Mitglied des Oberhauses auf Lebenszeit",
+   "example": "She was made a [life peer] and now sits in the House of Lords."
   }
  ]
 }

@@ -52,6 +52,36 @@
     "She wants to become a singer"
    ],
    "correctIndex": 1
+  },
+  {
+   "question": "Why did Malala write her blog under a false name?",
+   "options": [
+    "The BBC does not publish real names of bloggers",
+    "It would have been dangerous to use her real name",
+    "She wanted to sound older than she was",
+    "Her father wrote most of the texts for her"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "What does “Against all expectations” suggest?",
+   "options": [
+    "The doctors had expected a quick recovery",
+    "Few people had thought that she would get well",
+    "Malala did not want to go to hospital",
+    "Her family had expected her to stay in England"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "Why is the gunman's question included in the text?",
+   "options": [
+    "It shows that she was unknown in her valley",
+    "It shows that the man wanted to talk to her",
+    "It shows that the attack was aimed at Malala",
+    "It shows that her friends did not help her"
+   ],
+   "correctIndex": 2
   }
  ],
  "trueFalse": [
@@ -101,7 +131,7 @@
    "correctIndex": 0
   },
   {
-   "question": "Malala now lives in Pakistan again.",
+   "question": "Malala has two younger brothers.",
    "options": [
     "richtig",
     "falsch",
@@ -118,6 +148,76 @@
   {
    "question": "\"One child, one teacher, one book and one pen can change the world.\" Do you agree? Give reasons.",
    "sample": "I agree, because education gives people knowledge, the ability to think for themselves and better chances in life. Educated girls can earn money, make their own decisions and improve the lives of their families. However, education alone is not enough if there is war or poverty, so political change is needed too."
+  }
+ ],
+ "keywords": [
+  {
+   "en": "banned",
+   "de": "verboten"
+  },
+  {
+   "en": "destroyed",
+   "de": "zerstört"
+  },
+  {
+   "en": "silent",
+   "de": "still, stumm"
+  },
+  {
+   "en": "fear",
+   "de": "Angst"
+  },
+  {
+   "en": "target",
+   "de": "Zielscheibe"
+  },
+  {
+   "en": "injured",
+   "de": "verletzt"
+  },
+  {
+   "en": "recovered",
+   "de": "erholte sich"
+  },
+  {
+   "en": "shocked",
+   "de": "schockiert"
+  },
+  {
+   "en": "cause",
+   "de": "Sache, Anliegen"
+  },
+  {
+   "en": "youngest",
+   "de": "jüngste"
+  },
+  {
+   "en": "foundation",
+   "de": "Stiftung"
+  },
+  {
+   "en": "poverty",
+   "de": "Armut"
+  }
+ ],
+ "examTasks": [
+  {
+   "part": "Comprehension",
+   "prompt": "Outline how Malala's fight for girls' education developed from 2009 to the present.",
+   "words": "ca. 80–100 Wörter",
+   "sample": "In 2009, Malala started writing a blog under a false name about life under the Taliban. Later she spoke openly on television and became well known.<br><br>In 2012 she was shot, but she survived. Afterwards her cause received support from all over the world. She spoke at the United Nations on her sixteenth birthday and received the Nobel Peace Prize in 2014. After studying at Oxford, she continues to support girls who cannot go to school through her foundation."
+  },
+  {
+   "part": "Analysis",
+   "prompt": "Analyse how the writer presents Malala as a courageous person.",
+   "words": "ca. 80–100 Wörter",
+   "sample": "The writer presents Malala's courage mainly through her actions. The short sentence 'Malala did not stay silent' contrasts sharply with the bans and destroyed schools described before, so her decision seems brave.<br><br>The attack is told in clear, simple sentences, including the gunman's question 'Who is Malala?', which makes the scene dramatic. The phrase 'Against all expectations' stresses her strength. Finally, two quotations give Malala her own voice. Readers learn that she speaks not for herself but for 'those without a voice'."
+  },
+  {
+   "part": "Evaluation",
+   "prompt": "Discuss whether one person can really change the world.",
+   "words": "ca. 80–100 Wörter",
+   "sample": "Malala's story suggests that one person can make a great difference. Her voice made millions of people think about girls who are not allowed to learn, and she has created a foundation that helps them.<br><br>However, she did not act alone. Her father encouraged her, journalists spread her words and doctors saved her life. Laws and schools can only be changed by many people. I therefore believe that one person can start a change and inspire others, but lasting change needs many supporters."
   }
  ]
 }

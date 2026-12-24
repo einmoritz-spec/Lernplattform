@@ -1,41 +1,233 @@
 {
-  "title": "Anagramme",
-  "type": "anagram",
-  "sets": [
+ "title": "Anagramme",
+ "type": "anagram",
+ "sets": [
+  {
+   "title": "Themenwortschatz",
+   "items": [
     {
-      "title": "Themenwortschatz",
-      "items": [
-        {"context": "The opposite of 'boring' is ___.", "answer": "exciting"},
-        {"context": "A place where you catch a plane is an ___.", "answer": "airport"},
-        {"context": "If you don't remember something, you ___ it.", "answer": "forget"},
-        {"context": "A person who teaches you at school is a ___.", "answer": "teacher"},
-        {"context": "The meal you eat in the evening is called ___.", "answer": "dinner"},
-        {"context": "If something is not expensive, it is ___.", "answer": "cheap"},
-        {"context": "A long trip from one place to another is a ___.", "answer": "journey"},
-        {"context": "The place where you live with your family is your ___.", "answer": "home"}
-      ]
+     "context": "The opposite of 'boring' is ___.",
+     "answer": "exciting"
     },
     {
-      "title": "unregelmäßige Verben (Past Participle)",
-      "items": [
-        {"context": "'to write' in the Past Participle is ___.", "answer": "written"},
-        {"context": "'to speak' in the Past Participle is ___.", "answer": "spoken"},
-        {"context": "'to break' in the Past Participle is ___.", "answer": "broken"},
-        {"context": "'to choose' in the Past Participle is ___.", "answer": "chosen"},
-        {"context": "'to forget' in the Past Participle is ___.", "answer": "forgotten"},
-        {"context": "'to steal' in the Past Participle is ___.", "answer": "stolen"},
-        {"context": "'to drive' in the Past Participle is ___.", "answer": "driven"}
-      ]
+     "context": "A place where you catch a plane is an ___.",
+     "answer": "airport"
     },
     {
-      "title": "False Friends",
-      "items": [
-        {"context": "'to become' really means 'werden', NOT 'bekommen'. The word for 'bekommen' is ___.", "answer": "get"},
-        {"context": "A poison is called 'poison', NOT 'gift'. In English, ___ means 'Geschenk'.", "answer": "gift"},
-        {"context": "The boss at work is called your ___, not 'chef' (that's a cook!).", "answer": "boss"},
-        {"context": "The German word 'sensibel' is ___ in English.", "answer": "sensitive"},
-        {"context": "A 'Handy' does not exist in English — it's called a mobile ___.", "answer": "phone"}
-      ]
+     "context": "If you don't remember something, you ___ it.",
+     "answer": "forget"
+    },
+    {
+     "context": "A person who teaches you at school is a ___.",
+     "answer": "teacher"
+    },
+    {
+     "context": "The meal you eat in the evening is called ___.",
+     "answer": "dinner"
+    },
+    {
+     "context": "If something is not expensive, it is ___.",
+     "answer": "cheap"
+    },
+    {
+     "context": "A long trip from one place to another is a ___.",
+     "answer": "journey"
+    },
+    {
+     "context": "The place where you live with your family is your ___.",
+     "answer": "home"
     }
-  ]
+   ]
+  },
+  {
+   "title": "unregelmäßige Verben (Past Participle)",
+   "items": [
+    {
+     "context": "'to write' in the Past Participle is ___.",
+     "answer": "written"
+    },
+    {
+     "context": "'to speak' in the Past Participle is ___.",
+     "answer": "spoken"
+    },
+    {
+     "context": "'to break' in the Past Participle is ___.",
+     "answer": "broken"
+    },
+    {
+     "context": "'to choose' in the Past Participle is ___.",
+     "answer": "chosen"
+    },
+    {
+     "context": "'to forget' in the Past Participle is ___.",
+     "answer": "forgotten"
+    },
+    {
+     "context": "'to steal' in the Past Participle is ___.",
+     "answer": "stolen"
+    },
+    {
+     "context": "'to drive' in the Past Participle is ___.",
+     "answer": "driven"
+    }
+   ]
+  },
+  {
+   "title": "False Friends",
+   "items": [
+    {
+     "context": "'to become' really means 'werden', NOT 'bekommen'. The word for 'bekommen' is ___.",
+     "answer": "get"
+    },
+    {
+     "context": "A poison is called 'poison', NOT 'gift'. In English, ___ means 'Geschenk'.",
+     "answer": "gift"
+    },
+    {
+     "context": "The boss at work is called your ___, not 'chef' (that's a cook!).",
+     "answer": "boss"
+    },
+    {
+     "context": "The German word 'sensibel' is ___ in English.",
+     "answer": "sensitive"
+    },
+    {
+     "context": "A 'Handy' does not exist in English — it's called a mobile ___.",
+     "answer": "phone"
+    }
+   ]
+  },
+  {
+   "title": "Einstieg: Tiere und Zuhause (Klasse 5)",
+   "items": [
+    {
+     "context": "It barks and loves bones: a ___.",
+     "answer": "puppy"
+    },
+    {
+     "context": "It hops and has long ears: a ___.",
+     "answer": "rabbit"
+    },
+    {
+     "context": "You sleep in this room.",
+     "answer": "bedroom"
+    },
+    {
+     "context": "You cook in this room.",
+     "answer": "kitchen"
+    },
+    {
+     "context": "Your mother's mother is your ___.",
+     "answer": "grandmother"
+    },
+    {
+     "context": "You sit on it at a desk.",
+     "answer": "chair"
+    },
+    {
+     "context": "It swims in a bowl at home: a ___.",
+     "answer": "goldfish"
+    }
+   ]
+  },
+  {
+   "title": "Reisen und Stadt (Klasse 7)",
+   "items": [
+    {
+     "context": "You show it at the border.",
+     "answer": "passport"
+    },
+    {
+     "context": "Your bags on a trip are your ___.",
+     "answer": "luggage"
+    },
+    {
+     "context": "A person who visits places on holiday is a ___.",
+     "answer": "tourist"
+    },
+    {
+     "context": "You go there to see old objects and paintings.",
+     "answer": "museum"
+    },
+    {
+     "context": "Trains stop here.",
+     "answer": "station"
+    },
+    {
+     "context": "It crosses a river so that you can walk over.",
+     "answer": "bridge"
+    },
+    {
+     "context": "A place where ships stop is a ___.",
+     "answer": "harbour"
+    }
+   ]
+  },
+  {
+   "title": "Umwelt und Gesellschaft (Klasse 9–10)",
+   "items": [
+    {
+     "context": "Dirty air or water is called ___.",
+     "answer": "pollution"
+    },
+    {
+     "context": "Using old bottles again in new products is ___.",
+     "answer": "recycling"
+    },
+    {
+     "context": "The people who live around you form a ___.",
+     "answer": "community"
+    },
+    {
+     "context": "Weather over many years is called the ___.",
+     "answer": "climate"
+    },
+    {
+     "context": "All citizens can vote in an ___.",
+     "answer": "election"
+    },
+    {
+     "context": "Someone who has no job is ___.",
+     "answer": "unemployed"
+    },
+    {
+     "context": "The natural world around us is the ___.",
+     "answer": "environment"
+    }
+   ]
+  },
+  {
+   "title": "Oberstufe: Abstrakte Nomen",
+   "items": [
+    {
+     "context": "Being free is called ___.",
+     "answer": "freedom"
+    },
+    {
+     "context": "An opinion formed without knowing the facts is a ___.",
+     "answer": "prejudice"
+    },
+    {
+     "context": "Proof that something is true is ___.",
+     "answer": "evidence"
+    },
+    {
+     "context": "The state of being equal is ___.",
+     "answer": "equality"
+    },
+    {
+     "context": "Something you must do because it is your job or duty is a ___.",
+     "answer": "responsibility"
+    },
+    {
+     "context": "A sentence that sounds contradictory but contains some truth is a ___.",
+     "answer": "paradox"
+    },
+    {
+     "context": "The person who tells a story in a novel is the ___.",
+     "answer": "narrator"
+    }
+   ]
+  }
+ ]
 }

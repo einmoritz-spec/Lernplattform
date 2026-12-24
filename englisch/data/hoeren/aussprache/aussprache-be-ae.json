@@ -104,7 +104,7 @@
     {
      "question": "Amerikanisch: water – wie klingt das t in der Mitte?",
      "options": [
-      "als klares, hartes /t/ wie in Britisch",
+      "als klares, hartes /t/ wie im britischen Englisch",
       "weich und kurz, fast wie ein /d/ (Flap-t)",
       "gar nicht, es fällt weg"
      ],
@@ -123,7 +123,7 @@
      "question": "Britisch: ballet (Betonung)",
      "options": [
       "/ˈbæleɪ/",
-      "/bælˈeɪ/",
+      "/bæˈleɪ/",
       "/bəˈlet/"
      ],
      "correctIndex": 0
@@ -132,7 +132,7 @@
      "question": "Amerikanisch: ballet (Betonung)",
      "options": [
       "/ˈbæleɪ/",
-      "/bælˈeɪ/",
+      "/bæˈleɪ/",
       "/ˈbælet/"
      ],
      "correctIndex": 1
@@ -199,8 +199,8 @@
     {
      "question": "Wie heißt der Buchstabe Z im britischen Englisch?",
      "options": [
-      "/zi:/ (zee)",
-      "/zɛd/ (zed)",
+      "/ziː/ (zee)",
+      "/zed/ (zed)",
       "/zeɪ/ (zay)"
      ],
      "correctIndex": 1
@@ -208,9 +208,9 @@
     {
      "question": "Wie heißt der Buchstabe Z im amerikanischen Englisch?",
      "options": [
-      "/zɛd/ (zed)",
+      "/zed/ (zed)",
       "/zeɪ/ (zay)",
-      "/zi:/ (zee)"
+      "/ziː/ (zee)"
      ],
      "correctIndex": 2
     },

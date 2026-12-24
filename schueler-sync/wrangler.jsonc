@@ -1,0 +1,14 @@
+{
+  // Worker „lernplattform-schueler“: nimmt die verschlüsselten Meldungen der Schülergeräte an (README.md in diesem Ordner)
+  "name": "lernplattform-schueler",
+  "main": "worker.js",
+  "compatibility_date": "2026-12-01",
+  "workers_dev": true,
+  "preview_urls": false,
+  "observability": { "enabled": false },   // keine Protokolle mit IP-Adressen
+  // Datenbank mit --jurisdiction eu angelegt; lässt sich nachträglich nicht ändern
+  "d1_databases": [{ "binding": "DB", "database_name": "lernplattform-schueler", "database_id": "b8929922-9a97-48c6-8b73-0b5ebdb8407b" }],
+  "ratelimits": [{ "name": "GRENZE", "namespace_id": "4712", "simple": { "limit": 20, "period": 60 } }],
+  "triggers": { "crons": ["17 3 * * *"] }
+  // Secret EINRICHTUNG: SHA-256 des Einrichtungs-Codes, nur für das erste und einzige Lehrerkonto
+}

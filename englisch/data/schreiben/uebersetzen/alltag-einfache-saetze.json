@@ -11,7 +11,9 @@
      "task": "Ich gehe jeden Tag zur Schule.",
      "answers": [
       "I go to school every day",
-      "i walk to school every day"
+      "i walk to school every day",
+      "I go to school each day",
+      "I walk to school each day"
      ]
     },
     {
@@ -50,7 +52,19 @@
       "My dad cooks every evening",
       "My father cooks every evening",
       "My dad cooks every night",
-      "My father cooks every night"
+      "My father cooks every night",
+      "My dad cooks each evening",
+      "My dad cooks each night",
+      "My dad makes dinner every evening",
+      "My dad makes dinner every night",
+      "My dad makes dinner each evening",
+      "My dad makes dinner each night",
+      "My father cooks each evening",
+      "My father cooks each night",
+      "My father makes dinner every evening",
+      "My father makes dinner every night",
+      "My father makes dinner each evening",
+      "My father makes dinner each night"
      ]
     },
     {
@@ -59,7 +73,15 @@
       "We have breakfast at seven o'clock",
       "We have breakfast at seven",
       "We eat breakfast at seven",
-      "We eat breakfast at seven o'clock"
+      "We eat breakfast at seven o'clock",
+      "We have breakfast at seven am",
+      "We have breakfast at 7",
+      "We have breakfast at 7 o'clock",
+      "We have breakfast at 7 am",
+      "We eat breakfast at seven am",
+      "We eat breakfast at 7",
+      "We eat breakfast at 7 o'clock",
+      "We eat breakfast at 7 am"
      ]
     },
     {
@@ -68,14 +90,21 @@
       "My sister has a big room",
       "My sister has got a big room",
       "My sister's got a big room",
-      "My sister has a large room"
+      "My sister has a large room",
+      "My sister has a big bedroom",
+      "My sister has a large bedroom",
+      "My sister has got a big bedroom",
+      "My sister has got a large room",
+      "My sister has got a large bedroom"
      ]
     },
     {
      "task": "Ich helfe meiner Mutter im Garten.",
      "answers": [
       "I help my mum in the garden",
-      "I help my mother in the garden"
+      "I help my mother in the garden",
+      "I'm helping my mum in the garden",
+      "I'm helping my mother in the garden"
      ]
     },
     {
@@ -83,7 +112,8 @@
      "answers": [
       "Our cat sleeps on the sofa",
       "Our cat is sleeping on the sofa",
-      "Our cat sleeps on the couch"
+      "Our cat sleeps on the couch",
+      "Our cat is sleeping on the couch"
      ]
     }
    ]
@@ -96,7 +126,22 @@
      "answers": [
       "Our teacher is very nice",
       "Our teacher is very kind",
-      "Our teacher is really nice"
+      "Our teacher is really nice",
+      "Our teacher is nice",
+      "Our teacher is kind",
+      "Our teacher is friendly",
+      "Our teacher is very friendly",
+      "Our teacher is really kind",
+      "Our teacher is really friendly",
+      "The teacher is nice",
+      "The teacher is kind",
+      "The teacher is friendly",
+      "The teacher is very nice",
+      "The teacher is very kind",
+      "The teacher is very friendly",
+      "The teacher is really nice",
+      "The teacher is really kind",
+      "The teacher is really friendly"
      ]
     },
     {
@@ -104,7 +149,8 @@
      "answers": [
       "I don't like maths",
       "I don't like math",
-      "I do not like maths"
+      "I do not like maths",
+      "I don't like mathematics"
      ]
     },
     {
@@ -114,7 +160,38 @@
       "The break starts at ten",
       "Break starts at ten",
       "Break starts at ten o'clock",
-      "The break begins at ten"
+      "The break begins at ten",
+      "The break starts at ten am",
+      "The break starts at 10",
+      "The break starts at 10 o'clock",
+      "The break starts at 10 am",
+      "The break begins at ten o'clock",
+      "The break begins at ten am",
+      "The break begins at 10",
+      "The break begins at 10 o'clock",
+      "The break begins at 10 am",
+      "Break starts at ten am",
+      "Break starts at 10",
+      "Break starts at 10 o'clock",
+      "Break starts at 10 am",
+      "Break begins at ten",
+      "Break begins at ten o'clock",
+      "Break begins at ten am",
+      "Break begins at 10",
+      "Break begins at 10 o'clock",
+      "Break begins at 10 am",
+      "Our break starts at ten",
+      "Our break starts at ten o'clock",
+      "Our break starts at ten am",
+      "Our break starts at 10",
+      "Our break starts at 10 o'clock",
+      "Our break starts at 10 am",
+      "Our break begins at ten",
+      "Our break begins at ten o'clock",
+      "Our break begins at ten am",
+      "Our break begins at 10",
+      "Our break begins at 10 o'clock",
+      "Our break begins at 10 am"
      ]
     },
     {
@@ -136,7 +213,200 @@
       "We have no sport today",
       "We don't have any PE today.",
       "We don't have any sport today.",
-      "We haven't got PE today."
+      "We haven't got PE today.",
+      "We don't have sports today",
+      "We don't have a PE lesson today",
+      "We haven't got sport today",
+      "We haven't got sports today",
+      "We haven't got a PE lesson today",
+      "We have no sports today",
+      "We have no a PE lesson today",
+      "There is no PE today",
+      "There is no sport today",
+      "There's no PE today",
+      "There's no sport today",
+      "We don't have PE lessons today",
+      "We don't have PE classes today",
+      "We don't have sport lessons today",
+      "We don't have sport classes today",
+      "We haven't got PE lessons today",
+      "We haven't got PE classes today",
+      "We haven't got sport lessons today",
+      "We haven't got sport classes today",
+      "We have no PE lessons today",
+      "We have no PE classes today",
+      "We have no sport lessons today",
+      "We have no sport classes today"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Unterwegs",
+   "items": [
+    {
+     "task": "Der Bus kommt um acht Uhr.",
+     "answers": [
+      "The bus comes at eight",
+      "The bus comes at eight o'clock",
+      "The bus comes at eight am",
+      "The bus comes at 8",
+      "The bus comes at 8 o'clock",
+      "The bus comes at 8 am",
+      "The bus arrives at eight",
+      "The bus arrives at eight o'clock",
+      "The bus arrives at eight am",
+      "The bus arrives at 8",
+      "The bus arrives at 8 o'clock",
+      "The bus arrives at 8 am",
+      "The bus is coming at eight",
+      "The bus is coming at 8"
+     ]
+    },
+    {
+     "task": "Ich fahre mit dem Fahrrad zur Schule.",
+     "answers": [
+      "I ride my bike to school",
+      "I go by bike to school",
+      "I cycle to school",
+      "I ride a bike to school",
+      "I go to school by bike",
+      "I go to school on my bike",
+      "I get to school by bike",
+      "I get to school on my bike"
+     ]
+    },
+    {
+     "task": "Die Bibliothek ist neben der Post.",
+     "answers": [
+      "The library is next to the post office",
+      "The library is beside the post office"
+     ]
+    },
+    {
+     "task": "Wir gehen heute Nachmittag in den Park.",
+     "answers": [
+      "We are going to the park this afternoon",
+      "We're going to the park this afternoon",
+      "We go to the park this afternoon",
+      "We are going to go to the park this afternoon",
+      "We will go to the park this afternoon",
+      "This afternoon we are going to the park",
+      "This afternoon we're going to the park",
+      "This afternoon we will go to the park",
+      "This afternoon we are going to go to the park"
+     ]
+    },
+    {
+     "task": "Es gibt ein Kino in unserer Stadt.",
+     "answers": [
+      "There is a cinema in our town",
+      "There is a cinema in our city",
+      "There is a movie theatre in our town",
+      "There is a movie theatre in our city",
+      "There's a cinema in our town",
+      "There's a cinema in our city",
+      "There's a movie theatre in our town",
+      "There's a movie theatre in our city"
+     ]
+    },
+    {
+     "task": "Mein Onkel arbeitet in einem Krankenhaus.",
+     "answers": [
+      "My uncle works in a hospital",
+      "My uncle works at a hospital"
+     ]
+    },
+    {
+     "task": "Sie wartet an der Bushaltestelle.",
+     "answers": [
+      "She is waiting at the bus stop",
+      "She's waiting at the bus stop",
+      "She waits at the bus stop"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Freunde und Familie",
+   "items": [
+    {
+     "task": "Mein bester Freund heißt Ben.",
+     "answers": [
+      "My best friend is called Ben",
+      "My best friend's name is Ben",
+      "The name of my best friend is Ben"
+     ]
+    },
+    {
+     "task": "Meine Cousine ist zwölf Jahre alt.",
+     "answers": [
+      "My cousin is twelve",
+      "My cousin is twelve years old",
+      "My cousin is 12",
+      "My cousin is 12 years old"
+     ]
+    },
+    {
+     "task": "Wir sehen am Freitag einen Film.",
+     "answers": [
+      "We are watching a film on Friday",
+      "We're watching a film on Friday",
+      "We watch a film on Friday",
+      "We are going to watch a film on Friday",
+      "We will watch a film on Friday",
+      "We are seeing a film on Friday",
+      "We're seeing a film on Friday",
+      "We are going to see a film on Friday",
+      "We will see a film on Friday"
+     ]
+    },
+    {
+     "task": "Ich habe zwei Brüder.",
+     "answers": [
+      "I have two brothers",
+      "I have 2 brothers",
+      "I have got two brothers",
+      "I have got 2 brothers"
+     ]
+    },
+    {
+     "task": "Meine Oma wohnt in einem kleinen Dorf.",
+     "answers": [
+      "My grandma lives in a small village",
+      "My grandma lives in a little village",
+      "My grandma is living in a small village",
+      "My grandma is living in a little village",
+      "My nan lives in a small village",
+      "My nan lives in a little village",
+      "My nan is living in a small village",
+      "My nan is living in a little village"
+     ]
+    },
+    {
+     "task": "Er kann sehr gut kochen.",
+     "answers": [
+      "He can cook very well",
+      "He can cook really well",
+      "He is very good at cooking",
+      "He is really good at cooking",
+      "He is a very good cook",
+      "He is a really good cook"
+     ]
+    },
+    {
+     "task": "Am Sonntag besuchen wir unsere Großeltern.",
+     "answers": [
+      "On Sunday we visit our grandparents",
+      "On Sunday we are visiting our grandparents",
+      "On Sunday we're visiting our grandparents",
+      "On Sunday we are going to visit our grandparents",
+      "On Sunday we will visit our grandparents",
+      "On Sundays we visit our grandparents",
+      "On Sundays we are visiting our grandparents",
+      "On Sundays we're visiting our grandparents",
+      "On Sundays we are going to visit our grandparents",
+      "On Sundays we will visit our grandparents"
      ]
     }
    ]

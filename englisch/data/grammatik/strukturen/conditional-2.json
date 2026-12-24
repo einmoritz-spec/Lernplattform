@@ -25,6 +25,53 @@
       "'d buy"
      ]
     ]
+   },
+   {
+    "title": "A Robot at Home",
+    "text": "If I ___ (have) a robot, it ___ (tidy) my room every day. If it ___ (can) cook, we ___ (eat) pancakes for breakfast. My mum would be happy if the robot ___ (clean) the windows too.",
+    "blanks": [
+     [
+      "had"
+     ],
+     [
+      "would tidy",
+      "'d tidy"
+     ],
+     [
+      "could"
+     ],
+     [
+      "would eat",
+      "'d eat"
+     ],
+     [
+      "cleaned"
+     ]
+    ]
+   },
+   {
+    "title": "Life on a Boat",
+    "text": "If we ___ (live) on a boat, I ___ (go) fishing every morning. If the weather ___ (be) warm, I ___ (jump) into the water before school. The only problem: if my dog ___ (fall) in, I would have to rescue him!",
+    "blanks": [
+     [
+      "lived"
+     ],
+     [
+      "would go",
+      "'d go"
+     ],
+     [
+      "were",
+      "was"
+     ],
+     [
+      "would jump",
+      "'d jump"
+     ],
+     [
+      "fell"
+     ]
+    ]
    }
   ],
   "mittel": [
@@ -52,12 +99,62 @@
       "would you do"
      ]
     ]
+   },
+   {
+    "title": "No Phones for a Week",
+    "text": "If our school ___ (ban) phones for a week, some pupils ___ (complain) loudly. But what ___ (happen) at break? Perhaps people ___ (talk) to each other more. If I ___ (not / have) my phone, I ___ (not / know) what time it was, because I don't own a watch.",
+    "blanks": [
+     [
+      "banned"
+     ],
+     [
+      "would complain"
+     ],
+     [
+      "would happen"
+     ],
+     [
+      "would talk"
+     ],
+     [
+      "didn't have"
+     ],
+     [
+      "wouldn't know"
+     ]
+    ]
+   },
+   {
+    "title": "The Old Cinema",
+    "text": "If the old cinema in our street ___ (belong) to me, I ___ (turn) it into a youth club. We ___ (show) films on Friday nights. Bands ___ (can) practise in the basement if the walls ___ (be) thick enough. Of course, it ___ (not / work) without volunteers.",
+    "blanks": [
+     [
+      "belonged"
+     ],
+     [
+      "would turn",
+      "'d turn"
+     ],
+     [
+      "would show",
+      "'d show"
+     ],
+     [
+      "could"
+     ],
+     [
+      "were"
+     ],
+     [
+      "wouldn't work"
+     ]
+    ]
    }
   ],
   "schwer": [
    {
     "title": "If I Were the Head Teacher",
-    "text": "If I ___ (be) the head teacher, I ___ (change) a lot of things. Lessons ___ (not / start) before nine. If students ___ (can) choose their subjects, they ___ (work) harder. And I wish we ___ (have) a swimming pool!",
+    "text": "If I ___ (be) the head teacher, I ___ (change) a lot of things. Lessons ___ (not / start) before nine. If students ___ (can) choose their subjects, they ___ (work) harder. We would even swim at lunchtime if we ___ (have) a pool!",
     "blanks": [
      [
       "were",
@@ -80,6 +177,85 @@
      ],
      [
       "had"
+     ]
+    ]
+   },
+   {
+    "title": "A Town without Cars",
+    "text": "Imagine your town banned cars. The streets ___ (be) much quieter, and children ___ (can) play outside without danger. If buses ___ (run) every five minutes, hardly anyone ___ (miss) driving. Some shop owners might worry that they ___ (lose) customers if people ___ (not / be able to) park nearby.",
+    "blanks": [
+     [
+      "would be"
+     ],
+     [
+      "could"
+     ],
+     [
+      "ran"
+     ],
+     [
+      "would miss"
+     ],
+     [
+      "would lose",
+      "'d lose"
+     ],
+     [
+      "weren't able to",
+      "were not able to"
+     ]
+    ]
+   },
+   {
+    "title": "The Lottery Question",
+    "text": "My grandfather often asks what I ___ (do) if I ___ (inherit) a fortune. I used to say that I ___ (buy) a sports car. Now I think I ___ (not / spend) it all at once. If I ___ (invest) some of it, I ___ (not / have to) worry about rent while studying.",
+    "blanks": [
+     [
+      "would do",
+      "'d do"
+     ],
+     [
+      "inherited"
+     ],
+     [
+      "would buy",
+      "'d buy"
+     ],
+     [
+      "wouldn't spend"
+     ],
+     [
+      "invested"
+     ],
+     [
+      "wouldn't have to"
+     ]
+    ]
+   }
+  ],
+  "profi": [
+   {
+    "title": "Cities under Glass",
+    "text": "Suppose a city ___ (be) built under a glass roof. Its inhabitants ___ (never / need) an umbrella, and farmers could grow oranges all year round, provided the temperature ___ (stay) constant. Yet if the roof ___ (crack) during a storm, the consequences ___ (be) serious. Would you move there if somebody ___ (offer) you a flat for free?",
+    "blanks": [
+     [
+      "were",
+      "was"
+     ],
+     [
+      "would never need"
+     ],
+     [
+      "stayed"
+     ],
+     [
+      "cracked"
+     ],
+     [
+      "would be"
+     ],
+     [
+      "offered"
      ]
     ]
    }
@@ -108,9 +284,9 @@
      ]
     },
     {
-     "sentence": "If I ___ (have) a car, I would drive to work.",
+     "sentence": "If we ___ (live) on a farm, we would keep horses.",
      "answers": [
-      "had"
+      "lived"
      ]
     },
     {
@@ -135,15 +311,15 @@
      ]
     },
     {
-     "sentence": "He would travel more if he ___ (have) money.",
+     "sentence": "The cat would sleep all day if nobody ___ (wake) it.",
      "answers": [
-      "had"
+      "woke"
      ]
     },
     {
-     "sentence": "If I ___ (win) a prize, I would celebrate.",
+     "sentence": "If my school ___ (start) at ten, I would be very happy.",
      "answers": [
-      "won"
+      "started"
      ]
     },
     {
@@ -155,9 +331,9 @@
    ],
    [
     {
-     "sentence": "If I ___ (have) a garden, I would grow vegetables.",
+     "sentence": "If my parents ___ (say) yes, I would get a rabbit.",
      "answers": [
-      "had"
+      "said"
      ]
     },
     {
@@ -168,9 +344,9 @@
      ]
     },
     {
-     "sentence": "She would read more if she ___ (have) time.",
+     "sentence": "I would feel safer if you ___ (wear) a helmet.",
      "answers": [
-      "had"
+      "wore"
      ]
     },
     {
@@ -185,14 +361,96 @@
       "knew"
      ]
     }
+   ],
+   [
+    {
+     "sentence": "If I had a parrot, I ___ (teach) it funny words.",
+     "answers": [
+      "would teach",
+      "'d teach"
+     ]
+    },
+    {
+     "sentence": "Our dog would be happier if we ___ (have) a bigger garden.",
+     "answers": [
+      "had"
+     ]
+    },
+    {
+     "sentence": "If my hamster could talk, it ___ (ask) for more nuts.",
+     "answers": [
+      "would ask",
+      "'d ask"
+     ]
+    },
+    {
+     "sentence": "I would take my cat to school if the teachers ___ (allow) it.",
+     "answers": [
+      "allowed"
+     ]
+    },
+    {
+     "sentence": "If we ___ (get) a puppy, I would walk it before breakfast.",
+     "answers": [
+      "got"
+     ]
+    },
+    {
+     "sentence": "A goldfish ___ (not / like) it if you gave it chocolate.",
+     "answers": [
+      "wouldn't like"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "If there ___ (be) no homework, I would have more time for music.",
+     "answers": [
+      "was",
+      "were"
+     ]
+    },
+    {
+     "sentence": "We ___ (play) outside every break if the playground were bigger.",
+     "answers": [
+      "would play",
+      "'d play"
+     ]
+    },
+    {
+     "sentence": "If I sat next to Mia, we ___ (talk) all the time.",
+     "answers": [
+      "would talk",
+      "'d talk"
+     ]
+    },
+    {
+     "sentence": "Our class would be quieter if Felix ___ (not / sing) all day.",
+     "answers": [
+      "didn't sing"
+     ]
+    },
+    {
+     "sentence": "If you ___ (join) our club, you would meet lots of people.",
+     "answers": [
+      "joined"
+     ]
+    },
+    {
+     "sentence": "I ___ (read) the whole book tonight if it were not so long.",
+     "answers": [
+      "would read",
+      "'d read"
+     ]
+    }
    ]
   ],
   "mittel": [
    [
     {
-     "sentence": "If we ___ (live) closer, we would meet more often.",
+     "sentence": "If you ___ (go) to bed earlier, you wouldn't be so tired.",
      "answers": [
-      "lived"
+      "went"
      ]
     },
     {
@@ -209,10 +467,9 @@
      ]
     },
     {
-     "sentence": "If he ___ (not / be) so lazy, he would get better grades.",
+     "sentence": "Our team would win more matches if the players ___ (train) harder.",
      "answers": [
-      "weren't",
-      "wasn't"
+      "trained"
      ]
     },
     {
@@ -222,9 +479,9 @@
      ]
     },
     {
-     "sentence": "If they ___ (live) nearby, we would meet often.",
+     "sentence": "Grandpa would send us more photos if he ___ (understand) his new phone.",
      "answers": [
-      "lived"
+      "understood"
      ]
     }
    ],
@@ -255,16 +512,93 @@
      ]
     },
     {
-     "sentence": "I would agree if I ___ (understand) the reasons.",
+     "sentence": "If the museum ___ (close) later, we could visit it after school.",
      "answers": [
-      "understood"
+      "closed"
      ]
     },
     {
-     "sentence": "If he ___ (not / be) so stubborn, he would listen.",
+     "sentence": "We would take our bikes if it ___ (not / rain) so much.",
      "answers": [
-      "weren't",
-      "wasn't"
+      "didn't rain"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "If Mum ___ (not / work) on Saturdays, we would go swimming together.",
+     "answers": [
+      "didn't work"
+     ]
+    },
+    {
+     "sentence": "I ___ (lend) you my charger if I had it with me.",
+     "answers": [
+      "would lend",
+      "'d lend"
+     ]
+    },
+    {
+     "sentence": "Where ___ (you / live) if you could choose any place?",
+     "answers": [
+      "would you live"
+     ]
+    },
+    {
+     "sentence": "My sister would be furious if she ___ (find) out that I had worn her jacket.",
+     "answers": [
+      "found"
+     ]
+    },
+    {
+     "sentence": "Dad ___ (cook) more often if he finished work earlier.",
+     "answers": [
+      "would cook"
+     ]
+    },
+    {
+     "sentence": "If our flat ___ (be) bigger, I wouldn't have to share a room.",
+     "answers": [
+      "were",
+      "was"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "What ___ (happen) if everybody cycled to work?",
+     "answers": [
+      "would happen"
+     ]
+    },
+    {
+     "sentence": "If I ___ (see) a famous actor in the street, I wouldn't know what to say.",
+     "answers": [
+      "saw"
+     ]
+    },
+    {
+     "sentence": "If the summer holidays lasted six months, ___ (you / get) bored?",
+     "answers": [
+      "would you get"
+     ]
+    },
+    {
+     "sentence": "I ___ (not / swim) in that lake if I were you; it's freezing.",
+     "answers": [
+      "wouldn't swim"
+     ]
+    },
+    {
+     "sentence": "If people ___ (can) read minds, secrets would not exist.",
+     "answers": [
+      "could"
+     ]
+    },
+    {
+     "sentence": "Would you eat insects if a friend ___ (offer) you some?",
+     "answers": [
+      "offered"
      ]
     }
    ]
@@ -284,7 +618,7 @@
      ]
     },
     {
-     "sentence": "If animals ___ (can) talk, which one would you like to talk to?",
+     "sentence": "If you ___ (can) ask a scientist one question, what would it be?",
      "answers": [
       "could"
      ]
@@ -311,9 +645,9 @@
      ]
     },
     {
-     "sentence": "If animals ___ (can) vote, would they choose wisely?",
+     "sentence": "If the Moon ___ (not / exist), the nights would be much darker.",
      "answers": [
-      "could"
+      "didn't exist"
      ]
     },
     {
@@ -323,15 +657,92 @@
      ]
     },
     {
-     "sentence": "If I ___ (can) fly like a bird, I would explore the world.",
+     "sentence": "If you ___ (have to) choose, which country would you live in?",
+     "answers": [
+      "had to"
+     ]
+    },
+    {
+     "sentence": "Nobody would believe me if I ___ (tell) them what happened.",
+     "answers": [
+      "told"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "If he ___ (take) the earlier train, he would get to work on time.",
+     "answers": [
+      "took"
+     ]
+    },
+    {
+     "sentence": "The town ___ (be) much nicer if fewer cars drove through the centre.",
+     "answers": [
+      "would be"
+     ]
+    },
+    {
+     "sentence": "If I ___ (not / have to) wear a uniform, I would still dress the same way.",
+     "answers": [
+      "didn't have to"
+     ]
+    },
+    {
+     "sentence": "She ___ (not / say) that if she knew how much it hurt him.",
+     "answers": [
+      "wouldn't say"
+     ]
+    },
+    {
+     "sentence": "If the Earth ___ (stop) turning, one half of it would be in daylight for months.",
+     "answers": [
+      "stopped"
+     ]
+    },
+    {
+     "sentence": "How ___ (you / feel) if somebody read your diary?",
+     "answers": [
+      "would you feel"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "If public transport ___ (be) free, fewer people would need a car.",
+     "answers": [
+      "were",
+      "was"
+     ]
+    },
+    {
+     "sentence": "Young people would vote more often if politicians ___ (listen) to them.",
+     "answers": [
+      "listened"
+     ]
+    },
+    {
+     "sentence": "If supermarkets ___ (not / throw) away so much food, less would be wasted.",
+     "answers": [
+      "didn't throw"
+     ]
+    },
+    {
+     "sentence": "The city ___ (save) a lot of energy if it switched off the lights at night.",
+     "answers": [
+      "would save"
+     ]
+    },
+    {
+     "sentence": "If we ___ (can) live without plastic, the oceans would be much cleaner.",
      "answers": [
       "could"
      ]
     },
     {
-     "sentence": "If robots ___ (can) think, would that be dangerous?",
+     "sentence": "___ (people / work) harder if they earned more?",
      "answers": [
-      "could"
+      "Would people work"
      ]
     }
    ]
@@ -370,9 +781,15 @@
      ]
     },
     {
-     "sentence": "I wish I ___ (have) more free time.",
-     "answers": [
-      "had"
+     "sentence": "If my brother ___ (not / snore), I ___ (sleep) much better.",
+     "blanks": [
+      [
+       "didn't snore"
+      ],
+      [
+       "would sleep",
+       "'d sleep"
+      ]
      ]
     },
     {
@@ -393,7 +810,143 @@
       "did not eat"
      ]
     }
+   ],
+   [
+    {
+     "sentence": "If I ___ (speak) Japanese, I ___ (apply) for the exchange in Osaka.",
+     "blanks": [
+      [
+       "spoke"
+      ],
+      [
+       "would apply",
+       "'d apply"
+      ]
+     ]
+    },
+    {
+     "sentence": "If she ___ (not / live) so far away, we ___ (can / walk) to school together.",
+     "blanks": [
+      [
+       "didn't live"
+      ],
+      [
+       "could walk"
+      ]
+     ]
+    },
+    {
+     "sentence": "What ___ (you / change) if you ___ (be) in charge of this school?",
+     "blanks": [
+      [
+       "would you change"
+      ],
+      [
+       "were",
+       "was"
+      ]
+     ]
+    },
+    {
+     "sentence": "I ___ (not / be) surprised if he ___ (turn) up late again.",
+     "blanks": [
+      [
+       "wouldn't be"
+      ],
+      [
+       "turned"
+      ]
+     ]
+    },
+    {
+     "sentence": "If the tickets ___ (not / cost) so much, we ___ (go) to the festival.",
+     "blanks": [
+      [
+       "didn't cost"
+      ],
+      [
+       "would go",
+       "'d go"
+      ]
+     ]
+    },
+    {
+     "sentence": "If I ___ (can) travel back in time, I ___ (visit) ancient Rome.",
+     "blanks": [
+      [
+       "could"
+      ],
+      [
+       "would visit",
+       "'d visit"
+      ]
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "If it rains tomorrow, we ___ (stay) at home.",
+     "answers": [
+      "will stay"
+     ]
+    },
+    {
+     "sentence": "If it rained in the Sahara every day, the desert ___ (turn) green.",
+     "answers": [
+      "would turn"
+     ]
+    },
+    {
+     "sentence": "If I ___ (have) time this afternoon, I'll call you.",
+     "answers": [
+      "have"
+     ]
+    },
+    {
+     "sentence": "If dinosaurs ___ (be) alive today, zoos would need much higher fences.",
+     "answers": [
+      "were"
+     ]
+    },
+    {
+     "sentence": "Unless he ___ (hurry), he will miss the bus.",
+     "answers": [
+      "hurries"
+     ]
+    },
+    {
+     "sentence": "I ___ (not / mind) if you borrowed my bike; just ask me first.",
+     "answers": [
+      "wouldn't mind"
+     ]
+    }
    ]
+  ]
+ },
+ "exerciseTitles": {
+  "leicht": [
+   "",
+   "",
+   "",
+   "Haustiere",
+   "Schule und Freizeit"
+  ],
+  "mittel": [
+   "",
+   "",
+   "Familie und Alltag",
+   "Was wäre, wenn …?"
+  ],
+  "schwer": [
+   "",
+   "",
+   "Gemischte Signale",
+   "Gesellschaft und Zukunft"
+  ],
+  "profi": [
+   "",
+   "Zwei Lücken",
+   "Typ I oder Typ II?"
   ]
  },
  "multipleChoice": [
@@ -401,60 +954,67 @@
    "title": "Runde 1",
    "items": [
     {
-     "question": "If I ___ a million euros, I'd travel.",
+     "question": "If I ___ a tree house, I would read there all summer.",
      "options": [
+      "had",
       "have",
+      "would have"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "I ___ that shirt if I were you. It's too small.",
+     "options": [
+      "wouldn't buy",
+      "won't buy",
+      "didn't buy"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "Nora would come to the party if she ___ ill.",
+     "options": [
+      "isn't",
+      "weren't",
+      "wouldn't be"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "If my uncle lived nearer, he ___ us more often.",
+     "options": [
+      "would visit",
+      "will visit",
+      "visited"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "Tim could mend your bike if he ___ the right tools.",
+     "options": [
+      "has",
+      "would have",
       "had"
      ],
-     "correctIndex": 1
+     "correctIndex": 2
     },
     {
-     "question": "If I were you, I ___ apologize.",
+     "question": "How would you travel if there ___ no planes?",
      "options": [
-      "will",
-      "would"
+      "are",
+      "were",
+      "would be"
      ],
      "correctIndex": 1
     },
     {
-     "question": "She would travel more if she ___ rich.",
+     "question": "If we left now, we ___ there by six.",
      "options": [
-      "is",
+      "would be",
+      "will be",
       "were"
      ],
-     "correctIndex": 1
-    },
-    {
-     "question": "If we lived closer, we ___ meet more often.",
-     "options": [
-      "will",
-      "would"
-     ],
-     "correctIndex": 1
-    },
-    {
-     "question": "I would help you if I ___ how.",
-     "options": [
-      "know",
-      "knew"
-     ],
-     "correctIndex": 1
-    },
-    {
-     "question": "If I ___ rich, I would travel.",
-     "options": [
-      "am",
-      "were"
-     ],
-     "correctIndex": 1
-    },
-    {
-     "question": "If I had time, I ___ help.",
-     "options": [
-      "will",
-      "would"
-     ],
-     "correctIndex": 1
+     "correctIndex": 0
     }
    ]
   },
@@ -462,60 +1022,204 @@
    "title": "Runde 2",
    "items": [
     {
-     "question": "She would smile if she ___ happy.",
+     "question": "The garden would look better if somebody ___ the grass.",
      "options": [
-      "is",
-      "were"
+      "cut",
+      "cuts",
+      "would cut"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "If I ___ you the truth, would you be angry?",
+     "options": [
+      "tell",
+      "told",
+      "would tell"
      ],
      "correctIndex": 1
     },
     {
-     "question": "I would go if I ___ invited.",
+     "question": "Lena ___ the drums if the neighbours didn't complain.",
      "options": [
+      "would play",
+      "will play",
+      "plays"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "If he ___ so much, people would listen to him.",
+     "options": [
+      "didn't talk",
+      "wouldn't talk",
+      "doesn't talk"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "Where would you go if you ___ a free plane ticket?",
+     "options": [
+      "get",
+      "would get",
+      "got"
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "I'd feel better if I ___ what was wrong.",
+     "options": [
+      "know",
+      "would know",
+      "knew"
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "If it weren't so cold, we ___ eat outside.",
+     "options": [
+      "could",
+      "can",
+      "will"
+     ],
+     "correctIndex": 0
+    }
+   ]
+  },
+  {
+   "title": "Schule und Zukunft",
+   "items": [
+    {
+     "question": "If our library ___ open at weekends, I would study there.",
+     "options": [
+      "would stay",
+      "stays",
+      "stayed"
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "My marks would improve if I ___ more carefully.",
+     "options": [
+      "listened",
+      "will listen",
+      "would listen"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "If I were the mayor, I ___ a skate park.",
+     "options": [
+      "would build",
+      "will build",
+      "built"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "Which sentence is correct?",
+     "options": [
+      "If I would know the answer, I would tell you.",
+      "If I knew the answer, I would tell you.",
+      "If I knew the answer, I will tell you.",
+      "If I know the answer, I would tell you."
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "What ___ if the teacher forgot about the test?",
+     "options": [
+      "would you say",
+      "will you say",
+      "did you say"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "Ben ___ so nervous before talks if he practised more often.",
+     "options": [
+      "won't be",
+      "weren't",
+      "wouldn't be"
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "If you could have any superpower, which one ___?",
+     "options": [
+      "will you choose",
+      "would you choose",
+      "do you choose"
+     ],
+     "correctIndex": 1
+    }
+   ]
+  },
+  {
+   "title": "Typ I oder Typ II?",
+   "items": [
+    {
+     "question": "Look at those clouds. If it ___, we'll go inside.",
+     "options": [
+      "rained",
+      "would rain",
+      "rains"
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "If cows ___ fly, farmers would need very big umbrellas.",
+     "options": [
+      "can",
+      "could",
+      "would can"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "I'm not a doctor. If I ___ one, I would work in Africa.",
+     "options": [
+      "were",
       "am",
+      "would be"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "We've got a chance! If we ___ today, we'll be in the final.",
+     "options": [
+      "won",
+      "win",
+      "would win"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "\"If I were you, …\" bedeutet auf Deutsch:",
+     "options": [
+      "An deiner Stelle …",
+      "Als ich du war …",
+      "Wenn ich bei dir bin …"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "Which sentence shows that the speaker thinks it is very unlikely?",
+     "options": [
+      "If I met the King, I would ask him for a selfie.",
+      "If I meet the King, I will ask him for a selfie.",
+      "When I meet the King, I ask him for a selfie."
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "She'd join the choir if rehearsals ___ on a different day.",
+     "options": [
+      "would be",
+      "are",
       "were"
      ],
-     "correctIndex": 1
-    },
-    {
-     "question": "If I ___ a bird, I would fly.",
-     "options": [
-      "am",
-      "were"
-     ],
-     "correctIndex": 1
-    },
-    {
-     "question": "If I knew, I ___ tell you.",
-     "options": [
-      "will",
-      "would"
-     ],
-     "correctIndex": 1
-    },
-    {
-     "question": "He would be happy if he ___ free.",
-     "options": [
-      "is",
-      "were"
-     ],
-     "correctIndex": 1
-    },
-    {
-     "question": "If they had money, they ___ travel.",
-     "options": [
-      "will",
-      "would"
-     ],
-     "correctIndex": 1
-    },
-    {
-     "question": "I would help if I ___ able to.",
-     "options": [
-      "am",
-      "were"
-     ],
-     "correctIndex": 1
+     "correctIndex": 2
     }
    ]
   }
@@ -581,11 +1285,11 @@
    "pairs": [
     {
      "left": "If I won the lottery,",
-     "right": "I would buy a house."
+     "right": "I would buy my parents a house."
     },
     {
      "left": "If I were you,",
-     "right": "I wouldn't do that."
+     "right": "I wouldn't send that message."
     },
     {
      "left": "What would you do",
@@ -600,8 +1304,355 @@
      "right": "if she lived near the sea."
     },
     {
-     "left": "I wish",
-     "right": "I had more free time."
+     "left": "We would have a barbecue",
+     "right": "if it stopped raining."
+    }
+   ]
+  },
+  {
+   "format": "order",
+   "title": "Sätze bauen",
+   "subtitle": "Hauptsatz und if-Satz",
+   "instruction": "Bring die Wörter in die richtige Reihenfolge.",
+   "items": [
+    "If I had a tent, I would sleep in the garden.",
+    "What would you do if the lights went out?",
+    "My brother would help us if he had more time.",
+    "If I were you, I would talk to the teacher.",
+    "Would you move abroad if you got a good job?",
+    "If we didn't have a dog, we would travel more often."
+   ]
+  },
+  {
+   "format": "free",
+   "title": "Umformen",
+   "subtitle": "Aus der Tatsache wird ein Wunschbild",
+   "instruction": "Stell dir das Gegenteil vor und schreibe einen if-Satz Typ II. Beginne mit If.",
+   "items": [
+    {
+     "task": "Tatsache: I don't have a bike, so I walk.",
+     "answers": [
+      "If I had a bike, I wouldn't walk.",
+      "If I had a bike, I would not walk.",
+      "If I had a bike, I'd not walk.",
+      "I wouldn't walk if I had a bike.",
+      "I would not walk if I had a bike.",
+      "I'd not walk if I had a bike."
+     ]
+    },
+    {
+     "task": "Tatsache: She is shy, so she doesn't sing.",
+     "answers": [
+      "If she weren't shy, she would sing.",
+      "If she weren't shy, she'd sing.",
+      "If she wasn't shy, she would sing.",
+      "If she wasn't shy, she'd sing.",
+      "She would sing if she weren't shy.",
+      "She'd sing if she weren't shy.",
+      "She would sing if she wasn't shy.",
+      "She'd sing if she wasn't shy."
+     ]
+    },
+    {
+     "task": "Tatsache: We live in a flat, so we can't keep a horse.",
+     "answers": [
+      "If we didn't live in a flat, we could keep a horse.",
+      "We could keep a horse if we didn't live in a flat."
+     ]
+    },
+    {
+     "task": "Tatsache: He doesn't study, so he gets bad marks.",
+     "answers": [
+      "If he studied, he wouldn't get bad marks.",
+      "He wouldn't get bad marks if he studied."
+     ]
+    },
+    {
+     "task": "Tatsache: I am not tall, so I don't play basketball.",
+     "answers": [
+      "If I were tall, I would play basketball.",
+      "If I were tall, I'd play basketball.",
+      "If I was tall, I would play basketball.",
+      "If I was tall, I'd play basketball.",
+      "I would play basketball if I were tall.",
+      "I'd play basketball if I were tall.",
+      "I would play basketball if I was tall.",
+      "I'd play basketball if I was tall."
+     ]
+    },
+    {
+     "task": "Tatsache: They don't know us, so they don't invite us.",
+     "answers": [
+      "If they knew us, they would invite us.",
+      "If they knew us, they'd invite us.",
+      "They would invite us if they knew us.",
+      "They'd invite us if they knew us."
+     ]
+    }
+   ]
+  },
+  {
+   "format": "free",
+   "title": "Fehler korrigieren",
+   "subtitle": "would am falschen Platz",
+   "instruction": "In jedem Satz steckt ein Fehler. Schreibe den Satz richtig.",
+   "items": [
+    {
+     "task": "If I would be rich, I would help my friends.",
+     "answers": [
+      "If I were rich, I would help my friends.",
+      "If I were rich, I'd help my friends.",
+      "If I was rich, I would help my friends.",
+      "If I was rich, I'd help my friends.",
+      "I would help my friends if I were rich.",
+      "I'd help my friends if I were rich.",
+      "I would help my friends if I was rich.",
+      "I'd help my friends if I was rich."
+     ]
+    },
+    {
+     "task": "If she had a car, she will drive us home.",
+     "answers": [
+      "If she had a car, she would drive us home.",
+      "If she had a car, she'd drive us home.",
+      "She would drive us home if she had a car.",
+      "She'd drive us home if she had a car."
+     ]
+    },
+    {
+     "task": "What would you do if you would miss the last bus?",
+     "answers": [
+      "What would you do if you missed the last bus?"
+     ]
+    },
+    {
+     "task": "If I were you, I would to ask for help.",
+     "answers": [
+      "If I were you, I would ask for help.",
+      "If I were you, I'd ask for help.",
+      "I would ask for help if I were you.",
+      "I'd ask for help if I were you."
+     ]
+    },
+    {
+     "task": "We would go to the beach if it is warmer.",
+     "answers": [
+      "We would go to the beach if it were warmer.",
+      "We'd go to the beach if it were warmer.",
+      "We would go to the beach if it was warmer.",
+      "We'd go to the beach if it was warmer."
+     ]
+    },
+    {
+     "task": "If he didn't watched so much TV, he would sleep better.",
+     "answers": [
+      "If he didn't watch so much TV, he would sleep better.",
+      "If he didn't watch so much TV, he'd sleep better.",
+      "He would sleep better if he didn't watch so much TV.",
+      "He'd sleep better if he didn't watch so much TV."
+     ]
+    }
+   ]
+  },
+  {
+   "format": "free",
+   "title": "Übersetzen",
+   "subtitle": "Stell dir vor …",
+   "instruction": "Übersetze ins Englische.",
+   "items": [
+    {
+     "task": "Wenn ich du wäre, würde ich zu Hause bleiben.",
+     "answers": [
+      "If I were you, I would stay at home.",
+      "If I were you, I'd stay at home.",
+      "If I was you, I would stay at home.",
+      "If I was you, I'd stay at home.",
+      "I would stay at home if I were you.",
+      "I'd stay at home if I were you.",
+      "I would stay at home if I was you.",
+      "I'd stay at home if I was you."
+     ]
+    },
+    {
+     "task": "Wenn ich mehr Geld hätte, würde ich ein Fahrrad kaufen.",
+     "answers": [
+      "If I had more money, I would buy a bike.",
+      "If I had more money, I'd buy a bike.",
+      "I would buy a bike if I had more money.",
+      "I'd buy a bike if I had more money.",
+      "If I had more money, I would buy a bicycle.",
+      "If I had more money, I'd buy a bicycle.",
+      "I would buy a bicycle if I had more money.",
+      "I'd buy a bicycle if I had more money."
+     ]
+    },
+    {
+     "task": "Was würdest du tun, wenn du einen Hund fändest?",
+     "answers": [
+      "What would you do if you found a dog?"
+     ]
+    },
+    {
+     "task": "Wenn sie hier wohnte, würden wir sie jeden Tag sehen.",
+     "answers": [
+      "If she lived here, we would see her every day.",
+      "If she lived here, we'd see her every day.",
+      "We would see her every day if she lived here.",
+      "We'd see her every day if she lived here."
+     ]
+    },
+    {
+     "task": "Ich wäre glücklich, wenn es keine Tests gäbe.",
+     "answers": [
+      "I would be happy if there were no tests.",
+      "I'd be happy if there were no tests.",
+      "I would be happy if there were no exams.",
+      "I'd be happy if there were no exams.",
+      "I would be happy if there weren't any tests.",
+      "I'd be happy if there weren't any tests.",
+      "I would be happy if there weren't any exams.",
+      "I'd be happy if there weren't any exams.",
+      "If there were no tests, I would be happy.",
+      "If there were no tests, I'd be happy.",
+      "If there were no exams, I would be happy.",
+      "If there were no exams, I'd be happy."
+     ]
+    }
+   ]
+  },
+  {
+   "format": "sort",
+   "title": "Zuordnen",
+   "subtitle": "Typ I oder Typ II?",
+   "instruction": "Ist die Bedingung realistisch (Typ I) oder nur vorgestellt (Typ II)?",
+   "categories": [
+    "Typ I (möglich)",
+    "Typ II (vorgestellt)"
+   ],
+   "items": [
+    {
+     "text": "If you hurry, you'll catch the bus.",
+     "cat": 0
+    },
+    {
+     "text": "If it snows, we will build a snowman.",
+     "cat": 0
+    },
+    {
+     "text": "If she calls, I'll tell her.",
+     "cat": 0
+    },
+    {
+     "text": "You'll feel better if you drink some water.",
+     "cat": 0
+    },
+    {
+     "text": "If I were a bird, I would fly to Spain.",
+     "cat": 1
+    },
+    {
+     "text": "If we had a castle, we would invite everyone.",
+     "cat": 1
+    },
+    {
+     "text": "She would laugh if she saw this.",
+     "cat": 1
+    },
+    {
+     "text": "What would you do if you met an alien?",
+     "cat": 1
+    }
+   ]
+  },
+  {
+   "format": "spot",
+   "title": "Fehler finden",
+   "subtitle": "Verbformen",
+   "instruction": "Tippe das falsche Wort an und schreibe die Korrektur daneben.",
+   "items": [
+    {
+     "sentence": "If I knew his address, I will write to him.",
+     "wrong": 6,
+     "answers": [
+      "would"
+     ]
+    },
+    {
+     "sentence": "She would be happier if she would have a pet.",
+     "wrong": [
+      6,
+      7
+     ],
+     "answers": [
+      "had"
+     ]
+    },
+    {
+     "sentence": "If we had a boat, we would to sail to Sweden.",
+     "wrong": [
+      6,
+      8
+     ],
+     "answers": [
+      "would sail"
+     ]
+    },
+    {
+     "sentence": "If they didn't live so far away, we can visit them.",
+     "wrong": 8,
+     "answers": [
+      "could",
+      "would"
+     ]
+    },
+    {
+     "sentence": "What would you buy if you find fifty euros?",
+     "wrong": 6,
+     "answers": [
+      "found"
+     ]
+    },
+    {
+     "sentence": "He would played in the band if he had a guitar.",
+     "wrong": [
+      1,
+      2
+     ],
+     "answers": [
+      "would play"
+     ]
+    }
+   ]
+  },
+  {
+   "format": "match",
+   "title": "Satzhälften verbinden",
+   "subtitle": "Was passt logisch?",
+   "instruction": "Verbinde die Satzanfänge mit dem passenden Ende.",
+   "pairs": [
+    {
+     "left": "If I had an umbrella,",
+     "right": "I would share it with you."
+    },
+    {
+     "left": "If our fridge weren't empty,",
+     "right": "I would make us a sandwich."
+    },
+    {
+     "left": "If she practised every day,",
+     "right": "she could play in the orchestra."
+    },
+    {
+     "left": "If there were no street lights,",
+     "right": "we would see many more stars."
+    },
+    {
+     "left": "If my alarm clock didn't work,",
+     "right": "I would oversleep."
+    },
+    {
+     "left": "If I spoke Italian,",
+     "right": "I could order pizza like a local."
     }
    ]
   }

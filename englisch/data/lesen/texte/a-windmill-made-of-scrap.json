@@ -52,6 +52,26 @@
     "Only adults can invent things"
    ],
    "correctIndex": 1
+  },
+  {
+   "question": "What does \"drought\" mean in the first sentence?",
+   "options": [
+    "A long time without enough rain",
+    "A very strong storm with wind",
+    "A serious illness",
+    "A great flood"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "Why were people's reactions to William's second windmill probably different from their first ones?",
+   "options": [
+    "They had seen that the first one really worked",
+    "William had paid them to help him",
+    "Scientists had ordered them to be polite",
+    "The second one was built by the government"
+   ],
+   "correctIndex": 0
   }
  ],
  "trueFalse": [
@@ -118,6 +138,48 @@
   {
    "question": "What can we learn from William's story? Give your opinion.",
    "sample": "William's story shows that you can achieve great things even without money or a school, if you are curious and do not give up. It also shows how important libraries and books are. I think it is inspiring because he ignored people who laughed at him and believed in himself."
+  }
+ ],
+ "keywords": [
+  {
+   "en": "drought",
+   "de": "Dürre"
+  },
+  {
+   "en": "harvest",
+   "de": "Ernte"
+  },
+  {
+   "en": "fees",
+   "de": "Gebühren, Schulgeld"
+  },
+  {
+   "en": "donated",
+   "de": "gespendet"
+  },
+  {
+   "en": "blades",
+   "de": "Flügel, Rotorblätter"
+  },
+  {
+   "en": "rubbish",
+   "de": "Müll, Schrott"
+  },
+  {
+   "en": "bulb",
+   "de": "Glühbirne"
+  },
+  {
+   "en": "charge",
+   "de": "aufladen"
+  },
+  {
+   "en": "pumped",
+   "de": "pumpte"
+  },
+  {
+   "en": "solutions",
+   "de": "Lösungen"
   }
  ]
 }

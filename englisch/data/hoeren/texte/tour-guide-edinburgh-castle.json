@@ -2,55 +2,75 @@
  "title": "Tour Guide: Edinburgh Castle",
  "grade": 8,
  "listening": true,
- "text": "Guide: Good morning, everyone, and welcome to Edinburgh Castle! My name is Fiona and I'll be your guide for the next hour. Please stay close to me – it's busy today. Can everyone hear me at the back? Great.\n\nGuide: So, we are standing on Castle Rock, the remains of an old volcano that was active about 350 million years ago. People have lived on this rock for around three thousand years, because it was so easy to defend: there are steep cliffs on three sides, so the only way in is from the east, where we came in.\n\nGuide: The oldest building in the castle – in fact the oldest building in the whole of Edinburgh – is St Margaret's Chapel, which is almost nine hundred years old. We'll visit it in a few minutes. It's very small, so we'll go in in two groups.\n\nGuide: Over there you can see the Crown Room. Inside are the Honours of Scotland – the Scottish crown, sword and sceptre. They are the oldest crown jewels in the British Isles. During wars, they were hidden several times. Once, they were buried under the floor of a church for almost ten years!\n\nGuide: Now, at one o'clock every day except Sundays, a cannon is fired from the castle. It's called the One O'Clock Gun. In the past, it helped ships in the harbour to set their clocks. Today it mostly frightens the tourists, so don't worry when you hear a big bang!\n\nGuide: Before we move on – any questions? Yes?\n\nStudent: Is the castle haunted?\n\nGuide: Ha! Many people say so. There are stories about a ghost piper who disappeared in the tunnels under the castle, and visitors sometimes say they hear his bagpipes. I've worked here for twelve years and I've never heard him – but you never know! Right, follow me to the chapel, please.",
+ "text": "Guide: Good morning, everyone, and welcome to Edinburgh Castle! My name is Fiona and I'll be your guide for the next hour. Please stay close to me – it's busy today. Can everyone hear me at the back? Great.\n\nGuide: So, we are standing on Castle Rock, the remains of an old volcano that was active about 350 million years ago. People have lived on this rock for around three thousand years, because it was so easy to defend: there are steep cliffs on three sides, so the only way in is from the east, where we came in.\n\nGuide: The oldest building in the castle – in fact the oldest building in the whole of Edinburgh – is St Margaret's Chapel, which is almost nine hundred years old. We'll visit it in a few minutes. It's very small, so we'll go in in two groups.\n\nGuide: Over there you can see the Crown Room. Inside are the Honours of Scotland – the Scottish crown, sword and sceptre. They are the oldest crown jewels in the British Isles. During wars, they were hidden several times. Once, they were buried under the floor of a church for about eight years!\n\nGuide: Now, at one o'clock every day except Sundays, Good Friday and Christmas Day, a cannon is fired from the castle. It's called the One O'Clock Gun. In the past, it helped ships in the harbour to set their clocks. Today it mostly frightens the tourists, so don't worry when you hear a big bang!\n\nGuide: Before we move on – any questions? Yes?\n\nStudent: Is the castle haunted?\n\nGuide: Ha! Many people say so. There are stories about a ghost piper who disappeared in the tunnels under the castle, and visitors sometimes say they hear his bagpipes. I've worked here for twelve years and I've never heard him – but you never know! Right, follow me to the chapel, please.",
  "questions": [
+  {
+   "question": "What does Fiona ask the group to do at the start?",
+   "options": [
+    "To switch off their phones",
+    "To keep close to her",
+    "To split into two groups",
+    "To wait at the entrance"
+   ],
+   "correctIndex": 1
+  },
   {
    "question": "What is Castle Rock?",
    "options": [
-    "An old mountain made of sand and stones",
-    "The remains of an old volcano",
-    "An artificial hill",
-    "A big stone wall"
+    "A hill built by people",
+    "What is left of a volcano",
+    "A very large stone wall",
+    "A rock brought from the sea"
    ],
    "correctIndex": 1
   },
   {
-   "question": "Why was the rock a good place for a castle?",
+   "question": "Why was the rock a good place to live?",
    "options": [
-    "It had a river all around it",
-    "It was easy to defend",
-    "It was near the sea",
-    "It was flat"
+    "There was plenty of water",
+    "Attackers could hardly get up it",
+    "It was close to the harbour",
+    "The ground was flat"
    ],
    "correctIndex": 1
   },
   {
-   "question": "What is St Margaret's Chapel?",
+   "question": "Why will the group visit the chapel in two parts?",
    "options": [
-    "A modern church built for tourists",
-    "The oldest building in Edinburgh",
-    "A museum about Scottish soldiers",
-    "A restaurant inside the castle"
+    "It is being repaired",
+    "There is not much room inside",
+    "Some people are still outside",
+    "Tickets are limited"
    ],
    "correctIndex": 1
   },
   {
-   "question": "What are the Honours of Scotland?",
+   "question": "What happened to the Scottish crown jewels in wartime?",
    "options": [
-    "Medals for brave Scottish soldiers",
-    "The Scottish crown, sword and sceptre",
-    "Famous paintings of Scottish kings",
-    "Old books in the castle library"
+    "They were sold",
+    "They were taken to London",
+    "They were hidden away",
+    "They were destroyed"
+   ],
+   "correctIndex": 2
+  },
+  {
+   "question": "Why was the gun originally fired every day?",
+   "options": [
+    "To warn of enemy attacks",
+    "To tell sailors the exact time",
+    "To open the castle gates",
+    "To entertain visitors"
    ],
    "correctIndex": 1
   },
   {
-   "question": "What was the One O'Clock Gun used for in the past?",
+   "question": "What does Fiona say about the ghost piper?",
    "options": [
-    "To start battles against the English army",
-    "To help ships set their clocks",
-    "To celebrate birthdays",
-    "To frighten tourists"
+    "She hears him every night",
+    "She has never heard him herself",
+    "He lives in the Crown Room",
+    "The story is only a year old"
    ],
    "correctIndex": 1
   }
@@ -66,7 +86,7 @@
    "correctIndex": 0
   },
   {
-   "question": "People have lived on the rock for about 300 years.",
+   "question": "People have lived on the rock for about three hundred years.",
    "options": [
     "richtig",
     "falsch",
@@ -75,16 +95,7 @@
    "correctIndex": 1
   },
   {
-   "question": "St Margaret's Chapel is very big.",
-   "options": [
-    "richtig",
-    "falsch",
-    "nicht im Text"
-   ],
-   "correctIndex": 1
-  },
-  {
-   "question": "The crown jewels were once buried under a church floor.",
+   "question": "The chapel is the oldest building in the city.",
    "options": [
     "richtig",
     "falsch",
@@ -93,7 +104,7 @@
    "correctIndex": 0
   },
   {
-   "question": "The gun is fired every day including Sundays.",
+   "question": "The gun is fired on every day of the year.",
    "options": [
     "richtig",
     "falsch",
@@ -102,13 +113,22 @@
    "correctIndex": 1
   },
   {
-   "question": "The guide has heard the ghost piper many times.",
+   "question": "Children can get into the castle free of charge.",
    "options": [
     "richtig",
     "falsch",
     "nicht im Text"
    ],
-   "correctIndex": 1
+   "correctIndex": 2
+  },
+  {
+   "question": "A student asks about ghosts.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
   }
  ],
  "openQuestions": [
@@ -118,7 +138,49 @@
   },
   {
    "question": "Imagine you were on the tour. Write a short message to a friend about it.",
-   "sample": "Hi Tom! I'm in Edinburgh and we did a tour of the castle today. It's on an old volcano! We saw the Scottish crown jewels and a tiny chapel that's almost 900 years old. At one o'clock they fired a cannon – I nearly jumped out of my skin! See you soon!"
+   "sample": "Hi Tom! I'm in Edinburgh and we had a tour of the castle today. It's built on an old volcano! We heard about the Scottish crown jewels and visited a tiny chapel that's almost 900 years old. See you soon!"
+  }
+ ],
+ "keywords": [
+  {
+   "en": "guide",
+   "de": "Fremdenführer(in)"
+  },
+  {
+   "en": "volcano",
+   "de": "Vulkan"
+  },
+  {
+   "en": "to defend",
+   "de": "verteidigen"
+  },
+  {
+   "en": "cliff",
+   "de": "Klippe, Steilwand"
+  },
+  {
+   "en": "chapel",
+   "de": "Kapelle"
+  },
+  {
+   "en": "crown jewels",
+   "de": "Kronjuwelen"
+  },
+  {
+   "en": "sword",
+   "de": "Schwert"
+  },
+  {
+   "en": "cannon",
+   "de": "Kanone"
+  },
+  {
+   "en": "harbour",
+   "de": "Hafen"
+  },
+  {
+   "en": "haunted",
+   "de": "von Geistern heimgesucht"
   }
  ]
 }

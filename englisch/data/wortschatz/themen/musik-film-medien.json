@@ -3,24 +3,25 @@
  "grade": 7,
  "words": [
   {
-   "en": "song",
-   "de": "Lied",
-   "example": "What's your favourite [song]?"
+   "en": "documentary",
+   "de": "Dokumentarfilm",
+   "example": "We watched a [documentary] about life in the ocean."
   },
   {
-   "en": "singer",
-   "de": "Sänger(in)",
-   "example": "She wants to be a [singer]."
+   "en": "presenter",
+   "de": "Moderator(in)",
+   "example": "The [presenter] welcomed the guests to the show.",
+   "hint": "nicht: host"
   },
   {
-   "en": "band",
-   "de": "Band",
-   "example": "They started a [band] at school."
+   "en": "character",
+   "de": "Figur (im Film, Buch)",
+   "example": "My favourite [character] in the film is the little robot."
   },
   {
-   "en": "lyrics",
-   "de": "Liedtext",
-   "example": "I know all the [lyrics] of this song."
+   "en": "science fiction",
+   "de": "Science-Fiction (ausgeschrieben)",
+   "example": "I love [science fiction] films about space travel and aliens."
   },
   {
    "en": "album",
@@ -28,9 +29,9 @@
    "example": "Their new [album] comes out on Friday."
   },
   {
-   "en": "to download",
-   "de": "herunterladen",
-   "example": "You can [download] the song for free."
+   "en": "to film",
+   "de": "filmen",
+   "example": "We used my dad's camera to [film] the school play."
   },
   {
    "en": "to stream",
@@ -88,9 +89,9 @@
    "example": "The next [episode] is on tomorrow."
   },
   {
-   "en": "channel",
-   "de": "Sender, Kanal",
-   "example": "Which [channel] is the match on?"
+   "en": "chat show",
+   "de": "Talkshow (britisches Wort)",
+   "example": "The singer talked about her new album on a [chat show]."
   },
   {
    "en": "advert",
@@ -98,9 +99,9 @@
    "example": "There are too many [adverts] on TV."
   },
   {
-   "en": "audience",
-   "de": "Publikum",
-   "example": "The [audience] clapped."
+   "en": "thriller",
+   "de": "Thriller",
+   "example": "The [thriller] was so tense that I couldn't look away."
   },
   {
    "en": "to perform",
@@ -108,19 +109,20 @@
    "example": "The band [performed] at the school party."
   },
   {
-   "en": "stage",
-   "de": "Bühne",
-   "example": "She walked onto the [stage]."
+   "en": "role",
+   "de": "Rolle (eines Schauspielers)",
+   "example": "She played the [role] of a young doctor.",
+   "hint": "nicht: part"
   },
   {
-   "en": "ticket",
-   "de": "Eintrittskarte",
-   "example": "The [tickets] were sold out."
+   "en": "ending",
+   "de": "Ende, Schluss (einer Geschichte)",
+   "example": "The film has a happy [ending]."
   },
   {
    "en": "to be on",
    "de": "laufen (im TV/Kino)",
-   "example": "What's [on] at the cinema?"
+   "example": "Turn the radio up, the news is [on]."
   },
   {
    "en": "review",
@@ -133,9 +135,9 @@
    "example": "She is a [famous] singer."
   },
   {
-   "en": "fan",
-   "de": "Fan",
-   "example": "I'm a huge [fan] of that band."
+   "en": "villain",
+   "de": "Bösewicht",
+   "example": "In the end, the hero catches the [villain]."
   },
   {
    "en": "to recommend",
@@ -151,6 +153,42 @@
    "en": "soundtrack",
    "de": "Filmmusik",
    "example": "The [soundtrack] is amazing."
+  },
+  {
+   "en": "hero",
+   "de": "Held(in)",
+   "example": "The [hero] saves the city from the monster."
+  },
+  {
+   "en": "soap opera",
+   "de": "Seifenoper",
+   "example": "My gran never misses an episode of her favourite [soap opera]."
+  },
+  {
+   "en": "quiz show",
+   "de": "Quizsendung",
+   "example": "You can win a lot of money on that [quiz show].",
+   "hint": "nicht: game show"
+  },
+  {
+   "en": "to entertain",
+   "de": "unterhalten (amüsieren)",
+   "example": "The clown tried to [entertain] the children."
+  },
+  {
+   "en": "hit",
+   "de": "Hit, großer Erfolg",
+   "example": "Their first song was a big [hit] all over the world."
+  },
+  {
+   "en": "scary",
+   "de": "gruselig (von: to scare)",
+   "example": "The monster was so [scary] that I closed my eyes."
+  },
+  {
+   "en": "commercial break",
+   "de": "Werbepause (ohne advert oder ad)",
+   "example": "I always get a snack during the [commercial break]."
   }
  ]
 }

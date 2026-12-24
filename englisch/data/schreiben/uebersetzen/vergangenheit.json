@@ -23,7 +23,9 @@
      "answers": [
       "We travelled to Spain last year",
       "we traveled to spain last year",
-      "we went to spain last year"
+      "we went to spain last year",
+      "We flew to Spain last year",
+      "We drove to Spain last year"
      ]
     },
     {
@@ -39,7 +41,13 @@
       "He ate the whole breakfast",
       "he ate all of his breakfast",
       "he ate all his breakfast",
-      "he ate his whole breakfast"
+      "he ate his whole breakfast",
+      "He ate the entire breakfast",
+      "He ate all the breakfast",
+      "He ate all of the breakfast",
+      "He ate up the whole breakfast",
+      "He ate up all his breakfast",
+      "He ate up all of his breakfast"
      ]
     }
    ]
@@ -55,7 +63,16 @@
       "Last summer we went to the sea",
       "We went to the sea last summer",
       "Last summer we went to the beach",
-      "We went to the beach last summer"
+      "We went to the beach last summer",
+      "Last summer we went to the coast",
+      "Last summer we drove to the seaside",
+      "Last summer we drove to the sea",
+      "Last summer we drove to the beach",
+      "Last summer we drove to the coast",
+      "Last summer we travelled to the seaside",
+      "Last summer we travelled to the sea",
+      "Last summer we travelled to the beach",
+      "Last summer we travelled to the coast"
      ]
     },
     {
@@ -64,7 +81,24 @@
       "The weather was wonderful",
       "The weather was great",
       "The weather was lovely",
-      "The weather was fantastic"
+      "The weather was fantastic",
+      "The weather was beautiful",
+      "The weather was amazing",
+      "The weather was brilliant",
+      "The weather was really wonderful",
+      "The weather was really great",
+      "The weather was really lovely",
+      "The weather was really fantastic",
+      "The weather was really beautiful",
+      "The weather was really amazing",
+      "The weather was really brilliant",
+      "The weather was absolutely wonderful",
+      "The weather was absolutely great",
+      "The weather was absolutely lovely",
+      "The weather was absolutely fantastic",
+      "The weather was absolutely beautiful",
+      "The weather was absolutely amazing",
+      "The weather was absolutely brilliant"
      ]
     },
     {
@@ -73,7 +107,11 @@
       "We ate ice cream every day",
       "We had ice cream every day",
       "Every day we ate ice cream",
-      "Every day we had ice cream"
+      "Every day we had ice cream",
+      "We ate an ice cream every day",
+      "We ate ice creams every day",
+      "We had an ice cream every day",
+      "We had ice creams every day"
      ]
     },
     {
@@ -84,7 +122,13 @@
       "My dad got a sunburn",
       "My father got a sunburn",
       "My dad got sunburned",
-      "My father got sunburned"
+      "My father got sunburned",
+      "My dad was sunburnt",
+      "My dad was sunburned",
+      "My dad got sunburn",
+      "My father was sunburnt",
+      "My father was sunburned",
+      "My father got sunburn"
      ]
     },
     {
@@ -115,7 +159,8 @@
       "I was late for school",
       "I came to school late",
       "I got to school late",
-      "I arrived at school late"
+      "I arrived at school late",
+      "I was late to school"
      ]
     },
     {
@@ -132,7 +177,11 @@
       "My phone fell down",
       "My phone fell on the floor",
       "I dropped my phone",
-      "My mobile fell down"
+      "My mobile fell down",
+      "My phone fell off",
+      "My phone fell to the ground",
+      "My phone fell on the ground",
+      "My phone fell to the floor"
      ]
     },
     {
@@ -141,7 +190,162 @@
       "In the evening I felt better",
       "I felt better in the evening",
       "I was better in the evening",
-      "In the evening I was better"
+      "In the evening I was better",
+      "In the evening I was feeling better",
+      "That evening I felt better",
+      "That evening I was feeling better",
+      "I felt better that evening"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "In der Schule passiert",
+   "items": [
+    {
+     "task": "Wir haben gestern einen Test geschrieben.",
+     "answers": [
+      "We wrote a test yesterday",
+      "We had a test yesterday",
+      "We did a test yesterday",
+      "We took a test yesterday"
+     ]
+    },
+    {
+     "task": "Die Lehrerin gab uns viele Hausaufgaben.",
+     "answers": [
+      "The teacher gave us a lot of homework",
+      "The teacher gave us lots of homework"
+     ]
+    },
+    {
+     "task": "Ich habe in der Pause mit Lea gesprochen.",
+     "answers": [
+      "I talked to Lea at break",
+      "I talked to Lea at the break",
+      "I talked to Lea at breaktime",
+      "I talked to Lea during break",
+      "I talked to Lea during the break",
+      "I talked to Lea during breaktime",
+      "I talked with Lea at break",
+      "I talked with Lea at the break",
+      "I talked with Lea at breaktime",
+      "I talked with Lea during break",
+      "I talked with Lea during the break",
+      "I talked with Lea during breaktime",
+      "I spoke to Lea at break",
+      "I spoke to Lea at the break",
+      "I spoke to Lea at breaktime",
+      "I spoke to Lea during break",
+      "I spoke to Lea during the break",
+      "I spoke to Lea during breaktime",
+      "I spoke with Lea at break",
+      "I spoke with Lea at the break",
+      "I spoke with Lea at breaktime",
+      "I spoke with Lea during break",
+      "I spoke with Lea during the break",
+      "I spoke with Lea during breaktime",
+      "I chatted to Lea at break",
+      "I chatted to Lea at the break",
+      "I chatted to Lea at breaktime",
+      "I chatted to Lea during break",
+      "I chatted to Lea during the break",
+      "I chatted to Lea during breaktime",
+      "I chatted with Lea at break",
+      "I chatted with Lea at the break",
+      "I chatted with Lea at breaktime",
+      "I chatted with Lea during break",
+      "I chatted with Lea during the break",
+      "I chatted with Lea during breaktime"
+     ]
+    },
+    {
+     "task": "Er ist im Unterricht eingeschlafen.",
+     "answers": [
+      "He fell asleep in class",
+      "He fell asleep during the lesson",
+      "He fell asleep during class",
+      "He fell asleep in the lesson"
+     ]
+    },
+    {
+     "task": "Wir haben ein neues Wort gelernt.",
+     "answers": [
+      "We learnt a new word"
+     ]
+    },
+    {
+     "task": "Sie fand den Schlüssel unter dem Tisch.",
+     "answers": [
+      "She found the key under the table",
+      "She found the key under the desk"
+     ]
+    },
+    {
+     "task": "Nach der Schule rannte ich nach Hause.",
+     "answers": [
+      "After school I ran home",
+      "I ran home after school"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Fragen und Verneinungen",
+   "items": [
+    {
+     "task": "Ich habe den Film nicht gesehen. (gestern Abend)",
+     "answers": [
+      "I didn't see the film last night",
+      "I didn't see the film yesterday evening",
+      "I didn't watch the film last night",
+      "I didn't watch the film yesterday evening",
+      "Yesterday evening I didn't see the film",
+      "Yesterday evening I didn't watch the film"
+     ]
+    },
+    {
+     "task": "Hast du gestern Tennis gespielt?",
+     "answers": [
+      "Did you play tennis yesterday?"
+     ]
+    },
+    {
+     "task": "Er konnte nicht kommen.",
+     "answers": [
+      "He couldn't come",
+      "He was not able to come"
+     ]
+    },
+    {
+     "task": "Wo habt ihr die Ferien verbracht?",
+     "answers": [
+      "Where did you spend the holidays?",
+      "Where did you spend your holidays?",
+      "Where did you spend the holiday?",
+      "Where did you spend your holiday?"
+     ]
+    },
+    {
+     "task": "Sie haben uns nicht angerufen.",
+     "answers": [
+      "They didn't call us",
+      "They didn't phone us",
+      "They didn't ring us"
+     ]
+    },
+    {
+     "task": "Warst du letzte Woche krank?",
+     "answers": [
+      "Were you ill last week?",
+      "Were you sick last week?"
+     ]
+    },
+    {
+     "task": "Wann ist der Zug abgefahren?",
+     "answers": [
+      "When did the train leave?",
+      "When did the train depart?"
      ]
     }
    ]

@@ -1,8 +1,8 @@
 {
  "title": "The Weather Forecast",
  "grade": 5,
- "text": "Good morning! This is the weather forecast for Britain for Saturday. In Scotland it is cold and cloudy. There is snow on the mountains, and the temperature is only 3 degrees. In Northern Ireland it is wet and windy. It is 7 degrees there. In Wales it rains in the morning, but in the afternoon the sun comes out. It is 9 degrees. In the north of England it is foggy in the morning, but it is dry later. The temperature is 8 degrees. The south of England is the best place today. It is sunny and warm, and it is 14 degrees. So, if you live in the south, go to the park or the beach! If you live in the north or in the west, take your umbrella and a warm jacket. And now back to the music. Have a nice weekend, everybody!",
- "html": "<p><b>Radio Brighton, 8 o'clock news: the weather forecast for Saturday</b></p><p>Good morning! This is the weather forecast for Britain for Saturday. In Scotland it is cold and cloudy. There is snow on the mountains, and the temperature is only 3 degrees. In Northern Ireland it is wet and windy. It is 7 degrees there. In Wales it rains in the morning, but in the afternoon the sun comes out. It is 9 degrees. In the north of England it is foggy in the morning, but it is dry later. The temperature is 8 degrees. The south of England is the best place today. It is sunny and warm, and it is 14 degrees. So, if you live in the south, go to the park or the beach! If you live in the north or in the west, take your umbrella and a warm jacket. And now back to the music. Have a nice weekend, everybody!</p><table><tr><th>Region</th><th>Weather</th><th>Temperature</th></tr><tr><td>Scotland</td><td>cold and cloudy, snow on the mountains</td><td>3 degrees</td></tr><tr><td>Northern Ireland</td><td>wet and windy</td><td>7 degrees</td></tr><tr><td>Wales</td><td>rain in the morning, sunny in the afternoon</td><td>9 degrees</td></tr><tr><td>North of England</td><td>foggy in the morning, dry later</td><td>8 degrees</td></tr><tr><td>South of England</td><td>sunny and warm</td><td>14 degrees</td></tr></table>",
+ "text": "Good morning! This is the weather forecast for Britain for Saturday. In Scotland it is cold and cloudy. There is snow on the mountains, and the temperature is only 3 degrees. In Northern Ireland it is wet and windy. It is 7 degrees there, so it feels quite chilly. In Wales it rains in the morning, but in the afternoon the sun comes out. It is 9 degrees. In the north of England it is foggy in the morning, but it is dry later. The temperature is 8 degrees. The south of England is the best place today. It is sunny and warm, and it is 14 degrees. So, if you live in the south, go to the park or the beach! If you live in the north or in the west, take your umbrella and a warm jacket. And now back to the music. Have a nice weekend, everybody!",
+ "html": "<p><b>Radio Brighton, 8 o'clock news: the weather forecast for Saturday</b></p><p>Good morning! This is the weather forecast for Britain for Saturday. In Scotland it is cold and cloudy. There is snow on the mountains, and the temperature is only 3 degrees. In Northern Ireland it is wet and windy. It is 7 degrees there, so it feels quite chilly. In Wales it rains in the morning, but in the afternoon the sun comes out. It is 9 degrees. In the north of England it is foggy in the morning, but it is dry later. The temperature is 8 degrees. The south of England is the best place today. It is sunny and warm, and it is 14 degrees. So, if you live in the south, go to the park or the beach! If you live in the north or in the west, take your umbrella and a warm jacket. And now back to the music. Have a nice weekend, everybody!</p><table><tr><th>Region</th><th>Weather</th><th>Temperature</th></tr><tr><td>Scotland</td><td>cold and cloudy, snow on the mountains</td><td>3 degrees</td></tr><tr><td>Northern Ireland</td><td>wet and windy</td><td>7 degrees</td></tr><tr><td>Wales</td><td>rain in the morning, sunny in the afternoon</td><td>9 degrees</td></tr><tr><td>North of England</td><td>foggy in the morning, dry later</td><td>8 degrees</td></tr><tr><td>South of England</td><td>sunny and warm</td><td>14 degrees</td></tr></table>",
  "questions": [
   {
    "question": "What is the weather like in Scotland?",
@@ -53,6 +53,26 @@
     "A bike for a ride in the sun"
    ],
    "correctIndex": 2
+  },
+  {
+   "question": "Which part of Britain has the lowest temperature?",
+   "options": [
+    "Northern Ireland",
+    "Wales",
+    "Scotland",
+    "The south of England"
+   ],
+   "correctIndex": 2
+  },
+  {
+   "question": "\"It is foggy in the morning.\" What is a problem when it is foggy?",
+   "options": [
+    "The wind blows your hat off",
+    "It is much too hot",
+    "The streets are full of snow",
+    "You cannot see very far"
+   ],
+   "correctIndex": 3
   }
  ],
  "trueFalse": [
@@ -102,7 +122,7 @@
    "correctIndex": 1
   },
   {
-   "question": "It rains in London all day.",
+   "question": "It is going to snow on Sunday.",
    "options": [
     "richtig",
     "falsch",
@@ -123,8 +143,12 @@
  ],
  "keywords": [
   {
-   "en": "weather forecast",
-   "de": "Wetterbericht"
+   "en": "forecast",
+   "de": "Vorhersage"
+  },
+  {
+   "en": "mountains",
+   "de": "Berge"
   },
   {
    "en": "temperature",
@@ -135,24 +159,24 @@
    "de": "Grad"
   },
   {
-   "en": "cloudy",
-   "de": "bewölkt"
-  },
-  {
    "en": "windy",
    "de": "windig"
+  },
+  {
+   "en": "chilly",
+   "de": "kühl, frisch"
   },
   {
    "en": "foggy",
    "de": "neblig"
   },
   {
-   "en": "wet",
-   "de": "nass"
-  },
-  {
    "en": "umbrella",
    "de": "Regenschirm"
+  },
+  {
+   "en": "jacket",
+   "de": "Jacke"
   }
  ]
 }

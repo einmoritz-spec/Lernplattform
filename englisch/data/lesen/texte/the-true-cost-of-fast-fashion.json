@@ -1,123 +1,223 @@
 {
-  "title": "The True Cost of Fast Fashion",
-  "grade": 9,
-  "text": "A T-shirt for five euros, a pair of jeans for fifteen — clothes have never been as cheap as they are today. Many fashion chains bring out new collections every few weeks, and the average European now buys around 26 kilograms of textiles a year. This business model is called \"fast fashion\".\n\nBut cheap clothes come at a price that customers do not see at the till. Growing cotton needs enormous amounts of water: producing a single T-shirt can use around 2,700 litres. Many synthetic fabrics, such as polyester, are made from oil and release tiny plastic fibres every time they are washed. In addition, most clothes are produced in countries where factory workers earn very little and often work long hours in unsafe conditions. In 2013, more than 1,100 people died when the Rana Plaza factory building in Bangladesh collapsed.\n\nCritics argue that the industry encourages us to treat clothes as disposable. Many garments are worn only a few times before they are thrown away. Supporters of the industry, on the other hand, point out that cheap fashion allows people with little money to dress well, and that the factories provide jobs in poor countries.\n\nIn recent years, alternatives have become more popular. Second-hand apps, clothes swaps and repair cafés help people to keep clothes in use for longer. Some brands now offer repair services or use recycled materials. Whether these trends can really change the industry remains to be seen — but every piece of clothing that is worn for longer reduces waste.",
-  "questions": [
-    {
-      "question": "What is “fast fashion”?",
-      "options": [
-        "Expensive clothes from famous designers",
-        "Cheap clothes in quickly changing collections",
-        "Sportswear for runners and cyclists",
-        "Clothes made from recycled materials only"
-      ],
-      "correctIndex": 1
-    },
-    {
-      "question": "According to the text, what is a problem with polyester?",
-      "options": [
-        "It is too expensive",
-        "It releases plastic fibres when washed",
-        "It needs much more water than cotton",
-        "It can't be dyed"
-      ],
-      "correctIndex": 1
-    },
-    {
-      "question": "Why does the text mention Rana Plaza?",
-      "options": [
-        "As an example of a very successful company",
-        "To show dangerous conditions in factories",
-        "Because it was a famous shop in London",
-        "To explain how cotton is grown"
-      ],
-      "correctIndex": 1
-    },
-    {
-      "question": "What argument do supporters of the industry use?",
-      "options": [
-        "Fast fashion is better for the environment",
-        "Cheap clothes help poor people and create jobs",
-        "Factory workers are paid very well",
-        "Clothes last much longer than before"
-      ],
-      "correctIndex": 1
-    },
-    {
-      "question": "How would you describe the ending of the text?",
-      "options": [
-        "Completely optimistic",
-        "Cautious, but with a positive message",
-        "Angry and critical",
-        "Neutral and without any opinion at all"
-      ],
-      "correctIndex": 1
-    }
-  ],
-  "trueFalse": [
-    {
-      "question": "Europeans buy about 26 kilograms of textiles per person each year.",
-      "options": [
-        "richtig",
-        "falsch",
-        "nicht im Text"
-      ],
-      "correctIndex": 0
-    },
-    {
-      "question": "Producing one T-shirt can use thousands of litres of water.",
-      "options": [
-        "richtig",
-        "falsch",
-        "nicht im Text"
-      ],
-      "correctIndex": 0
-    },
-    {
-      "question": "Polyester is made from cotton.",
-      "options": [
-        "richtig",
-        "falsch",
-        "nicht im Text"
-      ],
-      "correctIndex": 1
-    },
-    {
-      "question": "The Rana Plaza disaster happened in India.",
-      "options": [
-        "richtig",
-        "falsch",
-        "nicht im Text"
-      ],
-      "correctIndex": 1
-    },
-    {
-      "question": "Repair cafés are free of charge everywhere.",
-      "options": [
-        "richtig",
-        "falsch",
-        "nicht im Text"
-      ],
-      "correctIndex": 2
-    },
-    {
-      "question": "All fashion brands now use recycled materials.",
-      "options": [
-        "richtig",
-        "falsch",
-        "nicht im Text"
-      ],
-      "correctIndex": 1
-    }
-  ],
-  "openQuestions": [
-    {
-      "question": "Should fast fashion be more expensive? Discuss both sides.",
-      "sample": "On the one hand, higher prices could protect the environment and pay workers fairly, and people would buy fewer clothes. On the other hand, families with little money depend on cheap clothes. In my opinion, governments should set rules for fair wages and safe factories, even if prices rise a little."
-    },
-    {
-      "question": "Describe one thing you could change in the way you buy or use clothes.",
-      "sample": "I could buy more clothes second-hand, for example through apps or at flea markets, and I could swap clothes with friends instead of buying new things for every party."
-    }
-  ]
+ "title": "The True Cost of Fast Fashion",
+ "grade": 9,
+ "text": "A T-shirt for five euros, a pair of jeans for fifteen — clothes have never been as cheap as they are today. Many fashion chains bring out new collections every few weeks, and the average person in the EU now buys around 19 kilograms of clothes, shoes and household textiles a year. This business model is called \"fast fashion\".\n\nBut cheap clothes come at a price that customers do not see at the till. Growing cotton needs enormous amounts of water: producing a single T-shirt can use around 2,700 litres. Many synthetic fabrics, such as polyester, are made from oil and release tiny plastic fibres every time they are washed. In addition, most clothes are produced in countries where factory workers earn very little and often work long hours in unsafe conditions. In 2013, more than 1,100 people died when the Rana Plaza factory building in Bangladesh collapsed.\n\nCritics argue that the industry encourages us to treat clothes as disposable. Many garments are worn only a few times before they are thrown away. Supporters of the industry, on the other hand, point out that cheap fashion allows people with little money to dress well, and that the factories provide jobs in poor countries.\n\nIn recent years, alternatives have become more popular. Second-hand apps, clothes swaps and repair cafés help people to keep clothes in use for longer. Some brands now offer repair services or use recycled materials. Whether these trends can really change the industry remains to be seen — but every piece of clothing that is worn for longer reduces waste.",
+ "questions": [
+  {
+   "question": "What is “fast fashion”?",
+   "options": [
+    "Expensive clothes from famous designers",
+    "Cheap clothes in quickly changing collections",
+    "Sportswear for runners and cyclists",
+    "Clothes made from recycled materials only"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "According to the text, what is a problem with polyester?",
+   "options": [
+    "It is too expensive",
+    "It releases plastic fibres when washed",
+    "It needs much more water than cotton",
+    "It can't be dyed"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "Why does the text mention Rana Plaza?",
+   "options": [
+    "As an example of a very successful company",
+    "To show dangerous conditions in factories",
+    "Because it was a famous shop in London",
+    "To explain how cotton is grown"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "What argument do supporters of the industry use?",
+   "options": [
+    "Fast fashion is better for the environment",
+    "Cheap clothes help poor people and create jobs",
+    "Factory workers are paid very well",
+    "Clothes last much longer than before"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "How would you describe the ending of the text?",
+   "options": [
+    "Completely optimistic",
+    "Cautious, but with a positive message",
+    "Angry and critical",
+    "Neutral and without any opinion at all"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "What does “a price that customers do not see at the till” refer to?",
+   "options": [
+    "Extra taxes which are added later",
+    "The cost of sending clothes back to shops",
+    "Higher prices in the following season",
+    "Damage to the environment and to workers"
+   ],
+   "correctIndex": 3
+  },
+  {
+   "question": "What does “disposable” mean in this context?",
+   "options": [
+    "Made to be thrown away quickly",
+    "Easy to repair at home",
+    "Available in every shop",
+    "Difficult to wash"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "What does the writer think about new trends such as clothes swaps?",
+   "options": [
+    "They have already changed the whole industry",
+    "They are useless and will soon disappear",
+    "They help, but their wider effect is still unclear",
+    "They are only good for people with little money"
+   ],
+   "correctIndex": 2
+  }
+ ],
+ "trueFalse": [
+  {
+   "question": "People in the EU buy about 19 kilograms of textiles and shoes per person each year.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "Producing one T-shirt can use thousands of litres of water.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "Polyester is made from cotton.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "The Rana Plaza disaster happened in India.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "Repair cafés are free of charge everywhere.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 2
+  },
+  {
+   "question": "All fashion brands now use recycled materials.",
+   "options": [
+    "richtig",
+    "falsch",
+    "nicht im Text"
+   ],
+   "correctIndex": 1
+  }
+ ],
+ "openQuestions": [
+  {
+   "question": "Should fast fashion be more expensive? Discuss both sides.",
+   "sample": "On the one hand, higher prices could protect the environment and pay workers fairly, and people would buy fewer clothes. On the other hand, families with little money depend on cheap clothes. In my opinion, governments should set rules for fair wages and safe factories, even if prices rise a little."
+  },
+  {
+   "question": "Describe one thing you could change in the way you buy or use clothes.",
+   "sample": "I could buy more clothes second-hand, for example through apps or at flea markets, and I could swap clothes with friends instead of buying new things for every party."
+  }
+ ],
+ "keywords": [
+  {
+   "en": "cheap",
+   "de": "billig"
+  },
+  {
+   "en": "collections",
+   "de": "Kollektionen"
+  },
+  {
+   "en": "cotton",
+   "de": "Baumwolle"
+  },
+  {
+   "en": "fibres",
+   "de": "Fasern"
+  },
+  {
+   "en": "earn",
+   "de": "verdienen"
+  },
+  {
+   "en": "unsafe",
+   "de": "unsicher, gefährlich"
+  },
+  {
+   "en": "collapsed",
+   "de": "einstürzte"
+  },
+  {
+   "en": "disposable",
+   "de": "Wegwerf-"
+  },
+  {
+   "en": "garments",
+   "de": "Kleidungsstücke"
+  },
+  {
+   "en": "provide",
+   "de": "bieten, schaffen"
+  },
+  {
+   "en": "swaps",
+   "de": "Tauschaktionen"
+  },
+  {
+   "en": "reduces",
+   "de": "verringert"
+  }
+ ],
+ "examTasks": [
+  {
+   "part": "Comprehension",
+   "prompt": "Outline the hidden costs of fast fashion described in the text.",
+   "words": "ca. 80–100 Wörter",
+   "sample": "The text shows that cheap clothes have consequences which buyers do not notice. Growing cotton uses a great deal of water, up to thousands of litres for one T-shirt.<br><br>Synthetic materials are produced from oil and lose tiny plastic fibres in the washing machine. There are also social costs: many workers are badly paid and work long hours in dangerous buildings, as the collapse of Rana Plaza showed. Finally, a lot of clothes quickly become waste because people hardly wear them."
+  },
+  {
+   "part": "Analysis",
+   "prompt": "Examine how the writer uses numbers and contrasts to support the argument.",
+   "words": "ca. 80–100 Wörter",
+   "sample": "The text opens with very low prices, 'five euros' for a T-shirt. The following 'But' creates a contrast between what customers pay and what the clothes really cost.<br><br>Exact figures make this cost visible: '2,700 litres' of water for one shirt and 'more than 1,100' dead at Rana Plaza. The second number gives the problem a human and emotional side. Later, 'on the other hand' introduces the supporters' arguments. This contrast makes the text seem fair, although the critical points are given much more space."
+  },
+  {
+   "part": "Evaluation",
+   "prompt": "Discuss whether young people are mainly to blame for fast fashion.",
+   "words": "ca. 80–100 Wörter",
+   "sample": "Many teenagers love new trends and order clothes which they hardly wear. Social media can make this worse, so young people certainly play a part.<br><br>Nevertheless, it would be unfair to blame mainly them. Adults buy cheap clothes too, and it is companies that bring out new collections all the time and decide how workers are paid. Young people are also often the ones who use second-hand apps. In my opinion, the industry and politicians bear most of the responsibility, but everyone can help by buying less."
+  }
+ ]
 }

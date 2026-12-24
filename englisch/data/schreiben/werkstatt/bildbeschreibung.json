@@ -6,12 +6,12 @@
  "tasks": [
   {
    "prompt": "1. Describe the picture.",
-   "sample": "The picture shows a sunny afternoon in a city park.<br><br>In the foreground, two teenagers are sitting on a wooden bench. Both of them are looking at their smartphones and are not talking to each other. On the right, a brown dog is standing on the grass and looking at them, as if it wanted to play. On the left, a woman is walking with a little girl in a pink dress. There is also a rubbish bin on the far right.<br><br>In the middle of the picture, a red bus is driving along a road that runs through the park. There are two trees, one on the left and one on the right.<br><br>In the background, you can see the tall grey buildings of the city under a blue sky, and the sun is shining at the top right.",
+   "sample": "The picture shows a sunny afternoon in a city park.<br><br>In the foreground, two teenagers are sitting on a wooden bench. Both of them are looking at their smartphones and are not talking to each other. On the right, a brown dog is standing on the grass next to the bench. On the left, a woman is walking with a little girl in a pink dress. There is also a rubbish bin on the far right.<br><br>In the middle of the picture, a red bus is driving along a road that runs through the park. There are two trees, one on the left and one on the right.<br><br>In the background, you can see the tall grey buildings of the city under a blue sky, and the sun is shining at the top right.",
    "words": "130–170 Wörter"
   },
   {
    "prompt": "2. What message could the picture have? Explain.",
-   "sample": "The picture seems to criticise the way young people use their smartphones. Although it is a beautiful day and they are sitting together in a park, the two teenagers are only looking at their screens. They ignore each other, the nice weather and even the dog that wants to play. The contrast between the lively scene around them and their lack of interest suggests that technology can make us miss real life.",
+   "sample": "The picture seems to criticise the way young people use their smartphones. Although it is a beautiful day and they are sitting together in a park, the two teenagers are only looking at their screens. They ignore each other, the nice weather and even the dog right next to them. The contrast between the lively scene around them and their lack of interest suggests that technology can make us miss real life.",
    "words": "60–90 Wörter"
   }
  ],

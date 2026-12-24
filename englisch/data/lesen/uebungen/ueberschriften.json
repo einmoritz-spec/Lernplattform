@@ -86,11 +86,127 @@
     },
     {
      "left": "More and more people are moving from villages to cities, which makes housing expensive and crowded.",
-     "right": "Life in the Fast Lane"
+     "right": "Moving to the City"
     },
     {
      "left": "Many museums now offer free entry on certain days to attract younger visitors who would not usually come.",
      "right": "Art for Everyone"
+    }
+   ]
+  },
+  {
+   "title": "Einstieg: Hobbys und Tiere (Klasse 5–6)",
+   "pairs": [
+    {
+     "left": "Mia feeds her rabbits before school and cleans their hutch every Saturday.",
+     "right": "Looking After Pets"
+    },
+    {
+     "left": "Our school band meets on Mondays. We have two guitars, a drum kit and a very loud trumpet.",
+     "right": "Making Music Together"
+    },
+    {
+     "left": "At the weekend Jonas rides his bike along the river with his dad.",
+     "right": "Out on Two Wheels"
+    },
+    {
+     "left": "Grandma shows me how to mix flour, eggs and sugar. The best part is licking the spoon.",
+     "right": "Baking with Gran"
+    },
+    {
+     "left": "Every winter the pond freezes, and half the village goes out with skates.",
+     "right": "Fun on the Ice"
+    },
+    {
+     "left": "I borrow three books every Friday and usually finish them by Sunday night.",
+     "right": "A Real Bookworm"
+    }
+   ]
+  },
+  {
+   "title": "Menschen und Geschichten (Klasse 8)",
+   "pairs": [
+    {
+     "left": "When the bus broke down, the driver handed out biscuits and told jokes until help arrived.",
+     "right": "The Driver Who Kept Us Smiling"
+    },
+    {
+     "left": "At 74, Mr Okafor has just run his first marathon. He started training only two years ago.",
+     "right": "It's Never Too Late"
+    },
+    {
+     "left": "Lena was terrified of speaking in class. After a year in the drama group, she played the lead role.",
+     "right": "From Shy to Centre Stage"
+    },
+    {
+     "left": "Two sisters who grew up in different countries met for the first time after finding each other online.",
+     "right": "A Family Reunited"
+    },
+    {
+     "left": "A boy noticed smoke next door at midnight, woke the neighbours and called the fire brigade.",
+     "right": "Quick Thinking Saves Lives"
+    },
+    {
+     "left": "For thirty years the same woman has repaired the town's shoes, even as other small shops closed.",
+     "right": "The Last of Her Trade"
+    }
+   ]
+  },
+  {
+   "title": "Wissenschaft und Umwelt (Klasse 10)",
+   "pairs": [
+    {
+     "left": "Some cities are planting trees and painting roofs white so that streets stay bearable in summer.",
+     "right": "Keeping Cities Cool"
+    },
+    {
+     "left": "Researchers have found bacteria that can break down certain kinds of plastic, although only slowly.",
+     "right": "Tiny Helpers Against Waste"
+    },
+    {
+     "left": "The deep ocean is less well mapped than the surface of Mars.",
+     "right": "The Unknown World Below"
+    },
+    {
+     "left": "Light from street lamps confuses insects and birds and hides the stars from millions of people.",
+     "right": "When Night Never Falls"
+    },
+    {
+     "left": "Farmers are testing drones that spot sick plants, so that only those need to be treated.",
+     "right": "Precision from the Air"
+    },
+    {
+     "left": "Old mobile phones contain gold and other metals, yet most of them lie forgotten in drawers.",
+     "right": "Treasure in the Drawer"
+    }
+   ]
+  },
+  {
+   "title": "Oberstufe: Gesellschaft und Politik",
+   "pairs": [
+    {
+     "left": "Fewer and fewer people read a daily newspaper; many get their news from short clips chosen by an algorithm.",
+     "right": "Who Decides What We Know?"
+    },
+    {
+     "left": "In some towns, randomly chosen citizens meet for several weekends to advise the council on difficult questions.",
+     "right": "Democracy by Lottery"
+    },
+    {
+     "left": "Employees who answer messages at midnight may seem dedicated, but many of them are slowly wearing themselves out.",
+     "right": "The Cost of Always Being Available"
+    },
+    {
+     "left": "A degree used to be a ticket to a good job. Today, many graduates find that employers ask for experience as well.",
+     "right": "A Certificate Is No Longer Enough"
+    },
+    {
+     "left": "Languages spoken by only a few hundred people disappear when children stop learning them.",
+     "right": "Voices Falling Silent"
+    },
+    {
+     "left": "Cameras that recognise faces can help to find suspects, but they can also follow people who have done nothing wrong.",
+     "right": "Safety at the Price of Privacy"
     }
    ]
   }

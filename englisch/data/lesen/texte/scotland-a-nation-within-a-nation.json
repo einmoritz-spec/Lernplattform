@@ -52,6 +52,36 @@
     "Scotland would lose its parliament"
    ],
    "correctIndex": 1
+  },
+  {
+   "question": "Why does the author put 'United' in inverted commas in the last sentence?",
+   "options": [
+    "To show that it is a word from a Scottish poem",
+    "To stress that the union has never been stronger",
+    "To question how united the kingdom really is",
+    "To explain that the word is spelt differently in Scotland"
+   ],
+   "correctIndex": 2
+  },
+  {
+   "question": "What is meant by saying the question had been settled 'for a generation'?",
+   "options": [
+    "Only young people had been allowed to vote",
+    "The result was valid only for one single year",
+    "Every family had voted in exactly the same way",
+    "People expected no new vote for many years"
+   ],
+   "correctIndex": 3
+  },
+  {
+   "question": "What does the first paragraph suggest about many Scots' sense of identity?",
+   "options": [
+    "They prefer to call themselves English when they are abroad",
+    "Their Scottish identity matters more to them than a British one",
+    "They are unsure which country they actually come from",
+    "They feel that nationality is of no importance at all"
+   ],
+   "correctIndex": 1
   }
  ],
  "trueFalse": [
@@ -118,6 +148,76 @@
   {
    "question": "Should a region be allowed to become independent if a majority of its people want it? Discuss.",
    "sample": "On the one hand, democracy means that people should be able to decide on their own future. On the other hand, independence affects everybody in the country, for example through trade and borders, so the decision should be prepared very carefully."
+  }
+ ],
+ "keywords": [
+  {
+   "en": "nation",
+   "de": "Nation, Volk"
+  },
+  {
+   "en": "identity",
+   "de": "Identität"
+  },
+  {
+   "en": "parliament",
+   "de": "Parlament"
+  },
+  {
+   "en": "devolution",
+   "de": "Übertragung von Befugnissen, Dezentralisierung"
+  },
+  {
+   "en": "justice",
+   "de": "Justiz, Gerechtigkeit"
+  },
+  {
+   "en": "defence",
+   "de": "Verteidigung"
+  },
+  {
+   "en": "independence",
+   "de": "Unabhängigkeit"
+  },
+  {
+   "en": "referendum",
+   "de": "Volksabstimmung"
+  },
+  {
+   "en": "favour",
+   "de": "Zustimmung, Gunst"
+  },
+  {
+   "en": "remain",
+   "de": "bleiben"
+  },
+  {
+   "en": "border",
+   "de": "Grenze"
+  },
+  {
+   "en": "currency",
+   "de": "Währung"
+  }
+ ],
+ "examTasks": [
+  {
+   "part": "Comprehension",
+   "prompt": "Point out what makes Scotland distinct within the United Kingdom, according to the text.",
+   "words": "ca. 150 Wörter",
+   "sample": "According to the text, many Scots see their country as a nation with a character of its own, even though it has belonged to the United Kingdom for more than three hundred years.<br><br>Part of the explanation lies in institutions that survived the union of 1707. Scotland still has a separate system of law, its own church and its own way of organising education, and several of its universities are very old. Culture is another important factor. The tartan, the bagpipes and the poetry of Robert Burns continue to play a role in national life.<br><br>Since 1999, there has also been a political difference. A Scottish Parliament in Edinburgh decides on matters such as schools, health and justice, while London remains responsible for areas like defence and foreign policy. Finally, a majority of Scottish voters, unlike the UK as a whole, wanted to stay in the European Union."
+  },
+  {
+   "part": "Analysis",
+   "prompt": "Analyse how the author presents the debate about Scottish independence.",
+   "words": "ca. 200 Wörter",
+   "sample": "The author presents the debate mainly in a neutral, informative way. The first sentences about it give clear facts: the date of the referendum and the result of 55 to 45 per cent. The quotation 'for a generation' shows what many people expected, and the word 'However' immediately signals that events turned out differently.<br><br>The Brexit vote is explained by means of a contrast between the UK 'as a whole' and '62 per cent of Scottish voters'. This comparison makes the argument of the independence side understandable. Their view is then reported with the verb 'argue', so the author does not adopt it as a fact. The phrase 'against its will' conveys their sense of injustice.<br><br>Opponents are introduced with 'warn', which suggests risk and danger. Their concerns are specific: a border, trade and the currency. Both camps thus receive a fair hearing.<br><br>Only the final sentence contains a more personal comment. By putting 'United' in inverted commas and adding 'perhaps less united than its name suggests', the author plays with the official name of the state. The remark is ironic but cautious and leaves the outcome open."
+  },
+  {
+   "part": "Evaluation",
+   "prompt": "Write a comment for a student magazine on whether a strong regional identity is a good or a bad thing.",
+   "words": "ca. 200 Wörter",
+   "sample": "Proud to belong: a gift with a warning<br><br>Ask a Scot, a Bavarian or a Basque where they come from, and you may hear the name of their region before that of their state. Is that something to welcome?<br><br>I think it usually is. A regional identity keeps alive languages, music, food and stories that might otherwise disappear. It gives people a sense of home in a world where the same shops and films are everywhere. People who care about their region are also more likely to get involved, for instance by protecting the countryside or voting in local elections.<br><br>The trouble begins when pride in one's own group turns into contempt for others. If newcomers are told that they will never really belong, or if neighbouring regions are blamed for every problem, identity becomes a wall.<br><br>We should remember that we do not have to choose just one label. It is perfectly possible to feel Scottish, British and European at the same time. So wear the kilt or the leather trousers. Celebrate your roots, by all means, but leave room on the bench for others."
   }
  ]
 }

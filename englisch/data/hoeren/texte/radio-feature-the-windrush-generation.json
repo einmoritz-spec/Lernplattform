@@ -2,62 +2,92 @@
  "title": "Radio Feature: The Windrush Generation",
  "grade": 11,
  "listening": true,
- "text": "Presenter: On the 22nd of June 1948, a ship called the Empire Windrush docked at Tilbury, near London. On board were around a thousand passengers, most of them from Jamaica and other Caribbean islands. Seventy-five years later, I'm talking to Mrs Hyacinth Clarke, whose father was one of them. Mrs Clarke, why did your father come to Britain?\n\nMrs Clarke: Well, the war had just ended and Britain needed workers – desperately. There were adverts in the Jamaican newspapers. And remember, Jamaica was a British colony, so my father had a British passport. He'd been taught at school that Britain was the \"mother country\". He thought he was coming home.\n\nPresenter: And was it like coming home?\n\nMrs Clarke: Not at all. He told us it was cold, grey and he couldn't believe how small the houses were. And it was hard to find a room. There were signs in the windows saying \"No Irish, no Blacks, no dogs\". People spat at him in the street. But he found a job with London Transport, driving buses, and he did that for thirty-one years.\n\nPresenter: Your mother came later?\n\nMrs Clarke: Yes, in 1955. She was a nurse. A lot of the women from the Caribbean worked for the new National Health Service. Honestly, the NHS would not have survived without them.\n\nPresenter: Many people know the word \"Windrush\" today because of a scandal.\n\nMrs Clarke: That's right. In 2018 it came out that people who had come as children in the fifties and sixties were being treated as illegal immigrants. They'd lived here all their lives, paid taxes, but they had never been given papers. Some lost their jobs, some were refused hospital treatment, and some were even deported to countries they hadn't seen since they were babies. My cousin was one of them. He was sent a letter telling him to leave the country. He was sixty-two.\n\nPresenter: The government apologised and promised compensation.\n\nMrs Clarke: It did. But many people are still waiting, and some died before they got anything. An apology is a start. But it doesn't give you back the years you lost.\n\nPresenter: Since 2018, the 22nd of June has been celebrated as Windrush Day. What does it mean to you?\n\nMrs Clarke: It means we are part of the story. My father helped to build this country. His grandchildren are teachers, engineers, one is a doctor. When I see young people dancing at the carnival, I think – this is Britain too. We're not guests. We're home.",
+ "text": "Presenter: On the 22nd of June 1948, a ship called the Empire Windrush docked at Tilbury, near London. On board were around a thousand passengers, most of them from Jamaica and other Caribbean islands. More than seventy-five years later, I'm talking to Mrs Hyacinth Clarke, whose father was one of them. Mrs Clarke, why did your father come to Britain?\n\nMrs Clarke: Well, the war had just ended and Britain needed workers – desperately. There were adverts in the Jamaican newspapers. And remember, Jamaica was a British colony, so my father had a British passport. He'd been taught at school that Britain was the \"mother country\". He thought he was coming home.\n\nPresenter: And was it like coming home?\n\nMrs Clarke: Not at all. He told us it was cold, grey and he couldn't believe how small the houses were. And it was hard to find a room. There were signs in the windows saying \"No Irish, no Blacks, no dogs\". People spat at him in the street. But he found a job with London Transport, driving buses, and he did that for thirty-one years.\n\nPresenter: Your mother came later?\n\nMrs Clarke: Yes, in 1955. She was a nurse. A lot of the women from the Caribbean worked for the new National Health Service. Honestly, the NHS would not have survived without them.\n\nPresenter: Many people know the word \"Windrush\" today because of a scandal.\n\nMrs Clarke: That's right. In 2018 it came out that people who had come as children in the fifties and sixties were being treated as illegal immigrants. They'd lived here all their lives, paid taxes, but they had never been given papers. Some lost their jobs, some were refused hospital treatment, and some were even deported to countries they hadn't seen since they were babies. My cousin was one of the people affected. He was sent a letter telling him to leave the country. He was sixty-two.\n\nPresenter: The government apologised and promised compensation.\n\nMrs Clarke: It did. But many people are still waiting, and some died before they got anything. An apology is a start. But it doesn't give you back the years you lost.\n\nPresenter: Since 2018, the 22nd of June has been celebrated as Windrush Day. What does it mean to you?\n\nMrs Clarke: It means we are part of the story. My father helped to build this country. His grandchildren are teachers, engineers, one is a doctor. When I see young people dancing at the carnival, I think – this is Britain too. We're not guests. We're home.",
  "questions": [
   {
-   "question": "Why did Britain invite workers from the Caribbean after the war?",
+   "question": "Why were people from the Caribbean needed after the war?",
    "options": [
-    "To play music",
-    "Because it needed workers",
-    "Because they had no passports",
-    "To fight in another war"
+    "To rebuild the ships",
+    "There was a serious shortage of workers",
+    "To join the army",
+    "To teach in schools"
    ],
    "correctIndex": 1
   },
   {
-   "question": "Why did Mrs Clarke's father think he was \"coming home\"?",
+   "question": "What did her father expect when he set off?",
    "options": [
-    "He was born in London and grew up there",
-    "He had learned that Britain was the 'mother country'",
-    "His wife and his children already lived in Britain",
-    "He had visited Britain several times before"
+    "A short holiday",
+    "To arrive in a country that was already his own",
+    "To be treated as a foreigner",
+    "To return after one year"
    ],
    "correctIndex": 1
   },
   {
-   "question": "Where did many Caribbean women work?",
+   "question": "What shows the racism he met?",
    "options": [
-    "In the army as soldiers and drivers",
-    "In the NHS as nurses",
-    "In banks",
-    "On farms"
+    "Nobody at all would give him any kind of job",
+    "Rooms were openly refused to people like him",
+    "He had to give up his passport",
+    "He was sent back to Jamaica"
    ],
    "correctIndex": 1
   },
   {
-   "question": "What was the Windrush scandal?",
+   "question": "What job did her father do for over thirty years?",
    "options": [
-    "A ship accident in the Caribbean Sea",
-    "Long-time residents treated as illegal",
-    "A strike of London bus drivers",
-    "A carnival that was cancelled by the police"
+    "Nurse",
+    "Bus driver",
+    "Engineer",
+    "Builder"
    ],
    "correctIndex": 1
   },
   {
-   "question": "How does Mrs Clarke feel about the government's apology?",
+   "question": "What was the heart of the 2018 scandal?",
    "options": [
-    "Completely satisfied",
-    "It is a start but not enough",
-    "She did not know about it",
-    "She thinks it was unnecessary"
+    "Ships were refused entry",
+    "People who had lived in Britain for decades were treated as if they had no right to be there",
+    "A new law stopped families from the Caribbean from coming to visit their relatives in Britain",
+    "Windrush Day was cancelled"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "What happened to her cousin?",
+   "options": [
+    "He was refused a job",
+    "He was told to leave Britain",
+    "He received compensation",
+    "He was deported as a baby"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "What is Mrs Clarke's feeling about compensation?",
+   "options": [
+    "She is delighted with it",
+    "It is not enough and too slow for many",
+    "She does not want to receive any money at all",
+    "She has never heard of it"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "How does Mrs Clarke end the interview?",
+   "options": [
+    "With anger at young people",
+    "With pride and a sense of belonging",
+    "With a wish to move to Jamaica",
+    "With doubts about the future"
    ],
    "correctIndex": 1
   }
  ],
  "trueFalse": [
   {
-   "question": "The Windrush docked at Tilbury in 1948.",
+   "question": "The Empire Windrush reached Tilbury in the summer of 1948.",
    "options": [
     "richtig",
     "falsch",
@@ -66,7 +96,7 @@
    "correctIndex": 0
   },
   {
-   "question": "Mrs Clarke's father worked as a bus driver.",
+   "question": "Mrs Clarke's father already had a British passport when he travelled.",
    "options": [
     "richtig",
     "falsch",
@@ -75,7 +105,7 @@
    "correctIndex": 0
   },
   {
-   "question": "Her mother came to Britain at the same time as her father.",
+   "question": "Mrs Clarke's mother came on the same ship as her father.",
    "options": [
     "richtig",
     "falsch",
@@ -84,7 +114,7 @@
    "correctIndex": 1
   },
   {
-   "question": "Mrs Clarke's cousin was deported to Jamaica.",
+   "question": "Mrs Clarke's cousin was sent to Jamaica in the end.",
    "options": [
     "richtig",
     "falsch",
@@ -93,7 +123,7 @@
    "correctIndex": 2
   },
   {
-   "question": "Windrush Day is celebrated on the 22nd of June.",
+   "question": "Some people affected by the scandal were turned away by hospitals.",
    "options": [
     "richtig",
     "falsch",
@@ -102,7 +132,7 @@
    "correctIndex": 0
   },
   {
-   "question": "None of the father's grandchildren went to university.",
+   "question": "Mrs Clarke thinks an apology makes up for the lost years.",
    "options": [
     "richtig",
     "falsch",
@@ -119,6 +149,48 @@
   {
    "question": "\"We're not guests. We're home.\" Explain what Mrs Clarke means.",
    "sample": "Mrs Clarke means that people of Caribbean origin are not visitors who are only tolerated, but a natural part of British society. Her family has lived and worked in Britain for generations and contributed to its success, so Britain is their home just as much as anyone else's."
+  }
+ ],
+ "keywords": [
+  {
+   "en": "to dock",
+   "de": "anlegen (Schiff)"
+  },
+  {
+   "en": "advert",
+   "de": "Anzeige"
+  },
+  {
+   "en": "colony",
+   "de": "Kolonie"
+  },
+  {
+   "en": "mother country",
+   "de": "Mutterland"
+  },
+  {
+   "en": "to spit (spat)",
+   "de": "spucken"
+  },
+  {
+   "en": "illegal",
+   "de": "illegal"
+  },
+  {
+   "en": "to deport",
+   "de": "abschieben"
+  },
+  {
+   "en": "to apologise",
+   "de": "sich entschuldigen"
+  },
+  {
+   "en": "compensation",
+   "de": "Entschädigung"
+  },
+  {
+   "en": "guest",
+   "de": "Gast"
   }
  ]
 }

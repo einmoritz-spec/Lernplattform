@@ -3,23 +3,23 @@
  "grade": 8,
  "words": [
   {
-   "en": "subject",
-   "de": "Schulfach",
-   "example": "My favourite [subject] is biology."
+   "en": "boarding school",
+   "de": "Internat",
+   "example": "At a [boarding school], pupils live at school during the term."
   },
   {
    "en": "compulsory",
    "de": "Pflicht-",
-   "example": "English is a [compulsory] subject."
+   "example": "English is [compulsory] here: every pupil has to take it."
   },
   {
    "en": "optional",
    "de": "freiwillig, Wahl-",
-   "example": "Spanish is [optional]."
+   "example": "Spanish is [optional]: you can take it if you want to."
   },
   {
    "en": "term",
-   "de": "Trimester (Schulabschnitt, GB: drei pro Jahr)",
+   "de": "Trimester (in GB gibt es drei pro Jahr)",
    "example": "The summer [term] ends in July."
   },
   {
@@ -33,9 +33,9 @@
    "example": "I need to [revise] for my exams."
   },
   {
-   "en": "to pass an exam",
+   "en": "to pass (an exam)",
    "de": "eine Prüfung bestehen",
-   "example": "I hope I [pass the exam]."
+   "example": "I studied hard, so I hope I'll [pass] the test."
   },
   {
    "en": "to fail",
@@ -115,7 +115,7 @@
   {
    "en": "to make progress",
    "de": "Fortschritte machen",
-   "example": "You have [made great progress]."
+   "example": "You will [make progress] if you practise every day."
   },
   {
    "en": "knowledge",
@@ -126,6 +126,80 @@
    "en": "to attend",
    "de": "besuchen (Schule, Kurs)",
    "example": "Over 1,000 students [attend] this school."
+  },
+  {
+   "en": "private school",
+   "de": "Privatschule",
+   "example": "Parents have to pay if their children go to a [private school]."
+  },
+  {
+   "en": "mixed school",
+   "de": "gemischte Schule (Jungen und Mädchen)",
+   "example": "We go to a [mixed school], so there are boys and girls in every class."
+  },
+  {
+   "en": "assembly",
+   "de": "Schulversammlung",
+   "example": "The head teacher gave a speech in morning [assembly]."
+  },
+  {
+   "en": "school uniform",
+   "de": "Schuluniform",
+   "example": "Pupils in Britain often have to wear a [school uniform].",
+   "hint": "zwei Wörter"
+  },
+  {
+   "en": "mark scheme",
+   "de": "Bewertungsschlüssel",
+   "example": "The [mark scheme] shows how many points you get for each answer."
+  },
+  {
+   "en": "coursework",
+   "de": "benotete Arbeiten während des Kurses",
+   "example": "Your final grade depends on exams and [coursework]."
+  },
+  {
+   "en": "essay",
+   "de": "Aufsatz",
+   "example": "We have to write a 500-word [essay] about our favourite novel."
+  },
+  {
+   "en": "presentation",
+   "de": "Referat, Vortrag",
+   "example": "I'm giving a [presentation] on volcanoes next Monday.",
+   "hint": "nicht: talk"
+  },
+  {
+   "en": "to take notes",
+   "de": "sich Notizen machen",
+   "example": "[Take notes] while the teacher is explaining, so you don't forget anything."
+  },
+  {
+   "en": "to skip class",
+   "de": "den Unterricht schwänzen",
+   "example": "If you [skip class], the school will phone your parents.",
+   "hint": "mit „class“"
+  },
+  {
+   "en": "to drop a subject",
+   "de": "ein Fach abwählen",
+   "example": "I'm going to [drop a subject] next year because I have too much work."
+  },
+  {
+   "en": "scholarship",
+   "de": "Stipendium",
+   "example": "She won a [scholarship], so she doesn't have to pay for her studies."
+  },
+  {
+   "en": "to apply to university",
+   "de": "sich an der Universität bewerben (Präposition: to)",
+   "example": "You need good grades if you want to [apply to university]."
+  },
+  {
+   "en": "grade",
+   "de": "Schulnote",
+   "example": "I got a good [grade] in the maths test.",
+   "hint": "nicht: mark"
   }
  ]
 }

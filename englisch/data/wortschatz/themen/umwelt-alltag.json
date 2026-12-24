@@ -10,7 +10,7 @@
   {
    "en": "rubbish",
    "de": "Müll, Abfall",
-   "example": "Please put your [rubbish] in the bin."
+   "example": "After the picnic we took all our [rubbish] home."
   },
   {
    "en": "bin",
@@ -40,22 +40,22 @@
   {
    "en": "paper",
    "de": "Papier",
-   "example": "Don't waste [paper] – use both sides."
+   "example": "Save [paper]: write on both sides."
   },
   {
    "en": "to waste",
    "de": "verschwenden",
-   "example": "Don't [waste] water when you brush your teeth."
+   "example": "Don't [waste] food – only take what you can eat."
   },
   {
    "en": "to save",
    "de": "sparen; retten",
-   "example": "Turn off the light to [save] energy."
+   "example": "A short shower helps to [save] water."
   },
   {
    "en": "energy",
    "de": "Energie",
-   "example": "Solar panels make [energy] from the sun."
+   "example": "Switch off the lights to save [energy]."
   },
   {
    "en": "electricity",
@@ -73,9 +73,9 @@
    "example": "Can you [turn on] the light, please?"
   },
   {
-   "en": "water",
-   "de": "Wasser",
-   "example": "Take a short shower to save [water]."
+   "en": "tap",
+   "de": "Wasserhahn",
+   "example": "Turn off the [tap] while you brush your teeth."
   },
   {
    "en": "air",
@@ -83,14 +83,14 @@
    "example": "The [air] in big cities is often dirty."
   },
   {
-   "en": "dirty",
-   "de": "schmutzig",
-   "example": "The river is very [dirty]."
+   "en": "litter",
+   "de": "herumliegender Unrat (auf Straßen, Wiesen)",
+   "example": "There's a lot of [litter] on the ground after the festival."
   },
   {
-   "en": "clean",
-   "de": "sauber",
-   "example": "We want a [clean] beach."
+   "en": "clean-up",
+   "de": "Müllsammelaktion, Aufräumaktion",
+   "example": "Fifty volunteers joined the beach [clean-up]."
   },
   {
    "en": "to pollute",
@@ -120,7 +120,7 @@
   {
    "en": "bottle",
    "de": "Flasche",
-   "example": "I fill my [bottle] with tap water."
+   "example": "I fill my [bottle] with tap water instead of buying drinks."
   },
   {
    "en": "packaging",
@@ -158,19 +158,39 @@
    "example": "We buy [local] apples from a farm near us."
   },
   {
-   "en": "nature",
-   "de": "Natur",
-   "example": "We love spending time in [nature]."
+   "en": "to plant",
+   "de": "pflanzen",
+   "example": "We want to [plant] a tree in the school garden."
   },
   {
-   "en": "to protect",
-   "de": "schützen",
-   "example": "We plant trees to [protect] the birds."
+   "en": "bottle bank",
+   "de": "Altglascontainer",
+   "example": "We take our empty jars to the [bottle bank]."
   },
   {
    "en": "climate",
    "de": "Klima",
    "example": "The [climate] is getting warmer."
+  },
+  {
+   "en": "planet",
+   "de": "Planet",
+   "example": "The Earth is the only [planet] we have."
+  },
+  {
+   "en": "heating",
+   "de": "Heizung",
+   "example": "Turn the [heating] down a bit and put on a jumper."
+  },
+  {
+   "en": "energy-saving",
+   "de": "energiesparend",
+   "example": "We only use [energy-saving] light bulbs at home."
+  },
+  {
+   "en": "compost",
+   "de": "Kompost",
+   "example": "We put banana skins in a corner of the garden, where they slowly turn into [compost]."
   }
  ]
 }

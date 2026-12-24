@@ -19,8 +19,8 @@
      "who": "you",
      "options": [
       "It took five days. We cycled about forty kilometres a day.",
-      "It took five day. We cycle forty kilometres.",
-      "Five days, why do you ask?"
+      "It has taken five days. We have cycled about forty kilometres a day.",
+      "It lasted five days long. We were cycling about forty kilometres on a day."
      ],
      "correctIndex": 0
     },
@@ -31,9 +31,9 @@
     {
      "who": "you",
      "options": [
-      "Yes, it was hard, stop asking.",
+      "Sometimes, yes. The wind was strong at the second day.",
       "Sometimes, yes. The wind was strong on the second day.",
-      "Sometimes, yes. The wind is strong at the second day."
+      "Sometimes, yes. It gave strong wind on the second day."
      ],
      "correctIndex": 1
     },
@@ -45,8 +45,8 @@
      "who": "you",
      "options": [
       "We slept in small hotels and once in a tent.",
-      "We sleeped in hotels.",
-      "That is not important."
+      "We have slept in small hotels and one time in a tent.",
+      "We were sleeping in small hotels and one time in a tent."
      ],
      "correctIndex": 0
     },
@@ -71,8 +71,8 @@
     {
      "who": "you",
      "options": [
-      "I don't care.",
-      "What? Say it again!",
+      "That's a good question. Let me overthink for a moment.",
+      "That's a good question. Let me to think a moment.",
       "That's a good question. Let me think for a moment."
      ],
      "correctIndex": 2
@@ -84,9 +84,9 @@
     {
      "who": "you",
      "options": [
-      "I know the number exactly, it is a lot.",
+      "I think it's several millions tonnes, but I'm not sure about the exact number.",
       "I think it's several million tonnes, but I'm not sure about the exact number.",
-      "The number is a secret."
+      "I mean it's several million tonnes, but I'm not secure about the exact number."
      ],
      "correctIndex": 1
     },
@@ -97,9 +97,9 @@
     {
      "who": "you",
      "options": [
-      "I found it somewhere, I forget.",
-      "I found it on a website of an environmental organisation. I can send you the link.",
-      "I found it. Why?"
+      "I've found it last week on a homepage from an environment organisation. I can send you the link.",
+      "I found it on the website of an environmental organisation. I can send you the link.",
+      "I found it in the website of an environmental organisation. I can send to you the link."
      ],
      "correctIndex": 1
     },
@@ -111,8 +111,8 @@
      "who": "you",
      "options": [
       "You're welcome. Does that answer your question?",
-      "You're welcome. That's all.",
-      "Okay, bye."
+      "Please. Is your question answered with that now?",
+      "You're welcome. Does that answer to your question?"
      ],
      "correctIndex": 0
     }
@@ -134,8 +134,8 @@
      "who": "you",
      "options": [
       "Sorry, could you repeat the second part of your question, please?",
-      "Sorry, I don't hear you, you speak too fast.",
-      "Pardon? Speak English!"
+      "Sorry, could you repeat me the second part from your question, please?",
+      "Please? Could you say the second part of your question again once more time?"
      ],
      "correctIndex": 0
     },
@@ -147,8 +147,8 @@
      "who": "you",
      "options": [
       "Ah, I see. If I understand you correctly, you want to know their opinion.",
-      "Ah, I see. You ask me for the opinion.",
-      "I see. The opinion is good."
+      "Ah, so. If I understand you right, you want to know their meaning.",
+      "Ah, I see. If I'm understanding you correct, you want that I tell their opinion."
      ],
      "correctIndex": 0
     },
@@ -160,8 +160,8 @@
      "who": "you",
      "options": [
       "I'm afraid I don't know. We didn't talk about that. But I can ask my exchange partner and tell you next week.",
-      "I don't know. Ask someone else.",
-      "I know it, but I won't say."
+      "I'm afraid I don't know it. We haven't talked about that yesterday. But I can ask my exchange partner and say you next week.",
+      "I'm afraid I don't know. We didn't speak over that. But I can ask my exchange partner and tell it you in the next week."
      ],
      "correctIndex": 0
     },
@@ -172,9 +172,9 @@
     {
      "who": "you",
      "options": [
-      "It is not my problem.",
+      "Please, please. Thank you for your question.",
       "My pleasure. Thank you for your question.",
-      "No, thank you for your question I am happy."
+      "With pleasure happened. Thanks for your question."
      ],
      "correctIndex": 1
     }

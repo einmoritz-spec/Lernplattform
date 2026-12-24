@@ -1,7 +1,7 @@
 {
  "title": "The Empire and Its Long Shadow",
  "grade": 11,
- "text": "At its height, shortly after the First World War, the British Empire covered about a quarter of the world's land and ruled roughly one in five people on the planet. It was, as the proud saying went, \"the empire on which the sun never sets\". Today, only fourteen small Overseas Territories remain. Yet the Empire has not simply disappeared. It lives on in the way Britain sees itself, in its cities and in some of its fiercest public debates.\n\nThe Empire was built over more than three centuries. Trading companies, above all the East India Company, made huge profits from tea, cotton, spices and sugar. In the Caribbean, sugar plantations depended on the labour of enslaved Africans; British ships transported more than three million people across the Atlantic before the slave trade was abolished in 1807. In India, Britain took control step by step until, in 1858, the Crown ruled the country directly.\n\nSupporters of the Empire claimed that Britain brought railways, schools, law and order to the world. Critics answer that the railways were built mainly to transport raw materials to the ports, that famines in India killed millions while food was still being exported, and that local people were rarely asked what they wanted.\n\nAfter 1945, Britain was exhausted by war and could no longer hold on to its colonies. India and Pakistan became independent in 1947; most African and Caribbean colonies followed in the 1950s and 1960s. Many former colonies joined the Commonwealth, a voluntary association of 56 countries that still exists today.\n\nAt the same time, people from the former colonies came to Britain to fill gaps in the labour market. The first ship to bring a large group from the Caribbean, the Empire Windrush, arrived in 1948. The \"Windrush generation\" helped to rebuild the country, worked in hospitals, factories and public transport, and changed British culture for ever – from food and music to the Notting Hill Carnival.\n\nHow should Britain remember its imperial past? In 2020, during Black Lives Matter protests, demonstrators in Bristol pulled down the statue of Edward Colston, a seventeenth-century merchant who had made his fortune from the slave trade, and threw it into the harbour. For some, this was an act of vandalism against history. For others, it was overdue: why should a city honour a slave trader? Museums, universities and even the National Trust have since begun to examine their links to slavery and colonialism – and have been both praised and attacked for doing so.\n\nThe debate shows that history is never really over. As the writer Afua Hirsch puts it, the question is not whether Britain should feel guilty, but whether it is ready to tell the whole story.",
+ "text": "At its height, shortly after the First World War, the British Empire covered about a quarter of the world's land and ruled roughly one in five people on the planet. It was, as the proud saying went, \"the empire on which the sun never sets\". Today, only fourteen small Overseas Territories remain. Yet the Empire has not simply disappeared. It lives on in the way Britain sees itself, in its cities and in some of its fiercest public debates.\n\nThe Empire was built over more than three centuries. Trading companies, above all the East India Company, made huge profits from tea, cotton, spices and sugar. In the Caribbean, sugar plantations depended on the labour of enslaved Africans; British ships transported more than three million people across the Atlantic before the slave trade was abolished in 1807. In India, Britain took control step by step until, in 1858, the Crown ruled the country directly.\n\nSupporters of the Empire claimed that Britain brought railways, schools, law and order to the world. Critics answer that the railways were built mainly to transport raw materials to the ports, that famines in India killed millions while food was still being exported, and that local people were rarely asked what they wanted.\n\nAfter 1945, Britain was exhausted by war and could no longer hold on to its colonies. India and Pakistan became independent in 1947; most African and Caribbean colonies followed in the 1950s and 1960s. Many former colonies joined the Commonwealth, a voluntary association of 56 countries that still exists today.\n\nAt the same time, people from the former colonies came to Britain to fill gaps in the labour market. In 1948 a ship called the Empire Windrush brought hundreds of people from the Caribbean to England. The \"Windrush generation\" helped to rebuild the country, worked in hospitals, factories and public transport, and changed British culture for ever – from food and music to the Notting Hill Carnival.\n\nHow should Britain remember its imperial past? In 2020, during Black Lives Matter protests, demonstrators in Bristol pulled down the statue of Edward Colston, a seventeenth-century merchant who had made his fortune from the slave trade, and threw it into the harbour. For some, this was an act of vandalism against history. For others, it was overdue: why should a city honour a slave trader? Museums, universities and even the National Trust have since begun to examine their links to slavery and colonialism – and have been both praised and attacked for doing so.\n\nThe debate shows that history is never really over. Perhaps the real question is not whether Britain should feel guilty, but whether it is ready to tell the whole story.",
  "questions": [
   {
    "question": "How big was the British Empire at its height?",
@@ -52,6 +52,36 @@
     "Bristol has no connection to the slave trade"
    ],
    "correctIndex": 1
+  },
+  {
+   "question": "What does the 'long shadow' in the title stand for?",
+   "options": [
+    "The bad weather in many of the former British colonies",
+    "The fact that the Empire was kept secret for centuries",
+    "The fear that Britain may soon conquer new territories",
+    "The lasting effects of the Empire on life and debate today"
+   ],
+   "correctIndex": 3
+  },
+  {
+   "question": "What does the word 'overdue' express in the discussion of the Colston statue?",
+   "options": [
+    "It happened much too early",
+    "It should have happened long before",
+    "It was done without any reason",
+    "It cost more money than planned"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "Why does the author present supporters' claims and then critics' answers?",
+   "options": [
+    "To prove that the critics have never read any history",
+    "To suggest that railways are the main topic of the text",
+    "To show that the record of the Empire is disputed",
+    "To show that both groups completely agree in the end"
+   ],
+   "correctIndex": 2
   }
  ],
  "trueFalse": [
@@ -118,6 +148,76 @@
   {
    "question": "Discuss whether statues like the one of Edward Colston should be removed.",
    "sample": "On the one hand, removing statues may look like erasing history, and the decision should be made democratically, not by a crowd. On the other hand, a statue is not a history book but a sign of honour, and it is hard to justify honouring a man who made money from human suffering. In my view, such statues belong in museums, where they can be shown together with the whole story."
+  }
+ ],
+ "keywords": [
+  {
+   "en": "empire",
+   "de": "Weltreich"
+  },
+  {
+   "en": "territories",
+   "de": "Gebiete"
+  },
+  {
+   "en": "profits",
+   "de": "Gewinne"
+  },
+  {
+   "en": "plantations",
+   "de": "Plantagen"
+  },
+  {
+   "en": "labour",
+   "de": "Arbeit"
+  },
+  {
+   "en": "famines",
+   "de": "Hungersnöte"
+  },
+  {
+   "en": "exported",
+   "de": "ausgeführt, exportiert"
+  },
+  {
+   "en": "voluntary",
+   "de": "freiwillig"
+  },
+  {
+   "en": "generation",
+   "de": "Generation"
+  },
+  {
+   "en": "statue",
+   "de": "Statue"
+  },
+  {
+   "en": "merchant",
+   "de": "Kaufmann"
+  },
+  {
+   "en": "vandalism",
+   "de": "Vandalismus, mutwillige Zerstörung"
+  }
+ ],
+ "examTasks": [
+  {
+   "part": "Comprehension",
+   "prompt": "Summarise how the British Empire grew and how most of it came to an end.",
+   "words": "ca. 150 Wörter",
+   "sample": "The text describes an expansion that lasted more than three hundred years. At first, trading companies such as the East India Company earned large sums from goods like tea, sugar and spices. In the Caribbean, the production of sugar was based on the work of enslaved Africans, millions of whom were carried across the Atlantic on British ships. In India, British control increased gradually until the Crown took over direct rule in 1858.<br><br>Shortly after the First World War, the Empire reached its greatest size and included about a quarter of the world's land.<br><br>After the Second World War, however, Britain was too weakened to keep its colonies. India and Pakistan gained independence in 1947, and most territories in Africa and the Caribbean did so during the following two decades. Many of them then joined the Commonwealth."
+  },
+  {
+   "part": "Analysis",
+   "prompt": "Examine the metaphors and quotations the author uses to show that the imperial past is still present.",
+   "words": "ca. 200 Wörter",
+   "sample": "The central metaphor appears in the title. A 'long shadow' is something that reaches far beyond the object that casts it. In the same way, the Empire continues to affect Britain although almost all of it has disappeared. A shadow is also dark, which hints at the painful sides of this history.<br><br>The first paragraph plays with a second image. The proud saying about 'the empire on which the sun never sets' is full of light and confidence. It forms a sharp contrast with the shadow of the title. The author calls it a 'proud saying', thereby keeping a distance from this self-image.<br><br>The statement that the Empire 'lives on' personifies it, as if it were still alive in cities and debates. The paragraph on the Windrush generation illustrates this: the past is present in hospitals, food, music and the Notting Hill Carnival.<br><br>At the end, the author writes that 'history is never really over' and asks whether Britain is ready to 'tell the whole story'. The word 'story' suggests that important chapters have been left out. The text therefore invites readers to see remembering as an unfinished task."
+  },
+  {
+   "part": "Evaluation",
+   "prompt": "Comment on the role museums and schools should play in dealing with a country's colonial past.",
+   "words": "ca. 200 Wörter",
+   "sample": "A country's past is not only kept in books. Museums and schools decide which parts of it people actually get to know, so they carry a great responsibility.<br><br>Schools, in my view, should teach colonial history to everyone, not just to those who choose an advanced course. Pupils need to hear about trade and engineering, but also about slavery, violence and resistance, and they should listen to voices from the former colonies. The aim is not to make teenagers feel guilty for things they did not do, but to help them understand why societies look the way they do today.<br><br>Museums can go a step further. They should explain clearly how objects were obtained and return those that were stolen, if the countries of origin wish it. Some people fear that this would empty the collections. However, loans and joint exhibitions could keep the exchange alive.<br><br>Local history projects could help, too, because many towns have buildings or street names with colonial links. Critics may say that all this damages national pride. I disagree. A nation that can look honestly at its mistakes has more reason to be proud than one that looks away."
   }
  ]
 }

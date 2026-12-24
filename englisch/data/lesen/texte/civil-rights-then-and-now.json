@@ -52,6 +52,36 @@
     "Because nobody votes in elections any more"
    ],
    "correctIndex": 2
+  },
+  {
+   "question": "Why does the writer put “separate but equal” in quotation marks?",
+   "options": [
+    "To show that the promise of equality was not true",
+    "To show that Martin Luther King invented the phrase",
+    "To praise the laws of the southern states",
+    "To show that the words come from a speech"
+   ],
+   "correctIndex": 0
+  },
+  {
+   "question": "Why did activists sit at “whites only” lunch counters?",
+   "options": [
+    "Because there were no other places to eat",
+    "To collect money for Martin Luther King",
+    "To protest openly against an unfair rule",
+    "Because the police had asked them to"
+   ],
+   "correctIndex": 2
+  },
+  {
+   "question": "What does “the price was high” mean in this text?",
+   "options": [
+    "The movement needed a lot of money",
+    "Activists paid for success with great suffering",
+    "The new laws made life more expensive",
+    "The march to Washington cost too much"
+   ],
+   "correctIndex": 1
   }
  ],
  "trueFalse": [
@@ -160,6 +190,26 @@
   {
    "en": "slogan",
    "de": "Parole, Slogan"
+  }
+ ],
+ "examTasks": [
+  {
+   "part": "Comprehension",
+   "prompt": "Summarise how the situation of black Americans changed from the 1950s to today.",
+   "words": "ca. 80–100 Wörter",
+   "sample": "In the 1950s, segregation kept black and white people apart in many southern states. Black Americans had worse facilities and were often prevented from voting.<br><br>The civil rights movement fought this peacefully. As a result, segregation became illegal in 1964, and the right to vote was protected in 1965. Another great change came in 2008, when the country elected Barack Obama as its first black president. Nevertheless, black Americans still earn less on average and are stopped by the police more often."
+  },
+  {
+   "part": "Analysis",
+   "prompt": "Explain how the writer connects the past with the present.",
+   "words": "ca. 80–100 Wörter",
+   "sample": "The title 'Then and Now' already announces the connection. The writer first describes the 1950s in the past tense and gives clear examples such as separate 'drinking fountains'.<br><br>The phrase 'Today, the USA is a very different country' marks the turning point. However, the word 'However' soon limits this optimism. The protests of 2020 recall the marches of the 1960s. In the last paragraph the writer widens the view to 'every citizen' and ends with young people who are 'still fighting'. Readers are thus shown that history is not finished."
+  },
+  {
+   "part": "Evaluation",
+   "prompt": "Discuss whether peaceful protest is the best way to change unfair laws.",
+   "words": "ca. 80–100 Wörter",
+   "sample": "The civil rights movement shows how powerful peaceful protest can be. Marches and boycotts drew attention to injustice, and because the protesters did not use violence, many people felt sympathy with them.<br><br>However, peaceful protest can be slow and dangerous, and governments do not always listen. Voting, going to court and informing the public are also important. In my view, violence usually frightens possible supporters and causes new suffering. Peaceful protest, combined with legal steps, is therefore the most convincing way."
   }
  ]
 }

@@ -22,6 +22,54 @@
       "happily"
      ]
     ]
+   },
+   {
+    "title": "In the Library",
+    "text": "Please speak ___ (quiet) in here. Sit down ___ (nice) and read. Ben is turning the pages ___ (noisy), so the librarian looks at him ___ (angry). He says sorry ___ (polite) and closes his book ___ (careful).",
+    "blanks": [
+     [
+      "quietly"
+     ],
+     [
+      "nicely"
+     ],
+     [
+      "noisily"
+     ],
+     [
+      "angrily"
+     ],
+     [
+      "politely"
+     ],
+     [
+      "carefully"
+     ]
+    ]
+   },
+   {
+    "title": "Our New Puppy",
+    "text": "Our puppy eats ___ (greedy) and drinks ___ (fast). When we come home, he ___ (always) jumps up ___ (excited). At night he sleeps ___ (peaceful) in his basket. He ___ (never) barks at the cat.",
+    "blanks": [
+     [
+      "greedily"
+     ],
+     [
+      "fast"
+     ],
+     [
+      "always"
+     ],
+     [
+      "excitedly"
+     ],
+     [
+      "peacefully"
+     ],
+     [
+      "never"
+     ]
+    ]
    }
   ],
   "mittel": [
@@ -48,6 +96,57 @@
       "never"
      ]
     ]
+   },
+   {
+    "title": "A Cooking Show",
+    "text": "The chef works ___ (incredible) ___ (fast). She chops the onions ___ (skilful) and ___ (hard) looks at the knife. The sauce smells ___ (wonderful), and the guests are waiting ___ (patient). \"Taste it ___ (slow),\" she tells them.",
+    "blanks": [
+     [
+      "incredibly"
+     ],
+     [
+      "fast"
+     ],
+     [
+      "skilfully"
+     ],
+     [
+      "hardly"
+     ],
+     [
+      "wonderful"
+     ],
+     [
+      "patiently"
+     ],
+     [
+      "slowly"
+     ]
+    ]
+   },
+   {
+    "title": "The Football Match",
+    "text": "Our team started ___ (bad) and the fans looked ___ (unhappy). Then Aylin ran ___ (quick) down the wing and passed the ball ___ (perfect) to Noah. He shot ___ (hard) and scored! In the end we won ___ (easy).",
+    "blanks": [
+     [
+      "badly"
+     ],
+     [
+      "unhappy"
+     ],
+     [
+      "quickly"
+     ],
+     [
+      "perfectly"
+     ],
+     [
+      "hard"
+     ],
+     [
+      "easily"
+     ]
+    ]
    }
   ],
   "schwer": [
@@ -72,6 +171,95 @@
      ],
      [
       "late"
+     ]
+    ]
+   },
+   {
+    "title": "A Night in the Mountains",
+    "text": "We had planned the tour ___ (careful), but the weather changed ___ (dramatic). The sky turned ___ (dark), and the wind felt ___ (icy). Luckily, we found a hut. The owner welcomed us in a ___ (friendly) way and made a soup that tasted ___ (fantastic). We slept ___ (surprising) ___ (good).",
+    "blanks": [
+     [
+      "carefully"
+     ],
+     [
+      "dramatically"
+     ],
+     [
+      "dark"
+     ],
+     [
+      "icy"
+     ],
+     [
+      "friendly"
+     ],
+     [
+      "fantastic"
+     ],
+     [
+      "surprisingly"
+     ],
+     [
+      "well"
+     ]
+    ]
+   },
+   {
+    "title": "Learning a Language",
+    "text": "Mei has been learning German ___ (late), and she is making ___ (amazing) fast progress. At first she could ___ (hard) say anything. She worked very ___ (hard), and now she speaks quite ___ (fluent). Her accent still sounds a bit ___ (strange) to her, but people understand her ___ (easy).",
+    "blanks": [
+     [
+      "lately"
+     ],
+     [
+      "amazingly"
+     ],
+     [
+      "hardly"
+     ],
+     [
+      "hard"
+     ],
+     [
+      "fluently"
+     ],
+     [
+      "strange"
+     ],
+     [
+      "easily"
+     ]
+    ]
+   }
+  ],
+  "profi": [
+   {
+    "title": "The Rehearsal",
+    "text": "The director seemed ___ (nervous) from the start. She looked ___ (nervous) at her watch every few minutes. The lead actor, who is ___ (usual) ___ (extreme) reliable, arrived late. He looked ___ (terrible), but he performed ___ (brilliant). \"You were ___ (simple) amazing,\" the director said ___ (soft), and for once everyone felt happy.",
+    "blanks": [
+     [
+      "nervous"
+     ],
+     [
+      "nervously"
+     ],
+     [
+      "usually"
+     ],
+     [
+      "extremely"
+     ],
+     [
+      "terrible"
+     ],
+     [
+      "brilliantly"
+     ],
+     [
+      "simply"
+     ],
+     [
+      "softly"
      ]
     ]
    }
@@ -174,14 +362,58 @@
       "warmly"
      ]
     }
+   ],
+   [
+    {
+     "sentence": "The children shouted ___ (angry).",
+     "answers": [
+      "angrily"
+     ]
+    },
+    {
+     "sentence": "She won the game ___ (easy).",
+     "answers": [
+      "easily"
+     ]
+    },
+    {
+     "sentence": "The bus driver waited ___ (patient).",
+     "answers": [
+      "patiently"
+     ]
+    },
+    {
+     "sentence": "My cat jumped ___ (lazy) onto the sofa.",
+     "answers": [
+      "lazily"
+     ]
+    },
+    {
+     "sentence": "He nodded ___ (gentle).",
+     "answers": [
+      "gently"
+     ]
+    },
+    {
+     "sentence": "The dog barked ___ (loud).",
+     "answers": [
+      "loudly"
+     ]
+    },
+    {
+     "sentence": "Please read the instructions ___ (careful).",
+     "answers": [
+      "carefully"
+     ]
+    }
    ]
   ],
   "mittel": [
    [
     {
-     "sentence": "My dad drives very ___ (careful).",
+     "sentence": "Please close the door ___ (gentle).",
      "answers": [
-      "carefully"
+      "gently"
      ]
     },
     {
@@ -258,6 +490,82 @@
       "lately"
      ]
     }
+   ],
+   [
+    {
+     "sentence": "Richtige Reihenfolge: She ___ (is / always) hungry after school.",
+     "answers": [
+      "is always"
+     ]
+    },
+    {
+     "sentence": "Richtige Reihenfolge: We ___ (watch / sometimes) films in English.",
+     "answers": [
+      "sometimes watch"
+     ]
+    },
+    {
+     "sentence": "Richtige Reihenfolge: He ___ (never / has) eaten sushi.",
+     "answers": [
+      "has never"
+     ]
+    },
+    {
+     "sentence": "Richtige Reihenfolge: You ___ (can / always) ask me.",
+     "answers": [
+      "can always"
+     ]
+    },
+    {
+     "sentence": "Richtige Reihenfolge: My parents ___ (go / often) hiking.",
+     "answers": [
+      "often go"
+     ]
+    },
+    {
+     "sentence": "Richtige Reihenfolge: The trains ___ (usually / are) on time here.",
+     "answers": [
+      "are usually"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "Jonas is a ___ (slow) eater.",
+     "answers": [
+      "slow"
+     ]
+    },
+    {
+     "sentence": "Jonas eats ___ (slow).",
+     "answers": [
+      "slowly"
+     ]
+    },
+    {
+     "sentence": "The exam was ___ (easy).",
+     "answers": [
+      "easy"
+     ]
+    },
+    {
+     "sentence": "She passed the exam ___ (easy).",
+     "answers": [
+      "easily"
+     ]
+    },
+    {
+     "sentence": "That was a ___ (terrible) storm.",
+     "answers": [
+      "terrible"
+     ]
+    },
+    {
+     "sentence": "It was raining ___ (terrible) all night.",
+     "answers": [
+      "terribly"
+     ]
+    }
    ]
   ],
   "schwer": [
@@ -330,6 +638,82 @@
       "sad"
      ]
     }
+   ],
+   [
+    {
+     "sentence": "Your new song sounds ___ (great).",
+     "answers": [
+      "great"
+     ]
+    },
+    {
+     "sentence": "The man looked ___ (suspicious) at our bags.",
+     "answers": [
+      "suspiciously"
+     ]
+    },
+    {
+     "sentence": "The man looked ___ (suspicious), so we called a guard.",
+     "answers": [
+      "suspicious"
+     ]
+    },
+    {
+     "sentence": "This blanket feels really ___ (soft).",
+     "answers": [
+      "soft"
+     ]
+    },
+    {
+     "sentence": "The doctor felt my arm ___ (careful).",
+     "answers": [
+      "carefully"
+     ]
+    },
+    {
+     "sentence": "The milk smells ___ (strange). Don't drink it.",
+     "answers": [
+      "strange"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "She works ___ (hard) for her exams.",
+     "answers": [
+      "hard"
+     ]
+    },
+    {
+     "sentence": "There was ___ (hard) any food left.",
+     "answers": [
+      "hardly"
+     ]
+    },
+    {
+     "sentence": "The bird flew very ___ (high) above the church.",
+     "answers": [
+      "high"
+     ]
+    },
+    {
+     "sentence": "This is a ___ (high) interesting book.",
+     "answers": [
+      "highly"
+     ]
+    },
+    {
+     "sentence": "Please don't come ___ (late).",
+     "answers": [
+      "late"
+     ]
+    },
+    {
+     "sentence": "Have you read anything good ___ (late)?",
+     "answers": [
+      "lately"
+     ]
+    }
    ]
   ],
   "profi": [
@@ -387,6 +771,74 @@
       "hardly ever"
      ]
     }
+   ],
+   [
+    {
+     "sentence": "The choir sang ___ (good), but the piano sounded ___ (awful).",
+     "blanks": [
+      [
+       "well"
+      ],
+      [
+       "awful"
+      ]
+     ]
+    },
+    {
+     "sentence": "He is a ___ (friendly) man and always greets us ___ (cheerful).",
+     "blanks": [
+      [
+       "friendly"
+      ],
+      [
+       "cheerfully"
+      ]
+     ]
+    },
+    {
+     "sentence": "I ___ (hard) recognised her: she looked so ___ (different).",
+     "blanks": [
+      [
+       "hardly"
+      ],
+      [
+       "different"
+      ]
+     ]
+    },
+    {
+     "sentence": "The test was ___ (terrible) hard, but I did ___ (fair) well.",
+     "blanks": [
+      [
+       "terribly"
+      ],
+      [
+       "fairly"
+      ]
+     ]
+    },
+    {
+     "sentence": "Speak ___ (clear) so that everyone can hear you ___ (good).",
+     "blanks": [
+      [
+       "clearly"
+      ],
+      [
+       "well"
+      ]
+     ]
+    },
+    {
+     "sentence": "She behaved ___ (heroic) and stayed ___ (calm) all the time.",
+     "blanks": [
+      [
+       "heroically"
+      ],
+      [
+       "calm"
+      ]
+     ]
+    }
    ]
   ]
  },
@@ -395,52 +847,58 @@
    "title": "Runde 1",
    "items": [
     {
-     "question": "He drives very ___.",
+     "question": "He opened the present very ___.",
      "options": [
+      "carefully",
       "careful",
-      "carefully"
+      "care"
      ],
-     "correctIndex": 1
+     "correctIndex": 0
     },
     {
-     "question": "She sings ___.",
+     "question": "Our new goalkeeper played really ___.",
      "options": [
       "good",
+      "goodly",
       "well"
      ],
-     "correctIndex": 1
+     "correctIndex": 2
     },
     {
      "question": "They ___ go to bed early.",
      "options": [
       "usual",
+      "usualy",
       "usually"
      ],
-     "correctIndex": 1
+     "correctIndex": 2
     },
     {
      "question": "I have ___ seen such a mess.",
      "options": [
-      "never",
-      "ever"
+      "ever",
+      "no",
+      "never"
      ],
-     "correctIndex": 0
+     "correctIndex": 2
     },
     {
-     "question": "She sings ___.",
+     "question": "Amira plays the flute ___.",
      "options": [
       "beautiful",
+      "beauty",
       "beautifully"
      ],
-     "correctIndex": 1
+     "correctIndex": 2
     },
     {
-     "question": "I have ___ seen that before.",
+     "question": "Which sentence is correct?",
      "options": [
-      "never",
-      "ever"
+      "She waits always for the bus here.",
+      "She always waits for the bus here.",
+      "Always she waits for the bus here."
      ],
-     "correctIndex": 0
+     "correctIndex": 1
     }
    ]
   },
@@ -448,20 +906,22 @@
    "title": "Runde 2",
    "items": [
     {
-     "question": "She dances ___.",
+     "question": "The dancers moved ___ across the stage.",
      "options": [
       "graceful",
+      "grace",
       "gracefully"
      ],
-     "correctIndex": 1
+     "correctIndex": 2
     },
     {
-     "question": "They ___ eat fast food.",
+     "question": "We ___ eat fast food – maybe once a year.",
      "options": [
+      "seldomly",
       "seldom",
-      "seldomly"
+      "rare"
      ],
-     "correctIndex": 0
+     "correctIndex": 1
     },
     {
      "question": "She speaks English very ___.",
@@ -498,6 +958,124 @@
       "rare go"
      ],
      "correctIndex": 1
+    }
+   ]
+  },
+  {
+   "title": "Adjektiv oder Adverb?",
+   "items": [
+    {
+     "question": "The soup tastes ___.",
+     "options": [
+      "delicious",
+      "deliciously",
+      "delicius"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "The old lady smiled ___ at me.",
+     "options": [
+      "kindly",
+      "kind",
+      "kindness"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "Why do you look so ___?",
+     "options": [
+      "worriedly",
+      "worried",
+      "worry"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "The baby is sleeping ___.",
+     "options": [
+      "sound",
+      "sounded",
+      "soundly"
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "He gave me a ___ answer.",
+     "options": [
+      "friendlily",
+      "friendly",
+      "friendlich"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "The answer was ___ simple.",
+     "options": [
+      "surprising",
+      "surprisingly",
+      "surprised"
+     ],
+     "correctIndex": 1
+    }
+   ]
+  },
+  {
+   "title": "Kleine Fallen",
+   "items": [
+    {
+     "question": "I was so tired that I could ___ stand.",
+     "options": [
+      "hard",
+      "hardness",
+      "hardly"
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "The train arrived ten minutes ___.",
+     "options": [
+      "lately",
+      "latest of",
+      "late"
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "You've been very quiet ___. Is something wrong?",
+     "options": [
+      "lately",
+      "late",
+      "later"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "Which sentence means: Er arbeitet hart.",
+     "options": [
+      "He works hardly.",
+      "He works hard.",
+      "He hardly works."
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "My sister can run very ___.",
+     "options": [
+      "fastly",
+      "fast",
+      "fastful"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "Where does 'often' go?",
+     "options": [
+      "I visit often my uncle.",
+      "I visit my often uncle.",
+      "I often visit my uncle."
+     ],
+     "correctIndex": 2
     }
    ]
   }
@@ -582,6 +1160,310 @@
      "right": "lately?"
     }
    ]
+  },
+  {
+   "format": "order",
+   "title": "Sätze bauen",
+   "subtitle": "Häufigkeit und Art",
+   "instruction": "Bring die Wörter in die richtige Reihenfolge.",
+   "items": [
+    "My brother never tidies his room.",
+    "We are usually hungry after swimming.",
+    "She can speak French very well.",
+    "I have never seen a real whale.",
+    "The new pupil speaks English very well.",
+    "Do you often visit your grandparents?"
+   ]
+  },
+  {
+   "format": "free",
+   "title": "Umformen",
+   "subtitle": "Adjektiv wird Adverb",
+   "instruction": "Forme den Satz so um, wie es vorne steht, und schreibe den ganzen Satz.",
+   "items": [
+    {
+     "task": "mit Verb: She is a careful driver.",
+     "answers": [
+      "She drives carefully."
+     ]
+    },
+    {
+     "task": "mit Verb: He is a good dancer.",
+     "answers": [
+      "He dances well."
+     ]
+    },
+    {
+     "task": "mit Verb: They are hard workers.",
+     "answers": [
+      "They work hard."
+     ]
+    },
+    {
+     "task": "mit Verb: Tom is a slow reader.",
+     "answers": [
+      "Tom reads slowly."
+     ]
+    },
+    {
+     "task": "mit Adjektiv: Ella sings beautifully.",
+     "answers": [
+      "Ella is a beautiful singer."
+     ]
+    },
+    {
+     "task": "mit always: He is late.",
+     "answers": [
+      "He is always late."
+     ]
+    }
+   ]
+  },
+  {
+   "format": "free",
+   "title": "Fehler korrigieren",
+   "subtitle": "Adverbien reparieren",
+   "instruction": "In jedem Satz steckt ein Fehler. Schreibe den Satz richtig.",
+   "items": [
+    {
+     "task": "He plays the piano very good.",
+     "answers": [
+      "He plays the piano very well."
+     ]
+    },
+    {
+     "task": "I go often to the library.",
+     "answers": [
+      "I often go to the library."
+     ]
+    },
+    {
+     "task": "The children played happy.",
+     "answers": [
+      "The children played happily."
+     ]
+    },
+    {
+     "task": "She runs very fastly.",
+     "answers": [
+      "She runs very fast.",
+      "She runs very quickly."
+     ]
+    },
+    {
+     "task": "Your idea sounds greatly.",
+     "answers": [
+      "Your idea sounds great."
+     ]
+    },
+    {
+     "task": "We always are tired on Mondays.",
+     "answers": [
+      "We are always tired on Mondays."
+     ]
+    }
+   ]
+  },
+  {
+   "format": "free",
+   "title": "Übersetzen",
+   "subtitle": "Adverbien auf Englisch",
+   "instruction": "Übersetze ins Englische.",
+   "items": [
+    {
+     "task": "Sie singt sehr gut.",
+     "answers": [
+      "She sings very well.",
+      "She is singing very well."
+     ]
+    },
+    {
+     "task": "Er fährt nie schnell mit dem Auto.",
+     "answers": [
+      "He never drives fast.",
+      "He never drives quickly."
+     ]
+    },
+    {
+     "task": "Wir sind oft müde.",
+     "answers": [
+      "We are often tired."
+     ]
+    },
+    {
+     "task": "Ich kann dich kaum hören.",
+     "answers": [
+      "I can hardly hear you.",
+      "I can barely hear you."
+     ]
+    },
+    {
+     "task": "Die Suppe riecht gut.",
+     "answers": [
+      "The soup smells good.",
+      "The soup smells nice.",
+      "The soup smells great."
+     ]
+    },
+    {
+     "task": "Bitte sprich langsam und deutlich.",
+     "answers": [
+      "Please speak slowly and clearly.",
+      "Speak slowly and clearly, please.",
+      "Please speak clearly and slowly.",
+      "Please talk slowly and clearly."
+     ]
+    }
+   ]
+  },
+  {
+   "format": "spot",
+   "title": "Fehler finden",
+   "subtitle": "Kniffliges",
+   "instruction": "Tippe das falsche Wort an und schreibe die Korrektur daneben.",
+   "items": [
+    {
+     "sentence": "The roses smell wonderfully.",
+     "wrong": 3,
+     "answers": [
+      "wonderful"
+     ]
+    },
+    {
+     "sentence": "He is a carefully driver.",
+     "wrong": 3,
+     "answers": [
+      "careful"
+     ]
+    },
+    {
+     "sentence": "We have been very busy late.",
+     "wrong": 5,
+     "answers": [
+      "lately"
+     ]
+    },
+    {
+     "sentence": "I studied hardly for the test and got top marks.",
+     "wrong": 2,
+     "answers": [
+      "hard"
+     ]
+    },
+    {
+     "sentence": "My new neighbours are very friendlily.",
+     "wrong": 5,
+     "answers": [
+      "friendly"
+     ]
+    },
+    {
+     "sentence": "It rained heavy all weekend.",
+     "wrong": 2,
+     "answers": [
+      "heavily"
+     ]
+    }
+   ]
+  },
+  {
+   "format": "sort",
+   "title": "Zuordnen",
+   "subtitle": "Welche Sorte?",
+   "instruction": "Ist das Wort ein Adjektiv, ein Adverb oder beides?",
+   "categories": [
+    "nur Adjektiv",
+    "nur Adverb",
+    "Adjektiv und Adverb"
+   ],
+   "items": [
+    {
+     "text": "careful",
+     "cat": 0
+    },
+    {
+     "text": "quickly",
+     "cat": 1
+    },
+    {
+     "text": "fast",
+     "cat": 2
+    },
+    {
+     "text": "friendly",
+     "cat": 0
+    },
+    {
+     "text": "well-known",
+     "cat": 0
+    },
+    {
+     "text": "hard",
+     "cat": 2
+    },
+    {
+     "text": "happily",
+     "cat": 1
+    },
+    {
+     "text": "late",
+     "cat": 2
+    },
+    {
+     "text": "lovely",
+     "cat": 0
+    },
+    {
+     "text": "usually",
+     "cat": 1
+    },
+    {
+     "text": "early",
+     "cat": 2
+    },
+    {
+     "text": "angrily",
+     "cat": 1
+    }
+   ]
+  },
+  {
+   "format": "order",
+   "title": "Sätze bauen",
+   "subtitle": "Wort für Wort",
+   "instruction": "Bring die Wörter in die richtige Reihenfolge.",
+   "items": [
+    "He works very hard at school.",
+    "The bus was surprisingly full this morning.",
+    "My dad usually cooks on Sundays.",
+    "Our neighbours are hardly ever at home.",
+    "You must always lock your bike.",
+    "They have rarely been so happy."
+   ]
   }
- ]
+ ],
+ "exerciseTitles": {
+  "leicht": [
+   "",
+   "",
+   "",
+   "Rechtschreibung: -ily, -ally, -ly"
+  ],
+  "mittel": [
+   "",
+   "",
+   "Wie oft? Stellung im Satz",
+   "Adjektiv oder Adverb?"
+  ],
+  "schwer": [
+   "",
+   "",
+   "Verben der Sinne: Adjektiv oder Adverb?",
+   "Zwei Formen, zwei Bedeutungen"
+  ],
+  "profi": [
+   "",
+   "Profi-Mix"
+  ]
+ }
 }

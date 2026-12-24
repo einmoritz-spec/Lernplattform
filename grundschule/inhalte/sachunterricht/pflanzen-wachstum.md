@@ -5,7 +5,7 @@ klassen: 1, 2
 kurz: Wurzel, Stängel, Blatt, Blüte – und was Pflanzen zum Wachsen brauchen.
 lehrplan: lsa-s12-tiere, he-s-natur, th26-s-2, th15-s-5, th15-s-6, he-s-dokumentieren, he-s-erkunden, pr-nawi-tb4, pr-nawi-tb5, pr-nawi-dah2, pr-ls-nawi12
 bild: sachunterricht/keimling.svg
-buch: lkb 21, 32–36, 53, 62, 133 | splgo 1 | skblu 1 | schrenk18 95–97 | spwur 1 | spwtr 1 | wb 12, 24, 24–25 | spkeim 1 | spwz 1 | ubastom 14 | spmono 1 | spspra 1 | spblatt 1 | spfrucht 1
+buch: lkb 21, 32–36, 53, 62, 133 | splgo 1 | skblu 1 | schrenk18 95–97 | spwur 1 | spwtr 1 | wb 12, 24, 24–25 | spkeim 1 | spwz 1 | ubastom 14 | spmono 1 | spspra 1 | spblatt 1 | spfrucht 1 | sstinte 1–4 | sskeim 1–3 | bfrsol 1
 schlagworte: Pflanze, Fotosynthese, Photosynthese, Wurzel, Stängel, Blatt, Blüte, Samen, keimen, Keimversuch, Kresse, Bohne, Wasser, Licht, Wärme, Wachstumsprotokoll
 ---
 ## Sachinfo
@@ -68,6 +68,29 @@ Die Samen von Lichtkeimern (z. B. Basilikum, Sellerie, Männertreu) bleiben unbe
 ![Teile einer Pflanze](sachunterricht/pflanze-teile.svg)
 
 ## Versuche
+### Die durstige Blume
+**Material:** weiße Schnittblume (Tulpe, Nelke oder Rose), Glas, Wasser, Tintenpatronen (3 bis 6 je Farbe), Schere [[sstinte 1]]
+1. Die Tinte ins Wasser geben. Die Blume auf etwa 10 cm kürzen und sofort hineinstellen.
+2. Vermuten: Was passiert mit der Blüte?
+3. Nach etwa 2 Stunden, nach 8 Stunden und am nächsten Tag nachsehen und jedes Mal zeichnen.
+
+**Ergebnis:** Zuerst färben sich die Ränder der Blütenblätter, später die ganze Blüte. [[sstinte 3]] Das gefärbte Wasser steigt durch die Leitungsbahnen im Stängel bis in die Blüte. Sie enden am Rand der Blütenblätter, darum wird er zuerst bunt. [[sstinte 4]]
+
+**Zweifarbig:** Den Stängel der Länge nach aufschneiden (Lehrkraft) und jede Hälfte in eine andere Farbe stellen: Einzelne Blütenblätter nehmen die eine, andere die zweite Farbe an. [[sstinte 2–3]]
+
+**Hinweis:** Tinte färbt Haut und Kleidung. Die Patronen mit Handschuhen über dem Waschbecken öffnen. [[sstinte 1]]
+
+### Der Weg zum Licht
+**Material:** keimende Kartoffel, kleiner Topf mit feuchter Erde, Schuhkarton mit Deckel, zwei Pappstreifen, Schere, Klebeband [[sskeim 1]]
+1. Die Kartoffel mit dem Keim nach oben in die Erde setzen, leicht bedecken und angießen.
+2. In eine schmale Seite des Kartons ein Loch schneiden. Die Pappstreifen so einkleben, dass ein Weg mit zwei Kurven entsteht.
+3. Den Topf ans andere Ende stellen, den Deckel schließen und das Loch zum Fenster drehen.
+4. Vermuten: Findet der Trieb hinaus? Dann ein bis zwei Wochen beobachten, den Deckel dabei nur kurz öffnen.
+
+**Ergebnis:** Der Trieb wächst um die Pappstreifen herum zum Licht. Seine Nahrung bekommt er so lange aus der Kartoffel. [[sskeim 2–3]]
+
+**Hinweis:** Keimende Kartoffeln enthalten den Giftstoff Solanin. Die Kartoffel und ihre Keime danach nicht essen. [[bfrsol 1]]
+
 ### Keimprobe [[lkb 33]]
 - 10 Samen in ein mit Zellstoff ausgelegtes Schälchen (z. B. „Fleischsalatschälchen“ mit Deckel) geben
 - Schälchen mit Datum und Art der Samen beschriften

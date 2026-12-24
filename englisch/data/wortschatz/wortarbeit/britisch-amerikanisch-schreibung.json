@@ -74,6 +74,266 @@
      "cat": 1
     }
    ]
+  },
+  {
+   "title": "-our/-or und -re/-er",
+   "categories": [
+    "British English",
+    "American English"
+   ],
+   "items": [
+    {
+     "text": "favourite",
+     "cat": 0
+    },
+    {
+     "text": "neighbour",
+     "cat": 0
+    },
+    {
+     "text": "liter",
+     "cat": 1
+    },
+    {
+     "text": "fibre",
+     "cat": 0
+    },
+    {
+     "text": "metre",
+     "cat": 0
+    },
+    {
+     "text": "neighbor",
+     "cat": 1
+    },
+    {
+     "text": "flavour",
+     "cat": 0
+    },
+    {
+     "text": "meter (Längenmaß)",
+     "cat": 1
+    },
+    {
+     "text": "favorite",
+     "cat": 1
+    },
+    {
+     "text": "fiber",
+     "cat": 1
+    },
+    {
+     "text": "litre",
+     "cat": 0
+    },
+    {
+     "text": "honor",
+     "cat": 1
+    },
+    {
+     "text": "flavor",
+     "cat": 1
+    },
+    {
+     "text": "honour",
+     "cat": 0
+    }
+   ]
+  },
+  {
+   "title": "Ein l oder zwei?",
+   "categories": [
+    "British English",
+    "American English"
+   ],
+   "items": [
+    {
+     "text": "modelling",
+     "cat": 0
+    },
+    {
+     "text": "skilful",
+     "cat": 0
+    },
+    {
+     "text": "cancelled",
+     "cat": 0
+    },
+    {
+     "text": "fulfill",
+     "cat": 1
+    },
+    {
+     "text": "marvelous",
+     "cat": 1
+    },
+    {
+     "text": "skillful",
+     "cat": 1
+    },
+    {
+     "text": "canceled",
+     "cat": 1
+    },
+    {
+     "text": "enroll",
+     "cat": 1
+    },
+    {
+     "text": "enrol",
+     "cat": 0
+    },
+    {
+     "text": "jewellery",
+     "cat": 0
+    },
+    {
+     "text": "fulfil",
+     "cat": 0
+    },
+    {
+     "text": "modeling",
+     "cat": 1
+    },
+    {
+     "text": "marvellous",
+     "cat": 0
+    },
+    {
+     "text": "jewelry",
+     "cat": 1
+    }
+   ]
+  },
+  {
+   "title": "Ganz verschiedene Schreibweisen",
+   "categories": [
+    "British English",
+    "American English"
+   ],
+   "items": [
+    {
+     "text": "check (bank)",
+     "cat": 1
+    },
+    {
+     "text": "tire",
+     "cat": 1
+    },
+    {
+     "text": "pajamas",
+     "cat": 1
+    },
+    {
+     "text": "aluminium",
+     "cat": 0
+    },
+    {
+     "text": "plough",
+     "cat": 0
+    },
+    {
+     "text": "aluminum",
+     "cat": 1
+    },
+    {
+     "text": "cheque (bank)",
+     "cat": 0
+    },
+    {
+     "text": "story (floor)",
+     "cat": 1
+    },
+    {
+     "text": "curb",
+     "cat": 1
+    },
+    {
+     "text": "plow",
+     "cat": 1
+    },
+    {
+     "text": "storey (floor)",
+     "cat": 0
+    },
+    {
+     "text": "pyjamas",
+     "cat": 0
+    },
+    {
+     "text": "kerb",
+     "cat": 0
+    },
+    {
+     "text": "tyre",
+     "cat": 0
+    }
+   ]
+  },
+  {
+   "title": "Oberstufe",
+   "categories": [
+    "British English",
+    "American English"
+   ],
+   "items": [
+    {
+     "text": "paralyse",
+     "cat": 0
+    },
+    {
+     "text": "analyze",
+     "cat": 1
+    },
+    {
+     "text": "offense",
+     "cat": 1
+    },
+    {
+     "text": "skeptical",
+     "cat": 1
+    },
+    {
+     "text": "maneuver",
+     "cat": 1
+    },
+    {
+     "text": "sceptical",
+     "cat": 0
+    },
+    {
+     "text": "manoeuvre",
+     "cat": 0
+    },
+    {
+     "text": "catalog",
+     "cat": 1
+    },
+    {
+     "text": "catalogue",
+     "cat": 0
+    },
+    {
+     "text": "offence",
+     "cat": 0
+    },
+    {
+     "text": "mould",
+     "cat": 0
+    },
+    {
+     "text": "analyse",
+     "cat": 0
+    },
+    {
+     "text": "paralyze",
+     "cat": 1
+    },
+    {
+     "text": "mold",
+     "cat": 1
+    }
+   ]
   }
  ]
 }

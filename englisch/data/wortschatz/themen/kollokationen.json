@@ -13,9 +13,9 @@
    "example": "Everyone [makes mistakes]."
   },
   {
-   "en": "to make friends",
-   "de": "Freunde finden",
-   "example": "She [makes friends] easily."
+   "en": "to make sense",
+   "de": "einen Sinn ergeben",
+   "example": "This sentence doesn't [make sense] – a word is missing."
   },
   {
    "en": "to make an effort",
@@ -38,14 +38,16 @@
    "example": "Just [do your best]."
   },
   {
-   "en": "to take a photo",
-   "de": "ein Foto machen",
-   "example": "Can you [take a photo] of us?"
+   "en": "to make a noise",
+   "de": "Lärm machen",
+   "example": "Please don't [make a noise], the baby is sleeping.",
+   "hint": "Wendung mit „a“"
   },
   {
-   "en": "to take part in",
-   "de": "teilnehmen an",
-   "example": "I'll [take part in] the race."
+   "en": "to make a complaint",
+   "de": "sich beschweren",
+   "example": "The food was cold, so we decided to [make a complaint].",
+   "hint": "Wendung mit „make“"
   },
   {
    "en": "to take place",
@@ -83,9 +85,10 @@
    "example": "Don't [tell lies]."
   },
   {
-   "en": "to catch a cold",
-   "de": "sich erkälten",
-   "example": "I [caught a cold]."
+   "en": "to run a risk",
+   "de": "ein Risiko eingehen",
+   "example": "If you cycle without a helmet, you [run a risk].",
+   "hint": "Wendung mit „run“"
   },
   {
    "en": "to miss the bus",
@@ -125,7 +128,83 @@
   {
    "en": "to raise awareness",
    "de": "Bewusstsein schaffen",
-   "example": "The campaign [raises awareness] of plastic waste."
+   "example": "Every summer the campaign [raises awareness] of plastic waste."
+  },
+  {
+   "en": "to make a phone call",
+   "de": "telefonieren, jemanden anrufen",
+   "example": "Excuse me, I need to [make a phone call].",
+   "hint": "Wendung mit „phone“"
+  },
+  {
+   "en": "to make a suggestion",
+   "de": "einen Vorschlag machen",
+   "example": "May I [make a suggestion]? Let's ask the teacher."
+  },
+  {
+   "en": "to do the shopping",
+   "de": "die Einkäufe erledigen",
+   "example": "It's my turn to [do the shopping] this week."
+  },
+  {
+   "en": "to do damage",
+   "de": "Schaden anrichten",
+   "example": "A strong storm can [do damage] to roofs and trees.",
+   "hint": "Wendung mit „do“"
+  },
+  {
+   "en": "to do research",
+   "de": "forschen, recherchieren",
+   "example": "You need to [do research] before you write your essay."
+  },
+  {
+   "en": "to have a rest",
+   "de": "sich ausruhen",
+   "example": "Let's sit down and [have a rest]."
+  },
+  {
+   "en": "to have a word with",
+   "de": "kurz mit jemandem sprechen",
+   "example": "Could I [have a word with] you after the lesson?"
+  },
+  {
+   "en": "to take a break",
+   "de": "eine Pause machen",
+   "example": "We've been working for hours – let's [take a break].",
+   "hint": "Wendung mit „take“"
+  },
+  {
+   "en": "to take care of",
+   "de": "sich kümmern um",
+   "example": "Who will [take care of] the dog while you're away?",
+   "hint": "Wendung mit „care“"
+  },
+  {
+   "en": "to keep calm",
+   "de": "ruhig bleiben",
+   "example": "In an emergency it's important to [keep calm].",
+   "hint": "Wendung mit „keep“"
+  },
+  {
+   "en": "to break a promise",
+   "de": "ein Versprechen brechen",
+   "example": "I would never [break a promise] to my best friend."
+  },
+  {
+   "en": "to catch fire",
+   "de": "Feuer fangen",
+   "example": "The curtains can easily [catch fire] if a candle is too close."
+  },
+  {
+   "en": "to lose your way",
+   "de": "sich verirren",
+   "example": "It's easy to [lose your way] in the old part of the city.",
+   "hint": "Wendung mit „way“"
+  },
+  {
+   "en": "heavy traffic",
+   "de": "dichter Verkehr",
+   "example": "We were late because of the [heavy traffic]."
   }
  ]
 }

@@ -1,7 +1,7 @@
 {
  "title": "Northern Ireland – Behind the Peace Walls",
  "grade": 11,
- "text": "In the west of Belfast, a wall up to eight metres high runs between rows of terraced houses. On one side live mostly Catholic families, many of whom see themselves as Irish; on the other side live mostly Protestant families, most of whom feel British. The gates in the wall are still closed every night. Officially, it is called a \"peace line\". More than twenty-five years after the end of the conflict known as \"the Troubles\", dozens of such walls still stand in the city.\n\nThe roots of the conflict go back centuries. In the seventeenth century, English and Scottish Protestants were settled on land taken from Irish Catholics in the north of Ireland. When most of Ireland became independent in the 1920s, six northern counties with a Protestant majority remained part of the United Kingdom. Many Catholics in Northern Ireland felt like second-class citizens: they were discriminated against when it came to jobs, housing and voting.\n\nIn 1968, a civil rights movement inspired by Martin Luther King began to demand equal rights. The marches were met with violence, and the situation quickly escalated. British soldiers were sent in, paramilitary groups on both sides – such as the IRA, which wanted a united Ireland, and loyalist groups, which wanted to remain British – carried out bombings and shootings. On \"Bloody Sunday\" in 1972, British soldiers shot dead thirteen unarmed civil rights marchers in Derry. By the end of the Troubles, more than 3,500 people had been killed.\n\nPeace finally came with the Good Friday Agreement of 1998. Both communities agreed to share power in a government in Belfast, paramilitary groups gave up their weapons, and people in Northern Ireland were allowed to see themselves as British, Irish or both. The agreement also made sure that the border between Northern Ireland and the Republic of Ireland became practically invisible.\n\nBrexit put this peace under new pressure. Since the Republic of Ireland stayed in the European Union, the question of where to check goods became highly sensitive: a \"hard border\" on the island of Ireland seemed unacceptable, but checks between Northern Ireland and Great Britain angered many unionists. It took years of difficult negotiations to find compromises.\n\nToday, young people in Northern Ireland have grown up without bombs and checkpoints. Yet more than ninety per cent of children still go to schools that are mainly Catholic or mainly Protestant. \"We play football together and go to the same parties,\" says eighteen-year-old Aoife. \"But when it comes to flags, history and the future, many people still live behind invisible walls.\"",
+ "text": "In the west of Belfast, a wall up to eight metres high runs between rows of terraced houses. On one side live mostly Catholic families, many of whom see themselves as Irish; on the other side live mostly Protestant families, most of whom feel British. The gates in the wall are still closed every night. Officially, it is called a \"peace line\". More than twenty-five years after the end of the conflict known as \"the Troubles\", dozens of such walls still stand in the city.\n\nThe roots of the conflict go back centuries. In the seventeenth century, English and Scottish Protestants were settled on land taken from Irish Catholics in the north of Ireland. When most of Ireland became independent in the 1920s, six counties in the north, where Protestants were in the majority overall, remained part of the United Kingdom. Many Catholics in Northern Ireland felt like second-class citizens: they were discriminated against when it came to jobs, housing and voting.\n\nIn 1968, a civil rights movement inspired by Martin Luther King began to demand equal rights. The marches were met with violence, and the situation quickly escalated. British soldiers were sent in, paramilitary groups on both sides – such as the IRA, which wanted a united Ireland, and loyalist groups, which wanted to remain British – carried out bombings and shootings. On \"Bloody Sunday\" in 1972, British soldiers shot dead thirteen unarmed people at a civil rights march in Derry; another victim died later. By the end of the Troubles, more than 3,500 people had been killed.\n\nPeace finally came with the Good Friday Agreement of 1998. Both communities agreed to share power in a government in Belfast, paramilitary groups were to give up their weapons, and people in Northern Ireland were allowed to see themselves as British, Irish or both. The peace process, together with both countries' membership of the European Union, also made the border between Northern Ireland and the Republic practically invisible.\n\nBrexit put this peace under new pressure. Since the Republic of Ireland stayed in the European Union, the question of where to check goods became highly sensitive: a \"hard border\" on the island of Ireland seemed unacceptable, but checks between Northern Ireland and Great Britain angered many unionists. It took years of difficult negotiations to find compromises.\n\nToday, young people in Northern Ireland have grown up without bombs and checkpoints. Yet more than ninety per cent of children still go to schools that are mainly Catholic or mainly Protestant. \"We play football together and go to the same parties,\" says eighteen-year-old Aoife. \"But when it comes to flags, history and the future, many people still live behind invisible walls.\"",
  "questions": [
   {
    "question": "What are the \"peace lines\" in Belfast?",
@@ -50,6 +50,36 @@
     "Divisions in people's minds still exist",
     "Young people never meet",
     "There are new secret walls in Belfast"
+   ],
+   "correctIndex": 1
+  },
+  {
+   "question": "What is ironic about the name 'peace line'?",
+   "options": [
+    "It is the name of a bus line that only one community may use",
+    "It was built by the children of both communities as a playground",
+    "It was chosen for a wall that has already been pulled down",
+    "It sounds harmless, although it is a high wall that divides people"
+   ],
+   "correctIndex": 3
+  },
+  {
+   "question": "What does 'escalated' mean in the third paragraph?",
+   "options": [
+    "came to a sudden end",
+    "moved to another country",
+    "became much more serious",
+    "was solved step by step"
+   ],
+   "correctIndex": 2
+  },
+  {
+   "question": "Why was the question of checking goods so sensitive after Brexit?",
+   "options": [
+    "Goods from Ireland were considered unsafe by the British",
+    "A border in either place could upset one of the two sides",
+    "The Republic of Ireland wanted to leave the EU as well",
+    "The peace walls made it impossible to deliver any goods"
    ],
    "correctIndex": 1
   }
@@ -118,6 +148,76 @@
   {
    "question": "Discuss whether integrated schools could help to overcome the \"invisible walls\".",
    "sample": "Integrated schools would allow Catholic and Protestant children to learn together, make friends and understand each other's history from an early age. However, schools alone cannot change attitudes if families, neighbourhoods and flags still divide people. In my opinion, integrated schools are an important step, but they must be combined with shared housing, sport and youth projects."
+  }
+ ],
+ "keywords": [
+  {
+   "en": "conflict",
+   "de": "Konflikt"
+  },
+  {
+   "en": "gates",
+   "de": "Tore"
+  },
+  {
+   "en": "roots",
+   "de": "Wurzeln, Ursprünge"
+  },
+  {
+   "en": "majority",
+   "de": "Mehrheit"
+  },
+  {
+   "en": "citizens",
+   "de": "Bürger/innen"
+  },
+  {
+   "en": "violence",
+   "de": "Gewalt"
+  },
+  {
+   "en": "soldiers",
+   "de": "Soldaten"
+  },
+  {
+   "en": "weapons",
+   "de": "Waffen"
+  },
+  {
+   "en": "communities",
+   "de": "Bevölkerungsgruppen, Gemeinschaften"
+  },
+  {
+   "en": "negotiations",
+   "de": "Verhandlungen"
+  },
+  {
+   "en": "checkpoints",
+   "de": "Kontrollpunkte"
+  },
+  {
+   "en": "flags",
+   "de": "Flaggen"
+  }
+ ],
+ "examTasks": [
+  {
+   "part": "Comprehension",
+   "prompt": "Outline how the conflict in Northern Ireland ended and why Brexit caused new difficulties.",
+   "words": "ca. 150 Wörter",
+   "sample": "The Troubles came to an end with the Good Friday Agreement of 1998. Under this agreement, representatives of both communities were to govern together in Belfast, and armed groups were required to hand in their weapons. People in Northern Ireland could now identify as British, as Irish or as both. At the same time, the border with the Republic became almost impossible to notice.<br><br>Britain's decision to leave the European Union made matters complicated again, because the Republic remained a member. Goods had to be checked somewhere. Controls on the island of Ireland were seen as unacceptable, since they would have created a visible border again. Checks between Northern Ireland and Great Britain, however, upset many unionists, who feel British. Finding a compromise therefore required long and difficult talks."
+  },
+  {
+   "part": "Analysis",
+   "prompt": "Analyse how the author uses the image of walls to frame the text.",
+   "words": "ca. 200 Wörter",
+   "sample": "The author uses walls as a frame for the whole text and gradually changes their meaning. The article opens with a very concrete picture: a wall 'up to eight metres high' between terraced houses. The parallel phrases 'On one side' and 'on the other side' make the division visible in the structure of the sentences themselves. The fact that the gates are still closed at night surprises readers who believe that the conflict is over.<br><br>The name 'peace line' is introduced with the word 'Officially', which suggests a gap between the harmless term and reality.<br><br>The historical paragraphs then explain how the two communities came to be separated. The wall thus becomes the result of centuries of mistrust. The invisible border after 1998 forms a hopeful contrast, but Brexit shows that borders can quickly become a problem again.<br><br>At the end, Aoife's words take up the opening image. Young people play and party together, yet when it comes to identity they still live behind 'invisible walls'. This metaphor suggests that barriers in people's minds may be harder to remove than barriers made of stone and metal."
+  },
+  {
+   "part": "Evaluation",
+   "prompt": "Assess whether the peace walls in Belfast should be taken down now.",
+   "words": "ca. 200 Wörter",
+   "sample": "The peace walls were built to protect people. More than twenty-five years after the Good Friday Agreement, should they finally disappear?<br><br>Much speaks in favour. As long as walls stand, children grow up with the idea that the people on the other side are dangerous. The barriers make everyday contact difficult, they discourage investment and they send the message that the conflict has merely been frozen. A generation without memories of the bombings might be ready for something new.<br><br>However, those who live next to a wall may see things differently. For them it is not a symbol but protection for their windows and their families. It would be easy for politicians or tourists to demand removal when they do not have to sleep there. If violence broke out again, trust could be destroyed for years.<br><br>In my view, the walls should come down, but step by step and only with the agreement of local residents. Residents should be asked regularly, and nobody should be forced. Gates could stay open longer, joint projects could bring neighbours together, and then whole sections could be removed."
   }
  ]
 }

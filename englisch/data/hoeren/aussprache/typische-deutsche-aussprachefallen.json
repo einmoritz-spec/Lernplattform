@@ -184,6 +184,53 @@
      "bde": "Laden"
     }
    ]
+  },
+  {
+   "title": "Weitere Stolpersteine",
+   "pairs": [
+    {
+     "a": "then",
+     "ade": "dann",
+     "b": "den",
+     "bde": "Höhle (eines Tieres)"
+    },
+    {
+     "a": "they",
+     "ade": "sie (Mehrzahl)",
+     "b": "day",
+     "bde": "Tag"
+    },
+    {
+     "a": "path",
+     "ade": "Pfad",
+     "b": "pass",
+     "bde": "bestehen, vorbeigehen"
+    },
+    {
+     "a": "whale",
+     "ade": "Wal",
+     "b": "veil",
+     "bde": "Schleier"
+    },
+    {
+     "a": "bed",
+     "ade": "Bett",
+     "b": "bet",
+     "bde": "wetten"
+    },
+    {
+     "a": "dog",
+     "ade": "Hund",
+     "b": "dock",
+     "bde": "Hafenbecken"
+    },
+    {
+     "a": "joke",
+     "ade": "Witz",
+     "b": "choke",
+     "bde": "sich verschlucken"
+    }
+   ]
   }
  ]
 }

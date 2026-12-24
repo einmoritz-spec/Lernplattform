@@ -7,7 +7,7 @@
   "leicht": [
    {
     "title": "My Lunchbox",
-    "text": "In my lunchbox there is ___ sandwich, ___ apple and ___ egg. There is also ___ banana. ___ sandwich is with cheese. My mum always gives me ___ cookies too.",
+    "text": "In my lunchbox there is ___ sandwich, ___ apple and ___ egg. There is also ___ banana. ___ sandwich has got cheese in it. My mum always gives me ___ biscuits too.",
     "blanks": [
      [
       "a"
@@ -25,7 +25,8 @@
       "The"
      ],
      [
-      "two"
+      "two",
+      "some"
      ]
     ],
     "words": [
@@ -36,12 +37,73 @@
      "the",
      "two"
     ]
+   },
+   {
+    "title": "My Room",
+    "text": "In my room there is ___ bed, ___ desk and ___ old armchair. I've got ___ fish tank, too. ___ fish in it are orange. Next to my bed there is ___ orange lamp, and my two ___ sit on the pillow.",
+    "blanks": [
+     [
+      "a"
+     ],
+     [
+      "a"
+     ],
+     [
+      "an"
+     ],
+     [
+      "a"
+     ],
+     [
+      "The"
+     ],
+     [
+      "an"
+     ],
+     [
+      "teddies"
+     ]
+    ],
+    "words": [
+     "a",
+     "an",
+     "the",
+     "teddies",
+     "teddys"
+    ]
+   },
+   {
+    "title": "On the Farm",
+    "text": "My uncle has got a farm. He has got ten ___ (cow), fifty ___ (sheep) and three ___ (goose). There are also two ___ (pony) and lots of ___ (mouse) in the barn. His ___ (child) feed the animals every morning. They carry big ___ (box) of apples to the horses.",
+    "blanks": [
+     [
+      "cows"
+     ],
+     [
+      "sheep"
+     ],
+     [
+      "geese"
+     ],
+     [
+      "ponies"
+     ],
+     [
+      "mice"
+     ],
+     [
+      "children"
+     ],
+     [
+      "boxes"
+     ]
+    ]
    }
   ],
   "mittel": [
    {
     "title": "At the Zoo",
-    "text": "Yesterday we went to the zoo. We saw three ___ (monkey), two ___ (giraffe) and lots of ___ (sheep). The ___ (child) laughed at the penguins. A zookeeper fed the ___ (fish) and gave the ___ (mouse) some cheese. We also saw two ___ (wolf) and some ___ (butterfly).",
+    "text": "Yesterday we went to the zoo. We saw three ___ (monkey), two ___ (giraffe) and lots of ___ (sheep). Some ___ (child) were laughing at the penguins. A zookeeper was feeding the ___ (fish) and gave a few ___ (mouse) some cheese. We also saw two ___ (wolf) and some ___ (butterfly).",
     "blanks": [
      [
       "monkeys"
@@ -68,12 +130,72 @@
       "butterflies"
      ]
     ]
+   },
+   {
+    "title": "Fruit Salad",
+    "text": "Today we're making a fruit salad. We need ten ___ (strawberry), three ___ (peach), two ___ (banana) and some ___ (cherry). Wash the fruit and cut it up. Be careful with sharp ___ (knife)! Take the ___ (leaf) off the strawberries. There is enough for two big ___ (dish). And please don't put any ___ (potato) in it!",
+    "blanks": [
+     [
+      "strawberries"
+     ],
+     [
+      "peaches"
+     ],
+     [
+      "bananas"
+     ],
+     [
+      "cherries"
+     ],
+     [
+      "knives"
+     ],
+     [
+      "leaves"
+     ],
+     [
+      "dishes"
+     ],
+     [
+      "potatoes"
+     ]
+    ]
+   },
+   {
+    "title": "The New Neighbours",
+    "text": "There is ___ new family next door. ___ mother is ___ engineer and ___ father is a nurse. They've got ___ son and a daughter. ___ son is called Omar. He wants to be ___ astronaut, and he already has ___ uniform!",
+    "blanks": [
+     [
+      "a"
+     ],
+     [
+      "The"
+     ],
+     [
+      "an"
+     ],
+     [
+      "the"
+     ],
+     [
+      "a"
+     ],
+     [
+      "The"
+     ],
+     [
+      "an"
+     ],
+     [
+      "a"
+     ]
+    ]
    }
   ],
   "schwer": [
    {
     "title": "Holidays in Scotland",
-    "text": "Last summer we travelled to ___ (Schottland) by ___ (mit dem Zug). We stayed in ___ small hotel near Loch Ness. ___ hotel was really old. Every morning we had ___ (Frühstück) at eight. My brother played ___ (Fußball) with some boys, and I read ___ book about ___ history of ___ Highlands. It was ___ amazing holiday!",
+    "text": "Last summer we travelled to ___ (Schottland) by ___ (Zug). We stayed in ___ small hotel near Loch Ness. ___ hotel was really old. Every morning we had ___ (Frühstück) at eight. My brother played ___ (Fußball) with some boys, and I read ___ book about ___ history of ___ Highlands. It was ___ amazing holiday!",
     "blanks": [
      [
       "Scotland"
@@ -104,6 +226,100 @@
      ],
      [
       "an"
+     ]
+    ]
+   },
+   {
+    "title": "A Day in London",
+    "text": "Last May our class travelled to London by ___ (Zug). First we saw the Tower of London. Then we took ___ boat along ___ Thames. We had ___ (Mittagessen) in a little park. After that we spent ___ hour in the Science Museum. Our guide was ___ funny young man from ___ Netherlands. He told us that he was still at ___ (Universität).",
+    "blanks": [
+     [
+      "train"
+     ],
+     [
+      "a"
+     ],
+     [
+      "the"
+     ],
+     [
+      "lunch"
+     ],
+     [
+      "an"
+     ],
+     [
+      "a"
+     ],
+     [
+      "the"
+     ],
+     [
+      "university"
+     ]
+    ]
+   },
+   {
+    "title": "A Bad Morning",
+    "text": "The news ___ (sein) not good today: we've got a lot of ___ (Hausaufgaben). My ___ (Jeans) are dirty, my glasses ___ (sein) broken and all the ___ (Möbel) in my room ___ (sein) covered with ___ (Blätter) of paper. Mum says she can give me some good ___ (Rat): tidy up!",
+    "blanks": [
+     [
+      "is"
+     ],
+     [
+      "homework"
+     ],
+     [
+      "jeans"
+     ],
+     [
+      "are"
+     ],
+     [
+      "furniture"
+     ],
+     [
+      "is"
+     ],
+     [
+      "sheets",
+      "pieces"
+     ],
+     [
+      "advice"
+     ]
+    ]
+   }
+  ],
+  "profi": [
+   {
+    "title": "Grandma's Hobby",
+    "text": "My grandma has got ___ unusual hobby: she takes ___ (Foto, Mehrzahl) of wild animals. Last week she waited for ___ hour behind a bush until two ___ (Reh, Mehrzahl) appeared. A good camera is ___ useful tool, but the best pictures need patience. In ___ Alps she even saw some ___ (Wolf, Mehrzahl). She says people should not disturb the ___ (Leben, Mehrzahl) of wild animals.",
+    "blanks": [
+     [
+      "an"
+     ],
+     [
+      "photos",
+      "pictures"
+     ],
+     [
+      "an"
+     ],
+     [
+      "deer"
+     ],
+     [
+      "a"
+     ],
+     [
+      "the"
+     ],
+     [
+      "wolves"
+     ],
+     [
+      "lives"
      ]
     ]
    }
@@ -163,7 +379,7 @@
      ]
     },
     {
-     "sentence": "two ___ (knife)",
+     "sentence": "We need two sharp ___. (knife)",
      "answers": [
       "knives"
      ]
@@ -186,12 +402,88 @@
       "tomatoes"
      ]
     }
+   ],
+   [
+    {
+     "sentence": "My aunt is ___ artist. (a/an)",
+     "answers": [
+      "an"
+     ]
+    },
+    {
+     "sentence": "I've got ___ uncle in Canada. (a/an)",
+     "answers": [
+      "an"
+     ]
+    },
+    {
+     "sentence": "We need ___ new tent. (a/an)",
+     "answers": [
+      "a"
+     ]
+    },
+    {
+     "sentence": "It's ___ easy question. (a/an)",
+     "answers": [
+      "an"
+     ]
+    },
+    {
+     "sentence": "Sara wears ___ uniform at school. (a/an)",
+     "answers": [
+      "a"
+     ]
+    },
+    {
+     "sentence": "This is ___ old photo of my dad. (a/an)",
+     "answers": [
+      "an"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "Two ___ stop in front of our house. (bus)",
+     "answers": [
+      "buses"
+     ]
+    },
+    {
+     "sentence": "The ___ are asleep in their basket. (puppy)",
+     "answers": [
+      "puppies"
+     ]
+    },
+    {
+     "sentence": "My little sister has lost two ___. (tooth)",
+     "answers": [
+      "teeth"
+     ]
+    },
+    {
+     "sentence": "There are some nice ___ along the road. (bush)",
+     "answers": [
+      "bushes"
+     ]
+    },
+    {
+     "sentence": "Would you like one of these ___? (peach)",
+     "answers": [
+      "peaches"
+     ]
+    },
+    {
+     "sentence": "Four ___ were carrying the piano. (man)",
+     "answers": [
+      "men"
+     ]
+    }
    ]
   ],
   "mittel": [
    [
     {
-     "sentence": "I love ___ . (Musik – allgemein)",
+     "sentence": "I love ___. (Musik – allgemein)",
      "answers": [
       "music"
      ]
@@ -209,7 +501,7 @@
      ]
     },
     {
-     "sentence": "My sister plays ___ . (Tennis)",
+     "sentence": "My sister plays ___. (Tennis)",
      "answers": [
       "tennis"
      ]
@@ -229,7 +521,7 @@
    ],
    [
     {
-     "sentence": "He was born in ___ . (Deutschland)",
+     "sentence": "He was born in ___. (Deutschland)",
      "answers": [
       "Germany"
      ]
@@ -241,7 +533,7 @@
      ]
     },
     {
-     "sentence": "Look at those ___ ! (leaf)",
+     "sentence": "Look at those ___! (leaf)",
      "answers": [
       "leaves"
      ]
@@ -253,7 +545,7 @@
      ]
     },
     {
-     "sentence": "I need some ___ for my trip. (information – Singular oder Plural?)",
+     "sentence": "I need some ___ for my trip. (information)",
      "answers": [
       "information"
      ]
@@ -262,6 +554,82 @@
      "sentence": "My ___ are too small. (jeans)",
      "answers": [
       "jeans"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "I've got a cat and a dog. ___ cat is black. (a/an/the)",
+     "answers": [
+      "The"
+     ]
+    },
+    {
+     "sentence": "___ sun is very hot today. (a/an/the)",
+     "answers": [
+      "The"
+     ]
+    },
+    {
+     "sentence": "My dad is ___ police officer. (a/an/the)",
+     "answers": [
+      "a"
+     ]
+    },
+    {
+     "sentence": "There's ___ owl in that tree. (a/an/the)",
+     "answers": [
+      "an"
+     ]
+    },
+    {
+     "sentence": "What's ___ name of your rabbit? (a/an/the)",
+     "answers": [
+      "the"
+     ]
+    },
+    {
+     "sentence": "We go swimming once ___ week. (a/an/the)",
+     "answers": [
+      "a"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "I've put up two new ___ in my room. (shelf)",
+     "answers": [
+      "shelves"
+     ]
+    },
+    {
+     "sentence": "People say that cats have nine ___. (life)",
+     "answers": [
+      "lives"
+     ]
+    },
+    {
+     "sentence": "There are lots of ___ in my grandma's garden. (strawberry)",
+     "answers": [
+      "strawberries"
+     ]
+    },
+    {
+     "sentence": "The farmer has got twenty ___. (sheep)",
+     "answers": [
+      "sheep"
+     ]
+    },
+    {
+     "sentence": "Do you like stories about ___? (hero)",
+     "answers": [
+      "heroes"
+     ]
+    },
+    {
+     "sentence": "Our school has got two new ___. (piano)",
+     "answers": [
+      "pianos"
      ]
     }
    ]
@@ -293,13 +661,13 @@
      ]
     },
     {
-     "sentence": "Wir fahren mit dem Bus. → We go by ___ .",
+     "sentence": "Wir fahren mit dem Bus. → We go by ___.",
      "answers": [
       "bus"
      ]
     },
     {
-     "sentence": "Sie hat zwei Mäuse. → She has two ___ .",
+     "sentence": "Sie hat zwei Mäuse. → She has two ___.",
      "answers": [
       "mice"
      ]
@@ -325,7 +693,7 @@
      ]
     },
     {
-     "sentence": "Ich hätte gern einen Rat. → I'd like a piece of ___ .",
+     "sentence": "Ich hätte gern einen Rat. → I'd like a piece of ___.",
      "answers": [
       "advice"
      ]
@@ -340,6 +708,84 @@
      "sentence": "Sie ist Europäerin. → She is ___ European.",
      "answers": [
       "a"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "Meine Tante ist Ärztin. → My aunt is ___ doctor.",
+     "answers": [
+      "a"
+     ]
+    },
+    {
+     "sentence": "Ich habe Kopfschmerzen. → I've got ___ headache.",
+     "answers": [
+      "a"
+     ]
+    },
+    {
+     "sentence": "Die Sterne sind heute hell. → ___ stars are bright tonight.",
+     "answers": [
+      "The"
+     ]
+    },
+    {
+     "sentence": "Er spielt sehr gut Geige. → He plays ___ violin very well.",
+     "answers": [
+      "the"
+     ]
+    },
+    {
+     "sentence": "Was für ein schöner Tag! → What ___ lovely day!",
+     "answers": [
+      "a"
+     ]
+    },
+    {
+     "sentence": "Die Fahrkarte kostet ein Pfund. → The ticket costs ___ pound.",
+     "answers": [
+      "a",
+      "one"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "Your hair ___ very long now. (sein, Gegenwart)",
+     "answers": [
+      "is"
+     ]
+    },
+    {
+     "sentence": "Where ___ the scissors? (sein, Gegenwart)",
+     "answers": [
+      "are"
+     ]
+    },
+    {
+     "sentence": "The information on this website ___ wrong. (sein, Gegenwart)",
+     "answers": [
+      "is"
+     ]
+    },
+    {
+     "sentence": "I need a new ___ of trousers. (Paar)",
+     "answers": [
+      "pair"
+     ]
+    },
+    {
+     "sentence": "Can you give me two ___ of paper? (Blätter)",
+     "answers": [
+      "sheets",
+      "pieces"
+     ]
+    },
+    {
+     "sentence": "The police ___ looking for the thief. (sein, Gegenwart)",
+     "answers": [
+      "are"
      ]
     }
    ]
@@ -371,15 +817,85 @@
      ]
     },
     {
-     "sentence": "Er hat sich zwei Zähne ausgeschlagen. → He knocked out two ___ .",
+     "sentence": "Er hat sich zwei Zähne ausgeschlagen. → He knocked out two ___.",
      "answers": [
       "teeth"
      ]
     },
     {
-     "sentence": "Wir waren eine halbe Stunde dort. → We were there for ___ .",
+     "sentence": "Wir waren eine halbe Stunde dort. → We were there for ___.",
      "answers": [
-      "half an hour"
+      "half an hour",
+      "a half hour"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "___ dogs next door bark all night, but I still love ___. (die / Hunde allgemein)",
+     "blanks": [
+      [
+       "The"
+      ],
+      [
+       "dogs"
+      ]
+     ]
+    },
+    {
+     "sentence": "My brother goes to ___ European school and takes ___ bus there.",
+     "blanks": [
+      [
+       "a"
+      ],
+      [
+       "the",
+       "a"
+      ]
+     ]
+    },
+    {
+     "sentence": "Two ___ and three ___ were waiting at the bus stop. (woman / child)",
+     "blanks": [
+      [
+       "women"
+      ],
+      [
+       "children"
+      ]
+     ]
+    },
+    {
+     "sentence": "We talked for ___ hour about ___ history of our town.",
+     "blanks": [
+      [
+       "an"
+      ],
+      [
+       "the"
+      ]
+     ]
+    },
+    {
+     "sentence": "Cut the loaf into two ___ and put the ___ on the table. (half / knife)",
+     "blanks": [
+      [
+       "halves"
+      ],
+      [
+       "knives"
+      ]
+     ]
+    },
+    {
+     "sentence": "The news ___ true: there ___ mice in the school kitchen! (sein, Gegenwart)",
+     "blanks": [
+      [
+       "is"
+      ],
+      [
+       "are"
+      ]
      ]
     }
    ]
@@ -399,7 +915,7 @@
      "correctIndex": 1
     },
     {
-     "question": "He wants to go to ___ university.",
+     "question": "Oxford has got ___ university.",
      "options": [
       "an",
       "a",
@@ -426,13 +942,13 @@
      "correctIndex": 1
     },
     {
-     "question": "My brother plays ___ piano.",
+     "question": "My cousin wants to be ___ pilot.",
      "options": [
       "a",
-      "the",
+      "an",
       "–"
      ],
-     "correctIndex": 1
+     "correctIndex": 0
     },
     {
      "question": "We visited ___ Netherlands.",
@@ -503,6 +1019,129 @@
      "correctIndex": 1
     }
    ]
+  },
+  {
+   "title": "Runde 3",
+   "items": [
+    {
+     "question": "What ___ interesting book!",
+     "options": [
+      "a",
+      "an",
+      "–",
+      "the"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "I'd like to be ___ vet when I grow up.",
+     "options": [
+      "a",
+      "an",
+      "–"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "___ Mount Everest is very high.",
+     "options": [
+      "–",
+      "The",
+      "A"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "My mum goes to work ___.",
+     "options": [
+      "with bus",
+      "by the bus",
+      "by bus",
+      "by a bus"
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "We had ___ lovely lunch at Grandma's.",
+     "options": [
+      "an",
+      "a",
+      "–"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "Which sentence about elephants in general is correct?",
+     "options": [
+      "Elephants are very intelligent.",
+      "The elephants are very intelligent.",
+      "Elephant is very intelligent.",
+      "An elephants are very intelligent."
+     ],
+     "correctIndex": 0
+    }
+   ]
+  },
+  {
+   "title": "Runde 4",
+   "items": [
+    {
+     "question": "Plural of \"wife\":",
+     "options": [
+      "wifes",
+      "wives",
+      "wifies"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "Plural of \"mango\":",
+     "options": [
+      "mangoes",
+      "mangoies",
+      "mangies"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "Plural of \"key\":",
+     "options": [
+      "keys",
+      "keies",
+      "keyes"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "Plural of \"sandwich\":",
+     "options": [
+      "sandwichs",
+      "sandwichies",
+      "sandwiches"
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "My new jeans ___ really comfortable.",
+     "options": [
+      "is",
+      "are",
+      "be",
+      "am"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "Which word has no plural?",
+     "options": [
+      "advice",
+      "idea",
+      "lesson",
+      "tip"
+     ],
+     "correctIndex": 0
+    }
+   ]
   }
  ],
  "more": [
@@ -549,7 +1188,10 @@
     },
     {
      "sentence": "The life is beautiful.",
-     "wrong": 0,
+     "wrong": [
+      0,
+      1
+     ],
      "answers": [
       "Life"
      ]
@@ -593,8 +1235,8 @@
      "right": "sheep on the farm."
     },
     {
-     "left": "I'd like",
-     "right": "a glass of water, please."
+     "left": "Owls hunt",
+     "right": "mice at night."
     },
     {
      "left": "The children",
@@ -608,7 +1250,7 @@
    "subtitle": "Artikel richtig setzen",
    "instruction": "Bring die Wörter in die richtige Reihenfolge.",
    "items": [
-    "She is an honest girl.",
+    "He is a very friendly boy.",
     "We bought three loaves of bread.",
     "The women are talking to the police.",
     "My aunt is a nurse in a big hospital.",
@@ -760,10 +1402,10 @@
      ]
     },
     {
-     "sentence": "There are three childs in the garden.",
-     "wrong": 3,
+     "sentence": "Look at those two deers!",
+     "wrong": 4,
      "answers": [
-      "children"
+      "deer"
      ]
     },
     {
@@ -774,10 +1416,10 @@
      ]
     },
     {
-     "sentence": "My mother works as a engineer.",
-     "wrong": 4,
+     "sentence": "Please buy a kilo of potatos.",
+     "wrong": 5,
      "answers": [
-      "an"
+      "potatoes"
      ]
     },
     {
@@ -795,12 +1437,139 @@
    "subtitle": "Plural-Sätze",
    "instruction": "Bring die Wörter in die richtige Reihenfolge.",
    "items": [
-    "she is an honest person",
-    "there are five mice under the table",
-    "we need a university student for the job",
-    "the children are playing in the park",
-    "my sister has two knives and three forks"
+    "She has got an old bicycle.",
+    "There are five mice under the table.",
+    "My aunt works at a university.",
+    "The children are playing in the park.",
+    "My uncle keeps two sheep in his garden."
+   ]
+  },
+  {
+   "format": "free",
+   "title": "Umformen",
+   "subtitle": "Einzahl → Mehrzahl",
+   "instruction": "Setze den Satz in die Mehrzahl und schreibe ihn ganz.",
+   "items": [
+    {
+     "task": "Mehrzahl: The child has got a toy.",
+     "answers": [
+      "The children have got toys.",
+      "The children have toys.",
+      "The children have got some toys.",
+      "The children have got a toy."
+     ]
+    },
+    {
+     "task": "Mehrzahl: This man is a farmer.",
+     "answers": [
+      "These men are farmers."
+     ]
+    },
+    {
+     "task": "Mehrzahl: There is a mouse in the box.",
+     "answers": [
+      "There are mice in the box.",
+      "There are some mice in the box.",
+      "There are mice in the boxes."
+     ]
+    },
+    {
+     "task": "Mehrzahl: That woman has a knife.",
+     "answers": [
+      "Those women have knives.",
+      "Those women have got knives."
+     ]
+    },
+    {
+     "task": "Mehrzahl: My foot is cold.",
+     "answers": [
+      "My feet are cold.",
+      "Our feet are cold."
+     ]
+    },
+    {
+     "task": "Mehrzahl: The leaf is on the shelf.",
+     "answers": [
+      "The leaves are on the shelves.",
+      "The leaves are on the shelf."
+     ]
+    }
+   ]
+  },
+  {
+   "format": "free",
+   "title": "Übersetzen",
+   "subtitle": "Mit oder ohne Artikel?",
+   "instruction": "Schreibe den Satz auf Englisch.",
+   "items": [
+    {
+     "task": "Meine Mutter ist Lehrerin.",
+     "answers": [
+      "My mum is a teacher.",
+      "My mother is a teacher."
+     ]
+    },
+    {
+     "task": "Hunde mögen Knochen.",
+     "answers": [
+      "Dogs like bones.",
+      "Dogs love bones."
+     ]
+    },
+    {
+     "task": "Ich spiele Gitarre.",
+     "answers": [
+      "I play the guitar.",
+      "I play guitar."
+     ]
+    },
+    {
+     "task": "Wir haben eine halbe Stunde gewartet.",
+     "answers": [
+      "We waited for half an hour.",
+      "We waited half an hour.",
+      "We have waited for half an hour."
+     ]
+    },
+    {
+     "task": "Die Nachrichten sind gut.",
+     "answers": [
+      "The news is good."
+     ]
+    },
+    {
+     "task": "Er fährt mit dem Bus zur Schule.",
+     "answers": [
+      "He goes to school by bus.",
+      "He takes the bus to school.",
+      "He goes to school on the bus."
+     ]
+    }
    ]
   }
- ]
+ ],
+ "exerciseTitles": {
+  "leicht": [
+   "",
+   "",
+   "a oder an?",
+   "Mehr als eins"
+  ],
+  "mittel": [
+   "",
+   "",
+   "a, an oder the?",
+   "Besondere Mehrzahlformen"
+  ],
+  "schwer": [
+   "",
+   "",
+   "Artikel beim Übersetzen",
+   "Einzahl oder Mehrzahl?"
+  ],
+  "profi": [
+   "",
+   "Gemischte Fallen"
+  ]
+ }
 }

@@ -15,8 +15,8 @@
      "who": "you",
      "options": [
       "Can I have two rolls, please?",
-      "Give me two rolls.",
-      "I want two roll."
+      "Can I become two rolls, please?",
+      "Can I have two roll, please?"
      ],
      "correctIndex": 0
     },
@@ -28,8 +28,8 @@
      "who": "you",
      "options": [
       "Yes, a piece of chocolate cake, please.",
-      "Yes, a piece chocolate cake.",
-      "No, I don't like you."
+      "Yes, a piece chocolate cake, please.",
+      "Yes, one piece from the chocolate cake, please."
      ],
      "correctIndex": 0
     },
@@ -42,7 +42,7 @@
      "options": [
       "Here you are.",
       "Here are you.",
-      "That's too much, no!"
+      "Please you are."
      ],
      "correctIndex": 0
     },
@@ -54,8 +54,8 @@
      "who": "you",
      "options": [
       "Thanks, you too!",
-      "Thanks, me too!",
-      "Yes, I have."
+      "Thanks, you also a nice day have!",
+      "Please, the same!"
      ],
      "correctIndex": 0
     }
@@ -72,9 +72,9 @@
     {
      "who": "you",
      "options": [
-      "Yes, please. I'd like a hot chocolate, please.",
-      "Yes, I want a hot chocolate now.",
-      "Yes, I like hot chocolate, please."
+      "Yes, please. I'd like a hot chocolate.",
+      "Yes, please. I like a hot chocolate.",
+      "Yes, please. I'd like a hot chocolat drink me."
      ],
      "correctIndex": 0
     },
@@ -86,8 +86,8 @@
      "who": "you",
      "options": [
       "A small one, please.",
-      "Small please one.",
-      "I am small."
+      "A small, please.",
+      "Small one chocolate is please."
      ],
      "correctIndex": 0
     },
@@ -99,8 +99,8 @@
      "who": "you",
      "options": [
       "Yes, could I have a cheese sandwich, please?",
-      "Yes, give a cheese sandwich.",
-      "Yes, a cheese sandwich, I want."
+      "Yes, could I become a cheese sandwich, please?",
+      "Yes, could I has a cheese sandwich, please?"
      ],
      "correctIndex": 0
     },
@@ -112,8 +112,8 @@
      "who": "you",
      "options": [
       "To eat in, please.",
-      "To eat in, thank you very much me.",
-      "I eat in."
+      "To eat here inside in, please.",
+      "For eating in, please."
      ],
      "correctIndex": 0
     },
@@ -125,10 +125,85 @@
      "who": "you",
      "options": [
       "Here you are. Thank you!",
-      "Here are you. Thank!",
-      "Thanks, but I have no money."
+      "Here is you. Thank you!",
+      "Here you have it you. Thanks!"
      ],
      "correctIndex": 0
+    }
+   ]
+  },
+  {
+   "title": "Auf dem Markt",
+   "situation": "Du hast fünf Pfund dabei und kaufst auf einem Markt in York Obst ein.",
+   "lines": [
+    {
+     "who": "Stallholder",
+     "text": "Morning, love! What would you like?"
+    },
+    {
+     "who": "you",
+     "options": [
+      "Could I have some apples, please?",
+      "Could I become some apples, please?",
+      "Could I have any apple, please?"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "who": "Stallholder",
+     "text": "How many would you like?"
+    },
+    {
+     "who": "you",
+     "options": [
+      "Four, please.",
+      "Four piece, please.",
+      "Four times apples, please."
+     ],
+     "correctIndex": 0
+    },
+    {
+     "who": "Stallholder",
+     "text": "There you go. Anything else?"
+    },
+    {
+     "who": "you",
+     "options": [
+      "How much are the strawberries?",
+      "How much is the strawberries?",
+      "What make the strawberries?"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "who": "Stallholder",
+     "text": "Three pounds a box. Lovely and sweet!"
+    },
+    {
+     "who": "you",
+     "options": [
+      "I'm afraid that's too expensive for me. Just the apples, please.",
+      "I'm sorry, that's me too expensive. Only the apples, please.",
+      "I'm sorry, I haven't so much money by me. Only the apples."
+     ],
+     "correctIndex": 0
+    },
+    {
+     "who": "Stallholder",
+     "text": "No problem. That's one pound sixty, then."
+    },
+    {
+     "who": "you",
+     "options": [
+      "Here's two pounds.",
+      "Here are two pound.",
+      "Here you have two pound money."
+     ],
+     "correctIndex": 0
+    },
+    {
+     "who": "Stallholder",
+     "text": "And here's your change: forty pence. Bye, love!"
     }
    ]
   }

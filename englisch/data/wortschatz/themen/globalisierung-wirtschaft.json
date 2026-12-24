@@ -88,9 +88,9 @@
    "example": "Who [benefits from] globalisation?"
   },
   {
-   "en": "to exploit",
-   "de": "ausbeuten",
-   "example": "Companies must not [exploit] workers."
+   "en": "to outsource",
+   "de": "auslagern",
+   "example": "Many firms [outsource] their call centres to other countries."
   },
   {
    "en": "brain drain",
@@ -101,6 +101,107 @@
    "en": "remittances",
    "de": "Rücküberweisungen (von Migranten)",
    "example": "[Remittances] support many families at home."
+  },
+  {
+   "en": "to liberalise",
+   "de": "liberalisieren (Märkte)",
+   "example": "Many states chose to [liberalise] their markets in the 1990s."
+  },
+  {
+   "en": "trade barrier",
+   "de": "Handelshemmnis",
+   "example": "A quota is a [trade barrier] that limits how much can be brought in."
+  },
+  {
+   "en": "trade agreement",
+   "de": "Handelsabkommen",
+   "example": "The two countries signed a [trade agreement] to lower taxes on goods."
+  },
+  {
+   "en": "trade war",
+   "de": "Handelskrieg",
+   "example": "Each side raised duties again, and the dispute turned into a [trade war]."
+  },
+  {
+   "en": "protectionism",
+   "de": "Abschottungspolitik, Protektionismus",
+   "example": "[Protectionism] tries to shield local firms from foreign competition."
+  },
+  {
+   "en": "rivalry",
+   "de": "Rivalität",
+   "example": "There is fierce [rivalry] between the two phone makers."
+  },
+  {
+   "en": "competitive",
+   "de": "wettbewerbsfähig",
+   "example": "The firm must cut costs to stay [competitive]."
+  },
+  {
+   "en": "shareholder",
+   "de": "Aktionär(in)",
+   "example": "Each [shareholder] receives a part of the profits."
+  },
+  {
+   "en": "to invest in",
+   "de": "investieren in",
+   "example": "Foreign companies want to [invest in] the country's ports."
+  },
+  {
+   "en": "economic growth",
+   "de": "Wirtschaftswachstum",
+   "example": "China has seen rapid [economic growth] since the 1980s."
+  },
+  {
+   "en": "recession",
+   "de": "Konjunkturrückgang, Rezession",
+   "example": "During a [recession], the economy shrinks and jobs are lost."
+  },
+  {
+   "en": "gross domestic product",
+   "de": "Bruttoinlandsprodukt",
+   "example": "[Gross domestic product] measures the value of everything a country produces.",
+   "hint": "nicht abgekürzt"
+  },
+  {
+   "en": "standard of living",
+   "de": "Lebensstandard",
+   "example": "Trade has raised the [standard of living] for millions."
+  },
+  {
+   "en": "child labour",
+   "de": "Kinderarbeit",
+   "example": "Buying certified cocoa can help to fight [child labour]."
+  },
+  {
+   "en": "to assemble",
+   "de": "zusammenbauen, montieren",
+   "example": "The parts are made in Vietnam and then [assembled] in Poland."
+  },
+  {
+   "en": "container ship",
+   "de": "Containerschiff",
+   "example": "A giant [container ship] blocked the Suez Canal in 2021."
+  },
+  {
+   "en": "inflation",
+   "de": "Geldentwertung, Inflation",
+   "example": "With high [inflation], your money buys less every month."
+  },
+  {
+   "en": "monopoly",
+   "de": "Monopol, Alleinherrschaft am Markt",
+   "example": "The firm has a [monopoly]: nobody else sells the product."
+  },
+  {
+   "en": "to boycott",
+   "de": "boykottieren",
+   "example": "Some shoppers [boycott] brands that treat workers badly."
+  },
+  {
+   "en": "consumption pattern",
+   "de": "Konsummuster, Verbrauchsgewohnheiten",
+   "example": "Our [consumption patterns] affect people on the other side of the world."
   }
  ]
 }

@@ -220,6 +220,54 @@
      ]
     ]
    }
+  ],
+  "profi": [
+   {
+    "title": "The night Mars attacked",
+    "text": "On 30 October 1938, a young actor called Orson Welles ___ (present) a radio play about an invasion from Mars. The programme ___ (begin) like an ordinary evening of dance music. Then, again and again, excited reporters ___ (interrupt) it with 'breaking news'. Some listeners who ___ (miss) the introduction ___ (not / realise) that it was fiction, and a few ___ (ring) the police. The next morning newspapers ___ (speak) of a nationwide panic. Historians now think that they greatly ___ (exaggerate) the story. Why ___ (they / do) that? Perhaps because radio ___ (take) advertising money away from them. Welles ___ (apologise) in public, but the scandal ___ (make) him famous almost overnight.",
+    "blanks": [
+     [
+      "presented"
+     ],
+     [
+      "began"
+     ],
+     [
+      "interrupted"
+     ],
+     [
+      "missed",
+      "had missed"
+     ],
+     [
+      "didn't realise",
+      "did not realise"
+     ],
+     [
+      "rang"
+     ],
+     [
+      "spoke"
+     ],
+     [
+      "exaggerated"
+     ],
+     [
+      "did they do"
+     ],
+     [
+      "took",
+      "was taking",
+      "had taken"
+     ],
+     [
+      "apologised"
+     ],
+     [
+      "made"
+     ]
+    ]
+   }
   ]
  },
  "exercises": {
@@ -256,9 +304,9 @@
      ]
     },
     {
-     "sentence": "We ___ (watch) a great documentary last night.",
+     "sentence": "I ___ (brush) the dog yesterday.",
      "answers": [
-      "watched"
+      "brushed"
      ]
     }
    ],
@@ -276,9 +324,9 @@
      ]
     },
     {
-     "sentence": "We ___ (visit) the museum on Friday.",
+     "sentence": "We ___ (paint) the fence on Friday.",
      "answers": [
-      "visited"
+      "painted"
      ]
     },
     {
@@ -340,9 +388,9 @@
      ]
     },
     {
-     "sentence": "She ___ (open) the window.",
+     "sentence": "Grandpa ___ (repair) my kite.",
      "answers": [
-      "opened"
+      "repaired"
      ]
     },
     {
@@ -497,16 +545,16 @@
      ]
     },
     {
-     "sentence": "He ___ (not / call) me yesterday.",
+     "sentence": "Our neighbours ___ (not / water) their plants last week.",
      "answers": [
-      "didn't call",
-      "did not call"
+      "didn't water",
+      "did not water"
      ]
     },
     {
-     "sentence": "___ (she / enjoy) the film?",
+     "sentence": "___ (she / answer) your message?",
      "answers": [
-      "did she enjoy"
+      "did she answer"
      ]
     },
     {
@@ -729,9 +777,9 @@
      ]
     },
     {
-     "sentence": "She ___ (write) a letter to her friend last night.",
+     "sentence": "Nobody ___ (notice) that the painting was a fake until 1998.",
      "answers": [
-      "wrote"
+      "noticed"
      ]
     },
     {
@@ -743,9 +791,9 @@
    ],
    [
     {
-     "sentence": "Why ___ (you / leave) the party so early?",
+     "sentence": "Why ___ (the manager / resign) last month?",
      "answers": [
-      "did you leave"
+      "did the manager resign"
      ]
     },
     {
@@ -756,9 +804,9 @@
      ]
     },
     {
-     "sentence": "The workers ___ (build) this bridge in 1990.",
+     "sentence": "Marie Curie ___ (win) two Nobel Prizes.",
      "answers": [
-      "built"
+      "won"
      ]
     },
     {
@@ -768,9 +816,10 @@
      ]
     },
     {
-     "sentence": "She ___ (teach) at this school for years before she retired.",
+     "sentence": "She ___ (teach) at this school for thirty years before she retired.",
      "answers": [
-      "taught"
+      "taught",
+      "had taught"
      ]
     },
     {
@@ -789,9 +838,9 @@
      ]
     },
     {
-     "sentence": "The ancient Egyptians ___ (build) the pyramids.",
+     "sentence": "Alexander Fleming ___ (discover) penicillin in 1928.",
      "answers": [
-      "built"
+      "discovered"
      ]
     },
     {
@@ -801,15 +850,15 @@
      ]
     },
     {
-     "sentence": "She ___ (send) the letter a week before it arrived.",
+     "sentence": "He ___ (send) the parcel a week before her birthday.",
      "answers": [
       "sent"
      ]
     },
     {
-     "sentence": "Why ___ (you / leave) so suddenly?",
+     "sentence": "How ___ (the prisoner / manage) to escape?",
      "answers": [
-      "did you leave"
+      "did the prisoner manage"
      ]
     }
    ],
@@ -995,7 +1044,8 @@
      "sentence": "We ___ (plan) the trip for weeks, so we ___ (feel) well prepared.",
      "blanks": [
       [
-       "planned"
+       "planned",
+       "had planned"
       ],
       [
        "felt"
@@ -1042,13 +1092,13 @@
      ]
     },
     {
-     "sentence": "___ you ___ (hear) the news? Our team ___ (lose)!",
+     "sentence": "___ you ___ (watch) the final on Saturday? Our team ___ (lose) on penalties!",
      "blanks": [
       [
        "Did"
       ],
       [
-       "hear"
+       "watch"
       ],
       [
        "lost"
@@ -1200,20 +1250,20 @@
      "correctIndex": 1
     },
     {
-     "question": "We ___ pizza last night.",
+     "question": "The bus ___ ten minutes late this morning.",
      "options": [
-      "eat",
-      "ate",
-      "eaten"
+      "be",
+      "was",
+      "were"
      ],
      "correctIndex": 1
     },
     {
-     "question": "He ___ his homework yesterday.",
+     "question": "Grandma ___ us a ghost story at bedtime.",
      "options": [
-      "finish",
-      "finished",
-      "finishes"
+      "telled",
+      "told",
+      "tell"
      ],
      "correctIndex": 1
     },
@@ -1232,47 +1282,47 @@
    "title": "Runde 2",
    "items": [
     {
-     "question": "They ___ to the beach last summer.",
+     "question": "We ___ our bikes to the lake on Saturday.",
      "options": [
-      "go",
-      "went",
-      "gone"
+      "ride",
+      "rode",
+      "ridden"
      ],
      "correctIndex": 1
     },
     {
-     "question": "___ she call you yesterday?",
+     "question": "___ your brother help you with the tent?",
      "options": [
-      "Do",
+      "Was",
       "Did",
       "Does"
      ],
      "correctIndex": 1
     },
     {
-     "question": "We ___ a great time at the party.",
+     "question": "Yesterday I ___ a ten-pound note in the street.",
      "options": [
-      "have",
-      "had",
-      "has"
+      "find",
+      "found",
+      "founded"
      ],
      "correctIndex": 1
     },
     {
-     "question": "He ___ his phone this morning.",
+     "question": "The puppy ___ my new slipper last night.",
      "options": [
-      "lose",
-      "lost",
-      "losing"
+      "chews",
+      "chewed",
+      "was chew"
      ],
      "correctIndex": 1
     },
     {
-     "question": "I ___ my grandma last weekend.",
+     "question": "In 2020 my family ___ to a new flat.",
      "options": [
-      "visit",
-      "visited",
-      "visiting"
+      "moves",
+      "moved",
+      "moveed"
      ],
      "correctIndex": 1
     }
@@ -1282,11 +1332,11 @@
    "title": "Runde 3",
    "items": [
     {
-     "question": "She ___ home late last night.",
+     "question": "The postman ___ a parcel an hour ago.",
      "options": [
-      "come",
-      "came",
-      "comes"
+      "bring",
+      "brought",
+      "brang"
      ],
      "correctIndex": 1
     },
@@ -1300,29 +1350,29 @@
      "correctIndex": 1
     },
     {
-     "question": "We ___ pizza for dinner.",
+     "question": "She ___ her bag on the train yesterday.",
      "options": [
-      "make",
-      "made",
-      "makes"
+      "leaves",
+      "left",
+      "leaved"
      ],
      "correctIndex": 1
     },
     {
-     "question": "He ___ the window by accident.",
+     "question": "Ben ___ a cup while he was helping yesterday.",
      "options": [
-      "break",
+      "breaked",
       "broke",
-      "breaks"
+      "broken"
      ],
      "correctIndex": 1
     },
     {
-     "question": "I ___ a strange noise last night.",
+     "question": "We ___ for two hours and then went home.",
      "options": [
-      "hear",
-      "heard",
-      "hears"
+      "waits",
+      "waited",
+      "waiting"
      ],
      "correctIndex": 1
     }
@@ -1332,7 +1382,7 @@
    "title": "Unregelmäßige Verben",
    "items": [
     {
-     "question": "We ___ a great film last night.",
+     "question": "I ___ a shooting star last night.",
      "options": [
       "seed",
       "saw",
@@ -1400,11 +1450,12 @@
      "correctIndex": 1
     },
     {
-     "question": "She ___ come to the party.",
+     "question": "My uncle ___ to the wedding.",
      "options": [
-      "doesn't",
-      "didn't",
-      "wasn't"
+      "doesn't came",
+      "didn't come",
+      "wasn't come",
+      "didn't came"
      ],
      "correctIndex": 1
     },
@@ -1513,10 +1564,10 @@
    "instruction": "Bring die Wörter in die richtige Reihenfolge.",
    "items": [
     "We went to the zoo last Sunday.",
-    "Did you see the match yesterday?",
+    "Did you feed the rabbits this morning?",
     "She didn't come to school on Monday.",
     "They bought a new car two weeks ago.",
-    "Where did you spend your holidays?"
+    "Where did you find that old map?"
    ]
   },
   {
@@ -1532,9 +1583,10 @@
      ]
     },
     {
-     "task": "Verneine: He wrote a letter.",
+     "task": "Verneine: He sent the email.",
      "answers": [
-      "He didn't write a letter."
+      "He didn't send the email.",
+      "He did not send the email."
      ]
     },
     {
@@ -1550,10 +1602,10 @@
      ]
     },
     {
-     "task": "Vergangenheit: We are at home. (last night)",
+     "task": "Vergangenheit: The children are tired. (after the hike)",
      "answers": [
-      "We were at home last night.",
-      "Last night we were at home."
+      "The children were tired after the hike.",
+      "After the hike the children were tired."
      ]
     },
     {
@@ -1570,39 +1622,40 @@
    "instruction": "In jedem Satz steckt ein Fehler. Schreibe den Satz richtig.",
    "items": [
     {
-     "task": "I goed to the cinema yesterday.",
+     "task": "She leaved the house at eight.",
      "answers": [
-      "I went to the cinema yesterday."
+      "She left the house at eight."
      ]
     },
     {
-     "task": "Did you saw the film?",
+     "task": "Did he went home early?",
      "answers": [
-      "Did you see the film?"
+      "Did he go home early?"
      ]
     },
     {
-     "task": "She didn't came to the party.",
+     "task": "They didn't found the treasure.",
      "answers": [
-      "She didn't come to the party."
+      "They didn't find the treasure.",
+      "They did not find the treasure."
      ]
     },
     {
-     "task": "We was very tired.",
+     "task": "My parents was very proud of me.",
      "answers": [
-      "We were very tired."
+      "My parents were very proud of me."
      ]
     },
     {
-     "task": "He buyed a new bike.",
+     "task": "I thinked about it all night.",
      "answers": [
-      "He bought a new bike."
+      "I thought about it all night."
      ]
     },
     {
-     "task": "They stoped at the corner.",
+     "task": "What did you bought at the market?",
      "answers": [
-      "They stopped at the corner."
+      "What did you buy at the market?"
      ]
     }
    ]
@@ -1614,7 +1667,7 @@
    "instruction": "Bring die Wörter in die richtige Reihenfolge.",
    "items": [
     "Did you see the fireworks last night?",
-    "We didn't go to school on Monday.",
+    "We didn't have any lessons on Friday.",
     "Where did you spend your summer holidays?",
     "My grandparents met in London in 1975.",
     "Why didn't you call me back?",
@@ -1689,9 +1742,9 @@
    "instruction": "In jedem Satz steckt ein Fehler. Schreibe den Satz richtig.",
    "items": [
     {
-     "task": "I goed to the park.",
+     "task": "He swimmed across the river.",
      "answers": [
-      "I went to the park."
+      "He swam across the river."
      ]
     },
     {
@@ -1702,9 +1755,9 @@
      ]
     },
     {
-     "task": "Did you saw the film?",
+     "task": "Did you was at the party?",
      "answers": [
-      "Did you see the film?"
+      "Were you at the party?"
      ]
     },
     {
@@ -1714,9 +1767,9 @@
      ]
     },
     {
-     "task": "He buyed a new bike.",
+     "task": "She telled me a secret.",
      "answers": [
-      "He bought a new bike."
+      "She told me a secret."
      ]
     },
     {
@@ -1726,9 +1779,9 @@
      ]
     },
     {
-     "task": "They stoped at the corner.",
+     "task": "Who did broke this vase?",
      "answers": [
-      "They stopped at the corner."
+      "Who broke this vase?"
      ]
     },
     {
@@ -1762,7 +1815,7 @@
     "My brother dropped the candles on the floor.",
     "Why didn't anybody call the landlord?",
     "We ate cold pizza in the dark.",
-    "Finally, the lights came back at midnight."
+    "The lights came back at midnight."
    ]
   },
   {

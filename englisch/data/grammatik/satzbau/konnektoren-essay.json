@@ -1,0 +1,1786 @@
+{
+ "id": "konnektoren-essay",
+ "title": "Konnektoren im Essay – however, whereas, thus",
+ "grade": 11,
+ "explanation": "konnektoren-essay.html",
+ "gapTexts": {
+  "leicht": [
+   {
+    "title": "School Uniforms",
+    "text": "Many schools in Britain have uniforms. ___ (zum Beispiel), pupils often wear blazers and ties. Uniforms can be expensive. ___ (jedoch), they save time in the morning. ___ (außerdem), nobody is judged by their clothes. ___ (deshalb), many parents support them.",
+    "blanks": [
+     [
+      "For example",
+      "For instance"
+     ],
+     [
+      "However",
+      "Nevertheless",
+      "Nonetheless"
+     ],
+     [
+      "Moreover",
+      "Furthermore",
+      "In addition"
+     ],
+     [
+      "Therefore",
+      "Consequently",
+      "As a result",
+      "Thus"
+     ]
+    ]
+   },
+   {
+    "title": "Libraries",
+    "text": "Some people say libraries are old-fashioned. ___ (jedoch), they are still busy places. ___ (zum Beispiel), students go there to study. Libraries also offer free internet. ___ (infolgedessen), people without a computer can use it. ___ (kurz gesagt), we still need them.",
+    "blanks": [
+     [
+      "However",
+      "Nevertheless",
+      "Nonetheless"
+     ],
+     [
+      "For instance",
+      "For example"
+     ],
+     [
+      "As a result",
+      "Consequently",
+      "Therefore",
+      "Thus"
+     ],
+     [
+      "In short",
+      "In brief",
+      "In a nutshell"
+     ]
+    ]
+   },
+   {
+    "title": "Cycling to School",
+    "text": "Cycling to school is cheap. ___ (außerdem), it keeps you fit. ___ (andererseits), it can be dangerous on busy roads. ___ (obwohl) helmets help, they cannot prevent accidents. ___ (deshalb), towns should build more cycle lanes.",
+    "blanks": [
+     [
+      "Moreover",
+      "Furthermore",
+      "In addition"
+     ],
+     [
+      "On the other hand"
+     ],
+     [
+      "Although",
+      "Though",
+      "Even though",
+      "While"
+     ],
+     [
+      "Therefore",
+      "Consequently",
+      "Thus"
+     ]
+    ]
+   }
+  ],
+  "mittel": [
+   {
+    "title": "Social Media",
+    "text": "Social media connect people across the world. ___ (jedoch), they can also isolate us. Teenagers often compare themselves with others. ___ (folglich), some of them feel inadequate. ___ (zugegeben), not every app has this effect. ___ (trotzdem), parents should talk to their children about it. ___ (darüber hinaus), schools ought to teach media literacy.",
+    "blanks": [
+     [
+      "However",
+      "Nevertheless",
+      "Nonetheless"
+     ],
+     [
+      "Consequently",
+      "As a result",
+      "Therefore",
+      "Thus"
+     ],
+     [
+      "Admittedly"
+     ],
+     [
+      "Nevertheless",
+      "Nonetheless",
+      "Still",
+      "Even so",
+      "However"
+     ],
+     [
+      "Furthermore",
+      "Moreover",
+      "In addition"
+     ]
+    ]
+   },
+   {
+    "title": "Tourism",
+    "text": "Tourism creates thousands of jobs, ___ (während) heavy industry is declining in many coastal towns. ___ (einerseits), visitors bring money. ___ (andererseits), they push up rents. ___ (somit) locals may be forced to move away. Venice, ___ (zum Beispiel), has lost many of its residents.",
+    "blanks": [
+     [
+      "whereas",
+      "while",
+      "whilst"
+     ],
+     [
+      "On the one hand"
+     ],
+     [
+      "On the other hand"
+     ],
+     [
+      "Thus",
+      "Hence"
+     ],
+     [
+      "for instance",
+      "for example"
+     ]
+    ]
+   },
+   {
+    "title": "Working from Home",
+    "text": "___ (obwohl) working from home saves commuting time, it is not ideal for everyone. Some employees enjoy the quiet, ___ (wohingegen) others miss their colleagues. ___ (außerdem), not everyone has a spare room. Firms should ___ (deshalb) offer a choice. ___ (abschließend), flexibility is the key.",
+    "blanks": [
+     [
+      "Although",
+      "Though",
+      "Even though"
+     ],
+     [
+      "whereas",
+      "while",
+      "whilst"
+     ],
+     [
+      "What is more",
+      "Moreover",
+      "Furthermore",
+      "In addition"
+     ],
+     [
+      "therefore",
+      "thus"
+     ],
+     [
+      "To conclude",
+      "In conclusion",
+      "To sum up"
+     ]
+    ]
+   }
+  ],
+  "schwer": [
+   {
+    "title": "A Four-Day Week",
+    "text": "Advocates claim that a four-day week raises productivity; ___ (außerdem), it is said to reduce stress. ___ (zugegeben), several trials have produced encouraging results. ___ (dennoch), these trials mostly involved office-based firms. Hospitals, ___ (im Gegensatz dazu), need staff around the clock. A general rule would ___ (folglich) be difficult to apply, ___ (wenn auch) not impossible.",
+    "blanks": [
+     [
+      "moreover",
+      "furthermore",
+      "in addition"
+     ],
+     [
+      "Admittedly"
+     ],
+     [
+      "Nevertheless",
+      "Nonetheless",
+      "However"
+     ],
+     [
+      "by contrast",
+      "in contrast"
+     ],
+     [
+      "thus",
+      "therefore",
+      "consequently"
+     ],
+     [
+      "albeit"
+     ]
+    ]
+   },
+   {
+    "title": "Space Research",
+    "text": "Critics argue that space research wastes money ___ (während) millions go hungry. This argument, ___ (jedoch), overlooks the benefits. Satellites, ___ (beispielsweise), help farmers to predict droughts. ___ (in der Tat), modern navigation would be unthinkable without them. ___ (allerdings – wörtlich: „das gesagt“), not every mission is worth its price. Governments should ___ (daher) set clear priorities.",
+    "blanks": [
+     [
+      "while",
+      "when",
+      "whilst"
+     ],
+     [
+      "however",
+      "though"
+     ],
+     [
+      "for instance",
+      "for example"
+     ],
+     [
+      "Indeed"
+     ],
+     [
+      "That said",
+      "Even so",
+      "Having said that"
+     ],
+     [
+      "hence",
+      "therefore",
+      "thus"
+     ]
+    ]
+   },
+   {
+    "title": "Voting at Sixteen",
+    "text": "Sixteen-year-olds can pay taxes in some countries; ___ (und doch) they often cannot vote. Opponents reply that teenagers lack experience. ___ (selbst wenn) this were true, many adults do not follow politics ___ (auch nicht). ___ (außerdem), political interest grows with participation. ___ (folglich), lowering the voting age could strengthen democracy, ___ (vorausgesetzt) that schools prepare pupils properly.",
+    "blanks": [
+     [
+      "yet",
+      "but",
+      "and yet"
+     ],
+     [
+      "Even if"
+     ],
+     [
+      "either"
+     ],
+     [
+      "Besides",
+      "Moreover",
+      "Furthermore"
+     ],
+     [
+      "Consequently",
+      "Therefore",
+      "Thus",
+      "Hence",
+      "As a result"
+     ],
+     [
+      "provided",
+      "providing"
+     ]
+    ]
+   }
+  ],
+  "profi": [
+   {
+    "title": "Essay: Should AI Mark Our Exams?",
+    "text": "Computers can mark thousands of papers in minutes; ___ (außerdem), they never get tired. ___ (zugegeben), human examiners are not perfectly consistent. ___ (dennoch), an essay is more than a list of features. A program may reward long words, ___ (wohingegen) a teacher notices an original idea. ___ (darüber hinaus), pupils could learn to write for the machine. Schools should ___ (daher) be cautious. ___ (dies gesagt), software might well assist teachers with routine tasks.",
+    "blanks": [
+     [
+      "moreover",
+      "furthermore",
+      "in addition",
+      "what is more",
+      "besides"
+     ],
+     [
+      "Admittedly",
+      "Granted"
+     ],
+     [
+      "Nevertheless",
+      "Nonetheless",
+      "However",
+      "Still",
+      "Even so"
+     ],
+     [
+      "whereas",
+      "while",
+      "whilst"
+     ],
+     [
+      "Furthermore",
+      "Moreover",
+      "In addition",
+      "Besides",
+      "What is more"
+     ],
+     [
+      "therefore",
+      "thus",
+      "consequently",
+      "hence"
+     ],
+     [
+      "That said",
+      "Even so",
+      "Having said that"
+     ]
+    ]
+   }
+  ]
+ },
+ "exercises": {
+  "leicht": [
+   [
+    {
+     "sentence": "The museum is free. ___, few people visit it. (jedoch)",
+     "answers": [
+      "However",
+      "Nevertheless",
+      "Nonetheless"
+     ]
+    },
+    {
+     "sentence": "Smoking is expensive. ___, it damages your health. (außerdem)",
+     "answers": [
+      "Moreover",
+      "Furthermore",
+      "In addition",
+      "What is more",
+      "Besides"
+     ]
+    },
+    {
+     "sentence": "The roads were icy. ___, the school was closed. (deshalb)",
+     "answers": [
+      "Therefore",
+      "Consequently",
+      "As a result",
+      "Thus",
+      "Hence"
+     ]
+    },
+    {
+     "sentence": "Some animals sleep all winter. ___, hedgehogs do. (zum Beispiel)",
+     "answers": [
+      "For example",
+      "For instance"
+     ]
+    },
+    {
+     "sentence": "Cats are independent, ___ dogs need a lot of attention. (während)",
+     "answers": [
+      "whereas",
+      "while",
+      "whilst"
+     ]
+    },
+    {
+     "sentence": "___ the film was long, I enjoyed it. (obwohl)",
+     "answers": [
+      "Although",
+      "Though",
+      "Even though",
+      "While"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "___ the one hand, phones are useful. ___ the other hand, they distract us.",
+     "blanks": [
+      [
+       "On"
+      ],
+      [
+       "On"
+      ]
+     ]
+    },
+    {
+     "sentence": "I wanted to call you; ___, my battery was dead. (jedoch)",
+     "answers": [
+      "however"
+     ]
+    },
+    {
+     "sentence": "She trains every day. ___, she is very fit. (infolgedessen)",
+     "answers": [
+      "As a result",
+      "Consequently",
+      "Therefore",
+      "Thus",
+      "Hence"
+     ]
+    },
+    {
+     "sentence": "The hotel was clean. ___, the staff were friendly. (außerdem)",
+     "answers": [
+      "Moreover",
+      "Furthermore",
+      "In addition",
+      "What is more",
+      "Besides"
+     ]
+    },
+    {
+     "sentence": "Many birds fly south. Penguins, ___, cannot fly at all. (jedoch)",
+     "answers": [
+      "however",
+      "though"
+     ]
+    },
+    {
+     "sentence": "In ___, homework helps pupils to practise. (abschließend)",
+     "answers": [
+      "conclusion"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "___ all, the trip was a success. (alles in allem: All …)",
+     "answers": [
+      "All in"
+     ]
+    },
+    {
+     "sentence": "To ___ up, both sides have good arguments. (zusammenfassend)",
+     "answers": [
+      "sum"
+     ]
+    },
+    {
+     "sentence": "For one thing, the plan is expensive. For ___, it takes too long.",
+     "answers": [
+      "another"
+     ]
+    },
+    {
+     "sentence": "First of ___, we should look at the facts.",
+     "answers": [
+      "all"
+     ]
+    },
+    {
+     "sentence": "The city has many parks, such ___ the one near the station.",
+     "answers": [
+      "as"
+     ]
+    },
+    {
+     "sentence": "My parents agree. My sister, on the ___ hand, is against it.",
+     "answers": [
+      "other"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "He is rich, ___ he is not happy. (doch)",
+     "answers": [
+      "yet",
+      "but"
+     ]
+    },
+    {
+     "sentence": "I missed the bus, ___ I walked. (also)",
+     "answers": [
+      "so"
+     ]
+    },
+    {
+     "sentence": "She speaks French as ___ as Spanish. (sowie)",
+     "answers": [
+      "well"
+     ]
+    },
+    {
+     "sentence": "The team played badly. ___, they won. (trotzdem)",
+     "answers": [
+      "However",
+      "Nevertheless",
+      "Nonetheless",
+      "Still",
+      "Even so",
+      "However"
+     ]
+    },
+    {
+     "sentence": "Some pupils like maths; ___ prefer art. (andere)",
+     "answers": [
+      "others"
+     ]
+    },
+    {
+     "sentence": "Not only is the flat small, but it is ___ dark. (auch)",
+     "answers": [
+      "also"
+     ]
+    }
+   ]
+  ],
+  "mittel": [
+   [
+    {
+     "sentence": "The report is short; ___, it is very detailed. (dennoch)",
+     "answers": [
+      "nevertheless",
+      "nonetheless",
+      "however"
+     ]
+    },
+    {
+     "sentence": "Fossil fuels are limited. ___, we need alternatives. (folglich)",
+     "answers": [
+      "Therefore",
+      "Consequently",
+      "As a result",
+      "Thus",
+      "Hence"
+     ]
+    },
+    {
+     "sentence": "___, the new law has some advantages. It does not, however, solve the problem. (zugegeben)",
+     "answers": [
+      "Admittedly",
+      "Granted"
+     ]
+    },
+    {
+     "sentence": "Northern Europe is cool, ___ the south is hot. (wohingegen)",
+     "answers": [
+      "whereas",
+      "while",
+      "whilst"
+     ]
+    },
+    {
+     "sentence": "The idea is bold. ___, it is surprisingly cheap. (außerdem)",
+     "answers": [
+      "Moreover",
+      "Furthermore",
+      "In addition",
+      "What is more",
+      "Besides"
+     ]
+    },
+    {
+     "sentence": "Young people, in ___, are affected by rising rents. (insbesondere)",
+     "answers": [
+      "particular"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "___ the fact that he had prepared well, he was nervous. (trotz)",
+     "answers": [
+      "Despite",
+      "In spite of",
+      "Notwithstanding"
+     ]
+    },
+    {
+     "sentence": "Sales fell sharply. ___, the company had to close two shops. (infolgedessen)",
+     "answers": [
+      "As a result",
+      "Consequently",
+      "Therefore",
+      "Thus",
+      "Hence"
+     ]
+    },
+    {
+     "sentence": "Germany exports many cars. ___ contrast, it imports most of its oil.",
+     "answers": [
+      "In",
+      "By"
+     ]
+    },
+    {
+     "sentence": "___ a matter of fact, the opposite is true.",
+     "answers": [
+      "As"
+     ]
+    },
+    {
+     "sentence": "The measure is costly. What is ___, it is unfair.",
+     "answers": [
+      "more"
+     ]
+    },
+    {
+     "sentence": "The first argument is convincing; the second, on the ___, is weak. (dagegen)",
+     "answers": [
+      "other hand"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "I enjoy city life. ___ said, I would not mind a garden. (dies gesagt)",
+     "answers": [
+      "That",
+      "Having"
+     ]
+    },
+    {
+     "sentence": "The evidence is thin. ___, we should be careful. (daher)",
+     "answers": [
+      "Therefore",
+      "Consequently",
+      "As a result",
+      "Thus",
+      "Hence"
+     ]
+    },
+    {
+     "sentence": "___ some people love reality shows, others find them dull. (während)",
+     "answers": [
+      "While",
+      "Whereas",
+      "Whilst",
+      "Although"
+     ]
+    },
+    {
+     "sentence": "The scheme saves energy and, ___, money. (folglich, ein Wort)",
+     "answers": [
+      "thus",
+      "hence",
+      "consequently",
+      "therefore"
+     ]
+    },
+    {
+     "sentence": "Many species are at risk, ___ the orang-utan. (darunter)",
+     "answers": [
+      "including"
+     ]
+    },
+    {
+     "sentence": "___ as the internet has changed shopping, it has changed dating. (genauso wie)",
+     "answers": [
+      "Just"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "The plan sounds attractive. In ___, it would hardly work. (in der Praxis)",
+     "answers": [
+      "practice"
+     ]
+    },
+    {
+     "sentence": "Pupils are tired in the morning. For this ___, lessons should start later.",
+     "answers": [
+      "reason"
+     ]
+    },
+    {
+     "sentence": "___ the whole, the advantages outweigh the drawbacks.",
+     "answers": [
+      "On"
+     ]
+    },
+    {
+     "sentence": "The problem is not money but, ___, a lack of will. (vielmehr)",
+     "answers": [
+      "rather"
+     ]
+    },
+    {
+     "sentence": "___ only does exercise improve health, it also lifts your mood.",
+     "answers": [
+      "Not"
+     ]
+    },
+    {
+     "sentence": "He did not apologise; ___, he blamed others. (stattdessen)",
+     "answers": [
+      "instead",
+      "rather"
+     ]
+    }
+   ]
+  ],
+  "schwer": [
+   [
+    {
+     "sentence": "The policy is popular; it is, ___, extremely expensive. (allerdings)",
+     "answers": [
+      "however",
+      "though",
+      "nevertheless",
+      "nonetheless"
+     ]
+    },
+    {
+     "sentence": "The results are promising, ___ preliminary. (wenn auch)",
+     "answers": [
+      "albeit",
+      "if",
+      "though"
+     ]
+    },
+    {
+     "sentence": "___ these objections, the project went ahead. (ungeachtet)",
+     "answers": [
+      "Notwithstanding",
+      "Despite"
+     ]
+    },
+    {
+     "sentence": "The tax was raised; ___, consumption fell. (infolgedessen)",
+     "answers": [
+      "consequently",
+      "as a result",
+      "therefore",
+      "thus",
+      "hence",
+      "accordingly"
+     ]
+    },
+    {
+     "sentence": "___ is often claimed that teenagers are lazy. Research, however, suggests otherwise.",
+     "answers": [
+      "It"
+     ]
+    },
+    {
+     "sentence": "Electric cars are quiet. ___ does not mean, however, that they are harmless.",
+     "answers": [
+      "This",
+      "That"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "The city banned cars from the centre, ___ improving air quality. (wodurch, ein Wort)",
+     "answers": [
+      "thereby",
+      "thus"
+     ]
+    },
+    {
+     "sentence": "Some argue that zoos protect species. ___ others point to the animals' suffering. (wieder andere: Yet …)",
+     "answers": [
+      "Yet",
+      "But"
+     ]
+    },
+    {
+     "sentence": "___ so, many questions remain open. (trotzdem)",
+     "answers": [
+      "Even"
+     ]
+    },
+    {
+     "sentence": "The argument is weak, ___ only because it ignores the facts. (schon allein)",
+     "answers": [
+      "if"
+     ]
+    },
+    {
+     "sentence": "___ long as the causes are ignored, nothing will change.",
+     "answers": [
+      "As",
+      "So"
+     ]
+    },
+    {
+     "sentence": "The former is cheap, whereas the ___ is reliable. (letzteres)",
+     "answers": [
+      "latter"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "___ regards the costs, no reliable figures exist.",
+     "answers": [
+      "As"
+     ]
+    },
+    {
+     "sentence": "With ___ to your second point, I disagree.",
+     "answers": [
+      "regard",
+      "respect"
+     ]
+    },
+    {
+     "sentence": "___ the one hand, tourism brings jobs; on the ___, it destroys habitats.",
+     "blanks": [
+      [
+       "On"
+      ],
+      [
+       "other"
+      ]
+     ]
+    },
+    {
+     "sentence": "Far from ___ (solve) the problem, the law has made it worse.",
+     "answers": [
+      "solving"
+     ]
+    },
+    {
+     "sentence": "___ is to say, the poorest pay the most. (das heißt)",
+     "answers": [
+      "That"
+     ]
+    },
+    {
+     "sentence": "The study was small; ___, its findings should be treated with caution. (daher)",
+     "answers": [
+      "hence",
+      "therefore",
+      "thus",
+      "consequently",
+      "accordingly"
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "The government promised reform. So ___, little has happened.",
+     "answers": [
+      "far"
+     ]
+    },
+    {
+     "sentence": "Renewables are growing fast. ___, coal is still widely used. (gleichzeitig)",
+     "answers": [
+      "At the same time",
+      "Meanwhile"
+     ]
+    },
+    {
+     "sentence": "Children learn languages easily. ___ the same token, they forget them quickly. (ebenso: … the same token)",
+     "answers": [
+      "By"
+     ]
+    },
+    {
+     "sentence": "Many jobs will disappear; ___, new ones will be created. (andererseits)",
+     "answers": [
+      "on the other hand",
+      "then again",
+      "however",
+      "conversely",
+      "meanwhile",
+      "nevertheless",
+      "nonetheless"
+     ]
+    },
+    {
+     "sentence": "This is true ___ only of Britain but of Europe as a whole.",
+     "answers": [
+      "not"
+     ]
+    },
+    {
+     "sentence": "___ for the critics, their fears have proved unfounded. (was … betrifft)",
+     "answers": [
+      "As"
+     ]
+    }
+   ]
+  ],
+  "profi": [
+   [
+    {
+     "sentence": "The plan is ambitious; ___, it lacks detail. ___, it could still succeed. (jedoch / trotzdem)",
+     "blanks": [
+      [
+       "however"
+      ],
+      [
+       "Nevertheless",
+       "Nonetheless",
+       "Even so",
+       "Still",
+       "However"
+      ]
+     ]
+    },
+    {
+     "sentence": "___ it is true that cars give us freedom, they ___ pollute our cities. (zwar … aber auch)",
+     "blanks": [
+      [
+       "While",
+       "Although",
+       "Whilst"
+      ],
+      [
+       "also"
+      ]
+     ]
+    },
+    {
+     "sentence": "Vaccines save lives; ___, some people remain sceptical, ___ the overwhelming evidence. (dennoch / trotz)",
+     "blanks": [
+      [
+       "yet",
+       "nevertheless",
+       "nonetheless",
+       "however"
+      ],
+      [
+       "despite",
+       "notwithstanding"
+      ]
+     ]
+    },
+    {
+     "sentence": "___ only is the system unfair, it is ___ inefficient. (nicht nur … auch)",
+     "blanks": [
+      [
+       "Not"
+      ],
+      [
+       "also"
+      ]
+     ]
+    },
+    {
+     "sentence": "The rich can afford private tutors, ___ the poor cannot; ___, inequality grows.",
+     "blanks": [
+      [
+       "whereas",
+       "while",
+       "whilst",
+       "but"
+      ],
+      [
+       "thus",
+       "hence",
+       "consequently",
+       "therefore",
+       "as a result"
+      ]
+     ]
+    },
+    {
+     "sentence": "Far ___ reducing traffic, the new road has ___ increased it. (tatsächlich)",
+     "blanks": [
+      [
+       "from"
+      ],
+      [
+       "actually",
+       "in fact",
+       "in effect"
+      ]
+     ]
+    }
+   ],
+   [
+    {
+     "sentence": "So much ___ the theory; in ___, things look different.",
+     "blanks": [
+      [
+       "for"
+      ],
+      [
+       "practice",
+       "reality",
+       "fact"
+      ]
+     ]
+    },
+    {
+     "sentence": "___ all its faults, the scheme has one great merit, ___: it is simple. (bei all / nämlich)",
+     "blanks": [
+      [
+       "For",
+       "With"
+      ],
+      [
+       "namely"
+      ]
+     ]
+    },
+    {
+     "sentence": "The data are incomplete. It would ___ be premature to draw conclusions, ___ less to change the law. (daher / geschweige denn)",
+     "blanks": [
+      [
+       "therefore",
+       "thus",
+       "hence",
+       "consequently"
+      ],
+      [
+       "much",
+       "still",
+       "even"
+      ]
+     ]
+    },
+    {
+     "sentence": "___ if the figures were correct, they would ___ prove very little. (selbst / dennoch)",
+     "blanks": [
+      [
+       "Even"
+      ],
+      [
+       "still"
+      ]
+     ]
+    },
+    {
+     "sentence": "The former ___ cheap but slow; the ___ is fast but costly.",
+     "blanks": [
+      [
+       "is"
+      ],
+      [
+       "latter"
+      ]
+     ]
+    },
+    {
+     "sentence": "Be that as it ___, the decision has been taken; ___ (folglich), we must make the best of it.",
+     "blanks": [
+      [
+       "may"
+      ],
+      [
+       "therefore",
+       "so",
+       "thus",
+       "hence",
+       "consequently"
+      ]
+     ]
+    }
+   ]
+  ]
+ },
+ "exerciseTitles": {
+  "leicht": [
+   "Die fünf Grundbeziehungen",
+   "Am Satzanfang und in der Mitte",
+   "Feste Wendungen",
+   "Kurz und häufig"
+  ],
+  "mittel": [
+   "Gehobener formulieren",
+   "Ursache und Kontrast",
+   "Einräumen und folgern",
+   "Argumente führen"
+  ],
+  "schwer": [
+   "Essay-Stil",
+   "Präzise verknüpfen",
+   "Überleitungen",
+   "Wendungen für Fortgeschrittene"
+  ],
+  "profi": [
+   "Zwei Lücken",
+   "Feinschliff"
+  ]
+ },
+ "multipleChoice": [
+  {
+   "title": "Welcher Konnektor passt?",
+   "items": [
+    {
+     "question": "The test was difficult. ___, most pupils passed.",
+     "options": [
+      "Nevertheless",
+      "Therefore",
+      "Moreover",
+      "For instance"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "Prices rose. ___, people bought less.",
+     "options": [
+      "However",
+      "Consequently",
+      "Whereas",
+      "Admittedly"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "I love winter, ___ my brother prefers summer.",
+     "options": [
+      "however",
+      "therefore",
+      "whereas",
+      "moreover"
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "The house is old. ___, the roof leaks.",
+     "options": [
+      "What is more",
+      "In contrast",
+      "Nevertheless",
+      "Although"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "___ the weather was awful, we went hiking.",
+     "options": [
+      "Despite",
+      "Although",
+      "However",
+      "Nevertheless"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "Many sports are risky. Climbing, ___, can be deadly.",
+     "options": [
+      "thus",
+      "whereas",
+      "for instance",
+      "despite"
+     ],
+     "correctIndex": 2
+    }
+   ]
+  },
+  {
+   "title": "Zeichensetzung",
+   "items": [
+    {
+     "question": "Which sentence is punctuated correctly?",
+     "options": [
+      "It was late, however, we stayed.",
+      "It was late; however, we stayed.",
+      "It was late however we stayed."
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "Which sentence is punctuated correctly?",
+     "options": [
+      "I was tired. But, I went out.",
+      "I was tired but, I went out.",
+      "I was tired, but I went out."
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "Which sentence is a comma splice?",
+     "options": [
+      "The bus was late, we walked home.",
+      "The bus was late, so we walked home.",
+      "As the bus was late, we walked home."
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "Which sentence is punctuated correctly?",
+     "options": [
+      "Sales fell, therefore the shop closed.",
+      "Sales fell therefore, the shop closed.",
+      "Sales fell. Therefore, the shop closed."
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "Which sentence is punctuated correctly?",
+     "options": [
+      "The idea, however, is not new.",
+      "The idea however, is not new.",
+      "The idea, however is not new."
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "Which sentence is punctuated correctly?",
+     "options": [
+      "Although, it rained we went out.",
+      "Although it rained, we went out.",
+      "Although it rained; we went out."
+     ],
+     "correctIndex": 1
+    }
+   ]
+  },
+  {
+   "title": "Konjunktion oder Adverb?",
+   "items": [
+    {
+     "question": "Which word can join two clauses with just a comma?",
+     "options": [
+      "however",
+      "therefore",
+      "but",
+      "moreover"
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "Which word needs a full stop or semicolon between two main clauses?",
+     "options": [
+      "and",
+      "because",
+      "whereas",
+      "consequently"
+     ],
+     "correctIndex": 3
+    },
+    {
+     "question": "___ his injury, he finished the race.",
+     "options": [
+      "Despite",
+      "Although",
+      "However",
+      "Whereas"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "She was exhausted; ___, she carried on.",
+     "options": [
+      "although",
+      "despite",
+      "nevertheless",
+      "but also"
+     ],
+     "correctIndex": 2
+    },
+    {
+     "question": "___ he is only fifteen, he runs his own website.",
+     "options": [
+      "Nevertheless",
+      "Despite",
+      "Yet",
+      "Although"
+     ],
+     "correctIndex": 3
+    },
+    {
+     "question": "The office was closed, ___ we had to come back on Monday.",
+     "options": [
+      "so",
+      "therefore",
+      "consequently",
+      "thus"
+     ],
+     "correctIndex": 0
+    }
+   ]
+  },
+  {
+   "title": "Im Essay",
+   "items": [
+    {
+     "question": "Which phrase introduces your conclusion?",
+     "options": [
+      "For instance",
+      "In addition",
+      "On the one hand",
+      "To sum up"
+     ],
+     "correctIndex": 3
+    },
+    {
+     "question": "Which phrase concedes a point to the other side?",
+     "options": [
+      "Admittedly",
+      "Consequently",
+      "Furthermore",
+      "Namely"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "Which connector sounds too informal in an essay?",
+     "options": [
+      "Moreover",
+      "Plus",
+      "Furthermore",
+      "In addition"
+     ],
+     "correctIndex": 1
+    },
+    {
+     "question": "„Thus“ bedeutet …",
+     "options": [
+      "obwohl",
+      "außerdem",
+      "jedoch",
+      "somit"
+     ],
+     "correctIndex": 3
+    },
+    {
+     "question": "„Whereas“ bedeutet …",
+     "options": [
+      "wohingegen",
+      "weshalb",
+      "sobald",
+      "trotzdem"
+     ],
+     "correctIndex": 0
+    },
+    {
+     "question": "„Albeit“ bedeutet …",
+     "options": [
+      "zumal",
+      "wenn auch",
+      "anstatt",
+      "folglich"
+     ],
+     "correctIndex": 1
+    }
+   ]
+  }
+ ],
+ "more": [
+  {
+   "format": "order",
+   "title": "Sätze bauen",
+   "subtitle": "Sätze verknüpfen",
+   "instruction": "Bring die Wörter in die richtige Reihenfolge.",
+   "items": [
+    "The new law is, however, difficult to enforce.",
+    "Admittedly, the plan has a few weak points.",
+    "My sister loves crowds whereas they make me nervous.",
+    "The evidence, therefore, does not support this claim.",
+    "Not only is it cheap but it also saves time.",
+    "Although the task seemed easy, nobody solved it.",
+    "This, in turn, leads to higher prices."
+   ]
+  },
+  {
+   "format": "spot",
+   "title": "Fehler finden",
+   "subtitle": "Falscher Konnektor",
+   "instruction": "Tippe das falsche Wort an und schreibe die Korrektur daneben.",
+   "items": [
+    {
+     "sentence": "It was cold. Despite, we went swimming.",
+     "wrong": 3,
+     "answers": [
+      "However",
+      "Nevertheless",
+      "Nonetheless",
+      "Despite this",
+      "Despite that",
+      "In spite of this",
+      "In spite of that"
+     ]
+    },
+    {
+     "sentence": "She studied hard. Therefore of this, she passed.",
+     "wrong": 3,
+     "answers": [
+      "Because",
+      "As a result"
+     ]
+    },
+    {
+     "sentence": "On the one side, cars are practical.",
+     "wrong": 3,
+     "answers": [
+      "hand"
+     ]
+    },
+    {
+     "sentence": "Despite the roads were icy, he drove fast.",
+     "wrong": 0,
+     "answers": [
+      "Although",
+      "Though",
+      "Even though",
+      "Despite the fact that",
+      "In spite of the fact that"
+     ]
+    },
+    {
+     "sentence": "In the contrary, the situation has improved.",
+     "wrong": 0,
+     "answers": [
+      "On"
+     ]
+    },
+    {
+     "sentence": "Although the weather, the match took place.",
+     "wrong": 0,
+     "answers": [
+      "Despite",
+      "In spite of"
+     ]
+    },
+    {
+     "sentence": "My sister is shy. On the other side, I am not.",
+     "wrong": 7,
+     "answers": [
+      "hand"
+     ]
+    }
+   ]
+  },
+  {
+   "format": "free",
+   "title": "Fehler korrigieren",
+   "subtitle": "Comma splice beheben",
+   "instruction": "Zwei Hauptsätze dürfen nicht nur durch ein Komma verbunden sein. Ergänze das Wort in Klammern und schreibe den ganzen Satz.",
+   "items": [
+    {
+     "task": "The bus was late, we walked home. (so)",
+     "answers": [
+      "The bus was late, so we walked home."
+     ]
+    },
+    {
+     "task": "I wanted to help, I had no time. (but)",
+     "answers": [
+      "I wanted to help, but I had no time."
+     ]
+    },
+    {
+     "task": "The film was boring, we left early. (therefore)",
+     "answers": [
+      "The film was boring; therefore, we left early.",
+      "The film was boring. Therefore, we left early.",
+      "The film was boring; we therefore left early."
+     ]
+    },
+    {
+     "task": "He is very young, he plays brilliantly. (although)",
+     "answers": [
+      "Although he is very young, he plays brilliantly.",
+      "He plays brilliantly although he is very young."
+     ]
+    },
+    {
+     "task": "My aunt lives in Wales, my uncle works in Spain. (whereas)",
+     "answers": [
+      "My aunt lives in Wales, whereas my uncle works in Spain."
+     ]
+    },
+    {
+     "task": "Water is precious, many people waste it. (yet)",
+     "answers": [
+      "Water is precious, yet many people waste it."
+     ]
+    }
+   ]
+  },
+  {
+   "format": "free",
+   "title": "Umformen",
+   "subtitle": "Von einer Form zur anderen",
+   "instruction": "Forme um, wie es vorne steht, und schreibe den ganzen Satz.",
+   "items": [
+    {
+     "task": "Despite: Although it was raining, they played",
+     "answers": [
+      "Despite the rain, they played.",
+      "They played despite the rain.",
+      "Despite the fact that it was raining, they played."
+     ]
+    },
+    {
+     "task": "Although: He is rich. However, he is unhappy",
+     "answers": [
+      "Although he is rich, he is unhappy.",
+      "He is unhappy although he is rich."
+     ]
+    },
+    {
+     "task": "Not only: The app is free and it is useful",
+     "answers": [
+      "Not only is the app free but it is also useful.",
+      "Not only is the app free, it is also useful.",
+      "The app is not only free but also useful."
+     ]
+    },
+    {
+     "task": "Because of: As there was a strike, we stayed home",
+     "answers": [
+      "Because of the strike, we stayed home.",
+      "We stayed home because of the strike.",
+      "Because of a strike, we stayed home.",
+      "We stayed home because of a strike."
+     ]
+    },
+    {
+     "task": "whereas: Tom likes tea. Jane, however, likes coffee",
+     "answers": [
+      "Tom likes tea, whereas Jane likes coffee."
+     ]
+    },
+    {
+     "task": "as a result: We missed the train because we overslept",
+     "answers": [
+      "We overslept. As a result, we missed the train.",
+      "We overslept; as a result, we missed the train."
+     ]
+    }
+   ]
+  },
+  {
+   "format": "free",
+   "title": "Übersetzen",
+   "subtitle": "Argumentieren auf Englisch",
+   "instruction": "Übersetze ins Englische.",
+   "items": [
+    {
+     "task": "Einerseits ist es billig, andererseits ist es gefährlich.",
+     "answers": [
+      "On the one hand, it is cheap, but on the other hand, it is dangerous.",
+      "On the one hand it is cheap; on the other hand it is dangerous.",
+      "On the one hand, it is cheap, on the other hand, it is dangerous."
+     ]
+    },
+    {
+     "task": "Außerdem ist das Argument nicht neu.",
+     "answers": [
+      "Moreover, the argument is not new.",
+      "Furthermore, the argument is not new.",
+      "In addition, the argument is not new.",
+      "Besides, the argument is not new.",
+      "What is more, the argument is not new."
+     ]
+    },
+    {
+     "task": "Trotzdem bin ich dagegen.",
+     "answers": [
+      "Nevertheless, I am against it.",
+      "Nonetheless, I am against it.",
+      "Still, I am against it.",
+      "I am still against it.",
+      "Even so, I am against it.",
+      "Nevertheless, I am opposed to it."
+     ]
+    },
+    {
+     "task": "Zum Beispiel könnten Schulen später beginnen.",
+     "answers": [
+      "For example, schools could start later.",
+      "For instance, schools could start later.",
+      "Schools could, for example, start later.",
+      "Schools could, for instance, start later."
+     ]
+    },
+    {
+     "task": "Zusammenfassend lässt sich sagen, dass beide Seiten recht haben.",
+     "answers": [
+      "To sum up, both sides are right.",
+      "In conclusion, both sides are right.",
+      "To conclude, both sides are right.",
+      "To sum up, it can be said that both sides are right.",
+      "In conclusion, it can be said that both sides are right."
+     ]
+    }
+   ]
+  },
+  {
+   "format": "match",
+   "title": "Satzhälften verbinden",
+   "subtitle": "Gedanken zu Ende führen",
+   "instruction": "Verbinde die Satzanfänge mit dem passenden Ende.",
+   "pairs": [
+    {
+     "left": "The museum charges no entrance fee; consequently,",
+     "right": "it attracts large crowds."
+    },
+    {
+     "left": "The museum charges no entrance fee; nevertheless,",
+     "right": "hardly anyone visits it."
+    },
+    {
+     "left": "Some pupils learn best in silence, whereas",
+     "right": "others need background music."
+    },
+    {
+     "left": "There are several drawbacks. For instance,",
+     "right": "batteries are expensive to recycle."
+    },
+    {
+     "left": "The flat is tiny. What is more,",
+     "right": "it has no balcony."
+    },
+    {
+     "left": "Admittedly, flying is fast, but",
+     "right": "it harms the climate."
+    }
+   ]
+  },
+  {
+   "format": "free",
+   "title": "Umformen",
+   "subtitle": "Zwei Sätze, ein Satz",
+   "instruction": "Verbinde die beiden Sätze mit dem Wort, das vorne steht.",
+   "items": [
+    {
+     "task": "Obwohl-Satz: The car is old. It runs perfectly",
+     "answers": [
+      "Although the car is old, it runs perfectly.",
+      "The car runs perfectly although it is old."
+     ]
+    },
+    {
+     "task": "so: The shop was shut. We went home",
+     "answers": [
+      "The shop was shut, so we went home."
+     ]
+    },
+    {
+     "task": "despite: He had a cold. He sang in the concert",
+     "answers": [
+      "Despite his cold, he sang in the concert.",
+      "He sang in the concert despite his cold.",
+      "Despite having a cold, he sang in the concert.",
+      "He sang in the concert despite having a cold."
+     ]
+    },
+    {
+     "task": "whereas: Cats sleep a lot. Horses sleep very little",
+     "answers": [
+      "Cats sleep a lot, whereas horses sleep very little."
+     ]
+    },
+    {
+     "task": "unless: We must act now. Otherwise it will be too late",
+     "answers": [
+      "Unless we act now, it will be too late.",
+      "It will be too late unless we act now."
+     ]
+    }
+   ]
+  },
+  {
+   "format": "sort",
+   "title": "Zuordnen",
+   "subtitle": "Welche Beziehung?",
+   "instruction": "Ordne jeden Konnektor seiner Funktion zu.",
+   "categories": [
+    "Gegensatz",
+    "Ergänzung",
+    "Folge",
+    "Einräumung",
+    "Beispiel"
+   ],
+   "items": [
+    {
+     "text": "however",
+     "cat": 0
+    },
+    {
+     "text": "whereas",
+     "cat": 0
+    },
+    {
+     "text": "by contrast",
+     "cat": 0
+    },
+    {
+     "text": "moreover",
+     "cat": 1
+    },
+    {
+     "text": "furthermore",
+     "cat": 1
+    },
+    {
+     "text": "what is more",
+     "cat": 1
+    },
+    {
+     "text": "thus",
+     "cat": 2
+    },
+    {
+     "text": "consequently",
+     "cat": 2
+    },
+    {
+     "text": "hence",
+     "cat": 2
+    },
+    {
+     "text": "admittedly",
+     "cat": 3
+    },
+    {
+     "text": "granted",
+     "cat": 3
+    },
+    {
+     "text": "for instance",
+     "cat": 4
+    },
+    {
+     "text": "such as",
+     "cat": 4
+    },
+    {
+     "text": "to illustrate",
+     "cat": 4
+    }
+   ]
+  },
+  {
+   "format": "sort",
+   "title": "Zuordnen",
+   "subtitle": "Wie wird verbunden?",
+   "instruction": "Konjunktion, Adverb oder Präposition? Ordne zu.",
+   "categories": [
+    "Konjunktion (mit Teilsatz)",
+    "Adverb (Punkt oder Semikolon davor)",
+    "Präposition (mit Nomen)"
+   ],
+   "items": [
+    {
+     "text": "although",
+     "cat": 0
+    },
+    {
+     "text": "whereas",
+     "cat": 0
+    },
+    {
+     "text": "because",
+     "cat": 0
+    },
+    {
+     "text": "unless",
+     "cat": 0
+    },
+    {
+     "text": "however",
+     "cat": 1
+    },
+    {
+     "text": "therefore",
+     "cat": 1
+    },
+    {
+     "text": "moreover",
+     "cat": 1
+    },
+    {
+     "text": "consequently",
+     "cat": 1
+    },
+    {
+     "text": "despite",
+     "cat": 2
+    },
+    {
+     "text": "due to",
+     "cat": 2
+    },
+    {
+     "text": "in spite of",
+     "cat": 2
+    },
+    {
+     "text": "because of",
+     "cat": 2
+    }
+   ]
+  }
+ ]
+}
