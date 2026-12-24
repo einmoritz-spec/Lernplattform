@@ -93,6 +93,17 @@
   // Datensparen oder Mobilfunk: das automatische Paket wartet, außer man schaltet es selbst ein
   const sparen = () => { const c = navigator.connection; return !!(c?.saveData || c?.type === 'cellular'); };
 
+  // Vorrang: Solange die Seite selbst etwas lädt (z. B. den Arbeitsblatt-Editor), ruht der Vorrat und gibt die Leitung frei.
+  // Laufende Abrufe werden abgebrochen und danach wiederholt.
+  let vorrang = 0, frei = null, freigeben = null, stopp = new AbortController();
+  const vorrangFuer = (arbeit) => {
+    if (!vorrang++) { frei = new Promise((ok) => { freigeben = ok; }); stopp.abort(); }
+    const ende = () => { if (!--vorrang) { stopp = new AbortController(); frei = null; freigeben(); } };
+    // spätestens nach 60 s geht es weiter, auch wenn etwas hängt
+    Promise.race([Promise.resolve(arbeit).catch(() => {}), new Promise((ok) => setTimeout(ok, 60000))]).then(ende);
+    return arbeit;
+  };
+
   async function abgleich(p, liste, gewollt) {
     const m = await leseMeta(p.id);
     const dateien = liste.filter((x) => p.passt(x.path));
@@ -101,29 +112,33 @@
     const cache = await caches.open(cacheName(p.id));
     const da = new Set(dateien.map((x) => x.path));
     for (const pf of Object.keys(m.shas)) if (!da.has(pf)) { await cache.delete(url(pf)); delete m.shas[pf]; }
-    const offen = dateien.filter((x) => !gleich(m.shas[x.path], x.sha));
+    // Programm und Schriften zuerst, dann Inhalte, Bilder zuletzt: So öffnet der Editor schon bald aus dem Speicher
+    const rang = (pf) => /\/(js|css|fonts)\//.test(pf) || pf.startsWith('gemeinsam/') ? 0 : /\/bilder\//.test(pf) ? 2 : 1;
+    const offen = dateien.filter((x) => !gleich(m.shas[x.path], x.sha)).sort((a, b) => rang(a.path) - rang(b.path));
     if (!offen.length) { await schreibeMeta(p.id, m); return; }
     lauf[p.id] = { fertig: dateien.length - offen.length, gesamt: dateien.length };
     melde();
+    const leise = p.auto && gewollt !== p.id; // läuft ungefragt nebenher: weniger auf einmal, niedriger Rang
     let i = 0, seitSpeichern = 0;
     const arbeiter = async () => {
       while (i < offen.length) {
         if (aus.has(p.id)) return; // inzwischen ausgeschaltet
-        const x = offen[i++];
+        if (frei) { await frei; continue; }
+        const x = offen[i++], halt = stopp.signal;
         try {
-          const r = await fetch(url(x.path), { cache: 'no-cache', ...(x.sha.length < 40 ? { headers: { 'x-vorrat': '1' } } : {}) }); // kurze Prüfsumme = geschützte Heftdatei
+          const r = await fetch(url(x.path), { cache: 'no-cache', signal: halt, ...(leise ? { priority: 'low' } : {}), ...(x.sha.length < 40 ? { headers: { 'x-vorrat': '1' } } : {}) }); // kurze Prüfsumme = geschützte Heftdatei
           if (r.ok) {
             const buf = await r.clone().arrayBuffer();
             await cache.put(url(x.path), r);
             m.shas[x.path] = await gitSha(buf);
           }
-        } catch { /* nächstes Mal */ }
+        } catch { if (halt.aborted) { offen.push(x); continue; } /* sonst nächstes Mal */ }
         lauf[p.id].fertig++;
         melde();
         if (++seitSpeichern >= 25) { seitSpeichern = 0; await schreibeMeta(p.id, m); }
       }
     };
-    await Promise.all(Array.from({ length: 6 }, arbeiter));
+    await Promise.all(Array.from({ length: leise ? 3 : 6 }, arbeiter));
     if (!aus.has(p.id)) await schreibeMeta(p.id, m);
     delete lauf[p.id];
     melde();
@@ -134,6 +149,7 @@
     if (laeuft) return laeuft;
     const los = async () => {
       if (!navigator.onLine) return;
+      if (frei) await frei;
       const liste = await holeBaum(erzwingen).catch(() => null);
       if (!liste) return;
       // zuerst nur die Größen eintragen, damit die Anzeige sie sofort kennt
@@ -176,7 +192,7 @@
     }
   }
 
-  window.LernplattformOffline = { status, schalte, abgleichen, beobachte: (f) => { hoerer.add(f); return () => hoerer.delete(f); } };
+  window.LernplattformOffline = { status, schalte, abgleichen, vorrangFuer, beobachte: (f) => { hoerer.add(f); return () => hoerer.delete(f); } };
 
   // beim Start: kurz warten, damit die Seite selbst zuerst lädt
   const start = () => setTimeout(() => abgleichen(false), 4000);

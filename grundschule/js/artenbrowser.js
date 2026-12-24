@@ -146,13 +146,19 @@ function init(el) {
       chips.innerHTML = h;
     }
     let liste = [];
-    function zeichneRaster() {
+    /* Handy: Das Raster scrollt nicht für sich, deshalb erst einen Teil zeigen, sonst ist die Seite Dutzende Bildschirme lang */
+    const TEIL = 24, handy = matchMedia("(max-width:700px)");
+    let grenze = TEIL;
+    handy.addEventListener("change", () => { if (el.isConnected) zeichneRaster(); });
+    function zeichneRaster(mehr) {
       liste = sichtbar();
+      if (!mehr) grenze = TEIL;
+      const bis = handy.matches && liste.length > grenze + 6 ? grenze : liste.length;
       $(".arb-zahl").textContent = wort(liste.length);
-      raster.innerHTML = liste.length ? liste.map(a => `<div class="arb-k ${Zs.akt === a ? "akt" : ""} ${Zs.wahl.has(a.id) ? "gew" : ""}" data-id="${esc(a.id)}" data-zk="art:${esc(a.id)}" data-zk-name="${esc(a.name)}" role="button" tabindex="0">
+      raster.innerHTML = liste.length ? liste.slice(0, bis).map(a => `<div class="arb-k ${Zs.akt === a ? "akt" : ""} ${Zs.wahl.has(a.id) ? "gew" : ""}" data-id="${esc(a.id)}" data-zk="art:${esc(a.id)}" data-zk-name="${esc(a.name)}" role="button" tabindex="0">
           ${bildHtml(a)}<button class="arb-haken" data-tip="Auswählen" aria-label="Auswählen">${IC.haken}</button>
           ${a.lr.length ? `<span class="arb-lr">${a.lr.map(x => `<i class="lr-${x}" data-tip="${LR[x][0]}">${IC[LR[x][1]]}</i>`).join("")}</span>` : ""}
-          <b>${frei && a.art && !/^(der|die|das)$/i.test(a.art) ? `<small>${esc(a.art)}</small> ` : ""}${esc(a.name)}</b></div>`).join("") : `<div class="arb-nix">${frei ? "Nichts gefunden." : "Keine Art gefunden."}</div>`;
+          <b>${frei && a.art && !/^(der|die|das)$/i.test(a.art) ? `<small>${esc(a.art)}</small> ` : ""}${esc(a.name)}</b></div>`).join("") + (bis < liste.length ? `<button class="arb-mehr">Weitere zeigen<small>${bis} von ${liste.length}</small></button>` : "") : `<div class="arb-nix">${frei ? "Nichts gefunden." : "Keine Art gefunden."}</div>`;
     }
     function zeichneWahl() {
       wahl.hidden = !Zs.wahl.size;
@@ -219,6 +225,8 @@ function init(el) {
       zeichneDetail();
       raster.querySelectorAll(".arb-k.akt").forEach(k => k.classList.remove("akt"));
       if (a) {
+        const i = liste.indexOf(a);
+        if (handy.matches && i >= grenze) { grenze = Math.ceil((i + 1) / TEIL) * TEIL; zeichneRaster(true); }
         const k = raster.querySelector(`.arb-k[data-id="${CSS.escape(a.id)}"]`); k?.classList.add("akt");
         if (scroll !== false) k?.scrollIntoView({ block: "nearest" });
         try { const u = new URL(location.href); const [p] = u.hash.split("?"); u.hash = p + "?art=" + encodeURIComponent(a.id); history.replaceState(history.state, "", u); } catch { }
@@ -248,6 +256,7 @@ function init(el) {
         if (ch.dataset.farbe) Zs.farbe.has(ch.dataset.farbe) ? Zs.farbe.delete(ch.dataset.farbe) : Zs.farbe.add(ch.dataset.farbe);
         alles(); return;
       }
+      if (t.closest(".arb-mehr")) { const ab = grenze; grenze += TEIL * 2; zeichneRaster(true); raster.children[ab]?.focus({ preventScroll: true }); return; }
       const k = t.closest(".arb-k");
       if (k) {
         const a = d.arten.find(x => x.id === k.dataset.id);
@@ -263,10 +272,10 @@ function init(el) {
       const bb = t.closest("[data-bild]"); if (bb) { Zs.bild = +bb.dataset.bild; zeichneDetail(); return; }
       const lu = t.closest("[data-lupe]");
       if (lu && Zs.akt && window.Portal) { const x = Zs.akt.bilder[+lu.dataset.lupe]; Portal.lupe(x.src, (Zs.akt.frei ? [x.titel || Zs.akt.name] : [Zs.akt.name, x.titel, x.foto && "Foto: " + x.foto]).filter(Boolean).join(" · ")); return; }
-      if (t.closest(".arb-blatt")) { const a = Zs.akt; Zs.wahl.has(a.id) ? Zs.wahl.delete(a.id) : Zs.wahl.add(a.id); zeichneRaster(); zeichneWahl(); zeichneDetail(); return; }
+      if (t.closest(".arb-blatt")) { const a = Zs.akt; Zs.wahl.has(a.id) ? Zs.wahl.delete(a.id) : Zs.wahl.add(a.id); zeichneRaster(true); zeichneWahl(); zeichneDetail(); return; }
       const mo = t.closest("[data-modus]"); if (mo) { Zs.modus = mo.dataset.modus; zeichneWahl(); return; }
       const pe = t.closest("[data-ps]"); if (pe) { Zs.ps = +pe.dataset.ps; zeichneWahl(); return; }
-      if (t.closest(".arb-weg")) { Zs.wahl.clear(); zeichneRaster(); zeichneWahl(); if (Zs.akt) zeichneDetail(); return; }
+      if (t.closest(".arb-weg")) { Zs.wahl.clear(); zeichneRaster(true); zeichneWahl(); if (Zs.akt) zeichneDetail(); return; }
       if (t.closest(".arb-los")) { await aufsBlatt([...Zs.wahl], Zs.modus, d, wahl, Zs.ps); return; }
     });
     el.addEventListener("keydown", e => {
