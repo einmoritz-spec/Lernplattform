@@ -16,6 +16,10 @@ export function baueEingabe(s, ein, li) {
   const e = s.eingabe;
   if (e.art === 'auswahl') {
     ein.innerHTML = `<div class="auswahl${e.optionen.some((o) => textLaenge(o.text) > 26) ? ' lang' : ''}">${e.optionen.map((o) => `<button class="option" data-opt="${o.id}">${mitFormeln(zusammen(o.text))}</button>`).join('')}</div>`;
+    // Passt eine Formel nicht in ihr Kästchen, stehen die Antworten untereinander (schmale Spalten, Handy)
+    const feld = ein.querySelector('.auswahl');
+    const breitPruefen = () => { if (feld.querySelector('.katex') && [...feld.children].some((k) => k.scrollWidth > k.clientWidth + 1)) feld.classList.add('eine-spalte'); };
+    breitPruefen(); requestAnimationFrame(breitPruefen);
     return () => null;
   }
   if (e.art === 'felder') {

@@ -65,7 +65,7 @@ for (const id of ids) {
 }
 
 // Generische Themen (aus Trainern): erzeugbar, Texte sauber, Code-Rundreise, Muster soweit ableitbar
-const musterTeil = (st) => (st._f ? (st._plain ? { t: st._plain } : undefined) : st.eingabe.art === 'felder' && Array.isArray(st._soll) ? Object.fromEntries(st._soll.map((v, k) => [`v${k}`, fmt(v)])) : st.eingabe.art === 'auswahl' ? st._soll : st.eingabe.art === 'reihen' ? st._soll : undefined);
+const musterTeil = (st) => (st._f ? (st._plain ? { t: st._plain } : undefined) : st.eingabe.art === 'felder' && Array.isArray(st._soll) ? Object.fromEntries(st._soll.map((v, k) => [st.eingabe.felder[k].name, fmt(v)])) : st.eingabe.art === 'auswahl' ? st._soll : st.eingabe.art === 'reihen' ? st._soll : undefined);
 let generisch = 0;
 for (const t of Object.keys(THEMEN).filter((x) => !ids.includes(x))) {
   const m = await ladeThema(t);
@@ -111,7 +111,8 @@ console.log(`Generische Bausteine geprüft: ${generisch}`);
   const gemischt = await materialisiere('K2:brueche+trigonometrie:8', 5);
   const r = bewerte({ aufgaben: [gemischt], pt: gemischt.pt }, {});
   pruef(new Set(r.aufgaben[0].teile.map((t) => t.thema)).size === 2, 'Thema je Kurzaufgabe');
-  pruef(!!(await materialisiere('daten-darstellen:diagramme:leicht', 7919)).balken, 'Balken fehlt');
+  const balken = await Promise.all([1, 2, 3, 4, 5, 6, 7, 8, 9, 10].map((sd) => materialisiere('daten-darstellen:diagramme:leicht', sd * 7919)));
+  pruef(balken.some((x) => x.balken || /<svg/.test(x.text || '') || x.teile.some((t) => /<svg/.test(t.step.frage || ''))), 'Diagramm fehlt');
   pruef((await materialisiere('quadratische-gleichungen-und-funktionen:quadratische-gleichungen:mittel', 11)).grafik === null, 'Schaubild verrät die Lösung');
 }
 

@@ -62,7 +62,49 @@ export function spaltenHinweis(r, soll) {
   return `Fast: Nur die Zahl ${wo} stimmt noch nicht${vz ? ' – das Vorzeichen ist falsch' : ''}. Rechne diese Spalte noch einmal.`;
 }
 
-function erzeuge(stufe, pEntartet = 0.4) {
+const kl = (v) => (v < 0 ? `(${v})` : `${v}`);
+const fz = (v) => String(v).replace('.', '{,}');
+
+// Stufenform: leicht fertig gestaffelt, schwer vertauscht und mit halben Zahlen
+function gestaffelt(stufe) {
+  const schwer = stufe === 'schwer';
+  const halb = () => wahl([-3.5, -2.5, -1.5, -0.5, 0.5, 1.5, 2.5, 3.5]);
+  for (;;) {
+    const L = schwer ? [halb(), zufall(-4, 4), halb()] : [zufall(-5, 5), zufall(-5, 5), zufall(-4, 4)];
+    const k = () => nichtNull(-3, 3);
+    const A = schwer ? [[wahl([2, 4]), k(), wahl([2, -2, 4])], [0, wahl([1, 2, 3]), wahl([2, -2, 4])], [0, 0, wahl([2, 4, 6, -2])]]
+      : [[1, k(), k()], [0, wahl([1, 1, -1]), k()], [0, 0, wahl([2, 3, -2, 4])]];
+    const Z = A.map((r) => [...r, r[0] * L[0] + r[1] * L[1] + r[2] * L[2]]);
+    if (Z.some((r) => !Number.isInteger(r[3]) || Math.abs(r[3]) > 30)) continue;
+    return { Z, L, art: 'eindeutig', folge: schwer ? wahl([[0, 2, 1], [1, 0, 2], [1, 2, 0], [2, 0, 1]]) : [0, 1, 2] };
+  }
+}
+
+function stufenformAufgabe(stufe) {
+  const { Z, L, art, folge } = gestaffelt(stufe), namen = ['I', 'II', 'III'];
+  const gezeigt = folge.map((i) => Z[i]);
+  const nr = (i) => namen[folge.indexOf(i)];
+  let fertig = false;
+  const s = {
+    id: 'loes', titel: 'Rückwärts einsetzen', frage: stufe === 'schwer' ? 'Löse das System. Suche zuerst die Gleichung mit nur einer Unbekannten.' : 'Das System hat schon Stufenform. Bestimme \\(z\\), dann \\(y\\), dann \\(x\\).',
+    eingabe: { art: 'felder', felder: V.slice().reverse().map((v) => ({ name: v, label: `${v} =`, vorschau: false })) },
+    pruefe: (w) => {
+      if (!zahlGleich(w.z, L[2])) return { ok: false, hinweis: `\\(z\\) stimmt noch nicht. Teile in Gleichung ${nr(2)} durch die Zahl vor \\(z\\).` };
+      if (!zahlGleich(w.y, L[1])) return { ok: false, hinweis: `\\(z\\) passt. \\(y\\) noch einmal aus Gleichung ${nr(1)} berechnen.` };
+      if (!zahlGleich(w.x, L[0])) return { ok: false, hinweis: `\\(y\\) und \\(z\\) passen. Jetzt in Gleichung ${nr(0)} einsetzen.` };
+      return { ok: true };
+    },
+    tipps: [`Gleichung ${nr(2)} enthält nur \\(z\\).`, `\\(z\\) in Gleichung ${nr(1)} einsetzen, das liefert \\(y\\). Zuletzt Gleichung ${nr(0)}.`],
+    loesung: `\\(z = ${fz(L[2])},\\ y = ${fz(L[1])},\\ x = ${fz(L[0])}\\)`, loesungWert: true,
+    zusammenfassung: () => `\\(\\mathbb{L} = \\{(${fz(L[0])} \\mid ${fz(L[1])} \\mid ${fz(L[2])})\\}\\)`,
+  };
+  return {
+    text: 'Löse das Gleichungssystem.', tex: systemTex(gezeigt, namen), grafik: null, werte: { Z, L, art, kombination },
+    naechster() { if (fertig) return null; fertig = true; return s; },
+  };
+}
+
+function erzeuge(stufe, pEntartet = 0.4, variante = '') {
   for (;;) {
     const L = [zufall(-4, 4), zufall(-4, 4), zufall(-3, 3)];
     const k = () => (stufe === 'leicht' ? zufall(-3, 3) : zufall(-4, 4));
@@ -71,9 +113,27 @@ function erzeuge(stufe, pEntartet = 0.4) {
       // schon fast in Stufenform: III enthält kein x
       A = [[nichtNull(-2, 2), k(), k()], [nichtNull(-3, 3), k(), k()], [0, nichtNull(-3, 3), k()]];
     } else A = [[wahl([1, 1, 2, -1]), k(), k()], [nichtNull(-4, 4), k(), k()], [nichtNull(-4, 4), k(), k()]];
+    if (variante === 'gauss-leicht') A = [[1, zufall(-3, 3), zufall(-3, 3)], [nichtNull(-3, 3), zufall(-3, 3), zufall(-3, 3)], [nichtNull(-3, 3), zufall(-3, 3), zufall(-3, 3)]];
+    if (variante === 'gauss-schwer') A = [[wahl([2, 3, -2]), k(), k()], [wahl([3, -3, 5, 4]), k(), k()], [wahl([5, -4, 3, -5]), k(), k()]];
+    if (variante === 'gauss-schwer') L.forEach((v, i) => { if (i !== 1) L[i] = wahl([-2.5, -1.5, -0.5, 0.5, 1.5, 2.5]); });
     let art = 'eindeutig';
-    if (stufe === 'schwer' && Math.random() < pEntartet) {
+    if (variante === 'loesbar-leicht') {
+      // III ist einfach die Summe oder Differenz von I und II
+      A[0][0] = 1;
+      if (Math.random() < 0.75) { const m = wahl([1, -1]); A[2] = A[0].map((v, i) => v + m * A[1][i]); art = wahl(['keine', 'unendlich']); if (!A[2][0]) continue; }
+    }
+    if (variante === 'loesbar-schwer' && Math.random() < 0.75) {
+      const l = wahl([2, -2, 3, -3]), m = wahl([2, -2, 3, -1]);
+      A[2] = A[0].map((v, i) => l * v + m * A[1][i]);
+      art = wahl(['keine', 'unendlich']);
+    }
+    if (!variante && stufe === 'schwer' && Math.random() < pEntartet) {
       // III = λ·I + μ·II (+ Störung) → keine oder unendlich viele Lösungen
+      const l = nichtNull(-2, 2), m = nichtNull(-2, 2);
+      A[2] = A[0].map((v, i) => l * v + m * A[1][i]);
+      art = Math.random() < 0.5 ? 'keine' : 'unendlich';
+    }
+    if (variante === 'loesbar-mittel' && Math.random() < pEntartet) {
       const l = nichtNull(-2, 2), m = nichtNull(-2, 2);
       A[2] = A[0].map((v, i) => l * v + m * A[1][i]);
       art = Math.random() < 0.5 ? 'keine' : 'unendlich';
@@ -84,7 +144,7 @@ function erzeuge(stufe, pEntartet = 0.4) {
     if (art === 'keine') Z[2][3] += nichtNull(-3, 3);
     // Zwischenschritte müssen gut rechenbar bleiben
     if (A[1][0] % A[0][0] && A[0][0] % A[1][0] && stufe !== 'schwer') continue;
-    if (Z.some((r) => Math.abs(r[3]) > 30)) continue;
+    if (Z.some((r) => Math.abs(r[3]) > (variante.endsWith('schwer') ? 60 : 30) || !Number.isInteger(r[3]))) continue;
     // bei 'eindeutig' darf II' nicht schon y = 0 erzwingen
     const II = Z[1].map((v, i) => Z[0][0] * v - Z[1][0] * Z[0][i]);
     const III = stufe === 'leicht' ? Z[2] : Z[2].map((v, i) => Z[0][0] * v - Z[2][0] * Z[0][i]);
@@ -99,12 +159,17 @@ export const arten = [
   { id: 'gauss', titel: 'Vollständiges Gauß-Verfahren' },
   { id: 'loesbar', titel: 'Lösbarkeit untersuchen' },
 ];
-const ARTSTUFE = { stufenform: 'leicht', gauss: 'mittel', loesbar: 'schwer' };
 
 export function neueAufgabe(stufeWahl, aart) {
   if (aart === 'mix') aart = wahl(arten).id;
-  const stufe = ARTSTUFE[aart] || stufeWahl;
-  const { Z, L, art } = erzeuge(stufe, aart === 'loesbar' ? 0.7 : 0.4);
+  const stufe = stufeWahl;
+  if (aart === 'stufenform' && stufe !== 'mittel') return stufenformAufgabe(stufe);
+  // welche Schritte: direktIII = III enthält schon kein x, mitArt = Lösbarkeit untersuchen
+  const direktIII = aart ? aart === 'stufenform' : stufe === 'leicht';
+  const mitArt = aart ? aart === 'loesbar' : stufe === 'schwer';
+  const variante = aart === 'gauss' && stufe !== 'mittel' ? `gauss-${stufe}` : aart === 'loesbar' ? `loesbar-${stufe}` : '';
+  const basis = aart === 'stufenform' ? 'leicht' : aart === 'gauss' ? 'mittel' : aart === 'loesbar' ? 'schwer' : stufe;
+  const { Z, L, art } = erzeuge(basis, aart ? 0.7 : 0.4, variante);
   const namen = ['I', 'II', 'III'];
   const ctx0 = { II: null, III: null, IV: null };
   const fertig = [];
@@ -123,7 +188,7 @@ export function neueAufgabe(stufeWahl, aart) {
         return { ok: true, wert: r };
       },
       tipps: [`Multipliziere II mit \\(${Z[0][0]}\\) und I mit \\(${Z[1][0]}\\), dann subtrahiere.`,
-        `Spalte für Spalte, z. B. vor \\(y\\): \\(${Z[0][0]} \\cdot (${Z[1][1]}) - ${Z[1][0]} \\cdot (${Z[0][1]})\\). Genauso vor \\(z\\) und auf der rechten Seite.`],
+        `Spalte für Spalte, z. B. vor \\(y\\): \\(${Z[0][0]} \\cdot (${Z[1][1]}) - ${kl(Z[1][0])} \\cdot (${Z[0][1]})\\). Genauso vor \\(z\\) und auf der rechten Seite.`],
       loesung: () => `\\(\\text{II}': ${glTex(ctx0.IIsoll)}\\)`,
       loesungWert: () => ctx0.IIsoll,
       zusammenfassung: (r) => `\\(\\text{II}': ${glTex(r)}\\)`,
@@ -140,14 +205,14 @@ export function neueAufgabe(stufeWahl, aart) {
         return { ok: true, wert: r };
       },
       tipps: [`Multipliziere III mit \\(${Z[0][0]}\\) und I mit \\(${Z[2][0]}\\), dann subtrahiere.`,
-        `Vor \\(y\\): \\(${Z[0][0]} \\cdot (${Z[2][1]}) - ${Z[2][0]} \\cdot (${Z[0][1]})\\). Genauso vor \\(z\\) und rechts.`],
+        `Vor \\(y\\): \\(${Z[0][0]} \\cdot (${Z[2][1]}) - ${kl(Z[2][0])} \\cdot (${Z[0][1]})\\). Genauso vor \\(z\\) und rechts.`],
       loesung: () => `\\(\\text{III}': ${glTex(ctx0.IIIsoll)}\\)`,
       loesungWert: () => ctx0.IIIsoll,
       zusammenfassung: (r) => `\\(\\text{III}': ${glTex(r)}\\)`,
     }),
     IV: () => ({
       id: 'IV', titel: 'y eliminieren',
-      frage: `Kombiniere ${stufe === 'leicht' ? 'II′ und III' : 'II′ und III′'} so, dass auch \\(y\\) wegfällt. Neue Gleichung III″:`,
+      frage: `Kombiniere ${direktIII ? 'II′ und III' : 'II′ und III′'} so, dass auch \\(y\\) wegfällt. Neue Gleichung III″:`,
       eingabe: zeileFeld(),
       pruefe: (w) => {
         const r = lies(w);
@@ -157,7 +222,7 @@ export function neueAufgabe(stufeWahl, aart) {
         return { ok: true, wert: r };
       },
       tipps: [`Multipliziere so, dass vor \\(y\\) die gleiche Zahl steht, dann subtrahiere.`,
-        () => ctx0.II && ctx0.III ? `Rechne \\(${ctx0.II[1]} \\cdot \\text{III}' - ${ctx0.III[1]} \\cdot \\text{II}'\\) – Spalte für Spalte, auch rechts.` : 'Vor \\(y\\) die gleiche Zahl erzeugen, dann subtrahieren.'],
+        () => ctx0.II && ctx0.III ? `Rechne \\(${ctx0.II[1]} \\cdot \\text{III}' - ${kl(ctx0.III[1])} \\cdot \\text{II}'\\) – Spalte für Spalte, auch rechts.` : 'Vor \\(y\\) die gleiche Zahl erzeugen, dann subtrahieren.'],
       loesung: () => `\\(\\text{III}'': ${glTex(ctx0.IVsoll)}\\)`,
       loesungWert: () => ctx0.IVsoll,
       zusammenfassung: (r) => `\\(\\text{III}'': ${glTex(r)}\\)`,
@@ -179,7 +244,7 @@ export function neueAufgabe(stufeWahl, aart) {
     }),
     loes: () => ({
       id: 'loes', titel: 'Rückwärts einsetzen',
-      frage: 'Bestimme \\(z\\) aus III″, setze in II′ ein und dann beides in I.',
+      frage: mitArt && art === 'unendlich' ? `Es gibt unendlich viele Lösungen. Gib die Lösung mit \\(z = ${L[2]}\\) an.` : 'Bestimme \\(z\\) aus III″, setze in II′ ein und dann beides in I.',
       eingabe: { art: 'felder', felder: V.slice().reverse().map((v) => ({ name: v, label: `${v} =`, vorschau: false })) },
       pruefe: (w) => {
         if (!zahlGleich(w.z, L[2])) return { ok: false, hinweis: ctx0.IV?.[2] ? `\\(z\\) stimmt noch nicht: Aus \\(${glTex(ctx0.IV)}\\) folgt \\(z = \\frac{${ctx0.IV[3]}}{${ctx0.IV[2]}}\\) – durch die Zahl vor \\(z\\) teilen.` : '\\(z\\) stimmt noch nicht – III″ nach \\(z\\) auflösen.' };
@@ -187,9 +252,9 @@ export function neueAufgabe(stufeWahl, aart) {
         if (!zahlGleich(w.x, L[0])) return { ok: false, hinweis: '\\(y\\) und \\(z\\) passen. Jetzt in I einsetzen.' };
         return { ok: true };
       },
-      tipps: ['Von unten nach oben: erst \\(z\\), dann \\(y\\), dann \\(x\\).', 'Probe: Setze die Lösung in alle drei Gleichungen ein.'],
-      loesung: `\\(x = ${L[0]},\\ y = ${L[1]},\\ z = ${L[2]}\\)`, loesungWert: true,
-      zusammenfassung: () => `\\(\\mathbb{L} = \\{(${L[0]} \\mid ${L[1]} \\mid ${L[2]})\\}\\)`,
+      tipps: [mitArt && art === 'unendlich' ? `Setze \\(z = ${L[2]}\\) in II′ ein und berechne \\(y\\), dann \\(x\\) aus I.` : 'Von unten nach oben: erst \\(z\\), dann \\(y\\), dann \\(x\\).', 'Probe: Setze die Lösung in alle drei Gleichungen ein.'],
+      loesung: `\\(x = ${fz(L[0])},\\ y = ${fz(L[1])},\\ z = ${fz(L[2])}\\)`, loesungWert: true,
+      zusammenfassung: () => `\\((${fz(L[0])} \\mid ${fz(L[1])} \\mid ${fz(L[2])})\\)`,
     }),
   };
 
@@ -197,9 +262,9 @@ export function neueAufgabe(stufeWahl, aart) {
   const elim = (p, q, k) => { const r = q.map((v, i) => p[k] * v - q[k] * p[i]); const g = r.reduce((a, b) => gcd(a, b), 0) || 1; const s = r.find((v) => v) < 0 ? -1 : 1; return r.map((v) => (v / g) * s || 0); };
   const gcd = (a, b) => (b ? gcd(b, a % b) : Math.abs(a));
   const reihe = (c) => {
-    const r = stufe === 'leicht' ? ['II', 'IV'] : ['II', 'III', 'IV'];
-    if (stufe === 'schwer') r.push('art');
-    if (stufe !== 'schwer' || c.antworten.art === 'eindeutig') r.push('loes');
+    const r = direktIII ? ['II', 'IV'] : ['II', 'III', 'IV'];
+    if (mitArt) r.push('art');
+    if (!mitArt || c.antworten.art === 'eindeutig' || (aart === 'loesbar' && stufe === 'schwer' && c.antworten.art === 'unendlich')) r.push('loes');
     return r;
   };
 
@@ -210,7 +275,7 @@ export function neueAufgabe(stufeWahl, aart) {
     naechster(c) {
       const a = c.antworten;
       ctx0.II = a.II || null;
-      ctx0.III = stufe === 'leicht' ? Z[2] : a.III || null;
+      ctx0.III = direktIII ? Z[2] : a.III || null;
       ctx0.IV = a.IV || null;
       ctx0.IIsoll = elim(Z[0], Z[1], 0);
       ctx0.IIIsoll = elim(Z[0], Z[2], 0);

@@ -83,6 +83,11 @@
           "id": "baumdiagramm"
         },
         {
+          "titel": "Textaufgaben",
+          "art": "trainer",
+          "id": "text-wahrscheinlichkeit"
+        },
+        {
           "titel": "Baumdiagramm-Rechner",
           "art": "werkzeug"
         }
@@ -94,6 +99,11 @@
       "titel": "Häufigkeitsverteilungen",
       "inhalte": "Histogramm, Boxplot, Lage- und Streumaße, Standardabweichung",
       "module": [
+        {
+          "titel": "Klassen und Histogramm",
+          "art": "trainer",
+          "id": "histogramm"
+        },
         {
           "titel": "Streuung und Standardabweichung",
           "art": "trainer",
@@ -201,6 +211,11 @@
           "titel": "Normalverteilung",
           "art": "trainer",
           "id": "normalverteilung"
+        },
+        {
+          "titel": "Textaufgaben",
+          "art": "trainer",
+          "id": "text-normalverteilung"
         },
         {
           "titel": "Hypothesentest",

@@ -24,8 +24,8 @@ function steigungsBild(m, n, x1, schritt) {
   };
 }
 
-const mSchritt = (m, tipp) => ({
-  id: 'm', titel: 'Steigung',
+const mSchritt = (m, tipp, weg = '') => ({
+  id: 'm', titel: 'Steigung', _soll: [m.wert],
   frage: 'Wie groß ist die Steigung \\(m\\)?',
   eingabe: { art: 'felder', felder: [{ name: 'm', label: 'm =', vorschau: false }] },
   pruefe: (w) => {
@@ -36,18 +36,18 @@ const mSchritt = (m, tipp) => ({
     return { ok: false, hinweis: tipp };
   },
   tipps: ['\\(m = \\frac{\\Delta y}{\\Delta x}\\): Wie viele Kästchen hoch/runter pro Kästchen nach rechts?', tipp],
-  loesung: `\\(m = ${T(m)}\\)`, loesungWert: true, zusammenfassung: () => `\\(m = ${T(m)}\\)`,
+  loesung: `\\(m = ${weg}${T(m)}\\)`, loesungWert: true, zusammenfassung: () => `\\(m = ${T(m)}\\)`,
 });
-const nSchritt = (n, tipp) => ({
-  id: 'n', titel: 'y-Achsenabschnitt',
+const nSchritt = (n, tipp, weg = '') => ({
+  id: 'n', titel: 'y-Achsenabschnitt', _soll: [n.wert],
   frage: 'Wo schneidet die Gerade die y-Achse?',
   eingabe: { art: 'felder', felder: [{ name: 'n', label: 'n =', vorschau: false }] },
   pruefe: (w) => (zg(w.n, n) ? { ok: true } : { ok: false, hinweis: tipp }),
   tipps: [tipp],
-  loesung: `\\(n = ${T(n)}\\)`, loesungWert: true, zusammenfassung: () => `\\(n = ${T(n)}\\)`,
+  loesung: `\\(${weg ? `${weg} \\Rightarrow ` : ''}n = ${T(n)}\\)`, loesungWert: true, zusammenfassung: () => `\\(n = ${T(n)}\\)`,
 });
 const fSchritt = (m, n) => ({
-  id: 'f', titel: 'Funktionsgleichung',
+  id: 'f', titel: 'Funktionsgleichung', _antwort: { f: gText(m, n) },
   frage: 'Gib die Funktionsgleichung an.',
   eingabe: { art: 'felder', felder: [{ name: 'f', label: 'f(x) =', breit: true }] },
   pruefe: (w) => (termGleich(w.f, gText(m, n)) ? { ok: true } : { ok: false, hinweis: '\\(f(x) = m \\cdot x + n\\)' }),
@@ -105,7 +105,8 @@ export function geradenAufgabe(stufe) {
     text = 'Bestimme die Gleichung der Geraden mit der Steigung \\(m\\) durch den Punkt \\(P\\).';
     tex = [`m = ${T(m)}`, pT(x1, y1)];
     punkte = [{ x: x1, y: y1.wert, farbe: FARBEN[5], label: 'P' }];
-    S = { n: () => nSchritt(n, `\\(${T(y1)} = ${T(m)} \\cdot ${x1 < 0 ? `(${x1})` : x1} + n\\) nach \\(n\\) umstellen.`), f: () => fSchritt(m, n) };
+    const einsetzen = `${T(y1)} = ${T(m)} \\cdot ${x1 < 0 ? `(${x1})` : x1} + n`;
+    S = { n: () => nSchritt(n, `\\(${einsetzen}\\) nach \\(n\\) umstellen.`, einsetzen), f: () => fSchritt(m, n) };
     S.n = ((alt) => () => ({ ...alt(), frage: 'Setze den Punkt in \\(y = mx + n\\) ein und bestimme \\(n\\).' }))(S.n);
     reihe = ['n', 'f'];
   } else if (stufe === 'mittel') {
@@ -116,8 +117,8 @@ export function geradenAufgabe(stufe) {
     tex = [pT(x1, y1), pT(x2, y2, 'Q')];
     punkte = [{ x: x1, y: y1, farbe: FARBEN[5], label: 'P' }, { x: x2, y: y2, farbe: FARBEN[5], label: 'Q' }];
     S = {
-      m: () => ({ ...mSchritt(m, `\\(m = \\frac{${y2} - ${y1 < 0 ? `(${y1})` : y1}}{${x2} - ${x1 < 0 ? `(${x1})` : x1}}\\)`), frage: 'Berechne die Steigung aus den beiden Punkten.' }),
-      n: () => ({ ...nSchritt(n, `Setze \\(P\\) ein: \\(${y1} = ${T(m)} \\cdot ${x1 < 0 ? `(${x1})` : x1} + n\\)`), frage: 'Setze einen Punkt ein und bestimme \\(n\\).' }),
+      m: () => ({ ...mSchritt(m, `\\(m = \\frac{${y2} - ${y1 < 0 ? `(${y1})` : y1}}{${x2} - ${x1 < 0 ? `(${x1})` : x1}}\\)`), frage: 'Berechne die Steigung aus den beiden Punkten.', loesung: `\\(m = \\frac{${y2} - ${y1 < 0 ? `(${y1})` : y1}}{${x2} - ${x1 < 0 ? `(${x1})` : x1}} = ${T(m)}\\)` }),
+      n: () => ({ ...nSchritt(n, `Setze \\(P\\) ein: \\(${y1} = ${T(m)} \\cdot ${x1 < 0 ? `(${x1})` : x1} + n\\)`, `${y1} = ${T(m)} \\cdot ${x1 < 0 ? `(${x1})` : x1} + n`), frage: 'Setze einen Punkt ein und bestimme \\(n\\).' }),
       f: () => fSchritt(m, n),
     };
     reihe = ['m', 'n', 'f'];
@@ -143,7 +144,7 @@ export function geradenAufgabe(stufe) {
           return { ok: false, hinweis: senkrecht ? '\\(m_g \\cdot m_h = -1\\)' : 'Parallel: gleiche Steigung.' };
         },
       }),
-      n: () => ({ ...nSchritt(n, `\\(${T(y1)} = ${T(m)} \\cdot ${x1 < 0 ? `(${x1})` : x1} + n\\)`), frage: 'Setze \\(P\\) ein und bestimme \\(n\\).' }),
+      n: () => ({ ...nSchritt(n, `\\(${T(y1)} = ${T(m)} \\cdot ${x1 < 0 ? `(${x1})` : x1} + n\\)`, `${T(y1)} = ${T(m)} \\cdot ${x1 < 0 ? `(${x1})` : x1} + n`), frage: 'Setze \\(P\\) ein und bestimme \\(n\\).' }),
       f: () => ({ ...fSchritt(m, n), loesung: `\\(${gTex(m, n, 'h')}\\)`, zusammenfassung: () => `\\(${gTex(m, n, 'h')}\\)`, eingabe: { art: 'felder', felder: [{ name: 'f', label: 'h(x) =', breit: true }] } }),
     };
     reihe = ['m', 'n', 'f'];
@@ -172,7 +173,7 @@ export function schnittAufgabe(stufe) {
   }
   const S = {
     art: () => ({
-      id: 'art', titel: 'Gibt es einen Schnittpunkt?',
+      id: 'art', titel: 'Gibt es einen Schnittpunkt?', _soll: parallel ? 'nein' : 'ja',
       frage: 'Vergleiche die Steigungen.',
       eingabe: { art: 'auswahl', optionen: [{ id: 'ja', text: 'ja, genau einen' }, { id: 'nein', text: 'nein, die Geraden sind parallel' }] },
       pruefe: (w) => (w === (parallel ? 'nein' : 'ja') ? { ok: true, wert: w } : { ok: false, hinweis: parallel ? 'Gleiche Steigung, verschiedener y-Achsenabschnitt – parallel.' : 'Verschiedene Steigungen – die Geraden schneiden sich.' }),
@@ -181,20 +182,20 @@ export function schnittAufgabe(stufe) {
       zusammenfassung: (w) => (w === 'nein' ? 'parallel – kein Schnittpunkt' : 'verschiedene Steigungen'),
     }),
     x: () => ({
-      id: 'x', titel: 'Gleichsetzen',
+      id: 'x', titel: 'Gleichsetzen', _soll: [xs.wert],
       frage: 'Setze \\(f(x) = g(x)\\) und löse nach \\(x\\).',
       eingabe: { art: 'felder', felder: [{ name: 'x', label: 'x =', vorschau: false }] },
       pruefe: (w) => (zg(w.x, xs) ? { ok: true } : { ok: false, hinweis: `\\(${gTex(m1, n1).replace('f(x) = ', '')} = ${gTex(m2, n2).replace('f(x) = ', '')}\\) – \\(x\\)-Terme auf eine Seite.` }),
-      tipps: ['Beide Terme gleichsetzen.', `\\(${T(m1.sub(m2))}x = ${T(n2.sub(n1))}\\)`],
-      loesung: `\\(x = ${T(xs)}\\)`, loesungWert: true, zusammenfassung: () => `\\(x = ${T(xs)}\\)`,
+      tipps: ['Beide Terme gleichsetzen.', `\\(${gTex(m1.sub(m2), B(0)).replace('f(x) = ', '')} = ${T(n2.sub(n1))}\\)`],
+      loesung: `\\(${gTex(m1, n1).replace('f(x) = ', '')} = ${gTex(m2, n2).replace('f(x) = ', '')} \\Rightarrow x = ${T(xs)}\\)`, loesungWert: true, zusammenfassung: () => `\\(x = ${T(xs)}\\)`,
     }),
     y: () => ({
-      id: 'y', titel: 'y-Koordinate',
+      id: 'y', titel: 'y-Koordinate', _soll: [ys.wert],
       frage: 'Setze \\(x\\) in eine der beiden Gleichungen ein.',
       eingabe: { art: 'felder', felder: [{ name: 'y', label: 'y =', vorschau: false }] },
       pruefe: (w) => (zg(w.y, ys) ? { ok: true } : { ok: false, hinweis: `\\(f(${T(xs)})\\) ausrechnen.` }),
-      tipps: [`\\(f(${T(xs)}) = ${T(m1)} \\cdot ${xs.wert < 0 ? `(${T(xs)})` : T(xs)} + ${T(n1)}\\)`],
-      loesung: `\\(${pT(xs, ys, 'S')}\\)`, loesungWert: true, zusammenfassung: () => `\\(${pT(xs, ys, 'S')}\\)`,
+      tipps: [`\\(f(${T(xs)}) = ${T(m1)} \\cdot ${xs.wert < 0 ? `(${T(xs)})` : T(xs)}${n1.null ? '' : ` ${n1.wert < 0 ? '-' : '+'} ${T(n1.abs())}`}\\)`],
+      loesung: `\\(y = f(${T(xs)}) = ${T(ys)}\\), also \\(${pT(xs, ys, 'S')}\\)`, loesungWert: true, zusammenfassung: () => `\\(${pT(xs, ys, 'S')}\\)`,
     }),
   };
   const reihe = (c) => (stufe === 'schwer' ? (c.antworten.art === 'nein' ? ['art'] : c.antworten.art ? ['art', 'x', 'y'] : ['art']) : ['x', 'y']);

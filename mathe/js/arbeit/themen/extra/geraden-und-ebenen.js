@@ -7,9 +7,10 @@ export const bausteine = bauePaket('geraden-und-ebenen', {
     { text: 'Der Normalenvektor einer Ebene steht senkrecht auf der Ebene.', wahr: true },
     { text: 'Eine Gerade und eine Ebene können keinen, genau einen oder unendlich viele gemeinsame Punkte haben.', wahr: true },
     { text: 'Zwei Ebenen im Raum schneiden sich immer in einer Geraden.', wahr: false, grund: 'Sie können auch parallel sein.' },
-    { text: 'Ist das Skalarprodukt zweier Vektoren 0, stehen sie senkrecht aufeinander.', wahr: true },
+    { text: 'Ist das Skalarprodukt zweier Vektoren (beide nicht der Nullvektor) 0, stehen sie senkrecht aufeinander.', wahr: true },
   ],
-  fehlerSpez: () => { const a = zufall(1, 4), b = zufall(1, 4), c = zufall(1, 4), d = zufall(1, 4);
+  fehlerSpez: () => { let a, b, c, d; // Summe und Produkt der Teilprodukte müssen sich unterscheiden
+    do { a = zufall(1, 4); b = zufall(1, 4); c = zufall(1, 4); d = zufall(1, 4); } while (a * c + b * d === a * c * b * d);
     const p = a * c + b * d;
     return { text: `Gesucht ist das Skalarprodukt von \\(\\vec{u} = (${a} \\mid ${b})\\) und \\(\\vec{v} = (${c} \\mid ${d})\\).`, zeilen: [`\\vec{u} \\cdot \\vec{v} = ${a} \\cdot ${c} + ${b} \\cdot ${d}`, `= ${a * c} \\cdot ${b * d} = ${a * c * b * d}`], fz: 1, erkl: 'Die Teilprodukte werden addiert, nicht multipliziert.', frage2: 'Wie groß ist das Skalarprodukt richtig?', soll: p, loes2: `\\(${a * c} + ${b * d} = ${p}\\)` }; },
   begr: () => ({ text: 'Zwei Geraden im Raum haben keinen gemeinsamen Punkt und nicht parallele Richtungsvektoren.', frage: 'Wie liegen sie zueinander?', optionen: ['Sie sind windschief.', 'Sie sind parallel.', 'Sie sind identisch.', 'Sie schneiden sich.'], loesung: 'Nicht parallel und ohne Schnittpunkt: windschief.' }),

@@ -33,86 +33,162 @@ const zeileTex = (z) => {
 };
 const zeileText = (z) => z.map((c, i) => `${c}*${VARS[i]}`).join('+');
 
-function dreiPunkte() {
+const gerade = (m, n) => new Polynom([n, m]).tex();
+const artName = (p, x) => (p.ableitung().ableitung().wert(x) < 0 ? 'Hochpunkt' : 'Tiefpunkt');
+
+function dreiPunkte(stufe) {
   for (;;) {
-    const a = wahl([-2, -1, -0.5, 0.5, 1, 2]), b = zufall(-4, 4), c = zufall(-5, 5);
+    const a = wahl(stufe === 'leicht' ? [-1, 1] : [-2, -1, -0.5, 0.5, 1, 2]), b = zufall(-4, 4), c = zufall(-5, 5);
     const p = new Polynom([c, b, a]);
-    const xs = mischen([-3, -2, -1, 0, 1, 2, 3]).slice(0, 3).sort((u, v) => u - v);
+    // leicht: ein Punkt liegt auf der y-Achse (c sofort ablesbar)
+    const xs = (stufe === 'leicht' ? [0, ...mischen([-2, -1, 1, 2]).slice(0, 2)] : mischen([-3, -2, -1, 0, 1, 2, 3]).slice(0, stufe === 'schwer' ? 2 : 3)).sort((u, v) => u - v);
     const ys = xs.map((x) => p.wert(x));
     if (ys.some((y) => Math.abs(y) > 12 || !Number.isInteger(y))) continue;
     const N = ['A', 'B', 'C'];
+    const punkt = (i) => `\\(${N[i]}\\left(${xs[i]} \\mid ${ys[i]}\\right)\\)`;
+    const bed = xs.map((x, i) => ({ k: 0, x, w: ys[i], satz: `\\(${N[i]}\\) liegt auf dem Graphen` }));
+    const punkte = xs.map((x, i) => ({ x, y: ys[i], label: N[i] }));
+    if (stufe === 'schwer') {
+      const i = wahl([0, 1]), m = p.ableitung().wert(xs[i]);
+      if (!Number.isInteger(m) || Math.abs(m) > 12) continue;
+      bed.push({ k: 1, x: xs[i], w: m, satz: `Im Punkt \\(${N[i]}\\) ist die Steigung \\(${m}\\)` });
+      return { g: 2, p, text: `Der Graph einer quadratischen Funktion geht durch ${punkt(0)} und ${punkt(1)}. Im Punkt \\(${N[i]}\\) hat er die Steigung \\(${m}\\).`, bed, punkte };
+    }
+    return { g: 2, p, text: `Der Graph einer quadratischen Funktion geht durch die Punkte ${punkt(0)}, ${punkt(1)} und ${punkt(2)}.`, bed, punkte };
+  }
+}
+
+function scheitel(stufe) {
+  for (;;) {
+    const a = wahl([-2, -1, 1, 2]), xs = zufall(-3, 3), ys = zufall(-4, 4);
+    const p = new Polynom([a * xs * xs + ys, -2 * a * xs, a]);
+    const xp = stufe === 'leicht' ? 0 : wahl([-3, -2, -1, 0, 1, 2, 3].filter((x) => x !== xs));
+    if (xp === xs) continue;
+    const yp = p.wert(xp);
+    if (Math.abs(yp) > 12) continue;
+    if (stufe === 'schwer') {
+      const m = p.ableitung().wert(xp);
+      if (Math.abs(m) > 12) continue;
+      return {
+        g: 2, p,
+        text: `Eine Parabel hat ihren Scheitelpunkt an der Stelle \\(x = ${xs}\\). Sie geht durch \\(P\\left(${xp} \\mid ${yp}\\right)\\) und hat dort die Steigung \\(${m}\\).`,
+        bed: mischen([
+          { k: 1, x: xs, w: 0, satz: 'Im Scheitelpunkt ist die Steigung 0' },
+          { k: 0, x: xp, w: yp, satz: '\\(P\\) liegt auf dem Graphen' },
+          { k: 1, x: xp, w: m, satz: `Steigung in \\(P\\) ist \\(${m}\\)` },
+        ]),
+        punkte: [{ x: xp, y: yp, label: 'P' }],
+      };
+    }
     return {
       g: 2, p,
-      text: `Der Graph einer quadratischen Funktion geht durch die Punkte ${xs.map((x, i) => `\\(${N[i]}\\left(${x} \\mid ${ys[i]}\\right)\\)`).join(', ').replace(/, ([^,]*)$/, ' und $1')}.`,
-      bed: xs.map((x, i) => ({ k: 0, x, w: ys[i], satz: `\\(${N[i]}\\) liegt auf dem Graphen` })),
-      punkte: xs.map((x, i) => ({ x, y: ys[i], label: N[i] })),
+      text: stufe === 'leicht'
+        ? `Der Graph einer quadratischen Funktion hat den Scheitelpunkt \\(S\\left(${xs} \\mid ${ys}\\right)\\) und schneidet die y-Achse bei \\(y = ${yp}\\).`
+        : `Der Graph einer quadratischen Funktion hat den Scheitelpunkt \\(S\\left(${xs} \\mid ${ys}\\right)\\) und geht durch \\(P\\left(${xp} \\mid ${yp}\\right)\\).`,
+      bed: [
+        { k: 0, x: xs, w: ys, satz: '\\(S\\) liegt auf dem Graphen' },
+        { k: 1, x: xs, w: 0, satz: 'Im Scheitelpunkt ist die Steigung 0' },
+        { k: 0, x: xp, w: yp, satz: stufe === 'leicht' ? 'Schnitt mit der y-Achse' : '\\(P\\) liegt auf dem Graphen' },
+      ],
+      punkte: [{ x: xs, y: ys, label: 'S' }, { x: xp, y: yp, label: stufe === 'leicht' ? '' : 'P' }],
     };
   }
 }
 
-function erzeuge(stufe, art) {
-  if (art === 'dreipunkte') return dreiPunkte();
-  if (stufe === 'leicht') {
-    // Parabel mit Scheitelpunkt und weiterem Punkt
-    for (;;) {
-      const a = wahl([-2, -1, 1, 2]), xs = zufall(-3, 3), ys = zufall(-4, 4);
-      const p = new Polynom([a * xs * xs + ys, -2 * a * xs, a]);
-      const xp = wahl([-3, -2, -1, 0, 1, 2, 3].filter((x) => x !== xs));
-      const yp = p.wert(xp);
-      if (Math.abs(yp) > 12) continue;
+function extrem(stufe) {
+  for (;;) {
+    if (stufe === 'leicht') {
+      const a = wahl([-1, -0.5, 0.5, 1]), xw = wahl([-2, -1, 1, 2]);
+      const p = new Polynom([0, 0, -3 * a * xw, a]);
+      const yw = p.wert(xw);
+      if (!Number.isInteger(yw) || Math.abs(yw) > 16) continue;
       return {
-        g: 2, p,
-        text: `Der Graph einer quadratischen Funktion hat den Scheitelpunkt \\(S\\left(${xs} \\mid ${ys}\\right)\\) und geht durch \\(P\\left(${xp} \\mid ${yp}\\right)\\).`,
+        g: 3, p,
+        text: `Der Graph einer ganzrationalen Funktion 3. Grades hat im Ursprung einen ${artName(p, 0)} und den Wendepunkt \\(W\\left(${xw} \\mid ${yw}\\right)\\).`,
         bed: [
-          { k: 0, x: xs, w: ys, satz: `\\(S\\) liegt auf dem Graphen` },
-          { k: 1, x: xs, w: 0, satz: `Im Scheitelpunkt ist die Steigung 0` },
-          { k: 0, x: xp, w: yp, satz: `\\(P\\) liegt auf dem Graphen` },
+          { k: 0, x: 0, w: 0, satz: 'Der Ursprung liegt auf dem Graphen' },
+          { k: 1, x: 0, w: 0, satz: 'Im Ursprung ist die Steigung 0' },
+          { k: 2, x: xw, w: 0, satz: '\\(W\\) ist Wendepunkt' },
+          { k: 0, x: xw, w: yw, satz: '\\(W\\) liegt auf dem Graphen' },
         ],
-        punkte: [{ x: xs, y: ys, label: 'S' }, { x: xp, y: yp, label: 'P' }],
+        punkte: [{ x: 0, y: 0, label: 'O' }, { x: xw, y: yw, label: 'W' }],
       };
     }
-  }
-  for (;;) {
-    // kubisch mit ganzzahliger Wende- und Extremstelle
     const a = wahl([-1, 1]), xw = zufall(-2, 2);
     const b = -3 * a * xw;
     const xe = wahl([-3, -2, -1, 0, 1, 2, 3].filter((x) => x !== xw && !(stufe === 'mittel' && x === 0)));
+    // bei 2·xe = 3·xw wäre f(xe) = f(0): dann legen y-Achsenabschnitt und E die Funktion nicht fest
+    if (stufe === 'mittel' && 2 * xe === 3 * xw) continue;
     const c = -(3 * a * xe * xe + 2 * b * xe);
     const d = zufall(-4, 4);
     const p = new Polynom([d, c, b, a]);
     const ye = p.wert(xe), yw = p.wert(xw);
     if (Math.abs(ye) > 14 || Math.abs(yw) > 14) continue;
-    const art = p.ableitung().ableitung().wert(xe) < 0 ? 'Hochpunkt' : 'Tiefpunkt';
+    const E = [
+      { k: 0, x: xe, w: ye, satz: '\\(E\\) liegt auf dem Graphen' },
+      { k: 1, x: xe, w: 0, satz: 'In \\(E\\) ist die Steigung 0' },
+    ];
     if (stufe === 'mittel') {
       return {
         g: 3, p,
-        text: `Der Graph einer ganzrationalen Funktion 3. Grades hat den ${art} \\(E\\left(${xe} \\mid ${ye}\\right)\\), eine Wendestelle bei \\(x = ${xw}\\) und schneidet die y-Achse bei \\(y = ${d}\\).`,
-        bed: [
-          { k: 0, x: 0, w: d, satz: 'Schnitt mit der y-Achse' },
-          { k: 0, x: xe, w: ye, satz: '\\(E\\) liegt auf dem Graphen' },
-          { k: 1, x: xe, w: 0, satz: 'In \\(E\\) ist die Steigung 0' },
-          { k: 2, x: xw, w: 0, satz: 'An der Wendestelle ist \\(f\'\'(x) = 0\\)' },
-        ],
+        text: `Der Graph einer ganzrationalen Funktion 3. Grades hat den ${artName(p, xe)} \\(E\\left(${xe} \\mid ${ye}\\right)\\), eine Wendestelle bei \\(x = ${xw}\\) und schneidet die y-Achse bei \\(y = ${d}\\).`,
+        bed: [{ k: 0, x: 0, w: d, satz: 'Schnitt mit der y-Achse' }, ...E, { k: 2, x: xw, w: 0, satz: 'An der Wendestelle ist \\(f\'\'(x) = 0\\)' }],
         punkte: [{ x: xe, y: ye, label: 'E' }, { x: 0, y: d }],
       };
     }
-    // schwer: Wendepunkt mit Tangentensteigung, Punkt, Extremstelle
-    const mw = p.ableitung().wert(xw);
-    const xp = wahl([-3, -2, -1, 1, 2, 3].filter((x) => x !== xw && x !== xe));
+    return {
+      g: 3, p,
+      text: `Der Graph einer ganzrationalen Funktion 3. Grades hat den ${artName(p, xe)} \\(E\\left(${xe} \\mid ${ye}\\right)\\) und den Wendepunkt \\(W\\left(${xw} \\mid ${yw}\\right)\\).`,
+      bed: mischen([...E, { k: 0, x: xw, w: yw, satz: '\\(W\\) liegt auf dem Graphen' }, { k: 2, x: xw, w: 0, satz: '\\(W\\) ist Wendepunkt' }]),
+      punkte: [{ x: xe, y: ye, label: 'E' }, { x: xw, y: yw, label: 'W' }],
+    };
+  }
+}
+
+function wende(stufe) {
+  for (;;) {
+    const a = wahl(stufe === 'leicht' ? [-2, -1, 1, 2] : [-1, 1]), xw = stufe === 'leicht' ? 0 : zufall(-2, 2);
+    const mw = wahl([-4, -3, -2, -1, 1, 2, 3, 4]), yw = zufall(-4, 4);
+    // f(x) = a(x − xw)³ + mw(x − xw) + yw
+    const p = new Polynom([yw - a * xw ** 3 - mw * xw, 3 * a * xw * xw + mw, -3 * a * xw, a]);
+    const xp = wahl([-3, -2, -1, 1, 2, 3].filter((x) => x !== xw));
     const yp = p.wert(xp);
-    if (Math.abs(yp) > 14 || mw === 0) continue;
+    if (Math.abs(yp) > 14) continue;
+    const P = { k: 0, x: xp, w: yp, satz: '\\(P\\) liegt auf dem Graphen' };
+    const flach = { k: 2, x: xw, w: 0, satz: '\\(W\\) ist Wendepunkt' };
+    if (stufe === 'schwer') {
+      const n = yw - mw * xw;
+      if (xw === 0 || Math.abs(n) > 12) continue;
+      return {
+        g: 3, p,
+        text: `Eine ganzrationale Funktion 3. Grades hat einen Wendepunkt \\(W\\) an der Stelle \\(x = ${xw}\\). Die Wendetangente hat die Gleichung \\(y = ${gerade(mw, n)}\\). Außerdem geht der Graph durch \\(P\\left(${xp} \\mid ${yp}\\right)\\).`,
+        bed: mischen([
+          { k: 0, x: xw, w: yw, satz: '\\(W\\) liegt auf der Wendetangente, ihr y-Wert dort ist auch \\(f(x)\\)' },
+          { k: 1, x: xw, w: mw, satz: 'Die Tangente gibt die Steigung in \\(W\\) an' },
+          flach, P,
+        ]),
+        punkte: [{ x: xp, y: yp, label: 'P' }],
+      };
+    }
     return {
       g: 3, p,
       text: `Eine ganzrationale Funktion 3. Grades hat im Wendepunkt \\(W\\left(${xw} \\mid ${yw}\\right)\\) die Steigung \\(${mw}\\). Außerdem geht ihr Graph durch \\(P\\left(${xp} \\mid ${yp}\\right)\\).`,
       bed: mischen([
         { k: 0, x: xw, w: yw, satz: '\\(W\\) liegt auf dem Graphen' },
         { k: 1, x: xw, w: mw, satz: `Steigung in \\(W\\) ist \\(${mw}\\)` },
-        { k: 2, x: xw, w: 0, satz: '\\(W\\) ist Wendepunkt' },
-        { k: 0, x: xp, w: yp, satz: '\\(P\\) liegt auf dem Graphen' },
+        flach, P,
       ]),
       punkte: [{ x: xw, y: yw, label: 'W' }, { x: xp, y: yp, label: 'P' }],
     };
   }
+}
+
+const BAUER = { dreipunkte: dreiPunkte, scheitel, extrem, wende };
+function erzeuge(stufe, art) {
+  if (art) return BAUER[art](stufe || 'mittel');
+  if (stufe === 'leicht') return scheitel(wahl(['leicht', 'mittel']));
+  if (stufe === 'schwer') return wahl([() => extrem('schwer'), () => wende('mittel'), () => wende('schwer')])();
+  return extrem('mittel');
 }
 
 const ANSAETZE = {
@@ -136,7 +212,6 @@ export const arten = [
 ];
 export function neueAufgabe(stufe, art) {
   if (art === 'mix') art = wahl(['dreipunkte', 'scheitel', 'extrem', 'wende']);
-  if (art && art !== 'dreipunkte') stufe = { scheitel: 'leicht', extrem: 'mittel', wende: 'schwer' }[art] || stufe;
   const A = erzeuge(stufe, art), { g, p } = A;
   const vars = VARS.slice(0, g + 1);
   const koef = vars.map((_, i) => p.koef(g - i));

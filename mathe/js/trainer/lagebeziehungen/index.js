@@ -8,9 +8,19 @@ export const titel = 'Lagebeziehungen';
 export const stufen = ['leicht', 'mittel', 'schwer'];
 
 const kk = (v) => (v < 0 ? `(${v})` : `${v}`);
+// "3 + 2t" bzw. "3 - 2t"
+const mitT = (a, b) => `${a} ${b < 0 ? '-' : '+'} ${Math.abs(b) === 1 ? '' : Math.abs(b)}t`;
 const BLAU = '#2563eb', ROT = '#e11d48', TUERKIS = '#0891b2', DUNKEL = '#0f172a';
 
-function geradeGerade() {
+// leicht: kleine Zahlen und Nullen in den Richtungsvektoren; schwer: größere Werte und Parameter
+const passt = (stufe, v, w, t, s) => {
+  const nullen = v.filter((x) => !x).length + w.filter((x) => !x).length;
+  if (stufe === 'leicht') return nullen >= 2 && [...v, ...w].every((x) => Math.abs(x) <= 2) && (t === undefined || (Math.abs(t) <= 2 && Math.abs(s) <= 2));
+  if (stufe === 'schwer') return nullen <= 1;
+  return nullen <= 2;
+};
+
+function geradeGerade(stufe) {
   const art = wahl(['schneiden', 'schneiden', 'windschief', 'windschief', 'parallel', 'identisch']);
   for (;;) {
     const v = zvNicht0(-3, 3);
@@ -18,7 +28,10 @@ function geradeGerade() {
     if (art === 'schneiden' || art === 'windschief') {
       w = zvNicht0(-3, 3);
       if (parallel(v, w)) continue;
-      S = zv(-3, 3); t0 = wahl([-2, -1, 1, 2]); s0 = wahl([-2, -1, 1, 2]);
+      S = zv(-3, 3);
+      const par = stufe === 'leicht' ? [1, 2, -1] : stufe === 'schwer' ? [-3, -2, 2, 3, -4, 4] : [-2, -1, 1, 2];
+      t0 = wahl(par); s0 = wahl(par);
+      if (!passt(stufe, v, w, t0, s0)) continue;
       p = R.sub(S, R.mal(v, t0)); q = R.sub(S, R.mal(w, s0));
       if (art === 'windschief') {
         q = R.add(q, zvNicht0(-2, 2));
@@ -26,21 +39,24 @@ function geradeGerade() {
         S = null;
       }
     } else {
-      w = R.mal(v, wahl([-2, -1, 2]));
+      w = R.mal(v, wahl(stufe === 'leicht' ? [-1, 2] : stufe === 'schwer' ? [-3, -2, 3] : [-2, -1, 2]));
+      if (!passt(stufe, v, v)) continue;
       p = zv(-3, 3);
       q = R.add(p, R.mal(v, wahl([-2, -1, 1, 2])));
       if (art === 'parallel') { const o = zvNicht0(-2, 2); if (parallel(o, v)) continue; q = R.add(q, o); }
     }
-    if ([...p, ...q].some((x) => Math.abs(x) > 8)) continue;
+    if ([...p, ...q].some((x) => Math.abs(x) > (stufe === 'schwer' ? 12 : 8))) continue;
     return { art, g: { p, v }, h: { p: q, v: w }, S, t0, s0 };
   }
 }
 
-function geradeEbene() {
+function geradeEbene(stufe) {
   const art = wahl(['schneiden', 'schneiden', 'schneiden', 'parallel', 'liegt']);
   for (;;) {
     const n = zvNicht0(-3, 3);
-    if (n.filter((x) => x).length < 2) continue;
+    const nn = n.filter((x) => x).length;
+    // leicht: eine Koordinate fehlt in der Ebenengleichung; schwer: alle drei kommen vor
+    if (stufe === 'leicht' ? nn !== 2 || n.some((x) => Math.abs(x) > 2) : stufe === 'schwer' ? nn !== 3 : nn < 2) continue;
     let v, p, d, S = null, t0 = null;
     if (art === 'schneiden') {
       v = zvNicht0(-3, 3);
@@ -80,7 +96,7 @@ function lageSchritt(optionen, soll, loesText, hinweise = {}, tipp2 = '') {
 
 function winkelSchritt(soll, formelTex, ebene = false) {
   return {
-    id: 'winkel', titel: 'Schnittwinkel',
+    id: 'winkel', titel: 'Schnittwinkel', _soll: [soll],
     frage: 'Berechne den Schnittwinkel (in Grad).',
     eingabe: { art: 'felder', felder: [{ name: 'w', label: '\\alpha \\approx' }] },
     pruefe: (w) => {
@@ -98,7 +114,7 @@ function winkelSchritt(soll, formelTex, ebene = false) {
 }
 
 function aufgabeGG(stufe) {
-  const A = geradeGerade(), { g, h, art } = A;
+  const A = geradeGerade(stufe), { g, h, art } = A;
   const fertig = [], gezeigt = new Set();
   const LAGEN = { schneiden: 'schneiden sich', windschief: 'windschief', parallel: 'echt parallel', identisch: 'identisch' };
   const winkel = art === 'schneiden' ? R.winkel(g.v, h.v) > 90 ? 180 - R.winkel(g.v, h.v) : R.winkel(g.v, h.v) : 0;
@@ -141,7 +157,7 @@ function aufgabeGG(stufe) {
       loesung: art === 'schneiden' ? `ja: \\(t = ${A.t0},\\ s = ${A.s0}\\)` : 'nein – die dritte Zeile ergibt einen Widerspruch', loesungWert: art === 'schneiden' ? 'ja' : 'nein',
       zusammenfassung: (w) => (w === 'ja' ? 'LGS lösbar → Schnittpunkt' : 'LGS unlösbar → windschief'),
     }),
-    ts: () => ({
+    ts: () => ({ _soll: [A.t0, A.s0],
       id: 'ts', titel: 'Parameter',
       frage: 'Gib die Lösung des Gleichungssystems an.',
       eingabe: { art: 'felder', felder: [{ name: 't', label: 't =', vorschau: false }, { name: 's', label: 's =', vorschau: false }] },
@@ -159,7 +175,7 @@ function aufgabeGG(stufe) {
       tipps: ['Additionsverfahren mit zwei Zeilen.', `Zeile 1: \\(${g.v[0]} \\cdot t - ${kk(h.v[0])} \\cdot s = ${h.p[0] - g.p[0]}\\), Zeile 2: \\(${g.v[1]} \\cdot t - ${kk(h.v[1])} \\cdot s = ${h.p[1] - g.p[1]}\\). Eliminiere eine Unbekannte.`],
       loesung: `\\(t = ${A.t0},\\ s = ${A.s0}\\)`, loesungWert: true, zusammenfassung: () => `\\(t = ${A.t0},\\ s = ${A.s0}\\)`,
     }),
-    S: () => ({
+    S: () => ({ _soll: A.S,
       id: 'S', titel: 'Schnittpunkt',
       frage: 'Setze \\(t\\) in \\(g\\) ein.',
       eingabe: punktFeld('S'),
@@ -212,14 +228,14 @@ function aufgabeGG(stufe) {
 }
 
 function aufgabeGE(stufe) {
-  const A = geradeEbene(), { g, n, d, art } = A;
+  const A = geradeEbene(stufe), { g, n, d, art } = A;
   const nv = R.skalar(n, g.v), np = R.skalar(n, g.p);
   const fertig = [], gezeigt = new Set();
   const LAGEN = { schneiden: 'schneidet die Ebene', parallel: 'ist echt parallel zur Ebene', liegt: 'liegt in der Ebene' };
   const winkel = art === 'schneiden' ? (Math.asin(Math.min(1, Math.abs(nv) / (R.betrag(n) * R.betrag(g.v)))) * 180) / Math.PI : 0;
 
   const S = {
-    nv: () => ({
+    nv: () => ({ _soll: [nv],
       id: 'nv', titel: 'Normalenvektor mal Richtungsvektor',
       frage: 'Berechne \\(\\vec{n} \\cdot \\vec{v}\\). Ist es 0, steht \\(\\vec{v}\\) senkrecht auf \\(\\vec{n}\\) – die Gerade ist dann parallel zur Ebene.',
       eingabe: { art: 'felder', felder: [{ name: 's', label: '\\vec{n} \\cdot \\vec{v} =', vorschau: false }] },
@@ -245,21 +261,21 @@ function aufgabeGE(stufe) {
       loesung: `\\(${np} ${np === d ? '=' : '\\neq'} ${d}\\) – ${art === 'liegt' ? 'ja' : 'nein'}`, loesungWert: art === 'liegt' ? 'ja' : 'nein',
       zusammenfassung: (w) => (w === 'ja' ? '\\(P \\in E\\)' : '\\(P \\notin E\\)'),
     }),
-    t: () => ({
+    t: () => ({ _soll: [A.t0],
       id: 't', titel: 'Einsetzen',
       frage: 'Setze die Gerade in die Ebenengleichung ein und löse nach \\(t\\).',
       eingabe: { art: 'felder', felder: [{ name: 't', label: 't =', vorschau: false }] },
       pruefe: (w) => {
         if (zahlGleich(w.t, A.t0)) return { ok: true };
-        if (zahlGleich(w.t, -A.t0)) return { ok: false, hinweis: `Vorzeichenfehler beim Umstellen: Aus \\(${np} + ${kk(nv)}t = ${d}\\) folgt erst \\(${kk(nv)}t = ${d} - ${kk(np)}\\), dann geteilt durch \\(${nv}\\).` };
+        if (zahlGleich(w.t, -A.t0)) return { ok: false, hinweis: `Vorzeichenfehler beim Umstellen: Aus \\(${mitT(np, nv)} = ${d}\\) folgt erst \\(${kk(nv)}t = ${d} - ${kk(np)}\\), dann geteilt durch \\(${nv}\\).` };
         if (zahlGleich(w.t, d - np)) return { ok: false, hinweis: `Noch durch den Faktor \\(${nv}\\) vor \\(t\\) teilen.` };
         merke({ art: 'zahl', a: zahlWert(w.t), b: A.t0 });
-        return { ok: false, hinweis: `Du erhältst \\(${np} + ${kk(nv)}t = ${d}\\).` };
+        return { ok: false, hinweis: `Du erhältst \\(${mitT(np, nv)} = ${d}\\).` };
       },
-      tipps: [`\\(x = ${g.p[0]} + ${g.v[0]}t\\) usw. in \\(${koordTex(n, d)}\\) einsetzen.`, `\\(${np} + ${nv}t = ${d}\\)`],
-      loesung: `\\(${np} + ${nv}t = ${d} \\Rightarrow t = ${A.t0}\\)`, loesungWert: true, zusammenfassung: () => `\\(t = ${A.t0}\\)`,
+      tipps: [`\\(x = ${mitT(g.p[0], g.v[0]).replace(/ [+-] 0?t$/, (m) => (g.v[0] ? m : ''))}\\) usw. in \\(${koordTex(n, d)}\\) einsetzen.`, `\\(${mitT(np, nv)} = ${d}\\)`],
+      loesung: `\\(${mitT(np, nv)} = ${d} \\Rightarrow t = ${A.t0}\\)`, loesungWert: true, zusammenfassung: () => `\\(t = ${A.t0}\\)`,
     }),
-    S: () => ({
+    S: () => ({ _soll: A.S,
       id: 'S', titel: 'Durchstoßpunkt',
       frage: 'Setze \\(t\\) in die Gerade ein.',
       eingabe: punktFeld('S'),

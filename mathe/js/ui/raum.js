@@ -191,7 +191,7 @@ export class Raum3D {
     c.font = `${fett ? 600 : 500} 13px Inter, system-ui, sans-serif`;
     c.textAlign = 'left'; c.textBaseline = 'middle';
     if (mitHinterlegung) { c.save(); c.fillStyle = 'rgba(255,255,255,.8)'; const w = c.measureText(t).width; c.fillRect(q.x + dx - 2, q.y + dy - 9, w + 4, 18); c.restore(); }
-    c.fillStyle = farbe; c.fillText(t, q.x + dx, q.y + dy);
+    c.fillStyle = farbe; c.fillText(String(t).replace(/_\{?(\d)\}?/g, (_, z) => '₀₁₂₃₄₅₆₇₈₉'[z]), q.x + dx, q.y + dy); // E_1 als E₁
   }
 
   _achsen() {

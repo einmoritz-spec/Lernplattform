@@ -52,12 +52,14 @@
 .schritt.geloest .schritt-nr { background: var(--gruen); }
 .schritt.aufgedeckt .schritt-nr { background: #94a3b8; }
 .schritt-titel { font-weight: 750; font-size: 15.5px; }
-.schritt-frage { margin: 8px 0 10px; color: #334155; }
+.schritt-frage { margin: 8px 0 10px; color: #334155; overflow-wrap: anywhere; hyphens: auto; }
 .schritt-ergebnis { margin: 4px 0 0 36px; color: #334155; font-size: 14.5px; }
 .schritt-ergebnis .nebenbei { display: block; color: var(--grau); font-size: 13px; }
 .schritt-eingabe { margin-bottom: 10px; }
 .felder { display: flex; flex-wrap: wrap; gap: 10px 18px; }
-.felder.kompakt { flex-wrap: nowrap; gap: 6px; }
+.felder.kompakt { flex-wrap: wrap; gap: 8px 6px; }
+/* drei Vektoren: je Vektor eine Zeile */
+.felder.kompakt:has(.feld:nth-child(9)) { display: grid; grid-template-columns: repeat(3, max-content); }
 .felder.kompakt .feld { gap: 6px; flex-wrap: nowrap; }
 .felder.kompakt .feld input { width: 62px; text-align: center; padding-left: 4px; padding-right: 4px; }
 .felder.kompakt .feld-vorschau { display: none; }
@@ -74,6 +76,9 @@
   text-align: left;
   transition: all .15s;
 }
+.auswahl.eine-spalte { grid-template-columns: 1fr; }
+.auswahl.eine-spalte .option { overflow-x: auto; }
+.option svg:not(.ic) { max-height: 240px; }
 .option:hover { border-color: #93b4f8; background: #f5f8ff; }
 .option.falsch { border-color: #fb7185; background: #fff1f2; color: #9f1239; }
 
@@ -376,7 +381,7 @@ body[data-seite="ueben"] #kopf, body[data-seite="fit"] #kopf, body[data-seite="n
 .weg-nr { display: inline-grid; place-items: center; width: 16px; height: 16px; border-radius: 50%; background: #e2e8f0; color: #64748b; font-size: 10px; font-weight: 750; }
 .weg li.aktiv { color: var(--text); font-weight: 700; }
 .weg li.aktiv .weg-nr { background: var(--farbe, var(--blau)); color: #fff; }
-.weg li.fertig { color: #94a3b8; }
+.weg li.fertig { color: #94a3b8; margin: 0; padding: 0; border: 0; background: none; border-radius: 0; animation: none; }
 .weg li.fertig .weg-nr { background: #d1fae5; color: #047857; }
 
 /* Wozu dieser Schritt? */
@@ -405,7 +410,7 @@ body[data-seite="ueben"] #kopf, body[data-seite="fit"] #kopf, body[data-seite="n
 .frei-knoepfe { padding-top: 4px; border-top: 1px solid var(--linie); padding-top: 12px; align-items: center; }
 .frei-knoepfe .sk.hervor { color: var(--blau); background: #eef4ff; }
 @media (max-width: 600px) { .frei-frage, .frei-teil .schritt-eingabe, .frei-teil .schritt-rueck { margin-left: 0; } }
-@media (max-width: 600px) { .weg ol { gap: 4px 8px; } .weg li:not(.aktiv) .weg-t { display: none; } }
+@media (max-width: 600px) { .weg ol { gap: 4px 8px; min-width: 0; } .weg li { max-width: 100%; min-width: 0; } .weg li:not(.aktiv) .weg-t { display: none; } .weg-t { overflow: hidden; text-overflow: ellipsis; } }
 
 /* Reihe ohne Antwort beim Prüfen */
 .reihe.fehlt { box-shadow: inset 0 0 0 1.5px #f59e0b; animation: reihe-fehlt .35s ease; }

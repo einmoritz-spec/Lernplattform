@@ -12,7 +12,6 @@ export const stufen = ['leicht', 'mittel', 'schwer'];
 const INF = { '+': '\\(+\\infty\\)', '-': '\\(-\\infty\\)', 0: '\\(0\\)' };
 const optionen = (extra = []) => [...['+', '-', '0'].map((id) => ({ id, text: INF[id] })), ...extra];
 const bruchTex = (z, n) => B(z, n).tex();
-const kz = (v) => (v < 0 ? `(${v})` : `${v}`);
 
 function bild(f, asym, gez, sid) {
   return {
@@ -28,40 +27,88 @@ function mitBild(a, f, asym, sid) {
 }
 
 // ganzrationale Funktion: Leitterm entscheidet
-function ganzrational() {
-  const n = zufall(2, 5), a = wahl([1, -1, 2, -2, 3, -3, B(1, 2), B(-1, 2)]);
-  const k = Array.from({ length: n + 1 }, (_, i) => (i === n ? a : i === 0 ? zufall(-6, 6) : Math.random() < 0.55 ? nichtNull(-5, 5) : 0));
-  if (k.slice(1, n).every((x) => x === 0)) k[n - 1] = nichtNull(-4, 4);
+// leicht: zwei Summanden, sortiert; mittel: mehrere Summanden; schwer: Produktform, erst ausmultiplizieren
+function ganzrational(stufe) {
+  if (stufe === 'schwer') return produktform();
+  const leicht = stufe === 'leicht';
+  const n = zufall(2, leicht ? 4 : 6), a = leicht ? wahl([1, -1, 2, -2, 3]) : wahl([2, -2, 3, -3, B(1, 2), B(-1, 2), B(-1, 4), -5]);
+  const k = Array.from({ length: n + 1 }, (_, i) => (i === n ? a : 0));
+  if (leicht) k[zufall(0, n - 1)] = nichtNull(-9, 9);
+  else {
+    k[0] = zufall(-8, 8);
+    for (let i = 1; i < n; i++) k[i] = Math.random() < 0.5 ? nichtNull(-9, 9) : 0;
+    if (k.slice(1, n).every((x) => x === 0)) k[n - 1] = nichtNull(-9, 9);
+  }
   const p = new Polynom(k), av = p.leit.wert;
   const glied = (i) => new Polynom(k.map((c, j) => (j === i ? c : 0))).tex();
   const terme = k.map((c, i) => i).filter((i) => B(0).add(k[i]).wert !== 0);
+  // mittel: Summanden ungeordnet, damit nicht einfach der erste gewählt wird
+  const reihe = leicht ? [...terme].reverse() : mischen(terme);
+  const ftex = reihe.map((i, j) => { const t = glied(i); return j === 0 ? t : t.startsWith('-') ? `- ${t.slice(1)}` : `+ ${t}`; }).join(' ');
   const plus = av > 0 ? '+' : '-', minus = (av > 0) === (n % 2 === 0) ? '+' : '-';
   const a1 = folge({
-    text: 'Untersuche das Verhalten der Funktion für \\(x \\to \\pm\\infty\\).', tex: `f(x) = ${p.tex()}`,
+    text: 'Untersuche das Verhalten der Funktion für \\(x \\to \\pm\\infty\\).', tex: `f(x) = ${ftex}`,
     schritte: [
       auswahlSchritt({ id: 'leit', titel: 'Entscheidender Summand', frage: 'Welcher Summand bestimmt das Verhalten für sehr große \\(|x|\\)?', optionen: mischen(terme.map((i) => ({ id: `t${i}`, text: `\\(${glied(i)}\\)` }))), soll: `t${n}`,
-        tipps: ['Für große \\(|x|\\) wächst die höchste Potenz am stärksten – der Summand mit dem größten Exponenten gewinnt.', `Die Exponenten von \\(x\\) in den Summanden sind ${terme.map((i) => i).join(', ')}. Nicht der größte Koeffizient entscheidet, sondern der größte Exponent.`], loesung: `\\(${glied(n)}\\) (höchste Potenz)`,
+        tipps: ['Für große \\(|x|\\) wächst die höchste Potenz am stärksten – der Summand mit dem größten Exponenten gewinnt.', `Die Exponenten von \\(x\\) in den Summanden sind ${terme.join(', ')}. Nicht der größte Koeffizient entscheidet, sondern der größte Exponent.`], loesung: `\\(${glied(n)}\\) (höchste Potenz)`,
         hinweise: Object.fromEntries(terme.filter((i) => i !== n).map((i) => [`t${i}`, i === 0 ? 'Die Konstante bleibt gleich – sie spielt im Unendlichen keine Rolle.' : 'Nicht der größte Koeffizient zählt, sondern der größte Exponent: Eine höhere Potenz wächst für große \\(|x|\\) immer schneller.'])) }),
-      reihenSchritt({ id: 'lim', titel: 'Grenzverhalten', frage: 'Wohin streben die Funktionswerte?', reihen: [
-        { label: '\\(x \\to +\\infty\\)', optionen: optionen(), soll: plus, hinweis: `Vorzeichen des Leitkoeffizienten: \\(${B(0).add(a).tex()}\\).` },
-        { label: '\\(x \\to -\\infty\\)', optionen: optionen(), soll: minus, hinweis: `\\(x^{${n}}\\) ist für negative \\(x\\) ${n % 2 ? 'negativ' : 'positiv'} – dann mit dem Vorzeichen von \\(${B(0).add(a).tex()}\\) verrechnen.` },
-      ], tipps: [`Nur \\(${glied(n)}\\) betrachten: Grad ${n} ist ${n % 2 ? 'ungerade' : 'gerade'}, Leitkoeffizient ${av > 0 ? 'positiv' : 'negativ'}.`, `Setze im Kopf \\(x = 100\\) und \\(x = -100\\) in \\(x^{${n}}\\) ein: Welches Vorzeichen hat das Ergebnis jeweils? Dann mit dem Vorzeichen von \\(${B(0).add(a).tex()}\\) verrechnen.`],
-      loesung: `\\(\\lim\\limits_{x \\to +\\infty} f(x) = ${plus}\\infty,\\quad \\lim\\limits_{x \\to -\\infty} f(x) = ${minus}\\infty\\)` }),
+      grenzSchritt({ leit: glied(n), grad: n, av, plus, minus }),
     ],
   });
   return mitBild(a1, (x) => p.wert(x), null, '');
 }
 
+function grenzSchritt({ leit, grad, av, plus, minus }) {
+  const vz = av > 0 ? 'positiv' : 'negativ';
+  return reihenSchritt({ id: 'lim', titel: 'Grenzverhalten', frage: 'Wohin streben die Funktionswerte?', reihen: [
+    { label: '\\(x \\to +\\infty\\)', optionen: optionen(), soll: plus, hinweis: `Für \\(x \\to +\\infty\\) zählt nur das Vorzeichen des Leitkoeffizienten: Er ist ${vz}.` },
+    { label: '\\(x \\to -\\infty\\)', optionen: optionen(), soll: minus, hinweis: `\\(x^{${grad}}\\) ist für negative \\(x\\) ${grad % 2 ? 'negativ' : 'positiv'}. Verrechne das mit dem Vorzeichen des Leitkoeffizienten.` },
+  ], tipps: [`Nur \\(${leit}\\) betrachten: Grad ${grad} ist ${grad % 2 ? 'ungerade' : 'gerade'}, der Leitkoeffizient ${vz}.`, `Setze im Kopf \\(x = 100\\) und \\(x = -100\\) in \\(${leit}\\) ein: Welches Vorzeichen hat das Ergebnis jeweils?`],
+  loesung: `\\(\\lim\\limits_{x \\to +\\infty} f(x) = ${plus}\\infty,\\quad \\lim\\limits_{x \\to -\\infty} f(x) = ${minus}\\infty\\)` });
+}
+
+function produktform() {
+  const c = wahl([1, -1, 2, -2, -3]), m = zufall(1, 3), j = wahl([1, 2]), d = nichtNull(-6, 6), e = nichtNull(-6, 6);
+  const art = wahl(['minus', 'zwei']);
+  // c·x^m·(d − x^j)   bzw.   (d − x^j)(c·x^m + e)
+  const vorn = `${c === 1 ? '' : c === -1 ? '-' : c}${m === 1 ? 'x' : `x^{${m}}`}`;
+  const xj = j === 1 ? 'x' : 'x^{2}';
+  const klam = `\\left(${d} - ${xj}\\right)`;
+  const ftex = art === 'minus' ? `${vorn} \\cdot ${klam}` : `${klam}\\left(${vorn} ${e < 0 ? '-' : '+'} ${Math.abs(e)}\\right)`;
+  const grad = m + j, lk = -c;
+  const f = art === 'minus' ? (x) => c * x ** m * (d - x ** j) : (x) => (d - x ** j) * (c * x ** m + e);
+  const mono = (k, n) => new Polynom([...Array(n).fill(0), k]).tex();
+  const leit = mono(lk, grad);
+  const falsche = [...new Set([mono(c, grad), mono(c, m), mono(-1, j), mono(c * d, m), mono(lk, m * j)])].filter((t) => t !== leit).slice(0, 3);
+  const opts = mischen([{ id: 'ok', text: `\\(${leit}\\)` }, ...falsche.map((t, i) => ({ id: `f${i}`, text: `\\(${t}\\)` }))]);
+  const plus = lk > 0 ? '+' : '-', minus = (lk > 0) === (grad % 2 === 0) ? '+' : '-';
+  const a1 = folge({
+    text: 'Untersuche das Verhalten für \\(x \\to \\pm\\infty\\). Du musst nicht vollständig ausmultiplizieren.', tex: `f(x) = ${ftex}`,
+    schritte: [
+      auswahlSchritt({ id: 'leit', titel: 'Höchster Summand', frage: 'Welcher Summand mit der höchsten Potenz entsteht beim Ausmultiplizieren?', optionen: opts, soll: 'ok',
+        tipps: ['Die höchste Potenz entsteht, wenn du aus jeder Klammer den Summanden mit dem größten Exponenten nimmst.', `Multipliziere \\(-${xj}\\) aus der ersten Klammer mit \\(${vorn}\\). Achte auf Vorzeichen und addiere die Exponenten.`],
+        loesung: `\\(-${xj} \\cdot ${c < 0 ? `\\left(${vorn}\\right)` : vorn} = ${leit}\\)`,
+        hinweise: Object.fromEntries(falsche.map((t, i) => [`f${i}`, 'Prüfe Vorzeichen und Exponent: Beim Multiplizieren von Potenzen werden die Exponenten addiert.'])) }),
+      grenzSchritt({ leit, grad, av: lk, plus, minus }),
+    ],
+  });
+  return mitBild(a1, f, null, '');
+}
+
 // gebrochenrationale Funktion mit Zählergrad ≤ Nennergrad
-function gebrochen() {
-  const m = wahl([0, 1, 1, 2]), kk = m === 2 ? 2 : wahl([Math.max(m, 1), 2]);
-  const N = kk === 2 ? new Polynom([zufall(1, 4), 0, wahl([1, 2, 4])]) : new Polynom([zufall(-3, 3), wahl([1, 2])]);
-  let Z;
-  do Z = new Polynom(m === 0 ? [nichtNull(-6, 6)] : m === 1 ? [zufall(-4, 4), nichtNull(-6, 6)] : [zufall(-3, 3), zufall(-3, 3), nichtNull(-6, 6)]); while (Z.leit.wert % N.leit.wert !== 0 && m === kk && Math.random() < 0.5);
+// leicht: linearer Nenner x + d; mittel: Grade bis 2; schwer: Parameter rückwärts oder Zählergrad > Nennergrad
+function gebrochen(stufe) {
+  if (stufe === 'schwer') return wahl([asymParameter, asymParameter, schief])();
+  const leicht = stufe === 'leicht';
+  const m = leicht ? wahl([0, 1, 1]) : wahl([0, 1, 2, 2]), kk = leicht ? 1 : m === 2 ? 2 : wahl([Math.max(m, 1), 2]);
+  let N, Z;
+  do {
+    N = kk === 2 ? new Polynom([zufall(1, 4), 0, wahl([1, 2, 4])]) : new Polynom([leicht ? nichtNull(-5, 5) : zufall(-3, 3), leicht ? 1 : wahl([2, 3, 4])]);
+    Z = new Polynom(m === 0 ? [nichtNull(-6, 6)] : m === 1 ? [zufall(-4, 4), nichtNull(-6, 6)] : [zufall(-3, 3), zufall(-3, 3), nichtNull(-6, 6)]);
+  } while (m === 1 && kk === 1 && Math.abs(Z.koef(0).wert * N.leit.wert - Z.leit.wert * N.koef(0).wert) < 1e-9);
   const gleich = m === kk, c = gleich ? Z.leit.wert / N.leit.wert : 0, cTex = gleich ? bruchTex(Z.leit.wert, N.leit.wert) : '0';
   const f = (x) => Z.wert(x) / N.wert(x), ftex = `\\frac{${Z.tex()}}{${N.tex()}}`;
   const ext = gleich && c !== 0 ? [{ id: 'c', text: `\\(${cTex}\\)` }, ...(N.koef(0).wert && Z.koef(0).wert && Math.abs(Z.koef(0).wert / N.koef(0).wert - c) > 1e-9 ? [{ id: 'd', text: `\\(${bruchTex(Z.koef(0).wert, N.koef(0).wert)}\\)` }] : [])] : [];
-  const soll = gleich ? 'c' : '0';
   const a1 = folge({
     text: 'Untersuche das Verhalten für \\(x \\to \\pm\\infty\\).', tex: `f(x) = ${ftex}`,
     schritte: [
@@ -79,52 +126,99 @@ function gebrochen() {
         ].filter((x) => Math.abs(x.werte[0] - c) > 1e-6) }),
     ],
   });
-  void soll;
   return mitBild(a1, (x) => (Math.abs(N.wert(x)) < 0.04 ? NaN : f(x)), c, 'asym');
 }
 
-// Exponentialfunktionen und Zählergrad > Nennergrad
-function exponential() {
-  const art = wahl(['linexp', 'konst', 'x2ex', 'hoch']);
-  let ftex, f, plus, minus, asym, asymTex, tPlus, tMinus;
-  if (art === 'linexp') {
-    const a = nichtNull(-3, 3), b = zufall(-4, 4);
-    ftex = `f(x) = (${new Polynom([b, a]).tex()}) \\cdot e^{-x}`; f = (x) => (a * x + b) * Math.exp(-x);
-    plus = '0'; minus = a > 0 ? '-' : '+'; asym = 0; asymTex = 'y = 0';
-    tPlus = '\\(e^{-x} \\to 0\\) „gewinnt“ gegen jede Potenz von \\(x\\).'; tMinus = `\\(e^{-x} \\to +\\infty\\), der Faktor \\(${new Polynom([b, a]).tex()}\\) geht gegen \\(${a > 0 ? '-' : '+'}\\infty\\).`;
-  } else if (art === 'konst') {
-    const c = nichtNull(-4, 4), d = wahl([1, -1, 2, -2, 3]);
-    ftex = `f(x) = ${d === 1 ? '' : d === -1 ? '-' : d}e^{x} ${c < 0 ? '-' : '+'} ${Math.abs(c)}`; f = (x) => d * Math.exp(x) + c;
-    plus = d > 0 ? '+' : '-'; minus = 'c'; asym = c; asymTex = `y = ${c}`;
-    tPlus = `\\(e^x \\to +\\infty\\), Vorzeichen von \\(${d}\\) beachten.`; tMinus = `\\(e^x \\to 0\\), übrig bleibt \\(${c}\\).`;
-  } else if (art === 'x2ex') {
-    const a = wahl([1, -1, 2, -2, B(1, 2)]), av = B(0).add(a).wert;
-    ftex = `f(x) = ${av === 1 ? '' : av === -1 ? '-' : B(0).add(a).tex()}x^2 e^{x}`; f = (x) => av * x * x * Math.exp(x);
-    plus = av > 0 ? '+' : '-'; minus = '0'; asym = 0; asymTex = 'y = 0';
-    tPlus = 'Beide Faktoren werden groß.'; tMinus = '\\(e^x \\to 0\\) schneller, als \\(x^2\\) wächst.';
+// rückwärts: Parameter so wählen, dass eine vorgegebene Asymptote entsteht
+function asymParameter() {
+  const n = wahl([2, 3, 4, 5, -2, -3]), ziel = wahl([2, -2, 3, -3, B(1, 2), B(-1, 2), B(3, 2), 4]);
+  const zb = B(0).add(ziel), a0 = zb.mul(n);
+  const b = nichtNull(-6, 6), d = zufall(1, 7), e = nichtNull(-5, 5);
+  const Z = `a x^2 ${b < 0 ? '-' : '+'} ${Math.abs(b) === 1 ? '' : Math.abs(b)}x`;
+  const N = new Polynom([d, e, n]);
+  const c = zb.wert, zt = zb.tex();
+  const a1 = folge({
+    text: `Bestimme \\(a\\) so, dass der Graph die waagerechte Asymptote \\(y = ${zt}\\) hat.`, tex: `f(x) = \\frac{${Z}}{${N.tex()}}`,
+    schritte: [
+      auswahlSchritt({ id: 'grad', titel: 'Grade vergleichen', frage: 'Welcher Fall liegt für \\(a \\ne 0\\) vor?', optionen: [{ id: 'k', text: 'Zählergrad < Nennergrad' }, { id: 'g', text: 'Zählergrad = Nennergrad' }, { id: 'h', text: 'Zählergrad > Nennergrad' }], soll: 'g',
+        tipps: ['Grad = höchster Exponent von \\(x\\).', 'Vergleiche den größten Exponenten oben mit dem größten unten.'], loesung: 'Zählergrad 2, Nennergrad 2' }),
+      zahlSchritt({ id: 'a', titel: 'Parameter', frage: 'Für welches \\(a\\) ist der Grenzwert der gewünschte?', felder: [{ label: 'a =', soll: a0.wert }], tol: 1e-6,
+        tipps: ['Bei gleichen Graden ist der Grenzwert der Quotient der Leitkoeffizienten.', `Stelle die Gleichung \\(\\frac{a}{${n}} = ${zt}\\) auf und löse nach \\(a\\).`],
+        loesung: `\\(\\frac{a}{${n}} = ${zt} \\Rightarrow a = ${a0.tex()}\\)`,
+        falsch: [{ werte: [c], hinweis: `Der Grenzwert ist nicht \\(a\\) selbst, sondern \\(a\\) geteilt durch den Leitkoeffizienten \\(${n}\\) des Nenners.` }, { werte: [c / n], hinweis: `Aus \\(\\frac{a}{${n}} = ${zt}\\) folgt: mit \\(${n}\\) multiplizieren, nicht teilen.` }, { werte: [c * d], hinweis: 'Im Unendlichen zählen die höchsten Potenzen, nicht die Zahlen ohne \\(x\\).' }].filter((x) => Math.abs(x.werte[0] - a0.wert) > 1e-6) }),
+    ],
+  });
+  const f = (x) => (Math.abs(N.wert(x)) < 0.05 ? NaN : (a0.wert * x * x + b * x) / N.wert(x));
+  return mitBild(a1, f, c, 'a');
+}
+
+// Zählergrad > Nennergrad: keine waagerechte Asymptote
+function schief() {
+  const a = nichtNull(-3, 3), b = zufall(-4, 4), c = zufall(1, 4);
+  const Z = new Polynom([b, 0, 0, a]), N = new Polynom([c, 0, 1]);
+  const plus = a > 0 ? '+' : '-', minus = a > 0 ? '-' : '+';
+  const lin = a === 1 ? 'x' : a === -1 ? '-x' : `${a}x`;
+  const a1 = folge({
+    text: 'Untersuche das Verhalten für \\(x \\to \\pm\\infty\\).', tex: `f(x) = \\frac{${Z.tex()}}{${N.tex()}}`,
+    schritte: [
+      auswahlSchritt({ id: 'grad', titel: 'Grade vergleichen', frage: 'Vergleiche Zählergrad und Nennergrad.', optionen: [{ id: 'k', text: 'Zählergrad < Nennergrad' }, { id: 'g', text: 'Zählergrad = Nennergrad' }, { id: 'h', text: 'Zählergrad > Nennergrad' }], soll: 'h',
+        tipps: ['Grad = höchster Exponent von \\(x\\).', 'Vergleiche den größten Exponenten im Zähler mit dem größten im Nenner.'], loesung: 'Zählergrad 3, Nennergrad 2' }),
+      reihenSchritt({ id: 'lim', titel: 'Grenzverhalten', frage: 'Wohin streben die Funktionswerte?', reihen: [
+        { label: '\\(x \\to +\\infty\\)', optionen: optionen(), soll: plus, hinweis: `Für große \\(|x|\\) verhält sich \\(f\\) wie \\(${lin}\\).` },
+        { label: '\\(x \\to -\\infty\\)', optionen: optionen(), soll: minus, hinweis: `Setze eine große negative Zahl in \\(${lin}\\) ein und prüfe das Vorzeichen.` },
+      ], tipps: ['Teile den höchsten Summanden des Zählers durch den höchsten Summanden des Nenners.', `\\(\\frac{${new Polynom([0, 0, 0, a]).tex()}}{x^2} = ${lin}\\)`],
+      loesung: `\\(f\\) verhält sich wie \\(${lin}\\): \\(\\lim\\limits_{x \\to +\\infty} f(x) = ${plus}\\infty,\\; \\lim\\limits_{x \\to -\\infty} f(x) = ${minus}\\infty\\)` }),
+    ],
+  });
+  return mitBild(a1, (x) => Z.wert(x) / N.wert(x), null, '');
+}
+
+// Exponentialfunktionen
+// leicht: c·e^{±x} + d; mittel: linearer oder quadratischer Faktor; schwer: zusätzlich verschoben
+function exponential(stufe) {
+  const E = '\\mathrm{e}';
+  const fk = (v) => (v === 1 ? '' : v === -1 ? '-' : String(v));
+  const pm = (v) => (v < 0 ? `- ${-v}` : `+ ${v}`);
+  const eh = (s) => (s > 0 ? `${E}^{x}` : `${E}^{-x}`);
+  const s = wahl([1, -1]); // Vorzeichen im Exponenten
+  const vz = (v) => (v > 0 ? '+' : '-');
+  let art, ftex, f, plus, minus, asym, tWachs, tKlein, teilTipp;
+  if (stufe === 'leicht') {
+    art = 'konst';
+    const c = nichtNull(-5, 5), d = wahl([1, -1, 2, -2, 3]);
+    asym = c; ftex = `f(x) = ${fk(d)}${eh(s)} ${pm(c)}`; f = (x) => d * Math.exp(s * x) + c;
+    const unb = d > 0 ? '+' : '-';
+    [plus, minus] = s > 0 ? [unb, 'c'] : ['c', unb];
+    tWachs = `\\(${eh(s)} \\to +\\infty\\), der Faktor \\(${d}\\) bestimmt das Vorzeichen.`; tKlein = `\\(${eh(s)} \\to 0\\), übrig bleibt \\(${c}\\).`;
+    teilTipp = `Nur \\(${eh(s)}\\) verändert sich, die Zahl \\(${c}\\) bleibt stehen. In welcher Richtung geht \\(${eh(s)}\\) gegen 0, in welcher wird es riesig?`;
   } else {
-    const a = nichtNull(-3, 3), b = zufall(-4, 4), c = zufall(1, 4);
-    const Z = new Polynom([b, 0, 0, a]), N = new Polynom([c, 0, 1]);
-    ftex = `f(x) = \\frac{${Z.tex()}}{${N.tex()}}`; f = (x) => Z.wert(x) / N.wert(x);
-    plus = a > 0 ? '+' : '-'; minus = a > 0 ? '-' : '+'; asym = null; asymTex = 'keine';
-    tPlus = `Zählergrad 3 > Nennergrad 2: verhält sich wie \\(${a === 1 ? '' : a === -1 ? '-' : a}x\\).`; tMinus = tPlus;
+    const quadr = Math.random() < 0.5;
+    const a = nichtNull(-3, 3), b = nichtNull(-6, 6);
+    const d = stufe === 'schwer' ? nichtNull(-5, 5) : 0;
+    // Faktor p(x) = a·x + b bzw. a·x² + b
+    const P = quadr ? new Polynom([b, 0, a]) : new Polynom([b, a]);
+    art = 'prod'; asym = d;
+    ftex = stufe === 'schwer' && Math.random() < 0.5
+      ? `f(x) = ${d} + (${P.tex()}) \\cdot ${eh(s)}`
+      : `f(x) = (${P.tex()}) \\cdot ${eh(s)}${d ? ` ${pm(d)}` : ''}`;
+    f = (x) => P.wert(x) * Math.exp(s * x) + d;
+    // Richtung, in der die e-Funktion wächst: x → s·∞
+    const unb = quadr ? vz(a) : vz(a * s);
+    const klein = d ? 'c' : '0';
+    [plus, minus] = s > 0 ? [unb, klein] : [klein, unb];
+    tWachs = `\\(${eh(s)} \\to +\\infty\\) und \\(${P.tex()} \\to ${unb}\\infty\\): Das Produkt geht gegen \\(${unb}\\infty\\).`;
+    tKlein = `\\(${eh(s)} \\to 0\\) schneller, als \\(|${P.tex()}|\\) wächst: Das Produkt geht gegen \\(0\\)${d ? `, übrig bleibt \\(${d}\\)` : ''}.`;
+    teilTipp = `Untersuche beide Faktoren einzeln: \\(${P.tex()}\\) und \\(${eh(s)}\\). Geht die e-Funktion gegen 0, „gewinnt“ sie gegen jede Potenz.`;
   }
-  const cVal = art === 'konst' ? asym : null;
-  const opts = optionen(cVal != null ? [{ id: 'c', text: `\\(${cVal}\\)` }] : []);
-  const asymOpt = mischen([{ id: 'y0', text: '\\(y = 0\\)' }, ...(cVal != null ? [{ id: 'yc', text: `\\(y = ${cVal}\\)` }] : [{ id: 'y1', text: '\\(y = 1\\)' }]), { id: 'k', text: 'keine waagerechte Asymptote' }]);
-  const asymSoll = asym == null ? 'k' : asym === 0 ? 'y0' : 'yc';
-  const wort = (id) => ({ '+': '\\(+\\infty\\)', '-': '\\(-\\infty\\)', 0: '\\(0\\)', c: `\\(${cVal}\\)` }[id]);
-  const teilTipp = {
-    linexp: 'Zwei Faktoren einzeln untersuchen: Wohin geht \\(e^{-x}\\) für \\(x \\to +\\infty\\) und für \\(x \\to -\\infty\\)? Wohin geht der lineare Faktor?',
-    konst: `Nur \\(e^{x}\\) verändert sich, die Zahl \\(${cVal}\\) bleibt stehen. Wohin geht \\(e^{x}\\) für \\(x \\to +\\infty\\), wohin für \\(x \\to -\\infty\\)?`,
-    x2ex: 'Zwei Faktoren einzeln untersuchen: \\(x^2\\) und \\(e^{x}\\). Bei \\(x \\to -\\infty\\) „kämpfen“ beide gegeneinander – wer gewinnt?',
-    hoch: 'Zähler- und Nennergrad vergleichen: Teile Zähler und Nenner durch \\(x^2\\). Was bleibt vom Bruch für große \\(|x|\\) übrig?',
-  }[art];
-  const asymHinweise = asym == null
-    ? { y0: 'Der Bruch geht nicht gegen 0: Der Zählergrad ist größer als der Nennergrad.', y1: 'Ein fester Grenzwert wie 1 entsteht nur bei gleichem Grad. Hier wächst der Zähler schneller – \\(f(x)\\) wird beliebig groß.' }
-    : asym === 0
-      ? { k: 'Es gibt eine waagerechte Asymptote: Für eine der beiden Richtungen strebt \\(f(x)\\) gegen eine feste Zahl.', y1: 'Die Asymptote liegt dort, wohin \\(f(x)\\) strebt – das ist hier nicht 1.' }
-      : { k: 'Für \\(x \\to -\\infty\\) strebt \\(f(x)\\) gegen eine feste Zahl – das ist eine waagerechte Asymptote.', y0: `Der Summand \\(${cVal}\\) verschiebt den Graphen: Die Asymptote ist nicht die \\(x\\)-Achse, sondern der Grenzwert \\(${cVal}\\).` };
+  const tPlus = s > 0 ? tWachs : tKlein, tMinus = s > 0 ? tKlein : tWachs;
+  const hatC = plus === 'c' || minus === 'c';
+  const opts = optionen(hatC ? [{ id: 'c', text: `\\(${asym}\\)` }] : []);
+  const asymOpt = mischen([{ id: 'y0', text: '\\(y = 0\\)' }, ...(asym ? [{ id: 'yc', text: `\\(y = ${asym}\\)` }] : [{ id: 'y1', text: '\\(y = 1\\)' }]), { id: 'k', text: 'keine waagerechte Asymptote' }]);
+  const asymSoll = asym === 0 ? 'y0' : 'yc';
+  const wort = (id) => ({ '+': '\\(+\\infty\\)', '-': '\\(-\\infty\\)', 0: '\\(0\\)', c: `\\(${asym}\\)` }[id]);
+  const asymHinweise = asym === 0
+    ? { k: 'Es gibt eine waagerechte Asymptote: Für eine der beiden Richtungen strebt \\(f(x)\\) gegen eine feste Zahl.', y1: 'Die Asymptote liegt dort, wohin \\(f(x)\\) strebt – das ist hier nicht 1.' }
+    : { k: 'In einer Richtung strebt \\(f(x)\\) gegen eine feste Zahl – das ist eine waagerechte Asymptote.', y0: `Der Summand \\(${asym}\\) verschiebt den Graphen: Die Asymptote ist nicht die \\(x\\)-Achse.` };
   const a1 = folge({
     text: 'Untersuche das Verhalten für \\(x \\to \\pm\\infty\\).', tex: ftex,
     schritte: [
@@ -133,7 +227,7 @@ function exponential() {
         { label: '\\(x \\to -\\infty\\)', optionen: opts, soll: minus, hinweis: tMinus },
       ], tipps: ['Große Zahlen einsetzen hilft, z. B. \\(x = 100\\) und \\(x = -100\\). Die Exponentialfunktion wächst schneller als jede Potenz.', teilTipp],
       loesung: `\\(x \\to +\\infty\\): ${tPlus}<br>\\(x \\to -\\infty\\): ${tMinus}` }),
-      auswahlSchritt({ id: 'asym', titel: 'Waagerechte Asymptote', frage: 'Welche waagerechte Asymptote hat der Graph?', optionen: asymOpt, soll: asymSoll, hinweise: asymHinweise, tipps: ['Eine waagerechte Asymptote gibt es nur, wenn \\(f(x)\\) für \\(x \\to +\\infty\\) oder \\(x \\to -\\infty\\) gegen eine Zahl strebt.', `Deine Grenzwerte aus Schritt 1: für \\(x \\to +\\infty\\) ${wort(plus)}, für \\(x \\to -\\infty\\) ${wort(minus)}. Ist einer davon eine Zahl, und welche?`], loesung: asymTex === 'keine' ? 'Keine – \\(f(x)\\) geht auf beiden Seiten gegen unendlich.' : `\\(${asymTex}\\)` }),
+      auswahlSchritt({ id: 'asym', titel: 'Waagerechte Asymptote', frage: 'Welche waagerechte Asymptote hat der Graph?', optionen: asymOpt, soll: asymSoll, hinweise: asymHinweise, tipps: ['Eine waagerechte Asymptote gibt es, wenn \\(f(x)\\) für \\(x \\to +\\infty\\) oder \\(x \\to -\\infty\\) gegen eine Zahl strebt.', `Deine Grenzwerte: für \\(x \\to +\\infty\\) ${wort(plus)}, für \\(x \\to -\\infty\\) ${wort(minus)}. Ist einer davon eine Zahl, und welche?`], loesung: `\\(y = ${asym}\\)` }),
     ],
   });
   return mitBild(a1, f, asym, 'asym');
@@ -146,5 +240,4 @@ export const arten = [
   { id: 'exponential', titel: 'Exponentialfunktionen' },
 ];
 const ARTEN = { ganzrational, gebrochen, exponential };
-export const neueAufgabe = (stufe, art) => (ARTEN[art] || (art === 'mix' ? wahl(Object.values(ARTEN)) : wahl(VORRAT[stufe] || VORRAT.mittel)))();
-void kz;
+export const neueAufgabe = (stufe, art) => (ARTEN[art] || (art === 'mix' ? wahl(Object.values(ARTEN)) : wahl(VORRAT[stufe] || VORRAT.mittel)))(stufe || 'mittel');

@@ -30,14 +30,14 @@ function eigenschaften(stufe) {
   const d = stufe === 'leicht' ? 0 : wahl([-2, -1, 0, 1, 2]);
   const f = (x) => a * Math.sin(b * (x - c)) + d;
   const T = (2 * PI) / b;
-  const bTex = b === 1 ? '' : b === PI ? '\\pi' : b === PI / 2 ? '\\tfrac{\\pi}{2}' : z(b);
+  const bTex = b === 1 ? '' : b === PI ? '\\pi ' : b === PI / 2 ? '\\tfrac{\\pi}{2}' : z(b);
   const innen = c === 0 ? `${bTex}x` : `${bTex}${bTex ? '\\left(' : ''}x ${c > 0 ? '-' : '+'} ${piTex(Math.abs(c)) === z(Math.abs(c)) ? z(Math.abs(c)) : piTex(Math.abs(c))}${bTex ? '\\right)' : ''}`;
   const tex = `f(x) = ${fakMal(a)}\\sin\\left(${innen}\\right)${d ? (d > 0 ? ` + ${d}` : ` - ${-d}`) : ''}`;
   const sch = [
     zahlSchritt({ id: 'amp', titel: 'Amplitude', frage: 'Wie groß ist die Amplitude?', felder: [{ label: 'A =', soll: Math.abs(a) }],
       tipps: ['Die Amplitude ist der Betrag des Faktors vor dem Sinus.', `Der Faktor vor \\(\\sin\\) ist \\(${z(a)}\\) – die Verschiebung \\(${d}\\) am Ende gehört nicht dazu.`], loesung: `\\(A = |${z(a)}| = ${z(Math.abs(a))}\\)`,
       falsch: [{ werte: [a], hinweis: 'Die Amplitude ist immer positiv (Betrag).' }, ...(d && Math.abs(d) !== Math.abs(a) ? [{ werte: [Math.abs(d)], hinweis: 'Die Zahl am Ende verschiebt nur nach oben/unten – die Amplitude steht vor dem Sinus.' }] : [])] }),
-    zahlSchritt({ id: 'per', titel: 'Periode', frage: 'Bestimme die Periodenlänge (z. B. als \\(2\\pi\\) oder \\(\\pi/2\\) eingeben).', felder: [{ label: 'p =', soll: T }], tol: 0.002,
+    zahlSchritt({ id: 'per', titel: 'Periode', frage: 'Bestimme die Periodenlänge (exakt, z. B. \\(2\\pi\\) oder \\(\\pi/2\\), oder auf zwei Nachkommastellen).', felder: [{ label: 'p =', soll: T }], tol: 0.006,
       tipps: [`\\(p = \\dfrac{2\\pi}{b}\\) mit \\(b = ${bTex || '1'}\\)`, 'Der Faktor \\(b\\) steht direkt vor dem \\(x\\) in der Klammer. Für \\(2\\pi\\) kannst du \\(2\\pi\\) tippen.'], loesung: `\\(p = \\dfrac{2\\pi}{${bTex || '1'}} = ${piTex(T)}\\)`,
       falsch: [{ werte: [2 * PI * b], hinweis: 'Durch \\(b\\) teilen, nicht mit \\(b\\) malnehmen.' }, ...(b !== 1 ? [{ werte: [2 * PI], hinweis: '\\(2\\pi\\) gilt nur für \\(\\sin(x)\\). Der Faktor \\(b\\) staucht oder streckt die Periode: \\(p = \\frac{2\\pi}{b}\\).' }] : []), { werte: [PI / b], hinweis: 'Das ist die halbe Periode – eine volle Schwingung ist \\(\\frac{2\\pi}{b}\\) lang.' }, { werte: [360 / b], hinweis: 'Im Bogenmaß angeben: \\(360^\\circ\\) entsprechen \\(2\\pi\\).' }] }),
     zahlSchritt({ id: 'wb', titel: 'Wertebereich', frage: 'Zwischen welchen Werten schwankt \\(f(x)\\)?',
@@ -47,14 +47,14 @@ function eigenschaften(stufe) {
   ];
   if (stufe !== 'leicht') {
     const x0 = c + (stufe === 'schwer' ? T / 4 : T / 2);
-    sch.push(zahlSchritt({ id: 'wert', titel: 'Funktionswert', frage: `Berechne \\(f\\left(${piTex(x0)}\\right)\\).`, felder: [{ label: `f(${piTex(x0)}) =`, soll: f(x0) }], tol: 0.006,
+    sch.push(zahlSchritt({ id: 'wert', titel: 'Funktionswert', frage: `Berechne \\(f\\left(${piTex(x0)}\\right)\\)${Math.abs(f(x0) * 100 - Math.round(f(x0) * 100)) > 1e-6 ? ' (auf zwei Nachkommastellen)' : ''}.`, felder: [{ label: `f(${piTex(x0)}) =`, soll: f(x0) }], tol: 0.006,
       tipps: ['Einsetzen; \\(\\sin\\) im Bogenmaß rechnen.', `Erst die Klammer: \\(${bTex || ''}\\left(${piTex(x0)}${c ? ` ${c > 0 ? '-' : '+'} ${piTex(Math.abs(c))}` : ''}\\right)\\), dann \\(\\sin\\), dann mal \\(${z(a)}\\)${d ? ` und ${d > 0 ? '+' : '−'} ${Math.abs(d)}` : ''}.`],
       falsch: Math.abs(a * Math.sin(b * (x0 - c) * PI / 180) + d - f(x0)) > 0.05 ? [{ werte: [a * Math.sin(b * (x0 - c) * PI / 180) + d], hinweis: 'Der Taschenrechner rechnet in Grad – stelle ihn auf RAD (Bogenmaß) um.' }] : [], loesung: `\\(f\\left(${piTex(x0)}\\right) = ${z(+f(x0).toFixed(3))}\\)` }));
   }
   if (stufe === 'leicht' || (d === 0 && c === 0)) {
     const ns = [0, T / 2, T];
-    sch.push(zahlSchritt({ id: 'ns', titel: 'Nullstellen', frage: 'Nenne die ersten drei nicht-negativen Nullstellen.',
-      felder: ns.map((x, i) => ({ label: `x_{${i + 1}} =`, soll: x })), tol: 0.002,
+    sch.push(zahlSchritt({ id: 'ns', titel: 'Nullstellen', frage: 'Nenne die ersten drei nicht-negativen Nullstellen (exakt mit π oder auf zwei Nachkommastellen).',
+      felder: ns.map((x, i) => ({ label: `x_{${i + 1}} =`, soll: x })), tol: 0.006,
       tipps: [`Nullstellen liegen im Abstand einer halben Periode: \\(\\frac{p}{2} = ${piTex(T / 2)}\\).`, `Die erste Nullstelle ist \\(x = 0\\), dann immer \\(${piTex(T / 2)}\\) weiter.`],
       falsch: [{ werte: [0, T, 2 * T], hinweis: 'Zwischen zwei Nullstellen liegt nur eine halbe Periode – der Sinus geht dazwischen einmal hoch oder runter.' }, { werte: [0, 180 / b, 360 / b], hinweis: 'Im Bogenmaß angeben: \\(180^\\circ = \\pi\\).' }],
       loesung: `\\(${ns.map((x, i) => `x_{${i + 1}} = ${piTex(x)}`).join(',\\ ')}\\)` }));
@@ -77,7 +77,7 @@ function ablesen(stufe) {
   const c = stufe === 'schwer' ? wahl([1, -1]) : 0;
   const b = (2 * PI) / p;
   const f = (x) => a * Math.sin(b * (x - c)) + d;
-  const bTex = p === 2 ? '\\pi' : (p % 2 === 0 ? `\\tfrac{\\pi}{${p / 2}}` : `\\tfrac{2\\pi}{${p}}`);
+  const bTex = p === 2 ? '\\pi ' : (p % 2 === 0 ? `\\tfrac{\\pi}{${p / 2}}` : `\\tfrac{2\\pi}{${p}}`);
   const innen = c ? `${bTex}\\left(x ${c > 0 ? '-' : '+'} ${Math.abs(c)}\\right)` : `${bTex}x`;
   const term = `${fakMal(a)}\\sin\\left(${innen}\\right)${d ? (d > 0 ? ` + ${d}` : ` - ${-d}`) : ''}`;
   const sch = [];
@@ -89,7 +89,7 @@ function ablesen(stufe) {
   sch.push(zahlSchritt({ id: 'per', titel: 'Periode', frage: 'Lies die Periodenlänge ab.', felder: [{ label: 'p =', soll: p }],
     tipps: ['Miss den Abstand zwischen zwei benachbarten Hochpunkten.', 'Zwischen zwei Nullstellen auf der Mittellinie liegt nur eine halbe Periode.'], loesung: `\\(p = ${p}\\)`,
     falsch: [{ werte: [p / 2], hinweis: 'Das ist nur eine halbe Periode – miss von Hochpunkt zu Hochpunkt.' }] }));
-  sch.push(zahlSchritt({ id: 'b', titel: 'Parameter b', frage: 'Berechne \\(b\\) aus der Periode (Eingabe z. B. als \\(\\pi/2\\)).', felder: [{ label: 'b =', soll: b }], tol: 0.002,
+  sch.push(zahlSchritt({ id: 'b', titel: 'Parameter b', frage: 'Berechne \\(b\\) aus der Periode (exakt, z. B. \\(\\pi/2\\), oder auf zwei Nachkommastellen).', felder: [{ label: 'b =', soll: b }], tol: 0.006,
     tipps: ['\\(b = \\dfrac{2\\pi}{p}\\)', `\\(b = \\dfrac{2\\pi}{${p}}\\)`], loesung: `\\(b = \\dfrac{2\\pi}{${p}} = ${bTex}\\)`,
     falsch: [{ werte: [p], hinweis: 'Das ist die Periode selbst. \\(b = \\frac{2\\pi}{p}\\).' }, { werte: [p / (2 * PI)], hinweis: 'Umgekehrt: \\(b = \\frac{2\\pi}{p}\\).' }] }));
   sch.push(termSchritt({ id: 'term', titel: 'Funktionsterm', frage: c ? 'Gib einen passenden Funktionsterm an. Der Graph ist in \\(x\\)-Richtung verschoben – nutze den Punkt, an dem er die Mittellinie steigend schneidet.' : 'Gib den Funktionsterm an.', label: 'f(x) =', f, xs: stellen(-3, 5), plain: `${a}*sin(${b}*(x-(${c})))+(${d})`,
@@ -102,7 +102,7 @@ function ablesen(stufe) {
 }
 
 // ---------- Wirkung der Parameter ----------
-const BW = [[2, '2', '\\tfrac{1}{2}'], [3, '3', '\\tfrac{1}{3}'], [0.5, '\\tfrac{1}{2}', '2'], [PI, '\\pi', '\\tfrac{1}{\\pi}']];
+const BW = [[2, '2', '\\tfrac{1}{2}'], [3, '3', '\\tfrac{1}{3}'], [0.5, '\\tfrac{1}{2}', '2'], [PI, '\\pi ', '\\tfrac{1}{\\pi}']];
 function parameter(stufe) {
   const a = wahl([2, 3, 0.5, -2, -1, -0.5, 1.5]), [b, bT, bInv] = wahl(BW);
   const d = stufe === 'leicht' ? 0 : wahl([-3, -1, 1, 2]);
@@ -130,7 +130,7 @@ function parameter(stufe) {
     reihenSchritt({ id: 'wirk', titel: 'Wirkung der Parameter', frage: 'Wie entsteht der Graph von \\(f\\) aus dem Graphen von \\(y = \\sin(x)\\)?', reihen,
       tipps: ['\\(f(x) = a \\sin(b(x - c)) + d\\): \\(|a|\\) streckt in \\(y\\)-Richtung, \\(b\\) staucht in \\(x\\)-Richtung mit \\(\\frac{1}{b}\\), \\(c\\) und \\(d\\) verschieben.'],
       loesung: `Streckung in \\(y\\)-Richtung: ${Math.abs(a) === 1 ? 'keine' : `Faktor \\(${aT}\\)`}; Spiegelung: ${a < 0 ? 'ja' : 'nein'}; Streckung in \\(x\\)-Richtung: Faktor \\(${bInv}\\); ${d ? `um \\(${Math.abs(d)}\\) nach ${d > 0 ? 'oben' : 'unten'}` : 'keine Verschiebung nach oben/unten'}${c ? `; um \\(${Math.abs(c)}\\) nach ${c > 0 ? 'rechts' : 'links'}` : ''}.` }),
-    zahlSchritt({ id: 'per', titel: 'Periode', frage: 'Wie lang ist die Periode von \\(f\\)? (z. B. \\(4\\pi\\) eingeben)', felder: [{ label: 'p =', soll: T }], tol: 0.002,
+    zahlSchritt({ id: 'per', titel: 'Periode', frage: 'Wie lang ist die Periode von \\(f\\)? (exakt, z. B. \\(4\\pi\\), oder auf zwei Nachkommastellen)', felder: [{ label: 'p =', soll: T }], tol: 0.006,
       tipps: ['\\(p = \\frac{2\\pi}{b}\\)'], loesung: `\\(p = \\frac{2\\pi}{${bT}} = ${piTex(T)}\\)`, falsch: [{ werte: [2 * PI * b], hinweis: 'Durch \\(b\\) teilen, nicht malnehmen.' }] }),
     zahlSchritt({ id: 'wb', titel: 'Wertebereich', frage: 'Gib den Wertebereich an.', felder: [{ label: 'y_{\\min} =', soll: d - Math.abs(a) }, { label: 'y_{\\max} =', soll: d + Math.abs(a) }],
       tipps: [`Mittellinie \\(y = ${d}\\), dazu ± Amplitude \\(${aT}\\).`], loesung: `\\(W = [${z(d - Math.abs(a))};\\ ${z(d + Math.abs(a))}]\\)` }),

@@ -15,12 +15,13 @@ export function bewerteTeil(teil, antwort) {
   // Teilpunkte: nur bei mehreren Zahlenfeldern
   if (s.eingabe.art === 'felder' && Array.isArray(s._soll) && s._soll.length > 1) {
     const n = s._soll.length;
+    const name = (i) => s.eingabe.felder[i]?.name ?? `v${i}`;
     let richtig = 0;
     s._soll.forEach((soll, i) => {
       const w = {};
-      s._soll.forEach((x, j) => { w[`v${j}`] = fmtZahl(x); });
-      if (antwort[`v${i}`] == null || antwort[`v${i}`] === '') return;
-      w[`v${i}`] = antwort[`v${i}`];
+      s._soll.forEach((x, j) => { w[name(j)] = fmtZahl(x); });
+      if (antwort[name(i)] == null || antwort[name(i)] === '') return;
+      w[name(i)] = antwort[name(i)];
       try { if (pruefeLesarten(s, w, teil.ctx).ok) richtig++; } catch { /* ignorieren */ }
     });
     return { p: rund((teil.p * richtig) / n), voll: false };

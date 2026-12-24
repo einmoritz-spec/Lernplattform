@@ -33,8 +33,8 @@ const STUFEN = {
 function erzeuge(stufe, art) {
   const k = ARTKLASSEN[art] ? art : wahl(STUFEN[stufe]);
   const leicht = stufe === 'leicht';
-  const c = leicht && Math.random() < 0.5 ? 0 : zufall(-3, 3);
-  const d = zufall(-3, 3);
+  const c = leicht && Math.random() < 0.5 ? 0 : stufe === 'schwer' ? wahl([-3, -2, -1, 1, 2, 3]) : zufall(-3, 3);
+  const d = stufe === 'schwer' ? wahl([-3, -2, -1, 1, 2, 3]) : zufall(-3, 3);
   let a = leicht ? 1 : wahl(stufe === 'schwer' ? [1, 2, -1, -2, 0.5, -0.5, 3] : [1, 2, -1, 0.5, 2]);
   const g = { klasse: k, a, c, d };
 
@@ -52,20 +52,23 @@ function erzeuge(stufe, art) {
   } else if (k === 'exp') {
     const b = leicht ? 2 : wahl([2, 3, 0.5, 2]);
     g.b = b;
-    if (Math.abs(a) === 0.5) a = 1;
+    if (Math.abs(a) === 0.5) a = stufe === 'schwer' ? -1 : 1;
+    // f(-1), f(0), f(1) sollen im Bild bleiben
+    while (Math.abs(a) * Math.max(b, 1 / b) > 6) a = Math.sign(a);
     g.a = a;
     g.f = (x) => a * b ** x + d;
     g.tex = `f(x) = ${faktor(a)}${a === 1 || a === -1 ? '' : '\\cdot '}${b === 0.5 ? '0{,}5' : b}^{x}${plusD(d)}`;
     g.punkte = [{ x: 0, y: a + d }, { x: 1, y: a * b + d }, { x: -1, y: a / b + d }];
   } else if (k === 'sin') {
-    const b = wahl([1, 2, Math.PI / 2, Math.PI]);
-    const aa = wahl([1, 2, 3, 1.5]);
-    const cc = b >= Math.PI / 2 ? zufall(-1, 1) : wahl([0, Math.PI / 2, -Math.PI / 2, 0]);
-    Object.assign(g, { a: aa, b, c: cc, d: zufall(-1, 2) });
+    // leicht: nur Streckung; mittel: mit Mittellinie; schwer: zusätzlich Verschiebung in x-Richtung
+    const b = wahl(leicht ? [1, 2] : [1, 2, Math.PI / 2, Math.PI]);
+    const aa = wahl(leicht ? [1, 2, 3] : [1, 2, 3, 1.5]);
+    const cc = stufe === 'mittel' || leicht ? 0 : b >= Math.PI / 2 ? wahl([-1, 1]) : wahl([Math.PI / 2, -Math.PI / 2]);
+    Object.assign(g, { a: aa, b, c: cc, d: leicht ? 0 : stufe === 'mittel' ? wahl([-1, 1, 2]) : zufall(-1, 2) });
     const T = (2 * Math.PI) / b;
     g.T = T;
     g.f = (x) => g.a * Math.sin(b * (x - g.c)) + g.d;
-    const bTex = b === 1 ? '' : b === 2 ? '2' : b === Math.PI ? '\\pi' : '\\tfrac{\\pi}{2}';
+    const bTex = b === 1 ? '' : b === 2 ? '2' : b === Math.PI ? '\\pi ' : '\\tfrac{\\pi}{2}';
     const cTex = g.c === 0 ? 'x' : Math.abs(g.c) === Math.PI / 2 ? `x ${g.c > 0 ? '-' : '+'} \\tfrac{\\pi}{2}` : `x${vz(-g.c)}`;
     g.tex = `f(x) = ${faktor(g.a)}\\sin\\left(${bTex}${b === 1 || g.c === 0 ? cTex : `\\left(${cTex}\\right)`}\\right)${plusD(g.d)}`;
     g.punkte = [{ x: g.c, y: g.d }, { x: g.c + T / 4, y: g.d + g.a }, { x: g.c + (3 * T) / 4, y: g.d - g.a }];
@@ -132,7 +135,7 @@ export function neueAufgabe(stufe, art) {
           if (zahlGleich(w.c, g.c) || zahlGleich(w.d, g.d)) return { ok: false, hinweis: `Ein Wert stimmt schon: ${zahlGleich(w.c, g.c) ? '\\(c\\)' : '\\(d\\)'}. Lies den anderen am Graphen ab.` };
           return { ok: false, hinweis: `Der ${wo} liegt bei \\((c \\mid d)\\).` };
         },
-        tipps: [`Der ${wo} der Grundfunktion liegt bei \\((0 \\mid 0)\\).`, 'Lies am ${wo} die x-Koordinate (\\(c\\)) und die y-Koordinate (\\(d\\)) ab.',],
+        tipps: [`Der ${wo} der Grundfunktion liegt bei \\((0 \\mid 0)\\).`, `Lies beim ${wo} die x-Koordinate (\\(c\\)) und die y-Koordinate (\\(d\\)) ab.`],
         loesung: `\\(c = ${zahl(g.c)},\\; d = ${zahl(g.d)}\\)`, loesungWert: true,
         zusammenfassung: () => `\\(c = ${zahl(g.c)},\\; d = ${zahl(g.d)}\\)`,
       };
@@ -192,7 +195,7 @@ export function neueAufgabe(stufe, art) {
         : zahlGleich(w.b, g.a * (g.b - 1)) ? { ok: false, hinweis: 'Bei einer Exponentialfunktion wird multipliziert, nicht addiert: Teile die beiden Abstände, statt sie zu subtrahieren.' }
         : zahlGleich(w.b, g.b - 1) ? { ok: false, hinweis: 'Das ist der Zuwachs. \\(b\\) ist der Faktor: Die neue Größe ist das \\(b\\)-Fache der alten, also \\(b = 1 + \\) Zuwachs.' }
         : { ok: false, hinweis: '\\(b = \\dfrac{f(1) - d}{f(0) - d}\\)' }),
-      tipps: ['Gehe von \\(x = 0\\) nach \\(x = 1\\): Wie ändert sich der Abstand zur Asymptote? Der Faktor dieser Änderung ist \\(b\\).', `\\(f(1) - d = ${zahl(g.a * g.b)}\\), \\(f(0) - d = ${zahl(g.a)}\\)`],
+      tipps: ['Gehe von \\(x = 0\\) nach \\(x = 1\\): Wie ändert sich der Abstand zur Asymptote? Der Faktor dieser Änderung ist \\(b\\).', `Lies \\(f(1)\\) am Graphen ab und berechne den Abstand zur Asymptote \\(y = ${zahl(g.d)}\\). Teile ihn durch den Abstand bei \\(x = 0\\).`],
       loesung: `\\(b = ${zahl(g.b)}\\)`, loesungWert: true,
       zusammenfassung: () => `\\(b = ${zahl(g.b)}\\)`,
     }),
@@ -307,6 +310,9 @@ export function neueAufgabe(stufe, art) {
     log: ['klasse', 'logAsymptote', 'logD', 'streckung', 'term'],
   }[k];
 
+  // Ausschnitt so wählen, dass alle Ablesepunkte zu sehen sind
+  const ys = g.punkte.slice(0, k === 'wurzel' || k === 'log' ? 2 : 3).map((p) => p.y).concat(g.d);
+  const yLo = Math.min(...ys), yHi = Math.max(...ys);
   const sichtbarePunkte = g.punkte.map((p) => ({ ...p, farbe: '#0f172a', r: 4.5 }));
   return {
     g,
@@ -315,8 +321,8 @@ export function neueAufgabe(stufe, art) {
     grafik: {
       funktionen: [{ f: g.f, farbe: FARBEN[0] }],
       punkte: [],
-      mitte: { x: k === 'sin' ? g.c + g.T / 2 : k === 'exp' ? 0 : g.c + (k === 'wurzel' || k === 'log' ? 3 : 0), y: g.d },
-      einheiten: k === 'sin' ? { x: Math.max(10, g.T * 1.6), y: 8 } : { x: 11, y: 9 },
+      mitte: { x: k === 'sin' ? g.c + g.T / 2 : k === 'exp' ? 0 : g.c + (k === 'wurzel' || k === 'log' ? 3 : 0), y: k === 'sin' ? g.d : (yLo + yHi) / 2 },
+      einheiten: k === 'sin' ? { x: Math.max(10, g.T * 1.6), y: Math.max(8, 2 * g.a + 3) } : { x: 11, y: Math.max(9, yHi - yLo + 3) },
     },
     // Die Markierungen (Scheitel, Asymptoten-Punkte …) würden die gesuchten Werte verraten: erst nach dem letzten Schritt
     nachSchritt: (sid) => (sid === 'term' ? { punkte: sichtbarePunkte } : null),

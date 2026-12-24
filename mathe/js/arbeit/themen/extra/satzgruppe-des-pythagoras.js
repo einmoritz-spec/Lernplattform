@@ -4,7 +4,7 @@ import { zahl, auswahl, aufgabe, wahl, mischen, reihen, wahrfalsch } from '../..
 const TRIPEL = [[3, 4, 5], [5, 12, 13], [8, 15, 17], [7, 24, 25], [6, 8, 10], [9, 12, 15]];
 
 function wf() {
-  const t = wahl(TRIPEL), falsch = Math.random() < 0.5, c = falsch ? t[2] + wahl([1, 2]) : t[2];
+  const t = wahl(TRIPEL), falsch = Math.random() < 0.5, c = falsch ? t[2] + 1 : t[2];
   const pool = [
     { text: `Ein Dreieck mit den Seiten ${t[0]} cm, ${t[1]} cm und ${c} cm ist rechtwinklig.`, wahr: !falsch, grund: `${t[0]}² + ${t[1]}² = ${t[0] ** 2 + t[1] ** 2}.` },
     { text: 'Die Hypotenuse ist die längste Seite im rechtwinkligen Dreieck.', wahr: true },
@@ -34,7 +34,7 @@ function fehler() {
 }
 
 function begruenden() {
-  const t = wahl(TRIPEL), c = t[2] + wahl([1, 2]), s = t[0] ** 2 + t[1] ** 2;
+  const t = wahl(TRIPEL), c = t[2] + 1, s = t[0] ** 2 + t[1] ** 2;
   return aufgabe({
     text: `Ein Dreieck hat die Seitenlängen ${t[0]} cm, ${t[1]} cm und ${c} cm.`,
     teile: [auswahl('Warum ist das Dreieck nicht rechtwinklig?', [

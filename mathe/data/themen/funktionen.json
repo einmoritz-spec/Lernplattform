@@ -41,6 +41,11 @@
           "id": "geradengleichung"
         },
         {
+          "titel": "Nullstelle, Monotonie und Achsenschnittpunkte",
+          "art": "trainer",
+          "id": "lineare-eigenschaften"
+        },
+        {
           "titel": "Schnittpunkt zweier Geraden",
           "art": "trainer",
           "id": "schnittpunkt"
@@ -139,6 +144,11 @@
           "id": "sinusfunktionen"
         },
         {
+          "titel": "Trigonometrische Gleichungen",
+          "art": "trainer",
+          "id": "trig-gleichungen"
+        },
+        {
           "titel": "Wurzel- und Logarithmusfunktionen",
           "art": "trainer",
           "id": "wurzel-log-funktionen"
@@ -147,6 +157,11 @@
           "titel": "Umkehrfunktion",
           "art": "trainer",
           "id": "umkehrfunktion"
+        },
+        {
+          "titel": "Verschieben, Strecken, Spiegeln",
+          "art": "trainer",
+          "id": "funktionen-veraendern"
         },
         {
           "titel": "Parameter erkennen",
@@ -234,6 +249,11 @@
           "id": "ableiten"
         },
         {
+          "titel": "Graph und Ableitungsgraph",
+          "art": "trainer",
+          "id": "ableitungsgraph"
+        },
+        {
           "titel": "Nullstellen bestimmen",
           "art": "trainer",
           "id": "nullstellen"
@@ -247,6 +267,11 @@
           "titel": "Kurvendiskussion",
           "art": "trainer",
           "id": "kurvendiskussion"
+        },
+        {
+          "titel": "Funktionenscharen und Ortskurven",
+          "art": "trainer",
+          "id": "funktionenscharen"
         },
         {
           "titel": "Differentialgleichungen",
@@ -290,6 +315,11 @@
           "titel": "Stammfunktionen",
           "art": "trainer",
           "id": "stammfunktionen"
+        },
+        {
+          "titel": "Bestimmtes Integral und Hauptsatz",
+          "art": "trainer",
+          "id": "bestimmtes-integral"
         },
         {
           "titel": "Flächen",

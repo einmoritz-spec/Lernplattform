@@ -250,6 +250,8 @@ function werkzeugInhalt(e) {
   return `<span class="vl-zeilen">${z.slice(0, 4).map((x) => `<code>${x.text.replace(/[<>&]/g, '')}</code>`).join('')}${z.length > 4 ? `<span class="vl-mehr">+${z.length - 4}</span>` : ''}</span>`;
 }
 
+// Zeichnungen im Aufgabentext gehören nicht in den Verlauf (Platz im Speicher und auf der Karte)
+const ohneBild = (t) => (t || '').replace(/<svg[\s\S]*?<\/svg>/g, '').replace(/<\/?(div|table|tr|td|th|span|br)\b[^>]*>/g, ' ').trim();
 function verlaufKarte(e) {
   if (e.art === 'aufgabe') {
     const mi = modulInfo(e.id);
@@ -262,7 +264,7 @@ function verlaufKarte(e) {
     }).join('');
     return `<a class="vl-karte" href="#/verlauf/${e.eid}" style="--farbe:${mi.b.farbe}">
       <span class="vl-oben"><span class="vl-titel">${mi.titel}</span><span class="vl-stufe s-${e.stufe}">${STUFE[e.stufe]}</span><span class="vl-zeit">${zeitText(e.zeit)}</span></span>
-      <span class="vl-text">${mitFormeln(e.text)}</span>
+      <span class="vl-text">${mitFormeln(ohneBild(e.text))}</span>
       ${tx ? `<span class="vl-formel">${formel(tx)}</span>` : ''}
       <span class="vl-unten"><span class="vl-punkte">${punkte}</span><span class="vl-status ${st.klasse}">${st.text}</span></span>
       <button class="vl-weg" data-weg="${e.eid}" aria-label="Entfernen" data-tip="Entfernen">${icon('close')}</button>
@@ -528,7 +530,8 @@ async function uebenSeite(id, stufe = 'mittel', { samen: festSamen = null, rueck
     const i = grafik.inhalt || {};
     const leer = !aufgabe.grafik || ['funktionen', 'punkte', 'kreuze', 'flaechen', 'polygone', 'texte', 'boegen'].every((k) => !i[k]?.length);
     const vorher = fl.classList.contains('ohne-grafik');
-    const jetzt = leer && !aufgabe.raum && !aufgabe.balken;
+    const leereBalken = aufgabe.balken && !(balken?.daten || aufgabe.balken).werte?.some((w) => w);
+    const jetzt = leer && !aufgabe.raum && (!aufgabe.balken || leereBalken);
     fl.classList.toggle('ohne-grafik', jetzt);
     if (vorher && !jetzt) requestAnimationFrame(() => window.dispatchEvent(new Event('resize')));
   };
@@ -582,7 +585,7 @@ async function uebenSeite(id, stufe = 'mittel', { samen: festSamen = null, rueck
       if (rb || nurAnsehen) return;
       if (!eintrag) {
         const tx = Array.isArray(aufgabe.tex) ? aufgabe.tex.slice(0, 3) : aufgabe.tex || '';
-        eintrag = { eid: neueEid(), art: 'aufgabe', id, stufe, samen, zeit: Date.now(), text: aufgabe.text || '', tex: tx, ...(art && art !== 'mix' ? { aart: art } : {}) };
+        eintrag = { eid: neueEid(), art: 'aufgabe', id, stufe, samen, zeit: Date.now(), text: ohneBild(aufgabe.text), tex: tx, ...(art && art !== 'mix' ? { aart: art } : {}) };
         inVerlauf(eintrag);
       }
       Object.assign(eintrag, { ende: Date.now(), schritte: p.schritte, reihenfolge: p.reihenfolge, muster: p.muster, fertig: p.fertig, tipps: p.tipps, aufgedeckt: p.aufgedeckt });

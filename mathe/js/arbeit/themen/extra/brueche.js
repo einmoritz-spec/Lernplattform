@@ -29,7 +29,7 @@ function fehler() {
 }
 function begruenden() {
   return aufgabe({ text: 'Tim behauptet: \\(\\frac{1}{2} + \\frac{1}{3} = \\frac{2}{5}\\).', teile: [auswahl('Welche Begründung zeigt, dass das nicht stimmt?', [
-    'Brüche mit verschiedenen Nennern müssen erst gleichnamig gemacht werden; die Summe ist \\(\\frac{5}{6}\\).', '\\(\\frac{2}{5}\\) ist kleiner als \\(\\frac{1}{2}\\), obwohl \\(\\frac{1}{3}\\) dazukommt – das ist aber egal.', 'Man darf Brüche nie addieren.', 'Zähler und Nenner müssen immer addiert werden.'], 0, { p: 2, afb: 3, loesung: '\\(\\frac{2}{5} < \\frac{1}{2}\\), die Summe muss aber größer als \\(\\frac{1}{2}\\) sein.' })] });
+    'Brüche mit verschiedenen Nennern müssen erst gleichnamig gemacht werden; die Summe ist \\(\\frac{5}{6}\\).', 'Weil 5 eine ungerade Zahl ist.', 'Man darf Brüche nie addieren.', 'Zähler und Nenner müssen immer addiert werden.'], 0, { p: 2, afb: 3, loesung: '\\(\\frac{2}{5} < \\frac{1}{2}\\), die Summe muss aber größer als \\(\\frac{1}{2}\\) sein.' })] });
 }
 function zuordnen() {
   const F = mischen([[1, 2, 0.5], [3, 4, 0.75], [1, 4, 0.25], [1, 5, 0.2], [2, 5, 0.4], [3, 5, 0.6], [1, 8, 0.125]]).slice(0, 3);

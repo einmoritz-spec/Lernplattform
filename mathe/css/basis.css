@@ -310,6 +310,7 @@ body:has(.symbolleiste.schwebend.an) { padding-bottom: 0; }
 .symbolleiste.inline button:hover { background: #e2e8f0; }
 body:has(.symbolleiste.inline.an) { padding-bottom: 0; }
 .schritt:not(.aktiv) .symbolleiste.inline { display: none; }
+@media (max-width: 420px) { .symbolleiste.inline.an { width: 100%; flex-wrap: nowrap; } .symbolleiste.inline button { flex: 1 1 0; min-width: 0; padding: 0; } }
 /* Offenes Pop-up: Hintergrund steht still, gescrollt wird nur im Pop-up */
 html:has(.overlay:not([hidden])){overflow:hidden}
 .overlay,.overlay *{overscroll-behavior:contain}

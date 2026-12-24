@@ -1,11 +1,13 @@
 // Trainer: Quadratische Gleichungen lösen – Methode wählen, Zwischenschritte, Lösungsmenge.
 
+import { FARBEN } from '../../ui/grafik.js';
 import { Bruch } from '../../core/bruch.js';
 import { Polynom } from '../../core/polynom.js';
 import { loesePolynom, pq as pqFormel } from '../../core/loesen.js';
 import { leseZahl, gleicheZahl, gleichwertig, vergleicheMengen } from '../../core/vergleich.js';
 import { einlesen } from '../../core/ausdruck.js';
 import { erzeuge } from './generator.js';
+import { anzahlAufgabe } from './anzahl.js';
 
 export const titel = 'Quadratische Gleichungen';
 export const stufen = ['leicht', 'mittel', 'schwer'];
@@ -58,9 +60,11 @@ export const arten = [
   { id: 'allgemein', titel: 'Allgemeine Form (abc-Formel)' },
   { id: 'umstellen', titel: 'Erst umstellen' },
   { id: 'biquadratisch', titel: 'Biquadratisch (Substitution)' },
+  { id: 'anzahl', titel: 'Anzahl der Lösungen und Parameter' },
 ];
 export function neueAufgabe(stufe, art) {
   if (art === 'mix') art = arten[Math.floor(Math.random() * arten.length)].id;
+  if (art === 'anzahl') return anzahlAufgabe(stufe);
   const { typ, poly, links, rechts } = erzeuge(stufe, art);
   const p = poly;                         // Gleichung p(x) = 0
   const loes = loesePolynom(p).loesungen;
@@ -320,7 +324,9 @@ export function neueAufgabe(stufe, art) {
     tex: `${links} = ${rechts}`,
     poly: p,
     loesungen: loes,
-    grafik: { f: (x) => p.wert(x), mitte: scheitelMitte(p) },
+    // Der Graph erscheint erst nach dem letzten Schritt, sonst liest man die Lösungen einfach ab.
+    grafik: { funktionen: [], mitte: scheitelMitte(p) },
+    nachSchritt: (sid) => (sid === 'L' ? { funktionen: [{ f: (x) => p.wert(x), farbe: FARBEN[0] }], kreuze: loes.map((z) => ({ x: z.wert, y: 0 })) } : null),
     naechster(ctx) {
       const r = reihenfolge(ctx);
       const nr = r.find((k) => !erledigt.includes(k));
