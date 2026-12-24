@@ -394,7 +394,7 @@ const WERKZEUGE = {
 const uebungenVon = (t) => t.module.filter(istFertig);
 const werkzeugeVon = (t) => t.module.map((m) => WERKZEUGE[m.titel]).filter((w, i, l) => w && l.findIndex((x) => x?.href === w.href) === i);
 const arbeitVon = (t) => (hatArbeit(t.id) ? { href: `#/arbeit/t/${t.id}`, icon: 'liste', text: 'Klassenarbeit' } : null);
-const werkzeugKnoepfe = (w) => (w.length ? `<span class="wz-knoepfe">${w.map((x) => `<a href="${x.href}" class="wz-knopf" data-tip="${x.text}" aria-label="${x.text}">${icon(x.icon)}</a>`).join('')}</span>` : '');
+const werkzeugKnoepfe = (w, mitText = false) => (w.length ? `<span class="wz-knoepfe${mitText ? ' mit-text' : ''}">${w.map((x) => `<a href="${x.href}" class="wz-knopf" ${mitText ? '' : `data-tip="${x.text}" `}aria-label="${x.text}">${icon(x.icon)}${mitText ? `<span>${x.text}</span>` : ''}</a>`).join('')}</span>` : '');
 const stufeVon = (id) => speicher.stufen?.[id] || 'mittel';
 
 function fortschrittRing(t) {
@@ -424,7 +424,7 @@ function themaBlock(t) {
       ${u.length ? fortschrittRing(t) : ''}
     </a>
     ${u.length ? `<div class="tb-liste">${u.map((m) => uebungZeile(m)).join('')}</div>` : '<p class="tb-leer">Übungen folgen.</p>'}
-    ${w.length || arbeitVon(t) ? `<div class="tb-werkzeuge">${arbeitVon(t) ? `<a href="${arbeitVon(t).href}">${icon('liste')}Teste dich</a>` : ''}${werkzeugKnoepfe(w)}</div>` : ''}
+    ${w.length || arbeitVon(t) ? `<div class="tb-werkzeuge">${arbeitVon(t) ? `<a href="${arbeitVon(t).href}">${icon('liste')}Teste dich</a>` : ''}${werkzeugKnoepfe(w, true)}</div>` : ''}
   </article>`;
 }
 
@@ -454,8 +454,8 @@ function themaSeite(id) {
       <div class="ts-titel">
         <span><h1>${t.titel}</h1><p>${t.inhalte}</p></span>
         ${u.length ? `<span class="ts-zahlen">${fortschrittRing(t)}<span><b>${geloest}</b> Aufgaben gelöst</span></span>` : ''}
-        ${werkzeugKnoepfe(w)}
       </div>
+      ${werkzeugKnoepfe(w, true)}
     </div>
     <div class="ts-inhalt">
       ${lernen.length ? `<h2>Lernen</h2><div class="ts-liste">${lernen.map((m) => uebungZeile(m, { mitStufen: true })).join('')}</div>` : ''}
@@ -768,7 +768,7 @@ if (window.LP_ZURUECK) LP_ZURUECK.eltern = () => {
 };
 function leseRoute() {
   const teile = location.hash.replace(/^#\/?/, '').split('/').filter(Boolean).map((x) => { try { return decodeURIComponent(x); } catch { return x; } });
-  if (teile[0] === 'b' && bereich(teile[1])) return { seite: 'bereich', bereich: teile[1], jahrgang: teile[2] || jahrgangVon(speicher.klasse) };
+  if (teile[0] === 'b' && bereich(teile[1])) return { seite: 'bereich', bereich: teile[1], jahrgang: JAHRGAENGE.some((j) => j.id === teile[2]) ? teile[2] : jahrgangVon(speicher.klasse) };
   if (teile[0] === 't' && thema(teile[1])) { const t = thema(teile[1]); return { seite: 'thema', id: t.id, bereich: t.bereich, jahrgang: t.jahrgang }; }
   if (teile[0] === 'ueben') {
     const t = alleThemen().find((x) => x.module.some((m) => m.id === teile[1]));
@@ -821,6 +821,7 @@ async function zeigeSeite() {
   werkzeugBetreten(r.seite);
   if (r.seite === 'grafik') await grafikSeite();
   if (r.seite === 'raum') await raumSeite();
+  if (werkzeugStart === null) werkzeugBetreten(r.seite); // die Startbeispiele allein sind keine Sitzung
   if (r.seite === 'rechner') { const start = await RECHNER[r.rechner](); aufraeumen = start(ansicht, { speicher, sichern }); }
   if (r.seite === 'wegweiser') ansicht.innerHTML = '<iframe class="app-rahmen" src="apps/wegweiser/index.html" title="Gleichungen lösen – Wegweiser"></iframe>';
   if (r.seite === 'ableiten') ansicht.innerHTML = '<iframe class="app-rahmen" src="apps/ableiten/index.html" title="Grafisches Ableiten" allow="fullscreen"></iframe>';

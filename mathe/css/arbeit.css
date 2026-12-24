@@ -290,6 +290,7 @@ body[data-rechner-sperre="1"] #knopfRechner { opacity: .4; }
   .arb-konfig .arb-karte-gross > .arb-themen { grid-column: 1; grid-row: 3 / 5; max-height: calc(100vh - 250px); overflow-y: auto; scrollbar-width: thin; }
   .arb-konfig .arb-karte-gross > .arb-reihen { grid-column: 2; grid-row: 1 / 4; grid-template-columns: 1fr; position: sticky; top: calc(var(--kh, 60px) + 16px); }
   .arb-konfig .arb-karte-gross > #arbBauen { grid-column: 2; grid-row: 4; align-self: end; }
+  .arb-konfig .arb-karte-gross > #arbHinweis { grid-column: 2; grid-row: 5; }
 }
 .arb-gruppe summary small { white-space: nowrap; }
 

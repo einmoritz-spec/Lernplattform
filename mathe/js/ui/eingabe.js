@@ -68,7 +68,7 @@ export function symbolleisteFuer(input, satz = SYMBOLE) {
     // Desktop: in Aufgaben eigene Zeile direkt unter den Eingabefeldern (verdeckt nichts), sonst schwebend neben/unter dem Feld
     input.addEventListener('focus', () => {
       aktiv = input;
-      const l = symbolleiste(satz), reihe = input.closest('.felder, .menge');
+      const l = symbolleiste(satz), reihe = input.closest('.felder, .menge, .lo-haupt');
       if (reihe) {
         l.classList.remove('schwebend'); l.classList.add('an', 'inline');
         l.style.left = l.style.top = '';

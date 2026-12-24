@@ -104,7 +104,7 @@ function konfigurator(host, ktx, vorThema) {
         <div><h3>Ablauf</h3>${seg('m', k.m)}</div>
       </div>
       <button class="knopf haupt gross" id="arbBauen">${icon('liste')}Zusammenstellen</button>
-      <p class="arb-hinweis" id="arbHinweis">Wähle oben mindestens ein Thema.</p>
+      <p class="arb-hinweis" id="arbHinweis">Wähle mindestens ein Thema.</p>
     </div>
   </section>`;
   laufendKnoepfe(host, ktx);

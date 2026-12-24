@@ -9,10 +9,13 @@ import { icon } from './icons.js';
 // Länge des sichtbaren Textes ohne Formeln und Bilder (lange Antworten stehen am Handy untereinander)
 const textLaenge = (t) => String(t).replace(/\\\(.*?\\\)/g, '').replace(/<(svg|style)[\s\S]*?<\/\1>/g, '').replace(/<[^>]*>/g, '').trim().length;
 
+// „y-Achse“ nicht am Bindestrich umbrechen
+const zusammen = (t) => String(t).replace(/(^|[\s(„])([a-zA-Z])-(?=[A-ZÄÖÜa-zäöü]{3})/g, '$1$2\u2011');
+
 export function baueEingabe(s, ein, li) {
   const e = s.eingabe;
   if (e.art === 'auswahl') {
-    ein.innerHTML = `<div class="auswahl${e.optionen.some((o) => textLaenge(o.text) > 26) ? ' lang' : ''}">${e.optionen.map((o) => `<button class="option" data-opt="${o.id}">${mitFormeln(o.text)}</button>`).join('')}</div>`;
+    ein.innerHTML = `<div class="auswahl${e.optionen.some((o) => textLaenge(o.text) > 26) ? ' lang' : ''}">${e.optionen.map((o) => `<button class="option" data-opt="${o.id}">${mitFormeln(zusammen(o.text))}</button>`).join('')}</div>`;
     return () => null;
   }
   if (e.art === 'felder') {
