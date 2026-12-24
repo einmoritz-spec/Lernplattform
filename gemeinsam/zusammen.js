@@ -11,7 +11,7 @@
   const S = Storage.prototype, setRoh = S.setItem;
 
   /* ---------- Mischen ---------- */
-  const ATOM = { 'gsp.planungen': 'stunde', 'gsp.einheiten': 'einheit', 'gsp.zettel': 'zettel' };
+  const ATOM = { 'gsp.planungen': 'stunde', 'gsp.einheiten': 'einheit', 'gsp.zettel': 'zettel', 'lernplattform:zettelFest': 'zettel' };
   const MENGEN = new Set(['ids', 'gezogen', 'stunden']); // Felder mit Listen aus ids: Reihenfolge zweitrangig, Einträge zählen
   const txt = (v) => JSON.stringify(v);
   const gleich = (a, b) => a === b || txt(a) === txt(b);
@@ -118,6 +118,7 @@
         if (erg !== jetzt) uebernehmen(erg); else merken();
       },
       abgleichen() { a.sichern(); },
+      jetzt: () => txt(holen()),
     };
     ablagen.set(key, a);
     return a;
@@ -145,6 +146,9 @@
 
   /* ---------- Speicherwache ---------- */
   const offen = new Map(); // was noch nicht gespeichert werden konnte: Name → erneut versuchen
+  const werte = new Map(); // localStorage ohne Ablage: der Wert, der nicht mehr hineinpasste
+  /* Stand im Arbeitsspeicher, der nicht gespeichert werden konnte (für die Sicherungsdatei) */
+  const ungespeichert = () => Object.fromEntries([...offen.keys()].filter((n) => n.startsWith('ls:')).map((n) => { const k = n.slice(3), a = ablagen.get(k); return [k, a ? a.jetzt() : werte.get(k)]; }).filter(([, v]) => v != null));
   let tafel = null, uhr = 0;
   const CSS = `.spw{position:fixed;left:50%;top:calc(12px + env(safe-area-inset-top));transform:translateX(-50%);z-index:2500;display:flex;align-items:center;gap:10px;width:max-content;max-width:calc(100vw - 20px);box-sizing:border-box;min-height:46px;padding:7px 8px 7px 16px;border-radius:16px;background:#b3261e;color:#fff;font-size:14px;line-height:1.3;font-weight:600;box-shadow:0 10px 32px rgba(0,0,0,.28)}
 .spw svg{width:19px;height:19px;flex:none;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
@@ -172,6 +176,7 @@
     if (this !== window.localStorage || !zaehlt(k)) return setRoh.call(this, k, v);
     try { setRoh.call(this, k, v); ok('ls:' + k); } catch (x) {
       const vorher = lies(k), a = ablagen.get(k);
+      werte.set(k, String(v));
       fehler('ls:' + k, () => {
         if (a) { a.sichern(); return !offen.has('ls:' + k); } // schreibt den jetzigen Stand (und meldet sich selbst ab)
         if (lies(k) !== vorher) return true;                   // inzwischen neu geschrieben
@@ -183,6 +188,6 @@
   /* Browser bitten, die Daten nicht von selbst zu löschen (Chrome, Samsung, Safari: ohne Rückfrage) */
   if (!/firefox/i.test(navigator.userAgent)) navigator.storage?.persist?.().catch(() => {});
 
-  window.Zusammen = { setRoh: (k, v) => setRoh.call(localStorage, k, v), mischen, mischenText, einarbeiten, ablage, aendern, alleSichern, basis, ATOM, BDB };
-  window.Speicherwache = { fehler, ok, versuchen };
+  window.Zusammen = { setRoh: (k, v) => setRoh.call(localStorage, k, v), mischen, mischenText, einarbeiten, ablage, aendern, alleSichern, basis, ATOM, BDB, ungespeichert };
+  window.Speicherwache = { fehler, ok, versuchen, offen: () => [...offen.keys()] };
 })();

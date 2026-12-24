@@ -3,6 +3,7 @@
    Alles bleibt im Browser dieses Geräts. Sichern/Laden als Datei; Laden legt immer eine neue Klasse an. */
 (() => {
   const { D, $, $$, ic, esc, uid, speichern, klasse, klasseAnlegen, weg, wegSetzen, niveau } = KL;
+  const DRUCK = "M6 9V3h12v6M6 18H4v-7h16v7h-2M7 14h10v7H7z";
   let el, auge = false, regelTyp = "nein";
 
   function aufraeumen(k, id) {
@@ -13,14 +14,97 @@
     if (k.aktuell) k.aktuell.gruppen = k.aktuell.gruppen.map(g => g.filter(x => x !== id)).filter(g => g.length);
     (k.teams || []).forEach(t => t.gruppen = t.gruppen.map(g => g.filter(x => x !== id)).filter(g => g.length));
   }
-  function hinzu(k, text) {
-    const da = new Set(k.kinder.map(c => c.name.toLowerCase()));
-    text.split(/[\n,;]+/).map(s => s.trim()).filter(Boolean).forEach(n => {
-      if (da.has(n.toLowerCase())) return; da.add(n.toLowerCase());
-      k.kinder.push({ id: uid(), name: n, n: {} });
+  /* Eingefügte Namen: je Zeile ein Kind; „Nachname, Vorname“ und Tabellenzeilen werden erkannt, Nummern und Aufzählungszeichen fallen weg.
+     Nur wenn alles in einer Zeile steht, trennen Komma und Strichpunkt mehrere Kinder. Der Nachname wird nicht gespeichert. */
+  const rein = s => s.replace(/^[\s"]*(?:(?:[-–—*•·‣◦▪○●☐□]|\d{1,3}\s*[.):]|\d{1,3}(?=\s))\s*)*/, "").replace(/["\s]+$/, "").replace(/\s+/g, " ");
+  function zerlegen(text) {
+    const zeilen = text.split(/\r?\n/).filter(z => z.trim()), nur = vor => ({ vor, nach: "" });
+    if (zeilen.length === 1 && !zeilen[0].includes("\t")) return zeilen[0].split(/[,;]/).map(rein).filter(Boolean).map(nur);
+    let iVor = 1, iNach = 0;
+    return zeilen.flatMap((z, nr) => {
+      const tab = z.includes("\t"), t = z.split(tab ? "\t" : /[,;]/).map(rein).filter(c => c && !/^(\d.*|[mwd])$/i.test(c));
+      if (!nr && t.some(c => /^(vorname|nachname|familienname)$/i.test(c))) { // Kopfzeile bestimmt die Reihenfolge
+        iVor = Math.max(0, t.findIndex(c => /^vorname$/i.test(c))); iNach = t.findIndex(c => /name$/i.test(c) && !/^vorname$/i.test(c)); return [];
+      }
+      if (t.length < 2 || (!tab && t.length > 2)) return t.map(nur);
+      return [{ vor: t[iVor] || t[0], nach: t[iNach] || "" }];
     });
-    speichern();
   }
+  /* Wer schon in der Klasse ist, kommt nicht noch einmal dazu. Gleiche Vornamen bleiben erhalten und werden unterscheidbar: „Leon M.“, sonst „Leon 2“. */
+  function hinzu(k, text) {
+    const L = s => s.toLowerCase(), liste = zerlegen(text), frei = new Set(k.kinder), neu = [], schon = [];
+    const passt = (c, e) => {
+      const n = L(c.name), v = L(e.vor); if (n === v) return 2; if (!n.startsWith(v + " ")) return 0;
+      const rest = n.slice(v.length + 1); if (/^\d+$/.test(rest)) return 1;
+      return !/^\p{L}{1,3}\.$/u.test(rest) ? 0 : !e.nach ? 1 : L(e.nach).startsWith(rest.slice(0, -1)) ? 3 : 0;
+    };
+    for (const stufe of [3, 2, 1]) for (const e of liste) { const c = !e.da && [...frei].find(c => passt(c, e) === stufe); if (c) { e.da = c; frei.delete(c); } }
+    const namen = new Set(k.kinder.map(c => L(c.name)));
+    for (const e of liste) {
+      if (e.da) { schon.push(e.da.name); continue; }
+      const gleiche = liste.filter(x => L(x.vor) === L(e.vor)), mehrfach = gleiche.length > 1 || k.kinder.some(c => passt(c, { vor: e.vor, nach: "" }));
+      let name = e.vor;
+      if (mehrfach && e.nach) {
+        let l = 1; while (l < 3 && gleiche.some(x => x !== e && x.nach && L(x.nach) !== L(e.nach) && L(x.nach).startsWith(L(e.nach.slice(0, l))))) l++;
+        name = `${e.vor} ${e.nach.slice(0, l)}.`;
+      }
+      const basis = name; for (let i = 2; namen.has(L(name)); i++) name = `${basis.replace(/\.$/, "")} ${i}`;
+      namen.add(L(name)); const c = { id: uid(), name, n: {} }; k.kinder.push(c); neu.push({ c, vor: L(e.vor) });
+    }
+    if (neu.length) speichern();
+    melden(k, neu, schon);
+  }
+  function melden(k, neu, schon) {
+    const kurz = l => l.slice(0, 6).join(", ") + (l.length > 6 ? ` und ${l.length - 6} weitere` : "");
+    const vornamen = new Set(neu.map(x => x.vor));
+    const doppelt = k.kinder.map(c => c.name).filter(n => [...vornamen].some(v => { const l = n.toLowerCase(); return (l === v || l.startsWith(v + " ")) && k.kinder.filter(c => { const m = c.name.toLowerCase(); return m === v || m.startsWith(v + " "); }).length > 1; }));
+    const teile = [];
+    if (schon.length) teile.push(schon.length === 1 && !neu.length ? `${schon[0]} ist schon in der Liste. Zweites Kind? Schreib z. B. „${schon[0]} K.“` : `Schon in der Liste: ${kurz(schon)}`);
+    if (doppelt.length) teile.push(`Gleicher Vorname: ${kurz(doppelt)}`);
+    if (!teile.length) return;
+    $(".ab-meldung")?.remove();
+    const m = document.createElement("div"); m.className = "ab-meldung kw-li-meldung"; m.setAttribute("role", "status"); m.textContent = teile.join(" · ");
+    document.body.append(m); setTimeout(() => m.remove(), 6000);
+  }
+  /* Kind entfernen, mit „Rückgängig“: Platz in der Liste, Regeln, Gruppen und Sitzplätze kommen zurück */
+  const BETROFFEN = ["regeln", "fest", "gezogen", "sitz", "aktuell", "teams"];
+  function entfernen(k, c) {
+    const stelle = k.kinder.indexOf(c), alt = structuredClone(Object.fromEntries(BETROFFEN.map(f => [f, k[f]])));
+    k.kinder = k.kinder.filter(x => x !== c); aufraeumen(k, c.id); speichern(); zeichne();
+    ABFrage.rueckgaengig(`${c.name} entfernt`, () => {
+      if (k.kinder.some(x => x.id === c.id)) return;
+      k.kinder.splice(stelle, 0, c); for (const f of BETROFFEN) if (alt[f] !== undefined) k[f] = alt[f];
+      speichern(); if (el) zeichne();
+    });
+  }
+
+  /* ---------- Namens- und Abhakliste drucken: A4 hoch, Namen und leere Spalten ---------- */
+  const SPALTEN = 6;
+  function druckPop(knopf, k) {
+    const e = KL.einst("liste", { titel: "", koepfe: [] });
+    KL.pop(knopf, `<div class="kw-pop-titel">Namensliste drucken</div><div class="kw-pop-neu"><input data-titel placeholder="Titel, z. B. Wandertag" maxlength="50" value="${esc(e.titel)}" aria-label="Titel"></div>
+      <div class="kw-li-koepfe">${Array.from({ length: SPALTEN }, (_, i) => `<input data-i="${i}" maxlength="14" value="${esc(e.koepfe[i] || "")}" placeholder="Spalte ${i + 1}" aria-label="Überschrift Spalte ${i + 1}">`).join("")}</div>
+      <button class="kw-knopf haupt" data-los>${ic(DRUCK)}Drucken</button>`, p => {
+      p.oninput = ev => { const t = ev.target; if (t.dataset.titel != null) e.titel = t.value; else e.koepfe = $$("[data-i]", p).map(x => x.value); speichern(); };
+      const los = () => { p.remove(); drucken(k, e); };
+      $("[data-los]", p).onclick = los; p.onkeydown = ev => { if (ev.key === "Enter" && ev.target.matches("input")) los(); };
+    });
+  }
+  function druckHtml(k, e) {
+    const kl = /^klasse\b/i.test(k.name) ? k.name : "Klasse " + k.name, titel = [kl, e.titel.trim()].filter(Boolean).join(" · ");
+    const leer = "<td></td>".repeat(SPALTEN);
+    return `<!DOCTYPE html><html lang="de"><head><meta charset="utf-8"><base href="${esc(new URL(".", location.href).href)}"><title>${esc(titel)}</title><style>@font-face{font-family:Andika;src:url(fonts/andika-latin-400-normal.woff2)}@font-face{font-family:Nunito;font-weight:800;src:url(fonts/nunito-latin-800-normal.woff2)}
+@page{size:A4 portrait;margin:12mm 14mm}html,body{margin:0}body{font-family:Andika,sans-serif;color:#111}h1{margin:0 0 5mm;font:800 15pt Nunito,sans-serif;text-align:left}
+table{width:100%;border-collapse:collapse;table-layout:fixed}th,td{border:.25mm solid #555;height:7.6mm;padding:0 2mm;font-size:11.5pt;font-weight:400;text-align:left;overflow:hidden;white-space:nowrap}
+thead th{font:800 9pt Nunito,sans-serif;height:9mm;white-space:normal;overflow-wrap:anywhere;vertical-align:bottom;padding-bottom:1mm}.nr{width:9mm;text-align:right}.n{width:48mm}tr{break-inside:avoid}</style></head><body><h1>${esc(titel)}</h1>
+<table><thead><tr><th class="nr"></th><th class="n">Name</th>${Array.from({ length: SPALTEN }, (_, i) => `<th>${esc(e.koepfe[i] || "")}</th>`).join("")}</tr></thead><tbody>${k.kinder.map((c, i) => `<tr><td class="nr">${i + 1}</td><td class="n">${esc(c.name)}</td>${leer}</tr>`).join("")}</tbody></table></body></html>`;
+  }
+  function drucken(k, e) {
+    const f = document.createElement("iframe"); f.style.cssText = "position:fixed;width:0;height:0;border:0;right:0;bottom:0"; f.srcdoc = druckHtml(k, e);
+    f.onload = async () => { const w = f.contentWindow; try { await f.contentDocument.fonts?.ready; } catch { } const alt = document.title; document.title = f.contentDocument.title; try { w.focus(); w.print(); } finally { document.title = alt; } setTimeout(() => f.remove(), 60000); };
+    document.body.append(f);
+  }
+
   /* nach dem Aufrücken: wer nicht mehr zum Bereich der Klasse passt (nur gemischte Klasse, nur dezent; nichts wird umgestellt) */
   const jgHinweis = (c, jg) => { const j = KL.jahrgang(c); return !j || jg.includes(j) ? "" : j === 5 ? `<i class="kw-jg-aus" data-tip="Weitere Schule – nur von Hand entfernen">weiter</i>` : `<i class="kw-jg-aus" data-tip="Jahrgang ${j} – gehört nicht mehr zum Bereich dieser Klasse">${j}</i>`; };
   function sichern(k) {
@@ -74,6 +158,7 @@
           <button class="kw-rund" id="kwLiNeuK" data-tip="Neue Klasse">${ic("M12 5v14M5 12h14")}</button></div>
         <div class="kw-li-werkz">
           <button class="kw-knopf ${auge ? "an" : ""}" id="kwLiAuge">${ic(auge ? KL.AUGE : KL.AUGE_ZU)}${auge ? "Niveaus und Gruppen ausblenden" : "Niveaus und Gruppen zeigen"}</button>
+          ${k.kinder.length ? `<button class="kw-rund" id="kwLiDruck" data-tip="Namensliste drucken" aria-label="Namensliste drucken">${ic(DRUCK)}</button>` : ""}
           <button class="kw-rund" id="kwLiUmb" data-tip="Klasse umbenennen">${ic("M4 20h4L19 9l-4-4L4 16zM13.5 6.5l4 4")}</button>
           <button class="kw-rund" id="kwLiSichern" data-tip="Als Datei sichern">${ic("M12 4v12M7 11l5 5 5-5M5 21h14")}</button>
           <button class="kw-rund" id="kwLiLaden" data-tip="Datei laden (neue Klasse)">${ic("M12 20V8M7 13l5-5 5 5M5 3h14")}</button>
@@ -125,6 +210,7 @@
     $("#kwLiLoesch", el).onclick = ev => KL.pop(ev.currentTarget, `<div class="kw-pop-titel">Klasse „${esc(k.name)}“ löschen?</div><div class="kw-pop-text">Alle Namen, Niveaus, Regeln, Teams, Sitzpläne, Einstellungen und der Tagesplan dieser Klasse kommen für 30 Tage in den Papierkorb (Menü › Papierkorb) und werden dann gelöscht.</div><button class="kw-knopf gefahr" data-ok>${ic("M4 7h16M10 11v6M14 11v6M6 7l1 13h10l1-13M9 7V4h6v3")}Löschen</button>`, p => {
       $("[data-ok]", p).onclick = () => { Papierkorb.hinein("tafelklasse", k.name, { e: k }).then(da => { if (!da) return; D.klassen = D.klassen.filter(x => x.id !== k.id); D.aktiv = D.klassen[0]?.id || null; speichern(); p.remove(); KL.neu(); }); };
     });
+    $("#kwLiDruck", el)?.addEventListener("click", ev => druckPop(ev.currentTarget, k));
     $("#kwLiSichern", el).onclick = () => sichern(k);
     $("#kwLiLaden", el).onclick = () => $("#kwLiDatei", el).click();
     $("#kwLiDatei", el).onchange = e => e.target.files[0] && laden(e.target.files[0]);
@@ -138,7 +224,7 @@
       if (jb) { const n = +jb.dataset.j; if (KL.jahrgang(c) === n) Schuljahr.loesche(c); else Schuljahr.setze(c, n); speichern(); zeichne(); return; }
       const p = e.target.closest(".kw-punkte button");
       if (p) { c.n = { ...(c.n || {}), [p.parentElement.dataset.sp]: +p.dataset.v }; speichern(); zeichne(); return; }
-      if (e.target.closest("[data-weg]")) { k.kinder = k.kinder.filter(x => x !== c); aufraeumen(k, c.id); speichern(); zeichne(); }
+      if (e.target.closest("[data-weg]")) entfernen(k, c);
     };
     tb.onchange = e => {
       if (e.target.matches("[data-da]")) { const id = e.target.closest("tr").dataset.id; wegSetzen(id, !e.target.checked, k); zeichne(); }

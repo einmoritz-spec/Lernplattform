@@ -154,6 +154,33 @@ function ueberlappt(svg, br = []) {
   } finally { messSvg.innerHTML = ""; messSvg.setAttribute("width", "10"); messSvg.setAttribute("height", "10"); messSvg.removeAttribute("viewBox"); }
   });
 }
+/* Maß für die Mindestbreite beim Ziehen: kleinste Schrift (pt) und wie viele Texte ineinanderlaufen.
+   Strenger als ueberlappt(), das schon fertige Blätter umbaut und deshalb nur deutliche Fälle zählt. */
+function lesemass(svg, br = []) {
+  if (typeof document === "undefined" || !svg) return { pt: Infinity, ueber: 0 };
+  return gemessen("l", svg, br.join(), () => {
+    messVorbereiten();
+    messSvg.setAttribute("viewBox", "0 0 100 100"); messSvg.setAttribute("width", "1000"); messSvg.setAttribute("height", "1000");
+    messSvg.innerHTML = svg;
+    try {
+      let pt = Infinity, ueber = 0; const T = [], oben = messSvg.getBoundingClientRect().top / 10;
+      for (const el of messSvg.querySelectorAll("text")) {
+        if (!el.textContent.trim()) continue;
+        const q = el.getBoundingClientRect(), m = el.getScreenCTM(), fs = parseFloat(el.getAttribute("font-size"));
+        if (m && fs > 0) pt = Math.min(pt, fs * Math.hypot(m.a, m.b) / 10 / PT);
+        const h = q.height / 10, o = q.top / 10 - oben;
+        let n = 0; while (n < br.length && br[n] <= o + h / 2) n++;
+        T.push({ l: q.left / 10, r: q.right / 10, o: o + h * .2, u: o + h * .8, n });
+      }
+      for (let i = 0; i < T.length; i++) for (let j = i + 1; j < T.length; j++) {
+        const a = T[i], b = T[j];
+        if (a.n !== b.n || (Math.abs(a.l - b.l) < .4 && Math.abs(a.o - b.o) < .4)) continue;
+        if (Math.min(a.u, b.u) - Math.max(a.o, b.o) > .35 * Math.min(a.u - a.o, b.u - b.o) && Math.min(a.r, b.r) - Math.max(a.l, b.l) > -.6) ueber++;   // auch Texte, die ohne Lücke aneinanderstoßen
+      }
+      return { pt, ueber };
+    } finally { messSvg.innerHTML = ""; messSvg.setAttribute("width", "10"); messSvg.setAttribute("height", "10"); messSvg.removeAttribute("viewBox"); }
+  });
+}
 function ueberstand(svg, w) {
   if (typeof document === "undefined" || !svg) return 0;
   return gemessen("s", svg, w, () => {
@@ -484,6 +511,7 @@ function layoutEinfach(doc, o = {}) {
       const def = B[t.b.typ];
       const hatNr = s.nummern !== false && t.b.nr !== false && (def.nummer || (def.anw !== undefined && (t.b.anw || "").trim()));
       t.nr = hatNr ? ++nr : 0;
+      if (t.b.typ === "linie" && t.b.art === "schere") nr = 0;   // nach der Schnittlinie beginnt ein neuer Teil: wieder bei 1
       t.x = xx; t.w = z.teile.length === 1 && t.f < 1 ? w : w; t.r = rendere(t.b, ctxBaustein(c0, t.b, w), t.nr);
       // Text ohne eigene Breite: Rahmen nur so breit wie der Text (Ausrichtung bleibt erhalten)
       if (t.b.typ === "text" && t.f > .999 && t.r.nw && !t.r.kopfH && t.b.align !== "block" && t.r.nw + .6 < w - .01) {
@@ -518,7 +546,9 @@ function layoutEinfach(doc, o = {}) {
   let seite; seite = neueSeite(G0);
   const oben = i => m + (i === 0 && k.h ? k.h + 5 : 0);
   let y = oben(0);
-  const setze = (t, off, h) => seite.stuecke.push({ b: t.b, x: m + t.x, y, w: t.w, off, h, ganz: t.r.h, r: t.r, nr: t.nr, sp: seite });
+  const setze = (t, off, h, kz) => seite.stuecke.push({ b: t.b, x: m + t.x, y, w: t.w, off, h, ganz: t.r.h, r: t.r, nr: t.nr, sp: seite, ...(kz ? { kz } : {}) });
+  /* Tabelle mit Kopfzeile: auf jeder Folgeseite die Kopfzeile wiederholen (erste Zeile zwischen Anweisung und erstem Umbruch) */
+  const kopfZeile = t => { const r = t.r, y0 = r.kopfH || 0, y1 = r.br[0]; return t.b.typ === "tabelle" && t.b.kopf && r.br.length > 1 && y1 - y0 < 60 ? { y: y0, h: y1 - y0 } : null; };
   /* Frei liegende Bilder (Umbruch „Oben und unten“, Standard) halten ihren Streifen frei: der Inhalt rückt darunter weiter */
   const heftVon = nr => { const vorn = !s.duplex || nr % 2 === 0; return { dx: !heftOben && vorn ? heft : 0, dy: heftOben && vorn ? heft : 0 }; };
   const hindCache = new Map();
@@ -557,17 +587,19 @@ function layoutEinfach(doc, o = {}) {
       const ganzePassen = z.h <= unten - oben(seite.nr + 1) + .01;
       if (n < 400 && ganzePassen && !amAnfang(unten) && !(z.teile.length === 1 && TEILBAR.has(z.teile[0].b.typ))) { neu = weiter(unten) || neu; continue; }
       if (teilbar) {
-        const t = z.teile[0]; let off = 0;
+        const t = z.teile[0], kz = kopfZeile(t); let off = 0;
         for (let q = 0; ; q++) {
           const unten = untenV(), ende = q > 400 ? unten : bandEnde(y, unten), rest = t.r.h - off;
-          if (y + rest <= ende + .01) { setze(t, off, rest); y += rest + ABSTAND; break; }
-          const platz = ende - y;
-          const bruch = [...t.r.br].reverse().find(p => p > off + Math.max(8, t.r.kopfH + 4) && p - off <= platz && p < t.r.h - 1);
+          const k = kz && off > kz.y + kz.h - .5 ? kz : null, kh = k ? k.h : 0;   // Folgeseite: Platz für die Kopfzeile
+          if (y + kh + rest <= ende + .01) { y += kh; setze(t, off, rest, k); y += rest + ABSTAND; break; }
+          const platz = ende - y - kh;
+          /* die Kopfzeile bleibt nie allein unten auf der Seite stehen */
+          const bruch = [...t.r.br].reverse().find(p => p > off + Math.max(8, t.r.kopfH + 4) && p - off <= platz && p < t.r.h - 1 && !(kz && p <= kz.y + kz.h + .5));
           if (bruch == null) {
             if (q < 400 && !amAnfang(unten)) { weiter(unten); continue; }
-            const h = Math.min(rest, ende - y); setze(t, off, h); off += h; weiter(unten); if (off >= t.r.h - .01) break; continue;
+            y += kh; const h = Math.min(rest, ende - y); setze(t, off, h, k); off += h; weiter(unten); if (off >= t.r.h - .01) break; continue;
           }
-          setze(t, off, bruch - off); off = bruch; weiter(unten);
+          y += kh; setze(t, off, bruch - off, k); off = bruch; weiter(unten);
         }
         break;
       }
@@ -608,6 +640,11 @@ function seiteSvg(L0, p, doc, o = {}) {
       const y0 = st.r.bogen ? st.y : st.off > 0 && !st.r.kante ? st.y + .3 : st.y - .4, y1 = st.y + st.h + (st.r.bogen ? 0 : .4);
       defs += `<clipPath id="${id}"><rect x="${r2(st.x - 3)}" y="${r2(y0)}" width="${r2(st.w + 6)}" height="${r2(y1 - y0)}"/></clipPath>`;
       svg += `<g clip-path="url(#${id})"><g${o.id === "e" ? ` data-b="${st.b.id}"` : ""} transform="translate(${r2(st.x)} ${r2(st.y - st.off)})">${st.r.svg}</g></g>`;
+      if (st.kz) {
+        const ky = st.y - st.kz.h;
+        defs += `<clipPath id="${id}k"><rect x="${r2(st.x - 3)}" y="${r2(ky - .4)}" width="${r2(st.w + 6)}" height="${r2(st.kz.h + .4)}"/></clipPath>`;
+        svg += `<g clip-path="url(#${id}k)"><g transform="translate(${r2(st.x)} ${r2(ky - st.kz.y)})">${st.r.svg}</g></g>`;
+      }
     }
   });
   /* Ausschneidebögen (r.bogen = { sp, zeilen }): Schnittlinien auf dem Papierraster, von Papierkante zu Papierkante.
@@ -731,5 +768,5 @@ function kartenBogenVar(c, d, sp, anzahl, hoehen, zeichne) {
   }
   return { h: y, svg, br, zonen, kante: true };
 }
-Object.assign(AB, { kartenBogenVar, lesbarWie, lesbarRef, bogen, bogenKasten, kartenBogen, BOGEN_BLATT, cacheLeeren: () => cache.clear(), nummer, NR_STILE, ueberstand, ueberlappt, skaliert, skFaktor, ctxBaustein, layout, seiteSvg, rendere, masse, ausgabeMass, ctxBasis, kopfRender: kopf, anweisung, BRUCH, ABSTAND, bruch });
+Object.assign(AB, { kartenBogenVar, lesbarWie, lesbarRef, bogen, bogenKasten, kartenBogen, BOGEN_BLATT, cacheLeeren: () => cache.clear(), lesemass, nummer, NR_STILE, ueberstand, ueberlappt, skaliert, skFaktor, ctxBaustein, layout, seiteSvg, rendere, masse, ausgabeMass, ctxBasis, kopfRender: kopf, anweisung, BRUCH, ABSTAND, bruch });
 })();

@@ -48,6 +48,7 @@ const kZiel = n => { const f = [[1, 0], [0, 1]]; while (f.length < n) f.push([f[
 function ketteGen(d) {
   const n = +d.laenge || 5, max = +d.max || 100, auf = d.aufbau || "rechnen", sch = +d.schritt || 1, anz = d.n || 4;
   standards(d, KETTE_ANW, KETTE_FRAGE, auf);
+  d.passt = null;
   const [fa, fb] = kZiel(n), bez = Array.from({ length: n - 2 }, (_, i) => [i, i + 1, i + 2]);
   const passt = (a, b) => a * fa + b * fb <= max;
   const start = () => { for (let t = 0; t < 400; t++) { const a = z(0, Math.max(1, Math.floor(max / (fa + fb))) * 2), b = z(0, Math.max(1, Math.floor(max / (fa + fb)))); if (passt(a, b) && a * fa + b * fb >= max * .3) return [a, b]; } return [1, 1]; };
@@ -62,12 +63,14 @@ function ketteGen(d) {
   }
   d.loesungen = null;
   if (["start1", "start2", "gleich"].includes(auf)) {
+    /* Anzahl und Schritt an „Zielzahl bis“ koppeln: auch die letzte Kette bleibt darunter */
+    const zuw = auf === "start1" ? fa : auf === "start2" ? fb : fa + fb, [k, st] = AB.imRaum(anz, sch, (k, s) => (k - 1) * s * zuw <= max);
     let [a, b] = start();
-    if (auf === "gleich") { const m = Math.max(1, Math.floor(max / (fa + fb) / anz)); a = b = z(1, m); }
-    for (let t = 0; t < 200 && !passt(a + (auf === "start1" ? (anz - 1) * sch : 0), b + (auf === "start2" ? (anz - 1) * sch : 0)); t++) [a, b] = [Math.max(0, a - 1), Math.max(0, b - 1)];
-    const st = Math.max(1, auf === "gleich" ? (+d.schritt || 1) : sch);
-    d.items = Array.from({ length: anz }, (_, i) => {
-      const aa = auf === "start1" ? a + i * sch : auf === "gleich" ? a + i * st : a, bb = auf === "start2" ? b + i * sch : auf === "gleich" ? b + i * st : b;
+    if (auf === "gleich") { const m = Math.max(1, Math.floor(max / (fa + fb) / k)); a = b = z(1, m); }
+    for (let t = 0; t < 2000 && !passt(a + (auf !== "start2" ? (k - 1) * st : 0), b + (auf !== "start1" ? (k - 1) * st : 0)); t++) [a, b] = [Math.max(0, a - 1), Math.max(0, b - 1)];
+    d.passt = k < anz || st < sch ? [k, st] : null;
+    d.items = Array.from({ length: k }, (_, i) => {
+      const aa = auf === "start2" ? a : a + i * st, bb = auf === "start1" ? b : b + i * st;
       return { k: kette(aa, bb, n), sicht: [0, 1] };
     });
     return;
@@ -98,6 +101,7 @@ baustein("zahlenkette", {
     { t: "zahl", k: "n", l: "Anzahl", min: 1, max: 12, gen: true }, { t: "wuerfel" }],
   selbst: KETTE_SELBST,
   gen: ketteGen,
+  warnung: d => AB.raumWarnung(d),
   render(d, c) {
     if (!d.items) ketteGen(d);
     const eigen = !!d.eigen, its = d.items.map(it => { if (!(eigen && it?.eig)) return it; const W = KETTE_SELBST.werte(d, it), n0 = +d.laenge || 5; return { k: Array.from({ length: n0 }, (_, j) => W[j] ?? null), sicht: Object.keys(it.eig).map(Number) }; });
@@ -131,7 +135,7 @@ function gitterGen(d) {
   standards(d, GITTER_ANW, GITTER_FRAGE, auf);
   const pz = () => z(0, Math.max(1, Math.floor(max / 5)));
   const neu = () => { for (let t = 0; t < 400; t++) { const s = d.start0 ? 0 : z(0, Math.floor(max / 3)), r = pz(), u = pz(); const zz = s + 2 * r + 2 * u; if (zz <= max && zz >= max * .3) return [s, r, u]; } return [0, 1, 2]; };
-  d.loesungen = null;
+  d.loesungen = null; d.passt = null;
   if (auf === "ziel") {
     let ziel = Math.max(2, +d.ziel || 20); if (ziel % 2) ziel++;
     d.ziel = ziel;
@@ -144,14 +148,16 @@ function gitterGen(d) {
   if (["start", "rechts", "unten", "beide", "tausch"].includes(auf)) {
     let [s, r, u] = neu();
     const plus = auf === "start" ? 1 : auf === "beide" ? 4 : 2;
-    for (let t = 0; t < 200 && s + 2 * r + 2 * u + (anz - 1) * sch * plus > max; t++) { s = Math.max(0, s - 1); r = Math.max(0, r - 1); u = Math.max(0, u - 1); }
+    const [k, st] = auf === "tausch" ? [anz, sch] : AB.imRaum(anz, sch, (k, q) => (k - 1) * q * plus <= max);
+    d.passt = k < anz || st < sch ? [k, st] : null;
+    for (let t = 0; t < 2000 && s + 2 * r + 2 * u + (k - 1) * st * plus > max; t++) { s = Math.max(0, s - 1); r = Math.max(0, r - 1); u = Math.max(0, u - 1); }
     if (auf === "tausch") {
       // Paare: das zweite Gitter hat die getauschten Pluszahlen
       d.items = [];
-      while (d.items.length < Math.max(2, anz + anz % 2)) { let [s0, r0, u0] = neu(); if (r0 === u0) u0 = r0 + 1; d.items.push({ g: gitter(s0, r0, u0), sicht: [0, 9, 10] }, { g: gitter(s0, u0, r0), sicht: [0, 9, 10] }); }
+      while (d.items.length < Math.max(2, anz + anz % 2)) { let [s0, r0, u0] = neu(); if (r0 === u0) { u0 = r0 ? r0 - 1 : 1; s0 = Math.max(0, Math.min(s0, max - 2 * r0 - 2 * u0)); } d.items.push({ g: gitter(s0, r0, u0), sicht: [0, 9, 10] }, { g: gitter(s0, u0, r0), sicht: [0, 9, 10] }); }
       return;
     }
-    d.items = Array.from({ length: anz }, (_, i) => ({ g: gitter(s + (auf === "start" ? i * sch : 0), r + (auf === "rechts" || auf === "beide" ? i * sch : 0), u + (auf === "unten" || auf === "beide" ? i * sch : 0)), sicht: [0, 9, 10] }));
+    d.items = Array.from({ length: k }, (_, i) => ({ g: gitter(s + (auf === "start" ? i * st : 0), r + (auf === "rechts" || auf === "beide" ? i * st : 0), u + (auf === "unten" || auf === "beide" ? i * st : 0)), sicht: [0, 9, 10] }));
     return;
   }
   d.items = Array.from({ length: anz }, () => {
@@ -180,6 +186,7 @@ baustein("zahlengitter", {
     { t: "an", k: "start0", l: "Startzahl 0", gen: true, wenn: d => d.aufbau !== "ziel" && d.aufbau !== "start" },
     { t: "zahl", k: "n", l: "Anzahl", min: 1, max: 12, gen: true }, { t: "wuerfel" }],
   selbst: GITTER_SELBST,
+  warnung: d => AB.raumWarnung(d),
   gen: gitterGen,
   render(d, c) {
     if (!d.items) gitterGen(d);

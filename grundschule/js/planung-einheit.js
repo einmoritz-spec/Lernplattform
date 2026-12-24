@@ -105,6 +105,7 @@
       else if ((b = nimm("kompneu"))) kompetenzWaehlen(b, e, () => aendern(true));
       else if ((b = nimm("modul"))) { const m = b.dataset.modul; e.module = e.module.includes(m) ? e.module.filter(y => y !== m) : [...e.module, m].sort(); aendern(true); }
       else if ((b = nimm("stneu"))) { stundeAnlegen(e); aendern(true); }
+      else if ((b = nimm("stvor"))) vorhandeneWaehlen(b, e, () => aendern(true));
       else if ((b = nimm("zwl"))) {
         const i = +b.dataset.zwl, l = liste(e, "lernziele"), lm = ((e.listenMeta ||= {}).lernziele ||= []);
         window.ZielWerkstatt.oeffnen({ titel: `Lernziel ${i + 1}`, text: l[i], meta: lm[i], fach, td, klasse: e.klasse, speichern: (txt, m) => { l[i] = txt; lm[i] = m; aendern(true); } });
@@ -149,7 +150,7 @@
       <section class="pl-box"><h3 class="pe-h">Unterrichtseinheit${sLink(X.planung.buch, X.planung.seite, X.planung.tip)}</h3>
         ${lp.length ? `<div class="pe-lp">${lp.map(r => `<a class="pl-e-chip an" href="#/lehrplan/${r.key}/th/${r.k.id}"><i>TH</i>${esc(r.k.titel)}</a>`).join("")}</div>` : ""}
         ${stunden.length ? `<table class="pe-tab"><thead><tr><th></th><th>Datum</th><th>Thema und Funktion</th><th></th><th></th><th></th></tr></thead><tbody>${zeilen}</tbody></table>` : ""}
-        <button class="pl-klein" data-stneu>${IC.plus}Stunde</button></section>
+        <button class="pl-klein" data-stneu>${IC.plus}Stunde</button>${vorhandenKnopf(e)}</section>
       <section class="pl-box pe-kl"><h3 class="pe-h">Didaktische Reduktion<small>Fünf Fragen nach Klafki</small>${sLink(X.klafki.buch, X.klafki.seite, X.klafki.titel)}</h3>${kl}</section>
       ${pv}</div>`;
   }
@@ -164,6 +165,7 @@
     r.onclick = x => {
       const nimm = a => x.target.closest(`[data-${a}]`); let b;
       if ((b = nimm("stneu"))) { stundeAnlegen(e); aendern(true); }
+      else if ((b = nimm("stvor"))) vorhandeneWaehlen(b, e, () => aendern(true));
       else if ((b = nimm("pr"))) { e.pruefung = e.pruefung === b.dataset.pr ? "" : b.dataset.pr; aendern(true); }
       else if ((b = nimm("mf"))) { const l = e.mittelfristig || []; e.mittelfristig = l.includes(b.dataset.mf) ? l.filter(y => y !== b.dataset.mf) : [...l, b.dataset.mf]; aendern(true); }
       else if ((b = nimm("sthoch")) && +b.dataset.sthoch > 0) { const i = +b.dataset.sthoch; tauschen(e, i, i - 1); aendern(true); }
@@ -244,7 +246,7 @@
           return `<div class="z"><span class="nr">${i + 1}</span><a href="#/gestalten/planung/${p.id}"><b>${esc(p.titel || tt?.titel || "Stunde " + (i + 1))}</b><small>${esc(p.ziele.find(Boolean) || "")}</small></a>
             <span class="d">${esc(L().datumDe(p.datum))}</span><a class="pl-e-st-s ${ref ? "ref" : ""}" href="#/gestalten/planung/${p.id}">${ref ? "Reflektiert" : "Verlaufsplan"} ›</a>
             <span class="ak"><button data-sthoch="${i}" data-tip="Nach oben">${IC.hoch}</button><button data-strunter="${i}" data-tip="Nach unten">${IC.runter}</button><button data-stlos="${p.id}" data-tip="Aus der Einheit lösen">${IC.weg}</button></span></div>`; }).join("")}</div>` : ""}
-          <button class="pl-klein" data-stneu>${IC.plus}Stunde</button>${frei("Begründung der Artikulation …")}</section>`;
+          <button class="pl-klein" data-stneu>${IC.plus}Stunde</button>${vorhandenKnopf(e)}${frei("Begründung der Artikulation …")}</section>`;
       case "module": return `<section class="pl-box">${kopf}<div class="pl-e-chips">${LIT.kahlert.module.map(m => `<button class="pl-e-chip ${e.module.includes(m.id) ? "an" : ""}" data-modul="${m.id}">${m.id} · ${esc(m.name)}</button>`).join("")}</div></section>`;
       default: return `<section class="pl-box">${kopf}${frei("…", f.id === "sachauslese" || f.id === "bildungsinhalte")}</section>`;
     }
@@ -277,6 +279,26 @@
       };
       zeichne(""); const i = $("#peKSuch", pp); i.oninput = () => zeichne(i.value);
       pp.onclick = x => { const b = x.target.closest("[data-k]"); if (!b) return; e.kompetenzen.push(b.dataset.k); pp.remove(); fertig(); };
+    });
+  }
+
+  /* Vorhandene Stunden, die noch in keiner Einheit liegen: gleiches Fach, die zum Thema zuerst */
+  function freieStunden(e) {
+    const fach = L().themaVon(e)?.fach || e.fach;
+    return L().P.filter(p => !L().einheitVon(p) && !e.stunden.includes(p.id) && (!fach || !L().fachVon(p) || L().fachVon(p) === fach))
+      .sort((a, b) => (b.thema === e.thema) - (a.thema === e.thema) || b.geaendert - a.geaendert);
+  }
+  const vorhandenKnopf = e => freieStunden(e).length ? `<button class="pl-klein" data-stvor>${L().IC.kopie}Vorhandene Stunde</button>` : "";
+  function vorhandeneWaehlen(knopf, e, fertig) {
+    const { esc, IC, pop, themaVon, datumDe, $$ } = L(), l = freieStunden(e);
+    pop(knopf, `<div class="pl-pop-such">${IC.such}<input placeholder="Stunde suchen …"></div><div class="pl-pop-liste">${l.map(p => { const t = themaVon(p), name = p.titel || t?.titel || "Stunde"; return `<button class="pl-pop-eintrag" data-st="${p.id}" data-such="${esc((name + " " + (t?.titel || "")).toLowerCase())}"><span>${esc(name)}</span><small>${esc(datumDe(p.datum) || "ohne Termin")}</small></button>`; }).join("")}</div>`, pp => {
+      pp.querySelector("input").oninput = x => { const q = x.target.value.trim().toLowerCase(); $$("[data-such]", pp).forEach(b => { b.hidden = !!q && !b.dataset.such.includes(q); }); };
+      pp.onclick = x => {
+        const b = x.target.closest("[data-st]"), p = b && L().fuer(b.dataset.st); if (!p) return;
+        /* nach Termin einsortieren, ohne Termin ans Ende */
+        const i = p.datum ? e.stunden.findIndex(id => L().fuer(id)?.datum > p.datum) : -1;
+        e.stunden.splice(i < 0 ? e.stunden.length : i, 0, p.id); p.einheit = e.id; p.geaendert = Date.now(); pp.remove(); fertig();
+      };
     });
   }
 

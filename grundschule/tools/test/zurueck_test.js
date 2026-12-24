@@ -69,6 +69,7 @@ fall("Schnell weiter und zurück: es steht die Seite zur Adresse da", "#/", asyn
   await kurz(BSP, "#/gestalten/klassenleben/spiele"); if (!await z.p.locator(".kl-karten").count() || await z.p.locator(".pl-ed").count()) throw Error("Klassenleben fehlt");
   await kurz("#/gestalten/planung", "#/mathe"); if (await z.p.locator('#haupt [class^="pw-"], #haupt .pl-ed').count()) throw Error("Planung liegt über Mathe"); });
 fall("Ohne Navigation API", "#/", async z => { const pl = await z.planung(z); await z.klick(".pl-ab"); gleich("zurück", await z.zurueck(), pl); await z.geh(WETTER); gleich("zurück", await z.zurueck(), pl); gleich("weiter", await z.zurueck(), BSP); gleich("Start", await z.zurueck(), START); }, { ohneApi: true });
+fall("Fenster mit Zurück schließen lässt die Stelle stehen", "#/", async z => { await z.geh("#/thema/mathe/einmaleins"); await w(900); await z.p.evaluate(() => scrollTo(0, 3000)); await w(1500); const vor = await z.p.evaluate(() => scrollY); await z.p.evaluate(() => document.querySelector(".m-inhalt").click()); await z.p.waitForSelector(".m-blatt.auf"); await z.zurueck(); await w(600); const y = await z.p.evaluate(() => scrollY); if (vor < 1000 || Math.abs(y - vor) > 5) throw Error(`Höhe ${y} statt ${vor}`); }, { viewport: { width: 390, height: 800 }, isMobile: true });
 
 (async () => {
   const b = await chromium.launch(), l = faelle.filter(f => f.name.includes(NUR));

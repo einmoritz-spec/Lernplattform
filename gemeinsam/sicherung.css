@@ -43,3 +43,13 @@ html.gs-dunkel .lps-schalter i{background:#4a4f57}
   .lps-ende .lps-k{flex:1;justify-content:center;height:42px}
   .lps-pw input{font-size:16px}
 }
+/* Hinweis im Dialog und Erinnerung auf der Startseite */
+.lps-hinweis{margin:-4px 0 8px;color:var(--lps-grau);font-size:13px}
+.lps-erinnern{position:fixed;left:50%;bottom:calc(18px + env(safe-area-inset-bottom));transform:translateX(-50%);z-index:900;display:flex;align-items:center;gap:8px;width:max-content;max-width:calc(100vw - 20px);box-sizing:border-box;padding:6px 6px 6px 16px;border-radius:99px;
+  background:var(--karte,#fff);color:var(--grau,#6b7280);box-shadow:0 8px 28px rgba(0,0,0,.18),0 0 0 1px rgba(0,0,0,.05);font-size:13.5px;line-height:1.3}
+.lps-erinnern button{font:inherit;flex:none;height:30px;border:0;border-radius:99px;cursor:pointer}
+.lps-e-los{padding:0 13px;background:var(--akzent,#2563eb);color:#fff;font-weight:700}
+.lps-e-zu{width:30px;display:grid;place-items:center;background:none;color:inherit}
+.lps-e-zu svg{width:15px;height:15px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round}
+html.gs-dunkel .lps-erinnern{background:#2a2d31;color:#c9ccd1}
+@media print{.lps-erinnern{display:none}}

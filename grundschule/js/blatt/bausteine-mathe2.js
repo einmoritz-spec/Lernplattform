@@ -255,10 +255,17 @@ const DATEN = [
   { id: "vogel", frage: "Welche Vögel kamen in einer Stunde ans Futterhaus?", kat: ["Meise", "Amsel", "Spatz", "Rotkehlchen", "Buchfink"], wer: "Vögel" },
 ];
 const DATEN_ANW = { strichliste: "Zähle die Striche. Trage die Anzahl in die Tabelle ein.", diagramm: "Zeichne zur Tabelle ein Säulendiagramm.", lesen: "Lies das Diagramm und beantworte die Fragen.", umfrage: "Macht eine Umfrage in eurer Klasse. Führt eine Strichliste und zeichnet ein Säulendiagramm." };
+const DATEN_LESEN_OHNE = "Lies das Diagramm.";
 function datenGen(d) {
   const t = DATEN.find(x => x.id === d.thema) || DATEN[0], n = Math.min(+d.kategorien || 4, t.kat.length), max = +d.max || 10;
-  const werte = Array.from({ length: n }, () => z(1, max));
-  if (new Set(werte).size < n) werte[z(0, n - 1)] = Math.min(max, Math.max(...werte) + 1); // klares Maximum hilft beim Vergleichen
+  /* genau ein häufigster Wert; bei Tagen höchstens so viele, wie der Monat hat */
+  const tage = t.wer === "Tage", hi = tage ? Math.min(max, 30 - (n - 1)) : max;
+  let werte;
+  for (let v = 0; v < 500; v++) {
+    werte = Array.from({ length: n }, () => z(1, hi));
+    const top = Math.max(...werte);
+    if (werte.filter(x => x === top).length === 1 && (!tage || werte.reduce((a, b) => a + b) <= 30)) break;
+  }
   d.werte = werte; d.kat = t.kat.slice(0, n);
 }
 const strichSvg = (x, y, n, farbe = FARBE.tinte) => { let s = "", xx = x; for (let i = 0; i < n; i++) { const im = i % 5; if (im === 4) { s += S.linie(xx - 4 * 1.6 - .8, y + 4.2, xx + .4, y + .4, { d: .4, farbe }); xx += 2.4; } else { s += S.linie(xx, y, xx, y + 4.6, { d: .4, farbe }); xx += 1.6; } } return s; };
@@ -279,14 +286,22 @@ function diagrammSvg(c, kat, werte, o) {
 baustein("daten", {
   name: "Daten und Diagramme", kat: "mathe", such: "strichliste tabelle säulendiagramm umfrage daten häufigkeit statistik",
   ic: "M4 20V4M4 20h16M8 16v-5M12 16V8M16 16v-3",
-  neu: () => ({ anw: DATEN_ANW.strichliste, modus: "strichliste", thema: "obst", kategorien: 4, max: 10, fragen: true }),
+  neu: () => ({ anw: DATEN_ANW.strichliste, modus: "strichliste", thema: "obst", kategorien: 4, max: 10, fragen: true, leseFragen: true }),
   anw: DATEN_ANW.strichliste,
   f: [{ t: "wahl", k: "modus", l: "Aufgabe", o: [["strichliste", "Strichliste auszählen"], ["diagramm", "Diagramm zeichnen"], ["lesen", "Diagramm lesen"], ["umfrage", "Eigene Umfrage"]], gen: true },
     { t: "wahl", k: "thema", l: "Thema", o: DATEN.map(t => [t.id, t.frage]), gen: true, wenn: d => d.modus !== "umfrage" },
     { t: "zahl", k: "kategorien", l: "Kategorien", min: 2, max: 5, gen: true },
     { t: "wahl", k: "max", l: "Höchstens je Kategorie", o: [["5", "5"], ["10", "10"], ["20", "20"]], gen: true, wenn: d => d.modus !== "umfrage" },
-    { t: "an", k: "fragen", l: "Fragen zum Auswerten", wenn: d => d.modus !== "lesen" && d.modus !== "umfrage" }, { t: "wuerfel", wenn: d => d.modus !== "umfrage" }],
-  gen(d) { datenGen(d); if (!d.anw || Object.values(DATEN_ANW).includes(d.anw)) d.anw = DATEN_ANW[d.modus] || DATEN_ANW.strichliste; },
+    { t: "an", k: "fragen", l: "Fragen zum Auswerten", wenn: d => d.modus !== "lesen" && d.modus !== "umfrage" },
+    { t: "an", k: "leseFragen", l: "Fragen zum Auswerten", standard: true, gen: true, wenn: d => d.modus === "lesen" }, { t: "wuerfel", wenn: d => d.modus !== "umfrage" }],
+  gen(d) {
+    /* der Schalter „Fragen“ beim Diagrammlesen ändert nur die Anweisung, nicht die Zahlen */
+    const ohne = d.leseFragen === false;
+    if (!d.werte || ohne === !!d.lohne) datenGen(d);
+    d.lohne = ohne;
+    const anw = d.modus === "lesen" && ohne ? DATEN_LESEN_OHNE : DATEN_ANW[d.modus] || DATEN_ANW.strichliste;
+    if (!d.anw || d.anw === DATEN_LESEN_OHNE || Object.values(DATEN_ANW).includes(d.anw)) d.anw = anw;
+  },
   eigen: {
     titel: "Eigene Daten", modusK: "modus", modi: ["strichliste", "diagramm", "lesen"], ohne: ["thema", "kategorien", "max"],
     felder: [{ k: "eigDaten", l: "Antworten und Anzahlen", z: 6, beispiel: "Apfel 7\nBanane 4\nErdbeere 9\nMango 3", platzhalter: "z. B. Apfel 7" }],
@@ -329,13 +344,13 @@ baustein("daten", {
       svg += g(y, D.svg); y += D.h + 4; br.push(y - 1);
     }
     // Fragen
-    if (!umfrage && (d.fragen !== false || d.modus === "lesen")) {
+    if (!umfrage && (d.modus === "lesen" ? d.leseFragen : d.fragen) !== false) {
       const imax = werte.indexOf(Math.max(...werte)), imin = werte.indexOf(Math.min(...werte));
       let i1 = 0, i2 = 1; for (let a = 0; a < werte.length; a++) for (let b = 0; b < werte.length; b++) if (werte[a] > werte[b] && werte[a] - werte[b] > werte[i1] - werte[i2]) { i1 = a; i2 = b; }
       const summe = werte.reduce((a, b) => a + b, 0), wer = t.wer;
       const fr = [
         [`Wie viele ${wer} haben „${kat[i2]}“ gewählt?`, `${werte[i2]}`],
-        [`Was wurde am häufigsten genannt?`, kat[imax]],
+        [`Was wurde am häufigsten genannt?`, kat.filter((_, i) => werte[i] === werte[imax]).join(" und ")],
         [`Wie viele ${wer} mehr haben „${kat[i1]}“ als „${kat[i2]}“?`, `${werte[i1]} − ${werte[i2]} = ${werte[i1] - werte[i2]}`],
         [`Wie viele ${wer} sind es insgesamt?`, `${summe}`],
       ];

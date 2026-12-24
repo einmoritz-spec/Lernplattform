@@ -307,3 +307,15 @@ html.reiter-eng .m-fach.ohne{color:var(--tinte)}
   .lp-zi{padding:0 14px 12px}
   .lp-b.lp-beide{margin-left:-8px;margin-right:-8px;padding-left:8px;padding-right:8px}
 }
+
+/* Touch: kleine Tippflächen vergrößern, ohne das Aussehen zu ändern (Seitenangaben, Artnamen: Polster mit Gegenrand) */
+@media (hover:none){
+  .quelle,.pl-s{padding:8px 5px;margin:-8px -5px -8px -3px;background-clip:content-box}
+  .quelle.q-f{margin-left:-5px}
+  .art-link{padding:7px 0;margin:-7px 0}
+  .klassen button{height:40px}
+  .pl-klein{min-height:40px}
+  .pw-sp-zeit input[type=time]{min-height:34px}
+}
+/* Handy: Karten im Arten-Browser voll berechnen, sonst landet der Sprung über die Inhaltsleiste daneben */
+@media (max-width:700px){.arb-k{content-visibility:visible}}

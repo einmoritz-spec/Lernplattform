@@ -14,6 +14,8 @@
   const VERSION = 1;
   const SPERRE = 'lernplattform:nur';
   const SYNC = 'lernplattform:sync'; // Sync-Zugang gehört dem Gerät: nie in Sicherungen oder Links (gemeinsam/sync.js)
+  const ZETTEL_FEST = 'lernplattform:zettelFest'; // angeheftete Zettel: in „Nur Grundschule“ dabei
+  const MERKER = 'lernplattform:sicherung.'; // wann zuletzt gesichert bzw. erinnert: bleibt auf dem Gerät
   const BEOB = 'gsp.beob.'; // Beobachtungen zu Kindern (Grundschule): in der Datei nur verschlüsselt, in Links gar nicht
   // Fallback, falls der Browser indexedDB.databases() nicht kennt
   const BEKANNTE_DBS = ['gsp-arbeitsblatt', 'grundschulportal', 'gsp-tafelbilder', 'gsp-papierkorb'];
@@ -22,9 +24,10 @@
   const FAECHER = {
     mathe: { name: 'Mathe', ls: ['mathe:', 'ableiten:'], dbs: [], inhalt: 'Fortschritt, Verlauf und Einstellungen' },
     englisch: { name: 'Englisch', ls: ['lae.', 'englishApp'], dbs: [], inhalt: 'Fortschritt, Wortliste, Karteikarten, Texte, Einstellungen' },
-    grundschule: { name: 'Grundschule', ls: ['gsp.'], dbs: ['gsp-arbeitsblatt', 'grundschulportal', 'gsp-tafelbilder', 'gsp-papierkorb'], inhalt: 'Arbeitsblätter, Planungen, Zettel, Notizen, Klassen, Einstellungen' },
+    grundschule: { name: 'Grundschule', ls: ['gsp.', ZETTEL_FEST], dbs: ['gsp-arbeitsblatt', 'grundschulportal', 'gsp-tafelbilder', 'gsp-papierkorb'], nurSicherung: ['gsp-hg'] /* eigenes Hintergrundfoto: nie im Sync */, inhalt: 'Arbeitsblätter, Planungen, Zettel, Notizen, Klassen, Einstellungen' },
   };
   const gehoert = (fach, k) => FAECHER[fach]?.ls.some((p) => k.startsWith(p));
+  const inFach = (fach, n) => FAECHER[fach].dbs.includes(n) || !!FAECHER[fach].nurSicherung?.includes(n);
   const aktuellesFach = () => {
     const f = window.LernplattformFachwahl?.fach || location.pathname.split('/').filter(Boolean).find((x) => FAECHER[x]);
     return FAECHER[f] ? f : '';
@@ -146,17 +149,32 @@
 
   async function erstellen({ mitDateien = true, fach = '', mitPapierkorb = true, link = false } = {}) {
     if (fach && !FAECHER[fach]) fach = '';
+    // erst alles Offene speichern; was nicht mehr passt (Speicher voll), kommt aus dem Arbeitsspeicher in die Datei
+    window.Zusammen?.alleSichern?.(); await window.ABSpeicher?.fluss?.();
+    const offen = window.Speicherwache?.offen?.() || [];
     const ls = {};
-    for (let i = 0; i < localStorage.length; i++) { const k = localStorage.key(i); if (k != null && k !== SPERRE && k !== 'gcal.token' && k !== HEFTE && !k.startsWith(SYNC) && !(link && k.startsWith(BEOB)) && (!fach || gehoert(fach, k))) ls[k] = localStorage.getItem(k); }
+    for (let i = 0; i < localStorage.length; i++) { const k = localStorage.key(i); if (k != null && k !== SPERRE && k !== 'gcal.token' && k !== HEFTE && !k.startsWith(SYNC) && !k.startsWith(MERKER) && !(link && k.startsWith(BEOB)) && (!fach || gehoert(fach, k))) ls[k] = localStorage.getItem(k); }
+    for (const [k, v] of Object.entries(window.Zusammen?.ungespeichert?.() || {})) if (k !== SPERRE && k !== HEFTE && !k.startsWith(SYNC) && !k.startsWith(MERKER) && !(link && k.startsWith(BEOB)) && (!fach || gehoert(fach, k))) ls[k] = v;
     const dbs = [];
-    for (const name of (await dbNamen()).filter((n) => (!fach || FAECHER[fach].dbs.includes(n)) && (mitPapierkorb || n !== 'gsp-papierkorb'))) {
+    for (const name of (await dbNamen()).filter((n) => (!fach || inFach(fach, n)) && (mitPapierkorb || n !== 'gsp-papierkorb'))) {
       const d = await dbLesen(name).catch(() => null);
       if (!d) continue;
+      if (name === 'gsp-arbeitsblatt') nachtragen(d, offen);
       for (const s of d.speicher) for (const e of s.eintraege) { e.w = await kodiere(e.w, mitDateien); if ('k' in e) e.k = await kodiere(e.k, mitDateien); }
       dbs.push(d);
     }
     const daten = { format: FORMAT, version: VERSION, erstellt: new Date().toISOString(), herkunft: location.origin + location.pathname.replace(/[^/]*\/[^/]*$/, ''), ...(fach ? { fach } : {}), mitDateien, localStorage: ls, indexedDB: dbs };
     return new Blob([JSON.stringify(daten)], { type: 'application/json' });
+  }
+
+  // Blätter und Bausteine, die nicht mehr in den Speicher passten
+  function nachtragen(d, offen) {
+    const A = window.ABSpeicher; if (!A) return;
+    for (const name of offen) {
+      const [art, id] = name.split(':'), w = art === 'blatt' ? A.holen(id) : art === 'eigen' ? A.eigene().find((x) => x.id === id) : null;
+      const s = w && d.speicher.find((x) => x.name === (art === 'blatt' ? 'blaetter' : 'eigene'));
+      if (s) s.eintraege = s.eintraege.filter((e) => e.w.id !== id).concat({ w: { ...w } });
+    }
   }
 
   function dateiname(fach) {
@@ -170,6 +188,7 @@
     a.href = URL.createObjectURL(blob); a.download = dateiname(opt?.fach);
     document.body.appendChild(a); a.click(); a.remove();
     setTimeout(() => URL.revokeObjectURL(a.href), 60000);
+    if (!opt?.fach || opt.fach === 'grundschule') merke('zeit');
     return blob.size;
   }
 
@@ -198,7 +217,7 @@
     if (!fach) return d;
     if (d.fach && d.fach !== fach) throw new Error(`Diese Sicherung enthält nur ${FAECHER[d.fach].name}, nicht ${FAECHER[fach].name}.`);
     const ls = {}; for (const [k, v] of Object.entries(d.localStorage || {})) if (gehoert(fach, k)) ls[k] = v;
-    const dbs = (d.indexedDB || []).filter((x) => FAECHER[fach].dbs.includes(x.name));
+    const dbs = (d.indexedDB || []).filter((x) => inFach(fach, x.name));
     if (!Object.keys(ls).length && !dbs.length) throw new Error(`Diese Sicherung enthält keine Daten für ${FAECHER[fach].name}.`);
     return { ...d, fach, localStorage: ls, indexedDB: dbs };
   }
@@ -228,19 +247,35 @@
   // Ohne mitgesicherte Dateien bleiben die PDFs, die schon auf dem Gerät liegen, erhalten.
   async function wiederherstellen(d) {
     const fach = FAECHER[d.fach] ? d.fach : '';
-    for (const x of d.indexedDB || []) if (!fach || FAECHER[fach].dbs.includes(x.name)) await dbSchreiben(x);
+    // Bei aktivem Sync darf die ältere Sicherung nirgends Neueres verdrängen: Stand davor dazumischen (sync.js)
+    const sync = (!fach || fach === 'grundschule') && syncKonf(), S = window.LernplattformSync;
+    if (sync && !S && localStorage.getItem(SYNC + '.offen') === '1') throw new Error('Noch nicht alles synchronisiert. Bitte in der Grundschule laden.');
+    const vorher = sync && S ? await S.vorLaden() : null;
+    try { await einspielen(d, fach, sync); if (vorher) await S.nachLaden(vorher); }
+    catch (x) { S?.weiter?.(); throw x; }
+  }
+  const syncKonf = () => { try { const c = JSON.parse(localStorage.getItem(SYNC)); return c?.raum ? c : null; } catch { return null; } };
+  // angeheftete Zettel beim Laden nur eines Fachs: die auf dem Gerät bleiben (sie gelten in allen Fächern)
+  const zettelDazu = (neu, hier) => { try { const a = JSON.parse(neu || '[]'), b = JSON.parse(hier || '[]'); return JSON.stringify([...a, ...b.filter((z) => !a.some((x) => x.id === z.id))]); } catch { return hier ?? neu; } };
+
+  async function einspielen(d, fach, sync) {
+    for (const x of d.indexedDB || []) if (!fach || inFach(fach, x.name)) await dbSchreiben(x);
+    // Sync: den gemeinsamen Stand vergessen, der nächste Abgleich führt zusammen wie beim Verbinden
+    if (sync) { localStorage.setItem(SYNC, JSON.stringify({ ...sync, rev: -1, beitritt: 1 })); localStorage.setItem(SYNC + '.basis', '{}'); localStorage.setItem(SYNC + '.offen', '1'); }
+    const fest = fach === 'grundschule' ? zettelDazu(d.localStorage[ZETTEL_FEST], localStorage.getItem(ZETTEL_FEST)) : null;
     // Freigabe „nur ein Fach“ gehört zum Gerät: bleibt, wie sie ist, und kommt nie aus einer Sicherung
     const nur = localStorage.getItem(SPERRE);
     // Beobachtungen: bleiben, wenn die Sicherung keine enthält oder dieselben (gleiche Schlüsselkennung) – Einträge hier sind dann nie älter
     const kid = (t) => { try { return JSON.parse(t).kid; } catch { return null; } }, hierK = localStorage.getItem(BEOB + 'k'), dortK = d.localStorage[BEOB + 'k'];
     const beobBleibt = !!hierK && (!dortK || kid(hierK) === kid(dortK));
-    const geraet = {}; for (let i = 0; i < localStorage.length; i++) { const k = localStorage.key(i); if (k === HEFTE || k?.startsWith(SYNC) || (k?.startsWith(BEOB) && beobBleibt)) geraet[k] = localStorage.getItem(k); }
+    const geraet = {}; for (let i = 0; i < localStorage.length; i++) { const k = localStorage.key(i); if (k === HEFTE || k?.startsWith(SYNC) || k?.startsWith(MERKER) || (k?.startsWith(BEOB) && beobBleibt)) geraet[k] = localStorage.getItem(k); }
     const lsSetzen = () => {
       if (fach) {
         for (let i = localStorage.length - 1; i >= 0; i--) { const k = localStorage.key(i); if (k != null && gehoert(fach, k)) localStorage.removeItem(k); }
       } else localStorage.clear();
-      for (const [k, v] of Object.entries(d.localStorage)) { if (k === SPERRE || k === HEFTE || k.startsWith(SYNC) || (fach && !gehoert(fach, k))) continue; try { localStorage.setItem(k, v); } catch { /* voll */ } }
+      for (const [k, v] of Object.entries(d.localStorage)) { if (k === SPERRE || k === HEFTE || k.startsWith(SYNC) || k.startsWith(MERKER) || (fach && !gehoert(fach, k))) continue; try { localStorage.setItem(k, v); } catch { /* voll */ } }
       if (nur) localStorage.setItem(SPERRE, nur);
+      if (fest && fest !== '[]') localStorage.setItem(ZETTEL_FEST, fest);
       for (const [k, v] of Object.entries(geraet)) localStorage.setItem(k, v);
     };
     lsSetzen();
@@ -319,6 +354,14 @@
     zeichnen();
   }
 
+  const zeit = (art) => +localStorage.getItem(MERKER + art) || 0;
+  const merke = (art) => { try { localStorage.setItem(MERKER + art, String(Date.now())); } catch { /* voll */ } };
+  function nurHier(hier) {
+    if (hier === 'grundschule' && syncKonf()) return '';
+    const t = zeit('zeit');
+    return `<p class="lps-hinweis">Deine Daten liegen nur in diesem Browser.${t ? ` Zuletzt gesichert am ${new Date(t).toLocaleDateString('de-DE')}.` : ''}</p>`;
+  }
+
   async function zeichnen(meldung = '') {
     const box = ov?.querySelector('.lps-box'); if (!box) return;
     const teilen = kannLink(), fach = bereich(), F = FAECHER[fach], hier = aktuellesFach();
@@ -326,7 +369,7 @@
         <label class="lps-schalter"><input type="checkbox" data-lps="nur"${nurFachAn ? ' checked' : ''}><i></i></label></div>` : '';
     const sync = hier && window.LernplattformSync?.zeile?.(hier) || '';
     box.innerHTML = `<h2>Sichern &amp; Laden</h2>
-      ${sync}${schalter}
+      ${nurHier(hier)}${sync}${schalter}
       <div class="lps-zeile"><div class="lps-text"><b>${F ? esc(F.name) + ' sichern' : 'Alles sichern'}</b><small>${F ? esc(F.inhalt) : 'Arbeitsblätter, Zettel, Notizen, Klassen, Fortschritt, Einstellungen – alle Fächer'}</small></div>
         <div class="lps-knoepfe">${teilen ? `<button class="lps-k" data-lps="teilen">${IK.teilen}<span>Teilen</span></button>` : ''}<button class="lps-k lps-p" data-lps="sichern">${IK.ab}<span>Sichern</span></button></div></div>
       <div class="lps-zeile lps-pdf" hidden></div>
@@ -449,7 +492,7 @@
     const wann = u.erstellt && !isNaN(u.erstellt) ? u.erstellt.toLocaleString('de-DE', { dateStyle: 'medium', timeStyle: 'short' }) : 'unbekannt';
     box.innerHTML = `<h2>Sicherung laden</h2>
       <div class="lps-zeile"><div class="lps-text"><b>${d.fach ? esc(FAECHER[d.fach].name) + ' · ' : ''}Sicherung vom ${esc(wann)}</b><small>${esc(teile.join(' · ') || 'Einstellungen')}${u.mitDateien || (d.fach && !FAECHER[d.fach].dbs.includes('grundschulportal')) ? '' : ' · ohne hochgeladene PDFs'}</small></div></div>
-      <p class="lps-warn">${d.fach ? `Die jetzigen ${esc(FAECHER[d.fach].name)}-Daten auf diesem Gerät werden ersetzt, andere Fächer bleiben.` : 'Alle jetzigen Daten auf diesem Gerät werden durch die Sicherung ersetzt.'}</p>
+      <p class="lps-warn">${(!d.fach || d.fach === 'grundschule') && syncKonf() ? `Synchronisierung ist an: Die Grundschule wird zusammengeführt. Neueres bleibt, ältere Fassungen liegen im Papierkorb.${d.fach ? '' : ' Mathe und Englisch werden ersetzt.'}` : d.fach ? `Die jetzigen ${esc(FAECHER[d.fach].name)}-Daten auf diesem Gerät werden ersetzt, andere Fächer bleiben.` : 'Alle jetzigen Daten auf diesem Gerät werden durch die Sicherung ersetzt.'}</p>
       <div class="lps-knoepfe lps-ende"><button class="lps-k" data-lps="zurueck"><span>Abbrechen</span></button><button class="lps-k lps-p" data-lps="laden">${IK.auf}<span>Laden</span></button></div>`;
     box.querySelector('[data-lps="zurueck"]').onclick = () => zeichnen();
     box.querySelector('[data-lps="laden"]').onclick = async (e) => {
@@ -457,6 +500,37 @@
       try { await wiederherstellen(d); location.reload(); } catch (x) { zeichnen(esc('Laden fehlgeschlagen: ' + (x?.message || x))); }
     };
   }
+
+  /* ---------- Erinnerung ans Sichern (Grundschule, nur auf der Startseite) ----------
+     Nur mit eigenen Inhalten, ohne Sync, wenn die letzte Sicherung fehlt oder über 30 Tage her ist; höchstens alle 30 Tage. */
+  const FRIST = 30 * 864e5;
+  async function eigeneInhalte() {
+    const j = (k) => { try { return JSON.parse(localStorage.getItem(k)); } catch { return null; } };
+    if ([j('gsp.planungen'), j('gsp.zettel'), j(ZETTEL_FEST), j('gsp.lerngruppen'), j('gsp.planung.klassen')?.liste, j('gsp.klassenwerkzeuge')?.klassen].some((l) => l?.length)) return true;
+    for (let i = 0; i < localStorage.length; i++) { const k = localStorage.key(i); if (k.startsWith('gsp.notiz.') && j(k)) return true; }
+    const da = await dbNamen();
+    for (const name of FAECHER.grundschule.dbs.filter((n) => n !== 'gsp-papierkorb' && da.includes(n))) {
+      const d = await dbLesen(name).catch(() => null);
+      if (d?.speicher.some((s) => s.eintraege.some((e) => s.name !== 'blaetter' || e.w.bs?.length || e.w.frei?.length))) return true;
+    }
+    return false;
+  }
+  let erinnerung = null;
+  const passend = () => document.body.classList.contains('startseite') && !document.body.matches('.nur-tafel, .ph-auf') && !document.fullscreenElement && !ov && !document.querySelector('.overlay:not([hidden]), .spw');
+  const weg = () => { erinnerung?.remove(); erinnerung = null; };
+  async function erinnern() {
+    if (erinnerung || aktuellesFach() !== 'grundschule' || syncKonf() || !passend()) return;
+    if (Date.now() - zeit('zeit') < FRIST || Date.now() - zeit('erinnert') < FRIST || !(await eigeneInhalte()) || erinnerung || !passend()) return;
+    css(); merke('erinnert');
+    erinnerung = document.createElement('div'); erinnerung.className = 'lps-erinnern'; erinnerung.setAttribute('role', 'status');
+    erinnerung.innerHTML = `<span>Deine Daten liegen nur in diesem Browser.</span><button type="button" class="lps-e-los">Sichern</button><button type="button" class="lps-e-zu" aria-label="Schließen"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button>`;
+    erinnerung.querySelector('.lps-e-los').onclick = () => { weg(); oeffnen({ akzent: 'var(--akzent)', flaeche: 'var(--flaeche)' }); };
+    erinnerung.querySelector('.lps-e-zu').onclick = weg;
+    document.body.append(erinnerung);
+  }
+  addEventListener('load', () => setTimeout(erinnern, 5000));
+  addEventListener('hashchange', () => { weg(); setTimeout(erinnern, 3000); });
+  addEventListener('fullscreenchange', () => { if (document.fullscreenElement) weg(); });
 
   window.LernplattformSicherung = { erstellen, herunterladen, lesen, uebersicht, wiederherstellen, dateiGroesse, oeffnen, schliessen, linkErstellen,
     // für gemeinsam/sync.js

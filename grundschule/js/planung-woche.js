@@ -167,6 +167,44 @@
   /* Länge einer Unterrichtsstunde laut Klingelzeiten (sonst 45) und Zahl der Plätze, die eine Planung belegt */
   const laenge = x => { const d = (minuten(x?.bis) ?? 0) - (minuten(x?.von) ?? 0); return minuten(x?.von) != null && d >= 30 && d <= 65 ? d : 45; };
   const plaetze = (p, x) => Math.max(1, Math.round((+p.dauer || 45) / laenge(x)));
+  /* Plätze, die die Planung an diesem Tag wirklich überspannen darf: Folgeplätze nur, wenn sie frei sind oder dasselbe Fach haben */
+  function spanne(k, s, x, p, fach, alle = stundenVon(k)) {
+    const soll = plaetze(p, x), tag = tagesStunden(k, s); let n = 1;
+    while (n < soll) { const y = tag.find(z => z.nr === x.nr + n), q = belegt(k, s, x.nr + n, alle); if ((y?.fach && y.fach !== fach) || (q && q !== p)) break; n++; }
+    return n;
+  }
+  /* Fach, das einer Stunde dieser Länge im Weg steht (sonst "") */
+  function imWeg(k, p) {
+    const x = p.datum && tagesStunden(k, p.datum).find(y => y.nr === nrVon(p, k)); if (!x) return "";
+    const n = spanne(k, p.datum, x, p, x.fach); if (n >= plaetze(p, x)) return "";
+    return fachName(tagesStunden(k, p.datum).find(y => y.nr === x.nr + n)?.fach || x.fach);
+  }
+  /* nächste freie Stunde ab jetzt; bei 90 Minuten möglichst eine, in die die ganze Stunde passt */
+  function naechstePassend(k, fach, dauer) {
+    const hh = heute(), j = new Date(), jm = j.getHours() * 60 + j.getMinutes();
+    let x = naechsteFrei(k, fach, hh, tagesStunden(k, hh).filter(y => minuten(y.von) != null && minuten(y.von) <= jm).length), erste = x;
+    for (let i = 0; x && i < 30; i++, x = naechsteFrei(k, fach, x.datum, x.nr)) if (spanne(k, x.datum, x, { dauer }, fach) >= plaetze({ dauer }, x)) return { ...x, passt: true };
+    return erste && { ...erste, passt: false };
+  }
+  /* Klassen, zu deren Stufe eine Stunde passt (die gewählte zuerst) */
+  const klassenFuer = stufe => [aktiv(), ...D.liste.filter(k => k !== aktiv())].filter(k => k && (!stufe || stufenVon(k.stufe).includes(+stufe)));
+  const platzText = x => `${WT[(datum(x.datum).getDay() + 6) % 7]}, ${kurz(x.datum)} · ${x.nr}. Stunde`;
+  const setzePlatz = (p, k, x) => Object.assign(p, { kl: k.id, klasse: k.stufe || p.klasse, datum: x.datum, std: x.nr, beginn: x.von || p.beginn, geaendert: Date.now() });
+  /* „Wohin damit?“: nächste freie Stunde je passender Klasse oder ohne Termin. wahl(klasse, platz | null) */
+  async function platzWahl(knopf, klassen, fach, dauer, wahl) {
+    const { esc, IC, pop } = L(); await kalender();
+    const l = klassen.map(k => ({ k, x: naechstePassend(k, fach, dauer) })).filter(y => y.x).slice(0, 3);
+    if (!l.length) return wahl(klassen.length === 1 ? klassen[0] : null, null);
+    pop(knopf, `<div class="pl-pop-titel">Wann hältst du die Stunde?</div>
+      ${l.map(({ k, x }, i) => `<button class="pl-pop-eintrag pw-neu-t" data-platz="${i}" style="--f:var(--${fach})">${IC.plus}<span><b>${platzText(x)}</b><small>${esc([k.name, "nächste freie Stunde " + fachName(fach), x.passt ? "" : `keine ${dauer} Min. am Stück`].filter(Boolean).join(" · "))}</small></span></button>`).join("")}
+      <button class="pl-pop-eintrag leise" data-ohne>${IC.kal}<span><b>Ohne Termin</b></span></button>`, pp => {
+      pp.classList.add("pw-neu-pop");
+      pp.onclick = e => { const b = e.target.closest("[data-platz]"), o = e.target.closest("[data-ohne]"); if (!b && !o) return; pp.remove(); if (b) wahl(l[+b.dataset.platz].k, l[+b.dataset.platz].x); else wahl(klassen.length === 1 ? klassen[0] : null, null); };
+    });
+  }
+  /* Planungen ohne Termin, die in die Woche dieser Klasse gehören können */
+  const ohneTermin = k => L().P.filter(p => !p.datum && (p.kl === k.id || !fuer(p.kl))).sort((a, b) => b.geaendert - a.geaendert);
+
   function stundeNeu(k, slot, o = {}) {
     const P = L().P, p = L().neu();
     Object.assign(p, { kl: k.id, klasse: k.stufe || "", datum: slot.datum, std: slot.nr, beginn: slot.von || p.beginn, thema: o.thema || "", fach: slot.fach });
@@ -336,12 +374,12 @@
 
   /* ---------- Einrichten (noch keine Klasse) ---------- */
   function einrichten(el, nachher) {
-    const { esc, IC } = L(), tk = tafelKlassen();
+    const { esc, IC } = L(), tk = tafelKlassen(), n = L().P.length + L().E.length;
     el.innerHTML = `<div class="seite pw-start"><div class="pw-start-k">
       <h2>Für welche Klasse planst du?</h2>
       ${tk.length ? `<button class="pl-knopf haupt" data-tafel>${IC.werkz}Aus dem Tafeltool übernehmen: ${tk.map(t => esc(t.name)).join(", ")}</button><div class="pw-oder">oder</div>` : ""}
       <div class="pw-start-neu"><input id="pwSName" placeholder="Name, z. B. 3a oder Igelgruppe" maxlength="30">${stufeHtml("pwSStufe", "")}<button class="pl-knopf ${tk.length ? "" : "haupt"}" data-neu>Anlegen</button></div>
-      <a href="#/gestalten/planung/alle" class="pw-start-alle">Alle Planungen ohne Klasse ansehen</a></div></div>`;
+      <div class="pw-start-mehr">${n ? `<a class="pl-knopf" href="#/gestalten/planung/alle">${IC.tabelle}Meine Planungen (${n})</a>` : ""}<a class="pl-knopf" href="#/gestalten/planung/beispiele">${IC.vorlage}Fertige Beispielstunden ansehen</a></div></div></div>`;
     let stufe = "", misch = false;
     const seg = () => { el.querySelector("#pwSStufe").outerHTML = stufeHtml("pwSStufe", stufe, misch); };
     el.querySelector("#pwSName").oninput = e => { const s = stufeAus(e.target.value); if (s) { stufe = s; misch = stufenVon(s).length > 1 || misch; seg(); } };
@@ -369,6 +407,7 @@
     const lauf = (await window.Jahresplan?.laufend?.(k, mo)) || [];
     const termine = (window.Jahresplan?.termin?.(k, mo) || "").trim();
     const ohnePlatz = alle.filter(p => p.datum >= mo && p.datum <= so && !tage.some((s, d) => s === p.datum && plan[d].some(x => x.nr === nrVon(p, k))));
+    const offen = ohneTermin(k);
     const leerPlan = !versionen(k).some(x => Object.values(x.plan || {}).some(l => l.some(Boolean)));
     const wechsel = s => k.wechsel?.length && versionAm(k, s) !== versionAm(k, plusTage(s, -1)) ? ` wechsel" data-tip="Neuer Stundenplan ab hier` : "";
     if (!handyTag || !tage.includes(handyTag)) handyTag = tage.includes(hHeute) ? hHeute : tage[0];
@@ -379,10 +418,10 @@
       if (p) {
         const vorbei = s < hHeute || (s === hHeute && minuten(x.bis) != null && minuten(x.bis) <= jetztMin);
         const laeuft = s === hHeute && minuten(x.von) <= jetztMin && jetztMin < minuten(x.bis);
-        const ref = reflektiert(p), lang = plaetze(p, x);
+        const ref = reflektiert(p), hoch = spanne(k, s, x, p, x.fach, alle), knapp = hoch < plaetze(p, x);
         const status = ref ? `<span class="pw-st ok" data-tip="Reflektiert">${IC.haken}</span>` : vorbei ? `<span class="pw-st offen" data-tip="Reflexion offen"></span>` : "";
-        return `<a class="pw-s plan ${portal ? "" : "andere"} ${vorbei ? "vorbei" : ""} ${laeuft ? "laeuft" : ""}" href="#/gestalten/planung/${p.id}" data-p="${p.id}" style="${stil};grid-row:span ${Math.min(lang, n - x.nr + 1)}">
-          <b>${esc(p.titel || t?.titel || fachName(f) || "Stunde")}</b><small>${esc(p.titel && t ? t.titel : fachName(f))}</small>${laeuft ? `<span class="pw-jetzt">läuft</span>` : status}
+        return `<a class="pw-s plan ${portal ? "" : "andere"} ${vorbei ? "vorbei" : ""} ${laeuft ? "laeuft" : ""}" href="#/gestalten/planung/${p.id}" data-p="${p.id}" style="${stil};grid-row:span ${Math.min(hoch, n - x.nr + 1)}">
+          <b>${esc(p.titel || t?.titel || fachName(f) || "Stunde")}</b><small>${knapp ? p.dauer + " Min. · " : ""}${esc(p.titel && t ? t.titel : fachName(f))}</small>${laeuft ? `<span class="pw-jetzt">läuft</span>` : status}
           <button class="pw-mehr" data-mehr="${p.id}" aria-label="Mehr">${IC.mehr}</button></a>`;
       }
       if (!x.fach) return `<button class="pw-s leer-frei" data-fslot="${s}|${x.nr}" aria-label="Fach eintragen">${IC.plus}</button>`;
@@ -395,7 +434,7 @@
         ${fr ? `<div class="pw-frei" style="grid-row:1/-1">${esc(fr)}</div>` : Array.from({ length: n }, (_, i) => {
           if (ueber.has(i + 1)) return "";
           const x = plan[d].find(y => y.nr === i + 1) || { nr: i + 1, fach: "" };
-          const p = belegt(k, s, x.nr, alle); if (p) for (let j = 1; j < plaetze(p, x); j++) ueber.add(i + 1 + j);
+          const p = belegt(k, s, x.nr, alle); if (p) for (let j = 1, h = spanne(k, s, x, p, x.fach, alle); j < h; j++) ueber.add(i + 1 + j);
           return zelle(s, d, x);
         }).join("")}</div>`;
     };
@@ -416,6 +455,7 @@
         ${tage.map(spalte).join("")}
       </div>
       <div class="pw-leg"><span><i class="ok">${IC.haken}</i>reflektiert</span><span><i class="offen"></i>Reflexion offen</span><button class="pl-klein" data-plan>${IC.tabelle}Stundenplan bearbeiten</button></div>
+      ${offen.length ? `<div class="pw-ohne pw-offen"><span class="label">Noch ohne Termin</span>${offen.slice(0, 6).map(p => { const t = themaVon(p), f = fachVon(p), name = p.titel || t?.titel || "Stunde"; return `<span class="pw-o" style="--f:var(--${f || "zs-fm"})"><a href="#/gestalten/planung/${p.id}">${esc(name)}</a>${istPortal(f) ? `<button data-legen="${p.id}" aria-label="${esc(name)} in die Woche legen" data-tip="In die Woche legen">${IC.kal}</button>` : ""}</span>`; }).join("")}${offen.length > 6 ? `<a class="pw-o-alle" href="#/gestalten/planung/alle">alle ${offen.length}</a>` : ""}</div>` : ""}
       ${ohnePlatz.length ? `<div class="pw-ohne"><span class="label">Ohne Platz im Stundenplan</span>${ohnePlatz.map(p => `<a href="#/gestalten/planung/${p.id}" style="--f:var(--${themaVon(p)?.fach || "zs-fm"})">${esc(p.titel || themaVon(p)?.titel || "Stunde")}<small>${WT[(datum(p.datum).getDay() + 6) % 7]} ${kurz(p.datum)}</small></a>`).join("")}</div>` : ""}
       ${lauf.length ? `<h3 class="pw-h">Laufende Themen und Einheiten</h3><div class="pw-lauf">${lauf.map(b => {
         const ref = b.stunden.filter(p => p.datum < hHeute && !reflektiert(p)).length, nx = b.naechste;
@@ -427,6 +467,15 @@
 
     const neu = () => zeige(el);
     window.PlanKarten.faelligBinden(el, neu);
+    $$("[data-legen]", el).forEach(b => b.onclick = () => {
+      const p = L().fuer(b.dataset.legen), alt = { kl: p.kl, klasse: p.klasse, datum: p.datum, std: p.std, beginn: p.beginn };
+      const passend = p.kl === k.id || !p.klasse || stufenVon(k.stufe).includes(+p.klasse);
+      platzWahl(b, passend ? [k] : [k, ...klassenFuer(p.klasse)], fachVon(p), p.dauer, (kl, x) => {
+        if (!x) return;
+        setzePlatz(p, kl, x); setze(kl.id); wocheMo = montag(x.datum); try { sessionStorage.setItem(LS_WOCHE, wocheMo); } catch { } L().speichern(); neu();
+        hinweis(`Liegt jetzt auf ${platzText(x)}`, () => { Object.assign(p, alt); L().speichern(); neu(); });
+      });
+    });
     $(".pw-kopf", el).onclick = e => {
       if (e.target.closest("[data-klassenmenue]")) return menue(e.target.closest("[data-klassenmenue]"), neu);
       const w = e.target.closest("[data-w]"); if (w) { wocheMo = plusTage(mo, +w.dataset.w); try { sessionStorage.setItem(LS_WOCHE, wocheMo); } catch { } return neu(); }
@@ -472,6 +521,7 @@
     pop(knopf, `<div class="pl-pop-titel">${kopf}</div>
       ${lauf.map(b => `<button class="pl-pop-eintrag pw-neu-t" data-lauf="${esc(b.id)}" style="--f:var(--${b.fach})">${IC.plus}<span><b>${esc(b.titel)}</b><small>${b.einheit ? "Einheit · " : ""}Stunde ${b.stunden.length + 1}${b.gesamt ? " von " + b.gesamt : ""}</small></span></button>`).join("")}
       ${naechste.map((x, i) => `<button class="pl-pop-eintrag pw-neu-t" data-naechste="${i}" style="--f:var(--${x.fach})">${IC.plus}<span><b>${esc(fachName(x.fach))}</b><small>${WT[(datum(x.datum).getDay() + 6) % 7]}, ${kurz(x.datum)} · ${x.nr}. Stunde</small></span></button>`).join("")}
+      ${(slot && k ? ohneTermin(k).filter(p => fachVon(p) === fach).slice(0, 3) : []).map(p => `<button class="pl-pop-eintrag pw-neu-t" data-offen="${p.id}" style="--f:var(--${fach})">${IC.kal}<span><b>${esc(p.titel || themaVon(p)?.titel || "Stunde")}</b><small>noch ohne Termin · ${p.dauer} Min.</small></span></button>`).join("")}
       <button class="pl-pop-eintrag ${lauf.length || naechste.length ? "leise" : "pw-neu-t"}" data-leer>${IC.plus}<span><b>${lauf.length ? "Andere Stunde" : naechste.length ? "Ohne festen Platz" : "Neue Stunde"}</b>${lauf.length ? "" : `<small>${slot && istPortal(fach) ? "Thema danach wählen" : "Thema, Termin und Ziele danach festlegen"}</small>`}</span></button>
       <button class="pl-pop-eintrag leise" data-bsp>${IC.vorlage}<span><b>Beispielstunde</b><small>fertig geplant, zu jedem Thema</small></span></button>
       ${doppel ? `<label class="sv-sch pw-doppel"><input type="checkbox" id="pwDoppel"><span></span>Doppelstunde (${laenge(slot) * 2} Min.)</label>` : ""}
@@ -482,6 +532,8 @@
         const b = e.target.closest("[data-lauf]"), lr = e.target.closest("[data-leer]"), kp = e.target.closest("[data-kopie]"), nx = e.target.closest("[data-naechste]"), zwei = !!pp.querySelector("#pwDoppel")?.checked;
         if (e.target.closest("[data-bsp]")) { pp.remove(); window.Beispielstunden.ziel({ k, slot, fach: istPortal(fach) ? fach : "" }); location.hash = "#/gestalten/planung/beispiele"; return; }
         if (nx) { pp.remove(); oeffne(stundeNeu(k, naechste[+nx.dataset.naechste])); return; }
+        const of = e.target.closest("[data-offen]");
+        if (of) { pp.remove(); const p = setzePlatz(L().fuer(of.dataset.offen), k, slot); L().speichern(); oeffne(p); const w = imWeg(k, p); if (w) hinweis(`Die Stunde dauert ${p.dauer} Min., danach steht ${w} im Plan`); return; }
         if (b) { const x = lauf.find(y => y.id === b.dataset.lauf); pp.remove(); oeffne(stundeNeu(k, slot, { thema: x.thema, einheit: x.einheit, doppel: zwei })); }
         else if (lr) { pp.remove(); if (slot) oeffne(stundeNeu(k, slot, { doppel: zwei })); else { const p = L().neu(); if (k) { p.kl = k.id; p.klasse = k.stufe || ""; } P.push(p); L().speichern(); oeffne(p); } }
         else if (kp) { pp.remove(); oeffne(kopieIn(k, slot, L().fuer(kp.dataset.kopie))); }
@@ -583,7 +635,7 @@
     if (k && k.name && !/^\s*(klasse\s*)?[1-4]/i.test(k.name)) return k.name + (st ? ` (Kl. ${st}${zu})` : "");
     return st ? "Klasse " + st + zu : ""; };
   window.PlanKlassen = { stufenVon, stufeFormat, stufeAus, jahrgaenge, gemischt, halbjahr, stufeText, anzeige, text, googleLink, kalenderMenue, liste, aktiv, fuer, setze, anlegen, menue, chip, editor, einrichten, importieren, kalender, land, frei, tagesStunden, fachStunden, proWoche,
-    naechsteFrei, stundenVon, nrVon, gehoert, fachName, istPortal, stundeNeu, kopieIn, verschieben, hinweis, neueStunde, stundenMenue, zeitenVon, versionAm,
+    naechsteFrei, naechstePassend, klassenFuer, platzWahl, platzText, imWeg, stundenVon, nrVon, gehoert, fachName, istPortal, stundeNeu, kopieIn, verschieben, hinweis, neueStunde, stundenMenue, zeitenVon, versionAm,
     iso, datum, plusTage, montag, kw, kurz, heute, WT, WT_LANG };
   window.PlanWoche = { zeige, setzeWoche: mo => { wocheMo = mo; try { sessionStorage.setItem(LS_WOCHE, mo); } catch { } } };
 })();

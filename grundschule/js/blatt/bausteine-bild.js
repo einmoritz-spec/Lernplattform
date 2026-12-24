@@ -75,19 +75,22 @@ const pool = d => satzVon(d).items.filter(passt(d)).map(it => it.f);
 const finde = (s, f) => s.items.find(it => it.f === f);
 const auswahl = d => { const s = satzVon(d); return (d.items || []).map(f => finde(s, f)).filter(it => it && passt(d)(it)); };
 
+/* Platz der richtigen Antwort je Bild. Früher stand das in d.pos, das aber auch die Ausrichtung des Bausteins ist (links, mitte, rechts) */
+const antwortPlatz = d => { if (d.pos && typeof d.pos === "object") { d.antwPos = d.pos; delete d.pos; } d.antwPos ||= {}; };
+AB.bildwortPlatz = antwortPlatz;
 /* Ablenker und Positionen ergänzen (für fest gewählte oder per Rechtsklick geänderte Listen) */
 function ergaenze(d, l) {
   const s = satzVon(d);
   d.mix ||= []; while (d.mix.length < 40) d.mix.push(Math.random());
-  d.abl ||= {}; d.pos ||= {};
+  d.abl ||= {}; antwortPlatz(d);
   for (const it of l) {
     const andere = s.items.filter(x => x.f !== it.f).map(x => x.f);
     if (!d.abl[it.f] || d.abl[it.f].length < 3 || d.abl[it.f].some(f => !andere.includes(f))) d.abl[it.f] = mischen(andere).slice(0, 3);
-    if (d.pos[it.f] == null) d.pos[it.f] = Math.random();
+    if (d.antwPos[it.f] == null) d.antwPos[it.f] = Math.random();
   }
 }
 const wahlen = d => Math.max(2, Math.min(4, +d.wahlen || 3));
-function optionen(d, it) { const k = wahlen(d), o = d.abl[it.f].slice(0, k - 1); o.splice(Math.floor(d.pos[it.f] * k), 0, it.f); return o; }
+function optionen(d, it) { const k = wahlen(d), o = d.abl[it.f].slice(0, k - 1); o.splice(Math.floor(d.antwPos[it.f] * k), 0, it.f); return o; }
 /* Reihenfolge mischen, möglichst ohne dass etwas an seinem Platz bleibt */
 function gemischt(idx, mix) {
   const o = [...idx].sort((a, b) => mix[a] - mix[b]), n = o.length;
@@ -170,7 +173,7 @@ baustein("bildwort", {
       if (d._n != null && +d.n !== d._n) { if (n < l.length) l = l.slice(0, n); else l = [...l, ...mischen(p.filter(f => !l.includes(f))).slice(0, n - l.length)]; }
     }
     d.items = l; d.n = l.length;
-    if (nochmal || !d.mix) { d.mix = Array.from({ length: 40 }, () => Math.random()); d.abl = {}; d.pos = {}; }
+    if (nochmal || !d.mix) { d.mix = Array.from({ length: 40 }, () => Math.random()); d.abl = {}; antwortPlatz(d); d.antwPos = {}; }
     ergaenze(d, l.map(f => finde(s, f)));
     if (!d.anw || ANW.includes(d.anw)) d.anw = m[2];
     if (!d.sym || !d.sym.length || (d.sym.length === 1 && SYMS.includes(d.sym[0]))) d.sym = [m[3]];

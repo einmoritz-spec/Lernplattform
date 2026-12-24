@@ -445,6 +445,8 @@ async function zeige(a, teil) {
   else if (teil?.[0] === "neu") dateiSeite = "neu";
   else if (teil?.[0] === "teilen" && teil[1]) { await teilenOeffnen(teil[1]); geteilt = true; }
   else if (teil?.[0] && ABSpeicher.holen(teil[0])) { ABSpeicher.setze(teil[0]); if (teil[1] === "drucken") { dateiSeite = "drucken"; history.replaceState(null, "", "#/arbeitsblatt/" + teil[0]); } }
+  /* Adresse zeigt auf ein Blatt, das es nicht (mehr) gibt: sagen, statt still ein anderes zu öffnen und dort weiterzuschreiben */
+  if (teil?.[0] && !["alle", "neu", "teilen"].includes(teil[0]) && !ABSpeicher.holen(teil[0])) { blattFehlt(); return; }
   doc = ABSpeicher.aktuell();
   migrieren(doc);
   try { await AB.sprachenBereit(doc); } catch (err) { console.error(err); }
@@ -559,12 +561,18 @@ function groesse() {
   const nurHoehe = innerWidth === breiteVorher; breiteVorher = innerWidth;
   if (!geteilt && !(nurHoehe && document.activeElement?.closest?.("#abEig"))) zeigeEig();
 }
+function blattFehlt() {
+  app.kopf(""); app.unterleiste("");
+  app.haupt().innerHTML = `<div class="ab-fehlt"><h2>Dieses Blatt gibt es nicht mehr.</h2><p>Vielleicht wurde es gelöscht. Gelöschte Blätter liegen eine Zeit lang im Papierkorb.</p><div><button class="knopf primaer" data-z>Zurück</button><a class="knopf" href="#/arbeitsblatt/alle">Alle Blätter</a></div></div>`;
+  app.haupt().querySelector("[data-z]").onclick = () => history.length > 1 ? history.back() : (location.hash = "#/");
+}
 function migrieren(d) { // ältere Einträge (z, Lineatur „Blatt“) bleiben gültig
   d.frei ||= []; d.s.kopf ||= { name: true, datum: true };
   if (AB.fuerUmziehen?.(d)) ABSpeicher.speichere(d);   // „Für wen“ vom Wochenplan aufs Blatt
   for (const b of d.bs) {
     if (!b.id) b.id = uid();
     if (b.typ === "paeckchen" && b.art === "eigene") { b.art = "plus20"; b.eigenAn = true; } // „Eigene Aufgaben“ ist jetzt ein Schalter
+    if (b.typ === "bildwort" && typeof b.pos === "object") AB.bildwortPlatz?.(b);
     if (b.typ === "wissen" && b.karte == null && ("thema" in b || "abschluss" in b)) b.typ = "kwl";   // „Weiß ich – will ich wissen“ hieß früher wie die Wissen-Karte
   }
 }
@@ -909,11 +917,13 @@ function grundwerte(typ) {
 /* Schwierigkeit: Eine Stufe setzt immer alle Felder, die irgendeine Stufe des Bausteins ändert.
    Sonst bliebe etwas von der vorigen Stufe stehen und das Ergebnis hinge von der Reihenfolge der Klicks ab. */
 const stufenFelder = def => [...new Set(Object.values(def.stufen).flatMap(Object.keys))];
+/* Werte einer Stufe, an die Klasse des Blatts angepasst (Zahlenraum) */
+const stufeWerte = (typ, v) => AB.stufeKlasse ? AB.stufeKlasse(typ, B[typ].stufen[v], doc?.s?.klasse) : B[typ].stufen[v];
 function stufeSetzen(b, v) {
   const def = B[b.typ], st = def?.stufen?.[v]; if (!st) return false;
   const g = grundwerte(b.typ);
   for (const k of stufenFelder(def)) if (!(k in st)) { if (g[k] !== undefined) b[k] = g[k]; else delete b[k]; }
-  Object.assign(b, klon(st)); b.stufe = v;
+  Object.assign(b, klon(stufeWerte(b.typ, v))); b.stufe = v;
   if (b.niveau) b.niveau = NIVEAU[v];   // Sterne stehen nur auf dem Blatt, wenn man sie eingeschaltet hat – dann passen sie zur Stufe
   return true;
 }
@@ -924,7 +934,7 @@ function stufeStand(b) {
   const g = grundwerte(b.typ), gl = (a, c) => JSON.stringify(a ?? null) === JSON.stringify(c ?? null);
   // manche Aufgaben erlauben weniger als die Stufe vorsieht (höchstens 4 Ziffernkarten): dann gilt der Höchstwert als passend
   const grenzen = (k, w) => { if (typeof w !== "number") return w; const f = def.f?.find(f => f.k === k && f.t === "zahl" && (!f.wenn || f.wenn(b))); return f ? Math.max(f.min ?? w, Math.min(f.max ?? w, w)) : w; };
-  const passt = v => stufenFelder(def).every(k => k === "stufe" && !(def.f || []).some(f => f.k === "stufe") ? true : gl(b[k], grenzen(k, k in def.stufen[v] ? def.stufen[v][k] : g[k])));
+  const passt = v => stufenFelder(def).every(k => k === "stufe" && !(def.f || []).some(f => f.k === "stufe") ? true : gl(b[k], grenzen(k, k in def.stufen[v] ? stufeWerte(b.typ, v)[k] : g[k])));
   if (def.stufen[b.stufe] && passt(b.stufe)) return { v: b.stufe, passt: true };
   const p = Object.keys(def.stufen).filter(passt);
   if (p.length === 1) return { v: p[0], passt: true };
@@ -2833,7 +2843,9 @@ function eckeZiehen(ev, id, seite) {
 }
 const RASTER = [1, .75, 2 / 3, .5, 1 / 3, .25];
 /* Mindestbreite: so schmal, wie der Baustein noch sinnvoll umbricht, ohne stark verkleinert zu werden (wie in Word) */
-const MIN_SK = .8, minCache = new Map();
+const MIN_SK = .8, MIN_PT = 7, minCache = new Map();
+/* wo nicht Texte, sondern Zeichnungen ineinanderlaufen (Rahmen nebeneinander), hilft nur eine feste Mindestbreite */
+const MIN_BF = { vonoben: .5 };
 function cwVon(b) { for (const p of L.seiten) if (p.stuecke.some(x => x.b.id === b.id)) return p.cw || L.cw; return L.cw; }
 function minBruch(b) {
   const cw = cwVon(b);
@@ -2843,9 +2855,12 @@ function minBruch(b) {
   const rnd = f => { const w = (cw + ABSTAND) * f - ABSTAND, bb = { ...b, bf: f }; delete bb.br; return AB.rendere(bb, AB.ctxBaustein(c0, bb, w), 1); };
   // Bausteine, die ihre Schrift selbst verkleinern (z. B. Tabellen): höchstens etwas kleiner als bei halber Breite, Aufgabenstellung höchstens zweizeilig
   const ref = AB.lesbarRef(rnd(.5), b), refKopf = { ...ref, eigen: 0, schrift: ref.schrift ? ref.schrift * .9 / .93 : null };
-  const gut = f => { const r = rnd(f); return !r.eng && (!r.autoSk || r.autoSk / eigen >= MIN_SK - .001) && AB.lesbarWie(r, refKopf, 2); };
+  /* dazu für alle Bausteine: keine Schrift unter MIN_PT (außer sie ist schon in voller Breite kleiner) und keine neuen Überlappungen */
+  const mass = r => AB.lesemass(r.svg, r.br), ganz = mass(rnd(1)), minPt = Math.min(MIN_PT, ganz.pt) - .1;
+  const gut = f => { const r = rnd(f); if (r.eng || (r.autoSk && r.autoSk / eigen < MIN_SK - .001) || !AB.lesbarWie(r, refKopf, 2)) return false; const m = mass(r); return m.pt >= minPt && m.ueber <= ganz.ueber; };
   let f = .15;
   if (!gut(.15)) { let lo = .15, hi = 1; if (!gut(1)) hi = 1; else { for (let i = 0; i < 7; i++) { const m = (lo + hi) / 2; if (gut(m)) hi = m; else lo = m; } } f = Math.ceil(hi * 100) / 100; }
+  f = Math.max(f, MIN_BF[b.typ] || 0);
   if (minCache.size > 300) minCache.clear();
   minCache.set(key, f); return f;
 }
@@ -5046,7 +5061,7 @@ function bindeFelder(box, d, istBaustein) {
   });
   // Themen für Wortschätze (Suchsel, Kreuzworträtsel)
   $$("[data-themen]", box).forEach(bt => {
-    bt.onclick = () => themenPopup(bt, d.themen || [], neu => { merken(); d.themen = neu; if (def?.gen) def.gen(d); geaendert(true); });
+    bt.onclick = () => themenPopup(bt, d.themen || [], neu => { merken(); d.themen = neu; if (def?.gen) def.gen(d); geaendert(true); }, def?.themaPasst);
     if (d.quelle === "themen" && !(d.themen || []).length) setTimeout(() => bt.isConnected && bt.click(), 50);
   });
   // Auswahl mit Kategorien und Suche
@@ -5150,14 +5165,14 @@ function bindeFelder(box, d, istBaustein) {
 let popZuKnopf = { el: null, t: 0 };
 const geradeZu = k => !!k && popZuKnopf.el === k && Date.now() - popZuKnopf.t < 450;
 const zuDurch = (e, k) => { if (k && (e.target === k || k.contains(e.target))) popZuKnopf = { el: k, t: Date.now() }; };
-function themenPopup(knopf, auswahl, aenderung) {
+function themenPopup(knopf, auswahl, aenderung, passt) {
   if (geradeZu(knopf)) return;
   $(".ab-pop")?.remove();
   let sel = new Set(auswahl);
   const pop = document.createElement("div"); pop.className = "ab-pop ab-katpop ab-themenpop";
   const zeile = t => `<button class="ab-thema ${sel.has(t.id) ? "an" : ""}" data-id="${t.id}" data-such="${esc((t.name + " " + t.gruppe + " " + t.paare.map(p => p.w).join(" ")).toLowerCase())}"><i></i><span>${esc(t.name)}</span><small>${t.paare.length}</small></button>`;
   const male = () => {
-    pop.innerHTML = `<div class="ab-bib-suche">${IC.suche}<input type="search" placeholder="Thema oder Wort suchen"></div><div class="ab-katliste">${AB.WORT.gruppen.map(g0 => ({ ...g0, themen: g0.themen.filter(t => !t.q || !AB.quelleAus?.(t.q)) })).filter(g => g.themen.length).map(g => { const n = g.themen.filter(t => sel.has(t.id)).length; return `<div class="ab-kat ${n ? "offen" : ""}"><button class="ab-kat-kopf">${IC.pfeil}${esc(g.name)}<span>${n ? `<b>${n}</b> / ` : ""}${g.themen.length}</span></button><div class="ab-kat-inhalt">${g.themen.map(zeile).join("")}</div></div>`; }).join("")}</div>${sel.size ? `<div class="ab-themen-fuss"><span>${sel.size} ${sel.size === 1 ? "Thema" : "Themen"} · ${new Set([...sel].flatMap(id => AB.WORT.themen[id]?.paare.map(p => p.w) || [])).size} Wörter</span><button data-leer>Leeren</button></div>` : ""}`;
+    pop.innerHTML = `<div class="ab-bib-suche">${IC.suche}<input type="search" placeholder="Thema oder Wort suchen"></div><div class="ab-katliste">${AB.WORT.gruppen.map(g0 => ({ ...g0, themen: g0.themen.filter(t => (!t.q || !AB.quelleAus?.(t.q)) && (!passt || passt(t))) })).filter(g => g.themen.length).map(g => { const n = g.themen.filter(t => sel.has(t.id)).length; return `<div class="ab-kat ${n ? "offen" : ""}"><button class="ab-kat-kopf">${IC.pfeil}${esc(g.name)}<span>${n ? `<b>${n}</b> / ` : ""}${g.themen.length}</span></button><div class="ab-kat-inhalt">${g.themen.map(zeile).join("")}</div></div>`; }).join("")}</div>${sel.size ? `<div class="ab-themen-fuss"><span>${sel.size} ${sel.size === 1 ? "Thema" : "Themen"} · ${new Set([...sel].flatMap(id => AB.WORT.themen[id]?.paare.map(p => p.w) || [])).size} Wörter</span><button data-leer>Leeren</button></div>` : ""}`;
     const inp = $("input", pop);
     inp.oninput = () => { const q = inp.value.trim().toLowerCase(); $$(".ab-thema", pop).forEach(el => el.hidden = q && !el.dataset.such.includes(q)); $$(".ab-kat", pop).forEach(k => { k.classList.toggle("treffer", !!q); k.hidden = q && !$$(".ab-thema:not([hidden])", k).length; }); };
     return inp;

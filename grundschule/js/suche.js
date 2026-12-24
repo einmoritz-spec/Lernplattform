@@ -1,5 +1,5 @@
-/* Portal-Suche (Taste f): Themen, Eigenes (Arbeitsblätter, Planungen, Zettel, Notizen), Bausteine, Klassenleben, Arten, Lehrplan,
-   Zeitschriften und Werkzeuge. „Alles“ zeigt je Bereich die besten Treffer, ein Chip (oder die Bereichszeile) alle eines Bereichs.
+/* Portal-Suche (Taste f): Themen, Eigenes (Arbeitsblätter, Planungen, Zettel, Notizen), Beispielstunden, Bausteine, Klassenleben,
+   Referendariat, Arten, Lehrplan, Zeitschriften und Werkzeuge. „Alles“ zeigt je Bereich die besten Treffer, ein Chip (oder die Bereichszeile) alle eines Bereichs.
    Zustand und Helfer kommen aus app.js (Suche.binden). Bausteine: daten/bausteine-suche.json (tools/bausteine_index.py).
    Eigenes wird nur hier im Browser durchsucht; Beobachtungen zu Kindern (js/beobachtung/) tauchen hier absichtlich nie auf. */
 window.Suche = (() => {
@@ -14,34 +14,64 @@ window.Suche = (() => {
     timer: '<circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2M10 2h4"/>', tafel: '<rect x="3" y="3.5" width="18" height="12" rx="1.5"/><path d="M7.5 21l2.5-5.5M16.5 21L14 15.5"/>',
     kinder: "M4 20v-1a5 5 0 0 1 10 0v1M9 11a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7M17 20v-1a4 4 0 0 0-3-3.9M15.5 4.2a3.5 3.5 0 0 1 0 6.6",
     sitz: '<rect x="4.5" y="9" width="15" height="6" rx="1.6"/><circle cx="8.6" cy="5.4" r="1.45"/><circle cx="15.4" cy="5.4" r="1.45"/><circle cx="8.6" cy="18.6" r="1.45"/><circle cx="15.4" cy="18.6" r="1.45"/>',
-    verlauf: "M3 17l5-5 4 3 8-9M15 6h5v5", buch: "M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2zM4 21V5", bild: '<rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M21 16l-5-5-9 9"/>', lesez: "M6 3h12v18l-6-4-6 4z",
+    verlauf: "M3 17l5-5 4 3 8-9M15 6h5v5",
+    regler: '<path d="M4 7h10M4 17h6M18 7h2M14 17h6"/><circle cx="16" cy="7" r="2"/><circle cx="12" cy="17" r="2"/>', disk: "M5 3h11l3 3v15H5zM8 3v5h7V3M8 21v-7h8v7", wolke: "M7 18a4.5 4.5 0 0 1-.6-8.96A6 6 0 0 1 18 9.5a4 4 0 0 1-.5 8.5M12 11v8M9 16l3 3 3-3", mond: "M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z", buch: "M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2zM4 21V5", bild: '<rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M21 16l-5-5-9 9"/>', lesez: "M6 3h12v18l-6-4-6 4z",
   };
   /* Bereiche in fester Reihenfolge; n = Treffer in „Alles“ */
   const BEREICHE = [["themen", "Themen", 6], ["auf", "Öffnen", 3], ["blaetter", "Meine Arbeitsblätter", 4], ["planung", "Meine Planungen", 4], ["zettel", "Zettel und Notizen", 4],
-    ["bausteine", "Bausteine", 5], ["klassenleben", "Klassenleben", 4], ["arten", "Arten", 4], ["lehrplan", "Lehrplan", 4], ["zeitschriften", "Zeitschriften", 4]];
+    ["stunden", "Beispielstunden", 3], ["bausteine", "Bausteine", 5], ["klassenleben", "Klassenleben", 4], ["referendariat", "Referendariat", 4], ["arten", "Arten", 4], ["lehrplan", "Lehrplan", 4], ["zeitschriften", "Zeitschriften", 4]];
   const KURZ = { blaetter: "Arbeitsblätter", planung: "Planungen", zettel: "Zettel" };
-  /* Werkzeuge und Seiten: [Name, Adresse, Zeichen, Stichwörter] */
+  /* Werkzeuge und Seiten: [Name, Adresse bzw. „@Knopf“, Zeichen, Stichwörter] */
   const SEITEN = [["Beispielstunden", "#/gestalten/planung/beispiele", "tafel", "beispielstunde fertige stunde unterrichtsentwurf stundenentwurf musterstunde vorlage"], ["Timer", "#/klasse/timer", "timer", "uhr stoppuhr zeit tafel"], ["Lautstärke-Ampel", "#/klasse/laut", "tafel", "laut leise mikrofon"], ["Arbeitsform", "#/klasse/arbeit", "tafel", "einzelarbeit partnerarbeit auftrag"],
     ["Tagesplan", "#/klasse/ablauf", "tafel", "tagesablauf stunden"], ["Namen ziehen", "#/klasse/ziehen", "kinder", "zufall kind auswählen"], ["Gruppen bilden", "#/klasse/gruppen", "kinder", "paare partner einteilen teams"],
     ["Sitzplan", "#/klasse/sitzplan", "sitz", "sitzordnung tische plätze"], ["Klassenliste", "#/klasse/liste", "kinder", "namen schüler regeln niveau"], ["Beobachtungen", "#/gestalten/beobachtungen", "verlauf", "lernstand elterngespräch zeugnis lernentwicklung kind"],
     ["Stundenplanung", "#/gestalten/planung", "kal", "stunde planen woche stundenplan entwurf"], ["Jahresplan", "#/gestalten/jahr", "kal", "stoffverteilung ferien"], ["Meine Arbeitsblätter", "#/arbeitsblatt/alle", "blatt", "blätter übersicht"], ["Neues Arbeitsblatt", "#/arbeitsblatt/neu/leer", "blatt", "erstellen editor"],
-    ["Merkliste", "#/merkliste", "lesez", "gemerkt"], ["Zettel", "#/zettel", "notiz", "notizen post-it"], ["Galerie", "#/galerie", "bild", "bilder fotos"], ["Referendariat", "#/referendariat", "buch", "seminar unterlagen prüfung formulare"]];
+    ["Merkliste", "#/merkliste", "lesez", "gemerkt"], ["Zettel", "#/zettel", "notiz", "notizen post-it"], ["Galerie", "#/galerie", "bild", "bilder fotos"], ["Referendariat", "#/referendariat", "buch", "seminar unterlagen prüfung formulare"],
+    ["Einstellungen", "@#kFaecher", "regler", "bundesland länder lehrpläne fächer ausblenden ändern"], ["Lehrplan", "@#kLehrplan", "buch", "lehrpläne kompetenzen bildungsstandards perspektivrahmen mathe deutsch sachunterricht"],
+    ["Wortschatz", "@#kFach", "buch", "fachwörter wörter wortkarten"], ["Zeitschriften", "#/zeitschriften", "buch", "hefte grundschulmagazin artikel"], ["Sichern & Laden", "@#kSichern", "disk", "backup datensicherung speichern sync synchronisieren übertragen"],
+    ["Offline", "@#kOffline", "wolke", "herunterladen ohne internet"], ["Dunkler Modus", "@[data-gs-dunkel]", "mond", "heller nachtmodus darstellung"]];
+
+  /* Füllwörter sind keine Pflicht („Einmaleins Arbeitsblatt“, „die Uhr“), „Klasse 2“ sortiert nur */
+  const FUELL = new Set("ab arbeitsblatt arbeitsblaetter klasse kl und oder der die das den dem des ein eine zum zur zu fuer im in am an mit von auf".split(" "));
+  /* andere Wörter für dasselbe (alles in der Schreibweise von glatt): [Eingaben, Suchwörter, Vorrang] */
+  const SYNONYME = [["1x1|1 x 1|1 1|einmal eins", "einmaleins"], ["malnehmen|malaufgaben", "einmaleins|multiplikation"], ["geteilt|geteiltaufgaben", "division"],
+    ["grossschreibung|grosschreibung", "gross kleinschreibung"], ["st martin|martinstag|martinsfest", "sankt martin"],
+    ["fahrradpruefung|radfahrpruefung|fahrradfuehrerschein", "radfahrausbildung"], ["sexualkunde|sexualerziehung|aufklaerung", "pubertaet|koerper gehoert"],
+    ["unterrichtsbesuch", "hospitation|lehrprobe"], ["vertretungsstunde|vertretungsstunden", "vertretung"], ["stationenlernen|stationenarbeit", "stationen"],
+    ["dunkelmodus|nachtmodus|darkmode", "dunkler modus"], ["namenwort|namenwoerter", "nomen"], ["tunwort|tunwoerter|tuwoerter", "verben"], ["wiewort|wiewoerter", "adjektive"],
+    ["das dass|das und dass|das oder dass|dass das|dass", "kleine wortarten|haupt nebensatz", 10]];
 
   /* ---------- Vergleichen: Umlaute als ae/oe/ue (sonst fände „Uhr“ auch „geführt“), alles außer Buchstaben und Ziffern trennt ---------- */
   const UML = { ä: "ae", ö: "oe", ü: "ue", ß: "ss" };
   const glatt = s => " " + String(s ?? "").toLowerCase().replace(/[äöüß]/g, c => UML[c]).normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[^\p{L}\p{N}]+/gu, " ").trim() + " ";
   const ohneHtml = s => String(s ?? "").replace(/<[^>]+>/g, " ").replace(/&nbsp;/g, " ").replace(/&amp;/g, "&").replace(/\s+/g, " ").trim();
-  /* Punkte je Wort: Titel (Wortanfang > mittendrin) vor Text; kurze Wörter zählen im Text nur am Wortanfang. null = passt nicht */
+  /* Punkte je Wort: Titel (ganzes Wort > Wortanfang > mittendrin) vor Text; kurze Wörter zählen im Text nur am Wortanfang. null = passt nicht.
+     rang: 2 = alle Wörter ganz im Titel (auch mit Endung), 1 = am Wortanfang, 0 = sonst */
+  const ganz = (t, x) => ["", "n", "e", "s", "en"].some(e => t.includes(" " + x + e + " "));
   function punkte(w, ti, tx) {
-    let s = 0, titel = true;
+    let s = 0, titel = true, rang = 2;
     for (const x of w) {
-      if (ti.includes(" " + x)) s += ti.includes(" " + x + " ") ? 13 : 10;
-      else if (ti.includes(x)) s += 6;
-      else { titel = false; if (tx.includes(" " + x)) s += 2; else if (x.length > 3 && tx.includes(x)) s += .7; else return null; }
+      if (ti.includes(" " + x)) { s += ti.includes(" " + x + " ") ? 13 : 10; if (rang > 1 && !ganz(ti, x)) rang = 1; }
+      else if (ti.includes(x)) { s += 6; rang = 0; }
+      else { titel = false; rang = 0; if (tx.includes(" " + x)) s += tx.includes(" " + x + " ") ? 2.2 : 2; else if (x.length > 3 && tx.includes(x)) s += .7; else return null; }
     }
     s /= w.length; if (titel && ti.startsWith(" " + w.join(" "))) s += 4;
-    return { s, titel };
+    return { s, titel, rang };
   }
+  /* Eingabe zerlegen: Klasse, Pflichtwörter, Füllwörter und Varianten aus den Synonymen */
+  function frage(q) {
+    let t = glatt(q).trim(), klasse = 0;
+    const ohne = t.replace(/(^| )(?:(?:klasse|kl|jahrgang) ([1-4])|([1-4]) klasse)(?= |$)/, (m, a, b, c) => { klasse = +(b || c); return a; }).trim();
+    if (ohne) t = ohne; else klasse = 0;
+    const teile = s => { const alle = [...new Set(s.split(" ").filter(Boolean))].slice(0, 8), w = alle.filter(x => !FUELL.has(x)); return w.length ? { w, o: alle.filter(x => FUELL.has(x)) } : { w: alle, o: [] }; };
+    const v = [{ ...teile(t), plus: 0 }];
+    for (const [von, nach, plus = 0] of SYNONYME) {
+      const m = von.split("|").sort((a, b) => b.length - a.length).find(x => ` ${t} `.includes(` ${x} `));
+      if (m) for (const n of nach.split("|")) v.push({ ...teile(` ${t} `.replace(` ${m} `, ` ${n} `).trim()), plus });
+    }
+    return { klasse, w: v[0].w, v };
+  }
+  const inKlasse = (kl, k) => { const z = String(kl ?? "").match(/[1-4]/g); if (!z) return false; return /[-–]|bis/.test(kl) ? k >= +z[0] && k <= +z[z.length - 1] : z.includes(String(k)); };
   /* Fundstelle markieren – im Originaltext, mit und ohne Umlaut-Schreibweise */
   const reVon = x => x.replace(/ae|oe|ue|ss|[^]/g, m => ({ ae: "(?:ae|ä)", oe: "(?:oe|ö)", ue: "(?:ue|ü)", ss: "(?:ss|ß)" }[m] || m.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")));
   const markiere = (t, w) => { if (!w.length) return esc(t); let o = "", p = 0; for (const m of t.matchAll(new RegExp(`(?<![\\p{L}\\p{N}])${"(?:" + w.map(reVon).join("|") + ")"}|${w.filter(x => x.length > 3).map(reVon).join("|") || "(?!)"}`, "giu"))) { o += esc(t.slice(p, m.index)) + "<mark>" + esc(m[0]) + "</mark>"; p = m.index + m[0].length; } return o + esc(t.slice(p)); };
@@ -53,9 +83,9 @@ window.Suche = (() => {
   }
 
   /* ---------- Quellen (einmal vorbereitet, Eigenes bei jedem Öffnen frisch) ---------- */
-  let Q = {}, bs = null, volltextLaeuft = false;
+  let Q = {}, bs = null, volltextLaeuft = false, stundenRoh = null, refRoh = null;
   const lies = (k, d) => { try { return JSON.parse(localStorage.getItem(k)) ?? d; } catch { return d; } };
-  const feld = (o, titel, text) => Object.defineProperties(o, { ti: { value: glatt(titel) }, tx: { value: glatt(text) } });
+  const feld = (o, titel, text) => Object.defineProperties(o, { titel0: { value: titel }, ti: { value: glatt(titel) }, tx: { value: glatt(text) } });
   const fachFarbe = f => FAECHER[f] ? `var(--${f})` : "var(--akzent)";
   const datumKurz = d => d ? new Date(String(d).length === 10 ? d + "T12:00" : d).toLocaleDateString("de-DE", { day: "numeric", month: "short", year: "numeric" }) : "";
   /* alle Texte eines Blatts (Aufgaben, Wörter, Überschriften), ohne Kennungen und Bilddaten */
@@ -77,7 +107,7 @@ window.Suche = (() => {
     Q.planung = [
       ...[...P].sort((a, b) => String(b.datum || "").localeCompare(String(a.datum || ""))).map(p => { const t = thema(p.thema), f = t?.fach || p.fach;
         const tx = ohneHtml([p.grobziel, p.kinderziel, ...(p.ziele || []), p.notizen, p.material, ...(p.phasen || []).flatMap(x => [x.phase, x.lehrer, x.kinder, ...(x.methoden || []), ...(x.medien || []).map(m => m.name || m)]), p.sachanalyse].filter(Boolean).join(" · "));
-        return feld({ href: "#/gestalten/planung/" + p.id, b: p.titel || t?.titel || "Ohne Titel", roh: tx, k: ["Stunde", datumKurz(p.datum), kl(p), p.titel && t ? t.titel : fn(f)].filter(Boolean).join(" · "), ic: IC.kal, f: fachFarbe(f) }, (p.titel || "") + " " + (t?.titel || ""), tx + " " + fn(f)); }),
+        return feld({ kl: p.klasse, href: "#/gestalten/planung/" + p.id, b: p.titel || t?.titel || "Ohne Titel", roh: tx, k: ["Stunde", datumKurz(p.datum), kl(p), p.titel && t ? t.titel : fn(f)].filter(Boolean).join(" · "), ic: IC.kal, f: fachFarbe(f) }, (p.titel || "") + " " + (t?.titel || ""), tx + " " + fn(f)); }),
       ...E.map(e => { const t = thema(e.thema), f = t?.fach || e.fach; return feld({ href: "#/gestalten/planung/" + e.id, b: e.titel || t?.titel || "Einheit", roh: "", k: ["Einheit", kl(e), (e.stunden || []).length + ((e.stunden || []).length === 1 ? " Stunde" : " Stunden")].filter(Boolean).join(" · "), ic: IC.einheit, f: fachFarbe(f) }, (e.titel || "") + " " + (t?.titel || ""), "einheit " + fn(f)); })];
     const zt = (window.Zettel?.suchListe?.() || []).map(z => { const t = ohneHtml(z.text), z1 = t.slice(0, 70); return feld({ zettel: z.id, b: z1 + (t.length > 70 ? " …" : ""), roh: t.length > 70 ? t : "", k: z.wo || "Zettel", ic: "", f: z.farbe }, z1, t + " " + z.wo); });
     const nt = []; for (let i = 0; i < localStorage.length; i++) { const k = localStorage.key(i); if (!k?.startsWith("gsp.notiz.")) continue; const v = ohneHtml(lies(k, "")), t = thema(k.slice(10)); if (v && t) nt.push(feld({ href: "#/thema/" + themaKey(t), b: v.slice(0, 70) + (v.length > 70 ? " …" : ""), roh: v.length > 70 ? v : "", k: "Notiz zu " + t.titel, ic: IC.notiz, f: fachFarbe(t.fach) }, v.slice(0, 70), v + " " + t.titel)); }
@@ -95,12 +125,24 @@ window.Suche = (() => {
         ...(window.ABSpeicher?.eigene?.("format") || []).filter(e => !e.aus).map(e => ({ k: "r:" + ["eigen", "", JSON.stringify({ fmtId: e.id }), ""].join("|"), n: e.name || "Ohne Namen", f: e.fach || "text", b: e.bereich || "Eigene Formate", kl: e.kl || "", s: "eigenes format", ic: "" }))];
     }
     l = [...l, ...(window.ABSpeicher?.eigene?.("blatt") || []).map(e => ({ k: "", href: "#/arbeitsblatt/neu", n: e.name || "Vorlage", f: "eigene", b: "Eigene Vorlage", s: "vorlage", ic: IC.blatt }))];
-    Q.bausteine = l.filter(e => !BFACH[e.f]?.[1] || fachAn(BFACH[e.f][1])).map(e => { const [fn, fach] = BFACH[e.f] || [""]; return feld({ href: e.href || "#/arbeitsblatt?baustein=" + encodeURIComponent(e.k), b: e.n, v: (e.v || []).map(x => [x, glatt(x)]), k: [fn, e.b !== fn && e.b, e.kl && "Kl. " + e.kl].filter(Boolean).join(" · "), ic: e.ic || "M5 5h14v14H5z", f: fachFarbe(fach) }, e.n, [e.s, e.b, fn, ...(e.v || [])].join(" ")); });
+    Q.bausteine = l.filter(e => !BFACH[e.f]?.[1] || fachAn(BFACH[e.f][1])).map(e => { const [fn, fach] = BFACH[e.f] || [""]; return feld({ href: e.href || "#/arbeitsblatt?baustein=" + encodeURIComponent(e.k), b: e.n, v: (e.v || []).map(x => [x, glatt(x)]), kl: e.kl, k: [fn, e.b !== fn && e.b, e.kl && "Kl. " + e.kl].filter(Boolean).join(" · "), ic: e.ic || "M5 5h14v14H5z", f: fachFarbe(fach) }, e.n, [e.s, e.b, fn, ...(e.v || [])].join(" ")); });
   }
-  const themen = () => Q.themen ||= Z.index.map(t => feld({ t }, t.titel, t.text));
+  const themen = () => Q.themen ||= Z.index.map(t => feld({ t, kurz: glatt(t.kurz) }, t.titel, t.text));
   const lehrplan = () => Q.lehrplan ||= Object.values(Z.knoten).map(r => feld({ r }, r.k.titel, r.text));
-  const auf = () => Q.auf ||= SEITEN.map(([b, href, ic, s]) => feld({ href, b, ic: IC[ic], f: "var(--akzent)", k: /^#\/klasse/.test(href) ? "Tafeltool" : /^#\/gestalten/.test(href) ? "Unterricht gestalten" : "" }, b, s));
-  const klassenl = () => Q.kl ||= !Z.kl?.eintraege ? null : Z.kl.eintraege.map(e => feld({ e }, e.titel, [e.kurz, e.unter, ...(e.kinder || []), ...(e.teile || []).map(t => t.titel)].join(" ")));
+  const auf = () => Q.auf ||= SEITEN.map(([b, href, ic, s]) => feld({ href: href[0] === "@" ? "#" : href, knopf: href[0] === "@" ? href.slice(1) : "", b, ic: IC[ic], f: "var(--akzent)", k: /^#\/klasse/.test(href) ? "Tafeltool" : /^#\/gestalten/.test(href) ? "Unterricht gestalten" : "" }, b, s));
+  const klassenl = () => Q.kl ||= !Z.kl?.eintraege ? null : Z.kl.eintraege.map(e => {
+    const kat = [[e.kategorie, ""], ...(e.auch || [])].flatMap(([id, u]) => [Z.kl.kategorien.find(k => k.id === id)?.name, u]);
+    const roh = ohneHtml([...(e.kinder || []), ...(e.abschnitte || []).map(a => a.html)].join(" · "));
+    return feld({ e, roh, kl: e.klassen, kat: glatt(kat.join(" ")) }, e.titel, [e.kurz, e.unter, ...kat, ...(e.teile || []).map(t => t.titel), roh].join(" "));
+  });
+  const stunden = () => Q.stunden ||= !stundenRoh ? null : stundenRoh.filter(s => fachAn(s.thema.split("/")[0])).map(s => {
+    const t = Z.index.find(t => themaKey(t) === s.thema);
+    return feld({ s, t, kl: s.klasse, roh: s.kurz }, s.titel, s.kurz + " " + (t?.titel || ""));
+  });
+  const referendariat = () => Q.ref ||= !refRoh ? null : refRoh.eintraege.map(e => {
+    const titel = e.gruppe ? e.gruppe + " · " + e.kurz : e.titel, kat = refRoh.kategorien.find(k => k.id === e.kat)?.name || "";
+    return feld({ href: e.word || "#", buch: e.word ? "" : `ref-${e.id}|${e.start || 1}`, lade: !!e.word, b: titel, k: [kat, e.word ? "Word-Vorlage" : e.seiten + " S."].join(" · "), ic: IC.blatt, f: "var(--akzent)" }, titel, [e.titel, kat, "referendariat"].join(" "));
+  });
   const arten = () => Q.arten ||= !Z.arten?.length ? null : Z.arten.map(x => feld({ x }, [x.a.name, ...x.a.alias].join(" "), x.a.latein));
   const hefte = () => Q.hefte ||= !Z.hefte?.length ? null : Z.hefte.flatMap(h => h.artikel.map(a => feld({ a }, a.titel, a.text + " " + a.material + " " + h.titel)));
   /* Volltext der Hefte (groß): in kleinen Portionen vorbereiten, damit beim Tippen nichts hakt */
@@ -114,33 +156,92 @@ window.Suche = (() => {
   }
 
   /* ---------- Suchen ---------- */
-  const top = (liste, w, plus) => { const o = []; for (const x of liste || []) { const p = punkte(w, x.ti, x.tx); if (p) o.push({ x, s: p.s + (plus?.(x, w) || 0), titel: p.titel }); } return o.sort((a, b) => b.s - a.s); };
-  function finde(w) {
+  /* bester Treffer über alle Varianten; teil = Notlösung: es reicht ein Teil der Wörter */
+  function passt(F, ti, tx) {
+    let best = null;
+    if (F.teil) { let n = 0, s = 0; for (const x of F.w) { const p = punkte([x], ti, tx); if (p) { n++; s += p.s; } } return n ? { s: n * 20 + s / n, titel: false, rang: 0, w: F.w } : null; }
+    for (const v of F.v) {
+      const p = punkte(v.w, ti, tx); if (!p) continue;
+      for (const o of v.o) if (ti.includes(" " + o + " ")) p.s += .5;
+      p.s += v.plus; if (!best || p.s > best.s) best = { ...p, w: v.w };
+    }
+    return best;
+  }
+  const top = (liste, F, plus) => { const o = []; for (const x of liste || []) { const p = passt(F, x.ti, x.tx); if (p) o.push({ x, ...p, s: p.s + (plus?.(x, p.w) || 0) + (F.klasse && inKlasse(x.t ? x.t.klassen : x.kl, F.klasse) ? 2 : 0) }); } return o.sort((a, b) => b.s - a.s); };
+  const zaehle = (t, x, max) => { let n = 0; for (let i = t.indexOf(x); i >= 0 && n < max; i = t.indexOf(x, i + x.length - 1)) n++; return n; };
+  function finde(F) {
     const E = {};
-    E.themen = top(themen().filter(x => passtLand(x.t)), w, x => Math.min(4, x.tx.split(" " + w[0]).length - 1) * .3);
-    E.auf = top(auf(), w).filter(x => x.s >= 2);
-    for (const k of ["blaetter", "planung", "zettel", "bausteine"]) E[k] = top(Q[k], w);
-    E.klassenleben = top(klassenl(), w);
-    E.arten = top((arten() || []), w, x => x.x.a.kern ? .5 : 0);
-    E.lehrplan = top(lehrplan().filter(({ r }) => (Z.land === "alle" || r.land === Z.land || RAHMEN[r.land]) && planAn(r.land, r.key) && !(r.fach && FAECHER[r.fach] && !fachAn(r.fach))), w);
+    E.themen = top(themen().filter(x => passtLand(x.t)), F, (x, w) => { const g = zaehle(x.tx, " " + w[0] + " ", 8); return g * .3 + Math.min(4, zaehle(x.tx, " " + w[0], g + 4) - g) * .1 + (x.kurz.includes(" " + w[0]) ? 1.5 : 0); });
+    for (const t of E.themen) t.ganz = t.w.every(x => zaehle(t.x.tx, " " + x + " ", 3) === 3);   // das Wort kommt im Thema oft vor
+    E.auf = top(auf(), F).filter(x => x.s >= 2);
+    for (const k of ["blaetter", "planung", "zettel", "bausteine"]) E[k] = top(Q[k], F);
+    E.stunden = top(stunden(), F);
+    E.klassenleben = top(klassenl(), F);
+    /* Name der Kategorie („Vertretungsstunden“) zählt wie ein Titel */
+    for (const t of E.klassenleben) if (t.w.every(x => t.x.kat.includes(" " + x))) { t.s += 6; t.rang = 2; }
+    E.klassenleben.sort((a, b) => b.s - a.s);
+    E.referendariat = top(referendariat(), F);
+    E.arten = top(arten(), F, x => x.x.a.kern ? .5 : 0);
+    E.lehrplan = top(lehrplan().filter(({ r }) => (Z.land === "alle" || r.land === Z.land || RAHMEN[r.land]) && planAn(r.land, r.key) && !(r.fach && FAECHER[r.fach] && !fachAn(r.fach))), F);
     const hs = []; for (const x of hefte() || []) {
-      let p = punkte(w, x.ti, x.tx), v = null;
-      if (!p) { v = Z.vsuche?.[`${x.a.heft.id}|${x.a.seite}`]; p = v && punkte(w, x.ti, x.tx + v.n); if (p) p.s *= .4; }
-      if (p) hs.push({ x, s: p.s + (x.a.art === "Unterrichtsidee" ? .3 : 0), titel: p.titel, v });
+      let p = passt(F, x.ti, x.tx), v = null;
+      if (!p) { v = Z.vsuche?.[`${x.a.heft.id}|${x.a.seite}`]; p = v && passt(F, x.ti, x.tx + v.n); if (p) p.s *= .4; }
+      if (p) hs.push({ x, ...p, s: p.s + (x.a.art === "Unterrichtsidee" ? .3 : 0), v });
     }
     E.zeitschriften = hs.sort((a, b) => b.s - a.s);
     return E;
+  }
+  const leer = E => !Object.values(E).some(l => l.length);
+
+  /* ---------- Tippfehler (nur wenn sonst nichts gefunden wird): ähnlichstes Wort aus Titeln und Kurztexten ---------- */
+  const woerter = (liste, m = new Map()) => { for (const t of liste) for (const o of String(t || "").split(/[^\p{L}]+/u)) if (o.length > 3) { const k = glatt(o).trim(), alt = m.get(k); if (alt) alt.n++; else m.set(k, { o, n: 1 }); } return m; };
+  /* Abstand zweier Wörter (ein Buchstabe fehlt, zu viel, falsch oder vertauscht zählt 1), abgebrochen über max */
+  function abstand(a, b, max) {
+    if (Math.abs(a.length - b.length) > max) return max + 1;
+    let v2 = [], v = Array.from({ length: b.length + 1 }, (_, j) => j);
+    for (let i = 1; i <= a.length; i++) {
+      const z = [i]; let min = i;
+      for (let j = 1; j <= b.length; j++) {
+        z[j] = Math.min(v[j] + 1, z[j - 1] + 1, v[j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1), i > 1 && j > 1 && a[i - 1] === b[j - 2] && a[i - 2] === b[j - 1] ? v2[j - 2] + 1 : 99);
+        if (z[j] < min) min = z[j];
+      }
+      if (min > max) return max + 1; v2 = v; v = z;
+    }
+    return v[b.length];
+  }
+  const vokabeln = () => woerter([...Z.index.map(t => t.titel + " " + t.kurz), ...lehrplan().map(x => x.titel0),
+      ...[Q.bausteine, klassenl(), stunden(), referendariat(), arten(), auf(), Q.blaetter, Q.planung].flatMap(l => (l || []).map(x => x.titel0 + " " + (x.s?.kurz || "")))]);
+  function aehnlich(w, vok) {
+    if (w.length < 5 || vok.has(w)) return null;   // bekannte Wörter nicht „verbessern“
+    const max = w.length > 9 ? 2 : 1;
+    let best = null;
+    for (const [k, v] of vok) { if (k[0] !== w[0] || k === w) continue; const d = abstand(w, k, max); if (d <= max && (!best || d < best.d || d === best.d && v.n > best.n)) best = { k, o: v.o, d, n: v.n }; }
+    return best;
+  }
+  /* Suchen mit Notlösungen: Tippfehler verbessern, dann Teiltreffer */
+  function ergebnis(q) {
+    let F = frage(q), E = finde(F), hinweis = "";
+    if (leer(E)) {
+      const vok = vokabeln(), neu = F.w.map(x => aehnlich(x, vok));
+      if (neu.some(Boolean)) {
+        const G = frage(F.w.map((x, i) => neu[i]?.k || x).join(" ") + (F.klasse ? " klasse " + F.klasse : "")), H = finde(G);
+        if (!leer(H)) { F = G; E = H; hinweis = `Treffer für „${neu.filter(Boolean).map(n => n.o).join(" ")}“`; }
+      }
+      if (leer(E) && F.w.length > 1) { F = { ...F, teil: true }; E = finde(F); if (!leer(E)) hinweis = "Nicht alle Wörter gefunden"; }
+    }
+    return { F, E, hinweis };
   }
 
   /* ---------- Zeilen ---------- */
   const kachel = (ic, f) => `<span class="su-k" style="--f:${f}">${ic ? svg(ic) : ""}</span>`;
   const zeile = (attr, bild, b, klein) => `<a ${attr}>${bild}<span class="su-t"><b>${b}</b>${klein ? `<small>${klein}</small>` : ""}</span></a>`;
   const fund = (x, w, titel) => !titel && x.roh ? auszug(x.roh, w) : "";
-  const einfach = ({ x, titel }, w) => zeile(x.zettel ? `href="#" data-zettel="${esc(x.zettel)}"` : `href="${esc(x.href)}"`, x.zettel ? `<span class="su-k zettel" style="--f:${x.f}"></span>` : kachel(x.ic, x.f), markiere(x.b, w), [esc(x.k), fund(x, w, titel)].filter(Boolean).join(" · "));
+  const einfach = ({ x, titel }, w) => zeile(x.zettel ? `href="#" data-zettel="${esc(x.zettel)}"` : `href="${esc(x.href)}"${x.knopf ? ` data-knopf="${esc(x.knopf)}"` : ""}${x.buch ? ` data-buch="${esc(x.buch)}"` : ""}${x.lade ? " download" : ""}`, x.zettel ? `<span class="su-k zettel" style="--f:${x.f}"></span>` : kachel(x.ic, x.f), markiere(x.b, w), [esc(x.k), fund(x, w, titel)].filter(Boolean).join(" · "));
   const ZEILE = {
     themen: ({ x: { t }, titel }, w) => zeile(`href="#/thema/${t.fach}/${t.id}"`, `<span class="su-k bild"><img src="${esc(t.bild)}" alt="" loading="lazy"></span>`, markiere(t.titel, w), !titel && auszug(t.text, w) || esc(t.kurz)),
     bausteine: ({ x, titel }, w) => { const v = titel ? null : x.v.find(([, g]) => w.some(y => g.includes(y))); return zeile(`href="${esc(x.href)}"`, kachel(x.ic, x.f), markiere(x.b, w), esc(x.k) + (v ? " · " + markiere(ohneHtml(v[0]), w) : "")); },
-    klassenleben: ({ x: { e } }, w) => { const k = Z.kl.kategorien.find(y => y.id === e.kategorie); return zeile(`href="${e.sammlung ? `#/thema/${e.sammlung}?abschnitt=exkursion` : `#/gestalten/klassenleben/${e.kategorie}/${e.id}`}"`, `<span class="su-k bild"><img src="bilder/gestalten/${e.kategorie}.svg" alt="" loading="lazy"></span>`, markiere(e.titel, w), `${esc(k?.name || "")} · ${esc(e.unter)} · ${esc(e.kurz)}`); },
+    stunden: ({ x: { s, t }, titel }, w) => zeile(`href="#/gestalten/planung/beispiele/${s.id}"`, kachel(IC.tafel, fachFarbe(s.thema.split("/")[0])), markiere(s.titel, w), `${esc(t?.titel || "")} · Kl. ${esc(s.klasse)} · ${s.dauer} Min. · ${!titel && auszug(s.kurz, w) || esc(s.kurz)}`),
+    klassenleben: ({ x: { e, roh }, titel }, w) => { const k = Z.kl.kategorien.find(y => y.id === e.kategorie); return zeile(`href="${e.sammlung ? `#/thema/${e.sammlung}?abschnitt=exkursion` : `#/gestalten/klassenleben/${e.kategorie}/${e.id}`}"`, `<span class="su-k bild"><img src="bilder/gestalten/${e.kategorie}.svg" alt="" loading="lazy"></span>`, markiere(e.titel, w), `${esc(k?.name || "")} · ${esc(e.unter)} · ${!titel && !w.some(x => glatt(e.kurz).includes(x)) && auszug(roh, w) || esc(e.kurz)}`); },
     arten: ({ x: { x: { a, thema } } }, w) => zeile(`href="#/thema/sachunterricht/${thema}?art=${encodeURIComponent(a.id)}"`, `<span class="su-k foto">${a.bilder[0] ? `<img src="${esc(a.bilder[0].src)}" alt="" loading="lazy">` : ""}</span>`, markiere(a.name, w), esc([a.latein, a.gruppe, a.untergruppe].filter(Boolean).join(" · "))),
     lehrplan: ({ x: { r } }, w) => zeile(`href="#/lehrplan/${r.key}/${r.land}/${r.k.id}"`, `<span class="su-k kurz" style="--f:${fachFarbe(r.fach)}">${lpName(r.land)[1]}</span>`, markiere(r.k.titel, w), `${r.plan.fassung ? esc(r.plan.fassung) + " · " : ""}${esc(r.stufe)} · ${auszug(r.text, w) || esc(r.bereich)}`),
     zeitschriften: ({ x: { a }, v }, w) => zeile(`href="#" data-zs="${a.heft.id}|${a.seite}"`, `<span class="su-k kurz" style="--f:var(--zs-${a.heft.reihe})">${zsHeftName(a.heft).replace(" ", "<br>")}</span>`, markiere(a.titel, w), `${esc(a.art)}${a.klassen ? " · " + zsKlasse(a) : ""} · ${v ? auszug(v.roh, w) : esc(ohneHtml(a.text).slice(0, 110)) + "…"}`),
@@ -154,22 +255,24 @@ window.Suche = (() => {
     return th.length || bl.length ? `<div class="su-gr">Zuletzt</div>` + bl.map(x => einfach({ x, titel: true }, [])).join("") + th.map(t => ZEILE.themen({ x: { t }, titel: true }, [])).join("") : "";
   }
   function suchen(q, behalten) {
-    const box = $("#suchTreffer"), ch = $("#suchChips"), w = [...new Set(glatt(q).trim().split(" ").filter(Boolean))].slice(0, 8);
+    const box = $("#suchTreffer"), ch = $("#suchChips");
     if (!behalten) auswahl = 0; letzte = q;
-    if (!w.length) { bereich = ""; ch.hidden = true; box.innerHTML = zuletzt(); return waehle(); }
-    const E = finde(w), da = BEREICHE.filter(([k]) => E[k]?.length);
+    if (!glatt(q).trim()) { bereich = ""; ch.hidden = true; box.innerHTML = zuletzt(); return waehle(); }
+    const { F, E, hinweis } = ergebnis(q), da = BEREICHE.filter(([k]) => E[k]?.length);
     if (bereich && !E[bereich]?.length) bereich = "";
     ch.hidden = da.length < 2;
     ch.innerHTML = da.length < 2 ? "" : [["", "Alles"], ...da].map(([k, n]) => `<button data-b="${k}" class="${k === bereich ? "an" : ""}">${KURZ[k] || n}${k ? `<i>${E[k].length > 99 ? "99+" : E[k].length}</i>` : ""}</button>`).join("");
-    const z = (k, l) => l.map(t => (ZEILE[k] || einfach)(t, w)).join("");
+    const z = (k, l) => l.map(t => (ZEILE[k] || einfach)(t, t.w)).join("");
     if (bereich) box.innerHTML = z(bereich, E[bereich].slice(0, VIELE));
     else {
-      /* Bereiche mit Treffer im Titel zuerst, sonst feste Reihenfolge */
-      const reihe = [...da.filter(([k]) => E[k][0].titel), ...da.filter(([k]) => !E[k][0].titel)];
+      /* Reihenfolge: ganzes Wort im Titel (Themen: irgendein Titeltreffer), dann Themen mit dem Wort im Text, dann Wortanfang im Titel; sonst fest */
+      const stufe = k => k === "themen" ? (E[k].some(t => t.titel) ? 3 : E[k][0].ganz ? 2 : 0) : Math.max(...E[k].map(t => [0, 1, 3][t.rang]));
+      const st = Object.fromEntries(da.map(([k]) => [k, stufe(k)])), reihe = [...da].sort((a, b) => st[b[0]] - st[a[0]]);
       box.innerHTML = reihe.map(([k, n, m]) => { const l = E[k], titelZ = l.filter(t => t.titel).length, zeig = l.slice(0, titelZ ? Math.min(m, Math.max(titelZ, 2)) : Math.min(m, 3));
         return `<button class="su-gr" data-b="${k}" ${l.length > zeig.length ? "" : "disabled"}>${n}${l.length > zeig.length ? `<span>${l.length > 99 ? "99+" : l.length}${svg(IC.rechts)}</span>` : ""}</button>` + z(k, zeig); }).join("");
     }
     if (!box.innerHTML) box.innerHTML = `<div class="nix">Nichts gefunden.</div>`;
+    else if (hinweis) box.insertAdjacentHTML("afterbegin", `<div class="su-hinweis">${esc(hinweis)}</div>`);
     waehle();
   }
   const zeilen = () => $$("#suchTreffer a");
@@ -180,8 +283,13 @@ window.Suche = (() => {
     $("#suche").hidden = false; const i = $("#suchEingabe"); i.value = ""; bereich = ""; letzte = "";
     eigenes(); if (window.ABEditor || bs) bausteine();
     suchen(""); i.focus();
+    setTimeout(() => { themen(); lehrplan(); }, 30);   // Thementexte schon vor dem ersten Buchstaben vorbereiten
     if (!bs) fetch("daten/bausteine-suche.json").then(r => r.json()).then(d => { bs = d; bausteine(); eigenes(); nachladen(); }).catch(() => { });
     if (!Z.kl) klassenleben().then(nachladen).catch(() => { });
+    /* Beispielstunden und Referendariat erst jetzt laden */
+    if (!stundenRoh) fetch("daten/beispielstunden.json").then(r => r.json()).then(d => { stundenRoh = d; Q.stunden = null; nachladen(); }).catch(() => { });
+    else Q.stunden = null;   // ausgeblendete Fächer können sich geändert haben
+    if (!refRoh) fetch("daten/referendariat.json").then(r => r.json()).then(d => { refRoh = d; nachladen(); }).catch(() => { });
     if (!Z.arten && window.Artenbrowser) { Z.arten = []; Artenbrowser.suchListe().then(l => { Z.arten = l; nachladen(); }).catch(() => { }); }
     volltext();
   }
@@ -200,6 +308,7 @@ window.Suche = (() => {
     box.onclick = e => {
       const g = e.target.closest(".su-gr[data-b]"); if (g) return bereichSetzen(g.dataset.b);
       const a = e.target.closest("a"); if (!a) return;
+      if (a.dataset.knopf) { e.preventDefault(); zu(); setTimeout(() => $(a.dataset.knopf)?.click()); return; }
       if (a.dataset.zettel) { e.preventDefault(); zu(); window.Zettel?.springe?.(a.dataset.zettel); return; }
       if (!a.dataset.zs) zu(); // Zeitschriften schließt die Suche selbst (app.js)
     };

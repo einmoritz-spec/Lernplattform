@@ -284,7 +284,7 @@
         <div class="kw-tp-fokus ${st.zustand === "nach" ? "allein" : ""}">${fokus(liste, st)}</div>`
         : `<div class="kw-buehne"><div class="kw-tp-leer">${svgS("eigen")}<b>Noch kein Tagesplan für ${WT[d.getDay()]}</b>
           <div><button class="kw-knopf haupt" id="kwTpBeispiel">${ic("M5 12l5 5 9-10")}Mit einem Beispieltag beginnen</button>
-          <button class="kw-knopf" id="kwTpLeer">${ic("M12 5v14M5 12h14")}Leer anlegen</button></div></div></div>`}
+          <button class="kw-knopf" id="kwTpLeer">${ic("M12 5v14M5 12h14")}Leer anlegen</button>${uebernahmeKnoepfe(d.getDay())}</div></div></div>`}
       <div class="kw-dock">
         <button class="kw-knopf haupt gross" id="kwTpEdit">${ic("M4 20h4L19 9l-4-4L4 16zM13.5 6.5l4 4")}Plan bearbeiten</button>
         ${st.zustand === "hand" ? `<button class="kw-knopf" id="kwTpAuto" data-tip="Wieder nach der Uhrzeit">${ic(UHR_IC)}Nach Uhrzeit</button>` : ""}
@@ -294,6 +294,7 @@
     auf("#kwTpAuto", () => { const p2 = plan(); p2.jetzt = -1; planSpeichern(p2); zeichne(); });
     auf("#kwTpBeispiel", () => { A().vorlagen[tagNr()] = structuredClone(BEISPIEL); speichern(); zeichne(); });
     auf("#kwTpLeer", () => { bearbeiten = true; ziel = zielStart(); zeichne(); });
+    $$("[data-uebernehmen]", el).forEach(b => b.onclick = () => { uebertragen(A().vorlagen[+b.dataset.uebernehmen], [tagNr()]); delete A().tage[heute()]; speichern(); zeichne(); });
     /* Kachel antippen: diese ist jetzt dran (ohne Uhrzeit oder zum Überspringen); nochmal antippen = nächste */
     $(".kw-tp-band", el)?.addEventListener("click", ev => {
       const b = ev.target.closest(".kw-tp-kachel"); if (!b) return;
@@ -310,6 +311,32 @@
   function zielSpeichern(karten) {
     if (ziel === "heute") { const p = plan(); p.karten = karten; p.jetzt = -1; planSpeichern(p); }
     else { A().vorlagen[+ziel] = karten; speichern(); }
+  }
+  /* ---------- Auf andere Wochentage übertragen ---------- */
+  const uebernahmeKnoepfe = nach => [1, 2, 3, 4, 5].filter(d => d !== nach && A().vorlagen[d]?.length)
+    .map(d => `<button class="kw-knopf" data-uebernehmen="${d}">${ic(KOPIE)}Von ${WT[d]} übernehmen</button>`).join("");
+  const KOPIE = "M8 8h12v12H8zM4 16V4h12";
+  function uebertragen(karten, tage) {
+    const a = A(), tag = heute(), alt = structuredClone({ vorlagen: a.vorlagen, heute: a.tage[tag] });
+    for (const d of tage) {
+      /* ein „Nur heute“, an dem nichts geändert ist, zieht mit */
+      if (d === tagNr() && a.tage[tag] && (!a.tage[tag].karten.length || gleich(a.tage[tag].karten, a.vorlagen[d] || []))) delete a.tage[tag];
+      a.vorlagen[d] = structuredClone(karten);
+    }
+    speichern();
+    return () => {
+      for (const d of tage) a.vorlagen[d] = alt.vorlagen[d] || [];
+      if (alt.heute) a.tage[tag] = alt.heute;
+      speichern(); zeichne();
+    };
+  }
+  function tageWaehlen(knopf) {
+    const karten = structuredClone(zielKarten()), tage = [1, 2, 3, 4, 5].filter(d => String(d) !== ziel);
+    KL.pop(knopf, `<div class="kw-pop-titel">Übertragen auf …</div>${tage.map(d => { const voll = A().vorlagen[d]?.length; return `<label class="kw-pop-schalter"><input type="checkbox" data-tag="${d}" ${voll ? "" : "checked"}><span></span>${WT[d]}${voll ? "<small>ersetzen</small>" : ""}</label>`; }).join("")}<button class="kw-knopf haupt" data-ok>${ic(KOPIE)}Übertragen</button>`, p => {
+      const ok = $("[data-ok]", p), wahl = () => $$("[data-tag]:checked", p).map(x => +x.dataset.tag);
+      p.onchange = () => { ok.disabled = !wahl().length; }; p.onchange();
+      ok.onclick = () => { const w = wahl(); p.remove(); const zurueck = uebertragen(karten, w); zeichne(); ABFrage.rueckgaengig(`Plan auf ${w.map(d => WT_K[d]).join(", ")} übertragen`, zurueck); };
+    });
   }
   const KALENDER = '<rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/>';
   let vorFolgen = null;   // Stand vor dem Einschalten: gleich wieder aus holt ihn zurück
@@ -359,7 +386,8 @@
               ? `<span class="kw-tp-auto" data-tip="Aus den Klingelzeiten">${esc(x.nrText)} · ${zeitText(x)}</span><label class="kw-tp-doppel"><input type="checkbox" data-doppel="${x.i}" ${x.k.doppel ? "checked" : ""}>Doppelstunde</label>`
               : `<input type="time" data-von="${x.i}" value="${hhmm(x.von)}" aria-label="von"><span>–</span><input type="time" data-bis="${x.i}" value="${hhmm(x.bis)}" aria-label="bis">${x.art === "stunde" ? `<label class="kw-tp-doppel"><input type="checkbox" data-doppel="${x.i}" ${x.k.doppel ? "checked" : ""}>Doppelstunde</label>` : ""}${x.k.zeitEigen ? `<button class="kw-mini" data-autozeit="${x.i}" data-tip="Zeit wieder automatisch">${ic(UHR_IC)}</button>` : ""}`}</div>
             <div class="kw-tp-bed"><button data-hoch="${x.i}" data-tip="Nach oben">${ic("M6 15l6-6 6 6")}</button><button data-runter="${x.i}" data-tip="Nach unten">${ic("M6 9l6 6 6-6")}</button><button data-weg="${x.i}" data-tip="Entfernen">${ic("M6 6l12 12M18 6L6 18")}</button></div>
-          </div>`).join("") || `<div class="kw-tp-leer-liste">Noch leer – rechts Karten hinzufügen.</div>`}
+          </div>`).join("") || `<div class="kw-tp-leer-liste">Noch leer – rechts Karten hinzufügen.<div>${uebernahmeKnoepfe(ziel === "heute" ? 0 : +ziel)}</div></div>`}
+          ${karten.length ? `<button class="kw-knopf leise" id="kwTpKopie">${ic(KOPIE)}Auf andere Tage übertragen</button>` : ""}
           ${ziel === "heute" && A().tage[heute()] && (A().vorlagen[wt] || []).length ? `<button class="kw-knopf leise" id="kwTpReset">${ic("M4 12a8 8 0 1 0 2.4-5.7M4 4v4h4")}Heute wieder wie jeden ${WT[wt]}</button>` : ""}
         </section>
         <aside class="kw-tp-seite">
@@ -377,6 +405,12 @@
       if (folgen) return folgeSchalten(false);
       if (quelle()) return folgeSchalten(true);
       klasseWaehlen(ev.currentTarget);
+    });
+    $("#kwTpKopie", el)?.addEventListener("click", ev => tageWaehlen(ev.currentTarget));
+    $$("[data-uebernehmen]", el).forEach(b => b.onclick = ev => {
+      ev.stopPropagation(); const k = A().vorlagen[+b.dataset.uebernehmen];
+      if (ziel === "heute") zielSpeichern(structuredClone(k)); else uebertragen(k, [+ziel]);
+      zeichneEditor();
     });
     $("#kwTpReset", el)?.addEventListener("click", () => { delete A().tage[heute()]; speichern(); ziel = String(wt); zeichneEditor(); });
     const liste2 = $(".kw-tp-liste", el);

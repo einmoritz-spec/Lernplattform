@@ -55,6 +55,12 @@ function serie(op, key, p) {
   }
   return null;
 }
+/* Passt das Muster nicht in den Zahlenraum: erst weniger Aufgaben (mindestens 3), dann der nächstgrößere Zahlenraum */
+function passend(op, key, p) {
+  for (const bis of [p.bis, 20, 100, 1000, 10000].filter(b => b >= p.bis))
+    for (let n = p.n; n >= Math.min(3, p.n); n--) for (const s of new Set([p.s, 1])) { const q = { ...p, bis, n, s }, r = serie(op, key, q); if (r) return [q, r]; }
+  return [p, []];
+}
 /* Störungen: Aufgaben (nicht die ersten beiden) passen nicht ins Muster */
 function stoeren(s, bis, anzahl = 1) {
   const kopie = s.map(x => [...x]), stellen = [];
@@ -113,19 +119,25 @@ function paeckchen(d) {
   const p = { n: Math.max(3, Math.min(10, d.n || 5)), bis: +d.bis || 20, reihe: +d.reihe || 0 };
   const packs = [], ops = M[d.op] || M["+"];
   const key = ops.find(x => x[0] === d.muster) ? d.muster : ops[0][0];
+  d.anders = "";
   for (let k = 0; k < (d.pk || 3); k++) {
     p.s = d.schritt === "zufall" || !d.schritt ? [1, 1, 2, 10][z(0, 3)] : +d.schritt;
     if (p.bis <= 10 && p.s > 2) p.s = 1;
-    let s = serie(d.op, key, p) || [];
-    for (let t = 0; t < 15 && packs.some(pk => pk.quelle === s.map(x => x.join()).join("|")); t++) s = serie(d.op, key, p) || [];
+    let q = p, s = serie(d.op, key, p);
+    if (!s) {
+      [q, s] = passend(d.op, key, p);
+      if (q.bis > p.bis) d.anders = `Muster passt nicht bis ${zahl(p.bis)}: Zahlen bis ${zahl(q.bis)}`;
+      else if (q.n < p.n) d.anders ||= `Muster passt bis ${zahl(p.bis)} nur mit ${q.n} Aufgaben`;
+    }
+    for (let t = 0; t < 15 && packs.some(pk => pk.quelle === s.map(x => x.join()).join("|")); t++) s = serie(d.op, key, q) || s;
     let items;
     const vorgabe = Math.max(2, Math.min(p.n - 1, +d.vorgabe || 3));
     if (d.aufbau === "erfinden" && k > 0) { items = s.map(x => ({ ...leer(x), l: ["", "", ""] })); items.bedingung = d.bedingung || ""; }
     else if (d.aufbau === "fortsetzen") items = s.map((x, i) => i < vorgabe ? alsAufgabe(x) : leer(x));
-    else if (d.aufbau === "stoerung") { const st = stoeren(s, p.bis, +d.stoerungen || 1); items = st.serie.map((x, i) => ({ ...alsAufgabe(x), ...(st.stellen.includes(i) ? { stoer: true, richtig: alsAufgabe(s[i]).t.replace(" = {}", "") } : {}) })); }
+    else if (d.aufbau === "stoerung") { const st = stoeren(s, q.bis, +d.stoerungen || 1); items = st.serie.map((x, i) => ({ ...alsAufgabe(x), ...(st.stellen.includes(i) ? { stoer: true, richtig: alsAufgabe(s[i]).t.replace(" = {}", "") } : {}) })); }
     else if (d.aufbau === "janein") {
       const ja = k === 0 ? true : k === 1 ? false : Math.random() < .5;
-      items = (ja ? s : zufallsSerie(d.op, p)).map(alsAufgabe); items.janein = ja ? "ja" : "nein";
+      items = (ja ? s : zufallsSerie(d.op, q)).map(alsAufgabe); items.janein = ja ? "ja" : "nein";
     }
     else items = s.map(alsAufgabe);
     items.quelle = s.map(x => x.join()).join("|");

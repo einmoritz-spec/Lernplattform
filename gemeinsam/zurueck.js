@@ -64,7 +64,10 @@ window.LP_ZURUECK = window.GSP_ZURUECK = (() => {
   function wacheSetzen() {
     if (verlassen) return;   // Fachwechsel läuft: nichts mehr obendrauf legen
     if (st().w) { wacheOben = true; wacheGi = st().gi ?? cur; wacheUrl = location.href; return; }
-    try { pushO({ ...st(), gi: cur, w: 1 }, ""); wacheOben = true; wacheGi = cur; wacheUrl = location.href; wauf[cur] = 1; wauf.length = cur + 1; merken(); histLen = H.length; } catch { }
+    /* Zurück auf den Wächter darf die Seite nicht verschieben (sonst springt sie beim Schließen eines Fensters an den Anfang):
+       der Eintrag darunter bekommt „manual“, der Wächter selbst bleibt beim Üblichen */
+    const halten = window.LP_ZURUECK.scrollHalten && H.scrollRestoration;
+    try { if (halten) H.scrollRestoration = "manual"; pushO({ ...st(), gi: cur, w: 1 }, ""); if (halten) H.scrollRestoration = halten; wacheOben = true; wacheGi = cur; wacheUrl = location.href; wauf[cur] = 1; wauf.length = cur + 1; merken(); histLen = H.length; } catch { }
   }
   /* erst den Wächter wegnehmen (falls er oben liegt), dann fn auf dem eigentlichen Seiteneintrag ausführen */
   function aufSeite(fn) {
@@ -238,7 +241,7 @@ window.LP_ZURUECK = window.GSP_ZURUECK = (() => {
   }
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", start); else start();
 
-  return { get aktiv() { return imZurueck; }, seiteZurueck, tafelGehe, wechseln, herkunft, reiter, eltern: null, gleich: null, hinauf: null,
+  return { get aktiv() { return imZurueck; }, seiteZurueck, tafelGehe, wechseln, herkunft, reiter, eltern: null, gleich: null, hinauf: null, scrollHalten: false,
     /* Scrollhöhe der Seite, auf die man gerade zurückgekommen ist (einmal abholen), sonst 0 */
     scrollHolen() { const y = gelandet === cur ? hoehe[cur] || 0 : 0; gelandet = null; return y; }, get _stand() { return { cur, stapel: stapel.slice() }; } };
 })();

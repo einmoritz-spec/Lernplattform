@@ -42,7 +42,7 @@ const FAELLE = [
   ["artikel", "23", "pl", "b", ["{Die Kätzchen} schnurren.", "Das Fell {der Kätzchen} ist weich.", "{Den Kätzchen} geht es gut.", "Ich streichle {die Kätzchen}."]],
   ["artikel", "24", "sg", "u", ["{Ein Kater} hat Krallen.", "Die Krallen {eines Katers} sind scharf.", "Die Krallen helfen {einem Kater} sich zu verteidigen.", "Ich ärgere deshalb nie {einen Kater}."]],
   ["artikel", "24", "sg", "u", ["{Eine Katze} hat Krallen.", "Die Krallen {einer Katze} sind scharf.", "Die Krallen helfen {einer Katze} sich zu verteidigen.", "Ich ärgere deshalb nie {eine Katze}."]],
-  ["artikel", "24", "sg", "u", ["{Ein Kätzchen} hat Krallen.", "Die Krallen {eines Kätzchens} sind scharf.", "Die Krallen helfen {einem Kätzchen} sich zu verteidigen.", "Ich ärgere deshalb nie einen Kater / eine Katze / und noch nicht einmal {ein Kätzchen}."]],
+  ["artikel", "24", "sg", "u", ["{Ein Kätzchen} hat Krallen.", "Die Krallen {eines Kätzchens} sind scharf.", "Die Krallen helfen {einem Kätzchen} sich zu verteidigen.", "Ich ärgere deshalb nie einen Kater, eine Katze und noch nicht einmal {ein Kätzchen}."]],
   ["adjektiv", "27", "sg", "a", ["{Der alte Esel} schreit.", "Das Fell {des alten Esels} ist struppig.", "{Dem alten Esel} fällt das Tragen schwer.", "{Den alten Esel} will keiner mehr."]],
   ["adjektiv", "27", "sg", "a", ["{Die alte Gans} schnattert.", "Das Gefieder {der alten Gans} ist stumpf.", "{Der alten Gans} fällt das Fliegen schwer.", "{Die alte Gans} will keiner mehr."]],
   ["adjektiv", "28", "sg", "a", ["{Das alte Schaf} blökt.", "Die Wolle {des alten Schafes} ist dünn.", "{Dem alten Schaf} fällt das Gehen schwer.", "{Das alte Schaf} will keiner mehr."]],

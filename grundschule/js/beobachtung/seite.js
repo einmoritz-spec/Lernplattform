@@ -224,8 +224,11 @@ window.Beobachtungen = (() => {
     const zeig = () => {
       box.innerHTML = `<button class="bo-neu-auf" type="button">${ic(IC.plus)}Beobachtung</button><form><div class="bo-neu-k"><b>${bearb ? "Eintrag ändern" : "Neue Beobachtung"}</b><label class="bo-datum"><input type="date" value="${e.d}" max="${heute()}" aria-label="Datum"></label></div>
         ${bereichChips(e.b, weitere)}<input class="bo-w" list="boThemen" placeholder="Thema" value="${esc(e.w)}" maxlength="120" autocomplete="off" aria-label="Thema"><datalist id="boThemen">${themenListe(e.b, c.id).map(t => `<option value="${esc(t)}">`).join("")}</datalist>
-        ${stufenWahl(e.s)}<textarea rows="4" placeholder="Was hast du beobachtet?" aria-label="Beobachtung">${esc(e.x)}</textarea><div class="bo-neu-f">${bearb ? `<button type="button" class="pl-knopf" data-ab>Abbrechen</button>` : ""}<button class="pl-knopf haupt">Speichern</button></div></form>`;
-      const f = $("form", box), kn = $(".haupt", f), ok = () => { kn.disabled = !(norm(e.x) || norm(e.w) && e.s) || !e.d || e.d > heute(); }; ok();
+        ${stufenWahl(e.s)}<textarea rows="4" placeholder="Was hast du beobachtet?" aria-label="Beobachtung">${esc(e.x)}</textarea><div class="bo-neu-f"><span class="bo-hinweis" role="status"></span>${bearb ? `<button type="button" class="pl-knopf" data-ab>Abbrechen</button>` : ""}<button class="pl-knopf haupt">Speichern</button></div></form>`;
+      const f = $("form", box), kn = $(".haupt", f), ok = () => {
+        const x = norm(e.x), w = norm(e.w), datum = e.d && e.d <= heute(); kn.disabled = !(x || w && e.s) || !datum;
+        sperrHinweis(f, $(".bo-hinweis", f), !x && !w && e.s ? "Thema fehlt" : !x && w && !e.s ? "Stand oder Notiz fehlt" : !datum && (x || w) ? "Datum prüfen" : "");
+      }; ok();
       $(".bo-neu-auf", box).onclick = () => box.classList.add("offen");
       f.oninput = () => { e.d = $("[type=date]", f).value; e.w = $(".bo-w", f).value; e.x = $("textarea", f).value; ok(); };
       f.onclick = ev => { const b = ev.target.closest("[data-b]"), s = ev.target.closest("[data-s]");
@@ -237,6 +240,8 @@ window.Beobachtungen = (() => {
     };
     zeig();
   }
+  /* sagt, warum „Speichern“ noch grau ist; fehlt das Thema, wird das Feld markiert */
+  function sperrHinweis(wurzel, ort, text) { ort.textContent = text; $(".bo-w", wurzel).classList.toggle("fehlt", text === "Thema fehlt"); }
   let letzterBereich = "mathe";
 
   /* ---------- Ganze Klasse: ein Thema, je Kind ein Stand ---------- */
@@ -244,11 +249,11 @@ window.Beobachtungen = (() => {
   function erfassen() {
     const k = klasse(); if (!kE || kE.kl !== k.id) kE = { kl: k.id, b: letzterBereich, w: "", d: heute(), st: {}, x: {} };
     const ks = [...k.kinder].sort((a, b) => a.name.localeCompare(b.name, "de")), n = () => ks.filter(c => kE.st[c.id] || norm(kE.x[c.id])).length;
-    el.innerHTML = `<div class="seite bo bo-erf"><div class="bo-kopf"><a class="pl-rund" href="#/gestalten/beobachtungen" data-tip="Zur Klasse" aria-label="Zur Klasse">${ic(IC.links)}</a><h2>${esc(klName(k))}</h2><span class="bo-luft"></span><button class="pl-knopf haupt" data-sichern></button><button class="pl-rund" data-zu data-tip="Sperren" aria-label="Sperren">${ic(IC.schloss)}</button></div>
+    el.innerHTML = `<div class="seite bo bo-erf"><div class="bo-kopf"><a class="pl-rund" href="#/gestalten/beobachtungen" data-tip="Zur Klasse" aria-label="Zur Klasse">${ic(IC.links)}</a><h2>${esc(klName(k))}</h2><span class="bo-luft"></span><span class="bo-hinweis" role="status"></span><button class="pl-knopf haupt" data-sichern></button><button class="pl-rund" data-zu data-tip="Sperren" aria-label="Sperren">${ic(IC.schloss)}</button></div>
       <div class="bo-karte bo-erf-k">${bereichChips(kE.b, weitere)}<div class="bo-erf-z"><input class="bo-w" list="boThemen" placeholder="Thema, z. B. Uhrzeiten ablesen" value="${esc(kE.w)}" maxlength="120" autocomplete="off" aria-label="Thema"><datalist id="boThemen">${themenListe(kE.b).map(t => `<option value="${esc(t)}">`).join("")}</datalist><label class="bo-datum"><input type="date" value="${kE.d}" max="${heute()}" aria-label="Datum"></label></div></div>
       ${legende}<div class="bo-karte bo-erf-l"><div class="bo-erf-r kopf"><span>Alle übrigen</span><div class="bo-stufen">${STUFEN.map(([v, nm]) => `<button type="button" data-alle="${v}" data-tip="Alle übrigen: ${nm}">${kreis(v)}${nm}</button>`).join("")}</div></div>
         ${ks.map(c => `<div class="bo-erf-r" data-kind="${c.id}"><b>${esc(c.name)}</b>${stufenWahl(kE.st[c.id])}<input placeholder="Notiz" value="${esc(kE.x[c.id] || "")}" aria-label="Notiz zu ${esc(c.name)}"></div>`).join("")}</div></div>`;
-    const kn = $("[data-sichern]", el), ok = () => { const z = n(); kn.textContent = z ? `${z} ${z === 1 ? "Kind" : "Kinder"} speichern` : "Speichern"; kn.disabled = !z || !norm(kE.w) || !kE.d || kE.d > heute(); }; ok(); zeitBinden();
+    const kn = $("[data-sichern]", el), ok = () => { const z = n(); kn.textContent = z ? `${z} ${z === 1 ? "Kind" : "Kinder"} speichern` : "Speichern"; const datum = kE.d && kE.d <= heute(), thema = !norm(kE.w) && ks.some(c => kE.st[c.id] && !norm(kE.x[c.id])); /* wie beim einzelnen Kind: eine Notiz reicht auch ohne Thema */ kn.disabled = !z || thema || !datum; sperrHinweis(el, $(".bo-hinweis", el), thema ? "Thema fehlt" : z && !datum ? "Datum prüfen" : ""); }; ok(); zeitBinden();
     const S_ = (r, v) => $$("[data-s]", r).forEach(x => x.classList.toggle("an", x.dataset.s === v));
     $(".bo-erf-k", el).onclick = e => { const b = e.target.closest("[data-b]"); if (b) { kE.b = letzterBereich = b.dataset.b; erfassen(); } else if (e.target.closest("[data-weitere]")) { weitere = true; erfassen(); } };
     $(".bo-erf-k", el).oninput = () => { kE.w = $(".bo-w", el).value; kE.d = $("[type=date]", el).value; ok(); };

@@ -74,7 +74,8 @@
   function eintraegeVon(kl, kat) {
     return kl.eintraege.filter(e => e.kategorie === kat.id || e.auch?.some(a => a[0] === kat.id));
   }
-  const unterVon = (e, kat) => e.kategorie === kat.id ? e.unter : e.auch.find(a => a[0] === kat.id)[1];
+  /* „auch“ kann dieselbe Kategorie mehrfach nennen (Liederbuch: Frühling, Herbst, Winter) */
+  const unterVon = (e, kat) => e.kategorie === kat.id ? [e.unter] : e.auch.filter(a => a[0] === kat.id).map(a => a[1]);
 
   function seite(ziel, kl, kat, eintragId) {
     ctx = { kl, kat, ziel };
@@ -93,9 +94,9 @@
   function zeichnen() {
     const { kl, kat, ziel } = ctx;
     const alle = eintraegeVon(kl, kat), sichtbar = alle.filter(passt);
-    const mit = kat.unter.map(u => [u, sichtbar.filter(e => unterVon(e, kat) === u)]);
+    const mit = kat.unter.map(u => [u, sichtbar.filter(e => unterVon(e, kat).includes(u))]);
     const zs = window.Portal?.zsKlassenleben?.(kat.id) || [];
-    const leer = kat.unter.filter(u => !alle.some(e => unterVon(e, kat) === u) && !zs.some(([zu]) => zu === u));
+    const leer = kat.unter.filter(u => !alle.some(e => unterVon(e, kat).includes(u)) && !zs.some(([zu]) => zu === u));
     const zsGr = kat.unter.map(u => [u, zs.filter(([zu]) => zu === u).map(x => x[1])]).filter(([, l]) => l.length);
     ziel.innerHTML = `
       <div class="kl-kopf"><img src="bilder/gestalten/${kat.id}.svg" alt=""><h1>${esc(kat.name)}</h1></div>

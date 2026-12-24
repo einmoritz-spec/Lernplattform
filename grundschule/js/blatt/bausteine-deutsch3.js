@@ -153,19 +153,24 @@ const VERBEN_MEHR = [
   ["schwellen", "schwillt", "schwoll", "ist", "geschwollen", 0], ["schwören", "schwört", "schwor", "hat", "geschworen", 0], ["sollen", "soll", "sollte", "hat", "gesollt", 0], ["sprießen", "sprießt", "spross", "ist", "gesprossen", 0],
   ["stinken", "stinkt", "stank", "hat", "gestunken", 0], ["vergleichen", "vergleicht", "verglich", "hat", "verglichen", 0], ["verschwinden", "verschwindet", "verschwand", "ist", "verschwunden", 0], ["verzeihen", "verzeiht", "verzieh", "hat", "verziehen", 0],
   ["weichen", "weicht", "wich", "ist", "gewichen", 0], ["wollen", "will", "wollte", "hat", "gewollt", 0], ["fechten", "ficht", "focht", "hat", "gefochten", 0],
+  /* weitere starke Verben (nur zum Erkennen eigener Eingaben) */
+  ["bergen", "birgt", "barg", "hat", "geborgen", 0], ["bersten", "birst", "barst", "ist", "geborsten", 0], ["dreschen", "drischt", "drosch", "hat", "gedroschen", 0], ["erlöschen", "erlischt", "erlosch", "ist", "erloschen", 0], ["flechten", "flicht", "flocht", "hat", "geflochten", 0], ["gebären", "gebärt", "gebar", "hat", "geboren", 0], ["gedeihen", "gedeiht", "gedieh", "ist", "gediehen", 0], ["genesen", "genest", "genas", "ist", "genesen", 0], ["hauen", "haut", "haute", "hat", "gehauen", 0], ["mahlen", "mahlt", "mahlte", "hat", "gemahlen", 0], ["meiden", "meidet", "mied", "hat", "gemieden", 0], ["preisen", "preist", "pries", "hat", "gepriesen", 0], ["quellen", "quillt", "quoll", "ist", "gequollen", 0], ["salzen", "salzt", "salzte", "hat", "gesalzen", 0], ["saufen", "säuft", "soff", "hat", "gesoffen", 0], ["scheiden", "scheidet", "schied", "hat", "geschieden", 0], ["schelten", "schilt", "schalt", "hat", "gescholten", 0], ["schinden", "schindet", "schindete", "hat", "geschunden", 0], ["schmeißen", "schmeißt", "schmiss", "hat", "geschmissen", 0], ["schwinden", "schwindet", "schwand", "ist", "geschwunden", 0], ["schwingen", "schwingt", "schwang", "hat", "geschwungen", 0], ["sinnen", "sinnt", "sann", "hat", "gesonnen", 0], ["spalten", "spaltet", "spaltete", "hat", "gespalten", 0], ["speien", "speit", "spie", "hat", "gespien", 0], ["spinnen", "spinnt", "spann", "hat", "gesponnen", 0], ["dringen", "dringt", "drang", "ist", "gedrungen", 0], ["verderben", "verdirbt", "verdarb", "hat", "verdorben", 0], ["weisen", "weist", "wies", "hat", "gewiesen", 0], ["werben", "wirbt", "warb", "hat", "geworben", 0], ["winden", "windet", "wand", "hat", "gewunden", 0], ["wringen", "wringt", "wrang", "hat", "gewrungen", 0],
 ];
 const V_ALLE = { ...Object.fromEntries(VERBEN_MEHR.map(v => [v[0], v])), ...V };
 AB.VERBEN_ALLE = V_ALLE;   // auch für den Wörterbuch-Baustein („Eine veränderte Form“)
+AB.zfVerb = z => zfVerb(z); AB.zfPraesens = v => zfPraesens(v);   // auch für „Verben konjugieren“
 /* du-Formen, die sich nicht aus der er-Form ableiten lassen (Stamm auf -t ohne zusätzliches -t) */
-const DU_SONDER = { halten: "hältst", raten: "rätst", braten: "brätst", treten: "trittst", laden: "lädst" };
+const DU_SONDER = { halten: "hältst", raten: "rätst", braten: "brätst", treten: "trittst", laden: "lädst", gelten: "giltst", schelten: "schiltst", fechten: "fichtst", flechten: "flichtst", bersten: "birst" };
 /* trennbare Vorsilben (Verb im Satz: „er steht auf“) – um-, durch-, über-, unter-, wieder- bewusst nicht, sie sind oft untrennbar */
 const TRENN = ["zusammen", "zurück", "weiter", "heraus", "herein", "hinaus", "hinein", "vorbei", "fertig", "kennen", "spazieren", "nach", "fest", "heim", "fern", "frei", "her", "hin", "los", "mit", "weg", "auf", "aus", "bei", "ein", "vor", "ab", "an", "zu", "da"];
 const UNTRENN = ["hinter", "wider", "unter", "durch", "über", "miss", "emp", "ent", "ver", "zer", "um", "be", "er", "ge"];
+/* mit um-, unter-, durch-, wieder-, über- trennbar nur diese („ich ziehe um“) */
+const TRENN_BEIDE = new Set(["umziehen", "umsteigen", "umfallen", "umkippen", "umrühren", "umdrehen", "umtauschen", "umkehren", "umschauen", "untergehen", "unterkommen", "durchlesen", "durchstreichen", "wiederkommen", "wiedersehen", "überkochen"]);
 /* bei unbekanntem Grundverb nur eindeutige trennbare Vorsilben abtrennen; Wörter, die nur so aussehen, nie */
 const TRENN_SICHER = ["zusammen", "zurück", "weiter", "heraus", "herein", "hinaus", "hinein", "vorbei", "fertig", "nach", "fest", "heim", "los", "mit", "weg", "auf", "aus", "ein", "vor", "ab", "an", "zu"];
 const NIE_TRENN = new Set(["angeln", "ankern", "antworten", "mitteln", "ahnen", "abonnieren", "auftauchen"]);
 /* trennbare Verben mit „sein“ im Perfekt, obwohl das Grundverb „haben“ hat */
-const TRENN_SEIN = new Set(["aufstehen", "einschlafen", "aufwachen", "einziehen", "umziehen", "aufwachsen"]);
+const TRENN_SEIN = new Set(["aufstehen", "einschlafen", "aufwachen", "einziehen", "umziehen", "aufwachsen", "umsteigen", "umfallen", "umkippen", "untergehen", "unterkommen", "wiederkommen"]);
 /* sieht der Rest nach einem Wortanfang aus? (erzählen → zählen ja, ernten → nten nein) */
 const wortAnfang = r => r.length >= 4 && /^(?:[aeiouäöü]|sch|ch|[bcdfgkpt][lr]|[bcdfghjklmnpqrstvwzß][aeiouäöüy]|st|sp|pf|zw|kn|gn|qu)/.test(r);
 const istVerbForm = w => /^[a-zäöüß]{3,}en$|^[a-zäöüß]{2,}(eln|ern)$/i.test(w || "");
@@ -186,6 +191,10 @@ function zfVerb(z) {
       const b = V_ALLE[rest] || zfUntrennbar(rest) || (TRENN_SICHER.includes(t) && wortAnfang(rest) && istVerbForm(rest) ? zfRegel(rest) : null);
       if (b) return [inf, b[1], b[2], TRENN_SEIN.has(inf) ? "ist" : b[3], t + b[4], b[5], t];
     }
+    if (TRENN_BEIDE.has(inf)) {
+      const t = ["wieder", "unter", "durch", "über", "um"].find(x => inf.startsWith(x)), rest = inf.slice(t.length), b = V_ALLE[rest] || zfRegel(rest);
+      return [inf, b[1], b[2], TRENN_SEIN.has(inf) ? "ist" : b[3], t + b[4], b[5], t];
+    }
     return zfUntrennbar(inf) || zfRegel(inf);
   }
   if (!istVerbForm(inf) && !V_ALLE[inf]) return null;
@@ -204,7 +213,9 @@ const PERS = ["1s", "2s", "3s", "1p", "2p", "3p"], PRON = ["ich", "du", "er", "w
 const PERS_KOPF = ["1. Pers. Sg.", "2. Pers. Sg.", "3. Pers. Sg.", "1. Pers. Pl.", "2. Pers. Pl.", "3. Pers. Pl."];
 const HABEN = ["habe", "hast", "hat", "haben", "habt", "haben"], SEIN = ["bin", "bist", "ist", "sind", "seid", "sind"], WERDEN = ["werde", "wirst", "wird", "werden", "werdet", "werden"];
 /* Präsens aller Personen aus Grundform und er-Form (starke Verben: du wie er mit -st, z. B. läufst, liest, isst) */
-const PRAES_SONDER = { sein: ["bin", "bist", "ist", "sind", "seid", "sind"], werden: ["werde", "wirst", "wird", "werden", "werdet", "werden"], wissen: ["weiß", "weißt", "weiß", "wissen", "wisst", "wissen"], tun: ["tue", "tust", "tut", "tun", "tut", "tun"] };
+const PRAES_SONDER = { sein: ["bin", "bist", "ist", "sind", "seid", "sind"], werden: ["werde", "wirst", "wird", "werden", "werdet", "werden"], wissen: ["weiß", "weißt", "weiß", "wissen", "wisst", "wissen"], tun: ["tue", "tust", "tut", "tun", "tut", "tun"],
+  dürfen: ["darf", "darfst", "darf", "dürfen", "dürft", "dürfen"], können: ["kann", "kannst", "kann", "können", "könnt", "können"], mögen: ["mag", "magst", "mag", "mögen", "mögt", "mögen"],
+  müssen: ["muss", "musst", "muss", "müssen", "müsst", "müssen"], sollen: ["soll", "sollst", "soll", "sollen", "sollt", "sollen"], wollen: ["will", "willst", "will", "wollen", "wollt", "wollen"] };
 function zfPraesens(v) {
   const inf = v[6] ? v[0].slice(v[6].length) : v[0], er = v[1];
   for (const [k, f] of Object.entries(PRAES_SONDER)) if (inf === k || (inf.endsWith(k) && UNTRENN.includes(inf.slice(0, -k.length)))) { const u = inf.slice(0, -k.length); return f.map(x => u + x); }
@@ -459,7 +470,7 @@ baustein("wortfeld", {
    ===================================================================== */
 const REIME = [["Maus", "Haus"], ["Hund", "Mund"], ["Kind", "Wind"], ["Tasche", "Flasche"], ["Kanne", "Tanne"], ["Fisch", "Tisch"], ["Rose", "Hose"], ["Nase", "Hase"], ["Bein", "Schwein"], ["Ball", "Stall"],
   ["Baum", "Traum"], ["Sonne", "Tonne"], ["Hand", "Sand"], ["Brille", "Grille"], ["Katze", "Tatze"], ["Keller", "Teller"], ["Socke", "Glocke"], ["Biene", "Schiene"], ["Topf", "Kopf"], ["Hahn", "Zahn"],
-  ["Dose", "Hose"], ["Schnecke", "Decke"], ["Mücke", "Brücke"], ["Igel", "Spiegel"], ["Lampe", "Rampe"], ["Feder", "Leder"]];
+  ["Wurm", "Turm"], ["Schnecke", "Decke"], ["Mücke", "Brücke"], ["Igel", "Spiegel"], ["Lampe", "Rampe"], ["Feder", "Leder"]];
 const RM_ANW = { verbinden: "Verbinde die Reimwörter.", ergaenzen: "Ergänze das Reimwort.", finden: "Finde ein Reimwort." };
 function reimGen(d) { standards(d, RM_ANW, d.modus || "verbinden"); const ps = mischen(REIME).slice(0, d.n || 6); d.paare = ps; d.rechts = mischen(ps.map(p => p[1])); }
 baustein("reime", {

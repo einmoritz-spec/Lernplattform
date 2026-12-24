@@ -372,3 +372,13 @@ body.ph-auf{overflow:hidden}
 .pw-stufen.misch button[data-s].anl{border-top-left-radius:0;border-bottom-left-radius:0;margin-left:-2px;padding-left:13px}
 .pw-stufen.misch button[data-s].anr{border-top-right-radius:0;border-bottom-right-radius:0}
 .ph-mat button{cursor:pointer;color:var(--f)}
+
+/* Startkarte: Wege ohne Klasse */
+.pw-start-mehr{display:flex;gap:8px;flex-wrap:wrap;border-top:1.5px solid var(--linie);padding-top:14px}
+.pw-start-mehr .pl-knopf{text-decoration:none}
+/* Planungen ohne Termin unter der Woche */
+.pw-o{display:inline-flex;align-items:stretch;max-width:100%;background:color-mix(in srgb,var(--f) 10%,var(--karte));border-left:3px solid var(--f);border-radius:8px}
+.pw-ohne .pw-o a{background:none;border:0;min-width:0}
+.pw-o button{display:grid;place-items:center;border:0;background:none;cursor:pointer;color:var(--grau);padding:0 9px;min-width:34px;min-height:30px}
+.pw-o button:hover{color:var(--akzent)}
+.pw-ohne .pw-o-alle{background:none;border:0;color:var(--grau)}

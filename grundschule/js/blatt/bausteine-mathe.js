@@ -149,6 +149,7 @@ baustein("paeckchen", {
     { t: "wuerfel", wenn: d => !d.eigenAn || (d.aufbau && d.aufbau !== "zufall") }],
   gen: paeckchenAlles,
   teilListe: d => Array.isArray(d.packs) && d.aufbau && d.aufbau !== "zufall" ? "packs" : "items", // einzeln wählbar: je Päckchen
+  warnung: d => d.aufbau && d.aufbau !== "zufall" && d.anders || "",
   eigen: {
     modusK: "aufbau", modi: ["zufall"], ohne: ["n", "art", "reihe"], titel: "Eigene Aufgaben",
     felder: [{ k: "eigene", l: "Eigene Aufgaben", z: 7, modi: ["zufall"], beispiel: "3 + 4\n12 − 5\n6 · 7\n{8} + 5 = 13", platzhalter: "je Zeile eine Aufgabe" }],
@@ -156,7 +157,7 @@ baustein("paeckchen", {
     apply(d) { if (d.aufbau && d.aufbau !== "zufall") return []; const fehl = []; d.items = eigene(d.eigene, fehl); d.packs = null; return fehl; },
   },
   render(d, c) {
-    if (!d.items && !d.packs) paeckchenAlles(d);
+    if ((!d.items && !d.packs) || (d.aufbau && d.aufbau !== "zufall" && d.packs?.some(p => !p.length))) paeckchenAlles(d);   // auch ältere Blätter mit leeren Kästen
     const gap = 6, o = { fam: c.fam, size: c.size, loes: c.loes, kasten: d.form === "kasten", minW: c.size * PT * 2.2 };
     const lh = c.size * PT * 2;
     let svg = "", h, teilFl = "", teilLw = 0, teilStd = "teil"; const br = [];
@@ -418,17 +419,33 @@ function standards(d, anw, frage, key) {
   if (!d.anw || Object.values(anw).includes(d.anw)) d.anw = anw[key];
   if (!d.frageText || Object.values(frage).includes(d.frageText)) d.frageText = frage[key];
 }
+/* Entdecken: größte Anzahl und größter Schritt, die noch in den Zahlenraum passen; erst weniger Aufgaben, dann kleinerer Schritt */
+function imRaum(n, sch, geht) {
+  for (const s of [sch, ...[5, 2, 1].filter(x => x < sch)]) for (let k = n; k >= Math.min(3, n); k--) if (geht(k, s)) return [k, s];   // nur Schritte, die es zur Auswahl gibt
+  for (let k = Math.min(2, n); k >= 1; k--) if (geht(k, 1)) return [k, 1];
+  return [1, 1];
+}
+AB.imRaum = imRaum;
+const RAUM_WARN = d => !d.passt || d.eigen ? "" : !d.passt[0] ? "Die Zahlen passen nicht in „Zahlen bis“" : `Damit die Zahlen passen: ${d.passt[0]} Aufgaben, Schritt ${d.passt[1]}`;
+AB.raumWarnung = RAUM_WARN;
 function mauerGen(d) {
   const st = d.stufen || 3, max = d.max || 20, auf = d.aufbau || "zufall";
   standards(d, MAUER_ANW, MAUER_FRAGE, auf);
+  d.passt = null;
   const deck = u => u.reduce((a, v, i) => a + v * binom(st - 1, i), 0);
   if (auf === "entdecken") {
     const sch = +d.schritt || 1, pos = d.stein || "mitte";
     const mi = Math.floor((st - 1) / 2);
     // Veränderung je Grundstein: +1 = wächst, −1 = schrumpft (gegensinnig)
     const delta = i => pos === "links" ? +(i === 0) : pos === "rechts" ? +(i === st - 1) : pos === "alle" ? 1 : pos === "gegen" ? (i === 0 ? 1 : i === st - 1 ? -1 : 0) : pos === "mittegegen" && st === 3 ? (i === 1 ? 1 : -1) : +(i === mi);
-    let u0; for (let t = 0; t < 400; t++) { u0 = Array.from({ length: st }, (_, i) => z(1 + (delta(i) < 0 ? (d.n - 1) * sch : 0), Math.max(2 + (delta(i) < 0 ? (d.n - 1) * sch : 0), Math.floor(max / 2 ** (st - 1))))); const u = u0.map((v, i) => v + delta(i) * (d.n - 1) * sch); if (deck(u) <= max && deck(u0) <= max) break; }
-    d.items = Array.from({ length: d.n || 4 }, (_, k) => { const u = u0.map((v, i) => v + delta(i) * k * sch); return { reihen: mauerAus(u), sicht: u.map((_, i) => `0,${i}`) }; });
+    /* Anzahl und Schritt an „Zahlen bis“ koppeln: auch die letzte Mauer bleibt im Zahlenraum */
+    const unten = (s, k) => Array.from({ length: st }, (_, i) => 1 + (delta(i) < 0 ? (k - 1) * s : 0));
+    const geht = (u, s, k) => deck(u) <= max && deck(u.map((v, i) => v + delta(i) * (k - 1) * s)) <= max;
+    const [k, s] = imRaum(d.n || 4, sch, (k, s) => geht(unten(s, k), s, k));
+    const min = unten(s, k), hi = Math.max(2, Math.floor(max / 2 ** (st - 1)));
+    let u0 = min; for (let t = 0; t < 400; t++) { const u = min.map(v => z(v, Math.max(v + 1, hi))); if (geht(u, s, k)) { u0 = u; break; } }
+    d.items = Array.from({ length: k }, (_, q) => { const u = u0.map((v, i) => v + delta(i) * q * s); return { reihen: mauerAus(u), sicht: u.map((_, i) => `0,${i}`) }; });
+    d.passt = k < (d.n || 4) || s < sch ? [k, s] : null;
     return;
   }
   if (auf === "ziel") {
@@ -442,10 +459,17 @@ function mauerGen(d) {
     return;
   }
   if (auf === "umordnen") {
-    let basis; do basis = Array.from({ length: st }, () => z(1, Math.max(st, Math.floor(max / 2 ** (st - 1))))); while (new Set(basis).size < st);
-    const perms = []; const perm = (a, r = []) => { if (!a.length) { perms.push(r); return; } a.forEach((v, i) => perm([...a.slice(0, i), ...a.slice(i + 1)], [...r, v])); };
-    perm(basis);
-    d.items = mischen(perms).slice(0, Math.min(d.n || 4, perms.length)).map(u => ({ reihen: mauerAus(u), sicht: u.map((_, i) => `0,${i}`) }));
+    const alle = b => { const perms = [], perm = (a, r = []) => { if (!a.length) { perms.push(r); return; } a.forEach((v, i) => perm([...a.slice(0, i), ...a.slice(i + 1)], [...r, v])); }; perm(b); return perms; };
+    /* Grundsteine so wählen, dass jede Anordnung im Zahlenraum bleibt; erst wenn das nicht geht, mit 0 oder nur passende Anordnungen */
+    const hi = Math.max(st, Math.floor(max / 2 ** (st - 1)));
+    const ziehe = lo => { const b = new Set(); while (b.size < st) b.add(z(lo, Math.max(hi, lo + st - 1))); return alle([...b]); };
+    let perms;
+    for (let t = 0; t < 600; t++) { perms = ziehe(t < 300 ? 1 : 0); if (perms.every(u => deck(u) <= max)) break; }
+    let gut = perms.filter(u => deck(u) <= max);
+    if (!gut.length) gut = alle(Array.from({ length: st }, (_, i) => i)).filter(u => deck(u) <= max);
+    if (!gut.length) gut = [perms.reduce((a, u) => deck(u) < deck(a) ? u : a)];
+    d.items = mischen(gut).slice(0, d.n || 4).map(u => ({ reihen: mauerAus(u), sicht: u.map((_, i) => `0,${i}`) }));
+    d.passt = d.items.some(it => it.reihen[st - 1][0] > max) ? [0, 0] : null;
     return;
   }
   d.items = Array.from({ length: d.n || 3 }, () => {
@@ -516,6 +540,7 @@ baustein("zahlenmauer", {
     { t: "zahl", k: "n", l: "Anzahl", min: 1, max: 12, gen: true }, ...AB.FRAGE_FELDER(), { t: "wuerfel" }],
   selbst: MAUER_SELBST,
   gen: mauerGen,
+  warnung: d => d.aufbau === "entdecken" || d.aufbau === "umordnen" ? RAUM_WARN(d) : "",
   zahlSperre: d => !!d.aufbau && d.aufbau !== "zufall",
   /* Stein ändern: ein Grundstein darunter gleicht die Differenz aus, alles darüber rechnet sich neu */
   zahlEdit(d, [i, ri, ci], v) {
@@ -565,10 +590,18 @@ const DREI_FRAGE = { zufall: "Was fällt dir auf?", entdecken: "Welche Außenzah
 function dreieckGen(d) {
   standards(d, DREI_ANW, DREI_FRAGE, d.aufbau || "zufall");
   const m = Math.floor((d.max || 20) / 2);
+  d.passt = null;
   if (d.aufbau === "entdecken") {
-    const sch = +d.schritt || 1, gegen = d.feld === "gegen", i0 = { oben: 0, links: 1, rechts: 2, gegen: 0 }[d.feld || "oben"];
-    const basis = [z(1, Math.max(1, m - sch * d.n)), gegen ? z(sch * d.n, Math.max(sch * d.n, m)) : z(1, m), z(1, m)];
-    d.items = Array.from({ length: d.n || 3 }, (_, k) => basis.map((v, i) => i === i0 ? v + k * sch : gegen && i === 1 ? v - k * sch : v));
+    const max = d.max || 20, gegen = d.feld === "gegen", i0 = { oben: 0, links: 1, rechts: 2, gegen: 0 }[d.feld || "oben"];
+    const [anz, sch] = AB.imRaum(d.n || 3, +d.schritt || 1, (k, s) => (k - 1) * s <= max - 2), span = (anz - 1) * sch;
+    /* so ziehen, dass auch die größten Außenzahlen in „Zahlen bis“ bleiben */
+    const zieh = (lo, hi) => z(lo, Math.max(lo, Math.min(m, hi)));
+    const a = zieh(1, max - 1 - span), basis = [0, 0, 0];
+    basis[i0] = a;
+    if (gegen) { basis[1] = zieh(span, max - a); basis[2] = zieh(1, Math.min(max - a - span, max - basis[1])); }
+    else { const [j, l] = [0, 1, 2].filter(i => i !== i0); basis[j] = zieh(1, max - a - span); basis[l] = zieh(1, Math.min(max - a - span, max - basis[j])); }
+    d.items = Array.from({ length: anz }, (_, k) => basis.map((v, i) => i === i0 ? v + k * sch : gegen && i === 1 ? v - k * sch : v));
+    d.passt = anz < (d.n || 3) || sch < (+d.schritt || 1) ? [anz, sch] : null;
     return;
   }
   d.items = Array.from({ length: d.n || 3 }, () => [z(1, m), z(1, m), z(1, m)]);
@@ -593,6 +626,7 @@ baustein("rechendreieck", {
   selbst: DREI_SELBST,
   teil: { modus: ["innen", "aussen", "gemischt"] }, // Gegeben je Aufgabe (nur beim Zeichnen)
   gen: dreieckGen,
+  warnung: d => d.aufbau === "entdecken" ? AB.raumWarnung(d) : "",
   render(d, c) {
     if (!d.items) dreieckGen(d);
     const stellen = String(d.max || 20).length, fs = Math.min(c.size, 5.6 / PT);
@@ -896,16 +930,19 @@ function stwGen(d) {
     d.items = mischen(alle).slice(0, anz).sort((x, y) => y - x);
     return;
   }
-  const pos = Math.max(0, n - 1 - st.indexOf(d.spalte || st[n - 1]));
+  let pos = st.includes(d.spalte) ? n - 1 - st.indexOf(d.spalte) : 0;
+  /* an einer Stelle liegen höchstens 9 Plättchen: so viele Zeilen wie 0 bis 9 */
+  const reihen = Math.min(10, anz);
   if (m === "dazu") {
     const start = z(10 ** (n - 2) || 1, 10 ** n - 1); let v = start;
-    const dig = ziffern(v)[n - 1 - pos]; if (dig + anz - 1 > 9) v -= (dig + anz - 1 - 9) * 10 ** pos;
-    d.items = Array.from({ length: anz }, (_, k) => v + k * 10 ** pos); return;
+    const dig = ziffern(v)[n - 1 - pos]; if (dig + reihen - 1 > 9) v -= (dig + reihen - 1 - 9) * 10 ** pos;
+    d.items = Array.from({ length: reihen }, (_, k) => v + k * 10 ** pos); return;
   }
   if (m === "verschieben") {
-    const p0 = pos, p1 = Math.min(n - 1, pos + 1);
-    let v; for (let t = 0; t < 200; t++) { v = z(10 ** (n - 2) || 1, 10 ** n - 1); const zz = ziffern(v); if (zz[n - 1 - p0] >= anz - 1 && zz[n - 1 - p1] + anz - 1 <= 9) break; }
-    d.items = Array.from({ length: anz }, (_, k) => v + k * (10 ** p1 - 10 ** p0)); return;
+    const p0 = Math.min(pos, n - 2), p1 = p0 + 1;
+    const zz = ziffern(z(10 ** (n - 2) || 1, 10 ** n - 1)); zz[n - 1 - p0] = z(reihen - 1, 9); zz[n - 1 - p1] = z(0, 10 - reihen);
+    const v = Number(zz.join(""));
+    d.items = Array.from({ length: reihen }, (_, k) => v + k * (10 ** p1 - 10 ** p0)); return;
   }
   d.items = Array.from({ length: anz }, () => z(10 ** (n - 1), 10 ** n - 1));
 }
@@ -923,6 +960,7 @@ baustein("stellenwert", {
     { t: "zahl", k: "plaettchen", l: "Plättchen", min: 1, max: 9, gen: true, wenn: d => d.modus === "summe" },
     { t: "eigen", k: "spalte", l: "Stelle", html: d => `<div class="ab-seg" data-k="spalte" data-gen>${(STELLEN[d.stellen] || STELLEN.HZE).slice(d.modus === "verschieben" ? 1 : 0).map(x => `<button data-v="${x}" class="${(d.spalte || "E") === x ? "an" : ""}">${x}</button>`).join("")}</div>`, wenn: d => d.modus === "dazu" || d.modus === "verschieben" },
     { t: "zahl", k: "n", l: "Anzahl", min: 1, max: 15, gen: true },
+    { t: "info", wenn: d => (d.modus === "dazu" || d.modus === "verschieben") && d.n > 10, html: () => `<div class="ab-warn"><small>Höchstens 10 Zeilen, dann ist die Stelle voll.</small></div>` },
     { t: "wahl", k: "zahlPos", l: "Zahl", o: [["rechts", "Rechts"], ["links", "Links"]], std: "rechts" },
     { t: "wahl", k: "plus", l: "Plus zwischen den Stellen", o: [["aus", "Aus"], ["erste", "Erste Zeile"], ["alle", "Alle Zeilen"]], std: "aus" },
     { t: "wahl", k: "farben", l: "Farben je Stelle", o: [["aus", "Aus"], ["an", "An"]], std: "aus" },
@@ -936,7 +974,7 @@ baustein("stellenwert", {
     apply(d) { const n = (STELLEN[d.stellen] || STELLEN.HZE).length, fehl = [], ok = []; for (const t of AB.eLesen.eZahlen(d.eigStw)) { const v = AB.eLesen.eZahl(t); if (v == null || v < 1 || v >= 10 ** n) fehl.push(t); else ok.push(v); } if (ok.length) d.items = ok; return fehl; },
   },
   render(d, c) {
-    if (!d.items) stwGen(d);
+    if (!d.items || d.items.some(v => v < 0)) stwGen(d);   // ältere Blätter mit negativen Zahlen neu bilden
     const st = STELLEN[d.stellen] || STELLEN.HZE, n = st.length, m = d.modus || "zahl";
     const tafel = { zahl: "leer", ziffern: "ziffern", punkte: "punkte", summe: "leer", dazu: "punkte", verschieben: "punkte" }[m] || "leer";
     const loesTafel = m === "summe" ? "punkte" : "ziffern", zahlDa = m === "zahl";
@@ -1902,5 +1940,20 @@ const STUFEN = {
   rechentabelle: { leicht: { op: "+", max: 10, maxL: 10 }, mittel: { op: "·", max: 10, maxL: 10 }, knifflig: { op: "·", max: 1000, maxL: 10 } },
 };
 for (const [typ, st] of Object.entries(STUFEN)) AB.B[typ].stufen = st;
+/* „Fassungen“ und die Sterne bleiben im Zahlenraum der Klasse (Kl. 1 bis 20, Kl. 2 bis 100, Kl. 3 bis 1 000; gilt für alle Bausteine) */
+AB.stufeKlasse = (typ, st, klasse) => {
+  const lim = { 1: 20, 2: 100, 3: 1000 }[klasse]; if (!lim || !st) return st;
+  const w = { ...st }, deckel = (k, hi) => { if (w[k] != null && +w[k] > hi) w[k] = typeof w[k] === "string" ? String(hi) : hi; };
+  for (const k of ["max", "bis", "dach"]) deckel(k, lim);
+  if (typ === "rechentabelle" && w.op === "·") deckel("max", +AB.KLASSEN.rechentabelle[klasse].max);
+  if (typ === "zahlenmauer" && lim <= 100) deckel("stufen", 3);
+  if (typ === "hundertertafel") deckel("start", lim > 100 ? lim - 99 : 1);
+  if (typ === "schriftlich" && klasse == 3) deckel("stellen", 3);
+  if (typ === "zwanzigerfeld" && lim < 100) deckel("feld", 20);
+  if (typ === "stellenwert") { const reihe = ["ZE", "HZE", "THZE", "ZTTHZE", "HTZTTHZE"], hoch = AB.KLASSEN.stellenwert[klasse].stellen; if (reihe.indexOf(w.stellen) > reihe.indexOf(hoch)) w.stellen = hoch; }
+  if (typ === "zahlenstrahl" && lim < 1000) { const k = AB.KLASSEN.zahlenstrahl[klasse]; w.schritt = k.schritt; w.beschr = k.beschr; }
+  if (typ === "paeckchen" && w.art) w.art = w.art.replace(/\d+$/, z => Math.min(+z, lim));
+  return w;
+};
 AB.paeckchenArten = ARTEN; AB.paeckchenName = ARTNAME; AB.zeichneAufgabe = zeichneAufgabe; AB.aufgabeRuns = aufgabeRuns;
 })();

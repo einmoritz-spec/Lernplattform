@@ -90,11 +90,14 @@
   const hoerer = new Set();
   const melde = () => { hoerer.forEach((f) => { try { f(); } catch { /* egal */ } }); dispatchEvent(new Event('lernplattform-offline')); };
 
-  async function abgleich(p, liste) {
+  // Datensparen oder Mobilfunk: das automatische Paket wartet, außer man schaltet es selbst ein
+  const sparen = () => { const c = navigator.connection; return !!(c?.saveData || c?.type === 'cellular'); };
+
+  async function abgleich(p, liste, gewollt) {
     const m = await leseMeta(p.id);
     const dateien = liste.filter((x) => p.passt(x.path));
     m.anzahl = dateien.length; m.bytes = dateien.reduce((s, x) => s + (x.size || 0), 0);
-    if (!m.an) { await schreibeMeta(p.id, m); return; }
+    if (!m.an || (p.auto && gewollt !== p.id && sparen())) { await schreibeMeta(p.id, m); return; }
     const cache = await caches.open(cacheName(p.id));
     const da = new Set(dateien.map((x) => x.path));
     for (const pf of Object.keys(m.shas)) if (!da.has(pf)) { await cache.delete(url(pf)); delete m.shas[pf]; }
@@ -127,7 +130,7 @@
   }
 
   let laeuft = null;
-  function abgleichen(erzwingen) {
+  function abgleichen(erzwingen, gewollt) {
     if (laeuft) return laeuft;
     const los = async () => {
       if (!navigator.onLine) return;
@@ -140,8 +143,8 @@
         await schreibeMeta(p.id, m);
       }
       melde();
-      for (const p of PAKETE) await abgleich(p, liste).catch(() => {});
-      navigator.serviceWorker?.controller?.postMessage('englisch-vorladen-falls-leer');
+      for (const p of PAKETE) await abgleich(p, liste, gewollt).catch(() => {});
+      if (!sparen()) navigator.serviceWorker?.controller?.postMessage('englisch-vorladen-falls-leer');
     };
     const mitSperre = navigator.locks ? () => navigator.locks.request('lp-offline', { ifAvailable: true }, (s) => (s ? los() : null)) : los;
     return laeuft = mitSperre().finally(() => { laeuft = null; melde(); });
@@ -169,7 +172,7 @@
     if (an) {
       try { await navigator.storage?.persist?.(); } catch { /* egal */ }
       await laeuft;
-      abgleichen(true);
+      abgleichen(true, id);
     }
   }
 

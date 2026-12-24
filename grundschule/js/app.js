@@ -417,6 +417,7 @@ async function zeigeThema(fach, id) {
       <div><h1>${esc(t.titel)}</h1><div class="kurz" title="${esc(t.kurz)}">${esc(t.kurz)}</div>
         <div class="meta">${klChips(t.klassen)}${buchChips(t)}</div></div>
       <div class="aktionen">
+        <button data-tip="Stunde planen" aria-label="Stunde planen" class="plan-knopf" id="planKnopf"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4M12 13v5M9.500 15.500h5"/></svg><span>Stunde planen</span></button>
         <button data-tip="An die Tafel (t)" id="tafelKnopf"><svg viewBox="0 0 24 24"><rect x="3" y="3.5" width="18" height="12" rx="1.5"/><path d="M7.5 21l2.5-5.5M16.5 21L14 15.5M10 7.5l4 2-4 2z"/></svg></button>
         <button data-tip="${gemerkt ? "Gemerkt" : "Merken"}" id="merkKnopf" class="${gemerkt ? "an" : ""}">${ICON.merk}</button>
       </div>
@@ -446,6 +447,11 @@ async function zeigeThema(fach, id) {
   }
   if ($("#quKopie")) $("#quKopie").onclick = () => apaKopieren(qListe, $("#quKopie"), $(".apa-inline"));
   $("#tafelKnopf").onclick = () => window.Tafel?.insTafeltool({ ...t, fach, id });
+  $("#planKnopf").onclick = async e => {
+    const k = e.currentTarget; k.disabled = true;
+    try { await planungLaden(); } catch { k.disabled = false; return; }
+    Planung.init({ Z, LAENDER, planAn, thema }); location.hash = "#/gestalten/planung/" + Planung.neuZuThema(key);
+  };
   $("#merkKnopf").onclick = e => {
     const i = Z.merk.indexOf(key);
     i < 0 ? Z.merk.push(key) : Z.merk.splice(i, 1);
@@ -1473,6 +1479,7 @@ function infoAuf() {
   const quellen = landListe().map(l => Object.entries(Z.lp[l] || {}).filter(([k]) => planAn(l, k)).map(([, p]) => `<li>${esc(p.titel)}${p.fassung ? " (" + esc(p.fassung) + ")" : ""}: ${esc(p.stand)}${p.url ? ` – <a href="${esc(p.url)}" target="_blank" rel="noopener">Quelle</a>` : ""}</li>`).join("")).join("");
   $("#infoInhalt").innerHTML = `<h2>Grundschulportal</h2>
     <p style="margin:4px 0 14px"><button class="knopf" id="infoRg">Rundgang durch die App</button></p>
+    ${window.LernplattformSync?.an() ? "" : `<p style="margin:0 0 14px">Deine eigenen Daten liegen nur in diesem Browser. Unter „Sichern &amp; Laden“ kannst du sie sichern oder synchronisieren.</p>`}
     <h3>Tastatur</h3><table>
     <tr><td><kbd>←</kbd> <kbd>→</kbd></td><td>Bereich in der Unterleiste wechseln</td></tr>
     <tr><td><kbd>↑</kbd> <kbd>↓</kbd></td><td>Abschnitt in der Seitenleiste wechseln</td></tr>
@@ -1965,6 +1972,7 @@ function zeigeVorlesen() {
 function eltern() { return window.LP_ZURUECK?.herkunft() || ebeneHoeher(location.hash); }
 if (window.LP_ZURUECK) {
   LP_ZURUECK.eltern = eltern;
+  LP_ZURUECK.scrollHalten = true;   // die alte Höhe stellt route() selbst wieder her (scrollHolen)
   LP_ZURUECK.hinauf = (von, nach) => ebeneHoeher(von) === nach || von.startsWith(nach + "/");
   /* von Blatt zu Blatt (Fassungen, Jahrgänge, neues Blatt) bleibt ein Schritt; die Übersicht aller Blätter ist eine eigene Seite */
   const einzeln = h => istBlatt(h) && !/^#\/arbeitsblatt\/(alle|neu)/.test(h), uebersicht = h => /^#\/arbeitsblatt\/alle/.test(h);
@@ -2016,7 +2024,8 @@ async function route() {
   if (NUR_PLANUNG) {
     document.body.classList.add("nur-planung"); document.title = "Stundenplanung";
     const marke = document.querySelector(".logo > span"); if (marke) marke.textContent = "Stundenplanung";
-    if (p[0] !== "gestalten" || p[1] !== "planung") { location.replace("#/gestalten/planung"); return; }
+    /* die Blätter der geteilten Stunden lassen sich öffnen */
+    if ((p[0] !== "gestalten" || p[1] !== "planung") && !(p[0] === "arbeitsblatt" && p[1])) { location.replace("#/gestalten/planung"); return; }
   }
   if (p[0] === "arbeitsblatt" && p[1] === "teilen") { try { sessionStorage.setItem(NUR_AB, "1"); } catch { } }
   document.body.classList.toggle("nur-ab", nurAB());
@@ -2125,7 +2134,7 @@ function binden() {
   $("#kReferendariat").onclick = () => location.hash = "#/referendariat";
   const menue = $("#gsMenue"), menueKnopf = $("#kMenue");
   const menueZu = () => { menue.hidden = true; menueKnopf.setAttribute("aria-expanded", "false"); };
-  menueKnopf.onclick = e => { e.stopPropagation(); menue.hidden = !menue.hidden; menueKnopf.setAttribute("aria-expanded", String(!menue.hidden)); };
+  menueKnopf.onclick = e => { e.stopPropagation(); $$(".zt").forEach(z => z.classList.toggle("unterm-menue", !z.hidden)); menue.hidden = !menue.hidden; menueKnopf.setAttribute("aria-expanded", String(!menue.hidden)); };
   menue.addEventListener("click", e => { if (e.target.closest("button")) menueZu(); });
   document.addEventListener("pointerdown", e => { if (!menue.hidden && !e.target.closest("#gsMenue, #kMenue, .zt")) menueZu(); });
   document.addEventListener("keydown", e => { if (e.key === "Escape" && !menue.hidden) { e.stopImmediatePropagation(); menueZu(); } }, true);
