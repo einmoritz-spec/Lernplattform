@@ -79,3 +79,15 @@ Maßstab: Ein Eintrag bleibt nur, wenn die Aufgabe etwas üben, erforschen oder 
 **Schulgarten gestrafft:** Zu speziell für die Grundschule oder doppelt waren z. B. Okulieren, Begriffe erklären, Spindelbusch, Fruchtform, Vitamin C und Nachbarschaftstabelle.
 
 **Regel für neue Einträge:** Eine weitere Fassung eines vorhandenen Bausteins wird eine Einstellung, kein neuer Listeneintrag.
+
+## Neue Einstellungen (24.12.2026)
+
+Aus dem Planen der Beispielstunden. Voreinstellungen entsprechen dem alten Verhalten, alte Blätter sehen gleich aus.
+
+- **Text überall:** drei und mehr Unterstriche („Name: ______“) werden als durchgezogene Schreiblinie gedruckt, nur Paare `__so__` unterstreichen. `☒` ist ein angekreuztes Kästchen.
+- **Tabelle:** `breiten: "eigen"` mit `spB: "36, 30, 0"` (mm, 0 = Rest teilen; im Editor auch durch Ziehen der Spaltenlinie), `kh` Kopfhöhe in mm, `zh` bis 80, `ganz` = nicht auf zwei Seiten verteilen. `☐[x]` in einer Zelle wird auf dem Lösungsblatt angekreuzt.
+- **Ankreuzen (`auswahl`):** eigene Bilder in `bilder: [{ src, ratio }]`, im Text als `[Bild 1]`: als Antwort (`+ [Bild 2] der Specht`) oder in der Frage. `bh` = Bildhöhe in mm.
+- **Bild:** `bmm` = genaue Breite in mm (0 = aus), `loesung` = Text nur auf dem Lösungsblatt, `bilder[0]` = Lösungsbild.
+- **Zeichenfeld (`zeichnen`):** `fb` = Breite je Feld in mm, `grund: "cm"` = Kästchen von 1 cm. Mit `fb: 100, h: 100` ist das Feld genau 10 cm mal 10 cm groß.
+- **Absetzen:** `schnell: false` druckt „Schreibe das Wort dreimal.“ **Brieffehler:** `abschr: false` lässt den zweiten Auftrag weg, `auftrag2` ersetzt ihn. **Bewertung:** `titelAn: false` ohne Überschrift.
+- Eigene Bildplätze in weiteren Bausteinen: `bilderFeld(label, d => Anzahl)` in `bausteine-basis.js`, dazu wahlweise `nachBild(d, i)` am Baustein.

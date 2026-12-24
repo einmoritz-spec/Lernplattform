@@ -751,6 +751,7 @@ body.ab-zieht .ab-platz{opacity:0}
 /* Bildergeschichte: Bildfelder im Optionsbereich */
 .ab-bg-bilder{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}
 .ab-bg-slot{position:relative;height:54px;min-width:0;border:1.5px dashed #c9cfd6;border-radius:8px;display:grid;place-items:center;overflow:hidden;background:#fbfaf6}
+.ab-bg-bilder .ab-bg-slot{padding:0}
 .ab-bg-slot img{width:100%;height:100%;object-fit:cover}
 .ab-bg-slot>span{font-weight:800;color:var(--hell);font-size:13px}
 .ab-bg-wz{position:absolute;inset:auto 0 0 0;display:flex;justify-content:center;gap:2px;padding:2px;background:rgba(255,255,255,.88);opacity:0;transition:opacity .15s}
@@ -845,7 +846,13 @@ body.ab-zieht-hoehe .ab-lgriff::before{display:none}
 .ab-lfl{position:absolute;z-index:3;pointer-events:none;border-radius:4px;background:color-mix(in srgb,var(--akzent) 10%,transparent);outline:1.5px dashed color-mix(in srgb,var(--akzent) 65%,transparent);outline-offset:-1px;opacity:0;transition:opacity .12s}
 .ab-lgriff:hover + .ab-lfl,.ab-lgriff:active + .ab-lfl{opacity:1}
 @media (pointer:coarse){.ab-lgriff{width:64px;height:30px;margin-top:-8px}.ab-lgriff::after{width:34px;height:5px}.ab-lgriff.aktiv::before{display:none}}
-@media print{.ab-lgriff,.ab-lfl{display:none}}
+@media print{.ab-lgriff,.ab-lfl,.ab-sgriff{display:none}}
+/* Tabelle: Spaltenbreite ziehen */
+.ab-sgriff{position:absolute;width:9px;margin-left:-4.5px;z-index:5;cursor:col-resize;touch-action:none}
+.ab-sgriff::after{content:"";position:absolute;left:50%;top:0;bottom:0;width:3px;transform:translateX(-50%);border-radius:3px;background:var(--akzent);opacity:0;transition:opacity .12s}
+.ab-sgriff:hover::after,.ab-sgriff:active::after{opacity:.75}
+/* Finger: nur ein Griff oben an der Linie, damit sich die Zellen weiter antippen lassen */
+@media (pointer:coarse){.ab-sgriff{width:44px;margin-left:-22px;height:30px!important;transform:translateY(-22px)}.ab-sgriff::after{width:22px;top:9px;bottom:auto;height:12px;border-radius:7px;opacity:.85}}
 .ab-unterkat{margin-left:10px}
 .ab-unterkat>.ab-kat-kopf{font-weight:700;font-size:12.5px;padding:5px 6px}
 .ab-linpop .ab-linmass{padding:8px 0 0;margin:0}.ab-linpop .ab-linmass .ab-f:last-child{margin-bottom:0}

@@ -131,7 +131,7 @@ function woerter(c, w, os) {
 }
 /* Text links (umbrochen), Schreiblinie rechts */
 function zuordnen(d, c, paare) {
-  const o = { fam: c.fam, size: c.size }, os = { fam: c.fam, size: Math.min(c.size, 11) }, lw = c.w * .56, aw = c.w - lw - 3;
+  const o = { fam: c.fam, size: c.size }, os = { fam: c.fam, size: c.size * .9 }, lw = c.w * .56, aw = c.w - lw - 3;
   let y = 0, svg = ""; const br = [];
   if (d.speicher !== false) { const k = woerter(c, [...new Set(paare.map(p => p[1]))], os); svg += k.svg; y += k.h; }
   paare.forEach(([p, a], i) => {

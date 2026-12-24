@@ -110,7 +110,7 @@ baustein("tierruf", {
       s += linie(0, y, c.w) + [21, 53].map(x => pf(`M${x} ${r2(y0 - 6)} V${r2(y)}`, { d: .35, farbe: "#888" })).join("");
     } else {
       const X = [31, 64, 97, 141, c.w], y0 = y, rh = 10.600; TI.forEach((t, i) => s += g((X[i] + X[i + 1]) / 2, y + 15, 1, KOPF[t])); y += 27;
-      ["Deutsch", ...SP.map(l => RUF[l][0]), ""].forEach((z, i) => { s += linie(0, y, c.w) + (z ? TX(c, 0, y + 7.300, z) : li(0, y + 8.300, 27)); if (z) TI.forEach((t, k) => s += zelle(i - 1, t, (X[k] + X[k + 1]) / 2, y + 7, X[k + 1] - X[k] - 2)); y += rh; });
+      ["Deutsch", ...SP.map(l => RUF[l][0]), ""].forEach((z, i) => { s += linie(0, y, c.w) + (z ? TX(c, 0, y + 7.300, z, { size: c.size * Math.min(1, 29 / mm(c, z)) }) : li(0, y + 8.300, 27)); if (z) TI.forEach((t, k) => s += zelle(i - 1, t, (X[k] + X[k + 1]) / 2, y + 7, X[k + 1] - X[k] - 2)); y += rh; });
       s += linie(0, y, c.w) + X.slice(0, 4).map(x => pf(`M${x} ${r2(y0 + 2)} V${r2(y)}`, { d: .35, farbe: "#888" })).join("");
     }
     y += 3; br.push(y - 1); let nr = 1; const fr = (t, n, l) => { const q = frage(c, nr++, t, y, n, l); s += q.svg; y += q.h; };

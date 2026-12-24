@@ -33,17 +33,17 @@ const wahlSatz = (d, halb, lang, kurz) => !d.satz || (halb && d.satz === lang) ?
 /* =====================================================================
    1. Wo hebst du den Stift?
    ===================================================================== */
-const WORT = "Regenbogenfarben", AH = ["Schreibe das Wort dreimal, so schnell es geht.", "Wo hast du den Stift gehoben? Zeichne dort einen Strich.", "Vergleiche mit einem anderen Kind. Was fällt euch auf?", "Verbinde die Buchstaben. Was geht leicht? Kreise ein."];
+const WORT = "Regenbogenfarben", AH = ["Schreibe das Wort dreimal, so schnell es geht.", "Wo hast du den Stift gehoben? Zeichne dort einen Strich.", "Vergleiche mit einem anderen Kind. Was fällt euch auf?", "Verbinde die Buchstaben. Was geht leicht? Kreise ein."], AH_RUHIG = "Schreibe das Wort dreimal.";
 const AH_L = ["Zum Beispiel: Jeder hebt den Stift an anderen Stellen.", "Zum Beispiel. Bei dir kann es anders sein."], AH_ANW = "Untersuche deine Schrift.", PAARE = ["ch", "ie", "nd", "el", "la", "in"], LEICHT = ["ch", "ie", "el", "in"];
 baustein("absetzen", {
   name: "Wo hebst du den Stift?", kat: "deutsch", versteckt: true, ohneBeispiel: true, such: "handschrift schrift absetzen verbinden verbindung stift heben schwung flüssig schreiben teilverbunden",
   ic: "M3 16q3-7 5 0t5 0M15 13l5-8 2 1.500-5 8-2.500 1zM15 19h5",
-  neu: () => ({ anw: AH_ANW, sym: ["schreiben", "forschen"], wort: WORT, paare: true }),
+  neu: () => ({ anw: AH_ANW, sym: ["schreiben", "forschen"], wort: WORT, schnell: true, paare: true }),
   anw: AH_ANW,
-  f: [{ t: "text", k: "wort", l: "Wort" }, { t: "an", k: "paare", l: "Buchstaben verbinden", standard: true }],
+  f: [{ t: "text", k: "wort", l: "Wort" }, { t: "an", k: "schnell", l: "So schnell es geht", standard: true }, { t: "an", k: "paare", l: "Buchstaben verbinden", standard: true }],
   render(d, c) {
     const halb = c.w < 120, br = [], wort = (d.wort || WORT).trim(), zh = 13, k = Math.min(1.400, (c.w - 14) / mm(c, wort)); let s = "", y = 0, q;
-    q = schritt(c, 1, AH[0], y); s += q.svg; y += q.h + 2;
+    q = schritt(c, 1, d.schnell === false ? AH_RUHIG : AH[0], y); s += q.svg; y += q.h + 2;
     const kh = 11 + zh * 3 + 5; s += re(.3, y, c.w - .6, kh, { rx: 3 }) + TX(c, c.w / 2, y + 8.500, wort, { anchor: "mitte", size: c.size * Math.min(1.250, k) });
     for (let i = 0; i < 3; i++) s += li(5, y + 11 + zh * (i + 1), c.w - 5);
     if (c.loes) {
@@ -215,7 +215,7 @@ baustein("schriftcheck", {
   },
 });
 
-AB.festeTexte = [...(AB.festeTexte || []), ...AH, ...AH_L, ...SW, ...LWN, ...LW, ...FR, ...SC, ...ZT];
+AB.festeTexte = [...(AB.festeTexte || []), ...AH, AH_RUHIG, ...AH_L, ...SW, ...LWN, ...LW, ...FR, ...SC, ...ZT];
 
 /* ---------- Im Editor: Deutsch → Handschrift ---------- */
 AB.themenBausteine ||= [];

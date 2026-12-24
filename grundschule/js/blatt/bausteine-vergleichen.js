@@ -149,7 +149,7 @@ baustein("scheinwirklich", {
     /* Quellen: eine leise Zeile */
     const bel = m === "vogel" ? `Quellen: EZB 2026; ${n.vogel.lq}${n.vogel.groesse ? "; " + n.vogel.gq : ""}; ${n.vogel.eq}`
       : m === "gebaeude" ? `Quellen: EZB 2026; ${n.gebaeude.q}`
-      : `Quellen: ${E.serien.alt.q}; ${E.serien.neu.q}`;
+      : `Quellen: ${[...new Set(`${E.serien.alt.q}; ${E.serien.neu.q}`.split("; "))].join("; ")}`;
     const q = quelleZeile(bel, y, c); svg += q.svg; y += q.h;
     return { h: y, svg, br };
   },

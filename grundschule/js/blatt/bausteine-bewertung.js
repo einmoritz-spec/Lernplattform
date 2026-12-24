@@ -29,7 +29,7 @@ function zeichne(d, c, fs, w, m, form, hoehe) {
   let svg = "", y = 0;
   /* Kopf: Titel, Untertitel, Name */
   const titel = d.titelAn === false ? null : { check: "Checkliste – ", smiley: "Auswertungsbogen – ", kind: "Leistungsbewertung – ", klasse: "Übersicht Klasse – " }[form] + m.name;
-  const tt = m.kind ? m.titel : titel;
+  const tt = d.titelAn === false ? null : m.kind ? m.titel : titel;
   if (tt) { const t = satz([{ t: tt, b: true }], { ...o, size: fs * 1.35, w, x0: 0, y0: 0 }); svg += t.svg; y += t.h + 1; }
   if (m.unter && form !== "check" && form !== "smiley") { const t = satz(m.unter, { ...o, size: fs * .95, w, x0: 0, y0: 0, farbe: FARBE.grau }); svg += S.g(0, y, t.svg); y += t.h + 1; }
   if ((form === "kind" || form === "check") && d.name !== false) {
@@ -123,10 +123,11 @@ function bogen(d, c) {
 baustein("bewertung", {
   name: "Bewertungsbogen", kat: "bewertung", ic: "M5 4h14v16H5zM8 9l1.5 1.5L12 8M8 15l1.5 1.5L12 14M14 9.5h3M14 15.5h3",
   such: "bewertung checkliste bewertungsbogen auswertung leistungsbewertung kriterien punkte selbsteinschätzung smiley klassenübersicht notenbogen buchvorstellung gedicht plakat präsentation vortrag geschichte",
-  neu: () => ({ thema: "buch", form: "check", punkte: true, name: true, spalten: 12 }),
+  neu: () => ({ thema: "buch", form: "check", titelAn: true, punkte: true, name: true, spalten: 12 }),
   f: [
     { t: "wahl", k: "thema", l: "Thema", o: THEMEN() },
     { t: "wahl", k: "form", l: "Form", o: FORMEN },
+    { t: "an", k: "titelAn", l: "Überschrift", standard: true, gruppe: "aussehen" },
     { t: "an", k: "punkte", l: "Punkte anzeigen", wenn: d => d.form === "kind" || d.form === "klasse" },
     { t: "an", k: "name", l: "Namenszeile", wenn: d => d.form === "kind" || d.form === "check" },
     { t: "zahl", k: "spalten", l: "Spalten für Kinder", min: 3, max: 30, wenn: d => d.form === "klasse" },
@@ -142,7 +143,7 @@ AB.B.bewertung.word = (d, c, W) => {
   const m = modell(d), form = d.form || "check", zeigeP = d.punkte !== false;
   const klein = m.zeilen.reduce((a, z) => a + z.k.length, 0) > 14 ? c.size * .8 : null, kopf = t => [W.p([{ t, b: true }], klein ? { size: klein, zeilenabstand: 1 } : {})], zl = t => W.text(String(t || ""), klein ? { size: klein, zeilenabstand: 1 } : {});
   const tit = m.kind ? m.titel : ({ check: "Checkliste – ", smiley: "Auswertungsbogen – ", kind: "Leistungsbewertung – ", klasse: "Übersicht Klasse – " }[form] + m.name);
-  const out = [W.p([{ t: tit, b: true, size: c.size * 1.3 }])];
+  const out = d.titelAn === false ? [] : [W.p([{ t: tit, b: true, size: c.size * 1.3 }])];
   if (m.unter && form !== "check" && form !== "smiley") out.push(W.p([{ t: m.unter, grau: true }]));
   if (d.name !== false && (form === "kind" || form === "check")) out.push(W.p("Name: ______________________________"));
   let rows, spalten;

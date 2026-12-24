@@ -37,9 +37,9 @@ const BF_ANW = "Lies den Brief.", ABSCHR = "Schreibe den Brief richtig auf ein B
 baustein("brieffehler", {
   name: "Was stimmt hier nicht?", kat: "deutsch", versteckt: true, ohneBeispiel: true, such: "brief fehler anrede gruß komma höflichkeitsform sie ihnen überarbeiten förmlich persönlich",
   ic: "M5 3h10l4 4v14H5zM15 3v4h4M8 11h8M8 15h5M15 14l3 3M18 14l-3 3",
-  neu: () => ({ anw: BF_ANW, sym: ["lesen", "schreiben"], brief: "privat" }),
+  neu: () => ({ anw: BF_ANW, sym: ["lesen", "schreiben"], brief: "privat", abschr: true, auftrag2: "" }),
   anw: BF_ANW,
-  f: [{ t: "wahl", k: "brief", l: "Brief", o: [["privat", "An die Oma"], ["amt", "An die Bürgermeisterin"]], std: "privat" }],
+  f: [{ t: "wahl", k: "brief", l: "Brief", o: [["privat", "An die Oma"], ["amt", "An die Bürgermeisterin"]], std: "privat" }, { t: "an", k: "abschr", l: "Zweiter Auftrag", standard: true }, { t: "text", k: "auftrag2", l: "Text des zweiten Auftrags", platzhalter: ABSCHR, wenn: d => d.abschr !== false }],
   render(d, c) {
     const halb = c.w < 120, B = BRIEF[d.brief] || BRIEF.privat, rand = halb ? 5 : 10, k = halb ? 1 : 1.08, zh = halb ? 11.5 : 13, lz = mm(c, "a b", k) - mm(c, "ab", k);
     const kopf = satzT(c, B.von, 0, 0, c.w), y0 = kopf.h + 3;
@@ -71,7 +71,7 @@ baustein("brieffehler", {
     y -= zh - 7;
     let s = kopf.svg + re(.4, y0, c.w - .8, y - y0, { rx: 2, d: .7 }) + pf(`M${r2(c.w - 13)} ${r2(y0)} v12 h12.600 z`, { fill: GR }) + innen;
     y += 5;
-    for (const [n, t] of [[1, B.auf], [2, ABSCHR]]) { const q = schritt(c, n, t, y); s += q.svg; y += q.h + 2; }
+    for (const [n, t] of (d.abschr === false ? [[1, B.auf]] : [[1, B.auf], [2, String(d.auftrag2 || "").trim() || ABSCHR]])) { const q = schritt(c, n, t, y); s += q.svg; y += q.h + 2; }
     return { h: y, svg: s };
   },
 });

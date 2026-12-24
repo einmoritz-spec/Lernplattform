@@ -193,7 +193,7 @@ baustein("geheimschrift", {
     if (d.schluessel !== false && ["vokale", "schieben", "zahlen"].includes(art)) {
       const paare = art === "vokale" ? Object.entries(VOK).map(([a, b]) => [b.toUpperCase(), a.toUpperCase()]) : art === "schieben" ? ABC.slice(0, 4).map(a => [ABC[(ABC.indexOf(a) + n) % 26], a]) : ABC.slice(0, 4).map((a, i) => [String(i + 1), a]);
       const t = paare.map(([g, k]) => `${g} → ${k}`).join("  ·  ") + (art !== "vokale" ? "  ·  …" : "");
-      svg += S.rect(0, 0, c.w, c.size * PT * 2, { d: .3, rx: 1.5, fill: "#f6f7f9" }) + txt(3, c.size * PT * 1.35, t, { ...o, size: c.size * .9 }); y = c.size * PT * 2 + 3;
+      svg += S.rect(0, 0, c.w, c.size * PT * 2, { d: .3, rx: 1.5, fill: "#f6f7f9" }) + txt(3, c.size * PT * 1.35, t, { ...o, size: Math.min(c.size * .9, (c.w - 6) / txtBreite(t, { ...o, size: 1 })) }); y = c.size * PT * 2 + 3;
     }
     /* lauter Einzelwörter (Rückwärts, Spiegel, Selbstlaute …): als Raster mit kurzer Schreiblinie daneben */
     if (art !== "zahlen" && items.length > 2 && items.every(t => !/\s/.test(t))) {
@@ -335,7 +335,7 @@ baustein("wortbausteine", {
     const la = d.lin && AB.LINEATUR[d.lin] ? d.lin : c.lin, gr = AB.lineaturGroesse(la, c.fam, c.size), loes = String(d.loesung || "");
     const z = +d.zeilen || Math.max(2, Math.ceil(txtBreite(loes, { fam: c.fam, size: gr }) * 1.15 / c.w)), Lt = AB.lineatur(la, c.w, z);
     svg += `<g transform="translate(0 ${r2(y)})">${Lt.svg}${c.loes ? AB.loesAufLinien(loes, Lt, la, c) : ""}</g>`;
-    return { h: y + Lt.h, svg, br: [y, y + Lt.h] };
+    return { h: y + Lt.h, svg, br: [y, ...Lt.grund.map((_, i) => y + (i + 1) * Lt.l.raster)] };
   },
 });
 })();

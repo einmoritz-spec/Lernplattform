@@ -417,8 +417,8 @@ function zuFrei(b) {
   for (const p of Lx.seiten) {
     const st = p.stuecke.find(s => s.b.id === b.id && !s.off); if (!st) continue;
     if (b.typ === "bild") {
-      const iw = st.w * Math.min(100, b.breite || 60) / 100, ix = st.x + (b.align === "links" ? 0 : b.align === "rechts" ? st.w - iw : (st.w - iw) / 2);
-      b.frei = { seite: p.orig ?? p.nr, x: Math.round(ix * 100) / 100, y: Math.round(st.y * 100) / 100 }; b.fw = Math.round(iw * 10) / 10; b.breite = 100;
+      const iw = +b.bmm > 0 ? Math.min(st.w, +b.bmm) : st.w * Math.min(100, b.breite || 60) / 100, ix = st.x + (b.align === "links" ? 0 : b.align === "rechts" ? st.w - iw : (st.w - iw) / 2);
+      b.frei = { seite: p.orig ?? p.nr, x: Math.round(ix * 100) / 100, y: Math.round(st.y * 100) / 100 }; b.fw = Math.round(iw * 10) / 10; b.breite = 100; b.bmm = 0;
       delete b.bf; delete b.pos; delete b.sk; delete b.nz; b.br = "1";
     } else b.frei = { seite: p.orig ?? p.nr, x: st.x, y: st.y };
     return st;
@@ -4734,8 +4734,39 @@ function linPop(b, key, pt) {
     const hb = e.target.closest("button[data-h]"); if (hb) { merken(); if (hb.dataset.h) b.haus = hb.dataset.h; else delete b.haus; geaendert(true); zu(); return; } const bt = e.target.closest("button[data-v]"); if (!bt) return; merken(); b[key] = bt.dataset.v; geaendert(true); zu(); };
   setTimeout(() => { document.addEventListener("pointerdown", aussen, true); document.addEventListener("keydown", taste, true); });
 }
+/* Tabelle: Griffe auf den Spaltenlinien, Ziehen verschiebt die Grenze zwischen zwei Spalten (d.breiten = "eigen", d.spB in mm) */
+function spaltenGriffe() {
+  $$(".ab-sgriff").forEach(e => e.remove());
+  if (!wahl || geteilt || mehrModus) return;
+  const b = doc.bs.find(x => x.id === wahl); if (b?.typ !== "tabelle" || b.fest) return;
+  const ban = $(`#abSeiten .ab-bs[data-id="${CSS.escape(wahl)}"]`);
+  const mass = [...(ban?.closest(".ab-seite")?.querySelectorAll("[data-tabsp]") || [])].find(e => { const q = e.getBoundingClientRect(), a = ban.getBoundingClientRect(); return q.left >= a.left - 3 && q.right <= a.right + 3 && q.top >= a.top - 3 && q.top < a.bottom; });
+  if (!mass) return;
+  const br = ban.getBoundingClientRect(), q = mass.getBoundingClientRect(), bw = mass.dataset.tabsp.split(",").map(Number), ges = bw.reduce((a, c) => a + c, 0), f = q.width / ges, unten = Math.min(q.bottom, br.bottom);
+  let x = 0;
+  bw.slice(0, -1).forEach((w, i) => {
+    x += w; const g = document.createElement("span"); g.className = "ab-sgriff"; g.dataset.i = i; g.dataset.bw = mass.dataset.tabsp; g.dataset.f = f;
+    Object.assign(g.style, { left: q.left - br.left + x * f + "px", top: q.top - br.top + "px", height: unten - q.top + "px" }); ban.appendChild(g);
+  });
+}
+function spaltenZiehen(ev, g) {
+  ev.preventDefault(); ev.stopPropagation(); inlineZu();
+  const b = doc.bs.find(x => x.id === wahl); if (!b) return;
+  const i = +g.dataset.i, bw = g.dataset.bw.split(",").map(Number), f = +g.dataset.f, sx = ev.clientX, zwei = bw[i] + bw[i + 1];
+  let bewegt = false;
+  const label = document.createElement("div"); label.className = "ab-geist"; document.body.appendChild(label); document.body.classList.add("ab-zieht-breite");
+  const mv = m => {
+    const neu = Math.max(6, Math.min(zwei - 6, Math.round(bw[i] + (m.clientX - sx) / f)));
+    if (!bewegt) { if (Math.abs(m.clientX - sx) < 3) return; bewegt = true; merken(); }
+    const v = [...bw]; v[i] = neu; v[i + 1] = zwei - neu; b.breiten = "eigen"; b.spB = v.map(x => String(Math.round(x * 10) / 10)).join(", "); planeRender();
+    label.textContent = `${Math.round(v[i])} mm | ${Math.round(v[i + 1])} mm`; label.style.left = m.clientX + 14 + "px"; label.style.top = m.clientY + 12 + "px";
+  };
+  const up = () => { for (const [e, h] of [["pointermove", mv], ["pointerup", up], ["pointercancel", up]]) document.removeEventListener(e, h); label.remove(); document.body.classList.remove("ab-zieht-breite"); if (bewegt) { geaendert(true); zeigeEig(); } };
+  for (const [e, h] of [["pointermove", mv], ["pointerup", up], ["pointercancel", up]]) document.addEventListener(e, h);
+}
 /* Kleine Ziehgriffe unter jeder Lineatur-/Karo-Fläche des gewählten Bausteins: einzeln verlängern */
 function linGriffe() {
+  spaltenGriffe();
   $$(".ab-lgriff, .ab-lfl").forEach(e => e.remove());
   if (!wahl || geteilt) return;
   const st = stueckVon(wahl); if (!st || st.r.zieh) return;
@@ -5131,8 +5162,8 @@ function bindeFelder(box, d, istBaustein) {
     else if (a === "suchselGroesse") { merken(); d.groesse = +bt.dataset.v; def.gen(d); geaendert(true); }
     else if (a === "fmtNeu") { const f = AB.formatNeuer(d); if (f) { merken(); AB.formatAktualisieren(d, f); def.gen(d); geaendert(true); meldung("Neue Fassung übernommen"); } }
     else if (a === "hochladen") { const r = await bildHochladen(); if (r) { merken(); Object.assign(d, r); geaendert(true); } }
-    else if (a === "bgHoch") { const r = await bildHochladen(); if (r) { merken(); d.bilder = [...(d.bilder || [])]; d.bilder[+bt.dataset.i] = r; geaendert(true); } }
-    else if (a === "bgGalerie") galerie(r => { merken(); d.bilder = [...(d.bilder || [])]; d.bilder[+bt.dataset.i] = r; geaendert(true); });
+    else if (a === "bgHoch") { const r = await bildHochladen(); if (r) { merken(); d.bilder = [...(d.bilder || [])]; d.bilder[+bt.dataset.i] = r; def?.nachBild?.(d, +bt.dataset.i); geaendert(true); } }
+    else if (a === "bgGalerie") galerie(r => { merken(); d.bilder = [...(d.bilder || [])]; d.bilder[+bt.dataset.i] = r; def?.nachBild?.(d, +bt.dataset.i); geaendert(true); });
     else if (a === "bgWeg") { merken(); d.bilder = [...(d.bilder || [])]; d.bilder[+bt.dataset.i] = null; geaendert(true); }
     else if (a === "galerie") galerie(r => { merken(); Object.assign(d, r); geaendert(true); });
     else if (a === "blattWeg") { if (await blaetterLoeschen([doc.id])) location.hash = "#/arbeitsblatt/" + ABSpeicher.aktuell().id; }
@@ -5495,7 +5526,7 @@ function binden() {
     if (qp) { e.preventDefault(); e.stopPropagation(); const pl = symPlaetze().find(x => x.art === "qr" && x.b.id === qp.dataset.id); if (pl) symbolWahl(qp, pl); return; }
     const sg = e.target.closest(".ab-symgriff");
     if (sg) { symLoesen(e, sg); return; }
-    const griff = e.target.closest(".ab-frei, .ab-ecke, .ab-rand, .ab-lgriff, .ab-unten, .ab-oben");
+    const griff = e.target.closest(".ab-frei, .ab-ecke, .ab-rand, .ab-lgriff, .ab-sgriff, .ab-unten, .ab-oben");
     if (griff && finger(e)) {
       if (griffZeiger !== null) { e.preventDefault(); return; }
       // Doppeltipp auf Ecke oder Rand: wie der Doppelklick am PC
@@ -5512,6 +5543,7 @@ function binden() {
     // Klick oben aufs Blatt (Rand über dem Kopf, auch wenn der Kopf aus ist): Kopf-Einstellungen
     if (e.target.closest(".ab-kopfrand") && e.button === 0) { e.preventDefault(); if (wahl !== "#kopf") { wahl = "#kopf"; wahlFrei = null; zeichne(); zeigeEig(); } return; }
     if (e.target.closest(".ab-kopfwahl")) { if (!e.target.closest(".ab-bs-wz")) { if (wahl !== "#kopf") { wahl = "#kopf"; wahlFrei = null; zeichne(); zeigeEig(); } if (document.activeElement?.closest?.("#abEig, #abBand")) document.activeElement.blur(); setTimeout(() => feldFokus("titel", true)); } return; }
+    const spg = e.target.closest(".ab-sgriff"); if (spg && e.button === 0) { spaltenZiehen(e, spg); return; }
     const lg = e.target.closest(".ab-lgriff");
     if (lg) { linGriffZiehen(e, lg); return; }
     const unten = e.target.closest(".ab-unten, .ab-oben");
