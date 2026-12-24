@@ -5,7 +5,7 @@ klassen: 1, 2, 3, 4
 kurz: Werkraumordnung, Arbeitsplatz einrichten, Werkzeuge sicher tragen und benutzen, aufräumen.
 lehrplan: th26-we-g3, th26-we-3, th26-we-6, th26-we-9, th26-we-12, th26-we-15, th10-we-g1, th10-we-g3, pr-te-dah3, pr-te-tb2, pr-ls-te12
 bild: werken/werkraum.svg
-buch: swk 20, 23, 28, 30–31, 35–36, 40–43 | oot 6, 17, 19, 21, 23, 33, 47–50 | risu 1, 11, 14, 30, 46 | kmbwte 1, 2, 3 | dguvbo 1 | ukbdok 1 | sgbsieben 1 | dguvholz 1 | dguvwr 1 | dg209001 12–14 | dg209044 23 | dgwerkst 44
+buch: swk 20, 23, 28, 30–31, 35–36, 40–43 | oot 6, 17, 19, 21, 23, 33, 47–50 | risu 1, 11, 14, 30, 46 | kmbwte 1, 2, 3 | dguvbo 1 | ukbdok 1 | sgbsieben 1 | dguvholz 1 | dguvwr 1 | dg209001 12–14 | dg209044 23 | dgwerkst 44 | opwerk 1 | nawiwerk 1
 laender: th
 schlagworte: Werkraum, Werkraumordnung, Sicherheit, Arbeitsschutz, Unfall, Schutzbrille, Haare, Schmuck, Arbeitsplatz, Aufräumen, Erste Hilfe, Werkzeugwand, Einweisung
 ---
@@ -114,6 +114,10 @@ Bei kleineren Unfällen reicht es aus, Grund, Hergang und Art der Verletzungen i
 ## Bilder
 ![Werkraum mit Werkzeugwand](werken/werkraum.svg)
 ![Sicher arbeiten: Regeln als Piktogramme](werken/regeln.svg)
+
+## Unterrichtsideen
+- **Werkzeugführerschein** (Kl. 1–2) Im Sitzkreis Werkzeuge zeigen und Sicherheitsregeln erarbeiten. Danach durchlaufen die Kinder drei bis fünf Stationen mit einem Übungsholz: anzeichnen, sägen, schleifen, Nägel einschlagen und wieder herausziehen. Zum Schluss gibt es ein Zertifikat. [[opwerk 1]]
+- **Werkzeug-Quiz** (Kl. 1–2) Die Kinder kreuzen an, wie man Dosenlocher und Seitenschneider richtig hält und benutzt. Wer alles richtig hat, bekommt eine Urkunde mit Datum und Unterschrift. [[nawiwerk 1]]
 
 ## Spiele und Methoden
 - **Richtig oder falsch?** Fotos oder Bilder von sicheren und unsicheren Situationen sortieren.

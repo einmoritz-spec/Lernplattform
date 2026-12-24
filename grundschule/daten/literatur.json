@@ -49186,5 +49186,190 @@
       "url": "https://www.uni-bremen.de/fileadmin/user_upload/sites/freiex/MINT_Lotus_Effekt.pdf"
     },
     "web": true
+  },
+  {
+    "id": "opwerk",
+    "kurz": "OPITEC: Werkzeugführerschein A",
+    "titel": "Werkzeugführerschein Teil A: Sägen, Schleifen, Nageln",
+    "autoren": "",
+    "verlag": "OPITEC",
+    "jahr": "",
+    "isbn": "",
+    "fach": "werken",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.opitec.com/media/a6/03/97/1763389276/Z301D002bd.pdf",
+    "apa": {
+      "org": "OPITEC",
+      "zusatz": "abgerufen am 24.12.2026",
+      "url": "https://www.opitec.com/media/a6/03/97/1763389276/Z301D002bd.pdf",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "nawiwerk",
+    "kurz": "Uni Köln: Mein Werkzeug-Führerschein",
+    "titel": "Mein Werkzeug-Führerschein",
+    "autoren": "",
+    "verlag": "Universität zu Köln, NaWiTaS",
+    "jahr": "",
+    "isbn": "",
+    "fach": "werken",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://nawitas.uni-koeln.de/sites/nawitas/user_upload/Dokumente/UR_Fahrzeugbau_1-2/Werkzeugfuehrerschein_PDF.pdf",
+    "apa": {
+      "org": "Universität zu Köln, NaWiTaS",
+      "zusatz": "abgerufen am 24.12.2026",
+      "url": "https://nawitas.uni-koeln.de/sites/nawitas/user_upload/Dokumente/UR_Fahrzeugbau_1-2/Werkzeugfuehrerschein_PDF.pdf",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "lozahl",
+    "kurz": "Schreiber u. a.: Zahldarstellung verschiedener Völker",
+    "titel": "Zahldarstellung verschiedener Völker mit WebQuests",
+    "autoren": "Schreiber, C. & Regner, C. & Langenhan, J.",
+    "verlag": "Lehrer-Online",
+    "jahr": "2007",
+    "isbn": "",
+    "fach": "mathe",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.lehrer-online.de/unterricht/grundschule/mathematik/rechnen-und-logik/unterrichtseinheit/ue/zahldarstellung-verschiedener-voelker-mit-webquests/",
+    "apa": {
+      "autoren": [
+        "Schreiber, C.",
+        "Regner, C.",
+        "Langenhan, J."
+      ],
+      "verlag": "Lehrer-Online",
+      "zusatz": "abgerufen am 24.12.2026",
+      "url": "https://www.lehrer-online.de/unterricht/grundschule/mathematik/rechnen-und-logik/unterrichtseinheit/ue/zahldarstellung-verschiedener-voelker-mit-webquests/"
+    },
+    "web": true
+  },
+  {
+    "id": "kratsch",
+    "kurz": "Kratschmann: Literaturunterricht im Förderschwerpunkt",
+    "titel": "Der handlungs- und produktionsorientierte Literaturunterricht im Förderschwerpunkt geistige Entwicklung",
+    "autoren": "Kratschmann, V.",
+    "verlag": "Ludwig-Maximilians-Universität München",
+    "jahr": "",
+    "isbn": "",
+    "fach": "deutsch",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.edu.lmu.de/esE/aktuelles/tag_der_forschung/gewinnerposter/poster-veronika-kratschmann.pdf",
+    "apa": {
+      "autoren": [
+        "Kratschmann, V."
+      ],
+      "verlag": "Ludwig-Maximilians-Universität München",
+      "zusatz": "Poster; abgerufen am 24.12.2026",
+      "url": "https://www.edu.lmu.de/esE/aktuelles/tag_der_forschung/gewinnerposter/poster-veronika-kratschmann.pdf",
+      "ohneJahr": true
+    },
+    "web": true
+  },
+  {
+    "id": "pkzmheft",
+    "kurz": "PIKAS: Zahlenmauern-Übungsheft",
+    "titel": "Zahlenmauern-Übungsheft: Sachinformation und Unterrichtsplanung",
+    "autoren": "",
+    "verlag": "PIKAS (DZLM)",
+    "jahr": "2010",
+    "isbn": "",
+    "fach": "mathe",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://pikas.dzlm.de/pikasfiles/uploads/upload/Material/gesamtes_Material/Zahlenmauern-Uebungsheft.pdf",
+    "apa": {
+      "org": "PIKAS (DZLM)",
+      "zusatz": "abgerufen am 24.12.2026",
+      "url": "https://pikas.dzlm.de/pikasfiles/uploads/upload/Material/gesamtes_Material/Zahlenmauern-Uebungsheft.pdf"
+    },
+    "web": true,
+    "leser": true
+  },
+  {
+    "id": "lutzkor16",
+    "kurz": "Lutz & Korber 2016: Zahlenmauern",
+    "titel": "Zahlenmauern. Eine Form der Lernumgebung im inklusiven Mathematikunterricht",
+    "autoren": "Lutz, S. & Korber, L.",
+    "verlag": "",
+    "jahr": "2016",
+    "isbn": "",
+    "fach": "mathe",
+    "seiten": 6,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://epub.uni-regensburg.de/43781/1/gsum20160139.pdf",
+    "apa": {
+      "autoren": [
+        "Lutz, S.",
+        "Korber, L."
+      ],
+      "titel": "Zahlenmauern: Eine Form der Lernumgebung im inklusiven Mathematikunterricht",
+      "zs": {
+        "name": "Grundschulunterricht Mathematik",
+        "jg": "",
+        "heft": "1",
+        "seiten": "39–44"
+      },
+      "url": "https://epub.uni-regensburg.de/43781/1/gsum20160139.pdf"
+    },
+    "web": true
+  },
+  {
+    "id": "groeger20",
+    "kurz": "Gröger 2020: Vorlesen und zwar betont!",
+    "titel": "Vorlesen und zwar betont! Möglichkeiten der Förderung durch eine theaterpädagogische Herangehensweise in der Grundschule",
+    "autoren": "Gröger, J.",
+    "verlag": "Theaterwerkstatt Heidelberg",
+    "jahr": "2020",
+    "isbn": "",
+    "fach": "deutsch",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.theaterwerkstatt-heidelberg.de/wp-content/uploads/2020/11/AA_Julia_Gro%CC%88ger_BF16_1_Stimme_Sprache_Grundschule.pdf",
+    "apa": {
+      "autoren": [
+        "Gröger, J."
+      ],
+      "verlag": "Theaterwerkstatt Heidelberg",
+      "zusatz": "Abschlussarbeit; abgerufen am 24.12.2026",
+      "url": "https://www.theaterwerkstatt-heidelberg.de/wp-content/uploads/2020/11/AA_Julia_Gro%CC%88ger_BF16_1_Stimme_Sprache_Grundschule.pdf"
+    },
+    "web": true
+  },
+  {
+    "id": "vzessen",
+    "kurz": "Verbraucherzentrale NRW: Woher kommt mein Essen?",
+    "titel": "Woher kommt mein Essen? Arbeitsmaterialien für den Sachunterricht in der Primarstufe",
+    "autoren": "",
+    "verlag": "Verbraucherzentrale NRW",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.verbraucherzentrale.nrw/sites/default/files/2017-06/1%20Woher%20kommt%20mein%20Essen_%20Handbuch.pdf",
+    "apa": {
+      "org": "Verbraucherzentrale NRW",
+      "zusatz": "abgerufen am 24.12.2026",
+      "url": "https://www.verbraucherzentrale.nrw/sites/default/files/2017-06/1%20Woher%20kommt%20mein%20Essen_%20Handbuch.pdf",
+      "ohneJahr": true
+    },
+    "web": true
   }
 ]

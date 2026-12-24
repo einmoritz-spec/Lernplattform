@@ -5,7 +5,7 @@ klassen: 3, 4
 kurz: Zahlen der Römer, Ägypter und das Zweiersystem – Stellenwertsysteme im Vergleich.
 lehrplan: lsa-m34-zahl, he-m-zahl, th26-m-2, th10-m-2, kmk-m-zo1
 bild: mathe/roemisch.svg
-buch: adfrz 1 | mactaeg 1 | maaaeg 1 | hemmerz 1 | duhvier 1 | csubin 1 | padbenz21 73 | padbue15 106, 108, 107–108 | splromm 1
+buch: adfrz 1 | mactaeg 1 | maaaeg 1 | hemmerz 1 | duhvier 1 | csubin 1 | padbenz21 73 | padbue15 106, 108, 107–108 | splromm 1 | lozahl 1
 schlagworte: römische Zahlen, Abakus, Rechnen auf Linien, Adam Ries, I V X L C D M, ägyptische Zahlen, Binärsystem, Zweiersystem, Stellenwert, Zahlschrift
 ---
 ## Sachinfo
@@ -65,6 +65,10 @@ Jede natürliche Zahl größer als 1 kann **Basis** eines Stellenwertsystems sei
 ### Aus CS Unplugged
 - **Binärkarten:** Fünf Kinder halten Karten mit 1, 2, 4, 8 und 16 Punkten; eine gezeigte Karte ist „ein“, eine verdeckte „aus“. So wird binär gezählt, bis alle Karten „ein“ sind und 31 erreicht ist. [[csubin 1]]
 - **Binäre Namenskette:** Den eigenen Namen in Binärcode als Kette auffädeln. [[csubin 1]]
+
+## Differenzierung
+- **Verschieden schwierige Zahlsysteme:** Gruppen aus drei bis vier Kindern bearbeiten je ein Volk: Ägypter, Babylonier, Chinesen, Griechen, Maya oder Römer. Die Zahlsysteme sind unterschiedlich komplex. [[lozahl 1]]
+- **Schnelle Gruppen:** Sie vertiefen ihr eigenes Thema oder helfen anderen Gruppen. [[lozahl 1]]
 
 ## Wortschatz
 - das Stellenwertsystem: Zahlensystem, in dem der Wert einer Ziffer von ihrer Stelle abhängt; unser indisch-arabisches System ist ein dezimales Stellenwertsystem [[maaaeg 1]]
