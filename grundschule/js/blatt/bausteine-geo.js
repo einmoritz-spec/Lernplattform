@@ -59,7 +59,12 @@ function wnGen(d) {
     }
     return { zs, ok };
   });
-  if (auf === "erkennen") d.items = mischen(d.items);
+  if (auf === "erkennen") {
+    /* immer mindestens ein richtiges und ein falsches Netz */
+    if (d.items.length > 1 && !d.items.some(x => x.ok)) d.items[0] = { zs: netz(true), ok: true };
+    if (d.items.length > 1 && d.items.every(x => x.ok)) d.items[0] = { zs: netz(false), ok: false };
+    d.items = mischen(d.items);
+  }
 }
 baustein("wuerfelnetz", {
   name: "Würfelnetze", kat: "mathe", such: "würfelnetz netz würfel falten gegenüber augen raumvorstellung geometrie",

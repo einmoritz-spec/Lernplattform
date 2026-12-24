@@ -109,7 +109,7 @@ baustein("zucker", {
       else if (c.loes && e.g != null) svg += txt(nw + gwid / 2, y + zh / 2 + K * .33, gText, { ...fit(gText, gwid), anchor: "mitte", farbe: FARBE.loes });
       if (c.loes && e.g != null) {
         const n = Math.round(e.g / gw), s = Math.min(5, (zh - 4)), proZ = Math.max(1, Math.floor((mw - 3) / (s + 1.2)));
-        svg += txt(nw + gwid + ww / 2, y + zh / 2 + K * .33, (!n ? "0" : Math.abs(n * gw - e.g) < 1e-9 ? String(n) : "≈ " + n), { ...o, anchor: "mitte", farbe: FARBE.loes });
+        const nT = !n ? "0" : Math.abs(n * gw - e.g) < 1e-9 ? String(n) : "etwa " + n; svg += txt(nw + gwid + ww / 2, y + zh / 2 + K * .33, nT, { ...o, size: Math.min(o.size, (ww - 2) / txtBreite(nT, { ...o, size: 1 })), anchor: "mitte", farbe: FARBE.loes });
         const zeilen = Math.ceil(n / proZ), ss = Math.min(s, (zh - 2) / Math.max(1, zeilen) - 1);
         for (let i = 0; i < n; i++) { const r = Math.floor(i / proZ), q = i % proZ; svg += S.rect(xs[3] + 2 + q * (ss + 1.2), y + 1.5 + r * (ss + 1), ss, ss, { farbe: FARBE.loes, d: .35, rx: .4 }); }
       }

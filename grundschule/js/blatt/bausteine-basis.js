@@ -33,7 +33,8 @@ baustein("text", {
     const lh = 1.3, leer = !String(d.text || "").trim();
     const s = satz(leer ? (c.editor ? "Text eingeben …" : "") : d.text, { w: c.w - nr, size: c.size * (GR[d.gr] || 1), fam: c.fam, lh, align: d.align, x0: nr, ...(leer ? { farbe: "#a7b0ba", ohneTx: true } : {}) });
     let svg = s.svg;
-    if (nr) s.zeilen.forEach((z, i) => { if ((i + 1) % 5 === 0) svg += txt(0, z.grund, String(i + 1), { fam: AB.bs(), size: c.size * .6, farbe: FARBE.grau }); });
+    /* gezählt werden nur Zeilen mit Text, Leerzeilen zwischen Absätzen nicht */
+    let zn = 0; if (nr) s.zeilen.forEach(z => { if (!z.leer && ++zn % 5 === 0) svg += txt(0, z.grund, String(zn), { fam: AB.bs(), size: c.size * .6, farbe: FARBE.grau }); });
     return { h: s.h, svg, nw: s.breite + nr, br: s.zeilen.map(z => z.y1), zonen: [{ t: "text", k: "text", x: nr, y: 0, w: c.w - nr, h: Math.max(s.h, c.size * PT * lh), size: c.size * (GR[d.gr] || 1), lh, align: d.align }] };
   },
   word: (d, c, W) => W.text(d.text, { size: c.size * (GR[d.gr] || 1), align: d.align }),
@@ -137,19 +138,25 @@ baustein("linien", {
   },
 });
 
+/* Bildplätze zum Hochladen (d.bilder[i] = { src, ratio }); n = Anzahl der Plätze */
+const BP_IC = Object.fromEntries([["hoch", "M12 16V5M8 9l4-4 4 4M5 19h14"], ["gal", "M4 5h16v14H4zM8.500 10.500a1.500 1.500 0 1 0 0-.01M20 16l-5-5-9 8"], ["weg", "M6 6l12 12M18 6L6 18"]].map(([k, p]) => [k, `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="${p}"/></svg>`]));
+const bilderFeld = (l, n, zusatz = {}) => ({ t: "eigen", k: "bilder", l, ...zusatz, html: d => `<div class="ab-bg-bilder">${Array.from({ length: n(d) }, (_, i) => { const b = (d.bilder || [])[i]; return `<div class="ab-bg-slot ${b?.src ? "" : "leer"}">${b?.src ? `<img src="${x(b.src)}" alt="Bild ${i + 1}">` : `<span>${n(d) > 1 ? i + 1 : ""}</span>`}<div class="ab-bg-wz"><button data-a="bgHoch" data-i="${i}" aria-label="Bild ${i + 1} hochladen" data-tip="Hochladen">${BP_IC.hoch}</button><button data-a="bgGalerie" data-i="${i}" aria-label="Bild ${i + 1} aus der Galerie" data-tip="Aus der Galerie">${BP_IC.gal}</button>${b?.src ? `<button data-a="bgWeg" data-i="${i}" aria-label="Bild ${i + 1} entfernen" data-tip="Entfernen">${BP_IC.weg}</button>` : ""}</div></div>`; }).join("")}</div>` });
+
 /* ---------- Bild ---------- */
 baustein("bild", {
   name: "Bild", kat: "text", ic: "M4 5h16v14H4zM8.5 10.5a1.5 1.5 0 1 0 0-.01M20 16l-5-5-9 8",
-  neu: () => ({ src: "", ratio: .75, breite: 60, align: "mitte", rahmen: false, unter: "" }),
+  neu: () => ({ src: "", ratio: .75, breite: 60, align: "mitte", rahmen: false, unter: "", bmm: 0, loesung: "" }),
   anw: "",
-  f: [{ t: "bild", k: "src" }, { t: "zahl", k: "breite", l: "Breite (%)", min: 10, max: 100, step: 5 }, AUSRICHT, { t: "text", k: "unter", l: "Bildunterschrift" }, { t: "an", k: "rahmen", l: "Rahmen" }],
+  f: [{ t: "bild", k: "src" }, { t: "lang", k: "loesung", l: "Lösung (nur auf dem Lösungsblatt)", zeilen: 2 }, bilderFeld("Lösungsbild (statt des Bildes auf dem Lösungsblatt)", () => 1),
+    { t: "zahl", k: "breite", l: "Breite (%)", min: 10, max: 100, step: 5, wenn: d => !(+d.bmm > 0) }, { t: "zahl", k: "bmm", l: "Genaue Breite in mm (0 = aus)", min: 0, max: 280, gruppe: "aussehen" }, AUSRICHT, { t: "text", k: "unter", l: "Bildunterschrift" }, { t: "an", k: "rahmen", l: "Rahmen" }],
   render(d, c) {
-    const w = c.w * Math.min(100, d.breite || 60) / 100, h = w * (d.ratio || .75);
+    const w = +d.bmm > 0 ? Math.min(c.w, +d.bmm) : c.w * Math.min(100, d.breite || 60) / 100, h = w * (d.ratio || .75), lb = c.loes && d.bilder?.[0]?.src;
     const xx = d.align === "links" ? 0 : d.align === "rechts" ? c.w - w : (c.w - w) / 2;
-    let svg = d.src ? S.bild(d.src, xx, 0, w, h) : S.rect(xx, 0, w, h, { farbe: FARBE.hell, strich: "2 1.5", fill: "#f7f8fa" }) + AB.txPause(() => txt(xx + w / 2, h / 2 + 2, "Bild wählen", { fam: AB.bs(), size: 11, farbe: FARBE.grau, anchor: "mitte" })) + `<rect data-bildwahl="src" x="${r2(xx)}" y="0" width="${r2(w)}" height="${r2(h)}" fill="#fff" fill-opacity="0" style="cursor:pointer"/>`;
+    let svg = lb || d.src ? S.bild(lb || d.src, xx, 0, w, h) : S.rect(xx, 0, w, h, { farbe: FARBE.hell, strich: "2 1.5", fill: "#f7f8fa" }) + AB.txPause(() => txt(xx + w / 2, h / 2 + 2, "Bild wählen", { fam: AB.bs(), size: 11, farbe: FARBE.grau, anchor: "mitte" })) + `<rect data-bildwahl="src" x="${r2(xx)}" y="0" width="${r2(w)}" height="${r2(h)}" fill="#fff" fill-opacity="0" style="cursor:pointer"/>`;
     if (d.rahmen) svg += S.rect(xx, 0, w, h, { d: .35 });
     let hh = h;
     if (d.unter) { const s = satz(d.unter, { w, size: c.size * .8, fam: c.fam, align: "mitte", x0: xx, y0: h + 1 }); svg += s.svg; hh += s.h + 1; }
+    if (c.loes && String(d.loesung || "").trim()) { const s = satz(d.loesung, { w: c.w, size: c.size, fam: c.fam, farbe: FARBE.loes, y0: hh + 1.5 }); svg += s.svg; hh += s.h + 1.5; }
     return { h: hh, svg };
   },
 });
@@ -171,45 +178,58 @@ const tabFarbe = f => {
 };
 const tabMass = (b, n, m) => { const Z = (b.zellen || [[""]]).map(r => [...r]); const sp = Math.max(1, m ?? Math.max(...Z.map(r => r.length))), zl = Math.max(1, n ?? Z.length);
   while (Z.length < zl) Z.push([]); Z.length = zl; b.zellen = Z.map(r => { const x = r.slice(0, sp); while (x.length < sp) x.push(""); return x; }); };
+/* Spaltenbreiten in mm: gleich, nach dem längsten Inhalt oder eigene Werte (d.spB „30, 60, 40“; leer oder 0 = Rest teilen), immer auf die volle Breite verteilt */
+function tabBreiten(d, c, Z, sp, size, pad, fett) {
+  if (d.breiten === "eigen") {
+    const v = String(d.spB || "").split(/[,;\s]+/).filter(Boolean).map(t => Math.max(0, parseFloat(t) || 0)), w = Array.from({ length: sp }, (_, i) => v[i] || 0), offen = w.filter(a => !a).length, summe = w.reduce((a, b) => a + b, 0);
+    if (summe) { const rest = offen ? Math.max(12, (c.w - summe) / offen) : 0, b = w.map(a => a ? Math.max(6, a) : rest), ges = b.reduce((a, q) => a + q, 0); return b.map(a => a * c.w / ges); }
+  }
+  if (d.breiten === "inhalt") {
+    /* je Spalte: längstes Wort (darf nie umbrechen) und Wunschbreite (ganze Zeile, höchstens gut die halbe Tabelle) */
+    const rein = t => ohneAuszeichnung(t).replace(/[\[\]]/g, ""), mb = (t, ri, ci) => txtBreite(t, { fam: c.fam, size, b: fett(ri, ci) });
+    const minW = Array.from({ length: sp }, (_, ci) => Math.max(12, Math.max(...Z.map((r, ri) => Math.max(0, ...rein(r[ci]).split(/\s+/).map(w => mb(w, ri, ci))))) + 2 * pad + 1));
+    const nat = minW.map((m, ci) => Math.max(m, Math.min(c.w * .55, Math.max(0, ...Z.map((r, ri) => Math.max(0, ...rein(r[ci]).split("\n").map(z => mb(z, ri, ci))))) + 2 * pad + 1)));
+    const sMin = minW.reduce((a, x) => a + x, 0), sNat = nat.reduce((a, x) => a + x, 0);
+    if (sNat <= c.w) return nat.map(x => x * c.w / sNat);
+    if (sMin >= c.w) return minW.map(x => x * c.w / sMin);
+    const rest = c.w - sMin, ueber = sNat - sMin; return minW.map((m, ci) => m + (nat[ci] - m) * rest / ueber);
+  }
+  return Array(sp).fill(c.w / sp);
+}
+/* Inhalt einer Zelle: Lücken nur auf dem Lösungsblatt; „☐[x]“ wird dort zum angekreuzten Kästchen */
+const zellRuns = (t, loes, fett) => zellText(loes ? String(t ?? "").replace(/☐\s?\[\s*[xX✓✗]\s*\]/g, "[☒]") : t ?? "").map(r => r.leer ? { t: loes ? r.loes : "", farbe: FARBE.loes } : fett ? { ...r, b: true } : r).filter(r => r.nl || r.t);
 baustein("tabelle", {
   name: "Tabelle", kat: "text", ic: "M4 5h16v14H4zM4 10h16M4 15h16M10 5v14M15 5v14",
-  neu: () => ({ zellen: [["Wort", "Einzahl", "Mehrzahl"], ["", "", ""], ["", "", ""]], zl: 3, sp: 3, kopf: true, zh: 0, align: "links", breiten: "gleich", linien: "alle", farbe: "grau" }),
+  neu: () => ({ zellen: [["Wort", "Einzahl", "Mehrzahl"], ["", "", ""], ["", "", ""]], zl: 3, sp: 3, kopf: true, zh: 0, kh: 0, align: "links", breiten: "gleich", spB: "", ganz: false, linien: "alle", farbe: "grau" }),
   anw: "",
   f: [
     { t: "zahl", k: "zl", l: "Zeilen", min: 1, max: 40 },
     { t: "zahl", k: "sp", l: "Spalten", min: 1, max: 10 },
+    { t: "info", gruppe: "aufgabe", l: "[Apfel] steht nur auf dem Lösungsblatt. ☐[x] wird dort angekreuzt." },
     { t: "an", k: "kopf", l: "Kopfzeile hervorheben" },
     { t: "an", k: "kopfSp", l: "Erste Spalte hervorheben" },
     { t: "farbe", k: "farbe", l: "Farbe", titel: "Tabellenfarbe", standard: "grau", standardLabel: "Standard (Grau)", vorschau: d => tabFarbe(d.farbe)[0], namen: { grau: "Grau", blau: "Blau", gruen: "Grün", gelb: "Gelb", rot: "Rot" }, wenn: d => d.kopf || d.kopfSp || d.zebra },
     { t: "an", k: "zebra", l: "Zeilen abwechselnd getönt" },
-    { t: "wahl", k: "breiten", l: "Spaltenbreite", o: [["gleich", "Gleich breit"], ["inhalt", "Nach Inhalt"]] },
+    { t: "wahl", k: "breiten", l: "Spaltenbreite", o: [["gleich", "Gleich breit"], ["inhalt", "Nach Inhalt"], ["eigen", "Eigene"]] },
+    { t: "text", k: "spB", l: "Breiten in mm (mit Komma, 0 = Rest)", platzhalter: "z. B. 30, 0, 50", gruppe: "aussehen", wenn: d => d.breiten === "eigen" },
     { t: "wahl", k: "linien", l: "Linien", o: [["alle", "Alle"], ["waag", "Waagerecht"], ["innen", "Nur innen"]] },
     AUSRICHT,
     { t: "wahl", k: "senk", l: "Senkrecht", o: [["mitte", "Mitte"], ["oben", "Oben"]], std: "mitte" },
-    { t: "zahl", k: "zh", l: "Mindesthöhe (mm)", min: 0, max: 40 },
+    { t: "zahl", k: "zh", l: "Zeilenhöhe mindestens (mm)", min: 0, max: 80 },
+    { t: "zahl", k: "kh", l: "Kopfhöhe (mm, 0 = passend)", min: 0, max: 80, gruppe: "aussehen", wenn: d => d.kopf },
+    { t: "an", k: "ganz", l: "Nicht auf zwei Seiten verteilen", gruppe: "aussehen" },
   ],
   render(d, c) {
     if (!Array.isArray(d.zellen) || !d.zellen.length) d.zellen = [[""]];
     tabMass(d, +d.zl || null, +d.sp || null); d.zl = d.zellen.length; d.sp = d.zellen[0].length;
     const Z = d.zellen, sp = Math.max(...Z.map(r => r.length)), pad = 1.8, size = c.size * .95, d0 = size * PT;
     const [farbe, , hell] = tabFarbe(d.farbe), kopfZ = ri => d.kopf && ri === 0, kopfS = ci => d.kopfSp && ci === 0;
-    const runsVon = (t, ri, ci) => zellText(t ?? "").map(r => r.leer ? { t: c.loes ? r.loes : "", farbe: FARBE.loes } : (kopfZ(ri) || kopfS(ci) ? { ...r, b: true } : r)).filter(r => r.nl || r.t);
-    /* Spaltenbreiten: gleich oder nach dem längsten Inhalt (mindestens 12 mm), auf die volle Breite verteilt */
-    let bw = Array(sp).fill(c.w / sp);
-    if (d.breiten === "inhalt") {
-      /* je Spalte: längstes Wort (darf nie umbrechen) und Wunschbreite (ganze Zeile, höchstens gut die halbe Tabelle) */
-      const rein = t => String(t ?? "").replace(/\*\*|__|==|\[|\]/g, ""), mb = (t, ri, ci) => txtBreite(t, { fam: c.fam, size, b: kopfZ(ri) || kopfS(ci) });
-      const minW = Array.from({ length: sp }, (_, ci) => Math.max(12, Math.max(...Z.map((r, ri) => Math.max(0, ...rein(r[ci]).split(/\s+/).map(w => mb(w, ri, ci))))) + 2 * pad + 1));
-      const nat = minW.map((m, ci) => Math.max(m, Math.min(c.w * .55, Math.max(0, ...Z.map((r, ri) => Math.max(0, ...rein(r[ci]).split("\n").map(z => mb(z, ri, ci))))) + 2 * pad + 1)));
-      const sMin = minW.reduce((a, x) => a + x, 0), sNat = nat.reduce((a, x) => a + x, 0);
-      if (sNat <= c.w) bw = nat.map(x => x * c.w / sNat);
-      else if (sMin >= c.w) bw = minW.map(x => x * c.w / sMin);
-      else { const rest = c.w - sMin, ueber = sNat - sMin; bw = minW.map((m, ci) => m + (nat[ci] - m) * rest / ueber); }
-    }
+    const runsVon = (t, ri, ci) => zellRuns(t, c.loes, kopfZ(ri) || kopfS(ci));
+    const bw = tabBreiten(d, c, Z, sp, size, pad, (ri, ci) => kopfZ(ri) || kopfS(ci));
     const xs = [0]; bw.forEach(w => xs.push(xs[xs.length - 1] + w));
     let y = 0, svg = ""; const zeilenH = [], zonen = [];
     Z.forEach((row, ri) => {
-      const inhalte = []; let h = Math.max(+d.zh || 0, d0 * 1.45 + 2 * pad);
+      const inhalte = []; let h = Math.max((kopfZ(ri) && +d.kh) || +d.zh || 0, d0 * 1.45 + 2 * pad);
       for (let ci = 0; ci < sp; ci++) {
         const sz = satz(runsVon(row[ci], ri, ci), { w: bw[ci] - 2 * pad, size, fam: c.fam, align: kopfZ(ri) ? "mitte" : d.align, x0: xs[ci] + pad, y0: 0 });
         inhalte.push(sz); h = Math.max(h, sz.h + 2 * pad);
@@ -231,15 +251,16 @@ baustein("tabelle", {
     if (aussen) svg += S.linie(0, y, c.w, y, L);
     if (d.linien !== "waag") xs.forEach((x, i) => { if (aussen || (i > 0 && i < xs.length - 1)) svg += S.linie(x, 0, x, y, L); });
     let acc = 0;
+    if (c.editor && sp > 1) svg += `<rect data-tabsp="${bw.map(r2).join(",")}" x="0" y="0" width="${r2(c.w)}" height="${r2(y)}" fill="none" pointer-events="none"/>`;   // Maß für die Ziehgriffe der Spalten
     return { h: y, svg, zonen, br: zeilenH.map(h => (acc += h)), zieh: { name: "Zeilen", min: 1, max: 60, schritt: Math.max(+d.zh || 0, 9), wert: b => (b.zellen || [[""]]).length, setze: (b, n) => { tabMass(b, n); b.zl = n; } } };
   },
   word: (d, c, W) => {
     const Z = d.zellen || [[""]], sp = Math.max(...Z.map(r => r.length)), [, wf] = tabFarbe(d.farbe);
     return [W.tab(Z.map((row, ri) => Array.from({ length: sp }, (_, ci) => {
       const kz = d.kopf && ri === 0, ks = d.kopfSp && ci === 0;
-      const runs = zellText(row[ci] ?? "").map(r => r.leer ? { t: c.loes ? r.loes : "", farbe: FARBE.loes } : (kz || ks ? { ...r, b: true } : r)).filter(r => r.nl || r.t);
+      const runs = zellRuns(row[ci], c.loes, kz || ks);
       return { inhalt: [W.p(runs, { align: kz ? "mitte" : d.align, size: c.size * .95 })], fill: kz || ks || (d.zebra && ri % 2 === (d.kopf ? 0 : 1)) ? wf : null };
-    })), { zeilenH: +d.zh || undefined, rahmen: true, breite: c.w })];
+    })), { zeilenH: +d.zh || undefined, kopfH: d.kopf && +d.kh || undefined, spalten: tabBreiten(d, c, Z, sp, c.size * .95, 1.8, (ri, ci) => (d.kopf && ri === 0) || (d.kopfSp && ci === 0)), rahmen: true, breite: c.w })];
   },
 });
 
@@ -261,9 +282,15 @@ baustein("linie", {
 /* ---------- Abstand / Seitenumbruch ---------- */
 /* ---------- Zeichenfeld ----------
    Freier Platz zum Zeichnen: 1 bis 4 Felder nebeneinander, Höhe am Rand ziehbar, auf Wunsch mit Überschriften und Schreibzeilen darunter */
-const ZF_GRUND = [["", "Leer"], ["punkte", "Punkte"], ["karo", "Kästchen"]];
-function zeichenGrund(art, x0, y0, w, h) {
+const ZF_GRUND = [["", "Leer"], ["punkte", "Punkte"], ["karo", "Kästchen 5 mm"], ["cm", "Kästchen 1 cm"]];
+function zeichenGrund(art, x0, y0, w, h, genau) {
   if (!art) return "";
+  if (art === "cm" || (genau && art === "karo")) {
+    // genau: das Raster füllt das Feld von Rand zu Rand, 10 cm sind 10 cm
+    const k = art === "cm" ? 10 : 5, e = genau ? .01 : -.5, nx = Math.floor((w + e) / k), ny = Math.floor((h + e) / k), ax = genau ? x0 : x0 + (w - nx * k) / 2, ay = genau ? y0 : y0 + (h - ny * k) / 2;
+    let p = ""; for (let i = 0; i <= nx; i++) p += `M${r2(ax + i * k)} ${r2(ay)}v${ny * k}`; for (let i = 0; i <= ny; i++) p += `M${r2(ax)} ${r2(ay + i * k)}h${nx * k}`;
+    return `<path d="${p}" fill="none" stroke="#c3cad3" stroke-width=".18"/>`;
+  }
   // ganze 5-mm-Schritte, mittig im Feld; Punkte bleiben vom Rahmen weg
   const rand = art === "karo" ? .5 : 5, nx = Math.floor((w - rand) / 5), ny = Math.floor((h - rand) / 5), ax = x0 + (w - nx * 5) / 2, ay = y0 + (h - ny * 5) / 2;
   let p = "";
@@ -277,23 +304,24 @@ function zeichenGrund(art, x0, y0, w, h) {
 }
 baustein("zeichnen", {
   name: "Zeichenfeld", kat: "text", such: "malen zeichnen skizze malfeld rahmen platz bild vorher nachher", ic: "M4 5h16v14H4zM8 15.5l1-3 5.5-5.5 2 2L11 14.5z",
-  neu: () => ({ n: 1, h: 70, rahmen: "voll", grund: "", titel: "", z: 0, lin: "" }),
+  neu: () => ({ n: 1, h: 70, fb: 0, rahmen: "voll", grund: "", titel: "", z: 0, lin: "" }),
   anw: "Zeichne.",
   f: [{ t: "lang", k: "titel", l: "Überschriften (eine Zeile je Feld)", zeilen: 2 },
     { t: "zahl", k: "n", l: "Felder nebeneinander", min: 1, max: 4 }, { t: "zahl", k: "z", l: "Schreibzeilen darunter", min: 0, max: 8, gruppe: "umfang" },
-    { t: "zahl", k: "h", l: "Höhe (mm)", min: 20, max: 220, step: 5 },
+    { t: "zahl", k: "h", l: "Höhe (mm)", min: 20, max: 220, step: 5 }, { t: "zahl", k: "fb", l: "Breite je Feld (mm, 0 = ganze Breite)", min: 0, max: 270, step: 5, gruppe: "aussehen" },
     { t: "wahl", k: "rahmen", l: "Rahmen", o: [["voll", "Linie"], ["strich", "Gestrichelt"], ["ohne", "Ohne"]] },
     { t: "wahl", k: "grund", l: "Hintergrund", o: ZF_GRUND, gruppe: "aussehen" }, LIN()],
   render(d, c) {
-    const n = Math.max(1, Math.min(4, d.n || 1)), lue = 5, w = (c.w - lue * (n - 1)) / n, h = Math.max(20, d.h || 70), o = { fam: c.fam, size: c.size };
+    const n = Math.max(1, Math.min(4, d.n || 1)), lue = 5, wv = (c.w - lue * (n - 1)) / n, w = +d.fb > 0 ? Math.min(wv, Math.max(10, +d.fb)) : wv, genau = +d.fb > 0, xr = (c.w - n * w - lue * (n - 1)) / 2, h = Math.max(20, d.h || 70), o = { fam: c.fam, size: c.size };
     const titel = String(d.titel || "").split("\n").slice(0, n).map(t => t.trim()), art = linArt(d, c);
     const kopf = titel.map(t => t ? satz([{ t, b: true }], { w, ...o, lh: 1.25 }) : null), kh = Math.max(0, ...kopf.map(s => s ? s.h + 1.5 : 0));
     let svg = "", unten = kh + h;
     for (let i = 0; i < n; i++) {
-      const x0 = i * (w + lue);
+      const x0 = xr + i * (w + lue);
       if (kopf[i]) svg += `<g transform="translate(${r2(x0)} ${r2(kh - 1.5 - kopf[i].h)})">${kopf[i].svg}</g>`;
-      svg += zeichenGrund(d.grund, x0, kh, w, h);
-      if (d.rahmen !== "ohne") svg += S.rect(x0 + .2, kh + .2, w - .4, h - .4, { farbe: FARBE.linie, fill: "none", d: .4, rx: 2, strich: d.rahmen === "strich" ? "2 1.5" : "" });
+      svg += zeichenGrund(d.grund, x0, kh, w, h, genau);
+      const e = genau ? 0 : .2;
+      if (d.rahmen !== "ohne") svg += S.rect(x0 + e, kh + e, w - 2 * e, h - 2 * e, { farbe: FARBE.linie, fill: "none", d: .4, rx: genau ? 0 : 2, strich: d.rahmen === "strich" ? "2 1.5" : "" });
       if (d.z > 0) { const L = lineatur(art, w, d.z); svg += `<g transform="translate(${r2(x0)} ${r2(kh + h + 3)})">${L.svg}</g>`; unten = kh + h + 3 + L.h; }
     }
     return { h: unten, svg, zieh: { k: "h", min: 20, max: 220, schritt: 1, name: "Höhe (mm)" } };
@@ -418,12 +446,50 @@ AB.B.richtigfalsch.word = (d, c, W) => {
     { breite: c.w, spalten: [c.w - 36, 18, 18], linien: true, zeilenH: 8 })];
 };
 
-/* ---------- Ankreuzen (Auswahl) ---------- */
+/* ---------- Ankreuzen (Auswahl) ----------
+   [Bild 1] im Text setzt das erste eigene Bild ein: allein als Bildantwort, mit Text daneben als Bild mit Wort, in der Frage groß darunter */
+const BILD_RE = /\[Bild (\d+)\]/;
+const bildAus = t => { const m = BILD_RE.exec(t); return { i: m ? +m[1] - 1 : -1, t: m ? t.replace(BILD_RE, " ").replace(/\s+/g, " ").trim() : t }; };
+function auswahlBild(d, c, i, x0, y0, hMax, wMax) {
+  const b = (d.bilder || [])[i], q = b?.ratio || .75; let h = hMax, w = h / q; if (w > wMax) { w = wMax; h = w * q; }
+  return { w, h, svg: b?.src ? S.bild(b.src, x0, y0, w, h) : c.editor ? S.rect(x0, y0, w, h, { farbe: FARBE.hell, strich: "2 1.5", fill: "#f7f8fa" }) + AB.txPause(() => txt(x0 + w / 2, y0 + h / 2 + 1, `Bild ${i + 1}`, { fam: AB.bs(), size: 10, farbe: FARBE.grau, anchor: "mitte" })) : "" };
+}
+function auswahlMitBildern(d, c, fragen) {
+  let y = 0, svg = ""; const br = [], o = { fam: c.fam, size: c.size }, K = c.size * PT, kb = K * .72, lh = K * 1.55, bh = Math.max(10, +d.bh || 25), gap = 8;
+  const kreuz = (x0, y0, r) => S.rect(x0, y0, kb, kb, { d: .35, rx: .5 }) + (c.loes && r ? S.pfad(`M${r2(x0 + .8)} ${r2(y0 + .8)}l${r2(kb - 1.6)} ${r2(kb - 1.6)}M${r2(x0 + kb - .8)} ${r2(y0 + .8)}l${r2(1.6 - kb)} ${r2(kb - 1.6)}`, { farbe: FARBE.loes, d: .55 }) : "");
+  for (const q of fragen) {
+    const f = bildAus(q.t);
+    if (f.t) { const s = satz(f.t, { w: c.w, ...o, y0: y }); svg += s.svg; y += s.h; }
+    if (f.i >= 0) { const b = auswahlBild(d, c, f.i, 3, y + 1, bh * 1.6, c.w - 6); svg += b.svg; y += b.h + 3; }
+    /* Antworten in Reihen: Kästchen, Bild, Wort darunter; das Kästchen steht mittig neben dem Bild */
+    const teile = q.a.map(a => { const z = bildAus(a.t), b = z.i >= 0 ? auswahlBild(d, c, z.i, 0, 0, bh, c.w - 6 - kb - 2) : null, wmax = b ? Math.max(b.w, 30) : c.w - 6 - kb - 2, s = z.t ? satz(z.t, { w: wmax, ...o }) : null;
+      return { a, z, b, s, w: kb + 2 + Math.max(b ? b.w : 0, s ? s.breite : 0), h: b ? b.h + (s ? s.h + .5 : 0) : Math.max(lh, s ? s.h : 0) }; });
+    let reihe = [], rw = 0;
+    const raus = () => {
+      if (!reihe.length) return; const rh = Math.max(...reihe.map(t => t.h)); let xx = 3;
+      y += 1;
+      for (const t of reihe) {
+        const y0 = y + (t.b ? 0 : (rh - t.h) / 2), innen = t.w - kb - 2, bx = xx + kb + 2;
+        svg += kreuz(xx, t.b ? y0 + (t.b.h - kb) / 2 : y0 + (t.s ? t.s.LH : lh) / 2 - kb * .5, t.a.r);
+        if (t.b) svg += auswahlBild(d, c, t.z.i, bx + (innen - t.b.w) / 2, y0, bh, c.w - 6 - kb - 2).svg;
+        if (t.s) svg += satz(t.z.t, { w: Math.max(innen, t.s.breite) + .05, ...o, x0: bx, y0: y0 + (t.b ? t.b.h + .5 : 0), align: t.b ? "mitte" : "links" }).svg;
+        xx += t.w + gap;
+      }
+      y += rh + 2; reihe = []; rw = 0;
+    };
+    for (const t of teile) { if (reihe.length && (!d.nebeneinander || rw + t.w > c.w - 3)) raus(); reihe.push(t); rw += t.w + gap; }
+    raus(); y += 2.5; br.push(y);
+  }
+  return { h: y, svg, br };
+}
 baustein("auswahl", {
   name: "Ankreuzen", kat: "quiz", ic: "M4 5h4v4H4zM4 15h4v4H4zM11 7h9M11 17h9M5 16l2 2",
-  neu: () => ({ anw: "Kreuze die richtige Antwort an.", text: "Wie viele Beine hat ein Käfer?\n- vier\n+ sechs\n- acht\nWelches Tier legt Eier?\n+ das Huhn\n- die Kuh\n- das Pferd", nebeneinander: true }),
+  neu: () => ({ anw: "Kreuze die richtige Antwort an.", text: "Wie viele Beine hat ein Käfer?\n- vier\n+ sechs\n- acht\nWelches Tier legt Eier?\n+ das Huhn\n- die Kuh\n- das Pferd", nebeneinander: true, bilder: [], bh: 25 }),
   anw: "Kreuze die richtige Antwort an.",
-  f: [{ t: "lang", k: "text", l: "Fragen und Antworten (+ richtig, − falsch)", zeilen: 8 }, { t: "an", k: "nebeneinander", l: "Antworten nebeneinander" }],
+  f: [{ t: "lang", k: "text", l: "Fragen und Antworten (+ richtig, − falsch)", zeilen: 8 }, bilderFeld("Eigene Bilder (im Text als [Bild 1], [Bild 2] …)", d => Math.min(12, Math.max(4, Math.ceil(((d.bilder || []).findLastIndex(b => b?.src) + 2) / 4) * 4))),
+    { t: "an", k: "nebeneinander", l: "Antworten nebeneinander" }, { t: "zahl", k: "bh", l: "Bildhöhe (mm)", min: 10, max: 90, gruppe: "aussehen", wenn: d => BILD_RE.test(d.text || "") }],
+  /* neues Bild: als weitere Antwort in den Text setzen, wenn es dort noch nicht vorkommt */
+  nachBild(d, i) { if (!String(d.text || "").includes(`[Bild ${i + 1}]`)) d.text = String(d.text || "").replace(/\s+$/, "") + `\n- [Bild ${i + 1}]`; },
   render(d, c) {
     const fragen = []; let f = null;
     for (const z of zeilen(d.text)) {
@@ -431,6 +497,7 @@ baustein("auswahl", {
       if (m) { if (!f) { f = { t: "", a: [] }; fragen.push(f); } f.a.push({ t: m[2], r: m[1] === "+" }); }
       else { f = { t: z, a: [] }; fragen.push(f); }
     }
+    if (BILD_RE.test(d.text || "")) return auswahlMitBildern(d, c, fragen);
     let y = 0, svg = ""; const br = [], kb = c.size * PT * .72;
     const ex = AB.dehnExtra(this, d, c, fragen.length - 1, 10);
     for (const q of fragen) {

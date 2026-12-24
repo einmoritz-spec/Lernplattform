@@ -231,7 +231,7 @@ AB.exportWord = async (doc, art) => {
         return new D.Table({
           width: { size: spW.reduce((a, b) => a + b, 0), type: D.WidthType.DXA }, columnWidths: spW, layout: D.TableLayoutType.FIXED, alignment: o.mitte ? D.AlignmentType.CENTER : undefined,
           borders: o.linien ? { top: rand, bottom: hell, left: rand, right: rand, insideHorizontal: hell, insideVertical: rand } : { top: rand, bottom: rand, left: rand, right: rand, insideHorizontal: rand, insideVertical: rand },
-          rows: zeilen.map(z => new D.TableRow({ cantSplit: true, height: o.zeilenH ? { value: TW(o.zeilenH), rule: D.HeightRule.ATLEAST } : undefined,
+          rows: zeilen.map((z, ri) => new D.TableRow({ cantSplit: true, height: (ri === 0 && o.kopfH) || o.zeilenH ? { value: TW((ri === 0 && o.kopfH) || o.zeilenH), rule: D.HeightRule.ATLEAST } : undefined,
             children: z.map((zelle, si) => new D.TableCell({ width: { size: spW[si], type: D.WidthType.DXA }, verticalAlign: D.VerticalAlign.CENTER, shading: zelle.fill ? { type: D.ShadingType.CLEAR, fill: zelle.fill, color: "auto" } : undefined,
               margins: { top: 40, bottom: 40, left: 80, right: 80 }, children: zelle.inhalt?.length ? zelle.inhalt : [new D.Paragraph("")] })) })),
         });

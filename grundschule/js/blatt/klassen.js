@@ -67,6 +67,8 @@ AB.KLASSEN = {
   lesespur: K({ geschichte: "brief" }, { geschichte: "brief" }, { geschichte: "giesskanne" }, { geschichte: "nachtwanderung" }),
   // Wörtliche Rede erst Kl. 3/4 (LSA S. 26, TH10 S. 14 Kl. 4); TH26 S. 31 nennt den Redebegleitsatz einleitend,
   // unterbrechend und nachgestellt. Kl. 3 nur vorangestellt: Praxis.
+  // Kurze Schreibfelder: in Klasse 1 und 2 die Schreiblineatur der Klasse, danach einfache Linien (Voreinstellung des Bausteins)
+  kreislauf: K({ lin: "1" }, { lin: "2" }, null, null),
   rede: K(null, null, { stellung: "vorne" }, { stellung: "gemischt" }),
 };
 /* Halbjahr (nur Kl. 1, nur wo es sicher etwas ändert): Schlüssel "1.1" = Klasse 1, 1. Halbjahr, Zahlenraum bis 10.

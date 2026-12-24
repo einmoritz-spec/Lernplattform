@@ -915,8 +915,9 @@ baustein("zuordnung", {
   gen(d) {
     const keys = Object.keys(ZUO), n = d.sp || 2, sel = d.kontext && d.kontext !== "mix" ? [d.kontext] : mischen(keys), a = [];
     for (let i = 0; i < n; i++) {
-      const xs = [1, ...mischen([2, 3, 4, 5, 6, 10]).slice(0, 4).sort((p, q) => p - q)], cells = []; xs.forEach((_, q) => { if (q) cells.push([0, q], [1, q]); });
-      const bl = mischen(cells).slice(0, 4); if (!bl.some(b => b[0] === 0)) bl[0] = [0, xs.length - 1]; if (!bl.some(b => b[0] === 1)) bl[1] = [1, 1];
+      const xs = [1, ...mischen([2, 3, 4, 5, 6, 10]).slice(0, 4).sort((p, q) => p - q)];
+      /* je Spalte fehlt genau ein Wert, sonst wäre die Tabelle nicht lösbar; zweimal oben, zweimal unten */
+      const oben = mischen([0, 0, 1, 1]), bl = xs.slice(1).map((_, q) => [oben[q], q + 1]);
       a.push([sel[i % sel.length], xs, bl.map(b => b.join(","))]);
     }
     d.items = a;
