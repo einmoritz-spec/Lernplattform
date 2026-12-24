@@ -6,7 +6,7 @@ klassen: 1, 2, 3, 4
 kurz: Weiterschreiben, umschreiben, malen, vertonen, spielen – handlungs- und produktionsorientierter Literaturunterricht mit Zielen und Grenzen.
 lehrplan: lsa-d12-erschliessen, lsa-d34-erschliessen, he-d-rezipieren, he-d-lesarten, th26-d-praesentieren, th10-d-6, kmk-d-tm3, kmk-d-tm5
 bild: deutsch/handlungs-produktionsorientiert.svg
-buch: spin06hpo 247–257 | spin10 220–232 | richter05 116–123 | karst21 28–29 | spin06ll 15–16
+buch: spin06hpo 247–257 | spin10 220–232 | richter05 116–123 | karst21 28–29 | spin06ll 15–16 | kratsch 1
 schlagworte: handlungsorientiert, produktionsorientiert, handelnder Umgang mit Texten, kreatives Schreiben, Leerstelle, Perspektivwechsel, Rollenübernahme, Parallelgeschichte, Vorgeschichte, Fortsetzung, szenische Interpretation, Klangcollage, Rezeptionsästhetik, Haas, Waldmann
 ---
 ## Sachinfo
@@ -103,6 +103,10 @@ Von ihr zu unterscheiden ist das darstellende Spiel, das auf eine Aufführung zi
 
 ## Bilder
 ![Handelnd und produktiv mit Literatur](deutsch/handlungs-produktionsorientiert.svg)
+
+## Differenzierung
+- **Verfahren auswählen:** Es gibt textproduktive, szenische, visuelle und akustische Verfahren. Werden sie passend zu den Kindern ausgewählt, finden alle einen Zugang zur Literatur, ohne ein Mindestmaß an Fähigkeiten mitbringen zu müssen. [[kratsch 1]]
+- **Beispiele zu einem Bilderbuch:** einen Lückentext vervollständigen, eine Figur pantomimisch darstellen, ein Bild malen, eine Collage gestalten oder das Lied zum Buch mitsingen. Erprobt wurde das in einer Grundschulstufe im Förderschwerpunkt geistige Entwicklung. [[kratsch 1]]
 
 ## Wortschatz
 ### Grundbegriffe
