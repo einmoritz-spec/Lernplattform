@@ -22,6 +22,14 @@
     },
     {
      "anw": "Kreuze an, was es braucht.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "",
      "text": "Braucht es das?\n+ [Bild 1]\n- [Bild 2]\n+ [Bild 3]\n+ [Bild 4]\n- [Bild 5]\n+ [Bild 6]",
      "nebeneinander": true,
      "bilder": [
@@ -51,7 +59,6 @@
       }
      ],
      "bh": 21,
-     "niveau": 1,
      "typ": "auswahl"
     },
     {
@@ -89,7 +96,7 @@
     },
     {
      "n": 2,
-     "h": 32,
+     "h": 26,
      "fb": 0,
      "rahmen": "voll",
      "grund": "",

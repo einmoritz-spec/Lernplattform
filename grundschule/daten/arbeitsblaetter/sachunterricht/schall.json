@@ -15,6 +15,14 @@
    "bs": [
     {
      "anw": "Was ist laut? Kreuze an.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "",
      "text": "\n+ [Bild 1] Tatütata\n- [Bild 2] Feder fällt\n+ [Bild 3] Wecker\n- [Bild 4] Mäuse\n+ [Bild 5] Trommel\n- [Bild 6] Schnee fällt",
      "nebeneinander": true,
      "bilder": [
@@ -44,8 +52,7 @@
       }
      ],
      "bh": 18,
-     "typ": "auswahl",
-     "niveau": 1
+     "typ": "auswahl"
     },
     {
      "anw": "Die Trommel ist zu laut. Was hilft den Ohren?",
@@ -66,7 +73,7 @@
     },
     {
      "n": 1,
-     "h": 32,
+     "h": 26,
      "fb": 0,
      "rahmen": "voll",
      "grund": "",

@@ -15,6 +15,14 @@
    "bs": [
     {
      "anw": "Kreuze an.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "",
      "text": "Womit kannst du etwas hören?\n+ [Bild 1] Radio\n- [Bild 2] Zeitung\n+ [Bild 3] Fernseher\n- [Bild 4] Buch",
      "nebeneinander": true,
      "bilder": [
@@ -36,11 +44,18 @@
       }
      ],
      "bh": 19,
-     "typ": "auswahl",
-     "niveau": 1
+     "typ": "auswahl"
     },
     {
      "anw": "Was passt? Kreuze an.",
+     "loesung": "",
+     "niveau": 2,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "",
      "text": "Mia will ein Igelbild lange ansehen.\n- [Bild 1] Radio\n+ [Bild 4] Buch\nPapa kocht. Er will dabei die Nachrichten hören.\n+ [Bild 1] Radio\n- [Bild 2] Zeitung\n- [Bild 4] Buch",
      "nebeneinander": true,
      "bilder": [
@@ -62,11 +77,18 @@
       }
      ],
      "bh": 18,
-     "typ": "auswahl",
-     "niveau": 2
+     "typ": "auswahl"
     },
     {
      "anw": "Kreuze an. Erzähle, warum.",
+     "loesung": "",
+     "niveau": 3,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "",
      "text": "Radio und Fernseher haben keinen Ton. Was hilft dir noch?\n- [Bild 1] Radio\n+ [Bild 3] Fernseher",
      "nebeneinander": true,
      "bilder": [
@@ -88,8 +110,7 @@
       }
      ],
      "bh": 18,
-     "typ": "auswahl",
-     "niveau": 3
+     "typ": "auswahl"
     }
    ]
   },

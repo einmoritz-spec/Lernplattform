@@ -71,6 +71,14 @@
     },
     {
      "anw": "Bestimme jedes Satzglied: Subjekt, Prädikat, Dativobjekt, Akkusativobjekt oder Zeitangabe. Du darfst S, P, D, A, Z schreiben.",
+     "loesung": "",
+     "niveau": 2,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "",
      "modus": "bestimmen",
      "bez": "ortzeit",
      "saetze": "eigen",
@@ -80,7 +88,6 @@
      "text": "Am Abend {Z} | liest {P} | Opa {S} | den Kindern {D} | ein Märchen {A}.\nDen Schlüssel {A} | bringt {P} | die Nachbarin {S} | meiner Mutter {D}.",
      "wafarb": false,
      "typ": "satzglieder",
-     "niveau": 2,
      "liste": [
       "Am Abend {Z} | liest {P} | Opa {S} | den Kindern {D} | ein Märchen {A}.",
       "Den Schlüssel {A} | bringt {P} | die Nachbarin {S} | meiner Mutter {D}."

@@ -22,6 +22,14 @@
     },
     {
      "anw": "Kreuze alle Vögel an.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "",
      "text": "Vogel oder nicht?\n+ [Bild 1]\n- [Bild 2]\n+ [Bild 3]\n- [Bild 4]\n+ [Bild 5]\n- [Bild 6]",
      "nebeneinander": true,
      "bilder": [
@@ -50,8 +58,7 @@
        "ratio": 0.717
       }
      ],
-     "bh": 20,
-     "niveau": 1,
+     "bh": 18,
      "typ": "auswahl"
     },
     {
@@ -65,7 +72,7 @@
     {
      "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA1MDAgMzU1IiB3aWR0aD0iNTAwIiBoZWlnaHQ9IjM1NSIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiPjxwYXRoIGQ9Ik0xNjUgMTY1IEw0MCAxMDUgTDYwIDE1MCBMMzAgMTcwIEwxNjAgMjE1IFoiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSI1IiBmaWxsPSJ3aGl0ZSIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PGVsbGlwc2UgY3g9IjI1NSIgY3k9IjE4NSIgcng9IjExNSIgcnk9Ijg1IiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iNSIgZmlsbD0id2hpdGUiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxjaXJjbGUgY3g9IjM0NSIgY3k9IjEwNSIgcj0iNjIiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSI1IiBmaWxsPSJ3aGl0ZSIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PGNpcmNsZSBjeD0iMzYyIiBjeT0iOTIiIHI9IjkiIGZpbGw9IiMyMjIiLz48L3N2Zz4=",
      "ratio": 0.71,
-     "breite": 36,
+     "breite": 31,
      "align": "mitte",
      "rahmen": false,
      "unter": "",
