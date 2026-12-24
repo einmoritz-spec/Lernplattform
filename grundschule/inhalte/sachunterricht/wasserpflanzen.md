@@ -23,7 +23,7 @@ In flachen Weihern und Teichen reicht das Licht bis zum Boden; der Pflanzenwuchs
 Mehr zu den Gewässern selbst: [Teich, Weiher, See](#/thema/sachunterricht/teich-see) und [Bach und Fluss](#/thema/sachunterricht/bach-fluss).
 
 ### Pflanzenzonen am Ufer
-Am Rand nährstoffreicher Seen und Weiher folgen vom Land zum Wasser mehrere Pflanzengürtel. Das Buch beschreibt sie so: [[tpw 15–16]]
+Am Rand nährstoffreicher Seen und Weiher folgen vom Land zum Wasser mehrere Pflanzengürtel. So sind sie aufgebaut: [[tpw 15–16]]
 
 | Zone (vom Land zum Wasser) | Was wächst dort | Besonderheit |
 |---|---|---|
@@ -38,21 +38,21 @@ Am Rand nährstoffreicher Seen und Weiher folgen vom Land zum Wasser mehrere Pfl
 Die Zeichnung „Pflanzenzonen eines Sees“ (Buch S. 15) steht im Thema [Teich, Weiher, See](#/thema/sachunterricht/teich-see). In Teichen und Weihern ohne Tiefenzone fehlen die Pflanzengürtel der Tiefenzone. [[tpw 18]]
 
 Welche Pflanzen wachsen, hängt auch vom Gewässer ab: [[tpw 20–23]]
-- **Tümpel**, die zeitweise austrocknen: Dort überleben laut Buch keine Fische und keine echten Wasserpflanzen dauerhaft. [[tpw 17]]
+- **Tümpel**, die zeitweise austrocknen: Dort überleben keine Fische und keine echten Wasserpflanzen dauerhaft. [[tpw 17]]
 - **Stauseen und Talsperren** (Beispiel Bleilochtalsperre in Thüringen): Der Wasserspiegel schwankt stark, deshalb bildet sich meist kein Schilfgürtel, und Unterwasserpflanzen sind selten. [[tpw 21]]
 - **Hecht-Schleien-Seen** (flache, warme, klare Seen): sehr starker Bewuchs mit Unterwasserpflanzen. [[tpw 20]]
 - **Brachsenseen** (nährstoffreich): breite Schilfgürtel, danach oft Schwimmblattpflanzen, Unterwasserpflanzen gedeihen prächtig. [[tpw 20]]
 - **Moor:** artenarm, nährstoffarm, sehr sauer – dazu der Abschnitt Moor unten. [[tpw 22–23]]
 
 ### Ufergehölze und Erlenbruch
-| Baum | Merkmale und Besonderheiten laut Buch |
+| Baum | Merkmale und Besonderheiten |
 |---|---|
 | [[art Schwarz-Erle]] | bis 25 m, oft mehrstämmig; „Kennart der Erlenbruchwälder“; erträgt Überflutung und Staunässe; kalkmeidend; wird gern zur Uferbefestigung gepflanzt |
 | [[art Grau-Erle]] | bis 20 m; Pioniergehölz, verträgt kurze Überflutung ebenso wie Trockenheit; an Gebirgsbächen, kalkliebend |
 | [[art Silber-Weide]] | größte heimische Weide, silbrig glänzende Blätter, schnellwüchsig; „Leitart der Weichholzaue“; alte Bäume oft hohl |
 | [[art Schwarz-Pappel]] | bis über 30 m, bis 300 Jahre alt; erträgt periodische Überschwemmung |
 
-Das Buch nennt die Silber-Weide „Leitart der Weichholzaue“; die Schwarz-Pappel wächst in Auwäldern und an Ufern. [[tpw 244–245]] **Auen** entstehen an Flussufern durch Überschwemmungen und nehmen bei Hochwasser die Fluten auf; viele wurden durch Flussbegradigungen und Deiche eingeengt. [[gwf 61]]
+Die Silber-Weide gilt als „Leitart der Weichholzaue“; die Schwarz-Pappel wächst in Auwäldern und an Ufern. [[tpw 244–245]] **Auen** entstehen an Flussufern durch Überschwemmungen und nehmen bei Hochwasser die Fluten auf; viele wurden durch Flussbegradigungen und Deiche eingeengt. [[gwf 61]]
 Der Sanddorn wächst als Dünenpflanze an Nord- und Ostsee; mehr im Thema [Meer und Küste](#/thema/sachunterricht/meer-kueste). [[art Sanddorn|Steckbrief]] [[tpw 246–247]]
 
 ### Röhricht und Seggen
@@ -120,7 +120,7 @@ In Hochmooren gibt es nur wenige Wasserorganismen, weil das Wasser sauer und nä
 ### Blumen am Ufer
 Viele Blumen am Wasser sind wichtige Nahrung für Insekten: [[art Blut-Weiderich]] (Bienen, Schwebfliegen, Futterpflanze für Raupen), [[art Echtes Mädesüß]] (duftet süß nach Mandel und Honig, früher zum Süßen von Honigwein), [[art Gewöhnlicher Gilbweiderich]], [[art Wasser-Minze]] (duftet stark nach Pfefferminze, Tee aus den Blättern), [[art Echter Baldrian]] (seit der Antike Heilpflanze), [[art Sumpf-Dotterblume]] (verträgt Überflutung, Frühblüher, kann unter Wasser Blätter bilden), [[art Sumpf-Herzblatt]], [[art Sumpf-Vergissmeinnicht]], [[art Schwanenblume]], [[art Gewöhnlicher Froschlöffel]], [[art Gewöhnliches Pfeilkraut]] (drei Blattformen, walnussgroße Überwinterungsknollen). [[tpw 262–291]]
 
-**Ordnung im Buch:** Die Blumen im Pflanzenkapitel sind nach fünf Blütenfarben sortiert: grün-unscheinbar, weiß, gelb, rot, blau-violett. Im Arten-Browser kann man nach Blütenfarbe filtern. [[tpw 1]]
+**Ordnung nach Blütenfarben:** Im Naturführer „Tiere und Pflanzen am Wasser“ sind die Blumen nach fünf Blütenfarben sortiert: grün-unscheinbar, weiß, gelb, rot, blau-violett. Im Arten-Browser kann man nach Blütenfarbe filtern. [[tpw 1]]
 
 ### Bau und Leben im Wasser
 Im Wasser gelten andere Bedingungen als an Land, und der Bau der Wasserpflanzen passt dazu: [[spwapfl 1]]
@@ -131,7 +131,7 @@ Im Wasser gelten andere Bedingungen als an Land, und der Bau der Wasserpflanzen 
 - **Schwimmblätter** liegen mit der Blattfläche auf dem Wasserspiegel und tragen ihre **Spaltöffnungen** (Poren für den Gasaustausch) auf der Oberseite. [[spschwb 1]]
 - **Winterknospen:** Große Knospen lösen sich von der Pflanze, überdauern am Gewässergrund und treiben im Frühjahr schnell wieder aus. [[spwapfl 1]]
 
-### Anpassungen – was das Buch bei Arten nennt
+### Anpassungen bei einzelnen Arten
 | Anpassung | Beispiel |
 |---|---|
 | **Wurzeln im Schlamm** | Weiße Seerose, Gelbe Teichrose, Seekanne; Wassernuss (Frucht mit Hörnern verankert die Pflanze am Grund); Gegenstück: Raues Hornblatt hat gar keine Wurzeln |
@@ -149,13 +149,13 @@ Im Wasser gelten andere Bedingungen als an Land, und der Bau der Wasserpflanzen 
 ### Giftpflanzen – Achtung
 > **Achtung giftig:** Der [[art Wasserschierling]] ist hochgiftig; schon der Verzehr weniger Gramm kann tödlich sein. Er hat große, mehrfach gefiederte Blätter, weiße Blüten in Dolden und riecht nach Sellerie; er steht meist im Wasser, an Ufern stehender und langsam fließender Gewässer und in Sumpfwiesen. [[tpw 276–277]]
 
-Weitere Angaben zu Giftigkeit im Buch:
+Weitere Angaben zur Giftigkeit:
 - [[art Weiße Seerose]]: geschützt und giftig. [[tpw 270–271]]
 - [[art Gelbe Teichrose]]: schwach giftig. [[tpw 278–279]]
 - [[art Sumpf-Schwertlilie]]: geschützt, giftig. [[tpw 280–281]]
 - [[art Gewöhnlicher Froschlöffel]]: der Milchsaft ist für Rinder giftig. [[tpw 268–269]]
 
-Brunnenkresse, Bachbunge und Bitteres Schaumkraut gelten im Buch als Wildgemüse bzw. enthalten Vitamin C; aus Wasser-Minze lässt sich Tee machen. [[tpw 270–271]] [[tpw 288–291]]
+Brunnenkresse, Bachbunge und Bitteres Schaumkraut gelten als Wildgemüse oder enthalten Vitamin C; aus Wasser-Minze lässt sich Tee machen. [[tpw 270–271]] [[tpw 288–291]]
 
 ### Geschützte Pflanzen
 Viele Pflanzen der Gewässer stehen unter Artenschutz. Die Bundesartenschutzverordnung unterscheidet **besonders geschützte** und, als kleineren Teil davon mit zusätzlichem Schutz, **streng geschützte** Arten. Besonders geschützt sind unter anderem die Schwertlilien, Weiße Seerose, Gelbe Teichrose, Seekanne, Wassernuss, Krebsschere, Wasserfeder, Fieberklee, Sumpf-Herzblatt und Schwimmfarn. Die Wasser-Lobelie und die Kleine Teichrose sind zusätzlich streng geschützt. [[bartgw 1]] Wild lebende Pflanzen besonders geschützter Arten dürfen nicht aus der Natur entnommen, beschädigt oder zerstört werden, auch ihre Standorte nicht. [[bnatsg44 1]] Pflanzen lassen sich meist bestimmen, ohne sie auszureißen. [[tpw 47]]
@@ -175,12 +175,12 @@ Viele Pflanzen der Gewässer stehen unter Artenschutz. Die Bundesartenschutzvero
 - **Farne und verwandte:** [[art Gewöhnlicher Schwimmfarn]], [[art Gewöhnlicher Pillenfarn]] (pillenförmige Sporenbehälter, Pionier auf zeitweise überschwemmten Schlammböden), [[art Teich-Schachtelhalm]] (bis 1 m Tiefe), [[art Brachsenkraut]]. [[tpw 294–295]]
 
 ### Meerespflanzen
-Pflanzen der Küste, Tange und Seegras sind nicht Thema dieser Seite. Das Buch führt sie im Pflanzenkapitel (z. B. [[art Blasentang]], [[art Echtes Seegras]], [[art Europäischer Queller]], [[art Meersalat]]). [[tpw 246–304]]
+Pflanzen der Küste, Tange und Seegras sind nicht Thema dieser Seite. Steckbriefe dazu gibt es trotzdem (z. B. [[art Blasentang]], [[art Echtes Seegras]], [[art Europäischer Queller]], [[art Meersalat]]). [[tpw 246–304]]
 
 Sie stehen im Thema [Meer und Küste](#/thema/sachunterricht/meer-kueste).
 
 ### Pflanzen beobachten
-Das Buch empfiehlt, Pflanzen am Wasser zu betrachten, ohne sie auszureißen; bei Pflanzen in dichter Ufervegetation oder in empfindlichen Mooren hilft ein Fernglas, für Blüten und Blätter eine Handlupe (7–10-fache Vergrößerung zeigt oft Saftmale, Staubbeutel oder feine Haare). Fragen: Wie viele verschiedene Blütenfarben lassen sich an einem Bach- oder Teichufer entdecken? Welche Insekten besuchen welche Blumen? Manche Wasserpflanzen haben Schwimmblätter, die sich stark von den Unterwasserblättern unterscheiden. [[tpw 47]] [[tpw 49]]
+Pflanzen am Wasser nur betrachten, nicht ausreißen; bei Pflanzen in dichter Ufervegetation oder in empfindlichen Mooren hilft ein Fernglas, für Blüten und Blätter eine Handlupe (7–10-fache Vergrößerung zeigt oft Saftmale, Staubbeutel oder feine Haare). Fragen: Wie viele verschiedene Blütenfarben lassen sich an einem Bach- oder Teichufer entdecken? Welche Insekten besuchen welche Blumen? Manche Wasserpflanzen haben Schwimmblätter, die sich stark von den Unterwasserblättern unterscheiden. [[tpw 47]] [[tpw 49]]
 
 Mehr im Thema [Unterwegs am Wasser](#/thema/sachunterricht/gewaesser-erkunden).
 
@@ -268,7 +268,7 @@ Blüten und Blätter einer Wasser- oder Uferpflanze mit der Handlupe (7–10-fac
 - die Segge: Sauergras mit dreikantigem Stängel [[tpw 248–255]]
 - das Blatthäutchen: Das Rohr-Glanzgras hat Blatthäutchen statt Haarkranz [[tpw 248–255]]
 - der Haarkranz: Merkmal des Schilfs am Blattgrund [[tpw 248–255]]
-- das Wildgemüse: Brunnenkresse, Bachbunge und Bitteres Schaumkraut gelten im Buch als Wildgemüse [[tpw 270–271]]
+- das Wildgemüse: Brunnenkresse, Bachbunge und Bitteres Schaumkraut gelten als Wildgemüse [[tpw 270–271]]
 ### Moor und Bach
 - das Torfmoos: dichte Polster; kann das 20-fache seines Trockengewichts an Wasser speichern und bildet im Hochmoor den Torf [[tpw 296–297]] {bild: sachunterricht/tpw/pflanzen/torfmoos.webp}
 - die Bulte: kleine Erhebung im Hochmoor, auf der Torfmoose wachsen [[tpw 22–23]]

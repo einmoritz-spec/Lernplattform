@@ -32,7 +32,7 @@ An der Küste müssen Tiere und Pflanzen mit Extremen zurechtkommen: Salzwasser,
 
 ### Besondere Lebensräume
 - **Bodden:** Küstengewässer der Ostsee, die durch Inseln oder Landzungen abgetrennt sind. Das Wasser ist weniger salzig, ruhiger und nährstoffreicher – gut für Barsch, Zander und Hering; Graugänse und Kraniche rasten hier. [[gwf 8–9]]
-- **Watt:** An der Nordsee liegt das größte zusammenhängende Wattenmeer der Welt. Etwa ein Drittel fällt bei Ebbe trocken. Je nach Boden gibt es Schlick-, Misch- und Sandwatt. Wattwurm, Wattschnecke und Strandkrabbe finden hier Nahrung, junge Schollen und Seezungen wachsen hier auf. [[gwf 8–9]] Das Buch gibt rund 4500 km² reines Watt innerhalb von mehr als 11 400 km² Wattenmeer an (siehe unten). [[tpw 41]]
+- **Watt:** An der Nordsee liegt das größte zusammenhängende Wattenmeer der Welt. Etwa ein Drittel fällt bei Ebbe trocken. Je nach Boden gibt es Schlick-, Misch- und Sandwatt. Wattwurm, Wattschnecke und Strandkrabbe finden hier Nahrung, junge Schollen und Seezungen wachsen hier auf. [[gwf 8–9]] Der Naturführer „Tiere und Pflanzen am Wasser“ gibt rund 4500 km² reines Watt innerhalb von mehr als 11 400 km² Wattenmeer an (siehe unten). [[tpw 41]]
 - **Sandbänke und Riffe:** Sandbänke entstehen aus abgelagertem Kies und Sand; bei Ebbe werden Teile sichtbar. Riffe sind dauerhaft überflutete Erhebungen am Meeresgrund und Kinderstuben vieler Fischarten. [[gwf 8–9]]
 
 ### Ebbe und Flut
@@ -115,7 +115,7 @@ Das offene Meer gliedert sich in das **Freiwasser** (Pelagial) und den **Meeresb
 | tiefer | [[art Wattwurm]], Pfeffer- und Sandklaffmuscheln, [[art Bäumchenröhrenwurm]] |
 
 - **Zahlen:** Im Sandwatt leben bis zu 20 000 junge Herzmuscheln pro m², im Schlickwatt bis zu 100 000 Wattschnecken pro m². Unter einem Quadratmeter Watt stecken rund 300 g tierische Biomasse – das Wattenmeer gehört damit zu den produktivsten Lebensräumen der Welt. [[tpw 42–43]]
-- **Wattwurm:** lebt in einer bis zu 30 cm tiefen Wohnröhre (das Buch beschreibt sie im Kapitel als L-förmig, im Artporträt als U-förmig), frisst den nahrungshaltigen Sand und scheidet ihn auf der anderen Seite als Kotkringel wieder aus; über dem Fressplatz sinkt der Sand zu einem Trichter ein. Pro Jahr wandern bis zu 25 kg Sand durch den Wurm. [[tpw 42]] [[tpw 164–165]]
+- **Wattwurm:** lebt in einer bis zu 30 cm tiefen Wohnröhre (sie wird in derselben Quelle einmal als L-förmig, einmal als U-förmig beschrieben), frisst den nahrungshaltigen Sand und scheidet ihn auf der anderen Seite als Kotkringel wieder aus; über dem Fressplatz sinkt der Sand zu einem Trichter ein. Pro Jahr wandern bis zu 25 kg Sand durch den Wurm. [[tpw 42]] [[tpw 164–165]]
 - **Vögel:** Bei Ebbe suchen riesige Vogelschwärme auf den Schlickflächen nach Nahrung; viele Arten brüten, rasten oder überwintern hier, besonders zur Zugzeit im Frühling und Herbst. Möwen, Seeschwalben, Enten und Gänse, vor allem aber Watvögel wie [[art Alpenstrandläufer]], [[art Knutt]] und [[art Pfuhlschnepfe]] mit langen Beinen und langen, spitzen Schnäbeln, mit denen sie im nassen Boden stochern. Der [[art Austernfischer]] bleibt ganzjährig. [[tpw 43]] [[tpw 90–91]]
 - **Robben:** [[art Seehund|Seehunde]] ruhen oft in Gruppen auf Sandbänken und bringen im Frühling im Wattenmeer ihre Jungen zur Welt; die [[art Kegelrobbe]] ist Deutschlands größtes Raubtier. [[tpw 62–63]] [[tpw 45]]
 - **Ostsee:** Ohne Gezeiten gibt es keine ausgedehnten Wattflächen. In flachen Buchten kann aber kräftiger Wind das Wasser zurückdrängen und den Boden zeitweise trockenlegen: ein **Windwatt**, das von denselben oder ähnlichen Arten besiedelt wird wie das Nordseewatt. [[tpw 43]]
@@ -144,7 +144,7 @@ Das offene Meer gliedert sich in das **Freiwasser** (Pelagial) und den **Meeresb
 [[tpw 44–45]]
 
 ### Strandfunde und Spuren
-Im Spülsaum lässt sich ein Spaziergang schnell zur Forschungsreise machen. Das Buch nennt diese Funde und Spuren; die Ergänzungen stehen in den Artporträts. [[tpw 53]]
+Im Spülsaum lässt sich ein Spaziergang schnell zur Forschungsreise machen. Diese Funde und Spuren sind häufig; mehr steht in den Steckbriefen. [[tpw 53]]
 
 | Fund | Was es ist |
 |---|---|
@@ -170,7 +170,7 @@ Im Spülsaum lässt sich ein Spaziergang schnell zur Forschungsreise machen. Das
 > Vorsicht: Auch angeschwemmte **Gelbe Haarquallen** („Feuerquallen“) nesseln noch mehrere Stunden lang und können zu schweren Verbrennungen führen – tote Quallen nie anfassen. [[tpw 156–157]]
 
 ### Pflanzen an der Küste
-Pflanzen auf Düne, Salzwiese und im Watt müssen viel Salz, Überflutung und Übersandung aushalten: **Strandhafer** hält mit seinen Wurzeln die Dünen fest, **Queller** wächst im salzigen Watt, **Seegras** und **Blasentang** leben unter Wasser, **Sanddorn** wächst auf Dünen. [[gwf 36–37]] Das Buch bestätigt dies: Strandhafer festigt Sand und hält Flugsand zurück, der [[art Europäischer Queller|Queller]] ist Pionier der Verlandungszone des Watts, [[art Echtes Seegras|Seegras]] bildet Unterwasserwiesen und dient Meeresfischen als Laichplatz und Kinderstube, [[art Blasentang|Blasentang]] wächst in der mittleren Gezeitenzone auf Steinen und Molen. [[tpw 40]] [[tpw 44]] [[tpw 250–251]] [[tpw 260–261]] [[tpw 264–265]] [[tpw 300–301]]
+Pflanzen auf Düne, Salzwiese und im Watt müssen viel Salz, Überflutung und Übersandung aushalten: **Strandhafer** hält mit seinen Wurzeln die Dünen fest, **Queller** wächst im salzigen Watt, **Seegras** und **Blasentang** leben unter Wasser, **Sanddorn** wächst auf Dünen. [[gwf 36–37]] Strandhafer festigt Sand und hält Flugsand zurück, der [[art Europäischer Queller|Queller]] ist Pionier der Verlandungszone des Watts, [[art Echtes Seegras|Seegras]] bildet Unterwasserwiesen und dient Meeresfischen als Laichplatz und Kinderstube, [[art Blasentang|Blasentang]] wächst in der mittleren Gezeitenzone auf Steinen und Molen. [[tpw 40]] [[tpw 44]] [[tpw 250–251]] [[tpw 260–261]] [[tpw 264–265]] [[tpw 300–301]]
 
 ### Küstenschutz
 Das Meer trägt Sand und Boden ab; Klimakrise und steigender Meeresspiegel verstärken das. Natürlichen Schutz bieten Dünen mit Strandhafer und Inseln als Wellenbrecher. Menschen bauen **Deiche**, **Buhnen** (Wellenbrecher), **Lahnungen** (Landgewinnung) sowie **Siele und Schöpfwerke**, die das Hinterland entwässern, und spülen Sand auf. Ohne solche Maßnahmen gäbe es Sylt in seiner heutigen Form nicht mehr. [[gwf 37–39]] Auch Strandhafer und Strandroggen werden zur Festlegung der Dünen angepflanzt. [[tpw 41]]
@@ -188,7 +188,7 @@ Gefangen wird vor allem mit **Schleppnetzen** (ohne Bodenberührung, für Schwar
 - **Klimawandel:** Die Meere werden wärmer und saurer, und der Meeresspiegel steigt, weil Gletscher abschmelzen und sich erwärmtes Wasser ausdehnt. Weltweit stieg er im 20. Jahrhundert um etwa 15 cm; bis 2100 sind je nach Ausstoß von Treibhausgasen 30 bis 110 cm möglich. In Cuxhaven beträgt der Anstieg der letzten hundert Jahre 21 cm, in Warnemünde 15 cm. [[ubameer 1]]
 
 ### Verhalten am Strand
-Robbenbabys liegen oft allein am Strand, weil die Mutter jagt – das ist normal. Mindestens 100 Meter Abstand halten und nie den Weg zum Wasser versperren. Ohrenquallen sind harmlos, die gelbe Haarqualle („Feuerqualle“) kann die Haut schmerzhaft reizen. [[gwf 35]] [[gwf 41]] Das Buch bestätigt: Die Nesselkapseln der Haarqualle durchdringen die Haut leicht, die der Ohrenqualle nicht. [[tpw 156–157]] Dünen nicht betreten, in Schutzgebieten auf den markierten Wegen bleiben, nichts pflücken, Tiere nicht stören. [[tpw 41]] [[tpw 46]]
+Robbenbabys liegen oft allein am Strand, weil die Mutter jagt – das ist normal. Mindestens 100 Meter Abstand halten und nie den Weg zum Wasser versperren. Ohrenquallen sind harmlos, die gelbe Haarqualle („Feuerqualle“) kann die Haut schmerzhaft reizen. [[gwf 35]] [[gwf 41]] Die Nesselkapseln der Haarqualle durchdringen die Haut leicht, die der Ohrenqualle nicht. [[tpw 156–157]] Dünen nicht betreten, in Schutzgebieten auf den markierten Wegen bleiben, nichts pflücken, Tiere nicht stören. [[tpw 41]] [[tpw 46]]
 
 > Fisch liefert wertvolle Nährstoffe: Der Hering etwa enthält viel Jod und gesunde Omega-3-Fettsäuren. [[gwf 11]]
 

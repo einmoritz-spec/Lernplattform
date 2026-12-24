@@ -132,6 +132,18 @@ Ein Ablauf für Gedichte in Anlehnung an das Heidelberger Modell, mit Karten in 
 ## Bilder
 ![Literarisches Gespräch](deutsch/literarisches-gespraech.svg)
 
+## Unterrichtsideen
+- **„Karawane“ von Hugo Ball** (Kl. 4) Die Kinder begründen zuerst schriftlich, warum ihnen das Lautgedicht nicht gefällt. Dann führen sie ein literarisches Gespräch darüber und beurteilen das Gedicht noch einmal. [[ohlsen17 25–29]]
+- **Schreibgespräch** (Kl. 3–4) Jede Gruppe steht um einen großen Papierbogen und schreibt ohne zu sprechen Eindrücke und Fragen zum Text auf. Die Kinder reagieren dabei auch auf die Einträge der anderen. [[spin10 204]]
+- **Mein Satz** (Kl. 1–4) Zu Beginn äußert sich jedes Kind zu einem Satz aus dem Text, der ihm besonders wichtig oder rätselhaft erscheint. [[spin10 204]]
+
+## Differenzierung
+- **Hilfen:** Die Gedanken der ersten Runde stehen auf Karten in der Mitte des Kreises und dienen als Einstieg in das Gespräch. [[ohlsen17 28]]
+- **Fördern:** Zuhören und Aufeinandereingehen vorher üben, zum Beispiel mit Bilddiktaten oder Stummem Malen. Ist das Gespräch in der ganzen Klasse noch zu schwer, zuerst in Kleingruppen üben. [[ohlsen17 28]]
+- **Textauswahl:** Mit mehrdeutigen, aber nicht sehr komplexen Texten beginnen, vor allem mit Kurzgeschichten mit offenem Ende. [[ohlsen17 28]]
+- **Zurückhaltende Kinder:** Die Lehrkraft bindet sie durch ihre Moderation ein. [[spin10 203]]
+- **Fordern:** Gruppen, die literarische Gespräche schon kennen, führen sie für sich allein. [[spin10 203]]
+
 ## Wortschatz
 ### Modell und Haltung
 - das literarische Gespräch: gemeinsame, offene Suche nach Sinnmöglichkeiten eines Textes; Ziel ist keine geschlossene Interpretation [[steinb10 9]]

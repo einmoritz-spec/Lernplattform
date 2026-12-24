@@ -23,3 +23,10 @@
 .rf-chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
 .rf-chips a{font-size:13px;font-weight:700;color:var(--tinte);text-decoration:none;background:var(--flaeche);border-radius:8px;padding:5px 10px}
 .rf-chips a:hover{background:color-mix(in srgb,var(--akzent,#3a6ea5) 14%,var(--flaeche))}
+.rf-such{display:flex;align-items:center;gap:9px;max-width:400px;height:42px;box-sizing:border-box;margin-bottom:22px;padding:0 13px;border-radius:12px;background:var(--karte);box-shadow:var(--schatten)}
+.rf-such svg{flex:none;width:18px;height:18px;fill:none;stroke:var(--hell);stroke-width:2;stroke-linecap:round}
+.rf-such input{flex:1;min-width:0;border:0;outline:0;padding:0;background:none;font:600 16px Nunito,system-ui,sans-serif;color:var(--tinte)}
+.rf-such:focus-within{box-shadow:0 0 0 2px var(--akzent,#3a6ea5)}
+.rf-leer{color:var(--grau);font-weight:600}
+.rf-seite [hidden]{display:none}
+@media (max-width:700px){.rf-such{max-width:none}}

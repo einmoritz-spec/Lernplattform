@@ -20,7 +20,7 @@ schlagworte: Urban Gardening, Pflanzgefäße, Hochbeet, Kistengarten, Kübelpfla
 - Immer muss das **Gießen** bedacht werden.
 
 ### Pflanzgefäße von XS bis XL [[lkb 70]]
-Die Einteilung nach Größe stammt von Tamara Humpfer. Tab. 11 im Buch zeigt Beispiele und passende Bepflanzungen:
+Die Einteilung nach Größe stammt von Tamara Humpfer. Beispiele und passende Bepflanzungen:
 | Größe | Inhalt (Liter) | Beispiele | Bepflanzungsalternativen |
 |---|---|---|---|
 | XS | unter 3 | Milchtüte, Dose, Getränkekarton, (Gummi-)Stiefel, Pflanztopf | 2 Radieschen, 1 Kohlrabi, 1 Basilikum, 1 Tagetes, 1 Buschbohne |

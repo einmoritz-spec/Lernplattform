@@ -355,8 +355,8 @@ Symptome: u. a. Herzrhythmusstörungen, Übelkeit, Sehstörungen, Halluzinatione
 
 ## Typische Fehler
 - Alle grünen Blätter mit gutem Duft seien essbar: Pflanzen nur essen, wenn man sie sicher kennt. [[bfrgp 1]]
-- Unkraut sei nutzlos. Das Buch sieht in Wildpflanzen Bioindikatoren und Nahrung für Insekten. [[lkb 118–119]]
-- Giftpflanzen müsse man aus dem Garten entfernen. Das Buch hält das für wenig sinnvoll. [[lkb 115]]
+- Unkraut sei nutzlos. Wildpflanzen sind aber Bioindikatoren und Nahrung für Insekten. [[lkb 118–119]]
+- Giftpflanzen müsse man aus dem Garten entfernen. Das ist wenig sinnvoll. [[lkb 115]]
 - Pfefferminze sei eine ursprünglich wild vorkommende Art. [[mat 4.9]]
 
 ## Bilder

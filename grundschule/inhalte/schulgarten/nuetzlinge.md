@@ -352,7 +352,7 @@ Wissenswert: Auch die Larven der Florfliege haben Blattläuse zum Fressen gern. 
 
 ## Typische Fehler
 - Gift sei die einzige Hilfe gegen Blattläuse: Im naturnahen Garten werden Nützlinge gefördert, z. B. mit Florfliegenkästen; die Larven der Florfliegen sind wichtige Blattlausvertilger. [[lkb 67]]
-- Es gebe „gute“ und „böse“ Tiere. Das Buch nennt diese Einteilung einseitig. [[lkb 121]]
+- Es gebe „gute“ und „böse“ Tiere. Diese Einteilung ist einseitig. [[lkb 121]]
 - Ein Marienkäfer mit wenigen Punkten sei jünger als einer mit vielen. [[lkb 125]]
 
 ## Bilder

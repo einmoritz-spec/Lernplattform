@@ -83,7 +83,7 @@ Wie tief einzelne Samen gesät werden müssen, können Schüler mit kleinen Expe
 Um die Vorteile des Pikierens für das Pflanzenwachstum zu verdeutlichen, können die Schüler kleine Experimente durchführen. [[mat 5.3]]
 
 ## Unterrichtsideen
-### Aus dem Buch [[lkb 32, 35]]
+### Aus dem Handbuch „Schulgärten anlegen, pflegen, nutzen“ [[lkb 32, 35]]
 - **Vorkultur im Klassenzimmer:** Für Kinder ist es besonders spannend, wenn im Klassenzimmer eine Vorkultur angelegt wird, da sie dort die Keim- und Wachstumsvorgänge direkt beobachten und dokumentieren können. Jeder Topf erhält ein eigenes Schild mit dem Namen der Pflanze, dem Aussaatdatum und dem eigenen Namen – Kindern ist es sehr wichtig zu wissen, welches ihre Pflanzen sind. [[lkb 33]]
 - **Wochenendbewässerung mit Dochten:** Ein Streifen Fensterputzlappen wird vor der Aussaat durch zwei Löcher im Topfboden gezogen und hängt in ein Vorratsgefäß mit Wasser. [[lkb 34]]
 - **Keimungskarussell** bauen. [[mat 1.10]]

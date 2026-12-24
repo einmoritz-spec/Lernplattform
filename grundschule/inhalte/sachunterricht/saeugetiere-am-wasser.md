@@ -10,7 +10,7 @@ schlagworte: Biber, Biberburg, Damm, Kelle, Fischotter, Bisam, Bisamratte, Nutri
 feld: wasser
 ---
 ## Sachinfo
-Das Buch stellt **12 Säugetiere** vor, die am oder im Wasser leben: neun an Binnengewässern (Biber, Bisam, Nutria, Wanderratte, Schermaus, Wasserspitzmaus, Wasserfledermaus, Fischotter, Iltis) und drei im Meer (Seehund, Kegelrobbe, Schweinswal). Fast alle schwimmen und tauchen gut; die Wasserfledermaus jagt dagegen fliegend dicht über dem Wasser. [[tpw 56–63]]
+Am oder im Wasser leben zum Beispiel diese **12 Säugetiere**: neun an Binnengewässern (Biber, Bisam, Nutria, Wanderratte, Schermaus, Wasserspitzmaus, Wasserfledermaus, Fischotter, Iltis) und drei im Meer (Seehund, Kegelrobbe, Schweinswal). Fast alle schwimmen und tauchen gut; die Wasserfledermaus jagt dagegen fliegend dicht über dem Wasser. [[tpw 56–63]]
 
 ### Was sind Säugetiere?
 **Säugetiere** sind eine Klasse der Wirbeltiere. Die Mutter ernährt ihre Jungen mit Milch aus ihren **Milchdrüsen** (Säugen). Nur Säugetiere haben ein **Haarkleid**, das vor Wärmeverlust schützt; bei den Walen ist es zurückgebildet. Säugetiere sind **gleichwarm**, halten also eine gleichbleibende Körpertemperatur, was viel Energie kostet. Sie atmen mit Lungen, unterstützt vom **Zwerchfell**, und Lungen- und Körperkreislauf sind vollständig getrennt. [[spsaeu 1]] „Säugetiere am Wasser“ ist dagegen keine Verwandtschaftsgruppe: Die Tiere dieser Seite gehören ganz verschiedenen Säugetiergruppen an, von den Nagetieren über Marder und Fledermäuse bis zu Robben und Walen. [[tpw 56–63]]
@@ -45,7 +45,7 @@ Alle drei sind Nagetiere (der Bisam ist eine Wühlmaus), haben Schwimmhäute an 
 |---|---|---|---|
 | Größe | 80–100 cm lang | 30–40 cm lang, dazu der Schwanz | 45–65 cm lang, dazu der Schwanz |
 | Schwanz | breit und flach („Kelle“) | 20–28 cm, seitlich zusammengedrückt | 30–45 cm, drehrund |
-| Herkunft | im Buch keine Angabe; heimisch, im 19. Jh. fast ausgerottet, seit Ende der 1980er-Jahre z. B. in Baden-Württemberg zurückgekehrt [[rpbwbib 1]] | Nordamerika; 1905 erstmals bei Prag ausgesetzt, heute in ganz Mitteleuropa | Südamerika, bei uns eingebürgert |
+| Herkunft | heimisch, im 19. Jh. fast ausgerottet, seit Ende der 1980er-Jahre z. B. in Baden-Württemberg zurückgekehrt [[rpbwbib 1]] | Nordamerika; 1905 erstmals bei Prag ausgesetzt, heute in ganz Mitteleuropa | Südamerika, bei uns eingebürgert |
 | Beim Schwimmen sichtbar | nur der Kopf | der ganze Rücken | Kopf, Rücken und Schwanz |
 | Aktiv | Dämmerung und Nacht | vorwiegend Dämmerung und Nacht | am Tag |
 | Wohnung | Burg und Bau, Eingang unter Wasser | Röhren in Steilufern mit Wohnkessel, an Flachufern kuppelförmige Wohnburgen; Eingänge unter Wasser | Uferhöhlen mit Wohnkessel oder Schilfnester im Flachwasser; Eingänge immer über der Wasserlinie |
@@ -103,11 +103,11 @@ Die Anpassungen betreffen vor allem Wärmeschutz, Tauchen, Sinne und Fortbewegun
 - **Tauchen:** Robben speichern Sauerstoff im Muskel an das Eiweiß **Myoglobin** und versorgen beim Tauchen nur Gehirn, Herz und arbeitende Muskeln gut mit Blut, um Sauerstoff zu sparen. [[nprobben 3–4]]
 - **Sinne:** Robben spüren mit ihren Barthaaren Druck- und Strömungsänderungen und so auch die Bewegungen von Fischen. [[nprobben 3–6]]
 
-Das Buch nennt bei den Tieren: Schwimmhäute an den Hinterfüßen (Biber, Bisam, Nutria), Schwimmhäute zwischen den Zehen (Fischotter), Schwimmborsten (Wasserspitzmaus), zu Flossen umgeformte Gliedmaßen (Seehund), stromlinienförmiger Körper (Schweinswal), Schwanz als Kelle (Biber). [[tpw 56–63]]
+Angepasst sind die Tiere so: Schwimmhäute an den Hinterfüßen (Biber, Bisam, Nutria), Schwimmhäute zwischen den Zehen (Fischotter), Schwimmborsten (Wasserspitzmaus), zu Flossen umgeformte Gliedmaßen (Seehund), stromlinienförmiger Körper (Schweinswal), Schwanz als Kelle (Biber). [[tpw 56–63]]
 
 ### Hinweis: Widersprüche und Druckfehler
 - **Fischotter:** tpw nennt „vom Aussterben bedroht“, die Gewässerfibel „stark gefährdet“; beide Angaben sind älter als die Rote Liste von 2020, die ihn als „gefährdet“ führt. Im Unterricht „selten und gefährdet“ sagen. [[tpw 60–61]] [[gwf 60–61]] [[bfnlutra 1]]
-- Maßangaben der Nagetiere beziehen sich im Buch auf die Körperlänge; der Schwanz ist beim Bisam und bei der Nutria extra angegeben, beim Biber nicht. [[tpw 56–57]]
+- Maßangaben der Nagetiere beziehen sich hier auf die Körperlänge; der Schwanz ist beim Bisam und bei der Nutria extra angegeben, beim Biber nicht. [[tpw 56–57]]
 
 ## Steckbriefe
 :::artenbrowser tpw gruppe=Säugetiere

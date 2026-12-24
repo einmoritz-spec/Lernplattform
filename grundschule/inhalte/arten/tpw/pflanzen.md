@@ -100,7 +100,7 @@ Blüte: rosa bis violettrot, in dichten Trauben aus kleinen Glöckchen (etwa 4 m
 Wächst: auf nährstoffarmen, sauren, eher trockenen Böden in Hochmooren und Heiden; oft in Küstennähe
 Wusstest du: Die Besenheide heißt auch Heidekraut. Für Insekten ist sie eine wichtige Nahrungsquelle.
 Erkennen: wächst sehr langsam · lichtliebend
-Mehr: Die Blüten haben 4 Zipfel. Die Pflanze liebt Licht und wächst nur langsam; als Insektenweide ist sie wertvoll. Das Buch nennt als Blütezeit Mai bis Juli; die natürliche Blütezeit der Besenheide liegt aber zwischen August und Oktober. [[dojbbv 206]]
+Mehr: Die Blüten haben 4 Zipfel. Die Pflanze liebt Licht und wächst nur langsam; als Insektenweide ist sie wertvoll. Die natürliche Blütezeit der Besenheide liegt zwischen August und Oktober. [[dojbbv 206]]
 :::
 
 :::steckbrief Schwarze Krähenbeere [[tpw 246–247]]
@@ -163,7 +163,7 @@ Blüte: winzige Blüten von März bis Mai, noch vor den Blättern; es gibt männ
 Wächst: in Dünen und Heiden an Nord- und Ostsee
 Wusstest du: Die orangeroten Früchte reifen im September und sind voller Vitamine. Man macht Marmelade und Saft daraus.
 Erkennen: Pionierpflanze der Dünen · Zierstrauch in Parks
-Mehr: Der Sanddorn besiedelt als Pionier Dünen und Heiden; das Buch nennt ihn auch aus den Schotterauen der Alpen und als Zierstrauch in Parks. Die Früchte sind Steinfrüchte.
+Mehr: Der Sanddorn besiedelt als Pionier Dünen und Heiden; er wächst auch in den Schotterauen der Alpen und als Zierstrauch in Parks. Die Früchte sind Steinfrüchte.
 :::
 
 :::steckbrief Breitblättriger Rohrkolben [[tpw 248–249]]

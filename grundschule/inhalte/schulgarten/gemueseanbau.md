@@ -303,7 +303,7 @@ Ernte: Juli bis September
 
 ## Versuche
 ### Wie tief kommt das Wasser? [[lkb 46]]
-Auf 1 m² trockenen Boden 5 Liter Wasser gleichmäßig gießen und versickern lassen. Dann ein Stück Erde abstechen und messen, wie tief der Boden feucht ist (laut Buch nur ca. 2 cm). Mit 10–12 Litern wiederholen und vergleichen.
+Auf 1 m² trockenen Boden 5 Liter Wasser gleichmäßig gießen und versickern lassen. Dann ein Stück Erde abstechen und messen, wie tief der Boden feucht ist (nur ca. 2 cm). Mit 10–12 Litern wiederholen und vergleichen.
 
 ### Gehackt oder nicht?
 „Einmal Hacken ist so wichtig wie dreimal Gießen!“ Wird ein lehmiger Boden nicht gelockert, können Verkrustungen mit tiefen Spalten entstehen, aus denen besonders viel Wasser verdunstet. [[lkb 45]] Zwei gleich große Beetstücke gleich gießen, eines hacken, eines nicht. Nach zwei Tagen mit dem Finger prüfen, wo die Erde feuchter ist.

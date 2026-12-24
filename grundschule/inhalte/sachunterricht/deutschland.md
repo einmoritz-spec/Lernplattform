@@ -127,7 +127,7 @@ Mehr zum eigenen Bundesland: [Thüringen](#/thema/sachunterricht/bundesland-th),
 ## Unterrichtsideen
 - **Deutschlandplakat:** Auf dem Plakat das eigene Bundesland, die Landeshauptstadt und die Flüsse in der Nähe suchen; Bilder und Personen den Ländern zuordnen (Wo steht der Kölner Dom?). [[mat hdk:1]]
 - **Herzlich willkommen:** Die Rückseite begrüßt in mehreren Sprachen (u. a. Deutsch, Englisch, Arabisch, Ukrainisch, Russisch); Kinder tragen Namen, Ort und Bundesland ein – gut für neue Kinder in der Klasse. [[mat hdk:2]]
-- **Zeichnen, vergleichen, überarbeiten:** Die Kinder zeichnen zuerst ihre Vorstellung, vergleichen die Bilder, leiten Fragen ab, untersuchen die Sache und überarbeiten am Ende die Zeichnung, sodass der Lernfortschritt sichtbar wird (im Buch am Beispiel Boden). [[schubert18 152]]
+- **Zeichnen, vergleichen, überarbeiten:** Die Kinder zeichnen zuerst ihre Vorstellung, vergleichen die Bilder, leiten Fragen ab, untersuchen die Sache und überarbeiten am Ende die Zeichnung, sodass der Lernfortschritt sichtbar wird (in der Quelle am Beispiel Boden). [[schubert18 152]]
 
 ## Differenzierung
 - **Hilfen:** beschriftete Umrisskarte, Bildkarten zu den Landschaften, Wortkarten zu Flüssen und Städten.

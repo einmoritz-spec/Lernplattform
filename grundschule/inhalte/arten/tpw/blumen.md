@@ -147,7 +147,7 @@ Blüte: blüht nur selten (Mai bis September)
 Wächst: in nährstoffreichen, stehenden und langsam fließenden Gewässern
 Wusstest du: Enten und Gänse fressen sie gern, darum heißt sie auch „Entengrütze“. Die Wurzellose Zwerglinse ist sogar die kleinste Blütenpflanze der Welt.
 Erkennen: 1 Wurzel pro Sprossglied · „Entengrütze“
-Mehr: Die Wurzellose Zwerglinse (Wolffia arrhiza) wird im Buch als kleinste Blütenpflanze der Welt genannt. Die Wurzel wird im Buch mit „bis zu 10 cm“ angegeben (Wert zweifelhaft).
+Mehr: Die Wurzellose Zwerglinse (Wolffia arrhiza) gilt als kleinste Blütenpflanze der Welt.
 :::
 
 :::steckbrief Ästiger Igelkolben [[tpw 258–259]]
@@ -255,7 +255,7 @@ Blüte: Blütenstand 5–20 cm lang, ragt als Ähre aus dem Wasser; Blüten klei
 Wächst: in stehenden und langsam fließenden Gewässern
 Wusstest du: Im Herbst bildet die Pflanze Winterknospen. Das ähnliche Ährige Tausendblatt hat Blattquirle mit vier Blättern und rötliche Stängel.
 Erkennen: Blattquirle 5–6-zählig · bildet Winterknospen
-Mehr: Im Buch steht bei den Kurzmerkmalen „5–6-zählig“, im Text „meist 5-zählig“.
+Mehr: Die Blüten sind meist 5-zählig, manchmal 6-zählig.
 :::
 
 :::steckbrief Kalmus [[tpw 262–263]]

@@ -11,9 +11,9 @@ schlagworte: Schulgarten, Arbeitsgarten, Ertragsgarten, Liefergarten, Lehrgarten
 ---
 ## Sachinfo
 ### Was ist ein Schulgarten?
-Im Buch bedeutet „Schulgarten“ auch das **naturnah gestaltete Schulgelände**, das vor allem Schüler absichtsvoll mitgestalten und nutzen. Im engeren Sinn ist es ein abgegrenzter Bereich, in dem Schüler **gärtnern**, also Nutz- oder Zierpflanzen anbauen (Arbeitsgarten, Ertragsgarten). In der Praxis gibt es meist **Mischformen**, die je nach Lage, Klima und Zielen sehr individuell gestaltet sind; kein Schulgarten gleicht dem anderen. Viele Schulgartentypen sind „Kinder“ ihrer Zeit. [[lkb 11]]
+„Schulgarten“ bedeutet im weiten Sinn auch das **naturnah gestaltete Schulgelände**, das vor allem Schüler absichtsvoll mitgestalten und nutzen. Im engeren Sinn ist es ein abgegrenzter Bereich, in dem Schüler **gärtnern**, also Nutz- oder Zierpflanzen anbauen (Arbeitsgarten, Ertragsgarten). In der Praxis gibt es meist **Mischformen**, die je nach Lage, Klima und Zielen sehr individuell gestaltet sind; kein Schulgarten gleicht dem anderen. Viele Schulgartentypen sind „Kinder“ ihrer Zeit. [[lkb 11]]
 - Meist liegt der Schulgarten **auf dem Schulgelände**. Vielerorts reicht der Platz dort gerade für den Pausenhof. Deshalb gibt es an einigen städtischen Schulen **Zentralschulgärten** (zum Beispiel in Berlin) oder Gelände von Kleingartenvereinen, Gemeinden oder Privatpersonen. [[lkb 11]]
-- Nur selten scheitert ein Schulgarten allein an fehlenden Flächen. Das Buch fasst es so: **Wo ein Wille ist, ist auch ein Schulgarten.** [[lkb 11]]
+- Nur selten scheitert ein Schulgarten allein an fehlenden Flächen. Es gilt: **Wo ein Wille ist, ist auch ein Schulgarten.** [[lkb 11]]
 - Ein Beispiel aus Kanada: An der Mel Johnson School in Wabowden bestand der Schulgarten aus einem **Gewächshaus** auf dem Schulgelände, **Beeten in den Hinterhöfen** der Kinder und dem **Auto der Lehrerin** zum Besuchen der Gärten und Transport der Jungpflanzen. Das Projekt begann 2006, wurde von der Nachhaltigkeits-Kommission der Vereinten Nationen ausgezeichnet; die Kinder zogen Gemüse und Salat für die eigene Ernährung und entwickelten Verantwortung für ihre Pflanzen, ihre Umgebung und sich selbst. [[lkb 11]]
 
 ### Drei Bereiche: Tu was! – Pflege! – Tu nichts! [[lkb 12]]
@@ -54,7 +54,7 @@ Idealerweise werden Gartenprodukte wie Kräuter, Kartoffeln, Salat oder Obst dir
 Zu Beginn der **1980er Jahre** erlebten Schulgärten in der Bundesrepublik mit der „**Dritten Schulgartenbewegung**“ einen Aufschwung. Die Bedrohung der Umwelt und der Verlust natürlicher Lebensräume motivierten dazu, „etwas zu tun“. Typisch wurden **Schulteiche, Kräuterspiralen, Insektenhotels, Wildwiesen, Hecken, begrünte Wände, Gartenarchen und Totholzstapel**. Im deutschsprachigen Raum heißen sie meist **Schulbiotope**. Vor dem Anlegen stimmt man sich mit dem Grünflächenamt oder Gartenbauamt ab. Teilbereiche kann man auch **sich selbst überlassen** und die Veränderung über die Zeit dokumentieren (**Sukzessionsversuche**). [[lkb 17–18]]
 
 ### Der Lerngarten in Karlsruhe [[lkb 12–13]]
-Der Ökologische Lerngarten der Pädagogischen Hochschule Karlsruhe ist ein **Modell für einen Schulgarten**; vieles, was das Buch beschreibt, findet sich dort:
+Der Ökologische Lerngarten der Pädagogischen Hochschule Karlsruhe ist ein **Modell für einen Schulgarten**; dort findet sich zum Beispiel:
 - **Gebäude:** grünes Klassenzimmer, Wirtschaftsgebäude mit Toilette, kleiner Küche, Garten-Bibliothek und Materialsammlung; Backhaus mit Holzbackofen; Geräteschuppen für Hand- und Großgeräte (Schubkarren, Häcksler, Mäher); Gewächshaus als Kalthaus für Kübelpflanzen, für die Anzucht und für wärmeliebende Kulturen wie Melonen.
 - **Anbau:** Beete mit einjährigen Kulturen (Gemüse, Salat, Kräuter, Sommerblumen), Kompostmieten mit Sieb und Erdedämpfer, „Urban Gardening“ mit Hochbeeten, Pflanzkübeln, Kartoffel im Eimer, Trockenbiotop, Kräuterspirale und Kletterpflanzen, Rabatten mit Beerensträuchern, Rosen, Stauden und Sommerblumen, Obstspindeln (Äpfel auf schwach wachsenden Unterlagen), Streuobst- und Blumenwiese, „Baumschule“ und Erdbeerbeet zum Vermehren und Veredeln.
 - **Natur:** Teich mit Bachlauf, Hügel und Landschaftshecke, extensiv gepflegte Biotopbereiche mit Färbepflanzen, Stauden und Wildobst, Totholz als Lebensraum für Kleinsäuger, Reptilien, Amphibien und Gliedertiere, Laubwald mit Frühblühern, Wildbienen (Infowand und Nisthilfen), Honigbienen (9 Völker am Waldrand, Fluglöcher vom Weg abgewandt), Nisthilfen für Vögel.
@@ -98,7 +98,7 @@ Gärten sind zugleich **Kulturleistungen**: Am Bauerngarten, am Ziergarten oder 
 
 ## Wortschatz
 ### Arten von Schulgärten
-- der Schulgarten: im Buch auch das naturnah gestaltete Schulgelände, das vor allem Schüler absichtsvoll mitgestalten und nutzen; im engeren Sinn ein abgegrenzter Bereich, in dem Schüler gärtnern [[lkb 11]]
+- der Schulgarten: im weiten Sinn auch das naturnah gestaltete Schulgelände, das vor allem Schüler absichtsvoll mitgestalten und nutzen; im engeren Sinn ein abgegrenzter Bereich, in dem Schüler gärtnern [[lkb 11]]
 - der Arbeitsgarten: Schüler bearbeiten Beete und kultivieren Nutz- oder Zierpflanzen; der Fokus liegt auf Wissen, Fähigkeiten, Fertigkeiten, Einstellungen und Werten rund ums Gärtnern [[lkb 15]]
 - der Ertragsgarten: Gartenprodukte werden direkt in der Schulküche verarbeitet oder in der Schulmensa serviert [[lkb 16–17]]
 - der Lehrgarten: Pflanzen und viele Tiere können in ihrer Originalität und Unversehrtheit mit allen Sinnen erfahren werden; zeigt z. B. Giftpflanzen, Arzneipflanzen und nachwachsende Rohstoffe [[lkb 15]]

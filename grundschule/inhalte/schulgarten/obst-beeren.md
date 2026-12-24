@@ -31,7 +31,7 @@ Bei der Anlage fragt man zuerst: Wann kann ich mit einem nennenswerten Ertrag re
 - **Spindelbüsche** sind bis 3 m hohe Obstbäume auf **schwach wachsenden Unterlagen**, die in ihrer Form an eine Spindel erinnern. Erste Erträge kommen 2 bis 3 Jahre nach der Pflanzung. Im Erwerbsobstbau und im kleinen Hausgarten spielen sie die wichtigste Rolle. [[lkb 98]]
 - **Hochstämme** stehen auf **stark wachsenden Unterlagen**. Die erste, bescheidene Ernte kommt frühestens nach 10 Jahren, bis dahin gibt es höchstens einen Apfel zum Kosten. Sie werden bevorzugt auf einer Obstwiese gepflanzt. [[lkb 97–98]] Der NABU gibt an, dass die Ertragsphase in der Regel ab dem 7. bis 12. Standjahr beginnt. [[nbobsts 1]]
 - Im Erwerbsobstbau haben sich trotz des höheren Pflegeaufwands kleinwüchsige Bäume durchgesetzt; weil Sorten „Moden“ unterliegen, ist ihre kurze Lebensdauer eher ein Vorteil. [[lkb 98]]
-- Für die ersten Schritte im Schulgarten („Fangen Sie klein und überschaubar an“) empfiehlt das Buch ein **Bäumchen auf schwach wachsender Unterlage**: Es blüht eventuell schon ein Jahr nach der Pflanzung und ist für Beobachtungen leicht zugänglich. Für kleinere Kirschbäume (Pflanzabstand ab 4 m) wird die Unterlage GiSelA 5 empfohlen, Ertrag nach etwa 5 Jahren. [[lkb 98]]
+- Für die ersten Schritte im Schulgarten („Fangen Sie klein und überschaubar an“) eignet sich ein **Bäumchen auf schwach wachsender Unterlage**: Es blüht eventuell schon ein Jahr nach der Pflanzung und ist für Beobachtungen leicht zugänglich. Für kleinere Kirschbäume (Pflanzabstand ab 4 m) wird die Unterlage GiSelA 5 empfohlen, Ertrag nach etwa 5 Jahren. [[lkb 98]]
 
 | | Schwach wachsende Unterlage (z. B. M9) | Stark wachsende Unterlage (z. B. A2 oder Sämling) |
 |---|---|---|
@@ -138,7 +138,7 @@ Die Beeren reifen etwa zum Johannistag (24. Juni) – das gilt für frühe Sorte
 - **Schwarze Johannisbeeren** tragen am einjährigen Holz. Abgetragene Ruten werden dicht am Boden abgeschnitten, an jeder Pflanze bleiben höchstens acht Hauptäste mit diesjährigem Zuwachs. Für den Frischverzehr eine süß schmeckende Sorte wählen.
 - **Rote, rosa und weiße Johannisbeeren** und **Stachelbeeren** tragen die besten Früchte an zwei- und dreijährigen Trieben. Vierjährige (dunkle) Triebe werden nach der Ernte herausgeschnitten, zwei bis drei kräftige Jungtriebe dürfen nachwachsen, alle anderen Jungtriebe werden bodennah abgeschnitten.
 - **Jostabeeren** sind eine stark wachsende Kreuzung aus Schwarzer Johannisbeere und Stachelbeere, bis zwei Meter hoch. Sie werden bei Bedarf ausgelichtet, bevorzugt wird das mehr als sechs Jahre alte, dunkle Holz entfernt.
-- Viele Sorten gibt es auch als Stämmchen, auf Goldjohannisbeere veredelt; das Buch hält aber **Sträucher** für schulgartengeeigneter: preiswerter, robuster, ohne Anbinden. Vermehrung meist durch Steckhölzer oder Absenker.
+- Viele Sorten gibt es auch als Stämmchen, auf Goldjohannisbeere veredelt; **Sträucher** eignen sich für den Schulgarten aber besser: Sie sind preiswerter, robuster, ohne Anbinden. Vermehrung meist durch Steckhölzer oder Absenker.
 - Empfohlene Sorten: Johannisbeeren „Jonkheer van Tets“ (rot, früh), „Junifer“ (rot, spät), „Rosalinn“ (rosa, mittelfrüh) und „Weiße Versailler“ (weiß, mittelfrüh). Bei Stachelbeeren sind mehltauunempfindliche Sorten wie „Invicta“ (gelb, mittelfrüh), „Hinnonmäki“ oder „Redeva“ (rot, mittelfrüh) eine gute Wahl.
 
 ### Beeren des Gartens

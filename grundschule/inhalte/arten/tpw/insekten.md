@@ -826,7 +826,7 @@ Lebt: auf der Oberfläche von stehenden und langsam fließenden Gewässern
 Alltag: lebt gesellig und schwimmt schnell im Kreis herum; mit den Fühlern spürt er Bewegungen auf dem Wasser und findet so Beute
 Wusstest du: Die Augen des Taumelkäfers sind zweigeteilt.
 Erkennen: kreiselt auf der Wasseroberfläche · mehrere ähnliche Arten
-Mehr: Das Buch nennt ihn im Text auch Gemeinen Taumelkäfer; es gibt mehrere ähnliche Arten.
+Mehr: Er heißt auch Gemeiner Taumelkäfer; es gibt mehrere ähnliche Arten.
 :::
 
 :::steckbrief Großer Kolbenwasserkäfer [[tpw 230–231]]
