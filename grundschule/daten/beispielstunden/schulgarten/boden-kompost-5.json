@@ -23,7 +23,7 @@
     "teile": {
      "subj": "Die Schülerinnen und Schüler",
      "bed": "beim Besuch des Regenwurms",
-     "mass": "behutsam und leise",
+     "mass": "behutsam und ruhig",
      "inhalt": "die vereinbarten Wurmregeln",
      "op": "einhalten"
     },
@@ -97,7 +97,7 @@
   "phasen": [
    {
     "phase": "Einstieg: Das gestreifte Glas",
-    "min": 7,
+    "min": 6,
     "soz": [
      "kl"
     ],
@@ -139,8 +139,8 @@
      1,
      2
     ],
-    "lehrer": "Zeigt die Regelkarten und spricht jede mit einer Bewegung vor.\nGibt jeder Gruppe einen Teller mit feuchtem Papier und einen Wurm.\nSagt: „Schaut zu, ohne zu ziehen. Wo ist vorn? Wie kriecht er?“\nGeht herum und lässt ein Kind das Ohr nah ans Papier halten, wenn der Wurm sich bewegt.\nSammelt die Würmer nach 8 Minuten wieder ein.",
-    "kinder": "Sprechen die Regeln mit Zeichen nach.\nSchauen, wie der Wurm lang und kurz wird, zeigen Vorder- und Hinterende.\nHorchen leise am Papier.\nSagen zum Beispiel: „Er streckt sich!“, „Vorn ist er spitzer.“",
+    "lehrer": "Zeigt die Regelkarten und spricht jede mit einer Bewegung vor.\nGibt jeder Gruppe einen Teller mit feuchtem Papier und einen Wurm.\nSagt: „Schaut zu, ohne zu ziehen. Wo ist vorn? Wie kriecht er?“\nGeht herum und fragt: „Welches Ende kriecht zuerst los?“\nSammelt die Würmer nach 8 Minuten wieder ein.",
+    "kinder": "Sprechen die Regeln mit Zeichen nach.\nSchauen, wie der Wurm lang und kurz wird, zeigen Vorder- und Hinterende.\nHalten den Teller ruhig und klopfen nicht auf den Tisch.\nSagen zum Beispiel: „Er streckt sich!“, „Vorn ist er spitzer.“",
     "medien": [
      {
       "typ": "karten",
@@ -194,7 +194,7 @@
    },
    {
     "phase": "Unser Wurmglas",
-    "min": 10,
+    "min": 11,
     "soz": [
      "ga"
     ],
@@ -206,8 +206,8 @@
     "tz": [
      3
     ],
-    "lehrer": "Macht vor: einen Löffel dunkle Erde, einen Löffel heller Sand, wieder Erde, oben zwei welke Blätter, etwas Wasser sprühen.\nZeigt die Bildfolge an der Tafel.\nSetzt selbst je Gruppe zwei bis drei Würmer obenauf und umwickelt jedes Glas mit dunklem Papier.\nSagt: „Der Wurm mag es dunkel und kühl.“",
-    "kinder": "Füllen reihum mit dem Löffel Schicht für Schicht.\nNennen dabei den nächsten Streifen: „Jetzt Sand.“\nSchauen zu, wie die Würmer sich in die Erde bohren.\nMalen auf dem Blatt das Glas von heute.",
+    "lehrer": "Macht vor: Löffel für Löffel dunkle Erde, bis der Streifen zwei Finger hoch ist, dann eine dünne Schicht heller Sand, wieder Erde, oben zwei welke Blätter, etwas Wasser sprühen.\nZeigt die Bildfolge an der Tafel.\nSetzt selbst je Gruppe zwei bis drei Würmer obenauf, lässt kurz zuschauen und umwickelt dann jedes Glas mit dunklem Papier.\nSagt: „Der Wurm mag es dunkel und kühl.“",
+    "kinder": "Füllen reihum mit dem Löffel Schicht für Schicht.\nNennen dabei den nächsten Streifen: „Jetzt Sand.“\nSchauen zu, wie die Würmer sich in die Erde bohren.\nWischen oder waschen die Hände und malen auf dem Blatt das Glas von heute.",
     "medien": [
      {
       "typ": "karten",
@@ -226,7 +226,7 @@
     ],
     "kommentar": "Jedes Kind füllt selbst und sieht so, was später verändert sein kann. Das gemalte Ausgangsbild ist die Erinnerung für nach einer Woche.",
     "auftrag": [
-     "10 Minuten",
+     "11 Minuten",
      "Füllt das Glas in Streifen und malt es.",
      "In der Vierergruppe, ein Glas",
      "Bildfolge, Lehrkraft",
@@ -289,8 +289,8 @@
      4,
      1
     ],
-    "lehrer": "Legt einen Blumentopf mit fester Erde und eine lockere Schale nebeneinander. Fragt: „Wo kann eine Wurzel besser wachsen?“\nFragt: „Warum ist der Wurm für unseren Garten wichtig?“\nErzählt, was mit den Würmern geschieht: „Nach einer Woche dürfen sie zurück ins Beet.“\nDaumenprobe: „Ich weiß, was der Wurm in der Erde macht.“",
-    "kinder": "Fühlen und vergleichen beide Erden.\nAntworten: „Er macht Löcher“, „Er mischt“, „Dann kommt Luft rein und die Wurzel kann rein.“\nDecken vorsichtig die Gläser wieder zu.\nZeigen mit dem Daumen.",
+    "lehrer": "Stellt einen Blumentopf mit fester Erde und eine lockere Schale nebeneinander. Fragt: „Wo kann eine Wurzel besser wachsen?“\nFragt: „Warum ist der Wurm für unseren Garten wichtig?“\nErzählt, was mit den Würmern geschieht: „Nach einer Woche dürfen sie zurück ins Beet.“\nDaumenprobe: „Ich weiß, was der Wurm in der Erde macht.“",
+    "kinder": "Einige stecken einen Finger in beide Erden und berichten, die anderen schauen zu.\nAntworten: „Er macht Löcher“, „Er mischt“, „Dann kommt Luft rein und die Wurzel kann rein.“\nDecken vorsichtig die Gläser wieder zu.\nWaschen am Ende alle gründlich die Hände.\nZeigen mit dem Daumen.",
     "medien": [
      {
       "typ": "frei",
@@ -306,7 +306,7 @@
    }
   ],
   "material": "Für 24 Kinder: 6 Gläser (etwa 1 l), 3 große Gläser für Einstieg und Vergleich (etwa 2 l), Gartenerde (dunkel, etwa 8 l), heller Sand (etwa 3 l), welke Blätter, 2 Sprühflaschen, 18 bis 24 Regenwürmer aus Garten oder Kompost\nDunkles Papier oder Tücher für alle Gläser, 6 Teller, Küchenpapier, 12 Löffel, 6 Zeitungen als Unterlage, Buntstifte, Seife und Handtücher\n1 Topf mit festgedrückter Erde, 1 Schale mit lockerer Erde",
-  "notizen": "Plan B\n– Keine Würmer da: nur das alte Glaspaar und das Turnen, das Befüllen ein andermal.\n– Im alten Glas ist wenig zu sehen: die Blätter oben vergleichen und die Gänge an der Glaswand mit dem Finger suchen.\nErwartetes Ergebnis\n– Im Glas mit Würmern sind Gänge sichtbar, Streifen etwas vermischt, Blätter in die Erde gezogen. Wie deutlich, hängt von Wurmart und Erde ab.\nSicherheit und Tierschutz\n– Würmer nie ziehen, nicht in die Sonne, immer feucht halten.\n– Kein Kind muss anfassen. Saubere Hände ohne Creme, danach gründlich waschen.\nNach einer Woche\n– Würmer an den Fundort zurücksetzen, Bild „Bald“ mit dem Glas vergleichen.",
+  "notizen": "Plan B\n– Keine Würmer da: nur das alte Glaspaar und das Turnen, das Befüllen ein andermal.\n– Im alten Glas ist wenig zu sehen: die Blätter oben vergleichen und die Gänge an der Glaswand mit dem Finger suchen.\nErwartetes Ergebnis\n– Im Glas mit Würmern sind Gänge sichtbar, Streifen etwas vermischt, Blätter in die Erde gezogen. Wie deutlich, hängt von Wurmart und Erde ab.\nSicherheit und Tierschutz\n– Würmer nie ziehen, nicht in die Sonne, immer feucht halten.\n– Kein Kind muss anfassen. Saubere Hände ohne Creme, kleine Wunden abkleben, danach gründlich waschen.\nNach einer Woche\n– Gläser bis dahin kühl stellen, alle zwei Tage nachsehen und feucht halten.\n– Würmer an den Fundort zurücksetzen, Bild „Bald“ mit dem Glas vergleichen.",
   "sachanalyse": "Was der Regenwurm im Boden tut\n– Regenwürmer sorgen dafür, dass die Gartenerde locker und nährstoffreich ist [[gaf 56–57]]\n– Regenwürmer und Asseln graben, schichten um und durchmischen so den Boden [[lkb 27]]\n– In einer Nacht zieht der Regenwurm bis zu 20 Blätter in seine Wohnröhre und klebt sie mit Schleim fest [[nabrw]]\n– Durch sein Graben belüftet er den Boden, Pflanzenwurzeln haben es in lockerem Boden leichter [[nabrw]]\n– Er ernährt sich von Blättern, abgestorbenen Pflanzenresten und Mikroorganismen [[nabrw]]\nDer Körper\n– Regenwürmer sind taub und blind und atmen durch die Haut [[gaf 56–57]]\n– Zieht er die Ringmuskeln zusammen, wird er dünn und lang, bei den Längsmuskeln dick und kurz [[nabrw]]\n– Vier kurze Borstenpaare an jedem Segment verhindern, dass er zurückrutscht [[nabrw]]\nVorsicht mit einem Irrtum\n– Aus einem in der Mitte getrennten Wurm werden nicht zwei: Nur das Vorderende mit den lebenswichtigen Organen lebt weiter [[nabrw]]\n– Verletzte Würmer ziehen sich leicht eine tödliche Infektion zu [[nabrw]]\nDer Boden für Pflanzen\n– Der Boden gibt den Pflanzen Wurzelraum, Wasser, Mineralstoffe und Luft [[lkb 23]]",
   "lernvoraussetzungen": "Die Kinder haben Regenwürmer schon gesehen und wissen, dass Pflanzen in Erde wachsen. Lesen und Schreiben sind nicht nötig. Malen und kurzes Sprechen gelingen.",
   "lv": {
@@ -379,10 +379,6 @@
     "tage": 4
    },
    {
-    "t": "Probeweise am Ohr horchen, ob man einen Wurm auf feuchtem Packpapier kratzen hört. Hört man nichts, weglassen.",
-    "tage": 2
-   },
-   {
     "t": "Regenwürmer (18 bis 24) aus Garten oder Kompost holen, in feuchter Erde dunkel und kühl aufbewahren",
     "tage": 0
    },
@@ -410,7 +406,7 @@
       "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M32 8q18 22 18 32a18 18 0 0 1-36 0q0-10 18-32Z'/></svg>"
      },
      {
-      "v": "Leise",
+      "v": "Ruhig",
       "r": "",
       "bild": "zeichen:leise"
      },
@@ -488,7 +484,7 @@
   },
   "dida": {
    "exemplar": "Der Regenwurm steht für die vielen kleinen Tiere, die unter den Füßen arbeiten, ohne dass man sie sieht. An ihm wird greifbar, dass ein Boden lebt und dass Lebewesen die Erde verändern. Später lässt sich dasselbe bei Asseln und im Kompost wiederfinden.",
-   "gegenwart": "Erstklässler finden Würmer nach dem Regen auf dem Schulweg und heben sie oft ungeschickt auf oder ekeln sich. Sie buddeln in der Erde, ohne an die Bewohner zu denken. Die Stunde gibt dem Tier eine Aufgabe und den Kindern eine Art, mit ihm umzugehen.",
+   "gegenwart": "Nach Regen liegen Würmer auf Wegen, auch auf dem Schulweg. Manche Kinder heben sie auf, andere ekeln sich davor. Die Stunde gibt dem Tier eine Aufgabe und den Kindern eine Art, mit ihm umzugehen.",
    "zukunft": "Bodentiere, Kompost und Bodenpflege bauen auf der Erfahrung auf, dass Lebewesen Erde verändern. Das Vergleichen von zwei Gläsern, mit und ohne Tier, ist die erste Form eines fairen Versuchs.",
    "struktur": "Der Wurm gräbt, zieht Blätter hinein und mischt die Schichten. Dabei entstehen Gänge, durch die Luft kommt. Ursache ist der Wurm, Wirkung sind Gänge und vermischte Streifen. Ohne ihn bleibt das Glas, wie es war.",
    "zugang": "Die glatten Streifen im Glas sind eine klare Ausgangslage, die die Kinder selbst beschreiben können. Das lebende Tier zieht alle an. Der Vergleich mit dem Glas ohne Wurm macht die Veränderung ohne Schrift sichtbar.",
@@ -501,7 +497,7 @@
    "momente": "Beim Besuch: Hält das Kind den Teller ruhig und lässt den Wurm kriechen? Beim Befüllen: Legt es die Schichten in der Reihenfolge? Am Vergleich: Zeigt es auf eine Veränderung und verbindet sie mit dem Wurm?"
   },
   "ziele": [
-   "Die Schülerinnen und Schüler können beim Besuch des Regenwurms behutsam und leise die vereinbarten Wurmregeln einhalten.",
+   "Die Schülerinnen und Schüler können beim Besuch des Regenwurms behutsam und ruhig die vereinbarten Wurmregeln einhalten.",
    "Die Schülerinnen und Schüler können nach dem Beobachten mit dem eigenen Körper deutlich das Kriechen des Regenwurms nachmachen.",
    "Die Schülerinnen und Schüler können mit Löffel, Erde und Sand in einer Kleingruppe sorgsam ein Wurmglas in Streifen befüllen.",
    "Die Schülerinnen und Schüler können an den zwei Gläsern nach einer Woche durch Zeigen oder in einem Satz die Arbeit der Regenwürmer erklären."

@@ -183,7 +183,7 @@
     "tz": [
      2
     ],
-    "lehrer": "Verteilt die sechs Ämterkarten. Steckt die Spatenzone mit Seil ab: Darin steht nur das grabende Kind.\nZeigt vorher das Graben: Fuß auf den Spaten, Erde auf die Plane.\nZeigt am Besenstiel und Stock die Achterschlinge.\nGeht reihum: Loch (messen), Wurzeln (feucht halten), Wasser (nur halb tragbar voll, wenn zu schwer).\nGibt fertigen Gruppen den Vergleich Spindel und Hochstamm.",
+    "lehrer": "Verteilt die sechs Ämterkarten. Steckt die Spatenzone mit Seil ab: Darin steht nur das grabende Kind.\nZeigt vorher das Graben: Fuß auf den Spaten, Erde auf die Plane.\nZeigt am Besenstiel und Stock die Achterschlinge.\nLässt nur das Amt Loch die Grabegabel benutzen und bleibt dabei.\nGeht reihum: Loch (messen), Wurzeln (feucht halten), Wasser (nur halb tragbar voll, wenn zu schwer).\nGibt fertigen Gruppen einen Ausdruck „Vergleich Spindel und Hochstamm“.",
     "kinder": "Jede Gruppe liest ihre Karte, führt ihr Amt aus und prüft mit der Prüffrage.\nIm Amt Loch wechseln sich die Kinder beim Graben ab.\nIm Amt Halt üben alle vier die Acht.",
     "medien": [
      {
@@ -286,7 +286,7 @@
      3,
      4
     ],
-    "lehrer": "Gibt jedem Kind die Pflanzkarte. Zeigt am Bild: Zahl zuordnen, dann Weil-Satz.\nFragt beim Herumgehen: „Was passiert ohne Acht? Was ohne Wasser?“\nLässt die Gruppen beim Pflegeplan Namen und Tage verabreden und ein Ferienkind benennen.",
+    "lehrer": "Lässt zuerst die Hände waschen. Gibt jedem Kind die Pflanzkarte. Zeigt am Bild: Zahl zuordnen, dann Weil-Satz.\nFragt beim Herumgehen: „Was passiert ohne Acht? Was ohne Wasser?“\nLässt die Gruppen beim Pflegeplan Namen und Tage verabreden und überlegen, wer in den Ferien gießen kann.",
     "kinder": "Beschriften das Schnittbild, begründen zwei Bedingungen und tragen in der Gruppe den Pflegeplan ein.",
     "medien": [
      {
@@ -356,7 +356,7 @@
     "kommentar": "Der Rückbezug auf die Vermutungen zeigt den Lernzuwachs. Der Blick auf spätere Kinder gibt der Pflege einen Sinn."
    }
   ],
-  "material": "1 wurzelnackte Apfelspindel aus der Baumschule, 1 Baumpfahl, etwa 2 m Kokosschnur, 1 Krampe\n2 Spaten, 1 Grabegabel, 1 Wanne, 1 Plane, 1 Jutesack, 4 Kannen zu 5 Litern, Maßband, Schnur, Hammer, scharfe Schere, Besenstiel und Stock zum Üben\nJe Gruppe: Schrittkarten, Ämterkarte; je Kind: Pflanzkarte, Stift, Arbeitshandschuhe",
+  "material": "1 wurzelnackte Apfelspindel aus der Baumschule, 1 Baumpfahl, etwa 2 m Kokosschnur, 1 Krampe\n2 Spaten, 1 Grabegabel, 1 Wanne, 1 Plane, 1 Jutesack, 4 Kannen zu 5 Litern, Maßband, Schnur, Hammer, scharfe Schere, Besenstiel und Stock zum Üben\nJe Gruppe: Schrittkarten, Ämterkarte, Vergleich Spindel und Hochstamm; je Kind: Pflanzkarte, Stift, Arbeitshandschuhe",
   "notizen": "Plan B\n– Bei Frost oder sehr nassem Boden nicht pflanzen: Wurzeln im Sand oder in feuchter Erde einschlagen und die Stunde verschieben.\n– Baumschule liefert nur Containerbaum: Wurzelschnitt entfällt, alles andere gilt.\nErwartetes Ergebnis\n– Reihenfolge: Loch, lockern, Wurzeln ansehen, Pfahl, Baum und Erde, antreten und gießen, anbinden.\n– Bild: 1 Pfahl, 2 Acht, 3 Veredelungsstelle, 4 Gießrand, 5 Pflanzloch.\nSicherheit\n– Nur ein Kind je Spaten in der abgesteckten Zone. Hammer und Schere nur bei der Lehrkraft. Stehleiter nur für Erwachsene.\n– Handschuhe tragen, nach der Arbeit Hände waschen.\nOrganisation\n– Zweite erwachsene Person am Pflanzplatz ist sehr hilfreich.",
   "sachanalyse": "Wann und wie man pflanzt\n– Obstbäume pflanzt man meist im Herbst: Sie können schon vor dem Blattaustrieb im Frühling feine Wurzeln bilden und wachsen schneller an [[lkb 99]]\n– Wurzelnackte Bäume kommen aus der Baumschule oder per Versand, Bäume im Container gibt es das ganze Jahr [[lkb 99]]\n– Das Loch muss so groß sein, dass die Wurzeln nicht anstoßen oder knicken, sein Boden wird mit der Grabegabel gelockert [[lkb 99]]\n– Der Baum sitzt etwa so tief wie in der Baumschule, die Veredelungsstelle etwa eine Handbreit über dem Boden [[lkb 99]]\n– Geknickte oder verletzte Wurzeln schneidet man mit scharfer Schere so ab, dass die Schnittfläche nach unten zeigt [[lkb 99]]\nHalt und Wasser\n– Der Pfahl steht etwa 15 cm neben dem Stamm, am besten im Westen, woher der Wind meist kommt, und wird bei herausgenommenem Baum eingeschlagen [[lkb 99]]\n– Beim Einfüllen der Erde wird der Baum gehalten und leicht gerüttelt [[lkb 99]]\n– Die Erde wird angetreten, damit die Wurzeln Bodenschluss haben, dann formt man einen Gießrand und gießt mit etwa 20 l an [[lkb 100]]\n– Angebunden wird etwa eine Handbreit unter den Verzweigungen mit rund 2 m Kokosschnur, mehrfach in einer Acht [[lkb 100]]\n– Zuletzt folgt der Pflanzschnitt [[lkb 100]]\nBaumform\n– Eine Spindel trägt zwei bis drei Jahre nach der Pflanzung erstmals [[lkb 98]]\n– Apfelbäume brauchen fremden Pollen, meist steht im Umkreis von 300 m ein weiterer Apfelbaum [[lkb 98]]",
   "lernvoraussetzungen": "Die Kinder können mit Gartengeräten unter Anleitung arbeiten, in Vierergruppen ein Amt teilen, ein Maßband ablesen und kurze Sätze lesen und schreiben. Erfahrungen mit dem Pflanzen eines Baumes haben die wenigsten.",
@@ -450,19 +450,19 @@
     "id": "k1",
     "name": "Schrittkarten",
     "art": "karten",
-    "gr": "klein",
+    "gr": "mittel",
     "stufe": "",
     "saetze": 6,
     "liste": [
      {
       "v": "Loch ausheben",
       "r": "",
-      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><g stroke='#111' stroke-width='2' fill='none' stroke-linecap='round' stroke-linejoin='round'><path d='M32 6v32M25 6h14M22 38h20l-3 16q-7 8-14 0z'/></g></svg>"
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><g stroke='#111' stroke-width='2' fill='none' stroke-linecap='round' stroke-linejoin='round'><path d='M2 34h12l5 24h26l5 -24h12'/><path d='M32 4v26M26 4h12M25 30h14l-2 12q-5 7-10 0z'/></g></svg>"
      },
      {
       "v": "Boden unten lockern",
       "r": "",
-      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><g stroke='#111' stroke-width='2' fill='none' stroke-linecap='round' stroke-linejoin='round'><path d='M32 6v24M25 6h14M20 30h24M20 30v24M28 30v24M36 30v24M44 30v24'/></g></svg>"
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><g stroke='#111' stroke-width='2' fill='none' stroke-linecap='round' stroke-linejoin='round'><path d='M2 34h12l5 24h26l5 -24h12'/><path d='M32 6v26M25 6h14M23 32h18M23 32v18M29 32v18M35 32v18M41 32v18'/></g></svg>"
      },
      {
       "v": "Wurzeln ansehen",
@@ -477,12 +477,12 @@
      {
       "v": "Baum hinein, Erde dazu, rütteln",
       "r": "",
-      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><g stroke='#111' stroke-width='2' fill='none' stroke-linecap='round' stroke-linejoin='round'><path d='M32 6v26M32 32q-4 12-18 16M32 32q0 14-4 26M32 32q6 12 20 18M24 44l-8 12M40 44l2 14'/></g></svg>"
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><g stroke='#111' stroke-width='2' fill='none' stroke-linecap='round' stroke-linejoin='round'><path d='M2 34h12l5 24h26l5 -24h12'/><path d='M32 4v34M32 12l-9 -7M32 18l9 -9M32 38l-9 14M32 38v16M32 38l9 14'/><path d='M20 56q12 -8 24 0z' fill='#c8a06a'/></g></svg>"
      },
      {
       "v": "Antreten, Gießrand, 20 Liter Wasser",
       "r": "",
-      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><g stroke='#111' stroke-width='2' fill='none' stroke-linecap='round' stroke-linejoin='round'><path d='M16 24h26v30H16zM42 32l14-12M52 16l8 8M22 24q7-14 16 0'/></g></svg>"
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><g stroke='#111' stroke-width='2' fill='none' stroke-linecap='round' stroke-linejoin='round'><path d='M6 20h20v26H6zM26 28l11 -10M33 14l8 8M10 20q6 -12 12 0M40 26l2 5M45 22l4 4'/><path d='M36 46q0 -5 8 -4l8 4q8 1 8 6v3H36z' fill='#c8a06a'/><path d='M4 58h58'/></g></svg>"
      },
      {
       "v": "Anbinden mit der Acht",
@@ -500,7 +500,7 @@
     "saetze": 1,
     "liste": [
      {
-      "v": "Amt Loch: Schnur 50 cm spannen. Loch rund und 50 cm tief ausheben. Nur ein Kind gräbt, die anderen messen und wechseln. Prüfen: Passen alle Wurzeln hinein?",
+      "v": "Amt Loch: Wurzeln mit dem Maßband messen. Das Loch so breit und tief graben, dass nichts anstößt. Nur ein Kind gräbt, dann Wechsel. Unten mit der Grabegabel lockern. Prüfen: Passen alle Wurzeln, ohne zu knicken?",
       "r": "",
       "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><g stroke='#111' stroke-width='2' fill='none' stroke-linecap='round' stroke-linejoin='round'><path d='M32 6v32M25 6h14M22 38h20l-3 16q-7 8-14 0z'/></g></svg>"
      },
@@ -510,7 +510,7 @@
       "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><g stroke='#111' stroke-width='2' fill='none' stroke-linecap='round' stroke-linejoin='round'><path d='M32 6v24M25 6h14M20 30h24M20 30v24M28 30v24M36 30v24M44 30v24'/></g></svg>"
      },
      {
-      "v": "Amt Wurzeln: Wurzeln unter dem nassen Sack ansehen. Geknickte Stellen mit einem Band markieren. Nicht schneiden. Prüfen: Bleiben die Wurzeln feucht?",
+      "v": "Amt Wurzeln: Wurzeln unter dem nassen Sack ansehen und feucht halten. Geknickte Stellen mit einem Band markieren, nicht schneiden. Die Veredelungsstelle am Stamm suchen. Prüfen: Bleiben die Wurzeln feucht?",
       "r": "",
       "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><g stroke='#111' stroke-width='2' fill='none' stroke-linecap='round' stroke-linejoin='round'><path d='M32 6v26M32 32q-4 12-18 16M32 32q0 14-4 26M32 32q6 12 20 18M24 44l-8 12M40 44l2 14'/></g></svg>"
      },
@@ -525,7 +525,7 @@
       "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><g stroke='#111' stroke-width='2' fill='none' stroke-linecap='round' stroke-linejoin='round'><path d='M32 32C22 16 6 16 6 32S22 48 32 32 58 16 58 32 42 48 32 32z' stroke='#a0522d' stroke-width='3.5'/><circle cx='18' cy='32' r='6' fill='#c8a06a'/><circle cx='46' cy='32' r='6' fill='#c8a06a'/></g></svg>"
      },
      {
-      "v": "Amt Pflanzkarte: Sorte, Datum und Klasse auf das Schild schreiben. Abstand 15 cm zum Pfahl am Maßband zeigen. Prüfen: Kann jeder das Schild lesen?",
+      "v": "Amt Schild: Sorte, Datum und Klasse auf das Schild schreiben. Am Maßband 15 cm zeigen: So weit steht der Pfahl vom Stamm. Prüfen: Kann jeder das Schild lesen?",
       "r": "",
       "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><g stroke='#111' stroke-width='2' fill='none' stroke-linecap='round' stroke-linejoin='round'><path d='M12 52l4-14L44 10l10 10-28 28zM38 16l10 10M10 58h44'/></g></svg>"
      }
@@ -602,20 +602,20 @@
    "bs": [
     {
      "anw": "Schreibe die Wörter zu den Zahlen: Pfahl, Acht, Veredelungsstelle, Gießrand, Pflanzloch.",
-     "loesung": "1 Pfahl, 2 Acht, 3 Veredelung, 4 Gießrand, 5 Loch",
+     "loesung": "1 Pfahl, 2 Acht, 3 Veredelungsstelle, 4 Gießrand, 5 Pflanzloch",
      "niveau": 0,
      "z": 0,
      "lin": "",
      "typ": "aufgabe"
     },
     {
-     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHdpZHRoPSc3MjAnIGhlaWdodD0nNTgwJyB2aWV3Qm94PScwIDAgMTgwIDE0NScgZm9udC1mYW1pbHk9J0FyaWFsJz48cGF0aCBkPSdNOCA5MkgxNzInIHN0cm9rZT0nIzRhM2EyMCcgc3Ryb2tlLXdpZHRoPScyJy8+PHBhdGggZD0nTTQ1IDkybDggNDhoNzRsOCAtNDgnIHN0cm9rZT0nIzRhM2EyMCcgc3Ryb2tlLXdpZHRoPScxJyBzdHJva2UtZGFzaGFycmF5PSc0IDMnIGZpbGw9J25vbmUnLz48cGF0aCBkPSdNNTIgOTJxNiAtMTAgMTQgME0xMTQgOTJxNiAtMTAgMTQgMCcgc3Ryb2tlPScjNGEzYTIwJyBzdHJva2Utd2lkdGg9JzInIGZpbGw9JyNjOWIxOGEnLz48cGF0aCBkPSdNNzAgMTM1VjM4JyBzdHJva2U9JyNiNThhNGMnIHN0cm9rZS13aWR0aD0nNycvPjxwYXRoIGQ9J005MiAxMDBWMzgnIHN0cm9rZT0nIzZiNGEyMicgc3Ryb2tlLXdpZHRoPSc1Jy8+PHBhdGggZD0nTTkyIDM4bC0yMiAtMTZNOTIgNDRsMjQgLTE0TTkyIDM4di0yMk05MiAzMGwxNCAtMTZNOTIgMzJsLTEyIC0xOCcgc3Ryb2tlPScjNmI0YTIyJyBzdHJva2Utd2lkdGg9JzIuNScgZmlsbD0nbm9uZScvPjxwYXRoIGQ9J005MiAxMDBxLTYgMTYgLTI4IDI0TTkyIDEwMHEyIDE4IC00IDMyTTkyIDEwMHExMCAxNiAzMCAyMk04MCAxMTRsLTYgMTRNMTA2IDExNWwyIDE0JyBzdHJva2U9JyM2YjRhMjInIHN0cm9rZS13aWR0aD0nMicgZmlsbD0nbm9uZScvPjxjaXJjbGUgY3g9JzkyJyBjeT0nODYnIHI9JzUnIGZpbGw9JyM4YTZhM2EnIHN0cm9rZT0nIzNjMmExMCcvPjxwYXRoIGQ9J003MCA0NGMwIC04IDEyIC00IDE3IDBzMTEgOCAxMSAwLTYgLTQtMTEgMC0xNyA4LTE3IDB6JyBzdHJva2U9JyNhMDUyMmQnIHN0cm9rZS13aWR0aD0nMicgZmlsbD0nbm9uZScvPjx0ZXh0IHg9JzEwJyB5PScxMDUnIGZvbnQtc2l6ZT0nOSc+V2VzdDwvdGV4dD48dGV4dCB4PScxNzAnIHk9JzEwNScgZm9udC1zaXplPSc5JyB0ZXh0LWFuY2hvcj0nZW5kJz5Pc3Q8L3RleHQ+PHBhdGggZD0nTTQwIDYyTDY2IDY2JyBzdHJva2U9JyMxMTEnIHN0cm9rZS13aWR0aD0nMC44Jy8+PGNpcmNsZSBjeD0nNDAnIGN5PSc2Micgcj0nNycgZmlsbD0nI2ZmZicgc3Ryb2tlPScjMTExJyBzdHJva2Utd2lkdGg9JzEuMicvPjx0ZXh0IHg9JzQwJyB5PSc2NS41JyBmb250LXNpemU9JzEwJyB0ZXh0LWFuY2hvcj0nbWlkZGxlJz4xPC90ZXh0PjxwYXRoIGQ9J00xMzIgNDRMMTAwIDQ0JyBzdHJva2U9JyMxMTEnIHN0cm9rZS13aWR0aD0nMC44Jy8+PGNpcmNsZSBjeD0nMTMyJyBjeT0nNDQnIHI9JzcnIGZpbGw9JyNmZmYnIHN0cm9rZT0nIzExMScgc3Ryb2tlLXdpZHRoPScxLjInLz48dGV4dCB4PScxMzInIHk9JzQ3LjUnIGZvbnQtc2l6ZT0nMTAnIHRleHQtYW5jaG9yPSdtaWRkbGUnPjI8L3RleHQ+PHBhdGggZD0nTTE0MCA3Nkw5NyA4Nicgc3Ryb2tlPScjMTExJyBzdHJva2Utd2lkdGg9JzAuOCcvPjxjaXJjbGUgY3g9JzE0MCcgY3k9Jzc2JyByPSc3JyBmaWxsPScjZmZmJyBzdHJva2U9JyMxMTEnIHN0cm9rZS13aWR0aD0nMS4yJy8+PHRleHQgeD0nMTQwJyB5PSc3OS41JyBmb250LXNpemU9JzEwJyB0ZXh0LWFuY2hvcj0nbWlkZGxlJz4zPC90ZXh0PjxwYXRoIGQ9J000MCA4Mkw1OCA4Nycgc3Ryb2tlPScjMTExJyBzdHJva2Utd2lkdGg9JzAuOCcvPjxjaXJjbGUgY3g9JzQwJyBjeT0nODInIHI9JzcnIGZpbGw9JyNmZmYnIHN0cm9rZT0nIzExMScgc3Ryb2tlLXdpZHRoPScxLjInLz48dGV4dCB4PSc0MCcgeT0nODUuNScgZm9udC1zaXplPScxMCcgdGV4dC1hbmNob3I9J21pZGRsZSc+NDwvdGV4dD48cGF0aCBkPSdNMTQ2IDEyMEwxMTYgMTIwJyBzdHJva2U9JyMxMTEnIHN0cm9rZS13aWR0aD0nMC44Jy8+PGNpcmNsZSBjeD0nMTQ2JyBjeT0nMTIwJyByPSc3JyBmaWxsPScjZmZmJyBzdHJva2U9JyMxMTEnIHN0cm9rZS13aWR0aD0nMS4yJy8+PHRleHQgeD0nMTQ2JyB5PScxMjMuNScgZm9udC1zaXplPScxMCcgdGV4dC1hbmNob3I9J21pZGRsZSc+NTwvdGV4dD48L3N2Zz4=",
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHdpZHRoPSc3MjAnIGhlaWdodD0nNTgwJyB2aWV3Qm94PScwIDAgMTgwIDE0NScgZm9udC1mYW1pbHk9J0FyaWFsJz48cGF0aCBkPSdNOCA5MkgxNzInIHN0cm9rZT0nIzRhM2EyMCcgc3Ryb2tlLXdpZHRoPScyJy8+PHBhdGggZD0nTTQ1IDkybDggNDhoNzRsOCAtNDgnIHN0cm9rZT0nIzRhM2EyMCcgc3Ryb2tlLXdpZHRoPScxJyBzdHJva2UtZGFzaGFycmF5PSc0IDMnIGZpbGw9J25vbmUnLz48cGF0aCBkPSdNNTIgOTJxNiAtMTAgMTQgME0xMTQgOTJxNiAtMTAgMTQgMCcgc3Ryb2tlPScjNGEzYTIwJyBzdHJva2Utd2lkdGg9JzInIGZpbGw9JyNjOWIxOGEnLz48cGF0aCBkPSdNNzAgMTM1VjM4JyBzdHJva2U9JyNiNThhNGMnIHN0cm9rZS13aWR0aD0nNycvPjxwYXRoIGQ9J005MiAxMDBWMzgnIHN0cm9rZT0nIzZiNGEyMicgc3Ryb2tlLXdpZHRoPSc1Jy8+PHBhdGggZD0nTTkyIDM4bC0yMiAtMTZNOTIgNDRsMjQgLTE0TTkyIDM4di0yMk05MiAzMGwxNCAtMTZNOTIgMzJsLTEyIC0xOCcgc3Ryb2tlPScjNmI0YTIyJyBzdHJva2Utd2lkdGg9JzIuNScgZmlsbD0nbm9uZScvPjxwYXRoIGQ9J005MiAxMDBxLTYgMTYgLTI4IDI0TTkyIDEwMHEyIDE4IC00IDMyTTkyIDEwMHExMCAxNiAzMCAyMk04MCAxMTRsLTYgMTRNMTA2IDExNWwyIDE0JyBzdHJva2U9JyM2YjRhMjInIHN0cm9rZS13aWR0aD0nMicgZmlsbD0nbm9uZScvPjxjaXJjbGUgY3g9JzkyJyBjeT0nNzcnIHI9JzUnIGZpbGw9JyM4YTZhM2EnIHN0cm9rZT0nIzNjMmExMCcvPjxwYXRoIGQ9J003MCA0NGMwIC04IDEyIC00IDE3IDBzMTEgOCAxMSAwLTYgLTQtMTEgMC0xNyA4LTE3IDB6JyBzdHJva2U9JyNhMDUyMmQnIHN0cm9rZS13aWR0aD0nMicgZmlsbD0nbm9uZScvPjx0ZXh0IHg9JzEwJyB5PScxMDUnIGZvbnQtc2l6ZT0nOSc+V2VzdDwvdGV4dD48dGV4dCB4PScxNzAnIHk9JzEwNScgZm9udC1zaXplPSc5JyB0ZXh0LWFuY2hvcj0nZW5kJz5Pc3Q8L3RleHQ+PHBhdGggZD0nTTQwIDYyTDY2IDY2JyBzdHJva2U9JyMxMTEnIHN0cm9rZS13aWR0aD0nMC44Jy8+PGNpcmNsZSBjeD0nNDAnIGN5PSc2Micgcj0nNycgZmlsbD0nI2ZmZicgc3Ryb2tlPScjMTExJyBzdHJva2Utd2lkdGg9JzEuMicvPjx0ZXh0IHg9JzQwJyB5PSc2NS41JyBmb250LXNpemU9JzEwJyB0ZXh0LWFuY2hvcj0nbWlkZGxlJz4xPC90ZXh0PjxwYXRoIGQ9J00xMzIgNDRMMTAwIDQ0JyBzdHJva2U9JyMxMTEnIHN0cm9rZS13aWR0aD0nMC44Jy8+PGNpcmNsZSBjeD0nMTMyJyBjeT0nNDQnIHI9JzcnIGZpbGw9JyNmZmYnIHN0cm9rZT0nIzExMScgc3Ryb2tlLXdpZHRoPScxLjInLz48dGV4dCB4PScxMzInIHk9JzQ3LjUnIGZvbnQtc2l6ZT0nMTAnIHRleHQtYW5jaG9yPSdtaWRkbGUnPjI8L3RleHQ+PHBhdGggZD0nTTE0MCA3Nkw5NyA3Nycgc3Ryb2tlPScjMTExJyBzdHJva2Utd2lkdGg9JzAuOCcvPjxjaXJjbGUgY3g9JzE0MCcgY3k9Jzc2JyByPSc3JyBmaWxsPScjZmZmJyBzdHJva2U9JyMxMTEnIHN0cm9rZS13aWR0aD0nMS4yJy8+PHRleHQgeD0nMTQwJyB5PSc3OS41JyBmb250LXNpemU9JzEwJyB0ZXh0LWFuY2hvcj0nbWlkZGxlJz4zPC90ZXh0PjxwYXRoIGQ9J000MCA4Mkw1OCA4Nycgc3Ryb2tlPScjMTExJyBzdHJva2Utd2lkdGg9JzAuOCcvPjxjaXJjbGUgY3g9JzQwJyBjeT0nODInIHI9JzcnIGZpbGw9JyNmZmYnIHN0cm9rZT0nIzExMScgc3Ryb2tlLXdpZHRoPScxLjInLz48dGV4dCB4PSc0MCcgeT0nODUuNScgZm9udC1zaXplPScxMCcgdGV4dC1hbmNob3I9J21pZGRsZSc+NDwvdGV4dD48cGF0aCBkPSdNMTQ2IDEyMEwxMzAgMTIwJyBzdHJva2U9JyMxMTEnIHN0cm9rZS13aWR0aD0nMC44Jy8+PGNpcmNsZSBjeD0nMTQ2JyBjeT0nMTIwJyByPSc3JyBmaWxsPScjZmZmJyBzdHJva2U9JyMxMTEnIHN0cm9rZS13aWR0aD0nMS4yJy8+PHRleHQgeD0nMTQ2JyB5PScxMjMuNScgZm9udC1zaXplPScxMCcgdGV4dC1hbmNob3I9J21pZGRsZSc+NTwvdGV4dD48L3N2Zz4=",
      "ratio": 0.8056,
-     "breite": 64,
+     "breite": 47,
      "align": "mitte",
      "rahmen": false,
-     "unter": "Ein junger Baum, gerade gepflanzt (vereinfacht)",
-     "bmm": 115,
+     "unter": "Gerade gepflanzt (vereinfacht)",
+     "bmm": 84,
      "loesung": "",
      "typ": "bild"
     },
@@ -623,31 +623,38 @@
      "zellen": [
       [
        "1",
-       "2",
-       "3",
-       "4",
-       "5"
+       ""
       ],
       [
-       "",
-       "",
-       "",
-       "",
+       "2",
+       ""
+      ],
+      [
+       "3",
+       ""
+      ],
+      [
+       "4",
+       ""
+      ],
+      [
+       "5",
        ""
       ]
      ],
-     "zl": 2,
-     "sp": 5,
-     "kopf": true,
-     "zh": 14,
-     "kh": 7,
+     "zl": 5,
+     "sp": 2,
+     "kopf": false,
+     "zh": 10,
+     "breiten": "eigen",
+     "spB": "15,0",
      "typ": "tabelle"
     },
     {
      "anw": "Wähle zwei Dinge aus dem Bild. Warum helfen sie dem Baum beim Anwachsen?",
-     "loesung": "Z. B.: Die Acht hält den Stamm ruhig.",
+     "loesung": "Z. B.: Acht: Stamm ruhig. Wasser: für die Wurzeln.",
      "niveau": 0,
-     "z": 4,
+     "z": 3,
      "lin": "3",
      "typ": "aufgabe"
     },
@@ -688,20 +695,25 @@
        "Schauen, ob der Pfahl fest steht",
        "",
        ""
+      ],
+      [
+       "In den Ferien gießen",
+       "",
+       ""
       ]
      ],
-     "zl": 5,
+     "zl": 6,
      "sp": 3,
      "kopf": true,
-     "zh": 14,
+     "zh": 12,
      "kh": 7,
      "breiten": "eigen",
      "spB": "48,0,0",
      "typ": "tabelle"
     },
     {
-     "anw": "Lies die Karte zum Vergleich. Warum braucht eine Spindel immer einen Pfahl, ein Hochstamm nicht immer?",
-     "loesung": "Spindel: nie ganz standfest.",
+     "anw": "Lies die Karte zum Vergleich. Wie lange braucht eine Spindel einen Pfahl, wie lange ein Hochstamm? Was heißt das für unseren Pfahl?",
+     "loesung": "Spindel immer, Hochstamm 5 Jahre. Unser Pfahl bleibt.",
      "niveau": 3,
      "z": 4,
      "lin": "3",

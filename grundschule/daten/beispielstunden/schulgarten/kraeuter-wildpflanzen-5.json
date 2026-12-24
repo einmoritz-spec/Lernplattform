@@ -137,7 +137,7 @@
      1,
      2
     ],
-    "lehrer": "Hängt an zwei Stellen die Zeichen „Erst fragen“ (gelbes Papier) und „Finger weg“ (rotes Papier) auf.\nZeigt Karte für Karte und wartet, bis alle stehen. Fragt: „Wo steht diese Frucht?“\nLöst auf: Himbeere und Johannisbeere darf man essen, aber erst, wenn ein Erwachsener sie erkannt hat: „Erst fragen.“\nGoldregen, Pfaffenhütchen, Stechpalme, Seidelbast und Maiglöckchen sind giftig: „Finger weg.“\nMacht zu vier Pflanzen eine Bewegung vor: Goldregen (Arme hängen wie Trauben), Pfaffenhütchen (Hände formen ein Mützchen), Stechpalme (Finger piksen in die Luft), Seidelbast (Hände greifen sich selbst zurück).\nSagt: „Wenn du unsicher bist, stehst du bei Finger weg.“",
+    "lehrer": "Hängt an zwei Stellen die Zeichen „Erst fragen“ (gelbes Papier) und „Finger weg“ (rotes Papier) auf.\nZeigt Karte für Karte und wartet, bis alle stehen. Fragt: „Wo steht diese Frucht?“\nLöst auf: Himbeere und Johannisbeere darf man essen, aber erst, wenn ein Erwachsener sie erkannt hat: „Erst fragen.“\nGoldregen, Pfaffenhütchen, Stechpalme, Seidelbast und Maiglöckchen sind giftig: „Finger weg.“\nMacht zu vier Pflanzen eine Bewegung vor: Goldregen (Arme hängen wie Trauben), Pfaffenhütchen (Hände formen ein Mützchen), Stechpalme (Finger piksen in die Luft), Seidelbast (eine Hand hält die andere zurück).\nSagt: „Wenn du unsicher bist, stehst du bei Finger weg.“",
     "kinder": "Gehen zu dem Zeichen, das sie für richtig halten.\nMachen die Bewegung zur Pflanze nach und sprechen den Namen.\nÄndern ihren Platz, wenn die Lösung gezeigt wird, ohne ausgelacht zu werden.",
     "medien": [
      {
@@ -474,29 +474,29 @@
     "id": "k3",
     "name": "Notfallkarten",
     "art": "karten",
-    "gr": "klein",
+    "gr": "mittel",
     "stufe": "",
     "saetze": 12,
     "liste": [
      {
       "v": "Ausspucken",
       "r": "",
-      "bild": "zeichen:nein"
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='#1d2533' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='38' cy='48' r='30'/><circle cx='29' cy='40' r='2.5' fill='#1d2533'/><circle cx='47' cy='40' r='2.5' fill='#1d2533'/><ellipse cx='48' cy='62' rx='9' ry='7'/><path d='M61 62L72 66M60 69L69 77' /><circle cx='82' cy='74' r='7' fill='#d8232a' stroke='#7a0d12'/><path d='M76 87h14'/></svg>"
      },
      {
       "v": "Erwachsene holen",
       "r": "",
-      "bild": "zeichen:holen"
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='#1d2533' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><g transform='translate(68 18) scale(1.3)'><circle cx='0' cy='0' r='9'/><path d='M0 9V36M0 36L-9 56M0 36L9 56'/><path d='M0 17L-22 30M0 17L14 30'/></g><g transform='translate(22 42) scale(0.9)'><circle cx='0' cy='0' r='9'/><path d='M0 9V36M0 36L-9 56M0 36L9 56'/><path d='M0 17L20 8M0 17L-13 28'/></g></svg>"
      },
      {
       "v": "Pflanze zeigen",
       "r": "",
-      "bild": "zeichen:lupe"
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='#1d2533' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><g transform='translate(20 26) scale(1.05)'><circle cx='0' cy='0' r='9'/><path d='M0 9V36M0 36L-9 56M0 36L9 56'/><path d='M0 18L38 24M0 18L-12 30'/></g><path d='M78 88V45' stroke='#3d7a2a'/><path d='M78 70C65 70 60 62 60 56C72 56 78 62 78 70ZM78 62C91 62 96 54 96 48C84 48 78 54 78 62Z' stroke='#3d7a2a'/><circle cx='74' cy='42' r='6' fill='#d8232a' stroke='#7a0d12'/><circle cx='84' cy='40' r='6' fill='#d8232a' stroke='#7a0d12'/><path d='M66 88h26'/></svg>"
      },
      {
-      "v": "Warten, trinken",
+      "v": "Warten",
       "r": "",
-      "bild": "zeichen:wasser"
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='#1d2533' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><g transform='translate(26 20) scale(1.2)'><circle cx='0' cy='0' r='9'/><path d='M0 9V36M0 36L-9 56M0 36L9 56'/><path d='M0 17L20 26M0 17L-10 30'/></g><g transform='translate(78 40) scale(0.9)'><circle cx='0' cy='0' r='9'/><path d='M0 9V36M0 36L-9 56M0 36L9 56'/><path d='M0 17L-18 14M0 17L10 28'/></g><path d='M49 40h13l-2 18h-9z'/><path d='M50 46h11' stroke='#2b6cb0'/><path d='M8 92h86'/></svg>"
      }
     ]
    },
@@ -596,7 +596,7 @@
      "typ": "aufgabe"
     },
     {
-     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHdpZHRoPSc2NDAnIGhlaWdodD0nNjQwJyB2aWV3Qm94PScwIDAgMTYwIDE2MCcgZm9udC1mYW1pbHk9J0FyaWFsJz48cG9seWdvbiBwb2ludHM9JzQ3LDMgMTEzLDMgMTU3LDQ3IDE1NywxMTMgMTEzLDE1NyA0NywxNTcgMywxMTMgMyw0NycgZmlsbD0nbm9uZScgc3Ryb2tlPScjYzAzOTJiJyBzdHJva2Utd2lkdGg9JzUnLz48cG9seWdvbiBwb2ludHM9JzQ5LDggMTExLDggMTUyLDQ5IDE1MiwxMTEgMTExLDE1MiA0OSwxNTIgOCwxMTEgOCw0OScgZmlsbD0nbm9uZScgc3Ryb2tlPScjYzAzOTJiJyBzdHJva2Utd2lkdGg9JzEnLz48dGV4dCB4PSc4MCcgeT0nMzQnIGZvbnQtc2l6ZT0nMjAnIGZvbnQtd2VpZ2h0PSdib2xkJyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmaWxsPScjYzAzOTJiJz5TVE9QUDwvdGV4dD48ZyB0cmFuc2Zvcm09J3RyYW5zbGF0ZSg4MCAxMzUpJyBmaWxsPSdub25lJyBzdHJva2U9JyMxMTEnIHN0cm9rZS13aWR0aD0nMS44Jz48Y2lyY2xlIHI9JzE4Jy8+PGNpcmNsZSBjeD0nLTYnIGN5PSctNicgcj0nMS4yJy8+PGNpcmNsZSBjeD0nNicgY3k9Jy02JyByPScxLjInLz48ZWxsaXBzZSBjeT0nNycgcng9JzcnIHJ5PSc2Jy8+PGNpcmNsZSBjeT0nOScgcj0nMy41JyBmaWxsPScjZDgyMzJhJyBzdHJva2U9JyM3YTBkMTInLz48cGF0aCBkPSdNLTIwIC0yMEwyMCAyMCcgc3Ryb2tlPScjYzAzOTJiJyBzdHJva2Utd2lkdGg9JzMuNScvPjwvZz48L3N2Zz4=",
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHdpZHRoPSc2NDAnIGhlaWdodD0nNjQwJyB2aWV3Qm94PScwIDAgMTYwIDE2MCcgZm9udC1mYW1pbHk9J0FyaWFsJz48cG9seWdvbiBwb2ludHM9JzQ3LDMgMTEzLDMgMTU3LDQ3IDE1NywxMTMgMTEzLDE1NyA0NywxNTcgMywxMTMgMyw0NycgZmlsbD0nbm9uZScgc3Ryb2tlPScjYzAzOTJiJyBzdHJva2Utd2lkdGg9JzUnLz48cG9seWdvbiBwb2ludHM9JzQ5LDggMTExLDggMTUyLDQ5IDE1MiwxMTEgMTExLDE1MiA0OSwxNTIgOCwxMTEgOCw0OScgZmlsbD0nbm9uZScgc3Ryb2tlPScjYzAzOTJiJyBzdHJva2Utd2lkdGg9JzEnLz48dGV4dCB4PSc4MCcgeT0nMzQnIGZvbnQtc2l6ZT0nMjAnIGZvbnQtd2VpZ2h0PSdib2xkJyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmaWxsPScjYzAzOTJiJz5TVE9QUDwvdGV4dD48ZyB0cmFuc2Zvcm09J3RyYW5zbGF0ZSg4MCAxMzApJyBmaWxsPSdub25lJyBzdHJva2U9JyMxMTEnIHN0cm9rZS13aWR0aD0nMS44Jz48Y2lyY2xlIHI9JzE4Jy8+PGNpcmNsZSBjeD0nLTYnIGN5PSctNycgcj0nMS44JyBmaWxsPScjMTExJy8+PGNpcmNsZSBjeD0nNicgY3k9Jy03JyByPScxLjgnIGZpbGw9JyMxMTEnLz48ZWxsaXBzZSBjeT0nNicgcng9JzcnIHJ5PSc1LjUnLz48Y2lyY2xlIGN5PSc3JyByPSc0JyBmaWxsPScjZDgyMzJhJyBzdHJva2U9JyM3YTBkMTInLz48cGF0aCBkPSdNLTExIC0xTDExIDE1TTExIC0xTC0xMSAxNScgc3Ryb2tlPScjYzAzOTJiJyBzdHJva2Utd2lkdGg9JzMnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcvPjwvZz48L3N2Zz4=",
      "ratio": 1,
      "breite": 96,
      "align": "mitte",

@@ -426,18 +426,18 @@
      "Beobachtet die Scherben und rechnet das verlorene Gewicht aus.",
      "Vierergruppe",
      "Protokollblatt, Waage vorn",
-     "Fertig, wenn beide Spalten und die Gewichtsrechnung stehen.",
+     "Fertig, wenn beide Zeitspalten, die Gewichtsrechnung und Aufgabe 3 stehen.",
      "Vergleicht mit dem Nachbartisch.",
      "Scherbenbad und Wiegen"
     ],
     "teile": [
      {
       "n": "Basis",
-      "t": "Schreibt ein Wort je Glas: „Blasen“, „zerfällt“, „bleibt“. Legt die Zustandskarte dazu."
+      "t": "Schreibt ein Wort je Glas, zum Beispiel „Blasen“, „zerfällt“ oder „bleibt“, und legt die Zustandskarte dazu. Den Gewichtsunterschied rechnet ihr zu zweit, dann folgt Aufgabe 3."
      },
      {
       "n": "Erweitert",
-      "t": "Rechnet den Gewichtsunterschied und erklärt, warum die trockene Scherbe trotzdem zerfällt."
+      "t": "Rechnet den Gewichtsunterschied allein, löst Aufgabe 3 und vermutet in der Gruppe, warum die trockene Scherbe zerfällt, obwohl das Wasser weg war."
      }
     ]
    },
@@ -455,13 +455,17 @@
     "tz": [
      3
     ],
-    "lehrer": "Fragt: „Warum ist die gebrannte Scherbe ganz geblieben?“\nMalt drei Kreise als Tonteilchen. Zeigt: Feucht liegt Wasser um die Teilchen. Trocken ist das Wasser weg, sie liegen nur aneinander.\nErklärt: „Im Ofen, bei etwa 900 Grad, schmelzen sie an den Rändern zusammen. Dann kann Wasser sie nicht mehr trennen.“\nSagt: „Aber die Scherbe saugt noch Wasser. Dicht wird sie erst mit der Glasur.“",
-    "kinder": "Erklären zuerst selbst: „Die Hitze hat sie zusammengeklebt.“\nSpielen mit den Händen: drei Kinder stehen nah beieinander, halten sich erst nur lose, dann fest.\nErgänzen den Satz: „Trocken ist Ton noch nicht fest, erst gebrannt ist er fest.“",
+    "lehrer": "Fragt: „Warum ist die gebrannte Scherbe ganz geblieben?“\nMalt drei Kreise als Tonteilchen. Zeigt: Feucht liegt Wasser um die Teilchen. Trocken ist das Wasser weg, sie liegen nur aneinander.\nErklärt: „Im Ofen, bei etwa 900 Grad, schmelzen sie an den Rändern zusammen. Dann kann Wasser sie nicht mehr trennen.“\nSagt: „Aber die Scherbe saugt noch Wasser. Dicht wird sie erst mit der Glasur.“\nSagt: „Schreibt jetzt Aufgabe 4: Warum zerfällt die eine Scherbe und die andere nicht?“ Basis darf den Satz „Trocken ist noch nicht fest“ nutzen.",
+    "kinder": "Erklären zuerst selbst: „Die Hitze hat sie zusammengeklebt.“\nSpielen mit den Händen: drei Kinder stehen nah beieinander, halten sich erst nur lose, dann fest.\nErgänzen den Satz: „Trocken ist Ton noch nicht fest, erst gebrannt ist er fest.“\nSchreiben die Erklärung zu Aufgabe 4 auf das Protokollblatt.",
     "medien": [
      {
       "typ": "karten",
       "ref": "k3",
       "name": "Tafelbild"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1"
      }
     ],
     "kommentar": "Die Zeichnung mit den Teilchen verbindet den Befund mit einer Ursache. Das Spiel mit den Händen macht „zusammenschmelzen“ begreifbar, ohne Hitze."
@@ -546,7 +550,7 @@
     "kommentar": "Der Blick auf sehr alte Gefäße gibt dem Versuch Bedeutung. Die Kinder begründen mit ihrer eigenen Beobachtung."
    }
   ],
-  "material": "Je Vierergruppe (6 Gruppen): 1 feuchtes, 1 getrocknetes und 1 gebranntes Tonquadrat zum Vergleichen (5 x 5 cm, 5 mm dick, alle mit derselben Form ausgestochen), dazu 1 getrocknetes und 1 gebranntes Quadrat fürs Wasser, 2 Gläser mit Wasser, 1 feuchtes Tuch, 1 Tablett\nLehrkraft: 1 Tonkugel (vor Tagen gewogen, jetzt trocken), Küchenwaage, Dokumentenkamera, Eimer für den Tonschlamm\nJe Kind: 2 Arbeitsblätter, Bleistift",
+  "material": "Je Vierergruppe (6 Gruppen): 1 feuchtes, 1 getrocknetes und 1 gebranntes Tonquadrat zum Vergleichen (5 x 5 cm, 5 mm dick, alle mit derselben Form ausgestochen), dazu 1 getrocknetes und 1 gebranntes Quadrat fürs Wasser, 1 gebranntes Quadrat für die Reserve, 2 Gläser mit Wasser, 1 feuchtes Tuch, 1 Tablett\nLehrkraft: 1 Tonkugel (vor Tagen gewogen, jetzt trocken), Küchenwaage, Dokumentenkamera, Eimer für den Tonschlamm\nJe Kind: 2 Arbeitsblätter, Bleistift",
   "notizen": "Plan B\n– Kein gebrannter Ton: eine Töpferei oder Kunstschule um Schrühscherben bitten, sonst die Stunde verschieben.\n– Die trockene Scherbe zerfällt zu langsam: dünnere Scherben nehmen, vorher ausprobieren.\nErwartetes Ergebnis\n– Beide geben Blasen ab. Die getrocknete löst sich an den Rändern und zerfällt, die gebrannte bleibt ganz. Die trockene Kugel ist deutlich leichter.\nSicherheit und Ordnung\n– Trockenen Ton nicht reiben oder pusten, Staub nass wischen.\n– Schlamm in den Eimer, nicht in den Abfluss.\n– Gebrannte Kanten vorher prüfen, Hände waschen und eincremen.",
   "sachanalyse": "Trocknen\n– Feuchter Ton ist plastisch, weil Wasser die Tonplättchen wie eine Haut umgibt [[dgk 7]]\n– Beim Trocknen verdunstet Wasser, der Formling wird leichter, spröder und kleiner [[dgk 8]]\n– Die getrockneten Teilchen haben etwa die Festigkeit von Kreide [[dgk 8]]\n– Einseitige Zugluft lässt Stücke unterschiedlich schnell trocknen und führt zu Rissen [[dgk 16]]\nBrennen\n– Zum Verfestigen im Rohbrand werden Temperaturen um 900 °C erreicht [[dgk 17]]\n– Der Scherben ist danach fest, weil er an den Korngrenzen zusammengeschmolzen ist [[dgk 17]]\n– Feldspat wirkt als Flussmittel und löst Quarz- und Tonplättchen an den Korngrenzen an [[dgk 8]]\n– Nach dem Rohbrand saugt der Scherben stark Wasser und ist noch nicht wasserdicht [[dgk 17]]\n– Eine Glasur dient zum Abdichten und Verschönern [[dgk 18]]\n– Noch feuchte Rohlinge dürfen nicht in den Ofen, weil Teile abplatzen können [[dgk 16]]\nWissen\n– Die ältesten bisher gefundenen Keramikgefäße sind etwa 15 000 Jahre alt [[dmkeram]]\n– Nach Tonarbeiten und Reinigung wird eine Hautcreme verwendet, weil Ton die Haut stark entfettet [[dgk 10]]",
   "lernvoraussetzungen": "Die Kinder haben Ton schon einmal geformt oder kneten gekannt. Sie können vermuten, beobachten und mit dreistelligen Zahlen minus rechnen. Die Wörter trocknen und brennen kennen sie nur ungefähr.",
@@ -608,7 +612,7 @@
   },
   "vorher": [
    {
-    "t": "Aus demselben Ton 5 x 5 cm große, 5 mm dicke Quadrate ausstechen: 6 für feucht (bleiben verpackt), etwa 30 zum Trocknen; davon 15 in einer Töpferei oder im Schulofen schrühen lassen",
+    "t": "Aus demselben Ton 5 x 5 cm große, 5 mm dicke Quadrate ausstechen: 6 für feucht (bleiben verpackt), etwa 40 zum Trocknen; davon 20 in einer Töpferei oder im Schulofen schrühen lassen",
     "tage": 21
    },
    {
@@ -720,7 +724,7 @@
    "zugang": "Die gleiche Ausstechform zeigt das Schrumpfen auf einen Blick. Die Scherben im Glas liefern ein überraschendes Bild, und die Waage macht das verschwundene Wasser als Zahl greifbar.",
    "reduktion": "Ausgewählt sind drei Zustände und der Rohbrand. Lederharter Zustand, Glasurbrand, Kristallwasser und Temperaturstufen bleiben weg. „Zusammenschmelzen an den Rändern“ ist eine Vereinfachung des Sinterns, die den Kern trifft: Die Verbindung entsteht durch Hitze und nicht durch Trocknen.",
    "methodik": "Zuerst der Vergleich, dann die Vermutung, weil die Kinder dafür Erfahrungen brauchen. Die Wartezeit im Glas füllt das Wiegen. Die Erklärung kommt nach dem Befund, damit die Teilchenzeichnung etwas Gesehenes erklärt. Das Blatt zu den Handlungen sichert, was beim nächsten Tonstück zu beachten ist.",
-   "diff": "Alle vergleichen, beobachten und ordnen. Basis arbeitet mit Wort- und Bildkarten und einem Wort je Glas, Erweitert rechnet, erklärt den Ofen und die Trockenrisse. Entschieden wird im Gespräch nach dem Versuch: Wer nur „sie war heiß“ sagt, bekommt die Zustandskarten und die Frage, wo das Wasser geblieben ist.",
+   "diff": "Alle vergleichen, beobachten und ordnen. Basis arbeitet mit Zustandskarten und einem Wort je Glas und rechnet zu zweit. Erweitert rechnet den Gewichtsunterschied allein und erklärt beim zweiten Blatt Ofenverbot und Trockenrisse. Entschieden wird im Gespräch nach dem Versuch: Wer nur „sie war heiß“ sagt, bekommt die Zustandskarten und die Frage, wo das Wasser geblieben ist.",
    "schwierig": "Die Kinder halten trockenen Ton für fertig: auf das Glas zeigen und fragen, was sie sehen. Sie rühren oder heben die Scherbe an: nur schauen erlauben, sonst zerbröselt alles sofort. „Gebrannt heißt dicht“: Tropfenprobe aus der Reserve zeigen."
   },
   "ziele": [

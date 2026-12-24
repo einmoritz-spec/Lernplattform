@@ -201,7 +201,7 @@
      "ga",
      "ea"
     ],
-    "ort": "Tischgruppen",
+    "ort": "draußen",
     "methoden": [
      "Schreiben",
      "Aufgaben bearbeiten"
@@ -209,8 +209,8 @@
     "tz": [
      2
     ],
-    "lehrer": "Verteilt das Blatt „Unser Pflegeauftrag“ und zeigt Aufgabe 2: Handgriff, Zeitpunkt und Weil-Satz.\nSagt: „Schreibt so, dass jemand, der nie im Garten war, es nachmachen kann.“\nGeht zu den Teams und liest mit: „Steht da, wann man es tut? Was sagt euer Weil?“\nHilft schwächeren Schreibern mit den Wortkarten.",
-    "kinder": "Schreiben den Pflegeauftrag ihrer Kultur: Was tue ich, wann, und warum.\nEinigen sich im Team auf den Weil-Satz und prüfen, ob der Auftrag ohne Vorwissen zu verstehen ist.",
+    "lehrer": "Lässt zuerst die Hände waschen. Verteilt das Blatt „Unser Pflegeauftrag“ mit Schreibunterlagen am Gartentisch oder neben den Beeten und zeigt Aufgabe 2: Handgriff, Zeitpunkt und Weil-Satz.\nSagt: „Schreibt so, dass jemand, der nie im Garten war, es nachmachen kann.“\nGeht zu den Teams und liest mit: „Steht da, wann man es tut? Was sagt euer Weil?“\nHilft schwächeren Schreibern mit den Wortkarten.",
+    "kinder": "Waschen die Hände und setzen sich im Team zusammen.\nSchreiben den Pflegeauftrag ihrer Kultur: Was tue ich, wann, und warum.\nEinigen sich im Team auf den Weil-Satz und prüfen, ob der Auftrag ohne Vorwissen zu verstehen ist.",
     "medien": [
      {
       "typ": "blatt",
@@ -259,8 +259,8 @@
      1,
      3
     ],
-    "lehrer": "Erklärt die Regel: „Der Experte erklärt, das Lernteam macht. Die Hände des Experten bleiben auf dem Rücken.“\nStartet Runde 1 mit den Paaren: A1 und B1, B2 und C1, C2 und A2. Erst 6 Minuten am Beet des einen Teams, dann 6 Minuten am Beet des anderen.\nRunde 2: A1 und C1, B1 und C2, A2 und B2. So hat am Ende jedes Team alle drei Handgriffe gesehen.\nHört zu und fragt nach: „Hat das Lernteam den Grund verstanden? Lasst es selbst sagen.“",
-    "kinder": "Die Experten erklären mit ihrem Auftrag und zeigen mit dem Finger.\nDas Lernteam führt den Handgriff an einer noch unbearbeiteten Stelle aus und wiederholt den Grund in eigenen Worten.\nDann wechseln die Rollen.",
+    "lehrer": "Erklärt die Regel: „Der Experte erklärt, das Lernteam macht. Die Hände des Experten bleiben auf dem Rücken.“\nStartet Runde 1 mit den Paaren: A1 und B1, B2 und C1, C2 und A2. Erst 5 Minuten am Beet des einen Teams, dann 5 Minuten am Beet des anderen. Danach 2 Minuten: Jedes Kind schreibt Aufgabe 3.\nRunde 2: A1 und C1, B1 und C2, A2 und B2. Auch hier 5 und 5 Minuten, dann Aufgabe 3 ergänzen. So hat am Ende jedes Team alle drei Handgriffe gesehen.\nHört zu und fragt nach: „Hat das Lernteam den Grund verstanden? Lasst es selbst sagen.“",
+    "kinder": "Die Experten erklären mit ihrem Auftrag und zeigen mit dem Finger.\nDas Lernteam führt den Handgriff an einer noch unbearbeiteten Stelle aus und wiederholt den Grund in eigenen Worten.\nDann wechseln die Rollen. Nach jeder Runde schreiben alle in Aufgabe 3, was sie gelernt haben.",
     "medien": [
      {
       "typ": "blatt",
@@ -317,7 +317,7 @@
     "tz": [
      4
     ],
-    "lehrer": "Legt die drei Dinge vom Anfang wieder hin und dazu die Gründekarten Luft, Dunkelheit, Platz.\nFragt: „Welcher Grund gehört zu welcher Pflanze? Wer hat eine andere Idee?“\nHält am Tafelbild fest: Tomate ausgeizen, Luft, weniger Braunfäule. Kartoffel anhäufeln, Dunkelheit, mehr Knollen und keine grünen. Radieschen vereinzeln, Platz.\nLässt Aufgabe 4 ausfüllen und sagt: „In drei Wochen vergleichen wir die Radieschenreihen. Wir tragen unsere Beobachtung in Aufgabe 6 ein.“",
+    "lehrer": "Legt die drei Dinge vom Anfang wieder hin und dazu die Gründekarten Luft, Dunkelheit, Platz.\nFragt: „Welcher Grund gehört zu welcher Pflanze? Wer hat eine andere Idee?“\nHält am Tafelbild fest: Tomate ausgeizen, Luft, weniger Braunfäule. Kartoffel anhäufeln, Dunkelheit, mehr Knollen und keine grünen. Radieschen vereinzeln, Platz.\nLässt Aufgabe 4 ausfüllen und sagt: „In drei Wochen vergleichen wir die Radieschenreihen. Wir tragen unsere Beobachtung in Aufgabe 6 und 7 ein.“",
     "kinder": "Legen die Gründekarten zu den Pflanzen und begründen die Zuordnung.\nSchreiben in Aufgabe 4 zu jeder Pflanze den Grund.\nPrüfen die Vermutungen vom Anfang: Was stimmte?",
     "medien": [
      {
@@ -357,7 +357,7 @@
      },
      {
       "n": "Erweitert",
-      "t": "Schreibt, welche Maßnahme vor allem Krankheit vorbeugt und welche den Ertrag erhöht."
+      "t": "Schreibt in Aufgabe 5, welche Maßnahme vor allem Krankheit vorbeugt und welche den Ertrag erhöht."
      }
     ]
    },
@@ -459,11 +459,11 @@
   "vorher": [
    {
     "t": "Kartoffeln setzen (etwa 70 cm Reihenabstand, 30 cm Abstand in der Reihe, 10 cm tief) und Triebe etwa 15 cm hoch wachsen lassen",
-    "tage": 60
+    "tage": 45
    },
    {
     "t": "Radieschen in 4 Reihen zu je 1,20 m dicht säen, damit die Keimlinge sich drängeln",
-    "tage": 18
+    "tage": 14
    },
    {
     "t": "Tomatenpflanzen am Stab nicht mehr ausgeizen, damit für jedes Team Seitentriebe da sind",
@@ -493,7 +493,7 @@
     "art": "karten",
     "gr": "gross",
     "stufe": "",
-    "saetze": 1,
+    "saetze": 2,
     "liste": [
      {
       "v": "Tomate am Stab: Ausgeizen. Suche den kleinen Trieb in der Blattachsel und brich ihn ab, immer wieder im Sommer. Der Haupttrieb bleibt! Grund: Die Pflanze bleibt luftig, das beugt Braunfäule vor. Danach Hände waschen.",
@@ -518,7 +518,7 @@
     "art": "karten",
     "gr": "klein",
     "stufe": "",
-    "saetze": 3,
+    "saetze": 6,
     "liste": [
      {
       "v": "der Seitentrieb",
@@ -601,7 +601,7 @@
     "id": "k4",
     "name": "Tafelbild",
     "art": "text",
-    "text": "Weg damit, damit mehr wächst?\n\nTomate          ausgeizen          Luft          weniger Braunfäule\nKartoffel          anhäufeln          Dunkelheit          mehr Knollen, keine grünen\nRadieschen          vereinzeln          Platz          jede Pflanze hat Raum"
+    "text": "Weg damit, damit mehr wächst?\n\nTomate   ausgeizen   Luft   weniger Braunfäule\nKartoffel   anhäufeln   Dunkelheit   mehr Knollen, keine grünen\nRadieschen   vereinzeln   Platz   jede Pflanze hat Raum"
    }
   ],
   "reserve": {
@@ -669,7 +669,7 @@
     },
     {
      "anw": "Unsere Kultur: Kreise ein.",
-     "loesung": "Zum Beispiel: Radieschen.",
+     "loesung": "",
      "niveau": 0,
      "z": 0,
      "lin": "",
@@ -692,7 +692,7 @@
     },
     {
      "anw": "Schreibe unseren Pflegeauftrag.",
-     "loesung": "Radieschen: alle 3 cm eine Pflanze, wenn es eng wird, weil jede Platz braucht.",
+     "loesung": "Siehe Stationskarte: Handgriff, Zeitpunkt, Grund.",
      "niveau": 0,
      "z": 0,
      "lin": "",
@@ -789,14 +789,6 @@
     {
      "anw": "Was war anders? Warum ist das so?",
      "loesung": "Zum Beispiel: dicker, weil mehr Platz.",
-     "niveau": 0,
-     "z": 3,
-     "lin": "4",
-     "typ": "aufgabe"
-    },
-    {
-     "anw": "Was willst du auf einem Beet selbst so machen? Schreibe mit Grund.",
-     "loesung": "Eigene Antwort.",
      "niveau": 0,
      "z": 3,
      "lin": "4",

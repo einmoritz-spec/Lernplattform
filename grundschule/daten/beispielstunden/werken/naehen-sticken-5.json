@@ -174,7 +174,7 @@
      },
      {
       "n": "Erweitert",
-      "t": "Eigenen Buchstaben entwerfen und das Feld daneben für eine verbesserte Form nutzen."
+      "t": "Eigenen Buchstaben entwerfen, das Feld daneben für eine verbesserte Form nutzen und in Aufgabe 5 einen Rand planen."
      }
     ]
    },
@@ -192,12 +192,12 @@
     "tz": [
      3
     ],
-    "lehrer": "Steckt an einer großen Lochpappe mit dicker Schnur ein Kreuz in vier Schritten und spricht mit: „1 hoch unten links, 2 runter oben rechts, 3 hoch unten rechts, 4 runter oben links.“\nStickt absichtlich ein Kreuz falsch herum daneben. „Was ist anders?“\nZeigt das Verstechen: hinten den Faden unter zwei Stiche schieben.\nVereinbart die Nadelregeln: „Stumpfe Nadel, im Sitzen, Nadel ins Nadelkissen, nie in den Mund.“",
+    "lehrer": "Zieht an der großen Lochpappe mit dicker Schnur ein Kreuz in vier Schritten und spricht mit: „1 hoch unten links, 2 runter oben rechts, 3 hoch unten rechts, 4 runter oben links.“\nStickt absichtlich ein Kreuz falsch herum daneben. „Was ist anders?“\nZeigt das Verstechen: hinten den Faden unter zwei Stiche schieben.\nVereinbart die Nadelregeln: „Stumpfe Nadel, im Sitzen, Nadel ins Nadelkissen, nie in den Mund.“",
     "kinder": "Sprechen die vier Schritte mit und machen die Bewegung in der Luft.\nVergleichen: „Beim zweiten läuft der obere Strich anders.“\nWiederholen die Nadelregeln.",
     "medien": [
      {
       "typ": "frei",
-      "name": "Lochpappe A3 mit 1-cm-Lochraster und dicker Schnur"
+      "name": "Pappe A3 mit zwei Lochquadraten (8 cm) und dicke Schnur"
      },
      {
       "typ": "karten",
@@ -220,8 +220,8 @@
     "tz": [
      3
     ],
-    "lehrer": "Gibt Stoff oder Stickkarton, Faden und Nadeln abgezählt aus. Hilft beim Einfädeln und beim Endknoten.\nSagt: „Zähle erst das Feld in der Mitte ab, dann beginnst du unten links.“\nGeht herum und fragt: „Welcher Stich liegt oben? Zeig mir auf deinem Plan, wo du bist.“\nLässt nach 20 Minuten die Hände ausschütteln und den Blick in die Ferne richten.",
-    "kinder": "Fädeln ein, sticken Kreuz für Kreuz nach Plan.\nVerstechen den Faden hinten, wenn er kurz wird, und nehmen einen neuen.\nFragen bei Knoten das Partnerkind, dann die Lehrkraft.",
+    "lehrer": "Gibt Stoff oder Stickkarton, Faden und Nadeln abgezählt aus. Die erste Nadel ist schon eingefädelt. Hilft beim nächsten Faden mit Einfädler und Endknoten.\nSagt: „Zähle erst das Feld in der Mitte ab, dann beginnst du unten links.“\nGeht herum und fragt: „Welcher Stich liegt oben? Zeig mir auf deinem Plan, wo du bist.“\nLässt nach 20 Minuten die Hände ausschütteln und den Blick in die Ferne richten.",
+    "kinder": "Sticken Kreuz für Kreuz nach Plan.\nVerstechen den Faden hinten, wenn er kurz wird, und nehmen einen neuen.\nFragen bei Knoten das Partnerkind, dann die Lehrkraft.",
     "medien": [
      {
       "typ": "blatt",
@@ -245,11 +245,11 @@
     "teile": [
      {
       "n": "Basis",
-      "t": "Stickkarton mit 1-cm-Lochraster und vorgezeichnetem Buchstabenfeld, L, I oder T. Ein Kreuz braucht hier etwa 5 cm Faden. Beim ersten Mal hilft die Lehrkraft beim Einfädeln."
+      "t": "Stickkarton mit 1-cm-Lochraster und vorgezeichnetem Buchstabenfeld, L, I oder T. Ein Kreuz braucht hier etwa 5 cm Faden. Beim zweiten Faden hilft die Lehrkraft beim Einfädeln."
      },
      {
       "n": "Erweitert",
-      "t": "Stickstoff mit 5-mm-Raster, eigener Buchstabe in Farbe eins, dann selbst entworfener Rand in Farbe zwei mit wiederholtem Muster."
+      "t": "Stickstoff mit 5-mm-Raster, eigener Buchstabe in Farbe eins. Wer damit fertig ist, stickt den selbst entworfenen Rand in Farbe zwei mit wiederholtem Muster."
      }
     ]
    },
@@ -320,7 +320,7 @@
     "kommentar": "Der Rückgriff auf die Frage vom Anfang verbindet die eigene Arbeit mit dem Unterschied zwischen Halten und Schmücken."
    }
   ],
-  "material": "Je Kind (etwa 16 Kinder): 1 Stück grober Stickstoff mit zählbarem Raster von etwa 5 mm (Kinderstramin, 8 x 15 cm). Je Kind: Stickgarn in 2 Farben (60-cm-Stücke, mindestens 3), 1 stumpfe Sticknadel, Nadelkissen, Kinderschere\nBasis (etwa 8 Kinder): Stickkarton mit 1-cm-Lochraster, vorgestochen, statt Stoff\nLehrkraft: Lochpappe A3 mit dicker Schnur, 2 Stoffstücke mit Vorstichnaht, 1 mit gesticktem Herz, fertiges Lesezeichen, Ersatznadeln, Einfädler",
+  "material": "Für 24 Kinder, je Kind: Stickgarn in 2 Farben (60-cm-Stücke, mindestens 3), 1 stumpfe Sticknadel, Nadelkissen, Kinderschere\nErweitert (etwa 16 Kinder): je 1 Stück grober Stickstoff mit zählbarem Raster von etwa 5 mm (Kinderstramin, 8 x 15 cm)\nBasis (etwa 8 Kinder): je 1 Stickkarton mit 1-cm-Lochraster, vorgestochen, statt Stoff\nLehrkraft: Pappe A3 mit zwei großen Lochquadraten (Seitenlänge etwa 8 cm) und dicke Schnur, 2 Stoffstücke mit Vorstichnaht, 1 mit gesticktem Herz, fertiges Lesezeichen, Ersatznadeln, Einfädler",
   "notizen": "Plan B\n– Zeit reicht nicht: Stickstücke beschriftet in einen Umschlag, Fertigsticken in der nächsten Stunde oder Freiarbeit.\n– Faden verknotet: Nadel frei hängen lassen, damit er sich aufdreht, oder neu beginnen.\nErwartetes Ergebnis\n– Ein lesbarer Buchstabe mit gleich gerichteten Kreuzen. Ein L hat 11 Kreuze, ein I 7, ein T 11.\nSicherheit\n– Nur stumpfe Nadeln, Nadeln vorher und nachher zählen.\n– Nadel nie in den Mund oder in die Kleidung stecken, beim Weitergeben ins Kissen.\nOrganisation\n– Werkstücke mit Namen auf Klebeband beschriften.",
   "sachanalyse": "Sticken\n– Beim Sticken entsteht ein Muster, indem mit der Nadel eingezogene Fäden neben- und übereinandergelegt werden [[dwstick]]\n– Der Kreuzstich ist ein Zierstich aus sich schräg kreuzenden Fäden [[dwkreuz]]\n– Nähen verbindet zwei Stoffteile durch Stiche mit Nadel und Faden fest [[dwnaehen]]\n– Ein Stich kann als Zweckstich oder als Zierstich dienen, manche Stickstiche erfüllen beides [[lpwe10 14]]\nDer zählbare Stoff\n– Zählbar sind leinenbindige Stoffe wie Aida oder Rupfen [[lpwe10 14]]\n– Der Fadenlauf ist die Webrichtung, also die Richtung der Längsfäden im Gewebe [[dwfadlf]]\n– Gestaltet wird auch durch den Wechsel der Farbe und das Ändern der Größe der Stiche [[lpwe10 14]]\nVorbereiten und Sichern\n– Der Faden wird zugeschnitten, eingefädelt und mit einem Endknoten versehen [[lpwe26 13]]\n– Fadenanfang und Fadenende werden vernäht oder verstochen [[lpwe26 13]]\nSticken im Unterricht\n– Die österreichische Handreichung nennt für die 3. Schulstufe Zierstiche und Nutzstiche [[oot 20, 21]]",
   "lernvoraussetzungen": "Die Kinder haben schon mit Nadel und Faden gearbeitet oder gefädelt und können bis 100 rechnen. Sie brauchen beim Einfädeln und beim Endknoten teils Hilfe.",
@@ -384,7 +384,7 @@
     "tage": 7
    },
    {
-    "t": "Stickkarton für die Basis mit 1-cm-Raster vorstechen und je Karte ein Feld von 5 mal 7 Löcherpaaren markieren",
+    "t": "Stickkarton für die Basis mit 1-cm-Raster vorstechen und je Karte ein Feld von 5 mal 7 Kästchen markieren (6 mal 8 Löcher)",
     "tage": 3
    },
    {
@@ -392,7 +392,11 @@
     "tage": 2
    },
    {
-    "t": "2 Lappen mit Vorstichnaht, 1 Herz und 1 Musterlesezeichen vorbereiten, Lochpappe mit Schnur bereitlegen",
+    "t": "2 Lappen mit Vorstichnaht, 1 Herz und 1 Musterlesezeichen vorbereiten, die große Lochpappe mit Schnur bereitlegen",
+    "tage": 1
+   },
+   {
+    "t": "24 Nadeln mit dem ersten Faden einfädeln, einen Endknoten machen und in die Nadelkissen stecken",
     "tage": 1
    },
    {
@@ -530,8 +534,8 @@
     },
     {
      "typ": "aufgabe",
-     "anw": "Zähle deine Kreuze. Ein Kreuz braucht auf Stoff etwa 3 cm Faden. Reicht ein Faden von 60 cm? Rechne.",
-     "loesung": "Zum Beispiel: 16 Kreuze · 3 cm = 48 cm. 48 cm ist weniger als 60 cm, also reicht der Faden. Bei mehr als 20 Kreuzen braucht man einen zweiten Faden.",
+     "anw": "Zähle deine Kreuze. Ein Kreuz braucht auf Stoff etwa 3 cm Faden, auf Karton etwa 5 cm. Reicht ein Faden von 60 cm? Rechne.",
+     "loesung": "Stoff, z. B.: 16 · 3 cm = 48 cm, der Faden reicht (bis 20 Kreuze).\nKarton, L: 11 · 5 cm = 55 cm, es reicht knapp (bis 12 Kreuze).",
      "niveau": 0,
      "z": 4,
      "lin": "k5"

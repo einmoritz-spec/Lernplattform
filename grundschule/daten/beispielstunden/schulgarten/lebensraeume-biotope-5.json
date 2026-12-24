@@ -114,7 +114,7 @@
     "tz": [
      1
     ],
-    "lehrer": "Führt an einem sonnigen Vormittag zu den drei Messstellen: eine sonnige Steinplatte, nackte Erde, ein dichtes Thymianpolster.\nFragt: „Wer würde hier wohnen wollen? Wo ist es am wärmsten?“ Lässt kurz die Hand über die Stellen halten, ohne zu berühren.\nLässt die Vermutung mit 1, 2, 3 auf dem Bogen ordnen.\nLegt die drei Thermometer auf und sagt: „Sie warten jetzt.“\nLegt ein Salatblatt und ein Hauswurzblatt nebeneinander auf den sonnigen Stein: „Die schauen wir später an.“",
+    "lehrer": "Führt an einem sonnigen Vormittag zu den drei Messstellen: eine sonnige Steinplatte, nackte Erde, ein dichtes Thymianpolster.\nFragt: „Wer würde hier wohnen wollen? Wo ist es am wärmsten?“ Lässt kurz die Hand über die Stellen halten, ohne zu berühren.\nLässt die Vermutung mit 1, 2, 3 auf dem Bogen ordnen.\nLegt an jeder Stelle den Fühler eines Thermometers flach an und ein weißes Kärtchen als Schattendach darüber. Sagt: „Alle drei gleich. Jetzt warten sie.“\nLegt ein Salatblatt und ein Hauswurzblatt nebeneinander auf den sonnigen Stein: „Die schauen wir später an.“",
     "kinder": "Vermuten: „Der Stein“, „Die Erde, weil sie dunkel ist“.\nOrdnen mit Zahlen und sagen einem Nachbarkind den Grund.\nMerken sich, wo Salat und Hauswurz liegen.",
     "medien": [
      {
@@ -177,7 +177,7 @@
      "Vergleicht die Blätter und schreibt ihre Merkmale auf.",
      "In der Vierergruppe: zwei schauen, eines liest vor, eines schreibt",
      "Merkmalkarten, Pflanzenkarten",
-     "Fertig, wenn alle vier Zeilen und eine Erklärung stehen.",
+     "Fertig, wenn alle vier Zeilen ausgefüllt sind.",
      "Ein Kind je Gruppe nennt ein Merkmal.",
      "Töpfe und Bogen"
     ],
@@ -206,7 +206,7 @@
     "tz": [
      1
     ],
-    "lehrer": "Führt die Klasse zurück: Je zwei Gruppen lesen ein Thermometer ab, ohne es zu verschieben.\nSchreibt die drei Zahlen an und fragt: „Stimmt eure Vermutung?“\nFragt: „Warum ist es im Polster anders als auf dem Stein?“\nPrüft: Stein nur anfassen, wenn die Lehrkraft ihn gefühlt hat.",
+    "lehrer": "Führt die Klasse zurück: Je zwei Gruppen lesen ein Thermometer ab, ohne es zu verschieben.\nSchreibt die drei Zahlen an und fragt: „Stimmt eure Vermutung?“\nFragt: „Warum ist es im Polster anders als auf dem Stein?“\nFühlt selbst zuerst den Stein. Erst dann dürfen die Kinder ihn kurz anfassen.",
     "kinder": "Lesen ab und tragen die Zahlen ein.\nVergleichen mit der Rangfolge vom Anfang.\nVermuten: „Die Pflanzen machen Schatten.“",
     "medien": [
      {
@@ -363,12 +363,12 @@
      2,
      4
     ],
-    "lehrer": "Holt die Klasse zum Stein mit den Blättern: „Was ist mit Salat und Hauswurz passiert?“\nLässt die Beobachtung aufschreiben.\nGibt jeder Gruppe ein Schildstäbchen: „Wo soll eure Schale stehen, und warum?“\nBegleitet beim Aufstellen an einem sonnigen Platz.",
-    "kinder": "Halten beide Blätter hoch: „Der Salat ist schlapp, die Hauswurz noch fest.“\nSchreiben den Schildsatz und stellen die Schale in die Sonne.",
+    "lehrer": "Holt die Klasse zum Stein mit den Blättern: „Was ist mit Salat und Hauswurz passiert?“\nLässt die Beobachtung aufschreiben.\nFragt: „Warum hält die Hauswurz durch?“\nGibt jeder Gruppe eine Schildkarte in einer Hülle am Holzstab: „Wo soll eure Schale stehen, und warum?“\nBegleitet beim Aufstellen an einem sonnigen Platz.",
+    "kinder": "Halten beide Blätter hoch: „Der Salat ist schlapp, die Hauswurz noch fest.“\nErklären: „Ihr Blatt ist dick, da bleibt Wasser drin.“\nSchreiben den Schildsatz und stellen die Schale in die Sonne.",
     "medien": [
      {
       "typ": "frei",
-      "name": "die beiden Blätter, 6 Schildstäbchen, 6 wasserfeste Stifte"
+      "name": "die beiden Blätter, 6 Schildkarten (A6) mit Hülle und Holzstab, 6 wasserfeste Stifte"
      },
      {
       "typ": "karten",
@@ -448,8 +448,8 @@
    ],
    "kommentar": "Lohnt sich, wenn eine Gruppe früh fertig ist. Die Merkmale werden auf neue Orte angewendet. Das Stundenziel ist auch ohne sie erreicht."
   },
-  "material": "6 Schalen mit Abzugsloch (etwa 30 cm), 6 Tonscherben, etwa 25 Liter Kalkschotter 0–16, 18 faustgroße Steine, etwas reifer Kompost\n6 Hauswurz, 6 Mauerpfeffer, 6 Thymian in kleinen Töpfen (sie werden erst untersucht und danach eingepflanzt)\n3 digitale Thermometer, Salatblätter (8), 12 Lupen, Handschuhe für alle, 6 Handschaufeln, Gießkanne\n6 Schildstäbchen, wasserfeste Stifte, Blätter b1, Klemmbretter",
-  "notizen": "Plan B\n– Bedeckt oder kühl: Messen trotzdem, die Unterschiede sind dann kleiner; die Kinder notieren das Wetter. Das Salatblatt braucht dann länger, notfalls am Ende des Tages ansehen.\n– Kein Kalkschotter: Splitt oder Sand mit Steinen, im Schild als Modell benennen.\nErwartetes Ergebnis\n– Meist ist der sonnige Stein am wärmsten, das Polster am kühlsten. Der Salat welkt deutlich, die Hauswurz kaum.\nSicherheit\n– Mauerpfeffer nur mit Handschuhen, nichts in den Mund.\n– Heiße Steine prüft die Lehrkraft vor dem Anfassen. Schwere Steine nur mit zwei Händen, niemand wirft.\n– Händewaschen am Ende.\nOrganisation\n– Schalen nach zwei Wochen ansehen, nur bei längerer Trockenheit sparsam gießen.",
+  "material": "6 Schalen mit Abzugsloch (etwa 30 cm), 6 Tonscherben, etwa 25 Liter Kalkschotter 0–16, 18 faustgroße Steine, etwas reifer Kompost\n6 Hauswurz, 6 Mauerpfeffer, 6 Thymian in kleinen Töpfen (sie werden erst untersucht und danach eingepflanzt)\n3 gleiche digitale Thermometer mit Fühler, 3 weiße Kärtchen als Schattendach, Salatblätter (8), 12 Lupen, Handschuhe für alle, 6 Handschaufeln, Gießkanne\n6 Schildkarten (A6) mit Klarsichthülle und Holzstab, wasserfeste Stifte, Blätter b1, Klemmbretter",
+  "notizen": "Plan B\n– Bedeckt oder kühl: Messen trotzdem, die Unterschiede sind dann kleiner; die Kinder notieren das Wetter. Das Salatblatt braucht dann länger, notfalls am Ende des Tages ansehen.\n– Kein Kalkschotter: Splitt oder Sand mit Steinen, im Schild als Modell benennen.\nErwartetes Ergebnis\n– Ohne Schattendach heizt die Sonne den Fühler selbst auf, dann stimmen die Unterschiede nicht.\n– Meist ist der sonnige Stein am wärmsten, das Polster am kühlsten. Der Salat welkt deutlich, die Hauswurz kaum.\nSicherheit\n– Mauerpfeffer nur mit Handschuhen, nichts in den Mund.\n– Heiße Steine prüft die Lehrkraft vor dem Anfassen. Schwere Steine nur mit zwei Händen, niemand wirft.\n– Händewaschen am Ende.\nOrganisation\n– Schalen nach zwei Wochen ansehen, nur bei längerer Trockenheit sparsam gießen.",
   "sachanalyse": "Extreme Standorte\n– An extremen Standorten, etwa extrem trockenen oder heißen, brauchen Pflanzen und Tiere besondere Merkmale, um dort zu leben [[lkb 85–86]]\n– Besonders geeignet für solche Biotope sind südlich ausgerichtete, stark besonnte Bereiche wie Trockenmauern und Schotterbeete [[lkb 85–86]]\n– In die Fugen einer Trockenmauer passen zum Beispiel Thymian und Hauswurzarten [[lkb 86–87]]\nLeben zwischen Steinen\n– An heißen Tagen kann man die Temperaturen an Steinen, am Boden und in Pflanzenpolstern messen [[lkb 89]]\n– Die Pflanzen beeinflussen ihre Bedingungen auch selbst, zum Beispiel durch Beschattung [[lkb 89]]\n– Trockenmauern bieten Eidechsen Lebensraum, manche Wildbienen nisten in den Ritzen [[lkb 89]]\nSchotter ist nicht gleich Schotter\n– Wo wenig Erde und Wasser sind, können konkurrenzschwache, oft gefährdete Magerarten siedeln [[lkb 89]]\n– Pflanzen auf solchen Böden haben Anpassungen wie besondere Wuchsformen, starke Behaarung oder Wachsschichten [[lkb 90]]\n– Ein artenreiches Kalkschotterbeet ist etwas anderes als artenarme Flächen aus Kieseln oder gefärbtem Schotter mit wenigen Zierpflanzen [[lkb 90]]\n– Behaarte oder verkleinerte Blätter mit dicker Außenhaut schützen vor UV-Licht [[lkb 141]]",
   "lernvoraussetzungen": "Die Kinder können Zahlen bis 100 lesen und vergleichen und in Gruppen mit Rollen arbeiten. Thermometer ablesen wird kurz vorgemacht. Pflanzennamen müssen sie nicht kennen.",
   "lv": {
@@ -649,7 +649,7 @@
      {
       "v": "Salatblatt",
       "r": "",
-      "bild": "zeichen:essen"
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='black' stroke-width='3' stroke-linejoin='round'><path d='M50 90C20 80 8 62 16 46C8 34 22 20 34 26C36 10 64 10 66 26C78 20 92 34 84 46C92 62 80 80 50 90Z' fill='%23e8e8e8'/><path d='M50 96V24M50 72L28 52M50 72L72 52M50 52L34 36M50 52L66 36'/></svg>"
      }
     ]
    },
@@ -802,7 +802,7 @@
     },
     {
      "typ": "aufgabe",
-     "anw": "Welches Merkmal hilft beim Wassersparen? Erkläre an einer Pflanze.",
+     "anw": "Stern: Welches Merkmal hilft beim Wassersparen? Erkläre an einer Pflanze.",
      "loesung": "Der Mauerpfeffer hat kleine, dicke Blätter. Darin bleibt Wasser länger, und weniger Fläche gibt Wasser ab.",
      "niveau": 0,
      "z": 3,

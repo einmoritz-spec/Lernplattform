@@ -338,7 +338,7 @@
    }
   ],
   "material": "Für 24 Kinder (6 Gruppen): 1 Korb Gemüse, 1 Schale Erde, 300 Steinchen oder trockene Bohnen in 6 Schalen\n1 Plane, 4 m Schnur, 1 Metermaß, 10-l-Eimer mit reifem, gesiebtem Kompost, Lineale\nGeschlossene Gläser mit Hornspänen und Mineraldünger zum Ansehen, Stifte, Zielscheibe",
-  "notizen": "Plan B\n– Zeit knapp: das zweite Jahr ohne Kompost nur für das Tomatenbeet spielen.\n– Kein reifer Kompost: die Höhe mit trockener Blumenerde ohne Torf zeigen und so benennen.\nErwartetes Ergebnis\n– Konto nach Jahr 1: Tomaten 9, Salat 11, Bohnen 13. Nach Jahr 2 ohne Kompost: 3, 7, 11.\n– Eimer: 6 Beete zu 2 m² brauchen 12 Eimer, drei Beete 6 Eimer.\nSicherheit\n– Dünger nur im geschlossenen Glas zeigen, Kompost nur leicht feucht verteilen.\n– Wunden abdecken, danach Hände waschen.\nHinweis\n– Die Steinzahlen sind erfunden. Sie zeigen nur, dass Ernte und Rückgabe nicht gleich groß sein müssen.",
+  "notizen": "Plan B\n– Zeit knapp: das zweite Jahr ohne Kompost nur für das Tomatenbeet spielen.\n– Kein reifer Kompost: die Höhe mit trockener Blumenerde ohne Torf zeigen und so benennen.\nErwartetes Ergebnis\n– Konto nach Jahr 1: Tomaten 9, Salat 11, Bohnen 13. Nach Jahr 2 ohne Kompost: 3, 7, 11. Im dritten Jahr reicht es für die Tomaten nicht mehr.\n– Eimer: 6 Beete zu 2 m² brauchen 12 Eimer, drei Beete 6 Eimer.\nSicherheit\n– Dünger nur im geschlossenen Glas zeigen, Kompost nur leicht feucht verteilen.\n– Wunden abdecken, danach Hände waschen.\nHinweis\n– Die Steinzahlen sind erfunden. Sie zeigen nur, dass Ernte und Rückgabe nicht gleich groß sein müssen.",
   "sachanalyse": "Was die Pflanze aus dem Boden holt\n– Pflanzen nehmen Mineralstoffe in Wasser gelöst aus dem Boden auf [[lkb 61]]\n– Am wichtigsten sind Verbindungen von Stickstoff, Phosphor und Kalium [[lkb 61]]\n– Kohlenhydrate, Eiweiße und Fette stellen Pflanzen mit der Fotosynthese selbst her [[lkb 61]]\n– Die Bezeichnung Nährstoffe kann verwirren, weil es nicht die Stoffe sind, die Mensch und Tier zum Essen brauchen [[lkb 61]]\nDie Ernte und der Kompost\n– Reifkompost bringt die mit der Ernte entnommenen Mineralstoffe teilweise zurück, den Rest gleicht eine gezielte Düngung aus [[lkb 59]]\n– Etwa 10 Liter Kompost, ein Eimer, je Quadratmeter und Jahr sind günstig [[lkb 60]]\n– Damit sind beste Voraussetzungen für die meisten Gartenpflanzen geschaffen [[lkb 62]]\nOrganisch oder mineralisch\n– Auch Mittelzehrer bringen höhere Erträge mit zusätzlichem Dünger, etwa Hornspänen; Starkzehrer sind besonders nährstoffhungrig [[lkb 62]]\n– Organische Dünger füttern zuerst die Bodenlebewesen, die dabei Mineralstoffe freisetzen [[lkb 62]]\n– Mineralische Dünger ernähren die Mikroorganismen nicht; es drohen humusarme Böden, Überdüngung und Anreicherung im Grundwasser [[lkb 63]]\nVerschiedene Beete\n– Pflanzen werden grob in Stark-, Mittel- und Schwachzehrer eingeteilt, die Übergänge fließen [[lkb 39]]\n– Bohnen und Erbsen brauchen keinen Stickstoffdünger, weil sie mit Knöllchenbakterien Stickstoff aus der Luft binden [[lkb 39]]\n– Kräuter verlieren im gedüngten Boden ihr Aroma [[lkb 39]]",
   "lernvoraussetzungen": "Die Kinder haben gesät oder gepflanzt und wissen, dass Pflanzen Wasser und Licht brauchen. Sie können Malaufgaben und Zehnerschritte rechnen und in der Gruppe eine Entscheidung aushandeln.",
   "lv": {
@@ -613,7 +613,7 @@
   },
   "dida": {
    "exemplar": "Das Beetkonto steht für jeden Kreislauf, aus dem man etwas herausnimmt: Was entnommen wird, muss in irgendeiner Form zurückkommen. An Tomaten, Salat und Bohnen zeigt sich, dass dieselbe Regel je nach Pflanze verschieden angewendet wird.",
-   "gegenwart": "Viertklässler ernten im Schulgarten und kennen Dünger aus dem Baumarkt als „Pflanzennahrung“. Sie haben Kompost gesehen, ohne ihn mit ihrer Ernte zu verbinden. Die Frage, wie viel man zurückgeben muss, stellt sich im eigenen Beet jedes Frühjahr neu.",
+   "gegenwart": "Wer im Schulgarten erntet, trägt Mineralstoffe aus dem Beet, meist ohne daran zu denken. Auf Düngerpackungen begegnet den Kindern das Wort „Nährstoffe“, und ein Komposthaufen wirkt leicht wie ein bloßer Abfallhaufen. Die Frage, wie viel man zurückgeben muss, stellt sich im eigenen Beet jedes Frühjahr neu.",
    "zukunft": "Fruchtfolge, Mischkultur und die Auswahl von Düngern bauen auf der Vorstellung eines Kontos auf. Auch in Sachunterricht und später in Biologie taucht der Stoffkreislauf wieder auf, mit Fotosynthese und Zersetzern.",
    "struktur": "Die Ernte entzieht dem Boden Mineralstoffe. Kompost ersetzt einen Teil, gezielter Dünger den Rest. Wie viel fehlt, hängt von der Kultur ab. Zucker und Stärke gehören nicht ins Konto, weil die Pflanze sie selbst herstellt.",
    "zugang": "Der volle Korb zeigt, dass etwas fortgetragen wurde. Die Steine machen das Unsichtbare zählbar, und der Eimer auf einem Quadratmeter macht aus der Zahl eine Decke, die man sehen und messen kann.",
@@ -688,7 +688,7 @@
      "typ": "aufgabe",
      "anw": "Ein Eimer (10 l) Kompost je m². 6 Beete sind je 2 m² groß. Rechne die Eimer und Liter aus.",
      "loesung": "6 · 2 = 12 Eimer, 12 · 10 = 120 Liter",
-     "z": 2,
+     "z": 4,
      "lin": "k5"
     },
     {

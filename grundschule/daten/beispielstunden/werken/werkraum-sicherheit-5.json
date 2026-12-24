@@ -95,7 +95,7 @@
     "diff": {
      "an": true,
      "basis": "mit dem Satzanfang „Staub darf man nicht pusten, weil …“",
-     "erw": "warum schon genaues Sägen Staub spart"
+     "erw": "mit der zusätzlichen Erklärung, warum schon genaues Sägen Staub spart"
     }
    }
   ],
@@ -144,7 +144,7 @@
     "tz": [
      1
     ],
-    "lehrer": "Erklärt: „Schleifpapier auf den Karton kleben. Ein Kind reibt das Holz in gleichen Zügen, 20 Züge, langsam. Nicht pusten.“\nMisst mit den Kindern: Streifen bei 10, 30 und 60 cm vom Papierrand.\nLässt vor dem Schleifen vermuten und ankreuzen.\nGeht herum und fragt: „Auf welchem Streifen ist am meisten? Was spürt dein Finger?“",
+    "lehrer": "Erklärt: „Schleifpapier auf den Karton kleben. Ein Kind reibt das Holz in gleichen Zügen, 20 Züge, langsam. Nicht pusten.“\nMisst mit den Kindern: ein Streifen direkt neben dem Schleifpapier, einer in 10 cm und einer in 30 cm Abstand.\nLässt vor dem Schleifen vermuten und ankreuzen.\nGeht herum und fragt: „Auf welchem Streifen ist am meisten? Was spürt dein Finger?“",
     "kinder": "Vermuten, legen die Streifen, schleifen 20 Züge.\nVergleichen die Streifen mit Blick und Finger, tragen ein.\nHalten die Finger vom Gesicht weg.",
     "medien": [
      {
@@ -191,8 +191,8 @@
     "tz": [
      2
     ],
-    "lehrer": "Verteilt je Vierergruppe die sieben Aufräumkarten und drei Schilder: „Hand oder Handfeger“, „Staubsauger“, „Verboten“.\nFragt: „Wo gehört jede Karte hin und warum?“\nLiest nach dem Legen die Regeln vor: Staub wird aufgesaugt, nur Späne und grobe Stücke kehrt man. Staub bläst man nicht weg.\nErklärt: „Holzstaub kann Allergien auslösen und sogar Brände verursachen.“",
-    "kinder": "Legen die Karten unter die Schilder und begründen.\nKorrigieren nach den Regeln: „Der Staub darf nicht in die Luft.“\nTragen die Wörter in die Tabelle ein.",
+    "lehrer": "Verteilt je Vierergruppe die sieben Aufräumkarten und zwei Schilder: „So räumen wir auf“ und „Verboten“.\nSagt: „Legt die erlaubten Karten in die richtige Reihenfolge und die anderen unter Verboten.“ Fragt: „Womit kommt was weg und warum?“\nLiest nach dem Legen die Regeln vor: Staub wird aufgesaugt, nur Späne und grobe Stücke kehrt man. Staub bläst man nicht weg.\nErklärt: „Holzstaub kann Allergien auslösen und sogar Brände verursachen.“",
+    "kinder": "Legen die erlaubten Karten in eine Reihe und die verbotenen darunter und begründen.\nKorrigieren nach den Regeln: „Der Staub darf nicht in die Luft.“\nTragen die Wörter in die Tabelle ein.",
     "medien": [
      {
       "typ": "karten",
@@ -212,7 +212,7 @@
     "kommentar": "Die Sortierung wird mit der eigenen Spurensuche begründet: Was man aufwirbelt, liegt später überall.",
     "auftrag": [
      "8 Minuten",
-     "Legt jede Karte unter das passende Schild.",
+     "Ordnet die erlaubten Karten und legt die anderen unter „Verboten“.",
      "In der Vierergruppe",
      "Schilder, Tabelle auf dem Blatt",
      "Fertig, wenn alle Karten liegen und ein Grund gesagt ist.",
@@ -234,8 +234,8 @@
     "tz": [
      3
     ],
-    "lehrer": "Nennt die Reihenfolge: erst grobe Stücke und Späne, dann saugen, dann feucht wischen, dann Hände waschen. Alles Werkzeug an seinen Platz.\nLässt zwei Sauger reihum wandern und hilft beim Halten der Düse.\nGibt Paaren, die warten, den Aufräumplan zum Zeichnen.\nPrüft am Schluss mit einem dunklen Tuch Stichproben.",
-    "kinder": "Sammeln Stücke ein, saugen, wischen feucht nach.\nZeichnen beim Warten ihren Aufräumplan.\nWischen mit dem dunklen Tuch und bessern nach, räumen Werkzeug weg, waschen die Hände.",
+    "lehrer": "Nennt die Reihenfolge: erst grobe Stücke und Späne, dann saugen, dann feucht wischen, dann Hände waschen. Alles Werkzeug an seinen Platz.\nLässt zwei Sauger reihum wandern und hilft beim Halten der Düse. Steckt selbst ein und aus und legt das Kabel so, dass niemand stolpert.\nGibt Paaren, die warten, den Aufräumplan zum Zeichnen.\nPrüft am Schluss mit einem dunklen Tuch Stichproben.",
+    "kinder": "Sammeln Stücke ein, saugen, wischen feucht nach.\nZeichnen beim Warten ihren Aufräumplan.\nFalten die staubigen Streifen nach innen und werfen sie weg.\nWischen mit dem dunklen Tuch und bessern nach, räumen Werkzeug weg, waschen die Hände.",
     "medien": [
      {
       "typ": "blatt",
@@ -294,14 +294,14 @@
     "kommentar": "Die Regel wird mit der eigenen Beobachtung begründet und nicht nur wiederholt."
    }
   ],
-  "material": "Je Paar: 1 Holzrest aus Linde oder Kiefer (kein Buchen- oder Eichenholz), Schleifpapier (Körnung 80), 3 schwarze Papierstreifen 10 x 20 cm, Klebeband, Lineal, 1 dunkles Tuch\nJe Gruppe: 1 Satz Aufräumkarten und Schilder\nFür alle: 2 Sauger, die für Holzstaub geeignet sind, 2 Handschaufeln mit Handfegern, feuchte Lappen, Waschbecken",
-  "notizen": "Plan B\n– Auf dem 60-cm-Streifen ist nichts zu sehen: Fingerprobe oder dunkles Tuch nutzen; die Frage bleibt, was in der Luft schwebt.\n– Nur 1 Sauger: Die Paare wischen erst nach dem Saugen feucht, inzwischen zeichnen sie den Plan.\nSicherheit\n– Kinder mit Asthma oder Holzallergie schleifen nicht, sie messen und schreiben. Vorher nach Allergien fragen.\n– Nicht pusten, nicht in die Augen reiben, Schleifpapier nicht ausklopfen.\n– Staubbeutel leert die Lehrkraft.\n– Nach der Stunde lüften.",
+  "material": "Je Paar: 1 Holzrest aus Linde oder Kiefer (kein Buchen- oder Eichenholz, keine Span- oder Faserplatte), Schleifpapier (Körnung 80), 3 schwarze Papierstreifen 10 x 20 cm, Klebeband, Lineal, 1 dunkles Tuch\nJe Gruppe: 1 Satz Aufräumkarten und Schilder\nFür alle: 2 Sauger, die für Holzstaub geeignet sind, 6 Handschaufeln mit Handfegern, feuchte Lappen, Waschbecken",
+  "notizen": "Plan B\n– Auf dem 30-cm-Streifen ist nichts zu sehen: Fingerprobe oder dunkles Tuch nutzen; die Frage bleibt, was in der Luft schwebt.\n– Nur 1 Sauger: Die Paare wischen erst nach dem Saugen feucht, inzwischen zeichnen sie den Plan.\nSicherheit\n– Kinder mit Asthma oder Holzallergie schleifen, saugen und kehren nicht, sie messen, schreiben und räumen Werkzeug weg. Vorher nach Allergien fragen.\n– Nicht pusten, nicht in die Augen reiben, Schleifpapier nicht ausklopfen.\n– Staubbeutel leert die Lehrkraft.\n– Nach der Stunde lüften.",
   "sachanalyse": "Holzstaub\n– Holzstäube können Brände und Explosionen verursachen [[dguvholz]]\n– Holzstäube können sensibilisieren und Allergien auslösen [[dguvholz]]\n– Feinstäube einiger Hölzer sind als krebserzeugend eingestuft [[dguvholz]]\nStaub vermeiden\n– Geschliffen wird nur so viel wie nötig, vorher wird genau gesägt und geraspelt [[dguvholz]]\n– Schleifpapier wird nicht ausgeklopft und Staub nicht beiseitegeblasen [[dguvholz]]\nRichtig sauber machen\n– Holzstaub wird mit einem geeigneten Staubsauger aufgenommen, Fegen mit dem Besen ist verboten [[dguvholz]]\n– Holzstäube werden aufgesaugt, nur Späne und grobe Stücke werden gekehrt [[kmbwte 2, 3]]\n– Nach der Arbeit werden Werkzeuge gereinigt und an festen Orten gelagert [[swk 36]]\n– Danach wäscht man die Hände und lüftet den Raum [[swk 36]]\n– In einer österreichischen Werkraumordnung wird Werkzeug gereinigt an seinen Platz zurückgeräumt [[oot 33]]",
   "lernvoraussetzungen": "Die Kinder kennen den Werkraum und haben schon mit Schleifpapier gearbeitet. Sie können mit dem Lineal in Zentimetern messen und in Partnerarbeit zusammenarbeiten.",
   "lv": {
    "vw": [
     {
-     "t": "mit dem Lineal Abstände von 10 bis 60 cm messen",
+     "t": "mit dem Lineal Abstände von 10 und 30 cm messen",
      "kb": "sach",
      "tz": [
       1
@@ -362,7 +362,7 @@
     "tage": 7
    },
    {
-    "t": "Den Schleifversuch selbst ausprobieren: Bei 20 Zügen mit Körnung 80 soll mindestens auf dem 10-cm-Streifen Staub zu sehen sein",
+    "t": "Den Schleifversuch selbst ausprobieren: Bei 20 Zügen mit Körnung 80 soll mindestens auf dem Streifen direkt daneben Staub zu sehen sein",
     "tage": 3
    },
    {
@@ -386,7 +386,7 @@
      {
       "v": "Späne kehren",
       "r": "",
-      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><path d='M8 44h30l6-10h14' stroke-width='5'/><path d='M10 46l-3 14M17 46l-2 14M24 46v14M31 46l2 14M37 46l4 12'/><circle cx='14' cy='18' r='5'/><path d='M26 24l10-8 8 8-8 8z'/></svg>"
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><path d='M36 26L60 8' stroke-width='6'/><path d='M22 26l18 0 4 10-26 0z' stroke-width='3'/><path d='M20 37l-4 14M26 37l-3 15M32 37l-1 15M38 37l1 15M42 37l4 13' stroke-width='2.5'/><path d='M3 56q3-6 7-2t-3 4M14 60q4-5 7-1M4 46q4-4 6 0' stroke-width='2'/></svg>"
      },
      {
       "v": "saugen",
@@ -429,12 +429,7 @@
     "saetze": 6,
     "liste": [
      {
-      "v": "Hand oder Handfeger",
-      "r": "",
-      "bild": ""
-     },
-     {
-      "v": "Staubsauger",
+      "v": "So räumen wir auf",
       "r": "",
       "bild": ""
      },
@@ -483,10 +478,10 @@
    "zukunft": "Wer das Aufräumen nach Holzarbeiten beherrscht, kann in weiteren Werkstunden selbstständig arbeiten. Auch beim Sägen und Raspeln wird er auf Genauigkeit achten, um Staub zu sparen.",
    "struktur": "Schleifen erzeugt Späne und feinen Staub. Grobes fällt herunter und kann aufgesammelt werden. Feines verteilt sich und wird durch Pusten oder Fegen wieder aufgewirbelt. Darum braucht es je nach Teilchengröße ein anderes Gerät.",
    "zugang": "Der helle Ärmel und die schwarzen Streifen machen sichtbar, was man sonst nicht bemerkt. Die Vermutung vor dem Schleifen gibt jedem etwas zu prüfen.",
-   "reduktion": "Die Gefahren werden nur benannt: Allergie, Brand, bei manchen Hölzern Krebs. Grenzwerte, Filterklassen und Explosionsschutz bleiben bei der Lehrkraft. Hartholzstaub kommt nicht vor.",
+   "reduktion": "Den Kindern werden nur Allergie und Brand genannt. Dass Feinstaub einiger Hölzer Krebs erzeugen kann, weiß die Lehrkraft. Grenzwerte, Filterklassen und Explosionsschutz bleiben bei der Lehrkraft. Hartholzstaub kommt nicht vor.",
    "methodik": "Erst sehen, dann begründen, dann handeln. Die Spurensuche liegt vor der Regel, weil die Kinder dann wissen, wozu die Regel dient. Sortiert wird in der Gruppe, geräumt zu zweit am eigenen Platz, damit jedes Kind handelt.",
    "diff": "Alle schleifen, beobachten, sortieren und räumen. Basis arbeitet mit vorgezeichneten Marken und vier Bildern in Reihenfolge. Erweitert misst selbst, begründet die Verbote und erklärt das Sparen durch Sägen. Die Lehrkraft entscheidet beim Schleifen: Wer mit dem Messen nicht zurechtkommt, nimmt die Marken.",
-   "schwierig": "Kinder pusten den Staub zum Schauen vom Streifen: sofort erinnern und den Streifen ersetzen. Auf 60 cm ist nichts zu sehen: Fingerprobe zeigen und die Frage offen lassen. Alle wollen gleichzeitig saugen: Reihenfolge an der Tafel und Plan zeichnen lassen."
+   "schwierig": "Kinder pusten den Staub zum Schauen vom Streifen: sofort erinnern und den Streifen ersetzen. Auf 30 cm ist nichts zu sehen: Fingerprobe zeigen und die Frage offen lassen. Alle wollen gleichzeitig saugen: Reihenfolge an der Tafel und Plan zeichnen lassen."
   },
   "ziele": [
    "Die Schülerinnen und Schüler können nach dem Schleifen an drei schwarzen Streifen durch Vergleichen und Aufschreiben die Verteilung des Staubs beobachten.",
@@ -519,9 +514,9 @@
      "zellen": [
       [
        "Ich vermute:",
+       "direkt daneben",
        "bis 10 cm",
-       "bis 30 cm",
-       "bis 60 cm"
+       "bis 30 cm"
       ],
       [
        "mein Kreuz",
@@ -541,7 +536,7 @@
     {
      "typ": "aufgabe",
      "anw": "Schaut nach dem Schleifen auf die Streifen und wischt mit dem Finger. Schreibt auf, was ihr seht.",
-     "loesung": "Zum Beispiel: bei 10 cm viel, bei 30 cm wenig, bei 60 cm nichts oder kaum etwas. Die Werte hängen vom Schleifen ab.",
+     "loesung": "Zum Beispiel: daneben viel, bei 10 cm wenig, bei 30 cm nichts oder kaum etwas. Das Ergebnis hängt vom Schleifen ab.",
      "niveau": 0,
      "z": 0,
      "lin": ""
@@ -554,15 +549,15 @@
        "Das sehen wir"
       ],
       [
+       "daneben",
+       ""
+      ],
+      [
        "10 cm",
        ""
       ],
       [
        "30 cm",
-       ""
-      ],
-      [
-       "60 cm",
        ""
       ]
      ],

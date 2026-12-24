@@ -6,7 +6,7 @@
  "dauer": 45,
  "funktion": "Erarbeitung",
  "plan": {
-  "grobziel": "Einen Bodenroboter nutzen und erkennen, dass er jeden Befehl speichert, bis der Speicher gelöscht wird",
+  "grobziel": "Einen Bodenroboter nutzen und dabei herausfinden, dass er jeden Befehl speichert, bis der Speicher gelöscht wird",
   "grobMeta": {
    "th": [
     "sach",
@@ -116,7 +116,7 @@
      1,
      3
     ],
-    "lehrer": "Stellt den Bienenroboter auf das Feld im Kreis, auf die Startkarte.\nDrückt sichtbar „vor, vor, GO“: Die Biene fährt zwei Kästchen. Stellt sie zurück auf den Start.\nDrückt jetzt nur einmal „vor, GO“ und fragt vorher: „Wie weit fährt sie?“\nLässt fahren: Sie fährt drei Kästchen. Wartet.\nSammelt Ideen: „Woher weiß sie das?“ Hält sie an der Tafel fest.",
+    "lehrer": "Stellt den Bienenroboter auf das Feld im Kreis, auf die Startkarte.\nDrückt vorher unbemerkt das Kreuz, damit der Speicher leer ist. Drückt dann sichtbar „vor, vor, GO“: Die Biene fährt zwei Kästchen. Stellt sie zurück auf den Start.\nDrückt jetzt nur einmal „vor, GO“ und fragt vorher: „Wie weit fährt sie?“\nLässt fahren: Sie fährt drei Kästchen. Wartet.\nSammelt Ideen: „Woher weiß sie das?“ Hält sie an der Tafel fest.",
     "kinder": "Schauen und vermuten: „Ein Kästchen“.\nStaunen: „Drei! Du hast nur einmal gedrückt.“\nVermuten: „Sie hat die alten noch“, „Sie ist kaputt“, „Du hast geschummelt.“",
     "medien": [
      {
@@ -248,7 +248,7 @@
      3,
      4
     ],
-    "lehrer": "Sagt: „Der Roboter bleibt auf der Blume stehen. Legt die Karten für den Weg zum Stock.“\nFahrt 1: „Drückt heute einmal nicht das Kreuz. Schaut genau, wo er landet.“\nFahrt 2: „Stellt ihn wieder auf die Blume, die Biene schaut nach oben, drückt zuerst das Kreuz. Gleiches Programm.“\nFragt: „Was war anders? Welche Befehle hat er beim ersten Mal noch gehabt?“",
+    "lehrer": "Legt an jedem Feld den Stock dazu, rechts von der Blume mit einem Kästchen dazwischen.\nSagt: „Der Roboter bleibt auf der Blume stehen. Legt die Karten für den Weg zum Stock.“\nFahrt 1: „Drückt heute einmal nicht das Kreuz. Schaut genau, wo er landet.“\nFahrt 2: „Stellt ihn wieder auf die Blume, die Biene schaut nach oben, drückt zuerst das Kreuz. Gleiches Programm.“\nFragt: „Was war anders? Welche Befehle hat er beim ersten Mal noch gehabt?“",
     "kinder": "Fahren ohne Kreuz: Der Roboter fährt zu weit und kommt nicht am Stock an.\nFahren mit Kreuz: Er landet am Stock.\nSagen: „Er hat die alten Befehle noch gemacht.“",
     "medien": [
      {
@@ -411,12 +411,13 @@
       "v": "vor",
       "r": "",
       "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><path d='M32 54V12M18 26l14-14 14 14' stroke-width='6'/></svg>",
-      "n": 4
+      "n": 6
      },
      {
       "v": "rechts",
       "r": "",
-      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><path d='M14 50V32c0-10 6-16 18-16h14' stroke-width='6'/><path d='M38 6l12 10-12 12' stroke-width='6'/></svg>"
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><path d='M14 50V32c0-10 6-16 18-16h14' stroke-width='6'/><path d='M38 6l12 10-12 12' stroke-width='6'/></svg>",
+      "n": 2
      },
      {
       "v": "links",
@@ -480,7 +481,7 @@
     "id": "k4",
     "name": "Lösungen für die Lehrkraft",
     "art": "text",
-    "text": "Feld: 3 Spalten, 5 Reihen. Reihe 1 liegt unten.\nStart: Spalte 1, Reihe 1, Biene schaut nach oben.\nBlume: Spalte 1, Reihe 3. Stock: Spalte 3, Reihe 3.\nZur Blume: Kreuz, vor, vor, GO.\nZum Stock ab der Blume: rechts, vor, vor, GO.\n\nOhne Kreuz (Befehle von vorher noch da):\nvor, vor, rechts, vor, vor. Sie landet in Spalte 3, Reihe 5.\n\nErweitert: Blume mit vor, vor, Pause.\nHindernis in Spalte 2, Reihe 3. Ab der Blume:\nvor, rechts, vor, vor, rechts, vor, GO.\nOhne Kreuz fährt sie über das Feld hinaus.\n\nEinstieg: vor, vor, GO, zurückstellen, vor, GO.\nSie fährt 3 Kästchen."
+    "text": "Feld: 3 Spalten, 5 Reihen. Reihe 1 liegt unten.\nStart: Spalte 1, Reihe 1, Biene schaut nach oben.\nBlume: Spalte 1, Reihe 3. Stock: Spalte 3, Reihe 3.\nZur Blume: Kreuz, vor, vor, GO.\nZum Stock ab der Blume: Kreuz, rechts, vor, vor, GO.\n\nOhne Kreuz (Befehle von vorher noch da):\nvor, vor, rechts, vor, vor. Sie landet in Spalte 3, Reihe 5.\n\nErweitert: Blume mit vor, vor, Pause.\nHindernis in Spalte 2, Reihe 3. Ab der Blume:\nKreuz, vor, rechts, vor, vor, rechts, vor, GO.\nOhne Kreuz fährt sie über das Feld hinaus.\n\nEinstieg: vor, vor, GO, zurückstellen, vor, GO.\nSie fährt 3 Kästchen."
    }
   ],
   "reserve": {

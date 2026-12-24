@@ -3,7 +3,7 @@
  "quellenThemen": [
   "schulgarten/nuetzlinge"
  ],
- "titel": "Ein Bienenvolk für unsere Schule? Erst rechnen, dann entscheiden",
+ "titel": "Ein Bienenvolk für unsere Schule? Erst prüfen, dann entscheiden",
  "kurz": "Als Klassenrat prüfen die Kinder an Expertentischen und einem Plan den Antrag auf ein Bienenvolk und geben eine begründete Empfehlung.",
  "klasse": "4",
  "dauer": 90,
@@ -130,7 +130,7 @@
    },
    {
     "phase": "Expertentische: Vier Fragen",
-    "min": 22,
+    "min": 16,
     "soz": [
      "ga"
     ],
@@ -162,7 +162,7 @@
     ],
     "kommentar": "Jedes Kind trägt später nur seine Frage weiter, ohne die anderen drei lesen zu müssen. Die Aussagekarten geben eine Zugangshilfe.",
     "auftrag": [
-     "22 Minuten",
+     "16 Minuten",
      "Lest eure Karte, klärt sie und übt einen Bericht in zwei Sätzen.",
      "Zu sechst am Tisch",
      "Infokarte, Zettel",
@@ -206,7 +206,7 @@
    },
    {
     "phase": "Ratsgruppen: Plan und Argumente",
-    "min": 18,
+    "min": 24,
     "soz": [
      "ga"
     ],
@@ -219,7 +219,7 @@
      2,
      3
     ],
-    "lehrer": "Bildet 6 Ratsgruppen, in jeder ein Kind von Tisch A, B, C und D.\nLässt zuerst reihum berichten, dann auf dem Plan die Kreise ziehen.\nZeigt das Einstellen des Zirkels am Maßstab.\nFragt: „Wer sucht an derselben Stelle? Was folgt für euren Beschluss?“\nVerteilt Aussagekarten an Gruppen, die beim Sammeln stocken.",
+    "lehrer": "Bildet 6 Ratsgruppen, in jeder ein Kind von Tisch A, B, C und D.\nLässt zuerst reihum berichten, je Kind etwa zwei Minuten, dann auf dem Plan die Kreise ziehen.\nZeigt das Einstellen des Zirkels am Maßstab.\nFragt: „Wer sucht an derselben Stelle? Was folgt für euren Beschluss?“\nVerteilt Aussagekarten an Gruppen, die beim Sammeln stocken.",
     "kinder": "Berichten reihum, zeichnen die Kreise und suchen gemeinsame Futterstellen.\nSammeln Dafür, Dagegen und eine Bedingung.",
     "medien": [
      {
@@ -239,7 +239,7 @@
     ],
     "kommentar": "Der Plan macht die Flugweiten anschaulich und zeigt, wo sich die Futtersuche überschneidet. Daraus entsteht ein Argument statt einer Behauptung.",
     "auftrag": [
-     "18 Minuten",
+     "24 Minuten",
      "Berichtet, zieht die Kreise und sammelt Dafür, Dagegen, Bedingung.",
      "Zu viert",
      "Ratsblatt, Zirkel",
@@ -366,7 +366,7 @@
    }
   ],
   "material": "4 Infokarten (je 2 Sätze), 6 Sätze Aussagekarten, Antrag, Tafelbild\nJe Kind: Ratsblatt, Vertiefungsblatt für die Reserve, Lineal; je Paar ein Zirkel\n24 Stimmzettel, 1 Redestab",
-  "notizen": "Plan B\n– Zeit knapp: Sitzung auf drei Gruppen beschränken, die anderen ergänzen nur Neues.\n– Keine Zirkel: Kreise mit Faden und Stift oder vorgezeichnete Kreisschablonen.\nErwartetes Ergebnis\n– Gemeinsame Futterstellen im Plan: Obstwiese und Blumenwiese. Kleingärten und Park erreichen nur die Honigbienen, Raps und Acker liegen außerhalb der Wildbienenreichweite.\n– Mögliche Beschlüsse: erst Blüten und Nistplätze, Volk nur mit Imker, beides mit Bedingungen. Alle sind begründbar.\nSicherheit\n– Kein Umgang mit lebenden Bienen. Allergien klärt die Lehrkraft vorab vertraulich.\nOrganisation\n– Ein Besuch eines Imkers kann sich anschließen.",
+  "notizen": "Plan B\n– Zeit knapp: Sitzung auf drei Gruppen beschränken, die anderen ergänzen nur Neues.\n– Keine Zirkel: Kreise mit Faden und Stift oder vorgezeichnete Kreisschablonen.\nErwartetes Ergebnis\n– Gemeinsame Futterstellen im Plan: Obstwiese und Blumenwiese. Kleingärten und Park erreichen nur die Honigbienen, Raps und Acker erreicht keine von beiden.\n– Mögliche Beschlüsse: erst Blüten und Nistplätze, Volk nur mit Imker, beides mit Bedingungen. Alle sind begründbar.\nSicherheit\n– Kein Umgang mit lebenden Bienen. Allergien klärt die Lehrkraft vorab vertraulich.\nOrganisation\n– Ein Besuch eines Imkers kann sich anschließen.",
   "sachanalyse": "Die Honigbiene als Nutztier\n– Honigbienen sind für die Imkerei Nutztiere, die Honig erzeugen und Kulturen bestäuben [[bfp 4]]\n– Die Honigbiene ist nach Schwein und Rind das drittwichtigste Nutztier, in Deutschland gibt es etwa eine Million Völker und 150.000 Imkerinnen und Imker [[bfp 11]]\n– Die Honigbiene ist domestiziert und wird von Imkern in Stöcken gehalten, Hummeln zählen zu den Wildbienen [[ubabiene]]\nFutter und Flugweite\n– Honigbienen sammeln meist etwa ein bis zwei Kilometer vom Stock, Wildbienen höchstens etwa einen Kilometer um ihr Nest, oft deutlich weniger [[nabukonk]]\n– Ein Honigbienenvolk sammelt im Durchschnitt zehn bis 30 kg Pollen im Jahr [[nabukonk]]\n– Viele Wildbienen sind auf wenige oder einzelne Pflanzenarten spezialisiert [[ubabiene]]\nKonkurrenz\n– Wildbienen sind vor allem durch fehlenden natürlichen Lebensraum bedroht, die Konkurrenz mit Honigbienen kommt als Belastung hinzu und wird viel diskutiert [[nabukonk]]\nBienenhaltung an der Schule\n– Ohne Vorkenntnisse ist die Arbeit mit Honigbienen nicht möglich, am Anfang steht meist der Kontakt zu Imker oder Imkerverein [[lkb 124]]\n– Nach Allergien gegen Bienengift muss vorher gefragt werden, allergische Kinder arbeiten nicht unmittelbar an den Bienen [[lkb 126]]",
   "lernvoraussetzungen": "Die Kinder kennen Honigbiene und Wildbiene als verschiedene Tiere, können kurze Sachtexte lesen, einen Kreis mit dem Zirkel zeichnen und ihre Meinung mit „weil“ äußern. Erfahrungen mit einer Abstimmung im Klassenrat helfen.",
   "lv": {
@@ -493,42 +493,42 @@
      {
       "v": "Wir bekommen Honig aus der eigenen Schule.",
       "r": "",
-      "bild": "zeichen:fragen"
+      "bild": ""
      },
      {
       "v": "Wir sehen, wie ein Bienenstaat lebt.",
       "r": "",
-      "bild": "zeichen:fragen"
+      "bild": ""
      },
      {
       "v": "Ein Imker kann uns vieles zeigen.",
       "r": "",
-      "bild": "zeichen:fragen"
+      "bild": ""
      },
      {
       "v": "Die Honigbienen bestäuben Blüten.",
       "r": "",
-      "bild": "zeichen:fragen"
+      "bild": ""
      },
      {
       "v": "Jemand muss sich das ganze Jahr kümmern.",
       "r": "",
-      "bild": "zeichen:fragen"
+      "bild": ""
      },
      {
       "v": "Eine Biene kann stechen.",
       "r": "",
-      "bild": "zeichen:fragen"
+      "bild": ""
      },
      {
       "v": "Die Honigbienen holen Pollen, den auch Wildbienen brauchen.",
       "r": "",
-      "bild": "zeichen:fragen"
+      "bild": ""
      },
      {
       "v": "Ohne Fachleute geht es nicht.",
       "r": "",
-      "bild": "zeichen:fragen"
+      "bild": ""
      }
     ]
    },
@@ -607,7 +607,7 @@
    },
    "bs": [
     {
-     "anw": "Stelle den Zirkel auf 1 km ein. Zeichne um die Schule einen Kreis mit 2 km (Honigbienen) und um N einen mit 1 km (Wildbienen).",
+     "anw": "Stelle den Zirkel auf 2 km ein, also zweimal die Strecke unten im Plan. Zeichne den Kreis um die Schule (Honigbienen). Zeichne dann um N einen Kreis mit 1 km (Wildbienen).",
      "loesung": "",
      "niveau": 0,
      "z": 0,
@@ -678,7 +678,7 @@
     },
     {
      "anw": "Was ist belegt? Worüber wird noch gestritten? Schreibe je einen Satz.",
-     "loesung": "Belegt: Lebensraum fehlt. Streit: Schaden durch Völker.",
+     "loesung": "Belegt: Lebensraum fehlt. Umstritten: Wie stark ein Volk schadet.",
      "niveau": 3,
      "z": 0,
      "lin": "",
@@ -797,7 +797,7 @@
     },
     {
      "anw": "Die Klasse sagt: „Mehr Honigbienen helfen den Wildbienen!“ Stimmt das? Begründe und mache einen Vorschlag.",
-     "loesung": "Nein. Honigbienen holen Pollen, der dann Wildbienen fehlen kann. Besser: Blumen säen und Nistplätze schaffen.",
+     "loesung": "Nein, sie holen selbst Pollen. Wie sehr das schadet, ist umstritten. Besser: Blumen säen, Nistplätze schaffen.",
      "niveau": 3,
      "z": 2,
      "lin": "",

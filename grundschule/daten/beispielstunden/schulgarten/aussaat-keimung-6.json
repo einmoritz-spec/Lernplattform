@@ -82,7 +82,7 @@
    {
     "teile": {
      "subj": "Die Schülerinnen und Schüler",
-     "bed": "am Vergleich mit der gestreuten Reihe",
+     "bed": "am Vergleich der beiden Kästen",
      "mass": "in einem Satz",
      "inhalt": "",
      "op": "begründen",
@@ -207,7 +207,7 @@
      },
      {
       "n": "Erweitert",
-      "t": "Die Pappe ist leer. Die Kinder messen alle 3 cm selbst einen Strich und zählen zuerst, wie viele Samen sie brauchen."
+      "t": "Die Pappe ist leer. Die Kinder messen selbst alle 3 cm einen Strich, den ersten bei 3 cm, den letzten bei 27 cm, und zählen dann, wie viele Samen sie brauchen (9)."
      }
     ]
    },
@@ -225,8 +225,8 @@
     "tz": [
      3
     ],
-    "lehrer": "Geht mit den Kindern zu den zwei vorbereiteten Beeten. Zeigt an der Schnur: Rille 1 cm tief ziehen, Band von der Pappe hineingleiten lassen, mit Erde zudecken, flach andrücken, mit der Brause langsam gießen, Schild stecken.\nTeilt vier Reihenteams mit je drei Paaren ein.\nLässt neben den Bandreihen in jedem Beet eine Reihe mit 27 Samen aus der Hand streuen.",
-    "kinder": "Knien auf dem Weg, niemand tritt ins Beet.\nNacheinander legen die drei Paare eines Teams ihr Band in die Rille, decken zu und drücken an.\nWer wartet, beschriftet das Schild mit Bleistift.\nEin Paar je Beet streut die 27 Samen in die Vergleichsreihe und deckt sie zu.\nGießen gemeinsam, bis die Erde dunkel ist.",
+    "lehrer": "Geht mit den Kindern zu den zwei vorbereiteten Beeten. Zeigt an der Schnur: Rille 1 cm tief ziehen, Band von der Pappe hineingleiten lassen, mit Erde zudecken, flach andrücken, mit der Brause langsam gießen, Schild stecken. Am Ende Hände waschen.\nTeilt vier Reihenteams mit je drei Paaren ein.\nLässt neben den Bandreihen in jedem Beet eine Reihe mit 27 Samen aus der Hand streuen.",
+    "kinder": "Knien auf dem Weg, niemand tritt ins Beet.\nNacheinander legen die drei Paare eines Teams ihr Band in die Rille, decken zu und drücken an.\nWer wartet, beschriftet das Schild mit Bleistift.\nEin Paar je Beet streut die 27 Samen in die Vergleichsreihe und deckt sie zu.\nGießen gemeinsam, bis die Erde dunkel ist.\nWaschen sich am Eimer die Hände.",
     "medien": [
      {
       "typ": "karten",
@@ -235,7 +235,7 @@
      },
      {
       "typ": "frei",
-      "name": "2 Beete mit je 3 Schnüren, 2 Kannen mit Brause, 12 Schilder, 4 Bleistifte, 2 Becher mit je 27 Samen"
+      "name": "2 Beete mit je 3 Schnüren, 2 Kannen mit Brause, 14 Schilder, 4 Bleistifte, 2 Becher mit je 27 Samen"
      }
     ],
     "kommentar": "Gleich viele Samen in beiden Reihen machen den Vergleich fair: Nur die Verteilung ist anders.",
@@ -291,7 +291,7 @@
    }
   ],
   "material": "Für 24 Kinder: 2 Balkonkästen mit Radieschen, 2 vorbereitete Beete (je 1 m mal 1 m, locker und glatt, Weg ringsum), 6 Schnüre\n12 Pappstreifen (34 cm lang, 8 cm breit), 36 Blatt unbedrucktes Toilettenpapier (12 Streifen zu 3 Blatt), 1 Tasse Kleister, 12 Becher mit je 9 ungebeizten Radieschensamen, 2 Becher mit je 27 Samen, 30 Zahnstocher\n12 Lineale, 2 Kannen mit Brause, 14 Steckschilder, 4 Bleistifte, Eimer mit Wasser, Handtücher",
-  "notizen": "Plan B\n– Regen oder kein Beet: Bänder in zwei lange Kisten mit Erde säen.\n– Band reißt: Samen einzeln an den Strichen der Pappe entlang in die Rille legen.\nErwartetes Ergebnis\n– Nach etwa einer Woche sind Keimlinge zu sehen. In der gestreuten Reihe gibt es meist Büschel und Lücken. Manche Samen keimen nicht, das ist normal.\nSicherheit\n– Nur ungebeiztes Saatgut. Samen und Kleister nicht in den Mund.\n– Bei Weizenallergie Handschuhe geben oder Kleister aus Kartoffelstärke nehmen.\n– Schnüre gut sichtbar spannen, Hände am Ende waschen.\nPflege\n– Band und Reihe in den ersten zwei Wochen nie austrocknen lassen. Gießdienst festlegen.",
+  "notizen": "Plan B\n– Regen oder kein Beet: Bänder in zwei lange Kisten mit Erde säen.\n– Band reißt: Samen einzeln an den Strichen der Pappe entlang in die Rille legen.\n– Garten weit weg: Reflexion am Beet im Stehen führen, die Blätter danach bearbeiten.\nErwartetes Ergebnis\n– Nach etwa einer Woche sind Keimlinge zu sehen. In der gestreuten Reihe gibt es meist Büschel und Lücken. Manche Samen keimen nicht, das ist normal.\nSicherheit\n– Nur ungebeiztes Saatgut. Samen und Kleister nicht in den Mund.\n– Bei Weizenallergie Handschuhe geben oder Kleister aus Kartoffelstärke nehmen.\n– Schnüre gut sichtbar spannen, Hände am Ende waschen.\nPflege\n– Band und Reihe in den ersten zwei Wochen nie austrocknen lassen. Gießdienst festlegen.",
   "sachanalyse": "Säen mit Abstand\n– Welche Abstände zwischen Reihen und Pflanzen passen, steht auf der Samentüte [[lkb 35]]\n– Ein Saatband legt die Abstände der einzelnen Samen zueinander fest [[lkb 35]]\n– Richtwerte für Radieschen: 10 cm zwischen den Reihen, 3 cm in der Reihe, 1 cm Saattiefe [[lkb 44]]\n– Kleinere Samen sät man besser 1 bis 2 cm tief, damit sie nicht so schnell austrocknen [[lkb 35]]\nIn die Erde bringen\n– Bei der Reihensaat zieht man entlang einer Pflanzschnur eine gerade Rille [[lkb 36]]\n– Kleine Samen kann man dabei direkt aus der Tüte streuen [[lkb 36]]\n– Angegossen wird mit dem Brausekopf, damit die Samen nicht verschwemmt werden [[lkb 35]]\n– Jede Aussaat bekommt ein Schild, damit man sie erkennt, gießt und von Wildkräutern unterscheidet [[lkb 35]]\n– Das Aussaatdatum hilft, den Überblick zu behalten und bei Bedarf neu zu säen [[lkb 35]]\nRadieschen\n– Als kälteunempfindliche Pflanzen können Radieschen schon im März ins Freiland gesät werden [[lkb 35]]\n– Bis zur Ernte vergehen etwa 45 bis 60 Tage, je nach Standort und Klima [[lkb 44]]",
   "lernvoraussetzungen": "Die Kinder kennen Samen und wissen, dass daraus Pflanzen wachsen. Sie können zu zweit nach gezeigten Schritten arbeiten, Zentimeter am Lineal ablesen und kurze Sätze schreiben.",
   "lv": {
@@ -470,7 +470,7 @@
     4
    ],
    "lehrer": "Legt 9 Samen in einem Häufchen und 9 mit Abstand auf zwei Blätter. Sagt: „In der gestreuten Reihe stehen bald drei Keimlinge auf einer Stelle. Was können wir tun?“",
-   "kinder": "Schieben die Samen auseinander und überlegen: „Einen stehen lassen“, „Die anderen vorsichtig herausziehen“, „Woanders einpflanzen“.",
+   "kinder": "Schieben die Samen auseinander und überlegen: „Einen stehen lassen“, „Die anderen vorsichtig herausziehen“, „Beim nächsten Mal gleich Abstand lassen“.",
    "medien": [
     {
      "typ": "frei",
@@ -481,7 +481,7 @@
   },
   "dida": {
    "exemplar": "Das Saatband mit Radieschen steht für jede Aussaat in Reihen: Jeder Samen braucht seinen Platz, seine Tiefe, Wasser und ein Schild. Was die Kinder hier mit 3 cm üben, gilt später für Möhren, Salat oder Bohnen mit anderen Zahlen.",
-   "gegenwart": "Zweitklässler streuen Samen gern in großer Menge auf einen Fleck. Radieschen kennen sie aus dem Bund vom Markt. Im Schulgarten sehen sie nach wenigen Tagen selbst, ob ihre Reihe dicht oder locker geraten ist, und ernten noch vor den Sommerferien.",
+   "gegenwart": "Viele Samen auf einen Fleck zu streuen liegt nahe, denn es verspricht viel Ernte. Radieschen kennen die Kinder vielleicht als Bund vom Markt. Im Schulgarten sehen sie nach wenigen Tagen selbst, ob ihre Reihe dicht oder locker geraten ist, und ernten noch vor den Sommerferien.",
    "zukunft": "Abstände aus der Tüte ablesen und Reihen anlegen gehört später zum eigenen Beetplan. Messen in Zentimetern und gleiche Schritte wiederholen sich in Mathe, und der Vergleich zweier Reihen bereitet faire Versuche vor.",
    "struktur": "Abstand, Tiefe und Wasser hängen zusammen mit dem, was der Keimling braucht. Zu eng nimmt einer dem anderen Platz weg. Zu flach trocknet der Samen aus, zu tief schafft er es schwer. Das Schild hält fest, was man nicht mehr sieht.",
    "zugang": "Zwei Kästen zeigen das Ergebnis zweier Säweisen, bevor die Kinder selbst säen. Das Band macht den Abstand sichtbar und nachzählbar, und jedes Paar hat mit seinem Stück Band eine eigene Verantwortung im Beet.",
@@ -497,7 +497,7 @@
    "Die Schülerinnen und Schüler können auf der Samentüte richtig Abstand und Saattiefe der Radieschen ablesen.",
    "Die Schülerinnen und Schüler können mit Kleister, Toilettenpapier und Pappstreifen genau ein Saatband mit gleichen Abständen herstellen.",
    "Die Schülerinnen und Schüler können im Beet in der richtigen Reihenfolge sorgsam das Saatband einsäen.",
-   "Die Schülerinnen und Schüler können am Vergleich mit der gestreuten Reihe in einem Satz begründen, warum Samen mit Abstand in die Erde kommen."
+   "Die Schülerinnen und Schüler können am Vergleich der beiden Kästen in einem Satz begründen, warum Samen mit Abstand in die Erde kommen."
   ]
  },
  "blaetter": [
@@ -550,7 +550,7 @@
     },
     {
      "typ": "aufgabe",
-     "anw": "Nach 3 Wochen: So sieht es aus.",
+     "anw": "Nach 3 Wochen: Male, wie die Reihen wirklich aussehen.",
      "z": 0
     },
     {

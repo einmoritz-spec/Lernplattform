@@ -133,7 +133,7 @@
    },
    {
     "phase": "Wie weit reicht mein Arm?",
-    "min": 12,
+    "min": 11,
     "soz": [
      "ga"
     ],
@@ -146,7 +146,7 @@
      1
     ],
     "lehrer": "Macht vor: hinter einer Schnur knien, die Knie bleiben dahinter. Eine Hand stützt nicht vorn auf. Die andere streckt sich, das Partnerkind legt einen Stein an die Fingerspitzen.\nVerteilt je Gruppe eine lange Schnur, vier Steine und die Rollenkarten.\nLässt die vier Steine vergleichen: „Welcher ist am nächsten an der Schnur?“",
-    "kinder": "Knien nebeneinander hinter der Schnur und strecken den Arm aus.\nDas Partnerkind legt den Stein an die Fingerspitzen, dann wird gewechselt.\nSchauen, welcher Stein am nächsten liegt, und sagen: „Der kürzeste Arm.“",
+    "kinder": "Zwei knien nebeneinander hinter der Schnur und strecken den Arm aus.\nDas Partnerkind legt den Stein an die Fingerspitzen, dann wird gewechselt.\nSchauen, welcher Stein am nächsten liegt, und sagen: „Der kürzeste Arm.“",
     "medien": [
      {
       "typ": "frei",
@@ -160,7 +160,7 @@
     ],
     "kommentar": "Jedes Kind misst sich selbst, ohne Zahlen. Der kürzeste Stein wird später die Mitte festlegen, damit niemand draußen bleibt.",
     "auftrag": [
-     "12 Minuten",
+     "11 Minuten",
      "Legt einen Stein so weit, wie euer Arm reicht.",
      "In der Vierergruppe, zwei Kinder messen, dann wechseln",
      "Rollenkarten und Regelkarten",
@@ -181,7 +181,7 @@
    },
    {
     "phase": "Die Mitte und die andere Seite",
-    "min": 12,
+    "min": 11,
     "soz": [
      "ga"
     ],
@@ -208,7 +208,7 @@
     ],
     "kommentar": "Die Breite entsteht aus zweimal dem Arm, ohne dass man rechnet. Die Probe von beiden Seiten prüft, ob die Schnüre richtig liegen.",
     "auftrag": [
-     "12 Minuten",
+     "11 Minuten",
      "Legt Mitte und Rand, bis alle das Radieschen erreichen.",
      "In der Vierergruppe",
      "Regelkarten",
@@ -264,7 +264,7 @@
     "tz": [
      3
     ],
-    "lehrer": "Zeigt auf der Wiese, wie zwei lange Schnüre im Abstand der Breitenschnur gelegt werden.\nLässt an jede Ecke einen Stein legen.\nSetzt mit der zweiten erwachsenen Person die Pflöcke an die Steine und spannt die Schnur.\nPrüft jede Gruppe: „Nimm deine Breitenschnur. Passt sie noch?“",
+    "lehrer": "Zeigt auf der Wiese, wie zwei lange Schnüre im Abstand der Breitenschnur gelegt werden.\nLässt an jede Ecke einen Stein legen.\nSetzt mit der zweiten erwachsenen Person die Pflöcke an die Steine und spannt die Schnur. Was nicht fertig wird, bleibt mit Steinen liegen und bekommt die Pflöcke nach der Stunde.\nPrüft jede Gruppe: „Nimm deine Breitenschnur. Passt sie noch?“",
     "kinder": "Legen die Schnüre, prüfen den Abstand mit der Breitenschnur und legen die Ecksteine.\nHelfen beim Spannen der Schnur, fassen keine Hämmer an.\nSagen: „Unser Beet hat eine Breite und eine Länge.“",
     "medien": [
      {
@@ -283,7 +283,7 @@
      "Steckt mit Schnur und Steinen euer Beet ab.",
      "In der Vierergruppe mit Rollen",
      "Breitenschnur, Rollenkarten",
-     "Fertig, wenn vier Ecksteine liegen und die Schnur gespannt ist.",
+     "Fertig, wenn vier Ecksteine liegen und die Breite an beiden Enden stimmt.",
      "Breitenschnur noch einmal anlegen",
      "Schnüre, Steine, Pflöcke"
     ],
@@ -366,8 +366,8 @@
     "tz": [
      4
     ],
-    "lehrer": "Zeigt zwei Töpfe mit gleicher Gartenerde. Drückt die eine Erde mit einem Stempel fest, so wie es ein Fuß tut.\nGießt in beide gleich viel Wasser. Alle schauen: „Wo ist das Wasser zuerst weg?“\nLässt beide Erden befühlen.\nSagt: „Im festen Boden kommen Wasser und Wurzeln schwer durch. Darum treten wir nicht ins Beet.“",
-    "kinder": "Zeigen auf den Topf, in dem das Wasser schneller versickert.\nFühlen: „Die lockere ist weich, die andere hart.“\nErklären: „Wenn ich reintrete, wird es wie im harten Topf.“",
+    "lehrer": "Zeigt zwei Töpfe mit gleicher Gartenerde und macht vor: Eine Erde wird mit dem Stempel festgedrückt, so wie es ein Fuß tut.\nLässt jede Gruppe das Gleiche tun: Ein Kind drückt, zwei Kinder gießen gleichzeitig je einen Becher in beide Töpfe. Alle schauen: „Wo ist das Wasser zuerst weg?“\nLässt beide Erden befühlen.\nSagt: „Im festen Boden kommen Wasser und Wurzeln schwer durch. Darum treten wir nicht ins Beet.“",
+    "kinder": "Drücken, gießen und zeigen auf den Topf, in dem das Wasser schneller versickert.\nFühlen: „Die lockere ist weich, die andere hart.“\nErklären: „Wenn ich reintrete, wird es wie im harten Topf.“",
     "medien": [
      {
       "typ": "frei",
@@ -397,7 +397,7 @@
    },
    {
     "phase": "Mein Beet malen",
-    "min": 10,
+    "min": 12,
     "soz": [
      "ea"
     ],
@@ -425,7 +425,7 @@
     ],
     "kommentar": "Das eigene Bild hält Erlebtes fest, ohne Lesen und Schreiben. Die Zeichnung zeigt, ob das Kind die Breite auf beiden Seiten bedenkt.",
     "auftrag": [
-     "10 Minuten",
+     "12 Minuten",
      "Kreist ein und malt euer Beet mit Weg.",
      "Jedes Kind für sich",
      "Nachbarkind, Bild an der Tafel",
@@ -449,8 +449,8 @@
      2,
      4
     ],
-    "lehrer": "Geht zurück zum großen Tuch vom Anfang: „Warum ging es hier nicht?“\nLässt ein Kind das Tuch so falten, dass alle das Radieschen erreichen.\nFragt: „Warum darf der Fuß nicht ins Beet?“\nDaumenprobe: „Ich weiß, wie breit unser Beet sein darf.“\nSagt: „Morgen säen wir in die Mitte.“",
-    "kinder": "Falten das Tuch schmaler und probieren von beiden Seiten.\nAntworten: „Die Erde wird fest.“\nZeigen den Daumen.",
+    "lehrer": "Geht zurück zum großen Tuch vom Anfang: „Warum ging es hier nicht?“\nLässt ein Kind das Tuch so falten, dass alle das Radieschen erreichen.\nFragt: „Warum darf der Fuß nicht ins Beet?“\nDaumenprobe: „Ich weiß, wie breit unser Beet sein darf.“\nSpricht mit allen den Merksatz: „Von beiden Seiten kommt meine Hand bis zur Mitte.“\nSagt: „Beim nächsten Mal lockern wir in unserem Umriss die Erde.“",
+    "kinder": "Falten das Tuch schmaler und probieren von beiden Seiten.\nAntworten: „Die Erde wird fest.“\nZeigen den Daumen.\nSprechen den Merksatz mit.",
     "medien": [
      {
       "typ": "frei",
@@ -462,7 +462,7 @@
       "name": "Merksatz"
      }
     ],
-    "kommentar": "Am selben Tuch wie am Anfang wird sichtbar, was die Kinder jetzt anders machen. Der Ausblick auf das Säen gibt dem Beet einen Zweck."
+    "kommentar": "Am selben Tuch wie am Anfang wird sichtbar, was die Kinder jetzt anders machen. Der Ausblick auf das Lockern der Erde gibt dem Umriss einen Zweck."
    }
   ],
   "reserve": {
@@ -490,7 +490,7 @@
    "kommentar": "Lohnt sich, wenn alle früh fertig sind. Die Kinder verstehen, dass die Breite vom Körper der Gärtner abhängt. Ohne die Reserve fehlt für das Ziel nichts."
   },
   "material": "1 großes Tuch (etwa 2 m × 1,60 m), 1 rotes Bällchen, 1 rote Schnur (90 cm)\nJe Gruppe (6 Gruppen): 4 Schnüre (1,50 m), 1 Breitenschnur (1,50 m) mit 2 Klammern, 4 kleine Steine, 4 Ecksteine, 4 Holzpflöcke, 1 leere Gießkanne, 2 gleiche Töpfe mit Untersetzer, 1 Holzstempel, 2 Becher Wasser\nGummihammer (nur Erwachsene), Gartenerde, je Kind 1 Sitzkissen für die Knie, Blätter b1, Buntstifte",
-  "notizen": "Plan B\n– Regen: Beete in der Turnhalle abstecken, Pflöcke entfallen; der Versuch mit den Töpfen läuft am Tisch.\n– Keine zweite erwachsene Person: Steine statt Pflöcke als Ecken lassen.\nErwartetes Ergebnis\n– Die Beete sind etwa 70 bis 90 cm breit. Das Wasser versickert in lockerer Erde schneller als in festgedrückter.\nSicherheit\n– Pflöcke und Hammer setzen nur Erwachsene. Schnüre flach führen und vor dem Gehen ansagen, Stolpergefahr.\n– Feste Schuhe, Knie auf Kissen. Nach der Erde Händewaschen.\nOrganisation\n– Schnüre und Pflöcke nach der Stunde gleich einsammeln oder mit Fähnchen kennzeichnen.",
+  "notizen": "Plan B\n– Regen: Beete in der Turnhalle abstecken, Pflöcke entfallen; der Versuch mit den Töpfen läuft am Tisch.\n– Auf Rasen bleibt es beim Umriss, gegraben wird erst später mit Absprache.\n– Keine zweite erwachsene Person: Steine statt Pflöcke als Ecken lassen.\nErwartetes Ergebnis\n– Die Beete sind etwa 70 bis 90 cm breit. Das Wasser versickert in lockerer Erde schneller als in festgedrückter.\nSicherheit\n– Pflöcke und Hammer setzen nur Erwachsene. Schnüre flach führen und vor dem Gehen ansagen, Stolpergefahr.\n– Feste Schuhe, Knie auf Kissen. Nach der Erde Händewaschen.\nOrganisation\n– Schnüre und Pflöcke nach der Stunde gleich einsammeln oder mit Fähnchen kennzeichnen.",
   "sachanalyse": "Beete anlegen\n– Beete sollten nicht breiter sein als die doppelte Armlänge der Kinder, damit man sie von allen Seiten bearbeiten kann [[lkb 37]]\n– Für Grundschulkinder reicht im Allgemeinen eine Nutzfläche von je einem Quadratmeter [[lkb 37]]\n– Kinder pflegen ihre Beete gern zu zweit oder in kleinen Gruppen [[lkb 37]]\n– An Schulen hat sich bei Hochbeeten eine Breite von 80 Zentimetern bewährt [[koelnhb]]\nDer Boden unter den Füßen\n– Bodenverdichtungen sind ungünstig für das Pflanzenwachstum, sie entstehen auch durch das Betreten von Beeten [[lkb 25]]\n– Ein gut durchlüfteter Boden mit stabiler Krümelstruktur erleichtert das Wachsen der Wurzeln [[lkb 25]]\nWege und Sicherheit\n– Klare Grenzen zwischen Wegen und Beeten sind wichtig, besonders für Kinder mit dem Förderschwerpunkt Geistige Entwicklung [[fuchs22 10]]\n– Durchgänge und Nebenwege sollten mindestens 90 cm breit sein, damit man sie mit dem Rollstuhl befahren kann [[fuchs22 11]]\n– Werkzeuge werden so benutzt und abgelegt, dass sie niemanden verletzen können [[lkb 22]]",
   "lernvoraussetzungen": "Die Kinder können knien, eine Schnur halten und kurzen Aufträgen folgen. Lesen ist nicht nötig. Sie kennen Beet und Weg aus dem Alltag.",
   "lv": {
@@ -564,6 +564,10 @@
    {
     "t": "Schnüre auf 1,50 m schneiden, die rote auf 90 cm, Klammern bereitlegen",
     "tage": 1
+   },
+   {
+    "t": "12 Töpfe gleich hoch mit derselben lockeren Gartenerde füllen",
+    "tage": 0
    }
   ],
   "karten": [
@@ -684,7 +688,7 @@
     {
      "typ": "aufgabe",
      "anw": "Kreise das gute Beet ein.",
-     "loesung": "",
+     "loesung": "Das untere Beet. Dort kommen beide Hände bis zur Mitte.",
      "niveau": 0,
      "z": 0,
      "lin": ""

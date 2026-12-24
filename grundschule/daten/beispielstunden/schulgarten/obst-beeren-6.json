@@ -244,7 +244,7 @@
      1,
      4
     ],
-    "lehrer": "Teilt die Klasse in drei Teams zu 8 Kindern, jedes an einem Strauch.\nZeigt: Ein Schnitt wird dicht am Boden gemacht, die Finger sind hinter der Schere.\nSagt: „Erst Klammern an die Triebe, die ihr wegnehmen wollt. Noch nicht schneiden.“\nGeht von Strauch zu Strauch und prüft jede Klammer mit dem Team: „Woran seht ihr das Alter?“\nHilft Paaren beim Schnitt. Dickes altes Holz schneidet nur eine erwachsene Person.\nWer nicht schneidet, mulcht mit Kompost und Laub und zerkleinert Schnittgut.",
+    "lehrer": "Teilt die Klasse in drei Teams zu 8 Kindern, jedes an einem Strauch.\nZeigt: Ein Schnitt wird dicht am Boden gemacht, die Finger sind hinter der Schere.\nSagt: „Erst Klammern an die Triebe, die ihr wegnehmen wollt. Noch nicht schneiden.“\nGeht von Strauch zu Strauch und prüft jede Klammer mit dem Team: „Woran seht ihr das Alter?“\nHilft Paaren beim Schnitt. Dickes altes Holz schneidet nur eine erwachsene Person.\nWer nicht schneidet, mulcht mit Kompost und Laub und bringt das Schnittgut zum Komposthaufen.",
     "kinder": "Paare suchen je einen Trieb, klammern ihn und begründen.\nNach dem gemeinsamen Prüfen schneidet ein Kind, das andere hält den Trieb und sichert.\nDie übrigen mulchen und schreiben den Anhänger.",
     "medien": [
      {
@@ -699,8 +699,8 @@
      "typ": "tabelle"
     },
     {
-     "anw": "Warum schneidet man die beiden Sträucher verschieden?",
-     "loesung": "Rot trägt an 2 und 3 Jahren, Schwarz am jungen Holz.",
+     "anw": "Warum schneidet man die beiden Sträucher verschieden? Beginne so: Die Rote trägt an …, die Schwarze …",
+     "loesung": "Die Rote trägt an 2 und 3 Jahre alten Trieben, die Schwarze am jungen Holz.",
      "niveau": 0,
      "z": 3,
      "lin": "3",
@@ -708,7 +708,7 @@
     },
     {
      "anw": "Deine Freundin schneidet im Oktober ihre Herbsthimbeere. Was rätst du ihr? Begründe.",
-     "loesung": "Alle Ruten weg.",
+     "loesung": "Alle Ruten bodennah weg. Sie trägt im selben Jahr.",
      "niveau": 3,
      "z": 3,
      "lin": "3",

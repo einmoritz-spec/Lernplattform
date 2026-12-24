@@ -140,8 +140,8 @@
     "tz": [
      4
     ],
-    "lehrer": "Prüft zuvor, dass nur die drei Kräuter in den markierten Töpfen geerntet werden.\nMacht vor: nur an der Pflanze mit dem Band, zwei Blätter pro Kind vorsichtig abzwicken, nichts sonst pflücken.\nBegleitet die 6 Gruppen nacheinander zu den Töpfen, die übrigen waschen Hände und decken den Platz.\nWäscht die Blätter mit den Kindern in einer Schüssel.",
-    "kinder": "Ernten je zwei Blätter, legen sie in die Schüssel ihrer Sorte.\nWaschen die Hände und die Blätter.\nNennen die Regeln: „Nur mit Band“, „Nichts in den Mund“.",
+    "lehrer": "Geht mit der ganzen Klasse zu den Töpfen und prüft, dass nur dort geerntet wird.\nPflückt selbst 4 kleine Salbeiblätter und macht dabei vor: nur an der Pflanze mit dem Band, vorsichtig abzwicken, nichts sonst pflücken.\nSchickt die Gruppen 1 bis 3 an die Pfefferminze und die Gruppen 4 bis 6 an die Zitronenmelisse, je Topf eine Gruppe nach der anderen. Die Wartenden legen die Regelkarten auf dem Boden aus und erklären sie sich.\nGeht mit allen hinein. Lässt Hände waschen und die Blätter in einer Schüssel je Sorte waschen.",
+    "kinder": "Schauen beim Vormachen zu.\nErnten je zwei Blätter ihrer Sorte.\nSagen beim Warten die Regeln: „Nur mit Band“, „Nichts in den Mund“.\nWaschen die Hände und die Blätter.",
     "medien": [
      {
       "typ": "frei",
@@ -179,7 +179,7 @@
      1,
      4
     ],
-    "lehrer": "Gießt zuerst am abgesperrten Seitentisch die drei Kannen mit heißem Wasser auf und stellt sie zum Abkühlen (nach 8 Minuten die Blätter herausnehmen, Kinder bleiben am Platz).\nVerteilt je Paar die Teller mit fünf Proben und die Wortkarten: „Probiert nacheinander. Zwischen zwei Proben einen Schluck Wasser.“\nLegt nach jeder Probe gemeinsam die Wortkarte: „Welches Wort passt?“\nSagt: „Ausspucken in die Serviette ist erlaubt.“",
+    "lehrer": "Gießt zuerst am abgesperrten Seitentisch die drei Kannen mit heißem Wasser auf und stellt sie zum Abkühlen (Kinder bleiben am Platz; nach 8 Minuten Blätter herausnehmen und kaltes Wasser zugießen).\nVerteilt je Paar die Teller mit fünf Proben und die Wortkarten: „Probiert nacheinander. Zwischen zwei Proben einen Schluck Wasser.“\nLegt nach jeder Probe gemeinsam die Wortkarte: „Welches Wort passt?“\nLässt bei der Tomate auch „süß“ gelten und fragt nach: „Schmeckst du noch etwas Würziges?“\nSagt: „Ausspucken in die Serviette ist erlaubt.“",
     "kinder": "Probieren jede Probe in kleinen Stücken und legen eine Wortkarte dazu.\nKreuzen auf dem Bogen an.\nSagen zum Beispiel: „Chicorée ist bitter“, „Tomate schmeckt herzhaft“. Vergleichen mit dem Nachbarpaar: „Bei mir ist die Birne auch süß.“",
     "medien": [
      {
@@ -208,7 +208,7 @@
      "Probiert die fünf Proben und kreuzt an, wie sie schmecken.",
      "Zu zweit, jedes Kind mit eigenem Teller",
      "Wortkarten mit Bildern",
-     "Fertig, wenn fünf Kreuze gesetzt sind.",
+     "Fertig, wenn in jeder Zeile ein Kreuz steht.",
      "Vergleich mit dem Nachbarpaar",
      "Bogen Aufgabe 1"
     ],
@@ -236,7 +236,7 @@
     "tz": [
      1
     ],
-    "lehrer": "Sagt Geschmackswörter. Bei „sauer“ zieht man das Gesicht zusammen, bei „süß“ streckt man sich, bei „bitter“ schüttelt man sich.\nStellt zum Schluss alle auf: „Die Nase riecht an einer unsichtbaren Blume.“",
+    "lehrer": "Sagt Geschmackswörter und füllt dabei am Seitentisch die Becher A, B, C auf den Tabletts.\nBei „sauer“ zieht man das Gesicht zusammen, bei „süß“ streckt man sich, bei „bitter“ schüttelt man sich.\nStellt zum Schluss alle auf: „Die Nase riecht an einer unsichtbaren Blume.“",
     "kinder": "Bewegen sich zu den Wörtern und setzen sich wieder.",
     "medien": [
      {
@@ -249,7 +249,7 @@
    },
    {
     "phase": "Tee: Nase zu, dann Nase auf",
-    "min": 20,
+    "min": 22,
     "soz": [
      "pa"
     ],
@@ -262,8 +262,8 @@
      2,
      3
     ],
-    "lehrer": "Prüft die Temperatur (höchstens handwarm) und schenkt je Kind drei Becher A, B, C ein.\nMacht vor: Nase zuhalten, Schluck, Tee im Mund halten, erst dann loslassen.\nStartet Becher A gemeinsam: „Was ist anders, wenn ihr loslasst?“\nDann B und C zu zweit. Fragt am Tisch: „Sagt erst, dann schreibt.“",
-    "kinder": "Halten die Nase zu, nehmen einen Schluck, lassen los.\nSagen: „Jetzt schmecke ich Minze!“ oder „Vorher war es nur Wasser.“\nSchreiben ein Wort bei „Nase auf“. Das Partnerkind passt auf und hält die Zeit mit „1, 2, 3“.",
+    "lehrer": "Prüft die Temperatur (höchstens handwarm) und verteilt je Kind die drei gefüllten Becher A, B, C.\nMacht vor: Nase zuhalten, Schluck, Tee im Mund halten, erst dann loslassen.\nStartet Becher A gemeinsam: „Was ist anders, wenn ihr loslasst?“\nDann B und C zu zweit. Sagt: „Schreibt nach dem Loslassen in beide Spalten: Wie war es mit Nase zu? Wie mit Nase auf?“",
+    "kinder": "Halten die Nase zu, nehmen einen Schluck, lassen los.\nSagen: „Jetzt schmecke ich Minze!“ oder „Vorher war es nur Wasser.“\nSchreiben je ein Wort bei „Nase zu“ und bei „Nase auf“. Das Partnerkind passt auf und hält die Zeit mit „1, 2, 3“.",
     "medien": [
      {
       "typ": "karten",
@@ -287,11 +287,11 @@
     ],
     "kommentar": "Das Loslassen der Nase ist der Moment der Erkenntnis. Jedes Kind erlebt ihn selbst und muss ihn nicht glauben.",
     "auftrag": [
-     "20 Minuten",
+     "22 Minuten",
      "Trinkt jeden Tee erst mit Nase zu und lasst dann los.",
      "Zu zweit, ein Kind trinkt, ein Kind zählt, dann tauschen",
      "Auftragskarten, Aromawörter",
-     "Fertig, wenn zu A, B und C ein Wort steht.",
+     "Fertig, wenn bei A, B und C in beiden Spalten ein Wort steht.",
      "Wörter vorlesen im Plenum",
      "Bogen Aufgabe 2 und 3"
     ],
@@ -302,13 +302,13 @@
      },
      {
       "n": "Erweitert",
-      "t": "Ein eigenes Aromawort finden. Danach am Schnittlauch prüfen: Ist „scharf“ ein Geschmack? Die Lehrkraft erklärt: Es ist ein Warnzeichen für den Körper."
+      "t": "Ein eigenes Aromawort finden. Danach am Schnittlauch prüfen: Ist „scharf“ ein Geschmack? Die Lehrkraft erklärt: Scharf ist ein Schmerzzeichen der Nerven."
      }
     ]
    },
    {
     "phase": "Unsere Verkostungskarte",
-    "min": 18,
+    "min": 16,
     "soz": [
      "ga",
      "kl"
@@ -335,9 +335,9 @@
       "name": "Plakat, Klebestift, 18 Zettel, 24 Steine, je 1 Blatt jeder Pflanze"
      }
     ],
-    "kommentar": "Die eigenen Wörter werden zu einem gemeinsamen Ergebnis. Die Aufdeckung am Ende hält die Verkostung ehrlich: Niemand hat den Namen vorher gekannt.",
+    "kommentar": "Die eigenen Wörter werden zu einem gemeinsamen Ergebnis. Die Aufdeckung am Ende hält die Verkostung ehrlich: Beim Trinken wusste niemand, welche Pflanze im Becher ist.",
     "auftrag": [
-     "18 Minuten",
+     "16 Minuten",
      "Macht aus euren Wörtern die Verkostungskarte.",
      "In der Vierergruppe, dann die Klasse",
      "Verkostungsbogen, Aromawörter",
@@ -400,8 +400,8 @@
    ],
    "kommentar": "Lohnt sich, wenn alle früh fertig sind. Die Kinder wenden die Erfahrung an, ohne neues Wissen zu brauchen. Ohne die Reserve fehlt für das Ziel nichts."
   },
-  "material": "3 Töpfe oder Beetstücke: Pfefferminze, Zitronenmelisse, Salbei (mit farbigem Band)\nWasserkocher und 3 Kannen (nur Lehrkraft), Schüssel mit kaltem Wasser, Thermometer\nJe Kind 3 kleine Becher für Tee, 1 Wasserbecher, 1 Teller, 1 Serviette\nProben für 24: Birnenstücke, Johannisbeeren oder Zitronenstückchen, Salzstangenstücke, Chicoréestreifen, geviertelte Cherrytomaten\n1 Bund Schnittlauch, Plakat, Klebestift, 18 Zettel, 24 Steine",
-  "notizen": "Plan B\n– Kräuter fehlen: gekaufte frische Kräuter nehmen, Ernte entfällt, Regeln am Topf besprechen.\n– Zeit knapp: nur Tee A und B vergleichen, die Karte nur mit zwei Spalten.\nErwartetes Ergebnis\n– Mit zugehaltener Nase schmecken die Tees schwach und ähnlich, nach dem Loslassen kommt das Aroma. Die Kühle der Minze bleibt auch mit Nase zu, das ist kein Geschmack der Zunge und darf so gesagt werden.\nSicherheit\n– Allergien und Unverträglichkeiten vorher abfragen. Nur die markierten Pflanzen ernten.\n– Heißes Wasser nur bei der Lehrkraft, ausgeschenkt wird höchstens handwarm.\n– Niemand muss kosten. Jedes Kind hat eigene Becher und Proben.",
+  "material": "3 Töpfe oder Beetstücke: Pfefferminze, Zitronenmelisse, Salbei (mit farbigem Band)\nWasserkocher und 3 Kannen (nur Lehrkraft), Schüssel mit kaltem Wasser, Thermometer\nJe Kind 3 kleine Becher für Tee, 1 Wasserbecher, 1 Teller, 1 Serviette\nProben für 24: Birnenstücke, rote Johannisbeeren (sonst Zitronenstückchen, dann die Zeile auf dem Bogen umschreiben), Salzstangenstücke, Chicoréestreifen, geviertelte Cherrytomaten\n1 Bund Schnittlauch, Plakat, Klebestift, 18 Zettel, 24 Steine\nJe Sorte 1 Schüssel zum Waschen, 1 Krug kaltes Trinkwasser, Tabletts",
+  "notizen": "Plan B\n– Kräuter fehlen: gekaufte frische Kräuter nehmen, Ernte entfällt, Regeln am Topf besprechen.\n– Tee C ist blass oder bitter: trotzdem verkosten, jedes Wort zählt.\n– Zeit knapp: nur Tee A und B vergleichen, die Karte nur mit zwei Spalten.\nErwartetes Ergebnis\n– Mit zugehaltener Nase schmecken die Tees schwach und ähnlich, nach dem Loslassen kommt das Aroma. Die Kühle der Minze bleibt auch mit Nase zu, das ist kein Geschmack der Zunge und darf so gesagt werden.\nSicherheit\n– Allergien und Unverträglichkeiten vorher abfragen. Nur die markierten Pflanzen ernten.\n– Heißes Wasser nur bei der Lehrkraft, ausgeschenkt wird höchstens handwarm.\n– Niemand muss kosten. Jedes Kind hat eigene Becher und Proben.",
   "sachanalyse": "Schmecken\n– Die Zunge schmeckt süß, sauer, salzig, bitter und herzhaft, fünf Grundgeschmacksrichtungen sind nachgewiesen [[gigesch]]\n– Erst zusammen mit dem Geruch entsteht das Aroma eines Lebensmittels [[gigesch]]\n– Auch Beschaffenheit und Temperatur einer Speise wirken beim Schmecken mit [[gigesch]]\n– Bei Schnupfen ist meist auch die Geschmackswahrnehmung beeinträchtigt [[gigesch]]\n– Scharf ist kein Geschmack, sondern ein Schmerzsignal [[gigesch]]\n– Die Vorstellung fester Geschmackszonen auf der Zunge beruht auf einer falsch gedeuteten Abbildung [[gigesch]]\n– Herzhaft-würzig schmecken zum Beispiel reife Tomaten, die reichlich Glutaminsäure enthalten [[gigesch]]\nSchmecken im Garten\n– Im Garten entdecken Kinder durch Probieren den natürlichen Geschmack von Obst und Gemüse [[lkb 154]]\n– Ein Aufguss aus essbaren Gewürzpflanzen lädt zum Probieren ein [[lkb 154]]\n– Tasten, Riechen und Schmecken spielen neben Sehen und Hören oft nur eine untergeordnete Rolle [[lkb 150]]\nSicherheit\n– Beim Sammeln zum Essen muss eine Verwechslung mit ähnlich aussehenden giftigen Pflanzen ausgeschlossen sein [[dguvpfl]]",
   "lernvoraussetzungen": "Die Kinder kennen die Wörter süß und sauer aus dem Alltag und können zu zweit nach Schritten arbeiten. Sie können kurze Wörter schreiben. Kräuter müssen sie nicht kennen.",
   "lv": {
@@ -629,7 +629,7 @@
     "id": "k5",
     "name": "Tee aufgießen (für die Lehrkraft)",
     "art": "text",
-    "text": "Drei Kannen mit je 1 Liter Fassung, beschriftet nur A, B, C.\nA: Pfefferminze, B: Zitronenmelisse, C: Salbei (nur wenig, etwa 4 kleine Blätter).\nJe Kanne 0,8 Liter heißes Wasser auf frische, gewaschene Blätter.\nNach 8 Minuten Blätter herausnehmen.\nKanne in eine Schüssel mit kaltem Wasser stellen. Vor dem Ausschenken Temperatur prüfen: höchstens handwarm.\nJe Kind drei Becher mit je einem großen Schluck."
+    "text": "Drei Kannen mit je 1 Liter Fassung, beschriftet nur A, B, C.\nA: Pfefferminze (die 24 geernteten Blätter), B: Zitronenmelisse (24 Blätter), C: Salbei (nur 4 kleine Blätter).\nJe Kanne 0,4 Liter heißes Wasser auf die gewaschenen Blätter.\nNach 8 Minuten Blätter herausnehmen und 0,4 Liter kaltes Trinkwasser zugießen.\nKanne in eine Schüssel mit kaltem Wasser stellen. Vor dem Ausschenken Temperatur prüfen: höchstens handwarm (etwa 37 Grad).\nJe Kind drei Becher mit je einem großen Schluck."
    },
    {
     "id": "k6",
@@ -723,7 +723,7 @@
       ],
       [
        "Tomate",
-       "",
+       "[X]",
        "",
        "",
        "",
@@ -744,7 +744,7 @@
     },
     {
      "typ": "aufgabe",
-     "anw": "Trinke zuerst mit Nase zu. Lass dann los. Schreibe dein Wort.",
+     "anw": "Trinke mit Nase zu. Lass dann los. Schreibe in beide Spalten ein Wort.",
      "loesung": "",
      "niveau": 0,
      "z": 0,
@@ -760,17 +760,17 @@
       ],
       [
        "A",
-       "",
+       "[wie Wasser]",
        "[kühl]"
       ],
       [
        "B",
-       "",
+       "[wie Wasser]",
        "[wie Zitrone]"
       ],
       [
        "C",
-       "",
+       "[wie Wasser]",
        "[würzig]"
       ]
      ],

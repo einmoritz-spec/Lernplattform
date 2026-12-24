@@ -88,8 +88,8 @@
     },
     {
      "typ": "aufgabe",
-     "anw": "Ich empfehle für die Spielzeugkiste …, weil …",
-     "loesung": "Zum Beispiel Lack, weil er eine Schicht bildet und sich abwischen lässt. Öl oder Wachs sind auch möglich, wenn man die Kiste öfter pflegt.",
+     "anw": "Für die Spielzeugkiste oder den Bilderrahmen empfehle ich …, weil …",
+     "loesung": "Zum Beispiel Lack für die Kiste, weil er eine Schicht bildet und sich abwischen lässt. Zum Beispiel Öl für den Rahmen, weil man die Maserung gut sieht.",
      "niveau": 1,
      "z": 2,
      "lin": ""
@@ -274,7 +274,7 @@
      1,
      2
     ],
-    "lehrer": "Sagt das Ziel: „Heute findet ihr heraus, welches Mittel zu welchem Gebrauch passt.“\nSchreibt zwei Wörter an die Tafel: obenauf, zieht ein.\nZeigt mit zwei Wassertropfen: Auf Löschpapier verschwindet er, auf einer Folie bleibt er liegen.\nZeigt die fünf Mittel mit ihren Namen und Dosen. Klärt die Regeln: Handschuhe an, dünn streichen, nur die untere Hälfte, Fenster gekippt.\nSagt: „Das Öl streicht jedes Gruppenkind nur bei mir, mit dem Lappen.“",
+    "lehrer": "Sagt das Ziel: „Heute findet ihr heraus, welches Mittel zu welchem Gebrauch passt.“\nSchreibt zwei Wörter an die Tafel: obenauf, zieht ein.\nZeigt mit zwei Wassertropfen: Auf Löschpapier verschwindet er, auf einer Folie bleibt er liegen.\nZeigt die fünf Mittel mit ihren Namen und Dosen. Klärt die Regeln: Handschuhe an, dünn streichen, nur die untere Hälfte, Fenster gekippt.\nSagt: „Den fünften Streifen ölt aus jeder Gruppe ein Kind bei mir, mit dem Lappen.“",
     "kinder": "Ordnen zu, was der Tropfen auf Löschpapier und Folie macht.\nSprechen die fünf Namen nach.\nLegen die Handschuhe bereit und ziehen sie erst beim Streichen an.\nWiederholen die Regeln in eigenen Worten.",
     "medien": [
      {
@@ -304,17 +304,12 @@
      1,
      2
     ],
-    "lehrer": "Verteilt je Vierergruppe vier rohe Streifen mit Bleistiftstrich in der Mitte, vier Mittel (A Lack, B Lasur, C Beize, D Wachs mit Lappen) und die Testkarten.\nSagt: „Jedes Kind nimmt ein Mittel. Streicht die untere Hälfte, dann schaut eine Minute zu.“\nRuft nacheinander das zweite Kind jeder Gruppe an den Öltisch: drei Tropfen Leinöl auf den Ballen, kräftig reiben.\nFragt jedes Kind am Öltisch: „Bleibt es obenauf oder zieht es ein? Woran siehst du das?“ Behält von dort die Tische im Blick.",
-    "kinder": "Streichen je die untere Hälfte ihres Streifens und beobachten die Oberfläche.\nZeigen den Gruppenkindern ihren Streifen: „Meine Beize ist schon drin, der Lack glänzt obendrauf.“\nTragen Spalte 2 für alle vier Streifen ein, die Gruppe hört zu.\nEin Kind je Gruppe ölt am Tisch der Lehrkraft den fünften Streifen und bringt ihn zurück.",
+    "lehrer": "Verteilt je Vierergruppe fünf rohe Streifen mit Bleistiftstrich in der Mitte und Buchstaben A bis E, vier Mittel (A Lack, B Lasur, C Beize, D Wachs mit Lappen) und die Testkarten.\nSagt: „Jedes Kind nimmt ein Mittel. Streicht die untere Hälfte, dann schaut eine Minute zu.“\nRuft aus jeder Gruppe nacheinander ein Kind, das fertig ist, mit Streifen E an den Öltisch: wenige Tropfen Leinöl auf den Ballen, kräftig reiben.\nFragt jedes Kind am Öltisch: „Bleibt es obenauf oder zieht es ein? Woran siehst du das?“ Behält von dort die Tische im Blick.",
+    "kinder": "Streichen je die untere Hälfte ihres Streifens und beobachten die Oberfläche.\nZeigen den Gruppenkindern ihren Streifen: „Meine Beize ist schon drin, der Lack glänzt obendrauf.“\nTragen Spalte 2 für alle fünf Streifen ein. Die Zeile E füllen sie aus, wenn der geölte Streifen zurück ist.\nEin Kind je Gruppe ölt am Tisch der Lehrkraft den fünften Streifen und bringt ihn zurück.",
     "medien": [
      {
       "typ": "blatt",
       "ref": "b1"
-     },
-     {
-      "typ": "karten",
-      "ref": "k2",
-      "name": "Etiketten für die Streifen"
      },
      {
       "typ": "werkz",
@@ -323,7 +318,7 @@
      },
      {
       "typ": "frei",
-      "name": "je Gruppe 4 rohe Streifen, Lack, Lasur, Beize, Wachs, Pinsel, Lappen, Unterlage; Öltisch mit Leinöl und Ballen"
+      "name": "je Gruppe 5 rohe Streifen, Lack, Lasur, Beize, Wachs, Pinsel, Lappen, Unterlage; Öltisch mit Leinöl und Ballen"
      }
     ],
     "kommentar": "Jedes Kind handelt selbst mit einem Mittel. Das Beobachten im nassen Zustand zeigt, was der trockene Streifen nicht mehr zeigt: ob etwas liegen bleibt oder verschwindet.",
@@ -339,7 +334,7 @@
     "teile": [
      {
       "n": "Basis",
-      "t": "Streicht Lack (A) oder Wachs (D). Bekommt den Streifen mit dickem Mittelstrich und das Wachs vorportioniert."
+      "t": "Streicht Lack (A) oder Wachs (D). Bekommt den Streifen mit dickem Mittelstrich und das Mittel schon abgemessen."
      },
      {
       "n": "Erweitert",
@@ -361,7 +356,7 @@
     "tz": [
      5
     ],
-    "lehrer": "Verteilt Aufgaben: Pinsel auswaschen, Dosen schließen, Unterlagen falten. Die frischen Streifen legt jede Gruppe auf das Trockenbrett.\nSammelt alle Ölballen selbst ein. Hält einen hoch und fragt: „Was passiert, wenn er zerknüllt im Mülleimer liegt?“\nErklärt: „Das Leinöl wird fest. Dabei wird es warm. Im Knäuel kann die Wärme nicht raus, und der Lappen kann von selbst brennen.“\nBreitet einen Ballen aus und legt die anderen in die Metalldose mit Wasser und Deckel.",
+    "lehrer": "Verteilt Aufgaben: Pinsel auswaschen, Dosen schließen, Unterlagen falten. Die frischen Streifen legt jede Gruppe auf das Trockenbrett.\nSammelt alle Ölballen und Wachslappen selbst ein. Hält einen Ölballen hoch und fragt: „Was passiert, wenn er zerknüllt im Mülleimer liegt?“\nErklärt: „Das Leinöl wird fest. Dabei wird es warm. Im Knäuel kann die Wärme nicht raus, und der Lappen kann von selbst brennen.“\nBreitet einen Ballen aus und legt die anderen und die Wachslappen in die Metalldose mit Wasser und Deckel.\nSagt: „Auch in Holzwachs kann Öl stecken. Deshalb kommen die Wachslappen mit hinein.“",
     "kinder": "Räumen mit ihren Aufgaben auf.\nVermuten: „Der wird schmutzig.“\nErklären nach dem Hinweis: „Die Wärme kann nicht raus.“\nZeigen mit den Händen die Regel: ausbreiten oder in die Dose, Deckel zu.",
     "medien": [
      {
@@ -374,7 +369,7 @@
       "name": "Tafelbild"
      }
     ],
-    "kommentar": "Die Regel kommt, wenn der Lappen wirklich vor den Kindern liegt. Die Lehrkraft behält die Ölballen in der Hand, weil hier eine echte Brandgefahr besteht."
+    "kommentar": "Die Regel kommt, wenn der Lappen wirklich vor den Kindern liegt. Die Lehrkraft behält Ölballen und Wachslappen in der Hand, weil hier eine echte Brandgefahr besteht."
    },
    {
     "phase": "Testen an trockenen Streifen",
@@ -405,6 +400,11 @@
      {
       "typ": "frei",
       "name": "je Gruppe 5 vorbereitete Streifen, 1 wasserlöslicher Filzstift, 1 feuchtes Tuch"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Etiketten, schon auf den vorbereiteten Streifen"
      }
     ],
     "kommentar": "Vier Merkmale an allen fünf Streifen machen aus Meinungen überprüfbare Aussagen. Gleiche Punkte, gleiche Wartezeit und gleiches Wischen halten den Vergleich fair.",
@@ -420,7 +420,7 @@
     "teile": [
      {
       "n": "Basis",
-      "t": "Prüft die Streifen A Lack und E Öl genau und zeigt am rohen Teil, was anders ist."
+      "t": "Prüft die Streifen A Lack und E Öl, füllt diese zwei Zeilen aus und zeigt am rohen Teil, was anders ist. Die anderen Zeilen diktiert euch die Gruppe."
      },
      {
       "n": "Erweitert",
@@ -442,8 +442,8 @@
     "tz": [
      4
     ],
-    "lehrer": "Gibt jeder Gruppe eine Schnur: „Fädelt die fünf geprüften Streifen am Loch auf und klebt die Namen A bis E auf.“\nZeigt an der Tafel die Satzanfänge: „Ich empfehle … Der Test zeigt … Ein Nachteil ist …“\nSagt: „Ein Paar ist Kundschaft mit einer Kundenkarte, das andere berät mit dem Fächer. Dann wird getauscht.“\nHört zu und fragt: „Welcher Teil des Tests stützt deinen Tipp?“\nAchtet darauf, dass niemand nur „Das ist schön“ sagt.",
-    "kinder": "Fädeln den Fächer und beschriften ihn.\nBeraten: „Für die Werkbank nehme ich Öl. Kratzer kann man nachölen. Ein Nachteil: Es muss öfter erneuert werden.“\nKundschaft fragt nach: „Und bei Flecken?“\nSchreiben ihre Empfehlung auf die Testkarte.",
+    "lehrer": "Gibt jeder Gruppe eine Schnur: „Fädelt die fünf geprüften Streifen in der Reihenfolge A bis E am Loch auf.“\nZeigt an der Tafel die Satzanfänge: „Ich empfehle … Der Test zeigt … Ein Nachteil ist …“\nSagt: „Ein Paar ist Kundschaft mit einer Kundenkarte, das andere berät mit dem Fächer. Dann wird getauscht.“\nHört zu und fragt: „Welcher Teil des Tests stützt deinen Tipp?“\nAchtet darauf, dass niemand nur „Das ist schön“ sagt.",
+    "kinder": "Fädeln den Fächer in der Reihenfolge A bis E.\nBeraten: „Für die Werkbank nehme ich Öl. Kratzer kann man nachölen. Ein Nachteil: Schmutz setzt sich leichter fest, und man muss öfter nachölen.“\nKundschaft fragt nach: „Und bei Flecken?“\nSchreiben ihre Empfehlung auf die Testkarte.",
     "medien": [
      {
       "typ": "karten",
@@ -517,8 +517,8 @@
     "kommentar": "Der Rückblick zeigt, dass Prüfen Meinungen ändern darf. Die Frage nach „dem besten“ Mittel prüft, ob der Zweck mitgedacht wird."
    }
   ],
-  "material": "Je Vierergruppe (6 Gruppen): 4 rohe und 5 vorbereitete Fichtenstreifen (4 x 20 cm, 5 mm dick, Loch oben), je ein Döschen Klarlack, Innenlasur, Wasserbeize (braun) und Holzwachs mit 4 Pinseln und 1 Lappen, 1 Unterlage, 1 wasserlöslicher Filzstift, 1 feuchtes Tuch, 1 Schnur\nAm Öltisch: reines Leinöl, 6 kleine Ballen, Metalldose mit Deckel und Wasser\nJe Kind: Nitril-Handschuhe, Testkarte, Malkittel\nLehrkraft: Trockenbrett, Spüleimer, Löschpapier, Folie, rohes und lackiertes Holzstück",
-  "notizen": "Plan B\n– Kein Leinöl möglich: den Ölstreifen nur vorbereitet zeigen und die Lappenregel an einem trockenen Tuch spielen.\n– Zeit knapp: Spalte „glänzt?“ weglassen.\nErwartetes Ergebnis\n– Lack bleibt meist obenauf und ist leicht abzuwischen, Beize färbt und zieht ein, Wachs und Öl geben seidigen Glanz. Produkte verhalten sich verschieden, deshalb zählt der Probelauf.\nSicherheit\n– Nur wasserbasierte, lösemittelarme Mittel, möglichst für Kinderspielzeug geeignet. Etiketten lesen.\n– Wasserbeize kann Allergien auslösen: Handschuhe, nichts an die Augen, Allergien vorher erfragen.\n– Kein Firnis mit Trockenstoffen. Ölballen nur bei der Lehrkraft, sofort in die Wasserdose, später nass ausgebreitet im Freien trocknen.\n– Fenster kippen, nicht essen, nach der Arbeit Hände waschen.",
+  "material": "Je Vierergruppe (6 Gruppen): 5 rohe und 5 vorbereitete Fichtenstreifen (4 x 20 cm, 5 mm dick, Loch oben), je ein Döschen Klarlack, Innenlasur, Wasserbeize (braun) und Holzwachs mit 4 Pinseln und 1 Lappen, 1 Unterlage, 1 wasserlöslicher Filzstift, 1 feuchtes Tuch, 1 Schnur\nAm Öltisch: reines Leinöl, 6 kleine Ballen, Metalldose mit Deckel und Wasser\nJe Kind: Nitril-Handschuhe, Testkarte, Malkittel\nLehrkraft: Trockenbrett, Spüleimer, Löschpapier, Folie, rohes und lackiertes Holzstück",
+  "notizen": "Plan B\n– Kein Leinöl möglich: den Ölstreifen nur vorbereitet zeigen und die Lappenregel an einem trockenen Tuch spielen.\n– Zeit knapp: Spalte „glänzt?“ weglassen.\nErwartetes Ergebnis\n– Lack bleibt meist obenauf und ist leicht abzuwischen, Beize färbt und zieht ein, Wachs und Öl geben seidigen Glanz. Produkte verhalten sich verschieden, deshalb zählt der Probelauf.\n– Werkbank: Es gibt nicht nur eine richtige Antwort. Öl lässt sich ausbessern, nimmt aber leichter Schmutz an.\nSicherheit\n– Nur wasserbasierte, lösemittelarme Mittel, möglichst für Kinderspielzeug geeignet. Etiketten lesen.\n– Wasserbeize kann Allergien auslösen: Handschuhe, nichts an die Augen, Allergien vorher erfragen.\n– Kein Firnis mit Trockenstoffen. Ölballen nur bei der Lehrkraft. Ölballen und Wachslappen sofort in die Wasserdose, später nass ausgebreitet im Freien trocknen.\n– Fenster kippen, nicht essen, nach der Arbeit Hände waschen.",
   "sachanalyse": "Obenauf oder hinein\n– Lack erhärtet nach dem Auftragen zu einer festen, weitgehend luft- und wasserundurchlässigen Schicht, dem Lackfilm [[ubaein 15]]\n– Wachse und Öle ziehen in die Holzporen ein, erhalten die natürliche Optik und geben einen seidigen Glanz [[ubaein 15]]\n– Beim Lasieren verschließen sich die Poren nicht vollständig, das Holz kann Feuchtigkeit aufnehmen, die Maserung bleibt sichtbar [[ubaein 15]]\n– Beize ist ein färbendes Mittel für Holz, das die Maserung hervorhebt [[dwbeize]]\nAuswahl nach Gebrauch\n– Gewachste und geölte Möbel nehmen leichter Schmutz an, die Behandlung ist häufiger zu wiederholen und nur für weniger beanspruchte Flächen empfehlenswert [[ubaein 15]]\n– Unlackierte Hartholz-Gartenmöbel können durch Einölen mit Leinöl oder mit Holzwachs wasserabweisend werden [[ubapilz]]\n– Die wichtigste Vorsorge gegen Pilze ist, dass Holz trocken bleibt oder schnell wieder trocknet [[ubapilz]]\n– Dünnschichtlasuren sind wegen ihres hohen Lösemittelgehalts für Innenräume nicht zu empfehlen [[ubareno]]\n– Dispersionslacke auf Wasserbasis enthalten bis etwa 10 Prozent organische Lösemittel und gehören zu den Lacken mit den geringsten Auswirkungen auf Umwelt und Gesundheit [[ubareno]]\nSicher arbeiten\n– Bei Wasserbeizen können Konservierungsmittel auf der Haut Allergien auslösen [[dg209042]]\n– Leinöl wird mit nur wenigen Tropfen auf einem Ballen kräftig eingerieben [[lihhwz]]\n– Beim Aushärten von Leinöl entsteht Wärme. In einem zusammengeknüllten Lappen kann sie nicht entweichen, er kann sich selbst entzünden [[dgfbfh4]]\n– Benutzte Öllappen werden ausgebreitet oder in ein luftdicht verschlossenes Metallgefäß gelegt [[dg209042]]",
   "lernvoraussetzungen": "Die Kinder haben Holz schon geschliffen und kennen lackierte oder geölte Gegenstände aus dem Alltag. Vergleichen unter gleichen Bedingungen ist ihnen aus Versuchen bekannt. Die Mittel und ihre Namen sind neu.",
   "lv": {
@@ -592,7 +592,7 @@
     "tage": 7
    },
    {
-    "t": "Mittel prüfen: wasserbasiert, lösemittelarm, ohne Gefahrensymbol, möglichst für Spielzeug geeignet; reines Leinöl ohne Trockenstoffe",
+    "t": "Mittel prüfen: wasserbasiert, lösemittelarm, ohne Gefahrensymbol, möglichst für Spielzeug geeignet; reines Leinöl ohne Trockenstoffe; Öl und Wachs ohne Butanonoxim",
     "tage": 7
    },
    {
@@ -609,6 +609,10 @@
    },
    {
     "t": "Testkarten kopieren, Kundenkarten, Etiketten und Satzanfänge drucken und schneiden",
+    "tage": 2
+   },
+   {
+    "t": "Etiketten auf die rohe Hälfte der 30 vorbereiteten Streifen kleben und die 30 rohen Streifen mit Buchstaben A bis E versehen",
     "tage": 1
    }
   ],
@@ -742,7 +746,7 @@
    "zugang": "Vier Kundenanfragen geben dem Prüfen einen Zweck. Der nasse Streifen macht das Einziehen sichtbar, der trockene mit roher Hälfte zeigt den Unterschied auf einen Blick. Der Filzstiftpunkt ist ein Fleck, den alle kennen.",
    "reduktion": "Ausgewählt sind fünf wasserbasierte oder reine Mittel an Fichte. Untergrundbehandlung, Trockenzeiten in Stunden und lösemittelhaltige Produkte bleiben weg. „Zieht ein“ vereinfacht, dass auch Beize und Lasur teils an der Oberfläche bleiben; für die Entscheidung der Kinder reicht diese Unterscheidung.",
    "methodik": "Zuerst kommt die Frage der Kundschaft, dann das Streichen, weil die Kinder nur so wissen, worauf sie achten. Geprüft wird an trockenen Streifen, weil frische erst nach Stunden trocknen. Die Beratung im Rollenspiel zwingt, Testbefund und Zweck zusammenzubringen, was ein bloßes Abschreiben von Merkmalen nicht täte.",
-   "diff": "Alle streichen, prüfen und beraten. Basis hat Lack und Öl mit dickem Mittelstrich und vorportionierten Mitteln, Erweitert die drei anderen Streifen und die Gartenbank. Entschieden wird beim Streichen: Wer nach zwei Minuten nicht weiß, was er beobachten soll, bekommt den Auftrag „Sag nur: liegt oben oder verschwindet“.",
+   "diff": "Alle streichen, prüfen und beraten. Basis streicht Lack oder Wachs mit dickem Mittelstrich und abgemessenem Mittel, prüft die Streifen Lack und Öl und berät zu Kiste oder Rahmen. Erweitert streicht Lasur oder Beize, prüft Lasur, Beize und Wachs und berät zur Gartenbank. Entschieden wird beim Streichen: Wer nach zwei Minuten nicht weiß, was er beobachten soll, bekommt den Auftrag „Sag nur: liegt oben oder verschwindet“.",
    "schwierig": "Die Kinder halten glänzend für gut geschützt: auf den Fleckversuch verweisen. Ein Produkt verhält sich anders als erwartet: das Ergebnis stehen lassen und notieren, nicht auf die Lösung drängen. Ein Kind will die Ölballen selbst wegwerfen: stoppen und die Dose zeigen."
   },
   "ziele": [

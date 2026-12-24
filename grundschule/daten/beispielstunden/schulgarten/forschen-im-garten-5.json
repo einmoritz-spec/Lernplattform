@@ -57,7 +57,7 @@
     "diff": {
      "an": true,
      "basis": "bei den gut erkennbaren Hummeln",
-     "erw": "bei den „anderen Tieren“ und dazu Uhrzeit und Wetter auf den Bogen schreiben"
+     "erw": "bei den „anderen Tieren“ und dazu festhalten, welche Tiere es waren"
     }
    },
    {
@@ -145,7 +145,7 @@
      2,
      4
     ],
-    "lehrer": "Fragt: „Ihr zählt und eine andere Gruppe zählt. Was muss bei beiden gleich sein?“ Sammelt: gleich lange, zur gleichen Zeit, gleich großes Fenster.\nZeigt ein Zählfenster aus vier Stäben am Beet.\nSpielt mit der Papierbiene die vier Fälle vor, jedes Kind zählt still mit den Fingern. Löst auf: 2 Striche.\nErklärt die Sicherheit: eine Armlänge Abstand, nichts anfassen, nicht wedeln, nichts essen.\nBildet 6 Gruppen zu 4 und verteilt Tierkarten und Bogen: Jedes Kind zählt eine Tiergruppe.",
+    "lehrer": "Fragt: „Ihr zählt und eine andere Gruppe zählt. Was muss bei beiden gleich sein?“ Sammelt: gleich lange, zur gleichen Zeit, gleich großes Fenster.\nZeigt ein Zählfenster aus vier Stäben am Beet.\nSpielt mit der Papierbiene die vier Fälle vor, jedes Kind zählt still mit den Fingern. Löst auf: 2 Striche.\nErklärt die Sicherheit: eine Armlänge Abstand, nichts anfassen, nicht wedeln, nichts essen.\nSagt: „Hummeln sind auch Wildbienen. Weil man sie gut erkennt, zählen wir sie extra. Bei ‚Bienen‘ zählt ihr alle anderen Bienen.“\nBildet 6 Gruppen zu 4 und verteilt Tierkarten und Bogen: Jedes Kind zählt eine Tiergruppe.",
     "kinder": "Nennen Bedingungen: „gleiche Zeit“, „gleiches Wetter“.\nZählen mit den Fingern mit und vergleichen: Wer hat 2, wer mehr? Klären, was ein Besuch ist.\nWählen ihre Tiergruppe und prägen sich das Bild ein.",
     "medien": [
      {
@@ -176,7 +176,7 @@
      },
      {
       "n": "Erweitert",
-      "t": "Ein Kind zählt die „anderen Tiere“ und trägt auf dem Bogen Uhrzeit und Wetter ein."
+      "t": "Ein Kind zählt die „anderen Tiere“ und malt oder schreibt neben seine Striche, welche Tiere es waren."
      }
     ]
    },
@@ -194,8 +194,8 @@
     "tz": [
      2
     ],
-    "lehrer": "Führt die Gruppen an ihre Fenster: drei an den Lavendel, drei an die Ringelblume. Wartet, bis alle sitzen.\nStellt den Timer auf 10 Minuten und startet alle gleichzeitig.\nGeht leise herum und fragt nur flüsternd: „Ist das ein neuer Besuch?“ Sagt niemandem die Zahlen.\nStoppt alle gleichzeitig.",
-    "kinder": "Sitzen mit einer Armlänge Abstand vor dem Fenster und schauen.\nJedes Kind macht für seine Tiergruppe einen Strich, wenn ein Tier landet.\nBleiben still und wedeln nicht.",
+    "lehrer": "Führt die Gruppen an ihre Fenster: drei an den Lavendel, drei an die Ringelblume. Wartet, bis alle sitzen und oben auf dem Bogen Blume, Uhrzeit und Wetter eingetragen haben.\nStellt den Timer auf 10 Minuten und startet alle gleichzeitig.\nGeht leise herum und fragt nur flüsternd: „Ist das ein neuer Besuch?“ Sagt niemandem die Zahlen.\nStoppt alle gleichzeitig.",
+    "kinder": "Sitzen mit einer Armlänge Abstand vor dem Fenster und schauen. Sie tragen Blume, Uhrzeit und Wetter ein.\nJedes Kind macht für seine Tiergruppe einen Strich, wenn ein Tier landet.\nBleiben still und wedeln nicht.",
     "medien": [
      {
       "typ": "blatt",
@@ -225,7 +225,7 @@
    },
    {
     "phase": "Aus Strichen werden Säulen",
-    "min": 8,
+    "min": 7,
     "soz": [
      "ga",
      "ea"
@@ -238,7 +238,7 @@
     "tz": [
      3
     ],
-    "lehrer": "Sagt: „Zählt eure Striche. Sagt die Zahl in der Gruppe. Jeder trägt alle vier ein.“\nZeigt am Plakat, wie eine Säule wächst: ein Kästchen nach oben für jeden Besuch.\nFragt jede Gruppe nach ihrer Summe und schreibt sie in die Tabelle am Plakat.\nBei mehr als 20 Besuchen einer Tiergruppe: „Dann ist ein Kästchen zwei Besuche.“",
+    "lehrer": "Sagt: „Zählt eure Striche. Sagt die Zahl in der Gruppe. Jeder trägt alle vier ein.“\nZeigt am Plakat, wie eine Säule wächst: ein Kästchen nach oben für jeden Besuch.\nFragt jede Gruppe nach ihrer Summe und schreibt sie in die Tabelle am Plakat.\nBei mehr als 20 Besuchen einer Tiergruppe: „Dann ist ein Kästchen zwei Besuche. Schreibt an die Achse 10, 20, 30, 40 statt 5, 10, 15, 20.“",
     "kinder": "Zählen, tragen die vier Zahlen ein und rechnen die Summe.\nMalen ihre Säulen und prüfen beim Nachbarkind, ob Höhe und Zahl passen.",
     "medien": [
      {
@@ -258,7 +258,7 @@
     ],
     "kommentar": "Die Säulen zeigen auf einen Blick, welches Tier oft kam. Die sechs Summen am Plakat machen sichtbar, dass auch gleiche Blumen verschiedene Ergebnisse liefern.",
     "auftrag": [
-     "8 Minuten",
+     "7 Minuten",
      "Tragt alle Zahlen ein und malt vier Säulen.",
      "Zuerst gemeinsam die Zahlen, dann jedes Kind für sich",
      "Zahlen der Gruppe, Kästchen im Diagramm",
@@ -269,7 +269,7 @@
    },
    {
     "phase": "Störfall: Darf man das vergleichen?",
-    "min": 6,
+    "min": 7,
     "soz": [
      "ga"
     ],
@@ -281,8 +281,8 @@
     "tz": [
      4
     ],
-    "lehrer": "Verteilt je Gruppe die drei Störfallkarten und liest sie vor.\nSagt: „Sucht alles, was bei Ole und Pia verschieden ist. Entscheidet: Darf Pia das sagen?“\nSammelt Gründe und unterstreicht sie am Plakat.\nSagt: „Jetzt schreibt euren Satz: Sicher ist … Unsicher ist …“",
-    "kinder": "Finden: Zeit (10 und 3 Minuten), Uhrzeit (11 und 8 Uhr), Wetter (Sonne und Regen). Die Blume darf verschieden sein, sie wird ja verglichen. Sagen: „Pia darf das nicht sagen.“\nSchreiben ihre zwei Sätze.",
+    "lehrer": "Verteilt je Gruppe die drei Störfallkarten und liest sie vor.\nSagt: „Sucht alles, was bei Ole und Pia verschieden ist. Entscheidet: Darf Pia das sagen?“\nSammelt Gründe und unterstreicht sie am Plakat.\nSagt: „Schreibt zuerst zwei Gründe zu Pia auf. Dann prüft eure eigene Zählung: Sicher ist … Unsicher ist …“",
+    "kinder": "Finden: Dauer (10 und 3 Minuten), Uhrzeit (11 und 8 Uhr), Wetter (Sonne und Regen). Die Blume darf verschieden sein, sie wird ja verglichen. Ob die Fenster gleich groß waren, steht nicht da. Sagen: „Pia darf das nicht sagen.“\nSchreiben zwei Gründe.\nSchreiben ihre zwei Sätze zur eigenen Zählung.",
     "medien": [
      {
       "typ": "karten",
@@ -302,13 +302,13 @@
     ],
     "kommentar": "Am erfundenen Fall lässt sich gefahrlos kritisieren, was bei den eigenen Zahlen leicht übersehen wird. Der Satz mit „unsicher“ hält die Grenze der eigenen Zählung fest.",
     "auftrag": [
-     "6 Minuten",
-     "Prüft, ob Ole und Pia gerecht gezählt haben, und schreibt zwei Sätze.",
+     "7 Minuten",
+     "Prüft, ob Ole und Pia gerecht gezählt haben, und dann eure eigene Zählung.",
      "Erst in der Gruppe reden, dann jedes Kind allein schreiben",
      "Störfallkarten, für Basis die Hilfskarten",
-     "Fertig, wenn zwei Gründe genannt und zwei Sätze geschrieben sind.",
+     "Fertig, wenn zwei Gründe und die zwei Sätze geschrieben sind.",
      "Im Kreis am Ende",
-     "Störfallkarten und Zählbogen"
+     "Störfallkarten und Zählbogen, Aufgaben 3 und 4"
     ],
     "teile": [
      {
@@ -382,7 +382,7 @@
    "kommentar": "Lohnt sich, wenn die Kinder sicher auswerten und noch Zeit ist. Sie entdecken eine Bedingung, die beim Planen niemand genannt hat. Das Stundenziel ist auch ohne sie erreicht."
   },
   "material": "6 Zählfenster aus je 4 Stäben (etwa 40 cm breit) an zwei blühenden Pflanzen\n24 Klemmbretter, 24 Bleistifte, Buntstifte, 24 Sitzunterlagen\nPapierbiene am Stab, Plakat oder Flipchart, Gartentagebuch der Klasse\nSchuluhr oder Timer mit Signalton",
-  "notizen": "Plan B\n– Regen, Wind oder kühl und kaum Tiere: Zählen verschieben. Sofort möglich sind Regeln, Papierbiene (jede Gruppe spielt eine eigene Folge) und das Blatt der Klasse 3b.\n– Andere Pflanzen blühen: zwei beliebige, deutlich verschiedene Blüten nehmen und Karten anpassen.\nErwartetes Ergebnis\n– Die drei Zahlen an derselben Blume weichen voneinander ab. Welche Blume vorn liegt, ist offen.\nSicherheit\n– Bienen- oder Wespengiftallergie vorher schriftlich erfragen. Betroffene Kinder schreiben bei der Lehrkraft die Bedingungen auf, Notfallmittel nach ärztlichem Plan griffbereit.\n– Nicht wedeln, nichts anfassen oder essen. Bei Stich ruhig weggehen und kühlen, bei Schwellung im Mund oder Atemnot sofort 112.\nOrganisation\n– Nach der Stunde Händewaschen.",
+  "notizen": "Plan B\n– Regen, Wind oder kühl und kaum Tiere: Zählen verschieben. Sofort möglich sind Regeln, Papierbiene (jede Gruppe spielt eine eigene Folge) und das Blatt der Klasse 3b.\n– Andere Pflanzen blühen: zwei beliebige, deutlich verschiedene Blüten nehmen und Karten anpassen.\nErwartetes Ergebnis\n– Die drei Zahlen an derselben Blume weichen voneinander ab. Welche Blume vorn liegt, ist offen.\nSicherheit\n– Bienen- oder Wespengiftallergie vorher schriftlich erfragen. Betroffene Kinder schreiben bei der Lehrkraft die Bedingungen auf, Notfallmittel nach ärztlichem Plan griffbereit.\n– Nicht wedeln, nichts anfassen oder essen. Bei Stich ruhig weggehen und kühlen, bei Schwellung im Mund oder Atemnot sofort 112.\nOrganisation\n– Klemmbretter, Stäbe und Sitzunterlagen vor der Stunde am Beet bereitlegen, der Weg dorthin zählt nicht zur Zeit.\n– Nach der Stunde Händewaschen.",
   "sachanalyse": "Beobachten wie Forscher\n– Wissenschaftliches Beobachten ist zielgerichtet, anders als beim Experiment verändert man dabei keine Größe gezielt [[moelmg 25]]\n– Vorwissen und Erwartungen können Beobachtungen beeinflussen [[moelmg 25]]\n– Beobachtungen wiederholt man mehrfach, damit sie zuverlässiger werden [[moelmg 25]]\n– Zum Vergleichen und Nachprüfen hält man fest, unter welchen Bedingungen beobachtet wurde [[moelmg 25]]\n– Messen macht Beobachtungen zählbar und dadurch besser vergleichbar [[moelmg 25]]\nForschen im Garten\n– Erkenntnisse gewinnt man durch Beobachten, Vergleichen und Experimentieren [[lkb 148]]\n– Welche Insekten welche Blüten besuchen, ist ein Vorschlag für eine kurze Beobachtung im Garten [[lkb 149]]\n– Im Garten gibt es mehr Störgrößen als im Labor, zum Beispiel ungünstiges Wetter [[lkb 149]]\nBienen und Sicherheit\n– Honigbienen und Wildbienen zählen zu den wichtigsten Bestäubern [[ubabiene]]\n– Auch Hummeln sind Wildbienen [[ubabiene]]\n– Honigbienen stechen nur, wenn sie sich oder ihr Nest unmittelbar bedroht oder angegriffen sehen [[ubabiene]]\n– Bei Menschen mit Allergie gegen Bienenstiche sind lebensbedrohliche Reaktionen möglich [[ubabiene]]",
   "lernvoraussetzungen": "Die Kinder können in Fünferbündeln Striche zählen und bis 100 addieren. Sie kennen Bienen und Hummeln vom Sehen. Säulendiagramme werden in der Stunde angeleitet.",
   "lv": {
@@ -425,7 +425,7 @@
      "art": "diff"
     },
     {
-     "t": "„andere Tiere“ und Protokoll der Bedingungen für sichere Zählende",
+     "t": "„andere Tiere“ mit Notiz, welche es waren, für sichere Zählende",
      "art": "diff"
     },
     {
@@ -513,7 +513,7 @@
     "id": "k3",
     "name": "Vorführregel mit der Papierbiene",
     "art": "text",
-    "text": "Die Papierbiene hängt an einem Stab. Bewege sie langsam und sage nichts.\n1. Sie fliegt ins Fenster und landet auf einer Blüte. (1 Strich)\n2. Sie krabbelt auf eine zweite Blüte im Fenster. (kein neuer Strich)\n3. Sie fliegt weg und landet wieder. (1 Strich)\n4. Sie fliegt nur durch das Fenster. (kein Strich)\nRichtig sind 2 Striche."
+    "text": "Die Papierbiene hängt an einem Stab. Bewege sie langsam und sage nichts.\n1. Sie fliegt ins Fenster und landet auf einer Blüte. (1 Strich)\n2. Sie krabbelt auf eine zweite Blüte im Fenster. (kein neuer Strich)\n3. Sie fliegt aus dem Fenster, kommt zurück und landet wieder. (1 Strich)\n4. Sie fliegt nur durch das Fenster. (kein Strich)\nRichtig sind 2 Striche."
    },
    {
     "id": "k4",
@@ -592,8 +592,8 @@
    "bildung": "Die Kinder erfahren, dass Wissen über die Natur durch geduldiges, rücksichtsvolles Schauen entsteht und seine Grenzen hat. Sie erleben sich als Menschen, die eine Vermutung aussprechen und ehrlich sagen dürfen, dass die Zahlen noch nicht reichen.",
    "lernaufgabe": "„Zählt zehn Minuten die Besucher in eurem Fenster und entscheidet: Welche Blume bekommt mehr Besuch, und wie sicher ist das?“ Die Frage hat keine vorab bekannte Antwort. Sie zwingt zu eigenen Regeln, zum Vergleichen und zum Zweifeln.",
    "methodik": "Die Zählregel wird zuerst an der Papierbiene geübt, weil man echte Tiere nicht wiederholen lassen kann. Alle zählen gleichzeitig, deshalb steht die Zeit vor dem Draußensein fest. Drei Fenster je Blume statt einem liefern sofort Wiederholungen und damit den Anlass für die Unsicherheit. Die Säulen kommen erst nach den eigenen Strichen, damit sie eigene Daten ordnen.",
-   "diff": "Alle vermuten, zählen und zeichnen. Basis: Hummeln zählen, Blumenkarte zum Zeigen, Hilfskarten beim Störfall. Erweitert: „andere Tiere“, Uhrzeit und Wetter notieren, mehrmaliges Zählen begründen. Die Lehrkraft gibt die Hummelgruppe den Kindern, die beim Vormachen mit der Papierbiene noch unsicher zählen.",
-   "schwierig": "Ein Kind zählt jedes Krabbeln als neuen Besuch: zurück zur Regel mit der Papierbiene. Es kommt fast kein Tier: die Null ist auch ein Ergebnis, die Bedingungen notieren und neu ansetzen. Kinder wollen Zahlen der Fenster als „Sieg“ lesen: fragen, ob beide Fenster gleich viele Blüten hatten.",
+   "diff": "Alle vermuten, zählen und zeichnen. Basis: Hummeln zählen, Blumenkarte zum Zeigen, Hilfskarten beim Störfall. Erweitert: „andere Tiere“ zählen und festhalten, welche es waren, mehrmaliges Zählen begründen. Die Lehrkraft gibt die Hummeln den Kindern, die beim Vormachen mit der Papierbiene noch unsicher zählen.",
+   "schwierig": "Ein Kind zählt jedes Krabbeln als neuen Besuch: zurück zur Regel mit der Papierbiene. Es kommt fast kein Tier: die Null ist auch ein Ergebnis, die Bedingungen notieren und neu ansetzen. Kinder wollen die Zahlen als „Sieg“ ihres Fensters lesen: fragen, ob beide Fenster gleich viele Blüten hatten.",
    "momente": "Beim Üben: Zählt das Kind erst bei der Landung? Am Fenster: Bleibt es ruhig sitzen? Beim Störfall: Nennt es nur „Regen“ oder auch Dauer und Uhrzeit? Im Satz mit „unsicher“ zeigt sich, ob es die Grenze der eigenen Zählung sieht."
   },
   "ziele": [
@@ -727,10 +727,18 @@
     },
     {
      "typ": "aufgabe",
-     "anw": "Schreibe zwei Sätze: Sicher ist … Unsicher ist …",
+     "anw": "Darf Pia sagen, dass Ringelblumen kaum ein Tier mag? Nenne zwei Gründe.",
+     "loesung": "Nein. Pia hat nur 3 Minuten gezählt, Ole 10 Minuten. Bei Pia war es 8 Uhr und hat geregnet, bei Ole 11 Uhr und sonnig.",
+     "niveau": 0,
+     "z": 3,
+     "lin": "3"
+    },
+    {
+     "typ": "aufgabe",
+     "anw": "Und deine Zählung? Schreibe: Sicher ist … Unsicher ist …",
      "loesung": "Sicher ist: In unserem Fenster kamen in 10 Minuten 9 Bienen. Unsicher ist: ob das morgen oder an einem anderen Fenster auch so ist.",
      "niveau": 0,
-     "z": 4,
+     "z": 3,
      "lin": "3"
     }
    ]

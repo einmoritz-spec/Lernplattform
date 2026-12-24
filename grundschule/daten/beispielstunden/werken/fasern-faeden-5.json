@@ -241,8 +241,8 @@
      "subj": "Die Schülerinnen und Schüler",
      "bed": "an den Stationen",
      "mass": "sorgfältig",
-     "inhalt": "Fasern vom Rest trennen",
-     "op": "können"
+     "inhalt": "Fasern vom Rest",
+     "op": "trennen"
     },
     "th": [
      "methode"
@@ -298,9 +298,9 @@
    {
     "teile": {
      "subj": "Die Schülerinnen und Schüler",
-     "bed": "mit der Wasserzahl",
+     "bed": "ausgehend von der Wasserzahl",
      "mass": "mit einem Grund",
-     "inhalt": "einen Umgang mit Kleidung, der Rohstoffe schont",
+     "inhalt": "einen Umgang mit Kleidung, der Rohstoffe schont,",
      "op": "vorschlagen"
     },
     "th": [
@@ -312,7 +312,7 @@
     "diff": {
      "an": true,
      "basis": "mit „länger tragen“ oder „weitergeben“ aus den Karten",
-     "erw": "mit einer Abwägung zwischen Naturfaser und Wasserverbrauch"
+     "erw": "mit einem Vergleich, was Baumwolle und Leinen an Wasser brauchen"
     }
    }
   ],
@@ -388,7 +388,7 @@
      3,
      4
     ],
-    "lehrer": "Teilt vier Gruppen zu 6 ein. Wechsel alle 10 Minuten, ein Gong.\nBetreut die Station Flachs selbst. Fragt dort: „Was bleibt im Kamm hängen? Was fällt raus?“\nGeht kurz zu den anderen: „Wie viele Kerne? Wie macht ihr den Faden fest?“\nSammelt an jeder Station je eine Faserprobe für das Blatt ein oder lässt sie in Tüten stecken.",
+    "lehrer": "Teilt vier Gruppen zu 6 ein. Wechsel alle 10 Minuten, ein Gong.\nBetreut die Station Flachs selbst. Fragt dort: „Was bleibt im Kamm hängen? Was fällt raus?“\nGeht kurz zu den anderen: „Wie viele Kerne? Wie macht ihr den Faden fest?“\nGibt an Station 3 die Regel: Jedes Kind steckt seine zwei Fäden und je ein kleines Faserbüschel in seine Tüte.",
     "kinder": "Arbeiten je 10 Minuten an einer Station.\nEntkörnen die Baumwolle, zählen die Kerne und legen sie in eine Schale.\nKnicken Flachsstängel, kämmen die Fasern durch und trennen lange Fasern von kurzem Werg.\nDrehen aus jeder Faser ein Stück Faden und ziehen vorsichtig daran.\nLegen die Schrittbilder in die richtige Reihenfolge und vergleichen.",
     "medien": [
      {
@@ -441,7 +441,7 @@
      },
      {
       "n": "Station 4 Wege",
-      "t": "Ordnet die Schrittbilder beider Wege, Basis mit vier Bildern je Weg, Erweitert mit allen."
+      "t": "Ordnet zu dritt an einem Kartensatz die Schrittbilder beider Wege. Basis legt je Weg nur vier: wächst, Fasern trennen (entkörnen oder hecheln), spinnen, weben. Erweitert legt alle."
      }
     ]
    },
@@ -460,7 +460,7 @@
     "tz": [
      5
     ],
-    "lehrer": "Stellt einen vollen 10-Liter-Eimer in die Mitte.\nSagt: „Für ein Kilogramm Baumwolle braucht der Anbau mindestens 3600 Liter Wasser, manchmal noch viel mehr.“\nZeigt an der Tafel: 3600 Liter sind 360 solche Eimer. Fragt: „Wie viele Eimer müsste jedes der 24 Kinder tragen?“\nDann: „Was könnt ihr mit eurer Kleidung tun, damit weniger neu gemacht werden muss?“",
+    "lehrer": "Stellt einen vollen 10-Liter-Eimer in die Mitte.\nSagt: „Für ein Kilogramm Baumwolle braucht der Anbau mindestens 3600 Liter Wasser, manchmal noch viel mehr.“\nZeigt an der Tafel: 3600 Liter sind 360 solche Eimer. Fragt: „Wie viele Eimer müsste jedes der 24 Kinder tragen?“\nDann: „Was könnt ihr mit eurer Kleidung tun, damit weniger neu gemacht werden muss?“\nErgänzt: „Flachs braucht im Anbau weniger Wasser und Dünger als Baumwolle.“",
     "kinder": "Heben den Eimer vorsichtig an und schätzen.\nRechnen zu zweit: 360 durch 24 gleich 15 Eimer für jedes Kind.\nSchlagen vor: „Länger tragen.“ „Flicken.“ „Weitergeben oder tauschen.“",
     "medien": [
      {
@@ -486,11 +486,11 @@
     "teile": [
      {
       "n": "Basis",
-      "t": "Zählt die Eimer in Zehnerreihen auf dem Bild: 36 Reihen zu 10 sind 360."
+      "t": "Rechnet mit der Tafel in Schritten: Trägt jedes Kind 10 Eimer, sind das 240. Es fehlen noch 120. Wie viele Eimer trägt jedes Kind zusätzlich?"
      },
      {
       "n": "Erweitert",
-      "t": "Rechnet 360 durch 24 und prüft mit der Malprobe."
+      "t": "Rechnet 360 durch 24 auf eigenem Weg, prüft mit der Malaufgabe und vergleicht in einem Satz Baumwolle und Leinen."
      }
     ]
    },
@@ -508,8 +508,8 @@
      2,
      4
     ],
-    "lehrer": "Verteilt das Blatt: „Malt oben die Pflanze, klebt Faser und Faden dazu.“\nZeigt, wie wenig Klebstoff reicht.\nHilft beim Ankleben der Tüteninhalte und fragt: „Welche Faser ist das? Woher kommt sie?“",
-    "kinder": "Malen Baumwollstrauch und Flachs, kleben ihre Fasern und Fäden aus den Tüten ein.\nBeschreiben, wie man die Fasern trennt, und überlegen, warum eine Naturfaser nicht immer besser ist.",
+    "lehrer": "Verteilt das Blatt: „Malt oben die Pflanze, klebt Faser und Faden dazu.“ Erklärt die zwei Fragen darunter.\nZeigt, wie wenig Klebstoff reicht.\nHilft beim Ankleben der Tüteninhalte und fragt: „Welche Faser ist das? Woher kommt sie?“",
+    "kinder": "Malen Baumwollstrauch und Flachs, kleben ihre Fasern und Fäden aus den Tüten ein.\nBeschreiben, wie man die Fasern trennt, und überlegen, warum eine Naturfaser nicht immer besser ist und was sie selbst tun können.",
     "medien": [
      {
       "typ": "blatt",
@@ -576,7 +576,7 @@
   "material": "Kleidung: je 1 Jeans, T-Shirt, Leinenhemd, Fleecepullover mit Etikett\nStation 1: 8 Baumwollkapseln mit Kernen, zusammen mindestens 24 Bäusche (Deko- oder Lehrmittelhandel), 1 Schale\nStation 2: 1 Bund gerösteter Flachs (Lehrmittel- oder Bastelhandel), 2 grobe Kämme, Unterlage, Abfallschale\nStation 3: je ein Häufchen Baumwolle und Flachsfasern, 1 Tablett\nStation 4: 2 Sätze Schrittbilder\nJe Kind: 1 Tüte mit Faserproben, Blatt, Klebstoff, Buntstifte\nFür die Wasserzahl: 1 Eimer mit 10 Litern Wasser",
   "notizen": "Plan B\n– Kein Flachs zu bekommen: Stängel und Fasern als Fotos zeigen, an Station 2 gewaschene Flachsfaser kämmen.\n– Zeit knapp: Station 4 ins Plenum verlegen.\nErwartetes Ergebnis\n– Baumwolle: Kapsel, Ernten, Entkörnen, Spinnen, Weben oder Stricken, Nähen. Flachs: Stängel, Rösten, Brechen, Hecheln, Spinnen, Weben, Nähen.\n– 3600 Liter sind 360 Eimer zu 10 Liter, 15 je Kind bei 24.\nSicherheit\n– Staub: nicht pusten, lüften, Hände waschen, Allergien vorher erfragen.\n– Kämme vom Gesicht weg, keine Metallhecheln mit spitzen Nadeln.\n– Eimer auf den Boden stellen, Spritzer aufwischen.",
   "sachanalyse": "Baumwolle\n– Die Baumwollpflanze ist der wichtigste natürliche Rohstoff für Textilien, sie trägt in der Frucht weiße Büschel [[ubaklh]]\n– Die Büschel werden teils von Hand, auf großen Feldern mit Maschinen geerntet [[ubaklh]]\n– Beim Entkörnen werden die Büschel mechanisch vom Rest der Kapseln getrennt, dann gehen die Ballen in die Spinnerei [[ubaklh]]\n– Der Anbau braucht 3600 bis 26 900 Kubikmeter Wasser je Tonne Baumwolle, das sind je Kilogramm ebenso viele Liter [[ubatext]]\n– Der hohe Wasserverbrauch trug unter anderem zum Austrocknen des Aralsees bei [[ubatext]]\nFlachs\n– Aus den Fasern der Stängel des Flachses, der meist blau blüht, wird Leinen hergestellt [[dwflachs]]\n– Beim Hecheln zieht man die Fasern durch die Hechel [[dwhechel]]\n– Die kurzen abfallenden Fasern heißen Werg [[dwwerg]]\n– Leinen ist ein sehr haltbares Gewebe aus Flachs [[dwleinen]]\n– Leinen braucht im Anbau weniger Wasser und Dünger als Baumwolle [[ubaklh]]\nVom Faden zum Weitertragen\n– Garn ist ein aus Faserstoffen gesponnener Faden, der in Dicke und Festigkeit verschieden sein kann [[dwgarn]]\n– Passt ein Stück nicht mehr, kann man es weitergeben, zum Beispiel in Tauschbörsen oder in den Secondhandhandel [[ubaklh]]",
-  "lernvoraussetzungen": "Die Kinder kennen Kleidung aus verschiedenen Stoffen und haben schon einmal gewickelt oder gedreht. Zahlen bis 1000 und Division durch Zweierzahlen sind bekannt, das Teilen durch 24 ist neu und wird mit Bildreihen gestützt.",
+  "lernvoraussetzungen": "Die Kinder kennen Kleidung aus verschiedenen Stoffen und haben schon einmal gewickelt oder gedreht. Zahlen bis 1000 und Division durch Zweierzahlen sind bekannt, das Teilen durch 24 ist neu und wird in Schritten an der Tafel gestützt.",
   "lv": {
    "vw": [
     {
@@ -827,10 +827,10 @@
   },
   "ziele": [
    "Die Schülerinnen und Schüler können an Kleidungsstücken und Pflanzenteilen mit Namen die Herkunft der Fasern Baumwolle und Leinen nennen.",
-   "Die Schülerinnen und Schüler können an den Stationen sorgfältig Fasern vom Rest trennen können.",
+   "Die Schülerinnen und Schüler können an den Stationen sorgfältig Fasern vom Rest trennen.",
    "Die Schülerinnen und Schüler können mit Baumwoll- und Flachsfasern gleichmäßig einen Faden drehen.",
    "Die Schülerinnen und Schüler können mit Schrittbildern und eigenen Proben in der richtigen Reihenfolge die Schritte vom Feld zum Stoff ordnen.",
-   "Die Schülerinnen und Schüler können mit der Wasserzahl mit einem Grund einen Umgang mit Kleidung, der Rohstoffe schont vorschlagen."
+   "Die Schülerinnen und Schüler können ausgehend von der Wasserzahl mit einem Grund einen Umgang mit Kleidung, der Rohstoffe schont, vorschlagen."
   ]
  }
 }

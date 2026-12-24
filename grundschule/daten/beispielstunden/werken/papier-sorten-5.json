@@ -65,7 +65,7 @@
      "kh": 12,
      "align": "links",
      "breiten": "eigen",
-     "spB": "50, 34, 0, 0",
+     "spB": "58, 32, 0, 0",
      "linien": "alle",
      "farbe": "grau"
     },
@@ -204,7 +204,7 @@
      1
     ],
     "lehrer": "Schreibt mit Füller dasselbe Wort auf ein Blatt Küchenpapier und ein Blatt Kopierpapier und zeigt beide.\nWartet. Fragt: „Was passiert mit den Buchstaben? Warum nur bei einem Blatt?“\nHält beide Blätter gegen das Fenster: „Und was fällt euch am Licht auf?“\nSagt das Ziel: „Heute messt ihr, wie gut Papier saugt und wie viel Licht durchkommt.“",
-    "kinder": "Schauen zu und beschreiben: „Oben läuft die Tinte auseinander, unten bleibt sie scharf.“\nVermuten: „Das eine Papier trinkt mehr.“ „Das andere ist glatter.“\nHalten sich beim Licht zurück und zeigen, durch welches Blatt man mehr sieht.",
+    "kinder": "Schauen zu und beschreiben: „Oben läuft die Tinte auseinander, unten bleibt sie scharf.“\nVermuten: „Das eine Papier trinkt mehr.“ „Das andere ist glatter.“\nZeigen am Fenster, durch welches Blatt mehr Licht kommt.",
     "medien": [
      {
       "typ": "frei",
@@ -266,8 +266,8 @@
     "tz": [
      2
     ],
-    "lehrer": "Stellt jeder Gruppe die Schale mit 2 Zentimeter Wasser, vier Streifen und Lineale hin und verteilt die Steckbriefe.\nSagt: „Jedes Kind hält einen Streifen. Er taucht bis zum Bleistiftstrich ein. Start und Stopp gebe ich.“\nStartet die Stoppuhr für alle gemeinsam und zählt die letzten zehn Sekunden.\nFragt an den Tischen: „Bis wohin ist es geklettert? Von wo misst du?“",
-    "kinder": "Halten je einen Streifen senkrecht bis zum Strich ins Wasser.\nZiehen ihn bei „Stopp“ heraus und machen sofort einen Strich an die nasse Kante.\nMessen vom unteren Strich bis zum oberen in Millimetern und tragen ein.\nKleben ein trockenes Probestück derselben Sorte in die Zeile.\nVergleichen mit ihrer Vermutung.",
+    "lehrer": "Stellt jeder Gruppe die Schale mit 1 Zentimeter Wasser, vier Streifen und Lineale hin und verteilt die Steckbriefe.\nSagt: „Jedes Kind hält einen Streifen senkrecht, bis er den Boden berührt. Dann steht das Wasser am Bleistiftstrich. Start und Stopp gebe ich.“\nStartet die Stoppuhr für alle gemeinsam und zählt die letzten zehn Sekunden.\nFragt an den Tischen: „Bis wohin ist es geklettert? Von wo misst du?“",
+    "kinder": "Halten je einen Streifen senkrecht ins Wasser, bis er den Boden der Schale berührt.\nZiehen ihn bei „Stopp“ heraus und machen sofort einen Strich an die nasse Kante.\nMessen vom unteren Strich bis zum oberen in Millimetern und tragen ein.\nKleben ein trockenes Probestück derselben Sorte in die Zeile.\nVergleichen mit ihrer Vermutung.",
     "medien": [
      {
       "typ": "blatt",
@@ -285,7 +285,7 @@
      },
      {
       "typ": "frei",
-      "name": "je Gruppe 1 Schale mit 2 cm Wasser, 4 Streifen 2 x 12 cm, 2 Lineale, Lappen, Klebestift, 4 trockene Proben 2 x 2 cm"
+      "name": "je Gruppe 1 Schale mit genau 1 cm Wasser, 4 Streifen 2 x 12 cm, 2 Lineale, Lappen, Klebestift, 4 trockene Proben 2 x 2 cm"
      }
     ],
     "kommentar": "Gleichzeitiges Starten hält die Zeit für alle gleich. Der Strich an der nassen Kante macht den Stand fest, bevor das Wasser weiterklettert.",
@@ -323,8 +323,8 @@
     "tz": [
      3
     ],
-    "lehrer": "Gibt jeder Gruppe eine Karte mit dem Wort HAUS: „Legt jede Probe darauf und schaut am Fenster. Kann man das Wort noch lesen?“\nMacht vor: Karte, Probe darüber, gegen das Fensterlicht.\nSagt: „Nicht in die Sonne schauen.“\nFragt: „Saugt das Papier gut, das viel Licht durchlässt?“",
-    "kinder": "Legen die Proben nacheinander auf die Karte und schauen am Fenster.\nTragen „ja“, „ein wenig“ oder „nein“ ein.\nStellen fest: „Durch das Transparentpapier sieht man fast alles, aber es saugt kaum.“",
+    "lehrer": "Gibt jeder Gruppe eine Karte mit dem Wort HAUS: „Haltet jede Probe erst allein ans Fenster: Wie viel Licht kommt durch? Legt sie dann auf die Karte: Kann man das Wort noch lesen?“\nMacht vor: Probe ans Fenster, danach Probe auf die Karte.\nSagt: „Nicht in die Sonne schauen.“\nFragt: „Saugt das Papier gut, das viel Licht durchlässt?“",
+    "kinder": "Halten jede Probe ans Fenster und legen sie dann auf die Wortkarte.\nTragen „ja“, „ein wenig“ oder „nein“ ein.\nStellen fest: „Durch das Transparentpapier sieht man fast alles, aber es saugt kaum.“",
     "medien": [
      {
       "typ": "blatt",
@@ -345,7 +345,7 @@
      "7 Minuten",
      "Prüft, durch welches Papier man die Schrift noch lesen kann.",
      "Vierergruppe, am Fenster",
-     "Wortkarte, Vormachen",
+     "Wortkarte, Vormachen am Fenster",
      "Fertig, wenn vier Antworten im Steckbrief stehen.",
      "Zwei Kinder müssen dasselbe sehen, sonst noch einmal.",
      "Licht-Test"
@@ -357,7 +357,7 @@
      },
      {
       "n": "Erweitert",
-      "t": "Legt Lagen derselben Sorte übereinander und zählt, bei wie vielen das Wort nicht mehr lesbar ist."
+      "t": "Legt bis zu 8 Lagen Transparentpapier übereinander auf die Karte und zählt, ab wie vielen das Wort nicht mehr lesbar ist. Geht es auch mit 8 noch, schreibt ihr „mehr als 8“."
      }
     ]
    },
@@ -429,7 +429,7 @@
     "kommentar": "Die Erklärung mit der Leimung kommt nach der eigenen Messung. Die Frage nach Verbesserungen übt das Nachdenken über den Test."
    }
   ],
-  "material": "Je Vierergruppe (6 Gruppen): 1 flache Schale mit 2 cm Wasser, je 4 Streifen 2 x 12 cm aus Küchen-, Zeitungs-, Kopier- und Transparentpapier mit Strich 1 cm über dem unteren Rand, 2 Ersatzstreifen je Sorte, je 4 trockene Proben 2 x 2 cm zum Kleben und 10 x 10 cm zum Prüfen, 2 Lineale, Klebestift, Lappen\nJe Kind: Steckbrief, Bleistift\nLehrkraft: Füller mit Tinte, 1 Blatt Küchenpapier, 1 Blatt Kopierpapier, Stoppuhr",
+  "material": "Je Vierergruppe (6 Gruppen): 1 flache Schale mit genau 1 cm Wasser, je 4 Streifen 2 x 12 cm aus Küchen-, Zeitungs-, Kopier- und Transparentpapier mit Strich 1 cm über dem unteren Rand, 2 Ersatzstreifen je Sorte, je 4 trockene Proben 2 x 2 cm zum Kleben und 10 x 10 cm zum Prüfen, dazu 7 weitere Proben Transparentpapier 10 x 10 cm, 2 Lineale, Klebestift, Lappen\nJe Kind: Steckbrief, Bleistift\nLehrkraft: Füller mit Tinte, 1 Blatt Küchenpapier, 1 Blatt Kopierpapier, Stoppuhr",
   "notizen": "Plan B\n– Zeit knapp: nur Küchen- und Kopierpapier messen.\n– Transparentpapier rollt sich: an beiden Seiten mit den Fingern halten oder unten eine Büroklammer anklemmen.\nErwartetes Ergebnis\n– Küchenpapier klettert meist deutlich am höchsten, Kopier- und Transparentpapier wenig. Die Werte schwanken von Gruppe zu Gruppe.\n– Transparentpapier ist am durchsichtigsten.\nSicherheit und Ordnung\n– Verschüttetes Wasser sofort aufwischen, Schalen auf der Tischmitte.\n– Nicht in die Sonne schauen.",
   "sachanalyse": "Wasser und Papier\n– Leimungsmittel machen Papier widerstandsfähig gegen Flüssigkeiten wie Wasser, Tinte und Druckfarben [[ubaanh]]\n– Die Festigkeit von Papier entsteht beim Trocknen, kommt Wasser hinzu, verliert Papier seine Festigkeit [[ubaanh]]\n– Nassfestmittel bewirken, dass Haushaltstücher auch durchnässt fest genug bleiben [[ubaanh]]\nWoraus Papier besteht\n– Papier besteht aus Fasern, vor allem pflanzlichen, und Hilfsstoffen [[ubaanh]]\n– Auf Sieben entsteht aus der Suspension ein Faservlies, das gepresst und getrocknet wird [[ubaanh]]\n– Füllstoffe und Pigmente sorgen vor allem für Weiße, Glanz und Glätte [[ubaanh]]\nPapiere nach Zweck\n– Hygienepapiere dienen der Körperpflege und der Reinigung [[ubaanh]]\n– Grafische Papiere werden für Zeitungen, Bücher, Briefe und andere Drucksachen verwendet [[ubaanh]]\nErkunden\n– Kinder reißen, knüllen und schneiden Papierarten wie Zeitungs-, Kopier- und Transparentpapier und beschreiben ihre Eigenschaften [[oot 30–31]]\n– Zu den Werkstoffeigenschaften, die Kinder feststellen sollen, gehören Saugfähigkeit und Lichtdurchlässigkeit [[lpwe10 10]]",
   "lernvoraussetzungen": "Die Kinder kennen Küchen- und Kopierpapier und haben mit Lineal gemessen. Vermuten und Eintragen in eine Tabelle ist ihnen bekannt. Die Wörter saugfähig und durchscheinend sind neu.",

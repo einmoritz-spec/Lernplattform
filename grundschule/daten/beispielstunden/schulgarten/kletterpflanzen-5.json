@@ -38,7 +38,7 @@
     "diff": {
      "an": true,
      "basis": "durch Nachfahren mit dem Finger auf der Pfeilkarte",
-     "erw": "und dazu beim Hopfen die andere Richtung zeigen"
+     "erw": "und dazu mit dem Finger die andere Richtung des Hopfens zeigen"
     }
    },
    {
@@ -55,8 +55,8 @@
     "ab": "II",
     "diff": {
      "an": true,
-     "basis": "mit einem Bild vorher und einem nachher",
-     "erw": "und mit zwei Wörtern beschreiben, was anders ist"
+     "basis": "nur bei der Ranke mit dem roten Faden",
+     "erw": "bei beiden Ranken und mit zwei Wörtern beschreiben, was anders ist"
     }
    },
    {
@@ -75,7 +75,7 @@
     "diff": {
      "an": true,
      "basis": "mit der Hand des Partnerkindes und der Wickelkarte",
-     "erw": "und erklären, was beim falschen Wickeln geschehen könnte"
+     "erw": "und vermuten, was beim falschen Wickeln geschehen könnte"
     }
    },
    {
@@ -143,7 +143,7 @@
      2
     ],
     "lehrer": "Stellt jeder der 6 Gruppen einen Topf mit Ranke (Erbse oder Kürbis) hin.\nMacht vor: eine Ranke wird mit einem roten Faden am Stängel markiert, eine zweite bleibt ohne.\nSagt: „Streicht ganz sanft nur an der Ranke mit dem roten Faden, auf einer Seite, zehnmal. Danach fasst niemand mehr an.“\nNotiert die Uhrzeit an der Tafel.\nStellt nebenbei die Bohnen mit einem Pappteller darunter auf und malt die Stelle der Spitze an.",
-    "kinder": "Zeichnen beide Ranken „vorher“.\nEin Kind streicht sanft an der markierten Ranke, die anderen schauen.\nStellen den Topf an seinen Platz und merken sich die Uhr.",
+    "kinder": "Zeichnen die Ranke mit dem Faden „vorher“, manche auch die zweite.\nEin Kind streicht sanft an der markierten Ranke, die anderen schauen.\nStellen den Topf an seinen Platz und merken sich die Uhr.",
     "medien": [
      {
       "typ": "frei",
@@ -163,7 +163,7 @@
     "kommentar": "Eine gestreichelte und eine ungestreichelte Ranke machen den Vergleich fair. Gestrichen wird gleich am Anfang, damit die Pflanze bis zur zweiten Zeichnung Zeit hat.",
     "auftrag": [
      "9 Minuten",
-     "Streicht sanft an einer Ranke und zeichnet beide Ranken.",
+     "Streicht sanft an einer Ranke und zeichnet sie vorher.",
      "In der Vierergruppe, ein Kind streicht",
      "Auftragskarten",
      "Fertig, wenn das Bild „vorher“ gemalt ist.",
@@ -173,7 +173,7 @@
     "teile": [
      {
       "n": "Basis",
-      "t": "Die Ranke mit rotem Faden zeichnen und das Wort „gestrichen“ dazu sagen."
+      "t": "Nur die Ranke mit rotem Faden zeichnen und das Wort „gestrichen“ dazu sagen."
      },
      {
       "n": "Erweitert",
@@ -230,7 +230,7 @@
      },
      {
       "n": "Erweitert",
-      "t": "Die Richtung am Nachbartisch prüfen und die Merkkarte zum Hopfen lesen."
+      "t": "Die Richtung am Nachbartisch prüfen, die Merkkarte zum Hopfen lesen und seine Richtung mit dem Finger in der Luft zeigen."
      }
     ]
    },
@@ -571,7 +571,7 @@
    "bildung": "Die Kinder erfahren, dass Lebendiges auf seine Umgebung antwortet, auch wenn man es nicht gleich sieht. Sie erleben, dass Geduld und genaues Hinschauen Entdeckungen ermöglichen.",
    "lernaufgabe": "„Finde heraus, ob die Bohne und die Ranke etwas suchen. Wohin dreht die Bohne, und was macht die Ranke nach dem Streichen?“ Die Aufgabe verlangt Hinschauen, Vergleichen und Warten statt Nachsprechen.",
    "methodik": "Das Streichen kommt vor dem Gespräch über die Richtung, damit die Ranke während der Stunde reagieren kann. Die Richtung wird zuerst an echten Bohnen entdeckt und dann erst am Faden nachgebaut. Fotos vom Vortag ersetzen das Kreisen, das in einer Stunde schwer zu sehen ist.",
-   "diff": "Alle streichen, schauen und zeichnen. Basis: Pfeilkarte nachfahren, mit Partnerhand wickeln, Satzanfang. Erweitert: beide Ranken vergleichen, Hopfen und falsche Richtung bedenken. Die Lehrkraft gibt die Partnerhand den Kindern, die beim Nachfahren die Richtung noch verwechseln.",
+   "diff": "Alle streichen, schauen und zeichnen. Basis: Pfeilkarte nachfahren, mit Partnerhand wickeln, Satzanfang. Erweitert: beide Ranken zeichnen und vergleichen, Hopfen und falsche Richtung bedenken. Die Lehrkraft gibt die Partnerhand den Kindern, die beim Nachfahren die Richtung noch verwechseln.",
    "schwierig": "Die Ranke bewegt sich nicht sichtbar: Kinder zeichnen, was sie sehen, und schauen am nächsten Tag. Ein Kind drückt zu fest: Finger der Lehrkraft vormachen, eine neue Ranke nehmen. Rechts und links werden verwechselt: „Die Stange bleibt an der linken Hand“ am Körper zeigen.",
    "momente": "Beim Zeichnen: Ist die Ranke nachher anders als vorher, und steht das auch bei der ungestrichenen Ranke? Beim Wickeln: Dreht das Kind von oben gesehen richtig? Beim Schlusssatz: Sagt es, dass die Pflanze sich bewegt, um Halt zu finden?"
   },
