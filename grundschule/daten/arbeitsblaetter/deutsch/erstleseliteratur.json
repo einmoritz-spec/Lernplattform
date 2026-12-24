@@ -73,7 +73,7 @@
     },
     {
      "anw": "Rätsel: Die Maus ist **nicht in** der Kiste. Sie ist **nicht neben** der Kiste. Sie ist **nicht unter** der Kiste.\n**Male** die Maus.",
-     "loesung": "Auf der Kiste. Auch „hinter der Kiste“ ist richtig.",
+     "loesung": "Zum Beispiel: auf, hinter oder vor der Kiste.",
      "niveau": 3,
      "z": 0,
      "lin": "",
@@ -127,7 +127,7 @@
     },
     {
      "anw": "Der Bär fragt noch ein Tier. Schreibe die nächsten drei Zeilen.",
-     "loesung": "Der Bär fragt die Katze.\n„Passe ich in dein Bett?“\n„Nein, nein, viel zu klein!“",
+     "loesung": "Zum Beispiel: Der Bär fragt die Katze.\n„Passe ich in dein Bett?“\n„Nein, nein, viel zu klein!“",
      "niveau": 2,
      "z": 3,
      "lin": "",

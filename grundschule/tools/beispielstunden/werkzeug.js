@@ -56,7 +56,7 @@ async function teil(liste, bilder, fest, alles) {
     if (fest && !r.f.length) { for (const x of b.blaetter) if (r.fest[x.id]) x.bs = r.fest[x.id]; fs.writeFileSync(datei(t), JSON.stringify(b, null, 1) + "\n"); }
     /* Karten und Texte: ein Satz, je Bild vier Druckseiten nebeneinander; Bilder früherer Läufe vorher weg */
     const vorn = t.replace(/[/:]/g, "-");
-    if (bilder && fs.existsSync(bilder)) for (const x of fs.readdirSync(bilder)) if (x.startsWith(vorn + "-") && !/^-[2-9]-/.test(x.slice(t.length)) && x.endsWith(".png")) fs.unlinkSync(path.join(bilder, x));
+    if (bilder && fs.existsSync(bilder)) for (const x of fs.readdirSync(bilder)) if (x.startsWith(vorn + "-") && (eigen(t) ? /^-k\d/.test(x.slice(vorn.length)) : !/^-[2-9]-/.test(x.slice(t.length))) && x.endsWith(".png")) fs.unlinkSync(path.join(bilder, x));
     if (bilder) for (const x of r.karten || []) {
       const f = path.join(bilder, `${t.replace("/", "-")}-karten-${x.name}.png`); fs.mkdirSync(bilder, { recursive: true });
       const k = await g.context().newPage(); await k.setViewportSize({ width: 800, height: 600 });

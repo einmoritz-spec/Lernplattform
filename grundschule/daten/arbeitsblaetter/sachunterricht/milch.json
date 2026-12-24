@@ -67,11 +67,12 @@
      "typ": "aufgabe"
     },
     {
-     "text": "☐ ja          ☐ nein",
-     "align": "links",
-     "gr": "normal",
-     "zeilenNr": false,
-     "typ": "text"
+     "anw": "",
+     "text": "- ja\n+ nein",
+     "nebeneinander": true,
+     "bilder": [],
+     "bh": 18,
+     "typ": "auswahl"
     }
    ]
   },
@@ -171,7 +172,7 @@
    },
    "bs": [
     {
-     "text": "1 Würfel Zucker sind etwa 3 Gramm. So viel Zucker steckt in einem Becher (150 g):\n**Fruchtjoghurt:** etwa 6 Würfel.  **Naturjoghurt:** etwa 2 Würfel (Milchzucker, von Natur aus).",
+     "text": "1 Würfel Zucker wiegt etwa 3 Gramm. So viel Zucker steckt in einem Becher (150 g):\n**Fruchtjoghurt:** etwa 6 Würfel.  **Naturjoghurt:** etwa 2 Würfel (Milchzucker, von Natur aus).",
      "align": "links",
      "gr": "normal",
      "zeilenNr": false,

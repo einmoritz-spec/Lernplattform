@@ -168,7 +168,7 @@
     },
     {
      "anw": "Tim hat die Figur ABCD gespiegelt. Ein Punkt ist falsch. Streiche ihn durch und zeichne ihn richtig. Wie prüfst du, ob ein Spiegelpunkt stimmt?",
-     "loesung": "D′ ist falsch. Beide Punkte: gleich weit von der Achse, Verbindung senkrecht.",
+     "loesung": "D′ ist falsch. Punkt und Spiegelpunkt liegen gleich weit von der Achse, ihre Verbindung steht senkrecht auf der Achse.",
      "niveau": 3,
      "z": 0,
      "lin": "",

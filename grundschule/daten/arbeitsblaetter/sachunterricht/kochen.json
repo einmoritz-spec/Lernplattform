@@ -132,7 +132,7 @@
      "typ": "bild"
     },
     {
-     "text": "**Spickzettel:** g heißt Gramm. ml heißt Milliliter.\n1 Esslöffel sind etwa 10 g.",
+     "text": "**Spickzettel:** g heißt Gramm. ml heißt Milliliter.\nAuf 1 Esslöffel passen etwa 10 g.",
      "align": "links",
      "gr": "normal",
      "zeilenNr": false,
@@ -192,7 +192,7 @@
     },
     {
      "anw": "Mia sagt: „Ich brauche 20 g Zucker. Also nehme ich 20 Löffel.“ Was stimmt nicht? Erkläre.",
-     "loesung": "1 Löffel sind schon etwa 10 g. Mia braucht nur 2 Löffel. 20 Löffel wären viel zu viel.",
+     "loesung": "Auf 1 Löffel passen schon etwa 10 g. Mia braucht nur 2 Löffel. 20 Löffel wären viel zu viel.",
      "niveau": 3,
      "z": 2,
      "lin": "",

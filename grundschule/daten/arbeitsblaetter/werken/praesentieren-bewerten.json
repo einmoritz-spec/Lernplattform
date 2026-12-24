@@ -219,7 +219,7 @@
    },
    "bs": [
     {
-     "anw": "Welches Kriterium kann man nachprüfen? Kreuze an.",
+     "anw": "Welches Kriterium kannst du nachprüfen? Kreuze an.",
      "loesung": "",
      "niveau": 1,
      "z": 0,
@@ -230,7 +230,7 @@
      "zellen": [
       [
        "Kriterium für die Papierbrücke",
-       "kann man prüfen",
+       "kannst du prüfen",
        "nur Meinung"
       ],
       [
@@ -284,7 +284,7 @@
      "anw": "Ali gibt sich bei „sauber geklebt“ 3 Sterne. Mia gibt ihm nur 1 Stern. Beide haben genau hingeschaut. Wie kann das sein?",
      "loesung": "Zum Beispiel: „Sauber“ versteht jedes Kind anders.",
      "niveau": 3,
-     "z": 1,
+     "z": 2,
      "lin": "",
      "typ": "aufgabe"
     },
@@ -308,7 +308,7 @@
       ],
       [
        "★★",
-       "[fest, aber man sieht Klebereste]"
+       "[fest, aber mit sichtbaren Kleberesten]"
       ],
       [
        "★",

@@ -65,7 +65,7 @@
     },
     {
      "anw": "Finde eine Plusaufgabe und eine Minusaufgabe. Erzähle.",
-     "loesung": "",
+     "loesung": "Zum Beispiel so:",
      "niveau": 3,
      "z": 0,
      "lin": "",
@@ -156,7 +156,7 @@
     },
     {
      "anw": "Ben hat **14 € mehr** als Ida. Zusammen haben sie **50 €**. Zeichne ein Streifenbild. Rechne, wie viel jedes Kind hat.",
-     "loesung": "50 − 14 = 36 und 36 : 2 = 18. Ida hat 18 €, Ben hat 32 €.",
+     "loesung": "Ben: Streifen wie Ida und 14 € dazu. (50 − 14) : 2 = 18. Ida 18 €, Ben 32 €.",
      "niveau": 2,
      "z": 0,
      "lin": "",

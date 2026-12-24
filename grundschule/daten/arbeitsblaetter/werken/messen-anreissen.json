@@ -21,6 +21,14 @@
      "typ": "text"
     },
     {
+     "anw": "Welche Schablone war es? Verbinde.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
      "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxODAgMTAyIiB3aWR0aD0iNzIwIiBoZWlnaHQ9IjQwOCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI+PHBhdGggdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMjAgMykiIGQ9Ik0wIDE0IEwxNSAwIEwzMCAxNCBMMzAgMzIgTDAgMzIgWiIgZmlsbD0iI2FhYSIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjEuNiIgLz48Y2lyY2xlIGN4PSIzNSIgY3k9IjQxIiByPSIxLjgiIGZpbGw9IiMwMDAiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIwLjkiLz48cGF0aCB0cmFuc2Zvcm09InRyYW5zbGF0ZSg3NSAzKSIgZD0iTTAgMTYgUTEwIDIgMjIgMTYgTDMxIDcgTDMxIDI1IEwyMiAxNiBRMTAgMzAgMCAxNiBaIiBmaWxsPSIjYWFhIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMS42IiAvPjxjaXJjbGUgY3g9IjkwIiBjeT0iNDEiIHI9IjEuOCIgZmlsbD0iIzAwMCIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjAuOSIvPjxwYXRoIHRyYW5zZm9ybT0idHJhbnNsYXRlKDEzMCAzKSIgZD0iTTIgMTYgUTIgMCAxNiAwIFEzMCAwIDMwIDE2IEwyMSAxNiBMMjEgMzIgTDExIDMyIEwxMSAxNiBaIiBmaWxsPSIjYWFhIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMS42IiAvPjxjaXJjbGUgY3g9IjE0NSIgY3k9IjQxIiByPSIxLjgiIGZpbGw9IiMwMDAiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIwLjkiLz48Y2lyY2xlIGN4PSIzNSIgY3k9IjYyIiByPSIxLjgiIGZpbGw9IiMwMDAiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIwLjkiLz48cGF0aCB0cmFuc2Zvcm09InRyYW5zbGF0ZSgyMCA2OCkiIGQ9Ik0yIDE2IFEyIDAgMTYgMCBRMzAgMCAzMCAxNiBMMjEgMTYgTDIxIDMyIEwxMSAzMiBMMTEgMTYgWiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjAuNyIgLz48Y2lyY2xlIGN4PSI5MCIgY3k9IjYyIiByPSIxLjgiIGZpbGw9IiMwMDAiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIwLjkiLz48cGF0aCB0cmFuc2Zvcm09InRyYW5zbGF0ZSg3NSA2OCkiIGQ9Ik0wIDE0IEwxNSAwIEwzMCAxNCBMMzAgMzIgTDAgMzIgWiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjAuNyIgLz48Y2lyY2xlIGN4PSIxNDUiIGN5PSI2MiIgcj0iMS44IiBmaWxsPSIjMDAwIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMC45Ii8+PHBhdGggdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTMwIDY4KSIgZD0iTTAgMTYgUTEwIDIgMjIgMTYgTDMxIDcgTDMxIDI1IEwyMiAxNiBRMTAgMzAgMCAxNiBaIiBmaWxsPSJub25lIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMC43IiAvPjwvc3ZnPg==",
      "ratio": 0.5667,
      "breite": 100,
@@ -38,9 +46,9 @@
      ]
     },
     {
-     "anw": "Welche Schablone war es? Verbinde.",
+     "anw": "Welches Haus ist gut angerissen? Kreuze an.",
      "loesung": "",
-     "niveau": 1,
+     "niveau": 2,
      "z": 0,
      "lin": "",
      "typ": "aufgabe"
@@ -63,9 +71,9 @@
      ]
     },
     {
-     "anw": "Welches Haus ist gut angerissen? Kreuze an.",
+     "anw": "Noch ein Haus soll auf das Brett. Bei wem geht das? Male es. Erzähle.",
      "loesung": "",
-     "niveau": 2,
+     "niveau": 3,
      "z": 0,
      "lin": "",
      "typ": "aufgabe"
@@ -86,14 +94,6 @@
        "ratio": 0.2938
       }
      ]
-    },
-    {
-     "anw": "Noch ein Haus soll auf das Brett. Bei wem geht das? Male es. Erzähle.",
-     "loesung": "",
-     "niveau": 3,
-     "z": 0,
-     "lin": "",
-     "typ": "aufgabe"
     }
    ]
   },

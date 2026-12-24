@@ -72,11 +72,25 @@
      "typ": "aufgabe"
     },
     {
-     "text": "☐ ja          ☐ nein",
-     "align": "links",
-     "gr": "normal",
-     "zeilenNr": false,
-     "typ": "text"
+     "zellen": [
+      [
+       "☐ ja",
+       "☐[x] nein"
+      ]
+     ],
+     "zl": 1,
+     "sp": 2,
+     "kopf": false,
+     "zh": 12,
+     "kh": 0,
+     "align": "mitte",
+     "breiten": "gleich",
+     "spB": "",
+     "ganz": false,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": false
     }
    ]
   }

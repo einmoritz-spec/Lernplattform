@@ -64,7 +64,7 @@
      ]
     },
     {
-     "anw": "Was wünschst du dir im Schulgarten? Male es. Sage, was man dort tun kann.",
+     "anw": "Was wünschst du dir im Schulgarten? Male es. Sage, was du dort tun willst.",
      "loesung": "Zum Beispiel: ein Erdbeerbeet zum Ernten.",
      "niveau": 3,
      "z": 0,
@@ -114,7 +114,7 @@
      ]
     },
     {
-     "anw": "Gemüse braucht Sonne und Wasser. Wo passt das Beet am besten: A, B oder C? Fülle aus.",
+     "anw": "Gemüse braucht Sonne und Wasser. Wo passt das Beet am besten: A, B oder C? Fülle aus und kreise ein.",
      "loesung": "",
      "niveau": 1,
      "z": 0,
@@ -166,7 +166,7 @@
     },
     {
      "anw": "Platz B ist jetzt besetzt. Nimmst du A oder C für das Gemüse? Was tust du, damit es klappt?",
-     "loesung": "C: Regentonne mit Deckel aufstellen.",
+     "loesung": "Zum Beispiel: C. Ich trage Wasser mit der Gießkanne hin.",
      "niveau": 3,
      "z": 1,
      "lin": "",

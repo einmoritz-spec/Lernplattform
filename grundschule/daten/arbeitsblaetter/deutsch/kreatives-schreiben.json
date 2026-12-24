@@ -72,23 +72,23 @@
      "zellen": [
       [
        "1 wie?",
-       ""
+       "[warm]"
       ],
       [
        "2 wer? was?",
-       ""
+       "[die Sonne]"
       ],
       [
        "3 was passiert?",
-       ""
+       "[sie scheint hell]"
       ],
       [
        "4 noch mehr",
-       ""
+       "[ich liege im Gras]"
       ],
       [
        "1 Schluss",
-       ""
+       "[Sommer]"
       ]
      ],
      "zl": 5,
@@ -109,7 +109,7 @@
      "anw": "Mia schreibt dieses Elfchen:\ngrün / der Frosch im Teich / er hüpft / ich sehe ihn an / Sprung\nWelche Zeilen passen nicht? Schreibe das Elfchen richtig auf.",
      "loesung": "Zeile 2 und 3 passen nicht. Richtig ist zum Beispiel:\ngrün / der Frosch / hüpft im Teich / ich sehe ihn an / Sprung",
      "niveau": 3,
-     "z": 5,
+     "z": 6,
      "lin": "3",
      "typ": "aufgabe"
     }

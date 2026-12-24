@@ -49,7 +49,7 @@
     },
     {
      "anw": "Beschreibe dieses Monster.\nWie viele? Welche Form? Wo?",
-     "loesung": "Zum Beispiel: Oben ist eine Antenne. Es hat ein Auge und Striche. Die Arme zeigen hoch.",
+     "loesung": "Zum Beispiel: Oben ist eine Antenne. Es hat ein rundes Auge und sechs Striche.",
      "niveau": 2,
      "z": 3,
      "lin": "2",
@@ -70,7 +70,7 @@
     },
     {
      "anw": "Tim schreibt: „Mein Monster ist toll. Es hat Arme.“\nKann man es so malen? Schreibe genauer.",
-     "loesung": "Nein. „Toll“ kann man nicht malen.\nBesser: Es hat zwei Arme. Sie zeigen nach unten.",
+     "loesung": "Nein. „Toll“ kann man nicht malen.\nZum Beispiel: Es hat zwei lange Arme.",
      "niveau": 3,
      "z": 2,
      "lin": "2",

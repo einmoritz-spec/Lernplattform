@@ -39,7 +39,7 @@
      ]
     },
     {
-     "anw": "Welche Regel fehlt? Schreibe B oder C.",
+     "anw": "Welche Regel fehlt in Bild B und in Bild C? Schreibe B oder C dazu.",
      "loesung": "",
      "niveau": 2,
      "z": 0,
@@ -143,7 +143,7 @@
       ],
       [
        "neu:",
-       "[Für Pia, ihr Satz passt nicht: Ich habe auch die Affen gesehen.]"
+       "[Pias Satz passt nicht. Neu: Ich habe die Affen gesehen.]"
       ]
      ],
      "zl": 5,
@@ -275,7 +275,7 @@
      "typ": "aufgabe"
     },
     {
-     "anw": "Frau Berg unterbricht Mika: „Entschuldigt, es brennt eine Kerze am Fenster!“ Durfte sie das? Schreibe die Regel „Wir lassen ausreden“ genauer: Wann darf man unterbrechen, und wie?",
+     "anw": "Frau Berg unterbricht Mika: „Entschuldigt, die Kerze am Fenster kippt gleich um!“ Durfte sie das? Schreibe die Regel „Wir lassen ausreden“ genauer: Wann darf man unterbrechen, und wie?",
      "loesung": "Zum Beispiel: Ja, denn Gefahr kann nicht warten. Wir lassen ausreden. Nur bei Gefahr oder etwas sehr Dringendem unterbrechen wir und sagen: „Entschuldigt, …“",
      "niveau": 3,
      "z": 3,

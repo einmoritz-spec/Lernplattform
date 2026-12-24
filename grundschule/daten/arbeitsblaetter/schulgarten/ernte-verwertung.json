@@ -380,7 +380,7 @@
     {
      "anw": "Was muss bei A und B gleich sein?",
      "loesung": "Zum Beispiel: Beutel, Ort und Wärme.",
-     "niveau": 0,
+     "niveau": 3,
      "z": 1,
      "lin": "",
      "typ": "aufgabe"
@@ -388,7 +388,7 @@
     {
      "anw": "Woran siehst du, dass der Apfel geholfen hat?",
      "loesung": "Die Tomaten in A werden früher rot.",
-     "niveau": 0,
+     "niveau": 3,
      "z": 1,
      "lin": "",
      "typ": "aufgabe"

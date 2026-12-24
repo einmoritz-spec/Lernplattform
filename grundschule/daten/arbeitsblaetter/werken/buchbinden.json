@@ -143,7 +143,7 @@
      "typ": "aufgabe"
     },
     {
-     "anw": "Jan näht nur den Hinweg. Zeichne ein, wo man dann außen den Faden sieht. Warum ist der Rückweg wichtig? Nenne zwei Gründe.",
+     "anw": "Jan näht nur den Hinweg. Zeichne ein, wo du dann außen den Faden siehst. Warum ist der Rückweg wichtig? Nenne zwei Gründe.",
      "loesung": "",
      "niveau": 3,
      "z": 0,
@@ -182,7 +182,7 @@
    },
    "bs": [
     {
-     "text": "Fasern im Karton liegen meist in einer **Laufrichtung**. Sie muss beim Buch **parallel zum Rücken** sein, sonst wellt der Leim es.",
+     "text": "**Du brauchst:** ein Quadrat aus Karton.\nFasern im Karton liegen meist in einer **Laufrichtung**. Sie muss beim Buch **parallel zum Rücken** sein, sonst wellt sich das Buch durch den Leim.",
      "align": "links",
      "gr": "normal",
      "zeilenNr": false,
@@ -203,7 +203,7 @@
      "align": "mitte",
      "rahmen": false,
      "unter": "",
-     "bmm": 38,
+     "bmm": 30,
      "loesung": "",
      "typ": "bild",
      "bilder": [

@@ -99,7 +99,7 @@
    },
    "bs": [
     {
-     "text": "Dieses Essen hätte man retten können. Warum kam es in den Müll? So viele von je 100 Teilen (gerundet):",
+     "text": "Dieses Essen hätte man retten können. Warum kam es in den Müll? Je länger der Balken, desto häufiger ist der Grund (Zahlen gerundet):",
      "align": "links",
      "gr": "normal",
      "zeilenNr": false,
@@ -175,7 +175,7 @@
     },
     {
      "anw": "Tom sagt: „Am meisten retten wir, wenn wir nur auf das Datum achten.“ Hat er recht? Vergleiche auch: Ist „verdorben“ mehr oder weniger als „zu viel gekocht“ und „zu viel gekauft“ zusammen?",
-     "loesung": "Nein, das Datum ist nur bei 5 von 100 der Grund. Zusammen sind es 34. Verdorben (36) ist mehr.",
+     "loesung": "Nein, das Datum ist der seltenste Grund (nur 5). Zusammen sind es 34. Verdorben (36) ist mehr.",
      "niveau": 3,
      "z": 3,
      "lin": "",

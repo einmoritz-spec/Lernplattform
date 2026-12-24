@@ -40,7 +40,7 @@
     },
     {
      "anw": "Wie fühlt sich Mika? Male.",
-     "loesung": "",
+     "loesung": "Zum Beispiel: beim Ball wütend oder traurig, beim Geburtstag froh.",
      "niveau": 2,
      "z": 0,
      "lin": "",
@@ -64,14 +64,7 @@
      ]
     },
     {
-     "text": "Mia kitzelt Tom. Tom lacht. Er ruft: „Stopp!“",
-     "align": "links",
-     "gr": "normal",
-     "zeilenNr": false,
-     "typ": "text"
-    },
-    {
-     "anw": "Was macht Mia? Kreuze an.",
+     "anw": "Mia kitzelt Tom. Tom lacht. Er ruft: „Stopp!“\nWas macht Mia? Kreuze an.",
      "text": "- Sie kitzelt weiter. Tom lacht ja.\n+ Sie hört auf. Tom hat Stopp gesagt.",
      "nebeneinander": false,
      "bilder": [],
@@ -207,7 +200,7 @@
        "☐[x]"
       ],
       [
-       "„Ali hat über den Rand gemalt. Schimpf ihn!“",
+       "„Ali hat über den Rand gemalt. Schimpf mit ihm!“",
        "☐[x]",
        "☐"
       ],

@@ -77,15 +77,15 @@
      "anw": "Drei Kinder färben je einen Schal. Ein Schal wiegt 50 g. Wie viel Pflanzenteile braucht ihr zusammen? Rechne.",
      "loesung": "3 · 50 g = 150 g Stoff. 3 · 200 g = 600 g Pflanzenteile.",
      "niveau": 2,
-     "z": 2,
+     "z": 3,
      "lin": "k5",
      "typ": "aufgabe"
     },
     {
-     "anw": "Rote Farbe gibt die Wurzel der **Färberröte**. Sie muss 3 Jahre wachsen und dann 1 Jahr lagern. Ihr sät im Frühling der 3. Klasse. In welcher Klasse könnt ihr frühestens färben? Wann hätte man säen müssen, damit ihr schon jetzt färben könnt?",
-     "loesung": "Frühestens in Klasse 7. Für jetzt hätte man vor 4 Jahren säen müssen.",
+     "anw": "Rote Farbe gibt die Wurzel der **Färberröte**. Sie muss 3 Jahre wachsen und dann 1 Jahr lagern. Ihr sät im Frühling der 3. Klasse. In welcher Klasse könnt ihr frühestens färben? Wann hätte jemand säen müssen, damit ihr schon jetzt färben könnt?",
+     "loesung": "Frühestens in Klasse 7. Für jetzt hätte jemand vor 4 Jahren säen müssen.",
      "niveau": 3,
-     "z": 3,
+     "z": 2,
      "lin": "",
      "typ": "aufgabe"
     }

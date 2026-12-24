@@ -262,8 +262,8 @@
      "typ": "tabelle"
     },
     {
-     "anw": "Jan kann noch nicht lesen. Male ein Schild für den Haken der Gießkanne. Erkläre, warum es Jan hilft.",
-     "loesung": "Am Bild findet er den Haken.",
+     "anw": "Jan kann noch nicht lesen. Erkläre, warum ihm ein Schild mit Bild hilft. Male unten das Schild für die Gießkanne.",
+     "loesung": "Am Bild findet er den richtigen Haken.",
      "niveau": 3,
      "z": 1,
      "lin": "",
@@ -469,7 +469,7 @@
      "typ": "aufgabe"
     },
     {
-     "anw": "In jeder Schubkarre liegt derselbe schwere Sack. Das Rad ist der Drehpunkt. Bei welcher musst du weniger heben? Begründe.",
+     "anw": "In jeder Schubkarre liegt derselbe schwere Sack. Das Rad ist der Drehpunkt. Bei welcher brauchst du beim Heben weniger Kraft? Begründe.",
      "loesung": "Bei A: Der Sack liegt nah am Rad. Der Lastarm ist kurz, ich brauche weniger Kraft.",
      "niveau": 3,
      "z": 2,

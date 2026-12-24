@@ -129,15 +129,15 @@
      "typ": "aufgabe"
     },
     {
-     "anw": "In jedem Wort hat ein Buchstabe die falsche Höhe. Kreise ihn ein. Schreibe die Wörter richtig. Welcher sieht jetzt aus wie ein n?",
-     "loesung": "Ball: ll zu klein. Igel: g zu hoch. Uhr: h zu klein, es sieht aus wie ein n.",
+     "anw": "In jedem Wort hat ein Buchstabe die falsche Höhe. Kreise ihn ein. Welcher sieht so aus wie ein n? Schreibe die Wörter richtig.",
+     "loesung": "Ball: ein l zu klein. Igel: g zu hoch. Uhr: h sieht aus wie n.",
      "niveau": 3,
      "z": 0,
      "lin": "2",
      "typ": "aufgabe"
     },
     {
-     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNzAgMzgiIHdpZHRoPSIxNzBtbSIgaGVpZ2h0PSIzOG1tIiBmb250LWZhbWlseT0iQW5kaWthLCBzYW5zLXNlcmlmIj48cGF0aCBkPSJNMCA0IEgxNzAgTTAgMTQgSDE3MCBNMCAyNCBIMTcwIE0wIDM0IEgxNzAiIHN0cm9rZT0icmdiKDE1MCwxNTAsMTUwKSIgc3Ryb2tlLXdpZHRoPSIwLjMiIGZpbGw9Im5vbmUiLz48cGF0aCBkPSJNMCAyNCBIMTcwIiBzdHJva2U9ImJsYWNrIiBzdHJva2Utd2lkdGg9IjAuNSIvPjx0ZXh0IHRyYW5zZm9ybT0idHJhbnNsYXRlKDggMjQpIHNjYWxlKDEgMSkiIGZvbnQtc2l6ZT0iMTkiPkI8L3RleHQ+PHRleHQgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMjAuNSAyNCkgc2NhbGUoMSAxKSIgZm9udC1zaXplPSIxOSI+YTwvdGV4dD48dGV4dCB0cmFuc2Zvcm09InRyYW5zbGF0ZSgzMSAyNCkgc2NhbGUoMSAwLjY4KSIgZm9udC1zaXplPSIxOSI+bDwvdGV4dD48dGV4dCB0cmFuc2Zvcm09InRyYW5zbGF0ZSgzNiAyNCkgc2NhbGUoMSAwLjY4KSIgZm9udC1zaXplPSIxOSI+bDwvdGV4dD48dGV4dCB0cmFuc2Zvcm09InRyYW5zbGF0ZSg3MCAyNCkgc2NhbGUoMSAxKSIgZm9udC1zaXplPSIxOSI+STwvdGV4dD48dGV4dCB0cmFuc2Zvcm09InRyYW5zbGF0ZSg3NiAxOSkgc2NhbGUoMSAxKSIgZm9udC1zaXplPSIxOSI+ZzwvdGV4dD48dGV4dCB0cmFuc2Zvcm09InRyYW5zbGF0ZSg4NyAyNCkgc2NhbGUoMSAxKSIgZm9udC1zaXplPSIxOSI+ZTwvdGV4dD48dGV4dCB0cmFuc2Zvcm09InRyYW5zbGF0ZSg5OCAyNCkgc2NhbGUoMSAxKSIgZm9udC1zaXplPSIxOSI+bDwvdGV4dD48dGV4dCB0cmFuc2Zvcm09InRyYW5zbGF0ZSgxMzIgMjQpIHNjYWxlKDEgMSkiIGZvbnQtc2l6ZT0iMTkiPlU8L3RleHQ+PHRleHQgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTQ2IDI0KSBzY2FsZSgxIDAuNjgpIiBmb250LXNpemU9IjE5Ij5oPC90ZXh0Pjx0ZXh0IHRyYW5zZm9ybT0idHJhbnNsYXRlKDE1NyAyNCkgc2NhbGUoMSAxKSIgZm9udC1zaXplPSIxOSI+cjwvdGV4dD48L3N2Zz4=",
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNzAgMzgiIHdpZHRoPSIxNzBtbSIgaGVpZ2h0PSIzOG1tIj48cGF0aCBkPSJNMCA0IEgxNzAgTTAgMTQgSDE3MCBNMCAzNCBIMTcwIiBzdHJva2U9InJnYigxNTAsMTUwLDE1MCkiIHN0cm9rZS13aWR0aD0iMC4zIiBmaWxsPSJub25lIi8+PHBhdGggZD0iTTAgMjQgSDE3MCIgc3Ryb2tlPSJibGFjayIgc3Ryb2tlLXdpZHRoPSIwLjUiLz48ZyBmaWxsPSJub25lIiBzdHJva2U9ImJsYWNrIiBzdHJva2Utd2lkdGg9IjEuMSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBkPSJNOCAyNCBWNCBIMTMgQzE5IDQgMTkgMTMgMTMgMTMgSDggTTEzIDEzIEMyMC41IDEzIDIwLjUgMjQgMTMgMjQgSDgiLz48cGF0aCBkPSJNMzIgMTYgQzMwIDEzIDIzIDEzIDIzIDE5IEMyMyAyNSAzMCAyNSAzMiAyMSBNMzIgMTQgVjIxLjUgQzMyIDI0LjUgMzQgMjQuNSAzNS41IDIyLjUiLz48cGF0aCBkPSJNMzkgNCBWMjEuNSBDMzkgMjQuNSA0MSAyNC41IDQzIDIyLjUiLz48cGF0aCBkPSJNNDcgMTQgVjIxLjUgQzQ3IDI0LjUgNDkgMjQuNSA1MSAyMi41Ii8+PHBhdGggZD0iTTcwIDQgVjI0Ii8+PHBhdGggdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMCAtOSkiIGQ9Ik04NiAxNiBDODQgMTMgNzcgMTMgNzcgMTkgQzc3IDI1IDg0IDI1IDg2IDIxIE04NiAxNCBWMjkgQzg2IDM0IDc5IDM0LjUgNzggMzEiLz48cGF0aCBkPSJNOTEgMTkgSDEwMCBDMTAwIDEyLjUgOTEgMTIuNSA5MSAxOSBDOTEgMjUgOTcgMjUuNSAxMDAgMjIuNSIvPjxwYXRoIGQ9Ik0xMDUgNCBWMjEuNSBDMTA1IDI0LjUgMTA3IDI0LjUgMTA5IDIyLjUiLz48cGF0aCBkPSJNMTMyIDQgVjE3IEMxMzIgMjYuMyAxNDUgMjYuMyAxNDUgMTcgVjQiLz48cGF0aCBkPSJNMTUwIDE0IFYyNCBNMTUwIDE4IEMxNTIgMTMgMTU4IDEzIDE1OCAxOCBWMjQiLz48cGF0aCBkPSJNMTY0IDE0IFYyNCBNMTY0IDE4IEMxNjUgMTQuNSAxNjggMTMuNSAxNzAgMTUiLz48L2c+PC9zdmc+",
      "ratio": 0.224,
      "breite": 80,
      "align": "mitte",
@@ -181,7 +181,7 @@
     },
     {
      "anw": "Ein **Typogramm** zeigt mit der Schrift, was ein Wort bedeutet. Gestalte die drei Wörter.",
-     "loesung": "Zum Beispiel: „hoch“ ganz lang gezogen.",
+     "loesung": "Zum Beispiel: „hoch“ lang gezogen, „zittern“ in Zacken, „rund“ im Kreis.",
      "niveau": 1,
      "z": 0,
      "lin": "",
@@ -200,7 +200,7 @@
     },
     {
      "anw": "Wähle selbst ein Wort. Gestalte daraus ein Typogramm.",
-     "loesung": "Zum Beispiel: eine Schlange.",
+     "loesung": "Zum Beispiel: „Schlange“ in Schlangenlinien.",
      "niveau": 2,
      "z": 0,
      "lin": "",
@@ -218,7 +218,7 @@
      "typ": "zeichnen"
     },
     {
-     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNzAgNjAiIHdpZHRoPSIxNzBtbSIgaGVpZ2h0PSI2MG1tIiBmb250LWZhbWlseT0iQW5kaWthLCBzYW5zLXNlcmlmIj48dGV4dCB4PSI0IiB5PSI4IiBmb250LXNpemU9IjgiPkE8L3RleHQ+PHRleHQgeD0iOTQiIHk9IjgiIGZvbnQtc2l6ZT0iOCI+QjwvdGV4dD48cGF0aCBkPSJNODUgMiBWNTYiIHN0cm9rZT0iYmxhY2siIHN0cm9rZS13aWR0aD0iMC40Ii8+PHRleHQgeD0iMTgiIHk9IjE2IiBmb250LXNpemU9IjExIj5nPC90ZXh0Pjx0ZXh0IHg9IjQ0IiB5PSIxMyIgZm9udC1zaXplPSIxMSI+bjwvdGV4dD48dGV4dCB4PSI2MiIgeT0iMzAiIGZvbnQtc2l6ZT0iMTEiPmU8L3RleHQ+PHRleHQgeD0iMzAiIHk9IjQwIiBmb250LXNpemU9IjExIj5SPC90ZXh0Pjx0ZXh0IHg9IjU1IiB5PSI1MiIgZm9udC1zaXplPSIxMSI+ZTwvdGV4dD48dGV4dCB4PSIxMDAuMCIgeT0iMTMuMCIgZm9udC1zaXplPSI5Ij5SPC90ZXh0Pjx0ZXh0IHg9IjEwMS41IiB5PSIyMi4wIiBmb250LXNpemU9IjkiPmU8L3RleHQ+PHRleHQgeD0iMTAzLjAiIHk9IjMxLjAiIGZvbnQtc2l6ZT0iOSI+ZzwvdGV4dD48dGV4dCB4PSIxMDQuNSIgeT0iNDAuMCIgZm9udC1zaXplPSI5Ij5lPC90ZXh0Pjx0ZXh0IHg9IjEwNi4wIiB5PSI0OS4wIiBmb250LXNpemU9IjkiPm48L3RleHQ+PHRleHQgeD0iMTI4LjAiIHk9IjE0LjUiIGZvbnQtc2l6ZT0iOSI+UjwvdGV4dD48dGV4dCB4PSIxMjkuNSIgeT0iMjMuNSIgZm9udC1zaXplPSI5Ij5lPC90ZXh0Pjx0ZXh0IHg9IjEzMS4wIiB5PSIzMi41IiBmb250LXNpemU9IjkiPmc8L3RleHQ+PHRleHQgeD0iMTMyLjUiIHk9IjQxLjUiIGZvbnQtc2l6ZT0iOSI+ZTwvdGV4dD48dGV4dCB4PSIxMzQuMCIgeT0iNTAuNSIgZm9udC1zaXplPSI5Ij5uPC90ZXh0Pjx0ZXh0IHg9IjE1My4wIiB5PSIxNi4wIiBmb250LXNpemU9IjkiPlI8L3RleHQ+PHRleHQgeD0iMTU0LjUiIHk9IjI1LjAiIGZvbnQtc2l6ZT0iOSI+ZTwvdGV4dD48dGV4dCB4PSIxNTYuMCIgeT0iMzQuMCIgZm9udC1zaXplPSI5Ij5nPC90ZXh0Pjx0ZXh0IHg9IjE1Ny41IiB5PSI0My4wIiBmb250LXNpemU9IjkiPmU8L3RleHQ+PHRleHQgeD0iMTU5LjAiIHk9IjUyLjAiIGZvbnQtc2l6ZT0iOSI+bjwvdGV4dD48L3N2Zz4=",
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNzAgNjAiIHdpZHRoPSIxNzBtbSIgaGVpZ2h0PSI2MG1tIiBmb250LWZhbWlseT0iQW5kaWthLCBzYW5zLXNlcmlmIj48dGV4dCB4PSI0IiB5PSI4IiBmb250LXNpemU9IjgiPkE8L3RleHQ+PHRleHQgeD0iOTAiIHk9IjgiIGZvbnQtc2l6ZT0iOCI+QjwvdGV4dD48cGF0aCBkPSJNODUgMiBWNTYiIHN0cm9rZT0iYmxhY2siIHN0cm9rZS13aWR0aD0iMC40Ii8+PHRleHQgeD0iMTgiIHk9IjE2IiBmb250LXNpemU9IjExIj5nPC90ZXh0Pjx0ZXh0IHg9IjQ0IiB5PSIxMyIgZm9udC1zaXplPSIxMSI+bjwvdGV4dD48dGV4dCB4PSI2MiIgeT0iMzAiIGZvbnQtc2l6ZT0iMTEiPmU8L3RleHQ+PHRleHQgeD0iMzAiIHk9IjQwIiBmb250LXNpemU9IjExIj5SPC90ZXh0Pjx0ZXh0IHg9IjU1IiB5PSI1MiIgZm9udC1zaXplPSIxMSI+ZTwvdGV4dD48dGV4dCB4PSIxMDAuMCIgeT0iMTMuMCIgZm9udC1zaXplPSI5Ij5SPC90ZXh0Pjx0ZXh0IHg9IjEwMS41IiB5PSIyMi4wIiBmb250LXNpemU9IjkiPmU8L3RleHQ+PHRleHQgeD0iMTAzLjAiIHk9IjMxLjAiIGZvbnQtc2l6ZT0iOSI+ZzwvdGV4dD48dGV4dCB4PSIxMDQuNSIgeT0iNDAuMCIgZm9udC1zaXplPSI5Ij5lPC90ZXh0Pjx0ZXh0IHg9IjEwNi4wIiB5PSI0OS4wIiBmb250LXNpemU9IjkiPm48L3RleHQ+PHRleHQgeD0iMTI4LjAiIHk9IjE0LjUiIGZvbnQtc2l6ZT0iOSI+UjwvdGV4dD48dGV4dCB4PSIxMjkuNSIgeT0iMjMuNSIgZm9udC1zaXplPSI5Ij5lPC90ZXh0Pjx0ZXh0IHg9IjEzMS4wIiB5PSIzMi41IiBmb250LXNpemU9IjkiPmc8L3RleHQ+PHRleHQgeD0iMTMyLjUiIHk9IjQxLjUiIGZvbnQtc2l6ZT0iOSI+ZTwvdGV4dD48dGV4dCB4PSIxMzQuMCIgeT0iNTAuNSIgZm9udC1zaXplPSI5Ij5uPC90ZXh0Pjx0ZXh0IHg9IjE1My4wIiB5PSIxNi4wIiBmb250LXNpemU9IjkiPlI8L3RleHQ+PHRleHQgeD0iMTU0LjUiIHk9IjI1LjAiIGZvbnQtc2l6ZT0iOSI+ZTwvdGV4dD48dGV4dCB4PSIxNTYuMCIgeT0iMzQuMCIgZm9udC1zaXplPSI5Ij5nPC90ZXh0Pjx0ZXh0IHg9IjE1Ny41IiB5PSI0My4wIiBmb250LXNpemU9IjkiPmU8L3RleHQ+PHRleHQgeD0iMTU5LjAiIHk9IjUyLjAiIGZvbnQtc2l6ZT0iOSI+bjwvdGV4dD48L3N2Zz4=",
      "ratio": 0.353,
      "breite": 52,
      "align": "mitte",
@@ -229,8 +229,8 @@
      "typ": "bild"
     },
     {
-     "anw": "Schau oben auf **Regen**: Welches Typogramm ist besser, A oder B? Begründe.",
-     "loesung": "B. Wie Tropfen und gut lesbar.",
+     "anw": "Zwei Typogramme zu **Regen**: Welches ist besser, A oder B? Begründe.",
+     "loesung": "B: Die Buchstaben fallen wie Regen und ich kann das Wort lesen.",
      "niveau": 3,
      "z": 2,
      "lin": "3",

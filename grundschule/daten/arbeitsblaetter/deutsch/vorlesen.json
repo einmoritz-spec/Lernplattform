@@ -133,7 +133,7 @@
    "bs": [
     {
      "anw": "Lies laut und betone das GROSSE Wort. Verbinde mit dem, was du meinst.",
-     "text": "ICH habe den Ball nicht genommen. = Das war jemand anderes.\nIch habe den BALL nicht genommen. = Ich habe etwas anderes.\nIch habe den Ball NICHT genommen. = Nein, ganz sicher nicht!\nIch habe den Ball nicht GENOMMEN. = Ich habe ihn nur angeschaut.",
+     "text": "ICH habe den Ball nicht genommen. = Das war jemand anderes.\nIch habe den BALL nicht genommen. = Ich nahm etwas anderes.\nIch habe den Ball NICHT genommen. = Nein, ganz sicher nicht!\nIch habe den Ball nicht GENOMMEN. = Ich habe ihn nur angeschaut.",
      "reihe": [
       2,
       0,
@@ -158,7 +158,7 @@
      "anw": "**Opa bäckt heute Kuchen.**\nSchreibe zwei Fragen, auf die dieser Satz antwortet. Du sollst jedes Mal ein anderes Wort betonen. Schreibe das Wort dazu.",
      "loesung": "Zum Beispiel: Wer bäckt heute Kuchen? (Opa)\nWas bäckt Opa heute? (Kuchen)",
      "niveau": 3,
-     "z": 3,
+     "z": 5,
      "lin": "",
      "typ": "aufgabe"
     }

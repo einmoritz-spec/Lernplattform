@@ -74,7 +74,7 @@
      "typ": "tabelle"
     },
     {
-     "anw": "Mia sagt: „Ich brauche nur Blau.“ Stimmt das? Erzähle.",
+     "anw": "Mia sagt: „Ich kann nur Deutsch.“ Stimmt das? Erzähle.",
      "loesung": "Nein, zum Beispiel: Sie kennt Hello.",
      "niveau": 3,
      "z": 0,
@@ -256,7 +256,7 @@
      "typ": "tabelle"
     },
     {
-     "anw": "Wie kam das Wort wohl hierher: mit dem Schiff oder über Land? Schreibe.",
+     "anw": "Kam das Wort mit dem Schiff oder über Land dorthin? Schreibe.",
      "loesung": "",
      "niveau": 2,
      "z": 0,

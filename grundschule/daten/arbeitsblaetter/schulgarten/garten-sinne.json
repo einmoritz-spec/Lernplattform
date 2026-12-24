@@ -23,17 +23,17 @@
     {
      "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI1NjAiIGhlaWdodD0iMTM2IiB2aWV3Qm94PSIwIDAgMTQwIDM0Ij48ZyB0cmFuc2Zvcm09J3NjYWxlKC43OCknPjxnIHN0cm9rZT0iIzRhMzQxOCIgc3Ryb2tlLXdpZHRoPSIwLjciPjxwYXRoIGQ9Ik0xMywxMyBxMCwxOCA5LDIwIHE5LC0yIDksLTIweiIgZmlsbD0iI2M5YTA2NCIvPjxwYXRoIGQ9Ik0xMSwxNCBxMSwtMTAgMTEsLTEwIHExMCwwIDExLDEwIHEtMTEsNCAtMjIsMHoiIGZpbGw9IiM4YTZhM2MiLz48cGF0aCBkPSJNMjIsNCB2LTMiIGZpbGw9Im5vbmUiIHN0cm9rZS13aWR0aD0iMS40Ii8+PHBhdGggZD0iTTE1LDEwIGw1LC00IE0yMCwxMyBsOCwtNyBNMjcsMTMgbDQsLTQiIGZpbGw9Im5vbmUiIHN0cm9rZS13aWR0aD0iMC40Ii8+PC9nPjxnIHN0cm9rZT0iIzJlMTYwOCIgc3Ryb2tlLXdpZHRoPSIwLjciPjxwYXRoIGQ9Ik01MiwxOCBxMCwtMTQgMTUsLTE0IHExNSwwIDE1LDE0IHEwLDE0IC0xNSwxNCBxLTE1LDAgLTE1LC0xNHoiIGZpbGw9IiM3YTNkMWMiLz48cGF0aCBkPSJNNTcsMjcgcTEwLC04IDIwLDAgcS01LDUgLTEwLDUgcS01LDAgLTEwLC01eiIgZmlsbD0iI2Q5Yjk4YyIvPjwvZz48ZyBzdHJva2U9IiMzZDJhMTQiIHN0cm9rZS13aWR0aD0iMC42IiBmaWxsPSIjYTU3YzRjIj48cGF0aCBkPSJNMTA1LjAsMjcgcTMuNSwtMyA3LDAgcTAsNiAtMy41LDcgcS0zLjUsLTEgLTMuNSwtN3oiLz48cGF0aCBkPSJNMTEyLjAsMjcgcTMuNSwtMyA3LDAgcTAsNiAtMy41LDcgcS0zLjUsLTEgLTMuNSwtN3oiLz48cGF0aCBkPSJNMTAxLjUsMjIgcTMuNSwtMyA3LDAgcTAsNiAtMy41LDcgcS0zLjUsLTEgLTMuNSwtN3oiLz48cGF0aCBkPSJNMTA4LjUsMjIgcTMuNSwtMyA3LDAgcTAsNiAtMy41LDcgcS0zLjUsLTEgLTMuNSwtN3oiLz48cGF0aCBkPSJNMTE1LjUsMjIgcTMuNSwtMyA3LDAgcTAsNiAtMy41LDcgcS0zLjUsLTEgLTMuNSwtN3oiLz48cGF0aCBkPSJNOTguOCwxNyBxMy4zLC0zIDYuNiwwIHEwLDYgLTMuMyw3IHEtMy4zLC0xIC0zLjMsLTd6Ii8+PHBhdGggZD0iTTEwNS4zOTk5OTk5OTk5OTk5OSwxNyBxMy4zLC0zIDYuNiwwIHEwLDYgLTMuMyw3IHEtMy4zLC0xIC0zLjMsLTd6Ii8+PHBhdGggZD0iTTExMi4wLDE3IHEzLjMsLTMgNi42LDAgcTAsNiAtMy4zLDcgcS0zLjMsLTEgLTMuMywtN3oiLz48cGF0aCBkPSJNMTE4LjYsMTcgcTMuMywtMyA2LjYsMCBxMCw2IC0zLjMsNyBxLTMuMywtMSAtMy4zLC03eiIvPjxwYXRoIGQ9Ik0xMDEuNSwxMiBxMy41LC0zIDcsMCBxMCw2IC0zLjUsNyBxLTMuNSwtMSAtMy41LC03eiIvPjxwYXRoIGQ9Ik0xMDguNSwxMiBxMy41LC0zIDcsMCBxMCw2IC0zLjUsNyBxLTMuNSwtMSAtMy41LC03eiIvPjxwYXRoIGQ9Ik0xMTUuNSwxMiBxMy41LC0zIDcsMCBxMCw2IC0zLjUsNyBxLTMuNSwtMSAtMy41LC03eiIvPjxwYXRoIGQ9Ik0xMDUuMCw3IHEzLjUsLTMgNywwIHEwLDYgLTMuNSw3IHEtMy41LC0xIC0zLjUsLTd6Ii8+PHBhdGggZD0iTTExMi4wLDcgcTMuNSwtMyA3LDAgcTAsNiAtMy41LDcgcS0zLjUsLTEgLTMuNSwtN3oiLz48cGF0aCBkPSJNMTA4LjUsMyBxMy41LC0zIDcsMCBxMCw2IC0zLjUsNyBxLTMuNSwtMSAtMy41LC03eiIvPjwvZz48cGF0aCBkPSJNMTQ0LDI0IHEtMiwtMTIgMTAsLTE1IHExNiwtNCAyMSw3IHE1LDEyIC0xMCwxNSBxLTE4LDMgLTIxLC03eiIgZmlsbD0iI2M0YzRjNCIgc3Ryb2tlPSIjNTU1IiBzdHJva2Utd2lkdGg9IjAuNyIvPjxnIGZpbGw9IiM4ODgiPjxjaXJjbGUgY3g9IjE1MyIgY3k9IjE3IiByPSIuOSIvPjxjaXJjbGUgY3g9IjE2NCIgY3k9IjIzIiByPSIuOSIvPjxjaXJjbGUgY3g9IjE2OCIgY3k9IjE1IiByPSIuNyIvPjwvZz48dGV4dCB4PSIyMiIgeT0iNDIiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZm9udC1zaXplPSI3LjQiIHRleHQtYW5jaG9yPSJtaWRkbGUiID5FaWNoZWw8L3RleHQ+PHRleHQgeD0iNjciIHk9IjQyIiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iNy40IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiA+S2FzdGFuaWU8L3RleHQ+PHRleHQgeD0iMTEyIiB5PSI0MiIgZm9udC1mYW1pbHk9IkFyaWFsIiBmb250LXNpemU9IjcuNCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgPlphcGZlbjwvdGV4dD48dGV4dCB4PSIxNTkiIHk9IjQyIiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iNy40IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiA+U3RlaW48L3RleHQ+PC9nPjwvc3ZnPg==",
      "ratio": 0.2429,
-     "breite": 78,
+     "breite": 64,
      "align": "mitte",
      "rahmen": false,
      "unter": "",
-     "bmm": 140,
+     "bmm": 115,
      "loesung": "",
      "typ": "bild"
     },
     {
-     "anw": "Fühle jedes Ding im Beutel. Kreuze an, was passt.",
-     "loesung": "",
+     "anw": "Fühle jedes Ding im Beutel. Kreuze an, was passt. Es können mehrere Kreuze sein.",
+     "loesung": "Zum Beispiel, je nach Ding:",
      "niveau": 1,
      "z": 0,
      "lin": "",
@@ -66,12 +66,12 @@
        "Zapfen",
        "☐",
        "☐[x]",
-       "☐",
+       "☐[x]",
        "☐"
       ],
       [
        "Stein",
-       "☐",
+       "☐[x]",
        "☐",
        "☐",
        "☐[x]"
@@ -181,7 +181,7 @@
      "kopfSp": true
     },
     {
-     "anw": "Eine Raupe will nicht gefressen werden. Welche der drei Farben passt am besten zu ihr? Begründe mit euren Zahlen.",
+     "anw": "Eine Raupe will sich im Gras verstecken, damit kein Vogel sie frisst. Welche der drei Farben passt am besten zu ihr? Begründe mit euren Zahlen.",
      "loesung": "Zum Beispiel: Grün. Wir haben nur 4 grüne gefunden, im Gras sieht man sie schlecht.",
      "niveau": 2,
      "z": 2,

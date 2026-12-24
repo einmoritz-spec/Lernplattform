@@ -170,7 +170,7 @@
     },
     {
      "anw": "Was fressen die beiden? Setze die Wörter ein.",
-     "text": "Die Rauchschwalbe frisst [Insekten]. Im Winter findet sie bei uns kaum welche. Der Spatz frisst vor allem [Samen]. Die findet er auch im Winter.",
+     "text": "Die Rauchschwalbe frisst [Insekten]. Sie fängt sie im Flug. Der Spatz frisst vor allem [Samen]. Die findet er auch im Winter.",
      "speicher": true,
      "laenge": "gleich",
      "reihe": [
