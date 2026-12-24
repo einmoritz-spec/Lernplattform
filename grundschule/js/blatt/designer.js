@@ -694,7 +694,7 @@ function dateiLaden() {
     const datei = inp.files?.[0]; if (!datei) return;
     let d = null; try { d = JSON.parse(await datei.text()); } catch { }
     if (!d || d.art !== DATEI_ART || !d.format || typeof d.format !== "object") return meldung("Keine Formatdatei");
-    let f; try { f = formatLaden(d.format); } catch { return meldung("Keine Formatdatei"); }
+    let f; try { f = formatLaden(LPPruefen.inhalt(d.format)); } catch { return meldung("Keine Formatdatei"); }
     merken();
     if (AB.formatHolen?.(f.id)) f.id = uid();   // vorhandenes Format nie überschreiben
     f.v = 0; F = f; sel = []; zeile = 0;

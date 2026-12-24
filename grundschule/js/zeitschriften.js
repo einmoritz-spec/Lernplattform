@@ -39,7 +39,7 @@
   const hell = h => COVER[h.id]?.s ? "hell" : "";
   const ersatz = h => `<span class="zc-e"><small>${esc(h.reihenname)}</small><em>${esc(h.heftnr || h.nr)}</em><b lang="de">${esc(h.titel)}</b></span>`;
   const bild = (h, gross) => gross ? PFAD + h.id + ".webp" : window.kleinBild(PFAD + h.id + ".webp");
-  const cover = (h, { gross = false, spaeter = false } = {}) => `<span class="zc" style="--zs:var(--zs-${h.reihe})">${ersatz(h)}${COVER[h.id]?.b ? `<img ${spaeter ? "data-src" : "src"}="${bild(h, gross)}" alt="" draggable="false" decoding="async" ${gross || spaeter ? "" : 'loading="lazy"'} onerror="this.remove()">` : ""}</span>`;
+  const cover = (h, { gross = false, spaeter = false } = {}) => `<span class="zc" style="--zs:var(--zs-${h.reihe})">${ersatz(h)}${COVER[h.id]?.b ? `<img ${spaeter ? "data-src" : "src"}="${bild(h, gross)}" alt="" draggable="false" decoding="async" ${gross || spaeter ? "" : 'loading="lazy"'} data-ohne-bild-weg>` : ""}</span>`;
   const verzeichnis = h => `<div class="zi-kopf"><div><h2>${esc(h.titel)}</h2><p>${esc(h.reihenname)} ${esc(nummer(h))}</p></div>
       <div class="zi-knoepfe"><a class="zi-knopf leise" href="#/zeitschriften/${h.id}">Details</a>${h.nur || !h.pdf ? "" : `<button class="zi-knopf" data-zsheft="${h.id}|1">Heft öffnen</button>`}</div></div>
     <div class="zi-liste">${ARTEN.map(([art, name]) => [name || art, h.artikel.filter(a => a.art === art)]).filter(g => g[1].length).map(([name, l]) => `<h3>${esc(name)}</h3>${l.map(a => `<button class="zi-a" data-zs="${h.id}|${a.seite}"><span lang="de">${esc(a.titel)}</span>${a.klassen ? `<small>Kl. ${esc(a.klassen.replace(/\s*[–-]\s*/, "–"))}</small>` : ""}${a.os ? "" : `<small>S. ${a.seite}</small>`}</button>`).join("")}`).join("")}</div>`;

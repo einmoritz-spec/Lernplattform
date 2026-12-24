@@ -2,8 +2,9 @@
 <html lang="de">
 <head>
 <meta charset="utf-8">
+<!-- Skripte nur aus eigenen Dateien (blob: siehe ladeSkript in js/app.js; Google: Kalender-Anmeldung, js/gkal.js). Kein Skript und kein on…="" direkt ins HTML schreiben. -->
+<meta http-equiv="Content-Security-Policy" content="script-src 'self' app: blob: 'wasm-unsafe-eval' https://accounts.google.com/gsi/; object-src 'none'; base-uri 'self'">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<script>try{if(localStorage.getItem("gsp.desktop")==="1"&&!/^#\/arbeitsblatt/.test(location.hash))document.querySelector('meta[name="viewport"]').content="width=1280"}catch(e){}</script>
 <title>Grundschule</title>
 <meta name="claude:search" content="Themenportal für Grundschullehrkräfte mit Mathematik, Deutsch und Sachunterricht nach den Lehrplänen von Hessen, Thüringen und Sachsen-Anhalt. Man filtert nach Fach, Bereich, Klasse und Bundesland und findet zu jedem Thema Sachinfo, Kindertext, Bilder, Aufgaben mit Lösungen, Versuche und Lehrplanbezug. Helle, freundliche Oberfläche mit Fach-Reitern, Seitenleiste und Arbeitsblatt-Generator.">
 <meta name="theme-color" content="#faf8f4">
@@ -28,20 +29,10 @@
 <link rel="stylesheet" href="css/mobil.css">
 <link rel="stylesheet" href="css/dunkel.css">
 <link rel="stylesheet" href="css/hintergrund.css">
-<script>/* Darstellung sofort setzen (kein helles Aufblitzen): dunkler Modus, Akzentfarbe */try{const d=document.documentElement,a=localStorage.getItem("gsp.akzent");if(localStorage.getItem("gsp.dunkel")==="1"){d.classList.add("gs-dunkel");document.querySelector('meta[name="theme-color"]').content="#1b1d20"}if(/^#[0-9a-f]{6}$/i.test(a||"")){d.dataset.akzent="frei";d.style.setProperty("--akzent-wahl",a)}}catch{}</script>
+<script src="js/frueh-kopf.js"></script>
 </head>
 <body>
-<script>if(document.documentElement.classList.contains("gs-dunkel"))document.body.classList.add("ab-dunkel")</script>
-<script>/* Touch-Geräte: Textfelder nie von selbst öffnen (Tastatur) – erst nach eigenem Antippen.
-   Erlaubt bleibt Fokus, solange schon getippt wird (Enter → nächste Zeile, Neuzeichnen beim Tippen),
-   und wenn gerade direkt daneben getippt wurde (z. B. „Inhalt“-Platzhalter, „+ Teilziel“). Neu geöffnete Fenster fokussieren nichts. */
-(function(){const fein=matchMedia("(pointer:fine)");let zuletzt=0,tipp=null,tippZeit=0;
-const tf=e=>e&&(e.isContentEditable||e.tagName==="TEXTAREA"||(e.tagName==="INPUT"&&!/^(button|checkbox|radio|range|color|file|submit|reset|image|hidden)$/i.test(e.type)));
-addEventListener("focusout",e=>{if(tf(e.target))zuletzt=Date.now()},true);
-addEventListener("pointerdown",e=>{tipp=e.target;tippZeit=Date.now()},true);
-const nah=f=>{if(!tipp||!tipp.isConnected||Date.now()-tippZeit>1000)return false;for(let x=f,i=0;x&&i<5;x=x.parentElement,i++)if(x.contains(tipp))return true;return false};
-const orig=HTMLElement.prototype.focus;
-HTMLElement.prototype.focus=function(o){if(!fein.matches&&tf(this)&&!tf(document.activeElement)&&Date.now()-zuletzt>1500&&!nah(this))return;return orig.call(this,o)};})();</script>
+<script src="js/frueh-seite.js"></script>
 <header id="kopf">
   <div class="kopf-zeile">
     <div class="logo-wahl">
@@ -85,35 +76,7 @@ HTMLElement.prototype.focus=function(o){if(!fein.matches&&tf(this)&&!tf(document
 </header>
 <div id="ladeLinie" aria-hidden="true"><i></i></div>
 <main id="haupt"></main>
-<script>/* Ladeanzeigen – je Bereich ein eigenes kleines Bild: Portal (Bleistift), Thema (Buch), Lehrplan (Klemmbrett), Zeitschriften (Hefte),
-   Klassenleben (Kinder), Planung (Kalender), Didaktik (Glühbirne), Arbeitsblatt (Blatt) und Tafel (Tafel mit sich füllender Uhr).
-   Arbeitsblatt und Tafel laden im Vollbild ohne Kopfzeile (wie danach das Werkzeug), alles andere mit Kopfzeile.
-   Wird hier sofort beim Start gezeigt und von app.js (zeigeLader) weiterbenutzt. */
-window.GSLader=(()=>{
-const S={
-portal:'<path class="a w" pathLength="1" d="M4 46q4-9 8 0t8 0t8 0t8 0t8 0"/><g class="stift"><g transform="rotate(38)"><path class="b" d="M-4.5-30h9v22h-9z"/><path class="f2" d="M-4.5-35a2 2 0 0 1 2-2h5a2 2 0 0 1 2 2v5h-9z"/><path class="b" d="M-4.5-8h9L0 0z"/><path class="f" d="M-1.6-2.6h3.2L0 0z"/></g></g>',
-thema:'<path class="b" d="M32 16c-7-4.5-16-5.5-24-3.5v37c8-2 17-1 24 3.5z"/><path class="b" d="M32 16c7-4.5 16-5.5 24-3.5v37c-8-2-17-1-24 3.5z"/><path class="a z" style="--i:0" pathLength="1" d="M13.5 22.5q6-.6 13 1.6"/><path class="a z" style="--i:1" pathLength="1" d="M13.5 30q6-.6 13 1.6"/><path class="a z" style="--i:2" pathLength="1" d="M13.5 37.5q4-.5 9 .9"/><path class="a z" style="--i:3" pathLength="1" d="M37.5 24.1q7-2.2 13-1.6"/><path class="a z" style="--i:4" pathLength="1" d="M37.5 31.6q7-2.2 13-1.6"/><path class="a z" style="--i:5" pathLength="1" d="M37.5 39.1q5-1.4 9-.9"/>',
-lehrplan:'<rect class="b" x="12" y="9" width="40" height="50" rx="5"/><path class="b" d="M24 9V6.5h16V9a3.5 3.5 0 0 1-3.5 3.5h-9A3.5 3.5 0 0 1 24 9z"/><rect class="k" x="18" y="21" width="8" height="8" rx="2"/><rect class="k" x="18" y="33" width="8" height="8" rx="2"/><rect class="k" x="18" y="45" width="8" height="8" rx="2"/><path class="g" d="M31 25h15M31 37h15M31 49h10"/><path class="a h" style="--i:0" pathLength="1" d="M19.6 25.2l2.2 2.2 4.6-5.2"/><path class="a h" style="--i:1" pathLength="1" d="M19.6 37.2l2.2 2.2 4.6-5.2"/><path class="a h" style="--i:2" pathLength="1" d="M19.6 49.2l2.2 2.2 4.6-5.2"/>',
-heft:'<rect class="b hinten" x="20" y="7" width="33" height="44" rx="3"/><rect class="b" x="11" y="13" width="33" height="44" rx="3"/><path class="b" d="M15 13v44"/><rect class="f t" x="20" y="19" width="19" height="9" rx="2"/><path class="a z" style="--i:0" pathLength="1" d="M20 35h19"/><path class="a z" style="--i:1" pathLength="1" d="M20 41.5h19"/><path class="a z" style="--i:2" pathLength="1" d="M20 48h12"/>',
-kinder:'<g class="k1"><circle class="b" cx="15" cy="27" r="5.5"/><path class="f" d="M6.5 50v-6a8.5 8.5 0 0 1 17 0v6z"/></g><g class="k2"><circle class="b" cx="32" cy="23" r="6"/><path class="f" d="M23 50v-8a9 9 0 0 1 18 0v8z"/></g><g class="k3"><circle class="b" cx="49" cy="27" r="5.5"/><path class="f" d="M40.5 50v-6a8.5 8.5 0 0 1 17 0v6z"/></g><path class="g" d="M4 51.5h56"/>',
-kalender:'<rect class="b" x="8" y="12" width="48" height="44" rx="6"/><path class="b" d="M8 23h48"/><path class="b" d="M21 8v8M43 8v8"/>'+[0,1,2].map(r=>[0,1,2,3].map(c=>`<rect class="f z" x="${14+c*10}" y="${29+r*8.5}" width="6.5" height="5.5" rx="1.5" style="--i:${r*4+c}"/>`).join("")).join(""),
-idee:'<path class="a s" d="M32 2.5v5M13.5 10l3.5 3.5M50.5 10L47 13.5M7 27.5h5M52 27.5h5"/><path class="b gl" d="M32 13a14.5 14.5 0 0 0-8.4 26.3c1.5 1.1 2.4 2.6 2.4 4.5V46h12v-2.2c0-1.9.9-3.4 2.4-4.5A14.5 14.5 0 0 0 32 13z"/><path class="a" d="M27 35.5l2.5-2.5 2.5 2.5 2.5-2.5 2.5 2.5"/><path class="b" d="M26.5 51h11M28.5 56h7"/>',
-blatt:'<path class="b" d="M13 5h27l11 11v43H13z"/><path class="b" d="M40 5v11h11"/><path class="a z" style="--i:0" pathLength="1" d="M20 26h24"/><path class="a z" style="--i:1" pathLength="1" d="M20 34h24"/><path class="a z" style="--i:2" pathLength="1" d="M20 42h16"/><path class="a z" style="--i:3" pathLength="1" d="M20 50h20"/>',
-tafel:'<rect class="b" x="5" y="9" width="54" height="37" rx="4"/><path class="b" d="M10 50h44M23 46l-5 13M41 46l5 13"/><circle class="g0" cx="32" cy="27.5" r="11"/><circle class="u" pathLength="1" cx="32" cy="27.5" r="5.5" transform="rotate(-90 32 27.5)"/><circle class="b0" cx="32" cy="27.5" r="11"/>'};
-const T={portal:"Wird geladen …",thema:"Thema wird geladen …",lehrplan:"Lehrplan wird geladen …",heft:"Zeitschriften werden geladen …",kinder:"Klassenleben wird geladen …",kalender:"Planung wird geladen …",idee:"Didaktik wird geladen …",blatt:"Arbeitsblatt wird geladen …",tafel:"Tafel wird vorbereitet …"};
-function art(h=location.hash){const p=h.replace(/^#\/?/,"").split("?")[0].split("/");if(p[0]==="klasse"||new URLSearchParams(location.search).has("tafel"))return"tafel";if(p[0]==="arbeitsblatt")return"blatt";if(p[0]==="thema")return"thema";if(p[0]==="lehrplan")return"lehrplan";if(p[0]==="zeitschriften")return"heft";if(p[0]==="gestalten")return p[1]==="planung"||p[1]==="jahr"?"kalender":p[1]==="didaktik"?"idee":"kinder";return"portal"}
-const voll=a=>a==="blatt"||a==="tafel";
-const bild=a=>`<svg class="lader-bild" viewBox="0 0 64 64" aria-hidden="true">${S[a]||S.portal}</svg>`;
-/* text: bereits maskiert */
-function html(a,o={}){return`<div class="lader lader-${a}${voll(a)?" voll":""}${o.dunkel?" dunkel":""}" role="status" aria-live="polite">${bild(a)}<div class="lader-text">${o.text||T[a]||T.portal}</div><div class="lader-balken unbestimmt"><i></i></div><div class="lader-hinweis">Das dauert länger als sonst – vermutlich ist die Verbindung langsam.</div></div>`}
-return{art,voll,bild,html};
-})();
-/* sofort passend zum Ziel: Tafel und Arbeitsblatt im Vollbild; Arbeitsblatt am Handy in Handy-Ansicht, dunkel wie eingestellt; Handy in Desktop-Ansicht vergrößern */
-(()=>{const d=document.documentElement;let h=location.hash;try{const k=localStorage.getItem("gsp.kwOffen");if(k&&/^#\/klasse\//.test(k)&&(!h||h==="#/"||h==="#"))h=k}catch{}
-const a=GSLader.art(h);let dk=false;try{dk=localStorage.getItem("gsp.dunkel")==="1"}catch{}
-if(a==="blatt"&&(screen.width<1280||matchMedia("(hover: none)").matches))document.querySelector('meta[name="viewport"]').content="width=device-width, initial-scale=1, viewport-fit=cover";
-document.getElementById("haupt").innerHTML=GSLader.html(a,{dunkel:a==="blatt"&&dk});
-const q=matchMedia("(orientation: landscape)").matches,w=q?Math.max(screen.width,screen.height):Math.min(screen.width,screen.height);d.style.setProperty("--lz",Math.min(3.5,Math.max(1,d.clientWidth/(w||1))).toFixed(3))})()</script>
+<script src="js/lader.js"></script>
 <div class="overlay" id="zsDetail" hidden><div class="zs-detail" id="zsInhalt"></div></div>
 <div class="overlay" id="spielDetail" hidden><div class="zs-detail sp-detail" id="spielInhalt"></div></div>
 <div class="overlay" id="suche" hidden>
@@ -132,6 +95,7 @@ const q=matchMedia("(orientation: landscape)").matches,w=q?Math.max(screen.width
 <div class="overlay" id="info" hidden><div class="info-box" id="infoInhalt"></div></div>
 <div class="overlay" id="lupe" hidden><figure id="lupeBild"></figure></div>
 <input type="file" id="pdfDatei" accept="application/pdf" hidden>
+<script src="../gemeinsam/pruefen.js"></script>
 <script src="../gemeinsam/zusammen.js"></script>
 <script src="../gemeinsam/papierkorb.js"></script>
 <script src="../gemeinsam/sync.js"></script>

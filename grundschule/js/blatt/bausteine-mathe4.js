@@ -45,7 +45,7 @@ function zdLoesungen(zahlen, seiten) {
   return out;
 }
 function zauberdreieckGen(d) {
-  const k = +d.felder || 3, n = 3 * k - 3, st = +d.start || 1, sch = +d.schritt || 1, auf = d.aufbau || "ecken";
+  const k = +d.felder === 4 ? 4 : 3, n = 3 * k - 3, st = +d.start || 1, sch = +d.schritt || 1, auf = d.aufbau || "ecken";
   standards(d, ZD_ANW, ZD_FRAGE, auf);
   const zahlen = Array.from({ length: n }, (_, i) => st + i * sch), seiten = zdSeiten(k);
   const alle = zdLoesungen(zahlen, seiten);
@@ -76,7 +76,7 @@ baustein("zauberdreieck", {
     { t: "zahl", k: "n", l: "Anzahl", min: 1, max: 8, gen: true }, { t: "wuerfel" }],
   gen: zauberdreieckGen,
   render(d, c) {
-    if (!d.items || !d.zahlen) zauberdreieckGen(d);
+    if (!d.items || !d.zahlen || ![3, 4].includes(+d.k)) zauberdreieckGen(d);
     const k = d.k, n = d.zahlen.length, stellen = String(Math.max(...d.zahlen)).length, fs = Math.min(c.size, 5.4 / PT);
     const r = Math.max(4.4, stellen * 1.7 + 2.2), sd = (k - 1) * r * 3.4, hd = sd * Math.sqrt(3) / 2, iw = sd + 2 * r, ih = hd + 2 * r + 7, gap = 8;
     const lbW = txtBreite("Zaubersumme " + zahl(Math.max(...d.items.map(it => it.summe ?? it.loesSumme ?? 0))), { fam: c.fam, size: c.size * .8 }) + 14;

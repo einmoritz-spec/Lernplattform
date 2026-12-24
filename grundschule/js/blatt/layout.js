@@ -110,6 +110,8 @@ function anweisung(b, c, nr) {
 
 /* einen Baustein rendern (mit Zwischenspeicher) */
 /* wie weit ragt eine Zeichnung seitlich über 0 … w hinaus (im Browser gemessen) */
+/* Gezeichnetes nur mit bekannten Zeichen-Elementen ins Dokument (gemeinsam/pruefen.js) */
+const sauber = s => window.LPPruefen ? LPPruefen.svg(s) : s;
 let messSvg = null;
 /* Mess-SVG in einem Schatten-DOM: Änderungen daran lösen keine MutationObserver der Seite aus (die beobachten document.body)
    und lassen das restliche Dokument nicht neu berechnen – das war bei großen Bausteinen der Hauptteil der Rechenzeit. */
@@ -139,7 +141,7 @@ function ueberlappt(svg, br = []) {
   return gemessen("u", svg, br.join(), () => {
   messVorbereiten();
   messSvg.setAttribute("viewBox", "0 0 100 100"); messSvg.setAttribute("width", "1000"); messSvg.setAttribute("height", "1000");
-  messSvg.innerHTML = svg;
+  messSvg.innerHTML = sauber(svg);
   try {
     const oben = messSvg.getBoundingClientRect().top / 10, seite = q => { const y = (q.o + q.u) / 2 - oben; let n = 0; while (n < br.length && br[n] <= y) n++; return n; };
     const T = [...messSvg.querySelectorAll("text")].filter(el => !el.closest("[data-svgbild]")).map(el => { const q = el.getBoundingClientRect(); return { t: el.textContent, l: q.left / 10, r: q.right / 10, o: q.top / 10, u: q.bottom / 10 }; }).filter(q => q.t.trim().length > 1 && q.r - q.l > .8);
@@ -161,7 +163,7 @@ function lesemass(svg, br = []) {
   return gemessen("l", svg, br.join(), () => {
     messVorbereiten();
     messSvg.setAttribute("viewBox", "0 0 100 100"); messSvg.setAttribute("width", "1000"); messSvg.setAttribute("height", "1000");
-    messSvg.innerHTML = svg;
+    messSvg.innerHTML = sauber(svg);
     try {
       let pt = Infinity, ueber = 0; const T = [], oben = messSvg.getBoundingClientRect().top / 10;
       for (const el of messSvg.querySelectorAll("text")) {
@@ -185,7 +187,7 @@ function ueberstand(svg, w) {
   if (typeof document === "undefined" || !svg) return 0;
   return gemessen("s", svg, w, () => {
   messVorbereiten();
-  messSvg.innerHTML = svg;
+  messSvg.innerHTML = sauber(svg);
   let bb; try { bb = messSvg.getBBox(); } catch { return 0; } finally { messSvg.innerHTML = ""; }
   if (!bb || !bb.width) return 0;
   return Math.max(0, bb.x + bb.width - w) + Math.max(0, -bb.x);
@@ -197,7 +199,7 @@ function inhaltKante(svg, w) {
   if (typeof document === "undefined" || !svg) return null;
   return gemessen("k", svg, w, () => {
     messVorbereiten();
-    const kante = s => { messSvg.innerHTML = s; try { const bb = messSvg.getBBox(); return bb && bb.width ? bb.x + bb.width : null; } catch { return null; } finally { messSvg.innerHTML = ""; } };
+    const kante = s => { messSvg.innerHTML = sauber(s); try { const bb = messSvg.getBBox(); return bb && bb.width ? bb.x + bb.width : null; } catch { return null; } finally { messSvg.innerHTML = ""; } };
     const alle = kante(svg);
     const formen = kante(svg.replace(/<text[\s\S]*?<\/text>/g, "").replace(/<[a-z]+[^>]*fill-opacity="0"[^>]*\/>/g, "").replace(/<desc[^>]*><\/desc>/g, ""));
     if (alle == null || formen == null || Math.abs(alle - formen) > 1.5 || alle >= w - 1.5 || alle < w * .5) return null;
@@ -221,11 +223,11 @@ function beispielOverlay(bodySvg, loesSvg) {
   function* ahnen(el) { let a = el.parentElement; while (a && a !== messSvg) { yield a; a = a.parentElement; } }
   let region = null, schon = [];
   try {
-    messSvg.innerHTML = bodySvg;
+    messSvg.innerHTML = sauber(bodySvg);
     const eig = messSvg.querySelector("[data-bsp]"), it = messSvg.querySelector('[data-item="0"]');
     schon = rot().map(({ el, ...k }) => k);
     if (eig) region = kasten(eig); else if (it && messSvg.querySelector('[data-item="1"]')) region = kasten(it);
-    messSvg.innerHTML = loesSvg;
+    messSvg.innerHTML = sauber(loesSvg);
     const gleich = (a, b) => Math.abs(a.l - b.l) < .2 && Math.abs(a.o - b.o) < .2 && Math.abs(a.r - b.r) < .2;
     const K = rot().filter(k => !schon.some(z => gleich(z, k))).sort((a, b) => (a.o - b.o) || (a.l - b.l));
     let g = [];
@@ -260,7 +262,23 @@ function skaliert(b, c, fn) {
   return { ...r, h: r.h * sk, svg: `<g transform="scale(${sk})">${r.svg}</g>`, br: (r.br || []).map(y => y * sk), zonen: (r.zonen || []).map(sc), ...(r.sternX != null ? { sternX: r.sternX * sk } : {}), zieh: r.zieh ? { ...r.zieh, schritt: r.zieh.schritt * sk } : r.zieh };
 }
 function rendere(b, c, nr) { return AB.mitBs(c.fam, () => rendereInnen(b, c, nr)); }
+/* Zahlenfelder eines Bausteins: Unlesbares auf den Standard, weit Übergroßes auf die Grenze des Felds (Blätter aus Links und Dateien) */
+const zahlenStd = new Map();   // Bausteinart → Zahlen in ihren Voreinstellungen
+function zahlenNorm(b, def) {
+  if (!def) return;
+  if (!zahlenStd.has(b.typ)) { let n = {}; try { n = def.neu?.() || {}; } catch { } zahlenStd.set(b.typ, Object.entries(n).filter(([, v]) => typeof v === "number")); }
+  for (const [k, std] of zahlenStd.get(b.typ)) if (typeof b[k] === "string" && b[k] !== "" && !/^\s*-?[\d.,]+\s*$|^[a-zäöüß_-]{1,20}$/i.test(b[k])) b[k] = std;
+  let fs = def.f; if (typeof fs === "function") { try { fs = fs(b); } catch { return; } }
+  for (const f of Array.isArray(fs) ? fs : []) {
+    if (f?.t !== "zahl" || !f.k || b[f.k] == null || b[f.k] === "") continue;
+    const v = b[f.k], n = typeof v === "string" ? +v.replace(",", ".") : +v;
+    if (typeof v === "object" || !Number.isFinite(n)) { if (f.std != null || f.min != null) b[f.k] = f.std ?? f.min; else delete b[f.k]; }
+    else if (f.max != null && n > Math.max(f.max * 4, f.max + 100)) b[f.k] = f.max;
+    else if (f.min != null && n < Math.min(f.min * 4, f.min - 100)) b[f.k] = f.min;
+  }
+}
 function rendereInnen(b, c, nr) {
+  zahlenNorm(b, B[b.typ]);
   if (b.bsp && B[b.typ]?.beispiel) c = { ...c, beispiel: true };
   const lhB = AB.lesehilfeVon ? AB.lesehilfeVon(c.doc, b) : null, lhA = AB.lesehilfeVon ? AB.lesehilfeVon(c.doc, b, true) : null;
   const key = JSON.stringify(b) + "|" + c.w + (c.doc?.s?.papier || "") + (c.doc?.s?.mitskal ? "s" : "") + (c.hoehe ? "h" + c.hoehe : "") + "|" + c.fam + c.size + c.lin + (c.linK || "") + c.loes + (c.editor ? "e" : "") + "|" + nr + (c.nrStil || "") + "|" + JSON.stringify(lhB) + JSON.stringify(lhA) + (c.doc?.s?.sprache ? "|" + c.doc.s.sprache + (c.doc.s.spracheArt || "") + (c.doc.s.spracheNur ? "n" : "") : "")
@@ -670,7 +688,7 @@ function seiteSvg(L0, p, doc, o = {}) {
   for (const f of doc.frei || []) if ((f.seite || 0) === (p.orig ?? p.nr) && f.sym) svg += `<g data-frei-sym="${f.id}" transform="translate(${r2(f.x)} ${r2(f.y)}) scale(1)">${AB.symbol(f.sym, 0, 0, f.w)}</g>`;
   for (const f of doc.frei || []) if ((f.seite || 0) === (p.orig ?? p.nr) && f.src) svg += S.bild(f.src, f.x, f.y, f.w, f.w * (f.ratio || .75)) + (f.rahmen ? S.rect(f.x, f.y, f.w, f.w * (f.ratio || .75), { d: .35 }) : "");
   if (doc.s.seitenzahl && L.seiten.length > 1 && !bg) { const sp = doc.s.szPos || "m", x0 = L.m + (p.dx || 0); svg += txt(sp === "l" ? x0 : sp === "r" ? x0 + L.cw : x0 + L.cw / 2, L.H - L.m - (p.heftSeite === "unten" ? L.heft : 0) + 3, `${p.nr + 1}`, { fam: FAM[doc.s.schrift] || "GS", size: 8, farbe: FARBE.grau, anchor: sp === "l" ? "links" : sp === "r" ? "rechts" : "mitte" }); }
-  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${L.W} ${L.H}" width="${L.W}mm" height="${L.H}mm" fill="#16202b" stroke="none" stroke-width="0" style="font-kerning:none">${defs ? `<defs>${defs}</defs>` : ""}<rect width="${L.W}" height="${L.H}" fill="${AB.farbeNorm?.(doc.s.bg) || "#fff"}"/>${svg}</svg>`;
+  return sauber(`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${L.W} ${L.H}" width="${L.W}mm" height="${L.H}mm" fill="#16202b" stroke="none" stroke-width="0" style="font-kerning:none">${defs ? `<defs>${defs}</defs>` : ""}<rect width="${L.W}" height="${L.H}" fill="${AB.farbeNorm?.(doc.s.bg) || "#fff"}"/>${svg}</svg>`);
 }
 
 /* ---------- Ausschneidebögen: Karten liegen auf dem Papierraster ----------

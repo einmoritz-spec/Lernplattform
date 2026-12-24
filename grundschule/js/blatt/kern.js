@@ -1196,7 +1196,7 @@ function teilBeschriften(r) {
   const lw = r.teilLw; if (!lw || !r.svg || typeof document === "undefined") return r;
   const art = TX?.b?.teileArt || r.teilStd || "teil";
   if (!teilSvg) { teilSvg = document.createElementNS("http://www.w3.org/2000/svg", "svg"); teilSvg.setAttribute("width", "10"); teilSvg.setAttribute("height", "10"); teilSvg.style.cssText = "position:absolute;left:-9999px;top:0;overflow:visible"; document.body.appendChild(teilSvg); }
-  teilSvg.innerHTML = r.svg;
+  teilSvg.innerHTML = window.LPPruefen ? LPPruefen.svg(r.svg) : r.svg;
   const o = teilSvg.getBoundingClientRect(), box = el => { const q = el.getBoundingClientRect(); return { x: q.left - o.left, y: q.top - o.top, w: q.width, h: q.height }; };
   // Teile: eigene Teil-Flächen (data-teil, z. B. Päckchen-Aufgaben) oder die Element-Flächen (data-item)
   const sel = teilSvg.querySelector("rect[data-teil]") ? "rect[data-teil]" : "rect[data-item]", flaechen = new Map();

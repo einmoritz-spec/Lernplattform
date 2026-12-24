@@ -20,6 +20,8 @@ Mathe, Englisch und Grundschule unter einer Adresse. Oben links wechselt der kle
 
 - `gemeinsam/zusammen.js` (Grundschule, vor `sync.js`): mischt zwei Stände Eintrag für Eintrag (Sync und zwei offene Fenster). Neue Werkzeuge mit eigenem localStorage-Schlüssel speichern über `Zusammen.ablage(key, () => daten)` und `.sichern()`, nie mit blindem `setItem` beim Schließen. Schlägt Speichern fehl, zeigt die Speicherwache einen Hinweis und versucht es weiter.
 - `gemeinsam/papierkorb.js`: Gelöschtes bleibt 30 Tage. Neue löschbare Dinge: `Papierkorb.hinein(art, name, { e })` vor dem Löschen und die Art in `ART` eintragen.
+- `gemeinsam/pruefen.js` (Grundschule, vor `zusammen.js`): prüft alles, was von außen kommt (Teilen-Links, Dateien, Sicherungen, Geräteabgleich). Neue Eingänge gehen durch `LPPruefen.wert(schlüssel, daten)` oder `LPPruefen.blatt(blatt)`, neue Speicherschlüssel in `SCHEMA`, neue Freitextfelder in `TEXT`. Bei der Anzeige trotzdem immer maskieren.
+- `grundschule/index.html` führt nur Skripte aus Dateien aus: keine `<script>`-Blöcke und keine `onclick`/`onerror`-Attribute im HTML. Prüfen: `node grundschule/tools/test/eingang_test.js` (Server im Repo-Ordner, Port 8765).
 - Prüfen: `node grundschule/tools/test/zusammen_test.js` und `python3 grundschule/tools/test/datenverlust.py` (zwei simulierte Geräte).
 
 ## Sichern & Laden

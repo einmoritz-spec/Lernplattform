@@ -112,7 +112,7 @@
     if (!W[id]) id = REIHE[0];
     /* geteilte Einrichtung im Link (…?k=…): als neue Klasse übernehmen, dann den Link aufräumen */
     const paket = location.hash.match(/[?&]k=([^&]+)/);
-    if (paket) { history.replaceState(history.state, "", location.pathname + location.search + "#/klasse/" + id); uebernehmen(paket[1]); }
+    if (paket) { history.replaceState(history.state, "", location.pathname + location.search + "#/klasse/" + id); uebernehmen(paket[1], true); }
     const neuDa = !aktivW;
     if (aktivW && aktivW !== id) W[aktivW].weg?.();
     $(".kw-pop")?.remove();
@@ -332,8 +332,9 @@
     if (blaetter.length && window.ABSpeicher) {
       await ABSpeicher.init();
       for (const roh of blaetter) {
-        if (!roh || !/^[\w-]+$/.test(roh.id) || !Array.isArray(roh.bs) || !roh.s || typeof roh.s !== "object") continue;
-        const d = { ...roh, frei: Array.isArray(roh.frei) ? roh.frei : [] }, da = ABSpeicher.holen(d.id);
+        if (!roh || !/^[\w-]+$/.test(roh.id)) continue;
+        let d; try { d = LPPruefen.blatt(roh); } catch { continue; }
+        const da = ABSpeicher.holen(d.id);
         if (da) { if (gleichesBlatt(da, d)) continue; d.id = uid(); neu.set(roh.id, d.id); }
         await ABSpeicher.zurueck(d);
       }
@@ -354,13 +355,18 @@
     return plaene.length ? { aktiv: String(s.aktiv || plaene[0].id), plaene } : null;
   }
   /* übernommen wird immer als neue Klasse – vorhandene werden nie überschrieben */
-  async function uebernehmen(text) {
+  async function uebernehmen(text, ausLink) {
     if (text[0] === "v") { if (kannKrypto()) passwortFragen(text); else hinweis("Hier nicht möglich", TEILEN); return; }
-    try { await einbauen(await entpacken(text)); } catch { hinweis("Link unvollständig", TEILEN); }
+    try {
+      const p = await entpacken(text);
+      if (ausLink && !await ABFrage.frage({ titel: "Geteilte Tafel übernehmen?", text: `„${String(p?.name || "Geteilte Klasse").slice(0, 40)}“ kommt als neue Klasse dazu. Deine Klassen bleiben unverändert.`, ja: "Übernehmen" })) return;
+      await einbauen(p);
+    } catch { hinweis("Link unvollständig", TEILEN); }
   }
   async function einbauen(p) {
     try {
       if (!p || typeof p !== "object") throw 0;
+      { const { blaetter, bilder, ...rest } = p; p = { ...LPPruefen.wert(LS, rest), blaetter, bilder }; }
       await beigabenHolen(p).catch(e => console.error(e));
       const k = neueKlasse(String(p.name || "Geteilte Klasse").slice(0, 40));
       if (D.klassen.some(x => x.name === k.name)) k.name += " (geteilt)";
@@ -507,7 +513,7 @@
   }
   function klassenWahl(knopf) {
     const k = klasse();
-    return pop(knopf, `<div class="kw-kw-liste">${D.klassen.map((x, i) => `<button class="kw-kw-eintrag ${x === k ? "an" : ""}" data-k="${x.id}">
+    return pop(knopf, `<div class="kw-kw-liste">${D.klassen.map((x, i) => `<button class="kw-kw-eintrag ${x === k ? "an" : ""}" data-k="${esc(x.id)}">
         <span class="nr">${i < 9 ? i + 1 : ""}</span><b>${esc(x.name)}</b><small>${x.kinder.length} ${x.kinder.length === 1 ? "Kind" : "Kinder"}</small>${x === k ? ic("M5 12l5 5 9-10", ' class="ok"') : ""}</button>`).join("")}</div>
       <div class="kw-pop-neu"><input id="kwKwName" placeholder="Neue Klasse, z. B. 3a" autocomplete="off"><button class="kw-knopf haupt" data-neu>${ic("M12 5v14M5 12h14")}</button></div>
       ${k?.kinder.length ? `<button class="kw-kw-verwalten" data-da>${ic(KIDS)}Wer fehlt heute?<small>${weg(k).size ? weg(k).size + " fehlen" : "alle da"}</small></button>` : ""}
@@ -544,7 +550,7 @@
     const k = klasse(); if (!k?.kinder.length) return;
     const male = o => {
       const w = weg(k);
-      $(".kw-an-namen", o).innerHTML = k.kinder.map(c => `<button data-id="${c.id}" class="${w.has(c.id) ? "fehlt" : ""}">${esc(c.name)}</button>`).join("");
+      $(".kw-an-namen", o).innerHTML = k.kinder.map(c => `<button data-id="${esc(c.id)}" class="${w.has(c.id) ? "fehlt" : ""}">${esc(c.name)}</button>`).join("");
       $(".kw-an-zahl", o).textContent = w.size ? `${k.kinder.length - w.size} von ${k.kinder.length} da` : `alle ${k.kinder.length} da`;
     };
     const o = ov(`<div class="kw-ov-kopf"><b>Wer fehlt heute?</b><span class="kw-an-zahl"></span>

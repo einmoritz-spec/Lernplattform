@@ -75,7 +75,7 @@
     }
     const z = pt[pt.length - 1]; return d + `L${(z[0] * w).toFixed(1)} ${(z[1] * h).toFixed(1)}`;
   };
-  const strichEl = (s, w, h) => `<path d="${pfad(s.p, w, h)}" fill="none" stroke="${s.farbe}" stroke-width="${(s.b * h).toFixed(2)}" stroke-linecap="round" stroke-linejoin="round" ${s.werkzeug === "marker" ? 'stroke-opacity=".38"' : ""}/>`;
+  const strichEl = (s, w, h) => `<path d="${pfad(s.p, w, h)}" fill="none" stroke="${KL.esc(s.farbe)}" stroke-width="${(s.b * h).toFixed(2)}" stroke-linecap="round" stroke-linejoin="round" ${s.werkzeug === "marker" ? 'stroke-opacity=".38"' : ""}/>`;
   function neu(e) {
     const r = e.getBoundingClientRect(), w = Math.max(1, r.width), h = Math.max(1, r.height);
     e.setAttribute("viewBox", `0 0 ${w} ${h}`);

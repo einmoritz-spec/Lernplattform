@@ -55,7 +55,7 @@
   const STATUS = [["Leise", "So ist es gut."], ["Etwas leiser", "Es wird zu laut."], ["Zu laut!", "Bitte leise sein."]];
   function ampel() {
     if (!el) return;
-    const s = mic ? stufe : E().hand;
+    const s = mic ? stufe : [0, 1, 2].includes(+E().hand) ? +E().hand : 0;
     $$(".kw-l-lampe", el).forEach(l => l.classList.toggle("an", +l.dataset.s === s));
     const w = $(".kw-laut", el); w?.setAttribute("data-stufe", FARBE[s]);
     const st = $(".kw-l-status", el); if (st) st.innerHTML = `<b>${STATUS[s][0]}</b><span>${STATUS[s][1]}</span>`;

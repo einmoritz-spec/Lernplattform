@@ -48,7 +48,7 @@
         <div class="kw-z-karten n${n} ${ergebnis.length ? "" : "wartet"}">${Array.from({ length: n }, (_, i) => `<div class="kw-z-karte ${ergebnis[i] ? "voll" : ""}"><span class="kw-z-name ${ergebnis[i] ? "neu" : "leer"}">${ergebnis[i] ? esc(ergebnis[i].name) : "?"}</span></div>`).join("")}</div>
         ${neueRunde ? `<div class="kw-z-runde">Alle waren dran – neue Runde</div>` : ""}
         ${e.wiederholen || !e.liste ? "" : `<div class="kw-z-liste"><div class="kw-z-stand">${dran} von ${da.length} waren dran<button class="kw-z-da" data-tip="Wer fehlt heute? (a)">${k.kinder.length - da.length ? `${k.kinder.length - da.length} fehlen` : "alle da"}</button></div>
-          <div class="kw-z-namen">${da.map(c => `<button data-id="${c.id}" class="${schon.has(c.id) ? "dran" : ""} ${ergebnis.some(x => x.id === c.id) ? "jetzt" : ""}" data-tip="${schon.has(c.id) ? "Wieder in den Topf" : "Als dran markieren"}">${esc(c.name)}</button>`).join("")}</div></div>`}
+          <div class="kw-z-namen">${da.map(c => `<button data-id="${esc(c.id)}" class="${schon.has(c.id) ? "dran" : ""} ${ergebnis.some(x => x.id === c.id) ? "jetzt" : ""}" data-tip="${schon.has(c.id) ? "Wieder in den Topf" : "Als dran markieren"}">${esc(c.name)}</button>`).join("")}</div></div>`}
       </div>
       <div class="kw-dock">
         <div class="kw-seg" id="kwZAnz">${[1, 2, 3].map(a => `<button data-a="${a}" class="${e.anzahl === a ? "an" : ""}">${a} ${a === 1 ? "Name" : "Namen"}</button>`).join("")}</div>

@@ -96,12 +96,12 @@
         return [n && `${n} ${n === 1 ? "Bild" : "Bilder"}`, s && `${s} ${s === 1 ? "Spiel" : "Spiele"}`, b && `${b} ${b === 1 ? "Blatt" : "Blätter"}`].filter(Boolean).join(" · "); };
       const vorschau = t => { const b = bilderVon(t).slice(0, 3);
         return b.length ? b.map(x => `<img alt="" loading="lazy" src="${esc(klein(x.src))}">`).join("") : `<span class="kw-th-ohnebild">${ic(spieleVon(t.fach + "/" + t.id).length ? "M5 5h14v14H5zM9 9h.01M15 9h.01M12 12h.01M9 15h.01M15 15h.01" : IC.blatt)}</span>`; };
-      box.innerHTML = (mit.length ? `<div class="kw-th-raster">${mit.map(t => `<button class="kw-th-karte" data-k="${t.fach}/${esc(t.id)}" style="--f:var(--${t.fach})">
+      box.innerHTML = (mit.length ? `<div class="kw-th-raster">${mit.map(t => `<button class="kw-th-karte" data-k="${esc(t.fach)}/${esc(t.id)}" style="--f:var(--${esc(t.fach)})">
           <span class="kw-th-vorschau">${vorschau(t)}</span><b>${esc(kurzTitel(t.titel))}</b><small><i></i>${meta(t)}</small></button>`).join("")}</div>`
           : `<div class="kw-th-nix">${q ? "Kein Thema mit Bildern oder Blättern gefunden." : "Hier gibt es noch nichts für die Tafel."}</div>`)
         + (ohne.length ? `<details class="kw-th-weitere"${q ? " open" : ""}><summary>Weitere Themen<small>${ohne.length}</small>${ic(IC.ab)}</summary>
           <p>Noch ohne Bilder aus Quellen – hier lassen sich eigene Arbeitsblätter zuordnen.</p>
-          <div>${ohne.sort((a, b) => a.titel.localeCompare(b.titel, "de")).map(t => `<button data-k="${t.fach}/${esc(t.id)}" style="--f:var(--${t.fach})"><i></i>${esc(kurzTitel(t.titel))}</button>`).join("")}</div></details>` : "");
+          <div>${ohne.sort((a, b) => a.titel.localeCompare(b.titel, "de")).map(t => `<button data-k="${esc(t.fach)}/${esc(t.id)}" style="--f:var(--${esc(t.fach)})"><i></i>${esc(kurzTitel(t.titel))}</button>`).join("")}</div></details>` : "");
       box.onclick = ev => {
         const k = ev.target.closest("[data-k]")?.dataset.k; if (!k) return;
         const [fach, id] = k.split("/"); Object.assign(E(), { fach, id, reiter: "", i: -1, blatt: "", spiel: "" }); speichern(); zeichne();
@@ -113,7 +113,7 @@
       const e = E(), key = t.fach + "/" + t.id, bi = bilderVon(t), sp = spieleVon(key), bl = blaetterVon(key);
       const reiter = [["bilder", "Bilder", bi.length], ["spiele", "Spiele", sp.length], ["blaetter", "Arbeitsblätter", bl.length]].filter(([r, , n]) => n || r === "blaetter");
       if (!reiter.some(([r, , n]) => r === e.reiter && (n || r === "blaetter"))) e.reiter = (reiter.find(([, , n]) => n) || ["blaetter"])[0];
-      el.innerHTML = `<div class="kw-th kw-th-thema" style="--f:var(--${t.fach})">
+      el.innerHTML = `<div class="kw-th kw-th-thema" style="--f:var(--${esc(t.fach)})">
         <div class="kw-th-kopf">
           <button class="kw-th-zur" data-t="ueber" data-tip="Alle Themen (Esc)">${ic(IC.zurueck)}</button>
           <div class="kw-th-titel"><small>${FACH[t.fach]}</small><h2>${esc(kurzTitel(t.titel))}</h2></div>

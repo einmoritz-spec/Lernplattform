@@ -238,7 +238,7 @@
       const vorbei = st.zustand === "nach" || (st.zustand === "hand" ? x.i < st.i : (x.bis != null ? t >= x.bis : x.i < st.i));
       const jetzt = x.i === st.i, fort = jetzt && st.zustand === "jetzt" && x.bis > x.von ? Math.min(100, (t - x.von) / (x.bis - x.von) * 100) : 0;
       const nrB = x.art === "stunde" ? `<i class="kw-tp-nr">${x.nr}${x.nrBis !== x.nr ? "–" + x.nrBis : ""}</i>` : "";
-      return `<button class="kw-tp-kachel ${x.art} ${vorbei && !jetzt ? "vorbei" : ""} ${jetzt ? "jetzt" : ""}" data-i="${x.i}" style="--f:${farbe(x.k)};flex-grow:${grow};--fort:${fort.toFixed(1)}%" data-tip="${esc(x.nrText ? x.nrText + ": " : "")}${esc(x.name)}${zeitText(x) ? " · " + zeitText(x) : ""}">
+      return `<button class="kw-tp-kachel ${esc(x.art)} ${vorbei && !jetzt ? "vorbei" : ""} ${jetzt ? "jetzt" : ""}" data-i="${x.i}" style="--f:${farbe(x.k)};flex-grow:${grow};--fort:${fort.toFixed(1)}%" data-tip="${esc(x.nrText ? x.nrText + ": " : "")}${esc(x.name)}${zeitText(x) ? " · " + zeitText(x) : ""}">
         ${nrB}<span class="kw-tp-sym">${svgS(x.k.s)}</span><b>${esc(x.name)}</b>${vorbei && !jetzt ? `<i class="kw-tp-haken">${ic("M5 12l5 5 9-10")}</i>` : ""}</button>`;
     }).join("");
   }
@@ -248,7 +248,7 @@
     const thema = rolle === "jetzt" ? themaVon(x) : "";
     const noch = laufend ? Math.max(1, Math.ceil(x.bis - t)) : 0, fort = laufend ? Math.min(100, (t - x.von) / (x.bis - x.von) * 100) : 0;
     const unter = rolle === "danach" ? (x.von != null ? `ab ${hhmm(x.von)} Uhr` : "") : zeitText(x) ? zeitText(x) + " Uhr" : "";
-    return `<div class="kw-tp-fokus-karte ${rolle} ${x.art}" style="--f:${farbe(x.k)}">
+    return `<div class="kw-tp-fokus-karte ${rolle} ${esc(x.art)}" style="--f:${farbe(x.k)}">
       <span class="kw-tp-rolle">${rolle === "jetzt" ? "Jetzt" : "Danach"}</span>
       <div class="kw-tp-gross">${svgS(x.k.s)}</div>
       <div class="kw-tp-text">${x.nrText ? `<span class="kw-tp-art">${x.art === "stunde" ? `<i>${x.nr}${x.nrBis !== x.nr ? "–" + x.nrBis : ""}</i>` : ""}${esc(x.nrText)}</span>` : ""}
@@ -378,7 +378,7 @@
             <div class="kw-tp-zeit"><span class="kw-tp-auto">${esc(x.nrText)}${x.von != null ? " · " + zeitText(x) : ""}</span>${x.k.doppel || (naechste(x) && !x.k.leer && naechste(x).k.s === x.k.s && naechste(x).name === x.name) ? doppelFeld(x) : ""}</div>
             <div class="kw-tp-bed"></div>
           </div>` : `
-          <div class="kw-tp-zeile ${x.art}" data-i="${x.i}" style="--f:${farbe(x.k)}">
+          <div class="kw-tp-zeile ${esc(x.art)}" data-i="${x.i}" style="--f:${farbe(x.k)}">
             <button class="kw-tp-symwahl" data-sym="${x.i}" data-tip="Bild ändern">${svgS(x.k.s)}</button>
             <input class="kw-tp-name" data-name="${x.i}" value="${esc(x.k.text || "")}" placeholder="${esc(S[x.k.s]?.[0] || "")}" aria-label="Name">
             <div class="kw-seg klein" data-art="${x.i}">${[["stunde", "Stunde"], ["pause", "Pause"], ["sonst", "Sonstiges"]].map(([a, t]) => `<button data-a="${a}" class="${x.art === a ? "an" : ""}" ${fest && a === "stunde" ? "disabled" : ""}>${t}</button>`).join("")}</div>

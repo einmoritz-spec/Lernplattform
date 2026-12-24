@@ -21,8 +21,8 @@
     const kats = daten.kategorien.map(k => [k, daten.eintraege.filter(e => e.kategorie === k.id && mitTafel(e))]).filter(x => x[1].length);
     el.innerHTML = `<div class="kla-wahl"><h2>Aktivierung wählen</h2>
       <input class="kla-such" placeholder="Suchen …" autocomplete="off" spellcheck="false">
-      <div class="kla-liste">${kats.map(([k, l]) => `<details style="--kl:${k.farbe}"${zuletztOffen === k.id ? " open" : ""} data-kat="${k.id}"><summary>${esc(k.name)}<small>${l.length}</small></summary>
-        <div>${l.map(e => `<button data-e="${e.id}" data-s="${esc(norm(e.titel + " " + e.unter))}" class="w-${e.wirkung}"><i class="kl-punkt w-${e.wirkung}"></i><b>${esc(e.titel)}</b><small>${esc(e.dauer)} Min.</small></button>`).join("")}</div></details>`).join("")}</div></div>`;
+      <div class="kla-liste">${kats.map(([k, l]) => `<details style="--kl:${esc(k.farbe)}"${zuletztOffen === k.id ? " open" : ""} data-kat="${esc(k.id)}"><summary>${esc(k.name)}<small>${l.length}</small></summary>
+        <div>${l.map(e => `<button data-e="${esc(e.id)}" data-s="${esc(norm(e.titel + " " + e.unter))}" class="w-${e.wirkung}"><i class="kl-punkt w-${e.wirkung}"></i><b>${esc(e.titel)}</b><small>${esc(e.dauer)} Min.</small></button>`).join("")}</div></details>`).join("")}</div></div>`;
     const such = $(".kla-such", el);
     such.oninput = () => { const q = norm(such.value.trim());
       $$("details", el).forEach(d => { let n = 0; $$("button", d).forEach(b => { const ja = !q || b.dataset.s.includes(q); b.hidden = !ja; n += ja; }); d.hidden = !n; if (q) d.open = n > 0; }); };
