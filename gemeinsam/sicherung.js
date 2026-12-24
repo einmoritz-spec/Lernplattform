@@ -19,7 +19,8 @@
   const BEOB = 'gsp.beob.'; // Beobachtungen zu Kindern (Grundschule): in der Datei nur verschlüsselt, in Links gar nicht
   // Fallback, falls der Browser indexedDB.databases() nicht kennt
   const BEKANNTE_DBS = ['gsp-arbeitsblatt', 'grundschulportal', 'gsp-tafelbilder', 'gsp-papierkorb'];
-  const NUR_GERAET = ['lernplattform-sync', 'gsp-vorschau']; // gemeinsamer Stand des Syncs, Vorschaubilder: nie sichern
+  const MELDEN = 'lernplattform:melden'; // Verbindung zum Lehrer (gemeinsam/fortschritt.js, schueler/): gehört dem Gerät, nie in Sicherungen
+  const NUR_GERAET = ['lernplattform-sync', 'lernplattform-fortschritt', 'gsp-vorschau']; // gemeinsamer Stand des Syncs, Meldungen, Vorschaubilder: nie sichern
   // Was zu welchem Fach gehört (localStorage-Präfixe, IndexedDB-Datenbanken). „lernplattform:…“ gehört dem Gerät.
   const FAECHER = {
     mathe: { name: 'Mathe', ls: ['mathe:', 'ableiten:'], dbs: [], inhalt: 'Fortschritt, Verlauf und Einstellungen' },
@@ -153,8 +154,8 @@
     window.Zusammen?.alleSichern?.(); await window.ABSpeicher?.fluss?.();
     const offen = window.Speicherwache?.offen?.() || [];
     const ls = {};
-    for (let i = 0; i < localStorage.length; i++) { const k = localStorage.key(i); if (k != null && k !== SPERRE && k !== 'gcal.token' && k !== HEFTE && !k.startsWith(SYNC) && !k.startsWith(MERKER) && !(link && k.startsWith(BEOB)) && (!fach || gehoert(fach, k))) ls[k] = localStorage.getItem(k); }
-    for (const [k, v] of Object.entries(window.Zusammen?.ungespeichert?.() || {})) if (k !== SPERRE && k !== HEFTE && !k.startsWith(SYNC) && !k.startsWith(MERKER) && !(link && k.startsWith(BEOB)) && (!fach || gehoert(fach, k))) ls[k] = v;
+    for (let i = 0; i < localStorage.length; i++) { const k = localStorage.key(i); if (k != null && k !== SPERRE && k !== 'gcal.token' && k !== HEFTE && !k.startsWith(SYNC) && !k.startsWith(MELDEN) && !k.startsWith(MERKER) && !(link && k.startsWith(BEOB)) && (!fach || gehoert(fach, k))) ls[k] = localStorage.getItem(k); }
+    for (const [k, v] of Object.entries(window.Zusammen?.ungespeichert?.() || {})) if (k !== SPERRE && k !== HEFTE && !k.startsWith(SYNC) && !k.startsWith(MELDEN) && !k.startsWith(MERKER) && !(link && k.startsWith(BEOB)) && (!fach || gehoert(fach, k))) ls[k] = v;
     const dbs = [];
     for (const name of (await dbNamen()).filter((n) => (!fach || inFach(fach, n)) && (mitPapierkorb || n !== 'gsp-papierkorb'))) {
       const d = await dbLesen(name).catch(() => null);
@@ -268,12 +269,12 @@
     // Beobachtungen: bleiben, wenn die Sicherung keine enthält oder dieselben (gleiche Schlüsselkennung) – Einträge hier sind dann nie älter
     const kid = (t) => { try { return JSON.parse(t).kid; } catch { return null; } }, hierK = localStorage.getItem(BEOB + 'k'), dortK = d.localStorage[BEOB + 'k'];
     const beobBleibt = !!hierK && (!dortK || kid(hierK) === kid(dortK));
-    const geraet = {}; for (let i = 0; i < localStorage.length; i++) { const k = localStorage.key(i); if (k === HEFTE || k?.startsWith(SYNC) || k?.startsWith(MERKER) || (k?.startsWith(BEOB) && beobBleibt)) geraet[k] = localStorage.getItem(k); }
+    const geraet = {}; for (let i = 0; i < localStorage.length; i++) { const k = localStorage.key(i); if (k === HEFTE || k?.startsWith(SYNC) || k?.startsWith(MELDEN) || k?.startsWith(MERKER) || (k?.startsWith(BEOB) && beobBleibt)) geraet[k] = localStorage.getItem(k); }
     const lsSetzen = () => {
       if (fach) {
         for (let i = localStorage.length - 1; i >= 0; i--) { const k = localStorage.key(i); if (k != null && gehoert(fach, k)) localStorage.removeItem(k); }
       } else localStorage.clear();
-      for (const [k, v] of Object.entries(d.localStorage)) { if (k === SPERRE || k === HEFTE || k.startsWith(SYNC) || k.startsWith(MERKER) || (fach && !gehoert(fach, k))) continue; try { localStorage.setItem(k, v); } catch { /* voll */ } }
+      for (const [k, v] of Object.entries(d.localStorage)) { if (k === SPERRE || k === HEFTE || k.startsWith(SYNC) || k.startsWith(MELDEN) || k.startsWith(MERKER) || (fach && !gehoert(fach, k))) continue; try { localStorage.setItem(k, v); } catch { /* voll */ } }
       if (nur) localStorage.setItem(SPERRE, nur);
       if (fest && fest !== '[]') localStorage.setItem(ZETTEL_FEST, fest);
       for (const [k, v] of Object.entries(geraet)) localStorage.setItem(k, v);
