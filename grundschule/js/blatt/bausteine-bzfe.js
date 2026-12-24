@@ -45,8 +45,9 @@ baustein("saisonkalender", {
     let l = (d.items || []).filter(w => p.includes(w));
     const sig = JSON.stringify([d.art, +d.n]);
     if (!l.length || d._sig && JSON.parse(d._sig)[0] !== d.art || sig === d._sig && JSON.stringify(l) === JSON.stringify(d._items)) l = mischen(p).slice(0, n);
-    else if (l.length > n) l = l.slice(0, n); else if (l.length < n && d._sig !== sig) l = [...l, ...mischen(p.filter(w => !l.includes(w))).slice(0, n - l.length)];
-    d.items = p.filter(w => l.includes(w)); d.n = d.items.length; d._items = [...d.items]; d._sig = sig;
+    else if (l.length > n) l = l.slice(0, sig === d._sig ? 12 : n);   // von Hand dazugewählt: Anzahl wächst mit
+    else if (l.length < n && d._sig !== sig) l = [...l, ...mischen(p.filter(w => !l.includes(w))).slice(0, n - l.length)];
+    d.items = p.filter(w => l.includes(w)); d.n = d.items.length; d._items = [...d.items]; d._sig = JSON.stringify([d.art, d.n]);
     if (!d.anw || Object.values(KAL_ANW).includes(d.anw)) d.anw = KAL_ANW[d.stufe] || KAL_ANW.viel;
   },
   render(d, c) {

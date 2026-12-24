@@ -13,12 +13,12 @@
 @font-face{font-family:Andika;font-style:italic;font-weight:400;src:url(../fonts/andika-400-italic.ttf) format("truetype")}
 @font-face{font-family:Andika;font-style:italic;font-weight:700;src:url(../fonts/andika-700-italic.ttf) format("truetype")}
 
-.ab-editor{display:grid;grid-template-columns:350px 1fr 300px;flex:1;min-height:0}
-.ab-editor.bib-zu{grid-template-columns:60px 1fr 300px}
+.ab-editor{display:grid;grid-template-columns:350px 1fr var(--eig,340px);flex:1;min-height:0}
+.ab-editor.bib-zu{grid-template-columns:60px 1fr var(--eig,340px)}
 .ab-editor.eig-zu{grid-template-columns:350px 1fr 28px}
 .ab-editor.bib-zu.eig-zu{grid-template-columns:60px 1fr 28px}
 /* Blatt bleibt beim Auswählen an derselben Stelle: ohne rechte Leiste wird deren Platz freigehalten */
-.ab-editor.eig-weg:not(.schmal) .ab-mitte{padding-right:328px}
+.ab-editor.eig-weg:not(.schmal) .ab-mitte{padding-right:calc(var(--eig,340px) + 28px)}
 body.ab-geteilt .ab-editor.eig-weg .ab-mitte{padding-right:0}
 .ab-editor.eig-weg{grid-template-columns:350px 1fr 0px}
 .ab-editor.eig-weg.bib-zu{grid-template-columns:60px 1fr 0px}
@@ -947,20 +947,11 @@ body.ab-zieht-hoehe .ab-lgriff::before{display:none}
 .ab-abschn:last-child{border-bottom:0}
 .ab-abschn h4{display:flex;align-items:center;gap:6px;margin:0 0 9px;font-size:11px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--hell)}
 .ab-abschn .ab-f{margin-bottom:10px}
-.ab-klapp-kopf{display:flex;align-items:center;gap:6px;width:100%;padding:0;font:inherit;letter-spacing:inherit;text-transform:inherit;color:inherit;background:none;border:0;cursor:pointer}
-.ab-klapp-kopf svg{width:13px;height:13px;transform:rotate(-90deg);transition:transform .15s}
-.ab-klapp-kopf.offen svg{transform:none}
-.ab-klapp-kopf:hover{color:var(--tinte)}
-.ab-klapp-kopf:focus{outline:0}
 .ab-abschn.zu h4{margin-bottom:4px}
 .ab-punkt{display:inline-block;width:7px;height:7px;border-radius:50%;background:#e08a16;flex:none}
 .ab-hinweise{padding-top:12px}
 .ab-hinweise p{display:flex;gap:8px;margin:0 0 6px;padding:8px 10px;border-radius:9px;background:#fff6e6;color:#85570b;font-size:12.5px;font-weight:600;line-height:1.35}
 .ab-hinweise svg{width:16px;height:16px;flex:none;margin-top:1px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round}
-.ab-mehr-knopf{display:flex;align-items:center;gap:5px;padding:4px 0 10px;font-size:13px;font-weight:800;color:var(--akzent)}
-.ab-mehr-knopf svg{width:14px;height:14px;transform:rotate(-90deg);transition:transform .15s}
-.ab-mehr-knopf.offen svg{transform:none}
-.ab-mehr-knopf small{font-size:11.5px;color:var(--hell);margin-left:2px}
 .ab-abw{border:1px solid #f6d9ad;background:#fffaf1;border-radius:10px;padding:4px 4px 4px 10px;margin-bottom:12px}
 .ab-abw-z{display:flex;align-items:center;gap:2px;min-height:32px}
 .ab-abw-z span{flex:1;font-size:13px;font-weight:700;color:var(--tinte)}
@@ -2610,8 +2601,6 @@ body.ab-dunkel .ab-pop.ab-farbpop .ab-fp-oben,body.ab-dunkel .ab-pop.ab-farbpop 
   .ab-editor.tn .ab-eig .ab-schieber{min-height:42px}
   .ab-editor.tn .ab-eig .ab-slw input[type=number]{height:40px}
   .ab-editor.tn .ab-eig .ab-range{height:40px}
-  .ab-editor.tn .ab-eig .ab-klapp-kopf{min-height:42px}
-  .ab-editor.tn .ab-eig .ab-mehr-knopf{min-height:42px;padding:0}
   .ab-editor.tn .ab-eig .ab-zahl button{width:40px;height:40px}
   .ab-editor.tn .ab-eig .ab-abschn.zu h4{margin-bottom:0}
   .ab-editor.tn .ab-eig-inhalt{overscroll-behavior:contain;-webkit-overflow-scrolling:touch}
@@ -2677,3 +2666,152 @@ body.ab-dunkel .ab-pop.ab-farbpop .ab-fp-oben,body.ab-dunkel .ab-pop.ab-farbpop 
   .ab-bro-chips{gap:7px}
   .ab-bro-chips button{min-height:40px;padding:0 14px;font-size:13px}
 }
+
+/* ---------- Bearbeiten-Menü: vier feste Gruppen (js/blatt/menue.js, menueHtml in editor.js) ---------- */
+.ab-editor{--eig:340px}
+@media (max-width:1250px){.ab-editor{--eig:316px}}
+.ab-eig .am-kopf{gap:0;padding:9px 8px 9px 16px;min-height:56px}
+.am-kopf .ab-eig-titel h3{font-size:16px;white-space:normal;line-height:1.2;overflow-wrap:anywhere}
+.am-kopf .ab-ik{width:38px;height:38px;border-radius:10px;flex:none}
+.am-kopf .ab-ik svg{width:19px;height:19px}
+.ab-eig .ab-eig-inhalt{padding:0 5px 14px 16px}
+.am-gruppe{padding:14px 0 15px;border-bottom:1px solid var(--linie)}
+.am-gruppe h4{margin:0 0 9px;font-size:15px;letter-spacing:0;text-transform:none;color:var(--tinte)}
+.ab-eig .ab-f{margin-bottom:12px}
+.ab-eig .ab-abschn>.ab-f:last-child,.ab-eig .am-innen>.ab-f:last-child{margin-bottom:0}
+.ab-eig .ab-f>label{font-size:13.5px;font-weight:700;margin-bottom:5px;line-height:1.3}
+.ab-eig .ab-f.reihe>label{margin:0}
+.ab-eig .ab-hint{font-size:12.5px;color:var(--grau);line-height:1.3}
+.ab-eig .ab-seg{border-radius:11px}
+.ab-eig .ab-seg button{min-height:32px;padding:4px 9px;border-radius:8px;font-size:13.5px;line-height:1.2}
+.ab-eig .ab-seg button:focus-visible,.am-ansicht button:focus-visible,.am-klapp:focus-visible,.ab-eig-fuss button:focus-visible,.am-kopf button:focus-visible,.am-zahl button:focus-visible{outline:2px solid var(--akzent);outline-offset:1px}
+.ab-eig .ab-seg.raster button{white-space:normal;overflow:visible}
+.ab-eig .ab-f.reihe>.ab-seg>button{padding:4px 9px}
+.ab-eig .ab-seg.am-voll button,.ab-eig .ab-seg[data-stufe] button{flex:1 1 0;display:block;font-size:13.5px;padding:4px 6px}
+.ab-eig .ab-seg button.nah{box-shadow:inset 0 0 0 1.5px var(--akzent);color:var(--akzent)}
+.am-stand{margin:5px 0 0;font-size:12.5px;font-weight:700;color:#8a5a00;line-height:1.3}
+.am-stand.leer{color:var(--grau)!important;font-weight:600}
+.am-stand[hidden]{display:none}
+.am-oeffner{height:auto;min-height:42px;padding:7px 10px 7px 12px;border-radius:11px;font-size:14px;line-height:1.25}
+.am-oeffner span{white-space:normal;overflow-wrap:anywhere}
+.am-oeffner svg{transform:rotate(-90deg)}
+.am-oeffner em{flex:none;font-style:normal;color:var(--akzent);font-weight:800;font-size:13.5px}
+.am-zeile{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.ab-eig .am-zeile>label{flex:1;min-width:0;margin:0}
+.am-zahl{flex:none;border-radius:11px}
+.am-zahl button{width:38px;height:36px;font-size:19px;line-height:1;color:var(--akzent);touch-action:manipulation;-webkit-user-select:none;user-select:none}
+.am-zahl button:disabled{color:var(--hell);opacity:.45;cursor:default;background:none}
+.am-zahl input{min-width:52px;height:36px;padding:0;font:800 14.5px Nunito,sans-serif;font-variant-numeric:tabular-nums;color:var(--tinte)}
+.am-zahl input:focus{background:var(--akzent-hell)}
+.am-zahl small{font:700 12px Nunito,sans-serif;color:var(--grau);margin:0 3px 0 -3px}
+.am-schalter{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:36px;cursor:pointer}
+.am-schalter em{font-style:normal;font-size:13.5px;font-weight:700;line-height:1.3;color:var(--grau)}
+.am-schalter em small{display:block}
+.am-schalter input,.am-chip input{position:absolute;width:1px;height:1px;opacity:0;margin:0}
+.am-schalter{position:relative}
+.am-schalter span{position:relative;flex:none;width:40px;height:24px;border-radius:12px;background:#c9c4b9;transition:background .15s}
+.am-schalter span::after{content:"";position:absolute;top:3px;left:3px;width:18px;height:18px;border-radius:50%;background:#fff;transition:transform .15s}
+.am-schalter input:checked+span{background:var(--akzent)}
+.am-schalter input:checked+span::after{transform:translateX(16px)}
+.am-schalter input:focus-visible+span,.am-chip input:focus-visible+span{outline:2px solid var(--akzent);outline-offset:2px}
+.am-chips{display:flex;flex-wrap:wrap;gap:7px}
+.am-chips+*{margin-top:12px}
+.am-chip{position:relative;cursor:pointer;max-width:100%}
+.am-chip span{display:flex;align-items:center;min-height:36px;padding:5px 13px;border:1.5px solid var(--linie);border-radius:18px;font-size:13.5px;font-weight:700;line-height:1.2;color:var(--tinte);background:var(--karte)}
+.am-chip:hover span{border-color:var(--hell)}
+.am-chip input:checked+span{border-color:var(--akzent);background:var(--akzent-hell);color:var(--akzent)}
+.am-chip.ab-blink span{animation:abBlink 1.3s ease}
+.am-klapp{display:flex;align-items:center;gap:8px;width:100%;min-height:32px;text-align:left;color:var(--tinte)}
+.am-klapp b{font-size:15px;font-weight:800}
+.am-klapp span{flex:1;min-width:0;text-align:right;font-size:13px;font-weight:600;color:var(--grau);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.am-klapp svg{width:18px;height:18px;flex:none;color:var(--grau);transition:transform .15s}
+.am-klapp[aria-expanded=true] svg{transform:rotate(180deg)}
+.am-gruppe .am-innen{padding-top:10px}
+.am-gruppe.zu .am-innen{display:none}
+.am-anw .ab-richbox .ab-rich{display:none}
+.am-anw .ab-richbox:focus-within .ab-rich{display:flex}
+.ab-eig .am-luecke{display:block;margin:-8px 0 10px;padding:0;min-height:32px;text-align:left;font-size:13.5px}
+.am-reiter{display:none}
+.ab-eig .ab-eig-fuss{padding:10px 16px}
+.ab-eig .ab-eig-fuss .knopf{height:42px;border-radius:11px;font-size:14px;justify-content:center;gap:7px;white-space:nowrap}
+.ab-eig-fuss .ab-fuss-haupt:disabled{opacity:.45;cursor:default}
+.am-sperre{flex:none;padding:0 12px;color:var(--grau)}
+.am-sperre:only-child{flex:1}
+.am-sperre svg{width:17px;height:17px}
+.am-sperre.an{background:#fff6e6;color:#a25507;border-color:#f6d9ad}
+.am-ansicht{position:absolute;inset:0;z-index:5;display:flex;flex-direction:column;background:var(--karte)}
+.ab-eig{position:relative}
+.am-ansicht .am-kopf{padding-left:6px}
+.am-ansicht .am-kopf .ab-ik svg{transform:rotate(90deg);width:24px;height:24px}
+.am-ansicht .am-suche{margin:10px 14px 2px;flex:none}
+.am-alle{display:flex;flex-wrap:wrap;align-items:center;gap:0 16px;padding:4px 18px 0;flex:none}
+.am-alle .ab-link{min-height:36px;font-size:14px}
+.am-alle p{margin:0;font-size:13px;font-weight:700;color:#8a5a00}
+.am-alle p[hidden]{display:none}
+.am-liste{flex:1;min-height:0;overflow:hidden auto;overscroll-behavior:contain;padding:8px 14px 18px}
+.am-liste h4,.am-liste summary{margin:12px 4px 6px;font-size:14px;font-weight:800;color:var(--grau)}
+.am-liste section:first-child h4{margin-top:2px}
+.am-liste summary{cursor:pointer;min-height:36px;margin:0 4px;display:flex;align-items:center;gap:8px}
+.am-liste summary span{margin-left:auto;font-weight:700;color:var(--hell)}
+.am-liste [hidden]{display:none!important}
+.am-karten{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.am-karte{display:flex;flex-direction:column;border:1.5px solid var(--linie);border-radius:12px;overflow:hidden;text-align:left;background:var(--karte)}
+.am-karte:hover{border-color:var(--hell)}
+.am-karte.an{border-color:var(--akzent);box-shadow:0 0 0 1px var(--akzent)}
+.am-karte i{display:block;aspect-ratio:1/.62;background:#fff;border-bottom:1px solid var(--linie);overflow:hidden}
+.am-karte i svg{display:block;width:100%;height:100%;fill:#000;stroke:none;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;pointer-events:none}
+.am-karte.ohne i{display:none}
+.am-karte span{padding:8px 10px;font-size:13.5px;font-weight:700;line-height:1.25;color:var(--tinte);overflow-wrap:anywhere;hyphens:auto}
+.am-karte.an span{color:var(--akzent)}
+.am-el{display:flex;align-items:center;gap:11px;width:100%;min-height:42px;padding:7px 6px;border-bottom:1px solid var(--linie);text-align:left;font-size:14px;font-weight:600;line-height:1.35;color:var(--tinte)}
+.am-el:hover{background:var(--flaeche)}
+.am-el i{flex:none;display:grid;place-items:center;width:21px;height:21px;border:2px solid var(--hell);border-radius:6px;color:transparent}
+.am-el i.rund{border-radius:50%}
+.am-el i svg{width:14px;height:14px;stroke-width:3.2}
+.am-el.an i{background:var(--akzent);border-color:var(--akzent);color:#fff}
+.am-el.an{font-weight:700}
+.am-nix{color:var(--grau);padding:10px 4px}
+/* Finger: alles mindestens 44 px */
+@media (pointer:coarse){
+  .ab-eig .ab-eig-inhalt{padding-right:16px}
+  .ab-eig .am-kopf .ab-ik{width:44px;height:44px}
+  .ab-editor.tn .ab-eig .ab-seg button{min-height:40px}
+  .am-zahl button{width:44px;height:44px}
+  .am-zahl input{height:44px}
+  .am-schalter,.am-oeffner,.am-el,.am-chip span,.am-klapp,.am-alle .ab-link,.am-luecke,.am-liste summary{min-height:44px}
+  .am-chip span{border-radius:22px}
+  .ab-eig .ab-rich button{width:40px;height:40px;font-size:15px}
+  .ab-eig .ab-eig-inhalt .knopf{min-height:44px}
+  .ab-eig .am-luecke{min-height:44px;margin-top:-10px}
+  .ab-eig .ab-kompass{grid-template-columns:repeat(3,42px);grid-auto-rows:42px}
+  .ab-eig .ab-kompass-schnell button,.ab-eig [data-a=maerchen],.ab-eig [data-a=akSinn]{min-height:42px}
+  .ab-eig .ab-f .ab-link,.ab-eig .ab-aklink,.ab-eig .ab-abw-alle{min-height:44px}
+  .ab-eig .ab-zl-neu,.ab-eig .ab-farbfeld,.ab-eig .ab-f>.knopf{min-height:44px}
+  .ab-eig .ab-zl-pw,.ab-eig .ab-zl-auf{width:36px;height:44px}
+  .ab-eig .ab-zl-voll{width:44px;height:44px}
+  .ab-eig .ab-felder .ab-bg-bilder,.ab-eig .ab-bg-bilder{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .ab-eig .ab-bg-bilder .ab-bg-slot{height:96px}
+  .ab-eig .ab-bg-wz{opacity:1}
+  .ab-eig .ab-bg-wz button{width:42px;height:42px}
+  .ab-eig .ab-bg-wz svg{width:20px;height:20px}
+  .ab-editor.tn .ab-eig .ab-eig-fuss .knopf,.ab-editor.tn .ab-eig .ab-eig-fuss .ab-ik{height:44px}
+}
+.ab-editor.tn.schmal:not(.handy) .ab-eig{width:330px}
+.ab-editor.tn.schmal:not(.handy).eig-auf:not(.eig-weg) .ab-mitte{margin-right:330px}
+/* Handy: die vier Gruppen als Reiter, das Blatt bleibt darüber sichtbar */
+.ab-editor.handy .am-reiter{display:block;flex:none;padding:7px 16px;border-bottom:1px solid var(--linie);background:var(--karte)}
+.ab-editor.handy .am-reiter .ab-seg{flex-wrap:nowrap}
+.ab-editor.handy .am-reiter .ab-seg button{flex:1 1 auto;padding:4px 5px}
+.ab-editor.handy .am-gruppe:not(.vorn){display:none}
+.ab-editor.handy .am-gruppe{border-bottom:0}
+.ab-editor.handy .am-gruppe h4,.ab-editor.handy .am-klapp{display:none}
+.ab-editor.handy .am-gruppe .am-innen,.ab-editor.handy .am-gruppe.zu .am-innen{display:block;padding-top:0}
+.ab-editor.tn.handy .ab-eig{height:54%}
+.ab-editor.tn.handy.eig-auf .ab-mitte{padding-bottom:60vh}
+.ab-editor.tn.handy .ab-eig .am-kopf{padding-top:15px;padding-bottom:4px;min-height:0}
+.ab-editor.tn.handy .am-kopf::before{top:6px}
+body.ab-dunkel .am-stand,body.ab-dunkel .am-alle p{color:#f0be62}
+body.ab-dunkel .am-sperre.an{background:#3a3222;border-color:#6b5a33;color:#f0be62}
+body.ab-dunkel .am-schalter span{background:#5a616b}
+body.ab-dunkel .am-schalter input:checked+span{background:var(--akzent)}
+body.ab-dunkel .am-zahl input{background:none!important}

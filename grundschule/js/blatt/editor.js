@@ -254,7 +254,7 @@ function abschnittFormat(b, fmt) {
 }
 function seiteL(p) { return p ? { ...L, W: p.W || L.W, H: p.H || L.H, cw: p.cw || L.cw, unten: p.unten || L.unten } : L; }
 function einfuegen(b, index) {
-  merken();
+  merken(); if (!START.has(b.id)) START.set(b.id, JSON.stringify(b));
   // freier Platz (+ auf dem Blatt) gewählt: dort einsetzen, passend breit, Aufgabenzahl an den Platz anpassen
   const pz = index == null && !wahl ? platzZiel : null; platzZiel = null;
   // gleicher Baustein neben einen vorhandenen: zusammenführen statt zweiter Aufgabe mit eigener Aufgabenstellung
@@ -408,7 +408,7 @@ function entferneMehr() {
   for (const [b, s] of teile) if (!b.fest) aufgabenRaus(b, s); // vor dem Neuzeichnen: Lage auf dem Blatt wird noch gebraucht
   doc.bs = doc.bs.filter(b => !mehr.bs.has(b.id) || b.fest); if (mehr.bs.has(wahl)) wahl = null; mehr = null; textZiel = null; geaendert(true); zeigeEig();
 }
-function dupliziere(id) { const i = idx(id); if (i < 0) return; const b = JSON.parse(JSON.stringify(doc.bs[i])); b.id = uid(); delete b.ref; versetzt(b); einfuegen(b, i + 1); }
+function dupliziere(id) { const i = idx(id); if (i < 0) return; const b = JSON.parse(JSON.stringify(doc.bs[i])); b.id = uid(); delete b.ref; versetzt(b); START.set(b.id, START.get(doc.bs[i].id) || null); einfuegen(b, i + 1); }
 /* Kopie eines frei liegenden Elements leicht versetzt, damit sie nicht genau auf dem Original liegt */
 function versetzt(b) { if (b.frei) b.frei = { ...b.frei, x: +b.frei.x + 5, y: +b.frei.y + 5 }; }
 /* Baustein an seiner jetzigen Stelle aus dem Ablauf lösen (Bilder: so breit wie das Bild selbst) */
@@ -569,6 +569,7 @@ function migrieren(d) { // ältere Einträge (z, Lineatur „Blatt“) bleiben g
 
 /* ---------- Kopf des Editors: eine Leiste fürs ganze Blatt, rechts nur der gewählte Baustein ---------- */
 Object.assign(IC, {
+  zurueck: '<svg viewBox="0 0 24 24"><path d="M4.5 12a7.5 7.5 0 1 0 2.3-5.4M4.5 4v4.5H9"/></svg>',
   schloss: '<svg viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>',
   schlossAuf: '<svg viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 7.6-1.7"/></svg>',
   klasse: '<svg viewBox="0 0 24 24"><path d="M2 9.5L12 5l10 4.5L12 14z"/><path d="M6 11.5v4.5c3.5 2.6 8.5 2.6 12 0v-4.5M22 9.5v5"/></svg>',
@@ -819,14 +820,8 @@ function lhVorschau() {
 }
 
 /* Rechte Spalte: nur der gewählte Baustein */
-const DARST_T = new Set(["lin", "breite"]);
-/* Schalter, die die Aufgabe gliedern oder Hilfen geben – eigener Abschnitt unter „Inhalt“ */
-const HILF_AN = new Set(["bsp", "beispiel", "erste", "hilfe", "hilfen", "schema", "speicher", "start", "gitter", "wortspeicher", "frage"]);
-const HILF_K = new Set(["teileWahl", "nr", "frageText", "fz", "fa"]);
-const istHilfe = f => f.hilfe || HILF_K.has(f.k) || (f.t === "an" && HILF_AN.has(f.k));
-let panelMehr = new Set(lsGet("abPanelMehr", []));
-/* Abschnitt „Darstellung“ (Lineatur, Breite, Niveau …) braucht man selten: standardmäßig zugeklappt, ganz unten */
-let darstAuf = false;
+/* Aufbau und Reihenfolge des Menüs: menue.js. „Aussehen“ braucht man selten: zugeklappt, in der Kopfzeile steht kurz, was eingestellt ist. */
+let ausAuf = false, menueReiter = "aufgabe", ansicht = null, ansichtZu = () => {}, menueFuerId = null;
 function hinweiseVon(b) {
   const out = [], def = B[b.typ];
   const w = def?.warnung?.(b); if (w) out.push(w);
@@ -866,33 +861,12 @@ function panelZeigen() {
   ed.classList.toggle("eig-weg", !A || geteilt);
   if (!A || geteilt) { box.innerHTML = ""; return; }
   const d = A.d, def = A.def, s = doc.s;
-  const sicht = f => !f.wenn || f.wenn(d);
   let h;
-  if (!def) h = eigKopf(A.frei ? IC.bild : IC.ueberschrift, A.titel, A.frei ? "frei auf der Seite" : "oben auf dem Blatt") + `<div class="ab-eig-inhalt">${abschn("", felder(A.alle, d, "b"))}</div>`
+  if (ansicht && ansicht.fuer !== d.id) ansicht = null;
+  if (menueFuerId !== d.id) { menueFuerId = d.id; menueReiter = "aufgabe"; }
+  if (!def) h = eigKopf(A.frei ? IC.bild : IC.ueberschrift, A.titel, A.frei ? "frei auf der Seite" : "oben auf dem Blatt") + `<div class="ab-eig-inhalt">${abschn("", A.alle.map((f, i) => menueFeld(f, d, "k" + i, menueBreite(box))).join(""))}</div>`
     + (A.frei ? `<div class="ab-eig-fuss"><span></span><button class="ab-ik" data-a="freiweg" data-tip="Löschen (Entf)">${IC.muell}</button></div>` : "");
-  else {
-    // Reihenfolge im Panel: 1. Inhalt (was wird geübt, wie schwer, wie viel) – 2. Gliederung und Hilfen (Teilaufgaben,
-    // Beispiel, Vorgaben, Forscherfrage) – 3. Darstellung (Breite, Lineatur, Niveau, Lesehilfe)
-    const aufg = A.alle.filter(f => f.t === "stufe");
-    const darst = A.alle.filter(f => DARST_T.has(f.t) || f.t === "anw" || f.k === "lhAus" || f.a === "freiMachen" || f.a === "ablauf");
-    const hilf = A.alle.filter(f => !darst.includes(f) && istHilfe(f));
-    const inhalt = A.alle.filter(f => !aufg.includes(f) && !darst.includes(f) && !hilf.includes(f) && f.t !== "wuerfel");
-    const vis = inhalt.filter(sicht), offen = panelMehr.has(d.typ);
-    const viele = vis.length > 8, vorn = viele ? vis.slice(0, 6) : vis, hintenF = viele ? vis.slice(6) : [];
-    const hw = hinweiseVon(d), abw = abweichungen(d), gr = Math.round((s.groesse || 15) * (d.fs || 1) * 2) / 2;
-    const mo = d.typ === "material" && AB.materialSatz?.(d.blatt)?.ort, FACHNAME = { mathe: "Mathematik", deutsch: "Deutsch", sache: "Sachunterricht", bewertung: "Bewertung" };
-    const kat = mo ? [FACHNAME[mo.fach], mo.ta ? "Textaufgaben" : mo.bereich].filter(Boolean).join(" · ") || "Kopiervorlage" : KAT.find(x => x[0] === def.kat)?.[1] || "";
-    const hatW = kannWuerfeln(d);
-    h = eigKopf(`<svg viewBox="0 0 24 24"><path d="${def.ic || "M5 5h14v14H5z"}"/></svg>`, def.name, kat)
-      + `<div class="ab-eig-inhalt">`
-      + (hw.length ? `<div class="ab-hinweise">${hw.map(t => `<p>${IC.info}<span>${esc(t)}</span></p>`).join("")}</div>` : "")
-      + abschn("Inhalt", felder(aufg, d, "b", "ba") + felder(vorn, d, "b", "bi") + (hintenF.length ? `<button class="ab-mehr-knopf ${offen ? "offen" : ""}" data-p="mehrFelder">${IC.pfeil}${offen ? "Weniger" : `Weitere Einstellungen <small>${hintenF.length}</small>`}</button>${offen ? felder(hintenF, d, "b", "bj") : ""}` : ""))
-      + (hilf.some(sicht) ? abschn("Gliederung und Hilfen", felder(hilf, d, "b", "bh")) : "")
-      + (() => { const inh = (abw.length ? `<div class="ab-abw">${abw.map(([k, t, alle]) => `<div class="ab-abw-z"><span>${esc(t)}</span><button class="ab-ik klein" data-p="abw:zurueck:${k}" data-tip="Wieder wie das Blatt">${IC.leeren}</button>${alle ? `<button class="ab-abw-alle" data-p="abw:alle:${k}" data-tip="Für das ganze Blatt übernehmen">Fürs Blatt</button>` : ""}</div>`).join("")}</div>` : "")
-        + felder(darst, d, "b", "bd"); return abschn(`<button class="ab-klapp-kopf ${darstAuf ? "offen" : ""}" data-p="darstKlapp">${IC.pfeil}Darstellung${abw.length ? ' <i class="ab-punkt" data-tip="Weicht vom Blatt ab"></i>' : ""}</button>`, inh && inh.trim() ? (darstAuf ? inh : "<!---->") : "", darstAuf ? "" : "zu"); })()
-      + `</div>`
-      + `<div class="ab-eig-fuss">${hatW ? `<button class="knopf ab-fuss-haupt" data-a="wuerfel" data-tip="Neu würfeln (R)">${IC.wuerfel}Neu würfeln</button>` : "<span></span>"}<button class="ab-ik ${d.fest ? "an" : ""}" data-p="fest" data-tip="${d.fest ? "Gesperrt – nicht löschbar, bleibt beim Neu-Würfeln" : "Sperren – nicht löschbar, bleibt beim Neu-Würfeln"}">${d.fest ? IC.schloss : IC.schlossAuf}</button><button class="ab-ik" data-a="kopie" data-tip="Duplizieren (Strg+D)">${IC.kopie}</button><button class="ab-ik ${d.fest ? "aus" : ""}" data-a="weg" data-tip="${d.fest ? "Gesperrt" : "Löschen (Entf)"}">${IC.muell}</button>${tn() && istHandy() ? `<button class="ab-ik" data-p="menue" aria-label="Weitere Aktionen">${IC.mehrP}</button>` : ""}</div>`;
-  }
+  else h = menueHtml(A, d, def, box);
   const scroll = $(".ab-eig-inhalt", box)?.scrollTop || 0, gleich = box.dataset.fuer === (wahlFrei || wahl);
   /* Feld, in dem gerade getippt wird, nach dem Neubau wieder fokussieren (gleiche Cursorstelle) */
   const fa = document.activeElement, fk = gleich && fa && box.contains(fa) && fa.matches("input, textarea") && fa.dataset.k ? { k: fa.dataset.k, tag: fa.tagName, a: fa.selectionStart, e: fa.selectionEnd } : null;
@@ -900,18 +874,333 @@ function panelZeigen() {
   if (gleich) { const i = $(".ab-eig-inhalt", box); if (i) i.scrollTop = scroll; }
   if (fk) { const n = [...box.querySelectorAll(`${fk.tag}[data-k]`)].find(x => x.dataset.k === fk.k); if (n) { n.focus({ preventScroll: true }); try { n.setSelectionRange(fk.a, fk.e); } catch { } } }
   bindeFelder(box, d, A.istB);
+  if (def) { reiterZeigen(box); ansichtZeigen(box, d); }
   box.onclick = e => {
     const p = e.target.closest("[data-p]")?.dataset.p; if (!p) return;
     if (p === "abwahl") { if (istSchmal() && !tn()) eigUmschalten(false); else { wahl = null; wahlFrei = null; zeichne(); zeigeEig(); } }
     else if (p === "menue") { const r = e.target.closest("[data-p]").getBoundingClientRect(); menueFuer(d.id, r.left, r.top); }
-    else if (p === "darstKlapp") { darstAuf = !darstAuf; panelZeigen(); if (darstAuf) requestAnimationFrame(() => $(".ab-klapp-kopf", box)?.closest("section")?.scrollIntoView({ block: "nearest", behavior: "smooth" })); }
-    else if (p === "mehrFelder") { panelMehr.has(d.typ) ? panelMehr.delete(d.typ) : panelMehr.add(d.typ); lsSet("abPanelMehr", [...panelMehr]); panelZeigen(); }
+    else if (p === "aussehen") { ausAuf = !ausAuf; panelZeigen(); if (ausAuf) requestAnimationFrame(() => rolleZu($(".ab-eig-inhalt", box), $(".am-klapp", box)?.closest("section"))); $(".am-klapp", box)?.focus({ preventScroll: true }); }
+    else if (p.startsWith("reiter:")) { menueReiter = p.slice(7); reiterZeigen(box); const i = $(".ab-eig-inhalt", box); if (i) i.scrollTop = 0; }
+    else if (p === "zurueck") zuruecksetzen(d);
+    else if (p.startsWith("luecke:")) lueckeUmschalten(box, p.slice(7));
     else if (p === "fest") { merken(); d.fest = !d.fest; if (!d.fest) delete d.fest; geaendert(true); }
     else if (p.startsWith("gr:")) bandAktion(p, null);
     else if (p.startsWith("abw:")) { const [, art, k] = p.split(":"); abwAktion(art, k, d); }
   };
   box.onchange = e => { if (e.target.id !== "abBausteinGr") return; const b = selBaustein(), v = parseFloat(e.target.value); if (!b || isNaN(v)) return; merken(); b.fs = Math.round(Math.max(6, Math.min(40, v)) / (s.groesse || 15) * 1000) / 1000; if (Math.abs(b.fs - 1) < .001) delete b.fs; geaendert(true); };
 }
+/* ---------- Bearbeiten-Menü eines Bausteins ----------
+   Aufbau für alle Bausteine gleich: Aufgabe, Umfang, Hilfen, Aussehen (Einsortierung: menue.js).
+   Am Handy werden die vier Gruppen zu Reitern. Gespeicherte Felder bleiben, wie sie sind – hier ändert sich nur die Bedienung. */
+const MESS = document.createElement("canvas").getContext("2d");
+const textB = (t, px = 13.5) => { MESS.font = `700 ${px}px Nunito, sans-serif`; return MESS.measureText(String(t)).width; };
+const menueBreite = box => Math.max(236, (box?.clientWidth || 340) - 42);
+const AUSWAHL = new Map(); let auswahlNr = 0;
+const klon = x => x === undefined ? undefined : JSON.parse(JSON.stringify(x));
+
+/* Vorgaben eines Bausteins: so, wie er frisch aus der Liste kommt (mit der Klassenstufe des Blatts) */
+function grundwerte(typ) {
+  let n = {}; try { n = klon(B[typ]?.neu?.() || {}); } catch { }
+  const kv = doc?.s?.klasse && AB.klassenVorgabe ? AB.klassenVorgabe(typ, doc.s.klasse, doc.s.hj) : null;
+  return kv ? Object.assign(n, klon(kv)) : n;
+}
+/* Schwierigkeit: Eine Stufe setzt immer alle Felder, die irgendeine Stufe des Bausteins ändert.
+   Sonst bliebe etwas von der vorigen Stufe stehen und das Ergebnis hinge von der Reihenfolge der Klicks ab. */
+const stufenFelder = def => [...new Set(Object.values(def.stufen).flatMap(Object.keys))];
+function stufeSetzen(b, v) {
+  const def = B[b.typ], st = def?.stufen?.[v]; if (!st) return false;
+  const g = grundwerte(b.typ);
+  for (const k of stufenFelder(def)) if (!(k in st)) { if (g[k] !== undefined) b[k] = g[k]; else delete b[k]; }
+  Object.assign(b, klon(st)); b.stufe = v;
+  if (b.niveau) b.niveau = NIVEAU[v];   // Sterne stehen nur auf dem Blatt, wenn man sie eingeschaltet hat – dann passen sie zur Stufe
+  return true;
+}
+const NIVEAU = { leicht: 1, mittel: 2, knifflig: 3 }, STUFEN = [["leicht", "Leicht"], ["mittel", "Mittel"], ["knifflig", "Knifflig"]];
+/* Welche Stufe gilt gerade? { v, passt }: v = gewählte oder erkannte Stufe, passt = nichts von Hand geändert */
+function stufeStand(b) {
+  const def = B[b.typ]; if (!def?.stufen) return { v: null, passt: false };
+  const g = grundwerte(b.typ), gl = (a, c) => JSON.stringify(a ?? null) === JSON.stringify(c ?? null);
+  // manche Aufgaben erlauben weniger als die Stufe vorsieht (höchstens 4 Ziffernkarten): dann gilt der Höchstwert als passend
+  const grenzen = (k, w) => { if (typeof w !== "number") return w; const f = def.f?.find(f => f.k === k && f.t === "zahl" && (!f.wenn || f.wenn(b))); return f ? Math.max(f.min ?? w, Math.min(f.max ?? w, w)) : w; };
+  const passt = v => stufenFelder(def).every(k => k === "stufe" && !(def.f || []).some(f => f.k === "stufe") ? true : gl(b[k], grenzen(k, k in def.stufen[v] ? def.stufen[v][k] : g[k])));
+  if (def.stufen[b.stufe] && passt(b.stufe)) return { v: b.stufe, passt: true };
+  const p = Object.keys(def.stufen).filter(passt);
+  if (p.length === 1) return { v: p[0], passt: true };
+  return { v: def.stufen[b.stufe] ? b.stufe : null, passt: false, frisch: stufenFelder(def).every(k => gl(b[k], g[k])) };
+}
+const stufeText = s => s.passt ? "" : s.v ? `Angepasst (ausgehend von ${STUFEN.find(x => x[0] === s.v)[1]})` : s.frisch ? "Noch keine Stufe gewählt" : "Angepasst";
+function stufeAnzeigen(box, d) {
+  const seg = $(".ab-seg[data-stufe]", box); if (!seg || !d.typ) return;
+  const s = stufeStand(d), p = $("[data-stufenstand]", box);
+  $$("button", seg).forEach(bt => { const an = s.passt && bt.dataset.v === s.v; bt.classList.toggle("an", an); bt.classList.toggle("nah", !s.passt && bt.dataset.v === s.v); bt.setAttribute("aria-pressed", an); });
+  if (p) { p.textContent = stufeText(s); p.hidden = s.passt; p.classList.toggle("leer", !!s.frisch); }
+}
+
+/* „Neu würfeln“ nur zeigen, wenn dabei etwas anderes herauskommt */
+const wuerfelCache = new Map();
+function wuerfelWirkt(b) {
+  if (!kannWuerfeln(b)) return false;
+  if (b.buch) return true;
+  const { id, ...rest } = b, key = JSON.stringify(rest);
+  if (!wuerfelCache.has(key)) {
+    let ja = false;
+    try {
+      const c = AB.ctxBaustein(AB.ctxBasis(doc), b, 176), bild = x => AB.txPause(() => AB.rendere({ ...x, id: "wuerfeltest" }, c, 1).svg), daten = x => { const { _sig, ...r } = x; return JSON.stringify(r); };
+      const alt = klon(b); for (const k of ["zugSig", "tx", "buch", "perm"]) delete alt[k];
+      const svg = bild(klon(alt));
+      for (let i = 0; i < 6 && !ja; i++) { const n = klon(alt); B[b.typ].gen(n); if (daten(n) !== daten(alt)) ja = bild(n) !== svg; }
+    } catch { ja = true; }
+    if (wuerfelCache.size > 200) wuerfelCache.clear();
+    wuerfelCache.set(key, ja);
+  }
+  return wuerfelCache.get(key);
+}
+
+/* Zurücksetzen: auf den Stand beim Einfügen. Ist der nicht mehr bekannt (älteres Blatt), bleiben Aufgabe und Inhalte stehen. */
+const START = new Map(), PLATZ_FELDER = new Set(["id", "typ", "bf", "br", "pos", "frei", "fw", "sk", "nz", "fest"]);
+function zuruecksetzen(b) {
+  const def = B[b.typ], st = START.get(b.id) && JSON.parse(START.get(b.id)); if (!def) return;
+  merken();
+  if (st) {
+    for (const k of Object.keys(b)) if (!PLATZ_FELDER.has(k)) delete b[k];
+    for (const [k, v] of Object.entries(st)) if (!PLATZ_FELDER.has(k)) b[k] = v;
+  } else {
+    const g = grundwerte(b.typ), vorher = klon(b);
+    for (const f of def.f || []) if (f.k && f.t !== "info" && AB.menue.gruppe(b.typ, f) !== "aufgabe" && !PLATZ_FELDER.has(f.k)) { if (g[f.k] !== undefined) b[f.k] = g[f.k]; else delete b[f.k]; }
+    if (def.stufen) for (const k of stufenFelder(def)) if (g[k] !== undefined) b[k] = g[k]; else delete b[k];
+    for (const k of ["stufe", "niveau", "bsp", "teile", "teileArt", "vq", "lhAus", "herkunftAus", "fam", "fs"]) if (g[k] !== undefined) b[k] = g[k]; else delete b[k];
+    delete b.tx; if (def.gen && !b.buch) { def.gen(b); AB.anwAbgleich(b, vorher); }
+  }
+  ansicht = null; geaendert(true);
+  meldung(st ? "Auf die Vorgaben zurückgesetzt" : "Umfang, Hilfen und Aussehen zurückgesetzt");
+}
+
+/* ----- einzelne Felder ----- */
+const hinweisHtml = t => t ? `<small class="ab-hint">${esc(t)}</small>` : "";
+/* Knopfreihe: neben der Beschriftung, darunter oder in zwei bis drei Spalten – null, wenn es nicht lesbar passt */
+function segHtml(lab, lw, o, akt, W, attr, hint = "") {
+  const w = o.map(x => textB(x[1]) + 19), sum = w.reduce((a, b) => a + b, 6 + 2 * (o.length - 1)), max = Math.max(...w);
+  let sp = 0, reihe = false;
+  if (!hint && lw && lw + 14 + sum <= W) reihe = true;
+  else if (sum > W) { sp = o.length <= 6 ? [3, 2].find(n => o.length !== 4 || n === 2 ? max * n + 6 + 2 * (n - 1) <= W : false) || 0 : 0; if (!sp) return null; }
+  return `<div class="ab-f${reihe ? " reihe" : ""}">${lab}<div class="ab-seg${sp ? " raster" : ""}" role="group" ${sp ? `style="--sp:${sp}"` : ""} ${attr}>${o.map(([v, n, tip]) => { const an = String(v) === akt; return `<button data-v="${esc(v)}" class="${an ? "an" : ""}" aria-pressed="${an}"${tip ? ` data-tip="${esc(tip)}"` : ""}>${esc(n)}</button>`; }).join("")}</div></div>`;
+}
+const oeffnerHtml = (lab, id, attr, text, rechts = "") => `<div class="ab-f">${lab}<button class="ab-katwahl am-oeffner" id="${id}" ${attr}><span>${esc(text)}</span>${rechts ? `<em>${rechts}</em>` : IC.pfeil}</button></div>`;
+const optionenVon = (f, d) => { const o = typeof f.o === "function" ? f.o(d) : f.o; return f.t === "katwahl" ? o.flatMap(g => g[1]) : o; };
+function zahlMenue(f, id, wert, d) {
+  const v = wert ?? f.std ?? f.min ?? "", einheit = /\((mm|%|cm|pt)\)/.exec(f.l || "")?.[1] || "", [lt, lh] = teileLabel((f.l || "").replace(/\s*\((mm|%|cm|pt)\)/, ""));
+  let stops = "";
+  if (f.max != null && f.min > 0 && f.max / f.min >= 50) { const st = []; for (let e = 0; e < 8; e++) for (const m of [1, 2, 5]) { const x = m * 10 ** e; if (x >= f.min && x <= f.max) st.push(x); } if (!st.includes(f.min)) st.unshift(f.min); if (!st.includes(f.max)) st.push(f.max); stops = st.join(","); }
+  const zeichen = Math.max(2, String(f.max ?? 99999).length + (String(f.step || 1).includes(".") || String(f.step || 1) === "0.5" ? 2 : 0));
+  return `<div class="ab-f am-zeile"><label for="${id}">${esc(lt)}${hinweisHtml(lh)}</label><div class="ab-zahl am-zahl"><button data-schritt="-1" data-k="${f.k}" aria-label="${esc(lt)}: weniger" ${f.min != null && +v <= f.min ? "disabled" : ""}>−</button><input type="number" inputmode="${(f.step || 1) % 1 ? "decimal" : "numeric"}" id="${id}" data-k="${f.k}" ${f.ziel ? `data-ziel="${f.ziel}"` : ""} ${f.gen ? "data-gen" : ""} ${stops ? `data-stops="${stops}"` : ""} min="${f.min ?? ""}" max="${f.max ?? ""}" step="${f.step || 1}" value="${v}" style="width:${zeichen * .62 + 1}em">${einheit ? `<small>${einheit}</small>` : ""}<button data-schritt="1" data-k="${f.k}" aria-label="${esc(lt)}: mehr" ${f.max != null && +v >= f.max ? "disabled" : ""}>+</button></div></div>`;
+}
+/* Mehrfachauswahl (z. B. 22 Aussagen): kurze Listen als Knöpfe, lange als „8 von 22 gewählt“ mit eigener Ansicht */
+function listeAus(f, d) {
+  const el = document.createElement("div"); el.innerHTML = f.html(d);
+  const l = $("[data-mehrliste]", el); if (!l) return null;
+  const o = $$(":scope > button[data-v]", l).map(bt => ({ v: bt.dataset.v, t: bt.textContent.trim(), an: bt.classList.contains("an") }));
+  return { el, l, k: l.dataset.mehrliste, o };
+}
+function eigenMenue(f, d, id, W, lab) {
+  const L0 = listeAus(f, d);
+  if (!L0 || L0.o.length < 4 || L0.o.some(x => !x.t)) return `<div class="ab-f">${lab}${f.html(d)}</div>`;
+  const w = L0.o.map(x => textB(x.t) + 26), kurz = w.reduce((a, b) => a + b, 0) / W <= 2.6 && Math.max(...w) <= W * .62;
+  if (kurz) return `<div class="ab-f">${lab}${f.html(d)}</div>`;
+  const n = L0.o.filter(x => x.an).length; L0.l.remove();
+  const nr = (AUSWAHL.set(++auswahlNr, { art: "liste", f, k: L0.k }), auswahlNr), rest = L0.el.innerHTML.trim();
+  return oeffnerHtml(lab || "<label>Auswahl</label>", id, `data-auswahl="${nr}" data-mehrliste-k="${L0.k}"`, `${n} von ${L0.o.length} gewählt`, "Ändern") + (rest ? `<div class="ab-f">${rest}</div>` : "");
+}
+const LUECKE_RE = /\[Wort\]|in \[ \]/;
+const lueckeKnopf = (f, lh) => LUECKE_RE.test(f.l || "") ? `<button class="ab-link am-luecke" data-p="luecke:${f.k}">${/Lücke/.test(lh) ? "Markiertes Wort zur Lücke machen" : /markiert/.test(lh) ? "Markiertes Wort hervorheben" : "Markiertes Wort in [ ] setzen"}</button>` : "";
+function menueFeld(f, d, id, W, o = {}) {
+  if (f.wenn && !f.wenn(d)) return "";
+  const [lt, lh] = teileLabel(o.name || f.l), lab = lt ? `<label for="${id}">${esc(lt)}${hinweisHtml(lh)}</label>` : "", lw = textB(lt, 13.5);
+  const wert = f.ziel === "doc" ? doc[f.k] : f.k === "wahlFest" ? AB.behalten(d) : d[f.k];
+  const attr = `data-k="${f.k}" ${f.ziel ? `data-ziel="${f.ziel}"` : ""} ${f.gen ? "data-gen" : ""}`;
+  if (AB.menue.istQuelle(f)) {
+    const selbst = f.t === "selbst"; if (selbst && !B[d.typ]?.selbst) return "";
+    const an = selbst ? !!d.eigen : f.standard ? wert !== false : !!wert, name = (selbst ? "" : lt) || "Eigene Zahlen";
+    const s = segHtml("<label>Inhalte</label>", 0, [["", "Automatisch"], ["1", name]], an ? "1" : "", W, `data-quelle="${selbst ? "selbst" : f.k}" ${f.gen ? "data-gen" : ""}`)
+      || `<div class="ab-f"><label>Inhalte</label><div class="ab-seg raster" style="--sp:1" data-quelle="${selbst ? "selbst" : f.k}" ${f.gen ? "data-gen" : ""}>${[["", "Automatisch"], ["1", name]].map(([v, n]) => `<button data-v="${v}" class="${!!v === an ? "an" : ""}" aria-pressed="${!!v === an}">${esc(n)}</button>`).join("")}</div></div>`;
+    return s + (selbst && an ? selbstFeldHtml(d, true) : "");
+  }
+  switch (f.t) {
+    case "zahl": return zahlMenue(f, id, wert, d);
+    case "wahl": case "katwahl": {
+      const opt = optionenVon(f, d), roh = f.akt ? f.akt() : wert ?? f.std, akt = String(roh ?? "");
+      const seg = f.t === "wahl" && (o.haupt ? opt.length <= 3 : opt.length <= 8) ? segHtml(lab, lt ? lw : 0, opt, akt, W, attr, lh) : null;
+      if (seg) return seg;
+      const nr = (AUSWAHL.set(++auswahlNr, { art: "wahl", f, k: f.k, haupt: !!o.haupt, name: lt }), auswahlNr);
+      return oeffnerHtml(lab, id, `data-auswahl="${nr}" ${attr}`, opt.find(x => String(x[0]) === akt)?.[1] ?? "Bitte wählen");
+    }
+    case "an": {
+      const an = f.standard ? wert !== false : !!wert;
+      if (o.chip) return `<label class="am-chip"${lh ? ` data-tip="${esc(lh)}"` : ""}><input type="checkbox" ${attr} ${an ? "checked" : ""}><span>${esc(lt)}</span></label>`;
+      return `<label class="ab-f am-schalter"><em>${esc(lt)}${hinweisHtml(lh)}</em><input type="checkbox" role="switch" ${attr} ${an ? "checked" : ""}><span></span></label>`;
+    }
+    case "stufe": { const s = stufeStand(d);
+      return `<div class="ab-f"><label>Schwierigkeit</label><div class="ab-seg am-voll" role="group" data-stufe>${STUFEN.filter(([v]) => B[d.typ].stufen[v]).map(([v, n]) => `<button data-v="${v}" class="${s.v === v ? (s.passt ? "an" : "nah") : ""}" aria-pressed="${s.passt && s.v === v}">${n}</button>`).join("")}</div><p class="am-stand ${s.frisch ? "leer" : ""}" data-stufenstand ${s.passt ? "hidden" : ""}>${esc(stufeText(s))}</p></div>`; }
+    case "sterne": return segHtml("<label>Sterne auf dem Blatt</label>", textB("Sterne auf dem Blatt"), [["0", "Keine"], ["1", "★"], ["2", "★★"], ["3", "★★★"]], String(d.niveau || 0), W, "data-sternwahl") || "";
+    case "anwText": return `<div class="ab-f am-anw"><label>Aufgabenstellung</label>${richFeld("anw", d.anw, 1)}</div>` + anwUebFeld(d);
+    case "vorlesen": return `<label class="am-chip"><input type="checkbox" data-k="vq" ${d.vq ? "checked" : ""}><span>Vorlesen per QR-Code</span></label>`;
+    case "eigen": return eigenMenue(f, d, id, W, lab);
+    case "lang": case "text": return felder([f], d, "b", id) + lueckeKnopf(f, lh);
+  }
+  return felder([f], d, "b", id);
+}
+
+/* ----- das ganze Menü ----- */
+function menueFelder(A, d, def) {
+  const alle = [];
+  for (const f of A.alle) {
+    if (f.t === "wuerfel") continue;
+    if (f.t === "wahl" && f.k === "stufe" && f.l === "Schwierigkeit" && def.stufen) continue;   // steht schon als Schwierigkeit da
+    if (f.t === "anw") { alle.push({ t: "anwText" }, ...((d.anw || "").trim() ? [{ t: "vorlesen", k: "vq" }] : []), { t: "sterne", k: "niveau" }); continue; }
+    alle.push(f);
+  }
+  return feldSicht(alle, d).filter(f => !f.wenn || f.wenn(d));
+}
+const menueSig = (A, d, def) => menueFelder(A, d, def).map(f => (f.t || "") + (f.k || f.a || "")).join();
+/* „Aussehen“ zugeklappt: was weicht von den Vorgaben ab? */
+function aussehenKurz(felderA, d, abw) {
+  const st = START.get(d.id), g = st ? JSON.parse(st) : grundwerte(d.typ), out = abw.map(([, t]) => t.split(":")[0]);
+  for (const f of felderA) if (f.k && f.t !== "eigen" && f.k !== "niveau" && !out.includes(teileLabel(f.l)[0])) { const s = f.std ?? (f.t === "an" ? !!f.standard : ""), a = d[f.k] ?? s, b = g[f.k] ?? s; if (JSON.stringify(a) !== JSON.stringify(b)) out.push(teileLabel((f.l || "").replace(/\s*\((mm|%)\)/, ""))[0]); }
+  if (d.niveau) out.unshift("★".repeat(d.niveau));
+  return out.filter(Boolean).join(", ");
+}
+function menueHtml(A, d, def, box) {
+  const W = menueBreite(box), sichtbar = menueFelder(A, d, def), { G, haupt } = AB.menue.ordne(d.typ, sichtbar);
+  const hw = hinweiseVon(d), abw = abweichungen(d);
+  const mo = d.typ === "material" && AB.materialSatz?.(d.blatt)?.ort, FACHNAME = { mathe: "Mathematik", deutsch: "Deutsch", sache: "Sachunterricht", bewertung: "Bewertung" };
+  const unter = mo ? [FACHNAME[mo.fach], mo.ta ? "Textaufgaben" : mo.bereich].filter(Boolean).join(" · ") || "Kopiervorlage" : "";
+  const AUSWAHL_NAME = { Text: "Textauswahl", "Sätze": "Satzauswahl", Bilder: "Bildauswahl", "Wörter": "Wortauswahl" };   // gleicher Name wie das Textfeld darunter
+  let nr = 0; const html = (f, o) => menueFeld(f, d, "m" + nr++, W, o);
+  const ALLG = /^(Aufbau|Art|Aufgabe|Aufgabentyp|Modus|Was tun\??|)$/;
+  const inh = {
+    aufgabe: G.aufgabe.map(f => html(f, f === haupt ? { haupt: true, name: ALLG.test(f.l || "") ? "Art der Aufgabe" : G.aufgabe.some(x => x !== f && teileLabel(x.l)[0] === f.l) ? AUSWAHL_NAME[f.l] || f.l : f.l } : {})).join(""),
+    umfang: G.umfang.map(f => html(f)).join(""),
+    hilfen: (() => { const c = G.hilfen.filter(f => f.t === "an" || f.t === "vorlesen"), r = G.hilfen.filter(f => !c.includes(f));
+      return (c.length ? `<div class="am-chips">${c.map(f => html(f, { chip: true })).join("")}</div>` : "") + (d.vq && c.some(f => f.t === "vorlesen") ? vorleseWahlHtml(d) : "") + r.map(f => html(f)).join(""); })(),
+    aussehen: (abw.length ? `<div class="ab-abw">${abw.map(([k, t, alle]) => `<div class="ab-abw-z"><span>${esc(t)}</span><button class="ab-ik klein" data-p="abw:zurueck:${k}" data-tip="Wieder wie das Blatt">${IC.leeren}</button>${alle ? `<button class="ab-abw-alle" data-p="abw:alle:${k}" data-tip="Für das ganze Blatt übernehmen">Fürs Blatt</button>` : ""}</div>`).join("")}</div>` : "") + G.aussehen.map(f => html(f)).join(""),
+  };
+  const da = AB.menue.GRUPPEN.filter(([k]) => inh[k].trim());
+  if (!da.some(([k]) => k === menueReiter)) menueReiter = da[0]?.[0] || "aufgabe";
+  box.dataset.sig = menueSig(A, d, def);
+  const kurz = aussehenKurz(G.aussehen, d, abw), wirkt = wuerfelWirkt(d);
+  return `<div class="ab-eig-kopf am-kopf"><div class="ab-eig-titel"><h3>${esc(def.name)}</h3>${unter ? `<small>${esc(unter)}</small>` : ""}</div>`
+    + (def.umbruch ? "" : `<button class="ab-ik" data-p="zurueck" data-tip="Zurücksetzen" aria-label="Auf die Vorgaben zurücksetzen">${IC.zurueck}</button><button class="ab-ik" data-a="kopie" data-tip="Duplizieren (Strg+D)" aria-label="Duplizieren">${IC.kopie}</button>`)
+    + `<button class="ab-ik ${d.fest ? "aus" : ""}" data-a="weg" data-tip="${d.fest ? "Gesperrt" : "Löschen (Entf)"}" aria-label="Löschen">${IC.muell}</button><button class="ab-ik" data-p="abwahl" data-tip="Schließen (Esc)" aria-label="Menü schließen">${IC.zu}</button></div>`
+    + (da.length > 1 ? `<div class="am-reiter"><div class="ab-seg">${da.map(([k, n]) => `<button data-p="reiter:${k}" data-reiter="${k}">${n}</button>`).join("")}</div></div>` : "")
+    + `<div class="ab-eig-inhalt">${hw.length ? `<div class="ab-hinweise">${hw.map(t => `<p>${IC.info}<span>${esc(t)}</span></p>`).join("")}</div>` : ""}`
+    + da.map(([k, n]) => k === "aussehen"
+      ? `<section class="ab-abschn am-gruppe ${ausAuf || da.length === 1 ? "" : "zu"}" data-gruppe="${k}"><button class="am-klapp" data-p="aussehen" aria-expanded="${ausAuf || da.length === 1}"><b>${n}</b><span>${ausAuf ? "" : esc(kurz)}</span>${IC.pfeil}</button><div class="am-innen">${inh[k]}</div></section>`
+      : `<section class="ab-abschn am-gruppe" data-gruppe="${k}"><h4>${n}</h4>${inh[k]}</section>`).join("")
+    + `</div><div class="ab-eig-fuss">${wirkt ? `<button class="knopf ab-fuss-haupt" data-a="wuerfel" data-tip="Neu würfeln (R)" ${d.fest ? "disabled" : ""}>${IC.wuerfel}Neu würfeln</button>` : ""}`
+    + `<button class="knopf am-sperre ${d.fest ? "an" : ""}" data-p="fest" aria-pressed="${!!d.fest}" data-tip="${d.fest ? "Gesperrt: bleibt beim Würfeln gleich und lässt sich nicht löschen" : "Sperren: bleibt beim Würfeln gleich und lässt sich nicht löschen"}">${d.fest ? IC.schloss : IC.schlossAuf}${d.fest ? "Gesperrt" : "Sperren"}</button>${tn() && istHandy() ? `<button class="ab-ik" data-p="menue" aria-label="Weitere Aktionen">${IC.mehrP}</button>` : ""}</div>`;
+}
+/* nur den Inhalt rollen – scrollIntoView würde auch das ganze Menü verschieben */
+const rolleZu = (kasten, el, rand = 0) => { if (kasten && el) kasten.scrollTop += el.getBoundingClientRect().top - kasten.getBoundingClientRect().top - rand; };
+/* Handy: nur die Gruppe des gewählten Reiters zeigen */
+function reiterZeigen(box) {
+  $$(".am-reiter button", box).forEach(b => { const an = b.dataset.reiter === menueReiter; b.classList.toggle("an", an); b.setAttribute("aria-pressed", an); });
+  $$(".am-gruppe", box).forEach(s => s.classList.toggle("vorn", s.dataset.gruppe === menueReiter));
+}
+
+/* ----- eigene Ansicht für lange Auswahlen: Aufgabe nach Bildern, Listen mit ganzem Text und Suche ----- */
+const OHNE_BILD = new Set(["wissen", "fit", "textaufgabe", "lesetext", "sachtext", "material"]);
+function ansichtZeigen(box, d) {
+  $(".am-ansicht", box)?.remove(); box.classList.toggle("am-offen", !!ansicht);
+  for (const el of $$(":scope > :not(.am-ansicht)", box)) el.inert = !!ansicht;
+  if (!ansicht) return;
+  const a = ansicht, f = a.f, liste = a.art === "liste", el = document.createElement("div"); el.className = "am-ansicht"; el.setAttribute("role", "dialog"); el.setAttribute("aria-label", a.name || "Auswahl");
+  let gruppen, akt = null, an = null;
+  if (liste) {
+    const L0 = listeAus(f, d); if (!L0) { ansicht = null; ansichtZeigen(box, d); return; }
+    gruppen = [["", L0.o.map(x => [x.v, x.t])]]; an = new Set(a.leer ? [] : L0.o.filter(x => x.an).map(x => x.v));
+  } else {
+    const o = typeof f.o === "function" ? f.o(d) : f.o; akt = String((f.akt ? f.akt() : (f.ziel === "doc" ? doc : d)[f.k] ?? f.std) ?? "");
+    const ent = f.t === "wahl" && f.k === "aufbau" ? o.filter(x => istEnt(x[0])) : [];
+    gruppen = f.t === "katwahl" ? o : ent.length && ent.length < o.length ? [["Aufgaben", o.filter(x => !istEnt(x[0]))], ["Entdecken", ent]] : [["", o]];
+  }
+  const alle = gruppen.flatMap(g => g[1]), bilder = a.haupt && alle.length <= 24 && !OHNE_BILD.has(d.typ) && !!B[d.typ], suche = alle.length > 10, klapp = !bilder && gruppen.length > 1 && alle.length > 30;
+  const zeile = ([v, n]) => { const ja = liste ? an.has(String(v)) : String(v) === akt;
+    return `<button class="${bilder ? "am-karte" : "am-el"} ${ja ? "an" : ""}" data-v="${esc(v)}" aria-pressed="${ja}" data-such="${esc(String(n).toLowerCase())}">${bilder ? `<i></i>` : `<i class="${liste ? "" : "rund"}">${IC.haken}</i>`}<span>${esc(n).replace(/\//g, "/<wbr>")}</span></button>`; };
+  el.innerHTML = `<div class="ab-eig-kopf am-kopf"><button class="ab-ik" data-am="zu" aria-label="Zurück">${IC.pfeil}</button><div class="ab-eig-titel"><h3>${esc(a.name || teileLabel(f.l)[0] || "Auswahl")}</h3>${liste ? `<small data-am-n></small>` : ""}</div></div>`
+    + (suche ? `<div class="am-suche ab-bib-suche">${IC.suche}<input type="search" placeholder="Suchen" aria-label="Suchen" value="${esc(a.q || "")}"></div>` : "")
+    + (liste ? `<div class="am-alle"><button class="ab-link" data-am="alle">Alle</button><button class="ab-link" data-am="keine">Keine</button><p data-am-leer hidden>Wähle mindestens einen Eintrag.</p></div>` : "")
+    + `<div class="am-liste">${gruppen.map(([g, o]) => { const inh = `<div class="${bilder ? "am-karten" : "am-els"}">${o.map(zeile).join("")}</div>`; return klapp ? `<details ${o.some(x => String(x[0]) === akt) ? "open" : ""}><summary>${esc(g)}<span>${o.length}</span></summary>${inh}</details>` : `<section>${g ? `<h4>${esc(g)}</h4>` : ""}${inh}</section>`; }).join("")}<p class="am-nix" hidden>Nichts gefunden.</p></div>`;
+  box.appendChild(el);
+  const L1 = $(".am-liste", el); L1.scrollTop = a.scroll || 0; L1.onscroll = () => { a.scroll = L1.scrollTop; };
+  if (!a.scroll) { const x = $(".an", L1); if (x && x.getBoundingClientRect().bottom > L1.getBoundingClientRect().bottom) rolleZu(L1, x, 60); }
+  const zaehlen = () => { const n = $("[data-am-n]", el); if (n) n.textContent = `${an.size} von ${alle.length} gewählt`; const p = $("[data-am-leer]", el); if (p) p.hidden = an.size > 0; };
+  const inp = $("input[type=search]", el), filtern = () => { const q = (a.q = inp?.value || "").trim().toLowerCase(); $$("[data-such]", L1).forEach(b => b.hidden = !!q && !b.dataset.such.includes(q)); $$("section, details", L1).forEach(s => { s.hidden = !!q && !$("[data-such]:not([hidden])", s); if (q && s.tagName === "DETAILS") s.open = true; }); $(".am-nix", L1).hidden = !!$("[data-such]:not([hidden])", L1); };
+  if (inp) { inp.oninput = filtern; if (a.q) filtern(); }
+  if (liste) zaehlen();
+  const schliessen = ansichtZu = () => { const von = a.von; ansicht = null; ansichtZeigen(box, d); (von && $(von, box))?.focus({ preventScroll: true }); };
+  const setzeListe = neu => {
+    if (!neu.length) { a.leer = true; ansichtZeigen(box, d); return; }
+    a.leer = false; merken(); const def = B[d.typ], vorher = def?.gen ? klon(d) : null; d[a.k] = neu;
+    if (def?.gen) { delete d.buch; def.gen(d); AB.anwAbgleich(d, vorher); } geaendert(true);
+  };
+  el.onclick = e => {
+    e.stopPropagation();
+    const bt = e.target.closest("button"); if (!bt) return;
+    const w = bt.dataset.am;
+    if (w === "zu") schliessen();
+    else if (w === "alle") setzeListe(alle.map(x => String(x[0])));
+    else if (w === "keine") setzeListe([]);
+    else if (bt.dataset.v != null) {
+      const v = bt.dataset.v;
+      if (liste) { const s = new Set(an); s.has(v) ? s.delete(v) : s.add(v); setzeListe(alle.map(x => String(x[0])).filter(x => s.has(x))); }
+      else { const o = alle.find(x => String(x[0]) === v); ansicht = null; a.setze(o ? o[0] : v); if ($(".am-ansicht", box)) ansichtZeigen(box, d); $(a.von, box)?.focus({ preventScroll: true }); }
+    }
+  };
+  if (!a.gezeigt) { a.gezeigt = true; (inp && !beruehrung() ? inp : $("[data-am=zu]", el)).focus({ preventScroll: true }); }
+  if (bilder) minisZeichnen(el, d, f, alle);
+}
+/* Kleine Vorschau je Aufgabentyp: derselbe Baustein mit der anderen Auswahl, links oben beginnend; gezeichnet wird erst, was zu sehen ist */
+function miniSvg(d, f, v) {
+  const n = klon(d), def = B[d.typ]; for (const k of ["buch", "tx", "zugSig", "perm", "iv", "frei", "eigen"]) delete n[k];
+  if (d.eigen) delete n.items;
+  n.id = "mini"; n.vq = false; n.niveau = 0; const vorher = klon(n); n[f.k] = v;
+  if (def.gen) { def.gen(n); AB.anwAbgleich(n, vorher); }
+  const W = 176, r = AB.txPause(() => AB.rendere(n, AB.ctxBaustein(AB.ctxBasis(doc), n, W), 1));
+  return `<svg viewBox="-3 -2 ${W * .56} ${W * .56 * .62}" preserveAspectRatio="xMinYMin slice" aria-hidden="true">${r.svg}</svg>`;
+}
+function minisZeichnen(el, d, f, alle) {
+  const io = new IntersectionObserver(es => { for (const x of es) if (x.isIntersecting) { io.unobserve(x.target); const o = alle.find(y => String(y[0]) === x.target.dataset.v); requestAnimationFrame(() => { try { $("i", x.target).innerHTML = miniSvg(d, f, o[0]); } catch { x.target.classList.add("ohne"); } }); } }, { root: $(".am-liste", el), rootMargin: "120px" });
+  $$(".am-karte", el).forEach(k => io.observe(k));
+}
+
+/* Lücken setzen, ohne die Klammern kennen zu müssen: markiertes (oder angetipptes) Wort ein- bzw. wieder ausklammern */
+function lueckeUmschalten(box, k) {
+  const el = $(`.ab-ce[data-k="${k}"], textarea[data-k="${k}"]`, box); if (!el) return;
+  const ersetzen = t => document.execCommand("insertText", false, t), leer = () => meldung("Tippe zuerst ein Wort im Text an oder markiere es");
+  if (el.tagName === "TEXTAREA") {
+    const T = el.value; let a = el.selectionStart, e = el.selectionEnd;
+    if (document.activeElement !== el && a === e && a === T.length) return leer();
+    if (a === e) { while (a > 0 && /[\p{L}\p{N}-]/u.test(T[a - 1])) a--; while (e < T.length && /[\p{L}\p{N}-]/u.test(T[e])) e++; }
+    while (a < e && /\s/.test(T[a])) a++; while (e > a && /\s/.test(T[e - 1])) e--;
+    if (a === e) return leer();
+    let neu = "[" + T.slice(a, e) + "]";
+    if (T[a - 1] === "[" && T[e] === "]") { neu = T.slice(a, e); a--; e++; } else if (/^\[.*\]$/.test(T.slice(a, e))) neu = T.slice(a + 1, e - 1);
+    else if (/[[\]\n]/.test(T.slice(a, e))) return meldung("Bitte nur einzelne Wörter ohne Klammern markieren");
+    el.focus(); el.setSelectionRange(a, e);
+    if (!ersetzen(neu)) { el.setRangeText(neu, a, e, "end"); el.oninput?.(); }
+    return;
+  }
+  const s = getSelection(); if (!s.rangeCount || !el.contains(s.anchorNode)) return leer();
+  if (s.isCollapsed) { s.modify("move", "backward", "word"); s.modify("extend", "forward", "word"); }
+  let t = s.toString(); if (!t.trim() || /\n/.test(t)) return leer();
+  while (/\s$/.test(s.toString())) { const vor = s.toString().length; s.modify("extend", "backward", "character"); if (s.toString().length >= vor) break; }
+  t = s.toString();
+  const r = s.getRangeAt(0), davor = r.startContainer.nodeType === 3 ? r.startContainer.data[r.startOffset - 1] : "", danach = r.endContainer.nodeType === 3 ? r.endContainer.data[r.endOffset] : "";
+  if (davor === "[" && danach === "]") { const q = document.createRange(); q.setStart(r.startContainer, r.startOffset - 1); q.setEnd(r.endContainer, r.endOffset + 1); s.removeAllRanges(); s.addRange(q); ersetzen(t); }
+  else if (/^\[[^[\]]*\]$/.test(t)) ersetzen(t.slice(1, -1));
+  else if (/[[\]]/.test(t)) meldung("Bitte nur einzelne Wörter ohne Klammern markieren");
+  else ersetzen("[" + t + "]");
+}
+
 /* Mehrere Bausteine gewählt: nur, was alle gemeinsam haben */
 function mehrPanel(box, ed) {
   const bs = doc.bs.filter(b => mehr.bs.has(b.id)); if (!bs.length) return;
@@ -923,15 +1212,14 @@ function mehrPanel(box, ed) {
   const prox = new Proxy(bs[0], { set: (t, k, v) => { for (const b of bs) { const vorher = B[b.typ]?.gen && !["anw", "frageText"].includes(k) ? JSON.parse(JSON.stringify(b)) : null; b[k] = v; AB.anwEigenMerken(b, k, v); if (genK.has(k)) { delete b.buch; B[b.typ].gen?.(b); } if (vorher && typeof v !== "number") AB.anwAbgleich(b, vorher); } return true; } });
   const alleStufen = bs.every(b => B[b.typ]?.stufen), alleBreite = bs.every(b => !B[b.typ]?.umbruch);
   const bf0 = bruch(bs[0]), gleicheBreite = bs.every(b => Math.abs(bruch(b) - bf0) < .005);
-  const st0 = bs[0].stufe, gleicheStufe = bs.every(b => b.stufe === st0);
+  const st0 = stufeStand(bs[0]), gleicheStufe = bs.every(b => { const s = stufeStand(b); return s.passt && s.v === st0.v; });
   const nW = bs.filter(kannWuerfeln).length;
   box.innerHTML = eigKopf(IC.mehrfach, bs.length + " Bausteine", "Gemeinsame Einstellungen") + `<div class="ab-eig-inhalt">`
-    + abschn("Gemeinsam", felder(gemein, prox, "b", "mg"))
-    + abschn("Für alle", (alleStufen ? `<div class="ab-f"><label>Schwierigkeit</label><div class="ab-seg" data-mstufe>${FASS.map(([v, n]) => `<button data-v="${v}" class="${gleicheStufe && st0 === v ? "an" : ""}">${n}</button>`).join("")}</div></div>` : "")
-)
+    + abschn("Für alle", (alleStufen ? `<div class="ab-f"><label>Schwierigkeit</label><div class="ab-seg am-voll" data-mstufe>${STUFEN.map(([v, n]) => `<button data-v="${v}" class="${gleicheStufe && st0.passt && st0.v === v ? "an" : ""}">${n}</button>`).join("")}</div></div>` : "")
+      + (() => { const { G } = AB.menue.ordne(bs[0].typ, gemein), W = menueBreite(box); return AB.menue.GRUPPEN.flatMap(([g]) => G[g]).map((f, i) => menueFeld(f, prox, "g" + i, W)).join(""); })())
     + `</div><div class="ab-eig-fuss">${nW ? `<button class="knopf ab-fuss-haupt" data-p="mwuerfel" data-tip="Neu würfeln (R)">${IC.wuerfel}${nW} neu würfeln</button>` : "<span></span>"}<button class="ab-ik" data-p="mweg" data-tip="Alle löschen (Entf)">${IC.muell}</button></div>`;
-  box.dataset.fuer = "";
-  bindeFelder(box, prox, false);
+  box.dataset.fuer = ""; delete box.dataset.sig; ansicht = null; box.classList.remove("am-offen");
+  bindeFelder(box, prox, false); a4Knopf();
   box.onchange = null;
   box.onclick = e => {
     const p = e.target.closest("[data-p]")?.dataset.p;
@@ -939,7 +1227,7 @@ function mehrPanel(box, ed) {
     if (p === "mwuerfel") { alleWuerfeln(new Set(bs.map(b => b.id))); return; }
     if (p === "mweg") { entferneMehr(); return; }
     const bt = e.target.closest("button"); if (!bt) return;
-    if (bt.closest("[data-mstufe]")) { merken(); const v = bt.dataset.v; for (const b of bs) { const def = B[b.typ]; Object.assign(b, JSON.parse(JSON.stringify(def.stufen[v]))); b.stufe = v; b.niveau = { leicht: 1, mittel: 2, knifflig: 3 }[v]; def.gen?.(b); } geaendert(true); }
+    if (bt.closest("[data-mstufe]")) { merken(); const v = bt.dataset.v; for (const b of bs) { const def = B[b.typ]; const vorher = klon(b); stufeSetzen(b, v); delete b.buch; def.gen?.(b); AB.anwAbgleich(b, vorher); } geaendert(true); }
     else if (bt.closest("[data-mbreite]")) { merken(); const v = +bt.dataset.v; let zu = 0; for (const b of bs) { const fm = minBruch(b); b.bf = Math.max(v, fm); delete b.br; if (v < fm) zu++; } if (zu) meldung(zu + (zu === 1 ? " Baustein geht" : " Bausteine gehen") + " nicht so schmal"); geaendert(true); }
     else if (bt.closest("[data-mgr]")) { merken(); const v = bt.dataset.v; for (const b of bs) { if (v === "0") delete b.fs; else { b.fs = Math.round(Math.max(.4, Math.min(2.6, (b.fs || 1) + (v === "+" ? 1 : -1) / ((doc.s.groesse || 15) * 2))) * 1000) / 1000; if (Math.abs(b.fs - 1) < .001) delete b.fs; } } geaendert(true); }
   };
@@ -1155,7 +1443,7 @@ async function fassungen(stufen) {
     for (const b of n.bs) {
       const def = B[b.typ]; b.id = uid();
       if (!def?.stufen?.[v]) continue;
-      Object.assign(b, JSON.parse(JSON.stringify(def.stufen[v]))); b.stufe = v; b.niveau = NIV[v]; delete b.tx;
+      stufeSetzen(b, v); b.niveau = NIV[v]; delete b.tx;
       def.gen?.(b);
     }
     await ABSpeicher.neu(n);
@@ -3349,10 +3637,10 @@ function artTrennen(liste, d) {
 /* ---------- Selbst eintragen (Zahlenmauer, Rechendreieck, Rechenquadrat, Zahlenhaus, Mal-Plus-Haus) ----------
    Zahlen direkt im Blatt eintippen, Tab springt weiter, Enter ergänzt den Rest als Lösung */
 const LEER_WORT = { Mauer: "Leere Mauer", Dreieck: "Leeres Dreieck", Quadrat: "Leeres Quadrat", Haus: "Leeres Haus" };
-function selbstFeldHtml(d) {
+function selbstFeldHtml(d, ohneSchalter) {
   const S = B[d.typ]?.selbst; if (!S) return "";
   const an = !!d.eigen, def = B[d.typ];
-  let h = `<label class="ab-f ab-schalter"><input type="checkbox" data-selbst-art ${an ? "checked" : ""}><span></span><em>Eigene Zahlen</em></label>`;
+  let h = ohneSchalter ? "" : `<label class="ab-f ab-schalter"><input type="checkbox" data-selbst-art ${an ? "checked" : ""}><span></span><em>Eigene Zahlen</em></label>`;
   if (!an) return h;
   if (S.einzeln) {
     const it = d.items?.[0], f = it && S.fertig(d, it);
@@ -3539,10 +3827,13 @@ function vqFeld(d) {
   const h = `<label class="ab-f ab-schalter"><input type="checkbox" data-k="vq" ${d.vq ? "checked" : ""}><span></span><em>QR-Code zum Vorlesen<small>Scannen und die Aufgabenstellung hören</small></em></label>`;
   return d.vq ? h + vorleseWahlHtml(d) : h;
 }
+/* selbst eingetragen: Einstellungen, die nur fürs Erzeugen gelten (Aufbau, Schwierigkeit …), ausblenden */
+function feldSicht(liste, d) {
+  const SB = d?.eigen && (B[d.typ]?.selbst || B[d.typ]?.aktion?.wgArt) ? B[d.typ].selbst || {} : null;
+  return SB ? liste.filter(f => f.t !== "stufe" && !SB.aus?.includes(f.k) && !(f.k === "n" && B[d.typ]?.selbst)) : liste;
+}
 function felder(liste, d, ziel, pre = "abf", kompakt = false) {
-  liste = artTrennen(liste, d);
-  // selbst eingetragen: Einstellungen, die nur fürs Erzeugen gelten (Aufbau, Schwierigkeit …), ausblenden
-  const SB = d?.eigen && (B[d.typ]?.selbst || B[d.typ]?.aktion?.wgArt) ? B[d.typ].selbst || {} : null; if (SB) liste = liste.filter(f => f.t !== "stufe" && !SB.aus?.includes(f.k) && !(f.k === "n" && B[d.typ]?.selbst));
+  liste = feldSicht(artTrennen(liste, d), d);
   return liste.filter(f => !f.wenn || f.wenn(d)).map((f, i) => {
     const id = pre + i, [lt, lh] = teileLabel(f.l), lab = f.l ? `<label for="${id}">${esc(lt)}${lh ? `<small class="ab-hint">${esc(lh)}</small>` : ""}</label>` : "";
     const wert = f.ziel === "doc" ? doc[f.k] : d[f.k];
@@ -3732,10 +4023,11 @@ function feldFokus(key, nurZeigen) {
   for (const box of [$("#abEig"), $("#abBand")]) if (box && feldFokusIn(box, key, nurZeigen)) return;
 }
 function feldFokusIn(box, key, nurZeigen) {
-  const el = $(`.ab-ce[data-k="${key}"], textarea[data-k="${key}"], input[data-k="${key}"]:not([type=checkbox]), [data-katwahl="${key}"], [data-wahl][data-k="${key}"], .ab-seg[data-k="${key}"], [data-mehrliste="${key}"], .ab-lin[data-k="${key}"], input[type=checkbox][data-k="${key}"], .ab-raster [data-zelle]`, box)
+  const el = $(`.ab-ce[data-k="${key}"], textarea[data-k="${key}"], input[data-k="${key}"]:not([type=checkbox]), [data-katwahl="${key}"], [data-wahl][data-k="${key}"], [data-auswahl][data-k="${key}"], [data-mehrliste-k="${key}"], [data-quelle="${key}"], .ab-seg[data-k="${key}"], [data-mehrliste="${key}"], .ab-lin[data-k="${key}"], input[type=checkbox][data-k="${key}"], .ab-raster [data-zelle]`, box)
     || (key === "zellen" ? $(".ab-raster [data-zelle]", box) : null);
-  const f = el?.closest(".ab-f, .ab-band-anw"); if (!f) return false;
+  const f = el?.closest(".ab-f, .ab-band-anw, .am-chip"); if (!f) return false;
   if (box.id === "abEig") {
+    const g = f.closest(".am-gruppe"); if (g) { menueReiter = g.dataset.gruppe; reiterZeigen(box); if (menueReiter === "aussehen" && g.classList.contains("zu")) { ausAuf = true; g.classList.remove("zu"); $(".am-klapp", g)?.setAttribute("aria-expanded", "true"); } }
     // nur im Panel nach oben/unten scrollen – scrollIntoView würde auf dem Handy den ganzen Editor seitwärts schieben
     let sc = f.parentElement; while (sc && sc !== document.body && !(sc.scrollHeight > sc.clientHeight + 1 && /auto|scroll/.test(getComputedStyle(sc).overflowY))) sc = sc.parentElement;
     if (sc && sc !== document.body) { const r = f.getBoundingClientRect(), b = sc.getBoundingClientRect(); sc.scrollTo({ top: sc.scrollTop + r.top - b.top - (b.height - r.height) / 2, behavior: "smooth" }); }
@@ -4586,14 +4878,22 @@ function bindeFelder(box, d, istBaustein) {
     if (istBaustein && ziel(el) === d) AB.anwEigenMerken(d, k, v);
     if (k === "teileWahl") { const z = ziel(el); z.teile = v !== "aus"; if (v !== "aus") z.teileArt = v; } else ziel(el)[k] = v;
     if (k === "klasse" && !istBaustein && AB.KLASSE_BLATT?.[v]) { Object.assign(doc.s, AB.KLASSE_BLATT[v]); AB.setzeLinEigen(doc.s); }
-    if (/^lm/.test(k)) { AB.setzeLinEigen(doc.s); $$(".ab-lin button", box).forEach(bt => { const sv = bt.querySelector("svg"); if (sv) sv.outerHTML = linBild(bt.dataset.v || doc.s.lin || "2"); }); } if (k === "name" && el.dataset.ziel === "doc") { const n = $("#abName"); if (n) n.value = v; } if (k === "titel" && !istBaustein && !doc.name) doc.name = v; nachGen(el); if (vorher && AB.anwAbgleich(d, vorher)) panelNeu = true; geaendert(!!panelNeu); if (!panelNeu) liveNeu(box, d); };
+    if (/^lm/.test(k)) { AB.setzeLinEigen(doc.s); $$(".ab-lin button", box).forEach(bt => { const sv = bt.querySelector("svg"); if (sv) sv.outerHTML = linBild(bt.dataset.v || doc.s.lin || "2"); }); } if (k === "name" && el.dataset.ziel === "doc") { const n = $("#abName"); if (n) n.value = v; } if (k === "titel" && !istBaustein && !doc.name) doc.name = v; nachGen(el); if (vorher && AB.anwAbgleich(d, vorher)) panelNeu = true; geaendert(!!panelNeu); if (!panelNeu) { liveNeu(box, d); if (def?.stufen) stufeAnzeigen(box, d); } };
   $$("input[type=text][data-k], textarea[data-k]", box).forEach(el => el.oninput = () => setze(el, el.dataset.k, el.value, true, false));
-  $$("input[type=number][data-k]", box).forEach(el => el.onchange = el.oninput = () => { const v = parseFloat(el.value); if (isNaN(v)) return; setze(el, el.dataset.k, Math.max(+el.min || -1e9, Math.min(+el.max || 1e9, v)), true, false); });
+  const grenze = (el, v) => Math.max(el.min === "" ? -1e9 : +el.min, Math.min(el.max === "" ? 1e9 : +el.max, v));
+  const zahlZeigen = el => { const z = el.closest(".am-zahl"); if (!z) return; const v = parseFloat(el.value); $$("[data-schritt]", z).forEach(b => b.disabled = b.dataset.schritt < 0 ? el.min !== "" && v <= +el.min : el.max !== "" && v >= +el.max); };
+  $$("input[type=number][data-k]", box).forEach(el => {
+    el.oninput = () => { const v = parseFloat(el.value); if (isNaN(v)) return; setze(el, el.dataset.k, grenze(el, v), true, false); zahlZeigen(el); };
+    // fertig getippt: das Feld zeigt immer, was wirklich gilt (200 bei höchstens 40 wird zu 40, leer wird zum alten Wert)
+    el.onchange = () => { const v = parseFloat(el.value), alt = ziel(el)[el.dataset.k]; el.value = isNaN(v) ? alt ?? el.min : grenze(el, v); if (!isNaN(v) && +alt !== +el.value) setze(el, el.dataset.k, +el.value, true, false); el.dispatchEvent(new CustomEvent("abzahl")); zahlZeigen(el); sichtNeu(); };
+  });
+  /* hängen andere Felder von der Zahl ab, erscheinen oder verschwinden sie sofort */
+  const sichtNeu = () => { if (box.id !== "abEig" || !def || !box.dataset.sig) return; const A = auswahlFelder(); if (A?.d === d && menueSig(A, d, def) !== box.dataset.sig) panelZeigen(); };
   $$("input[data-sl]", box).forEach(sl => {
     const num = sl.parentElement.querySelector("input[type=number]");
     const fuell = () => sl.style.setProperty("--p", ((+sl.value - +sl.min) / (+sl.max - +sl.min) * 100) + "%"), stops = sl.dataset.stops ? sl.dataset.stops.split(",").map(Number) : null;
     sl.oninput = () => { num.value = stops ? stops[+sl.value] : sl.value; fuell(); num.oninput(); };
-    num.addEventListener("input", () => { const x = +num.value; sl.value = stops ? stops.reduce((b, s0, i) => Math.abs(s0 - x) < Math.abs(stops[b] - x) ? i : b, 0) : num.value; fuell(); });
+    for (const art of ["input", "abzahl"]) num.addEventListener(art, () => { const x = +num.value; sl.value = stops ? stops.reduce((b, s0, i) => Math.abs(s0 - x) < Math.abs(stops[b] - x) ? i : b, 0) : num.value; fuell(); });
     /* Klick neben den Griff (auch Rechtsklick): nur ein kleiner Schritt in diese Richtung statt Sprung zur Klickstelle */
     const schritt = e => {
       const r = sl.getBoundingClientRect(), anteil = (+sl.value - +sl.min) / (+sl.max - +sl.min), gx = r.left + 9 + (r.width - 18) * anteil;
@@ -4605,7 +4905,29 @@ function bindeFelder(box, d, istBaustein) {
     sl.addEventListener("pointerdown", e => { if (e.button === 0 && schritt(e)) e.stopPropagation(); });
     sl.addEventListener("contextmenu", e => { if (!schritt(e)) e.preventDefault(); });
   });
-  $$("[data-schritt]", box).forEach(bt => bt.onclick = () => { const inp = bt.parentElement.querySelector("input"); const st = +inp.step || 1; inp.value = Math.max(+inp.min || -1e9, Math.min(+inp.max || 1e9, (parseFloat(inp.value) || 0) + st * +bt.dataset.schritt)); inp.oninput(); });
+  $$("[data-schritt]", box).forEach(bt => {
+    const inp = bt.parentElement.querySelector("input"), ri = +bt.dataset.schritt, stops = inp.dataset.stops?.split(",").map(Number);
+    const weiter = () => {
+      const v = parseFloat(inp.value) || 0, st = +inp.step || 1;
+      const n = stops ? (ri > 0 ? stops.find(x => x > v) : stops.findLast(x => x < v)) ?? v : Math.round((v + st * ri) * 1000) / 1000;
+      if (grenze(inp, n) === v) return false; inp.value = grenze(inp, n); inp.oninput(); return true;
+    };
+    // gedrückt halten zählt weiter
+    let warte = 0, lauf = 0, gehalten = false;
+    const halt = () => { clearTimeout(warte); clearInterval(lauf); warte = lauf = 0; };
+    bt.onpointerdown = e => { if (e.button) return; gehalten = false; halt(); warte = setTimeout(() => { gehalten = true; lauf = setInterval(() => { if (!bt.isConnected || !weiter()) halt(); }, 90); }, 450); };
+    bt.onpointerup = bt.onpointerleave = bt.onpointercancel = () => { halt(); if (gehalten) sichtNeu(); };
+    bt.oncontextmenu = e => e.preventDefault();
+    bt.onclick = () => { if (gehalten) { gehalten = false; return; } weiter(); sichtNeu(); };
+  });
+  $$("[data-quelle]:not([data-quelle=selbst])", box).forEach(seg => seg.onclick = e => { const bt = e.target.closest("button"); if (!bt || !!bt.dataset.v === !!ziel(seg)[seg.dataset.quelle]) return; setze(seg, seg.dataset.quelle, !!bt.dataset.v, false, true); });
+  $$("[data-sternwahl]", box).forEach(seg => seg.onclick = e => { const bt = e.target.closest("button"); if (!bt) return; merken(); d.niveau = +bt.dataset.v; geaendert(true); });
+  $$("[data-auswahl]", box).forEach(bt => bt.onclick = () => {
+    const a = AUSWAHL.get(+bt.dataset.auswahl); if (!a) return;
+    ansicht = { ...a, fuer: d.id, von: "#" + bt.id, q: "", scroll: 0, setze: v => { setze(bt, a.k, v, false, true); if (a.f.t === "katwahl" && istBaustein && d.typ) { const v0 = JSON.stringify(doc.s); kopfFuerBogen(d); if (JSON.stringify(doc.s) !== v0) geaendert(true); } } };
+    ansichtZeigen(box, d);
+  });
+  $$("[data-p^='luecke:']", box).forEach(bt => bt.onpointerdown = bt.onmousedown = e => e.preventDefault());   // Markierung im Text behalten
   $$("input[type=checkbox][data-k]", box).forEach(el => el.onchange = () => setze(el, el.dataset.k, el.checked, false, true));
   $$("select[data-k]", box).forEach(el => el.onchange = () => setze(el, el.dataset.k, el.value, false, true));
   $$(".ab-lin[data-k]", box).forEach(seg => seg.onclick = e => { const bt = e.target.closest("button"); if (!bt) return; setze(seg, seg.dataset.k, bt.dataset.v, false, true); });
@@ -4624,7 +4946,7 @@ function bindeFelder(box, d, istBaustein) {
   });
   $$(".ab-seg[data-stufe]", box).forEach(seg => seg.onclick = e => {
     const bt = e.target.closest("button"); if (!bt || !def?.stufen) return;
-    merken(); const v = bt.dataset.v, vorher = JSON.parse(JSON.stringify(d)); Object.assign(d, JSON.parse(JSON.stringify(def.stufen[v]))); d.stufe = v; d.niveau = { leicht: 1, mittel: 2, knifflig: 3 }[v];
+    merken(); const v = bt.dataset.v, vorher = JSON.parse(JSON.stringify(d)); stufeSetzen(d, v);
     delete d.buch; if (def.gen) def.gen(d); AB.anwAbgleich(d, vorher); geaendert(true);
   });
   $$(".ab-seg[data-breite]", box).forEach(seg => seg.onclick = e => { const bt = e.target.closest("button"); if (!bt) return; merken(); const fm = minBruch(d), v = +bt.dataset.v; d.bf = Math.max(v, fm); delete d.br; if (v < fm) meldung("Schmaler geht dieser Baustein nicht sinnvoll"); geaendert(true); });
@@ -4764,9 +5086,10 @@ function bindeFelder(box, d, istBaustein) {
   // Rechtsklick-Gegenstück zu einem Knopf (z. B. Bauplan-Feld: Klick +1, Rechtsklick −1)
   $$("[data-rechts]", box).forEach(bt => bt.oncontextmenu = e => { e.preventDefault(); const def = B[d.typ], a = bt.dataset.rechts; if (!def?.aktion?.[a]) return; merken(); def.aktion[a](d, bt.dataset); geaendert(true); });
   // Selbst eintragen
-  const sArt = $("[data-selbst-art]", box);
+  const sArt = $("[data-selbst-art], [data-quelle=selbst]", box);
   if (sArt && d.id) {
-    sArt.onchange = () => selbstUmschalten(d, sArt.checked);
+    if (sArt.matches("input")) sArt.onchange = () => selbstUmschalten(d, sArt.checked);
+    else sArt.onclick = e => { const bt = e.target.closest("button"); if (bt) selbstUmschalten(d, bt.dataset.v === "1"); };
     $$("[data-selbst-i]", box).forEach(bt => bt.onclick = e => {
       const w = e.target.closest("[data-selbst-weg]");
       if (w) { e.stopPropagation(); merken(); d.items.splice(+w.dataset.selbstWeg, 1); d.n = d.items.length; geaendert(true); zeigeEig(); return; }
@@ -5432,6 +5755,7 @@ async function einfuegeMenue(ev, seiteEl) {
 function tasten(e) {
   if (!$("#abEditor")) return;
   if (e.key === "Escape" && $(".ab-pop")) return; // Aufklappfenster schließen sich selbst
+  if (e.key === "Escape" && ansicht && $("#abEig .am-ansicht")) { e.preventDefault(); e.stopImmediatePropagation(); ansichtZu(); return; } // erst die Auswahl im Menü, dann das Menü
   if ($(".ab-bro-bg") || $(".ds") || $(".pv")) return; // Baustein-Browser, Designer und Vollbild-Planer haben eigene Tasten
   if ($(".overlay:not([hidden])") && !e.target.closest?.(".ab-galerie")) return;
   const imFeld = e.target.matches?.("input, textarea, select, [contenteditable]");
