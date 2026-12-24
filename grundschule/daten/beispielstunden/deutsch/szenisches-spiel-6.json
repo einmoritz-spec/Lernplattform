@@ -68,7 +68,7 @@
     "diff": {
      "an": true,
      "basis": "auf „fffff“ mit der Hand auf dem Bauch",
-     "erw": "auf einer Luft mit einem ganzen Satz"
+     "erw": "auf einer Luft mit mehreren Sätzen nacheinander, ohne zu pressen"
     }
    },
    {
@@ -106,8 +106,8 @@
     "ab": "III",
     "diff": {
      "an": true,
-     "basis": "auf kurzem Abstand, auf Wunsch zu zweit",
-     "erw": "in der Rolle eines traurigen oder stolzen Königs"
+     "basis": "vom kurzen Abstand an, jeden Satz zweimal",
+     "erw": "vom mittleren Abstand an in der Rolle eines traurigen oder stolzen Königs"
     }
    },
    {
@@ -115,8 +115,8 @@
      "subj": "Die Schülerinnen und Schüler",
      "bed": "als Zuhörende",
      "mass": "freundlich und passend",
-     "inhalt": "dem sprechenden Kind zum Verstandenen eine Rückmeldung",
-     "op": "geben"
+     "inhalt": "dem sprechenden Kind, was sie verstanden haben,",
+     "op": "zurückmelden"
     },
     "kb": "Sprechen",
     "th": [
@@ -145,7 +145,7 @@
     "tz": [
      1
     ],
-    "lehrer": "Setzt eine Papierkrone auf, geht ans andere Ende des Raumes und sagt dreimal „Heute gibt es Kartoffelsuppe“: geflüstert, genuschelt, ruhig und deutlich.\nFragt: „Wann habt ihr mich verstanden?“\nFragt: „Habe ich dabei geschrien?“\nSagt: „Heute werden wir Königinnen und Könige. Man versteht uns bis hinten, und wir schreien nicht.“",
+    "lehrer": "Setzt eine Papierkrone auf, geht ans andere Ende des Raumes und sagt drei verschiedene Sätze, jeden nur einmal: geflüstert „Heute gibt es Kartoffelsuppe“, genuschelt „Morgen gehen wir in den Zoo“, ruhig und deutlich „Am Abend tanzt der König“.\nFragt: „Welchen Satz habt ihr verstanden? Was habe ich gesagt?“\nFragt: „Habe ich dabei geschrien?“\nSagt: „Heute werden wir Königinnen und Könige. Man versteht uns bis hinten, und wir schreien nicht.“",
     "kinder": "Hören mit geschlossenen Augen.\nZeigen mit ein, zwei oder drei Fingern, welcher Versuch es war.\nVermuten: „Der Mund war auf.“, „Du hast langsam geredet.“\nAntworten: „Nein, geschrien hast du nicht.“",
     "medien": [
      {
@@ -158,7 +158,7 @@
       "name": "Sprechspiele"
      }
     ],
-    "kommentar": "Der Vergleich desselben Satzes lenkt das Ohr allein auf die Sprechweise. Die Kinder entdecken selbst, dass „verstehen“ nicht dasselbe ist wie „laut“.",
+    "kommentar": "Jeder Satz ist neu. So kann niemand erraten, was er schon kennt, und nur die Sprechweise entscheidet. Die Kinder entdecken selbst, dass „verstehen“ nicht dasselbe ist wie „laut“.",
     "kommentarAp": "Die Krone macht die Lehrkraft zur Spielfigur. Kein Kind muss zu Beginn allein sprechen."
    },
    {
@@ -202,11 +202,11 @@
     "teile": [
      {
       "n": "Basis",
-      "t": "Pustet auf „fffff“ und zählt nicht selbst."
+      "t": "Pustet auf „fffff“, die Hand liegt auf dem Bauch. Das Partnerkind zählt."
      },
      {
       "n": "Erweitert",
-      "t": "Sagt auf einer Luft „Die Maus sitzt im Haus“ und prüft, ob noch Luft übrig ist."
+      "t": "Spricht auf einer Luft so viele Bühnensätze wie möglich, ruhig und ohne zu pressen, und zählt sie an den Fingern."
      }
     ]
    },
@@ -256,7 +256,7 @@
      4
     ],
     "lehrer": "Hat in der Aula oder Turnhalle sechs Bahnen mit je drei Klebestrichen vorbereitet (etwa 2, 4 und 7 Meter vom Sprecherstrich).\nMacht mit einem Kind vor: heimlich eine Karte ziehen, Satz sprechen, das hörende Kind zeigt Tier und Ort mit den Händen.\nSagt: „Stimmt es, geht das hörende Kind einen Strich weiter. Stimmt es nicht: Mund größer, Luft holen, anschauen. Schreien zählt nicht.“\nLässt erst die eine, dann die andere Hälfte spielen.",
-    "kinder": "Ziehen geheim eine Karte und sprechen den Satz.\nZeigen als Hörende mit zwei Zeichen, was sie verstanden haben.\nVergleichen mit der Karte und gehen einen Strich weiter.\nTauschen nach dem dritten Strich die Rollen.\nDie wartenden Paare stehen an den Seiten und achten auf den Mund.",
+    "kinder": "Ziehen geheim eine Karte und sprechen den Satz.\nZeigen als Hörende mit zwei Zeichen, was sie verstanden haben.\nVergleichen mit der Karte und gehen einen Strich weiter.\nTauschen nach dem dritten Strich die Rollen.\nJedes wartende Paar stellt sich neben eine Bahn, schaut dem sprechenden Kind auf den Mund und zeigt nach jedem Satz mit dem Daumen: Mund weit genug?",
     "medien": [
      {
       "typ": "karten",
@@ -280,18 +280,18 @@
      "Sprich deinen Satz so, dass dein Kind ihn bis hinten versteht. Nicht schreien.",
      "Zu zweit, erst sechs Paare, dann die anderen sechs",
      "Luft holen, großer Mund, anschauen",
-     "Fertig, wenn beide Kinder bis zum dritten Strich gespielt haben.",
+     "Fertig, wenn beide Kinder den letzten Strich geschafft haben oder die Zeit um ist.",
      "Das hörende Kind zeigt Tier und Ort",
      "Hör-Bahn-Spiel"
     ],
     "teile": [
      {
       "n": "Basis",
-      "t": "Beginnt am ersten Strich und darf den Satz mit dem Partnerkind vorher leise gemeinsam sprechen."
+      "t": "Beginnt am ersten Strich und darf jeden Satz zweimal sagen."
      },
      {
       "n": "Erweitert",
-      "t": "Spricht wie ein trauriger oder stolzer König und wird trotzdem am dritten Strich verstanden."
+      "t": "Das hörende Kind beginnt gleich am zweiten Strich. Das sprechende Kind spricht wie ein trauriger oder stolzer König und wird trotzdem verstanden."
      }
     ]
    },
@@ -309,7 +309,7 @@
      4,
      5
     ],
-    "lehrer": "Markiert eine „Bühne“ aus zwei Bänken oder einem Teppich und setzt die Klasse weit hinten hin.\nSagt: „Wer mag, kommt als König oder Königin, zieht eine Karte und verkündet den Satz.“\nZählt nach jedem Satz „eins, zwei, drei“, dann zeigen alle Tier und Ort.\nFragt kurz: „Was hat geholfen?“\nBietet an: allein, zu zweit oder die ganze Bahn im Chor.",
+    "lehrer": "Markiert eine „Bühne“ mit Kreppband auf dem Boden und setzt die Klasse weit hinten hin.\nSagt: „Wer mag, kommt als König oder Königin, zieht eine Karte und verkündet den Satz.“\nZählt nach jedem Satz „eins, zwei, drei“, dann zeigen alle Tier und Ort.\nFragt kurz: „Was hat geholfen?“\nBietet an: allein, zu zweit oder die ganze Bahn im Chor.",
     "kinder": "Kommen auf die Bühne, holen Luft, schauen ans Ende des Raumes und sprechen.\nZeigen als Publikum mit den Händen, was sie verstanden haben.\nLoben: „Ich habe die Katze gut gehört.“",
     "medien": [
      {
@@ -358,8 +358,8 @@
    }
   ],
   "material": "1 Papierkrone\n24 Papierstreifen, je 3 × 20 cm, und 4 Ersatzstreifen\nKreppband für 6 Bahnen mit je 3 Strichen\n24 kleine Steine\nAula, Turnhalle oder ein anderer Raum mit mindestens 10 m Länge",
-  "notizen": "Plan B\n– Kein großer Raum: Tische an die Wand und quer durchs Klassenzimmer spielen, Striche bei etwa 2, 4 und 6 Metern.\n– Zu laut in den Bahnen: nur drei Paare gleichzeitig, die anderen zeigen als Publikum mit.\n– Zeit knapp: nur zwei Striche.\n\nErwartete Ergebnisse\n– „Mund auf“, „langsam“, „erst Luft“, „hingucken“. Manche Kinder rufen zunächst. Dann selbst leiser und deutlicher vormachen.\n\nSicherheit und Organisation\n– Nicht rennen, auf den Strichen stehen bleiben, rückwärts nur gehen, wenn hinter dem Kind frei ist.\n– Heisere Kinder sprechen nicht laut, sie zeigen als Publikum oder ziehen die Karten.\n– Stimmübungen kurz halten, zwischendurch trinken lassen.\n– Kinder mit Hör- oder Sprechschwierigkeiten: Ablauf mit Förderkraft oder Sprachtherapie absprechen.",
-  "sachanalyse": "Eine Stimme, die trägt\n– Vielen Kindern fällt erst beim Vorlesen oder Aufsagen vor der Klasse auf, dass sie zu leise sprechen [[groeger20]]\n– Der Hinweis „Sprich lauter“ hilft oft nicht, die Stimme wird dann weiter strapaziert bis hin zum Schreien [[groeger20]]\n– Zum lauten Sprechen gehören eine deutliche Aussprache und ein gestütztes Sprechen mit gesteuerter Ein- und Ausatmung [[groeger20]]\n– Dass man auf die Aussprache achten muss, zeigt sich unter Umständen erst bei einem Theaterstück [[groeger20]]\nStimme als Theatermittel\n– Bei Theateraufführungen sind unter anderem Körpersprache und Sprechweise wichtige Mittel [[spin10 211]]\n– Sprechweisen lassen sich im Chor erproben, das kann gerade in unteren Klassen Sprechhemmungen abbauen [[spin10 231–235]]\n– Haltungen und Bewegungen kann auch die ganze Klasse auf dem Korridor oder in der Pausenhalle erproben [[spin10 231–235]]\n– Szene und Aufführung sind Formen des szenischen Sprechens und Spielens [[kmkdp22 13]]\nZutrauen aufbauen\n– Kindern mit wenig sprachlichem Zutrauen helfen angepasste Anforderungen und Hilfen, die sie selbst wählen können [[sks 57]]\n– Für Klasse 1/2 gehört zum szenischen Spiel, sich in eine Rolle hineinzuversetzen und sie zu gestalten [[sks 14]]",
+  "notizen": "Plan B\n– Kein großer Raum: Tische an die Wand und quer durchs Klassenzimmer spielen, Striche bei etwa 2, 4 und 6 Metern.\n– Zu laut in den Bahnen: nur drei Paare gleichzeitig, die anderen zeigen als Publikum mit.\n– Zeit knapp: nur zwei Striche.\n\nErwartete Ergebnisse\n– „Mund auf“, „langsam“, „erst Luft“, „hingucken“. Manche Kinder rufen zunächst. Dann selbst leiser und deutlicher vormachen.\n\nSicherheit und Organisation\n– Die ganze Stunde findet im großen Raum statt. So entfällt der Umzug.\n– Nicht rennen, auf den Strichen stehen bleiben, rückwärts nur gehen, wenn hinter dem Kind frei ist.\n– Heisere Kinder sprechen nicht laut, sie zeigen als Publikum oder ziehen die Karten.\n– Stimmübungen kurz halten, zwischendurch trinken lassen.\n– Kinder mit Hör- oder Sprechschwierigkeiten: Ablauf mit Förderkraft oder Sprachtherapie absprechen.",
+  "sachanalyse": "Eine Stimme, die trägt\n– Vielen Kindern fällt erst beim Vorlesen oder Aufsagen vor der Klasse auf, dass sie zu leise sprechen [[groeger20]]\n– Der Hinweis „Sprich lauter“ hilft oft nicht, die Stimme wird dann weiter strapaziert bis hin zum Schreien [[groeger20]]\n– Zum lauten Sprechen gehören eine deutliche Aussprache und ein gestütztes Sprechen mit gesteuerter Ein- und Ausatmung [[groeger20]]\n– Dass man auf die Aussprache achten muss, zeigt sich unter Umständen erst bei einem Theaterstück [[groeger20]]\nStimme als Theatermittel\n– Bei Theateraufführungen sind unter anderem Körpersprache und Sprechweise wichtige Mittel [[spin10 211]]\n– Sprechweisen lassen sich im Chor erproben, das kann gerade in unteren Klassen Sprechhemmungen abbauen [[spin10 231–235]]\n– Szene und Aufführung sind Formen des szenischen Sprechens und Spielens [[kmkdp22 13]]\nZutrauen aufbauen\n– Kindern mit wenig sprachlichem Zutrauen helfen angepasste Anforderungen und Hilfen, die sie selbst wählen können [[sks 57]]\n– Für Klasse 1/2 gehört zum szenischen Spiel, sich in eine Rolle hineinzuversetzen und sie zu gestalten [[sks 14]]",
   "lernvoraussetzungen": "Die Kinder können kurze Sätze nachsprechen und einfache Spielregeln befolgen. Lesen ist nicht nötig, alle Karten zeigen Bilder.",
   "lv": {
    "vw": [
@@ -543,7 +543,7 @@
     "gr": "mittel",
     "stufe": "",
     "saetze": 1,
-    "text": "Hörprobe (dreimal der Satz „Heute gibt es Kartoffelsuppe.“):\n1. flüsternd\n2. genuschelt, Mund fast zu\n3. ruhig, deutlich, nicht laut gerufen\n\nBauchluft:\nffffff (Streifen bleibt schräg)\nssssss (wie eine Schlange)\nsch, sch, sch (wie eine Lok)\n\nMundturnen:\nKauen wie mit einem großen Kaugummi (ohne Kaugummi)\nGähnen\nLippen flattern lassen: brrr\nPa, pe, pi, po, pu\n\nBühnensätze:\nDie Maus sitzt im Haus.\nDie Maus sitzt im Schuh.\nDie Katze sitzt im Haus.\nDie Katze sitzt im Schuh.\nDer Hund sitzt im Haus.\nDer Hund sitzt im Schuh.\n\nZeigen ohne Worte:\nMaus: zwei runde Hände als große Ohren\nKatze: Finger als Schnurrhaare an den Wangen\nHund: Hände als Schlappohren hängen lassen\nHaus: Hände als spitzes Dach über dem Kopf\nSchuh: auf den eigenen Schuh zeigen"
+    "text": "Hörprobe (drei Sätze, jeden nur einmal):\n1. flüsternd: „Heute gibt es Kartoffelsuppe.“\n2. genuschelt, Mund fast zu: „Morgen gehen wir in den Zoo.“\n3. ruhig, deutlich, nicht laut gerufen: „Am Abend tanzt der König.“\n\nBauchluft:\nffffff (Streifen bleibt schräg)\nssssss (wie eine Schlange)\nsch, sch, sch (wie eine Lok)\n\nMundturnen:\nKauen wie mit einem großen Kaugummi (ohne Kaugummi)\nGähnen\nLippen flattern lassen: brrr\nPa, pe, pi, po, pu\n\nBühnensätze:\nDie Maus sitzt im Haus.\nDie Maus sitzt im Schuh.\nDie Katze sitzt im Haus.\nDie Katze sitzt im Schuh.\nDer Hund sitzt im Haus.\nDer Hund sitzt im Schuh.\n\nZeigen ohne Worte:\nMaus: zwei runde Hände als große Ohren\nKatze: Finger als Schnurrhaare an den Wangen\nHund: Hände als Schlappohren hängen lassen\nHaus: Hände als spitzes Dach über dem Kopf\nSchuh: auf den eigenen Schuh zeigen"
    }
   ],
   "ziele": [
@@ -551,7 +551,7 @@
    "Die Schülerinnen und Schüler können beim Atemspiel mit dem Papierstreifen ruhig und gleichmäßig die Atemluft lange ausströmen lassen.",
    "Die Schülerinnen und Schüler können beim Mundturnen und Chorsprechen mit deutlichen Mundbewegungen die Bühnensätze nachsprechen.",
    "Die Schülerinnen und Schüler können in den Hör-Bahnen auf wachsenden Abstand ohne zu schreien und für das Partnerkind verständlich den gezogenen Satz sprechen.",
-   "Die Schülerinnen und Schüler können als Zuhörende freundlich und passend dem sprechenden Kind zum Verstandenen eine Rückmeldung geben."
+   "Die Schülerinnen und Schüler können als Zuhörende freundlich und passend dem sprechenden Kind, was sie verstanden haben, zurückmelden."
   ],
   "reserve": {
    "phase": "Didaktische Reserve: Das Gefühle-Echo",
@@ -578,11 +578,11 @@
    "gegenwart": "Erstklässler sagen im Morgenkreis oft so leise etwas, dass jemand „Lauter!“ ruft. Dann wird gebrüllt oder gar nichts mehr gesagt. In der Stunde erfahren sie, was statt Brüllen hilft.",
    "zukunft": "Beim Vorlesen, beim Gedichtvortrag und bei jeder Aufführung brauchen die Kinder Atem, deutlichen Mund und Blick in den Raum. In Klasse 3 und 4 kommen Betonung, Pause und Tempo dazu.",
    "struktur": "Ob ein Satz ankommt, hängt von der Atemluft, der Bewegung des Mundes, der Blickrichtung und dem Abstand ab. Größerer Abstand verlangt mehr Luft und deutlicheren Mund. Das Verstehen des Gegenübers zeigt, ob es gereicht hat.",
-   "zugang": "Der Vergleich von geflüstert, genuschelt und deutlich macht die Frage sofort spürbar. Der Papierstreifen zeigt den unsichtbaren Atem, und das Partnerkind zeigt mit den Händen, was angekommen ist.",
+   "zugang": "Der Vergleich von geflüstert, genuschelt und deutlich gesprochenen Sätzen macht die Frage sofort spürbar. Der Papierstreifen zeigt den unsichtbaren Atem, und das Partnerkind zeigt mit den Händen, was angekommen ist.",
    "reduktion": "Ausgewählt sind Atem, Mund und Blick. Zwerchfell, Stimmbänder, Resonanz und Körperspannung bleiben ohne Fachwort. „Bauchluft“ ist eine Vereinfachung: Die Luft strömt in die Lunge, der Bauch wölbt sich, weil das Zwerchfell tiefer geht. Für die Kinder zählt das Gefühl mit der Hand.",
    "methodik": "Erst werden Atem und Mund einzeln geübt, dann im Spiel auf Abstand gebraucht. Ein Vorsprechen aller nacheinander würde lange Wartezeiten bringen. Sechs Paare zugleich geben jedem Kind mehrere Versuche, und das Raten ohne Kenntnis des Satzes ersetzt ein Lob der Lehrkraft durch echtes Verstehen.",
-   "diff": "Alle atmen, sprechen und hören. Basis beginnt auf kurzem Abstand und darf zu zweit oder im Chor sprechen. Erweitert spricht als trauriger oder stolzer König. Ruft oder presst ein Kind, holt die Lehrkraft es auf den ersten Strich zurück und macht Luftholen und großen Mund noch einmal vor.",
-   "schwierig": "Ein Kind schreit, um zu gewinnen: Die Lehrkraft sagt, dass nur ein ruhig gesprochener Satz zählt, und macht den Unterschied vor. Sechs Paare übertönen sich: Sie sprechen nacheinander auf ein Zeichen. Ein Kind will nicht sprechen: Es zieht Karten, zeigt als Publikum oder spricht mit dem Partnerkind zusammen."
+   "diff": "Alle atmen, sprechen und hören. Basis beginnt auf kurzem Abstand, darf in den Bahnen jeden Satz zweimal sagen und auf der Bühne zu zweit oder im Chor sprechen. Erweitert beginnt am zweiten Strich und spricht als trauriger oder stolzer König. Ruft oder presst ein Kind, holt die Lehrkraft es auf den ersten Strich zurück und macht Luftholen und großen Mund noch einmal vor.",
+   "schwierig": "Ein Kind schreit, um zu gewinnen: Die Lehrkraft sagt, dass nur ein ruhig gesprochener Satz zählt, und macht den Unterschied vor. Sechs Paare übertönen sich: Sie sprechen nacheinander auf ein Zeichen. Ein Kind will vor allen nicht sprechen: Es spielt nur in der Bahn, zieht auf der Bühne die Karte oder spricht im Chor."
   }
  },
  "blaetter": []

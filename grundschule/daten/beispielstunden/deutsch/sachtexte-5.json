@@ -115,7 +115,7 @@
      "subj": "Die Schülerinnen und Schüler",
      "bed": "im Abschlussgespräch",
      "mass": "mit einem Beispiel",
-     "inhalt": "wann man im Inhalt und wann im Register sucht",
+     "inhalt": "den Unterschied zwischen Inhaltsverzeichnis und Register",
      "op": "erklären"
     },
     "th": [
@@ -360,7 +360,7 @@
      },
      {
       "typ": "frei",
-      "name": "Karteikasten mit Abc-Reitern"
+      "name": "Ordner mit Abc-Register, Locher, Abc-Streifen aus Tapete"
      }
     ],
     "kommentar": "Das Zuklappen verhindert bloßes Abschreiben. Die Fundstelle gehört dazu, damit andere nachlesen und prüfen können.",
@@ -386,7 +386,7 @@
     ]
    },
    {
-    "phase": "Reflexion: Der Lexikonkasten",
+    "phase": "Reflexion: Unser Lexikon",
     "min": 10,
     "soz": [
      "kl"
@@ -400,12 +400,12 @@
      2,
      5
     ],
-    "lehrer": "Sagt: „Legt eure Karten nach dem Abc in den Kasten.“ Ein Kind bringt nach dem anderen die Karte zum passenden Buchstaben.\nBittet ein Kind, eine fremde Karte zu finden und die Seite zu nennen.\nFragt: „Wann nimmst du den Inhalt, wann das Register?“\nDaumenprobe: „Ich kann in einem Buch eine Antwort finden, ohne alles zu lesen.“",
-    "kinder": "Ordnen ihre Karte im Kasten ein.\nSuchen eine fremde Karte, zum Beispiel unter I.\nAntworten: „Den Inhalt für ein ganzes Tier, das Register für ein kleines Wort.“\nZeigen mit dem Daumen.",
+    "lehrer": "Rollt den Abc-Streifen aus: „Legt eure Karte unter den Buchstaben, mit dem euer Stichwort anfängt.“\nBittet ein Kind, eine fremde Karte zu finden und die Seite zu nennen.\nFragt: „Wann nimmst du den Inhalt, wann das Register?“\nDaumenprobe: „Ich kann in einem Buch eine Antwort finden, ohne alles zu lesen.“ Sammelt die Karten in der Abc-Reihe in den Lexikonordner.",
+    "kinder": "Legen alle gleichzeitig ihre Karte an den Buchstaben.\nSuchen eine fremde Karte, zum Beispiel unter I.\nAntworten: „Den Inhalt für ein ganzes Tier, das Register für ein kleines Wort.“\nZeigen mit dem Daumen.",
     "medien": [
      {
       "typ": "frei",
-      "name": "Karteikasten mit Abc-Reitern"
+      "name": "Ordner mit Abc-Register, Locher, Abc-Streifen aus Tapete"
      },
      {
       "typ": "karten",
@@ -413,11 +413,11 @@
       "name": "Tafelbild"
      }
     ],
-    "kommentar": "Das Einsortieren wendet das Abc noch einmal an. Die Frage nach Inhalt oder Register fasst die Entscheidung in Worte.",
-    "kommentarAp": "Die eigene Karte steht im Kasten der Klasse: Jedes Kind hat etwas beigetragen."
+    "kommentar": "Das Hinlegen wendet das Abc noch einmal an und zeigt auf einen Blick das Lexikon der Klasse. Die Frage nach Inhalt oder Register fasst die Entscheidung in Worte.",
+    "kommentarAp": "Die eigene Karte steht im Lexikon der Klasse: Jedes Kind hat etwas beigetragen."
    }
   ],
-  "material": "1 dickes Tierbuch mit Inhaltsverzeichnis\n12 Sachbücher über Tiere (Bücherei oder Bücherkiste), die meisten mit Register\nKarteikasten mit Abc-Reitern\n24 Lineale",
+  "material": "1 dickes Tierbuch mit Inhaltsverzeichnis\n12 Sachbücher über Tiere (Bücherei oder Bücherkiste), die meisten mit Register\nOrdner mit Abc-Register, Locher, Abc-Streifen aus Tapete\n24 Lineale",
   "notizen": "Plan B\n– Kaum Bücher mit Register: Die Klasse sucht über Inhalt und Bilder, das Register wird mit den Karten geübt.\n– Zeit knapp: Lexikonkarte mit nur einem Satz, Einsortieren am nächsten Tag.\n\nErwartete Ergebnisse\n– Blatt: Seiten 4 und 16, dann Die Biene 28, Der Igel 22, Die Katze 10, Aufgabe 3 Seite 15.\n– Register: Stachel 23, Futter 6, 12, 18, 24, Futter vom Igel steht auf Seite 24.\n\nOrganisation\n– Bücher vorher durchsehen: Seiten fehlen nicht, Fragen sind lösbar.\n– Abc-Streifen an der Tafel lassen.",
   "lernvoraussetzungen": "Die Kinder lesen kurze Sätze und Wörter, kennen das Abc und können Zahlen bis 100 lesen. Manche brauchen Lineal oder Partner, um die Zeile zu halten.",
   "lv": {
@@ -476,7 +476,7 @@
   },
   "vorher": [
    {
-    "t": "12 Tierbücher mit Inhaltsverzeichnis, die meisten mit Register, aus der Bücherei leihen",
+    "t": "12 Tierbücher mit Inhaltsverzeichnis leihen, die meisten mit Register, von den häufigsten Tieren je zwei Bücher",
     "tage": 7
    },
    {
@@ -488,7 +488,7 @@
     "tage": 1
    },
    {
-    "t": "Karteikasten mit Abc-Reitern bereitstellen",
+    "t": "Ordner mit Abc-Register und Locher bereitlegen, auf einen Streifen Tapete groß das Abc schreiben",
     "tage": 0
    }
   ],
@@ -499,7 +499,7 @@
     "art": "karten",
     "gr": "klein",
     "stufe": "basis",
-    "saetze": 6,
+    "saetze": 8,
     "liste": [
      {
       "v": "Biene 28"
@@ -527,7 +527,7 @@
     "art": "karten",
     "gr": "klein",
     "stufe": "erw",
-    "saetze": 6,
+    "saetze": 8,
     "liste": [
      {
       "v": "Biene 28"
@@ -671,7 +671,7 @@
   },
   "dida": {
    "exemplar": "Der Weg zur Seite im Tierbuch steht für jedes Nachschlagen: im Lexikon, im Wörterbuch, im Glossar oder in einer Suchmaschine mit Stichwort. Wer das Stichwort wählt und den Wegweiser nutzt, muss nicht alles lesen.",
-   "gegenwart": "Die Kinder haben Sachbücher über Tiere und blättern darin nach Bildern. Fragen wie „Was frisst der Igel?“ kommen beim Spielen draußen und in Sachunterricht vor. Das Inhaltsverzeichnis sehen sie oft, nutzen es aber selten.",
+   "gegenwart": "Die Kinder haben Sachbücher über Tiere und blättern darin nach Bildern. Fragen wie „Was frisst der Igel?“ kommen beim Spielen draußen und im Sachunterricht vor. Das Inhaltsverzeichnis sehen sie oft, nutzen es aber selten.",
    "zukunft": "Aus dem Suchen im Buch wird später das Recherchieren in Bibliothek und Netz. Wer Stichwörter bildet und Fundstellen notiert, kann Informationen prüfen und eigene Texte belegen. Die Lexikonkarte bereitet den Sachtext vor.",
    "struktur": "Eine Frage führt zum Stichwort, das Stichwort zum Wegweiser, der Wegweiser zur Seite. Der Inhalt ordnet nach der Reihenfolge des Buches, das Register nach dem Abc. Je kleiner das Gesuchte, desto eher hilft das Register.",
    "zugang": "Der Wettlauf zwischen Blättern und Inhalt macht den Nutzen sofort erfahrbar. Die Kinder bauen das Register selbst und erleben, wozu die Abc-Ordnung dient. Die eigene Suchfrage gibt dem Nachschlagen einen Grund.",
@@ -680,13 +680,13 @@
    "diff": "Alle suchen eine Antwort und schreiben eine Karte. Basis: sechs Stichwörter, Inhalt und Bilder, ein Satz. Erweitert: elf Stichwörter, Register, zwei Sätze und Vergleich in einem zweiten Buch. Entschieden wird beim ersten Blatt: Wer beim Zeilenlesen verrutscht, bekommt das Lineal und bleibt beim Inhalt.",
    "schwierig": "Ein Kind sucht das ganze Wort „Was frisst der Igel“ im Register: nach dem wichtigsten Wort fragen, Igel oder Futter. Seitenzahlen werden mit Kapitelnummern verwechselt: Zahl rechts am Rand zeigen. Beim Schreiben wird abgeschrieben: Buch zu und dem Partner erzählen lassen."
   },
-  "sachanalyse": "Wegweiser im Buch\n– Sachbücher, Wörterbücher und Tabellen gehören zu den Sach- und Gebrauchstexten, mit denen Kinder sich informieren [[lpdlsa26 20]]\n– Zum Buchwissen gehören Autorin und Autor, Titel, Überschrift und Inhaltsverzeichnis [[lpdlsa26 20]]\n– Glossar und Register gehören in Klassenstufe 3 und 4 zum Grundwissen über Texte [[lpdlsa26 29]]\n– Gezielt nach Informationen suchen heißt kursorisches Lesen [[lpdlsa26 28]]\n– Überschriften, Zwischenüberschriften, Absätze und Abbildungen helfen beim Orientieren [[lpdlsa26 28]]\nSuchen und Verstehen\n– Vor dem Lesen erfassen Kinder Überschrift und Tabellen und stellen Fragen an den Text [[lpdth26 25]]\n– Beim Lesen finden sie Informationen und belegen sie mit Textstellen [[lpdth26 25]]\n– Kinder recherchieren mit Schlagwörtern [[lpdth26 28]]\n– Lesende verbinden die Inhalte eines Textes aktiv mit ihrem Vor- und Weltwissen [[bmbflese]]\nEigene Einträge\n– Lexikonartikel gehören zu den informierenden Texten [[kmkdp22 18]]\n– Kinder schreiben selbst Lexikoneinträge [[kmkdp22 15]]",
+  "sachanalyse": "Wegweiser im Buch\n– Sachbücher, Wörterbücher und Tabellen gehören zu den Sach- und Gebrauchstexten, mit denen Kinder sich informieren [[lpdlsa26 20]]\n– Zum Buchwissen gehören Autorin und Autor, Titel, Überschrift und Inhaltsverzeichnis [[lpdlsa26 20]]\n– Der Lehrplan Deutsch in Sachsen-Anhalt ordnet Glossar und Register dem Textwissen der Klassen 3 und 4 zu [[lpdlsa26 29]]\n– Gezielt nach Informationen suchen heißt kursorisches Lesen [[lpdlsa26 28]]\n– Überschriften, Zwischenüberschriften, Absätze und Abbildungen helfen beim Orientieren [[lpdlsa26 28]]\nSuchen und Verstehen\n– Der Thüringer Lehrplan nennt für die Zeit vor dem Lesen, Überschrift und Tabellen zu erfassen und Fragen an den Text zu stellen [[lpdth26 25]]\n– Beim Lesen sollen Kinder Informationen finden und mit Textstellen belegen [[lpdth26 25]]\n– Kinder recherchieren mit Schlagwörtern [[lpdth26 28]]\n– Lesende verbinden die Inhalte eines Textes aktiv mit ihrem Vor- und Weltwissen [[bmbflese]]\nEigene Einträge\n– Lexikonartikel gehören zu den informierenden Texten [[kmkdp22 18]]\n– Kinder schreiben selbst Lexikoneinträge [[kmkdp22 15]]",
   "ziele": [
    "Die Schülerinnen und Schüler können im Inhaltsverzeichnis richtig zu Fragen das Kapitel und die Seite finden.",
    "Die Schülerinnen und Schüler können mit Stichwortkarten nach dem Abc Wörter zu einem Register ordnen.",
    "Die Schülerinnen und Schüler können in einem echten Sachbuch selbstständig zu einer eigenen Frage ein Stichwort und die Seite bestimmen.",
    "Die Schülerinnen und Schüler können nach dem Schließen des Buches mit eigenen Worten eine Lexikonkarte mit Fundstelle schreiben.",
-   "Die Schülerinnen und Schüler können im Abschlussgespräch mit einem Beispiel wann man im Inhalt und wann im Register sucht erklären."
+   "Die Schülerinnen und Schüler können im Abschlussgespräch mit einem Beispiel den Unterschied zwischen Inhaltsverzeichnis und Register erklären."
   ]
  },
  "blaetter": [

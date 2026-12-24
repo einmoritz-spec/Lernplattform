@@ -114,7 +114,7 @@
    {
     "teile": {
      "subj": "Die Schülerinnen und Schüler",
-     "bed": "beim Spielen und Zuschauen",
+     "bed": "beim Spielen des Angst-Moments",
      "mass": "erkennbar",
      "inhalt": "Neles versteckte Angst mit Stimme, Blick und Bewegung",
      "op": "darstellen"
@@ -165,7 +165,7 @@
    },
    {
     "phase": "Verstehen: Wer weiß was?",
-    "min": 14,
+    "min": 12,
     "soz": [
      "ea",
      "pa"
@@ -178,7 +178,7 @@
     "tz": [
      1
     ],
-    "lehrer": "Verteilt das Blatt und drei Buntstifte: blau, grün, rot.\nSagt: „Unterstreicht blau, was man sehen kann, grün, was man hören kann. Kreist rot ein, was nur der Erzähler weiß.“\nFragt nach 6 Minuten: „Wie viele grüne Stellen habt ihr? Warum keine?“\nÜbersetzt mit der Klasse Satz 1: „Frau Berg ruft: Nele, du bist dran!“ Schreibt darunter: Regieanweisung, in Klammern, wird nicht mitgesprochen.",
+    "lehrer": "Verteilt das Blatt und drei Buntstifte: blau, grün, rot.\nSagt: „Unterstreicht blau, was man sehen kann, grün, was man hören kann. Kreist rot ein, was nur der Erzähler weiß.“\nFragt nach 5 Minuten: „Wie viele grüne Stellen habt ihr? Warum keine?“\nÜbersetzt mit der Klasse Satz 1: „Frau Berg ruft: Nele, du bist dran!“ Schreibt darunter: Regieanweisung, in Klammern, wird nicht mitgesprochen.",
     "kinder": "Lesen die vier Sätze still und markieren allein.\nVergleichen mit dem Nachbarkind und streiten über „blass“.\nEntdecken: „Niemand sagt etwas. Fast alles weiß nur der Erzähler.“\nFüllen die Tabelle aus Aufgabe 1 aus: Ort, Figuren, Requisiten, Problem.",
     "medien": [
      {
@@ -194,7 +194,7 @@
     "kommentar": "Die Farben zeigen, was auf der Bühne fehlt. Die Kinder finden selbst heraus, warum ein Stück Rede, Tun und Dinge braucht.",
     "kommentarAp": "Erst allein, dann zu zweit. Uneinigkeit über eine Farbe ist ein guter Gesprächsanlass.",
     "auftrag": [
-     "14 Minuten",
+     "12 Minuten",
      "Markiert, was man sehen, hören oder nur wissen kann. Füllt dann die Tabelle aus.",
      "Erst allein, dann zu zweit",
      "Die Geschichte auf dem Blatt, Nachbarkind",
@@ -289,7 +289,7 @@
    },
    {
     "phase": "Schreibwerkstatt: Unsere Szene",
-    "min": 14,
+    "min": 16,
     "soz": [
      "ga"
     ],
@@ -323,7 +323,7 @@
     "kommentar": "Das Zusammenlegen zwingt zum Auswählen und Begründen. Der Hinweis auf die fremde Gruppe macht Genauigkeit nötig.",
     "kommentarAp": "Jedes Paar bringt eigene Sätze mit, so hat niemand nichts beizutragen. Schreiben darf wechseln.",
     "auftrag": [
-     "14 Minuten",
+     "16 Minuten",
      "Schreibt ein Stück aus 8 bis 12 Zeilen. Eine andere Gruppe spielt genau, was dasteht.",
      "Vierergruppe aus zwei Paaren",
      "Eure Dialoge, Regiewörter, Tafelbild",
@@ -334,7 +334,7 @@
     "teile": [
      {
       "n": "Basis",
-      "t": "Ergänzen im halb fertigen Stück Rede und zwei Regieanweisungen."
+      "t": "Ergänzen im halb fertigen Stück die Redezeilen und drei Regieanweisungen."
      },
      {
       "n": "Erweitert",
@@ -411,7 +411,7 @@
      4,
      5
     ],
-    "lehrer": "Sagt: „Holt euer Stück zurück. Ändert nur die Stellen mit den notierten Nummern.“\nZeigt Aufgabe 3 auf dem Blatt: „Was denkt Nele, wenn sie Alles gut sagt? Wer mag, macht daraus einen Monolog.“\nRuft nach 5 Minuten: „Jetzt proben. Das Regiekind gibt Tipps zu Stimme und Blick.“",
+    "lehrer": "Sagt: „Holt euer Stück zurück. Ändert nur die Stellen mit den notierten Nummern. Habt ihr keine, macht eine Klammer genauer.“\nZeigt Aufgabe 3 auf dem Blatt: „Was denkt Nele, wenn sie Alles gut sagt? Wer mag, macht daraus einen Monolog.“\nRuft nach 5 Minuten: „Jetzt proben. Das Regiekind gibt Tipps zu Stimme und Blick.“",
     "kinder": "Streichen und ergänzen an den Stockstellen.\nFüllen Aufgabe 3 aus: Neles Gedanken.\nProben ihren Angst-Moment zweimal.\nDas Regiekind sagt: „Lauter. Schau zu uns.“",
     "medien": [
      {
@@ -466,7 +466,7 @@
     "tz": [
      5
     ],
-    "lehrer": "Ruft die Gruppen nacheinander auf: Jede zeigt nur ihren Angst-Moment, etwa eine Minute.\nFragt nach jeder Gruppe: „Woran habt ihr gemerkt, dass Nele Angst hat?“\nLädt, wenn Zeit bleibt, eine freiwillige Gruppe ein, ihr ganzes Stück zu spielen.",
+    "lehrer": "Ruft die Gruppen nacheinander auf: Jede zeigt nur ihren Angst-Moment, etwa eine Minute.\nFragt nach jeder Gruppe: „Woran habt ihr gemerkt, dass Nele Angst hat?“",
     "kinder": "Spielen ihren Moment.\nDie Zuschauenden nennen ein Zeichen: „Sie hat die Tasche zweimal aufgemacht.“\nVergleichen: Jede Nele versteckt die Angst anders.",
     "medien": [
      {
@@ -696,13 +696,13 @@
    "diff": "Alle markieren, schreiben Dialog, spielen und überarbeiten. Basis: Regiewörter, halb fertiges Stück, eine Zeile mit Blick zum Publikum. Erweitert: Rede gegen Gefühl, Monolog, Angst ohne das Wort. Die Gruppenwahl richtet sich nach dem Blatt: Wer in Aufgabe 2 keine vier Sätze hat, bekommt das Ergänzungsblatt.",
    "schwierig": "Ein Kind liest die Klammer mit vor: laut vormachen, dass die Klammer nur getan wird. Eine Gruppe schreibt Erzählersätze: fragen, wer das sagt. Beim Spielen wird gekichert: kurz stoppen, die Stockstelle ernst nehmen. Ein Kind will nicht spielen: Regie oder Requisit."
   },
-  "sachanalyse": "Von der Geschichte zum Stück\n– Eine Figur kann in der Erzählerrede oder in Regieanweisungen beschrieben werden [[spin10 211]]\n– Eine Figur zeigt sich selbst durch Aussagen in Monologen und Dialogen [[spin10 211]]\n– Auch Aussagen und Reaktionen anderer Figuren zeigen, wie eine Figur ist [[spin10 211]]\n– Auf der Bühne wirken auch Requisiten, Körpersprache, Sprechweise, Geräusche und Stille [[spin10 211]]\nBegriffe des Theaters\n– Eine Szene ist ein kleiner Teilabschnitt eines Bühnenstücks [[dwdsszen]]\n– Ein Dialog ist ein Gespräch zwischen mindestens zwei Personen [[dwdsdial]]\n– Ein Monolog ist ein Selbstgespräch oder eine Rede an jemanden, besonders im Drama [[dwdsmono]]\n– Requisiten sind Gegenstände, die auf der Bühne gebraucht werden [[dwdsrequi]]\n– Regie ist die einheitliche künstlerische Gestaltung und Leitung eines Bühnenwerks [[dwdsregie]]\nSpielen und Lernen\n– Das darstellende Spiel zielt auf eine Aufführung vor Publikum [[spin10 230]]\n– Kindern mit wenig sprachlichem Selbstvertrauen helfen Aufgaben im Team, zum Beispiel beim Theaterspiel, und selbst wählbare Hilfen [[sks 57]]",
+  "sachanalyse": "Von der Geschichte zum Stück\n– Eine Figur kann in der Erzählerrede oder in Regieanweisungen beschrieben werden [[spin10 211]]\n– Eine Figur zeigt sich selbst durch Aussagen in Monologen und Dialogen [[spin10 211]]\n– Auch Aussagen und Reaktionen anderer Figuren zeigen, wie eine Figur ist [[spin10 211]]\n– Auf der Bühne wirken auch Requisiten, Körpersprache, Sprechweise, Geräusche und Stille [[spin10 211]]\nBegriffe des Theaters\n– Eine Szene ist ein kleiner Teilabschnitt eines Bühnenstücks [[dwdsszen]]\n– Ein Dialog ist ein Gespräch zwischen mindestens zwei Personen [[dwdsdial]]\n– Ein Monolog ist ein Selbstgespräch oder eine Rede an jemanden, besonders im Drama [[dwdsmono]]\n– Requisiten sind Gegenstände, die auf der Bühne gebraucht werden [[dwdsrequi]]\n– Regie ist die einheitliche künstlerische Gestaltung und Leitung eines Bühnenwerks [[dwdsregie]]\nSpielen und Lernen\n– Das darstellende Spiel zielt auf eine Aufführung vor Publikum [[spin10 230]]\n– Für Kinder mit wenig sprachlichem Selbstvertrauen werden Aufgaben im Team, zum Beispiel Theaterspiel, und selbst wählbare Hilfen empfohlen [[sks 57]]",
   "ziele": [
    "Die Schülerinnen und Schüler können in einer kurzen Erzählung begründet die Sätze nach Sichtbarem, Hörbarem und reinem Erzählerwissen ordnen.",
    "Die Schülerinnen und Schüler können beim Weiterschreiben eines Dialogs passend Redezeilen mit Regieanweisungen verfassen.",
    "Die Schülerinnen und Schüler können in der Gruppe planvoll ein Stück ohne Erzählertext gestalten.",
    "Die Schülerinnen und Schüler können nach der Tauschprobe gezielt die Stellen, an denen die Spielenden gestockt haben, überarbeiten.",
-   "Die Schülerinnen und Schüler können beim Spielen und Zuschauen erkennbar Neles versteckte Angst mit Stimme, Blick und Bewegung darstellen."
+   "Die Schülerinnen und Schüler können beim Spielen des Angst-Moments erkennbar Neles versteckte Angst mit Stimme, Blick und Bewegung darstellen."
   ]
  },
  "blaetter": [
@@ -718,7 +718,7 @@
    "bs": [
     {
      "titel": "Die Geschichte",
-     "text": "Gleich ist Nele mit ihrem Vortrag dran. Ihr Plakat liegt zu Hause. Jonas sieht, dass sie ganz blass ist. Nele will nicht zugeben, dass sie Angst hat.",
+     "text": "(1) Gleich ist Nele mit ihrem Vortrag dran. (2) Ihr Plakat liegt zu Hause.\n(3) Jonas sieht, dass sie ganz blass ist. (4) Nele will nicht zugeben, dass sie Angst hat.",
      "stil": "info",
      "align": "links",
      "typ": "kasten"
@@ -767,7 +767,7 @@
      "anw": "Schreibe den Dialog weiter. Mindestens vier Sätze, bei zweien eine Regieanweisung in Klammern.\nJonas (leise): „Du bist ganz blass. Was ist los?“",
      "loesung": "Zum Beispiel: Nele (schaut weg): „Nichts. Alles gut!“\nJonas: „Und wo ist dein Plakat?“\nNele (schluckt): „Zu Hause.“\nJonas: „Wir fragen Frau Berg, ob du es an der Tafel zeichnen darfst.“",
      "niveau": 2,
-     "z": 6,
+     "z": 5,
      "lin": "",
      "typ": "aufgabe"
     },
@@ -775,12 +775,11 @@
      "anw": "Nele sagt: „Alles gut!“ Was denkt sie wirklich? Schreibe ihre Gedanken. Wie spielst du Nele, damit das Publikum merkt, dass sie etwas verschweigt?",
      "loesung": "Zum Beispiel: „Alle schauen mich an. Ohne Plakat blamiere ich mich.“ Ich sage „Alles gut!“ leise, schaue zu Boden und knete meine Hände.",
      "niveau": 3,
-     "z": 4,
+     "z": 3,
      "lin": "",
      "typ": "aufgabe"
     }
-   ],
-   "von": "ab:deutsch/szenisches-spiel#k4"
+   ]
   },
   {
    "id": "b2",
@@ -805,7 +804,7 @@
       [
        "Nr.",
        "Wer?",
-       "(So tut sie es) und „Das sagt sie“"
+       "(Was tut die Figur?) „Was sagt sie?“"
       ],
       [
        "1",
@@ -899,8 +898,8 @@
    "bs": [
     {
      "typ": "aufgabe",
-     "anw": "Ergänzt die Lücken. Nele sagt nie, dass sie Angst hat. Tragt Regieanweisungen in die Klammern ein.",
-     "loesung": "Zum Beispiel: 2 Nele (schluckt): „Ich komme gleich.“ 4 „Nichts, alles gut.“ 5 „Wo ist denn dein Plakat?“ 7 Jonas (leise): „Wir fragen, ob du es an die Tafel malen darfst.“ 8 „Gut, ich versuche es.“",
+     "anw": "Ergänzt die Lücken. Nele sagt nie, dass sie Angst hat. In die Klammern kommt, wie man spricht oder was man tut.",
+     "loesung": "Zum Beispiel: 2 Nele (schluckt): „Ich komme gleich.“ 3 Jonas (leise) 4 „Nichts, alles gut.“ 5 „Wo ist denn dein Plakat?“ 7 Jonas (lächelt): „Wir fragen, ob du es an die Tafel malen darfst.“ 8 „Gut, ich versuche es.“",
      "z": 0,
      "lin": ""
     },

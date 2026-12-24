@@ -241,8 +241,8 @@
     "tz": [
      3
     ],
-    "lehrer": "Teilt je Gruppe eine Kreidekreuzung zu. Rollen: Fahrkind, Gegenverkehr mit Roller, zwei Beobachtende mit dem Blatt, zwei Startkinder (Helm prüfen, Start geben).\nKlärt: „Der Roller startet auf Zeichen oder gar nicht. Er fährt langsam geradeaus. Die Beobachtenden sagen nach der Fahrt zuerst, was gelungen ist.“\nLässt nach jeder Fahrt die Rollen im Uhrzeigersinn wechseln, etwa alle 2 Minuten. Stoppt bei Schritten, die fehlen: „Was kommt als Nächstes?“",
-    "kinder": "Fahren die Folge: umsehen, Arm links, zur Mitte einordnen, Roller abwarten, noch einmal umsehen, im großen Bogen abbiegen.\nDie Beobachtenden kreuzen auf dem Blatt des Fahrkinds an, was sie gesehen haben, und melden es zurück.",
+    "lehrer": "Zeigt zuerst allen mit dem Vorführrad einmal beide Wege: direkt mit allen sechs Schritten, indirekt mit Absteigen und Schieben. Teilt dann je Gruppe eine Kreidekreuzung zu. Rollen: Fahrkind, Gegenverkehr mit Roller, zwei Beobachtende mit dem Blatt, zwei Startkinder (Helm prüfen, Start geben).\nKlärt: „Der Roller startet auf Zeichen oder gar nicht. Er fährt langsam geradeaus. Die Beobachtenden sagen nach der Fahrt zuerst, was gelungen ist.“\nLässt nach jeder Fahrt die Rollen im Uhrzeigersinn wechseln, etwa alle 2 Minuten. Stoppt bei Schritten, die fehlen: „Was kommt als Nächstes?“",
+    "kinder": "Fahren die Folge: umsehen, Arm links, zur Mitte einordnen, Roller abwarten, noch einmal umsehen, beide Hände an den Lenker, im großen Bogen abbiegen.\nWer indirekt fährt, hält hinter der Kreuzung rechts an, steigt ab und schiebt.\nDie Beobachtenden kreuzen auf dem Blatt des Fahrkinds an, was sie gesehen haben, und melden es zurück.",
     "medien": [
      {
       "typ": "frei",
@@ -279,7 +279,7 @@
     ]
    },
    {
-    "phase": "Indirekt: der andere Weg",
+    "phase": "Zwei Wege vergleichen: direkt oder indirekt?",
     "min": 10,
     "soz": [
      "kl"
@@ -293,15 +293,15 @@
      3,
      4
     ],
-    "lehrer": "Holt alle an eine Kreuzung. Zeigt mit dem Vorführrad den indirekten Weg: geradeaus über die Kreuzung, am rechten Rand anhalten, absteigen, über die Straße schieben, wieder aufsteigen.\nFragt: „Was ist hier leichter? Was dauert länger? Wann würdet ihr so fahren, auch wenn ihr es direkt könnt?“\nSagt: „Nach den Regeln darf man beides. Indirekt ist kein Versagen, sondern eine Wahl.“",
-    "kinder": "Vergleichen: „Man muss keinen Arm raushalten und nicht zur Mitte.“\nNennen Bedingungen: „Viele Autos“, „Kurve“, „Ich bin unsicher“, „Dunkel“.",
+    "lehrer": "Holt alle an eine Kreuzung. Ein Kind aus jeder Fahrweise zeigt seinen Weg noch einmal, die anderen zählen die Schritte.\nFragt: „Was ist beim indirekten Weg leichter? Was dauert länger? Wann würdet ihr so fahren, auch wenn ihr es direkt könnt?“\nSagt: „Nach den Regeln darf man beides. Indirekt ist kein Versagen, sondern eine Wahl.“",
+    "kinder": "Zeigen den direkten und den indirekten Weg.\nVergleichen: „Indirekt muss man nicht zur Mitte.“\nNennen Bedingungen: „Viele Autos“, „Kurve“, „Ich bin unsicher“, „Dunkel“.",
     "medien": [
      {
       "typ": "frei",
       "name": "1 Vorführrad, Kreidekreuzung"
      }
     ],
-    "kommentar": "Die Kinder lernen eine gleichwertige Alternative mit eigenen Vorteilen. So kann jedes die eigene Entscheidung ohne Scham treffen."
+    "kommentar": "Alle haben eben einen der beiden Wege selbst erprobt oder beobachtet. Im Vergleich wird aus dem Ersatzweg eine Alternative mit eigenen Vorteilen, die jedes Kind ohne Scham wählen kann."
    },
    {
     "phase": "Reflexion: Meine Stelle",
@@ -319,8 +319,8 @@
     "tz": [
      4
     ],
-    "lehrer": "Zeigt das Foto einer echten Kreuzung aus dem Ort, an der Kinder abbiegen. Fragt: „Wie biegst du hier ab? Schreibe dein Urteil mit Grund auf das Blatt.“\nLässt jedes Kind auf dem Blatt ankreuzen: „kann ich“ oder „übe ich noch“, für jeden Schritt.\nHört drei Urteile an und fragt: „Wovon hängt es ab?“\nSagt: „Der Schulweg mit dem Rad ist erst sicher, wenn er mit Erwachsenen lange geübt ist. Übt mit euren Eltern, was noch nicht klappt.“",
-    "kinder": "Schreiben: „Ich biege hier indirekt ab, weil viele Autos kommen.“\nKreuzen ihren Stand an und nennen, was sie als Nächstes üben.",
+    "lehrer": "Zeigt das Foto einer echten Kreuzung aus dem Ort, an der Kinder abbiegen. Fragt: „Wie biegst du hier ab? Schreibe dein Urteil mit Grund auf das Blatt.“\nLässt jedes Kind für jeden Schritt, den es gefahren ist, „kann ich“ oder „übe ich noch“ einkreisen.\nHört drei Urteile an und fragt: „Wovon hängt es ab?“\nSagt: „Der Schulweg mit dem Rad ist erst sicher, wenn er mit Erwachsenen lange geübt ist. Übt mit euren Eltern, was noch nicht klappt.“",
+    "kinder": "Schreiben: „Ich biege hier indirekt ab, weil viele Autos kommen.“\nKreisen ihren Stand ein und nennen, was sie als Nächstes üben.",
     "medien": [
      {
       "typ": "blatt",
@@ -334,8 +334,8 @@
     "kommentar": "Die Trainingskarte hält den Stand fest, ohne zu benoten. Das Urteil verlangt, die Regeln auf eine fremde Stelle zu übertragen."
    }
   ],
-  "material": "4 Kreidekreuzungen, je etwa 13 m mal 13 m (etwa Schulhofhälfte), Kreide in zwei Farben\n8 geprüfte Fahrräder mit passenden Sätteln, 8 Helme und 4 Ersatzhelme, 4 Tretroller\n4 Übungsgassen, 1 m breit: zweimal Station A (15 m) und zweimal Station B (10 m), Hütchen, Maßband\nje Vierergruppe (6) 1 Satz Schrittkarten, 2 Sätze Zahlenkarten\nje Kind Blatt b1, Klemmbretter, Stifte\nFoto einer echten Kreuzung aus dem Ort",
-  "notizen": "Plan B\n– Kein Platz für 4 Kreuzungen: 2 Kreuzungen, je 12 Kinder; die Wartenden beobachten und kommentieren.\n– Zu wenige Räder: Ersatz durch Tretroller, Schritte zu Fuß mit Lenker-Attrappe.\n– Regen: Schrittkarten und Urteil in der Turnhalle mit Klebeband, Fahren verschieben.\nErwartetes Ergebnis\n– Reihenfolge: umsehen, Arm links, zur Mitte, Gegenverkehr durchlassen, noch einmal umsehen, weit abbiegen.\nSicherheit\n– Nur mit Helm, Bremsen vorher geprüft, Schrittgeschwindigkeit, zwei Erwachsene, Beobachtende stehen außerhalb der Fahrbahn.\n– Unsichere Kinder biegen indirekt ab; niemand wird gedrängt.",
+  "material": "4 Kreidekreuzungen, je etwa 13 m mal 13 m (etwa Schulhofhälfte), Kreide in zwei Farben\n8 geprüfte Fahrräder mit passenden Sätteln, 8 Helme und 4 Ersatzhelme, 4 Tretroller\n4 Übungsgassen, 1 m breit: zweimal Station A (15 m) und zweimal Station B (10 m), Hütchen, Maßband\nje Vierergruppe (6) 1 Satz Schrittkarten, 2 Sätze Zahlenkarten\nje Kind Blatt b1, Klemmbretter, Stifte\nFoto einer echten Kreuzung aus dem Ort, 6 Ausdrucke",
+  "notizen": "Plan B\n– Kein Platz für 4 Kreuzungen: 2 Kreuzungen, je 12 Kinder; die Wartenden beobachten und kommentieren.\n– Zu wenige Räder: Ersatz durch Tretroller, Schritte zu Fuß mit Lenker-Attrappe.\n– Regen: Schrittkarten und Urteil in der Turnhalle mit Klebeband, Fahren verschieben.\nErwartetes Ergebnis\n– Reihenfolge: umsehen, Arm links, zur Mitte, Gegenverkehr durchlassen, noch einmal umsehen, weit abbiegen.\nSicherheit\n– Nur mit Helm (auch auf dem Roller; eigene Helme zuerst, Ersatzhelme vor jeder Fahrt anpassen), Bremsen vorher geprüft, Schrittgeschwindigkeit, zwei Erwachsene, Beobachtende stehen außerhalb der Fahrbahn.\n– Unsichere Kinder biegen indirekt ab; niemand wird gedrängt.",
   "sachanalyse": "Linksabbiegen nach der StVO\n– Wer abbiegen will, muss es rechtzeitig und deutlich ankündigen, beim Linksabbiegen rechtzeitig zur Mitte einordnen [[stvo13]]\n– Vor dem Einordnen und nochmals vor dem Abbiegen ist auf den nachfolgenden Verkehr zu achten [[stvo13]]\n– Entgegenkommende Fahrzeuge muss man beim Abbiegen durchfahren lassen [[stvo13]]\n– Mit dem Fahrrad darf man auch ohne Einordnen abbiegen, indem man die Fahrbahn hinter der Kreuzung vom rechten Rand aus überquert und den Verkehr aus beiden Richtungen beachtet [[stvo13]]\nFahren lernen\n– Sicher teilnehmen kann nur, wer das Rad beherrscht, besonders wichtig ist die Koordination, etwa von Blick und Bewegung [[dguvrad]]\n– Zur Geschicklichkeit gehört, einhändig zu fahren und dabei Zeichen zum Abbiegen zu geben [[dguvrad]]\n– Geschwindigkeiten anderer richtig einzuschätzen gelingt erst mit etwa 11 bis 12 Jahren [[dguvrad]]\n– Kinder unter 12 Jahren sollten nur dann allein zur Schule fahren, wenn die Strecke kurz, übersichtlich, verkehrsarm und lange mit Erwachsenen geübt ist [[dguvrad]]\nHelm und Unfälle\n– Der Helm muss Stirn und Hinterkopf schützen und darf geschlossen nicht wackeln [[dguvrad]]\n– Verunglückte 6- bis 14-Jährige waren 2025 am häufigsten mit dem Fahrrad unterwegs (39 %) [[dsunf25]]",
   "lernvoraussetzungen": "Die Kinder können Rad oder Roller geradeaus fahren und bremsen und kennen die Regel „rechts vor links“.",
   "lv": {
@@ -524,7 +524,7 @@
     "id": "k3",
     "name": "Kreuzungsplan für die Lehrkraft",
     "art": "text",
-    "text": "Jede Straße 3 m breit, jeder Arm 5 m lang, mit Kreide.\nEine gestrichelte Mittellinie in jedem Arm.\nFahrkind kommt von Süden, will nach Westen.\nRoller kommt von Norden und fährt geradeaus nach Süden.\nDirekt: rechts fahren, umsehen, Arm links, zur Mitte, Roller durchlassen, noch einmal umsehen, weit nach Westen.\nIndirekt: geradeaus zur Nordost-Ecke, absteigen, nach beiden Seiten schauen, nach Westen über die Straße schieben, rechts in den Westarm aufsteigen."
+    "text": "Jede Straße 3 m breit, jeder Arm 5 m lang, mit Kreide.\nEine gestrichelte Mittellinie in jedem Arm.\nFahrkind kommt von Süden, will nach Westen.\nRoller kommt von Norden und fährt geradeaus nach Süden.\nDirekt: rechts fahren, umsehen, Arm links, zur Mitte, Roller durchlassen, noch einmal umsehen, beide Hände an den Lenker, weit nach Westen.\nIndirekt: geradeaus zur Nordost-Ecke, absteigen, nach beiden Seiten schauen, nach Westen über die Straße schieben, rechts in den Westarm aufsteigen."
    }
   ],
   "reserve": {
@@ -541,7 +541,7 @@
     4
    ],
    "lehrer": "Zeichnet mit Kreide eine Kreuzung mit einer Kurve kurz vor dem Abbiegen und fragt: „Ein Auto kommt aus der Kurve. Du siehst es erst spät. Was tust du?“\nLässt die Paare zuerst entscheiden, dann die Regel nennen, die sie dabei brauchen.",
-   "kinder": "Besprechen zu zweit und zeigen an der Kreidezeichnung, wo sie anhalten.\nBegründen: „Ich steige vor der Kreuzung ab und schiebe, weil ich die Autos nicht rechtzeitig sehe.“",
+   "kinder": "Besprechen zu zweit und zeigen an der Kreidezeichnung, wo sie anhalten.\nBegründen: „Ich steige ab und schiebe erst dort über die Straße, wo ich weit genug sehen kann.“",
    "medien": [
     {
      "typ": "frei",
@@ -559,7 +559,7 @@
    "bildung": "Die Kinder erfahren, dass Regeln im Verkehr aus Gefahren entstehen und dass sie das Verhalten anderer mitbedenken müssen. Sie erleben sich als Menschen, die ihre Fähigkeiten ehrlich einschätzen und sich ohne Scham für den sicheren Weg entscheiden können.",
    "reduktion": "Ausgewählt ist das Abbiegen an einer kleinen Kreuzung mit einer Fahrspur je Richtung. Mehrspurige Straßen, Ampeln und Radwege mit eigener Führung bleiben weg. Die Kreidekreuzung ersetzt den Verkehr durch einen Roller. Die Reihenfolge ist vereinfacht: Erst an der Kreuzung entscheidet sich auch die Vorfahrt von rechts und links.",
    "lernaufgabe": "„Bieg an der Kreuzung links ab, sodass Beobachtende jeden Schritt sehen, und entscheide dann, wie du an unserer echten Stelle abbiegen würdest.“ Die Aufgabe verbindet Können und Urteilen: Die eigene Beobachtung liefert den Grund für die Wahl.",
-   "methodik": "Zuerst werden die Schritte ohne Rad geordnet, dann Blick und Arm einzeln geübt, erst danach alles zusammen. Ein Vormachen und Nachfahren ohne Ordnung würde die Gründe überspringen. Rollen mit festem Beobachtungsblatt halten die Wartenden bei der Sache. Indirekt abbiegen kommt nach dem direkten Versuch, damit der Vergleich aus Erfahrung geschieht.",
+   "methodik": "Zuerst werden die Schritte ohne Rad geordnet, dann Blick und Arm einzeln geübt, erst danach alles zusammen. Ein Vormachen und Nachfahren ohne Ordnung würde die Gründe überspringen. Rollen mit festem Beobachtungsblatt halten die Wartenden bei der Sache. Beide Wege werden vor den Kreuzungsrunden einmal gezeigt, verglichen werden sie erst danach, damit der Vergleich aus Erfahrung geschieht.",
    "diff": "Alle ordnen, üben beide Gassen und erhalten eine Trainingskarte. Basis: vier Schrittkarten, langsames Fahren oder Roller, indirektes Abbiegen. Erweitert: Blick und Arm in einer Fahrt, direktes Abbiegen mit Gegenverkehr, zwei Bedingungen für die Entscheidung. Die Lehrkraft entscheidet nach den Gassen: Wer mehr als einmal die Gasse verlässt, biegt indirekt ab.",
    "schwierig": "Das Rad wackelt beim Blick nach hinten: langsam, Blick kurz, nach vorn zurück, zuerst im Stand üben lassen. Der Arm geht beim Abbiegen noch heraus: daran erinnern, dass beide Hände vor der Kurve am Lenker sind. Ein Kind will nicht mehr fahren: Roller und Beobachterrolle anbieten, niemanden drängen.",
    "momente": "Beim Ordnen: Nennt das Kind zu „Umsehen“ einen Grund? In der Gasse: Bleibt das Rad beim Blick in der Spur? An der Kreuzung: Wartet es, obwohl der Roller weit ist? Beim Urteil: Nennt es eine Eigenschaft der Stelle oder nur „ich kann das“?"
@@ -624,14 +624,38 @@
        "",
        "",
        "kann ich / übe ich noch"
+      ],
+      [
+       "**Indirekt (Schieben)**",
+       "",
+       "",
+       ""
+      ],
+      [
+       "A Hinter der Kreuzung rechts anhalten",
+       "",
+       "",
+       "kann ich / übe ich noch"
+      ],
+      [
+       "B Absteigen, links und rechts schauen",
+       "",
+       "",
+       "kann ich / übe ich noch"
+      ],
+      [
+       "C Über die Straße schieben",
+       "",
+       "",
+       "kann ich / übe ich noch"
       ]
      ],
-     "zl": 7,
+     "zl": 11,
      "sp": 4,
      "kopf": true,
      "breiten": "eigen",
-     "spB": "66,22,22,0",
-     "zh": 11
+     "spB": "80,19,19,0",
+     "zh": 9
     },
     {
      "typ": "aufgabe",

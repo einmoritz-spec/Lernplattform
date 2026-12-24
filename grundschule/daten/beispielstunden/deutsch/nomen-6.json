@@ -1,7 +1,7 @@
 {
  "thema": "deutsch/nomen",
  "titel": "Eine Maus, zwei Mausen? Wie die Mehrzahl wirklich geht",
- "kurz": "Die Kinder raten die Mehrzahl eines Fantasiewesens, sortieren Wortpaare nach dem, was sich ändert, und knacken Wörter ohne Mehrzahl.",
+ "kurz": "Die Kinder raten die Mehrzahl eines Fantasiewesens, sortieren Wortpaare nach dem, was sich ändert, und knacken Wörter mit nur einer Form.",
  "klasse": "2",
  "dauer": 45,
  "funktion": "Erarbeitung",
@@ -188,7 +188,7 @@
      "14 Minuten",
      "Sucht zu jeder Einzahl die Mehrzahl und legt das Paar unter das passende Schild.",
      "In der Vierergruppe",
-     "Vormachen mit der Feder, Schilder mit Beispiel",
+     "Vormachen mit der Feder",
      "Fertig, wenn alle Paare unter einem Schild liegen.",
      "Nachbargruppe vergleicht die Schilder",
      "Wortkarten und Bogen"
@@ -200,7 +200,7 @@
      },
      {
       "n": "Erweitert",
-      "t": "Ordnet alle neun Paare und zusätzlich die Fremdwörter Kaktus, Pizza und Museum mit eigenen Karten."
+      "t": "Ordnet alle neun Paare und dazu Kaktus, Pizza und Museum. Zeigt unter „Endung“, welche Buchstaben dort verschwinden. Wer fertig ist, schreibt zu jedem Schild ein eigenes Wort auf den Bogen."
      }
     ]
    },
@@ -301,7 +301,7 @@
    }
   ],
   "material": "Je Gruppe (6 Vierergruppen): 12 Kartenpaare, 4 Schilder, 1 Bogen A3, 2 Klebestifte (bei Basisgruppen nur die sechs Paare verteilen)\nTafel: 2 Wug-Karten und die Knacknüsse\nJe Kind 1 Blatt, Bleistift",
-  "notizen": "Plan B\n– Zeit knapp: nur die sechs Basis-Paare sortieren.\n– Ohne Klebestift: Die Paare bleiben auf den Schildern liegen und werden fotografiert.\nErwartete Ergebnisse\n– Endung: Brief, Feder, Bonbon. Umlaut: Apfel, Vogel. Beides: Buch, Maus. Nichts: Koffer, Schlüssel.\n– Fremdwörter: Kakteen, Pizzen, Museen. Auch „die Pizzas“ ist richtig.\n– Ohne Mehrzahl im Alltag: Milch, Obst. Nur Mehrzahl: Eltern, Ferien. Fachleute kennen bei Stoffen manchmal Sorten („Öle“).\nOrganisation\n– Karten je Gruppe im Umschlag.",
+  "notizen": "Plan B\n– Zeit knapp: nur die sechs Basis-Paare sortieren.\n– Ohne Klebestift: Die Paare bleiben auf den Schildern liegen und werden fotografiert.\nErwartete Ergebnisse\n– Endung: Brief, Feder, Bonbon. Umlaut: Apfel, Vogel. Beides: Buch, Maus. Nichts: Koffer, Schlüssel.\n– Fremdwörter: Kakteen, Pizzen, Museen. Auch „die Pizzas“ und „die Kaktusse“ sind richtig. Sie liegen unter „Endung“, obwohl hinten auch etwas wegfallen kann.\n– Ohne Mehrzahl im Alltag: Milch, Obst. Nur Mehrzahl: Eltern, Ferien. Fachleute kennen bei Stoffen manchmal Sorten („Öle“).\nOrganisation\n– Karten je Gruppe im Umschlag.",
   "lernvoraussetzungen": "Die Kinder kennen Nomen mit Artikel und lesen kurze Wörter. Sie kennen die Selbstlaute a, o, u und die Umlaute.",
   "lv": {
    "vw": [
@@ -592,7 +592,7 @@
     "id": "k6",
     "name": "Tafelbild",
     "art": "text",
-    "text": "Einzahl und Mehrzahl\n\nEndung      der Brief     die Briefe\nUmlaut       der Apfel    die Äpfel\nbeides        das Buch     die Bücher\nnichts          der Koffer   die Koffer\n\nViele Dinge: die, viele, zwei.\nNur eine Form: Milch, Obst, Eltern, Ferien."
+    "text": "Einzahl und Mehrzahl\n\nEndung: der Brief, die Briefe\nUmlaut: der Apfel, die Äpfel\nbeides: das Buch, die Bücher\nnichts: der Koffer, die Koffer\n\nViele Dinge: die, viele, zwei.\nNur eine Form: Milch, Obst, Eltern, Ferien."
    }
   ],
   "reserve": {
@@ -652,7 +652,7 @@
    "bs": [
     {
      "typ": "aufgabe",
-     "anw": "Schreibe die Mehrzahl. Was ändert sich?",
+     "anw": "Schreibe die Mehrzahl. Unterstreiche, was sich ändert.",
      "loesung": "",
      "niveau": 0,
      "z": 0,

@@ -23,8 +23,8 @@
    {
     "teile": {
      "subj": "Der Schüler",
-     "bed": "mit den vier Stufenkarten in der Gruppe",
-     "mass": "mit einem Grund für jeden Platz",
+     "bed": "mit den Stufenkarten",
+     "mass": "begründet",
      "inhalt": "die Reihenfolge der Reinigungsstufen",
      "op": "planen"
     },
@@ -79,8 +79,8 @@
    {
     "teile": {
      "subj": "Der Schüler",
-     "bed": "mit den Abfallkarten",
-     "mass": "mit einem Grund",
+     "bed": "mit den Dingekarten",
+     "mass": "begründet",
      "inhalt": "für acht Dinge den richtigen Weg zwischen Klo, Mülltonne und Sammelstelle",
      "op": "bestimmen"
     },
@@ -184,7 +184,7 @@
     "teile": [
      {
       "n": "Basis",
-      "t": "Legt die drei Karten Sieb, Kies-Sand-Trichter und Filtertüte in der vorgegebenen Reihenfolge und nennt den Grund für das Sieb zuerst."
+      "t": "Bekommt nur die drei Karten Sieb, Kies-Sand-Trichter und Filtertüte, legt sie in dieser vorgegebenen Reihenfolge und erklärt, warum das Sieb zuerst kommt."
      },
      {
       "n": "Erweitert",
@@ -206,7 +206,7 @@
     "tz": [
      2
     ],
-    "lehrer": "Gibt jeder Gruppe das Tablett mit Schmutzwasser, Werkzeugen und vier Probegläsern. Verteilt die Rollen: Gießen, Proben, Zeit, Schreiben.\nMacht vor, wie man nach jeder Stufe etwas in ein Probeglas gießt und es beschriftet. Sagt: „Nichts trinken. Nach dem Absetzbecher gießt ihr ganz vorsichtig ab.“\nGeht herum und fragt: „Was liegt im Sieb? Was liegt im Becher unten? Wo ist die blaue Farbe jetzt?“\nGibt Gruppen mit Zeit das zweite Schmutzwasser für die Gegenprobe.",
+    "lehrer": "Gibt jeder Gruppe das Tablett mit Schmutzwasser, Werkzeugen, fünf Probegläsern und die Rollenkarten. Lässt zuerst ein Glas mit ungereinigtem Wasser zum Vergleich füllen. Verteilt die Rollen: Gießen, Proben, Zeit, Schreiben.\nMacht vor, wie man nach jeder Stufe etwas in ein Probeglas gießt und es beschriftet. Sagt: „Nichts trinken. Nach dem Absetzbecher gießt ihr ganz vorsichtig ab.“\nGeht herum und fragt: „Was liegt im Sieb? Was liegt im Becher unten? Wo ist die blaue Farbe jetzt?“\nGibt Erweitert-Gruppen mit gefüllter Tabelle das zweite Schmutzwasser für die Gegenprobe. Die zweite Filtertüte liegt dafür im Sieb über einem leeren Becher.",
     "kinder": "Gießen das Schmutzwasser nacheinander durch ihre Stufen, stellen nach jeder Stufe ein Probeglas auf und tragen ein, was zurückblieb.\nWarten beim Absetzen und erzählen, was zu Boden sinkt.\nRäumen Kies und Sand in den Eimer.",
     "medien": [
      {
@@ -217,6 +217,11 @@
      {
       "typ": "frei",
       "name": "je Gruppe Schmutzwasser, Sieb, Absetzbecher, Flaschentrichter, Filtertüte, 5 Probegläser"
+     },
+     {
+      "typ": "karten",
+      "ref": "k8",
+      "name": "Rollenkarten"
      }
     ],
     "kommentar": "Jede Stufe hinterlässt einen sichtbaren Rückstand und ein klareres Glas. So wird aus dem Wort Stufe eine Erfahrung.",
@@ -275,7 +280,7 @@
     ],
     "kommentar": "Erst die eigenen Grenzen sehen, dann die echte Anlage kennen: So verstehen die Kinder, warum es Bakterien und chemische Schritte braucht, und auch, dass nicht alles herauskommt.",
     "auftrag": [
-     "16 Minuten",
+     "6 Minuten zum Schreiben",
      "Erklärt, was eure Anlage schafft und was nicht.",
      "Klasse und Gruppe",
      "Probegläser, Tafelbild",
@@ -362,7 +367,7 @@
     "tz": [
      5
     ],
-    "lehrer": "Gibt jedem Paar die fünf Wegkarten: „Wie kommt unser Abwasser wieder zum Hahn?“\nFragt: „Warum sagt man, Wasser wird gebraucht und nicht verbraucht?“",
+    "lehrer": "Gibt jedem Paar die fünf Wegkarten gemischt: „Wie kommt unser Abwasser wieder zum Hahn?“\nFragt: „Warum sagt man, Wasser wird gebraucht und nicht verbraucht?“",
     "kinder": "Legen Kläranlage, Fluss, Boden, Wasserwerk, Wasserhahn in eine Reihe.\nSagen: „Das Wasser kommt zurück, deshalb muss man aufpassen, was man hineintut.“",
     "medien": [
      {
@@ -523,7 +528,7 @@
     "tage": 2
    },
    {
-    "t": "Stufen-, Dinge-, Weg- und Schilderkarten drucken und schneiden, Blätter kopieren",
+    "t": "Stufen-, Rollen-, Dinge-, Weg- und Schilderkarten drucken und schneiden, Blätter kopieren",
     "tage": 1
    },
    {
@@ -641,7 +646,7 @@
     "id": "k4",
     "name": "So arbeitet die echte Kläranlage",
     "art": "text",
-    "text": "So arbeitet die echte Kläranlage\n\nAbwasser fließt durch die Kanalisation zur Kläranlage.\nStufe 1, mechanisch: Rechen und Becken halten Grobes und Sand zurück.\nStufe 2, biologisch: Bakterien bauen Schmutz ab. Bei vielen Anlagen entfernen sie auch Stickstoff.\nStufe 3, chemisch: Ein Salz lässt Phosphor zu Flocken werden. Er landet im Klärschlamm.\nDanach fließt das Wasser in einen Fluss.\nManche Arzneimittel rutschen trotzdem durch. Nur einzelne große Anlagen haben eine vierte Stufe."
+    "text": "So arbeitet die echte Kläranlage\n\nAbwasser fließt durch die Kanalisation zur Kläranlage.\nStufe 1, mechanisch: Rechen und Becken halten Grobes und Sand zurück.\nStufe 2, biologisch: Bakterien bauen Schmutz ab. Bei vielen Anlagen entfernen sie auch Stickstoff.\nStufe 3, chemisch: Ein Salz lässt Phosphor zu Flocken werden. Er landet im Klärschlamm. Auch Bakterien können Phosphor aufnehmen.\nDanach fließt das Wasser in einen Fluss.\nManche Arzneimittel rutschen trotzdem durch. Nur einzelne große Anlagen haben eine vierte Stufe."
    },
    {
     "id": "k5",
@@ -689,6 +694,36 @@
     "name": "Lösung für die Lehrkraft: Dingekarten",
     "art": "text",
     "text": "Ins Klo: Klopapier, Pipi.\nIn die Mülltonne: Feuchttuch, Wattestäbchen, Essensrest (Bio- oder Restmüll).\nZur Sammelstelle: leere Batterie, Lackrest, alte Tablette (Apotheke oder Schadstoffsammelstelle, je nach Ort auch Restmüll). Nie ins Klo."
+   },
+   {
+    "id": "k8",
+    "name": "Rollenkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Gießen",
+      "r": "",
+      "bild": "zeichen:wasser"
+     },
+     {
+      "v": "Proben abfüllen",
+      "r": "",
+      "bild": "zeichen:lupe"
+     },
+     {
+      "v": "Zeit und Ruhe",
+      "r": "",
+      "bild": "zeichen:leise"
+     },
+     {
+      "v": "Schreiben",
+      "r": "",
+      "bild": "zeichen:schreiben"
+     }
+    ]
    }
   ],
   "dida": {
@@ -706,10 +741,10 @@
    "schwierig": "Die Kinder halten klares Wasser für sauber: auf Salz auf der Untertasse und unsichtbare Keime hinweisen und nicht trinken. Der Sand läuft mit: Watte nachstopfen. Kinder streiten um Gießrollen: Rollen auf Karten festlegen und nach jeder Stufe wechseln."
   },
   "ziele": [
-   "Der Schüler kann mit den vier Stufenkarten in der Gruppe mit einem Grund für jeden Platz die Reihenfolge der Reinigungsstufen planen.",
+   "Der Schüler kann mit den Stufenkarten begründet die Reihenfolge der Reinigungsstufen planen.",
    "Der Schüler kann an den Probegläsern der eigenen Anlage genau die Wirkung jeder Stufe vergleichen.",
    "Der Schüler kann am Beispiel von Farbe und Salz mit den Wörtern „gelöst“ und „Bakterien“ die Grenzen der selbst gebauten Anlage erklären.",
-   "Der Schüler kann mit den Abfallkarten mit einem Grund für acht Dinge den richtigen Weg zwischen Klo, Mülltonne und Sammelstelle bestimmen.",
+   "Der Schüler kann mit den Dingekarten begründet für acht Dinge den richtigen Weg zwischen Klo, Mülltonne und Sammelstelle bestimmen.",
    "Der Schüler kann mit den Wegkarten in richtiger Reihenfolge den Weg vom Abfluss zurück zum Wasserhahn beschreiben."
   ]
  },
@@ -726,7 +761,7 @@
    "bs": [
     {
      "typ": "aufgabe",
-     "anw": "Vor dem Bauen: Tragt eure Stufen ein und schreibt, warum sie dort stehen. Danach: Was kommt raus, was bleibt drin?",
+     "anw": "Vor dem Bauen: Tragt eure Stufen ein und schreibt, warum sie dort stehen. Danach: Was holt jede Stufe raus, was bleibt im Wasser?",
      "loesung": "",
      "niveau": 2,
      "z": 0,
@@ -738,8 +773,8 @@
       [
        "Stufe",
        "Warum hier?",
-       "Das kommt raus",
-       "Bleibt drin"
+       "Das holt sie raus",
+       "Noch im Wasser"
       ],
       [
        "[Sieb]",

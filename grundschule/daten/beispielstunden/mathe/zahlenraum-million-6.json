@@ -42,7 +42,7 @@
     "diff": {
      "an": true,
      "basis": "durch Legen eines Steins zu einem der drei Schilder",
-     "erw": "mit einer Rechnung zu 100 und 10 000 Kästchen"
+     "erw": "mit einer Überschlagsrechnung zur Länge einer Reihe von Kästchen"
     }
    },
    {
@@ -127,7 +127,7 @@
     "tz": [
      1
     ],
-    "lehrer": "Hält ein Blatt Millimeterpapier hoch: „Jedes kleine Kästchen ist ein Millimeter lang. Jetzt soll ein Bild mit einer Million solcher Kästchen entstehen.“\nLegt die drei Schilder auf den Boden: Heftblatt, Tafel, Turnhallenboden.\n„Lege deinen Stein zu dem Ort, auf den das Bild passt. Sage einen Grund in einem Satz.“\nSammelt ohne Wertung und nennt das Ziel: „Heute bauen wir es und prüfen.“",
+    "lehrer": "Hält ein Blatt Millimeterpapier hoch: „Jedes kleine Kästchen ist ein Millimeter lang. Jetzt soll ein Bild mit einer Million solcher Kästchen entstehen.“\nLegt die drei Schilder auf den Boden: Heftblatt, Tafel, Turnhallenboden.\n„Lege deinen Stein zum kleinsten Ort, auf dem das Bild noch Platz hat. Sage einen Grund in einem Satz.“\nZu schnellen Kindern: „Wie lang sind 1 000 Kästchen nebeneinander? Hilft dir das?“\nSammelt ohne Wertung und nennt das Ziel: „Heute bauen wir es und prüfen.“",
     "kinder": "Schauen auf das Blatt.\nLegen den Stein zu einem Schild und begründen: „Die Kästchen sind winzig, das passt aufs Heft.“ oder „Eine Million ist riesig, das braucht die Turnhalle.“",
     "medien": [
      {
@@ -376,12 +376,12 @@
     2
    ],
    "lehrer": "„Stellt euch die Millimeterkästchen in einer langen Reihe vor. Wie lang wäre die Reihe?“\nHilft mit: „1 000 Millimeter sind 1 Meter.“",
-   "kinder": "Rechnen: 1 000 000 mm = 1 000 m = 1 km.\nVermuten, wie weit 1 km vom Schulhaus entfernt ist.",
+   "kinder": "Rechnen: 1 000 000 mm = 1 000 m = 1 km.\nVermuten, welcher bekannte Ort etwa 1 km vom Schulhaus entfernt ist.",
    "medien": [],
    "kommentar": "Dieselbe Million als Länge. Lohnt sich, wenn die Wand früh fertig ist, und verknüpft mit den Längeneinheiten."
   },
-  "material": "52 Blatt Millimeterpapier A4 (druckecht: 10 cm müssen 10 cm sein), 25 Scheren, 6 Rollen Klebeband, 6 Klebestifte\n2 Tapetenbahnen je 1,10 m, 12 Gliedermaßstäbe (1 m Kanten), 1 Tausenderwürfel\n24 Steine, Lineale\nKarten k1, k2, k3 (4 Sätze), k4 (4 Sätze), Tafelbild k5, Blatt b1 je Kind",
-  "notizen": "Plan B\n– Zu wenig Zeit zum Schneiden: die Lehrkraft schneidet am Vortag 40 Quadrate vor.\n– Wandfläche fehlt: die Streifen auf dem Boden im Flur legen.\n– Würfelkanten halten nicht: nur drei Kanten in eine Raumecke legen.\nErwartete Ergebnisse\n– 100, 10 000, 100 000, 1 000 000. Die Wand misst 1 m mal 1 m.\n– 1 000 Tage, knapp 3 Jahre. 1 000 Wände für eine Milliarde, das sind 1 000 Quadratmeter, mehr als zwei Turnhallen von 15 m mal 27 m.\n– Die Reihe von 1 000 000 Millimetern ist 1 km lang.\nSicherheit und Organisation\n– Scheren nur sitzend. Gliedermaßstäbe nicht über Köpfe schwenken, Kinder halten die Ecken auf Kniehöhe.",
+  "material": "60 Blatt Millimeterpapier A4 (druckecht: 10 cm müssen 10 cm sein), 25 Scheren, 6 Rollen Klebeband, 6 Klebestifte\n2 Tapetenbahnen je 1,10 m, 12 Gliedermaßstäbe (auf 1 m Länge geklappt, das sind die Kanten), 1 Tausenderwürfel\n24 Steine, Lineale\nKarten k1, k2, k3 (4 Sätze), k4 (4 Sätze), Tafelbild k5, Blatt b1 je Kind",
+  "notizen": "Plan B\n– Zu wenig Zeit zum Schneiden: die Lehrkraft schneidet am Vortag 40 Quadrate vor.\n– Wandfläche fehlt: die Streifen auf dem Boden im Flur legen.\n– Würfelkanten halten nicht: nur drei Kanten in eine Raumecke legen.\nErwartete Ergebnisse\n– 100, 10 000, 100 000, 1 000 000. Die Wand misst 1 m mal 1 m.\n– 1 000 Tage, knapp 3 Jahre. 1 000 Wände für eine Milliarde, das sind 1 000 Quadratmeter, mehr als zwei Turnhallen von 15 m mal 27 m.\n– Die Reihe von 1 000 000 Millimetern ist 1 km lang.\nSicherheit und Organisation\n– Scheren nur sitzend. Gliedermaßstäbe nicht schwenken. Die unteren Ecken liegen auf dem Boden, die oberen halten die Kinder in Hüfthöhe.",
   "sachanalyse": "Die Million\n– Eine Million ist tausend mal tausend [[dwmill]]\n– Zehn Hunderttausender sind eine Million [[mrdk 146]]\n– Immer zehn Einheiten werden zur nächstgrößeren getauscht, dabei kommt eine Stelle dazu [[mrdk 146]]\n– Würfel, Stange und Platte setzen sich fort: Zehntausenderstange, Hunderttausenderplatte, Millionenwürfel [[mrdk 146]]\nDarstellen\n– Konkretes Material für große Zahlen ist schwer darzustellen, darum bietet sich die Stellenwerttafel an [[mrdk 146]]\n– Würfelmaterial ist im Zahlenraum bis 1 000 000 schlecht bildlich darstellbar [[pkbormio 1]]\n– Die Stellenwerttafel trennt die Stellenwerte und verdeutlicht die Beziehung zwischen ihnen [[pkbormio 1]]\n– Zuerst muss das Zahlverständnis im kleineren Zahlenraum aufgebaut sein [[pkbormio 1]]\nDarüber hinaus\n– Eine Milliarde sind tausend Millionen [[dwmrd]]\n– Die deutsche Billion ist eine Million Millionen, die amerikanische „billion“ dagegen entspricht der Milliarde [[dwbill]]",
   "lernvoraussetzungen": "Die Kinder kennen die Stellenwerte bis Zehntausender, rechnen im Kopf mit 10 und 100 und messen mit dem Lineal in Zentimetern und Millimetern.",
   "lv": {
@@ -458,7 +458,7 @@
     "tage": 5
    },
    {
-    "t": "Gliedermaßstäbe (12) und Tausenderwürfel aus der Sammlung holen",
+    "t": "12 Gliedermaßstäbe und 1 Tausenderwürfel aus der Sammlung holen",
     "tage": 2
    },
    {
@@ -579,9 +579,9 @@
   ],
   "dida": {
    "exemplar": "Das Millionenquadrat steht für den Aufbau jeder Stelle: zehn gleiche Einheiten werden zu einer größeren. Wer das am Wandbild erlebt hat, versteht den Aufbau von Zahlwörtern und Ziffern auch oberhalb der Million.",
-   "gegenwart": "Von Millionen hören Viertklässler ständig, etwa bei Einwohnerzahlen, Aufrufen oder Geldbeträgen. Die Größe selbst haben sie aber meist nicht vor Augen und nennen „Million“ oft, wenn sie einfach „sehr viel“ meinen.",
+   "gegenwart": "Von Millionen hören Viertklässler ständig, etwa bei Einwohnerzahlen, Aufrufen oder Geldbeträgen. „Million“ kennen sie auch als Wort für „sehr viel“. Wie groß die Menge wirklich ist, lässt sich beim bloßen Hören nicht ablesen.",
    "zukunft": "Stellenwert, Bündeln und Zehnerpotenzen tragen das Rechnen mit großen Zahlen, das Runden und später Dezimalzahlen und Größenumrechnungen. Die Vorstellung der Fläche wird beim Flächeninhalt wieder aufgegriffen.",
-   "struktur": "Drei Beziehungen hängen zusammen: 100 Kästchen bilden einen Zentimeter, 100 Zentimeterfelder ein Quadrat, und je zehn Quadrate oder Streifen eine neue Stufe. So wird aus jeder Stufe das Zehnfache, und die Stellenwerttafel erhält jeweils eine weitere Stelle.",
+   "struktur": "Drei Beziehungen hängen zusammen: 100 Millimeterkästchen bilden ein Zentimeterkästchen, 100 Zentimeterkästchen ein Quadrat, und je zehn Quadrate oder Streifen eine neue Stufe. So wird aus jeder Stufe das Zehnfache, und die Stellenwerttafel erhält jeweils eine weitere Stelle.",
    "zugang": "Die Frage, wohin eine Million Kästchen passt, verlangt eine Vermutung, bevor gerechnet wird. Danach entsteht das Bild wirklich und in Lebensgröße vor der Klasse, die Antwort ist zu sehen.",
    "reduktion": "Bewusst ausgewählt sind nur die Stufen 100, 10 000, 100 000 und 1 000 000. Zehnerpotenzen als Schreibweise, das Lesen beliebiger Zahlen und das Rechnen mit Millionen bleiben weg. Die Milliarde erscheint nur als Ausblick mit der Frage nach den Wänden.",
    "methodik": "Zuerst wird gerechnet, dann gebaut: So prüft der Bau eine eigene Vorhersage. Würden 100 Quadrate einfach gezählt und geklebt, ginge die Struktur verloren. Darum bündelt jede Gruppe erst zehn Quadrate zum Streifen. Ein fertiges Millionenposter wäre nur anzusehen, nicht nachzubauen.",
@@ -609,7 +609,7 @@
     {
      "typ": "aufgabe",
      "anw": "Fülle die Tabelle aus. Rechne vom Kleinen zum Großen.",
-     "loesung": "Zentimeterkästchen 100 Millimeterkästchen. Quadrat 10 000. Streifen 100 000. Wand 1 000 000.",
+     "loesung": "Zentimeterkästchen: 100, einhundert. Quadrat: 10 000, zehntausend. Streifen: 100 000, einhunderttausend. Wand: 1 000 000, eine Million.",
      "niveau": 0,
      "z": 0,
      "lin": ""
@@ -726,7 +726,7 @@
     },
     {
      "typ": "aufgabe",
-     "anw": "Warum kommt bei jedem Schritt von 10 000 zu 100 000 und zu 1 000 000 eine Stelle dazu? Begründe in einem Satz.",
+     "anw": "Von 10 000 zu 100 000 und von 100 000 zu 1 000 000 kommt jeweils eine Stelle dazu. Warum? Begründe in einem Satz.",
      "loesung": "Weil immer zehn gleiche Teile zum nächstgrößeren gebündelt werden.",
      "niveau": 0,
      "z": 2,

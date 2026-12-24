@@ -265,7 +265,7 @@
      },
      {
       "n": "Erweitert",
-      "t": "Füllt alle Felder und plant in Aufgabe 2 nach Grund 3 den Einwand mit Antwort."
+      "t": "Füllt alle Felder und plant in der Aufgabe unter der Tabelle den Einwand mit Antwort. Er kommt vor dem stärksten Grund."
      }
     ]
    },
@@ -365,7 +365,7 @@
      5
     ],
     "lehrer": "Stellt zwei Halbkreise in entgegengesetzte Ecken, je 12 Kinder mit Rednerstuhl, Sanduhr und Zeitwächter.\nSagt: „Alle, die zuhören, sind Jury. Nach jeder Rede zeigt ihr den Grund, der geblieben ist, mit 1, 2 oder 3 Fingern.“\nErinnert: „Wer noch nicht allein möchte, darf sitzend sprechen oder dem Zeitwächter zuerst vorlesen.“\nWechselt zwischen den Gruppen, hört zu und notiert zwei gelungene Stellen.",
-    "kinder": "Kommen nacheinander nach vorn und halten ihre Rede.\nZeigen als Jury Finger.\nEin Kind sagt: „Mir ist die Kiste für alle geblieben, weil du davor gewartet hast.“\nDer Zeitwächter dreht die Sanduhr.",
+    "kinder": "Kommen nacheinander nach vorn und halten ihre Rede.\nZeigen als Jury Finger.\nEin Kind sagt: „Mir ist die Kiste für alle geblieben, weil du davor gewartet hast.“\nDer Zeitwächter dreht die Sanduhr. Zeitwächter ist immer das Kind, das gerade gesprochen hat.",
     "medien": [
      {
       "typ": "karten",
@@ -432,8 +432,8 @@
    }
   ],
   "material": "24 Exemplare „Stoff sammeln“ und „Meine Redekarte“\n72 Papierstreifen für die Gründe\n2 Sanduhren oder Timer (1 Minute)\n2 Stühle für die Rednerplätze\n3 große Smileys an der Tafel",
-  "notizen": "Plan B\n– Zeit knapp: nur zwei Gründe, Einprägen im Gehen auf 5 Minuten kürzen.\n– Redezeit reicht nicht: Ein Teil der Kinder redet am nächsten Tag, jedes Kind behält seine Karte.\n\nErwartete Ergebnisse\n– Gründe wie „mehr Bewegung“, „weniger Streit“, „gemütlich“. Ungeordnete Reden sind normal.\n\nOrganisation\n– Halbkreise weit auseinander, leise Stimmen in beiden Gruppen.\n– Anliegen zur Schule, keine Wünsche von zu Hause. Versprechen, ob etwas angeschafft wird, gibt niemand; Ideen für den Klassenrat sammeln.\n– Kinder mit Stottern oder Sprechangst sprechen in der Kleingruppe oder nehmen die Rede vorher in Ruhe auf.",
-  "sachanalyse": "Die Rede entsteht in Schritten\n– Die Redelehre unterscheidet fünf Arbeitsschritte, die der Reihe nach angegangen werden [[rhetred]]\n– Am Anfang steht die möglichst vollständige, noch ungeordnete Sammlung der Argumente, W-Fragen können dabei helfen [[rhetred]]\n– Dann werden die ungeordneten Stichwörter in eine zum Redeanlass passende Reihenfolge gebracht [[rhetred]]\n– Es folgen Formulieren, Einprägen und Vortragen [[bpbbazil]]\n– Die Rede ist das mächtigste Instrument der politischen Sprache [[bpbbazil]]\nMit Stimme und Pause\n– Eine Pause kann das Folgende als besonders wichtig oder schwer verständlich kennzeichnen [[grampse]]\n– Weil man mit Pausen das Wort verlieren kann, nutzt man sie vor allem, wo jemand länger das Wort hat, etwa beim Vortrag [[grampse]]\nVor anderen sprechen\n– Informationen sollen in zusammenhängenden Sätzen vor einer Gruppe wiedergegeben werden [[sks 38–39]]\n– Lautstärke und Blickkontakt gehören zum Sprechen vor einer Gruppe [[sks 38–39]]\n– Texte werden in Einleitung, Hauptteil und Schlussteil gegliedert [[sks 38–39]]\n– Auch konstruktive Kritik soll geäußert werden [[sks 76]]",
+  "notizen": "Plan B\n– Zeit knapp: nur zwei Gründe, Einprägen im Gehen auf 5 Minuten kürzen.\n– Redezeit reicht nicht: Ein Teil der Kinder redet am nächsten Tag, jedes Kind behält seine Karte.\n\nErwartete Ergebnisse\n– Gründe wie „mehr Bewegung“, „weniger Streit“, „gemütlich“. Ungeordnete Reden sind normal.\n\nOrganisation\n– Halbkreise weit auseinander, leise Stimmen in beiden Gruppen.\n– Anliegen zur Schule, keine Wünsche von zu Hause. Niemand verspricht, dass etwas angeschafft wird. Ideen werden für den Klassenrat gesammelt.\n– Kinder mit Stottern oder Sprechangst sprechen in der Kleingruppe oder nehmen die Rede vorher in Ruhe auf.",
+  "sachanalyse": "Die Rede entsteht in Schritten\n– Die Redelehre unterscheidet fünf Arbeitsschritte, die der Reihe nach angegangen werden [[rhetred]]\n– Am Anfang steht die möglichst vollständige, noch ungeordnete Sammlung der Argumente, W-Fragen können dabei helfen [[rhetred]]\n– Dann werden die ungeordneten Stichwörter in eine zum Redeanlass passende Reihenfolge gebracht [[rhetred]]\n– Es folgen Formulieren, Einprägen und Vortragen [[bpbbazil]]\nMit Stimme und Pause\n– Eine Pause kann das Folgende als besonders wichtig oder schwer verständlich kennzeichnen [[grampse]]\n– Weil man mit Pausen das Wort verlieren kann, nutzt man sie vor allem, wo jemand länger das Wort hat, etwa beim Vortrag [[grampse]]\nVor anderen sprechen\n– Informationen sollen in zusammenhängenden Sätzen vor einer Gruppe wiedergegeben werden [[sks 38–39]]\n– Lautstärke und Blickkontakt gehören zum Sprechen vor einer Gruppe [[sks 38–39]]\n– Texte werden in Einleitung, Hauptteil und Schlussteil gegliedert [[sks 38–39]]",
   "lernvoraussetzungen": "Die Kinder können eine Meinung äußern und mit einem „weil“ begründen. Sie schreiben Stichwörter und haben schon einmal vor einer Gruppe gesprochen.",
   "lv": {
    "vw": [
@@ -571,7 +571,7 @@
     "gr": "mittel",
     "stufe": "",
     "saetze": 1,
-    "text": "In jedem Halbkreis: 12 Kinder, ein Stuhl als Rednerplatz, eine Sanduhr oder ein Timer (1 Minute).\n\n1. Das nächste Kind kommt nach vorn, legt seine Karte in die Hand und wartet, bis alle schauen.\n2. Es spricht höchstens eine Minute.\n3. Alle zeigen mit Fingern, welcher Grund im Kopf blieb: 1, 2 oder 3 Finger.\n4. Ein Kind sagt: „Mir ist … geblieben, weil …“\n5. Das nächste Kind beginnt.\n\nWer möchte, spricht sitzend oder liest seine Stichwörter nebenbei ab."
+    "text": "In jedem Halbkreis: 12 Kinder, ein Stuhl als Rednerplatz, eine Sanduhr oder ein Timer (1 Minute).\n\n1. Das nächste Kind kommt nach vorn, nimmt seine Karte in die Hand und wartet, bis alle schauen.\n2. Es spricht höchstens eine Minute.\n3. Alle zeigen mit Fingern, welcher Grund im Kopf blieb: 1, 2 oder 3 Finger.\n4. Ein Kind sagt: „Mir ist … geblieben, weil …“\n5. Das nächste Kind beginnt. Wer gerade gesprochen hat, ist jetzt Zeitwächter.\n\nWer möchte, spricht sitzend oder liest seine Stichwörter nebenbei ab."
    }
   ],
   "ziele": [
@@ -603,7 +603,7 @@
   },
   "dida": {
    "exemplar": "Die Rede für eine Ausleihkiste oder eine Bank steht für jede Situation, in der ein Kind andere von etwas überzeugen will. Der Weg vom ersten Einfall über Ordnen und Formulieren zum Sprechen ist derselbe bei einer Bitte im Klassenrat und bei einem Vorschlag an die Schulleitung.",
-   "gegenwart": "Viertklässler wollen im Klassenrat ihre Ideen durchsetzen: eine neue Pausenregel, andere Spiele. Oft reden sie alle durcheinander oder sagen nur „weil es cool ist“. Die Rede gibt ihnen ein Werkzeug.",
+   "gegenwart": "Im Klassenrat wollen Viertklässler ihre Ideen durchsetzen, etwa eine neue Pausenregel oder andere Spiele. Ein bloßes „weil es cool ist“ überzeugt dort wenig. Die Rede gibt ihnen ein Werkzeug.",
    "zukunft": "Referate, Buchvorstellungen, Debatten in der weiterführenden Schule und später jede Bewerbung brauchen Aufbau und Stimme. Dort kommen Gegenargumente und Quellen hinzu.",
    "struktur": "Die Wirkung einer Rede hängt von Stoff, Ordnung, Formulierung, Einprägen und Vortrag ab. Jeder Schritt braucht den vorigen: Ohne gesammelte Gründe ist nichts zu ordnen, ohne Ordnung lässt sich nichts einprägen.",
    "zugang": "Zwei Reden mit gleichen Gründen lassen die Kinder den Unterschied selbst hören. Streifen machen das Ordnen zu einer Handlung, die man sehen und ändern kann.",
@@ -672,7 +672,7 @@
     },
     {
      "typ": "aufgabe",
-     "anw": "Schreibe deine drei besten Gründe auf drei Streifen. Lege den stärksten zuletzt.",
+     "anw": "Schreibe deine drei besten Gründe auf drei Streifen. Auf jeden Streifen kommt ein Grund.",
      "z": 0,
      "niveau": 1,
      "loesung": ""
@@ -716,11 +716,11 @@
        "[Liebe Klasse, Ausleihkiste]"
       ],
       [
-       "2. Grund",
+       "2. Erster Grund",
        "[mehr Bewegung]"
       ],
       [
-       "3. Grund",
+       "3. Zweiter Grund",
        "[weniger Streit]"
       ],
       [
@@ -744,7 +744,7 @@
     },
     {
      "typ": "aufgabe",
-     "anw": "Für Profis: Nenne nach Grund 3 den Einwand und antworte darauf.",
+     "anw": "Für Profis: Nenne vor deinem stärksten Grund den Einwand und antworte darauf.",
      "z": 2,
      "niveau": 3,
      "lin": "4",

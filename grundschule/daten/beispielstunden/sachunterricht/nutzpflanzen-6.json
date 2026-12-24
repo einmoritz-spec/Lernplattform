@@ -160,7 +160,7 @@
    },
    {
     "phase": "Wir bauen zwei Obstgärten",
-    "min": 22,
+    "min": 20,
     "soz": [
      "ga"
     ],
@@ -171,7 +171,7 @@
     "tz": [
      1
     ],
-    "lehrer": "Hat zwei gleich große Tücher ausgelegt, eines für jeden Garten.\nTeilt vier Gruppen zu sechst ein und verteilt die Baumkarten und Stifte.\nZeigt kurz: erst anmalen und ausschneiden, dann auf das Tuch legen.\nGeht herum und fragt: „Woran sieht man, dass euer Baum alt ist?“ „Warum liegen eure Bäume so eng?“\nGibt nach 15 Minuten das Zeichen zum Auslegen.",
+    "lehrer": "Hat zwei gleich große Tücher ausgelegt, eines für jeden Garten.\nTeilt vier Gruppen zu sechst ein und verteilt die Baumkarten und Stifte.\nZeigt kurz: erst anmalen und ausschneiden, dann auf das Tuch legen.\nGeht herum und fragt: „Woran sieht man, dass euer Baum alt ist?“ „Warum liegen eure Bäume so eng?“\nGibt nach 13 Minuten das Zeichen zum Auslegen.",
     "kinder": "Malen und schneiden ihre Bäume aus.\nLegen sie auf ihr Tuch: In der Plantage in vier geraden Reihen an Wollfäden, auf der Wiese verstreut mit viel Platz.\nStreuen Gras und Blumen aus Papier dazu.\nZeigen sich am Ende beide Gärten und zählen die Bäume.",
     "medien": [
      {
@@ -223,7 +223,7 @@
     "tz": [
      2
     ],
-    "lehrer": "Hat an vier Bahnen je eine Leiter aus fünf Klebestreifen aufgeklebt. Niemand steigt auf etwas.\nMacht vor: Plantage heißt zwei Schritte gehen, einen „Apfel“ nehmen, zurück. Hochstamm heißt jede Sprosse hin und jede Sprosse zurück, dann erst ablegen.\nStellt die Schachtel zuerst zwei Schritte vor jede Gruppe, danach hinter das Ende der Leiter.\nStartet je eine Minute mit der Sanduhr, erst Plantage, dann Hochstamm.\nTrägt die Zahlen an der Tafel ein und fragt: „Wo habt ihr mehr geschafft? Warum?“\nSagt: „Das ist nur ein Spiel. Es zeigt, dass Leitern Zeit kosten.“",
+    "lehrer": "Hat an vier Bahnen je eine Leiter aus fünf Klebestreifen aufgeklebt. Niemand steigt auf etwas.\nMacht vor: Plantage heißt zwei Schritte gehen, einen „Apfel“ nehmen, zurück. Hochstamm heißt jede Sprosse hin und jede Sprosse zurück, dann erst ablegen.\nStellt die Schachtel zuerst zwei Schritte vor jede Gruppe, danach hinter das Ende der Leiter.\nStartet je eine Minute mit der Sanduhr, erst Plantage, dann Hochstamm.\nTrägt die Zahlen an der Tafel ein und fragt: „Wo habt ihr mehr geschafft? Warum?“\nSagt: „Das ist ein Spiel. Es macht nach, dass das Klettern Zeit kostet.“",
     "kinder": "Stellen sich in ihrer Gruppe hintereinander auf und pflücken nacheinander je einen Apfel.\nZählen nach jeder Runde die Steine im Korb in Fünfern.\nSagen: „Ohne Leiter haben wir mehr.“ „Das Klettern dauert.“\nVermuten: „Darum pflanzt man kleine Bäume.“",
     "medien": [
      {
@@ -253,7 +253,7 @@
    },
    {
     "phase": "Wer zieht wo ein?",
-    "min": 16,
+    "min": 14,
     "soz": [
      "pa",
      "kl"
@@ -298,7 +298,7 @@
    },
    {
     "phase": "Warum braucht man beides?",
-    "min": 12,
+    "min": 16,
     "soz": [
      "ea",
      "kl"
@@ -400,9 +400,9 @@
    ],
    "kommentar": "Lohnt sich, wenn das Blatt früh fertig ist. Die Kinder übertragen auf beide Gärten, dass Obst vom Wetter abhängt. Das Stundenziel ist auch ohne diesen Teil erreicht."
   },
-  "material": "2 gleich große Tücher oder Packpapierbahnen (etwa 1,5 × 2 m), 4 Wollfäden\nBaumkarten: 24 kleine Bäume, 6 große Bäume; 12 Tierkarten\n12 Scheren, Buntstifte, grüne, bunte und braune Papierreste\nPflückspiel: 120 Muggelsteine in 4 Schachteln, 4 Körbe, Malerkrepp für 4 Leitern, 1-Minuten-Sanduhr\n1 Korb mit 3 Äpfeln, 24 Blätter b1",
+  "material": "2 gleich große Tücher oder Packpapierbahnen (etwa 1,5 × 2 m), 4 Wollfäden\nBaumkarten: 24 kleine Bäume, 6 große Bäume; 12 Tierkarten\n12 Scheren, Buntstifte, grüne, bunte und braune Papierreste\nPflückspiel: 120 Muggelsteine in 4 Schachteln, 4 Körbe, Malerkrepp für 4 Leitern, 1-Minuten-Sanduhr\n1 Korb mit 3 Äpfeln, 24 Blätter b1\nReserve: 1 Schneeflocke und einige Tropfen aus blauem Papier",
   "notizen": "Plan B\n– Kein Platz für die Leitern: im Flur oder in der Turnhalle spielen, sonst zwei Gruppen nacheinander.\n– Zeit knapp: Große Bäume schon ausgeschnitten bereitlegen.\nErwartete Ergebnisse\n– Ohne Leiter liegen nach einer Minute deutlich mehr Steine im Korb.\n– Auf der Wiese liegen die meisten Tierkarten. Marienkäfer und Schmetterling passen auch in die Plantage.\nSicherheit\n– Niemand steigt auf Stühle oder Tische. Die Leiter liegt nur auf dem Boden.\n– Muggelsteine nicht in den Mund. Beim Spiel gehen, nicht rennen.\nWissen für Rückfragen\n– Auch Plantagen sind nicht ohne Tiere. Mit Nistkästen oder Blühstreifen kann man ihnen helfen.",
-  "sachanalyse": "Zwei Arten, Obst anzubauen\n– Die Streuobstwiese ist eine traditionelle Form des Obstbaus mit hochstämmigen Bäumen, meist verschieden alt und oft mit verschiedenen Obstarten [[laf 71]]\n– Ihr Gegenstück ist der intensive Anbau kleiner Niederstammbäume auf Plantagen [[laf 71]]\n– Im heute üblichen Anbau stehen kleine, spindelförmige Bäume dicht an dicht, bis zu 35-mal so viele wie früher [[laf 69–70]]\n– Für die erwerbsmäßige Apfelernte braucht man meistens keine Leitern mehr [[laf 69–70]]\nLebensraum\n– Die Streuobstwiese ist für über 5.000 Tier- und Pflanzenarten der ideale Lebensraum, darunter bedrohte wie Steinkauz und Siebenschläfer [[laf 71]]\n– Die Wiesen wurden seit Mitte des letzten Jahrhunderts zurückgedrängt, etwa durch Haus- und Straßenbau und weil sie sich wirtschaftlich kaum lohnen [[laf 71]]\n– Seit 2022 sind Streuobstwiesen gesetzlich geschützt [[laf 71]]\nObst aus Deutschland\n– Birnen, Kirschen, Pflaumen und vor allem Äpfel machen fast 90 Prozent der Obsternte aus [[laf 66]]\n– Ist es zur Baumblüte zu kalt, werden die Blüten nicht bestäubt, und verregnete Sommer bringen Kirschen zum Platzen [[laf 75]]",
+  "sachanalyse": "Zwei Arten, Obst anzubauen\n– Die Streuobstwiese ist eine traditionelle Form des Obstbaus mit hochstämmigen Bäumen, meist verschieden alt und oft mit verschiedenen Obstarten [[laf 71]]\n– Ihr Gegenstück ist der intensive Anbau kleiner Niederstammbäume auf Plantagen [[laf 71]]\n– Im heute üblichen Anbau stehen kleine, spindelförmige Bäume dicht an dicht, bis zu 35-mal so viele wie früher [[laf 69]]\n– Für die erwerbsmäßige Apfelernte braucht man meistens keine Leitern mehr [[laf 69]]\nLebensraum\n– Die Streuobstwiese ist für über 5.000 Tier- und Pflanzenarten der ideale Lebensraum, darunter bedrohte wie Steinkauz und Siebenschläfer [[laf 71]]\n– Die Wiesen wurden seit Mitte des letzten Jahrhunderts zurückgedrängt, etwa durch Haus- und Straßenbau und weil sie sich wirtschaftlich kaum lohnen [[laf 71]]\n– Seit 2022 sind Streuobstwiesen gesetzlich geschützt [[laf 71]]\nObst aus Deutschland\n– Birnen, Kirschen, Pflaumen und vor allem Äpfel machen fast 90 Prozent der Obsternte aus [[laf 66]]\n– Ist es zur Baumblüte zu kalt, werden die Blüten nicht bestäubt, und verregnete Sommer bringen Kirschen zum Platzen [[laf 75]]",
   "lernvoraussetzungen": "Die Kinder kennen Äpfel und Bäume aus ihrem Alltag. Sie schneiden mit der Schere, zählen in Fünfern und lesen kurze Sätze. Eine Obstwiese muss niemand kennen.",
   "lv": {
    "vw": [
@@ -511,7 +511,7 @@
     "saetze": 1,
     "liste": [
      {
-      "v": "Apfel",
+      "v": "Apfelbaum",
       "r": "",
       "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><path d='M32 60V46M22 60h20'/><path d='M32 4l15 44H17z'/><circle cx='28' cy='30' r='3' fill='black'/><circle cx='37' cy='40' r='3' fill='black'/><circle cx='31' cy='19' r='3' fill='black'/></svg>",
       "n": 24
@@ -575,7 +575,7 @@
      {
       "v": "Siebenschläfer\nIm Sommer wohne ich in Baumhöhlen. Ich fresse gern Früchte.",
       "r": "",
-      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><ellipse cx='30' cy='40' rx='18' ry='14'/><circle cx='18' cy='28' r='11' fill='white'/><circle cx='13' cy='17' r='5' fill='white'/><circle cx='24' cy='17' r='5' fill='white'/><circle cx='14' cy='27' r='2.5' fill='black'/><circle cx='22' cy='27' r='2.5' fill='black'/><path d='M7 33h-5M8 36l-5 3'/><path d='M46 46c16 0 18-24 8-34-2 12-8 14-10 24' fill='white'/><path d='M22 54h6M36 54h6'/></svg>",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 96 64' fill='none' stroke='black' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'><path d='M36 46C52 50 56 40 62 32c8-12 24-14 30-6 4 8-2 14-8 12 2 8-10 14-18 8-6 8-18 12-30 6z' fill='silver'/><path d='M64 40l8-4M74 34l9-3M70 46l8-2M80 24l6 2' stroke-width='1.5'/><ellipse cx='36' cy='39' rx='18' ry='14' fill='lightgray'/><circle cx='16' cy='20' r='6' fill='lightgray'/><circle cx='30' cy='18' r='6' fill='lightgray'/><path d='M6 34c0-18 30-20 30-2 0 8-8 12-16 12S6 40 6 34z' fill='white'/><circle cx='15' cy='30' r='5' fill='black'/><circle cx='27' cy='30' r='5' fill='black'/><circle cx='16.5' cy='28.5' r='1.5' fill='white' stroke='none'/><circle cx='28.5' cy='28.5' r='1.5' fill='white' stroke='none'/><circle cx='21' cy='39' r='2' fill='black'/><path d='M10 39l-8-2M10 42l-7 3M32 39l8-2'/><path d='M2 55h88' stroke-width='5'/></svg>",
       "n": 2
      },
      {
@@ -597,7 +597,7 @@
       "n": 1
      },
      {
-      "v": "Marienkäfer\nIch fresse Blattläuse. Im Winter verstecke ich mich im Laub.",
+      "v": "Marienkäfer\nIch fresse Blattläuse. Sie sitzen an jungen Blättern.",
       "r": "",
       "bild": "bilder/schulgarten/fibel/marienkaefer.webp",
       "n": 1
@@ -682,11 +682,11 @@
     },
     {
      "typ": "aufgabe",
-     "anw": "Warum schützt man die Wiese? Schreibe einen Satz mit „weil“.",
+     "anw": "Die Plantage erntet man schneller. Warum schützt man trotzdem die Wiese? Schreibe einen Satz mit „weil“.",
      "niveau": 3,
      "z": 2,
      "lin": "2",
-     "loesung": "Zum Beispiel: Man schützt die Wiese, weil dort viele Tiere wohnen."
+     "loesung": "Zum Beispiel: Man schützt die Wiese, weil dort viele Tiere ein Zuhause finden."
     }
    ]
   }

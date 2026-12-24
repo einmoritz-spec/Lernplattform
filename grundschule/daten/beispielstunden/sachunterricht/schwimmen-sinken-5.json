@@ -112,7 +112,7 @@
     "tz": [
      1
     ],
-    "lehrer": "Fragt: „Im Schwimmbad kannst du einen Freund tragen, den du an Land kaum heben kannst. Wer hilft da mit?“\nLässt jede Gruppe eine leere verschlossene 0,5-Liter-Flasche und eine 1,5-Liter-Flasche nacheinander ganz in den Eimer drücken.\nSammelt Beschreibungen an der Tafel und schreibt die Frage dazu: „Wer hilft beim Tragen, und wann mehr?“",
+    "lehrer": "Fragt: „Im Schwimmbad kannst du einen Freund tragen, den du an Land kaum heben kannst. Wer hilft da mit?“\nLässt jede Gruppe nacheinander eine leere verschlossene 0,5-Liter-Flasche und eine 1-Liter-Flasche so tief wie möglich in den Eimer drücken, die große schräg.\nSammelt Beschreibungen an der Tafel und schreibt die Frage dazu: „Wer hilft beim Tragen, und wann mehr?“",
     "kinder": "Drücken nacheinander die Flaschen hinein und vergleichen.\nSagen: „Die große will viel stärker raus.“ „Ich muss richtig drücken.“\nVermuten: „Die Luft in der Flasche“, „Das Wasser“.",
     "medien": [
      {
@@ -254,7 +254,7 @@
      },
      {
       "n": "Erweitert",
-      "t": "Zusätzlich im Salzwasser messen und den Unterschied mit der Dichte begründen."
+      "t": "Zusätzlich im Salzwasser messen und den Unterschied begründen: Ein Liter Salzwasser wiegt mehr als ein Liter Leitungswasser."
      }
     ]
    },
@@ -336,7 +336,7 @@
     "kommentar": "Die Anfangsfrage schließt den Kreis. Die Zielscheibe zeigt, wer die Erklärung sicher hat."
    }
   ],
-  "material": "Je Gruppe (6 Gruppen): 1 Eimer (10 l) mit etwa 7 l Wasser, 2 leere verschlossene Flaschen (0,5 l und 1,5 l), 1 Gummiwaage (30-cm-Lineal, 2 verbundene Haushaltsgummis, Klammer, Büroklammer), 1 Stein (etwa 600 g) im Netz mit 25 cm Schnur, 1 Sandflasche (0,5 l, 600 g) mit Schnur, 2 Handtücher\nFür alle: Küchenwaage, 1 Eimer mit 5 l Wasser und 1 kg Salz, Klebepunkte",
+  "material": "Je Gruppe (6 Gruppen): 1 Eimer (10 l) mit etwa 7 l Wasser, 2 leere verschlossene Flaschen (0,5 l und 1 l), 1 Gummiwaage (30-cm-Lineal, 2 verbundene Haushaltsgummis, Klammer, Büroklammer), 1 Stein (etwa 600 g) im Netz mit 25 cm Schnur, 1 Sandflasche (kurze, dicke 0,5-l-Flasche, zusammen 600 g) mit Schnur, 2 Handtücher\nFür alle: Küchenwaage, 1 Eimer mit 5 l Wasser und 1 kg Salz, Klebepunkte",
   "notizen": "Plan B\n– Gummi reißt oder dehnt sich kaum: stärkere oder doppelte Gummis; Federwaage in Newton, falls vorhanden.\n– Zu wenige Eimer: Zwei Gruppen teilen sich einen.\nErwartetes Ergebnis\n– In der Luft am längsten, halb kürzer, ganz im Wasser am kürzesten; tiefer ändert sich nichts.\n– Sandflasche viel kürzer als der Stein, im Salzwasser noch kürzer oder sie schwimmt. Zahlen hängen vom Gummi ab.\nSicherheit\n– Lineal nicht vors Gesicht, Gummis können reißen. Stein immer über dem Eimer halten, nie über Füßen. Nasse Böden sofort wischen. Salzwasser nicht trinken, Hände abwaschen.",
   "sachanalyse": "Verdrängung\n– Ein eingetauchter Gegenstand verdrängt genau so viel Flüssigkeit, wie er Platz darin braucht [[moelsw 54]]\n– Kinder nehmen häufig an, schwere Körper verdrängten mehr Flüssigkeit als leichte [[moelsw 21]]\n– Erst wenn die Verdrängung verstanden ist, lässt sich der Auftrieb verstehen, denn viele Kinder binden die verdrängte Wassermenge an das Gewicht [[kleickm12 10]]\nAuftrieb\n– Im Wasser wird ein Körper scheinbar um so viel leichter, wie das verdrängte Wasser wiegt, und dieser Zusammenhang heißt Satz des Archimedes [[moelsw 54]]\n– Die Auftriebskraft wird größer, je weiter ein Körper eingetaucht wird, also je mehr Flüssigkeit er verdrängt [[moelsw 23]]\n– Der Druck am Körper ist oben geringer als unten, so entsteht insgesamt eine Kraft nach oben [[moelsw 23]]\n– Die Auftriebskraft hängt auch von der Dichte der Flüssigkeit ab [[moelsw 23]]\n– Meerwasser ist salzig, darum fällt das Schwimmen dort leichter, umso mehr, je salziger es ist [[dlrsalz]]\n– Ist die Auftriebskraft kleiner als die Gewichtskraft, sinkt ein Körper [[moelsw 54]]",
   "lernvoraussetzungen": "Die Kinder haben Schwimmen und Sinken schon erkundet und kennen das Wort verdrängen. Sie können mit dem Lineal Längen ablesen und in der Gruppe Rollen übernehmen.",
@@ -402,11 +402,11 @@
   },
   "vorher": [
    {
-    "t": "Vorher ausprobieren: Stein und Sandflasche an der Gummiwaage. In der Luft mindestens 5 cm länger als ohne Körper, im Wasser sichtbar kürzer, ohne zu reißen.",
+    "t": "Vorher ausprobieren: Stein und Sandflasche an der Gummiwaage. In der Luft mindestens 5 cm länger als ohne Körper, im Wasser sichtbar kürzer, ohne zu reißen. Die Büroklammer muss noch neben dem Lineal hängen.",
     "tage": 3
    },
    {
-    "t": "6 Flaschen (0,5 l) mit Sand auf genau 600 g füllen, 6 Steine zu etwa 600 g suchen und in Netze stecken; prüfen, dass die Flasche in Leitungswasser sinkt",
+    "t": "6 kurze, dicke 0,5-Liter-Flaschen mit Sand auf genau 600 g füllen, 6 Steine zu etwa 600 g suchen und in Netze stecken; prüfen, dass die Flasche in Leitungswasser sinkt und im Eimer ganz untertauchen kann, ohne den Boden zu berühren",
     "tage": 2
    },
    {
@@ -443,7 +443,7 @@
       "bild": "zeichen:schreiben"
      },
      {
-      "v": "Wasser: Stein ohne Boden und Wand, Boden trocken",
+      "v": "Wasser: aufpassen, dass nichts Eimerboden oder Wand berührt, Pfützen wischen",
       "r": "",
       "bild": "zeichen:wasser"
      }

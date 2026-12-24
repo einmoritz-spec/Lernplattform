@@ -154,7 +154,7 @@
      2
     ],
     "lehrer": "Zeichnet die Stellenwerttafel HT ZT T H Z E an.\n„Welches Wort höre ich vor ‚tausend‘, welches danach?“\nLässt Paare die Zahl eintragen und fragt: „Welche Stelle sagt niemand? Was steht dort?“\nTeilt die Zahl mit einem Strich: 305 | 040 und vergleicht mit den Zetteln.",
-    "kinder": "Sagen: „Vor tausend ist dreihundertfünf, danach vierzig.“\nTragen ein: 3, 0, 5 bei den Tausendern und 0, 4, 0 bei H, Z, E.\nErklären: „Die Hunderter und die Einer spricht man nicht, da kommt eine 0 hin.“",
+    "kinder": "Sagen: „Vor tausend ist dreihundertfünf, danach vierzig.“\nTragen ein: 3, 0, 5 bei den Tausendern und 0, 4, 0 bei H, Z, E.\nErklären: „Die Zehntausender, die Hunderter und die Einer spricht man nicht, da kommt jeweils eine 0 hin.“",
     "medien": [
      {
       "typ": "karten",
@@ -188,8 +188,8 @@
     "tz": [
      2
     ],
-    "lehrer": "Macht eine Runde vor: Ein Kind liest die Karte, das andere schreibt hinter der Mappe.\n„Danach dreht ihr die Karte um und vergleicht. Bei einem Fehler schreibt beide die Zahl noch einmal in die Tafel.“\nTeilt Karten A und B aus, geht herum und hört beim Vorlesen mit.",
-    "kinder": "Ein Kind liest drei Zahlen vor, das andere schreibt, dann tauschen.\nPrüfen mit der Rückseite, in der das Zahlwort steht.\nTragen falsche Zahlen noch einmal in die Tafel ein und erklären, welche Stelle fehlte.",
+    "lehrer": "Macht eine Runde vor: Ein Kind liest die Karte, das andere schreibt hinter der Mappe.\n„Danach legt ihr die Karte offen hin und vergleicht Ziffer für Ziffer. Auf der Rückseite steht das Zahlwort zum Nachprüfen. Bei einem Fehler schreibt beide die Zahl noch einmal in die Tafel.“\nTeilt Karten A und B aus, geht herum und hört beim Vorlesen mit.",
+    "kinder": "Ein Kind liest drei Zahlen vor, das andere schreibt, dann tauschen.\nVergleichen mit der Zahl auf der Karte und prüfen das Vorlesen an der Rückseite mit dem Zahlwort.\nTragen falsche Zahlen noch einmal in die Tafel ein und erklären, welche Stelle fehlte.",
     "medien": [
      {
       "typ": "blatt",
@@ -231,7 +231,7 @@
      "Zu zweit mit Sichtschutz",
      "Stellenwerttafel, Zahlwort auf der Rückseite",
      "Fertig, wenn beide drei Zahlen geschrieben und geprüft haben.",
-     "Karte umdrehen und vergleichen",
+     "Karte offen hinlegen und vergleichen",
      "Diktatkarten und Blatt „Zahlendiktat“"
     ],
     "teile": [
@@ -453,17 +453,17 @@
     "liste": [
      {
       "v": "70 007",
-      "r": "siebzigtausendsieben",
+      "r": "siebzigtausend\nsieben",
       "bild": ""
      },
      {
       "v": "700 700",
-      "r": "siebenhunderttausendsiebenhundert",
+      "r": "siebenhunderttausend\nsiebenhundert",
       "bild": ""
      },
      {
       "v": "40 400",
-      "r": "vierzigtausendvierhundert",
+      "r": "vierzigtausend\nvierhundert",
       "bild": ""
      }
     ]
@@ -478,17 +478,17 @@
     "liste": [
      {
       "v": "120 012",
-      "r": "einhundertzwanzigtausendzwölf",
+      "r": "einhundertzwanzigtausend\nzwölf",
       "bild": ""
      },
      {
       "v": "909 090",
-      "r": "neunhundertneuntausendneunzig",
+      "r": "neunhundertneuntausend\nneunzig",
       "bild": ""
      },
      {
       "v": "305 005",
-      "r": "dreihundertfünftausendfünf",
+      "r": "dreihundertfünftausend\nfünf",
       "bild": ""
      }
     ]
@@ -503,17 +503,17 @@
     "liste": [
      {
       "v": "7 007",
-      "r": "siebentausendsieben",
+      "r": "siebentausend\nsieben",
       "bild": ""
      },
      {
       "v": "4 040",
-      "r": "viertausendvierzig",
+      "r": "viertausend\nvierzig",
       "bild": ""
      },
      {
       "v": "9 900",
-      "r": "neuntausendneunhundert",
+      "r": "neuntausend\nneunhundert",
       "bild": ""
      }
     ]
@@ -528,17 +528,17 @@
     "liste": [
      {
       "v": "3 030",
-      "r": "dreitausenddreißig",
+      "r": "dreitausend\ndreißig",
       "bild": ""
      },
      {
       "v": "6 006",
-      "r": "sechstausendsechs",
+      "r": "sechstausend\nsechs",
       "bild": ""
      },
      {
       "v": "8 080",
-      "r": "achttausendachtzig",
+      "r": "achttausend\nachtzig",
       "bild": ""
      }
     ]
@@ -578,7 +578,7 @@
     "saetze": 4,
     "liste": [
      {
-      "v": "Schreibe eine Zahl bis 1 000 000 als Zahlwort. Finde eine, die beim Lesen ganz kurz ist, und eine, die ganz lang ist.",
+      "v": "Finde eine sechsstellige Zahl mit einem sehr kurzen und eine mit einem sehr langen Zahlwort. Schreibe beide als Zahl und als Wort.",
       "r": "",
       "bild": ""
      },
@@ -713,7 +713,7 @@
     },
     {
      "typ": "aufgabe",
-     "anw": "Nimm die Karten 4, 2, 0, 0, 0, 0. Schreibe möglichst viele verschiedene sechsstellige Zahlen auf. Lies sie deinem Partnerkind vor.",
+     "anw": "Nimm die Karten 4, 2, 0, 0, 0, 0. Schreibe möglichst viele verschiedene sechsstellige Zahlen auf. Lies sie deinem Partnerkind vor. Hast du alle? Dann nummeriere sie von groß (1) nach klein.",
      "loesung": "420 000, 402 000, 400 200, 400 020, 400 002, 240 000, 204 000, 200 400, 200 040, 200 004",
      "niveau": 0,
      "z": 4,

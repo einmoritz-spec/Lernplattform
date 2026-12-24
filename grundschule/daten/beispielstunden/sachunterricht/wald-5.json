@@ -73,7 +73,7 @@
     "diff": {
      "an": true,
      "basis": "mit einer Hand, die Handvoll zeigt",
-     "erw": "mit der Rechnung für 24 Hände und dem Vergleich zum Eimer"
+     "erw": "mit dem Vergleich: 24 Hände voll Laub oder 24 Eimer voll"
     }
    },
    {
@@ -81,7 +81,7 @@
      "subj": "Der Schüler",
      "bed": "mit den Fächerstreifen",
      "mass": "verständlich",
-     "inhalt": "fünf eigene Waldregeln mit Bild und Grund",
+     "inhalt": "vier eigene Waldregeln mit Bild und Grund",
      "op": "festhalten"
     },
     "th": [
@@ -111,7 +111,7 @@
     "tz": [
      1
     ],
-    "lehrer": "Stellt einen Korb mit Funden in die Mitte: Zapfen, Bastelfeder, kleiner Ast, dazu Bildkarten Brombeeren, Pilz, Sack Moos. Wartet.\nErzählt: „Heute Nachmittag ist Waldtag. Die Klasse 2 findet all das. Darf es mit nach Hause?“\nLegt drei Felder hin: „Ja, eine Hand voll“, „Erst fragen“, „Bleibt im Wald“.\nJedes Paar legt eine Karte nach Vermutung.\nSagt das Ziel.",
+    "lehrer": "Stellt einen Korb mit Funden in die Mitte: Zapfen, Bastelfeder, kleiner Ast, dazu Bildkarten Brombeeren, Pilz, Sack Moos. Wartet.\nErzählt: „Heute Nachmittag ist Waldtag. Die Klasse 2 findet all das. Darf es mit nach Hause?“\nLegt drei Felder hin: „Ja, eine Hand voll“, „Erst fragen“, „Bleibt im Wald“.\nJedes Paar bekommt eine Fundkarte (jeder Fund ist zweimal da) und legt sie nach Vermutung in ein Feld.\nSagt das Ziel.",
     "kinder": "Schauen und vermuten zu zweit, legen die Karte und sagen kurz warum: „Den Zapfen darf man, er liegt am Boden.“",
     "medien": [
      {
@@ -228,7 +228,7 @@
      "ea",
      "kl"
     ],
-    "ort": "im Schulhaus",
+    "ort": "Sitzkreis",
     "methoden": [
      "Vormachen",
      "Bewegungspause"
@@ -286,7 +286,7 @@
      "Gestalte deinen Regelfächer: Bild und Grund.",
      "Erst allein, dann mit dem Partner",
      "Tafelbild mit Regeln, Lehrkraft beim Lochen",
-     "Fertig, wenn fünf Streifen in der Klammer sind.",
+     "Fertig, wenn vier Streifen in der Klammer sind.",
      "Partnerin oder Partner hört eine Regel mit Grund",
      "Fächerstreifen"
     ],
@@ -456,17 +456,17 @@
     "art": "karten",
     "gr": "gross",
     "stufe": "",
-    "saetze": 1,
+    "saetze": 2,
     "liste": [
      {
       "v": "Zapfen",
       "r": "",
-      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' width='64' height='64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' font-family='sans-serif'><path d='M32 8q16 10 14 28t-14 22q-12-4-14-22t14-28z' fill='white'/><path d='M22 24q10 8 20 0M19 34q13 10 26 0M21 44q11 9 22 0M32 8v-4'/></svg>"
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' width='64' height='64' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><path d='M32 10C14 18 14 46 32 60C50 46 50 18 32 10Z' fill='white'/><path d='M32 10V3M23 17q4 8 9 0q5 8 9 0M19 27q6 9 13 0q7 9 13 0M18 38q5 9 10 1q4 8 8 0q5 8 10-1M22 48q4 8 10 1q6 7 10-1'/></svg>"
      },
      {
       "v": "ein Sack Moos",
       "r": "",
-      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' width='64' height='64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' font-family='sans-serif'><path d='M12 24q-6 32 4 34h32q10-2 4-34q-4-6-12-4h-16q-8-2-12 4z' fill='white'/><path d='M20 20l-4-10M44 20l4-10M24 40q4-6 8 0q4-6 8 0M22 48q5-6 10 0q5-6 10 0'/></svg>"
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' width='64' height='64' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><path d='M24 22C8 30 6 58 20 60H44C58 58 56 30 40 22Z' fill='white'/><path d='M23 22h18M24 22l-6-10q7 3 10-1q4 5 8 0q4 4 10 1l-6 10'/><path d='M18 46q3-9 8-3q3-8 8-2q5-7 8 1q6-4 6 4q-15 6-30 0z' fill='silver'/></svg>"
      },
      {
       "v": "Feder",
@@ -566,7 +566,7 @@
    "Der Schüler kann an sechs Stationen begründet Verhalten im Wald als gut oder schlecht beurteilen.",
    "Der Schüler kann am Beispiel einer Station mit einem Satz Folgen für Tiere, Pflanzen oder sich selbst nennen.",
    "Der Schüler kann mit dem Laub im Kasten behutsam nur eine Hand voll sammeln.",
-   "Der Schüler kann mit den Fächerstreifen verständlich fünf eigene Waldregeln mit Bild und Grund festhalten."
+   "Der Schüler kann mit den Fächerstreifen verständlich vier eigene Waldregeln mit Bild und Grund festhalten."
   ]
  },
  "blaetter": [
@@ -732,14 +732,10 @@
       ],
       [
        "",
-       "Ich bin leise."
-      ],
-      [
-       "",
-       "Ich koste nichts."
+       "Ich fasse keinen Pilz an."
       ]
      ],
-     "zl": 6,
+     "zl": 5,
      "sp": 2,
      "kopf": true,
      "zh": 25,
@@ -765,7 +761,7 @@
    "bs": [
     {
      "typ": "aufgabe",
-     "anw": "Schreibe fünf Regeln mit weil. Male ein Bild dazu.",
+     "anw": "Schreibe vier Regeln mit weil. Male ein Bild dazu.",
      "loesung": "",
      "niveau": 2,
      "z": 0,
@@ -793,13 +789,9 @@
       [
        "",
        "Ich ..., weil"
-      ],
-      [
-       "",
-       "Ich ..., weil"
       ]
      ],
-     "zl": 6,
+     "zl": 5,
      "sp": 2,
      "kopf": true,
      "zh": 25,
@@ -815,7 +807,7 @@
     {
      "typ": "aufgabe",
      "anw": "Oma will einen ganzen Eimer Brombeeren für Marmelade. Geht das? Begründe.",
-     "loesung": "Nein. Im Wald darf man nur wenig sammeln, etwa für eine Mahlzeit. Auch die Tiere brauchen die Beeren.",
+     "loesung": "Nein. Im Wald darf man für sich nur kleine Mengen sammeln. Ein Eimer ist zu viel. Auch die Tiere brauchen die Beeren.",
      "niveau": 3,
      "z": 3,
      "lin": ""

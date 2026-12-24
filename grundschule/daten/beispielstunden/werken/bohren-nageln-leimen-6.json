@@ -55,7 +55,7 @@
     "diff": {
      "an": true,
      "basis": "mit Nagelhalter oder vorgebohrtem Loch",
-     "erw": "ohne Hilfe, mit bündig sitzendem Kopf"
+     "erw": "ohne Nagelhalter, mit bündig sitzendem Kopf"
     }
    },
    {
@@ -142,7 +142,7 @@
     "tz": [
      2
     ],
-    "lehrer": "Zeigt an zwei über Kreuz liegenden Leisten: erst Leiste und Latte mit der Zwinge festspannen.\nSetzt den Nagel in die Mitte, hält ihn nah am Kopf, schlägt erst leicht, dann kräftiger, bis der Kopf bündig ist.\nDreht an einer zweiten Probe die Schraube in das vorgebohrte Loch: Schraubendreher passend zum Kreuz wählen, drücken und drehen.\nZeigt die fertige Leimprobe vom Vortag und sagt: „Die wartet schon seit gestern.“",
+    "lehrer": "Zeigt die Probe: Die Leiste liegt längs auf der Latte, 10 cm liegen übereinander, 5 cm der Leiste stehen über. Spannt beide an einem Ende der Überlappung an der Tischkante fest.\nSetzt den Nagel am anderen Ende der Überlappung an, 2 cm vor dem Ende der Latte, hält ihn nah am Kopf, schlägt erst leicht, dann kräftiger, bis der Kopf bündig ist.\nDreht an einer zweiten Probe die Schraube in das vorgebohrte Loch: Schraubendreher passend zum Kreuz wählen, drücken und drehen.\nZeigt die fertige Leimprobe vom Vortag und sagt: „Die wartet schon seit gestern.“",
     "kinder": "Beschreiben die Handgriffe.\nZeigen, wo die Finger beim ersten Schlag sind.\nVermuten, welche der drei Proben am besten hält.",
     "medien": [
      {
@@ -172,7 +172,7 @@
      2
     ],
     "lehrer": "Gibt jedem Paar 2 Latten, 2 Leisten, 1 Nagel, 1 Schraube, Hammer, Schraubendreher, Zwinge und Schutzbrillen.\nSagt: „Kind 1 nagelt, Kind 2 schraubt. Die Zwinge hält das Holz. Keine Hand kommt neben den Nagel des Partners.“\nGeht von Paar zu Paar, prüft die Zwinge und hilft beim ersten Schlag.\nLässt fertige Paare die Proben beschriften: N und S.",
-    "kinder": "Spannen die Latte mit der Leiste quer darüber in die Zwinge.\nSetzen die Brille auf und nageln oder schrauben mitten auf die Kreuzung.\nBeschriften und legen die Proben in die Tischmitte.",
+    "kinder": "Legen die Leiste längs auf die Latte und spannen beide an der Tischkante fest.\nSetzen die Brille auf und nageln oder schrauben am angezeichneten Punkt, weit genug von der Zwinge.\nBeschriften und legen die Proben in die Tischmitte.",
     "medien": [
      {
       "typ": "frei",
@@ -206,7 +206,7 @@
      },
      {
       "n": "Erweitert",
-      "t": "Zusätzlich die eigene Vermutung vorher als Rangfolge aufschreiben: Was hält am besten?"
+      "t": "Nageln ohne Nagelhalter. Vorher die eigene Vermutung als Rangfolge aufschreiben: Was hält am besten?"
      }
     ]
    },
@@ -226,8 +226,8 @@
      1,
      3
     ],
-    "lehrer": "Verteilt Blatt und je Paar eine Leimprobe vom Vortag.\nRegel: „Probe liegt in der Zwinge. Brille auf. Ihr zieht langsam an der oberen Leiste, nie mit Ruck. Kopf weg.“\nLässt nach dem Ziehen die Schraube herausdrehen und den Nagel mit der Zange lösen; hilft beim Nagel.\nSpannt am Lehrertisch eine Leimprobe in den Schraubstock und hebelt sie vor den Augen auf, alle mit Abstand: „Was bleibt danach?“",
-    "kinder": "Ziehen, drehen an der Leiste und kreisen auf dem Blatt ein.\nSchrauben die Schraube heraus und prüfen: Kann man sie wieder eindrehen?\nZiehen den Nagel mit Zange und Klötzchen heraus.\nBeobachten die Leimprobe des Lehrertisches: „Am Holz hängen Fasern vom anderen Teil.“",
+    "lehrer": "Verteilt Blatt und je Paar eine Leimprobe vom Vortag.\nRegel: „Nur die Latte kommt in die Zwinge, das überstehende Ende der Leiste bleibt frei. Brille auf. Ihr bewegt es langsam hin und her und zieht dann leicht nach oben, nie mit Ruck. Kopf weg.“\nLässt nach dem Ziehen die Schraube herausdrehen und den Nagel mit der Zange lösen. Hilft beim Nagel: Leiste leicht anheben und wieder zurückdrücken, dann steht der Kopf so weit vor, dass die Zange ihn fasst.\nSpannt am Lehrertisch eine Leimprobe in den Schraubstock und hebelt sie vor den Augen auf, alle mit Abstand: „Was bleibt danach?“",
+    "kinder": "Bewegen und ziehen am freien Ende der Leiste und kreisen auf dem Blatt ein.\nSchrauben die Schraube heraus und prüfen: Kann man sie wieder eindrehen?\nZiehen den Nagel mit Zange und Klötzchen heraus.\nBeobachten die Leimprobe des Lehrertisches: „Am Holz hängen Fasern vom anderen Teil.“",
     "medien": [
      {
       "typ": "blatt",
@@ -330,8 +330,8 @@
     "kommentar": "Die Rückkehr zum Batteriefach prüft, ob die Kinder die Forderung vor das Werkzeug stellen."
    }
   ],
-  "material": "Je Paar (12): 2 Latten 24 x 48 x 150 mm, 2 Leisten 10 x 40 x 150 mm, 1 Nagel 30 mm, 1 Senkkopfschraube 3 x 30 mm, 1 Hammer (200 g), 1 passender Schraubendreher, 1 Zwinge, 1 Kneifzange, 1 Abrollklötzchen, 2 Schutzbrillen\nAm Vortag je Paar 1 Leimprobe (Latte und Leiste über Kreuz), dazu 1 Probe für den Lehrertisch; Schraubstock\nEinstieg: 1 Spielzeug mit verschraubtem Batteriefach, 1 geleimtes Kästchen; Nagelhalter aus Pappe (Streifen mit Einschnitt) für Basispaare",
-  "notizen": "Plan B\n– Zeit knapp: Jedes Paar stellt nur eine Probe her und tauscht sie mit dem Nachbarpaar.\n– Nagel sitzt nicht gerade: Probe trotzdem prüfen, das Ergebnis besprechen.\n– Leimprobe hält beim Ziehen nicht: Leim noch nicht fest oder zu wenig; Ersatzprobe nutzen und darüber sprechen.\nErwartetes Ergebnis\n– Nagel: dreht sich, lässt sich mit Zange lösen. Schraube: hält gut, lässt sich herausdrehen. Leim: bewegt sich nicht, geht nur mit Schaden auf.\nSicherheit\n– Hammer nur am Platz benutzen und nie über Kopfhöhe schwingen. Hammerkopf vorher auf festen Sitz prüfen. Zange und Ziehen nur mit Brille. Die Leimprobe auseinanderbrechen darf nur die Lehrkraft.\n– Wer empfindliche Haut hat, wäscht nach dem Leimkontakt die Hände.",
+  "material": "Je Paar (12): 2 Latten 24 x 48 x 150 mm, 2 Leisten 10 x 40 x 150 mm, 1 Nagel 30 mm, 1 Senkkopfschraube 3 x 30 mm, 1 Hammer (200 g), 1 passender Schraubendreher, 1 Zwinge, 1 Kneifzange, 1 Abrollklötzchen, 2 Schutzbrillen\nAm Vortag je Paar 1 Leimprobe (Latte und Leiste längs, 10 cm Überlappung), dazu 1 Probe für den Lehrertisch; Schraubstock\nEinstieg: 1 Spielzeug mit verschraubtem Batteriefach, 1 geleimtes Kästchen; Nagelhalter aus Pappe (Streifen mit Einschnitt) für Basispaare",
+  "notizen": "Plan B\n– Zeit knapp: Jedes Paar stellt nur eine Probe her und tauscht sie mit dem Nachbarpaar.\n– Nagel sitzt nicht gerade: Probe trotzdem prüfen, das Ergebnis besprechen.\n– Leimprobe hält beim Ziehen nicht: Leim noch nicht fest oder zu wenig; Ersatzprobe nutzen und darüber sprechen.\nErwartetes Ergebnis\n– Nagel: lässt sich drehen, der Nagel geht mit der Zange heraus. Schraube: hält gut, lässt sich herausdrehen. Leim: bewegt sich nicht, geht nur mit Schaden auf.\nSicherheit\n– Hammer nur am Platz benutzen und nie über Kopfhöhe schwingen. Hammerkopf vorher auf festen Sitz prüfen. Zange und Ziehen nur mit Brille, gezogen wird nur, wenn die Latte festgespannt ist. Die Leimprobe auseinanderbrechen darf nur die Lehrkraft.\n– Wer empfindliche Haut hat, wäscht nach dem Leimkontakt die Hände.",
   "sachanalyse": "Fügen und Lösen\n– Nageln, Schrauben und Leimen verbinden Teile, sie sind Verfahren des Fügens [[dg202038]]\n– Nur der zur Schraube passende Schraubendreher stellt eine wieder lösbare Verbindung her, ohne Schraube und Bauteile zu beschädigen [[dg209001]]\n– Einen Nagel kann man mit Zange oder Nagelzieher am Kopf fassen und mit Abrollbewegung herausziehen [[urwfha]]\nSo gelingt die Probe\n– Ein Nagel sollte nah am Kopf gehalten werden, damit man die Finger noch zurückziehen kann [[dg209001]]\n– Etwa ein Drittel des Nagels sitzt im oberen, zwei Drittel im unteren Werkstück, der Kopf schließt bündig ab [[urwfha]]\n– Zum Rand des Werkstücks hält man etwa fünfmal den Nageldurchmesser Abstand [[urwfha]]\nLeim\n– Leim ist ein wasserlöslicher Klebstoff, der besonders Holzteile oder Papier verbindet [[dwleim]]\n– Adhäsion ist das Haften zweier Stoffe aneinander, Kohäsion der innere Zusammenhalt eines Stoffes [[dwadhae]] [[dwkohae]]\n– Von Weißleim gehen im Regelfall keine Gesundheitsgefahren aus, empfindliche Personen können aber gereizt oder allergisch reagieren [[dg209042]]",
   "lernvoraussetzungen": "Die Kinder haben Hammer und Schraubzwinge schon kennengelernt und kennen die Werkraumregeln. Sie können zu zweit arbeiten und eine kurze Begründung schreiben.",
   "lv": {
@@ -417,15 +417,15 @@
   },
   "vorher": [
    {
-    "t": "Probe mit genau diesen Hölzern, Nägeln und Schrauben: Lässt sich die Nagelprobe von Hand drehen und nach dem Ziehen mit der Zange lösen, und hält die Leimprobe nach einem Tag fest? Eine Leimprobe im Schraubstock aufhebeln und ansehen, was an den Bruchflächen bleibt",
+    "t": "Probe mit genau diesen Hölzern, Nägeln und Schrauben: Lässt sich die Nagelprobe am freien Ende von Hand bewegen und der Nagel mit der Zange lösen, schafft ein Kind die Schraube in die vorgebohrte Latte, und hält die Leimprobe nach einem Tag fest? Eine Leimprobe im Schraubstock aufhebeln und ansehen, was an den Bruchflächen bleibt",
     "tage": 7
    },
    {
-    "t": "24 Latten und 24 Leisten auf 150 mm schneiden; in 12 Leisten mittig ein 3-mm-Loch bohren und in den Latten darunter vorstechen",
+    "t": "37 Latten und 37 Leisten auf 150 mm schneiden (mit Leimproben und Vorführproben 40 einplanen); je Paar den Nagel- oder Schraubpunkt anzeichnen (8 cm vom Anfang der Überlappung, mittig); in 12 Leisten dort ein 3-mm-Loch bohren und in den Latten darunter mit 2 mm vorbohren",
     "tage": 3
    },
    {
-    "t": "13 Leimproben über Kreuz leimen, mit Zwingen spannen und bis zur Stunde ruhen lassen",
+    "t": "13 Leimproben längs leimen (10 cm Überlappung), mit Zwingen spannen und bis zur Stunde ruhen lassen",
     "tage": 1
    },
    {
@@ -472,7 +472,7 @@
     "saetze": 6,
     "liste": [
      {
-      "v": "1. Zwinge fest. Latte und Leiste liegen über Kreuz.",
+      "v": "1. Leiste längs auf die Latte legen. Zwinge an der Tischkante fest.",
       "r": "",
       "bild": ""
      },
@@ -506,10 +506,10 @@
    "zukunft": "Beim Planen eigener Werkstücke, etwa Untersetzer oder Kiste, wählen die Kinder Verbindungen künftig selbst. Später kommen Zweilochverschraubung und bewegliche Gelenke im Modellbau dazu. Auch Reparieren statt Wegwerfen setzt voraus, dass etwas wieder aufgeht.",
    "struktur": "Drei Forderungen beschreiben eine Verbindung: Wie fest hält sie, lässt sie sich wieder öffnen, sieht man etwas. Nagel und Schraube sind sichtbar und lösbar, der Leim ist unsichtbar und bleibt. Aus den Forderungen des Auftrags folgt die Wahl, nicht aus der Lieblingsart.",
    "zugang": "Das Batteriefach gibt eine Forderung, die alle Kinder verstehen. Danach fühlen sie die Unterschiede an eigenen Proben mit den Händen: ziehen, drehen, öffnen.",
-   "reduktion": "Ausgewählt sind drei Verbindungsarten und drei Forderungen. Zahlen zur Haltekraft, Klebstoffarten und Wetterfestigkeit bleiben weg. Dass die Zugprobe nur ein Handvergleich ist, sagt die Lehrkraft offen; er zeigt Wackeln und Halten, keine Messwerte.",
+   "reduktion": "Ausgewählt sind drei Verbindungsarten und drei Forderungen. Zahlen zur Haltekraft, Klebstoffarten und Wetterfestigkeit bleiben weg. Dass die Zieh- und Wackelprobe nur ein Handvergleich ist, sagt die Lehrkraft offen; er zeigt Wackeln und Halten, keine Messwerte.",
    "methodik": "Die Kinder stellen Nagel- und Schraubprobe selbst her, damit die Eigenschaften mit eigener Erfahrung verbunden sind. Die Leimprobe wird am Vortag gefertigt, weil Leim sonst noch nicht fest wäre. Erst allein, dann in der Gruppe entschieden: So hat jedes Kind eine Begründung, bevor die lautesten reden.",
    "diff": "Alle prüfen die drei Proben und entscheiden mindestens zwei Aufträge. Basis nutzt Nagelhalter und Tabelle zum Einkreisen und begründet Auftrag C mündlich. Erweitert vermutet vorher eine Rangfolge, schreibt alle drei Sätze und erfindet einen vierten Auftrag. Entschieden wird an den Tischen: Wer nach dem Nageln schnell und sicher ist, bekommt die Erweiterung.",
-   "schwierig": "Kinder meinen, das Festeste sei immer das Beste: auf das Batteriefach zurückzeigen. Der Nagel wird schief geschlagen: Probe behalten und als Vergleich nutzen, nicht neu beginnen lassen. Ein Kind zieht ruckartig: Probe zurück in die Zwinge, langsam ziehen, Kopf zur Seite."
+   "schwierig": "Kinder meinen, das Festeste sei immer das Beste: auf das Batteriefach zurückzeigen. Der Nagel wird schief geschlagen: Probe behalten und als Vergleich nutzen, nicht neu beginnen lassen. Ein Kind zieht ruckartig: Latte wieder in die Zwinge, langsam ziehen, Kopf zur Seite."
   },
   "ziele": [
    "Die Schülerinnen und Schüler können an den drei Proben mit eigenen Worten Nagel-, Schraub- und Leimverbindung nach Halten, Öffnen und Aussehen vergleichen.",

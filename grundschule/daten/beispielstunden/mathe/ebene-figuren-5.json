@@ -203,7 +203,7 @@
      1,
      2
     ],
-    "lehrer": "Fragt: „Kann ein Streifengelenk dafür sorgen, dass zwei Seiten parallel bleiben, die anderen aber nicht?“\nLässt das am Gelenk probieren und verteilt die Geobretter.\nSagt: „Spannt ein Viereck, bei dem genau ein Paar Seiten parallel ist.“\nFragt: „Woran prüft ihr parallel?“",
+    "lehrer": "Fragt: „Kann ein Streifengelenk dafür sorgen, dass zwei Seiten parallel bleiben, die anderen aber nicht?“\nLässt das am Gelenk probieren und verteilt die Geobretter.\nSagt: „Auch ein Parallelogramm ist ein Trapez, denn ein Trapez braucht mindestens ein paralleles Paar. Heute spannt ihr eines, bei dem genau ein Paar Seiten parallel ist.“\nFragt: „Woran prüft ihr parallel?“",
     "kinder": "Probieren am Gelenk und stellen fest: „Beim Ziehen kippt alles.“\nSpannen ein Trapez am Geobrett.\nPrüfen mit dem Geodreieck oder messen den Abstand an zwei Stellen.\nZeigen dem Nachbarpaar ihre Figur.",
     "medien": [
      {
@@ -309,8 +309,8 @@
      3,
      4
     ],
-    "lehrer": "Legt die Wohnungsschilder wie im Plan auf den Boden und verbindet sie mit Kreppband-Treppen.\nTeilt jeder Gruppe eine Wohnung zu: Quadrat, Rechteck, Raute, Parallelogramm und Drachen aus Streifen, das Trapez am Geobrett.\nLegt selbst ein schiefes Geobrett-Viereck in die unterste Wohnung.\nFragt: „Darf die Raute beim Quadrat wohnen oder darf das Quadrat bei der Raute zu Besuch sein?“\nErklärt die Hausregel: „Wer alles hat, was eine Wohnung verlangt, darf dort zu Besuch sein.“\nVerteilt das Blatt „Haus der Vierecke“.",
-    "kinder": "Bauen ihre Figur, legen sie in die Wohnung und begründen mit dem Steckbrief.\nPrüfen: „Das Quadrat hat vier gleiche Seiten. Also ist es auch eine Raute.“\nMerken: „Eine Raute muss keine rechten Winkel haben, also kein Quadrat.“\nZeichnen Beispiele in ihr Haus und begründen mit dem Nachbarkind.",
+    "lehrer": "Legt die Wohnungsschilder wie im Plan auf den Boden und verbindet sie mit Kreppband-Treppen.\nTeilt jeder Gruppe eine Wohnung zu: Quadrat, Rechteck, Raute, Parallelogramm und Drachen aus Streifen, das Trapez am Geobrett.\nLegt selbst ein schiefes Geobrett-Viereck in die unterste Wohnung.\nErklärt die Hausregel: „Wer alles hat, was eine Wohnung verlangt, darf dort zu Besuch sein.“\nFragt: „Darf die Raute beim Quadrat zu Besuch sein oder das Quadrat bei der Raute?“\nSchickt alle an die Plätze und verteilt das Blatt „Haus der Vierecke“. Das Haus am Boden bleibt liegen.",
+    "kinder": "Bauen ihre Figur, legen sie in die Wohnung und begründen mit dem Steckbrief.\nPrüfen: „Das Quadrat hat vier gleiche Seiten. Also ist es auch eine Raute.“\nMerken: „Nicht jede Raute hat rechte Winkel. Also ist nicht jede Raute ein Quadrat.“\nZeichnen Beispiele in ihr Haus und begründen mit dem Nachbarkind.",
     "medien": [
      {
       "typ": "karten",
@@ -368,7 +368,7 @@
      4
     ],
     "lehrer": "Kippt noch einmal das Gelenkquadrat: „Ist es jetzt noch ein Quadrat? Und was ist es jetzt?“\nSagt: „Schreib auf einen Zettel: Das ist …, weil … Vergleiche mit deinem Daumen vom Anfang.“",
-    "kinder": "Schreiben zum Beispiel: „Eine Raute, weil alle vier Seiten gleich lang sind, aber keine rechten Winkel.“\nZeigen den Daumen neu und sagen, was sich geändert hat.",
+    "kinder": "Schreiben zum Beispiel: „Eine Raute, weil alle vier Seiten gleich lang sind. Ein Quadrat ist sie nicht, weil die rechten Winkel fehlen.“\nZeigen den Daumen neu und sagen, was sich geändert hat.",
     "medien": [
      {
       "typ": "frei",
@@ -378,7 +378,7 @@
     "kommentar": "Am Anfangsbild zeigt sich, ob aus dem schiefen Quadrat eine Raute geworden ist, die nach Eigenschaften benannt wird."
    }
   ],
-  "material": "6 Gruppen: je 2 Lochstreifen mit Lochabstand 12 cm, 2 mit 8 cm, 4 mit 10 cm, 10 Musterklammern, Buntstifte\n1 Gelenkviereck mit 10-cm-Seiten für die Lehrkraft\n12 Geobretter (5 × 5 oder größer) mit Gummiringen, 12 Geodreiecke\nKreppband, je Kind 1 Zettel, Faltwinkel aus Papierresten",
+  "material": "6 Gruppen: je 2 Lochstreifen mit Lochabstand 12 cm, 2 mit 8 cm, 4 mit 10 cm, 10 Musterklammern, Buntstifte\n1 Gelenkviereck mit 10-cm-Seiten für die Lehrkraft\n12 Geobretter (5 × 5 oder größer) mit Gummiringen, 12 Geodreiecke\nKreppband, je Kind 1 Zettel, Faltwinkel aus Papierresten, je Gruppe 1 Lineal\nBlatt 1 und Blatt 2 je Kind",
   "notizen": "Organisation\n– Streifen 2 cm breit aus Tonkarton, Loch je 1 cm vom Ende. Jede Gruppe legt ihre Streifen nach dem Bauen zurück in die Tüte.\nSicherheit\n– Musterklammern werden flach gebogen und nicht in die Finger gestochen. Gummiringe nicht schießen.\nErwartete Ergebnisse\n– Parallelogramm, Rechteck, Drachen, Pfeil, Raute, Quadrat, Trapez.\nPlan B\n– Zu wenige Geobretter: Punktraster auf Karopapier und Lineal.\n– Zeit knapp: Steckbrief nur für Raute, Quadrat, Rechteck und Drachen.",
   "sachanalyse": "Arten von Vierecken\n– Vierecksarten werden über Eigenschaften wie parallele und gleich lange Seiten und rechte Winkel beschrieben [[pkphv 2]]\n– Das allgemeine Viereck hat keine besonderen Eigenschaften und steht im Haus der Vierecke ganz unten [[pkphv 3]]\n– Ein Quadrat ist ein spezielles Rechteck, ein Rechteck ein spezielles Parallelogramm [[pkphv 4]]\n– Ein Quadrat ist auch eine spezielle Raute und ein spezielles Drachenviereck [[pkphv 4]]\n– Ein Rechteck ist in der Regel kein Drachenviereck, weil benachbarte Seiten nicht gleich lang sind [[pkphv 4]]\nVom Sehen zum Begriff\n– Das Quadrat sehen Kinder häufig als das Viereck schlechthin an, obwohl Vierecke vielfältig sind [[pkpeb]]\n– Gleich lange Seiten können benachbart sein oder sich gegenüberliegen, dadurch entstehen verschiedene Vierecke [[pkpeb]]\n– Verändert man beim Quadrat nur die Winkel und lässt die Seitenlängen, entsteht eine Raute [[pkpeb]]\n– Um Merkmale zu unterscheiden, müssen Kinder ebene Figuren selbst herstellen und mit ihnen hantieren [[pkcwef]]\nHandeln und Sprechen\n– Ohne sprachliche Begleitung besteht die Gefahr, dass Aktivitäten zum inhaltsleeren Basteln werden [[pkpeb]]\n– Eigenschaften von Figuren lassen sich in Steckbriefen festhalten [[pkpeb]]",
   "lernvoraussetzungen": "Die Kinder benennen Quadrat, Rechteck, Dreieck und Kreis, kennen rechte Winkel und das Wort parallel und können mit Lineal und Geodreieck prüfen. Parallelogramm, Raute, Drachen und Trapez sind neu oder nur als Namen bekannt.",
@@ -409,7 +409,7 @@
    ],
    "vst": [
     {
-     "t": "Nur das Quadrat ist ein richtiges Viereck.",
+     "t": "Das Quadrat ist das eigentliche Viereck.",
      "b": [
       "pkpeb",
       "1"
@@ -458,6 +458,10 @@
    },
    {
     "t": "Bauauftrag, Wortkarten und Wohnungsschilder drucken",
+    "tage": 1
+   },
+   {
+    "t": "Blätter „Steckbriefe“ und „Haus der Vierecke“ je Kind kopieren",
     "tage": 1
    },
    {
@@ -614,7 +618,7 @@
    "bs": [
     {
      "anw": "Trage ein, was jede Figur haben muss.",
-     "loesung": "Quadrat: alle 4 | 2 | ja. Rechteck: gegenüber | 2 | ja. Raute: alle 4 | 2 | nein. Parallelogramm: gegenüber | 2 | nein. Drachen: nebeneinander | 0 | nein. Trapez: keine | 1 | nein.",
+     "loesung": "",
      "niveau": 0,
      "z": 0,
      "lin": "",
@@ -624,45 +628,45 @@
      "zellen": [
       [
        "Figur",
-       "Diese Seiten sind gleich lang",
-       "Paare paralleler Seiten",
+       "Diese Seiten sind immer gleich lang",
+       "So viele Paare sind mindestens parallel",
        "Muss rechte Winkel haben?"
       ],
       [
        "Quadrat",
-       "",
-       "",
-       ""
+       "[alle vier]",
+       "[2]",
+       "[ja]"
       ],
       [
        "Rechteck",
-       "",
-       "",
-       ""
+       "[die gegenüber]",
+       "[2]",
+       "[ja]"
       ],
       [
        "Raute",
-       "",
-       "",
-       ""
+       "[alle vier]",
+       "[2]",
+       "[nein]"
       ],
       [
        "Parallelogramm",
-       "",
-       "",
-       ""
+       "[die gegenüber]",
+       "[2]",
+       "[nein]"
       ],
       [
        "Drachen",
-       "",
-       "",
-       ""
+       "[zwei Paare nebeneinander]",
+       "[0]",
+       "[nein]"
       ],
       [
        "Trapez",
-       "",
-       "",
-       ""
+       "[keine]",
+       "[1]",
+       "[nein]"
       ]
      ],
      "zl": 7,

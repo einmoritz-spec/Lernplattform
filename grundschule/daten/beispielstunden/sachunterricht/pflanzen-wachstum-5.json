@@ -255,7 +255,7 @@
      "Lineal, Tafel",
      "Fertig, wenn beide Zahlen und eine Beobachtung zur Tüte im Blatt stehen.",
      "Vergleich der drei Tische an der Tafel",
-     "Vortagsreihe, Blatt Aufgabe 2"
+     "Vortagsreihe, Blatt Aufgaben 2 und 3"
     ]
    },
    {
@@ -271,7 +271,7 @@
     "tz": [
      1
     ],
-    "lehrer": "Stellt vier Plätze auf: Wurzel, Stängel, Blatt, Luft, mit Schildern.\nErklärt: „Ein zusammengeknülltes Blatt Papier ist ein Wassertropfen. Er wandert durch die Pflanze.“\nDas Blatt-Kind wirft den Tropfen in die Luft, erst dann darf der nächste nach.",
+    "lehrer": "Hängt die Schilder Wurzel, Stängel, Blatt, Luft als Reihenfolge an die Tafel und bildet vier Ketten mit je sechs Kindern: eine Wurzel, drei Stängel, ein Blatt, ein Kind als Luft. Jede Kette bekommt fünf Papierkugeln.\nErklärt: „Ein zusammengeknülltes Blatt Papier ist ein Wassertropfen. Er wandert durch die Pflanze.“\nDas Blatt-Kind wirft den Tropfen in die Luft, erst dann darf der nächste nach.",
     "kinder": "Reichen die Tropfen von Wurzel zu Stängel zu Blatt und werfen sie in die Luft.\nRufen: „Verdunstet!“ und schieben den nächsten nach.",
     "medien": [
      {
@@ -324,7 +324,7 @@
      "Wörter auf dem Blatt, die Scheiben unter der Lupe",
      "Fertig, wenn alle vier Wörter stehen und die Pfeile durchgehen.",
      "Partnerkontrolle mit dem Finger",
-     "Blatt „Der Weg des Wassers“, Aufgaben 3 und 4"
+     "Blatt „Der Weg des Wassers“, Aufgabe 4"
     ],
     "teile": [
      {
@@ -333,7 +333,7 @@
      },
      {
       "n": "Erweitert",
-      "t": "Zusätzlich Aufgabe 4: erklären, warum eine Pflanze bei Trockenheit die Spaltöffnungen verengt und was ihr dann fehlt."
+      "t": "Zusätzlich Aufgabe 5: erklären, was die Pflanze spart, wenn sie bei Trockenheit die Spaltöffnungen verengt, und was sie dann weniger bekommt."
      }
     ]
    },
@@ -501,7 +501,7 @@
     "saetze": 6,
     "liste": [
      {
-      "v": "Unser Vergleich\n1. In beide Gläser 100 ml Wasser.\n2. Einen Zweig ohne Blätter machen.\n3. Zweige hineinstellen.\n4. Etwas Öl auf das Wasser gießen.\n5. Den Wasserstand unter dem Öl anzeichnen.\n6. Den dritten Zweig ins dritte Glas stellen und die Tüte darüberbinden.",
+      "v": "Unser Vergleich\n1. In alle drei Gläser 100 ml Wasser.\n2. Einen Zweig ohne Blätter machen.\n3. Zweige hineinstellen.\n4. Etwas Öl auf das Wasser gießen.\n5. An beiden Gläsern den Wasserstand unter dem Öl anzeichnen.\n6. Den dritten Zweig ins dritte Glas stellen und die Tüte darüberbinden.",
       "r": ""
      }
     ]
@@ -549,7 +549,7 @@
    "reduktion": "Ausgewählt sind Wurzelhaare, Leitungsbahnen, Verdunstung und Spaltöffnungen. Kohäsion, Wurzeldruck als eigener Versuch und die Zellen des Leitbündels bleiben weg. Die Aussage „Die Verdunstung zieht Wasser nach“ lässt den Wurzeldruck aus, trifft aber den wichtigsten Antrieb. Der Selleriestiel ist botanisch ein Blattstiel, seine Bahnen zeigen dasselbe.",
    "lernaufgabe": "„Findet heraus, wie das Wasser in die Blüte kommt und wo es hinausgeht.“ Die Aufgabe verbindet drei Beobachtungen: Bahnen im Stängel, Wasserverlust am Zweig und Tropfen in der Tüte. Erst zusammen erklären sie den Weg und das Welken.",
    "methodik": "Der Schnitt kommt zuerst, weil er sofort ein Ergebnis bringt. Danach setzen die Kinder den eigenen Vergleich an und lesen den von gestern ab, damit die Antwort nicht erst morgen kommt. Die Bewegungspause nimmt den Nachschub vorweg, den man sonst schlecht zeigen kann.",
-   "diff": "Alle schneiden, bauen auf, lesen ab und beschriften. Basis arbeitet mit Wörtern und Schritten, Erweitert begründet und bearbeitet Aufgabe 4 zu den Spaltöffnungen. Die Lehrkraft gibt die Aufgabe 4 an Paare, die Aufgabe 3 nach zehn Minuten gelöst haben.",
+   "diff": "Alle schneiden, bauen auf, lesen ab und beschriften. Basis arbeitet mit Wörtern und Schritten, Erweitert begründet und bearbeitet Aufgabe 5 zu den Spaltöffnungen. Die Lehrkraft gibt die Aufgabe 5 an Kinder, die Aufgabe 4 nach zehn Minuten gelöst haben.",
    "schwierig": "Kinder sehen die Farbe und sagen „durch die Blätter getrunken“: auf den Stängel und die weiße Nelke zeigen und fragen, wo die Farbe ankam. Der Zweig rutscht oder das Öl läuft aus: Gläser in eine Wanne stellen. Die Tropfen werden für Regen gehalten: die kahle Tüte danebenhalten.",
    "momente": "Beim Schneiden: Sucht das Kind die Farbe an bestimmten Stellen? Beim Ansetzen: Nennt die Gruppe, was gleich sein muss? Beim Welken: Verbindet das Kind Verdunsten und Nachschub in einem Satz?"
   }
@@ -584,7 +584,7 @@
     },
     {
      "typ": "aufgabe",
-     "anw": "Vermute heute, lies an der Reihe von gestern ab.",
+     "anw": "Vermute zuerst. Lies dann an den Gläsern von gestern ab, wie viel Wasser fehlt.",
      "z": 0,
      "lin": "",
      "loesung": "Mit Blättern fehlt mehr Wasser."
@@ -595,7 +595,7 @@
       [
        "Zweig",
        "Ich vermute: mehr oder weniger Wasser weg",
-       "Gestern-Reihe: so viel fehlt"
+       "Gläser von gestern: so viel fehlt"
       ],
       [
        "mit Blättern",
@@ -637,8 +637,8 @@
     },
     {
      "typ": "bild",
-     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAyMDAgMTg4JyB3aWR0aD0nODAwJyBoZWlnaHQ9Jzc1MicgZmlsbD0nbm9uZScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPScxLjUnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcgc3Ryb2tlLWxpbmVqb2luPSdyb3VuZCcgZm9udC1mYW1pbHk9J3NhbnMtc2VyaWYnPjxwYXRoIGQ9J00xMCAxMThoMTgwJyBzdHJva2Utd2lkdGg9JzInLz48cGF0aCBkPSdNMTQgMTI0aDhNNDAgMTMyaDhNMTYwIDEyNmg4TTE4MCAxNDBoOE0yNCAxNTBoOE0xNzAgMTUyaDgnIC8+PHBhdGggZD0nTTk3IDExOHYxOGMwIDgtOCAxNC0yMiAyMk05NyAxMzZjMCAxMCAyIDE4IDQgMzBNOTcgMTMwYzEwIDggMjIgMTIgMzQgMTQnIHN0cm9rZS13aWR0aD0nMycvPjxwYXRoIGQ9J003NiAxNTZsLTUgM003NiAxNTZsNSA0Jy8+PHBhdGggZD0nTTgyIDE1MWwtNSAzTTgyIDE1MWw1IDQnLz48cGF0aCBkPSdNNzIgMTYwbC01IDNNNzIgMTYwbDUgNCcvPjxwYXRoIGQ9J005OSAxNTJsLTUgM005OSAxNTJsNSA0Jy8+PHBhdGggZD0nTTEwMCAxNjBsLTUgM00xMDAgMTYwbDUgNCcvPjxwYXRoIGQ9J00xMDAgMTQ2bC01IDNNMTAwIDE0Nmw1IDQnLz48cGF0aCBkPSdNMTE4IDE0MmwtNSAzTTExOCAxNDJsNSA0Jy8+PHBhdGggZD0nTTEyNSAxNDNsLTUgM00xMjUgMTQzbDUgNCcvPjxwYXRoIGQ9J00xMTEgMTM4bC01IDNNMTExIDEzOGw1IDQnLz48cGF0aCBkPSdNOTIgMTE4VjM0TTEwMiAxMThWMzQnIHN0cm9rZS13aWR0aD0nMicvPjxwYXRoIGQ9J005MiA4MEM3MCA1NiA0NiA2MCAzNiA3NGMyMCAxOCA0MiAxOCA1NiA2eicvPjxwYXRoIGQ9J005MiA4MEw0OCA3NCcvPjxwYXRoIGQ9J00xMDIgNjJjMjItMjQgNDYtMjAgNTYtNi0yMCAxOC00MiAxOC01NiA2eicvPjxwYXRoIGQ9J00xMDIgNjJsNDQtNicvPjxjaXJjbGUgY3g9Jzk3JyBjeT0nMjQnIHI9JzknLz48Y2lyY2xlIGN4PSc5NycgY3k9JzEwJyByPSc3Jy8+PGNpcmNsZSBjeD0nMTEwJyBjeT0nMTgnIHI9JzcnLz48Y2lyY2xlIGN4PSc4NCcgY3k9JzE4JyByPSc3Jy8+PHJlY3QgeD0nMicgeT0nMTY2JyB3aWR0aD0nNTInIGhlaWdodD0nMTgnIGZpbGw9J3doaXRlJy8+PHRleHQgeD0nNicgeT0nMTc5JyBmb250LXNpemU9JzEwJyBmaWxsPSdibGFjaycgc3Ryb2tlPSdub25lJz4xPC90ZXh0PjxwYXRoIGQ9J001NCAxNjZMNzUgMTU4JyBzdHJva2UtZGFzaGFycmF5PSczIDMnLz48cmVjdCB4PScxMzgnIHk9Jzk2JyB3aWR0aD0nNjAnIGhlaWdodD0nMTgnIGZpbGw9J3doaXRlJy8+PHRleHQgeD0nMTQyJyB5PScxMDknIGZvbnQtc2l6ZT0nMTAnIGZpbGw9J2JsYWNrJyBzdHJva2U9J25vbmUnPjI8L3RleHQ+PHBhdGggZD0nTTEzOCAxMDUuMEwxMDIgMTAwJyBzdHJva2UtZGFzaGFycmF5PSczIDMnLz48cmVjdCB4PScwJyB5PScyOCcgd2lkdGg9JzUyJyBoZWlnaHQ9JzE4JyBmaWxsPSd3aGl0ZScvPjx0ZXh0IHg9JzQnIHk9JzQxJyBmb250LXNpemU9JzEwJyBmaWxsPSdibGFjaycgc3Ryb2tlPSdub25lJz4zPC90ZXh0PjxwYXRoIGQ9J00yNi4wIDQ2TDQ1IDY4JyBzdHJva2UtZGFzaGFycmF5PSczIDMnLz48cmVjdCB4PScxNDAnIHk9JzInIHdpZHRoPSc1OCcgaGVpZ2h0PScxOCcgZmlsbD0nd2hpdGUnLz48dGV4dCB4PScxNDQnIHk9JzE1JyBmb250LXNpemU9JzEwJyBmaWxsPSdibGFjaycgc3Ryb2tlPSdub25lJz40PC90ZXh0PjxwYXRoIGQ9J00xNjkuMCAyMEwxNTAgNDAnIHN0cm9rZS1kYXNoYXJyYXk9JzMgMycvPjwvc3ZnPg==",
-     "ratio": 0.94,
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9Jy0xMCAwIDIyMiAxODgnIHdpZHRoPSc4ODgnIGhlaWdodD0nNzUyJyBmaWxsPSdub25lJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzEuNScgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJyBzdHJva2UtbGluZWpvaW49J3JvdW5kJyBmb250LWZhbWlseT0nc2Fucy1zZXJpZic+PHBhdGggZD0nTTEwIDExOGgxODAnIHN0cm9rZS13aWR0aD0nMicvPjxwYXRoIGQ9J00xNCAxMjRoOE00MCAxMzJoOE0xNjAgMTI2aDhNMTgwIDE0MGg4TTI0IDE1MGg4TTE3MCAxNTJoOCcgLz48cGF0aCBkPSdNOTcgMTE4djE4YzAgOC04IDE0LTIyIDIyTTk3IDEzNmMwIDEwIDIgMTggNCAzME05NyAxMzBjMTAgOCAyMiAxMiAzNCAxNCcgc3Ryb2tlLXdpZHRoPSczJy8+PHBhdGggZD0nTTc2IDE1NmwtNSAzTTc2IDE1Nmw1IDQnLz48cGF0aCBkPSdNODIgMTUxbC01IDNNODIgMTUxbDUgNCcvPjxwYXRoIGQ9J003MiAxNjBsLTUgM003MiAxNjBsNSA0Jy8+PHBhdGggZD0nTTk5IDE1MmwtNSAzTTk5IDE1Mmw1IDQnLz48cGF0aCBkPSdNMTAwIDE2MGwtNSAzTTEwMCAxNjBsNSA0Jy8+PHBhdGggZD0nTTEwMCAxNDZsLTUgM00xMDAgMTQ2bDUgNCcvPjxwYXRoIGQ9J00xMTggMTQybC01IDNNMTE4IDE0Mmw1IDQnLz48cGF0aCBkPSdNMTI1IDE0M2wtNSAzTTEyNSAxNDNsNSA0Jy8+PHBhdGggZD0nTTExMSAxMzhsLTUgM00xMTEgMTM4bDUgNCcvPjxwYXRoIGQ9J005MiAxMThWMzRNMTAyIDExOFYzNCcgc3Ryb2tlLXdpZHRoPScyJy8+PHBhdGggZD0nTTkyIDgwQzcwIDU2IDQ2IDYwIDM2IDc0YzIwIDE4IDQyIDE4IDU2IDZ6Jy8+PHBhdGggZD0nTTkyIDgwTDQ4IDc0Jy8+PHBhdGggZD0nTTEwMiA2MmMyMi0yNCA0Ni0yMCA1Ni02LTIwIDE4LTQyIDE4LTU2IDZ6Jy8+PHBhdGggZD0nTTEwMiA2Mmw0NC02Jy8+PGNpcmNsZSBjeD0nOTcnIGN5PScyNCcgcj0nOScvPjxjaXJjbGUgY3g9Jzk3JyBjeT0nMTAnIHI9JzcnLz48Y2lyY2xlIGN4PScxMTAnIGN5PScxOCcgcj0nNycvPjxjaXJjbGUgY3g9Jzg0JyBjeT0nMTgnIHI9JzcnLz48cmVjdCB4PSctOCcgeT0nMTY2JyB3aWR0aD0nNjgnIGhlaWdodD0nMTgnIGZpbGw9J3doaXRlJy8+PHRleHQgeD0nLTQnIHk9JzE3OScgZm9udC1zaXplPScxMCcgZmlsbD0nYmxhY2snIHN0cm9rZT0nbm9uZSc+MTwvdGV4dD48cGF0aCBkPSdNNjAgMTY3TDc1IDE1OCcgc3Ryb2tlLWRhc2hhcnJheT0nMyAzJy8+PHJlY3QgeD0nMTM4JyB5PSc5Nicgd2lkdGg9JzcyJyBoZWlnaHQ9JzE4JyBmaWxsPSd3aGl0ZScvPjx0ZXh0IHg9JzE0MicgeT0nMTA5JyBmb250LXNpemU9JzEwJyBmaWxsPSdibGFjaycgc3Ryb2tlPSdub25lJz4yPC90ZXh0PjxwYXRoIGQ9J00xMzggMTA1LjBMMTAyIDEwMCcgc3Ryb2tlLWRhc2hhcnJheT0nMyAzJy8+PHJlY3QgeD0nLTgnIHk9JzI4JyB3aWR0aD0nNjgnIGhlaWdodD0nMTgnIGZpbGw9J3doaXRlJy8+PHRleHQgeD0nLTQnIHk9JzQxJyBmb250LXNpemU9JzEwJyBmaWxsPSdibGFjaycgc3Ryb2tlPSdub25lJz4zPC90ZXh0PjxwYXRoIGQ9J00yNi4wIDQ2TDQ1IDY4JyBzdHJva2UtZGFzaGFycmF5PSczIDMnLz48cmVjdCB4PScxNDAnIHk9JzInIHdpZHRoPSc3MCcgaGVpZ2h0PScxOCcgZmlsbD0nd2hpdGUnLz48dGV4dCB4PScxNDQnIHk9JzE1JyBmb250LXNpemU9JzEwJyBmaWxsPSdibGFjaycgc3Ryb2tlPSdub25lJz40PC90ZXh0PjxwYXRoIGQ9J00xNjkuMCAyMEwxNTAgNDAnIHN0cm9rZS1kYXNoYXJyYXk9JzMgMycvPjwvc3ZnPg==",
+     "ratio": 1.043,
      "breite": 90,
      "align": "mitte",
      "rahmen": false,
@@ -647,8 +647,8 @@
      "loesung": "",
      "bilder": [
       {
-       "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAyMDAgMTg4JyB3aWR0aD0nODAwJyBoZWlnaHQ9Jzc1MicgZmlsbD0nbm9uZScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPScxLjUnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcgc3Ryb2tlLWxpbmVqb2luPSdyb3VuZCcgZm9udC1mYW1pbHk9J3NhbnMtc2VyaWYnPjxwYXRoIGQ9J00xMCAxMThoMTgwJyBzdHJva2Utd2lkdGg9JzInLz48cGF0aCBkPSdNMTQgMTI0aDhNNDAgMTMyaDhNMTYwIDEyNmg4TTE4MCAxNDBoOE0yNCAxNTBoOE0xNzAgMTUyaDgnIC8+PHBhdGggZD0nTTk3IDExOHYxOGMwIDgtOCAxNC0yMiAyMk05NyAxMzZjMCAxMCAyIDE4IDQgMzBNOTcgMTMwYzEwIDggMjIgMTIgMzQgMTQnIHN0cm9rZS13aWR0aD0nMycvPjxwYXRoIGQ9J003NiAxNTZsLTUgM003NiAxNTZsNSA0Jy8+PHBhdGggZD0nTTgyIDE1MWwtNSAzTTgyIDE1MWw1IDQnLz48cGF0aCBkPSdNNzIgMTYwbC01IDNNNzIgMTYwbDUgNCcvPjxwYXRoIGQ9J005OSAxNTJsLTUgM005OSAxNTJsNSA0Jy8+PHBhdGggZD0nTTEwMCAxNjBsLTUgM00xMDAgMTYwbDUgNCcvPjxwYXRoIGQ9J00xMDAgMTQ2bC01IDNNMTAwIDE0Nmw1IDQnLz48cGF0aCBkPSdNMTE4IDE0MmwtNSAzTTExOCAxNDJsNSA0Jy8+PHBhdGggZD0nTTEyNSAxNDNsLTUgM00xMjUgMTQzbDUgNCcvPjxwYXRoIGQ9J00xMTEgMTM4bC01IDNNMTExIDEzOGw1IDQnLz48cGF0aCBkPSdNOTIgMTE4VjM0TTEwMiAxMThWMzQnIHN0cm9rZS13aWR0aD0nMicvPjxwYXRoIGQ9J005MiA4MEM3MCA1NiA0NiA2MCAzNiA3NGMyMCAxOCA0MiAxOCA1NiA2eicvPjxwYXRoIGQ9J005MiA4MEw0OCA3NCcvPjxwYXRoIGQ9J00xMDIgNjJjMjItMjQgNDYtMjAgNTYtNi0yMCAxOC00MiAxOC01NiA2eicvPjxwYXRoIGQ9J00xMDIgNjJsNDQtNicvPjxjaXJjbGUgY3g9Jzk3JyBjeT0nMjQnIHI9JzknLz48Y2lyY2xlIGN4PSc5NycgY3k9JzEwJyByPSc3Jy8+PGNpcmNsZSBjeD0nMTEwJyBjeT0nMTgnIHI9JzcnLz48Y2lyY2xlIGN4PSc4NCcgY3k9JzE4JyByPSc3Jy8+PHJlY3QgeD0nMicgeT0nMTY2JyB3aWR0aD0nNTInIGhlaWdodD0nMTgnIGZpbGw9J3doaXRlJy8+PHRleHQgeD0nNicgeT0nMTc5JyBmb250LXNpemU9JzEwJyBmaWxsPSdibGFjaycgc3Ryb2tlPSdub25lJz4xPC90ZXh0PjxwYXRoIGQ9J001NCAxNjZMNzUgMTU4JyBzdHJva2UtZGFzaGFycmF5PSczIDMnLz48dGV4dCB4PScxNCcgeT0nMTc5JyBmb250LXNpemU9JzYuNCcgZmlsbD0ncmVkJyBzdHJva2U9J25vbmUnPld1cnplbGhhYXJlPC90ZXh0PjxyZWN0IHg9JzEzOCcgeT0nOTYnIHdpZHRoPSc2MCcgaGVpZ2h0PScxOCcgZmlsbD0nd2hpdGUnLz48dGV4dCB4PScxNDInIHk9JzEwOScgZm9udC1zaXplPScxMCcgZmlsbD0nYmxhY2snIHN0cm9rZT0nbm9uZSc+MjwvdGV4dD48cGF0aCBkPSdNMTM4IDEwNS4wTDEwMiAxMDAnIHN0cm9rZS1kYXNoYXJyYXk9JzMgMycvPjx0ZXh0IHg9JzE1MCcgeT0nMTA5JyBmb250LXNpemU9JzYuNCcgZmlsbD0ncmVkJyBzdHJva2U9J25vbmUnPkxlaXR1bmdzYmFobmVuPC90ZXh0PjxyZWN0IHg9JzAnIHk9JzI4JyB3aWR0aD0nNTInIGhlaWdodD0nMTgnIGZpbGw9J3doaXRlJy8+PHRleHQgeD0nNCcgeT0nNDEnIGZvbnQtc2l6ZT0nMTAnIGZpbGw9J2JsYWNrJyBzdHJva2U9J25vbmUnPjM8L3RleHQ+PHBhdGggZD0nTTI2LjAgNDZMNDUgNjgnIHN0cm9rZS1kYXNoYXJyYXk9JzMgMycvPjx0ZXh0IHg9JzEyJyB5PSc0MScgZm9udC1zaXplPSc2LjQnIGZpbGw9J3JlZCcgc3Ryb2tlPSdub25lJz5TcGFsdMO2ZmZudW5nZW48L3RleHQ+PHJlY3QgeD0nMTQwJyB5PScyJyB3aWR0aD0nNTgnIGhlaWdodD0nMTgnIGZpbGw9J3doaXRlJy8+PHRleHQgeD0nMTQ0JyB5PScxNScgZm9udC1zaXplPScxMCcgZmlsbD0nYmxhY2snIHN0cm9rZT0nbm9uZSc+NDwvdGV4dD48cGF0aCBkPSdNMTY5LjAgMjBMMTUwIDQwJyBzdHJva2UtZGFzaGFycmF5PSczIDMnLz48dGV4dCB4PScxNTInIHk9JzE1JyBmb250LXNpemU9JzYuNCcgZmlsbD0ncmVkJyBzdHJva2U9J25vbmUnPkx1ZnQ8L3RleHQ+PGcgc3Ryb2tlPSdyZWQnIHN0cm9rZS13aWR0aD0nMi41Jz48cGF0aCBkPSdNNzIgMTcwTDkwIDE0Mk05MCAxNDJsLTcgM005MCAxNDJsMSA4TTk3IDExMlY0OE05NyA0OGwtNCA3TTk3IDQ4bDQgN00xMDggNTZMMTQwIDUwTTE0MCA1MGwtOC0zTTE0MCA1MGwtNiA1TTE0OCA1MGwxMi0xOE0xNjAgMzJsLTggM00xNjAgMzJsMCA5Jy8+PC9nPjwvc3ZnPg==",
-       "ratio": 0.94
+       "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9Jy0xMCAwIDIyMiAxODgnIHdpZHRoPSc4ODgnIGhlaWdodD0nNzUyJyBmaWxsPSdub25lJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzEuNScgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJyBzdHJva2UtbGluZWpvaW49J3JvdW5kJyBmb250LWZhbWlseT0nc2Fucy1zZXJpZic+PHBhdGggZD0nTTEwIDExOGgxODAnIHN0cm9rZS13aWR0aD0nMicvPjxwYXRoIGQ9J00xNCAxMjRoOE00MCAxMzJoOE0xNjAgMTI2aDhNMTgwIDE0MGg4TTI0IDE1MGg4TTE3MCAxNTJoOCcgLz48cGF0aCBkPSdNOTcgMTE4djE4YzAgOC04IDE0LTIyIDIyTTk3IDEzNmMwIDEwIDIgMTggNCAzME05NyAxMzBjMTAgOCAyMiAxMiAzNCAxNCcgc3Ryb2tlLXdpZHRoPSczJy8+PHBhdGggZD0nTTc2IDE1NmwtNSAzTTc2IDE1Nmw1IDQnLz48cGF0aCBkPSdNODIgMTUxbC01IDNNODIgMTUxbDUgNCcvPjxwYXRoIGQ9J003MiAxNjBsLTUgM003MiAxNjBsNSA0Jy8+PHBhdGggZD0nTTk5IDE1MmwtNSAzTTk5IDE1Mmw1IDQnLz48cGF0aCBkPSdNMTAwIDE2MGwtNSAzTTEwMCAxNjBsNSA0Jy8+PHBhdGggZD0nTTEwMCAxNDZsLTUgM00xMDAgMTQ2bDUgNCcvPjxwYXRoIGQ9J00xMTggMTQybC01IDNNMTE4IDE0Mmw1IDQnLz48cGF0aCBkPSdNMTI1IDE0M2wtNSAzTTEyNSAxNDNsNSA0Jy8+PHBhdGggZD0nTTExMSAxMzhsLTUgM00xMTEgMTM4bDUgNCcvPjxwYXRoIGQ9J005MiAxMThWMzRNMTAyIDExOFYzNCcgc3Ryb2tlLXdpZHRoPScyJy8+PHBhdGggZD0nTTkyIDgwQzcwIDU2IDQ2IDYwIDM2IDc0YzIwIDE4IDQyIDE4IDU2IDZ6Jy8+PHBhdGggZD0nTTkyIDgwTDQ4IDc0Jy8+PHBhdGggZD0nTTEwMiA2MmMyMi0yNCA0Ni0yMCA1Ni02LTIwIDE4LTQyIDE4LTU2IDZ6Jy8+PHBhdGggZD0nTTEwMiA2Mmw0NC02Jy8+PGNpcmNsZSBjeD0nOTcnIGN5PScyNCcgcj0nOScvPjxjaXJjbGUgY3g9Jzk3JyBjeT0nMTAnIHI9JzcnLz48Y2lyY2xlIGN4PScxMTAnIGN5PScxOCcgcj0nNycvPjxjaXJjbGUgY3g9Jzg0JyBjeT0nMTgnIHI9JzcnLz48cmVjdCB4PSctOCcgeT0nMTY2JyB3aWR0aD0nNjgnIGhlaWdodD0nMTgnIGZpbGw9J3doaXRlJy8+PHRleHQgeD0nLTQnIHk9JzE3OScgZm9udC1zaXplPScxMCcgZmlsbD0nYmxhY2snIHN0cm9rZT0nbm9uZSc+MTwvdGV4dD48cGF0aCBkPSdNNjAgMTY3TDc1IDE1OCcgc3Ryb2tlLWRhc2hhcnJheT0nMyAzJy8+PHRleHQgeD0nNicgeT0nMTc5JyBmb250LXNpemU9JzYuNCcgZmlsbD0ncmVkJyBzdHJva2U9J25vbmUnPld1cnplbGhhYXJlPC90ZXh0PjxyZWN0IHg9JzEzOCcgeT0nOTYnIHdpZHRoPSc3MicgaGVpZ2h0PScxOCcgZmlsbD0nd2hpdGUnLz48dGV4dCB4PScxNDInIHk9JzEwOScgZm9udC1zaXplPScxMCcgZmlsbD0nYmxhY2snIHN0cm9rZT0nbm9uZSc+MjwvdGV4dD48cGF0aCBkPSdNMTM4IDEwNS4wTDEwMiAxMDAnIHN0cm9rZS1kYXNoYXJyYXk9JzMgMycvPjx0ZXh0IHg9JzE1MCcgeT0nMTA5JyBmb250LXNpemU9JzYuNCcgZmlsbD0ncmVkJyBzdHJva2U9J25vbmUnPkxlaXR1bmdzYmFobmVuPC90ZXh0PjxyZWN0IHg9Jy04JyB5PScyOCcgd2lkdGg9JzY4JyBoZWlnaHQ9JzE4JyBmaWxsPSd3aGl0ZScvPjx0ZXh0IHg9Jy00JyB5PSc0MScgZm9udC1zaXplPScxMCcgZmlsbD0nYmxhY2snIHN0cm9rZT0nbm9uZSc+MzwvdGV4dD48cGF0aCBkPSdNMjYuMCA0Nkw0NSA2OCcgc3Ryb2tlLWRhc2hhcnJheT0nMyAzJy8+PHRleHQgeD0nNicgeT0nNDEnIGZvbnQtc2l6ZT0nNi40JyBmaWxsPSdyZWQnIHN0cm9rZT0nbm9uZSc+U3BhbHTDtmZmbnVuZ2VuPC90ZXh0PjxyZWN0IHg9JzE0MCcgeT0nMicgd2lkdGg9JzcwJyBoZWlnaHQ9JzE4JyBmaWxsPSd3aGl0ZScvPjx0ZXh0IHg9JzE0NCcgeT0nMTUnIGZvbnQtc2l6ZT0nMTAnIGZpbGw9J2JsYWNrJyBzdHJva2U9J25vbmUnPjQ8L3RleHQ+PHBhdGggZD0nTTE2OS4wIDIwTDE1MCA0MCcgc3Ryb2tlLWRhc2hhcnJheT0nMyAzJy8+PHRleHQgeD0nMTUyJyB5PScxNScgZm9udC1zaXplPSc2LjQnIGZpbGw9J3JlZCcgc3Ryb2tlPSdub25lJz5MdWZ0PC90ZXh0PjxnIHN0cm9rZT0ncmVkJyBzdHJva2Utd2lkdGg9JzIuNSc+PHBhdGggZD0nTTcyIDE3MEw5MCAxNDJNOTAgMTQybC03IDNNOTAgMTQybDEgOE05NyAxMTJWNDhNOTcgNDhsLTQgN005NyA0OGw0IDdNMTA4IDU2TDE0MCA1ME0xNDAgNTBsLTgtM00xNDAgNTBsLTYgNU0xNDggNTBsMTItMThNMTYwIDMybC04IDNNMTYwIDMybDAgOScvPjwvZz48L3N2Zz4=",
+       "ratio": 1.043
       }
      ]
     },

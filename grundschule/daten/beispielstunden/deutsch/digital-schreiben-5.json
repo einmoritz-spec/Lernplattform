@@ -55,9 +55,9 @@
    {
     "teile": {
      "subj": "Die Schülerinnen und Schüler",
-     "bed": "an einem eigenen kurzen Text",
-     "mass": "am Gerät mit Tastatur und Löschtaste",
-     "inhalt": "den eigenen Text",
+     "bed": "am Gerät",
+     "mass": "mit Tastatur und Löschtaste",
+     "inhalt": "den eigenen kurzen Text",
      "op": "überarbeiten"
     },
     "th": [
@@ -108,7 +108,7 @@
     "kb": "Schreiben",
     "diff": {
      "an": true,
-     "basis": "mit drei Satzanfängen",
+     "basis": "mit vier Satzanfängen",
      "erw": "mit eigenen Worten und dem Hinweis, dass Ja widerrufbar ist"
     }
    },
@@ -116,9 +116,10 @@
     "teile": {
      "subj": "Die Schülerinnen und Schüler",
      "bed": "in der Redaktionssitzung",
-     "mass": "mit Verweis auf die Regel",
-     "inhalt": "die Auswahl der Texte",
-     "op": "begründen"
+     "mass": "mit Verweis auf eine Regel",
+     "inhalt": "",
+     "op": "begründen",
+     "nach": "warum die Texte noch nicht auf die Seite dürfen"
     },
     "th": [
      "sozial",
@@ -128,7 +129,7 @@
     "kb": "Sprechen",
     "diff": {
      "an": true,
-     "basis": "durch Legen des eigenen Textes auf „wartet“ oder „bleibt privat“",
+     "basis": "mit dem Satzanfang „Der Text wartet, weil …“",
      "erw": "mit drei Redaktionsregeln und je einem Grund"
     }
    }
@@ -158,7 +159,7 @@
      }
     ],
     "kommentar": "Ein erfundener Fall macht die Verletzung sichtbar, ohne ein Kind der Klasse hineinzuziehen.",
-    "kommentarAp": "Die Kinder dürfen zuerst empören, dann suchen sie Regeln. Das hält die Aufmerksamkeit."
+    "kommentarAp": "Die Kinder dürfen sich zuerst empören, dann suchen sie Regeln. Das hält die Aufmerksamkeit."
    },
    {
     "phase": "Verstehensphase 1: Geht, fragen oder nicht?",
@@ -212,7 +213,7 @@
     "teile": [
      {
       "n": "Basis",
-      "t": "Entscheidet fünf Fälle mit den Ampelkarten und dem Satzanfang „Das geht nicht, weil …“."
+      "t": "Entscheidet die Fälle 1, 2, 3, 6 und 7 mit den Ampelkarten und dem Satzanfang „Das geht nicht, weil …“."
      },
      {
       "n": "Erweitert",
@@ -296,7 +297,7 @@
     "tz": [
      3
     ],
-    "lehrer": "Hängt vier Möglichkeiten auf: Vorname, voller Name, Fantasiename, ohne Namen.\nSagt: „Du darfst auch entscheiden: Mein Text kommt gar nicht ins Netz. Du musst nichts erklären.“\nFragt in die Runde: „Was kann man mit dem vollen Namen machen, was mit dem Fantasienamen nicht?“",
+    "lehrer": "Hängt fünf Möglichkeiten auf: Vorname, voller Name, Fantasiename, ohne Namen, gar nicht.\nSagt: „Du darfst auch entscheiden: Mein Text kommt gar nicht ins Netz. Du musst nichts erklären.“\nFragt in die Runde: „Was kann man mit dem vollen Namen machen, was mit dem Fantasienamen nicht?“",
     "kinder": "Denken nach, nennen Vor- und Nachteile: „Fremde finden mich beim vollen Namen.“ „Beim Fantasienamen weiß niemand, dass es meiner ist.“\nKreuzen auf dem Zettel an.",
     "medien": [
      {
@@ -356,7 +357,7 @@
     "teile": [
      {
       "n": "Basis",
-      "t": "Vervollständigt drei Satzanfänge und prüft mit dem Partnerkind."
+      "t": "Vervollständigt vier Satzanfänge und prüft mit dem Partnerkind."
      },
      {
       "n": "Erweitert",
@@ -378,8 +379,8 @@
     "tz": [
      5
     ],
-    "lehrer": "Legt ein großes Blatt „Unsere Klassenseite“ aus mit Feldern „Titel“ und „wartet auf Ja“.\nFragt: „Wer hat heute schon ein Ja der Eltern?“ Antwort: niemand.\nSagt: „Dann wartet jeder Text. Wir planen nur die Seite.“\nLässt die Kinder, die möchten, ihre Überschrift auf ein Kärtchen schreiben und anheften.\nFragt: „Was kommt in die Seite, was nie ohne Erlaubnis?“",
-    "kinder": "Heften Überschriften an das Feld „wartet auf Ja“.\nNennen Regeln: „Erst fragen. Kein Gedicht aus Büchern. Kein Foto ohne Erlaubnis.“\nWer nicht veröffentlichen will, behält sein Kärtchen.",
+    "lehrer": "Legt ein großes Blatt „Unsere Klassenseite“ aus mit Feldern „Titel“ und „wartet auf Ja“.\nFragt: „Wer hat heute schon ein Ja der Eltern?“ Antwort: niemand.\nSagt: „Dann wartet jeder Text. Wir planen nur die Seite.“ Fragt: „Warum wartet er?“\nLässt die Kinder, die möchten, ihre Überschrift auf ein Kärtchen schreiben und anheften.\nFragt: „Was kommt in die Seite, was nie ohne Erlaubnis?“",
+    "kinder": "Begründen: „Der Text wartet, weil die Eltern noch nicht Ja gesagt haben.“\nHeften Überschriften an das Feld „wartet auf Ja“.\nNennen Regeln: „Erst fragen. Kein Gedicht aus Büchern. Kein Foto ohne Erlaubnis.“\nWer nicht veröffentlichen will, behält sein Kärtchen.",
     "medien": [
      {
       "typ": "karten",
@@ -424,7 +425,7 @@
   ],
   "material": "12 Geräte mit Textprogramm (je Paar eins), Schreibhefte mit eigenem Text von 4 bis 6 Sätzen, 6 Sätze Fallkarten und Sortierfelder, 24 Freigabezettel, ein großes Blatt „Unsere Klassenseite“, Umschlag, kleine Zettel, offizielles Einwilligungsblatt der Schule",
   "notizen": "Plan B\n– Keine Geräte: Die Kinder schreiben die Reinschrift auf Papier.\n– Zeit knapp: Bewegungspause kürzen, Redaktionsregeln nur mündlich.\nErwartete Ergebnisse\n– Siehe Karte „Lösungen zu den Fällen“.\n– Freigabezettel: Titel, Ort, Name, Bitte an die Eltern, Hinweis auf Widerruf und Schweigen.\nOrganisation und Recht\n– Vor jeder Veröffentlichung die Einwilligung nach dem Formular der Schule einholen; der Zettel der Kinder ist nur ein Entwurf. Ohne schriftliches Ja erscheint nichts.\n– Zettel vertraulich sammeln, niemanden vor der Klasse nennen.\nSicherheit\n– Keine vollen Namen, Adressen oder erkennbaren Fotos ohne Erlaubnis in Dateien auf gemeinsamen Geräten.",
-  "sachanalyse": "Veröffentlichen mit Regeln\n– Die Kinder veröffentlichen eigene Texte, etwa auf Klassenblog, Schulwebsite oder per E-Mail, unter Beachtung von Datenschutz und Urheberrecht [[lpdth26 22]]\n– Sie sollen Chancen und Risiken digitalen Schreibens reflektieren [[lpdth26 22]]\nUrheberrecht\n– Geschützt sind persönliche geistige Schöpfungen, dazu kann auch ein Kindertext gehören [[urhg2]]\n– Wer ein Werk geschaffen hat, kann bestimmen, ob und mit welcher Bezeichnung es versehen wird [[urhg13]]\n– Vor einer Veröffentlichung braucht die Schule bei Kindern unter 12 Jahren die Einwilligung der Sorgeberechtigten [[rlpwerke]]\n– Fotos mit erkennbaren Personen dürfen nur mit Einwilligung veröffentlicht werden [[rlpwerke]]\nDatenschutz\n– Namen von Schülerinnen und Schülern gehören nach Auskunft des Schulministeriums Nordrhein-Westfalen nur mit Einwilligung auf die Schulhomepage [[nrwds]]\n– Die Einwilligung lässt sich für die Zukunft widerrufen, Schweigen gilt nicht als Zustimmung [[nrwds]]\nSchreiben am Gerät\n– Rechtschreibhilfen und Wörterbuch gehören zu den Hilfen, die Kinder nutzen lernen [[kmkdp22 14]]",
+  "sachanalyse": "Veröffentlichen mit Regeln\n– Die Kinder veröffentlichen eigene Texte, etwa auf Klassenblog, Schulwebsite oder per E-Mail, unter Beachtung von Datenschutz und Urheberrecht [[lpdth26 22]]\n– Sie sollen Chancen und Risiken digitalen Schreibens reflektieren [[lpdth26 22]]\nUrheberrecht\n– Geschützt sind persönliche geistige Schöpfungen, dazu kann auch ein Kindertext gehören [[urhg2]]\n– Wer ein Werk geschaffen hat, kann bestimmen, ob und mit welcher Bezeichnung es versehen wird [[urhg13]]\n– Vor einer Veröffentlichung braucht die Schule bei Kindern unter 12 Jahren grundsätzlich die Einwilligung der Sorgeberechtigten [[rlpwerke]]\n– Fotos mit erkennbaren Personen dürfen bis auf wenige Ausnahmen nur mit Einwilligung veröffentlicht werden [[rlpwerke]]\nDatenschutz\n– Namen von Schülerinnen und Schülern gehören nach Auskunft des Schulministeriums Nordrhein-Westfalen nur mit Einwilligung auf die Schulhomepage [[nrwds]]\n– Die Einwilligung lässt sich für die Zukunft widerrufen, Schweigen gilt nicht als Zustimmung [[nrwds]]\nSchreiben am Gerät\n– Rechtschreibhilfen und Wörterbuch gehören zu den Hilfen, die Kinder nutzen lernen [[kmkdp22 14]]",
   "lernvoraussetzungen": "Die Kinder können kurze Texte mit der Tastatur schreiben, speichern und löschen. Sie haben selbst geschrieben und in Gruppen diskutiert. Jedes Kind bringt einen eigenen kurzen Text mit.",
   "lv": {
    "vw": [
@@ -610,7 +611,7 @@
     "id": "k5",
     "name": "Lösungen zu den Fällen",
     "art": "text",
-    "text": "1 geht (Verfasserin und Eltern haben Ja gesagt, Schulregeln beachten)\n2 erst fragen (Einwilligung der Eltern und dein Ja)\n3 erst fragen (alle Abgebildeten und ihre Eltern)\n4 geht, wenn die Lehrkraft zustimmt (keine Personen)\n5 geht nicht ohne Erlaubnis (fremde Figur)\n6 geht nicht ohne Erlaubnis (fremder Text)\n7 geht nicht (der Text gehört ihr)\n8 erst fragen (sonst den Namen ändern)\nFachlich vereinfacht: Im Zweifel nachfragen."
+    "text": "1 geht (Verfasserin und Eltern haben Ja gesagt, Schulregeln beachten)\n2 erst fragen (Einwilligung der Eltern und dein Ja)\n3 erst fragen (alle Abgebildeten und ihre Eltern)\n4 erst fragen (es ist dein Foto: dein Ja und das deiner Eltern, Personen sind keine darauf)\n5 geht nicht ohne Erlaubnis (fremde Figur)\n6 geht nicht ohne Erlaubnis (fremder Text)\n7 geht nicht (der Text gehört ihr)\n8 erst fragen (sonst den Namen ändern)\nFachlich vereinfacht: Im Zweifel nachfragen."
    },
    {
     "id": "k6",
@@ -661,6 +662,10 @@
      {
       "v": "Wenn ihr nichts ankreuzt, …",
       "r": ""
+     },
+     {
+      "v": "Ihr könnt später …",
+      "r": ""
      }
     ]
    },
@@ -668,7 +673,7 @@
     "id": "k8",
     "name": "Seitenkopf und Wartefeld",
     "art": "text",
-    "text": "UNSERE KLASSENSEITE (Entwurf)\n\nTitel der Texte:\n\nwartet auf Ja          |          bleibt privat\n\nErst das Ja, dann die Seite."
+    "text": "UNSERE KLASSENSEITE (Entwurf)\n\nTitel der Texte:\n\nwartet auf Ja\n\nErst das Ja, dann die Seite."
    }
   ],
   "reserve": {
@@ -698,7 +703,7 @@
   },
   "dida": {
    "exemplar": "Die Klassenseite steht für jedes Veröffentlichen, das Kinder später erleben: Schulzeitung, Blog, Chatgruppe. Wer fragt, wer etwas gemacht hat und wer Ja sagen muss, kann Texte, Fotos und Bilder prüfen.",
-   "gegenwart": "Viertklässler schicken Fotos und Sprachnachrichten in Gruppen und finden Bilder im Netz, die sie weiterleiten. Selten fragen sie, wem das gehört. Die Klassenseite gibt ihnen einen Ort, an dem die Frage Folgen hat.",
+   "gegenwart": "Ein Foto oder eine Sprachnachricht ist mit einem Fingertipp weitergeschickt, und die Frage, wem es gehört, stellt sich dabei leicht gar nicht. Die Klassenseite gibt den Kindern einen Ort, an dem diese Frage Folgen hat.",
    "zukunft": "In der weiterführenden Schule entstehen Präsentationen und Beiträge, in denen Quellen genannt und Rechte beachtet werden. Die Frage nach Verfasser und Erlaubnis ist dafür die Grundlage.",
    "struktur": "Zu einer Veröffentlichung gehören ein Werk, eine Person, die es gemacht hat, ein Ort, an dem es erscheint, und eine Erlaubnis. Name und Erlaubnis hängen zusammen: Wer entscheidet, darf auch Bedingungen stellen.",
    "zugang": "Die Geschichte unter fremdem Namen empört und macht die Frage lebendig. Die Fallkarten bringen Grenzfälle, die nach Person und Ort fragen. Der eigene Text macht aus der Regel eine eigene Entscheidung.",
@@ -709,10 +714,10 @@
   },
   "ziele": [
    "Die Schülerinnen und Schüler können mit den Feldern „geht“, „erst fragen“ und „geht nicht“ mit einem Grund die Fälle zum Veröffentlichen einordnen.",
-   "Die Schülerinnen und Schüler können an einem eigenen kurzen Text am Gerät mit Tastatur und Löschtaste den eigenen Text überarbeiten.",
+   "Die Schülerinnen und Schüler können am Gerät mit Tastatur und Löschtaste den eigenen kurzen Text überarbeiten.",
    "Die Schülerinnen und Schüler können für den eigenen Text selbst und ohne Begründungspflicht den Namen unter dem Text festlegen.",
    "Die Schülerinnen und Schüler können auf dem Freigabezettel mit was, wo, welchem Namen, Widerruf und dem Hinweis auf Schweigen eine Bitte um Erlaubnis formulieren.",
-   "Die Schülerinnen und Schüler können in der Redaktionssitzung mit Verweis auf die Regel die Auswahl der Texte begründen."
+   "Die Schülerinnen und Schüler können in der Redaktionssitzung mit Verweis auf eine Regel begründen, warum die Texte noch nicht auf die Seite dürfen."
   ]
  },
  "blaetter": [
@@ -743,7 +748,7 @@
     },
     {
      "typ": "aufgabe",
-     "anw": "Unter welchem Namen? Kreuze an: ☐ Vorname ☐ voller Name ☐ Fantasiename ☐ ohne Namen ☐ gar nicht veröffentlichen",
+     "anw": "Unter welchem Namen? Kreuze an.\n☐ Vorname   ☐ voller Name   ☐ Fantasiename\n☐ ohne Namen   ☐ gar nicht veröffentlichen",
      "z": 0,
      "lin": "",
      "loesung": "Jede Wahl ist richtig. Sie muss nicht begründet werden.",

@@ -192,7 +192,7 @@
      },
      {
       "n": "Erweitert",
-      "t": "Rechnet im Kopf, sagt die drei Zahlen und prüft danach mit den Würfeln. Kind A darf eine Außenzahl absichtlich falsch nennen, Kind B findet sie."
+      "t": "Rechnet im Kopf, sagt die drei Zahlen und prüft danach mit den Würfeln. Das rechnende Kind darf eine Außenzahl absichtlich falsch nennen, das Partnerkind findet sie."
      }
     ]
    },
@@ -448,7 +448,7 @@
     "art": "karten",
     "gr": "streifen",
     "stufe": "",
-    "saetze": 1,
+    "saetze": 8,
     "liste": [
      {
       "v": "Wenn ich oben 1 dazulege, ändern sich …"
@@ -490,13 +490,13 @@
   "dida": {
    "exemplar": "Das Rechendreieck steht für Aufgabenformate, in denen eine Zahl an mehreren Stellen zugleich wirkt. An ihm lernen die Kinder, eine Veränderung nicht nur an einer Stelle zu verfolgen. Dasselbe Nachfragen „Wo steckt diese Zahl noch drin?“ trägt später bei Tabellen und Gleichungen.",
    "gegenwart": "Die Kinder kennen aus dem Alltag, dass etwas zu zwei Dingen gehören kann, etwa eine Ecke zu zwei Seiten eines Tisches. Zahlenmauern und Päckchen haben ihnen vielleicht schon gezeigt, dass Aufgaben zusammenhängen. Hier wird das am Würfel zum Anfassen.",
-   "zukunft": "Auf der doppelten Wirkung jedes Feldes bauen das Rückwärtsrechnen von den Außenzahlen und das Begründen mit geraden Zahlen auf. Die Säckchenidee bahnt an, später mit unbekannten Zahlen zu argumentieren.",
+   "zukunft": "Auf der doppelten Wirkung jedes Feldes bauen das Rückwärtsrechnen von den Außenzahlen und das Begründen mit geraden Zahlen auf. Die Farbtürme bahnen an, später auch ohne bestimmte Zahlen zu argumentieren.",
    "struktur": "Drei Innenfelder und drei Seiten hängen so zusammen, dass jede Seite zwei Felder zusammenfasst und jedes Feld an zwei Seiten liegt. Daraus folgt: Ein Würfel mehr innen erhöht zwei Außenzahlen um 1, und außen liegen zusammen doppelt so viele wie innen.",
    "zugang": "Ein begehbares Dreieck mit drei Farben macht die Nachbarschaft der Felder sichtbar. Fragwürdig wird die Sache durch die Vermutung vor jedem Dazulegen: Welche Zahl ändert sich, welche nicht?",
    "reduktion": "Innenzahlen bleiben bis 6, damit die Würfel übersichtlich liegen und niemand am Rechnen hängt. Das Rückwärtsrechnen steht nur in der Reserve. Gerade und ungerade Summen werden nicht behandelt. Die Farben sind eine Hilfe zum Zählen und ändern an der Mathematik nichts.",
    "methodik": "Erst wenden alle die Regel an, dann ändert sich genau eine Zahl. Zu zweit kann ein Kind legen und das andere auf die Seiten schauen. Ein fertiges Arbeitsblatt mit Lücken allein würde die doppelte Wirkung nicht zeigen, deshalb liegt jedes Dreieck zuerst mit Würfeln da.",
    "diff": "Alle verändern dieselben drei Felder. Basis legt jedes Dreieck auf der Karte, zählt außen nach und sagt den Satz mit Streifen. Erweitert sagt die neuen Zahlen vorher voraus und erhöht alle drei Felder. Entschieden wird in der zweiten Phase danach, ob ein Kind die Außenzahl ohne Zusammenschieben findet.",
-   "schwierig": "Manche Kinder addieren alle drei Felder: Sie fahren die Seite mit dem Finger ab und nennen nur die berührten Felder. Manche lassen nach dem Versuch den zusätzlichen Würfel liegen: Vor jeder neuen Veränderung wird der Anfang wieder gelegt und gemeinsam geprüft. Andere raten beim Vermuten: Sie zeigen dann die Felder neben dem Würfel und prüfen die Seite."
+   "schwierig": "Manche Kinder addieren alle drei Felder: Dann fahren sie eine Seite mit dem Finger ab und nennen nur die berührten Felder. Manche lassen nach dem Versuch den zusätzlichen Würfel liegen: Vor jeder neuen Veränderung wird der Anfang wieder gelegt und gemeinsam geprüft. Andere raten beim Vermuten: Sie zeigen dann die Felder neben dem Würfel und prüfen die Seite."
   },
   "ziele": [
    "Der Schüler kann am gelegten Rechendreieck richtig die drei Außenzahlen bestimmen.",

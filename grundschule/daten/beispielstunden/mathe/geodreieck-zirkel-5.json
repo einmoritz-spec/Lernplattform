@@ -28,7 +28,7 @@
     "teile": {
      "subj": "Der Schüler",
      "bed": "mit den Abstandslinien des Geodreiecks",
-     "mass": "an jeder Stelle richtig",
+     "mass": "in jeder Lage richtig",
      "inhalt": "Linienpaare auf Parallelität",
      "op": "prüfen"
     },
@@ -42,15 +42,15 @@
     ],
     "diff": {
      "an": true,
-     "basis": "bei waagerechten und senkrechten Lagen",
-     "erw": "auch bei steilen und flachen schrägen Lagen mit Abstandsmessung"
+     "basis": "an den Paaren A bis C und an den eigenen Straßen",
+     "erw": "auch an den schrägen Straßenpaaren der eigenen Kreuzung"
     }
    },
    {
     "teile": {
      "subj": "Der Schüler",
-     "bed": "mit dem Geodreieck auf unliniertem Papier",
-     "mass": "auf etwa einen Millimeter genau",
+     "bed": "mit dem Geodreieck auf Papier ohne passende Hilfslinien",
+     "mass": "auf 2 Millimeter genau",
      "inhalt": "Parallelen in vorgegebenem Abstand",
      "op": "zeichnen"
     },
@@ -94,9 +94,10 @@
     "teile": {
      "subj": "Der Schüler",
      "bed": "am eigenen Stadtplan",
-     "mass": "mit einem Satz mit „weil“",
-     "inhalt": "dass zwei Senkrechte auf derselben Geraden zueinander parallel sind",
-     "op": "begründen"
+     "mass": "in einem Satz mit „weil“",
+     "inhalt": "",
+     "op": "begründen",
+     "nach": "dass zwei Senkrechte auf derselben Geraden zueinander parallel sind"
     },
     "th": [
      "sach"
@@ -249,7 +250,7 @@
     "lehrer": "„Streckt beide Arme nach vorn: parallel. Kippt beide zur Seite, immer noch parallel.“ Ruft dann „Treffen sich!“ oder „Parallel!“.",
     "kinder": "Halten die Arme parallel nach oben, schräg, seitlich oder lassen die Hände aufeinander zulaufen.",
     "medien": [],
-    "kommentar": "Der Körper spürt, dass nur der gleiche Abstand zählt, nicht die Richtung."
+    "kommentar": "Nach 25 Minuten stillem Zeichnen brauchen Schultern und Hände eine Pause. Die Arme zeigen dabei noch einmal, dass parallel in jeder Richtung möglich ist."
    },
    {
     "phase": "Planprüfung: Stimmt die Stadt?",
@@ -266,7 +267,7 @@
      3
     ],
     "lehrer": "Verteilt das Blatt „Prüfprotokoll“. „Ihr seid jetzt die Prüfstelle. Messt jede Straße an zwei Stellen.“\nZeigt ein Beispiel: an einer Stelle 2 cm, an der anderen 2,4 cm ergibt „nachbessern“. Lässt höchstens 2 mm Abweichung gelten.\nFragt an einem Tisch: „Was ist beim Zeichnen wahrscheinlich passiert?“",
-    "kinder": "Tauschen die Pläne, legen die Abstandslinien an und messen an zwei Stellen.\nTragen die Werte ein (bei den Querstraßen: rechter Winkel oben und unten) und kreuzen „in Ordnung“ an oder schreiben „nachbessern“.\nGeben den Plan zurück und erklären eine Stelle.",
+    "kinder": "Tauschen die Pläne, legen die Abstandslinien an und messen an zwei Stellen.\nTragen die Werte ein (bei den Querstraßen: rechter Winkel an der Nordstraße und an der Südstraße) und kreuzen „in Ordnung“ an oder schreiben „nachbessern“.\nGeben den Plan zurück und erklären eine Stelle.",
     "medien": [
      {
       "typ": "blatt",
@@ -304,7 +305,7 @@
     "tz": [
      4
     ],
-    "lehrer": "„Beide Querstraßen stehen senkrecht zur Hauptstraße. Wie liegen sie zueinander? Vermutet, dann messt.“\nLässt Paare antworten und hält an der Tafel fest: „Zwei Senkrechte zur selben Geraden sind parallel.“\nLegt zwei Geodreiecke nacheinander an die Tafelgerade: „Beide drehen sich gleich weit, deshalb laufen sie in dieselbe Richtung.“",
+    "lehrer": "„Beide Querstraßen stehen senkrecht zur Hauptstraße. Wie liegen sie zueinander? Vermutet, dann messt.“\nLässt Paare antworten und hält an der Tafel fest: „Zwei Senkrechte zur selben Geraden sind parallel.“\nLegt das Tafelgeodreieck nacheinander an zwei Stellen der Tafelgeraden und zieht zwei Senkrechte: „Beide stehen im gleichen Winkel auf der Geraden. Keine neigt sich zur anderen.“",
     "kinder": "Messen den Abstand oben und unten: „Beide Male 8 cm.“\nBegründen: „Sie sind parallel, weil beide senkrecht zur Hauptstraße stehen.“\nSchreiben den Satz ins Protokoll.",
     "medien": [
      {
@@ -334,15 +335,15 @@
     "soz": [
      "pa"
     ],
-    "ort": "im Schulhaus",
+    "ort": "am Platz",
     "methoden": [
      "Erkunden"
     ],
     "tz": [
      1
     ],
-    "lehrer": "„Findet im Raum Parallelen, die weder waagerecht noch senkrecht sind.“ Nennt als Beispiel das Treppengeländer oder eine schräge Leiste.\nSammelt drei Funde an der Tafel und lässt je einen mit dem Geodreieck oder einem Maßband prüfen.",
-    "kinder": "Zeigen schräge Kanten am Geländer, am Dach im Bild oder an Regalstreben.\nMessen den Abstand an zwei Stellen und sagen, ob die Kanten parallel sind.",
+    "lehrer": "„Findet im Raum Parallelen, die weder waagerecht noch senkrecht sind.“ Nennt als Beispiel die Kanten eines schräg hingestellten Buches oder eine schräge Regalstrebe. Alle bleiben im Klassenraum.\nSammelt drei Funde an der Tafel und lässt je einen mit dem Geodreieck oder einem Maßband prüfen.",
+    "kinder": "Zeigen schräge Kanten, zum Beispiel an Regalstreben, an Stuhlbeinen oder auf gestreifter Kleidung an der Garderobe.\nMessen den Abstand an zwei Stellen und sagen, ob die Kanten parallel sind.",
     "medien": [
      {
       "typ": "frei",
@@ -377,8 +378,8 @@
     "kommentar": "Der Satz am Ende zeigt, ob die Kinder den Abstand als Kriterium behalten oder noch an die Lage auf dem Blatt denken."
    }
   ],
-  "material": "2 Meterstäbe, 1 Spielzeugauto\nJe Kind: Geodreieck, 2 Blatt DIN A4 weiß, für die Basis kariert, spitzer Bleistift, Buntstifte, Radiergummi\nBlätter b1 (Bauamt), b2 (Prüfprotokoll), b3 für die Erweiterten\nDokumentenkamera, großes Tafelgeodreieck, Maßband\nReserve: je Paar ein weiteres Blatt",
-  "notizen": "Plan B\n– Viel Verrutschen: Lineal als Anschlag daneben oder Papier mit Kreppband fixieren.\n– Zeit knapp: nur Nordstraße und eine Querstraße, Marktplatz entfällt.\nErwartete Ergebnisse\n– Paar A und C parallel, B nicht. Nord und Süd 5 cm Abstand. Die Querstraßen sind parallel.\nSicherheit und Organisation\n– Spitze Bleistifte nur auf dem Tisch, Geodreieck nicht werfen. Vor der Fundrunde Treppe: nur zeigen, nicht klettern.",
+  "material": "2 Meterstäbe, 1 Spielzeugauto\nJe Kind: Geodreieck, 2 Blatt DIN A4 weiß, für die Basis kariert, spitzer Bleistift, Buntstifte, Radiergummi\nBlätter b1 (Bauamt), b2 (Prüfprotokoll), b3 für die Erweiterten\nDokumentenkamera, großes Tafelgeodreieck, Maßband\nReserve: die eigenen Stadtpläne, kein zusätzliches Material",
+  "notizen": "Plan B\n– Viel Verrutschen: Lineal als Anschlag daneben oder Papier mit Kreppband fixieren.\n– Zeit knapp: Südstraße und Marktplatz entfallen. Beide Querstraßen bleiben, denn sie werden für die Entdeckung gebraucht.\nErwartete Ergebnisse\n– Paar A und C parallel, B nicht. Nordstraße 2 cm, Südstraße 3 cm, Nord und Süd 5 cm, Querstraßen 8 cm Abstand. Die Querstraßen sind parallel.\nSicherheit und Organisation\n– Spitze Bleistifte nur auf dem Tisch, Geodreieck nicht werfen.\n– Bei der Fundrunde bleiben alle im Klassenraum, niemand klettert.",
   "sachanalyse": "Parallelen zeichnen und prüfen\n– Parallelen können senkrecht, waagerecht oder schräg liegen, die Ausrichtung ist egal [[mrdk 273]]\n– Eine Parallele entsteht, indem man eine Abstandslinie des Geodreiecks genau auf die erste Gerade legt und die neue Gerade zeichnet [[mrdk 273]]\n– Für einen bestimmten Abstand wird die Abstandslinie mit dem passenden Maß angelegt [[mrdk 273]]\n– Beim Zeichnen darf das Geodreieck nicht verrutschen [[mrdk 273]]\n– Am Museumsrundgang oder Hefttausch prüfen Kinder Parallelen und rechte Winkel der anderen [[mrdk 275]]\n– Der rechte Winkel entsteht, indem die Nulllinie genau auf die Gerade gelegt wird [[mrdk 275]]\nWas Kinder dabei lernen müssen\n– Ziel ist, Zeichengeräte korrekt zu verwenden und zueinander parallele oder senkrechte Geraden zu zeichnen [[pkcwzg]]\n– Die Nichtschreibhand muss das Zeichengerät festhalten, anfänglicher Frust ist bei vielen Kindern normal [[pkepkze]]\n– Auf Papier mit Orientierungslinien werden Kinder sicherer, das Weißblatt folgt für exakte Zeichnungen erst danach [[pkepkze]]",
   "lernvoraussetzungen": "Die Kinder kennen den rechten Winkel und die Nulllinie des Geodreiecks, messen Längen in Zentimetern und zeichnen gerade Linien am Lineal.",
   "lv": {
@@ -409,11 +410,7 @@
    ],
    "vst": [
     {
-     "t": "Parallel heißt waagerecht oder senkrecht, schräge Linien können nicht parallel sein.",
-     "b": [
-      "mrdk",
-      "273"
-     ]
+     "t": "Parallel heißt waagerecht oder senkrecht, schräge Linien können nicht parallel sein."
     },
     {
      "t": "Wenn zwei Linien sich auf dem Blatt nicht treffen, sind sie parallel."
@@ -489,10 +486,10 @@
    "schwierig": "Kinder halten die Linien für parallel, weil sie waagerecht aussehen: Plan drehen und Abstand an zwei Stellen messen lassen. Die Abstandslinie wird um 5 mm verwechselt: die Zahl am Geodreieck zeigen lassen, bevor gezeichnet wird. Das Geodreieck rutscht beim Ziehen: Finger spreizen und erst dann den Stift ansetzen."
   },
   "ziele": [
-   "Der Schüler kann mit den Abstandslinien des Geodreiecks an jeder Stelle richtig Linienpaare auf Parallelität prüfen.",
-   "Der Schüler kann mit dem Geodreieck auf unliniertem Papier auf etwa einen Millimeter genau Parallelen in vorgegebenem Abstand zeichnen.",
+   "Der Schüler kann mit den Abstandslinien des Geodreiecks in jeder Lage richtig Linienpaare auf Parallelität prüfen.",
+   "Der Schüler kann mit dem Geodreieck auf Papier ohne passende Hilfslinien auf 2 Millimeter genau Parallelen in vorgegebenem Abstand zeichnen.",
    "Der Schüler kann beim Prüfen des Partnerplans mit dem Protokoll sachlich und nachvollziehbar Abweichungen von der Bauvorschrift benennen.",
-   "Der Schüler kann am eigenen Stadtplan mit einem Satz mit „weil“ dass zwei Senkrechte auf derselben Geraden zueinander parallel sind begründen."
+   "Der Schüler kann am eigenen Stadtplan in einem Satz mit „weil“ begründen, dass zwei Senkrechte auf derselben Geraden zueinander parallel sind."
   ]
  },
  "blaetter": [
@@ -603,9 +600,16 @@
        "",
        "",
        ""
+      ],
+      [
+       "Querstraße 1 und 2",
+       "8 cm",
+       "",
+       "",
+       ""
       ]
      ],
-     "zl": 6,
+     "zl": 7,
      "sp": 5,
      "kopf": true,
      "kopfSp": true,

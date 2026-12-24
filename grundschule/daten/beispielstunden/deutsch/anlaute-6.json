@@ -53,7 +53,7 @@
     "teile": {
      "subj": "Die Schülerinnen und Schüler",
      "bed": "an Wörtern mit zwei und drei Silben",
-     "mass": "im Takt beim Klatschen",
+     "mass": "im Sprechrhythmus",
      "inhalt": "die Silben",
      "op": "klatschen"
     },
@@ -94,7 +94,7 @@
      "bed": "an einem Wort mit Lücke",
      "mass": "durch Zeigen oder in einem Satz",
      "inhalt": "",
-     "op": "zeigen",
+     "op": "erklären",
      "nach": "dass jede Silbe einen König braucht"
     },
     "th": [
@@ -126,7 +126,7 @@
      4
     ],
     "lehrer": "Zeigt die Karte mit dem Hut und den Buchstaben H und t, dazwischen eine Lücke. Liest übertrieben: „h … t“. Wartet.\nFragt: „Was fehlt, damit man Hut lesen kann?“ Legt die Krone in die Lücke, dann die Karte mit dem U.\nLiest jetzt: „Hut“. Macht dasselbe mit dem Bus.\nSagt: „Der König heißt Selbstlaut. Heute suchen wir in jeder Silbe den König.“ Zeigt die Krone als Stundenziel.",
-    "kinder": "Hören das Stottern, lachen und rufen: „Hut!“ „Da fehlt was.“\nSchauen auf die Lücke und raten: „Ein U.“ „Ein o?“\nSprechen „Hut“ und „Bus“ nach und setzen beim Vokal den Mund auf.",
+    "kinder": "Hören das Stottern, lachen und rufen: „Hut!“ „Da fehlt was.“\nSchauen auf die Lücke und raten: „Ein U.“ „Ein o?“\nSprechen „Hut“ und „Bus“ nach und merken: Erst mit dem U klingen die Wörter.",
     "medien": [
      {
       "typ": "karten",
@@ -226,7 +226,7 @@
      3
     ],
     "lehrer": "Zeigt an einer Beispielzeile: Bild anschauen, Wort sprechen, klatschen, König in die Lücke schreiben.\nTeilt Blatt und je Paar einen Satz Königskarten aus. Sagt: „Erst legen, dann schreiben.“\nGeht herum, spricht mit den Kindern gedehnt „Naaa-se“ und fragt: „Welchen König hörst du?“\nRuft nach zehn Minuten zum Vergleichen mit dem Partner.",
-    "kinder": "Sagen das Bildwort, klatschen die Silben und legen eine Königskarte in die Lücke.\nSchreiben den Buchstaben in das Kästchen und fahren oder malen die Bögen.\nVergleichen mit dem Nachbarkind und lesen die Wörter gemeinsam.",
+    "kinder": "Sagen das Bildwort, klatschen die Silben und legen eine Königskarte unter die Lücke.\nSchreiben den Buchstaben in das Kästchen und fahren oder malen die Bögen.\nVergleichen mit dem Nachbarkind und lesen die Wörter gemeinsam.",
     "medien": [
      {
       "typ": "blatt",
@@ -248,7 +248,7 @@
     "kommentarAp": "Jedes Kind bestimmt sein Tempo. Am Ende zeigt jedes Kind mindestens ein fertiges Wort, das zählt.",
     "auftrag": [
      "12 Minuten",
-     "Klatsche, lege den König in die Lücke und schreibe ihn.",
+     "Klatsche, lege den König unter die Lücke und schreibe ihn.",
      "Allein, dann zu zweit vergleichen",
      "Königskarten, Kronen, Lehrkraft spricht mit",
      "Fertig, wenn in jeder Lücke ein König steht.",
@@ -299,7 +299,7 @@
     "kommentarAp": "Wer ein Wort vorklatschen möchte, meldet sich selbst. Niemand wird vor allen geprüft."
    }
   ],
-  "material": "Je Kind 1 Blatt (Basis oder Erweitert), Bleistift; je Paar 1 Satz kleine Königsbuchstaben; Tafel und Kreide; 1 Kronenklammer oder Kronenkarten; Ablagetuch für die Silbenkarten",
+  "material": "Je Kind 1 Blatt (Basis oder Erweitert), Bleistift; je Paar 1 Satz kleine Königsbuchstaben; Tafel und Kreide; Ablagetuch für die Silbenkarten",
   "notizen": "Plan B\n– Aufstehen wird unruhig: Kinder zeigen die Krone im Sitzen mit den Händen.\n– Die Zeit reicht nicht: Vom Blatt zählen zwei Zeilen, die Reflexion beginnt pünktlich.\nErwartete Ergebnisse\n– Basis: Rad a, Nase a, Hose o, Sofa o und a.\n– Erweitert: Hut u, Gabel a und e, Lupe u und e, Auto Au und o.\nOrganisation\n– Basisblätter und Profiblätter vor der Stunde getrennt stapeln. Kinder mit wenig Deutsch sprechen die Bildwörter vorher mit: Rad, Nase, Hose, Sofa, Hut, Gabel, Lupe, Auto.\nSicherheit\n– Beim Aufstehen Stühle zurückschieben, Sitzkreis frei von Ranzen.",
   "sachanalyse": "Silbe und Selbstlaut\n– Kinder untersuchen Laute und Silben in Wörtern und lernen Begriffe wie Selbstlaut, Umlaut, Lautpaar und Silbe [[lpdlsa26 23]]\n– Man artikuliert nicht Laut für Laut, sondern in Silben als rhythmischer Einheit [[betzdroll20 40]]\n– Jede Silbe hat einen Silbenkern, in der Schreibung steht dort immer ein Vokalzeichen [[kmkgram]]\n– In der geschriebenen Silbe steht im Kern immer ein Vokalbuchstabe, in der gesprochenen kann er in schwachen Silben fehlen [[bredel11 232]]\n– Eine Silbe ohne Konsonant am Ende heißt offen, mit Konsonant am Ende geschlossen [[betzdroll20 41]]\n– Fibeln zeigen den Silbenkern kindgemäß als König der Silbe [[schruender13 34]]\nSchwierigkeiten\n– Den schwachen Laut am Ende, wie in Vase, hören Kinder oft nicht und lassen ihn weg [[schruender13 19]]\n– Skelettschreibungen wie MS für Maus gehören zu einer frühen Stufe des Schreibens [[valt97 80]]\n– Der Kern hat die größte Schallfülle, zum Vokal hin öffnet sich der Mund [[betzdroll20 42–43]]",
   "lernvoraussetzungen": "Die Kinder kennen die Buchstaben A, E, I, O, U und einige Mitlaute und können einfache Bildwörter nennen. Silben klatschen haben sie schon erlebt. Lesen ist nicht nötig.",
@@ -586,7 +586,7 @@
   },
   "dida": {
    "exemplar": "Hut ohne U steht für jedes Wort, das Kinder als Skelett schreiben. Wer weiß, dass in jeder Silbe ein König sitzt, hat eine Prüfung für jedes eigene Wort: Silbe klatschen, König suchen.",
-   "gegenwart": "Erstklässler schreiben mit der Anlauttabelle oft nur die deutlich hörbaren Mitlaute. Sie lesen solche Wörter später selbst nicht wieder. Die Stunde gibt ihnen ein Spielbild, mit dem sie eine Lücke selbst entdecken.",
+   "gegenwart": "Erstklässler schreiben mit der Anlauttabelle oft nur die deutlich hörbaren Mitlaute. Ein Wort ohne Selbstlaute lässt sich aber schwer wieder lesen. Die Stunde gibt ihnen ein Spielbild, mit dem sie eine Lücke selbst entdecken.",
    "zukunft": "Silbenbögen und Könige begleiten das Lesen längerer Wörter und später das Mitsprechen beim Rechtschreiben. Auch das leise e am Wortende wird in Klasse 2 an Nomen wie Nase und Hose weiter geübt.",
    "struktur": "Ein Wort zerfällt beim Sprechen in Silben, und jede geschriebene Silbe hat einen Selbstlaut, Umlaut oder Zwielaut im Kern. Die Zahl der Kronen hängt an der Zahl der Silben, nicht an der Zahl der Buchstaben.",
    "zugang": "Das Stottern ohne König ist komisch und unmittelbar. Dann helfen Singen, Körper und eine Krone zum Anfassen, bevor auf dem Blatt geschrieben wird. Bilder sichern, welches Wort gemeint ist.",
@@ -597,9 +597,9 @@
   },
   "ziele": [
    "Die Schülerinnen und Schüler können beim Singen von A, E, I, O und U durch Vergleichen von Mund und Ton fünf Selbstlaute als Silbenkönige benennen.",
-   "Die Schülerinnen und Schüler können an Wörtern mit zwei und drei Silben im Takt beim Klatschen die Silben klatschen.",
+   "Die Schülerinnen und Schüler können an Wörtern mit zwei und drei Silben im Sprechrhythmus die Silben klatschen.",
    "Die Schülerinnen und Schüler können auf dem Blatt mit Bild und Lücken passend zum Bild den Silbenkönig einsetzen.",
-   "Die Schülerinnen und Schüler können an einem Wort mit Lücke durch Zeigen oder in einem Satz zeigen, dass jede Silbe einen König braucht."
+   "Die Schülerinnen und Schüler können an einem Wort mit Lücke durch Zeigen oder in einem Satz erklären, dass jede Silbe einen König braucht."
   ]
  },
  "blaetter": [

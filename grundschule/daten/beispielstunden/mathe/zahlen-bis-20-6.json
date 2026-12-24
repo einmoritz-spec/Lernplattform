@@ -1,6 +1,6 @@
 {
  "thema": "mathe/zahlen-bis-20",
- "titel": "Einmal tippen, ein Wort: Kommt beim Zählen immer 14 heraus?",
+ "titel": "Einmal tippen, ein Wort: Kommt immer dieselbe Zahl heraus?",
  "kurz": "Die Kinder zählen verschiedene Dinge auf vier Wegen, prüfen, ob Auseinanderschieben etwas ändert, und wählen drei Zählregeln als Bildkarten.",
  "klasse": "1",
  "dauer": 45,
@@ -71,7 +71,7 @@
     "teile": {
      "subj": "Der Schüler",
      "bed": "nach dem Auseinanderschieben der Dinge",
-     "mass": "durch Zählen geprüft",
+     "mass": "durch sorgfältiges Nachzählen",
      "inhalt": "die eigene Vermutung zur Anzahl",
      "op": "überprüfen"
     },
@@ -211,7 +211,7 @@
      1,
      2
     ],
-    "lehrer": "Zeigt die drei Bilder auf dem Blatt: „Zählt noch einmal: vom anderen Ende, dann aus der Mitte, dann im Kreis.“ Macht den Kreis vor: „Legt einen Stein an den Start.“\nFragt vorher: „Wie viele werden es sein?“\nBei Unterschieden: „Zählt langsam zusammen und schiebt weg.“",
+    "lehrer": "Zeigt die drei Bilder auf dem Blatt: „Zählt noch einmal: vom anderen Ende, dann aus der Mitte, dann im Kreis.“ Macht den Kreis vor: „Legt einen Stein neben das erste Ding. Er zeigt den Start und wird nicht mitgezählt.“\nFragt vorher: „Wie viele werden es sein?“\nBei Unterschieden: „Zählt langsam zusammen und schiebt weg.“",
     "kinder": "Legen die Dinge in eine Reihe und zählen vom anderen Ende, dann aus der Mitte, dann als Kreis mit Startstein.\nWechseln sich beim Zählen ab.\nSchreiben jedes Ergebnis in das passende Feld.\nRufen leise: „Wieder 14!“",
     "medien": [
      {
@@ -355,7 +355,7 @@
    }
   ],
   "reserve": {
-   "phase": "Didaktische Reserve: Klatschen zählen",
+   "phase": "Didaktische Reserve: Klopfzeichen zählen",
    "min": 5,
    "soz": [
     "pa"
@@ -374,7 +374,7 @@
    "medien": [],
    "kommentar": "Die Regeln gelten auch für Dinge, die man nicht wegschieben kann. Lohnt sich, wenn die Paare früh fertig sind, und bereitet das Zählen von Ereignissen vor."
   },
-  "material": "Für die Lehrkraft: 9 große verschiedene Dinge, 10 weitere Dinge, 1 Tuch\n12 beschriftete Beutel: 8 mit je 14, 2 mit je 9, 2 mit je 18 Dingen (Knöpfe, Korken, Kastanien, Löffel, Wäscheklammern, Bausteine, große Büroklammern, flache Steine)\n2 neue, saubere Zehner-Eierschachteln\nJe Paar 1 Bleistift und 1 Startstein\nZählprotokoll: 10-mal Blatt b1, 2-mal Blatt b2\nRegelkarten: 12 Sätze klein, 1 Satz groß, Magnete",
+  "material": "Für die Lehrkraft: 9 große verschiedene Dinge, 10 weitere Dinge, 1 Tuch\n12 beschriftete Beutel: 8 mit je 14, 2 mit je 9, 2 mit je 18 Dingen (Knöpfe, Korken, Kastanien, Löffel, Wäscheklammern, Bausteine, große Büroklammern, flache Steine)\n2 neue, saubere Zehner-Eierschachteln\nJe Paar 1 Bleistift und 1 Startstein\nZählprotokoll: 10-mal Blatt b1, 2-mal Blatt b2\nRegelkarten: 12 Sätze für die Paare (k1), 1 großer Satz für die Tafel (k2), Magnete",
   "notizen": "Plan B\n– Zeit knapp: Weg „aus der Mitte“ weglassen, der Kreis bleibt.\n– Ein Paar streitet über die Zahl: beide zählen gemeinsam mit einem Finger und schieben jedes Ding weg.\n– Zahlen noch nicht schreibbar: Feld mit Strichen füllen oder die Zahl auf dem Band einkreisen.\nErwartetes Ergebnis\n– Bei 14 Dingen auf allen vier Wegen 14, bei 9 Dingen 9, bei 18 Dingen 18, in Zweierschritten auch 18.\n– Regeln: ein Ding, ein Wort; Wörter der Reihe nach; das letzte Wort zählt.\nSicherheit und Organisation\n– Keine spitzen oder sehr kleinen Dinge, keine Nüsse. Nichts in den Mund.\n– Die Beutel nummerieren, Inhalt nach der Stunde prüfen.",
   "sachanalyse": "Was Zählen verlangt\n– Zur Zählkompetenz gehören zwei Dinge: die Zahlwortreihe beherrschen und Mengen abzählen [[pkazlh 1]]\n– Beim Abzählen darf kein Ding doppelt gezählt und keines ausgelassen werden [[pkazlh 1]]\n– Das zuletzt genannte Zahlwort gibt die Anzahl an, gleich in welcher Reihenfolge gezählt wurde [[pkazlh 1]]\nZählprinzipien\n– Jedem Zählding wird genau ein Zahlwort zugeordnet [[rothzahl]]\n– Die Zahlwörter haben eine feste Reihenfolge, keines darf ausgelassen werden [[rothzahl]]\n– Eine gezählte Menge kann aus Dingen mit sehr verschiedenen Merkmalen bestehen [[rothzahl]]\n– Das Zählergebnis hängt nicht von der Anordnung der Dinge ab [[rothzahl]]\nBeobachten\n– Manche Kinder ordnen beim zweisilbigen Wort „sie-ben“ zwei Objekten je eine Silbe zu [[pkazdh 3]]\n– Nach sichtbarem Verschieben lässt sich beobachten, ob ein Kind neu zählt oder schon weiß, dass die Anzahl gleich bleibt [[pkazlh 2]]\n– Ein Unterrichtsziel ist, Anzahlen unter Berücksichtigung der Zählprinzipien zu erfassen [[pkaw20zl]]",
   "lernvoraussetzungen": "Die Kinder können die Zahlwortreihe mindestens bis 10 aufsagen und Zahlen bis 10 lesen. Kleine Mengen haben sie schon gezählt. Lesen müssen sie in der Stunde nicht.",
@@ -463,7 +463,7 @@
     "tage": 1
    },
    {
-    "t": "Sitzkreis mit Tuch und Beutel am Platz verteilen",
+    "t": "Im Sitzkreis Tuch und Dinge bereitlegen, die Beutel nummeriert zum Austeilen aufreihen",
     "tage": 0
    }
   ],
@@ -555,15 +555,15 @@
    "zukunft": "Sicheres Abzählen ist die Grundlage für Vergleichen, Zerlegen und erstes Rechnen. Wer weiß, dass Verschieben die Anzahl nicht ändert, kann später Plättchen zu Fünfern ordnen, ohne neu zu zählen.",
    "struktur": "Jedes Ding gehört zu genau einem Zahlwort, die Wörter haben eine feste Folge, und das letzte Wort beschreibt die ganze Menge. Reihenfolge und Lage der Dinge spielen dafür keine Rolle. Aus diesen Beziehungen folgen die drei Regeln.",
    "zugang": "Die Lehrkraft macht selbst den Fehler mit „sie-ben“. Das ist fragwürdig und lustig zugleich. Danach handeln alle an eigenen Dingen, und das Blatt zeigt die vier Zahlen nebeneinander.",
-   "reduktion": "Von den fünf Zählprinzipien werden drei als Regelbild gesichert. Die beiden anderen, dass man alles Mögliche zählen darf und in beliebiger Reihenfolge, werden durch das Tun erlebt und im Gespräch benannt, nicht als Begriff. Fachwörter wie „Kardinalzahl“ bleiben weg, „Das letzte Wort zählt“ ist fachlich richtig und kindgemäß.",
+   "reduktion": "Von den fünf Zählprinzipien werden drei als Regelbild gesichert. Die beiden anderen, dass man alles Mögliche zählen darf und in beliebiger Reihenfolge, werden durch das Tun erlebt und nicht als Regel aufgeschrieben. Fachwörter wie „Kardinalzahl“ bleiben weg, „Das letzte Wort zählt“ ist fachlich richtig und kindgemäß.",
    "methodik": "Erst zählt jedes Paar auf seine Weise, dann werden die Wege verändert, erst zuletzt kommen Regeln. So entstehen die Regeln aus Erfahrung. Ein vorgegebenes Regelplakat am Anfang hätte die Kinder nur zum Nachsprechen gebracht. Die Partnerarbeit gibt jedem Kind eine Kontrolle durch Zuhören.",
-   "diff": "Alle zählen eine Sammlung auf mehreren Wegen und wählen Regeln. Basis hat 9 Dinge und eine Zehner-Eierschachtel. Erweitert hat 18 Dinge, ein Blatt mit fünftem Feld und erklärt eine falsche Karte. Entschieden wird nach dem Einstieg: Wer beim Mitzählen der 9 Dinge ins Stocken gerät, bekommt den Basisbeutel.",
-   "schwierig": "Doppeltes Antippen: Die Lehrkraft lässt jedes Ding über den Bleistift schieben. Im Kreis wird der Anfang vergessen: Startstein davorlegen. Das Kind zählt nach dem Verschieben neu: Das ist erlaubt, danach fragen, ob etwas dazugekommen ist."
+   "diff": "Alle zählen eine Sammlung auf mehreren Wegen und wählen Regeln. Basis hat 9 Dinge und eine Zehner-Eierschachtel. Erweitert hat 18 Dinge, ein Blatt mit fünftem Feld und erklärt eine falsche Karte. Die Lehrkraft legt die zwei Basispaare vorher aus ihren Beobachtungen fest. Stockt ein weiteres Paar beim ersten Zählen, legt es 9 Dinge zur Seite und zählt zuerst nur diese.",
+   "schwierig": "Doppeltes Antippen: Die Lehrkraft lässt jedes Ding über den Bleistift schieben. Im Kreis wird der Anfang vergessen: den Startstein neben das erste Ding legen und daran erinnern, dass er nicht mitzählt. Das Kind zählt nach dem Verschieben neu: Das ist erlaubt, danach fragen, ob etwas dazugekommen ist."
   },
   "ziele": [
    "Der Schüler kann mit den Dingen aus dem Beutel ohne ein Ding zu vergessen oder doppelt zu zählen ihre Anzahl bestimmen.",
    "Der Schüler kann beim Zählen in vier verschiedenen Reihenfolgen sorgfältig das Ergebnis jedes Zählens notieren.",
-   "Der Schüler kann nach dem Auseinanderschieben der Dinge durch Zählen geprüft die eigene Vermutung zur Anzahl überprüfen.",
+   "Der Schüler kann nach dem Auseinanderschieben der Dinge durch sorgfältiges Nachzählen die eigene Vermutung zur Anzahl überprüfen.",
    "Der Schüler kann aus sechs Bildkarten mit einem Beispiel drei Zählregeln auswählen."
   ]
  },

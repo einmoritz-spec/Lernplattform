@@ -263,7 +263,7 @@
     "lehrer": "Stellt sich so, dass alle in dieselbe Richtung schauen: „Euer Arm ist der lange Zeiger. Oben ist die 12.“\nRuft: „Viertel nach! Halb! Viertel vor! Volle Stunde!“, erst langsam, dann schneller.",
     "kinder": "Zeigen mit dem rechten Arm zur Seite, nach unten, zur anderen Seite und nach oben.",
     "medien": [],
-    "kommentar": "Die Kinder merken sich die vier Stellungen mit dem Körper und kommen kurz zur Ruhe vom Sitzen."
+    "kommentar": "Die Kinder merken sich die vier Stellungen mit dem Körper und stehen nach dem langen Sitzen auf."
    },
    {
     "phase": "Uhrendiktat zu zweit",
@@ -281,7 +281,7 @@
      2,
      5
     ],
-    "lehrer": "Gibt jedem Paar einen Stapel Diktatkarten, die Wortseite nach oben.\nMacht vor: „Ich lese die Worte, das Partnerkind stellt die Uhr. Dann drehe ich die Karte um und wir vergleichen.“\nLegt fest: Nach jeder Karte wird gewechselt. Wer richtig liegt, darf die Karte behalten.\nGeht herum und fragt: „Wie heißt diese Zeit noch? Zeig mir das gefärbte Stück.“",
+    "lehrer": "Gibt jedem Paar einen Stapel Diktatkarten, die Wortseite nach oben.\nMacht vor: „Ich lese die Worte, das Partnerkind stellt die Uhr. Dann drehe ich die Karte um und wir vergleichen.“\nLegt fest: Nach jeder Karte wird gewechselt. Nach dem Vergleichen kommt die Karte unter den Stapel.\nGeht herum und fragt: „Wie heißt diese Zeit noch? Zeig mir das gefärbte Stück.“",
     "kinder": "Lesen die Sprechweise vor, warten und stellen ein.\nDrehen die Karte um und vergleichen beide Zeiger.\nSagen beim Vergleichen die zweite Form dazu.",
     "medien": [
      {
@@ -321,7 +321,7 @@
      },
      {
       "n": "Erweitert",
-      "t": "Karten Erweitert mit Viertel vor und dreiviertel. Das Kind nennt die Uhrzeit auch ohne Karte auf die zweite Art und erklärt den kurzen Zeiger."
+      "t": "Karten Erweitert, vor allem Viertel vor und dreiviertel. Das Kind nennt die Uhrzeit auch ohne Karte auf die zweite Art und erklärt den kurzen Zeiger."
      }
     ]
    },
@@ -463,7 +463,7 @@
      "t": "Bei Viertel nach zehn zeigt der kurze Zeiger genau auf die 10."
     },
     {
-     "t": "Viertel heißt immer 3 Uhr auf der Uhr."
+     "t": "Das Wort Viertel gehört nur zur Zahl 3 auf der Uhr."
     }
    ],
    "kons": [
@@ -656,7 +656,7 @@
    "reduktion": "Nur Viertelschritte, keine Minuten dazwischen und keine Zeiten nach 12 Uhr mit 13 bis 24. Die Kuchenstücke beschreiben nur den Weg des langen Zeigers; dass der kurze Zeiger mitwandert, wird an der Lernuhr gezeigt. Die Uhr aus Papier bewegt ihre Zeiger nicht gekoppelt, deshalb stellen die Kinder beide selbst.",
    "methodik": "Erst bauen, dann benennen: Die Kinder sehen die Viertel, bevor sie Wörter dafür lernen. Das Diktat mit Bildrückseite ersetzt die Kontrolle durch die Lehrkraft. Ein Arbeitsblatt allein würde beide Redeweisen nur abfragen, ohne sie zu erklären.",
    "diff": "Alle bauen dieselbe Uhr und klären die beiden Namen. Basis übt Viertel nach und halb mit beiden Wörtern auf der Karte, Erweitert Viertel vor und dreiviertel und erklärt den kurzen Zeiger. Entscheidend ist nach der dritten Phase, ob ein Kind bei Viertel nach den kurzen Zeiger richtig setzt.",
-   "schwierig": "Manche Kinder hören „viertel elf“ als Viertel nach elf: Sie drehen die Lernuhr und sehen, dass vor elf erst die Zahl 10 kommt. Der kurze Zeiger wird oft genau auf die Zahl gezeichnet: Dann wird er an der Lernuhr mit dem langen mitbewegt. Beim Uhrenbau wird die 6 leicht oben angemalt: Die 12 bleibt immer oben."
+   "schwierig": "Manche Kinder hören „viertel elf“ als Viertel nach elf: Dann drehen sie die Lernuhr und sehen, dass vor elf erst die Zahl 10 kommt. Der kurze Zeiger wird oft genau auf die Zahl gezeichnet: Dann wird er an der Lernuhr mit dem langen mitbewegt. Beim Anmalen wird die Uhr gedreht und die Farben geraten an falsche Stellen: Dann legen die Kinder zuerst die 12 nach oben und vergleichen mit dem Farbplan."
   },
   "ziele": [
    "Der Schüler kann an der selbst gebauten Uhr richtig Uhrzeiten mit Viertelstunden einstellen.",

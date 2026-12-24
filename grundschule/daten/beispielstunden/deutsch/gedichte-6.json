@@ -50,7 +50,7 @@
     "kb": "Zuhören",
     "diff": {
      "an": true,
-     "basis": "durch Rufen und Zeigen auf ein Tierbild",
+     "basis": "durch Rufen und Nennen des Tieres, das nicht passt",
      "erw": "mit einem Satz, was in Wahrheit stimmt"
     }
    },
@@ -560,12 +560,12 @@
   },
   "dida": {
    "exemplar": "Das Gedicht mit den getauschten Tieren steht für die Lügen- und Verkehrte-Welt-Gedichte überhaupt. An ihm lässt sich zeigen, dass Unsinn eine Bauregel haben kann. Wer diese Regel findet, geht auch an andere Sprachspiele mit der Frage heran, was hier vertauscht oder verdreht wird.",
-   "gegenwart": "Kinder der zweiten Klasse lieben Quatschsätze und rufen begeistert „Stimmt nicht!“, wenn Erwachsene absichtlich Unsinn sagen. Dabei benutzen sie ihr Wissen über Tiere, ohne darüber nachzudenken. Die Stunde nimmt diese Lust ernst und macht sie zum Lernanlass.",
-   "zukunft": "Das Untersuchen einer Spielregel in einem Text bereitet späteres Untersuchen von Gedichten und Geschichten vor: Was wiederholt sich, was wird verdreht? Auch das eigene Dichten nach einem Muster wird hier erstmals gelungen.",
+   "gegenwart": "Absichtlicher Unsinn begegnet Kindern dieser Klasse in Quatschliedern, Spaßreimen und im eigenen Herumalbern, und ein „Stimmt nicht!“ ist schnell gerufen. Dabei benutzen sie ihr Wissen über Tiere, ohne darüber nachzudenken. Die Stunde nimmt diese Lust ernst und macht sie zum Lernanlass.",
+   "zukunft": "Das Untersuchen einer Spielregel in einem Text bereitet späteres Untersuchen von Gedichten und Geschichten vor: Was wiederholt sich, was wird verdreht? Auch das eigene Dichten nach einem Muster gelingt hier in einem ersten Schritt.",
    "struktur": "Jede Zeile hat ein Tier und eine Tätigkeit. In der Wahrheit passen beide zusammen. Die Lüge entsteht, wenn zwei Zeilen ihre Tiere tauschen. Der Reim am Zeilenende bleibt beim Tausch erhalten, weil er an der Tätigkeit hängt.",
    "zugang": "Der laute Ruf „Gelogen!“ macht den Unsinn zu einem Ereignis, das alle mitbekommen. Die Streifen auf dem Boden lassen den Trick mit den Händen ausführen. So entsteht die Regel aus dem Tun, nicht aus einer Erklärung.",
    "reduktion": "Gezeigt wird nur ein Trick, der Tausch von zwei Tieren in zwei Zeilen. Andere Spielarten wie Wortvertauschungen, Buchstabenspiele oder der Widerspruch zu Naturgesetzen bleiben weg. Dass Lügengedichte viele Tricks kennen, sagt die Lehrkraft nur in einem Satz.",
-   "methodik": "Erst hören und rufen, dann gemeinsam zurücktauschen, dann selbst tauschen, dann vortragen. Die Regel wird im Sitzkreis gefunden, damit alle dieselben Streifen sehen. In Paaren liegen vier Karten, mehr wäre unübersichtlich. Gedichtet wird mit vorgegebenen Reimpaaren, weil freies Reimen in dieser Klasse den Trick verdecken würde.",
+   "methodik": "Erst hören und rufen, dann gemeinsam zurücktauschen, dann selbst tauschen, dann vortragen. Die Regel wird im Sitzkreis gefunden, damit alle dieselben Streifen sehen. In Paaren liegen vier Karten, mehr wäre unübersichtlich. Gedichtet wird mit vorgegebenen Reimpaaren, weil freies Reimen in dieser Klasse den Trick leicht verdeckt.",
    "diff": "Alle hören, finden den Trick und bauen eine Lüge. Basis legt Karten, spricht die Zeilen und schreibt nur die Tiernamen. Erweitert erfindet eine eigene Lüge mit zwei neuen Tieren und spricht sie auswendig. Entschieden wird beim Legen: Wer nach drei Minuten die wahre Fassung nicht hat, bekommt Hilfe beim Lesen der Satzkarten.",
    "schwierig": "Kinder tauschen Sätze statt Tiere und bekommen dieselbe Wahrheit in anderer Reihenfolge: Tierkarten in der Hand tauschen lassen, Satzkarten liegen lassen. Manche finden eine Lüge nicht lustig, sondern falsch und wollen sie verbessern: als Spiel benennen und fragen, was daran lustig klingt. Beim Konzert reden alle durcheinander: Klopfzeichen vereinbaren."
   },

@@ -34,7 +34,7 @@
     "ab": "II",
     "diff": {
      "an": true,
-     "basis": "mit Ankreuzfeldern und gezielter Druckprobe",
+     "basis": "mit vorgedruckten Wörtern zum Einkreisen und gezielter Druckprobe",
      "erw": "mit Vermutungen, woher die Unterschiede kommen"
     }
    },
@@ -146,8 +146,8 @@
     "tz": [
      1
     ],
-    "lehrer": "Gibt jeder Gruppe zwei etwa gleich große Äste, frisch und morsch, eine Becherlupe, einen Löffel und das Forscherblatt.\nMacht Druckprobe und Vergleich vor und erklärt: „Tiere vorsichtig in die Lupe, nach dem Ansehen an dieselbe Stelle zurück.“\nFragt an den Tischen: „Was ist am morschen Ast anders? Wer könnte das gemacht haben?“\nSammelt am Ende je eine Beobachtung.",
-    "kinder": "Heben beide Äste, drücken mit dem Löffel, suchen Löcher und Pilze, schauen durch die Lupe.\nKreuzen an und berichten: „Der morsche Ast gibt nach.“ „Hier sind Löcher.“",
+    "lehrer": "Gibt jeder Gruppe zwei etwa gleich große Äste, frisch und morsch, zwei Becherlupen, einen Löffel und das Forscherblatt.\nMacht Druckprobe und Vergleich vor und erklärt: „Tiere vorsichtig in die Lupe, nach dem Ansehen an dieselbe Stelle zurück.“\nFragt an den Tischen: „Was ist am morschen Ast anders? Wer könnte das gemacht haben?“\nSammelt am Ende je eine Beobachtung.",
+    "kinder": "Heben beide Äste, drücken mit dem Löffel, suchen Löcher und Pilze, schauen durch die Lupe.\nKreisen ein und berichten: „Der morsche Ast gibt nach.“ „Hier sind Löcher.“",
     "medien": [
      {
       "typ": "frei",
@@ -162,7 +162,7 @@
     "kommentar": "Die Hände und Augen liefern die Fakten, aus denen später die Lebensgeschichte des Baumes entsteht.",
     "auftrag": [
      "18 Minuten",
-     "Untersucht beide Äste nach den vier Proben und kreuzt an.",
+     "Untersucht beide Äste und kreist in jeder Zeile ein.",
      "In der Vierergruppe mit Rollen Heben, Drücken, Suchen, Schreiben",
      "Forscherblatt, Vormachen",
      "Fertig, wenn alle Zeilen ausgefüllt sind.",
@@ -172,7 +172,7 @@
     "teile": [
      {
       "n": "Basis",
-      "t": "Macht Gewicht und Druckprobe und kreuzt an."
+      "t": "Macht Gewicht und Druckprobe und kreist die Wörter ein."
      },
      {
       "n": "Erweitert",
@@ -250,8 +250,8 @@
     "tz": [
      3
     ],
-    "lehrer": "Gibt das Blatt mit vier Feldern.\nZeigt die vier Bildkarten ungeordnet: „Ordnet sie. Oft läuft es so, manchmal fällt ein Baum auch gleich um.“\nSagt: „Zeichnet in jedes Feld den Baum und schreibt, wer jetzt hier lebt.“\nHilft mit Wortkarten beim Schreiben.",
-    "kinder": "Ordnen die Bilder, zeichnen vier Stationen und schreiben je einen Satz: „Jetzt klopft der Specht.“ „Pilze machen das Holz weich.“\nTauschen mit dem Partner und prüfen die Reihenfolge.",
+    "lehrer": "Gibt das Blatt mit vier Feldern.\nZeigt die vier Bildkarten ungeordnet: „Ordnet sie. Oft läuft es so, manchmal fällt ein Baum auch gleich um.“\nFragt nach dem Ordnen: „Wer lebt noch in den Krümeln?“ Sammelt an der Tafel: Pilze, winzige Bakterien, Würmer, Asseln.\nSagt: „Zeichnet in jedes Feld den Baum und schreibt, wer jetzt hier lebt.“\nHilft mit Wortkarten beim Schreiben.",
+    "kinder": "Ordnen die Bilder, schreiben die vier Stationen als Überschrift ab, zeichnen und schreiben je einen Satz: „Jetzt klopft der Specht.“ „Pilze machen das Holz weich.“\nTauschen mit dem Partner und prüfen die Reihenfolge.",
     "medien": [
      {
       "typ": "blatt",
@@ -275,14 +275,14 @@
      "Zeichne und schreibe das Leben des toten Baumes.",
      "Erst allein, dann mit dem Partner",
      "Bildkarten, Wortkarten",
-     "Fertig, wenn vier Felder Bild und Satz haben.",
+     "Fertig, wenn vier Felder Überschrift, Bild und Satz haben.",
      "Partnercheck der Reihenfolge und der Bewohner",
      "Blatt „Biografie eines toten Baumes“"
     ],
     "teile": [
      {
       "n": "Basis",
-      "t": "Ordnet die vier Bildkarten, zeichnet und schreibt mit den Wortkarten je ein Stichwort."
+      "t": "Ordnet die vier Bildkarten, schreibt ihre Überschriften ab, zeichnet und schreibt mit den Wortkarten je ein Stichwort."
      },
      {
       "n": "Erweitert",
@@ -304,7 +304,7 @@
     "tz": [
      4
     ],
-    "lehrer": "Zeigt mit drei Meterstäben einen Kubikmeter.\nSchreibt an: „Totholz je Hektar Wald: 2002 etwa 20, 2022 etwa 29 Kubikmeter.“\nSagt: „2022 hat man auch dünnere Stücke mitgezählt.“ Fragt: „Ist es wirklich mehr geworden?“\nSpielt zwei Stimmen. Waldbesitzerin: „Für Holz, das verrottet, bekomme ich kein Geld.“ Spaziergänger: „Ein toter Baum am Weg kann auf mich fallen.“\nFragt: „Soll am Wanderweg auch alles bleiben?“",
+    "lehrer": "Zeigt mit drei Meterstäben einen Kubikmeter.\nSchreibt an: „Totholz je Hektar Wald: 2002 etwa 20, 2022 etwa 29 Kubikmeter.“ Erklärt: „Ein Hektar ist ein Quadrat, 100 Meter lang und 100 Meter breit.“\nHängt an die Tafel zwei Gründe zum Wählen: „Dort wohnen Tiere.“ und „Er kann umfallen.“\nSagt: „2022 hat man auch dünnere Stücke mitgezählt.“ Fragt: „Ist es wirklich mehr geworden?“\nSpielt zwei Stimmen. Waldbesitzerin: „Für Holz, das verrottet, bekomme ich kein Geld.“ Spaziergänger: „Ein toter Baum am Weg kann auf mich fallen.“\nFragt: „Soll am Wanderweg auch alles bleiben?“",
     "kinder": "Rechnen den Unterschied: 29 minus 20 gleich 9.\nSagen: „Vielleicht ist der Unterschied kleiner, weil 2022 auch Dünnes gezählt wurde.“\nUrteilen: „Am Weg darf er nicht stehen bleiben, er kann umfallen. Tief im Wald darf er liegen.“",
     "medien": [
      {
@@ -381,11 +381,11 @@
    "lernaufgabe": "„Schreibt die Biografie eines toten Baumes: Was passiert mit ihm, und wer lebt wann darin?“ Die Aufgabe verlangt, Beobachtungen und Beziehungen in eine Reihenfolge zu bringen.",
    "momente": "Beim Untersuchen: Nennt das Kind eine Ursache oder nur „kaputt“? Bei der Zuordnung: Unterscheidet es Nahrung und Wohnung? In der Ecke: Nennt es einen Grund für und einen gegen das Liegenlassen?",
    "methodik": "Erst untersuchen, dann lesen, dann darstellen. Die Frage am Anfang wird am Ende mit denselben Ecken geprüft. Ein echter Ast ist dem Film vorzuziehen, weil Widerstand und Gewicht nur so erfahrbar sind.",
-   "diff": "Alle untersuchen, ordnen zu und schreiben eine Biografie. Basis hat Ankreuzfelder und Wortkarten, Erweitert erklärt die Höhlenkette und urteilt mit Gegengrund. Wer beim ersten Tier nicht weiterkommt, bekommt die Karte gemeinsam vorgelesen.",
+   "diff": "Alle untersuchen, ordnen zu und schreiben eine Biografie. Basis hat Wörter zum Einkreisen und Wortkarten, Erweitert erklärt die Höhlenkette und urteilt mit Gegengrund. Wer beim ersten Tier nicht weiterkommt, bekommt die Karte gemeinsam vorgelesen.",
    "schwierig": "Totholz gilt als Unordnung: nach den Bewohnern fragen. Am morschen Ast finden sich im Winter vielleicht keine Tiere: Löcher und Pilze als Spuren lesen. Kinder wollen Tiere behalten: an das Zurücksetzen erinnern."
   },
   "material": "Lehrkraft: 1 morscher Ast für die Mitte, 3 Meterstäbe\nJe Gruppe (6): 1 frischer und 1 morscher Ast (etwa gleich groß und gleich feucht), 2 Becherlupen, 1 Löffel, 1 weißes Blatt\nJe Kind: Forscherblatt, Blatt „Wer wohnt“, Blatt „Biografie“, Bleistift, Buntstifte\nSeife zum Händewaschen",
-  "notizen": "Plan B\n– Kein morsches Holz: Fotos und die Bildkarten nutzen, Druckprobe am weichen Kork.\n– Morscher Ast ist nass und schwerer: als Beobachtung festhalten, Wasser kann ihn schwer machen.\nErwartetes Ergebnis\n– Morsch gibt nach, hat oft Löcher oder Pilze.\n– Nahrung und Wohnung: Specht, Käferlarve, Pilz. Nur Wohnung: Eule, Fledermaus.\n– Am Weg muss man sichern, weil tote Bäume umfallen können.\nSicherheit\n– Äste nur vom Schulgelände oder mit Erlaubnis. Nicht am Holz riechen oder Staub aufwirbeln. Kinder mit Schimmel- oder Holzallergie nur ansehen. Hände waschen, Tiere zurücksetzen.",
+  "notizen": "Plan B\n– Kein morsches Holz: Fotos und die Bildkarten nutzen, Druckprobe am weichen Kork.\n– Morscher Ast ist nass und schwerer: als Beobachtung festhalten, Wasser kann ihn schwer machen.\nErwartetes Ergebnis\n– Morsch gibt nach, hat oft Löcher oder Pilze.\n– Nahrung und Wohnung: Specht, Käferlarve, Pilz. Nur Wohnung: Eule, Fledermaus.\n– Am Weg muss man sichern, weil tote Bäume umfallen können.\n– Biografie zum Beispiel: steht tot Specht, Eule, Fledermaus; liegt Pilze; morsch Pilze, Käferlarven; Krümel Würmer, Bakterien.\nSicherheit\n– Äste nur vom Schulgelände oder mit Erlaubnis. Nicht am Holz riechen oder Staub aufwirbeln. Kinder mit Schimmel- oder Holzallergie nur ansehen. Hände waschen, Tiere zurücksetzen.",
   "sachanalyse": "Totholz als Lebensraum\n– Totholz ist eine wichtige Lebensgrundlage für viele Tier-, Pflanzen- und Pilzarten [[bfntot]]\n– Der Hirschkäfer und viele andere Insekten und Pilze brauchen stehendes und liegendes totes Holz zum Überleben, dünne Äste allein reichen nicht [[wb 33]]\n– Die Eulen und Fledermäuse nutzen die vom Schwarzspecht angelegten und verlassenen Höhlen als Nachmieter [[wb 19]]\n– Der Specht sucht dort Nahrung und schafft Höhlen, in denen Eulen, Fledermäuse und andere Tiere wohnen [[wb 33]]\n– Die Larven des Hirschkäfers brauchen durch Pilze zermürbtes Totholz und entwickeln sich bis zu acht Jahre [[wb 32]]\nDer Zerfall\n– In den Stadien des Zerfalls, besonders bei starker Zersetzung, entstehen Lebensräume für Spechte, Käfer und Pilze [[bfntot]]\n– Pilze und Bakterien bauen abgestorbene Stoffe ab, so entstehen wieder Mineralstoffe für die Pflanzen [[lkb 133]]\nMengen und Konflikte\n– Die Totholzmenge stieg von 2002 bis 2022 von 20,2 auf 29,4 Kubikmeter je Hektar [[bfntot]]\n– Bei der Inventur 2022 wurden auch schwächere Totholzstücke mitgezählt [[bfntot]]\n– Mit jedem Baum, der im Wald verrottet, verzichtet der Waldbesitzer auf Geld [[wb 33]]\n– Abgestorbene Bäume können ohne Vorwarnung umstürzen und sind eine Gefahr [[wb 29]]",
   "lernvoraussetzungen": "Die Kinder kennen Bäume und einige Waldtiere, lesen kurze Texte, schreiben Sätze und können in Gruppen nach einer Anleitung untersuchen.",
   "lv": {
@@ -425,7 +425,7 @@
    ],
    "kons": [
     {
-     "t": "Wortkarten und Ankreuzfelder für Kinder mit Unterstützungsbedarf",
+     "t": "Wörter zum Einkreisen und Wortkarten für Kinder mit Unterstützungsbedarf",
      "art": "diff"
     },
     {
@@ -462,7 +462,7 @@
     "tage": 3
    },
    {
-    "t": "Karten drucken und schneiden (6 Sätze Tierkarten und Bildkarten), Blätter kopieren.",
+    "t": "Karten drucken und schneiden (6 Sätze Tierkarten, 7 Sätze Bildkarten), Blätter kopieren.",
     "tage": 1
    },
    {
@@ -485,12 +485,12 @@
       "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' width='64' height='64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' font-family='sans-serif'><path d='M8 4v56M16 4v56'/><path d='M16 24q14-16 26-6l14 2l-12 6q-2 18-16 22l-12 4v-8q6-4 4-10z' fill='black'/><circle cx='35' cy='18' r='2' fill='white' stroke='white'/><path d='M31 11q7-4 12 3' stroke-width='5' stroke='red'/><path d='M26 46l-10 4M24 36l-8 2'/></svg>"
      },
      {
-      "v": "Hirschkäfer: Meine Larven brauchen Holz, das Pilze weich gemacht haben.",
+      "v": "Hirschkäfer: Meine Larven fressen Holz, das Pilze weich gemacht haben. Darin leben sie viele Jahre.",
       "r": "",
       "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' width='64' height='64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' font-family='sans-serif'><ellipse cx='32' cy='42' rx='13' ry='17' fill='gray'/><circle cx='32' cy='22' r='7' fill='gray'/><path d='M32 26v32M27 18Q10 14 20 4q0 8 10 9M37 18q17-4 7-14q0 8-10 9M20 34l-12-6M19 44H6M22 54l-10 8M44 34l12-6M45 44h13M42 54l10 8'/></svg>"
      },
      {
-      "v": "Pilz: Ich bin kein Tier und keine Pflanze. Ich zersetze das Holz.",
+      "v": "Pilz: Ich bin kein Tier und keine Pflanze. Ich lebe im Holz und ernähre mich davon.",
       "r": "",
       "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' width='64' height='64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' font-family='sans-serif'><path d='M8 30q2-22 24-22t24 22z' fill='white'/><path d='M26 30q2 14-2 24h16q-4-10-2-24'/><path d='M4 56h56'/></svg>"
      },
@@ -512,7 +512,7 @@
     "art": "karten",
     "gr": "mittel",
     "stufe": "",
-    "saetze": 6,
+    "saetze": 7,
     "liste": [
      {
       "v": "steht tot",
@@ -583,6 +583,16 @@
       "v": "Krümel",
       "r": "",
       "bild": ""
+     },
+     {
+      "v": "Würmer",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Bakterien",
+      "r": "",
+      "bild": ""
      }
     ]
    },
@@ -590,7 +600,7 @@
     "id": "k4",
     "name": "Tafelbild",
     "art": "text",
-    "text": "Ein toter Baum lebt weiter\n\nsteht tot     liegt     morsch     Krümel\nSpecht        Pilze     Larven     Erde\n\nTotholz je Hektar: 2002 etwa 20 m³, 2022 etwa 29 m³ (auch dünnere Stücke mitgezählt)\n\nAm Weg sichern. Im Wald liegen lassen."
+    "text": "Ein toter Baum lebt weiter\n\nsteht tot: Specht, Eule, Fledermaus\nliegt: Pilze\nmorsch: Pilze, Käferlarven\nKrümel: Würmer, Bakterien\n\nTotholz je Hektar: 2002 etwa 20 m³, 2022 etwa 29 m³ (auch dünnere Stücke mitgezählt)\n\nAm Weg sichern. Im Wald liegen lassen."
    }
   ],
   "ziele": [
@@ -613,7 +623,7 @@
    "bs": [
     {
      "typ": "aufgabe",
-     "anw": "Untersuche beide Äste. Schreibe in die Tabelle.",
+     "anw": "Untersuche beide Äste. Kreise in jedem Feld das passende Wort ein.",
      "loesung": "",
      "niveau": 1,
      "z": 0,
@@ -628,29 +638,29 @@
        "morscher Ast"
       ],
       [
-       "Gewicht: leicht oder schwer?",
-       "",
-       ""
+       "Gewicht",
+       "leicht  /  schwer",
+       "leicht  /  schwer"
       ],
       [
-       "Drücken: hart oder weich?",
-       "",
-       ""
+       "Drücken",
+       "hart  /  weich",
+       "hart  /  weich"
       ],
       [
-       "Löcher?",
-       "",
-       ""
+       "Löcher",
+       "ja  /  nein",
+       "ja  /  nein"
       ],
       [
-       "Pilze?",
-       "",
-       ""
+       "Pilze",
+       "ja  /  nein",
+       "ja  /  nein"
       ],
       [
-       "Tiere?",
-       "",
-       ""
+       "Tiere",
+       "ja  /  nein",
+       "ja  /  nein"
       ]
      ],
      "zl": 6,
@@ -658,7 +668,7 @@
      "kopf": true,
      "zh": 16,
      "kh": 10,
-     "align": "links",
+     "align": "mitte",
      "breiten": "eigen",
      "spB": "60, 0, 0",
      "ganz": true,
@@ -668,7 +678,7 @@
     {
      "typ": "aufgabe",
      "anw": "Was ist am morschen Ast anders? Vermute, warum.",
-     "loesung": "Er ist oft weicher, hat Löcher oder Pilze. Pilze und Tiere bauen das Holz ab.",
+     "loesung": "Er ist oft weicher und hat Löcher oder Pilze. Vermutung: Pilze und Tiere bauen das Holz ab.",
      "niveau": 2,
      "z": 3,
      "lin": ""
@@ -761,7 +771,7 @@
    "bs": [
     {
      "typ": "aufgabe",
-     "anw": "Zeichne in jedes Feld den Baum. Schreibe darunter, wer jetzt darin lebt.",
+     "anw": "Ordne zuerst die Bildkarten. Schreibe in jedes Feld, wie es dem Baum geht. Zeichne ihn und schreibe, wer dort lebt.",
      "loesung": "",
      "niveau": 1,
      "z": 0,
@@ -769,24 +779,24 @@
     },
     {
      "typ": "zeichnen",
-     "titel": "1: steht tot\n2: liegt am Boden",
+     "titel": "1:\n2:",
      "n": 2,
-     "h": 58,
+     "h": 52,
      "fb": 0,
      "rahmen": "voll",
      "grund": "",
-     "z": 2,
+     "z": 3,
      "lin": "3"
     },
     {
      "typ": "zeichnen",
-     "titel": "3: ist morsch\n4: zerfällt zu Krümeln",
+     "titel": "3:\n4:",
      "n": 2,
-     "h": 58,
+     "h": 52,
      "fb": 0,
      "rahmen": "voll",
      "grund": "",
-     "z": 2,
+     "z": 3,
      "lin": "3"
     }
    ]

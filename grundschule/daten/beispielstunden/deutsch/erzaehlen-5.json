@@ -177,12 +177,12 @@
     "tz": [
      1
     ],
-    "lehrer": "Stellt die Dingekiste in die Mitte und zeigt: Pflaster, Fahrkarte, Stein, Knopf, Feder, Schlüssel.\n„Wählt euer Ding. Mitgebrachtes geht vor. Wer keins hat, nimmt eins aus der Kiste.“\nRuft die Kinder in Sechsergruppen zur Kiste, damit es kein Gedränge gibt.\nLässt jedes Kind dem Nachbarkind nur das Ding zeigen und eines sagen: „Mein Ding ist …“",
-    "kinder": "Schauen in die Kiste und wählen ein Ding.\nHalten ihr Ding in der Hand und befühlen es.\nSagen dem Nachbarkind: „Mein Ding ist ein Knopf.“\nÜberlegen still, ob ihnen dazu ein Augenblick einfällt.",
+    "lehrer": "Legt die Dinge aus der Kiste auf vier Tabletts in den Kreis und zeigt: Pflaster, Fahrkarte, Stein, Knopf, Feder, Schlüssel.\n„Wählt euer Ding. Mitgebrachtes geht vor. Wer keins hat, nimmt eins vom Tablett.“\nSchickt alle vier Sechsergruppen gleichzeitig, jede zu ihrem Tablett.\nLässt jedes Kind dem Nachbarkind nur das Ding zeigen und eines sagen: „Mein Ding ist …“",
+    "kinder": "Schauen auf ihr Tablett und wählen ein Ding.\nHalten ihr Ding in der Hand und befühlen es.\nSagen dem Nachbarkind: „Mein Ding ist ein Knopf.“\nÜberlegen still, ob ihnen dazu ein Augenblick einfällt.",
     "medien": [
      {
       "typ": "frei",
-      "name": "Dingekiste mit mindestens 40 Dingen, mitgebrachte Dinge der Kinder"
+      "name": "Dingekiste mit mindestens 40 Dingen, auf 4 Tabletts verteilt, mitgebrachte Dinge der Kinder"
      }
     ],
     "kommentar": "Ein Ding in der Hand weckt Erinnerungen und gibt Kindern, denen das Wochenende nichts hergibt, einen Anker. Erfundenes ist gleichwertig.",
@@ -359,7 +359,7 @@
     ]
    },
    {
-    "phase": "Anschluss: Noch einmal, neu erzählt",
+    "phase": "Anschluss: Noch einmal erzählt, als Standbild gespiegelt",
     "min": 12,
     "soz": [
      "pa"
@@ -367,13 +367,13 @@
     "ort": "am Platz",
     "methoden": [
      "Erzählen",
-     "Lerntempoduett"
+     "Standbild"
     ],
     "tz": [
      4
     ],
-    "lehrer": "Sagt: „Jetzt erzählt ihr noch einmal. Baut die Antwort gleich ein, bevor jemand fragen muss.“\nMacht es vor: „Ich stand am Meer, mit Mama. Da kam die Welle …“\nSchickt die Kinder mit Ding und Bild los: „Sucht ein Kind aus einer anderen Gruppe.“\nRuft nach 5 Minuten: „Tauschen.“ Hört bei mehreren Paaren mit und fragt: „Was ist heute neu dabei?“",
-    "kinder": "Überlegen kurz, welche Frage sie bekommen haben.\nSuchen ein neues Partnerkind.\nErzählen den Augenblick mit der Antwort eingebaut, zum Beispiel „Mit meinem Opa, am Teich …“\nHören zu und dürfen noch eine Frage stellen.",
+    "lehrer": "Sagt: „Jetzt erzählt ihr noch einmal. Baut die Antwort gleich ein, bevor jemand fragen muss. Das andere Kind stellt danach euren Augenblick als Standbild.“\nMacht es vor: „Ich stand am Meer, mit Mama. Da kam die Welle …“ Ein Kind stellt das Standbild, die Lehrkraft sagt „Genau so“ oder ändert die Haltung.\nSchickt die Kinder mit Ding und Bild los: „Sucht ein Kind aus einer anderen Gruppe.“\nRuft nach 4 Minuten: „Tauschen.“ Wer früh fertig ist, sucht ein weiteres Kind. Hört bei mehreren Paaren mit und fragt: „Was ist heute neu dabei?“",
+    "kinder": "Überlegen kurz, welche Frage sie bekommen haben.\nSuchen ein neues Partnerkind.\nErzählen den Augenblick mit der Antwort eingebaut, zum Beispiel „Mit meinem Opa, am Teich …“\nStellen als Zuhörende den gehörten Augenblick als Standbild. Die Erzählenden sagen „Genau so“ oder zeigen, was anders war.",
     "medien": [
      {
       "typ": "frei",
@@ -387,18 +387,18 @@
      {
       "typ": "werkz",
       "ref": "timer",
-      "name": "Timer, 5 Minuten je Runde"
+      "name": "Timer, 4 Minuten je Runde"
      }
     ],
-    "kommentar": "Zum zweiten Mal vor einem neuen Ohr wird aus der Antwort ein Teil der Erzählung. Erst hier lernen die Kinder, an die Zuhörenden zu denken.",
+    "kommentar": "Zum zweiten Mal vor einem neuen Ohr wird aus der Antwort ein Teil der Erzählung. Das Standbild zeigt den Erzählenden sofort, was beim Zuhören angekommen ist.",
     "kommentarAp": "Das Partnerkind ist frisch, so lohnt sich das Erzählen. Zu zweit fällt es vielen leichter als vor vielen.",
     "auftrag": [
-     "12 Minuten, 5 Minuten je Runde",
-     "Erzähle deinen Augenblick noch einmal. Die Antwort auf eine Frage kommt gleich mit hinein.",
+     "12 Minuten, 4 Minuten je Runde",
+     "Erzähle deinen Augenblick noch einmal. Stelle dann den Augenblick des anderen als Standbild.",
      "Zu zweit mit einem neuen Partner",
-     "Bild, Ding, Gedächtnis: welche Frage habe ich bekommen?",
-     "Fertig, wenn beide erzählt haben.",
-     "Das Partnerkind sagt, was es Neues erfahren hat.",
+     "Bild, Ding und deine eigene Erinnerung an die Frage",
+     "Fertig, wenn beide erzählt und beide ein Standbild gestellt haben.",
+     "Die Erzählenden sagen „Genau so“ oder zeigen, was anders war.",
      "Ding und Bild"
     ],
     "teile": [
@@ -470,7 +470,7 @@
     "kommentarAp": "Daumen statt Zensur: Jeder darf sich ehrlich einschätzen."
    }
   ],
-  "material": "1 Muschel, 1 Tuch\nDingekiste mit mindestens 40 sauberen, stumpfen Dingen (Pflaster original verpackt, alte Fahrkarten, Steine, Knöpfe, Federn, Schlüssel)\n24 A4-Blätter mit großem Rahmen, Buntstifte\nKlangschale oder Triangel, Timer\n1 Erzählstuhl, 6 m Schnur, 24 Klammern, 1 Schale",
+  "material": "1 Muschel, 1 Tuch\nDingekiste mit mindestens 40 sauberen, stumpfen Dingen (Pflaster original verpackt, alte Fahrkarten, Steine, Knöpfe, Federn, Schlüssel)\n24 A4-Blätter mit großem Rahmen (Vorlage mit dickem Stift selbst ziehen), Buntstifte\nKlangschale oder Triangel, Timer\n1 Erzählstuhl, 6 m Schnur, 24 Klammern, 1 Schale",
   "notizen": "Plan B\n– Wenige Dinge mitgebracht: Die Kiste reicht allein.\n– Ein Kind findet keinen Augenblick: Ding beschreiben oder gemeinsam einen erfinden.\n– Unruhe: Erzählrunde 1 auf zwei Kinder kürzen, die anderen in der zweiten Runde.\n\nErwartete Ergebnisse\n– Die Erzählung gilt, wenn man einen Augenblick erkennt und eine Frage beantwortet ist. Länge und Fehlerfreiheit zählen nicht.\n\nSchutz und Organisation\n– Belastende Erlebnisse (Unfall, Verlust, Streit) nicht vor der Gruppe vertiefen: freundlich zuhören, Gespräch danach anbieten.\n– Kein Kind muss Privates sagen. Ausgedachtes gilt.\n– Keine wertvollen Dinge annehmen.",
   "lernvoraussetzungen": "Die Kinder können kurz zuhören, ein Ding benennen und einfache Sätze mündlich bilden. Lesen und Schreiben sind nicht nötig. Manche erzählen ausführlich, andere nur mit Hilfe von Fragen oder mit Zeigen.",
   "lv": {
@@ -537,7 +537,7 @@
     "tage": 2
    },
    {
-    "t": "24 Blätter mit großem Rahmen kopieren, Karten drucken und schneiden",
+    "t": "Einen großen Rahmen auf ein A4-Blatt zeichnen und 26-mal kopieren, Karten drucken und schneiden",
     "tage": 1
    },
    {

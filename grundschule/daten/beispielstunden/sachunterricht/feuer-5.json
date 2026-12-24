@@ -221,7 +221,7 @@
     "tz": [
      2
     ],
-    "lehrer": "Legt Span und angeschwärzten Klotz nebeneinander: „Beide sind aus Holz. Warum brennt nur einer?“\nGibt 4 Minuten zu zweit.\nSammelt und hält fest: „Ob etwas brennt, hängt vom Stoff ab und von der Form. Der dünne Span wird durch ein Streichholz schnell heiß genug, der Klotz nicht.“\nFragt: „Und bei mehr Wärme?“",
+    "lehrer": "Legt Span und angeschwärzten Klotz nebeneinander: „Beide sind aus Holz. Warum brennt beim Streichholz nur einer?“\nGibt 4 Minuten zu zweit.\nSammelt und hält fest: „Ob etwas brennt, hängt vom Stoff ab und von der Form. Der dünne Span wird durch ein Streichholz schnell heiß genug, der Klotz nicht.“\nFragt: „Und bei mehr Wärme?“",
     "kinder": "Besprechen und vermuten: „Der Span ist dünn.“ „Beim Klotz muss die ganze Mitte heiß werden.“\nSagen: „Mit ganz viel Feuer brennt auch der Klotz.“\nSchreiben ihre Erklärung.",
     "medien": [
      {
@@ -308,7 +308,7 @@
      2,
      4
     ],
-    "lehrer": "Gibt jeder Gruppe ein Tablett mit Steinen, dünnen und dicken Stöckchen und einem Becher als „Wassereimer“: „Baut ein Lagerfeuer, das sicher ist und gut anbrennt. Gezündet wird nicht.“\nFragt an den Tabletts: „Was liegt innen unten? Warum?“ „Was fehlt noch zur Sicherheit?“\nSagt am Ende: „Am echten Feuer löscht man am Schluss die Glut.“",
+    "lehrer": "Gibt jeder Gruppe ein Tablett mit Steinen, dünnen und dicken Stöckchen und einem Becher als „Wassereimer“: „Baut ein Lagerfeuer, das sicher ist und gut anbrennt. Gezündet wird nicht.“\nFragt an den Tabletts: „Was liegt innen unten? Warum?“ „Was fehlt noch zur Sicherheit?“\nSagt am Ende: „Ein echtes Lagerfeuer machen nur Erwachsene, an einem erlaubten Platz. Am Schluss löschen sie die Glut.“",
     "kinder": "Legen den Steinring, schichten dünne Stöckchen innen unten und dicke außen und stellen den Becher daneben.\nBegründen: „Erst brennt das Dünne, das macht so viel Wärme, dass das Dicke anfängt.“\nZeichnen ihr Lagerfeuer ins Blatt und beschriften.",
     "medien": [
      {
@@ -654,7 +654,7 @@
     "id": "k5",
     "name": "Tafelbild und Erwartung",
     "art": "text",
-    "text": "Was fängt Feuer?\n\nUnsere Feuerregeln\nNur die Lehrkraft zündet an.\nWir bleiben hinter der Linie.\nLange Haare sind gebunden.\nDer Wassereimer steht bereit.\n\nErgebnis\nbrennt leicht: Zeitung, Holzspan, Baumwollfaden\nbrennt schwer: Holzklotz\nbrennt nicht: Kieselstein, Schraube\n\nOb etwas brennt, hängt vom Stoff ab und von der Form.\n\nZimmer-Check\nweg von der Kerze: Vorhang, Zeitung, Strohstern, Papiertüte, lange Haare, Stoffkissen\nkann bleiben: Steinplatte, Porzellanteller, Glas Wasser"
+    "text": "Was fängt Feuer?\n\nUnsere Feuerregeln\nNur die Lehrkraft zündet an.\nWir bleiben hinter der Linie.\nLange Haare sind gebunden.\nDer Wassereimer steht bereit.\n\nErgebnis\nbrennt leicht: Zeitung, Holzspan, Baumwollfaden\nbrennt schwer: Holzklotz\nbrennt nicht: Kieselstein, Schraube\n\nOb etwas brennt, hängt vom Stoff ab und von der Form.\n\nFlaschen und Kanister: Finger weg, Erwachsene holen.\n\nZimmer-Check\nweg von der Kerze: Vorhang, Zeitung, Strohstern, Papiertüte, lange Haare, Stoffkissen\nkann bleiben: Steinplatte, Porzellanteller, Glas Wasser"
    }
   ],
   "dida": {
@@ -741,7 +741,7 @@
     },
     {
      "typ": "aufgabe",
-     "anw": "Span und Klotz sind aus Holz. Warum brennt nur der Span? Schreibe mit „weil“.",
+     "anw": "Span und Klotz sind aus Holz. Warum brennt beim Streichholz nur der Span? Schreibe mit „weil“.",
      "z": 4,
      "lin": "3",
      "loesung": "Der Span brennt, weil er dünn ist. Ein Streichholz macht ihn schnell heiß genug."

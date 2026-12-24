@@ -214,7 +214,7 @@
      2,
      3
     ],
-    "lehrer": "Schreibt an, was die Bahnen zeigen, und fragt: „Wie bekommt man das durch Rechnen heraus?“\nVerteilt Blatt 1 und die Hilfekarten: „Zuerst allein an Aufgabe 1 und 2, dann vergleicht ihr in der Gruppe.“\nFragt in den Konferenzen: „Was bedeutet die 3 in 4,3 m? Und was die 4 in 3,48 m?“\nBittet jede Gruppe, sich auf den Weg zu einigen, an dem man den Fehler am besten sieht.",
+    "lehrer": "Schreibt an, wie lang die Bahnen sind, auch wenn die Werte verschieden sind, und fragt: „Wie bekommt man das durch Rechnen heraus?“\nVerteilt Blatt 1 und die Hilfekarten: „Zuerst allein an Aufgabe 1 und 2, dann vergleicht ihr in der Gruppe.“\nFragt in den Konferenzen: „Was bedeutet die 3 in 4,3 m? Und was die 4 in 3,48 m?“\nBittet jede Gruppe, sich auf den Weg zu einigen, an dem man den Fehler am besten sieht.",
     "kinder": "Rechnen allein: 348 cm + 430 cm = 778 cm, oder 3 m + 4 m und 48 cm + 30 cm, oder spaltenweise in der Stellentafel.\nZeigen sich die Wege und finden: „4,3 m sind 4 m und 3 dm, also 30 cm.“\nSehen am Fehler: „Bei 7,51 hat man 48 und 3 addiert.“",
     "medien": [
      {
@@ -293,6 +293,16 @@
      "Fertig, wenn alle vier Teile darauf sind.",
      "Lesen beim Rundgang",
      "Plakat „So passiert es nicht“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Zeigen den Fehler in der Stellentafel und vervollständigen den Satz „Die 3 in 4,3 m zählt …“."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Schreiben unter den Satz zusätzlich eine Regel, die auch für Gewichte gilt."
+     }
     ]
    },
    {
@@ -494,7 +504,7 @@
      {
       "v": "Null halten\nSchnur an die Null",
       "r": "",
-      "bild": "zeichen:holen"
+      "bild": "zeichen:fuehlen"
      },
      {
       "v": "Abrollen\nund schneiden",
@@ -589,7 +599,7 @@
    "reduktion": "Ausgewählt ist das Addieren mit ein und zwei Nachkommastellen, dazu eine Subtraktion. Zehntel und Hundertstel werden an Dezimetern und Zentimetern erlebt, die Wörter Zehntel und Hundertstel bleiben nebenbei. Die Vereinfachung, dass 3,48 m genau 348 cm sind, ist richtig, obwohl ein Messwert nie exakt ist.",
    "methodik": "Gemessen wird vor dem Rechnen, damit die Kinder ihre Wege selbst prüfen können. Die Rechenkonferenz folgt auf eine kurze Einzelarbeit, damit niemand nur zuhört. Das Plakat zwingt dazu, den Fehler in Worte zu fassen. Ein Merksatz an der Tafel allein würde die Vorstellung vom Komma als Trennstrich kaum ändern.",
    "diff": "Alle messen dieselben Schnüre und lösen dieselbe Kernaufgabe. Basiskinder haben die Hilfekarte mit der Zerlegung und rechnen in Zentimetern. Erweiterte Kinder rechnen auf zwei Wegen und erfinden mit der Erfinderkarte Trickfälle. Wer in der Konferenz 4,3 m nicht in Zentimeter umwandeln kann, bekommt die Stellentafel und das Maßband.",
-   "schwierig": "Gruppen messen 4 m 3 cm statt 4 m 30 cm: Die Bahn bleibt liegen und wird in Phase 3 mit den anderen verglichen. Kinder halten 3,48 m für länger als 4,3 m, weil 48 größer als 3 ist: Meterzahlen zuerst vergleichen und die Bahnen ansehen. Bei 2,60 m + 1,70 m entsteht 3,130 m: in Zentimetern nachrechnen und nach der Zahl der Meter in 130 cm fragen."
+   "schwierig": "Gruppen messen 4 m 3 cm statt 4 m 30 cm: Die Bahn bleibt liegen und wird in Phase 3 mit den anderen verglichen. Kinder halten die 48 für mehr als die 3 und addieren beide als gleiche Einheit: 48 cm und 30 cm am Maßband zeigen lassen. Bei 2,60 m + 1,70 m entsteht 3,130 m: in Zentimetern nachrechnen und nach der Zahl der Meter in 130 cm fragen."
   },
   "ziele": [
    "Der Schüler kann mit Schnur und Maßband auf wenige Zentimeter genau die Längen 3,48 m und 4,3 m ablegen.",
@@ -619,9 +629,9 @@
     },
     {
      "anw": "Trage beide Längen und die Summe in die Stellentafel ein.",
-     "loesung": "3,48 m: 3 | 4 | 8. 4,3 m: 4 | 3 | 0. Zusammen: 7 | 7 | 8, also 7,78 m.",
+     "loesung": "",
      "niveau": 0,
-     "z": 1,
+     "z": 0,
      "lin": "4",
      "typ": "aufgabe"
     },
@@ -635,21 +645,21 @@
       ],
       [
        "3,48 m",
-       "",
-       "",
-       ""
+       "[3]",
+       "[4]",
+       "[8]"
       ],
       [
        "4,3 m",
-       "",
-       "",
-       ""
+       "[4]",
+       "[3]",
+       "[0]"
       ],
       [
        "zusammen",
-       "",
-       "",
-       ""
+       "[7]",
+       "[7]",
+       "[8]"
       ]
      ],
      "zl": 4,
@@ -677,15 +687,15 @@
     {
      "anw": "Rechne in der kleineren Einheit: 2,5 kg + 0,75 kg und 5 € − 1,35 €.",
      "loesung": "2500 g + 750 g = 3250 g = 3,25 kg\n500 ct − 135 ct = 365 ct = 3,65 €",
-     "niveau": 2,
+     "niveau": 1,
      "z": 4,
      "lin": "k5",
      "typ": "aufgabe"
     },
     {
-     "anw": "Jonas Trick: Meter plus Meter, die Zahlen nach dem Komma auch. Prüfe 3,40 m + 4,35 m und 2,60 m + 1,70 m. Wann stimmt der Trick?",
+     "anw": "Jonas Trick: Meter plus Meter, dann die Zahlen nach dem Komma plus. Prüfe 3,40 m + 4,35 m und 2,60 m + 1,70 m. Wann stimmt der Trick?",
      "loesung": "Bei 3,40 m + 4,35 m stimmt er: 7,75 m. Bei 2,60 m + 1,70 m ergibt er 3,130 m, richtig sind 4,30 m. Er stimmt nur, wenn beide Zahlen gleich viele Stellen haben und hinten kein neuer Meter entsteht.",
-     "niveau": 3,
+     "niveau": 2,
      "z": 5,
      "lin": "4",
      "typ": "aufgabe"

@@ -219,8 +219,8 @@
      1,
      2
     ],
-    "lehrer": "Sammelt: „Was war bei B anders?“ Hält zwei Proben hoch und schreibt die Regel an: „Festspannen. Abfallholz darunter.“\nSagt: „Der Bohrer schneidet Späne heraus. Er trennt Holz ab.“\nVerteilt das Blatt „Ein Loch bohren“: Werkzeuge zuordnen, Schritte nummerieren, Toms Fehler erklären.\nRichtet an einem zweiten Tisch den Vorstechplatz ein und ruft die Paare nacheinander: Vorlage auf das Brettchen kleben, jedes Kind sticht seine Kreuze selbst unter Aufsicht.",
-    "kinder": "Erklären: „Das Holz darunter hält die Unterseite fest.“\nFüllen das Blatt aus und vergleichen mit dem Partnerkind.\nGehen paarweise zum Vorstechplatz, kleben ihre Vorlage auf und stechen die Punkte vor.",
+    "lehrer": "Sammelt: „Was war bei B anders?“ Hält zwei Proben hoch und schreibt die Regel an: „Festspannen. Abfallholz darunter.“\nSagt: „Der Bohrer schneidet Späne heraus. Er trennt Holz ab.“\nVerteilt das Blatt „Ein Loch bohren“: Werkzeuge zuordnen, Schritte nummerieren, Toms Fehler erklären.\nLässt jedes Kind am Platz seine Vorlage ausschneiden und mit Kreppband auf das Brettchen kleben. Sitzt selbst am Vorstechplatz mit 4 Vorstechern und ruft immer zwei Paare: Jedes Kind sticht seine Kreuze selbst unter Aufsicht.",
+    "kinder": "Erklären: „Das Holz darunter hält die Unterseite fest.“\nFüllen das Blatt aus und vergleichen mit dem Partnerkind.\nKleben am Platz ihre Vorlage auf, gehen mit dem Brettchen zum Vorstechplatz und stechen die Punkte vor.",
     "medien": [
      {
       "typ": "blatt",
@@ -239,7 +239,7 @@
      },
      {
       "typ": "frei",
-      "name": "Vorstechplatz mit 2 Vorstechern, 2 Unterlagen, Kreppband"
+      "name": "Vorstechplatz mit 4 Vorstechern und 4 Unterlagen; Scheren, Kreppband"
      }
     ],
     "kommentar": "Die Regel wird direkt nach der Beobachtung auf den Plan übertragen. Der Vorstechplatz nebenbei sorgt dafür, dass der Vorstecher nur unter Aufsicht benutzt wird und niemand beim Bohren warten muss.",
@@ -278,12 +278,12 @@
      3,
      4
     ],
-    "lehrer": "Gibt jedem Paar wieder Drillbohrer, Zwinge und Abfallbrettchen; jedes Kind hat sein eigenes Brettchen.\nSagt: „Ein Kind bohrt, eins prüft von der Seite. Nach zwei Löchern tauscht ihr. Versetzt das Brettchen, bis unter jedem Loch Holz liegt.“\nStellt für den 5-mm-Bohrer vier fertig bestückte Drillbohrer an einen eigenen Tisch.\nGeht herum, prüft Zwinge und Brille, fragt: „Liegt unter diesem Loch Holz?“\nKündigt nach 26 Minuten an: „Noch 10 Minuten.“ Lässt dann die Ränder der Löcher und Kanten schleifen und den Platz kehren.",
+    "lehrer": "Gibt jedem Paar wieder Drillbohrer, Zwinge und Abfallbrettchen; jedes Kind hat sein eigenes Brettchen.\nSagt: „Ein Kind bohrt, eins prüft von der Seite. Nach zwei Löchern tauscht ihr. Versetzt das Brettchen, bis unter jedem Loch Holz liegt.“\nStellt vier fertig mit dem 2-mm-Bohrer bestückte Drillbohrer für den kleinen Stern an einen eigenen Tisch.\nGeht herum, prüft Zwinge und Brille, fragt: „Liegt unter diesem Loch Holz?“\nKündigt nach 26 Minuten an: „Noch 10 Minuten.“ Lässt dann die Ränder der Löcher und Kanten schleifen und den Platz kehren.",
     "kinder": "Spannen ein, bohren senkrecht und wechseln die Rollen.\nVersetzen Zwinge und Abfallholz, wenn ein Kreuz nicht mehr unterlegt ist.\nZiehen die Vorlage ab, glätten die Löcher mit Schleifpapier.\nBringen Werkzeug zurück, zählen die Bohrer und kehren die Späne auf.",
     "medien": [
      {
       "typ": "frei",
-      "name": "je Kind 1 Sperrholzbrettchen 10 x 10 cm, 4 mm; je Paar Drillbohrer, Zwinge, Abfallbrettchen; 4 Drillbohrer mit 5 mm; Schleifpapier, Handfeger"
+      "name": "je Kind 1 Sperrholzbrettchen 10 x 10 cm, 4 mm; je Paar Drillbohrer, Zwinge, Abfallbrettchen; 4 Drillbohrer mit 2 mm; Schleifpapier, Handfeger"
      },
      {
       "typ": "werkz",
@@ -308,7 +308,7 @@
      },
      {
       "n": "Erweitert",
-      "t": "Großer Wagen: sechs Löcher mit 5 mm und eines mit 3 mm. Wer fertig ist, erklärt an einem Brett, warum ein Stern kleiner ist."
+      "t": "Großer Wagen: sechs Löcher mit 3 mm und eines mit 2 mm. Wer fertig ist, erklärt an einem Brett, warum ein Stern kleiner ist."
      }
     ]
    },
@@ -338,9 +338,9 @@
     "kommentar": "Die Kinder prüfen ihr eigenes Ergebnis am selben Merkmal wie am Anfang. Der Blick in die Steinzeit zeigt, dass Werkzeuge weiterentwickelt wurden."
    }
   ],
-  "material": "Je Kind: 1 Brettchen Pappelsperrholz 10 x 10 cm, 4 mm (24 Stück und 6 Reserve), 1 Schutzbrille, Schleifpapier\nJe Paar (12): 1 Probeholz 12 x 8 cm mit Kreuzen A und B, 1 Abfallbrettchen 10 mm, 1 Stützleiste 10 mm, 1 Zwinge, 1 Drillbohrer mit 3-mm-Bohrer, 1 Lupe\nZusätzlich: 4 Drillbohrer mit 5-mm-Bohrer, Ersatzbohrer, 2 Vorstecher und Unterlagen, Kreppband, Scheren, Handfeger und Kehrblech\nLehrkraft: 2 Lochproben (eine mit, eine ohne Unterlage gebohrt), 1 fertiges Sternenbrett",
+  "material": "Je Kind: 1 Brettchen Pappelsperrholz 10 x 10 cm, 4 mm (24 Stück und 6 Reserve), 1 Schutzbrille, Schleifpapier\nJe Paar (12): 1 Probeholz 12 x 8 cm mit Kreuzen A und B, 1 Abfallbrettchen 10 mm, 1 Stützleiste 10 mm, 1 Zwinge, 1 Drillbohrer mit 3-mm-Bohrer, 1 Lupe\nZusätzlich: 4 Drillbohrer mit 2-mm-Bohrer, Ersatzbohrer, 4 Vorstecher und Unterlagen, Kreppband, Scheren, Handfeger und Kehrblech\nLehrkraft: 2 Lochproben (eine mit, eine ohne Unterlage gebohrt), 1 fertiges Sternenbrett",
   "notizen": "Plan B\n– Zeit knapp: Blatt nur Aufgaben 1 und 2; Sternbild auf die ersten drei Löcher und den Rest in der nächsten Stunde.\n– Ausreißen in der Probe kaum sichtbar: mit der Lupe und dem Fingernagel vergleichen, vorbereitete Lochproben danebenlegen. Die Unterlage schützt auch den Tisch.\nErwartetes Ergebnis\n– Unter A stehen Fasern ab oder die unterste Schicht ist aufgeplatzt, unter B ist der Rand glatter.\nSicherheit\n– Vorstechen nur am Vorstechplatz. Schutzbrille beim Bohren, lange Haare zusammen, Werkstück nie in der Hand halten.\n– Bohrer mit der Spitze nach unten tragen, abgelegt liegt er mitten auf dem Tisch. Bohrer am Ende zählen.",
-  "sachanalyse": "Bohren als Trennen\n– Beim Bohren wird vom Werkstück etwas abgetrennt, es entstehen Späne; das gehört zum Trennen [[dg202038]]\n– Die Schneide an der Bohrerspitze trennt die Späne heraus, eine Rille befördert sie aus dem Loch [[prsu13 122]]\n– Ein Drillbohrer dreht sich durch eine schraubenförmige Triebstange schnell [[dwdrill]]\nSo gelingt das Loch\n– Durchbohrungen reißen unten weniger aus, wenn auf einer Unterlage gebohrt wird [[lihhwz]]\n– Das Werkstück wird eingespannt oder mit einer Zwinge am Tisch fixiert [[lihhwz]]\n– Auf den Vorstecher wird nie mit dem Hammer geschlagen [[lihhwz]]\n– Der Vorstecher verlangt Aufsicht und eine eigene Belehrung [[swk 39–43]]\nWerkzeug früher und heute\n– Schon in der Steinzeit gab es Handbohrer mit abgeschlagenem Stein; heutige Schneiden sind schärfer und haltbarer [[prsu13 122]]\n– Die Tischbohrmaschine ist in der Handreichung ein Arbeitsmittel für Lehrende [[swk 28]]",
+  "sachanalyse": "Bohren als Trennen\n– Beim Bohren wird vom Werkstück etwas abgetrennt, es entstehen Späne; das gehört zum Trennen [[dg202038]]\n– Die Schneide an der Bohrerspitze trennt die Späne heraus, eine Rille befördert sie aus dem Loch [[prsu13 122]]\n– Ein Drillbohrer dreht sich durch eine schraubenförmige Triebstange schnell [[dwdrill]]\nSo gelingt das Loch\n– Durchbohrungen reißen unten weniger aus, wenn auf einer Unterlage gebohrt wird [[lihhwz]]\n– Beim Bohren mit der Handbohrmaschine wird das Werkstück eingespannt oder mit einer Zwinge am Tisch fixiert [[lihhwz]]\n– Auf den Vorstecher wird nie mit dem Hammer geschlagen [[lihhwz]]\n– Der Vorstecher verlangt Aufsicht und eine eigene Belehrung [[swk 39–43]]\nWerkzeug früher und heute\n– Schon in der Steinzeit gab es Handbohrer mit abgeschlagenem Stein; heutige Schneiden sind schärfer und haltbarer [[prsu13 122]]\n– Die Tischbohrmaschine ist in der Handreichung ein Arbeitsmittel für Lehrende [[swk 28]]",
   "lernvoraussetzungen": "Die Kinder haben Zwinge und Schleifpapier schon benutzt und kennen die Werkraumregeln. Sie können nach einer Vorlage arbeiten und sich die Arbeit zu zweit teilen. Den Drillbohrer kennen viele noch nicht.",
   "lv": {
    "vw": [
@@ -427,7 +427,7 @@
   },
   "vorher": [
    {
-    "t": "Probelauf mit genau diesem Sperrholz und Drillbohrer: ein Loch über einer 4 cm breiten Lücke, eines auf Abfallholz, beide mit gleichem, mäßigem Druck. Unten muss der Unterschied mit dem Finger fühlbar sein, sonst einen 5-mm-Bohrer für die Probe nehmen",
+    "t": "Probelauf mit genau diesem Sperrholz und Drillbohrer: ein Loch über einer 4 cm breiten Lücke, eines auf Abfallholz, beide mit gleichem, mäßigem Druck. Unten muss der Unterschied mit dem Finger fühlbar sein, sonst den dicksten Bohrer nehmen, der in den Drillbohrer passt",
     "tage": 7
    },
    {
@@ -461,7 +461,7 @@
   ],
   "dida": {
    "exemplar": "Das Bohren durch dünnes Sperrholz steht für alle Arbeiten, bei denen ein Werkzeug ein Material durchstößt. Die Kinder lernen daran, ein Werkstück so zu lagern, dass nicht nur die sichtbare Seite gelingt. Die Frage „Was liegt darunter?“ begegnet ihnen beim Sägen, Lochen und Nageln wieder.",
-   "gegenwart": "Gebohrte Löcher kennen die Kinder von Regalen, Spielzeug und Vogelhäusern. Viele haben gesehen, wie Erwachsene mit dem Akkuschrauber bohren, aber wenige durften selbst ein Loch machen. Das Sternenbrett nehmen sie mit nach Hause.",
+   "gegenwart": "Gebohrte Löcher kennen die Kinder von Regalen, Spielzeug und Vogelhäusern. Vielleicht haben sie zugesehen, wie jemand mit dem Akkuschrauber bohrt. Heute machen sie selbst ein Loch. Das Sternenbrett nehmen sie mit nach Hause.",
    "zukunft": "Das Festspannen und Unterlegen ist Voraussetzung für das Bohren an der Tischbohrmaschine, die vorerst die Lehrkraft bedient. Auch das Laubsägen von Innenformen beginnt mit einem sauber gebohrten Loch. Wer senkrecht bohren kann, kann später passgenau fügen.",
    "struktur": "Die Schneide trennt, die Rille fördert die Späne nach oben. Am Ende des Lochs drückt der Bohrer die unterste Holzschicht nach außen. Liegt Holz darunter, stützt es diese Schicht; ohne Unterlage kann sie abreißen. Die Zwinge verhindert, dass sich das Werkstück mitdreht oder hüpft.",
    "zugang": "Zwei Löcher, die oben gleich und unten verschieden aussehen, werfen die Frage auf. Die Kinder beantworten sie mit den eigenen Händen an zwei Löchern auf demselben Holz. Das Sternbild gibt dem Bohren danach ein Ziel, das man vor dem Fenster leuchten sieht.",
@@ -619,7 +619,7 @@
    "bs": [
     {
      "typ": "text",
-     "text": "Große Kreise bohrst du mit dem 5-mm-Bohrer. Der kleine Kreis ist der schwächste Stern: Nimm den 3-mm-Bohrer. Schneide aus, klebe fest, stich ein.",
+     "text": "Große Kreise bohrst du mit dem 3-mm-Bohrer. Der kleine Kreis ist der schwächste Stern: Nimm den 2-mm-Bohrer. Schneide aus, klebe fest, stich ein.",
      "align": "links",
      "gr": "normal",
      "zeilenNr": false

@@ -146,12 +146,12 @@
      1,
      2
     ],
-    "lehrer": "Gibt jeder Gruppe einen Becher Wasser, der seit dem Morgen draußen oder am offenen Fenster stand, ein Thermometer und einen Zettel mit zwei Feldern.\nMacht vor: Thermometerspitze in die geschlossene Faust, langsam bis 60 zählen, ablesen. Dann in das Wasser, wieder bis 60.\nSagt: „Vermutet zuerst: Wo wird die Zahl größer?“\nFragt an den Tischen: „Wer macht hier Wärme? Und wer nicht?“\nSammelt die Zahlen von zwei Gruppen an der Tafel.",
-    "kinder": "Vermuten, messen reihum die Faust und das Wasser, lesen die Zahlen ab und schreiben beide auf.\nSagen: „In meiner Faust ist es warm. Das Wasser ist so kalt wie draußen.“\nFassen den Becher kurz an und vergleichen mit ihrer Hand.",
+    "lehrer": "Gibt jeder Gruppe einen Becher Wasser, der seit dem Morgen draußen oder am offenen Fenster stand, ein Thermometer und einen Zettel mit den Feldern „Faust“ und „Wasser“.\nVerteilt vier Aufgaben: halten, bis 60 zählen, ablesen, aufschreiben. Nach der ersten Messung wird weitergegeben.\nMacht vor: Den Fühler locker in die geschlossene Faust legen, langsam bis 60 zählen, ablesen. Dann den Fühler ins Wasser, wieder bis 60.\nSagt: „Vermutet zuerst: Wo wird die Zahl größer?“\nFragt an den Tischen: „Wer macht hier Wärme? Und wer nicht?“\nSammelt die Zahlen von zwei Gruppen an der Tafel.",
+    "kinder": "Vermuten, messen erst in der Faust und dann im Wasser, jedes Kind mit seiner Aufgabe, und schreiben beide Zahlen auf.\nSagen: „In meiner Faust ist es warm. Das Wasser ist viel kälter.“\nFassen den Becher kurz an und vergleichen mit ihrer Hand.",
     "medien": [
      {
       "typ": "frei",
-      "name": "je Gruppe ein Becher mit 0,2 l Wasser von draußen, ein Digitalthermometer, Zettel, Küchentuch"
+      "name": "je Gruppe ein Becher mit 0,2 l Wasser von draußen, ein Digitalthermometer mit stumpfem Fühler, Zettel, Küchentuch"
      },
      {
       "typ": "werkz",
@@ -172,11 +172,11 @@
     "teile": [
      {
       "n": "Basis",
-      "t": "Hält das Thermometer in der Faust und legt danach das passende Zahlenkärtchen auf den Zettel."
+      "t": "Hält den Fühler in der Faust oder ins Wasser, sucht zur Zahl auf der Anzeige das passende Zahlenkärtchen und legt es auf den Zettel."
      },
      {
       "n": "Erweitert",
-      "t": "Liest die Wasserzahl ab, schreibt beide Zahlen auf und sagt, welche größer ist und warum."
+      "t": "Liest die Anzeige selbst ab, schreibt beide Zahlen auf und sagt, welche größer ist und wer die Wärme macht."
      }
     ]
    },
@@ -220,8 +220,8 @@
      3,
      2
     ],
-    "lehrer": "Zeigt das große Querschnittbild und liest die sechs Plätze vor.\nGibt jedem Paar einen Satz Tierkarten: „Lest den Satz und legt das Tier zu seiner Zahl.“\nVerteilt das Blatt. „Schreibt das Tier in die Zeile und ob es starrt oder schläft.“\nFragt beim Igel: „Macht der Igel selbst Wärme?“\nHilft bei der Schnecke: „Sie kann nicht laufen und kein Haus bauen, sie verschließt ihres.“",
-    "kinder": "Lesen die Karten, legen sie zu den Zahlen, schreiben die Namen auf und entscheiden „starrt“ oder „schläft“.\nErklären: „Der Igel schläft. Er kann sich selbst wieder warm machen.“",
+    "lehrer": "Zeigt das große Querschnittbild und liest die sechs Plätze vor.\nGibt jedem Paar einen Satz Tierkarten: „Lest den Satz, findet den Platz im Bild und schreibt die Zahl mit dem Finger auf die Karte.“\nVerteilt das Blatt. „Schreibt das Tier in die Zeile und ob es starr ist oder schläft.“\nFragt beim Igel: „Macht der Igel selbst Wärme?“\nHilft bei der Schnecke: „Sie kann nicht laufen und kein Haus bauen, sie verschließt ihres.“",
+    "kinder": "Lesen die Karten, suchen zu jeder den Platz und seine Zahl, schreiben die Namen auf und entscheiden „starr“ oder „schläft“.\nErklären: „Der Igel schläft. Er kann sich selbst wieder warm machen.“",
     "medien": [
      {
       "typ": "blatt",
@@ -242,7 +242,7 @@
     "kommentar": "Das Bild ordnet das Wissen nach Orten. Der Igel als Prüffall zwingt dazu, Winterschlaf und Winterstarre wirklich zu unterscheiden.",
     "auftrag": [
      "12 Minuten",
-     "Legt jedes Tier in sein Versteck und schreibt es auf.",
+     "Findet für jedes Tier das Versteck und schreibt es auf.",
      "Zu zweit",
      "Tierkarten mit Satz, Bild an der Tafel",
      "Fertig, wenn sechs Zeilen gefüllt sind.",
@@ -252,7 +252,7 @@
     "teile": [
      {
       "n": "Basis",
-      "t": "Bekommt die Karten mit dem Versteckwort, legt das Tier, schreibt den Namen und sagt zu dem Tier „starr“ oder „Schlaf“."
+      "t": "Bekommt die Karten mit dem Versteckwort, sucht das Wort im Bild, schreibt den Namen zur Zahl und sagt zu dem Tier „starr“ oder „Schlaf“."
      },
      {
       "n": "Erweitert",
@@ -306,7 +306,7 @@
     3,
     2
    ],
-   "lehrer": "Nennt zwei neue Tiere: Marienkäfer und Fuchs.\nFragt: „Starrt es oder bleibt es wach? Woran erkennt ihr es?“",
+   "lehrer": "Nennt zwei neue Tiere: Marienkäfer und Fuchs.\nFragt: „Wird es starr oder bleibt es wach? Woran erkennt ihr es?“",
    "kinder": "Überlegen zu zweit und begründen: Der Marienkäfer ist ein Insekt und wird starr. Der Fuchs hat ein dickes Fell und bleibt wach.",
    "medien": [],
    "kommentar": "Lohnt sich, wenn die Paare früh fertig sind. Die Kinder wenden die Unterscheidung auf unbekannte Tiere an."
@@ -319,14 +319,14 @@
    "zugang": "Ein scheinbar toter Frosch macht die Sache fragwürdig. Die Messung in Faust und Becher macht den Unterschied zwischen eigener und fremder Wärme sichtbar, ohne ein Tier zu stören.",
    "reduktion": "Ausgewählt ist die Winterstarre im Vergleich mit dem Winterschlaf des Igels. Winterruhe und Zugvögel bleiben weg. „Macht keine eigene Wärme“ ersetzt das Wort wechselwarm; das ist richtig, weil diese Tiere ihre Temperatur kaum selbst regeln, auch wenn sie sich in die Sonne legen können.",
    "bildung": "Bildungsinhalt ist, dass Tiere auf verschiedene Weise mit Kälte leben und dass Stillsein kein Totsein bedeutet. Die Kinder erfahren sich als warme Wesen und lernen, dass man andere Lebewesen nicht an sich selbst messen kann.",
-   "lernaufgabe": "„Findet für sechs Tiere das Winterversteck und entscheidet: starrt es oder schläft es?“ Die Kinder lesen Hinweise, vergleichen mit ihrer Messung und streiten über den Igel. So wird aus Wissen eine Entscheidung.",
+   "lernaufgabe": "„Findet für sechs Tiere das Winterversteck und entscheidet: ist es starr oder schläft es?“ Die Kinder lesen Hinweise, vergleichen mit ihrer Messung und streiten über den Igel. So wird aus Wissen eine Entscheidung.",
    "momente": "Beim Messen: Sagt das Kind, wer Wärme macht, oder nur, welche Zahl größer ist? Beim Igel: Begründet es mit der eigenen Heizung? In der Reflexion: Nennt es bei der Eidechse Kraft und fehlendes Futter?",
-   "methodik": "Erst wird gemessen und dann gespielt, damit das Rollenspiel auf einer Erfahrung ruht. Ein Becher Wasser ersetzt das Tier, denn lebende Frösche darf man weder stören noch kühlen. Das Querschnittbild statt einer Tabelle zeigt, wo die Tiere wirklich sind.",
+   "methodik": "Erst wird gemessen und dann gespielt, damit das Rollenspiel auf einer Erfahrung ruht. Ein Becher Wasser ersetzt das Tier, denn lebende Frösche darf man weder stören noch kühlen. Das Querschnittbild zeigt zu jeder Zeile der Tabelle den Ort, so bleibt das Versteck anschaulich.",
    "diff": "Alle messen, spielen und ordnen sechs Tiere zu. Basis hat Zahlenkärtchen und Karten mit dem Versteckwort, Erweitert liest selbst ab, löst Rätselkarten und erklärt die Eidechse. Wer beim Lesen der ersten Karte stockt, bekommt die Basiskarten.",
    "schwierig": "Kinder halten die Starre für Schlaf: nach der eigenen Wärme fragen. Sie meinen, Frost sei für alle gleich gefährlich: an den Menschen mit Jacke erinnern. Die Zahlen im Becher ändern sich schnell: den Becher erst unmittelbar vor dem Messen ausgeben."
   },
-  "material": "Lehrkraft: braunes Tuch, Schale, Magnete, Klebeband\nJe Gruppe (6): Becher mit 0,2 l Wasser, Digitalthermometer (kein Glas, kein Quecksilber), Messzettel mit zwei Feldern, Küchentuch\nJe Kind: Blatt „Winterquartiere“, Bleistift\nJe Paar: 1 Satz Tierkarten (Basis oder Rätsel)\nTafelbild: Blatt-Zeichnung vergrößert kopiert (A3)",
-  "notizen": "Plan B\n– Keine Kälte draußen: Becher 30 Minuten in den Kühlschrank stellen.\n– Zu wenig Thermometer: eine Messung für alle an der Dokumentenkamera.\nErwartetes Ergebnis\n– Faust etwa 30 bis 35 Grad, Wasser nahe der Außentemperatur, je nach Tag.\n– 1 Frosch, 2 Erdkröte, 3 Waldeidechse, 4 Weinbergschnecke, 5 Zitronenfalter, 6 Igel. Nur der Igel schläft, die fünf anderen starren.\n– Viele Tiere nutzen auch andere Verstecke.\nSicherheit\n– Keine Tiere suchen oder ausgraben. Verschüttetes Wasser sofort wischen.",
+  "material": "Lehrkraft: braunes Tuch, Schale, Magnete, Klebeband\nJe Gruppe (6): Becher mit 0,2 l Wasser, Digitalthermometer mit stumpfem Fühler, Messbereich ab minus 10 Grad (kein Einstichthermometer, kein Fieberthermometer, kein Glas), Messzettel mit zwei Feldern, Küchentuch\nJe Kind: Blatt „Winterquartiere“, Bleistift\nJe Paar: 1 Satz Tierkarten (Basis oder Rätsel)\nTafelbild: Blatt-Zeichnung vergrößert kopiert (A3)",
+  "notizen": "Plan B\n– Keine Kälte draußen: Becher 30 Minuten in den Kühlschrank stellen. Bei Frost erst morgens hinausstellen, damit das Wasser nicht gefriert.\n– Zu wenig Thermometer: eine Messung für alle an der Dokumentenkamera.\nErwartetes Ergebnis\n– Faust meist etwa 28 bis 35 Grad (außen ist die Haut kühler als der Körper innen), Wasser nahe der Außentemperatur.\n– 1 Frosch, 2 Erdkröte, 3 Waldeidechse, 4 Weinbergschnecke, 5 Zitronenfalter, 6 Igel. Nur der Igel schläft, die fünf anderen sind starr.\n– Viele Tiere nutzen auch andere Verstecke.\nSicherheit\n– Keine Tiere suchen oder ausgraben. Der Fühler gehört nur in die eigene Faust und ins Wasser, nicht in Mund oder Ohr. Verschüttetes Wasser sofort wischen.",
   "sachanalyse": "Kalt wie die Umgebung\n– Bei wechselwarmen Tieren wie dem Frosch passt sich die Körpertemperatur an die Außentemperatur an [[hdw 9]]\n– Wird es draußen kalt, fallen sie in eine Winterstarre, die man leicht mit einem toten Tier verwechseln könnte [[hdw 9]]\n– Atmung und Herzschlag sind dann extrem niedrig, der Energieverbrauch ist ganz stark heruntergefahren [[hdw 9]]\n– Die Tiere haben keine großen Energiereserven und können sich ohne Sonne nicht aufwärmen [[hdw 9]]\n– In Winterstarre fallen Amphibien und Reptilien, sie können selbst nichts für ihren Wärmehaushalt tun [[nabuwi]]\nVerstecke gegen den Frost\n– Die Tiere verbringen den Winter regungslos und vor Frost geschützt in Baumstämmen, Erdlöchern, Spalten oder wie der Frosch im Schlamm [[hdw 9]]\n– Manche Tiere in Winterstarre haben eine Art Frostschutzmittel im Blut [[hdw 9]]\n– Der Zitronenfalter verharrt an einem Ast oder im Laub in Winterstarre [[lfuadv]]\nZum Vergleich: eigene Wärme\n– Der menschliche Körper ist normalerweise ungefähr 37 Grad warm [[hdw 2]]\n– Beim Igel sinkt die Körpertemperatur im Winterschlaf von 36 Grad auf ein bis acht Grad [[nabuwi]]",
   "lernvoraussetzungen": "Die Kinder wissen, dass es im Winter kalt wird und manche Tiere sich verstecken. Sie lesen kurze Sätze, schreiben Tiernamen ab und lesen Zahlen bis 100 ab.",
   "lv": {
@@ -404,7 +404,7 @@
     "tage": 0
    },
    {
-    "t": "Messzettel mit den Feldern „Faust“ und „Wasser“ schneiden, für die Basis Zahlenkärtchen von 0 bis 36 bereitlegen.",
+    "t": "Messzettel mit den Feldern „Faust“ und „Wasser“ schneiden, für die Basis Zahlenkärtchen von 0 bis 40 bereitlegen.",
     "tage": 1
    }
   ],
@@ -470,7 +470,7 @@
      {
       "v": "Waldeidechse: Ich stecke in der Spalte.",
       "r": "",
-      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' width='64' height='64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' font-family='sans-serif'><path d='M4 46Q14 52 22 42Q28 30 40 26Q48 16 56 18Q64 22 58 28Q52 32 46 32Q42 44 30 44Q20 56 4 46Z' fill='gray' stroke-width='2'/><path d='M27 36l-9-7l-5 2M38 27l-4-10l-7-2M34 43l4 10l7 1M45 33l10 5l2 7'/><circle cx='54' cy='22' r='2' fill='black'/></svg>"
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 64' width='100' height='64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M4 52Q22 58 34 42Q40 30 56 28Q66 26 72 24Q80 14 92 20Q99 24 92 29Q82 34 74 34Q68 44 52 43Q42 42 38 46Q24 66 4 52Z' fill='silver'/><path d='M46 30l-6-12l-9-2M31 16l1-6M31 16l-6 2M66 27l4-13l9-4M79 10l2-5M79 10l5 3M45 43l-3 12l-9 3M33 58l-2 5M33 58l-6-1M65 39l7 12l10 2M82 53l5-4M82 53l3 6'/><circle cx='86' cy='22' r='2' fill='black'/></svg>"
      },
      {
       "v": "Weinbergschnecke: Ich grabe mich in die Erde ein.",
@@ -510,10 +510,10 @@
      {
       "v": "Waldeidechse: Zwischen zwei Steinen ist für mich Platz.",
       "r": "",
-      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' width='64' height='64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' font-family='sans-serif'><path d='M4 46Q14 52 22 42Q28 30 40 26Q48 16 56 18Q64 22 58 28Q52 32 46 32Q42 44 30 44Q20 56 4 46Z' fill='gray' stroke-width='2'/><path d='M27 36l-9-7l-5 2M38 27l-4-10l-7-2M34 43l4 10l7 1M45 33l10 5l2 7'/><circle cx='54' cy='22' r='2' fill='black'/></svg>"
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 64' width='100' height='64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M4 52Q22 58 34 42Q40 30 56 28Q66 26 72 24Q80 14 92 20Q99 24 92 29Q82 34 74 34Q68 44 52 43Q42 42 38 46Q24 66 4 52Z' fill='silver'/><path d='M46 30l-6-12l-9-2M31 16l1-6M31 16l-6 2M66 27l4-13l9-4M79 10l2-5M79 10l5 3M45 43l-3 12l-9 3M33 58l-2 5M33 58l-6-1M65 39l7 12l10 2M82 53l5-4M82 53l3 6'/><circle cx='86' cy='22' r='2' fill='black'/></svg>"
      },
      {
-      "v": "Weinbergschnecke: Ich schließe die Tür meines Hauses mit einem Deckel.",
+      "v": "Weinbergschnecke: Ich grabe mich ein und mache mein Haus mit einem Deckel zu.",
       "r": "",
       "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' width='64' height='64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' font-family='sans-serif'><path d='M4 52h50q8-2 6-14l-2-8' stroke-width='5'/><circle cx='28' cy='32' r='19' fill='white'/><path d='M28 32q6-2 5 5q-3 8-11 3q-6-8 2-15q10-7 17 3q5 10-3 17'/><path d='M58 30l-5-12M58 30l5-12'/></svg>"
      },
@@ -566,7 +566,7 @@
     },
     {
      "typ": "aufgabe",
-     "anw": "Schreibe zu jeder Zahl das Tier. Schreibe dann: starrt oder schläft.",
+     "anw": "Schreibe zu jeder Zahl das Tier. Schreibe dann: starr oder schläft.",
      "loesung": "",
      "niveau": 1,
      "z": 0,
@@ -578,32 +578,32 @@
       [
        "Zahl",
        "Tier",
-       "starrt oder schläft?"
+       "starr oder schläft?"
       ],
       [
        "1",
        "[Frosch]",
-       "[starrt]"
+       "[starr]"
       ],
       [
        "2",
        "[Erdkröte]",
-       "[starrt]"
+       "[starr]"
       ],
       [
        "3",
        "[Waldeidechse]",
-       "[starrt]"
+       "[starr]"
       ],
       [
        "4",
        "[Weinbergschnecke]",
-       "[starrt]"
+       "[starr]"
       ],
       [
        "5",
        "[Zitronenfalter]",
-       "[starrt]"
+       "[starr]"
       ],
       [
        "6",

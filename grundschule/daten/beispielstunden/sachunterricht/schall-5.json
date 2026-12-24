@@ -61,7 +61,7 @@
      "subj": "Der Schüler",
      "bed": "mit Bildkarten oder auf dem Blatt",
      "mass": "in der richtigen Reihenfolge",
-     "inhalt": "die Stationen vom Trommelfell der Trommel bis zum Gehirn",
+     "inhalt": "die Stationen vom Trommelschlag bis zum Gehirn",
      "op": "ordnen"
     },
     "th": [
@@ -173,8 +173,8 @@
     "tz": [
      2
     ],
-    "lehrer": "Bildet zwei Ketten zu je elf Kindern, verteilt die Rollenkarten in der Reihenfolge und macht jede Bewegung einmal vor. Zwei Kinder prüfen mit der Lösung.\nSagt: „Ein Modell: Bis zur Schnecke wird gewackelt und getippt, ab dem Hörnerv nur noch die Hand gedrückt. Das Gehirn dreht sich um und rät: Trommel oder Triangel?“\nLässt in der zweiten Runde ein Kind in der Kette sich setzen: „Was weiß das Gehirn jetzt?“",
-    "kinder": "Halten die Rollenkarte und geben das Zeichen weiter: zweimal langsam tippen für die Trommel, viele Male schnell für die Triangel.\nDas Gehirn nennt, was es gemerkt hat.\nBei der Lücke rufen sie: „Es kommt nichts mehr an!“",
+    "lehrer": "Bildet zwei Ketten zu je elf Kindern, verteilt die Rollenkarten in der Reihenfolge und macht jede Bewegung einmal vor. Zwei Kinder prüfen mit der Lösung.\nZeigt dem Startkind jeder Kette heimlich auf die Trommel oder die Triangel.\nSagt: „Ein Modell: Bis zur Schnecke wird gewackelt und getippt, ab dem Hörnerv nur noch die Hand gedrückt. Das Gehirn dreht sich um und rät: Trommel oder Triangel?“\nDas Gehirn schaut wieder nach vorn. Lässt in der zweiten Runde ein Kind in der Kette sich setzen: „Was weiß das Gehirn jetzt?“",
+    "kinder": "Halten die Rollenkarte und geben das Zeichen weiter: Jede Station macht ihre Bewegung und tippt das nächste Kind im selben Takt an, zweimal langsam für die Trommel, viele Male schnell für die Triangel.\nDas Gehirn nennt, was es gemerkt hat.\nBei der Lücke rufen sie: „Es kommt nichts mehr an!“",
     "medien": [
      {
       "typ": "karten",
@@ -330,7 +330,7 @@
      ]
     },
     {
-     "t": "Nur das Gehirn hört, das Ohr ist ein Loch.",
+     "t": "Der Ton kommt gleich zum Gehirn, nur das Gehirn nimmt ihn wahr.",
      "b": [
       "boeschl18",
       "128"
@@ -368,6 +368,10 @@
     "tage": 1
    },
    {
+    "t": "Für die Reserve 12 Papierkegel aus A4 rollen, kleben und an der Spitze eine kleine Öffnung schneiden",
+    "tage": 1
+   },
+   {
     "t": "Rollenkarten zweimal, Bildkarten sechsmal drucken und schneiden, Blatt kopieren",
     "tage": 1
    },
@@ -386,12 +390,12 @@
     "saetze": 2,
     "liste": [
      {
-      "v": "Trommel: Zeichen starten",
+      "v": "Trommel: heimlich gezeigtes Zeichen starten",
       "r": "",
       "bild": ""
      },
      {
-      "v": "Luft: hin und her wackeln",
+      "v": "Luft: hin und her wackeln, dann tippen",
       "r": "",
       "bild": ""
      },
@@ -406,7 +410,7 @@
       "bild": ""
      },
      {
-      "v": "Trommelfell: Handflächen schwingen",
+      "v": "Trommelfell: Handflächen schwingen, dann tippen",
       "r": "",
       "bild": ""
      },
@@ -458,12 +462,12 @@
      {
       "v": "Trommelfell",
       "r": "",
-      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><ellipse cx='34' cy='32' rx='9' ry='24'/><path d='M6 22h14M6 42h14M50 20c4 4 4 8 0 12s-4 8 0 12'/></svg>"
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M4 16h36M4 48h36'/><ellipse cx='42' cy='32' rx='6' ry='19'/><path d='M12 24c5 5 5 11 0 16M24 24c5 5 5 11 0 16M54 22c5 7 5 13 0 20'/></svg>"
      },
      {
       "v": "Gehörknöchelchen",
       "r": "",
-      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M8 40l14 -22l8 6l-8 8zM28 20l14 4l-2 16l-10 -6zM44 38l14 -4l2 14l-12 4z'/></svg>"
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='9' cy='20' r='6'/><path d='M11 26l5 22'/><path d='M22 18h18v8c-5 0-6 5-6 10l-3 14-4-14c0-6-1-10-5-10z'/><path d='M44 50h16M46 50c-3-26 15-26 12 0'/><circle cx='52' cy='27' r='3'/></svg>"
      },
      {
       "v": "Hörschnecke",
@@ -473,7 +477,7 @@
      {
       "v": "Gehirn",
       "r": "",
-      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M14 40c-12 -4 -8 -22 4 -22c2 -12 22 -14 26 -4c14 -2 20 14 12 20c4 12 -12 18 -20 10c-8 8 -24 4 -22 -4z'/><path d='M32 14v34M20 28c6 0 8 4 12 4M44 26c-6 0 -8 6 -12 6'/></svg>"
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M9 38C2 33 6 20 16 20C18 10 32 7 38 13C48 10 60 19 56 28C64 34 58 45 46 43C42 49 31 48 28 43C18 47 9 46 9 38Z'/><path d='M40 45c0 6 2 10 6 14'/><path d='M17 30c4-7 8 3 13-2s6-6 11-2M19 38c5-5 9 2 14 0s7-4 13-1M42 20c2 4 6 3 8 7'/></svg>"
      }
     ]
    },
@@ -503,7 +507,7 @@
    "tz": [
     4
    ],
-   "lehrer": "Gibt jedem Paar einen Papierkegel: „Hört leise gesprochene Zahlen mit und ohne Trichter am Ohr. Welche Station des Weges habt ihr verändert?“\nEin Kind flüstert aus zwei Metern Abstand, das andere sagt die Zahl nach.",
+   "lehrer": "Gibt jedem Paar einen Papierkegel: „Haltet die Spitze nur außen ans Ohr, nichts hineinstecken. Hört leise gesprochene Zahlen mit und ohne Trichter am Ohr. Welche Station des Weges habt ihr verändert?“\nEin Kind flüstert aus zwei Metern Abstand, das andere sagt die Zahl nach.",
    "kinder": "Flüstern und hören abwechselnd, vergleichen und benennen die Ohrmuschel als vergrößerte Station.",
    "medien": [
     {
@@ -530,7 +534,7 @@
   "ziele": [
    "Der Schüler kann am Becher mit gespannter Folie genau die hüpfenden Reiskörner beobachten.",
    "Der Schüler kann in der Menschenkette zuverlässig die eigene Station des Hörwegs darstellen.",
-   "Der Schüler kann mit Bildkarten oder auf dem Blatt in der richtigen Reihenfolge die Stationen vom Trommelfell der Trommel bis zum Gehirn ordnen.",
+   "Der Schüler kann mit Bildkarten oder auf dem Blatt in der richtigen Reihenfolge die Stationen vom Trommelschlag bis zum Gehirn ordnen.",
    "Der Schüler kann im Vergleich mit der ersten Zeichnung nachvollziehbar erklären, dass Trommelfell, Knöchelchen und Schnecke eine Schwingung weitergeben und erst das Gehirn sie deutet."
   ]
  },

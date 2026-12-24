@@ -62,7 +62,7 @@
      "subj": "Der Schüler",
      "bed": "auf der Hörkarte",
      "mass": "richtig",
-     "inhalt": "die Ohren zu den Stoffen, durch die etwas zu hören war,",
+     "inhalt": "die Ohren zu den Versuchen, bei denen etwas zu hören war,",
      "op": "anmalen"
     },
     "th": [
@@ -117,11 +117,6 @@
      {
       "typ": "frei",
       "name": "1 langer Tisch"
-     },
-     {
-      "typ": "karten",
-      "ref": "k1",
-      "name": "Stoffkarten für die Tafel"
      }
     ],
     "kommentar": "Ein Kratzen ist leise und überrascht am Ohr. Die Handzeichen vor dem Versuch legen jedes Kind fest, ohne dass es reden muss."
@@ -155,7 +150,7 @@
     ],
     "kommentar": "Jedes Kind hört die Wirkung am eigenen Ohr. Der Vergleich zwischen Sitzen und Ohr am Tisch zeigt, dass Holz den Ton gut weitergibt.",
     "auftrag": [
-     "12 Minuten",
+     "9 Minuten",
      "Hört durch den Tisch und durch den Faden.",
      "Zu zweit, dann Tausch",
      "Zeichenkarten, Vormachen",
@@ -189,7 +184,7 @@
      4
     ],
     "lehrer": "Zeigt ein Becherfon mit 4 Meter Schnur. Ein Kind flüstert in den Becher, das andere horcht.\nLässt die Gruppen drei Proben machen: Schnur straff, Schnur schlaff, ein drittes Kind hält die Schnur fest.\nGeht herum und fragt: „Was macht die Schnur, wenn du hörst?“",
-    "kinder": "Flüstern und horchen.\nProbieren straff, schlaff und festgehalten.\nStellen fest: „Nur straff hört man gut.“ „Wenn Leo die Schnur festhält, ist es weg.“\nBerühren die Schnur beim Sprechen ganz leicht und spüren ein Kribbeln.",
+    "kinder": "Flüstern und horchen.\nProbieren straff, schlaff und festgehalten.\nStellen fest: „Nur straff hört man gut.“ „Wenn jemand die Schnur festhält, ist es weg.“\nBerühren die Schnur beim Sprechen ganz leicht und spüren ein Kribbeln.",
     "medien": [
      {
       "typ": "frei",
@@ -237,7 +232,7 @@
     "tz": [
      3
     ],
-    "lehrer": "Stellt die Wanne in die Mitte. Fragt: „Hört man etwas, wenn Steine unter Wasser zusammenstoßen?“\nSchlägt die Steine ganz unter Wasser zusammen.\nVerteilt die Hörkarten und liest die Bilder vor: Tisch, Schnur, Becher, Wasser.",
+    "lehrer": "Stellt die Wanne in die Mitte. Fragt: „Hört man etwas, wenn Steine unter Wasser zusammenstoßen?“\nSchlägt die Steine ganz unter Wasser zusammen.\nSchickt alle an die Plätze, verteilt die Hörkarten und liest die Bilder vor: Tisch, Schnur, Becher, Wasser.",
     "kinder": "Vermuten mit den Händen, lauschen mit geschlossenen Augen und rufen: „Ich höre das Klacken!“\nMalen die Ohren an den Bildern an, bei denen sie etwas gehört haben.",
     "medien": [
      {
@@ -285,7 +280,7 @@
     "tz": [
      4
     ],
-    "lehrer": "Heftet die Karten Holz, Schnur und Wasser an und legt die Karte „Luft“ dazu: „Wodurch kamen die Töne zu uns?“\nFragt: „Als wir am Anfang gehört haben, was war dazwischen?“\nStellt die Staunfrage: „Im Weltall gibt es keine Luft. Kann ein Astronaut den anderen rufen hören, ohne Funkgerät?“\nDaumenprobe: „Ich weiß, dass Töne etwas brauchen, durch das sie wandern.“",
+    "lehrer": "Heftet die Karten Holz, Schnur und Wasser an und legt die Karte „Luft“ dazu: „Wodurch kamen die Töne zu uns?“\nFragt: „Als wir am Anfang gehört haben, was war dazwischen?“\nStellt die Staunfrage: „Im Weltall gibt es keine Luft. Zwei Astronauten schweben draußen vor dem Raumschiff. Kann der eine den anderen rufen hören, ohne Funkgerät?“\nDaumenprobe: „Ich weiß, dass Töne etwas brauchen, durch das sie wandern.“",
     "kinder": "Zählen auf: „Holz, Faden, Wasser, Luft.“\nSagen: „Zwischen uns war Luft.“\nVermuten: „Nein, weil nichts da ist, was den Ton trägt.“\nZeigen mit dem Daumen.",
     "medien": [
      {
@@ -403,12 +398,12 @@
      {
       "v": "Schnur",
       "r": "",
-      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 108 72' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M28 4C38 30 48 36 54 40C60 36 70 30 80 4'/><ellipse cx='54' cy='58' rx='8' ry='11'/><path d='M54 40v7'/></svg>"
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 108 72' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M28 4C38 20 46 26 54 28C62 26 70 20 80 4'/><path d='M54 28v22' stroke-width='6'/><ellipse cx='54' cy='60' rx='11' ry='11'/></svg>"
      },
      {
       "v": "Wasser",
       "r": "",
-      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 108 72' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M12 18l6 46h72l6 -46'/><path d='M15 32q10 -7 20 0t20 0t20 0t18 0'/><path d='M36 48l10 -4l5 8l-10 6zM58 46l12 2l-2 9l-11 -3z'/></svg>"
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 108 72' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M12 18l6 46h72l6 -46'/><path d='M15 32q10 -7 20 0t20 0t20 0t18 0'/><path d='M32 53c0 -7 12 -10 17 -4c4 5 -3 10 -10 9c-4 0 -7 -2 -7 -5zM57 52c3 -7 18 -6 18 1c0 7 -15 8 -18 3z'/></svg>"
      },
      {
       "v": "Luft",
@@ -433,7 +428,7 @@
      {
       "v": "Löffel",
       "r": "",
-      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 108 72' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M28 4C38 30 48 36 54 40C60 36 70 30 80 4'/><ellipse cx='54' cy='58' rx='8' ry='11'/><path d='M54 40v7'/></svg>"
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 108 72' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M28 4C38 20 46 26 54 28C62 26 70 20 80 4'/><path d='M54 28v22' stroke-width='6'/><ellipse cx='54' cy='60' rx='11' ry='11'/></svg>"
      }
     ]
    },
@@ -510,7 +505,7 @@
   "ziele": [
    "Der Schüler kann vor dem ersten Versuch durch Zeigen mit den Händen vermuten, ob ein Kratzen durch den Tisch lauter oder leiser wird.",
    "Der Schüler kann zu zweit am Tisch, an der Löffelglocke und am Becherfon leise und genau das Gehörte vergleichen.",
-   "Der Schüler kann auf der Hörkarte richtig die Ohren zu den Stoffen, durch die etwas zu hören war, anmalen.",
+   "Der Schüler kann auf der Hörkarte richtig die Ohren zu den Versuchen, bei denen etwas zu hören war, anmalen.",
    "Der Schüler kann im Gesprächskreis mit eigenen Worten erzählen, dass Schall etwas braucht, das ihn weitergibt."
   ]
  },
@@ -534,7 +529,7 @@
      "typ": "aufgabe"
     },
     {
-     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAyMDAgMjI2JyB3aWR0aD0nODAwJyBoZWlnaHQ9JzkwNCcgZm9udC1mYW1pbHk9J3NhbnMtc2VyaWYnIGZvbnQtc2l6ZT0nMTMnIGZpbGw9J25vbmUnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMS42JyBzdHJva2UtbGluZWNhcD0ncm91bmQnIHN0cm9rZS1saW5lam9pbj0ncm91bmQnPjxyZWN0IHg9JzInIHk9JzMnIHdpZHRoPScxOTYnIGhlaWdodD0nNTAnIHJ4PSc2Jy8+PGcgdHJhbnNmb3JtPSd0cmFuc2xhdGUoMTAsNikgc2NhbGUoMC42MiknPjxwYXRoIGQ9J00xMCAzMGg4OE0xOCAzMHYzNE05MCAzMHYzNCcvPjxwYXRoIGQ9J004MiAxNHYxME04MiAyNGMtNCAyIC02IDYgLTQgNk03MCAxMnEtNiA2IDAgMTJNNjIgOHEtOSAxMCAwIDIwJy8+PC9nPjx0ZXh0IHg9JzExMicgeT0nMzQnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9J2JsYWNrJyBzdHJva2U9J25vbmUnIGZvbnQtc2l6ZT0nMTMnPlRpc2NoPC90ZXh0PjxwYXRoIHRyYW5zZm9ybT0ndHJhbnNsYXRlKDE1Miw2KScgZD0nTTI2IDRDMTAgMiAwIDE2IDggMzBDMTMgMzcgOCA0NiAxOSA0NUMyNyA0NCAyNiAzNiAyMiAzMkMzMSAyNyAzNiAyMCAzNiAxNEMzNSA4IDMyIDUgMjYgNE0yNSAxM0MxNyAxMiAxNCAyMCAxOSAyNScvPjxyZWN0IHg9JzInIHk9JzU5JyB3aWR0aD0nMTk2JyBoZWlnaHQ9JzUwJyByeD0nNicvPjxnIHRyYW5zZm9ybT0ndHJhbnNsYXRlKDEwLDYyKSBzY2FsZSgwLjYyKSc+PHBhdGggZD0nTTI4IDRDMzggMzAgNDggMzYgNTQgNDBDNjAgMzYgNzAgMzAgODAgNCcvPjxlbGxpcHNlIGN4PSc1NCcgY3k9JzU4JyByeD0nOCcgcnk9JzExJy8+PHBhdGggZD0nTTU0IDQwdjcnLz48L2c+PHRleHQgeD0nMTEyJyB5PSc5MCcgdGV4dC1hbmNob3I9J21pZGRsZScgZmlsbD0nYmxhY2snIHN0cm9rZT0nbm9uZScgZm9udC1zaXplPScxMyc+U2NobnVyPC90ZXh0PjxwYXRoIHRyYW5zZm9ybT0ndHJhbnNsYXRlKDE1Miw2MiknIGQ9J00yNiA0QzEwIDIgMCAxNiA4IDMwQzEzIDM3IDggNDYgMTkgNDVDMjcgNDQgMjYgMzYgMjIgMzJDMzEgMjcgMzYgMjAgMzYgMTRDMzUgOCAzMiA1IDI2IDRNMjUgMTNDMTcgMTIgMTQgMjAgMTkgMjUnLz48cmVjdCB4PScyJyB5PScxMTUnIHdpZHRoPScxOTYnIGhlaWdodD0nNTAnIHJ4PSc2Jy8+PGcgdHJhbnNmb3JtPSd0cmFuc2xhdGUoMTAsMTE4KSBzY2FsZSgwLjYyKSc+PHBhdGggZD0nTTYgMjJoMjJsLTQgMzBoLTE0ek04MiAyMmgyMmwtNCAzMGgtMTR6Jy8+PHBhdGggZD0nTTE3IDUyQzQwIDU4IDcwIDU4IDkzIDUyJy8+PC9nPjx0ZXh0IHg9JzExMicgeT0nMTQ2JyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmaWxsPSdibGFjaycgc3Ryb2tlPSdub25lJyBmb250LXNpemU9JzEzJz5CZWNoZXI8L3RleHQ+PHBhdGggdHJhbnNmb3JtPSd0cmFuc2xhdGUoMTUyLDExOCknIGQ9J00yNiA0QzEwIDIgMCAxNiA4IDMwQzEzIDM3IDggNDYgMTkgNDVDMjcgNDQgMjYgMzYgMjIgMzJDMzEgMjcgMzYgMjAgMzYgMTRDMzUgOCAzMiA1IDI2IDRNMjUgMTNDMTcgMTIgMTQgMjAgMTkgMjUnLz48cmVjdCB4PScyJyB5PScxNzEnIHdpZHRoPScxOTYnIGhlaWdodD0nNTAnIHJ4PSc2Jy8+PGcgdHJhbnNmb3JtPSd0cmFuc2xhdGUoMTAsMTc0KSBzY2FsZSgwLjYyKSc+PHBhdGggZD0nTTEyIDE4bDYgNDZoNzJsNiAtNDYnLz48cGF0aCBkPSdNMTUgMzJxMTAgLTcgMjAgMHQyMCAwdDIwIDB0MTggMCcvPjxwYXRoIGQ9J00zNiA0OGwxMCAtNGw1IDhsLTEwIDZ6TTU4IDQ2bDEyIDJsLTIgOWwtMTEgLTN6Jy8+PC9nPjx0ZXh0IHg9JzExMicgeT0nMjAyJyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmaWxsPSdibGFjaycgc3Ryb2tlPSdub25lJyBmb250LXNpemU9JzEzJz5XYXNzZXI8L3RleHQ+PHBhdGggdHJhbnNmb3JtPSd0cmFuc2xhdGUoMTUyLDE3NCknIGQ9J00yNiA0QzEwIDIgMCAxNiA4IDMwQzEzIDM3IDggNDYgMTkgNDVDMjcgNDQgMjYgMzYgMjIgMzJDMzEgMjcgMzYgMjAgMzYgMTRDMzUgOCAzMiA1IDI2IDRNMjUgMTNDMTcgMTIgMTQgMjAgMTkgMjUnLz48L3N2Zz4=",
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAyMDAgMjI2JyB3aWR0aD0nODAwJyBoZWlnaHQ9JzkwNCcgZm9udC1mYW1pbHk9J3NhbnMtc2VyaWYnIGZvbnQtc2l6ZT0nMTMnIGZpbGw9J25vbmUnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMS42JyBzdHJva2UtbGluZWNhcD0ncm91bmQnIHN0cm9rZS1saW5lam9pbj0ncm91bmQnPjxyZWN0IHg9JzInIHk9JzMnIHdpZHRoPScxOTYnIGhlaWdodD0nNTAnIHJ4PSc2Jy8+PGcgdHJhbnNmb3JtPSd0cmFuc2xhdGUoMTAsNikgc2NhbGUoMC42MiknPjxwYXRoIGQ9J00xMCAzMGg4OE0xOCAzMHYzNE05MCAzMHYzNCcvPjxwYXRoIGQ9J004MiAxNHYxME04MiAyNGMtNCAyIC02IDYgLTQgNk03MCAxMnEtNiA2IDAgMTJNNjIgOHEtOSAxMCAwIDIwJy8+PC9nPjx0ZXh0IHg9JzExMicgeT0nMzQnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9J2JsYWNrJyBzdHJva2U9J25vbmUnIGZvbnQtc2l6ZT0nMTMnPlRpc2NoPC90ZXh0PjxwYXRoIHRyYW5zZm9ybT0ndHJhbnNsYXRlKDE1Miw2KScgZD0nTTI2IDRDMTAgMiAwIDE2IDggMzBDMTMgMzcgOCA0NiAxOSA0NUMyNyA0NCAyNiAzNiAyMiAzMkMzMSAyNyAzNiAyMCAzNiAxNEMzNSA4IDMyIDUgMjYgNE0yNSAxM0MxNyAxMiAxNCAyMCAxOSAyNScvPjxyZWN0IHg9JzInIHk9JzU5JyB3aWR0aD0nMTk2JyBoZWlnaHQ9JzUwJyByeD0nNicvPjxnIHRyYW5zZm9ybT0ndHJhbnNsYXRlKDEwLDYyKSBzY2FsZSgwLjYyKSc+PHBhdGggZD0nTTI4IDRDMzggMjAgNDYgMjYgNTQgMjhDNjIgMjYgNzAgMjAgODAgNCcvPjxwYXRoIGQ9J001NCAyOHYyMicgc3Ryb2tlLXdpZHRoPSc2Jy8+PGVsbGlwc2UgY3g9JzU0JyBjeT0nNjAnIHJ4PScxMScgcnk9JzExJy8+PC9nPjx0ZXh0IHg9JzExMicgeT0nOTAnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9J2JsYWNrJyBzdHJva2U9J25vbmUnIGZvbnQtc2l6ZT0nMTMnPlNjaG51cjwvdGV4dD48cGF0aCB0cmFuc2Zvcm09J3RyYW5zbGF0ZSgxNTIsNjIpJyBkPSdNMjYgNEMxMCAyIDAgMTYgOCAzMEMxMyAzNyA4IDQ2IDE5IDQ1QzI3IDQ0IDI2IDM2IDIyIDMyQzMxIDI3IDM2IDIwIDM2IDE0QzM1IDggMzIgNSAyNiA0TTI1IDEzQzE3IDEyIDE0IDIwIDE5IDI1Jy8+PHJlY3QgeD0nMicgeT0nMTE1JyB3aWR0aD0nMTk2JyBoZWlnaHQ9JzUwJyByeD0nNicvPjxnIHRyYW5zZm9ybT0ndHJhbnNsYXRlKDEwLDExOCkgc2NhbGUoMC42MiknPjxwYXRoIGQ9J002IDIyaDIybC00IDMwaC0xNHpNODIgMjJoMjJsLTQgMzBoLTE0eicvPjxwYXRoIGQ9J00xNyA1MkM0MCA1OCA3MCA1OCA5MyA1MicvPjwvZz48dGV4dCB4PScxMTInIHk9JzE0NicgdGV4dC1hbmNob3I9J21pZGRsZScgZmlsbD0nYmxhY2snIHN0cm9rZT0nbm9uZScgZm9udC1zaXplPScxMyc+QmVjaGVyPC90ZXh0PjxwYXRoIHRyYW5zZm9ybT0ndHJhbnNsYXRlKDE1MiwxMTgpJyBkPSdNMjYgNEMxMCAyIDAgMTYgOCAzMEMxMyAzNyA4IDQ2IDE5IDQ1QzI3IDQ0IDI2IDM2IDIyIDMyQzMxIDI3IDM2IDIwIDM2IDE0QzM1IDggMzIgNSAyNiA0TTI1IDEzQzE3IDEyIDE0IDIwIDE5IDI1Jy8+PHJlY3QgeD0nMicgeT0nMTcxJyB3aWR0aD0nMTk2JyBoZWlnaHQ9JzUwJyByeD0nNicvPjxnIHRyYW5zZm9ybT0ndHJhbnNsYXRlKDEwLDE3NCkgc2NhbGUoMC42MiknPjxwYXRoIGQ9J00xMiAxOGw2IDQ2aDcybDYgLTQ2Jy8+PHBhdGggZD0nTTE1IDMycTEwIC03IDIwIDB0MjAgMHQyMCAwdDE4IDAnLz48cGF0aCBkPSdNMzIgNTNjMCAtNyAxMiAtMTAgMTcgLTRjNCA1IC0zIDEwIC0xMCA5Yy00IDAgLTcgLTIgLTcgLTV6TTU3IDUyYzMgLTcgMTggLTYgMTggMWMwIDcgLTE1IDggLTE4IDN6Jy8+PC9nPjx0ZXh0IHg9JzExMicgeT0nMjAyJyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmaWxsPSdibGFjaycgc3Ryb2tlPSdub25lJyBmb250LXNpemU9JzEzJz5XYXNzZXI8L3RleHQ+PHBhdGggdHJhbnNmb3JtPSd0cmFuc2xhdGUoMTUyLDE3NCknIGQ9J00yNiA0QzEwIDIgMCAxNiA4IDMwQzEzIDM3IDggNDYgMTkgNDVDMjcgNDQgMjYgMzYgMjIgMzJDMzEgMjcgMzYgMjAgMzYgMTRDMzUgOCAzMiA1IDI2IDRNMjUgMTNDMTcgMTIgMTQgMjAgMTkgMjUnLz48L3N2Zz4=",
      "ratio": 1.13,
      "breite": 92,
      "align": "mitte",
@@ -545,7 +540,7 @@
      "typ": "bild",
      "bilder": [
       {
-       "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAyMDAgMjI2JyB3aWR0aD0nODAwJyBoZWlnaHQ9JzkwNCcgZm9udC1mYW1pbHk9J3NhbnMtc2VyaWYnIGZvbnQtc2l6ZT0nMTMnIGZpbGw9J25vbmUnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMS42JyBzdHJva2UtbGluZWNhcD0ncm91bmQnIHN0cm9rZS1saW5lam9pbj0ncm91bmQnPjxyZWN0IHg9JzInIHk9JzMnIHdpZHRoPScxOTYnIGhlaWdodD0nNTAnIHJ4PSc2Jy8+PGcgdHJhbnNmb3JtPSd0cmFuc2xhdGUoMTAsNikgc2NhbGUoMC42MiknPjxwYXRoIGQ9J00xMCAzMGg4OE0xOCAzMHYzNE05MCAzMHYzNCcvPjxwYXRoIGQ9J004MiAxNHYxME04MiAyNGMtNCAyIC02IDYgLTQgNk03MCAxMnEtNiA2IDAgMTJNNjIgOHEtOSAxMCAwIDIwJy8+PC9nPjx0ZXh0IHg9JzExMicgeT0nMzQnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9J2JsYWNrJyBzdHJva2U9J25vbmUnIGZvbnQtc2l6ZT0nMTMnPlRpc2NoPC90ZXh0PjxwYXRoIHRyYW5zZm9ybT0ndHJhbnNsYXRlKDE1Miw2KScgZmlsbD0nIzk5OScgZD0nTTI2IDRDMTAgMiAwIDE2IDggMzBDMTMgMzcgOCA0NiAxOSA0NUMyNyA0NCAyNiAzNiAyMiAzMkMzMSAyNyAzNiAyMCAzNiAxNEMzNSA4IDMyIDUgMjYgNE0yNSAxM0MxNyAxMiAxNCAyMCAxOSAyNScvPjxyZWN0IHg9JzInIHk9JzU5JyB3aWR0aD0nMTk2JyBoZWlnaHQ9JzUwJyByeD0nNicvPjxnIHRyYW5zZm9ybT0ndHJhbnNsYXRlKDEwLDYyKSBzY2FsZSgwLjYyKSc+PHBhdGggZD0nTTI4IDRDMzggMzAgNDggMzYgNTQgNDBDNjAgMzYgNzAgMzAgODAgNCcvPjxlbGxpcHNlIGN4PSc1NCcgY3k9JzU4JyByeD0nOCcgcnk9JzExJy8+PHBhdGggZD0nTTU0IDQwdjcnLz48L2c+PHRleHQgeD0nMTEyJyB5PSc5MCcgdGV4dC1hbmNob3I9J21pZGRsZScgZmlsbD0nYmxhY2snIHN0cm9rZT0nbm9uZScgZm9udC1zaXplPScxMyc+U2NobnVyPC90ZXh0PjxwYXRoIHRyYW5zZm9ybT0ndHJhbnNsYXRlKDE1Miw2MiknIGZpbGw9JyM5OTknIGQ9J00yNiA0QzEwIDIgMCAxNiA4IDMwQzEzIDM3IDggNDYgMTkgNDVDMjcgNDQgMjYgMzYgMjIgMzJDMzEgMjcgMzYgMjAgMzYgMTRDMzUgOCAzMiA1IDI2IDRNMjUgMTNDMTcgMTIgMTQgMjAgMTkgMjUnLz48cmVjdCB4PScyJyB5PScxMTUnIHdpZHRoPScxOTYnIGhlaWdodD0nNTAnIHJ4PSc2Jy8+PGcgdHJhbnNmb3JtPSd0cmFuc2xhdGUoMTAsMTE4KSBzY2FsZSgwLjYyKSc+PHBhdGggZD0nTTYgMjJoMjJsLTQgMzBoLTE0ek04MiAyMmgyMmwtNCAzMGgtMTR6Jy8+PHBhdGggZD0nTTE3IDUyQzQwIDU4IDcwIDU4IDkzIDUyJy8+PC9nPjx0ZXh0IHg9JzExMicgeT0nMTQ2JyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmaWxsPSdibGFjaycgc3Ryb2tlPSdub25lJyBmb250LXNpemU9JzEzJz5CZWNoZXI8L3RleHQ+PHBhdGggdHJhbnNmb3JtPSd0cmFuc2xhdGUoMTUyLDExOCknIGZpbGw9JyM5OTknIGQ9J00yNiA0QzEwIDIgMCAxNiA4IDMwQzEzIDM3IDggNDYgMTkgNDVDMjcgNDQgMjYgMzYgMjIgMzJDMzEgMjcgMzYgMjAgMzYgMTRDMzUgOCAzMiA1IDI2IDRNMjUgMTNDMTcgMTIgMTQgMjAgMTkgMjUnLz48cmVjdCB4PScyJyB5PScxNzEnIHdpZHRoPScxOTYnIGhlaWdodD0nNTAnIHJ4PSc2Jy8+PGcgdHJhbnNmb3JtPSd0cmFuc2xhdGUoMTAsMTc0KSBzY2FsZSgwLjYyKSc+PHBhdGggZD0nTTEyIDE4bDYgNDZoNzJsNiAtNDYnLz48cGF0aCBkPSdNMTUgMzJxMTAgLTcgMjAgMHQyMCAwdDIwIDB0MTggMCcvPjxwYXRoIGQ9J00zNiA0OGwxMCAtNGw1IDhsLTEwIDZ6TTU4IDQ2bDEyIDJsLTIgOWwtMTEgLTN6Jy8+PC9nPjx0ZXh0IHg9JzExMicgeT0nMjAyJyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmaWxsPSdibGFjaycgc3Ryb2tlPSdub25lJyBmb250LXNpemU9JzEzJz5XYXNzZXI8L3RleHQ+PHBhdGggdHJhbnNmb3JtPSd0cmFuc2xhdGUoMTUyLDE3NCknIGZpbGw9JyM5OTknIGQ9J00yNiA0QzEwIDIgMCAxNiA4IDMwQzEzIDM3IDggNDYgMTkgNDVDMjcgNDQgMjYgMzYgMjIgMzJDMzEgMjcgMzYgMjAgMzYgMTRDMzUgOCAzMiA1IDI2IDRNMjUgMTNDMTcgMTIgMTQgMjAgMTkgMjUnLz48L3N2Zz4=",
+       "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAyMDAgMjI2JyB3aWR0aD0nODAwJyBoZWlnaHQ9JzkwNCcgZm9udC1mYW1pbHk9J3NhbnMtc2VyaWYnIGZvbnQtc2l6ZT0nMTMnIGZpbGw9J25vbmUnIHN0cm9rZT0nYmxhY2snIHN0cm9rZS13aWR0aD0nMS42JyBzdHJva2UtbGluZWNhcD0ncm91bmQnIHN0cm9rZS1saW5lam9pbj0ncm91bmQnPjxyZWN0IHg9JzInIHk9JzMnIHdpZHRoPScxOTYnIGhlaWdodD0nNTAnIHJ4PSc2Jy8+PGcgdHJhbnNmb3JtPSd0cmFuc2xhdGUoMTAsNikgc2NhbGUoMC42MiknPjxwYXRoIGQ9J00xMCAzMGg4OE0xOCAzMHYzNE05MCAzMHYzNCcvPjxwYXRoIGQ9J004MiAxNHYxME04MiAyNGMtNCAyIC02IDYgLTQgNk03MCAxMnEtNiA2IDAgMTJNNjIgOHEtOSAxMCAwIDIwJy8+PC9nPjx0ZXh0IHg9JzExMicgeT0nMzQnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9J2JsYWNrJyBzdHJva2U9J25vbmUnIGZvbnQtc2l6ZT0nMTMnPlRpc2NoPC90ZXh0PjxwYXRoIHRyYW5zZm9ybT0ndHJhbnNsYXRlKDE1Miw2KScgZmlsbD0nIzk5OScgZD0nTTI2IDRDMTAgMiAwIDE2IDggMzBDMTMgMzcgOCA0NiAxOSA0NUMyNyA0NCAyNiAzNiAyMiAzMkMzMSAyNyAzNiAyMCAzNiAxNEMzNSA4IDMyIDUgMjYgNE0yNSAxM0MxNyAxMiAxNCAyMCAxOSAyNScvPjxyZWN0IHg9JzInIHk9JzU5JyB3aWR0aD0nMTk2JyBoZWlnaHQ9JzUwJyByeD0nNicvPjxnIHRyYW5zZm9ybT0ndHJhbnNsYXRlKDEwLDYyKSBzY2FsZSgwLjYyKSc+PHBhdGggZD0nTTI4IDRDMzggMjAgNDYgMjYgNTQgMjhDNjIgMjYgNzAgMjAgODAgNCcvPjxwYXRoIGQ9J001NCAyOHYyMicgc3Ryb2tlLXdpZHRoPSc2Jy8+PGVsbGlwc2UgY3g9JzU0JyBjeT0nNjAnIHJ4PScxMScgcnk9JzExJy8+PC9nPjx0ZXh0IHg9JzExMicgeT0nOTAnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9J2JsYWNrJyBzdHJva2U9J25vbmUnIGZvbnQtc2l6ZT0nMTMnPlNjaG51cjwvdGV4dD48cGF0aCB0cmFuc2Zvcm09J3RyYW5zbGF0ZSgxNTIsNjIpJyBmaWxsPScjOTk5JyBkPSdNMjYgNEMxMCAyIDAgMTYgOCAzMEMxMyAzNyA4IDQ2IDE5IDQ1QzI3IDQ0IDI2IDM2IDIyIDMyQzMxIDI3IDM2IDIwIDM2IDE0QzM1IDggMzIgNSAyNiA0TTI1IDEzQzE3IDEyIDE0IDIwIDE5IDI1Jy8+PHJlY3QgeD0nMicgeT0nMTE1JyB3aWR0aD0nMTk2JyBoZWlnaHQ9JzUwJyByeD0nNicvPjxnIHRyYW5zZm9ybT0ndHJhbnNsYXRlKDEwLDExOCkgc2NhbGUoMC42MiknPjxwYXRoIGQ9J002IDIyaDIybC00IDMwaC0xNHpNODIgMjJoMjJsLTQgMzBoLTE0eicvPjxwYXRoIGQ9J00xNyA1MkM0MCA1OCA3MCA1OCA5MyA1MicvPjwvZz48dGV4dCB4PScxMTInIHk9JzE0NicgdGV4dC1hbmNob3I9J21pZGRsZScgZmlsbD0nYmxhY2snIHN0cm9rZT0nbm9uZScgZm9udC1zaXplPScxMyc+QmVjaGVyPC90ZXh0PjxwYXRoIHRyYW5zZm9ybT0ndHJhbnNsYXRlKDE1MiwxMTgpJyBmaWxsPScjOTk5JyBkPSdNMjYgNEMxMCAyIDAgMTYgOCAzMEMxMyAzNyA4IDQ2IDE5IDQ1QzI3IDQ0IDI2IDM2IDIyIDMyQzMxIDI3IDM2IDIwIDM2IDE0QzM1IDggMzIgNSAyNiA0TTI1IDEzQzE3IDEyIDE0IDIwIDE5IDI1Jy8+PHJlY3QgeD0nMicgeT0nMTcxJyB3aWR0aD0nMTk2JyBoZWlnaHQ9JzUwJyByeD0nNicvPjxnIHRyYW5zZm9ybT0ndHJhbnNsYXRlKDEwLDE3NCkgc2NhbGUoMC42MiknPjxwYXRoIGQ9J00xMiAxOGw2IDQ2aDcybDYgLTQ2Jy8+PHBhdGggZD0nTTE1IDMycTEwIC03IDIwIDB0MjAgMHQyMCAwdDE4IDAnLz48cGF0aCBkPSdNMzIgNTNjMCAtNyAxMiAtMTAgMTcgLTRjNCA1IC0zIDEwIC0xMCA5Yy00IDAgLTcgLTIgLTcgLTV6TTU3IDUyYzMgLTcgMTggLTYgMTggMWMwIDcgLTE1IDggLTE4IDN6Jy8+PC9nPjx0ZXh0IHg9JzExMicgeT0nMjAyJyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmaWxsPSdibGFjaycgc3Ryb2tlPSdub25lJyBmb250LXNpemU9JzEzJz5XYXNzZXI8L3RleHQ+PHBhdGggdHJhbnNmb3JtPSd0cmFuc2xhdGUoMTUyLDE3NCknIGZpbGw9JyM5OTknIGQ9J00yNiA0QzEwIDIgMCAxNiA4IDMwQzEzIDM3IDggNDYgMTkgNDVDMjcgNDQgMjYgMzYgMjIgMzJDMzEgMjcgMzYgMjAgMzYgMTRDMzUgOCAzMiA1IDI2IDRNMjUgMTNDMTcgMTIgMTQgMjAgMTkgMjUnLz48L3N2Zz4=",
        "ratio": 1.13
       }
      ]

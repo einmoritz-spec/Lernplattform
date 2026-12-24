@@ -208,7 +208,7 @@
      2
     ],
     "lehrer": "Sagt: „Schaut nur auf euren Merk-Stapel. Welcher Buchstabe folgt immer auf das h?“\nSammelt an der Tafel: l, m, n, r.\nTeilt die vier Gegenproben aus: „Schule, Name, Krone, Ton. Hier kommt auch l, m oder n. Wo ist das h?“\nSchreibt darunter: „Nur vor l, m, n, r kann ein Merk-h stehen. Es muss aber nicht.“",
-    "kinder": "Kreisen in Gedanken den Buchstaben nach dem h ein und vergleichen mit dem Nachbarn.\nNennen: „Nach dem h kommt r, n oder l.“\nPrüfen die Gegenproben: „Schule hat ein l, aber kein h.“\nLegen die vier Karten zum dritten Schild.",
+    "kinder": "Kreisen in Gedanken den Buchstaben nach dem h ein und vergleichen mit dem Nachbarn.\nNennen: „Nach dem h kommt r, n, l oder m.“\nPrüfen die Gegenproben: „Schule hat ein l, aber kein h.“\nLegen die vier Karten zum dritten Schild.",
     "medien": [
      {
       "typ": "karten",
@@ -247,8 +247,8 @@
     "tz": [
      3
     ],
-    "lehrer": "Teilt jeder Vierergruppe ein Grundwort zu: gehen, sehen, drehen, fahren, wohnen oder zählen.\nSagt: „Schreibt drei verwandte Wörter auf Streifen und markiert das h. Klebt sie auf das passende Plakat.“\nZeigt die Plakate „Beweisen“ und „Merken“ und hilft bei der Wahl: „Wie heißt euer Grundwort mit Silbenbögen?“",
-    "kinder": "Suchen verwandte Wörter, schreiben je eines auf einen Streifen, markieren das h und kleben.\nBegründen die Plakatwahl mit den Bögen: „ge-hen: Das h beginnt die zweite Silbe.“",
+    "lehrer": "Teilt jeder Vierergruppe ein Grundwort zu: gehen, sehen, drehen, fahren, wohnen oder zählen.\nSagt: „Jedes Kind schreibt ein verwandtes Wort auf einen Streifen und markiert das h. Klebt sie auf das passende Plakat.“\nZeigt die Plakate „Beweisen“ und „Merken“ und hilft bei der Wahl: „Wie heißt euer Grundwort mit Silbenbögen?“",
+    "kinder": "Suchen zu viert verwandte Wörter, schreiben je eines auf einen Streifen, markieren das h und kleben.\nBegründen die Plakatwahl mit den Bögen: „ge-hen: Das h beginnt die zweite Silbe.“",
     "medien": [
      {
       "typ": "karten",
@@ -349,7 +349,7 @@
   ],
   "material": "Je Paar: Forscherkarten, Gegenproben, drei Tischschilder (12 Sätze drucken)\n2 große Plakate, 24 Papierstreifen, 6 dicke Stifte, Kleber\n6 Sätze Zusatzkarten Naht und Draht\n24 Arbeitsblätter, 1 Lösungsblatt\nWörterbücher",
   "notizen": "Plan B\n– Zeit knapp: Plakate weglassen, die Wortfamilien auf dem Blatt genügen.\n– Karten fehlen: Wörter an die Tafel, Kinder schreiben sie in zwei Spalten ab.\nErwartete Ergebnisse\n– Beweisen: Kuh, sieht, geht, dreht, stehst, Schuh, früh, Zeh.\n– Merken: Uhr, fährt, Zahn, wohnt, fehlt, Sohle, nahm, zählt.\n– Ohne h: Schule, Name, Krone, Ton.\n– Nennen Kinder Sicht oder Gang: verwandt mit sehen und gehen, aber ohne h. Ehrlich sagen: Das h bleibt meistens, nicht immer.\nOrganisation\n– Karten vorher paarweise in Umschläge stecken, Gegenproben getrennt.",
-  "sachanalyse": "Zwei Sorten h\n– Das silbentrennende h wie in gehen und sehen trennt zwei Vokale in aufeinanderfolgenden Silben [[hgr 9]]\n– Es lässt sich anders als das Dehnungs-h über die Grundform erschließen, geht wegen ge-hen [[hgr 9]]\n– Es hat keinen Lautwert, sein Auftreten lässt sich sehr verlässlich bestimmen [[betzdroll20 54–55]]\n– Naht und Draht haben das h von nähen und drehen geerbt [[betzdroll20 62]]\nDas Dehnungs-h\n– Der Name Dehnungs-h ist etabliert, aber sachlich unzutreffend, denn das h dehnt nicht [[mueller10 46]]\n– Es steht nur vor l, m, n und r und dort ungefähr in der Hälfte der möglichen Fälle, wie Sohle gegenüber Schule zeigt [[mueller10 46]]\n– Nach Silbenanfängen mit sch, qu, t und p steht es nicht, etwa in Schule und Ton [[betzdroll20 61–62]]\n– Es gibt keine hinreichende Bedingung, deshalb werden solche Wörter als Merkwörter gelernt [[betzdroll20 61–62]]\n– Zu den Merkwörtern gehören in der Grundschule auch Wörter mit Dehnungs-h [[hgr 11]]\nWortfamilien helfen\n– Steht das h einmal im Stamm, bleibt es auch bei Beugung und Ableitung, etwa befehlen, befahl, befohlen [[rdrreg]]\n– Bei rund 80 häufigen Wortbausteinen zeigt ein h die Länge an, das ist nur eine Minderheit der langen Vokale [[naumann08 142]]",
+  "sachanalyse": "Zwei Sorten h\n– Das silbentrennende h wie in gehen und sehen trennt zwei Vokale in aufeinanderfolgenden Silben [[hgr 9]]\n– Es lässt sich anders als das Dehnungs-h über die Grundform erschließen, geht wegen ge-hen [[hgr 9]]\n– Es hat keinen Lautwert, sein Auftreten lässt sich sehr verlässlich bestimmen [[betzdroll20 54–55]]\n– Naht und Draht haben das h von nähen und drehen geerbt [[betzdroll20 62]]\nDas Dehnungs-h\n– Der Name Dehnungs-h ist etabliert, aber sachlich unzutreffend, denn das h dehnt nicht [[mueller10 46]]\n– Es steht nur vor l, m, n und r und dort ungefähr in der Hälfte der möglichen Fälle, wie Sohle gegenüber Schule zeigt [[mueller10 46]]\n– Nach Silbenanfängen mit sch, qu, t und p steht es nicht, etwa in Schule und Ton [[betzdroll20 62]]\n– Es gibt keine hinreichende Bedingung, deshalb werden solche Wörter als Merkwörter gelernt [[betzdroll20 62]]\n– In der Grundschule wird das Dehnungs-h, wie in fährt, als Ausnahme oder Merkwort behandelt [[hgr 9]]\nWortfamilien helfen\n– Steht das h einmal im Stamm, bleibt es auch bei Beugung und Ableitung, etwa befehlen, befahl, befohlen [[rdrreg]]\n– Bei rund 80 häufigen Wortbausteinen zeigt ein h die Länge an, das entspricht nur rund 12 Prozent der Wörter mit betontem langem Vokal [[naumann08 142]]",
   "lernvoraussetzungen": "Die Kinder können Wörter in Silben gliedern und Silbenbögen ziehen. Sie bilden zu Nomen die Mehrzahl und zu Verben die Grundform und arbeiten zu zweit.",
   "lv": {
    "vw": [
@@ -687,7 +687,7 @@
      "typ": "tabelle"
     },
     {
-     "anw": "In der Wortfamilie bleibt das h. Schreibe zu jedem Wort drei verwandte Wörter.",
+     "anw": "In der Wortfamilie bleibt das h meist erhalten. Schreibe zu jedem Wort drei verwandte Wörter.",
      "loesung": "",
      "niveau": 2,
      "z": 0,
@@ -730,8 +730,7 @@
      "lin": "4",
      "typ": "aufgabe"
     }
-   ],
-   "von": "ab:deutsch/doppelkonsonant-dehnung#k4"
+   ]
   }
  ]
 }

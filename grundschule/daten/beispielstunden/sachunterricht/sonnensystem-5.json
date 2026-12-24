@@ -54,7 +54,7 @@
     "diff": {
      "an": true,
      "basis": "mit den vorgegebenen Metern auf der Karte",
-     "erw": "und dazu aus „so viele Male wie die Erde“ den Abstand selbst berechnen"
+     "erw": "und dazu den Abstand zum inneren Nachbarplaneten berechnen"
     }
    },
    {
@@ -161,7 +161,7 @@
      2
     ],
     "lehrer": "Erklärt den neuen Maßstab: „Wir schrumpfen alles 107-mal kleiner. Jetzt ist die Erbse die Sonne, und die Erde steht 1 Meter weit.“\nVerteilt je Dreiergruppe eine Planetenkarte und eine Pappe.\nSagt: „Malt euer Planetenschild: Name, Gestein oder Gas, Abstand, Jahr, Punkt in echter Größe.“\nGeht herum und lässt vorlesen: „Wie viel breiter ist euer Planet als die Erde?“",
-    "kinder": "Lesen die Karte und gestalten das Schild.\nMalen den Planetenpunkt mit spitzem Bleistift und kreisen ihn ein.\nDie schnellen Gruppen rechnen nach: Erde 1 m, Jupiter 5,2-mal so weit, also 5,2 m.",
+    "kinder": "Lesen die Karte und gestalten das Schild.\nMalen den Planetenpunkt mit spitzem Bleistift und kreisen ihn ein.\nDie schnellen Gruppen rechnen weiter: Im großen Modell stünde Jupiter etwa 520 m weit.",
     "medien": [
      {
       "typ": "karten",
@@ -190,13 +190,13 @@
      },
      {
       "n": "Erweitert",
-      "t": "Jupiter bis Neptun: Abstand aus „so viele Male wie die Erde“ selbst berechnen und mit der Karte prüfen."
+      "t": "Jupiter bis Neptun: Ausrechnen, wie weit der eigene Planet im großen Modell stünde, gerechnet mit 100 Metern für die Erde, und im kleinen Modell den Abstand zum inneren Nachbarn berechnen."
      }
     ]
    },
    {
     "phase": "Planetenweg auf dem Hof",
-    "min": 27,
+    "min": 22,
     "soz": [
      "ga",
      "kl"
@@ -210,12 +210,12 @@
      2,
      3
     ],
-    "lehrer": "Legt draußen die Erbse als Sonne auf den Startpunkt. Zeigt die 30-Meter-Linie.\nLässt jede Gruppe mit dem Maßband ihren Abstand abmessen und das Schild dort ablegen.\nGeht mit der Klasse von der Sonne bis Neptun: An jedem Schild sagt die Gruppe einen Satz.\nFragt unterwegs: „Wo stehen die vier Gesteinsplaneten? Und was liegt dazwischen?“\nMacht von der Sonne aus ein Foto.",
-    "kinder": "Messen und legen ihr Schild ab, die inneren vier liegen dicht beieinander.\nBerichten: „Unser Jupiter ist 5 Meter weit, 12 Jahre braucht er.“\nRufen: „Zwischen den Gasplaneten ist riesig viel Platz!“\nSchauen von der Sonne zum Neptun und suchen die Punkte.",
+    "lehrer": "Legt draußen die Erbse als Sonne auf den Startpunkt und mit zwei Kindern ein 30-Meter-Maßband von dort aus. Es bleibt liegen.\nLässt jede Gruppe ihren Abstand am Maßband suchen, dort das Schild ablegen und mit einem Stein beschweren. Die vier inneren Schilder liegen abwechselnd links und rechts vom Band.\nGeht mit der Klasse von der Sonne bis Neptun: An jedem Schild sagt die Gruppe einen Satz. Alle zählen ihre Schritte von Schild zu Schild.\nFragt unterwegs: „Wo stehen die vier Gesteinsplaneten? Und was liegt dazwischen?“\nMacht von der Sonne aus ein Foto.",
+    "kinder": "Suchen ihren Abstand am Maßband und legen das Schild ab, die inneren vier liegen dicht beieinander.\nBerichten: „Unser Jupiter ist 5 Meter weit, 12 Jahre braucht er.“\nZählen Schritte und rufen: „Zwischen den Gasplaneten ist riesig viel Platz!“\nSchauen von der Sonne zum Neptun und suchen die Punkte.",
     "medien": [
      {
       "typ": "frei",
-      "name": "2 Maßbänder (mindestens 30 m) oder 3 Schnüre zu 10 m mit Meterknoten, 8 Planetenschilder, Erbse, 8 Steine zum Beschweren, Fotoapparat"
+      "name": "1 Maßband (30 m) oder 3 aneinandergeknotete Schnüre zu 10 m mit Meterknoten, 8 Planetenschilder, Erbse, 8 Steine zum Beschweren, Fotoapparat"
      },
      {
       "typ": "karten",
@@ -225,10 +225,10 @@
     ],
     "kommentar": "Der selbst abgeschrittene Weg prägt die Abstände ein, die kein Buchbild zeigt. Alle Angaben stimmen im selben Maßstab.",
     "auftrag": [
-     "27 Minuten",
+     "22 Minuten",
      "Legt euer Schild im richtigen Abstand zur Erbsen-Sonne ab.",
      "In der Planetengruppe",
-     "Maßband, Schnur mit Meterknoten, Schild",
+     "Maßband am Boden, Schild",
      "Fertig, wenn das Schild liegt und euer Satz bereit ist.",
      "Die Nachbargruppe prüft den Abstand",
      "Planetenweg"
@@ -236,7 +236,7 @@
     "teile": [
      {
       "n": "Basis",
-      "t": "Mit der Schnur zählen und ablegen, den eigenen Satz vorlesen."
+      "t": "Die Zahl am Maßband zeigen, das Schild ablegen und den eigenen Satz vorlesen."
      },
      {
       "n": "Erweitert",
@@ -246,7 +246,7 @@
    },
    {
     "phase": "Planetenlauf: Wie lange dauert ein Jahr?",
-    "min": 8,
+    "min": 10,
     "soz": [
      "kl"
     ],
@@ -259,7 +259,7 @@
      4
     ],
     "lehrer": "Malt oder legt vier Kreise um eine Sonne: „Jetzt stimmt nur die Zeit, nicht der Abstand.“\nVier Kinder sind Merkur, Venus, Erde und Mars. In 20 Sekunden läuft die Erde eine Runde, Merkur vier, Venus eineinhalb, Mars nur eine halbe.\nZeigt danach Jupiter: in derselben Zeit nur ein kleines Zwölftel.",
-    "kinder": "Laufen und zählen die Runden laut.\nSagen: „Der Außenplanet kommt kaum voran.“\nWechseln die Rollen.",
+    "kinder": "Laufen und zählen die Runden laut.\nSagen: „Der Außenplanet kommt kaum voran.“\nWechseln die Rollen, bis alle einmal gelaufen sind. Wer zuschaut, zählt für einen Planeten mit.",
     "medien": [
      {
       "typ": "frei",
@@ -270,7 +270,7 @@
    },
    {
     "phase": "Unser Plan und das Buchbild",
-    "min": 17,
+    "min": 20,
     "soz": [
      "ea",
      "pa"
@@ -284,8 +284,8 @@
      3,
      5
     ],
-    "lehrer": "Zeigt ein gewöhnliches Buchbild des Sonnensystems, auf dem Planeten dicht und groß nebeneinander liegen.\nFragt: „Was zeigt dieses Bild falsch, und warum malt man es trotzdem so?“\nLässt den Planetenweg maßstäblich in den Plan zeichnen (1 Meter ist 5 Millimeter) und die Frage bearbeiten.",
-    "kinder": "Zeichnen die Planeten auf die Linie und sehen die innere Häufung.\nSchreiben zwei Unterschiede: „Die Planeten sind viel zu groß“, „Die Abstände stimmen nicht“.\nDie schnellen Kinder rechnen Neptun im großen Modell aus.",
+    "lehrer": "Zeigt ein gewöhnliches Buchbild des Sonnensystems, auf dem Planeten dicht und groß nebeneinander liegen.\nFragt: „Was zeigt dieses Bild falsch, und warum malt man es trotzdem so?“\nSchreibt die acht Abstände an die Tafel und lässt den Planetenweg maßstäblich in den Plan zeichnen (1 Meter ist 5 Millimeter). Danach bearbeiten alle die Frage zum Buchbild.",
+    "kinder": "Zeichnen die Planeten auf die Linie und sehen die innere Häufung.\nSchreiben zwei Unterschiede: „Die Planeten sind viel zu groß“, „Die Abstände stimmen nicht“.\nDie schnellen Kinder rechnen: 9,5 Meter gegen 20,5 Meter.",
     "medien": [
      {
       "typ": "blatt",
@@ -300,7 +300,7 @@
     ],
     "kommentar": "Der Plan bringt den Weg in eine zweite Darstellung. Der Vergleich mit dem Buchbild schult den prüfenden Blick auf Modelle.",
     "auftrag": [
-     "14 Minuten",
+     "16 Minuten",
      "Trage die Planeten in den Plan ein und prüfe das Buchbild.",
      "Allein, dann mit dem Sitznachbarn",
      "Planetenschilder, Tabelle an der Tafel",
@@ -315,7 +315,7 @@
      },
      {
       "n": "Erweitert",
-      "t": "Zusätzlich Aufgabe 4: Neptun im Modell mit 107 Metern Erdabstand berechnen."
+      "t": "Zusätzlich Aufgabe 4: die Strecke Sonne bis Saturn mit der Strecke Saturn bis Neptun vergleichen."
      }
     ]
    },
@@ -336,7 +336,7 @@
      5
     ],
     "lehrer": "Legt das Foto und die Anfangszeichnungen aus.\nFragt: „Was hast du am Anfang anders gedacht?“ und „Warum dauert ein Neptunjahr so lange?“\nSagt: „Auch diese Linie ist ein Modell: In echt stehen die Planeten nicht in einer Reihe.“\nLässt einen Satz auf einen Zettel schreiben.",
-    "kinder": "Vergleichen ihren ersten Tipp: „Ich dachte, die Erde ist ganz nah.“\nAntworten: „Weil er weit außen ist, ist sein Weg um die Sonne lang.“\nSchreiben: „Das Sonnensystem ist fast leer.“",
+    "kinder": "Vergleichen ihren ersten Tipp: „Ich dachte, die Erde ist ganz nah.“\nAntworten: „Weil er weit außen ist, ist sein Weg um die Sonne lang, und er läuft auch langsamer.“\nSchreiben: „Das Sonnensystem ist fast leer.“",
     "medien": [
      {
       "typ": "frei",
@@ -346,8 +346,8 @@
     "kommentar": "Der Rückblick auf den ersten Tipp zeigt das eigene Umlernen. Der Modellhinweis verhindert die neue falsche Vorstellung von der Planetenreihe."
    }
   ],
-  "material": "Gelber Kreis (1 m Durchmesser), 2 Erbsen, Ortsplan mit Punkt in 107 m Abstand\n8 Pappen A4, Filzstifte, spitze Bleistifte, 8 Steine\n2 Maßbänder (mindestens 30 m) oder 3 Schnüre zu 10 m mit Meterknoten\nKreide oder 4 Seile, Fotoapparat oder Tablet, 24 Blätter, Zettel",
-  "notizen": "Plan B\n– Regen oder Frost: Turnhalle, Diagonale etwa 30 m, oder langer Flur.\n– Nur 25 m frei: Uranus und Neptun auf dem Boden mit Pfeil und Zahl markieren.\nErwartetes Ergebnis\n– Merkur 0,4 m, Venus 0,7 m, Erde 1 m, Mars 1,5 m, Jupiter 5,2 m, Saturn 9,5 m, Uranus 19,1 m, Neptun 30 m.\n– Im großen Modell: Neptun rund 3,2 km.\nSicherheit\n– Aufsicht draußen mit Warnwesten, nicht auf Parkflächen messen. Nie in die Sonne schauen. Maßbänder nicht quer über Laufwege spannen, warm anziehen.",
+  "material": "Gelber Kreis (1 m Durchmesser), 2 Erbsen, Ortsplan mit Punkt in 107 m Abstand\n8 Pappen A4, Filzstifte, spitze Bleistifte, 8 Steine\n1 Maßband (30 m) oder 3 Schnüre zu 10 m mit Meterknoten zum Aneinanderlegen\nKreide oder 4 Seile, Fotoapparat oder Tablet, 24 Blätter, Zettel",
+  "notizen": "Plan B\n– Regen oder Frost: Turnhalle, Diagonale etwa 30 m, oder langer Flur.\n– Nur 25 m frei: Uranus und Neptun auf dem Boden mit Pfeil und Zahl markieren.\nErwartetes Ergebnis\n– Merkur 0,4 m, Venus 0,7 m, Erde 1 m, Mars 1,5 m, Jupiter 5,2 m, Saturn 9,5 m, Uranus 19,2 m, Neptun 30 m.\n– Im großen Modell: Neptun rund 3,2 km.\nSicherheit\n– Aufsicht draußen mit Warnwesten, nicht auf Parkflächen messen. Nie in die Sonne schauen. Maßbänder nicht quer über Laufwege spannen, warm anziehen.",
   "sachanalyse": "Das Sonnensystem\n– Neben den acht Planeten gibt es Zwergplaneten, Monde, Asteroiden und Kometen [[dlrso]]\n– Alle Planeten umlaufen die Sonne in gleicher Richtung und nahezu in einer Ebene [[dlrmis 9]]\nGestein und Gas\n– Merkur, Venus, Erde und Mars bestehen vor allem aus Gestein und Metall, Jupiter, Saturn, Uranus und Neptun vorwiegend aus Gas [[dlrmis 11]]\n– Die Gasriesen haben einen bis zu elfmal größeren Durchmesser als die Erde [[dlrmis 9]]\nAbstände\n– Entfernungen im Sonnensystem gibt man als Vielfaches des Erdabstands an, der Astronomischen Einheit [[dlrweit]]\n– Merkur steht 0,39, Jupiter 5,2 und Neptun 30,1 Astronomische Einheiten von der Sonne [[dlrweit]]\n– Die Erde ist im Mittel 149,6 Millionen Kilometer von der Sonne entfernt [[dlrmis 23]]\nUmlaufzeiten\n– Die Erde umkreist die Sonne einmal in 365,24 Tagen [[dlrmis 23]]\n– Merkur braucht 88 Tage für einen Umlauf, der Zwergplanet Pluto 248 Jahre [[dlrmis 11]]",
   "lernvoraussetzungen": "Die Kinder kennen die Namen mehrerer Planeten und wissen, dass die Erde um die Sonne läuft. Sie können Längen in Metern messen und mit Kommazahlen auf dem Maßband umgehen.",
   "lv": {
@@ -468,7 +468,7 @@
       "bild": ""
      },
      {
-      "v": "Uranus: Gasplanet. Abstand 19,1 m (19,1-mal Erde). Ein Jahr: 84 Jahre. Größe: 4-mal so breit wie die Erde. Punkt: ein Staubkorn (0,3 mm).",
+      "v": "Uranus: Gasplanet. Abstand 19,2 m (19,2-mal Erde). Ein Jahr: 84 Jahre. Größe: 4-mal so breit wie die Erde. Punkt: ein Staubkorn (0,3 mm).",
       "r": "",
       "bild": ""
      },
@@ -483,7 +483,7 @@
     "id": "k2",
     "name": "Wegplan für die Lehrkraft",
     "art": "text",
-    "text": "Start: Erbse = Sonne (0 m)\nMerkur        0,4 m\nVenus         0,7 m\nErde          1,0 m\nMars          1,5 m\nJupiter       5,2 m\nSaturn        9,5 m\nUranus       19,1 m\nNeptun       30,0 m\n\nBeim Planetenlauf (eine Erdrunde in 20 Sekunden):\nMerkur 4 Runden, Venus 1 1/2, Erde 1, Mars 1/2, Jupiter 1/12"
+    "text": "Start: Erbse = Sonne (0 m)\nMerkur        0,4 m\nVenus         0,7 m\nErde          1,0 m\nMars          1,5 m\nJupiter       5,2 m\nSaturn        9,5 m\nUranus       19,2 m\nNeptun       30,0 m\n\nBeim Planetenlauf (eine Erdrunde in 20 Sekunden):\nMerkur 4 Runden, Venus 1 1/2, Erde 1, Mars 1/2, Jupiter 1/12"
    },
    {
     "id": "k3",
@@ -518,14 +518,14 @@
   "dida": {
    "gegenwart": "Planeten kennen die Kinder aus Büchern, Filmen und Spielzeug, meist als bunte Kugeln nebeneinander. Dass diese Bilder die Größen und Abstände verzerren, haben die wenigsten bemerkt.",
    "zukunft": "Das Arbeiten mit Maßstab trägt Karten und Pläne in Sachunterricht und Mathematik. Auf die Umlaufzeit als Jahr bauen später Jahreszeiten und Kalender auf.",
-   "struktur": "Alle Planeten kreisen in gleicher Richtung um die Sonne, innen die kleinen Gesteinsplaneten, außen die großen Gasplaneten. Der Abstand bestimmt, wie lang der Weg ist und damit wie lange ein Jahr dauert. Die Körper sind winzig gegenüber den Zwischenräumen.",
+   "struktur": "Alle Planeten kreisen in gleicher Richtung um die Sonne, innen die kleinen Gesteinsplaneten, außen die großen Gasplaneten. Je größer der Abstand, desto länger ist der Weg und desto langsamer läuft der Planet, darum dauert sein Jahr länger. Die Körper sind winzig gegenüber den Zwischenräumen.",
    "exemplar": "Der Planetenweg steht für jedes maßstäbliche Modell: Es muss alles im selben Verhältnis schrumpfen. Am Sonnensystem wird das besonders deutlich, weil Größen und Abstände weit auseinanderklaffen.",
    "zugang": "Der Tipp zur gelben Sonne deckt das Buchbild im Kopf auf. Der Weg, den die Kinder selbst messen und abschreiten, macht die Abstände körperlich erfahrbar.",
    "bildung": "Die Kinder erfahren, wie klein unsere Erde im Weltraum ist, und dass Bilder Wirklichkeit auswählen und verzerren. Sie lernen, ein Modell zu befragen, statt es für die Sache zu halten.",
    "reduktion": "Weggelassen sind Ellipsenbahnen, Monde und Ringe. Die Planeten stehen auf einer Linie, obwohl sie es nie alle tun. Die Zahlen sind gerundete Mittelwerte. Der Planetenlauf zeigt nur die Zeit, nicht die Abstände.",
    "lernaufgabe": "„Baut einen Planetenweg, der im richtigen Verhältnis steht, und erklärt, was Buchbilder verschweigen.“ Die Aufgabe verlangt Ablesen, Messen, Ordnen und Urteilen über ein Modell.",
    "methodik": "Erst der eigene Tipp, dann die Auflösung, dann der zweite Maßstab, weil ohne die Frage kein Grund zum Umrechnen besteht. Arbeit in acht Gruppen, damit jede genau einen Planeten hat. Die Bewegung kommt nach dem Messen und vor dem Zeichnen.",
-   "diff": "Alle gestalten ein Schild, messen und zeichnen. Basis: innere Planeten und fertige Meterwerte. Erweitert: äußere Planeten selbst berechnen, Zwischenabstände und Neptun im 107-m-Modell. Entschieden wird bei der Gruppenbildung nach Rechensicherheit.",
+   "diff": "Alle gestalten ein Schild, stellen es auf und zeichnen den Plan. Basis: innere Planeten und fertige Meterwerte vom Maßband. Erweitert: äußere Planeten, Nachbarabstände berechnen, das große Modell überschlagen und zwei Teilstrecken vergleichen. Entschieden wird bei der Gruppenbildung nach Rechensicherheit.",
    "schwierig": "Kinder messen vom Nachbarschild statt von der Sonne: immer bei der Erbse beginnen. Sie meinen, die Planeten stünden in einer Reihe: am Ende das Kreismodell des Planetenlaufs zeigen. Kommazahlen: 0,4 m als 40 cm lesen lassen.",
    "momente": "Beim Schild: Schreibt die Gruppe den Abstand zur Sonne und nicht zum Nachbarn? Auf dem Weg: Kommentiert jemand die Leere zwischen Jupiter und Saturn? Beim Buchbild: Werden Größe und Abstand getrennt genannt?"
   },
@@ -568,7 +568,7 @@
      "typ": "zeichnen"
     },
     {
-     "anw": "Trage die acht Planeten ein. 1 m auf dem Hof sind 5 mm auf dem Blatt.",
+     "anw": "Trage die acht Planeten ein. 1 m auf dem Hof sind 5 mm auf dem Blatt. Die vier inneren darfst du zusammen beschriften.",
      "loesung": "Die vier Gesteinsplaneten liegen ganz dicht bei der Sonne.",
      "niveau": 1,
      "z": 0,
@@ -601,8 +601,8 @@
      "typ": "aufgabe"
     },
     {
-     "anw": "Im großen Modell ist die Erde 107 m weg, Neptun 30-mal so weit. Wie weit ist Neptun?",
-     "loesung": "30 · 107 m = 3210 m, also rund 3,2 km",
+     "anw": "Was ist länger: der Weg von der Sonne bis Saturn oder von Saturn bis Neptun? Rechne.",
+     "loesung": "30 m − 9,5 m = 20,5 m. Von Saturn bis Neptun ist es mehr als doppelt so weit.",
      "niveau": 3,
      "z": 3,
      "lin": "k5",

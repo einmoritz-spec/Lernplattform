@@ -197,7 +197,7 @@
     "teile": [
      {
       "n": "Basis",
-      "t": "Verbindet die vier E-Mails und schreibt zu jeder E-Mail in der Tabelle ein Schlagwort."
+      "t": "Verbindet die vier E-Mails und schreibt zu den beiden E-Mails in der Tabelle je ein Schlagwort als Betreff."
      },
      {
       "n": "Erweitert",
@@ -220,8 +220,8 @@
     "tz": [
      2
     ],
-    "lehrer": "Zeigt die Mail an Leo und die Mail an die Bücherei nebeneinander.\nFragt: „Welche ist in Ordnung, welche nicht? Woran liegt das?“\nLässt zu zweit die zweite Mail verbessern, dann sammelt: „Anrede, Sätze, Gruß.“\nEntwickelt das Tafelbild: Betreff, Anrede, Absätze, Gruß, Vorname.\nSagt: „LG ist unter Freunden üblich, an die Bücherei passt es nicht. Dort schreibt man ‚Sie‘ groß.“",
-    "kinder": "Vergleichen: „Bei der Bücherei fehlt die Anrede.“ „LG ist zu kurz.“\nVerbessern: „Sehr geehrte Frau Sommer, ich möchte wissen …“\nOrdnen den Bauplan mit.",
+    "lehrer": "Zeigt die Mail an Leo und die Mail an die Bücherei nebeneinander.\nGibt den Basispaaren die Kärtchen „für Freunde“ und „offiziell“ zum Zuordnen.\nFragt: „Welche ist in Ordnung, welche nicht? Woran liegt das?“\nLässt zu zweit die zweite Mail verbessern, dann sammelt: „Anrede, Sätze, Gruß.“\nEntwickelt das Tafelbild: Betreff, Anrede, Absätze, Gruß, Vorname.\nSagt: „LG ist unter Freunden üblich, an die Bücherei passt es nicht. Dort schreibt man ‚Sie‘ groß.“",
+    "kinder": "Die Basispaare zeigen zu jeder Mail ein Kärtchen.\nVergleichen: „Bei der Bücherei fehlt die Anrede.“ „LG ist zu kurz.“\nVerbessern: „Sehr geehrte Frau Sommer, ich möchte wissen …“\nOrdnen den Bauplan mit.",
     "medien": [
      {
       "typ": "karten",
@@ -232,6 +232,11 @@
       "typ": "karten",
       "name": "Tafelbild",
       "ref": "k5"
+     },
+     {
+      "typ": "karten",
+      "ref": "k9",
+      "name": "Kärtchen für die Basis"
      }
     ],
     "kommentar": "Der Vergleich macht sichtbar, dass der Ton zum Empfänger gehört und nicht zur Technik.",
@@ -270,7 +275,7 @@
     "tz": [
      3
     ],
-    "lehrer": "Stellt die drei Empfänger vor, die vorher zugestimmt haben: Bücherei, Hausmeisterin, Schulsekretariat. Jedes Paar wählt eine Person.\nSagt: „Was wollt ihr wirklich wissen? Schreibt zuerst den Betreff.“\nGeht herum und fragt: „Versteht die Person, was ihr wollt, ohne nachzufragen?“\nWeist auf die Höflichkeitsform hin: „Sie“ und „Ihnen“ groß.",
+    "lehrer": "Stellt die drei Empfänger, die vorher zugestimmt haben, mit Namen vor: Bücherei, Hausmeisterin, Schulsekretariat. Jedes Paar wählt eine Person, höchstens vier Paare dieselbe.\nSagt: „Was wollt ihr wirklich wissen? Schreibt zuerst den Betreff.“\nGeht herum und fragt: „Versteht die Person, was ihr wollt, ohne nachzufragen?“\nWeist auf die Höflichkeitsform hin: „Sie“ und „Ihnen“ groß.",
     "kinder": "Einigen sich auf eine Frage, zum Beispiel: „Haben Sie Bücher über Igel?“\nSchreiben Betreff, Anrede, zwei Absätze, Gruß und Vorname auf das Mailblatt.\nLesen einander vor und verbessern.",
     "medien": [
      {
@@ -380,7 +385,7 @@
     "tz": [
      5
     ],
-    "lehrer": "Fragt: „Wann würdet ihr einen Brief mit der Post schicken, wann eine E-Mail?“\nZeigt einen verschlossenen Umschlag: „Liegt er auf dem Tisch eines anderen. Darfst du ihn öffnen?“\nErklärt: „Fremde Post geht niemanden etwas an. Das gilt auch für E-Mails.“\nBlitzlicht: „Was braucht eine gute E-Mail?“",
+    "lehrer": "Legt die zwei Situationskarten hin und fragt: „Wann würdet ihr einen Brief mit der Post schicken, wann eine E-Mail?“\nZeigt einen verschlossenen Umschlag: „Dieser Brief ist für jemand anderen und liegt auf seinem Tisch. Darfst du ihn öffnen?“\nErklärt: „Fremde Post geht niemanden etwas an. Auch fremde E-Mails lesen wir nicht.“\nBlitzlicht: „Was braucht eine gute E-Mail?“",
     "kinder": "Antworten: „Oma freut sich über einen Brief.“ „Wenn es schnell gehen soll, eine Mail.“\nSagen: „Nein, das ist nicht meine Post.“\nNennen: Betreff, Anrede, Gruß, Vorname.",
     "medien": [
      {
@@ -542,11 +547,11 @@
     "saetze": 1,
     "liste": [
      {
-      "v": "Betreff: Samstag\nHi Leo,\nkommst du mit zum Spielplatz?\nLG Mia",
+      "v": "An: Leo\nBetreff: Samstag\nHi Leo,\nkommst du mit zum Spielplatz?\nLG Mia",
       "r": ""
      },
      {
-      "v": "Betreff: Frage\nLG, wann habt ihr auf?\nMia",
+      "v": "An: Bücherei\nBetreff: Frage\nLG, wann habt ihr auf?\nMia",
       "r": ""
      }
     ]
@@ -627,7 +632,25 @@
     "id": "k8",
     "name": "Antwort von Frau Sommer",
     "art": "text",
-    "text": "Betreff: Antwort: Öffnungszeiten\nSehr geehrte Kinder,\ndie Bücherei hat donnerstags bis 17 Uhr offen.\nMit freundlichen Grüßen\nA. Sommer"
+    "text": "Betreff: Antwort: Öffnungszeiten\nLiebe Kinder,\ndie Bücherei hat donnerstags bis 17 Uhr offen.\nMit freundlichen Grüßen\nA. Sommer"
+   },
+   {
+    "id": "k9",
+    "name": "Kärtchen für die Basis: Freund oder offiziell",
+    "art": "karten",
+    "gr": "streifen",
+    "stufe": "basis",
+    "saetze": 3,
+    "liste": [
+     {
+      "v": "für Freunde",
+      "r": ""
+     },
+     {
+      "v": "offiziell",
+      "r": ""
+     }
+    ]
    }
   ],
   "reserve": {
@@ -645,8 +668,8 @@
     3,
     4
    ],
-   "lehrer": "Gibt jedem Paar eine Antwort von „Frau Sommer“: „Sehr geehrte Kinder, die Bücherei hat donnerstags bis 17 Uhr offen. Mit freundlichen Grüßen, A. Sommer“.\nSagt: „Schreibt eine kurze Dankesmail zurück. Was steht jetzt im Betreff?“",
-   "kinder": "Schreiben Betreff, Anrede, Dank und Gruß.\nVergleichen: „Antwort auf unsere Frage: Danke“.",
+   "lehrer": "Gibt jedem Paar eine erfundene Antwort von „Frau Sommer“: „Liebe Kinder, die Bücherei hat donnerstags bis 17 Uhr offen. Mit freundlichen Grüßen, A. Sommer“.\nSagt: „Schreibt eine kurze Dankesmail zurück. Was steht jetzt im Betreff?“",
+   "kinder": "Schreiben Betreff, Anrede, Dank und Gruß.\nVergleichen die Betreffzeilen, zum Beispiel: „Danke für die Öffnungszeiten“.",
    "medien": [
     {
      "typ": "karten",
@@ -659,7 +682,7 @@
   },
   "dida": {
    "exemplar": "Die Anfrage an Bücherei oder Hausmeisterin steht für jede Nachricht, auf die man eine Antwort braucht. Ein klarer Betreff, die passende Anrede und ein höflicher Schluss gelten für Mails, Zettel und förmliche Briefe.",
-   "gegenwart": "Viele Kinder sehen zu Hause, dass Erwachsene Mails und Nachrichten schreiben, manche schreiben selbst Sprachnachrichten oder Chats. Dort fehlen Betreff und Gruß oft. In der Schule erleben sie, dass das bei offiziellen Empfängern nicht trägt.",
+   "gegenwart": "Kinder kennen Nachrichten vom Handy der Erwachsenen, manche verschicken selbst Sprachnachrichten oder chatten. Ein Chat kommt ohne Betreff und auch ohne Gruß aus. Bei der Anfrage an die Bücherei merken sie, dass das bei offiziellen Empfängern nicht trägt.",
    "zukunft": "Später schreiben die Kinder Anfragen an Vereine, Bitten an Lehrkräfte und Bewerbungen um Praktika. Der Bauplan und die Höflichkeitsform bleiben, die Sprache wird vielfältiger.",
    "struktur": "Betreff, Anrede, Text und Gruß richten sich alle nach Empfänger und Anliegen. Der Betreff entscheidet, ob eine Mail geöffnet wird, der Text, ob sie beantwortet werden kann.",
    "zugang": "Das Postfach mit sechs Zeilen und einer verlorenen Sache macht die Bedeutung des Betreffs erfahrbar. Der Vergleich zweier Mails zeigt den Ton. Die echte Antwort macht die Mühe sichtbar lohnend.",

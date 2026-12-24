@@ -160,7 +160,7 @@
      2,
      3
     ],
-    "lehrer": "Schreibt „2 002 : 7“ und fragt: „Passt die 7 in die 2 Tausender? Wo fängt das Ergebnis an?“\nZeichnet drei Kästchen unter H Z E. Spricht: „7 passt 0-mal in die 2, also nehme ich die Hunderter dazu.“\nLässt zu zweit für 8 760 : 4 und 12 246 : 6 Kästchen zeichnen und die Anzahl begründen.\nBestätigt: 4 passt in die 8 Tausender, also vier Kästchen. Bei 12 246 passt die 6 nicht in die 1 Zehntausender, also wieder vier.",
+    "lehrer": "Schreibt „2 002 : 7“ und fragt: „Passt die 7 in die 2 Tausender? Wo fängt das Ergebnis an?“\nZeichnet drei Kästchen unter H Z E. Spricht: „7 passt 0-mal in die 2, also nehme ich die Hunderter dazu. Ganz vorn schreibe ich dafür keine Null.“\nLässt zu zweit für 8 760 : 4 und 12 246 : 6 Kästchen zeichnen und die Anzahl begründen.\nBestätigt: 4 passt in die 8 Tausender, also vier Kästchen. Bei 12 246 passt die 6 nicht in die 1 Zehntausender, also wieder vier.",
     "kinder": "Vergleichen: „2 Tausender kann man nicht durch 7 teilen, ohne umzutauschen.“\nZeichnen Kästchen für die Stellen.\nSagen für 8 760 : 4: „4 passt in 8, vier Kästchen.“\nSagen für 12 246 : 6: „12 Tausender durch 6, vier Kästchen.“",
     "medien": [
      {
@@ -191,7 +191,7 @@
      3,
      4
     ],
-    "lehrer": "Gibt jedem Paar das Blatt und sagt: „Erst Kästchen, dann rechnen. Malt jede Null im Ergebnis farbig an. Dann Probe mit Mal.“\nBeobachtet die Nullstellen und fragt: „Wie oft passt die 7 in die 0 Zehner?“\nLegt den Basiskindern Rechengeld hin und lässt das Teilen der Hunderter nachlegen.",
+    "lehrer": "Gibt jedem Paar das Blatt und sagt: „Erst Kästchen, dann rechnen. Malt jede Null im Ergebnis farbig an. Dann Probe mit Mal.“\nBeobachtet die Nullstellen und fragt: „Wie oft passt die 8 in die 3 Zehner?“\nLegt den Basiskindern Rechengeld hin und lässt das Teilen der Hunderter nachlegen.",
     "kinder": "Rechnen abwechselnd: Ein Kind schreibt, eines spricht die Schritte.\nMarkieren die Null: 8 760 : 4 = 2 190.\nRechnen die Probe schriftlich, zum Beispiel 2 041 · 6 = 12 246.\nVergleichen die Stellenzahl mit ihren Kästchen.",
     "medien": [
      {
@@ -225,7 +225,7 @@
      },
      {
       "n": "Erweitert",
-      "t": "Rechnet 2 002 : 7, 12 246 : 6 und 6 018 : 6, sagt vorher die Nullstelle und erklärt sie dem Partnerkind."
+      "t": "Rechnet 12 246 : 6, 6 018 : 6 und 40 030 : 5, sagt vorher jede Nullstelle und erklärt sie dem Partnerkind. Wer noch Zeit hat, rechnet 2 842 : 7."
      }
     ]
    },
@@ -309,7 +309,7 @@
     "kommentar": "Die eigene Checkliste hält fest, was in der Stunde gelernt wurde. Die falsche Aufgabe zeigt, ob das Kind Überschlag und Stellenzahl nutzt."
    }
   ],
-  "material": "Rechengeld (Hunderter, Zehner, Einer) für die Basiskinder, je Paar ein Satz oder eine Schale\nFarbstifte, Kästchenpapier, je Kind 1 Blatt\nFür die Reserve: die Vorhersagekarten",
+  "material": "Rechengeld (Hunderter, Zehner, Einer) und Tausender-Karten für die Basiskinder, je Paar ein Satz\nFarbstifte, Kästchenpapier, je Kind 1 Blatt\nFür die Reserve: die Vorhersagekarten",
   "notizen": "Plan B\n– Verfahren sitzt noch nicht: Basiskinder rechnen nur 8 760 : 4 und 3 120 : 6 schrittweise mit Rechengeld und schreiben daneben die Ziffern.\n– Zeit knapp: eigene Aufgaben als Hausaufgabe, Checkliste trotzdem.\nErwartete Ergebnisse\n– Siehe Tafelbild. Vorhersagekarten: 1 206, 1 003, 1 003, 1 010, 2 010.\nOrganisation\n– Paare mit gemischter Sicherheit bilden; das sichere Kind spricht zuerst nicht vor, sondern prüft.\n– Ein Lösungsblatt nur für die Lehrkraft bereitlegen.",
   "sachanalyse": "Nullen im Ergebnis\n– Die Rechnung ist auch bei aufgegangener Division nicht beendet, wenn noch eine Null an der Einerstelle steht, so bei 8 760 : 4 = 2 190 [[pkemhdiv3 1]]\n– Nullen an anderen Stellen des Dividenden werden wie alle Ziffern heruntergeholt, etwa 2 002 : 7 = 286 [[pkemhdiv3 2]]\n– Die Null an einer Stelle, die 0-mal teilbar ist, lassen Kinder häufig weg [[pkemhdiv3 2]]\n– Oft wird keine Null notiert, wenn nach dem Herunterholen der Stellenwert nicht durch den Divisor geteilt werden kann [[pkemhdivw]]\nPrüfen und Fehler\n– Die Probe durch Malnehmen kontrolliert, ob die Division stimmt [[pkemhdiv3 1]]\n– Die Stellenzahl der Probe lässt sich mit der Divisionsaufgabe vergleichen [[pkemhdiv3 2]]\n– Zu viele Ziffern heruntergeholt ergibt etwa 34 statt 304 bei 2 432 : 8 [[pkemhdiv4 2, 4]]\nHilfen\n– Passt der Divisor nicht in die erste Ziffer, nimmt man die nächste Stelle dazu [[pkemhdiv2 2]]\n– Stellenwerte T H Z E helfen am Anfang bei der stellengerechten Notation [[pkemhdiv2 1]]",
   "lernvoraussetzungen": "Die Kinder kennen den Ablauf der schriftlichen Division durch einstellige Zahlen und das Einmaleins weitgehend. Nullen im Ergebnis sind noch eine Fehlerstelle.",
@@ -400,7 +400,7 @@
     "id": "k1",
     "name": "Tafelbild",
     "art": "text",
-    "text": "Kein Ergebnis ohne Null!\n\n2 432 : 8   8 · 300 = 2 400, also 304 (nicht 34)\n2 002 : 7 = 286      (H Z E)\n8 760 : 4 = 2 190    (T H Z E)\n12 246 : 6 = 2 041   (T H Z E)\nProbe: Ergebnis · Teiler = Dividend\n\nLösungen Blatt: 2 432 : 8 = 304, 8 760 : 4 = 2 190, 3 120 : 6 = 520, 2 002 : 7 = 286, 12 246 : 6 = 2 041, 4 860 : 9 = 540, 6 018 : 6 = 1 003, 40 030 : 5 = 8 006"
+    "text": "Kein Ergebnis ohne Null!\n\n2 432 : 8   8 · 300 = 2 400, also 304 (nicht 34)\n2 002 : 7 = 286      (H Z E)\n8 760 : 4 = 2 190    (T H Z E)\n12 246 : 6 = 2 041   (T H Z E)\nProbe: Ergebnis · Teiler = Dividend\nGanz vorn im Ergebnis steht keine Null. In der Mitte und am Ende darf keine fehlen.\n\nLösungen Blatt: 2 432 : 8 = 304, 8 760 : 4 = 2 190, 3 120 : 6 = 520, 2 842 : 7 = 406, 12 246 : 6 = 2 041, 4 860 : 9 = 540, 6 018 : 6 = 1 003, 40 030 : 5 = 8 006"
    },
    {
     "id": "k2",
@@ -426,7 +426,7 @@
     "saetze": 1,
     "liste": [
      {
-      "v": "„… passt 0-mal in die …, ich schreibe 0 und nehme die nächste Stelle dazu.“",
+      "v": "Mitten in der Rechnung: „… passt 0-mal in die …. Ich schreibe 0 ins Ergebnis und hole die nächste Ziffer.“",
       "r": "",
       "bild": ""
      }
@@ -523,7 +523,7 @@
    },
    "bs": [
     {
-     "anw": "Setze zuerst die Kästchen für das Ergebnis, dann rechne. Male jede Null farbig an.",
+     "anw": "Setze zuerst die Kästchen für das Ergebnis, dann rechne. Male jede Null im Ergebnis farbig an. Rechne die Probe mit Mal auf das freie Karo.",
      "aufbau": "zufall",
      "op": ":",
      "eigenAn": true,
@@ -566,7 +566,7 @@
      "aufbau": "zufall",
      "op": ":",
      "eigenAn": true,
-     "eigSchr": "2002 : 7\n12246 : 6\n4860 : 9",
+     "eigSchr": "2842 : 7\n12246 : 6\n4860 : 9",
      "n": 3,
      "stellen": 4,
      "summanden": 2,
@@ -579,7 +579,7 @@
      "items": [
       {
        "zs": [
-        2002,
+        2842,
         7
        ],
        "rest": 0
@@ -636,7 +636,7 @@
      "typ": "aufgabe",
      "anw": "Baue eine eigene Aufgabe mit Null im Ergebnis. Denke rückwärts: Ergebnis mal Teiler.",
      "loesung": "Zum Beispiel 405 · 6 = 2 430, also 2 430 : 6 = 405.",
-     "niveau": 2,
+     "niveau": 0,
      "z": 4,
      "lin": "k5"
     }

@@ -93,9 +93,10 @@
     "teile": {
      "subj": "Der Schüler",
      "bed": "am Fehlerpunkt eines Partnerkindes",
-     "mass": "mit den Wörtern gegenüber und gleich weit",
-     "inhalt": "warum ein Bildpunkt nicht richtig liegt",
-     "op": "begründen"
+     "mass": "mit den Wörtern „gegenüber“ und „gleich weit“",
+     "inhalt": "",
+     "op": "begründen",
+     "nach": "warum ein Bildpunkt nicht richtig liegt"
     },
     "th": [
      "sach"
@@ -156,7 +157,7 @@
      2
     ],
     "lehrer": "Macht am Punkt A vor: „Ein Kind zählt Kästchen bis zur Achse: 5 Kästchen. Das andere geht in derselben Kästchenreihe 5 Kästchen auf der anderen Seite.“\nBetont: „Gleiche Reihe, gleich weit, gegenüber.“\nGeht herum und fragt: „Zählst du bis zur Achse oder vom Rand?“\nLässt am Ende mit dem Spiegel prüfen.",
-    "kinder": "Zählen und setzen abwechselnd A′ bis E′.\nSagen: „A ist 5 Kästchen weg, A′ auch 5.“\nVerbinden die Punkte in der Reihenfolge A′ bis E′ und prüfen mit dem Spiegel.",
+    "kinder": "Kreuzen zuerst bei Aufgabe 1 das Spiegelbild an.\nZählen und setzen bei Aufgabe 2 abwechselnd A′ bis E′.\nSagen: „A ist 5 Kästchen weg, A′ auch 5.“\nVerbinden die Punkte in der Reihenfolge A′ bis E′ und prüfen mit dem Spiegel.",
     "medien": [
      {
       "typ": "blatt",
@@ -176,7 +177,7 @@
      "Kästchenreihe mit dem Finger verfolgen",
      "Fertig, wenn A′ bis E′ verbunden sind.",
      "Mit dem Spiegel prüfen",
-     "Aufgabe 2 auf Blatt 1"
+     "Blatt 1: Aufgabe 1 ankreuzen, dann Aufgabe 2"
     ]
    },
    {
@@ -224,7 +225,7 @@
     "teile": [
      {
       "n": "Basis",
-      "t": "Blatt b2: senkrechte Achse, das Haus, alle Eckpunkte liegen auf Kästchenkreuzungen."
+      "t": "Blatt b2: senkrechte Achse, das Haus mit dem schiefen Dach, alle Eckpunkte auf Kästchenkreuzungen. Wer fertig ist, spiegelt auch den Becher."
      },
      {
       "n": "Erweitert",
@@ -287,7 +288,7 @@
      4,
      1
     ],
-    "lehrer": "Zeigt noch einmal A und B: „Sagt, warum A nicht stimmt. Verwendet: gegenüber, gleich weit.“\nHält den Merksatz fest: „Jeder Bildpunkt liegt gegenüber, gleich weit von der Achse, in derselben Kästchenreihe (senkrecht zur Achse).“\nFragt: „Geht ihr am Rand im Original im Uhrzeigersinn von A über B zu C: Wie läuft es im Spiegelbild?“\nDaumenprobe: „Ich kann einen falschen Punkt finden.“",
+    "lehrer": "Zeigt noch einmal A und B: „Sagt, warum A nicht stimmt. Verwendet: gegenüber, gleich weit.“\nHält den Merksatz fest: „Jeder Bildpunkt liegt gegenüber, gleich weit von der Achse, auf einer Linie senkrecht zur Achse.“\nFragt: „Fahrt bei Aufgabe 2 von A über B nach C. Fahrt dann von A′ über B′ nach C′. Dreht ihr beide Male gleich herum?“\nDaumenprobe: „Ich kann einen falschen Punkt finden.“",
     "kinder": "Formulieren den Merksatz und wiederholen ihn.\nFahren die Figur mit dem Finger ab und sagen: „Im Spiegelbild geht es andersherum.“\nZeigen den Daumen.",
     "medien": [
      {
@@ -304,7 +305,7 @@
    }
   ],
   "material": "Je Kind: Blatt b1 und b4, b2 (Basis) oder b3 (Erweitert), Lineal, Bleistift\nJe Paar: 1 Spiegel\nGroßer Spiegel oder Dokumentenkamera, Tafel\nReserve: je Kind ein quadratisches Kästchenblatt",
-  "notizen": "Plan B\n– Kinder verzählen sich: Kästchenreihe mit dem Lineal unterlegen.\n– Spiegel zu knapp: Spiegel wandert, das Nachbarpaar wartet mit dem Zählen.\nErwartete Ergebnisse\n– Bild B ist gespiegelt. A′ bis E′ liegen auf derselben Reihe wie A bis E, gleich weit von der Achse.\nSicherheit und Organisation\n– Spiegel aus Kunststoff nutzen, nicht in die Sonne halten.",
+  "notizen": "Plan B\n– Kinder verzählen sich: Kästchenreihe mit dem Lineal unterlegen.\n– Spiegel zu knapp: Spiegel wandert, das Nachbarpaar wartet mit dem Zählen.\nErwartete Ergebnisse\n– Bild B ist gespiegelt. A′ bis E′ liegen auf derselben Reihe wie A bis E, gleich weit von der Achse.\nSicherheit und Organisation\n– Spiegel aus Kunststoff nutzen, niemanden mit der Sonne blenden.\n– Bei der Reserve nur auf einer weichen Unterlage durchstechen, nie in der Hand.",
   "sachanalyse": "Was beim Spiegeln geschieht\n– Bei der Spiegelung wird die Strecke zwischen Punkt und Bildpunkt von der Achse senkrecht halbiert [[pkcsy2 1]]\n– Der Bildpunkt liegt genauso weit hinter dem Spiegel wie der Punkt davor [[pkcsy2 1]]\n– Die Spiegelung kehrt den Umlaufsinn einer Figur um [[pkcsy2 6]]\n– Längen und Winkel bleiben erhalten, Form und Größe der Figur ändern sich nicht [[pkcsy2 2]]\nWas Kinder daran lernen\n– Bei achsensymmetrischen Figuren liegen Punkt und Bildpunkt im gleichen Abstand auf einer Senkrechten zur Achse [[pkpsym]]\n– Kinder finden Fehler in Spiegelbildern und erfinden eigene Spiegelrätsel [[pkcwsp]]\n– Ein Ziel ist, Figuren zu einer vorgegebenen Symmetrieachse symmetrisch zu ergänzen [[pkcwsp]]\n– Eine Partneraufgabe: Ein Kind gibt ein halbes Muster mit Achse vor, das andere ergänzt es, geprüft wird mit dem Spiegel [[mrdk 240]]",
   "lernvoraussetzungen": "Die Kinder kennen Spiegelachsen aus dem Falten und Schneiden, zählen Kästchen sicher und zeichnen Strecken mit dem Lineal.",
   "lv": {
@@ -426,7 +427,7 @@
   },
   "dida": {
    "exemplar": "Das punktweise Spiegeln an einer Achse steht für jede geometrische Abbildung, die Punkt für Punkt nach einer Regel erfolgt. Wer die Regel am Punkt versteht, kann jede Figur spiegeln, auch wenn sie viele Ecken hat.",
-   "gegenwart": "Kinder der Klasse 3 haben Klecksbilder und Faltschnitte gemacht und sehen Spiegelbilder in Pfützen und Fenstern. Dass links und rechts beim Spiegeln tauschen, überrascht sie bei Buchstaben immer wieder.",
+   "gegenwart": "Kinder der Klasse 3 haben Klecksbilder und Faltschnitte gemacht und sehen Spiegelbilder in Pfützen und Fenstern. Ein Wort, das sie in den Spiegel halten, lässt sich plötzlich schwer lesen, weil links und rechts vertauscht erscheinen.",
    "zukunft": "Die Punktregel führt später zum Konstruieren mit dem Geodreieck und zur Punktspiegelung und Drehung. Das Zählen auf dem Raster bereitet auch den Umgang mit Koordinaten vor.",
    "struktur": "Drei Bedingungen legen den Bildpunkt fest: gegenüber der Achse, gleich weit entfernt und auf der Senkrechten zur Achse. Fehlt eine, ist das Bild verschoben oder verzerrt. Die Richtung, in der man die Ecken durchläuft, kehrt sich um.",
    "zugang": "Zwei Bilder, von denen eines nur gerutscht ist, machen den Irrtum sichtbar. Der Spiegel entscheidet, ohne dass die Lehrkraft es sagt, und das Punktezählen macht die Regel am eigenen Blatt greifbar.",
@@ -439,7 +440,7 @@
    "Der Schüler kann an zwei Fahnenbildern mit dem Spiegel begründet ein Spiegelbild von einer verschobenen Kopie unterscheiden.",
    "Der Schüler kann beim Punkt-für-Punkt-Spiegeln zu zweit auf den Kästchenkreuzungen genau zu jedem Eckpunkt den Bildpunkt bestimmen.",
    "Der Schüler kann beim Zeichnen eines Spiegelrätsels mit genau einem Fehler eine Figur und ihr Spiegelbild herstellen.",
-   "Der Schüler kann am Fehlerpunkt eines Partnerkindes mit den Wörtern gegenüber und gleich weit warum ein Bildpunkt nicht richtig liegt begründen."
+   "Der Schüler kann am Fehlerpunkt eines Partnerkindes mit den Wörtern „gegenüber“ und „gleich weit“ begründen, warum ein Bildpunkt nicht richtig liegt."
   ]
  },
  "blaetter": [
@@ -530,7 +531,7 @@
     },
     {
      "typ": "bild",
-     "src": "data:image/svg+xml;utf8,<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 608 368\" font-family=\"sans-serif\" font-size=\"24\" text-anchor=\"middle\"><path d=\"M24 24v320M64 24v320M104 24v320M144 24v320M184 24v320M224 24v320M264 24v320M304 24v320M344 24v320M384 24v320M424 24v320M464 24v320M504 24v320M544 24v320M584 24v320M24 24h560M24 64h560M24 104h560M24 144h560M24 184h560M24 224h560M24 264h560M24 304h560M24 344h560\" stroke=\"silver\" stroke-width=\"1.5\" fill=\"none\"/><path d=\"M304 4V364\" stroke=\"darkred\" stroke-width=\"5\" stroke-dasharray=\"14 9\"/><path d=\"M104 144L184 64L264 144L264 304L104 304Z\" fill=\"silver\" fill-opacity=\"0.6\" stroke=\"black\" stroke-width=\"3.5\"/><circle cx=\"104\" cy=\"144\" r=\"6\"/><text x=\"85\" y=\"141\">A</text><circle cx=\"184\" cy=\"64\" r=\"6\"/><text x=\"184\" y=\"50\">B</text><circle cx=\"264\" cy=\"144\" r=\"6\"/><text x=\"283\" y=\"141\">C</text><circle cx=\"264\" cy=\"304\" r=\"6\"/><text x=\"277\" y=\"330\">D</text><circle cx=\"104\" cy=\"304\" r=\"6\"/><text x=\"91\" y=\"330\">E</text></svg>",
+     "src": "data:image/svg+xml;utf8,<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 608 368\" font-family=\"sans-serif\" font-size=\"24\" text-anchor=\"middle\"><path d=\"M24 24v320M64 24v320M104 24v320M144 24v320M184 24v320M224 24v320M264 24v320M304 24v320M344 24v320M384 24v320M424 24v320M464 24v320M504 24v320M544 24v320M584 24v320M24 24h560M24 64h560M24 104h560M24 144h560M24 184h560M24 224h560M24 264h560M24 304h560M24 344h560\" stroke=\"silver\" stroke-width=\"1.5\" fill=\"none\"/><path d=\"M304 4V364\" stroke=\"darkred\" stroke-width=\"5\" stroke-dasharray=\"14 9\"/><path d=\"M104 144L144 64L264 144L264 304L104 304Z\" fill=\"silver\" fill-opacity=\"0.6\" stroke=\"black\" stroke-width=\"3.5\"/><circle cx=\"104\" cy=\"144\" r=\"6\"/><text x=\"85\" y=\"141\">A</text><circle cx=\"144\" cy=\"64\" r=\"6\"/><text x=\"144\" y=\"50\">B</text><circle cx=\"264\" cy=\"144\" r=\"6\"/><text x=\"283\" y=\"141\">C</text><circle cx=\"264\" cy=\"304\" r=\"6\"/><text x=\"277\" y=\"330\">D</text><circle cx=\"104\" cy=\"304\" r=\"6\"/><text x=\"91\" y=\"330\">E</text></svg>",
      "ratio": 0.6053,
      "breite": 100,
      "align": "mitte",
@@ -540,7 +541,7 @@
      "loesung": "",
      "bilder": [
       {
-       "src": "data:image/svg+xml;utf8,<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 608 368\" font-family=\"sans-serif\" font-size=\"24\" text-anchor=\"middle\"><path d=\"M24 24v320M64 24v320M104 24v320M144 24v320M184 24v320M224 24v320M264 24v320M304 24v320M344 24v320M384 24v320M424 24v320M464 24v320M504 24v320M544 24v320M584 24v320M24 24h560M24 64h560M24 104h560M24 144h560M24 184h560M24 224h560M24 264h560M24 304h560M24 344h560\" stroke=\"silver\" stroke-width=\"1.5\" fill=\"none\"/><path d=\"M304 4V364\" stroke=\"darkred\" stroke-width=\"5\" stroke-dasharray=\"14 9\"/><path d=\"M104 144L184 64L264 144L264 304L104 304Z\" fill=\"silver\" fill-opacity=\"0.6\" stroke=\"black\" stroke-width=\"3.5\"/><circle cx=\"104\" cy=\"144\" r=\"6\"/><text x=\"85\" y=\"141\">A</text><circle cx=\"184\" cy=\"64\" r=\"6\"/><text x=\"184\" y=\"50\">B</text><circle cx=\"264\" cy=\"144\" r=\"6\"/><text x=\"283\" y=\"141\">C</text><circle cx=\"264\" cy=\"304\" r=\"6\"/><text x=\"277\" y=\"330\">D</text><circle cx=\"104\" cy=\"304\" r=\"6\"/><text x=\"91\" y=\"330\">E</text><path d=\"M504 144L424 64L344 144L344 304L504 304Z\" fill=\"mistyrose\" fill-opacity=\"0.6\" stroke=\"black\" stroke-width=\"3.5\"/><circle cx=\"504\" cy=\"144\" r=\"6\"/><text x=\"523\" y=\"141\">A′</text><circle cx=\"424\" cy=\"64\" r=\"6\"/><text x=\"424\" y=\"50\">B′</text><circle cx=\"344\" cy=\"144\" r=\"6\"/><text x=\"325\" y=\"141\">C′</text><circle cx=\"344\" cy=\"304\" r=\"6\"/><text x=\"331\" y=\"330\">D′</text><circle cx=\"504\" cy=\"304\" r=\"6\"/><text x=\"517\" y=\"330\">E′</text></svg>",
+       "src": "data:image/svg+xml;utf8,<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 608 368\" font-family=\"sans-serif\" font-size=\"24\" text-anchor=\"middle\"><path d=\"M24 24v320M64 24v320M104 24v320M144 24v320M184 24v320M224 24v320M264 24v320M304 24v320M344 24v320M384 24v320M424 24v320M464 24v320M504 24v320M544 24v320M584 24v320M24 24h560M24 64h560M24 104h560M24 144h560M24 184h560M24 224h560M24 264h560M24 304h560M24 344h560\" stroke=\"silver\" stroke-width=\"1.5\" fill=\"none\"/><path d=\"M304 4V364\" stroke=\"darkred\" stroke-width=\"5\" stroke-dasharray=\"14 9\"/><path d=\"M104 144L144 64L264 144L264 304L104 304Z\" fill=\"silver\" fill-opacity=\"0.6\" stroke=\"black\" stroke-width=\"3.5\"/><circle cx=\"104\" cy=\"144\" r=\"6\"/><text x=\"85\" y=\"141\">A</text><circle cx=\"144\" cy=\"64\" r=\"6\"/><text x=\"144\" y=\"50\">B</text><circle cx=\"264\" cy=\"144\" r=\"6\"/><text x=\"283\" y=\"141\">C</text><circle cx=\"264\" cy=\"304\" r=\"6\"/><text x=\"277\" y=\"330\">D</text><circle cx=\"104\" cy=\"304\" r=\"6\"/><text x=\"91\" y=\"330\">E</text><path d=\"M504 144L464 64L344 144L344 304L504 304Z\" fill=\"mistyrose\" fill-opacity=\"0.6\" stroke=\"black\" stroke-width=\"3.5\"/><circle cx=\"504\" cy=\"144\" r=\"6\"/><text x=\"523\" y=\"141\">A′</text><circle cx=\"464\" cy=\"64\" r=\"6\"/><text x=\"464\" y=\"50\">B′</text><circle cx=\"344\" cy=\"144\" r=\"6\"/><text x=\"325\" y=\"141\">C′</text><circle cx=\"344\" cy=\"304\" r=\"6\"/><text x=\"331\" y=\"330\">D′</text><circle cx=\"504\" cy=\"304\" r=\"6\"/><text x=\"517\" y=\"330\">E′</text></svg>",
        "ratio": 0.6053
       }
      ]
@@ -673,7 +674,7 @@
     },
     {
      "typ": "aufgabe",
-     "anw": "Gib das Blatt deinem Partnerkind. Kreise den falschen Punkt ein und schreibe auf, wie du ihn gefunden hast.",
+     "anw": "Tauscht die Blätter. Kreise beim Partnerkind den falschen Punkt ein und schreibe auf, wie du ihn gefunden hast.",
      "loesung": "Der falsche Punkt ist nicht gleich weit von der Achse wie sein Ausgangspunkt oder liegt nicht in derselben Kästchenreihe.",
      "niveau": 2,
      "z": 3,

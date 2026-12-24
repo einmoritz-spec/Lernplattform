@@ -314,7 +314,7 @@
      3
     ],
     "lehrer": "Schreibt an: 1 Stunde 5 €, 2 Stunden 7 €. „Jede Stunde kommt 2 € dazu. Warum ist es nicht doppelt?“\nLässt legen: zweimal 5 € nebeneinander für zwei Mieten zu 1 Stunde und daneben 7 € für 2 Stunden.\nFragt: „Welche Münzen liegen nur beim ersten Haufen? Wofür sind sie?“\nFragt Schnelle: „Gibt es eine Stundenzahl, bei der doppelt so viele Stunden doppelt so viel kosten?“\nLässt zwei Paare ihre Erklärung vortragen.",
-    "kinder": "Legen mit Spielgeld und sehen: 10 € statt 7 €, der Unterschied sind 3 €.\nErklären: „Die 3 € Start zahlt man nur einmal, nicht für jede Stunde.“\nProbieren 1 und 2, 2 und 4, 4 und 8 und finden immer 3 € Unterschied.",
+    "kinder": "Legen mit Spielgeld und sehen: 10 € statt 7 €, der Unterschied sind 3 €.\nErklären: „Die 3 € Start zahlt man nur einmal, nicht für jede Stunde.“\nVergleichen 1 und 2 Stunden mit Münzen, rechnen auch 2 und 4 sowie 4 und 8 und finden immer 3 € Unterschied.",
     "medien": [
      {
       "typ": "blatt",

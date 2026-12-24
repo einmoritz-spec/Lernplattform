@@ -63,8 +63,9 @@
      "subj": "Die Schülerinnen und Schüler",
      "bed": "auf der Teststrecke",
      "mass": "genau",
-     "inhalt": "das Fahrzeug",
-     "op": "prüfen"
+     "inhalt": "das eigene Fahrzeug",
+     "op": "prüfen",
+     "nach": "ob die Fracht heil ankommt"
     },
     "th": [
      "methode",
@@ -279,12 +280,12 @@
     "tz": [
      4
     ],
-    "lehrer": "Stellt ein Fahrzeug mit offenem Kasten quer auf ein Brett, sodass es beim Heben der Seite nicht wegrollen kann.\nStapelt 6 Würfel zu einem Turm darauf: „Was passiert, wenn ich das Brett an der Seite langsam hebe?“\nHebt langsam; der Turm fällt.\nLegt die 6 Würfel flach nebeneinander und hebt genauso weit.\nFragt: „Wo ist die Fracht? Warum kippt sie jetzt nicht?“",
+    "lehrer": "Stellt ein Fahrgestell ohne Aufbau quer auf ein Brett, sodass es beim Heben der Seite nicht wegrollen kann.\nStapelt 6 Würfel zu einem Turm darauf: „Was passiert, wenn ich das Brett an der Seite langsam hebe?“\nHebt langsam; der Turm fällt.\nLegt die 6 Würfel flach nebeneinander und hebt genauso weit.\nFragt: „Wo ist die Fracht? Warum kippt sie jetzt nicht?“",
     "kinder": "Vermuten und zeigen mit dem Daumen.\nSehen den Turm umfallen, die flachen Würfel bleiben liegen.\nSagen: „Flach ist die Fracht tiefer, da kippt sie nicht so leicht.“",
     "medien": [
      {
       "typ": "frei",
-      "name": "1 Brett als Kippbrett, 6 Holzwürfel, 1 Fahrzeug mit offenem Kasten"
+      "name": "1 Brett als Kippbrett, 6 Holzwürfel, 1 Fahrgestell ohne Aufbau"
      }
     ],
     "kommentar": "Das Kippbrett ändert nur eines: wie hoch die Fracht liegt. So wird die Regel für alle sichtbar."
@@ -303,12 +304,16 @@
      2,
      4
     ],
-    "lehrer": "Ruft vier Paare mit verschiedenen Frachten auf.\nGibt den Satz an die Tafel: „Unser Fahrzeug bringt …, darum hat es …“\nFragt die Zuschauenden: „Was habt ihr Neues an diesem Fahrzeug gesehen?“",
-    "kinder": "Stellen Fahrzeug und Fracht vor und fahren kurz vor.\nSagen: „Unser Fahrzeug bringt Murmeln, darum hat es einen hohen Rand.“\nNennen eine gute Idee eines anderen Paares.",
+    "lehrer": "Schreibt den Satz an die Tafel: „Unser Fahrzeug bringt …, darum hat es …“\nLässt jedes Kind den Satz zuerst auf sein Blatt schreiben, etwa 3 Minuten.\nRuft dann vier Paare mit verschiedenen Frachten auf.\nFragt die Zuschauenden: „Was habt ihr Neues an diesem Fahrzeug gesehen?“",
+    "kinder": "Schreiben ihren Satz. Vier Paare stellen Fahrzeug und Fracht vor und fahren kurz vor.\nSagen: „Unser Fahrzeug bringt Murmeln, darum hat es einen hohen Rand.“\nNennen eine gute Idee eines anderen Paares.",
     "medien": [
      {
       "typ": "frei",
       "name": "die Fahrzeuge"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1"
      }
     ],
     "kommentar": "Der Satz mit „darum“ verbindet Fracht und Bauteil."
@@ -328,7 +333,7 @@
      1,
      4
     ],
-    "lehrer": "Zeigt wieder die Karten vom Anfang und fragt: „Welches Fahrzeug baut ihr mit dem Aufbau nach?“\nFragt: „Ein Fahrer lädt eine hohe Kiste. Was ratet ihr ihm?“\nSmiley: „Unsere Fracht kam heil an.“",
+    "lehrer": "Zeigt wieder die Karten vom Anfang und fragt: „Welchem echten Fahrzeug ist euer Aufbau ähnlich?“\nFragt: „Ein Fahrer lädt eine hohe Kiste. Was ratet ihr ihm?“\nSmiley: „Unsere Fracht kam heil an.“",
     "kinder": "Ordnen ihre Fahrzeuge den Bildern zu.\nRaten: „Leg die schweren Sachen nach unten.“\nMalen ein Smiley.",
     "medien": [
      {
@@ -344,7 +349,7 @@
     "kommentar": "Die Rückkehr zu den echten Fahrzeugen zeigt, dass das Gebaute Teil einer echten Aufgabe ist."
    }
   ],
-  "material": "Je Paar (12): 1 Fahrgestell (Pappplatte 10 x 16 cm, 2 Trinkhalm-Lager, 2 Holzspieße als Achsen, 4 Räder mit gesicherten Enden); Fracht: je 3 Paare 20 Murmeln, eine Papprolle 15 cm, eine volle Streichholzschachtel, 6 Holzwürfel (Kante 2,5 cm)\nMaterialtheke: kleine Schachteln und Deckel, Pappstreifen, Trinkhalme, Klebeband, Scheren, Faden\nTeststrecken: Klebeband, 4 flache Lineale\nVorführung: 1 Brett (40 x 20 cm), 6 Würfel; Fahrzeugkarten",
+  "material": "Je Paar (12): 1 Fahrgestell (Pappplatte 10 x 16 cm, 2 Trinkhalm-Lager, 2 Holzspieße als Achsen, 4 Räder mit gesicherten Enden); Fracht: je 3 Paare 20 Murmeln, eine Papprolle 15 cm, eine volle Streichholzschachtel, 6 Holzwürfel (Kante 2,5 cm)\nMaterialtheke: kleine Schachteln und Deckel, Pappstreifen, Trinkhalme, Klebeband, Scheren, Faden\nTeststrecken: Klebeband, 4 flache Lineale\nVorführung: 1 Brett (40 x 20 cm), 6 Würfel, 1 Ersatzfahrgestell; Fahrzeugkarten\nReserve: je Tischgruppe 1 feste Pappe (40 x 20 cm) und 2 flache Bücher",
   "notizen": "Plan B\n– Zeit knapp: nur eine Teststrecke, je zwei Paare gleichzeitig.\n– Ein Fahrgestell rollt schlecht: Ersatzfahrgestell nehmen, die Räder sind heute nicht das Thema.\nErwartetes Ergebnis\n– Murmeln: Kasten mit hohem Rand oder Deckel. Baumstamm: Stützen (Rungen) links und rechts oder ein Band. Kiste: Rand oder Band. Würfel: flach nebeneinander statt Turm.\nSicherheit\n– Murmeln nicht in den Mund, Spieße mit der Spitze abgeschnitten, harte Pappe schneidet die Lehrkraft. Nicht rennen, Faden nicht um den Hals.",
   "sachanalyse": "Fahrzeuge und ihre Aufgaben\n– Ein Fahrzeug ist jedes vom Menschen gebaute Mittel, das zum Fahren dient [[dwdsfzg]]\n– Landfahrzeuge sind Transportmittel für Menschen und Güter [[lpwe10 20]]\n– Als Fahrzeugmodelle eignen sich auch Einkaufswagen, Sackkarre oder Kinderwagen [[lpwe10 21]]\n– Zum Fahrzeugbau gehört, den Aufbau nach eigenen Vorstellungen aus Werkstoffen und Verpackungen zu gestalten [[lpwe10 21]]\nBaugruppen\n– Ein Kraftwagen besteht aus Fahrgestell und Aufbau [[dwdscha]]\n– Räder und Achsen dienen der Fortbewegung, eine Lenkung ermöglicht Richtungsänderungen [[lpwe10 20–22]]\n– Beim Bauen wird zuerst auf das Rollen geachtet, die Karosserie wird danach gestaltet [[moelkg 131]]\nStandfest beladen\n– Ein Körper steht umso fester, je tiefer sein Schwerpunkt liegt [[moelkg 216]]\n– Ein Rennwagen, der in der Kurve nicht kippen soll, hat wenig Bodenfreiheit [[moelkg 216]]\n– Auch eine größere Standfläche macht einen Körper standfester [[moelkg 216]]",
   "lernvoraussetzungen": "Die Kinder kennen Fahrzeuge aus ihrem Alltag, können mit Schere und Klebeband umgehen und zu zweit arbeiten. Sie lesen kurze Sätze.",
@@ -420,12 +425,12 @@
     3,
     4
    ],
-   "lehrer": "Legt ein Brett schräg auf 3 cm hohe Bücher: „Kommt eure Fracht den Berg heil hinauf?“\nFragt: „Was passiert beim Anfahren? Was ändert ihr?“",
+   "lehrer": "Legt je Tischgruppe eine feste Pappe schräg auf 3 cm hohe Bücher: „Kommt eure Fracht den Berg heil hinauf?“\nFragt: „Was passiert beim Anfahren? Was ändert ihr?“",
    "kinder": "Ziehen langsam hinauf und beobachten, ob die Fracht nach hinten rutscht.\nSchlagen eine hintere Wand oder ein Band vor.",
    "medien": [
     {
      "typ": "frei",
-     "name": "1 Brett, 2 Bücher je Strecke"
+     "name": "je Tischgruppe 1 feste Pappe als Rampe und 2 flache Bücher"
     }
    ],
    "kommentar": "Die Kinder übertragen ihren Aufbau auf eine neue Gefahr, das Rutschen nach hinten. Sie lohnt sich, wenn die Testfahrten früh gelingen."
@@ -440,7 +445,7 @@
     "tage": 21
    },
    {
-    "t": "12 Fahrgestelle und 2 Ersatz bauen, Fracht in 12 Schälchen abpacken",
+    "t": "12 Fahrgestelle und 2 Ersatz bauen, vorn je einen Faden (40 cm) anbinden, Fracht in 12 Schälchen abpacken",
     "tage": 3
    },
    {
@@ -528,7 +533,7 @@
   "ziele": [
    "Die Schülerinnen und Schüler können an vier Fahrzeugbildern und den Frachtstücken in einem Satz die Aufgabe verschiedener Fahrzeuge beschreiben.",
    "Die Schülerinnen und Schüler können zu zweit nach einem Auftrag passend zur Fracht einen Aufbau aus Verpackungen bauen.",
-   "Die Schülerinnen und Schüler können auf der Teststrecke genau das Fahrzeug prüfen.",
+   "Die Schülerinnen und Schüler können auf der Teststrecke genau das eigene Fahrzeug prüfen, ob die Fracht heil ankommt.",
    "Die Schülerinnen und Schüler können nach dem Kippversuch mit eigenen Worten erklären, warum schwere Fracht besser tief liegt."
   ]
  },
@@ -577,8 +582,8 @@
      "lin": ""
     },
     {
-     "anw": "Schreibe: Unser Fahrzeug hat …, damit …",
-     "loesung": "Zum Beispiel: Unser Fahrzeug hat einen hohen Rand, damit die Murmeln nicht herausrollen.",
+     "anw": "Schreibe nach der Testfahrt: Unser Fahrzeug bringt …, darum hat es …",
+     "loesung": "Zum Beispiel: Unser Fahrzeug bringt Murmeln, darum hat es einen hohen Rand.",
      "niveau": 2,
      "z": 2,
      "lin": "2",

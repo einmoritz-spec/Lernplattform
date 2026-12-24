@@ -231,7 +231,7 @@
      },
      {
       "n": "Erweitert",
-      "t": "Beschreiben eine Münze mit Rand und Größe, das Partnerkind zieht sie aus allen acht."
+      "t": "Holen nach dem Spiel die übrigen Münzen des Satzes dazu, legen mindestens vier ins Säckchen und beschreiben eine mit Rand und Größe. Das Partnerkind zieht sie."
      }
     ]
    },
@@ -249,7 +249,7 @@
     "tz": [
      3
     ],
-    "lehrer": "Macht vor: Münze unter das dünne Papier, mit der Wachskreide quer darüberreiben. Die Seite mit der Zahl liegt oben.\nGibt jedem Kind zwei Münzen und zwei Zettel.\nSagt: „Lest die Zahl ab. Klebt die Bilder von wenig Geld zu viel Geld auf euer Plakat.“\nHilft bei Euro und Cent: „Ein Euro sind 100 Cent, also mehr als jede Cent-Münze.“",
+    "lehrer": "Macht vor: Münze unter das dünne Papier, mit der Wachskreide quer darüberreiben. Die Seite mit der Zahl liegt oben.\nGibt jedem Kind zwei Münzen und zwei Zettel.\nLegt je Gruppe die Karten „wenig“ und „viel“ an den Anfang und das Ende des Plakats.\nSagt: „Lest die Zahl ab. Klebt die Bilder von wenig Geld zu viel Geld auf euer Plakat. Fangt oben links an.“\nHilft bei Euro und Cent: „Ein Euro sind 100 Cent, also mehr als jede Cent-Münze.“",
     "kinder": "Rubbeln zwei Münzen, lesen die Zahl und das Wort „Cent“ oder „Euro“ ab.\nLegen die Zettel in eine Reihe: 1, 2, 5, 10, 20, 50 Cent, dann 1 und 2 Euro.\nKleben die Zettel auf das Plakat.\nSehen: „Erst alle roten, dann alle gelben, dann die zweifarbigen.“",
     "medien": [
      {
@@ -272,7 +272,7 @@
      "11 Minuten",
      "Rubbelt die Münzen und klebt sie nach ihrem Wert auf.",
      "In der Vierergruppe",
-     "Zahl auf der Münze, Pfeilkarten",
+     "Zahl auf der Münze, Karten „wenig“ und „viel“",
      "Fertig, wenn acht Bilder in einer Reihe kleben.",
      "Gegenseitig vorlesen",
      "Plakat „Unser Münzsteckbrief“"
@@ -313,9 +313,9 @@
     "kommentar": "Die Behauptung zwingt dazu, Größe und Wert zu trennen. Das Plakat liefert den Beleg."
    }
   ],
-  "material": "6 Gruppen: je 1 Satz echte Münzen (1, 2, 5, 10, 20, 50 Cent, 1 und 2 Euro, zusammen 3,88 Euro), dazu je Gruppe ein zweites 10- und 20-Cent-Stück für das zweite Paar und 12 Säckchen\n1 Säckchen mit 50 Cent für den Kreis, 5, 10, 50 Cent und 1 Euro für die Mitte\n6 A3-Plakate mit 8 Kästchen (2 Reihen zu 4), 48 Zettel 7 × 7 cm aus dünnem Papier, Wachskreide, Kleber",
+  "material": "6 Gruppen: je 1 Satz echte Münzen (1, 2, 5, 10, 20, 50 Cent, 1 und 2 Euro, zusammen 3,88 Euro), je Gruppe dazu ein zweites 10- und 20-Cent-Stück (alles zusammen 25,08 Euro)\n12 Säckchen für die Paare\n1 Säckchen mit 50 Cent für den Kreis, 5, 10, 50 Cent und 1 Euro für die Mitte\n6 A3-Plakate mit 8 Kästchen (2 Reihen zu 4), 48 Zettel 7 × 7 cm aus dünnem Papier, Wachskreide, Kleber\nReserve: 6 große Magnete",
   "notizen": "Organisation\n– Münzsätze in 6 Dosen mit Inhaltszettel. Vor dem Aufräumen zählt jede Gruppe 8 Münzen.\n– Das Rubbeln vorher mit den eigenen Münzen ausprobieren, die Zahl muss sichtbar werden.\nSicherheit\n– Münzen gehören nicht in den Mund. Hände nach dem Unterricht waschen.\nErwartete Ergebnisse\n– Die Plakatreihe läuft 1, 2, 5, 10, 20, 50 Cent, 1 Euro, 2 Euro.\nPlan B\n– Zu wenige echte Münzen: ein Satz je Sechsergruppe. Spielgeld taugt für die Ränder nicht.\n– Zeit knapp: beim Rubbeln nur eine Münze je Kind.",
-  "sachanalyse": "Die acht Münzen\n– Es gibt Münzen zu 1, 2, 5, 10, 20 und 50 Cent sowie zu 1 und 2 Euro, ein Euro entspricht 100 Cent [[bbmuenz 3]]\n– Die 1-, 2- und 5-Cent-Münzen sind rot, die 10-, 20- und 50-Cent-Münzen gelb, die Euro-Münzen zweifarbig [[bbmuenz 42]]\n– Die 5-Cent-Münze ist mit 21,25 mm größer als die 10-Cent-Münze mit 19,75 mm [[bbmuenz 42]]\n– Die 50-Cent-Münze ist mit 24,25 mm größer als die 1-Euro-Münze mit 23,25 mm [[bbmuenz 42]]\nRänder\n– Die Ränder sind verschieden: glatt, glatt mit 7 Kerben, mit feiner Wellenstruktur oder geriffelt [[bbmuenz 42–43]]\nSeiten\n– Die deutschen 10-, 20- und 50-Cent-Münzen zeigen das Brandenburger Tor [[bbmuenz 19]]\n– Die roten Münzen sind stark magnetisch, die gelben gar nicht, die Euro-Münzen nur schwach [[bbmuenz 42]]\nWert und Größe\n– Es kommt nicht auf die Größe einer Münze an, sondern auf ihren Wert [[pkemige2]]\n– Kinder sollen bei einer Münzsammlung zwischen Anzahl und Wert unterscheiden [[pkemige2]]",
+  "sachanalyse": "Die acht Münzen\n– Es gibt Münzen zu 1, 2, 5, 10, 20 und 50 Cent sowie zu 1 und 2 Euro, ein Euro entspricht 100 Cent [[bbmuenz 3]]\n– Die 1-, 2- und 5-Cent-Münzen sind rot, die 10-, 20- und 50-Cent-Münzen gelb, die Euro-Münzen zweifarbig [[bbmuenz 42]]\n– Die 5-Cent-Münze ist mit 21,25 mm größer als die 10-Cent-Münze mit 19,75 mm [[bbmuenz 42]]\n– Die 50-Cent-Münze ist mit 24,25 mm größer als die 1-Euro-Münze mit 23,25 mm [[bbmuenz 42]]\nRänder\n– Die Ränder sind verschieden: glatt, glatt mit 7 Kerben, mit feiner Wellenstruktur oder geriffelt [[bbmuenz 42–43]]\nMagnet\n– Die roten Münzen sind stark magnetisch, die gelben gar nicht, die Euro-Münzen nur schwach [[bbmuenz 42]]\nWert und Größe\n– Es kommt nicht auf die Größe einer Münze an, sondern auf ihren Wert [[pkemige2]]\n– Kinder sollen bei einer Münzsammlung zwischen Anzahl und Wert unterscheiden [[pkemige2]]",
   "lernvoraussetzungen": "Die Kinder kennen Münzen aus dem Alltag, lesen Zahlen bis mindestens 10 sicher und kennen die 20 und die 50 vom Sehen. Die Unterschiede zwischen Farbe, Größe und Wert sind noch ungeklärt.",
   "lv": {
    "vw": [
@@ -376,11 +376,11 @@
   },
   "vorher": [
    {
-    "t": "6 Münzsätze zu je 3,88 Euro und die Münzen für den Kreis besorgen",
+    "t": "6 Münzsätze, je 10 und 20 Cent doppelt, und die Münzen für den Kreis besorgen",
     "tage": 3
    },
    {
-    "t": "Sortier-, Rand- und Pfeilkarten drucken, Plakate mit 8 Kästchen vorbereiten",
+    "t": "Sortier-, Rand- und Wertkarten drucken, Plakate mit 8 Kästchen vorbereiten",
     "tage": 1
    },
    {
@@ -450,7 +450,7 @@
    },
    {
     "id": "k3",
-    "name": "Pfeilkarten",
+    "name": "Karten wenig und viel",
     "art": "karten",
     "gr": "mittel",
     "stufe": "",
@@ -501,11 +501,11 @@
   },
   "dida": {
    "exemplar": "Die acht Münzen stehen für jede Sammlung von Dingen, die nach mehreren Merkmalen geordnet werden kann. Kinder lernen, dass ein Merkmal wie die Größe nicht den Wert bestimmt. Das gilt ebenso bei Scheinen und Preisen.",
-   "gegenwart": "Erstklässler halten beim Bäcker, im Laden oder an der Spardose Münzen in der Hand. Dabei liegt es nahe, nach Stückzahl oder Größe zu urteilen. Am Rand und an der Farbe können sie Münzen schon wiedererkennen.",
+   "gegenwart": "Erstklässler halten beim Bäcker, im Laden oder an der Spardose Münzen in der Hand. Dabei liegt es nahe, nach Stückzahl oder Größe zu urteilen. Rand und Farbe helfen ihnen, eine Münze wiederzuerkennen.",
    "zukunft": "Wer die Münzen sicher kennt, kann später Beträge legen, wechseln und Rückgeld bestimmen. Die Trennung von Stückzahl und Wert hilft beim Wechseln. Sie bereitet auch das Verständnis für Einheiten wie Euro und Cent vor.",
    "struktur": "Jede Münze hat einen Wert, eine Farbe, eine Größe und einen Rand. Nur der Wert steht in Zahl und Wort darauf, die anderen Merkmale helfen beim Wiederfinden. Farbe und Wert hängen in Gruppen zusammen, Größe und Wert nicht.",
    "zugang": "Die Münze im Säckchen macht neugierig, weil man sie nicht sieht. Die Finger erkunden sie zuerst, dann folgen Augen und Rubbelbild. Am Ende steht eine Behauptung, die die Kinder mit eigenen Münzen prüfen.",
-   "reduktion": "Behandelt werden die acht Münzen ohne Scheine, ohne Rechnen und ohne Rückseiten anderer Länder. Ein Euro als 100 Cent wird genannt, aber nicht in Aufgaben verlangt. Die Größe wird nur durch Vergleichen erfasst, nicht gemessen.",
+   "reduktion": "Behandelt werden die acht Münzen ohne Scheine, ohne Rechnen und ohne Rückseiten anderer Länder. Dass 1 Euro 100 Cent sind, wird als Satz genannt, gerechnet wird damit nicht. Die Größe wird nur durch Vergleichen erfasst, nicht gemessen.",
    "methodik": "Echtes Geld ist nötig, weil Spielgeld weder Ränder noch Gewicht hat. Erst werden Farbe und Größe sortiert, dann wird der Rand ertastet, erst danach wird nach Wert geordnet. Ein Arbeitsblatt zum Anmalen würde die Sinne nicht ansprechen.",
    "diff": "Alle sortieren und rubbeln. Basiskinder arbeiten mit Farbe, Zahl und zwei Münzen am Rand. Erweiterte Kinder beschreiben blind und ordnen über Cent und Euro hinweg. Wer beim Rubbeln Mühe hat, lässt das Papier von einem Partnerkind festhalten.",
    "schwierig": "Kinder halten die 5 Cent für mehr als die 10 Cent: die Zahlen auf beiden zeigen und nebeneinanderlegen. Beim Fühlen wird geraten: erst den Rand mit dem Nagel abfahren lassen, dann die Größe im Handteller vergleichen. Die Kinder legen 50 Cent hinter 1 Euro, weil 50 größer als 1 ist: das Wort unter der Zahl zeigen."

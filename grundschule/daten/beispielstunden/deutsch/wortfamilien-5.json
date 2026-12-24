@@ -245,8 +245,8 @@
      4,
      5
     ],
-    "lehrer": "Gibt vier Gruppen je eine der vier Familien als Plakat: Stamm in die Mitte, Wörter als Äste, Wechsel farbig.\nGibt zwei Gruppen die Familie fahren mit einem Verdacht-Umschlag: „Welche Wörter gehören dazu? Erst vermuten, dann die Herkunftskarten öffnen.“\nSagt: „Jede Gruppe wählt ihren Überraschungsverwandten.“\nHilft beim Aufteilen: Schreiben, Beweissatz, Vorstellen.",
-    "kinder": "Malen den Stamm und die Äste, schreiben die Wörter und markieren die Selbstlaute farbig.\nDie fahren-Gruppen vermuten: „Fahne gehört sicher dazu!“ und prüfen: „Nein. Aber fertig gehört dazu!“\nWählen einen Überraschungsverwandten und erklären ihn sich.",
+    "lehrer": "Gibt vier Gruppen je eine der vier Familien als Plakat: das Verb in die Mitte, die Verwandten als Äste, der wechselnde Selbstlaut farbig.\nGibt zwei Gruppen die Familie fahren mit einem Verdacht-Umschlag: „Welche Wörter gehören dazu? Erst vermuten, dann die Herkunftskarten öffnen.“\nSagt: „Jede Gruppe wählt ihren Überraschungsverwandten.“\nHilft beim Aufteilen: Schreiben, Beweissatz, Vorstellen.",
+    "kinder": "Schreiben das Verb in die Mitte, ziehen Äste, schreiben die Verwandten daran und markieren die Selbstlaute farbig.\nDie fahren-Gruppen vermuten: „Fahne gehört sicher dazu!“ und prüfen: „Nein. Aber fertig gehört dazu!“\nWählen einen Überraschungsverwandten und erklären ihn sich.",
     "medien": [
      {
       "typ": "karten",
@@ -275,7 +275,7 @@
      "Macht den Stammbaum eurer Familie mit einem Überraschungsverwandten.",
      "Vierergruppe mit Rollen",
      "Herkunftskarten, Lehrkraft",
-     "Fertig, wenn vier Äste beschriftet sind und ein Überraschungsverwandter markiert ist.",
+     "Fertig, wenn drei Äste beschriftet sind und ein Überraschungsverwandter markiert ist.",
      "Jedes Gruppenkind kann ihn erklären",
      "Stammbaum-Plakat"
     ],
@@ -298,8 +298,8 @@
     ],
     "ort": "Halbkreis",
     "methoden": [
-     "Galeriegang",
-     "Blitzlicht"
+     "Präsentation",
+     "Exit-Ticket"
     ],
     "tz": [
      4,
@@ -323,7 +323,7 @@
    }
   ],
   "material": "6 Umschläge mit den 16 Wortkarten (k1)\n2 Umschläge mit den Wortkarten fahren (k2)\n2 Sätze Herkunftskarten (k3), in einem verschlossenen Umschlag\n6 Plakate A3, Filzstifte in zwei Farben, Klebestifte\n24 Zettel, 24 Blätter für die Reserve",
-  "notizen": "Plan B\n– Zeit knapp: Plakat nur mit drei Ästen, Überraschungsverwandter mündlich.\n– Vier Familien zu viel: Die Basisgruppen arbeiten nur mit graben und sprechen.\n\nErwartete Ergebnisse\n– „Grab“ kann als Verwandter genannt werden: gelten lassen und im Herkunftswörterbuch prüfen, nicht raten.\n– Fahne wird oft zu fahren gelegt. Das ist gewollt und wird mit der Karte geklärt.\n– Zettel: genießen und Genuss gehören zusammen, Nuss klingt nur ähnlich.\n\nOrganisation\n– Umschläge vorbereiten, Herkunftskarten erst nach dem Vermuten ausgeben.",
+  "notizen": "Plan B\n– Zeit knapp: Plakat nur mit zwei Ästen, Überraschungsverwandter mündlich.\n– Vier Familien zu viel: Die Basisgruppen arbeiten nur mit graben und sprechen.\n\nErwartete Ergebnisse\n– „Grab“ kann als Verwandter genannt werden: gelten lassen und im Herkunftswörterbuch prüfen, nicht raten.\n– Fahne wird oft zu fahren gelegt. Das ist gewollt und wird mit der Karte geklärt.\n– Zettel: genießen und Genuss gehören zusammen, Nuss klingt nur ähnlich.\n\nOrganisation\n– Umschläge vorbereiten, Herkunftskarten erst nach dem Vermuten ausgeben.",
   "sachanalyse": "Familien mit wechselndem Selbstlaut\n– Eine Wortfamilie besteht aus verwandten Wörtern verschiedener Wortarten mit gleichem Wortstamm [[gsg 73]]\n– Bei der Ableitung kann der Wortstamm verändert werden, wie bei fliegen, der Flug [[gsg 78]]\n– So gehören sprechen, der Spruch, die Sprache und gesprächig zusammen, ebenso graben, der Gräber, die Grube [[gsg 82]]\n– Weitere Beispiele sind schreiten, der Schritt und genießen, der Genuss, genüsslich [[gsg 82]]\nZwei Arten des Wechsels\n– Der Umlaut hängt vom Vokal der folgenden Silbe ab und wird noch heute gebildet [[grumlaut]]\n– Der ältere Ablaut, wie in springen, sprang, ist heute nicht mehr produktiv [[grablaut]]\n– Auch Formen wie Wurf oder tränken zählen zur Ableitung [[grwbart]]\nHerkunft entscheidet Zweifelsfälle\n– fahren bezeichnete ursprünglich jede Art der Fortbewegung [[dwfahren]]\n– Zur selben Wurzel wie fahren gehören Fähre, Fahrt, Furt und führen [[dwfahren]]\n– fertig ist von Fahrt abgeleitet und hieß ursprünglich „zur Fahrt bereit“ [[dwfertig]]\n– Fahne geht auf eine andere Wurzel mit der Bedeutung Gewebe zurück [[dwfahne]]",
   "lernvoraussetzungen": "Die Kinder kennen Wortfamilien mit gleichem Stamm und die Umlaute. Sie arbeiten in Gruppen mit Rollen und können einen Satz als Beweis formulieren.",
   "lv": {
@@ -572,7 +572,7 @@
     "gr": "mittel",
     "stufe": "",
     "saetze": 1,
-    "text": "Verwandte, die sich verkleiden\n\nFamilie: gleiche Bedeutung im Kern, Selbstlaut darf wechseln.\nMitlaute geben einen Hinweis: sch r t, g r b\n\nZWEI ARTEN DES WECHSELS\nUmlaut (heute noch neu gebildet): a-ä, o-ö, u-ü, au-äu\nGrube, Grübchen · Sturm, stürmen\n\nAlter Wechsel (nicht mehr neu): sprechen, Spruch, Sprache\ngraben, Grube · schreiten, Schritt\n\nBeweis: Ein Satz oder die Herkunft.\nFahne klingt wie fahren, gehört aber nicht dazu."
+    "text": "Verwandte, die sich verkleiden\n\nFamilie: gleiche Herkunft, meist ähnliche Bedeutung.\nDer Selbstlaut darf wechseln.\nMitlaute geben einen Hinweis: sch r t, g r b\n\nZWEI ARTEN DES WECHSELS\nUmlaut (heute noch neu gebildet): a-ä, o-ö, u-ü, au-äu\nGrube, Grübchen · Sturm, stürmen\n\nAlter Wechsel (nicht mehr neu): sprechen, Spruch, Sprache\ngraben, Grube · schreiten, Schritt\n\nBeweis: Ein Satz oder die Herkunft.\nFahne klingt wie fahren, gehört aber nicht dazu."
    }
   ],
   "ziele": [
@@ -612,7 +612,7 @@
    "exemplar": "Die vier Familien und die Familie fahren zeigen, dass Verwandtschaft von Wörtern nicht immer am Aussehen zu erkennen ist. Die Kinder lernen an diesen Beispielen die Mittel, mit denen man auch andere Verdachtsfälle prüft: Bedeutung, Beweissatz und Herkunft.",
    "gegenwart": "Viertklässler schreiben und lesen Wörter wie Spruch, Schritt oder fertig täglich, ohne an sprechen, schreiten oder fahren zu denken. Beim Rechtschreiben suchen sie Verwandte, etwa für ä und äu.",
    "zukunft": "In der weiterführenden Schule folgen Wortbildung, starke Verben und Fremdsprachen. Wer weiß, dass sich Wörter über die Zeit verändern, erschließt auch unbekannte Wörter und Herkünfte.",
-   "struktur": "Verwandte Wörter teilen eine Bedeutung im Kern und meist Mitlaute. Der Selbstlaut kann durch Umlaut oder durch den alten Ablaut wechseln. Ähnlicher Klang allein ist kein Beweis, die Herkunft entscheidet.",
+   "struktur": "Verwandte Wörter teilen die Herkunft, meist auch eine Bedeutung im Kern und Mitlaute. Der Selbstlaut kann durch Umlaut oder durch den alten Ablaut wechseln. Ähnlicher Klang allein ist kein Beweis, die Herkunft entscheidet.",
    "zugang": "Die Frage, ob Sprache und Spruch verwandt sind, bringt die bisherige Regel ins Wanken. Das Sortieren mit Karten macht Vermutungen sichtbar, die Herkunftskarten lösen die Zweifel.",
    "reduktion": "Der Umlaut wird nur mit „a zu ä“ und so weiter beschrieben, Regeln zum Lautumfeld bleiben weg. Ablaut heißt „alter Wechsel“. Vom Wandel der Wörter wird nur erzählt, was die Karten sagen. Dass die Herkunft nicht immer mit der heutigen Bedeutung übereinstimmt, wird als Besonderheit benannt.",
    "methodik": "Erst Bedeutung, dann Form: So werden die Kinder nicht nur nach Buchstaben sortieren. Zwei Gruppen forschen an der Herkunft, vier an Familien mit sichtbarem Wechsel. Ein Lehrervortrag zur Sprachgeschichte würde das Prüfen verhindern.",

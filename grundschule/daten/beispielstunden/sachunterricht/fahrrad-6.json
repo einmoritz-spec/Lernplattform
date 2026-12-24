@@ -124,8 +124,8 @@
     "tz": [
      1
     ],
-    "lehrer": "Teilt acht Dreiergruppen ein. Jede Gruppe bekommt ein Papierrad und legt es ohne Überlappen in den Parkplatz.\nFragt nach dem Legen: „Wie viele sind es? Passt noch eins?“ Zählt laut mit.\nStellt je ein Kind auf jedes Rad: „Acht Menschen können mit dem Rad hier parken. Im Auto sitzt oft nur einer.“",
-    "kinder": "Legen die Räder in zwei Reihen mit je vier.\nZählen acht und vergleichen mit ihrer Schätzung.\nSagen: „Acht Räder brauchen so viel Platz wie ein Auto.“",
+    "lehrer": "Teilt acht Dreiergruppen ein. Sagt: „Die Räder stehen wie am Fahrradständer: alle in einer Reihe nebeneinander, in die gleiche Richtung.“ Zeigt das am ersten Streifen entlang der langen Seite. Jede Gruppe bekommt ein Papierrad und legt es ohne Überlappen dazu.\nFragt nach dem Legen: „Wie viele sind es? Passt noch eins?“ Zählt laut mit.\nStellt je ein Kind auf jedes Rad: „Acht Menschen können mit dem Rad hier parken. Im Auto sitzt oft nur einer.“",
+    "kinder": "Legen die Räder nacheinander in eine Reihe.\nZählen acht und vergleichen mit ihrer Schätzung.\nSagen: „Acht Räder brauchen so viel Platz wie ein Auto.“",
     "medien": [
      {
       "typ": "frei",
@@ -135,7 +135,7 @@
     "kommentar": "Die Kinder messen Platz mit dem eigenen Körper und mit Gegenständen. Das Ergebnis lässt sich sehen und nachzählen.",
     "auftrag": [
      "8 Minuten",
-     "Legt eure Räder in den Parkplatz, ohne dass sie sich überlappen.",
+     "Legt euer Rad neben das letzte Rad. Alle schauen in die gleiche Richtung, nichts überlappt.",
      "Zu dritt",
      "Lehrkraft, Kreppbandrand",
      "Fertig, wenn alle Räder liegen.",
@@ -145,11 +145,11 @@
     "teile": [
      {
       "n": "Basis",
-      "t": "Legen ihr Rad mit der langen Seite neben das Rad der Nachbargruppe und zählen mit."
+      "t": "Legen ihr Rad mit der langen Seite neben das Rad der Gruppe davor und zählen laut mit."
      },
      {
       "n": "Erweitert",
-      "t": "Schätzen vorher, ob noch ein neuntes Rad passt, und begründen mit dem Rand."
+      "t": "Schätzen vorher, ob am Ende noch ein neuntes Rad in die Reihe passt, und prüfen es mit dem übrigen Streifen am Rand."
      }
     ]
    },
@@ -161,13 +161,13 @@
     ],
     "ort": "Tischgruppen",
     "methoden": [
-     "Placemat",
-     "Aufgaben bearbeiten"
+     "Aufgaben bearbeiten",
+     "Unterrichtsgespräch"
     ],
     "tz": [
      2
     ],
-    "lehrer": "Legt die Verkehrsmittel-Bilder an die Tafel: zu Fuß, Rad, Bus, Bahn, Auto. Klärt die vier Prüffragen: Braucht es wenig Platz? Macht es keine Abgase? Bewege ich mich? Geht es schnell genug?\nGibt jeder Vierergruppe eine Wegekarte und liest die Karten vor. Zeigt: erst das Verkehrsmittel wählen, dann die vier Fragen auf dem Blatt ankreuzen, dann den Satz mit „weil“ schreiben.\nGeht herum und fragt: „Was müsst ihr tragen? Regnet es? Kann ein Kind diese Strecke schon allein fahren?“",
+    "lehrer": "Legt die Verkehrsmittel-Bilder an die Tafel: zu Fuß, Rad, Bus, Bahn, Auto. Klärt die vier Prüffragen: Braucht es wenig Platz? Macht es keine Abgase? Bewege ich mich? Geht es schnell genug? Erklärt am Bus: „Viele teilen sich den Platz. Für jeden Einzelnen ist es wenig.“\nGibt jeder Vierergruppe eine Wegekarte und liest die Karten vor. Zeigt: erst das Verkehrsmittel wählen, dann die vier Fragen auf dem Blatt ankreuzen, dann den Satz mit „weil“ schreiben oder sagen.\nGeht herum und fragt: „Was müsst ihr tragen? Regnet es? Kann ein Kind diese Strecke schon allein fahren?“",
     "kinder": "Lesen die Karte, streiten kurz über das Verkehrsmittel, kreuzen die vier Fragen an.\nSchreiben: „Wir nehmen den Bus, weil es regnet.“ oder „Wir gehen zu Fuß, weil es kurz ist.“",
     "medien": [
      {
@@ -191,18 +191,18 @@
      "Wählt für euren Weg ein Verkehrsmittel und begründet.",
      "In Vierergruppen",
      "Vier Prüffragen, Bildkarten",
-     "Fertig, wenn die vier Fragen angekreuzt sind und der Satz steht.",
+     "Fertig, wenn die vier Fragen angekreuzt sind und jedes Kind den Grund nennen kann.",
      "Gruppen stellen vor",
      "Blatt „Unser Weg“"
     ],
     "teile": [
      {
       "n": "Basis",
-      "t": "Wählen das Verkehrsmittel, kreuzen die vier Fragen an und sagen den Grund."
+      "t": "Wählen das Verkehrsmittel, schreiben seinen Namen auf, kreuzen die vier Fragen an und sagen den Grund mit dem Satzanfang auf dem Blatt."
      },
      {
       "n": "Erweitert",
-      "t": "Schreiben zusätzlich einen Nachteil: „Nachteil: …“ und wann sie anders fahren würden."
+      "t": "Schreiben den Grund als Satz, dazu einen Nachteil ihrer Wahl und wann sie anders fahren würden."
      }
     ]
    },
@@ -220,7 +220,7 @@
     "tz": [
      3
     ],
-    "lehrer": "Heftet die sechs Wegekarten untereinander und daneben das gewählte Bild (k3) jeder Gruppe.\nRuft die Gruppen zu einer Karte auf, bei der zwei Lösungen gut sind, zum Beispiel die Karte B (3 km zum Sport): „Wer hätte etwas anderes genommen? Warum?“\nHält bei Karte D (sehr weit zur Oma) fest: Hier geht zu Fuß nicht. Fragt: „Was wäre hier besser für die Luft, Auto oder Bahn?“",
+    "lehrer": "Heftet die sechs Wegekarten untereinander und daneben das gewählte Bild (k3) jeder Gruppe.\nRuft die Gruppen zu einer Karte auf, bei der zwei Lösungen gut sind, zum Beispiel die Karte B (zum Sport im Regen): „Wer hätte etwas anderes genommen? Warum?“\nHält bei Karte D (sehr weit zur Oma) fest: Hier geht zu Fuß nicht. Fragt: „Was wäre hier besser für die Luft, Auto oder Bahn?“",
     "kinder": "Stellen ihre Wahl vor und hören zu.\nSagen: „Wir nehmen das Rad, wenn es trocken ist.“ oder „Mit der Bahn fahren viele zusammen.“\nFragen nach: „Und wenn ihr die schwere Tasche habt?“",
     "medien": [
      {
@@ -255,18 +255,19 @@
     "medien": [
      {
       "typ": "frei",
-      "name": "4 Bilder: Platz, Luft, Bewegung, Zeit"
+      "name": "24 Steine"
      },
      {
-      "typ": "frei",
-      "name": "24 Steine"
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Vier Bilder zum Steinelegen"
      }
     ],
     "kommentar": "Der Stein zwingt zu einer Gewichtung und zeigt, dass Menschen verschieden wählen können. Der Vorschlag an zu Hause bleibt freiwillig."
    }
   ],
-  "material": "Kreppband für ein Rechteck 2,5 m mal 5 m\n9 Papierräder je 1,8 m mal 60 cm (Packpapier)\n6 Wegekarten, 10 Verkehrsmittel-Bilder (k2, k3)\nje Kind Blatt b1, Bleistift\n4 Bilder für Platz, Luft, Bewegung, Zeit, 24 Steine",
-  "notizen": "Plan B\n– Kein Platz im Raum: Rechteck in der Turnhalle oder auf dem Hof mit Kreide.\n– Zeit knapp: nur drei Karten am Ende besprechen.\nErwartetes Ergebnis\n– Acht Räder passen hinein; bei nahen Wegen meist zu Fuß oder Rad, bei Gepäck und Weite Auto, Bus oder Bahn. Mehrere Lösungen können gut sein.\nOrganisation\n– Die Papierräder vorher ausmessen: acht müssen ohne Überlappung hineinpassen.",
+  "material": "Kreppband für ein Rechteck 2,5 m mal 5 m\n9 Papierräder je 1,8 m mal 60 cm (Packpapier)\n2 Sätze Wegekarten (6 für die Gruppen, 6 für die Tafel), 15 Verkehrsmittel-Bilder (k2, k3)\nje Kind Blatt b1, Bleistift\n4 Bilder für Platz, Luft, Bewegung, Zeit (k4), 24 Steine",
+  "notizen": "Plan B\n– Kein Platz im Raum: Rechteck in der Turnhalle oder auf dem Hof mit Kreide.\n– Zeit knapp: nur drei Karten am Ende besprechen.\nErwartetes Ergebnis\n– Acht Räder passen in die Reihe, ein neuntes nicht; bei nahen Wegen meist zu Fuß oder Rad, bei Gepäck und Weite Auto, Bus oder Bahn. Mehrere Lösungen können gut sein.\nOrganisation\n– Die Papierräder vorher ausmessen: acht müssen in einer Reihe nebeneinander hineinpassen. Barfuß oder mit Socken nicht auf das Papier stellen, sonst rutscht es.",
   "sachanalyse": "Platz, Gesundheit und Umwelt\n– Auf jedem einzelnen Autoparkplatz kann man gut acht Fahrräder abstellen [[ubarad]]\n– Radfahren ist geräuscharm und gemeinsam mit dem Zufußgehen die klimaschonendste Art, sich fortzubewegen [[ubarad]]\n– Mehr als 40 % der Autofahrten in deutschen Großstädten sind kürzer als fünf Kilometer [[ubarad]]\n– Wer im Auto gebracht wird, dem fehlt die Bewegung des Schulwegs, und die noch zu Fuß gehenden Kinder werden zusätzlich gefährdet [[prsu13 133]]\nWas Kinder schon dürfen\n– Kinder unter 12 Jahren sollten nur dann allein zur Schule radeln, wenn die Strecke kurz, übersichtlich, verkehrsarm und lange mit Erwachsenen geübt ist [[dguvrad]]\n– Am Verkehr sicher teilnehmen kann nur, wer das Rad beherrscht [[dguvrad]]\n– Geschwindigkeiten anderer schätzen Kinder erst mit etwa 11 bis 12 Jahren richtig ein [[dguvrad]]",
   "lernvoraussetzungen": "Die Kinder kennen die gängigen Verkehrsmittel aus dem Alltag und können einfache Sätze lesen.",
   "lv": {
@@ -341,7 +342,7 @@
     "tage": 1
    },
    {
-    "t": "Parkplatz 2,5 m mal 5 m mit Kreppband kleben und testen, ob acht Räder hineinpassen",
+    "t": "Parkplatz 2,5 m mal 5 m mit Kreppband kleben und testen: acht Räder passen in einer Reihe nebeneinander, ein neuntes nicht",
     "tage": 0
    }
   ],
@@ -358,7 +359,7 @@
     "art": "karten",
     "gr": "mittel",
     "stufe": "",
-    "saetze": 1,
+    "saetze": 2,
     "liste": [
      {
       "v": "Karte A: Zum Bäcker. Zu Fuß 7 Minuten. Die Sonne scheint. Du holst 2 Brötchen.",
@@ -398,7 +399,7 @@
     "art": "karten",
     "gr": "mittel",
     "stufe": "",
-    "saetze": 2,
+    "saetze": 3,
     "liste": [
      {
       "v": "Zu Fuß",
@@ -424,6 +425,36 @@
       "v": "Auto",
       "r": "",
       "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 44V34l8-4 8-12h20l9 12 7 3v11H6z'/%3E%3Ccircle cx='18' cy='46' r='6'/%3E%3Ccircle cx='46' cy='46' r='6'/%3E%3Cpath d='M32 20v10H16'/%3E%3C/svg%3E"
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Vier Bilder zum Steinelegen",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Platz",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%20100%20100%27%20fill%3D%27none%27%20stroke%3D%27%23222%27%20stroke-width%3D%275%27%20stroke-linecap%3D%27round%27%20stroke-linejoin%3D%27round%27%3E%3Crect%20x%3D%2710%27%20y%3D%2710%27%20width%3D%2780%27%20height%3D%2780%27%20stroke-dasharray%3D%2710%209%27/%3E%3Cpath%20d%3D%27M28%2072L72%2028M28%2072v-18M28%2072h18M72%2028v18M72%2028H54%27/%3E%3C/svg%3E"
+     },
+     {
+      "v": "Luft",
+      "r": "",
+      "bild": "zeichen:wind"
+     },
+     {
+      "v": "Bewegung",
+      "r": "",
+      "bild": "zeichen:bewegen"
+     },
+     {
+      "v": "Zeit",
+      "r": "",
+      "bild": "uhr:8:00"
      }
     ]
    }
@@ -454,7 +485,7 @@
    "struktur": "Jedes Verkehrsmittel hat Vorteile und Nachteile. Sie hängen vom Weg ab: Länge, Gepäck, Wetter. Zufußgehen und Radfahren brauchen wenig Platz, machen keine Abgase und bewegen den Körper. Keines ist immer das Beste.",
    "zugang": "Das Kreppbandrechteck macht eine abstrakte Fläche begehbar. Die Überraschung, dass acht Räder hineinpassen, wo nur ein Auto steht, führt zur Frage, womit man wann ankommt. Die Wegekarten sind kurz und lassen sich vorlesen.",
    "bildung": "Die Kinder erfahren, dass Entscheidungen über Wege andere mitbetreffen, durch Platz und Luft. Sie erleben sich als Menschen, die einen Vorschlag machen und begründen dürfen, ohne dass es eine einzig richtige Antwort gibt.",
-   "reduktion": "Verglichen werden fünf Verkehrsmittel an vier Fragen. Kosten, CO2-Werte und Fahrpläne bleiben weg. Kilometer werden durch Gehzeiten ersetzt, weil die Kinder in Klasse 2 mit Kilometern noch kaum rechnen. „Keine Abgase“ gilt für Fuß und Rad, Bus und Bahn brauchen Antrieb, sind aber für viele zusammen.",
+   "reduktion": "Verglichen werden fünf Verkehrsmittel an vier Fragen. Kosten, CO2-Werte und Fahrpläne bleiben weg. Kilometer werden durch Gehzeiten ersetzt, weil die Kinder in Klasse 2 mit Kilometern noch kaum rechnen. Die Papierräder stehen in einer Reihe wie am Fahrradständer; kreuz und quer ließen sich sogar mehr Streifen unterbringen, aber kein echtes Rad käme mehr heraus. „Keine Abgase“ gilt für Fuß und Rad, Bus und Bahn brauchen Antrieb, sind aber für viele zusammen.",
    "lernaufgabe": "„Wählt für euren Weg ein Verkehrsmittel und sagt, warum.“ Weil die sechs Karten verschiedene Bedingungen setzen, müssen die Kinder abwägen statt eine Regel aufzusagen. Die Klassentafel zeigt, wie verschieden gute Antworten sind.",
    "methodik": "Zuerst wird mit dem Körper ein Unterschied erlebt, dann an Karten entschieden. Ein Gespräch über Verkehrsmittel ohne Anschauung würde nur Meinungen sammeln. Gruppen mit verschiedenen Karten und gemeinsamen Fragen erzeugen am Ende einen Vergleich. Der Stein am Schluss fragt nach dem eigenen Gewicht der Gründe.",
    "diff": "Alle legen die Räder, wählen und begründen. Basis: Satzanfang, ankreuzen und mündlich begründen. Erweitert: ein Nachteil, eine Bedingung zum Anderswählen. Die Lehrkraft entscheidet beim Herumgehen: Wer nach vier Minuten noch bei der ersten Frage ist, bekommt den Satzanfang und darf den Grund nur sagen.",
@@ -519,7 +550,7 @@
     },
     {
      "typ": "aufgabe",
-     "anw": "Schreibe: Wir nehmen …, weil …",
+     "anw": "Schreibe oder sage: Wir nehmen …, weil …",
      "loesung": "Zum Beispiel: Wir nehmen den Bus, weil es regnet.",
      "z": 2,
      "lin": "2",
@@ -527,8 +558,8 @@
     },
     {
      "typ": "aufgabe",
-     "anw": "Schreibe einen Nachteil auf.",
-     "loesung": "Zum Beispiel: Man muss auf den Bus warten.",
+     "anw": "Schreibe einen Nachteil auf. Wann fahrt ihr anders?",
+     "loesung": "Zum Beispiel: Man muss warten. Bei Sonne gehen wir zu Fuß.",
      "z": 2,
      "lin": "2",
      "niveau": 3

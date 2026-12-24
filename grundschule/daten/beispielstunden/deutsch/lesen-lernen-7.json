@@ -109,7 +109,7 @@
     "diff": {
      "an": true,
      "basis": "durch Vergleichen zweier Karten nebeneinander",
-     "erw": "ohne das Original nebeneinander zu legen und mit Nennen der Buchstaben"
+     "erw": "ohne das Original danebenzulegen und mit Nennen der Buchstaben"
     }
    },
    {
@@ -379,7 +379,7 @@
      4
     ],
     "lehrer": "Zeigt ein Beispiel: „Da steht STOP. Und hier? Schaut genau.“\nGibt jedem Paar die Schilderkarten mit echten und falschen Schriftzügen, gemischt.\nSagt: „Legt zu jedem echten die Fälschung. Zeigt, welcher Buchstabe falsch ist.“\nFragt einzelne Paare: „Wie habt ihr es gemerkt?“",
-    "kinder": "Legen die Karten paarweise, vergleichen Buchstabe für Buchstabe.\nSagen: „Da steht S, O, T, P. Das T und das P sind vertauscht.“",
+    "kinder": "Legen die Karten paarweise, vergleichen Buchstabe für Buchstabe.\nSagen: „Da steht S, O, T, P. Das T und das O sind vertauscht.“",
     "medien": [
      {
       "typ": "karten",

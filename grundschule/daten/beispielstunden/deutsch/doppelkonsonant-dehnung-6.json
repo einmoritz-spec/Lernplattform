@@ -302,11 +302,6 @@
       "typ": "blatt",
       "ref": "b1",
       "name": "ck oder k? tz oder z?"
-     },
-     {
-      "typ": "karten",
-      "ref": "k3",
-      "name": "Knifflige Wörter"
      }
     ],
     "kommentar": "Die zweite Aufgabe mischt beide Fälle, sodass Kinder wirklich entscheiden müssen.",
@@ -358,7 +353,7 @@
     "kommentarAp": "Die Daumenprobe ist leise und zeigt, wer noch Hilfe braucht."
    }
   ],
-  "material": "1 Jacke, 24 kleine Zettel\nForscherkarten und Gegenwörter je Paar (12 Sätze), 6 Sätze „Knifflige Wörter“\n24 Karteikarten A6\n24 Arbeitsblätter, 1 Lösungsblatt an der Tafel\nKreide",
+  "material": "1 Jacke, 24 kleine Zettel\nForscherkarten und Gegenwörter je Paar (12 Sätze)\n24 Karteikarten A6\n24 Arbeitsblätter, 1 Lösungsblatt an der Tafel\nKreide",
   "notizen": "Plan B\n– Zeit knapp: Reime auf dem Blatt weglassen.\n– Kinder verwechseln kurz und lang: Paare mit Ofen und offen vorsprechen und die Hand zeigen lassen.\nErwartete Ergebnisse\n– Lücken 1: Decke, Mütze, Jacke, Pfütze, Zucker, Katze.\n– Lücken 2: Wolke, Herz, Bank, Pilz, sitzen, backen.\n– Reime (Beispiele): backen, packen; sitzen, schwitzen. Auch hacken, Spitzen sind richtig.\n– Schaukel und Heizung mit k und z.\nOrganisation\n– Karten paarweise in Umschläge stecken.",
   "sachanalyse": "Die Regel\n– Verdoppelt wird in der Regel nur, wenn im Wortstamm auf den betonten kurzen Vokal ein einzelner Konsonant folgt [[rdrreg]]\n– Statt kk wird ck geschrieben, etwa in Acker und locken [[rdrreg]]\n– Statt zz wird tz geschrieben, etwa in Katze und Schutz [[rdrreg]]\n– Jacke und Katze zeigen ck und tz als Schreibung für das doppelte k und z [[hgr 9]]\n– Nach kurzem Vokal stehen zwei Konsonanten, zwei unterschiedliche wie in Nest oder zwei gleiche wie in Ball [[hgr 9]]\nDie Grenze\n– Vor zwei verschiedenen Konsonanten ist der betonte Vokal in der Regel kurz, eine besondere Kennzeichnung gibt es nur vor einem einzelnen [[rdrreg]]\n– Ausnahmen von ck und tz sind Fremdwörter wie Mokka, Sakko, Pizza und Skizze [[rdrreg]]\nHören und Schreiben\n– Man hört bei Hüte und Hütte nur ein t, den Unterschied macht der Vokal [[betzdroll20 52]]\n– Am Zeilenende wird ck nicht in k und k getrennt, sondern steht vor der zweiten Silbe, wie in We-cker [[betzdroll20 52]]",
   "lernvoraussetzungen": "Die Kinder kennen Doppelkonsonanten in Wörtern wie Ball und Sonne und unterscheiden lange und kurze Selbstlaute beim Sprechen.",
@@ -415,7 +410,7 @@
   },
   "vorher": [
    {
-    "t": "Forscherkarten, Gegenwörter und knifflige Karten drucken und schneiden",
+    "t": "Forscherwörter und Gegenwörter drucken und schneiden",
     "tage": 2
    },
    {
@@ -479,26 +474,10 @@
     ]
    },
    {
-    "id": "k3",
-    "name": "Knifflige Wörter",
-    "art": "karten",
-    "gr": "mittel",
-    "stufe": "erw",
-    "saetze": 6,
-    "liste": [
-     {
-      "v": "die Schau_el"
-     },
-     {
-      "v": "die Hei_ung"
-     }
-    ]
-   },
-   {
     "id": "k4",
     "name": "Tafelbild: Verkleidete Doppelte",
     "art": "text",
-    "text": "Nach KURZEM Selbstlaut:\nkk verkleidet sich als ck   die Jacke\nzz verkleidet sich als tz   die Katze\n\nSteht davor schon l, n oder r:\nnur k oder z   die Wolke, die Bank, das Herz, der Pilz\n\nAm Zeilenende:  We-cker   Kat-ze"
+    "text": "Nach KURZEM Selbstlaut:\nkk verkleidet sich als ck   die Jacke\nzz verkleidet sich als tz   die Katze\n\nSteht davor schon l, n oder r:\nnur k oder z   die Wolke, die Bank, das Herz, der Pilz"
    },
    {
     "id": "k5",
@@ -536,9 +515,9 @@
    "zukunft": "Die Frage, was vor dem k steht, kehrt bei Wörtern wie Ecken, Plätze oder Wolken wieder. Später leiten die Kinder Jacke aus Jacken ab und trennen am Zeilenende richtig.",
    "struktur": "Ein kurzer betonter Selbstlaut und ein einzelner Konsonant verlangen die Kennzeichnung. Bei k und z heißt sie ck und tz. Stehen zwei verschiedene Konsonanten hintereinander, ist die Kürze schon angezeigt.",
    "zugang": "Die Lücke in „Ja_e“ fordert die Kinder heraus, das Bekannte, das Doppelte, auf k anzuwenden und dabei zu stutzen. Die Gegenwörter Wolke und Herz zeigen, dass die Frage nach dem Buchstaben davor entscheidet.",
-   "reduktion": "Gewählt sind zweisilbige und häufige Wörter. Die vier Bedingungen der Verdopplung werden auf „kurzer Selbstlaut und nur ein Konsonant“ vereinfacht. Das ist für diese Wörter richtig, Fremdwörter wie Pizza bleiben eine benannte Ausnahme.",
+   "reduktion": "Gewählt sind häufige Wörter mit deutlich kurzem oder langem Laut. Die vier Bedingungen der Verdopplung werden auf „kurzer Selbstlaut und nur ein Konsonant“ vereinfacht. Das ist für diese Wörter richtig, Fremdwörter wie Pizza bleiben eine benannte Ausnahme.",
    "methodik": "Erst markieren die Kinder die Wörter mit ck und tz, dann erst kommt die Gegengruppe. So entsteht die Regel und dann ihre Grenze. Eine Regelansage am Anfang würde das Staunen über die Verkleidung nehmen.",
-   "diff": "Alle markieren, falten und üben an denselben Wörtern. Basis hat weniger Wörter und die leichten Lücken, Erweitert klatscht Silben, begründet und knackt Schaukel und Heizung. Die Lehrkraft gibt die Zusatzkarten, wenn ein Paar die erste Regel sicher erklärt.",
+   "diff": "Alle markieren, falten und üben an denselben Wörtern. Basis hat weniger Wörter und die leichten Lücken, Erweitert klatscht Silben, begründet und knackt Schaukel und Heizung. Wer die Regel sicher erklärt, geht auf dem Blatt gleich zu Schaukel und Heizung.",
    "schwierig": "Kinder schreiben „Jakke“: Die Klappkarte zeigt die Verkleidung, das Wort wird neu geschrieben. Sie setzen ck in „Wolke“ ein: Gemeinsam den Buchstaben davor zeigen. Sie hören lang und kurz nicht sicher: Ofen und offen vorsprechen lassen und den Unterschied mit dem Mund spüren."
   },
   "ziele": [

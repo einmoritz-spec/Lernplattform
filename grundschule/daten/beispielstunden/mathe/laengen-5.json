@@ -128,7 +128,7 @@
     "tz": [
      1
     ],
-    "lehrer": "Gibt jedem Paar die zwei Streifen: „Legt sie untereinander, links genau bündig.“\nSagt: „Kim hat gemessen: Beide sind 4 Zentimeter. Stimmt das?“\nFragt: „Was fehlt Kim, um den Unterschied zu sagen?“\nNennt das Ziel: „Heute teilen wir den Zentimeter.“",
+    "lehrer": "Gibt jedem Paar die zwei Streifen: „Legt sie untereinander, links genau bündig. Prüft mit dem Lineal.“\nSagt: „Kim hat gemessen: Beide sind 4 Zentimeter. Stimmt das?“\nFragt: „Was fehlt Kim, um den Unterschied zu sagen?“\nNennt das Ziel: „Heute teilen wir den Zentimeter.“",
     "kinder": "Sehen, dass ein Streifen länger ist.\nSagen: „Beide sind länger als 4 und kürzer als 5.“\nVermuten: „Man braucht kleinere Striche.“",
     "medien": [
      {
@@ -220,7 +220,7 @@
      },
      {
       "n": "Erweitert",
-      "t": "Kleben die ersten 3 cm ihres Lineals ab, messen ab der 3 und bilden den Unterschied. Vor dem nächsten Blatt ziehen sie das Klebeband ab."
+      "t": "Kleben die ersten 3 cm ihres Lineals ab, messen ab der 3 und bilden den Unterschied. Vor dem Übungsblatt ziehen sie das Klebeband ab."
      }
     ]
    },
@@ -292,10 +292,11 @@
     ],
     "tz": [
      1,
-     3
+     3,
+     4
     ],
-    "lehrer": "Zeigt die zwei Streifen vom Anfang noch einmal: „Schreibe für beide die genaue Länge in mm und in cm und mm.“\nFragt: „Wann reicht der Zentimeter? Wann braucht man den Millimeter?“",
-    "kinder": "Schreiben „43 mm = 4 cm 3 mm“ und „48 mm = 4 cm 8 mm“.\nNennen Beispiele: „Bei einer Schraube braucht man mm, beim Klassenraum reichen Meter und cm.“",
+    "lehrer": "Zeigt die zwei Streifen vom Anfang noch einmal: „Schreibe für beide die genaue Länge in mm und in cm und mm.“\nFragt: „Wann reicht der Zentimeter? Wann braucht man den Millimeter?“\nSchließt mit Tim: „Was rätst du ihm, bevor er cm und mm zusammenrechnet?“ Hält den Satz an der Tafel fest: „Erst alles in dieselbe Einheit.“",
+    "kinder": "Schreiben „43 mm = 4 cm 3 mm“ und „48 mm = 4 cm 8 mm“.\nNennen Beispiele: „Bei einer Schraube braucht man mm, beim Klassenraum reichen Meter und cm.“\nRaten Tim: „Mach zuerst aus 3 cm 30 mm, dann rechne.“",
     "medien": [
      {
       "typ": "frei",
@@ -305,7 +306,7 @@
     "kommentar": "Der Rückgriff auf die Streifen zeigt, dass der Unterschied jetzt benennbar ist. Die Beispiele verbinden die neue Einheit mit dem Zweck."
    }
   ],
-  "material": "je Paar 1 Streifen 43 mm und 1 Streifen 48 mm aus Tonkarton\n12 Lupen, je Kind 1 Lineal, je Paar 10 Blatt Kopierpapier\nje Paar 3 gepresste Blätter oder 3 Papierstreifen (A, B, C), Kreppband für die erweiterten Paare\nfür die Basispaare 6 Sätze Hilfestreifen, 30 mm und 25 mm lang",
+  "material": "je Paar 1 Streifen 43 mm und 1 Streifen 48 mm aus Tonkarton\n12 Lupen, je Kind 1 Lineal, je Paar 10 Blatt Kopierpapier\nje Paar 3 gepresste Blätter oder 3 Papierstreifen (A, B, C), Kreppband für die erweiterten Paare\nfür die Basispaare 6 Sätze Hilfestreifen, 30 mm und 25 mm lang\nBlatt 1 und Blatt 2 je Kind, je Kind 1 Zettel",
   "notizen": "Organisation\n– Blätter in Originalgröße drucken (100 %), dann misst die Strecke wirklich 48 mm. Vorher mit dem Lineal prüfen.\n– Streifen und Hilfestreifen genau zuschneiden.\nErwartete Ergebnisse\n– Streifen: 43 mm und 48 mm. 10 Abstände zwischen 4 und 5, 9 kleine Striche.\n– Abweichungen von 1 mm beim Nachmessen sind normal.\nPlan B\n– Keine gepressten Blätter: nur Papierstreifen und Gegenstände vom Tisch (Radiergummi, Stift).\n– Zeit knapp: Aufgabe 2 des Übungsblatts auslassen.",
   "sachanalyse": "Messen und Einheiten\n– Reicht eine natürliche Maßzahl nicht aus, wird die Einheit systematisch in feinere Einheiten zerlegt [[pkemila2]]\n– Die größere Einheit braucht man in der kleineren Anzahl, und die Beziehungen zwischen Einheiten sind dezimal [[pkemila2]]\n– Mit nicht genormten Einheiten wie Stiften oder Handspannen ist das Zerlegen nicht möglich [[pkemila2]]\n– Bleibt beim Ausmessen eine kleine Lücke, muss eine kleinere Einheit dazugenommen werden [[pkepkmk]]\n– Zu den Zielen gehört, eine Maßeinheit systematisch in feinere und gröbere zu zerlegen [[pkdwmessen]]\nGenauigkeit und Nullpunkt\n– Messungen sind durch den Messvorgang naturgemäß ungenau, beim Ablesen wird auf die kleinste Skaleneinheit gerundet [[pkepkmk]]\n– Man muss nicht bei null beginnen, die Länge ergibt sich dann als Unterschied der beiden Skalenwerte [[pkepkmk]]\nVorstellung und Darstellung\n– Als Repräsentant für 1 mm dient die Bleistiftspitze [[pkemila4]]\n– Zeichnungen eines Lineals machen Einheiten und Untereinheiten sichtbar [[pkdwmessen]]\n– Vor dem Addieren unterschiedlicher Einheiten rechnet man in eine gemeinsame Einheit um [[pkemila3]]",
   "lernvoraussetzungen": "Die Kinder messen mit dem Lineal in ganzen Zentimetern, lesen Zahlen bis 1000 und rechnen im Zahlenraum bis 100. Der Millimeter ist als Wort vielleicht bekannt, seine Beziehung zum Zentimeter noch nicht.",
@@ -384,8 +385,8 @@
     "tage": 1
    },
    {
-    "t": "Gepresste Blätter oder Papierstreifen A, B, C vorbereiten",
-    "tage": 1
+    "t": "Blätter pressen (sonst Papierstreifen nehmen) und mit A, B, C beschriften",
+    "tage": 7
    },
    {
     "t": "Blätter in Originalgröße drucken und eine Strecke nachmessen",
@@ -431,7 +432,7 @@
    "zukunft": "Umrechnen zwischen mm, cm und m bereitet Kommaschreibweise und Stellentafel vor. Beim Zeichnen mit dem Geodreieck sind Millimeter nötig. Das Rechnen mit zwei Einheiten kehrt bei allen Größen wieder.",
    "struktur": "Ein Zentimeter besteht aus zehn gleichen Millimetern. Je kleiner die Einheit, desto größer die Maßzahl derselben Länge. Die Länge eines Dinges bleibt gleich, ob man 4 cm 3 mm oder 43 mm sagt. Gleiche Einheiten dürfen addiert werden.",
    "zugang": "Zwei sichtbar verschieden lange Streifen bekommen dieselbe Zentimeterangabe. Die Zeichnung aus dem Kopf zeigt, wie wenig die kleinen Striche beachtet wurden. Die Lupe macht sie zählbar.",
-   "reduktion": "Behandelt werden cm und mm, keine Kommaschreibweise und kein Dezimeter. Eine Messung wird als auf 1 mm ungefähr verstanden, ohne Fehlerrechnung. Als Stützpunkt dient die Bleistiftspitze, eine Münze wird nicht verwendet.",
+   "reduktion": "Behandelt werden cm und mm, keine Kommaschreibweise und kein Dezimeter. Eine Messung wird als auf 1 mm ungefähr verstanden, ohne Fehlerrechnung. Als Stützpunkte für 1 mm dienen die Bleistiftspitze und die Dicke von 10 Blatt Papier.",
    "methodik": "Die Kinder sehen zuerst das Problem und entdecken dann die Teilung am eigenen Lineal. Das Messen an echten Dingen kommt vor dem Blatt, damit die Millimeter erlebt sind. Das Kontrollpaar ersetzt eine Lösung, die bei echten Blättern nicht möglich wäre.",
    "diff": "Alle messen auf den Millimeter. Basiskinder arbeiten mit an der 0 liegenden Streifen und mit Hilfestreifen. Erweiterte Kinder messen mit abgeklebtem Lineal und formulieren eine Rechenregel. Wer beim Vorführen die 0 nicht findet, bekommt den Anfang mit einem Klebepunkt markiert.",
    "schwierig": "Kinder zählen Striche statt Abstände und kommen auf 9 oder 11: die Lücken mit dem Stift antippen lassen. Sie legen den Rand des Lineals an: den Nullstrich mit dem Finger zeigen lassen. Beim Umrechnen wird 4 cm 3 mm zu 7 mm: zuerst die 4 cm in 40 mm tauschen."

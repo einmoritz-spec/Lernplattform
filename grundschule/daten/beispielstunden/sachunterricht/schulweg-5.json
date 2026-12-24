@@ -54,7 +54,7 @@
     "diff": {
      "an": true,
      "basis": "durch Nachmachen hinter dem Vorbild",
-     "erw": "mit Hilfe für ein anderes Kind, das drängelt"
+     "erw": "mit freundlicher Hilfe für ein anderes Kind, mit Grund"
     }
    },
    {
@@ -73,7 +73,7 @@
     "diff": {
      "an": true,
      "basis": "durch Zeigen, wo das Auto steht, und den Satz „Ich warte, bis der Bus weg ist“",
-     "erw": "mit einer Zeichnung der verdeckten Sicht"
+     "erw": "mit einem eingezeichneten Auto an der Stelle, die der Bus verdeckt"
     }
    },
    {
@@ -91,7 +91,7 @@
     "ab": "II",
     "diff": {
      "an": true,
-     "basis": "mit dem Satzanfang „Ich …, weil …“ und Bildkarte",
+     "basis": "mit Bildkarte, deren Satz um „weil …“ ergänzt wird",
      "erw": "mit zwei Regeln und je einem Grund"
     }
    }
@@ -135,7 +135,7 @@
     "tz": [
      1
     ],
-    "lehrer": "Malt mit Band eine Haltebucht: Der Bordstein läuft gerade, die Bucht biegt ein. Stellt die drei Ranzen nah an und weit weg.\nFährt mit einer großen Pappe als Bus langsam schräg in die Bucht. Die vordere rechte Ecke schwenkt über den Bordstein.\nFragt: „Welcher Ranzen wird getroffen? Wo hätte dein Ranzen stehen sollen?“\nLegt den Meterstab vor die Ecke und zeigt: „Mindestens ein Meter.“ Alle Kinder stellen sich dahinter und zeigen es.",
+    "lehrer": "Malt mit Band eine Haltebucht: Der Bordstein läuft gerade, die Bucht biegt ein. Stellt die drei Ranzen nah an und weit weg.\nHält eine große Pappe als Bus flach in Kniehöhe und fährt damit langsam schräg in die Bucht. Die vordere rechte Ecke schwenkt über den Bordstein.\nFragt: „Welcher Ranzen wird getroffen? Wo hätte dein Ranzen stehen sollen?“\nLegt den Meterstab vor die Ecke und zeigt: „Mindestens ein Meter.“ Alle Kinder stellen sich in zwei Reihen dahinter und zeigen es.",
     "kinder": "Schauen zu und sagen voraus, ob der Ranzen getroffen wird.\nStellen fest: „Die Ecke kommt weiter vor als der Bus.“\nStellen sich einen Meter vom Bordstein auf.",
     "medien": [
      {
@@ -169,12 +169,12 @@
      2,
      4
     ],
-    "lehrer": "Stellt zwei Reihen mit je 6 Stühlen als Bus mit Mittelgang. Teilt die Klasse in zwei Hälften: Fahrgäste und Beobachtende.\nRunde 1 in Zeitlupe und angesagt: „Alle wollen zuerst rein, aber ohne zu schieben und zu stoßen.“ Stoppt sofort, wenn es eng wird. Fragt: „Was passiert hier?“\nRunde 2: „Jetzt nacheinander. Ranzen ab, auf den Boden oder auf den Schoß. Zwei Stühle bleiben leer als Haltegriffe: Zwei Kinder stehen und halten sich an der Lehne fest, ohne daran zu ziehen.“\nWechselt die Hälften. Fragt die Beobachtenden: „Welche Regel habt ihr gesehen?“",
-    "kinder": "Spielen beide Runden, beobachten den Unterschied.\nSagen: „Beim Drängeln kommt man nicht durch.“ „Mit Ranzen auf dem Rücken sitzt man schlecht.“\nNennen Regeln aus dem, was sie sahen.",
+    "lehrer": "Zeigt den Bus aus zwei Reihen mit je 6 Stühlen, Mittelgang und Tür vorn. Zwei Tische am Ende sind die Haltestangen. Teilt die Klasse: 12 Fahrgäste mit Ranzen, 12 Beobachtende.\nRunde 1: „Alle wollen zuerst hinein, aber nur in Zeitlupe und ohne zu stoßen.“ Stoppt sofort, wenn es eng wird. Fragt: „Was passiert an der Tür und mit den Ranzen?“\nRunde 2: „Jetzt nacheinander. Setzt den Ranzen ab, auf den Boden am Platz oder auf den Schoß, nie in den Gang.“ Zehn Kinder sitzen, zwei stehen und halten sich an den Tischen fest.\nWechselt die Hälften. Fragt die Beobachtenden: „Welche Regel habt ihr gesehen?“",
+    "kinder": "Spielen beide Runden, die anderen beobachten den Unterschied.\nSagen: „Beim Drängeln kommt man nicht durch.“ „Mit Ranzen auf dem Rücken sitzt man schlecht.“ „Im Gang stolpert man darüber.“\nNennen Regeln aus dem, was sie sahen.",
     "medien": [
      {
       "typ": "frei",
-      "name": "12 Stühle"
+      "name": "12 Stühle, 2 Tische"
      }
     ],
     "kommentar": "Der Vergleich beider Runden zeigt den Nutzen der Ruhe. In Zeitlupe und angesagt bleibt das Drängeln ungefährlich.",
@@ -200,20 +200,20 @@
    },
    {
     "phase": "Aussteigen: Was sehe ich nicht?",
-    "min": 8,
+    "min": 7,
     "soz": [
      "kl"
     ],
     "ort": "Halbkreis",
     "methoden": [
      "Versuch",
-     "Think-Pair-Share"
+     "Unterrichtsgespräch"
     ],
     "tz": [
      3
     ],
-    "lehrer": "Lässt zwei Kinder die Buspappe aufrecht auf den Boden stellen, als Seite des Busses, und stellt unbemerkt ein Spielzeugauto dahinter auf die „Straße“. Fragt die Kinder, die davor aussteigen: „Ist die Straße frei?“\nLässt dann die Pappe wegtragen: „Der Bus ist abgefahren.“ Fragt: „Was seht ihr jetzt?“\nLässt vor dem Aussteigen ein Kind mit den Armen als Radfahrer am Bordstein vorbeigehen: „Schau, bevor du aussteigst.“",
-    "kinder": "Raten, dass die Straße frei ist, und sehen danach das Auto.\nSagen: „Der Bus hat das Auto versteckt.“ „Ich warte, bis er weg ist.“\nSchauen beim Aussteigen nach dem Radfahrer.",
+    "lehrer": "Lässt zwei Kinder die Buspappe als Seitenwand des Busses aufrecht auf den Boden stellen. Alle schließen die Augen, ein Spielzeugauto kommt dicht dahinter auf die „Straße“.\nLässt Kinder vor der Pappe in die Hocke gehen: „Ihr seid gerade ausgestiegen. Ist die Straße frei?“\nLässt dann die Pappe wegtragen: „Der Bus ist abgefahren.“ Fragt: „Was seht ihr jetzt? Flüstert eurem Nachbarn, was ihr an der Haltestelle tut.“\nZeigt am Stuhlbus das Aussteigen: Ein Kind fährt mit den Armen am Lenker als Radfahrer an der Tür vorbei. „Was tust du, bevor du aussteigst?“",
+    "kinder": "Vermuten: „Die Straße ist frei.“ Sehen danach das Auto.\nFlüstern zu zweit: „Der Bus hat das Auto versteckt.“ „Ich warte, bis er weg ist.“\nSchauen beim Aussteigen erst nach dem Radfahrer.",
     "medien": [
      {
       "typ": "frei",
@@ -222,11 +222,11 @@
     ],
     "kommentar": "Die Verdeckung wird erlebt statt erzählt: Vorher war das Auto wirklich nicht zu sehen. So wird die wichtigste Regel begründet.",
     "auftrag": [
-     "8 Minuten",
-     "Schau, ob die Straße frei ist, bevor du aussteigst.",
-     "Gemeinsam im Halbkreis",
+     "7 Minuten",
+     "Schau, was du siehst, solange der Bus da steht und wenn er weg ist.",
+     "Alle im Halbkreis, Flüstern zu zweit",
      "Lehrkraft, Spielzeugauto",
-     "Fertig, wenn du das Auto nach dem Wegfahren gezeigt hast.",
+     "Fertig, wenn du sagen kannst, warum du wartest.",
      "Ein Kind erklärt, was verdeckt war",
      "Aussteigen und Sicht prüfen"
     ]
@@ -245,7 +245,7 @@
     "tz": [
      4
     ],
-    "lehrer": "Gibt jedem Paar einen Regelstreifen und zeigt die Bildkarten (k1) als Hilfe.\nSagt: „Schreibt eine Regel mit weil. Legt sie im Stuhlbus an die Stelle, wo sie passt.“\nHilft beim Schreiben und fragt: „Was passiert, wenn man es nicht tut?“",
+    "lehrer": "Gibt jedem Paar einen Regelstreifen und eine Bildkarte (k1).\nSagt: „Schreibt die Regel von eurer Karte und ergänzt mit weil, warum sie gilt. Legt den Streifen an die Stelle, wo sie passt: an den Bordstein, an die Tür, in den Bus oder an die Straße.“\nHilft beim Schreiben und fragt: „Was passiert, wenn man es nicht tut?“",
     "kinder": "Schreiben zum Beispiel: „Ich warte weit hinten, weil der Bus ausschwenkt.“\nLegen ihre Streifen an Bordstein, Tür oder Ausgang.",
     "medien": [
      {
@@ -258,12 +258,12 @@
       "name": "Streifen, Stifte"
      }
     ],
-    "kommentar": "Jedes Paar legt eine eigene Begründung ab. Am Ort, wo sie gilt, wird die Regel besser behalten.",
+    "kommentar": "Jedes Paar begründet selbst eine Regel. Der Platz im Raum zeigt, ob klar ist, in welcher Situation sie gilt.",
     "auftrag": [
      "6 Minuten",
      "Schreibt eine Regel mit weil und legt sie an die passende Stelle.",
      "Zu zweit",
-     "Bildkarten, Satzanfang",
+     "Bildkarte, Satzanfang an der Tafel: Ich …, weil …",
      "Fertig, wenn der Streifen am Platz liegt.",
      "Lehrkraft liest mit",
      "Regelstreifen"
@@ -271,17 +271,17 @@
     "teile": [
      {
       "n": "Basis",
-      "t": "Wählen eine Bildkarte und ergänzen: „Ich …, weil …“"
+      "t": "Schreiben den Satz der Bildkarte ab und ergänzen: „…, weil …“"
      },
      {
       "n": "Erweitert",
-      "t": "Schreiben zwei Regeln und prüfen, ob jede Begründung wirklich passt."
+      "t": "Schreiben nach der ersten eine zweite, eigene Regel und prüfen, ob jede Begründung wirklich passt."
      }
     ]
    },
    {
     "phase": "Reflexion: Meine Haltestelle",
-    "min": 6,
+    "min": 7,
     "soz": [
      "ea",
      "kl"
@@ -295,8 +295,8 @@
      1,
      3
     ],
-    "lehrer": "Zeigt noch einmal die drei Ranzen: „Wo stellst du ihn jetzt hin? Warum?“\nGibt jedem Kind das Blatt: Haltestelle malen und den Satz schreiben.\nDaumenprobe: „Ich weiß, warum ich nicht hinter dem Bus über die Straße laufe.“\nGibt den Hinweis für zu Hause: „Übt an einer echten Haltestelle mit Erwachsenen.“",
-    "kinder": "Stellen den Ranzen weiter weg und begründen.\nMalen sich an der Haltestelle und schreiben einen Satz.\nZeigen mit dem Daumen.",
+    "lehrer": "Stellt noch einmal die Ranzen an den Klebeband-Bordstein: „Wo stellst du deinen jetzt hin? Warum?“\nGibt jedem Kind das Blatt: „Mache ein Kreuz, wo du wartest.“ Wer zwei Sterne probiert, malt das versteckte Auto.\nDaumenprobe: „Ich weiß, warum ich nicht hinter dem Bus über die Straße laufe.“\nZum Schluss: „Geht rechtzeitig los, dann müsst ihr nicht rennen. Übt an einer echten Haltestelle mit Erwachsenen.“",
+    "kinder": "Stellen den Ranzen weiter weg und begründen.\nSetzen das Kreuz hinter den Bordstein, manche malen das Auto hinter den Bus.\nZeigen mit dem Daumen.\nHören den Hinweis für den eigenen Weg.",
     "medien": [
      {
       "typ": "blatt",
@@ -307,12 +307,12 @@
       "name": "Ranzen"
      }
     ],
-    "kommentar": "Der erste Versuch wird wiederholt und zeigt den Lernweg. Das Blatt hält die wichtigste Regel für zu Hause fest."
+    "kommentar": "Die Frage vom Anfang wird noch einmal gestellt und zeigt den Lernweg. Das Kreuz auf dem Blatt zeigt für jedes Kind einzeln, ob der Abstand sitzt."
    }
   ],
-  "material": "Kreppband, 1 Meterstab, 3 Ranzen für den Bordstein, dazu die eigenen Ranzen der Fahrgäste\n1 große Pappe (etwa 1 m mal 1 m) ohne scharfe Ecken\n12 Stühle, 1 Spielzeugauto\n12 Regelstreifen, Stifte, Bildkarten (k1)\nje Kind Blatt b1",
-  "notizen": "Plan B\n– Wenig Platz: Stuhlbus als eine Reihe, Halbgruppen spielen nacheinander.\n– Zeit knapp: Blatt als Hausaufgabe.\n– Möglichkeit: Mit dem Verkehrsunternehmen oder einer Verkehrswacht einen echten Bus anfragen.\nErwartetes Ergebnis\n– Ranzen weit hinter dem Bordstein, keine Drängelei, Ranzen auf Schoß oder Boden, Warten bis der Bus weg ist.\nSicherheit\n– Drängeln nur in Zeitlupe und mit Stoppzeichen, Stühle stehen lassen, Pappe langsam führen und nicht auf Kinder richten.",
-  "sachanalyse": "An der Haltestelle\n– Nie vor oder hinter dem haltenden Bus über die Straße laufen, sondern warten, bis er abgefahren ist, erst dann sieht man die Fahrbahn [[dguvbus]]\n– Rechtzeitig losgehen, wer zur Haltestelle hetzt, achtet weniger auf den Verkehr [[dguvbus]]\n– An der Haltestelle nicht toben oder spielen, weil man leicht auf die Fahrbahn gerät [[dguvbus]]\n– Mindestens 1 Meter Abstand zum heranfahrenden Bus, in einer Haltebucht schwenkt seine vordere rechte Ecke seitlich aus [[dguvbus]]\nEinsteigen, Mitfahren, Aussteigen\n– Nicht gegen die Bustüren drücken, sie blockieren dann und öffnen sich nicht [[dguvbus]]\n– Beim Einsteigen nicht drängeln, sonst können Kinder stolpern und stürzen [[dguvbus]]\n– Ranzen auf den Boden stellen oder auf den Schoß nehmen, beim Stehen gut festhalten [[dguvbus]]\n– Beim Aussteigen auf andere achten, zum Beispiel auf Radfahrende [[dguvbus]]\nVerantwortung\n– Für den Weg zwischen Wohnort und Schule haben die Erziehungsberechtigten die Aufsichtspflicht [[dguvbus]]",
+  "material": "Kreppband, 1 Meterstab, 3 Ranzen für den Bordstein, dazu die eigenen Ranzen der Fahrgäste\n1 große Pappe (etwa 1 m mal 1 m) ohne scharfe Ecken\n12 Stühle, 2 Tische als Haltestangen, 1 Spielzeugauto\n12 Regelstreifen, Stifte, Bildkarten (k1)\nje Kind Blatt b1",
+  "notizen": "Plan B\n– Wenig Platz: Stuhlbus als eine Reihe, Halbgruppen spielen nacheinander.\n– Zeit knapp: nur das Kreuz, das Auto zu Hause.\n– Möglichkeit: Mit dem Verkehrsunternehmen oder einer Verkehrswacht einen echten Bus anfragen.\nErwartetes Ergebnis\n– Ranzen weit hinter dem Bordstein, keine Drängelei, Ranzen auf Schoß oder Boden, Warten bis der Bus weg ist.\nSicherheit\n– Drängeln nur in Zeitlupe und mit Stoppzeichen, Gang frei von Ranzen, festgehalten wird an Tischen statt an leeren Stühlen, Pappe langsam führen und nicht auf Kinder richten.",
+  "sachanalyse": "An der Haltestelle\n– Nie vor oder hinter dem haltenden Bus über die Straße laufen, sondern warten, bis er abgefahren ist, erst dann sieht man die Fahrbahn [[dguvbus]]\n– Rechtzeitig losgehen, wer zur Haltestelle hetzt, achtet weniger auf den Verkehr [[dguvbus]]\n– An der Haltestelle nicht toben oder spielen, weil man leicht auf die Fahrbahn gerät [[dguvbus]]\n– Mindestens 1 Meter Abstand zum heranfahrenden Bus, in einer Haltebucht schwenkt seine vordere rechte Ecke seitlich aus [[dguvbus]]\nEinsteigen, Mitfahren, Aussteigen\n– Nicht gegen die Bustüren drücken, sie blockieren dann und öffnen sich nicht [[dguvbus]]\n– Beim Einsteigen nicht drängeln, sonst können Kinder stolpern und stürzen [[dguvbus]]\n– Ranzen auf den Boden stellen oder auf den Schoß nehmen, beim Stehen gut festhalten [[dguvbus]]\n– Taschen gehören nicht in den Mittelgang, dort kann man darüber stolpern [[dguvbus]]\n– Beim Aussteigen auf andere achten, zum Beispiel auf Radfahrende [[dguvbus]]\nVerantwortung\n– Für den Weg zwischen Wohnort und Schule haben die Erziehungsberechtigten die Aufsichtspflicht [[dguvbus]]",
   "lernvoraussetzungen": "Die Kinder kennen den Bus als Fahrzeug und haben schon einmal gewartet, auch wenn nicht alle regelmäßig Bus fahren.",
   "lv": {
    "vw": [
@@ -386,11 +386,15 @@
     "tage": 2
    },
    {
+    "t": "Mit der Pappe ausprobieren: Aus der Hocke davor darf das Auto dicht dahinter nicht zu sehen sein",
+    "tage": 1
+   },
+   {
     "t": "Streifen schneiden, Bildkarten drucken",
     "tage": 1
    },
    {
-    "t": "Haltestelle und Haltebucht mit Kreppband kleben, Stühle stellen",
+    "t": "Haltestelle und Haltebucht mit Kreppband kleben, Stühle und Tische stellen",
     "tage": 0
    }
   ],
@@ -411,12 +415,12 @@
      {
       "v": "Ich tobe nicht.",
       "r": "",
-      "bild": "zeichen:nein"
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='30' cy='14' r='5'/%3E%3Cpath d='M30 19v18M30 24l-14-10M30 24l15 4M30 37l-14 8M30 37l12 6l-2 12'/%3E%3Cpath d='M6 58L58 6' stroke-width='5'/%3E%3C/svg%3E"
      },
      {
       "v": "Ich dränge nicht.",
       "r": "",
-      "bild": "zeichen:warten"
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M20 60V4h24v56' /%3E%3Ccircle cx='14' cy='20' r='5'/%3E%3Cpath d='M14 25v18M14 29l12 2M14 43l-7 14M14 43l8 13'/%3E%3Ccircle cx='50' cy='20' r='5'/%3E%3Cpath d='M50 25v18M50 29l-12 2M50 43l7 14M50 43l-8 13'/%3E%3Cpath d='M6 60L58 4' stroke-width='5'/%3E%3C/svg%3E"
      },
      {
       "v": "Ranzen ab.",
@@ -432,6 +436,11 @@
       "v": "Ich warte, bis der Bus weg ist.",
       "r": "",
       "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Crect x='6' y='12' width='52' height='34' rx='5'/%3E%3Cpath d='M6 30h52M18 12v18M30 12v18M42 12v18'/%3E%3Ccircle cx='18' cy='50' r='5'/%3E%3Ccircle cx='46' cy='50' r='5'/%3E%3C/svg%3E"
+     },
+     {
+      "v": "Ich schaue beim Aussteigen nach Rädern.",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='15' cy='46' r='11'/%3E%3Ccircle cx='49' cy='46' r='11'/%3E%3Cpath d='M15 46l11-17h17l6 17M26 29l7 17h-18M33 46l10-17M22 25h9M43 29l-2-7h7'/%3E%3C/svg%3E"
      }
     ]
    },
@@ -455,7 +464,7 @@
    "tz": [
     4
    ],
-   "lehrer": "Zeigt eine Stuhlreihe als Tür und fragt: „Die Tür geht nicht auf. Zwei Kinder drücken dagegen. Was passiert?“\nSagt nach den Vermutungen: „Bei Druck blockieren Bustüren und öffnen sich nicht.“ Fragt: „Was ist die bessere Regel?“",
+   "lehrer": "Zeigt auf die Tür des Stuhlbusses und fragt: „Die Tür geht nicht auf. Zwei Kinder drücken dagegen. Was passiert?“\nSagt nach den Vermutungen: „Bei Druck blockieren Bustüren und öffnen sich nicht.“ Fragt: „Was ist die bessere Regel?“",
    "kinder": "Vermuten und sagen dann: „Ich lasse Platz, damit die Tür aufgeht.“",
    "medien": [],
    "kommentar": "Lohnt sich, wenn noch Zeit bleibt. Sie zeigt eine weitere Regel, die man erst mit der Begründung versteht."
@@ -467,10 +476,10 @@
    "struktur": "Ein großes Fahrzeug braucht Platz, kann ausschwenken und verdeckt die Sicht. Daraus folgen die Regeln: Abstand, Ruhe, Warten, Festhalten. Jede Regel hat einen Grund im Verhalten des Busses oder in der Enge.",
    "zugang": "Der Ranzen am Bordstein stellt die Frage, wo man steht. Eine schwenkende Pappe und ein Auto, das erst nach der Abfahrt sichtbar wird, führen zu Staunen. Der Stuhlbus lässt die Kinder handeln, ohne auf die Straße zu müssen.",
    "bildung": "Die Kinder erfahren, dass ihr Verhalten andere schützt, und dass Regeln Gründe haben. Sie erleben sich als Fahrgäste, die Rücksicht nehmen und sich selbst vor Gefahren schützen können.",
-   "reduktion": "Ausgewählt sind Warten, Einsteigen, Mitfahren und Aussteigen. Versicherung, Zuständigkeit, Anschnallen und Fahrplan bleiben weg. Die Pappe ersetzt den Bus nur im Schwenken der Ecke. Das echte Ausschwenken ist von Haltestelle zu Haltestelle verschieden, deshalb zählt der Meter als Mindestmaß.",
+   "reduktion": "Ausgewählt sind Warten, Einsteigen, Mitfahren und Aussteigen. Versicherung, Zuständigkeit, Anschnallen und Fahrplan bleiben weg. Die Pappe zeigt vom Bus nur zweierlei: die ausschwenkende Ecke und die Wand, die die Sicht nimmt. Der eine Meter ist als Mindestmaß gemeint, weiter weg ist immer richtig.",
    "lernaufgabe": "„Schreibt eine Busregel mit weil und legt sie an die Stelle, wo sie gilt.“ Die Aufgabe verlangt, das Erlebte in Gründe zu übersetzen. Ein Streifen am falschen Ort zeigt, was noch unklar ist.",
-   "methodik": "Erst eine Vermutung zum Standort, dann das Prüfen mit der Pappe. Spielen kommt vor Schreiben, weil das Gesehene den Grund liefert. Halbe Klassen als Fahrgäste und Beobachtende verkürzen das Warten und geben allen eine Aufgabe. Ein echter Bus wäre wünschenswert, ist aber nicht nötig.",
-   "diff": "Alle warten, steigen ein, prüfen die Sicht und schreiben eine Regel. Basis: Vorbild nachmachen, Bildkarte und Satzanfang. Erweitert: anderen helfen, zwei Regeln, Zeichnung der verdeckten Sicht. Die Lehrkraft entscheidet im Stuhlbus: Wer sicher einsteigt, bekommt die Helferrolle.",
+   "methodik": "Erst eine Vermutung zum Standort, dann das Prüfen mit der Pappe. Spielen kommt vor dem Schreiben, weil das Gesehene den Grund liefert. Halbe Klassen als Fahrgäste und Beobachtende verkürzen das Warten und geben allen eine Aufgabe. Ein echter Bus wäre wünschenswert, ist aber nicht nötig.",
+   "diff": "Alle warten, steigen ein, prüfen die Sicht und schreiben eine Regel. Basis: Vorbild nachmachen, Bildkarte und Satzanfang. Erweitert: anderen helfen, zweite Regel, das versteckte Auto auf dem Blatt. Die Lehrkraft entscheidet im Stuhlbus: Wer sicher einsteigt, bekommt die Helferrolle.",
    "schwierig": "Kinder drängeln im Spiel wild: Zeitlupenzeichen und sofort Stopp. „Wenn ich schaue, darf ich auch hinter dem Bus laufen“: das verdeckte Auto noch einmal zeigen und betonen, dass man nur ohne Bus sieht. Ein Kind fährt nie Bus und hält sich zurück: an den Klassenausflug anknüpfen, ohne es zu fragen.",
    "momente": "Beim Ranzen: Geht das Kind nach der Pappe weiter zurück? Im Stuhlbus: Legt es den Ranzen ab und hält sich fest? Beim Auto: Sagt es, dass der Bus die Sicht versperrt? Im Regelsatz: Passt die Begründung zur Regel?"
   }
@@ -488,22 +497,29 @@
    "bs": [
     {
      "typ": "aufgabe",
-     "anw": "Male, wo du an der Haltestelle stehst.",
-     "loesung": "Zum Beispiel: hinter dem Bordstein, weit genug weg",
+     "anw": "Der Bus kommt. Wo wartest du? Mache ein Kreuz.",
+     "loesung": "Im Gehweg, mindestens 1 Meter hinter dem Bordstein, nicht an der schrägen Ecke",
      "z": 0,
      "lin": "",
      "niveau": 1
     },
     {
-     "typ": "zeichnen",
-     "h": 95
+     "typ": "bild",
+     "src": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 400' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Crect x='2' y='2' width='596' height='396' rx='6'/%3E%3Cpath d='M2 196 H90 L140 236 H470 L520 196 H598' stroke-width='6'/%3E%3Cpath d='M10 92 H590' stroke-dasharray='22 18' stroke-width='2'/%3E%3Cg transform='rotate%287 295 198%29'%3E%3Crect x='165' y='163' width='260' height='70' rx='12' fill='white'/%3E%3Cpath d='M395 169 V227 M190 163 V233'/%3E%3Cpath d='M350 233 h28 M235 233 h28' stroke-width='8'/%3E%3C/g%3E%3Ctext x='282' y='204' fill='black' stroke='none' font-family='sans-serif' font-size='17'%3EBus%3C/text%3E%3Ctext x='14' y='30' fill='black' stroke='none' font-family='sans-serif' font-size='17'%3EStra%C3%9Fe%3C/text%3E%3Ctext x='14' y='386' fill='black' stroke='none' font-family='sans-serif' font-size='17'%3EGehweg%3C/text%3E%3Cpath d='M520 290 v-60 M520 232 l30 0 0 24 -30 0'/%3E%3Ctext x='535' y='249' fill='black' stroke='none' font-family='sans-serif' font-size='17' text-anchor='middle'%3EH%3C/text%3E%3Ctext x='14' y='224' fill='black' stroke='none' font-family='sans-serif' font-size='17'%3EBordstein%3C/text%3E%3C/svg%3E",
+     "ratio": 0.6667,
+     "breite": 100,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 0,
+     "loesung": ""
     },
     {
      "typ": "aufgabe",
-     "anw": "Schreibe: Ich …, weil …",
-     "loesung": "Zum Beispiel: Ich warte weit hinten, weil der Bus ausschwenkt.",
-     "z": 2,
-     "lin": "2",
+     "anw": "Male ein Auto, das du vom Gehweg aus nicht siehst.",
+     "loesung": "Auf der Straße hinter dem Bus, im Bild oberhalb vom Bus",
+     "z": 0,
+     "lin": "",
      "niveau": 2
     }
    ]

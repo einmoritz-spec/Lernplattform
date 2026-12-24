@@ -91,7 +91,7 @@
     "ab": "III",
     "diff": {
      "an": true,
-     "basis": "mit zwei Gründen für das Erhalten am Bild",
+     "basis": "mit einem Grund vom Bild oder von einer Karte und einem Satz mit „Aber …“",
      "erw": "mit einer Abwägung von Kosten und Gewinn"
     }
    }
@@ -140,8 +140,8 @@
     "tz": [
      1
     ],
-    "lehrer": "Bildet 6 Gruppen zu viert. Gibt jedem Kind das Blatt „Gutachten“ und jeder Gruppe die Infokarte (k3): „Ihr seid Gutachter. Erst schauen, dann urteilen.“\nZeigt auf die Jahreszahl im Balken und fragt: „Wie alt wäre die Scheune? Rechnet.“\nFragt beim Herumgehen: „Woher wisst ihr das? Steht das im Bild, oder vermutet ihr es?“\nSammelt nach 14 Minuten: je Gruppe ein altes, ein besonderes und ein kaputtes Teil an der Tafel.",
-    "kinder": "Suchen in der Zeichnung: Fachwerk, Steinsockel, Balken mit „1804“, Loch im Dach, gesprungenes Fenster.\nRechnen: 2027 minus 1804 sind 223 Jahre.\nOrdnen zu: „Ein Bauwerk, also ein Baudenkmal, wenn es als erhaltenswert gilt.“",
+    "lehrer": "Bildet 6 Gruppen zu viert. Gibt jedem Kind das Blatt „Gutachten“ und jeder Gruppe die Infokarte (k3): „Ihr seid Gutachter. Erst schauen, dann urteilen.“\nZeigt auf die Jahreszahl im Balken und fragt: „Wie alt ist die Scheune heute? Rechnet.“ Schreibt das heutige Jahr an die Tafel.\nFragt beim Herumgehen: „Woher wisst ihr das? Steht das im Bild, oder vermutet ihr es?“\nSammelt nach 14 Minuten: je Gruppe ein altes, ein besonderes und ein kaputtes Teil an der Tafel.",
+    "kinder": "Suchen in der Zeichnung: Fachwerk, Steinsockel, Balken mit „1804“, Loch im Dach, gesprungenes Fenster.\nRechnen das heutige Jahr minus 1804, im Jahr 2027 also 223 Jahre.\nOrdnen zu: „Ein Bauwerk, also ein Baudenkmal, wenn es als erhaltenswert gilt.“",
     "medien": [
      {
       "typ": "blatt",
@@ -182,7 +182,6 @@
     ],
     "ort": "Tischgruppen",
     "methoden": [
-     "Gruppenpuzzle",
      "Rollenspiel"
     ],
     "tz": [
@@ -305,7 +304,7 @@
      2,
      4
     ],
-    "lehrer": "Lässt drei Gruppen ihren Plan in je 2 Minuten zeigen. Die anderen prüfen: „Sind zwei alte Teile zu sehen?“\nLiest den Satz: „Die Scheune soll erhalten werden.“ Jedes Kind schreibt Ja oder Nein mit Grund und einem Gegenargument auf einen Zettel.\nZählt aus und fragt: „Welches Gegenargument ist das stärkste?“",
+    "lehrer": "Hängt alle sechs Pläne auf und lässt drei Gruppen ihren Plan in je 2 Minuten zeigen. Die anderen prüfen: „Sind zwei alte Teile zu sehen?“\nLiest den Satz: „Die Scheune soll erhalten werden.“ Jedes Kind schreibt Ja oder Nein mit Grund und einem Gegenargument auf einen Zettel.\nZählt aus und fragt: „Welches Gegenargument ist das stärkste?“",
     "kinder": "Stellen Pläne vor und fragen nach: „Wo bleibt der Balken?“\nSchreiben: „Ja, weil sie nur einmal da ist. Aber: Das Dach ist teuer.“\nNennen starke Gegenargumente.",
     "medien": [
      {
@@ -313,7 +312,17 @@
       "name": "3 Nutzungspläne, Zettel"
      }
     ],
-    "kommentar": "Das Nennen eines Gegenarguments zeigt, dass ein Urteil Folgen abwägt. Die Abstimmung bleibt ein Stimmungsbild, nicht die richtige Lösung."
+    "kommentar": "Das Nennen eines Gegenarguments zeigt, dass ein Urteil Folgen abwägt. Die Abstimmung bleibt ein Stimmungsbild, nicht die richtige Lösung.",
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Schreiben Ja oder Nein, einen Grund vom Bild oder von einer Karte und einen Satz mit „Aber …“."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Wägen ab, was das Erhalten kostet und was man dafür gewinnt, und schreiben dann ihr Urteil."
+     }
+    ]
    },
    {
     "phase": "Reflexion: Was können wir selbst tun?",
@@ -340,9 +349,9 @@
     "kommentar": "Der Rückbezug schließt den Bogen. Die Handlungen zeigen, dass Schützen auch Sache von Kindern sein kann, ohne sie zu verpflichten."
    }
   ],
-  "material": "Je Kind Blatt b1, je Gruppe (6) ein Nutzungsplan b2 auf A3, Bleistifte, Buntstifte\n6 Sätze Anliegenkarten (k2), 6 Infokarten (k3), Scheunenbild groß (k1)\n1 Fotokopie, 1 eigene Zeichnung, 4 Eckschilder, 24 Zettel",
-  "notizen": "Plan B\n– Zeit knapp: nur zwei Pläne vorstellen, die anderen als Ausstellung.\n– Echtes Gebäude im Ort: Foto statt Zeichnung, Gutachten am Ort mit Aufsicht und nur vom öffentlichen Weg aus.\nErwartetes Ergebnis\n– Alt: Fachwerk, Steinsockel, Balken 1804 (223 Jahre im Jahr 2027). Kaputt: Loch im Dach, gesprungenes Fenster. Besonders: Jahreszahl, Tor.\n– Gute Pläne: neue Nutzung, zwei alte Teile, ein offenes Problem.\nSicherheit\n– Bei einem Ortstermin verfallene Gebäude nicht betreten.",
-  "sachanalyse": "Denkmal und Schutz\n– Ein Denkmal ist im weiteren Sinn jedes Zeugnis der Kultur, das wegen seiner Bedeutung für erhaltenswert gehalten wird [[draeg23 177–178]]\n– Dazu gehören Baudenkmale, technische Denkmäler, Bodendenkmale und Gartendenkmäler [[draeg23 178–179]]\n– Der Denkmalschutz will Denkmale als Zeugnisse auch für künftige Generationen erhalten [[denkakt 5]]\n– Denkmale sind materielle Zeugnisse der Geschichte [[denkakt 6]]\n– Der Verlust eines Denkmals ist unwiderruflich [[denkakt 8]]\n– Denkmalschutz ist eine gesellschaftliche Aufgabe, jeder kann einen eigenen Beitrag leisten [[denkakt 20]]\n– Kinder begründen, warum historische Gebäude erhalten werden, und können sich an ihrer Pflege beteiligen [[lpslsa26 29]]\nWandel und Vorstellungen\n– Zur Nachnutzung gehören alte Gebäude, die neu genutzt werden, etwa frühere Kasernen [[krautter16 119]]\n– Kinder setzen alte Gebäude oder Geräte leicht mit der früheren Wirklichkeit gleich, als zeigten sie direkt, wie es war [[kuebler18 243]]",
+  "material": "Je Kind Blatt b1, je Gruppe (6) ein Nutzungsplan b2 auf A3, Bleistifte, Buntstifte\n6 Sätze Anliegenkarten (k2), 6 Infokarten (k3), Scheunenbild groß (k1)\n1 Fotokopie, 1 eigene Zeichnung, 4 Eckschilder, 24 Zettel, 12 leere Blätter (Reserve)",
+  "notizen": "Plan B\n– Zeit knapp: nur zwei Pläne vorstellen, die anderen als Ausstellung.\n– Echtes Gebäude im Ort: Foto statt Zeichnung, Gutachten am Ort mit Aufsicht und nur vom öffentlichen Weg aus.\nErwartetes Ergebnis\n– Alt: Fachwerk, Steinsockel, Balken 1804 (Alter: heutiges Jahr minus 1804). Kaputt: Loch im Dach, gesprungenes Fenster. Besonders: Jahreszahl, Tor.\n– Gute Pläne: neue Nutzung, zwei alte Teile, ein offenes Problem.\nSicherheit\n– Bei einem Ortstermin verfallene Gebäude nicht betreten.",
+  "sachanalyse": "Denkmal und Schutz\n– Ein Denkmal ist im weiteren Sinn jedes Zeugnis der Kultur, das wegen seiner Bedeutung für erhaltenswert gehalten wird [[draeg23 177–178]]\n– Dazu gehören Baudenkmale, technische Denkmäler, Bodendenkmale und Gartendenkmäler [[draeg23 178–179]]\n– Der Denkmalschutz will Denkmale als Zeugnisse auch für künftige Generationen erhalten [[denkakt 5]]\n– Denkmale sind materielle Zeugnisse der Geschichte [[denkakt 6]]\n– Der Verlust eines Denkmals ist unwiderruflich [[denkakt 8]]\n– Denkmalschutz ist eine gesellschaftliche Aufgabe, jeder kann einen eigenen Beitrag leisten [[denkakt 20]]\n– Der Lehrplan Sachsen-Anhalt erwartet, dass Kinder den Erhalt historischer Gebäude begründen und sich an der Pflege lokaler Denkmäler beteiligen [[lpslsa26 29]]\nWandel und Vorstellungen\n– Zu einer nachhaltigen Stadtentwicklung gehört die Nachnutzung vorhandener Gebäude, etwa früherer Kasernen [[krautter16 119]]\n– Kinder setzen alte Gebäude oder Geräte leicht mit der früheren Wirklichkeit gleich, als zeigten sie direkt, wie es war [[kuebler18 243]]",
   "lernvoraussetzungen": "Die Kinder kennen alte und neue Häuser aus ihrer Umgebung und können ihre Meinung mit einem Satz begründen.",
   "lv": {
    "vw": [
@@ -423,6 +432,10 @@
    {
     "t": "Scheunenbild, Anliegenkarten, Infokarten und Blätter drucken",
     "tage": 2
+   },
+   {
+    "t": "Scheunenbild für die Mitte auf A3 vergrößert kopieren",
+    "tage": 1
    },
    {
     "t": "Eigene Zeichnung und Kopie für den Einstieg bereitlegen",
@@ -514,7 +527,7 @@
     4
    ],
    "lehrer": "Gibt jedem Paar ein Blatt: „Zeichne oder schreibe zwei Zukünfte der Scheune in 20 Jahren: die beste und die schlechteste.“\nFragt: „Was müsste heute getan werden, damit die beste eintritt?“",
-   "kinder": "Zeichnen und nennen einen ersten Schritt, zum Beispiel das Dach abdecken.",
+   "kinder": "Zeichnen und nennen einen ersten Schritt, zum Beispiel jemanden holen, der das Loch im Dach schließt.",
    "medien": [],
    "kommentar": "Lohnt sich, wenn Pläne früh fertig sind. Die Kinder verbinden das Urteil von heute mit Folgen in der Zukunft."
   },
@@ -528,7 +541,7 @@
    "reduktion": "Ausgewählt ist ein erfundenes Bauwerk mit vier Anliegen. Gesetze, Förderung und Eigentumsrecht bleiben weg, außer dass eine Behörde prüft, ob ein Haus als Denkmal geschützt wird. „Denkmal“ wird im weiten Sinn gebraucht. Kosten werden nicht berechnet, nur als Grund genannt. Gibt es ein echtes Gebäude im Ort, ersetzt es die Zeichnung.",
    "lernaufgabe": "„Weg damit oder retten? Untersucht die Scheune, hört die Anliegen und plant eine Nutzung, die Altes sichtbar lässt.“ Die Aufgabe hat keine Musterlösung. Ein guter Vorschlag zeigt, dass Gründe und Gegengründe berücksichtigt sind.",
    "methodik": "Erst die Sache untersuchen, dann die Interessen hören, erst danach gestalten und urteilen. Andernfalls würden Kinder nach Gefallen urteilen. Die Rollen verteilen die Anliegen gerecht, auch an stille Kinder. Die Zeichnung ersetzt den Besuch, weil sie allen dasselbe Material gibt. Die Vier Ecken zeigen den Stand, bevor die Werkstatt ihn verändert.",
-   "diff": "Alle untersuchen, sprechen eine Rolle, planen und urteilen. Basis: je ein Beispiel im Gutachten, Satzanfang in der Rolle, zwei Teile beschriften. Erweitert: Denkmalart, Antwort auf Einwände, Kompromiss mit Kosten und Nutzen. Die Lehrkraft entscheidet nach dem Gutachten: Wer drei Spalten allein gefüllt hat, bekommt die Zusatzfragen.",
+   "diff": "Alle untersuchen, sprechen eine Rolle, planen und urteilen. Basis: je ein Beispiel zu „alt“ und „kaputt“ im Gutachten, Satzanfang in der Rolle, zwei Teile beschriften. Erweitert: Denkmalart, Antwort auf Einwände, Kompromiss mit Kosten und Nutzen. Die Lehrkraft entscheidet nach dem Gutachten: Wer drei Spalten allein gefüllt hat, bekommt die Zusatzfragen.",
    "schwierig": "„Alt ist gleich wertvoll“: nachfragen, was genau erhalten werden soll. „Kaputt, also weg“: am Balken mit der Jahreszahl zeigen, was verloren ginge. Eine Rolle wird als Meinung des Kindes verstanden: betonen, dass alle Personen erfunden sind und man die Rolle auch ablegen darf.",
    "momente": "Beim Gutachten: Trennt das Kind Gesehenes von Vermutetem? In der Rolle: Begründet es aus der Karte oder aus eigenem Gefallen? Beim Plan: Bleiben alte Teile wirklich erkennbar? Beim Urteil: Nennt es ein Gegenargument, das die eigene Meinung nicht einfach abwehrt?"
   }
@@ -570,14 +583,14 @@
        "kaputt"
       ],
       [
-       "",
-       "",
-       ""
+       "[Fachwerk]",
+       "[Jahreszahl 1804]",
+       "[Loch im Dach]"
       ],
       [
-       "",
-       "",
-       ""
+       "[Steinsockel]",
+       "[großes Tor]",
+       "[Fenster gesprungen]"
       ]
      ],
      "zl": 3,
@@ -587,8 +600,8 @@
     },
     {
      "typ": "aufgabe",
-     "anw": "Die Jahreszahl steht im Balken. Wie alt ist die Scheune im Jahr 2027? Rechne.",
-     "loesung": "2027 − 1804 = 223 Jahre",
+     "anw": "Im Balken steht eine Jahreszahl. Wie alt ist die Scheune heute? Rechne.",
+     "loesung": "Heutiges Jahr minus 1804, zum Beispiel: 2027 − 1804 = 223 Jahre",
      "z": 1,
      "lin": "4",
      "niveau": 1
@@ -615,8 +628,8 @@
    "bs": [
     {
      "typ": "aufgabe",
-     "anw": "Unsere neue Nutzung:",
-     "loesung": "Zum Beispiel: unten Backstube, oben Treffpunkt",
+     "anw": "Unsere neue Nutzung (mindestens zwei Personen hilft sie):",
+     "loesung": "Zum Beispiel: unten Backstube für Frau Ali, oben Treffpunkt für Emre",
      "z": 1,
      "lin": "4",
      "niveau": 0

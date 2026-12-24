@@ -198,7 +198,7 @@
      },
      {
       "typ": "frei",
-      "name": "je Paar 40 Plättchen und 1 Deckblatt"
+      "name": "je Paar 50 Plättchen und 1 Deckblatt"
      },
      {
       "typ": "werkz",
@@ -389,8 +389,8 @@
    ],
    "kommentar": "Lohnt sich für Kinder, die die Umkehrung sicher nutzen. Sie lernen eine erste Ableitung aus einer bekannten Aufgabe."
   },
-  "material": "12 Schalen mit je 40 Plättchen, für die Reserve 10 weitere je Paar\n12 Deckblätter\n1 Tuch, 1 Tablett mit 16 Plättchen\n24 Haftzettel\n24 Blätter",
-  "notizen": "Plan B\n– Zu wenig Plättchen: Knöpfe oder Bohnen nehmen, je Paar 40.\n– Zeit knapp: Sortieren nur mit 20 : 10, 45 : 5, 36 : 6.\nErwartete Ergebnisse\n– Blatt: 3 · 5 = 15, 5 · 3 = 15, 15 : 3 = 5, 15 : 5 = 3; 2 · 8 = 16, 8 · 2 = 16, 16 : 2 = 8, 16 : 8 = 2.\n– 30 : 5 = 6 (6 · 5), 18 : 2 = 9 (9 · 2).\n– Geteilt-Karten: 2, 9, 8, 8, 6, 3.\nSicherheit\n– Plättchen nicht in den Mund nehmen.\nOrganisation\n– Wer noch keine Malaufgaben kennt, legt immer das Feld und zählt in Reihen.",
+  "material": "12 Schalen mit je 50 Plättchen (reicht auch für die Reserve)\n12 Deckblätter\n1 Tuch, 1 Tablett mit 16 Plättchen\n24 Haftzettel\n24 Blätter",
+  "notizen": "Plan B\n– Zu wenig Plättchen: Knöpfe oder Bohnen nehmen, je Paar 50.\n– Zeit knapp: Sortieren nur mit 20 : 10, 45 : 5, 36 : 6.\nErwartete Ergebnisse\n– Blatt: 3 · 5 = 15, 5 · 3 = 15, 15 : 3 = 5, 15 : 5 = 3; 2 · 8 = 16, 8 · 2 = 16, 16 : 2 = 8, 16 : 8 = 2.\n– 30 : 5 = 6 (6 · 5), 18 : 2 = 9 (9 · 2).\n– Geteilt-Karten: 2, 9, 8, 8, 6, 3.\nSicherheit\n– Plättchen nicht in den Mund nehmen.\nOrganisation\n– Wer noch keine Malaufgaben kennt, legt immer das Feld und zählt in Reihen.",
   "sachanalyse": "Mal und geteilt gehören zusammen\n– Eine Aufgabe und ihre Umkehraufgabe bestehen aus denselben drei Zahlen, einem Zahlentripel [[mahdiv11]]\n– Bei einer Geteiltaufgabe überlegt man, wie oft die zweite Zahl genommen werden muss, um die erste zu erhalten [[mahdiv11]]\n– An Punktefeldern lässt sich der Zusammenhang zeigen [[mahdiv11]]\nWelche Aufgaben sofort gehen\n– Aufgaben mit dem Divisor 1, 2, 5 oder 10 gehören zu den Kernaufgaben [[pka1d1 2]]\n– Aufgaben mit Ergebnis 5 merken sich Kinder häufig leicht, weil sie die 5er-Malaufgaben umkehren [[pkadkh 1]]\n– Aus einer bekannten Aufgabe lässt sich die Nachbaraufgabe ableiten, das Ergebnis ändert sich um 1 [[pka1d1 3]]\nWorauf man achtet\n– Kinder sollen passende Mal- und Geteiltaufgaben benennen und mit Umkehraufgaben lösen können [[pkarsv 47]]",
   "lernvoraussetzungen": "Die Kinder kennen Punktefelder und Malaufgaben mit 2, 5 und 10 und haben das Aufteilen und Verteilen mit Material erlebt.",
   "lv": {
@@ -469,7 +469,7 @@
     "tage": 1
    },
    {
-    "t": "12 Schalen mit je 40 Plättchen abzählen",
+    "t": "12 Schalen mit je 50 Plättchen abzählen",
     "tage": 1
    }
   ],
@@ -615,10 +615,10 @@
    "zukunft": "Auf der Umkehrung bauen das Einsdurcheins, das Teilen mit Rest und später das halbschriftliche und schriftliche Teilen auf. Auch Probe und Brüche brauchen den Blick auf gleich große Gruppen.",
    "struktur": "Drei Zahlen bilden ein Feld: Anzahl der Reihen, Punkte je Reihe und alle Punkte. Sind zwei bekannt, folgt die dritte. Daraus entstehen zwei Mal- und zwei Geteiltaufgaben; beim Quadrat fallen sie paarweise zusammen.",
    "zugang": "Das kurz gezeigte Feld weckt die Frage, was man gesehen hat. Beim Zudecken der Reihen wird die gesuchte Zahl sichtbar und fragwürdig: Wie viele Reihen sind es wohl?",
-   "reduktion": "Keine Aufgaben mit Rest; im Spiel und beim Sortieren bleiben die Zahlen bis 40, nur die Reserve geht bis 50. Neue Ableitungen beschränken sich auf die Reserve. Die Sprache bleibt bei „Reihen“ und „in jeder Reihe“, auch wenn man ein Feld in beide Richtungen lesen kann.",
+   "reduktion": "Keine Aufgaben mit Rest; im Spiel und beim Sortieren bleiben die Zahlen bis 45, nur die Reserve geht bis 50. Neue Ableitungen beschränken sich auf die Reserve. Die Sprache bleibt bei „Reihen“ und „in jeder Reihe“, auch wenn man ein Feld in beide Richtungen lesen kann.",
    "methodik": "Zuerst das Bild, dann die Symbole: Beim Abdeckspiel müssen die Kinder die Aufgaben aus dem Gedächtnis holen und mit dem Feld beweisen. Ein Päckchen auf dem Blatt am Anfang hätte nur das Abrufen geprüft, nicht den Zusammenhang.",
    "diff": "Alle bilden Familien am Feld. Basis legt Felder mit 2, 5 und 10 und darf noch einmal schauen. Erweitert arbeitet mit 6 bis 9, nennt Aufgaben ohne zweites Hinsehen und nutzt Nachbaraufgaben. Entschieden wird nach dem Abdeckspiel, ob ein Kind die Geteiltaufgabe ohne Feld nennt.",
-   "schwierig": "Manche Kinder nennen nur die Malaufgaben: Dann wird gefragt, wie viele in jeder Reihe liegen, wenn man 24 in 4 Reihen legt. Manche verwechseln alle Punkte mit der Zahl der Reihen: Sie zeigen zuerst auf alle Punkte, dann auf eine Reihe. Bei 16, 4, 4 hilft das Drehen des Tabletts."
+   "schwierig": "Manche Kinder nennen nur die Malaufgaben: Dann wird gefragt, wie viele in jeder Reihe liegen, wenn man 24 in 4 Reihen legt. Manche verwechseln alle Punkte mit der Zahl der Reihen: Dann zeigen sie zuerst auf alle Punkte, dann auf eine Reihe. Bei 16, 4, 4 hilft das Drehen des Tabletts."
   },
   "ziele": [
    "Der Schüler kann am gelegten Punktefeld vollständig die Aufgaben einer Familie nennen.",
@@ -664,20 +664,20 @@
     {
      "typ": "aufgabe",
      "anw": "Welche Malaufgabe hilft bei 30 : 5 und bei 18 : 2? Schreibe beide dazu.",
-     "loesung": "30 : 5 = 6, denn 6 · 5 = 30. 18 : 2 = 9, denn 9 · 2 = 18.",
+     "loesung": "6 · 5 = 30 und 9 · 2 = 18",
      "niveau": 2,
-     "z": 2,
+     "z": 1,
      "lin": ""
     },
     {
      "typ": "zeichnen",
-     "titel": "Meine Familienkarte: Punktebild und Aufgaben",
+     "titel": "Male ein Punktebild und schreibe seine Aufgaben auf.",
      "n": 1,
-     "h": 45,
+     "h": 42,
      "fb": 0,
      "rahmen": "voll",
      "grund": "punkte",
-     "z": 1,
+     "z": 2,
      "lin": "2"
     },
     {

@@ -1,6 +1,6 @@
 {
  "thema": "mathe/zahlenraum-1000",
- "titel": "Der 14. Strich ist nicht die 14: Wir bauen Messlatten bis 1000",
+ "titel": "Ist der 14. Strich die 14? Wir bauen Messlatten bis 1000",
  "kurz": "Die Kinder bauen Zahlenstrahlen mit verschiedener Schrittweite und vergrößerte Ausschnitte, verorten Zahlen und lesen Skalen ab.",
  "klasse": "3",
  "dauer": 90,
@@ -106,7 +106,7 @@
     "diff": {
      "an": true,
      "basis": "indem er auf Bahn A die beiden Striche zeigt",
-     "erw": "ohne Bahn und auch über den Tausender hinweg für 999"
+     "erw": "ohne Bahn, auch für 999 direkt vor dem Tausender"
     }
    },
    {
@@ -184,7 +184,7 @@
      },
      {
       "typ": "frei",
-      "name": "je Gruppe 2 m, 1 m und 1 m Papierstreifen, Maßbänder, Stifte"
+      "name": "je Gruppe 3 Papierstreifen (2,10 m, 1,10 m, 1,10 m), Maßbänder, Stifte"
      }
     ],
     "kommentar": "Wer die Striche selbst setzt, erfährt, dass die Zahl eines Strichs aus der Schrittweite folgt. Die Ausschnittbahnen vergrößern ein Stück der ersten Bahn.",
@@ -200,11 +200,11 @@
     "teile": [
      {
       "n": "Basis",
-      "t": "Bahn A mit vorgezeichneten Hunderterstrichen alle 20 cm. Das Kind setzt dazwischen die Zehnerstriche alle 2 cm."
+      "t": "Bahn A mit der vorgezeichneten Seite oben, Hunderterstriche alle 20 cm. Das Kind setzt dazwischen die Zehnerstriche alle 2 cm."
      },
      {
       "n": "Erweitert",
-      "t": "Bahn B mit 100 Einerstrichen oder Bahn C. Vor dem Zeichnen berechnet es den Abstand der Striche und erklärt ihn der Gruppe."
+      "t": "Bahn B mit 100 Einerstrichen oder Bahn C. Wer Bahn C fertig hat, zeichnet auf B von der 400 aus rückwärts mit. Vor dem Zeichnen berechnet es den Abstand der Striche und erklärt ihn der Gruppe."
      }
     ]
    },
@@ -296,7 +296,7 @@
      1,
      5
     ],
-    "lehrer": "Verteilt die Rätselblätter.\n„Füllt Anfang und Schritt aus, zeichnet einen Pfeil und gebt das Blatt der Nachbargruppe.“\nErinnert: „Ihr müsst zuerst selbst wissen, welche Zahl gemeint ist. Prüft sie an den Bahnen.“",
+    "lehrer": "Verteilt die Rätselblätter.\n„Jedes Paar macht zwei Rätsel. Die Zahlen bleiben bis 1000. Füllt Anfang und Schritt aus, zeichnet einen Pfeil und gebt das Blatt der Nachbargruppe.“\nErinnert: „Ihr müsst zuerst selbst wissen, welche Zahl gemeint ist. Prüft sie an den Bahnen.“",
     "kinder": "Erfinden zwei Rätsel, rechnen die Lösung nach.\nTauschen die Blätter, lösen, geben zurück und kontrollieren.",
     "medien": [
      {
@@ -420,13 +420,13 @@
    "tz": [
     3
    ],
-   "lehrer": "„Stellt euch Bahn D vor, die von 396 bis 397 geht. Was stünde auf den Strichen?“\nLässt die Kinder 10 Striche zeichnen und fragen: „Gibt es Zahlen zwischen 396 und 397?“",
+   "lehrer": "„Stellt euch Bahn D vor, die von 396 bis 397 geht. Was stünde auf den Strichen?“\nLässt die Kinder auf einem Streifenrest 10 gleiche Teile einzeichnen und fragt: „Gibt es Zahlen zwischen 396 und 397?“",
    "kinder": "Zeichnen und überlegen. Vermuten, dass dazwischen Zahlen mit Komma liegen, oder sagen „Da gibt es keine ganze Zahl mehr“.",
    "medien": [],
    "kommentar": "Der Ausschnitt lässt sich immer weiter verkleinern. Lohnt sich für schnelle Gruppen und macht neugierig auf Zahlen zwischen den Zahlen, ohne sie einzuführen."
   },
-  "material": "Je Gruppe (6): Papierstreifen 2 m, 1 m, 1 m (Kassenrolle oder Tapete), 2 Maßbänder oder Meterstäbe, Stifte in 3 Farben\nFür Basisgruppen: Bahn A mit Hunderterstrichen alle 20 cm vorgezeichnet\nKarten k1 (Tafel), Bauplan k2 (6-mal), Zahlenkarten k3 (6 Sätze), Tafelbild k4\nBlätter b1 und b2: 6 Stück gesamt (je Gruppe ein Blatt), b3 und b4: je Kind ein Blatt",
-  "notizen": "Plan B\n– Zeit knapp: Bahn C nur an einer Gruppe, die anderen nutzen sie mit.\n– Striche gelingen nicht: mit Papierstreifen 2 cm breit abschlagen statt messen.\n– Strichrätsel zu schwer: Anfang 0 und Schritt 100 vorgeben.\nErwartete Ergebnisse\n– Einstieg: 14 (Schritt 1), 140 (Schritt 10), 700 (Schritt 50); mit 1000 am Ende: 700.\n– 353: genau auf B. 396: genau auf B und C. 405, 999: nur ungefähr auf A. Nachbarzehner 396: 390, 400; 999: 990, 1000.\n– Blatt: 40, 70; 400, 700; 330, 375; Profis 700.\nOrganisation\n– Bahnen am Boden oder auf zusammengeschobenen Tischen. Klebeband gegen Verrutschen.",
+  "material": "Je Gruppe (6): Papierstreifen 2,10 m, 1,10 m, 1,10 m (Kassenrolle oder Tapete), 4 Maßbänder oder Meterstäbe, Stifte in 3 Farben\nA-Bahnen: eine Seite mit Hunderterstrichen alle 20 cm vorgezeichnet, die andere leer (für sichere Paare)\nKarten k1 (Tafel), Bauplan k2 (6-mal), Zahlenkarten k3 (6 Sätze), Tafelbild k4\nBlätter b1 und b2: je Gruppe eines von jedem, zusammen 6-mal b1 und 6-mal b2, b3 und b4: je Kind ein Blatt",
+  "notizen": "Plan B\n– Zeit knapp: Bahn C nur an einer Gruppe, die anderen nutzen sie mit.\n– Striche gelingen nicht: mit Papierstreifen 2 cm breit abschlagen statt messen.\n– Strichrätsel zu schwer: Anfang 0 und Schritt 100 vorgeben.\nErwartete Ergebnisse\n– Einstieg: 14 (Schritt 1), 140 (Schritt 10), 700 (Schritt 50); mit 1000 am Ende: 700.\n– 353: genau auf B, ungefähr auf A. 396: genau auf B und C, ungefähr auf A. 405, 999: nur ungefähr auf A. Nachbarzehner 396: 390, 400; 999: 990, 1000.\n– Blatt: 40, 70; 400, 700; 330, 375; Profis 40, 70, 400, 700, 350, 800.\nOrganisation\n– Bahnen am Boden oder auf zusammengeschobenen Tischen. Klebeband gegen Verrutschen.",
   "sachanalyse": "Der Zahlenstrahl\n– Er hat einen Anfangspunkt, und die Zahlen werden in normierten Abständen angeordnet [[pkprzr]]\n– Maßstäbliche Verkleinerungen erweitern ihn auf alle Zahlenräume, die wesentlichen Strukturen bleiben [[pkprzr]]\n– Er beantwortet Fragen nach Nachbarzehnern und -hundertern anschaulich, die auch für das Runden wichtig sind [[padbenz21 87]]\n– Vor- und Zurückspringen, etwa in 10er- oder 50er-Sprüngen, fördert das Zahlverständnis [[padbenz21 87]]\nEinordnen\n– Zahlen werden am Rechenstrich ohne Skala und am Zahlenstrahl eingeordnet, dabei ist auch zu entscheiden, ob sie genau eingetragen werden können [[pkbor1000 2]]\n– Nachbarzahlen zu nennen prüft Reihenfolge und Stellenwertverständnis [[pkbor1000 2]]\n– Was kein Strich zeigt, lässt sich nur ungefähr verorten [[pkbor1000 6]]\nStolpersteine\n– Manche tragen am 14. Strich die 14 ein, obwohl er 140 bedeutet [[pkbor1000 5]]\n– Die Skalierung und der Anfangs- und Endwert sind manchen Kindern unklar [[pkbor1000 5]]\n– Nachbarzahlen über einen Stellenwertübergang werden manchmal falsch notiert [[pkbor1000 7]]",
   "lernvoraussetzungen": "Die Kinder kennen die Zahlen bis 1000, Hunderter und Zehner, und haben am Zahlenstrahl bis 100 abgelesen. Sie können mit dem Lineal in Zentimetern messen.",
   "lv": {
@@ -474,7 +474,7 @@
      "t": "Ein Strich bedeutet immer 1 oder 10, je nach gewohntem Strahl."
     },
     {
-     "t": "Nachbarzehner von 999 gibt es nicht über 1000 hinaus."
+     "t": "Zu 999 gibt es keinen größeren Nachbarzehner, weil 1000 kein Zehner und vierstellig ist."
     }
    ],
    "kons": [
@@ -504,11 +504,11 @@
   },
   "vorher": [
    {
-    "t": "Kassenrollen oder Tapete auf 2 m und 1 m zuschneiden, je Gruppe drei Streifen",
+    "t": "Kassenrollen oder Tapete zuschneiden, je Gruppe ein Streifen von 2,10 m und zwei von 1,10 m, damit die Endstriche Platz haben",
     "tage": 2
    },
    {
-    "t": "Auf den Basisbahnen die Hunderterstriche alle 20 cm vorzeichnen",
+    "t": "Auf allen sechs A-Bahnen auf einer Seite die Hunderterstriche alle 20 cm vorzeichnen, die Rückseite bleibt leer",
     "tage": 1
    },
    {
@@ -624,13 +624,13 @@
   ],
   "dida": {
    "exemplar": "Die Messlatten stehen für jede Skala: Lineal, Thermometer, Messbecher, Diagrammachse. Wer an ihnen gelernt hat, zuerst nach Anfang und Schrittweite zu fragen, liest auch eine unbekannte Skala richtig.",
-   "gegenwart": "Kinder der dritten Klasse lesen Messbecher, Waagen und Lineale und bemerken, dass Striche dort verschieden viel bedeuten. Meist zählen sie die Striche ab, als wäre jeder ein Einer.",
+   "gegenwart": "Kinder der dritten Klasse lesen Messbecher, Waagen und Lineale und bemerken, dass Striche dort verschieden viel bedeuten. Manche zählen die Striche ab, als wäre jeder ein Einer.",
    "zukunft": "Auf dieser Einsicht bauen Diagramme mit anderen Einteilungen, das Runden und im vierten Schuljahr der Zahlenstrahl bis 1 000 000 auf. Auch Dezimalzahlen setzen eine Verfeinerung der Skala voraus.",
    "struktur": "Drei Angaben gehören zusammen: Anfang, Ende und Anzahl der Schritte bestimmen die Schrittweite, und erst sie ordnet jedem Strich eine Zahl zu. Die Lupenbahnen zeigen, dass ein Abschnitt selbst wieder geteilt werden kann.",
    "zugang": "Drei widersprechende Antworten zum selben Strich machen neugierig. Danach bauen die Kinder die Skala mit den Händen und sehen auf 2 m, 1 m und 1 m dasselbe Zahlenstück in drei Größen.",
    "reduktion": "Ausgewählt sind Skalen mit glatten Schritten. Dezimalzahlen, negative Zahlen und freie Skalen mit krummen Schritten bleiben weg. Dass es zwischen 396 und 397 noch Zahlen gibt, wird höchstens in der Reserve angedeutet, denn es ist erst Thema der weiterführenden Schule.",
    "methodik": "Das Bauen steht vor dem Ablesen, weil ein selbst gesetzter Strich seine Bedeutung schon mitbringt. Vorgedruckte Strahlen auf einem Blatt würden nur das Ablesen üben. Die Gruppe mit drei Bahnen verteilt die Arbeit, sodass alle handeln und jede Bahn mit der anderen verglichen werden kann.",
-   "diff": "Alle bauen, verorten und lesen. Basis setzt Zehner zwischen vorgezeichnete Hunderter und löst Rätsel mit Schritt 10 und 100. Erweitert berechnet die Abstände der Ausschnittbahnen und arbeitet mit 25er- und 50er-Schritten. Die Lehrkraft entscheidet nach dem Einstieg, wer die vorgezeichnete Bahn bekommt.",
+   "diff": "Alle bauen, verorten und lesen. Basis setzt Zehner zwischen vorgezeichnete Hunderter und löst Rätsel mit Schritt 10 und 100. Erweitert berechnet die Abstände der Ausschnittbahnen und arbeitet mit 25er- und 50er-Schritten. Die Lehrkraft entscheidet nach dem Einstieg, welche Kinder an Bahn A die vorgezeichnete Seite bekommen und welche die leere.",
    "schwierig": "Strichabstände werden ungenau: Maßband neben die Bahn kleben und nur die Zehnerstriche prüfen. Ein Kind zählt bei B Striche statt Zahlen: auf den Anfang 300 zeigen und gemeinsam bis 310 zählen. Nachbarzehner von 999: auf der Bahn A bis 1000 weiterzeigen."
   },
   "ziele": [
@@ -654,7 +654,7 @@
    "bs": [
     {
      "typ": "aufgabe",
-     "anw": "Erfindet zwei Strichrätsel. Ein Schritt soll 10 oder 100 sein. Zeichnet bei jedem einen Pfeil an einen Strich.",
+     "anw": "Erfindet zwei Strichrätsel. Ein Schritt soll 10 oder 100 sein. Der Anfang ist eine volle Hunderterzahl. Alle Zahlen bleiben bis 1000. Zeichnet bei jedem einen Pfeil an einen Strich.",
      "loesung": "",
      "niveau": 0,
      "z": 0,
@@ -662,7 +662,7 @@
     },
     {
      "typ": "bild",
-     "src": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1000 700' width='1000' height='700'><g font-family='Nunito,sans-serif'><g font-size='36'><text x='30' y='50'>Anfang: ______   Von Strich zu Strich: ______</text></g><path d='M50 160H950M50 147v26M95 147v26M140 147v26M185 147v26M230 147v26M275 147v26M320 147v26M365 147v26M410 147v26M455 147v26M500 147v26M545 147v26M590 147v26M635 147v26M680 147v26M725 147v26M770 147v26M815 147v26M860 147v26M905 147v26M950 147v26' stroke='black' stroke-width='4' fill='none' stroke-linecap='round'/><g font-size='34' text-anchor='middle'></g><g font-size='36'><text x='30' y='270'>Die andere Gruppe schreibt: Der Pfeil zeigt ______.</text></g><g font-size='36'><text x='30' y='450'>Anfang: ______   Von Strich zu Strich: ______</text></g><path d='M50 560H950M50 547v26M95 547v26M140 547v26M185 547v26M230 547v26M275 547v26M320 547v26M365 547v26M410 547v26M455 547v26M500 547v26M545 547v26M590 547v26M635 547v26M680 547v26M725 547v26M770 547v26M815 547v26M860 547v26M905 547v26M950 547v26' stroke='black' stroke-width='4' fill='none' stroke-linecap='round'/><g font-size='34' text-anchor='middle'></g><g font-size='36'><text x='30' y='660'>Die andere Gruppe schreibt: Der Pfeil zeigt ______.</text></g></g></svg>",
+     "src": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1000 700' width='1000' height='700'><g font-family='Nunito,sans-serif'><g font-size='36'><text x='30' y='50'>Anfang: ______   Von Strich zu Strich: ______</text></g><path d='M50 160H950M50 147v26M140 147v26M230 147v26M320 147v26M410 147v26M500 147v26M590 147v26M680 147v26M770 147v26M860 147v26M950 147v26' stroke='black' stroke-width='4' fill='none' stroke-linecap='round'/><g font-size='34' text-anchor='middle'></g><g font-size='36'><text x='30' y='270'>Die andere Gruppe schreibt: Der Pfeil zeigt ______.</text></g><g font-size='36'><text x='30' y='450'>Anfang: ______   Von Strich zu Strich: ______</text></g><path d='M50 560H950M50 547v26M140 547v26M230 547v26M320 547v26M410 547v26M500 547v26M590 547v26M680 547v26M770 547v26M860 547v26M950 547v26' stroke='black' stroke-width='4' fill='none' stroke-linecap='round'/><g font-size='34' text-anchor='middle'></g><g font-size='36'><text x='30' y='660'>Die andere Gruppe schreibt: Der Pfeil zeigt ______.</text></g></g></svg>",
      "ratio": 0.7,
      "breite": 100,
      "align": "mitte",
@@ -685,7 +685,7 @@
    "bs": [
     {
      "typ": "aufgabe",
-     "anw": "Erfindet zwei Strichrätsel. Ein Schritt soll 25 oder 50 sein. Zeichnet bei jedem einen Pfeil an einen Strich.",
+     "anw": "Erfindet zwei Strichrätsel. Ein Schritt soll 25 oder 50 sein. Der Anfang ist eine volle Hunderterzahl. Alle Zahlen bleiben bis 1000. Zeichnet bei jedem einen Pfeil an einen Strich.",
      "loesung": "",
      "niveau": 0,
      "z": 0,
@@ -693,7 +693,7 @@
     },
     {
      "typ": "bild",
-     "src": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1000 700' width='1000' height='700'><g font-family='Nunito,sans-serif'><g font-size='36'><text x='30' y='50'>Anfang: ______   Von Strich zu Strich: ______</text></g><path d='M50 160H950M50 147v26M95 147v26M140 147v26M185 147v26M230 147v26M275 147v26M320 147v26M365 147v26M410 147v26M455 147v26M500 147v26M545 147v26M590 147v26M635 147v26M680 147v26M725 147v26M770 147v26M815 147v26M860 147v26M905 147v26M950 147v26' stroke='black' stroke-width='4' fill='none' stroke-linecap='round'/><g font-size='34' text-anchor='middle'></g><g font-size='36'><text x='30' y='270'>Die andere Gruppe schreibt: Der Pfeil zeigt ______.</text></g><g font-size='36'><text x='30' y='450'>Anfang: ______   Von Strich zu Strich: ______</text></g><path d='M50 560H950M50 547v26M95 547v26M140 547v26M185 547v26M230 547v26M275 547v26M320 547v26M365 547v26M410 547v26M455 547v26M500 547v26M545 547v26M590 547v26M635 547v26M680 547v26M725 547v26M770 547v26M815 547v26M860 547v26M905 547v26M950 547v26' stroke='black' stroke-width='4' fill='none' stroke-linecap='round'/><g font-size='34' text-anchor='middle'></g><g font-size='36'><text x='30' y='660'>Die andere Gruppe schreibt: Der Pfeil zeigt ______.</text></g></g></svg>",
+     "src": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1000 700' width='1000' height='700'><g font-family='Nunito,sans-serif'><g font-size='36'><text x='30' y='50'>Anfang: ______   Von Strich zu Strich: ______</text></g><path d='M50 160H950M50 147v26M140 147v26M230 147v26M320 147v26M410 147v26M500 147v26M590 147v26M680 147v26M770 147v26M860 147v26M950 147v26' stroke='black' stroke-width='4' fill='none' stroke-linecap='round'/><g font-size='34' text-anchor='middle'></g><g font-size='36'><text x='30' y='270'>Die andere Gruppe schreibt: Der Pfeil zeigt ______.</text></g><g font-size='36'><text x='30' y='450'>Anfang: ______   Von Strich zu Strich: ______</text></g><path d='M50 560H950M50 547v26M140 547v26M230 547v26M320 547v26M410 547v26M500 547v26M590 547v26M680 547v26M770 547v26M860 547v26M950 547v26' stroke='black' stroke-width='4' fill='none' stroke-linecap='round'/><g font-size='34' text-anchor='middle'></g><g font-size='36'><text x='30' y='660'>Die andere Gruppe schreibt: Der Pfeil zeigt ______.</text></g></g></svg>",
      "ratio": 0.7,
      "breite": 100,
      "align": "mitte",
@@ -767,14 +767,14 @@
     {
      "typ": "aufgabe",
      "anw": "Welche Zahl steht an jedem Pfeil? Schreibe sie in das Kästchen.",
-     "loesung": "Strahl 1: 40 und 70. Strahl 2: 400 und 700. Strahl 3: 700.",
+     "loesung": "Strahl 1: 40 und 70. Strahl 2: 400 und 700. Strahl 3: 350 und 800.",
      "niveau": 0,
      "z": 0,
      "lin": ""
     },
     {
      "typ": "bild",
-     "src": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1000 570' width='1000' height='570'><g font-family='Nunito,sans-serif'><path d='M50 110H950M50 88v44M140 97v26M230 97v26M320 97v26M410 97v26M500 97v26M590 97v26M680 97v26M770 97v26M860 97v26M950 88v44' stroke='black' stroke-width='4' fill='none' stroke-linecap='round'/><g font-size='34' text-anchor='middle'><text x='50' y='172'>0</text><text x='950' y='172'>100</text></g><path d='M410 30v45M400 61l10 14 10-14' stroke='black' stroke-width='4' fill='none' stroke-linecap='round'/><text x='392' y='55' font-size='34' text-anchor='end'>A</text><rect x='426' y='18' width='120' height='50' rx='8' fill='none' stroke='black' stroke-width='3'/><path d='M680 30v45M670 61l10 14 10-14' stroke='black' stroke-width='4' fill='none' stroke-linecap='round'/><text x='662' y='55' font-size='34' text-anchor='end'>B</text><rect x='696' y='18' width='120' height='50' rx='8' fill='none' stroke='black' stroke-width='3'/><path d='M50 300H950M50 278v44M140 287v26M230 287v26M320 287v26M410 287v26M500 287v26M590 287v26M680 287v26M770 287v26M860 287v26M950 278v44' stroke='black' stroke-width='4' fill='none' stroke-linecap='round'/><g font-size='34' text-anchor='middle'><text x='50' y='362'>0</text><text x='950' y='362'>1000</text></g><path d='M410 220v45M400 251l10 14 10-14' stroke='black' stroke-width='4' fill='none' stroke-linecap='round'/><text x='392' y='245' font-size='34' text-anchor='end'>A</text><rect x='426' y='208' width='120' height='50' rx='8' fill='none' stroke='black' stroke-width='3'/><path d='M680 220v45M670 251l10 14 10-14' stroke='black' stroke-width='4' fill='none' stroke-linecap='round'/><text x='662' y='245' font-size='34' text-anchor='end'>B</text><rect x='696' y='208' width='120' height='50' rx='8' fill='none' stroke='black' stroke-width='3'/><path d='M50 490H950M50 468v44M95 477v26M140 477v26M185 477v26M230 477v26M275 477v26M320 477v26M365 477v26M410 477v26M455 477v26M500 477v26M545 477v26M590 477v26M635 477v26M680 477v26M725 477v26M770 477v26M815 477v26M860 477v26M905 477v26M950 468v44' stroke='black' stroke-width='4' fill='none' stroke-linecap='round'/><g font-size='34' text-anchor='middle'><text x='50' y='552'>0</text><text x='950' y='552'>1000</text></g><path d='M680 410v45M670 441l10 14 10-14' stroke='black' stroke-width='4' fill='none' stroke-linecap='round'/><text x='662' y='435' font-size='34' text-anchor='end'>A</text><rect x='696' y='398' width='120' height='50' rx='8' fill='none' stroke='black' stroke-width='3'/></g></svg>",
+     "src": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1000 570' width='1000' height='570'><g font-family='Nunito,sans-serif'><path d='M50 110H950M50 88v44M140 97v26M230 97v26M320 97v26M410 97v26M500 97v26M590 97v26M680 97v26M770 97v26M860 97v26M950 88v44' stroke='black' stroke-width='4' fill='none' stroke-linecap='round'/><g font-size='34' text-anchor='middle'><text x='50' y='172'>0</text><text x='950' y='172'>100</text></g><path d='M410 30v45M400 61l10 14 10-14' stroke='black' stroke-width='4' fill='none' stroke-linecap='round'/><text x='392' y='55' font-size='34' text-anchor='end'>A</text><rect x='426' y='18' width='120' height='50' rx='8' fill='none' stroke='black' stroke-width='3'/><path d='M680 30v45M670 61l10 14 10-14' stroke='black' stroke-width='4' fill='none' stroke-linecap='round'/><text x='662' y='55' font-size='34' text-anchor='end'>B</text><rect x='696' y='18' width='120' height='50' rx='8' fill='none' stroke='black' stroke-width='3'/><path d='M50 300H950M50 278v44M140 287v26M230 287v26M320 287v26M410 287v26M500 287v26M590 287v26M680 287v26M770 287v26M860 287v26M950 278v44' stroke='black' stroke-width='4' fill='none' stroke-linecap='round'/><g font-size='34' text-anchor='middle'><text x='50' y='362'>0</text><text x='950' y='362'>1000</text></g><path d='M410 220v45M400 251l10 14 10-14' stroke='black' stroke-width='4' fill='none' stroke-linecap='round'/><text x='392' y='245' font-size='34' text-anchor='end'>A</text><rect x='426' y='208' width='120' height='50' rx='8' fill='none' stroke='black' stroke-width='3'/><path d='M680 220v45M670 251l10 14 10-14' stroke='black' stroke-width='4' fill='none' stroke-linecap='round'/><text x='662' y='245' font-size='34' text-anchor='end'>B</text><rect x='696' y='208' width='120' height='50' rx='8' fill='none' stroke='black' stroke-width='3'/><path d='M50 490H950M50 468v44M95 477v26M140 477v26M185 477v26M230 477v26M275 477v26M320 477v26M365 477v26M410 477v26M455 477v26M500 477v26M545 477v26M590 477v26M635 477v26M680 477v26M725 477v26M770 477v26M815 477v26M860 477v26M905 477v26M950 468v44' stroke='black' stroke-width='4' fill='none' stroke-linecap='round'/><g font-size='34' text-anchor='middle'><text x='50' y='552'>0</text><text x='950' y='552'>1000</text></g><path d='M365 410v45M355 441l10 14 10-14' stroke='black' stroke-width='4' fill='none' stroke-linecap='round'/><text x='347' y='435' font-size='34' text-anchor='end'>A</text><rect x='381' y='398' width='120' height='50' rx='8' fill='none' stroke='black' stroke-width='3'/><path d='M770 410v45M760 441l10 14 10-14' stroke='black' stroke-width='4' fill='none' stroke-linecap='round'/><text x='752' y='435' font-size='34' text-anchor='end'>B</text><rect x='786' y='398' width='120' height='50' rx='8' fill='none' stroke='black' stroke-width='3'/></g></svg>",
      "ratio": 0.57,
      "breite": 100,
      "align": "mitte",

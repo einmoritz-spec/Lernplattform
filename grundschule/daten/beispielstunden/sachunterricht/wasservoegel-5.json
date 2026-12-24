@@ -140,7 +140,7 @@
     "tz": [
      1
     ],
-    "lehrer": "Bildet sechs Vierergruppen. Je zwei Gruppen bekommen Stockente, Höckerschwan oder Blässhuhn.\nGibt jeder Gruppe Speisekarte, Pappteller und acht Futterkarten.\nSagt: „Lest die Speisekarte. Legt auf den Teller nur, was euer Vogel dort liest. Der Rest bleibt daneben.“\nLiest den Basisgruppen die Karte leise vor.\nFragt an den Tischen: „Wo findet euer Vogel das? Was bleibt übrig?“",
+    "lehrer": "Bildet sechs Vierergruppen. Je zwei Gruppen bekommen Stockente, Höckerschwan oder Blässhuhn.\nGibt jeder Gruppe Speisekarte, Pappteller und acht Futterkarten.\nSagt: „Lest die Speisekarte eures Vogels. Legt nur das auf den Teller, was dazu passt. Der Rest bleibt daneben.“\nLiest den Basisgruppen die Karte leise vor.\nFragt an den Tischen: „Wo findet euer Vogel das? Was bleibt übrig?“",
     "kinder": "Lesen die Speisekarte, legen Karten auf den Teller, prüfen gemeinsam.\nVergleichen mit der zweiten Gruppe desselben Vogels.\nMerken: Das Brot steht auf keiner Speisekarte.",
     "medien": [
      {
@@ -271,7 +271,7 @@
     "tz": [
      4
     ],
-    "lehrer": "Legt die drei Eckenkarten wieder hin. Bittet: „Wählt neu. Ist es dieselbe Ecke?“\nFragt Kinder, die gewechselt haben: „Was hat dich umgestimmt?“\nErzählt: „Im langen Frost sitzt eine verletzte Ente im Eis fest.“ Fragt: „Was tust du?“\nSichert: „Nicht aufs Eis. Hol sofort Erwachsene.“\nSchließt: „Wer nett sein will, schaut hin und lässt den Vögeln ihr eigenes Futter.“",
+    "lehrer": "Legt die drei Eckenkarten wieder hin. Bittet: „Wählt neu. Ist es dieselbe Ecke?“\nFragt Kinder, die gewechselt haben: „Was hat dich umgestimmt?“\nErzählt: „Im langen Frost sitzt eine verletzte Ente im Eis fest.“ Fragt: „Was tust du?“\nSichert: „Nicht aufs Eis. Hol sofort Erwachsene. Auch sie gehen nicht aufs Eis, sondern rufen die Feuerwehr.“\nSchließt: „Wer nett sein will, schaut hin und lässt den Vögeln ihr eigenes Futter.“",
     "kinder": "Wählen neu, begründen: „Ich wusste nicht, dass Brot fehlt, was die Ente braucht.“\nZum Eis: „Ich rufe einen Erwachsenen.“",
     "medien": [
      {
@@ -331,7 +331,7 @@
    "schwierig": "Kinder, deren Familien füttern, dürfen sich nicht beschämt fühlen: Viele wissen es nicht. Beim Blässhuhn heißt „frisst alles“ nicht „alles tut gut“. Aus „nicht füttern“ darf nicht „nie helfen“ werden."
   },
   "material": "Lehrkraft: blaues Tuch, Papiertüte mit 1 Scheibe Brot, Magnete\nJe Gruppe (6): 1 Speisekarte, 1 Satz mit 8 Futterkarten, 1 Pappteller\nJe Kind: Blatt „Schild und Antwort“, Bleistift, Buntstifte\nTafel: Folgenkarten und Tafelbild",
-  "notizen": "Plan B\n– Kein Platz für die Ecken: Kinder zeigen mit dem Daumen hoch, quer oder runter.\n– Gruppe zu schnell: Teller mit der Zwillingsgruppe tauschen und prüfen.\nErwartetes Ergebnis\n– Stockente: Schnecken, Würmer, Larven, Samen, Gras, Wasser- und Uferpflanzen.\n– Höckerschwan: Wasser- und Uferpflanzen. Gras am Ufer gilt auch.\n– Blässhuhn: alle Karten außer Brot.\n– Brot gehört bei keinem Vogel auf den Teller.\nHinweise\n– Am Teich kann ein Fütterungsverbot gelten. Vorher prüfen.\n– Familien nicht bewerten.\nSicherheit\n– Brot bleibt in der Tüte, niemand isst davon (Allergie).\n– Niemals auf das Eis gehen, immer Erwachsene holen.",
+  "notizen": "Plan B\n– Kein Platz für die Ecken: Kinder zeigen mit dem Daumen hoch, quer oder runter.\n– Gruppe zu schnell: Teller mit der Zwillingsgruppe tauschen und prüfen.\nErwartetes Ergebnis\n– Stockente: Schnecken, Würmer, Larven, Samen, Gras, Wasser- und Uferpflanzen.\n– Höckerschwan: Wasser- und Uferpflanzen. Gras am Ufer gilt auch.\n– Blässhuhn: alle Karten außer Brot.\n– Brot gehört bei keinem Vogel auf den Teller.\n– Weil-Satz zum Beispiel: … weil dem Brot wichtige Stoffe fehlen.\n– Antwort an Oma zum Beispiel: „Die Enten finden selbst Futter. Vom Brot werden sie abhängig.“\nHinweise\n– Am Teich kann ein Fütterungsverbot gelten. Vorher prüfen.\n– Familien nicht bewerten.\nSicherheit\n– Brot bleibt in der Tüte, niemand isst davon (Allergie).\n– Niemals auf das Eis gehen, immer Erwachsene holen. Auch Erwachsene rufen für die Rettung die Feuerwehr.",
   "sachanalyse": "Was die drei Vögel fressen\n– Stockenten fressen Pflanzen und Wirbellose, die sie an Land und im Wasser suchen [[tpw 68]]\n– Höckerschwäne ernähren sich von Wasser- und Uferpflanzen [[tpw 64–65]]\n– Blässhühner sind Allesfresser und suchen ihre Nahrung tauchend, gründelnd und grasend [[tpw 88–89]]\nWarum Brot schadet\n– Wegen der fehlenden Mineralien und Vitamine ist Brot kein artgerechtes Futter für Enten und Schwäne [[berwvf]]\n– Enten, Schwäne und Blässhühner gewöhnen sich äußerst schnell an diese Nahrungsquelle [[berwvf]]\n– Sie werden abhängig vom Menschen [[berwvf]]\n– Nicht gefressenes Brot verschlechtert die Qualität des Wassers beträchtlich [[berwvf]]\nHelfen und Abstand\n– Bei lange anhaltendem Frost können kranke oder verletzte, unbewegliche Tiere im Eis einfrieren und brauchen dann menschliche Hilfe [[nabuwund]]\n– Wer Wasservögel an ihren Nestern stört, kann den Bruterfolg gefährden [[tpw 48]]",
   "lernvoraussetzungen": "Die Kinder kennen Enten vom Sehen, lesen kurze Sätze und können einen Satz mit weil mündlich bilden.",
   "lv": {

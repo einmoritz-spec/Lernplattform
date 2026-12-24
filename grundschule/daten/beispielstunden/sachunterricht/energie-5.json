@@ -209,7 +209,7 @@
     "teile": [
      {
       "n": "Basis",
-      "t": "Die Gruppe legt an jeder Station eine kurze Kette aus drei Karten: Anfang, Bewegung, Ende."
+      "t": "Die Gruppe legt an jeder Station eine kurze Kette aus drei Karten: Muskel, Bewegung und das, was zuletzt passiert (Wärme, bei der Lampe Licht)."
      },
      {
       "n": "Erweitert",
@@ -232,8 +232,8 @@
      2,
      3
     ],
-    "lehrer": "Lässt vier Gruppen je eine Kette an die Tafel heften, die anderen prüfen.\nFragt an jedem Kettenende: „Wird hier etwas warm? Habt ihr es gefühlt?“ und heftet eine Wärmekarte mit Fragezeichen daneben, wo niemand etwas fühlte.\nErklärt: „Auch die rollende Murmel und das Aufziehtier erwärmen ihre Umgebung ein ganz kleines bisschen. Das ist so wenig, dass man es nicht spürt. Nachweisen kann man es nur mit sehr genauen Messgeräten.“\nFragt: „Kann ich die Wärme aus dem Zimmer einsammeln und damit die Lampe wieder leuchten lassen?“",
-    "kinder": "Heften, vergleichen und berichtigen.\nSagen: „Bei der Kurbellampe kommt nach dem Licht noch Wärme.“\nÜberlegen: „Die Wärme ist überall verteilt, die kann man nicht fangen.“",
+    "lehrer": "Lässt vier Gruppen je eine Kette an die Tafel heften, die anderen prüfen.\nFragt an jedem Kettenende: „Wird hier etwas warm? Habt ihr es gefühlt?“ und heftet eine Wärmekarte mit Fragezeichen daneben, wo niemand etwas fühlte.\nErklärt: „Auch die rollende Murmel und das Aufziehtier erwärmen ihre Umgebung ein ganz kleines bisschen. Das ist so wenig, dass man es nicht spürt. Nachweisen kann man es nur mit sehr genauen Messgeräten.“\nFragt: „Kann ich die Wärme aus dem Zimmer einsammeln und damit die Lampe wieder leuchten lassen?“\nBittet: „Ergänzt in eurem Blatt die Wärme, wo sie noch fehlt.“",
+    "kinder": "Heften, vergleichen und berichtigen.\nSagen: „Bei der Kurbellampe kommt nach dem Licht noch Wärme.“\nÜberlegen: „Die Wärme ist überall verteilt, die kann man nicht fangen.“\nTragen in ihrem Blatt die Wärme am Ende nach, wo sie noch fehlt.",
     "medien": [
      {
       "typ": "karten",
@@ -259,7 +259,7 @@
      4,
      3
     ],
-    "lehrer": "Zeigt wieder die leere Batterie und die Vermutungen vom Anfang.\nSagt: „Schreibe den Satz „Die Batterie ist leer“ neu und sage, wohin die Energie ging. Das Wort „weg“ ist verboten.“\nLässt drei Kinder vorlesen und vergleicht mit den Vermutungen an der Tafel.\nSammelt die Blätter ein.",
+    "lehrer": "Zeigt wieder die leere Batterie und die Vermutungen vom Anfang.\nSagt: „Schreibe den Satz „Die Batterie ist leer“ neu und sage, wohin die Energie ging. Das Wort „weg“ ist verboten.“\nLässt drei Kinder vorlesen, heftet dabei die Kette „Batterie, Strom, Licht, Wärme“ an und vergleicht mit den Vermutungen an der Tafel.\nSammelt die Blätter ein.",
     "kinder": "Schreiben zum Beispiel: „Die Energie aus der Batterie ist zu Licht und Wärme geworden.“\nLesen vor und sagen, was sie über ihre erste Vermutung jetzt denken.",
     "medien": [
      {
@@ -304,7 +304,7 @@
     2,
     3
    ],
-   "lehrer": "Sagt: „Sucht euch zu zweit ein Gerät aus der Klasse oder von zu Hause, zum Beispiel Föhn, Fahrradlampe oder Toaster. Legt die Kette und zeigt, wo die Wärme ist.“\nFragt nach: „Womit beginnt eure Kette?“",
+   "lehrer": "Sagt: „Sucht euch zu zweit ein Gerät aus der Klasse oder von zu Hause, zum Beispiel Föhn, Fahrradlampe oder Toaster. Ihr schaltet nichts ein. Legt die Kette und sagt, wo die Wärme ist.“\nFragt nach: „Womit beginnt eure Kette?“",
    "kinder": "Legen mit den Karten zum Beispiel „Strom, Bewegung, Wärme“ für den Föhn und begründen: „Hinten ist er auch warm.“",
    "medien": [
     {
@@ -389,7 +389,7 @@
   ],
   "vorher": [
    {
-    "t": "Handkurbel-Lampen ausprobieren: Leuchtet eine nach dem Kurbeln weiter, hat sie einen Speicher. Dann diesen Unterschied an der Station ansagen oder eine andere nehmen.",
+    "t": "Handkurbel-Lampen ausprobieren: Am besten ist eine, die ohne Kurbeln sofort ausgeht. Leuchtet sie weiter, hat sie einen Speicher: dann an der Station sagen, dass sie Strom eine Weile aufbewahren kann.",
     "tage": 5
    },
    {
@@ -419,19 +419,19 @@
     "saetze": 2,
     "liste": [
      {
-      "v": "Station A: Hände\nReibt 10 Sekunden fest eure Hände. Legt sie dann an die Wangen.\nWas verändert sich? Legt die Kette.",
+      "v": "Station A: Hände\nReibt 10 Sekunden fest eure Hände. Legt sie dann an die Wangen.\nWoher kommt die Energie? Wohin geht sie? Legt die Kette.",
       "r": ""
      },
      {
-      "v": "Station B: Kurbellampe\nDreht die Kurbel. Hört auf zu drehen. Schaut auf die Lampe.\nWas verändert sich? Legt die Kette.",
+      "v": "Station B: Kurbellampe\nDreht die Kurbel. Hört auf zu drehen. Schaut auf die Lampe.\nWoher kommt die Energie? Wohin geht sie? Legt die Kette.",
       "r": ""
      },
      {
-      "v": "Station C: Aufziehtier\nZieht das Tier auf und lasst es laufen, bis es steht.\nWas verändert sich? Legt die Kette.",
+      "v": "Station C: Aufziehtier\nZieht das Tier auf und lasst es laufen, bis es steht.\nWoher kommt die Energie? Wohin geht sie? Legt die Kette.",
       "r": ""
      },
      {
-      "v": "Station D: Murmel\nHebt die Murmel an den Schüsselrand und lasst los. Wartet, bis sie liegt.\nWas verändert sich? Legt die Kette.",
+      "v": "Station D: Murmel\nHebt die Murmel an den Schüsselrand und lasst los. Wartet, bis sie liegt.\nWoher kommt die Energie? Wohin geht sie? Legt die Kette.",
       "r": ""
      }
     ]

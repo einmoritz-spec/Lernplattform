@@ -89,7 +89,7 @@
     "diff": {
      "an": true,
      "basis": "im Maßstab 2 : 1",
-     "erw": "zusätzlich im Maßstab 5 : 1 mit Vorhersage der Länge"
+     "erw": "zusätzlich im Maßstab 5 : 1 mit Vorhersage der Längen"
     }
    },
    {
@@ -153,7 +153,7 @@
     "tz": [
      4
     ],
-    "lehrer": "Hängt ohne Kommentar die kleine Tür (10 cm breit, 20 cm hoch) neben die Klassentür und darunter „1 : 10“.\nWartet, lässt zu zweit überlegen und fragt: „Was fällt euch auf? Was könnte die 1 und die 10 bedeuten?“\nLässt ein Kind das Bild neben die echte Tür halten und die Breite mit dem Maßband prüfen.\nZeigt den großen Käfer (20 cm) neben einen 2 cm kleinen Käferpunkt und schreibt „10 : 1“.\nFragt: „Wo ist die Wirklichkeit, wo das Bild? Wann wird etwas kleiner, wann größer?“",
+    "lehrer": "Hängt ohne Kommentar die kleine Tür (10 cm breit, 20 cm hoch) neben die Klassentür und darunter „1 : 10“.\nWartet, lässt zu zweit überlegen und fragt: „Was fällt euch auf? Was könnte die 1 und die 10 bedeuten?“\nLässt ein Kind das Bild neben die echte Tür halten und die Breite mit dem Maßband prüfen.\nZeigt den großen Käfer (20 cm) neben einen 2 cm kleinen Käferpunkt und schreibt „10 : 1“.\nFragt: „Wo ist die Wirklichkeit, wo das Bild? Wann wird etwas kleiner, wann größer?“\nNennt das Ziel: „Heute findet ihr heraus, was diese zwei Zahlen über ein Bild verraten.“",
     "kinder": "Betrachten die beiden Zeichnungen.\nVermuten: „Die Tür ist zehnmal so groß wie auf dem Bild.“\nMessen nach: 10 cm im Bild, 100 cm an der Tür.\nVergleichen: „Beim Käfer ist das Bild größer als der echte Käfer.“\nFormulieren: „1 cm im Bild sind 10 cm in echt. Beim Käfer ist es umgekehrt.“",
     "medien": [
      {
@@ -182,7 +182,7 @@
     "tz": [
      1
     ],
-    "lehrer": "Macht an der Tafel vor: Fensterbrett messen, 150 cm aufschreiben, 150 : 10 = 15 cm zeichnen.\nVerteilt jedem Paar eine Gegenstandskarte und das Protokollblatt. Sagt: „Messt Länge und Breite, teilt durch 10, zeichnet auf das Zentimeterkaro. Schreibt den Namen nicht daneben.“\nFragt beim Herumgehen: „Wie viele Kästchen werden es? Wie viele Zentimeter in Wirklichkeit ist eines?“\nHilft beim Messen mit zwei Kindern: eines hält bei 0, eines liest ab.",
+    "lehrer": "Macht an der Tafel vor: Fensterbrett messen, 150 cm aufschreiben, 150 : 10 = 15 cm zeichnen.\nGibt jedem Kind das Blatt und jedem Paar eine Gegenstandskarte. Das Paar zeichnet zuerst auf ein Blatt. Sagt: „Messt Länge und Breite, teilt durch 10, zeichnet auf das Zentimeterkaro. Schreibt den Namen nicht daneben.“\nFragt beim Herumgehen: „Wie viele Kästchen werden es? Wie viele Zentimeter in Wirklichkeit ist eines?“\nHilft beim Messen mit zwei Kindern: eines hält bei 0, eines liest ab.",
     "kinder": "Lesen ihre Karte: zum Beispiel „Messt die Tischplatte“.\nMessen Länge und Breite in cm, runden auf volle Zehner.\nTeilen durch 10: 130 cm werden 13 cm.\nZeichnen ein Rechteck auf Zentimeterkaro und beschriften die Ecke mit „1 : 10“.",
     "medien": [
      {
@@ -216,7 +216,7 @@
      },
      {
       "n": "Erweitert",
-      "t": "Wählt ein großes Ding wie Schrank oder Tafel, überlegt, welcher Maßstab auf das Blatt passt, und schreibt ihn dazu."
+      "t": "Überlegt vor dem Zeichnen, ob das Ding bei 1 : 10 auf das Blatt passt. Zeichnet danach im Heft zusätzlich die ganze Zimmerwand oder die Tafel in einem selbst gewählten Maßstab, zum Beispiel 1 : 50, und schreibt den Maßstab dazu."
      }
     ]
    },
@@ -235,8 +235,8 @@
      2,
      4
     ],
-    "lehrer": "Lässt die Zeichnungen ohne Namen mit dem Nachbarpaar tauschen.\nSagt: „Rechnet zurück: Wie lang und breit ist das Ding in Wirklichkeit? Geht suchen und messt nach.“\nFragt: „Passt euer Ergebnis nicht: Wo ist der Fehler, beim Messen, beim Zeichnen oder beim Rechnen?“",
-    "kinder": "Zählen die Zentimeter auf dem Karo.\nRechnen mal 10, zum Beispiel 13 cm mal 10 ist 130 cm.\nSuchen im Raum ein Ding mit dieser Länge und messen nach.\nBesprechen in der Vierergruppe Abweichungen: „Wir hatten 2 cm mehr, weil wir gerundet haben.“",
+    "lehrer": "Lässt die Tabelle nach hinten knicken, damit die echten Längen nicht zu sehen sind. Dann tauscht jedes Paar seine Zeichnung mit dem Nachbarpaar.\nSagt: „Rechnet zurück: Wie lang und breit ist das Ding in Wirklichkeit? Geht suchen und messt nach.“\nFragt: „Passt euer Ergebnis nicht: Wo ist der Fehler, beim Messen, beim Zeichnen oder beim Rechnen?“",
+    "kinder": "Knicken die Tabelle weg und tauschen.\nZählen die Zentimeter auf dem Karo.\nRechnen mal 10, zum Beispiel 13 cm mal 10 ist 130 cm.\nSuchen im Raum ein Ding mit dieser Länge und messen nach.\nBesprechen in der Vierergruppe Abweichungen: „Wir hatten 2 cm mehr, weil wir gerundet haben.“",
     "medien": [
      {
       "typ": "blatt",
@@ -288,7 +288,7 @@
    },
    {
     "phase": "Groß gemacht: 2 : 1 und 5 : 1",
-    "min": 20,
+    "min": 17,
     "soz": [
      "pa"
     ],
@@ -301,8 +301,8 @@
      3,
      4
     ],
-    "lehrer": "Legt Büroklammern, Radiergummis und kleine Blätter auf die Tische.\nFragt: „Eine Büroklammer ist 3 cm lang. Wie lang wird sie bei 5 : 1? Schätzt, rechnet, zeichnet.“\nWeist darauf hin: Jede Länge wird mit derselben Zahl malgenommen, auch die Breite.\nFragt: „Warum ist 1 : 5 etwas ganz anderes?“",
-    "kinder": "Messen Länge und Breite in cm.\nRechnen 3 cm mal 5 = 15 cm, zeichnen den Umriss.\nZeichnen Radiergummi und Blatt im Maßstab 2 : 1.\nVergleichen mit dem Partnerkind und erklären: „Bei 5 : 1 sind 5 cm im Bild 1 cm in echt.“",
+    "lehrer": "Legt Büroklammern, Radiergummis und Anspitzer auf die Tische.\nFragt: „Eine Büroklammer ist 3 cm lang. Wie lang wird sie bei 5 : 1? Schätzt, rechnet, zeichnet.“\nWeist darauf hin: Jede Länge wird mit derselben Zahl malgenommen, auch die Breite.\nFragt: „Warum ist 1 : 5 etwas ganz anderes?“",
+    "kinder": "Messen Länge und Breite in cm.\nRechnen 3 cm mal 5 = 15 cm, zeichnen den Umriss.\nZeichnen den Radiergummi und ein zweites kleines Ding.\nVergleichen mit dem Partnerkind und erklären: „Bei 5 : 1 sind 5 cm im Bild 1 cm in echt.“",
     "medien": [
      {
       "typ": "blatt",
@@ -310,33 +310,33 @@
      },
      {
       "typ": "frei",
-      "name": "je Paar 1 Büroklammer, 1 Radiergummi, 1 kleines Blatt, Lineale"
+      "name": "je Paar 1 Büroklammer, 1 Radiergummi, 1 Anspitzer, Lineale"
      }
     ],
     "kommentar": "Die Vergrößerung kehrt den Weg um. Weil Länge und Breite beide vervielfacht werden, bleibt die Form gleich; das sehen die Kinder beim Vergleich mit dem Original.",
     "auftrag": [
-     "20 Minuten",
-     "Zeichne die kleinen Dinge im Maßstab 2 : 1 und 5 : 1.",
+     "17 Minuten",
+     "Zeichne zwei kleine Dinge vergrößert.",
      "Zu zweit, jedes Kind zeichnet selbst",
-     "Lineal, Tafelsatz „5 cm im Bild sind 1 cm in echt“",
-     "Fertig, wenn deine Zeichnungen beschriftet sind.",
-     "Partnerkind misst nach und vergleicht.",
-     "Zeichnung groß"
+     "Lineal, Tafelsatz „2 cm im Bild sind 1 cm in echt“",
+     "Fertig, wenn zwei Zeichnungen mit Maßstab beschriftet sind.",
+     "Partnerkind misst Ding und Zeichnung nach.",
+     "Vergrößerungen"
     ],
     "teile": [
      {
       "n": "Basis",
-      "t": "Zeichnet Radiergummi im Maßstab 2 : 1 mit dem Zentimeterkaro."
+      "t": "Zeichnet den Radiergummi und den Anspitzer im Maßstab 2 : 1 auf das Zentimeterkaro und schreibt zu jeder Länge die Rechnung mal 2."
      },
      {
       "n": "Erweitert",
-      "t": "Zeichnet zusätzlich die Büroklammer 5 : 1 und sagt vorher die Länge des Blattes bei 2 : 1 voraus."
+      "t": "Zeichnet den Radiergummi 2 : 1 und die Büroklammer 5 : 1. Sagt vor dem Zeichnen jede Länge im Bild voraus und erklärt, wie 1 : 5 aussehen würde."
      }
     ]
    },
    {
     "phase": "Auf der Wanderkarte: 1 : 25 000",
-    "min": 12,
+    "min": 15,
     "soz": [
      "ga",
      "kl"
@@ -368,13 +368,23 @@
     ],
     "kommentar": "Eine sehr große Maßstabszahl zeigt, dass Karten stark verkleinern. Die Umrechnung geht über die Zentimeter und erst danach in Meter, das verhindert Stellenfehler.",
     "auftrag": [
-     "12 Minuten",
+     "15 Minuten",
      "Rechne Kartenstrecken in wirkliche Strecken um.",
      "In der Vierergruppe",
      "Zeile 1 cm = 250 m in der Tabelle",
      "Fertig, wenn die Tabelle ausgefüllt ist.",
      "Eine Gruppe nennt, alle vergleichen.",
      "Streckentabelle"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Rechnet jede Streckenkarte einzeln mit der Zeile 1 cm = 250 m und trägt sie in die Tabelle ein."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Legt nach der Tabelle mehrere Streckenkarten zu einem eigenen Weg, addiert ihn in Kilometern und Metern und schätzt die Gehzeit."
+     }
     ]
    },
    {
@@ -409,9 +419,9 @@
     "kommentar": "Ein neuer Maßstab mit neuer Zahl zeigt, ob die Regel übertragen wird. Die Zettel geben der Lehrkraft ein Bild, wer Bild und Wirklichkeit noch vertauscht."
    }
   ],
-  "material": "1 Zeichnung der Klassentür im Maßstab 1 : 10 (bei 1 m mal 2 m: 10 cm mal 20 cm), 1 Käferzeichnung 20 cm lang, 1 Punkt mit Käfer von 2 cm\nJe Paar: 1 Maßband oder Meterstab, Lineal, Bleistift, 1 Büroklammer (etwa 3 cm), 1 Radiergummi, 1 kleines Blatt vom Hof\n1 Wanderkarte 1 : 25 000 (oder ein Ausschnitt an der Dokumentenkamera)\nFür die Reserve: je Paar 4 Radiergummi-Schablonen aus Karton, Zettel für die Reflexion",
-  "notizen": "Plan B\n– Messen dauert zu lange: Die Längen vorab auf die Gegenstandskarten schreiben, gezeichnet wird trotzdem.\n– Zu eng für das Suchen im Raum: Zeichnungen an die Tafel hängen, die Klasse rät gemeinsam.\nErwartete Ergebnisse\n– Tischplatte 130 cm mal 50 cm wird 13 cm mal 5 cm. Büroklammer 3 cm wird bei 5 : 1 15 cm lang. Radiergummi 4 cm mal 2 cm wird bei 2 : 1 8 cm mal 4 cm.\n– Streckenwerte: siehe Tafelbild.\nOrganisation\n– Gegenstandskarten so verteilen, dass sich das Messen im Raum verteilt.\n– Paare, die früh fertig sind, bekommen die Radiergummi-Schablonen.",
-  "sachanalyse": "Maßstab\n– Der Maßstab gibt das Größenverhältnis eines Modells zur Wirklichkeit an [[spmas]]\n– Bei 1 : 25 000 entspricht 1 cm in der Karte 25 000 cm in der Natur [[lglkar 6]]\n– 1 cm in einer Karte 1 : 25 000 sind 250 m [[spmas]]\n– Die Karte ist ein verkleinertes Abbild der Landschaft [[lglkar 6]]\n– Die Strecke in der Natur erhält man, indem man die Strecke auf der Karte mit der Maßstabszahl malnimmt [[lglkar 14]]\nWas Kinder mitbringen\n– Verkleinerung bereitet Kindern keine Probleme, etwa bei Spielautos [[huetterm98 20]]\n– Die Verhältniszahl wird mathematisch erst später behandelt, in Worte gefasst lässt sie sich aber früh lernen [[huetterm98 20]]\nÄhnliche Figuren\n– Beim zentrischen Strecken bleiben Winkelmaße und Längenverhältnisse gleich [[phfzs]]\n– Beim Streckfaktor k wird jede Fläche k² mal so groß, beim Faktor 2 also viermal [[phfzs]]",
+  "material": "1 Zeichnung der Klassentür im Maßstab 1 : 10 (bei 1 m mal 2 m: 10 cm mal 20 cm), 1 Käferzeichnung 20 cm lang, 1 Punkt mit Käfer von 2 cm\nJe Paar: 1 Maßband oder Meterstab, Lineal, Bleistift, 1 Büroklammer (etwa 3 cm), 1 Radiergummi, 1 Anspitzer\n1 Wanderkarte 1 : 25 000 (oder ein Ausschnitt an der Dokumentenkamera)\nFür die Reflexion: 24 Zettel",
+  "notizen": "Plan B\n– Messen dauert zu lange: Die Längen vorab auf die Gegenstandskarten schreiben, gezeichnet wird trotzdem.\n– Zu eng für das Suchen im Raum: Zeichnungen an die Tafel hängen, die Klasse rät gemeinsam.\nErwartete Ergebnisse\n– Tischplatte 130 cm mal 50 cm wird 13 cm mal 5 cm. Büroklammer 3 cm wird bei 5 : 1 15 cm lang. Radiergummi 4 cm mal 2 cm wird bei 2 : 1 8 cm mal 4 cm.\n– Strecken: 2 cm = 500 m, 4 cm = 1 km, 6 cm = 1 km 500 m, 10 cm = 2 km 500 m.\n– Reflexion: 6 cm mal 100 = 600 cm = 6 m.\nOrganisation\n– Gegenstandskarten so verteilen, dass sich das Messen im Raum verteilt.\n– Die Zeichnungen für die Probe nur auf Seite 1 lassen, die Tabelle wird vor dem Tausch geknickt.",
+  "sachanalyse": "Maßstab\n– Der Maßstab gibt das Größenverhältnis eines Modells zur Wirklichkeit an [[spmas]]\n– Bei 1 : 25 000 entspricht 1 cm in der Karte 25 000 cm in der Natur [[lglkar 6]]\n– 1 cm in einer Karte 1 : 25 000 sind 25 000 cm, also 250 m [[lglkar 14]]\n– Die Karte ist ein verkleinertes Abbild der Landschaft [[lglkar 6]]\n– Die Strecke in der Natur erhält man, indem man die Strecke auf der Karte mit der Maßstabszahl malnimmt [[lglkar 14]]\nWas Kinder mitbringen\n– Verkleinerung bereitet Kindern keine Probleme, etwa bei Spielautos [[huetterm98 20]]\n– Die Verhältniszahl lässt sich schon früh lernen, wenn man sie in Worte fasst, auch ohne die mathematischen Grundlagen [[huetterm98 20]]\nÄhnliche Figuren\n– Beim zentrischen Strecken bleiben Winkelmaße und Längenverhältnisse gleich [[phfzs]]\n– Bei 1 : 25 000 sind 4 cm in der Karte sind 1 km in der Natur [[lglkar 6]]",
   "lernvoraussetzungen": "Die Kinder messen Längen in Zentimetern und Metern, teilen und vervielfachen mit 10, 100 und großen Zahlen und zeichnen Rechtecke. Die Schreibweise mit Doppelpunkt kennen sie vom Teilen; als Verhältnis ist sie neu.",
   "lv": {
    "vw": [
@@ -448,7 +458,7 @@
      "t": "Die Reihenfolge der beiden Zahlen ist egal, 1 : 10 und 10 : 1 bedeuten dasselbe."
     },
     {
-     "t": "Wird eine Figur doppelt so lang gezeichnet, ist auch ihre Fläche doppelt so groß."
+     "t": "Die größere Zahl im Maßstab steht immer für die Wirklichkeit."
     }
    ],
    "kons": [
@@ -465,7 +475,7 @@
      "art": "sprache"
     },
     {
-     "t": "Maßbänder, Karten und kleine Dinge bereitlegen",
+     "t": "Maßbänder, Karte und kleine Dinge bereitlegen",
      "art": "material"
     },
     {
@@ -490,7 +500,11 @@
     "tage": 3
    },
    {
-    "t": "Büroklammern, Radiergummis, Blätter und Schablonen bereitlegen, Blätter kopieren",
+    "t": "Büroklammern, Radiergummis und Anspitzer bereitlegen",
+    "tage": 1
+   },
+   {
+    "t": "Blatt für jedes Kind in Originalgröße (100 %) drucken und ein Kästchen nachmessen: Es muss 1 cm lang sein",
     "tage": 1
    }
   ],
@@ -499,7 +513,7 @@
     "id": "k1",
     "name": "Tafelbild",
     "art": "text",
-    "text": "Was verrät der Maßstab?\n\nBild : Wirklichkeit\n1 : 10   1 cm im Bild sind 10 cm in Wirklichkeit (verkleinert)\n10 : 1   10 cm im Bild sind 1 cm in Wirklichkeit (vergrößert)\n2 : 1    2 cm im Bild sind 1 cm in Wirklichkeit\n1 : 25 000   1 cm auf der Karte sind 25 000 cm = 250 m\n\nStreckentabelle: 1 cm = 250 m, 2 cm = 500 m, 4 cm = 1 km, 6 cm = 1 km 500 m, 10 cm = 2 km 500 m\nReflexion: 6 cm mal 100 = 600 cm = 6 m\n\nAlle Maße vorher selbst nachmessen."
+    "text": "Was verrät der Maßstab?\n\nBild : Wirklichkeit\n1 : 10   1 cm im Bild sind 10 cm in Wirklichkeit (verkleinert)\n10 : 1   10 cm im Bild sind 1 cm in Wirklichkeit (vergrößert)\n2 : 1    2 cm im Bild sind 1 cm in Wirklichkeit\n1 : 25 000   1 cm auf der Karte sind 25 000 cm = 250 m"
    },
    {
     "id": "k2",
@@ -603,28 +617,23 @@
    }
   ],
   "reserve": {
-   "phase": "Didaktische Reserve: Doppelt so lang, doppelt so viel Platz?",
+   "phase": "Didaktische Reserve: Welcher Maßstab ist das?",
    "min": 10,
    "soz": [
     "pa"
    ],
    "ort": "am Platz",
    "methoden": [
-    "Erkunden",
+    "Aufgaben bearbeiten",
     "Partnerkontrolle"
    ],
    "tz": [
-    3
+    4
    ],
-   "lehrer": "Fragt: „Dein Radiergummi ist 2 : 1 gezeichnet. Ist auch die Fläche doppelt?“\nGibt jedem Paar vier Schablonen des echten Radiergummis: „Legt das große Rechteck damit aus.“",
-   "kinder": "Vermuten: „Ja, doppelt.“\nLegen die Schablonen in zwei Reihen auf die Zeichnung: Es passen genau vier.\nErklären: „Lang und breit sind beide doppelt.“",
-   "medien": [
-    {
-     "typ": "frei",
-     "name": "je Paar 4 Radiergummi-Schablonen aus Karton"
-    }
-   ],
-   "kommentar": "Der Gegenfall zum Längenmaßstab: Die Fläche wächst schneller als die Seiten. Lohnt sich für Paare, die früh fertig sind."
+   "lehrer": "Schreibt drei Paare an die Tafel:\n„echt 100 cm, im Bild 5 cm“\n„echt 2 cm, im Bild 8 cm“\n„echt 6 m, im Bild 6 cm“\nFragt: „Welcher Maßstab wurde benutzt? Woran seht ihr, ob verkleinert wurde?“",
+   "kinder": "Rechnen, wie oft die kleine Länge in die große passt.\nFinden 1 : 20, 4 : 1 und 1 : 100.\nBegründen: „Beim zweiten ist das Bild länger, also wird vergrößert.“\nWandeln beim dritten zuerst 6 m in 600 cm um.",
+   "medien": [],
+   "kommentar": "Bisher war der Maßstab gegeben, jetzt wird er aus zwei Längen erschlossen. Lohnt sich, wenn die Kartenstrecken früh fertig sind."
   },
   "dida": {
    "gegenwart": "Viertklässler kennen Spielzeugautos und Puppenhäuser, sehen Grundrisse an Türen und Karten im Schulgebäude und nutzen Zoom auf Bildschirmen. Was die Zahl 1 : 10 daran bedeutet, haben sie meist noch nicht selbst ausprobiert.",
@@ -632,7 +641,7 @@
    "struktur": "Ein Maßstab verbindet zwei Längen mit einem festen Faktor: erst Bild, dann Wirklichkeit. Jede Länge wird mit derselben Zahl vervielfacht oder geteilt, dadurch bleibt die Form gleich. Ob vergrößert oder verkleinert wird, zeigt, welche Zahl größer ist.",
    "exemplar": "Tür, Käfer und Karte stehen für die drei typischen Fälle: etwas Großes klein zeichnen, etwas Kleines groß zeichnen und eine sehr starke Verkleinerung nutzen. Mehr Fälle braucht es nicht, um den Zusammenhang zu übertragen.",
    "zugang": "Die kleine Tür neben der großen ist sofort prüfbar, und der riesige Käfer überrascht. Die Probe durch Tausch gibt jeder Zeichnung einen Zweck: Ein anderes Paar muss aus ihr ein Ding im Raum finden.",
-   "reduktion": "Gerechnet wird mit ganzen Zentimetern, Längen werden auf Zehner gerundet. Nicht behandelt werden Winkelbegriff, Verzerrungen bei Karten und das Rechnen mit krummen Maßstäben. Die Fläche wird nur in der Reserve angesprochen.",
+   "reduktion": "Gerechnet wird mit ganzen Zentimetern, Längen werden auf Zehner gerundet. Nicht behandelt werden Winkelbegriff, Verzerrungen bei Karten und das Rechnen mit krummen Maßstäben. Wie stark die Fläche dabei wächst, bleibt bewusst weg, weil hier nur Längen verglichen werden.",
    "methodik": "Zuerst verkleinern die Kinder, weil sie das messen und im Raum prüfen können; das Vergrößern dreht diesen Weg erst danach um. Die Karte steht am Schluss, weil ihre große Zahl sonst die Grundidee verdeckt. Statt fertiger Aufgaben am Blatt liefern die Dinge im Raum die Zahlen.",
    "diff": "Alle messen, zeichnen und deuten Maßstäbe. Basis erhält Gegenstände mit glatten Längen und vergrößert nur 2 : 1. Erweitert wählt selbst einen Maßstab, zeichnet 5 : 1 und sagt Längen voraus. Die Lehrkraft entscheidet nach der ersten Zeichnung, wer noch die Basisaufgabe bekommt.",
    "schwierig": "Kinder teilen nur eine Länge durch 10: beide Zeilen der Tabelle abhaken lassen. Sie vertauschen Bild und Wirklichkeit: an der Tafel Bild und Wirklichkeit zeigen lassen. Bei 1 : 25 000 bleiben sie bei Zentimetern stehen: erst 25 000 cm in 250 m umwandeln."
@@ -660,7 +669,7 @@
      "typ": "aufgabe",
      "anw": "Messt euren Gegenstand. Schreibt die Zahlen in die Tabelle und teilt durch 10.",
      "loesung": "Die Werte hängen vom Gegenstand ab.",
-     "niveau": 1,
+     "niveau": 0,
      "z": 0,
      "lin": ""
     },
@@ -700,7 +709,7 @@
      "typ": "aufgabe",
      "anw": "Zeichne im Maßstab 1 : 10. Ein Kästchen ist 1 cm lang. Schreibe den Namen nicht dazu.",
      "loesung": "",
-     "niveau": 2,
+     "niveau": 0,
      "z": 0,
      "lin": ""
     },
@@ -720,9 +729,9 @@
     },
     {
      "typ": "aufgabe",
-     "anw": "Zeichne den Radiergummi 2 : 1. Zeichne dann, wenn du kannst, die Büroklammer 5 : 1.",
-     "loesung": "Länge und Breite je mit 2 oder 5 malnehmen.",
-     "niveau": 2,
+     "anw": "Zeichne den Radiergummi im Maßstab 2 : 1. Zeichne dann ein zweites kleines Ding im Maßstab 2 : 1 oder die Büroklammer im Maßstab 5 : 1.",
+     "loesung": "Beispiel: Radiergummi 4 cm mal 2 cm wird 8 cm mal 4 cm. Büroklammer 3 cm lang wird 15 cm lang.",
+     "niveau": 0,
      "z": 0,
      "lin": ""
     },
@@ -741,7 +750,7 @@
      "typ": "aufgabe",
      "anw": "Karte 1 : 25 000. Fülle die Tabelle aus.",
      "loesung": "2 cm = 500 m, 4 cm = 1 km, 6 cm = 1 km 500 m, 10 cm = 2 km 500 m",
-     "niveau": 3,
+     "niveau": 0,
      "z": 0,
      "lin": ""
     },

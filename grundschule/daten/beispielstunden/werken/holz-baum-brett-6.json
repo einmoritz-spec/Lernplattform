@@ -24,7 +24,7 @@
      "subj": "Die Schülerinnen und Schüler",
      "bed": "an sechs echten Mustern",
      "mass": "mit den Namen der Namenkarte",
-     "inhalt": "Schnitthölzer",
+     "inhalt": "Holzformen",
      "op": "benennen"
     },
     "th": [
@@ -79,7 +79,7 @@
     "daw": "planen",
     "diff": {
      "an": true,
-     "basis": "mit Maßen von der Karte",
+     "basis": "mit Maßen aus der eigenen Messtabelle",
      "erw": "mit Begründung, warum diese Form zum Auftrag passt"
     }
    }
@@ -206,7 +206,7 @@
     "tz": [
      3
     ],
-    "lehrer": "Teilt Auftragskarten und Bestellzettel aus. Sagt: „Kunde zieht eine Karte und bestellt. Händler holt nur nach dem Zettel. Danach prüft ihr: Passt das Holz zum Auftrag?“\nHilft bei Unklarheiten nur mit einer Frage: „Steht alles im Zettel?“\nTauscht nach jeder Bestellung die Rollen.",
+    "lehrer": "Teilt Auftragskarten und Bestellzettel aus. Sagt: „Kunde zieht eine Karte und bestellt. Händler holt nur nach dem Zettel. Die Länge legt ihr selbst fest, geprüft werden dick und breit, denn alle Muster sind gleich kurz. Danach prüft ihr: Passt das Holz zum Auftrag?“\nHilft bei Unklarheiten nur mit einer Frage: „Steht alles im Zettel?“\nTauscht nach jeder Bestellung die Rollen.",
     "kinder": "Ziehen einen Auftrag, wählen die Form und schreiben Name, dick, breit und lang.\nDer Händler holt das Muster, prüft mit dem Lineal und fragt nach, wenn Angaben fehlen.\nWechseln die Rollen.",
     "medien": [
      {
@@ -237,7 +237,7 @@
     "teile": [
      {
       "n": "Basis",
-      "t": "Wählt aus zwei vorgegebenen Namen und nimmt die Maße von der Namenkarte oder dem Muster."
+      "t": "Wählt aus zwei vorgegebenen Namen und nimmt die die Maße aus der eigenen Messtabelle."
      },
      {
       "n": "Erweitert",
@@ -422,17 +422,17 @@
   ],
   "dida": {
    "exemplar": "Die sechs Muster stehen für die Handelsformen, nach denen Holz verkauft wird. Die Kinder lernen die Denkweise, eine Form am Querschnitt zu erkennen und sie mit Maßen zu beschreiben, sodass ein anderer Mensch genau das Richtige holen kann.",
-   "gegenwart": "Regalbretter, Zaunlatten, Balken im Dachboden und Holzstäbe zum Basteln kennen die Kinder. Wenn Eltern im Baumarkt Holz kaufen, hören sie oft Namen und Zahlen, ohne zu wissen, was sie bedeuten.",
-   "zukunft": "Beim Lesen einer Stückliste müssen die Kinder Teile am Namen und Maß unterscheiden. Sägen und Fügen planen sie erst sicher, wenn sie die Form richtig wählen. Auch die Lehre vom Sperrholz setzt das Vollholz als Gegenstück voraus.",
+   "gegenwart": "Regalbretter, Zaunlatten, Balken im Dachboden und Holzstäbe zum Basteln kennen die Kinder. Im Baumarkt stehen an den Holzregalen Namen und Zahlen, die sie erst deuten lernen.",
+   "zukunft": "Beim Lesen einer Stückliste müssen die Kinder Teile am Namen und Maß unterscheiden. Sägen und Fügen planen sie erst sicher, wenn sie die Form richtig wählen. Auch Sperrholz lässt sich später nur im Vergleich mit dem Vollholz beschreiben.",
    "struktur": "Die Länge bestimmt nicht, wie ein Holz heißt, sondern Dicke und Breite der Stirnseite. Aus dem Namen folgen die erlaubten Maße. Eine Bestellung ist erst eindeutig, wenn Name, dick, breit und lang genannt sind.",
    "zugang": "Ein absichtlich falsches Stück Holz macht die Lücke der Bestellung hörbar. Danach fühlen, umfahren und messen die Kinder die Muster und prüfen ihre Namen am eigenen Auftrag.",
-   "reduktion": "Ausgewählt sind sechs Formen mit kleinen Maßen in Millimetern. Bohle erscheint nur als Profi-Fall. Die Regeln zu Leiste, Vierkantstab und Rundstab sind eine vereinfachte Klassenregel, denn für die kleinen Stäbe liegt hier keine Norm zugrunde; die großen Formen folgen den Maßen aus der Fachquelle. Holzart, Preise und Holzfeuchte bleiben weg.",
+   "reduktion": "Ausgewählt sind sechs Formen mit kleinen Maßen in Millimetern. Bohle erscheint nur als Profi-Fall. Die Regeln zu Leiste, Vierkantstab und Rundstab sind eine vereinfachte Klassenregel, denn ihre Grenzen sind keine Norm; die Maße für Brett, Latte, Kantholz und Bohle sind dagegen fachlich belegt. Holzart, Preise und Holzfeuchte bleiben weg.",
    "methodik": "Die Kinder messen an echten Stücken, statt Bilder zu sortieren, weil der Querschnitt angefasst werden kann. Die Namenkarte führt in fester Reihenfolge durch die Fragen, damit kleine Stäbe nicht als Latten gezählt werden. Das Bestellspiel kommt erst nach der Sicherung, weil es die Namen schon braucht.",
-   "diff": "Alle prüfen Muster und bestellen. Basis vergleicht zuerst die Abdrücke nach der Form, nimmt Maße von der Karte und wählt aus zwei Namen. Erweitert löst die Profi-Fälle, erfindet einen Grenzfall und begründet jede Bestellung. Entschieden wird beim Messen: Wer die ersten zwei Muster sicher misst, erhält die Profi-Fälle.",
+   "diff": "Alle prüfen Muster und bestellen. Basis vergleicht zuerst die Abdrücke nach der Form, nimmt die Maße aus der eigenen Messtabelle und wählt aus zwei Namen. Erweitert löst die Profi-Fälle, erfindet einen Grenzfall und begründet jede Bestellung. Entschieden wird beim Messen: Wer die ersten zwei Muster sicher misst, erhält die Profi-Fälle.",
    "schwierig": "Kinder verwechseln dick und breit: an die Regel erinnern, dick ist die kleinere Seite. Ein Kind nennt jede lange Leiste Latte: Frage drei der Namenkarte stellen. Beim Messen wird nicht bei Null angelegt: das Lineal gemeinsam anlegen lassen."
   },
   "ziele": [
-   "Die Schülerinnen und Schüler können an sechs echten Mustern mit den Namen der Namenkarte Schnitthölzer benennen.",
+   "Die Schülerinnen und Schüler können an sechs echten Mustern mit den Namen der Namenkarte Holzformen benennen.",
    "Die Schülerinnen und Schüler können mit dem Lineal auf Millimeter genau Dicke und Breite der Stirnseite messen.",
    "Die Schülerinnen und Schüler können im Bestellspiel eindeutig Holz mit Name und Maßen bestellen."
   ]

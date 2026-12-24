@@ -243,8 +243,8 @@
     "tz": [
      3
     ],
-    "lehrer": "Zeigt: „Legt drei Blätter genau übereinander und faltet sie zusammen in der Mitte. Streicht den Falz fest.“\nHeftet an zwei Stationen mit dem Langarmhefter zweimal in den Falz, die Kinder warten zu viert.\nBittet: „Klebt den Regelzettel auf die erste Seite innen. Schreibt vorn Name und ‚Mein Lesetagebuch‘.“\nLiest die Regeln einmal vor und erklärt: „Danach wählt ihr selbst.“",
-    "kinder": "Falten, stehen beim Hefter an, kleben den Regelzettel ein.\nSchreiben die Titelseite, wer mag, malt ein Zeichen dazu.\nFragen: „Darf ich auch Comics eintragen?“",
+    "lehrer": "Zeigt: „Legt drei Blätter genau übereinander und faltet sie zusammen in der Mitte. Streicht den Falz fest.“\nGeht mit dem Langarmhefter von Tisch zu Tisch und heftet jedes Heft zweimal in den Falz. Sagt: „Wer noch wartet, schreibt schon mit Bleistift vorn seinen Namen.“\nBittet: „Klebt den Regelzettel auf die erste Seite innen. Schreibt vorn Name und ‚Mein Lesetagebuch‘.“\nLiest die Regeln einmal vor und erklärt: „Danach wählt ihr selbst.“",
+    "kinder": "Falten, halten ihr Heft am Platz bereit und kleben nach dem Heften den Regelzettel ein.\nSchreiben die Titelseite, wer mag, malt ein Zeichen dazu.\nFragen: „Darf ich auch Comics eintragen?“",
     "medien": [
      {
       "typ": "karten",
@@ -262,7 +262,7 @@
      "12 Minuten",
      "Faltet, heftet und gestaltet euer Tagebuch.",
      "Jedes Kind für sich",
-     "Vormachen, Lehrkraft am Hefter",
+     "Vormachen, Lehrkraft heftet am Platz",
      "Fertig, wenn Heft geheftet und Zettel eingeklebt ist.",
      "Lehrkraft prüft Heft und Zettel.",
      "Drei Blätter, Regelzettel"
@@ -459,7 +459,7 @@
   ],
   "material": "Je Kind: 3 Blätter A4 weiß, 1 Linienblatt zum Unterlegen, Klebestift, Lesezeichen, Stifte, eigenes Buch oder Buch aus der Klassenbücherei\n2 Langarmhefter mit Ersatzklammern\nListe für den Vorlesetag",
   "notizen": "Plan B\n– Kein Langarmhefter: Blätter an zwei Stellen im Falz lochen und mit Wollfaden binden.\n– Zeit knapp: Dreiergruppen kürzen, Fragen nach der Pause.\nErwartete Ergebnisse\n– Ein geheftetes Heft mit Regelzettel und erstem Eintrag, der mehr als den Inhalt enthält.\nSicherheit\n– Langarmhefter nur unter Aufsicht der Lehrkraft, Finger weg von der Klammerstelle.\nOrganisation\n– Einige Bücher bereitlegen für Kinder ohne Buch. Niemand muss ein Buch von zu Hause mitbringen.",
-  "sachanalyse": "Das Lesetagebuch\n– Im Lesetagebuch halten Kinder fest, was sie wann gelesen haben, und notieren ihre Leseeindrücke [[spin10 193]]\n– Die wichtigste Absicht ist, dass Kinder ihr eigenes Lesen überdenken und selbstständig mit Texten umgehen [[spin10 193]]\n– Die Hinweise dafür sollen offen bleiben, keine vorgedruckten Arbeitsblätter zum Ausfüllen [[spin10 193]]\n– Ein vorgeschlagener Handzettel verlangt Titel, Autorin oder Autor und nach jedem Lesen Datum und mindestens drei Sätze [[spin10 193]]\nWahlmöglichkeiten\n– Eine spannende, witzige, traurige oder verrückte Stelle abschreiben ist eine Möglichkeit [[spin10 194]]\n– Man kann eine Karte der Orte zeichnen, einen Comic malen oder einen Brief an eine Figur schreiben [[spin10 194]]\n– Man kann sich selbst ins Buch hineindenken und erzählen, was man zu den Figuren sagt und tun würde [[spin10 194]]\nBegleiten und nutzen\n– Manche Kinder fühlen sich von der Selbstständigkeit überfordert und brauchen ermunternde Unterstützung [[spin10 195]]\n– Einträge können zum Gesprächsanlass werden, etwa wenn an einem festen Wochentag drei Kinder vorlesen [[spin10 195]]\n– Das Begleitheft aus vorgegebenen Arbeitsblättern birgt die Gefahr, dass das Buch nur abgearbeitet wird [[spin10 195]]\n– Stille Lesestunden mit selbst gewähltem Buch sind eine Form der Leseanimation [[spin10 192]]\n– Kinder beschreiben ihre Lese- und Medienerfahrung zum Beispiel mit einem Lesetagebuch [[kmkdp22 18]]\n– Anschlussgespräche, Reflexion, Leseumfeld und Lesemotivation beeinflussen die Lesekompetenz maßgeblich [[lpdth26 23]]",
+  "sachanalyse": "Das Lesetagebuch\n– Im Lesetagebuch halten Kinder fest, was sie wann gelesen haben, und notieren ihre Leseeindrücke [[spin10 193]]\n– Die wichtigste Absicht ist, dass Kinder ihr eigenes Lesen überdenken und selbstständig mit Texten umgehen [[spin10 193]]\n– Die Hinweise dafür sollen offen bleiben, keine vorgedruckten Arbeitsblätter zum Ausfüllen [[spin10 193]]\n– Ein vorgeschlagener Handzettel verlangt Titel, Autorin oder Autor und Verlag sowie nach jedem Lesen Datum und mindestens drei Sätze [[spin10 193]]\nWahlmöglichkeiten\n– Eine spannende, witzige, traurige oder verrückte Stelle abschreiben ist eine Möglichkeit [[spin10 194]]\n– Man kann eine Karte der Orte zeichnen, einen Comic malen oder einen Brief an eine Figur schreiben [[spin10 194]]\n– Man kann sich selbst ins Buch hineindenken und erzählen, was man zu den Figuren sagt und tun würde [[spin10 194]]\nBegleiten und nutzen\n– Manche Kinder fühlen sich von der Selbstständigkeit überfordert und brauchen ermunternde Unterstützung [[spin10 195]]\n– Einträge können zum Gesprächsanlass werden, etwa wenn an einem festen Wochentag drei Kinder vorlesen [[spin10 195]]\n– Das Begleitheft aus vorgegebenen Arbeitsblättern birgt die Gefahr, dass das Buch nur abgearbeitet wird [[spin10 195]]\n– Stille Lesestunden mit selbst gewähltem Buch sind eine Form der Leseanimation [[spin10 192]]\n– Kinder beschreiben ihre Lese- und Medienerfahrung zum Beispiel mit einem Lesetagebuch [[kmkdp22 18]]\n– Anschlussgespräche, Reflexion, Leseumfeld und Lesemotivation beeinflussen die Lesekompetenz maßgeblich [[lpdth26 23]]",
   "lernvoraussetzungen": "Die Kinder lesen kurze Bücher still und schreiben einzelne Sätze. Ein Lesetagebuch kennen nicht alle.",
   "lv": {
    "vw": [
@@ -515,7 +515,7 @@
      "art": "material"
     },
     {
-     "t": "Heftstationen an zwei Tischen einrichten",
+     "t": "Die Lehrkraft heftet reihum an den Tischen, niemand steht an",
      "art": "orga"
     }
    ],
@@ -524,7 +524,7 @@
   },
   "vorher": [
    {
-    "t": "Kinder bitten, ein Buch mitzubringen, das sie gerade lesen oder lesen möchten",
+    "t": "Kinder bitten: Wer mag, bringt ein Buch mit, das er gerade liest oder lesen möchte",
     "tage": 3
    },
    {
@@ -646,7 +646,7 @@
     "art": "karten",
     "gr": "streifen",
     "stufe": "basis",
-    "saetze": 6,
+    "saetze": 8,
     "liste": [
      {
       "v": "Ich habe gelacht, weil …",
@@ -706,13 +706,13 @@
   },
   "dida": {
    "exemplar": "Dieses Tagebuch steht für eine Form des Lesens, die etwas zurückfragt: Was macht der Text mit mir? Die sechs Wege sind Beispiele für das, was man mit jedem Buch tun kann, auch mit einem Sachbuch oder einem Hörbuch.",
-   "gegenwart": "Viele Drittklässlerinnen und Drittklässler lesen Reihen oder Comics, reden aber selten darüber, was sie dabei denken. Ein eigenes Heft, in das man zeichnen oder schreiben darf, gibt dieser Lektüre einen sichtbaren Ort.",
+   "gegenwart": "Reihen, Comics und Hörbücher gehören für viele Kinder dieses Alters zum Alltag. Was sie dabei denken, bleibt leicht unausgesprochen. Ein eigenes Heft, in das man zeichnen oder schreiben darf, gibt diesen Gedanken einen sichtbaren Ort.",
    "zukunft": "Die Gewohnheit, Gedanken zum Gelesenen festzuhalten, trägt Buchvorstellungen, Lesekonferenzen und später das Belegen von Deutungen an Textstellen. Auch das Ziel, selbstständig ein Tagebuch zu führen, wird von hier aus weitergeführt.",
    "struktur": "Zu einem Eintrag gehören ein Erlebnis beim Lesen, eine Art, es festzuhalten, und eine Stelle im Buch. Die Art hängt davon ab, was man erlebt hat. Fehlt das Erlebnis, bleibt nur die Inhaltsangabe. Fehlt die Stelle, weiß man nicht, worauf man sich bezieht.",
    "zugang": "Der Vergleich von „War gut“ mit einem erzählenden Eintrag macht sofort sichtbar, was fehlt. Die Situationskarten holen das eigene Lesen hinein, weil fast jedes Kind sich schon gegruselt oder gewundert hat.",
-   "reduktion": "Ausgewählt sind sechs Wege und wenige Regeln. Buchkritik, Autorenrecherche und Lesemappe bleiben weg. Der Verlag, der zu einem vollständigen Eintrag gehören kann, wird für diese Stunde nicht verlangt, damit der Gedanke im Mittelpunkt bleibt.",
+   "reduktion": "Ausgewählt sind sechs Wege und wenige Regeln. Buchkritik, Autorenrecherche und Lesemappe bleiben weg. Der Verlag, den man auch notieren kann, wird für diese Stunde nicht verlangt, damit der Gedanke im Mittelpunkt bleibt.",
    "methodik": "Zuerst der Kontrast, dann die Auswahl, dann das Heft, dann das Lesen, zuletzt der Eintrag. Die Karten sind lose und nicht als Liste auf einem Blatt, weil die Kinder sie neu ordnen und ziehen. Bewusst gibt es kein Ausfüllblatt, weil ein vorgedrucktes Feld die Wahl abnimmt.",
-   "diff": "Alle vergleichen, wählen, lesen und tragen ein. Basis hat drei Wahlkarten mit Bildzeichen, vorgefaltete Blätter, ein kurzes Buch und Satzanfänge. Erweitert verbindet zwei Arten und begründet die Wahl. Entschieden wird beim Lesen: Wer nach fünf Minuten noch nicht gelesen hat, bekommt ein kürzeres Buch.",
+   "diff": "Alle vergleichen, wählen, lesen und tragen ein. Basis ordnet drei Situationen mit Hilfe der Bildzeichen zu und hat vorgefaltete Blätter, ein kurzes Buch und Satzanfänge. Erweitert verbindet zwei Arten und begründet die Wahl. Entschieden wird beim Lesen: Wer nach fünf Minuten noch nicht gelesen hat, bekommt ein kürzeres Buch.",
    "schwierig": "Kinder schreiben den Inhalt nach statt eigene Gedanken: fragen „Was hast du dabei gedacht?“ und einen Satz mit „Ich“ ergänzen lassen. Einige finden keine Stelle: die letzte gelesene Seite aufschlagen und gemeinsam eine wählen. Manche halten das Heft für Hausaufgabe und lassen es liegen: den Vorlesetag fest im Plan halten."
   },
   "ziele": [

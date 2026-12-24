@@ -266,7 +266,7 @@
      },
      {
       "n": "Erweitert",
-      "t": "Bearbeitet alles und entscheidet bei eu und äu auch ohne Verwandtenvorgabe."
+      "t": "Bearbeitet alles und entscheidet bei ä oder e und äu oder eu auch ohne Verwandtenvorgabe."
      }
     ]
    },
@@ -334,8 +334,8 @@
    }
   ],
   "material": "18 Basiskarten und 6 Karten mit Wechsel der Wortart (je 1 Satz, 24 Karten)\n3 Stolperkarten, 1 Schachtel „Merkkiste“\n1 Wäscheleine, 24 Wäscheklammern\n24 Arbeitsblätter, 1 Lösungsblatt an der Tafel",
-  "notizen": "Plan B\n– Kein Platz für die Suche: Die Karten im Sitzkreis verteilen und Verwandte aufstehen lassen.\n– Zu unruhig: Jedes Paar bekommt vier Karten zum Sortieren.\nErwartete Ergebnisse\n– Aufgabe 1: Wälder, Gäste, Kämme, Läuse.\n– Aufgabe 2: Sträuße, Leute, Freund, läuft.\nOrganisation\n– Karten in der richtigen Zahl abzählen: 9 Paare Basis und 3 Paare Erweitert sind 24 Karten. Bei weniger Kindern Paare herausnehmen, niemals nur eine Karte.\n– Leine auf Augenhöhe spannen, Stolperfallen vermeiden.",
-  "sachanalyse": "Die Verwandtenregel\n– Man schreibt ä oder äu, wenn es ein verwandtes Wort mit a oder au gibt, sonst e oder eu [[betzdroll20 76]]\n– Innerhalb derselben Wortart wie Haus und Häuser fällt das möglicherweise leichter als mit Wechsel der Wortart wie warm und wärmen [[betzdroll20 76]]\n– Äu wird statt eu geschrieben, wenn es eine Grundform mit au gibt, etwa Häuser wegen Haus [[rdrreg]]\nGrenzen\n– Für manche Wörter wie Bär, Mädchen oder Säule ist die Suche nach einem Verwandten kaum möglich [[betzdroll20 75–76]]\n– Wenige Wörter schreibt man ausnahmsweise mit äu, etwa Säule und täuschen [[rdrreg]]\nIm Schriftsystem\n– Gleiche Wortbausteine werden auch bei veränderter Lautung möglichst gleich geschrieben [[betzdroll20 73–74]]\n– Wer Beume schreibt, dem hilft in der Regel das Ableiten [[betzdroll20 161–162]]\n– Ableiten gehört neben Mitsprechen und Verlängern zu den Strategien [[lpdlsa26 17]]\n– Beim Nachdenken fragt man nach einem verwandten Wort mit a oder au, etwa länger wegen lang [[gwb 203]]",
+  "notizen": "Plan B\n– Kein Platz für die Suche: Die Karten im Sitzkreis verteilen und Verwandte aufstehen lassen.\n– Zu unruhig: Jedes Paar bekommt vier Karten zum Sortieren.\nErwartete Ergebnisse\n– Aufgabe 1: Wälder, Gäste, Kämme, Läuse.\n– Aufgabe 2: Felder, Hälse, Sträuße, Leute, Freund, läuft.\nOrganisation\n– Karten in der richtigen Zahl abzählen: 9 Paare Basis und 3 Paare Erweitert sind 24 Karten. Bei weniger Kindern Paare herausnehmen, niemals nur eine Karte.\n– Leine auf Augenhöhe spannen, Stolperfallen vermeiden.",
+  "sachanalyse": "Die Verwandtenregel\n– Man schreibt ä oder äu, wenn es ein verwandtes Wort mit a oder au gibt, sonst e oder eu [[betzdroll20 76]]\n– Innerhalb derselben Wortart wie Haus und Häuser fällt das möglicherweise leichter als mit Wechsel der Wortart wie warm und wärmen [[betzdroll20 76]]\n– Äu wird statt eu geschrieben, wenn es eine Grundform mit au gibt, etwa Häuser wegen Haus [[rdrreg]]\nGrenzen\n– Für manche Wörter wie Bär oder Mädchen ist die Suche nach einem Verwandten kaum möglich [[betzdroll20 75–76]]\n– Wenige Wörter schreibt man ausnahmsweise mit äu, etwa Säule und täuschen [[rdrreg]]\nIm Schriftsystem\n– Gleiche Wortbausteine werden auch bei veränderter Lautung möglichst gleich geschrieben [[betzdroll20 73–74]]\n– Wer Beume schreibt, dem hilft in der Regel das Ableiten [[betzdroll20 161–162]]\n– Ableiten gehört neben Mitsprechen und Verlängern zu den Strategien [[lpdlsa26 17]]\n– Beim Nachdenken fragt man nach einem verwandten Wort mit a oder au, etwa länger wegen lang [[gwb 203]]",
   "lernvoraussetzungen": "Die Kinder kennen Selbstlaute, Umlaute und Einzahl und Mehrzahl. Sie bewegen sich leise im Raum.",
   "lv": {
    "vw": [
@@ -496,7 +496,7 @@
       "v": "kalt"
      },
      {
-      "v": "kälter"
+      "v": "die Kälte"
      },
      {
       "v": "der Traum"
@@ -557,13 +557,13 @@
   },
   "dida": {
    "exemplar": "Haus und Häuser stehen für die ganze Gruppe der Wörter, deren Schreibung aus der Verwandtschaft folgt. Wer hier gelernt hat, nach dem Verwandten zu fragen, hat eine Probe für viele Wörter, nicht nur für diese.",
-   "gegenwart": "Zweitklässler schreiben Häuser, Bäume, Äpfel und Hände in Geschichten und Listen. Beume oder Hende gehören zu den typischen Unsicherheiten.",
+   "gegenwart": "Zweitklässler schreiben Häuser, Bäume, Äpfel und Hände in Geschichten und Listen. Wer sich nur auf das Ohr verlässt, schreibt hier leicht Beume oder Hende.",
    "zukunft": "Das Fragen nach dem Stamm trägt später das Verlängern, die Wortfamilien und das Nachschlagen. Auch bei unbekannten Wörtern gehen die Kinder auf die Suche nach einem Verwandten.",
    "struktur": "Das ä hängt am a, das äu am au. Die Verbindung läuft über den Wortstamm: Grundform und abgeleitetes Wort gehören zusammen. Wo keine Verbindung zu finden ist, gilt das Merken.",
    "zugang": "Bäume und Leute klingen gleich und werden verschieden geschrieben. Das Kind erlebt sofort, dass das Ohr nicht reicht. Die Leine macht Familien sichtbar und anfassbar.",
    "reduktion": "Ausgewählt sind Wörter mit deutlicher Verwandtschaft. Ausnahmen wie Eltern, Lärm oder Fremdwörter bleiben weg. Die Merkkiste nennt nur drei Fälle, damit die Regel nicht unter Ausnahmen verschwindet.",
    "methodik": "Die Kinder finden zuerst Paare, dann erst den Tipp. So kommt die Regel aus den Wörtern. Ein Merksatz an der Tafel am Anfang würde das Suchen überflüssig machen.",
-   "diff": "Alle suchen, hängen auf, üben und befragen die Merkkiste. Basis hat Einzahl und Mehrzahl und Lücken mit vorgegebenen Verwandten. Erweitert sucht über die Wortart hinweg und entscheidet bei eu und äu allein. Die Zuteilung richtet sich nach der Lesesicherheit.",
+   "diff": "Alle suchen, hängen auf, üben und befragen die Merkkiste. Basis hat Einzahl und Mehrzahl und Lücken mit vorgegebenen Verwandten. Erweitert sucht über die Wortart hinweg und entscheidet bei ä oder e und äu oder eu allein. Die Zuteilung richtet sich nach der Lesesicherheit.",
    "schwierig": "Ein Kind paart nur nach dem Klang, etwa Maus mit Bäume: Beide Wörter laut sprechen und fragen, ob sie dasselbe meinen. Kinder nennen Bär und Bar: Die Bedeutung klären, beide haben nichts miteinander zu tun. Ein Kind schreibt Hende: Zuerst Hand sagen lassen, dann korrigieren."
   },
   "ziele": [
@@ -604,8 +604,8 @@
     },
     {
      "typ": "lueckentext",
-     "anw": "eu oder äu? Frag nach dem Verwandten.",
-     "text": "die Str[äu]ße · die L[eu]te\nder Fr[eu]nd · er l[äu]ft",
+     "anw": "ä oder e? äu oder eu? Frag nach dem Verwandten.",
+     "text": "die F[e]lder · die H[ä]lse\ndie Str[äu]ße · die L[eu]te\nder Fr[eu]nd · er l[äu]ft",
      "speicher": false,
      "laenge": "gleich",
      "niveau": 2

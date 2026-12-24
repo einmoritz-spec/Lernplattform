@@ -185,7 +185,7 @@
      },
      {
       "n": "Erweitert",
-      "t": "Sortiert alle sechs, begründet jede Karte und schreibt je einen eigenen Satz für Wetter und Klima auf die Rückseite eines Zettels."
+      "t": "Sortiert alle sechs, begründet jede Karte und schreibt je einen eigenen Satz für Wetter und für Klima auf einen Zettel."
      }
     ]
    },
@@ -204,7 +204,7 @@
     "tz": [
      2
     ],
-    "lehrer": "Projiziert zuerst die Kurve der Welttemperatur seit 1880 und lässt nur beschreiben: „Was fällt dir auf?“\nFragt: „Geht die Linie immer nach oben?“ und zeigt die Zacken.\nVerteilt Aufgabe 2 und 3: „Klärt erst: Was steht unten, was links? Lest dann die Werte.“\nFragt: „Zwei Säulen stehen für 30 Jahre, eine für ein Jahr. Wo ist der Unterschied?“\nFasst zusammen: „Der Durchschnitt aus 30 Jahren ist gestiegen.“",
+    "lehrer": "Projiziert zuerst die Kurve der Welttemperatur seit 1880, sagt: „Diese Linie gilt für die ganze Erde.“ und lässt nur beschreiben: „Was fällt dir auf?“\nFragt: „Geht die Linie immer nach oben?“ und zeigt die Zacken.\nSagt: „Jetzt schauen wir nur auf Deutschland.“ Gibt Aufgabe 2 und 3 auf: „Klärt erst: Was steht unten, was links? Lest dann die Werte.“\nFragt: „Zwei Säulen stehen für 30 Jahre, eine für ein Jahr. Wo ist der Unterschied?“\nFasst zusammen: „Der Durchschnitt aus 30 Jahren ist gestiegen.“",
     "kinder": "Beschreiben die Kurve: „Es geht hoch und runter, aber insgesamt nach oben.“\nLesen im Diagramm ab: 8,2 Grad und 9,3 Grad, rechnen 1,1 Grad Unterschied.\nSagen: „2025 ist nur ein Jahr. Das zählt nicht so wie 30 Jahre.“",
     "medien": [
      {
@@ -217,7 +217,7 @@
       "name": "Blatt, Aufgabe 2 und 3"
      }
     ],
-    "kommentar": "Die Kurve zeigt Auf und Ab, die beiden Säulen zeigen die Richtung im Sinn der Klimadefinition. Die dritte Säule verhindert, dass ein einzelnes Jahr als Beweis gilt.",
+    "kommentar": "Herr Brr spricht von der ganzen Erde, deshalb kommt zuerst die Weltkurve mit ihrem Auf und Ab. Die beiden Säulen zeigen dann für Deutschland die Richtung im Sinn der Klimadefinition. Die dritte Säule verhindert, dass ein einzelnes Jahr als Beweis gilt.",
     "auftrag": [
      "12 Minuten",
      "Lies das Diagramm und vergleiche.",
@@ -253,7 +253,7 @@
      3,
      4
     ],
-    "lehrer": "Zeigt die Sprechblase wieder: „Antwortet ihm jetzt mit einem Beweis aus der Stunde.“\nNennt die Folgen: „Hitze und Starkregen kommen häufiger vor. Auch der Meeresspiegel steigt.“\nLegt die Handlungskarten aus: „Was kann unsere Klasse tun?“\nHilft Paaren mit dem Satzanfang: „Ein kalter Tag ist …, das Klima ist …“",
+    "lehrer": "Zeigt die Sprechblase wieder: „Antwortet ihm jetzt mit einem Beweis aus der Stunde.“\nNennt die Folgen: „Hitze und Starkregen kommen häufiger vor. Auch der Meeresspiegel steigt.“\nErklärt kurz, warum Handeln hilft: „Für Heizung, Autos und Strom wird oft Kohle, Öl oder Gas verbrannt. Die Gase davon halten Wärme zurück.“\nLegt die Handlungskarten aus: „Was kann unsere Klasse tun?“\nHilft Paaren mit dem Satzanfang: „Ein kalter Tag ist …, das Klima ist …“",
     "kinder": "Schreiben die Antwort in Aufgabe 4 und nennen etwas, das sie tun können.\nLesen sie dem Partnerkind vor und prüfen: „Kommt das Wort Durchschnitt vor?“",
     "medien": [
      {
@@ -344,7 +344,7 @@
    "kommentar": "Die Kinder sehen einen Grund, warum eine wärmere Erde Folgen hat. Die Reserve passt, wenn die Antworten früh stehen. Ohne sie ist das Ziel erreicht."
   },
   "material": "1 Bild oder Zeichnung von Herrn Brr mit Sprechblase, Projektor mit Kurve der Welttemperatur seit 1880, 24 Klebepunkte, Zielscheibe an der Tafel\nJe Paar (12 Paare): 1 Satz Satzkarten, Überschriften, Handlungskarten\nJe Kind: Blatt „Heute friert es“\nFür die Reserve: 1 PET-Flasche 0,5 l, Strohhalm, Knete, Lebensmittelfarbe, 1 Schüssel, sehr warmes Leitungswasser",
-  "notizen": "Plan B\n– Keine Projektion: die Kurve an der Tafel mit Zacken und Aufwärtstrend skizzieren und auf die Säulen umsteigen.\n– Zeit knapp: nur vier Satzkarten, Aufgabe 4 mündlich.\nErwartetes Ergebnis\n– Wetter: Dienstag, Reif, Sturm morgen. Klima: die drei Sätze über viele Jahre.\n– Unterschied der 30-Jahre-Säulen: 1,1 Grad.\nSicherheit und Organisation\n– Keine Familie bewerten oder beschämen: gefragt ist, was die Klasse tun kann.\n– Wird eine Sorge geäußert, ernst nehmen und auf das verweisen, was Menschen tun.\n– Reserve: Sehr warmes Wasser gießt nur die Lehrkraft.",
+  "notizen": "Plan B\n– Keine Projektion: die Kurve ausgedruckt in die Mitte legen.\n– Zeit knapp: nur vier Satzkarten, Aufgabe 4 mündlich.\nErwartetes Ergebnis\n– Wetter: Dienstag, Reif, Sturm morgen. Klima: die drei Sätze über viele Jahre.\n– Unterschied der 30-Jahre-Säulen: 1,1 Grad.\nSicherheit und Organisation\n– Keine Familie bewerten oder beschämen: gefragt ist, was die Klasse tun kann.\n– Wird eine Sorge geäußert, ernst nehmen und auf das verweisen, was Menschen tun.\n– Reserve: Sehr warmes Wasser gießt nur die Lehrkraft.",
   "sachanalyse": "Wetter und Klima\n– Wetter ist der Zustand der Atmosphäre zu einem bestimmten Zeitpunkt an einem Ort und wird durch Wetterelemente gekennzeichnet [[dwdwe]]\n– Für das Klima wird ein Zeitraum von mindestens 30 Jahren empfohlen [[uiukw]]\n– Wetter ist eher kurzfristig und örtlich begrenzt, Klima umfasst einen Zeitraum von etwa 30 Jahren, der Unterschied ist Kindern häufig nicht bekannt [[rohen20 123]]\nTemperatur und Ursachen\n– Deutschland hatte 2025 eine Mitteltemperatur von 10,1 °C, im Mittel 1961 bis 1990 waren es 8,2 °C, im Mittel 1991 bis 2020 9,3 °C [[dwdjahr25]]\n– Klimaschwankungen gab es in der Erdgeschichte immer, auffällig ist heute die rasante Geschwindigkeit [[rohen20 124]]\n– Mit der Industrialisierung stieg der Gehalt an Kohlenstoffdioxid und mit ihm die Erwärmung [[rohen20 124]]\nFolgen\n– Bereits heute sind vielfältige Folgen des Klimawandels spürbar [[uiukw]]\n– Der Meeresspiegel ist seit 1900 um etwa 20 cm gestiegen, durch schmelzendes Landeis und sich ausdehnendes Wasser [[rohen20 128]]\nKinder\n– In einer Studie kannten 9 von 20 befragten Drittklässlern den Begriff Klimawandel nicht, andere erklärten lange Ursachenketten [[rohen20 118]]",
   "lernvoraussetzungen": "Die Kinder beschreiben Wetter mit Sonne, Regen, Wind und Temperatur, lesen Säulendiagramme und Zahlen mit Komma. Vom Klimawandel haben viele schon gehört.",
   "lv": {
@@ -408,7 +408,7 @@
   },
   "vorher": [
    {
-    "t": "Eine aktuelle Kurve der weltweiten Durchschnittstemperatur seit 1880 (zum Beispiel NASA, Deutscher Wetterdienst oder Umweltbundesamt) heraussuchen und die Projektion testen",
+    "t": "Eine aktuelle Kurve der weltweiten Durchschnittstemperatur seit 1880 (zum Beispiel NASA, Deutscher Wetterdienst oder Umweltbundesamt) heraussuchen, einmal ausdrucken und die Projektion testen",
     "tage": 3
    },
    {
@@ -500,7 +500,7 @@
     "id": "k4",
     "name": "Tafelbild",
     "art": "text",
-    "text": "Wetter oder Klima?\n\nWetter:   heute, hier, kann morgen anders sein\nKlima:    Durchschnitt über mindestens 30 Jahre\n\nDeutschland:   1961 bis 1990:  8,2 Grad\n               1991 bis 2020:  9,3 Grad\n\nEin kalter Tag ist Wetter.\nDer Durchschnitt über viele Jahre ist gestiegen."
+    "text": "Wetter oder Klima?\n\nWetter:   heute, hier, kann morgen anders sein\nKlima:    Durchschnitt über mindestens 30 Jahre\n\nGanze Erde:    seit 1880 mit Auf und Ab wärmer geworden\nDeutschland:   1961 bis 1990:  8,2 Grad\n               1991 bis 2020:  9,3 Grad\n\nEin kalter Tag ist Wetter.\nDer Durchschnitt über viele Jahre ist gestiegen.\n\nSatzanfänge:\nUnten steht …\nDie zweite Säule ist …\nEin kalter Tag ist …, das Klima ist …"
    },
    {
     "id": "k5",
@@ -555,7 +555,7 @@
    "zukunft": "Wer Wetter und Klima trennen kann, liest später Diagramme zu Klima und Umwelt kritischer und versteht, warum über lange Zeiträume gemittelt wird.",
    "struktur": "Wetter beschreibt einen Zeitpunkt, Klima einen Durchschnitt über viele Jahre. Einzelne Jahre schwanken um diesen Durchschnitt. Ein kalter Tag ändert den Durchschnitt nur minimal, die lange Reihe zeigt die Richtung.",
    "zugang": "Der Satz eines erfundenen Mannes fordert Widerspruch oder Zustimmung heraus. Karten machen die Zeiträume greifbar, die Säulen machen die Zahlen sichtbar.",
-   "reduktion": "Ausgewählt sind Deutschland, zwei Durchschnitte und ein Jahr. Treibhauseffekt und Ursachen werden nicht vertieft. „Durchschnitt“ wird als gleiches Verteilen erklärt, was für Klasse 4 genügt.",
+   "reduktion": "Ausgewählt sind für Deutschland zwei Durchschnitte und ein Jahr, die Weltkurve wird nur beschrieben. Zu den Ursachen fällt ein Satz über Kohle, Öl und Gas, damit die Handlungen begründet werden können. „Durchschnitt“ wird als gleiches Verteilen erklärt, was für Klasse 4 genügt.",
    "bildung": "Die Kinder erfahren, dass man große Zusammenhänge nicht an einem Tag ablesen kann. Sie erleben, dass ihre Meinung mit Daten besser wird und dass sie selbst etwas beitragen können.",
    "lernaufgabe": "„Herr Brr sagt: Heute friert es, also wird die Erde nicht wärmer. Antworte ihm mit Beweis.“ Die Aufgabe zwingt, Wetter und Klima zu verbinden und eine Zahl zu nutzen.",
    "momente": "Beim Sortieren: Nennt das Kind den Zeitraum als Grund? Beim Diagramm: Vergleicht es die 30-Jahre-Säulen oder nur das Jahr 2025? In der Antwort: Steht „Durchschnitt“ sinnvoll darin?",
@@ -625,8 +625,8 @@
     },
     {
      "typ": "aufgabe",
-     "anw": "Antworte Herrn Brr mit „weil“. Nenne auch etwas, das du für das Klima tun kannst.",
-     "loesung": "Zum Beispiel: Ein kalter Tag ist Wetter. Das Klima ist der Durchschnitt aus 30 Jahren, und er ist gestiegen, weil … Ich lüfte kurz statt lange.",
+     "anw": "Antworte Herrn Brr mit „weil“. Nenne auch etwas, das du für das Klima tun kannst, und warum es hilft.",
+     "loesung": "Zum Beispiel: Ein kalter Tag beweist nichts, weil er nur Wetter ist. Das Klima ist der Durchschnitt aus 30 Jahren, und der ist gestiegen. Ich lüfte kurz, dann wird weniger geheizt.",
      "niveau": 3,
      "z": 3,
      "lin": "4"

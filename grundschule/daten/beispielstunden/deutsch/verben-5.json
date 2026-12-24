@@ -184,7 +184,7 @@
     "teile": [
      {
       "n": "Basis",
-      "t": "Beginnt mit sechs Karten (malen, kaufen, simsen, fahren, singen, lesen) und spricht jedes Verb in einem Satz „Gestern … er …“."
+      "t": "Beginnt mit sechs Karten (malen, kaufen, simsen, fahren, singen, bringen) und spricht jedes Verb in einem Satz „Gestern … er …“."
      },
      {
       "n": "Erweitert",
@@ -207,7 +207,7 @@
     "tz": [
      3
     ],
-    "lehrer": "Zeigt drei Plätze an der Tafel: „nur -te“, „Selbstlaut wechselt“, „beides“.\nSagt: „Legt eure Karten in drei Haufen und schreibt dann auf euer Blatt.“\nFragt beim Rundgang: „Was ist bei singen anders als bei malen? Und bei bringen?“\nBittet: „Sucht, welche Verben so ähnlich klingen wie singen, sang.“",
+    "lehrer": "Schreibt drei Gruppen an die Tafel: „1 nur -te“, „2 Selbstlaut wechselt“, „3 beides“.\nSagt: „Legt eure Karten in drei Haufen und schreibt dann auf euer Blatt.“\nFragt beim Rundgang: „Was ist bei singen anders als bei malen? Und bei bringen?“\nBittet: „Sucht, welche Verben so ähnlich klingen wie singen, sang.“",
     "kinder": "Sortieren und begründen: „Bei malen bleibt das a, bei singen wird aus i ein a.“\nFüllen die Tabelle aus.\nStellen fest: „bringen hat -te und trotzdem ein neues a.“\nFinden Reihen: singen–sang, finden–fand, trinken–trank.",
     "medien": [
      {
@@ -235,7 +235,7 @@
     "teile": [
      {
       "n": "Basis",
-      "t": "Löst Aufgabe 1 mit den sechs Verben der ersten Runde. Spricht jedes Verb in einem „Gestern …“-Satz."
+      "t": "Löst Aufgabe 1 mit den sechs Verben der ersten Runde (lesen und laufen bleiben weg). So ist jede der drei Gruppen dabei. Spricht jedes Verb in einem „Gestern …“-Satz."
      },
      {
       "n": "Erweitert",
@@ -258,8 +258,8 @@
      3,
      4
     ],
-    "lehrer": "Legt drei Überschriften an die Tafel: „Die Regel“, „Die Eigenwilligen“, „Die Doppelten“.\nBittet Paare, je eine Karte anzuheften und zu begründen.\nFragt: „Was haben simsen und flumsen gemeinsam?“\nFragt: „Warum ist es bei den neuen Wörtern so einfach, bei sang nicht?“\nHält den Satz der Kinder fest: „Neue Verben nehmen fast immer -te. Die Eigenwilligen merken wir uns.“",
-    "kinder": "Heften ihre Karte an: „bringen gehört zu den Doppelten, weil es -te hat und ein a.“\nErgänzen: „Neue Wörter wie simsen haben die Regel.“\nVermuten: „Die alten Wörter sagt man so oft, dass man sie nicht ändert.“\nFormulieren den Merksatz mit.",
+    "lehrer": "Gibt den drei Gruppen an der Tafel Namen: 1 „Die Regel“, 2 „Die Eigenwilligen“, 3 „Die Doppelten“.\nRuft Paare auf: Sie heften eine Karte dazu und begründen. Die Gestern-Form schreibt die Lehrkraft groß daneben.\nBittet die anderen anzuknüpfen: „Ich sehe das auch so, weil …“ oder „Das gehört woanders hin, weil …“.\nFragt: „Was haben simsen und flumsen gemeinsam?“\nFragt: „Warum ist es bei den neuen Wörtern so einfach, bei sang nicht?“\nHält den Satz der Kinder fest: „Neue Verben nehmen fast immer -te. Die Eigenwilligen und die Doppelten merken wir uns.“\nSagt: „Fachleute nennen die erste Gruppe regelmäßig, die beiden anderen unregelmäßig.“",
+    "kinder": "Heften ihre Karte an: „bringen gehört zu den Doppelten, weil es -te hat und ein a.“\nKnüpfen an: „Ich sehe das auch so, weil brachte hinten ein -te hat.“\nErgänzen: „Neue Wörter wie simsen haben die Regel.“\nVermuten: „Die alten Wörter sagt man so oft, dass man sie nicht ändert.“\nFormulieren den Merksatz mit.",
     "medien": [
      {
       "typ": "karten",
@@ -302,7 +302,7 @@
    }
   ],
   "material": "Verbkarten für 12 Paare (k1)\n12 Wörterbücher mit Wörterliste\n24 kleine Zettel, Stifte, Klebestreifen oder Magnete",
-  "notizen": "Plan B\n– Wörterbuch zeigt die Gestern-Form nicht: nur die Prüfkarte verwenden.\n– Zeit knapp: nur Aufgabe 1, Aufgabe 2 mündlich in der Konferenz.\n\nErwartete Ergebnisse\n– Viele Kinder sprechen im Alltag im Perfekt. Bei „Er …“ helfen Sätze wie „Es war einmal …“. „bringte“ und „lesste“ als Vermutung stehen lassen und am Ende prüfen.\n\nOrganisation\n– Karten nach der Stunde in Umschlägen aufheben, sie eignen sich für die Wiederholung.\n– Kinder mit anderer Familiensprache dürfen die Form in ihrer Sprache nennen. Niemand muss.",
+  "notizen": "Plan B\n– Wörterbuch zeigt die Gestern-Form nicht: nur die Prüfkarte verwenden.\n– Zeit knapp: nur Aufgabe 1, Aufgabe 2 mündlich in der Konferenz.\n\nErwartete Ergebnisse\n– Zu Aufgabe 2 passen: fand, trank, sprang. Weitere Formen: lachte, tanzte, chillte, dachte, rannte, rief, schrieb.\n– Viele Kinder sprechen im Alltag im Perfekt. Bei „Er …“ helfen Sätze wie „Es war einmal …“. „bringte“ und „lesste“ als Vermutung stehen lassen und am Ende prüfen.\n\nOrganisation\n– Karten nach der Stunde in Umschlägen aufheben, sie eignen sich für die Wiederholung.\n– Kinder mit anderer Familiensprache dürfen die Form in ihrer Sprache nennen. Niemand muss.",
   "sachanalyse": "Die Regel\n– Regelmäßige Verben bilden das Präteritum aus Wortstamm und den Endungen -te, -test, -te, -ten, -tet, -ten [[gsg 44]]\n– Die schwach gebildeten Verben sind der Normalfall im Deutschen [[grschw]]\n– Neu gebildete Verben wie simsen oder zappen werden schwach gebeugt [[grschw]]\n– Neue Wörter wie mailen oder googeln kommen normalerweise als schwache Verben in die Sprache [[grzahl]]\nDie Eigenwilligen\n– Bei starken Verben kann sich der Stammvokal im Präteritum ändern, wie bei sprechen, sprach [[grschw]]\n– Starke Verben werden sehr häufig gebraucht, obwohl es nur etwa 170 einfache starke Verben gibt [[grstark]]\n– Im Mittelhochdeutschen gab es 349 starke Verben, heute sind es 169 [[grzahl]]\n– Bei backen gibt es beide Formen, backte und buk [[grzahl]]\n– Einige Verben haben die Endung -te und wechseln auch den Stamm, wie bringen, brachte [[grverb]]\nMit Personen und Zeiten\n– Manche Verben ändern schon im Präsens den Vokal, wie du fährst oder du läufst [[gsg 42]]\n– Ein Kind, das „gegebt“ sagt, beherrscht die schwache Bildung schon sehr gut [[grschw]]\n– Das Präteritum steht vor allem in Märchen, Geschichten und Erzählungen [[gsg 43]]",
   "lernvoraussetzungen": "Die Kinder kennen Verben als Wörter für das, was jemand tut, und die Grundform. Sie können kurze Sätze bilden und im Wörterbuch nachschlagen.",
   "lv": {
@@ -431,12 +431,12 @@
    },
    {
     "id": "k2",
-    "name": "Prüfkarte zum Aushängen und Lösungen",
+    "name": "Prüfkarte zum Aushängen",
     "art": "text",
     "gr": "mittel",
     "stufe": "",
     "saetze": 1,
-    "text": "Grundform → in der Geschichte\nmalen → er malte\nkaufen → er kaufte\nsimsen → er simste\nfahren → er fuhr (du fährst)\nsingen → er sang\nlesen → er las (du liest)\nlaufen → er lief (du läufst)\nbringen → er brachte\n\nWeitere zum Forschen:\nlachen → lachte, tanzen → tanzte, chillen → chillte\nfinden → fand, trinken → trank, springen → sprang\ndenken → dachte, rennen → rannte\nrufen → rief, schreiben → schrieb"
+    "text": "Grundform → in der Geschichte\nmalen → er malte\nkaufen → er kaufte\nsimsen → er simste\nfahren → er fuhr (du fährst)\nsingen → er sang\nlesen → er las (du liest)\nlaufen → er lief (du läufst)\nbringen → er brachte"
    },
    {
     "id": "k3",
@@ -445,7 +445,7 @@
     "gr": "mittel",
     "stufe": "",
     "saetze": 1,
-    "text": "Gestern und damals: Wie heißt das Verb?\n\nDIE REGEL: -te ans Ende\nich flumste, ich malte, ich simste\n\nDIE EIGENWILLIGEN: der Selbstlaut wechselt\nich sang, ich lief, ich las\n\nDIE DOPPELTEN: beides zugleich\nich brachte, ich dachte\n\nNeue Verben nehmen fast immer die Regel.\nDie Eigenwilligen merken wir uns."
+    "text": "Gestern und damals: Wie heißt das Verb?\n\nDIE REGEL (regelmäßig): -te ans Ende\nich flumste, ich malte, ich simste\n\nDIE EIGENWILLIGEN (unregelmäßig): der Selbstlaut wechselt\nich sang, ich lief, ich las\n\nDIE DOPPELTEN (auch unregelmäßig): beides zugleich\nich brachte, ich dachte\n\nNeue Verben nehmen fast immer die Regel.\nDie Eigenwilligen und die Doppelten merken wir uns."
    }
   ],
   "ziele": [
@@ -476,11 +476,11 @@
   },
   "dida": {
    "exemplar": "An acht Verben und einem Fantasiewort zeigt sich, wie eine Sprache zugleich Regel und Ausnahme hat. Die Kinder entdecken an diesen Beispielen, dass man eine Form auch dann bilden kann, wenn man das Wort nie gehört hat, und dass man andere einfach lernen muss.",
-   "gegenwart": "Drittklässler erzählen täglich von gestern und hören dabei Formen wie „ich ging“ und „du kamst“ in Geschichten. Manche sagen noch „gehte“ oder „singte“. Sie wundern sich über solche Sätze bei Jüngeren.",
+   "gegenwart": "Drittklässler erzählen täglich von gestern und hören dabei Formen wie „ich ging“ und „du kamst“ in Geschichten. Manche sagen selbst noch „gehte“ oder „singte“, andere hören solche Formen von jüngeren Geschwistern.",
    "zukunft": "In den folgenden Jahren brauchen die Kinder die Stammformen für das Erzählen und das Perfekt, später auch in Fremdsprachen, wo wieder regelmäßige und unregelmäßige Verben auftreten.",
    "struktur": "Die regelmäßige Bildung hängt nur an der Endung. Bei den eigenwilligen Verben ändert sich der Selbstlaut, oft in Reihen wie i zu a. Einige verbinden beides. Ob ein Verb neu oder alt und häufig ist, hilft zu erklären, zu welcher Gruppe es gehört.",
    "zugang": "Ein erfundenes Verb bringt alle auf dieselbe Antwort und macht die eigene Regel sichtbar. Das Gegenbeispiel „sang“ erzeugt die Frage, die das Sortieren und die Konferenz beantworten.",
-   "reduktion": "Betrachtet wird nur das Präteritum in der dritten Person, weil die Selbstlautwechsel dort am klarsten sind. Partizip und Ablautreihen mit Fachnamen fehlen. „Neue Verben nehmen fast immer -te“ ist gerechtfertigt, denn neue Wörter kommen normalerweise schwach in die Sprache.",
+   "reduktion": "Betrachtet wird nur das Präteritum in der Einzahl mit „ich“ oder „er“. Dort sind beide Formen gleich und der Selbstlautwechsel fällt klar auf. Partizip und Ablautreihen mit Fachnamen fehlen. „Neue Verben nehmen fast immer -te“ ist gerechtfertigt, denn neue Wörter kommen normalerweise schwach in die Sprache.",
    "methodik": "Erst sagen die Kinder ihre Vermutung, dann wird geprüft. Ein Lehrervortrag zur Regel nähme ihnen die Entdeckung. Das Sortieren mit eigenen Karten zwingt zur Entscheidung, die Konferenz macht aus Paarergebnissen ein gemeinsames Plakat.",
    "diff": "Alle vermuten, sortieren und begründen. Basis arbeitet mit sechs Verben und „Gestern …“-Sätzen. Erweitert nimmt die Du-Form dazu, sucht Reihen und erfindet ein eigenwilliges Verb. Stockt ein Kind, fragt die Lehrkraft: „Wie würde es in einem Märchen klingen?“",
    "schwierig": "Kinder antworten im Perfekt („hat gesungen“): Die Lehrkraft lässt den Satz mit „Es war einmal“ beginnen. „bringte“ erscheint als Antwort: Es wird als Vermutung notiert und mit der Prüfkarte geprüft, ohne Tadel. Beim erfundenen Verb sagt ein Kind „flamste“: Die Lehrkraft fragt die Klasse, was den Selbstlaut ändern würde."

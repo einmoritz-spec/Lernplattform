@@ -41,7 +41,7 @@
     ],
     "diff": {
      "an": true,
-     "basis": "an den drei Stellen unmöglich, möglich und sicher",
+     "basis": "an den drei Stellen unmöglich, oft und sicher",
      "erw": "an allen vier Stellen"
     }
    },
@@ -132,7 +132,7 @@
     "medien": [
      {
       "typ": "frei",
-      "name": "1 Wäscheleine (3 m), 8 Wäscheklammern"
+      "name": "1 Wäscheleine (3 m), 24 Wäscheklammern"
      },
      {
       "typ": "karten",
@@ -163,7 +163,7 @@
      2,
      4
     ],
-    "lehrer": "Klebt vorher eine Linie auf den Boden und legt die vier Schilder daneben, „selten“ und „oft“ zwischen die Enden.\nLiest „Auf dem Heimweg sehe ich ein Pferd.“ vor: „Stellt euch an die Stelle, die ihr meint.“\nFragt drei Kinder an verschiedenen Stellen: „Warum stehst du dort?“ und „Überzeugt dich ein anderes Kind? Du darfst wandern.“\nWiederholt mit „In der Pause lacht ein Kind.“\nFragt: „Was ist wahrscheinlicher: Pferd oder Lachen?“",
+    "lehrer": "Legt an die Bodenlinie die vier Schilder, „selten“ und „oft“ zwischen die Enden.\nLiest „Auf dem Heimweg sehe ich ein Pferd.“ vor: „Stellt euch an die Stelle, die ihr meint.“\nFragt drei Kinder an verschiedenen Stellen: „Warum stehst du dort?“ und „Überzeugt dich ein anderes Kind? Du darfst wandern.“\nWiederholt mit „In der Pause lacht ein Kind.“\nFragt: „Was ist wahrscheinlicher: Pferd oder Lachen?“",
     "kinder": "Stellen sich an die Linie und begründen: „Ich wohne nicht beim Bauern, also selten.“\nWandern, wenn ein Grund überzeugt.\nAntworten: „Lachen ist wahrscheinlicher als ein Pferd.“",
     "medien": [
      {
@@ -236,7 +236,7 @@
     "teile": [
      {
       "n": "Basis",
-      "t": "Drei Karten. Die Schilder sind unmöglich, möglich und oft, sicher; „selten“ bleibt leer oder wird später dazugenommen."
+      "t": "Drei Karten an die Schilder unmöglich, oft und sicher. Liegen sie, überlegt das Paar ein eigenes Beispiel für „selten“."
      },
      {
       "n": "Erweitert",
@@ -352,8 +352,8 @@
    ],
    "kommentar": "Lohnt sich, wenn die Kinder schon sicher sortieren. Das Ergebnis darf so oder so ausfallen: Möglich bleibt möglich."
   },
-  "material": "1 Wäscheleine, 2 Stühle, 8 Wäscheklammern\nKlebeband für die Bodenlinie\n12 Zettel für die Leine, Stifte\n24 Blätter\nFür die Reserve 1 Beutel, 9 rote und 1 blaue Kugel",
-  "notizen": "Plan B\n– Kein Platz für die Bodenlinie: vier Ecken des Raums als Stellen nutzen.\n– Zeit knapp: nur zwei Sätze an der lebendigen Leine.\nErwartete Ergebnisse\n– Sicher: Nach Montag kommt Dienstag. Unmöglich: Stein fliegt von allein nach oben, Bonbonregen, Fisch auf dem Baum.\n– Oft: ein Kind lacht. Selten: vierblättriges Kleeblatt. Offen: Hund, kein Kind fehlt, Schnee, Pferd (je nach Alltag).\nSicherheit\n– An der Bodenlinie nicht drängeln. Kleine Kugeln nicht in den Mund nehmen.\nOrganisation\n– Sätze zur Familie oder zu Krankheiten der Kinder nicht verwenden.",
+  "material": "1 Wäscheleine, 2 Stühle, 24 Wäscheklammern\nKlebeband für die Bodenlinie\n12 Zettel für die Leine, Stifte\n24 Blätter\nFür die Reserve 1 Beutel, 9 rote und 1 blaue Kugel",
+  "notizen": "Plan B\n– Kein Platz für die Bodenlinie: vier Ecken des Raums als Stellen nutzen.\n– Zeit knapp: nur zwei Sätze an der lebendigen Leine.\n– Im Sommer statt Schnee: „Es regnet morgen.“\nErwartete Ergebnisse\n– Sicher: Nach Montag kommt Dienstag. Unmöglich: Stein fliegt von allein nach oben, Bonbonregen, Fisch auf dem Baum.\n– Oft: ein Kind lacht. Selten: vierblättriges Kleeblatt. Offen: Hund, kein Kind fehlt, Schnee, Pferd (je nach Alltag).\nSicherheit\n– An der Bodenlinie nicht drängeln. Kleine Kugeln nicht in den Mund nehmen.\nOrganisation\n– Sätze zur Familie oder zu Krankheiten der Kinder nicht verwenden.",
   "sachanalyse": "Wörter für die Skala\n– Wörter wie sicher, wahrscheinlich, unmöglich, häufig oder selten sind Alltagswörter und sollen bewusst als Fachwörter besprochen werden [[pkdfm16 18–20]]\n– Sicher heißt, ein Ereignis tritt auf jeden Fall ein, unmöglich, es tritt niemals ein [[pkdfm16 21]]\n– Auf der Skala zwischen beiden gilt: Je öfter ein Ereignis eintritt, desto wahrscheinlicher ist es [[pkdfm16 21]]\n– Für die Grundschule wird geraten, sich auf sicher, wahrscheinlich und unmöglich zu beschränken und auf Zahlenwerte zu verzichten [[pkdzzbasis 1]]\nVorhersagen\n– Eine Wahrscheinlichkeit sagt nicht, was beim nächsten Mal eintritt [[pkdfm16 32]]\n– Kennzeichen des Zufalls ist, dass bei gleicher Ausgangslage Verschiedenes geschehen kann [[pkpzuf]]\nStolpersteine\n– Geringe Wahrscheinlichkeit wird oft mit Unmöglichkeit verwechselt, hohe mit Sicherheit [[pkdzzbasis 2]]\n– Manche Kinder meinen, ein früheres Ergebnis ändere, was als Nächstes wahrscheinlich ist [[pkdzzbasis 2]]",
   "lernvoraussetzungen": "Die Kinder kennen die Wörter „sicher“, „möglich“ und „unmöglich“ aus dem Alltag oder aus ersten Versuchen. Sie lesen kurze Sätze und können „weil“ verwenden.",
   "lv": {
@@ -565,7 +565,7 @@
     "id": "k6",
     "name": "Tafelbild",
     "art": "text",
-    "text": "Wie sicher ist das?\n\nunmöglich          möglich, aber selten          möglich und oft          sicher\n\nMorgen kann man es noch nicht wissen: dann heißt es „möglich“.\n„Selten“ ist nicht „unmöglich“.\n„Oft“ ist nicht „sicher“.\n\nDas ist wahrscheinlicher als das."
+    "text": "Wie sicher ist das?\n\nunmöglich          möglich, aber selten          möglich und oft          sicher\n\nKann es so oder anders kommen, heißt es „möglich“.\n„Selten“ ist nicht „unmöglich“.\n„Oft“ ist nicht „sicher“.\n\nDas ist wahrscheinlicher als das."
    }
   ],
   "dida": {

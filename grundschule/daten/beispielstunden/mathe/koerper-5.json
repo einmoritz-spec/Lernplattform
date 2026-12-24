@@ -91,7 +91,7 @@
    {
     "teile": {
      "subj": "Der Schüler",
-     "bed": "beim Umformen der Knetkugel",
+     "bed": "beim Umformen der Knete",
      "mass": "durch Zeigen oder Sprechen",
      "inhalt": "den Unterschied zwischen Kugel, Walze und Würfel",
      "op": "erklären"
@@ -126,7 +126,7 @@
     "tz": [
      1
     ],
-    "lehrer": "Lässt ein Kind in den Fühlbeutel greifen, die anderen sehen nichts.\n„Sag nur, was deine Hand fühlt: flach, rund oder spitz. Zeig dazu die Karte.“\nDie Klasse zeigt auf eines der großen Körperbilder. Erst dann kommt der Körper heraus.\nWiederholt mit Würfel, Kugel und Walze. Nimmt jedes Mal ein anderes Kind.",
+    "lehrer": "Hängt die Bilder von Würfel, Kugel und Walze auf. Lässt ein Kind in den Fühlbeutel greifen, die anderen sehen nichts.\n„Sag nur, was deine Hand fühlt: flach, rund oder spitz. Zeig dazu die Karte.“\nDie Klasse zeigt auf eines der großen Körperbilder. Erst dann kommt der Körper heraus.\nWiederholt mit Würfel, Kugel und Walze. Nimmt jedes Mal ein anderes Kind.",
     "kinder": "Tasten und sagen: „Flach. Spitz.“\nZeigen auf ein Körperbild und begründen: „Weil es Ecken hat.“\nFreuen sich, wenn der Körper passt.",
     "medien": [
      {
@@ -189,7 +189,7 @@
      "Zu zweit, jedes Kind knetet selbst",
      "Unter das Tuch greifen ist erlaubt",
      "Fertig, wenn dein Würfel sechs flache Seiten hat.",
-     "Später unter dem Tuch hervor vergleichen",
+     "Danach Tuch weg und mit dem Holzwürfel vergleichen",
      "Knete und Holzwürfel"
     ],
     "teile": [
@@ -199,7 +199,7 @@
      },
      {
       "n": "Erweitert",
-      "t": "Fühlen zuerst nur einmal. Wer fertig ist, knetet nach einer Beschreibung der Lehrkraft, zum Beispiel: „Er hat sechs flache Seiten, vier sind lang und zwei klein.“"
+      "t": "Fühlen zuerst nur einmal. Wer fertig ist, bekommt eine weitere Kugel Knete und knetet nach einer Beschreibung der Lehrkraft, zum Beispiel: „Er hat sechs flache Seiten, vier sind lang und zwei klein.“ Oder: „Unten ist eine flache Seite mit vier Ecken, oben ist eine Spitze.“"
      }
     ]
    },
@@ -257,8 +257,8 @@
     "tz": [
      4
     ],
-    "lehrer": "Zeigt eine Kugel: „Wie bekommt die Kugel flache Stellen? Und wie wird daraus eine lange Walze?“\nMacht vor: rollen, an beiden Enden klopfen. Gibt jedem Paar eine dritte Knetkugel: Ein Kind nimmt sie für die Kugel, das andere rollt seinen Würfel rund und formt daraus die Walze.\n„Legt auf eure drei Karten: die Kugel, die Walze und den Würfel.“\nFragt: „Welche Stellen sind gebogen? Welche flach?“",
-    "kinder": "Rollen mit beiden Händen und klopfen die Enden auf den Tisch.\nLegen die drei Körper auf die Bilder.\nSagen: „Die Walze hat zwei flache Enden und in der Mitte eine gebogene Seite.“",
+    "lehrer": "Zeigt eine Kugel: „Wie bekommt die Kugel flache Stellen? Und wie wird daraus eine lange Walze?“\nMacht vor: rollen, an beiden Enden klopfen. Gibt jedem Paar eine weitere Knetkugel: Ein Kind rollt sie zur Walze. Das andere macht aus seinem Würfel wieder eine Kugel. Der zweite Würfel bleibt stehen.\n„Legt auf eure drei Karten: die Kugel, die Walze und den Würfel.“\nFragt: „Welche Stellen sind gebogen? Welche flach?“",
+    "kinder": "Rollen mit beiden Händen. Wer die Walze formt, klopft die Enden auf den Tisch. Wer die Kugel formt, rollt die Ecken weg.\nLegen die drei Körper auf die Bilder.\nSagen: „Die Walze hat zwei flache Enden und in der Mitte eine gebogene Seite.“",
     "medien": [
      {
       "typ": "frei",
@@ -274,7 +274,7 @@
     "auftrag": [
      "9 Minuten",
      "Formt Kugel und Walze und legt alle drei Körper auf das Schild.",
-     "Zu zweit: eins formt die Kugel, eins die Walze",
+     "Zu zweit: eins formt die Walze, eins die Kugel",
      "Körperbilder, Vormachen der Lehrkraft",
      "Fertig, wenn drei Körper auf dem Schild liegen.",
      "Das Nachbarpaar prüft mit dem Finger",
@@ -296,7 +296,7 @@
      1,
      4
     ],
-    "lehrer": "Legt die Knetkörper aus, daneben Dose, Ball und Spielwürfel: „Welches Ding sieht wie dein Körper aus?“\nSpricht ein Rätsel: „Ich habe acht Ecken, alles ist flach. Wer bin ich?“ Die Kinder zeigen eine Körperkarte.\nZweites Rätsel: „Ich habe keine Ecken und bin überall gebogen.“\nFragt: „Was war beim Kneten schwer?“ Lässt die Hände zeigen: Daumen hoch oder zur Seite.\nSammelt die Knete in Dosen ein, alle waschen die Hände.",
+    "lehrer": "Legt die Knetkörper aus, daneben Dose, Ball und Spielwürfel: „Welches Ding sieht wie dein Körper aus?“\nSpricht ein Rätsel: „Ich habe acht Ecken, und alle meine flachen Seiten sind gleich groß. Wer bin ich?“ Die Kinder zeigen eine Körperkarte.\nZweites Rätsel: „Ich habe keine Ecken und bin überall gebogen.“\nFragt: „Was war beim Kneten schwer?“ Lässt die Hände zeigen: Daumen hoch oder zur Seite.\nSammelt die Knete in Dosen ein und schickt die Tische nacheinander zum Händewaschen.",
     "kinder": "Ordnen die Dinge: „Ball wie Kugel, Dose wie Walze.“\nZeigen die richtige Karte.\nErzählen: „Die Ecken waren schwer.“\nRäumen auf und waschen die Hände.",
     "medien": [
      {
@@ -312,9 +312,9 @@
     "kommentar": "Im Rätsel müssen die Kinder von den Eigenschaften auf den Körper schließen, das ist der umgekehrte Weg zum Kneten."
    }
   ],
-  "material": "Fühlbeutel, je 1 Würfel, Kugel und Walze\nJe Paar: 1 Holzwürfel, 1 Tuch, 2 Unterlagen, 3 Kugeln Knete (je Kind eine und eine zusätzliche), Knetreste in zweiter Farbe für die Punkte\nWandbild: 1 großer Würfel\nAlltagsdinge: Dose, Ball, Spielwürfel\nReserve: die Knetkörper und das Tuch",
-  "notizen": "Plan B\n– Knete hart: in den Händen vorwärmen oder Stücke am Vortag an die Heizung legen.\n– Unruhe beim Tuch: Würfel unter der Bank ertasten.\nErwartete Ergebnisse\n– Würfel: 6 flache Flächen, 8 Ecken. Walze: 2 flache Kreise, 1 gebogene Seite. Kugel: nur gebogen.\nSicherheit und Organisation\n– Kein Kind verbindet die Augen. Knete nicht in den Mund, Glutengehalt selbstgemachter Knete bei Allergien prüfen. Hände vor und nach dem Kneten waschen.",
-  "sachanalyse": "Körper mit den Händen erkunden\n– Um Eigenschaften von Körpern zu erschließen, sollen Kinder sie selbst herstellen und vergleichen, die Handlungserfahrungen sind dabei zentral [[pkcwko]]\n– Das Ertasten von Körpern und das Verbalisieren der Vorstellungen hilft, charakteristische Eigenschaften herauszustellen [[pkkoerp]]\n– Knete eignet sich zum Herstellen von Körpermodellen, weil sie sich gut umformen und teilen lässt [[pkkoerp]]\n– Kinder tasten mit geschlossenen Augen einen Holzwürfel ab, formen ihn mit Knete nach und besprechen die Eigenschaften [[pkcwg1 2]]\n– Ein Körper wird in einem Beutel ertastet und so beschrieben, dass die anderen ihn erraten [[mrdk 231]]\nEigenschaften der Körper\n– Ein Würfel hat 8 Ecken, 12 Kanten und 6 gleich große quadratische Flächen [[pkcwgws 2]]\n– Eine Kugel hat keine Ecken und eine gleichmäßig gekrümmte Oberfläche [[pkkoerp]]\n– Ein gerader Zylinder hat zwei gekrümmte Kanten, keine Ecken und zwei deckungsgleiche Kreise als Grund- und Deckfläche [[pkkoerp]]",
+  "material": "Fühlbeutel, je 1 Würfel, Kugel und Walze\nJe Paar: 1 Holzwürfel, 1 Tuch, 2 Unterlagen, 3 Kugeln Knete (je Kind eine und eine zusätzliche), dazu 6 Kugeln für schnelle Kinder, Knetreste in zweiter Farbe für die Punkte\nWandbild: 1 großer Würfel\nAlltagsdinge: Dose, Ball, Spielwürfel\nReserve: die Knetkörper und das Tuch",
+  "notizen": "Plan B\n– Knete hart: die Portionen vor der Stunde in den Händen weich kneten.\n– Unruhe beim Tuch: Würfel unter der Bank ertasten.\nErwartete Ergebnisse\n– Würfel: 6 flache Flächen, 8 Ecken. Walze: 2 flache Kreise, 1 gebogene Seite. Kugel: nur gebogen.\nSicherheit und Organisation\n– Kein Kind verbindet die Augen. Knete nicht in den Mund, Glutengehalt selbstgemachter Knete bei Allergien prüfen. Hände vor und nach dem Kneten waschen.",
+  "sachanalyse": "Körper mit den Händen erkunden\n– Um Eigenschaften von Körpern zu erschließen, sollen Kinder sie selbst herstellen und vergleichen, die Handlungserfahrungen sind dabei zentral [[pkcwko]]\n– Das Ertasten von Körpern und das Verbalisieren der Vorstellungen hilft, charakteristische Eigenschaften herauszustellen [[pkkoerp]]\n– Knete eignet sich zum Herstellen von Körpermodellen, weil sie sich gut umformen und teilen lässt [[pkkoerp]]\n– Kinder tasten mit geschlossenen Augen einen Holzwürfel ab, formen ihn mit Knete nach und besprechen die Eigenschaften [[pkcwg1 2]]\n– Ein Kind ertastet in einem Beutel einen Würfel und versucht, ihn den anderen zu beschreiben [[mrdk 231]]\nEigenschaften der Körper\n– Ein Würfel hat 8 Ecken, 12 Kanten und 6 gleich große quadratische Flächen [[pkkoerp]]\n– Eine Kugel hat keine Ecken und eine gleichmäßig gekrümmte Oberfläche [[pkkoerp]]\n– Ein gerader Zylinder hat zwei gekrümmte Kanten, keine Ecken und zwei deckungsgleiche Kreise als Grund- und Deckfläche [[pkkoerp]]",
   "lernvoraussetzungen": "Die Kinder kennen Ball, Würfel und Dose aus dem Alltag und haben schon mit Knete gearbeitet. Lesen ist nicht nötig, die Körpernamen werden beim Handeln gehört.",
   "lv": {
    "vw": [
@@ -373,7 +373,7 @@
   },
   "vorher": [
    {
-    "t": "Knete portionieren (36 Kugeln, etwa tischtennisballgroß) und Holzwürfel besorgen",
+    "t": "Knete portionieren (42 Kugeln, etwa tischtennisballgroß) und Holzwürfel besorgen",
     "tage": 1
    },
    {
@@ -560,7 +560,7 @@
    "Der Schüler kann beim Tasten im Fühlbeutel durch Zeigen oder mit den Wörtern flach, rund und spitz die Flächen und Ecken eines Körpers beschreiben.",
    "Der Schüler kann mit Knete nach dem Ertasten erkennbar einen Würfel mit flachen Flächen und Ecken formen.",
    "Der Schüler kann am Holzwürfel und am eigenen Knetkörper mit Knetpunkten richtig Ecken und Flächen vergleichen.",
-   "Der Schüler kann beim Umformen der Knetkugel durch Zeigen oder Sprechen den Unterschied zwischen Kugel, Walze und Würfel erklären."
+   "Der Schüler kann beim Umformen der Knete durch Zeigen oder Sprechen den Unterschied zwischen Kugel, Walze und Würfel erklären."
   ]
  },
  "blaetter": []

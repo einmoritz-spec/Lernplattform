@@ -127,19 +127,19 @@
     "tz": [
      1
     ],
-    "lehrer": "Zeigt die zehn Stühle in zwei Reihen zu je fünf: „Das ist unser Boot. Es hat genau 10 Plätze.“ Ein Klebestreifen davor ist der Steg.\nLässt 8 Kinder einsteigen, vordere Reihe zuerst. 5 Kinder warten am Steg.\n„Passen alle 5 noch hinein? Zeigt mit den Fingern, wie viele Plätze frei sind.“\nLässt 2 einsteigen: „Das Boot ist voll. Wie viele warten noch? Wie viele sind es zusammen?“ Spricht mit: „8 und 2 sind 10. Und 3 sind 13.“\nWiederholt mit 9 im Boot und 4 am Steg, dazu kommen neue Kinder.",
+    "lehrer": "Zeigt die lange Stuhlreihe, fünf Stühle, eine Lücke, fünf Stühle: „Das ist unser Boot. Es hat genau 10 Plätze.“ Ein Klebestreifen davor ist der Steg.\nLässt 8 Kinder einsteigen, von vorn einen Platz nach dem anderen. 5 Kinder warten am Steg.\n„Passen alle 5 noch hinein? Zeigt mit den Fingern, wie viele Plätze frei sind.“\nLässt 2 einsteigen: „Das Boot ist voll. Wie viele warten noch? Wie viele sind es zusammen?“ Spricht mit: „8 und 2 sind 10. Und 3 sind 13.“\nWiederholt mit 9 im Boot und 4 am Steg, dazu kommen neue Kinder.",
     "kinder": "Schauen auf die freien Stühle und zeigen 2 Finger.\nSagen: „Nur 2 passen. 3 müssen warten.“\nSprechen mit: „8 und 2 sind 10, und 3 sind 13.“\nZeigen bei der zweiten Runde 1 Finger: „1 passt noch, 3 warten.“",
     "medien": [
      {
       "typ": "frei",
-      "name": "10 Stühle in zwei Fünferreihen"
+      "name": "10 Stühle in einer Reihe, nach dem fünften eine Lücke"
      },
      {
       "typ": "frei",
       "name": "Klebeband als Steg"
      }
     ],
-    "kommentar": "Zwei Fünferreihen sehen aus wie das Feld, mit dem danach gerechnet wird. Die freien Plätze sieht jedes Kind, bevor es rechnet."
+    "kommentar": "Die lange Reihe aus zweimal fünf sieht aus wie die obere Reihe im Zwanzigerfeld, mit dem danach gerechnet wird. Die freien Plätze sieht jedes Kind, bevor es rechnet."
    },
    {
     "phase": "Nachlegen am Zwanzigerfeld",
@@ -221,7 +221,7 @@
      "9 Minuten",
      "Zieht eine Karte und rechnet in zwei Schritten.",
      "Zu zweit, nach jeder Karte Wechsel",
-     "Zwanzigerfeld, Karte mit den Zehnerpartnern",
+     "Zwanzigerfeld, die Basis auch mit den Zehnerpartner-Karten",
      "Fertig, wenn der Stapel durch ist oder die Zeit endet.",
      "Das Partnerkind prüft am Feld",
      "Bootskarten"
@@ -229,7 +229,7 @@
     "teile": [
      {
       "n": "Basis",
-      "t": "Legen jede Aufgabe zuerst am Feld. Die Karte mit den Zehnerpartnern (9 und 1, 8 und 2, 7 und 3, 6 und 4) liegt daneben."
+      "t": "Legen jede Aufgabe zuerst am Feld. Die vier Zehnerpartner-Karten (9 und 1, 8 und 2, 7 und 3, 6 und 4) liegen daneben."
      },
      {
       "n": "Erweitert",
@@ -281,11 +281,11 @@
     "teile": [
      {
       "n": "Basis",
-      "t": "Blatt b1: Die erste Zahl ist schon grau gemalt. Die Kinder malen nur die zweite Zahl und schreiben die zwei Schritte."
+      "t": "Blatt b1 mit 7 + 4 und 9 + 5: Die erste Zahl ist schon grau gemalt. Die Kinder malen nur die zweite Zahl und schreiben die zwei Schritte."
      },
      {
       "n": "Erweitert",
-      "t": "Blatt b2: leere Felder. 8 + 5 malen und 7 + 6 einmal über die 10 und einmal mit 6 + 6 zeigen."
+      "t": "Blatt b2 mit leeren Feldern: 8 + 6 über die 10, dann 7 + 6 einmal über die 10 und einmal mit 6 + 6. Für den zweiten Weg malen die Kinder 7 oben und 6 unten und sehen: 6 und 6 und noch 1."
      }
     ]
    },
@@ -304,7 +304,7 @@
      3,
      1
     ],
-    "lehrer": "Setzt 7 Kinder ins Boot und lässt 6 am Steg warten: „Wie steigt ihr ein?“\nFragt: „Ein Kind sagt: 6 plus 6 und noch 1. Darf man das?“ Lässt beide Wege am Feld zeigen und lässt beide gelten.\nZeigt kurz nacheinander die Punktkarten 11, 13, 15: „Ruft erst, wenn ich die Karte umdrehe.“\nDaumenprobe: „Ich kann erst die Zehn voll machen.“",
+    "lehrer": "Setzt 7 Kinder ins Boot und lässt 6 am Steg warten: „Wie steigt ihr ein?“\nFragt: „Ein Kind sagt: 6 plus 6 und noch 1. Darf man das?“ Lässt beide Wege am Feld zeigen und lässt beide gelten.\nZeigt nacheinander die Punktkarten 11, 13, 15 nur ganz kurz: „Schaut genau. Ruft erst, wenn die Karte wieder weg ist.“\nDaumenprobe: „Ich kann erst die Zehn voll machen.“",
     "kinder": "Sagen: „3 steigen noch ein, 3 warten. 10 und 3 sind 13.“\nZeigen am Feld, dass beide Wege 13 ergeben.\nRufen „13“ und erklären: „Eine volle Zehn und 3.“\nZeigen den Daumen.",
     "medien": [
      {
@@ -325,7 +325,7 @@
    }
   ],
   "material": "10 Stühle, 1 Rolle Klebeband\nGroßes Zwanzigerfeld mit je 10 roten und blauen Magneten\n12 Zwanzigerfelder und je Paar 20 Wendeplättchen\nJe Kind 1 roter und 1 blauer Stift\nReserve: je Paar Zwanzigerfeld und Plättchen wie oben",
-  "notizen": "Plan B\n– Kein Platz für das Boot: zehn Kästchen mit Klebeband auf den Boden, jedes Kind steht in einem.\n– Ein Kind zählt weiter mit den Fingern: Aufgaben mit 9 nehmen, da ist nur 1 bis 10 nötig.\nErwartete Ergebnisse\n– 8 + 5 = 8 + 2 + 3 = 13, 9 + 4 = 9 + 1 + 3 = 13, 7 + 6 = 7 + 3 + 3 = 13 oder 6 + 6 + 1 = 13.\nSicherheit und Organisation\n– Stühle stehen fest, niemand steigt auf Stühle. Plättchen nach der Stunde pro Paar zählen.",
+  "notizen": "Plan B\n– Kein Platz für das Boot: zehn Kästchen mit Klebeband auf den Boden, jedes Kind steht in einem.\n– Ein Kind zählt weiter mit den Fingern: zuerst Aufgaben mit 9 legen lassen, dort fehlt bis zur 10 nur 1.\nErwartete Ergebnisse\n– Blatt b1: 7 + 4 = 7 + 3 + 1 = 11, 9 + 5 = 9 + 1 + 4 = 14.\n– Blatt b2: 8 + 6 = 8 + 2 + 4 = 14, 7 + 6 = 7 + 3 + 3 = 13 oder 6 + 6 + 1 = 13.\nSicherheit und Organisation\n– Stühle stehen fest, niemand steigt auf Stühle. Plättchen nach der Stunde pro Paar zählen.",
   "sachanalyse": "Der Zehnerstopp\n– Beim Zehnerstopp wird 7 + 6 gelöst durch 7 + 3 und dann noch + 3 [[pkarsv 38]]\n– 6 + 8 lässt sich am Material durch Zerlegen eines Summanden lösen: (6 + 4) + 4 [[pkarsv 36]]\n– Das Zerlegen der 10 und das Ergänzen zur 10 sind wichtig, weil sie bei Aufgaben mit Zehnerübergang gebraucht werden [[pkaakh 1]]\n– Die Zerlegungen der 10 können zu den einfachen Aufgaben gezählt werden [[pkabk 11]]\nAbleiten statt zählen\n– Zählendes Rechnen ist anfangs normal, deutlich über den Anfang des 2. Schuljahres hinaus gilt es als Anzeichen für besondere Schwierigkeiten [[pkarsv 38]]\n– Beim zählenden Rechnen sind Plus- oder Minus-1-Fehler möglich [[pkarsv 38]]\n– Man sollte nicht von allen Kindern verlangen, jede Aufgabe auf vier Wegen zu lösen [[pkarsv 36]]\n– Ist nur das Zerlegen zur 10 eingeschliffen, fällt es Kindern schwer, sich auf andere Rechenwege einzulassen [[pka11t 2]]\nÜben mit Material\n– Beim Verstehen steht das Arbeiten mit Material wie dem Zwanzigerfeld im Vordergrund [[pkarsv 36]]\n– Am Ende der Schuleingangsphase sollen alle Kinder die Aufgaben des kleinen Einspluseins automatisiert wiedergeben [[pkarsv 36]]",
   "lernvoraussetzungen": "Die Kinder zählen sicher bis 20, legen Plättchen ins Zwanzigerfeld und kennen Zerlegungen der 10 wenigstens am Material. Lesen ist nicht nötig, die Ziffern bis 20 werden erkannt.",
   "lv": {
@@ -364,7 +364,7 @@
    ],
    "kons": [
     {
-     "t": "Karte mit den Zehnerpartnern und Blatt mit vorgezeichneter erster Zahl",
+     "t": "Zehnerpartner-Karten und Blatt mit vorgezeichneter erster Zahl",
      "art": "diff"
     },
     {
@@ -385,7 +385,7 @@
   },
   "vorher": [
    {
-    "t": "Karten drucken und schneiden, je Paar ein Satz Bootskarten und eine Karte mit Zehnerpartnern",
+    "t": "Karten drucken und schneiden: je Paar ein Satz Bootskarten, für die Paare der Basis die vier Zehnerpartner-Karten, für schnelle Paare die weiteren Bootskarten",
     "tage": 1
    },
    {
@@ -393,7 +393,7 @@
     "tage": 1
    },
    {
-    "t": "10 Stühle in zwei Fünferreihen stellen, davor ein Klebestreifen als Steg, Plättchen abzählen",
+    "t": "10 Stühle in eine lange Reihe stellen, nach dem fünften eine Lücke, davor ein Klebestreifen als Steg, Plättchen abzählen",
     "tage": 0
    }
   ],
@@ -557,13 +557,13 @@
   "dida": {
    "exemplar": "8 + 5 steht für alle Aufgaben, bei denen die erste Zahl nahe an der 10 liegt und die zweite in zwei Teile geht. Wer die volle Zehn als Zwischenziel nutzt, kann später auch 38 + 5 oder 57 + 6 so rechnen.",
    "gegenwart": "Kinder der Klasse 1 erleben ständig Gruppen, in die nur ein Teil hineinpasst, zum Beispiel beim Bus, am Tisch oder auf der Bank. Das Boot mit genau zehn Plätzen macht daraus eine Rechenfrage.",
-   "zukunft": "Das schrittweise Rechnen über die 10 kehrt beim Minus, im Hunderterraum und beim halbschriftlichen Rechnen wieder. Die Zerlegung in Stopps ist dort dieselbe Idee in größeren Zahlen.",
+   "zukunft": "Das schrittweise Rechnen über die 10 kehrt beim Minus, im Hunderterraum und beim halbschriftlichen Rechnen wieder. Der Halt an der vollen Zahl ist dort dieselbe Idee in größeren Zahlen.",
    "struktur": "Drei Dinge hängen zusammen: Wie viel fehlt bis zur 10, wie viel bleibt von der zweiten Zahl übrig und was ergibt zehn und Rest. Die zweite Zahl wird dabei zerlegt, ohne dass sich die Gesamtmenge ändert.",
    "zugang": "Am Boot sehen die Kinder die freien Plätze, bevor sie eine Zahl sagen. Die Frage, ob alle noch hineinpassen, hat eine Antwort, die man zeigen kann. Die Plättchen wiederholen dasselbe Bild kleiner.",
-   "reduktion": "Ausgewählt sind Aufgaben, deren erste Zahl 7, 8 oder 9 ist und bei denen nur ein Zehner überschritten wird. Minusaufgaben und das Automatisieren bleiben weg. Dass es andere Wege gibt, wird am Ende an 7 + 6 gezeigt, aber nicht verlangt.",
+   "reduktion": "Ausgewählt sind Aufgaben, deren erste Zahl 7, 8 oder 9 ist und bei denen nur ein Zehner überschritten wird. Einige Karten für schnelle Kinder beginnen mit 6, weil sie nah am Verdoppeln liegen. Minusaufgaben und das Automatisieren bleiben weg. Dass es andere Wege gibt, wird am Ende an 7 + 6 gezeigt, aber nicht verlangt.",
    "methodik": "Erst bewegen sich die Kinder selbst, dann Plättchen, zuletzt Zeichnen: Jede Stufe zeigt dieselben zwei Schritte. Das Partnerspiel kommt vor der Einzelarbeit, weil die Frage „Wie viel bis 10?“ so von außen gestellt wird, bevor jedes Kind sie sich selbst stellen muss.",
-   "diff": "Alle machen die Zehn voll. Die Basis legt jede Aufgabe zuerst und hat die Zehnerpartner als Karte sowie das Blatt mit vorgezeichneter erster Zahl. Die Erweiterten rechnen zuerst im Kopf und zeigen 7 + 6 auf zwei Wegen. Die Lehrkraft entscheidet beim Nachlegen: Wer die freien Plätze einzeln zählt, bleibt am Material.",
-   "schwierig": "Kinder zählen nach dem Auffüllen noch einmal alles von vorn: auf die volle Reihe zeigen und „10“ sagen lassen, dann nur den Rest weiterzählen. Die zweite Zahl wird nicht zerlegt, sondern ganz dazugerechnet: die blauen Plättchen wirklich trennen. Beim Spielen wird die Partnerzahl vergessen: die Karte mit den Zehnerpartnern daneben legen."
+   "diff": "Alle machen die Zehn voll. Die Basis legt jede Aufgabe zuerst und hat die Zehnerpartner-Karten sowie das Blatt mit vorgezeichneter erster Zahl. Die Erweiterten rechnen zuerst im Kopf und zeigen 7 + 6 auf zwei Wegen. Die Lehrkraft entscheidet beim Nachlegen: Wer die freien Plätze einzeln zählt, bleibt am Material.",
+   "schwierig": "Kinder zählen nach dem Auffüllen noch einmal alles von vorn: auf die volle Reihe zeigen und „10“ sagen lassen, dann nur den Rest weiterzählen. Die zweite Zahl wird nicht zerlegt, sondern ganz dazugerechnet: die blauen Plättchen wirklich trennen. Beim Spielen wird die Partnerzahl vergessen: die Zehnerpartner-Karten daneben legen."
   },
   "ziele": [
    "Der Schüler kann am Zehnerboot aus zehn Stühlen durch Zeigen mit den Fingern richtig die freien Plätze bis zur 10 bestimmen.",
@@ -593,7 +593,7 @@
     },
     {
      "typ": "bild",
-     "src": "data:image/svg+xml;utf8,<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 244\" width=\"460\" height=\"244\" font-family=\"sans-serif\" font-size=\"42\" text-anchor=\"middle\"><path d=\"M24 24h0M68 24h0M112 24h0M156 24h0M200 24h0M258 24h0M302 24h0M346 24h0M390 24h0M434 24h0M24 68h0M68 68h0M112 68h0M156 68h0M200 68h0M258 68h0M302 68h0M346 68h0M390 68h0M434 68h0\" stroke=\"black\" stroke-width=\"39\" stroke-linecap=\"round\"/><path d=\"M24 24h0M68 24h0M112 24h0M156 24h0M200 24h0M258 24h0M302 24h0M346 24h0M390 24h0M434 24h0M24 68h0M68 68h0M112 68h0M156 68h0M200 68h0M258 68h0M302 68h0M346 68h0M390 68h0M434 68h0\" stroke=\"white\" stroke-width=\"34\" stroke-linecap=\"round\"/><path d=\"M24 24h0M68 24h0M112 24h0M156 24h0M200 24h0M258 24h0M302 24h0M346 24h0\" stroke=\"silver\" stroke-width=\"34\" stroke-linecap=\"round\"/><path d=\"M2 2h456v88H2z\" fill=\"none\" stroke=\"black\" stroke-width=\"3\"/><text x=\"38\" y=\"148\">8</text><text x=\"84\" y=\"148\">+</text><text x=\"130\" y=\"148\">5</text><text x=\"176\" y=\"148\">=</text><path d=\"M204 106h52v56h-52z\" fill=\"none\" stroke=\"black\" stroke-width=\"3\"/><text x=\"38\" y=\"226\">8</text><text x=\"84\" y=\"226\">+</text><path d=\"M112 184h52v56h-52z\" fill=\"none\" stroke=\"black\" stroke-width=\"3\"/><text x=\"196\" y=\"226\">+</text><path d=\"M224 184h52v56h-52z\" fill=\"none\" stroke=\"black\" stroke-width=\"3\"/><text x=\"308\" y=\"226\">=</text><path d=\"M336 184h52v56h-52z\" fill=\"none\" stroke=\"black\" stroke-width=\"3\"/></svg>",
+     "src": "data:image/svg+xml;utf8,<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 244\" width=\"460\" height=\"244\" font-family=\"sans-serif\" font-size=\"42\" text-anchor=\"middle\"><path d=\"M24 24h0M68 24h0M112 24h0M156 24h0M200 24h0M258 24h0M302 24h0M346 24h0M390 24h0M434 24h0M24 68h0M68 68h0M112 68h0M156 68h0M200 68h0M258 68h0M302 68h0M346 68h0M390 68h0M434 68h0\" stroke=\"black\" stroke-width=\"39\" stroke-linecap=\"round\"/><path d=\"M24 24h0M68 24h0M112 24h0M156 24h0M200 24h0M258 24h0M302 24h0M346 24h0M390 24h0M434 24h0M24 68h0M68 68h0M112 68h0M156 68h0M200 68h0M258 68h0M302 68h0M346 68h0M390 68h0M434 68h0\" stroke=\"white\" stroke-width=\"34\" stroke-linecap=\"round\"/><path d=\"M24 24h0M68 24h0M112 24h0M156 24h0M200 24h0M258 24h0M302 24h0\" stroke=\"silver\" stroke-width=\"34\" stroke-linecap=\"round\"/><path d=\"M2 2h456v88H2z\" fill=\"none\" stroke=\"black\" stroke-width=\"3\"/><text x=\"38\" y=\"148\">7</text><text x=\"84\" y=\"148\">+</text><text x=\"130\" y=\"148\">4</text><text x=\"176\" y=\"148\">=</text><path d=\"M204 106h52v56h-52z\" fill=\"none\" stroke=\"black\" stroke-width=\"3\"/><text x=\"38\" y=\"226\">7</text><text x=\"84\" y=\"226\">+</text><path d=\"M112 184h52v56h-52z\" fill=\"none\" stroke=\"black\" stroke-width=\"3\"/><text x=\"196\" y=\"226\">+</text><path d=\"M224 184h52v56h-52z\" fill=\"none\" stroke=\"black\" stroke-width=\"3\"/><text x=\"308\" y=\"226\">=</text><path d=\"M336 184h52v56h-52z\" fill=\"none\" stroke=\"black\" stroke-width=\"3\"/></svg>",
      "ratio": 0.5304,
      "breite": 100,
      "align": "mitte",
@@ -603,14 +603,14 @@
      "loesung": "",
      "bilder": [
       {
-       "src": "data:image/svg+xml;utf8,<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 244\" width=\"460\" height=\"244\" font-family=\"sans-serif\" font-size=\"42\" text-anchor=\"middle\"><path d=\"M24 24h0M68 24h0M112 24h0M156 24h0M200 24h0M258 24h0M302 24h0M346 24h0M390 24h0M434 24h0M24 68h0M68 68h0M112 68h0M156 68h0M200 68h0M258 68h0M302 68h0M346 68h0M390 68h0M434 68h0\" stroke=\"black\" stroke-width=\"39\" stroke-linecap=\"round\"/><path d=\"M24 24h0M68 24h0M112 24h0M156 24h0M200 24h0M258 24h0M302 24h0M346 24h0M390 24h0M434 24h0M24 68h0M68 68h0M112 68h0M156 68h0M200 68h0M258 68h0M302 68h0M346 68h0M390 68h0M434 68h0\" stroke=\"white\" stroke-width=\"34\" stroke-linecap=\"round\"/><path d=\"M24 24h0M68 24h0M112 24h0M156 24h0M200 24h0M258 24h0M302 24h0M346 24h0\" stroke=\"silver\" stroke-width=\"34\" stroke-linecap=\"round\"/><path d=\"M390 24h0M434 24h0M24 68h0M68 68h0M112 68h0\" stroke=\"dimgray\" stroke-width=\"34\" stroke-linecap=\"round\"/><path d=\"M2 2h456v88H2z\" fill=\"none\" stroke=\"black\" stroke-width=\"3\"/><text x=\"38\" y=\"148\">8</text><text x=\"84\" y=\"148\">+</text><text x=\"130\" y=\"148\">5</text><text x=\"176\" y=\"148\">=</text><path d=\"M204 106h52v56h-52z\" fill=\"none\" stroke=\"black\" stroke-width=\"3\"/><text x=\"38\" y=\"226\">8</text><text x=\"84\" y=\"226\">+</text><path d=\"M112 184h52v56h-52z\" fill=\"none\" stroke=\"black\" stroke-width=\"3\"/><text x=\"196\" y=\"226\">+</text><path d=\"M224 184h52v56h-52z\" fill=\"none\" stroke=\"black\" stroke-width=\"3\"/><text x=\"308\" y=\"226\">=</text><path d=\"M336 184h52v56h-52z\" fill=\"none\" stroke=\"black\" stroke-width=\"3\"/><text x=\"230\" y=\"148\">13</text><text x=\"138\" y=\"226\">2</text><text x=\"250\" y=\"226\">3</text><text x=\"362\" y=\"226\">13</text></svg>",
+       "src": "data:image/svg+xml;utf8,<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 244\" width=\"460\" height=\"244\" font-family=\"sans-serif\" font-size=\"42\" text-anchor=\"middle\"><path d=\"M24 24h0M68 24h0M112 24h0M156 24h0M200 24h0M258 24h0M302 24h0M346 24h0M390 24h0M434 24h0M24 68h0M68 68h0M112 68h0M156 68h0M200 68h0M258 68h0M302 68h0M346 68h0M390 68h0M434 68h0\" stroke=\"black\" stroke-width=\"39\" stroke-linecap=\"round\"/><path d=\"M24 24h0M68 24h0M112 24h0M156 24h0M200 24h0M258 24h0M302 24h0M346 24h0M390 24h0M434 24h0M24 68h0M68 68h0M112 68h0M156 68h0M200 68h0M258 68h0M302 68h0M346 68h0M390 68h0M434 68h0\" stroke=\"white\" stroke-width=\"34\" stroke-linecap=\"round\"/><path d=\"M24 24h0M68 24h0M112 24h0M156 24h0M200 24h0M258 24h0M302 24h0\" stroke=\"silver\" stroke-width=\"34\" stroke-linecap=\"round\"/><path d=\"M346 24h0M390 24h0M434 24h0M24 68h0\" stroke=\"dimgray\" stroke-width=\"34\" stroke-linecap=\"round\"/><path d=\"M2 2h456v88H2z\" fill=\"none\" stroke=\"black\" stroke-width=\"3\"/><text x=\"38\" y=\"148\">7</text><text x=\"84\" y=\"148\">+</text><text x=\"130\" y=\"148\">4</text><text x=\"176\" y=\"148\">=</text><path d=\"M204 106h52v56h-52z\" fill=\"none\" stroke=\"black\" stroke-width=\"3\"/><text x=\"230\" y=\"148\">11</text><text x=\"38\" y=\"226\">7</text><text x=\"84\" y=\"226\">+</text><path d=\"M112 184h52v56h-52z\" fill=\"none\" stroke=\"black\" stroke-width=\"3\"/><text x=\"138\" y=\"226\">3</text><text x=\"196\" y=\"226\">+</text><path d=\"M224 184h52v56h-52z\" fill=\"none\" stroke=\"black\" stroke-width=\"3\"/><text x=\"250\" y=\"226\">1</text><text x=\"308\" y=\"226\">=</text><path d=\"M336 184h52v56h-52z\" fill=\"none\" stroke=\"black\" stroke-width=\"3\"/><text x=\"362\" y=\"226\">11</text></svg>",
        "ratio": 0.5304
       }
      ]
     },
     {
      "typ": "bild",
-     "src": "data:image/svg+xml;utf8,<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 244\" width=\"460\" height=\"244\" font-family=\"sans-serif\" font-size=\"42\" text-anchor=\"middle\"><path d=\"M24 24h0M68 24h0M112 24h0M156 24h0M200 24h0M258 24h0M302 24h0M346 24h0M390 24h0M434 24h0M24 68h0M68 68h0M112 68h0M156 68h0M200 68h0M258 68h0M302 68h0M346 68h0M390 68h0M434 68h0\" stroke=\"black\" stroke-width=\"39\" stroke-linecap=\"round\"/><path d=\"M24 24h0M68 24h0M112 24h0M156 24h0M200 24h0M258 24h0M302 24h0M346 24h0M390 24h0M434 24h0M24 68h0M68 68h0M112 68h0M156 68h0M200 68h0M258 68h0M302 68h0M346 68h0M390 68h0M434 68h0\" stroke=\"white\" stroke-width=\"34\" stroke-linecap=\"round\"/><path d=\"M24 24h0M68 24h0M112 24h0M156 24h0M200 24h0M258 24h0M302 24h0M346 24h0M390 24h0\" stroke=\"silver\" stroke-width=\"34\" stroke-linecap=\"round\"/><path d=\"M2 2h456v88H2z\" fill=\"none\" stroke=\"black\" stroke-width=\"3\"/><text x=\"38\" y=\"148\">9</text><text x=\"84\" y=\"148\">+</text><text x=\"130\" y=\"148\">4</text><text x=\"176\" y=\"148\">=</text><path d=\"M204 106h52v56h-52z\" fill=\"none\" stroke=\"black\" stroke-width=\"3\"/><text x=\"38\" y=\"226\">9</text><text x=\"84\" y=\"226\">+</text><path d=\"M112 184h52v56h-52z\" fill=\"none\" stroke=\"black\" stroke-width=\"3\"/><text x=\"196\" y=\"226\">+</text><path d=\"M224 184h52v56h-52z\" fill=\"none\" stroke=\"black\" stroke-width=\"3\"/><text x=\"308\" y=\"226\">=</text><path d=\"M336 184h52v56h-52z\" fill=\"none\" stroke=\"black\" stroke-width=\"3\"/></svg>",
+     "src": "data:image/svg+xml;utf8,<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 244\" width=\"460\" height=\"244\" font-family=\"sans-serif\" font-size=\"42\" text-anchor=\"middle\"><path d=\"M24 24h0M68 24h0M112 24h0M156 24h0M200 24h0M258 24h0M302 24h0M346 24h0M390 24h0M434 24h0M24 68h0M68 68h0M112 68h0M156 68h0M200 68h0M258 68h0M302 68h0M346 68h0M390 68h0M434 68h0\" stroke=\"black\" stroke-width=\"39\" stroke-linecap=\"round\"/><path d=\"M24 24h0M68 24h0M112 24h0M156 24h0M200 24h0M258 24h0M302 24h0M346 24h0M390 24h0M434 24h0M24 68h0M68 68h0M112 68h0M156 68h0M200 68h0M258 68h0M302 68h0M346 68h0M390 68h0M434 68h0\" stroke=\"white\" stroke-width=\"34\" stroke-linecap=\"round\"/><path d=\"M24 24h0M68 24h0M112 24h0M156 24h0M200 24h0M258 24h0M302 24h0M346 24h0M390 24h0\" stroke=\"silver\" stroke-width=\"34\" stroke-linecap=\"round\"/><path d=\"M2 2h456v88H2z\" fill=\"none\" stroke=\"black\" stroke-width=\"3\"/><text x=\"38\" y=\"148\">9</text><text x=\"84\" y=\"148\">+</text><text x=\"130\" y=\"148\">5</text><text x=\"176\" y=\"148\">=</text><path d=\"M204 106h52v56h-52z\" fill=\"none\" stroke=\"black\" stroke-width=\"3\"/><text x=\"38\" y=\"226\">9</text><text x=\"84\" y=\"226\">+</text><path d=\"M112 184h52v56h-52z\" fill=\"none\" stroke=\"black\" stroke-width=\"3\"/><text x=\"196\" y=\"226\">+</text><path d=\"M224 184h52v56h-52z\" fill=\"none\" stroke=\"black\" stroke-width=\"3\"/><text x=\"308\" y=\"226\">=</text><path d=\"M336 184h52v56h-52z\" fill=\"none\" stroke=\"black\" stroke-width=\"3\"/></svg>",
      "ratio": 0.5304,
      "breite": 100,
      "align": "mitte",
@@ -620,7 +620,7 @@
      "loesung": "",
      "bilder": [
       {
-       "src": "data:image/svg+xml;utf8,<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 244\" width=\"460\" height=\"244\" font-family=\"sans-serif\" font-size=\"42\" text-anchor=\"middle\"><path d=\"M24 24h0M68 24h0M112 24h0M156 24h0M200 24h0M258 24h0M302 24h0M346 24h0M390 24h0M434 24h0M24 68h0M68 68h0M112 68h0M156 68h0M200 68h0M258 68h0M302 68h0M346 68h0M390 68h0M434 68h0\" stroke=\"black\" stroke-width=\"39\" stroke-linecap=\"round\"/><path d=\"M24 24h0M68 24h0M112 24h0M156 24h0M200 24h0M258 24h0M302 24h0M346 24h0M390 24h0M434 24h0M24 68h0M68 68h0M112 68h0M156 68h0M200 68h0M258 68h0M302 68h0M346 68h0M390 68h0M434 68h0\" stroke=\"white\" stroke-width=\"34\" stroke-linecap=\"round\"/><path d=\"M24 24h0M68 24h0M112 24h0M156 24h0M200 24h0M258 24h0M302 24h0M346 24h0M390 24h0\" stroke=\"silver\" stroke-width=\"34\" stroke-linecap=\"round\"/><path d=\"M434 24h0M24 68h0M68 68h0M112 68h0\" stroke=\"dimgray\" stroke-width=\"34\" stroke-linecap=\"round\"/><path d=\"M2 2h456v88H2z\" fill=\"none\" stroke=\"black\" stroke-width=\"3\"/><text x=\"38\" y=\"148\">9</text><text x=\"84\" y=\"148\">+</text><text x=\"130\" y=\"148\">4</text><text x=\"176\" y=\"148\">=</text><path d=\"M204 106h52v56h-52z\" fill=\"none\" stroke=\"black\" stroke-width=\"3\"/><text x=\"38\" y=\"226\">9</text><text x=\"84\" y=\"226\">+</text><path d=\"M112 184h52v56h-52z\" fill=\"none\" stroke=\"black\" stroke-width=\"3\"/><text x=\"196\" y=\"226\">+</text><path d=\"M224 184h52v56h-52z\" fill=\"none\" stroke=\"black\" stroke-width=\"3\"/><text x=\"308\" y=\"226\">=</text><path d=\"M336 184h52v56h-52z\" fill=\"none\" stroke=\"black\" stroke-width=\"3\"/><text x=\"230\" y=\"148\">13</text><text x=\"138\" y=\"226\">1</text><text x=\"250\" y=\"226\">3</text><text x=\"362\" y=\"226\">13</text></svg>",
+       "src": "data:image/svg+xml;utf8,<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 244\" width=\"460\" height=\"244\" font-family=\"sans-serif\" font-size=\"42\" text-anchor=\"middle\"><path d=\"M24 24h0M68 24h0M112 24h0M156 24h0M200 24h0M258 24h0M302 24h0M346 24h0M390 24h0M434 24h0M24 68h0M68 68h0M112 68h0M156 68h0M200 68h0M258 68h0M302 68h0M346 68h0M390 68h0M434 68h0\" stroke=\"black\" stroke-width=\"39\" stroke-linecap=\"round\"/><path d=\"M24 24h0M68 24h0M112 24h0M156 24h0M200 24h0M258 24h0M302 24h0M346 24h0M390 24h0M434 24h0M24 68h0M68 68h0M112 68h0M156 68h0M200 68h0M258 68h0M302 68h0M346 68h0M390 68h0M434 68h0\" stroke=\"white\" stroke-width=\"34\" stroke-linecap=\"round\"/><path d=\"M24 24h0M68 24h0M112 24h0M156 24h0M200 24h0M258 24h0M302 24h0M346 24h0M390 24h0\" stroke=\"silver\" stroke-width=\"34\" stroke-linecap=\"round\"/><path d=\"M434 24h0M24 68h0M68 68h0M112 68h0M156 68h0\" stroke=\"dimgray\" stroke-width=\"34\" stroke-linecap=\"round\"/><path d=\"M2 2h456v88H2z\" fill=\"none\" stroke=\"black\" stroke-width=\"3\"/><text x=\"38\" y=\"148\">9</text><text x=\"84\" y=\"148\">+</text><text x=\"130\" y=\"148\">5</text><text x=\"176\" y=\"148\">=</text><path d=\"M204 106h52v56h-52z\" fill=\"none\" stroke=\"black\" stroke-width=\"3\"/><text x=\"230\" y=\"148\">14</text><text x=\"38\" y=\"226\">9</text><text x=\"84\" y=\"226\">+</text><path d=\"M112 184h52v56h-52z\" fill=\"none\" stroke=\"black\" stroke-width=\"3\"/><text x=\"138\" y=\"226\">1</text><text x=\"196\" y=\"226\">+</text><path d=\"M224 184h52v56h-52z\" fill=\"none\" stroke=\"black\" stroke-width=\"3\"/><text x=\"250\" y=\"226\">4</text><text x=\"308\" y=\"226\">=</text><path d=\"M336 184h52v56h-52z\" fill=\"none\" stroke=\"black\" stroke-width=\"3\"/><text x=\"362\" y=\"226\">14</text></svg>",
        "ratio": 0.5304
       }
      ]
@@ -657,7 +657,7 @@
      "loesung": "",
      "bilder": [
       {
-       "src": "data:image/svg+xml;utf8,<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 166\" width=\"460\" height=\"166\" font-family=\"sans-serif\" font-size=\"42\" text-anchor=\"middle\"><path d=\"M24 24h0M68 24h0M112 24h0M156 24h0M200 24h0M258 24h0M302 24h0M346 24h0M390 24h0M434 24h0M24 68h0M68 68h0M112 68h0M156 68h0M200 68h0M258 68h0M302 68h0M346 68h0M390 68h0M434 68h0\" stroke=\"black\" stroke-width=\"39\" stroke-linecap=\"round\"/><path d=\"M24 24h0M68 24h0M112 24h0M156 24h0M200 24h0M258 24h0M302 24h0M346 24h0M390 24h0M434 24h0M24 68h0M68 68h0M112 68h0M156 68h0M200 68h0M258 68h0M302 68h0M346 68h0M390 68h0M434 68h0\" stroke=\"white\" stroke-width=\"34\" stroke-linecap=\"round\"/><path d=\"M24 24h0M68 24h0M112 24h0M156 24h0M200 24h0M258 24h0M302 24h0M346 24h0\" stroke=\"silver\" stroke-width=\"34\" stroke-linecap=\"round\"/><path d=\"M390 24h0M434 24h0M24 68h0M68 68h0M112 68h0\" stroke=\"dimgray\" stroke-width=\"34\" stroke-linecap=\"round\"/><path d=\"M2 2h456v88H2z\" fill=\"none\" stroke=\"black\" stroke-width=\"3\"/><text x=\"38\" y=\"148\">8</text><text x=\"84\" y=\"148\">+</text><path d=\"M112 106h52v56h-52z\" fill=\"none\" stroke=\"black\" stroke-width=\"3\"/><text x=\"196\" y=\"148\">+</text><path d=\"M224 106h52v56h-52z\" fill=\"none\" stroke=\"black\" stroke-width=\"3\"/><text x=\"308\" y=\"148\">=</text><path d=\"M336 106h52v56h-52z\" fill=\"none\" stroke=\"black\" stroke-width=\"3\"/><text x=\"138\" y=\"148\">2</text><text x=\"250\" y=\"148\">3</text><text x=\"362\" y=\"148\">13</text></svg>",
+       "src": "data:image/svg+xml;utf8,<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 166\" width=\"460\" height=\"166\" font-family=\"sans-serif\" font-size=\"42\" text-anchor=\"middle\"><path d=\"M24 24h0M68 24h0M112 24h0M156 24h0M200 24h0M258 24h0M302 24h0M346 24h0M390 24h0M434 24h0M24 68h0M68 68h0M112 68h0M156 68h0M200 68h0M258 68h0M302 68h0M346 68h0M390 68h0M434 68h0\" stroke=\"black\" stroke-width=\"39\" stroke-linecap=\"round\"/><path d=\"M24 24h0M68 24h0M112 24h0M156 24h0M200 24h0M258 24h0M302 24h0M346 24h0M390 24h0M434 24h0M24 68h0M68 68h0M112 68h0M156 68h0M200 68h0M258 68h0M302 68h0M346 68h0M390 68h0M434 68h0\" stroke=\"white\" stroke-width=\"34\" stroke-linecap=\"round\"/><path d=\"M24 24h0M68 24h0M112 24h0M156 24h0M200 24h0M258 24h0M302 24h0M346 24h0\" stroke=\"silver\" stroke-width=\"34\" stroke-linecap=\"round\"/><path d=\"M390 24h0M434 24h0M24 68h0M68 68h0M112 68h0M156 68h0\" stroke=\"dimgray\" stroke-width=\"34\" stroke-linecap=\"round\"/><path d=\"M2 2h456v88H2z\" fill=\"none\" stroke=\"black\" stroke-width=\"3\"/><text x=\"38\" y=\"148\">8</text><text x=\"84\" y=\"148\">+</text><path d=\"M112 106h52v56h-52z\" fill=\"none\" stroke=\"black\" stroke-width=\"3\"/><text x=\"138\" y=\"148\">2</text><text x=\"196\" y=\"148\">+</text><path d=\"M224 106h52v56h-52z\" fill=\"none\" stroke=\"black\" stroke-width=\"3\"/><text x=\"250\" y=\"148\">4</text><text x=\"308\" y=\"148\">=</text><path d=\"M336 106h52v56h-52z\" fill=\"none\" stroke=\"black\" stroke-width=\"3\"/><text x=\"362\" y=\"148\">14</text></svg>",
        "ratio": 0.3609
       }
      ]
@@ -682,14 +682,14 @@
      "loesung": "",
      "bilder": [
       {
-       "src": "data:image/svg+xml;utf8,<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 166\" width=\"460\" height=\"166\" font-family=\"sans-serif\" font-size=\"42\" text-anchor=\"middle\"><path d=\"M24 24h0M68 24h0M112 24h0M156 24h0M200 24h0M258 24h0M302 24h0M346 24h0M390 24h0M434 24h0M24 68h0M68 68h0M112 68h0M156 68h0M200 68h0M258 68h0M302 68h0M346 68h0M390 68h0M434 68h0\" stroke=\"black\" stroke-width=\"39\" stroke-linecap=\"round\"/><path d=\"M24 24h0M68 24h0M112 24h0M156 24h0M200 24h0M258 24h0M302 24h0M346 24h0M390 24h0M434 24h0M24 68h0M68 68h0M112 68h0M156 68h0M200 68h0M258 68h0M302 68h0M346 68h0M390 68h0M434 68h0\" stroke=\"white\" stroke-width=\"34\" stroke-linecap=\"round\"/><path d=\"M24 24h0M68 24h0M112 24h0M156 24h0M200 24h0M258 24h0M302 24h0\" stroke=\"silver\" stroke-width=\"34\" stroke-linecap=\"round\"/><path d=\"M346 24h0M390 24h0M434 24h0M24 68h0M68 68h0M112 68h0\" stroke=\"dimgray\" stroke-width=\"34\" stroke-linecap=\"round\"/><path d=\"M2 2h456v88H2z\" fill=\"none\" stroke=\"black\" stroke-width=\"3\"/><text x=\"38\" y=\"148\">7</text><text x=\"84\" y=\"148\">+</text><path d=\"M112 106h52v56h-52z\" fill=\"none\" stroke=\"black\" stroke-width=\"3\"/><text x=\"196\" y=\"148\">+</text><path d=\"M224 106h52v56h-52z\" fill=\"none\" stroke=\"black\" stroke-width=\"3\"/><text x=\"308\" y=\"148\">=</text><path d=\"M336 106h52v56h-52z\" fill=\"none\" stroke=\"black\" stroke-width=\"3\"/><text x=\"138\" y=\"148\">3</text><text x=\"250\" y=\"148\">3</text><text x=\"362\" y=\"148\">13</text></svg>",
+       "src": "data:image/svg+xml;utf8,<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 166\" width=\"460\" height=\"166\" font-family=\"sans-serif\" font-size=\"42\" text-anchor=\"middle\"><path d=\"M24 24h0M68 24h0M112 24h0M156 24h0M200 24h0M258 24h0M302 24h0M346 24h0M390 24h0M434 24h0M24 68h0M68 68h0M112 68h0M156 68h0M200 68h0M258 68h0M302 68h0M346 68h0M390 68h0M434 68h0\" stroke=\"black\" stroke-width=\"39\" stroke-linecap=\"round\"/><path d=\"M24 24h0M68 24h0M112 24h0M156 24h0M200 24h0M258 24h0M302 24h0M346 24h0M390 24h0M434 24h0M24 68h0M68 68h0M112 68h0M156 68h0M200 68h0M258 68h0M302 68h0M346 68h0M390 68h0M434 68h0\" stroke=\"white\" stroke-width=\"34\" stroke-linecap=\"round\"/><path d=\"M24 24h0M68 24h0M112 24h0M156 24h0M200 24h0M258 24h0M302 24h0\" stroke=\"silver\" stroke-width=\"34\" stroke-linecap=\"round\"/><path d=\"M346 24h0M390 24h0M434 24h0M24 68h0M68 68h0M112 68h0\" stroke=\"dimgray\" stroke-width=\"34\" stroke-linecap=\"round\"/><path d=\"M2 2h456v88H2z\" fill=\"none\" stroke=\"black\" stroke-width=\"3\"/><text x=\"38\" y=\"148\">7</text><text x=\"84\" y=\"148\">+</text><path d=\"M112 106h52v56h-52z\" fill=\"none\" stroke=\"black\" stroke-width=\"3\"/><text x=\"138\" y=\"148\">3</text><text x=\"196\" y=\"148\">+</text><path d=\"M224 106h52v56h-52z\" fill=\"none\" stroke=\"black\" stroke-width=\"3\"/><text x=\"250\" y=\"148\">3</text><text x=\"308\" y=\"148\">=</text><path d=\"M336 106h52v56h-52z\" fill=\"none\" stroke=\"black\" stroke-width=\"3\"/><text x=\"362\" y=\"148\">13</text></svg>",
        "ratio": 0.3609
       }
      ]
     },
     {
      "typ": "bild",
-     "src": "data:image/svg+xml;utf8,<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 166\" width=\"460\" height=\"166\" font-family=\"sans-serif\" font-size=\"42\" text-anchor=\"middle\"><path d=\"M24 24h0M68 24h0M112 24h0M156 24h0M200 24h0M258 24h0M302 24h0M346 24h0M390 24h0M434 24h0M24 68h0M68 68h0M112 68h0M156 68h0M200 68h0M258 68h0M302 68h0M346 68h0M390 68h0M434 68h0\" stroke=\"black\" stroke-width=\"39\" stroke-linecap=\"round\"/><path d=\"M24 24h0M68 24h0M112 24h0M156 24h0M200 24h0M258 24h0M302 24h0M346 24h0M390 24h0M434 24h0M24 68h0M68 68h0M112 68h0M156 68h0M200 68h0M258 68h0M302 68h0M346 68h0M390 68h0M434 68h0\" stroke=\"white\" stroke-width=\"34\" stroke-linecap=\"round\"/><path d=\"M2 2h456v88H2z\" fill=\"none\" stroke=\"black\" stroke-width=\"3\"/><text x=\"38\" y=\"148\">6</text><text x=\"84\" y=\"148\">+</text><text x=\"130\" y=\"148\">6</text><text x=\"176\" y=\"148\">+</text><path d=\"M204 106h52v56h-52z\" fill=\"none\" stroke=\"black\" stroke-width=\"3\"/><text x=\"288\" y=\"148\">=</text><path d=\"M316 106h52v56h-52z\" fill=\"none\" stroke=\"black\" stroke-width=\"3\"/></svg>",
+     "src": "data:image/svg+xml;utf8,<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 166\" width=\"460\" height=\"166\" font-family=\"sans-serif\" font-size=\"42\" text-anchor=\"middle\"><path d=\"M24 24h0M68 24h0M112 24h0M156 24h0M200 24h0M258 24h0M302 24h0M346 24h0M390 24h0M434 24h0M24 68h0M68 68h0M112 68h0M156 68h0M200 68h0M258 68h0M302 68h0M346 68h0M390 68h0M434 68h0\" stroke=\"black\" stroke-width=\"39\" stroke-linecap=\"round\"/><path d=\"M24 24h0M68 24h0M112 24h0M156 24h0M200 24h0M258 24h0M302 24h0M346 24h0M390 24h0M434 24h0M24 68h0M68 68h0M112 68h0M156 68h0M200 68h0M258 68h0M302 68h0M346 68h0M390 68h0M434 68h0\" stroke=\"white\" stroke-width=\"34\" stroke-linecap=\"round\"/><path d=\"M2 2h456v88H2z\" fill=\"none\" stroke=\"black\" stroke-width=\"3\"/><text x=\"38\" y=\"148\">6</text><text x=\"84\" y=\"148\">+</text><text x=\"138\" y=\"148\">6</text><text x=\"196\" y=\"148\">+</text><path d=\"M224 106h52v56h-52z\" fill=\"none\" stroke=\"black\" stroke-width=\"3\"/><text x=\"308\" y=\"148\">=</text><path d=\"M336 106h52v56h-52z\" fill=\"none\" stroke=\"black\" stroke-width=\"3\"/></svg>",
      "ratio": 0.3609,
      "breite": 100,
      "align": "mitte",
@@ -699,7 +699,7 @@
      "loesung": "",
      "bilder": [
       {
-       "src": "data:image/svg+xml;utf8,<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 166\" width=\"460\" height=\"166\" font-family=\"sans-serif\" font-size=\"42\" text-anchor=\"middle\"><path d=\"M24 24h0M68 24h0M112 24h0M156 24h0M200 24h0M258 24h0M302 24h0M346 24h0M390 24h0M434 24h0M24 68h0M68 68h0M112 68h0M156 68h0M200 68h0M258 68h0M302 68h0M346 68h0M390 68h0M434 68h0\" stroke=\"black\" stroke-width=\"39\" stroke-linecap=\"round\"/><path d=\"M24 24h0M68 24h0M112 24h0M156 24h0M200 24h0M258 24h0M302 24h0M346 24h0M390 24h0M434 24h0M24 68h0M68 68h0M112 68h0M156 68h0M200 68h0M258 68h0M302 68h0M346 68h0M390 68h0M434 68h0\" stroke=\"white\" stroke-width=\"34\" stroke-linecap=\"round\"/><path d=\"M24 24h0M68 24h0M112 24h0M156 24h0M200 24h0M258 24h0M302 24h0\" stroke=\"silver\" stroke-width=\"34\" stroke-linecap=\"round\"/><path d=\"M346 24h0M390 24h0M434 24h0M24 68h0M68 68h0M112 68h0\" stroke=\"dimgray\" stroke-width=\"34\" stroke-linecap=\"round\"/><path d=\"M2 2h456v88H2z\" fill=\"none\" stroke=\"black\" stroke-width=\"3\"/><text x=\"38\" y=\"148\">6</text><text x=\"84\" y=\"148\">+</text><text x=\"130\" y=\"148\">6</text><text x=\"176\" y=\"148\">+</text><path d=\"M204 106h52v56h-52z\" fill=\"none\" stroke=\"black\" stroke-width=\"3\"/><text x=\"288\" y=\"148\">=</text><path d=\"M316 106h52v56h-52z\" fill=\"none\" stroke=\"black\" stroke-width=\"3\"/><text x=\"230\" y=\"148\">1</text><text x=\"342\" y=\"148\">13</text></svg>",
+       "src": "data:image/svg+xml;utf8,<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 166\" width=\"460\" height=\"166\" font-family=\"sans-serif\" font-size=\"42\" text-anchor=\"middle\"><path d=\"M24 24h0M68 24h0M112 24h0M156 24h0M200 24h0M258 24h0M302 24h0M346 24h0M390 24h0M434 24h0M24 68h0M68 68h0M112 68h0M156 68h0M200 68h0M258 68h0M302 68h0M346 68h0M390 68h0M434 68h0\" stroke=\"black\" stroke-width=\"39\" stroke-linecap=\"round\"/><path d=\"M24 24h0M68 24h0M112 24h0M156 24h0M200 24h0M258 24h0M302 24h0M346 24h0M390 24h0M434 24h0M24 68h0M68 68h0M112 68h0M156 68h0M200 68h0M258 68h0M302 68h0M346 68h0M390 68h0M434 68h0\" stroke=\"white\" stroke-width=\"34\" stroke-linecap=\"round\"/><path d=\"M24 24h0M68 24h0M112 24h0M156 24h0M200 24h0M258 24h0M302 24h0\" stroke=\"silver\" stroke-width=\"34\" stroke-linecap=\"round\"/><path d=\"M24 68h0M68 68h0M112 68h0M156 68h0M200 68h0M258 68h0\" stroke=\"dimgray\" stroke-width=\"34\" stroke-linecap=\"round\"/><path d=\"M2 2h456v88H2z\" fill=\"none\" stroke=\"black\" stroke-width=\"3\"/><text x=\"38\" y=\"148\">6</text><text x=\"84\" y=\"148\">+</text><text x=\"138\" y=\"148\">6</text><text x=\"196\" y=\"148\">+</text><path d=\"M224 106h52v56h-52z\" fill=\"none\" stroke=\"black\" stroke-width=\"3\"/><text x=\"250\" y=\"148\">1</text><text x=\"308\" y=\"148\">=</text><path d=\"M336 106h52v56h-52z\" fill=\"none\" stroke=\"black\" stroke-width=\"3\"/><text x=\"362\" y=\"148\">13</text></svg>",
        "ratio": 0.3609
       }
      ]

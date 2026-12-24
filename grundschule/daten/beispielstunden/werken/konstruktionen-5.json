@@ -188,7 +188,7 @@
     "tz": [
      2
     ],
-    "lehrer": "Zeigt langsam den Rand: Beide Längsseiten eine Fingerbreite hochknicken.\nZeigt die Ziehharmonika: Kante auf Kante, mit dem Finger fest streichen, umdrehen, wieder falten.\nLässt jedes Kind mitmachen, ein Falt nach dem anderen.\nHilft Kindern mit Faltblatt: „Knicke auf der gestrichelten Linie.“",
+    "lehrer": "Zeigt langsam den Rand: Beide Längsseiten zwei Finger breit hochknicken.\nZeigt die Ziehharmonika: Kante auf Kante, mit dem Finger fest streichen, umdrehen, wieder falten.\nLässt jedes Kind mitmachen, ein Falt nach dem anderen.\nSagt: „Die Falten laufen von einem Buch zum anderen.“\nHilft Kindern mit Faltblatt: „Für den Rand knickst du nur die erste und die letzte Linie, für die Ziehharmonika alle, hin und her.“",
     "kinder": "Falten mit: erst die Ränder, dann die Ziehharmonika.\nStreichen jede Falte mit dem Finger oder dem Fingernagel fest.\nVergleichen mit dem Partnerkind.",
     "medien": [
      {
@@ -219,11 +219,11 @@
     "teile": [
      {
       "n": "Basis",
-      "t": "Falten am Faltblatt entlang der gestrichelten Linien, mit dem Finger streichen."
+      "t": "Falten am Faltblatt: ein Kind knickt für den Rand nur die erste und die letzte Linie, das andere für die Ziehharmonika alle Linien hin und her."
      },
      {
       "n": "Erweitert",
-      "t": "Falten auf leerem Blatt: nach dem Rand eine Ziehharmonika mit schmalen und eine mit breiten Falten."
+      "t": "Falten zu zweit auf leeren Blättern: einen Rand, eine Ziehharmonika mit schmalen und eine mit breiten Falten."
      }
     ]
    },
@@ -242,7 +242,7 @@
      3
     ],
     "lehrer": "Stellt jeder Vierergruppe 20 gleiche Bauklötze, eine flache Schachtel und Steckwürfel hin.\nZeigt: Schachtel vorsichtig mitten auf die Brücke, einen Klotz nach dem anderen hineinlegen und laut zählen.\nSagt: „Fällt die Brücke oder berührt sie den Tisch, hört ihr auf. Für jeden Klotz steckt ihr einen Würfel auf euren Turm.“\nGeht herum und lässt die Zahlen vorhersagen: „Mehr oder weniger als die glatte?“",
-    "kinder": "Testen zuerst das glatte Blatt, dann den Rand, dann die Ziehharmonika.\nZählen laut: „Eins, zwei, drei …“\nStecken Würfel zu Türmen und stellen sie neben die Brücken.\nVergleichen die Türme: „Der hier ist höher.“",
+    "kinder": "Wählen aus der Gruppe eine Randbrücke und eine Ziehharmonika. Testen zuerst das glatte Blatt, dann den Rand, dann die Ziehharmonika.\nZählen laut: „Eins, zwei, drei …“\nStecken Würfel zu Türmen und stellen sie neben die Brücken.\nVergleichen die Türme: „Der hier ist höher.“",
     "medien": [
      {
       "typ": "frei",
@@ -259,7 +259,7 @@
      "11 Minuten",
      "Legt Klötze auf drei Brücken und zählt. Baut Türme.",
      "Zwei Paare, die sich abwechseln",
-     "Zähl mit, Lehrkraft",
+     "Die anderen zählen mit, Lehrkraft",
      "Fertig, wenn drei Türme stehen",
      "Türme vergleichen",
      "Zählversuch"
@@ -290,12 +290,12 @@
      3,
      4
     ],
-    "lehrer": "Stellt die höchsten Türme in die Mitte und fragt: „Welche Brücke trug die meisten Klötze? Wie sah sie aus?“\nFragt: „War das Papier dicker?“\nGibt ein aufgeschnittenes Stück Wellpappe und einen Grashalm herum: „Was seht ihr darin?“\nDaumenprobe: „Ich weiß, wie ein Blatt mehr tragen kann.“",
-    "kinder": "Antworten: „Die Ziehharmonika.“ „Das Papier war gleich.“\nFahren mit dem Finger über die Wellen und über die Rippen im Grashalm.\nZeigen mit dem Daumen.",
+    "lehrer": "Stellt die höchsten Türme in die Mitte und fragt: „Welche Brücke trug die meisten Klötze? Wie sah sie aus?“\nFragt: „War das Papier dicker?“\nGibt ein aufgeschnittenes Stück Wellpappe und einen Grashalm herum: „Was seht ihr darin?“ Die Antwort hilft sie finden: Wellen in der Pappe, ein Rohr beim Halm.\nDaumenprobe: „Ich weiß, wie ein Blatt mehr tragen kann.“",
+    "kinder": "Antworten: „Die Ziehharmonika.“ „Das Papier war gleich.“\nFahren mit dem Finger über die Wellen und schauen in den hohlen Halm.\nZeigen mit dem Daumen.",
     "medien": [
      {
       "typ": "frei",
-      "name": "die Türme, Wellpappe, Grashalm"
+      "name": "die Türme, Wellpappe, 1 trockener Strohhalm"
      },
      {
       "typ": "karten",
@@ -303,10 +303,10 @@
       "name": "Tafelbild"
      }
     ],
-    "kommentar": "Die Kinder begreifen, dass nicht mehr Material, sondern die Form trägt. Wellpappe und Gras zeigen denselben Trick."
+    "kommentar": "Die Kinder begreifen, dass nicht mehr Material, sondern die Form trägt. Auch bei Wellpappe und Halm hilft die Form."
    }
   ],
-  "material": "Je Paar (12): 2 gleiche Bücher, 1 Abstandsstreifen aus Pappe (15 cm), 1 Spielzeugauto (oder kleiner Klotz), 8 Blätter A4 (80 g)\nJe Vierergruppe (6): 20 gleiche Bauklötze, 1 flache Schachtel, 60 Steckwürfel\nLehrkraft: 2 Bücher, 1 Spielzeugauto, 1 aufgeschnittenes Stück Wellpappe, 1 Grashalm, Muster Ziehharmonika",
+  "material": "Je Paar (12): 2 gleiche Bücher, 1 Abstandsstreifen aus Pappe (15 cm), 1 Spielzeugauto (oder kleiner Klotz), 8 Blätter A4 (80 g)\nJe Vierergruppe (6): 20 gleiche Bauklötze, 1 flache Schachtel, 60 Steckwürfel\nLehrkraft: 2 Bücher, 1 Spielzeugauto, 1 aufgeschnittenes Stück Wellpappe, 1 trockener Halm aus Stroh, Muster Ziehharmonika",
   "notizen": "Plan B\n– Zeit knapp: nur glatt und Ziehharmonika testen.\n– Wenig Bauklötze: jede Gruppe teilt sich 10 Klötze, gezählt wird bis 10.\nErwartete Ergebnisse\n– Glatt: trägt kaum etwas. Rand: einige Klötze mehr. Ziehharmonika: meist die meisten. Ein anderes Ergebnis ist möglich, wenn Falten locker oder die Bücher zu nah stehen; dann gemeinsam neu prüfen.\nSicherheit und Organisation\n– Schachtel nie über Kopfhöhe, Klötze bleiben auf dem Tisch. Blätter vorher auf die Tische verteilen. Falten mit dem Finger streichen.",
   "sachanalyse": "Stabil sein\n– Ein Gegenstand ist stabil, wenn er trotz Kräften in Ruhe bleibt oder danach wieder dorthin zurückkehrt [[moelkg 36]]\n– Auf ihn wirken sein Gewicht und weitere Lasten, etwa auf einer Brücke [[moelkg 36]]\n– Eine dickere Fahrbahn ist belastbarer, wird aber auch schwerer und bei Brücken unwirtschaftlich [[prsu13 128]]\nStärke durch die Form\n– Kinder können ein A4-Blatt so bearbeiten, dass es 25 cm überbrückt und möglichst viele Bauklötze trägt [[prsu13 128]]\n– Zickzackbrücken erweisen sich dabei als am stabilsten [[prsu13 129]]\n– Höhere hochgebogene Ränder machen eine Papierbrücke stabiler [[prsu13 129]]\n– Profile findet man etwa bei Grashalm, Knochen, Wellblech, Wellpappe und Fahrradrahmen [[prsu13 129]]\nWellpappe\n– Wellpappe ist wellenförmig gepresste Pappe, die meist auf einer Seite mit glattem Papier beklebt ist [[dwwellpa]]\nBrücken\n– Bei einer Balkenbrücke liegt ein Träger an beiden Enden auf und biegt sich unter Last leicht durch [[dmbrueck]]",
   "lernvoraussetzungen": "Die Kinder können mit dem Partnerkind arbeiten, Papier knicken und bis 20 zählen. Lesen ist nicht nötig.",
@@ -393,15 +393,15 @@
   },
   "vorher": [
    {
-    "t": "Probelauf mit genau diesem Papier, Abstand 15 cm und den Bauklötzen: Die glatte Brücke muss deutlich weniger tragen als die Ziehharmonika. Trägt die Ziehharmonika mehr als 20 Klötze, kleinere Klötze wählen oder den Abstand auf 18 cm vergrößern",
+    "t": "Probelauf mit genau diesem Papier, Abstand 15 cm und den Bauklötzen: Die glatte Brücke muss deutlich weniger tragen als die Ziehharmonika. Trägt die Ziehharmonika mehr als 20 Klötze, schwerere Klötze wählen oder den Abstand vergrößern",
     "tage": 7
    },
    {
-    "t": "Faltblätter für die Basisgruppe drucken (in 100 %), Muster falten, 12 Abstandsstreifen schneiden",
+    "t": "Je Basispaar 2 Faltblätter drucken (in 100 %), Muster falten, 12 Abstandsstreifen schneiden",
     "tage": 1
    },
    {
-    "t": "Wellpappe aufschneiden, Grashalm holen, Bücher, Autos und Klötze je Tisch bereitlegen",
+    "t": "Wellpappe aufschneiden, einen Strohhalm aus echtem Stroh besorgen, Bücher, Autos und Klötze je Tisch bereitlegen",
     "tage": 0
    }
   ],

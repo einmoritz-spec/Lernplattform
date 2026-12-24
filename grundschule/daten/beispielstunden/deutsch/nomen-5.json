@@ -67,8 +67,8 @@
     "kb": "Sprache und Sprachgebrauch untersuchen",
     "diff": {
      "an": true,
-     "basis": "nur am Begleiter und bei „Affe“ am Nomen",
-     "erw": "zusätzlich an Bär, Löwe und Junge, die eine eigene Endung bekommen"
+     "basis": "am Begleiter und an den Endungen bei „Affe“ und „Zebra“",
+     "erw": "zusätzlich an „Bär“, „Löwe“ oder „Junge“, die eine eigene Endung bekommen"
     }
    },
    {
@@ -176,7 +176,7 @@
      2,
      4
     ],
-    "lehrer": "Verteilt je Gruppe die Satzstreifen und die vier Fragekarten.\nMacht am ersten Satz vor: „Wer ist traurig? Der Affe. Die Karte „Wer?“ passt.“\nStellt den Timer und geht herum: „Wie fragst du? Lies die ganze Frage vor.“\nNach 9 Minuten: „Schreibt in die Tabelle, was beim Affen steht. Unterstreicht, was sich ändert.“\nNennt die Namen der Fälle und schreibt sie an.",
+    "lehrer": "Verteilt je Gruppe die Satzstreifen und die vier Fragekarten.\nMacht am ersten Satz vor: „Wer ist traurig? Der Affe. Die Karte „Wer?“ passt.“\nStellt den Timer und geht herum: „Wie fragst du? Lies die ganze Frage vor.“\nNach 9 Minuten: „Schreibt in die Tabelle, was beim Affen steht. Unterstreicht, was sich ändert.“\nNennt die Namen der Fälle, schreibt sie an und lässt sie in der Tabelle neben die Fragen schreiben.",
     "kinder": "Ordnen jeder Frage einen Satz zu und lesen die vollständige Frage, zum Beispiel „Wem gefällt das nicht?“.\nTragen „der Affe“, „des Affen“, „dem Affen“, „den Affen“ ein.\nUnterstreichen Begleiter und Endung.",
     "medien": [
      {
@@ -200,7 +200,7 @@
       "name": "Timer"
      }
     ],
-    "kommentar": "Die Kinder gewinnen die Fragen aus dem Satz. Die Fachnamen kommen erst, wenn die Sache gesehen ist.",
+    "kommentar": "Die Kinder gewinnen die Fragen aus dem Satz. Die Fachnamen kommen erst, wenn die Sache gesehen ist, und werden dann auf dem Blatt ergänzt.",
     "kommentarAp": "Jedes Kind der Gruppe liest einmal eine Frage vor. Die anderen dürfen verbessern.",
     "auftrag": [
      "12 Minuten",
@@ -214,7 +214,7 @@
     "teile": [
      {
       "n": "Basis",
-      "t": "Beginnt mit Wer, Wem und Wen. Die Frage Wessen übernimmt die Lehrkraft in der Runde am Tisch."
+      "t": "Ordnet zuerst Wer, Wem und Wen zu. Ein Satz bleibt übrig: Ihn prüft die Gruppe mit der Frage „Wessen Ball ist weg?“."
      },
      {
       "n": "Erweitert",
@@ -237,7 +237,7 @@
      2,
      1
     ],
-    "lehrer": "Sagt: „Baut dieselben vier Sätze mit der Eule und dem Zebra. Schreibt nur Begleiter und Nomen in die Tabelle.“\nFragt nach 8 Minuten: „Wo steht bei der Eule zweimal dasselbe? Woran erkennt ihr dann den Fall?“\nHält fest: „Bei „die Eule“ bleibt das Nomen gleich, nur der Begleiter zeigt den Fall, und er sieht sich manchmal doppelt.“",
+    "lehrer": "Sagt: „Baut dieselben vier Sätze mit der Eule und dem Zebra. Schreibt nur Begleiter und Nomen in die Tabelle.“\nFragt nach 8 Minuten: „Wo steht bei der Eule zweimal dasselbe? Woran erkennt ihr dann den Fall?“\nHält fest: „Bei „die Eule“ bleibt das Nomen gleich, nur der Begleiter zeigt den Fall, und er sieht manchmal zweimal gleich aus.“",
     "kinder": "Bilden laut die Sätze und schreiben „die Eule, der Eule, der Eule, die Eule“ und „das Zebra, des Zebras, dem Zebra, das Zebra“.\nEntdecken: „Die Eule sieht zweimal gleich aus.“, „Da hilft die Frage.“",
     "medien": [
      {
@@ -292,7 +292,7 @@
     "tz": [
      1
     ],
-    "lehrer": "Hängt in vier Ecken die Fragen Wer?, Wessen?, Wem?, Wen?.\nLiest Sätze vor und nennt eine Nomengruppe: „Der Hund bellt.“, „Ich danke dem Hund.“, „Die Leine des Hundes reißt.“, „Ich sehe den Hund.“\nFragt in jeder Ecke ein Kind nach der Frage.",
+    "lehrer": "Hängt in vier Ecken die Fragen Wer?, Wessen?, Wem?, Wen?.\nLiest Sätze vor und nennt eine Nomengruppe: „Der Hund bellt.“, „Ich danke dem Hund.“, „Die Leine des Hundes reißt.“, „Ich sehe den Hund.“, „Die Katze schläft.“, „Der Schwanz der Katze zuckt.“, „Ich gebe der Katze Futter.“, „Ich streichle die Katze.“\nFragt in jeder Ecke ein Kind nach der Frage.",
     "kinder": "Gehen zur passenden Frage.\nSagen zum Beispiel: „Wem danke ich? Dem Hund.“",
     "medien": [
      {
@@ -375,7 +375,7 @@
      3
     ],
     "lehrer": "Verteilt die Streifen und Klammern: „Wählt ein Nomen. Schreibt zu jeder Frage einen Satz und unterstreicht Begleiter und Nomen.“\nZeigt, wie man die Streifen locht und mit der Klammer verbindet.\nLässt zum Schluss jedes Kind den Fächer mit der Frage selbst prüfen.",
-    "kinder": "Wählen ein Nomen und schreiben vier Sätze.\nSchneiden die Streifen aus, lochen und klammern sie.\nPrüfen mit den Fragekarten.",
+    "kinder": "Wählen ein Nomen und schreiben vier Sätze.\nSchneiden die Streifen aus, lochen und klammern sie.\nPrüfen mit den Fragen an der Tafel.",
     "medien": [
      {
       "typ": "blatt",
@@ -395,7 +395,7 @@
      "Jedes Kind für sich",
      "Satzrahmen und Forscherblatt",
      "Fertig, wenn vier Streifen beschriftet und geklammert sind.",
-     "Mit den Fragekarten selbst prüfen",
+     "Mit den Fragen an der Tafel selbst prüfen",
      "Fächer-Streifen"
     ],
     "teile": [
@@ -423,7 +423,7 @@
     "tz": [
      4
     ],
-    "lehrer": "Schreibt an: „Ich helfe der Hund.“\nFragt: „Was stimmt nicht? Woran merkt ihr es?“\nLässt jedes Kind auf einen Zettel den richtigen Satz und die Frage schreiben.\nKehrt zu den Vermutungen vom Anfang zurück: „Wer bestimmt das Kostüm?“",
+    "lehrer": "Schreibt an: „Ich helfe der Hund.“\nFragt: „Was stimmt nicht? Woran merkt ihr es?“\nLässt jedes Kind auf einen Zettel den richtigen Satz und die Frage schreiben. Wer fertig ist, erfindet auf der Rückseite einen eigenen Fehlersatz für die Tischgruppe.\nKehrt zu den Vermutungen vom Anfang zurück: „Wer bestimmt das Kostüm?“",
     "kinder": "Sagen: „Wem helfe ich? Dem Hund.“\nSchreiben: „Ich helfe dem Hund. Wem?“\nAntworten: „Was das Nomen im Satz tut, sagt die Frage.“",
     "medien": [
      {
@@ -673,13 +673,13 @@
     "id": "k4",
     "name": "Satzrahmen",
     "art": "text",
-    "text": "Wer?          … ist im Klassenzimmer.\nWessen?    Der Platz … ist am Fenster.\nWem?         Ich gebe … einen Namen.\nWen?          Ich sehe … ."
+    "text": "Wer? Was?: … ist im Klassenzimmer.\nWessen?: Der Platz … ist am Fenster.\nWem?: Ich gebe … einen Namen.\nWen? Was?: Ich sehe … ."
    },
    {
     "id": "k5",
     "name": "Tafelbild",
     "art": "text",
-    "text": "Wer bestimmt das Kostüm? Die Aufgabe im Satz.\n\n1. Fall  Nominativ     Wer? Was?       der Affe     die Eule     das Zebra\n2. Fall  Genitiv         Wessen?          des Affen    der Eule     des Zebras\n3. Fall  Dativ            Wem?              dem Affen    der Eule     dem Zebra\n4. Fall  Akkusativ     Wen? Was?       den Affen     die Eule     das Zebra"
+    "text": "Wer bestimmt das Kostüm? Die Aufgabe im Satz.\n\n1. Fall, Nominativ (Wer? Was?): der Affe, die Eule, das Zebra\n2. Fall, Genitiv (Wessen?): des Affen, der Eule, des Zebras\n3. Fall, Dativ (Wem?): dem Affen, der Eule, dem Zebra\n4. Fall, Akkusativ (Wen? Was?): den Affen, die Eule, das Zebra"
    },
    {
     "id": "k7",
@@ -738,12 +738,12 @@
    "kommentarAp": "Wer einen Fehlersatz erfinden will, darf ihn der Nachbargruppe geben."
   },
   "dida": {
-   "exemplar": "Am Affen, an der Eule und am Zebra wird sichtbar, dass im Deutschen die Aufgabe eines Nomens im Satz an seiner Form und vor allem an seinem Begleiter abzulesen ist. Dieselbe Frageprobe hilft bei jedem anderen Nomen und in jeder anderen Sprache mit Fällen als Vergleich.",
+   "exemplar": "Am Affen, an der Eule und am Zebra wird sichtbar, dass im Deutschen die Aufgabe eines Nomens im Satz an seiner Form und vor allem an seinem Begleiter abzulesen ist. Dieselbe Frageprobe hilft bei jedem anderen Nomen.",
    "gegenwart": "Die Kinder benutzen alle vier Fälle täglich, ohne sie zu benennen. Fehler wie „mit die Kinder“ oder „Ich helfe der Hund“ hören sie in Klasse und Familie und verbessern sie oft nach Gefühl.",
    "zukunft": "Fälle brauchen die Kinder bei Satzgliedern, bei der Adjektivendung und beim Lernen von Fremdsprachen. In der weiterführenden Schule sind die Fachbegriffe Voraussetzung.",
    "struktur": "Die Aufgabe im Satz bestimmt den Fall, der Fall verändert Begleiter und manchmal das Nomen. Bei männlichen Nomen wie Affe ändern sich Nomen und Begleiter, bei weiblichen nur der Begleiter und manche Formen sehen gleich aus. Darum braucht es die Frage.",
    "zugang": "Vier fast gleiche Sätze über einen traurigen Affen werfen die Frage auf, warum er jedes Mal anders heißt. Die Streifen lassen sich anfassen und umlegen, so wird die Veränderung sichtbar und nicht nur behauptet.",
-   "reduktion": "Ausgewählt sind die Einzahl mit dem bestimmten Artikel und vier Beispielnomen. Mehrzahl, unbestimmter Artikel und Fälle nach Präpositionen bleiben weg. Dass der Fall durch die Frageprobe „herausgefunden“ wird, ist eine Vereinfachung, die für diese Sätze verlässlich ist.",
+   "reduktion": "Ausgewählt sind die Einzahl mit dem bestimmten Artikel und die drei Leitnomen Affe, Eule und Zebra. Mehrzahl, unbestimmter Artikel und Fälle nach Präpositionen bleiben weg. Dass der Fall durch die Frageprobe „herausgefunden“ wird, ist eine Vereinfachung, die für diese Sätze verlässlich ist.",
    "methodik": "Erst forschen die Gruppen am männlichen Nomen, weil man dort die Änderung sieht, dann kommen Eule und Zebra, wo sie verschwimmt. Fachbegriffe werden erst danach benannt. Das Würfeln übt in kurzen Runden, der Fächer sichert für jedes Kind.",
    "diff": "Alle bauen, fragen und schreiben. Basis arbeitet mit Wer, Wem und Wen, mit den Nomen Hund, Lehrerin und Buch und Satzrahmen. Erweitert nimmt Wessen dazu und Nomen wie Bär und Löwe, die eine eigene Endung bekommen. Entschieden wird nach der ersten Forschungsphase am Verlauf der Tabelle.",
    "schwierig": "Kinder verwechseln „Wem“ und „Wen“: den ganzen Fragesatz laut sprechen lassen. „der Eule“ wird für männlich gehalten: auf die Frage „die oder der?“ in der Grundform zurückgehen. Statt „des Affen“ sagen sie „von dem Affen“: die Genitivform anbieten und ohne Tadel wiederholen."
@@ -780,31 +780,31 @@
      "typ": "tabelle",
      "zellen": [
       [
-       "Fall und Frage",
+       "Frage und Fall",
        "der Affe",
        "die Eule",
        "das Zebra"
       ],
       [
-       "1. Nominativ: Wer? Was?",
+       "Wer? Was?",
        "[der Affe]",
        "[die Eule]",
        "[das Zebra]"
       ],
       [
-       "2. Genitiv: Wessen?",
+       "Wessen?",
        "[des Affen]",
        "[der Eule]",
        "[des Zebras]"
       ],
       [
-       "3. Dativ: Wem?",
+       "Wem?",
        "[dem Affen]",
        "[der Eule]",
        "[dem Zebra]"
       ],
       [
-       "4. Akkusativ: Wen? Was?",
+       "Wen? Was?",
        "[den Affen]",
        "[die Eule]",
        "[das Zebra]"
@@ -831,7 +831,7 @@
      "typ": "aufgabe",
      "anw": "Schreibe zwei Sätze aus dem Würfelspiel auf. Schreibe die Frage dazu.",
      "loesung": "z. B. Ich sehe den Hund. Wen?",
-     "niveau": 2,
+     "niveau": 0,
      "z": 3,
      "lin": "4"
     }
@@ -849,7 +849,7 @@
    "bs": [
     {
      "typ": "aufgabe",
-     "anw": "Wähle ein Nomen. Schreibe zu jeder Frage einen Satz. Schneide die Streifen aus und verbinde sie links mit einer Klammer.",
+     "anw": "Wähle ein Nomen. Schreibe zu jeder Frage einen Satz. Schneide die Streifen aus und verbinde sie an der rechten Seite mit einer Klammer. Lass dort Platz.",
      "sym": [
       "schreiben",
       "schneiden"

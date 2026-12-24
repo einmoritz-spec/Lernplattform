@@ -54,7 +54,7 @@
    {
     "teile": {
      "subj": "Die Schülerinnen und Schüler",
-     "bed": "mit dem Probesatz „ein …es Kind oder Ding“",
+     "bed": "mit dem Probesatz „ein …es Kind, ein …es Ding oder ein …er Tag“",
      "mass": "sorgfältig",
      "inhalt": "die gebauten Wörter",
      "op": "prüfen"
@@ -268,7 +268,7 @@
      "Bausteinkarten und Satzanfang an der Tafel",
      "Fertig, wenn das Partnerkind geraten hat.",
      "Partnerkind sagt, ob die Erklärung passt",
-     "Aufgabe mit den drei Sternen"
+     "Aufgabe 3 auf dem Blatt"
     ],
     "teile": [
      {
@@ -309,8 +309,8 @@
     "kommentarAp": "Die Daumenprobe lässt auch leise Kinder antworten."
    }
   ],
-  "material": "Je Paar 1 Umschlag mit Bausteinkarten (8 Basis, 4 Erweitert, je 1 Ersatz), 1 Arbeitsblatt je Kind\n4 Wörterbücher\nMagnete für die Tafel, farbige Kreide",
-  "notizen": "Plan B\n– Zeit knapp: Erfinderwörter nur mündlich.\n– Ohne Wörterbuch: Zweifelwörter an die Tafel, am Ende gemeinsam klären.\nErwartete Ergebnisse\n– Basis: freundlich, freundlos, glücklich, glücklos, mutig, mutlos, windig, windlos, lustig, lustlos, erfolglos.\n– Erweitert: brauchbar, drehbar, essbar, sparsam, biegsam (auch biegbar), wachsam, neidisch, neidlos, stürmisch (passt zu Sturm und stürmen).\n– Mit un-: unfreundlich, unglücklich, unlustig, unbrauchbar. Vorsicht: „unmutig“ bedeutet verärgert, das Gegenteil von mutig ist mutlos oder feige.\nOrganisation\n– Karten je Satz in Umschläge, Umschläge mit Punkt für Erweitert kennzeichnen, ohne das zu benennen.",
+  "material": "Je Paar 1 Umschlag mit Bausteinkarten (8 Basis, 4 Erweitert, dazu je 1 Satz für Tafel und Ersatz), 1 Arbeitsblatt je Kind\n4 Wörterbücher\nMagnete für die Tafel, farbige Kreide",
+  "notizen": "Plan B\n– Zeit knapp: Erfinderwörter nur mündlich.\n– Ohne Wörterbuch: Zweifelwörter an die Tafel, am Ende gemeinsam klären.\nErwartete Ergebnisse\n– Basis: freundlich, freundlos, glücklich, glücklos, mutig, mutlos, windig, windlos, lustig, lustlos, erfolglos.\n– Erweitert: brauchbar, drehbar, essbar, sparsam, biegsam (auch biegbar), wachsam, neidisch, stürmisch (passt zu Sturm und stürmen).\n– Mit un-: unfreundlich, unglücklich, unlustig, unbrauchbar, unbiegsam, unsparsam. Vorsicht: „unmutig“ bedeutet verärgert, das Gegenteil von mutig ist mutlos oder feige.\nOrganisation\n– Karten je Satz in Umschläge, Umschläge mit Punkt für Erweitert kennzeichnen, ohne das zu benennen.",
   "lernvoraussetzungen": "Die Kinder erkennen Nomen, Verben und Adjektive an einfachen Beispielen. Sie wissen, dass Nomen großgeschrieben werden, und können in einer Wörterliste nachschlagen.",
   "lv": {
    "vw": [
@@ -387,7 +387,7 @@
     "art": "karten",
     "gr": "klein",
     "stufe": "basis",
-    "saetze": 8,
+    "saetze": 9,
     "liste": [
      {
       "v": "der Freund",
@@ -447,7 +447,7 @@
     "art": "karten",
     "gr": "klein",
     "stufe": "erw",
-    "saetze": 4,
+    "saetze": 5,
     "liste": [
      {
       "v": "brauchen",
@@ -545,7 +545,7 @@
     "id": "k4",
     "name": "Tafelbild",
     "art": "text",
-    "text": "Aus Nomen und Verben werden Adjektive\n\n-ig        -lich          -los        -bar        -sam        -isch\nmutig      freundlich     mutlos      drehbar     sparsam     neidisch\n\nun- kehrt um: freundlich, unfreundlich\n\nMerke: Wortbausteine machen aus Nomen und Verben Adjektive.\nAdjektive schreiben wir klein."
+    "text": "Aus Nomen und Verben werden Adjektive\n\n-ig: mutig, windig\n-lich: freundlich, glücklich\n-los: mutlos, erfolglos\n-bar: drehbar, essbar\n-sam: sparsam, biegsam\n-isch: neidisch, stürmisch\n\nun- kehrt um: freundlich, unfreundlich\n\nMerke: Wortbausteine machen aus Nomen und Verben Adjektive.\nAdjektive schreiben wir klein."
    }
   ],
   "reserve": {
@@ -562,8 +562,8 @@
     1,
     3
    ],
-   "lehrer": "Liest Erklärungen vor: „Etwas, das man essen kann.“, „Ein Kind ohne Mut.“, „Ein Tag voller Sturm.“, „Ein Mensch, der gern spart.“\nLässt die Paare das Wort mit den Karten legen und hochhalten.",
-   "kinder": "Legen „essbar“, „mutlos“, „stürmisch“, „sparsam“ und begründen den Baustein.",
+   "lehrer": "Liest Erklärungen abwechselnd vor: „Ein Kind ohne Mut.“, „Etwas, das man essen kann.“, „Ein Tag voller Wind.“, „Ein Mensch, der gern spart.“\nSagt: „Legt das Wort, wenn ihr die Karten dafür habt. Sonst flüstert euch den Baustein zu.“\nFragt nach jedem Wort: „Welcher Baustein steckt darin?“",
+   "kinder": "Legen je nach Umschlag „mutlos“ und „windig“ oder „essbar“ und „sparsam“, die anderen Paare überlegen den Baustein.\nBegründen: „los heißt ohne.“, „bar heißt, man kann es.“",
    "medien": [
     {
      "typ": "karten",
@@ -593,7 +593,7 @@
   "sachanalyse": "Wie Adjektive gebaut werden\n– Aus Nomen werden mit -lich, -isch, -ig und -los Adjektive: freundlich, neidisch, lustig, erfolglos [[gsg 81]]\n– Aus Verben werden mit -bar, -lich, -sam und -isch Adjektive: brauchbar, beweglich, sparsam, stürmisch [[gsg 81]]\n– Die Vorsilben un-, ur- und hyper- bilden aus Adjektiven neue Adjektive: ungeduldig, uralt, hypermodern [[gsg 79]]\n– Nachgestellte Bausteine können auch an ein Adjektiv treten, wie bei kleinlich, süßlich und gelblich [[gsg 81]]\n– Adjektive werden vor allem durch Ableitung mit Endungen gebildet, daneben durch Zusammensetzung wie hellblau [[gramadj]]\nWas Adjektive tun\n– Adjektive bezeichnen Eigenschaften und Merkmale von Lebewesen, Gegenständen und Gefühlen [[gsg 26]]\n– Direkt vor dem Nomen wird das Adjektiv gebeugt und richtet sich nach ihm [[gsg 27]]\n– Nach dem Nomen mit sein, werden oder bleiben verändert es seine Form nicht: Die Suppe ist salzig [[gsg 29]]",
   "ziele": [
    "Die Schülerinnen und Schüler können mit den Bausteinkarten passend aus Nomen oder Verben und einem Wortbaustein neue Adjektive bilden.",
-   "Die Schülerinnen und Schüler können mit dem Probesatz „ein …es Kind oder Ding“ sorgfältig die gebauten Wörter prüfen.",
+   "Die Schülerinnen und Schüler können mit dem Probesatz „ein …es Kind, ein …es Ding oder ein …er Tag“ sorgfältig die gebauten Wörter prüfen.",
    "Die Schülerinnen und Schüler können an zwei Wörtern aus der Tabelle mit eigenen Worten erklären, wie ein Wortbaustein die Bedeutung verändert.",
    "Die Schülerinnen und Schüler können für ein Partnerkind verständlich die Bedeutung eines selbst erfundenen Adjektivs beschreiben."
   ]
@@ -612,13 +612,13 @@
     {
      "typ": "kasten",
      "titel": "So prüfst du ein Wort",
-     "text": "Sprich: Das ist ein **…es** Kind oder ein **…es** Ding.\nZum Beispiel: ein mutig**es** Kind. Klingt es richtig?",
+     "text": "Sprich: ein **…es** Kind, ein **…es** Ding oder ein **…er** Tag.\nZum Beispiel: ein mutig**es** Kind, ein windig**er** Tag. Passt einer der Sätze?",
      "stil": "tipp"
     },
     {
      "typ": "aufgabe",
      "anw": "Baue Adjektive mit deinen Karten. Trage jedes Wort, das es gibt, in die Tabelle ein.",
-     "loesung": "z. B. Mut + -ig: mutig",
+     "loesung": "z. B. mutig, mutlos, windig",
      "niveau": 0,
      "z": 0,
      "lin": ""
@@ -630,7 +630,7 @@
        "Wort",
        "Baustein",
        "neues Adjektiv",
-       "Probe: ein …es …"
+       "Probe im Satz"
       ],
       [
        "",
@@ -682,7 +682,7 @@
      "typ": "aufgabe",
      "anw": "Setze un- vor deine Adjektive. Schreibe zwei auf, die es gibt.",
      "loesung": "z. B. unfreundlich",
-     "niveau": 1,
+     "niveau": 0,
      "z": 2,
      "lin": "3"
     },
@@ -690,7 +690,7 @@
      "typ": "aufgabe",
      "anw": "Erfinde ein Adjektiv, das es noch nicht gibt. Erkläre, was es bedeutet.",
      "loesung": "z. B. schlafsam: schläft gern",
-     "niveau": 3,
+     "niveau": 0,
      "z": 2,
      "lin": "3"
     }

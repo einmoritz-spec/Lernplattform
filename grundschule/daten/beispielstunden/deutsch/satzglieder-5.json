@@ -203,7 +203,7 @@
      3,
      2
     ],
-    "lehrer": "Verteilt das Blatt und macht mit dem ersten Satz vor, wie man beide Teile einkreist und eine Klammer darunter zieht.\nWarnt: „Ein Satz hat keine Klammer. Findet ihn und sagt, warum.“\nGeht herum und fragt: „Was tut hier jemand? Welche zwei Wörter brauchst du dafür?“\nStellt den Timer auf 9 Minuten, dann Vergleich an der Tafel.",
+    "lehrer": "Verteilt das Blatt und macht mit dem ersten Satz vor, wie man beide Teile einkreist und eine Klammer darunter zieht.\nSagt den Erweitert-Paaren: „Ein Satz hat keine Klammer. Findet ihn und sagt, warum.“\nGeht herum und fragt: „Was tut hier jemand? Welche zwei Wörter brauchst du dafür?“\nStellt den Timer auf 9 Minuten, dann Vergleich an der Tafel.",
     "kinder": "Kreisen die Teile ein, ziehen die Klammer und tragen sie in die Tabelle ein.\nFinden bei „Die Katze schläft auf dem Sofa“ nur ein Verb.\nVergleichen mit dem Nachbarpaar.",
     "medien": [
      {
@@ -224,7 +224,7 @@
      "Kreist beide Prädikatteile ein, zeichnet die Klammer und füllt die Tabelle.",
      "Zu zweit",
      "Seilbild an der Tafel",
-     "Fertig, wenn alle sechs Sätze bearbeitet sind.",
+     "Fertig, wenn Basis die ersten vier und Erweitert alle sechs Sätze bearbeitet hat.",
      "Nachbarpaar vergleicht",
      "Blatt „Die Klammer“"
     ],
@@ -255,7 +255,7 @@
      4,
      5
     ],
-    "lehrer": "Zeigt einen Faltstreifen: links „Ben räumt“, rechts „auf“.\nSagt: „Schreibt so viele Satzglieder dazwischen, wie sinnvoll sind. Faltet den Streifen dann so, dass nur noch „Ben räumt auf.“ zu lesen ist.“\nLässt nach 7 Minuten zwei Streifen aufklappen und vorlesen: „Ab wann habt ihr den Schluss vergessen?“",
+    "lehrer": "Zeigt einen Faltstreifen: links „Ben räumt“, rechts „auf“.\nSagt: „Schreibt so viele Satzglieder dazwischen, wie sinnvoll sind. Faltet den Streifen dann so, dass nur noch „Ben räumt auf.“ zu lesen ist.“\nLässt nach 7 Minuten zwei Streifen aufklappen und so vorlesen, dass man die beiden Teile hört: „Ab wann habt ihr den Schluss vergessen?“",
     "kinder": "Schreiben zum Beispiel: „am Samstag / nach dem Frühstück / mit seiner Schwester / sein Zimmer“.\nFalten und entfalten den Streifen.\nLesen vor und lachen, wenn das „auf“ spät kommt.",
     "medien": [
      {
@@ -266,7 +266,7 @@
     "kommentar": "Das Entfalten zeigt, dass alles Eingeschobene zur selben Klammer gehört. Beim Vorlesen erleben die Kinder, warum lange Klammern schwer zu verstehen sind.",
     "kommentarAp": "Kurze und lange Sätze sind gleich viel wert, wenn die Klammer stimmt.",
     "auftrag": [
-     "10 Minuten",
+     "7 Minuten",
      "Dehne den Satz zwischen „Ben räumt“ und „auf“ auf dem Streifen.",
      "Jedes Kind für sich",
      "Satzglieder-Fragen an der Tafel: Wann? Wo? Mit wem? Was?",
@@ -353,7 +353,7 @@
    ],
    "kons": [
     {
-     "t": "Basis mit vier Sätzen und trennbaren Verben, Erweitert mit allen sechs und den Zeitformen",
+     "t": "Basis mit vier Sätzen, Erweitert mit allen sechs, Futur und dem Satz ohne Klammer",
      "art": "diff"
     },
     {
@@ -463,8 +463,8 @@
     1,
     3
    ],
-   "lehrer": "Ruft ein Verb wie „anrufen“, „einschlafen“, „mitbringen“.\nLässt die Paare je einen Satz mit dem Verb bilden und die zwei Teile mit den Händen an den Tisch legen.",
-   "kinder": "Sagen zum Beispiel: „Oma ruft mich an.“, „Ich bringe Kuchen mit.“\nZeigen mit der linken und der rechten Hand die beiden Teile.",
+   "lehrer": "Ruft ein Verb wie „anrufen“, „einschlafen“, „mitbringen“.\nLässt die Paare je einen Satz mit dem Verb bilden und beim Sprechen erst mit der linken, dann mit der rechten Hand bei den zwei Teilen auf den Tisch klopfen.",
+   "kinder": "Sagen zum Beispiel: „Oma ruft mich an.“, „Ich bringe Kuchen mit.“\nKlopfen bei „ruft“ links und bei „an“ rechts.",
    "medien": [
     {
      "typ": "frei",
@@ -482,7 +482,7 @@
    "zugang": "Ein alltäglicher Satz wird plötzlich falsch, wenn man ein kleines Wort abdeckt. Das Seil zwischen zwei Kindern macht sichtbar, was im geschriebenen Satz nur zu ahnen ist.",
    "reduktion": "Ausgewählt sind Aussagesätze mit Perfekt, Futur, Modalverb und trennbarem Verb. Fragesätze, Nebensätze und das Nachfeld bleiben weg. Dass „ein Teil an zweiter Stelle“ steht, ist für diese Sätze richtig.",
    "methodik": "Erst der Körper, dann das Papier, dann das eigene Experiment. Das Rollenspiel zeigt die Klammer allen zugleich, das Paarforschen sichert sie an verschiedenen Zeitformen. Der Streifen ersetzt eine weitere Übungsseite durch etwas, das sich falten lässt.",
-   "diff": "Alle stellen, kreisen und dehnen. Basis arbeitet an trennbaren Verben mit vier Sätzen und zwei Satzgliedern. Erweitert hat sechs Sätze, mindestens vier Satzglieder und bildet Perfekt, Futur und den Satz mit „muss“. Entschieden wird beim Paarforschen nach dem zweiten Satz.",
+   "diff": "Alle stellen, kreisen und dehnen. Basis bearbeitet vier Sätze mit trennbarem Verb, Perfekt und Modalverb und dehnt einen Satz mit trennbarem Verb um zwei Satzglieder. Erweitert hat sechs Sätze, mindestens vier Satzglieder und bildet Perfekt, Futur und den Satz mit „muss“. Entschieden wird beim Paarforschen nach dem zweiten Satz.",
    "schwierig": "Kinder halten „auf“ für eine eigene Angabe: fragen, ob man es weglassen kann, ohne den Sinn zu ändern. Sie kreisen nur das gebeugte Verb ein: fragen „Was tut Tim?“ und auf den Infinitiv zeigen. Beim Perfekt wird „hat“ als Vollverb gedeutet: auf „suchen“ zurückführen."
   },
   "sachanalyse": "Das Prädikat\n– Das Prädikat ist der wichtigste Teil eines Satzes, mit ihm fragt man nach den anderen Satzgliedern [[gsg 86]]\n– Es wird immer mit einem Verb gebildet und antwortet auf Was tut jemand? oder Was geschieht? [[gsg 87]]\n– Im Aussagesatz steht es an zweiter Stelle, auch wenn man Satzglieder umstellt [[gsg 88]]\n– Ein mehrteiliges Prädikat: ein Teil bleibt an zweiter Stelle, der andere rückt ans Satzende, das ist die Satzklammer [[gsg 89]]\n– Mehrteilige Prädikate gibt es im Perfekt, im Futur, im Passiv, bei Modalverben und bei trennbaren Verben [[gsg 89]]\nDie Satzklammer\n– Die Satzklammer teilt einen Satz in Stellungsfelder und hilft, den Satzbau zu erklären [[gramklam]]\n– In Verbzweitsätzen steht links genau eine gebeugte Verbform [[gramklam]]\n– Rechts stehen verbale Teile, auch trennbare Vorsilben wie ab oder auf [[gramklam]]",
@@ -522,16 +522,6 @@
        "zweiter Teil"
       ],
       [
-       "Zoe hat ihre Katze gesucht.",
-       "[hat]",
-       "[gesucht]"
-      ],
-      [
-       "Tim will ein Eis kaufen.",
-       "[will]",
-       "[kaufen]"
-      ],
-      [
        "Am Abend geht die Sonne unter.",
        "[geht]",
        "[unter]"
@@ -542,14 +532,24 @@
        "[ein]"
       ],
       [
-       "Die Katze schläft auf dem Sofa.",
-       "[schläft]",
-       "[keiner]"
+       "Zoe hat ihre Katze gesucht.",
+       "[hat]",
+       "[gesucht]"
+      ],
+      [
+       "Tim will ein Eis kaufen.",
+       "[will]",
+       "[kaufen]"
       ],
       [
        "Morgen wird Oma uns besuchen.",
        "[wird]",
        "[besuchen]"
+      ],
+      [
+       "Die Katze schläft auf dem Sofa.",
+       "[schläft]",
+       "[keiner]"
       ]
      ],
      "zl": 7,

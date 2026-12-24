@@ -126,7 +126,7 @@
     "tz": [
      1
     ],
-    "lehrer": "Sagt: „Heute untersuchen wir uns selbst. Wie schreibt ihr ab?“\nMacht vor: Ein Kind schreibt, das andere macht für jedes Hochschauen einen Strich.\nTeilt Versuch 1 aus und gibt jedem Paar einen Strichzettel.\nRuft nach vier Minuten zum Wechsel und sammelt am Ende Zahlen: „Wer hat wie oft geschaut?“",
+    "lehrer": "Sagt: „Heute untersuchen wir uns selbst. Wie schreibt ihr ab?“\nMacht vor: Ein Kind schreibt, das andere macht für jedes Hochschauen einen Strich.\nTeilt Versuch 1 aus und gibt jedem Kind einen Strichzettel für die Blicke des Partners.\nRuft nach vier Minuten zum Wechsel und sammelt am Ende Zahlen: „Wer hat wie oft geschaut?“",
     "kinder": "Das eine Kind schreibt wie immer ab, das andere zählt still die Blicke mit Strichen.\nWechseln die Rollen.\nNennen ihre Zahlen und staunen: „Ich habe sehr oft hochgeschaut.“",
     "medien": [
      {
@@ -378,8 +378,8 @@
     "tz": [
      4
     ],
-    "lehrer": "Sagt: „Schreibt oder malt eure vier Schritte. Kreuzt an, welche Station euch am meisten geholfen hat.“\nHilft beim Ausfüllen.",
-    "kinder": "Füllen die vier Felder mit Wort oder Bild und kreuzen den Lieblingsweg an.\nKleben die Karte vorn in das Heft.",
+    "lehrer": "Sagt: „Schreibt oder malt, wie ihr jeden Schritt macht. Kreuzt an, welche Station euch am meisten geholfen hat.“\nHilft beim Ausfüllen.",
+    "kinder": "Füllen die vier Felder mit Wort oder Bild und kreuzen den Lieblingsweg an.\nFalten das Blatt einmal und kleben es vorn in das Heft.",
     "medien": [
      {
       "typ": "blatt",
@@ -395,7 +395,7 @@
     "kommentarAp": "Malen ist eine gleichwertige Antwort.",
     "auftrag": [
      "6 Minuten",
-     "Schreibt oder malt die Schritte.",
+     "Schreibt oder malt, wie ihr jeden Schritt macht.",
      "Allein",
      "Tafelbild der vier Schritte",
      "Alle vier Felder sind gefüllt.",
@@ -430,7 +430,7 @@
     "kommentarAp": "Jede Antwort zählt, auch „noch nicht“."
    }
   ],
-  "material": "8 Dosen, 24 Hefte, 24 Strichzettel (12 für Versuch 1, 12 für Versuch 2)\nSatzstreifen und Aushänge (siehe Karten), 2 Kontrollblätter je Tisch\n24 Blätter Versuch 1, 24 Blätter Versuch 2, 24 Abschreibkarten, Kleber\nBleistifte und Buntstifte",
+  "material": "8 Dosen, 24 Hefte, 48 Strichzettel (24 für Versuch 1, 24 für Versuch 2)\nSatzstreifen und Aushänge (siehe Karten), 2 Kontrollblätter je Tisch\n24 Blätter Versuch 1, 24 Blätter Versuch 2, 24 Abschreibkarten, Kleber\nBleistifte und Buntstifte",
   "notizen": "Plan B\n– Zu laut beim Laufen: nur Dosen- und Tauchdiktat an sechs Tischen.\n– Zeit knapp: Jede Station nur mit dem ersten Satz.\nErwartete Ergebnisse\n– Die Blickzahl sinkt bei vielen Kindern, aber nicht bei allen. Fehler kommen vor allem bei V, vier, voll und viel vor.\nSicherheit\n– Gehen statt Rennen, Wege frei halten, Taschen unter den Tisch.\n– Dosen ohne scharfe Ränder.\nOrganisation\n– Vor der Stunde sechs Tische als Stationen aufbauen, Aushänge in Lesehöhe an zwei Wände. Streifen je Dose abzählen.",
   "sachanalyse": "Abschreiben mit Abstand\n– Beim Abschreiben prägen sich Kinder wiederkehrende Wortstrukturen ein [[kleinschm13 41]]\n– Dosen-, Lauf- und Tauchdiktat unterbinden, dass Kinder ständig zur Vorlage sehen [[kleinschm13 41]]\n– Beim Dosendiktat wird ein Satz gelesen, eingeprägt, in die Dose gesteckt und aufgeschrieben [[kleinschm13 41]]\n– Beim Tauchdiktat verschwindet die Vorlage beim Schreiben unter dem Heft [[kleinschm13 42]]\n– Beim Schleichdiktat wird die Strecke zwischen Text und Heft leise zurückgelegt [[kleinschm13 42]]\nKontrollieren\n– Beim Abschreiben ist die Selbstkontrolle angebracht [[kleinschm13 46–47]]\n– Stellen mit Zweifel kann man zunächst mit Bleistift markieren [[kleinschm13 46–47]]\n– Man kontrolliert Wort für Wort, auch rückwärts [[gwb 205]]\nÜben und Merken\n– Ansehen, Abdecken, Schreiben und Vergleichen ist ein Weg, bei dem Studien das Lernen der geübten Wörter belegen [[funke21 62–63]]\n– Merkwörter muss man mehrmals genau ansehen, abschreiben, auswendig schreiben und kontrollieren [[ssf 34]]\n– Sinnvolles Üben setzt voraus, dass die geübte Struktur verstanden ist [[betzdroll20 17–18]]",
   "lernvoraussetzungen": "Die Kinder schreiben Druck- oder Schreibschrift sicher genug, um kurze Sätze abzuschreiben, und arbeiten an Stationen.",
@@ -495,7 +495,7 @@
   },
   "vorher": [
    {
-    "t": "Satzstreifen, Aushänge und Kontrollblätter drucken und schneiden",
+    "t": "Satzstreifen, Aushänge und 12 Kontrollblätter drucken und schneiden",
     "tage": 2
    },
    {
@@ -618,7 +618,7 @@
   },
   "dida": {
    "exemplar": "Am Abschreiben von Sätzen mit Vater, Vogel, vier und voll zeigt sich ein Weg für jedes Wort, das man sich merken muss: erst verstehen, dann aus dem Kopf schreiben, dann vergleichen.",
-   "gegenwart": "Zweitklässler schreiben Hausaufgaben, Merksätze und Überschriften von der Tafel ab. Oft schauen sie nach jedem Buchstaben hoch und verlieren die Stelle.",
+   "gegenwart": "Zweitklässler schreiben Hausaufgaben, Merksätze und Überschriften von der Tafel ab. Wer dabei nach jedem Buchstaben hochschauen muss, kommt langsam voran und verliert leicht die Stelle.",
    "zukunft": "Wer sich ganze Wörter einprägt und selbst kontrolliert, braucht das beim Üben mit der Lernkartei, beim Eigendiktat und beim Überarbeiten eigener Texte.",
    "struktur": "Das Abschreiben verbindet Lesen, Merken, Schreiben und Vergleichen. Je länger die Pause zwischen Sehen und Schreiben, desto mehr muss das Gedächtnis das ganze Wort halten. Die Kontrolle schließt den Weg.",
    "zugang": "Die eigenen Striche beim Zählen machen die Gewohnheit sichtbar und fragwürdig. Dose, Laufen und Tauchen machen die Pause spielerisch spürbar.",
@@ -695,7 +695,7 @@
    "bs": [
     {
      "typ": "aufgabe",
-     "anw": "Schreibe oder male die vier Schritte.",
+     "anw": "Schreibe oder male, wie du jeden Schritt machst.",
      "niveau": 0,
      "z": 0
     },

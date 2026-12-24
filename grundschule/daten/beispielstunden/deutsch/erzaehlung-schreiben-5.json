@@ -187,7 +187,7 @@
      "10 Minuten",
      "Ordnet die Bilder und sagt bei jedem, warum es dort liegt.",
      "Zu zweit",
-     "Fragekarte „Woran seht ihr das?“",
+     "Frage an der Tafel: „Woran seht ihr das?“",
      "Fertig, wenn alle vier Bilder liegen und die Figuren Namen haben.",
      "Zweites Paar vergleicht die Reihe",
      "Vier Bilder"
@@ -366,7 +366,7 @@
      5,
      4
     ],
-    "lehrer": "Zeigt die zwei Prüffragen als Karten und macht an einer Geschichte vor: lesen, auf die Bilder zeigen, eine Frage beantworten.\nSagt: „Ein Kind liest, das andere zeigt auf das Bild. Dann tauschen.“\nBittet: „Ergänzt danach genau eine Stelle.“",
+    "lehrer": "Zeigt die zwei Prüffragen als Karten und macht an einer Geschichte vor: lesen, auf die Bilder zeigen, eine Frage beantworten.\nSagt: „Ein Kind liest, das andere zeigt auf das Bild. Prüft zuerst: Kommt jedes Bild vor? Wer das geschafft hat, nimmt die zweite Karte dazu. Dann tauschen.“\nBittet: „Ergänzt danach genau eine Stelle.“",
     "kinder": "Lesen vor, das Partnerkind zeigt auf die Bilder.\nSagen: „Bei Bild 3 weiß ich nicht, wie sich Lea fühlt.“\nSchreiben einen Satz dazu.",
     "medien": [
      {
@@ -383,7 +383,7 @@
      "Zu zweit",
      "Prüfkarten",
      "Fertig, wenn beide gelesen und eine Stelle ergänzt haben.",
-     "Prüfkarte abhaken mit dem Finger",
+     "Partnerkind tippt auf die Prüfkarte, wenn die Antwort Ja ist",
      "Prüfkarten"
     ]
    },
@@ -539,7 +539,7 @@
       "bild": "zeichen:schauen"
      },
      {
-      "v": "Weiß ich, wie jemand sich fühlt?",
+      "v": "Weiß ich, wie sich eine Figur fühlt?",
       "r": "",
       "bild": "zeichen:fragen"
      }
@@ -604,10 +604,8 @@
    "bs": [
     {
      "typ": "aufgabe",
-     "anw": "Schneide die Bilder aus. Lege sie in die richtige Reihenfolge.",
-     "sym": [
-      "schneiden"
-     ],
+     "anw": "Lege die Bilder in die richtige Reihenfolge.",
+     "sym": [],
      "loesung": "Holen, heimziehen, schmücken, Geschenke",
      "niveau": 0,
      "z": 0,
@@ -679,7 +677,7 @@
     {
      "typ": "kasten",
      "titel": "Wörter",
-     "text": "Schlitten, Baum, Kugeln, Geschenke, ging, zog, trug, freute sich, rief",
+     "text": "Schlitten, Baum, Kugeln, Geschenke, ging, sägte, zog, trug, schmückte, rief, freute sich",
      "stil": "rahmen"
     },
     {
@@ -744,9 +742,9 @@
     },
     {
      "typ": "aufgabe",
-     "anw": "Schreibe deine Geschichte zu den vier Bildern. Erzähle auch, was dazwischen passiert. Lass eine Figur sprechen.",
+     "anw": "Schreibe deine Geschichte zu den vier Bildern. Erzähle auch, was dazwischen passiert. Lass eine Figur sprechen. Reicht der Platz nicht, schreibe hinten weiter.",
      "loesung": "Eigene Geschichte mit wörtlicher Rede",
-     "niveau": 3,
+     "niveau": 0,
      "z": 8,
      "lin": "2"
     }

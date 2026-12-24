@@ -72,7 +72,7 @@
    {
     "teile": {
      "subj": "Der Schüler",
-     "bed": "als Testleser mit Plättchen",
+     "bed": "als Testleser mit Material",
      "mass": "genau",
      "inhalt": "die Geschichte eines anderen Kindes nachlegen und die passende Rechnung",
      "op": "nennen"
@@ -88,7 +88,7 @@
     "diff": {
      "an": true,
      "basis": "durch Nachlegen Schritt für Schritt",
-     "erw": "auch ohne die Zahl auf der Rechenkarte zu kennen"
+     "erw": "und erklären, welches Wort die Rechnung verrät"
     }
    },
    {
@@ -139,7 +139,7 @@
      },
      {
       "typ": "frei",
-      "name": "12 Murmeln oder Plättchen, 2 Schalen"
+      "name": "20 Murmeln oder Plättchen, 2 Schalen"
      }
     ],
     "kommentar": "Zwei Geschichten mit denselben Zahlen zeigen, dass die Zahlen allein nicht reichen. Die gespielte Handlung entscheidet, welche Rechnung passt."
@@ -302,8 +302,8 @@
      3,
      4
     ],
-    "lehrer": "Lässt sich fertige Kinder an die Testertische setzen: Dort liegen Plättchen und Testzettel.\nSagt: „Lies die Geschichte, lege sie nach und nenne die Rechnung. Schau erst dann auf die Rückseite.“\nErinnert: „Passt es nicht, ändert ihr zusammen die Geschichte, nicht nur die Zahl.“",
-    "kinder": "Tauschen Blätter mit einem anderen fertigen Kind.\nLesen, legen mit Plättchen nach und nennen die Rechnung.\nVergleichen mit der Rückseite und sagen: „Passt, weil …“ oder „Hier fehlt …“\nÄndern ihre Geschichte mit Bleistift.",
+    "lehrer": "Lässt sich fertige Kinder an die Testertische setzen: Dort liegen Zehnerstangen, Einer und Testzettel.\nSagt: „Lies die Geschichte, lege sie nach und nenne die Rechnung. Schau erst dann auf die Rückseite.“\nErinnert: „Passt es nicht, ändert ihr zusammen die Geschichte, nicht nur die Zahl.“",
+    "kinder": "Tauschen Blätter mit einem anderen fertigen Kind.\nLesen, legen mit Zehnerstangen und Einern nach und nennen die Rechnung.\nVergleichen mit der Rückseite und sagen: „Passt, weil …“ oder „Hier fehlt …“\nÄndern ihre Geschichte mit Bleistift.",
     "medien": [
      {
       "typ": "blatt",
@@ -316,7 +316,7 @@
      },
      {
       "typ": "frei",
-      "name": "je Testpaar 30 Plättchen oder 2 Schalen"
+      "name": "je Testpaar 6 Zehnerstangen, 20 Einer, 2 Schalen"
      }
     ],
     "kommentar": "Die Probe durch Nachlegen macht Fehler sichtbar, die das eigene Lesen übersieht. Weil gemeinsam überarbeitet wird, bleibt die Rückmeldung freundlich und nützlich.",
@@ -324,7 +324,7 @@
      "18 Minuten",
      "Teste die Geschichte eines anderen Kindes und verbessere deine.",
      "Mit dem nächsten fertigen Kind",
-     "Testzettel, Plättchen, drei Zeichen",
+     "Testzettel, Zehnerstangen und Einer, drei Zeichen",
      "Fertig, wenn Tester und Autor „passt“ sagen.",
      "Testzettel liegt beim Blatt",
      "Testzettel und verbesserte Geschichte"
@@ -336,7 +336,7 @@
      },
      {
       "n": "Erweitert",
-      "t": "Testet ohne die Rechenkarte zu sehen und erklärt dem Autorenkind, welches Wort die Rechnung verrät oder verwirrt."
+      "t": "Erklärt dem Autorenkind, welches Wort in der Geschichte die Rechnung verrät oder in die Irre führt, und testet danach eine zweite Geschichte."
      }
     ]
    },
@@ -355,8 +355,8 @@
      3,
      4
     ],
-    "lehrer": "Liest zwei Geschichten vor (freiwillig gemeldete Kinder) und lässt die Klasse leise die Rechnung mit Fingern zeigen.\nHeftet alle Blätter nacheinander in einen Schnellhefter, die Rückseite nach innen, und gibt ihm den Titel: „Unser Buch zum Knobeln“.",
-    "kinder": "Hören zu und zeigen die Rechnung.\nZeigen das Ergebnis mit den Fingern oder nennen die Zahl.\nGeben ihre Seite ins Buch und wählen einen Titel für das Deckblatt.",
+    "lehrer": "Liest zwei Geschichten vor (freiwillig gemeldete Kinder). Die Klasse zeigt leise, was gerechnet wird: Arme zusammen für Plus, eine Hand weg für Minus, Fäuste im Takt für Mal, Handkante für Geteilt.\nHeftet alle Blätter nacheinander in einen Schnellhefter, die Geschichte nach vorn. Die Rechnung steht hinten und wird erst nach dem Rechnen angeschaut.\nGibt ihm den Titel: „Unser Buch zum Knobeln“.",
+    "kinder": "Hören zu und zeigen die Rechenart.\nNennen Rechnung und Ergebnis.\nGeben ihre Seite ins Buch.",
     "medien": [
      {
       "typ": "blatt",
@@ -396,7 +396,7 @@
     "kommentar": "Die kaputte Geschichte prüft, ob die Kinder die Zeichen auf ein neues Beispiel anwenden können."
    }
   ],
-  "material": "12 Murmeln oder Plättchen und 2 Schalen zum Vorspielen; je Testpaar 30 Plättchen und 2 Schalen\nJe Kind: Schreibblatt, ein Schmierblatt, Bleistift\n1 Schnellhefter, 1 Locher, Magnete\nFür die Reserve: das Geschichtenbuch",
+  "material": "20 Murmeln oder Plättchen und 2 Schalen zum Vorspielen; je Testpaar 6 Zehnerstangen, 20 Einerwürfel oder Plättchen und 2 Schalen\nJe Kind: Schreibblatt, ein Schmierblatt, Bleistift\n1 Schnellhefter, 1 Locher, Magnete\nFür die Reserve: das Geschichtenbuch",
   "notizen": "Plan B\n– Schreiben dauert zu lange: Die Geschichte nur erzählen, die Lehrkraft schreibt die Frage an, das Kind malt die Handlung.\n– Keine Testpartner frei: Die Lehrkraft testet selbst oder zwei Testtische zu Vierergruppen.\nErwartete Ergebnisse\n– 17 + 8 = 25, 30 − 12 = 18, 4 · 5 = 20, 24 : 4 = 6, 45 + 20 = 65, 60 − 25 = 35, 3 · 6 = 18, 18 : 3 = 6, 26 + 9 = 35, 50 − 8 = 42, 5 · 5 = 25, 20 : 5 = 4.\nOrganisation\n– Mal- und Geteiltkarten nur an Kinder geben, die Malnehmen schon kennen; sonst Plus und Minus doppelt drucken.\n– Vor dem Heften das Blatt kurz mit dem Kind lesen; Rechtschreibung nur dort verbessern, wo man die Geschichte sonst nicht versteht.",
   "sachanalyse": "Rechengeschichten\n– Rechengeschichten erzählen in kindgerechter Sprache Ereignisse mit mathematischem Gehalt aus der Lebenswelt der Kinder [[pkdsach 3]]\n– Zu vorgegebenen Rechenaufgaben lassen sich Rechengeschichten erstellen [[pkdwschreiben]]\n– Sachtexte lassen sich gemeinsam anhand von Kriterien überarbeiten [[pkdwschreiben]]\nKriterien\n– Kriterien zu Beginn gemeinsam zu sammeln, gibt den Kindern Klarheit, was erwartet wird [[pkdrechg 1]]\n– Eine gelungene Geschichte hat im Beispiel Überschrift, Anfang und Ende, und man kann mit ihr rechnen [[pkdrechg 1]]\nÜberarbeiten\n– Die Rechnung soll sich aus der Handlung ergeben [[pkdrechg 2]]\n– Eine Geschichte, aus der die Rechnung nicht hervorging, wurde nach Rückmeldung umgeschrieben [[pkdrechg 2]]\n– Kinder lesen sich Geschichten vor und geben Hinweise zum Überarbeiten [[pkdrechg 2]]\nZugänge\n– Wem das Schreiben schwerfällt, darf malen oder diktieren [[pkdrechg 2]]\n– Bilder und offene Situationen helfen Kindern ohne Schreibidee [[pkdrechg 2]]",
   "lernvoraussetzungen": "Die Kinder rechnen Plus und Minus im Zahlenraum bis 100 und kennen erste Mal- und Geteiltaufgaben. Sie schreiben kurze Sätze und haben Rechengeschichten gehört oder gespielt.",
@@ -477,7 +477,7 @@
     "tage": 1
    },
    {
-    "t": "Schreibblatt kopieren, Murmeln, Plättchen und Schnellhefter bereitlegen",
+    "t": "Schreibblatt kopieren, Murmeln, Zehnerstangen, Einer und Schnellhefter bereitlegen",
     "tage": 1
    },
    {
@@ -490,7 +490,7 @@
     "id": "k1",
     "name": "Tafelbild",
     "art": "text",
-    "text": "12 − 5\n\n1) Lena hat 12 Murmeln. Tom hat 5 Murmeln. Wie viele haben beide? (passt nicht: 12 + 5)\n2) Lena hat 12 Murmeln. Sie verschenkt 5. Wie viele bleiben ihr? (passt: 12 − 5 = 7)\n\nUnsere Satzanfänge: Im Garten … / Auf dem Markt … / Am Geburtstag …"
+    "text": "12 − 5\n\n1) Lena hat 12 Murmeln. Tom hat 5 Murmeln. Wie viele haben beide?\n2) Lena hat 12 Murmeln. Sie verschenkt 5. Wie viele bleiben ihr?\n\nUnsere Satzanfänge: Im Garten … / Auf dem Markt … / Am Geburtstag …"
    },
    {
     "id": "k2",
@@ -639,13 +639,13 @@
    "zugang": "Zwei fast gleiche Geschichten, von denen eine nur scheinbar passt, machen neugierig. Die eigene Geschichte bekommt Gewicht, weil sie getestet wird und ins Buch kommt.",
    "reduktion": "Die Zahlen bleiben bei höchstens 100, Geteilt und Mal nur im kleinen Einmaleins. Verzichtet wird auf Rechtschreibbewertung und auf überbestimmte Aufgaben für alle. Die Frage am Ende genügt als Aufgabenform.",
    "methodik": "Zuerst spielt die Klasse die Geschichten mit Murmeln nach, dann entstehen die Zeichen, und erst danach wird geschrieben. Das Testen durch ein Partnerkind ersetzt die Kontrolle durch die Lehrkraft und gibt sofort einen Anlass zum Ändern. Das Buch am Ende sichert die Ergebnisse, ohne eine Präsentation aller Geschichten zu erzwingen.",
-   "diff": "Alle schreiben eine Geschichte zu einer gezogenen Rechnung und testen. Basis malt, nutzt Satzanfänge oder diktiert. Erweitert baut zwei Rechenschritte oder eine überzählige Zahl ein und testet ohne die Karte. Wer in der Ideenzeit keinen Satz sagen kann, bekommt eine leichtere Karte und Hilfe.",
+   "diff": "Alle schreiben eine Geschichte zu einer gezogenen Rechnung und testen. Basis malt, nutzt Satzanfänge oder diktiert. Erweitert baut zwei Rechenschritte oder eine überzählige Zahl ein und erklärt beim Testen, welches Wort die Rechnung verrät. Wer in der Ideenzeit keinen Satz sagen kann, bekommt eine leichtere Karte und Hilfe.",
    "schwierig": "Die Geschichte passt zu einer anderen Rechnung: mit Plättchen nachlegen und das Verb suchen. Die Frage fehlt oder nennt die Antwort: an das zweite Zeichen erinnern. Ein Kind will nicht vorlesen: Es liest zu zweit leise und gibt sein Blatt ins Buch."
   },
   "ziele": [
    "Der Schüler kann an zwei Geschichten zur selben Rechnung richtig mit Material prüfen, welche Geschichte zur Rechnung 12 minus 5 passt.",
    "Der Schüler kann mit den drei Zeichen für gute Geschichten vollständig eine eigene Geschichte zu einer Rechenkarte schreiben.",
-   "Der Schüler kann als Testleser mit Plättchen genau die Geschichte eines anderen Kindes nachlegen und die passende Rechnung nennen.",
+   "Der Schüler kann als Testleser mit Material genau die Geschichte eines anderen Kindes nachlegen und die passende Rechnung nennen.",
    "Der Schüler kann nach dem Rat des Testlesers gezielt die eigene Geschichte überarbeiten."
   ]
  },
@@ -664,7 +664,7 @@
      "typ": "aufgabe",
      "anw": "Schreibe eine Überschrift.",
      "loesung": "",
-     "niveau": 1,
+     "niveau": 0,
      "z": 1,
      "lin": "2"
     },
@@ -672,7 +672,7 @@
      "typ": "aufgabe",
      "anw": "Male, was passiert.",
      "loesung": "",
-     "niveau": 1,
+     "niveau": 0,
      "z": 0,
      "lin": ""
     },
@@ -691,7 +691,7 @@
      "typ": "aufgabe",
      "anw": "Schreibe deine Geschichte.",
      "loesung": "",
-     "niveau": 2,
+     "niveau": 0,
      "z": 4,
      "lin": "2"
     },
@@ -699,7 +699,7 @@
      "typ": "aufgabe",
      "anw": "Schreibe deine Frage. Die Rechnung kommt auf die Rückseite.",
      "loesung": "",
-     "niveau": 2,
+     "niveau": 0,
      "z": 1,
      "lin": "2"
     }

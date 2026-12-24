@@ -60,10 +60,10 @@
     "teile": {
      "subj": "Der Schüler",
      "bed": "an der Zahl auf der Küchenwaage",
-     "mass": "mit einem eigenen Satz",
-     "inhalt": "das Salz nach dem Rühren",
-     "op": "erklären",
-     "nach": "dass es noch im Wasser ist"
+     "mass": "in einem eigenen Satz",
+     "inhalt": "",
+     "op": "begründen",
+     "nach": "dass das Salz noch im Wasser ist"
     },
     "th": [
      "sach"
@@ -156,7 +156,7 @@
     "teile": [
      {
       "n": "Basis",
-      "t": "Kreuzt „Ich sehe“ und „Löst sich?“ an und spricht dazu „klar“, „trüb“ oder „unten“. Das Tippen geschieht durch Zeigen am eigenen Becher."
+      "t": "Kreuzt nur „Ich sehe“ und „Löst es sich?“ an und spricht dazu „klar“, „trüb“ oder „unten“. Den Tipp zeigt sie vorher nur mit Daumen hoch oder Daumen runter."
      },
      {
       "n": "Erweitert",
@@ -179,7 +179,7 @@
      3
     ],
     "lehrer": "Stellt die Küchenwaage auf den Tisch, für alle sichtbar. Wiegt zuerst das Salz im Papierschälchen allein und lässt die Zahl vorlesen.\nStellt dann alles zusammen auf die Waage: Becher mit Wasser, Schälchen mit Salz, Rührstab. Ein Kind liest die Zahl, sie kommt an die Tafel.\nFragt: „Ich rühre das Salz ein. Zeigt die Waage danach mehr, gleich viel oder weniger?“ Lässt mit den Händen zeigen: oben, gerade, unten.\nSchüttet das Salz in den Becher, rührt, stellt Becher, leeres Schälchen und Stab wieder auf die Waage.\nFragt: „Wäre das Salz weg, was müsste die Waage zeigen?“",
-    "kinder": "Lesen die Zahlen vor, zum Beispiel 6 und 62.\nZeigen ihre Vermutung mit den Händen.\nLesen die neue Zahl und vergleichen: „Gleich viel!“\nSagen: „Wenn es weg wäre, müsste die Zahl kleiner sein.“\nSchreiben beide Zahlen auf das Blatt.",
+    "kinder": "Lesen die Zahlen vor, zum Beispiel 6 und 62.\nZeigen ihre Vermutung mit den Händen.\nLesen die neue Zahl und vergleichen: „Gleich viel!“\nSagen: „Wenn es weg wäre, müsste die Zahl kleiner sein.“\nSchreiben die Zahlen vom Wiegen mit allem, vorher und nachher, auf das Blatt.",
     "medien": [
      {
       "typ": "frei",
@@ -191,7 +191,7 @@
       "name": "Blatt, Aufgabe 2"
      }
     ],
-    "kommentar": "Die Waage macht das Unsichtbare messbar. Weil nichts vom Teller genommen wird, kann die Zahl nur gleich bleiben, wenn das Salz noch da ist.",
+    "kommentar": "Die Waage macht das Unsichtbare messbar. Becher, Schälchen und Stab stehen vorher und nachher mit auf der Waage. So kann die Zahl nur gleich bleiben, wenn das Salz noch da ist.",
     "auftrag": [
      "11 Minuten",
      "Sage voraus, lies ab und schreibe die Zahlen auf.",
@@ -218,7 +218,7 @@
      2,
      3
     ],
-    "lehrer": "Holt den dunklen Teller hervor, auf dem seit gestern Salzwasser getrocknet ist: „Gestern war hier nur Wasser mit Salz.“ Lässt die weiße Kruste anschauen.\nGibt zwei Löffel des heutigen Salzwassers auf einen zweiten dunklen Teller und stellt ihn an das Fenster.\nSchreibt an die Tafel: „Das Salz löst sich. Es ist noch da.“\nZeigt ein Schälchen mit trockenem Salz: „Salz allein wird nicht flüssig. Es schmilzt nicht, es löst sich im Wasser.“\nLässt Aufgabe 3 schreiben.",
+    "lehrer": "Holt den dunklen Teller hervor, auf dem seit gestern Salzwasser getrocknet ist: „Gestern war hier nur Wasser mit Salz.“ Lässt die weiße Kruste anschauen.\nGibt zwei Löffel des heutigen Salzwassers auf einen zweiten dunklen Teller und stellt ihn an das Fenster: „Morgen schauen wir nach.“\nSchreibt an die Tafel: „Das Salz löst sich. Es ist noch da.“\nZeigt ein Schälchen mit trockenem Salz: „Salz allein wird nicht flüssig. Es schmilzt nicht, es löst sich im Wasser.“\nLässt Aufgabe 3 schreiben.",
     "kinder": "Sehen die weißen Krümel und sagen: „Das Salz ist wieder da.“\nSprechen nach: „Das Salz löst sich.“\nSchreiben auf das Blatt, wo das Salz ist und woher sie das wissen.",
     "medien": [
      {
@@ -400,6 +400,10 @@
     "tage": 1
    },
    {
+    "t": "Für die Reserve 2 Becher mit Deckel mit je 100 ml Wasser füllen, in Becher B 2 Teelöffel Salz lösen, A und B beschriften",
+    "tage": 0
+   },
+   {
     "t": "24 Becher mit je 100 ml Wasser füllen und die Schälchen auf die Tabletts stellen",
     "tage": 0
    }
@@ -484,7 +488,7 @@
   "ziele": [
    "Der Schüler kann an den vier Bechern der Gruppe genau das Aussehen des Wassers nach dem Rühren beschreiben.",
    "Der Schüler kann mit dem Merksatz „klar und nichts unten“ richtig Salz, Zucker, Sand und Mehl in „löst sich“ und „löst sich nicht“ ordnen.",
-   "Der Schüler kann an der Zahl auf der Küchenwaage mit einem eigenen Satz das Salz nach dem Rühren erklären, dass es noch im Wasser ist."
+   "Der Schüler kann an der Zahl auf der Küchenwaage in einem eigenen Satz begründen, dass das Salz noch im Wasser ist."
   ]
  },
  "blaetter": [
@@ -508,7 +512,7 @@
     {
      "typ": "aufgabe",
      "anw": "Tippe zuerst. Rühre. Schau genau und kreuze an.",
-     "loesung": "Salz, Zucker: klar, ja. Sand, Mehl: nein.",
+     "loesung": "Salz und Zucker: klar, ja. Sand: klar, unten liegt etwas, nein. Mehl: trüb, unten liegt etwas, nein.",
      "niveau": 1,
      "z": 0,
      "lin": ""
@@ -562,7 +566,7 @@
     {
      "typ": "aufgabe",
      "anw": "Die Waage: Schreibe die Zahlen auf.",
-     "loesung": "",
+     "loesung": "Zum Beispiel 62 g und 62 g. Die Zahl bleibt gleich.",
      "niveau": 2,
      "z": 0,
      "lin": ""

@@ -67,7 +67,7 @@
     "kb": "Lesen",
     "diff": {
      "an": true,
-     "basis": "mit drei Bildkarten zur Auswahl und durch Unterstreichen der Wörter",
+     "basis": "mit Bildkarten von Orten zur Auswahl und durch Unterstreichen der Wörter",
      "erw": "mit selbst geschriebenen Lösungen und Verräterwörtern"
     }
    },
@@ -182,7 +182,7 @@
     "tz": [
      2
     ],
-    "lehrer": "Teilt das Blatt und an die Basispaare die drei Ortskarten aus.\nLiest die Anweisungen der ersten beiden Aufgaben vor. Sagt: „Aufgabe 3 kommt später.“\nGeht herum und fragt bei jeder Antwort: „Welches Wort im Satz hat dir das verraten? Und was wusstest du schon?“\nRuft nach neun Minuten zwei Paare auf: „Ein Satz, eine Lösung, ein Verräterwort.“",
+    "lehrer": "Teilt das Blatt und an die Basispaare die Ortskarten Schwimmbad, Bücherei, Garten und Küche aus.\nLiest die Anweisungen der ersten beiden Aufgaben vor. Sagt: „Aufgabe 3 kommt später.“\nGeht herum und fragt bei jeder Antwort: „Welches Wort im Satz hat dir das verraten? Und was wusstest du schon?“\nRuft nach neun Minuten zwei Paare auf: „Ein Satz, eine Lösung, ein Verräterwort.“",
     "kinder": "Lesen die Sätze abwechselnd laut, leise genug für die anderen.\nKreuzen an und schreiben die Verräterwörter auf, zum Beispiel „Becken, taucht“.\nEinigen sich, wenn sie verschiedene Wörter nennen: „Beide Wörter helfen.“",
     "medien": [
      {
@@ -210,7 +210,7 @@
     "teile": [
      {
       "n": "Basis",
-      "t": "Legt die passende Ortskarte neben den Satz von Aufgabe 2 und unterstreicht die Verräterwörter im Blatt, statt sie abzuschreiben. Bei Aufgabe 1 wird wie bei allen angekreuzt."
+      "t": "Legt zu jedem Satz von Aufgabe 2 die passende Ortskarte und unterstreicht die Verräterwörter im Blatt, statt sie abzuschreiben. Bei Aufgabe 1 wird wie bei allen angekreuzt."
      },
      {
       "n": "Erweitert",
@@ -232,8 +232,8 @@
     "tz": [
      3
     ],
-    "lehrer": "Hängt den Streifen „Tom stellt seinen Ranzen ab und gähnt.“ auf. Weist drei Ecken zu: „morgens“, „nachmittags“, „Man kann es nicht wissen.“\nSagt: „Geht leise in eure Ecke und überlegt euch ein weil.“\nFragt aus jeder Ecke ein Kind.\nHängt dann verdeckt den ersten Zusatzsatz an: „Gleich fängt die erste Stunde an.“ Fragt: „Wer wechselt?“ Deckt ihn ab und zeigt den zweiten: „In der Küche duftet das Mittagessen.“",
-    "kinder": "Stellen sich in eine Ecke und begründen: „Er ist müde, also morgens.“ „Er ist müde von der Schule, also nachmittags.“\nMerken: „Beides geht. Der Satz sagt nicht genug.“\nWechseln beim Zusatzsatz und nennen den neuen Verräter: „erste Stunde“, „Mittagessen“.",
+    "lehrer": "Hängt den Streifen „Tom stellt seinen Ranzen ab und gähnt.“ auf. Weist drei Ecken zu: „morgens“, „mittags“, „Man kann es nicht wissen.“\nSagt: „Geht leise in eure Ecke und überlegt euch ein weil.“\nFragt aus jeder Ecke ein Kind.\nHängt dann den ersten Zusatzsatz darunter: „Gleich fängt die erste Stunde an.“ Fragt: „Wer wechselt?“ Nimmt ihn ab und hängt den zweiten hin: „In der Küche duftet das Mittagessen.“",
+    "kinder": "Stellen sich in eine Ecke und begründen: „Er ist müde, also morgens.“ „Er ist müde von der Schule, also mittags.“\nMerken: „Beides geht. Der Satz sagt nicht genug.“\nWechseln beim Zusatzsatz und nennen den neuen Verräter: „erste Stunde“, „Mittagessen“.",
     "medien": [
      {
       "typ": "karten",
@@ -287,7 +287,7 @@
     "teile": [
      {
       "n": "Basis",
-      "t": "Zieht eine Ortskarte als geheime Lösung und schreibt mit „Ich sehe …“ und „Ich nehme …“ zwei Sätze."
+      "t": "Zieht verdeckt eine der Ortskarten Garten, Küche, Wald oder Bauernhof als geheime Lösung und schreibt mit „Ich sehe …“ und „Ich nehme …“ zwei Sätze."
      },
      {
       "n": "Erweitert",
@@ -301,9 +301,9 @@
     "soz": [
      "kl"
     ],
-    "ort": "Sitzkreis",
+    "ort": "am Platz",
     "methoden": [
-     "Kreisgespräch",
+     "Unterrichtsgespräch",
      "Daumenprobe"
     ],
     "tz": [
@@ -325,7 +325,7 @@
    }
   ],
   "material": "24 Blätter, Bleistifte, 1 Plakat oder Tafel für die drei Kästen, 3 Schilder für die Ecken (auf den Karten), Klebestreifen oder Magnete",
-  "notizen": "Plan B\n– Ecken zu unruhig: Handzeichen statt Gehen (Faust „morgens“, offene Hand „nachmittags“, Hände gekreuzt „kann man nicht wissen“).\n– Zeit knapp: Das Rätsel wird nur vom Banknachbarn geraten, die Vorlese-Runde entfällt.\nErwartete Ergebnisse\n– Aufgabe 1: Regen (Gummistiefel, Schirm); Geburtstag (Kerzen, Singen).\n– Aufgabe 2: Schwimmbad (Becken, taucht); Bücherei (flüstert, Regale, Bücher zurückgeben).\n– Kniff-Satz: ohne Zusatz nicht entscheidbar; erste Stunde: morgens; Mittagessen: nachmittags oder mittags, nach der Schule.\n– Reserve: Haare nass steht da; gebadet oder geduscht ist gut geschlossen; Schwimmbad und Hunger sind geraten.\nOrganisation\n– Zwei Kinder, die schwer lesen, bekommen die Sätze vorgelesen.",
+  "notizen": "Plan B\n– Ecken zu unruhig: Handzeichen statt Gehen (Faust „morgens“, offene Hand „mittags“, Hände gekreuzt „kann man nicht wissen“).\n– Zeit knapp: Das Rätsel wird nur vom Banknachbarn geraten, die Vorlese-Runde entfällt.\nErwartete Ergebnisse\n– Aufgabe 1: Regen (Gummistiefel, Schirm); Geburtstag (Kerzen, Singen).\n– Aufgabe 2: Schwimmbad (Becken, taucht); Bücherei (flüstert, Regale, Bücher zurückgeben).\n– Kniff-Satz: ohne Zusatz nicht entscheidbar; erste Stunde: morgens; Mittagessen: mittags, nach der Schule.\n– Reserve: Haare nass steht da; gebadet oder geduscht ist gut geschlossen; Schwimmbad und Hunger sind geraten.\nOrganisation\n– Zwei Kinder, die schwer lesen, bekommen die Sätze vorgelesen.",
   "sachanalyse": "Schlussfolgern beim Lesen\n– Kein Text sagt alles, was zum Verstehen nötig ist, darum müssen Lesende fast immer mit Vorwissen Schlüsse ziehen [[bmbflese]]\n– Beim Satzpaar vom Wasser auf dem Feuer muss man ergänzen, dass Wasser Feuer löscht [[bmbflese]]\n– Verstanden ist ein Text erst, wenn Textinformation und Vorwissen zu einer passenden Vorstellung des Sachverhalts verbunden sind, dem Situationsmodell [[bmbflese]]\n– Manche Schlüsse sind nicht nötig, reichern das Gelesene aber an oder bilden Erwartungen über den weiteren Text [[bmbflese]]\nWissen und Lesen\n– Ein gutes Textverständnis braucht passendes Vorwissen [[bmbflese]]\n– Die Anwendung dieses Wissens beim Verstehen soll im Unterricht systematisch geübt werden [[bmbflese]]\n– Etwa ab dem 2. bis 3. Schuljahr hängt das Leseverständnis immer stärker von Wortschatz und Weltwissen ab [[scheer06 523]]\nVerstehen prüfen\n– Gute Leserinnen und Leser ziehen Schlussfolgerungen aus dem Text und überprüfen sie [[bmbflese]]\n– Schon Leseanfänger achten in der Regel darauf, ob Wörter und Sätze Sinn ergeben, dabei gibt es große Unterschiede [[scheer06 521]]\n– Lesestrategien sind mentale Werkzeuge, die das Verstehen vor, während und nach dem Lesen unterstützen [[lsb 11]]",
   "lernvoraussetzungen": "Die Kinder lesen kurze Sätze selbstständig und sinnverstehend und kennen Orte wie Schwimmbad und Bücherei. Sie haben schon Fragen zu einem Text beantwortet und kurze Sätze selbst geschrieben.",
   "lv": {
@@ -396,7 +396,7 @@
     "tage": 1
    },
    {
-    "t": "Kniff-Satz, Zusatzsätze und Eckenschilder groß drucken, Reservekarten sechsmal schneiden",
+    "t": "Kniff-Satz, Zusatzsätze und Eckenschilder groß drucken, Reservekarten zwölfmal schneiden",
     "tage": 1
    },
    {
@@ -433,6 +433,21 @@
       "v": "Garten",
       "r": "",
       "bild": "bilder/schulgarten/apfelbaum.svg"
+     },
+     {
+      "v": "Küche",
+      "r": "",
+      "bild": "bilder/sachunterricht/kochen.svg"
+     },
+     {
+      "v": "Wald",
+      "r": "",
+      "bild": "bilder/sachunterricht/wald.svg"
+     },
+     {
+      "v": "Bauernhof",
+      "r": "",
+      "bild": "bilder/sachunterricht/bauernhof.svg"
      }
     ]
    },
@@ -461,7 +476,7 @@
       "r": ""
      },
      {
-      "v": "nachmittags",
+      "v": "mittags",
       "r": ""
      },
      {
@@ -476,7 +491,7 @@
     "art": "karten",
     "gr": "mittel",
     "stufe": "",
-    "saetze": 6,
+    "saetze": 12,
     "liste": [
      {
       "v": "Mia kommt mit nassen Haaren und im Bademantel in die Küche.",
@@ -548,7 +563,7 @@
    "zugang": "Die Suche nach dem Wort „kalt“, das nicht da ist, macht das Phänomen fragwürdig. Alle Sätze stammen aus dem Alltag, sodass das nötige Wissen vorhanden ist. Das eigene Rätsel dreht die Blickrichtung um: Vom Leser zum Verfasser.",
    "reduktion": "Ausgewählt sind nur Schlüsse auf Ort, Wetter, Anlass und Tageszeit. Brückenschlüsse über Pronomen und Voraussagen zum weiteren Verlauf bleiben weg. Das Bild „Text plus Wissen gleich Schluss“ vereinfacht das Zusammenspiel, ist aber richtig, weil beide Seiten nötig sind.",
    "methodik": "Vom Erleben über die Form zur Anwendung: Erst die drei Kästen, dann das Blatt. Der Kniff-Satz steht nach dem sicheren Üben, weil er sonst verunsichert. Das Rätsel am Ende statt eines weiteren Ankreuzblatts, weil es das Belegen und das Versteckspiel verbindet.",
-   "diff": "Alle lesen die gleichen Sätze, nennen Verräterwörter und schreiben ein Rätsel. Basis hat drei Ortskarten und unterstreicht, Erweitert schreibt selbst und baut zwei Lösungen ein. Die Lehrkraft gibt die Ortskarten an Paare, die beim ersten Satz raten, ohne ein Wort nennen zu können.",
+   "diff": "Alle lesen die gleichen Sätze, nennen Verräterwörter und schreiben ein Rätsel. Basis legt Ortskarten zu Aufgabe 2, unterstreicht und zieht für das Rätsel einen neuen Ort, Erweitert schreibt selbst und baut zwei Lösungen ein. Wer beim ersten Satz rät, ohne ein Wort nennen zu können, bekommt die Ortskarten dazu.",
    "schwierig": "Kinder nennen ihr Wissen als Textstelle („da steht, dass es kalt ist“): die Stelle zeigen lassen. Kinder raten frei dazu („Es ist Nacht“): fragen, welches Wort das verrät. Im Rätsel steht der Ort doch: das Wort mit dem Partnerkind durch eine Handlung ersetzen."
   },
   "ziele": [

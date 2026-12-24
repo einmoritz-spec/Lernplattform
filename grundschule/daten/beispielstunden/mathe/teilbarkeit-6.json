@@ -110,7 +110,7 @@
     "diff": {
      "an": true,
      "basis": "an dreistelligen Zahlen mit Quersumme",
-     "erw": "auch für die Regel für 6"
+     "erw": "auch an fünfstelligen Zahlen und mit selbst erfundenen Zahlenschlössern"
     }
    }
   ],
@@ -164,6 +164,10 @@
      {
       "typ": "frei",
       "name": "je Gruppe 1 Stellenwerttafel A3 und 10 Plättchen"
+     },
+     {
+      "typ": "frei",
+      "name": "Zehnerstangen und Einer für die Basisgruppen"
      }
     ],
     "kommentar": "Die Zahl der Plättchen bleibt, die Zahl ändert sich. So wird sichtbar, dass die Teilbarkeit nur an der Summe der Ziffern hängt, ohne dass sie schon benannt ist.",
@@ -172,14 +176,14 @@
      "Legt mit 6, 9 und 7 Plättchen Zahlen und teilt sie durch 3 und durch 9.",
      "Zu viert mit Rollen",
      "Stellenwerttafel, Einmaleins",
-     "Fertig, wenn zu jeder Plättchenzahl mindestens vier Zahlen geprüft sind.",
+     "Fertig, wenn vier Zahlen mit 6 und je zwei mit 9 und 7 Plättchen geprüft sind.",
      "Ein zweites Kind teilt nach.",
      "Forscherblatt"
     ],
     "teile": [
      {
       "n": "Basis",
-      "t": "Legt Zahlen bis 100 mit Zehnerstangen und Einern und zählt, wie viele Würfel nach dem Bilden von Neunerpäckchen übrig bleiben."
+      "t": "Legt Zahlen bis 100 mit den Plättchen in der Tafel und baut jede Zahl mit Zehnerstangen und Einern nach. Teilt die Würfel in Dreiergruppen und in Neunergruppen und schaut, ob ein Rest bleibt."
      },
      {
       "n": "Erweitert",
@@ -340,7 +344,7 @@
     "tz": [
      4
     ],
-    "lehrer": "Zeigt „35▢4, durch 9 teilbar“ und lässt die Ziffer suchen.\nSagt: „Erfindet ein Schloss für das Nachbarpaar.“",
+    "lehrer": "Zeigt „35▢4, durch 9 teilbar“ und lässt die Ziffer suchen.\nSagt: „Erfindet ein Schloss für das Nachbarpaar.“\nSagt: „Passen zwei Ziffern, zum Beispiel 0 und 9, gelten beide.“",
     "kinder": "Rechnen 3 + 5 + 4 = 12 und finden 6, denn 18 geht durch 9.\nErfinden eigene Schlösser und tauschen.",
     "medien": [
      {
@@ -381,9 +385,9 @@
     "kommentar": "Die Plakate sichern die Begründung in Kinderworten und schließen die Frage vom Anfang."
    }
   ],
-  "material": "Je Gruppe (6 Gruppen): 1 Stellenwerttafel A3 (T H Z E), 10 Plättchen, 6 A3-Blätter für die Plakate\nZum Zeigen und für Basiskinder: 2 Hunderterplatten, 3 Zehnerstangen, 4 Einer und weitere Zehnerstangen und Einer\nJe Kind Forscherblatt und Neunerpäckchen-Blatt, Farbstifte",
-  "notizen": "Plan B\n– Zehnersystemmaterial fehlt: Stangen und Platten als Kästchenbilder an die Tafel zeichnen.\n– Division mit 9 zu langsam: nur durch 3 prüfen, die 9 an wenigen Beispielen gemeinsam.\nErwartete Ergebnisse\n– 6 Plättchen: durch 3 ja, durch 9 nein. 9 Plättchen: beides ja. 7 Plättchen: beides nein.\n– Weitere Lösungen: siehe Tafelbild.\nOrganisation\n– Je Gruppe ein Plättchensatz; wer dividiert, benutzt ein Schmierblatt.\n– Plakate erst in der Reflexion austeilen.",
-  "sachanalyse": "Quersummenregeln\n– Bei den Teilbarkeitsregeln gibt es Endstellenregeln und Quersummenregeln, bei denen die Summe aller Ziffern zählt [[padbue15 116, 117]]\n– Für 3 und 9 kann es keine Endstellenregel geben, weil keine Zehnerpotenz durch 9 oder 3 teilbar ist [[padbue15 116]]\n– 10 lässt beim Teilen durch 9 und durch 3 den Rest 1, und auch 100, 1000 und so weiter lassen bei 9 den Rest 1 [[padbue15 116]]\nDie Begründung\n– Eine Zahl und ihre Quersumme lassen beim Teilen durch 9 denselben Rest [[padbue15 117]]\n– Die Regel gilt genauso für den Teiler 3 [[padbue15 117]]\n– 27 369 ist durch 9 teilbar, weil die Quersumme 27 es ist [[padbue15 117]]\nWeitere Regeln\n– Für 6 verbindet man die Regeln für 2 und 3 [[padbue15 120]]\n– Weil 7 eine Primzahl ist, geht das für 7 nicht [[padbue15 120]]\n– Teilt eine Zahl zwei Summanden, so teilt sie auch die Summe [[padbue15 23]]",
+  "material": "Je Gruppe (6 Gruppen): 1 Stellenwerttafel A3 (T H Z E), 10 Plättchen, 1 A3-Blatt für das Plakat\nZum Zeigen und für Basiskinder: 2 Hunderterplatten, 3 Zehnerstangen, 4 Einer und weitere Zehnerstangen und Einer\nJe Kind Forscherblatt und Neunerpäckchen-Blatt, Farbstifte",
+  "notizen": "Plan B\n– Zehnersystemmaterial fehlt: Stangen und Platten als Kästchenbilder an die Tafel zeichnen.\n– Division mit 9 zu langsam: nur durch 3 prüfen, die 9 an wenigen Beispielen gemeinsam.\nErwartete Ergebnisse\n– 6 Plättchen: durch 3 ja, durch 9 nein. 9 Plättchen: beides ja. 7 Plättchen: beides nein.\n– 471: Quersumme 12, durch 3, nicht durch 9. 27 369: 27, beides. 5 002: 7, beides nicht.\n– 13 und 22 (Quersumme 4) gehen nicht durch 4, 16 (Quersumme 7) geht.\n– Schloss 35▢4: 6. Reserve: 324 ja, 315 und 418 nein.\nOrganisation\n– Je Gruppe ein Plättchensatz; wer dividiert, benutzt ein Schmierblatt.\n– Plakate erst in der Reflexion austeilen.",
+  "sachanalyse": "Quersummenregeln\n– Bei den Teilern bis 10 gibt es Endstellenregeln (2, 4, 5, 8, 10) und Quersummenregeln (3 und 9) [[padbue15 120]]\n– Für 3 und 9 kann es keine so einfache Endstellenregel geben, weil keine Zehnerpotenz durch 9 oder 3 teilbar ist [[padbue15 116]]\n– 10 lässt beim Teilen durch 9 und durch 3 den Rest 1, und auch 100, 1000 und so weiter lassen bei 9 den Rest 1 [[padbue15 116]]\nDie Begründung\n– Eine Zahl und ihre Quersumme lassen beim Teilen durch 9 denselben Rest [[padbue15 117]]\n– Die Regel gilt genauso für den Teiler 3 [[padbue15 117]]\n– 27 369 ist durch 9 teilbar, weil die Quersumme 27 es ist [[padbue15 117]]\nWeitere Regeln\n– Für 6 verbindet man die Regeln für 2 und 3 [[padbue15 120]]\n– Weil 7 eine Primzahl ist, geht das für 7 nicht [[padbue15 120]]\n– Teilt eine Zahl zwei Summanden, so teilt sie auch die Summe [[padbue15 23]]",
   "lernvoraussetzungen": "Die Kinder rechnen sicher im Zahlenraum bis 10 000, dividieren durch einstellige Zahlen und kennen Regeln für 2, 5 und 10 oder die Frage nach der letzten Ziffer.",
   "lv": {
    "vw": [
@@ -414,11 +418,7 @@
    ],
    "vst": [
     {
-     "t": "Auch bei 3 und 9 entscheidet die letzte Ziffer.",
-     "b": [
-      "padbue15",
-      "116"
-     ]
+     "t": "Auch bei 3 und 9 entscheidet die letzte Ziffer."
     },
     {
      "t": "Die Regel der Ziffernsumme gilt genauso für 4."
@@ -433,7 +433,7 @@
      "art": "diff"
     },
     {
-     "t": "Vorhersage vor dem Rechnen und Regel für 6 für schnelle Gruppen",
+     "t": "Vorhersage vor dem Rechnen und eigene Zahlenschlösser für schnelle Gruppen",
      "art": "diff"
     },
     {
@@ -471,7 +471,7 @@
     "id": "k1",
     "name": "Tafelbild",
     "art": "text",
-    "text": "Wann geht eine Zahl durch 3 oder 9?\n\nQuersumme = alle Ziffern zusammenzählen: 234 → 2 + 3 + 4 = 9\n\nDurch 9: wenn die Quersumme durch 9 geht.\nDurch 3: wenn die Quersumme durch 3 geht.\n\nWarum: Aus jeder 100 und jeder 10 bleibt nach den Neunerpäckchen genau 1 übrig.\n\nLösungen: 471 QS 12 (durch 3, nicht 9), 27 369 QS 27 (durch 9), 5 002 QS 7 (nein). Bei 4 gilt die Regel nicht: 13, 22 (QS 4) nicht, 16 (QS 7) ja.\nSchloss 35▢4: 6\nReserve: 324 ja, 315 nein, 418 nein."
+    "text": "Wann geht eine Zahl durch 3 oder 9?\n\nQuersumme = alle Ziffern zusammenzählen: 234 → 2 + 3 + 4 = 9\n\nDurch 9: wenn die Quersumme durch 9 geht.\nDurch 3: wenn die Quersumme durch 3 geht.\n\nWarum: Aus jeder 1000, 100 und 10 bleibt nach den Neunerpäckchen genau 1 übrig."
    }
   ],
   "reserve": {
@@ -505,7 +505,7 @@
    "zugang": "Zahlen mit gleicher letzter Ziffer verhalten sich unterschiedlich, das macht neugierig. Plättchen wandern, die Teilbarkeit bleibt: Das lädt zum Probieren ein.",
    "reduktion": "Behandelt werden nur die Teiler 3 und 9, die 6 kommt als Reserve. Das Wort Kongruenz und die allgemeine Beweisführung bleiben weg. Gezeigt wird an 234, was für jede Zahl gilt, weil jede Platte und jede Stange gleich gebaut ist.",
    "methodik": "Erst sammeln die Kinder viele Beispiele mit festen Plättchenzahlen und vermuten, erst dann wird begründet. Ein Merksatz am Anfang würde das Nachdenken überspringen. Das Färben ersetzt das Zerschneiden, weil echte Hunderterplatten nicht teilbar sind.",
-   "diff": "Alle forschen, formulieren und begründen. Basis bleibt bei Zahlen bis 100 und zählt die übrigen Würfel. Erweitert sagt vorher, prüft große Zahlen und verbindet Regeln für 6. Die Lehrkraft entscheidet nach den ersten Legeversuchen, wer noch die Stangen braucht.",
+   "diff": "Alle forschen, formulieren und begründen. Basis bleibt bei Zahlen bis 100 und zählt die übrigen Würfel. Erweitert sagt vorher, prüft große Zahlen und erfindet Zahlenschlösser mit fünf Stellen. Die Lehrkraft entscheidet nach den ersten Legeversuchen, wer noch die Stangen braucht.",
    "schwierig": "Kinder zählen die Zahl statt die Ziffern zusammen: die Plättchen abzählen lassen. Die Regel wird auf 4 übertragen: an 13 und 16 prüfen. Die Begründung bleibt beim Beispiel: fragen, was bei der nächsten Platte genauso passiert."
   },
   "ziele": [
@@ -530,7 +530,7 @@
      "typ": "aufgabe",
      "anw": "Lege mit 6 Plättchen Zahlen. Teile sie durch 3 und durch 9. Schreibe „ja“ oder „nein“.",
      "loesung": "Alle gehen durch 3, keine durch 9.",
-     "niveau": 1,
+     "niveau": 0,
      "z": 0,
      "lin": ""
     },
@@ -579,7 +579,7 @@
      "typ": "aufgabe",
      "anw": "Jetzt mit 9 Plättchen und mit 7 Plättchen.",
      "loesung": "9 Plättchen: immer beides ja. 7 Plättchen: immer beides nein.",
-     "niveau": 2,
+     "niveau": 0,
      "z": 0,
      "lin": ""
     },
@@ -633,7 +633,7 @@
      "typ": "aufgabe",
      "anw": "Schreibt eure Regel auf: Eine Zahl geht durch 3 (durch 9), wenn …",
      "loesung": "… ihre Ziffern zusammen durch 3 (durch 9) teilbar sind.",
-     "niveau": 3,
+     "niveau": 0,
      "z": 3,
      "lin": "4"
     }
@@ -653,7 +653,7 @@
      "typ": "aufgabe",
      "anw": "Das ist 234. Färbe in jeder Platte und jeder Stange Neunerpäckchen. Wie viele Würfel bleiben weiß?",
      "loesung": "2 + 3 + 4 = 9 Würfel bleiben weiß.",
-     "niveau": 1,
+     "niveau": 0,
      "z": 1,
      "lin": "4"
     },
@@ -678,7 +678,7 @@
      "typ": "aufgabe",
      "anw": "Warum bleibt aus jeder Hunderterplatte genau 1 Würfel übrig?",
      "loesung": "100 sind 11 Neunerpäckchen (99) und 1.",
-     "niveau": 2,
+     "niveau": 0,
      "z": 2,
      "lin": "4"
     },
@@ -686,7 +686,7 @@
      "typ": "aufgabe",
      "anw": "Ohne zu teilen: Gehen 471, 27 369 und 5 002 durch 3? Durch 9?",
      "loesung": "471: 3 ja, 9 nein. 27 369: beide ja. 5 002: beide nein.",
-     "niveau": 2,
+     "niveau": 0,
      "z": 3,
      "lin": "4"
     },
@@ -694,7 +694,7 @@
      "typ": "aufgabe",
      "anw": "Welche Ziffer fehlt, damit 35▢4 durch 9 geht? Erfinde dann selbst ein Schloss.",
      "loesung": "6",
-     "niveau": 3,
+     "niveau": 0,
      "z": 2,
      "lin": "4"
     }

@@ -100,7 +100,7 @@
   "phasen": [
    {
     "phase": "Einstieg: Augen zu, was ist das?",
-    "min": 8,
+    "min": 7,
     "soz": [
      "kl"
     ],
@@ -112,7 +112,7 @@
     "tz": [
      1
     ],
-    "lehrer": "Liest die Ansage vor und drückt den Prüfknopf kurz, den Melder hinter dem Rücken.\nFragt: „Was war das? Was tust du, wenn du das hörst?“\nZeigt den Melder, lässt ihn herumgehen: „Er heißt Rauchmelder.“\nFragt: „Wo habt ihr so etwas schon gesehen?“",
+    "lehrer": "Liest die Ansage vor und drückt den Prüfknopf kurz, den Melder hinter dem Rücken.\nFragt: „Was war das? Was tust du, wenn du das hörst?“\nZeigt den Melder in beiden Händen ganz nah, den Knopf drückt nur sie selbst: „Er heißt Rauchmelder.“\nFragt: „Wo habt ihr so etwas schon gesehen?“",
     "kinder": "Hören mit geschlossenen Augen.\nSagen: „Ein Piepen.“ „Ein Alarm.“\nVermuten: „Weglaufen.“ „Mama wecken.“\nSchauen den Melder an und zeigen nach oben.",
     "medien": [
      {
@@ -141,7 +141,7 @@
     "tz": [
      2
     ],
-    "lehrer": "Zündet allein ein Teelicht auf einer Steinplatte an, pustet es aus und hält ein dunkles Papier dahinter: „Schaut, wohin der Rauch geht.“\nFragt: „Wo muss ein Wächter für Rauch sitzen? Zeigt es.“\nHält den Melder unter die Decke: „Genau, oben. Rauch steigt nach oben.“\nStellt die Kerze weg.",
+    "lehrer": "Zündet allein ein Teelicht auf einer Steinplatte an, pustet es aus und hält ein dunkles Papier dahinter: „Schaut, wohin der Rauch geht.“\nFragt: „Wo muss ein Wächter für Rauch sitzen? Zeigt es.“\nHält den Melder hoch über den Kopf: „Genau, oben an der Decke. Rauch steigt nach oben.“\nStellt die Kerze weg.",
     "kinder": "Beobachten den feinen Rauchfaden.\nZeigen mit dem Arm nach oben.\nSagen: „Der Rauch geht hoch, darum ist der Melder oben.“",
     "medien": [
      {
@@ -221,7 +221,7 @@
      1,
      4
     ],
-    "lehrer": "Zeigt die Bildkarten und macht einmal alles vor: aufstehen, ducken, zur Tür, Tür zu, draußen rufen.\nSagt: „Legt den Kopf auf den Tisch, ihr schlaft. Kuscheltiere bleiben liegen.“\nSchlägt dreimal die Triangel als Piep.\nLässt die Hälfte spielen, die andere schaut zu und prüft mit den Karten. Dann wird getauscht.\nÖffnet am Treffpunkt das Gespräch: „Wen holst du? Welche Nummer?“",
+    "lehrer": "Zeigt die Bildkarten und macht einmal alles vor: aufstehen, Kuscheltier liegen lassen, ducken, hinausgehen, Tür zu, rufen, Hilfe holen.\nSagt: „Legt den Kopf auf den Tisch, ihr schlaft. Kuscheltiere bleiben liegen.“\nSchlägt dreimal die Triangel als Piep.\nLässt die Hälfte spielen, die andere schaut zu und prüft mit den Karten. Dann wird getauscht.\nÖffnet am Treffpunkt das Gespräch: „Wen holst du? Welche Nummer?“",
     "kinder": "„Schlafen“ mit Kopf auf dem Tisch.\nStehen beim Piep auf, gehen geduckt zur Tür, das letzte Kind schließt sie.\nStellen sich am Treffpunkt auf und rufen „Feuer! Hilfe!“\nLassen das Kuscheltier liegen und sagen: „Ich bin wichtiger.“",
     "medien": [
      {
@@ -257,9 +257,10 @@
    },
    {
     "phase": "Reflexion: Wer wacht, wenn alle schlafen?",
-    "min": 8,
+    "min": 9,
     "soz": [
-     "kl"
+     "kl",
+     "ea"
     ],
     "ort": "Sitzkreis",
     "methoden": [
@@ -270,8 +271,8 @@
      1,
      4
     ],
-    "lehrer": "Legt den Melder in die Mitte und fragt: „Wer wacht, wenn alle schlafen?“\nLässt drei Kinder die Bildkarten in die richtige Reihe legen.\nDaumenprobe: „Ich weiß, was ich beim Piep tue.“\nGibt den Forscherauftrag: „Schaut mit einem Erwachsenen zu Hause. Nur Große drücken den Knopf.“",
-    "kinder": "Antworten: „Der Rauchmelder.“\nLegen die Karten und sprechen die Schritte.\nZeigen mit dem Daumen.\nNehmen den Auftrag mit.",
+    "lehrer": "Legt den Melder in die Mitte und fragt: „Wer wacht, wenn alle schlafen?“\nLässt Kinder die sieben Bildkarten nacheinander in die richtige Reihe legen.\nSagt: „Geht an euren Platz. Malt bei Nummer 2, was ihr beim Piep tut.“\nDaumenprobe: „Ich weiß, was ich beim Piep tue.“\nGibt den Forscherauftrag: „Schaut mit einem Erwachsenen zu Hause. Nur Große drücken den Knopf.“",
+    "kinder": "Antworten: „Der Rauchmelder.“\nLegen die Karten und sprechen die Schritte.\nMalen am Platz ihr Bild auf das Blatt und erzählen dem Nachbarkind dazu.\nZeigen mit dem Daumen.\nNehmen den Auftrag mit.",
     "medien": [
      {
       "typ": "frei",
@@ -316,7 +317,7 @@
   },
   "material": "1 Rauchmelder mit Batterie und Prüfknopf (nicht der Melder im Raum), 1 Teelicht, Steinplatte, Streichholz, dunkles Papier, Becher Wasser\n24 Blätter b1, 120 rote Klebepunkte und Ersatz, Buntstifte\n1 Triangel, 12 Kuscheltiere oder Ersatzgegenstände, 1 Trommel (Reserve)\nBildkarten, 24 Elterninfos",
   "notizen": "Plan B\n– Kein Flur frei: Treffpunkt an der gegenüberliegenden Wand, die Tür wird nur gezeigt.\n– Kind mit großer Angst oder Lärmempfindlichkeit: Ohren zu oder kurz mit Begleitung vor die Tür; Ton vorher ankündigen.\nErwartete Ergebnisse\n– Punkte in Schlafzimmer, Kinderzimmer, Flur; Küche und Bad bleiben leer.\nSicherheit\n– Nur die Lehrkraft hat Kerze und Streichholz. Beim Spiel gehen, nicht rennen.\n– Melder nicht neben ein Ohr halten.\nOrganisation\n– Nachbarklassen und Schulleitung über den Ton und das Rufen informieren.",
-  "sachanalyse": "Der Rauchwarnmelder\n– In Wohnungen gibt es Rauchwarnmelder, die selbst einen Alarmton abgeben, die Pflicht gilt in ganz Deutschland [[lfr 84]]\n– Im Inneren wird Licht durch eindringenden Rauch gestreut, ein Teil trifft den Sensor und der Melder löst aus [[lfr 84]]\n– Er gehört in Schlafräume, Kinderzimmer und Flure an die Decke, weil Rauch nach oben steigt [[lfr 85]]\n– Küche und Bad bleiben frei, weil Wasserdampf ihn auslösen kann [[lfr 85]]\n– Eine eingebaute Batterie lässt ihn auch bei Stromausfall arbeiten [[lfr 85]]\nRichtig handeln\n– Sofort aus dem Raum und die Tür schließen, so kommen Feuer und Rauch nicht so schnell hinterher [[lfr 113]]\n– Nicht verstecken, sonst wird man nicht gefunden [[lfr 81, 93]]\n– Spielsachen und Kuscheltier bleiben zurück, das Leben ist wichtiger [[lfr 113]]\n– Erwachsene zu Hilfe holen oder die Feuerwehr unter 112 rufen [[lfr 111]]\n– Rauch steigt nach oben, unten bleibt die Luft länger gut [[lfr 10, 81]]",
+  "sachanalyse": "Der Rauchwarnmelder\n– In Wohnungen gibt es Rauchwarnmelder, die selbst einen Alarmton abgeben, die Pflicht gilt in ganz Deutschland [[lfr 84]]\n– Im Inneren wird Licht durch eindringenden Rauch gestreut, ein Teil trifft den Sensor und der Melder löst aus [[lfr 84]]\n– Er gehört in Schlafräume, Kinderzimmer und Flure an die Decke, weil Rauch nach oben steigt [[lfr 85]]\n– Küche und Bad bleiben frei, weil Wasserdampf ihn auslösen kann [[lfr 85]]\n– Eine eingebaute Batterie lässt ihn auch bei Stromausfall arbeiten [[lfr 85]]\nRichtig handeln\n– Wer Feuer bemerkt, verlässt den verrauchten Raum und schließt die Tür [[lfr 111]]\n– Nicht verstecken, sonst wird man nicht gefunden [[lfr 81]]\n– Spielsachen bleiben zurück [[lfr 111]]\n– Erwachsene zu Hilfe rufen oder die Feuerwehr unter 112 anrufen [[lfr 113]]\n– Rauch steigt nach oben, unten bleibt die Luft länger gut [[lfr 81]]",
   "lernvoraussetzungen": "Die Kinder kennen Kerzen und Alarmtöne aus dem Alltag und können kurzen mündlichen Aufträgen folgen. Lesen und Schreiben sind nicht nötig.",
   "lv": {
    "vw": [
@@ -393,7 +394,7 @@
     "tage": 3
    },
    {
-    "t": "Bildkarten drucken und an der Tür aufhängen, Treffpunkt im Flur markieren",
+    "t": "Bildkarten drucken und an der Tür aufhängen, Treffpunkt im Flur gleich neben der Tür markieren",
     "tage": 0
    }
   ],
@@ -409,12 +410,22 @@
      {
       "v": "Aufstehen",
       "r": "",
-      "bild": "zeichen:bewegen"
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 120' fill='none' stroke='black' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'><path d='M10 70v40M10 92h100v18M16 92V80h22v12'/><circle cx='62' cy='30' r='13'/><path d='M62 43v45M62 56L42 68M62 56l22 6M62 88h30v-2'/><path d='M96 46V18M88 26l8-9 8 9'/></svg>"
+     },
+     {
+      "v": "Kuscheltier bleibt",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><circle cx='32' cy='22' r='12'/><circle cx='20' cy='12' r='5'/><circle cx='44' cy='12' r='5'/><circle cx='32' cy='46' r='13'/><circle cx='28' cy='20' r='1.8' fill='black'/><circle cx='36' cy='20' r='1.8' fill='black'/><path d='M6 6l52 52'/></svg>"
      },
      {
       "v": "Ducken",
       "r": "",
       "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><circle cx='44' cy='30' r='8'/><path d='M38 36L20 40v14M20 40l12 14M36 38l10 16'/><path d='M8 10c8-6 16 4 24 0s16-4 24 0'/><path d='M4 56h56'/></svg>"
+     },
+     {
+      "v": "Hinausgehen",
+      "r": "",
+      "bild": "zeichen:bewegen"
      },
      {
       "v": "Tür zu",
@@ -424,17 +435,12 @@
      {
       "v": "Rufen",
       "r": "",
-      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><circle cx='22' cy='18' r='9'/><circle cx='25' cy='21' r='3' fill='black'/><path d='M22 27v18M22 45l-8 14M22 45l8 14M22 32L10 20M22 32l12-10M40 12l10-6M42 22h14M40 32l10 6'/></svg>"
-     },
-     {
-      "v": "Kuscheltier bleibt",
-      "r": "",
-      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><circle cx='32' cy='22' r='12'/><circle cx='20' cy='12' r='5'/><circle cx='44' cy='12' r='5'/><circle cx='32' cy='46' r='13'/><circle cx='28' cy='20' r='1.8' fill='black'/><circle cx='36' cy='20' r='1.8' fill='black'/><path d='M6 6l52 52'/></svg>"
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 120' fill='none' stroke='black' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'><circle cx='46' cy='38' r='14'/><circle cx='51' cy='43' r='4' fill='black'/><path d='M46 52v36M46 88l-16 26M46 88l16 26M46 62L22 40M46 62l26-10'/><path d='M74 30l18-10M80 44h24M74 60l18 10'/></svg>"
      },
      {
       "v": "Hilfe holen: 112",
       "r": "",
-      "bild": "zeichen:sprechen"
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 120' fill='none' stroke='black' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'><rect x='34' y='8' width='52' height='104' rx='9'/><path d='M50 18h20M55 101h10'/><text x='60' y='68' font-size='26' font-family='sans-serif' font-weight='bold' text-anchor='middle' fill='black' stroke='none'>112</text></svg>"
      }
     ]
    },
@@ -449,7 +455,7 @@
      {
       "v": "Rauchmelder",
       "r": "",
-      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><path d='M4 12h56'/><path d='M14 12c0 14 8 20 18 20s18-6 18-20'/><circle cx='32' cy='22' r='3' fill='black'/><path d='M16 42l-8 8M32 42v12M48 42l8 8'/></svg>"
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 120' fill='none' stroke='black' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'><path d='M8 24h104'/><path d='M28 24v14c0 6 4 10 10 10h44c6 0 10-4 10-10V24' fill='white'/><path d='M38 48c2 10 8 14 22 14s20-4 22-14' fill='white'/><path d='M38 36h10M55 36h10M72 36h10'/><circle cx='60' cy='55' r='3' fill='black'/><path d='M36 76l-8 12M60 76v16M84 76l8 12'/></svg>"
      }
     ]
    },
@@ -473,7 +479,7 @@
    "struktur": "Rauch löst den Melder aus, der Ton weckt, und dann handeln Menschen: hinausgehen, Tür schließen, Hilfe holen. Die Lage an der Decke folgt aus dem Weg des Rauches nach oben.",
    "zugang": "Zuerst hören die Kinder mit geschlossenen Augen, dann sehen sie echten Rauch steigen. Das Haus mit Punkten und das Spiel mit Kuscheltieren sind ohne Lesen verständlich.",
    "bildung": "Die Kinder erfahren, dass ein kleines Gerät für sie wacht und dass sie selbst etwas tun können, um sicher zu sein. Angst wird durch Wissen und eine geübte Handlung ersetzt.",
-   "reduktion": "Ausgewählt sind Ton, Ort und erste Handlungen. Die Lichtmessung im Inneren, CO-Melder, Brandmeldeanlage und das Kriechen im Rauch als eigene Übung bleiben weg. „Der Melder warnt vor Rauch“ ist genau genug; er warnt nicht vor Gasen, was hier nicht nötig ist.",
+   "reduktion": "Ausgewählt sind Ton, Ort und erste Handlungen. Die Technik im Inneren, CO-Melder, Brandmeldeanlage und das Kriechen im Rauch als eigene Übung bleiben weg. „Der Melder warnt vor Rauch“ ist genau genug; er warnt nicht vor Gasen, was hier nicht nötig ist.",
    "lernaufgabe": "„Der Piep kommt, wenn alle schlafen. Findet heraus, wo der Wächter sitzen muss und was ihr tut.“ Die Aufgabe beginnt mit dem Hören und führt über eigene Entscheidungen am Haus zum Handeln.",
    "methodik": "Der Ton kommt zuerst, damit die Kinder das Zeichen kennen, bevor sie spielen. Im Spiel wird statt des echten Melders die Triangel genutzt, um Lärm und Angst zu vermeiden. Die halbe Klasse schaut zu, damit alle den Ablauf zweimal erleben.",
    "diff": "Alle hören, beobachten, kleben und spielen. Basis zeigt auf Bildkarten und geht mit. Erweitert erklärt Küche, Bad und Batterie und übernimmt am Treffpunkt das Zählen. Die Lehrkraft entscheidet beim Kleben: Wer schnell fertig ist, bekommt die Frage nach der Batterie.",

@@ -79,7 +79,7 @@
    {
     "teile": {
      "subj": "Der Schüler",
-     "bed": "an den beiden eigenen Plänen",
+     "bed": "an zwei Plänen desselben Feldes",
      "mass": "mit eigenen Worten",
      "inhalt": "",
      "op": "erklären",
@@ -217,7 +217,7 @@
      },
      {
       "n": "Erweitert",
-      "t": "Zeichnen Plan 2 mit 1 m = 5 mm daneben: 6 cm mal 4 cm."
+      "t": "Zeichnen danach auf der Rückseite Plan 2 mit 1 m = 5 mm und berechnen Länge und Breite selbst."
      }
     ]
    },
@@ -236,11 +236,15 @@
      4
     ],
     "lehrer": "Zeigt zwei fertige Pläne desselben Feldes: groß und halb so groß.\nFragt: „Was ist am Bild anders? Ist das Feld draußen dann auch kleiner?“\nSchreibt den Satz: „Der Plan kann größer oder kleiner sein, das Feld bleibt gleich. Darum muss man den Maßstab dazuschreiben.“",
-    "kinder": "Sagen: „Der zweite ist halb so lang.“ „Draußen sind es immer noch 12 Meter.“\nSchreiben den Satz unter ihren Plan.",
+    "kinder": "Sagen: „Der zweite ist halb so lang.“ „Draußen sind es immer noch 12 Meter.“\nErgänzen den Satz in Aufgabe 2 auf ihrem Blatt.",
     "medien": [
      {
       "typ": "frei",
       "name": "2 Pläne als Muster"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1"
      }
     ],
     "kommentar": "Der Vergleich stellt die häufige Verwechslung von Bildgröße und Wirklichkeit direkt gegenüber."
@@ -259,7 +263,7 @@
     "tz": [
      3
     ],
-    "lehrer": "Sagt: „Zwei Teams von verschiedenen Feldern gehören zusammen. Jedes Team zeichnet ein Kreuz als Schatz in den eigenen Plan und gibt den Plan dem anderen Team.“\nFührt hinaus: „Messt das Kreuz im Plan in Zentimetern, rechnet in Meter um und setzt draußen ein Fähnchen.“\nLässt das Team, das das Kreuz gezeichnet hat, nachmessen: „Stimmt die Stelle auf einen halben Meter genau?“",
+    "lehrer": "Sagt: „Zwei Teams von verschiedenen Feldern gehören zusammen. Jedes Team wählt einen geprüften Plan aus der Gruppe, zeichnet ein Kreuz als Schatz hinein und gibt ihn dem anderen Team.“\nFührt hinaus: „Messt das Kreuz im Plan in Zentimetern, rechnet in Meter um und setzt draußen ein Fähnchen.“\nLässt das Team, das das Kreuz gezeichnet hat, nachmessen: „Stimmt die Stelle auf einen halben Meter genau?“",
     "kinder": "Messen zum Beispiel 7 cm entlang und 3 cm hinein, rechnen 7 m und 3 m, stellen das Fähnchen.\nPrüfen mit dem Maßband und sagen, ob es passt.",
     "medien": [
      {
@@ -318,7 +322,7 @@
     "kommentar": "Der Ausblick auf Wander- und Autokarte zeigt, dass der Maßstab über den Zweck eines Plans entscheidet."
    }
   ],
-  "material": "2 Kreidefelder 12 m mal 8 m, 4 Hütchen (A bis D), Kreide\n6 Maßbänder (10 bis 20 m), 6 Fähnchen, 6 Klemmbretter\nje Kind Blatt b1 (ohne Größenänderung drucken), Lineal, Bleistift\n1 Spielzeugauto und 1 Autofoto, 1 Wanderkarte, 1 Straßenkarte\nfür die Reserve 1 Seil",
+  "material": "2 Kreidefelder 12 m mal 8 m, 4 Hütchen (A bis D), Kreide\n6 Maßbänder (10 bis 20 m), 6 Fähnchen, 6 Klemmbretter\nje Kind Blatt b1 (ohne Größenänderung drucken), Lineal, Bleistift\n1 Spielzeugauto und 1 Autofoto, 1 Wanderkarte, 1 Straßenkarte\n2 Musterpläne von Feld 1 (1 m = 1 cm und 1 m = 5 mm), groß für die Tafel\nfür die Reserve 3 Seile, je etwa 10 m",
   "notizen": "Plan B\n– Regen: ein Feld von 6 m mal 4 m in der Turnhalle mit Kreppband, Regel 1 m = 2 cm.\n– Zeit knapp: nur ein Hütchen je Team, Schatz als Partneraufgabe im Plan.\nErwartetes Ergebnis\n– Feld 12 cm mal 8 cm, Plan 2: 6 cm mal 4 cm, Hütchen wie in k1. Fähnchen auf etwa einen halben Meter genau.\nSicherheit\n– Maßband nie werfen oder ziehen lassen, nicht rennen, Schulhof abseits der Einfahrt.",
   "sachanalyse": "Maßstab\n– Die Verkleinerung wird in einer Verhältniszahl ausgedrückt, zum Beispiel bedeutet 1 : 25 000, dass 1 cm auf der Karte 25 000 cm in der Natur sind [[lglkar 6, 14]]\n– Die Strecke in der Wirklichkeit erhält man, indem man die gemessene Länge mit der Maßstabszahl multipliziert oder an der Maßstabsleiste abliest [[lglkar 14]]\n– Krumme Strecken misst man in kurzen, annähernd geraden Abschnitten und addiert sie [[lglkar 15]]\n– Karten im Maßstab 1 : 25 000 und 1 : 50 000 eignen sich besser für Wandern und Radfahren, für das Autofahren sind kleinere Maßstäbe wichtiger [[lglkar 8]]\nWas Kinder mitbringen\n– Verkleinerung macht den Kindern keine Probleme, vom Spielauto kommt man zum Maßstab. Die Verhältniszahl wird mathematisch erst nach der Grundschulzeit behandelt, die Maßstabsleiste ist leichter [[huetterm98 20]]\n– Auch am Ende der Primarstufe ist es für sie noch viel schwieriger, sich Maßstäblichkeit, Distanzen und Proportionen vorzustellen [[adaraum18 204]]",
   "lernvoraussetzungen": "Die Kinder kennen Meter und Zentimeter und können gerade Linien mit dem Lineal zeichnen.",
@@ -355,11 +359,7 @@
      "t": "Ein kleinerer Plan bedeutet ein kleineres Feld."
     },
     {
-     "t": "Die Entfernung auf dem Plan ist dieselbe wie draußen.",
-     "b": [
-      "huetterm98",
-      "20"
-     ]
+     "t": "Die Entfernung auf dem Plan ist dieselbe wie draußen."
     }
    ],
    "kons": [
@@ -391,7 +391,7 @@
    "Der Schüler kann mit dem Maßband in der Vierergruppe auf ganze Meter genau Länge, Breite und die Lage von zwei Hütchen messen.",
    "Der Schüler kann auf dem Kästchenfeld mit dem Lineal so, dass 1 m immer 1 cm ist, das Feld mit den Hütchen zeichnen.",
    "Der Schüler kann am Plan eines anderen Teams genau aus Zentimetern die echten Meter erschließen.",
-   "Der Schüler kann an den beiden eigenen Plänen mit eigenen Worten erklären, dass sich beim Verkleinern das Bild ändert, die Strecke in Wirklichkeit aber nicht."
+   "Der Schüler kann an zwei Plänen desselben Feldes mit eigenen Worten erklären, dass sich beim Verkleinern das Bild ändert, die Strecke in Wirklichkeit aber nicht."
   ],
   "vorher": [
    {
@@ -400,6 +400,14 @@
    },
    {
     "t": "Blatt b1 in Originalgröße (100 Prozent) drucken, prüfen, ob ein Kästchen wirklich 1 cm misst",
+    "tage": 1
+   },
+   {
+    "t": "Zwei Musterpläne von Feld 1 zeichnen (1 m = 1 cm und 1 m = 5 mm) und auf A3 vergrößern",
+    "tage": 1
+   },
+   {
+    "t": "Auf 6 Blättern (Basis) im Kästchenfeld zwei Ecken des Rechtecks vorzeichnen",
     "tage": 1
    },
    {
@@ -428,12 +436,12 @@
    "tz": [
     3
    ],
-   "lehrer": "Legt draußen ein Seil in Schlangenlinien und fragt: „Wie lang ist es? Ein gerades Band reicht nicht.“\nLässt die Gruppe in kurzen, fast geraden Stücken messen und addieren.",
-   "kinder": "Messen Stück für Stück, notieren die Zahlen und zählen zusammen.",
+   "lehrer": "Legt draußen drei Seile in Schlangenlinien, eines für je zwei Gruppen, und fragt: „Wie lang ist es? Ein gerades Band reicht nicht.“\nLässt die Gruppe in kurzen, fast geraden Stücken messen und addieren.",
+   "kinder": "Messen Stück für Stück, notieren die Zahlen auf der Rückseite des Blatts und zählen zusammen.",
    "medien": [
     {
      "typ": "frei",
-     "name": "1 Seil etwa 10 m"
+     "name": "3 Seile, je etwa 10 m"
     }
    ],
    "kommentar": "Lohnt sich, wenn die Schatzsuche früh fertig ist. Die Kinder sehen, dass krumme Wege aus kurzen geraden Stücken bestehen."
@@ -449,7 +457,7 @@
    "lernaufgabe": "„Macht aus dem Feld einen Plan, mit dem ein anderes Team einen Schatz findet.“ Der Plan hat einen Zweck: Nur wenn die Regel stimmt, steht das Fähnchen an der richtigen Stelle. So prüfen die Kinder sich selbst.",
    "methodik": "Zuerst messen, dann zeichnen, dann zurück. Ein Plan ohne eigene Messung bliebe eine Abzeichnung. Kästchenpapier in Zentimetern nimmt die Sorge um genaues Messen am Lineal. Die Gegenüberstellung der zwei Pläne kommt nach dem ersten, weil man erst eine Regel können muss, um eine zweite dagegen zu halten.",
    "diff": "Alle messen, zeichnen Plan 1 und suchen den Schatz. Basis: Rollen mit klarer Aufgabe, zwei vorgemachte Ecken, Leiste abzählen. Erweitert: zweiter Plan mit 1 m = 5 mm, Kreuz auf halbe Zentimeter. Die Lehrkraft entscheidet beim Zeichnen: Wer die 12 cm nach fünf Minuten sauber hat, bekommt Plan 2.",
-   "schwierig": "Das Band wird nicht am Nullpunkt angelegt: immer zeigen lassen, wo die Null liegt. Kinder zeichnen 12 Kästchen mit je 5 mm: auf dem cm-Feld mit dem Lineal nachmessen lassen. Beim Umkehren wird die Zahl der Zentimeter als Meter nur geraten: an der Maßstabsleiste abzählen lassen.",
+   "schwierig": "Das Band wird nicht am Nullpunkt angelegt: immer zeigen lassen, wo die Null liegt. Kinder zählen Gitterlinien statt Kästchen und zeichnen 11 oder 13 cm: die Länge mit dem Lineal ab der Null nachmessen lassen. Beim Umkehren wird die Zahl der Zentimeter als Meter nur geraten: an der Maßstabsleiste abzählen lassen.",
    "momente": "Beim Messen: Liegt die Null an der Ecke, wird die Strecke straff gehalten? Beim Zeichnen: Stimmt jedes Maß mit der Tabelle? Beim Fähnchen: Rechnet das Kind von cm in m um, oder misst es draußen Zentimeter? Beim Vergleich: Sagt es, dass das Feld gleich bleibt?"
   }
  },

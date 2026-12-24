@@ -66,7 +66,7 @@
     "kb": "Schreiben",
     "diff": {
      "an": true,
-     "basis": "mit drei Zetteln: Notlage, Aufgaben und Ende",
+     "basis": "mit den Zetteln zu Notlage, drei Aufgaben, Zauberding und Ende",
      "erw": "mit allen Zetteln und einer Steigerung"
     }
    },
@@ -86,7 +86,7 @@
     "kb": "Schreiben",
     "diff": {
      "an": true,
-     "basis": "mit je zwei Sätzen zu drei Zetteln",
+     "basis": "mit je einem Satz zu Anfang, Notlage, jeder Aufgabe, Zauberding und Ende",
      "erw": "mit einer wiederkehrenden Formel"
     }
    },
@@ -161,7 +161,7 @@
       "name": "Bauplan an der Tafel"
      }
     ],
-    "kommentar": "Der Bauplan ist das Werkzeug für alles Weitere. Die Steigerung ist der Teil, den Kinder beim eigenen Schreiben leicht vergessen.",
+    "kommentar": "Der Bauplan ist das Werkzeug für alles Weitere. Die Steigerung geht beim eigenen Schreiben leicht verloren und wird deshalb schon hier besprochen.",
     "kommentarAp": "Bekannte Geschichten geben Sicherheit. Unbekannte Märchen aus Familien sind willkommen."
    },
    {
@@ -303,7 +303,7 @@
     "teile": [
      {
       "n": "Basis",
-      "t": "Schreibt zu drei Zetteln je zwei Sätze nach Satzanfängen: Notlage, Aufgaben, Ende."
+      "t": "Schreibt mit den Satzanfängen je einen Satz zu Anfang, Notlage, jeder der drei Aufgaben, Zauberding und Ende. Wer fertig ist, ergänzt zu einer Aufgabe einen zweiten Satz."
      },
      {
       "n": "Erweitert",
@@ -326,8 +326,8 @@
      3,
      4
     ],
-    "lehrer": "Liest ein eigenes kurzes Beispiel mit zwei Fehlern vor und prüft mit drei Fingern.\nSagt: „Lest eure Märchen vor. Der Zuhörer prüft mit drei Fingern und sagt zu einem Punkt, was gut ist und was noch fehlt.“\nSagt: „Verbessert eine Stelle. Ein Strich durch das Alte reicht.“\nHilft beim Falten und Binden.",
-    "kinder": "Lesen dem Partner vor.\nHören zu und zählen mit den Fingern.\nSagen: „Die dritte Aufgabe ist leichter. Mach sie schwerer.“\nVerbessern eine Stelle und gestalten das Titelblatt.",
+    "lehrer": "Liest ein eigenes kurzes Beispiel mit zwei Fehlern vor und prüft mit drei Fingern.\nSagt: „Lest eure Märchen vor. Der Zuhörer prüft mit drei Fingern und sagt zu einem Punkt, was gut ist und was noch fehlt.“\nSagt: „Verbessert eine Stelle. Ein Strich durch das Alte reicht.“",
+    "kinder": "Lesen dem Partner vor.\nHören zu und zählen mit den Fingern.\nSagen: „Die dritte Aufgabe ist leichter. Mach sie schwerer.“\nVerbessern eine Stelle. Wer fertig ist, gestaltet das Titelblatt.",
     "medien": [
      {
       "typ": "karten",
@@ -342,7 +342,7 @@
      "Lest vor, prüft mit drei Fingern und verbessert eine Stelle.",
      "Zu zweit",
      "Prüfkarte",
-     "Jedes Heft hat eine überarbeitete Stelle und ein Titelbild.",
+     "Jedes Heft hat eine überarbeitete Stelle.",
      "Drei Finger beim zweiten Lesen",
      "Märchenheft prüfen"
     ]
@@ -374,9 +374,9 @@
     "kommentarAp": "Wer nicht vorlesen möchte, darf die Lehrkraft lesen lassen oder verzichten."
    }
   ],
-  "material": "24 Zettelbögen, 24 Scheren\n24 Märchenhefte aus je 2 linierten A4-Blättern (Lineatur 3)\n3 Sätze Bildkarten Zauberdinge\n12 Prüfkarten\nTafel mit Bauplan, Wörterbücher",
+  "material": "24 Zettelbögen, 24 Scheren\n24 Märchenhefte aus je 2 linierten A4-Blättern (Lineatur 3)\n3 Sätze Bildkarten Zauberdinge\n12 Prüfkarten\n6 Blätter mit den Satzanfängen, Buntstifte\nTafel mit Bauplan, Wörterbücher",
   "notizen": "Plan B\n– Zeit knapp: Überarbeiten und Titelbild in der nächsten Stunde.\n– Keine Idee: Vorschläge an die Tafel, etwa Müllerjunge, Königin, Hirtin und Brunnen, Berg, Wald.\nErwartete Ergebnisse\n– Ein Märchen mit Anfangsformel, Notlage, drei steigenden Aufgaben, Zauberhilfe und gutem Ende. Längen sehr verschieden.\nOrganisation\n– Hefte vorher falten und zweimal heften. Zettelbögen auf dünnem Karton drucken. Stifte zum Titelbild erst am Ende.\n– Bei Gewalt in Geschichten freundlich umlenken: Der Gegner darf besiegt oder verwandelt werden.",
-  "sachanalyse": "Bau des Märchens\n– Ausgangspunkt ist eine Notlage, etwa ein gebrochenes Verbot, die am Ende gelöst wird [[kjmmae]]\n– Die Handlung läuft oft im Zweier- oder Dreierrhythmus [[kjmmae]]\n– Die schwierigen Aufgaben sind meistens drei [[khm 23]]\n– Ort und Zeit bleiben unbestimmt [[kjmmae]]\n– Manche Märchen beginnen und enden mit festen Formeln wie „Es war einmal“ [[khm 23]]\n– Zahlen wie drei und sieben spielen eine wichtige Rolle [[lhmae]]\nSelbst erzählen\n– Ein wiederkehrender Dreischritt und feste Formeln machen Märchen auch ohne Schrift gut verarbeitbar [[abraham08 22]]\n– Die Zettel-Methode: je eine Idee auf zehn Feldern, ausschneiden, ordnen, dann in ganzen Sätzen schreiben [[khm 32]]\n– In einer Studie mit über 1000 erzählten Kindermärchen waren zwei Urmuster gut zu erkennen [[richter05 114–115]]\n– Märchen erzählen von Wünschen, Ängsten und dem Vertrauen in die eigene Kraft [[richter05 115–116]]\n– Erzählen knüpft an die vertraute Mündlichkeit an [[wardetzky09 320–321]]\nSprache\n– An altertümlichen Wörtern erleben Kinder, dass Literatur eine Geschichte hat [[spin06ll 8]]",
+  "sachanalyse": "Bau des Märchens\n– Ausgangspunkt ist eine Notlage, etwa ein gebrochenes Tabu, die am Ende gelöst wird [[kjmmae]]\n– Die Handlung läuft oft im Zweier- oder Dreierrhythmus [[kjmmae]]\n– Die schwierigen Aufgaben sind meistens drei [[khm 23]]\n– Ort und Zeit bleiben unbestimmt [[kjmmae]]\n– Manche Märchen beginnen und enden mit festen Formeln wie „Es war einmal“ [[khm 23]]\n– Zahlen wie drei und sieben spielen eine wichtige Rolle [[lhmae]]\nSelbst erzählen\n– Ein wiederkehrender Dreischritt und feste Formeln machen Märchen auch ohne Schrift gut verarbeitbar [[abraham08 22]]\n– Die Zettel-Methode: je eine Idee auf zehn Feldern, ausschneiden, ordnen, dann in ganzen Sätzen schreiben [[khm 32]]\n– In einer ostdeutschen Erhebung der 1980er Jahre mit über 1000 erzählten Kindermärchen waren zwei Urmuster deutlich erkennbar, spätere westdeutsche Texte ergaben ein anderes Bild [[richter05 114–115]]\n– Märchen erzählen von Wünschen, Ängsten und dem Vertrauen in die eigene Kraft [[richter05 115–116]]\n– Am Schulanfang knüpft das Erzählen an die vertraute Mündlichkeit an [[wardetzky09 320–321]]\nSprache\n– An altertümlichen Wörtern erleben Kinder, dass Literatur eine Geschichte hat [[spin06ll 8]]",
   "lernvoraussetzungen": "Die Kinder kennen mehrere Märchen und einige Merkmale. Sie schreiben kurze Texte in ganzen Sätzen.",
   "lv": {
    "vw": [
@@ -441,7 +441,7 @@
     "tage": 2
    },
    {
-    "t": "24 Märchenhefte aus liniertem Papier falten und heften",
+    "t": "24 Märchenhefte aus liniertem Papier falten und heften, Satzanfänge für die Basis 6-mal ausdrucken",
     "tage": 1
    },
    {
@@ -501,7 +501,7 @@
     "id": "k5",
     "name": "Bauplan an der Tafel",
     "art": "text",
-    "text": "1. ANFANG: Es war einmal … (Ort und Zeit bleiben offen)\n2. NOTLAGE: Etwas fehlt oder geht schief.\n3. DREI AUFGABEN: jede schwerer als die davor\n4. HILFE: ein Zauberding oder ein Helfer\n5. GUTES ENDE mit Schlussformel"
+    "text": "1. ANFANG: Es war einmal … (Wo und wann bleibt ungenau)\n2. NOTLAGE: Etwas fehlt oder geht schief.\n3. DREI AUFGABEN: jede schwerer als die davor\n4. HILFE: ein Zauberding oder ein Helfer\n5. GUTES ENDE mit Schlussformel"
    }
   ],
   "reserve": {
@@ -529,13 +529,13 @@
   },
   "dida": {
    "exemplar": "Ein selbst geschriebenes Märchen zeigt, wie Geschichten gebaut sind: Eine Not verlangt Taten, und die Taten werden schwerer. Wer diesen Bau einmal nutzt, hat ein Muster für jede Erzählung.",
-   "gegenwart": "Drittklässler erfinden gern Figuren mit Zauberkräften und kennen Märchen aus Büchern und Filmen. Beim Aufschreiben geraten ihre Geschichten oft ungeordnet und enden plötzlich.",
-   "zukunft": "Planen, Ordnen und Überarbeiten an Zetteln ist die Vorstufe zu Mindmap und Schreibplan. Die Steigerung bis zum Höhepunkt kehrt in Erlebniserzählungen wieder.",
+   "gegenwart": "Drittklässler erfinden gern Figuren mit Zauberkräften und kennen Märchen aus Büchern und Filmen. Eigene Geschichten aufzuschreiben verlangt mehr als Einfälle: Die Handlung braucht eine Ordnung und ein Ende, das die Not löst.",
+   "zukunft": "Planen, Ordnen und Überarbeiten an Zetteln ist eine Vorstufe zum Schreibplan. Die Steigerung bis zum Höhepunkt kehrt in Erlebniserzählungen wieder.",
    "struktur": "Die Notlage gibt den Anlass, die drei Aufgaben geben die Folge, die Hilfe macht den Sieg möglich und das gute Ende löst die Not. Fehlt ein Teil, stimmt die Geschichte nicht.",
    "zugang": "Zwei Anfänge, ein Alltagssatz und ein Märchensatz, machen den Ton der Gattung hörbar. Die Zettel machen die Handlung anfassbar, man kann sie verschieben.",
    "reduktion": "Gewählt ist das Zaubermärchen mit drei Aufgaben. Kunstmärchen, mehrere Handlungsstränge und die Frage, ob es gerecht zugeht, bleiben weg. Ein Märchen darf auch anders gebaut sein, die drei Aufgaben sind eine häufige, keine einzige Form.",
    "methodik": "Erst Bauplan, dann Stichwortzettel, dann mündliches Erzählen, dann Schreiben. Jeder Schritt entlastet den nächsten. Sofort mit dem Schreiben zu beginnen würde die Ideensuche und die Sprache gleichzeitig verlangen.",
-   "diff": "Alle planen nach demselben Bauplan und schreiben. Basis schreibt zu drei Zetteln je zwei Sätze mit Satzanfängen. Erweitert baut eine wiederkehrende Formel ein. Wer beim Erzählen stockt, bekommt die Satzanfänge, wer flüssig erzählt, die Formel.",
+   "diff": "Alle planen nach demselben Bauplan und schreiben. Basis schreibt mit Satzanfängen je einen Satz zu jeder Station des Bauplans. Erweitert baut eine wiederkehrende Formel ein. Wer beim Erzählen stockt, bekommt die Satzanfänge, wer flüssig erzählt, die Formel.",
    "schwierig": "Die Aufgaben sind gleich schwer: Der Partner zählt mit drei Fingern und fragt, welche am schwersten ist. Das Zauberding löst alles sofort: Zuerst muss die Not größer werden. Ein Kind schreibt nichts: Zwei Zettel werden gemeinsam erzählt, die Lehrkraft schreibt den ersten Satz mit."
   },
   "ziele": [

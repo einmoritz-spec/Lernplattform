@@ -91,8 +91,8 @@
     "tz": [
      3
     ],
-    "lehrer": "Rollt schweigend zwei Papierstreifen ab und hält sie mit der Unterkante auf dem Boden: 48 cm und 120 cm.\nSagt dann: „So hoch stünde der Regen eines ganzen Jahres, wenn nichts abfließt, versickert oder verdunstet. Beides gibt es in Thüringen.“\nFragt: „Wie kann das in einem Land sein? Wo fällt wohl mehr?“\nSammelt Vermutungen an der Tafel und wertet nicht.\nNennt das Ziel: „Heute finden wir heraus, warum Thüringen nicht überall gleich ist.“",
-    "kinder": "Stellen sich nacheinander an die Streifen und vergleichen sie mit ihrer Größe.\nVermuten: „Auf dem Berg regnet es mehr“, „Im Süden ist es nass.“\nNennen Orte, die sie kennen.",
+    "lehrer": "Rollt schweigend zwei Papierstreifen ab und klebt sie nebeneinander an die Tür, die Unterkante am Boden: 48 cm und 120 cm.\nSagt dann: „So hoch stünde der Regen eines ganzen Jahres, wenn nichts abfließt, versickert oder verdunstet. Beides gibt es in Thüringen.“\nFragt: „Wie kann das in einem Land sein? Wo fällt wohl mehr?“\nSammelt Vermutungen an der Tafel und wertet nicht.\nNennt das Ziel: „Heute finden wir heraus, warum Thüringen nicht überall gleich ist.“",
+    "kinder": "Zwei oder drei Kinder stellen sich neben die Streifen, alle vergleichen sie mit der Körpergröße.\nVermuten: „Auf dem Berg regnet es mehr“, „Im Süden ist es nass.“\nNennen Orte, die sie kennen.",
     "medien": [
      {
       "typ": "frei",
@@ -322,7 +322,7 @@
   },
   "material": "Für die Klasse: 2 Papierstreifen 48 cm und 120 cm lang, etwa 10 cm breit, 2 Streifenschilder, Projektor\nJe Paar (12 Paare): Ortskarten, Temperaturkarten; 6 Kniffelkarten\nJe Kind: Blatt „Thüringens Landschaften“, 2 kleine Streifen 4,8 cm und 12 cm, Kleber\nFür die Reserve: 1 grünes Tuch, 6 kleine Kartons, 10 Zettel",
   "notizen": "Plan B\n– Zeit knapp: kleine Streifen weglassen, die großen an die Tafel hängen.\n– Blatt nicht projizierbar: Karte an der Tafel mit den vier Buchstaben skizzieren.\nErwartetes Ergebnis\n– A Eichsfeld, B Harz, C Thüringer Becken, D Thüringer Wald.\n– Becken: flach, gute Böden, trocken, viele Felder. Wald: bergig, kühl, nass, viel Wald.\nHinweise\n– Jena liegt im Saaletal und nicht im Becken. Die Karte zeigt nur vier Landschaften.\n– Die Regenwerte sind Grenzwerte: „weniger als 48 cm“ im Zentrum des Beckens, „bis zu 120 cm“ in Höhenlagen des Waldes.\n– Kinder, die nicht aus Thüringen kommen, dürfen von ihrer Gegend erzählen.",
-  "sachanalyse": "Landschaften\n– Das Thüringer Becken ist weitestgehend waldfrei, liegt meist 150 bis 300 m hoch und wird auf fruchtbarem Boden intensiv als Ackerland genutzt [[bfnthb]]\n– Im Becken haben sich auf Löss fruchtbare Böden entwickelt, Schwarzerden und Parabraunerden [[ubathb]]\n– Südlich des Beckens liegt der Thüringer Wald, der nach Osten in das Thüringer Schiefergebirge übergeht [[ubathb]]\n– Im Norden liegt der Harz, im Nordwesten das hügelige Eichsfeld [[ubathb]]\nKlima\n– Im Zentrum des Thüringer Beckens fallen im langjährigen Mittel weniger als 480 mm Niederschlag im Jahr, im Thüringer Wald bis zu 1 200 mm [[rpmit]]\n– Im Mittel 1991 bis 2020 waren es in Jena (155 m) 10,3 °C, in Erfurt-Weimar (316 m) 9,0 °C und auf der Schmücke (938 m) 5,4 °C [[dwdtm9120]]\nKinder\n– Räumliche Vorstellungen von Kindern sind oft inselartig und wenig miteinander verknüpft [[adaerde18 224]]",
+  "sachanalyse": "Landschaften\n– Das Thüringer Becken ist weitestgehend waldfrei, liegt meist 150 bis 300 m hoch und wird auf fruchtbarem Boden intensiv als Ackerland genutzt [[bfnthb]]\n– Im Becken haben sich auf Löss fruchtbare Böden entwickelt, Schwarzerden und Parabraunerden [[ubathb]]\n– Südlich des Beckens liegt der Thüringer Wald, der nach Osten in das Thüringer Schiefergebirge übergeht [[ubathb]]\n– Im Norden liegt der Harz, im Nordwesten das hügelige Eichsfeld [[ubathb]]\nKlima\n– Im Zentrum des Thüringer Beckens fallen im langjährigen Mittel weniger als 480 mm Niederschlag im Jahr, in den Höhenlagen des Thüringer Waldes bis zu 1 200 mm [[rpmit 19]]\n– Im Mittel 1991 bis 2020 waren es in Jena (155 m) 10,3 °C, in Erfurt-Weimar (316 m) 9,0 °C und auf der Schmücke (938 m) 5,4 °C [[dwdtm9120]]\nKinder\n– Räumliche Vorstellungen von Kindern sind oft inselartig und wenig miteinander verknüpft [[adaerde18 224]]",
   "lernvoraussetzungen": "Die Kinder kennen die Himmelsrichtungen auf der Karte, lesen kurze Hinweistexte und vergleichen Zahlen mit Komma. Einzelne Orte kennen sie von Ausflügen und Verwandten.",
   "lv": {
    "vw": [
@@ -471,7 +471,7 @@
     "id": "k4",
     "name": "Tafelbild",
     "art": "text",
-    "text": "Warum ist Thüringen nicht überall gleich?\n\nThüringer Becken:  flach, gute Böden,\n                   wenig Regen: viele Felder\nThüringer Wald:    hoch, kühl,\n                   viel Regen: viel Wald\n\n155 m   Jena              10,3 Grad\n316 m   Erfurt-Weimar      9,0 Grad\n938 m   Schmücke           5,4 Grad\n\nJe höher, desto kühler."
+    "text": "Warum ist Thüringen nicht überall gleich?\n\nThüringer Becken:  flach, gute Böden: viele Felder\n                   wenig Regen\nThüringer Wald:    bergig, kühl: viel Wald\n                   viel Regen\n\n155 m   Jena              10,3 Grad\n316 m   Erfurt-Weimar      9,0 Grad\n938 m   Schmücke           5,4 Grad\n\nJe höher, desto kühler."
    },
    {
     "id": "k5",
@@ -579,7 +579,7 @@
     },
     {
      "anw": "Warum gibt es im Becken viele Felder, im Thüringer Wald aber wenige? Begründe mit zwei Unterschieden.",
-     "loesung": "Das Becken ist flach und hat gute Böden. Der Thüringer Wald ist bergig und voller Bäume.",
+     "loesung": "Das Becken ist flach und hat gute Böden. Der Thüringer Wald ist bergig, in der Höhe kühler und nasser.",
      "niveau": 3,
      "z": 2,
      "lin": "3",

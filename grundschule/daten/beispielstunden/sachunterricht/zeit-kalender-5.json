@@ -92,7 +92,7 @@
     "tz": [
      2
     ],
-    "lehrer": "Fragt: „Was habt ihr gestern gemacht?“ Lässt drei bis vier Kinder erzählen. Niemand muss erzählen.\nGreift ein Erlebnis auf, das nicht gestern war (zum Beispiel Geburtstag letzte Woche), und fragt freundlich: „War das wirklich gestern?“\nLegt einen Zettel „irgendwann früher“ (mit einem langen Pfeil nach hinten) in die Mitte und sagt: „Heute bauen wir einen Zug. Er sagt uns, was gestern war.“",
+    "lehrer": "Fragt: „Was habt ihr gestern gemacht?“ Lässt drei bis vier Kinder erzählen. Niemand muss erzählen.\nGreift ein Erlebnis auf, das nicht gestern war (sonst eines von sich selbst, etwa „Gestern war ich im Sommerurlaub“), und fragt freundlich: „War das wirklich gestern?“\nLegt einen Zettel „irgendwann früher“ (mit einem langen Pfeil nach hinten) in die Mitte und sagt: „Heute bauen wir einen Zug. Er sagt uns, was gestern war.“",
     "kinder": "Erzählen: „Gestern habe ich …“\nÜberlegen: „Nein, das war schon lange her.“",
     "medien": [
      {
@@ -100,7 +100,7 @@
       "name": "1 Zettel mit Pfeil für früher"
      }
     ],
-    "kommentar": "Kinder verwenden „gestern“ oft für alles Vergangene. Das aufgegriffene Beispiel macht daraus eine echte Frage, ohne ein Kind zu belehren."
+    "kommentar": "Manche Kinder sagen „gestern“ für alles, was vorbei ist. Das aufgegriffene Beispiel macht daraus eine echte Frage, ohne ein Kind zu belehren."
    },
    {
     "phase": "Der Wochenzug",
@@ -116,8 +116,8 @@
     "tz": [
      1
     ],
-    "lehrer": "Zeigt die sieben Wagenschilder. Nennt den Tag, zeigt Farbe und Anfangsbuchstaben und gibt je ein Schild an ein Kind.\nSagt: „Stellt euch als Zug auf. Der erste Wagen ist Montag.“ Die anderen helfen.\nLässt den Sprechvers klatschen: „Montag, Dienstag, Mittwoch, Donnerstag, Freitag, Samstag, Sonntag, und dann geht es wieder los.“\nHolt den Sonntagswagen und fragt: „Wohin fährt der Zug nach Sonntag?“ Der Sonntag hängt wieder an den Montag: Der Zug wird zum Kreis.\nGibt die Schilder an sieben neue Kinder, dann an eine dritte Gruppe.",
-    "kinder": "Stellen sich nach dem Ruf der Klasse auf, korrigieren sich gegenseitig.\nSprechen den Vers mit Klatschen.\nSagen: „Er hängt sich wieder an den Montag.“",
+    "lehrer": "Zeigt die sieben Wagenschilder. Nennt den Tag, zeigt Farbe und Anfangsbuchstaben und gibt je ein Schild an ein Kind.\nSagt: „Stellt euch als Zug auf. Der erste Wagen ist Montag.“ Die anderen helfen.\nLässt den Sprechvers klatschen: „Montag, Dienstag, Mittwoch, Donnerstag, Freitag, Samstag, Sonntag, und dann geht es wieder los.“\nFragt am letzten Wagen: „Was kommt nach Sonntag?“ Der Sonntagswagen geht zum Montag: Der Zug wird zum Kreis.\nGibt die Schilder an sieben neue Kinder, dann an eine dritte Gruppe. Sagt zur dritten: „Ohne Vers. Der erste Wagen ist diesmal Donnerstag.“\nDie übrigen drei Kinder sind Schaffner und prüfen die Reihe.",
+    "kinder": "Stellen sich nach dem Ruf der Klasse auf, korrigieren sich gegenseitig.\nSprechen den Vers mit Klatschen.\nSagen: „Dann kommt wieder der Montag.“",
     "medien": [
      {
       "typ": "karten",
@@ -134,7 +134,7 @@
       "name": "Sprechvers"
      }
     ],
-    "kommentar": "Die Reihenfolge wird mit dem Körper erlebt. Der Kreis zeigt, dass die Woche nicht endet. Drei Durchgänge geben fast allen Kindern eine Rolle."
+    "kommentar": "Die Reihenfolge wird mit dem Körper erlebt. Der Kreis zeigt, dass die Woche nicht endet. Drei Durchgänge und drei Schaffner geben allen 24 Kindern eine Aufgabe. Der Start am Donnerstag zeigt, ob die Ordnung auch ohne Vers sitzt."
    },
    {
     "phase": "Der Lokführer heißt „heute“",
@@ -145,14 +145,14 @@
     "ort": "Sitzkreis",
     "methoden": [
      "Lernspiel",
-     "Think-Pair-Share"
+     "Erkunden"
     ],
     "tz": [
      2,
      3
     ],
-    "lehrer": "Legt den Zug am Boden aus. Ein Kind trägt die Lokführer-Mütze mit „heute“ und steht am Mittwoch.\nFragt: „Wo ist gestern? Wo ist morgen?“ Der Lokführer rückt weiter, auch über Samstag und Sonntag. Jedes Mal fragt die Lehrkraft neu.\nGibt jedem Paar einen kleinen Zug aus sieben Wagen und eine Klammer (k2). Sagt: „Setzt die Klammer auf heute. Zeigt gestern und morgen. Dann rückt weiter.“\nHört zu und fragt: „Warum ist gestern jetzt ein anderer Wagen?“",
-    "kinder": "Zeigen den Wagen davor und danach.\nRücken die Klammer weiter und sagen: „Jetzt ist Dienstag gestern.“\nEntdecken: „Nach Sonntag kommt Montag.“",
+    "lehrer": "Legt den Zug am Boden aus. Ein Kind trägt die Lokführer-Mütze mit „heute“ und steht beim Wagen des echten Tages.\nFragt: „Wo ist gestern? Wo ist morgen?“ Der Lokführer rückt weiter, auch über Samstag und Sonntag. Jedes Mal fragt die Lehrkraft neu.\nGibt jedem Paar einen kleinen Zug aus sieben Wagen und eine Klammer (k2). Unter dem Zug zeigt ein Pfeil, wohin die Tage laufen. Sagt: „Setzt die Klammer auf heute. Zeigt gestern und morgen. Dann rückt weiter.“\nHört zu und fragt: „Warum ist gestern jetzt ein anderer Wagen?“",
+    "kinder": "Zeigen den Wagen, der vorher dran war, und den, der als nächster kommt.\nRücken die Klammer weiter und sagen: „Jetzt ist Dienstag gestern.“\nEntdecken: „Nach Sonntag kommt Montag.“",
     "medien": [
      {
       "typ": "frei",
@@ -181,7 +181,7 @@
     "teile": [
      {
       "n": "Basis",
-      "t": "Zeigen auf den Wagen vor und hinter der Klammer und sagen „gestern“ und „morgen“."
+      "t": "Zeigen auf den Wagen, der vorher dran war, und sagen „gestern“, dann auf den nächsten und sagen „morgen“."
      },
      {
       "n": "Erweitert",
@@ -203,7 +203,7 @@
     "tz": [
      2
     ],
-    "lehrer": "Teilt das Blatt aus, liest Aufgabe 1 vor, zeigt Gelb und Grün und macht am großen Zug vor: „Heute ist Mittwoch.“\nLiest die weiteren Aufgaben erst vor, wenn die erste fertig ist. Zeigt dabei immer zuerst auf den Wagen mit der dicken Umrandung.\nLässt die Paare am Ende ihre Farben vergleichen.",
+    "lehrer": "Teilt das Blatt aus: „Hier sind alle Wagen weiß. Jetzt heißt Gelb gestern und Grün morgen.“ Liest Aufgabe 1 vor, zeigt Gelb und Grün und macht am großen Zug vor: „Heute ist Mittwoch.“\nLiest die weiteren Aufgaben erst vor, wenn die erste fertig ist. Zeigt dabei immer zuerst auf den Wagen mit der dicken Umrandung.\nLässt die Paare am Ende ihre Farben vergleichen.",
     "kinder": "Malen gestern gelb und morgen grün an.\nSchnelle bearbeiten die Aufgaben 2 und 3.",
     "medien": [
      {
@@ -264,7 +264,7 @@
   ],
   "material": "7 große Wagenschilder mit Schnur (k1), 12 kleine Züge und 12 Wäscheklammern (k2)\n1 Mütze mit dem Wort „heute“ und einer gemalten Sonne\nje Kind Blatt b1, Buntstifte Gelb, Grün, Rot\n1 Zettel mit Pfeil für „früher“",
   "notizen": "Plan B\n– Weniger Platz: Zug als Reihe auf dem Boden mit den Schildern, Kinder zeigen mit dem Finger.\n– Zeit knapp: nur Aufgabe 1 vom Blatt.\nErwartetes Ergebnis\n– Aufgabe 1: gestern Di, morgen Do. Aufgabe 2: gestern Sa, morgen Mo. Aufgabe 3: heute Do, gestern Mi.\nOrganisation\n– Die kleinen Züge vorher als Streifen zusammenkleben, Montag links.",
-  "sachanalyse": "Die Woche als Ordnung\n– Die Woche hat sieben Tage [[taenzer14 97]]\n– Sekunde, Minute, Stunde und Woche sind Einteilungen, die Menschen festgelegt haben [[taenzer14 164]]\n– Stundenplan, Wochenplan und Kalender sind Instrumente, um Zeit einzuteilen [[lpslsa26 20]]\n– Feste Abläufe in der Schule helfen, Zeit zu ordnen, etwa ein kleiner Höhepunkt an jedem Tag der Woche [[taenzer14 20–21]]\nZeit sichtbar machen\n– Für die Zeit haben wir kein Sinnesorgan, darum brauchen wir Hilfen wie Zeichen, Symbole und räumliche Modelle [[taenzer14 11]]\n– Grundschulkindern sind aus dem Alltag zuerst wiederkehrende Abläufe vertraut, etwa Tages- und Wochenablauf [[taenzer14 176]]\nWas Kinder mitbringen\n– Schon mit sieben Jahren konnten Kinder in Untersuchungen Abbildungen mit Wochentagen und Monaten sortieren [[taenzer14 33]]\n– Wie weit ein Kind ist, hängt mehr von seinen Erfahrungen ab als vom Alter [[taenzer14 33]]",
+  "sachanalyse": "Die Woche als Ordnung\n– Zum Zeitbewusstsein gehört, Vergangenheit, Gegenwart und Zukunft zu unterscheiden und ihren Zusammenhang zu erkennen [[taenzer14 111]]\n– Die Woche hat sieben Tage [[taenzer14 97]]\n– Sekunde, Minute, Stunde und Woche sind Einteilungen, die Menschen festgelegt haben [[taenzer14 164]]\n– Stundenplan, Wochenplan und Kalender sind Instrumente, um Zeit einzuteilen [[lpslsa26 20]]\n– Feste Abläufe in der Schule helfen, Zeit zu ordnen, etwa ein kleiner Höhepunkt an jedem Tag der Woche [[taenzer14 20–21]]\nZeit sichtbar machen\n– Für die Zeit haben wir kein Sinnesorgan, darum brauchen wir Hilfen wie Zeichen, Symbole und räumliche Modelle [[taenzer14 11]]\n– Grundschulkindern sind aus dem Alltag zuerst wiederkehrende Abläufe vertraut, etwa Tages- und Wochenablauf [[taenzer14 111]]\nWas Kinder mitbringen\n– Schon mit sieben Jahren konnten Kinder in Untersuchungen Abbildungen mit Wochentagen und Monaten sortieren [[taenzer14 33]]\n– Wie weit ein Kind ist, hängt mehr von seinen Erfahrungen ab als vom Alter [[taenzer14 33]]",
   "lernvoraussetzungen": "Die Kinder kennen einige Wochentage aus dem Alltag und die Farben Gelb, Grün und Rot.",
   "lv": {
    "vw": [
@@ -298,7 +298,7 @@
      "t": "Nach Sonntag ist die Woche zu Ende und nichts kommt mehr."
     },
     {
-     "t": "Heute ist immer Montag, weil die Woche da anfängt."
+     "t": "„Gestern“ und „morgen“ sind immer dieselben Tage."
     }
    ],
    "kons": [
@@ -333,7 +333,7 @@
     "tage": 3
    },
    {
-    "t": "Kleine Züge ausschneiden und je sieben Wagen in richtiger Folge auf einen Streifen kleben",
+    "t": "Kleine Züge ausschneiden, je sieben Wagen in richtiger Folge auf einen etwa 50 cm langen Streifen kleben und darunter einen Pfeil nach rechts malen",
     "tage": 2
    },
    {
@@ -353,7 +353,7 @@
      {
       "v": "Montag",
       "r": "",
-      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='%23000' stroke-width='2'%3E%3Crect x='4' y='14' width='56' height='30' rx='5' fill='%23f4c20d'/%3E%3Ccircle cx='18' cy='50' r='7' fill='%23222'/%3E%3Ccircle cx='46' cy='50' r='7' fill='%23222'/%3E%3Ctext x='32' y='37' font-size='22' text-anchor='middle' fill='%23fff' stroke='none' font-family='sans-serif' font-weight='bold'%3EMo%3C/text%3E%3C/svg%3E"
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='%23000' stroke-width='2'%3E%3Crect x='4' y='14' width='56' height='30' rx='5' fill='%23f4c20d'/%3E%3Ccircle cx='18' cy='50' r='7' fill='%23222'/%3E%3Ccircle cx='46' cy='50' r='7' fill='%23222'/%3E%3Ctext x='32' y='37' font-size='22' text-anchor='middle' fill='%23000' stroke='none' font-family='sans-serif' font-weight='bold'%3EMo%3C/text%3E%3C/svg%3E"
      },
      {
       "v": "Dienstag",
@@ -398,7 +398,7 @@
      {
       "v": "Mo",
       "r": "",
-      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='%23000' stroke-width='2'%3E%3Crect x='4' y='14' width='56' height='30' rx='5' fill='%23f4c20d'/%3E%3Ccircle cx='18' cy='50' r='7' fill='%23222'/%3E%3Ccircle cx='46' cy='50' r='7' fill='%23222'/%3E%3Ctext x='32' y='37' font-size='22' text-anchor='middle' fill='%23fff' stroke='none' font-family='sans-serif' font-weight='bold'%3EMo%3C/text%3E%3C/svg%3E"
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='%23000' stroke-width='2'%3E%3Crect x='4' y='14' width='56' height='30' rx='5' fill='%23f4c20d'/%3E%3Ccircle cx='18' cy='50' r='7' fill='%23222'/%3E%3Ccircle cx='46' cy='50' r='7' fill='%23222'/%3E%3Ctext x='32' y='37' font-size='22' text-anchor='middle' fill='%23000' stroke='none' font-family='sans-serif' font-weight='bold'%3EMo%3C/text%3E%3C/svg%3E"
      },
      {
       "v": "Di",
@@ -452,8 +452,8 @@
    "tz": [
     2
    ],
-   "lehrer": "Ruft: „Heute ist Freitag. Was ist übermorgen?“ Die Paare setzen die Klammer und zeigen.\nLässt die Kinder selbst eine solche Frage stellen.",
-   "kinder": "Zählen zwei Wagen weiter und kommen bei Sonntag an.",
+   "lehrer": "Stellt ein Rätsel: „Übermorgen ist Montag. Welcher Tag ist heute?“ Die Paare setzen die Klammer und zeigen.\nLässt die Kinder selbst eine solche Frage stellen.",
+   "kinder": "Gehen vom Montag zwei Wagen zurück und kommen bei Samstag an.",
    "medien": [
     {
      "typ": "karten",
@@ -461,20 +461,20 @@
      "name": "Kleine Züge"
     }
    ],
-   "kommentar": "Lohnt sich, wenn das Blatt früh fertig ist. Die Kinder übertragen die Ordnung auf zwei Schritte."
+   "kommentar": "Lohnt sich, wenn das Blatt früh fertig ist. Die Kinder gehen zwei Schritte rückwärts über die Wochengrenze."
   },
   "dida": {
    "exemplar": "Der Wochenzug steht für alle Ordnungen, die sich wiederholen: die Monate, die Jahreszeiten, den Tageslauf. Am kleinen Kreis von sieben Tagen erleben die Kinder, dass nach dem Ende wieder der Anfang kommt.",
-   "gegenwart": "Die Kinder fragen oft, wann Sporttag ist, wann Wochenende ist oder was morgen passiert. Sie sagen „gestern“ auch für Dinge, die lange zurückliegen. Der Zug gibt ihren Fragen eine Antwort, die man sehen kann.",
+   "gegenwart": "Die Kinder fragen oft, wann Sporttag ist, wann Wochenende ist oder was morgen passiert. Manche sagen „gestern“ auch für Dinge, die lange zurückliegen. Der Zug gibt ihren Fragen eine Antwort, die man sehen kann.",
    "zukunft": "Auf der Wochenordnung bauen später Monatskalender, Stundenplan und Zeitleiste auf. Auch das Planen, etwa „in zwei Tagen“, braucht die Sicherheit mit den Wochentagen.",
    "struktur": "Die sieben Tage haben eine feste Reihenfolge. Nach dem Sonntag beginnt die Folge neu. „Gestern“, „heute“ und „morgen“ sind keine Tage, sondern Stellen neben dem Tag, der gerade ist, und sie wandern mit.",
    "zugang": "Die Frage nach dem Gestern trifft einen echten Sprachgebrauch. An Farbe und Anfangsbuchstaben erkennen die Kinder die Wagen wieder, ohne ganze Wörter lesen zu müssen. Der Lokführer, der weiterrückt, macht das Verschieben von gestern und morgen sichtbar.",
    "bildung": "Die Kinder erfahren, dass Zeit geordnet ist und dass alle dieselbe Ordnung teilen. Sie erleben sich als Menschen, die sich in dieser Ordnung zurechtfinden und anderen sagen können, was war und was kommt.",
-   "reduktion": "Ausgewählt sind die sieben Wochentage, gestern, heute und morgen. Monate, Uhrzeiten, Feiertage und die Herkunft der Woche bleiben weg. „Vorgestern“ und „übermorgen“ kommen nur für schnelle Kinder. Die Reihe beginnt am Montag, weil der Schulkalender so aufgebaut ist.",
+   "reduktion": "Ausgewählt sind die sieben Wochentage, gestern, heute und morgen. Monate, Uhrzeiten, Feiertage und die Herkunft der Woche bleiben weg. „Vorgestern“ und „übermorgen“ kommen nur für schnelle Kinder. Die Reihe beginnt am Montag, wie im Kalender und im Stundenplan der Kinder.",
    "lernaufgabe": "„Setz die Klammer auf heute und zeig gestern und morgen. Dann rück weiter.“ Die Aufgabe ist einfach im Handeln und verlangt doch, jedes Mal neu zu denken. Am Wochenende zeigt sich, ob die Kreisordnung verstanden ist.",
    "methodik": "Zuerst ein großer Zug mit dem Körper, dann ein kleiner Zug in der Hand, erst dann das Blatt. So geht die Ordnung vom Raum auf das Papier. Die Paare arbeiten gleichzeitig, während im großen Zug nur sieben Kinder eine Rolle haben. Das Blatt ist vorbereitet und wird vorgelesen.",
-   "diff": "Alle stehen im Zug, spielen mit der Klammer und malen. Basis: Zeigen statt Sprechen, nur Aufgabe 1. Erweitert: vorgestern und übermorgen, Aufgaben 2 und 3, Erklärung zur Rückwärtsfrage. Die Lehrkraft entscheidet am Zug: Wer die Nachbarwagen sicher zeigt, bekommt die weiteren Fragen.",
-   "schwierig": "Die Reihenfolge wird im Vers geleiert, aber nicht gezeigt: Wagen einzeln antippen lassen. Gestern und morgen werden vertauscht: am Zug ein Pfeil für die Fahrtrichtung legen. Kinder mit anderer Erstsprache kennen die Tagesnamen noch nicht: Farbe und Anfangsbuchstabe genügen zum Zeigen, die Namen sprechen alle gemeinsam.",
+   "diff": "Alle stehen im Zug, spielen mit der Klammer und malen. Basis: Zeigen und dazu nur „gestern“ und „morgen“ sagen, auf dem Blatt Aufgabe 1. Erweitert: vorgestern und übermorgen, Aufgaben 2 und 3, Erklärung zur Rückwärtsfrage. Die Lehrkraft entscheidet am Zug: Wer die Nachbarwagen sicher zeigt, bekommt die weiteren Fragen.",
+   "schwierig": "Die Reihenfolge wird im Vers geleiert, aber nicht gezeigt: Wagen einzeln antippen lassen. Gestern und morgen werden vertauscht: einen Pfeil an den Zug legen, der zeigt, wohin die Tage weiterlaufen. Kinder mit anderer Erstsprache kennen die Tagesnamen noch nicht: Farbe und Anfangsbuchstabe genügen zum Zeigen, die Namen sprechen alle gemeinsam.",
    "momente": "Beim Aufstellen: Hilft das Kind anderen, ihren Platz zu finden? Mit der Klammer: Zeigt es „gestern“ vor dem Heute, ohne zu zählen? Am Wochenende: Geht es von So weiter nach Mo? Im Rätsel: Denkt es rückwärts oder rät es?"
   }
  },
