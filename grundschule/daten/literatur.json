@@ -49011,5 +49011,180 @@
       "url": "https://www.papierhistoriker.ch/allgemein/die-papiermuehle-rottweil/"
     },
     "web": true
+  },
+  {
+    "id": "spbionik",
+    "kurz": "Speck 1999: Bionik (Lexikon der Biologie)",
+    "titel": "Bionik",
+    "autoren": "Speck, T.",
+    "verlag": "Spektrum Akademischer Verlag",
+    "jahr": "1999",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.spektrum.de/lexikon/biologie/bionik/8744",
+    "apa": {
+      "autoren": [
+        "Speck, T."
+      ],
+      "verlag": "Spektrum Akademischer Verlag, Heidelberg",
+      "zusatz": "Lexikon der Biologie, Online-Ausgabe auf spektrum.de; abgerufen am 24.12.2026",
+      "url": "https://www.spektrum.de/lexikon/biologie/bionik/8744"
+    },
+    "web": true
+  },
+  {
+    "id": "spbionkom",
+    "kurz": "Kompaktlexikon der Biologie: Bionik",
+    "titel": "Bionik",
+    "autoren": "",
+    "verlag": "Spektrum Akademischer Verlag",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.spektrum.de/lexikon/biologie-kompakt/bionik/1567",
+    "apa": {
+      "org": "Kompaktlexikon der Biologie",
+      "verlag": "Spektrum Akademischer Verlag, Heidelberg",
+      "zusatz": "Online-Ausgabe auf spektrum.de; abgerufen am 24.12.2026",
+      "ohneJahr": true,
+      "url": "https://www.spektrum.de/lexikon/biologie-kompakt/bionik/1567"
+    },
+    "web": true
+  },
+  {
+    "id": "splotos",
+    "kurz": "Lexikon der Biologie: Nelumbo (Lotosblume)",
+    "titel": "Nelumbo",
+    "autoren": "",
+    "verlag": "Spektrum Akademischer Verlag",
+    "jahr": "1999",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.spektrum.de/lexikon/biologie/nelumbo/45704",
+    "apa": {
+      "org": "Lexikon der Biologie",
+      "verlag": "Spektrum Akademischer Verlag, Heidelberg",
+      "zusatz": "Online-Ausgabe auf spektrum.de; abgerufen am 24.12.2026",
+      "url": "https://www.spektrum.de/lexikon/biologie/nelumbo/45704"
+    },
+    "web": true
+  },
+  {
+    "id": "igeklett",
+    "kurz": "Heib 2021: Klettverschluss (IGE)",
+    "titel": "Wie ein Schweizer den Klettverschluss erfand",
+    "autoren": "Heib, A.",
+    "verlag": "Eidgenössisches Institut für Geistiges Eigentum",
+    "jahr": "2021",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://ige.ch/en/blog/blog-article/wie-ein-schweizer-den-klettverschluss-erfand",
+    "apa": {
+      "autoren": [
+        "Heib, A."
+      ],
+      "verlag": "Eidgenössisches Institut für Geistiges Eigentum",
+      "zusatz": "Blogbeitrag vom 01.12.2021; abgerufen am 24.12.2026",
+      "url": "https://ige.ch/en/blog/blog-article/wie-ein-schweizer-den-klettverschluss-erfand"
+    },
+    "web": true
+  },
+  {
+    "id": "falcke12",
+    "kurz": "Falcke 2012: Bionik – Fliegen in Natur und Technik",
+    "titel": "Bionik – Fliegen in Natur und Technik",
+    "autoren": "Falcke, L.",
+    "verlag": "Grundschulverband",
+    "jahr": "2012",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.pedocs.de/volltexte/2019/17767/pdf/GSV_2012_Falcke_Bionik_Fliegen_in_Natur_und_Technik.pdf",
+    "apa": {
+      "autoren": [
+        "Falcke, L."
+      ],
+      "verlag": "Grundschulverband",
+      "zusatz": "Grundschule aktuell, Heft 119, S. 23–25; online auf pedocs.de; abgerufen am 24.12.2026",
+      "url": "https://www.pedocs.de/volltexte/2019/17767/pdf/GSV_2012_Falcke_Bionik_Fliegen_in_Natur_und_Technik.pdf"
+    },
+    "web": true
+  },
+  {
+    "id": "bionicgs",
+    "kurz": "Bionicum: Lerne mit Bio und Nik die Bionik kennen",
+    "titel": "Lerne mit Bio und Nik die Bionik kennen (Arbeitsblätter Grundschule)",
+    "autoren": "",
+    "verlag": "Bayerisches Landesamt für Umwelt",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.bionicum.de/wp-content/uploads/2023/05/390e2601.pdf",
+    "apa": {
+      "org": "Bionicum, Bayerisches Landesamt für Umwelt",
+      "zusatz": "abgerufen am 24.12.2026",
+      "ohneJahr": true,
+      "url": "https://www.bionicum.de/wp-content/uploads/2023/05/390e2601.pdf"
+    },
+    "web": true
+  },
+  {
+    "id": "bionicms",
+    "kurz": "Bionicum: Von der Klette zum Klettverschluss",
+    "titel": "Von der Klette zum Klettverschluss (Arbeitsblätter)",
+    "autoren": "",
+    "verlag": "Bayerisches Landesamt für Umwelt",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.bionicum.de/wp-content/uploads/2023/05/646d5eb9.pdf",
+    "apa": {
+      "org": "Bionicum, Bayerisches Landesamt für Umwelt",
+      "zusatz": "abgerufen am 24.12.2026",
+      "ohneJahr": true,
+      "url": "https://www.bionicum.de/wp-content/uploads/2023/05/646d5eb9.pdf"
+    },
+    "web": true
+  },
+  {
+    "id": "freilotus",
+    "kurz": "Universität Bremen: Arbeitsblatt zum Lotus-Effekt",
+    "titel": "Arbeitsblatt zum Lotus-Effekt",
+    "autoren": "",
+    "verlag": "Universität Bremen",
+    "jahr": "",
+    "isbn": "",
+    "fach": "sachunterricht",
+    "seiten": 1,
+    "versatz": 0,
+    "drive": "",
+    "pdf": "https://www.uni-bremen.de/fileadmin/user_upload/sites/freiex/MINT_Lotus_Effekt.pdf",
+    "apa": {
+      "org": "Universität Bremen, FreiEx",
+      "zusatz": "abgerufen am 24.12.2026",
+      "ohneJahr": true,
+      "url": "https://www.uni-bremen.de/fileadmin/user_upload/sites/freiex/MINT_Lotus_Effekt.pdf"
+    },
+    "web": true
   }
 ]

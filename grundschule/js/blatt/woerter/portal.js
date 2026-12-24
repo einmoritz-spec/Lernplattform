@@ -777,6 +777,21 @@ Regel = Abmachung für alle
 Bürgermeister = leitet die Gemeinde
 abstimmen = Hand heben oder Zettel abgeben
 Meinung = was jemand denkt` },
+{ id: "p-bionik", name: "Bionik", w: `
+Bionik = nutzt Tricks aus der Natur für die Technik
+Klette = bleibt mit kleinen Haken am Fell hängen
+Klettverschluss = besteht aus einem Band mit Haken und einem mit Schlaufen
+Haken = damit hält sich die Klette fest
+Schlaufe = daran bleiben die Haken hängen
+Lotusblatt = bleibt sauber, weil Wasser abrollt
+Noppe = winzige Erhebung auf einem Blatt
+Tropfen = rollt rund vom Blatt und nimmt Schmutz mit
+Bienenwabe = hat sechseckige Zellen
+Fächerpalme = ihr Blatt ist gefaltet wie eine Ziehharmonika
+Wellpappe = Karton mit gefaltetem Papier in der Mitte
+Tragfläche = starrer Flügel am Flugzeug
+Vorbild = von ihm schaut man sich etwas ab
+` },
 { id: "p-erfindungen", name: "Erfindungen", w: `
 Erfindung = etwas ganz Neues, das sich jemand ausgedacht hat
 Erfinder = denkt sich etwas Neues aus

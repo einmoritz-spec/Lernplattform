@@ -1,0 +1,480 @@
+{
+ "thema": "sachunterricht/bionik",
+ "titel": "Warum bleibt die Klette hängen?",
+ "kurz": "Die Kinder untersuchen Klette und Klettverschluss mit der Lupe und finden Haken und Schlaufen.",
+ "klasse": "1",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Die Haken der Klette als Vorbild für den Klettverschluss entdecken",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-s-10",
+    "t": "das Prinzip der Bionik anhand ausgewählter Phänomene aus dem Pflanzen- und Tierreich erklären und deren Übertragung auf die Technik beschreiben."
+   }
+  },
+  "kinderziel": "Heute finden wir heraus, was die Klette und dein Schuh gemeinsam haben.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit der Lupe",
+     "mass": "genau",
+     "inhalt": "die Haken an der Klette",
+     "op": "zeigen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "am großen Bild",
+     "erw": "an der Klette und am Klettverschluss"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "beim Test mit fünf Stoffen",
+     "mass": "durch Ausprobieren",
+     "inhalt": "",
+     "op": "herausfinden",
+     "nach": "woran die Hakenseite hängen bleibt"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit drei Stoffen",
+     "erw": "mit einer Vermutung vor jedem Test"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Ende der Stunde",
+     "mass": "mit den Wörtern „Haken“ und „Schlaufen“",
+     "inhalt": "",
+     "op": "erklären",
+     "nach": "wie der Klettverschluss hält"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Die Haken …“",
+     "erw": "mit dem Vorbild Klette im Satz"
+    },
+    "quelle": {
+     "id": "th26-s-10",
+     "t": "den praktischen Nutzen ausgewählter Erfindungen, inspiriert durch die Natur, erkennen und wertschätzen,"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Ein stacheliger Gast",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Erzählen",
+     "Stummer Impuls"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Erzählt von George und seinem Hund und zeigt eine Klette in einem Glas.\nDrückt die Klette an ein Stück Wollstoff und lässt los.\nWartet, bis die Kinder sich äußern.\nFragt: „Ist da Kleber dran?“",
+    "kinder": "Hören zu und schauen.\nSagen: „Die hängt fest!“\nVermuten: „Die ist klebrig“, „Die hat Stacheln“.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Erzähltext"
+     },
+     {
+      "typ": "frei",
+      "name": "Klette im Glas, Stück Wollstoff"
+     }
+    ],
+    "kommentar": "Die hängende Klette ist ein Rätsel, das jedes Kind sehen kann. Die Vermutung „Kleber“ wird gleich mit der Lupe geprüft."
+   },
+   {
+    "phase": "Forscher mit der Lupe",
+    "min": 10,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Beobachten"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Zeigt, wie man die Lupe hält.\nGibt jedem Paar eine Klette in einem Schälchen und ein Stück Klettband.\nFragt: „Was seht ihr an den Spitzen?“",
+    "kinder": "Schauen abwechselnd durch die Lupe.\nEntdecken: „Da sind kleine Haken!“\nFinden am Klettband eine Seite mit Haken und eine weiche Seite.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Paar 1 Klette im Schälchen, 1 Lupe, 1 Klettband mit beiden Seiten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Bildkarte Klette und Klettverschluss"
+     }
+    ],
+    "kommentar": "Die Kinder sehen die Haken selbst. Klette und Band liegen nebeneinander, damit der Vergleich von ihnen kommt.",
+    "auftrag": [
+     "10 Minuten",
+     "Schaut euch Klette und Klettband mit der Lupe an.",
+     "Zu zweit, abwechselnd",
+     "Großes Bild an der Tafel",
+     "Fertig, wenn ihr die Haken gefunden habt.",
+     "Zeigt eurem Partnerkind einen Haken.",
+     "Haken finden"
+    ]
+   },
+   {
+    "phase": "Woran bleibt es hängen?",
+    "min": 12,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Versuch"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Verteilt die Stoffstücke.\nMacht den Test vor: andrücken, hochheben, schauen.\nSagt: „Erst raten, dann testen. Male auf dem Blatt ein Kreuz.“",
+    "kinder": "Vermuten mit dem Daumen.\nDrücken die Hakenseite auf jeden Stoff und heben sie hoch.\nKreuzen an, ob sie hängen bleibt.\nRäumen die Stoffe zurück in den Beutel.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "je Paar 1 Beutel mit Filz, Wolle, Frottee, Papier, Folie"
+     }
+    ],
+    "kommentar": "Weich und flauschig hält, glatt hält nicht. So wird klar, dass zu den Haken immer etwas zum Festhalten gehört.",
+    "auftrag": [
+     "12 Minuten",
+     "Teste, wo die Haken hängen bleiben.",
+     "Zu zweit",
+     "Bilder auf dem Blatt",
+     "Fertig, wenn alle Zeilen ein Kreuz haben.",
+     "Teste noch einmal, wenn ihr euch nicht einig seid.",
+     "Blatt Aufgabe 1"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Testen Filz, Papier und Folie."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Testen alle fünf Stoffe und suchen am eigenen Pullover weiter."
+     }
+    ]
+   },
+   {
+    "phase": "Haken und Schlaufen",
+    "min": 10,
+    "soz": [
+     "kl",
+     "ea"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Unterrichtsgespräch",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Fragt: „Wo hat es gehalten? Wo nicht?“\nHakt den Zeigefinger der einen Hand in den Ring aus Daumen und Zeigefinger der anderen: „Haken und Schlaufe.“\nErzählt das Ende: George erfand den Klettverschluss.\nLässt Aufgabe 2 malen.",
+    "kinder": "Berichten: „Am Filz hält es, an der Folie nicht.“\nMachen Haken und Schlaufe mit den Fingern nach.\nSagen: „Die Haken halten sich an den Schlaufen fest.“\nMalen Haken und Schlaufen.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Bildkarte Klette und Klettverschluss"
+     }
+    ],
+    "kommentar": "Die Fingerbewegung macht das Prinzip spürbar und gibt den beiden Wörtern eine Bedeutung.",
+    "auftrag": [
+     "5 Minuten",
+     "Male Haken und Schlaufen.",
+     "Allein",
+     "Bildkarte an der Tafel",
+     "Fertig, wenn beides auf dem Blatt ist.",
+     "Zeige mit dem Finger auf die Haken.",
+     "Blatt Aufgabe 2"
+    ]
+   },
+   {
+    "phase": "Reflexion",
+    "min": 6,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Blitzlicht"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Zeigt noch einmal die Klette am Stoff: „Ist da Kleber dran?“\nFragt: „Wer hat heute etwas mit Klettverschluss dabei?“\nSagt: „Die Menschen haben sich den Trick von der Klette abgeschaut.“",
+    "kinder": "Antworten: „Nein, das sind Haken!“\nZeigen Schuhe, Taschen oder Jacken.\nSprechen: „Die Haken halten sich an den Schlaufen fest.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Klette, Wollstoff"
+     }
+    ],
+    "kommentar": "Die Frage vom Anfang kommt wieder und lässt sich nun beantworten. Der Fund am eigenen Schuh holt die Erfindung in den Alltag."
+   }
+  ],
+  "material": "Je Paar (12): 1 Klette im Schälchen, 1 Lupe, 1 Stück Klettband (Haken- und Schlaufenseite), 1 Beutel mit 5 Stoffstücken (Filz, Wolle, Frottee, Papier, Folie)\nLehrkraft: 1 Klette im Glas, 1 Stück Wollstoff",
+  "notizen": "Plan B\n– Keine Kletten: nur Klettband untersuchen und die Bildkarte der Klette zeigen. Kletten gibt es im Spätsommer und Herbst am Wegrand, getrocknet halten sie lange.\n– Zu wenige Lupen: zwei Stationen, in der Zwischenzeit Stoffe testen.\nErwartete Ergebnisse\n– Filz, Wolle und Frottee halten meist, Papier und Folie nicht. Das Material vorher testen.\nSicherheit\n– Kletten bleiben im Schälchen. Nicht in Haare oder Gesicht halten, danach Hände waschen und nicht die Augen reiben.\nOrganisation\n– Kinder mit empfindlicher Haut nehmen nur das Klettband.",
+  "sachanalyse": "Klette und Klettverschluss\n– George de Mestral fand nach der Jagd Kletten an seiner Hose und im Fell seines Hundes [[igeklett]]\n– Unter dem Mikroskop sah er winzige, elastische Häkchen [[igeklett]]\n– Er entwickelte ein Band mit Haken und eines mit Schlaufen, die aneinander haften und sich wieder lösen lassen [[igeklett]]\n– 1951 meldete er die Erfindung zum Patent an, 1954 wurde es erteilt [[igeklett]]\nBionik\n– Bionik heißt kurz gesagt, von der Natur für die Technik zu lernen [[spbionkom]]\n– Eine genaue Kopie der Natur ist in der Technik nicht möglich, übertragen wird das Prinzip [[spbionik]]\n– Das Ergebnis ist eher ein von der Natur angeregtes Neuerfinden [[spbionik]]",
+  "lernvoraussetzungen": "Die Kinder können eine Lupe halten und zu zweit abwechseln. Klettverschlüsse kennen sie von Schuhen und Taschen. Kletten haben einige schon an der Kleidung gehabt.",
+  "lv": {
+   "vw": [
+    {
+     "t": "eine Lupe benutzen",
+     "kb": "methode",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "Klettverschluss vom Schuh kennen",
+     "kb": "sach",
+     "tz": [
+      3
+     ]
+    },
+    {
+     "t": "sich mit einem Partnerkind abwechseln",
+     "kb": "selbst",
+     "tz": [
+      2
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Die Klette klebt, weil Kleber daran ist."
+    },
+    {
+     "t": "Der Klettverschluss hält an allem."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Drei Stoffe und großes Bild für den Einstieg",
+     "art": "diff"
+    },
+    {
+     "t": "Fünf Stoffe und Suche an der eigenen Kleidung",
+     "art": "diff"
+    },
+    {
+     "t": "Haken und Schlaufe mit den Fingern zeigen",
+     "art": "sprache"
+    },
+    {
+     "t": "Kletten in Schälchen, Stoffe in Beuteln",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Erzähltext",
+    "art": "text",
+    "text": "George ging mit seinem Hund spazieren, über Wiesen und durch Gebüsch. Zu Hause sah er: Im Fell und an der Hose hingen lauter kleine, stachelige Kugeln. Er zupfte daran. Sie gingen ab. Er drückte sie wieder an. Sie blieben hängen!\n\nGeorge wunderte sich. Er holte sein Mikroskop und schaute ganz genau hin.\n\n(Ende, erst nach dem Versuch erzählen:)\nEr sah viele winzige Haken. Da hatte er eine Idee: ein Band mit Haken und ein Band mit Schlaufen. So erfand er den Klettverschluss."
+   },
+   {
+    "id": "k2",
+    "name": "Bildkarte Klette und Klettverschluss",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Klette und Klettverschluss",
+      "r": "",
+      "bild": "bilder/sachunterricht/klette-klettverschluss.svg"
+     }
+    ]
+   }
+  ],
+  "vorher": [
+   {
+    "t": "Kletten sammeln und trocknen oder Ersatz über die Bildkarte planen",
+    "tage": 14
+   },
+   {
+    "t": "Stoffe zuschneiden und alle fünf mit dem Klettband testen",
+    "tage": 2
+   },
+   {
+    "t": "Schälchen, Lupen und Beutel für 12 Paare packen",
+    "tage": 1
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Klett-Suche",
+   "min": 5,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Erkunden"
+   ],
+   "tz": [
+    3
+   ],
+   "lehrer": "Sagt: „Sucht im Raum etwas mit Klettverschluss. Zeigt, wo die Haken sind und wo die Schlaufen.“",
+   "kinder": "Suchen an Taschen, Schuhen und Jacken.\nFühlen und zeigen beide Seiten.",
+   "medien": [],
+   "kommentar": "Lohnt sich, wenn der Stofftest schnell geht. Die Kinder wenden die beiden neuen Wörter an echten Gegenständen an."
+  },
+  "dida": {
+   "gegenwart": "Viele Erstklässler tragen Schuhe mit Klettverschluss und öffnen ihn jeden Tag. Das Geräusch kennen alle. Warum er hält, hat noch kaum ein Kind genau angeschaut.",
+   "zukunft": "Genaues Hinschauen mit der Lupe wird in vielen Sachthemen gebraucht. Der Gedanke, dass Menschen sich Tricks von Pflanzen abschauen, wird in Klasse 3 und 4 unter dem Namen Bionik weitergeführt.",
+   "struktur": "Zum Festhalten gehören zwei Teile: Haken und etwas, worin sie sich verfangen. Bei der Klette sind das Fell und Stoff, beim Klettverschluss die Schlaufen. Fehlt ein Teil, hält nichts.",
+   "exemplar": "Die Klette steht für alle Vorbilder aus der Natur, bei denen man den Trick mit bloßem Auge oder der Lupe finden kann. Sie zeigt schon jungen Kindern, wie aus Hinschauen eine Erfindung wird.",
+   "zugang": "Eine Kugel hängt am Stoff und niemand hat geklebt. Das wirkt wie ein Zaubertrick und lässt sich doch mit der Lupe auflösen. Danach suchen die Kinder denselben Trick am eigenen Schuh.",
+   "bildung": "Die Kinder erfahren, dass selbst eine lästige Klette etwas Kluges an sich hat. Sie merken, dass eine eigene Beobachtung mehr zählt als eine schnelle Vermutung.",
+   "reduktion": "Das Wort Bionik fällt nicht, es heißt „den Trick abschauen“. Das trifft die Sache, solange der Unterschied zwischen Klette und Band sichtbar bleibt. Jahreszahlen und Patent bleiben weg.",
+   "lernaufgabe": "„Findet heraus, warum die Klette hängen bleibt, obwohl kein Kleber daran ist.“ Die Kinder müssen hinschauen, testen und ihre erste Vermutung ändern.",
+   "methodik": "Erst die Lupe, dann der Stofftest: Die Haken allein erklären noch nicht, warum Folie nicht hält. Zu zweit kommt jedes Kind an die Lupe und spricht über das, was es sieht. Ein Film würde die Entdeckung vorwegnehmen.",
+   "diff": "Alle suchen Haken und testen Stoffe. Basis testet drei deutliche Stoffe und nutzt das große Bild. Erweitert testet fünf und vermutet vorher. Wer keine Haken findet, schaut zuerst am Klettband, dort sind sie leichter zu sehen.",
+   "schwierig": "Das Kind sieht nur Stacheln: Klette gegen das Fenster halten, Spitze zeigen. Das Band hält scheinbar am Papier: noch einmal ohne Festhalten hochheben. „Schlaufe“ ist unbekannt: mit einem Schnürsenkel zeigen.",
+   "momente": "An der Lupe zeigt sich, wer beschreibt und wer nur schaut. Beim Stofftest wird sichtbar, ob Kinder vor dem Testen vermuten. Im letzten Satz zeigt sich, ob beide Teile genannt werden."
+  },
+  "ziele": [
+   "Der Schüler kann mit der Lupe genau die Haken an der Klette zeigen.",
+   "Der Schüler kann beim Test mit fünf Stoffen durch Ausprobieren herausfinden, woran die Hakenseite hängen bleibt.",
+   "Der Schüler kann am Ende der Stunde mit den Wörtern „Haken“ und „Schlaufen“ erklären, wie der Klettverschluss hält."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Hält es oder nicht?",
+   "s": {
+    "titel": "Hält es oder nicht?",
+    "groesse": 15,
+    "lin": "1",
+    "klasse": "1"
+   },
+   "bs": [
+    {
+     "src": "bilder/sachunterricht/klette-klettverschluss.svg",
+     "ratio": 0.6666666666666666,
+     "breite": 50,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "typ": "bild"
+    },
+    {
+     "anw": "Teste die Haken-Seite. Kreuze an.",
+     "loesung": "",
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "",
+       "hält",
+       "hält nicht"
+      ],
+      [
+       "Filz",
+       "[x]",
+       ""
+      ],
+      [
+       "Papier",
+       "",
+       "[x]"
+      ],
+      [
+       "Folie",
+       "",
+       "[x]"
+      ],
+      [
+       "Wolle",
+       "[x]",
+       ""
+      ],
+      [
+       "Frottee",
+       "[x]",
+       ""
+      ]
+     ],
+     "zl": 6,
+     "sp": 3,
+     "kopf": true,
+     "zh": 10,
+     "align": "mitte",
+     "breiten": "inhalt",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": true
+    },
+    {
+     "anw": "Male.",
+     "n": 2,
+     "h": 50,
+     "rahmen": "voll",
+     "grund": "",
+     "titel": "Haken\nSchlaufen",
+     "z": 0,
+     "lin": "",
+     "typ": "zeichnen"
+    }
+   ]
+  }
+ ]
+}
