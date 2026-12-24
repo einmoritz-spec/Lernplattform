@@ -1,0 +1,467 @@
+{
+ "thema": "werken/stromkreis-modell",
+ "titel": "Nachts in Kartonhausen: Wie kommt das Licht ins Fenster?",
+ "kurz": "Die Kinder verfolgen den Weg von der Batterie zur Lampe und bauen eine Lichterkette in ein Schachtelhaus ein.",
+ "klasse": "1",
+ "dauer": 45,
+ "funktion": "Einführung",
+ "plan": {
+  "grobziel": "Wichtige Bauteile einer Batterielampe bestimmen und ihre Aufgabe im Modell beschreiben",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-we-11",
+    "t": "die Aufgabe und Einsatzmöglichkeiten einfacher technischer Realobjekte beschreiben (DS),"
+   }
+  },
+  "kinderziel": "Heute finde ich heraus, was mein Haus zum Leuchten braucht.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "am eigenen Haus",
+     "mass": "richtig",
+     "inhalt": "Batterie, Kabel, Lampe und Schalter",
+     "op": "zeigen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "daw": "erkundenT",
+    "diff": {
+     "an": true,
+     "basis": "durch Zeigen am Haus, wenn die Lehrkraft das Teil nennt",
+     "erw": "mit dem eigenen Benennen aller vier Teile"
+    },
+    "quelle": {
+     "id": "th26-we-11",
+     "t": "wichtige Bauteile bestimmen und nennen (DS),"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "an der Lichterkette mit dem Schalter",
+     "mass": "durch Ausprobieren",
+     "inhalt": "das Ein- und Ausschalten des Lichts",
+     "op": "untersuchen"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "II",
+    "daw": "erkundenT",
+    "diff": {
+     "an": true,
+     "basis": "mit den Bildzeichen für an und aus",
+     "erw": "mit einer Vermutung, was bei fehlender Batterie passiert"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit Schachtel, Transparentpapier und Lichterkette",
+     "mass": "zu zweit so, dass das Licht durch das Fenster scheint,",
+     "inhalt": "ein leuchtendes Haus",
+     "op": "bauen"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "II",
+    "daw": "konstruieren",
+    "diff": {
+     "an": true,
+     "basis": "mit vorgeschnittenem Fenster und Hilfe beim Durchziehen",
+     "erw": "mit zwei Fenstern und dem selbst gelegten Kabelweg"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "am leuchtenden oder dunklen Haus",
+     "mass": "in einem Satz",
+     "inhalt": "den Weg des Stroms",
+     "op": "beschreiben"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "daw": "praesentierenT",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satz „Von der Batterie durch das Kabel zur Lampe und wieder zurück.“",
+     "erw": "mit dem Grund, warum ein dunkles Haus nicht leuchtet"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Licht in Kartonhausen",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Brainstorming"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Dunkelt den Raum etwas ab. Stellt das Musterhaus in die Mitte, sein Fenster leuchtet. Wartet.\nFragt: „Was siehst du? Woher kommt das Licht?“\nÖffnet das Haus und zeigt Batteriekasten, Kabel, Lämpchen und Schalter. Legt zu jedem die Karte und sagt das Wort langsam vor.\nSagt: „Strom aus der Steckdose fasst ihr nie an. Wir nehmen nur Batterien.“",
+    "kinder": "Vermuten: „Eine Kerze“, „eine Lampe“, „ein Feuerzeug“, „Batterie“.\nSehen ins Haus und sprechen die Wörter nach.\nSagen den Satz: „Nie in die Steckdose.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 Musterhaus mit Lichterkette, abgedunkelter Raum"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Teile der Lichterkette"
+     }
+    ],
+    "kommentar": "Das leuchtende Haus macht die Frage nach der Quelle dringlich. Die Sicherheitsregel kommt vor dem ersten Anfassen."
+   },
+   {
+    "phase": "Vom Kasten zur Lampe und zurück",
+    "min": 10,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Erkunden",
+     "Beobachten"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Gibt je Paar eine Lichterkette mit Batterien und zwei Zeichenkarten.\nSagt: „Fahrt mit dem Finger vom Batteriekasten am Kabel bis zur Lampe und wieder zurück.“\nDann: „Sucht den Schalter. Macht an, macht aus. Legt die passende Karte daneben.“\nNimmt aus dem eigenen Kasten eine Batterie heraus: „Schaut: Leuchtet es noch?“",
+    "kinder": "Fahren mit dem Finger den Weg hin und zurück und sagen die Teile.\nSchalten ein und aus und legen die Karte mit der hellen oder dunklen Lampe.\nSchauen auf den Kasten der Lehrkraft und vermuten.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Paar 1 Lichterkette mit 3 AA-Batterien und Schalter"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Zeichen an und aus"
+     }
+    ],
+    "kommentar": "Der Finger geht hin und wieder zurück, so entsteht das Bild eines Weges, der sich schließt. Die Karten lassen die Kinder an und aus zeigen, ohne zu lesen.",
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Fährt den Weg mit dem Finger, schaltet an und aus und legt die Zeichenkarte."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Sagt vorher, was bei fehlender Batterie passiert, und prüft es mit der Lehrkraft."
+     }
+    ]
+   },
+   {
+    "phase": "Wir bauen leuchtende Häuser",
+    "min": 12,
+    "soz": [
+     "pa"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Vormachen",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Zeigt: Transparentpapier hinter das Fenster kleben, Lämpchen durch das Loch in die Schachtel stecken, Deckel zu, Batteriekasten außen an die Rückseite stellen.\nGeht herum und fragt: „Wo ist dein Schalter? Wie erreichst du ihn?“\nHilft beim Durchziehen.",
+    "kinder": "Kleben das Fensterpapier.\nZiehen die Kette gemeinsam durch: ein Kind hält die Schachtel, das andere führt die Lampen.\nSchalten an und schauen durch das Fenster.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Paar 1 Schachtel mit Fenster und Loch, Transparentpapier, Klebestift, die Lichterkette; Musterhaus zum Vergleichen"
+     }
+    ],
+    "kommentar": "Das Einbauen gibt dem Stromkreis einen Zweck. Der Schalter muss erreichbar bleiben, das ist eine echte Bauentscheidung.",
+    "auftrag": [
+     "12 Minuten",
+     "Baut euer Haus so, dass das Fenster leuchtet.",
+     "Zu zweit",
+     "Musterhaus, Vormachen",
+     "Fertig, wenn das Fenster leuchtet und der Schalter erreichbar ist.",
+     "Schaltet aus und wieder an.",
+     "Haus bauen"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Ein Fenster bekleben, Lampen mit Hilfe durch das Loch führen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Zwei Fenster gestalten und selbst entscheiden, wo das Kabel im Haus liegt, damit beide leuchten."
+     }
+    ]
+   },
+   {
+    "phase": "Die Nachtstadt und das dunkle Haus",
+    "min": 7,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Präsentation",
+     "Erkunden"
+    ],
+    "tz": [
+     2,
+     4
+    ],
+    "lehrer": "Stellt die Häuser zu einer Straße. Dunkelt ab.\nLässt jedes Paar sein Haus einschalten. Ein Kind zeigt den Weg am Haus, das andere sagt den Satz.\nZeigt drei dunkle Häuser: Schalter aus, eine Batterie verkehrt herum, eine Batterie fehlt. „Wer findet den Grund?“",
+    "kinder": "Schalten an, zeigen den Weg und sagen: „Von der Batterie durch das Kabel zur Lampe und wieder zurück.“\nSchnelle Paare untersuchen die dunklen Häuser und sagen, was fehlt.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "die Häuser, 3 vorbereitete dunkle Häuser"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Teile der Lichterkette"
+     }
+    ],
+    "kommentar": "Das gemeinsame Licht belohnt die Arbeit. Die dunklen Häuser drehen die Aufgabe um: Licht fehlt, wenn ein Teil oder der Schalter nicht passt.",
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Haus anschalten und den Satz mitsprechen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Ein dunkles Haus untersuchen: Schalter, Batterien, Kasten prüfen und den Grund nennen."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Wann leuchtet es?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     1,
+     4
+    ],
+    "lehrer": "Stellt das Musterhaus auf und schaltet aus. Fragt: „Was muss passieren, damit es leuchtet?“\nZeigt nacheinander die Teilkarten, die Kinder nennen die Aufgabe.\nFragt: „Wo leuchtet bei euch zu Hause eine Batterielampe?“\nSchaltet alle Häuser aus und sammelt die Ketten ein.",
+    "kinder": "Antworten: „Schalter an!“ „Batterie rein!“\nNennen: Batterie treibt den Strom an, Kabel führt ihn, Lampe leuchtet, Schalter macht an und aus.\nErzählen und zeigen mit dem Daumen.\nLegen die Ketten in die Kiste.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 Musterhaus, Sammelkiste"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Teile der Lichterkette"
+     }
+    ],
+    "kommentar": "Die Kinder fassen die Aufgabe jedes Teils am selben Gegenstand zusammen, ohne Fachwörter zu lernen."
+   }
+  ],
+  "material": "Je Paar (12): 1 LED-Lichterkette mit Batteriekasten (3 AA-Batterien), Schiebedeckel und Schalter, 1 Schuhkarton mit Fenster und Loch, Transparentpapier, Klebestift\nLehrkraft: 1 Musterhaus und 3 dunkle Häuser, jedes mit eigener Lichterkette (zusammen 16 Ketten), Ersatzbatterien, Sammelkiste, abdunkelbarer Raum",
+  "notizen": "Plan B\n– Zeit knapp: Fensterpapier vorher ankleben, die dunklen Häuser entfallen.\n– Frühe Paare malen eine Tür und Vorhänge auf die Schachtel.\n– Lässt sich nicht abdunkeln: Die Häuser unter einen Tisch mit Decke stellen und hineinschauen.\nErwartete Ergebnisse\n– Alle Häuser leuchten. Die drei dunklen: Schalter aus, eine Batterie verkehrt, eine Batterie fehlt.\nSicherheit\n– Nur LED-Ketten mit AA-Batterien im Kasten mit Deckel, keine Knopfzellen.\n– Die Kette nie um Hals oder Finger wickeln, beschädigte Kabel aussortieren.\n– Kein Netzgerät in Reichweite.\nOrganisation\n– Die Kette ist fertig verkabelt, die Kinder verdrahten nichts selbst.",
+  "sachanalyse": "So funktioniert das Licht\n– Ein Stromkreis hat eine Energiequelle, Leitungen und einen Verbraucher und muss geschlossen sein [[bfstrom]]\n– Ein Schalter unterbricht den Strom, dann leuchtet nichts [[bfstrom]]\n– Kabel haben innen Kupfer als Leiter und außen Kunststoff als Schutz [[leikabel]]\n– Viele Kinder verbinden Lampe und Batterie nur mit einer Leitung und vermuten bei dunkler Lampe einen Defekt [[moeller18 165]]\nLicht im Werkstück\n– Beleuchtung macht Modelle wie Puppenstuben oder Laternen lebendig [[lpwe10 26]]\nSicherheit\n– Strom aus der Steckdose ist für Versuche verboten [[bfstrom]]\n– 230 Volt können tödlich sein [[suvast]]\n– Beschädigte Kabel und Geräte werden nicht benutzt [[dshweb]]\n– Wird die Batterie kurzgeschlossen, kann sie heiß werden und sogar platzen [[scilu 1]]",
+  "lernvoraussetzungen": "Die Kinder kennen Licht und Batteriespielzeug. Lesen ist nicht nötig. Ein Schalter ist den meisten aus dem Alltag bekannt.",
+  "lv": {
+   "vw": [
+    {
+     "t": "mit dem Finger einem Kabel folgen",
+     "kb": "sach",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "vorsichtig mit Kleinteilen umgehen",
+     "kb": "selbst",
+     "tz": [
+      3
+     ]
+    },
+    {
+     "t": "zu zweit abwechselnd bauen",
+     "kb": "methode",
+     "tz": [
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Die Lampe braucht nur eine Leitung.",
+     "b": [
+      "moeller18",
+      "165"
+     ]
+    },
+    {
+     "t": "Strom kommt immer aus der Steckdose."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Zeigen statt Benennen als Weg für unsichere Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Dunkle Häuser für schnelle Paare",
+     "art": "diff"
+    },
+    {
+     "t": "Die vier Wörter Batterie, Kabel, Lampe, Schalter wiederholen",
+     "art": "sprache"
+    },
+    {
+     "t": "Schachteln vorbereiten, Batterien prüfen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können am eigenen Haus richtig Batterie, Kabel, Lampe und Schalter zeigen.",
+   "Die Schülerinnen und Schüler können an der Lichterkette mit dem Schalter durch Ausprobieren das Ein- und Ausschalten des Lichts untersuchen.",
+   "Die Schülerinnen und Schüler können mit Schachtel, Transparentpapier und Lichterkette zu zweit so, dass das Licht durch das Fenster scheint, ein leuchtendes Haus bauen.",
+   "Die Schülerinnen und Schüler können am leuchtenden oder dunklen Haus in einem Satz den Weg des Stroms beschreiben."
+  ],
+  "vorher": [
+   {
+    "t": "16 Lichterketten prüfen (12 für die Paare, 1 Musterhaus, 3 dunkle Häuser): Alle müssen leuchten, Deckel ohne Werkzeug zu öffnen nur bei der Lehrkraft",
+    "tage": 3
+   },
+   {
+    "t": "Fenster (etwa 6 × 6 cm) und ein Loch auf der Rückseite in 16 Schachteln schneiden, Musterhaus bauen",
+    "tage": 2
+   },
+   {
+    "t": "3 dunkle Häuser vorbereiten: Schalter aus, eine Batterie verkehrt, eine Batterie fehlt. Alle drei selbst prüfen, ob sie dunkel bleiben.",
+    "tage": 1
+   },
+   {
+    "t": "Ersatzbatterien und Sammelkiste bereitstellen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Teile der Lichterkette",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Batterie",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><rect x='6' y='22' width='46' height='28' rx='3'/><path d='M52 30h6v12h-6M14 36h10M38 31v10M33 36h10M12 22v-8h8v8'/></svg>"
+     },
+     {
+      "v": "Kabel",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M6 46C18 46 14 16 32 16s10 34 26 30M4 46h4M56 46h4'/><path d='M6 54C24 54 20 28 32 28s6 30 26 26'/></svg>"
+     },
+     {
+      "v": "Lampe",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='32' cy='28' r='14'/><path d='M27 42v12h10V42M32 4v5M9 28H4M60 28h-5M15 11l4 4M49 11l-4 4'/></svg>"
+     },
+     {
+      "v": "Schalter",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><rect x='8' y='28' width='48' height='24' rx='6'/><path d='M32 28L44 10'/><circle cx='44' cy='10' r='4'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Zeichen an und aus",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 12,
+    "liste": [
+     {
+      "v": "AN",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='32' cy='28' r='14'/><path d='M27 42v12h10V42M32 4v5M9 28H4M60 28h-5M15 11l4 4M49 11l-4 4'/></svg>"
+     },
+     {
+      "v": "AUS",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='32' cy='28' r='14'/><path d='M27 42v12h10V42'/><path d='M12 8l40 40'/></svg>"
+     }
+    ]
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Menschenkette im Stromkreis",
+   "min": 5,
+   "soz": [
+    "kl"
+   ],
+   "ort": "Sitzkreis",
+   "methoden": [
+    "Lernspiel",
+    "Rollenspiel"
+   ],
+   "tz": [
+    4
+   ],
+   "lehrer": "Alle stehen im Kreis und fassen sich an den Händen. Ein Kind ist die Batterie, eines die Lampe, eines der Schalter.\nSagt: „Die Batterie schickt einen Händedruck los. Kommt er bei der Lampe an, leuchtet sie mit den Armen. Er läuft weiter bis zur Batterie.“\nLässt den Schalter eine Hand loslassen: „Was passiert jetzt?“",
+   "kinder": "Geben den Händedruck reihum weiter. Die Lampe streckt die Arme, wenn er ankommt.\nBeim offenen Schalter bleibt der Druck stehen und sie sagen: „Der Weg ist offen.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "freie Fläche im Raum, die 4 Teilekarten"
+    },
+    {
+     "typ": "karten",
+     "ref": "k1",
+     "name": "Teile der Lichterkette"
+    }
+   ],
+   "kommentar": "Lohnt sich nach dem Aufräumen. Am eigenen Körper wird spürbar, dass der Weg ringsum geschlossen sein muss. Das Spiel ist ein Bild: In der Kette läuft der Druck nacheinander, der Strom wirkt im ganzen Kreis fast gleichzeitig."
+  },
+  "dida": {
+   "exemplar": "Das Häuschen mit Licht steht für jedes Gerät, das mit Batterien arbeitet: Es braucht eine Quelle, einen Weg, etwas, das den Strom nutzt, und oft einen Schalter. An einem Ding, das die Kinder selbst bauen, lässt sich jedes dieser Teile zeigen und entfernen.",
+   "gegenwart": "Taschenlampen, Nachtlichter, Laternen und blinkende Spielsachen kennen Schulanfängerinnen und Schulanfänger. Sie drücken den Schalter ganz selbstverständlich und haben selten danach gefragt, was zwischen Schalter und Licht geschieht.",
+   "zukunft": "Die vier Teile und der Gedanke, dass der Weg geschlossen sein muss, sind der Boden für das Untersuchen und Bauen von Stromkreisen in späteren Klassen. Schon jetzt entsteht die Regel, die Steckdose nie zu benutzen.",
+   "struktur": "Die Batterie treibt den Strom an, das Kabel führt ihn zur Lampe und wieder zurück, der Schalter kann den Weg öffnen. Nur wenn alle Teile da sind und der Schalter geschlossen ist, leuchtet es. Darum macht jedes fehlende Teil das Haus dunkel.",
+   "zugang": "Im abgedunkelten Raum leuchtet ein Fenster, und niemand sieht, woher. Die Kinder dürfen hineinschauen und anfassen. Der Weg wird mit dem Finger verfolgt, so wird er auch ohne Fachwörter erfahrbar, und das eigene Haus gibt dem Ganzen einen Zweck.",
+   "reduktion": "Die Lichterkette ist fertig verkabelt, gezeigt werden nur vier Teile und ihre Aufgabe. Spannung, Pole und Schaltzeichen bleiben weg. Dass zwei Drähte in einem Kabel hin und zurück führen, wird nur mit dem Finger angedeutet; falsch ist das nicht, weil der Kreis wirklich so verläuft.",
+   "methodik": "Erst erkunden die Paare die leuchtende Kette, dann bauen sie sie ein: So ist beim Bauen die Technik schon bekannt, und die Aufmerksamkeit geht auf Fenster und Schalter. Die dunklen Häuser am Ende drehen die Frage um und zeigen, ob die Kinder ein fehlendes Teil finden. Die Sicherheitsregel steht vor dem ersten Anfassen.",
+   "diff": "Alle bauen mit und schalten selbst. Basis: Teile zeigen, an und aus, Satz mitsprechen. Erweitert: Vermutung zur fehlenden Batterie, zwei Fenster, dunkles Haus untersuchen. Die Lehrkraft gibt das dunkle Haus den Paaren, deren eigenes Haus beim zweiten Einschalten sofort leuchtet.",
+   "schwierig": "Die Kette bleibt nach dem Einbau dunkel: Schalter am Kasten und Sitz der Batterien prüfen, bevor etwas neu geklebt wird. Kinder verheddern das Kabel: ein Kind hält, das andere führt nur eine Lampe nach der anderen durch. Manche sagen, der Strom komme aus der Steckdose: den Batteriekasten zeigen und fragen, wo ein Stecker wäre."
+  }
+ },
+ "blaetter": []
+}

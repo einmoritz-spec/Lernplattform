@@ -406,6 +406,7 @@
         <div class="pw-wn"><button class="pw-p" data-w="-7" aria-label="Woche davor">${IC.links}</button><b>KW ${kw(mo)}</b><span>${tage[0].slice(8, 10) * 1}.${datum(tage[0]).getMonth() !== datum(tage[4]).getMonth() ? " " + MONATE[datum(tage[0]).getMonth()] : ""} – ${datum(tage[4]).getDate()}. ${MONATE[datum(tage[4]).getMonth()]}</span><button class="pw-p" data-w="7" aria-label="Woche danach">${IC.links}</button>${mo !== montag(hHeute) ? `<button class="pl-klein pw-heute" data-heute>Heute</button>` : ""}</div>
         <div class="pw-rechts"><a class="pl-knopf pw-alle" href="#/gestalten/planung/alle">${IC.tabelle}<span>Alle Planungen</span></a><a class="pl-knopf pw-bsp" href="#/gestalten/planung/beispiele">${IC.vorlage}<span>Beispielstunden</span></a><button class="pl-knopf" id="pwNeuE">${IC.einheit}<span>Neue Einheit</span></button><button class="pl-knopf haupt" id="pwNeu">${IC.plus}<span>Neue Stunde</span></button><button class="pl-rund" id="pwTeilen" data-tip="Teilen und Kalender">${IC.teilen}</button></div>
       </div>
+      ${window.PlanKarten.faelligHtml(L().P.filter(p => !p.kl || p.kl === k.id), hHeute)}
       ${leerPlan ? `<button class="pw-leerplan" data-plan>${IC.tabelle}<span><b>Stundenplan von ${esc(k.name)} eintragen</b></span></button>` : ""}
       <div class="pw-hk">${tage.map((s, d) => `<button class="${s === handyTag ? "an" : ""} ${s === hHeute ? "heute" : ""}${wechsel(s)}" data-htag="${s}">${WT[d]}<small>${kurz(s)}</small></button>`).join("")}</div>
       <div class="karte pw-woche ${termine ? "mit-termin" : ""}" style="--n:${n}">
@@ -425,6 +426,7 @@
     </div>`;
 
     const neu = () => zeige(el);
+    window.PlanKarten.faelligBinden(el, neu);
     $(".pw-kopf", el).onclick = e => {
       if (e.target.closest("[data-klassenmenue]")) return menue(e.target.closest("[data-klassenmenue]"), neu);
       const w = e.target.closest("[data-w]"); if (w) { wocheMo = plusTage(mo, +w.dataset.w); try { sessionStorage.setItem(LS_WOCHE, wocheMo); } catch { } return neu(); }

@@ -1,0 +1,433 @@
+{
+ "thema": "schulgarten/kraeuter-wildpflanzen",
+ "titel": "Schüttel, schüttel, schnipp: Kräuterbutter aus dem Beet",
+ "kurz": "Die Kinder ernten Schnittlauch und Petersilie, schütteln Sahne zu Butter und kosten ihr Kräuterbrot.",
+ "klasse": "1",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Küchenkräuter so ernten, dass die Pflanze weiterwächst, und daraus gemeinsam eine Speise zubereiten und kosten",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode",
+    "selbst"
+   ],
+   "quelle": {
+    "id": "th26-sg-6",
+    "t": "frische und gesunde Speisen aus regionalem/saisonalem Obst, Gemüse, Kräutern und essbaren Blüten zubereiten (z. B. Salate, Dips, Fruchtjoghurts, Tees) und gemeinschaftlich verkosten"
+   }
+  },
+  "kinderziel": "Heute ernten wir Kräuter und machen daraus unsere eigene Butter.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "an den Pflanzen",
+     "mass": "richtig",
+     "inhalt": "Schnittlauch und Petersilie",
+     "op": "benennen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "an der Pflanze und an der eigenen Handvoll",
+     "erw": "an beiden Pflanzen und auch am geschnittenen Kraut ohne Hilfe"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Ernten",
+     "mass": "in passender Höhe",
+     "inhalt": "nur ein paar Halme",
+     "op": "abschneiden"
+    },
+    "th": [
+     "methode",
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit drei Halmen und der Hand der Lehrkraft als Maß",
+     "erw": "mit zehn abgezählten Halmen und als Vormacher für die Gruppe"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "am Ende der Stunde",
+     "mass": "sicher",
+     "inhalt": "die Regel für das Kosten von Pflanzen",
+     "op": "nennen"
+    },
+    "th": [
+     "selbst"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit den anderen im Chor",
+     "erw": "allein, mit einem Grund"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Schütteln der Sahne",
+     "mass": "mit einem Wort oder durch Zeigen",
+     "inhalt": "die Veränderung zur Butter",
+     "op": "beschreiben"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit den Wörtern „flüssig“ und „Klumpen“",
+     "erw": "mit zwei Sätzen mit „zuerst“ und „dann“"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Die Frisur",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Kreisgespräch"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Stellt einen Schnittlauchtopf in die Mitte. Eine Hälfte ist vor zwei Wochen geschnitten und nachgewachsen, also kürzer als die andere.\nWartet. Fragt: „Was ist hier passiert?“\nZeigt die kurzen Halme: „Vor zwei Wochen habe ich hier geschnitten. Schaut jetzt.“\nNennt die Namen: „Das ist Schnittlauch. Und das ist Petersilie.“ Lässt nachsprechen.",
+    "kinder": "Schauen still.\nVermuten: „Da hat jemand die Haare geschnitten“, „Die ist nachgewachsen“.\nSprechen „Schnittlauch“ und „Petersilie“ nach.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 Schnittlauchtopf mit zwei Längen, 1 Petersilientopf"
+     }
+    ],
+    "kommentar": "Die ungleiche „Frisur“ macht sichtbar, dass Schneiden nicht Zerstören ist. Die Namen kommen am lebenden Kraut."
+   },
+   {
+    "phase": "Ernteregel und Ernten",
+    "min": 10,
+    "soz": [
+     "kl",
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Vormachen",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Zeigt die drei Regelkarten: nur mit Erwachsenen, nur ein paar Halme oder Stängel, unten bleibt etwas stehen.\nSchneidet vor: Halme etwa zwei Finger breit über der Erde.\nStellt jeder Gruppe einen Schnittlauch- und einen Petersilientopf hin und gibt je zwei Kindern eine Kinderschere. Sagt: „Schneidet erst, wenn ich bei euch bin. Bis dahin: Riecht an der Petersilie.“\nGeht Gruppe für Gruppe und fragt: „Wie heißt dein Kraut?“\nLässt die Kräuter in der Schüssel waschen und trocken tupfen.\nZeigt am Ende einen Topf: „Lebt er noch? Woran seht ihr das?“",
+    "kinder": "Sprechen die Regeln nach und zeigen den Abstand mit zwei Fingern.\nRiechen und erzählen, während sie warten.\nSchneiden paarweise ein paar Halme oder drei Petersilienstängel.\nWaschen und trocknen die Kräuter.\nSagen: „Unten ist noch Grün, er wächst weiter.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "6 Töpfe Schnittlauch, 6 Töpfe Petersilie, 12 Kinderscheren, 6 Schüsseln Wasser, Küchenpapier"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Ernteregeln"
+     }
+    ],
+    "kommentar": "Die Regel steht vor dem ersten Schnitt. Geschnitten wird nur mit der Lehrkraft daneben, der Riechauftrag überbrückt das Warten. Der Blick in den Topf sichert, dass die Pflanze weiterleben kann.",
+    "auftrag": [
+     "10 Minuten",
+     "Schneide ein paar Halme, unten bleibt etwas stehen.",
+     "Zu zweit in der Gruppe",
+     "Zwei Finger als Maß, Lehrkraft",
+     "Fertig, wenn euer Schälchen voll ist und die Pflanze noch grün steht.",
+     "Die Lehrkraft schaut den Topf an.",
+     "Ernten und Waschen"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Schneidet drei Halme, die Lehrkraft zeigt mit dem Finger die Höhe."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Zählt zehn Halme ab, macht den Schnitt in der Gruppe vor und nennt beide Kräuter."
+     }
+    ]
+   },
+   {
+    "phase": "Sahne schütteln",
+    "min": 9,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Lernspiel",
+     "Beobachten"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Gibt jeder Gruppe ein Schraubgefäß mit Sahne, fest verschlossen und in ein Tuch gewickelt.\nSpricht den Vers vor und sagt: „Ein Vers pro Kind, dann weitergeben.“\nHält nach etwa zwei Minuten an: „Hört ihr es noch plätschern?“ Erklärt: „Jetzt ist es Schlagsahne. Weiterschütteln!“\nHält an, sobald es wieder plätschert, öffnet und zeigt den Klumpen: „Was ist jetzt drin?“\nGießt die Buttermilch ab.",
+    "kinder": "Schütteln reihum im Sitzen, die anderen sprechen den Vers.\nHören und sagen: „Es plätschert nicht mehr.“ Später: „Jetzt plätschert es wieder!“\nZeigen auf den Klumpen: „Das ist Butter. Und das ist Wasser mit Milch.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "6 Schraubgefäße mit je 150 ml Schlagsahne, 6 Tücher"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Schüttelvers"
+     }
+    ],
+    "kommentar": "Die Kinder hören die Veränderung, bevor sie sie sehen: erst Plätschern, dann Stille, dann wieder Plätschern. Weil jedes Kind nur einen Vers lang schüttelt, bleibt es anstrengend, aber machbar."
+   },
+   {
+    "phase": "Schnipseln und streichen",
+    "min": 11,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Gibt jeder Gruppe ein Schälchen und zeigt: Kräuter mit der Schere klein schneiden, Finger weg von den Klingen.\nSagt: „Zwei schnipseln Schnittlauch, zwei Petersilie. Sagt dabei den Namen.“\nRührt mit jeder Gruppe die Kräuter unter die Butter.\nGibt jedem Kind eine halbe Scheibe Brot und ein stumpfes Streichmesser.\nFragt: „Welches Kraut siehst du auf deinem Brot?“\nSchnelle Kinder malen ihr Kraut.",
+    "kinder": "Schnipseln zu zweit und nennen ihr Kraut.\nRühren und streichen ihr Brot.\nZeigen am Brot: „Die Röhrchen sind Schnittlauch, die Blättchen sind Petersilie.“\nDie Schnellen malen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "6 Schälchen, Kinderscheren, 6 Rührlöffel, 24 halbe Scheiben Brot, stumpfe Messer, Teller, Zeichenblätter"
+     }
+    ],
+    "kommentar": "Weil in jeder Gruppe zwei Kräuter geschnitten werden, hat jedes Kind einen klaren Auftrag und hört beide Namen. Auch klein geschnitten muss das Kraut noch erkannt werden.",
+    "auftrag": [
+     "11 Minuten",
+     "Schnipsle dein Kraut und streiche dein Brot.",
+     "In der Gruppe zu viert",
+     "Lehrkraft zeigt, Partnerkind hilft",
+     "Fertig, wenn dein Brot bestrichen ist.",
+     "Das Nachbarkind nennt dein Kraut.",
+     "Kräuterbutter herstellen"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Schnipselt das eigene Kraut und nennt seinen Namen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Zeigt auf dem Brot beide Kräuter und erklärt, woran man sie erkennt."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Kosten",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     1,
+     3
+    ],
+    "lehrer": "Lädt zum Kosten ein: „Riech zuerst, dann beiß.“ Niemand muss.\nFragt: „Schmeckt es? Daumen oder noch nicht.“\nHält Schnittlauch und Petersilie hoch: „Wie heißt das?“\nSagt: „Du findest im Garten ein grünes Blatt. Darfst du es essen?“\nSpricht mit allen die Regel: „Ich esse nur, was ein Großer sicher kennt.“\nZeigt den Schnittlauchtopf: „Und unsere Pflanze wächst weiter.“",
+    "kinder": "Kosten ihr Brot.\nZeigen Daumen oder „noch nicht“.\nNennen die Kräuter.\nSagen „Nein, erst fragen“.\nSprechen die Regel mit.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Teller mit den Broten, Schnittlauchtopf, Petersilientopf"
+     }
+    ],
+    "kommentar": "Die Regel steht am Ende, wenn die Kinder gerade etwas Grünes mit Genuss gegessen haben. Sie soll nicht zum Naschen verleiten."
+   }
+  ],
+  "material": "6 Töpfe Schnittlauch, 6 Töpfe Petersilie, 1 Schnittlauchtopf mit zwei Längen\n900 ml Schlagsahne, 6 dichte Schraubgefäße (etwa 0,4 l, am besten Kunststoff), 6 Tücher\n12 Kinderscheren, 6 Schälchen, 6 Rührlöffel, 6 Schüsseln Wasser, Küchenpapier\n12 Scheiben Brot, 24 stumpfe Streichmesser, Teller, Salz, Zeichenblätter\nReserve: 12 Teller mit Petersilie und Schnittlauch",
+  "notizen": "Plan B\n– Beet statt Töpfe: dort gemeinsam ernten.\n– Zeit knapp: fertige Butter mitbringen, die Kinder schütteln nur eine Probe. Das Malen entfällt.\n– Butter wird nicht fest: Sahne zu warm oder zu kalt. Weiterschütteln oder Gefäß kurz in kaltes Wasser stellen.\nSicherheit\n– Hände vor dem Ernten waschen, Kräuter waschen.\n– Nur ungespritzte, sicher bestimmte Kräuter.\n– Scheren nur im Sitzen, Messer stumpf.\n– Gefäße fest zudrehen und im Sitzen schütteln.\n– Sahne und Butter kühl halten, nicht für den nächsten Tag aufheben.\nOrganisation\n– Wer nicht kosten mag, riecht und bleibt dabei.",
+  "sachanalyse": "Ernten und Nachwachsen\n– An der Kräuterspirale werden die Kräuter im Sommerhalbjahr regelmäßig geerntet und damit zurückgeschnitten [[lkb 97]]\n– Kräuter eignen sich gut für Anfänger im Schulgarten [[lkb 91–92]]\n– Frische Kräuter aus dem Beet gehören in jeden Garten, viele sind pflegeleicht [[gaf 28]]\nZwei Küchenkräuter\n– Schnittlauch ist eine Zwiebelpflanze, liebt wechselfeuchte, sonnige Plätze und passt zu Frischkäse und Salaten [[lkb 94–95]]\n– Petersilie ist zweijährig und eine milde Kräuterbeilage zu vielen Gerichten [[lkb 94–95]]\nKosten und Vorsicht\n– Kinder sind sehr bereit, selbst Angepflanztes zu kosten [[lkb 91]]\n– Man isst nur, was man sicher kennt, sonst gilt: nur schauen, nicht kauen [[lkb 115–116]]",
+  "lernvoraussetzungen": "Die Kinder kennen Butter und Brot. Vielen ist neu, dass Butter aus Sahne wird und dass man Pflanzen aus dem Beet essen kann. Schneiden mit der Schere gelingt, lesen wird nicht vorausgesetzt.",
+  "lv": {
+   "vw": [
+    {
+     "t": "mit der Kinderschere schneiden",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "in der Gruppe warten und abwechseln",
+     "kb": "selbst",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "Pflanzen als Lebewesen sehen, die wachsen",
+     "kb": "sach",
+     "tz": [
+      1,
+      2
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Wer eine Pflanze abschneidet, macht sie kaputt."
+    },
+    {
+     "t": "Alles Grüne, das gut riecht, darf man essen."
+    },
+    {
+     "t": "Butter kommt fertig aus dem Laden und hat nichts mit Sahne zu tun."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Basis mit drei Halmen und dem eigenen Kraut",
+     "art": "diff"
+    },
+    {
+     "t": "Erweitert als Vormacher am Topf, zehn Halme abzählen",
+     "art": "diff"
+    },
+    {
+     "t": "Namen am lebenden Kraut sprechen",
+     "art": "sprache"
+    },
+    {
+     "t": "Töpfe, Gefäße und Sahne vorab vorbereiten, Allergien klären",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können an den Pflanzen richtig Schnittlauch und Petersilie benennen.",
+   "Die Schülerinnen und Schüler können beim Ernten in passender Höhe nur ein paar Halme abschneiden.",
+   "Die Schülerinnen und Schüler können am Ende der Stunde sicher die Regel für das Kosten von Pflanzen nennen.",
+   "Die Schülerinnen und Schüler können beim Schütteln der Sahne mit einem Wort oder durch Zeigen die Veränderung zur Butter beschreiben."
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Nase rät",
+   "min": 5,
+   "soz": [
+    "pa"
+   ],
+   "ort": "Sitzkreis",
+   "methoden": [
+    "Lernspiel"
+   ],
+   "tz": [
+    1
+   ],
+   "lehrer": "Gibt jedem Paar einen Teller mit je einem Zweig Petersilie und etwas Schnittlauch: „Einer macht die Augen zu. Der andere hält ihm ein Kraut unter die Nase. Welches ist es?“\nFragt danach: „Woran hast du es gemerkt?“",
+   "kinder": "Riechen mit geschlossenen Augen, nennen den Namen und tauschen.\nSagen zum Beispiel „Der Schnittlauch riecht wie Zwiebel.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "je Paar 1 Teller mit Petersilie und Schnittlauch"
+    }
+   ],
+   "kommentar": "Die Namen werden jetzt ohne Aussehen verlangt, das festigt das Erkennen. Lohnt sich, wenn die Brote früh fertig sind; das Stundenziel ist auch ohne das Spiel erreicht."
+  },
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Ernteregeln",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Nur mit Großen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='20' cy='13' r='9'/><path d='M7 60V38q0-13 13-13t13 13v22'/><circle cx='47' cy='29' r='7'/><path d='M38 60V49q0-10 9-10t9 10v11'/></svg>"
+     },
+     {
+      "v": "Nur ein paar",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M14 60V8M26 60V14M38 60V6'/><path d='M50 60V44'/><path d='M44 30l14 12M58 30L44 42'/></svg>"
+     },
+     {
+      "v": "Unten bleibt Grün",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M6 52h52M18 52V34M28 52V34M38 52V34M46 52V34'/><path d='M8 34h48' stroke-dasharray='5 5'/><path d='M22 6l8 12M36 6L28 18'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Schüttelvers",
+    "art": "text",
+    "text": "Schüttel hin und schüttel her,\nerst ist’s leicht, dann wird es schwer.\nSchüttel auf und schüttel ab,\nbis ich meine Butter hab."
+   }
+  ],
+  "vorher": [
+   {
+    "t": "Allergien und Unverträglichkeiten erfragen (Milch, Gluten). Ersatz planen: milchfreie Margarine, glutenfreies Brot.",
+    "tage": 14
+   },
+   {
+    "t": "Von einem Schnittlauchtopf eine Hälfte zurückschneiden, damit sie nachwächst.",
+    "tage": 14
+   },
+   {
+    "t": "Sahne einmal selbst schütteln: In höchstens zehn Minuten muss Butter entstehen. Sonst weniger einfüllen.",
+    "tage": 5
+   },
+   {
+    "t": "Kräutertöpfe, Brot und Sahne besorgen, Gefäße und Scheren reinigen.",
+    "tage": 1
+   },
+   {
+    "t": "Sahne eine Stunde vor dem Schütteln aus dem Kühlschrank nehmen.",
+    "tage": 0
+   }
+  ],
+  "dida": {
+   "exemplar": "Schnittlauch und Petersilie stehen für Pflanzen, von denen man erntet, ohne sie zu töten. An ihnen erleben die Kinder den ganzen Weg vom Beet zum Essen in einer Stunde. Das gilt später ebenso für Salatblätter oder Minze.",
+   "gegenwart": "Butter und Brot essen die Kinder täglich, Kräuterbutter kennen viele vom Grillen. Woher sie kommt, haben die meisten noch nie selbst erlebt. Schneiden mit der Schere üben sie gerade ohnehin.",
+   "zukunft": "Die Ernteregel gilt für jedes spätere Ernten im Schulgarten. Die Regel zum Kosten schützt auf Spaziergängen und im Garten. Zubereiten und gemeinsam essen wird in höheren Klassen zu Salat, Tee und Pesto erweitert.",
+   "struktur": "Die Pflanze wächst aus dem, was unten stehen bleibt. Wer zu viel oder zu tief schneidet, hat bald nichts mehr zu ernten. Beim Schütteln trennt sich aus der Sahne das Fett als Butter von der Buttermilch, und erst beides zusammen, Kraut und Butter, ergibt die Speise.",
+   "zugang": "Die schiefe Frisur des Schnittlauchs wirft die Frage auf, was hier passiert ist. Danach läuft alles über Hände, Nase, Ohren und Zunge. Lesen ist nirgends nötig, die Regeln hängen als Zeichnungen aus und werden gesprochen.",
+   "reduktion": "Zwei Kräuter, ein Schnitt, eine Zubereitung. Standorte, Lebensdauer und Inhaltsstoffe bleiben weg. Warum aus Sahne Butter wird, wird nicht erklärt, die Kinder nehmen nur wahr, dass Schütteln sie verändert.",
+   "methodik": "Geerntet wird vor dem Schütteln, damit die Kräuter abtropfen können. Jeweils zwei Kinder teilen sich eine Schere, so bleibt die Lehrkraft beim Schneiden nah genug. Der Vers regelt das Weitergeben ohne Uhr. Gekostet wird erst im Sitzkreis, damit die Regel zum Probieren in Ruhe gesprochen werden kann.",
+   "diff": "Alle ernten, schütteln, schnipseln und streichen. Basis: drei Halme mit Hilfe, ein Kraut nennen, Regel im Chor. Erweitert: Schnitt vormachen, zehn Halme abzählen, beide Kräuter auch zerkleinert erkennen, Regel mit Grund sagen. Wer mit der Schere nicht zurechtkommt, hält das Büschel und die Partnerin oder der Partner schneidet.",
+   "schwierig": "Ein Kind reißt die Halme aus: die Hand führen, die Wurzel zeigen und am Büschel festhalten lassen. Die Sahne wird lange nicht fest und die Kinder verlieren die Lust: Gefäße in der Gruppe schneller weitergeben oder selbst kräftig schütteln. Ein Kind will nicht kosten: nicht drängen, es darf riechen.",
+   "bildung": "Die Kinder erfahren, dass Essen aus Pflanzen und Arbeit entsteht und dass man beim Ernten an das Weiterwachsen denken kann. Sie erleben, dass ihre Handgriffe etwas hervorbringen, das sie teilen können. Bildungsziel ist sorgsames Ernten und Vorsicht vor unbekannten Pflanzen.",
+   "lernaufgabe": "„Erntet so, dass die Pflanze weiterlebt, und macht daraus unsere Kräuterbutter.“ Die Aufgabe verbindet zwei Ansprüche: genug Kraut für die Butter und genug Grün im Topf. Die Kinder müssen beim Schneiden selbst entscheiden, wann es reicht.",
+   "momente": "Beim Schneiden: Schaut das Kind, wie viel unten bleibt, oder schneidet es, was die Schere fasst? Beim Schütteln: Bemerkt es die Stille und das neue Plätschern? Beim grünen Blatt in der Schlussfrage: Sagt es von sich aus „erst fragen“?"
+  }
+ },
+ "blaetter": []
+}

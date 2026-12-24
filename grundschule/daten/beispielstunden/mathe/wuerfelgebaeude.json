@@ -123,7 +123,7 @@
   "phasen": [
    {
     "phase": "Einstieg",
-    "min": 12,
+    "min": 10,
     "soz": [
      "kl"
     ],
@@ -136,16 +136,22 @@
     "tz": [
      4
     ],
-    "lehrer": "Stellt auf einen Drehteller ein Gebäude aus großen Würfeln: vorne 3 und 2, hinten 1 und 1. Die Kinder sehen es von vorne, leicht von rechts oben, sodass hinten links ein Würfel verdeckt ist.\nFragt: „Wie viele Würfel sind es? Schreibt eure Zahl auf die Hand.“\nDreht das Gebäude langsam und fragt: „Wer hatte Recht?“\nFragt weiter: „Wie können wir einem Kind am Telefon sagen, was da steht, ohne Missverständnis?“ und sammelt Versuche.\nZeichnet den Grundriss an die Tafel, trägt die Höhen ein und nennt ihn Bauplan.",
-    "kinder": "Schätzen und zählen, meist 6 oder 7.\nEntdecken beim Drehen den versteckten Würfel: „Da hinten steht noch einer!“\nBeschreiben das Gebäude in Worten und merken, dass „daneben“ und „dahinter“ unklar bleiben.\nLesen den Bauplan ab: „Hier stehen 3 Würfel übereinander.“ und zeigen die Stelle am Gebäude.",
+    "lehrer": "Stellt das Gebäude so auf, dass die Kinder nur die vordere Reihe sehen: „Wie viele Würfel sind es? Zeigt eure Zahl mit den Fingern.“\nDreht das Gebäude langsam und fragt: „Wer hatte recht?“\nFragt: „Wie können wir einem Kind am Telefon sagen, was da steht, ohne Missverständnis?“ und sammelt Versuche.\nSagt das Ziel: „Heute schreibt ihr Gebäude so auf, dass ein anderes Kind sie genau nachbauen kann.“\nZeichnet den Grundriss an die Tafel, trägt die Höhen ein und nennt ihn Bauplan.",
+    "kinder": "Schätzen, zum Beispiel 5, 6 oder 7.\nEntdecken beim Drehen die verdeckten Würfel: „Da hinten stehen noch zwei!“\nBeschreiben in Worten und merken, dass „daneben“ und „dahinter“ unklar bleiben.\nLesen den Bauplan: „Hier stehen 3 Würfel übereinander.“ und zeigen die Stelle am Gebäude.",
     "medien": [
      {
       "typ": "frei",
-      "name": "Drehteller, 13 große Würfel, Bauunterlage"
+      "name": "Drehteller, 7 große Würfel, Bauunterlage"
      },
      {
-      "typ": "frei",
-      "name": "Tafel mit dem Bauplan in vier Kästchen: hinten 1 und 1, vorne 3 und 2"
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Gebäude für den Einstieg"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Tafelbild"
      }
     ],
     "kommentar": "Der versteckte Würfel macht den Bedarf für den Bauplan spürbar, denn ein Bild reicht nicht [[pkcgag 37]]. Die Wortversuche zeigen, wie mühsam und mehrdeutig Beschreibungen sind [[pkcwg3 2]]."
@@ -179,13 +185,14 @@
       "ref": "b2"
      },
      {
-      "typ": "frei",
-      "name": "je Paar: 20 Holzwürfel, Bauunterlage mit 3 mal 3 Feldern, Sichtschutz, Papier für eigene Pläne"
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Lösungen"
      },
      {
       "typ": "werkz",
       "ref": "timer",
-      "name": "Timer"
+      "name": "timer"
      }
     ],
     "kommentar": "Am Würfel können die Kinder den Plan überprüfen und sich nach und nach vom Material lösen [[pkckbau 2]]. Die Unterlage mit Gitter hält die Lage fest [[pkckbau 2, 8]].",
@@ -197,11 +204,21 @@
      "Fertig, wenn bei beiden Blättern Aufgabe 1 gelöst ist und jedes Kind einmal Architekt war. Die Aufgaben 2 und 3 sind für alle, die noch Zeit haben.",
      "Gebäude vom Architekten und Baumeister nebeneinander stellen und vergleichen",
      "Baublatt, Bauplanblatt und Würfel"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Bauen zuerst die Gebäude aus Aufgabe 1 mit höchstens zwei Reihen und bauen beim Planschreiben jedes Bild nach. Architekt und Baumeister mit höchstens sechs Würfeln."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Sagen die Würfelzahl vor dem Bauen voraus, lösen die Aufgaben 2 und 3 und spielen Architekt und Baumeister mit zehn Würfeln."
+     }
     ]
    },
    {
     "phase": "Ergebnissicherung",
-    "min": 7,
+    "min": 9,
     "soz": [
      "kl"
     ],
@@ -213,8 +230,8 @@
     "tz": [
      4
     ],
-    "lehrer": "Zeigt das Bild vom Forscherblatt (Gebäude a) und fragt: „Welche Pläne passen? Kann es zwei richtige geben?“\nBaut beide Pläne nebeneinander und lässt von vorne und von hinten schauen.\nHält fest: Ein Bild kann Würfel verstecken. Der Bauplan nennt jeden.",
-    "kinder": "Kreuzen auf dem Blatt an und begründen: „Hinten links kann ein Würfel stehen oder keiner.“\nVergleichen die beiden gebauten Gebäude und zählen 6 und 7 Würfel.\nWiederholen den Merksatz in eigenen Worten.",
+    "lehrer": "Gibt das Blatt „Welche Pläne passen?“ aus: „Kreuzt bei b) alle passenden Pläne an. Begründet in der zweiten Aufgabe.“\nZeigt nach vier Minuten die zwei vorbereiteten Gebäude zu b) nebeneinander, die Kinder sehen sie nur von vorne: „Seht ihr einen Unterschied?“\nDreht beide um und fragt: „Welche Pläne passen? Kann es zwei richtige geben?“\nHält den Merksatz an der Tafel fest.",
+    "kinder": "Kreuzen an und schreiben einen Satz zur Begründung.\nSehen von vorne keinen Unterschied und zählen nach dem Drehen 4 und 5 Würfel.\nSagen: „Hinten links kann ein Würfel stehen oder keiner.“\nWiederholen den Merksatz in eigenen Worten.",
     "medien": [
      {
       "typ": "blatt",
@@ -222,10 +239,20 @@
      },
      {
       "typ": "frei",
-      "name": "je sechs und sieben Würfel für zwei Vergleichsgebäude"
+      "name": "zwei Vergleichsgebäude aus 4 und 5 großen Würfeln"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Tafelbild"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Lösungen"
      }
     ],
-    "kommentar": "Zwei gebaute Gebäude, die von vorne gleich aussehen, zeigen den versteckten Würfel zum Anfassen [[pkckbau 3]]. Der Merksatz entsteht aus dem Vergleich."
+    "kommentar": "Zwei gebaute Gebäude, die von vorne gleich aussehen, machen den verdeckten Würfel anfassbar. Die Frage wird an einem Fall gestellt, den die Kinder noch nicht gebaut gesehen haben, so ist es eine Anwendung und kein Wiedererkennen."
    },
    {
     "phase": "Reflexion",
@@ -242,19 +269,24 @@
      3,
      4
     ],
-    "lehrer": "Fragt: „Wann hat euer Partner das Gebäude richtig nachgebaut? Wann nicht?“\nLässt ein Paar mit Fehler den Plan an der Tafel zeigen und die Stelle suchen.\nDaumenprobe: „Ich kann einen Bauplan so schreiben, dass mein Partner richtig baut.“\nZeigt ein neues Gebäude mit einem verdeckten Würfel: „Was sagst du jetzt, wenn ich frage: Wie viele sind es?“",
+    "lehrer": "Fragt: „Wann hat euer Partner das Gebäude richtig nachgebaut? Wann nicht?“\nLässt ein Paar mit Fehler den Plan an der Tafel zeigen und die Stelle suchen.\nDaumenprobe: „Ich kann einen Bauplan so schreiben, dass mein Partner richtig baut.“\nZeigt noch einmal das Gebäude vom Anfang nur von vorne: „Was sagst du jetzt, wenn ich frage: Wie viele sind es?“",
     "kinder": "Berichten, was geklappt hat und wo sie vorne und hinten verwechselt haben.\nSuchen den Fehler im gezeigten Plan.\nSchätzen sich mit dem Daumen ein.\nAntworten: „Das kann ich aus dem Bild nicht sicher sagen, ich brauche den Plan.“",
     "medien": [
      {
       "typ": "frei",
-      "name": "ein neues Gebäude mit einem verdeckten Würfel, Tafel"
+      "name": "das Gebäude vom Einstieg"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Tafelbild"
      }
     ],
     "kommentar": "Das Gespräch über Fehler macht die Schwierigkeit sichtbar, dass die Zahlen im Plan übereinander stehen, die Würfel aber hintereinander liegen [[pkckbau 4]]."
    }
   ],
-  "material": "Für die Lehrkraft: Drehteller, 13 große Würfel, Bauunterlage, ein zweites Gebäude für die Reflexion, Timer\nJe Paar: 20 Holzwürfel gleicher Größe, Bauunterlage mit 3 mal 3 Feldern (Gitter in Würfelgröße), Sichtschutz, Papier für eigene Baupläne\nJe Kind: Baublatt, Bauplanblatt, Forscherblatt",
-  "notizen": "Didaktischer Schwerpunkt\n– Eine Einsicht: Die Zahl im Kästchen sagt, wie viele Würfel dort übereinander stehen. So wird auch ein verdeckter Würfel sichtbar.\n– Die Kinder bauen selbst, schreiben Pläne für ein anderes Kind und prüfen am Ergebnis.\n– Seitenansichten und Schrägbilder zeichnen gehören in spätere Stunden.\n\nDifferenzierung\n– Basis: kleine Gebäude aus Aufgabe 1, Nachbauen beim Planschreiben, bei Architekt und Baumeister höchstens sechs Würfel.\n– Erweitert: Gebäude mit drei Reihen, eigene Gebäude aus zehn Würfeln, zwei passende Pläne erklären.\n– Sprache: Die Wörter Bauplan, übereinander, hintereinander, verdeckt hängen mit Zeichnung an der Tafel.\n– Partnerkinder mit unterschiedlichem Stand wechseln sich mit Architekt und Baumeister ab.\n\nWenn die Zeit knapp wird\n– Architekt und Baumeister wird nur einmal gespielt. Die Frage mit zwei Bauplänen bleibt.",
+  "material": "Lehrkraft: 16 große Würfel, Drehteller, 1 Bauunterlage, Timer\nJe Paar: 20 Holzwürfel gleicher Größe, 1 Bauunterlage mit 3 mal 3 Feldern (Gitter in Würfelgröße), 1 Buch als Sichtschutz, 2 Blätter Papier",
+  "notizen": "Plan B\n– Kein Drehteller: Das Gebäude steht auf einem Karton, der gedreht wird.\n– Zeitnot: Architekt und Baumeister nur einmal spielen. Der Vergleich der zwei Pläne bleibt.\nErwartete Ergebnisse\n– Am Anfang werden 5 bis 7 Würfel geschätzt.\n– Fast alle bauen die Gebäude aus Aufgabe 1 richtig. Beim Planschreiben werden hinten und vorne öfter vertauscht.\n– Bei „Welche Pläne passen?“ kreuzen viele zuerst nur einen Plan an.\nSicherheit\n– Würfel werden nicht geworfen. Heruntergefallene sofort aufheben.\nOrganisation\n– Unterschiedlich starke Kinder als Paar, die Rollen wechseln.",
   "sachanalyse": "Bauen mit Würfeln\n– Zum Bauen gehören Zusammensetzen, Ordnen, Umordnen und Zählen, manche Kinder arbeiten bald in der Vorstellung [[pkckbau 2]]\n– Die Schwierigkeit hängt von Würfelzahl, Stockwerken, Reihen und verdeckten Würfeln ab [[pkckbau 3]]\n– Vorlagen zum Nachbauen sind Gebäude, Zeichnung, Schrägbild oder Bauplan [[pkckbau 3]]\n– Bauregeln wie „Fläche an Fläche“ und „Kante an Kante“ machen die Gebäude vergleichbar [[pkckbau 2, 8]]\n– Eine Bauunterlage mit Gitter begrenzt die Fläche und hilft, die Regeln einzuhalten [[pkckbau 2, 8]]\nDer Bauplan\n– Bauanleitungen in Worten sind aufwendig und oft mehrdeutig, ein einheitlicher Bauplan ist einfacher [[pkcwg3 2]]\n– Die Quadrate zeigen den Grundriss, die Zahlen die Anzahl der Würfel übereinander [[pkcwg3 2]]\n– Schwierig ist, dass die Zahlen übereinander stehen, die Würfel aber hintereinander liegen [[pkckbau 4]]\nVerdeckte Würfel und Sprache\n– Aus einem Bild kann es mehrere Antworten zur Würfelzahl geben, weil Würfel verdeckt sein können [[pkcgag 37]]\n– Seitenansichten geben je nach Gebäude nicht eindeutig Auskunft über den Aufbau [[pkcksei 6]]\n– „Daneben“ ist in Bauanleitungen zu ungenau, die Stelle muss genau genannt werden [[pkckbes 4]]",
   "lernvoraussetzungen": "Die Kinder haben in der Schuleingangsphase frei und nach Vorbild mit Würfeln gebaut und verwenden oben, unten, vor und hinter. Sie zählen sicher. Der Bauplan ist neu.",
   "lv": {
@@ -332,7 +364,76 @@
    "Der Schüler kann zu einem gezeichneten oder selbst gebauten Würfelgebäude vollständig den Bauplan aufschreiben.",
    "Der Schüler kann als Architekt und Baumeister mit Sichtschutz zuverlässig das nachgebaute Gebäude mit dem eigenen Bauplan vergleichen.",
    "Der Schüler kann am Beispiel des versteckten Würfels mit den Wörtern „Bauplan“, „verdeckt“ und „übereinander“ begründen, warum ein Bild allein die Anzahl der Würfel nicht sicher verrät."
-  ]
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Gebäude für den Einstieg",
+    "art": "text",
+    "text": "Vorne ist die Seite, an der die Kinder sitzen.\nhintere Reihe: 1, 1\nvordere Reihe: 3, 2\nZusammen 7 Würfel. Die Kinder sitzen so tief, dass sie die hintere Reihe nicht sehen."
+   },
+   {
+    "id": "k2",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Bauplan (vorne ist unten)\n\n   1   1\n   3   2\n\nWortspeicher: der Bauplan, übereinander, hintereinander, verdeckt\n\nMerksatz: Ein Bild kann Würfel verstecken. Der Bauplan nennt jeden."
+   },
+   {
+    "id": "k3",
+    "name": "Lösungen",
+    "art": "text",
+    "text": "Blatt „Nach Plan bauen“: 1a) 6 Würfel, 1b) 5 Würfel, 2) 9 Würfel.\nBlatt „Schreibe den Bauplan“ (hinten / Mitte / vorne): 1a) 2 1 1 / 1 1 (6 Würfel), 1b) 3 2 / 2 1 (8), 2) 3 2 1 / 2 1 1 / 1 (11).\nBlatt „Welche Pläne passen?“: a) der erste und der zweite Plan (6 und 7 Würfel), b) der erste und der dritte Plan (4 und 5 Würfel)."
+   }
+  ],
+  "vorher": [
+   {
+    "t": "Das Gebäude für den Einstieg mit 7 großen Würfeln probeweise bauen und aus der Sitzhöhe der Kinder ansehen: Die hintere Reihe darf nicht zu sehen sein",
+    "tage": 2
+   },
+   {
+    "t": "Für die Sicherung zwei Gebäude zu b) des Forscherblatts aus großen Würfeln bauen: eines mit 5 Würfeln (vorne 2 und 2, hinten links 1), eines mit 4 Würfeln (nur vorne 2 und 2)",
+    "tage": 1
+   },
+   {
+    "t": "Drei Blätter kopieren, je Paar 20 Holzwürfel, Bauunterlage und ein Buch als Sichtschutz richten",
+    "tage": 1
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Das Versteck-Gebäude",
+   "min": 6,
+   "soz": [
+    "pa"
+   ],
+   "ort": "Tischgruppen",
+   "methoden": [
+    "Erkunden"
+   ],
+   "tz": [
+    4,
+    2
+   ],
+   "lehrer": "Sagt: „Baut ein Gebäude, bei dem man von vorne mindestens zwei Würfel nicht sieht. Schreibt den Bauplan.“\nFragt: „Wo muss ein Würfel stehen, damit er sich verstecken kann?“",
+   "kinder": "Bauen, gehen zum Prüfen in die Hocke und sehen von vorne.\nSchreiben den Plan.\nSagen: „Hinten, und vorne muss es mindestens genauso hoch sein.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "je Paar 20 Würfel, Bauunterlage, Papier"
+    }
+   ],
+   "kommentar": "Lohnt sich für Paare, die alle Aufgaben gelöst haben. Sie drehen die Frage um und erzeugen selbst verdeckte Würfel; dabei finden sie die Bedingung dafür."
+  },
+  "dida": {
+   "exemplar": "Am verdeckten Würfel erfahren die Kinder, dass ein Bild eines Körpers nicht alles verrät und dass eine Darstellung mit vereinbarten Regeln die Lücke schließt. So arbeitet jeder Plan, vom Grundriss bis zur Bauzeichnung. Der Bauplan mit Zahlen ist dafür die einfachste Form.",
+   "gegenwart": "Drittklässler bauen mit Klötzen und Steckbausteinen nach Anleitungen, die Schritt für Schritt Bilder zeigen. Sie kennen den Ärger, wenn auf einem Bild hinten etwas nicht zu erkennen ist. Dass man Höhen auch als Zahlen aufschreiben kann, ist für die meisten neu.",
+   "zukunft": "Baupläne sind die Brücke zu Ansichten, Schrägbildern und Rauminhalt: Wer die Zahlen in den Kästchen addiert, zählt schon Einheitswürfel. In Klasse 4 werden Ansichten zugeordnet und Körper in der Vorstellung gedreht.",
+   "struktur": "Der Grundriss sagt, wo gebaut wird, die Zahl sagt, wie hoch. Beides zusammen legt ein Gebäude ohne Überhänge eindeutig fest, ein einzelnes Bild dagegen nicht. Die Würfelzahl ist die Summe aller Zahlen im Plan.",
+   "zugang": "Die Schätzfrage mit dem unsichtbaren Rest erzeugt Widerspruch, der sich beim Drehen auflöst. Der Telefonauftrag macht das Problem zum Aufschreiben: Worte reichen nicht. Danach ist der Bauplan eine Antwort und keine Vorschrift.",
+   "reduktion": "Gebaut wird nur auf drei mal drei Feldern und ohne Überhänge und Brücken, denn die kann ein Bauplan nicht darstellen. Schrägbilder lesen die Kinder, zeichnen sie aber nicht. „Verdeckt“ meint hier: aus dieser Blickrichtung nicht zu sehen.",
+   "methodik": "Erst wird nach Plan gebaut, dann der Plan zum Bild geschrieben und erst zuletzt für ein anderes Kind: Jeder Schritt braucht mehr Eigenes. Der Baumeister prüft den Plan durch sein Bauwerk, die Lehrkraft muss nicht jeden Plan kontrollieren. Die Frage nach zwei passenden Plänen kommt nach dem Bauen, weil die Kinder dann wissen, wie leicht ein Würfel hinten verschwindet.",
+   "diff": "Alle bauen nach Plan, schreiben Pläne und tauschen die Rollen. Basis hat kleine Gebäude mit höchstens zwei Reihen und darf jedes Bild nachbauen. Erweitert sagt die Würfelzahl voraus und baut mit zehn Würfeln. Die Lehrkraft entscheidet nach Aufgabe 1: Wer vorne und hinten vertauscht, baut auch bei den Plänen erst nach.",
+   "schwierig": "Zahlen im Plan stehen übereinander, die Würfel aber hintereinander: Den Plan flach unter das Gebäude legen und „vorne“ markieren. Zwei Kinder sitzen verschieden zum Plan: Sie setzen sich nebeneinander und drehen die Unterlage nicht. Bei „Welche Pläne passen?“ wird nur ein Plan angekreuzt: Die Frage „Kann hinten noch etwas stehen?“ und Nachbauen beider Pläne."
+  }
  },
  "blaetter": [
   {
@@ -341,7 +442,8 @@
    "s": {
     "titel": "Nach Plan bauen",
     "groesse": 14,
-    "lin": "3"
+    "lin": "3",
+    "klasse": "3"
    },
    "bs": [
     {
@@ -555,11 +657,12 @@
    "s": {
     "titel": "Schreibe den Bauplan",
     "groesse": 14,
-    "lin": "3"
+    "lin": "3",
+    "klasse": "3"
    },
    "bs": [
     {
-     "anw": "Schreibe den Bauplan. Baue, wenn du unsicher bist.",
+     "anw": "Schreibe den Bauplan. Kein Würfel ist versteckt. Baue, wenn du unsicher bist.",
      "modus": "bauplan",
      "feld": "3",
      "n": 2,
@@ -769,7 +872,8 @@
    "s": {
     "titel": "Welche Pläne passen?",
     "groesse": 14,
-    "lin": "3"
+    "lin": "3",
+    "klasse": "3"
    },
    "bs": [
     {
@@ -921,7 +1025,7 @@
      "anw": "Warum passen bei beiden Gebäuden zwei Pläne?",
      "loesung": "Ein Würfel hinten kann von vorne verdeckt sein. Im Bild sieht man nicht, ob er da ist.",
      "niveau": 3,
-     "z": 3,
+     "z": 5,
      "lin": "",
      "typ": "aufgabe"
     }

@@ -121,7 +121,11 @@
     "medien": [
      {
       "typ": "frei",
-      "name": "zerlesenes Taschenbuch mit losen Seiten, altes fadengeheftetes Buch"
+      "name": "zerlesenes Taschenbuch mit losen Seiten"
+     },
+     {
+      "typ": "frei",
+      "name": "altes fadengeheftetes Buch"
      }
     ],
     "kommentar": "Das auseinanderfallende Buch ist den Kindern vertraut und stellt sofort die Frage nach dem Zusammenhalt. Die Regel schützt die Bücher der Schule."
@@ -145,7 +149,12 @@
     "medien": [
      {
       "typ": "frei",
-      "name": "je Gruppe Buch K und Buch F, eine Lupe, Wortkarten"
+      "name": "je Gruppe Buch K und Buch F, 1 Lupe"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Wortkarten Buchteile"
      }
     ],
     "kommentar": "Die Kinder gewinnen die Fachwörter am wirklichen Gegenstand. Der Blick in die Mitte einer Lage macht die Heftung sichtbar, die von außen verborgen ist.",
@@ -157,6 +166,16 @@
      "Fertig, wenn jede Karte an einem Teil liegt oder am Rand, weil ihr nichts gefunden habt.",
      "Die andere Zweiergruppe zeigt jeden Fund noch einmal.",
      "Buch K und Buch F untersuchen"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Legt die Karten Buchdeckel, Buchrücken und Buchblock nach der Zeichnung auf die Teile und spricht das Wort dazu."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Legt alle Karten, sucht zu Faden, Leim und Lage eine Fundstelle und vermutet, was beim Herstellen zuerst kam."
+     }
     ]
    },
    {
@@ -174,12 +193,17 @@
     "tz": [
      2
     ],
-    "lehrer": "Macht vor: ein Blatt nahe am Rücken fassen und gleichmäßig ziehen, ohne zu reißen.\nImpuls: „Erst vermuten: Welche Seite kommt leichter heraus?“\nLässt je Buch ein Blatt prüfen und dann im Buch F nachsehen, was mit dem Blatt verbunden ist.\nFragt: „Ein Kochbuch wird hundertmal aufgeschlagen. Welche Bindung wünscht ihr ihm?“",
+    "lehrer": "Macht vor: ein Blatt nahe am Rücken fassen und gleichmäßig ziehen, nicht ruckartig.\nImpuls: „Erst vermuten: Welche Seite kommt leichter heraus?“\nLässt je Buch ein Blatt prüfen Reißt in Buch F das Papier ein, fragt: „Was hat gehalten, der Faden oder das Papier?“\nLässt dann im Buch F nachsehen, was mit dem Blatt verbunden ist.\nFragt: „Ein Kochbuch wird hundertmal aufgeschlagen. Welche Bindung wünscht ihr ihm?“",
     "kinder": "Vermuten per Fingerzeig auf K oder F.\nEin Kind hält das Buch, ein anderes zieht. Bei F zieht ein drittes Kind an einem zweiten Blatt.\nBeschreiben, zum Beispiel „Das Blatt aus K ist ganz herausgegangen. Das Blatt aus F hängt mit dem Faden am Partnerblatt.“\nDenken erst allein, dann zu zweit über das Kochbuch nach.",
     "medien": [
      {
       "typ": "frei",
-      "name": "dieselben Bücher"
+      "name": "die Bücher K und F der Gruppe"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Satzanfänge"
      }
     ],
     "kommentar": "Am eigenen Ziehen wird der Unterschied spürbar. Die Vermutung vorher sorgt dafür, dass die Kinder gezielt beobachten. Die Kochbuchfrage verlangt eine Folgerung aus dem Befund.",
@@ -209,12 +233,17 @@
      1,
      2
     ],
-    "lehrer": "Gibt je Gruppe ein A3-Blatt und den Klebestift. Auftrag: „Legt Buch F aufgeklappt auf das Blatt und klebt das gelöste Blatt aus Buch K daneben. Zieht zu jedem Teil einen Strich und schreibt den Namen dazu. Unten steht euer Kochbuch-Rat.“\nFragt: „Was wurde beim Herstellen zuerst gemacht, was zuletzt? Nummeriert eure Vermutung.“\nSammelt die Reihenfolge an der Tafel (siehe Notizen) und klärt Streitfälle am Buch: „Kann man den Faden noch durchziehen, wenn der Deckel schon klebt?“",
+    "lehrer": "Gibt je Gruppe ein A3-Blatt und den Klebestift. Auftrag: „Legt Buch F aufgeklappt auf das Blatt und klebt das gelöste Blatt aus Buch K daneben. Zieht zu jedem Teil einen Strich und schreibt den Namen dazu. Unten steht euer Kochbuch-Rat.“\nFragt: „Was wurde beim Herstellen zuerst gemacht, was zuletzt? Nummeriert eure Vermutung.“\nSammelt die Reihenfolge an der Tafel und klärt Streitfälle am Buch: „Kann man den Faden noch durchziehen, wenn der Deckel schon klebt?“",
     "kinder": "Teilen sich die Arbeit: Teile auflegen, beschriften, Nummern schreiben, Rat formulieren.\nVermuten: falten, nähen, leimen, Deckel ankleben.\nBegründen, zum Beispiel „Zuerst nähen, sonst kommt man nicht mehr in die Mitte.“",
     "medien": [
      {
       "typ": "frei",
-      "name": "je Gruppe ein A3-Blatt, Klebestift, Filzstift"
+      "name": "je Gruppe 1 A3-Blatt, 1 Klebestift, 1 Filzstift"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Lösung Herstellung"
      }
     ],
     "kommentar": "Aus dem zerlegten Buch wird eine Ordnung. Die Reihenfolge ist eine Schlussfolgerung aus dem Befund und wird am Gegenstand geprüft, bevor sie gesichert wird.",
@@ -245,11 +274,20 @@
      3
     ],
     "lehrer": "Zählt die Nadeln sichtbar aus und erinnert: „Die Nadel wandert nie durch die Luft. Sie steckt im Heft oder im Korken.“\nMacht den Weg groß an zwei Bogen Tonkarton mit Kordel vor: Mitte hinaus, oben hinein, unten hinaus, Mitte hinein, Knoten.\nFragt nach jedem Stich: „Bist du jetzt innen oder außen?“\nHilft beim Knoten und zeigt bei lockerem Faden, wie man ihn in Falzrichtung nachzieht.",
-    "kinder": "Legen die vier vorgefalteten Blätter ineinander, Löcher auf Löcher, und prüfen die Lage an der Wegkarte.\nHeften in vier Stichen, sagen dabei „innen“ oder „außen“ und ziehen den Faden fest.\nDas Nachbarkind hält das Heft beim Knoten und prüft die Schüttelprobe.\nSichere Kinder lochen mit der Schablone eine zweite Lage, heften sie und binden beide zusammen. Danach helfen sie durch Zeigen, nicht durch Übernehmen.",
+    "kinder": "Legen die vier vorgefalteten Blätter ineinander, Löcher auf Löcher, und prüfen die Lage an der Wegkarte.\nHeften in vier Stichen, sagen dabei „innen“ oder „außen“ und ziehen den Faden fest.\nDas Nachbarkind hält das Heft beim Knoten und macht danach die Schüttelprobe.\nWer fertig ist, schreibt seinen Namen auf die erste Seite und zeigt anderen den Weg nur mit dem Finger.",
     "medien": [
      {
       "typ": "frei",
-      "name": "je Kind vier gefaltete A5-Blätter mit drei vorgestochenen Löchern, Faden, stumpfe Stopfnadel, Korken; Wegkarte; Kordel und zwei Bogen Tonkarton zum Vormachen"
+      "name": "je Kind Blätter, Faden, Nadel, Korken"
+     },
+     {
+      "typ": "frei",
+      "name": "Kordel und 2 Bogen Tonkarton zum Vormachen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Wegkarten"
      }
     ],
     "kommentar": "Das Heften ist kurz genug, dass jedes Kind fertig wird, und zeigt genau das Prinzip aus Buch F. Die vorgestochenen Löcher lenken die Aufmerksamkeit auf den Fadenweg.",
@@ -261,6 +299,16 @@
      "Fertig, wenn der Knoten hält und beim Schütteln kein Blatt herausfällt.",
      "Macht gegenseitig die Schüttelprobe und zählt 16 Seiten.",
      "Eigenes Heft"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Heftet die vorgelochte Lage nach der Wegkarte mit den farbigen Löchern. Das Nachbarkind hält beim Knoten."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Heftet ebenso, locht dann eine zweite Lage mit der Schablone, heftet sie und verbindet beide: einen kurzen Faden oben unter den Außenstich beider Lagen führen und fest verknoten, unten ebenso."
+     }
     ]
    },
    {
@@ -308,14 +356,23 @@
     "medien": [
      {
       "typ": "frei",
-      "name": "Taschenbuch vom Anfang, Lesegerät oder Bild eines Lesegeräts"
+      "name": "zerlesenes Taschenbuch"
+     },
+     {
+      "typ": "frei",
+      "name": "Lesegerät oder Bild davon"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Tafelbild"
      }
     ],
     "kommentar": "Die Kinder übertragen den Befund auf das Buch vom Anfang und bewerten Handarbeit und Gerät. Die Daumenprobe zeigt, wer die Erklärung noch am Heft braucht."
    }
   ],
-  "material": "Je Gruppe (6 Gruppen): Buch K (ausgemustertes geklebtes Taschenbuch), Buch F (ausgemustertes Buch mit Fadenheftung), 1 Lupe, 1 A3-Blatt, 1 Klebestift, 1 Filzstift, 1 Satz Wortkarten\nWortkarten (9 Stück): „Buchdeckel“, „Buchrücken“, „Buchblock“, „Lage“, „Faden“, „Leim“, „Klammer“, „Stoffstreifen“, „Lesebändchen“; auf der Rückseite je eine kleine Skizze\nJe Kind: 4 weiße Blätter A5, zur Mitte vorgefaltet, mit 3 vorgestochenen Löchern im Falz, 1 Faden (Zwirngarn, 50 cm), 1 stumpfe Stopfnadel, 1 Korken, 1 Wegkarte\nWegkarte (A6): Heft von außen und innen mit Loch 1 oben (rot), Loch 2 Mitte (blau), Loch 3 unten (grün); darunter „Start innen bei 2, hinausstechen. Bei 1 hinein. Innen bis 3, dort hinaus. Bei 2 hinein. Innen verknoten.“\nErweitert: 4 weitere A5-Blätter, Lochschablone, Filzunterlage, dicke Nadel zum Vorstechen, 2 Fäden (je 25 cm)\nLehrkraft: zerlesenes Taschenbuch, altes fadengeheftetes Buch, 2 Bogen Tonkarton mit Löchern, Kordel, Lesegerät oder Bild davon, 6 Ersatzblätter-Sätze\nVorher: An jedem Buch den Deckel an einem Falz einschneiden, sodass man auf den Rücken sieht. Löcher vorstechen (2 cm, 7,4 cm und 12,8 cm von oben bei 14,8 cm Höhe). Zupfprobe an einem Exemplar ausprobieren: Das Blatt aus K muss sich ganz lösen, das Blatt aus F muss deutlich besser halten.",
-  "notizen": "Didaktischer Schwerpunkt\n– Die Kinder schließen vom Befund am Buch auf den Bau: Buchblock, Deckel, Rücken; genähte Lagen halten anders als geklebte Blätter.\n– Untersucht wird zuerst, gebaut danach. Das Heft ist die Probe, ob der Fadenweg durchschaut ist.\n– Nicht jedes feste Buch ist fadengeheftet: vor der Stunde in der Mitte der Lagen nach Faden suchen.\n\nHerstellung an der Tafel\n– 1 Blätter falten und zu Lagen legen.\n– 2 Lagen mit Faden heften.\n– 3 Rücken des Buchblocks leimen.\n– 4 Deckel und Rücken aus Pappe beziehen.\n– 5 Buchblock in den Einband kleben.\n– Buch K: Blätter stapeln, am Rücken leimen, Umschlag ankleben.\n\nErwartete Befunde\n– Buch K: harter Leim am Rücken, einzelne Blätter, kein Faden.\n– Buch F: Lagen, Faden in der Mitte jeder Lage, Leim, oft ein Stoffstreifen am Rücken.\n– Karten ohne Fund (oft „Klammer“) kommen an den Rand. Das ist auch ein Ergebnis.\n– Kochbuch-Rat: fadengeheftet, weil der Faden durch den Falz geht und die Blätter nicht nur am Leim hängen.\n\nFadenweg zum Nachlesen\n– Innen an Loch 2 beginnen und hinausstechen, 8 cm Faden innen stehen lassen.\n– Außen zu Loch 1, hinein. Innen an Loch 2 vorbei zu Loch 3, hinaus.\n– Außen zu Loch 2, hinein. Die Enden liegen links und rechts vom langen Faden und werden darüber verknotet.\n\nDifferenzierung\n– Basis: Wortkarten den Teilen zuordnen, Löcher sind gelocht und auf der Wegkarte farbig.\n– Erweitert: Karten „Faden“, „Leim“, „Lage“ erklären; zweite Lage selbst mit Schablone lochen und heften. Dann beide aufeinanderlegen, einen Faden oben unter dem Außenstich der ersten und der zweiten Lage durchführen, fest verknoten, unten ebenso.\n– Alle heften selbst und erklären am eigenen Heft.\n\nSicherheit\n– Nadeln ausgezählt ausgeben und zurückzählen, sie stecken im Heft oder im Korken.\n– Die Bücher schneidet nur die Lehrkraft vorher ein, kein Messer in Kinderhand.\n– Keine Bücher mit Schimmel oder Modergeruch verwenden. Vorgestochen wird nur auf der Filzunterlage.\n\nWenn die Zeit knapp wird\n– Ausstellungsgang streichen, die Erklärung am Heft in die Reflexion holen.\n– Beim Schaubild die Nummern nur mündlich sammeln.",
+  "material": "Je Gruppe (6): Buch K, Buch F, 1 Lupe, 1 A3-Blatt, 1 Klebestift, 1 Filzstift\nJe Kind: 4 vorgefaltete A5-Blätter mit 3 Löchern, 50 cm Zwirngarn, 1 stumpfe Stopfnadel, 1 Korken\nErweitert: 4 weitere A5-Blätter, Lochschablone, Filzunterlage, dicke Nadel, 3 Fäden (50 cm, 2 × 15 cm)\nLehrkraft: zerlesenes Taschenbuch, altes fadengeheftetes Buch, 2 Bogen Tonkarton mit Löchern, Kordel, Lesegerät oder Bild davon\nReserve: je Paar 1 weiteres Buch aus der Klassenbücherei",
+  "notizen": "Plan B\n– Weniger als 6 fadengeheftete Bücher: je zwei Gruppen teilen ein Buch F und tauschen mit Buch K.\n– Nicht jedes feste Buch ist genäht. Ohne Faden zählt es als Buch K.\n– Zeit knapp: Ausstellungsgang streichen, die Erklärung am Heft in die Reflexion holen.\nErwartete Befunde\n– Buch K: Leim am Rücken, einzelne Blätter, kein Faden.\n– Buch F: Lagen, Faden in der Mitte jeder Lage, Leim, oft ein Stoffstreifen am Rücken.\n– Karten ohne Fund (meist „Klammer“) kommen an den Rand.\n– Kochbuch: fadengeheftet, weil die Blätter nicht nur am Leim hängen.\nSicherheit\n– Nadeln abgezählt ausgeben und zurückzählen, sie stecken im Heft oder im Korken.\n– Bücher schneidet nur die Lehrkraft vorher ein. Vorgestochen wird nur auf der Filzunterlage.\n– Nur die ausgemusterten Bücher werden geöffnet.",
   "sachanalyse": "Vom Heft zum Buchblock\n– Vier gemeinsam in der Mitte gefaltete A5-Blätter ergeben ein kleines Heft mit 16 Seiten [[upb 2]]\n– Die Hefte werden an markierten Stellen mit einer Stopfnadel auf einer Filzunterlage gelocht [[upb 3]]\n– Beim Nähen wird der Faden festgezogen [[upb 4]]\n– Immer wieder wird ein neues Heft angelegt und mit Nadel und Faden verbunden [[upb 5]]\n– Liegen die Hefte verdreht, hilft eine Orientierungslinie auf dem Rücken [[upb 3–5]]\nDeckel und Block\n– Die Buchdeckel werden etwas größer als der Buchblock angelegt, mit etwa 5 mm Rand an zwei Seiten [[upb 6]]\n– Buchdeckel und Buchblock werden durch Kleben verbunden [[upb 9]]\n– Läuft Leim daneben, kleben Seiten zusammen, deshalb bekommt nur die oberste Lage Leim [[upb 9]]\nBuch, Technik und Sicherheit\n– Traditionelle und moderne Fertigungsmethoden von Büchern lassen sich vergleichen [[upb 1]]\n– Handgefertigte Bücher und digitale Medien wie Lesegeräte haben Vor- und Nachteile, die Kinder bewerten können [[upb 1]]\n– Vor der Arbeit mit der Nähnadel werden Sicherheitshinweise vermittelt [[upb 1, 2]]",
   "lernvoraussetzungen": "Die Kinder benutzen täglich Bücher und Hefte und haben schon Papier gefaltet. Von innen haben die meisten ein Buch noch nicht angesehen. Das Arbeiten mit Nadel und Faden ist unterschiedlich geübt.",
   "lv": {
@@ -385,7 +442,149 @@
    "Die Schülerinnen und Schüler können mit der Zupfprobe an einem geklebten und einem genähten Buch in eigenen Worten die beiden Bindungen vergleichen.",
    "Die Schülerinnen und Schüler können mit Hilfe des geöffneten Buches als Vorbild so fest, dass keine Seite herausfällt, eine Lage aus vier gefalteten Blättern durch drei Löcher heften.",
    "Die Schülerinnen und Schüler können am eigenen Heft mit dem Finger am Faden erklären, wie der Faden die Blätter zusammenhält."
-  ]
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Wortkarten Buchteile",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Buchdeckel",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 66' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><path d='M22 14h48v46H22z' fill='white'/><path d='M22 14l8-8h48l-8 8M70 60l8-8V6'/><path d='M22 14h48v46H22z' fill='#888'/></svg>"
+     },
+     {
+      "v": "Buchrücken",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 66' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><path d='M22 14h48v46H22z' fill='white'/><path d='M22 14l8-8h48l-8 8M70 60l8-8V6'/><path d='M22 14l8-8v0M22 14v46M22 14h8v46h-8z' fill='#888'/></svg>"
+     },
+     {
+      "v": "Buchblock",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 66' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><path d='M22 14h48v46H22z' fill='white'/><path d='M22 14l8-8h48l-8 8M70 60l8-8V6'/><path d='M22 14l8-8h48l-8 8zM70 14l8-8v46l-8 8z' fill='#888'/><path d='M74 14v42'/></svg>"
+     },
+     {
+      "v": "Lage",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 66' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><path d='M10 50L50 38l40 12M10 40l40-12 40 12M10 30l40-12 40 12'/><path d='M10 30l40-12 40 12' stroke-width='5'/></svg>"
+     },
+     {
+      "v": "Faden",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 66' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><path d='M15 56L50 46l35 10V16L50 6 15 16zM50 6v40'/><path d='M50 12v28' stroke-width='5' stroke-dasharray='6 4'/></svg>"
+     },
+     {
+      "v": "Leim",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 66' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><path d='M38 24h24v36H38z'/><path d='M43 24l3-12h8l3 12' fill='#888'/><path d='M38 36h24'/></svg>"
+     },
+     {
+      "v": "Klammer",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 66' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><path d='M15 56L50 46l35 10V16L50 6 15 16zM50 6v40'/><path d='M46 16h8M46 34h8' stroke-width='6'/></svg>"
+     },
+     {
+      "v": "Stoffstreifen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 66' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><path d='M25 10h50v48H25z'/><path d='M38 10h24v48H38z' fill='#ddd'/><path d='M38 20h24M38 30h24M38 40h24M38 50h24M46 10v48M54 10v48' stroke-width='1'/></svg>"
+     },
+     {
+      "v": "Lesebändchen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 66' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><path d='M22 14h48v46H22z' fill='white'/><path d='M22 14l8-8h48l-8 8M70 60l8-8V6'/><path d='M56 10v54l5-6 5 6V10' fill='#888'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Wegkarten: So läuft der Faden",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 24,
+    "liste": [
+     {
+      "v": "Innen beginnen. Raus bei 2, rein bei 1, raus bei 3, rein bei 2. Innen knoten.",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='10 0 170 80' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><g><path d='M20 4h60v62H20z'/><path d='M50 4v62' stroke-dasharray='3 3'/><path d='M50 35V14M50 56V35' stroke-width='3'/><circle cx='50' cy='14' r='5' fill='#c00' stroke='none'/><text x='62' y='17' font-size='10' font-family='Arial' text-anchor='middle' fill='black' stroke='none'>1</text><circle cx='50' cy='35' r='5' fill='#06c' stroke='none'/><text x='62' y='38' font-size='10' font-family='Arial' text-anchor='middle' fill='black' stroke='none'>2</text><circle cx='50' cy='56' r='5' fill='#080' stroke='none'/><text x='62' y='59' font-size='10' font-family='Arial' text-anchor='middle' fill='black' stroke='none'>3</text></g><g transform='translate(90 0)'><path d='M20 4h60v62H20z'/><path d='M50 4v62' stroke-dasharray='3 3'/><path d='M50 14v42' stroke-width='3'/><path d='M50 35l-12 6M50 35l12 6' stroke-width='2'/><circle cx='50' cy='14' r='5' fill='#c00' stroke='none'/><text x='62' y='17' font-size='10' font-family='Arial' text-anchor='middle' fill='black' stroke='none'>1</text><circle cx='50' cy='35' r='5' fill='#06c' stroke='none'/><text x='62' y='38' font-size='10' font-family='Arial' text-anchor='middle' fill='black' stroke='none'>2</text><circle cx='50' cy='56' r='5' fill='#080' stroke='none'/><text x='62' y='59' font-size='10' font-family='Arial' text-anchor='middle' fill='black' stroke='none'>3</text></g><text x='50' y='77' font-size='10' font-family='Arial' text-anchor='middle' fill='black' stroke='none'>außen</text><text x='140' y='77' font-size='10' font-family='Arial' text-anchor='middle' fill='black' stroke='none'>innen</text></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Tafelbild und Satzanfänge",
+    "art": "text",
+    "text": "So ist ein Buch gebaut\nBuchdeckel · Buchrücken · Buchblock · Lage\n\nBeim geklebten Buch …\nBeim genähten Buch …\nIn ein Kochbuch gehört …, weil …\nMein Heft hält, weil der Faden …"
+   },
+   {
+    "id": "k4",
+    "name": "Lösung: Herstellung eines Buches",
+    "art": "text",
+    "text": "1 Blätter falten und zu Lagen legen.\n2 Die Lagen mit Faden heften.\n3 Den Rücken des Buchblocks leimen.\n4 Deckel und Rücken aus Pappe beziehen.\n5 Den Buchblock in den Einband kleben.\n\nGeklebtes Buch: Blätter stapeln, am Rücken leimen, Umschlag ankleben."
+   }
+  ],
+  "vorher": [
+   {
+    "t": "6 ausgemusterte geklebte Taschenbücher (Buch K) und 6 ausgemusterte fadengeheftete Bücher (Buch F) sammeln, zum Beispiel aus Bibliothek oder Elternschaft. In der Mitte der Lagen nach Faden suchen.",
+    "tage": 21
+   },
+   {
+    "t": "Zupfprobe an einem Exemplar ausprobieren: Das Blatt aus K muss sich ganz lösen, das Blatt aus F deutlich besser halten.",
+    "tage": 7
+   },
+   {
+    "t": "An jedem Buch den Deckel an einem Falz einschneiden, sodass man auf den Rücken sieht. Schimmlige Bücher aussortieren.",
+    "tage": 2
+   },
+   {
+    "t": "Je Kind 4 Blätter A5 quer zur langen Seite falten und 3 Löcher vorstechen, 2 cm, 7,4 cm und 12,8 cm von oben, dazu 6 Ersatzsätze",
+    "tage": 1
+   },
+   {
+    "t": "Wortkarten und Wegkarten drucken und schneiden, Fäden auf 50 cm schneiden",
+    "tage": 1
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Geklebt oder geheftet?",
+   "min": 6,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Erkunden",
+    "Unterrichtsgespräch"
+   ],
+   "tz": [
+    2,
+    4
+   ],
+   "lehrer": "Gibt jedem Paar ein weiteres Buch aus der Klassenbücherei: „Findet heraus, wie es gebunden ist. Ihr dürft nichts ziehen, nichts schneiden und nichts aufbiegen.“\nFragt: „Woran habt ihr es erkannt?“",
+   "kinder": "Schauen von oben auf den Buchblock, blättern vorsichtig und suchen in der Mitte nach Faden.\nUrteilen und begründen, zum Beispiel: „Man sieht Päckchen, und in der Mitte ist ein Faden. Es ist geheftet.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "je Paar 1 Buch aus der Klassenbücherei"
+    }
+   ],
+   "kommentar": "Die Kinder brauchen ihr Wissen jetzt an einem heilen Buch und müssen mit Merkmalen urteilen, die man ohne Zerlegen sieht. Sie lohnt sich, wenn alle Hefte vor Ablauf der Zeit fertig sind."
+  },
+  "dida": {
+   "exemplar": "An zwei Büchern zeigt sich, wie bei Gebrauchsgegenständen der innere Aufbau über die Haltbarkeit entscheidet. Die Frage „Was hält das zusammen, und wie gut?“ lässt sich ebenso an Schuhen, Taschen oder Möbeln stellen.",
+   "gegenwart": "Lose Seiten aus viel gelesenen Büchern haben Kinder dieses Alters selbst erlebt oder in der Bücherei gesehen. Sie benutzen Bücher jeden Tag, ohne je in den Rücken geschaut zu haben.",
+   "zukunft": "Buchblock, Deckel, Rücken und Lage sind die Begriffe, mit denen in Klasse 4 eine Buchbindearbeit geplant wird. Vom Untersuchen eines Originals zum eigenen Nachbauen führt ein Weg, den die Kinder bei jedem neuen Werkstück gehen können.",
+   "struktur": "Blätter halten, weil sie entweder einzeln am Rücken angeleimt oder als gefaltete Lagen mit Faden verbunden sind. Der Faden läuft durch den Falz und damit um beide Hälften eines Bogens. Deckel und Rücken schützen den Block, halten aber die Seiten nicht allein.",
+   "zugang": "Ein Buch, aus dem beim Hochheben Seiten fallen, neben einem alten, das hält, macht aus dem Selbstverständlichen eine Frage. Die aufgeschnittenen Deckel erlauben einen Blick, der sonst verboten ist, und die Zupfprobe macht Haltbarkeit fühlbar.",
+   "reduktion": "Verglichen werden nur Klebebindung und Fadenheftung. Andere Bindearten und das Einhängen in den Einband bleiben bloße Stationen der Herstellungsfolge. Die eigene Lage mit drei Löchern ist einfacher als eine Buchheftung, zeigt aber denselben Grund für den Halt: Der Faden geht durch den Falz.",
+   "methodik": "Untersuchen steht vor dem Heften, damit die Kinder beim Nähen nachbauen, was sie gesehen haben, statt Stiche abzuarbeiten. Fachwörter kommen erst, nachdem die Teile gefunden sind. Heften tut jedes Kind selbst, denn den Fadenweg durch innen und außen begreift man nicht beim Zuschauen.",
+   "diff": "Alle untersuchen beide Bücher, heften eine Lage und erklären den Halt am eigenen Heft. Basis legt drei Wortkarten nach Zeichnung und heftet nach farbigen Löchern, Erweitert legt alle Karten und verbindet zwei Lagen. Wer beim zweiten Stich nicht sagen kann, ob die Nadel innen oder außen ist, bekommt die Wegkarte direkt neben das Heft gelegt.",
+   "schwierig": "Kinder stechen nach dem ersten Loch außen um den Falz: zurückziehen und am offenen Heft den Weg mit dem Finger zeigen lassen. Der Faden bleibt locker: nach jedem Stich in Richtung des Falzes nachziehen. Ein Kind hält Deckel für das, was die Seiten hält: an Buch F mit gelöstem Deckel zeigen, dass die Lagen trotzdem zusammenbleiben."
+  }
  },
  "blaetter": []
 }

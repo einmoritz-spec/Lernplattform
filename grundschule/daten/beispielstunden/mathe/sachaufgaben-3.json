@@ -1,0 +1,534 @@
+{
+ "thema": "mathe/sachaufgaben",
+ "titel": "Platsch, platsch! Rechengeschichten, die man nur hören darf",
+ "kurz": "Die Kinder hören, ob etwas dazukommt oder weggeht, legen die Rechnung und spielen in Gruppen eigene Geräuschgeschichten.",
+ "klasse": "1",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Zu gehörten Rechengeschichten die passende Plus- oder Minusaufgabe legen und eigene Geschichten dazu erfinden",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "sozial"
+   ],
+   "leitidee": "Zahl und Operation",
+   "quelle": {
+    "id": "th26-m-4",
+    "t": "zu Rechenaufgaben passende Sachsituationen zuordnen und begründen"
+   }
+  },
+  "amk": [
+   "Mathematisch modellieren",
+   "Mathematisch kommunizieren"
+  ],
+  "kinderziel": "Ich höre, ob etwas dazukommt oder weggeht, und lege die Rechnung.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "nach einer gehörten Geräuschgeschichte",
+     "mass": "passend",
+     "inhalt": "die Anzahl und die Rechnung mit Plättchen",
+     "op": "legen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mathematisch modellieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit den Plättchen auf dem Zehnerfeld",
+     "erw": "und dazu die Rechnung mit Zahlenkarten"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an einer Geschichte",
+     "mass": "mit den Wörtern „kommt dazu“ oder „geht weg“",
+     "inhalt": "die Handlung",
+     "op": "benennen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mathematisch kommunizieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "durch eine Handbewegung zu sich hin oder von sich weg",
+     "erw": "mit einem Satz, warum es Plus oder Minus ist"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "in der Vierergruppe zu einer Karte",
+     "mass": "mit Anfang, Geräuschen und Frage",
+     "inhalt": "eine Rechengeschichte",
+     "op": "vorspielen"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "III",
+    "pk": [
+     "Mathematisch modellieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "zum Bild auf der Karte",
+     "erw": "mit zwei Veränderungen nacheinander"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "beim Zuhören",
+     "mass": "leise bis zur Frage",
+     "inhalt": "die Geschichten der anderen Gruppen",
+     "op": "verfolgen"
+    },
+    "th": [
+     "selbst",
+     "sozial"
+    ],
+    "ab": "I",
+    "pk": [
+     "Mathematisch kommunizieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit dem Ohrzeichen als Erinnerung",
+     "erw": "und eine passende Frage zur Geschichte stellen"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Augen zu, was passiert?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Sagt: „Augen zu. Am Teich sitzt noch kein Frosch.“\nKlatscht leise auf den Oberschenkel und sagt dabei „platsch“, viermal. Pause. Dreimal.\n„Augen auf. Was ist passiert?“\nLegt ein blaues Tuch als Teich aus und lässt ein Kind 4 Plättchen hineinlegen, dann 3 dazu.\nFragt: „Sind Frösche gekommen oder gegangen?“ Zeigt das Zeichen: Hände zu sich ziehen und „dazu“. Schreibt 4 + 3 = 7.",
+    "kinder": "Hören mit geschlossenen Augen und zählen still mit den Fingern.\nSagen: „Da sind Frösche reingesprungen.“ „Erst 4, dann noch 3.“\nLegen Plättchen auf das Tuch und zählen 7.\nZiehen die Hände zu sich: „Es kommt dazu.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 blaues Tuch, 10 Wendeplättchen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Die zwei Hörgeschichten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Zeichenkarten dazu und weg"
+     }
+    ],
+    "kommentar": "Ohne Bild und Schrift müssen die Kinder die Handlung im Kopf aufbauen. Das Geräusch macht jede einzelne Veränderung zählbar."
+   },
+   {
+    "phase": "Hinführung: Peng, weg ist er",
+    "min": 6,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Vormachen",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Legt 6 Plättchen als Luftballons hin: „6 Ballons.“\nLässt die Augen schließen, sagt zweimal „peng“.\n„Was ist jetzt anders als bei den Fröschen?“\nNimmt mit einem Kind 2 Plättchen weg, zeigt „weg“: Hände von sich schieben. Schreibt 6 − 2 = 4.\nSagt: „Gleich macht ihr selbst so ein Hörspiel.“",
+    "kinder": "Antworten: „Die Ballons sind kaputt. Es werden weniger.“\nSchieben die Hände weg und sagen „weg“.\nVergleichen: „Bei den Fröschen wurde es mehr.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "6 Wendeplättchen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Zeichenkarten"
+     }
+    ],
+    "kommentar": "Der Gegensatz zu den Fröschen ist der Kern. Erst an zwei verschiedenen Richtungen hören die Kinder, worauf es ankommt."
+   },
+   {
+    "phase": "Hörspielwerkstatt: Eure Geschichte",
+    "min": 12,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Rollenspiel",
+     "Erkunden"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Gibt jeder der sechs Gruppen eine Geschichtenkarte und flüstert ihr dazu, was die Zeichen bedeuten.\nVerteilt Rollen mit Fingertippen: Erzählkind, zwei Geräuschekinder, Fragekind.\nMacht einmal vor: Anfang sagen, Geräusche machen, „Sie kommen dazu“ oder „Sie sind weg“, Frage.\nGeht herum: „Zeigt mir mit Plättchen, was in eurer Geschichte passiert.“\nWer fertig ist, tauscht die Rollen.",
+    "kinder": "Schauen auf die Karte und legen die Geschichte mit Plättchen.\nDenken sich Tiere oder Dinge und ein Geräusch aus.\nProben: „Auf der Leine sitzen 5 Vögel.“ Flatterflatter, flatterflatter. „Zwei kommen dazu. Wie viele sind es jetzt?“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Geschichtenkarten"
+     },
+     {
+      "typ": "frei",
+      "name": "je Gruppe 10 Wendeplättchen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Rollenkarten"
+     }
+    ],
+    "kommentar": "Wer die Geschichte selbst spielt, muss Anfang, Veränderung und Frage trennen. Feste Rollen halten alle vier beschäftigt.",
+    "auftrag": [
+     "12 Minuten",
+     "Macht aus eurer Karte ein Hörspiel.",
+     "In der Vierergruppe mit vier Rollen",
+     "Rollenkarten und Plättchen",
+     "Fertig, wenn ihr es zweimal ohne Stocken spielen könnt.",
+     "Lehrkraft hört eine Probe",
+     "Geschichtenkarte, Geräusche, Frage"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Karten mit Bild (Vögel auf der Leine, Äpfel am Baum): Die Gruppe macht zum Bild die Geräusche und sagt einen Satz."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Karten mit zwei Veränderungen (erst dazu, dann weg): Die Gruppe erfindet selbst, was passiert, und braucht zwei verschiedene Geräusche."
+     }
+    ]
+   },
+   {
+    "phase": "Hörspielbühne",
+    "min": 11,
+    "soz": [
+     "ga",
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Präsentation",
+     "Lernspiel"
+    ],
+    "tz": [
+     1,
+     2,
+     4
+    ],
+    "lehrer": "Gibt jedem Kind ein Zehnerfeld und 10 Plättchen.\nRuft die Gruppen nacheinander, je etwa anderthalb Minuten: Die Gruppe dreht den Zuhörenden den Rücken zu, damit man nur hört.\n„Legt den Anfang. Bei jedem Geräusch ein Plättchen.“\nNach der Frage: „Zeigt mit den Händen: dazu oder weg?“\nPasst etwas nicht, lässt die Gruppe die Geschichte noch einmal spielen und alle mitzählen.",
+    "kinder": "Eine Gruppe spielt. Die anderen hören nur.\nLegen den Anfang und bei jedem Geräusch ein Plättchen dazu oder nehmen eines weg.\nZeigen die Handbewegung und nennen die Zahl.\nDie spielende Gruppe sagt, ob es stimmt.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Kind 1 Zehnerfeld auf Papier und 10 Plättchen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Rechnungen zu den Karten"
+     }
+    ],
+    "kommentar": "Die Zuhörenden arbeiten bei jeder Geschichte mit. So wird aus dem Vorspielen eine Übung für alle und eine Rückmeldung für die Gruppe.",
+    "auftrag": [
+     "11 Minuten",
+     "Hört die Geschichte und legt sie mit Plättchen.",
+     "Alle zuhörenden Kinder, jedes für sich",
+     "Zehnerfeld und Handzeichen",
+     "Fertig, wenn alle sechs Geschichten gelegt sind.",
+     "Die Gruppe zeigt ihre Rechnung",
+     "Plättchen und Handzeichen"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Legen und zählen. Das Zeichen für dazu oder weg zeigen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Legen zusätzlich die Rechnung mit Zahlenkarten oder sagen sie im Kopf."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Woran hört man es?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     2,
+     4
+    ],
+    "lehrer": "Fragt: „Peng und platsch: Kann man am Geräusch allein hören, ob etwas dazukommt?“\nMacht zweimal „platsch“ und sagt: „Die Frösche springen aus dem Boot.“\nFragt: „Was musst du also noch wissen?“\nDaumenprobe: „Ich weiß, wann es mehr und wann es weniger wird.“",
+    "kinder": "Vermuten und merken: Dasselbe Geräusch kann mehr oder weniger bedeuten.\nSagen: „Man muss hören, was passiert.“\nZeigen die Handbewegung weg.\nZeigen mit dem Daumen.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Zeichenkarten"
+     }
+    ],
+    "kommentar": "Die Gegenprobe verhindert die falsche Regel, ein bestimmtes Geräusch heiße immer plus. Entscheidend ist die Handlung."
+   }
+  ],
+  "material": "1 blaues Tuch, je Gruppe 10 Wendeplättchen, je Kind 1 Zehnerfeld auf Papier und 10 Plättchen\nZahlenkarten 0 bis 10 für die Erweitert-Kinder\nFalls aufgenommen wird: 1 Tablet oder Aufnahmegerät",
+  "notizen": "Plan B\n– Zu laut in den Gruppen: nur eine Probe im Flüsterton, Geräusche erst auf der Bühne.\n– Zeit knapp: vier Gruppen spielen heute, zwei im nächsten Morgenkreis.\nErwartetes Ergebnis\n– Vögel 5 + 2 = 7, Äpfel 6 − 2 = 4, 4 + 4 = 8, 8 − 3 = 5, 4 + 3 − 2 = 5, 7 − 4 + 1 = 4.\nOrganisation\n– Aufnahmen für die Hörecke nur mit Einverständnis der Eltern, ohne Namen, nur in der Klasse.",
+  "sachanalyse": "Rechengeschichten\n– Rechengeschichten erzählen in kindgerechter Sprache Ereignisse mit mathematischem Gehalt aus der Lebenswelt [[pkdsach 3]]\n– Die Rechnung soll sich aus der Handlung der Geschichte ergeben [[pkdrechg 1–2]]\n– Erstklässler dürfen ihre Geschichten malen oder diktieren [[pkdrechg 1–2]]\n– Zu vorgegebenen Rechnungen oder Rechenoperationen können Kinder Geschichten erstellen [[pkdwschreiben]]\nModellieren\n– Sachsituationen werden in ein mathematisches Modell übersetzt und damit gelöst [[pkdbearb 1]]\n– Das Ergebnis wird wieder auf die Situation bezogen und auf Plausibilität geprüft [[pkdbearb 2]]\nSchulanfang\n– Für die Sicherung des Operationsverständnisses im ersten und zweiten Schuljahr haben auch einfache Textaufgaben ihre Berechtigung [[pkdsach 5]]",
+  "lernvoraussetzungen": "Zählen und Plättchen legen bis 10 gelingt. Die Zeichen Plus und Minus wurden eingeführt. Lesen ist nicht nötig. Arbeiten in Vierergruppen mit Rollen wurde schon geübt.",
+  "lv": {
+   "vw": [
+    {
+     "t": "bis 10 zählen und legen",
+     "kb": "sach",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "mit geschlossenen Augen still zuhören",
+     "kb": "selbst",
+     "tz": [
+      4
+     ]
+    },
+    {
+     "t": "einen Satz frei vor anderen sprechen",
+     "kb": "methode",
+     "tz": [
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Bei Geschichten wird immer zusammengezählt."
+    },
+    {
+     "t": "Die zuerst gehörte Zahl ist schon das Ergebnis."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Bildkarten für die Basis, zwei Veränderungen für Erweitert",
+     "art": "diff"
+    },
+    {
+     "t": "Wendeplättchen für jede Geschichte zum Nachlegen",
+     "art": "diff"
+    },
+    {
+     "t": "Satzanfänge „Da sind …“, „… kommen dazu“, „… gehen weg“ vorsprechen",
+     "art": "sprache"
+    },
+    {
+     "t": "Zeichenkarten dazu und weg",
+     "art": "material"
+    },
+    {
+     "t": "Ruhezeichen vor jeder Geschichte",
+     "art": "methode"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Karten drucken und schneiden, Zehnerfelder für 24 Kinder kopieren",
+    "tage": 1
+   },
+   {
+    "t": "Nur wenn aufgenommen werden soll: Einverständnis der Eltern für Tonaufnahmen prüfen",
+    "tage": 14
+   },
+   {
+    "t": "Die Geräusche für Frösche und Ballons einmal ausprobieren: Jedes einzeln muss klar zu zählen sein.",
+    "tage": 1
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Die zwei Hörgeschichten",
+    "art": "text",
+    "text": "1. Am Teich sitzt noch kein Frosch.\nplatsch, platsch, platsch, platsch\n(Pause)\nplatsch, platsch, platsch\nFrage: Was ist passiert? Wie viele Frösche sind im Teich?\n\n2. Sechs Luftballons hängen am Zaun.\npeng, peng\nFrage: Wie viele Ballons sind noch da?"
+   },
+   {
+    "id": "k2",
+    "name": "Zeichenkarten",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "dazu",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 120' width='200' height='120' fill='none' stroke='black' stroke-width='3' stroke-linecap='round'><path d='M100 25 V95 M65 60 H135' stroke-width='14'/></svg>"
+     },
+     {
+      "v": "weg",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 120' width='200' height='120' fill='none' stroke='black' stroke-width='3' stroke-linecap='round'><path d='M65 60 H135' stroke-width='14'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Geschichtenkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "5 + 2",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 120' width='200' height='120' fill='none' stroke='black' stroke-width='3' stroke-linecap='round'><path d='M5 80 H150'/><ellipse cx='18' cy='71' rx='9' ry='7'/><circle cx='26' cy='63' r='5'/><path d='M31 61 l5 2 l-5 2'/><ellipse cx='46' cy='71' rx='9' ry='7'/><circle cx='54' cy='63' r='5'/><path d='M59 61 l5 2 l-5 2'/><ellipse cx='74' cy='71' rx='9' ry='7'/><circle cx='82' cy='63' r='5'/><path d='M87 61 l5 2 l-5 2'/><ellipse cx='102' cy='71' rx='9' ry='7'/><circle cx='110' cy='63' r='5'/><path d='M115 61 l5 2 l-5 2'/><ellipse cx='130' cy='71' rx='9' ry='7'/><circle cx='138' cy='63' r='5'/><path d='M143 61 l5 2 l-5 2'/><ellipse cx='150' cy='25' rx='9' ry='7'/><circle cx='158' cy='17' r='5'/><path d='M163 15 l5 2 l-5 2'/><ellipse cx='178' cy='42' rx='9' ry='7'/><circle cx='186' cy='34' r='5'/><path d='M191 32 l5 2 l-5 2'/><path d='M165 58 l-14 12 m0 0 l1 -10 m-1 10 l10 -1'/></svg>"
+     },
+     {
+      "v": "6 − 2",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 120' width='200' height='120' fill='none' stroke='black' stroke-width='3' stroke-linecap='round'><circle cx='80' cy='50' r='48'/><path d='M70 98 v20 M90 98 v20'/><circle cx='55' cy='35' r='9'/><path d='M55 26 v-6'/><circle cx='85' cy='28' r='9'/><path d='M85 19 v-6'/><circle cx='110' cy='45' r='9'/><path d='M110 36 v-6'/><circle cx='60' cy='65' r='9'/><path d='M60 56 v-6'/><circle cx='160' cy='108' r='9'/><path d='M160 99 v-6'/><circle cx='182' cy='108' r='9'/><path d='M182 99 v-6'/><path d='M135 60 q28 8 28 30 m0 0 l-7 -8 m7 8 l5 -10'/></svg>"
+     },
+     {
+      "v": "4 + 4",
+      "r": "",
+      "bild": "zeichen:hoeren"
+     },
+     {
+      "v": "8 − 3",
+      "r": "",
+      "bild": "zeichen:hoeren"
+     },
+     {
+      "v": "4 + 3 − 2",
+      "r": "",
+      "bild": "zeichen:tauschen"
+     },
+     {
+      "v": "7 − 4 + 1",
+      "r": "",
+      "bild": "zeichen:tauschen"
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Rollenkarten",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Erzählen",
+      "r": "",
+      "bild": "zeichen:sprechen"
+     },
+     {
+      "v": "Geräusch 1",
+      "r": "",
+      "bild": "zeichen:klatschen"
+     },
+     {
+      "v": "Geräusch 2",
+      "r": "",
+      "bild": "zeichen:klopfen"
+     },
+     {
+      "v": "Fragen",
+      "r": "",
+      "bild": "zeichen:fragen"
+     }
+    ]
+   },
+   {
+    "id": "k5",
+    "name": "Rechnungen zu den Karten",
+    "art": "text",
+    "text": "Vögel auf der Leine: 5 + 2 = 7\nÄpfel am Baum: 6 − 2 = 4\nFreie Karte: 4 + 4 = 8\nFreie Karte: 8 − 3 = 5\nZwei Schritte: 4 + 3 − 2 = 5\nZwei Schritte: 7 − 4 + 1 = 4"
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Geschichte gesucht",
+   "min": 5,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Partnerinterview"
+   ],
+   "tz": [
+    2,
+    3
+   ],
+   "lehrer": "Legt 5 − 1 mit Zahlenkarten: „Flüstert eurem Nachbarkind eine Geschichte dazu. Mit Geräusch.“\nFragt: „Kann jemand mit denselben Zahlen eine Geschichte erzählen, in der etwas dazukommt?“",
+   "kinder": "Erzählen sich zu zweit, zum Beispiel: „5 Seifenblasen, plopp, eine ist weg.“\nVersuchen 5 + 1 und merken, dass dann 6 herauskommt.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "Zahlenkarten 5 und 1, Zeichen Minus"
+    }
+   ],
+   "kommentar": "Die Kinder gehen den umgekehrten Weg von der Rechnung zur Handlung, diesmal ohne Gruppe. Lohnt sich, wenn alle Gruppen schnell gespielt haben."
+  },
+  "dida": {
+   "exemplar": "Frösche und Ballons stehen für die beiden Handlungen, die hinter Plus und Minus zuerst stehen: Es kommt etwas dazu, oder es geht etwas weg. Wer diese Richtung heraushört, kann jede weitere Geschichte einordnen, auch ohne Text.",
+   "gegenwart": "Erstklässler erleben ständig, dass etwas mehr oder weniger wird: Kinder kommen in den Kreis, Bausteine fallen vom Turm, Seifenblasen platzen. Sie erzählen davon gern und laut, lange bevor sie Aufgaben lesen können.",
+   "zukunft": "Auf der Vorstellung von der Veränderung bauen Sachaufgaben mit Text auf, ebenso Umkehraufgaben und später Aufgaben, bei denen der Anfang oder die Veränderung gesucht ist. Auch das Zuhören bis zur Frage wird dann gebraucht.",
+   "struktur": "Jede Geschichte hat drei Teile: den Anfang, das, was geschieht, und die Frage nach dem Ende. Die Richtung des Geschehens bestimmt das Rechenzeichen, die Zahl der Geräusche die zweite Zahl. Das Geräusch allein sagt die Richtung nicht.",
+   "zugang": "Das Hören ohne Bild macht neugierig und gibt jedem Kind dieselbe Startlage. Zählen an den Fingern genügt zum Mitmachen. Das Vorspielen lockt auch Kinder, die bei Rechenblättern schnell aufgeben.",
+   "reduktion": "Zahlen bis 8, je Geschichte eine Veränderung, nur in zwei Gruppen zwei. Ergänzen und Vergleichen bleiben weg. Dass jedes Geräusch genau ein Ding meint, ist eine Verabredung des Spiels und wird vorgemacht.",
+   "methodik": "Die Lehrkraft gibt beide Richtungen nacheinander vor, bevor die Gruppen erfinden, weil Kinder sonst nur Dazu-Geschichten spielen. Die Zuhörenden legen Plättchen, statt das Ergebnis zu rufen. So zeigt sich bei jedem Kind, welche Richtung es gehört hat.",
+   "diff": "Alle hören, legen und spielen. Basis: Gruppen mit Bildkarte und einer Veränderung. Erweitert: Karten mit zwei Veränderungen und beim Zuhören die Rechnung mit Zahlenkarten. Die Lehrkraft gibt die Karten nach dem Einstieg aus: Wer bei den Ballons noch dazulegt, bekommt eine Bildkarte.",
+   "schwierig": "Geräusche kommen zu schnell zum Zählen: nach jedem Geräusch einmal still atmen. Ein Kind legt beim Wegnehmen neue Plättchen dazu: die Geschichte mit ihm am Tuch nachspielen. Die Gruppe nennt das Ergebnis schon selbst: nur die Frage stellen lassen."
+  },
+  "ziele": [
+   "Der Schüler kann nach einer gehörten Geräuschgeschichte passend die Anzahl und die Rechnung mit Plättchen legen.",
+   "Der Schüler kann an einer Geschichte mit den Wörtern „kommt dazu“ oder „geht weg“ die Handlung benennen.",
+   "Der Schüler kann in der Vierergruppe zu einer Karte mit Anfang, Geräuschen und Frage eine Rechengeschichte vorspielen.",
+   "Der Schüler kann beim Zuhören leise bis zur Frage die Geschichten der anderen Gruppen verfolgen."
+  ]
+ },
+ "blaetter": []
+}

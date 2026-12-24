@@ -1783,7 +1783,7 @@ async function zeigeZeitschriften(heftId) {
 /* Stunden- und Jahresplanung werden erst beim ersten Öffnen geladen */
 let planungGeladen = null;
 function planungLaden() {
-  return planungGeladen ||= Promise.all([window.Schuljahr?.laden(), cssLaden("css/planung.css"), cssLaden("css/planung-gus.css"), cssLaden("css/planung-verlauf.css"), cssLaden("css/planung-lv.css"), cssLaden("css/jahr.css"), cssLaden("css/planung-woche.css"), ladeSkript("js/planung.js"), ladeSkript("js/planung-verlauf.js"), ladeSkript("js/planung-einheit.js"), ladeSkript("js/planung-reflexion.js"), ladeSkript("js/planung-entwurf.js"), ladeSkript("js/planung-ziele.js"), ladeSkript("js/planung-lv.js"), cssLaden("css/planung-beispiele.css"), window.Beispielstunden || ladeSkript("js/planung-beispiele.js"), ladeSkript("js/jahr.js"), ladeSkript("js/planung-woche.js")]).catch(e => { planungGeladen = null; throw e; });
+  return planungGeladen ||= Promise.all([window.Schuljahr?.laden(), cssLaden("css/planung.css"), cssLaden("css/planung-gus.css"), cssLaden("css/planung-verlauf.css"), cssLaden("css/planung-lv.css"), cssLaden("css/jahr.css"), cssLaden("css/planung-woche.css"), ladeSkript("js/planung.js"), ladeSkript("js/planung-verlauf.js"), ladeSkript("js/planung-einheit.js"), ladeSkript("js/planung-reflexion.js"), ladeSkript("js/planung-entwurf.js"), ladeSkript("js/planung-ziele.js"), ladeSkript("js/planung-lv.js"), ladeSkript("js/planung-karten.js"), ladeSkript("js/planung-dida.js"), cssLaden("css/planung-dida.css"), cssLaden("css/planung-beispiele.css"), cssLaden("css/planung-karten.css"), window.Beispielstunden || ladeSkript("js/planung-beispiele.js"), ladeSkript("js/jahr.js"), ladeSkript("js/planung-woche.js")]).catch(e => { planungGeladen = null; throw e; });
 }
 /* ---------- Unterricht gestalten: Klassenleben (Rituale, Spiele …) und Didaktik (Zeitschriftenbeiträge nach Schlüsseln) ---------- */
 const ZS_DIDAKTIK_GRUPPEN = [
@@ -1813,7 +1813,7 @@ async function zeigeGestalten(teil, schluessel, eintrag, unter) {
   }
   if (bereich === "planung" || bereich === "jahr") {
     try { await planungLaden(); } catch { haupt().innerHTML = `<div class="seite leer">Die Planung konnte nicht geladen werden.</div>`; return; }
-    return bereich === "jahr" ? Jahresplan.zeige(haupt(), { Z, LAENDER, FAECHER }) : Planung.zeige(haupt(), schluessel, { Z, LAENDER, thema, daten: schluessel === "teilen" ? eintrag : "", beispiel: schluessel === "beispiele" && unter ? eintrag + "/" + unter : "" });
+    return bereich === "jahr" ? Jahresplan.zeige(haupt(), { Z, LAENDER, FAECHER }) : Planung.zeige(haupt(), schluessel, { Z, LAENDER, planAn, thema, daten: schluessel === "teilen" ? eintrag : "", beispiel: schluessel === "beispiele" && unter ? eintrag + "/" + unter : "" });
   }
   if (bereich === "beobachtungen") {
     try { await Promise.all([planungLaden(), cssLaden("css/beobachtung.css"), ladeSkript("js/beobachtung/tresor.js"), ladeSkript("js/beobachtung/seite.js")]); } catch { haupt().innerHTML = `<div class="seite leer">Die Beobachtungen konnten nicht geladen werden.</div>`; return; }
@@ -1909,6 +1909,13 @@ addEventListener("hashchange", e => {
   const alt = new URL(e.oldURL).hash, neu = location.hash;
   if (/^#\/klasse/.test(neu) && !/^#\/klasse/.test(alt)) try { sessionStorage.setItem("gsp.kwZurueck", alt || "#/"); } catch { }
 });
+/* Arbeitsblatt aus einer Stundenplanung oder Beispielstunde geöffnet: Zurück und Schließen führen wieder dorthin */
+addEventListener("hashchange", e => {
+  const alt = new URL(e.oldURL).hash;
+  if (/^#\/arbeitsblatt/.test(location.hash) && !/^#\/arbeitsblatt/.test(alt)) try { sessionStorage.setItem("gsp.abZurueck", /^#\/gestalten\/planung\/./.test(alt) ? alt : ""); } catch { }
+});
+const abHerkunft = () => { try { return sessionStorage.getItem("gsp.abZurueck") || "#/"; } catch { return "#/"; } };
+window.abSchliessen = () => { const z = abHerkunft(); if (z !== "#/" && window.LP_ZURUECK) LP_ZURUECK.seiteZurueck(z); else location.hash = z; };
 const KLASSE_DATEIEN = ["kern", "timer", "laut", "arbeitsform-bilder", "arbeitsform", "ablauf", "ziehen", "gruppen", "sitzplan", "aktiv", "blatt", "thema", "bild", "brett", "raster", "liste", "stift"];
 /* Stylesheet einhängen und warten, bis es da ist (sonst blitzt das Werkzeug kurz ohne Gestaltung auf) */
 function cssLaden(href) {
@@ -1947,6 +1954,7 @@ window.LP_ZURUECK && (LP_ZURUECK.eltern = () => eltern());
 function eltern() {
   const p = location.hash.replace(/^#\/?/, "").split("/");
   if (p[0] === "thema") { const t = Z.index.find(x => x.fach === p[1] && x.id === p[2]); return `#/${p[1]}/${t?.bereich || ""}`; }
+  if (p[0] === "arbeitsblatt") return abHerkunft();
   if (FAECHER[p[0]] && p[1]) return `#/${p[0]}`;
   if (p[0] === "lehrplan" && p[3]) return `#/lehrplan/${p[1]}/${p[2]}`;
   if (p[0] === "gestalten" && p[3]) return `#/gestalten/${p[1]}/${p[2]}`;

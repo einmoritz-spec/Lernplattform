@@ -79,7 +79,7 @@
     "daw": "ausfuehren",
     "diff": {
      "an": true,
-     "basis": "mit vorgelegten kleinen Wollflocken und einem Partnerkind, das den Takt mitspricht",
+     "basis": "mit vorgelegten kleinen Flocken, die auf dem Handtuch gerollt werden",
      "erw": "mit zwei Wollfarben in Schichten und gleichmäßig runder Form"
     },
     "quelle": {
@@ -103,7 +103,7 @@
     "daw": "praesentieren",
     "diff": {
      "an": true,
-     "basis": "mit der Prüftabelle und dem Ankreuzen der beiden Proben",
+     "basis": "mit den zwei Gesichtern auf dem Forscherblatt nach Zupfen und Rollen",
      "erw": "mit einem Tipp für ein Kind, dessen Kugel noch weich ist"
     }
    }
@@ -128,14 +128,14 @@
     "medien": [
      {
       "typ": "frei",
-      "name": "ein Bausch Schafwolle, eine fertige Filzkugel"
+      "name": "1 Bausch Schafwolle, 1 fertige Filzkugel"
      }
     ],
-    "kommentar": "Der Vergleich von Anfang und Ende macht neugierig und lässt die Vermutungen offen. Die Kinder erfahren die Wolle mit allen Sinnen, bevor sie sie verarbeiten [[oot 34]]."
+    "kommentar": "Anfang und Ende liegen nebeneinander, der Weg dazwischen fehlt. Diese Lücke erzeugt die Frage der Stunde. Die Vermutungen bleiben als Bilder an der Tafel und werden am Schluss geprüft."
    },
    {
     "phase": "Erkundung",
-    "min": 15,
+    "min": 12,
     "soz": [
      "pa"
     ],
@@ -148,8 +148,8 @@
      1,
      2
     ],
-    "lehrer": "Verteilt je Paar ein Handtuch, zwei Wollflocken und später eine Schale mit handwarmem Seifenwasser.\nImpuls: „Reibt die erste Flocke trocken zwischen den Händen. Was passiert?“\nDanach: „Macht die zweite nass mit Seifenwasser und reibt genauso. Zupft bei beiden. Was ist anders?“\nFragt: „Bei welcher Flocke lassen sich die Fasern noch abzupfen?“",
-    "kinder": "Reiben die trockene Flocke: Sie bleibt locker und fällt auseinander.\nMachen die zweite nass und reiben vorsichtig, bis sie sich zusammenzieht.\nZupfen an beiden und vergleichen.\nKreuzen auf dem Forscherblatt an und malen die beiden Flocken.",
+    "lehrer": "Verteilt je Paar ein Handtuch, zwei Wollflocken und das Forscherblatt.\nImpuls: „Ein Kind reibt die erste Flocke trocken zwischen den Händen. Zupft danach. Was passiert?“\nStellt die Schalen hin: „Jetzt das andere Kind. Macht die zweite Flocke nass mit Seifenwasser und reibt genauso lange.“\nZählt für beide Flocken laut bis 30.\nFragt: „Bei welcher Flocke lassen sich die Haare noch leicht abzupfen?“",
+    "kinder": "Reiben die trockene Flocke: Sie ist danach vielleicht etwas zusammengedrückt, lässt sich aber leicht auseinanderziehen.\nMachen die zweite nass und reiben vorsichtig, bis sie sich zusammenzieht.\nZupfen an beiden und vergleichen: „Die nasse hält besser.“\nMalen die zwei Flocken in die Felder mit der Hand und mit dem Tropfen.",
     "medien": [
      {
       "typ": "blatt",
@@ -157,23 +157,23 @@
      },
      {
       "typ": "frei",
-      "name": "je Paar Handtuch, zwei Wollflocken, Schale mit handwarmem Seifenwasser"
+      "name": "je Paar 1 Handtuch, 2 Wollflocken, 1 Schale mit handwarmem Seifenwasser"
      }
     ],
-    "kommentar": "Der Vergleich mit nur einem Unterschied (trocken oder mit Seifenwasser) zeigt, was Wasser und Seife bewirken. So entsteht die Regel aus eigener Beobachtung und nicht aus der Erklärung der Lehrkraft. Die Erklärung mit den gekräuselten Fasern bleibt ein kurzer Ausblick.",
+    "kommentar": "Gleich große Flocken, gleich lange gerieben: Nur das Seifenwasser ist verschieden. So können die Kinder den Unterschied an der eigenen Hand festmachen, statt ihn erzählt zu bekommen.",
     "auftrag": [
-     "10 Minuten",
-     "Reibt zwei Flocken, eine trocken und eine mit Seifenwasser, und vergleicht.",
-     "Zu zweit",
-     "Forscherblatt, Handtuch als Unterlage",
-     "Fertig, wenn beide Flocken gezupft sind und angekreuzt ist.",
-     "Zeigt eurem Nachbarpaar beide Flocken.",
-     "Versuch „trocken oder nass“"
+     "9 Minuten",
+     "Reibt eine Flocke trocken und eine mit Seifenwasser und vergleicht.",
+     "Zu zweit, jedes Kind reibt eine Flocke",
+     "Forscherblatt mit Bildzeichen, Handtuch als Unterlage",
+     "Fertig, wenn beide Flocken gezupft und gemalt sind.",
+     "Zeigt dem Nachbarpaar beide Flocken.",
+     "Forscherblatt oben"
     ]
    },
    {
     "phase": "Planungsphase",
-    "min": 8,
+    "min": 9,
     "soz": [
      "kl"
     ],
@@ -185,8 +185,8 @@
     "tz": [
      3
     ],
-    "lehrer": "Zeigt die Anleitung groß und macht die sechs Schritte vor: zupfen, Kugel formen, in Seifenwasser tauchen, sanft rollen, prüfen, ausspülen.\nBetont: „Zuerst streicheln, erst später fest drücken.“\nFragt: „Warum wohl erst sanft?“\nKlärt den Arbeitsplatz: Handtuch unten, Seifenwasser an der Seite, Ärmel hochschieben.",
-    "kinder": "Zeigen die Handbewegung in der Luft: locker rollen, später drücken.\nVermuten: „Sonst gibt es Falten und Löcher.“\nRichten ihren Platz ein und legen Flocken dünn übereinander bereit.",
+    "lehrer": "Legt die Anleitung groß hin und macht die sechs Bilder nacheinander vor: zupfen, formen, tauchen, rollen, prüfen, spülen.\nBeim Formen: legt die Flocken abwechselnd längs und quer übereinander und wickelt sie zu einem lockeren Ball.\nSagt: „Am Anfang streicheln meine Hände nur. Erst wenn die Kugel hält, drücke ich fest.“\nFragt: „Warum wohl erst sanft?“\nZeigt den Platz: Handtuch unten, Schüssel an der Seite, Ärmel hoch.",
+    "kinder": "Zeigen die Handbewegung in der Luft: locker rollen, später drücken.\nVermuten: „Sonst geht sie kaputt“ oder „Sonst wird sie ganz faltig.“\nNennen zu jedem Bild ein Wort.\nRichten ihren Platz ein.",
     "medien": [
      {
       "typ": "blatt",
@@ -194,19 +194,19 @@
      },
      {
       "typ": "frei",
-      "name": "Wolle und Schüssel zum Vormachen, Anleitung an der Tafel"
+      "name": "Wolle und Schüssel zum Vormachen"
      },
      {
-      "typ": "werkz",
-      "ref": "ablauf",
-      "name": "Ablauf der sechs Filzschritte"
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Tafelbild"
      }
     ],
-    "kommentar": "Das Vormachen zeigt die Druckstärke, die sich nicht gut beschreiben lässt. Die Begründung für das sanfte Anfangen beugt dem häufigsten Fehler vor: zu früh fest drücken."
+    "kommentar": "Wie stark „sanft“ ist, lässt sich nicht erklären, nur zeigen und nachmachen. Die Bildfolge bleibt danach auf jedem Tisch, so muss niemand lesen oder fragen."
    },
    {
-    "phase": "Arbeitsphase",
-    "min": 30,
+    "phase": "Arbeitsphase 1: locker formen, sanft rollen",
+    "min": 12,
     "soz": [
      "ea",
      "pa"
@@ -218,8 +218,8 @@
     "tz": [
      3
     ],
-    "lehrer": "Reicht vorbereitete Wollflocken und handwarmes Seifenwasser und wechselt das Wasser bei Bedarf.\nBeginnt mit den Kindern einen ruhigen Takt: „Rollen, rollen, rundherum“.\nFragt: „Ist deine Kugel schon rund? Wo gibt es noch Falten?“\nBei Falten hilft sie, eine dünne Wollschicht darüber zu legen.\nSchnelle Kinder filzen eine zweite Kugel mit zwei Farben.",
-    "kinder": "Zupfen die Wolle, legen die Flocken über Kreuz und formen eine lockere Kugel.\nTauchen sie ein und rollen erst sanft, dann fester.\nRollen im Takt mit, machen kurze Pausen und schütteln die Hände aus.\nSpülen die fertige Kugel mit Wasser aus und drücken sie im Handtuch aus.",
+    "lehrer": "Gibt jedem Kind seine Wollflocken und je zwei Kindern eine Schüssel mit handwarmem Seifenwasser.\nBeginnt den ruhigen Takt: „Rollen, rollen, rundherum, sachte, sachte, dreh sie um.“\nHält bei jedem Kind kurz die Hand unter seine Hände und zeigt den Druck.\nFragt: „Siehst du eine Falte? Leg eine dünne Flocke darüber.“",
+    "kinder": "Zupfen die Wolle dünn und legen die Flocken über Kreuz.\nWickeln sie zu einem lockeren Ball, tauchen ihn kurz ein und rollen ganz sanft.\nSprechen den Takt mit und tauchen die Hände wieder ein, wenn die Seife fehlt.",
     "medien": [
      {
       "typ": "blatt",
@@ -227,7 +227,69 @@
      },
      {
       "typ": "frei",
-      "name": "je Kind Schafwolle in Farben, Schüssel mit handwarmem Seifenwasser, Handtuch, bei empfindlicher Haut Gummihandschuhe"
+      "name": "je Kind Schafwolle in 2 Farben und 1 Handtuch, je Paar 1 Schüssel mit handwarmem Seifenwasser"
+     }
+    ],
+    "kommentar": "In diesem Abschnitt entscheidet sich die Form. Der leise Takt bremst die Hände, denn frühes Drücken gibt Spalten, die später kaum noch zugehen.",
+    "auftrag": [
+     "12 Minuten",
+     "Forme eine lockere Kugel und rolle sie ganz sanft.",
+     "Jedes Kind filzt selbst, zu zweit an einer Schüssel",
+     "Bildanleitung 1 bis 4, Takt",
+     "Fertig, wenn die Kugel beim Anheben zusammenbleibt.",
+     "Zeig die Kugel deinem Partnerkind.",
+     "Lockere Filzkugel"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Bekommt drei vorgelegte kleine Flocken und legt sie nacheinander um einen kleinen Wollkern. Rollt auf dem Handtuch mit der flachen Hand."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Legt zuletzt eine dünne Schicht in einer zweiten Farbe außen herum und rollt zwischen beiden Händen."
+     }
+    ]
+   },
+   {
+    "phase": "Bewegungspause: Wir sind die Wolle",
+    "min": 5,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Bewegungspause"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Lässt die Kugeln auf dem Handtuch liegen und die Hände abtrocknen.\nSagt: „Ihr seid lose Wollhaare.“ Die Kinder schwingen locker.\nSagt: „Es regnet warm.“ Dann: „Es wird gerieben.“ Die Kinder rücken in Vierergruppen eng zusammen und haken die Arme ein.\nFragt: „Kann man euch jetzt noch leicht auseinanderziehen?“",
+    "kinder": "Schwingen einzeln mit lockeren Armen, rücken zusammen und haken sich sacht unter.\nAntworten: „Nein, wir halten fest.“\nSchütteln am Ende die Hände aus.",
+    "medien": [],
+    "kommentar": "Die müden Hände ruhen, und das Zusammenhaken gibt ein Bild dafür, was in der Kugel geschieht: Viele einzelne Haare halten sich gegenseitig fest."
+   },
+   {
+    "phase": "Arbeitsphase 2: fest rollen und ausspülen",
+    "min": 12,
+    "soz": [
+     "ea",
+     "pa"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Sagt: „Deine Kugel hält. Jetzt darfst du fester drücken.“\nSetzt den Takt etwas schneller fort.\nWechselt kaltes oder verschmutztes Wasser gegen handwarmes.\nFragt: „Was ist mit deiner Kugel passiert? Größer oder kleiner?“\nSpült fertige Kugeln mit den Kindern in der Ausspülschüssel aus.",
+    "kinder": "Rollen mit mehr Druck zwischen den Händen oder auf dem Tisch.\nMerken: „Sie ist kleiner und härter geworden.“\nSpülen die Seife aus und drücken die Kugel im Handtuch aus.\nWer fertig ist, filzt eine zweite kleine Kugel.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Paar die Schüssel, 1 Ausspülschüssel je Tisch, Handtücher"
      },
      {
       "typ": "werkz",
@@ -235,26 +297,27 @@
       "name": "Timer"
      },
      {
-      "typ": "thema",
-      "ref": "werken/filzen?abschnitt=spiele",
-      "name": "Filz-Rhythmus aus dem Thema"
+      "typ": "werkz",
+      "ref": "laut",
+      "name": "Lautstärke"
      }
     ],
-    "kommentar": "Die Kugel ist der einfachste Grundkörper: Sie verzeiht Ungenauigkeiten und zeigt durch ihre Form sofort, ob gleichmäßig gerollt wurde. Der gemeinsame Takt gibt Ausdauer und Ruhe für die lange Reibezeit.",
+    "kommentar": "Jetzt wird aus der lockeren Form ein fester Körper. Die Kinder merken mit den Händen, dass Druck erst wirkt, wenn die Haare schon halten.",
     "auftrag": [
-     "26 Minuten",
-     "Filzt eine feste Kugel. Zuerst sanft, dann fester.",
-     "Jedes Kind filzt selbst, zu zweit am Wasser",
-     "Anleitung, Vormachen, Partnerkind",
-     "Fertig, wenn die Kugel fest ist und die Fingerprobe gelingt.",
-     "Prüfe deine Kugel mit der Fingerprobe.",
-     "Eine Filzkugel, danach vielleicht eine zweite"
+     "12 Minuten",
+     "Rolle deine Kugel fest und spüle sie aus.",
+     "Jedes Kind selbst, zu zweit am Wasser",
+     "Takt, Partnerkind, Lehrkraft",
+     "Fertig, wenn die Kugel fest ist und keine Seife mehr schäumt.",
+     "Drück die Kugel: Sie gibt kaum nach.",
+     "Feste Filzkugel"
     ]
    },
    {
     "phase": "Prüfphase",
     "min": 10,
     "soz": [
+     "ea",
      "pa"
     ],
     "ort": "am Platz",
@@ -265,8 +328,8 @@
     "tz": [
      4
     ],
-    "lehrer": "Erklärt die beiden Proben: Fingerprobe (lassen sich Fasern abzupfen?) und Rollprobe (rollt die Kugel gerade über den Tisch?).\nGibt den Satzanfang „Meine Kugel ist …“.\nLässt Kugeln, die noch weich sind, weiterfilzen.",
-    "kinder": "Zupfen an ihrer Kugel und rollen sie über den Tisch.\nKreuzen auf dem Forscherblatt an und lassen das Nachbarkind prüfen.\nRollen weiter, wenn sich noch Fasern lösen.",
+    "lehrer": "Zeigt die zwei Proben mit der eigenen Kugel: zupfen (gehen noch Haare ab?) und rollen (rollt sie gerade über das Tablett?).\nZeigt auf die Bilder unten im Forscherblatt: lachendes Gesicht heißt ja, ernstes Gesicht heißt noch nicht.\nGibt den Satzanfang „Meine Kugel ist …“.\nLässt Kugeln, von denen noch viele Haare abgehen, weiterrollen.",
+    "kinder": "Zupfen an der eigenen Kugel und rollen sie über das Tablett.\nKreisen auf dem Forscherblatt ein Gesicht ein und lassen das Nachbarkind noch einmal zupfen.\nRollen weiter, wenn sich Haare lösen.",
     "medien": [
      {
       "typ": "blatt",
@@ -274,42 +337,44 @@
      },
      {
       "typ": "frei",
-      "name": "Filzkugeln, glatter Tisch oder Tablett"
+      "name": "die Filzkugeln, 1 Tablett je Tisch"
      }
     ],
-    "kommentar": "Beide Proben sind eindeutig und selbst durchführbar. Die Kinder erfahren, dass „noch nicht fertig“ kein Fehler ist, sondern Weiterarbeit bedeutet.",
+    "kommentar": "Beide Proben liefern eine Antwort, die ein Kind selbst sehen kann. So hängt „fertig“ nicht am Urteil der Lehrkraft, und „noch nicht“ führt direkt zurück ans Filzen.",
     "auftrag": [
      "7 Minuten",
-     "Prüft eure Kugeln mit Fingerprobe und Rollprobe.",
+     "Prüfe deine Kugel: erst zupfen, dann rollen.",
      "Erst allein, dann mit dem Nachbarkind",
-     "Prüftabelle auf dem Forscherblatt",
-     "Fertig, wenn beide Proben angekreuzt sind.",
+     "Bilder auf dem Forscherblatt",
+     "Fertig, wenn zwei Gesichter eingekreist sind.",
      "Das Nachbarkind zupft und rollt mit.",
-     "Prüftabelle zur eigenen Kugel"
+     "Forscherblatt unten"
     ]
    },
    {
-    "phase": "Präsentationsphase",
-    "min": 9,
+    "phase": "Aufräumen und Rundgang",
+    "min": 12,
     "soz": [
-     "kl"
+     "kl",
+     "ga"
     ],
-    "ort": "an Stationen",
+    "ort": "Tischgruppen",
     "methoden": [
      "Galeriegang"
     ],
     "tz": [
+     1,
      4
     ],
-    "lehrer": "Lässt die Kugeln zum Trocknen auf Handtücher mit Namensschild legen und räumt gemeinsam auf: Wasser ausgießen, Tisch trockenwischen.\nImpuls: „Sucht eine Kugel, die besonders rund ist.“",
-    "kinder": "Räumen ihren Platz auf und wischen Pfützen weg.\nGehen leise zu den Kugeln und sagen, was ihnen gefällt: „Deine hat schöne Farben und ist rund.“",
+    "lehrer": "Verteilt je Tisch Aufgaben mit Gegenständen in der Hand: Wasser in den Eimer, Tisch wischen, Handtücher aufhängen, Kugeln zum Trocknen legen.\nWischt Pfützen am Boden selbst nach.\nImpuls beim Rundgang: „Such eine Kugel und sag ein Wort dazu, wie sie sich anfühlt.“\nFragt: „Und wie war die Wolle vorher?“",
+    "kinder": "Räumen ihren Tisch auf und trocknen die Hände gut ab.\nLegen die Kugel zu ihrem Namensschild.\nGehen zu einem anderen Tisch, drücken eine Kugel sacht und sagen: „Vorher weich und kraus, jetzt fest und glatt.“",
     "medien": [
      {
       "typ": "frei",
-      "name": "Handtücher zum Trocknen, Namensschilder, Lappen und Eimer"
+      "name": "1 Handtuch zum Trocknen mit Namensschildern, Lappen, 2 Eimer"
      }
     ],
-    "kommentar": "Das gemeinsame Aufräumen gehört bei Wasser und Seife zum Arbeiten dazu. Beim Rundgang werden alle Kugeln gewürdigt."
+    "kommentar": "Beim Rundgang werden die Fühlwörter vom Anfang an fremden Kugeln gebraucht. Das Aufräumen gehört zur Werkaufgabe und steht deshalb in der Zeitplanung."
    },
    {
     "phase": "Reflexion",
@@ -326,20 +391,20 @@
      2,
      4
     ],
-    "lehrer": "Zeigt wieder Bausch und Kugel und fragt: „Was hat aus der Wolle Filz gemacht?“\nDaumenprobe: „Ich kann prüfen, ob meine Kugel fertig ist.“\nGibt einen Ausblick: „Aus Filzkugeln kann man Ketten oder Bälle machen. Und aus Wolle kann man auch Fäden drehen.“",
-    "kinder": "Antworten: „Warmes Wasser, Seife und viel Reiben.“\nZeigen mit dem Daumen, wie sicher sie sind.\nNennen, was beim Rollen schwer war.",
+    "lehrer": "Zeigt wieder Bausch und Kugel und die Vermutungsbilder: „Was hat aus der Wolle eine Kugel gemacht?“\nZeichnet zu den Antworten Tropfen, Seife und zwei Hände an die Tafel.\nDaumenprobe: „Ich weiß, wie ich prüfe, ob meine Kugel fertig ist.“\nBittet ein Kind, die Probe vorzumachen.",
+    "kinder": "Antworten: „Wasser, Seife und viel Reiben.“\nStreichen falsche Vermutungen mit durch, zum Beispiel Kleber.\nZeigen mit dem Daumen, wie sicher sie sind, und sehen beim Vormachen zu.",
     "medien": [
      {
       "typ": "frei",
-      "name": "Wollbausch und Filzkugel vom Einstieg"
+      "name": "Wollbausch und Filzkugel vom Einstieg, Vermutungsbilder an der Tafel"
      }
     ],
-    "kommentar": "Die Frage vom Anfang wird mit dem neuen Wissen beantwortet. Die drei Wörter Wasser, Seife und Reiben bleiben als Merksatz haften."
+    "kommentar": "Die drei Zeichen Tropfen, Seife, Hände sind ein Merksatz ohne Schrift. Das Vormachen zeigt, ob die Prüfung wirklich verstanden ist."
    }
   ],
-  "material": "Für jedes Kind: Schafwolle in zwei bis drei Farben, ein Handtuch, eine Schüssel mit handwarmem Seifenwasser (milde Seife, zum Beispiel Olivenseife), Anleitung und Forscherblatt\nFür jedes Paar: zwei kleine Wollflocken für den Vergleich\nZusätzlich: Gummihandschuhe für empfindliche Haut, Lappen und Eimer, Handtücher zum Trocknen, Namensschilder, Tablett für die Rollprobe\nFür die Lehrkraft: Wollbausch und fertige Filzkugel, Vormachschüssel, Wasser zum Ausspülen\nVorher ausprobieren: Eine Kugel selbst filzen, um Wassertemperatur und Dauer einzuschätzen.",
-  "notizen": "Didaktischer Schwerpunkt\n– Im Mittelpunkt steht eine Einsicht: Warmes Wasser, Seife und Reiben machen aus loser Wolle festen Filz. Das Kugelfilzen ist die Anwendung.\n– Flächen, Bilder und das Nadelfilzen folgen in späteren Stunden.\n\nDifferenzierung\n– Basis: vorgelegte kleine Wollflocken, Partnerkind spricht den Takt mit, Ankreuzen und Malen statt Schreiben.\n– Erweitert: zweite Kugel mit zwei Farben in Schichten, ein Tipp für ein anderes Kind.\n– Sprache: die Wörter Wolle, Seife, rollen, fest, weich und Filz mit Gegenstand an die Tafel.\n– Motorik: Wer wenig Kraft hat, rollt auf dem Tisch mit der flachen Hand statt zwischen den Händen.\n\nSicherheit\n– Das Wasser ist handwarm, nie heiß. Vorher mit der Hand prüfen.\n– Seifenwasser gehört nicht in die Augen und in den Mund. Vorher nach Allergien und Hautproblemen fragen.\n– Nasse Stellen auf dem Boden sofort aufwischen, denn man kann dort ausrutschen.\n\nWenn die Zeit knapp wird\n– Auf den Galeriegang verzichten und nur zwei Kugeln gemeinsam ansehen.",
-  "sachanalyse": "Wie Filz entsteht\n– Feuchtigkeit, Wärme und Reibung verbinden tierische Fasern so fest, dass sie sich nicht mehr entwirren lassen [[lwlfilz]]\n– Meist nimmt man dafür Schafwolle [[lwlfilz]]\n– Wollfasern sind außerdem von Natur aus gekräuselt [[spkraus]]\nNassfilzen im Unterricht\n– Wollflocken werden gezupft und auf die Noppenfolie fallen gelassen [[oot 34]]\n– Die Eigenschaften der Wollfasern lassen sich mit allen Sinnen erfahren: sehen, fühlen und riechen [[oot 34]]\n– Die Fasern werden mit Seifenlauge befeuchtet und zuerst sanft, mit der Zeit immer kräftiger bearbeitet [[oot 34]]\n– Die Kinder können beobachten, wie sich die Fasern zu einer Decke verbinden [[oot 34]]\nEinordnung\n– Filzen gehört zu den ältesten Textiltechniken, weil man dafür kaum Hilfsmittel braucht [[lwlfilz]]\n– Beim Trockenfilzen arbeitet man mit einer Filznadel mit abstehenden Widerhaken auf einer Schaumstoffunterlage [[isbfilz]]",
+  "material": "Je Kind: Schafwolle zum Filzen (etwa 8 g, zwei Farben), 1 Handtuch\nJe Paar: 2 kleine Wollflocken, 1 Schüssel mit handwarmem Seifenwasser (milde Seife, etwa Olivenseife)\nJe Tisch: 1 Ausspülschüssel, 1 Tablett, 1 Lappen\nFür alle: 2 Eimer, Namensschilder, Gummihandschuhe bei empfindlicher Haut, Timer\nLehrkraft: 1 Wollbausch, 1 fertige Filzkugel, Vormachschüssel",
+  "notizen": "Plan B\n– Fällt eine Kugel ganz auseinander, wird die Wolle trocken gezupft, neu über Kreuz gelegt und kürzer eingetaucht.\n– Fehlt die Zeit, entfällt der Rundgang. Die Kugeln werden nur abgelegt.\n\nErwartete Ergebnisse\n– Trockene Flocke: höchstens etwas zusammengedrückt, leicht zu zupfen. Nasse Flocke: hält deutlich besser.\n– Kugel: etwa 3 bis 4 cm, fest, kaum Haare abzupfbar. Kleine Falten sind in Ordnung.\n\nSicherheit\n– Wasser nur handwarm, vorher mit der Hand prüfen.\n– Seifenwasser nicht in Augen und Mund. Bei wunder Haut Handschuhe.\n– Nasse Stellen am Boden sofort wischen.\n– Kugeln nicht werfen, nasse Kugeln rutschen und spritzen.\n\nOrganisation\n– Schüsseln nur halb füllen und erst zur Erkundung ausgeben.\n– Kugeln zwei Tage auf dem Handtuch trocknen lassen.",
+  "sachanalyse": "Wie Filz entsteht\n– Feuchtigkeit, Wärme und Reibung verbinden tierische Fasern so fest, dass sie sich nicht mehr entwirren lassen [[lwlfilz]]\n– Meist nimmt man dafür Schafwolle [[lwlfilz]]\n– Wollfasern sind außerdem von Natur aus gekräuselt [[spkraus]]\nNassfilzen im Unterricht\n– Wie sich Wolle anfühlt, wie sie aussieht und riecht, wird durch Betrachten und Fühlen erkundet [[oot 16]]\n– Die Eigenschaften der Wollfasern lassen sich mit allen Sinnen erfahren: sehen, fühlen und riechen [[oot 34]]\n– Die Fasern werden mit Seifenlauge befeuchtet und zuerst sanft, mit der Zeit immer kräftiger bearbeitet [[oot 34]]\n– Die Kinder können beobachten, wie sich die Fasern zu einer Decke verbinden [[oot 34]]\nEinordnung\n– Filzen gehört zu den ältesten Textiltechniken, weil man dafür kaum Hilfsmittel braucht [[lwlfilz]]\n– Beim Trockenfilzen arbeitet man mit einer Filznadel mit abstehenden Widerhaken auf einer Schaumstoffunterlage [[isbfilz]]",
   "lernvoraussetzungen": "Die Kinder kennen Wolle aus der Kleidung und wissen, dass Schafe Wolle haben. Dass Wolle ohne Kleber oder Faden fest werden kann, ist für die meisten neu. Kurze Arbeitsschritte nach Vormachen nachzumachen, ist bekannt.",
   "lv": {
    "vw": [
@@ -387,7 +452,7 @@
    ],
    "kons": [
     {
-     "t": "Vorgelegte Flocken und Partnerkind für Kinder mit Unterstützungsbedarf",
+     "t": "Vorgelegte Flocken und Rollen auf dem Handtuch für Kinder mit Unterstützungsbedarf",
      "art": "diff"
     },
     {
@@ -411,6 +476,72 @@
    "Die Schülerinnen und Schüler können am Vergleich von trocken und mit Seifenwasser geriebener Wolle mit eigenen Worten beschreiben, was beim Reiben mit der Wolle passiert.",
    "Die Schülerinnen und Schüler können mit warmem Seifenwasser und den Händen Schritt für Schritt eine feste Kugel aus Wolle filzen.",
    "Die Schülerinnen und Schüler können mit Fingerprobe und Rollprobe selbstständig prüfen, ob die eigene Filzkugel schon fertig ist."
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Kugel oder lose Flocke?",
+   "min": 6,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Versuch",
+    "Beobachten"
+   ],
+   "tz": [
+    1,
+    2
+   ],
+   "lehrer": "Gibt jedem Paar eine lose Flocke dazu und ein Stück Tisch.\nFragt: „Was springt besser, die Flocke oder deine Kugel? Erst raten, dann fallen lassen.“\nFragt danach: „Warum springt die eine anders als die andere?“",
+   "kinder": "Raten mit dem Zeigefinger und lassen beides aus gleicher Höhe fallen.\nSehen: Die Flocke schwebt und bleibt liegen, die Kugel fällt schneller und federt etwas.\nSagen: „Die Haare in der Kugel sind eng und halten zusammen.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "je Paar 1 lose Wollflocke, die eigenen Kugeln"
+    }
+   ],
+   "kommentar": "Die Kinder wenden das Fühlwissen an und erklären den Unterschied mit dem, was beim Rollen geschah. Lohnt sich, wenn alle Kugeln früh geprüft sind. Das Ziel ist auch ohne diesen Versuch erreicht."
+  },
+  "dida": {
+   "gegenwart": "Wolle tragen die Kinder als Mütze, Socke oder Pullover, und Filz kennen viele von Hausschuhen oder Bastelmaterial. Dass beides aus denselben Haaren bestehen kann, haben sie selten in der Hand gehabt. Manche haben auch erlebt, dass ein Wollpullover nach dem Waschen hart und klein war.",
+   "zukunft": "Die Erfahrung, dass sich lose Fasern mit Feuchte, Wärme und Reiben verbinden, trägt später das Filzen von Flächen und Hohlformen. Sie bildet auch den Gegensatz zum Faden, der durch Drehen entsteht, und zum Gewebe, das gewebt wird. Die Fingerprobe wird in jeder weiteren Filzarbeit gebraucht.",
+   "struktur": "Am Anfang stehen viele einzelne, gekräuselte Haare. Seifenwasser und Bewegung lassen sie ineinandergreifen, und je länger gerieben wird, desto enger. Daraus folgt die Reihenfolge des Tuns: erst sanft, damit die Form bleibt, dann fest, damit sie hart wird.",
+   "exemplar": "Die Kugel steht für jedes Filzstück: An ihr zeigen sich Legen in Schichten, sanfter Beginn, festes Nacharbeiten und Prüfen. Sie ist der einfachste Körper, denn er braucht weder Schablone noch ebene Fläche. Wer sie filzen kann, hat den Kern des Nassfilzens erlebt.",
+   "zugang": "Bausch und fertige Kugel liegen nebeneinander und widersprechen der Erwartung, dass etwas Festes geklebt oder genäht sein muss. Alle Zugänge laufen über Hände, Augen und Sprechen. Forscherblatt und Anleitung arbeiten mit Zeichnungen, die ohne Lesen verständlich sind.",
+   "reduktion": "Ausgewählt sind drei Bedingungen, die ein Kind selbst herstellen kann: Seifenwasser, Wärme und Reiben. Die Schuppen der Wollfaser bleiben weg, weil man sie nicht sehen kann. Gesagt wird, dass die krausen Haare sich ineinander verfangen. Das ist vereinfacht, beschreibt aber richtig, dass sich die Fasern mechanisch verbinden.",
+   "methodik": "Der Vergleich trocken gegen nass kommt vor dem Kugelfilzen, damit das Seifenwasser danach einen Grund hat und nicht nur eine Anweisung ist. Die lange Reibezeit ist in zwei Abschnitte geteilt, weil Sechsjährige nicht am Stück durchhalten und der Druck sich dazwischen ändern muss. Jedes Kind filzt selbst, das Wasser wird zu zweit geteilt, das spart Schüsseln und Wege.",
+   "diff": "Alle vergleichen, filzen und prüfen. Basis hat vorgelegte kleine Flocken, rollt auf dem Handtuch und zeigt beim Prüfen. Erweitert legt eine zweite Farbe als äußere Schicht und kann danach einem Kind mit weicher Kugel einen Tipp geben. Die Lehrkraft entscheidet am Anfang der ersten Arbeitsphase: Fällt der lockere Ball auseinander, bekommt das Kind vorgelegte Flocken.",
+   "schwierig": "Die Kugel bekommt tiefe Falten, weil zu früh gedrückt wurde: eine dünne Flocke darüberlegen, wieder befeuchten und sanft rollen. Sie bleibt weich und locker: Meist fehlt Seifenwasser oder Wärme, also neu eintauchen und länger rollen. Seife brennt in den Augen: Hände nicht ins Gesicht, sofort mit klarem Wasser spülen."
+  },
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Von der Flocke zum Ball\n\n[Wollbausch]          ?          [feste Kugel]\n\nTropfen   +   Seife   +   Hände\n\nerst sanft   dann fest\n\nProben: zupfen und rollen"
+   }
+  ],
+  "vorher": [
+   {
+    "t": "Eine Kugel zur Probe filzen und Dauer und Wassertemperatur notieren, sie ist zugleich Anschauungsstück",
+    "tage": 7
+   },
+   {
+    "t": "Bei den Eltern nach Allergien und Hautproblemen (Seife, Wollfett) fragen",
+    "tage": 10
+   },
+   {
+    "t": "Wolle für 24 Kugeln und 12 Vergleichspaare in Flocken teilen, Forscherblatt und Anleitung drucken",
+    "tage": 1
+   },
+   {
+    "t": "Handtücher, 12 Schüsseln, Eimer und milde Seife bereitlegen, möglichst eine zweite erwachsene Person anfragen",
+    "tage": 1
+   },
+   {
+    "t": "Handwarme Seifenlauge ansetzen und warm halten",
+    "tage": 0
+   }
   ]
  },
  "blaetter": [
@@ -419,7 +550,9 @@
    "name": "Anleitung: So filzt du eine Kugel",
    "s": {
     "titel": "Meine Filzkugel",
-    "groesse": 16
+    "groesse": 16,
+    "klasse": "1",
+    "lin": "1"
    },
    "bs": [
     {
@@ -430,62 +563,62 @@
      "typ": "kasten"
     },
     {
-     "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20300%20180%22%20width%3D%22300%22%20height%3D%22180%22%3E%3Ccircle%20cx%3D%2266%22%20cy%3D%2264%22%20r%3D%2213%22%20fill%3D%22%23f6efe0%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%221.6%22%2F%3E%3Ccircle%20cx%3D%2294%22%20cy%3D%2264%22%20r%3D%2213%22%20fill%3D%22%23f6efe0%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%221.6%22%2F%3E%3Ccircle%20cx%3D%2280%22%20cy%3D%2252%22%20r%3D%2216%22%20fill%3D%22%23f6efe0%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%221.6%22%2F%3E%3Ccircle%20cx%3D%2280%22%20cy%3D%2268%22%20r%3D%2213%22%20fill%3D%22%23f6efe0%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%221.6%22%2F%3E%3Ccircle%20cx%3D%2270%22%20cy%3D%2262%22%20r%3D%2210%22%20fill%3D%22%23f6efe0%22%20stroke%3D%22%23f6efe0%22%20stroke-width%3D%220%22%2F%3E%3Ccircle%20cx%3D%2290%22%20cy%3D%2262%22%20r%3D%2210%22%20fill%3D%22%23f6efe0%22%20stroke%3D%22%23f6efe0%22%20stroke-width%3D%220%22%2F%3E%3Ccircle%20cx%3D%2280%22%20cy%3D%2256%22%20r%3D%2213%22%20fill%3D%22%23f6efe0%22%20stroke%3D%22%23f6efe0%22%20stroke-width%3D%220%22%2F%3E%3Ccircle%20cx%3D%2280%22%20cy%3D%2266%22%20r%3D%2210%22%20fill%3D%22%23f6efe0%22%20stroke%3D%22%23f6efe0%22%20stroke-width%3D%220%22%2F%3E%3Ccircle%20cx%3D%22136%22%20cy%3D%2249%22%20r%3D%2213%22%20fill%3D%22%23f6efe0%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%221.6%22%2F%3E%3Ccircle%20cx%3D%22164%22%20cy%3D%2249%22%20r%3D%2213%22%20fill%3D%22%23f6efe0%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%221.6%22%2F%3E%3Ccircle%20cx%3D%22150%22%20cy%3D%2237%22%20r%3D%2216%22%20fill%3D%22%23f6efe0%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%221.6%22%2F%3E%3Ccircle%20cx%3D%22150%22%20cy%3D%2253%22%20r%3D%2213%22%20fill%3D%22%23f6efe0%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%221.6%22%2F%3E%3Ccircle%20cx%3D%22140%22%20cy%3D%2247%22%20r%3D%2210%22%20fill%3D%22%23f6efe0%22%20stroke%3D%22%23f6efe0%22%20stroke-width%3D%220%22%2F%3E%3Ccircle%20cx%3D%22160%22%20cy%3D%2247%22%20r%3D%2210%22%20fill%3D%22%23f6efe0%22%20stroke%3D%22%23f6efe0%22%20stroke-width%3D%220%22%2F%3E%3Ccircle%20cx%3D%22150%22%20cy%3D%2241%22%20r%3D%2213%22%20fill%3D%22%23f6efe0%22%20stroke%3D%22%23f6efe0%22%20stroke-width%3D%220%22%2F%3E%3Ccircle%20cx%3D%22150%22%20cy%3D%2251%22%20r%3D%2210%22%20fill%3D%22%23f6efe0%22%20stroke%3D%22%23f6efe0%22%20stroke-width%3D%220%22%2F%3E%3Ccircle%20cx%3D%22206%22%20cy%3D%2274%22%20r%3D%2213%22%20fill%3D%22%23f6efe0%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%221.6%22%2F%3E%3Ccircle%20cx%3D%22234%22%20cy%3D%2274%22%20r%3D%2213%22%20fill%3D%22%23f6efe0%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%221.6%22%2F%3E%3Ccircle%20cx%3D%22220%22%20cy%3D%2262%22%20r%3D%2216%22%20fill%3D%22%23f6efe0%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%221.6%22%2F%3E%3Ccircle%20cx%3D%22220%22%20cy%3D%2278%22%20r%3D%2213%22%20fill%3D%22%23f6efe0%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%221.6%22%2F%3E%3Ccircle%20cx%3D%22210%22%20cy%3D%2272%22%20r%3D%2210%22%20fill%3D%22%23f6efe0%22%20stroke%3D%22%23f6efe0%22%20stroke-width%3D%220%22%2F%3E%3Ccircle%20cx%3D%22230%22%20cy%3D%2272%22%20r%3D%2210%22%20fill%3D%22%23f6efe0%22%20stroke%3D%22%23f6efe0%22%20stroke-width%3D%220%22%2F%3E%3Ccircle%20cx%3D%22220%22%20cy%3D%2266%22%20r%3D%2213%22%20fill%3D%22%23f6efe0%22%20stroke%3D%22%23f6efe0%22%20stroke-width%3D%220%22%2F%3E%3Ccircle%20cx%3D%22220%22%20cy%3D%2276%22%20r%3D%2210%22%20fill%3D%22%23f6efe0%22%20stroke%3D%22%23f6efe0%22%20stroke-width%3D%220%22%2F%3E%3Ccircle%20cx%3D%2286%22%20cy%3D%22129%22%20r%3D%2213%22%20fill%3D%22%23f6efe0%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%221.6%22%2F%3E%3Ccircle%20cx%3D%22114%22%20cy%3D%22129%22%20r%3D%2213%22%20fill%3D%22%23f6efe0%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%221.6%22%2F%3E%3Ccircle%20cx%3D%22100%22%20cy%3D%22117%22%20r%3D%2216%22%20fill%3D%22%23f6efe0%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%221.6%22%2F%3E%3Ccircle%20cx%3D%22100%22%20cy%3D%22133%22%20r%3D%2213%22%20fill%3D%22%23f6efe0%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%221.6%22%2F%3E%3Ccircle%20cx%3D%2290%22%20cy%3D%22127%22%20r%3D%2210%22%20fill%3D%22%23f6efe0%22%20stroke%3D%22%23f6efe0%22%20stroke-width%3D%220%22%2F%3E%3Ccircle%20cx%3D%22110%22%20cy%3D%22127%22%20r%3D%2210%22%20fill%3D%22%23f6efe0%22%20stroke%3D%22%23f6efe0%22%20stroke-width%3D%220%22%2F%3E%3Ccircle%20cx%3D%22100%22%20cy%3D%22121%22%20r%3D%2213%22%20fill%3D%22%23f6efe0%22%20stroke%3D%22%23f6efe0%22%20stroke-width%3D%220%22%2F%3E%3Ccircle%20cx%3D%22100%22%20cy%3D%22131%22%20r%3D%2210%22%20fill%3D%22%23f6efe0%22%20stroke%3D%22%23f6efe0%22%20stroke-width%3D%220%22%2F%3E%3Ccircle%20cx%3D%22171%22%20cy%3D%22134%22%20r%3D%2213%22%20fill%3D%22%23f6efe0%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%221.6%22%2F%3E%3Ccircle%20cx%3D%22199%22%20cy%3D%22134%22%20r%3D%2213%22%20fill%3D%22%23f6efe0%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%221.6%22%2F%3E%3Ccircle%20cx%3D%22185%22%20cy%3D%22122%22%20r%3D%2216%22%20fill%3D%22%23f6efe0%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%221.6%22%2F%3E%3Ccircle%20cx%3D%22185%22%20cy%3D%22138%22%20r%3D%2213%22%20fill%3D%22%23f6efe0%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%221.6%22%2F%3E%3Ccircle%20cx%3D%22175%22%20cy%3D%22132%22%20r%3D%2210%22%20fill%3D%22%23f6efe0%22%20stroke%3D%22%23f6efe0%22%20stroke-width%3D%220%22%2F%3E%3Ccircle%20cx%3D%22195%22%20cy%3D%22132%22%20r%3D%2210%22%20fill%3D%22%23f6efe0%22%20stroke%3D%22%23f6efe0%22%20stroke-width%3D%220%22%2F%3E%3Ccircle%20cx%3D%22185%22%20cy%3D%22126%22%20r%3D%2213%22%20fill%3D%22%23f6efe0%22%20stroke%3D%22%23f6efe0%22%20stroke-width%3D%220%22%2F%3E%3Ccircle%20cx%3D%22185%22%20cy%3D%22136%22%20r%3D%2210%22%20fill%3D%22%23f6efe0%22%20stroke%3D%22%23f6efe0%22%20stroke-width%3D%220%22%2F%3E%3Ccircle%20cx%3D%2222%22%20cy%3D%2222%22%20r%3D%2217%22%20fill%3D%22%23f08a3c%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%2F%3E%3Ctext%20x%3D%2222%22%20y%3D%2230%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2223%22%20font-weight%3D%22bold%22%20fill%3D%22%23fff%22%3E1%3C%2Ftext%3E%3C%2Fsvg%3E",
+     "src": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 180' width='300' height='180'%3E%3Ccircle cx='66' cy='64' r='13' fill='%23f6efe0' stroke='%231e2633' stroke-width='1.6'/%3E%3Ccircle cx='94' cy='64' r='13' fill='%23f6efe0' stroke='%231e2633' stroke-width='1.6'/%3E%3Ccircle cx='80' cy='52' r='16' fill='%23f6efe0' stroke='%231e2633' stroke-width='1.6'/%3E%3Ccircle cx='80' cy='68' r='13' fill='%23f6efe0' stroke='%231e2633' stroke-width='1.6'/%3E%3Ccircle cx='70' cy='62' r='10' fill='%23f6efe0' stroke='%23f6efe0' stroke-width='0'/%3E%3Ccircle cx='90' cy='62' r='10' fill='%23f6efe0' stroke='%23f6efe0' stroke-width='0'/%3E%3Ccircle cx='80' cy='56' r='13' fill='%23f6efe0' stroke='%23f6efe0' stroke-width='0'/%3E%3Ccircle cx='80' cy='66' r='10' fill='%23f6efe0' stroke='%23f6efe0' stroke-width='0'/%3E%3Ccircle cx='136' cy='49' r='13' fill='%23f6efe0' stroke='%231e2633' stroke-width='1.6'/%3E%3Ccircle cx='164' cy='49' r='13' fill='%23f6efe0' stroke='%231e2633' stroke-width='1.6'/%3E%3Ccircle cx='150' cy='37' r='16' fill='%23f6efe0' stroke='%231e2633' stroke-width='1.6'/%3E%3Ccircle cx='150' cy='53' r='13' fill='%23f6efe0' stroke='%231e2633' stroke-width='1.6'/%3E%3Ccircle cx='140' cy='47' r='10' fill='%23f6efe0' stroke='%23f6efe0' stroke-width='0'/%3E%3Ccircle cx='160' cy='47' r='10' fill='%23f6efe0' stroke='%23f6efe0' stroke-width='0'/%3E%3Ccircle cx='150' cy='41' r='13' fill='%23f6efe0' stroke='%23f6efe0' stroke-width='0'/%3E%3Ccircle cx='150' cy='51' r='10' fill='%23f6efe0' stroke='%23f6efe0' stroke-width='0'/%3E%3Ccircle cx='206' cy='74' r='13' fill='%23f6efe0' stroke='%231e2633' stroke-width='1.6'/%3E%3Ccircle cx='234' cy='74' r='13' fill='%23f6efe0' stroke='%231e2633' stroke-width='1.6'/%3E%3Ccircle cx='220' cy='62' r='16' fill='%23f6efe0' stroke='%231e2633' stroke-width='1.6'/%3E%3Ccircle cx='220' cy='78' r='13' fill='%23f6efe0' stroke='%231e2633' stroke-width='1.6'/%3E%3Ccircle cx='210' cy='72' r='10' fill='%23f6efe0' stroke='%23f6efe0' stroke-width='0'/%3E%3Ccircle cx='230' cy='72' r='10' fill='%23f6efe0' stroke='%23f6efe0' stroke-width='0'/%3E%3Ccircle cx='220' cy='66' r='13' fill='%23f6efe0' stroke='%23f6efe0' stroke-width='0'/%3E%3Ccircle cx='220' cy='76' r='10' fill='%23f6efe0' stroke='%23f6efe0' stroke-width='0'/%3E%3Ccircle cx='86' cy='129' r='13' fill='%23f6efe0' stroke='%231e2633' stroke-width='1.6'/%3E%3Ccircle cx='114' cy='129' r='13' fill='%23f6efe0' stroke='%231e2633' stroke-width='1.6'/%3E%3Ccircle cx='100' cy='117' r='16' fill='%23f6efe0' stroke='%231e2633' stroke-width='1.6'/%3E%3Ccircle cx='100' cy='133' r='13' fill='%23f6efe0' stroke='%231e2633' stroke-width='1.6'/%3E%3Ccircle cx='90' cy='127' r='10' fill='%23f6efe0' stroke='%23f6efe0' stroke-width='0'/%3E%3Ccircle cx='110' cy='127' r='10' fill='%23f6efe0' stroke='%23f6efe0' stroke-width='0'/%3E%3Ccircle cx='100' cy='121' r='13' fill='%23f6efe0' stroke='%23f6efe0' stroke-width='0'/%3E%3Ccircle cx='100' cy='131' r='10' fill='%23f6efe0' stroke='%23f6efe0' stroke-width='0'/%3E%3Ccircle cx='171' cy='134' r='13' fill='%23f6efe0' stroke='%231e2633' stroke-width='1.6'/%3E%3Ccircle cx='199' cy='134' r='13' fill='%23f6efe0' stroke='%231e2633' stroke-width='1.6'/%3E%3Ccircle cx='185' cy='122' r='16' fill='%23f6efe0' stroke='%231e2633' stroke-width='1.6'/%3E%3Ccircle cx='185' cy='138' r='13' fill='%23f6efe0' stroke='%231e2633' stroke-width='1.6'/%3E%3Ccircle cx='175' cy='132' r='10' fill='%23f6efe0' stroke='%23f6efe0' stroke-width='0'/%3E%3Ccircle cx='195' cy='132' r='10' fill='%23f6efe0' stroke='%23f6efe0' stroke-width='0'/%3E%3Ccircle cx='185' cy='126' r='13' fill='%23f6efe0' stroke='%23f6efe0' stroke-width='0'/%3E%3Ccircle cx='185' cy='136' r='10' fill='%23f6efe0' stroke='%23f6efe0' stroke-width='0'/%3E%3Ccircle cx='22' cy='22' r='17' fill='%23f08a3c' stroke='%231e2633' stroke-width='2'/%3E%3Ctext x='22' y='30' text-anchor='middle' font-family='Arial,sans-serif' font-size='23' font-weight='bold' fill='%23fff'%3E1%3C/text%3E%3C/svg%3E",
      "ratio": 0.6,
      "breite": 84,
      "align": "mitte",
      "rahmen": false,
-     "unter": "Zupfe die Wolle.",
+     "unter": "zupfen",
      "typ": "bild",
      "bf": 0.5
     },
     {
-     "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20300%20180%22%20width%3D%22300%22%20height%3D%22180%22%3E%3Ccircle%20cx%3D%22113.6%22%20cy%3D%22100.4%22%20r%3D%2233.800000000000004%22%20fill%3D%22%23f6efe0%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%221.6%22%2F%3E%3Ccircle%20cx%3D%22186.4%22%20cy%3D%22100.4%22%20r%3D%2233.800000000000004%22%20fill%3D%22%23f6efe0%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%221.6%22%2F%3E%3Ccircle%20cx%3D%22150.0%22%20cy%3D%2269.2%22%20r%3D%2241.6%22%20fill%3D%22%23f6efe0%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%221.6%22%2F%3E%3Ccircle%20cx%3D%22150.0%22%20cy%3D%22110.8%22%20r%3D%2233.800000000000004%22%20fill%3D%22%23f6efe0%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%221.6%22%2F%3E%3Ccircle%20cx%3D%22124.0%22%20cy%3D%2295.2%22%20r%3D%2226.0%22%20fill%3D%22%23f6efe0%22%20stroke%3D%22%23f6efe0%22%20stroke-width%3D%220%22%2F%3E%3Ccircle%20cx%3D%22176.0%22%20cy%3D%2295.2%22%20r%3D%2226.0%22%20fill%3D%22%23f6efe0%22%20stroke%3D%22%23f6efe0%22%20stroke-width%3D%220%22%2F%3E%3Ccircle%20cx%3D%22150.0%22%20cy%3D%2279.6%22%20r%3D%2233.800000000000004%22%20fill%3D%22%23f6efe0%22%20stroke%3D%22%23f6efe0%22%20stroke-width%3D%220%22%2F%3E%3Ccircle%20cx%3D%22150.0%22%20cy%3D%22105.6%22%20r%3D%2226.0%22%20fill%3D%22%23f6efe0%22%20stroke%3D%22%23f6efe0%22%20stroke-width%3D%220%22%2F%3E%3Ccircle%20cx%3D%2222%22%20cy%3D%2222%22%20r%3D%2217%22%20fill%3D%22%23f08a3c%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%2F%3E%3Ctext%20x%3D%2222%22%20y%3D%2230%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2223%22%20font-weight%3D%22bold%22%20fill%3D%22%23fff%22%3E2%3C%2Ftext%3E%3C%2Fsvg%3E",
+     "src": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 180' width='300' height='180'%3E%3Ccircle cx='113.6' cy='100.4' r='33.800000000000004' fill='%23f6efe0' stroke='%231e2633' stroke-width='1.6'/%3E%3Ccircle cx='186.4' cy='100.4' r='33.800000000000004' fill='%23f6efe0' stroke='%231e2633' stroke-width='1.6'/%3E%3Ccircle cx='150.0' cy='69.2' r='41.6' fill='%23f6efe0' stroke='%231e2633' stroke-width='1.6'/%3E%3Ccircle cx='150.0' cy='110.8' r='33.800000000000004' fill='%23f6efe0' stroke='%231e2633' stroke-width='1.6'/%3E%3Ccircle cx='124.0' cy='95.2' r='26.0' fill='%23f6efe0' stroke='%23f6efe0' stroke-width='0'/%3E%3Ccircle cx='176.0' cy='95.2' r='26.0' fill='%23f6efe0' stroke='%23f6efe0' stroke-width='0'/%3E%3Ccircle cx='150.0' cy='79.6' r='33.800000000000004' fill='%23f6efe0' stroke='%23f6efe0' stroke-width='0'/%3E%3Ccircle cx='150.0' cy='105.6' r='26.0' fill='%23f6efe0' stroke='%23f6efe0' stroke-width='0'/%3E%3Ccircle cx='22' cy='22' r='17' fill='%23f08a3c' stroke='%231e2633' stroke-width='2'/%3E%3Ctext x='22' y='30' text-anchor='middle' font-family='Arial,sans-serif' font-size='23' font-weight='bold' fill='%23fff'%3E2%3C/text%3E%3C/svg%3E",
      "ratio": 0.6,
      "breite": 84,
      "align": "mitte",
      "rahmen": false,
-     "unter": "Lege eine lockere Kugel.",
+     "unter": "formen",
      "typ": "bild",
      "bf": 0.5
     },
     {
-     "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20300%20180%22%20width%3D%22300%22%20height%3D%22180%22%3E%3Cpath%20d%3D%22M60%20105%20Q75%20165%20150%20165%20Q225%20165%20240%20105%20Z%22%20fill%3D%22%23bfe3f5%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222.4%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%2F%3E%3Ccircle%20cx%3D%22126.2%22%20cy%3D%22101.8%22%20r%3D%2222.099999999999998%22%20fill%3D%22%23f6efe0%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%221.6%22%2F%3E%3Ccircle%20cx%3D%22173.8%22%20cy%3D%22101.8%22%20r%3D%2222.099999999999998%22%20fill%3D%22%23f6efe0%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%221.6%22%2F%3E%3Ccircle%20cx%3D%22150.0%22%20cy%3D%2281.4%22%20r%3D%2227.2%22%20fill%3D%22%23f6efe0%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%221.6%22%2F%3E%3Ccircle%20cx%3D%22150.0%22%20cy%3D%22108.6%22%20r%3D%2222.099999999999998%22%20fill%3D%22%23f6efe0%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%221.6%22%2F%3E%3Ccircle%20cx%3D%22133.0%22%20cy%3D%2298.4%22%20r%3D%2217.0%22%20fill%3D%22%23f6efe0%22%20stroke%3D%22%23f6efe0%22%20stroke-width%3D%220%22%2F%3E%3Ccircle%20cx%3D%22167.0%22%20cy%3D%2298.4%22%20r%3D%2217.0%22%20fill%3D%22%23f6efe0%22%20stroke%3D%22%23f6efe0%22%20stroke-width%3D%220%22%2F%3E%3Ccircle%20cx%3D%22150.0%22%20cy%3D%2288.2%22%20r%3D%2222.099999999999998%22%20fill%3D%22%23f6efe0%22%20stroke%3D%22%23f6efe0%22%20stroke-width%3D%220%22%2F%3E%3Ccircle%20cx%3D%22150.0%22%20cy%3D%22105.2%22%20r%3D%2217.0%22%20fill%3D%22%23f6efe0%22%20stroke%3D%22%23f6efe0%22%20stroke-width%3D%220%22%2F%3E%3Cpath%20d%3D%22M75%2052%20Q65%2068%2075%2076%20Q85%2068%2075%2052Z%22%20fill%3D%22%234f8fe0%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222.4%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%2F%3E%3Cpath%20d%3D%22M225%2045%20Q215%2061%20225%2069%20Q235%2061%20225%2045Z%22%20fill%3D%22%234f8fe0%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222.4%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%2F%3E%3Ccircle%20cx%3D%22100%22%20cy%3D%22112%22%20r%3D%229%22%20fill%3D%22%23fff%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%221.6%22%2F%3E%3Ccircle%20cx%3D%22205%22%20cy%3D%22110%22%20r%3D%2212%22%20fill%3D%22%23fff%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%221.6%22%2F%3E%3Ccircle%20cx%3D%2222%22%20cy%3D%2222%22%20r%3D%2217%22%20fill%3D%22%23f08a3c%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%2F%3E%3Ctext%20x%3D%2222%22%20y%3D%2230%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2223%22%20font-weight%3D%22bold%22%20fill%3D%22%23fff%22%3E3%3C%2Ftext%3E%3C%2Fsvg%3E",
+     "src": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 180' width='300' height='180'%3E%3Cpath d='M60 105 Q75 165 150 165 Q225 165 240 105 Z' fill='%23bfe3f5' stroke='%231e2633' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3Ccircle cx='126.2' cy='101.8' r='22.099999999999998' fill='%23f6efe0' stroke='%231e2633' stroke-width='1.6'/%3E%3Ccircle cx='173.8' cy='101.8' r='22.099999999999998' fill='%23f6efe0' stroke='%231e2633' stroke-width='1.6'/%3E%3Ccircle cx='150.0' cy='81.4' r='27.2' fill='%23f6efe0' stroke='%231e2633' stroke-width='1.6'/%3E%3Ccircle cx='150.0' cy='108.6' r='22.099999999999998' fill='%23f6efe0' stroke='%231e2633' stroke-width='1.6'/%3E%3Ccircle cx='133.0' cy='98.4' r='17.0' fill='%23f6efe0' stroke='%23f6efe0' stroke-width='0'/%3E%3Ccircle cx='167.0' cy='98.4' r='17.0' fill='%23f6efe0' stroke='%23f6efe0' stroke-width='0'/%3E%3Ccircle cx='150.0' cy='88.2' r='22.099999999999998' fill='%23f6efe0' stroke='%23f6efe0' stroke-width='0'/%3E%3Ccircle cx='150.0' cy='105.2' r='17.0' fill='%23f6efe0' stroke='%23f6efe0' stroke-width='0'/%3E%3Cpath d='M75 52 Q65 68 75 76 Q85 68 75 52Z' fill='%234f8fe0' stroke='%231e2633' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M225 45 Q215 61 225 69 Q235 61 225 45Z' fill='%234f8fe0' stroke='%231e2633' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3Ccircle cx='100' cy='112' r='9' fill='%23fff' stroke='%231e2633' stroke-width='1.6'/%3E%3Ccircle cx='205' cy='110' r='12' fill='%23fff' stroke='%231e2633' stroke-width='1.6'/%3E%3Ccircle cx='22' cy='22' r='17' fill='%23f08a3c' stroke='%231e2633' stroke-width='2'/%3E%3Ctext x='22' y='30' text-anchor='middle' font-family='Arial,sans-serif' font-size='23' font-weight='bold' fill='%23fff'%3E3%3C/text%3E%3C/svg%3E",
      "ratio": 0.6,
      "breite": 84,
      "align": "mitte",
      "rahmen": false,
-     "unter": "Tauche sie in Seifenwasser.",
+     "unter": "tauchen",
      "typ": "bild",
      "bf": 0.5
     },
     {
-     "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20300%20180%22%20width%3D%22300%22%20height%3D%22180%22%3E%3Cellipse%20cx%3D%22150%22%20cy%3D%22150%22%20rx%3D%22100%22%20ry%3D%2222%22%20fill%3D%22%23f6cba6%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222.4%22%2F%3E%3Cellipse%20cx%3D%22150%22%20cy%3D%2242%22%20rx%3D%2280%22%20ry%3D%2220%22%20fill%3D%22%23f6cba6%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222.4%22%2F%3E%3Ccircle%20cx%3D%22150%22%20cy%3D%2296%22%20r%3D%2233%22%20fill%3D%22%23d1492e%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222.4%22%2F%3E%3Cpath%20d%3D%22M75%2080%20Q60%2096%2075%20112%22%20fill%3D%22none%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222.4%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%2F%3E%3Cpath%20d%3D%22M225%2080%20Q240%2096%20225%20112%22%20fill%3D%22none%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222.4%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%2F%3E%3Cpath%20d%3D%22M75%2080%20l-2%2012%20M75%2080%20l12%202%22%20fill%3D%22none%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222.4%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%2F%3E%3Cpath%20d%3D%22M225%20112%20l2%20-12%20M225%20112%20l-12%20-2%22%20fill%3D%22none%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222.4%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%2F%3E%3Ccircle%20cx%3D%2222%22%20cy%3D%2222%22%20r%3D%2217%22%20fill%3D%22%23f08a3c%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%2F%3E%3Ctext%20x%3D%2222%22%20y%3D%2230%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2223%22%20font-weight%3D%22bold%22%20fill%3D%22%23fff%22%3E4%3C%2Ftext%3E%3C%2Fsvg%3E",
+     "src": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 180' width='300' height='180'%3E%3Cellipse cx='150' cy='150' rx='100' ry='22' fill='%23f6cba6' stroke='%231e2633' stroke-width='2.4'/%3E%3Cellipse cx='150' cy='42' rx='80' ry='20' fill='%23f6cba6' stroke='%231e2633' stroke-width='2.4'/%3E%3Ccircle cx='150' cy='96' r='33' fill='%23d1492e' stroke='%231e2633' stroke-width='2.4'/%3E%3Cpath d='M75 80 Q60 96 75 112' fill='none' stroke='%231e2633' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M225 80 Q240 96 225 112' fill='none' stroke='%231e2633' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M75 80 l-2 12 M75 80 l12 2' fill='none' stroke='%231e2633' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M225 112 l2 -12 M225 112 l-12 -2' fill='none' stroke='%231e2633' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3Ccircle cx='22' cy='22' r='17' fill='%23f08a3c' stroke='%231e2633' stroke-width='2'/%3E%3Ctext x='22' y='30' text-anchor='middle' font-family='Arial,sans-serif' font-size='23' font-weight='bold' fill='%23fff'%3E4%3C/text%3E%3C/svg%3E",
      "ratio": 0.6,
      "breite": 84,
      "align": "mitte",
      "rahmen": false,
-     "unter": "Rolle sie zwischen den Händen.",
+     "unter": "rollen",
      "typ": "bild",
      "bf": 0.5
     },
     {
-     "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20300%20180%22%20width%3D%22300%22%20height%3D%22180%22%3E%3Ccircle%20cx%3D%22140%22%20cy%3D%22122%22%20r%3D%2246%22%20fill%3D%22%23d1492e%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222.4%22%2F%3E%3Cpath%20d%3D%22M158%2082%20Q175%2070%20190%2066%22%20fill%3D%22none%22%20stroke%3D%22%23d1492e%22%20stroke-width%3D%224%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%2F%3E%3Cellipse%20cx%3D%22198%22%20cy%3D%2234%22%20rx%3D%2216%22%20ry%3D%2230%22%20transform%3D%22rotate%2820%20198%2034%29%22%20fill%3D%22%23f6cba6%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222.4%22%2F%3E%3Cellipse%20cx%3D%22232%22%20cy%3D%2276%22%20rx%3D%2234%22%20ry%3D%2215%22%20transform%3D%22rotate%2812%20232%2076%29%22%20fill%3D%22%23f6cba6%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222.4%22%2F%3E%3Ccircle%20cx%3D%2222%22%20cy%3D%2222%22%20r%3D%2217%22%20fill%3D%22%23f08a3c%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%2F%3E%3Ctext%20x%3D%2222%22%20y%3D%2230%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2223%22%20font-weight%3D%22bold%22%20fill%3D%22%23fff%22%3E5%3C%2Ftext%3E%3C%2Fsvg%3E",
+     "src": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 180' width='300' height='180'%3E%3Ccircle cx='140' cy='122' r='46' fill='%23d1492e' stroke='%231e2633' stroke-width='2.4'/%3E%3Cpath d='M158 82 Q175 70 190 66' fill='none' stroke='%23d1492e' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cellipse cx='198' cy='34' rx='16' ry='30' transform='rotate(20 198 34)' fill='%23f6cba6' stroke='%231e2633' stroke-width='2.4'/%3E%3Cellipse cx='232' cy='76' rx='34' ry='15' transform='rotate(12 232 76)' fill='%23f6cba6' stroke='%231e2633' stroke-width='2.4'/%3E%3Ccircle cx='22' cy='22' r='17' fill='%23f08a3c' stroke='%231e2633' stroke-width='2'/%3E%3Ctext x='22' y='30' text-anchor='middle' font-family='Arial,sans-serif' font-size='23' font-weight='bold' fill='%23fff'%3E5%3C/text%3E%3C/svg%3E",
      "ratio": 0.6,
      "breite": 84,
      "align": "mitte",
      "rahmen": false,
-     "unter": "Fingerprobe: Geht nichts mehr ab?",
+     "unter": "prüfen",
      "typ": "bild",
      "bf": 0.5
     },
     {
-     "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20300%20180%22%20width%3D%22300%22%20height%3D%22180%22%3E%3Cpath%20d%3D%22M60%2040%20H140%20V65%22%20fill%3D%22none%22%20stroke%3D%22%235b6b82%22%20stroke-width%3D%2212%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%2F%3E%3Cpath%20d%3D%22M140%2080%20v10%20M128%2085%20v10%20M152%2085%20v10%22%20fill%3D%22none%22%20stroke%3D%22%234f8fe0%22%20stroke-width%3D%225%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%2F%3E%3Ccircle%20cx%3D%22140%22%20cy%3D%22128%22%20r%3D%2230%22%20fill%3D%22%23d1492e%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222.4%22%2F%3E%3Cpath%20d%3D%22M50%20160%20H250%22%20fill%3D%22none%22%20stroke%3D%22%237fb26a%22%20stroke-width%3D%2216%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%2F%3E%3Ccircle%20cx%3D%2222%22%20cy%3D%2222%22%20r%3D%2217%22%20fill%3D%22%23f08a3c%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%2F%3E%3Ctext%20x%3D%2222%22%20y%3D%2230%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2223%22%20font-weight%3D%22bold%22%20fill%3D%22%23fff%22%3E6%3C%2Ftext%3E%3C%2Fsvg%3E",
+     "src": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 180' width='300' height='180'%3E%3Cpath d='M60 40 H140 V65' fill='none' stroke='%235b6b82' stroke-width='12' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M140 80 v10 M128 85 v10 M152 85 v10' fill='none' stroke='%234f8fe0' stroke-width='5' stroke-linecap='round' stroke-linejoin='round'/%3E%3Ccircle cx='140' cy='128' r='30' fill='%23d1492e' stroke='%231e2633' stroke-width='2.4'/%3E%3Cpath d='M50 160 H250' fill='none' stroke='%237fb26a' stroke-width='16' stroke-linecap='round' stroke-linejoin='round'/%3E%3Ccircle cx='22' cy='22' r='17' fill='%23f08a3c' stroke='%231e2633' stroke-width='2'/%3E%3Ctext x='22' y='30' text-anchor='middle' font-family='Arial,sans-serif' font-size='23' font-weight='bold' fill='%23fff'%3E6%3C/text%3E%3C/svg%3E",
      "ratio": 0.6,
      "breite": 84,
      "align": "mitte",
      "rahmen": false,
-     "unter": "Spüle sie aus und drücke sie im Handtuch.",
+     "unter": "spülen",
      "typ": "bild",
      "bf": 0.5
     }
@@ -497,94 +630,18 @@
    "s": {
     "titel": "Trocken oder nass?",
     "groesse": 16,
-    "lin": "1"
+    "lin": "1",
+    "klasse": "1"
    },
    "bs": [
     {
-     "zellen": [
-      [
-       "Die Flocke",
-       "trocken",
-       "mit Seifenwasser"
-      ],
-      [
-       "Sie hält zusammen.",
-       "",
-       ""
-      ],
-      [
-       "Ich kann Fasern abzupfen.",
-       "",
-       ""
-      ]
-     ],
-     "zl": 3,
-     "sp": 3,
-     "kopf": true,
-     "zh": 14,
-     "align": "links",
-     "breiten": "inhalt",
-     "linien": "alle",
-     "farbe": "grau",
-     "typ": "tabelle"
-    },
-    {
-     "anw": "Male beide Flocken nach dem Reiben.",
-     "loesung": "Trocken: locker. Mit Seifenwasser: fest.",
-     "niveau": 1,
-     "z": 0,
-     "lin": "",
-     "typ": "aufgabe"
-    },
-    {
-     "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20600%20198%22%20width%3D%22600%22%20height%3D%22198%22%3E%3Crect%20x%3D%222%22%20y%3D%224%22%20width%3D%22292%22%20height%3D%22190%22%20rx%3D%2210%22%20fill%3D%22%23fff%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%2F%3E%3Ctext%20x%3D%22148%22%20y%3D%2228%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2218%22%20fill%3D%22%231e2633%22%3Etrocken%3C%2Ftext%3E%3Crect%20x%3D%22306%22%20y%3D%224%22%20width%3D%22292%22%20height%3D%22190%22%20rx%3D%2210%22%20fill%3D%22%23fff%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%2F%3E%3Ctext%20x%3D%22452%22%20y%3D%2228%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2218%22%20fill%3D%22%231e2633%22%3Emit%20Seifenwasser%3C%2Ftext%3E%3C%2Fsvg%3E",
-     "ratio": 0.33,
+     "src": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 710' width='600' height='710' fill='none' stroke='%231e2633' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Crect x='4' y='4' width='290' height='330' rx='14'/%3E%3Crect x='306' y='4' width='290' height='330' rx='14'/%3E%3Cg transform='translate(40,18) scale(1.0)'%3E%3Cpath d='M8 40V16q0-6 5-6t5 6v14V8q0-6 5-6t5 6v22V12q0-6 5-6t5 6v24l4-8q4-6 9-3t2 9l-9 18q-5 10-18 10T12 52z'/%3E%3C/g%3E%3Ctext x='180' y='58' font-family='sans-serif' font-size='30' text-anchor='middle' fill='%23111' stroke='none'%3Etrocken%3C/text%3E%3Cpath d='M352 20q-18 24-18 34a18 18 0 0 0 36 0q0-10-18-34z' fill='%23cfe8f8'/%3E%3Cg transform='translate(382,18) scale(1.0)'%3E%3Cpath d='M8 40V16q0-6 5-6t5 6v14V8q0-6 5-6t5 6v22V12q0-6 5-6t5 6v24l4-8q4-6 9-3t2 9l-9 18q-5 10-18 10T12 52z'/%3E%3C/g%3E%3Ctext x='515' y='58' font-family='sans-serif' font-size='30' text-anchor='middle' fill='%23111' stroke='none'%3Enass%3C/text%3E%3Cpath d='M4 92h290M306 92h290'/%3E%3Ctext x='300' y='390' font-family='sans-serif' font-size='34' text-anchor='middle' fill='%23111' stroke='none'%3EMeine Kugel%3C/text%3E%3Crect x='4' y='410' width='592' height='140' rx='14'/%3E%3Crect x='4' y='566' width='592' height='140' rx='14'/%3E%3Ccircle cx='80' cy='488' r='38' fill='%23f4e3c3'/%3E%3Cpath d='M108 462q20-20 34-24M104 450l20 4M130 420q14 8 16 22'/%3E%3Ctext x='230' y='492' font-family='sans-serif' font-size='30' text-anchor='middle' fill='%23111' stroke='none'%3Ezupfen%3C/text%3E%3Ccircle cx='440' cy='480' r='22'/%3E%3Ccircle cx='432' cy='474' r='2' fill='black'/%3E%3Ccircle cx='448' cy='474' r='2' fill='black'/%3E%3Cpath d='M430 487q10 10 20 0'/%3E%3Ccircle cx='530' cy='480' r='22'/%3E%3Ccircle cx='522' cy='474' r='2' fill='black'/%3E%3Ccircle cx='538' cy='474' r='2' fill='black'/%3E%3Cpath d='M520 490h20'/%3E%3Ccircle cx='70' cy='636' r='34' fill='%23f4e3c3'/%3E%3Cpath d='M20 676h180M118 636h50l-14-10m14 10l-14 10'/%3E%3Ctext x='260' y='648' font-family='sans-serif' font-size='30' text-anchor='middle' fill='%23111' stroke='none'%3Erollen%3C/text%3E%3Ccircle cx='440' cy='636' r='22'/%3E%3Ccircle cx='432' cy='630' r='2' fill='black'/%3E%3Ccircle cx='448' cy='630' r='2' fill='black'/%3E%3Cpath d='M430 643q10 10 20 0'/%3E%3Ccircle cx='530' cy='636' r='22'/%3E%3Ccircle cx='522' cy='630' r='2' fill='black'/%3E%3Ccircle cx='538' cy='630' r='2' fill='black'/%3E%3Cpath d='M520 646h20'/%3E%3C/svg%3E",
+     "ratio": 1.183,
      "breite": 100,
      "align": "mitte",
      "rahmen": false,
      "unter": "",
      "typ": "bild"
-    },
-    {
-     "anw": "Wie fühlt sich die Wolle an?",
-     "loesung": "Zum Beispiel weich und kraus.",
-     "niveau": 2,
-     "z": 1,
-     "lin": "",
-     "typ": "aufgabe"
-    },
-    {
-     "zellen": [
-      [
-       "Meine Kugel",
-       "ja",
-       "noch nicht"
-      ],
-      [
-       "Fingerprobe: Nichts geht ab.",
-       "",
-       ""
-      ],
-      [
-       "Rollprobe: Sie rollt gerade.",
-       "",
-       ""
-      ]
-     ],
-     "zl": 3,
-     "sp": 3,
-     "kopf": true,
-     "zh": 12,
-     "align": "links",
-     "breiten": "inhalt",
-     "linien": "alle",
-     "farbe": "grau",
-     "typ": "tabelle"
-    },
-    {
-     "text": "So gut ist mein Ball gelungen:",
-     "art": "smileys",
-     "typ": "selbst"
     }
    ]
   }

@@ -1,0 +1,794 @@
+{
+ "thema": "sachunterricht/getreide-brot",
+ "titel": "Acker, Mühle, Backstube: Wir fragen, wie ein Brötchen entsteht",
+ "kurz": "Die Kinder vermuten die Brötchenkette, befragen eine Bäckerin oder einen Bäcker, gestalten eine Wandzeitung und prüfen, was beim Ausfall passiert.",
+ "klasse": "3",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Berufliche Tätigkeiten auf dem Weg vom Korn zum Brötchen nach Anforderungen und Belastungen untersuchen und bewerten",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode",
+    "sozial"
+   ],
+   "quelle": {
+    "id": "th26-s-28",
+    "t": "ausgewählte berufliche Tätigkeiten anhand sozioökonomischer Kriterien und Maßstäbe (z. B. Anforderungen, Belastungen, Verdienst) untersuchen und bewerten"
+   }
+  },
+  "kinderziel": "Heute frage ich nach, wer alles arbeitet, bis mein Brötchen fertig ist.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit den Stationskarten",
+     "mass": "mit einer Begründung",
+     "inhalt": "eine vermutete Reihenfolge vom Feld bis zur Theke",
+     "op": "legen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit fünf Karten und Bildern",
+     "erw": "mit den Fahrten als eigenen Zwischenschritten"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "im Gespräch mit der Bäckerin oder dem Bäcker",
+     "mass": "höflich und verständlich",
+     "inhalt": "eine vorbereitete Frage",
+     "op": "stellen"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit der Fragekarte zum Ablesen",
+     "erw": "mit einer eigenen Nachfrage"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "auf dem Plakat zur Station",
+     "mass": "mit Beruf, Arbeit und Weg",
+     "inhalt": "die Arbeit einer Station",
+     "op": "darstellen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "durch eine Zeichnung mit Beschriftung",
+     "erw": "mit dem Satz, was die Station von vorher braucht"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Ende der Erkundung",
+     "mass": "mit mindestens einem Grund",
+     "inhalt": "eine Arbeit nach Anforderungen und Belastungen",
+     "op": "beurteilen"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit den Satzanfängen auf dem Bogen",
+     "erw": "mit einem Vergleich zweier Berufe"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an der Faden-Kette",
+     "mass": "mit eigenen Worten",
+     "inhalt": "",
+     "op": "begründen",
+     "nach": "warum jede Station die Station davor braucht"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Ohne … gibt es …“",
+     "erw": "mit einer Kette von Folgen über mehrere Stationen"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Ein Brötchen läuft rückwärts",
+    "min": 12,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Stummer Impuls",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Legt ein Brötchen auf den Tisch: „Wo war es gestern? Und davor?“\nGibt jeder der 6 Gruppen die Stationskarten: „Legt sie in die Reihenfolge, die ihr vermutet. Begründet euch die Reihenfolge.“\nLässt zwei Gruppen ihre Kette zeigen und hält Streitpunkte an der Tafel fest.\nNennt das Ziel: „Wir fragen eine Fachperson und prüfen unsere Kette.“",
+    "kinder": "Vermuten: „In der Theke.“ „Im Ofen.“\nSchieben die Karten hin und her und sagen: „Erst muss gemahlen werden.“\nZeigen die Kette und nennen Lücken oder offene Fragen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 Brötchen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Stationskarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k6",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Die Vermutung wird gelegt, bevor Fachwissen kommt. Die Lücken liefern echte Gründe zum Fragen."
+   },
+   {
+    "phase": "Fragen planen und Rollen verteilen",
+    "min": 15,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Unterrichtsgespräch",
+     "Think-Pair-Share"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Sammelt die offenen Fragen und zeigt die zwölf Fragekarten.\nGibt jeder Gruppe zwei Karten: Gruppe 1 Frage 1 und 2 und so weiter.\nVerteilt die vier Rollen und lässt die Frage zweimal laut üben.\nÜbt: Begrüßen, Blickkontakt, warten, bis die Antwort zu Ende ist, bedanken.",
+    "kinder": "Vergleichen eigene Fragen mit den Karten.\nWählen Rollen und üben das Fragen.\nSchreiben ihre beiden Fragen auf den Bogen.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Fragekarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Rollenkarten"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Interviewbogen"
+     }
+    ],
+    "kommentar": "Feste Rollen geben jedem Kind eine Aufgabe im Gespräch. Das Üben nimmt die Scheu vor dem Gast.",
+    "auftrag": [
+     "15 Minuten",
+     "Übt eure zwei Fragen und schreibt sie auf.",
+     "In Vierergruppen",
+     "Fragekarten und Rollenkarten",
+     "Fertig, wenn jede Frage einmal laut geübt ist.",
+     "Probe vor der Nachbargruppe",
+     "Interviewbogen, Aufgabe 1"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Liest die Frage von der Karte ab oder malt beim Notieren statt zu schreiben."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Übernimmt das Nachhaken und überlegt eine zweite Nachfrage zu jeder Frage."
+     }
+    ]
+   },
+   {
+    "phase": "Das Interview",
+    "min": 22,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Interview"
+    ],
+    "tz": [
+     2,
+     4
+    ],
+    "lehrer": "Begrüßt den Gast und erklärt die Reihenfolge: Gruppe 1 bis 6, je zwei Fragen.\nAchtet auf Zeit (etwa 3 Minuten je Gruppe) und lässt Raum für eine Nachfrage.\nSchreibt Schlüsselwörter mit an die Tafel: „Mehl“, „früh“, „anstrengend“.\nOhne Gast spielt sie Frau Sommer mit dem Rollentext.",
+    "kinder": "Fragen nacheinander und bedanken sich.\nHören zu, die Schreibenden notieren Stichworte.\nHaken nach: „Können Sie ein Beispiel nennen?“\nSagen am Ende Dank.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Bäckerin oder Bäcker als Gast oder Besuch in der Bäckerei"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Interviewbogen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Rollentext"
+     }
+    ],
+    "kommentar": "Die Antworten kommen aus erster Hand. Wer eine Frage gestellt hat, hört der Antwort besonders genau zu.",
+    "auftrag": [
+     "22 Minuten",
+     "Stellt eure Fragen und notiert Stichworte.",
+     "Die ganze Klasse, je Gruppe zwei Fragen",
+     "Fragekarten, Lehrkraft",
+     "Fertig, wenn alle Gruppen gefragt haben.",
+     "Tafelstichworte vergleichen",
+     "Interview"
+    ]
+   },
+   {
+    "phase": "Bewegungspause: Arbeiten wie in der Kette",
+    "min": 5,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Bewegungspause"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Sagt Berufe an: „Mähen“, „Säcke tragen“, „Kneten“, „Backen“, „Verkaufen“.\nLässt die Bewegungen immer langsamer werden.",
+    "kinder": "Machen die Arbeit als Bewegung nach.\nAtmen durch und setzen sich.",
+    "medien": [],
+    "kommentar": "Die Stationen werden körperlich wiederholt. Danach ist wieder Ruhe zum Schreiben da."
+   },
+   {
+    "phase": "Die Wandzeitung der Brötchenkette",
+    "min": 18,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Präsentation"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Gibt jeder Gruppe eine Station, ein A3-Blatt und die passende Stationsinfo.\nFragt an den Tischen: „Was braucht ihr von der Station davor? Was gebt ihr weiter?“\nLässt die Gruppen nach 14 Minuten ihr Blatt in der Reihenfolge an die Wand hängen.\nFragt: „Welche Arbeit ist anstrengend, welche braucht besonderes Können?“",
+    "kinder": "Lesen die Stationsinfo und ergänzen, was sie im Interview gehört haben.\nZeichnen und beschriften ihr Plakat und füllen die Tabelle aus.\nHängen die Blätter in die Kette und vergleichen mit der Vermutung.\nBeurteilen eine Arbeit auf dem Bogen.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Stationsinfos"
+     },
+     {
+      "typ": "frei",
+      "name": "je Gruppe 1 A3-Blatt, Filzstifte, Kreppband"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Interviewbogen"
+     }
+    ],
+    "kommentar": "Jede Gruppe verantwortet ein Glied. Erst die aneinandergereihten Blätter zeigen die ganze Kette.",
+    "auftrag": [
+     "14 Minuten Plakat, 4 Minuten Aufhängen",
+     "Gestaltet euer Stationsplakat.",
+     "In Vierergruppen",
+     "Stationsinfo und eure Notizen",
+     "Fertig, wenn Beruf, Arbeit und Weg zu sehen sind.",
+     "Die Nachbarstation prüft, ob die Übergabe passt",
+     "Station: Feld, Fahrt, Mühle, Backstube, Theke, Ladenschluss"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Zeichnet die Arbeit und schreibt den Beruf darunter."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Schreibt auf, was ihre Station von vorher braucht, und beurteilt eine Arbeit mit zwei Gründen."
+     }
+    ]
+   },
+   {
+    "phase": "Sicherung: Die Faden-Probe",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Lernspiel",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     5
+    ],
+    "lehrer": "Stellt sechs Kinder als Feld, Fahrt, Mühle, Backstube, Theke und Frühstückstisch in dieser Reihenfolge auf und gibt ihnen einen Wollfaden in die Hand.\nSagt: „Die Mühle steht still.“ Das Kind lässt los.\nFragt: „Was passiert bei der Backstube, der Theke, am Frühstückstisch?“\nWiederholt mit einem anderen Ausfall.",
+    "kinder": "Halten den Faden und lassen ihn los, wenn die Station ausfällt.\nSagen: „Ohne Mehl kann nicht gebacken werden.“\nÜberlegen, ob es Ersatz gäbe: „Eine andere Mühle.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 Wollfaden, etwa 8 m"
+     }
+    ],
+    "kommentar": "Der lockere Faden macht Abhängigkeit sichtbar. Die Kinder begründen am eigenen Körper, nicht am Text."
+   },
+   {
+    "phase": "Reflexion: Stimmt unsere Kette noch?",
+    "min": 8,
+    "soz": [
+     "kl",
+     "pa"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Daumenprobe"
+    ],
+    "tz": [
+     1,
+     4
+    ],
+    "lehrer": "Legt die erste Kette neben die Wandzeitung: „Was fehlte? Was war anders?“\nFragt: „Welche Arbeit hat euch beeindruckt und warum?“\nDaumenprobe: „Ich kann erklären, warum ein Brötchen viele Menschen braucht.“\nLässt die letzte Aufgabe auf dem Bogen ausfüllen.",
+    "kinder": "Vergleichen und nennen: „Die Fahrten haben gefehlt.“\nBerichten von einer Arbeit mit „weil“.\nZeigen den Daumen.\nSchreiben auf, was in der ersten Kette fehlte.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Stationskarten"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     }
+    ],
+    "kommentar": "Der Vergleich mit der ersten Vermutung zeigt den eigenen Lernweg."
+   }
+  ],
+  "material": "1 Brötchen, Bäckerin oder Bäcker als Gast (oder Besuch mit Aufsicht)\nje Gruppe: 1 A3-Blatt, Filzstifte; Kreppband\n1 Wollfaden, etwa 8 m",
+  "notizen": "Plan B\n– Gast sagt ab: Die Lehrkraft spielt Frau Sommer mit dem Rollentext und sagt, dass die Figur erfunden ist.\n– Zeit knapp: Jede Gruppe stellt eine Frage, die Faden-Probe nur einmal.\nErwartetes Ergebnis\n– Kette Feld, Fahrt, Mühle, Fahrt, Backstube, Theke, Frühstückstisch. Jede Station braucht die vorherige.\n– Beurteilungen nennen Können und Belastung, zum Beispiel genau abwiegen, Hitze, frühes Aufstehen.\nSicherheit\n– Besuch: Aufsicht nach Schulvorschrift, Abstand zu Öfen und Maschinen, nichts anfassen, Haare zusammen.\nOrganisation\n– Kostproben nur nach Allergieabfrage. Fotos vom Gast nur mit seiner Zustimmung.",
+  "sachanalyse": "Getreide wird zu Brot\n– Getreide ist seit Jahrtausenden eines unserer Hauptnahrungsmittel [[mgt 2]]\n– Aus dem Mehl entstehen Backwaren und Nudeln [[mgt 2]]\n– Auf mehr als der Hälfte der Äcker in Deutschland wird Getreide angebaut [[laf 6]]\n– Beim Vollkornbrot wird das ganze Korn gemahlen und verbacken [[mgt 2, 5–6]]\nBrotvielfalt und Handwerk\n– In Deutschland gibt es rund 300 Brotsorten und mehr als 3.000 Brotspezialitäten [[laf 15]]\n– Die deutsche UNESCO-Kommission zählt diese Vielfalt zum immateriellen Kulturerbe [[laf 15]]\n– Die Mischung aus Weizen und Roggen ist typisch für deutsche Brotsorten [[laf 15]]\n– Schon im Mittelalter schufen Bäckerinnen und Bäcker vielerorts eigene Brotsorten [[lef 9]]\nErkunden\n– Eine Mühle oder Bäckerei lässt sich besuchen, die Fragen werden vorher gesammelt [[mgt 6]]\n– Mögliche Fragen sind, woher das Getreide kommt und was mit übrigen Brötchen geschieht [[mgt 6]]",
+  "lernvoraussetzungen": "Die Kinder haben Brötchen schon gekauft oder gebacken, kennen aber die Arbeit davor meist nur ausschnittweise. Sie können kurze Texte lesen und Stichworte schreiben. Fragen an fremde Erwachsene zu stellen, braucht Übung.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Fragesätze bilden und höflich ansprechen",
+     "kb": "sach",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "Stichworte statt ganzer Sätze notieren",
+     "kb": "methode",
+     "tz": [
+      2,
+      3
+     ]
+    },
+    {
+     "t": "in der Gruppe Aufgaben absprechen",
+     "kb": "selbst",
+     "tz": [
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Der Bäcker macht alles selbst, auch das Mehl."
+    },
+    {
+     "t": "Brot kommt aus dem Supermarkt."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Fragekarten zum Ablesen und Malen beim Notieren",
+     "art": "diff"
+    },
+    {
+     "t": "Nachhaken und Beurteilen für sichere Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Berufswörter Müller, Bäcker, Verkäuferin an die Tafel",
+     "art": "sprache"
+    },
+    {
+     "t": "Gast früh anfragen und Rollentext bereithalten",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Bäckerei anfragen: Klasse 3 möchte etwa 25 Minuten lang zwölf Fragen zum Brötchen stellen. Termin und Allergien klären, bei Besuch Einverständnisse einholen",
+    "tage": 28
+   },
+   {
+    "t": "Dem Gast die zwölf Fragen schicken",
+    "tage": 7
+   },
+   {
+    "t": "Karten und Interviewbögen drucken und schneiden",
+    "tage": 1
+   },
+   {
+    "t": "Brötchen besorgen, Stuhlkreis für den Gast richten",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Stationskarten für die Brötchenkette",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Feld",
+      "r": "",
+      "bild": "bilder/sachunterricht/landwirtschaft/maehdrescher.webp"
+     },
+     {
+      "v": "Fahrt",
+      "r": "",
+      "bild": "bilder/sachunterricht/landwirtschaft/traktor.webp"
+     },
+     {
+      "v": "Mühle",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20100%20100%22%20fill%3D%22none%22%20stroke%3D%22%23000%22%20stroke-width%3D%222.5%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M32%2092%2040%2044h20l8%2048z%22/%3E%3Cpath%20d%3D%22M40%2044%2050%2030l10%2014%22/%3E%3Cpath%20d%3D%22M50%2044%2020%2014M50%2044%2080%2014M50%2044%2020%2074M50%2044%2080%2074%22/%3E%3Cpath%20d%3D%22M45%2092V76h10v16%22/%3E%3C/svg%3E"
+     },
+     {
+      "v": "Backstube",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20100%20100%22%20fill%3D%22none%22%20stroke%3D%22%23000%22%20stroke-width%3D%222.5%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Crect%20x%3D%2212%22%20y%3D%2214%22%20width%3D%2276%22%20height%3D%2272%22%20rx%3D%226%22/%3E%3Crect%20x%3D%2222%22%20y%3D%2238%22%20width%3D%2256%22%20height%3D%2238%22%20rx%3D%223%22/%3E%3Ccircle%20cx%3D%2228%22%20cy%3D%2226%22%20r%3D%224%22/%3E%3Ccircle%20cx%3D%2244%22%20cy%3D%2226%22%20r%3D%224%22/%3E%3Cellipse%20cx%3D%2238%22%20cy%3D%2262%22%20rx%3D%2210%22%20ry%3D%227%22/%3E%3Cellipse%20cx%3D%2262%22%20cy%3D%2262%22%20rx%3D%2210%22%20ry%3D%227%22/%3E%3C/svg%3E"
+     },
+     {
+      "v": "Theke",
+      "r": "",
+      "bild": "bilder/sachunterricht/getreide-brot/broetchen.webp"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Fragekarten fürs Interview",
+    "art": "karten",
+    "gr": "streifen",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "1 Woher kommt Ihr Mehl?",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "2 Woher kommt das Getreide dafür?",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "3 Wie kommt das Mehl zu Ihnen?",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "4 Welche Maschinen nutzen Sie?",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "5 Wann beginnt Ihr Arbeitstag?",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "6 Was ist an Ihrer Arbeit anstrengend?",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "7 Was muss man dafür gut können?",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "8 Wie viele Brotsorten backen Sie?",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "9 Was passiert abends mit übrigen Brötchen?",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "10 Wer arbeitet alles bei Ihnen mit?",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "11 An wen verkaufen Sie?",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "12 Was geht schief, wenn kein Mehl kommt?",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Rollenkarten",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Fragen 1: Du stellst die erste Frage.",
+      "r": "",
+      "bild": "zeichen:sprechen"
+     },
+     {
+      "v": "Fragen 2: Du stellst die zweite Frage.",
+      "r": "",
+      "bild": "zeichen:sprechen"
+     },
+     {
+      "v": "Notieren: Du schreibst Stichworte.",
+      "r": "",
+      "bild": "zeichen:schreiben"
+     },
+     {
+      "v": "Nachhaken: „Können Sie ein Beispiel nennen?“",
+      "r": "",
+      "bild": "zeichen:fragen"
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Stationsinfos für die Wandzeitung",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Feld: Die Landwirtin sät das Getreide, pflegt das Feld und erntet im Sommer mit dem Mähdrescher.",
+      "r": "",
+      "bild": "bilder/sachunterricht/landwirtschaft/maehdrescher.webp"
+     },
+     {
+      "v": "Fahrt: Fahrer bringen die Körner zur Mühle und später das Mehl zur Bäckerei.",
+      "r": "",
+      "bild": "bilder/sachunterricht/landwirtschaft/traktor.webp"
+     },
+     {
+      "v": "Mühle: Der Müller reinigt die Körner und mahlt sie zu Mehl.",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20100%20100%22%20fill%3D%22none%22%20stroke%3D%22%23000%22%20stroke-width%3D%222.5%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M32%2092%2040%2044h20l8%2048z%22/%3E%3Cpath%20d%3D%22M40%2044%2050%2030l10%2014%22/%3E%3Cpath%20d%3D%22M50%2044%2020%2014M50%2044%2080%2014M50%2044%2020%2074M50%2044%2080%2074%22/%3E%3Cpath%20d%3D%22M45%2092V76h10v16%22/%3E%3C/svg%3E"
+     },
+     {
+      "v": "Backstube: Der Bäcker knetet aus Mehl, Wasser, Hefe und Salz den Teig, lässt ihn ruhen und backt.",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20100%20100%22%20fill%3D%22none%22%20stroke%3D%22%23000%22%20stroke-width%3D%222.5%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Crect%20x%3D%2212%22%20y%3D%2214%22%20width%3D%2276%22%20height%3D%2272%22%20rx%3D%226%22/%3E%3Crect%20x%3D%2222%22%20y%3D%2238%22%20width%3D%2256%22%20height%3D%2238%22%20rx%3D%223%22/%3E%3Ccircle%20cx%3D%2228%22%20cy%3D%2226%22%20r%3D%224%22/%3E%3Ccircle%20cx%3D%2244%22%20cy%3D%2226%22%20r%3D%224%22/%3E%3Cellipse%20cx%3D%2238%22%20cy%3D%2262%22%20rx%3D%2210%22%20ry%3D%227%22/%3E%3Cellipse%20cx%3D%2262%22%20cy%3D%2262%22%20rx%3D%2210%22%20ry%3D%227%22/%3E%3C/svg%3E"
+     },
+     {
+      "v": "Theke: Die Verkäuferin verkauft die Brötchen und berät.",
+      "r": "",
+      "bild": "bilder/sachunterricht/getreide-brot/broetchen.webp"
+     },
+     {
+      "v": "Nach Ladenschluss: Es wird geputzt. Übrige Ware wird billiger verkauft, verschenkt oder weiterverarbeitet.",
+      "r": "",
+      "bild": "zeichen:aufraeumen"
+     }
+    ]
+   },
+   {
+    "id": "k5",
+    "name": "Rollentext, falls kein Gast kommt",
+    "art": "text",
+    "text": "Die Lehrkraft spielt Bäckerin Frau Sommer. Sie sagt vorher: „Frau Sommer ist erfunden. So könnte eine Bäckerin antworten.“\n1: Von einer Mühle in der Nähe, in großen Säcken.\n2: Von Feldern unserer Region, sagt mein Müller.\n3: Ein Lastwagen liefert zweimal in der Woche.\n4: Knetmaschine, Teigteiler und große Öfen.\n5: Um drei Uhr nachts, damit früh alles fertig ist.\n6: Langes Stehen, die Hitze am Ofen und das frühe Aufstehen.\n7: Genau abwiegen, rechnen, sauber arbeiten und im Team helfen.\n8: Ungefähr zwanzig.\n9: Wir verkaufen manche billiger, geben sie an eine Tafel oder mahlen sie zu Semmelbröseln.\n10: Bäcker, Verkäuferinnen, ein Fahrer und eine Reinigungskraft.\n11: An Familien, an ein Café und an eine Schule.\n12: Dann kann ich nicht backen und die Theke bleibt leer."
+   },
+   {
+    "id": "k6",
+    "name": "Tafelbild und erwartete Kette",
+    "art": "text",
+    "text": "Vom Korn zum Brötchen\n\nFeld, Fahrt, Mühle, Fahrt, Backstube, Theke, Frühstückstisch\n(Fahrten kommen mehrmals vor)\n\nJede Station braucht etwas von der Station davor.\nFällt eine aus, fehlt am Ende das Brötchen.\n\nBeurteilen: Was verlangt die Arbeit? Was belastet?"
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Kette mit Ersatz",
+   "min": 8,
+   "soz": [
+    "ga"
+   ],
+   "ort": "Tischgruppen",
+   "methoden": [
+    "Unterrichtsgespräch"
+   ],
+   "tz": [
+    5
+   ],
+   "lehrer": "Gibt jeder Gruppe eine Ausfallkarte mündlich: „Der Lastwagen hat eine Panne.“ „Der Ofen ist kaputt.“ „Die Ernte ist verregnet.“ „Findet einen Ausweg und sagt, was er kostet.“",
+   "kinder": "Überlegen Ersatz, etwa eine andere Mühle, und nennen die Folge: „Das dauert länger.“ „Es wird teurer.“",
+   "medien": [
+    {
+     "typ": "karten",
+     "ref": "k4",
+     "name": "Stationsinfos"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn die Faden-Probe früh endet. Die Kinder übertragen die Abhängigkeit auf neue Störungen. Für das Stundenziel ist sie nicht nötig."
+  },
+  "dida": {
+   "gegenwart": "Brötchen begegnen den Kindern fast täglich am Frühstückstisch, in der Brotdose oder an der Theke. Dort sehen sie nur das fertige Gebäck und vielleicht die Verkäuferin. Wer davor gearbeitet hat, bleibt unsichtbar.",
+   "zukunft": "Die Kette ist das erste Modell dafür, wie Waren entstehen und Berufe ineinandergreifen. Später lassen sich daran Wege von Waren, Berufswahl und Fragen nach fairen Bedingungen anknüpfen.",
+   "struktur": "Die Stationen hängen nacheinander voneinander ab: Ohne Ernte kein Mahlen, ohne Mehl kein Teig, ohne Fahrt kein Weg dazwischen. Jede Station hat eine Aufgabe, einen Beruf und eine Belastung.",
+   "exemplar": "Am Brötchen zeigt sich, wie hinter einem alltäglichen Ding eine Kette von Arbeit steht. Dieselbe Frage nach Stationen und Berufen passt später auf Milch, Kleidung oder ein Buch.",
+   "zugang": "Das Brötchen wird rückwärts verfolgt und die eigene Vermutung gelegt. Die echte Person aus der Bäckerei macht aus der Kette Menschen mit Arbeitszeiten und Mühen.",
+   "bildung": "Die Kinder erfahren, dass ihr Frühstück auf die Arbeit anderer angewiesen ist. Sie erleben sich als Fragende, die eine Vermutung prüfen, und lernen, Arbeit nach Können und Belastung zu würdigen, statt nur nach dem Ergebnis.",
+   "reduktion": "Die Kette hat wenige Glieder. Saatgut, Energie, Verpackung und Geld bleiben weg. Die Fahrten stehen als eine Station, obwohl sie mehrmals vorkommen. Das ist vereinfacht, aber die Abfolge stimmt.",
+   "lernaufgabe": "„Findet heraus, wer alles arbeitet, bis euer Brötchen fertig ist, und zeigt es als Kette an der Wand.“ Die Kinder brauchen dafür eigene Fragen, eine echte Antwort und eine gemeinsame Darstellung, in der jede Gruppe ein Glied trägt.",
+   "methodik": "Vermutung, Fragen, Interview, Darstellung und Störprobe bauen aufeinander auf. Das Interview ist hier besser als ein Lesetext, weil Arbeitszeiten und Belastungen von der Person selbst kommen. Die Faden-Probe sichert den Zusammenhang ohne weiteres Schreiben.",
+   "diff": "Alle stellen oder hören Fragen und bauen an der Kette. Basis: Frage ablesen, Antwort malen, Beruf beschriften. Erweitert: nachhaken, Übergabe formulieren, Arbeit mit zwei Gründen beurteilen. Entschieden wird beim Üben: Wer die Frage frei stellt, bekommt die Rolle Nachhaken.",
+   "schwierig": "Ein Gast antwortet lang: Frage nach einem Beispiel bitten und zur nächsten Gruppe überleiten. Kinder verwechseln Müller und Bäcker: nach Mehl und Teig fragen. Die Gruppen beurteilen nur „cool“: die Satzanfänge zu Können und Belastung zeigen.",
+   "momente": "Beim Legen: Begründet das Kind die Reihenfolge mit einem Material? Im Interview: Wartet es auf die Antwort und hakt nach? Am Plakat: Steht die Übergabe an die nächste Station da? Beim Faden: Nennt es die Folge für mehr als eine Station?"
+  },
+  "ziele": [
+   "Der Schüler kann mit den Stationskarten mit einer Begründung eine vermutete Reihenfolge vom Feld bis zur Theke legen.",
+   "Der Schüler kann im Gespräch mit der Bäckerin oder dem Bäcker höflich und verständlich eine vorbereitete Frage stellen.",
+   "Der Schüler kann auf dem Plakat zur Station mit Beruf, Arbeit und Weg die Arbeit einer Station darstellen.",
+   "Der Schüler kann am Ende der Erkundung mit mindestens einem Grund eine Arbeit nach Anforderungen und Belastungen beurteilen.",
+   "Der Schüler kann an der Faden-Kette mit eigenen Worten begründen, warum jede Station die Station davor braucht."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Unser Interviewbogen",
+   "s": {
+    "titel": "Unser Interviewbogen",
+    "groesse": 13,
+    "lin": "3",
+    "klasse": "3"
+   },
+   "bs": [
+    {
+     "anw": "Schreibe die beiden Fragen deiner Gruppe auf.",
+     "loesung": "Zum Beispiel: Woher kommt Ihr Mehl? Wann beginnt Ihr Arbeitstag?",
+     "niveau": 0,
+     "z": 4,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Notiere zu jeder Antwort Stichworte.",
+     "loesung": "Zum Beispiel: Mühle in der Nähe, Säcke. Um drei Uhr, frisch zum Frühstück.",
+     "niveau": 0,
+     "z": 8,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Male oder schreibe, was dich am meisten überrascht hat.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "h": 22,
+     "typ": "abstand"
+    },
+    {
+     "typ": "umbruch"
+    },
+    {
+     "anw": "Unsere Station für die Wandzeitung",
+     "loesung": "",
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Station",
+       ""
+      ],
+      [
+       "Wer arbeitet hier?",
+       ""
+      ],
+      [
+       "Was wird getan?",
+       ""
+      ],
+      [
+       "Was braucht die Station von vorher?",
+       ""
+      ],
+      [
+       "Was gibt sie weiter?",
+       ""
+      ]
+     ],
+     "zl": 5,
+     "sp": 2,
+     "kopf": false,
+     "zh": 15,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": true
+    },
+    {
+     "anw": "Beurteile eine Arbeit: Sie verlangt … . Sie ist anstrengend, weil … .",
+     "loesung": "Zum Beispiel: Die Bäckerin muss genau abwiegen und früh aufstehen. Anstrengend sind das Stehen und die Hitze.",
+     "niveau": 3,
+     "z": 6,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Vergleiche mit eurer ersten Kette: Was fehlte oder war anders?",
+     "loesung": "Zum Beispiel: Die Fahrten haben gefehlt.",
+     "niveau": 0,
+     "z": 4,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

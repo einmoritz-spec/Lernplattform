@@ -1,0 +1,428 @@
+{
+ "thema": "werken/weben",
+ "titel": "Der Schulzaun bekommt ein Streifenkleid",
+ "kurz": "Zu zweit flechten die Kinder lange Stoffstreifen abwechselnd vor und hinter die Zaunlatten und entdecken, warum ein Streifen hält.",
+ "klasse": "1",
+ "dauer": 45,
+ "funktion": "Einführung",
+ "plan": {
+  "grobziel": "Beim Weben mit langen Stoffstreifen am Zaun eigene Gestaltungsideen mit Farben umsetzen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "sozial"
+   ],
+   "quelle": {
+    "id": "th26-we-5",
+    "t": "im gestalterischen Prozess kreativ eigene Ideen umsetzen"
+   }
+  },
+  "kinderziel": "Heute flechte ich Streifen in den Zaun und finde heraus, warum sie halten.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "am Zaunfeld zu zweit",
+     "mass": "abwechselnd vor und hinter jeder Latte",
+     "inhalt": "einen Stoffstreifen in einer selbst gewählten Farbe",
+     "op": "einflechten"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit breiten Streifen und Klammern an den Latten",
+     "erw": "und den zweiten Streifen genau umgekehrt beginnen"
+    },
+    "daw": "ausfuehren"
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "in der Menschen-Slalomstrecke",
+     "mass": "mit den Wörtern davor und dahinter",
+     "inhalt": "den Weg eines Streifens",
+     "op": "mitsprechen"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "beim Gehen hinter einem anderen Kind",
+     "erw": "und vorher sagen, was nach dem nächsten Kind kommt"
+    },
+    "daw": "erkunden"
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "am losen Band",
+     "mass": "mit Gesten oder in einem Satz",
+     "inhalt": "",
+     "op": "erklären",
+     "nach": "warum ein Band nur vor den Latten herunterfällt"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Das Band fällt, weil …“",
+     "erw": "auch, was der zweite Streifen anders macht"
+    },
+    "daw": "praesentieren"
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Arbeiten am Zaun",
+     "mass": "freundlich und mit Absprache",
+     "inhalt": "die Aufgaben Reichen und Annehmen",
+     "op": "teilen"
+    },
+    "th": [
+     "sozial"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit dem festen Zuruf „Ich habe ihn“",
+     "erw": "und die Seiten selbst tauschen"
+    },
+    "daw": "ausfuehren"
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Das Band fällt",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "draußen",
+    "methoden": [
+     "Stummer Impuls",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Legt am Zaun ein Band nur vorne über die Latten und lässt los: Es fällt.\nWiederholt es und wartet.\nFragt: „Wie könnte es oben bleiben?“\nProbiert die Ideen der Kinder aus, zum Beispiel hinter eine Latte stecken.\nSagt: „Heute bekommt unser Zaun ein Kleid aus Streifen.“",
+    "kinder": "Schauen zu, wie das Band herunterfällt.\nRufen Ideen: „Festbinden!“, „Hinten herum!“\nProbieren eine Idee vor und dahinter.\nSagen: „Die Latte hält es fest.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 Zaunfeld, 1 langer Stoffstreifen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Bildkarten davor und dahinter"
+     }
+    ],
+    "kommentar": "Das fallende Band zeigt das Problem, bevor die Regel genannt wird."
+   },
+   {
+    "phase": "Menschen-Slalom",
+    "min": 9,
+    "soz": [
+     "kl"
+    ],
+    "ort": "draußen",
+    "methoden": [
+     "Lernspiel",
+     "Vormachen"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Stellt acht Kinder mit Abstand in eine Reihe, sie sind die Latten.\nGeht selbst als Band einmal vor dem ersten, hinter dem zweiten Kind vorbei und spricht laut mit.\nLässt nacheinander mehrere Kinder mit einem Seil in der Hand als Band gehen, die anderen rufen „davor“ oder „dahinter“.\nTauscht die Latten-Kinder aus.",
+    "kinder": "Stehen als Latten still.\nGehen als Band im Zickzack.\nRufen bei jedem Schritt: „davor, dahinter, davor, dahinter.“\nPrüfen, ob das Seil am Ende hält, wenn sie es spannen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 Seil von etwa 4 m"
+     }
+    ],
+    "kommentar": "Die Kinder gehen den Weg eines Streifens mit dem ganzen Körper. So sprechen und hören alle den Rhythmus, den gleich die Hände brauchen."
+   },
+   {
+    "phase": "Weben am Zaun",
+    "min": 12,
+    "soz": [
+     "pa"
+    ],
+    "ort": "draußen",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     1,
+     4
+    ],
+    "lehrer": "Lässt jedes Paar zwei Farben aus dem Korb wählen und vor dem Zaun nebeneinander legen: „Welche Farbe kommt zuerst?“\nOrdnet jedem Paar sechs Latten zu und gibt drei Wäscheklammern.\nStellt ein Kind vor, eines hinter den Zaun.\nMacht vor: Klammern an die Latten 1, 3 und 5 stecken, dort geht der Streifen davor.\nRuft mit den Paaren: „davor, dahinter.“ Hilft beim Durchreichen.\nSchiebt die Streifen nach unten.",
+    "kinder": "Wählen zwei Farben und legen die Reihenfolge fest.\nStecken die Klammern.\nReichen den Streifen abwechselnd durch die Lücken und sprechen mit.\nPrüfen an jeder Latte, ob er davor oder dahinter liegt.\nZiehen den zweiten Streifen ein.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Paar 6 Latten, 2 Streifen nach Wahl aus dem Farbkorb, 3 Wäscheklammern"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Auftragskarten"
+     }
+    ],
+    "kommentar": "Die Farbwahl macht das Zaunkleid zum eigenen Entwurf. Die Klammern zeigen, wo der Streifen davor geht, und das Reichen zwingt zur Absprache.",
+    "auftrag": [
+     "12 Minuten",
+     "Flechtet zwei Streifen: davor, dahinter.",
+     "Zu zweit, eines vorne, eines hinten",
+     "Klammern an den Latten, Mitsprechen",
+     "Fertig, wenn zwei Streifen im Zaun halten.",
+     "Zupft vorsichtig: Fällt ein Streifen?",
+     "Streifen im Zaun"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Breite Streifen. Die Klammern an Latte 1, 3 und 5 zeigen beim ersten Streifen, wo er davor geht. Beim zweiten Streifen stecken sie an Latte 2, 4 und 6."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Ohne Klammern. Jeder neue Streifen beginnt anders als der darunter, so dass an jeder Latte davor und dahinter abwechseln. Wer fertig ist, holt einen dritten Streifen und wählt die Farbe."
+     }
+    ]
+   },
+   {
+    "phase": "Abstand nehmen und schauen",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "draußen",
+    "methoden": [
+     "Beobachten",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1,
+     3
+    ],
+    "lehrer": "Ruft alle drei Schritte zurück: „Schaut euer Zaunfeld an.“\nFragt: „Wo seht ihr ein Muster? Wo liegen zwei Streifen an einer Latte gleich?“\nLässt ein Paar an einer Latte zeigen und sprechen.",
+    "kinder": "Stehen mit Abstand und schauen.\nZeigen auf Muster: „Da geht es so wie ein Schachbrett.“\nFinden eine Stelle: „Hier sind beide vorne.“\nSagen: „Die Reihe muss anders herum.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Zaunfeld"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Bildkarten davor und dahinter"
+     }
+    ],
+    "kommentar": "Aus der Entfernung wird das Muster sichtbar. Eine Stelle mit zweimal „davor“ ist ein Fehler, an dem man den Wechsel versteht."
+   },
+   {
+    "phase": "Reflexion: Warum hält es?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Daumenprobe"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Zeigt das Band vom Anfang noch einmal und legt es nur davor: Es fällt.\nFragt: „Warum halten eure Streifen?“\nBittet Paare, mit den Händen „davor, dahinter“ zu zeigen.\nDaumenprobe: „Ich kann erklären, warum mein Streifen hält.“\nSagt: „Das nennt man weben.“",
+    "kinder": "Antworten: „Weil er vor und hinter die Latten geht.“\nZeigen mit den Händen.\nSagen, was beim Durchreichen gut ging.\nZeigen mit dem Daumen und sprechen das Wort weben nach.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 Band, Zaunfeld"
+     }
+    ],
+    "kommentar": "Der Rückbezug schließt den Bogen. Das Fachwort kommt erst, nachdem die Handlung erlebt wurde."
+   }
+  ],
+  "material": "Je Paar (12): 6 Latten Zaun, 2 Streifen 1,5 m × 8 cm, 3 Wäscheklammern\nFarbkorb: etwa 40 Streifen in 4 Farben (8 davon als Zusatz und Ersatz)\nLehrkraft: 1 Seil von etwa 4 m, 1 langer Streifen\nOhne Zaun: je Vierergruppe 4 Stühle in einer Reihe als Latten (24 Stühle), Streifen um die vorderen Stuhlbeine",
+  "notizen": "Erwartete Ergebnisse\n– Ein Streifen nur davor fällt. Abwechselnd davor und dahinter hält er.\n– Zwei Streifen, gegenversetzt, sehen aus wie ein Schachbrett.\n\nPlan B\n– Bei Regen: Stühle als Latten drinnen.\n– Wird es knapp: ein Streifen je Paar genügt.\n\nSicherheit\n– Zaun vorher auf Splitter, Nägel und scharfe Kanten prüfen. Nur ein Zaun auf dem Schulgelände, keine Straßenseite.\n– Streifen nicht um Hals oder Körper wickeln.\n\nOrganisation\n– Am Ende bleiben die Streifen im Zaun, lose Streifen kommen in den Korb.",
+  "sachanalyse": "Gewebe und Wechsel\n– Beim Weben kreuzen sich Fäden rechtwinklig nach einer festen Ordnung [[dmwebs]]\n– Die Längsfäden heißen Kette, die Querfäden Schuss [[braunsd]]\n– Bei der einfachsten Bindung wechseln sich Heben und Senken der Längsfäden regelmäßig ab [[dmjacq]]\n– Ohne Fachbildung führt man den Faden einzeln über und unter jeden Längsfaden [[lpwe10 13]]\nWeben in der Grundschule\n– In Österreich sollen Kinder in der zweiten Schulstufe gewebte Flächen erkunden sowie flechten und weben [[oot 18, 40]]\n– Eine dortige Jahresplanung für Klasse 1 lässt mit Papier weben, um die Kleinmotorik zu steuern [[oot 11]]\n– Zuerst werden die Längsfäden gespannt, dann wird quer eingewebt [[lpwe26 13]]\n– Zum Papierweben werden Streifen in ein eingeschnittenes Quadrat eingewebt [[oot 31]]",
+  "lernvoraussetzungen": "Die Kinder können sich mit vor und hinter orientieren und kennen Zäune. Lesen ist nicht nötig. Zu zweit eine Aufgabe teilen gelingt mit Ritual.",
+  "lv": {
+   "vw": [
+    {
+     "t": "die Wörter davor und dahinter verstehen",
+     "kb": "sach",
+     "tz": [
+      2,
+      3
+     ]
+    },
+    {
+     "t": "etwas vorsichtig mit beiden Händen durchreichen",
+     "kb": "methode",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "auf das Partnerkind warten",
+     "kb": "selbst",
+     "tz": [
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Der Streifen hält, weil er fest ist oder geknotet wird."
+    },
+    {
+     "t": "Beide Streifen müssen gleich liegen, damit es ordentlich aussieht."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Klammern und breite Streifen für Kinder mit Unterstützungsbedarf",
+     "art": "diff"
+    },
+    {
+     "t": "Schachbrett ohne Stütze für schnelle Paare",
+     "art": "diff"
+    },
+    {
+     "t": "Davor und dahinter beim Tun sprechen lassen, Bildkarten am Zaun aufhängen",
+     "art": "sprache"
+    },
+    {
+     "t": "Zaunfeld oder Stuhlreihen vorher prüfen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können am Zaunfeld zu zweit abwechselnd vor und hinter jeder Latte einen Stoffstreifen in einer selbst gewählten Farbe einflechten.",
+   "Die Schülerinnen und Schüler können in der Menschen-Slalomstrecke mit den Wörtern davor und dahinter den Weg eines Streifens mitsprechen.",
+   "Die Schülerinnen und Schüler können am losen Band mit Gesten oder in einem Satz erklären, warum ein Band nur vor den Latten herunterfällt.",
+   "Die Schülerinnen und Schüler können beim Arbeiten am Zaun freundlich und mit Absprache die Aufgaben Reichen und Annehmen teilen."
+  ],
+  "vorher": [
+   {
+    "t": "Streifen aus alten Bettlaken in vier Farben reißen oder färben: 1,5 m lang, 8 cm breit, etwa 40 Stück",
+    "tage": 7
+   },
+   {
+    "t": "Ein Zaunfeld auf dem Schulgelände suchen, das man von beiden Seiten erreicht (etwa 12 m Länge für 12 Paare), und auf Splitter und Nägel prüfen",
+    "tage": 3
+   },
+   {
+    "t": "Probeweise einen Streifen durch die Latten ziehen: Platz für eine Kinderhand, der Streifen rutscht nicht von selbst herunter",
+    "tage": 3
+   },
+   {
+    "t": "Karten drucken, Klammern bereitlegen und Paare einteilen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Bildkarten davor und dahinter",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "davor",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><rect x='9' y='6' width='10' height='52' fill='white'/><rect x='27' y='6' width='10' height='52' fill='white'/><rect x='45' y='6' width='10' height='52' fill='white'/><rect x='3' y='25' width='58' height='14' fill='black'/></svg>"
+     },
+     {
+      "v": "dahinter",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><rect x='3' y='25' width='58' height='14' fill='black'/><rect x='9' y='6' width='10' height='52' fill='white'/><rect x='27' y='6' width='10' height='52' fill='white'/><rect x='45' y='6' width='10' height='52' fill='white'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Auftragskarten",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Zu zweit",
+      "r": "",
+      "bild": "zeichen:zuzweit"
+     },
+     {
+      "v": "davor, dahinter",
+      "r": "",
+      "bild": "zeichen:tauschen"
+     },
+     {
+      "v": "Hält es?",
+      "r": "",
+      "bild": "zeichen:fragen"
+     }
+    ]
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Was kommt an der nächsten Latte?",
+   "min": 5,
+   "soz": [
+    "kl"
+   ],
+   "ort": "draußen",
+   "methoden": [
+    "Beobachten",
+    "Unterrichtsgespräch"
+   ],
+   "tz": [
+    2,
+    3
+   ],
+   "lehrer": "Legt einen Streifen nur um die ersten drei Latten und fragt: „Wie geht es weiter? Zeigt es mit der Hand.“\nLegt danach den Streifen absichtlich zweimal davor: „Was stimmt hier nicht?“",
+   "kinder": "Zeigen mit der flachen Hand „davor“ oder „dahinter“, bevor es weitergeht.\nSagen beim Fehler: „Da war er schon davor. Jetzt muss er dahinter.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "1 Stoffstreifen, 1 freies Zaunfeld"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn noch Zeit bleibt. Die Kinder sagen den Wechsel voraus, statt ihn nur nachzumachen."
+  },
+  "dida": {
+   "exemplar": "Der Zaun ist ein großes Gewebe: Die Latten sind fest, der Streifen läuft abwechselnd davor und dahinter. Diesen Wechsel finden die Kinder später am Webrahmen und in jedem Stoff wieder. Im Großen ist er mit dem ganzen Körper begreifbar, bevor die Finger ihn mit dünnen Fäden leisten müssen.",
+   "gegenwart": "Erstklässler sehen täglich Zäune, geflochtene Körbe und Schnürsenkel, ohne nach dem Halten zu fragen. Sie wissen, dass etwas Loses herunterfällt. Der Streifen am Zaun ist eine Frage, die sie mit eigenen Händen beantworten können.",
+   "zukunft": "In Klasse 3 weben die Kinder auf dem Rahmen mit Kette und Schuss, dort heißt der Wechsel Leinwandbindung. Wer am Zaun erfahren hat, dass die nächste Reihe anders beginnen muss, findet beim kleinen Gewebe den Grund schon vor.",
+   "struktur": "Ein Streifen hält, weil ihn die Latten abwechselnd von vorn und von hinten klemmen. Fällt der Wechsel an einer Stelle weg, liegt er dort lose. Zwei Streifen, die gegenversetzt laufen, ergeben ein Muster aus davor und dahinter.",
+   "zugang": "Das fallende Band zeigt das Problem sofort und fordert Vorschläge heraus. Die Menschen als Latten machen den Weg des Streifens zu einem Gang, den man sieht und mitspricht. Am Zaun entsteht etwas, das alle später noch ansehen.",
+   "reduktion": "Ausgewählt sind das Wörterpaar davor und dahinter, ein waagerechter Streifen und zwei Farben. Kette, Schuss, Verknoten und der Name Leinwandbindung bleiben weg. Die Latten stehen fest und werden nicht gespannt, der Wechsel ist trotzdem derselbe wie im Gewebe.",
+   "methodik": "Vom Problem über den Körper zum Zaun, damit die Regel vor dem Feinen liegt. Zu zweit auf beiden Zaunseiten hat jedes Kind eine klare Aufgabe: Das eine reicht, das andere nimmt an. Lesen ist nicht nötig, die Karten zeigen davor und dahinter als Bild.",
+   "diff": "Alle gehen als Latte oder Streifen, flechten und erklären mit Gesten, warum das Band fällt. Basis hat breite Streifen und Klammern als Zeichen für davor. Erweitert arbeitet ohne Klammern und flicht gegenversetzt. Die Lehrkraft entfernt die Klammern, sobald ein Paar einen Streifen ohne Stocken richtig gelegt hat.",
+   "schwierig": "Ein Streifen geht zweimal hintereinander davor: mit der Hand davor und dahinter zeigen lassen und zurückziehen. Beide ziehen gleichzeitig: das Zurufen „Ich habe ihn“ vormachen. Der Streifen rutscht herab: gemeinsam nach unten schieben und etwas straffer legen."
+  }
+ },
+ "blaetter": []
+}

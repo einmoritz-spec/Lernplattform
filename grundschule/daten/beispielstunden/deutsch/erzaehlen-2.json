@@ -18,7 +18,7 @@
     "t": "Geschichten nach- und weitererzählen"
    }
   },
-  "grobziel2": "Einer erzählten Geschichte aufmerksam folgen und sich themenbezogen dazu äußern",
+  "grobziel2": "Einer erzählten Geschichte aufmerksam folgen und sagen, wo man nicht mitkam",
   "grobMeta2": {
    "th": [
     "methode",
@@ -26,8 +26,8 @@
    ],
    "kb": "Zuhören",
    "quelle": {
-    "id": "th10-d-4",
-    "t": "sich themenbezogen äußern"
+    "id": "th26-d-6",
+    "t": "in verschiedenen, überschaubaren Hörsituationen aktiv und sinnverstehend zuhören"
    }
   },
   "kinderziel": "Heute hören wir ein Märchen und erzählen es so weiter, dass alle mitkommen.",
@@ -95,7 +95,7 @@
     "kb": "Zuhören",
     "diff": {
      "an": true,
-     "basis": "mit den Fragen „Wer?“, „Wo?“ oder „Und dann?“ auf den Zuhörstein",
+     "basis": "durch Heben des Steins und eine Frage wie „Wer?“, „Wo?“ oder „Und dann?“",
      "erw": "mit einer eigenen Frage und einem Hinweis, was beim Verstehen geholfen hat"
     }
    }
@@ -115,19 +115,25 @@
     "tz": [
      1
     ],
-    "lehrer": "Breitet schweigend ein dunkles Tuch in der Mitte aus. Wartet, bis alle schauen.\nErzählt das Märchen „Alma und das Licht“ frei (Text in den Notizen) und legt an jeder neuen Stelle einen Ort: Klötzchen als Haus, blaues Band mit drei Steinen als Bach, Zweige als Wald, eine Papprolle als hohlen Baum.\nSetzt die Figuren dazu, wenn sie auftreten, und lädt beim Spruch mit einer Handbewegung zum Mitsprechen ein.\nLässt am Ende drei Atemzüge Stille. Fragt dann: „Welches Bild hast du noch vor dir?“",
+    "lehrer": "Breitet schweigend ein dunkles Tuch in der Mitte aus. Wartet, bis alle schauen.\nErzählt das Märchen „Alma und das Licht“ frei und legt an jeder neuen Stelle einen Ort: Klötzchen als Haus, blaues Band mit drei Steinen als Bach, Zweige als Wald, eine Papprolle als hohlen Baum.\nSetzt die Figuren dazu, wenn sie auftreten, und lädt beim Spruch mit einer Handbewegung zum Mitsprechen ein.\nLässt am Ende drei Atemzüge Stille. Fragt dann: „Welches Bild hast du noch vor dir?“",
     "kinder": "Schauen auf das leere Tuch und vermuten leise, was kommt.\nHören zu und sehen, wie Ort um Ort entsteht.\nSprechen beim dritten Mal mit: „Wohin, wohin so spät allein?“\nNennen Bilder, zum Beispiel „die vielen Lichter im Baum“ oder „den Frosch auf dem Stein“.",
     "medien": [
      {
       "typ": "frei",
-      "name": "dunkles Tuch, Klötzchen, blaues Band, drei Steine, Zweige, Papprolle"
+      "name": "dunkles Tuch, 3 Klötzchen, blaues Band, 3 Steine, Zweige, Papprolle"
      },
      {
-      "typ": "frei",
-      "name": "Figuren: Alma, Großmutter, Frosch, Eule, gelber Knopf als Glühwürmchen"
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Märchen „Alma und das Licht“"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Figuren"
      }
     ],
-    "kommentar": "Jeder Ort bleibt sichtbar liegen. So hat die Reihenfolge eine Spur im Raum, an der sich die Kinder später entlanghangeln. Der wiederkehrende Spruch gibt auch Kindern mit wenig Deutsch sofort etwas zum Mitsprechen.",
+    "kommentar": "Jeder Ort bleibt sichtbar liegen, so hat die Reihenfolge eine Spur im Raum. Der wiederkehrende Spruch gibt auch Kindern mit wenig Deutsch etwas zum Mitsprechen.",
     "kommentarAp": "Freies Erzählen mit Blickkontakt schafft Nähe. Das stumme Tuch macht neugierig, ohne dass um Ruhe gebeten werden muss."
    },
    {
@@ -145,24 +151,25 @@
      1,
      2
     ],
-    "lehrer": "Stellt alle Figuren zurück ans Haus: „Alma hat vergessen, wo sie war. Wer hilft ihr?“\nGibt Alma an ein Kind: „Wo geht sie zuerst hin? Was passiert dort?“ Nach ein bis zwei Sätzen wandert die Figur weiter.\nFragt nur nach: „Und dann?“, „Wer war da?“, „Was sagt der Frosch?“ Erzählt nicht selbst weiter.\nZeigt zum Schluss auf die Orte: „Haus, Bach, Wald, Baum. Das sind unsere vier Schritte.“",
-    "kinder": "Überlegen, wie der Weg verlief.\nFühren Alma auf dem Tuch und erzählen ein Stück, zum Beispiel „Dann kam sie an den Bach. Da saß ein Frosch.“\nErgänzen auf Nachfrage und zeigen dabei auf Ort oder Figur.\nSprechen die vier Orte mit und zählen sie an den Fingern ab.",
+    "lehrer": "Stellt alle Figuren zurück ans Haus: „Alma hat vergessen, wo sie war. Wer hilft ihr?“\nHängt die vier Ortsbilder an die Tafel.\nGibt Alma an ein Kind: „Wo geht sie zuerst hin? Was passiert dort?“ Alle anderen zeigen mit dem Finger auf das passende Bild. Nach ein bis zwei Sätzen wandert die Figur weiter.\nFragt nur nach: „Und dann?“, „Wer war da?“, „Was sagt der Frosch?“\nZeigt zum Schluss auf die Bilder: „Haus, Bach, Wald, Baum. Das sind unsere vier Schritte.“",
+    "kinder": "Überlegen, wie der Weg verlief.\nFühren Alma auf dem Tuch und erzählen ein Stück, zum Beispiel „Dann kam sie an den Bach. Da saß ein Frosch.“ Die anderen zeigen auf das Ortsbild.\nErgänzen auf Nachfrage.\nSprechen die vier Orte mit und zählen sie an den Fingern ab.",
     "medien": [
      {
       "typ": "frei",
       "name": "Tuch mit Orten und Figuren"
      },
      {
-      "typ": "frei",
-      "name": "Tafel: vier einfache Zeichnungen Haus, Bach, Wald, Baum"
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Ortsbilder für die Tafel"
      }
     ],
-    "kommentar": "Vor dem Erzählen in der Gruppe wird die Folge einmal gemeinsam gesichert. Die Figur in der Hand gibt dem sprechenden Kind Halt und zeigt, wer gerade an der Reihe ist.",
+    "kommentar": "Die Folge wird einmal gemeinsam gesichert, bevor kleine Gruppen allein erzählen. Das Zeigen auf die Bilder beteiligt alle, die gerade nicht sprechen.",
     "kommentarAp": "Kurze Anteile senken die Hürde. Die Lehrkraft fragt nach, statt zu verbessern, und jeder Satz bringt Alma ein Stück voran."
    },
    {
     "phase": "Anschlussphase: Unsere Erzähllandschaft",
-    "min": 14,
+    "min": 12,
     "soz": [
      "ga"
     ],
@@ -175,12 +182,17 @@
      1,
      2
     ],
-    "lehrer": "Zeigt die Regel am Tuch: „Erst bauen, dann erzählen. Wessen Figur zum Ort gehört, erzählt dort. Alma führt immer, wer erzählt.“\nGibt jeder Vierergruppe einen Korb: Tuch, Orte, fünf Figuren. Stellt den Timer auf 4 Minuten Bauen.\nGibt das Zeichen zum Erzählen. Kind mit der Großmutter beginnt am Haus, dann Frosch am Bach, Eule im Wald, Glühwürmchen am Baum.\nStartet nach dem ersten Durchgang den zweiten: Die Figuren wandern ein Kind nach links. Hört bei jeder Gruppe einmal zu und hilft mit dem Satzanfang.",
+    "lehrer": "Zeigt die Auftragskarten: „Erst bauen, dann erzählen, dann tauschen.“\nErklärt am Tuch: „Deine Figur gehört zu einem Ort. Dort erzählst du und führst Alma.“\nGibt jeder Vierergruppe einen Korb und stellt den Timer auf 3 Minuten Bauen.\nGibt das Zeichen zum Erzählen: Großmutter am Haus, Frosch am Bach, Eule im Wald, Glühwürmchen am Baum.\nNach etwa 4 Minuten: Jede Figur wandert ein Kind nach links, die Gruppe erzählt noch einmal. Hört bei jeder Gruppe zu und hilft mit dem Satzanfang.",
     "kinder": "Hören die Regel und wiederholen die Reihenfolge der vier Orte.\nLegen Haus, Bach, Wald und Baum so aufs Tuch, dass ein Weg entsteht, und stellen die Figuren auf.\nErzählen nacheinander ihren Abschnitt. Wer erzählt, führt Alma. Die anderen bewegen ihre Figur und sprechen den Spruch mit.\nTauschen die Figuren und erzählen einen anderen Abschnitt. Schnelle Gruppen erzählen als Figur: „Ich bin die Eule. Mir ist …“",
     "medien": [
      {
       "typ": "frei",
-      "name": "je Gruppe ein Korb mit Tuch, Orten und fünf Figuren"
+      "name": "je Gruppe ein Korb mit Tuch, Orten und Figuren"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Auftragskarten"
      },
      {
       "typ": "werkz",
@@ -190,24 +202,34 @@
      {
       "typ": "werkz",
       "ref": "laut",
-      "name": "Lautstärke-Anzeige"
+      "name": "Lautstärke"
      }
     ],
-    "kommentar": "Beim Bauen ordnen die Kinder die Orte noch einmal selbst. Weil jedes Kind zweimal einen anderen Abschnitt erzählt, bleibt keines nur beim Figurenführen.",
+    "kommentar": "Beim Bauen ordnen die Kinder die Orte selbst. Im zweiten Durchgang bekommt jedes Kind eine andere Stelle und muss mehr als seinen ersten Satz behalten.",
     "kommentarAp": "Die feste Figurenordnung verhindert Streit um die erste Rolle. Die Hände sind beschäftigt, das entlastet beim Sprechen.",
     "auftrag": [
-     "13 Minuten",
-     "Baut Haus, Bach, Wald und Baum auf und erzählt das Märchen abschnittsweise.",
+     "12 Minuten",
+     "Baut Haus, Bach, Wald und Baum auf und erzählt das Märchen.",
      "In der Vierergruppe, jedes Kind mit einer Figur.",
-     "Zeichnungen an der Tafel, Satzanfänge „Zuerst …“, „Dann …“, „Am Ende …“",
-     "Fertig, wenn ihr zweimal von Haus bis Haus erzählt habt.",
+     "Ortsbilder an der Tafel, Satzanfänge von der Lehrkraft vorgesprochen",
+     "Fertig, wenn ihr zweimal von Haus bis Baum erzählt habt.",
      "Die Gruppe schaut: Steht Alma am richtigen Ort?",
      "Erzählt „Alma und das Licht“."
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Erzählt am eigenen Ort ein bis zwei Sätze, Anfang „Dann kam Alma …“, oder zeigt Ort und Figur und spricht den Spruch."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Lässt die Tiere mit eigener Stimme sprechen. In der zweiten Runde erzählt das Kind als Figur: „Ich bin die Eule. Mein Ei ist weg.“"
+     }
     ]
    },
    {
     "phase": "Anschlussphase: Gäste hören zu",
-    "min": 6,
+    "min": 8,
     "soz": [
      "ga"
     ],
@@ -220,23 +242,19 @@
      3,
      1
     ],
-    "lehrer": "Setzt je zwei Nachbargruppen zusammen. Die zweite Gruppe geht als Gast an das Tuch der ersten und nimmt ihren Zuhörstein mit.\nErklärt: „Gäste hören nur zu. Wer nicht folgen kann, hebt den Stein und fragt. Dann erklärt ihr die Stelle noch einmal.“\nLässt die Gastgeber Haus und Bach erzählen. Nach drei Minuten wechseln alle an das andere Tuch: Die zweite Gruppe erzählt Wald und Baum.\nBittet die Gäste am Ende um eine Frage oder ein Lob: „Gefolgt bin ich gut bei …“",
-    "kinder": "Wechseln leise den Platz, die eigenen Figuren bleiben am eigenen Tuch.\nHören die Regel und zeigen den Zuhörstein.\nErzählen die Geschichte für Kinder, die dieses Tuch noch nicht kennen. Wiederholen eine Stelle, wenn der Stein oben ist.\nFragen als Gast zum Beispiel: „Wer hat die Feder gegeben?“ und hören die Antwort.",
+    "lehrer": "Setzt je zwei Nachbargruppen zusammen. Die zweite Gruppe geht als Gast an das Tuch der ersten und nimmt ihren Zuhörstein mit.\nErklärt: „Gäste hören nur zu. Wer nicht folgen kann, nimmt den Stein hoch und fragt. Dann erklärt ihr die Stelle noch einmal.“\nLässt die Gastgeber das ganze Märchen erzählen. Nach etwa 4 Minuten wechseln alle an das andere Tuch.\nBittet die Gäste am Ende um eine Frage oder ein Lob: „Gefolgt bin ich gut bei …“",
+    "kinder": "Wechseln leise den Platz, die eigenen Figuren bleiben am eigenen Tuch.\nZeigen den Zuhörstein.\nErzählen jeder an seinem Ort für Kinder, die dieses Tuch noch nicht kennen. Wiederholen eine Stelle, wenn der Stein oben ist.\nFragen als Gast zum Beispiel: „Wer hat die Feder gegeben?“ und hören die Antwort.",
     "medien": [
      {
       "typ": "frei",
-      "name": "je Gruppe ein flacher Stein als Zuhörstein"
-     },
-     {
-      "typ": "frei",
-      "name": "Erzähllandschaften der Gruppen"
+      "name": "je Gruppe ein Zuhörstein mit aufgemaltem Ohr"
      }
     ],
-    "kommentar": "Die Gäste sind echte Zuhörer: Sie kennen die Geschichte, aber nicht dieses Tuch. Ihre Fragen zeigen den Erzählenden, wo Figur oder Ort noch nicht genannt wurden. Durch den Tausch ist jedes Kind einmal Gast.",
+    "kommentar": "Die Gäste sehen ein anderes Tuch und fragen nach, wenn Ort oder Figur nicht genannt wurden. So merken die Erzählenden, was beim Zuhören fehlt.",
     "kommentarAp": "Der Stein erlaubt Unterbrechen, ohne unhöflich zu sein. Alle erleben, dass Nachfragen zum Erzählen gehört.",
     "auftrag": [
-     "5 Minuten",
-     "Erzählt den Gästen euren Teil. Bei erhobenem Stein erklärt ihr noch einmal.",
+     "8 Minuten",
+     "Erzählt den Gästen das Märchen. Bei erhobenem Stein erklärt ihr noch einmal.",
      "Zwei Gruppen: eine erzählt, eine hört zu. Dann wird getauscht.",
      "Orte auf dem Tuch",
      "Fertig, wenn beide Gruppen erzählt und zugehört haben.",
@@ -259,7 +277,7 @@
      1,
      3
     ],
-    "lehrer": "Holt die Kinder an das erste Tuch zurück: „Was hat dir geholfen, nichts zu vergessen?“\nFragt die Gäste: „Wann hast du den Stein gehoben? Was haben die Erzähler dann gemacht?“\nZeigt auf die Zeichnungen: „Ich kann die vier Stellen der Reihe nach erzählen.“ Daumenprobe mit geschlossenen Augen.\nFotografiert die Tücher und kündigt an: „Zu Hause legt ihr aus drei Dingen Almas Weg und erzählt ihn.“",
+    "lehrer": "Holt die Kinder an das erste Tuch zurück: „Was hat dir geholfen, nichts zu vergessen?“\nFragt die Gäste: „Wann hast du den Stein gehoben? Was haben die Erzähler dann gemacht?“\nZeigt auf die Ortsbilder. Daumenprobe mit geschlossenen Augen: „Ich kann die vier Stellen der Reihe nach erzählen.“\nFotografiert die Tücher und lädt ein: „Zu Hause kannst du aus vier Dingen Almas Weg legen und ihn erzählen.“",
     "kinder": "Nennen Hilfen: „die Orte“, „die Figur in der Hand“, „der Spruch“.\nBerichten, zum Beispiel „Ich wusste nicht, wer die Feder gibt. Dann haben sie die Eule hochgehalten.“\nSchätzen sich ein.\nÜberlegen, welche Dinge sie zu Hause nehmen.",
     "medien": [
      {
@@ -267,16 +285,17 @@
       "name": "Tuch aus dem Einstieg"
      },
      {
-      "typ": "frei",
-      "name": "Tafel mit den vier Zeichnungen"
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Ortsbilder"
      }
     ],
-    "kommentar": "Die Kinder benennen, dass Orte und Figuren die Reihenfolge halten. Das ist der Gedanke, den sie auf andere Geschichten übertragen können.",
+    "kommentar": "Die Kinder benennen, dass Orte und Figuren die Reihenfolge halten. Diesen Kniff können sie auf andere Geschichten anwenden.",
     "kommentarAp": "Die verdeckte Daumenprobe erlaubt eine ehrliche Antwort. Der Heimauftrag braucht kein Material, das gekauft werden muss."
    }
   ],
-  "material": "Vorn: 1 dunkles Tuch (etwa 1 mal 1 m), 3 Bauklötze (Haus), 1 blaues Band und 3 Steine (Bach), 3 Zweige (Wald), 1 Papprolle stehend (hohler Baum)\nVorn Figuren: Alma, Großmutter, Frosch, Eule (Holzfiguren oder Korken mit aufgeklebtem Papiergesicht), 1 gelber Knopf (Glühwürmchen)\n6 Gruppenkörbe, je: 1 Tuch oder Handtuch, 3 Bauklötze, 1 blauer Wollfaden, 3 Kiesel, 2 Zweige, 1 Papprolle\nJe Korb 5 Figuren wie vorn (Alma ohne festen Platz; Großmutter, Frosch, Eule, gelber Knopf je ein Kind) und 1 flacher Stein als Zuhörstein\nBasis: eigene Figur und Satzanfang an der Tafel. Erweitert: Auftrag „Erzähle als Figur“ (mündlich)\nTafel: vier Zeichnungen (Haus, Bach, Wald, Baum) und „Zuerst …“, „Dann …“, „Am Ende …“; Timer, Lautstärke-Anzeige, Kamera für die Tücher",
-  "notizen": "Didaktischer Schwerpunkt\n– Orte und Figuren halten die Reihenfolge. Wer sie zeigt und nennt, dem kann man folgen.\n– Nicht wortgetreu abfragen: Eigene Wörter und kleine Zusätze sind erwünscht, die Folge der Orte soll stimmen.\n– Die Geschichte vorher zweimal laut üben, ohne Blatt erzählen.\nText zum Vorlesen: Alma und das Licht (frei erzählen)\n– Haus: Es war einmal ein Mädchen, das hieß Alma. Sie wohnte bei ihrer Großmutter in einem kleinen Haus. Eines Abends ging die Lampe aus. „Ohne Licht kann ich nicht nähen“, seufzte die Großmutter. Alma nahm ein leeres Glas und ging los.\n– Bach: Am Bach saß ein Frosch. „Wohin, wohin so spät allein?“ „Ich such ein Licht, so hell und fein.“ „Trag mich über die Steine, dann zeig ich dir den Weg.“ Eins, zwei, drei Steine, und der Frosch zeigte zum Wald.\n– Wald: Im Wald saß eine Eule. „Wohin, wohin so spät allein?“ „Ich such ein Licht, so hell und fein.“ „Mein Ei ist aus dem Nest gerollt.“ Alma fand es im Moos und legte es zurück. Da schenkte ihr die Eule eine Feder: „Wirf sie hoch, wenn du nicht weiterweißt.“\n– Baum: Es wurde stockdunkel. Alma warf die Feder hoch. Die Feder schwebte zu einem hohlen Baum. Darin leuchteten hundert Glühwürmchen. „Wohin, wohin so spät allein?“, fragte das kleinste. Es setzte sich in ihr Glas und flog mit heim. Die Großmutter lachte, und das ganze Haus wurde hell.\nFiguren in der Gruppe\n– Großmutter erzählt am Haus, Frosch am Bach, Eule im Wald, Glühwürmchen am Baum. Im zweiten Durchgang wandern die Figuren.\n– Nur 3 Kinder: eines übernimmt Großmutter und Glühwürmchen. 5 Kinder: eines führt Alma die ganze Zeit und erzählt im zweiten Durchgang zuerst.\nDifferenzierung\n– Basis: Figur führen, Spruch mitsprechen; im ersten Durchgang den Bach oder Wald mit Satzanfang „Dann kam Alma …“ und einem Satz. Kinder mit wenig Deutsch dürfen Ort und Figur zeigen und in der Familiensprache ergänzen.\n– Erweitert: wörtliche Rede der Tiere mit eigener Stimme; im zweiten Durchgang als Figur erzählen („Ich bin der Frosch. Ich saß am Bach …“).\n– Wer nicht vor anderen sprechen mag, erzählt nur dem Nachbarkind, die Gruppe hört mit.\nWenn die Zeit knapp wird\n– Nur ein Erzähldurchgang in der Gruppe. Beim Besuch erzählt dann die erste Gruppe nur den Bach und die zweite nur den Wald.",
+  "material": "Vorn: 1 dunkles Tuch (etwa 1 mal 1 m), 3 Bauklötze (Haus), 1 blaues Band und 3 Steine (Bach), 3 Zweige (Wald), 1 Papprolle (hohler Baum)\n6 Gruppenkörbe, je: 1 Tuch, 3 Bauklötze, 1 blauer Wollfaden, 3 Kiesel, 2 Zweige, 1 Papprolle\n7 Figurensätze (Korken oder Klötzchen mit Bildkarte)\n6 Zuhörsteine mit aufgemaltem Ohr\nTimer, Kamera für die Tücher",
+  "notizen": "Plan B\n– Zeit knapp: nur ein Durchgang in der Gruppe.\n– Gruppe streitet um Figuren: Die Lehrkraft verteilt sie nach der Sitzfolge.\nErwartete Ergebnisse\n– Die Reihenfolge Haus, Bach, Wald, Baum stimmt. Eigene Wörter und kleine Zusätze sind erwünscht.\nOrganisation\n– Alma hat keinen festen Platz: Wer erzählt, führt sie.\n– Nur 3 Kinder: eines übernimmt Großmutter und Glühwürmchen. 5 Kinder: eines führt Alma.\n– Wer nicht vor anderen sprechen mag, erzählt nur dem Nachbarkind oder zeigt mit der Figur.",
   "sachanalyse": "Nacherzählen\n– Sinnvoll wird Nacherzählen, wenn Kinder eine Geschichte auf ihre Weise erzählen und Akzente setzen dürfen [[spin10 199]]\n– Dabei eignen sie sich Muster literarischer Texte an, etwa rhythmische Elemente, neue Wörter lernen Kinder mit Deutsch als Zweitsprache im Zusammenhang [[spin10 199]]\n– Anspruchsvoller ist das Erzählen aus der Sicht einer Figur, die das Kind in der Hand hält [[spin10 199]]\n– Nacherzählen lässt sich als eigene Form üben: für Zuhörende mit Stimme, Blick und Pausen [[spin10 200]]\nLehrererzählung und Aneignung\n– Erzählen knüpft an die Mündlichkeit an, in der Schulanfänger lernen, und macht neugierig auf Bücher [[wardetzky09 320–321]]\n– Kinder mit anderen Herkunftssprachen erwerben Sprache im Erzählen nebenbei und im eigenen Tempo [[wardetzky09 325–326]]\n– Das Erzählen Erwachsener lässt den Kindern Raum für eigene Aneignung [[dehn15 21]]\n– Erzählen orientiert sich an einem Vorrat gehörter Geschichten und Handlungsmuster, Vergleichen macht ihn bewusst [[dehn15 14–17]]\nHilfen und Schwierigkeiten\n– Ein Tuch oder Tisch kann der strukturierte Untergrund sein, auf dem Kinder begleitend Figuren agieren lassen [[sks 79]]\n– Manchen Erzählungen fehlt der rote Faden, Zuhörende können sie nicht nachvollziehen [[sks 11]]\n– Auch das Vorwissen der Zuhörenden wird manchmal falsch eingeschätzt [[sks 11]]",
   "lernvoraussetzungen": "Die Kinder können einige Minuten im Sitzkreis zuhören und kennen Märchen vom Vorlesen. Sie erzählen Erlebnisse in einzelnen Sätzen, oft mit „und dann“. Gemeinsames Bauen mit Alltagsmaterial und das Abwechseln in der Vierergruppe sind angebahnt.",
   "lv": {
@@ -340,7 +359,158 @@
    "Die Schülerinnen und Schüler können mit den vier Orten auf dem Tuch in der richtigen Reihenfolge das Märchen von Alma nacherzählen.",
    "Die Schülerinnen und Schüler können beim Erzählen passend zur Stelle ihre Figur auf dem Tuch bewegen.",
    "Die Schülerinnen und Schüler können als Gast beim Zuhören mit einer Frage eine Stelle, an der sie nicht folgen konnten, benennen."
-  ]
+  ],
+  "vorher": [
+   {
+    "t": "Märchen „Alma und das Licht“ zweimal laut und ohne Blatt üben",
+    "tage": 2
+   },
+   {
+    "t": "6 Gruppenkörbe packen und die Sachen für das Tuch vorn bereitlegen",
+    "tage": 1
+   },
+   {
+    "t": "Figurenkarten drucken, schneiden und auf Korken oder Klötzchen kleben (vorn und je Korb)",
+    "tage": 1
+   },
+   {
+    "t": "6 flache Zuhörsteine mit einem Ohr bemalen, Ortsbilder und Auftragskarten drucken",
+    "tage": 1
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Märchen „Alma und das Licht“",
+    "art": "text",
+    "text": "Am Haus\nEs war einmal ein Mädchen, das hieß Alma. Sie wohnte bei ihrer Großmutter in einem kleinen Haus. Eines Abends ging die Lampe aus. „Ohne Licht kann ich nicht nähen“, seufzte die Großmutter. Alma nahm ein leeres Glas und ging los.\n\nAm Bach\nAm Bach saß ein Frosch. „Wohin, wohin so spät allein?“ „Ich such ein Licht, so hell und fein.“ „Geh mit mir über die Steine, dann zeig ich dir den Weg.“ Eins, zwei, drei Steine, und der Frosch zeigte zum Wald.\n\nIm Wald\nIm Wald saß eine Eule. „Wohin, wohin so spät allein?“ „Ich such ein Licht, so hell und fein.“ „Mein Ei ist aus dem Nest gerollt.“ Alma fand es im Moos und legte es zurück. Da schenkte ihr die Eule eine Feder: „Wirf sie hoch, wenn du nicht weiterweißt.“\n\nAm Baum\nEs wurde stockdunkel. Alma warf die Feder hoch. Die Feder schwebte zu einem hohlen Baum. Darin leuchteten hundert Glühwürmchen. „Wohin, wohin so spät allein?“, fragte das kleinste. „Ich such ein Licht, so hell und fein.“ Da setzte es sich in ihr Glas und leuchtete ihr den Weg heim. Die Großmutter lachte, und das ganze Haus wurde hell."
+   },
+   {
+    "id": "k2",
+    "name": "Ortsbilder",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Haus",
+      "r": "",
+      "bild": "zeichen:haus"
+     },
+     {
+      "v": "Bach",
+      "r": "",
+      "bild": "zeichen:wasser"
+     },
+     {
+      "v": "Wald",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M14 14L4 40h20zM32 8L20 40h24zM50 14L40 40h20zM14 40v14M32 40v16M50 40v14'/></svg>"
+     },
+     {
+      "v": "Baum",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M20 58V22q12-14 24 0v36'/><ellipse cx='32' cy='38' rx='7' ry='10'/><circle cx='30' cy='35' r='1'/><circle cx='34' cy='41' r='1'/><path d='M20 24L10 14M44 24l10-10M14 58h36'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Figuren zum Aufkleben",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 7,
+    "liste": [
+     {
+      "v": "Alma",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='32' cy='18' r='10'/><path d='M22 16q-8 4-8 12M42 16q8 4 8 12M32 28L20 52h24zM26 52v8M38 52v8'/><circle cx='29' cy='17' r='1'/><circle cx='35' cy='17' r='1'/><path d='M29 22q3 2 6 0'/></svg>"
+     },
+     {
+      "v": "Oma",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='32' cy='22' r='12'/><circle cx='32' cy='7' r='5'/><circle cx='27' cy='21' r='4'/><circle cx='37' cy='21' r='4'/><path d='M31 21h2M27 28q5 3 10 0M18 58q2-22 14-22t14 22z'/></svg>"
+     },
+     {
+      "v": "Frosch",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><ellipse cx='32' cy='40' rx='22' ry='16'/><circle cx='20' cy='22' r='8'/><circle cx='44' cy='22' r='8'/><circle cx='20' cy='22' r='2'/><circle cx='44' cy='22' r='2'/><path d='M20 42q12 8 24 0'/></svg>"
+     },
+     {
+      "v": "Eule",
+      "r": "",
+      "bild": "bilder/deutsch/bwgs/eule.webp"
+     },
+     {
+      "v": "Licht",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><ellipse cx='32' cy='36' rx='9' ry='14'/><circle cx='32' cy='17' r='6'/><path d='M24 32Q6 20 12 36q4 6 12 4M40 32q18-12 12 4-4 6-12 4M20 54l-5 6M32 54v7M44 54l5 6'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Auftragskarten",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Bauen",
+      "r": "",
+      "bild": "zeichen:bauen"
+     },
+     {
+      "v": "Erzählen",
+      "r": "",
+      "bild": "zeichen:sprechen"
+     },
+     {
+      "v": "Tauschen",
+      "r": "",
+      "bild": "zeichen:tauschen"
+     }
+    ]
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Alma erzählt es der Großmutter",
+   "min": 6,
+   "soz": [
+    "pa"
+   ],
+   "ort": "Tischgruppen",
+   "methoden": [
+    "Erzählen",
+    "Rollenspiel"
+   ],
+   "tz": [
+    1
+   ],
+   "lehrer": "Sagt: „Alma ist wieder daheim. Die Großmutter fragt: Wo warst du? Eine Person ist Alma, eine die Großmutter.“\nMacht den Anfang vor: „Zuerst war ich am Bach. Da saß …“",
+   "kinder": "Spielen zu zweit: Die Großmutter fragt „Und dann?“, Alma erzählt in der Ich-Form von Bach, Wald und Baum und zeigt dabei auf das Tuch. Danach tauschen sie.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "Erzähllandschaft der Gruppe"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn die Gäste früh fertig sind. Die Kinder erzählen dieselbe Folge aus Almas Sicht und lösen sich vom Wortlaut."
+  },
+  "dida": {
+   "exemplar": "Ein Weg mit vier Stationen und wiederkehrendem Spruch ist ein Muster vieler Märchen: Jemand zieht los, begegnet nacheinander Helfern und kommt verändert zurück. An Almas Weg erfahren die Kinder, dass Orte die Reihenfolge eines Geschehens tragen. Das hilft bei jeder Geschichte, in der jemand unterwegs ist.",
+   "gegenwart": "Erstklässler hören Geschichten vorgelesen und aus Hörspielen und wollen sie weitergeben, geraten aber mit „und dann“ durcheinander. Lesen und Schreiben helfen ihnen dabei noch kaum. Ein Tuch mit Dingen aus dem Gruppenraum ist eine Gedächtnisstütze, die sie beim Spielen ohnehin nutzen.",
+   "zukunft": "Wer eine Folge an Orten festmacht, kann später einen Text in Abschnitte gliedern und zu jedem Stichwörter setzen. Aus dem Zuhörstein wird die Rückfrage in Gesprächen und Schreibkonferenzen. Die wörtliche Rede der Tiere bereitet das Lesen und Spielen mit verteilten Rollen vor.",
+   "struktur": "Jeder Ort gehört zu genau einer Begegnung, und jede Begegnung bringt Alma zur nächsten: Der Frosch zeigt zum Wald, die Feder der Eule führt zum Baum, das Glühwürmchen leuchtet heim. Fehlt ein Ort, ist der folgende Schritt nicht mehr erklärt. Deshalb hängen Reihenfolge und Verstehen zusammen.",
+   "zugang": "Das leere dunkle Tuch macht neugierig, weil nach und nach eine Landschaft darauf entsteht. Die Lampe geht aus und Alma sucht Licht, diese Frage hält die Spannung bis zum Baum. Die Figuren lassen sich anfassen und führen, und den Spruch haben die Kinder nach dem zweiten Hören im Ohr.",
+   "reduktion": "Das Märchen ist eigens kurz gehalten: eine Heldin, vier Orte, je eine Begegnung, ein Spruch. Nebenfiguren, böse Gegner und Verwicklungen fehlen, damit die Folge im Kopf bleibt. Nachgefragt wird die Reihenfolge, nicht der Wortlaut, denn ein Märchen darf in eigenen Worten weitergegeben werden.",
+   "methodik": "Die Lehrkraft erzählt frei statt vorzulesen, damit sie dabei die Orte legen und die Kinder ansehen kann. Vor der Gruppenarbeit läuft die Folge einmal im Kreis, sonst müssten sich Gruppen ohne gemeinsame Grundlage streiten. Die Gäste ersetzen die Aufführung vor der ganzen Klasse, weil so jedes Kind erzählt und niemand lange nur zusieht.",
+   "diff": "Alle bauen die vier Orte und erzählen. Die Basis hat eine Figur, den Satzanfang „Dann kam Alma …“ und darf zeigen statt sprechen. Wer sicher ist, gibt den Tieren Stimmen und erzählt als Figur. Die Lehrkraft entscheidet in der ersten Runde: Wer am eigenen Ort stockt, erzählt in der zweiten den Nachbarort erst gemeinsam mit ihr.",
+   "schwierig": "Orte werden vertauscht; die Lehrkraft lässt Alma den Weg am Tuch noch einmal stumm gehen. Ein Kind erzählt die ganze Geschichte allein; der Satz „Du erzählst nur an deinem Ort“ wird wiederholt. Die Figuren werden zum Spielzeug; dann darf nur die Figur bewegt werden, die gerade spricht."
+  }
  },
  "blaetter": []
 }

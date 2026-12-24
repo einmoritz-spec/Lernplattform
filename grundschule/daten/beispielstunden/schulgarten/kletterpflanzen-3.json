@@ -1,0 +1,464 @@
+{
+ "thema": "schulgarten/kletterpflanzen",
+ "titel": "Die Schlappe will nach oben: Halt für weiche Stängel erfinden",
+ "kurz": "Die Kinder fühlen feste und weiche Stängel im Garten und erfinden in Paaren eine Halterung für eine Wollpflanze, die den Windtest besteht.",
+ "klasse": "1",
+ "dauer": 45,
+ "funktion": "Einführung",
+ "plan": {
+  "grobziel": "Eigene Gestaltungsideen für eine Stütze entwickeln, die eine biegsame Pflanze oben hält",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-sg-2",
+    "t": "Gestaltungsideen nach ihren Wünschen und Bedürfnissen entwickeln"
+   }
+  },
+  "kinderziel": "Heute helfe ich einer weichen Pflanze, oben zu bleiben.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "an zwei Pflanzen im Garten",
+     "mass": "behutsam",
+     "inhalt": "feste und biegsame Stängel",
+     "op": "unterscheiden"
+    },
+    "th": [
+     "methode",
+     "selbst"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "durch Zeigen und die Wörter „steht“ oder „biegt sich“",
+     "erw": "mit dem Satz „… braucht Halt, weil der Stängel weich ist“"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit Knete, Zweigen und Pfeifenputzern",
+     "mass": "standfest",
+     "inhalt": "eine Halterung für die Wollpflanze",
+     "op": "bauen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit einem Zweig und zwei Bindungen",
+     "erw": "als Gestell für drei Wollpflanzen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Windtest",
+     "mass": "zusammen mit dem Partnerkind",
+     "inhalt": "die wackelige Stelle der Halterung",
+     "op": "verbessern"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "indem ein Kind hält und eines Knete nachdrückt",
+     "erw": "nach eigener Vermutung, wo es wackelt, mit einer zweiten Probe"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Rundgang",
+     "mass": "in einem Satz",
+     "inhalt": "die Stelle, an der sich die eigene Pflanze festhält,",
+     "op": "beschreiben"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit Zeigen und „Hier hält sie sich fest“",
+     "erw": "mit dem Vergleich „Wie bei der Pflanze im Garten …“"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Die Schlappe fällt um",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Erzählen"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Hält in einer Hand einen Holzstab und in der anderen eine dicke Wollschnur mit Papierblättern, beide senkrecht.\nLässt beide gleichzeitig los oben, hält unten fest. Wartet.\nStellt die Schnur vor: „Das ist die Schlappe. Sie will nach oben ans Licht. Allein schafft sie es nicht.“\nFragt: „Gibt es auch im Garten Pflanzen, die so schlapp sind?“",
+    "kinder": "Schauen: Der Stab steht, die Schnur fällt.\nSagen: „Die ist zu weich.“, „Die hat keine Knochen.“\nVermuten Pflanzen: „Gras“, „Blumen“.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 Holzstab und 1 Wollpflanze"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Erzähltext"
+     }
+    ],
+    "kommentar": "Der Gegensatz aus steif und schlaff ist mit einem Blick zu sehen. Die Figur Schlappe gibt den Kindern ein Gegenüber, dem sie helfen wollen."
+   },
+   {
+    "phase": "Fühlen am Beet",
+    "min": 11,
+    "soz": [
+     "ga"
+    ],
+    "ort": "draußen",
+    "methoden": [
+     "Erkunden",
+     "Beobachten"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Führt zum Beet. Zeigt die Fühlregel: „Zwei Finger, ganz sanft. Nichts abreißen, nichts essen.“\nBildet drei Gruppen zu 8 und wechselt nach 3 Minuten. Die Stellen: eine Sonnenblume oder ein dicker Stängel, eine Erbse oder Kapuzinerkresse, Himbeerruten nur ansehen und mit einem Stab anheben.\nFragt: „Was passiert, wenn du die Stütze wegdenkst?“\nSpielt am Ende: „Zeigt mit eurem Körper: steht fest, oder braucht Halt.“",
+    "kinder": "Berühren vorsichtig und drücken sanft zur Seite.\nVergleichen: „Die steht.“, „Die biegt sich.“\nSuchen, woran die weiche Pflanze hängt: „am Draht“, „am Zaun“.\nStellen sich steif hin oder lehnen sich an ein Kind.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Fühlregeln"
+     },
+     {
+      "typ": "frei",
+      "name": "je 1 stehende, kletternde und hängende Pflanze im Garten"
+     }
+    ],
+    "kommentar": "Erst die echte Pflanze, dann das Modell. Beim Fühlen erleben die Kinder den Unterschied, den sie gleich selbst lösen.",
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Mit dem Daumen zeigen: oben für steht, waagerecht für biegt sich."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Sagen, woran die biegsame Pflanze hängt oder was ihr helfen würde."
+     }
+    ]
+   },
+   {
+    "phase": "Erfinderwerkstatt: Halt für die Schlappe",
+    "min": 12,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Versuch"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Gibt jedem Paar eine Wollpflanze, eine Knetkugel, drei Zweige und drei Pfeifenputzer.\nZeigt die drei Bildkarten: Knete, Stecken, Binden.\nSagt: „Eure Schlappe soll oben bleiben, ungefähr so hoch wie euer Unterarm. Erfindet!“\nGeht herum und fragt: „Was passiert, wenn ich loslasse?“\nGibt schnellen Paaren zwei weitere Wollpflanzen.",
+    "kinder": "Stecken den Zweig in die Knete, lehnen an, binden oder wickeln fest.\nProbieren und bauen um.\nMessen die Höhe am eigenen Unterarm.\nSchnelle Paare bauen ein Gestell für drei Pflanzen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Wollpflanzen, Knete, Zweige, Pfeifenputzer"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Bildkarten zum Bauen"
+     }
+    ],
+    "kommentar": "Offene Aufgabe mit klarem Prüfmaß: oben bleiben. Die Kinder kommen auf Anlehnen, Anbinden und Umwickeln, wie es auch Pflanzen und Gärtner tun.",
+    "auftrag": [
+     "10 Minuten",
+     "Baut eine Halterung. Eure Schlappe bleibt oben.",
+     "Zu zweit",
+     "Bildkarten, Knete, die Lehrkraft fragt nach",
+     "Fertig, wenn die Schlappe steht, ohne dass ihr sie haltet.",
+     "Alle zählen leise bis 5, sie muss oben bleiben.",
+     "Halterung für die Wollpflanze"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Die Schlappe an einen Zweig anlehnen und mit zwei Pfeifenputzern festbinden."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Ein Gestell bauen, an dem drei Schlappen Platz haben."
+     }
+    ]
+   },
+   {
+    "phase": "Windtest und Rundgang",
+    "min": 9,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Versuch",
+     "Galeriegang"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Sagt: „Jetzt kommt Wind.“ Wedelt mit einer Pappe dreimal vor jedem Gestell.\nGibt 2 Minuten zum Verbessern.\nLässt je ein Kind am Platz bleiben und erklären, die anderen wandern. Nach 2 Minuten tauschen.\nFragt: „Woran hält sich eure Schlappe fest?“",
+    "kinder": "Beobachten: Was wackelt, was kippt?\nDrücken Knete nach oder binden neu.\nErzählen: „Sie hält sich am Zweig fest.“\nDie anderen schauen und loben eine Idee.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 Stück Pappe"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Satzanfänge"
+     }
+    ],
+    "kommentar": "Der gleiche Wind für alle macht den Test fair. Nachbessern zeigt: Eine wackelnde Idee ist nicht gescheitert."
+   },
+   {
+    "phase": "Reflexion: Was braucht die Schlappe?",
+    "min": 6,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     1,
+     4
+    ],
+    "lehrer": "Stellt ein stabiles Gestell in die Mitte: „Was hat der Schlappe geholfen?“\nZeigt ein Foto von Erbsen am Draht: „Die Gärtnerin macht es ähnlich.“\nFragt: „Welche Pflanze im Garten braucht so etwas?“\nDaumenprobe: „Ich weiß, warum manche Pflanzen Halt brauchen.“",
+    "kinder": "Antworten: „Sie braucht etwas zum Festhalten, weil sie weich ist.“\nVergleichen: „Bei den Erbsen ist auch ein Draht.“\nZeigen mit dem Daumen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 stabiles Gestell, 1 Foto von Erbsen oder Bohnen an einer Stütze"
+     }
+    ],
+    "kommentar": "Das eigene Bauwerk und die echte Stütze werden verbunden. Fachwörter für Kletterarten braucht es noch nicht."
+   }
+  ],
+  "material": "1 Holzstab\n21 Wollpflanzen (etwa 30 cm dicke Wolle mit 5 aufgeklebten Papierblättern): 1 zum Zeigen, 12 für die Paare, 8 zusätzliche\n12 Knetkugeln (faustgroß) und etwas Vorrat, 36 dünne Zweige (etwa 30 cm) und Vorrat, 50 Pfeifenputzer mit umgebogenen Enden\n1 Stück Pappe zum Wedeln, 1 Foto von Erbsen oder Bohnen an einer Stütze\nIm Garten: eine stehende Pflanze (z. B. Sonnenblume), eine kletternde (z. B. Erbse, Kapuzinerkresse), eine Himbeerrute",
+  "notizen": "Plan B\n– Zeit knapp: nur eine Station am Beet, statt Rundgang zeigen drei Paare im Kreis.\n– Regen: zwei Topfpflanzen und Zweige auf dem Tisch, dazu ein Foto von Erbsen am Draht.\nErwartetes Ergebnis\n– Lösungen durch Anlehnen, Anbinden oder Umwickeln. Oft kippt zuerst der Zweig in der Knete.\nOrganisation\n– Mai oder Juni, wenn Erbsen und Kapuzinerkresse klettern.\nSicherheit\n– Zweige nur am Tisch, Spitzen abbrechen. Drahtenden der Pfeifenputzer umbiegen.\n– Himbeerruten haben Stacheln, nur mit Stab anheben.\n– Nichts in den Mund, Hände nach dem Garten waschen.",
+  "sachanalyse": "Warum Pflanzen Halt brauchen\n– Kletterpflanzen nutzen vorhandene Stützen und bilden deutlich weniger Festigungsgewebe als Gehölze [[lkb 107]]\n– Sie erreichen trotzdem ähnliche Höhen wie Gehölze [[lkb 107]]\n– Ökologisch sind sie sehr gute „Lichtjäger“ [[lkb 107]]\nPflanzen mit Stütze\n– Die Erbse braucht ein Seil oder einen Draht [[lkb 110]]\n– Die Kapuzinerkresse klettert an einem Zaun [[lkb 110]]\n– Himbeer- und Brombeerruten sind schwach und würden mit Früchten ohne Stütze abknicken [[lkbm 4.25]]\n– Kletterrosen haken sich mit Stacheln fest oder werden angebunden [[lkbm 4.24]]",
+  "lernvoraussetzungen": "Die Kinder haben Pflanzen schon gegossen oder angeschaut. Sie können Knete formen und zu zweit bauen. Lesen ist nicht nötig.",
+  "lv": {
+   "vw": [
+    {
+     "t": "vorsichtig mit Pflanzen umgehen",
+     "kb": "selbst",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "Knete formen und Stäbe hineinstecken",
+     "kb": "methode",
+     "tz": [
+      2,
+      3
+     ]
+    },
+    {
+     "t": "die Wörter weich und fest verstehen",
+     "kb": "sach",
+     "tz": [
+      1,
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Alle Pflanzen stehen von selbst, sonst sind sie krank."
+    },
+    {
+     "t": "Stäbe im Beet sind nur zur Zierde."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Anlehnen und Festbinden als Weg für Kinder, denen Wickeln schwerfällt",
+     "art": "diff"
+    },
+    {
+     "t": "Gestell für drei Pflanzen für schnelle Paare",
+     "art": "diff"
+    },
+    {
+     "t": "fest, weich, Halt, oben beim Handeln sprechen",
+     "art": "sprache"
+    },
+    {
+     "t": "Pflanzen im Garten vorher ansehen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können an zwei Pflanzen im Garten behutsam feste und biegsame Stängel unterscheiden.",
+   "Die Schülerinnen und Schüler können mit Knete, Zweigen und Pfeifenputzern standfest eine Halterung für die Wollpflanze bauen.",
+   "Die Schülerinnen und Schüler können beim Windtest zusammen mit dem Partnerkind die wackelige Stelle der Halterung verbessern.",
+   "Die Schülerinnen und Schüler können beim Rundgang in einem Satz die Stelle, an der sich die eigene Pflanze festhält, beschreiben."
+  ],
+  "vorher": [
+   {
+    "t": "Im Garten prüfen: Gibt es eine stehende, eine kletternde und eine biegsame Pflanze zum Fühlen?",
+    "tage": 5
+   },
+   {
+    "t": "21 Wollpflanzen mit Papierblättern basteln",
+    "tage": 2
+   },
+   {
+    "t": "Ausprobieren: Bleibt eine Wollpflanze mit einem Zweig in faustgroßer Knete und zwei Pfeifenputzern oben?",
+    "tage": 2
+   },
+   {
+    "t": "Material je Paar in eine Schale legen, Karten drucken",
+    "tage": 1
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Erzähltext zur Schlappe",
+    "art": "text",
+    "text": "Das ist die Schlappe.\nSie ist eine lange, weiche Pflanze mit grünen Blättern.\nSie will hoch hinauf, dorthin, wo die Sonne ist.\nAber immer, wenn sie sich aufrichtet, plumps, liegt sie am Boden.\nWer hilft der Schlappe?"
+   },
+   {
+    "id": "k2",
+    "name": "Fühlregeln",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Sanft fühlen",
+      "r": "",
+      "bild": "zeichen:fuehlen"
+     },
+     {
+      "v": "Nicht reißen",
+      "r": "",
+      "bild": "zeichen:nein"
+     },
+     {
+      "v": "Nicht essen",
+      "r": "",
+      "bild": "zeichen:essen"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Bildkarten zum Bauen",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Knete",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><ellipse cx='32' cy='46' rx='22' ry='13'/></svg>"
+     },
+     {
+      "v": "Stecken",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><ellipse cx='32' cy='50' rx='18' ry='10'/><path d='M32 46V6M32 22l10-8'/></svg>"
+     },
+     {
+      "v": "Binden",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><path d='M26 4v56M38 8q-4 20 0 48'/><path d='M20 30q12 8 24 0M20 36q12 8 24 0M44 30l8-6M44 36l8 4'/></svg>"
+     },
+     {
+      "v": "Zu zweit",
+      "r": "",
+      "bild": "zeichen:zuzweit"
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Fragen und Satzanfänge",
+    "art": "text",
+    "text": "Meine Pflanze hält sich an … fest.\nHier wackelt es noch.\nDas habt ihr gut gemacht: …\nDie steht. / Die biegt sich."
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Die Schlappe ohne Zweig",
+   "min": 6,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Versuch",
+    "Beobachten"
+   ],
+   "tz": [
+    3,
+    4
+   ],
+   "lehrer": "Sagt: „Jetzt gibt es keinen Zweig. Findet im Zimmer etwas, woran eure Schlappe sich festhalten kann.“\nWedelt mit der Pappe und fragt: „Wer macht das im Garten so?“",
+   "kinder": "Wickeln oder binden die Wollpflanze an Stuhlbein oder Lehne.\nPrüfen mit dem Wind und sagen: „Draußen nimmt die Erbse den Draht.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "je Paar die Wollpflanze und 2 Pfeifenputzer"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn alle Gestelle früh stehen. Die Kinder merken, dass nicht der Zweig zählt, sondern dass etwas Festes da ist."
+  },
+  "dida": {
+   "exemplar": "Die weiche Wollschnur steht für jeden Stängel, der sich nicht selbst trägt. An ihr wird der Gegensatz von fest und biegsam so deutlich, dass die Kinder ihn an Erbse, Kresse oder Himbeere wiederfinden.",
+   "gegenwart": "Kinder sehen Stäbe und Schnüre in Beeten und an Balkonkästen und wissen oft nicht, wozu. Umgeknickte Blumen nach Regen oder Wind haben viele schon bemerkt.",
+   "zukunft": "Später unterscheiden die Kinder, wie Pflanzen klettern, und bauen echte Kletterhilfen. Die Erfahrung, dass eine Stütze selbst fest stehen muss, kommt beim Bauen im Werken wieder.",
+   "struktur": "Ob eine Pflanze allein steht, hängt von ihrem Stängel ab. Ist er biegsam, braucht sie etwas Festes, an das sie sich lehnt, bindet oder wickelt. Die Stütze hilft nur, wenn sie selbst nicht kippt.",
+   "zugang": "Stab und Schnur werden gleichzeitig losgelassen, nur eines bleibt stehen. Die Schnur bekommt einen Namen und damit ein Anliegen. Im Garten fühlen die Kinder denselben Unterschied an lebenden Pflanzen.",
+   "bildung": "Die Kinder erfahren, dass Pflanzen verschieden gebaut sind und dass man ihnen helfen kann, ohne sie zu verletzen. Sie erleben sich als Erfinder, deren Idee erst wackeln darf und dann besser wird.",
+   "reduktion": "Unterschieden wird nur zwischen „steht“ und „biegt sich“. Kletterarten, Fachwörter und die Frage nach dem Licht als Grund bleiben weg oder klingen nur in der Geschichte an. Die Wollpflanze klettert nicht selbst, sie wird gehalten. Das ist eine Vereinfachung, die für die Frage nach dem Halt genügt.",
+   "lernaufgabe": "„Helft der Schlappe, oben zu bleiben, ohne dass ihr sie haltet.“ Ob das gelungen ist, sehen die Kinder selbst. Der Weg ist frei, so vergleichen sie beim Rundgang verschiedene Lösungen.",
+   "methodik": "Gefühlt wird vor dem Bauen, damit die Aufgabe an eine echte Pflanze anschließt. Gezeigt wird nur, dass sich Pfeifenputzer drehen lassen, denn eine vorgemachte Halterung würde nachgebaut. Zu zweit kann ein Kind halten und eines binden. Der Wind aus Pappe prüft alle Gestelle gleich und ohne Urteil der Lehrkraft.",
+   "diff": "Alle fühlen, bauen, prüfen und erzählen. Basis zeigt mit dem Daumen, lehnt an und bindet. Erweitert begründet mit „weil“ und baut ein Gestell für drei Pflanzen. Entschieden wird nach drei Minuten Bauen: Wer noch nichts stehen hat, bekommt den Zweig schon in die Knete gesteckt.",
+   "schwierig": "Der Zweig kippt in der Knete: die Kugel breit auf den Tisch drücken lassen. Ein Paar hält die Schlappe fest und nennt das fertig: beide die Hände auf den Rücken nehmen lassen. Beim Fühlen wird gerissen: die Regel mit zwei Fingern noch einmal vormachen.",
+   "momente": "Am Beet zeigt sich, ob ein Kind sanft drückt und danach „steht“ oder „biegt sich“ richtig wählt. Beim Bauen ist zu sehen, ob es die Ursache des Kippens sucht. Nach dem Wind zählt, ob gezielt nachgebessert wird. Der Satz beim Rundgang zeigt, ob eine Haltestelle benannt wird."
+  }
+ },
+ "blaetter": []
+}

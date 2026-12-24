@@ -158,6 +158,11 @@
       "typ": "thema",
       "ref": "werken/messen-anreissen?abschnitt=spiele",
       "name": "Schätzen und Messen aus der App"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Tafelbild Messregeln"
      }
     ],
     "kommentar": "Eine typische Fehlvorstellung beim Messen wird zuerst bearbeitet, bevor sie im Holz Folgen hat. Schon das Ablesen am Blatt trainiert mm-Genauigkeit.",
@@ -185,8 +190,8 @@
     "tz": [
      3
     ],
-    "lehrer": "Zeigt an einer eingespannten Leiste: Bezugskante mit dem Anschlagwinkel gegen das Licht prüfen.\nMisst 80 mm vom Ende, setzt einen kurzen Markierungsstrich und sagt dabei laut: „Ich lege die Null an die Kante.“\nSetzt den dicken Schenkel an die Holzkante, schiebt bis zum Strich und zieht eine durchgehende Linie, dann um die Kante herum auf die Schmalseite.\nFragt: „Warum zeichne ich an zwei Kanten an?“",
-    "kinder": "Schauen zu und sagen die Schritte mit: „Prüfen, messen, Strich, Winkel, Linie.“\nZeigen am eigenen Anschlagwinkel den dicken Schenkel.\nVermuten: „Sonst wird der Sägeschnitt schief.“",
+    "lehrer": "Zeigt an einer eingespannten Leiste: Bezugskante mit dem Anschlagwinkel gegen das Licht prüfen.\nMisst 80 mm vom Ende, setzt einen kurzen Markierungsstrich und sagt dabei laut: „Ich lege die Null an die Kante.“\nSetzt den dicken Schenkel an die Holzkante, schiebt bis zum Strich und zieht eine durchgehende Linie, dann um die Kante herum auf die Schmalseite.\nFragt: „Warum zeichne ich an zwei Kanten an?“\nLässt jedes Kind den Anschlagwinkel einmal trocken an die eigene Leiste setzen und heranschieben, ohne zu zeichnen.",
+    "kinder": "Schauen zu und sagen die Schritte mit: „Prüfen, messen, Strich, Winkel, Linie.“\nZeigen am eigenen Anschlagwinkel den dicken Schenkel.\nVermuten: „Sonst wird der Sägeschnitt schief.“\nSetzen den Winkel trocken an die eigene Leiste und schieben ihn heran.",
     "medien": [
      {
       "typ": "frei",
@@ -205,6 +210,11 @@
       "typ": "thema",
       "ref": "werken/messen-anreissen?abschnitt=bilder",
       "name": "Bilder zur Lichtspaltmethode aus der App"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Schritte zum Anreißen"
      }
     ],
     "kommentar": "Beim Vormachen mit lautem Sprechen werden die Handgriffe und ihre Gründe sichtbar. Die Schrittfolge an der Tafel entlastet bei der Arbeit."
@@ -225,8 +235,8 @@
      1,
      3
     ],
-    "lehrer": "Gibt jedem Kind eine Leiste, Anschlagwinkel, Stahlmaßstab und Bleistift.\nImpuls: „Prüfe zuerst die Kante. Zeichne dann Linie für Linie nach der Zeichnung an.“\nGeht herum und fragt: „Wo liegt deine Null? Sitzt der dicke Schenkel fest an?“\nKinder mit Unterstützungsbedarf bekommen eine Leiste mit vorgezeichneter Bezugskante und eine Kurzfassung in ganzen cm.",
-    "kinder": "Prüfen die Leiste und markieren die Bezugskante.\nMessen 40 mm und 80 mm von jedem Ende, setzen Markierungsstriche und ziehen die Linien mit dem Winkel.\nTragen die eigenen Messwerte in die Prüfkarte ein.\nSchnelle Kinder reißen auf der Rückseite die Mittellinie zusätzlich an.",
+    "lehrer": "Gibt jedem Kind eine Leiste, Anschlagwinkel, Stahlmaßstab und Bleistift.\nImpuls: „Prüfe zuerst die Kante. Zeichne dann Linie für Linie nach der Zeichnung an.“\nGeht herum und fragt: „Wo liegt deine Null? Sitzt der dicke Schenkel fest an?“\nZeigt nach der ersten Linie jedem Tisch kurz, wie das Nachbarkind fragt: „Wo liegt deine Null?“",
+    "kinder": "Prüfen die Leiste und markieren die Bezugskante.\nMessen 40 mm und 80 mm von jedem Ende, setzen Markierungsstriche und ziehen die Linien mit dem Winkel.\nTragen die eigenen Messwerte in die Prüfkarte ein.",
     "medien": [
      {
       "typ": "blatt",
@@ -240,6 +250,16 @@
       "typ": "werkz",
       "ref": "timer",
       "name": "Timer"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Schritte zum Anreißen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Merkkarten für die Basis"
      }
     ],
     "kommentar": "Jede Linie verlangt Messen, Markieren und Anschlagen. Die viermalige Wiederholung festigt den Ablauf, ohne zum bloßen Üben zu werden, weil am Ende ein echtes Werkstück entsteht.",
@@ -251,6 +271,16 @@
      "Fertig, wenn alle Linien gezogen und in „Ich messe“ eingetragen sind.",
      "Die Prüfkarte kontrolliert danach das Partnerkind.",
      "Zwei Dominosteine anreißen"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Leiste mit markierter Bezugskante, Stahlmaßstab mit farbiger Null und Merkkarte „40 mm = 4 cm“. Vier Linien auf der Oberseite, die Trennlinien auch auf der Schmalseite."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Prüft die Bezugskante selbst, liest in Millimetern ab und reißt zusätzlich auf der Rückseite die Mittellinien an."
+     }
     ]
    },
    {
@@ -295,7 +325,7 @@
      2,
      4
     ],
-    "lehrer": "Zeigt den schiefen Stein vom Anfang und fragt: „Welchen Fehler würdest du zuerst suchen?“\nDaumenprobe: „Ich kann vom Nullpunkt aus genau messen.“\nSammelt die Leisten mit Namen ein: „Beim nächsten Mal sägen wir die Steine an deinen Trennlinien.“",
+    "lehrer": "Zeigt den schiefen Stein vom Anfang und fragt: „Welchen Fehler würdest du zuerst suchen?“\nErgänzt an der Tafel die Prüfschritte der Kinder.\nDaumenprobe: „Ich kann vom Nullpunkt aus genau messen.“\nSammelt die Leisten mit Namen ein: „Beim nächsten Mal sägen wir die Steine an deinen Trennlinien.“",
     "kinder": "Nennen Prüfschritte, zum Beispiel „Null anlegen“, „dicken Schenkel anlegen“, „an zwei Kanten zeichnen“.\nSchätzen sich mit dem Daumen ein und nennen eine Stelle, an der sie genauer werden wollen.",
     "medien": [
      {
@@ -306,8 +336,8 @@
     "kommentar": "Die Rückkehr zum Stein vom Anfang bündelt die Gütekriterien. Die Daumenprobe zeigt, wer vor dem Sägen noch eine Kontrolle braucht."
    }
   ],
-  "material": "Für jedes Kind: eine gehobelte Holzleiste 200 × 40 × 10 mm, Stahlmaßstab, Anschlagwinkel, gespitzter Bleistift, Radiergummi, Arbeitsblätter „Messfehler-Detektive“ und „Anreißplan“\nJe Tisch: Schraubzwinge oder rutschfeste Unterlage\nFür die Lehrkraft: zwei Dominosteine (genau und fehlerhaft), eine Leiste zum Vormachen\nVorher prüfen: Die Leisten haben ein rechtwinkliges Ende, sonst wird das Ende nicht zur Bezugskante. Bei manchen Stahlmaßstäben liegt die Null genau am Anfang; den Fall „Emil“ dann mit einem Lineal zeigen, bei dem vor der Null noch ein Rand ist.\nFür die Basis: Leisten mit vorgezeichneter Bezugskante, Stahlmaßstäbe mit farbig markierter Null, Kärtchen „40 mm = 4 cm, 80 mm = 8 cm“",
-  "notizen": "Didaktischer Schwerpunkt\n– Eine Fertigkeit steht im Mittelpunkt: vom Nullpunkt aus messen und rechtwinklig anreißen. Gesägt wird erst in der nächsten Stunde.\n– Die Leisten werden so angerissen, dass die Steine an beiden Enden entstehen. Damit zählt bei jeder Linie wieder eine Bezugskante.\n\nDifferenzierung\n– Basis: Null farbig markiert, Maße in ganzen cm (40 mm ist 4 cm, 80 mm ist 8 cm), vorgezeichnete Bezugskante.\n– Erweitert: Mittellinien auf beiden Seiten, Abweichung in mm angeben, Rest berechnen.\n– Sprache: Null, Bezugskante, Anschlagwinkel und Anriss mit echtem Gegenstand zeigen.\n\nSicherheit\n– Stahlmaßstab und Anschlagwinkel liegen flach auf dem Tisch und werden nicht zum Spielen genutzt.\n– Der Bleistift wird mit der Spitze nach unten weitergegeben.\n– Die Leisten sind gehobelt und splitterfrei.\n\nWenn die Zeit knapp wird\n– Nur einen Stein anreißen und die Partnerprüfung auf die Trennlinie beschränken.",
+  "material": "Je Kind: 1 gehobelte Leiste 200 × 40 × 10 mm, 1 Stahlmaßstab, 1 Anschlagwinkel, 1 gespitzter Bleistift, 1 Radiergummi\nJe Tisch: 2 Schraubzwingen oder rutschfeste Unterlagen\nLehrkraft: 2 Dominosteine (genau und fehlerhaft), 1 Leiste zum Vormachen, 1 Lineal mit Rand vor der Null",
+  "notizen": "Erwartete Ergebnisse\n– Emil liest 8 cm ab, die Leiste ist 8 cm 5 mm lang.\n– Trennlinien bei 80 mm von jedem Ende, Mittellinien bei 40 mm. Der Rest in der Mitte ist 40 mm lang.\n\nSicherheit\n– Stahlmaßstab und Anschlagwinkel liegen flach auf dem Tisch. Niemand zeigt damit auf andere.\n– Die Leisten sind gehobelt und splitterfrei.\n\nOrganisation\n– Leisten vor dem Austeilen mit Bleistift durch Namen kennzeichnen lassen und am Ende für die Sägestunde einsammeln.\n\nPlan B\n– Fehlen Anschlagwinkel, teilen sich zwei Kinder einen. Während eines anreißt, misst das andere schon seine Striche.\n– Wird die Zeit knapp: nur einen Stein anreißen und in der Partnerprüfung nur die Trennlinie messen.",
   "sachanalyse": "Mess- und Prüfwerkzeuge\n– Der Stahlmaßstab dient zum Messen und Anreißen, der Anschlagwinkel zum Prüfen und Anreißen der Winkel und der Bezugskante, der Flachwinkel zum Prüfen der Winkligkeit [[swk 39, 43]]\n– In den Ablaufplänen der Handreichung stehen Messen und Anreißen immer am Anfang: erst Material prüfen, dann Länge messen und anreißen [[swk 22, 31, 33]]\n– In Klassenstufe 4 wird mit Stahlmaßstab und Geodreieck in mm geprüft, gemessen und angerissen, in der Schuleingangsphase unter Anleitung in cm [[lpwe26 11]]\nSo misst und reißt man an\n– Das Lineal wird sorgfältig am Nullpunkt angelegt [[lihhwz]]\n– Nach Markierungsstrichen wird der dicke Schenkel des Anschlagwinkels an die Holzkante gesetzt, bis zum Strich verschoben und eine durchgehende Linie gezogen [[lihhwz]]\n– Beim Ablängen wird an mindestens zwei Kanten angezeichnet, damit der Schnitt gerade wird [[lihhwz]]\n– Der Anschlagwinkel muss mit dem dicken Schenkel fest an der Holzkante sitzen [[lihhwz]]\nPrüfen\n– Maßlich prüft man durch Messen mit dem Stahlmaßstab [[lpwe10 10]]\n– Beim Wasserrad der Handreichung wird nach dem Messen und Anreißen der Anriss mit einer Schablone geprüft, bevor gesägt wird [[swk 22]]",
   "lernvoraussetzungen": "Die Kinder kennen das Lineal und die Einheiten cm und mm aus dem Mathematikunterricht. Mit Stahlmaßstab und Anschlagwinkel am Holz haben viele noch nicht gearbeitet. Das sichere Tragen und Ablegen von Werkzeugen ist vereinbart.",
   "lv": {
@@ -375,7 +405,128 @@
    "Die Schülerinnen und Schüler können am Fall „Emil“ mit eigenen Worten erklären, warum vom Nullpunkt aus gemessen werden muss.",
    "Die Schülerinnen und Schüler können mit Stahlmaßstab, Anschlagwinkel und Bleistift rechtwinklig und maßgenau die Trenn- und Mittellinien zweier Dominosteine anreißen.",
    "Die Schülerinnen und Schüler können mit Hilfe der Prüfkarte nachmessend den Anriss des Partnerkindes prüfen."
-  ]
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Schritte zum Anreißen",
+    "art": "karten",
+    "gr": "streifen",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Bezugskante prüfen",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Null an die Kante legen",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Beim Maß einen Strich machen",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Dicken Schenkel anlegen",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Linie ohne Absetzen ziehen",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Um die Kante weiterzeichnen",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Merkkarten für die Basis",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "basis",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "40 mm = 4 cm",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "80 mm = 8 cm",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Tafelbild Messregeln",
+    "art": "text",
+    "text": "Genau messen und anreißen\n1. Die Kante liegt genau an der Null.\n2. Der Maßstab liegt flach.\n3. Ich schaue senkrecht von oben.\n4. Kurzer Strich beim Maß, dann die Linie mit dem Winkel.\nPrüfen: neu messen, nicht nur hinschauen."
+   }
+  ],
+  "vorher": [
+   {
+    "t": "Leisten 200 × 40 × 10 mm mit rechtwinkligen Enden zuschneiden lassen und entgraten",
+    "tage": 7
+   },
+   {
+    "t": "Stahlmaßstäbe ansehen: Liegt die Null ganz am Anfang, ein Lineal mit Rand vor der Null für den Fall Emil bereitlegen",
+    "tage": 3
+   },
+   {
+    "t": "Zwei Dominosteine herstellen: einen genau, einen schräg und zu kurz",
+    "tage": 2
+   },
+   {
+    "t": "Für die Basis Bezugskanten auf Leisten markieren und die Null an Maßstäben farbig kennzeichnen",
+    "tage": 1
+   },
+   {
+    "t": "Karten drucken und schneiden",
+    "tage": 1
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Vom anderen Ende gerechnet",
+   "min": 8,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Aufgaben bearbeiten",
+    "Partnerkontrolle"
+   ],
+   "tz": [
+    1,
+    4
+   ],
+   "lehrer": "Gibt den Auftrag: „Miss nur vom linken Ende. Bei wie viel Millimetern muss Trennlinie 2 liegen? Rechne erst, dann miss nach.“\nLegt nach: „Dein Maß stimmt nicht ganz mit der Rechnung. Woran kann das liegen? Miss die ganze Länge deiner Leiste.“",
+   "kinder": "Rechnen 200 mm minus 80 mm und messen vom linken Ende 120 mm nach.\nMessen die ganze Leiste und entdecken: „Meine Leiste ist 201 mm lang, darum fehlt 1 mm.“",
+   "medien": [],
+   "kommentar": "Lohnt sich, wenn die Partnerprüfung früh fertig ist. Die Kinder erleben, dass ein Maß immer zu seiner Bezugskante gehört."
+  },
+  "dida": {
+   "exemplar": "Am Dominostein zeigt sich, was für jedes Holzteil gilt: Ein Maß entsteht zwischen einer Bezugskante und einem Riss. Wer die Null an die Kante legt und den Winkel an derselben Kante führt, kann Bausteine, Brettchen oder Fahrgestelle genauso anreißen.",
+   "gegenwart": "Kinder der vierten Klasse messen in Mathematik Strecken auf Papier und bauen zu Hause Dinge, die wackeln oder nicht zusammenpassen. Ein Dominostein ist ein Spielzeug, das sie kennen. An ihm sieht jeder sofort, wenn einer kürzer oder schief ist.",
+   "zukunft": "In der nächsten Werkstunde wird entlang dieser Trennlinien gesägt. Messen und Anreißen stehen später bei jedem Werkstück aus Holz oder Sperrholz am Anfang, und wer dort 5 mm verliert, kann sie beim Feilen nicht zurückholen.",
+   "struktur": "Die Sache hat drei abhängige Teile: die Bezugskante, das Maß von der Null aus und die Linie im rechten Winkel zu dieser Kante. Ist die Kante krumm, stimmt weder die Linie noch der spätere Schnitt. Die Prüfung durch Nachmessen schließt den Kreis, weil sie dieselbe Kante noch einmal benutzt.",
+   "zugang": "Zwei Steine, von denen einer schief und zu kurz ist, werfen die Frage auf, was vor dem Sägen schiefging. Der Fall Emil macht den Fehler am Maßstab sichtbar: Er liest 8 cm ab, die Leiste ist länger. Die Kinder müssen den Widerspruch erklären und können ihn am eigenen Werkzeug nachstellen.",
+   "reduktion": "Angerissen wird nur an Leisten mit fertigen rechtwinkligen Enden. Sägen, Schleifen und das Prüfen ganzer Flächen mit der Lichtspaltmethode kommen nicht dazu, weil sonst die Messgenauigkeit im Ablauf untergeht. Die Breite des Sägeschnitts bleibt unbeachtet: Die Steine sind nach dem Sägen und Schleifen etwas kürzer, für das Anreißen ändert das nichts.",
+   "methodik": "Erst der Fehlerfall, dann das Vormachen: So schauen die Kinder beim Zeigen gezielt auf die Null. Vorgemacht wird mit lautem Sprechen, weil ein Erklärblatt das Andrücken und Heranschieben nicht zeigt. Jedes Kind arbeitet an der eigenen Leiste, damit jede Hand jeden Griff übt, und das Nachbarkind kontrolliert durch Nachmessen.",
+   "diff": "Alle reißen an beiden Enden Trennlinie und Mittellinie an und lassen nachmessen. Die Basis hat eine markierte Bezugskante, eine farbige Null und die Merkkarten mit Zentimetern, Erweitert prüft die Kante selbst und reißt die Rückseite mit an. Sitzt beim ersten Strich die Null nicht an der Kante, gibt die Lehrkraft die Basismaterialien nachträglich aus.",
+   "schwierig": "Der Winkel wird nur lose angelegt und die Linie läuft schräg: Die Hand auf dem dicken Schenkel lassen und gegen das Licht an die Kante schauen. Kinder lesen 40 als 40 cm: Am Maßstab 4 cm zeigen und die kleinen Striche bis 40 abzählen. Beim Messen von rechts wird falsch herum abgelesen: Die Leiste drehen, sodass wieder die Null am Ende liegt."
+  }
  },
  "blaetter": [
   {
@@ -384,7 +535,8 @@
    "s": {
     "titel": "Messfehler-Detektive",
     "groesse": 14,
-    "lin": "4"
+    "lin": "4",
+    "klasse": "4"
    },
    "bs": [
     {
@@ -407,7 +559,7 @@
      "typ": "text"
     },
     {
-     "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20620%20110%22%20width%3D%22620%22%20height%3D%22110%22%3E%3Crect%20x%3D%2233.0%22%20y%3D%2220%22%20width%3D%22459.00000000000006%22%20height%3D%2234%22%20rx%3D%222%22%20fill%3D%22%23dba465%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222.5%22%20%2F%3E%3Crect%20x%3D%2233.0%22%20y%3D%2256%22%20width%3D%22594.0%22%20height%3D%2244%22%20rx%3D%223%22%20fill%3D%22%23dbe2ee%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20%2F%3E%3Cline%20x1%3D%2260.0%22%20y1%3D%2256%22%20x2%3D%2260.0%22%20y2%3D%2274%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%221.4%22%20stroke-linecap%3D%22round%22%20%2F%3E%3Ctext%20x%3D%2260.0%22%20y%3D%2292%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2217%22%20fill%3D%22%231e2633%22%3E0%3C%2Ftext%3E%3Cline%20x1%3D%2265.4%22%20y1%3D%2256%22%20x2%3D%2265.4%22%20y2%3D%2264%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%220.9%22%20stroke-linecap%3D%22round%22%20%2F%3E%3Cline%20x1%3D%2270.8%22%20y1%3D%2256%22%20x2%3D%2270.8%22%20y2%3D%2264%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%220.9%22%20stroke-linecap%3D%22round%22%20%2F%3E%3Cline%20x1%3D%2276.2%22%20y1%3D%2256%22%20x2%3D%2276.2%22%20y2%3D%2264%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%220.9%22%20stroke-linecap%3D%22round%22%20%2F%3E%3Cline%20x1%3D%2281.6%22%20y1%3D%2256%22%20x2%3D%2281.6%22%20y2%3D%2264%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%220.9%22%20stroke-linecap%3D%22round%22%20%2F%3E%3Cline%20x1%3D%2287.0%22%20y1%3D%2256%22%20x2%3D%2287.0%22%20y2%3D%2269%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%220.9%22%20stroke-linecap%3D%22round%22%20%2F%3E%3Cline%20x1%3D%2292.4%22%20y1%3D%2256%22%20x2%3D%2292.4%22%20y2%3D%2264%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%220.9%22%20stroke-linecap%3D%22round%22%20%2F%3E%3Cline%20x1%3D%2297.80000000000001%22%20y1%3D%2256%22%20x2%3D%2297.80000000000001%22%20y2%3D%2264%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%220.9%22%20stroke-linecap%3D%22round%22%20%2F%3E%3Cline%20x1%3D%22103.2%22%20y1%3D%2256%22%20x2%3D%22103.2%22%20y2%3D%2264%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%220.9%22%20stroke-linecap%3D%22round%22%20%2F%3E%3Cline%20x1%3D%22108.6%22%20y1%3D%2256%22%20x2%3D%22108.6%22%20y2%3D%2264%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%220.9%22%20stroke-linecap%3D%22round%22%20%2F%3E%3Cline%20x1%3D%22114.0%22%20y1%3D%2256%22%20x2%3D%22114.0%22%20y2%3D%2274%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%221.4%22%20stroke-linecap%3D%22round%22%20%2F%3E%3Ctext%20x%3D%22114.0%22%20y%3D%2292%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2217%22%20fill%3D%22%231e2633%22%3E1%3C%2Ftext%3E%3Cline%20x1%3D%22119.4%22%20y1%3D%2256%22%20x2%3D%22119.4%22%20y2%3D%2264%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%220.9%22%20stroke-linecap%3D%22round%22%20%2F%3E%3Cline%20x1%3D%22124.80000000000001%22%20y1%3D%2256%22%20x2%3D%22124.80000000000001%22%20y2%3D%2264%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%220.9%22%20stroke-linecap%3D%22round%22%20%2F%3E%3Cline%20x1%3D%22130.2%22%20y1%3D%2256%22%20x2%3D%22130.2%22%20y2%3D%2264%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%220.9%22%20stroke-linecap%3D%22round%22%20%2F%3E%3Cline%20x1%3D%22135.60000000000002%22%20y1%3D%2256%22%20x2%3D%22135.60000000000002%22%20y2%3D%2264%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%220.9%22%20stroke-linecap%3D%22round%22%20%2F%3E%3Cline%20x1%3D%22141.0%22%20y1%3D%2256%22%20x2%3D%22141.0%22%20y2%3D%2269%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%220.9%22%20stroke-linecap%3D%22round%22%20%2F%3E%3Cline%20x1%3D%22146.4%22%20y1%3D%2256%22%20x2%3D%22146.4%22%20y2%3D%2264%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%220.9%22%20stroke-linecap%3D%22round%22%20%2F%3E%3Cline%20x1%3D%22151.8%22%20y1%3D%2256%22%20x2%3D%22151.8%22%20y2%3D%2264%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%220.9%22%20stroke-linecap%3D%22round%22%20%2F%3E%3Cline%20x1%3D%22157.2%22%20y1%3D%2256%22%20x2%3D%22157.2%22%20y2%3D%2264%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%220.9%22%20stroke-linecap%3D%22round%22%20%2F%3E%3Cline%20x1%3D%22162.60000000000002%22%20y1%3D%2256%22%20x2%3D%22162.60000000000002%22%20y2%3D%2264%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%220.9%22%20stroke-linecap%3D%22round%22%20%2F%3E%3Cline%20x1%3D%22168.0%22%20y1%3D%2256%22%20x2%3D%22168.0%22%20y2%3D%2274%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%221.4%22%20stroke-linecap%3D%22round%22%20%2F%3E%3Ctext%20x%3D%22168.0%22%20y%3D%2292%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2217%22%20fill%3D%22%231e2633%22%3E2%3C%2Ftext%3E%3Cline%20x1%3D%22173.4%22%20y1%3D%2256%22%20x2%3D%22173.4%22%20y2%3D%2264%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%220.9%22%20stroke-linecap%3D%22round%22%20%2F%3E%3Cline%20x1%3D%22178.8%22%20y1%3D%2256%22%20x2%3D%22178.8%22%20y2%3D%2264%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%220.9%22%20stroke-linecap%3D%22round%22%20%2F%3E%3Cline%20x1%3D%22184.2%22%20y1%3D%2256%22%20x2%3D%22184.2%22%20y2%3D%2264%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%220.9%22%20stroke-linecap%3D%22round%22%20%2F%3E%3Cline%20x1%3D%22189.60000000000002%22%20y1%3D%2256%22%20x2%3D%22189.60000000000002%22%20y2%3D%2264%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%220.9%22%20stroke-linecap%3D%22round%22%20%2F%3E%3Cline%20x1%3D%22195.0%22%20y1%3D%2256%22%20x2%3D%22195.0%22%20y2%3D%2269%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%220.9%22%20stroke-linecap%3D%22round%22%20%2F%3E%3Cline%20x1%3D%22200.4%22%20y1%3D%2256%22%20x2%3D%22200.4%22%20y2%3D%2264%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%220.9%22%20stroke-linecap%3D%22round%22%20%2F%3E%3Cline%20x1%3D%22205.8%22%20y1%3D%2256%22%20x2%3D%22205.8%22%20y2%3D%2264%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%220.9%22%20stroke-linecap%3D%22round%22%20%2F%3E%3Cline%20x1%3D%22211.20000000000002%22%20y1%3D%2256%22%20x2%3D%22211.20000000000002%22%20y2%3D%2264%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%220.9%22%20stroke-linecap%3D%22round%22%20%2F%3E%3Cline%20x1%3D%22216.60000000000002%22%20y1%3D%2256%22%20x2%3D%22216.60000000000002%22%20y2%3D%2264%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%220.9%22%20stroke-linecap%3D%22round%22%20%2F%3E%3Cline%20x1%3D%22222.0%22%20y1%3D%2256%22%20x2%3D%22222.0%22%20y2%3D%2274%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%221.4%22%20stroke-linecap%3D%22round%22%20%2F%3E%3Ctext%20x%3D%22222.0%22%20y%3D%2292%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2217%22%20fill%3D%22%231e2633%22%3E3%3C%2Ftext%3E%3Cline%20x1%3D%22227.4%22%20y1%3D%2256%22%20x2%3D%22227.4%22%20y2%3D%2264%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%220.9%22%20stroke-linecap%3D%22round%22%20%2F%3E%3Cline%20x1%3D%22232.8%22%20y1%3D%2256%22%20x2%3D%22232.8%22%20y2%3D%2264%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%220.9%22%20stroke-linecap%3D%22round%22%20%2F%3E%3Cline%20x1%3D%22238.20000000000002%22%20y1%3D%2256%22%20x2%3D%22238.20000000000002%22%20y2%3D%2264%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%220.9%22%20stroke-linecap%3D%22round%22%20%2F%3E%3Cline%20x1%3D%22243.60000000000002%22%20y1%3D%2256%22%20x2%3D%22243.60000000000002%22%20y2%3D%2264%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%220.9%22%20stroke-linecap%3D%22round%22%20%2F%3E%3Cline%20x1%3D%22249.0%22%20y1%3D%2256%22%20x2%3D%22249.0%22%20y2%3D%2269%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%220.9%22%20stroke-linecap%3D%22round%22%20%2F%3E%3Cline%20x1%3D%22254.4%22%20y1%3D%2256%22%20x2%3D%22254.4%22%20y2%3D%2264%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%220.9%22%20stroke-linecap%3D%22round%22%20%2F%3E%3Cline%20x1%3D%22259.8%22%20y1%3D%2256%22%20x2%3D%22259.8%22%20y2%3D%2264%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%220.9%22%20stroke-linecap%3D%22round%22%20%2F%3E%3Cline%20x1%3D%22265.20000000000005%22%20y1%3D%2256%22%20x2%3D%22265.20000000000005%22%20y2%3D%2264%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%220.9%22%20stroke-linecap%3D%22round%22%20%2F%3E%3Cline%20x1%3D%22270.6%22%20y1%3D%2256%22%20x2%3D%22270.6%22%20y2%3D%2264%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%220.9%22%20stroke-linecap%3D%22round%22%20%2F%3E%3Cline%20x1%3D%22276.0%22%20y1%3D%2256%22%20x2%3D%22276.0%22%20y2%3D%2274%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%221.4%22%20stroke-linecap%3D%22round%22%20%2F%3E%3Ctext%20x%3D%22276.0%22%20y%3D%2292%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2217%22%20fill%3D%22%231e2633%22%3E4%3C%2Ftext%3E%3Cline%20x1%3D%22281.4%22%20y1%3D%2256%22%20x2%3D%22281.4%22%20y2%3D%2264%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%220.9%22%20stroke-linecap%3D%22round%22%20%2F%3E%3Cline%20x1%3D%22286.8%22%20y1%3D%2256%22%20x2%3D%22286.8%22%20y2%3D%2264%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%220.9%22%20stroke-linecap%3D%22round%22%20%2F%3E%3Cline%20x1%3D%22292.20000000000005%22%20y1%3D%2256%22%20x2%3D%22292.20000000000005%22%20y2%3D%2264%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%220.9%22%20stroke-linecap%3D%22round%22%20%2F%3E%3Cline%20x1%3D%22297.6%22%20y1%3D%2256%22%20x2%3D%22297.6%22%20y2%3D%2264%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%220.9%22%20stroke-linecap%3D%22round%22%20%2F%3E%3Cline%20x1%3D%22303.0%22%20y1%3D%2256%22%20x2%3D%22303.0%22%20y2%3D%2269%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%220.9%22%20stroke-linecap%3D%22round%22%20%2F%3E%3Cline%20x1%3D%22308.4%22%20y1%3D%2256%22%20x2%3D%22308.4%22%20y2%3D%2264%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%220.9%22%20stroke-linecap%3D%22round%22%20%2F%3E%3Cline%20x1%3D%22313.8%22%20y1%3D%2256%22%20x2%3D%22313.8%22%20y2%3D%2264%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%220.9%22%20stroke-linecap%3D%22round%22%20%2F%3E%3Cline%20x1%3D%22319.20000000000005%22%20y1%3D%2256%22%20x2%3D%22319.20000000000005%22%20y2%3D%2264%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%220.9%22%20stroke-linecap%3D%22round%22%20%2F%3E%3Cline%20x1%3D%22324.6%22%20y1%3D%2256%22%20x2%3D%22324.6%22%20y2%3D%2264%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%220.9%22%20stroke-linecap%3D%22round%22%20%2F%3E%3Cline%20x1%3D%22330.0%22%20y1%3D%2256%22%20x2%3D%22330.0%22%20y2%3D%2274%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%221.4%22%20stroke-linecap%3D%22round%22%20%2F%3E%3Ctext%20x%3D%22330.0%22%20y%3D%2292%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2217%22%20fill%3D%22%231e2633%22%3E5%3C%2Ftext%3E%3Cline%20x1%3D%22335.40000000000003%22%20y1%3D%2256%22%20x2%3D%22335.40000000000003%22%20y2%3D%2264%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%220.9%22%20stroke-linecap%3D%22round%22%20%2F%3E%3Cline%20x1%3D%22340.8%22%20y1%3D%2256%22%20x2%3D%22340.8%22%20y2%3D%2264%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%220.9%22%20stroke-linecap%3D%22round%22%20%2F%3E%3Cline%20x1%3D%22346.20000000000005%22%20y1%3D%2256%22%20x2%3D%22346.20000000000005%22%20y2%3D%2264%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%220.9%22%20stroke-linecap%3D%22round%22%20%2F%3E%3Cline%20x1%3D%22351.6%22%20y1%3D%2256%22%20x2%3D%22351.6%22%20y2%3D%2264%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%220.9%22%20stroke-linecap%3D%22round%22%20%2F%3E%3Cline%20x1%3D%22357.0%22%20y1%3D%2256%22%20x2%3D%22357.0%22%20y2%3D%2269%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%220.9%22%20stroke-linecap%3D%22round%22%20%2F%3E%3Cline%20x1%3D%22362.40000000000003%22%20y1%3D%2256%22%20x2%3D%22362.40000000000003%22%20y2%3D%2264%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%220.9%22%20stroke-linecap%3D%22round%22%20%2F%3E%3Cline%20x1%3D%22367.8%22%20y1%3D%2256%22%20x2%3D%22367.8%22%20y2%3D%2264%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%220.9%22%20stroke-linecap%3D%22round%22%20%2F%3E%3Cline%20x1%3D%22373.20000000000005%22%20y1%3D%2256%22%20x2%3D%22373.20000000000005%22%20y2%3D%2264%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%220.9%22%20stroke-linecap%3D%22round%22%20%2F%3E%3Cline%20x1%3D%22378.6%22%20y1%3D%2256%22%20x2%3D%22378.6%22%20y2%3D%2264%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%220.9%22%20stroke-linecap%3D%22round%22%20%2F%3E%3Cline%20x1%3D%22384.0%22%20y1%3D%2256%22%20x2%3D%22384.0%22%20y2%3D%2274%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%221.4%22%20stroke-linecap%3D%22round%22%20%2F%3E%3Ctext%20x%3D%22384.0%22%20y%3D%2292%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2217%22%20fill%3D%22%231e2633%22%3E6%3C%2Ftext%3E%3Cline%20x1%3D%22389.40000000000003%22%20y1%3D%2256%22%20x2%3D%22389.40000000000003%22%20y2%3D%2264%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%220.9%22%20stroke-linecap%3D%22round%22%20%2F%3E%3Cline%20x1%3D%22394.8%22%20y1%3D%2256%22%20x2%3D%22394.8%22%20y2%3D%2264%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%220.9%22%20stroke-linecap%3D%22round%22%20%2F%3E%3Cline%20x1%3D%22400.20000000000005%22%20y1%3D%2256%22%20x2%3D%22400.20000000000005%22%20y2%3D%2264%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%220.9%22%20stroke-linecap%3D%22round%22%20%2F%3E%3Cline%20x1%3D%22405.6%22%20y1%3D%2256%22%20x2%3D%22405.6%22%20y2%3D%2264%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%220.9%22%20stroke-linecap%3D%22round%22%20%2F%3E%3Cline%20x1%3D%22411.0%22%20y1%3D%2256%22%20x2%3D%22411.0%22%20y2%3D%2269%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%220.9%22%20stroke-linecap%3D%22round%22%20%2F%3E%3Cline%20x1%3D%22416.40000000000003%22%20y1%3D%2256%22%20x2%3D%22416.40000000000003%22%20y2%3D%2264%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%220.9%22%20stroke-linecap%3D%22round%22%20%2F%3E%3Cline%20x1%3D%22421.8%22%20y1%3D%2256%22%20x2%3D%22421.8%22%20y2%3D%2264%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%220.9%22%20stroke-linecap%3D%22round%22%20%2F%3E%3Cline%20x1%3D%22427.20000000000005%22%20y1%3D%2256%22%20x2%3D%22427.20000000000005%22%20y2%3D%2264%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%220.9%22%20stroke-linecap%3D%22round%22%20%2F%3E%3Cline%20x1%3D%22432.6%22%20y1%3D%2256%22%20x2%3D%22432.6%22%20y2%3D%2264%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%220.9%22%20stroke-linecap%3D%22round%22%20%2F%3E%3Cline%20x1%3D%22438.0%22%20y1%3D%2256%22%20x2%3D%22438.0%22%20y2%3D%2274%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%221.4%22%20stroke-linecap%3D%22round%22%20%2F%3E%3Ctext%20x%3D%22438.0%22%20y%3D%2292%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2217%22%20fill%3D%22%231e2633%22%3E7%3C%2Ftext%3E%3Cline%20x1%3D%22443.40000000000003%22%20y1%3D%2256%22%20x2%3D%22443.40000000000003%22%20y2%3D%2264%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%220.9%22%20stroke-linecap%3D%22round%22%20%2F%3E%3Cline%20x1%3D%22448.8%22%20y1%3D%2256%22%20x2%3D%22448.8%22%20y2%3D%2264%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%220.9%22%20stroke-linecap%3D%22round%22%20%2F%3E%3Cline%20x1%3D%22454.20000000000005%22%20y1%3D%2256%22%20x2%3D%22454.20000000000005%22%20y2%3D%2264%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%220.9%22%20stroke-linecap%3D%22round%22%20%2F%3E%3Cline%20x1%3D%22459.6%22%20y1%3D%2256%22%20x2%3D%22459.6%22%20y2%3D%2264%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%220.9%22%20stroke-linecap%3D%22round%22%20%2F%3E%3Cline%20x1%3D%22465.0%22%20y1%3D%2256%22%20x2%3D%22465.0%22%20y2%3D%2269%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%220.9%22%20stroke-linecap%3D%22round%22%20%2F%3E%3Cline%20x1%3D%22470.40000000000003%22%20y1%3D%2256%22%20x2%3D%22470.40000000000003%22%20y2%3D%2264%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%220.9%22%20stroke-linecap%3D%22round%22%20%2F%3E%3Cline%20x1%3D%22475.8%22%20y1%3D%2256%22%20x2%3D%22475.8%22%20y2%3D%2264%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%220.9%22%20stroke-linecap%3D%22round%22%20%2F%3E%3Cline%20x1%3D%22481.20000000000005%22%20y1%3D%2256%22%20x2%3D%22481.20000000000005%22%20y2%3D%2264%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%220.9%22%20stroke-linecap%3D%22round%22%20%2F%3E%3Cline%20x1%3D%22486.6%22%20y1%3D%2256%22%20x2%3D%22486.6%22%20y2%3D%2264%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%220.9%22%20stroke-linecap%3D%22round%22%20%2F%3E%3Cline%20x1%3D%22492.0%22%20y1%3D%2256%22%20x2%3D%22492.0%22%20y2%3D%2274%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%221.4%22%20stroke-linecap%3D%22round%22%20%2F%3E%3Ctext%20x%3D%22492.0%22%20y%3D%2292%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2217%22%20fill%3D%22%231e2633%22%3E8%3C%2Ftext%3E%3Cline%20x1%3D%22497.40000000000003%22%20y1%3D%2256%22%20x2%3D%22497.40000000000003%22%20y2%3D%2264%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%220.9%22%20stroke-linecap%3D%22round%22%20%2F%3E%3Cline%20x1%3D%22502.8%22%20y1%3D%2256%22%20x2%3D%22502.8%22%20y2%3D%2264%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%220.9%22%20stroke-linecap%3D%22round%22%20%2F%3E%3Cline%20x1%3D%22508.20000000000005%22%20y1%3D%2256%22%20x2%3D%22508.20000000000005%22%20y2%3D%2264%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%220.9%22%20stroke-linecap%3D%22round%22%20%2F%3E%3Cline%20x1%3D%22513.6%22%20y1%3D%2256%22%20x2%3D%22513.6%22%20y2%3D%2264%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%220.9%22%20stroke-linecap%3D%22round%22%20%2F%3E%3Cline%20x1%3D%22519.0%22%20y1%3D%2256%22%20x2%3D%22519.0%22%20y2%3D%2269%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%220.9%22%20stroke-linecap%3D%22round%22%20%2F%3E%3Cline%20x1%3D%22524.4000000000001%22%20y1%3D%2256%22%20x2%3D%22524.4000000000001%22%20y2%3D%2264%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%220.9%22%20stroke-linecap%3D%22round%22%20%2F%3E%3Cline%20x1%3D%22529.8%22%20y1%3D%2256%22%20x2%3D%22529.8%22%20y2%3D%2264%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%220.9%22%20stroke-linecap%3D%22round%22%20%2F%3E%3Cline%20x1%3D%22535.2%22%20y1%3D%2256%22%20x2%3D%22535.2%22%20y2%3D%2264%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%220.9%22%20stroke-linecap%3D%22round%22%20%2F%3E%3Cline%20x1%3D%22540.6%22%20y1%3D%2256%22%20x2%3D%22540.6%22%20y2%3D%2264%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%220.9%22%20stroke-linecap%3D%22round%22%20%2F%3E%3Cline%20x1%3D%22546.0%22%20y1%3D%2256%22%20x2%3D%22546.0%22%20y2%3D%2274%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%221.4%22%20stroke-linecap%3D%22round%22%20%2F%3E%3Ctext%20x%3D%22546.0%22%20y%3D%2292%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2217%22%20fill%3D%22%231e2633%22%3E9%3C%2Ftext%3E%3Cline%20x1%3D%22551.4000000000001%22%20y1%3D%2256%22%20x2%3D%22551.4000000000001%22%20y2%3D%2264%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%220.9%22%20stroke-linecap%3D%22round%22%20%2F%3E%3Cline%20x1%3D%22556.8%22%20y1%3D%2256%22%20x2%3D%22556.8%22%20y2%3D%2264%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%220.9%22%20stroke-linecap%3D%22round%22%20%2F%3E%3Cline%20x1%3D%22562.2%22%20y1%3D%2256%22%20x2%3D%22562.2%22%20y2%3D%2264%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%220.9%22%20stroke-linecap%3D%22round%22%20%2F%3E%3Cline%20x1%3D%22567.6%22%20y1%3D%2256%22%20x2%3D%22567.6%22%20y2%3D%2264%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%220.9%22%20stroke-linecap%3D%22round%22%20%2F%3E%3Cline%20x1%3D%22573.0%22%20y1%3D%2256%22%20x2%3D%22573.0%22%20y2%3D%2269%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%220.9%22%20stroke-linecap%3D%22round%22%20%2F%3E%3Cline%20x1%3D%22578.4000000000001%22%20y1%3D%2256%22%20x2%3D%22578.4000000000001%22%20y2%3D%2264%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%220.9%22%20stroke-linecap%3D%22round%22%20%2F%3E%3Cline%20x1%3D%22583.8000000000001%22%20y1%3D%2256%22%20x2%3D%22583.8000000000001%22%20y2%3D%2264%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%220.9%22%20stroke-linecap%3D%22round%22%20%2F%3E%3Cline%20x1%3D%22589.2%22%20y1%3D%2256%22%20x2%3D%22589.2%22%20y2%3D%2264%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%220.9%22%20stroke-linecap%3D%22round%22%20%2F%3E%3Cline%20x1%3D%22594.6%22%20y1%3D%2256%22%20x2%3D%22594.6%22%20y2%3D%2264%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%220.9%22%20stroke-linecap%3D%22round%22%20%2F%3E%3Cline%20x1%3D%22600.0%22%20y1%3D%2256%22%20x2%3D%22600.0%22%20y2%3D%2274%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%221.4%22%20stroke-linecap%3D%22round%22%20%2F%3E%3Ctext%20x%3D%22600.0%22%20y%3D%2292%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2217%22%20fill%3D%22%231e2633%22%3E10%3C%2Ftext%3E%3Cline%20x1%3D%2233.0%22%20y1%3D%2210%22%20x2%3D%2233.0%22%20y2%3D%2256%22%20stroke%3D%22%23d1492e%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-dasharray%3D%226%204%22%2F%3E%3Cline%20x1%3D%22492.0%22%20y1%3D%2210%22%20x2%3D%22492.0%22%20y2%3D%2256%22%20stroke%3D%22%23d1492e%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-dasharray%3D%226%204%22%2F%3E%3Ctext%20x%3D%22276.0%22%20y%3D%2242%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2217%22%20fill%3D%22%231e2633%22%3ELeiste%3C%2Ftext%3E%3C%2Fsvg%3E",
+     "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%20620%20110%27%20width%3D%27620%27%20height%3D%27110%27%20font-family%3D%27Arial%2Csans-serif%27%20font-size%3D%2717%27%20fill%3D%27%231e2633%27%3E%3Crect%20x%3D%2733%27%20y%3D%2720%27%20width%3D%27459%27%20height%3D%2734%27%20fill%3D%27%23dba465%27%20stroke%3D%27%231e2633%27%20stroke-width%3D%272.5%27%2F%3E%3Crect%20x%3D%2733%27%20y%3D%2756%27%20width%3D%27594%27%20height%3D%2744%27%20fill%3D%27%23dbe2ee%27%20stroke%3D%27%231e2633%27%20stroke-width%3D%272%27%2F%3E%3Cpath%20d%3D%27M60.0%2056v18M65.4%2056v8M70.8%2056v8M76.2%2056v8M81.6%2056v8M87.0%2056v13M92.4%2056v8M97.8%2056v8M103.2%2056v8M108.6%2056v8M114.0%2056v18M119.4%2056v8M124.8%2056v8M130.2%2056v8M135.6%2056v8M141.0%2056v13M146.4%2056v8M151.8%2056v8M157.2%2056v8M162.6%2056v8M168.0%2056v18M173.4%2056v8M178.8%2056v8M184.2%2056v8M189.6%2056v8M195.0%2056v13M200.4%2056v8M205.8%2056v8M211.2%2056v8M216.6%2056v8M222.0%2056v18M227.4%2056v8M232.8%2056v8M238.2%2056v8M243.6%2056v8M249.0%2056v13M254.4%2056v8M259.8%2056v8M265.2%2056v8M270.6%2056v8M276.0%2056v18M281.4%2056v8M286.8%2056v8M292.2%2056v8M297.6%2056v8M303.0%2056v13M308.4%2056v8M313.8%2056v8M319.2%2056v8M324.6%2056v8M330.0%2056v18M335.4%2056v8M340.8%2056v8M346.2%2056v8M351.6%2056v8M357.0%2056v13M362.4%2056v8M367.8%2056v8M373.2%2056v8M378.6%2056v8M384.0%2056v18M389.4%2056v8M394.8%2056v8M400.2%2056v8M405.6%2056v8M411.0%2056v13M416.4%2056v8M421.8%2056v8M427.2%2056v8M432.6%2056v8M438.0%2056v18M443.4%2056v8M448.8%2056v8M454.2%2056v8M459.6%2056v8M465.0%2056v13M470.4%2056v8M475.8%2056v8M481.2%2056v8M486.6%2056v8M492.0%2056v18M497.4%2056v8M502.8%2056v8M508.2%2056v8M513.6%2056v8M519.0%2056v13M524.4%2056v8M529.8%2056v8M535.2%2056v8M540.6%2056v8M546.0%2056v18M551.4%2056v8M556.8%2056v8M562.2%2056v8M567.6%2056v8M573.0%2056v13M578.4%2056v8M583.8%2056v8M589.2%2056v8M594.6%2056v8M600.0%2056v18%27%20stroke%3D%27%231e2633%27%20stroke-width%3D%271%27%20fill%3D%27none%27%2F%3E%3Ctext%20x%3D%2760%27%20y%3D%2792%27%20text-anchor%3D%27middle%27%3E0%3C%2Ftext%3E%3Ctext%20x%3D%27114%27%20y%3D%2792%27%20text-anchor%3D%27middle%27%3E1%3C%2Ftext%3E%3Ctext%20x%3D%27168%27%20y%3D%2792%27%20text-anchor%3D%27middle%27%3E2%3C%2Ftext%3E%3Ctext%20x%3D%27222%27%20y%3D%2792%27%20text-anchor%3D%27middle%27%3E3%3C%2Ftext%3E%3Ctext%20x%3D%27276%27%20y%3D%2792%27%20text-anchor%3D%27middle%27%3E4%3C%2Ftext%3E%3Ctext%20x%3D%27330%27%20y%3D%2792%27%20text-anchor%3D%27middle%27%3E5%3C%2Ftext%3E%3Ctext%20x%3D%27384%27%20y%3D%2792%27%20text-anchor%3D%27middle%27%3E6%3C%2Ftext%3E%3Ctext%20x%3D%27438%27%20y%3D%2792%27%20text-anchor%3D%27middle%27%3E7%3C%2Ftext%3E%3Ctext%20x%3D%27492%27%20y%3D%2792%27%20text-anchor%3D%27middle%27%3E8%3C%2Ftext%3E%3Ctext%20x%3D%27546%27%20y%3D%2792%27%20text-anchor%3D%27middle%27%3E9%3C%2Ftext%3E%3Ctext%20x%3D%27600%27%20y%3D%2792%27%20text-anchor%3D%27middle%27%3E10%3C%2Ftext%3E%3Cpath%20d%3D%27M33%2010V56M492%2010V56%27%20stroke%3D%27%23d1492e%27%20stroke-width%3D%272%27%20stroke-dasharray%3D%276%204%27%2F%3E%3Ctext%20x%3D%27276%27%20y%3D%2742%27%20text-anchor%3D%27middle%27%3ELeiste%3C%2Ftext%3E%3C%2Fsvg%3E",
      "ratio": 0.1774,
      "breite": 80,
      "align": "mitte",
@@ -447,7 +599,8 @@
    "s": {
     "titel": "Anreißen: zwei Dominosteine",
     "groesse": 13,
-    "lin": "4"
+    "lin": "4",
+    "klasse": "4"
    },
    "bs": [
     {

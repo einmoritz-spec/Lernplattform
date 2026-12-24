@@ -30,7 +30,7 @@
     "t": "Wörter und Wendungen in fremden Sprachen miteinander vergleichen"
    }
   },
-  "kinderziel": "Heute hören wir, wie Tiere in anderen Sprachen rufen, und lernen voneinander.",
+  "kinderziel": "Heute hören wir, wie Menschen in anderen Sprachen Tiere nachmachen, und lernen voneinander.",
   "zieleMeta": [
    {
     "teile": {
@@ -98,7 +98,7 @@
      "mass": "in einem Satz",
      "inhalt": "",
      "op": "erklären",
-     "nach": "warum der Hahn nicht in jeder Sprache „kikeriki“ ruft"
+     "nach": "warum der Ruf des Hahns nicht in jeder Sprache „kikeriki“ heißt"
     },
     "th": [
      "sach"
@@ -107,7 +107,7 @@
     "kb": "Sprache und Sprachgebrauch untersuchen",
     "diff": {
      "an": true,
-     "basis": "mit dem Satzanfang „Der Ruf ist anders, weil …“",
+     "basis": "mit dem Satzanfang „Die Menschen sagen es anders, weil …“",
      "erw": "und vermuten, warum die Katze überall ähnlich klingt"
     }
    }
@@ -121,22 +121,19 @@
     ],
     "ort": "Sitzkreis",
     "methoden": [
-     "Stummer Impuls",
+     "Unterrichtsgespräch",
      "Erzählkreis"
     ],
     "tz": [
      1
     ],
-    "lehrer": "Zeigt das Bild vom Hahn und kräht „Kikeriki!“\nSagt: „In Frankreich kräht er cocorico.“\nFragt: „Was fällt euch auf?“ und „Wer kennt noch eine andere Sprache?“",
-    "kinder": "Krähen nach.\nSagen: „Das klingt ganz anders!“\nErzählen von Sprachen, die sie zu Hause oder im Urlaub gehört haben.",
+    "lehrer": "Zeigt das Bild vom Hahn und kräht „Kikeriki!“\nSagt: „In Frankreich sagt man: Der Hahn ruft cocorico.“\nFragt: „Kräht der Hahn in Frankreich anders?“ und „Wer kennt noch eine andere Sprache?“",
+    "kinder": "Krähen nach.\nSagen: „Das klingt ganz anders!“, „Vielleicht sind es andere Hähne.“\nErzählen von Sprachen, die sie zu Hause oder im Urlaub gehört haben.",
     "medien": [
      {
-      "typ": "frei",
-      "name": "Bild eines Hahns"
-     },
-     {
-      "typ": "frei",
-      "name": "Sprachenkarte oder Tafel"
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Tierbilder"
      }
     ],
     "kommentar": "Ein bekannter Laut in neuer Gestalt weckt die Aufmerksamkeit für den Klang anderer Sprachen. Kinder mit anderen Familiensprachen erleben ihre Sprache als etwas, das alle interessiert.",
@@ -158,16 +155,22 @@
      1,
      2
     ],
-    "lehrer": "Liest die Rufe von Katze, Hund, Hahn und Ente langsam vor: Englisch, Türkisch, Französisch.\nLässt nachsprechen, die Lautschrift auf Blatt 1 mitlesen und das Tier in die Tabelle eintragen.\nFragt ein Kind mit anderer Familiensprache: „Wie ruft das Tier bei euch?“ und übernimmt das Wort.\nLegt Katze und Hahn nebeneinander und fragt: „Was klingt gleich, was anders?“",
+    "lehrer": "Liest die Rufe von Katze, Hund, Hahn und Ente langsam vor: Englisch, Türkisch, Französisch. Die französische Ente spricht sie durch die Nase, etwa wie „kwän kwän“.\nLässt nachsprechen, die Lautschrift auf Blatt 1 mitlesen und das Tier in die Tabelle eintragen.\nFragt ein Kind mit anderer Familiensprache: „Wie ruft das Tier bei euch?“ und übernimmt das Wort.\nSchreibt „Gleich ist …“ und „Anders ist …“ an die Tafel. Legt Katze und Hahn nebeneinander und fragt: „Was klingt gleich, was anders?“",
     "kinder": "Sprechen die Rufe nach, raten die Tiere und tragen sie in die Tabelle ein.\nSagen zum Beispiel: „Miau, meow und miaou klingen fast gleich.“\nSagen: „Beim Hahn ist alles verschieden.“\nWer mag, nennt den Ruf aus seiner Sprache.",
     "medien": [
      {
-      "typ": "frei",
-      "name": "Tierbilder: Katze, Hund, Hahn, Ente"
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Tierbilder"
      },
      {
       "typ": "blatt",
       "ref": "b1"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Satzanfänge und Tafelbild"
      }
     ],
     "kommentar": "Erst hören, dann sprechen, dann vergleichen. Die Katze ähnelt sich stark, der Hahn kaum, das macht den Vergleich klar.",
@@ -216,6 +219,16 @@
      "Fertig, wenn du zwei Rufe aufgeschrieben oder gemalt hast.",
      "Sprich die Rufe deinem Nachbarkind vor.",
      "Blatt 2 „Mein Tierruf“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Suchen zwei Lieblingsrufe aus, sprechen sie dem Partnerkind vor und malen das Tier dazu oder schreiben den Ruf von Blatt 1 ab."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Füllen alle vier Zeilen, fragen nach Rufen aus weiteren Sprachen und schreiben auf, welches Tier sich am meisten unterscheidet."
+     }
     ]
    },
    {
@@ -233,21 +246,26 @@
      3,
      4
     ],
-    "lehrer": "Fragt: „Warum ruft der Hahn nicht überall kikeriki?“\nSagt danach: „Jede Sprache hat eigene Laute. Keiner der Rufe ist falsch.“\nLässt je ein Kind den schönsten Ruf vorstellen.\nLädt mit Smileys zur Rückmeldung ein: „So hat mir das Zuhören gefallen.“",
-    "kinder": "Vermuten: „Weil jede Sprache andere Laute hat.“\nStellen ihren liebsten Ruf vor, alle sprechen ihn nach.\nSchätzen ein.",
+    "lehrer": "Fragt: „Warum heißt der Hahnenruf nicht überall kikeriki?“\nSagt danach: „Die Hähne krähen ähnlich. Aber Menschen machen sie mit den Lauten ihrer Sprache nach. Keiner der Rufe ist falsch.“\nLässt je ein Kind den schönsten Ruf vorstellen.\nLädt mit Smileys zur Rückmeldung ein: „So hat mir das Zuhören gefallen.“",
+    "kinder": "Vermuten: „Die Menschen sprechen anders, nicht die Hähne.“\nStellen ihren liebsten Ruf vor, alle sprechen ihn nach.\nSchätzen ein.",
     "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Satzanfänge und Tafelbild"
+     },
      {
       "typ": "frei",
       "name": "Smiley-Karten"
      }
     ],
-    "kommentar": "Die Erklärung mit den eigenen Lauten jeder Sprache bleibt einfach und richtig. Das gemeinsame Nachsprechen wertet jede Sprache auf.",
+    "kommentar": "Die Kinder unterscheiden zwischen dem Tier und dem Wort, mit dem Menschen es nachmachen. Das gemeinsame Nachsprechen wertet jede Sprache auf.",
     "kommentarAp": "Jede Sprache bekommt am Schluss ein gemeinsames Echo. Das stärkt das Zugehörigkeitsgefühl."
    }
   ],
-  "material": "Bilder von Katze, Hund, Hahn und Ente, Smiley-Karten, Tafel\nFür jedes Kind Blatt 1 „Welches Tier ruft da?“, die Rufe werden vorgelesen\nFür jedes Kind Blatt 2 „Mein Tierruf“\nVorher: Aussprache der Rufe an Blatt 1 üben, eventuell Eltern um Unterstützung bitten\nWerkzeug der App: Timer",
-  "notizen": "Didaktischer Schwerpunkt\n– Im Mittelpunkt steht das Hinhören: Sprachen haben eigene Laute. Schreiben in anderen Sprachen ist nicht das Ziel.\n– Familiensprachen werden willkommen geheißen, niemand muss etwas vormachen.\n\nDifferenzierung\n– Basis: zwei Tiere nachsprechen, malen statt schreiben, Partnerkind als Unterstützung.\n– Erweitert: alle vier Tiere vergleichen und Rufe aus weiteren Sprachen sammeln.\n– Sprache: Kinder mit wenig Deutsch sind Fachleute für ihre Sprache und zeigen den Ruf mit Gesten.\n\nWenn die Zeit knapp wird\n– In der Übung reicht ein Tier je Paar.",
-  "sachanalyse": "Tierrufe und Laute\n– Tierrufe werden je nach Sprache oft anders geschrieben, weil jede Sprache eigene Laute hat [[duotier]]\n– Bei der Katze ähneln sich die Rufe stark: miau, meow, miyav, miaou [[duotier]]\n– Beim Hahn unterscheiden sie sich sehr: kikeriki, cock-a-doodle-doo, ü ürü üü, cocorico [[duotier]]\nMehrsprachigkeit in der Klasse\n– Kinder wachsen einsprachig, gleichzeitig mit zwei Sprachen oder nacheinander mehrsprachig auf [[sks 9–10, 12, 26]]\n– Fachwissen lässt sich in jeder Sprache aufbauen, auch in einer Mischung aus mehreren [[gantefort20 3]]\n– Kinder arbeiten eher mehrsprachig, wenn die Lehrkraft sie dazu auffordert [[gantefort20 7]]\n– Akzent und Übertragungen aus der Herkunftssprache sind kein Zeichen für eine Störung [[sks 19]]\nWeitere Formen der Vielfalt\n– In Thüringen treffen alle drei großen Dialekträume des Deutschen aufeinander [[jaegtu]]\n– Die Deutsche Gebärdensprache ist eine eigenständige, anerkannte Sprache [[bggs6]]",
+  "material": "24-mal Blatt 1 und Blatt 2\nSmiley-Karten, Tafel\nFür die Reserve 1 Glas und 1 Löffel",
+  "notizen": "Plan B\n– Fehlt die Aufnahme, liest die Lehrkraft vor und lädt Kinder zum Vorsprechen ihrer Sprache ein.\n– Wenn die Zeit knapp wird: In der Übung reicht ein Tier je Paar.\n\nErwartete Ergebnisse\n– Katze klingt fast gleich, Hahn sehr verschieden.\n– „Die Menschen sprechen die Rufe mit den Lauten ihrer Sprache.“\n\nOrganisation\n– Niemand muss etwas vormachen. Familiensprachen sind willkommen.\n– Kinder mit wenig Deutsch zeigen den Ruf auch mit Gesten.",
+  "sachanalyse": "Tierrufe und Laute\n– Tierrufe werden je nach Sprache oft anders geschrieben, weil jede Sprache eigene Laute hat [[duotier]]\n– Bei der Katze ähneln sich die Rufe stark: miau, meow, miyav, miaou [[duotier]]\n– Beim Hahn unterscheiden sie sich sehr: kikeriki, cock-a-doodle-doo, ü ürü üü, cocorico [[duotier]]\nMehrsprachigkeit in der Klasse\n– Kinder wachsen einsprachig, gleichzeitig mit zwei Sprachen oder nacheinander mehrsprachig auf [[sks 9–10, 12, 26]]\n– Fachwissen lässt sich in jeder Sprache aufbauen, auch in einer Mischung aus mehreren [[gantefort20 3]]\n– Kinder arbeiten eher mehrsprachig, wenn die Lehrkraft sie dazu auffordert [[gantefort20 7]]\n– Veränderte Laute, die sich durch die Herkunftssprache erklären lassen, sind keine Anzeichen einer Störung [[sks 19]]\nWeitere Formen der Vielfalt\n– In Thüringen treffen alle drei großen Dialekträume des Deutschen aufeinander [[jaegtu]]\n– Die Deutsche Gebärdensprache ist eine eigenständige, anerkannte Sprache [[bggs6]]",
   "lernvoraussetzungen": "Die Kinder kennen die Tiere und ihre deutschen Rufe. Manche sprechen zu Hause eine andere Sprache, andere haben nur wenig Kontakt zu fremden Sprachen. Das Lesen anderer Schreibweisen ist nicht vorausgesetzt.",
   "lv": {
    "vw": [
@@ -315,7 +333,94 @@
    "Die Schülerinnen und Schüler können beim genauen Zuhören deutlich Tierrufe aus drei Sprachen nachsprechen.",
    "Die Schülerinnen und Schüler können an den Rufen von Katze und Hahn mit einfachen Worten Gleiches und Verschiedenes benennen.",
    "Die Schülerinnen und Schüler können im Sitzkreis für alle verständlich einen Ruf oder ein Wort aus einer anderen Sprache vorstellen.",
-   "Die Schülerinnen und Schüler können beim Vergleich der Rufe in einem Satz erklären, warum der Hahn nicht in jeder Sprache „kikeriki“ ruft."
+   "Die Schülerinnen und Schüler können beim Vergleich der Rufe in einem Satz erklären, warum der Ruf des Hahns nicht in jeder Sprache „kikeriki“ heißt."
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Ein Geräusch, viele Wörter",
+   "min": 6,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Versuch",
+    "Unterrichtsgespräch"
+   ],
+   "tz": [
+    4
+   ],
+   "lehrer": "Schlägt einmal mit einem Löffel an ein Glas.\nSagt: „Schreibt auf, wie das klingt. Jedes Paar für sich, nicht abschauen.“\nSchreibt die Lösungen nebeneinander an und fragt: „War es bei allen dasselbe Glas? Warum stehen hier verschiedene Wörter?“",
+   "kinder": "Hören, sprechen leise nach und schreiben, zum Beispiel „ping“, „kling“ oder „ding“.\nVergleichen und sagen: „Es war derselbe Ton, aber wir schreiben ihn verschieden.“\nUnd weiter: „So ist es beim Hahn auch.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "1 Glas, 1 Löffel, Tafel"
+    }
+   ],
+   "kommentar": "Die Kinder erleben selbst, dass ein Geräusch mehrere Schreibweisen bekommt, sogar in einer Sprache. Das stützt die Erklärung vom Hahn und lohnt sich, wenn das Ratespiel früh fertig ist."
+  },
+  "dida": {
+   "exemplar": "Vier Tierrufe stehen für die Frage, wie Sprachen die Welt in ihre eigenen Laute bringen. Die Tiere sind überall dieselben, die nachgemachten Rufe nicht. Daran lässt sich Unterschied und Ähnlichkeit zwischen Sprachen zeigen, ohne dass jemand eine Sprache können muss.",
+   "gegenwart": "Drittklässler kennen die deutschen Rufe aus Bilderbüchern und Liedern. In vielen Klassen hören sie zu Hause, im Urlaub oder von Mitschülerinnen andere Sprachen. Ein französischer Hahn ist eine Überraschung, die sie sofort weitererzählen.",
+   "zukunft": "Im Englischunterricht und beim Vergleichen von Sprachen brauchen die Kinder die Haltung, genau hinzuhören und Unbekanntes nicht zu belachen. Die Einsicht, dass Laute und Schreibweise je Sprache anders sind, hilft später beim Lernen neuer Wörter.",
+   "struktur": "Ein Ruf besteht aus Tier, gehörtem Klang und dem Wort, mit dem Menschen ihn nachmachen. Das Wort hängt von den Lauten und der Schreibung der jeweiligen Sprache ab. Deshalb ähneln sich manche Rufe stark, etwa bei der Katze, und andere kaum, etwa beim Hahn.",
+   "zugang": "Die Frage „Kräht der Hahn in Frankreich anders?“ stellt etwas in Frage, das alle zu wissen glauben. Sie ist ohne Lesen beantwortbar und zieht zum Hinhören. Die Kinder raten in Aufgabe 1 Tier und Sprache und haben so einen Grund, genau zu lesen und nachzusprechen.",
+   "reduktion": "Ausgewählt sind vier Tiere und drei Sprachen neben Deutsch. Lautschrift und Rechtschreibung der anderen Sprachen sind kein Lernziel. Die Umschriften in Anführungszeichen sind nur Näherungen, vor allem bei nasalen Lauten im Französischen. Dass Hähne überall genau gleich krähen, wird vereinfacht: Sie klingen ähnlich genug, um die Unterschiede der Wörter zu erklären.",
+   "methodik": "Erst hören und nachsprechen, dann lesen, dann vergleichen: So bleibt der Klang vor dem Schriftbild. Katze und Hahn stehen nebeneinander, weil sie den größten Gegensatz zeigen. Das Partnerinterview kommt erst danach, damit Kinder mit anderer Familiensprache an gehörte Beispiele anknüpfen und nicht allein vorn stehen.",
+   "diff": "Alle sprechen nach und vergleichen Katze und Hahn. Basis nimmt zwei Rufe, darf malen und hat die Satzanfänge. Erweitert vergleicht alle vier Tiere und sammelt Rufe aus weiteren Sprachen. Die Lehrkraft entscheidet am Platz: Wer beim Abschreiben länger als zwei Minuten an einem Wort sitzt, malt und spricht stattdessen.",
+   "schwierig": "Ein Ruf wird belacht: Die Lehrkraft spricht ihn selbst ernsthaft vor und lässt alle gemeinsam wiederholen. Ein Kind mit anderer Sprache möchte nichts sagen: Es wird nicht noch einmal gefragt und kann zeigen oder zuhören. Kinder meinen, französische Tiere riefen wirklich anders: Sie zurück zur Frage führen, wer das Wort erfunden hat, Tier oder Mensch."
+  },
+  "vorher": [
+   {
+    "t": "Die Rufe von Blatt 1 laut üben oder Aufnahmen suchen, Aussprache bei Französisch und Türkisch prüfen. Wenn möglich Eltern um eine Aufnahme bitten.",
+    "tage": 5
+   },
+   {
+    "t": "Tierbilder drucken und schneiden, Blätter 1 und 2 kopieren.",
+    "tage": 1
+   },
+   {
+    "t": "Satzanfänge an die Tafel schreiben, Smiley-Karten bereitlegen.",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Tierbilder",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Katze",
+      "r": "",
+      "bild": "bilder/sachunterricht/haustiere/hauskatze.webp"
+     },
+     {
+      "v": "Hund",
+      "r": "",
+      "bild": "bilder/sachunterricht/haustiere/schaeferhund.webp"
+     },
+     {
+      "v": "Hahn",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M22 14q0-8 6-4q3-7 8-1q6-3 5 5'/><path d='M22 14q-4 4-4 10l-13 3l13 5q-4 26 20 27q20 1 22-27q-7 9-16 8q-4-6-4-14q0-12-18-12'/><path d='M22 32q-1 9 4 8q3-2 2-8'/><circle cx='29' cy='21' r='2' fill='black'/></svg>"
+     },
+     {
+      "v": "Ente",
+      "r": "",
+      "bild": "bilder/sachunterricht/landwirtschaft/hausente.webp"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Satzanfänge und Tafelbild",
+    "art": "text",
+    "text": "Gleich ist …\nAnders ist …\nDer Ruf ist anders, weil …\n\nTafelbild (Deutsch · Französisch)\nKatze: miau · miaou\nHahn: kikeriki · cocorico\n\nDie Tiere rufen ähnlich. Die Menschen machen sie verschieden nach."
+   }
   ]
  },
  "blaetter": [
@@ -325,7 +430,8 @@
    "s": {
     "titel": "Welches Tier ruft da?",
     "groesse": 15,
-    "lin": "3"
+    "lin": "3",
+    "klasse": "3"
    },
    "bs": [
     {
@@ -348,7 +454,8 @@
    "s": {
     "titel": "Mein Tierruf",
     "groesse": 15,
-    "lin": "3"
+    "lin": "3",
+    "klasse": "3"
    },
    "bs": [
     {

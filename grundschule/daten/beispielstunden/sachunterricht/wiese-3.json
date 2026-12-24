@@ -1,0 +1,784 @@
+{
+ "thema": "sachunterricht/wiese",
+ "titel": "Sechs Beine oder acht? Wer uns auf der Wiese in den Kescher geht",
+ "kurz": "Die Kinder fangen Wiesentiere, zählen ihre Beine, führen Strichlisten, zeichnen ein Säulendiagramm und klären, ob die Spinne ein Insekt ist.",
+ "klasse": "3",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "quellenThemen": [
+  "sachunterricht/insekten-bienen"
+ ],
+ "plan": {
+  "grobziel": "Tiere der Wiese an Körpermerkmalen unterscheiden und ihren Fundorten in der Wiese zuordnen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-s-2",
+    "t": "verschiedene standortspezifische Lebensbedingungen von Tieren und Pflanzen erkunden."
+   }
+  },
+  "kinderziel": "Heute finde ich heraus, woran ich Insekten und Spinnen unterscheide.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit Becherlupe und Bestimmungskarte",
+     "mass": "genau",
+     "inhalt": "die Beine eines gefangenen Tieres",
+     "op": "zählen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Zählfeld und einem Plättchen je Bein",
+     "erw": "und zusätzlich die Körperabschnitte bestimmen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "anhand der Beine",
+     "mass": "richtig",
+     "inhalt": "die Funde in Insekten, Spinnentiere und andere Tiere",
+     "op": "ordnen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit der Bildkarte als Vergleich",
+     "erw": "mit Beinen und Körperabschnitten und erklären, warum die Assel nirgends passt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "aus den Strichlisten der Klasse",
+     "mass": "übersichtlich",
+     "inhalt": "ein Säulendiagramm",
+     "op": "zeichnen"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "indem ein Kästchen ausgemalt wird, wie die Gruppe vorgibt",
+     "erw": "und dabei selbst festlegen, wie viele Tiere ein Kästchen bedeutet"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "auf die Streitfrage zur Spinne",
+     "mass": "mit Merkmalen",
+     "inhalt": "ein Urteil",
+     "op": "begründen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satz „Die Spinne ist kein Insekt, weil sie acht Beine hat“",
+     "erw": "mit Beinen und Körperabschnitten und mit dem Fundort in der Wiese"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Ist die Spinne ein Insekt?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Vier Ecken"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Zeigt das Bild der Spinne und fragt: „Ist das ein Insekt?“\nLässt die Kinder in Ecken „ja“, „nein“, „weiß nicht“ gehen und einen Grund flüstern.\nHält die Gründe an der Tafel fest: Ja, weil … Nein, weil …\nSagt: „Wir gehen raus und sehen uns echte Tiere an.“\nSagt das Ziel: „Heute findet ihr heraus, woran man Insekten und Spinnen unterscheidet.“",
+    "kinder": "Schauen auf das Foto.\nWählen eine Ecke und nennen leise ihren Grund.\nNennen Gründe wie „Sie ist klein“, „Sie hat acht Beine“.\nFreuen sich auf draußen.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Bild der Spinne"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Eckenschilder"
+     }
+    ],
+    "kommentar": "Die Abstimmung legt die Vorstellung offen, dass alle kleinen Krabbeltiere Insekten sind. Die Gründe bleiben stehen und werden später geprüft."
+   },
+   {
+    "phase": "Gerüstet für die Wiese",
+    "min": 9,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Vormachen",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Zeigt Kescher, Becherlupe und Bestimmungskarten und macht einen Zug mit dem Kescher vor.\nErklärt die Regeln: „Vorsichtig fangen, nur kurz in der Lupe, im Schatten halten, am Fundort freilassen.“\nFragt nach Bienen und Wespen: „Was tun?“\nKlärt Kleidung, Zecken und Allergien.\nTeilt acht Dreiergruppen ein und gibt Rollen: Fänger, Lupenwart, Schreiber.\nSagt: „Bienen, Hummeln und Wespen fangt ihr nicht. Ihr zählt sie nur dort, wo sie sitzen.“",
+    "kinder": "Sehen zu.\nWiederholen die Regeln.\nAntworten: „Netz offen halten und weggehen.“\nPrüfen ihre Kleidung: lange Hose, feste Schuhe.\nNehmen ihre Rolle.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Regeln für die Wiese"
+     },
+     {
+      "typ": "frei",
+      "name": "Kescher"
+     },
+     {
+      "typ": "frei",
+      "name": "Becherlupen"
+     },
+     {
+      "typ": "frei",
+      "name": "helle lange Kleidung"
+     }
+    ],
+    "kommentar": "Die Arbeitstechnik wird drinnen geübt, damit draußen Zeit für das Beobachten bleibt. Klare Regeln schützen Tiere und Kinder."
+   },
+   {
+    "phase": "Fang, Lupe, Strichliste",
+    "min": 30,
+    "soz": [
+     "ga"
+    ],
+    "ort": "draußen",
+    "methoden": [
+     "Erkunden",
+     "Beobachten"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Zeigt jeder Gruppe ihren Wiesenstreifen.\nSagt die drei Suchorte an: „Zuerst an den Blüten schauen und vorsichtig in die Lupe holen. Dann zehn Kescherzüge durch die Halme. Zuletzt die Halme teilen und am Boden suchen.“\nRuft nach je 8 Minuten den nächsten Suchort und lässt die Rollen wechseln.\nFragt am Fundort: „Wie viele Beine? Wo habt ihr das Tier gefunden?“\nSorgt dafür, dass alle Tiere am Fundort freikommen, und zählt das Material nach.",
+    "kinder": "Gehen zu ihrem Streifen.\nSuchen nacheinander an Blüten, an Halmen und am Boden.\nZählen die Beine und machen einen Strich in Zeile und Spalte.\nWechseln die Rollen an jedem Suchort.\nLassen die Tiere am Fundort frei.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Bildkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Zählfeld"
+     },
+     {
+      "typ": "frei",
+      "name": "8 Kescher"
+     },
+     {
+      "typ": "frei",
+      "name": "24 Becherlupen"
+     },
+     {
+      "typ": "frei",
+      "name": "Klemmbretter"
+     },
+     {
+      "typ": "frei",
+      "name": "Plättchen"
+     }
+    ],
+    "kommentar": "Am lebenden Tier werden die Merkmale greifbar. Die Spalten des Protokolls lenken den Blick auf die Beine.",
+    "auftrag": [
+     "30 Minuten",
+     "Sucht an drei Orten, zählt die Beine und macht Striche.",
+     "Dreiergruppe, Rollen wechseln an jedem Suchort",
+     "Bildkarten, Zählfeld",
+     "Fertig, wenn alle drei Zeilen ausgefüllt sind.",
+     "Zwei Kinder zählen die Beine nach.",
+     "Wiesenprotokoll"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Legt auf das Zählfeld ein Plättchen je Bein und vergleicht mit der Bildkarte."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Sucht auch die Körperabschnitte und notiert Tiere, die in keine Gruppe passen."
+     }
+    ]
+   },
+   {
+    "phase": "Unser Säulendiagramm",
+    "min": 20,
+    "soz": [
+     "ga",
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Tafelbild entwickeln"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Sammelt an der Tafel die Zahlen aller Gruppen nach Suchort und Beinzahl.\nLässt die Summen rechnen: „Wie viele Tiere mit sechs Beinen haben wir zusammen?“\nFragt: „Acht Kästchen übereinander: Wie viel muss ein Kästchen wert sein, damit die höchste Säule passt?“\nLässt die Gruppen die Säulen zeichnen.\nFragt: „Welche Säule ist am höchsten? An welchem Ort habt ihr die meisten Tiere gefunden?“",
+    "kinder": "Nennen ihre Zahlen.\nAddieren die Werte.\nSchlagen vor, zum Beispiel ein Kästchen für zwei Tiere.\nMalen die Säulen aus und schreiben die Zahlen an.\nVergleichen und beschreiben.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Lösung und Tafelbild"
+     },
+     {
+      "typ": "frei",
+      "name": "Tafel"
+     },
+     {
+      "typ": "frei",
+      "name": "Buntstifte"
+     }
+    ],
+    "kommentar": "Aus vielen kleinen Listen entsteht ein Bild für die ganze Klasse. Die Kästchenwertung ist eine eigene Entscheidung.",
+    "auftrag": [
+     "20 Minuten",
+     "Tragt die Klassenzahlen ein und zeichnet die Säulen.",
+     "Dreiergruppe",
+     "Tafeltabelle",
+     "Fertig, wenn drei Säulen beschriftet sind.",
+     "Vergleicht mit der Nachbargruppe.",
+     "Säulendiagramm"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Malt die Säulen nach der Vorgabe: ein Kästchen für so viele Tiere, wie die Klasse beschlossen hat."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Legt selbst fest, wie viel ein Kästchen ist, und schreibt zwei Vergleichssätze."
+     }
+    ]
+   },
+   {
+    "phase": "Die Streitfrage neu",
+    "min": 13,
+    "soz": [
+     "ea",
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Think-Pair-Share",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     4,
+     2
+    ],
+    "lehrer": "Zeigt wieder die Spinne und die Gründe an der Tafel: „Was sagt ihr jetzt?“\nLässt erst allein schreiben, dann austauschen.\nFragt: „Und die Assel? Und die Schnecke?“\nOrdnet mit der Klasse an der Tafel ein: Insekt, Spinnentier, keines von beiden.",
+    "kinder": "Sehen die alten Gründe.\nSchreiben ihren Satz und vergleichen.\nAntworten: „Sie hat mehr als acht Beine, die Schnecke keine.“\nSortieren die Karten.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Bildkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Lösung"
+     }
+    ],
+    "kommentar": "Der Vergleich mit dem Anfang zeigt den Lernzuwachs. Assel und Schnecke prüfen, ob die Regel trägt.",
+    "auftrag": [
+     "13 Minuten",
+     "Entscheide neu und begründe.",
+     "Allein, dann zu zweit",
+     "Bildkarten",
+     "Fertig, wenn dein Satz mit „weil“ da ist.",
+     "Partnerkind prüft den Grund.",
+     "Streitfrage"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Schreibt den Satz „Die Spinne ist kein Insekt, weil sie acht Beine hat.“ und zeigt es an der Bildkarte."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Begründet mit Beinen und Körperabschnitten und löst die Aufgabe zur Assel."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Was wissen wir jetzt?",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     4,
+     3
+    ],
+    "lehrer": "Fragt: „Woran erkennst du eine Spinne sicher?“\nFragt: „An welchem Ort habt ihr welche Tiere gefunden? Waren manche an mehreren Orten?“\nDaumenprobe: „Ich kann Insekten und Spinnen unterscheiden.“\nFragt: „Was war beim Fangen oder Zählen schwierig?“",
+    "kinder": "Antworten „Acht Beine und zwei Körperabschnitte“.\nNennen Fundorte und sagen, dass Tiere auch wechseln.\nZeigen mit dem Daumen.\nNennen etwa „Die Beine haben gezappelt.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Lösung und Tafelbild"
+     }
+    ],
+    "kommentar": "Die Reflexion bindet Körperbau und Lebensraum zusammen und nimmt die Schwierigkeiten beim Arbeiten ernst."
+   }
+  ],
+  "material": "8 Kescher, 24 Becherlupen, 8 Klemmbretter, Bleistifte, je Gruppe 14 Plättchen\nKreide oder Fähnchen für die Wiesenstreifen, Buntstifte, Tafel\nErste-Hilfe-Tasche, Liste der Allergien",
+  "notizen": "Plan B\n– Regen oder Kälte: Bildkarten im Klassenraum an drei Orten (Blüten, Halme, Boden) verstecken, Zählen und Diagramm bleiben.\nErwartete Ergebnisse\n– Sechs Beine meist häufiger als acht. Raupen, Asseln und Schnecken kommen in die dritte Spalte oder werden als Sonderfall besprochen.\n– Frühe Gruppen zeichnen ein Tier mit allen Beinen.\nSicherheit\n– Helle lange Kleidung, feste Schuhe, danach Körper und Kleidung nach Zecken absuchen.\n– Bienen, Hummeln und Wespen nicht fangen. Geraten sie in den Kescher, Netz öffnen und weggehen.\n– Tiere nur kurz und im Schatten in der Lupe, am Fundort freilassen.\nOrganisation\n– Acht Dreiergruppen mit Rollen Fänger, Lupe, Schreiben.",
+  "sachanalyse": "Insekten und Spinnen\n– Insekten haben sechs Beine und drei Körperabschnitte: Kopf, Brust und Hinterleib [[lhins]]\n– Spinnen haben acht Beine [[nabspi]]\n– Spinnen haben nur zwei Körperabschnitte [[nabbwi]] [[lkb 160]]\n– Zu den Insekten gehören zum Beispiel Fliegen, Schmetterlinge und Heuschrecken [[nabheu]]\nStockwerke\n– Eine Wiese hat Stockwerke mit eigenen Bewohnern [[hewies 2–3]]\n– In der Blütenschicht leben unter anderem Schmetterlinge, Hummeln und Käfer [[lnvbr 10–11]]\n– In der Blatt- und Streuschicht leben unter anderem Heuschrecken und Zikaden [[lnvbr 10–11]]\nVor Ort\n– Gelenkt entdeckendes Lernen mit klaren Aufträgen in Gruppen bis drei oder vier Kinder wirkt am besten [[kill09 101–102]]\n– Gefangene Kleintiere werden am Fundort freigelassen [[kill09 102]]\n– Nach dem Gang werden Körper und Kleidung gründlich nach Zecken abgesucht [[nlgazk]]",
+  "lernvoraussetzungen": "Die Kinder kennen die Wiese als Lebensraum, lesen kurze Texte und rechnen im Hunderter sicher. Sie haben schon Strichlisten geführt.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Tiere vorsichtig behandeln und Regeln einhalten",
+     "kb": "selbst",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "Strichlisten führen und addieren",
+     "kb": "methode",
+     "tz": [
+      3
+     ]
+    },
+    {
+     "t": "Zahlenwerte in einer Säule darstellen",
+     "kb": "methode",
+     "tz": [
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Die Spinne ist ein Insekt."
+    },
+    {
+     "t": "Alle Tiere auf der Wiese leben oben bei den Blüten."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Zählfeld und Bildkarten für Kinder mit Unterstützungsbedarf",
+     "art": "diff"
+    },
+    {
+     "t": "Körperabschnitte und Assel für schnelle Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Wörter Insekt, Spinne, Körperabschnitt an die Tafel",
+     "art": "sprache"
+    },
+    {
+     "t": "Wiese vorher ansehen und Rollen verteilen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann mit Becherlupe und Bestimmungskarte genau die Beine eines gefangenen Tieres zählen.",
+   "Der Schüler kann anhand der Beine richtig die Funde in Insekten, Spinnentiere und andere Tiere ordnen.",
+   "Der Schüler kann aus den Strichlisten der Klasse übersichtlich ein Säulendiagramm zeichnen.",
+   "Der Schüler kann auf die Streitfrage zur Spinne mit Merkmalen ein Urteil begründen."
+  ],
+  "vorher": [
+   {
+    "t": "Wiese ansehen: genug Tiere, keine Scherben oder viele Brennnesseln. Acht Streifen festlegen",
+    "tage": 7
+   },
+   {
+    "t": "Eltern nach Zecken- und Bienenallergien fragen und um helle lange Kleidung bitten",
+    "tage": 7
+   },
+   {
+    "t": "Kescher und Becherlupen ausleihen, Karten drucken, Blätter kopieren",
+    "tage": 2
+   },
+   {
+    "t": "Wetter prüfen, Erste-Hilfe-Tasche richten",
+    "tage": 1
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Bildkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 8,
+    "liste": [
+     {
+      "v": "Spinne",
+      "r": "",
+      "bild": "bilder/schulgarten/fibel/spinne.webp"
+     },
+     {
+      "v": "Ameise",
+      "r": "",
+      "bild": "bilder/schulgarten/fibel/ameise.webp"
+     },
+     {
+      "v": "Marienkäfer",
+      "r": "",
+      "bild": "bilder/schulgarten/fibel/marienkaefer.webp"
+     },
+     {
+      "v": "Assel",
+      "r": "",
+      "bild": "bilder/schulgarten/fibel/assel.webp"
+     },
+     {
+      "v": "Schnecke",
+      "r": "",
+      "bild": "bilder/schulgarten/fibel/schnecke.webp"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Regeln für die Wiese",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Vorsichtig fangen.",
+      "r": "",
+      "bild": "zeichen:leise"
+     },
+     {
+      "v": "Nur kurz in die Lupe, im Schatten.",
+      "r": "",
+      "bild": "zeichen:lupe"
+     },
+     {
+      "v": "Am Fundort freilassen.",
+      "r": "",
+      "bild": "zeichen:ja"
+     },
+     {
+      "v": "Bienen und Wespen: Netz offen lassen und weggehen.",
+      "r": "",
+      "bild": "zeichen:nein"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Zählfeld",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "basis",
+    "saetze": 4,
+    "liste": [
+     {
+      "v": "Ein Plättchen für jedes Bein",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 144 48' fill='none' stroke='black' stroke-width='1' stroke-linecap='round' stroke-linejoin='round'><rect x='2' y='4' width='18' height='18'/><text x='11' y='16' font-size='9' stroke='none' fill='black' text-anchor='middle'>1</text><rect x='22' y='4' width='18' height='18'/><text x='31' y='16' font-size='9' stroke='none' fill='black' text-anchor='middle'>2</text><rect x='42' y='4' width='18' height='18'/><text x='51' y='16' font-size='9' stroke='none' fill='black' text-anchor='middle'>3</text><rect x='62' y='4' width='18' height='18'/><text x='71' y='16' font-size='9' stroke='none' fill='black' text-anchor='middle'>4</text><rect x='82' y='4' width='18' height='18'/><text x='91' y='16' font-size='9' stroke='none' fill='black' text-anchor='middle'>5</text><rect x='102' y='4' width='18' height='18'/><text x='111' y='16' font-size='9' stroke='none' fill='black' text-anchor='middle'>6</text><rect x='122' y='4' width='18' height='18'/><text x='131' y='16' font-size='9' stroke='none' fill='black' text-anchor='middle'>7</text><rect x='2' y='26' width='18' height='18'/><text x='11' y='38' font-size='9' stroke='none' fill='black' text-anchor='middle'>8</text><rect x='22' y='26' width='18' height='18'/><text x='31' y='38' font-size='9' stroke='none' fill='black' text-anchor='middle'>9</text><rect x='42' y='26' width='18' height='18'/><text x='51' y='38' font-size='9' stroke='none' fill='black' text-anchor='middle'>10</text><rect x='62' y='26' width='18' height='18'/><text x='71' y='38' font-size='9' stroke='none' fill='black' text-anchor='middle'>11</text><rect x='82' y='26' width='18' height='18'/><text x='91' y='38' font-size='9' stroke='none' fill='black' text-anchor='middle'>12</text><rect x='102' y='26' width='18' height='18'/><text x='111' y='38' font-size='9' stroke='none' fill='black' text-anchor='middle'>13</text><rect x='122' y='26' width='18' height='18'/><text x='131' y='38' font-size='9' stroke='none' fill='black' text-anchor='middle'>14</text></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Lösung und Tafelbild",
+    "art": "text",
+    "text": "Insekt: 6 Beine, 3 Körperabschnitte (Kopf, Brust, Hinterleib), zum Beispiel Ameise und Marienkäfer.\nSpinne: 8 Beine, 2 Körperabschnitte.\nKeines von beiden: Assel (14 Beine), Schnecke (keine Beine).\n\nTafel: Tabelle „an Blüten, an Halmen und Blättern, am Boden“ mal „sechs, acht, mehr oder keine Beine“, darunter das Säulendiagramm.\n\nSonderfälle: Die Raupe ist ein junges Insekt. Vorn hat sie sechs Beine, dahinter Stummelfüße. Der Weberknecht hat acht Beine und gehört zu den Spinnentieren, sein Körper sieht wie ein einziges Stück aus."
+   },
+   {
+    "id": "k5",
+    "name": "Eckenschilder",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Ja",
+      "r": "",
+      "bild": "zeichen:ja"
+     },
+     {
+      "v": "Nein",
+      "r": "",
+      "bild": "zeichen:nein"
+     },
+     {
+      "v": "Weiß nicht",
+      "r": "",
+      "bild": "zeichen:fragen"
+     }
+    ]
+   },
+   {
+    "id": "k6",
+    "name": "Rätseltiere",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 8,
+    "liste": [
+     {
+      "v": "Weberknecht: 8 Beine, der Körper sieht wie eine Kugel aus.",
+      "r": "",
+      "bild": "zeichen:fragen"
+     },
+     {
+      "v": "Raupe: vorn 6 kleine Beine, hinten Stummelfüße. Sie wird ein Schmetterling.",
+      "r": "",
+      "bild": "zeichen:fragen"
+     },
+     {
+      "v": "Tausendfüßer: sehr viele Beine, langer Körper.",
+      "r": "",
+      "bild": "zeichen:fragen"
+     }
+    ]
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Rätseltiere",
+   "min": 8,
+   "soz": [
+    "ga"
+   ],
+   "ort": "Tischgruppen",
+   "methoden": [
+    "Think-Pair-Share",
+    "Unterrichtsgespräch"
+   ],
+   "tz": [
+    2,
+    4
+   ],
+   "lehrer": "Gibt jeder Gruppe die drei Rätseltierkarten: „Passt das Tier zu den Insekten, zu den Spinnen oder reicht unsere Regel nicht?“\nLöst auf: Weberknecht zu den Spinnentieren, Raupe als junges Insekt, Tausendfüßer keines von beiden.",
+   "kinder": "Lesen die Karten und entscheiden.\nSagen: „Die Raupe ist schwierig. Sie wird ja ein Schmetterling.“\nMerken, dass junge Tiere anders aussehen können.",
+   "medien": [
+    {
+     "typ": "karten",
+     "ref": "k6",
+     "name": "Rätseltiere"
+    }
+   ],
+   "kommentar": "Die Kinder prüfen ihre Regel an Grenzfällen. Das lohnt sich für schnelle Gruppen und dann, wenn draußen solche Tiere gefunden wurden."
+  },
+  "dida": {
+   "exemplar": "Insekt oder Spinne steht für das Ordnen von Lebewesen nach Bauplan statt nach Größe oder Gefühl. Wer das an den Beinen lernt, kann später auch Vögel, Fische oder Säugetiere nach Merkmalen ordnen.",
+   "gegenwart": "Kinder dieses Alters nennen kleine Krabbeltiere gern „Insekten“ oder „Käfer“, und manche ekeln sich vor Spinnen. Beim genauen Zählen in der Lupe wird aus dem Ekeltier ein Untersuchungsgegenstand.",
+   "zukunft": "Das Protokollieren nach Fundort und Merkmal und das Säulendiagramm kehren in Sachunterricht und Mathe wieder. Der Körperbau wird gebraucht, wenn es um Verwandlung, Bestäubung und Nahrungsbeziehungen geht.",
+   "struktur": "Zwei Ordnungen laufen nebeneinander: die Gruppe nach dem Körperbau und der Ort in der Wiese. Die Zahl der Beine entscheidet über die Gruppe, unabhängig davon, wo das Tier sitzt. Die Tabelle mit Zeilen und Spalten bildet genau das ab.",
+   "zugang": "Die Frage „Ist die Spinne ein Insekt?“ teilt die Klasse in drei Ecken und will entschieden werden. Die Antwort liegt nicht bei der Lehrkraft, sondern an den Beinen der gefangenen Tiere.",
+   "bildung": "Die Kinder erfahren, dass Ordnungen der Natur auf Merkmalen beruhen, die jeder nachzählen kann. Sie erleben, dass man eine Meinung ändern darf, wenn man genauer hingesehen hat, und dass Tiere auch beim Forschen geschont werden.",
+   "reduktion": "Gezählt werden nur Beine, die Körperabschnitte kommen für sichere Kinder dazu. Fühler, Flügel und Außenskelett bleiben weg. Raupen und andere Larven werden als Sonderfall benannt, damit „sechs Beine“ für erwachsene Insekten richtig bleibt.",
+   "lernaufgabe": "„Findet Tiere an drei Orten und entscheidet dann: Ist die Spinne ein Insekt?“ Die Aufgabe beginnt mit dem eigenen Streit vom Einstieg. Die Kinder brauchen ihre Zählergebnisse als Beleg und nicht das, was sie gehört haben.",
+   "methodik": "Die Abstimmung steht am Anfang, damit jedes Kind eine Vorstellung hat, die es prüfen kann. An drei Orten wird mit verschiedenen Mitteln gesucht, weil ein Kescher Bodentiere nicht fängt. Das Diagramm bündelt acht kleine Listen zu einem Ergebnis der Klasse.",
+   "diff": "Alle suchen, zählen und urteilen. Basis: Zählfeld mit Plättchen, Bildkarte, fester Satz. Erweitert: Körperabschnitte, Assel, Sonderfälle. Die Lehrkraft legt das Zählfeld hin, wenn ein Kind beim bewegten Tier auf verschiedene Zahlen kommt.",
+   "schwierig": "Das Tier läuft, die Beine lassen sich nicht zählen: die Lupendose kurz ruhig halten oder von unten ansehen. Fühler werden als Beine gezählt: fragen, womit das Tier läuft. Eine Gruppe fängt fast nichts: an den Boden schicken und das leere Ergebnis als Ergebnis eintragen.",
+   "momente": "Bei der Abstimmung: Welcher Grund wird genannt? An der Lupe: Zählt das Kind paarweise nach? Beim Eintragen: Findet es Zeile und Spalte? Im Satz zur Spinne: Steht dort ein Merkmal oder „weil wir das gesagt haben“?"
+  }
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Wiesenprotokoll",
+   "s": {
+    "titel": "Wiesenprotokoll: Sechs Beine oder acht?",
+    "groesse": 13,
+    "lin": "4",
+    "klasse": "3"
+   },
+   "bs": [
+    {
+     "zellen": [
+      [
+       "Fundort",
+       "sechs Beine",
+       "acht Beine",
+       "mehr oder keine Beine"
+      ],
+      [
+       "an Blüten",
+       "",
+       "",
+       ""
+      ],
+      [
+       "an Halmen",
+       "",
+       "",
+       ""
+      ],
+      [
+       "am Boden",
+       "",
+       "",
+       ""
+      ],
+      [
+       "zusammen",
+       "",
+       "",
+       ""
+      ]
+     ],
+     "zl": 5,
+     "sp": 4,
+     "kopf": true,
+     "zh": 8,
+     "align": "mitte",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "text": "Säulendiagramm der Klasse. Ein Kästchen ist … Tiere wert.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "zellen": [
+      [
+       "8",
+       "",
+       "",
+       ""
+      ],
+      [
+       "7",
+       "",
+       "",
+       ""
+      ],
+      [
+       "6",
+       "",
+       "",
+       ""
+      ],
+      [
+       "5",
+       "",
+       "",
+       ""
+      ],
+      [
+       "4",
+       "",
+       "",
+       ""
+      ],
+      [
+       "3",
+       "",
+       "",
+       ""
+      ],
+      [
+       "2",
+       "",
+       "",
+       ""
+      ],
+      [
+       "1",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Kästchen",
+       "sechs Beine",
+       "acht Beine",
+       "mehr oder keine"
+      ]
+     ],
+     "zl": 9,
+     "sp": 4,
+     "kopf": false,
+     "zh": 6.5,
+     "align": "mitte",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Ist die Spinne ein Insekt? Begründe.",
+     "loesung": "Nein. Die Spinne hat acht Beine und zwei Körperabschnitte. Insekten haben sechs Beine und drei Körperabschnitte.",
+     "niveau": 2,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Warum passt die Assel weder zu den Insekten noch zu den Spinnen?",
+     "loesung": "Die Assel hat mehr als acht Beine, nämlich 14. Insekten haben sechs, Spinnen acht Beine.",
+     "niveau": 3,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

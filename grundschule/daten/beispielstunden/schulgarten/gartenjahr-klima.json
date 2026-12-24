@@ -51,7 +51,7 @@
     "ab": "I",
     "diff": {
      "an": true,
-     "basis": "mit vier Karten, je eine pro Jahreszeit, und den Jahreszeitenfarben",
+     "basis": "mit vier Karten, je eine pro Jahreszeit, und den Jahreszeitenfeldern",
      "erw": "mit allen acht Karten in der richtigen Reihenfolge im Jahr"
     },
     "quelle": {
@@ -123,9 +123,14 @@
      {
       "typ": "frei",
       "name": "Bild von einem verschneiten Garten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Jahresuhr und Lösungen"
      }
     ],
-    "kommentar": "Der Widerspruch macht neugierig. Die Natur richtet sich nicht nach dem Datum, sondern zeigt selbst, wie weit sie ist [[lkb 147]]."
+    "kommentar": "Kalender und Schneebild widersprechen sich. Wer die Frage beantworten will, muss überlegen, woran man den Frühling überhaupt erkennt."
    },
    {
     "phase": "Zeichen sortieren",
@@ -142,16 +147,27 @@
      2,
      3
     ],
-    "lehrer": "Zeigt, was Zeigerpflanzen sind: Pflanzen, an denen man die Jahreszeit ablesen kann. Zeigt an der Hasel ein Beispiel.\nVerteilt je Gruppe die Zeichenkarten, die Arbeitskarten und vier Jahreszeitenfelder.\nGeht herum und fragt: „Woher weißt du, dass das zum Frühling gehört?“",
+    "lehrer": "Zeigt, was Zeigerpflanzen sind: Pflanzen, an denen man die Jahreszeit ablesen kann. Zeigt an der Hasel ein Beispiel.\nVerteilt je Gruppe die vier Jahreszeitenfelder, die Zeichenkarten und die Arbeitskarten.\nGeht herum und fragt: „Woher weißt du, dass das zum Frühling gehört?“",
     "kinder": "Legen die Zeichenkarten in die vier Jahreszeitenfelder und ordnen sie im Jahr.\nLegen zu jedem Feld eine Arbeitskarte, zum Beispiel „Salat säen“ zum Frühling.\nBegründen in der Gruppe.",
     "medien": [
      {
-      "typ": "blatt",
-      "ref": "b1"
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Zeichenkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Arbeitskarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Jahreszeitenfelder"
      },
      {
       "typ": "frei",
-      "name": "je Gruppe: vier Felder Frühling, Sommer, Herbst, Winter"
+      "name": "1 blühender Haselzweig oder Foto davon"
      },
      {
       "typ": "werkz",
@@ -168,6 +184,16 @@
      "Fertig, wenn alle Karten liegen.",
      "Vergleicht mit der Nachbargruppe.",
      "Zeichen- und Arbeitskarten"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Legt zuerst vier Zeichenkarten, eine je Jahreszeit (Hasel, Holunder, Blätter bunt, Bäume kahl), dann die Arbeitskarten an."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Legt alle acht Zeichenkarten in der Reihenfolge des Jahres und sagt zu jeder Arbeit, warum sie dann passt."
+     }
     ]
    },
    {
@@ -190,9 +216,19 @@
      {
       "typ": "frei",
       "name": "große Jahresuhr an der Tafel"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Jahreszeitenfelder"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Jahresuhr und Lösungen"
      }
     ],
-    "kommentar": "Die Jahresuhr macht sichtbar, dass sich das Gartenjahr wiederholt. Die Frage zum Winter prüft die Vorstellung, dann gebe es nichts zu tun [[lkbm 6.1]]."
+    "kommentar": "Die Jahresuhr macht sichtbar, dass sich das Gartenjahr wiederholt. Die Frage zum Winter prüft, ob die Kinder glauben, dann gebe es nichts zu tun."
    },
    {
     "phase": "Übung",
@@ -258,8 +294,8 @@
     "kommentar": "Die Anfangsfrage wird beantwortet. Das Tagebuch führt die Beobachtung über das Jahr weiter und gibt dem Gelernten einen echten Zweck."
    }
   ],
-  "material": "Für jede Vierergruppe: ausgeschnittene Zeichen- und Arbeitskarten, vier Felder mit Frühling, Sommer, Herbst und Winter\nFür jedes Kind: Blatt „Unsere Garten-Jahresuhr“, Bleistift, Buntstifte\nFür die Lehrkraft: Kalenderblatt März mit Frühlingsanfang, Bild eines verschneiten Gartens, große Jahresuhr an der Tafel, Gartentagebuch, Timer\nVorher: Karten ausschneiden und in Umschläge legen, eine Hasel oder Forsythie im Schulumfeld suchen",
-  "notizen": "Didaktischer Schwerpunkt\n– Eine Einsicht: Im Garten kann man an Pflanzen ablesen, welche Jahreszeit ist. Das Datum allein genügt nicht. Wetter messen und Wasser sparen sind eigene Stunden.\n– Die Jahreszeiten werden für Klasse 2 zu vier Feldern zusammengefasst, die genaueren zehn Abschnitte folgen später.\n\nDifferenzierung\n– Basis: vier Karten legen, Arbeitskarten anlegen, Satzanfänge, Blatt ankreuzen mit Vorlesehilfe.\n– Erweitert: alle acht Karten in die richtige Reihenfolge legen, Sternaufgaben zwei und drei, Eisheilige als Zusatzgespräch: Pflanze nie vor der Kalten Sophie.\n– Sprache: Die Wörter Hasel, Forsythie, Holunder, blühen, reif, kahl mit Bild an der Tafel.\n\nWenn die Zeit knapp wird\n– Die Arbeitskarten erst in der Sicherung zuordnen und nur eine Sternaufgabe lösen.\n\nSicherheit\n– Beim Beobachten im Schulgarten nichts pflücken oder essen.",
+  "material": "Je Vierergruppe (6): 1 Satz Jahreszeitenfelder, Zeichen- und Arbeitskarten\nJe Kind: Blatt „Unsere Garten-Jahresuhr“, Bleistift, Buntstifte\nLehrkraft: Kalenderblatt März, Schneebild, Haselzweig oder Foto, 1 weiterer Satz Jahreszeitenfelder für die Tafel, Gartentagebuch, Timer",
+  "notizen": "Plan B\n– Zeit knapp: Arbeitskarten erst in der Sicherung zuordnen und nur eine Sternaufgabe lösen.\n– Keine Hasel in der Nähe: mit Foto arbeiten und später eine andere Zeigerpflanze suchen.\nErwartete Ergebnisse\n– Frühling: Hasel, Forsythie, Apfelblüte, Salat säen. Sommer: Holunder, reife Äpfel, gießen. Herbst: Eicheln, bunte Blätter, Laub häufen. Winter: kahle Bäume, Samen sortieren.\n– Andere begründete Zuordnungen der Arbeiten gelten.\nSicherheit\n– Beim Beobachten im Schulgarten nichts pflücken oder essen.\nOrganisation\n– Die Jahreszeiten sind zu vier Feldern zusammengefasst, die genaueren zehn Abschnitte folgen später.\n– Jede Woche 5 Minuten fürs Gartentagebuch einplanen.",
   "sachanalyse": "Jahreslauf im Garten\n– Der Jahreslauf entsteht, weil die Erde auf einer Kreisbahn um die Sonne zieht und sich dabei um ihre geneigte Achse dreht [[lkb 159]]\n– Nach einem Umlauf beginnt ein neues Jahr mit Frühling, Sommer, Herbst und Winter und wiederkehrenden Tätigkeiten im Garten [[lkb 159]]\n– Im Winter gibt es im Garten zu tun: Man plant, sortiert Saatgut, pflegt Geräte und baut Nisthilfen [[lkbm 6.1]]\nZeigerpflanzen\n– Phänologische Jahreszeiten lassen sich an Zeigerpflanzen ablesen: Haselblüte für den Vorfrühling, Forsythie für den Erstfrühling, Apfelblüte für den Vollfrühling [[lkbm 6.1]]\n– Holunderblüte zeigt den Frühsommer, reife Frühäpfel den Spätsommer, reife Kastanien und bunte Blätter den Vollherbst [[lkbm 6.1]]\n– Winter ist, wenn alle Bäume und Sträucher das Laub verloren haben [[lkbm 6.1]]\n– Die phänologischen Jahreszeiten können erheblich von den kalendarischen abweichen und treten im Gebirge später ein, oft um Wochen [[lkb 147]]\nArbeiten im Garten\n– Für die Gartenarbeit orientiert man sich am Wetter und an Zeichen wie Austrieb und Blüte bestimmter Bäume [[lkb 185]]\n– Nach den Eisheiligen ab Mitte Mai kommen frostempfindliche Pflanzen ins Freie, Merksatz: Pflanze nie vor der Kalten Sophie [[lkbm 6.1]]",
   "lernvoraussetzungen": "Die Kinder kennen die Namen der vier Jahreszeiten und einzelne Beobachtungen aus der Natur. Dass Pflanzen wie eine Uhr zeigen können, wie weit das Jahr ist, ist für viele neu. Arbeiten in kleinen Gruppen mit Karten ist bekannt, kurze Wörter werden gelesen.",
   "lv": {
@@ -326,42 +362,193 @@
    "Die Schülerinnen und Schüler können mit den Zeichenkarten richtig Naturzeichen den vier Jahreszeiten zuordnen.",
    "Die Schülerinnen und Schüler können mit den Arbeitskarten passend zu jeder Jahreszeit eine Gartenarbeit benennen.",
    "Die Schülerinnen und Schüler können am Beispiel der Haselblüte in ein bis zwei Sätzen erklären, warum die Gärtnerin auf die Pflanzen schaut und nicht nur in den Kalender."
-  ]
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Zeichenkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Hasel blüht",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M6 10q26-6 52 4M18 9v6M40 10v6'/><path d='M14 16q-6 18 4 38q10-20 4-38M36 17q-6 16 4 34q10-18 4-34'/><path d='M15 26h9M14 34h10M16 42h7M37 27h9M36 35h10M38 43h7'/></svg>"
+     },
+     {
+      "v": "Forsythie blüht",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M8 60Q30 40 54 6'/><path d='M22 46l-8-6 2 10-10 2 10 4-2 8 8-6M38 28l-8-6 2 10-10 2 10 4-2 8 8-6M50 12l-8-6 2 10-8 2'/></svg>"
+     },
+     {
+      "v": "Apfel blüht",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='32' cy='32' r='6'/><circle cx='32' cy='15' r='11'/><circle cx='49' cy='28' r='11'/><circle cx='42' cy='48' r='11'/><circle cx='22' cy='48' r='11'/><circle cx='15' cy='28' r='11'/></svg>"
+     },
+     {
+      "v": "Holunder blüht",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M32 60V34M32 42L12 20M32 42l20-22M32 34V14'/><circle cx='10' cy='16' r='5'/><circle cx='22' cy='10' r='5'/><circle cx='32' cy='8' r='5'/><circle cx='43' cy='10' r='5'/><circle cx='54' cy='16' r='5'/><circle cx='22' cy='23' r='5'/><circle cx='43' cy='23' r='5'/></svg>"
+     },
+     {
+      "v": "Äpfel reif",
+      "r": "",
+      "bild": "bilder/sachunterricht/ernaehrung/apfel.webp"
+     },
+     {
+      "v": "Eicheln reif",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M18 28q0 28 14 32q14-4 14-32z'/><path d='M14 28q2-16 18-16t18 16zM32 12V4'/></svg>"
+     },
+     {
+      "v": "Blätter bunt",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M32 60V44M32 44L14 46l5-10L6 28l12-2-2-14 10 8 6-16 6 16 10-8-2 14 12 2-13 8 5 10z'/></svg>"
+     },
+     {
+      "v": "Bäume kahl",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M32 60V30M32 46L14 28M32 40l20-18M32 30L22 8M32 30l10-24M14 28L6 28M14 28l-2-12M52 22l8 2M52 22l0-12M22 60h20'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Arbeitskarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Salat säen",
+      "r": "",
+      "bild": "bilder/sachunterricht/ernaehrung/salat.webp"
+     },
+     {
+      "v": "gießen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M10 26h30v32H10zM40 46l16-22M50 20l12 8M16 26q9-20 18 0'/><path d='M58 36v4M52 34v4M62 44v4'/></svg>"
+     },
+     {
+      "v": "Laub häufen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M4 58h56M8 58q4-22 24-24q22 2 24 24'/><path d='M20 48l8-6 4 8zM34 46l10-2-4 9zM26 24l8-8 4 10zM44 16l8 2-6 8z'/></svg>"
+     },
+     {
+      "v": "Samen sortieren",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M14 8h36v50H14zM14 18h36'/><circle cx='26' cy='34' r='3'/><circle cx='38' cy='38' r='3'/><circle cx='29' cy='46' r='3'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Jahreszeitenfelder",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 7,
+    "liste": [
+     {
+      "v": "Frühling",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='32' cy='32' r='6'/><circle cx='32' cy='15' r='11'/><circle cx='49' cy='28' r='11'/><circle cx='42' cy='48' r='11'/><circle cx='22' cy='48' r='11'/><circle cx='15' cy='28' r='11'/></svg>"
+     },
+     {
+      "v": "Sommer",
+      "r": "",
+      "bild": "zeichen:sonne"
+     },
+     {
+      "v": "Herbst",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M32 60V44M32 44L14 46l5-10L6 28l12-2-2-14 10 8 6-16 6 16 10-8-2 14 12 2-13 8 5 10z'/></svg>"
+     },
+     {
+      "v": "Winter",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M32 6v52M10 19l44 26M54 19L10 45M26 10l6 6 6-6M26 54l6-6 6 6'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Jahresuhr und Lösungen",
+    "art": "text",
+    "text": "Woran merkt der Garten, welche Jahreszeit ist?\n\nJahresuhr an der Tafel (im Kreis):\nFrühling: Hasel, Forsythie, Apfel blüht. Arbeit: Salat säen\nSommer: Holunder blüht, Äpfel reif. Arbeit: gießen\nHerbst: Eicheln reif, Blätter bunt. Arbeit: Laub häufen\nWinter: Bäume kahl. Arbeit: Samen sortieren\n\nHinweis: Die Hasel blüht schon im Vorfrühling, oft mitten im Schnee."
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Der Kalender irrt sich",
+   "min": 6,
+   "soz": [
+    "pa"
+   ],
+   "ort": "Sitzkreis",
+   "methoden": [
+    "Think-Pair-Share",
+    "Unterrichtsgespräch"
+   ],
+   "tz": [
+    3,
+    4
+   ],
+   "lehrer": "Erzählt nacheinander: „Im Kalender steht März. Die Forsythie blüht noch nicht.“ Und: „Im Kalender steht noch April. Der Apfelbaum blüht schon.“\nFragt: „Was sagt die Gärtnerin? Warten oder loslegen? Zeigt auf eure Karte.“\nFragt: „Wem glaubst du mehr, dem Kalender oder der Pflanze? Warum?“",
+   "kinder": "Besprechen zu zweit und zeigen auf die passende Zeichenkarte.\nSagen: „Die Forsythie fehlt noch, also ist es noch nicht so weit.“\nBegründen: „Die Pflanze merkt, ob es warm ist.“",
+   "medien": [
+    {
+     "typ": "karten",
+     "ref": "k1",
+     "name": "Zeichenkarten"
+    }
+   ],
+   "kommentar": "Die Kinder wenden die Idee der Zeigerpflanze auf Fälle an, in denen Datum und Natur nicht zusammenpassen. Lohnt sich, wenn die Blätter früh fertig sind."
+  },
+  "vorher": [
+   {
+    "t": "Eine Hasel oder Forsythie im Schulumfeld suchen. Allergie gegen Haselpollen erfragen",
+    "tage": 7
+   },
+   {
+    "t": "Ein Bild eines verschneiten Gartens besorgen und das Kalenderblatt März mit Frühlingsanfang bereitlegen",
+    "tage": 3
+   },
+   {
+    "t": "Karten drucken und schneiden, je Gruppe in einen Umschlag legen",
+    "tage": 1
+   },
+   {
+    "t": "Gartentagebuch und Blatt „Unsere Garten-Jahresuhr“ kopieren",
+    "tage": 1
+   }
+  ],
+  "dida": {
+   "gegenwart": "Die Kinder freuen sich auf den ersten Schnee, auf Erdbeeren und auf das Laubrascheln. Das Datum erfahren sie meist vom Kalender oder von Erwachsenen. Dass Sträucher und Bäume selbst anzeigen, wie weit das Jahr ist, haben die wenigsten bemerkt.",
+   "zukunft": "Wer Zeigerpflanzen kennt, führt später einen phänologischen Kalender und entscheidet nach der Natur, wann gesät oder gepflanzt wird. Das Gartentagebuch übt das regelmäßige Beobachten über lange Zeit.",
+   "struktur": "Die Jahreszeit ergibt sich aus Licht und Wärme, die Pflanzen reagieren darauf, und die Gartenarbeit richtet sich nach ihnen. Das Kalenderdatum bleibt jedes Jahr gleich, der Stand der Pflanzen nicht.",
+   "exemplar": "Hasel, Forsythie, Apfel, Holunder und Eiche stehen für viele Pflanzen, an denen man das Jahr ablesen kann. Es sind häufige Gehölze, die Kinder auf dem Schulweg finden können und deren Zeichen sich deutlich unterscheiden.",
+   "zugang": "Ein Kalenderblatt behauptet Frühling, ein Bild zeigt Schnee. Den Streit können die Kinder ohne Vorwissen führen. Die Bildkarten geben jedem Zeichen ein Bild, sodass auch langsame Leser mitordnen.",
+   "bildung": "Die Kinder erfahren, dass Natur ihren eigenen Takt hat, den man beobachten muss, statt ihn zu bestimmen. Sie erleben sich als jemand, der an einer Pflanze etwas herausfinden kann, was auf keinem Kalender steht.",
+   "reduktion": "Die zehn phänologischen Jahreszeiten werden zu vier zusammengefasst, Haselblüte und Apfelblüte stehen gemeinsam unter Frühling. Die Ursache der Jahreszeiten durch die Erdbahn bleibt weg. Ausgewählt ist je Jahreszeit eine Arbeit, obwohl es viele gibt.",
+   "lernaufgabe": "„Ordnet die Zeichen in die Jahreszeiten und legt zu jeder eine Gartenarbeit. Woran merkt ihr, dass das zusammenpasst?“ Die Kinder müssen die Zuordnung untereinander begründen und erkennen dabei, dass Zeichen und Arbeit zusammengehören.",
+   "methodik": "Die Karten werden in der Gruppe bewegt statt sofort angekreuzt, weil Irrtümer so ohne Radieren korrigiert werden. Erst die Zeichen, dann die Arbeiten, damit die Jahreszeit aus der Natur kommt. Das Ankreuzblatt folgt als Einzelkontrolle nach der gemeinsamen Jahresuhr.",
+   "diff": "Alle legen Zeichen und Arbeiten und kreuzen an. Basis beginnt mit vier Zeichenkarten und hat Vorlesehilfe beim Blatt. Erweitert ordnet alle acht im Jahreslauf und löst die Sternaufgaben zwei und drei. Gibt eine Gruppe nach drei Minuten noch nichts in ein Feld, nimmt die Lehrkraft vier Karten heraus.",
+   "schwierig": "Kinder halten die Haselblüte für Schnee oder Winter: Haselzweig zeigen und fragen, was daran neu wächst. Sie sagen, im Winter sei nichts zu tun: nach den Samentüten fragen. Äpfel und Apfelblüte werden verwechselt: die beiden Karten nebeneinanderlegen und die Reihenfolge erzählen lassen.",
+   "momente": "Beim Legen: Begründet das Kind mit einem Zeichen oder nur mit „weil es so ist“? Beim Winterfeld: Nennt es eine Arbeit? In der Reflexion: Schaut es in seiner Antwort auf eine Pflanze oder auf den Kalender?"
+  }
  },
  "blaetter": [
-  {
-   "id": "b1",
-   "name": "Zeichen- und Arbeitskarten",
-   "s": {
-    "titel": "Zeichen- und Arbeitskarten",
-    "groesse": 15
-   },
-   "bs": [
-    {
-     "woerter": "Die Hasel blüht\nDie Forsythie blüht\nDer Apfelbaum blüht\nDer Holunder blüht\nFrühe Äpfel sind reif\nDie Eicheln sind reif\nDie Blätter werden bunt\nAlle Bäume sind kahl",
-     "art": "karte",
-     "proZeile": 2,
-     "artikel": false,
-     "groesse": 1.3,
-     "typ": "wortkarten"
-    },
-    {
-     "woerter": "Salat säen\ngießen und ernten\nLaub aufschichten\nSamen sortieren",
-     "art": "karte",
-     "proZeile": 2,
-     "artikel": false,
-     "groesse": 1.3,
-     "typ": "wortkarten"
-    }
-   ]
-  },
   {
    "id": "b2",
    "name": "Unsere Garten-Jahresuhr",
    "s": {
     "titel": "Unsere Garten-Jahresuhr",
     "groesse": 15,
-    "lin": "2"
+    "lin": "2",
+    "klasse": "2"
    },
    "bs": [
     {
@@ -398,13 +585,13 @@
      "eigenSpalten": "Frühling, Sommer, Herbst, Winter",
      "eigenItems": "Die Hasel blüht = 1\nDer Apfelbaum blüht = 1\nDer Holunder blüht = 2\nFrühe Äpfel sind reif = 2\nDie Blätter werden bunt = 3\nAlle Bäume sind kahl = 4",
      "typ": "gruppen",
-     "lin": "4"
+     "lin": "2"
     },
     {
      "anw": "Male oder schreibe: Was macht die Gärtnerin im Frühling?",
      "loesung": "Zum Beispiel: Salat säen",
      "niveau": 1,
-     "z": 1,
+     "z": 2,
      "lin": "",
      "typ": "aufgabe"
     },
@@ -432,7 +619,8 @@
    "s": {
     "titel": "Unser Gartentagebuch",
     "groesse": 15,
-    "lin": "2"
+    "lin": "2",
+    "klasse": "2"
    },
    "bs": [
     {

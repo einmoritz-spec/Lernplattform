@@ -6,15 +6,15 @@
  "dauer": 90,
  "funktion": "Erarbeitung",
  "plan": {
-  "grobziel": "Körperform und Maul von Fischen beschreiben, vergleichen und mit ihrer Lebensweise verbinden",
+  "grobziel": "Am Körperbau von Fischen beschreiben, wie sie an ihre Lebensweise angepasst sind",
   "grobMeta": {
    "th": [
     "sach",
     "methode"
    ],
    "quelle": {
-    "id": "pr-nawi-tb4",
-    "t": "morphologische Merkmale von Pflanzen (Teile der Pflanze) und Tieren (Körperbau) untersuchen, benennen, beschreiben und vergleichen"
+    "id": "th26-s-4",
+    "t": "erkennen, wie ausgewählte Lebewesen an ihren Lebensraum angepasst sind"
    }
   },
   "kinderziel": "Heute erfinden wir Fische, deren Körper verrät, wie sie leben.",
@@ -158,16 +158,22 @@
     "tz": [
      2
     ],
-    "lehrer": "Gibt jeder der 8 Dreiergruppen die 6 Hinweiskarten (Wortlaut in den Notizen) und die drei Fotos vom Blatt.\nSagt: „Legt jede Karte zu dem Fisch, zu dem sie passt. Manche Karte passt zu keinem der drei.“\nLöst danach auf: A Scholle, B Barbe, C Hecht.\nBaut mit den großen Karten das Tafelbild „Körper und Lebensweise“ und zeigt die Maulstellungen mit der eigenen Hand vor dem Gesicht.",
+    "lehrer": "Gibt jeder der 8 Dreiergruppen die 6 Hinweiskarten und die drei Fotos vom Blatt.\nSagt: „Legt jede Karte zu dem Fisch, zu dem sie passt. Manche Karte passt zu keinem der drei.“\nLöst danach auf: A Scholle, B Barbe, C Hecht.\nBaut mit den großen Karten das Tafelbild „Körper und Lebensweise“ und zeigt die Maulstellungen mit der eigenen Hand vor dem Gesicht.",
     "kinder": "Lesen reihum je zwei Karten vor und ordnen sie.\nErgebnis: „flach, beide Augen auf einer Seite“ zu A, „Barteln“ und „Maul unten“ zu B, „lauert versteckt“ zu C. Übrig bleiben „Maul oben“ und „schwimmt ständig“.\nZeigen mit der Hand Maul oben, vorn, unten.",
     "medien": [
      {
-      "typ": "frei",
-      "name": "je Gruppe 6 Hinweiskarten"
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Hinweiskarten"
      },
      {
-      "typ": "frei",
-      "name": "Tafelbild mit 6 großen Karten"
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Hinweiskarten Tafel"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1"
      }
     ],
     "kommentar": "Die Karten sind der Werkzeugkasten für die Werkstatt. Zwei Karten passen absichtlich zu keinem Foto: So wird klar, dass es noch andere Körper gibt, und die Kinder brauchen die Karten gleich wieder.",
@@ -203,8 +209,13 @@
       "ref": "b2"
      },
      {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Auftragskarten"
+     },
+     {
       "typ": "frei",
-      "name": "8 Auftragskarten, Scheren, Kleber, Buntstifte, Stoffreste, Zeichenblätter A3"
+      "name": "Scheren, Kleber, Buntstifte, Stoffreste, Zeichenblätter A3"
      },
      {
       "typ": "werkz",
@@ -221,6 +232,16 @@
      "Fertig, wenn der Fisch klebt und im Ausweis mindestens ein Weil-Satz steht.",
      "Prüft: Passt jedes Merkmal zur Karte?",
      "Fantasiefisch mit Forscherausweis"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Klebt Bauteile aus dem Bogen auf und schreibt mindestens einen Weil-Satz mit dem Satzanfang."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Zeichnet den Umriss selbst, schreibt drei Weil-Sätze mit Fachwörtern zur Maulstellung und beantwortet die Frage zu Lauerjäger und Dauerschwimmer."
+     }
     ]
    },
    {
@@ -259,7 +280,12 @@
     "medien": [
      {
       "typ": "frei",
-      "name": "Fische, Ausweise, 4 Auftragskarten groß an der Tafel"
+      "name": "die Fische und Ausweise"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Auftragskarten Tafel"
      },
      {
       "typ": "werkz",
@@ -323,19 +349,14 @@
     "medien": [
      {
       "typ": "frei",
-      "name": "Fotos A, B, C"
-     },
-     {
-      "typ": "thema",
-      "ref": "sachunterricht/fische",
-      "name": "Foto der Schleie aus dem Arten-Browser"
+      "name": "Fotos A, B, C und das Foto der Schleie aus dem Thema Fische"
      }
     ],
     "kommentar": "Der unbekannte Fisch zeigt, ob die Kinder das Lesen übertragen. Vermutungen bleiben als Vermutungen gekennzeichnet: Ein Merkmal ist ein Hinweis, kein Beweis."
    }
   ],
-  "material": "Je Kind: Blatt „Fische lesen“ (1 Seite, 24-mal, möglichst farbig)\nJe Gruppe (8 Dreiergruppen): 6 Hinweiskarten, 1 Auftragskarte, 1 Forscherausweis, 1 Bauteilebogen (nur für Gruppen mit Basis-Bedarf), 1 Zeichenblatt A3, Schere, Kleber, Buntstifte, Stoffreste und Buntpapier\nTafel: 6 große Hinweiskarten, 4 große Auftragskarten A bis D\nFotos zum Zeigen (Thema Fische): Barbe, Hecht, Makrele, Rotfeder, Schleie\nHinweiskarten (Wortlaut, je mit kleiner Zeichnung): „flach, beide Augen auf einer Seite“ · „Barteln: Bartfäden am Maul“ · „Maul unten (unterständig)“ · „lauert versteckt am Ufer und stößt blitzschnell zu“ · „Maul oben (oberständig)“ · „spindelförmig: schwimmt schnell und viel“\nAuftragskarten: A bis D, Wortlaut in den Notizen, jede zweimal",
-  "notizen": "Didaktischer Schwerpunkt\n– Der Körper gibt Hinweise auf die Lebensweise. Die Kinder lesen diese Hinweise und wenden sie dann beim Erfinden an.\n– Winter, Kiemen und Wanderungen kommen nicht vor.\n– Färbung dürfen die Kinder frei gestalten, sie wird nicht als Beweis verwendet.\nHinweiskarten und Auflösung\n– A Scholle: „flach, beide Augen auf einer Seite“\n– B Barbe: „Barteln“, „Maul unten“\n– C Hecht: „lauert versteckt“\n– übrig: „Maul oben“ (zum Beispiel Rotfeder), „spindelförmig“ (zum Beispiel Makrele). Meint ein Kind, der Hecht sei auch spindelförmig: gelten lassen, er ist lang.\nAuftragskarten\n– A: „Ich lebe in einem Fluss. Mein Futter suche ich am Boden zwischen den Steinen.“\n– B: „Ich warte versteckt zwischen Pflanzen am Ufer. Kommt ein kleiner Fisch, schnappe ich zu.“\n– C: „Ich lebe im weiten Meer und schwimme ohne Pause lange Strecken.“\n– D: „Ich hole mir mein Futter gern oben, nahe an der Wasseroberfläche.“\n– Echte Fische dazu: A Barbe, B Hecht, C Makrele, D Rotfeder. Andere gute Lösungen gelten, wenn die Begründung passt.\nDifferenzierung\n– Basis: Hinweiskarten mit Zeichnung, Bauteilebogen zum Ausschneiden und Aufkleben, ein Weil-Satz mit Satzanfang.\n– Erweitert: eigener Umriss ohne Bauteile, Fachwörter zur Maulstellung (nach oben: oberständig, nach vorn: endständig, nach unten: unterständig; an die Tafel schreiben), drei Weil-Sätze und die Frage auf dem Ausweis zu Lauern und Dauerschwimmen.\n– In gemischten Gruppen schreibt, wer möchte; jedes Kind begründet beim Basar mindestens ein Merkmal mündlich.\nSicherheit\n– Scheren am Platz lassen, Klebstoff nicht in den Mund. Stoffreste vorher auf Nadeln prüfen.\nWenn die Zeit knapp wird\n– Fische nur zeichnen statt kleben, beim Basar nur eine Runde.",
+  "material": "Je Kind: Bleistift\nJe Gruppe (8 Dreiergruppen): 1 Zeichenblatt A3, Schere, Kleber, Buntstifte, Stoffreste und Buntpapier\nFotos aus dem Thema Fische: Barbe, Hecht, Makrele, Rotfeder, Schleie\nTimer",
+  "notizen": "Plan B\n– Zeit knapp: Fische nur zeichnen statt kleben, beim Basar nur eine Runde.\nErwartete Ergebnisse\n– Zuordnung zu den Fotos: A Scholle: flach. B Barbe: Barteln, Maul unten. C Hecht: lauert. Übrig: Maul oben und spindelförmig. Nennt ein Kind den Hecht auch spindelförmig, gilt das, er ist lang.\n– Passende echte Fische zu den Aufträgen: A Barbe, B Hecht, C Makrele, D Rotfeder. Andere Lösungen gelten, wenn die Begründung passt.\nSicherheit\n– Scheren am Platz lassen, Klebstoff nicht in den Mund.\nOrganisation\n– Die Seite mit den Bauteilen bekommen nur Gruppen, die sie brauchen.\n– Färbung ist frei und zählt nicht als Beweis.\n– Jedes Kind begründet beim Basar mindestens ein Merkmal mündlich.",
   "sachanalyse": "Körperbau als Hinweis\n– Torpedo- oder spindelförmig und schnell sind zum Beispiel Atlantischer Lachs, Bachforelle, Makrele und Zander [[tpw 130–151]]\n– Die Maulstellung ist verschieden: oberständig bei Moderlieschen und Rotfeder, endständig bei Rotauge und Döbel, unterständig bei Barbe und Dorsch [[tpw 130–151]]\n– Barteln sind Bartfäden am Maul, die zum Beispiel Barbe, Bachschmerle und Wels haben [[tpw 130–151]]\n– Bei Plattfischen wie der Scholle liegen beide Augen auf einer Körperseite [[tpw 150–151]]\n– Frisch geschlüpfte Larven der Scholle sind noch symmetrisch, erst später werden sie zum Plattfisch [[tpw 150–151]]\n– Die Makrele hat keine Schwimmblase und muss unentwegt schwimmen [[tpw 146–147]]\nNahrung und Jagd\n– Der Hecht steht versteckt in Ufernähe und stößt blitzschnell zu [[tpw 132–133]]\n– Grundfische suchen den Gewässerboden nach Nahrung ab, dazu gehören auch Barbe und Bachschmerle [[tpw 130–151]]\n– Die Rotfeder ernährt sich als einzige einheimische Art überwiegend von Pflanzen [[tpw 130–151]]\n– Friedfische fressen Pflanzen und Kleintiere, anders als Raubfische [[spfried]]",
   "lernvoraussetzungen": "Die Kinder kennen die Körperteile Maul, Auge und Flosse aus dem Alltag oder dem Unterricht. Sie haben schon einmal Merkmale an Tierbildern beschrieben. Das Arbeiten in Dreiergruppen mit festen Aufgaben und das Ausschneiden sind bekannt.",
   "lv": {
@@ -369,7 +390,7 @@
      "t": "Alle Fische sehen ungefähr gleich aus."
     },
     {
-     "t": "Die Fäden am Maul sind wie bei einer Katze nur Schmuck."
+     "t": "Die Fäden am Maul sind ein Bart wie bei Menschen."
     },
     {
      "t": "Plattfische sind von Anfang an flach.",
@@ -406,7 +427,211 @@
    "Der Schüler kann in der Gruppe zu einer Auftragskarte passend einen Fantasiefisch gestalten.",
    "Der Schüler kann im Forscherausweis mit „weil“ die Merkmale des erfundenen Fisches begründen.",
    "Der Schüler kann am Foto des passenden echten Fisches nachvollziehbar den eigenen Fisch mit dem echten vergleichen."
-  ]
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Hinweiskarten für die Gruppen",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 8,
+    "liste": [
+     {
+      "v": "flach, beide Augen auf einer Seite",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 120\" fill=\"none\" stroke=\"black\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"%3E%3Cellipse cx=\"90\" cy=\"60\" rx=\"65\" ry=\"45\"/%3E%3Cpath d=\"M155 60 L185 40 L182 60 L185 80 Z\"/%3E%3Ccircle cx=\"55\" cy=\"45\" r=\"7\" fill=\"black\"/%3E%3Ccircle cx=\"68\" cy=\"68\" r=\"7\" fill=\"black\"/%3E%3Cpath d=\"M10 112 H190\"/%3E%3C/svg%3E"
+     },
+     {
+      "v": "Barteln: Bartfäden am Maul",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 120\" fill=\"none\" stroke=\"black\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"%3E%3Cpath d=\"M30 55 Q80 15 145 50 L175 30 L170 55 L175 80 L145 60 Q80 90 30 55 Z\"/%3E%3Ccircle cx=\"58\" cy=\"45\" r=\"5\" fill=\"black\"/%3E%3Cpath d=\"M36 62 q-8 22 -18 30 M46 66 q-4 24 -10 34\"/%3E%3C/svg%3E"
+     },
+     {
+      "v": "Maul unten (unterständig)",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 120\" fill=\"none\" stroke=\"black\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"%3E%3Cpath d=\"M30 60 Q80 15 145 55 L175 32 L170 60 L175 88 L145 65 Q80 105 30 60 Z\"/%3E%3Ccircle cx=\"55\" cy=\"50\" r=\"5\" fill=\"black\"/%3E%3Cpath d=\"M33 66 L52 72\"/%3E%3Cpath d=\"M28 95 v18 M28 113 l-6 -8 M28 113 l6 -8\"/%3E%3C/svg%3E"
+     },
+     {
+      "v": "lauert versteckt am Ufer, stößt blitzschnell zu",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 120\" fill=\"none\" stroke=\"black\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"%3E%3Cpath d=\"M30 70 Q90 45 150 66 L175 52 L172 70 L175 88 L150 74 Q90 95 30 70 Z\"/%3E%3Ccircle cx=\"55\" cy=\"66\" r=\"4\" fill=\"black\"/%3E%3Cpath d=\"M22 115 Q30 70 20 20 M40 115 Q34 90 44 75 M165 115 Q175 70 162 15 M185 115 Q180 60 190 30\"/%3E%3C/svg%3E"
+     },
+     {
+      "v": "Maul oben (oberständig)",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 120\" fill=\"none\" stroke=\"black\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"%3E%3Cpath d=\"M30 60 Q80 15 145 55 L175 32 L170 60 L175 88 L145 65 Q80 105 30 60 Z\"/%3E%3Ccircle cx=\"55\" cy=\"50\" r=\"5\" fill=\"black\"/%3E%3Cpath d=\"M31 56 L50 46\"/%3E%3Cpath d=\"M28 30 v-20 M28 10 l-6 8 M28 10 l6 8\"/%3E%3C/svg%3E"
+     },
+     {
+      "v": "spindelförmig: schwimmt schnell und viel",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 120\" fill=\"none\" stroke=\"black\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"%3E%3Cpath d=\"M30 60 Q80 15 145 55 L175 32 L170 60 L175 88 L145 65 Q80 105 30 60 Z\"/%3E%3Ccircle cx=\"55\" cy=\"50\" r=\"5\" fill=\"black\"/%3E%3Cpath d=\"M188 45 H197 M188 60 H199 M188 75 H197\"/%3E%3C/svg%3E"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Hinweiskarten für die Tafel",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "flach, beide Augen auf einer Seite",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 120\" fill=\"none\" stroke=\"black\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"%3E%3Cellipse cx=\"90\" cy=\"60\" rx=\"65\" ry=\"45\"/%3E%3Cpath d=\"M155 60 L185 40 L182 60 L185 80 Z\"/%3E%3Ccircle cx=\"55\" cy=\"45\" r=\"7\" fill=\"black\"/%3E%3Ccircle cx=\"68\" cy=\"68\" r=\"7\" fill=\"black\"/%3E%3Cpath d=\"M10 112 H190\"/%3E%3C/svg%3E"
+     },
+     {
+      "v": "Barteln: Bartfäden am Maul",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 120\" fill=\"none\" stroke=\"black\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"%3E%3Cpath d=\"M30 55 Q80 15 145 50 L175 30 L170 55 L175 80 L145 60 Q80 90 30 55 Z\"/%3E%3Ccircle cx=\"58\" cy=\"45\" r=\"5\" fill=\"black\"/%3E%3Cpath d=\"M36 62 q-8 22 -18 30 M46 66 q-4 24 -10 34\"/%3E%3C/svg%3E"
+     },
+     {
+      "v": "Maul unten (unterständig)",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 120\" fill=\"none\" stroke=\"black\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"%3E%3Cpath d=\"M30 60 Q80 15 145 55 L175 32 L170 60 L175 88 L145 65 Q80 105 30 60 Z\"/%3E%3Ccircle cx=\"55\" cy=\"50\" r=\"5\" fill=\"black\"/%3E%3Cpath d=\"M33 66 L52 72\"/%3E%3Cpath d=\"M28 95 v18 M28 113 l-6 -8 M28 113 l6 -8\"/%3E%3C/svg%3E"
+     },
+     {
+      "v": "lauert versteckt am Ufer, stößt blitzschnell zu",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 120\" fill=\"none\" stroke=\"black\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"%3E%3Cpath d=\"M30 70 Q90 45 150 66 L175 52 L172 70 L175 88 L150 74 Q90 95 30 70 Z\"/%3E%3Ccircle cx=\"55\" cy=\"66\" r=\"4\" fill=\"black\"/%3E%3Cpath d=\"M22 115 Q30 70 20 20 M40 115 Q34 90 44 75 M165 115 Q175 70 162 15 M185 115 Q180 60 190 30\"/%3E%3C/svg%3E"
+     },
+     {
+      "v": "Maul oben (oberständig)",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 120\" fill=\"none\" stroke=\"black\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"%3E%3Cpath d=\"M30 60 Q80 15 145 55 L175 32 L170 60 L175 88 L145 65 Q80 105 30 60 Z\"/%3E%3Ccircle cx=\"55\" cy=\"50\" r=\"5\" fill=\"black\"/%3E%3Cpath d=\"M31 56 L50 46\"/%3E%3Cpath d=\"M28 30 v-20 M28 10 l-6 8 M28 10 l6 8\"/%3E%3C/svg%3E"
+     },
+     {
+      "v": "spindelförmig: schwimmt schnell und viel",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 120\" fill=\"none\" stroke=\"black\" stroke-width=\"4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"%3E%3Cpath d=\"M30 60 Q80 15 145 55 L175 32 L170 60 L175 88 L145 65 Q80 105 30 60 Z\"/%3E%3Ccircle cx=\"55\" cy=\"50\" r=\"5\" fill=\"black\"/%3E%3Cpath d=\"M188 45 H197 M188 60 H199 M188 75 H197\"/%3E%3C/svg%3E"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Auftragskarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 2,
+    "liste": [
+     {
+      "v": "A  Ich lebe in einem Fluss. Mein Futter suche ich am Boden zwischen den Steinen.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "B  Ich warte versteckt zwischen Pflanzen am Ufer. Kommt ein kleiner Fisch, schnappe ich zu.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "C  Ich lebe im weiten Meer und schwimme ohne Pause lange Strecken.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "D  Ich hole mir mein Futter gern oben, nahe an der Wasseroberfläche.",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Auftragskarten für die Tafel",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "A  Ich lebe in einem Fluss. Mein Futter suche ich am Boden zwischen den Steinen.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "B  Ich warte versteckt zwischen Pflanzen am Ufer. Kommt ein kleiner Fisch, schnappe ich zu.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "C  Ich lebe im weiten Meer und schwimme ohne Pause lange Strecken.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "D  Ich hole mir mein Futter gern oben, nahe an der Wasseroberfläche.",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Euer Fisch zieht um",
+   "min": 6,
+   "soz": [
+    "ga",
+    "kl"
+   ],
+   "ort": "Tischgruppen",
+   "methoden": [
+    "Unterrichtsgespräch",
+    "Think-Pair-Share"
+   ],
+   "tz": [
+    4
+   ],
+   "lehrer": "Sagt: „Euer Fisch muss umziehen: Er bekommt die nächste Auftragskarte. Welches Merkmal hilft ihm dort noch, welches nicht? Entscheidet und begründet.“\nLässt zwei Gruppen berichten.",
+   "kinder": "Lesen die neue Karte, zeigen auf ein Merkmal und begründen, zum Beispiel „Im Meer ohne Pause nützt die Walzenform nichts, er braucht eine Spindelform“.",
+   "medien": [
+    {
+     "typ": "karten",
+     "ref": "k3",
+     "name": "Auftragskarten"
+    },
+    {
+     "typ": "frei",
+     "name": "die gebastelten Fische"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn der Basar früh endet. Derselbe Körper wird an einem anderen Ort geprüft: So zeigt sich, dass ein Merkmal nicht an sich gut ist, sondern zu einer Lebensweise passt."
+  },
+  "vorher": [
+   {
+    "t": "Fotos von Barbe, Hecht, Makrele, Rotfeder und Schleie zum Zeigen bereitlegen",
+    "tage": 3
+   },
+   {
+    "t": "Hinweiskarten und Auftragskarten drucken und schneiden",
+    "tage": 2
+   },
+   {
+    "t": "Blatt „Fische lesen“ 24-mal (farbig) und den Forscherausweis 8-mal drucken, die Seite mit den Bauteilen 4-mal",
+    "tage": 1
+   },
+   {
+    "t": "Scheren, Kleber, Stifte, Stoffreste auf Tabletts verteilen, Stoffreste auf Nadeln prüfen",
+    "tage": 1
+   }
+  ],
+  "dida": {
+   "exemplar": "Maul, Körperform und Barteln stehen für den allgemeinen Zusammenhang von Bau und Lebensweise bei Tieren. Wer ihn am Fisch gelesen hat, kann auch beim Vogelschnabel oder bei Pfoten fragen, wozu eine Form taugt.",
+   "gegenwart": "Drittklässler zeichnen „den Fisch“ meist als eine einzige Form mit Schwanzflosse. Aquarium, Angelteich oder Fischtheke zeigen ihnen aber sehr verschiedene Körper. Das Erfinden knüpft an ihre Lust an Fantasietieren an und bindet sie an Gründe.",
+   "zukunft": "Vom Merkmal auf die Lebensweise zu schließen und umgekehrt ist die Denkweise, mit der später Anpassungen in anderen Lebensräumen untersucht werden. Dass ein solcher Schluss eine Vermutung bleibt, gehört schon dazu.",
+   "struktur": "Lebensort und Nahrung stellen Anforderungen, der Körper beantwortet sie: flach für den Boden, Maul unten für Futter am Grund, lauern für den Hecht, Ausdauer für die Makrele. Kein Merkmal gehört nur zu einem Zweck, und derselbe Zweck kann verschieden gelöst werden.",
+   "zugang": "Fotos ohne Namen verlangen Hinschauen statt Erinnern. Beim Erfinden dreht sich die Richtung um: Die Lebensweise ist gegeben, der Körper muss dazu gebaut werden. Das Raten beim Basar zeigt, ob andere die Entscheidung ablesen können.",
+   "bildung": "Die Kinder erfahren, dass die Vielfalt der Fischkörper nicht beliebig ist, sondern mit dem Leben der Tiere zusammenhängt. Über sich selbst erfahren sie, dass sie eigene Ideen entwerfen und vor anderen mit Gründen vertreten können.",
+   "reduktion": "Ausgewählt sind Form, Maulstellung, Barteln und Jagdweise. Flossenfunktionen, Schwimmblase, Kiemen und Färbung bleiben am Rand. „Körper verrät Lebensweise“ ist eine Verkürzung. Darum heißt es durchweg Hinweis, und die Makrele ohne Schwimmblase wird nur erzählt.",
+   "lernaufgabe": "„Erfindet einen Fisch, dem man ansieht, wo er lebt und wie er sein Futter bekommt.“ Die Aufgabe hat viele Lösungen, aber jede muss sich prüfen lassen: Andere Kinder raten am Körper die Auftragskarte.",
+   "methodik": "Gelesen wird vor dem Gestalten, weil die Hinweiskarten erst an echten Fotos Bedeutung bekommen. Echte Vergleichsfische erscheinen nach dem Basar, sonst würden sie abgemalt. Dreiergruppen mit festen Aufgaben halten alle am Material. Der Basar läuft gleichzeitig statt als lange Reihe von Vorträgen.",
+   "diff": "Alle lesen die Fotos, bauen mit und begründen beim Basar. Basis klebt fertige Bauteile und nutzt den Satzanfang. Erweitert entwirft den Umriss selbst, verwendet die Fachwörter und vergleicht Lauern mit Dauerschwimmen. Wer beim Ordnen der Hinweiskarten sicher begründet, bekommt keinen Bauteilebogen.",
+   "schwierig": "Gruppen basteln einen schönen Fisch ohne Bezug zur Karte: bei jedem Teil fragen „Wozu braucht er das?“. „Weil er das hat“ statt einer Begründung: den Satzbau mit der Lebensweise vorsprechen. Beim Basar raten Kinder ins Blaue: erst den Beweis am Fisch zeigen lassen, dann den Buchstaben.",
+   "momente": "Beim ersten Blatt: Nennt das Kind ein sichtbares Merkmal oder nur den Lebensort? In der Werkstatt: Wird ein Bauteil gegen ein anderes getauscht, weil es nicht passt? Beim Basar: Führt die ratende Gruppe einen Beweis am Körper an?"
+  }
  },
  "blaetter": [
   {
@@ -415,7 +640,8 @@
    "s": {
     "titel": "Fische lesen: Was verrät der Körper?",
     "groesse": 13,
-    "lin": "4"
+    "lin": "4",
+    "klasse": "3"
    },
    "bs": [
     {
@@ -428,7 +654,7 @@
     {
      "src": "bilder/sachunterricht/tpw/fische/scholle.webp",
      "ratio": 0.42,
-     "breite": 55,
+     "breite": 40,
      "align": "mitte",
      "rahmen": false,
      "unter": "Fisch A",
@@ -436,16 +662,16 @@
     },
     {
      "anw": "Fisch A lebt … Sein Futter …",
-     "loesung": "Beispiel: am Meeresboden, er liegt flach. (Scholle)",
+     "loesung": "Zum Beispiel: am Boden, denn er ist ganz flach. Sein Futter sucht er vermutlich dort. (Scholle)",
      "niveau": 0,
-     "z": 1,
+     "z": 2,
      "lin": "",
      "typ": "aufgabe"
     },
     {
      "src": "bilder/sachunterricht/tpw/fische/barbe.webp",
      "ratio": 0.42,
-     "breite": 55,
+     "breite": 40,
      "align": "mitte",
      "rahmen": false,
      "unter": "Fisch B",
@@ -453,16 +679,16 @@
     },
     {
      "anw": "Fisch B lebt … Sein Futter …",
-     "loesung": "Beispiel: Er sucht sein Futter am Boden. (Barbe)",
+     "loesung": "Zum Beispiel: am Grund eines Flusses. Sein Futter sucht er am Boden, mit den Barteln am Maul. (Barbe)",
      "niveau": 0,
-     "z": 1,
+     "z": 2,
      "lin": "",
      "typ": "aufgabe"
     },
     {
      "src": "bilder/sachunterricht/tpw/fische/hecht.webp",
      "ratio": 0.42,
-     "breite": 55,
+     "breite": 40,
      "align": "mitte",
      "rahmen": false,
      "unter": "Fisch C",
@@ -470,9 +696,9 @@
     },
     {
      "anw": "Fisch C lebt … Sein Futter …",
-     "loesung": "Beispiel: Er lauert und schnappt zu. (Hecht)",
+     "loesung": "Zum Beispiel: zwischen Pflanzen am Ufer. Er lauert und schnappt blitzschnell zu. (Hecht)",
      "niveau": 0,
-     "z": 1,
+     "z": 2,
      "lin": "",
      "typ": "aufgabe"
     }
@@ -484,12 +710,13 @@
    "s": {
     "titel": "Forscherausweis für unseren Fisch",
     "groesse": 13,
-    "lin": "4"
+    "lin": "4",
+    "klasse": "3"
    },
    "bs": [
     {
      "anw": "Name unseres Fisches:",
-     "loesung": "frei",
+     "loesung": "(frei erfunden)",
      "niveau": 0,
      "z": 1,
      "lin": "",

@@ -1,0 +1,685 @@
+{
+ "thema": "sachunterricht/pubertaet",
+ "titel": "Kakaohände und frische Socken: Der Pflegekoffer wird erklärt",
+ "kurz": "Die Kinder waschen Kakaocreme von den Händen, erklären sich gegenseitig Pflegedinge und überlegen, warum ältere Kinder öfter duschen.",
+ "klasse": "2",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Die Bedeutung der Körperpflege erklären und dabei berücksichtigen, dass sich der Körper beim Älterwerden verändert",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "selbst"
+   ],
+   "quelle": {
+    "id": "th26-s-5",
+    "t": "die Bedeutung der Körperhygiene für die Gesunderhaltung erklären."
+   }
+  },
+  "kinderziel": "Heute erklären wir, wie wir uns sauber halten und was sich ändert, wenn man größer wird.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "beim Versuch zu zweit",
+     "mass": "genau",
+     "inhalt": "die drei Papiere nach trockenem Wischen, Wasser und Seife",
+     "op": "vergleichen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit den Wörtern „viel“, „weniger“, „weg“",
+     "erw": "mit einer Vermutung, warum Wasser allein nicht reicht"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit dem Gegenstand der Gruppe",
+     "mass": "in drei Sätzen",
+     "inhalt": "",
+     "op": "erklären",
+     "nach": "wofür man den Gegenstand braucht"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit den begonnenen Sätzen auf der Satzkarte",
+     "erw": "ohne Satzkarte und mit einer Antwort auf eine Nachfrage"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "beim Vormachen in der Erklärrunde",
+     "mass": "richtig",
+     "inhalt": "die Handhabung eines Pflegedings",
+     "op": "darstellen"
+    },
+    "th": [
+     "methode",
+     "selbst"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit einer Handlung und einem Satz",
+     "erw": "mit allen Schritten in der richtigen Reihenfolge"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Beispiel eines großen Bruders",
+     "mass": "sachlich",
+     "inhalt": "",
+     "op": "begründen",
+     "nach": "warum ältere Kinder öfter duschen und die Kleidung wechseln"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satz „Er schwitzt mehr, darum …“",
+     "erw": "mit einer Reihenfolge für die Pflege nach dem Sport"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "zu zweit auf einer Tippkarte",
+     "mass": "mit Bild und kurzem Satz",
+     "inhalt": "einen Tipp zur Körperpflege",
+     "op": "formulieren"
+    },
+    "th": [
+     "selbst",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit einem Bild und einem Wort von den Wortkarten",
+     "erw": "mit einem Satz mit „weil“"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Darf ich dir die Hand geben?",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Vormachen",
+     "Kreisgespräch"
+    ],
+    "tz": [],
+    "lehrer": "Hat vorher etwas Creme und Kakao auf der Hand verrieben, aber versteckt die Hand hinter dem Rücken.\nStreckt einem freiwilligen Kind die Hand entgegen und wartet.\nFragt: „Was würdest du jetzt tun?“\nSagt: „Meine Hand sieht nach Schmutz aus. Wie bekommen wir sie wieder sauber? Wir probieren es selbst.“",
+    "kinder": "Lachen oder weichen zurück und sagen: „Erst waschen!“\nVermuten: „Mit Wasser“, „Mit Seife“, „Mit einem Tuch“.\nNennen, wann sie sich waschen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Creme und Kakao für die Hand der Lehrkraft"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Regeln und Sätze"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Regeln und Sätze"
+     }
+    ],
+    "kommentar": "Die Kakaohand stellt ein Problem, das jedes Kind sofort versteht, ohne über den Körper eines Kindes zu sprechen."
+   },
+   {
+    "phase": "Versuch: Trocken, Wasser, Seife",
+    "min": 18,
+    "soz": [
+     "pa"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Versuch",
+     "Beobachten"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Gibt je Tisch Creme, Kakao, Papiertücher, Seife, 2 Schüsseln Wasser und die drei Feldkarten.\nSagt: „Drei Hände bekommen den gleichen Klecks Creme mit Kakao. Wer nicht möchte oder empfindliche Haut hat, nimmt einen Einmalhandschuh.“\nRegel für einen fairen Vergleich: „Jede Hand wird gleich lang gerieben. Zählt bis 20.“\nHand 1: nur mit einem Tuch wischen. Hand 2: in Wasser reiben. Hand 3: mit Wasser und Seife reiben.\n„Dann tupft jede Hand mit einem neuen Tuch ab. Dieses Prüftuch zeigt, was noch auf der Haut war. Legt es auf die passende Feldkarte.“\nFragt: „Welches Prüftuch ist am saubersten? Warum?“",
+    "kinder": "Rühren Creme und Kakao an und geben auf drei Hände einen gleich großen Klecks.\nBehandeln jede Hand auf ihre Art und zählen bis 20.\nTupfen mit je einem neuen Prüftuch ab und legen die Tücher auf die Feldkarten.\nBeschreiben: „Trocken bleibt viel Braunes“, „Mit Wasser ist es noch fettig“, „Mit Seife ist fast alles weg“.\nWaschen am Ende alle Hände mit Seife und räumen auf.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Tisch: Creme, Kakao, Papiertücher, Seife, 2 Schüsseln, Handtuch"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Feldkarten Versuch"
+     }
+    ],
+    "kommentar": "Gleicher Klecks und gleiche Zeit machen den Vergleich fair. Die Prüftücher halten fest, was auf der Haut blieb, ohne dass es jemand behaupten muss.",
+    "auftrag": [
+     "18 Minuten",
+     "Vergleicht an drei Händen, was trockenes Wischen, Wasser und Seife schaffen.",
+     "Zu zweit, drei von vier Händen",
+     "Feldkarten trocken, Wasser, Seife",
+     "Fertig, wenn drei Prüftücher liegen und alle Hände sauber sind.",
+     "Seht euch die Tücher des Nachbarpaares an.",
+     "Versuch Kakaohände"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Führen die Schritte mit der Lehrkraft aus und zeigen auf das Prüftuch, auf dem am meisten ist."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Erklären, warum alle Hände gleich lang gerieben werden, und vermuten, warum Wasser die Creme schlecht löst."
+     }
+    ]
+   },
+   {
+    "phase": "Der Pflegekoffer: Experten werden",
+    "min": 14,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Lernwerkstatt"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Öffnet den Koffer. Jede der sechs Gruppen zieht einen Gegenstand.\nGibt die Satzkarten und zeigt, wie man eine Erklärung übt: ein Kind zeigt, eines spricht, eines fragt, eines prüft.\nGeht herum und fragt: „Wann braucht man das?“, „Warum hilft es?“\nZur Haarbürste sagt sie: „Jeder bürstet nur sich selbst oder die Puppe.“",
+    "kinder": "Probieren den Gegenstand aus, zum Beispiel falten die Socken, wringen den Waschlappen aus.\nBilden gemeinsam die Sätze: „Das ist …“, „Ich brauche es, wenn …“, „Es hilft, weil …“\nÜben zweimal und verteilen die Rollen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Koffer mit 6 Gegenständen, 1 Puppe, Schüssel Wasser"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Pflegedinge"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Satzkarten Erklären"
+     }
+    ],
+    "kommentar": "Beim Erklären müssen die Kinder selbst den Nutzen finden. Die Rollen geben jedem in der Gruppe eine Aufgabe.",
+    "auftrag": [
+     "14 Minuten",
+     "Bereitet eine Erklärung zu eurem Gegenstand vor.",
+     "In der Vierergruppe: zeigen, sprechen, fragen, prüfen",
+     "Satzkarten, Bildkarte",
+     "Fertig, wenn ihr eure drei Sätze zweimal geübt habt.",
+     "Ein Kind aus der Gruppe prüft mit den Sätzen.",
+     "Vorbereitung der Erklärrunde"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Ein Kind zeigt die Handhabung und sagt einen Satz von der Satzkarte."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Ein Kind sagt alle drei Sätze frei und überlegt eine Nachfrage für die anderen."
+     }
+    ]
+   },
+   {
+    "phase": "Bewegungspause: Waschstraße",
+    "min": 4,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Bewegungspause"
+    ],
+    "tz": [],
+    "lehrer": "Sagt an: „Hände waschen“, „Haare bürsten“, „Zähne putzen“, „Socken wechseln“. Alle machen die Bewegung vor sich in der Luft.",
+    "kinder": "Spielen die Bewegungen mit und bleiben an ihrem Platz.",
+    "medien": [],
+    "kommentar": "Kurz bewegen, damit die Erklärrunde konzentriert beginnen kann."
+   },
+   {
+    "phase": "Die Erklärrunde",
+    "min": 18,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Präsentation",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Ruft die Gruppen nacheinander auf, je etwa 2 Minuten.\nGibt dem Publikum die Aufgabe: „Zeigt Daumen, wenn ihr verstanden habt. Die Gruppe, die als Nächste kommt, stellt eine Frage.“\nErgänzt Wichtiges, zum Beispiel: „Ein Taschentuch wirft man nach dem Benutzen weg und wäscht danach die Hände.“",
+    "kinder": "Zeigen den Gegenstand, machen die Handhabung vor und sprechen ihre Sätze.\nStellen Fragen: „Wie oft wechselst du Socken?“\nHören zu und zeigen mit dem Daumen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "die sechs Pflegedinge"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Satzkarten Erklären"
+     }
+    ],
+    "kommentar": "Jede Gruppe ist einmal Lehrende. Die feste Fragepflicht hält die Zuhörer aktiv."
+   },
+   {
+    "phase": "Zeitsprung: Mein großer Bruder",
+    "min": 8,
+    "soz": [
+     "kl",
+     "pa"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Erzählen",
+     "Think-Pair-Share"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Erzählt die kurze Geschichte von Jonas vom Vorlesezettel.\nFragt: „Warum wohl duscht Jonas jetzt öfter?“ Zuerst zu zweit reden.\nZeigt ein Deo, ohne zu sprühen, und sagt: „Manche Jugendliche benutzen das. Es ersetzt das Waschen nicht.“\nFragt: „Was würdest du nach dem Sport tun, und in welcher Reihenfolge?“",
+    "kinder": "Vermuten: „Weil er schwitzt“, „Weil er Sport macht.“\nLernen: Wenn man älter wird, schwitzt man anders, und dann riecht man stärker.\nOrdnen: waschen, abtrocknen, frische Kleidung anziehen.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Regeln und Sätze"
+     },
+     {
+      "typ": "frei",
+      "name": "1 Deostift, geschlossen"
+     }
+    ],
+    "kommentar": "Der Sprung zu einem älteren Kind nimmt den Druck, über sich selbst zu sprechen. Die Pubertät wird nicht benannt, nur als Älterwerden vorbereitet."
+   },
+   {
+    "phase": "Mein Tipp für die Turnbeutelecke",
+    "min": 10,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Schreiben"
+    ],
+    "tz": [
+     5
+    ],
+    "lehrer": "Gibt jedem Paar eine leere Karte. Hängt die Wortkarten an.\nSagt: „Malt einen Tipp für die Turnbeutelecke und schreibt dazu einen Satz.“\nLäuft herum und liest mit.",
+    "kinder": "Malen eine Pflegehandlung und schreiben den Satz.\nWer fertig ist, liest ihn dem Nachbarpaar vor.\nHängen die Karte an die Pinnwand.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Tippkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k6",
+      "name": "Wortkarten zum Schreiben"
+     },
+     {
+      "typ": "frei",
+      "name": "Buntstifte, Pinnwand in der Turnbeutelecke"
+     }
+    ],
+    "kommentar": "Der Tipp bleibt im Alltag sichtbar. Malen und ein Satz passen zum Schreibstand in Klasse 2.",
+    "auftrag": [
+     "10 Minuten",
+     "Gestaltet zu zweit eine Tippkarte.",
+     "Zu zweit",
+     "Wortkarten und Bildkarten",
+     "Fertig, wenn Bild und Satz auf der Karte sind.",
+     "Lest euren Satz einem anderen Paar vor.",
+     "Tippkarte"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Malen das Bild und schreiben ein Wort von den Wortkarten dazu."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Schreiben einen Satz mit „weil“."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Was nehme ich mit?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Daumenprobe"
+    ],
+    "tz": [
+     4,
+     5
+    ],
+    "lehrer": "Legt drei Prüftücher noch einmal in die Mitte: „Was hat Seife gemacht?“\nLässt reihum einen Satz sagen: „Mein Tipp ist …“, wer mag.\nDaumenprobe: „Ich weiß, warum ältere Kinder öfter duschen.“\nSagt: „Fragen zum Körper darfst du mir auch leise allein stellen.“",
+    "kinder": "Antworten: „Mit Seife geht es besser.“\nSagen ihren Tipp oder geben weiter.\nZeigen mit dem Daumen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "die Tücher aus dem Versuch, die Tippkarten"
+     }
+    ],
+    "kommentar": "Der Rückgriff auf den Versuch sichert das Ergebnis. Das Angebot, allein zu fragen, hält die Tür für persönliche Anliegen offen."
+   }
+  ],
+  "sachanalyse": "Pflege und Älterwerden\n– Häufigeres Duschen und ein Deo gehören für viele Jugendliche zum Alltag [[bioel]]\n– Zu den Veränderungen bei Mädchen und Jungen zählt auch Schweißgeruch [[gbpu]]\n– Hinter den Veränderungen stehen Botenstoffe und Geschlechtshormone [[gbpu]]\n– Pickel kommen bei fast allen irgendwann vor [[iqak]]\n– Die Pubertät beginnt bei Mädchen etwa um das 9., bei Jungen um das 11. Lebensjahr, bei manchen früher oder später [[iqpu]]\nUmgang in der Klasse\n– Die Frage, ob alles am eigenen Körper normal ist, kommt häufig auf [[bioel]]\n– Persönliches soll nicht weitererzählt und niemand ausgelacht werden [[bzgm29 11]]\n– Über Ziel, Inhalt und Formen der Sexualerziehung werden die Eltern unterrichtet [[thschg 46]]",
+  "material": "Je Tisch (6): 1 parfümfreie Handcreme, 1 Schälchen reiner Kakao, 1 Stück Seife, 2 Schüsseln mit lauwarmem Wasser, 1 Eimer für Schmutzwasser, 1 Handtuch, etwa 20 Papiertücher\nPflegekoffer: 1 Seife, 1 Waschlappen, 1 frisches T-Shirt, 1 Paar Socken, 1 Haarbürste, 1 Päckchen Taschentücher\n1 Puppe, 1 Deostift (nur zeigen), Einmalhandschuhe, Pinnwand, Buntstifte, Schüssel Wasser für die Erklärrunde",
+  "notizen": "Plan B\n– Die Tücher unterscheiden sich kaum: gemeinsam auf die Haut schauen und mit dem Finger prüfen, wo sie noch glatt ist. Offen sagen, dass der Versuch nicht immer deutlich wird.\n– Die Zeit wird knapp: Erklärrunde auf 1,5 Minuten je Gruppe kürzen, Tippkarte nur malen.\nErwartete Ergebnisse\n– Trocken bleibt am meisten, mit Wasser bleibt ein fettiger Rest, mit Seife geht fast alles weg.\nSicherheit\n– Allergien und empfindliche Haut vorher klären, parfümfreie Creme, nicht auf wunde Stellen.\n– Kakao und Creme nicht in Augen und Mund. Verschüttetes Wasser sofort wischen.\n– Bürsten nie teilen, Deo nicht sprühen.\nOrganisation\n– Über Geruch oder Sauberkeit einzelner Kinder wird nie gesprochen.",
+  "lernvoraussetzungen": "Die Kinder waschen sich die Hände selbstständig, können kurze Sätze lesen und schreiben und in Vierergruppen arbeiten. Ein Versuch zu zweit ist nicht neu.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Hände selbst waschen und abtrocknen",
+     "kb": "selbst",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "in kurzen Sätzen erklären",
+     "kb": "sach",
+     "tz": [
+      2,
+      4
+     ]
+    },
+    {
+     "t": "nacheinander Schritte ausführen",
+     "kb": "methode",
+     "tz": [
+      1,
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Wasser allein macht alles sauber."
+    },
+    {
+     "t": "Deo ersetzt das Waschen."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Satzkarten und Bild für Kinder, die noch unsicher sprechen",
+     "art": "diff"
+    },
+    {
+     "t": "Nachfragen und Reihenfolgen für schnelle Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Die Wörter Seife, schwitzen, frisch, riechen vorsprechen",
+     "art": "sprache"
+    },
+    {
+     "t": "Eltern informieren und Allergien abfragen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Eltern über die Stunde informieren und nach Allergien und empfindlicher Haut fragen",
+    "tage": 14
+   },
+   {
+    "t": "Versuch mit drei Händen ausprobieren: Trocken gewischt und nur Wasser müssen sichtbare Reste lassen, Seife deutlich weniger. Sonst mehr Creme nehmen.",
+    "tage": 3
+   },
+   {
+    "t": "Koffer packen, Karten drucken und schneiden",
+    "tage": 1
+   },
+   {
+    "t": "Lauwarmes Wasser holen und die Tische mit Schüsseln und Tüchern decken",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Feldkarten Versuch",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 12,
+    "liste": [
+     {
+      "v": "trocken gewischt",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" fill=\"none\" stroke=\"%23222\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"%3E%3Cpath d=\"M20 20h60v62l-10-6-10 6-10-6-10 6-10-6-10 6zM30 35h40M30 50h40\"/%3E%3C/svg%3E"
+     },
+     {
+      "v": "nur Wasser",
+      "r": "",
+      "bild": "zeichen:wasser"
+     },
+     {
+      "v": "Wasser und Seife",
+      "r": "",
+      "bild": "zeichen:waschen"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Pflegedinge",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Seife",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" fill=\"none\" stroke=\"%23222\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"%3E%3Crect x=\"18\" y=\"40\" width=\"64\" height=\"38\" rx=\"16\"/%3E%3Ccircle cx=\"30\" cy=\"24\" r=\"8\"/%3E%3Ccircle cx=\"50\" cy=\"14\" r=\"5\"/%3E%3Ccircle cx=\"66\" cy=\"26\" r=\"9\"/%3E%3C/svg%3E"
+     },
+     {
+      "v": "Waschlappen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" fill=\"none\" stroke=\"%23222\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"%3E%3Cpath d=\"M20 30h55v55H20zM20 45h55M75 30l10-12\"/%3E%3Cpath d=\"M32 60q8-8 16 0t16 0\"/%3E%3C/svg%3E"
+     },
+     {
+      "v": "Frisches T-Shirt",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" fill=\"none\" stroke=\"%23222\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"%3E%3Cpath d=\"M30 15 8 32l12 16 10-7v45h40V41l10 7 12-16-22-17q-5 10-20 10T30 15z\"/%3E%3C/svg%3E"
+     },
+     {
+      "v": "Socken",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" fill=\"none\" stroke=\"%23222\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"%3E%3Cpath d=\"M30 10h24v45l24 14q10 8 0 17t-24 2L30 70zM30 24h24\"/%3E%3C/svg%3E"
+     },
+     {
+      "v": "Haarbürste",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" fill=\"none\" stroke=\"%23222\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"%3E%3Crect x=\"15\" y=\"25\" width=\"70\" height=\"28\" rx=\"10\"/%3E%3Cpath d=\"M50 53v30M24 25v-12M36 25v-12M48 25v-12M60 25v-12M72 25v-12\"/%3E%3C/svg%3E"
+     },
+     {
+      "v": "Taschentuch",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" fill=\"none\" stroke=\"%23222\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"%3E%3Crect x=\"10\" y=\"52\" width=\"80\" height=\"36\" rx=\"10\"/%3E%3Cpath d=\"M36 60h28M38 60 30 14l18 10 8-14 8 16 14-6-14 40\"/%3E%3C/svg%3E"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Satzkarten Erklären",
+    "art": "karten",
+    "gr": "streifen",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Das ist …",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Ich brauche es, wenn …",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Es hilft, weil …",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Meine Frage: Wann benutzt du …?",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Regeln und Sätze",
+    "art": "text",
+    "text": "Regel: Wir lachen niemanden aus. Niemand muss etwas von sich erzählen. Was ein Kind sagt, bleibt hier.\n\nGeschichte:\n„Jonas ist der große Bruder von Ida. Früher hat er nur jeden zweiten Tag geduscht. Jetzt duscht er nach dem Sport sofort und zieht frische Sachen an. Ida wundert sich.“\n\nReihenfolge nach dem Sport: waschen, abtrocknen, frische Kleidung anziehen, Sportsachen lüften oder waschen."
+   },
+   {
+    "id": "k5",
+    "name": "Tippkarten",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 12,
+    "liste": [
+     {
+      "v": "Mein Tipp:",
+      "r": "",
+      "bild": "malen"
+     }
+    ]
+   },
+   {
+    "id": "k6",
+    "name": "Wortkarten zum Schreiben",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Seife",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Hände waschen",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "frische Socken",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "frisches T-Shirt",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Haare bürsten",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "duschen",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   }
+  ],
+  "ziele": [
+   "Der Schüler kann beim Versuch zu zweit genau die drei Papiere nach trockenem Wischen, Wasser und Seife vergleichen.",
+   "Der Schüler kann mit dem Gegenstand der Gruppe in drei Sätzen erklären, wofür man den Gegenstand braucht.",
+   "Der Schüler kann beim Vormachen in der Erklärrunde richtig die Handhabung eines Pflegedings darstellen.",
+   "Der Schüler kann am Beispiel eines großen Bruders sachlich begründen, warum ältere Kinder öfter duschen und die Kleidung wechseln.",
+   "Der Schüler kann zu zweit auf einer Tippkarte mit Bild und kurzem Satz einen Tipp zur Körperpflege formulieren."
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Jonas zieht das alte Shirt an",
+   "min": 5,
+   "soz": [
+    "pa"
+   ],
+   "ort": "Sitzkreis",
+   "methoden": [
+    "Think-Pair-Share"
+   ],
+   "tz": [
+    4
+   ],
+   "lehrer": "Erzählt: „Jonas duscht nach dem Sport. Dann zieht er das verschwitzte T-Shirt wieder an. Reicht das?“\nFragt: „Was würdet ihr Jonas raten? Warum?“",
+   "kinder": "Überlegen zu zweit und antworten: „Nein, das Shirt riecht noch.“\nSagen den Rat in einem Satz mit „weil“.",
+   "medien": [],
+   "kommentar": "Lohnt sich, wenn der Tipp auf den Karten früh fertig ist. Die Kinder verbinden Waschen und frische Kleidung und begründen es an einem neuen Fall."
+  },
+  "dida": {
+   "exemplar": "Die Kakaocreme steht für Schmutz, der fettig auf der Haut haftet. An ihr wird ein Grundsatz der Körperpflege sichtbar: Wie man etwas reinigt, hängt davon ab, was darauf ist, und ein Mittel wie Seife leistet, was Wasser allein schlecht schafft.",
+   "gegenwart": "Zweitklässler waschen sich selbst, oft schnell und nur mit Wasser. Nach dem Sportunterricht, nach dem Essen und vor dem Frühstück begegnen ihnen klebrige Hände und verschwitzte Shirts.",
+   "zukunft": "Aus dem fairen Vergleich wird später das Planen von Versuchen mit nur einer veränderten Bedingung. Der Hinweis auf ältere Kinder bahnt die Stunden zu Pubertät und Hygiene in Klasse 3 und 4 an.",
+   "struktur": "Schmutz, Mittel und Zeit bestimmen das Ergebnis. Beim Menschen kommt hinzu, dass sich mit dem Älterwerden der Schweiß verändert und dann mehr Pflege und frische Kleidung nötig sind. Sauberkeit dient der Gesundheit und dem Wohlfühlen.",
+   "zugang": "Die versteckte Kakaohand macht ohne Worte ein Problem auf, das jedes Kind lösen will. Weil alle an der eigenen Haut arbeiten, ist das Ergebnis spürbar, und Jonas gibt dem Älterwerden eine Person, über die man reden darf.",
+   "bildung": "Die Kinder erfahren, dass sie für ihren Körper selbst sorgen können und dass diese Sorge sich mit dem Wachsen verändert. Sie lernen, Pflege als etwas Normales zu besprechen, ohne andere nach Geruch oder Aussehen zu bewerten.",
+   "reduktion": "Verglichen werden nur drei Reinigungsarten an fettigem Schmutz. Keime, Hautschutz und die Ursache der Seifenwirkung bleiben weg. Gesagt wird, dass Seife fettigen Schmutz lösen hilft, das reicht für die Beobachtung und ist fachlich richtig.",
+   "lernaufgabe": "„Macht drei Hände auf drei Arten sauber und findet mit dem Prüftuch heraus, welche Art am meisten schafft.“ Die Kinder müssen vergleichen und gleich lang reiben. So entsteht die Einsicht aus ihrem Ergebnis und nicht aus einem Merksatz.",
+   "methodik": "Der Versuch steht vor dem Pflegekoffer, weil er zeigt, warum Seife mehr ist als eine Gewohnheit. Die Erklärrunde mit Rollen verlangt, dass jedes Kind zeigt, spricht, fragt oder prüft. Ein Film über Keime würde Ursachen behaupten, die die Kinder nicht prüfen können.",
+   "diff": "Alle führen den Versuch durch, erklären einen Gegenstand und gestalten einen Tipp. Basis zeigt und sagt einen Satz von der Satzkarte, malt und schreibt ein Wort. Erweitert erklärt frei, begründet die gleiche Reibezeit und schreibt einen Satz mit „weil“. Wer beim Sprechen stockt, bekommt die Satzkarte mit dem ersten Satz.",
+   "schwierig": "Kinder reiben eine Hand länger: gemeinsam laut bis 20 zählen. Die Tücher werden vertauscht: Feldkarten vorher hinlegen und das Tuch sofort ablegen. Über ein Kind wird gesagt, es rieche: sofort stoppen, auf die Regel verweisen und später allein mit beiden sprechen.",
+   "momente": "Beim Prüftuch zeigt sich, ob ein Kind aus dem Tuch auf die Haut schließt. In der Erklärrunde hört man, ob es nur den Namen oder den Nutzen nennt. Bei Jonas wird sichtbar, ob es „größer werden“ mit „mehr Pflege“ verbindet und nicht bloß „weil er will“ sagt."
+  }
+ },
+ "blaetter": []
+}

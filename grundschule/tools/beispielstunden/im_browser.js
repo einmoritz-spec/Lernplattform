@@ -2,7 +2,7 @@
 window.BSP = (() => {
   const WEG = ["geheimschrift", "buchstabensalat", "umrisse", "suchsel", "scheinwirklich", "eigen"];
   const SCHWACH = { gemuese: ["beet", "tabelle"], saatgut: ["okulieren", "art", "begriffe"], kraeuter: ["lebensdauer", "spiralebild", "begriffe"], obst: ["vergleich", "form", "vitamin"], blumen: ["besonder"], klettern: ["strategie"], faerben: ["richtig"], nuetzlinge: ["geraet", "ernaehrung", "begriffe"] };
-  const WERKZ = ["timer", "laut", "arbeit", "ablauf", "ziehen", "gruppen"], ORTE = ["Sitzkreis", "Halbkreis", "Kinositz", "am Platz", "Tischgruppen", "an Stationen", "draußen"];
+  const WERKZ = ["timer", "laut", "arbeit", "ablauf", "ziehen", "gruppen"], ORTE = ["Sitzkreis", "Halbkreis", "Kinositz", "am Platz", "Tischgruppen", "an Stationen", "im Schulhaus", "draußen"];
   const SUBJ = { mathe: "Der Schüler", sachunterricht: "Der Schüler" }, TH = { mathe: 1, deutsch: 1 };
   const T = new Map(), thema = async k => { if (!T.has(k)) T.set(k, await (await fetch(`daten/themen/${k}.json`)).json()); return T.get(k); };
   const lit = id => PL.C.Z.lit.find(b => b.id === id);
@@ -59,16 +59,17 @@ window.BSP = (() => {
 
   /* ---------- Prüfung ---------- */
   const blattDoc = x => { const d = ABSpeicher.leer(x.name); Object.assign(d.s, structuredClone(x.s || {})); d.bs = structuredClone(x.bs).map((y, i) => ({ ...y, id: "b" + i })); return d; };
-  async function pruefe(id, b, erste) {
-    const k = b.thema, zweite = /-2$/.test(id);
+  async function pruefe(id, b, andere) {
+    const k = b.thema, weitere = id.startsWith(k + "-") && /^[2-9]$/.test(id.slice(k.length + 1));
     const f = [], w = [], svg = [], fest = {}, F = (ok, t) => { if (!ok) f.push(t); }, W = (ok, t) => { if (!ok) w.push(t); };
     await codeLaden(); const t = await thema(k), fach = k.split("/")[0], pl = b.plan || {}, ZW = window.ZielWerkstatt, voll = s => typeof s === "string" && s.trim().length > 0;
-    F(id === k || id === k + "-2", "thema passt nicht zum Dateinamen"); for (const x of ["titel", "kurz", "klasse", "funktion"]) F(voll(String(b[x] ?? "")), x + " fehlt");
+    F(id === k || weitere, "thema passt nicht zum Dateinamen"); for (const x of ["titel", "kurz", "klasse", "funktion"]) F(voll(String(b[x] ?? "")), x + " fehlt");
     W((b.kurz || "").length <= 170, "kurz ist länger als 170 Zeichen"); W((b.titel || "").length <= 70, "titel ist länger als 70 Zeichen");
-    F(t.klassen.map(String).includes(String(b.klasse)), `klasse ${b.klasse} gehört nicht zum Thema (${t.klassen})`); F([45, 90].includes(b.dauer), "dauer muss 45 oder 90 sein");
+    F(["1", "2", "3", "4"].includes(String(b.klasse)), `klasse ${b.klasse} muss 1 bis 4 sein`); const fremd = !t.klassen.map(String).includes(String(b.klasse)); /* Klasse außerhalb des Themas: Vorstufe oder Vertiefung */ F([45, 90].includes(b.dauer), "dauer muss 45 oder 90 sein");
     F(["Einführung", "Erarbeitung", "Übung", "Wiederholung"].includes(b.funktion), "funktion ungültig");
     /* Ziele */
-    const knot = m => m?.quelle?.id && (t.lehrplan || []).includes(m.quelle.id) && PL.C.Z.knoten[m.quelle.id];
+    const neuTh = i => { const q = PL.C.Z.knoten[i]; return q?.land === "th" && !String(q.key).includes("~"); };
+    const knot = m => { const q = m?.quelle?.id && PL.C.Z.knoten[m.quelle.id]; return q && ((t.lehrplan || []).includes(m.quelle.id) || q.fach === fach && (fremd || neuTh(m.quelle.id))) && q; };
     const lpText = id => JSON.stringify(PL.C.Z.knoten[id]?.k || "").replace(/\\t|\\n/g, " ").replace(/\s+/g, " ");
     for (const [z, m, n] of [[pl.grobziel, pl.grobMeta, "Hauptziel"], ...(fach === "deutsch" ? [[pl.grobziel2, pl.grobMeta2, "Hauptziel 2"]] : [])]) {
       F(voll(z), n + " fehlt"); if (!voll(z)) continue;
@@ -98,39 +99,70 @@ window.BSP = (() => {
       F(x.soz?.length && x.soz.every(y => ["kl", "ea", "pa", "ga"].includes(y)), `${n}: soz ungültig`); F(!x.ort || ORTE.includes(x.ort), `${n}: ort „${x.ort}“ unbekannt`); F(x.methoden?.length, `${n}: methoden fehlen`); for (const m of x.methoden || []) F(gibt(m), `${n}: Methode „${m}“ gibt es in der App nicht`);
       F(x.medien?.length || /bewegung/i.test(x.phase), `${n}: medien fehlen`); F((x.tz || []).every(y => y >= 1 && y <= Z.length), `${n}: tz zeigt auf kein Teilziel`); (x.tz || []).forEach(y => nutzt.add(y));
       for (const m of x.medien || []) {
+        if (m.typ === "karten") { F((pl.karten || []).some(y => y.id === m.ref), `${n}: Karten ${m.ref} fehlen`); continue; }
         if (m.typ === "blatt") { F(blaetter.has(m.ref), `${n}: Blatt ${m.ref} fehlt`); continue; } F(voll(m.name), `${n}: Material ohne Namen`);
         if (m.typ === "werkz") F(WERKZ.includes(m.ref), `${n}: Werkzeug ${m.ref} unbekannt`);
         else if (m.typ === "thema") { const [tk, ab] = String(m.ref).split("?abschnitt="); let ok = false; try { const tt = await0(tk); ok = !ab || tt.abschnitte.some(a => a.key === ab); } catch { } F(ok, `${n}: Themenmaterial ${m.ref} gibt es nicht`); }
         else if (m.typ === "kl") F(PL.C.Z.kl?.eintraege?.some(e => `${e.kategorie}/${e.id}` === m.ref || e.id === m.ref), `${n}: Klassenleben ${m.ref} gibt es nicht`);
         else F(m.typ === "frei", `${n}: Material-Art ${m.typ} ungültig`);
       }
+      for (const y of x.teile || []) F(voll(y.n) && y.n.length <= 30 && voll(y.t), `${n}: teile braucht n (höchstens 30 Zeichen) und t`); F(!x.teile || x.teile.length >= 2 && x.teile.length <= 6, `${n}: 2 bis 6 teile`);
       if (x.auftrag?.some(Boolean)) F(x.auftrag.length === 7 && x.auftrag.every(voll), `${n}: auftrag braucht alle 7 Angaben`);
     });
     F(P.some(x => x.auftrag?.some(Boolean)), "Keine Phase mit ausgefülltem Arbeitsauftrag (auftrag)"); Z.forEach((_, i) => F(nutzt.has(i + 1), `Teilziel ${i + 1} ist keiner Phase zugeordnet`));
-    for (const id of blaetter.keys()) F(P.some(x => x.medien?.some(m => m.typ === "blatt" && m.ref === id)), `Blatt ${id} kommt im Verlauf nicht vor`);
+    for (const id of blaetter.keys()) F([...P, ...(pl.reserve ? [pl.reserve] : [])].some(x => x.medien?.some(m => m.typ === "blatt" && m.ref === id)), `Blatt ${id} kommt im Verlauf nicht vor`);
+    /* Vorbereitung und Karten */
+    for (const x of pl.vorher || []) F(voll(x.t) && Number.isInteger(x.tage) && x.tage >= 0 && x.tage <= 120, `vorher: t und tage (0 bis 120, ganze Zahl) nötig: ${String(x.t).slice(0, 40)}`);
+    for (const x of pl.karten || []) {
+      const n = `Karten ${x.id} (${x.name})`; F(voll(x.id) && voll(x.name) && x.name.length <= 45, `${n}: id oder name fehlt oder ist länger als 45 Zeichen`); F([...P, ...(pl.reserve ? [pl.reserve] : [])].some(y => y.medien?.some(m => m.typ === "karten" && m.ref === x.id)), `${n}: kommt im Verlauf nicht vor`);
+      F(!x.stufe || ["basis", "erw"].includes(x.stufe), `${n}: stufe ungültig`);
+      if (x.art === "text") { F(voll(x.text), `${n}: text fehlt`); continue; } F(x.art === "karten", `${n}: art muss karten oder text sein`); const max = { streifen: 60, klein: 60, mittel: 220, gross: 320 }[x.gr];
+      F(max, `${n}: gr ungültig`); F(x.saetze == null || x.saetze >= 1 && x.saetze <= 30, `${n}: saetze 1 bis 30`); F(x.liste?.length >= 1 && x.liste.length <= 60, `${n}: 1 bis 60 Karten`);
+      for (const [q, m] of [["v", "Vorderseite"], ["r", "Rückseite"]]) F(PlanKarten.schrift(x, q).passt, `${n}: ${m}: Text passt nicht auf die Karte, kürzen oder größere Karte`);
+      for (const y of x.liste || []) { F(voll(y.v) || voll(y.bild), `${n}: leere Karte`); for (const q of [y.v, y.r]) F(String(q || "").length <= max, `${n}: Text länger als ${max} Zeichen: ${String(q).slice(0, 40)}`);
+        F(y.n == null || Number.isInteger(y.n) && y.n >= 1 && y.n <= 30, `${n}: n (Anzahl je Karte) 1 bis 30`);
+        if (y.bild && !/^(malen|uhr:([01]?\d|2[0-4])(:[0-5]\d)?|punkte:([1-9]\d?|100)|data:image\/svg\+xml[;,].{20,6000})$/.test(y.bild)) F(PlanKarten.zeichen(y.bild) || /^bilder\//.test(y.bild) && (await fetch(y.bild, { method: "HEAD" })).ok, `${n}: Bild ${y.bild} gibt es nicht`); }
+    }
     /* Sachanalyse: Stichpunkte, jeder mit Beleg aus der Sachinfo des Themas */
-    const erlaubt = marken(t.abschnitte.map(a => text(a.html)).join("\n")), z = String(pl.sachanalyse || "").split("\n").map(x => x.trim()).filter(Boolean), pkt = z.filter(x => /^–\s/.test(x)), kopf = z.filter(x => !/^–\s/.test(x));
+    const nach = []; for (const x of b.quellenThemen || []) try { nach.push(...(await thema(x)).abschnitte); } catch { F(false, `quellenThemen: ${x} gibt es nicht`); }
+    const erlaubt = marken([...t.abschnitte, ...nach].map(a => text(a.html)).join("\n")), z = String(pl.sachanalyse || "").split("\n").map(x => x.trim()).filter(Boolean), pkt = z.filter(x => /^–\s/.test(x)), kopf = z.filter(x => !/^–\s/.test(x));
     (b.wenigBelege ? W : F)(pkt.length >= 6, `Sachanalyse: ${pkt.length} Stichpunkte, mindestens 6`); W(pkt.length <= 22, "Sachanalyse: mehr als 22 Stichpunkte"); F(kopf.length >= 2, "Sachanalyse: mindestens 2 Überschriften"); kopf.forEach(x => F(x.length <= 90 && !/\[\[/.test(x), `Sachanalyse: Überschrift zu lang oder mit Marke: ${x.slice(0, 50)}`));
     pkt.forEach(x => { F(/\]\]\.?$/.test(x), `Sachanalyse: Beleg fehlt am Ende: ${x.slice(0, 60)}`); W(x.replace(/\[\[[^\]]+\]\]/g, "").length <= 230, `Sachanalyse: Stichpunkt zu lang: ${x.slice(0, 50)}`); });
-    const alles = JSON.stringify(pl); for (const m of marken(alles)) F(erlaubt.has(m), `Quelle [[${m}]] steht nicht auf der Themenseite`);
+    const alles = JSON.stringify(pl); for (const m of marken(alles)) F(erlaubt.has(m), `Quelle [[${m}]] steht nicht auf der Themenseite (auch nicht in quellenThemen)`);
     /* Voraussetzungen, Differenzierung, Material */
     const lv = pl.lv || {}; F(lv.vw?.length >= 2 && lv.vw.every(x => voll(x.t) && x.tz?.length), "lv.vw: mindestens 2 Voraussetzungen, je mit tz"); F(lv.vst?.length >= 1, "lv.vst: mindestens eine erwartete Vorstellung oder Schwierigkeit");
-    for (const x of lv.vst || []) if (x.b) F([...marken(text(t.abschnitte.map(a => a.html).join("")))].some(m => m === [x.b[0], x.b[1]].filter(Boolean).join(" ")), `lv.vst: Quelle ${x.b} steht nicht auf der Themenseite`);
+    for (const x of lv.vst || []) if (x.b) F([...erlaubt].some(m => m === [x.b[0], x.b[1]].filter(Boolean).join(" ")), `lv.vst: Quelle ${x.b} steht nicht auf der Themenseite`);
     F(lv.kons?.filter(x => x.art === "diff").length >= 2, "lv.kons: mindestens 2 Folgen mit art „diff“"); for (const x of lv.kons || []) F(["diff", "sprache", "material", "methode", "orga"].includes(x.art), `lv.kons: art „${x.art}“ ungültig`);
-    F(/Differenzierung/.test(pl.notizen || ""), "notizen: Abschnitt „Differenzierung“ fehlt"); F(voll(pl.material), "material fehlt"); F(voll(pl.lernvoraussetzungen), "lernvoraussetzungen fehlen");
+    for (const x of pl.lv?.vw || []) F(!x.kb || ["sach", "methode", "selbst"].includes(x.kb), `lv.vw: kb „${x.kb}“ gibt es nicht (sach, methode, selbst)`);
+    W(!/^Differenzierung/m.test(pl.notizen || ""), "notizen: Differenzierung gehört nach dida.diff"); W((pl.notizen || "").length <= 1200, "notizen: länger als 1200 Zeichen, Wortlaut gehört auf Karten und Texte, Begründungen nach dida"); F(voll(pl.material), "material fehlt"); F(voll(pl.lernvoraussetzungen), "lernvoraussetzungen fehlen");
+    /* Didaktische Reserve: eigene Zeile unter dem Verlauf, zählt nicht zur Dauer */
+    const R = pl.reserve; F(R, "reserve (didaktische Reserve) fehlt"); if (R) { for (const x of ["lehrer", "kinder", "kommentar"]) F(voll(R[x]), `reserve: ${x} fehlt`); F(R.min >= 3 && R.min <= 15, "reserve: min 3 bis 15"); F(R.soz?.length && R.soz.every(y => ["kl", "ea", "pa", "ga"].includes(y)), "reserve: soz ungültig"); F(!R.ort || ORTE.includes(R.ort), "reserve: ort unbekannt"); F(R.methoden?.length && R.methoden.every(gibt), "reserve: methoden fehlen oder gibt es nicht"); F(R.tz?.length && R.tz.every(y => y >= 1 && y <= Z.length), "reserve: tz fehlt oder zeigt auf kein Teilziel");
+      for (const m of R.medien || []) F(m.typ === "karten" ? (pl.karten || []).some(y => y.id === m.ref) : m.typ === "blatt" ? blaetter.has(m.ref) : voll(m.name), `reserve: Material ${m.ref || m.name} fehlt`); }
+    /* Didaktische Überlegungen: jedes Feld begründet diese Stunde */
+    const D = pl.dida || {}, soll = PlanDida.felder(fach); for (const [q, n] of soll) { const x = String(D[q] || ""); F(x.trim().length >= 120, `dida.${q} (${n}): fehlt oder ist kürzer als 120 Zeichen`); W(x.length <= 900, `dida.${q}: länger als 900 Zeichen`); } for (const q of Object.keys(D)) F(soll.some(x => x[0] === q), `dida.${q} gibt es für dieses Fach nicht`);
+    for (const [aid, a] of Object.entries(andere || {})) for (const [q, x] of Object.entries(a.plan?.dida || {})) F(!D[q] || D[q].trim() !== String(x).trim(), `dida.${q} ist wörtlich wie in ${aid}`);
+    /* Aktueller Thüringer Lehrplan: Wer nur ihn eingeschaltet hat, muss einen Bezug sehen */
+F(neuTh(pl.grobMeta?.quelle?.id) || fach === "deutsch" && neuTh(pl.grobMeta2?.quelle?.id), "grobMeta.quelle: ein Knoten aus dem aktuellen Thüringer Lehrplan des Faches ist Pflicht (steht keiner am Thema, den passendsten des Faches nehmen)"); F((t.lehrplan || []).filter(neuTh).every(i => !(pl.bezugAus || []).includes(i)) || (t.lehrplan || []).filter(neuTh).some(i => !(pl.bezugAus || []).includes(i)), "bezugAus blendet alle aktuellen Thüringer Bezüge aus");
+    for (const z of pl.ziele || []) F(!/\b(er|sie|dass|indem|mit) \1\b/.test(z), `Teilziel: doppeltes Wort: ${z}`);
     /* Arbeitsblätter */
-    F(zweite || (b.blaetter || []).length >= 1, "kein Arbeitsblatt");
-    /* Zweite Stunde: anderer Kern, anderer Weg */
-    if (zweite && erste) {
+    F(Array.isArray(b.blaetter), "blaetter fehlt (leere Liste, wenn die Stunde kein Blatt braucht)");
+    /* Lineatur wie in den Heften der Klassenstufe; Häuser am Zeilenanfang nur in Klasse 1 */
+    const LIN = { 1: ["1"], 2: ["2"], 3: ["3", "4"], 4: ["4", "5"] }[b.klasse] || [], linOk = l => LIN.includes(String(l)) || ["k5", "k7", "0"].includes(String(l));
+    for (const x of b.blaetter || []) { F(String(x.s?.klasse) === String(b.klasse), `Blatt ${x.id}: s.klasse muss „${b.klasse}“ sein`); F(linOk(x.s?.lin), `Blatt ${x.id}: s.lin „${x.s?.lin ?? "fehlt"}“ passt nicht zu Klasse ${b.klasse} (${LIN.join(" oder ")}; Karo oder „0“ gehen immer)`); if (+b.klasse > 1) F(x.s?.haus !== true && x.s?.haus !== "an" && !(x.bs || []).some(y => y.haus === "an"), `Blatt ${x.id}: Schreibhäuser nur in Klasse 1`);
+      (x.bs || []).forEach((y, i) => { if (y.lin) F(linOk(y.lin), `Blatt ${x.id}, Baustein ${i + 1} (${y.typ}): lin „${y.lin}“ passt nicht zu Klasse ${b.klasse}`); }); }
+    F(weitere || (b.blaetter || []).length >= 1, "kein Arbeitsblatt");
+    /* Weitere Stunden: anderer Kern, anderer Weg als jede andere Stunde des Themas */
+    if (weitere) for (const [aid, a] of Object.entries(andere || {})) {
+      if (!a.plan?.ziele || !a.plan.phasen?.length) continue;   // wird gerade erst geschrieben
       const roh = s => String(s || "").replace(/\[\[[^\]]*\]\]/g, "").replace(/[^\p{L}\d ]/gu, "").toLowerCase().trim(), saetze = s => String(s || "").split("\n").filter(x => /^–/.test(x.trim())).map(roh);
-      const A = new Set(saetze(erste.plan.sachanalyse)), gl = saetze(pl.sachanalyse).filter(x => A.has(x)).length; F(gl <= 2, `Sachanalyse: ${gl} Stichpunkte stehen wörtlich schon in der ersten Stunde, höchstens 2`);
-      const ph = new Set(erste.plan.phasen.flatMap(x => [roh(x.lehrer), roh(x.kinder)])); F(!P.some(x => ph.has(roh(x.lehrer)) || ph.has(roh(x.kinder))), "Verlauf: eine Phase ist wörtlich wie in der ersten Stunde");
-      F(roh(b.titel) !== roh(erste.titel), "gleicher Titel wie die erste Stunde"); const zA = new Set(erste.plan.ziele.map(roh)); F(!Z.some(x => zA.has(roh(x))), "ein Teilziel ist wörtlich wie in der ersten Stunde");
-      const ME = l => [...new Set(l.flatMap(x => x.methoden || []))], m1 = ME(erste.plan.phasen), m2 = ME(P); W(m2.filter(x => !m1.includes(x)).length >= 2, "Methoden: weniger als zwei neue gegenüber der ersten Stunde");
-      W((P[0]?.methoden || []).join() !== (erste.plan.phasen[0].methoden || []).join(), "Einstieg mit denselben Methoden wie in der ersten Stunde");
+      const A = new Set(saetze(a.plan.sachanalyse)), gl = saetze(pl.sachanalyse).filter(x => A.has(x)).length; F(gl <= 2, `Sachanalyse: ${gl} Stichpunkte stehen wörtlich schon in ${aid}, höchstens 2`);
+      const ph = new Set(a.plan.phasen.flatMap(x => [roh(x.lehrer), roh(x.kinder)])); F(!P.some(x => ph.has(roh(x.lehrer)) || ph.has(roh(x.kinder))), `Verlauf: eine Phase ist wörtlich wie in ${aid}`);
+      F(roh(b.titel) !== roh(a.titel), `gleicher Titel wie ${aid}`); const zA = new Set(a.plan.ziele.map(roh)); F(!Z.some(x => zA.has(roh(x))), `ein Teilziel ist wörtlich wie in ${aid}`);
+      const ME = l => [...new Set(l.flatMap(x => x.methoden || []))], m1 = ME(a.plan.phasen), m2 = ME(P); if (aid === k) W(m2.filter(x => !m1.includes(x)).length >= 2, `Methoden: weniger als zwei neue gegenüber ${aid}`);
+      W((P[0]?.methoden || []).join() !== (a.plan.phasen[0].methoden || []).join(), `Einstieg mit denselben Methoden wie in ${aid}`);
     }
     for (const x of b.blaetter || []) {
-      const n = `Blatt ${x.id}`; F(voll(x.name), n + ": name fehlt"); F(voll(x.s?.titel), n + ": s.titel fehlt"); const d0 = ABSpeicher.leer().s; for (const y of Object.keys(x.s || {})) F(y in d0, `${n}: Einstellung s.${y} gibt es nicht`);
+      const n = `Blatt ${x.id}`; F(voll(x.name), n + ": name fehlt"); F(voll(x.s?.titel), n + ": s.titel fehlt"); const d0 = ABSpeicher.leer().s; for (const y of Object.keys(x.s || {})) F(y in d0 || ["klasse", "haus", "band"].includes(y), `${n}: Einstellung s.${y} gibt es nicht`);
       let ok = true; (x.bs || []).forEach((y, i) => { const B = AB.B[y.typ], m = `${n}, Baustein ${i + 1} (${y.typ})`; if (!B) { ok = false; f.push(m + ": gibt es nicht"); return; } F(!WEG.includes(y.typ) && !SCHWACH[y.typ]?.includes(y.modus), m + ": wird nicht mehr angeboten");
         F(!(y.typ === "gruppen" && y.vorlage === "eigen" && !y.items?.length), m + ": eigene Vorlage braucht items, sonst bleibt die Tabelle leer");
         const da = { ...neu(y.typ), ...y }, fl = felder(B, da), erl = new Set([...Object.keys(neu(y.typ)), ...fl.map(q => q.k), "typ", "breite", "auf", "titel", "stil", "schrift", "groesse", "seed", "niveau", "bf", "items", "reihe", "mix", "sym"]); for (const q of Object.keys(y)) W(q[0] === "_" || erl.has(q) || new RegExp(`\\b${q}\\b`).test(CODE), `${m}: Feld „${q}“ ist unbekannt`);
@@ -142,7 +174,10 @@ window.BSP = (() => {
     }
     /* Laden in die Planung */
     try { const p = Object.assign(PL.neu(), await Beispielstunden.inhalt(b)); F(!/\[\[|undefined|NaN/.test(JSON.stringify([p.sachanalyse, p.notizen, p.phasen, p.lernvoraussetzungen])), "nach dem Laden bleiben Marken oder Lücken stehen"); F(p.sachanalyse.split("\n").length === pl.sachanalyse.trim().split("\n").length, "Zeilen der Sachanalyse gehen beim Laden verloren"); F(PL.verlaufTabelle(p).length > 200, "Verlaufstabelle leer"); } catch (e) { f.push("Laden in die Planung: " + e.message); }
-    return { f: f.filter(Boolean), w: w.filter(Boolean), svg, fest };
+    for (const x of b.blaetter || []) F(!/data:image\/svg\+xml(?!;base64)[^"\\]*#/.test(JSON.stringify(x)), `Blatt ${x.id}: „#“ in einer SVG-Adresse macht das Bild kaputt, „%23“ schreiben`);
+    W(JSON.stringify(b).length < 40000, `Datei hat ${Math.round(JSON.stringify(b).length / 1000)} KB, Ziel sind 24`);
+    for (const x of b.blaetter || []) for (const y of x.bs || []) for (const q of ["anw", "text"]) W(!/__/.test(String(y[q] || "")), `Blatt ${x.id}: „__“ in ${q} wird als Formatierung gelesen, Baustein lueckentext nehmen`);
+    return { karten: (pl.karten || []).map(k => ({ name: k.id, html: PlanKarten.seitenHtml({ ...k, saetze: 1 }) })), f: f.filter(Boolean), w: w.filter(Boolean), svg, fest };
   }
   const await0 = k => { if (T.has(k)) return T.get(k); if (!PL.C.Z.index.some(t => t.fach + "/" + t.id === k)) throw 0; const r = new XMLHttpRequest(); r.open("GET", `daten/themen/${k}.json`, false); r.send(); const t = JSON.parse(r.responseText); T.set(k, t); return t; };
   return { mappe, bausteine, pruefe };

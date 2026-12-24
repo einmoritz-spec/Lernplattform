@@ -1,0 +1,558 @@
+{
+ "thema": "mathe/schriftliche-addition",
+ "titel": "Deckel zu! In der Kastanien-Packerei zählt jede volle Zehn",
+ "kurz": "Die Kinder spielen eine Packerei: Zwei Körbchen werden zusammengelegt, zehn Kastanien füllen eine Schachtel, der Rest bleibt daneben.",
+ "klasse": "1",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "quellenThemen": [
+  "mathe/einspluseins",
+  "mathe/zahlen-bis-20"
+ ],
+ "plan": {
+  "grobziel": "Beim Zusammenlegen zweier Mengen bis 20 die Summe handelnd als volle Zehn und Rest darstellen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "leitidee": "Zahl und Operation",
+   "quelle": {
+    "id": "th26-m-3",
+    "t": "in dynamischen und statischen Situationen (z. B. Hinzufügen, Vereinigen, Vergleichen, Wegnehmen, Vervielfachen und Teilen) die Grundrechenoperationen erkennen und anwenden"
+   }
+  },
+  "amk": [
+   "Mit mathematischen Objekten und Werkzeugen arbeiten",
+   "Mathematisch kommunizieren"
+  ],
+  "kinderziel": "Heute packe ich zehn Kastanien in eine Schachtel und sage, was übrig bleibt.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit Kastanien und Zehnerschachtel",
+     "mass": "durch Legen von je einer Kastanie in eine Mulde",
+     "inhalt": "zehn Kastanien zu einer vollen Schachtel",
+     "op": "bündeln"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mit mathematischen Objekten und Werkzeugen arbeiten"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "indem erst beide Körbchen nacheinander eingelegt werden",
+     "erw": "mit einer Vorhersage, wie viele übrig bleiben"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "nach dem Packen",
+     "mass": "mit Worten wie „eine volle und drei“",
+     "inhalt": "den Inhalt einer Lieferung",
+     "op": "beschreiben"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "pk": [
+     "Mathematisch kommunizieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "durch Zeigen auf Schachtel und Rest",
+     "erw": "mit dem Satz, wie viele aus dem zweiten Körbchen in die Schachtel gewandert sind"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "beim Sortieren der Lieferungen",
+     "mass": "anhand der leeren Mulden",
+     "inhalt": "",
+     "op": "begründen",
+     "nach": "wann der Deckel offen bleibt"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "pk": [
+     "Mathematisch argumentieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "durch Zeigen der leeren Mulden",
+     "erw": "mit dem Satz „Es fehlen noch …“"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "in der Dreiergruppe",
+     "mass": "zuverlässig",
+     "inhalt": "die Rollen der Lieferkinder und des Packkindes",
+     "op": "ausfüllen"
+    },
+    "th": [
+     "sozial",
+     "selbst"
+    ],
+    "ab": "I",
+    "pk": [
+     "Mathematisch kommunizieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit der Rollenkarte als Erinnerung",
+     "erw": "indem das Kind den Wechsel selbst ansagt"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Zwei Körbchen kommen an",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Rollenspiel",
+     "Erzählen"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Stellt als Packmeisterin eine offene Zehnerschachtel in die Mitte: „Willkommen in der Kastanien-Packerei. Verschickt wird nur in vollen Schachteln.“\nBringt ein Körbchen mit 8 und eines mit 5 Kastanien.\nFragt: „Wird eine Schachtel voll? Daumen hoch oder quer.“\nLässt ein Kind die Mulden zählen.",
+    "kinder": "Schauen in die Körbchen und zeigen mit dem Daumen.\nZählen die Mulden bis 10.\nVermuten: „Ja, weil es viele sind.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 Zehner-Eierkarton, 2 Körbchen mit 8 und 5 Kastanien"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Erzähltext der Packmeisterin"
+     }
+    ],
+    "kommentar": "Die Schätzung gibt dem Packen eine Spannung. Gezählt wird zuerst nur die Schachtel, damit die Zehn als Maß feststeht."
+   },
+   {
+    "phase": "Vormachen: Die drei Packregeln",
+    "min": 5,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Vormachen"
+    ],
+    "tz": [
+     1,
+     2,
+     4
+    ],
+    "lehrer": "Packt langsam: erst das Körbchen mit 8, dann aus dem mit 5 so viele, bis alle Mulden voll sind.\nSagt: „Deckel zu. Der Rest kommt in die Schale.“\nSpricht vor: „Eine volle und drei.“\nMalt drei Regelbilder an die Tafel (zehn besetzte Kreise, zugeklappter Deckel, Schale) und zeigt die drei Rollenkarten.",
+    "kinder": "Zählen leise mit und sprechen „eine volle und drei“ nach.\nEin Kind zeigt, wie viele Kastanien aus dem zweiten Körbchen in die Schachtel kamen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "die Schachtel und die Kastanien vom Einstieg, 1 Schale"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Rollenkarten"
+     }
+    ],
+    "kommentar": "Ein vollständiges Vorbild mit festen Sätzen ersetzt jeden geschriebenen Auftrag."
+   },
+   {
+    "phase": "In der Packerei",
+    "min": 12,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Lernspiel",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     1,
+     2,
+     4
+    ],
+    "lehrer": "Gibt jeder Gruppe Schachtel, Schale, zwei Körbchen, Kastanien und die Lieferscheine A bis H.\nSagt: „Gruppe 1 beginnt mit Schein A, Gruppe 2 mit B und so weiter.“ Gruppen, die Hilfe brauchen, beginnen mit C, D oder F.\nLäutet nach jeder zweiten Lieferung: „Rollen wandern.“\nFragt am Tisch: „Sag mir vorher: Wird der Deckel zugehen?“",
+    "kinder": "Zwei Lieferkinder füllen je ein Körbchen nach dem Schein.\nDas Packkind legt je eine Kastanie in eine Mulde.\nAlle sagen: „Eine volle und …“ oder „Der Deckel bleibt offen.“\nLeeren die Schachtel und nehmen den nächsten Schein.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Gruppe Zehnerschachtel, Schale, 2 Körbchen, 20 Kastanien"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Lieferscheine"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Rollenkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Lösungen"
+     }
+    ],
+    "kommentar": "Die Zahlen stehen als Punktbilder auf dem Schein. Jedes Kind hat in jeder Runde etwas in der Hand.",
+    "auftrag": [
+     "12 Minuten",
+     "Holt die Kastanien nach dem Lieferschein und packt sie ein.",
+     "Zu dritt mit Rollenkarten",
+     "Regelbild an der Tafel",
+     "Fertig, wenn alle Scheine gepackt sind.",
+     "Deckel auf und gemeinsam nachsehen",
+     "Kastanien packen"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Das Packkind legt erst das linke, dann das rechte Körbchen in die Mulden und zählt danach den Rest. Diese Gruppen beginnen mit den Scheinen C, D und F."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Vor dem Packen sagen, wie viele übrig bleiben: „Von der 7 gehen 4 in die Schachtel.“ Danach eigene Lieferungen erfinden, bei denen nichts übrig bleibt."
+     }
+    ]
+   },
+   {
+    "phase": "Ins Lieferregal",
+    "min": 7,
+    "soz": [
+     "ga"
+    ],
+    "ort": "an Stationen",
+    "methoden": [
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Sagt: „Jede Gruppe packt jetzt noch einmal ihren eigenen Schein: Gruppe 1 den Schein A, Gruppe 8 den Schein H.“\nZeigt das Regal mit den Schildern „Deckel zu“ und „Deckel offen“.\nSchickt jede Gruppe zum Nachbartisch: „Deckel auf, schaut nach. Zeigt den Rest in der Schale.“",
+    "kinder": "Packen ihre Lieferung und stellen den Schein dazu.\nPrüfen am Nachbartisch die Mulden und den Rest.\nTragen die Schachtel zum passenden Schild.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Lieferscheine"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Regalschilder"
+     }
+    ],
+    "kommentar": "Acht verschiedene Lieferungen kommen zusammen. Das Nachsehen beim Nachbartisch ist eine Kontrolle am Material.",
+    "auftrag": [
+     "7 Minuten",
+     "Packt euren eigenen Schein und prüft beim Nachbartisch.",
+     "Zu dritt",
+     "Regelbild",
+     "Fertig, wenn eure Schachtel im Regal steht.",
+     "Der Nachbartisch öffnet den Deckel.",
+     "Lieferung abschicken"
+    ]
+   },
+   {
+    "phase": "Deckel zu oder Deckel offen?",
+    "min": 5,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Zeigt nacheinander die Scheine D und F aus dem Fach „Deckel offen“: „Warum ging hier kein Deckel zu?“\nFragt: „Wie viele fehlen noch?“ und lässt die leeren Mulden zählen.\nZeigt Schein C: „Und hier, bleibt etwas übrig?“",
+    "kinder": "Zeigen die leeren Mulden: „Es sind nur 7, es fehlen 3.“\nSagen zu Schein C: „Eine volle und nichts.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "das Lieferregal mit 8 Schachteln"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Regalschilder"
+     }
+    ],
+    "kommentar": "Erst die nicht vollen Schachteln zeigen, was zehn bedeutet. Die Lieferung 5 und 5 ist der Grenzfall."
+   },
+   {
+    "phase": "Reflexion: Feierabend in der Packerei",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Daumenprobe"
+    ],
+    "tz": [
+     2,
+     3,
+     4
+    ],
+    "lehrer": "Sagt eine neue Lieferung an und hält beide Hände hoch: „6 und 4. Geht der Deckel zu?“\nDann: „3 und 5?“ und „8 und 3?“\nFragt: „Was hat in eurer Gruppe gut geklappt?“\nDankt den Packerinnen und Packern und nimmt die Rollenkarten zurück.",
+    "kinder": "Zeigen Daumen hoch oder runter und begründen: „6 und 4 ist genau eine volle.“\nSagen zu 8 und 3: „Eine volle und eine.“\nNennen, wer was gut gemacht hat.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 Zehnerschachtel und 20 Kastanien zum Nachlegen"
+     }
+    ],
+    "kommentar": "Die neuen Aufgaben kommen ohne Material, danach wird nachgelegt. So beginnt die Vorstellung das Handeln abzulösen."
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Lieferscheine",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 8,
+    "liste": [
+     {
+      "v": "Schein A",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 130' width='300' height='130'%3E%3Cpath d='M5 30 h130 l-14 80 h-102 z' fill='none' stroke='black' stroke-width='4'/%3E%3Ccircle cx='32' cy='52' r='7' fill='black'/%3E%3Ccircle cx='51' cy='52' r='7' fill='black'/%3E%3Ccircle cx='70' cy='52' r='7' fill='black'/%3E%3Ccircle cx='89' cy='52' r='7' fill='black'/%3E%3Ccircle cx='108' cy='52' r='7' fill='black'/%3E%3Ccircle cx='32' cy='78' r='7' fill='black'/%3E%3Cpath d='M165 30 h130 l-14 80 h-102 z' fill='none' stroke='black' stroke-width='4'/%3E%3Ccircle cx='192' cy='52' r='7' fill='black'/%3E%3Ccircle cx='211' cy='52' r='7' fill='black'/%3E%3Ccircle cx='230' cy='52' r='7' fill='black'/%3E%3Ccircle cx='249' cy='52' r='7' fill='black'/%3E%3Ccircle cx='268' cy='52' r='7' fill='black'/%3E%3Ccircle cx='192' cy='78' r='7' fill='black'/%3E%3Ccircle cx='211' cy='78' r='7' fill='black'/%3E%3Cpath d='M150 58 v24 M138 70 h24' stroke='black' stroke-width='5'/%3E%3C/svg%3E"
+     },
+     {
+      "v": "Schein B",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 130' width='300' height='130'%3E%3Cpath d='M5 30 h130 l-14 80 h-102 z' fill='none' stroke='black' stroke-width='4'/%3E%3Ccircle cx='32' cy='52' r='7' fill='black'/%3E%3Ccircle cx='51' cy='52' r='7' fill='black'/%3E%3Ccircle cx='70' cy='52' r='7' fill='black'/%3E%3Ccircle cx='89' cy='52' r='7' fill='black'/%3E%3Ccircle cx='108' cy='52' r='7' fill='black'/%3E%3Ccircle cx='32' cy='78' r='7' fill='black'/%3E%3Ccircle cx='51' cy='78' r='7' fill='black'/%3E%3Ccircle cx='70' cy='78' r='7' fill='black'/%3E%3Ccircle cx='89' cy='78' r='7' fill='black'/%3E%3Cpath d='M165 30 h130 l-14 80 h-102 z' fill='none' stroke='black' stroke-width='4'/%3E%3Ccircle cx='192' cy='52' r='7' fill='black'/%3E%3Ccircle cx='211' cy='52' r='7' fill='black'/%3E%3Ccircle cx='230' cy='52' r='7' fill='black'/%3E%3Ccircle cx='249' cy='52' r='7' fill='black'/%3E%3Ccircle cx='268' cy='52' r='7' fill='black'/%3E%3Ccircle cx='192' cy='78' r='7' fill='black'/%3E%3Cpath d='M150 58 v24 M138 70 h24' stroke='black' stroke-width='5'/%3E%3C/svg%3E"
+     },
+     {
+      "v": "Schein C",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 130' width='300' height='130'%3E%3Cpath d='M5 30 h130 l-14 80 h-102 z' fill='none' stroke='black' stroke-width='4'/%3E%3Ccircle cx='32' cy='52' r='7' fill='black'/%3E%3Ccircle cx='51' cy='52' r='7' fill='black'/%3E%3Ccircle cx='70' cy='52' r='7' fill='black'/%3E%3Ccircle cx='89' cy='52' r='7' fill='black'/%3E%3Ccircle cx='108' cy='52' r='7' fill='black'/%3E%3Cpath d='M165 30 h130 l-14 80 h-102 z' fill='none' stroke='black' stroke-width='4'/%3E%3Ccircle cx='192' cy='52' r='7' fill='black'/%3E%3Ccircle cx='211' cy='52' r='7' fill='black'/%3E%3Ccircle cx='230' cy='52' r='7' fill='black'/%3E%3Ccircle cx='249' cy='52' r='7' fill='black'/%3E%3Ccircle cx='268' cy='52' r='7' fill='black'/%3E%3Cpath d='M150 58 v24 M138 70 h24' stroke='black' stroke-width='5'/%3E%3C/svg%3E"
+     },
+     {
+      "v": "Schein D",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 130' width='300' height='130'%3E%3Cpath d='M5 30 h130 l-14 80 h-102 z' fill='none' stroke='black' stroke-width='4'/%3E%3Ccircle cx='32' cy='52' r='7' fill='black'/%3E%3Ccircle cx='51' cy='52' r='7' fill='black'/%3E%3Ccircle cx='70' cy='52' r='7' fill='black'/%3E%3Ccircle cx='89' cy='52' r='7' fill='black'/%3E%3Cpath d='M165 30 h130 l-14 80 h-102 z' fill='none' stroke='black' stroke-width='4'/%3E%3Ccircle cx='192' cy='52' r='7' fill='black'/%3E%3Ccircle cx='211' cy='52' r='7' fill='black'/%3E%3Ccircle cx='230' cy='52' r='7' fill='black'/%3E%3Cpath d='M150 58 v24 M138 70 h24' stroke='black' stroke-width='5'/%3E%3C/svg%3E"
+     },
+     {
+      "v": "Schein E",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 130' width='300' height='130'%3E%3Cpath d='M5 30 h130 l-14 80 h-102 z' fill='none' stroke='black' stroke-width='4'/%3E%3Ccircle cx='32' cy='52' r='7' fill='black'/%3E%3Ccircle cx='51' cy='52' r='7' fill='black'/%3E%3Ccircle cx='70' cy='52' r='7' fill='black'/%3E%3Ccircle cx='89' cy='52' r='7' fill='black'/%3E%3Ccircle cx='108' cy='52' r='7' fill='black'/%3E%3Ccircle cx='32' cy='78' r='7' fill='black'/%3E%3Ccircle cx='51' cy='78' r='7' fill='black'/%3E%3Ccircle cx='70' cy='78' r='7' fill='black'/%3E%3Cpath d='M165 30 h130 l-14 80 h-102 z' fill='none' stroke='black' stroke-width='4'/%3E%3Ccircle cx='192' cy='52' r='7' fill='black'/%3E%3Ccircle cx='211' cy='52' r='7' fill='black'/%3E%3Ccircle cx='230' cy='52' r='7' fill='black'/%3E%3Ccircle cx='249' cy='52' r='7' fill='black'/%3E%3Cpath d='M150 58 v24 M138 70 h24' stroke='black' stroke-width='5'/%3E%3C/svg%3E"
+     },
+     {
+      "v": "Schein F",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 130' width='300' height='130'%3E%3Cpath d='M5 30 h130 l-14 80 h-102 z' fill='none' stroke='black' stroke-width='4'/%3E%3Ccircle cx='32' cy='52' r='7' fill='black'/%3E%3Ccircle cx='51' cy='52' r='7' fill='black'/%3E%3Cpath d='M165 30 h130 l-14 80 h-102 z' fill='none' stroke='black' stroke-width='4'/%3E%3Ccircle cx='192' cy='52' r='7' fill='black'/%3E%3Ccircle cx='211' cy='52' r='7' fill='black'/%3E%3Ccircle cx='230' cy='52' r='7' fill='black'/%3E%3Ccircle cx='249' cy='52' r='7' fill='black'/%3E%3Ccircle cx='268' cy='52' r='7' fill='black'/%3E%3Ccircle cx='192' cy='78' r='7' fill='black'/%3E%3Cpath d='M150 58 v24 M138 70 h24' stroke='black' stroke-width='5'/%3E%3C/svg%3E"
+     },
+     {
+      "v": "Schein G",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 130' width='300' height='130'%3E%3Cpath d='M5 30 h130 l-14 80 h-102 z' fill='none' stroke='black' stroke-width='4'/%3E%3Ccircle cx='32' cy='52' r='7' fill='black'/%3E%3Ccircle cx='51' cy='52' r='7' fill='black'/%3E%3Ccircle cx='70' cy='52' r='7' fill='black'/%3E%3Ccircle cx='89' cy='52' r='7' fill='black'/%3E%3Ccircle cx='108' cy='52' r='7' fill='black'/%3E%3Ccircle cx='32' cy='78' r='7' fill='black'/%3E%3Ccircle cx='51' cy='78' r='7' fill='black'/%3E%3Ccircle cx='70' cy='78' r='7' fill='black'/%3E%3Ccircle cx='89' cy='78' r='7' fill='black'/%3E%3Cpath d='M165 30 h130 l-14 80 h-102 z' fill='none' stroke='black' stroke-width='4'/%3E%3Ccircle cx='192' cy='52' r='7' fill='black'/%3E%3Ccircle cx='211' cy='52' r='7' fill='black'/%3E%3Ccircle cx='230' cy='52' r='7' fill='black'/%3E%3Ccircle cx='249' cy='52' r='7' fill='black'/%3E%3Ccircle cx='268' cy='52' r='7' fill='black'/%3E%3Ccircle cx='192' cy='78' r='7' fill='black'/%3E%3Ccircle cx='211' cy='78' r='7' fill='black'/%3E%3Ccircle cx='230' cy='78' r='7' fill='black'/%3E%3Ccircle cx='249' cy='78' r='7' fill='black'/%3E%3Cpath d='M150 58 v24 M138 70 h24' stroke='black' stroke-width='5'/%3E%3C/svg%3E"
+     },
+     {
+      "v": "Schein H",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 130' width='300' height='130'%3E%3Cpath d='M5 30 h130 l-14 80 h-102 z' fill='none' stroke='black' stroke-width='4'/%3E%3Ccircle cx='32' cy='52' r='7' fill='black'/%3E%3Ccircle cx='51' cy='52' r='7' fill='black'/%3E%3Ccircle cx='70' cy='52' r='7' fill='black'/%3E%3Ccircle cx='89' cy='52' r='7' fill='black'/%3E%3Ccircle cx='108' cy='52' r='7' fill='black'/%3E%3Ccircle cx='32' cy='78' r='7' fill='black'/%3E%3Ccircle cx='51' cy='78' r='7' fill='black'/%3E%3Cpath d='M165 30 h130 l-14 80 h-102 z' fill='none' stroke='black' stroke-width='4'/%3E%3Ccircle cx='192' cy='52' r='7' fill='black'/%3E%3Ccircle cx='211' cy='52' r='7' fill='black'/%3E%3Ccircle cx='230' cy='52' r='7' fill='black'/%3E%3Ccircle cx='249' cy='52' r='7' fill='black'/%3E%3Ccircle cx='268' cy='52' r='7' fill='black'/%3E%3Ccircle cx='192' cy='78' r='7' fill='black'/%3E%3Ccircle cx='211' cy='78' r='7' fill='black'/%3E%3Cpath d='M150 58 v24 M138 70 h24' stroke='black' stroke-width='5'/%3E%3C/svg%3E"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Rollenkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 8,
+    "liste": [
+     {
+      "v": "Lieferkind links",
+      "r": "",
+      "bild": "zeichen:holen"
+     },
+     {
+      "v": "Lieferkind rechts",
+      "r": "",
+      "bild": "zeichen:holen"
+     },
+     {
+      "v": "Packkind",
+      "r": "",
+      "bild": "zeichen:bauen"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Regalschilder",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Deckel zu",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 120' width='200' height='120'%3E%3Crect x='20' y='50' width='160' height='55' rx='8' fill='none' stroke='black' stroke-width='4'/%3E%3Cpath d='M20 62 h160 M95 50 v-10 h10 v10' fill='none' stroke='black' stroke-width='4'/%3E%3C/svg%3E"
+     },
+     {
+      "v": "Deckel offen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 120' width='200' height='120'%3E%3Crect x='20' y='55' width='160' height='55' rx='8' fill='none' stroke='black' stroke-width='4'/%3E%3Cpath d='M24 55 L44 8 H196 L176 55' fill='none' stroke='black' stroke-width='4'/%3E%3Ccircle cx='40' cy='70' r='10' fill='none' stroke='black' stroke-width='3'/%3E%3Ccircle cx='70' cy='70' r='10' fill='none' stroke='black' stroke-width='3'/%3E%3Ccircle cx='100' cy='70' r='10' fill='none' stroke='black' stroke-width='3'/%3E%3Ccircle cx='130' cy='70' r='10' fill='none' stroke='black' stroke-width='3'/%3E%3Ccircle cx='160' cy='70' r='10' fill='none' stroke='black' stroke-width='3'/%3E%3Ccircle cx='40' cy='95' r='10' fill='none' stroke='black' stroke-width='3'/%3E%3Ccircle cx='70' cy='95' r='10' fill='none' stroke='black' stroke-width='3'/%3E%3Ccircle cx='100' cy='95' r='10' fill='none' stroke='black' stroke-width='3'/%3E%3Ccircle cx='130' cy='95' r='10' fill='none' stroke='black' stroke-width='3'/%3E%3Ccircle cx='160' cy='95' r='10' fill='none' stroke='black' stroke-width='3'/%3E%3C/svg%3E"
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Erzähltext der Packmeisterin",
+    "art": "text",
+    "text": "Guten Morgen, ich bin die Packmeisterin.\nIn unserer Packerei kommen Kastanien in Körbchen an.\nVerschickt wird nur in Schachteln, in denen jede Mulde besetzt ist.\nDann darf der Deckel zu.\nWas nicht mehr hineinpasst, wartet in der Schale.\nHelft ihr mir heute?"
+   },
+   {
+    "id": "k5",
+    "name": "Lösungen zu den Lieferscheinen",
+    "art": "text",
+    "text": "A: 6 und 7: eine volle und 3\nB: 9 und 6: eine volle und 5\nC: 5 und 5: eine volle und nichts\nD: 4 und 3: Deckel offen, 7 Kastanien\nE: 8 und 4: eine volle und 2\nF: 2 und 6: Deckel offen, 8 Kastanien\nG: 9 und 9: eine volle und 8\nH: 7 und 7: eine volle und 4"
+   }
+  ],
+  "material": "9 Eierkartons mit 10 Mulden (8 Gruppen und Sitzkreis), bei 12er-Kartons 2 Mulden abschneiden\nEtwa 180 Kastanien, ersatzweise Korken oder Holzwürfel\n18 Körbchen oder Becher, 9 Schalen\n1 Tisch oder Regalbrett als Lieferregal\nGlöckchen für den Rollenwechsel\nFür die Reserve: je Gruppe 1 Stoffbeutel",
+  "vorher": [
+   {
+    "t": "Zehner-Eierkartons und saubere, trockene Kastanien sammeln",
+    "tage": 14
+   },
+   {
+    "t": "Lieferscheine, Rollenkarten und Regalschilder drucken und schneiden",
+    "tage": 2
+   },
+   {
+    "t": "Je Gruppe ein Tablett mit Schachtel, Schale, 2 Körbchen und 20 Kastanien richten",
+    "tage": 0
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Blindpacken",
+   "min": 5,
+   "soz": [
+    "ga"
+   ],
+   "ort": "Tischgruppen",
+   "methoden": [
+    "Lernspiel"
+   ],
+   "tz": [
+    2,
+    3
+   ],
+   "lehrer": "Gibt je Gruppe den Beutel: „Ein Kind legt Kastanien in die Mulden, die anderen schauen weg. Deckel fast zu. Ein kurzer Blick. Wie viele fehlen noch bis zur vollen Schachtel?“",
+   "kinder": "Schauen kurz, nennen die fehlenden Mulden und prüfen, indem sie nachlegen.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "je Gruppe Schachtel, Kastanien im Stoffbeutel"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn die Lieferungen früh gepackt sind. Die leeren Mulden werden zum Blickfang, das bereitet das Ergänzen bis 10 vor."
+  },
+  "notizen": "Plan B\n– Zeit knapp: das Lieferregal weglassen, die Gruppen zeigen eine Lieferung am Tisch.\n– Keine Eierkartons: auf Papier ein Feld aus 2 mal 5 Kreisen.\nErwartete Ergebnisse\n– A eine volle und 3, B und 5, C und 0, D offen (7), E und 2, F offen (8), G und 8, H und 4.\nSicherheit\n– Rosskastanien sind nicht essbar, nichts in den Mund. Kein Werfen. Heruntergefallene sofort aufheben.\nOrganisation\n– 8 Gruppen zu 3 Kindern, bei anderer Zahl zwei Packkinder im Wechsel.",
+  "sachanalyse": "Zehn bündeln\n– Wer später schriftlich addiert, muss das Bündeln gründlich verstanden haben und das Einsundeins können [[pkbpadd 1]]\n– Übersteigt im Verfahren eine Spaltensumme die 9, wandert ein Übertrag in die nächste Spalte [[pkbbi2 1]]\n– Von 13 Zehnern bleiben 3 stehen, 10 werden gebündelt weitergegeben [[pkbsr 3]]\n– Für leistungsschwächere Kinder gibt es ein Arbeitsblatt mit Zwischenschritt, in dem das Bündeln zunächst deutlich gemacht wird [[pkbpadd 2–3]]\n– Die schriftliche Addition ist für viele Kinder das am leichtesten nachzuvollziehende der vier schriftlichen Rechenverfahren [[pkbbi2 1]]\nPlus im Zahlenraum bis 20\n– Zwei Mengen zusammenzulegen ist eine Grundvorstellung der Addition neben dem Hinzufügen und Vergleichen [[pkarsv 24]]\n– Beim Zehnerstopp wird 7 + 6 als erst 7 + 3 und dann noch 3 gerechnet [[pkarsv 38]]\nMaterial und Sprache\n– Zehner- und Zwanzigerfeld zeigen Anzahlen mit Zehnerstruktur, ohne Nummern in den Feldern [[pkabk 5]]\n– Erst wird am Material gehandelt, dann mit und ohne Sicht darauf beschrieben, zuletzt symbolisch geübt [[pkarsv 50–51]]\n– Anzahlen lassen sich leichter erfassen, wenn Material in Fünfer und Zehner gegliedert ist [[pkarsv 22]]",
+  "lernvoraussetzungen": "Die Kinder können bis 20 zählen und Dinge eins zu eins zuordnen. Punktbilder bis 9 können sie abzählen. Lesen ist nicht nötig, die Scheine zeigen Punkte.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Gegenstände bis 20 richtig abzählen",
+     "kb": "sach",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "eine Kastanie je Mulde legen",
+     "kb": "methode",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "eine Rolle übernehmen und abgeben",
+     "kb": "selbst",
+     "tz": [
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Die Schachtel gilt als voll, wenn sie „ziemlich voll“ aussieht."
+    },
+    {
+     "t": "Beim Zusammenlegen wird wieder alles von eins an gezählt."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Nacheinander einlegen und Rest zählen, kleine Scheine zuerst",
+     "art": "diff"
+    },
+    {
+     "t": "Rest voraussagen und eigene Lieferungen erfinden",
+     "art": "diff"
+    },
+    {
+     "t": "Satzmuster „eine volle und …“ und „Der Deckel bleibt offen“ im Chor",
+     "art": "sprache"
+    },
+    {
+     "t": "Zehnerkarton mit zwei Reihen zu fünf Mulden",
+     "art": "material"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "dida": {
+   "exemplar": "Die volle Eierschachtel steht für jede Zehnerbündelung. Zehn Dinge werden zu einem Paket, das man als Eines zählen kann. An wenigen Kastanien lässt sich erleben, was später bei Zehnerstange und Übertrag wieder geschieht.",
+   "gegenwart": "Die Kinder sehen Eierkartons beim Einkaufen und zählen beim Sammeln Kastanien, Steine oder Karten. Dass man viele Dinge in volle Packungen teilt, kennen sie aus dem Alltag, meist ohne die Zehn zu beachten.",
+   "zukunft": "In Klasse 1 folgt der Zehnerübergang im Kopf, in Klasse 2 die Stellenwerte Zehner und Einer, in Klasse 3 das schriftliche Verfahren. Jedes Mal wird zehn zu einer neuen Einheit.",
+   "struktur": "Zwei Summanden verschmelzen zur Summe. Sobald sie zehn erreicht, lässt sie sich als eine volle Zehn und einen Rest schreiben. Der zweite Summand wird dabei zerlegt: in das, was noch fehlt, und das, was übrig bleibt.",
+   "zugang": "Die Regel der Packerei, nur volle Schachteln zu verschicken, macht die Zehn zu einer Forderung, die man sehen kann. Der zuklappende Deckel ist ein spürbares Zeichen und kommt ohne Ziffernschreiben aus.",
+   "reduktion": "Es wird nur gepackt und gesprochen. Ziffern schreiben, Stellentafel, Übertragszeichen und Summen über 19 bleiben weg. Die Zehnerschachtel heißt Schachtel, nicht Zehner. Mathematisch bleibt es dieselbe Bündelung.",
+   "methodik": "Ein Rollenspiel gibt dem wiederholten Packen einen Sinn, ein Päckchen mit Plusaufgaben täte das nicht. Die Dreiergruppe verteilt Liefern und Packen, sodass jeder Schritt sichtbar wird. Erst am Schluss wird ohne Material gefragt.",
+   "diff": "Alle packen und sprechen. Basis legt beide Körbchen nacheinander ein und beginnt mit den Scheinen C, D und F. Erweitert sagt den Rest voraus und erklärt die Zerlegung. Die Lehrkraft gibt die Vorhersage an Kinder, die beim Packen nicht mehr einzeln zählen.",
+   "schwierig": "Ein Kind stopft zwei Kastanien in eine Mulde: „Jede Mulde hat Platz für eine.“ Beim Rest wird die ganze Lieferung genannt: Schachtel schließen und nur auf die Schale zeigen. Rollenstreit: die Karten im Uhrzeigersinn weitergeben."
+  },
+  "ziele": [
+   "Der Schüler kann mit Kastanien und Zehnerschachtel durch Legen von je einer Kastanie in eine Mulde zehn Kastanien zu einer vollen Schachtel bündeln.",
+   "Der Schüler kann nach dem Packen mit Worten wie „eine volle und drei“ den Inhalt einer Lieferung beschreiben.",
+   "Der Schüler kann beim Sortieren der Lieferungen anhand der leeren Mulden begründen, wann der Deckel offen bleibt.",
+   "Der Schüler kann in der Dreiergruppe zuverlässig die Rollen der Lieferkinder und des Packkindes ausfüllen."
+  ]
+ },
+ "blaetter": []
+}

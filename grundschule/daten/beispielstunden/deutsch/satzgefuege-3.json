@@ -1,0 +1,624 @@
+{
+ "thema": "deutsch/satzgefuege",
+ "titel": "Wenn die Trommel schweigt, dann … Wir erfinden Spielregeln",
+ "kurz": "Im Bewegungsspiel erleben die Kinder, dass eine Regel erst beim Signal gilt, und erfinden eigene Wenn-dann-Sätze mit Bildkarten.",
+ "klasse": "1",
+ "dauer": 45,
+ "funktion": "Einführung",
+ "plan": {
+  "grobziel": "Einer Spielregel mit Bedingung genau zuhören und erst beim Signal danach handeln",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "selbst"
+   ],
+   "kb": "Zuhören",
+   "quelle": {
+    "id": "th26-d-6",
+    "t": "in verschiedenen, überschaubaren Hörsituationen aktiv und sinnverstehend zuhören"
+   }
+  },
+  "grobziel2": "Eine Bedingung in einem Wenn-dann-Satz mündlich ausdrücken und damit experimentieren",
+  "grobMeta2": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "kb": "Sprache und Sprachgebrauch untersuchen",
+   "quelle": {
+    "id": "th26-d-experimentieren",
+    "t": "mit Sprache spielerisch und experimentell umgehen"
+   }
+  },
+  "kinderziel": "Ich sage mit „wenn“ und „dann“, was wann passieren soll.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Regelspiel",
+     "mass": "erst auf das passende Signal hin",
+     "inhalt": "die genannte Bewegung",
+     "op": "ausführen"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "I",
+    "kb": "Zuhören",
+    "diff": {
+     "an": true,
+     "basis": "mit der Bildkarte der Regel vor Augen",
+     "erw": "auch bei zwei Regeln nebeneinander"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "in der Vierergruppe mit Signal- und Bewegungskarte",
+     "mass": "als ganzen Satz mit „wenn“ und „dann“",
+     "inhalt": "eine eigene Regel",
+     "op": "sprechen"
+    },
+    "th": [
+     "sach",
+     "methode",
+     "sozial"
+    ],
+    "ab": "II",
+    "kb": "Sprache und Sprachgebrauch untersuchen",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Wenn … klingt, dann …“ und gezeigten Karten",
+     "erw": "auch umgedreht („Ihr hüpft, wenn …“) oder mit zwei Signalen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "im Abschlusskreis",
+     "mass": "an einem Beispiel aus dem Spiel",
+     "inhalt": "",
+     "op": "erklären",
+     "nach": "dass eine Wenn-Regel erst gilt, wenn die Bedingung eingetreten ist"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "kb": "Sprache und Sprachgebrauch untersuchen",
+    "diff": {
+     "an": true,
+     "basis": "durch Vormachen und den Satz „Kein Signal, also warte ich.“",
+     "erw": "mit einem eigenen Satz mit „nur wenn“"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Aktivierungsphase: Wenn ich trommle …",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Lernspiel",
+     "Vormachen"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Sagt und zeigt: „Wenn ich trommle, dann lauft ihr auf der Stelle.“ Legt Trommelkarte und Bewegung hin. Trommelt mehrmals, mit Pausen.\nErgänzt: „Wenn die Glocke klingt, dann seid ihr Steine.“ Legt die Bilder dazu.\nFalle: Hebt die Glocke hoch, läutet aber nicht, und macht den Stein vor.\nLobt die Kinder, die warten: „Ihr habt auf das Wenn geachtet.“\nTrommelt zum Schluss und sagt dabei: „Wenn die Trommel schweigt, dann setzt ihr euch.“ Spielt weiter und hört plötzlich auf.",
+    "kinder": "Laufen auf der Stelle, sobald getrommelt wird, und erstarren bei der Glocke.\nLassen sich von der Falle erst täuschen, dann warten sie ab.\nSprechen die Regel mit: „Wenn die Glocke klingt, dann sind wir Steine.“\nLauschen, bis die Trommel schweigt, und setzen sich.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 Trommel, 1 Glocke"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Signalkarten groß"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Bewegungskarten groß"
+     },
+     {
+      "typ": "karten",
+      "ref": "k7",
+      "name": "Die Regeln zum Vorsprechen"
+     }
+    ],
+    "kommentar": "Die Bedingung wird erst körperlich erlebt: Ohne das Signal darf nichts geschehen. Die Falle macht genau das sichtbar.",
+    "kommentarAp": "Bewegung am Anfang, viel Lachen über die Falle, niemand scheidet aus."
+   },
+   {
+    "phase": "Erarbeitungsphase: Unser Regelchef",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Rollenspiel",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Zeigt die Karten „Wenn“ (Ohr) und „dann“ (Pfeil) und legt sie nebeneinander.\nGibt einem Kind die Rassel: „Du bist Regelchef. Lege eine Karte hinter Wenn und eine hinter dann. Sag den ganzen Satz.“\nSpricht leise mit, wenn das Kind stockt.\nNach drei Kindern: „Was kommt nach Wenn, was nach dann?“",
+    "kinder": "Ein Kind legt Rassel und Katze und sagt: „Wenn die Rassel klingt, dann schleicht ihr wie Katzen.“\nAlle führen die Regel aus.\nAntworten: „Nach Wenn das Geräusch, nach dann, was wir machen.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Wenn- und dann-Karten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Signalkarten groß"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Bewegungskarten groß"
+     },
+     {
+      "typ": "frei",
+      "name": "1 Rassel"
+     }
+    ],
+    "kommentar": "Zwei feste Plätze im Satz und zwei Kartensorten machen den Bau sichtbar, ohne Fachwörter.",
+    "kommentarAp": "Die Rolle des Regelchefs ist kurz und wird mit drei Kindern besetzt, die sich sicher fühlen."
+   },
+   {
+    "phase": "Arbeitsphase: Wir erfinden eine Regel",
+    "min": 10,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Lernspiel",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Gibt jeder der 6 Gruppen ihr eigenes Signal (Karte und Gegenstand) und die Bewegungskarten.\nZeigt die Leise-Probe: mit einem Finger antippen oder ganz leise klatschen.\nZeigt die vier Aufgaben vor: Ein Kind legt Wenn und das Signal, eines legt dann und die Bewegung, eines sagt den Satz, eines macht vor. Danach rücken alle eine Aufgabe weiter.\nGeht herum, hört jeden Satz und fragt: „Wann macht ihr die Bewegung?“",
+    "kinder": "Legen Wenn, Signalkarte, dann, Bewegungskarte.\nSagen den ganzen Satz, geben leise das Signal und machen die Bewegung.\nRücken nach jeder Runde eine Aufgabe weiter, bis in der vierten Runde jedes Kind den Satz gesprochen hat.\nWählen ihre Lieblingsregel.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Signalkarten für die Gruppen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Bewegungskarten für die Gruppen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k6",
+      "name": "Wenn und dann für die Gruppen"
+     },
+     {
+      "typ": "frei",
+      "name": "Trommel, Glocke, Triangel, Rassel; 2 Gruppen klatschen und klopfen"
+     }
+    ],
+    "kommentar": "Jede Gruppe hat nur ein Signal. So passen später alle sechs Regeln zusammen und das Spiel bleibt eindeutig.",
+    "kommentarAp": "Vier Aufgaben, die wandern, sorgen dafür, dass alle sprechen und niemand nur zuschaut.",
+    "auftrag": [
+     "10 Minuten",
+     "Legt eure Regel mit Karten und sagt sie als ganzen Satz.",
+     "In der Vierergruppe mit wandernden Aufgaben",
+     "Bildkarten, Satzanfang „Wenn … dann“",
+     "Fertig, wenn jedes Kind den Satz gesagt hat.",
+     "Lehrkraft hört eure Lieblingsregel",
+     "Unsere Regel"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Legt Signal- und Bewegungskarte und spricht den Satz mit dem Satzanfang „Wenn …, dann …“ nach."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Sagt die Regel auch umgedreht: „Ihr hüpft, wenn ich trommle.“ Oder erfindet: „Wenn ich trommle und klatsche, dann …“"
+     }
+    ]
+   },
+   {
+    "phase": "Spielphase: Unser Klassenspiel",
+    "min": 11,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Lernspiel",
+     "Präsentation"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Lässt eine Gruppe nach der anderen ihr Kartenpaar an die Tafel heften und die Regel sagen.\nNach jeder neuen Regel spielen alle kurz: Die Gruppe gibt das Signal.\nZum Schluss gibt ein Kind die Signale in beliebiger Folge und macht auch eine Falle.\nLobt: „Ihr habt genau gehört, welches Wenn gerade gilt.“",
+    "kinder": "Jede Gruppe heftet ihr Kartenpaar an und spricht ihren Satz im Chor.\nAlle führen die passende Bewegung aus, sobald das Signal kommt.\nMerken sich nach und nach bis zu sechs Regeln mit Hilfe der Tafelbilder.\nWarten bei der Falle.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Wenn- und dann-Karten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Signalkarten groß"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Bewegungskarten groß"
+     },
+     {
+      "typ": "frei",
+      "name": "Signalgegenstände, Magnete"
+     }
+    ],
+    "kommentar": "Die Regeln bleiben als Bildpaare stehen und entlasten das Gedächtnis. Das Klassenspiel ist das gemeinsame Produkt.",
+    "kommentarAp": "Jede Gruppe hat ihren Auftritt, keine wird weggelassen."
+   },
+   {
+    "phase": "Reflexion: Und wenn nichts klingt?",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Zeigt auf eine Regel an der Tafel und bleibt stumm: „Was macht ihr jetzt? Warum?“\nFragt: „Und wenn das Signal nie kommt?“\nNimmt ein Beispiel aus der Schule: „Wenn es klingelt, dann ist Pause.“ „Wer weiß auch so einen Satz?“\nDaumenprobe: „Ich kann einen Wenn-dann-Satz sagen.“",
+    "kinder": "Bleiben sitzen und sagen: „Nichts, weil nichts geklungen hat.“\nSagen eigene Beispiele: „Wenn ich Hunger habe, dann esse ich.“\nZeigen mit dem Daumen.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Wenn- und dann-Karten"
+     }
+    ],
+    "kommentar": "Der Nullfall klärt, was eine Bedingung ist. Das Alltagsbeispiel überträgt den Satzbau aus dem Spiel.",
+    "kommentarAp": "Jedes Kind darf mitmachen oder nur zeigen."
+   }
+  ],
+  "material": "1 Trommel, 1 Glocke, 1 Triangel, 1 Rassel\nMagnete, 6 Umschläge für die Kartensätze\nFreier Platz im Kreis",
+  "notizen": "Plan B\n– Ist die Klasse sehr unruhig, spielt Phase 4 nur drei Regeln, die anderen drei folgen am nächsten Tag.\n– Ohne Instrumente gehen auch Klatschen, Klopfen, Schnipsen mit dem Mund und Stampfen.\nErwartete Ergebnisse\n– Sechs Regeln wie „Wenn die Rassel klingt, dann schleicht ihr wie Katzen.“\n– Zur Stille-Frage: „Wir machen nichts, weil noch kein Signal da ist.“\nSprache\n– Falsche Wortstellung nicht unterbrechen, sondern den Satz richtig wiederholen.\n– Kinder mit wenig Deutsch zeigen die Karten, sprechen die zwei Teile nach und machen vor.\nSicherheit\n– Beim Laufen auf der Stelle und Schleichen Abstand halten, Stühle zurückschieben.",
+  "sachanalyse": "Bedingung im Satz\n– Bindewörter wie wenn, falls und sofern leiten eine Bedingung ein [[gsg 117–119]]\n– Der Teil mit „wenn“ ist ein Nebensatz und ergibt nur zusammen mit dem anderen Teil einen Sinn [[gsg 116]]\n– Der Teil mit „wenn“ kann am Anfang oder hinter dem anderen Teil stehen [[gsg 123]]\n– Aus zwei Teilsätzen entsteht ein zusammengesetzter Satz [[gsg 114]]\nWas Kinder mitbringen\n– Einsprachige Kinder stellen das Verb zu Schulbeginn fast immer richtig, auch im Nebensatz, zu dem der Teil mit „wenn“ gehört [[sks 20]]\n– Kinder, die Deutsch als Zweitsprache lernen, können bei solchen Sätzen noch Mühe haben, die Entwicklung wird beobachtet [[sks 20]]\n– Fehlen solche Sätze bei einsprachigen Sechsjährigen ganz, kann das auf Schwierigkeiten hinweisen [[sks 21]]\nLernen im Spiel\n– Beim Stoppspiel bestimmt ein Kind, bei welchem Klang sich niemand mehr bewegen darf [[sks 97]]\n– Beim Platzwechsel spricht zuerst die Lehrkraft die Regel vor, dann übernehmen Kinder [[sks 64]]",
+  "lernvoraussetzungen": "Die Kinder verstehen kurze Aufforderungen, kennen die Instrumente und können in Vierergruppen abwechselnd handeln. Lesen ist nicht nötig.",
+  "lv": {
+   "vw": [
+    {
+     "t": "auf ein Geräusch hin stoppen und starten",
+     "kb": "selbst",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "kurze Sätze nachsprechen",
+     "kb": "sach",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "in der Gruppe Karten teilen und sich abwechseln",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Die Bewegung kommt, weil die Lehrkraft sie vormacht, nicht weil das Signal ertönt."
+    },
+    {
+     "t": "Der Satz ist fertig, sobald das Wenn-Teil gesagt ist."
+    },
+    {
+     "t": "Wenn und dann kann man beliebig vertauschen."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Satzanfang und Karten für Kinder, die noch wenig sprechen",
+     "art": "diff"
+    },
+    {
+     "t": "Umdrehen und zwei Bedingungen für sichere Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Wörter Trommel, Glocke, hüpfen, schleichen vorab zeigen und sprechen",
+     "art": "sprache"
+    },
+    {
+     "t": "Platz im Kreis frei räumen, Kartensätze in Umschläge packen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Alle Karten drucken, schneiden und je Gruppe in einen Umschlag legen (ein Signal, alle Bewegungen, Wenn und dann)",
+    "tage": 1
+   },
+   {
+    "t": "Trommel, Glocke, Triangel und Rassel bereitlegen",
+    "tage": 1
+   },
+   {
+    "t": "Platz im Kreis frei räumen und Magnete an die Tafel legen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Signalkarten groß",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Trommel",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='black' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cellipse cx='50' cy='38' rx='32' ry='12'/%3E%3Cpath d='M18 38v34c0 16 64 16 64 0V38M24 48l16 36 10-32 10 32 16-36'/%3E%3Cpath d='M58 26L86 6M44 24L18 4'/%3E%3C/svg%3E"
+     },
+     {
+      "v": "Glocke",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='black' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M22 72c10-8 8-22 10-34 2-26 34-26 36 0 2 12 0 26 10 34z'/%3E%3Cpath d='M50 18v-10M42 74c0 14 16 14 16 0'/%3E%3C/svg%3E"
+     },
+     {
+      "v": "Triangel",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='black' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M50 14L86 80H24'/%3E%3Cpath d='M14 80h0M18 68L44 22M66 52l24-14'/%3E%3C/svg%3E"
+     },
+     {
+      "v": "Rassel",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='black' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='62' cy='32' r='24'/%3E%3Cpath d='M45 49L16 84M54 24h0M68 28h0M60 40h0M70 40h0M86 8l8-6M92 24h7'/%3E%3C/svg%3E"
+     },
+     {
+      "v": "Klatschen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='black' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M30 80L18 50c-2-8 8-10 10-2l6 14V26c0-9 11-9 11 0v32M55 82l14-32c2-8-8-10-10-2l-6 14 2-36c1-9-10-10-11-1M30 80c4 10 20 12 25 2M72 14l8-8M80 30h12M20 14l-8-8'/%3E%3C/svg%3E"
+     },
+     {
+      "v": "Klopfen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='black' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M10 82h80M36 60c-10-4-14-22-4-30h26c10 0 12 8 8 12 8 2 8 10 2 14 6 4 2 14-8 14H44c-4 0-6-6-8-10zM70 68l10 6M30 72l-10 4M52 74v5'/%3E%3C/svg%3E"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Bewegungskarten groß",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "hüpfen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='black' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cellipse cx='50' cy='52' rx='26' ry='22'/%3E%3Ccircle cx='34' cy='30' r='10'/%3E%3Ccircle cx='66' cy='30' r='10'/%3E%3Cpath d='M34 30h0M66 30h0M36 52q14 10 28 0M28 62L8 72l12 12-10 6M72 62l20 10-12 12 10 6M42 74v16h-8M58 74v16h8'/%3E%3C/svg%3E"
+     },
+     {
+      "v": "Stein",
+      "r": "",
+      "bild": "zeichen:stein"
+     },
+     {
+      "v": "Baum",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='black' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='50' cy='34' r='28'/%3E%3Cpath d='M42 60v30h16V60M20 92h60'/%3E%3C/svg%3E"
+     },
+     {
+      "v": "Katze",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='black' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='68' cy='40' r='18'/%3E%3Cpath d='M54 29V12l12 11M74 23l12-11v17M62 38h1M76 38h1M68 46l-3 4M68 46l3 4M52 50C28 48 16 62 20 88h44V58M20 88C4 84 6 62 12 54'/%3E%3C/svg%3E"
+     },
+     {
+      "v": "Storch",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='black' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='62' cy='20' r='9'/%3E%3Cpath d='M70 22l24 8M56 27c-6 10 2 14-4 24M22 62c8-20 36-20 40-2-10 10-30 10-40 2zM46 68v26l10 2M34 68l8 12-12 6'/%3E%3C/svg%3E"
+     },
+     {
+      "v": "schlafen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='black' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='34' cy='56' r='20'/%3E%3Cpath d='M26 54q5 4 9 0M42 54q4 3 8 0M32 66h8M8 82h84M54 66c20-6 34 2 36 16M62 20h16L62 36h16M82 6h10L82 16h10'/%3E%3C/svg%3E"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Wenn- und dann-Karten",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "WENN",
+      "r": "",
+      "bild": "zeichen:hoeren"
+     },
+     {
+      "v": "DANN",
+      "r": "",
+      "bild": "zeichen:pfeil"
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Gruppensatz: Signale",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Trommel",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='black' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cellipse cx='50' cy='38' rx='32' ry='12'/%3E%3Cpath d='M18 38v34c0 16 64 16 64 0V38M24 48l16 36 10-32 10 32 16-36'/%3E%3Cpath d='M58 26L86 6M44 24L18 4'/%3E%3C/svg%3E"
+     },
+     {
+      "v": "Glocke",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='black' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M22 72c10-8 8-22 10-34 2-26 34-26 36 0 2 12 0 26 10 34z'/%3E%3Cpath d='M50 18v-10M42 74c0 14 16 14 16 0'/%3E%3C/svg%3E"
+     },
+     {
+      "v": "Triangel",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='black' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M50 14L86 80H24'/%3E%3Cpath d='M14 80h0M18 68L44 22M66 52l24-14'/%3E%3C/svg%3E"
+     },
+     {
+      "v": "Rassel",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='black' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='62' cy='32' r='24'/%3E%3Cpath d='M45 49L16 84M54 24h0M68 28h0M60 40h0M70 40h0M86 8l8-6M92 24h7'/%3E%3C/svg%3E"
+     },
+     {
+      "v": "Klatschen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='black' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M30 80L18 50c-2-8 8-10 10-2l6 14V26c0-9 11-9 11 0v32M55 82l14-32c2-8-8-10-10-2l-6 14 2-36c1-9-10-10-11-1M30 80c4 10 20 12 25 2M72 14l8-8M80 30h12M20 14l-8-8'/%3E%3C/svg%3E"
+     },
+     {
+      "v": "Klopfen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='black' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M10 82h80M36 60c-10-4-14-22-4-30h26c10 0 12 8 8 12 8 2 8 10 2 14 6 4 2 14-8 14H44c-4 0-6-6-8-10zM70 68l10 6M30 72l-10 4M52 74v5'/%3E%3C/svg%3E"
+     }
+    ]
+   },
+   {
+    "id": "k5",
+    "name": "Gruppensatz: Bewegungen",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "hüpfen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='black' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cellipse cx='50' cy='52' rx='26' ry='22'/%3E%3Ccircle cx='34' cy='30' r='10'/%3E%3Ccircle cx='66' cy='30' r='10'/%3E%3Cpath d='M34 30h0M66 30h0M36 52q14 10 28 0M28 62L8 72l12 12-10 6M72 62l20 10-12 12 10 6M42 74v16h-8M58 74v16h8'/%3E%3C/svg%3E"
+     },
+     {
+      "v": "Stein",
+      "r": "",
+      "bild": "zeichen:stein"
+     },
+     {
+      "v": "Baum",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='black' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='50' cy='34' r='28'/%3E%3Cpath d='M42 60v30h16V60M20 92h60'/%3E%3C/svg%3E"
+     },
+     {
+      "v": "Katze",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='black' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='68' cy='40' r='18'/%3E%3Cpath d='M54 29V12l12 11M74 23l12-11v17M62 38h1M76 38h1M68 46l-3 4M68 46l3 4M52 50C28 48 16 62 20 88h44V58M20 88C4 84 6 62 12 54'/%3E%3C/svg%3E"
+     },
+     {
+      "v": "Storch",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='black' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='62' cy='20' r='9'/%3E%3Cpath d='M70 22l24 8M56 27c-6 10 2 14-4 24M22 62c8-20 36-20 40-2-10 10-30 10-40 2zM46 68v26l10 2M34 68l8 12-12 6'/%3E%3C/svg%3E"
+     },
+     {
+      "v": "schlafen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='black' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='34' cy='56' r='20'/%3E%3Cpath d='M26 54q5 4 9 0M42 54q4 3 8 0M32 66h8M8 82h84M54 66c20-6 34 2 36 16M62 20h16L62 36h16M82 6h10L82 16h10'/%3E%3C/svg%3E"
+     }
+    ]
+   },
+   {
+    "id": "k6",
+    "name": "Gruppensatz: Wenn und dann",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "WENN",
+      "r": "",
+      "bild": "zeichen:hoeren"
+     },
+     {
+      "v": "DANN",
+      "r": "",
+      "bild": "zeichen:pfeil"
+     }
+    ]
+   },
+   {
+    "id": "k7",
+    "name": "Die Regeln zum Vorsprechen",
+    "art": "text",
+    "text": "Einstieg:\nWenn ich trommle, dann lauft ihr auf der Stelle.\nWenn die Glocke klingt, dann seid ihr Steine.\nWenn die Trommel schweigt, dann setzt ihr euch.\n\nBilder der Bewegungen:\nFrosch = hüpfen      Stein = ganz still\nBaum = Arme hoch     Katze = schleichen\nStorch = auf einem Bein     Kind = schlafen"
+   }
+  ],
+  "ziele": [
+   "Die Schülerinnen und Schüler können beim Regelspiel erst auf das passende Signal hin die genannte Bewegung ausführen.",
+   "Die Schülerinnen und Schüler können in der Vierergruppe mit Signal- und Bewegungskarte als ganzen Satz mit „wenn“ und „dann“ eine eigene Regel sprechen.",
+   "Die Schülerinnen und Schüler können im Abschlusskreis an einem Beispiel aus dem Spiel erklären, dass eine Wenn-Regel erst gilt, wenn die Bedingung eingetreten ist."
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Wer darf den Platz wechseln?",
+   "min": 5,
+   "soz": [
+    "kl"
+   ],
+   "ort": "Sitzkreis",
+   "methoden": [
+    "Lernspiel"
+   ],
+   "tz": [
+    1,
+    3
+   ],
+   "lehrer": "Spricht vor: „Wenn du etwas Blaues trägst, dann wechsle den Platz.“\nFragt ein sitzen gebliebenes Kind: „Warum bleibst du sitzen?“\nLässt danach Kinder neue Regeln erfinden, nur mit Kleidung oder Farben.",
+   "kinder": "Prüfen, ob die Bedingung auf sie zutrifft, und wechseln nur dann.\nSagen: „Ich habe nichts Blaues, also bleibe ich.“\nErfinden: „Wenn du Streifen trägst, dann wechsle den Platz.“",
+   "medien": [],
+   "kommentar": "Lohnt sich, wenn das Klassenspiel schnell gelaufen ist. Jetzt entscheidet nicht mehr ein Geräusch, sondern jedes Kind prüft an sich selbst, ob die Bedingung gilt."
+  },
+  "dida": {
+   "exemplar": "Die Spielregel zeigt in ihrer einfachsten Form, was eine Bedingung im Satz leistet: Etwas soll nur geschehen, wenn etwas anderes eintritt. Dasselbe Muster steckt in Klassenregeln, Spielanleitungen und später in jeder Erklärung mit „wenn“.",
+   "gegenwart": "Erstklässler leben mit Wenn-Regeln: Wenn es klingelt, gehen sie rein, wenn die Lehrkraft die Hand hebt, wird es leise. Sie befolgen solche Regeln täglich. Selbst eine aussprechen dürfen sie seltener.",
+   "zukunft": "Ab Klasse 3 und 4 wird aus dem gesprochenen Wenn-Satz ein Satzgefüge mit Verb am Ende und Komma. Kinder bringen dann die Erfahrung mit, dass beide Teile zusammengehören und der erste allein nichts auslöst. Spielanleitungen und Versuchsregeln bauen darauf auf.",
+   "struktur": "Die Regel hat zwei Teile mit festen Plätzen: hinter „Wenn“ das Signal, hinter „dann“ die Handlung. Die Handlung hängt vom Signal ab, nicht umgekehrt. Fehlt das Signal, geschieht nichts.",
+   "zugang": "Über den Körper wird sofort sichtbar, ob jemand die Bedingung beachtet. Die Falle mit der stummen Glocke erzeugt ein Lachen und zugleich die Frage, warum man noch nicht zum Stein werden durfte. Lesen muss dafür niemand, Ohr und Pfeil stehen für die beiden Wörter.",
+   "reduktion": "Ausgewählt ist nur die Bedingung mit „wenn“ und „dann“, mündlich. Komma, Verbstellung und Fachwörter bleiben weg, weil Kinder hier hören und handeln und nicht schreiben. Dass „dann“ ein hinzugefügtes Wort ist und der Satz auch ohne es geht, wird nicht besprochen.",
+   "methodik": "Erst handelt die ganze Klasse auf Zuruf, dann erfindet ein einzelnes Kind, dann die Gruppe, zuletzt entsteht daraus ein Klassenspiel. So wird der Satz schrittweise in den Mund der Kinder gelegt. Jede Gruppe hat ein eigenes Signal, damit die sechs Regeln im Klassenspiel nicht durcheinandergeraten.",
+   "diff": "Alle spielen mit und sprechen mindestens einen Satz. Die Basis legt Signal und Bewegung und spricht mit dem Satzanfang nach. Erweitert dreht den Satz um oder verlangt zwei Signale zugleich. Die Lehrkraft entscheidet in der Gruppe: Wer den Satz beim ersten Mal ganz sagt, bekommt die Umdreh-Aufgabe.",
+   "schwierig": "Kinder folgen dem Vormachen statt dem Signal: Die Lehrkraft macht eine Falle und fragt „Was hast du gehört?“. In den Gruppen wird es laut: Signale nur als Leise-Probe. Ein Kind sagt „Wenn ich trommle, dann ihr hüpft“: Die Lehrkraft wiederholt den Satz richtig und spielt weiter."
+  }
+ },
+ "blaetter": []
+}

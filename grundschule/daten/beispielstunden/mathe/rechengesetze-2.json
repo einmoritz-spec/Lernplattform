@@ -109,12 +109,18 @@
     "tz": [
      1
     ],
-    "lehrer": "Gibt zwei Kindern die Schilder „Ben, 9 Jahre“ und „Tante Ida, 34 Jahre“ und liest die kleine Szene vor (Text in den Notizen).\nFragt: „Holt Ben seine Tante irgendwann ein? Legt euch fest: ja oder nein.“\nSammelt Gründe an der Tafel, ohne zu werten.",
+    "lehrer": "Gibt zwei Kindern die Schilder „Ben, 9 Jahre“ und „Tante Ida, 34 Jahre“ und liest mit ihnen die kleine Szene.\nFragt: „Holt Ben seine Tante irgendwann ein? Legt euch fest: ja oder nein.“\nSammelt Gründe an der Tafel, ohne zu werten.",
     "kinder": "Zwei Kinder spielen Ben und Ida, die anderen hören zu.\nZeigen Daumen für ja oder nein und begründen, zum Beispiel „Ben wächst doch immer weiter“.\nHören die anderen Gründe an.",
     "medien": [
      {
-      "typ": "frei",
-      "name": "Namensschilder „Ben, 9“ und „Tante Ida, 34“"
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Namensschilder"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Szene"
      }
     ],
     "kommentar": "Die Frage ist echt umstritten: Ben wird älter, also scheint er aufzuholen. Das Festlegen macht neugierig auf die Prüfung."
@@ -135,7 +141,7 @@
      1
     ],
     "lehrer": "Stellt die beiden auf dem Bodenzahlenstrahl auf 9 und 34 und gibt ihnen das 2,50 m lange Unterschiedsband straff in die Hände.\nSchreibt 34 − 9 = 25 an.\nStellt die Zeitmaschine auf „in 6 Jahren“, „in 16 Jahren“, „vor 4 Jahren“ und „Bens Geburt“. Fragt vor jedem Sprung: „Wo landen sie? Was macht das Band?“\nWechselt vor jedem Sprung die beiden Spielkinder.\nFragt: „Wann ist Ben 34? Wie alt ist Ida dann?“",
-    "kinder": "Die Schauspieler gehen auf ihre Zahlen und spannen das Band.\nLesen mit: Der Unterschied ist 25.\nSagen voraus. Die Schauspieler gehen beide gleich viele Schritte. Alle notieren im Heft: 40 − 15, 50 − 25, 30 − 5, 25 − 0 und die Ergebnisse.\nDie neuen Spielkinder übernehmen das Band.\nRechnen: In 25 Jahren ist Ben 34, Ida ist dann 59. Ben holt sie nie ein.",
+    "kinder": "Die Schauspieler gehen auf ihre Zahlen und spannen das Band.\nLesen mit: Der Unterschied ist 25.\nSagen voraus. Die Schauspieler gehen beide gleich viele Schritte. Alle notieren im Heft 40 − 15, 50 − 25, 30 − 5, 25 − 0 mit Ergebnis.\nDie neuen Spielkinder übernehmen das Band.\nRechnen: In 25 Jahren ist Ben 34, Ida ist dann 59. Ben holt sie nie ein.",
     "medien": [
      {
       "typ": "frei",
@@ -162,17 +168,27 @@
     "tz": [
      2
     ],
-    "lehrer": "Schreibt 62 − 29 an: „Schiebt beide Zahlen mit eurer Zeitmaschine so, dass die Aufgabe leicht wird.“\nZeigt nur den leeren Rechenstrich mit zwei Punkten und einem Bogen.\nGibt den Basis-Paaren Steckwürfel und die Aufgaben 14 − 9, 13 − 8, 17 − 9, 16 − 7.\nSchreibt für alle anderen an: 53 − 19, 74 − 38, 81 − 47. Schnelle Paare bekommen die Profikarte.\nFragt: „Welche Zahl macht ihr rund? Was passiert mit der anderen?“",
-    "kinder": "Überlegen und probieren: Aus 62 − 29 wird 63 − 30 = 33.\nZeichnen den Rechenstrich und verschieben beide Punkte.\nBasis: bauen zwei Türme, setzen auf beide gleich viele Steine, bis die kleinere Zahl 10 ist: 15 − 10, 15 − 10, 18 − 10, 19 − 10.\nRechnen 54 − 20, 76 − 40, 84 − 50 und erklären abwechselnd ihre Schiebezahl.\nAntworten etwa: „29 wird 30, also muss 62 auch um 1 größer werden.“",
+    "lehrer": "Schreibt 62 − 29 an: „Schiebt beide Zahlen mit eurer Zeitmaschine so, dass die Aufgabe leicht wird.“\nZeigt nur den leeren Rechenstrich mit zwei Punkten und einem Bogen.\nGibt jedem Paar seine Aufgaben (siehe unten) und fragt beim Herumgehen: „Welche Zahl macht ihr rund? Was passiert mit der anderen?“\nLässt zum Schluss drei Paare je eine Aufgabe mit Schiebezahl nennen und schreibt sie an.",
+    "kinder": "Überlegen und probieren: Aus 62 − 29 wird 63 − 30 = 33.\nZeichnen den Rechenstrich und verschieben beide Punkte.\nErklären abwechselnd ihre Schiebezahl: „29 wird 30, also muss 62 auch um 1 größer werden.“\nVergleichen die drei genannten Aufgaben mit dem eigenen Weg.",
     "medien": [
      {
       "typ": "frei",
-      "name": "Rechenstrich im Heft; je Basis-Paar 30 Steckwürfel in zwei Farben; Profikarten"
+      "name": "Rechenstrich im Heft; je Basis-Paar 30 Steckwürfel in zwei Farben"
      },
      {
       "typ": "werkz",
       "ref": "timer",
       "name": "Timer"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Profikarte"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Lösungen"
      }
     ],
     "kommentar": "Verschoben wird die ganze Strecke zwischen den Zahlen. Die Türme zeigen dasselbe handelnd: Unten kommt gleich viel dazu, der Vorsprung oben bleibt.",
@@ -184,6 +200,20 @@
      "Fertig, wenn drei Aufgaben (Basis: vier) verschoben und gerechnet sind.",
      "Prüft eine Aufgabe durch Ergänzen oder Nachzählen.",
      "Schiebeaufgaben, danach Profikarte"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Baut für 14 − 9, 13 − 8, 17 − 9 und 16 − 7 zwei Türme, legt auf beide gleich viele Steine, bis die kleinere Zahl 10 ist, und liest ab: 15 − 10, 15 − 10, 18 − 10, 19 − 10."
+     },
+     {
+      "n": "Die meisten",
+      "t": "Verschiebt 53 − 19, 74 − 38 und 81 − 47 am Rechenstrich und rechnet 54 − 20, 76 − 40, 84 − 50."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Nimmt danach die Profikarte mit dreistelligen Aufgaben und entscheidet, bei welcher sich das Schieben nicht lohnt."
+     }
     ]
    },
    {
@@ -200,12 +230,17 @@
     "tz": [
      3
     ],
-    "lehrer": "Legt auf dem Zahlenstrahl ab 0 ein rotes Band bis 9 und daran ein blaues mit der Länge 5: 9 + 5 = 14.\nBehauptet: „Ich mache beide um 1 länger wie beim Minus. Dann bleibt 14.“\nFragt: „Was müsste ich tun, damit das Ende auf 14 bleibt?“\nEntwickelt das Plakat „Erst schieben, dann rechnen“ (siehe Notizen).",
+    "lehrer": "Legt auf dem Zahlenstrahl ab 0 ein rotes Band bis 9 und daran ein blaues mit der Länge 5: 9 + 5 = 14.\nBehauptet: „Ich mache beide um 1 länger wie beim Minus. Dann bleibt 14.“\nFragt: „Was müsste ich tun, damit das Ende auf 14 bleibt?“\nEntwickelt das Plakat „Erst schieben, dann rechnen“ mit je einem Satz für Minus und Plus.",
     "kinder": "Lesen die Länge am Strahl ab.\nWidersprechen: „Dann ist das Ende bei 16.“\nVerlängern ein Band um 1, verkürzen das andere um 1: 10 + 4 = 14.\nSprechen die beiden Sätze für Minus und Plus.",
     "medien": [
      {
       "typ": "frei",
       "name": "rotes Band 90 cm, blaues Band 50 cm, Plakat"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Tafelbild"
      }
     ],
     "kommentar": "Der falsche Vorschlag beugt der Übertragung vor: Beim Plus addieren sich die Längen, beim Minus zählt nur der Abstand."
@@ -227,7 +262,7 @@
      2,
      3
     ],
-    "lehrer": "Holt Ben und Ida zurück: „Holt er sie ein? Wer hat seine Meinung geändert und warum?“\nGibt Zettel aus: „45 − 18. Schiebe und rechne. Und 45 + 18?“\nLiest zwei Lösungen vor und lässt prüfen.",
+    "lehrer": "Holt Ben und Ida zurück: „Holt er sie ein? Wer hat seine Meinung geändert und warum?“\nGibt Zettel aus: „45 − 18. Schiebe und rechne. Und 45 + 18?“\nLiest zwei Lösungen ohne Namen vor und lässt prüfen.",
     "kinder": "Begründen: „Nein, beide werden gleich viel älter.“\nSchreiben zum Beispiel 47 − 20 = 27 und 43 + 20 = 63.\nPrüfen, ob richtig geschoben wurde.",
     "medien": [
      {
@@ -238,8 +273,8 @@
     "kommentar": "Die Ausgangsfrage wird entschieden. Die beiden Aufgaben mit gleichen Zahlen zeigen, ob jedes Kind Minus und Plus unterscheidet."
    }
   ],
-  "material": "2 Namensschilder: „Ben, 9 Jahre“, „Tante Ida, 34 Jahre“\nBodenzahlenstrahl 0 bis 50 aus Kreppband, alle 10 cm ein Strich mit Zahl (etwa 5 m lang)\n1 Schnur 2,50 m (Unterschiedsband), 1 rotes Band 90 cm, 1 blaues Band 50 cm, dazu 10 cm Rot und Blau zum Anlegen\nAlle: Heft, Bleistift; 1 Zettel für den Schluss\nJe Basis-Paar: 30 Steckwürfel in zwei Farben\nProfikarte (Erweitert, 4 Stück): „342 − 198, 523 − 297, 614 − 305, 485 − 231. Welche Zahl schiebt ihr? Bei welcher Aufgabe lohnt sich das Schieben nicht?“\nPlakat für das Merkbild",
-  "notizen": "Didaktischer Schwerpunkt\n– Beim Minus beide Zahlen gleich verändern: Der Unterschied bleibt. Beim Plus gegensinnig. Das Fachwort Konstanzgesetz müssen die Kinder nicht lernen.\nText zum Vorlesen\n– Ben: „Tante Ida, ich bin jetzt 9 und du bist 34. Aber ich wachse und wachse!“\n– Ida: „Ich werde auch älter, Ben.“\n– Ben: „Warte nur, irgendwann hole ich dich ein!“\nTafelbild und Plakat\n– Überschrift: Erst schieben, dann rechnen.\n– Minus: 62 − 29 wird 63 − 30 = 33. Beide Zahlen plus 1, der Unterschied bleibt.\n– Plus: 9 + 5 wird 10 + 4 = 14. Eine Zahl plus 1, die andere minus 1.\nLösungen\n– 53 − 19 = 54 − 20 = 34; 74 − 38 = 76 − 40 = 36; 81 − 47 = 84 − 50 = 34.\n– Basis: 14 − 9 = 5, 13 − 8 = 5, 17 − 9 = 8, 16 − 7 = 9.\n– Profikarte: 344 − 200 = 144, 526 − 300 = 226, 609 − 300 = 309. Bei 485 − 231 = 254 lohnt es sich kaum, weil man Stelle für Stelle ohne Übergang rechnen kann.\nDifferenzierung\n– Basis: Türme bauen, ein Satzanfang „Ich habe bei beiden … dazugetan.“\n– Erweitert: Profikarte, Begründung mit Fachwörtern.\nSicherheit\n– Kreppband und Bänder flach halten, das Unterschiedsband nur in der Hand, nie um Hals oder Beine.\nWenn die Zeit knapp wird\n– Beim Schieben reichen 62 − 29 und eine weitere Aufgabe. Am Schluss nur die Minusaufgabe auf dem Zettel.",
+  "material": "Bodenzahlenstrahl 0 bis 50, Schnur 2,50 m als Unterschiedsband\n1 rotes Band 90 cm, 1 blaues Band 50 cm, je 10 cm zum Anlegen\nAlle: Heft, Bleistift, 1 Zettel für den Schluss\nJe Basis-Paar: 30 Steckwürfel in zwei Farben\nPlakat für das Merkbild, Timer",
+  "notizen": "Plan B\n– Wenn die Zeit knapp wird: beim Schieben reichen 62 − 29 und eine weitere Aufgabe, am Schluss nur die Minusaufgabe.\n– Ist kein Platz für den Bodenzahlenstrahl, wird der Strahl an die Tafel gezeichnet und das Band darauf gehalten.\n\nErwartete Ergebnisse\n– Der Unterschied bleibt 25, solange beide gleich viele Schritte gehen.\n– Beim Plus wird gegensinnig verändert.\n\nSicherheit\n– Kreppband und Bänder flach halten, das Unterschiedsband nur in der Hand, nie um Hals oder Beine.\n\nOrganisation\n– In der Zeitmaschine vor jedem Sprung die Spielkinder wechseln. Der Strahl endet bei 50, „in 25 Jahren“ wird nur gerechnet.",
   "sachanalyse": "Gleich und gegensinnig verändern\n– Beim Subtrahieren bleibt das Ergebnis gleich, wenn man beide Zahlen um dieselbe Zahl vergrößert oder verkleinert, etwa 14 − 9 und 15 − 10 [[pkarsv 28]]\n– Beim Addieren bleibt das Ergebnis gleich, wenn man eine Zahl vergrößert und die andere entsprechend verkleinert [[pkarsv 28]]\n– Im Einspluseins wird so aus 9 + 4 die leichtere Aufgabe 10 + 3 [[pkarsv 38]]\nVerwandte Beziehungen\n– Bei der Division kann man Dividend und Divisor gleichsinnig verändern, etwa 250 : 5 = 500 : 10 [[pka1d1 3]]\n– Mit Hilfsaufgaben lassen sich durch eine kleine Veränderung weitere Aufgaben berechnen [[pkarsv 53]]\n– Bei der Multiplikation bleibt das Ergebnis gleich, wenn eine Zahl multipliziert und die andere entsprechend dividiert wird [[pkarsv 28]]\nFehlerquellen\n– Ein Vorgehen, das beim Addieren funktioniert, übertragen Kinder auch auf andere Rechenarten, wo es nicht passt, etwa beim Malrechnen mit zweistelligen Zahlen [[pkabk 3]]\n– Beim Subtrahieren darf man die Zahlen nicht vertauschen [[pkarsv 28]]",
   "lernvoraussetzungen": "Die Kinder rechnen im Zahlenraum bis 1000 plus und minus, kennen den leeren Rechenstrich und deuten eine Minusaufgabe auch als Unterschied zwischen zwei Zahlen.",
   "lv": {
@@ -308,7 +343,104 @@
    "Der Schüler kann am Bodenzahlenstrahl mit dem Unterschiedsband mit eigenen Worten beschreiben, dass der Unterschied gleich bleibt, wenn beide Zahlen um gleich viel wachsen.",
    "Der Schüler kann mit Rechenstrich oder Steckwürfeltürmen passend Minusaufgaben in leichtere Aufgaben umformen.",
    "Der Schüler kann an zwei Bändern für die Aufgabe 9 + 5 anschaulich begründen, warum man beim Plusrechnen gegensinnig verändern muss."
-  ]
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Namensschilder",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Ben, 9 Jahre"
+     },
+     {
+      "v": "Tante Ida, 34 Jahre"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Szene zum Vorlesen",
+    "art": "text",
+    "text": "Ben: „Tante Ida, ich bin jetzt 9 und du bist 34. Aber ich wachse und wachse!“\nIda: „Ich werde auch älter, Ben.“\nBen: „Warte nur, irgendwann hole ich dich ein!“"
+   },
+   {
+    "id": "k3",
+    "name": "Profikarte",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "erw",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "342 − 198, 523 − 297, 614 − 305, 485 − 231. Welche Zahl schiebt ihr? Wo lohnt sich das Schieben nicht?",
+      "n": 4
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Tafelbild und Plakat",
+    "art": "text",
+    "text": "Erst schieben, dann rechnen.\n\nMinus: 62 − 29 wird 63 − 30 = 33.\nBeide Zahlen plus 1, der Unterschied bleibt.\n\nPlus: 9 + 5 wird 10 + 4 = 14.\nEine Zahl plus 1, die andere minus 1."
+   },
+   {
+    "id": "k5",
+    "name": "Lösungen",
+    "art": "text",
+    "text": "62 − 29 = 63 − 30 = 33\n53 − 19 = 54 − 20 = 34\n74 − 38 = 76 − 40 = 36\n81 − 47 = 84 − 50 = 34\nBasis: 14 − 9 = 5, 13 − 8 = 5, 17 − 9 = 8, 16 − 7 = 9\nProfikarte: 344 − 200 = 144, 526 − 300 = 226, 609 − 300 = 309. 485 − 231 = 254 rechnet man Stelle für Stelle ohne Übergang, Schieben lohnt kaum.\nZettel: 45 − 18 = 47 − 20 = 27. 45 + 18 = 43 + 20 = 63."
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Die fehlende Zahl der Zeitmaschine",
+   "min": 7,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Aufgaben bearbeiten"
+   ],
+   "tz": [
+    2
+   ],
+   "lehrer": "Schreibt an: 83 − 46 = ☐ − 50 und ☐ − 28 = 72 − 30.\nFragt: „Welche Zahl gehört in die Lücke? Findet sie, ohne die Aufgabe auszurechnen.“\nLässt ein Paar am Rechenstrich zeigen, wie weit beide Punkte gewandert sind.",
+   "kinder": "Vergleichen die bekannten Zahlen: 46 wird 50, also plus 4, die Lücke heißt 87.\nVon 30 zurück auf 28 sind es minus 2, die Lücke heißt 70.\nPrüfen, indem sie beide Seiten ausrechnen: 37 und 37, 42 und 42.",
+   "medien": [],
+   "kommentar": "Lohnt sich nach einem schnellen Plus-Vergleich. Die Kinder müssen die Verschiebung an einer Zahl ablesen und auf die andere übertragen, statt nur vorwärts zu rechnen."
+  },
+  "vorher": [
+   {
+    "t": "Bodenzahlenstrahl von 0 bis 50 aus Kreppband kleben, ein Strich alle 10 cm (etwa 5 m)",
+    "tage": 1
+   },
+   {
+    "t": "Schnur 2,50 m sowie rotes Band 90 cm und blaues Band 50 cm mit je 10 cm Zusatzstück zuschneiden",
+    "tage": 1
+   },
+   {
+    "t": "Namensschilder und 4 Profikarten drucken",
+    "tage": 1
+   },
+   {
+    "t": "Je Basis-Paar 30 Steckwürfel in zwei Farben abzählen",
+    "tage": 0
+   }
+  ],
+  "dida": {
+   "exemplar": "Der Altersunterschied ist ein Unterschied, den jedes Kind aus dem Leben für unveränderlich halten kann, sobald er einmal geprüft ist. An ihm zeigt sich das gleichsinnige Verändern: Eine Differenz bleibt, wenn beide Zahlen gemeinsam wandern. Das trägt jede geschickt verschobene Minusaufgabe.",
+   "gegenwart": "Neunjährige vergleichen ihr Alter mit Geschwistern und Erwachsenen und überlegen, wann sie „aufgeholt“ haben. Dieselbe Frage begegnet ihnen bei jeder Minusaufgabe mit 29 oder 198, die sie lieber mit 30 oder 200 rechnen würden.",
+   "zukunft": "Das Verschieben macht aus Aufgaben mit Übergang welche ohne, im Kopf und später beim Überschlagen mit großen Zahlen. Bei Brüchen und Termen kommt derselbe Gedanke wieder: Man darf eine Darstellung ändern, wenn der gesuchte Wert gleich bleibt.",
+   "struktur": "Eine Minusaufgabe ist der Abstand zweier Punkte am Zahlenstrahl. Schiebt man beide Punkte gleich weit, bleibt der Abstand, schiebt man nur einen, ändert er sich. Beim Plus werden zwei Längen aneinandergelegt, deshalb muss eine schrumpfen, wenn die andere wächst.",
+   "zugang": "Die Behauptung, Ben werde die Tante einholen, klingt für viele richtig, weil er ja wächst. Zwei Kinder gehen die Jahre wirklich ab und halten das Band straff in der Hand. Der Widerspruch löst sich daran, dass auch Ida jeden Schritt mitgeht.",
+   "reduktion": "Verschoben wird in der Regel so, dass die abzuziehende Zahl glatt wird. Division und Multiplikation mit ihren eigenen Konstanzregeln bleiben weg, das Plus erscheint nur als Gegenfall. Die Wörter Minuend und Subtrahend sind Zusatz, die Aussage „beide gleich verändern“ reicht fachlich.",
+   "methodik": "Erst handeln alle mit zwei Spielkindern, dann verschiebt jedes Paar selbst am Strich oder Turm, sonst bliebe die Einsicht bei den Schauspielern. Der falsche Vorschlag zum Plus kommt erst danach, weil er eine sichere Minusregel zum Widersprechen braucht. Ein Band als Länge zeigt Abstand und Summe besser als eine Rechnung.",
+   "diff": "Alle sagen die Sprünge der Zeitmaschine voraus und schieben mindestens drei Aufgaben. Basis baut zwei Türme bis 20 und erlebt, dass der Vorsprung oben bleibt, Erweitert verschiebt dreistellig und entscheidet, wo es sich nicht lohnt. Die Lehrkraft gibt die Türme, wenn ein Paar beim ersten Versuch eine Zahl größer und die andere kleiner macht.",
+   "schwierig": "Viele verändern beim Minus wie beim Plus gegensinnig; dann geht das Paar mit dem Band je einen Schritt in entgegengesetzte Richtungen und sieht, dass der Abstand wächst. Manche verschieben nur die abzuziehende Zahl und vergessen die andere; die Frage „Ist Ida auch mitgegangen?“ hilft. Bei Sprüngen rückwärts wird zuerst laut mitgezählt."
+  }
  },
  "blaetter": []
 }

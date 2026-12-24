@@ -145,15 +145,11 @@
     "medien": [
      {
       "typ": "frei",
-      "name": "ein handgeschöpftes Blatt, eine Zeitung"
+      "name": "1 handgeschöpftes Blatt, 1 Zeitung"
      },
      {
       "typ": "frei",
-      "name": "je Tisch Reste der drei Sorten und 2 Lupen"
-     },
-     {
-      "typ": "frei",
-      "name": "Eimer für Schnipsel"
+      "name": "je Tisch Reste der drei Sorten und 2 Lupen; 1 Eimer für Schnipsel"
      }
     ],
     "kommentar": "Die Risskante macht die Fasern sichtbar. Ohne sie bliebe das Schöpfen ein Kunststück, bei dem aus Matsch zufällig Papier wird."
@@ -196,20 +192,27 @@
      1,
      3
     ],
-    "lehrer": "Zeigt das über Nacht eingeweichte Papier und püriert eine Handvoll davon selbst, fern von den Wannen.\nSchüttet den Brei in eine der vorbereiteten Wannen: „Die Papiermacher nannten den Bottich Bütte.“\nMacht ein ganzes Blatt vor: rühren, Form mit Deckel schräg eintauchen, waagerecht heben, abtropfen, Deckel abheben, auf das feuchte Tuch stürzen, mit dem Schwamm drücken, Form abheben.\nSagt: „Das Aufdrücken auf Filz heißt gautschen.“\nMischt 6 Wortkarten an der Tafel und fragt: „Was kommt zuerst?“\nFragt beim Sieb: „Wo ist das Wasser hin? Wo sind die Fasern?“",
+    "lehrer": "Zeigt das über Nacht eingeweichte Papier und püriert eine Handvoll davon selbst, fern von den Wannen.\nSchüttet den Brei in eine der vorbereiteten Wannen: „Die Papiermacher nannten den Bottich Bütte.“\nMacht ein ganzes Blatt vor: rühren, Form mit Deckel schräg eintauchen, waagerecht heben, abtropfen, Deckel abheben, auf das feuchte Tuch stürzen, mit dem Schwamm drücken, Form abheben.\nSagt: „Das Aufdrücken auf Filz heißt gautschen.“\nHängt 6 Wortkarten durcheinander an die Tafel und fragt: „Was kommt zuerst?“\nFragt beim Sieb: „Wo ist das Wasser hin? Wo sind die Fasern?“",
     "kinder": "Halten beim Pürieren Abstand.\nSchauen zu und beschreiben: „Die Fasern schwimmen.“\nOrdnen die Karten: Rühren, Schöpfen, Abtropfen, Deckel abheben, Gautschen, Pressen.\nAntworten: „Das Wasser läuft durch, die Fasern bleiben liegen.“\nMachen die Bewegung beim Herausheben in der Luft nach: gerade und waagerecht.",
     "medien": [
      {
       "typ": "frei",
-      "name": "Stabmixer und hoher Eimer (nur Lehrkraft)"
+      "name": "Stabmixer und hoher Eimer (nur Lehrkraft), 1 Wanne, 1 Schöpfrahmen mit Deckel, Tücher, Schwamm"
      },
      {
-      "typ": "frei",
-      "name": "1 Wanne, 1 Form mit Deckel, Tücher, Schwamm"
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Wortkarten Arbeitsschritte"
      },
      {
-      "typ": "frei",
-      "name": "6 Wortkarten Arbeitsschritte"
+      "typ": "karten",
+      "ref": "k6",
+      "name": "Vorbereitung Faserbrei und Muster"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Tafelbild"
      }
     ],
     "kommentar": "Das Vormachen zeigt die heikle Stelle, das gerade Herausheben. Die gelegten Karten bleiben als Arbeitsplan an der Tafel und entlasten in der Werkstatt."
@@ -229,16 +232,22 @@
      1,
      5
     ],
-    "lehrer": "Teilt 6 Gruppen zu 4 ein, je 2 Gruppen für Zeitung, Eierkarton und Kopierpapier.\nGibt die 4 Bildkarten aus und erklärt: „Nach jedem Blatt wandern die Karten im Uhrzeigersinn.“\nStellt alle 5 Minuten den Timer und ruft: „Wechsel!“\nHilft am Sieb: „Halte es wie ein Tablett.“\nNach vier Runden: „Jetzt das Forscherblatt. Was passiert mit einer Kelle Brei mehr?“\nGibt nach je zwei Blättern eine Kelle Brei nach.",
-    "kinder": "Stehen an ihrer Wanne: Kind 1 schöpft, Kind 2 gautscht, Kind 3 legt das nächste Tuch auf und presst den Stapel, Kind 4 rührt vor dem Schöpfen und schreibt Namen auf Zettel.\nWechseln viermal, jedes Kind schöpft ein Blatt.\nIm fünften Durchgang sagt das Forscherkind voraus: „Das Blatt wird dicker“, gibt eine Kelle Brei dazu und schöpft; die Gruppe vergleicht mit den ersten Blättern.\nPressen den Stapel zwischen zwei Brettern mit flachen Händen.",
+    "lehrer": "Teilt 6 Gruppen zu 4 ein, je 2 Gruppen für Zeitung, Eierkarton und Kopierpapier.\nGibt die 4 Bildkarten aus und erklärt: „Jede Runde ein Blatt. Danach wandern die Karten im Uhrzeigersinn.“\nStellt alle 3 Minuten den Timer und ruft: „Wechsel!“\nHilft am Sieb: „Halte es wie ein Tablett.“\nGibt nach je zwei Blättern eine Kelle Brei nach.\nNach acht Runden: „Jetzt das Forscherblatt. Was passiert mit einer Kelle Brei mehr?“",
+    "kinder": "Verteilen die Aufgaben an der Wanne: Kind 1 schöpft, Kind 2 gautscht, Kind 3 legt das Tuch auf und presst, Kind 4 rührt und schreibt den Namen.\nWechseln nach jeder Runde, jedes Kind schöpft zwei Blätter.\nHelfen beim Gautschen und Pressen mit, wenn die eigene Aufgabe erledigt ist.\nBeim Forscherblatt sagt ein Kind voraus: „Das Blatt wird dicker“, gibt eine Kelle Brei dazu und schöpft; die Gruppe vergleicht.\nPressen den Stapel zwischen zwei Brettern mit flachen Händen.",
     "medien": [
      {
       "typ": "frei",
-      "name": "6 Wannen mit Faserbrei, 6 Formen mit Deckel"
+      "name": "6 Wannen mit Faserbrei, 6 Schöpfrahmen mit Deckel, je Gruppe 10 feuchte Tücher, Schwamm, 2 Bretter, Kelle mit Brei, Namenszettel"
      },
      {
-      "typ": "frei",
-      "name": "je Gruppe 4 Bildkarten und 1 Forscherkarte, 6 Tücher, Schwamm, 2 Bretter, Kelle mit Brei, Namenszettel"
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Bildkarten Stationen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Forscherkarte"
      },
      {
       "typ": "werkz",
@@ -246,15 +255,25 @@
       "name": "Timer"
      }
     ],
-    "kommentar": "Vier feste Stationen halten alle beschäftigt: Niemand wartet, und jedes Kind macht jeden Handgriff einmal. Das Forscherblatt ändert nur eine Sache, die Fasermenge.",
+    "kommentar": "Vier feste Aufgaben halten alle beschäftigt, und jedes Kind schöpft zweimal. Beim zweiten Blatt kann es die Bewegung sofort verbessern.",
     "auftrag": [
-     "4 Runden zu 5 Minuten und ein Forscherblatt",
+     "8 Runden zu 3 Minuten und ein Forscherblatt",
      "Schöpft, gautscht, presst und rührt reihum.",
      "Zu viert an eurer Wanne",
      "Bildkarten und Arbeitsplan an der Tafel",
-     "Fertig, wenn jedes Kind ein Blatt mit Namen hat und das Forscherblatt liegt.",
-     "Ist das Blatt überall gleich dick? Haltet die Tücher nebeneinander und schaut.",
+     "Fertig, wenn jedes Kind zwei Blätter mit Namen hat und das Forscherblatt liegt.",
+     "Haltet die Tücher nebeneinander: Ist jedes Blatt überall gleich dick?",
      "Eigenes Schöpfpapier"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Arbeitet mit den Bildkarten. Beim zweiten eigenen Blatt wird das Sieb ohne Hilfe waagerecht gehoben."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Führt nach den acht Runden das Forscherblatt mit der Forscherkarte durch und vergleicht es mit den eigenen ersten Blättern."
+     }
     ]
    },
    {
@@ -275,11 +294,7 @@
     "medien": [
      {
       "typ": "frei",
-      "name": "Lappen, Zeitung, Trockenfläche"
-     },
-     {
-      "typ": "frei",
-      "name": "großes Küchensieb"
+      "name": "Lappen, Zeitung, Trockenfläche, großes Küchensieb"
      }
     ],
     "kommentar": "Nasse Böden sind die größte Gefahr dieser Stunde. Feste Aufgaben je Nummer verhindern Gedränge."
@@ -300,16 +315,22 @@
      2,
      4
     ],
-    "lehrer": "Gibt jeder Gruppe die trockenen Muster Z, E, K (vom Vortag) und je 2 Prüfstreifen pro Sorte.\nSagt: „Vergleicht Farbe, Dicke, Oberfläche. Dann reißt: Beide Hände, gleich breiter Streifen, langsam ziehen.“\nSpannt eine Leine mit den Schildern „riss leicht“, „mittel“, „hielt am meisten“.\nBittet jede Gruppe, ihre drei Muster dazu zu klammern.\nFragt: „Sind sich alle Gruppen einig? Warum vielleicht nicht?“",
-    "kinder": "Fühlen und halten die Muster gegen das Fenster.\nZiehen die Streifen, jedes Kind zieht mindestens einen.\nLegen eine Rangfolge fest und klammern die Muster an die Leine.\nVergleichen: „Bei uns hielt das eine am meisten, bei Gruppe 3 ein anderes.“\nVermuten: „Nicht jeder hat gleich fest gezogen“, „Die Blätter waren nicht gleich dick.“",
+    "lehrer": "Gibt jeder Gruppe die vorbereiteten trockenen Muster Z, E, K und je 2 Prüfstreifen pro Sorte.\nSagt: „Vergleicht Farbe, Dicke, Oberfläche. Dann reißt: Beide Hände, gleich breiter Streifen, langsam ziehen.“\nSpannt eine Leine mit den Schildern „riss leicht“, „mittel“, „hielt am meisten“.\nBittet jede Gruppe, ihre drei Muster dazu zu klammern.\nFragt: „Sind sich alle Gruppen einig? Warum vielleicht nicht?“",
+    "kinder": "Fühlen und halten die Muster gegen das Fenster.\nZiehen die Streifen; je zwei Kinder reißen dieselbe Sorte und vergleichen.\nLegen eine Rangfolge fest und klammern die Muster an die Leine.\nVergleichen: „Bei uns hielt das eine am meisten, bei Gruppe 3 ein anderes.“\nVermuten: „Nicht jeder hat gleich fest gezogen“, „Die Blätter waren nicht gleich dick.“",
     "medien": [
      {
       "typ": "frei",
-      "name": "je Gruppe 3 Muster und 6 Prüfstreifen (2 cm breit)"
+      "name": "je Gruppe 3 getrocknete Muster (Z, E, K) und 6 Prüfstreifen; 1 Wäscheleine, 18 Klammern"
      },
      {
-      "typ": "frei",
-      "name": "Wäscheleine, 18 Klammern, 3 Schilder"
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Schilder für die Vergleichsleine"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Tafelbild"
      }
     ],
     "kommentar": "Die Leine zeigt alle Ergebnisse nebeneinander. Unterschiede zwischen den Gruppen führen zur Frage, ob der Test gerecht war, und das ist forschendes Denken.",
@@ -317,10 +338,20 @@
      "12 Minuten prüfen",
      "Vergleicht und reißt, dann klammert die Muster an die Leine.",
      "Zu viert",
-     "Fragekarte an der Tafel: Farbe, Dicke, Oberfläche, Reißen",
+     "Tafelbild: Farbe, Dicke, Oberfläche, Reißen",
      "Fertig, wenn eure drei Muster hängen.",
      "Zwei Kinder ziehen dieselbe Sorte: Kommen sie auf das Gleiche?",
      "Rangfolge an der Leine"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Fühlt, hält gegen das Fenster, reißt und legt die drei Muster in eine Rangfolge."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Prüft zusätzlich, ob der Vergleich gerecht war: Sind die Streifen gleich breit und gleich dick? Sagt der Gruppe, was man ändern müsste."
+     }
     ]
    },
    {
@@ -344,15 +375,20 @@
     "medien": [
      {
       "typ": "frei",
-      "name": "Zettel für das Exit-Ticket"
+      "name": "24 Zettel für das Exit-Ticket"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Tafelbild"
      }
     ],
     "kommentar": "Der Zettel verlangt eine Wahl mit Grund und zeigt, wer Beobachtung und Verwendung verbinden kann."
    }
   ],
-  "material": "Vorher (Vortag): je Sorte 70 g trockenes Altpapier klein reißen und über Nacht einweichen (Zeitung ohne Glanzseiten, Eierkarton, weißes Kopierpapier), dazu je Sorte 30 g für die Muster\n24 Musterblätter (A6) schöpfen und trocknen: je Sorte 8, davon 6 als Muster mit Z, E oder K beschriftet und 2 für 12 Prüfstreifen (2 cm breit, quer geschnitten)\nVor der Stunde: das eingeweichte Papier pürieren und auf die Wannen verteilen, eine Handvoll zum Vormachen aufheben\n6 Wannen (etwa 10 l) mit je 5 l Wasser und Brei aus 30 g Papier, dazu Reservebrei; 6 Kellen\n6 Schöpfrahmen mit Sieb (Format A6), je mit Deckelrahmen; 1 weiterer zum Vormachen\n36 Spültücher oder Filze (feucht), 6 Schwämme, 12 Bretter, Zeitung, Lappen, Malkittel\nJe Gruppe 4 Bildkarten: 1 Schöpfen, 2 Gautschen, 3 Tuch und Pressen, 4 Rühren und Namen\nJe Gruppe 1 Forscherkarte: „Wir geben 1 Kelle Brei dazu. Ich vermute: Das Blatt wird … Danach sehe ich: …“\nBasis hat die Bildkarten, Erweitert zusätzlich die Forscherkarte.\nStabmixer, Eimer, Küchensieb, 6 Placemats, Lupen, Wortkarten, Wäscheleine, 18 Klammern, 3 Schilder, Zettel",
-  "notizen": "Didaktischer Schwerpunkt\n– Eine Einsicht: Fasern, die im Wasser schwimmen, legen sich auf dem Sieb zu einem neuen Blatt zusammen. Woraus sie stammen, sieht und spürt man.\n– Mustern mit Kleister kommt hier nicht vor.\n\nVorher ausprobieren\n– Mit 30 g Papier auf 5 l Wasser muss ein Blatt das Sieb ganz bedecken und sich nach dem Stürzen als Ganzes vom Sieb lösen. Sonst Brei zugeben oder das Tuch stärker anfeuchten.\n– Alle drei Sorten einmal schöpfen, trocknen und reißen. So kennt man die Unterschiede, ohne sie den Kindern vorzusagen.\n\nWortkarten für die Tafel\n– Rühren. Mit Deckel schöpfen. Abtropfen lassen. Deckel abheben. Gautschen. Pressen.\n\nBildkarten (Zeichnung und Wort)\n– 1 Schöpfen: Deckel auf die Form, schräg eintauchen, gerade und waagerecht herausheben, abtropfen.\n– 2 Gautschen: Deckel abheben, Form auf das Tuch stürzen, mit dem Schwamm drücken, Form langsam abheben.\n– 3 Tuch und Pressen: neues feuchtes Tuch auflegen, Stapel zwischen die Bretter, mit flachen Händen drücken.\n– 4 Rühren und Namen: vor jedem Schöpfen umrühren, Namenszettel an das Tuch.\n\nDifferenzierung\n– Basis: Bildkarten, Satzanfang „Die Fasern schwimmen … und bleiben …“. Alle schöpfen, niemand schaut nur zu.\n– Erweitert: führt das Forscherblatt durch, ruft den Wechsel aus, prüft beim Vergleich, ob gerecht getestet wurde.\n– Früher fertig: Muster auf dem Tuch mit dem Nachbartisch vergleichen und Unterschiede auf den Placemat-Rand schreiben.\n– Weniger als 24 Kinder: In Dreiergruppen rührt das schöpfende Kind selbst und schreibt auch den Namenszettel.\n\nSicherheit\n– Den Stabmixer bedient nur die Lehrkraft, an einem trockenen Tisch, nie über den Wannen.\n– Pfützen sofort wischen. Wannen stehen mitten auf dem Tisch und werden nicht von Kindern getragen.\n– Brei und Wasser werden nicht getrunken; nach der Arbeit Hände waschen. Kinder mit wunden Händen tragen Handschuhe.\n\nWenn die Zeit knapp wird\n– Das Forscherblatt nur an zwei Wannen.\n– Das Exit-Ticket mündlich im Blitzlicht.",
-  "sachanalyse": "Recycling\n– Papierschöpfen ist ein Beispiel für Recycling [[lpwe26 10]]\n\nSo arbeiteten die Papiermacher\n– In einem Bottich, der Bütte, schwimmen die Fasern in viel Wasser [[dmpapier]]\n– Mit der Form, einem Holzrahmen mit Metallsieb, werden Fasern und Wasser herausgeschöpft [[dmpapier]]\n– Ein aufgelegter Rahmen, der Deckel, hält den Brei am Rand fest [[dmpapier]]\n– Das Wasser läuft durch das Sieb ab, die Fasern bleiben als Blatt liegen [[dmpapier]]\n– Beim Gautschen wird das Blatt auf einen feuchten Filz gedrückt [[dmpapier]]\n– Zum Schluss wird das Blatt im Stapel gepresst [[dmpapier]]",
+  "material": "6 Wannen (etwa 10 l), 6 Kellen, 7 Schöpfrahmen A6 mit Deckel, 60 feuchte Spültücher oder Filze, 6 Schwämme, 12 Bretter\nJe Sorte 100 g trockenes Altpapier (Zeitung, Eierkarton, Kopierpapier), Stabmixer, hoher Eimer, Küchensieb\n24 getrocknete Muster und 36 Prüfstreifen, 6 Placemats, 2 Lupen je Tisch, Wäscheleine, 18 Klammern, Zeitung, Lappen, Malkittel, 24 Zettel, Stifte",
+  "notizen": "Plan B\n– Löst sich das Blatt nicht: Tuch feuchter machen und länger mit dem Schwamm drücken.\n– Weniger als 24 Kinder: In Dreiergruppen rührt das schöpfende Kind selbst.\n– Zeit knapp: Forscherblatt nur an zwei Wannen, Exit-Ticket mündlich.\nErwartete Ergebnisse\n– Zeitungsblätter werden grau, Eierkartonblätter rau und graubraun, Kopierpapier hell. Welche Sorte am besten hält, zeigt erst der eigene Versuch vorher.\nSicherheit\n– Den Stabmixer bedient nur die Lehrkraft an einem trockenen Tisch.\n– Pfützen sofort wischen. Wannen stehen mitten auf dem Tisch und werden nicht getragen.\n– Brei wird nicht getrunken, danach Hände waschen. Kinder mit wunder Haut tragen Handschuhe.",
+  "sachanalyse": "Recycling\n– Papierschöpfen ist ein Beispiel für Recycling [[lpwe26 10]]\n\nSo arbeiteten die Papiermacher\n– In einem Bottich, der Bütte, schwimmen die Fasern in viel Wasser [[dmpapier]]\n– Mit der Form, einem Holzrahmen mit Metallsieb, werden Fasern und Wasser herausgeschöpft [[dmpapier]]\n– Ein aufgelegter Rahmen, der Deckel, hält den Brei am Rand fest [[dmpapier]]\n– Das Wasser läuft durch das Sieb ab, die Fasern bleiben als Blatt liegen [[dmpapier]]\n– Beim Gautschen wird das Blatt auf einen feuchten Filz gedrückt [[dmpapier]]\n– Zum Schluss wird das Blatt im Stapel gepresst [[dmpapier]]\nWoher die Fasern stammen\n– Rohstoff für Papier ist vor allem Holz, außerdem wird Altpapier verwendet [[guvpap]]",
   "lernvoraussetzungen": "Die Kinder kennen Altpapier aus dem Alltag und wissen, dass es gesammelt wird. Sie können in einer Vierergruppe Aufgaben abwechselnd übernehmen und eine Vermutung mit einem Grund aufschreiben. Das Schöpfen ist für die meisten neu und wird vorgemacht.",
   "lv": {
    "vw": [
@@ -420,7 +456,192 @@
    "Die Schülerinnen und Schüler können am Tafelbild der Arbeitsschritte mit den Wörtern Fasern, Bütte und Sieb erklären, wie aus dem Brei im Wasser wieder ein Blatt wird.",
    "Die Schülerinnen und Schüler können mit der eigenen Vermutung und den Ergebnissen mit mindestens einer Beobachtung begründen, welches Altpapier für einen bestimmten Zweck taugt.",
    "Die Schülerinnen und Schüler können an der Werkstattstation verlässlich mit den drei anderen Kindern die Aufgaben nach jeder Runde wechseln."
-  ]
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Wortkarten Arbeitsschritte",
+    "art": "karten",
+    "gr": "streifen",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Rühren",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Schöpfen mit Deckel",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Abtropfen",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Deckel abheben",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Gautschen",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Pressen",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Bildkarten Stationen",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "1 Schöpfen: schräg eintauchen, waagerecht heben, abtropfen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M6 34h52v22H6zM6 40q7-4 13 0t13 0 13 0 13 0M18 10h28v14H18zM22 10v14M28 10v14M34 10v14M40 10v14M32 26v7M28 30l4 4 4-4'/></svg>"
+     },
+     {
+      "v": "2 Gautschen: Deckel ab, auf das Tuch stürzen, drücken",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M8 48h48v10H8zM16 34h32v12H16zM22 34v12M32 34v12M42 34v12M32 8v18M24 20l8 8 8-8'/></svg>"
+     },
+     {
+      "v": "3 Pressen: feuchtes Tuch auflegen, zwischen Bretter drücken",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M8 24h48v8H8zM8 44h48v8H8zM12 36h40M12 40h40M22 6v14M18 16l4 5 4-5M42 6v14M38 16l4 5 4-5'/></svg>"
+     },
+     {
+      "v": "4 Rühren: vor jedem Schöpfen rühren, Name ans Tuch",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M14 30l4 28h28l4-28zM40 8L28 46M18 40q7-5 14 0t14 0'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Forscherkarte",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "erw",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Forscherblatt: eine Kelle Brei mehr. Ich vermute: Das Blatt wird … Ich sehe: …",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='27' cy='27' r='18'/><path d='M40 40l16 16M20 27h14M27 20v14'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Schilder für die Vergleichsleine",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "riss leicht",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "mittel",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "hielt am meisten",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k5",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Vom Brei zum Blatt\nRühren → Schöpfen mit Deckel → Abtropfen → Deckel abheben → Gautschen → Pressen\n\nDie Fasern schwimmen im Wasser und bleiben auf dem Sieb liegen.\n\nVergleichen: Farbe   Dicke   Oberfläche   Reißen\nGerecht reißen: gleich breiter Streifen, beide Hände, langsam ziehen."
+   },
+   {
+    "id": "k6",
+    "name": "Vorbereitung Faserbrei und Muster",
+    "art": "text",
+    "text": "Je Sorte 70 g Altpapier für die Wannen und 30 g für die Muster, klein gerissen, über Nacht eingeweicht.\nZeitung ohne Glanzseiten, Eierkarton, weißes Kopierpapier.\n\n6 Wannen mit je 5 l Wasser und Brei aus 30 g Papier, je 2 pro Sorte. Rest des Breis zum Nachgeben und Vormachen.\n\n24 Muster (A6), je Sorte 8: davon 6 mit Z, E oder K beschriftet, 2 quer in 2 cm breite Streifen geschnitten (12 Prüfstreifen je Sorte)."
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Ein gerechter Reißtest",
+   "min": 6,
+   "soz": [
+    "ga"
+   ],
+   "ort": "Tischgruppen",
+   "methoden": [
+    "Unterrichtsgespräch",
+    "Brainstorming"
+   ],
+   "tz": [
+    2,
+    4
+   ],
+   "lehrer": "Fragt: „Ihr wollt jemanden überzeugen, welches Papier am festesten ist. Was muss beim Test gleich sein? Was darf verschieden sein?“\nLässt jede Gruppe zwei Spalten auf die Rückseite des Placemats schreiben und fragt dann: „Was davon haben wir heute nicht gleich halten können?“",
+   "kinder": "Schreiben in zwei Spalten: gleich sein müssen Breite, Länge und Art zu ziehen; verschieden ist nur die Sorte.\nNennen als offene Punkte die Dicke der Blätter und die Kraft der Hände.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "6 Placemats (Rückseite), Stifte"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn die Leine schnell hängt, besonders bei uneinigen Gruppen. Die Kinder trennen die geprüfte Größe von den Störgrößen."
+  },
+  "vorher": [
+   {
+    "t": "12 bis 14 Schöpfrahmen A6 mit Deckel beschaffen oder aus Bilderrahmen und Fliegengitter bauen",
+    "tage": 14
+   },
+   {
+    "t": "Alle drei Sorten einmal schöpfen, trocknen und reißen; das Blatt muss sich nach dem Stürzen als Ganzes lösen, sonst Brei zugeben oder Tuch feuchter machen",
+    "tage": 7
+   },
+   {
+    "t": "24 Musterblätter A6 schöpfen und trocknen, beschriften und 12 Prüfstreifen je Sorte schneiden",
+    "tage": 3
+   },
+   {
+    "t": "Altpapier klein reißen und über Nacht einweichen",
+    "tage": 1
+   },
+   {
+    "t": "Papier pürieren, auf 6 Wannen verteilen, Tücher anfeuchten, Karten drucken",
+    "tage": 0
+   }
+  ],
+  "dida": {
+   "exemplar": "Am Schöpfen lässt sich erfahren, dass ein Werkstoff aus Teilen besteht, die man lösen und neu zusammenfügen kann. Die drei Altpapiersorten zeigen an einem überschaubaren Fall, dass die Herkunft des Rohstoffs die Eigenschaften des neuen Produkts mitbestimmt.",
+   "gegenwart": "Viertklässlerinnen und Viertklässler sortieren Altpapier zu Hause und in der Klasse, schreiben auf Recyclinghefte und bekommen Eier im Karton aus Fasern. Was zwischen Papiertonne und neuem Produkt geschieht, haben sie selbst noch nicht in der Hand gehabt.",
+   "zukunft": "Die Verbindung von Werkstoffeigenschaft und Verwendungszweck brauchen die Kinder bei jeder späteren Materialwahl. Der gerechte Vergleich mit gleich breiten Streifen ist ein Vorgriff auf das Versuchen, bei dem immer nur eine Sache verändert wird.",
+   "struktur": "Wasser verteilt die Fasern, das Sieb hält sie zurück und lässt das Wasser ablaufen, Druck beim Gautschen und Pressen bringt sie eng zusammen, Trocknen macht das Blatt fest. Wie viel Brei auf das Sieb kommt, bestimmt die Dicke, und woher die Fasern stammen, zeigt sich an Farbe, Oberfläche und Halt.",
+   "zugang": "Die Risskante unter der Lupe zeigt die Fasern, die man sonst nicht sieht, und macht die Frage „Wie wird daraus wieder ein Blatt?“ stellbar. Die Wette um das festeste Blatt gibt dem Vergleich am Ende einen Einsatz, den die Kinder selbst gesetzt haben.",
+   "reduktion": "Verglichen werden nur drei Sorten in einem Format, ohne Leim, Farbe und Zusätze. Chemische Bindungen der Fasern bleiben weg; „die Fasern legen sich übereinander und halten beim Trocknen zusammen“ genügt und widerspricht nichts, was später dazukommt. Der Reißtest misst keine Zahlen, er ordnet nur in eine Rangfolge.",
+   "methodik": "Die eigenen Blätter sind am selben Tag nass und können nicht geprüft werden, deshalb liegen trockene Muster aus derselben Masse bereit. Das Vormachen kommt vor die Werkstatt, weil die heikle Stelle, das waagerechte Herausheben, mit Worten allein nicht zu vermitteln ist. Die Werkstatt läuft in festen Aufgaben statt frei, damit niemand nur zuschaut.",
+   "diff": "Alle schöpfen zwei Blätter, vergleichen Muster und begründen eine Wahl. Basis: Bildkarten, Satzanfänge, Rangfolge durch Legen. Erweitert: Forscherblatt mit mehr Brei, Prüfung, ob der Vergleich gerecht war, Wahl für zwei Zwecke. Die Lehrkraft gibt die Forscherkarte den Gruppen, deren erste vier Blätter gleichmäßig geworden sind.",
+   "schwierig": "Das Sieb wird schräg herausgezogen und das Blatt wird an einer Seite dünn: „Wie ein Tablett mit vollem Glas“ sagen und das Blatt zurück in die Wanne tauchen lassen. Das Blatt bleibt am Sieb: länger drücken, an einer Ecke beginnen. Gruppen reißen mit verschiedener Kraft und streiten: die Streifen tauschen lassen und die Frage nach dem gerechten Test an die Klasse geben."
+  }
  },
- "blaetter": []
+ "blaetter": [],
+ "quellenThemen": [
+  "werken/papier-sorten"
+ ]
 }

@@ -1,7 +1,7 @@
 {
  "thema": "sachunterricht/sonnensystem",
  "titel": "Warum sieht der Mond immer anders aus?",
- "kurz": "Mit Lampe und Ball stellen die Kinder den Lauf des Mondes um die Erde nach, zeichnen die vier Mondphasen und prüfen die Erklärung mit dem Erdschatten.",
+ "kurz": "Mit Lampe und Ball stellen die Kinder den Lauf des Mondes nach, halten die Mondphasen fest und prüfen die Erklärung mit dem Erdschatten.",
  "klasse": "4",
  "dauer": 90,
  "funktion": "Erarbeitung",
@@ -112,15 +112,25 @@
     "tz": [
      3
     ],
-    "lehrer": "Zeigt wortlos Bilder eines Vollmonds und eines Halbmonds.\nBittet: „Zeichne den Mond, wie du ihn schon einmal gesehen hast.“\nSammelt Erklärungen an der Tafel, ohne sie zu bewerten, und hält die Forscherfrage fest: Warum sieht der Mond immer anders aus?",
-    "kinder": "Zeichnen ihren Mond auf einen Zettel.\nNennen Erklärungen, zum Beispiel „Eine Wolke davor“, „Der Schatten der Erde“ oder „Der Mond dreht sich“.",
+    "lehrer": "Zeigt wortlos zwei große Mondbilder, einen Vollmond und einen Halbmond.\nBittet: „Zeichne den Mond, wie du ihn schon einmal gesehen hast. Schreibe darunter, warum er so aussieht.“\nSammelt Erklärungen an der Tafel, ohne sie zu bewerten, und hält die Forscherfrage fest: Warum sieht der Mond immer anders aus?",
+    "kinder": "Zeichnen ihren Mond auf einen Zettel und notieren eine Vermutung.\nNennen Erklärungen, zum Beispiel „Eine Wolke davor“, „Der Schatten der Erde“ oder „Der Mond dreht sich“.",
     "medien": [
      {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Zwei Mondbilder"
+     },
+     {
       "typ": "frei",
-      "name": "zwei Mondbilder, Zettel, Tafel mit der Forscherfrage"
+      "name": "24 Zettel"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Tafelbild"
      }
     ],
-    "kommentar": "Die Erklärungen mit Erdschatten oder Wolken sind verbreitet [[schubert18 141]]. Sie werden gesammelt und am Ende mit dem Versuch geprüft."
+    "kommentar": "Die eigene Zeichnung und Vermutung liegen auf dem Tisch. Am Ende kann jedes Kind sie mit dem eigenen Versuch vergleichen."
    },
    {
     "phase": "Hinführung",
@@ -136,20 +146,20 @@
     "tz": [
      1
     ],
-    "lehrer": "Stellt die Lampe in eine Ecke: „Das ist die Sonne. Dein Kopf ist die Erde. Der Ball ist der Mond.“\nMacht vor: Den Ball mit ausgestrecktem Arm etwas über Kopfhöhe halten und langsam nach links drehen.\nVereinbart: Nicht in die Lampe schauen, nur auf den Ball.",
+    "lehrer": "Stellt die Lampe erhöht auf: „Das ist die Sonne. Dein Kopf ist die Erde. Der Ball ist der Mond.“\nMacht vor: Den Ball mit ausgestrecktem Arm etwas über Augenhöhe halten und sich langsam nach links drehen.\nVereinbart: Nicht in die Lampe schauen, nur auf den Ball.\nFragt: „Wie viel vom Ball beleuchtet die Lampe? Und wie viel davon seht ihr?“",
     "kinder": "Ordnen Lampe, Kopf und Ball ihren Rollen zu und wiederholen die Regeln.\nVermuten, wie der Ball aussehen wird, wenn die Lampe im Rücken ist.",
     "medien": [
      {
       "typ": "frei",
-      "name": "Lampe ohne Blendung, heller Ball"
+      "name": "1 Lampe erhöht, 1 heller Ball"
      },
      {
       "typ": "thema",
       "ref": "sachunterricht/sonnensystem?abschnitt=versuche",
-      "name": "Versuch „Mondphasen im dunklen Raum“ (Thema)"
+      "name": "Versuch Mondphasen"
      }
     ],
-    "kommentar": "Die Rollen machen das Modell verständlich. Das Halten über Kopfhöhe verhindert, dass der eigene Kopf den Ball verschattet; das wäre schon eine Finsternis."
+    "kommentar": "Die Rollen machen das Modell verständlich. Der Ball über Augenhöhe verhindert, dass der eigene Kopf ihn verschattet. Das wäre schon eine Finsternis."
    },
    {
     "phase": "Erarbeitung",
@@ -167,16 +177,22 @@
      1,
      2
     ],
-    "lehrer": "Verdunkelt den Raum, so weit es geht.\nBegleitet die Paare und fragt: „Wo ist die Lampe jetzt? Welche Seite des Balls ist hell?“\nAchtet darauf, dass zuerst mit dem Körper beobachtet und dann gezeichnet wird.",
-    "kinder": "Ein Kind dreht sich mit dem Ball in vier Stellungen (Lampe vorn, rechts, hinten, links), das Partnerkind liest die Stellung von der Skizze ab. Dann werden die Rollen getauscht.\nMalen in den leeren Kreisen den dunklen Teil aus und tragen die Namen ein.\nSchnelle Paare probieren Zwischenstellungen.",
+    "lehrer": "Verdunkelt den Raum, so weit es geht, und verteilt die Paare mit Abstand um die Lampe, sodass niemand einem anderen im Licht steht.\nBegleitet die Paare und fragt: „Wo ist die Lampe jetzt? Welche Seite des Balls ist hell? Welche Seite der Lampe zugewandt?“\nAchtet darauf, dass zuerst mit dem Ball geschaut und dann gemalt wird.",
+    "kinder": "Ein Kind dreht sich mit dem Ball in vier Stellungen (Lampe vorn, rechts, hinten, links), das Partnerkind liest die Stellung von der Skizze ab. Dann wird getauscht.\nMalen in den leeren Kreisen den dunklen Teil aus und tragen die Namen ein.",
     "medien": [
      {
       "typ": "blatt",
-      "ref": "b1"
+      "ref": "b1",
+      "name": "b1"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Phasenkarten"
      },
      {
       "typ": "frei",
-      "name": "je Paar ein heller Ball, eine Lampe in der Ecke"
+      "name": "je Paar 1 heller Ball, 1 Lampe"
      },
      {
       "typ": "werkz",
@@ -184,7 +200,7 @@
       "name": "Timer"
      }
     ],
-    "kommentar": "Nur wer den Ball selbst vor dem Kopf führt, sieht die Phase aus der Sicht der Erde. Das Zeichnen hält fest, dass die Lampe immer dieselbe Seite beleuchtet.",
+    "kommentar": "Nur wer den Ball selbst vor dem Kopf führt, sieht die Phase aus der Sicht der Erde. Das Malen hält fest, was man sieht, während die Lampe stehen bleibt.",
     "auftrag": [
      "25 Minuten",
      "Dreht euch mit dem Ball, beobachtet und zeichnet.",
@@ -193,6 +209,16 @@
      "Fertig, wenn alle vier Kreise und die Tabelle ausgefüllt sind.",
      "Vergleicht eure Kreise mit einem anderen Paar.",
      "Blatt „Der Mond um die Erde“ mit Ball und Lampe"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Legen zu jeder Stellung zuerst die passende Phasenkarte neben das Blatt und malen dann. Das Partnerkind hilft beim Drehen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Suchen zusätzlich Stellungen zwischen Neumond, Halbmond und Vollmond und zeichnen eine Sichel mit Ort der Lampe."
+     }
     ]
    },
    {
@@ -206,15 +232,15 @@
      "Bewegungspause"
     ],
     "tz": [],
-    "lehrer": "Erklärt das Spiel: Ein Kind ist die Sonne, je eines Erde und Mond. Die Erde dreht sich um sich selbst, der Mond läuft um die Erde.",
-    "kinder": "Spielen abwechselnd Sonne, Erde und Mond in Dreiergruppen.",
+    "lehrer": "Macht das Licht an und bildet Dreiergruppen: ein Kind ist die Sonne, eins die Erde, eins der Mond.\nSagt: „Die Erde dreht sich langsam um sich selbst, der Mond läuft um die Erde, die Sonne steht still.“",
+    "kinder": "Spielen Sonne, Erde und Mond und wechseln die Rollen.",
     "medien": [
      {
       "typ": "frei",
       "name": "Platz im Raum"
      }
     ],
-    "kommentar": "Das Bewegungsspiel aus dem Thema lockert auf und verbindet die Bewegung mit dem Modell."
+    "kommentar": "Das Bewegen lockert nach der langen Dunkelphase und wiederholt, wer sich um wen bewegt."
    },
    {
     "phase": "Sicherung",
@@ -231,15 +257,20 @@
      2,
      3
     ],
-    "lehrer": "Bittet ein Paar, die vier Stellungen vorzuführen, und zeichnet sie an die Tafel.\nFragt: „Leuchtet der Ball selbst? Warum sehen wir mal viel und mal wenig?“\nErgänzt: Der Mond braucht für eine Runde rund 27 bis 29 Tage.",
-    "kinder": "Führen vor und beschreiben: Der Ball wird von der Lampe beleuchtet, wir sehen je nach Stellung mehr oder weniger von der hellen Seite.\nWiederholen die Erklärung in eigenen Worten.",
+    "lehrer": "Bittet ein Paar, die vier Stellungen vorzuführen, und zeichnet sie von oben an die Tafel.\nFragt: „Wie viel vom Ball ist in jeder Stellung beleuchtet?“ und dann: „Warum sehen wir trotzdem mal viel und mal wenig?“\nHält fest: Die Sonne beleuchtet immer eine Hälfte. Wir sehen davon je nach Stellung mehr oder weniger.\nErgänzt: Der Mond läuft um die Erde. Von Vollmond zu Vollmond vergeht etwa ein Monat.",
+    "kinder": "Führen vor und beschreiben: „Die Lampe macht immer eine Hälfte hell.“\n„Von hier sehe ich nur ein Stück von der hellen Hälfte.“\nWiederholen die Erklärung mit den Wörtern Sonnenlicht, Spiegeln und Umlauf.",
     "medien": [
      {
       "typ": "frei",
-      "name": "Lampe und Ball, Tafelbild mit den vier Stellungen"
+      "name": "Lampe und Ball"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Tafelbild"
      }
     ],
-    "kommentar": "Der Kerngedanke wird sprachlich gefasst: Der Mond spiegelt nur Sonnenlicht und läuft um die Erde, deshalb sehen wir verschiedene Phasen [[wisag]]."
+    "kommentar": "Der Unterschied zwischen „beleuchtet“ und „von uns gesehen“ ist der schwierigste Schritt. Er wird deshalb an der Tafel von oben gezeichnet und mit dem Ball verglichen."
    },
    {
     "phase": "Übung",
@@ -257,19 +288,25 @@
      3,
      4
     ],
-    "lehrer": "Gibt das Blatt mit den vier Aussagen aus und lässt zuerst allein ankreuzen.\nLädt ein, mit Ball und Lampe nachzuprüfen, wenn Partner verschieden denken.\nVerweist schnelle Kinder auf die Sternaufgabe zur Mondfinsternis.",
-    "kinder": "Entscheiden sich für eine Aussage, begründen und überprüfen sie mit dem Partner am Modell.\nBearbeiten die Sternaufgabe.",
+    "lehrer": "Gibt das Blatt „Was sagen die Kinder?“ aus und lässt zuerst allein ankreuzen.\nLädt ein, mit Ball und Lampe nachzuprüfen, wenn Partner verschieden denken: „Steht dein Ball beim Halbmond im Schatten deines Kopfes?“\nVerweist schnelle Kinder auf die Sternaufgabe zur Mondfinsternis.",
+    "kinder": "Entscheiden sich für eine Aussage und begründen.\nPrüfen mit dem Partner am Modell.\nBearbeiten die Sternaufgabe.",
     "medien": [
      {
       "typ": "blatt",
-      "ref": "b2"
+      "ref": "b2",
+      "name": "b2"
      },
      {
       "typ": "frei",
       "name": "Lampe und Ball zum Nachprüfen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Satzbausteine"
      }
     ],
-    "kommentar": "Die falsche Erklärung wird nicht nur korrigiert, sondern am Modell widerlegt: Beim Halbmond steht der Ball nicht im Schatten des Kopfes. So entsteht der Unterschied zur Finsternis.",
+    "kommentar": "Die Erdschatten-Erklärung wird nicht nur verneint, sondern am Modell widerlegt: Beim Halbmond liegt kein Schatten des Kopfes auf dem Ball.",
     "auftrag": [
      "12 Minuten",
      "Kreuze an, begründe und prüfe am Modell.",
@@ -278,6 +315,16 @@
      "Fertig, wenn ein Kreuz und eine Begründung stehen.",
      "Vergleiche mit deinem Partner.",
      "Blatt „Was sagen die Kinder?“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Prüfen mit dem Ball, ob beim Halbmond der Kopf Schatten wirft, und begründen mit den Satzbausteinen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Lösen die Sternaufgabe und zeigen mit Ball und Kopf, wie eine Mondfinsternis zustande kommt."
+     }
     ]
    },
    {
@@ -299,7 +346,8 @@
     "medien": [
      {
       "typ": "blatt",
-      "ref": "b3"
+      "ref": "b3",
+      "name": "b3"
      },
      {
       "typ": "frei",
@@ -309,8 +357,8 @@
     "kommentar": "Der Rückblick auf die eigene erste Erklärung macht Umdenken hörbar. Das Tagebuch führt die Beobachtung am echten Himmel weiter."
    }
   ],
-  "material": "Eine Lampe ohne blendenden Schirm, je Paar ein heller Ball, ein abdunkelbarer Raum\nFür die Lehrkraft: zwei Mondbilder, Zettel, Tafel\nJe Kind: die Blätter „Der Mond um die Erde“, „Was sagen die Kinder?“ und „Mondtagebuch“\nVorher ausprobieren: Wie dunkel muss der Raum sein, damit die helle Seite gut zu sehen ist?",
-  "notizen": "Didaktischer Schwerpunkt\n– Ein Gedanke trägt die Stunde: Die Sonne beleuchtet den Mond, und je nach Stellung sehen wir mehr oder weniger von der hellen Seite.\n– Planeten, Tag und Nacht und Jahreszeiten sind eigene Stunden.\n\nDifferenzierung\n– Basis: Skizze als Hilfe, Wortkarten, Partner führt beim Drehen, Satzbausteine.\n– Erweitert: Zwischenstellungen, zunehmend und abnehmend unterscheiden, Mondfinsternis erklären.\n– Sprache: Die Wörter Neumond, Vollmond, Halbmond, beleuchtet und spiegeln hängen mit Zeichnung aus.\n– Sternaufgaben auf den Blättern.\n\nSicherheit\n– Niemals in die Sonne schauen, auch nicht mit Fernglas, und nicht direkt in die Lampe.\n– Kabel der Lampe fest verlegen, Lampe wird heiß.\n– Beim Drehen im Dunkeln genug Abstand zwischen den Paaren.\n\nWenn die Zeit knapp wird\n– Die Bewegungspause verkürzen und nur ein Kind je Paar den Ball führen lassen.\n– Das Mondtagebuch wird nur erklärt.",
+  "material": "1 Lampe mit LED-Birne ohne Schirm, Verlängerungskabel, abdunkelbarer Raum\nJe Paar 1 heller matter Ball (etwa 8 cm), 1 Ball und 1 Lampe zum Vorführen\n24 Zettel, Tafel\nJe Kind die Blätter „Der Mond um die Erde“, „Was sagen die Kinder?“ und „Mondtagebuch“",
+  "notizen": "Plan B\n– Raum nicht dunkel: mit Taschenlampen in einer dunklen Ecke arbeiten, die Paare wechseln sich ab.\n– Zeit knapp: Bewegungspause kürzen, nur ein Kind je Paar führt den Ball, das Mondtagebuch wird nur erklärt.\nErwartete Ergebnisse\n– Lampe vorn: ganz dunkel. Lampe rechts: rechte Hälfte hell. Lampe im Rücken: ganz hell. Lampe links: linke Hälfte hell.\n– Richtig ist die Aussage mit der beleuchteten Seite.\nSicherheit\n– Nie in die Sonne schauen, auch nicht mit Fernglas, und nicht in die Lampe. Bei Neumond den Ball vor die Lampe halten.\n– Lampe wird heiß, Kabel festkleben, langsam drehen.\nOrganisation\n– Zunehmend und abnehmend gilt für den Blick von der Nordhalbkugel.\n– Das Mondtagebuch nach vier Wochen in einer kurzen Runde besprechen.",
   "sachanalyse": "Der Mond und seine Phasen\n– Der Mond leuchtet nicht selbst, sondern spiegelt Sonnenlicht; dadurch sehen wir Mondphasen [[wisag]]\n– Zu den Phasen gehören Neumond, zunehmender Halbmond, Vollmond und abnehmender Halbmond [[wisag]]\n– Der Mond umkreist die Erde in rund 27 bis 29 Tagen [[wisag]]\n\nAbgrenzung zur Finsternis\n– Bei einer Mondfinsternis verschwindet der Mond im Schatten der Erde [[wisag]]\n– Bei einer Sonnenfinsternis schiebt sich der Mond genau zwischen Erde und Sonne und verdeckt sie [[hdason]]\n\nVorstellungen der Kinder\n– Viele halten den Erdschatten für die Ursache der Mondphasen; das wäre aber eine Mondfinsternis [[schubert18 141]]\n– Aus einer ersten Klasse wird berichtet, dass Kinder die Phasen mit Wolken erklären, die den Mond verdecken [[schubert18 141]]\n– Manche meinen, der Mond leuchte selbst [[schubert18 141]]\n\nEinordnung\n– Die Sonne ist ein Stern, um sie kreisen acht Planeten [[hdaso]]\n– Die Erde dreht sich in 24 Stunden einmal um ihre Achse [[dlrerm]]",
   "lernvoraussetzungen": "Die Kinder kennen Tag und Nacht und haben den Mond schon am Himmel gesehen. Dass der Mond nicht selbst leuchtet und um die Erde läuft, ist nicht allen bekannt. Viele bringen eine eigene Erklärung für die wechselnde Form mit.",
   "lv": {
@@ -369,11 +417,11 @@
    ],
    "kons": [
     {
-     "t": "Skizze mit Kreisen zum Ausmalen und Wortkarten anbieten",
+     "t": "Phasenkarten, Partnerhilfe und Satzbausteine",
      "art": "diff"
     },
     {
-     "t": "Zwischenstellungen und Sternaufgabe zur Finsternis für schnelle Paare",
+     "t": "Zwischenstellungen und Mondfinsternis für schnelle Paare",
      "art": "diff"
     },
     {
@@ -381,7 +429,7 @@
      "art": "sprache"
     },
     {
-     "t": "Raum vorher abdunkeln, Lampe sicher aufstellen",
+     "t": "Raum vorher abdunkeln, Lampe erhöht und sicher aufstellen",
      "art": "orga"
     }
    ],
@@ -393,7 +441,206 @@
    "Der Schüler kann in der Skizze auf dem Forscherblatt richtig den jeweils sichtbaren hellen und dunklen Teil des Mondes mit seinem Namen darstellen.",
    "Der Schüler kann am Modell mit den Wörtern Sonnenlicht, Spiegeln und Umlauf erklären, warum der Mond immer anders aussieht.",
    "Der Schüler kann im Gespräch mit dem Partner mit einem Beleg aus dem Versuch die Behauptung, der Schatten der Erde mache die Mondphasen, überprüfen."
-  ]
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Acht Monde in die Reihe",
+   "min": 6,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Lernspiel"
+   ],
+   "tz": [
+    2
+   ],
+   "lehrer": "Gibt jedem Paar die acht Umlaufkarten gemischt: „Legt sie in der Reihenfolge eines Umlaufs, beginnt mit Neumond.“\nFragt: „Woran erkennt ihr, ob der Mond zunimmt oder abnimmt?“\nLässt strittige Karten mit Ball und Lampe prüfen.",
+   "kinder": "Legen die Karten im Kreis.\nBegründen: „Erst wird rechts immer mehr hell, dann bleibt nur links hell.“",
+   "medien": [
+    {
+     "typ": "karten",
+     "ref": "k5",
+     "name": "Umlaufkarten"
+    }
+   ],
+   "kommentar": "Die Reihenfolge verbindet die vier gemessenen Stellungen zu einem stetigen Wechsel. Das lohnt sich, wenn die Sternaufgabe früh gelöst ist."
+  },
+  "vorher": [
+   {
+    "t": "Im abgedunkelten Raum prüfen: Die helle Seite des Balls muss aus allen vier Stellungen gut zu sehen sein. Die Lampe erhöht stellen",
+    "tage": 5
+   },
+   {
+    "t": "12 helle, matte Bälle besorgen (Styropor oder heller Schaumstoff)",
+    "tage": 5
+   },
+   {
+    "t": "Karten drucken und schneiden, Blätter kopieren",
+    "tage": 1
+   },
+   {
+    "t": "Lampe mit LED-Birne ohne Schirm aufstellen, Kabel festkleben, Verdunkelung testen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Zwei Mondbilder",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='32' cy='32' r='28' fill='black'/><circle cx='32' cy='32' r='26' fill='white' stroke='none'/></svg>"
+     },
+     {
+      "v": "",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='32' cy='32' r='28' fill='black'/><path d='M32 4A28 28 0 0 1 32 60Z' fill='white' stroke='none'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Phasenkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "basis",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Neumond",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='32' cy='32' r='28' fill='black'/></svg>"
+     },
+     {
+      "v": "zunehmender Halbmond",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='32' cy='32' r='28' fill='black'/><path d='M32 4A28 28 0 0 1 32 60Z' fill='white' stroke='none'/></svg>"
+     },
+     {
+      "v": "Vollmond",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='32' cy='32' r='28' fill='black'/><circle cx='32' cy='32' r='26' fill='white' stroke='none'/></svg>"
+     },
+     {
+      "v": "abnehmender Halbmond",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='32' cy='32' r='28' fill='black'/><path d='M32 4A28 28 0 0 0 32 60Z' fill='white' stroke='none'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Satzbausteine",
+    "art": "karten",
+    "gr": "streifen",
+    "stufe": "basis",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Der Mond leuchtet nicht selbst, er …",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Die Sonne beleuchtet immer …",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Wir sehen davon …",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Der Mond läuft um …",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Beim Halbmond ist mein Ball nicht im Schatten, weil …",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Warum sieht der Mond immer anders aus?\n\n(Vermutungen der Kinder)\n\n(Zeichnung von oben: Sonne, Erde in der Mitte, Mond an vier Stellen)\n\nDie Sonne beleuchtet immer eine Hälfte des Mondes.\nDer Mond läuft um die Erde.\nWir sehen je nach Stellung mehr oder weniger von der hellen Hälfte.\nDer Erdschatten ist nicht die Ursache."
+   },
+   {
+    "id": "k5",
+    "name": "Umlaufkarten",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 12,
+    "liste": [
+     {
+      "v": "",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='32' cy='32' r='28' fill='black'/></svg>"
+     },
+     {
+      "v": "",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='32' cy='32' r='28' fill='black'/><path d='M32 4A28 28 0 0 1 32 60A18 28 0 0 0 32 4Z' fill='white' stroke='none'/></svg>"
+     },
+     {
+      "v": "",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='32' cy='32' r='28' fill='black'/><path d='M32 4A28 28 0 0 1 32 60Z' fill='white' stroke='none'/></svg>"
+     },
+     {
+      "v": "",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='32' cy='32' r='28' fill='black'/><path d='M32 4A28 28 0 0 1 32 60A18 28 0 0 1 32 4Z' fill='white' stroke='none'/></svg>"
+     },
+     {
+      "v": "",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='32' cy='32' r='28' fill='black'/><circle cx='32' cy='32' r='26' fill='white' stroke='none'/></svg>"
+     },
+     {
+      "v": "",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='32' cy='32' r='28' fill='black'/><path d='M32 4A28 28 0 0 0 32 60A18 28 0 0 0 32 4Z' fill='white' stroke='none'/></svg>"
+     },
+     {
+      "v": "",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='32' cy='32' r='28' fill='black'/><path d='M32 4A28 28 0 0 0 32 60Z' fill='white' stroke='none'/></svg>"
+     },
+     {
+      "v": "",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='32' cy='32' r='28' fill='black'/><path d='M32 4A28 28 0 0 0 32 60A18 28 0 0 1 32 4Z' fill='white' stroke='none'/></svg>"
+     }
+    ]
+   }
+  ],
+  "dida": {
+   "exemplar": "Die Mondphasen zeigen, dass ein regelmäßiger Wechsel am Himmel aus Stellung und Bewegung von Körpern entsteht, obwohl sich die Körper selbst nicht verändern. Dieselbe Denkweise erklärt später Finsternisse, Tag und Nacht und die Jahreszeiten.",
+   "gegenwart": "Die Kinder sehen den Mond abends beim Zubettgehen und manchmal am Vormittag auf dem Schulweg, mal als Sichel, mal rund. Viele haben sich dafür schon eine eigene Erklärung zurechtgelegt, die bisher niemand geprüft hat.",
+   "zukunft": "Das Denken in Stellungen und Blickwinkeln brauchen die Kinder später in Astronomie und Geografie. Die Erfahrung, dass ein Modell eine eigene Vorstellung widerlegen kann, trägt in jedem naturwissenschaftlichen Unterricht.",
+   "struktur": "Drei Körper gehören zusammen: Die Sonne leuchtet, der Mond wird immer zur Hälfte angeleuchtet, die Erde ist der Ort des Betrachters. Der Umlauf des Mondes ändert, aus welcher Richtung wir auf seine helle Hälfte blicken. Deshalb wechselt die sichtbare Form regelmäßig.",
+   "zugang": "Der eigene Kopf wird zur Erde, so sehen die Kinder die Phase mit den eigenen Augen statt in einer Zeichnung von außen. Fragwürdig wird die Sache, weil die Lampe nichts ändert und der Ball trotzdem jedes Mal anders aussieht.",
+   "reduktion": "Ausgewählt sind vier Stellungen und der Blick von der Nordhalbkugel. Die Neigung der Mondbahn, die genaue Umlaufzeit und die Drehung des Mondes bleiben weg. Dass die Lampe nah ist und die Sonne sehr fern, ändert an der Grundidee nichts. Der Kopf darf den Ball nicht verschatten, sonst wird aus der Phase eine Finsternis.",
+   "bildung": "Die Kinder erfahren, dass das, was man sieht, vom Standort abhängt. Sie erleben, dass eine einleuchtende Erklärung wie der Erdschatten falsch sein kann und dass man das selbst mit Ball und Lampe prüfen darf.",
+   "lernaufgabe": "„Findet mit Ball und Lampe heraus, warum der Mond mal rund und mal nur halb zu sehen ist, und prüft, ob der Schatten der Erde schuld sein kann.“ Die Aufgabe verlangt Nachstellen, Zeichnen und Urteilen und führt von der eigenen Vermutung zur geprüften Erklärung.",
+   "methodik": "Die Kinder vermuten vor dem Versuch, damit sie ihre Erklärung später vergleichen können. Erst wird in Paaren beobachtet, dann an der Tafel die Sicht von oben gezeichnet. Umgekehrt müsste die Zeichnung von außen geglaubt werden, bevor jemand selbst geschaut hat. Die Erdschatten-Frage kommt zuletzt, weil sie erst mit dem eigenen Modellbild entscheidbar ist.",
+   "diff": "Alle stellen die vier Stellungen nach, malen und prüfen eine Aussage. Basis hat die Phasenkarten neben dem Blatt, Hilfe beim Drehen und Satzbausteine. Erweitert sucht Zwischenstellungen und erklärt die Mondfinsternis. Entschieden wird bei den ersten beiden Stellungen: Wer links und rechts verwechselt, bekommt die Karten.",
+   "schwierig": "Kinder halten den Ball zu tief und verschatten ihn: Arm höher, noch einmal schauen. Zunehmend und abnehmend werden vertauscht: Die helle Seite mit der Hand zeigen und zur Lampe verfolgen. Ein Kind bleibt beim Erdschatten: beim Halbmond nach dem Schatten des Kopfes suchen lassen.",
+   "momente": "Beim Drehen zeigt sich, ob ein Kind die helle Seite zur Lampe hin erwartet. Beim Tafelbild wird hörbar, wer „beleuchtet“ und „von uns gesehen“ unterscheidet. Beim Ankreuzen ist zu sehen, ob die Begründung auf den Versuch zurückgreift."
+  }
  },
  "blaetter": [
   {
@@ -402,7 +649,8 @@
    "s": {
     "titel": "Der Mond um die Erde",
     "groesse": 13,
-    "lin": "4"
+    "lin": "4",
+    "klasse": "4"
    },
    "bs": [
     {
@@ -476,7 +724,8 @@
    "s": {
     "titel": "Was sagen die Kinder?",
     "groesse": 13,
-    "lin": "4"
+    "lin": "4",
+    "klasse": "4"
    },
    "bs": [
     {
@@ -508,7 +757,8 @@
    "s": {
     "titel": "Mein Mondtagebuch",
     "groesse": 13,
-    "lin": "4"
+    "lin": "4",
+    "klasse": "4"
    },
    "bs": [
     {

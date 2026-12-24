@@ -1,0 +1,592 @@
+{
+ "thema": "deutsch/beschreiben",
+ "titel": "Ein Bild für die Ohren: Unser Audioguide beschreibt, ohne zu urteilen",
+ "kurz": "Gruppen beschreiben je ein Kunstwerk für Menschen, die es nicht sehen, nehmen den Text auf und testen mit Skizzen, was beim Hören ankommt.",
+ "klasse": "4",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Bildbeschreibungen für einen Adressaten logisch strukturiert und sachlich planen und schreiben",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "kb": "Schreiben",
+   "quelle": {
+    "id": "th26-d-10",
+    "t": "Texte logisch strukturieren"
+   }
+  },
+  "grobziel2": "Einen Audioguide planen und als informierenden Redebeitrag aufnehmen",
+  "grobMeta2": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "kb": "Sprechen",
+   "quelle": {
+    "id": "th26-d-2",
+    "t": "Redebeiträge (z. B. Vorträge, Gedichte, Buchvorstellungen, Rollenspiele, Interviews, Tonaufnahmen, Podcasts, Erklärvideos) planen und funktionsangemessen vortragen bzw. aufnehmen (erzählend, erklärend, informierend, argumentierend, präsentierend)"
+   }
+  },
+  "kinderziel": "Heute beschreibe ich ein Bild so, dass man es mit den Ohren sehen kann.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit den Sortiersätzen zum Hasenbild",
+     "mass": "sicher",
+     "inhalt": "sichtbare Angaben und Meinungen",
+     "op": "unterscheiden"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "kb": "Schreiben",
+    "diff": {
+     "an": true,
+     "basis": "mit den zwei Prüffragen „Kann ich darauf zeigen?“ und „Könnte jemand es anders sehen?“",
+     "erw": "mit einer Begründung an zwei Sätzen, was sie zur Meinung macht"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit der Routenkarte",
+     "mass": "geordnet vom ganzen Bild zu den Einzelheiten und im Präsens",
+     "inhalt": "den eigenen Teil einer Bildbeschreibung",
+     "op": "schreiben"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "kb": "Schreiben",
+    "diff": {
+     "an": true,
+     "basis": "mit Satzanfängen und zwei bis drei Sätzen zu einem Bildteil",
+     "erw": "mit Vergleich, genauer Ortsangabe und einer begründeten, als Vermutung gekennzeichneten Aussage am Ende"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "in der Gruppe",
+     "mass": "deutlich, in angemessenem Tempo und in höchstens einer Minute",
+     "inhalt": "den Audioguide",
+     "op": "aufnehmen"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "II",
+    "kb": "Sprechen",
+    "diff": {
+     "an": true,
+     "basis": "mit dem eigenen Satzstreifen als Lesehilfe",
+     "erw": "mit der Aufgabe, Pausen zwischen den Bildteilen zu planen und die Zeit zu prüfen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "nach dem Hören und Skizzieren eines fremden Audioguides",
+     "mass": "mit Bezug auf die eigene Skizze",
+     "inhalt": "die fehlende oder unklare Angabe",
+     "op": "benennen"
+    },
+    "th": [
+     "sozial",
+     "selbst"
+    ],
+    "ab": "III",
+    "kb": "Zuhören",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Ich wusste nicht, wo …“",
+     "erw": "mit einem Vorschlag, wie der Satz genauer wird"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Ein Bild für die Ohren",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Vorlesen",
+     "Kreisgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Bittet: „Augen zu. Ich beschreibe euch ein Bild.“ Sagt: „Das ist ein schönes, lustiges Bild mit viel drauf.“\nFragt: „Was seht ihr jetzt vor euch?“\nErzählt: „In unserer Flurausstellung sollen auch Menschen etwas von den Bildern haben, die nicht sehen können. Wir machen einen Audioguide.“\nSammelt: „Was muss er sagen, damit im Kopf ein Bild entsteht?“ Schreibt die Antworten an.",
+    "kinder": "Schließen die Augen, lachen vermutlich: „Gar nichts!“\nNennen zum Beispiel: Was ist darauf, wo ist es, welche Farbe, wie groß.\nKlären, dass Meinungen wie „schön“ kein Bild erzeugen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Tafel"
+     }
+    ],
+    "kommentar": "Ein Satz ohne Inhalt zeigt, dass Werturteile dem Hörer nichts geben. Der blinde Adressat begründet jede Regel.",
+    "kommentarAp": "Die Frage nach den Ohren weckt Interesse. Über Sehbeeinträchtigung wird sachlich gesprochen, niemand muss Persönliches erzählen."
+   },
+   {
+    "phase": "Sehen oder meinen?",
+    "min": 12,
+    "soz": [
+     "ga",
+     "kl"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Think-Pair-Share",
+     "Tafelbild entwickeln"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Zeigt den „Feldhasen“ von Albrecht Dürer und gibt jeder Gruppe die Sortiersätze: „Legt sie zu ‚Das sehe ich‘ oder ‚Das meine ich‘.“\nSammelt strittige Sätze und fragt: „Kann man darauf zeigen? Könnte ein anderes Kind es anders sehen?“\nLiest den Beispiel-Audioguide vor und fragt: „In welcher Reihenfolge ging er durch das Bild?“\nZeichnet die Route an: Ganzes, Vorne, Hinten, Einzelheit.",
+    "kinder": "Sortieren die acht Sätze und begründen.\nEntdecken: „Niedlich“ ist eine Meinung, „Ohren stehen nach oben“ kann man sehen.\nHören den Beispieltext und nennen die Reihenfolge: erst das ganze Tier, dann Teile.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Sortiersätze"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Beispiel-Audioguide und Lösung"
+     },
+     {
+      "typ": "frei",
+      "name": "Abbildung „Feldhase“ (Dürer, 1502)"
+     }
+    ],
+    "kommentar": "Am gemeinsamen Bild wird die Unterscheidung geklärt, bevor jede Gruppe allein arbeitet. Das Modell zeigt den Aufbau, ohne eines der Gruppenbilder zu verraten.",
+    "kommentarAp": "Strittige Sätze dürfen strittig bleiben. So zählt das Argument und nicht die schnelle Antwort.",
+    "auftrag": [
+     "6 Minuten",
+     "Legt jeden Satz zu „Das sehe ich“ oder „Das meine ich“ und begründet.",
+     "In der Vierergruppe",
+     "Prüffrage: Kann ich darauf zeigen?",
+     "Fertig, wenn alle acht Sätze liegen.",
+     "Strittige Sätze gemeinsam an der Tafel klären",
+     "Sortiersätze zum Feldhasen"
+    ]
+   },
+   {
+    "phase": "Unser Bild: Route und Sätze",
+    "min": 22,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Beobachten",
+     "Schreiben"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Gibt jeder Gruppe einen verdeckten Umschlag mit ihrem Bild und die Routenkarten: „Sprecht leise. Die anderen dürfen euer Bild nicht erraten.“\nLässt zwei Minuten nur schauen, dann die Rollen verteilen.\nGeht herum und fragt an unklaren Stellen: „Wo genau? Womit könnte man das vergleichen?“",
+    "kinder": "Schauen still und nennen, was ihnen zuerst auffällt.\nJedes Kind nimmt eine Station der Route und schreibt seinen Teil auf Streifen.\nSie lesen sich gegenseitig vor und streichen Meinungswörter oder schieben sie ans Ende.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "6 Kunstdrucke in Umschlägen, Papierstreifen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Routenkarten"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Jede Station hat eine Aufgabe, dadurch entsteht ein geordneter Gesamttext und jedes Kind schreibt selbst. Die Zeit reicht für einen Entwurf und eine Korrektur.",
+    "kommentarAp": "Die Geheimhaltung macht die spätere Hörprobe spannend und gibt jeder Gruppe einen echten Grund zur Genauigkeit.",
+    "auftrag": [
+     "22 Minuten",
+     "Schaut genau, dann schreibt jedes Kind den eigenen Teil in der Gegenwart.",
+     "In der Vierergruppe mit vier Stationen",
+     "Routenkarte mit Satzanfängen",
+     "Fertig, wenn alle vier Teile nacheinander gelesen einen Text ergeben.",
+     "Gegenseitig vorlesen und Meinungswörter prüfen",
+     "Audioguide-Text zum eigenen Bild"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Schreibt Station 1, 2 oder 3 mit den Satzanfängen auf der Routenkarte, zwei bis drei Sätze."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Übernimmt Station 4: Einzelheit beschreiben und mit „Ich vermute …, weil …“ die Stimmung getrennt ans Ende setzen."
+     }
+    ]
+   },
+   {
+    "phase": "Bewegungspause: Bild nach Ansage",
+    "min": 5,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Bewegungspause"
+    ],
+    "tz": [],
+    "lehrer": "Sagt kurze Haltungen an: „Die linke Hand ist oben. Das rechte Knie ist gebeugt.“ Alle stellen die Figur nach.\nLässt zwei Kinder eigene Ansagen geben.",
+    "kinder": "Stehen auf, bewegen sich nach Ansage und geben selbst Ansagen.",
+    "medien": [],
+    "kommentar": "Die Ortsangaben werden mit dem Körper erprobt, die gleich beim Skizzieren nach Gehör gebraucht werden. Zugleich ruht die Schreibhand.",
+    "kommentarAp": "Nach langem Schreiben brauchen Körper und Augen Entlastung."
+   },
+   {
+    "phase": "Probe und Aufnahme",
+    "min": 18,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Präsentation"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Gibt jeder Gruppe die Prüfkarte: „Erst einmal durchlesen und prüfen, dann aufnehmen.“\nWeist ruhige Plätze zu (Flur, Nebenraum, Ecken) und zeigt am Tablet Start, Stopp und Abhören.\nAchtet darauf, dass keine Namen der Kinder auf der Aufnahme fallen und der Titel des Bildes nicht genannt wird.",
+    "kinder": "Lesen den Text in Reihenfolge, haken die Prüfkarte ab und üben die Übergänge.\nNehmen auf, höchstens eine Minute, hören ab und nehmen bei Bedarf einmal neu auf.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "6 Tablets oder Aufnahmegeräte"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Prüfkarte"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Die Prüfkarte macht die Merkmale vor der Aufnahme sichtbar. Die Zeitgrenze zwingt zur Auswahl des Wichtigen.",
+    "kommentarAp": "Wer nicht gern die eigene Stimme hört, liest trotzdem den eigenen Teil und kann die Aufnahme bedienen.",
+    "auftrag": [
+     "18 Minuten",
+     "Prüft, übt und nehmt euren Audioguide auf.",
+     "In der Gruppe, jedes Kind spricht seinen Teil",
+     "Prüfkarte",
+     "Fertig, wenn die Aufnahme höchstens eine Minute dauert und gut zu hören ist.",
+     "Einmal abhören und mit der Prüfkarte vergleichen",
+     "Aufnahme"
+    ]
+   },
+   {
+    "phase": "Hörprobe: Skizzieren und wiederfinden",
+    "min": 17,
+    "soz": [
+     "ga",
+     "kl"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Lernspiel",
+     "Galeriegang"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Tauscht die Tablets: Gruppe 1 mit 2, 3 mit 4, 5 mit 6. „Hört zweimal. Jedes Kind skizziert, was es hört. Zeigt die Skizzen noch niemandem.“\nHängt erst, wenn alle Skizzen fertig sind, die sechs Bilder auf.\nLässt jede Gruppe vor das passende Bild treten.\nSetzt die Partnergruppen zusammen und fragt: „Was hat dir beim Zeichnen gefehlt?“\nGibt den Aufnehmenden zwei Minuten, um einen Satz zu verbessern und neu zu sprechen.",
+    "kinder": "Hören und skizzieren, ohne nachzufragen.\nSuchen ihr Bild unter den sechs und vergleichen mit der Skizze.\nSagen der Partnergruppe: „Ich wusste nicht, wo die Figur war.“\nDie Aufnehmenden verbessern den Satz und sprechen ihn neu ein.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Skizzenpapier, 6 Bilder, Klebeband"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Prüfkarte"
+     }
+    ],
+    "kommentar": "Die Skizze ist ein sichtbarer Beweis dafür, was beim Hörer ankam. So kommt die Rückmeldung aus der Wirkung.",
+    "kommentarAp": "Rückmeldungen sagen, was der Hörer brauchte, nicht was schlecht war.",
+    "auftrag": [
+     "17 Minuten",
+     "Hört den Audioguide, zeichnet eine Skizze und findet das Bild.",
+     "Zuerst jedes Kind für sich, dann mit der Partnergruppe",
+     "Zweimal hören, die Skizze muss nicht schön sein",
+     "Fertig, wenn das Bild gefunden und ein Tipp gesagt ist.",
+     "Skizze mit dem Bild vergleichen",
+     "Hörprobe"
+    ]
+   },
+   {
+    "phase": "Reflexion: Unsere Ausstellung",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Exit-Ticket"
+    ],
+    "tz": [
+     1,
+     4
+    ],
+    "lehrer": "Spielt einen kurzen Audioguide vor, alle mit geschlossenen Augen.\nFragt: „Welcher Satz hat dir ein Bild gemacht? Gibt es einen Satz, der nur eine Meinung oder Vermutung ist?“\nBittet auf einen Zettel: „Ein Tipp, den ich für die nächste Beschreibung mitnehme.“\nKlärt, wo die Bilder hängen und wie Besucher die Aufnahmen hören.",
+    "kinder": "Hören zu und nennen hilfreiche Sätze.\nSchreiben ihren Tipp auf.\nPlanen mit, wie Besucher Bild und Aufnahme zusammen finden.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Zettel, 1 Aufnahme zum Vorspielen"
+     }
+    ],
+    "kommentar": "Der Rückblick bindet die Regeln an einen Satz, der tatsächlich gewirkt hat.",
+    "kommentarAp": "Die Ausstellung gibt dem Text Öffentlichkeit und würdigt jede Gruppe."
+   }
+  ],
+  "material": "6 Kunstdrucke, A4 oder größer: Marc „Blaues Pferd I“ und „Die gelbe Kuh“ (1911), van Gogh „Das Schlafzimmer“ (1888), Spitzweg „Der arme Poet“ (1839), Hokusai „Die große Welle vor Kanagawa“ (um 1830), Bruegel „Die Jäger im Schnee“ (1565)\n1 Abbildung Dürer „Feldhase“ (1502)\n6 Umschläge, 6 Tablets oder Aufnahmegeräte, Papierstreifen, Skizzenpapier, Zettel, Klebeband",
+  "notizen": "Plan B\n– Ohne Tablets oder ohne Einverständnis: Gruppe liest der Partnergruppe ihren Text zweimal vor, diese skizziert.\n– Zeit knapp: statt neuer Aufnahme den verbesserten Satz mündlich nennen.\nSicherheit und Datenschutz\n– Keine Namen auf der Aufnahme. Aufnahmen nur auf Schulgeräten speichern und nach der Ausstellung löschen.\nOrganisation\n– Sechs Vierergruppen, jede sieht bis zur Hörprobe nur ihr Bild. Zum Hören das Tablet nah ans Ohr, möglichst in zwei Räumen.\n– Frühe Gruppen schreiben ein Schild: Titel, Maler, Jahr. Es wird erst nach der Hörprobe aufgehängt.",
+  "sachanalyse": "Sachlich beschreiben\n– Eine Beschreibung stellt etwas, auch ein Bild, ohne persönliche Wertung und im Präsens vor [[lfbbes]]\n– Bildbeschreibungen gehören zur Schreibfunktion Darstellen, wie auch Personen- und Ortsbeschreibungen [[lpdlsa26 18]]\n– Sie informiert sachlich [[bbbes]]\n– Die Sprache bleibt unpersönlich [[lhvor]]\nAufbau und Wortwahl\n– Zuerst der Gesamteindruck, danach die Einzelheiten [[lfbbes]]\n– Vergleiche und anschauliche Adjektive gehören zu den sprachlichen Mitteln [[lfbbes]]\n– Auch treffende Verben gehören dazu [[bbbes]]\n– Form, Farbe und Muster eines Gegenstands werden genau angegeben [[dudauf]]",
+  "lernvoraussetzungen": "Die Kinder haben schon Gegenstände beschrieben und kennen Adjektive. Sie können in der Gruppe Aufgaben verteilen, ein Tablet bedienen und leise arbeiten. Der Aufbau einer Bildbeschreibung ist neu.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Gegenstände mit Farbe, Form und Ort beschreiben",
+     "kb": "sach",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "in der Gruppe Rollen verteilen und einhalten",
+     "kb": "selbst",
+     "tz": [
+      2,
+      3
+     ]
+    },
+    {
+     "t": "ein Aufnahmegerät starten und stoppen",
+     "kb": "methode",
+     "tz": [
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Eine Bildbeschreibung soll sagen, ob das Bild schön ist."
+    },
+    {
+     "t": "Man beginnt bei einer Kleinigkeit und springt im Bild hin und her."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Routenkarte mit Satzanfängen für Kinder, die Unterstützung brauchen",
+     "art": "diff"
+    },
+    {
+     "t": "Begründete Vermutung und Vergleiche für sichere Schreibende",
+     "art": "diff"
+    },
+    {
+     "t": "Ortswörter (vorne, hinten, in der Mitte, links, rechts) an der Tafel sammeln",
+     "art": "sprache"
+    },
+    {
+     "t": "Sehbeeinträchtigte Kinder erhalten den Druck vergrößert",
+     "art": "material"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können mit den Sortiersätzen zum Hasenbild sicher sichtbare Angaben und Meinungen unterscheiden.",
+   "Die Schülerinnen und Schüler können mit der Routenkarte geordnet vom ganzen Bild zu den Einzelheiten und im Präsens den eigenen Teil einer Bildbeschreibung schreiben.",
+   "Die Schülerinnen und Schüler können in der Gruppe deutlich, in angemessenem Tempo und in höchstens einer Minute den Audioguide aufnehmen.",
+   "Die Schülerinnen und Schüler können nach dem Hören und Skizzieren eines fremden Audioguides mit Bezug auf die eigene Skizze die fehlende oder unklare Angabe benennen."
+  ],
+  "vorher": [
+   {
+    "t": "Schriftliches Einverständnis der Eltern für Tonaufnahmen einholen und klären, wer sie hören darf",
+    "tage": 14
+   },
+   {
+    "t": "Sechs Kunstdrucke in A4 oder größer besorgen (gemeinfreie Werke, etwa aus dem Online-Angebot eines Museums) und in Umschläge stecken",
+    "tage": 7
+   },
+   {
+    "t": "Tablets laden und die Aufnahme im Flur ausprobieren: Sie muss gut hörbar sein",
+    "tage": 2
+   },
+   {
+    "t": "Sortiersätze, Routenkarten und Prüfkarten drucken und schneiden",
+    "tage": 1
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Sehen oder meinen?",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Ein brauner Hase sitzt auf dem Boden.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Seine langen Ohren stehen nach oben.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Er hat lange Barthaare.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Der Hintergrund ist fast leer und hell.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Der Hase ist niedlich.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Er hat Angst.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Gleich wird er weghoppeln.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Das ist ein schönes Bild.",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Routenkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "1 Das ganze Bild: Auf dem Bild sieht man … Die Farben sind …",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "2 Vorne: Im Vordergrund … Davor liegt …",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "3 Hinten: Im Hintergrund … Dahinter erkennt man …",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "4 Einzelheit: Besonders auffällig ist … Ich vermute, dass …, weil …",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Prüfkarte",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "☐ erst das Ganze, dann Teile\n☐ Gegenwart\n☐ Orte genannt\n☐ ein Vergleich\n☐ Vermutung am Ende\n☐ höchstens 1 Minute",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Beispiel-Audioguide",
+    "art": "text",
+    "text": "Auf dem Bild sitzt ein brauner Feldhase. Er füllt fast das ganze Blatt. Der Hintergrund ist hell und leer.\nVorne liegen seine Pfoten auf dem Boden. Die Hinterbeine sind angezogen.\nOben stehen zwei lange Ohren steil wie zwei Blätter. Um die Schnauze wachsen lange, dünne Barthaare.\nIch vermute, dass der Hase ganz still lauscht, weil seine Ohren aufgerichtet sind.\n\nLösung zum Sortieren: Sehen kann man die Sätze 1 bis 4. Meinungen und Vermutungen sind die Sätze 5 bis 8."
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Vom Meinen zum Sehen",
+   "min": 8,
+   "soz": [
+    "ga"
+   ],
+   "ort": "Tischgruppen",
+   "methoden": [
+    "Schreiben",
+    "Unterrichtsgespräch"
+   ],
+   "tz": [
+    1,
+    2
+   ],
+   "lehrer": "Schreibt an die Tafel: „Das ist ein fröhliches Bild.“ Sagt: „Sucht in eurem Bild, was jemanden fröhlich oder traurig machen könnte. Schreibt zwei Sätze, auf die man zeigen kann.“\nFragt: „Würde ein anderes Kind nach euren Sätzen dasselbe fühlen?“",
+   "kinder": "Wählen eine Stimmung und belegen sie mit sichtbaren Angaben, etwa Farben, Haltung oder Wetter.\nLesen erst die Sätze vor, die anderen nennen die Stimmung, die dabei entsteht.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "die eigenen Kunstdrucke, Papierstreifen"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn Gruppen ihre Aufnahme früh abgeschlossen haben. Die Kinder lernen, eine Wirkung durch Beobachtbares zu erzeugen, statt sie zu behaupten."
+  },
+  "dida": {
+   "exemplar": "Der Audioguide steht für Beschreibungen, die ein Bild ganz ersetzen müssen. Wer nur hört, kann nicht nachsehen. Daran wird deutlich, was jede Bildbeschreibung braucht: eine Ordnung, sichtbare Angaben und eine Trennung von Sehen und Meinen.",
+   "gegenwart": "Viele Kinder hören Hörspiele und Podcasts und sprechen Sprachnachrichten. Sie erzählen Gesehenes aber oft mit „voll cool“ und „so ein Ding“. Die Frage, was beim Hörer ankommt, kennen sie vom Telefonieren.",
+   "zukunft": "Das Trennen von Beobachtung und Deutung wird in der weiterführenden Schule bei Bildbeschreibungen, Versuchsprotokollen und Berichten verlangt. Die Probe an einem Hörer zeigt, wie man eigene Texte nach ihrer Wirkung überarbeitet.",
+   "struktur": "Die Reihenfolge des Textes führt den Hörer durch das Bild: erst das Ganze, dann vorne, hinten, Einzelheit. Ortsangaben verbinden die Teile. Eine Vermutung stützt sich auf eine sichtbare Angabe und steht darum danach.",
+   "zugang": "Der Satz „ein schönes, lustiges Bild“ lässt im Kopf nichts entstehen, und die Kinder merken das sofort. Die Menschen, die nicht sehen können, geben dem Anspruch einen Grund. Die Skizze nach Gehör macht die Wirkung später mit Augen prüfbar.",
+   "reduktion": "Jede Gruppe beschreibt nur ein Bild in höchstens einer Minute. Epoche, Maltechnik und Lebenslauf der Maler bleiben weg, weil es um die Sprache geht. „Sehen oder meinen“ ist eine Vereinfachung: Auch die Auswahl dessen, was man nennt, ist schon eine Entscheidung. Für diese Stunde genügt die Prüffrage, ob man darauf zeigen kann.",
+   "methodik": "Die Unterscheidung wird zuerst an einem gemeinsamen Bild geklärt, damit die Gruppen später selbstständig arbeiten. Vier Stationen geben jedem Kind einen eigenen Textteil und erzeugen zugleich die Ordnung des Ganzen. Die Aufnahme zwingt zum Festlegen, denn beim Hören kann niemand nachbessern. Ein bloßes Vorlesen im Plenum hätte dagegen Mimik und Nachfragen zugelassen.",
+   "diff": "Alle sortieren, schreiben, sprechen und skizzieren. Basis übernimmt die Stationen 1 bis 3 mit Satzanfängen und zwei bis drei Sätzen. Erweitert übernimmt Station 4 mit Einzelheit, Vergleich und begründeter Vermutung. Die Gruppen verteilen die Stationen selbst. Die Lehrkraft greift ein, wenn ein Kind nach fünf Minuten noch keinen Satz hat, und lässt es erst mündlich beschreiben.",
+   "schwierig": "Gruppen verraten beim Proben ihr Bild: Sie üben mit leiser Stimme und drehen den Druck nach innen. Links und rechts werden vom Bild aus gedacht: Vorher vereinbaren, dass es vom Betrachter aus zählt. Die Aufnahme ist zu lang: Die Gruppe streicht den Satz, ohne den man noch dasselbe zeichnen würde."
+  }
+ },
+ "blaetter": []
+}

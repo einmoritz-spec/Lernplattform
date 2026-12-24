@@ -124,8 +124,10 @@
      "Vormachen",
      "Unterrichtsgespräch"
     ],
-    "tz": [],
-    "lehrer": "Stellt das Spiel als „Bank“ vor und spielt zwei Würfe gegen ein Kind.\nSchreibt die Regel an: Spieler gewinnt bei 2, 3, 4, 10, 11, 12, Bank bei 5, 6, 7, 8, 9.\nFragt: „Wollt ihr Spieler oder Bank sein? Warum?“\nHält die Stimmen an der Tafel fest.",
+    "tz": [
+     3
+    ],
+    "lehrer": "Stellt das Spiel vor: „Ich bin die Bank, ihr seid der Spieler.“ Würfelt zweimal mit zwei großen Würfeln gegen ein Kind.\nSchreibt die Regel an: Spieler gewinnt bei 2, 3, 4, 10, 11, 12, Bank bei 5, 6, 7, 8, 9.\nFragt: „Wollt ihr lieber Spieler oder Bank sein? Warum?“\nHält die Stimmen mit Strichen an der Tafel fest.",
     "kinder": "Lesen die Regel und zählen: Der Spieler hat sechs Zahlen, die Bank nur fünf.\nViele wählen den Spieler und begründen: „Der hat mehr Zahlen.“",
     "medien": [
      {
@@ -137,7 +139,7 @@
    },
    {
     "phase": "Spielen und Sammeln",
-    "min": 20,
+    "min": 15,
     "soz": [
      "pa"
     ],
@@ -149,8 +151,8 @@
     "tz": [
      1
     ],
-    "lehrer": "Gibt das Spielprotokoll aus und spricht die Rollen ab: Würfeln, Summe nennen, Strich machen, nach zehn Würfen tauschen.\nAchtet darauf, dass genau 30 Würfe gemacht werden.\nFragt einzelne Paare: „Passt das zu eurer Vermutung?“",
-    "kinder": "Würfeln 30-mal mit zwei Würfeln und führen die Strichliste.\nZählen die Punkte für Spieler und Bank zusammen und vergleichen mit ihrer Vermutung.",
+    "lehrer": "Gibt das Spielprotokoll aus. Jedes Kind schreibt zuerst seine Vermutung auf.\nSpricht die Rollen ab: Ein Kind würfelt und nennt die Summe, das andere macht den Strich. Nach 10 und nach 20 Würfen wird getauscht.\nFragt einzelne Paare: „Passt das zu eurer Vermutung?“\nSagt: „Wer fertig ist, trägt seine Anzahlen in die große Klassentabelle ein.“",
+    "kinder": "Schreiben ihre Vermutung auf.\nWürfeln 30-mal mit zwei Würfeln und führen die Strichliste.\nZählen die Punkte für Spieler und Bank und vergleichen mit der Vermutung.\nTragen die elf Anzahlen in eine Spalte der Klassentabelle ein.",
     "medien": [
      {
       "typ": "blatt",
@@ -164,23 +166,38 @@
       "typ": "werkz",
       "ref": "timer",
       "name": "Timer"
+     },
+     {
+      "typ": "frei",
+      "name": "große Klassentabelle (11 Zeilen, 12 Spalten)"
      }
     ],
     "kommentar": "Eigenes Spielen zeigt, dass die Vermutung nicht trägt. Die Strichliste hält die Ergebnisse der einzelnen Summen fest, nicht nur den Sieger.",
     "auftrag": [
-     "17 Minuten",
-     "Würfelt 30-mal und führt die Strichliste.",
-     "Mit dem Nachbarkind, nach 10 Würfen tauschen",
-     "Regel oben auf dem Blatt, Addition mit den Würfelaugen",
-     "Fertig, wenn 30 Striche da sind.",
-     "Zählt die Striche zusammen: Es müssen 30 sein.",
+     "13 Minuten",
+     "Würfelt 30-mal, führt die Strichliste und tragt die Anzahlen in die Klassentabelle ein.",
+     "Zu zweit, nach je 10 Würfen tauschen",
+     "Regel oben auf dem Blatt",
+     "Fertig, wenn 30 Striche da sind und eure Spalte ausgefüllt ist.",
+     "Zählt nach: Es müssen zusammen 30 sein.",
      "Blatt „Spielprotokoll“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Feste Aufgaben: erst würfelt ein Kind und nennt die Summe, das andere streicht an. Die Summe darf an den Augen abgezählt werden."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Vergleicht nach dem Spiel die häufigste und die seltenste Summe und überlegt, woran das liegen könnte."
+     }
     ]
    },
    {
     "phase": "Zwischenreflexion",
-    "min": 10,
+    "min": 12,
     "soz": [
+     "ga",
      "kl"
     ],
     "ort": "Kinositz",
@@ -191,8 +208,8 @@
     "tz": [
      1
     ],
-    "lehrer": "Trägt die Summen aller Paare an der Tafel in eine gemeinsame Strichliste ein.\nFragt: „Was fällt euch auf? Kann ein Paar, bei dem der Spieler gewonnen hat, recht haben?“\nSchreibt die Forscherfrage an: Warum gewinnt die Bank so oft?",
-    "kinder": "Nennen ihre Zahlen, rechnen die Gesamtpunkte.\nSehen: Die mittleren Summen kommen oft, 2 und 12 selten, die Bank liegt meist vorn.\nStellen Vermutungen zur Erklärung auf.",
+    "lehrer": "Verteilt die elf Zeilen der Klassentabelle auf die sechs Tischgruppen: „Zählt eure Zeilen zusammen.“\nSchreibt die elf Summen als Säulen aus Strichen oder Zahlen an.\nFragt: „Was fällt euch auf? Kann ein Paar, bei dem der Spieler gewonnen hat, richtig gezählt haben?“\nSchreibt die Forscherfrage an: Warum bekommt die Bank so oft den Punkt?",
+    "kinder": "Addieren in der Gruppe ihre Zeilen und nennen die Summen.\nSehen: Die mittleren Summen kommen oft, 2 und 12 selten, die Bank liegt meist weit vorn.\nSagen: „Ja, das kann passieren. Bei 30 Würfen ist viel Zufall.“\nStellen Vermutungen zur Erklärung auf.",
     "medien": [
      {
       "typ": "frei",
@@ -219,7 +236,7 @@
    },
    {
     "phase": "Forschen",
-    "min": 22,
+    "min": 25,
     "soz": [
      "ea",
      "pa"
@@ -249,17 +266,32 @@
       "typ": "werkz",
       "ref": "timer",
       "name": "Timer"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Wortkarten"
      }
     ],
     "kommentar": "Zwei Farben machen sichtbar, dass 1 und 3 und 3 und 1 verschiedene Würfe sind, und ordnen die Summen [[pkdgsab3 pkdgsab3:1]]. Die Tabelle zeigt alle 36 Fälle. Die Chancen werden mit Worten verglichen, nicht als Brüche angegeben [[pkddhwbasis 1]].",
     "auftrag": [
-     "18 Minuten",
+     "22 Minuten",
      "Füllt die Tabelle und erklärt, warum die Bank öfter gewinnt.",
      "Erst allein, dann zu zweit",
      "Würfel zum Nachlegen, erstes Feld ist ausgefüllt",
      "Fertig, wenn alle Felder gefärbt sind und eure Erklärung steht.",
      "Vergleicht die Anzahl der Felder: zusammen 36.",
      "Blatt „Alle Würfe“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Legt Summen mit den zwei farbigen Würfeln nach und trägt sie Zeile für Zeile ein, malt Bank und Spieler an und zählt. Erklärt mit dem Satz „Die Bank hat mehr …“."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Trägt die Tabelle ein, beschreibt, auf wie viele Arten jede Summe entsteht, und erfindet eine faire Regel, die nicht „gerade und ungerade“ heißt."
+     }
     ]
    },
    {
@@ -287,6 +319,11 @@
      {
       "typ": "frei",
       "name": "große Tabelle an der Tafel, farbige Magnete"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Tafelbild und Lösungen"
      }
     ],
     "kommentar": "Das Prüfen fremder Regeln überträgt die Einsicht. Gewinnregeln bestimmen, ob ein Spiel fair ist [[pkddhwbasis 2]]."
@@ -316,8 +353,8 @@
     "kommentar": "Die Aussage trennt „wahrscheinlicher“ von „sicher“, denn hohe Wahrscheinlichkeit wird leicht mit Sicherheit verwechselt [[pkdzzbasis 2]]."
    }
   ],
-  "material": "Je Paar: zwei Würfel in Rot und Blau, Würfelbecher, grüne und gelbe Stifte\nJe Kind: Blatt „Spielprotokoll“ und Blatt „Alle Würfe“\nFür die Lehrkraft: zwei große Würfel, große Strichliste und große Tabelle an der Tafel, Magnete, Timer",
-  "notizen": "Didaktischer Schwerpunkt\n– Nicht die Anzahl der Gewinnzahlen zählt, sondern die Anzahl der Würfelmöglichkeiten.\n– Wahrscheinlich heißt nicht sicher. Das wird in Zwischenreflexion und Reflexion ausdrücklich gesagt.\n\nDifferenzierung\n– Basis: Summen mit echten Würfeln nachlegen, Felder anmalen und zählen, Beschreiben reicht.\n– Erweitert: Muster der Tabelle beschreiben, zwei faire Regeln erfinden und beweisen.\n– Sprache: wahrscheinlicher, möglich, sicher, unmöglich und Möglichkeiten hängen als Wortkarten aus.\n\nWenn die Zeit knapp wird\n– Jedes Paar würfelt nur 20-mal, die neue Regel wird gemeinsam an der Tafel gesucht.\n– Die Zwischenreflexion bleibt, denn sie liefert die Forscherfrage.",
+  "material": "Je Paar: 2 Würfel (rot und blau), Würfelbecher, weiche Unterlage, grüner und gelber Stift\nJe Kind: Blatt „Spielprotokoll“ und Blatt „Alle Würfe“\nLehrkraft: 2 große Würfel, Klassentabelle, große Summentabelle, Magnete, Timer\nReserve: Karopapier",
+  "notizen": "Plan B\n– Zeit knapp: jedes Paar würfelt nur 20-mal, die neue Regel wird gemeinsam an der Tafel gesucht. Die Zwischenreflexion bleibt.\n– Spieler liegt in der Klasse vorn (sehr selten): Daten stehen lassen und die Tabelle prüfen lassen. Sie zeigt die Chancen unabhängig vom Spiel.\nErwartete Ergebnisse\n– Bei 360 Würfen etwa 60 Siebenen und etwa 10 Zweien. Die Bank bekommt ungefähr zwei von drei Punkten.\n– Tabelle: Bank 24 Felder, Spieler 12.\nOrganisation\n– Würfeln nur aus dem Becher auf der Unterlage. Ohne farbige Würfel einen mit Klebepunkt markieren.",
   "sachanalyse": "Zwei Würfel und ihre Summen\n– Beim Würfeln mit zwei Würfeln gibt es 36 mögliche Fälle [[pkdglueck 2]]\n– Zur 2 und zur 12 führt je ein Fall, zur 3 und 11 zwei, zur 4 und 10 drei, zur 5 und 9 vier, zur 6 und 8 fünf und zur 7 sechs [[pkdglueck 2]]\n– Die Augensumme 7 ist am wahrscheinlichsten, die Augensumme 1 ist unmöglich [[pkdglueck 2]]\n– Zweifarbige Würfelkarten helfen, alle Summen zweier Würfelzahlen geordnet zu finden [[pkdgsab3 pkdgsab3:1]]\n\nFairness und Zufall\n– Ob ein Spiel fair ist, hängt nicht nur vom Glück ab, sondern auch von den Gewinnregeln [[pkddhwbasis 2]]\n– Viele Versuche sind nötig, um Sicherheit über zufällige Ereignisse zu gewinnen, über den einzelnen Versuch sagt das nichts [[pkddhwbasis 2]]\n– Bei wenigen Versuchen schwanken die Häufigkeiten stark, bei vielen werden Muster deutlicher [[pkdfm16 29–31]]\n\nTypische Vorstellungen\n– Kinder halten alle Augensummen für gleich wahrscheinlich, etwa 12 und 7 [[pkddhwbasis 3]]\n– Wenige Würfe werden für aussagekräftig gehalten [[pkddhwbasis 3]]\n– Manche glauben, durch schnelles Würfeln oder gutes Zureden das Ergebnis lenken zu können [[pkddhwbasis 3]]\n– Geringe Wahrscheinlichkeit wird mit Unmöglichkeit und hohe mit Sicherheit verwechselt [[pkdzzbasis 2]]",
   "lernvoraussetzungen": "Die Kinder addieren sicher bis 12 und führen Strichlisten. Die Wörter sicher, möglich und unmöglich sind ihnen bekannt. Das systematische Zählen aller Würfe mit zwei Würfeln ist neu.",
   "lv": {
@@ -396,7 +433,99 @@
    "Der Schüler kann mit der Tabelle für zwei verschiedenfarbige Würfel systematisch alle Würfelmöglichkeiten für die Augensummen bestimmen.",
    "Der Schüler kann anhand der 36 Felder mit den Wörtern wahrscheinlicher und Möglichkeiten begründen, warum die Bank bei diesem Spiel öfter gewinnt als der Spieler.",
    "Der Schüler kann mit Hilfe der Tabelle nachweislich fair die Gewinnregel verändern."
-  ]
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Jetzt zählt der Unterschied",
+   "min": 8,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Think-Pair-Share"
+   ],
+   "tz": [
+    2,
+    3
+   ],
+   "lehrer": "Schreibt an: „Zieht die kleinere Zahl von der größeren ab. Spieler gewinnt bei 3, 4, 5. Bank gewinnt bei 0, 1, 2. Fair?“\nSagt: „Vermutet erst, dann zählt in einer neuen Tabelle.“",
+   "kinder": "Vermuten, zeichnen eine Tabelle mit 36 Feldern auf Karopapier oder nutzen ihre Tabelle und schreiben den Unterschied in jedes Feld.\nZählen: Bank 24, Spieler 12. „Nicht fair, obwohl jeder drei Zahlen hat.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "je Paar Karopapier, die zwei Würfel"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn die Sicherung früh steht. Beide haben gleich viele Zahlen und doch ungleiche Chancen: Das prüft die Einsicht schärfer als das erste Spiel."
+  },
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Wortkarten",
+    "art": "karten",
+    "gr": "streifen",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "sicher",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "möglich",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "unmöglich",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "wahrscheinlicher als",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Möglichkeiten",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Tafelbild und Lösungen",
+    "art": "text",
+    "text": "Spieler: 2, 3, 4, 10, 11, 12        Bank: 5, 6, 7, 8, 9\n\nSumme:            2  3  4  5  6  7  8  9  10  11  12\nMöglichkeiten:    1  2  3  4  5  6  5  4   3   2   1\n\nBank: 24 von 36 Feldern. Spieler: 12 von 36 Feldern.\nMerksatz: Es kommt darauf an, auf wie viele Arten eine Summe entstehen kann.\n\nFaire Regeln zum Beispiel:\ngerade gegen ungerade (18 und 18)\nSpieler bei 2 bis 6 und bei 7 mit rotem Würfel 1, 2 oder 3 (18 und 18)\n\nReserve (Unterschied): 0: 6, 1: 10, 2: 8, 3: 6, 4: 4, 5: 2 Felder"
+   }
+  ],
+  "vorher": [
+   {
+    "t": "Je Paar zwei Würfel in Rot und Blau und einen Würfelbecher zusammenstellen",
+    "tage": 3
+   },
+   {
+    "t": "Klassentabelle mit den Zeilen 2 bis 12 und 12 Spalten auf ein Plakat zeichnen, große Tabelle für die Sicherung vorbereiten",
+    "tage": 1
+   },
+   {
+    "t": "Spielprotokoll, Blatt „Alle Würfe“ und Wortkarten drucken",
+    "tage": 1
+   }
+  ],
+  "dida": {
+   "exemplar": "An diesem Spiel zeigt sich, dass man Chancen nicht an der Zahl der Gewinnzahlen ablesen kann, sondern an der Zahl der Wege dorthin. Dieselbe Überlegung gilt für jedes Spiel, in dem ein Ergebnis aus zwei Zufällen zusammengesetzt wird.",
+   "gegenwart": "Viertklässler spielen Brett- und Würfelspiele, in denen oft mit zwei Würfeln gezogen wird, und streiten darüber, was gerecht ist. Dass manche Summen häufiger kommen, haben viele schon gespürt, aber nie nachgezählt.",
+   "zukunft": "Das systematische Aufzählen aller Fälle ist die Grundlage für das spätere Berechnen von Wahrscheinlichkeiten. Auch die Unterscheidung zwischen Daten aus Versuchen und Überlegungen zur Chance kehrt in der weiterführenden Schule wieder.",
+   "struktur": "Zwei Würfel ergeben 36 gleich mögliche Paare. Die Summe fasst verschieden viele Paare zusammen, deshalb sind die Summen ungleich wahrscheinlich. Die Gewinnregel bündelt Summen und entscheidet über die Fairness. Das Spielergebnis schwankt um diese Chancen.",
+   "zugang": "Die Regel sieht so aus, als hätte der Spieler den Vorteil. Gerade dieser Irrtum macht das Ergebnis überraschend. Die eigene Stimme an der Tafel gibt den Kindern einen Grund, ihre Vermutung zu verteidigen oder zu ändern.",
+   "reduktion": "Gerechnet wird nicht mit Brüchen oder Prozenten. Verglichen werden Feldanzahlen von 36, das ist fachlich richtig, weil alle Felder gleich möglich sind. Dass rot 1, blau 3 und rot 3, blau 1 verschiedene Würfe sind, wird mit zwei Farben gesetzt.",
+   "methodik": "Gespielt wird vor dem Zählen, damit die Tabelle eine Frage beantwortet, die die Kinder selbst haben. Die gemeinsame Tabelle mit 360 Würfen folgt, weil ein Paar allein zu wenig sieht. Die Kinder addieren selbst in Gruppen, statt Zahlen nur abzulesen. Beim Forschen arbeitet erst jedes Kind allein, damit nicht das schnellste Kind die Erklärung vorgibt.",
+   "diff": "Alle spielen, füllen die Tabelle und färben die Felder. Basis legt Summen mit Würfeln nach und beschreibt den Unterschied der Feldzahlen. Erweitert beschreibt das Muster der Wege und erfindet eine neue faire Regel. Entschieden wird nach der ersten Tabellenzeile: Wer dort noch rechnet und vertauscht, bekommt die Würfel zum Nachlegen.",
+   "schwierig": "Die Kinder halten 1 und 3 sowie 3 und 1 für denselben Wurf: die beiden farbigen Würfel tauschen und zeigen, welche Zeile und Spalte dazu gehört. Aus den eigenen 30 Würfen wird eine Regel gemacht: auf die Klassentabelle zeigen. „Die Bank gewinnt immer“: nach dem Paar fragen, bei dem der Spieler Punkte bekam."
+  }
  },
  "blaetter": [
   {
@@ -405,7 +534,8 @@
    "s": {
     "titel": "Bank gegen Spieler",
     "groesse": 13,
-    "lin": "4"
+    "lin": "4",
+    "klasse": "4"
    },
    "bs": [
     {
@@ -545,7 +675,8 @@
    "s": {
     "titel": "Alle Würfe mit zwei Würfeln",
     "groesse": 13,
-    "lin": "4"
+    "lin": "4",
+    "klasse": "4"
    },
    "bs": [
     {

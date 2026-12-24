@@ -1,0 +1,511 @@
+{
+ "thema": "sachunterricht/saison-region",
+ "titel": "Erst die Erdbeeren, dann die Kirschen: Wann wird was reif?",
+ "kurz": "Die Kinder gehen durch ein Gartenjahr, ernten mit dem Körper, legen Obstkarten zum Jahreskreis und lagern Äpfel für den Winter ein.",
+ "klasse": "1",
+ "dauer": 45,
+ "funktion": "Einführung",
+ "plan": {
+  "grobziel": "Die Jahreszeiten als wiederkehrenden Rhythmus am Reifen von heimischem Obst erleben",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "selbst"
+   ],
+   "quelle": {
+    "id": "th26-s-12",
+    "t": "periodisch wiederholende Rhythmen der Zeit erkennen (Tagesstruktur, Wechsel von Tag und Nacht, Jahreszeiten)"
+   }
+  },
+  "kinderziel": "Heute finde ich heraus, welches Obst zuerst reif wird.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "beim Gang durch das Gartenjahr",
+     "mass": "mit passenden Bewegungen",
+     "inhalt": "die Obsternte von Frühling bis Herbst und die Ruhe im Winter",
+     "op": "darstellen"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "durch Mitmachen nach dem Vorbild",
+     "erw": "mit eigener Bewegung und dem Namen des Obstes"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit der eigenen Obstkarte",
+     "mass": "passend",
+     "inhalt": "das Obst dem Jahreszeitentuch",
+     "op": "zuordnen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satz „Erdbeeren gibt es im …“ und dem eigenen Obst",
+     "erw": "mit drei Karten ohne Hilfe in der Reifefolge"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am fertigen Jahreskreis",
+     "mass": "in der richtigen Reihenfolge",
+     "inhalt": "das Obst vom Frühling bis zum Herbst",
+     "op": "nennen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "im Chor mit Zeigen auf die Tücher",
+     "erw": "allein und mit der Erklärung, warum die Banane in kein Tuch passt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an der Kellerkiste",
+     "mass": "mit eigenen Worten",
+     "inhalt": "",
+     "op": "erklären",
+     "nach": "warum wir im Winter trotzdem Äpfel von hier essen können"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Der Apfel kommt aus …“",
+     "erw": "mit dem Unterschied zwischen Lagerapfel und Banane"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Alles am selben Tag?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Erzählen",
+     "Daumenprobe"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Stellt den Korb mit Apfel und Birne in die Mitte und legt die Obstbilder von Erdbeere, Kirsche, Himbeere und Pflaume daneben.\nLässt die Namen nennen.\nFragt: „Konnte man das alles am selben Tag im Garten pflücken?“\nLässt mit dem Daumen zeigen: ja, nein, weiß nicht. Zählt laut mit.\nSagt: „Heute finden wir heraus, welches Obst zuerst reif wird.“",
+    "kinder": "Benennen das Obst.\nZeigen mit dem Daumen und vermuten: „Nein, Erdbeeren gibt es im Sommer.“\nErzählen von Garten, Markt oder Balkon.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 Korb mit 1 Apfel und 1 Birne"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Obstbilder"
+     }
+    ],
+    "kommentar": "Die Frage macht aus sechs Früchten ein Rätsel. Das Daumenzeichen legt jedes Kind fest, ohne dass jemand reden muss."
+   },
+   {
+    "phase": "Die Reise durch das Gartenjahr",
+    "min": 12,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Erzählen",
+     "Vormachen"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Legt die vier Tücher im großen Viereck aus und je ein Jahreszeitenbild darauf.\nFührt die Klasse reihum von Tuch zu Tuch und liest die Gartengeschichte vor.\nMacht jede Bewegung vor: nach Erdbeeren bücken, nach Kirschen und Pflaumen strecken, Äpfel und Birnen tragen, im Winter still stehen.\nFragt am Winter: „Was wächst jetzt im Garten?“",
+    "kinder": "Gehen mit, ernten mit den Händen und rufen die Namen des Obstes.\nAm Wintertuch sagen sie: „Nichts!“ und machen sich klein.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Gartengeschichte"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Jahreszeitenbilder"
+     },
+     {
+      "typ": "frei",
+      "name": "4 Tücher: grün, gelb, braun, weiß"
+     }
+    ],
+    "kommentar": "Die Reihenfolge wird als Weg im Raum erfahren, jede Jahreszeit hat einen Ort und eine Bewegung. Der stille Winter hebt sich davon ab und bereitet die Frage nach dem Lagerapfel vor."
+   },
+   {
+    "phase": "Wohin gehört meine Karte?",
+    "min": 10,
+    "soz": [
+     "pa",
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Gibt sechs Paaren je eine Obstkarte und sechs Paaren die vier Karten für Erweitert.\nSagt: „Legt euer Obst an das Tuch, an dem es reif wird.“\nGeht danach mit allen die Tücher ab und fragt an jedem: „Passt hier alles?“\nSpricht vor und lässt nachsprechen: „Zuerst Erdbeeren, dann Kirschen und Himbeeren, dann Pflaumen, dann Äpfel und Birnen.“\nLegt 6 echte Äpfel auf das braune Tuch.",
+    "kinder": "Legen ihre Karten und begründen: „Die Kirschen haben wir im Sommer gepflückt.“\nGehen die Tücher ab, zeigen auf falsch liegende Karten und sprechen die Reihe mit.\nMerken, dass die Banane zu keinem Tuch passt.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Obstbilder"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Karten für Erweitert"
+     }
+    ],
+    "kommentar": "Jedes Paar trifft eine eigene Entscheidung. Das gemeinsame Ablaufen verbindet die Einzelkarten zu einem Jahreslauf.",
+    "auftrag": [
+     "10 Minuten",
+     "Legt euer Obst an das richtige Tuch.",
+     "Zu zweit",
+     "Jahreszeitenbilder auf den Tüchern",
+     "Fertig, wenn eure Karten liegen.",
+     "Gemeinsames Ablaufen",
+     "Obstkarten am Jahreskreis"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Sechs Paare bekommen je eine Obstkarte, legen sie und sagen „… gibt es im …“."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Sechs Paare bekommen Erdbeere, Pflaume, Apfel und Banane, legen die drei Früchte in der Reifefolge und erklären, warum die Banane in kein Tuch passt."
+     }
+    ]
+   },
+   {
+    "phase": "Woher kommt jetzt unser Apfel?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Unterrichtsgespräch",
+     "Beobachten"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Steht am Wintertuch: „Hier wächst nichts. Aber wir wollen einen Apfel. Woher?“\nZeigt die Kiste mit Zeitungspapier: „Das ist unser Keller.“\nLässt einige Kinder Äpfel vom Herbsttuch in die Kiste legen und zum Wintertuch tragen. Sagt: „Äpfel, die man so aufhebt, heißen Lagerobst.“\nZeigt die Banane: „Sie wächst nur dort, wo es warm ist, und kommt mit dem Schiff.“\nTeilt die Apfelschnitze aus.",
+    "kinder": "Vermuten: „Aus dem Laden“, „Jemand hat ihn aufgehoben“.\nTragen Äpfel in die Kiste.\nKosten und beschreiben: „saftig“, „süß“, „knackig“.\nSagen: „Er war im Keller.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 Kiste mit Zeitungspapier, 6 Äpfel, Apfelschnitze auf Tellern, 1 Banane"
+     }
+    ],
+    "kommentar": "Das Einlagern ist eine Handlung, die die Lücke im Winter erklärt. Die Banane zeigt, dass manches Obst von weit her kommt."
+   },
+   {
+    "phase": "Reflexion: Unser Jahreskreis",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Stellt die Frage vom Anfang noch einmal: „Alles am selben Tag?“\nLässt ein Kind an den Tüchern entlanggehen und erzählen.\nFragt: „Woher kommt im Winter unser Apfel?“ und „Was kommt nach dem Winter?“\nFotografiert den Jahreskreis ohne Gesichter.\nDaumenprobe: „Ich weiß, welches Obst zuerst reif wird.“",
+    "kinder": "Antworten: „Nein, nacheinander.“\nErzählen: „Zuerst Erdbeeren …“\nSagen: „Aus dem Keller.“ „Dann kommt wieder der Frühling.“\nZeigen mit dem Daumen.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Der Kreis schließt sich sichtbar. So wird die Wiederkehr der Jahreszeiten, nicht nur die Reihenfolge, gesichert."
+   }
+  ],
+  "material": "4 Tücher (grün, gelb, braun, weiß), freier Platz\n1 Korb mit 1 Apfel und 1 Birne, 6 Äpfel zum Einlagern, 4 Äpfel für 24 Schnitze, 1 Banane\n1 Kiste mit Zeitungspapier, Teller, Küchenmesser, Kamera",
+  "notizen": "Plan B\n– Zeit knapp: Gartengeschichte kürzen, das Legen der Karten bleibt.\n– Kein Platz für vier Ecken: Die Tücher liegen in der Kreismitte, die Kinder ernten am Platz.\nErwartete Ergebnisse\n– Erdbeeren am Frühlings- oder Sommertuch, Pflaumen am Sommer- oder Herbsttuch: beides ist richtig.\nSicherheit und Hygiene\n– Allergien vorher erfragen, wer nicht darf, darf riechen. Hände waschen vor dem Essen.\n– Schnitze sitzend essen. Auf den Tüchern nur gehen, damit niemand ausrutscht.",
+  "sachanalyse": "Obst im Jahreslauf\n– Obst wächst bei uns nicht das ganze Jahr, die Erntezeit reicht etwa von Mai bis Oktober [[ods 1]]\n– Wird es im Herbst kalt, fehlen Insekten zum Bestäuben und Sonne zum Reifen [[ods 1]]\n– Als heimische Kirschzeit nennt die Leckerfibel Juni bis August, für Birnen vor allem September bis Dezember [[lef 34]]\n– Folientunnel schützen junge Pflanzen, so gibt es Erdbeeren schon im April [[ods 8]]\nWinterobst\n– Äpfel und Birnen lassen sich so lagern, dass sie bis ins Frühjahr nicht verderben [[ods 8]]\n– Bananen wachsen nur im warmen Süden, viele kommen mit dem Schiff [[ods 8]]\nWarum Saison zählt\n– Wer nach dem Saisonkalender kauft, bekommt Frisches und in der Regel Gewachsenes aus der Region [[laf 73]]\n– Die ersten Erdbeeren blühen im April und werden im Mai geerntet, danach wird ein Obst nach dem anderen reif [[ods 1]]",
+  "lernvoraussetzungen": "Die Kinder kennen gängiges Obst vom Sehen und Essen und unterscheiden warme und kalte Zeiten. Lesen und Schreiben sind nicht nötig.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Obst benennen",
+     "kb": "sach",
+     "tz": [
+      2,
+      3
+     ]
+    },
+    {
+     "t": "in der Gruppe nach Vorbild Bewegungen mitmachen",
+     "kb": "selbst",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "zu zweit eine Karte gemeinsam ablegen",
+     "kb": "selbst",
+     "tz": [
+      2
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Im Supermarkt gibt es Erdbeeren immer, also wachsen sie immer."
+    },
+    {
+     "t": "Alle Früchte werden im Sommer reif."
+    },
+    {
+     "t": "Äpfel werden auch im Winter frisch am Baum gepflückt."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Sprechmuster und eine Karte für Kinder mit Unterstützungsbedarf",
+     "art": "diff"
+    },
+    {
+     "t": "Reifefolge mit drei Früchten für schnelle Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Jahreszeiten- und Obstwörter beim Handeln wiederholen",
+     "art": "sprache"
+    },
+    {
+     "t": "Tücher und Kellerkiste vorher bereitlegen",
+     "art": "material"
+    },
+    {
+     "t": "Raum frei räumen, damit die vier Ecken erreichbar sind",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann beim Gang durch das Gartenjahr mit passenden Bewegungen die Obsternte von Frühling bis Herbst und die Ruhe im Winter darstellen.",
+   "Der Schüler kann mit der eigenen Obstkarte passend das Obst dem Jahreszeitentuch zuordnen.",
+   "Der Schüler kann am fertigen Jahreskreis in der richtigen Reihenfolge das Obst vom Frühling bis zum Herbst nennen.",
+   "Der Schüler kann an der Kellerkiste mit eigenen Worten erklären, warum wir im Winter trotzdem Äpfel von hier essen können."
+  ],
+  "vorher": [
+   {
+    "t": "Eltern nach Apfel-Allergien fragen",
+    "tage": 5
+   },
+   {
+    "t": "Obstbilder, Karten für Erweitert und Jahreszeitenbilder drucken und schneiden",
+    "tage": 1
+   },
+   {
+    "t": "Äpfel und Banane kaufen, am besten Äpfel aus der Region",
+    "tage": 1
+   },
+   {
+    "t": "Stühle zur Seite stellen und Platz für vier Tücher schaffen",
+    "tage": 0
+   },
+   {
+    "t": "4 Äpfel waschen und in je 6 Schnitze schneiden, abgedeckt kühl stellen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Obstbilder",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "basis",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Erdbeere",
+      "r": "",
+      "bild": "bilder/sachunterricht/ernaehrung/erdbeere.webp"
+     },
+     {
+      "v": "Kirsche",
+      "r": "",
+      "bild": "bilder/sachunterricht/ernaehrung/kirsche.webp"
+     },
+     {
+      "v": "Himbeere",
+      "r": "",
+      "bild": "bilder/schulgarten/obst/himbeere.webp"
+     },
+     {
+      "v": "Pflaume",
+      "r": "",
+      "bild": "bilder/sachunterricht/landwirtschaft/pflaume.webp"
+     },
+     {
+      "v": "Apfel",
+      "r": "",
+      "bild": "bilder/sachunterricht/ernaehrung/apfel.webp"
+     },
+     {
+      "v": "Birne",
+      "r": "",
+      "bild": "bilder/sachunterricht/ernaehrung/birne.webp"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Karten für Erweitert",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "erw",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Erdbeere",
+      "r": "",
+      "bild": "bilder/sachunterricht/ernaehrung/erdbeere.webp"
+     },
+     {
+      "v": "Pflaume",
+      "r": "",
+      "bild": "bilder/sachunterricht/landwirtschaft/pflaume.webp"
+     },
+     {
+      "v": "Apfel",
+      "r": "",
+      "bild": "bilder/sachunterricht/ernaehrung/apfel.webp"
+     },
+     {
+      "v": "Banane",
+      "r": "",
+      "bild": "bilder/sachunterricht/ernaehrung/banane.webp"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Gartengeschichte",
+    "art": "text",
+    "text": "Frühling: Im April blühen die Erdbeeren. Die Bienen summen. Am Ende des Frühlings leuchtet die erste rote Erdbeere. Bückt euch und pflückt!\nSommer: Die Sonne wärmt. Jetzt sind die Kirschen rot und die Himbeeren süß. Streckt euch nach oben! Später werden die Pflaumen blau.\nHerbst: Äpfel und Birnen sind schwer. Pflückt sie und tragt sie vorsichtig in die Kiste.\nWinter: Es ist kalt. Die Bäume sind kahl. Im Garten wird nichts reif. Seid ganz still.\nUnd dann? Dann kommt wieder der Frühling."
+   },
+   {
+    "id": "k4",
+    "name": "Jahreszeitenbilder",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Frühling",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 80' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='50' cy='28' r='8'/><circle cx='50' cy='11' r='9'/><circle cx='50' cy='45' r='9'/><circle cx='33' cy='28' r='9'/><circle cx='67' cy='28' r='9'/><path d='M50 54v24M50 70c-6-10-16-10-20-8 4 8 12 10 20 8'/></svg>"
+     },
+     {
+      "v": "Sommer",
+      "r": "",
+      "bild": "zeichen:sonne"
+     },
+     {
+      "v": "Herbst",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 80' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M50 8c28 16 30 44 0 60C20 52 22 24 50 8zM50 20v58M50 40l14-10M50 52l-14-10'/></svg>"
+     },
+     {
+      "v": "Winter",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 80' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M50 6v68M20 23l60 34M80 23L20 57M42 10l8 8 8-8M42 70l8-8 8 8'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k5",
+    "name": "Lösung Jahreskreis",
+    "art": "text",
+    "text": "So sieht der fertige Jahreskreis aus (Bilder, nichts anschreiben)\n\nFrühling: Erdbeere (reif bis in den Sommer)\nSommer: Kirsche, Himbeere, Pflaume\nHerbst: Apfel, Birne (Pflaume auch noch)\nWinter: nichts wird reif. Kiste mit Lageräpfeln.\nDann wieder Frühling.\n\nRichtig ist auch: Erdbeere am Sommertuch, Pflaume am Herbsttuch."
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Die Gartenuhr läuft weiter",
+   "min": 5,
+   "soz": [
+    "kl"
+   ],
+   "ort": "Halbkreis",
+   "methoden": [
+    "Lernspiel"
+   ],
+   "tz": [
+    1,
+    3
+   ],
+   "lehrer": "Sagt: „Wenn ich klatsche, geht ihr zum nächsten Tuch und erntet, was dort reif ist.“\nKlatscht zwei Runden lang, ohne die Jahreszeit zu nennen.\nBleibt am Wintertuch stehen und fragt: „Was kommt jetzt? Wie oft kommt der Frühling?“",
+   "kinder": "Gehen beim Klatschen weiter, bücken, strecken, tragen oder stehen still und rufen das Obst.\nSagen: „Jetzt kommt wieder Frühling.“ „Immer wieder.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "4 Tücher mit Jahreszeitenbildern"
+    }
+   ],
+   "kommentar": "In der zweiten Runde handeln die Kinder ohne Ansage und erleben, dass die Folge von vorn beginnt. Lohnt sich, wenn die Karten schnell lagen."
+  },
+  "dida": {
+   "exemplar": "Die Folge von Erdbeere, Kirsche, Pflaume und Apfel steht für das Gartenjahr, in dem jede Pflanze ihre Zeit hat. An Obst, das die Kinder vom Essen kennen, wird sichtbar, dass ein Jahr geordnet abläuft und wiederkehrt.",
+   "gegenwart": "Erstklässler haben Erdbeeren, Äpfel und Bananen oft am selben Tag zu Hause liegen. Manche haben im Garten oder am Balkon gepflückt, andere kennen Obst nur aus dem Laden. Deshalb beginnt die Stunde mit den Früchten und nicht mit einem Kalender.",
+   "zukunft": "Die Jahreszeiten als wiederkehrende Folge tragen später den Kalender, das Beobachten eines Baums durch das Jahr und den Saisonkalender in Klasse 3 und 4. Auch die Frage, woher Winterobst kommt, wird dort wieder aufgenommen.",
+   "struktur": "Reif wird Obst, wenn genug Wärme und Sonne da waren, deshalb folgt ein Obst dem anderen. Der Winter ist eine Lücke, die durch Lagern oder durch Obst aus warmen Ländern gefüllt wird. Danach beginnt die Folge wieder mit dem Frühling.",
+   "zugang": "Ein Korb mit Obst und die Frage, ob man alles am selben Tag pflücken kann, braucht kein Lesen. Die vier Tücher geben der Zeit einen Ort, an dem man stehen und etwas tun kann.",
+   "bildung": "Bildungsinhalt ist, dass die Natur ihre eigene Zeit hat, die man nicht beschleunigen kann, und dass Menschen sich mit Vorräten darauf einstellen. Die Kinder erfahren, dass sie mit dem eigenen Körper und der eigenen Karte zu einem gemeinsamen Jahresbild beitragen.",
+   "reduktion": "Sechs heimische Früchte stehen für das Obst im Jahr, Gemüse und Monatsnamen fehlen. Jede Frucht liegt an einem Tuch, obwohl Erntezeiten über zwei Jahreszeiten reichen. Das bleibt richtig, weil der Kern die Reihenfolge ist und beide Lagen angenommen werden.",
+   "lernaufgabe": "„Lege dein Obst an die Jahreszeit, in der es reif wird.“ Jedes Paar trifft eine Entscheidung, die alle anschließend beim Abgehen prüfen. Die Banane im Erweitert-Satz wirft die Frage auf, warum manches Obst in kein Tuch passt.",
+   "methodik": "Zuerst wird das Jahr gegangen, erst danach legen die Kinder selbst, damit die Zuordnung auf einer Erfahrung ruht. Ein Arbeitsblatt zum Ausschneiden würde Schere und Kleber prüfen, nicht die Reihenfolge. Das Einlagern wird als Handlung gespielt, weil ein Erzählen über den Keller nichts zum Sehen böte.",
+   "diff": "Alle ernten, legen und lagern ein. Basis legt eine Karte und spricht „Erdbeeren gibt es im …“. Erweitert ordnet drei Früchte und begründet, warum die Banane in kein Tuch passt. Wer beim Legen zögert, geht mit der Karte noch einmal zum Tuch, an dem die Bewegung dazu gemacht wurde.",
+   "schwierig": "Kinder legen ihr Lieblingsobst zum Sommer: nach der Bewegung fragen, die zu dieser Frucht gehörte. „Im Laden gibt es immer Erdbeeren“: bestätigen und fragen, ob sie jetzt auch draußen wachsen. Beim Gehen wird es unruhig: an jedem Tuch erst stehen, dann lauschen.",
+   "momente": "Beim Gartengang zeigt sich, ob ein Kind die Bewegung schon vor dem Vormachen weiß. Beim Legen wird sichtbar, ob es die Wahl mit einer Jahreszeit begründet oder rät. In der Reflexion zeigt das Abgehen, ob die Folge nach dem Winter wieder beim Frühling beginnt."
+  }
+ },
+ "blaetter": []
+}

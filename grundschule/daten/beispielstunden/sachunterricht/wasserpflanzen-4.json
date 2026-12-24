@@ -1,0 +1,758 @@
+{
+ "thema": "sachunterricht/wasserpflanzen",
+ "titel": "Fallschirm, Klette, Anker: Wie Uferpflanzen ihre Samen verschicken",
+ "kurz": "Die Kinder untersuchen Früchte vom Ufer, bauen eigene Reisefrüchte und testen, ob sie fliegen, hängen bleiben oder sich festhalten.",
+ "klasse": "2",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "An gebauten Modellen erkunden, wie der Bau von Früchten am Ufer zu ihrem Weg und zu ihrem Standort passt",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-s-2",
+    "t": "verschiedene standortspezifische Lebensbedingungen von Tieren und Pflanzen erkunden"
+   }
+  },
+  "kinderziel": "Heute baue ich eine Frucht, die reisen oder sich festhalten kann.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit den Pflanzenfotos und Fruchtzeichnungen",
+     "mass": "richtig",
+     "inhalt": "den Reiseweg der Früchte",
+     "op": "zuordnen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "bei zwei Früchten mit gut sichtbarem Bau",
+     "erw": "bei allen vier Früchten mit Nennung des Baus"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit Büroklammer, Watte, Pfeifenputzern und Klettband",
+     "mass": "nach einem Plan",
+     "inhalt": "eine Reisefrucht",
+     "op": "bauen"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "nach der Bauplan-Karte zum gewählten Weg",
+     "erw": "mit Teilen für zwei Reisewege zugleich"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an den drei Teststationen",
+     "mass": "genau",
+     "inhalt": "die Wirkung der gebauten Frucht",
+     "op": "prüfen"
+    },
+    "th": [
+     "methode",
+     "selbst"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "an einer Station mit Ja oder Nein",
+     "erw": "an zwei Stationen mit Vergleich vorher und nachher"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "auf dem Forscherblatt",
+     "mass": "in einem „weil“-Satz",
+     "inhalt": "",
+     "op": "erklären",
+     "nach": "warum eine Frucht fliegt, hängen bleibt oder sich festhält"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Meine Frucht fliegt, weil …“",
+     "erw": "mit dem Vergleich, welcher Weg besser gelingt"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Die Pflanze am anderen Ufer",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Erzählen",
+     "Brainstorming"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Legt ein blaues Tuch als Teich hin, auf einer Seite ein Büschel Gras, auf der anderen nichts.\nErzählt den Text von der Karte: „Wie kam die Pflanze ohne Beine hinüber?“\nSammelt Ideen und hängt die drei Wegekarten auf, sobald Wind, Tier und Wasser genannt sind.\nSagt: „Die Antwort steckt in den Früchten.“",
+    "kinder": "Vermuten: „Der Wind.“ „Eine Ente.“ „Das Wasser.“ „Jemand hat sie getragen.“\nZeigen am Tuch den Weg.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 blaues Tuch, 2 Grasbüschel"
+     },
+     {
+      "typ": "karten",
+      "ref": "k6",
+      "name": "Erzähltext"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Reisewege"
+     }
+    ],
+    "kommentar": "Die Frage ohne Lösung lenkt die Aufmerksamkeit auf den Bau der Früchte."
+   },
+   {
+    "phase": "Früchte genau ansehen",
+    "min": 12,
+    "soz": [
+     "pa"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Beobachten",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Gibt jedem Paar die vier Fotokarten und das Forscherblatt mit den vergrößert gezeichneten Früchten.\nFragt: „Was seht ihr an der Frucht? Haare, Häkchen oder Hörner?“\nLässt die Karten zu den drei Wegekarten an der Tafel legen.\nErklärt danach: Die Haare tragen die Früchte vom Wollgras und vom Rohrkolben durch die Luft. Die Häkchen der Nelkenwurz hängen im Fell. Mit den Hörnern der Wassernuss wird die Pflanze am Grund verankert.\nLässt auf dem Blatt das Bauteil dazuschreiben.",
+    "kinder": "Schauen die Zeichnungen an und nennen, was sie sehen.\nVermuten den Weg und legen die Karten dazu.\nVerbinden auf dem Blatt, schreiben Haare, Häkchen oder Hörner dazu und vergleichen mit dem Nachbarpaar.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Fotokarten Pflanzen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Reisewege"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     }
+    ],
+    "kommentar": "Die Kinder suchen zuerst selbst nach Bauteilen und hören die Erklärung erst danach. So wird die Erklärung eine Antwort auf etwas, das sie gesehen haben.",
+    "auftrag": [
+     "10 Minuten",
+     "Schaut die Früchte an und legt jede zu ihrem Weg.",
+     "Zu zweit",
+     "Die drei Wegekarten, Zeichnungen auf dem Blatt",
+     "Fertig, wenn alle vier Karten liegen und auf dem Blatt verbunden ist.",
+     "Das Nachbarpaar vergleicht.",
+     "Forscherblatt, Aufgaben 1 und 2"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Beschreibt Haare, Häkchen oder Hörner und ordnet zwei Früchte sicher zu, dann die anderen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Ordnet alle vier und nennt zu jeder das Bauteil, das den Weg möglich macht."
+     }
+    ]
+   },
+   {
+    "phase": "Erfinderwerkstatt",
+    "min": 20,
+    "soz": [
+     "pa"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Lernwerkstatt"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Lässt jedes Paar eine Wegmarke wählen. Von jeder gibt es nur vier.\nZeigt die Baustoffe: „Die Büroklammer ist der Samen. Sie muss dranbleiben.“\nSchreibt die Bauregeln an.\nGeht herum und fragt: „Welches Teil hilft eurer Frucht beim Reisen? Von welcher Pflanze habt ihr das?“\nErinnert nach 15 Minuten: „Gleich testen wir.“",
+    "kinder": "Wählen ihren Weg und zeichnen die Frucht auf das Blatt.\nBauen mit Klammer, Watte, Pfeifenputzern, Klettband und Faden.\nErklären beim Bauen, was ihr Teil kann.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Wegmarken"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Bauplan-Karten"
+     },
+     {
+      "typ": "frei",
+      "name": "je Paar 3 Büroklammern, Watte, 2 Pfeifenputzer, 5 cm Klettband, 30 cm Faden"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     }
+    ],
+    "kommentar": "Die begrenzten Mengen zwingen zur Entscheidung, welches Teil wirklich hilft. Die Wahl des Weges vor dem Bauen gibt dem Test ein Ziel.",
+    "auftrag": [
+     "20 Minuten",
+     "Baut eine Frucht für euren Weg.",
+     "Zu zweit",
+     "Bauplan-Karten mit Bild",
+     "Fertig, wenn die Klammer dran ist und ihr den Weg nennen könnt.",
+     "Test an der Station",
+     "Reisefrucht"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Baut nach der Bauplan-Karte zum gewählten Weg."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Baut ohne Karte eine Frucht für zwei Wege, zum Beispiel Wind und Fell, und sagt vorher, welcher besser gelingt."
+     }
+    ]
+   },
+   {
+    "phase": "Bewegungspause: Ich bin eine Frucht",
+    "min": 4,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Bewegungspause"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Ruft nacheinander: „Wind!“, „Fell!“, „Grund!“",
+    "kinder": "Wedeln wie im Wind, haken die Arme ein oder stellen sich breit und fest hin.",
+    "medien": [],
+    "kommentar": "Die drei Bewegungen wiederholen die drei Wege."
+   },
+   {
+    "phase": "Testen und verbessern",
+    "min": 20,
+    "soz": [
+     "ga"
+    ],
+    "ort": "an Stationen",
+    "methoden": [
+     "Versuch"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Baut drei Stationen mit je vier Plätzen auf: Wind, Fell, Sand. Jedes Paar beginnt an der Station seines Weges.\nMacht an jeder Station einmal vor, auch mit einer nackten Büroklammer als Vergleich.\nSagt: „Erst testen, dann ein Teil ändern, dann noch einmal testen.“\nFragt: „Was macht die Klammer ohne alles? Was macht eure Frucht?“",
+    "kinder": "Testen zuerst die nackte Klammer, dann ihre Frucht.\nWind: fallen lassen, wedeln, Handbreiten zählen.\nFell: mit Filz darüberstreichen und anheben.\nSand: hineindrücken und sacht am Faden ziehen.\nÄndern ein Teil, testen erneut und kreuzen an.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Testkarten"
+     },
+     {
+      "typ": "frei",
+      "name": "Stationen: 4 Klebestreifen-Linien mit Heften, 4 Filztücher, 4 Schalen mit 3 cm Sand"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     }
+    ],
+    "kommentar": "Die nackte Klammer zeigt, was das Bauteil leistet. Eine Änderung und ein zweiter Versuch machen Ursache und Wirkung sichtbar.",
+    "auftrag": [
+     "20 Minuten",
+     "Testet eure Frucht, verbessert sie und testet noch einmal.",
+     "Zu zweit an den Stationen",
+     "Testkarte an jeder Station",
+     "Fertig, wenn ihr vor und nach dem Ändern geprüft habt.",
+     "Kreuz und Notiz auf dem Blatt",
+     "Testfahrt"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Testet an der eigenen Station und kreuzt „klappt“ oder „klappt nicht“ an."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Testet zusätzlich an einer zweiten Station und schreibt, was nach dem Umbau anders ist."
+     }
+    ]
+   },
+   {
+    "phase": "Meine Frucht kann reisen",
+    "min": 14,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Präsentation",
+     "Schreiben"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Setzt je zwei Paare zusammen.\nSagt: „Schreibt unten auf das Blatt einen Satz mit weil.“\nStellt die Frage an die Zuhörer: „Von welcher echten Frucht kommt die Idee?“\nSammelt drei Beispiele, eines je Weg.",
+    "kinder": "Schreiben ihren „weil“-Satz.\nStellen ihre Frucht vor und führen den Test vor.\nFragen nach und nennen eine gute Idee.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Gebaute Früchte"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     }
+    ],
+    "kommentar": "Im Satz mit „weil“ müssen Bauteil und Wirkung zusammenkommen. Die Frage nach der echten Frucht bindet das Modell an die Natur zurück."
+   },
+   {
+    "phase": "Reflexion: Zurück zum Teich",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Exit-Ticket"
+    ],
+    "tz": [
+     1,
+     4
+    ],
+    "lehrer": "Legt das Tuch wieder hin: „Wie kam die Pflanze hinüber? Welche Möglichkeit passt?“\nFragt: „Warum hat die Wassernuss Hörner und keine Haare?“\nSagt: „Echte Pflanzen am Ufer lassen wir stehen. Viele sind geschützt.“\nTeilt Zettel aus: „Male eine Frucht und schreibe ihren Weg dazu.“",
+    "kinder": "Zeigen mit ihrer Frucht den Weg über den Teich.\nAntworten: „Sie soll nicht wegfliegen, sondern am Grund bleiben.“\nMalen und schreiben den Zettel.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Blaues Tuch, 24 kleine Zettel, gebaute Früchte"
+     }
+    ],
+    "kommentar": "Das Rätsel vom Anfang hat jetzt mehrere Antworten. Der Zettel zeigt, ob jedes Kind einen Weg benennen kann."
+   }
+  ],
+  "material": "1 blaues Tuch, 2 Grasbüschel\nJe Paar (12): 3 Büroklammern, Watte, 2 Pfeifenputzer, 5 cm Klettband (raue Seite), 30 cm Faden\nStationen: Klebeband für 4 Linien, 4 Hefte zum Wedeln, 4 Filztücher, 4 flache Schalen mit 3 cm Sand\n24 kleine Zettel",
+  "notizen": "Plan B\n– Zeit knapp: nur eine Station je Paar, Vorstellung in der Gruppe ohne Plenum.\n– Watte klumpt: ganz dünn auseinanderziehen lassen.\n– Wer früher fertig ist, baut eine zweite Frucht für einen anderen Weg.\nErwartete Ergebnisse\n– Wollgras und Rohrkolben fliegen, Nelkenwurz hängt im Fell, Wassernuss hält sich am Grund fest.\nSicherheit\n– Drahtenden umbiegen. Nicht in Richtung Gesicht wedeln oder werfen.\n– Echte Pflanzen am Wasser nicht pflücken.\nOrganisation\n– Sandschalen auf ein Tablett stellen.",
+  "sachanalyse": "Früchte und ihre Wege\n– Wollgras trägt weiße Wollköpfchen aus Samenhaaren, die den Früchten beim Fliegen helfen [[tpw 252–253]]\n– Auch die Früchte des Breitblättrigen Rohrkolbens tragen Wollhaare [[tpw 248–255]]\n– Die Häkchen an den Früchten der Bach-Nelkenwurz bleiben im Fell von Säugetieren hängen [[tpw 270–277]] [[tpw 284–285]] [[tpw 290–291]] [[tpw 296–297]]\n– Die Früchte des Sumpfblutauges haben Häkchen und werden von Wasservögeln verbreitet [[tpw 274–275]] [[tpw 284–285]]\n– Bei der Wassernuss verankert die Frucht mit ihren Hörnern die Pflanze am Grund [[tpw 262–263]] [[tpw 266–269]]\nSchutz\n– Die Wassernuss ist geschützt und darf nicht gepflückt werden [[tpw 47]]\n– Pflanzen lassen sich meist betrachten, ohne sie auszureißen [[tpw 47]]\n– Manche Uferpflanzen wachsen als Pioniere auf verlandenden Gewässern, etwa der Breitblättrige Rohrkolben [[tpw 248–255]]",
+  "lernvoraussetzungen": "Die Kinder kennen Teich und Wind. Sie können zu zweit nach klaren Schritten bauen, Bilder genau ansehen und kurze Sätze mit „weil“ anfangen.",
+  "lv": {
+   "vw": [
+    {
+     "t": "in Zeichnungen Einzelheiten suchen",
+     "kb": "methode",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "zu zweit Material teilen und sich absprechen",
+     "kb": "selbst",
+     "tz": [
+      2,
+      3
+     ]
+    },
+    {
+     "t": "kurze Sätze mit Satzanfang schreiben",
+     "kb": "methode",
+     "tz": [
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Pflanzen bleiben immer am selben Ort, ihre Samen auch."
+    },
+    {
+     "t": "Nur Menschen verteilen Samen."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Bauplan-Karte und Satzanfang für Kinder, die Anleitung brauchen",
+     "art": "diff"
+    },
+    {
+     "t": "Zweiter Reiseweg für Paare, die schnell sind",
+     "art": "diff"
+    },
+    {
+     "t": "Die Wörter Frucht, Häkchen, Haare, Horn an der Tafel mit Zeichnung",
+     "art": "sprache"
+    },
+    {
+     "t": "Stationen vorher aufbauen und testen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann mit den Pflanzenfotos und Fruchtzeichnungen richtig den Reiseweg der Früchte zuordnen.",
+   "Der Schüler kann mit Büroklammer, Watte, Pfeifenputzern und Klettband nach einem Plan eine Reisefrucht bauen.",
+   "Der Schüler kann an den drei Teststationen genau die Wirkung der gebauten Frucht prüfen.",
+   "Der Schüler kann auf dem Forscherblatt in einem „weil“-Satz erklären, warum eine Frucht fliegt, hängen bleibt oder sich festhält."
+  ],
+  "vorher": [
+   {
+    "t": "Büroklammern, Watte, Pfeifenputzer, Klettband, Faden, Filz und Sand besorgen",
+    "tage": 7
+   },
+   {
+    "t": "Alle drei Bauplan-Früchte selbst bauen und testen: Die Wattefrucht muss weiter vom Strich landen als die nackte Klammer, die Klettfrucht am Filz hängen, die Ankerfrucht im Sand mehr halten",
+    "tage": 3
+   },
+   {
+    "t": "Karten und Forscherblatt drucken und schneiden",
+    "tage": 1
+   },
+   {
+    "t": "Stationen aufbauen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Reisewege",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Wind: fliegen",
+      "r": "",
+      "bild": "zeichen:wind"
+     },
+     {
+      "v": "Tier: mitreisen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><ellipse cx='32' cy='44' rx='14' ry='11'/><circle cx='14' cy='28' r='6'/><circle cx='26' cy='16' r='6'/><circle cx='42' cy='16' r='6'/><circle cx='52' cy='28' r='6'/></svg>"
+     },
+     {
+      "v": "Grund: festhalten",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M28 36V20a5 5 0 0 1 10 0v18a8 8 0 0 1-16 0V26'/><path d='M22 34Q6 34 8 18M38 34q18 0 16-16M30 46q-2 10 4 14'/><path d='M4 52q10-4 16 0M44 52q8-4 16 0'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Fotokarten Pflanzen",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 12,
+    "liste": [
+     {
+      "v": "Wollgras",
+      "r": "",
+      "bild": "bilder/sachunterricht/tpw/pflanzen/schmalblaettriges-wollgras.webp"
+     },
+     {
+      "v": "Bach-Nelkenwurz",
+      "r": "",
+      "bild": "bilder/sachunterricht/tpw/pflanzen/bach-nelkenwurz-b.webp"
+     },
+     {
+      "v": "Rohrkolben",
+      "r": "",
+      "bild": "bilder/sachunterricht/tpw/pflanzen/breitblaettriger-rohrkolben.webp"
+     },
+     {
+      "v": "Wassernuss",
+      "r": "",
+      "bild": "bilder/sachunterricht/tpw/pflanzen/gewoehnliche-wassernuss.webp"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Bauplan-Karten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 4,
+    "liste": [
+     {
+      "v": "Fliegen: Zupfe Watte ganz dünn. Stecke sie an die Klammer.",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M28 56V38a5 5 0 0 1 10 0v16a8 8 0 0 1-16 0V42'/><path d='M30 32L10 16M32 30L22 6M34 30L42 6M36 32L56 16M28 34L6 30M38 34L58 30'/></svg>"
+     },
+     {
+      "v": "Mitreisen: Wickle Klettband oder Häkchen um die Klammer.",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M28 46V28a5 5 0 0 1 10 0v18a8 8 0 0 1-16 0V32'/><path d='M22 36L10 30q-6-2-3-7M38 36l14-6q6-2 3-7M25 24L18 12q-1-6 5-7M35 24l7-12q1-6-5-7M38 48l14 6q4 4 0 7'/></svg>"
+     },
+     {
+      "v": "Festhalten: Biege zwei Hörner aus Putzern. Binde den Faden an.",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M28 36V20a5 5 0 0 1 10 0v18a8 8 0 0 1-16 0V26'/><path d='M22 34Q6 34 8 18M38 34q18 0 16-16M30 46q-2 10 4 14'/><path d='M4 52q10-4 16 0M44 52q8-4 16 0'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Testkarten an den Stationen",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 4,
+    "liste": [
+     {
+      "v": "Wind: Fallen lassen, einmal mit dem Heft wedeln. Wie weit kommt sie?",
+      "r": "",
+      "bild": "zeichen:wind"
+     },
+     {
+      "v": "Fell: Streiche mit dem Filz darüber und hebe ihn an. Hängt sie?",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><ellipse cx='32' cy='44' rx='14' ry='11'/><circle cx='14' cy='28' r='6'/><circle cx='26' cy='16' r='6'/><circle cx='42' cy='16' r='6'/><circle cx='52' cy='28' r='6'/></svg>"
+     },
+     {
+      "v": "Sand: Drücke sie in den Sand. Ziehe am Faden. Hält sie?",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M28 36V20a5 5 0 0 1 10 0v18a8 8 0 0 1-16 0V26'/><path d='M22 34Q6 34 8 18M38 34q18 0 16-16M30 46q-2 10 4 14'/><path d='M4 52q10-4 16 0M44 52q8-4 16 0'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k5",
+    "name": "Wegmarken zum Wählen",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 4,
+    "liste": [
+     {
+      "v": "Wind: fliegen",
+      "r": "",
+      "bild": "zeichen:wind"
+     },
+     {
+      "v": "Tier: mitreisen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><ellipse cx='32' cy='44' rx='14' ry='11'/><circle cx='14' cy='28' r='6'/><circle cx='26' cy='16' r='6'/><circle cx='42' cy='16' r='6'/><circle cx='52' cy='28' r='6'/></svg>"
+     },
+     {
+      "v": "Grund: festhalten",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M28 36V20a5 5 0 0 1 10 0v18a8 8 0 0 1-16 0V26'/><path d='M22 34Q6 34 8 18M38 34q18 0 16-16M30 46q-2 10 4 14'/><path d='M4 52q10-4 16 0M44 52q8-4 16 0'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k6",
+    "name": "Erzähltext und Tafelbild",
+    "art": "text",
+    "text": "Erzählen:\n„Im Frühling wächst auf der anderen Seite vom Teich auf einmal dieselbe Pflanze.\nNiemand hat sie gepflanzt. Sie hat keine Beine.\nWie kam sie hinüber?“\n\nTafel:\nHaare            Häkchen            Hörner\nfliegen          mitreisen          festhalten\n\nBauregeln: Die Büroklammer ist der Samen. Sie bleibt dran.\nHöchstens ein Stück Watte, zwei Pfeifenputzer, 5 cm Klettband."
+   },
+   {
+    "id": "k7",
+    "name": "Neue Orte (Reserve)",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 4,
+    "liste": [
+     {
+      "v": "Ein Ufer, an dem oft Rehe trinken",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><ellipse cx='32' cy='44' rx='14' ry='11'/><circle cx='14' cy='28' r='6'/><circle cx='26' cy='16' r='6'/><circle cx='42' cy='16' r='6'/><circle cx='52' cy='28' r='6'/></svg>"
+     },
+     {
+      "v": "Ein offener Platz mit viel Wind",
+      "r": "",
+      "bild": "zeichen:wind"
+     },
+     {
+      "v": "Stilles Wasser mit schlammigem Grund",
+      "r": "",
+      "bild": "zeichen:wasser"
+     }
+    ]
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Welche Frucht passt hierhin?",
+   "min": 8,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Unterrichtsgespräch"
+   ],
+   "tz": [
+    4
+   ],
+   "lehrer": "Gibt jedem Paar eine Ortskarte: „Eine Pflanze will an diesem Ort weiterkommen. Welches Bauteil hilft ihr?“",
+   "kinder": "Wählen Haare, Häkchen oder Hörner und begründen: „Hier sind Rehe, darum Häkchen.“",
+   "medien": [
+    {
+     "typ": "karten",
+     "ref": "k7",
+     "name": "Neue Orte"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn alle Paare früh getestet haben. Die Kinder gehen vom eigenen Modell zum Standort und begründen, was dort passt."
+  },
+  "dida": {
+   "exemplar": "Die vier Früchte stehen für das Zusammenpassen von Bau und Aufgabe in der Natur: Haare für die Luft, Häkchen für das Fell, Hörner für den Halt. Wer das an Früchten durchschaut, kann bei Löwenzahn oder Kletten am Wegrand dieselbe Frage stellen.",
+   "gegenwart": "Zweitklässler pusten Löwenzahn, ziehen Kletten vom Pullover und kennen Klettverschlüsse an Schuhen. Warum diese Dinge fliegen oder haften, haben sie meist noch nicht gefragt.",
+   "zukunft": "Vom Bau auf die Wirkung zu schließen trägt später die Bionik und die Anpassungen von Tieren und Pflanzen. Auch die Schrittfolge Bauen, Testen, Ändern wird in Werken und bei jedem Versuch wieder gebraucht.",
+   "struktur": "Eine Pflanze steht fest, ihre Früchte oder Samen müssen weiterkommen oder an einem passenden Platz bleiben. Welches Bauteil hilft, hängt vom Weg ab: viel Oberfläche für die Luft, Haken für Fell, Hörner für den Grund. Ein Teil, das auf einem Weg hilft, muss auf dem anderen nichts nützen.",
+   "zugang": "Die Pflanze, die ohne Beine auf der anderen Teichseite wächst, ist ein kleines Rätsel. Die Antwort können die Kinder mit den eigenen Händen bauen und sofort prüfen, ohne lange zu lesen.",
+   "bildung": "Die Kinder erfahren, dass Lebewesen Lösungen für ihren Ort mitbringen und dass Menschen solche Lösungen nachbauen. Sie erleben sich als Erfinder, deren Idee beim ersten Versuch scheitern darf und durch Ändern besser wird.",
+   "reduktion": "Ausgewählt sind drei Wege mit vier Pflanzen. Verbreitung durch Verschlucken, Keimung und Blütenbau bleiben weg. Die Büroklammer als Samen ist viel schwerer als echte Wollgrasfrüchte, darum fliegt die Modellfrucht nur ein kurzes Stück. Das wird den Kindern gesagt.",
+   "lernaufgabe": "„Baut eine Frucht, die auf eurem Weg weiterkommt oder sich festhält, und zeigt mit einem Satz mit weil, warum sie das kann.“ Die Kinder müssen ein Merkmal aus der Natur auf ihr Material übertragen und am Test sehen, ob die Idee trägt.",
+   "methodik": "Erst werden echte Vorbilder genau angesehen, dann wird gebaut, so ahmt das Bauen ein Merkmal nach und ist kein freies Basteln. Die Wegmarken begrenzen jede Station auf vier Paare. Die Bewegungspause liegt zwischen Bauen und Testen. Stationen statt Vorführen lassen jedes Paar selbst prüfen.",
+   "diff": "Alle ordnen, bauen, testen und erklären. Basis baut nach der Bauplan-Karte und kreuzt an einer Station an. Erweitert baut ohne Karte für zwei Wege und vergleicht vor und nach dem Umbau. Die Lehrkraft gibt die Karte jedem Paar, das nach drei Minuten noch nichts verbunden hat.",
+   "schwierig": "Die Kinder werfen die Frucht, statt sie fallen zu lassen: Wurf und Wind unterscheiden und gemeinsam neu starten. Alle wollen fliegen: die Wegmarken gelten. Die Wassernuss wird als Reisende verstanden: fragen, was die Hörner im Schlamm tun.",
+   "momente": "Beim Ansehen: Nennt das Kind ein Bauteil oder nur die Pflanze? Beim Testen: Ändert es gezielt ein Teil und sagt warum? Beim Satz: Steht nach weil das Bauteil oder nur „sie ist gut“? Daran zeigt sich, ob Bau und Wirkung verbunden sind."
+  }
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Forscherblatt Reisefrüchte",
+   "s": {
+    "titel": "Reisefrüchte vom Ufer",
+    "groesse": 15,
+    "lin": "2",
+    "klasse": "2"
+   },
+   "bs": [
+    {
+     "src": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%221200%22%20height%3D%22760%22%20viewBox%3D%220%200%201200%20760%22%20font-family%3D%22Arial%22%20stroke%3D%22%23222%22%20fill%3D%22none%22%20stroke-width%3D%224%22%20stroke-linecap%3D%22round%22%3E%3Crect%20x%3D%224%22%20y%3D%224%22%20width%3D%221192%22%20height%3D%22752%22%20stroke%3D%22%23999%22/%3E%3Cpath%20d%3D%22M600%204V756M4%20380H1196%22%20stroke%3D%22%23999%22/%3E%3Cpath%20d%3D%22M300%20250Q214%20225%20116%20172%22%20stroke%3D%22%23777%22%20stroke-width%3D%222%22/%3E%3Cpath%20d%3D%22M300%20250Q217%20214%20128%20149%22%20stroke%3D%22%23777%22%20stroke-width%3D%222%22/%3E%3Cpath%20d%3D%22M300%20250Q223%20204%20142%20127%22%20stroke%3D%22%23777%22%20stroke-width%3D%222%22/%3E%3Cpath%20d%3D%22M300%20250Q230%20194%20159%20108%22%20stroke%3D%22%23777%22%20stroke-width%3D%222%22/%3E%3Cpath%20d%3D%22M300%20250Q237%20185%20179%2091%22%20stroke%3D%22%23777%22%20stroke-width%3D%222%22/%3E%3Cpath%20d%3D%22M300%20250Q246%20178%20201%2076%22%20stroke%3D%22%23777%22%20stroke-width%3D%222%22/%3E%3Cpath%20d%3D%22M300%20250Q256%20171%20224%2065%22%20stroke%3D%22%23777%22%20stroke-width%3D%222%22/%3E%3Cpath%20d%3D%22M300%20250Q267%20166%20249%2057%22%20stroke%3D%22%23777%22%20stroke-width%3D%222%22/%3E%3Cpath%20d%3D%22M300%20250Q278%20163%20274%2052%22%20stroke%3D%22%23777%22%20stroke-width%3D%222%22/%3E%3Cpath%20d%3D%22M300%20250Q289%20161%20300%2050%22%20stroke%3D%22%23777%22%20stroke-width%3D%222%22/%3E%3Cpath%20d%3D%22M300%20250Q301%20160%20326%2052%22%20stroke%3D%22%23777%22%20stroke-width%3D%222%22/%3E%3Cpath%20d%3D%22M300%20250Q313%20161%20351%2057%22%20stroke%3D%22%23777%22%20stroke-width%3D%222%22/%3E%3Cpath%20d%3D%22M300%20250Q324%20163%20376%2065%22%20stroke%3D%22%23777%22%20stroke-width%3D%222%22/%3E%3Cpath%20d%3D%22M300%20250Q335%20167%20399%2076%22%20stroke%3D%22%23777%22%20stroke-width%3D%222%22/%3E%3Cpath%20d%3D%22M300%20250Q345%20172%20421%2091%22%20stroke%3D%22%23777%22%20stroke-width%3D%222%22/%3E%3Cpath%20d%3D%22M300%20250Q355%20179%20441%20108%22%20stroke%3D%22%23777%22%20stroke-width%3D%222%22/%3E%3Cpath%20d%3D%22M300%20250Q364%20187%20458%20127%22%20stroke%3D%22%23777%22%20stroke-width%3D%222%22/%3E%3Cpath%20d%3D%22M300%20250Q372%20195%20472%20149%22%20stroke%3D%22%23777%22%20stroke-width%3D%222%22/%3E%3Cpath%20d%3D%22M300%20250Q378%20205%20484%20172%22%20stroke%3D%22%23777%22%20stroke-width%3D%222%22/%3E%3Cellipse%20cx%3D%22300%22%20cy%3D%22272%22%20rx%3D%2214%22%20ry%3D%2230%22%20fill%3D%22%237a5a30%22/%3E%3Ctext%20x%3D%22300%22%20y%3D%22350%22%20font-size%3D%2238%22%20text-anchor%3D%22middle%22%20fill%3D%22%23222%22%20stroke%3D%22none%22%3EWollgras%3C/text%3E%3Cellipse%20cx%3D%22760%22%20cy%3D%22230%22%20rx%3D%2255%22%20ry%3D%2234%22%20fill%3D%22%23c9a36a%22%20transform%3D%22rotate%28-20%20760%20230%29%22/%3E%3Cpath%20d%3D%22M805%20213L1021%20109q23%20-11%2021%2019t-23%2011%22/%3E%3Cpath%20d%3D%22M725%20215l-6%20-34%22%20stroke-width%3D%222%22/%3E%3Cpath%20d%3D%22M737%20213l-6%20-34%22%20stroke-width%3D%222%22/%3E%3Cpath%20d%3D%22M749%20211l-6%20-34%22%20stroke-width%3D%222%22/%3E%3Cpath%20d%3D%22M761%20209l-6%20-34%22%20stroke-width%3D%222%22/%3E%3Cpath%20d%3D%22M773%20207l-6%20-34%22%20stroke-width%3D%222%22/%3E%3Cpath%20d%3D%22M785%20205l-6%20-34%22%20stroke-width%3D%222%22/%3E%3Cpath%20d%3D%22M797%20203l-6%20-34%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%22900%22%20y%3D%22350%22%20font-size%3D%2238%22%20text-anchor%3D%22middle%22%20fill%3D%22%23222%22%20stroke%3D%22none%22%3EBach-Nelkenwurz%3C/text%3E%3Cpath%20d%3D%22M300%20600L183%20543%22%20stroke%3D%22%23777%22%20stroke-width%3D%222%22/%3E%3Cpath%20d%3D%22M300%20600L194%20525%22%20stroke%3D%22%23777%22%20stroke-width%3D%222%22/%3E%3Cpath%20d%3D%22M300%20600L207%20509%22%20stroke%3D%22%23777%22%20stroke-width%3D%222%22/%3E%3Cpath%20d%3D%22M300%20600L222%20496%22%20stroke%3D%22%23777%22%20stroke-width%3D%222%22/%3E%3Cpath%20d%3D%22M300%20600L240%20485%22%20stroke%3D%22%23777%22%20stroke-width%3D%222%22/%3E%3Cpath%20d%3D%22M300%20600L259%20477%22%20stroke%3D%22%23777%22%20stroke-width%3D%222%22/%3E%3Cpath%20d%3D%22M300%20600L279%20472%22%20stroke%3D%22%23777%22%20stroke-width%3D%222%22/%3E%3Cpath%20d%3D%22M300%20600L300%20470%22%20stroke%3D%22%23777%22%20stroke-width%3D%222%22/%3E%3Cpath%20d%3D%22M300%20600L321%20472%22%20stroke%3D%22%23777%22%20stroke-width%3D%222%22/%3E%3Cpath%20d%3D%22M300%20600L341%20477%22%20stroke%3D%22%23777%22%20stroke-width%3D%222%22/%3E%3Cpath%20d%3D%22M300%20600L360%20485%22%20stroke%3D%22%23777%22%20stroke-width%3D%222%22/%3E%3Cpath%20d%3D%22M300%20600L378%20496%22%20stroke%3D%22%23777%22%20stroke-width%3D%222%22/%3E%3Cpath%20d%3D%22M300%20600L393%20509%22%20stroke%3D%22%23777%22%20stroke-width%3D%222%22/%3E%3Cpath%20d%3D%22M300%20600L406%20525%22%20stroke%3D%22%23777%22%20stroke-width%3D%222%22/%3E%3Cpath%20d%3D%22M300%20600L417%20543%22%20stroke%3D%22%23777%22%20stroke-width%3D%222%22/%3E%3Cellipse%20cx%3D%22300%22%20cy%3D%22632%22%20rx%3D%229%22%20ry%3D%2236%22%20fill%3D%22%237a5a30%22/%3E%3Ctext%20x%3D%22300%22%20y%3D%22725%22%20font-size%3D%2238%22%20text-anchor%3D%22middle%22%20fill%3D%22%23222%22%20stroke%3D%22none%22%3ERohrkolben%3C/text%3E%3Cpath%20d%3D%22M840%20510Q900%20470%20960%20510Q975%20580%20900%20610Q825%20580%20840%20510Z%22%20fill%3D%22%238a7458%22/%3E%3Cpath%20d%3D%22M845%20520Q760%20510%20735%20450Q800%20470%20860%20497M955%20520Q1040%20510%201065%20450Q1000%20470%20940%20497M850%20580Q800%20600%20790%20660Q840%20630%20875%20604M950%20580Q1000%20600%201010%20660Q960%20630%20925%20604%22%20fill%3D%22%238a7458%22/%3E%3Cpath%20d%3D%22M640%20668Q900%20640%201150%20668%22%20stroke%3D%22%23997755%22/%3E%3Ctext%20x%3D%22900%22%20y%3D%22725%22%20font-size%3D%2238%22%20text-anchor%3D%22middle%22%20fill%3D%22%23222%22%20stroke%3D%22none%22%3EWassernuss%3C/text%3E%3C/svg%3E",
+     "ratio": 0.633,
+     "breite": 100,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "So sehen die Früchte stark vergrößert aus (gezeichnet).",
+     "typ": "bild"
+    },
+    {
+     "anw": "Verbinde: Wie reist die Frucht?",
+     "text": "Wollgras und Rohrkolben = fliegen mit dem Wind\nBach-Nelkenwurz = hängt im Fell\nWassernuss = hält sich am Grund fest",
+     "reihe": [
+      1,
+      2,
+      0
+     ],
+     "typ": "zuordnen"
+    },
+    {
+     "anw": "Was hat die Frucht? Schreibe: Haare, Häkchen oder Hörner. Wollgras, Nelkenwurz, Wassernuss.",
+     "loesung": "Wollgras: Haare. Nelkenwurz: Häkchen. Wassernuss: Hörner.",
+     "niveau": 0,
+     "z": 2,
+     "lin": "2",
+     "typ": "aufgabe"
+    },
+    {
+     "typ": "umbruch"
+    },
+    {
+     "anw": "Zeichne deine Frucht. Kreise ein: fliegen, mitreisen, festhalten.",
+     "loesung": "",
+     "niveau": 0,
+     "z": 8,
+     "lin": "0",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Teste deine Frucht und kreuze an.",
+     "loesung": "",
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Station",
+       "klappt",
+       "klappt nicht"
+      ],
+      [
+       "Wind",
+       "",
+       ""
+      ],
+      [
+       "Fell",
+       "",
+       ""
+      ],
+      [
+       "Sand",
+       "",
+       ""
+      ]
+     ],
+     "zl": 4,
+     "sp": 3,
+     "kopf": true,
+     "zh": 11,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Das habe ich verändert:",
+     "loesung": "Beispiel: längere Häkchen",
+     "niveau": 0,
+     "z": 2,
+     "lin": "2",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Schreibe: Meine Frucht kann …, weil …",
+     "loesung": "Beispiel: Meine Frucht kann mitreisen, weil sie Häkchen hat.",
+     "niveau": 0,
+     "z": 2,
+     "lin": "2",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

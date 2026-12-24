@@ -1,0 +1,523 @@
+{
+ "thema": "deutsch/satzzeichen",
+ "titel": "Eis mit Senf? Ohne Punkt liest man auf dem Holzweg",
+ "kurz": "Zu zweit schieben die Kinder einen Punktstein durch Holzwegsätze, lesen probeweise und setzen den Punkt dort, wo ein Gedanke fertig ist.",
+ "klasse": "2",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Beim Schreiben das Satzende mit einem Punkt kennzeichnen und den nächsten Satzanfang groß schreiben",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "kb": "Schreiben",
+   "quelle": {
+    "id": "th26-d-11",
+    "t": "die Großschreibung des Satzanfangs und des Anfangs von Überschriften beachten"
+   }
+  },
+  "grobziel2": "Holzwegsätze erproben und untersuchen, wie ein Punkt die Bedeutung verändert",
+  "grobMeta2": {
+   "th": [
+    "methode",
+    "sozial"
+   ],
+   "kb": "Sprache und Sprachgebrauch untersuchen",
+   "quelle": {
+    "id": "th26-d-experimentieren",
+    "t": "die Wirkung von Satzzeichen auf Bedeutung und Betonung erfassen (Prosodie)"
+   }
+  },
+  "kinderziel": "Heute finde ich heraus, wo ein Satz zu Ende ist, damit niemand falsch abbiegt.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Lesen eines Holzwegsatzes",
+     "mass": "mit eigenen Worten",
+     "inhalt": "die falsche und die richtige Bedeutung",
+     "op": "beschreiben"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "kb": "Sprache und Sprachgebrauch untersuchen",
+    "diff": {
+     "an": true,
+     "basis": "mit der Frage „Was frisst die Katze?“ und dem Zeigen auf die Wörter",
+     "erw": "für einen selbst gewählten Satz mit beiden Bildern im Kopf"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit einem Punktstein",
+     "mass": "durch lautes Prüfen",
+     "inhalt": "die Satzgrenze",
+     "op": "bestimmen"
+    },
+    "th": [
+     "methode",
+     "sach"
+    ],
+    "ab": "II",
+    "kb": "Sprache und Sprachgebrauch untersuchen",
+    "diff": {
+     "an": true,
+     "basis": "an drei Sätzen mit dem Hilfsstrich unter zwei möglichen Stellen",
+     "erw": "an allen sechs Streifen ohne Hilfsstriche"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "auf dem Arbeitsblatt",
+     "mass": "richtig",
+     "inhalt": "Punkt und großen Satzanfang",
+     "op": "setzen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "kb": "Schreiben",
+    "diff": {
+     "an": true,
+     "basis": "an zwei Sätzen, in denen die Grenze schon gefunden ist",
+     "erw": "an zwei Sätzen und einem eigenen Holzwegsatz"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Vorlesen des Partners",
+     "mass": "genau",
+     "inhalt": "beim Punkt",
+     "op": "anhalten"
+    },
+    "th": [
+     "sozial",
+     "methode"
+    ],
+    "ab": "I",
+    "kb": "Schreiben",
+    "diff": {
+     "an": true,
+     "basis": "an den Sätzen vom Arbeitsblatt",
+     "erw": "an den eigenen Sätzen und mit der Rückmeldung, wo ein Punkt fehlt"
+    }
+   }
+  ],
+  "vorher": [
+   {
+    "t": "Satzstreifen 12-mal drucken und schneiden, für die Basis-Paare die Hilfsstriche auf Streifen 1, 4 und 5 zeichnen",
+    "tage": 2
+   },
+   {
+    "t": "Den Einstiegssatz auf einen langen Streifen schreiben und in eine Papphülle stecken",
+    "tage": 1
+   },
+   {
+    "t": "Arbeitsblätter kopieren, 24 Muggelsteine bereitlegen",
+    "tage": 1
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Eis mit Senf",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Vorlesen"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Zieht den Streifen Wort für Wort aus der Hülle: „Mein Bruder isst gern Eis mit Senf“ und stoppt.\nFragt: „Stimmt das? Wie schmeckt das?“\nZieht weiter: „… mag er nur Würstchen“, und liest den ganzen Streifen ohne Pause.\nFragt: „Wo sind wir falsch abgebogen?“\nSagt: „Das war ein Holzweg. Heute lernt ihr, wie man ihn verhindert.“",
+    "kinder": "Lesen laut mit, rufen „Igitt!“\nStutzen beim Ende und lesen noch einmal.\nVermuten: „Nach Eis muss man stoppen.“, „Da fehlt ein Punkt.“\nNennen, was der Bruder wirklich mag: Eis und Würstchen mit Senf.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Einstiegsstreifen"
+     }
+    ],
+    "kommentar": "Das langsame Herausziehen lässt jedes Kind den Holzweg selbst gehen. Der Ärger über den Unsinn macht das Zeichen nötig.",
+    "kommentarAp": "Die Überraschung sorgt für Lachen und für echte Aufmerksamkeit. Alle dürfen gemeinsam lesen."
+   },
+   {
+    "phase": "Der Punktstein: So prüfen wir",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Vormachen",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Legt den Streifen „Die Katze frisst Fisch mit der Gabel esse nur ich“ in die Mitte.\nSchiebt einen Stein nach „Fisch“ und dann nach „Gabel“.\nLässt an jeder Stelle lesen und fragt: „Was frisst die Katze? Womit isst ich?“\nLässt entscheiden, wo der Stein bleibt, und schreibt an: „Die Katze frisst Fisch. Mit der Gabel esse nur ich.“\nZeigt auf den großen Anfang von „Mit“.",
+    "kinder": "Lesen mit dem Stein an beiden Stellen und probieren.\nBeschreiben den Holzweg: „Die Katze hat eine Gabel!“\nEntscheiden: nach „Fisch“.\nSagen: „Nach dem Punkt fängt man groß an.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Satzstreifen (Satz 1)"
+     },
+     {
+      "typ": "frei",
+      "name": "Tafel"
+     }
+    ],
+    "kommentar": "Der verschiebbare Stein macht das Setzen eines Punktes zum Ausprobieren. Die Bedeutungsfrage liefert den Beweis, nicht eine Regel.",
+    "kommentarAp": "Falsche Stellen werden ausprobiert und dann verworfen. Fehler gehören hier zum Spiel."
+   },
+   {
+    "phase": "Textlabor zu zweit",
+    "min": 12,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Think-Pair-Share",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     1,
+     2,
+     4
+    ],
+    "lehrer": "Gibt jedem Paar einen Stein und einen Satz Streifen.\nSagt: „Ein Kind legt den Stein, das andere liest und hält dort an. Fragt: Gibt das Sinn? Dann tauscht.“\nGeht herum und fragt: „Was macht die Person in deinem Satz wirklich?“\nSchnellen Paaren: „Erfindet selbst einen Holzwegsatz.“",
+    "kinder": "Legen den Stein, lesen mit Halt, lachen über die Holzwege und verschieben den Stein.\nNennen die richtige Stelle: „Nach Kuchen.“\nSchreiben an der Stelle mit Bleistift einen Punkt und über das nächste Wort den großen Buchstaben.\nTauschen nach jedem Satz die Rollen.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Satzstreifen"
+     },
+     {
+      "typ": "frei",
+      "name": "24 Muggelsteine"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Lösungen und Hilfsstriche"
+     }
+    ],
+    "kommentar": "Lesen mit Stoppen ist die Probe, die Kinder auch beim eigenen Text brauchen. Zu zweit hört eines, während das andere liest.",
+    "kommentarAp": "Die verrückten Holzwege motivieren zum mehrfachen Lesen. Der Rollentausch gibt beiden gleiches Gewicht.",
+    "auftrag": [
+     "12 Minuten",
+     "Stein legen, lesen, prüfen",
+     "zu zweit",
+     "Frage „Gibt das Sinn?“ und Hilfsstriche",
+     "Drei Streifen haben Punkt und große Anfangsbuchstaben",
+     "Partner liest laut mit Halt",
+     "Findet in jedem Streifen die Satzgrenze."
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Streifen 1, 4 und 5 mit zwei Hilfsstrichen: Sie entscheiden, welcher Strich der richtige ist."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Alle sechs Streifen ohne Striche, dann ein eigener Holzwegsatz für das Nachbarpaar."
+     }
+    ]
+   },
+   {
+    "phase": "Meine Sätze mit Punkt",
+    "min": 11,
+    "soz": [
+     "ea",
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Schreiben",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Verteilt das Blatt und erklärt die erste Zeile: „Trenne mit einem Strich, dann schreibe mit Punkt und großem Anfang.“\nFür das eigene Schreiben: „Erzählt drei Sätze vom Wochenende. Ihr dürft auch etwas erfinden.“\nSagt: „Am Ende liest dein Partner vor und hält bei jedem Punkt an.“\nHört bei stolpernden Kindern mit.",
+    "kinder": "Ziehen den Strich und schreiben zwei Sätze ab.\nSchreiben drei eigene Sätze.\nTauschen und lesen: An jedem Punkt Stopp, „Stolperst du?“\nVerbessern den Punkt oder den großen Anfang.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     }
+    ],
+    "kommentar": "Der Schritt vom fremden zum eigenen Text ist der eigentliche Lerngewinn. Das Vorlesen des Partners zeigt fehlende Punkte, die man selbst überhört.",
+    "kommentarAp": "Wer wenig Ideen hat, darf erfinden. Niemand muss vom Wochenende erzählen.",
+    "auftrag": [
+     "11 Minuten",
+     "trennen, abschreiben, selbst schreiben",
+     "allein, dann zu zweit",
+     "Wortstreifen mit Ideen auf dem Blatt",
+     "Zwei Sätze abgeschrieben, eigene Sätze mit Punkt",
+     "Partner liest mit Halt an jedem Punkt",
+     "Schreibe Sätze mit Punkt."
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Aufgabe 1 und 2: die zwei Sätze mit Punkt. Eigene Sätze bis zu zwei mit den Wortideen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Alle Aufgaben, dazu ein eigener Holzwegsatz."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Wie findet man das Ende?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Zeigt noch einmal den Einstiegsstreifen und fragt: „Wo gehört der Punkt hin? Wie merkt ihr das?“\nLässt ein Paar seinen Holzwegsatz vorlesen, die Klasse sagt „Stopp“.\nSagt: „Ein Punkt zeigt, dass ein Gedanke fertig ist. Danach fängt man groß an.“\nDaumenprobe: „Ich kann beim Lesen prüfen, wo der Punkt fehlt.“",
+    "kinder": "Setzen mit dem Stein den Punkt nach „Eis“.\nErklären: „Wenn man stoppt, muss es Sinn geben.“\nRaten beim fremden Satz und rufen „Stopp“.\nSprechen den Merksatz und zeigen den Daumen.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Einstiegsstreifen"
+     },
+     {
+      "typ": "frei",
+      "name": "1 Muggelstein"
+     }
+    ],
+    "kommentar": "Der Rückgriff auf den ersten Satz zeigt den Zuwachs: Am Anfang fiel man herein, am Ende weiß man, wie man prüft.",
+    "kommentarAp": "Die eigenen Sätze der Kinder kommen zur Geltung. Alle stimmen mit dem Daumen ab."
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Punkt-Diktat mit Klopfen",
+   "min": 5,
+   "soz": [
+    "kl"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Lernspiel"
+   ],
+   "tz": [
+    2
+   ],
+   "lehrer": "Liest: „Die Ente schwimmt im Teich die Katze sitzt am Rand sie wartet lange“ ohne Pause.\nSagt: „Klopft einmal leise auf den Tisch, wo ein Satz zu Ende ist.“\nLiest ein zweites Mal mit Pausen zum Vergleich.",
+   "kinder": "Klopfen nach „Teich“, „Rand“ und „lange“.\nVergleichen mit der zweiten Lesung.",
+   "medien": [],
+   "kommentar": "Lohnt sich, wenn Paare früh fertig waren. Die Kinder finden die Grenze nur mit dem Ohr, ohne Stein und ohne Schrift."
+  },
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Einstiegsstreifen",
+    "art": "karten",
+    "gr": "streifen",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Mein Bruder isst gern Eis mit Senf"
+     },
+     {
+      "v": "mag er nur Würstchen"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Satzstreifen (Holzwege)",
+    "art": "karten",
+    "gr": "streifen",
+    "stufe": "",
+    "saetze": 12,
+    "liste": [
+     {
+      "v": "Die Katze frisst Fisch mit der Gabel esse nur ich"
+     },
+     {
+      "v": "Opa putzt die Schuhe mit Zahnpasta putzt er die Zähne"
+     },
+     {
+      "v": "Jan isst gern Nudeln in der Wanne spielt er mit Booten"
+     },
+     {
+      "v": "Oma backt einen Kuchen mit Opa trinkt sie Tee"
+     },
+     {
+      "v": "Papa kocht eine Suppe auf dem Dach sitzt die Katze"
+     },
+     {
+      "v": "Mama füttert das Baby im Teich schwimmen die Enten"
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Lösungen für die Lehrkraft",
+    "art": "text",
+    "text": "1. Die Katze frisst Fisch. Mit der Gabel esse nur ich.\n2. Opa putzt die Schuhe. Mit Zahnpasta putzt er die Zähne.\n3. Jan isst gern Nudeln. In der Wanne spielt er mit Booten.\n4. Oma backt einen Kuchen. Mit Opa trinkt sie Tee.\n5. Papa kocht eine Suppe. Auf dem Dach sitzt die Katze.\n6. Mama füttert das Baby. Im Teich schwimmen die Enten.\n\nHilfsstriche (Basis): Streifen 1 nach „Fisch“ und nach „Gabel“, Streifen 4 nach „Kuchen“ und nach „Opa“, Streifen 5 nach „Suppe“ und nach „Dach“.\nEinstieg: Mein Bruder isst gern Eis. Mit Senf mag er nur Würstchen."
+   }
+  ],
+  "sachanalyse": "Was der Punkt leistet\n– Erst der gesetzte Punkt zeigt dem Lesenden, was zusammen als ein Satz verstanden werden soll [[bwrsr]]\n– Nach einem Punkt gehört das Folgende grammatisch nicht mehr zum Satz davor [[betzdroll20 136–137]]\n– Der nächste Satz beginnt mit einem Großbuchstaben, der Satz endet in der Regel mit einem Punkt [[betzdroll20 123–124]]\nHolzwege\n– Ohne Punkt liest man den ersten Satz zu weit und kommt ins Stolpern [[betzdroll20 143]]\n– Ein Satz, Stück für Stück aufgedeckt, zeigt, dass ohne Punkt noch etwas folgen kann, das alles verändert [[betzdroll20 143]]\nWie Kinder Satzgrenzen lernen\n– Kinder reihen Gedanken oft aneinander und setzen keine Satzgrenzen, manchmal fehlen Punkte bis zum Textende [[frankei]]\n– In einer kleinen Studie blieben in Klasse 2 mehr Satzgrenzen ohne Zeichen als in Klasse 4 [[frankei]]",
+  "material": "24 Muggelsteine (12 für die Paare und Reserve), 1 Papphülle für den Einstiegsstreifen, Tafel, Bleistifte",
+  "notizen": "Plan B\n– Paare kommen kaum voran: Die Lehrkraft liest einen Streifen, das Paar legt nur den Stein.\n– Zeit knapp: Aufgabe 3 wird zur Hausaufgabe.\nErwartete Ergebnisse\n– Die Punkte stehen nach Fisch, Schuhe, Nudeln, Kuchen, Suppe und Baby.\n– Stolpern an falschen Stellen: „Fisch mit der Gabel“, „Suppe auf dem Dach“.\nOrganisation\n– Streifensätze in Briefumschläge packen, Basis-Paare bekommen die Streifen 1, 4 und 5 mit den Strichen (Lösungskarte).\n– Steine vor der Reflexion wieder einsammeln.",
+  "lernvoraussetzungen": "Die Kinder lesen kurze Sätze laut, schreiben Wörter und Sätze ab und kennen große und kleine Buchstaben.",
+  "lv": {
+   "vw": [
+    {
+     "t": "kurze Sätze laut lesen",
+     "kb": "sach",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "abwechselnd lesen und zuhören",
+     "kb": "selbst",
+     "tz": [
+      4
+     ]
+    },
+    {
+     "t": "einen Satz sauber abschreiben",
+     "kb": "methode",
+     "tz": [
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Viele Kinder setzen den Punkt nur am Ende des ganzen Textes.",
+     "b": [
+      "frankei",
+      ""
+     ]
+    },
+    {
+     "t": "Manche Kinder setzen den Punkt am Zeilenende, auch wenn der Satz weitergeht."
+    }
+   ],
+   "kons": [
+    {
+     "art": "diff",
+     "t": "Hilfsstriche und drei Streifen für Kinder mit wenig Lesetempo"
+    },
+    {
+     "art": "diff",
+     "t": "Eigene Holzwegsätze für schnelle Paare"
+    },
+    {
+     "art": "material",
+     "t": "Große Streifenschrift, ein Stein statt eines Stifts zum Ausprobieren"
+    },
+    {
+     "art": "sprache",
+     "t": "Ungewohnte Wörter wie „Holzweg“ an einer Skizze erklären"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "dida": {
+   "exemplar": "Die Holzwegsätze stehen für jeden Text, in dem ein fehlender Punkt Leser verwirrt. Am Unterschied zwischen Katze mit Gabel und Katze ohne Gabel lässt sich zeigen, dass Zeichen dem Gegenüber helfen, nicht der Schreibregel.",
+   "gegenwart": "Zweitklässler schreiben Zettel, erste Briefe und Wochenendgeschichten. Darin laufen Gedanken oft ohne Punkt weiter, und beim Vorlesen wundern sie sich selbst. Sätze mit Unsinn, die zum Lachen sind, kennen sie aus Witzen und Zungenbrechern.",
+   "zukunft": "Wer die Satzgrenze findet, kann später Frage- und Ausrufezeichen, wörtliche Rede und Komma einordnen. Auch beim Überarbeiten eigener Texte in Klasse 3 und 4 ist das laute Lesen mit Halt ein dauerhaftes Werkzeug.",
+   "struktur": "Satzende, Sinn und Großschreibung hängen zusammen: Der Punkt schließt den Gedanken, die nächste Wortgruppe beginnt neu, deshalb groß. An den Stellen, wo der Punkt fehlt, hängt die Wortgruppe am falschen Satz.",
+   "zugang": "Ein Satz, der langsam aus der Hülle kommt, führt alle gemeinsam in die Irre. Der Punktstein erlaubt, die Grenze zu verschieben und die Folge sofort zu hören. So wird aus der Regel ein Versuch.",
+   "reduktion": "Nur zwei Aussagesätze pro Streifen. Der zweite beginnt mit einer Angabe wie „mit“, „auf“ oder „im“, damit der Holzweg entsteht. Die Wörter wechseln, damit nicht ein Signalwort statt des Sinns entscheidet. Frage, Ausruf und Komma bleiben weg. Dass es auch andere Zeichen gibt, wird nicht behauptet, sondern später behandelt. Für die Basis sind zwei mögliche Stellen markiert.",
+   "methodik": "Erst erleben, dann gemeinsam prüfen, dann zu zweit untersuchen und zuletzt schreiben. Der Stein kommt vor dem Stift, weil er ein Zurücksetzen ohne Radieren erlaubt. Eine Partnerarbeit ersetzt die Lehrerkorrektur durch das Ohr des anderen Kindes. Ein Lückentext zum Ankreuzen würde das Lesen mit Halt nicht üben.",
+   "diff": "Alle prüfen mit dem Stein und schreiben mit Punkt. Basis: drei Streifen mit zwei markierten Stellen, weniger eigene Sätze. Erweitert: sechs Streifen ohne Hilfe und ein selbst erfundener Holzwegsatz. Die Lehrkraft entscheidet beim ersten Streifen: Wer beide Stellen liest und begründet, arbeitet ohne Striche weiter.",
+   "schwierig": "Der Stein liegt nach dem ersten Wort, das sinnvoll klingt: nachfragen, ob der Rest dann auch Sinn ergibt. Große Anfangsbuchstaben werden vergessen: den Finger auf den neuen Satz legen. Paare lachen nur und prüfen nicht: die Frage „Was passiert wirklich?“ verlangen."
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können beim Lesen eines Holzwegsatzes mit eigenen Worten die falsche und die richtige Bedeutung beschreiben.",
+   "Die Schülerinnen und Schüler können mit einem Punktstein durch lautes Prüfen die Satzgrenze bestimmen.",
+   "Die Schülerinnen und Schüler können auf dem Arbeitsblatt richtig Punkt und großen Satzanfang setzen.",
+   "Die Schülerinnen und Schüler können beim Vorlesen des Partners genau beim Punkt anhalten."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Holzweg-Labor",
+   "s": {
+    "titel": "Holzweg-Labor",
+    "groesse": 15,
+    "lin": "2",
+    "klasse": "2"
+   },
+   "bs": [
+    {
+     "anw": "Mache einen Strich, wo der Punkt hingehört.",
+     "text": "Opa malt ein [Bild] mit Kreide schreibt er an die Tafel",
+     "art": "trennen",
+     "liste": false,
+     "gsgm": "",
+     "mkmodus": "haupt",
+     "mzahl": 4,
+     "typ": "markieren"
+    },
+    {
+     "anw": "Schreibe die zwei Sätze mit Punkt und großem Anfang auf.",
+     "loesung": "Opa malt ein Bild. Mit Kreide schreibt er an die Tafel.",
+     "niveau": 0,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Schreibe drei eigene Sätze mit Punkt. Ideen: Garten, Ball, Kuchen.",
+     "loesung": "",
+     "niveau": 0,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Erfinde selbst einen Holzwegsatz. Dein Partner sucht den Punkt.",
+     "loesung": "Zum Beispiel: Ida kauft Brot mit Papa fährt sie nach Hause.",
+     "niveau": 3,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "text": "Ich finde das Satzende:",
+     "art": "smileys",
+     "typ": "selbst"
+    }
+   ]
+  }
+ ]
+}

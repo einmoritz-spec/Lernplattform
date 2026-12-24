@@ -1,0 +1,719 @@
+{
+ "thema": "mathe/schriftliche-addition",
+ "titel": "Klick, die Neun springt um: Wir bauen ein Zählwerk",
+ "kurz": "Die Kinder bauen ein Zählwerk mit zwei Rädern, drehen und legen Plusaufgaben und begründen, wann das Zehnerrad mitmuss.",
+ "klasse": "2",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "quellenThemen": [
+  "mathe/rechnen-bis-100"
+ ],
+ "plan": {
+  "grobziel": "Den Übergang von Einern zu Zehnern an einem selbst gebauten Zählwerk im Zahlenraum bis 100 nutzen und begründen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "leitidee": "Zahl und Operation",
+   "quelle": {
+    "id": "th26-m-2",
+    "t": "das dezimale Stellenwertsystem verständig nutzen (Bündelungs- und Stellenwertprinzip, Funktion der Null)"
+   }
+  },
+  "amk": [
+   "Mathematisch argumentieren",
+   "Mit mathematischen Objekten und Werkzeugen arbeiten"
+  ],
+  "kinderziel": "Heute baue ich ein Zählwerk und finde heraus, wann das Zehnerrad mitdreht.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "aus Papprolle und Ziffernstreifen",
+     "mass": "sorgfältig",
+     "inhalt": "ein Zählwerk mit Einerrad und Zehnerrad",
+     "op": "herstellen"
+    },
+    "th": [
+     "methode",
+     "selbst"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mit mathematischen Objekten und Werkzeugen arbeiten"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit fertig in Felder geteilten Streifen und Nachbarhilfe",
+     "erw": "mit einem dritten Rad für die Hunderter"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Zählwerk beim Weiterdrehen",
+     "mass": "richtig",
+     "inhalt": "das Ergebnis von Aufgaben wie 27 + 5",
+     "op": "bestimmen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "pk": [
+     "Mathematisch darstellen"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "indem jeder Schritt einzeln gedreht und mitgesprochen wird",
+     "erw": "mit einer Vorhersage vor dem ersten Dreh"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "beim Vergleich mit Stangen und Würfeln",
+     "mass": "mit den Wörtern Einer und Zehner",
+     "inhalt": "",
+     "op": "begründen",
+     "nach": "warum nach der 9 das Zehnerrad mitmuss"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "pk": [
+     "Mathematisch argumentieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "durch Zeigen der zehn Würfel, die zur Stange werden",
+     "erw": "auch für den Sprung von 99 auf 100"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "vor dem Drehen",
+     "mass": "mit Blick auf die Einer",
+     "inhalt": "",
+     "op": "vorhersagen",
+     "nach": "ob das Zehnerrad mitdrehen muss"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mathematisch argumentieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "bei Aufgaben, deren Einer deutlich unter oder über zehn liegen",
+     "erw": "mit eigenen Aufgaben, die genau an der Grenze liegen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "in der Partnerarbeit",
+     "mass": "abwechselnd",
+     "inhalt": "das Drehen am Zählwerk und das Legen mit Material",
+     "op": "übernehmen"
+    },
+    "th": [
+     "sozial"
+    ],
+    "ab": "I",
+    "pk": [
+     "Mathematisch kommunizieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit Rollenkarte",
+     "erw": "indem das Kind Abweichungen zwischen Rad und Material anspricht"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Was kommt nach der 9?",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Präsentation",
+     "Brainstorming"
+    ],
+    "tz": [
+     2,
+     4
+    ],
+    "lehrer": "Zeigt ein fertiges Zählwerk mit 08 und dreht langsam zur 09: „Ich zähle weiter. Was muss gleich passieren?“\nDreht nur das rechte Rad: Es steht 00. Fragt: „Stimmt das? Wir hatten doch schon 9.“\nSammelt Vorschläge und schreibt die Frage an: „Wann muss das linke Rad mit?“",
+    "kinder": "Lesen die Zahl laut.\nRufen: „10!“ und wundern sich über die 00.\nSchlagen vor: „Links auf 1 drehen.“\nLesen die Forscherfrage.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 fertiges Zählwerk, groß aus einer Küchenrolle"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Das falsche 00 stört und verlangt eine Regel. Die Kinder wollen das Gerät selbst richtig bedienen."
+   },
+   {
+    "phase": "Zählwerke bauen",
+    "min": 24,
+    "soz": [
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Vormachen",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Zeigt die Schritte: Streifen hochkant legen, oben 0 schreiben, darunter 1 bis 9, das unterste Feld bleibt leer.\nDas obere Ende auf das leere Feld kleben, sodass ein lockerer Ring entsteht.\nRinge auf die Rolle schieben, links Zehner, rechts Einer. Die Wülste aus Kreppband halten sie.\nMalt auf beide Wülste in einer Linie einen Pfeil: „Die Zahl zwischen den Pfeilen zählt.“\nPrüft bei jedem Kind: „Stelle die 3 zwischen die Pfeile. Schieb nach oben. Kommt jetzt die 4?“",
+    "kinder": "Schreiben die Ziffern in die Felder und kleben zwei Ringe.\nSchieben die Ringe auf, setzen den Wulst davor und malen die zwei Pfeile.\nDrehen zur Probe von 0 bis 9 und helfen dem Nachbarkind.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Kind 1 halbe Küchenrolle, 2 vorbereitete Streifen, Kreppband, Klebestift, dicker Stift"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Bauschritte"
+     }
+    ],
+    "kommentar": "Beim Schreiben der zehn Ziffern wird klar, dass ein Rad nur zehn Zeichen hat. Darauf stützt sich später die Begründung.",
+    "auftrag": [
+     "24 Minuten",
+     "Baue dein Zählwerk mit zwei Rädern.",
+     "Allein, mit Hilfe vom Nachbarkind",
+     "Bauschritte als Bilder",
+     "Fertig, wenn beide Räder sich drehen und du 00 einstellen kannst.",
+     "Probedrehen mit der Lehrkraft",
+     "Zählwerk bauen"
+    ],
+    "teile": [
+     {
+      "n": "Alle",
+      "t": "Bauen zwei Räder."
+     },
+     {
+      "n": "Schnelle Kinder",
+      "t": "Beschreiben einen dritten Streifen für die Hunderter und schieben ihn links auf."
+     }
+    ]
+   },
+   {
+    "phase": "Probedrehen: Zählen mit Klick",
+    "min": 8,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Erkunden"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Sagt: „Stellt 00 ein. Zählt zusammen in Einerschritten bis 25. Nach jeder 9 am rechten Rad ruft das Partnerkind: Klick, und das linke Rad geht eins weiter.“\nHält bei 19 an: „Was zeigt euer Werk als Nächstes?“\nZeigt die Abstimmung am großen Zählwerk.",
+    "kinder": "Drehen und zählen leise im Paar.\nRufen bei 9 und 19 „Klick“.\nSagen bei 19 die 20 voraus und prüfen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "die gebauten Zählwerke"
+     }
+    ],
+    "kommentar": "Die Regel wird zuerst beim Zählen geübt, bevor sie beim Addieren gebraucht wird. Fehler am Gerät fallen hier noch auf."
+   },
+   {
+    "phase": "Rad und Würfel rechnen um die Wette",
+    "min": 22,
+    "soz": [
+     "pa"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     2,
+     3,
+     4,
+     5
+    ],
+    "lehrer": "Macht 27 + 5 vor: ein Kind stellt 27 ein und dreht 5-mal, ein Kind legt 2 Stangen und 7 Würfel und legt 5 dazu.\nFragt: „Was passiert mit den 10 Würfeln?“\nVerteilt das Protokoll: „Erst tippen: Klick oder nicht? Dann drehen und legen.“\nGeht herum: „Wo im Material siehst du den Klick?“",
+    "kinder": "Tippen, drehen Schritt für Schritt und legen nach.\nTauschen zehn Würfel gegen eine Stange.\nVergleichen beide Ergebnisse, tragen ein und wechseln die Rollen.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "je Paar 9 Zehnerstangen und 20 Einerwürfel"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Rollenkarten"
+     }
+    ],
+    "kommentar": "Rad und Material zeigen denselben Übertrag auf zwei Weisen. Stimmen sie nicht überein, suchen die Kinder selbst den Fehler.",
+    "auftrag": [
+     "22 Minuten",
+     "Tippe, drehe und lege jede Aufgabe.",
+     "Zu zweit mit Rollenkarten",
+     "Vorgemachtes Beispiel 27 + 5",
+     "Fertig, wenn acht Zeilen und zwei eigene ausgefüllt sind.",
+     "Rad und Würfel müssen dasselbe zeigen.",
+     "Klick-Protokoll"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Die ersten vier Aufgaben. Jeden Schritt einzeln drehen und die Zahl sagen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Vor jeder Aufgabe den Tipp mit den Einern begründen. Dann die Aufgaben mit drei Rädern."
+     }
+    ]
+   },
+   {
+    "phase": "Mit Klick oder ohne Klick?",
+    "min": 18,
+    "soz": [
+     "kl",
+     "pa"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Unterrichtsgespräch",
+     "Think-Pair-Share"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Hängt Aufgabenstreifen unter die Schilder „mit Klick“ und „ohne Klick“: „Was haben alle mit Klick gemeinsam?“\nLässt Paare 56 + 3 und 56 + 4 vergleichen: „Ein Würfel mehr, und was ändert sich?“\nGibt 3 Minuten: „Erfindet eine Aufgabe mit und eine ohne Klick.“\nLässt die Klasse vor dem Drehen tippen.",
+    "kinder": "Ordnen und sagen: „Bei Klick sind die Einer zusammen 10 oder mehr.“\nZeigen an den Würfeln, dass 6 und 4 eine Stange ergeben.\nErfinden zwei Aufgaben und stellen sie einem anderen Paar.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Aufgabenstreifen und Schilder"
+     },
+     {
+      "typ": "frei",
+      "name": "Zehnerstange und Würfel für die Tafel"
+     }
+    ],
+    "kommentar": "Die Regel entsteht aus den eigenen Ergebnissen. Das Aufgabenpaar 56 + 3 und 56 + 4 liegt genau an der Grenze."
+   },
+   {
+    "phase": "Reflexion: Unser Zählwerk erklärt sich",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Daumenprobe"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Stellt 39 ein: „Ich drehe einmal weiter. Erklärt mir, was ich tun muss und warum.“\nFragt: „34 + 5, Klick oder kein Klick?“ Danach 34 + 7.\nDaumenprobe: „Ich kann vorher sagen, ob es klickt.“",
+    "kinder": "Sagen: „Die 9 wird 0 und links kommt eins dazu, weil zehn Einer ein Zehner sind.“\nZeigen Daumen und nennen die Einer: „4 und 7 sind mehr als 10.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 Zählwerk"
+     }
+    ],
+    "kommentar": "Die Kinder formulieren die Regel für das Gerät und damit für die Stellen. Das Vorhersagen zeigt, wer sie ohne Drehen anwendet."
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Bauschritte",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "1 Ziffern 0 bis 9 untereinander schreiben",
+      "r": "",
+      "bild": "zeichen:schreiben"
+     },
+     {
+      "v": "2 Ring kleben: oben auf das leere Feld",
+      "r": "",
+      "bild": "zeichen:kleben"
+     },
+     {
+      "v": "3 Ringe aufschieben: links Zehner, rechts Einer",
+      "r": "",
+      "bild": "zeichen:pfeil"
+     },
+     {
+      "v": "4 Wulst davor, Pfeile malen, drehen",
+      "r": "",
+      "bild": "zeichen:bauen"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Rollenkarten",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 12,
+    "liste": [
+     {
+      "v": "Ich drehe",
+      "r": "",
+      "bild": "zeichen:tauschen"
+     },
+     {
+      "v": "Ich lege",
+      "r": "",
+      "bild": "zeichen:bauen"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Wann muss das linke Rad mit?\n\nmit Klick: 27 + 5 = 32\nohne Klick: 61 + 3 = 64\n\nRegel:\nZehn Einer sind ein Zehner.\nGeht das Einerrad von 9 auf 0, dreht das Zehnerrad eins weiter."
+   },
+   {
+    "id": "k4",
+    "name": "Aufgabenstreifen und Schilder",
+    "art": "karten",
+    "gr": "streifen",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "mit Klick",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "ohne Klick",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "27 + 5",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "38 + 4",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "56 + 7",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "61 + 3",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "42 + 5",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "73 + 4",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "19 + 1",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "85 + 6",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "56 + 3",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "56 + 4",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   }
+  ],
+  "material": "12 Küchenrollenkerne, halbiert (24 Stücke zu etwa 12 cm)\n72 Papierstreifen 16,5 cm mal 3 cm, in 11 Felder zu 1,5 cm geteilt (48 und 24 für Hunderter oder Ersatz)\n6 Rollen Kreppband, 24 Klebestifte, dicke Stifte\nJe Paar 9 Zehnerstangen und 20 Einerwürfel\n1 großes Vorführzählwerk, Magnete für die Aufgabenstreifen",
+  "vorher": [
+   {
+    "t": "Eltern um leere Küchenrollenkerne bitten",
+    "tage": 14
+   },
+   {
+    "t": "Ein Zählwerk zur Probe bauen: Die Ringe müssen sich leicht drehen, zwischen den Kreppwülsten bleiben und die Zahl zwischen den Pfeilen gut lesbar zeigen",
+    "tage": 5
+   },
+   {
+    "t": "Streifen schneiden und in Felder teilen, Rollen halbieren",
+    "tage": 2
+   },
+   {
+    "t": "Bauschritte, Rollenkarten und Aufgabenstreifen drucken und schneiden, Protokoll kopieren",
+    "tage": 1
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Rückwärts mit Klick",
+   "min": 8,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Erkunden"
+   ],
+   "tz": [
+    2,
+    3
+   ],
+   "lehrer": "„Stellt 32 ein und dreht 5 Schritte zurück. Was muss das linke Rad jetzt tun? Legt es mit Stangen und Würfeln nach.“",
+   "kinder": "Drehen rückwärts, merken den Sprung von 0 auf 9 und tauschen eine Stange gegen zehn Würfel.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "Zählwerke, Stangen und Würfel"
+    }
+   ],
+   "kommentar": "Lohnt sich für schnelle Paare nach dem Protokoll. Das Entbündeln zeigt, dass die Regel in beide Richtungen gilt."
+  },
+  "notizen": "Plan B\n– Bau dauert länger: die Ringe fertig geklebt ausgeben, die Kinder schreiben nur die Ziffern.\n– Ringe klemmen: Streifen einen halben Zentimeter länger zusammenkleben.\nErwartete Ergebnisse\n– Klick bei 27 + 5, 38 + 4, 56 + 7, 19 + 1, 85 + 6. Kein Klick bei 61 + 3, 42 + 5, 73 + 4.\nOrganisation\n– Zählwerke mit Namen versehen, sie bleiben im Klassenraum.\n– Ziffern stehen auf dem Streifen untereinander, die 0 oben. Geschoben wird von unten nach oben.\n– Abgelesen wird immer die Zahl zwischen den beiden Pfeilen.",
+  "sachanalyse": "Der Zähler als Modell\n– Aus einer Papprolle und Papierstreifen baut jedes Kind einen eigenen Zähler [[gallin12 14–15]]\n– Geht das hinterste Rad über die 9 hinaus, muss das nächste mitgedreht werden, so wird der Übertrag beim Zählen erlebbar [[gallin12 14–15]]\n– Das hinterste Rad dreht am schnellsten, die Räder weiter links träger [[gallin12 14–15]]\n– Mit dem Zähler lässt sich auch erproben, ob man bei den Einern oder den Zehnern beginnt [[gallin12 16]]\nBündeln und Stellen\n– Ein tiefes Verständnis des Bündelns ist Voraussetzung für das spätere schriftliche Verfahren [[pkbpadd 1]]\n– Zehn Einheiten werden gebündelt und beim nächstgrößeren Stellenwert vermerkt [[pkbsr 3]]\nSchwierigkeiten im Zahlenraum bis 100\n– Der Stellenwertübergang und das stellengerechte Notieren bereiten manchen Kindern Probleme [[pkahsh 5–7]]\n– Zählendes Rechnen über den Anfang von Klasse 2 hinaus erschwert das Erkennen von Zahlstrukturen [[pkarsv 40]]",
+  "lernvoraussetzungen": "Die Kinder zählen sicher bis 100 und kennen Zehnerstange und Einerwürfel. Sie können mit Klebestift und Kreppband arbeiten und zu zweit Rollen wechseln.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Zahlen bis 100 lesen und in Zehner und Einer zerlegen",
+     "kb": "sach",
+     "tz": [
+      2,
+      3
+     ]
+    },
+    {
+     "t": "nach Bildschritten bauen",
+     "kb": "methode",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "Aufgaben im Paar teilen und wechseln",
+     "kb": "selbst",
+     "tz": [
+      5
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Nach der 9 springt nur das rechte Rad, das linke hat damit nichts zu tun."
+    },
+    {
+     "t": "Nach 29 kommt 20 oder 210."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Vier Aufgaben mit Einzelschritten und Mitsprechen",
+     "art": "diff"
+    },
+    {
+     "t": "Begründete Tipps und drittes Rad",
+     "art": "diff"
+    },
+    {
+     "t": "Einer, Zehner, Klick, tauschen an der Tafel mit Material daneben",
+     "art": "sprache"
+    },
+    {
+     "t": "vorbereitete Streifen und halbierte Rollen sichern die Bauzeit",
+     "art": "material"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "dida": {
+   "exemplar": "Das Zählwerk zeigt an zwei Ringen den Bau unserer Zahlschreibweise: Jede Stelle hat zehn Zeichen, und wenn sie aufgebraucht sind, rückt die nächste um eins weiter. Kilometerzähler und Zählgeräte arbeiten genauso.",
+   "gegenwart": "Die Kinder kennen Ziffern, die weiterspringen, etwa an Digitaluhren, Stückzählern oder der Anzeige im Auto. Dort passiert der Sprung von selbst. Am eigenen Gerät müssen sie ihn selbst auslösen und bemerken ihn deshalb.",
+   "zukunft": "Aus dem Weiterrücken wird in Klasse 3 der Übertrag beim schriftlichen Addieren, später bei Hundertern und Tausendern. Wer erlebt hat, warum links eins dazukommt, muss die kleine Eins nicht als Regel auswendig lernen.",
+   "struktur": "Einerziffer und Zehnerziffer hängen zusammen: Jeder Schritt ändert die Einer, aber nur jeder zehnte die Zehner. Ob eine Addition über den Zehner führt, hängt allein davon ab, ob die Einer zusammen zehn erreichen.",
+   "zugang": "Das Gerät zeigt nach 09 eine falsche 00. Dieser sichtbare Fehler wirft die Frage auf, die die Stunde beantwortet. Die Antwort wird mit dem Daumen gedreht und mit Würfeln gelegt.",
+   "reduktion": "Addiert wird nur eine Einerzahl zu einer Zahl bis 100, durch Weiterzählen. Untereinander schreiben und Übertragszeichen bleiben weg. Dass das Gerät in Einzelschritten zählt, ist langsamer als Rechnen, macht aber jeden Übergang sichtbar.",
+   "methodik": "Gebaut wird selbst, weil die zehn Felder des Streifens die Begründung tragen. Ein fertiges Rechengerät wäre schneller, aber undurchsichtig. Danach arbeiten Paare mit zwei Darstellungen zugleich, die sich gegenseitig prüfen. Die Regel wird erst am Ende aus den Protokollen formuliert.",
+   "diff": "Alle bauen, drehen und legen. Basis bearbeitet vier Aufgaben in Einzelschritten. Erweitert begründet den Tipp mit den Einern und nutzt ein drittes Rad. Die Lehrkraft entscheidet beim Probedrehen: Wer den Klick bei 19 nicht vorhersagt, beginnt mit den vier Aufgaben.",
+   "schwierig": "Die Ringe drehen sich gemeinsam: Ringe einzeln mit zwei Fingern schieben. Ein Kind liest die falsche Ziffer ab: auf die Pfeile zeigen und nur diese Reihe lesen. Das linke Rad wird vergessen: Das Partnerkind ruft „Klick“. Die Startzahl wird mitgezählt: erst nach dem Schieben „eins“ sagen."
+  },
+  "ziele": [
+   "Der Schüler kann aus Papprolle und Ziffernstreifen sorgfältig ein Zählwerk mit Einerrad und Zehnerrad herstellen.",
+   "Der Schüler kann am Zählwerk beim Weiterdrehen richtig das Ergebnis von Aufgaben wie 27 + 5 bestimmen.",
+   "Der Schüler kann beim Vergleich mit Stangen und Würfeln mit den Wörtern Einer und Zehner begründen, warum nach der 9 das Zehnerrad mitmuss.",
+   "Der Schüler kann vor dem Drehen mit Blick auf die Einer vorhersagen, ob das Zehnerrad mitdrehen muss.",
+   "Der Schüler kann in der Partnerarbeit abwechselnd das Drehen am Zählwerk und das Legen mit Material übernehmen."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Klick-Protokoll",
+   "s": {
+    "titel": "Mein Klick-Protokoll",
+    "klasse": "2",
+    "lin": "2",
+    "groesse": 15
+   },
+   "bs": [
+    {
+     "anw": "Tippe zuerst. Drehe und lege dann. Die letzten zwei Zeilen sind für eigene Aufgaben.",
+     "loesung": "",
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Aufgabe",
+       "Ich tippe: Klick?",
+       "Ergebnis",
+       "Mit Klick?"
+      ],
+      [
+       "27 + 5",
+       "",
+       "[32]",
+       "[ja]"
+      ],
+      [
+       "38 + 4",
+       "",
+       "[42]",
+       "[ja]"
+      ],
+      [
+       "56 + 7",
+       "",
+       "[63]",
+       "[ja]"
+      ],
+      [
+       "61 + 3",
+       "",
+       "[64]",
+       "[nein]"
+      ],
+      [
+       "42 + 5",
+       "",
+       "[47]",
+       "[nein]"
+      ],
+      [
+       "73 + 4",
+       "",
+       "[77]",
+       "[nein]"
+      ],
+      [
+       "19 + 1",
+       "",
+       "[20]",
+       "[ja]"
+      ],
+      [
+       "85 + 6",
+       "",
+       "[91]",
+       "[ja]"
+      ],
+      [
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       ""
+      ]
+     ],
+     "zl": 11,
+     "sp": 4,
+     "kopf": true,
+     "zh": 9,
+     "align": "mitte",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Warum dreht das linke Rad manchmal mit?",
+     "loesung": "Zehn Einer sind ein Zehner. Darum geht das linke Rad eins weiter.",
+     "niveau": 0,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Mit drei Rädern: Was zeigt dein Werk bei 99 + 1 und bei 98 + 5?",
+     "loesung": "99 + 1 = 100 und 98 + 5 = 103",
+     "niveau": 3,
+     "z": 1,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

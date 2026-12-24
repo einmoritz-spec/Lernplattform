@@ -1,0 +1,830 @@
+{
+ "thema": "deutsch/anlaute",
+ "titel": "Warum die Ente ein schlechtes E-Bild ist",
+ "kurz": "Die Kinder leiten Prüffragen ab, testen Bildwörter und gestalten eine eigene Anlauttabelle für die künftige erste Klasse.",
+ "klasse": "3",
+ "dauer": 90,
+ "funktion": "Übung",
+ "plan": {
+  "grobziel": "Wörter nach Anfangslauten prüfen und begründet für eine Anlauttabelle auswählen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "kb": "Zuhören",
+   "quelle": {
+    "id": "th26-d-5",
+    "t": "Wörter sammeln und nach vorgegebenen phonologischen Kriterien ordnen"
+   }
+  },
+  "grobziel2": "Die Zuordnung von Lauten und Buchstaben an Bildwörtern untersuchen und ihre Grenzen benennen",
+  "grobMeta2": {
+   "th": [
+    "sach"
+   ],
+   "kb": "Sprache und Sprachgebrauch untersuchen",
+   "quelle": {
+    "id": "th26-d-betrachten",
+    "t": "die Phonem-Graphem-Korrespondenz verstehen"
+   }
+  },
+  "kinderziel": "Heute bauen wir eine Anlauttabelle, die Schulanfängern wirklich hilft.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "an drei Beispielen einer misslungenen Tabelle",
+     "mass": "nachvollziehbar",
+     "inhalt": "Prüffragen für ein gutes Anlautbild",
+     "op": "formulieren"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "III",
+    "kb": "Sprache und Sprachgebrauch untersuchen",
+    "diff": {
+     "an": true,
+     "basis": "mit zwei vorbereiteten Frageanfängen",
+     "erw": "mit einer eigenen Frage, die noch kein Beispiel abdeckt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "für den eigenen Buchstaben mit den vier Prüffragen",
+     "mass": "sorgfältig",
+     "inhalt": "Wörter nach ihrem Anfangslaut",
+     "op": "prüfen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "kb": "Zuhören",
+    "diff": {
+     "an": true,
+     "basis": "mit der Paarkarte aus zwei vorgegebenen Wörtern",
+     "erw": "mit drei selbst gefundenen Wörtern und der Sprachenfrage"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "nach dem Bildtest",
+     "mass": "mit Hilfe einer Prüffrage",
+     "inhalt": "die Wahl des eigenen Anlautbildes",
+     "op": "begründen"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "III",
+    "kb": "Sprechen",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satz „Ich nehme …, weil Frage … passt.“",
+     "erw": "mit dem Vergleich, warum ein anderes Wort durchgefallen ist"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Zusammenlegen der Klassentabelle",
+     "mass": "mit einem Beispiel",
+     "inhalt": "",
+     "op": "erklären",
+     "nach": "warum manche Buchstaben mit einem einzigen Bild nicht auskommen"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "II",
+    "kb": "Sprache und Sprachgebrauch untersuchen",
+    "diff": {
+     "an": true,
+     "basis": "am Beispiel von Vogel und Vase",
+     "erw": "mit einem Vorschlag für X, Y oder Qu"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Die Tabelle, die alles falsch macht",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Rollenspiel",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Zeigt drei große Felder an der Tafel: E mit einem Eis, S mit einem Stern, B mit einem Brot.\nSpielt ein Schulanfängerkind: „Ich will ‚Sofa‘ schreiben. Ich suche mein Sss. Stern … schsch … nein, das ist nicht mein Laut.“\nSpielt weiter mit Eis: „Ich höre ‚ai‘. Schreibe ich jetzt ‚Esel‘ mit diesem Bild?“\nFragt: „Was ist an diesen Bildern schiefgegangen?“ und notiert die Antworten.\nZeigt das Brot: „Was hört ein Kind hier ganz schnell nach dem B?“\nNennt das Ziel: Wir bauen eine Anlauttabelle für die künftige erste Klasse.",
+    "kinder": "Schauen und hören dem gespielten Anfänger zu.\nErklären: „Stern fängt mit sch an.“\nAntworten: „Bei Eis hört man ei, nicht e.“\nVermuten: „Nach dem B kommt gleich rrr, das hört man nicht gut auseinander.“\nFragen nach: „Für wen ist die Tabelle?“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "drei große Felder: E mit Eis, S mit Stern, B mit Brot"
+     }
+    ],
+    "kommentar": "Die Kinder benutzen die Tabelle längst, haben aber nie gefragt, was ein Bild leisten muss. Drei deutliche Fehler liefern drei verschiedene Gründe.",
+    "kommentarAp": "Die Lehrkraft spielt den Anfänger. So wird über Fehler gelacht, ohne dass sich jemand selbst angesprochen fühlt."
+   },
+   {
+    "phase": "Prüffragen erfinden",
+    "min": 12,
+    "soz": [
+     "ea",
+     "pa",
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Think-Pair-Share",
+     "Tafelbild entwickeln"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Sagt: „Schreib zu jedem der drei Bilder auf, was ein gutes Bild besser macht. Erst allein, dann zu zweit.“\nSammelt und formt mit den Kindern vier Fragen (Wortlaut in den Notizen).\nZeigt zur vierten Frage ein Bild von einem Pferd und sagt: „Ich meine ‚Ross‘.“\nFragt zur zweiten Frage: „Sprecht ‚Esel‘ und ‚Ente‘. Welches E klingt wie der Buchstabe lang und deutlich?“",
+    "kinder": "Notieren erst allein, vergleichen dann zu zweit.\nNennen Regeln: „Man muss den Laut richtig hören“, „Nicht zwei Mitlaute hintereinander.“\nRufen beim Bild „Pferd“ und merken: Dann steht das Bild beim falschen Buchstaben.\nVergleichen Esel und Ente und wählen Esel.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Tafel, Bild von einem Pferd"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Prüffragen und Lösungen"
+     }
+    ],
+    "kommentar": "Die Kriterien entstehen aus Fehlern, die die Kinder selbst benannt haben. Erst allein zu schreiben verhindert, dass nur die Schnellen die Fragen liefern.",
+    "kommentarAp": "Jedes Kind bringt mindestens einen Gedanken zu zweit ein, bevor vor allen gesprochen wird.",
+    "auftrag": [
+     "12 Minuten",
+     "Schreibe auf, was bessere Bilder besser machen.",
+     "Erst allein, dann zu zweit",
+     "Die drei Felder an der Tafel",
+     "Fertig, wenn zu jedem Bild ein Satz dasteht.",
+     "Vergleicht eure Sätze und markiert den wichtigsten.",
+     "Prüffragen sammeln"
+    ]
+   },
+   {
+    "phase": "Bilderwerkstatt",
+    "min": 25,
+    "soz": [
+     "ga",
+     "ea"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Gibt jeder Vierergruppe vier Buchstabenzettel, jedes Kind wählt einen.\nTeilt das Blatt „Prüft euer Anlautbild“ und je Kind eine leere Bildkarte aus.\nErklärt: „Sammelt Wörter, prüft jedes mit den Fragen, kreist den Sieger ein. Die Gruppe hört mit, wenn ihr sprecht.“\nGibt bei Bedarf die Paarkarte.\nFragt beim Herumgehen: „Sag das Wort langsam. Was hörst du als Zweites?“\nSagt nach 15 Minuten: „Jetzt zeichnen. Der Buchstabe steht klein in der Ecke, das Wort kommt auf die Rückseite.“",
+    "kinder": "Verteilen die vier Buchstaben.\nSammeln Wörter, sprechen sie der Gruppe vor und tragen Ja oder Nein in die Tabelle ein.\nErklären etwa: „Bei Drache kommt gleich r, deshalb nehme ich Dose.“\nWählen den Sieger und notieren den Grund.\nZeichnen das Bild groß auf die Karte, schreiben das Wort hinten auf.\nProfis beantworten danach die Stolperfrage auf dem Blatt.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "24 leere Bildkarten A6, Paarkarten, Buntstifte"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Buchstabenzettel der sechs Gruppen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Paarkarten: zwei Wörter je Buchstabe"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Prüffragen und Lösungen"
+     }
+    ],
+    "kommentar": "Jedes Kind ist für genau ein Bild verantwortlich und braucht dafür alle vier Kriterien. Die Gruppe ist das erste Publikum, weil man Laute hören und nicht nur lesen muss.",
+    "kommentarAp": "Ein eigenes Bild in der Klassentabelle gibt jedem Kind einen sichtbaren Beitrag. Die Paarkarte hilft, ohne die Aufgabe wegzunehmen.",
+    "auftrag": [
+     "25 Minuten",
+     "Prüfe Wörter, wähle das beste und zeichne es.",
+     "In der Vierergruppe, jedes Kind mit eigenem Buchstaben",
+     "Prüffragen auf dem Blatt, Paarkarte",
+     "Fertig, wenn Sieger, Grund und Bildkarte da sind.",
+     "Ein Gruppenkind spricht dein Wort und prüft Frage 1.",
+     "Blatt und Bildkarte"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Paarkarte: die zwei Wörter des eigenen Buchstabens in die Tabelle eintragen, prüfen, den Sieger zeichnen und mit „Ich nehme …, weil Frage … passt.“ begründen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Drei eigene Wörter suchen und prüfen, danach die beiden Sternaufgaben (andere Sprache, Stolperbuchstabe)."
+     }
+    ]
+   },
+   {
+    "phase": "Bewegungspause: Lang oder kurz?",
+    "min": 5,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Bewegungspause"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Ruft Wörter: „Esel, Ente, Ofen, Otter, Igel, Insel, Uhu, Unke, Ameise, Apfel.“\nSagt: „Ist der erste Laut lang, streckt euch hoch. Ist er kurz, geht in die Hocke.“",
+    "kinder": "Sprechen das Wort nach und strecken sich oder gehen in die Hocke.\nSprechen strittige Wörter noch einmal deutlich.",
+    "medien": [],
+    "kommentar": "Die Kinder bewegen sich und üben dabei die Unterscheidung, an der viele Bildwörter bei Selbstlauten scheitern.",
+    "kommentarAp": "Alle machen gleichzeitig mit, niemand steht allein vorn."
+   },
+   {
+    "phase": "Bildtest",
+    "min": 15,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Erkunden",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Lässt die Gruppen ihre Bildkarten mit dem Bild nach oben an eine Nachbargruppe weitergeben. Die Buchstabenecke wird mit einem Zettel abgedeckt.\nSagt: „Benennt jedes Bild, ohne zu fragen. Schreibt euer Wort auf einen Klebezettel.“\nErst dann wird umgedreht und verglichen.\nSagt: „Weicht ein Wort ab, prüft: Beginnt euer Wort mit demselben Laut? Wenn nicht, wird das Bild verbessert oder getauscht.“\nFordert zum Schluss ein: „Sag deiner Gruppe, warum dein Bild bleiben darf oder geändert wurde.“",
+    "kinder": "Benennen die fremden Bilder und notieren die Wörter.\nVergleichen mit der Rückseite, etwa: „Wir haben ‚Hase‘ gesagt, ihr meint ‚Kaninchen‘.“\nVerbessern ihr Bild oder wählen ein anderes Wort und prüfen es erneut.\nBegründen der eigenen Gruppe die Entscheidung in einem Satz.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "die 24 Bildkarten, Klebezettel"
+     }
+    ],
+    "kommentar": "Ob ein Bild eindeutig ist, kann man nicht selbst beurteilen. Der Test durch Fremde liefert eine echte Rückmeldung und einen Anlass zum Überarbeiten.",
+    "kommentarAp": "Zurückgemeldet wird ein Wort auf einem Zettel, kein Urteil über das Gemalte. So bleibt die Kritik an der Sache.",
+    "auftrag": [
+     "15 Minuten",
+     "Testet fremde Bilder und verbessert eure eigenen.",
+     "Vierergruppe mit Nachbargruppe",
+     "Prüffragen, Klebezettel",
+     "Fertig, wenn ihr vier fremde Bilder benannt habt und eure vier feststehen.",
+     "Vergleicht Klebezettel und Rückseite.",
+     "Bildtest"
+    ]
+   },
+   {
+    "phase": "Die Klassentabelle entsteht",
+    "min": 15,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Präsentation"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Lässt die Karten in Abc-Reihenfolge in den Kreis legen. Jedes Kind sagt: „Mein Buchstabe, mein Bild, weil …“ (ein Satz).\nZeigt dann die leeren Plätze C, Q, V, X, Y.\nFragt: „Warum haben wir diese Buchstaben nicht einfach verteilt?“\nZeigt Vogel und Vase: „Beide mit V. Sprecht sie. Reicht ein Bild?“\nSammelt Vorschläge zu X, Y und Qu und lässt über Zusatzbilder abstimmen.",
+    "kinder": "Legen ihre Karte an die passende Stelle und begründen.\nVermuten: „Die sind schwer, weil man sie nicht so hört.“\nStellen fest: „Bei Vogel klingt V wie f, bei Vase wie w.“\nSchlagen vor, zum Beispiel für V zwei Bilder, bei X das Zeichen am Ende wie bei Hexe.\nStimmen ab.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "die 24 Bildkarten, 5 leere Karten"
+     }
+    ],
+    "kommentar": "An den übrigen Buchstaben zeigt sich die Grenze des Prinzips: Ein Buchstabe und ein Laut passen nicht immer zusammen. Das ist die Einsicht, die über die eigene Tabelle hinausreicht.",
+    "kommentarAp": "Die Tabelle gehört am Ende allen. Die Abstimmung lässt die Kinder mitentscheiden, was Schulanfänger bekommen."
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Zielscheibe"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Zeigt noch einmal das Stern-Feld: „Was würdest du der Person sagen, die diese Tabelle gemacht hat?“\nFragt: „Welche Prüffrage hat dein Bild am meisten verändert?“\nLässt auf einer Zielscheibe kleben: „Ich kann begründen, ob ein Bild zu einem Laut passt.“\nKündigt an: Die Karten werden aufgeklebt und kommen als Geschenk zur künftigen ersten Klasse.",
+    "kinder": "Antworten: „S braucht ein Bild wie Sonne.“\nNennen die Frage und das Bild.\nKleben einen Punkt auf die Zielscheibe.\nÜberlegen, was sie den Schulanfängern dazu erklären wollen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Stern-Feld, Zielscheibe, Klebepunkte"
+     }
+    ],
+    "kommentar": "Die erste Tabelle wird mit den neuen Maßstäben beurteilt. Daran sieht die Lehrkraft, ob die Kriterien getragen haben.",
+    "kommentarAp": "Der Empfänger ist echt. Das begründet, warum Genauigkeit sich lohnt."
+   }
+  ],
+  "material": "Für die Klasse: drei große Felder (E mit Eis, S mit Stern, B mit Brot), Bild von einem Pferd, 5 leere Karten A6 für C, Q, V, X, Y, Zielscheibe, Klebepunkte\nJe Kind: Blatt „Prüft euer Anlautbild“, 1 Bildkarte A6, Bleistift, Buntstifte\nJe Gruppe (6 Gruppen): Klebezettel; für die Übergabe 2 Plakate",
+  "notizen": "Plan B\n– Zeit knapp: Bewegungspause auf 2 Minuten, beim Bildtest nur die Gegenprobe ohne Überarbeiten.\n– Über X, Y und Qu in der nächsten Stunde sprechen, heute nur V.\nErwartete Ergebnisse\n– Prüffragen und Lösungen der Paarkarten stehen auf der Lösungskarte.\n– Die Fragen machen ein Bild besser. Sie sind keine Rechtschreibregel.\nOrganisation\n– Buchstaben je Gruppe: A, M, T, Sch · E, L, B, Z · I, N, D, Au · O, F, G, J · U, R, H, Ei · S, W, K, P.\n– Weniger als 24 Kinder: übrige Buchstaben an schnelle Kinder.\n– Fertige Karten auf zwei Plakate kleben und für die Übergabe fotokopieren.",
+  "sachanalyse": "Was ein Anlaut leisten muss\n– Am Anfang eines Wortes hört man einen Laut leichter als in dessen Mitte [[senbjs05 16]]\n– Lange Selbstlaute, Zwielaute und Dauerlaute wie m, f, l oder sch sind leicht zu hören, kurze Selbstlaute und Verschlusslaute schwer [[senbjs05 18]]\n– Folgen mehrere Mitlaute aufeinander, wie am Anfang von Brot, wird das Heraushören schwerer [[senbjs05 18]]\n– Verschlusslaute werden deutlicher, wenn man sie wiederholt, etwa bei T-T-Tafel [[senbjs05 23]]\n– Wörter mit abwechselnden Selbstlauten und Mitlauten wie Lama sind leichter als Wörter mit Häufungen [[forster 61]]\nGrenzen der Zuordnung\n– Manche Schreibungen wie v, sp, st und qu lassen sich nicht heraushören [[senbjs05 26]]\n– Der Buchstabe x steht für zwei Laute, nämlich k und s [[senbjs05 26]]\n– Kinder ordnen mit der Anlauttabelle Lauten Buchstaben zu [[lpdth26 24]]\n– Anlautbilder heißen in anderen Erstsprachen anders, deshalb klärt man die Bildwörter zuerst gemeinsam [[schruender13 224]]",
+  "lernvoraussetzungen": "Die Kinder haben mit einer Anlauttabelle schreiben gelernt und kennen Selbstlaute, Mitlaute und lange und kurze Selbstlaute. Sie können in Vierergruppen Aufgaben verteilen und Rückmeldungen annehmen.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Anfangslaute heraushören",
+     "kb": "sach",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "lange und kurze Selbstlaute unterscheiden",
+     "kb": "sach",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "Ja und Nein in eine Tabelle eintragen",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "Rückmeldungen annehmen und ein Bild ändern",
+     "kb": "selbst",
+     "tz": [
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Ein Bildwort passt, sobald es mit dem richtigen Buchstaben geschrieben wird."
+    },
+    {
+     "t": "Schöne oder lustige Bilder sind die besten."
+    },
+    {
+     "t": "Jeder Buchstabe klingt immer gleich."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Paarkarten mit zwei Wörtern je Buchstabe",
+     "art": "diff"
+    },
+    {
+     "t": "Sternaufgaben zu anderer Sprache und Stolperbuchstaben",
+     "art": "diff"
+    },
+    {
+     "t": "Satzanfänge für die Begründung an die Tafel",
+     "art": "sprache"
+    },
+    {
+     "t": "Bildkarten aus festem Papier zuschneiden",
+     "art": "material"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können an drei Beispielen einer misslungenen Tabelle nachvollziehbar Prüffragen für ein gutes Anlautbild formulieren.",
+   "Die Schülerinnen und Schüler können für den eigenen Buchstaben mit den vier Prüffragen sorgfältig Wörter nach ihrem Anfangslaut prüfen.",
+   "Die Schülerinnen und Schüler können nach dem Bildtest mit Hilfe einer Prüffrage die Wahl des eigenen Anlautbildes begründen.",
+   "Die Schülerinnen und Schüler können beim Zusammenlegen der Klassentabelle mit einem Beispiel erklären, warum manche Buchstaben mit einem einzigen Bild nicht auskommen."
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Paarkarten: zwei Wörter je Buchstabe",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "basis",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "A: Ameise · Apfel",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "M: Maus · Mama",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "T: Tomate · Traktor",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Sch: Schaf · Schwein",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "E: Esel · Ente",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "L: Löwe · Laub",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "B: Banane · Brot",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Z: Zebra · Zwerg",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "I: Igel · Insel",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "N: Nase · Nacht",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "D: Dose · Drache",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Au: Auto · Ausflug",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "O: Ofen · Otter",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "F: Feder · Fliege",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "G: Gabel · Glas",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "J: Jojo · Junge",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "U: Uhu · Unterhose",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "R: Rose · Ross",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "H: Hose · Heft",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Ei: Eis · Eiche",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "S: Sonne · Stern",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "W: Wal · Welpe",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "K: Kamel · Krone",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "P: Pinsel · Pflaume",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Buchstabenzettel der sechs Gruppen",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "A",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "M",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "T",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Sch",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "E",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "L",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "B",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Z",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "I",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "N",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "D",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Au",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "O",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "F",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "G",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "J",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "U",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "R",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "H",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Ei",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "S",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "W",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "K",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "P",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Prüffragen und Lösungen",
+    "art": "text",
+    "text": "Die vier Prüffragen (Tafel)\n1. Höre ich am Anfang genau den Laut meines Buchstabens? (nicht Eis bei E, nicht Stern bei S)\n2. Selbstlaut: Klingt er lang? (Esel statt Ente)\n3. Mitlaut: Kommt danach gleich ein Selbstlaut? (Banane statt Brot)\n4. Nennt jedes Kind das Bild mit demselben Wort? (nicht Ross)\n\nFrage 2 gilt für Selbstlaute, Frage 3 für Mitlaute. Au und Ei zählen als lang, Sch wird wie ein Mitlaut geprüft.\n\nPaarkarten, das erste Wort gewinnt\nFrage 2: Ameise, Esel, Igel, Ofen, Uhu\nFrage 3: Tomate, Schaf, Banane, Zebra, Dose, Feder, Gabel, Kamel\nFrage 1: Sonne, Pinsel\nFrage 4: Maus, Löwe, Nase, Auto, Jojo, Rose, Hose, Eis, Wal\nBei Frage 4 entscheidet der Bildtest. Begründen die Kinder anders, gilt ihre Begründung."
+   }
+  ],
+  "vorher": [
+   {
+    "t": "Blatt „Prüft euer Anlautbild“ kopieren, 29 Karten A6 aus festem Papier zuschneiden",
+    "tage": 3
+   },
+   {
+    "t": "Paarkarten und Buchstabenzettel drucken und schneiden",
+    "tage": 2
+   },
+   {
+    "t": "Die drei großen Felder (E mit Eis, S mit Stern, B mit Brot) und ein Bild von einem Pferd vorbereiten",
+    "tage": 1
+   },
+   {
+    "t": "Bei der Lehrkraft der ersten Klasse anfragen, ob sie die fertige Tabelle annimmt",
+    "tage": 1
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Die Tabelle im Selbstversuch",
+   "min": 7,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Lernspiel",
+    "Partnerkontrolle"
+   ],
+   "tz": [
+    2,
+    4
+   ],
+   "lehrer": "Gibt jedem Paar sechs fertige Bildkarten aus der Klasse.\nSagt: „Spielt Schulanfänger: Ein Kind will ein Wort schreiben, zum Beispiel ‚Dino‘, und sucht nur mit den Bildern den ersten Buchstaben. Das andere schaut, ob ein Bild in die Irre führt.“\nFragt: „Welches Bild hat geholfen, welches fehlt?“",
+   "kinder": "Sprechen das Wort, suchen das Bild mit demselben Anlaut und nennen den Buchstaben.\nNotieren, wenn zu einem Laut kein Bild da war, und machen einen Vorschlag.",
+   "medien": [],
+   "kommentar": "Die Tabelle wird so benutzt, wie es die Schulanfänger tun werden. Lohnt sich, wenn die Karten früh liegen; Lücken werden so vor der Übergabe sichtbar.",
+   "kommentarAp": "Die Kinder schlüpfen in die Rolle der Jüngeren und prüfen damit freundlich die Arbeit aller."
+  },
+  "dida": {
+   "exemplar": "An der Anlauttabelle lässt sich untersuchen, was jede Zuordnung von Zeichen und Laut leisten muss: eindeutig, gut hörbar und für alle gleich. Wer Ente als E-Bild ablehnt, hat verstanden, dass ein Buchstabe für verschieden klingende Laute stehen kann.",
+   "gegenwart": "Die Drittklässler haben mit einer solchen Tabelle schreiben gelernt. Jetzt kennen sie lange und kurze Selbstlaute und können ihre alte Hilfe mit neuem Wissen beurteilen.",
+   "zukunft": "Prüfkriterien aus Fehlern ableiten und an Beispielen testen wird bei Rechtschreibregeln und beim Überarbeiten von Texten wieder gebraucht. Die Grenzen bei V, X und Qu führen zum Nachschlagen und zu Merkwörtern.",
+   "struktur": "Ob ein Bild taugt, hängt am ersten Laut, an seiner Länge, am Laut danach und daran, wie Menschen das Bild benennen. Die ersten drei liegen im Wort, das vierte beim Betrachter. Deshalb kann man die letzte Frage nur durch Ausprobieren mit anderen beantworten.",
+   "zugang": "Die Lehrkraft spielt ein Kind, das an der Tabelle scheitert. Die Drittklässler sind sofort Fachleute und wollen helfen. Die echte erste Klasse als Empfänger gibt der Sorgfalt einen Zweck.",
+   "reduktion": "Geprüft wird ein Bild je Buchstabe mit vier Fragen. Die Vielfalt der Lautschrift, Dialekte und alle Buchstabenverbindungen bleiben weg. „Klingt er lang?“ vereinfacht: Lange und kurze Selbstlaute unterscheiden sich auch im Klang, die Länge ist aber das, was Kinder prüfen können.",
+   "methodik": "Erst kommen die Fehler, dann die Fragen, dann die eigene Wahl und zuletzt der Test durch Fremde. Die Kriterien stehen so fest, bevor jemand an seinem Bild hängt. Das Zeichnen folgt erst nach der Entscheidung, sonst würde das schönste statt des passenden Bildes verteidigt.",
+   "diff": "Alle prüfen, zeichnen, testen und legen ihre Karte in die Tabelle. Basis: zwei vorgegebene Wörter auf der Paarkarte und ein Satzanfang. Erweitert: drei eigene Wörter und die Sternaufgaben. Wer nach fünf Minuten noch kein Wort in der Tabelle hat, bekommt die Paarkarte.",
+   "schwierig": "Ein Kind wählt nach dem Zeichenwunsch, etwa „Drache“: Frage 3 gemeinsam sprechen. Lang und kurz werden verwechselt: das Wort übertrieben dehnen und hören, ob es noch klingt. Die Nachbargruppe nennt ein anderes Wort und das Kind ist gekränkt: Der Zettel prüft das Bild, nicht das Zeichentalent."
+  }
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Prüft euer Bild",
+   "s": {
+    "titel": "Prüft euer Anlautbild",
+    "groesse": 13,
+    "lin": "4",
+    "klasse": "3"
+   },
+   "bs": [
+    {
+     "titel": "Die vier Prüffragen",
+     "text": "1. Höre ich am Anfang genau den Laut meines Buchstabens?\n2. Selbstlaut: Klingt er lang?\n3. Mitlaut: Kommt danach gleich ein Selbstlaut?\n4. Nennt jedes Kind das Bild mit demselben Wort?",
+     "stil": "merk",
+     "align": "links",
+     "typ": "kasten"
+    },
+    {
+     "zellen": [
+      [
+       "Mein Wort",
+       "Frage 1",
+       "Frage 2 oder 3",
+       "Frage 4"
+      ],
+      [
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       ""
+      ]
+     ],
+     "zl": 4,
+     "sp": 4,
+     "kopf": true,
+     "zh": 16,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Mein Buchstabe und mein Siegerwort. Es gewinnt, weil …",
+     "loesung": "Beispiel: Dose. Man hört d, danach kommt gleich ein o, und alle nennen es Dose. Bei Drache folgt ein r.",
+     "niveau": 0,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Sprich dein Siegerwort in einer anderen Sprache, die du kennst. Beginnt es dort mit demselben Laut?",
+     "loesung": "Beispiel: Dose heißt auf Englisch can. Das Wort beginnt mit k, nicht mit d.",
+     "niveau": 3,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Stolperbuchstabe: Wähle V, X, Y oder Qu. Suche ein Bild. Was ist schwierig?",
+     "loesung": "Beispiel: V. Bei Vogel klingt es wie f, bei Vase wie w. Ein Bild reicht nicht.",
+     "niveau": 3,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

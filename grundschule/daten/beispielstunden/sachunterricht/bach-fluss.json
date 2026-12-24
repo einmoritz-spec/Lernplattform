@@ -1,20 +1,20 @@
 {
  "thema": "sachunterricht/bach-fluss",
  "titel": "Von der Quelle bis zum Meer: Warum lebt die Forelle oben?",
- "kurz": "Die Kinder legen einen Fluss aus Tüchern, stellen seine Abschnitte vor und erklären, warum sich die Fische unterwegs abwechseln.",
+ "kurz": "Die Kinder legen einen Fluss aus Tüchern, stellen seine Abschnitte vor und erklären, warum die Forelle nicht überall gut leben kann.",
  "klasse": "3",
  "dauer": 45,
  "funktion": "Erarbeitung",
  "plan": {
-  "grobziel": "Beziehungen zwischen Lebewesen im Lebensraum Gewässer beschreiben",
+  "grobziel": "Am Verlauf eines Flusses erklären, warum Fische an bestimmte Lebensbedingungen angepasst sind",
   "grobMeta": {
    "th": [
     "sach",
     "methode"
    ],
    "quelle": {
-    "id": "th15-s-6",
-    "t": "Beziehungen zwischen Lebewesen im Lebensraum Gewässer beschreiben"
+    "id": "th26-s-4",
+    "t": "erkennen, wie ausgewählte Lebewesen an ihren Lebensraum angepasst sind"
    }
   },
   "kinderziel": "Heute finden wir heraus, wie sich ein Fluss verändert und welche Fische wo gut leben.",
@@ -53,7 +53,7 @@
     "diff": {
      "an": true,
      "basis": "mit den Wortkarten der fünf Abschnitte von der Quelle bis zur Mündung",
-     "erw": "ohne Wortkarten und mit Angabe, wo der Bach zum Fluss wird"
+     "erw": "ohne Wortkarten und mit dem Hinweis, dass die Abschnitte ineinander übergehen"
     }
    },
    {
@@ -102,7 +102,7 @@
   "phasen": [
    {
     "phase": "Einstieg",
-    "min": 6,
+    "min": 5,
     "soz": [
      "kl"
     ],
@@ -117,7 +117,11 @@
     "medien": [
      {
       "typ": "frei",
-      "name": "Foto eines Gebirgsbachs und eines breiten Flusses am Bildschirm"
+      "name": "Foto eines Gebirgsbachs (Bildersammlung der App, Bachkaskade)"
+     },
+     {
+      "typ": "frei",
+      "name": "Foto eines breiten, ruhigen Flusses"
      },
      {
       "typ": "frei",
@@ -134,21 +138,27 @@
     ],
     "ort": "Tischgruppen",
     "methoden": [
-     "Gruppenpuzzle"
+     "Aufgaben bearbeiten",
+     "Vormachen"
     ],
     "tz": [
      1
     ],
-    "lehrer": "Teilt vier Gruppen ein, jede erhält eine Flusskarte. Erklärt den Auftrag.\nGeht herum und fragt: „Wie fließt euer Wasser? Was liegt am Grund?“\nReicht schnellen Gruppen die Karte davor zum Vergleichen.",
-    "kinder": "Lesen ihre Karte und klären schwierige Wörter.\nMalen den Grund (Steine, Sand oder Schlamm) auf ein Stück Papier und legen den Fisch dazu.\nÜben, ihren Abschnitt in zwei Sätzen vorzustellen.",
+    "lehrer": "Teilt acht Dreiergruppen ein. Jede Flusskarte gibt es zweimal.\nVerteilt die Rollen: Vorleser, Maler, Sprecher.\nMacht einmal vor, wie man den Grund auf ein Blatt malt und die Karte dazulegt.\nGeht herum und fragt: „Wie fließt euer Wasser? Was liegt am Grund?“\nReicht schnellen Gruppen die Karte davor zum Vergleichen.",
+    "kinder": "Lesen ihre Karte und klären schwierige Wörter.\nMalen den Grund (Steine, Kies, Sand oder Schlamm) und legen die Karte dazu.\nÜben zu dritt zwei Sätze. Der Sprecher sagt sie, die anderen prüfen an der Karte.",
     "medien": [
      {
       "typ": "blatt",
       "ref": "b1"
      },
      {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Satzanfänge"
+     },
+     {
       "typ": "frei",
-      "name": "je Gruppe ein Blatt Papier und Stifte"
+      "name": "je Gruppe ein Blatt A3 und Stifte"
      },
      {
       "typ": "werkz",
@@ -156,15 +166,25 @@
       "name": "Timer"
      }
     ],
-    "kommentar": "Jede Gruppe wird für einen Abschnitt zuständig. So lesen alle nur wenig und erklären es anschließend anderen.",
+    "kommentar": "Jede Gruppe ist für einen Abschnitt zuständig und liest nur wenig, muss es aber an andere weitergeben. Weil es jede Karte zweimal gibt, kann die zweite Gruppe ergänzen und prüfen.",
     "auftrag": [
      "12 Minuten",
      "Lest die Karte, malt den Grund und übt zwei Sätze.",
-     "In der Gruppe: lesen, malen, vorstellen",
-     "Fischfoto und Satzanfänge, Wörterliste an der Tafel",
+     "Zu dritt: Vorleser, Maler, Sprecher",
+     "Satzanfänge, Wörter an der Tafel",
      "Fertig, wenn das Bild da ist und zwei Sätze geübt sind.",
-     "Sagt eure Sätze einmal vor und prüft sie mit der Karte.",
+     "Vergleicht eure Sätze mit der Karte.",
      "Eure Flusskarte und ein Blatt Papier"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Die Gruppe nimmt die Satzanfänge und sagt: „Das Wasser ist …“, „Am Grund liegen …“, „Hier lebt …“."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Die Gruppe bekommt die Karte des Abschnitts davor und sagt zusätzlich: „Anders als weiter oben ist hier …“."
+     }
     ]
    },
    {
@@ -183,27 +203,34 @@
      2,
      3
     ],
-    "lehrer": "Legt ein langes blaues Tuch als Fluss in die Mitte: schmal an einem Ende, breit am anderen.\nBeginnt selbst an der Quelle: „Hier tritt Grundwasser aus dem Boden. Das Wasser ist kühl, Fische leben hier meist noch nicht.“\nRuft dann die Gruppen vom Oberlauf an auf und lässt sie ihr Bild an die passende Stelle legen.\nFragt: „Was verändert sich von oben nach unten?“ und notiert: Oben schnell und kühl, unten langsam und warm. Die Abschnitte gehen ineinander über.",
-    "kinder": "Hören, wie der Fluss an der Quelle beginnt.\nStellen ihren Abschnitt vor und legen ihr Bild an den Fluss.\nNennen Veränderungen: „Unten ist mehr Schlamm“, „Oben ist mehr Sauerstoff“.",
+    "lehrer": "Legt ein langes blaues Tuch als Fluss in die Mitte: schmal an einem Ende, breit am anderen. Legt die fünf Wortkarten ungeordnet daneben.\nBeginnt selbst an der Quelle und liest den Text vor.\nRuft die Abschnitte vom Oberlauf an auf. Die erste Gruppe stellt vor, die zweite ergänzt.\nFragt: „Was verändert sich von oben nach unten?“ und füllt die zwei Spalten an der Tafel.\nFragt: „Wo genau hört der Oberlauf auf?“ Antwort: Es gibt keine scharfe Linie.",
+    "kinder": "Ordnen die Wortkarten am Tuch und begründen die Reihenfolge.\nStellen ihren Abschnitt vor und legen ihr Bild an den Fluss.\nNennen Veränderungen: „Unten ist mehr Schlamm“, „Oben ist mehr Sauerstoff“.\nVermuten: „Man sieht keine Grenze, es wird langsam anders.“",
     "medien": [
      {
       "typ": "frei",
       "name": "ein langes blaues Tuch"
      },
      {
-      "typ": "frei",
-      "name": "Wortkarten der fünf Abschnitte"
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Wortkarten für den Fluss"
      },
      {
-      "typ": "frei",
-      "name": "Tafel mit zwei Spalten Oberlauf und Unterlauf"
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Das sagt die Lehrkraft an der Quelle"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Tafelbild"
      }
     ],
-    "kommentar": "Am liegenden Fluss wird die Reihenfolge sichtbar und die Veränderung als Verlauf erfahrbar, nicht als fünf getrennte Orte."
+    "kommentar": "Am liegenden Fluss wird aus fünf Karten ein Verlauf: Was oben schnell ist, wird nach und nach langsam. Die Tafel sammelt nur die beiden Enden, damit der Gegensatz klar bleibt."
    },
    {
     "phase": "Übung",
-    "min": 8,
+    "min": 9,
     "soz": [
      "ea",
      "pa"
@@ -218,8 +245,8 @@
      3,
      4
     ],
-    "lehrer": "Gibt das Blatt aus und erklärt die Sterne.\nZeigt auf den Fluss in der Mitte als Hilfe und fragt bei den Aufgaben mit zwei und drei Sternen nach: „Was braucht die Forelle?“",
-    "kinder": "Nummerieren die Abschnitte und kreisen die Gegensätze ein.\nBegründen am Beispiel der Forelle und vergleichen mit dem Nachbarkind.",
+    "lehrer": "Gibt das Blatt aus und erklärt die Sterne.\nZeigt auf den Tuchfluss und die Tafel als Hilfe.\nWeist auf den Kasten „Gut zu wissen“ hin und fragt bei Aufgabe 4: „Was braucht die Forelle? Gibt es das unten?“",
+    "kinder": "Nummerieren die Abschnitte und kreisen die Gegensätze ein.\nLesen den Kasten und begründen am Beispiel der Forelle.\nVergleichen mit dem Nachbarkind.",
     "medien": [
      {
       "typ": "blatt",
@@ -227,18 +254,28 @@
      },
      {
       "typ": "frei",
-      "name": "Fluss aus Tüchern als Hilfe"
+      "name": "Tuchfluss und Tafel als Hilfe"
      }
     ],
-    "kommentar": "Die Kinder wenden das neue Wissen erst auf bekannte Merkmale an und dann auf eine Begründung. Wer Unterstützung braucht, schaut auf den gelegten Fluss.",
+    "kommentar": "Die Kinder nutzen das Gehörte erst zum Ordnen und Vergleichen und dann für eine Begründung. Ohne diesen Einzelschritt bliebe offen, wer außer den Sprechern den Zusammenhang hergestellt hat.",
     "auftrag": [
-     "8 Minuten",
-     "Nummeriere die Abschnitte, kreise ein und beantworte eine Sternfrage.",
+     "9 Minuten",
+     "Nummeriere, kreise ein und beantworte so viele Fragen, wie du schaffst.",
      "Zuerst allein, dann mit dem Nachbarkind",
-     "Wortspeicher und der Fluss aus Tüchern",
-     "Fertig, wenn die Abschnitte nummeriert, alle Gegensätze eingekreist und eine Frage beantwortet ist.",
-     "Vergleiche mit dem Nachbarkind und prüfe am Fluss.",
+     "Tuchfluss, Tafel, Kasten auf dem Blatt",
+     "Fertig, wenn Aufgabe 1 bis 3 gelöst sind.",
+     "Vergleiche mit dem Nachbarkind und prüfe an der Tafel.",
      "Blatt „Von der Quelle bis zum Meer“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Aufgaben 1 bis 3. Bei Aufgabe 4 mündlich mit dem Satzanfang „Im Unterlauf ist es für sie zu …“."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Aufgaben 1 bis 5 schriftlich. Bei Aufgabe 5 den Unterschied zwischen Forelle und Karpfen nennen."
+     }
     ]
    },
    {
@@ -255,8 +292,8 @@
     "tz": [
      4
     ],
-    "lehrer": "Zeigt wieder die beiden Fotos und fragt: „Wo würdest du eine Forelle suchen, und warum?“\nLässt jedes Kind auf der Zielscheibe einschätzen: „Ich kann erklären, wie sich ein Fluss verändert.“",
-    "kinder": "Antworten in einem Satz, zum Beispiel „Oben, weil das Wasser dort kühl ist und viel Sauerstoff hat.“\nSetzen einen Punkt auf die Zielscheibe.",
+    "lehrer": "Zeigt wieder die beiden Fotos und fragt: „Wo würdest du eine Forelle suchen, und warum?“\nLässt zwei Kinder widersprechen oder ergänzen: „Könnte sie auch ein Stück weiter unten leben?“\nLässt jedes Kind auf der Zielscheibe einschätzen: „Ich kann erklären, warum die Forelle nicht überall lebt.“",
+    "kinder": "Antworten in einem Satz mit „weil“, zum Beispiel „Oben, weil das Wasser dort kühl ist und viel Sauerstoff hat.“\nÜberlegen, dass die Grenze nicht scharf ist.\nSetzen einen Punkt auf die Zielscheibe.",
     "medien": [
      {
       "typ": "frei",
@@ -265,14 +302,19 @@
      {
       "typ": "frei",
       "name": "Zielscheibe an der Tafel"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Tafelbild"
      }
     ],
-    "kommentar": "Die Antwort verlangt genau die Begründung aus dem Ziel. Die Zielscheibe zeigt, wer in der nächsten Stunde noch den Fluss als Hilfe braucht."
+    "kommentar": "Die Anfangsfrage wird mit den neuen Merkmalen beantwortet. Die Zielscheibe zeigt, wer beim nächsten Mal noch den Tuchfluss als Hilfe braucht."
    }
   ],
-  "material": "Flusskarten (einmal ausschneiden), Wortkarten Quelle, Oberlauf, Mittellauf, Unterlauf, Mündung, ein langes blaues Tuch, je Gruppe ein Blatt Papier und Stifte\nFoto eines Gebirgsbachs und eines ruhigen Flusses, Arbeitsblatt für jedes Kind, Zielscheibe, Timer",
-  "notizen": "Didaktischer Schwerpunkt\n– Im Mittelpunkt steht die Veränderung: Unterwegs werden Strömung, Temperatur, Sauerstoff und Grund anders, und damit auch die Fische.\n– Die Abschnitte gehen ineinander über. Nach einer genauen Breite für „Fluss“ wird nicht gefragt.\n– Gebirgsbach, Hochwasser und Wanderfische sind eigene Stunden.\n\nDifferenzierung\n– Basis: Fischfotos, Satzanfänge, Wortkarten und der gelegte Fluss.\n– Erweitert: Vergleich zweier Abschnitte und die Frage, warum dem Karpfen der Unterlauf reicht.\n– Sprache: Strömung, Mündung und Sauerstoff stehen mit Zeichnung an der Tafel.\n\nWenn die Zeit knapp wird\n– In der Übung reichen Nummerieren und Einkreisen, die Sternfrage wird in der nächsten Stunde besprochen.",
-  "sachanalyse": "Ein Fluss verändert sich\n– Von der Quelle bis zur Mündung ändern sich Sauerstoff, Wassermenge, Gefälle, Fließgeschwindigkeit und Boden; das bestimmt, wer wo lebt [[tpw 24]]\n– An der Quelle ist das Wasser deutlich kälter als im Unterlauf [[tpw 24]]\n– Quellwasser ist Grundwasser, das an die Oberfläche tritt [[tpw 26]]\n– In der Quellregion leben meist noch keine Fische [[tpw 24]] [[tpw 26–27]]\n– Oberlauf: schnell, kühl, sauerstoffreich, Steine und Kies, Forelle; Unterlauf: träge, Sand und Schlamm, weniger Sauerstoff, mehr Pflanzen [[gwf 48–49]]\n– Der Übergang vom Bach zum Fluss ist fließend [[tpw 26]]\n\nFische und ihre Regionen\n– Fischregionen heißen nach dem Leitfisch: Forellen-, Äschen-, Barben-, Brachsen- und Kaulbarsch-/Flunderregion [[tpw 24]]\n– Die Grenzen sind fließend, viele Fischarten besiedeln mehrere Abschnitte [[tpw 24]]\n– Bachforellen brauchen 7 bis 8 mg Sauerstoff je Liter und nie über 20 °C; Karpfen kommen mit 4 bis 5 mg zurecht [[tpw 9]]\n– Die Bachforelle ist spindelförmig und gut an starke Strömung angepasst [[tpw 27–28]]\n– Durch Reibung fließt das Wasser am Boden und am Rand langsamer als an der Oberfläche und in der Mitte [[tpw 29]]\n– Wehre und Staustufen versperren wandernden Fischen den Weg zu den Laichplätzen [[tpw 25–26]]",
+  "material": "1 langes blaues Tuch (etwa 3 m)\n2 Fotos zum Zeigen\n8 Blätter A3 und Stifte für die Gruppen\nArbeitsblatt für jedes Kind, Timer",
+  "notizen": "Plan B\n– Zeit knapp: In der Übung reichen Aufgabe 1 bis 3, die Forellenfrage wird mündlich in der Reflexion beantwortet.\n– Kein langes Tuch: den Fluss mit zwei Schnüren legen.\nErwartete Ergebnisse\n– Reihenfolge: Quelle, Oberlauf, Mittellauf, Unterlauf, Mündung.\n– Forelle: Im Unterlauf ist es ihr im Sommer zu warm und es gibt zu wenig Sauerstoff. Einzelne Forellen können auch in Nachbarabschnitten vorkommen.\n– Karpfen: Er kommt mit weniger Sauerstoff zurecht.\nOrganisation\n– Nach genauer Breite von Bach oder Fluss wird nicht gefragt.",
+  "sachanalyse": "Ein Fluss verändert sich\n– Von der Quelle bis zur Mündung ändern sich Sauerstoff, Wassermenge, Gefälle, Fließgeschwindigkeit und Boden; das bestimmt, wer wo lebt [[tpw 24]]\n– An der Quelle ist das Wasser deutlich kälter als im Unterlauf [[tpw 24]]\n– Quellwasser ist Grundwasser, das an die Oberfläche tritt [[tpw 26]]\n– In der Quellregion leben meist noch keine Fische [[tpw 24]] [[tpw 26–27]]\n– Oberlauf: schnell, kühl, sauerstoffreich, Steine und Kies, Forelle; Unterlauf: träge, Sand und Schlamm, weniger Sauerstoff, mehr Pflanzen [[gwf 48–49]]\n– Der Übergang vom Bach zum Fluss ist fließend [[tpw 26]]\n\nFische und ihre Regionen\n– Fischregionen heißen nach dem Leitfisch: Forellen-, Äschen-, Barben-, Brachsen- und Kaulbarsch-/Flunderregion [[tpw 24]]\n– Die Grenzen sind fließend, viele Fischarten besiedeln mehrere Abschnitte [[tpw 24]]\n– Bachforellen brauchen 7 bis 8 mg Sauerstoff je Liter und nie über 20 °C; Karpfen kommen mit 4 bis 5 mg zurecht [[tpw 9]]\n– Die Bachforelle ist spindelförmig und gut an starke Strömung angepasst [[tpw 27–28]]\n– Durch Reibung fließt das Wasser am Boden und am Rand langsamer als an der Oberfläche und in der Mitte [[tpw 29]]",
   "lernvoraussetzungen": "Die Kinder kennen Bach und Fluss aus der Umgebung und wissen, dass Fische im Wasser atmen. Kurze Sachtexte in der Gruppe zu lesen und ein Ergebnis vorzustellen ist bekannt, der Vergleich nach mehreren Merkmalen wird angeleitet.",
   "lv": {
    "vw": [
@@ -332,6 +374,163 @@
    "Der Schüler kann am Fluss aus Tüchern in der richtigen Reihenfolge die Abschnitte von der Quelle bis zur Mündung ordnen.",
    "Der Schüler kann mit Hilfe der Flusskarten an mindestens drei Merkmalen den Oberlauf mit dem Unterlauf vergleichen.",
    "Der Schüler kann am Beispiel der Bachforelle mit zwei Merkmalen des Wassers begründen, warum ein Fisch nicht in jedem Abschnitt gut leben kann."
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Wortkarten für den Fluss",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Quelle",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Oberlauf",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Mittellauf",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Unterlauf",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Mündung",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Satzanfänge",
+    "art": "karten",
+    "gr": "streifen",
+    "stufe": "basis",
+    "saetze": 8,
+    "liste": [
+     {
+      "v": "Das Wasser ist …",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Am Grund liegen …",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Hier lebt …",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Das sagt die Lehrkraft an der Quelle",
+    "art": "text",
+    "text": "Hier beginnt unser Fluss. Das Wasser kommt aus dem Boden.\nEs ist Grundwasser, das an die Oberfläche tritt.\nIm Sommer und im Winter ist es fast gleich kühl.\nFische leben hier meist noch nicht."
+   },
+   {
+    "id": "k5",
+    "name": "Wo sind wir? (erfundene Messungen)",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 12,
+    "liste": [
+     {
+      "v": "Ort A: Das Wasser schießt über Steine. Es ist kühl, auch im Sommer.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Ort B: Das Wasser schleicht. Es ist trüb. Am Grund liegt Schlamm.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Ort C: Es fließt noch zügig. Kies und Sand bleiben liegen.",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Lebt die Forelle überall im Fluss?\n\nOberlauf | Unterlauf\nschnell | träge\nkühl | warm im Sommer\nviel Sauerstoff | weniger Sauerstoff\nSteine und Kies | Sand und Schlamm\nForelle | Karpfen\n\nDie Abschnitte gehen ineinander über."
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Wo sind wir?",
+   "min": 6,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Aufgaben bearbeiten",
+    "Think-Pair-Share"
+   ],
+   "tz": [
+    3,
+    4
+   ],
+   "lehrer": "Gibt jedem Paar die drei Karten mit erfundenen Messungen: „Ein Forscher hat sein Schild verloren. Wo war er? Könnte dort eine Bachforelle leben?“\nFragt zu Ort C: „Seid ihr ganz sicher?“",
+   "kinder": "Legen die Karten an den Tuchfluss: A Oberlauf, B Unterlauf, C Mittellauf.\nBegründen mit zwei Merkmalen.\nSagen zu C: „Das liegt dazwischen. Vielleicht ist es noch nah am Oberlauf.“",
+   "medien": [
+    {
+     "typ": "karten",
+     "ref": "k5",
+     "name": "Wo sind wir? (erfundene Messungen)"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn das Blatt früh fertig ist. Die Kinder schließen jetzt rückwärts vom Merkmal auf den Ort und merken an Ort C, dass ein Übergang keine eindeutige Zuordnung erlaubt."
+  },
+  "dida": {
+   "exemplar": "Der Weg der Forelle steht für die Frage, warum ein Lebewesen an manchen Orten leben kann und an anderen nicht. Bedingungen wie Strömung, Temperatur und Sauerstoff hängen am Ort, und das Tier braucht eine bestimmte Mischung davon. Dasselbe Denken lässt sich später auf Wald, Wiese oder Teich anwenden.",
+   "gegenwart": "Kinder dieser Klasse stehen an Bächen und Flüssen, werfen Stöcke hinein und sehen Fische oder Angler. Dass der schmale schnelle Bach und der breite ruhige Fluss dasselbe Gewässer an verschiedenen Stellen sein können, liegt nicht auf der Hand. Genau diese Verbindung stellt die Stunde her.",
+   "zukunft": "Wer die Abschnitte als Verlauf mit veränderlichen Bedingungen sieht, kann später Gewässergüte, Staustufen und Hochwasser einordnen. Auch die Frage, warum der Schutz einer Art den Schutz ihres Lebensraums verlangt, baut darauf auf.",
+   "struktur": "Mit dem Gefälle hängt die Strömung zusammen, mit der Strömung das, was am Grund liegen bleibt. Unten ist das Wasser im Sommer wärmer und enthält weniger Sauerstoff. Welcher Fisch wo seinen Schwerpunkt hat, folgt aus diesen Bedingungen, ohne scharfe Grenzen.",
+   "zugang": "Zwei Fotos, die nicht nach demselben Gewässer aussehen, machen fragwürdig, was „ein Fluss“ ist. Der Tuchfluss am Boden gibt der unsichtbaren Veränderung eine Länge, an der man entlanggehen und zeigen kann. Die Forelle ist eine Figur, für die man die Bedingungen prüfen kann.",
+   "bildung": "Bildungsinhalt ist, dass Lebewesen und ihr Lebensraum zusammenpassen müssen und dass sich dieser Raum entlang eines Flusses ändert. Die Kinder erfahren, dass sie eine Aussage über ein Tier mit Eigenschaften seines Ortes begründen können statt mit Vermutungen über seine Vorlieben.",
+   "reduktion": "Aus fünf Fischregionen werden vier Abschnitte und die Quelle, weil Leitfischnamen wie Äsche und Kaulbarsch mehr Gedächtnis als Einsicht fordern. Zahlen zu Sauerstoff und Temperatur bleiben weg, es heißt „viel“ und „weniger“. Die Grenzen werden als fließend benannt, deshalb bleibt die Vereinfachung richtig. Wehre, Hochwasser und Gewässergüte fehlen bewusst.",
+   "lernaufgabe": "„Lebt die Forelle überall im Fluss? Findet heraus, was sich unterwegs ändert, und begründet eure Antwort.“ Die Frage lässt sich nicht aus einem einzigen Satz einer Karte ablesen. Die Kinder müssen den eigenen Abschnitt mit den anderen vergleichen und das Ergebnis auf das Tier beziehen.",
+   "methodik": "Kleine Gruppen lesen je einen kurzen Abschnitt, damit in acht Minuten alle vier Texte in der Klasse sind und jedes Kind eine Aufgabe hat. Erst danach wird am Tuch geordnet: Die Reihenfolge entsteht aus den Merkmalen und nicht aus einer vorgegebenen Abbildung. Das Blatt folgt nach dem gemeinsamen Bild, weil der Vergleich Oberlauf und Unterlauf beide Texte braucht.",
+   "diff": "Alle stellen mit ihrer Gruppe einen Abschnitt vor, nummerieren und kreisen ein. Basis hat Satzanfänge, die Wortkarten am Tuch und beantwortet die Forellenfrage mündlich. Erweitert vergleicht mit dem Abschnitt davor und schreibt auch die Frage zum Karpfen. Wer beim Lesen der Karte nach zwei Minuten noch beim ersten Satz ist, bekommt den Text vorgelesen.",
+   "schwierig": "Kinder halten die Abschnitte für getrennte Gewässer: am Tuch mit dem Finger von oben nach unten fahren und fragen, wo man aussteigen müsste. Sie meinen, die Forelle „mag“ kein warmes Wasser: auf den Sauerstoff zurückführen. Die Mündung mit Salzwasser gilt nur für Flüsse, die ins Meer fließen, das wird beim Vorstellen dazugesagt.",
+   "momente": "Beim Vorstellen: Liest das Kind nur vor oder zeigt es am Bild, was es meint? Am Tuch: Begründet jemand die Reihenfolge mit Gefälle oder Strömung oder nur mit „schmal und breit“? Bei Aufgabe 4: Nennt die Antwort eine Eigenschaft des Wassers und verbindet sie mit der Forelle?"
+  },
+  "vorher": [
+   {
+    "t": "Flusskarten (Blatt b1) zweimal drucken und in acht Karten schneiden",
+    "tage": 1
+   },
+   {
+    "t": "Wortkarten, Satzanfänge und Messkarten drucken und schneiden",
+    "tage": 1
+   },
+   {
+    "t": "Zwei Fotos (Gebirgsbach, ruhiger Fluss) am Bildschirm bereitlegen",
+    "tage": 1
+   },
+   {
+    "t": "Platz für das Flusstuch frei räumen, Zielscheibe anzeichnen",
+    "tage": 0
+   }
   ]
  },
  "blaetter": [
@@ -340,11 +539,13 @@
    "name": "Flusskarten: Vier Abschnitte",
    "s": {
     "titel": "Flusskarten: Von der Quelle bis zur Mündung",
-    "groesse": 14
+    "groesse": 14,
+    "klasse": "3",
+    "lin": "3"
    },
    "bs": [
     {
-     "karten": "der Oberlauf | Schnelles, kühles Wasser mit viel Sauerstoff über Steinen und Kies. Hier lebt die Forelle. | bilder/sachunterricht/tpw/fische/bachforelle.webp | Foto: Frank Hecker\nder Mittellauf | Die Strömung lässt nach. Kies und Sand lagern sich ab. Barbe und Brachsen fressen Insektenlarven. | bilder/sachunterricht/tpw/fische/barbe.webp | Foto: Frank Hecker\nder Unterlauf | Träges Wasser, Sand und Schlamm, weniger Sauerstoff, mehr Pflanzen. Hier leben Karpfen und Aal. | bilder/sachunterricht/tpw/fische/karpfen.webp | Foto: Frank Hecker\ndie Mündung | Breit, langsam, trüb, manchmal etwas salzig. Hier lebt die Flunder. | bilder/sachunterricht/tpw/fische/flunder.webp | Foto: Frank Hecker",
+     "karten": "der Oberlauf | Schnelles, kühles Wasser mit viel Sauerstoff über Steinen und Kies. Hier lebt die Forelle. | bilder/sachunterricht/tpw/fische/bachforelle.webp | Foto: Frank Hecker\nder Mittellauf | Die Strömung lässt nach. Kies und Sand lagern sich ab. Barbe und Brachsen fressen Insektenlarven. | bilder/sachunterricht/tpw/fische/barbe.webp | Foto: Frank Hecker\nder Unterlauf | Träges Wasser, Sand und Schlamm, weniger Sauerstoff, mehr Pflanzen. Im Sommer warm. Hier leben Karpfen und Aal. | bilder/sachunterricht/tpw/fische/karpfen.webp | Foto: Frank Hecker\ndie Mündung | Breit, langsam, trüb, manchmal etwas salzig. Hier lebt die Flunder. | bilder/sachunterricht/tpw/fische/flunder.webp | Foto: Frank Hecker",
      "inhalt": "alles",
      "proSeite": "4",
      "artikel": false,
@@ -360,7 +561,8 @@
    "s": {
     "titel": "Von der Quelle bis zum Meer",
     "groesse": 13,
-    "lin": "4"
+    "lin": "4",
+    "klasse": "3"
    },
    "bs": [
     {
@@ -446,18 +648,6 @@
      "lin": "4",
      "nrFeld": "frei",
      "typ": "flusslauf",
-     "dreh": [
-      false,
-      true,
-      false,
-      true,
-      false,
-      false,
-      true,
-      false,
-      false,
-      true
-     ],
      "mix": [
       0.5,
       0.5,
@@ -508,6 +698,13 @@
      "z": 1,
      "lin": "",
      "typ": "aufgabe"
+    },
+    {
+     "titel": "Gut zu wissen",
+     "text": "Die Bachforelle braucht kühles Wasser mit viel Sauerstoff. Der Karpfen kommt auch mit weniger Sauerstoff aus.",
+     "stil": "info",
+     "align": "links",
+     "typ": "kasten"
     },
     {
      "anw": "Warum geht es einer Bachforelle im Unterlauf schlecht?",

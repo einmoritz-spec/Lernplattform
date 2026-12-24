@@ -1,0 +1,764 @@
+{
+ "thema": "deutsch/medien",
+ "titel": "Bremer Stadtmusikanten: lesen, hören oder sehen?",
+ "kurz": "Die Kinder erleben eine Märchenszene vorgelesen, als Hörspiel und als Film und vergleichen, was sie sich jedes Mal selbst ausdenken.",
+ "klasse": "2",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "quellenThemen": [
+  "deutsch/maerchen"
+ ],
+ "plan": {
+  "grobziel": "Analoge und digitale Medienformate an derselben Szene unterscheiden und ihre Merkmale benennen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "kb": "Sich mit Texten und anderen Medien auseinandersetzen",
+   "quelle": {
+    "id": "th26-d-medienangebot",
+    "t": "analoge und digitale Text- und Medienformate unterscheiden und zweckgerecht verwenden"
+   }
+  },
+  "grobziel2": "Vorgelesene, gehörte und gesehene Fassungen einer Szene verstehen und vergleichen",
+  "grobMeta2": {
+   "th": [
+    "sach"
+   ],
+   "kb": "Zuhören",
+   "quelle": {
+    "id": "th26-d-6",
+    "t": "einfache, auch medial präsentierte Hörtexte bzw. Hör-Sehtexte"
+   }
+  },
+  "kinderziel": "Heute hören und sehen wir dieselbe Geschichte und finden heraus, was wir uns selbst ausdenken.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "an der Räuberhaus-Szene",
+     "mass": "richtig",
+     "inhalt": "Buch, Hörspiel und Film",
+     "op": "unterscheiden"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "kb": "Sich mit Texten und anderen Medien auseinandersetzen",
+    "diff": {
+     "an": true,
+     "basis": "mit den sechs eindeutigen Karten und den Zeichenkarten Auge, Ohr und Kopf",
+     "erw": "mit allen neun Karten, auch den drei, die zu zwei Medien passen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "nach dem Zuhören",
+     "mass": "mit eigenen Einzelheiten",
+     "inhalt": "den Räuberhauptmann",
+     "op": "zeichnen"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "II",
+    "kb": "Zuhören",
+    "diff": {
+     "an": true,
+     "basis": "mit zwei Fragen nach Hut und Gesicht als Hilfe",
+     "erw": "mit zwei Einzelheiten, die aus dem Gehörten stammen oder selbst ausgedacht sind"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Vergleich mit dem Filmausschnitt",
+     "mass": "mit einem Beispiel",
+     "inhalt": "Gemeinsames und Verschiedenes",
+     "op": "benennen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "kb": "Sich mit Texten und anderen Medien auseinandersetzen",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Im Film …, im Hörspiel …“",
+     "erw": "mit einer Stelle, die der Film hinzufügt oder weglässt, und einer Vermutung zum Grund"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "in der Ecke des gewählten Mediums",
+     "mass": "mit einem Grund",
+     "inhalt": "die eigene Wahl für einen Zuhörer",
+     "op": "begründen"
+    },
+    "th": [
+     "sach",
+     "selbst",
+     "sozial"
+    ],
+    "ab": "III",
+    "kb": "Sich mit Texten und anderen Medien auseinandersetzen",
+    "diff": {
+     "an": true,
+     "basis": "mit „Ich nehme …, weil …“",
+     "erw": "mit einem Gegengrund, der für ein anderes Medium spricht"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Die Geschichte hat viele Kleider",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Erzählen",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Legt ein Buch, ein Gerät zum Abspielen und ein Tablet in die Mitte.\nFragt: „Kennt jemand die Bremer Stadtmusikanten? Von wo?“\nZeigt auf die drei Dinge: „Eine Geschichte, drei Wege. Was ist gleich, was ist anders?“\nSchreibt Buch, Hörspiel, Film mit den Zeichen Auge, Ohr und Kopf an.\nSagt: „Heute erleben wir dieselbe Szene dreimal und finden heraus, wer uns was zeigt.“",
+    "kinder": "Nennen, was sie kennen, etwa „Aus dem Buch“, „Als Film“.\nVermuten Unterschiede, zum Beispiel „Im Film bewegen sich die Tiere“.\nOrdnen die Zeichen zu: Auge zum Film, Ohr zum Hörspiel.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 Buch, 1 Abspielgerät, 1 Tablet"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Zeichenkarten Auge, Ohr, Kopf"
+     }
+    ],
+    "kommentar": "Das Vorwissen aus verschiedenen Medien wird sichtbar, bevor verglichen wird. Die drei Zeichen geben Kindern, die wenig lesen, eine Sprache.",
+    "kommentarAp": "Alle kennen etwas von Geschichten aus dem Alltag und dürfen erzählen. Wer die Bremer nicht kennt, ist nicht im Nachteil."
+   },
+   {
+    "phase": "Erste Runde: Vorlesen",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Vorlesen",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Zeigt ein Bild, auf dem die vier Tiere übereinander stehen, aber keine Räuber.\nSagt: „Hört zu. Wie sieht für euch der Räuberhauptmann aus?“\nLiest die Szene von der Karte vor, mit Pause nach „aßen“.\nTeilt das Blatt aus: „Wie sah der Räuber aus? Wer hat dir das gesagt? Kreuze in der ersten Zeile an. Du darfst auch zwei Kreuze machen.“\nLässt zwei Kinder erklären.",
+    "kinder": "Hören zu und schauen auf das Bild.\nKreuzen in der Zeile „Vorlesen“ Auge, Ohr oder Kopf an.\nSagen etwa: „Ich habe ihn mir selbst ausgedacht.“",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Vorlesetext"
+     },
+     {
+      "typ": "frei",
+      "name": "Bild mit den vier Tieren"
+     }
+    ],
+    "kommentar": "Das Bild zeigt nur die Tiere. Den Räuber muss jedes Kind selbst bauen, das erleben die Kinder beim Ankreuzen.",
+    "kommentarAp": "Vorlesen schafft Ruhe und Nähe. Das Ankreuzen verlangt kein Schreiben und gelingt jedem.",
+    "auftrag": [
+     "3 Minuten",
+     "Kreuze an, wer dir das Aussehen verraten hat.",
+     "Allein",
+     "Zeichen Auge, Ohr, Kopf",
+     "Fertig, wenn in der ersten Zeile ein Kreuz steht.",
+     "Zeig deinem Nachbarn dein Kreuz und sag warum.",
+     "Erste Zeile ankreuzen"
+    ]
+   },
+   {
+    "phase": "Zweite Runde: Nur hören",
+    "min": 16,
+    "soz": [
+     "kl",
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerinterview"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Sagt: „Jetzt kommt dieselbe Szene nur für die Ohren. Schließt die Augen.“ Spielt die Hörfassung (höchstens 3 Minuten).\nBittet: „Malt den Räuberhauptmann so, wie ihr ihn gehört habt, in den Rahmen.“\nFragt beim Herumgehen: „Was davon stand im Hörspiel, was hast du dir ausgedacht?“\nLässt das zweite Kreuz setzen und die Bilder zu zweit ansehen.",
+    "kinder": "Hören mit geschlossenen Augen.\nZeichnen den Hauptmann, jedes Bild anders.\nErzählen, etwa: „Die tiefe Stimme hat mich an einen Bart denken lassen.“\nZeigen sich die Bilder und nennen Unterschiede.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "Hörfassung der Räuberhaus-Szene"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Das Zeichnen hält die innere Vorstellung fest, bevor ein Film sie überschreibt. Die Verschiedenheit der Bilder ist der Beleg.",
+    "kommentarAp": "Kein Bild ist falsch. Alle zeigen ihr Ergebnis nur einem Partnerkind, das nimmt die Scheu.",
+    "auftrag": [
+     "9 Minuten",
+     "Male den Räuberhauptmann, wie du ihn dir vorstellst.",
+     "Allein, dann zu zweit",
+     "Fragen nach Hut und Gesicht",
+     "Fertig, wenn Hauptmann und zweites Kreuz da sind.",
+     "Zeig dein Bild und sag, was davon du gehört hast.",
+     "Mein Räuberbild"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Zeichnet nach den zwei Fragen „Welchen Hut?“ und „Was für ein Gesicht?“."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Zeichnet zwei Einzelheiten und sagt dem Partnerkind, welche aus dem Gehörten stammt und welche ausgedacht ist."
+     }
+    ]
+   },
+   {
+    "phase": "Dritte Runde: Der Film",
+    "min": 14,
+    "soz": [
+     "kl",
+     "pa"
+    ],
+    "ort": "Kinositz",
+    "methoden": [
+     "Beobachten",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Gibt den Beobachtungsauftrag: „Sieht der Räuber so aus wie deiner? Was kommt dazu, was fehlt?“\nZeigt den Filmausschnitt (höchstens 3 Minuten) zweimal.\nLässt das dritte Kreuz setzen und zu zweit mit dem eigenen Bild vergleichen.\nSammelt an der Tafel: gleich und anders.\nFragt: „Wer hat jetzt entschieden, wie der Räuber aussieht?“",
+    "kinder": "Sehen den Ausschnitt mit dem Auftrag an.\nVergleichen: „Meiner hatte keinen Hut.“\nFinden Hinzugefügtes und Weggelassenes, etwa Musik oder ein fehlendes Wort des Erzählers.\nAntworten: „Der Film. Er zeigt ihn schon fertig.“",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "Filmausschnitt der Räuberhaus-Szene, Bildschirm"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Der Vergleich mit dem eigenen Bild zeigt, dass der Film eine Vorstellung fertig liefert, die man vorher selbst erzeugen musste.",
+    "kommentarAp": "Auch wer nicht malen wollte, kann vergleichen und erzählen. Niemandes Bild gilt als das richtige."
+   },
+   {
+    "phase": "Bewegungspause: Geräusch oder Bild",
+    "min": 4,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Bewegungspause"
+    ],
+    "tz": [],
+    "lehrer": "Ruft „Ohr!“ oder „Auge!“: Bei Ohr machen alle das Tier als Geräusch nach, bei Auge als Bewegung ohne Ton.\nNennt nacheinander Esel, Hund, Katze, Hahn.",
+    "kinder": "Schreien, bellen, miauen und krähen oder stellen die Tiere stumm dar.",
+    "medien": [],
+    "kommentar": "Die Kinder bewegen sich und spüren den Unterschied zwischen Hörbarem und Sichtbarem.",
+    "kommentarAp": "Gemeinsames Lärmen und Stillsein entspannt und macht Spaß."
+   },
+   {
+    "phase": "Das Drei-Spalten-Plakat",
+    "min": 18,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Präsentation"
+    ],
+    "tz": [
+     1,
+     3
+    ],
+    "lehrer": "Gibt jeder Vierergruppe ein A2-Plakat mit den Spalten Buch, Hörspiel, Film, neun Karten und Kleber. Je zwei Kinder bekommen einen Stapel.\nSagt: „Legt erst, klebt erst, wenn alle einverstanden sind. Passt eine Karte zu zwei Spalten, legt sie auf den Strich dazwischen.“\nFragt an den Tischen: „Kann man beim Film auch zurückblättern? Was kann man stattdessen tun?“\nLässt zwei Gruppen ihr Plakat vorstellen.",
+    "kinder": "Lesen die eigenen Karten vor, ordnen sie und begründen, zum Beispiel: „Den Hahn höre ich beim Hörspiel und beim Film.“\nKleben erst, wenn alle einverstanden sind.\nSchreiben unter jede Spalte einen kurzen Satz, zum Beispiel „Im Buch kann ich blättern.“\nZwei Gruppen stellen vor, die anderen ergänzen.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Merkmalkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Zeichenkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Forscherkarte"
+     },
+     {
+      "typ": "frei",
+      "name": "je Gruppe 1 A2-Plakat, Kleber, Filzstifte"
+     },
+     {
+      "typ": "karten",
+      "ref": "k8",
+      "name": "Lösung"
+     }
+    ],
+    "kommentar": "Die Karten bündeln die Merkmale. Die Sonderplätze verhindern, dass jedes Merkmal nur einem Medium zugeschrieben wird.",
+    "kommentarAp": "Legen vor Kleben lässt alle mitreden und Fehler verbessern. Wer früher fertig ist, schreibt einen zweiten Satz oder malt die Zeichen dazu.",
+    "auftrag": [
+     "12 Minuten",
+     "Ordne die Karten in die Spalten Buch, Hörspiel und Film.",
+     "In der Vierergruppe",
+     "Zeichen Auge, Ohr, Kopf",
+     "Fertig, wenn alle neun Karten liegen und drei Sätze stehen.",
+     "Eine Gruppe liest vor, die andere prüft mit ihrem Plakat.",
+     "Plakat legen und kleben"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Zwei Kinder ordnen die sechs Karten zu, die in eine Spalte passen: stilles Bild, zurückblättern, Buchstaben, bewegte Bilder, Augen zu, den Räuber sehen. Zu jeder sagen sie einen Satz."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Zwei Kinder ordnen die drei Karten, die auf einen Strich gehören: Hahn, Stimmen, selbst ausdenken. Danach prüfen sie mit der Forscherkarte, was der Film dazugetan oder weggelassen hat."
+     }
+    ]
+   },
+   {
+    "phase": "Drei Ecken: Womit zeigst du es?",
+    "min": 12,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Unterrichtsgespräch",
+     "Partnerinterview"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Stellt in drei Ecken die drei Schilder Buch, Hörspiel, Film.\nNennt nacheinander: „Du zeigst die Geschichte deiner Oma, die nicht gut sieht“, „einem Kind auf langer Autofahrt“, „dir selbst vor dem Schlafen“.\nLässt jedes Mal aufstehen und in der Ecke zu zweit den Grund sagen.\nRuft aus jeder Ecke ein Kind und fragt: „Spricht auch etwas dagegen?“\nLässt zum Schluss am Platz den Satz zur Oma auf das Räuberblatt schreiben.",
+    "kinder": "Wählen eine Ecke und sagen dem Partner den Grund.\nNennen Gründe, etwa: „Die Oma kann beim Hörspiel zuhören.“\nWechseln bei der nächsten Frage, wenn sie anders denken.\nSchreiben ihre Wahl zur Oma mit Grund auf.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "karten",
+      "ref": "k6",
+      "name": "Eckenschilder"
+     }
+    ],
+    "kommentar": "Die Wahl ist an eine Person und eine Lage gebunden. So wird aus Merkmalswissen ein Urteil, das begründet werden muss.",
+    "kommentarAp": "Jeder Platz im Raum ist eine Meinung. Umentscheiden nach guten Gründen gilt als klug."
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Smileys"
+    ],
+    "tz": [
+     1,
+     4
+    ],
+    "lehrer": "Zeigt drei Kinderbilder vom Räuberhauptmann und fragt: „Warum sehen sie verschieden aus?“\nFragt: „Wo bekommst du heute eine Geschichte, die dir viel zum Ausdenken lässt?“\nSammelt die Plakate und lässt mit dem Smiley zeigen: „Ich kann sagen, was beim Hören anders ist als beim Sehen.“",
+    "kinder": "Antworten: „Weil jeder sich ihn selbst gedacht hat.“\nNennen Buch oder Hörspiel.\nZeigen den passenden Smiley.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "3 Räuberbilder, Plakate"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Zeichenkarten"
+     }
+    ],
+    "kommentar": "Die eigenen Bilder führen zum Kern zurück: Was nicht gezeigt wird, denkt man sich selbst.",
+    "kommentarAp": "Die gezeigten Bilder werden nur mit Zustimmung der Malenden gezeigt."
+   }
+  ],
+  "material": "1 Buch, 1 Abspielgerät, 1 Tablet zum Zeigen\n1 Bild mit den vier Tieren ohne Räuber\nHörfassung und Filmausschnitt der Räuberhaus-Szene, Lautsprecher, Bildschirm\n24 Blätter, Buntstifte\n6 A2-Plakate mit den Spalten Buch, Hörspiel, Film, 6 Klebestifte, Filzstifte",
+  "notizen": "Plan B\n– Fehlt der Film, liest die Lehrkraft die Szene ein zweites Mal und zeigt Bilder aus zwei Bilderbüchern. Verglichen wird dann Bild gegen Ohr.\n– Fehlt die Hörfassung, lesen zwei Erwachsene mit verteilten Rollen hinter einer Tafel.\n– Wird die Zeit knapp, wird der Film nur einmal gezeigt, die Plakatsätze entfallen und in den Ecken gibt es nur zwei Fragen.\n\nErwartete Ergebnisse\n– Verschiedene Räuberbilder, ein geordnetes Plakat, ein Satz mit „weil“ zur Oma.\n– Die Verfilmung darf vom Vorlesetext abweichen. Genau diese Abweichungen nutzt die Klasse.\n\nSicherheit\n– Beim Film auf die Lautstärke achten. Wege zu den Ecken frei räumen.\n\nOrganisation\n– Erst hören und zeichnen, dann der Film.\n– Räuberbilder werden nur mit Zustimmung gezeigt.",
+  "sachanalyse": "Eine Geschichte in verschiedenen Medien\n– Hörspiele, Hörbücher und Erklärvideos sind ebenso Texte des Deutschunterrichts wie Geschriebenes [[kmkdp22 18]]\n– Kinder vergleichen, wie zum Beispiel ein Märchen als Buch und als Film erzählt wird [[kmkdp22 19]]\n– Zu den Gestaltungsmitteln zählen Wort, Ton, Bild und Abbildung [[lpdlsa26 30]]\n– Viele Kinder kennen Geschichten schon als Bilderbuch, vom Vorlesen, als Hörspiel oder aus dem Fernsehen [[lpdth26 26]]\n– Von ihren Erfahrungen mit digitalen Formaten erzählen Kinder und bewerten sie kritisch [[kmkdp22 19]]\nInnere Bilder\n– Beim selbst gehörten oder gelesenen Märchen baut das Kind in seinem Tempo innere Bilder auf, die stärker sein eigenes Werk werden [[richter05 113]]\n– Immer mehr Kinder begegnen Märchen zuerst im Film, der Unterricht soll deshalb das literarische Märchen in den Mittelpunkt stellen [[richter05 113]]\n– In Befragungen blieb das Interesse an den überlieferten Märchen länger als die Begeisterung für Zeichentrickfilme [[richter05 113]]",
+  "lernvoraussetzungen": "Die Kinder kennen vorgelesene Geschichten und haben Hörspiele oder Filme erlebt. Sie lesen kurze Sätze und schreiben einfache Sätze. Vierergruppen und das Kleben auf ein Plakat sind bekannt.",
+  "lv": {
+   "vw": [
+    {
+     "t": "einer vorgelesenen Szene folgen",
+     "kb": "sach",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "kurze Sätze lesen",
+     "kb": "methode",
+     "tz": [
+      1,
+      3
+     ]
+    },
+    {
+     "t": "in der Gruppe nacheinander sprechen",
+     "kb": "selbst",
+     "tz": [
+      1,
+      3
+     ]
+    },
+    {
+     "t": "eine Meinung mit „weil“ sagen",
+     "kb": "sach",
+     "tz": [
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Der Film ist die richtige Geschichte, die anderen Fassungen lassen etwas weg."
+    },
+    {
+     "t": "Beim Hörspiel kann man nichts Genaues wissen."
+    },
+    {
+     "t": "Der Räuber sieht für alle gleich aus."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Sechs eindeutige Merkmalkarten für die Basis",
+     "art": "diff"
+    },
+    {
+     "t": "Zwei-Medien-Karten und Forscherfrage für Schnelle",
+     "art": "diff"
+    },
+    {
+     "t": "Satzanfänge „Im Film …, im Hörspiel …“",
+     "art": "sprache"
+    },
+    {
+     "t": "Hörfassung und Film vorher prüfen",
+     "art": "material"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können an der Räuberhaus-Szene richtig Buch, Hörspiel und Film unterscheiden.",
+   "Die Schülerinnen und Schüler können nach dem Zuhören mit eigenen Einzelheiten den Räuberhauptmann zeichnen.",
+   "Die Schülerinnen und Schüler können beim Vergleich mit dem Filmausschnitt mit einem Beispiel Gemeinsames und Verschiedenes benennen.",
+   "Die Schülerinnen und Schüler können in der Ecke des gewählten Mediums mit einem Grund die eigene Wahl für einen Zuhörer begründen."
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Die Räuber im Wald",
+   "min": 8,
+   "soz": [
+    "ga"
+   ],
+   "ort": "Tischgruppen",
+   "methoden": [
+    "Rollenspiel",
+    "Präsentation"
+   ],
+   "tz": [
+    3
+   ],
+   "lehrer": "Sagt: „Die Räuber sind weggerannt. Was passiert im Wald? Erzählt es einmal nur für die Ohren und einmal nur für die Augen.“\nGibt jeder Gruppe zwei Minuten zum Planen.\nLässt zwei Gruppen zeigen und fragt: „Was habt ihr beim Zeigen ohne Ton dazugebraucht?“",
+   "kinder": "Erfinden mit zwei bis drei Schritten die Fortsetzung.\nSpielen sie erst mit Geräuschen und Stimmen hinter dem Rücken, dann stumm mit Bewegungen.\nVergleichen: „Ohne Ton mussten wir zeigen, dass wir Angst haben.“",
+   "medien": [
+    {
+     "typ": "karten",
+     "ref": "k7",
+     "name": "Auftragskarten Ohr und Auge"
+    }
+   ],
+   "kommentar": "Die Kinder übertragen den Unterschied zwischen Hören und Sehen auf eine eigene Szene. Die Reserve passt, wenn das Plakat früh fertig ist."
+  },
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Vorlesetext",
+    "art": "text",
+    "text": "Vier Tiere standen im Dunkeln vor einem Haus. Drinnen brannte Licht. Am Tisch saßen Räuber und aßen.\n(Pause)\nDer Esel stellte sich ans Fenster. Der Hund sprang auf seinen Rücken, die Katze auf den Hund, und der Hahn flog der Katze auf den Kopf. Dann riefen alle zusammen, so laut sie konnten. Die Scheiben klirrten. Die Räuber rannten voller Angst in den Wald."
+   },
+   {
+    "id": "k2",
+    "name": "Merkmalkarten",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Ich sehe Bilder, die sich bewegen."
+     },
+     {
+      "v": "Das Bild steht still."
+     },
+     {
+      "v": "Ich kann zurückblättern."
+     },
+     {
+      "v": "Ich höre den Hahn schreien."
+     },
+     {
+      "v": "Ich sehe Buchstaben."
+     },
+     {
+      "v": "Ich höre verschiedene Stimmen."
+     },
+     {
+      "v": "Ich denke mir den Räuber selbst aus."
+     },
+     {
+      "v": "Ich schließe die Augen und verstehe alles."
+     },
+     {
+      "v": "Ich sehe, wie der Räuber aussieht."
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Forscherkarte",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "erw",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Was hat der Film dazugetan? Was hat er weggelassen? Warum wohl?"
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Zeichenkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Auge",
+      "bild": "zeichen:schauen"
+     },
+     {
+      "v": "Ohr",
+      "bild": "zeichen:hoeren"
+     },
+     {
+      "v": "Kopf",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='%23222' stroke-width='4'><circle cx='50' cy='62' r='32'/><circle cx='40' cy='56' r='2'/><circle cx='60' cy='56' r='2'/><path d='M38 74 Q50 82 62 74'/><circle cx='74' cy='28' r='5'/><ellipse cx='50' cy='13' rx='22' ry='11'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k5",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Eine Geschichte, drei Wege\n\nBuch        Hörspiel      Film\n\nGleich:\nAnders:\n\nWas man nicht sieht und nicht hört, denkt man sich selbst."
+   },
+   {
+    "id": "k6",
+    "name": "Eckenschilder",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Buch",
+      "bild": "zeichen:lesen"
+     },
+     {
+      "v": "Hörspiel",
+      "bild": "zeichen:hoeren"
+     },
+     {
+      "v": "Film",
+      "bild": "zeichen:schauen"
+     }
+    ]
+   },
+   {
+    "id": "k7",
+    "name": "Auftragskarten Ohr und Auge",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Nur für die Ohren",
+      "bild": "zeichen:hoeren"
+     },
+     {
+      "v": "Nur für die Augen",
+      "bild": "zeichen:schauen"
+     }
+    ]
+   },
+   {
+    "id": "k8",
+    "name": "Lösung Merkmalkarten",
+    "art": "text",
+    "text": "Buch: Das Bild steht still. Zurückblättern. Buchstaben.\nFilm: Bewegte Bilder. Ich sehe, wie der Räuber aussieht.\nHörspiel: Augen schließen und verstehen.\nBuch und Hörspiel: Ich denke mir den Räuber selbst aus.\nHörspiel und Film: Hahn hören. Verschiedene Stimmen.\n\nBilderbücher zeigen den Räuber auch. Auf die Begründung kommt es an."
+   }
+  ],
+  "vorher": [
+   {
+    "t": "Hörfassung der Szene besorgen oder mit zwei Erwachsenen selbst aufnehmen (Erzählstimme, Tierrufe, Räuberstimme), höchstens 3 Minuten",
+    "tage": 7
+   },
+   {
+    "t": "Filmausschnitt aus einer Verfilmung besorgen, die die Schule zeigen darf, etwa über die Medienstelle. Ansehen: Räuber sichtbar, Tiere hörbar, höchstens 3 Minuten",
+    "tage": 7
+   },
+   {
+    "t": "Bild der vier Tiere ohne Räuber, 6 A2-Plakate mit drei Spalten und Karten vorbereiten, Blätter kopieren",
+    "tage": 1
+   },
+   {
+    "t": "Ton und Bildschirm im Raum testen",
+    "tage": 0
+   }
+  ],
+  "dida": {
+   "exemplar": "Die Szene am Räuberhaus steht für jede Geschichte, die es in mehreren Fassungen gibt. Sie hat wenige Figuren und einen lauten Höhepunkt, deshalb lässt sich daran gut zeigen, was Buch, Hörspiel und Film jeweils liefern und was sie den Zuhörenden überlassen.",
+   "gegenwart": "Zweitklässler kennen viele Geschichten zuerst als Film oder Hörspiel und halten diese Fassung oft für die Geschichte selbst. Die Wahl zwischen Vorlesen, Hörspiel und Bildschirm treffen sie zu Hause schon mit.",
+   "zukunft": "Später vergleichen sie Buch und Verfilmung längerer Werke und begründen, was eine Fassung verändert. Die Frage, wer hier etwas entschieden hat, führt auch zum kritischen Blick auf Bilder in Nachrichten und Werbung.",
+   "struktur": "Dieselbe Handlung kann durch Schrift, Stimme und bewegtes Bild erzählt werden. Je mehr eine Fassung vorgibt, desto weniger muss man selbst ergänzen. Daraus folgt keine Rangfolge, denn jede Fassung passt zu anderen Menschen und Lagen.",
+   "zugang": "Ein Räuber, den der Vorlesetext nicht beschreibt, zwingt jedes Kind zu einem eigenen Bild. Wenn der Film dann seinen Räuber zeigt, entsteht die Frage von selbst, wessen Räuber richtig ist.",
+   "reduktion": "Verglichen werden nur Figuren, Geräusche und das, was man sieht. Kamera, Schnitt, Filmmusik als Fachthema und die Geschichte des Märchens bleiben weg. „Im Film denkt man sich weniger aus“ ist vereinfacht, denn auch Filme lassen Gefühle und Gedanken offen.",
+   "methodik": "Die Reihenfolge Vorlesen, Hören, Film geht von wenig vorgegeben zu viel vorgegeben, sonst überdeckt das Filmbild die eigene Vorstellung. Gezeichnet wird vor dem Film, damit es etwas zum Vergleichen gibt. Das Plakat ordnet danach die Erfahrungen, und erst die Ecken verlangen ein Urteil für eine bestimmte Person.",
+   "diff": "Alle erleben die drei Runden, zeichnen, ordnen mit und wählen in den Ecken. Basis ordnet die sechs eindeutigen Karten und nutzt Satzanfänge. Erweitert ordnet die drei Karten für zwei Medien und untersucht Zugaben und Auslassungen. Wer beim Zeichnen nach zwei Minuten wartet, bekommt die Fragen nach Hut und Gesicht.",
+   "schwierig": "Kinder zeichnen den Räuber aus einem bekannten Film: Das gelten lassen und fragen, woher sie ihn kennen. Sie nennen den Film die richtige Fassung: die verschiedenen Räuberbilder danebenlegen. Beim Plakat entsteht Streit um eine Karte: auf den Strich legen lassen und beide Gründe anhören."
+  }
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Mein Räuberblatt",
+   "s": {
+    "titel": "Wie sieht der Räuber aus?",
+    "groesse": 15,
+    "lin": "2",
+    "klasse": "2"
+   },
+   "bs": [
+    {
+     "text": "Wer hat es dir verraten? Kreuze an.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "zellen": [
+      [
+       "Runde",
+       "Auge",
+       "Ohr",
+       "Kopf"
+      ],
+      [
+       "Vorlesen",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Hören",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Film",
+       "",
+       "",
+       ""
+      ]
+     ],
+     "zl": 4,
+     "sp": 4,
+     "kopf": true,
+     "zh": 14,
+     "align": "mitte",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": true
+    },
+    {
+     "titel": "Mein Räuberhauptmann",
+     "text": " \n \n \n \n \n \n \n \n \n \n ",
+     "stil": "rahmen",
+     "align": "links",
+     "typ": "kasten"
+    },
+    {
+     "anw": "Deine Oma sieht nicht gut. Womit zeigst du ihr die Geschichte? Warum?",
+     "loesung": "Mit dem Hörspiel, weil sie nur zuhören muss.",
+     "niveau": 0,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

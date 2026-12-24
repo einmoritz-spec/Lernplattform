@@ -18,15 +18,15 @@
     "t": "unter Berücksichtigung der Textabsicht formulieren"
    }
   },
-  "grobziel2": "Über die Wirkung der eigenen Briefe sprechen und Urteile begründen",
+  "grobziel2": "Ein Anliegen mündlich mit Gründen vertreten",
   "grobMeta2": {
    "th": [
     "sozial"
    ],
    "kb": "Sprechen",
    "quelle": {
-    "id": "th26-d-10",
-    "t": "über ihre Texte und deren Wirkung sprechen"
+    "id": "th26-d-2",
+    "t": "eigene Anliegen und Auffassungen argumentativ vertreten"
    }
   },
   "kinderziel": "Heute schreiben wir der Schulleitung so, dass sie über unsere Lesenacht nachdenken muss.",
@@ -86,8 +86,8 @@
     "kb": "Schreiben",
     "diff": {
      "an": true,
-     "basis": "mit dem Briefrahmen auf Blatt 2 und den ausgewählten Karten",
-     "erw": "frei auf Blatt 3 mit einem Kompromiss für den Fall eines Neins"
+     "basis": "mit dem Briefrahmen auf Blatt 1 und den ausgewählten Karten",
+     "erw": "frei auf Blatt 2 mit einem Angebot für den Fall eines Neins"
     }
    },
    {
@@ -126,7 +126,7 @@
     "tz": [
      1
     ],
-    "lehrer": "Hält wortlos den Kleiderbügel mit zwei leeren Tüten hoch und legt eine Karte „Wer passt auf?“ rechts hinein: Der Bügel kippt.\nLiest vor: „Sehr geehrte Frau Berger, wir wollen eine Lesenacht. Bitte sofort! Viele Grüße, Klasse 4“\nFragt: „Ihr seid die Schulleitung. Was fehlt euch zum Ja?“ und sammelt Zurufe an der Tafel: links, was dafür spricht, rechts die Sorgen.\nNennt das Ziel: „Unser Brief soll mit guten Gründen überzeugen. Frau Berger weiß Bescheid und antwortet wirklich.“",
+    "lehrer": "Hält wortlos den Kleiderbügel mit zwei leeren Tüten hoch und legt einen Zettel „Wer passt auf?“ in die rechte Tüte: Der Bügel kippt.\nLiest vor: „Sehr geehrte Frau Berger, wir wollen eine Lesenacht. Bitte sofort! Viele Grüße, Klasse 4“\nFragt: „Ihr seid die Schulleitung. Was fehlt euch zum Ja?“ und sammelt Zurufe an der Tafel: links, was dafür spricht, rechts die Sorgen.\nNennt das Ziel: „Unser Brief soll mit guten Gründen überzeugen. Frau Berger weiß Bescheid und antwortet wirklich.“",
     "kinder": "Sehen den Bügel kippen und vermuten: „Das ist eine Sorge, die schwer wiegt.“\nHören den Brief.\nRufen: „Sie weiß nicht, warum.“ „Niemand sagt, wer aufpasst.“\nWiederholen den Auftrag mit eigenen Worten.",
     "medien": [
      {
@@ -135,7 +135,12 @@
      },
      {
       "typ": "frei",
-      "name": "Karte „Wer passt auf?“"
+      "name": "1 Zettel „Wer passt auf?“"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Beispielbrief und Nachfragen"
      }
     ],
     "kommentar": "Der schwache Beispielbrief zeigt, was fehlt: Begründungen und eine Antwort auf Sorgen. Das Bild der Waage macht Gründe und Einwände greifbar, sie misst aber nicht, wie gut ein Grund ist. Das prüfen die Kinder im Gespräch.",
@@ -143,7 +148,7 @@
    },
    {
     "phase": "Gründe sammeln",
-    "min": 13,
+    "min": 10,
     "soz": [
      "ga"
     ],
@@ -154,34 +159,40 @@
     "tz": [
      1
     ],
-    "lehrer": "Bildet sechs Vierergruppen, verteilt je Gruppe Blatt 1 und zwei Scheren.\nSagt: „Zwei Kinder schneiden, zwei lesen die Karten vor. Dann legt ihr links und rechts.“\nFragt beim Herumgehen: „Welcher Grund nützt auch der Schule?“",
-    "kinder": "Schneiden und lesen.\nSortieren in Gründe und Einwände.\nSchreiben eigene Ideen auf die leeren Karten, zum Beispiel „Die Bücherei freut sich über neue Leser“.",
+    "lehrer": "Bildet sechs Vierergruppen und gibt jeder Gruppe die geschnittenen Gründe- und Einwand-Karten.\nSagt: „Zieht reihum eine Karte, lest sie vor und legt sie links zu den Gründen oder rechts zu den Sorgen. Auf die leeren Karten kommen eigene Gründe.“\nFragt beim Herumgehen: „Welcher Grund nützt auch der Schule?“",
+    "kinder": "Ziehen und lesen reihum vor.\nSortieren in Gründe und Einwände.\nSchreiben eigene Ideen auf die leeren Karten, zum Beispiel „Die Bücherei bekommt neue Leser“.",
     "medien": [
-     {
-      "typ": "blatt",
-      "ref": "b1"
-     },
      {
       "typ": "werkz",
       "ref": "timer",
       "name": "Timer"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Gründe-Karten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Einwand-Karten"
      }
     ],
-    "kommentar": "Fertige Karten sichern, dass alle Gruppen Material haben. Zwei bewusst schwache Gründe („lange aufbleiben“, „neidisch“) liefern Stoff zum Aussortieren.",
+    "kommentar": "Geschnittene Karten sparen Bastelzeit, die ganze Phase gehört dem Lesen und Abwägen. Zwei bewusst schwache Gründe („lange aufbleiben“, „neidisch“) liefern Stoff zum Aussortieren.",
     "kommentarAp": "Jedes Kind hat sofort etwas in der Hand. Die geteilte Arbeit verhindert, dass ein Kind alles allein macht.",
     "auftrag": [
-     "13 Minuten",
-     "Schneidet die Karten aus, lest sie vor und sortiert sie.",
+     "10 Minuten",
+     "Lest die Karten vor, sortiert sie und erfindet eigene Gründe.",
      "In der Vierergruppe",
      "Leere Karten für eigene Gründe",
      "Fertig, wenn alle Karten links oder rechts liegen.",
      "Jedes Kind zeigt auf einen Grund und sagt ihn mit „weil“.",
-     "Blatt „Gründe auf die Waage“"
+     "Gründe- und Einwand-Karten"
     ]
    },
    {
     "phase": "Anhörung bei der Schulleitung",
-    "min": 12,
+    "min": 13,
     "soz": [
      "ga"
     ],
@@ -193,13 +204,9 @@
      1,
      2
     ],
-    "lehrer": "Macht mit einem Kind eine Runde vor: Das Kind liest einen Grund, die Lehrkraft fragt als Schulleitung: „Und was haben die Kinder davon?“\nHängt die drei Nachfragen an die Tafel (siehe Notizen).\nSagt: „Die Schulleitung wandert: nach jeder Karte ist ein anderes Kind dran.“\nErinnert nach 8 Minuten: „Behaltet die zwei stärksten Gründe und beantwortet einen Einwand.“",
+    "lehrer": "Macht mit einem Kind eine Runde vor: Das Kind liest einen Grund, die Lehrkraft fragt als Schulleitung: „Und was haben die Kinder davon?“\nHängt die drei Nachfragen an die Tafel.\nSagt: „Die Schulleitung wandert: nach jeder Karte ist ein anderes Kind dran.“\nErinnert nach 9 Minuten: „Behaltet die zwei stärksten Gründe und beantwortet einen Einwand.“",
     "kinder": "Schauen zu und nennen, was die Antwort überzeugend macht.\nEin Kind fragt nach, die anderen antworten in ganzen Sätzen mit „weil“.\nLegen Gründe weg, auf die niemand antworten kann.\nWählen zwei Gründe und einen Einwand und sprechen die Antwort aus.",
     "medien": [
-     {
-      "typ": "frei",
-      "name": "Tafel mit den drei Nachfragen"
-     },
      {
       "typ": "werkz",
       "ref": "timer",
@@ -209,18 +216,33 @@
       "typ": "werkz",
       "ref": "laut",
       "name": "Lautstärke-Anzeige"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Beispielbrief und Nachfragen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Gründe-Karten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Mögliche Antworten auf Einwände"
      }
     ],
     "kommentar": "Mündliches Nachfragen prüft die Gründe, bevor geschrieben wird. Die Antwort auf einen Einwand ist der anspruchsvollste Teil und wird deshalb zuerst gesprochen.",
     "kommentarAp": "Die Rolle der Schulleitung macht das Prüfen zum Spiel. Kritisiert wird die Karte, nicht das Kind.",
     "auftrag": [
-     "12 Minuten",
+     "13 Minuten",
      "Prüft eure Gründe: Die Schulleitung fragt nach.",
      "In der Vierergruppe, die Rolle wandert",
      "Nachfragen an der Tafel",
      "Fertig, wenn zwei Gründe und eine Antwort auf einen Einwand feststehen.",
      "Jedes Kind kann die Antwort auf den Einwand sagen.",
-     "Die Karten von Blatt 1"
+     "Die sortierten Karten"
     ]
    },
    {
@@ -254,25 +276,26 @@
      2,
      3
     ],
-    "lehrer": "Zeigt an der Tafel den Aufbau: Datum, Anrede mit Komma, klein weiter, Bitte, Gründe, Einwand, Schlusssatz, Gruß ohne Komma, Name.\nSagt: „Jedes Kind schreibt den ganzen Brief. In der Konferenz wählt ihr den stärksten.“\nGibt Blatt 2 (Rahmen) oder Blatt 3 (Kompromiss).\nFragt am Platz: „Mit wem sprichst du? Zeige mir ein Sie.“",
+    "lehrer": "Zeigt an der Tafel den Aufbau: Datum, Anrede mit Komma, klein weiter, Bitte, Gründe, Einwand, Schlusssatz, Gruß ohne Komma, Name.\nSagt: „Jedes Kind schreibt den ganzen Brief. In der Konferenz wählt ihr den stärksten.“\nGibt Blatt 1 (Rahmen) oder Blatt 2 (Angebot für ein Nein).\nFragt am Platz: „Mit wem sprichst du? Zeige mir ein Sie.“",
     "kinder": "Lesen den Aufbau mit.\nSchreiben mit den Gruppenkarten vor sich.\nNutzen Rahmen oder schreiben frei mit Angebot für den Fall eines Neins.\nHaken die Prüfliste ab. Wer früh fertig ist, liest den Brief leise in der Rolle der Schulleitung und unterstreicht den stärksten Grund.",
     "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
      {
       "typ": "blatt",
       "ref": "b2"
      },
      {
-      "typ": "blatt",
-      "ref": "b3"
-     },
-     {
-      "typ": "frei",
-      "name": "Tafelbild Briefaufbau"
-     },
-     {
       "typ": "werkz",
       "ref": "laut",
       "name": "Lautstärke-Anzeige"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Tafelbild Briefaufbau"
      }
     ],
     "kommentar": "Jedes Kind übt den vollständigen Aufbau. Die mündlich geprüften Gründe entlasten, sodass die Aufmerksamkeit der Form und der Höflichkeitsanrede gelten kann.",
@@ -284,12 +307,22 @@
      "Karten deiner Gruppe und Tafelbild",
      "Fertig, wenn alle Häkchen der Prüfliste gesetzt sind.",
      "Lies den Brief flüsternd.",
-     "Blatt 2 oder Blatt 3"
+     "Blatt 1 oder Blatt 2"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Schreibt auf Blatt 1 mit dem Briefrahmen und den zwei ausgewählten Karten der Gruppe."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Schreibt auf Blatt 2 frei, stellt den stärksten Grund nach vorn und bietet an, was bei einem Nein möglich wäre."
+     }
     ]
    },
    {
     "phase": "Schreibkonferenz",
-    "min": 16,
+    "min": 18,
     "soz": [
      "ga",
      "kl"
@@ -303,7 +336,7 @@
      3,
      4
     ],
-    "lehrer": "Erklärt: „Gebt den Brief im Kreis weiter. Jedes Kind liest mit einem Auftrag: Sie großgeschrieben? Gründe mit weil? Einwand beantwortet?“\nNach 7 Minuten: „Wählt einen Brief und bessert ihn gemeinsam aus.“\nSechs Kinder lesen die Gruppenbriefe vor. Lässt mit je einem Strich an der Tafel wählen.",
+    "lehrer": "Erklärt: „Gebt den Brief im Kreis weiter. Jedes Kind behält eine Auftragskarte und liest damit drei fremde Briefe.“\nNach 7 Minuten: „Wählt einen Brief und bessert ihn gemeinsam aus.“\nSechs Kinder lesen die Gruppenbriefe vor. Lässt mit je einem Strich an der Tafel wählen, nicht für die eigene Gruppe.",
     "kinder": "Lesen reihum, geben je eine Rückmeldung mit Beleg.\nWählen und verbessern einen Brief.\nHören die sechs Briefe, wählen mit einem Strich und nennen ihren Grund.",
     "medien": [
      {
@@ -314,15 +347,20 @@
      {
       "typ": "frei",
       "name": "Tafel mit sechs Gruppennummern"
+     },
+     {
+      "typ": "karten",
+      "ref": "k6",
+      "name": "Prüfaufträge für die Schreibkonferenz"
      }
     ],
     "kommentar": "Klare Prüfaufträge führen zu konkreten Rückmeldungen statt „schön“. Die Klassenwahl verlangt, Briefe nach ihrer Überzeugungskraft zu vergleichen.",
     "kommentarAp": "Nicht gewählte Briefe bleiben wertvoll: Sie kommen in die Klassenmappe.",
     "auftrag": [
-     "16 Minuten",
+     "18 Minuten",
      "Lest eure Briefe, gebt Rückmeldung und wählt einen aus.",
      "In der Vierergruppe",
-     "Prüfliste auf dem Blatt",
+     "Auftragskarte und Prüfliste auf dem Blatt",
      "Fertig, wenn euer Gruppenbrief verbessert ist.",
      "Ein Kind liest ihn vor der Klasse.",
      "Eure vier Briefe"
@@ -355,8 +393,8 @@
     "kommentarAp": "Die Ansage, dass auch ein Nein eine Antwort ist, schützt vor Enttäuschung und würdigt den Brief."
    }
   ],
-  "material": "Je Gruppe (6): 1 Blatt „Gründe auf die Waage“, 2 Scheren, 1 Stift für leere Karten\nJe Kind: Blatt 2 „Brief mit Rahmen“ (Basis) oder Blatt 3 „Brief mit Kompromiss“ (Erweitert)\nFür die Klasse: 1 Kleiderbügel, 2 Stoff- oder Papiertüten, 1 Karte „Wer passt auf?“, Tafel, sauberes Briefpapier und Umschlag\nWerkzeuge der App: Timer, Lautstärke-Anzeige\nVorher: Schulleitung einweihen. Sie antwortet schriftlich oder mündlich und darf auch Nein sagen.",
-  "notizen": "Didaktischer Schwerpunkt\n– Eine Bitte überzeugt durch ausgewählte Gründe und eine Antwort auf Sorgen. Anrede und Aufbau sind das Gerüst.\n\nBeispielbrief zum Vorlesen\n– „Sehr geehrte Frau Berger, wir wollen eine Lesenacht. Bitte sofort! Viele Grüße, Klasse 4“\n– Den Namen durch den echten Namen der Schulleitung ersetzen.\n\nNachfragen der Schulleitung (an die Tafel)\n– „Was haben die Kinder davon?“\n– „Und was habe ich als Schule davon?“\n– „Wer kümmert sich darum?“\n\nTafelbild Briefaufbau\n– Ort, den Datum (rechts) · Sehr geehrte Frau …, · klein weiter · Bitte · zwei Gründe mit weil · Einwand und Antwort · Schlusssatz · Mit freundlichen Grüßen (ohne Komma) · Name\n\nMögliche Antworten auf Einwände\n– Aufpassen: „Wir fragen Eltern, ob sie helfen.“\n– Lautstärke: „Ab 21 Uhr ist Ruhezeit.“\n– Müdigkeit: „Die Lesenacht ist an einem Freitag.“\n– Aufräumen: „Jede Gruppe räumt ihre Ecke auf.“\n\nDifferenzierung\n– Basis: Karten auswählen, Briefrahmen mit „weil“, fester Prüfauftrag.\n– Erweitert: eigene Gründe, freier Brief mit Kompromiss, stärksten Grund zuerst.\n– Sprache: „weil“-Satz an der Tafel: Das Verb steht am Ende.\n\nWenn die Zeit knapp wird\n– Die Karten vorher ausschneiden. In der Konferenz wählt jede Gruppe nur einen Brief, die Klassenwahl folgt am nächsten Tag.",
+  "material": "Je Kind: Blatt 1 „Brief mit Rahmen“ (Basis) oder Blatt 2 „Brief mit Angebot“ (Erweitert)\n1 Kleiderbügel, 2 Stoff- oder Papiertüten, einige Münzen, 1 Zettel „Wer passt auf?“\nSauberes Briefpapier, 1 Umschlag\nTimer und Lautstärke-Anzeige der App",
+  "notizen": "Plan B\n– Die Schulleitung hat schon zugesagt oder abgesagt: Die Kinder schreiben für einen anderen echten Wunsch der Klasse, die Karten werden auf den leeren Feldern ergänzt.\n– Zeit knapp: In der Konferenz wählt jede Gruppe nur einen Brief, die Klassenwahl folgt am nächsten Tag.\nErwartete Ergebnisse\n– Starke Gründe: üben, Bücher vorstellen, sich kennenlernen. Schwach: lange aufbleiben, neidisch.\n– Jeder Brief hat Anrede, Bitte, zwei Gründe mit „weil“, eine Antwort auf einen Einwand, Gruß und Name.\nOrganisation\n– Vor dem Versprechen prüfen, ob eine Lesenacht an der Schule überhaupt möglich ist.",
   "sachanalyse": "Der förmliche Brief\n– Ein förmlicher Brief trägt ein Anliegen vor [[krollg19 68–69]]\n– Vor dem Schreiben sammeln die Kinder Argumente dafür und dagegen und begründen sie [[krollg19 68–69]]\n– Die Argumente werden zum Hauptteil des Briefs [[krollg19 68–69]]\n– Am förmlichen Brief üben die Kinder auch die großgeschriebene Höflichkeitsform [[krollg19 68–69]]\nAnliegen und Wirkung\n– Mit einem Brief kann man um etwas bitten oder seine Meinung begründen [[kmkdp22 15]]\n– Zu einem Wunsch wie einer Lesenacht lassen sich Argumente sammeln und in einem förmlichen Brief verwenden [[krollg19 69]]\nForm prüfen\n– Sie, Ihnen und Ihr werden als Höflichkeitsform großgeschrieben [[idsanr]]\n– Steht nach der Anrede ein Ausrufezeichen statt eines Kommas, geht es groß weiter [[krollg19 56]]\n– Ein Brief mit Fehlern kann mit einer Checkliste geprüft und richtig aufgeschrieben werden [[krollg19 50]]",
   "lernvoraussetzungen": "Die Kinder kennen den persönlichen Brief mit Datum, Anrede und Gruß und können Sätze mit „weil“ bilden. Einen Brief, der eine Bitte begründet und Einwände bedenkt, haben die meisten noch nicht geschrieben.",
   "lv": {
@@ -433,62 +471,161 @@
    "Die Schülerinnen und Schüler können in der gespielten Anhörung in ganzen Sätzen ihre Gründe auf Nachfragen vertreten.",
    "Die Schülerinnen und Schüler können nach dem Briefaufbau vollständig und höflich einen förmlichen Brief mit zwei Gründen schreiben.",
    "Die Schülerinnen und Schüler können in der Schreibkonferenz begründet den überzeugendsten Brief auswählen."
-  ]
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Gründe-Karten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Wir lesen länger und üben dabei."
+     },
+     {
+      "v": "Jedes Kind stellt ein Lieblingsbuch vor."
+     },
+     {
+      "v": "Wir lernen uns besser kennen."
+     },
+     {
+      "v": "Vorlesen am Abend macht Lust auf Bücher."
+     },
+     {
+      "v": "Wir dürfen dann lange aufbleiben."
+     },
+     {
+      "v": "Die anderen Klassen werden neidisch."
+     },
+     {
+      "v": "Unser Grund:",
+      "n": 2
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Einwand-Karten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Wer passt in der Nacht auf?"
+     },
+     {
+      "v": "Das wird bestimmt zu laut."
+     },
+     {
+      "v": "Am nächsten Tag sind alle müde."
+     },
+     {
+      "v": "Wer räumt danach auf?"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Beispielbrief und Nachfragen",
+    "art": "text",
+    "text": "Beispielbrief zum Vorlesen (echten Namen der Schulleitung einsetzen):\n„Sehr geehrte Frau Berger, wir wollen eine Lesenacht. Bitte sofort! Viele Grüße, Klasse 4“\n\nNachfragen der Schulleitung für die Tafel:\n„Was haben die Kinder davon?“\n„Und was habe ich als Schule davon?“\n„Wer kümmert sich darum?“"
+   },
+   {
+    "id": "k4",
+    "name": "Tafelbild Briefaufbau",
+    "art": "text",
+    "text": "                              Ort, den … \nSehr geehrte Frau …,   (oder: Sehr geehrter Herr …,)\nwir bitten Sie um …\nGrund 1 mit „weil“\nGrund 2 mit „weil“\nVielleicht denken Sie: … Aber …\nSchlusssatz\nMit freundlichen Grüßen   (ohne Komma)\nName\n\nweil: Das Verb steht am Ende."
+   },
+   {
+    "id": "k5",
+    "name": "Mögliche Antworten auf Einwände",
+    "art": "text",
+    "text": "Aufpassen: „Wir fragen Eltern, ob sie helfen.“\nLautstärke: „Ab 21 Uhr ist Ruhezeit.“\nMüdigkeit: „Die Lesenacht ist an einem Freitag.“\nAufräumen: „Jede Gruppe räumt ihre Ecke auf.“"
+   },
+   {
+    "id": "k6",
+    "name": "Prüfaufträge für die Schreibkonferenz",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Sie und Ihnen groß?"
+     },
+     {
+      "v": "Zwei Gründe mit „weil“?"
+     },
+     {
+      "v": "Einwand beantwortet?"
+     },
+     {
+      "v": "Anrede und Gruß richtig?"
+     }
+    ]
+   }
+  ],
+  "vorher": [
+   {
+    "t": "Schulleitung einweihen: Sie antwortet auf den Brief und darf auch Nein sagen",
+    "tage": 7
+   },
+   {
+    "t": "Gründe-, Einwand- und Auftragskarten drucken und je sechsmal schneiden",
+    "tage": 1
+   },
+   {
+    "t": "Waage aus Kleiderbügel und zwei Tüten bauen und ausprobieren, ob sie bei einem Zettel kippt; sonst eine Münze mit in die Tüte legen",
+    "tage": 1
+   },
+   {
+    "t": "Sauberes Briefpapier und Umschlag bereitlegen",
+    "tage": 0
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Die Schulleitung antwortet",
+   "min": 8,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Rollenspiel"
+   ],
+   "tz": [
+    2
+   ],
+   "lehrer": "Sagt: „Die Antwort lautet: Ja, aber nur bis 20 Uhr. Was antwortet ihr?“\nEin Kind spricht als Schulleitung, das andere als Klasse. Danach wird getauscht.\nFragt: „Was nehmt ihr an, was wollt ihr noch erreichen?“",
+   "kinder": "Spielen das Gespräch zu zweit mit „Sie“.\nMachen ein Angebot, zum Beispiel: „Dürfen wir dafür früher anfangen?“",
+   "medien": [],
+   "kommentar": "Lohnt sich, wenn die Klassenwahl schnell ging. Die Kinder erleben, dass ein Anliegen nach dem Brief weiterverhandelt wird.",
+   "kommentarAp": "Das Spiel zu zweit gibt allen noch einmal Sprechzeit und nimmt die Spannung vor der echten Antwort."
+  },
+  "dida": {
+   "exemplar": "Die Lesenacht steht für jedes Anliegen, das Kinder nicht selbst entscheiden können. Wer etwas von jemandem will, der anders denkt, braucht Gründe, die auch den anderen angehen, und eine Antwort auf seine Sorge.",
+   "gegenwart": "Viertklässler verhandeln dauernd: über Ausflüge, Spielzeiten oder eine Übernachtung. Meist wiederholen sie dabei die Bitte lauter. Hier erleben sie mit der eigenen Lesenacht, dass ein passender Grund mehr bewirkt als Drängen.",
+   "zukunft": "Behauptung, Begründung und entkräfteter Einwand bilden später die Erörterung und jeden Antrag, etwa im Klassenrat oder Schülerrat. Die förmliche Anrede brauchen die Kinder an der weiterführenden Schule bei Entschuldigungen und Anfragen.",
+   "struktur": "Die Bitte wird von Gründen getragen und von Einwänden gebremst. Ein Grund wirkt nur, wenn er für den Leser zählt, darum sind „länger lesen“ und „lange aufbleiben“ nicht gleich stark. Die Briefform mit Sie ordnet diese Teile und zeigt Respekt.",
+   "zugang": "Die Waage aus dem Kleiderbügel kippt, sobald eine Sorge allein in der Tüte liegt. Das wirft die Frage auf, was dagegen ins Gewicht fällt. Weil die Schulleitung wirklich antwortet, hat jede Entscheidung über einen Grund eine Folge.",
+   "reduktion": "Es gibt nur eine Bitte, vorbereitete Gründe und vier Einwände. Eigenes Recherchieren und eine lange Gliederung bleiben weg. Die Waage vereinfacht: Gründe lassen sich nicht wiegen und viele schwache ersetzen keinen guten. Das wird am Ende ausgesprochen, indem die Kinder den stärksten Grund begründen.",
+   "methodik": "Erst sortieren, dann mündlich prüfen, dann schreiben: Ein Grund, der auf Nachfragen nicht hält, soll gar nicht in den Brief kommen. Die gespielte Schulleitung zwingt die Kinder, mit den Ohren des Lesers zu hören. Jedes Kind schreibt selbst, damit alle den ganzen Aufbau üben, und erst die Konferenz macht daraus einen Brief der Gruppe.",
+   "diff": "Alle prüfen Gründe, sprechen in der Anhörung und schreiben einen förmlichen Brief. Basis hat den Briefrahmen auf Blatt 1 und die ausgewählten Karten vor sich. Erweitert schreibt frei auf Blatt 2 und ergänzt ein Angebot für den Fall eines Neins. Die Lehrkraft entscheidet nach der Anhörung: Wer dort frei auf eine Nachfrage antwortet, bekommt Blatt 2 angeboten.",
+   "schwierig": "Die Kinder nennen nur, was sie selbst schön finden: als Schulleitung fragen „Und was hat die Schule davon?“. Im Brief rutscht ein „du“ hinein: auf die Anrede zeigen und fragen, wer da angesprochen wird. Einwände werden weggelassen, weil sie dem Wunsch schaden könnten: an den gekippten Bügel erinnern, die Sorge bleibt auch ungenannt."
+  }
  },
  "blaetter": [
   {
    "id": "b1",
-   "name": "Gründe-Karten",
-   "s": {
-    "titel": "Gründe auf die Waage",
-    "groesse": 13,
-    "lin": "4"
-   },
-   "bs": [
-    {
-     "titel": "So geht es",
-     "text": "Schneidet die Karten aus. Legt Gründe links und Einwände rechts. Eigene Ideen kommen auf die leeren Karten.",
-     "stil": "info",
-     "align": "links",
-     "typ": "kasten"
-    },
-    {
-     "text": "Gründe für die Lesenacht",
-     "stufe": "3",
-     "align": "links",
-     "typ": "ueberschrift"
-    },
-    {
-     "woerter": "Wir lesen länger und üben dabei.\nJedes Kind stellt ein Lieblingsbuch vor.\nWir lernen uns als Klasse besser kennen.\nVorlesen am Abend macht Lust auf Bücher.\nWir dürfen dann lange aufbleiben.\nDie anderen Klassen werden neidisch.\nUnser Grund: ______\nUnser Grund: ______",
-     "art": "karte",
-     "proZeile": 2,
-     "artikel": false,
-     "groesse": 1.2,
-     "typ": "wortkarten"
-    },
-    {
-     "text": "Einwände",
-     "stufe": "3",
-     "align": "links",
-     "typ": "ueberschrift"
-    },
-    {
-     "woerter": "Wer passt in der Nacht auf?\nDas wird bestimmt zu laut.\nAm nächsten Tag sind alle müde.\nWer räumt danach auf?",
-     "art": "karte",
-     "proZeile": 2,
-     "artikel": false,
-     "groesse": 1.2,
-     "typ": "wortkarten"
-    }
-   ]
-  },
-  {
-   "id": "b2",
    "name": "Brief mit Rahmen",
    "s": {
     "titel": "Unser Brief an die Schulleitung",
     "groesse": 13,
-    "lin": "4"
+    "lin": "4",
+    "klasse": "4"
    },
    "bs": [
     {
@@ -557,12 +694,13 @@
    ]
   },
   {
-   "id": "b3",
+   "id": "b2",
    "name": "Brief mit Kompromiss",
    "s": {
     "titel": "Unser Brief an die Schulleitung ★",
     "groesse": 13,
-    "lin": "4"
+    "lin": "4",
+    "klasse": "4"
    },
    "bs": [
     {

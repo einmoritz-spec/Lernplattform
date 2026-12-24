@@ -1,0 +1,480 @@
+{
+ "thema": "mathe/brueche-komma",
+ "titel": "Halbe-halbe beim Frühstück, aber bitte gerecht",
+ "kurz": "Die Kinder teilen Papierbrote und Toast, prüfen durch Aufeinanderlegen und entscheiden, wann zwei Stücke wirklich Hälften sind.",
+ "klasse": "1",
+ "dauer": 45,
+ "funktion": "Einführung",
+ "plan": {
+  "grobziel": "Die umgangssprachliche Bezeichnung „die Hälfte“ beim gerechten Teilen handelnd nutzen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "leitidee": "Größen und Messen",
+   "quelle": {
+    "id": "th26-m-11",
+    "t": "umgangssprachliche Formulierungen zur Bezeichnung von Bruchteilen von Größen nutzen"
+   }
+  },
+  "amk": [
+   "Mathematisch argumentieren",
+   "Mathematisch kommunizieren"
+  ],
+  "kinderziel": "Ich kann teilen und prüfen, ob beide Stücke gleich groß sind.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an zwei Stücken eines Papierbrots",
+     "mass": "durch genaues Aufeinanderlegen",
+     "inhalt": "die Gleichheit der Teile",
+     "op": "prüfen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "I",
+    "pk": [
+     "Mathematisch argumentieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "am vorgefalteten Quadrat mit zwei deutlich sichtbaren Teilen",
+     "erw": "auch bei schrägen Schnitten, bei denen ein Stück gedreht werden muss"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit Schere oder Plastikmesser",
+     "mass": "sorgfältig",
+     "inhalt": "zwei gleich große Teile eines Ganzen",
+     "op": "herstellen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mathematisch argumentieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "entlang der vorgezeichneten Faltlinie",
+     "erw": "auf mindestens drei verschiedene Arten"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "beim Teilen des Toasts mit dem Partnerkind",
+     "mass": "verlässlich",
+     "inhalt": "die Regel „Eins teilt, eins wählt“",
+     "op": "einhalten"
+    },
+    "th": [
+     "sozial",
+     "selbst"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mathematisch kommunizieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit der Bildkarte als Erinnerung",
+     "erw": "mit einem Satz dazu, warum sich genaues Schneiden dann lohnt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am eigenen Frühstück",
+     "mass": "in einem eigenen Satz",
+     "inhalt": "",
+     "op": "begründen",
+     "nach": "warum ein Stück die Hälfte ist"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "pk": [
+     "Mathematisch kommunizieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Das ist die Hälfte, weil …“",
+     "erw": "auch für zwei Hälften mit verschiedener Form"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Hase und Bär wollen halbe-halbe",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Vormachen",
+     "Kreisgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Setzt Hase und Bär in die Mitte. Sagt: „Beide haben Hunger. Jeder bekommt die Hälfte.“\nSchneidet eine Scheibe Toast sichtbar schief durch: ein großes Stück für den Bären, ein kleines für den Hasen. Wartet.\nFragt: „Was stimmt hier nicht? Zeig es mit den Händen.“\nFragt: „Wie können wir prüfen, ob zwei Stücke gleich sind?“ Lässt ein Kind die Stücke aufeinanderlegen.\nSchneidet eine zweite Scheibe in der Mitte, legt die Stücke aufeinander: „Jetzt ist es halbe-halbe. Zwei gleich große Teile, jeder ist die Hälfte.“",
+    "kinder": "Protestieren: „Der Hase hat weniger!“\nZeigen mit den Händen groß und klein.\nSchlagen vor: „Nebeneinanderhalten“, „Drauflegen“.\nEin Kind legt das kleine Stück auf das große und zeigt den Rand, der übersteht.\nSprechen im Chor: „Zwei gleich große Teile. Jeder ist die Hälfte.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "2 Stofftiere, 2 Scheiben Toast, Brettchen, Messer der Lehrkraft"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Erzähltext und Sätze"
+     }
+    ],
+    "kommentar": "Der ungerechte Schnitt betrifft Stofftiere, kein Kind wird benachteiligt. Der Protest liefert das Prüfkriterium, bevor ein Fachwort fällt."
+   },
+   {
+    "phase": "Papierbrote teilen und prüfen",
+    "min": 12,
+    "soz": [
+     "ea",
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Erkunden",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Zeigt ein Papierbrot: „Teile es so, dass zwei Hälften entstehen. Dann lege die Stücke aufeinander.“\nZeigt zu jedem Schritt die Bildkarte: schneiden, zu zweit prüfen.\nGeht herum und fragt: „Steht etwas über? Kannst du ein Stück drehen?“\nSagt bei fertigen Kindern: „Nimm das nächste Brot. Findest du einen anderen Weg?“",
+    "kinder": "Falten oder schneiden ihr erstes Brot und legen die Stücke aufeinander.\nZeigen dem Nachbarkind: „Nichts steht über.“ Das Nachbarkind prüft nach.\nDrehen ein Stück, wenn es zuerst nicht passt.\nProbieren weitere Schnitte und heben jedes Paar zusammen auf.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Papierbrote (Quadrate 15 cm, hellbraun), Kinderscheren"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Auftragszeichen"
+     }
+    ],
+    "kommentar": "Am Papier darf man sich irren und neu schneiden. Das Aufeinanderlegen macht die Gleichheit ohne Messen und ohne Zahlen überprüfbar.",
+    "auftrag": [
+     "12 Minuten",
+     "Teile dein Brot in zwei Hälften und prüfe durch Drauflegen.",
+     "Jedes Kind für sich, Prüfen mit dem Nachbarkind",
+     "Bildkarten, Faltlinie, Lehrkraft",
+     "Fertig, wenn zwei Stücke genau aufeinanderpassen.",
+     "Nachbarkind legt nach",
+     "Papierbrote"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Zwei Quadrate mit gestrichelter Faltlinie: einmal falten, auf der Linie schneiden, Stücke aufeinanderlegen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Drei leere Quadrate mit Mittelpunkt: mindestens drei Schnitte finden, auch einen schrägen durch den Punkt."
+     }
+    ]
+   },
+   {
+    "phase": "Hälfte oder nicht? Unser Plakat",
+    "min": 9,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Unterrichtsgespräch",
+     "Tafelbild entwickeln"
+    ],
+    "tz": [
+     1,
+     4
+    ],
+    "lehrer": "Hängt ein Plakat mit zwei Feldern auf: links das Ja-Zeichen, rechts das Nein-Zeichen.\nLässt nacheinander einige Paare von Stücken aufeinanderlegen und fragt: „Hälften: ja oder nein? Daumen.“ Klebt sie auf.\nZeigt Falle 1: drei gleich große Streifen. „Alle gleich. Sind das Hälften?“\nZeigt Falle 2: zwei ungleiche Stücke. Fragt: „Zwei Teile. Reicht das?“\nFasst zusammen und zeigt auf beide Felder: „Zwei Teile und gleich groß. Beides muss stimmen.“",
+    "kinder": "Zeigen ihre Stücke, legen sie vor allen aufeinander.\nEntscheiden mit dem Daumen und kleben ihr Paar mit der Lehrkraft in ein Feld.\nAntworten: „Nein, das sind drei Teile.“\nAntworten: „Nein, die sind nicht gleich.“\nSprechen nach: „Zwei Teile, gleich groß.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Plakat A2, Klebestift, die Papierbrote der Kinder"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Fallen und Plakatzeichen"
+     }
+    ],
+    "kommentar": "Die beiden Fallen trennen die zwei Bedingungen: Anzahl der Teile und gleiche Größe. Ohne Gegenbeispiele reicht vielen Kindern schon ein Schnitt als Hälfte."
+   },
+   {
+    "phase": "Frühstück: Eins teilt, eins wählt",
+    "min": 9,
+    "soz": [
+     "pa"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Lässt alle Hände waschen (in zwei Gruppen), verteilt Brettchen, Plastikmesser und je Kind eine Scheibe Toast.\nMacht die Regel vor: „Du teilst. Dein Partnerkind wählt zuerst. Dann tauscht ihr.“\nGeht herum: „Leg die Stücke aufeinander. Hast du fair geteilt?“\nLässt eine Hälfte liegen für den Kreis und dann gemeinsam essen.",
+    "kinder": "Waschen die Hände.\nEin Kind schneidet, das andere sucht zuerst ein Stück aus. Dann schneidet das zweite Kind seine Scheibe.\nLegen die Stücke aufeinander, bevor gewählt wird.\nBehalten eine Hälfte auf dem Brettchen und essen die andere.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "24 Scheiben Toast und 4 Ersatz, glutenfreie extra, 12 Brettchen, 12 Plastikmesser, Servietten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Auftragszeichen"
+     }
+    ],
+    "kommentar": "Wer teilt und als Zweiter nimmt, hat selbst Grund, genau zu schneiden. Jedes Kind schneidet einmal und wählt einmal.",
+    "auftrag": [
+     "9 Minuten",
+     "Teile deinen Toast in zwei Hälften.",
+     "Zu zweit: eins teilt, eins wählt, dann Tausch",
+     "Bildkarte „tauschen“, Partnerkind",
+     "Fertig, wenn jedes Kind einmal geteilt und einmal gewählt hat.",
+     "Stücke aufeinanderlegen",
+     "Toast teilen"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Vor dem Schneiden die Mitte mit dem Messerrücken leicht eindrücken, dann erst durchschneiden."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Schräg von Ecke zu Ecke schneiden und prüfen, ob die Dreiecke aufeinanderpassen."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Das ist die Hälfte, weil …",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Daumenprobe"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Sagt: „Halte eine Hälfte hoch. Sag: Das ist die Hälfte, weil …“\nZeigt ein Toastdreieck und ein Toastrechteck aus zwei ganzen Scheiben: „Verschiedene Form. Sind beide eine Hälfte?“\nHält die Hälfte einer Minischeibe neben die Hälfte eines Toasts: „Beides Hälften. Warum ist eine größer?“\nDaumenprobe: „Ich kann prüfen, ob zwei Stücke Hälften sind.“ Dann essen alle ihr letztes Stück.",
+    "kinder": "Sagen reihum in kurzen Runden: „… weil beide Teile gleich groß sind.“\nAntworten: „Ja, jedes ist eins von zwei gleichen Stücken vom ganzen Toast.“\nAntworten: „Das kleine Brot war schon vorher kleiner.“\nZeigen mit dem Daumen und essen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Toaststücke, 1 Scheibe Mini-Toast oder kleines Brot"
+     }
+    ],
+    "kommentar": "Der eigene Satz bündelt beide Bedingungen. Das kleine und das große Brot zeigen, dass die Hälfte immer zu ihrem Ganzen gehört."
+   }
+  ],
+  "material": "3 Papierbrote je Kind (Quadrate 15 cm, hellbraun) und 10 Ersatz\n24 Kinderscheren\n30 Scheiben Toast, bei Bedarf glutenfreie auf eigenem Brettchen; 1 Scheibe Mini-Toast oder kleines Brot\n12 Frühstücksbrettchen, 24 Plastikmesser, Servietten, Lappen\n2 Stofftiere, Brettchen und Messer für die Lehrkraft\n1 Plakat A2, 4 Klebestifte, 3 gleiche Papierstreifen und 2 ungleiche Stücke",
+  "notizen": "Plan B\n– Kein Essen möglich: Auch Frühstücksrunde mit Papierbroten durchführen, Regel und Prüfen bleiben gleich.\n– Zeit knapp: Auf das Plakat nur die beiden Gegenbeispiele und zwei Kinderpaare kleben.\nErwartete Ergebnisse\n– Hälften: Schnitt gerade durch die Mitte, längs, quer oder schräg. Ein Stück muss dabei manchmal gedreht werden.\n– Keine Hälften: drei Teile oder zwei ungleiche Teile.\nSicherheit und Hygiene\n– Vorab Allergien und Unverträglichkeiten erfragen. Glutenfreien Toast getrennt lagern und auf eigenem Brettchen mit eigenem Messer schneiden.\n– Hände waschen, Tische abwischen. Kinder schneiden Toast nur mit Plastikmessern. Niemand muss essen.\nOrganisation\n– Hände in zwei Gruppen waschen, die andere legt Brettchen aus.",
+  "sachanalyse": "Gleich groß gehört zur Hälfte\n– Damit ein Teil ein Bruchteil heißen darf, müssen alle Teile des Ganzen gleich groß sein [[pwb 25]]\n– Manche Lernende teilen in die richtige Anzahl Stücke, machen diese aber ungleich groß [[pkemibr4]]\n– Zum eigenen Herstellen von Teilen eignen sich rechteckige Formen und Strecken besser als Kreise [[pwb 24–25]]\nVom Alltag zur Vorstellung\n– Teilen beim Kuchen ist eine frühe Erfahrung, führt allein aber noch nicht zu sicheren Bruchvorstellungen [[pkemibr2]]\n– Eine Vorstellung wächst durch Wechsel zwischen Handlung, Bild und Sprache [[pkemibr2]]\n– Noch zu Beginn der Klasse 6 ist außer zur Hälfte und teils zum Viertel wenig Vorwissen da, deshalb lange anschaulich arbeiten [[pwb 36]]\nDas Ganze zählt\n– Die Hälfte eines kleinen Apfels ist kleiner als die Hälfte eines großen [[pkemibr4]]",
+  "lernvoraussetzungen": "Die Kinder kennen Teilen aus dem Alltag und können mit der Schere an einer Linie schneiden. Lesen ist nicht nötig. Die Wörter „gleich“ und „größer“ werden verstanden.",
+  "lv": {
+   "vw": [
+    {
+     "t": "„gleich groß“, „größer“ und „kleiner“ am Gegenstand unterscheiden",
+     "kb": "sach",
+     "tz": [
+      1,
+      4
+     ]
+    },
+    {
+     "t": "an einer Linie falten und schneiden",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "zu zweit abwechselnd handeln",
+     "kb": "selbst",
+     "tz": [
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Zwei Stücke sind schon Hälften, egal wie groß sie sind."
+    },
+    {
+     "t": "Die Hälfte ist immer gleich viel, auch bei einem kleineren Brot."
+    },
+    {
+     "t": "Ein Dreieck und ein Rechteck können nicht beide die Hälfte sein."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Faltlinie und eingedrückte Mitte als Hilfe beim Schneiden",
+     "art": "diff"
+    },
+    {
+     "t": "Weitere Schnittformen und Formvergleich für sichere Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Merksatz mit Gesten im Chor sprechen",
+     "art": "sprache"
+    },
+    {
+     "t": "Allergien abfragen und Papierbrote vorbereiten",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann an zwei Stücken eines Papierbrots durch genaues Aufeinanderlegen die Gleichheit der Teile prüfen.",
+   "Der Schüler kann mit Schere oder Plastikmesser sorgfältig zwei gleich große Teile eines Ganzen herstellen.",
+   "Der Schüler kann beim Teilen des Toasts mit dem Partnerkind verlässlich die Regel „Eins teilt, eins wählt“ einhalten.",
+   "Der Schüler kann am eigenen Frühstück in einem eigenen Satz begründen, warum ein Stück die Hälfte ist."
+  ],
+  "vorher": [
+   {
+    "t": "Eltern nach Allergien und Unverträglichkeiten fragen, ggf. glutenfreien Toast besorgen",
+    "tage": 7
+   },
+   {
+    "t": "Papierbrote schneiden: je Kind 3 Quadrate. Für Basis 2 mit gestrichelter Mittellinie, für Erweitert 3 mit Mittelpunkt",
+    "tage": 2
+   },
+   {
+    "t": "3 gleiche Streifen und 2 ungleiche Stücke als Fallen schneiden",
+    "tage": 1
+   },
+   {
+    "t": "Toast, Brettchen, Plastikmesser bereitstellen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Erzähltext und Sätze",
+    "art": "text",
+    "text": "Erzählen:\n„Hase und Bär haben nur noch eine Scheibe Toast. Sie rufen: halbe-halbe! Ich schneide für sie.“\n\nMerksatz:\n„Zwei Teile. Gleich groß. Jeder ist die Hälfte.“\n\nSatzanfang für den Kreis:\n„Das ist die Hälfte, weil …“"
+   },
+   {
+    "id": "k2",
+    "name": "Auftragszeichen",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Waschen",
+      "r": "",
+      "bild": "zeichen:waschen"
+     },
+     {
+      "v": "Schneiden",
+      "r": "",
+      "bild": "zeichen:schneiden"
+     },
+     {
+      "v": "Zu zweit",
+      "r": "",
+      "bild": "zeichen:zuzweit"
+     },
+     {
+      "v": "Tauschen",
+      "r": "",
+      "bild": "zeichen:tauschen"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Plakatzeichen",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Ja",
+      "r": "",
+      "bild": "zeichen:ja"
+     },
+     {
+      "v": "Nein",
+      "r": "",
+      "bild": "zeichen:nein"
+     }
+    ]
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Echt oder geschummelt?",
+   "min": 5,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Lernspiel"
+   ],
+   "tz": [
+    1,
+    4
+   ],
+   "lehrer": "Sagt: „Schneide ein Brot in zwei Stücke. Entscheide heimlich: Hälften oder geschummelt?“\nDas Partnerkind rät erst mit dem Daumen und prüft dann.\nFragt: „Woran hast du es vor dem Drauflegen gesehen? Hat dein Auge recht gehabt?“",
+   "kinder": "Schneiden je ein Ersatzbrot gerecht oder ungleich.\nRaten, legen aufeinander und sagen: „Hälften, weil nichts übersteht“ oder „Keine Hälften, ein Stück ist größer.“\nTauschen die Rollen.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "je Kind 1 Papierbrot aus dem Ersatz, Schere"
+    }
+   ],
+   "kommentar": "Die Kinder vergleichen den Blick mit der Prüfung. Bei knapp ungleichen Stücken merken sie, warum man drauflegen muss. Lohnt sich, wenn das Frühstück früh fertig ist."
+  },
+  "dida": {
+   "exemplar": "Die Hälfte ist der erste Bruchteil, den Kinder benennen. An ihr lässt sich die Bedingung klären, die für jeden weiteren Bruchteil gilt: Die Teile eines Ganzen müssen gleich groß sein. Das Toastbrot steht für jedes Ganze, das man durch Aufeinanderlegen prüfen kann.",
+   "gegenwart": "„Halbe-halbe“ sagen Schulanfänger beim Teilen von Keksen, Brezeln und Äpfeln, oft ohne dass die Stücke gleich sind. Wer das kleinere Stück bekommt, beschwert sich. Daraus entsteht in der Stunde das Prüfen.",
+   "zukunft": "Später kommen Viertel, die Halbe einer Stunde oder eines Meters und das Halbieren von Zahlen. Alle bauen darauf, dass „halb“ zwei gleiche Teile meint und zu einem bestimmten Ganzen gehört.",
+   "struktur": "Eine Hälfte braucht zwei Dinge zugleich: Das Ganze ist in genau zwei Teile zerlegt, und beide Teile sind gleich groß. Die Form darf verschieden aussehen, etwa Dreieck oder Rechteck. Wie groß eine Hälfte ist, hängt vom Ganzen ab.",
+   "zugang": "Der schiefe Schnitt für Hase und Bär ruft Protest hervor, noch bevor ein Wort erklärt ist. Alle Kinder kommen über Schauen, Schneiden und Drauflegen hinein. Gelesen werden muss nichts, die Schritte stehen als Zeichen an der Tafel.",
+   "reduktion": "Nur Halbe, nur ein rechteckiges Ganzes, keine Bruchzeichen und keine Maßzahlen. Gleich groß wird mit deckungsgleich geprüft. Dass auch verschieden geformte Stücke gleich viel Fläche haben können, wird nur am Ende mit Dreieck und Rechteck gezeigt und nicht geprüft.",
+   "methodik": "Erst Papier, dann Toast: Am Papierbrot darf beliebig oft neu geschnitten werden, beim Essen gilt es. Die Gegenbeispiele kommen nach dem eigenen Schneiden, weil die Kinder dann mit ihren Stücken argumentieren können. Die Regel „Eins teilt, eins wählt“ macht genaues Schneiden für die Schneidenden selbst wichtig.",
+   "diff": "Alle schneiden, prüfen durch Drauflegen und sagen den Satz. Basis hat die gestrichelte Faltlinie und drückt beim Toast erst die Mitte ein. Erweitert sucht drei verschiedene Schnitte durch den Mittelpunkt und vergleicht Formen. Wer beim ersten Brot sichtbar ungleich schneidet, bekommt das Quadrat mit Linie.",
+   "schwierig": "Ein Kind hält die Stücke nur nebeneinander: Stücke in die Hand geben und „drauflegen“ vormachen. Schräge Stücke passen scheinbar nicht: eines drehen lassen. Beim Frühstück will niemand das Messer abgeben: Die Lehrkraft zeigt die Karte „Tauschen“ und zählt mit, wer schon geschnitten hat."
+  }
+ },
+ "blaetter": []
+}

@@ -56,7 +56,7 @@
      "mass": "mit eigenen Worten",
      "inhalt": "",
      "op": "begründen",
-     "nach": "warum beim Minusrechnen am Ende wieder dazugerechnet wird"
+     "nach": "warum bei diesem Trick am Ende wieder dazugerechnet wird"
     },
     "th": [
      "sach"
@@ -137,19 +137,25 @@
      1,
      2
     ],
-    "lehrer": "Erzählt: „Mara hat 543 € für ihr neues Fahrrad gespart. Es kostet 198 €. Sie gibt der Verkäuferin zwei Hunderterscheine.“\nLegt 543 € Rechengeld aus und fragt: „Was passiert jetzt?“\nLässt das Wechselgeld spielen und fragt: „Wie viel Geld hat Mara danach?“\nSchreibt neben die Aufgabe 543 − 198 die Hilfsaufgabe 543 − 200 und fragt: „Warum rechne ich nicht genau 198 weg?“",
-    "kinder": "Vermuten, was Mara zurückbekommt: „2 Euro.“\nSpielen Kauf und Wechselgeld nach und rechnen: 543 minus 200 ergibt 343, mit den 2 Euro zurück sind es 345.\nBegründen: „200 ist leichter als 198.“",
+    "lehrer": "Erzählt Maras Geschichte.\nLegt 543 € Rechengeld aus und fragt: „198 € kostet das Rad. Mara hat es eilig und gibt nur große Scheine. Was passiert jetzt?“\nLässt zwei Kinder Verkäuferin und Mara spielen: zwei Hunderter hin, 2 € zurück. Fragt: „Wie viel Geld hat Mara danach?“\nSchreibt 543 − 198 und darunter 543 − 200 an und fragt: „Darf ich das? Was muss ich danach noch tun?“\nNennt das Ziel: „Wir finden heraus, wann erst zu viel wegnehmen hilft und was dann kommt.“",
+    "kinder": "Vermuten: „Sie bekommt 2 € zurück.“\nSpielen Kauf und Wechselgeld nach und zählen: „343 und 2 sind 345.“\nAntworten: „200 ist leichter als 198. Aber dann sind 2 € zu viel weg, die kommen wieder dazu.“",
     "medien": [
      {
       "typ": "frei",
-      "name": "Rechengeld: 5 Hunderter, 4 Zehner, 3 Euro (zwei der Hunderter zum Bezahlen), 2 Euro Wechselgeld"
+      "name": "Rechengeld: 5 Hunderter, 4 Zehner, 3 Euro, dazu 2 Euro Wechselgeld"
      },
      {
-      "typ": "frei",
-      "name": "Tafel mit den beiden Aufgaben"
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Maras Geschichte"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Tafelbild"
      }
     ],
-    "kommentar": "Die Kinder kennen Wechselgeld aus dem Alltag. So wird sichtbar, warum man die 2 Euro zurückbekommt und am Ende dazurechnet [[pkbhr 8]]."
+    "kommentar": "Beim Wechselgeld ist sofort klar, in welche Richtung ausgeglichen wird: Wer zu viel gegeben hat, bekommt etwas zurück. Diese Erfahrung trägt später den Schritt am Rechenstrich."
    },
    {
     "phase": "Bearbeitungsphase",
@@ -168,8 +174,8 @@
      3,
      4
     ],
-    "lehrer": "Erklärt den Auftrag am Blatt „Zu viel bezahlt“ und verteilt je Paar Rechengeld.\nGeht herum und fragt: „Wohin springst du zuerst? Und warum springst du dann wieder zurück?“\nHilft Paaren, die wieder subtrahieren: „Zeig mir mit dem Geld: Hast du jetzt zu viel oder zu wenig bezahlt?“\nBittet ein Paar mit richtiger und ein Paar mit fehlerhafter Lösung um die Vorstellung.",
-    "kinder": "Zeichnen am Rechenstrich: großer Sprung zurück um 200, kleiner Sprung vor um 2.\nSpielen den Kauf mit Rechengeld nach.\nPrüfen den Weg von Jonas und verbessern ihn.\nSchnelle Paare entscheiden, welche Aufgaben sich für den Trick lohnen.",
+    "lehrer": "Erklärt den Auftrag am Blatt „Zu viel bezahlt“ und verteilt je Paar Rechengeld in einer Dose.\nGeht herum und fragt: „Wohin springst du zuerst? Und warum springst du dann wieder zurück?“\nHilft Paaren, die noch einmal abziehen: „Zeig mir mit dem Geld: Hast du jetzt zu viel oder zu wenig bezahlt?“\nLegt Tippkarten an die Tische, an denen der erste Sprung fehlt.\nBittet ein Paar mit verbessertem Jonas-Weg, ihn gleich vorzustellen.",
+    "kinder": "Spielen den Kauf mit Rechengeld nach.\nZeichnen am Rechenstrich: großer Sprung zurück, kleiner Sprung vor.\nPrüfen den Weg von Jonas und verbessern ihn.\nSchnelle Paare entscheiden, bei welchen Aufgaben sich der Trick lohnt.",
     "medien": [
      {
       "typ": "blatt",
@@ -177,7 +183,12 @@
      },
      {
       "typ": "frei",
-      "name": "je Paar: Rechengeld bis 600 Euro"
+      "name": "je Paar Rechengeld bis 600 Euro"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Tippkarten"
      },
      {
       "typ": "werkz",
@@ -185,15 +196,25 @@
       "name": "Timer"
      }
     ],
-    "kommentar": "Am Rechenstrich wird der Weg als Bogen sichtbar [[pkbhr 7]]. Die fehlerhafte Korrektur ist ein häufiger Fehler [[pkbhssub 4–6]] und wird deshalb bewusst zum Untersuchen angeboten.",
+    "kommentar": "Geld und Strich zeigen denselben Vorgang zweimal, einmal zum Anfassen und einmal als Zeichnung. Der falsche Weg von Jonas macht den Ausgleich zum Streitpunkt, ohne dass ein Kind der Klasse den Fehler gemacht haben muss.",
     "auftrag": [
      "17 Minuten",
      "Rechnet mit dem Trick, zeichnet die Sprünge und prüft den Weg von Jonas.",
      "Zu zweit, ein Kind bezahlt mit Geld, das andere zeichnet, dann tauschen",
-     "Rechengeld, Rechenstrich, Tippkarte: Erst Hunderter wegnehmen, dann zurückholen",
+     "Rechengeld, Rechenstrich, Tippkarte",
      "Fertig, wenn Aufgabe 1 und 2 gelöst sind, dann weiter mit drei Sternen.",
-     "Legt das Ergebnis mit Geld nach.",
+     "Legt das Ergebnis mit Geld nach und vergleicht.",
      "Blatt „Zu viel bezahlt“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Jeden Kauf zuerst mit Rechengeld spielen, dann die zwei Sprünge in den Rechenstrich zeichnen. Die Tippkarte liegt am Platz. Aufgabe 1 und 2 reichen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Aufgabe 1 ohne Geld, dann Aufgabe 2 und 3. Danach eine eigene Aufgabe erfinden, bei der sich der Trick lohnt, und eine, bei der er sich nicht lohnt."
+     }
     ]
    },
    {
@@ -212,19 +233,30 @@
      3,
      4
     ],
-    "lehrer": "Bittet das Paar mit dem Fehler, den Weg zu erklären: „Was hat Jonas vergessen oder verwechselt?“\nZeichnet den richtigen Rechenstrich an die Tafel und vergleicht mit dem Weg „erst 100, dann 90, dann 8“.\nFragt: „Welcher Weg ist bei 198 geschickter? Und bei 247?“\nHält fest: Wenn die Zahl kurz vor dem Hunderter liegt, lohnt sich der Trick.",
-    "kinder": "Erklären: „Er hat noch 2 weggenommen, aber er muss 2 zurückholen.“\nVergleichen beide Wege: mit dem Trick zwei Schritte, sonst drei.\nBegründen: „247 ist weit weg von 300, da rechne ich lieber schrittweise.“",
+    "lehrer": "Bittet ein Paar, den Weg von Jonas zu erklären: „Was ist bei ihm schiefgegangen?“\nZeichnet den richtigen Rechenstrich an und daneben den Weg „erst 100, dann 90, dann 8“.\nDeckt das Plakat mit beiden Wegen auf und fragt: „Welcher Weg ist bei 198 geschickter? Und bei 247?“\nLässt die Antwort zu 625 − 247 erst zu zweit flüstern.\nHält an der Tafel fest: „Die Zahl liegt kurz vor dem Hunderter. Dann lohnt sich der Trick: erst zu viel weg, dann zurück.“",
+    "kinder": "Erklären: „Er hat noch 2 weggenommen, aber er muss 2 zurückholen.“\nVergleichen: „Mit dem Trick sind es zwei Schritte, sonst drei.“\nBegründen: „247 ist weit weg von 300. Da müsste ich 53 zurückholen, da rechne ich lieber schrittweise.“\nSprechen den Merksatz mit eigenen Worten nach.",
     "medien": [
      {
       "typ": "blatt",
       "ref": "b2"
      },
      {
-      "typ": "frei",
-      "name": "Rechengeld, Tafel mit zwei Rechenstrichen"
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Satzstreifen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Tafelbild"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Lösungen"
      }
     ],
-    "kommentar": "Die Kinder lernen, dass es mehrere richtige Wege gibt und dass man nach den Zahlen wählt [[pkbhr 2]]. Der Vergleich mit dem schrittweisen Weg zeigt den Vorteil, ohne ihn vorzuschreiben [[mrdk 16]]."
+    "kommentar": "Erst an der Aufgabe 625 − 247, bei der der Trick wenig bringt, zeigt sich, dass die Kinder nach den Zahlen wählen und nicht nur das neue Verfahren anwenden."
    },
    {
     "phase": "Reflexion",
@@ -242,19 +274,24 @@
      2,
      4
     ],
-    "lehrer": "Teilt die Exit-Tickets aus und schreibt an: „602 − 199“ und „602 − 147“.\nBittet: „Rechne eine Aufgabe mit dem Trick und schreibe, warum du sie gewählt hast.“\nLässt zwei Kinder ihre Wahl nennen.",
-    "kinder": "Wählen eine Aufgabe, lösen sie mit Rechenstrich oder Geld und begründen die Wahl.\nNennen: „199 ist fast 200.“",
+    "lehrer": "Teilt die Zettel aus und zeigt: „602 − 199 oder 602 − 147“.\nBittet: „Such die Aufgabe aus, bei der sich der Trick lohnt. Rechne sie so und schreibe, warum.“\nLässt zwei Kinder ihre Wahl nennen und fragt zurück zum Ziel: „Was passiert beim Trick nach dem großen Sprung?“\nSammelt die Zettel ein.",
+    "kinder": "Wählen, rechnen mit Rechenstrich oder Geld und begründen.\nSagen: „199 ist fast 200. Ich nehme 200 weg und hole 1 zurück.“\nAntworten: „Man holt das zurück, was zu viel war.“",
     "medien": [
      {
       "typ": "blatt",
       "ref": "b3"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Lösungen"
      }
     ],
-    "kommentar": "Die Karte zeigt, wer den Ausgleich richtig macht und wer die Wahl begründen kann. Daraus folgt die Übung in der nächsten Stunde."
+    "kommentar": "Zwei ähnlich aussehende Aufgaben trennen die Wahl vom Rechnen. Auf dem Zettel steht für jedes Kind, ob der Ausgleich stimmt und ob die Wahl einen Grund hat."
    }
   ],
-  "material": "Rechengeld: je Paar Hunderterscheine, Zehner und Euro bis 600, für vorne das gleiche größer\nJe Paar: Blatt „Zu viel bezahlt“\nFür die Tafel: Blatt „Zwei Wege“, zwei vorbereitete Rechenstriche\nTippkarten mit dem Satz „Erst Hunderter wegnehmen, dann zurückholen“\nJe Kind: Exit-Ticket, Timer",
-  "notizen": "Didaktischer Schwerpunkt\n– Eine Strategie in dieser Stunde: die Hilfsaufgabe beim Minus mit dem Ausgleich.\n– Die Geldgeschichte trägt die Erklärung: Wer zu viel bezahlt, bekommt zurück.\n\nDifferenzierung\n– Basis: Rechengeld auf dem Tisch, vorgezeichneter Rechenstrich, zuerst Aufgabe 1a mit 2 Euro zurück.\n– Erweitert: Aufgabe 3 mit 3 Euro Ausgleich, eigene Aufgaben finden, Auswahl begründen.\n– Sprache: Die Satzanfänge „Ich nehme erst … weg“ und „Dann hole ich … zurück, weil …“ hängen an der Tafel.\n– Kinder, die den Stellenwert noch unsicher haben, rechnen zuerst im Zahlenraum bis 100 (83 − 29).\n\nWenn die Zeit knapp wird\n– Im Blatt reichen Aufgabe 1 und 2, die dritte wird zur Übungsstunde.\n– Das Exit-Ticket bleibt, sonst fehlt der Lernstand.",
+  "material": "12 Dosen Rechengeld (je Hunderter bis 600, Zehner, Euro), 1 Satz größeres Rechengeld für vorne\nJe Paar 2 Blätter „Zu viel bezahlt“\nPlakat „Zwei Wege“ für die Tafel\nJe Kind 1 Abschlusszettel\n1 Timer",
+  "notizen": "Plan B\n– Ohne Rechengeld: Scheine als Rechtecke mit Zahl auf Papier zeichnen und hin- und herschieben.\n– Wird die Zeit knapp, reichen Aufgabe 1 und 2. Der Abschlusszettel bleibt, er zeigt den Lernstand.\nErwartet\n– Die meisten rechnen den großen Sprung sicher. Die Richtung des zweiten Sprungs ist der Prüfstein.\n– Aufgabe 1: 163 und 336.\nOrganisation\n– Die Geldgeschichte und das Geld bleiben vorn sichtbar liegen, damit man beim Vergleich darauf zeigen kann.",
   "sachanalyse": "Halbschriftlich rechnen\n– Aufgaben werden in leichtere Teilaufgaben zerlegt, Schritte notiert, ein bestimmter Rechenweg ist nicht vorgegeben [[pkbhsadd 1]]\n– Hauptstrategien sind Stellenweise, Schrittweise, Hilfsaufgabe und Vereinfachen, Mischformen kommen vor [[pkbhr 2]]\n– Ziel ist, je nach Aufgabe den sinnvollen Weg zu wählen, das flexible Rechnen [[pkbhr 2]]\nDie Hilfsaufgabe\n– Die Aufgabe wird geschickt verändert, die Veränderung muss am Ende ausgeglichen werden [[pkbhr 8]]\n– Sie bietet sich an, wenn Zahlen nahe an glatten Stellenwerten liegen [[pkbhr 8]]\n– Am Rechenstrich werden die Teilaufgaben als Bögen dargestellt [[pkbhr 7]]\nAbgrenzung und Fehler\n– Beim schrittweisen Rechnen wird nur eine Zahl zerlegt, beim Minus muss das der Subtrahend sein [[pkbhr 6]]\n– Bei der Subtraktion kommen fehlende oder falsche Korrekturen bei der Hilfsaufgabe vor [[pkbhssub 4–6]]\nUnterricht\n– Die Strategien werden anschaulich mit Material erarbeitet, Vor- und Nachteile werden aktiv besprochen [[pkbhr 2]]\n– Die Lehrkraft spricht zuerst über die eigenen Wege der Kinder und bietet Rechentricks an, ohne sie vorzusetzen [[mrdk 16]]",
   "lernvoraussetzungen": "Die Kinder rechnen mit Zehnern und Hundertern bis 1000 und haben das schrittweise Rechnen beim Minus kennengelernt. Manche nutzen beim Plus schon eine Hilfsaufgabe. Den Ausgleich in Gegenrichtung beim Minus üben sie in dieser Stunde zum ersten Mal.",
   "lv": {
@@ -330,9 +367,124 @@
   },
   "ziele": [
    "Der Schüler kann mit Rechengeld und Rechenstrich richtig Minusaufgaben wie 543 − 198 mit der Hilfsaufgabe lösen.",
-   "Der Schüler kann am Beispiel des Bezahlens mit zwei Hunderterscheinen mit eigenen Worten begründen, warum beim Minusrechnen am Ende wieder dazugerechnet wird.",
+   "Der Schüler kann am Beispiel des Bezahlens mit zwei Hunderterscheinen mit eigenen Worten begründen, warum bei diesem Trick am Ende wieder dazugerechnet wird.",
    "Der Schüler kann an einem vorgegebenen falschen Rechenweg nachvollziehbar den Fehler beim Ausgleich berichtigen.",
    "Der Schüler kann bei verschiedenen Minusaufgaben begründet entscheiden, ob sich die Hilfsaufgabe lohnt."
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Genau 5 zurückholen",
+   "min": 5,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Aufgaben bearbeiten",
+    "Partnerkontrolle"
+   ],
+   "tz": [
+    2,
+    4
+   ],
+   "lehrer": "Stellt ein Rätsel: „Erfindet eine Minusaufgabe, bei der man am Ende genau 5 zurückholen muss.“\nLässt die Aufgabe mit dem Nachbarpaar tauschen und fragt: „Woran habt ihr die zweite Zahl gebaut?“",
+   "kinder": "Erfinden zum Beispiel 640 − 295, rechnen 640 − 300 = 340 und 340 + 5 = 345.\nLösen die Aufgabe des Nachbarpaars und sagen: „Die zweite Zahl liegt 5 vor dem Hunderter.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "Rückseite des Blattes, Rechengeld"
+    }
+   ],
+   "kommentar": "Hier denken die Kinder vom Ausgleich zur Aufgabe zurück. Das lohnt sich, wenn Blatt und Vergleich früh abgeschlossen sind. Ohne die Reserve ist das Ziel erreicht."
+  },
+  "dida": {
+   "exemplar": "543 − 198 steht für alle Aufgaben, bei denen eine Zahl knapp unter einer glatten Zahl liegt. An ihr lässt sich allgemein zeigen, dass man eine Aufgabe verändern darf, wenn man die Veränderung danach wieder ausgleicht.",
+   "gegenwart": "Die Kinder kennen Preise wie 1,99 € oder 198 € und haben gesehen, dass man mehr gibt und Geld zurückbekommt. Sie tun das beim Einkaufen, ohne es als Rechenweg zu betrachten.",
+   "zukunft": "Das Verändern und Ausgleichen braucht man später beim Überschlagen, beim Rechnen mit Kommazahlen und beim Umformen von Termen. Wer jetzt auf die Zahlen schaut, bevor er rechnet, kann in Klasse 4 auch gegen das schriftliche Verfahren abwägen.",
+   "struktur": "Drei Größen hängen zusammen: was weggenommen werden soll, was tatsächlich weggenommen wird und der Unterschied zwischen beiden. Weil zu viel weggenommen wurde, ist das Zwischenergebnis zu klein, also wird der Unterschied addiert. Ob sich der Weg lohnt, hängt davon ab, wie klein dieser Unterschied ist.",
+   "zugang": "Die Geldgeschichte lässt die Richtung des Ausgleichs erleben, bevor eine Rechnung dasteht. Fragwürdig wird sie an Jonas, dessen Weg fast richtig aussieht und trotzdem 4 danebenliegt.",
+   "reduktion": "Behandelt wird nur die Hilfsaufgabe beim Minus, bei der die abgezogene Zahl aufgerundet wird. Das Verändern der ersten Zahl, das gleichsinnige Verändern beider Zahlen und das Ergänzen bleiben weg, weil ihre Ausgleiche sonst verwechselt werden. Das Wort „Trick“ meint hier einen Weg, den man begründen kann.",
+   "methodik": "Gespielt wird vor der Zeichnung, damit die Sprünge am Rechenstrich eine Handlung abbilden. Partnerarbeit mit getrennten Rollen verlangt, dass das eine Kind sagt, was das andere zeichnet. Der schrittweise Weg kommt erst beim Vergleich daneben, weil sich die Stärke des neuen Weges nur gegen einen bekannten zeigt.",
+   "diff": "Alle rechnen die zwei Aufgaben am Strich und prüfen Jonas. Basis hat Rechengeld und Tippkarte und spielt jeden Kauf, Erweitert arbeitet ohne Geld und erfindet eigene Aufgaben. Wer beim ersten Kauf den Zehner nicht wechseln kann oder die Stellen verwechselt, übt zunächst 83 − 29 mit Geld.",
+   "schwierig": "Manche Kinder ziehen den Ausgleich ein zweites Mal ab: Dann wird der Kauf noch einmal gespielt und gefragt, wessen Geld die 2 € sind. Andere runden beide Zahlen: Das Geld zeigt, dass nur der Preis anders bezahlt wird, Maras Erspartes bleibt. Wer den Trick überall nutzt, erhält 625 − 247 und zählt die Schritte beider Wege."
+  },
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Maras Geschichte",
+    "art": "text",
+    "text": "Mara hat 543 € für ein neues Fahrrad gespart.\nDas Rad kostet 198 €.\nSie gibt der Verkäuferin zwei Hunderterscheine.\nWas passiert jetzt?"
+   },
+   {
+    "id": "k2",
+    "name": "Tippkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "basis",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Erst den ganzen Hunderter wegnehmen.",
+      "r": "",
+      "bild": "zeichen:minus"
+     },
+     {
+      "v": "War das zu viel? Dann hole es zurück.",
+      "r": "",
+      "bild": "zeichen:plus"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Satzstreifen",
+    "art": "karten",
+    "gr": "streifen",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Ich nehme erst … weg.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Dann hole ich … zurück, weil …",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Der Trick lohnt sich, weil …",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Erst zu viel weg, dann zurück\n\n543 − 198 = ?\n543 − 200 = 343     (2 zu viel weg)\n343 +   2 = 345     (2 zurück)\n\nSo geht es auch: 543 − 100 = 443, 443 − 90 = 353, 353 − 8 = 345\n\nDer Trick lohnt sich, wenn die Zahl kurz vor dem Hunderter liegt."
+   },
+   {
+    "id": "k5",
+    "name": "Lösungen",
+    "art": "text",
+    "text": "Blatt Aufgabe 1: 462 − 300 = 162, 162 + 1 = 163.   534 − 200 = 334, 334 + 2 = 336.\nAufgabe 2: Jonas zieht die 2 noch einmal ab. Richtig: 343 + 2 = 345.\nAufgabe 3: Lohnt sich bei 625 − 299 = 326 und 802 − 397 = 405. 625 − 247 = 378 rechnet man besser anders.\nAbschlusszettel: 602 − 199 lohnt sich: 602 − 200 = 402, 402 + 1 = 403. (602 − 147 = 455)"
+   }
+  ],
+  "vorher": [
+   {
+    "t": "Rechengeld je Paar in einer Dose vorsortieren (Hunderter bis 600, Zehner, Euro) und großes Geld für vorne bereitlegen",
+    "tage": 1
+   },
+   {
+    "t": "Blätter drucken, das Plakat „Zwei Wege“ groß drucken, Tippkarten und Satzstreifen schneiden",
+    "tage": 1
+   },
+   {
+    "t": "Zwei leere Rechenstriche an die Innenseite der Tafel zeichnen",
+    "tage": 0
+   }
   ]
  },
  "blaetter": [
@@ -342,11 +494,12 @@
    "s": {
     "titel": "Zu viel bezahlt",
     "groesse": 13,
-    "lin": "k7"
+    "lin": "k7",
+    "klasse": "3"
    },
    "bs": [
     {
-     "anw": "Rechne mit dem Trick. Zeichne die Sprünge ein.",
+     "anw": "Rechne mit dem Trick. Zeichne beide Sprünge ein.",
      "modus": "leer",
      "op": "−",
      "bis": "1000",
@@ -357,14 +510,14 @@
      "eigenAn": true,
      "items": [
       {
-       "a": 543,
-       "b": 198,
+       "a": 462,
+       "b": 299,
        "minus": true,
        "st": "hilfs"
       },
       {
-       "a": 462,
-       "b": 299,
+       "a": 534,
+       "b": 198,
        "minus": true,
        "st": "hilfs"
       }
@@ -400,7 +553,9 @@
      "klasse": false,
      "nr": false
     },
-    "seitenzahl": false
+    "seitenzahl": false,
+    "klasse": "3",
+    "lin": "3"
    },
    "bs": [
     {
@@ -426,7 +581,9 @@
      "klasse": false,
      "nr": false
     },
-    "seitenzahl": false
+    "seitenzahl": false,
+    "klasse": "3",
+    "lin": "3"
    },
    "bs": [
     {

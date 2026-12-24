@@ -115,12 +115,12 @@
     "tz": [
      1
     ],
-    "lehrer": "Lässt ein Kind quer durch den Raum gehen und ein zweites laut mitzählen. Unterbricht mitten darin mit einer Frage an das zählende Kind.\nFragt: „Was musstest du im Kopf behalten? Wann hat sich die Zahl geändert? Womit hast du angefangen?“\nZeigt den Minicomputer: „Er soll das Zählen übernehmen.“ Nennt das Ziel: „Am Ende wissen wir, wie genau unser Schrittzähler ist.“\nSchreibt an: merken, ändern, Start.",
-    "kinder": "Zwei Kinder gehen und zählen, die anderen zählen leise mit.\nAntworten: „Die letzte Zahl“, „Bei jedem Schritt eins mehr“, „Bei null“.\nVermuten, wie das Gerät einen Schritt bemerken kann, etwa „Es wackelt dann“.",
+    "lehrer": "Lässt ein Kind quer durch den Raum gehen und ein zweites laut mitzählen. Fragt mitten darin: „Bei welcher Zahl bist du gerade?“\nFragt danach: „Was musstest du im Kopf behalten? Wann hat sich die Zahl geändert? Womit hast du angefangen?“\nZeigt den Minicomputer: „Er soll das Zählen übernehmen.“ Nennt das Ziel: „Am Ende wissen wir, wie genau unser Schrittzähler ist.“\nSchreibt an: merken, ändern, Start.",
+    "kinder": "Zwei Kinder gehen und zählen, die anderen zählen leise mit.\nAntworten: „Die letzte Zahl“, „Bei jedem Schritt eins mehr“, „Bei null“.\nVermuten, wie das Gerät einen Schritt bemerkt: „Es wackelt dann.“",
     "medien": [
      {
       "typ": "frei",
-      "name": "ein Minicomputer mit Batteriefach"
+      "name": "1 Minicomputer mit Batteriefach"
      }
     ],
     "kommentar": "Das Mitzählen macht die Aufgabe des Programms erlebbar, bevor ein Block gezeigt wird: eine Zahl behalten, bei einem Ereignis ändern, bei null beginnen."
@@ -141,19 +141,33 @@
      1,
      2
     ],
-    "lehrer": "Führt ein: „Die Variable ist ein Platz mit dem Namen Schritte.“ Zeigt eine Dose mit Schild und legt je Schritt einen Stein hinein, die Zahl an der Dose wird neu geschrieben.\nZeigt, wo die Blöcke „beim Start“, „wenn geschüttelt“, „wenn Knopf A geklickt“, „setze“, „ändere um“ und „zeige Zahl“ liegen.\nVerteilt das Blatt. Fragt vor dem Übertragen: „Du schüttelst dreimal und drückst A. Was erscheint?“\nFragt bei Problemen: „Was sollte passieren, was passiert wirklich?“",
-    "kinder": "Zählen an der Dose mit und sagen: „In der Dose steht immer nur eine Zahl.“\nVerbinden auf dem Blatt, was zum Start, zum Schütteln und zum Knopf gehört, und stecken die Blöcke: beim Start setze Schritte auf 0; wenn geschüttelt ändere Schritte um 1; wenn Knopf A geklickt zeige Zahl Schritte.\nSagen voraus: „Eine 3.“ Testen erst im Simulator, übertragen dann und schütteln am echten Gerät.\nErweitert: ergänzen Knopf B (setze auf 0) und bei Schritte = 50 einen Ton.",
+    "lehrer": "Sagt: „Die Variable ist ein Platz mit dem Namen Schritte.“\nZeigt die Dose mit dem Schild. Darin liegt ein Zettel mit 0. Bei jedem Schritt eines Kindes kommt der alte Zettel heraus und ein neuer mit der nächsten Zahl hinein.\nZeigt, wo „beim Start“, „wenn geschüttelt“, „wenn Knopf A geklickt“, „setze“, „ändere um“ und „zeige Zahl“ liegen.\nVerteilt das Blatt. Fragt vor dem Übertragen: „Du schüttelst dreimal und drückst A. Was erscheint?“\nFragt bei Problemen: „Was sollte passieren, was passiert wirklich?“",
+    "kinder": "Hören den Namen der Variable.\nSagen zur Dose: „Es liegt immer nur eine Zahl darin. Die alte ist weg.“\nSuchen die Blöcke.\nVerbinden auf dem Blatt, was zum Start, zum Schütteln und zum Knopf gehört, und stecken das Programm.\nSagen voraus: „Eine 3.“ Testen im Simulator, übertragen und schütteln am Gerät.",
     "medien": [
      {
       "typ": "blatt",
       "ref": "b1"
      },
      {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Merk-Karten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Tafelbild und Programm"
+     },
+     {
       "typ": "frei",
-      "name": "je Paar Laptop oder Tablet, Minicomputer, USB-Kabel, Batteriefach mit 2 Batterien; Dose mit Schild „Schritte“, Steine"
+      "name": "Dose mit Schild „Schritte“ und Zahlenzetteln"
+     },
+     {
+      "typ": "frei",
+      "name": "je Paar Laptop oder Tablet, Minicomputer, USB-Kabel, Batteriefach"
      }
     ],
-    "kommentar": "Die Anzeige erst auf Knopfdruck trennt Zählen und Ablesen: Die Kinder sehen zwei Ereignisse, und die laufende Anzeige stört das Messen nicht. Die Vorhersage zeigt, ob das Programm verstanden ist.",
+    "kommentar": "Der ausgetauschte Zettel zeigt, was beim Ändern geschieht: Die alte Zahl ist danach weg. Die Anzeige erst auf Knopfdruck trennt Zählen und Ablesen, die Kinder sehen zwei verschiedene Ereignisse.",
     "auftrag": [
      "20 Minuten",
      "Steckt das Programm, testet es und übertragt es auf das Gerät.",
@@ -162,6 +176,16 @@
      "Fertig, wenn dreimal Schütteln und dann A eine Zahl ab 3 zeigt.",
      "Aus- und einschalten, A drücken: Es muss 0 erscheinen.",
      "Programm Schrittzähler"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Bekommt die passenden Blöcke schon bereitgelegt und die Merk-Karten „Start 0“, „plus 1“, „zeigen“. Steckt in der Reihenfolge von Aufgabe 1."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Ergänzt Knopf B (setze Schritte auf 0) und unter „ändere“ eine Abfrage: wenn Schritte = 50, dann spiele Ton."
+     }
     ]
    },
    {
@@ -178,16 +202,25 @@
     "tz": [
      3
     ],
-    "lehrer": "Steckt eine Laufbahn mit Kreide ab und erklärt die Runde: Gerät einschalten, 30 Schritte, stehen bleiben, A drücken, Zahl eintragen, aus- und einschalten.\nMacht eine Proberunde vor und zählt dabei deutlich.\nFragt an den Paaren: „Bei welcher Gangart passt die Zahl am schlechtesten? Was macht dein Körper dabei anders?“",
-    "kinder": "Ein Kind geht, das Partnerkind zählt laut und ruft bei 30 „Stopp“. Dann wird getauscht.\nJedes Kind geht, hüpft und schleicht je 30 gezählte Schritte mit dem Gerät in der Hand.\nTragen gezählte Zahl und Anzeige ein und antworten etwa: „Beim Schleichen wackelt es kaum.“",
+    "lehrer": "Steckt draußen eine Laufbahn mit Kreide ab.\nMacht eine Proberunde vor: Gerät einschalten, 30 Schritte laut zählen, stehen bleiben, A drücken, eintragen, aus- und einschalten.\nLegt jedem Paar die Messkarte aufs Klemmbrett.\nFragt an den Paaren: „Bei welcher Gangart passt die Zahl am schlechtesten? Was macht dein Körper dabei anders?“",
+    "kinder": "Gehen auf den Hof.\nSehen die Proberunde.\nEin Kind geht, das Partnerkind zählt laut und ruft bei 30 „Stopp“. Dann wird getauscht.\nJedes Kind geht, hüpft und schleicht je 30 gezählte Schritte mit dem Gerät in der Hand und trägt die Anzeige ein.\nAntworten: „Beim Schleichen wackelt es kaum.“",
     "medien": [
      {
       "typ": "blatt",
       "ref": "b1"
      },
      {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Messkarte"
+     },
+     {
       "typ": "frei",
-      "name": "je Paar Gerät mit Batterie, Klemmbrett, Bleistift; Kreide"
+      "name": "je Paar Gerät mit Batterie, Klemmbrett, Bleistift"
+     },
+     {
+      "typ": "frei",
+      "name": "Kreide"
      }
     ],
     "kommentar": "Erst am bewegten Gerät zeigt sich, was der Simulator nicht zeigt: Das Programm zählt Erschütterungen, nicht Schritte. Gleiche Schrittzahlen machen die Gangarten vergleichbar.",
@@ -217,27 +250,38 @@
      3,
      4
     ],
-    "lehrer": "Sammelt 8 Minuten lang Werte an der Tafel und fragt: „Warum zeigt das Gerät nicht 30? Zählt es wirklich Schritte?“\nStellt zur Wahl, immer nur eine Sache: Gerät in der Hosentasche, Gerät am Bauch im Hosenbund, oder „ändere um 2“ beim Schleichen, wenn das Gerät nur etwa jeden zweiten Schritt zählt.\nFragt: „Was bleibt gleich, damit der Vergleich fair ist?“\nSchickt die Paare zur zweiten Messung nach draußen oder auf den Flur.",
-    "kinder": "Erklären etwa: „Beim Hüpfen wackelt es zweimal, beim Losgehen und beim Landen.“\nSchreiben ihre Vermutung und Änderung auf, ändern nur eines und gehen noch zweimal 30 Schritte in derselben Gangart.\nVergleichen vorher und nachher und antworten: „Gleiche Gangart, gleiche 30 Schritte, gleiches Kind.“",
+    "lehrer": "Sammelt Werte an der Tafel, sortiert nach Gangart. Fragt: „Warum zeigt das Gerät nicht 30? Zählt es wirklich Schritte?“\nStellt zur Wahl, immer nur eine Sache: Gerät in der Hosentasche, Gerät fest am Hosenbund, oder „ändere um 2“, wenn es beim Gehen nur etwa jeden zweiten Schritt zählt.\nFragt: „Was bleibt gleich, damit der Vergleich fair ist?“\nSchickt die Paare zur zweiten Messung.\nLässt am Ende drei Paare vorher und nachher nennen.",
+    "kinder": "Nennen ihre Werte und erklären: „Beim Hüpfen wackelt es zweimal, beim Losgehen und beim Landen.“\nSchreiben Änderung und Grund auf.\nAntworten: „Gleiche Gangart, gleiche 30 Schritte, gleiches Kind.“\nGehen noch zweimal und vergleichen.\nBerichten: „Näher an 30“ oder „weiter weg“.",
     "medien": [
      {
       "typ": "blatt",
       "ref": "b1"
      },
      {
-      "typ": "frei",
-      "name": "Tafel"
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Tafelbild und Programm"
      }
     ],
     "kommentar": "Nur eine Änderung lässt erkennen, was wirkt. Eine Verschlechterung ist ein gültiges Ergebnis. So wird Verbessern zu einer geprüften Entscheidung statt zum Herumprobieren.",
     "auftrag": [
-     "19 Minuten nach dem Gespräch",
+     "19 Minuten",
      "Ändert eine Sache, geht noch zweimal und vergleicht.",
      "Zu zweit, dasselbe Kind geht in beiden Messungen",
      "Satzanfang auf dem Blatt, Vorschläge an der Tafel",
      "Fertig, wenn zwei neue Werte und ein „weil“-Satz dastehen.",
      "Vergleicht vorher und nachher: näher an 30 oder weiter weg?",
-     "Testtabelle 2"
+     "Messung 2"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Wählt eine neue Trageweise und schreibt neben jede Zahl „mehr“, „gleich“ oder „weniger“ als 30."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Rechnet den Unterschied zu 30 aus und bearbeitet die Sternaufgabe. Darf auch das Programm ändern."
+     }
     ]
    },
    {
@@ -255,19 +299,19 @@
      1,
      4
     ],
-    "lehrer": "Fragt: „Würdet ihr eurem Schrittzähler beim Sporttag trauen? Wofür ja, wofür nein?“\nFragt: „Eine Fahrt im holprigen Bus: Was zeigt das Gerät?“\nLässt auf der Zielscheibe punkten: „Ich kann erklären, was sich die Variable merkt.“",
-    "kinder": "Antworten, zum Beispiel „Beim Gehen ungefähr, beim Schleichen nicht“.\nErklären: „Es zählt auch Schritte, weil es wackelt, obwohl niemand geht.“\nKleben ihren Punkt.",
+    "lehrer": "Fragt: „Würdet ihr eurem Schrittzähler beim Sporttag trauen? Wofür ja, wofür nein?“\nNeuer Fall: „Du sitzt in einem holprigen Bus. Was zeigt das Gerät?“\nFragt: „Was liegt in der Variable nach dem fünften Schütteln?“\nLässt auf der Zielscheibe punkten: „Ich kann erklären, was sich die Variable merkt.“",
+    "kinder": "Antworten: „Beim Gehen ungefähr, beim Schleichen nicht.“\nErklären: „Es zählt Schritte, obwohl niemand geht, weil es wackelt.“\nSagen: „Nur die 5.“\nKleben ihren Punkt.",
     "medien": [
      {
       "typ": "frei",
-      "name": "Zielscheibe an der Tafel, Klebepunkte"
+      "name": "Zielscheibe an der Tafel, 24 Klebepunkte"
      }
     ],
     "kommentar": "Die Busfrage überträgt die Einsicht auf einen neuen Fall: Der Sensor meldet Bewegung, was sie bedeutet, legt erst der Mensch fest."
    }
   ],
-  "material": "Je Paar: Laptop oder Tablet mit dem Editor, 1 Minicomputer (Calliope mini 3), USB-Kabel, Batteriefach mit 2 Batterien, Klemmbrett, Bleistift, Forscherblatt\nLehrkraft: 1 fertiges Gerät, Dose mit Schild „Schritte“, etwa 10 Steine, Kreide für die Laufbahn, Ersatzbatterien und Ersatzkabel, Zielscheibe, Klebepunkte\nBei weniger als 12 Geräten: Vierergruppen, zwei Kinder gehen und zählen, zwei stecken und tragen ein, dann Tausch\nVorher ausprobieren: Editor und Übertragung per USB; das Gerät läuft ohne Kabel an der Batterie; dreimal Schütteln und A zeigt eine Zahl ab 3; nach dem Aus- und Einschalten steht 0; 30 Schritte in der Hand ergeben eine Zahl, die man ablesen kann",
-  "notizen": "Didaktischer Schwerpunkt\n– Eine Variable speichert einen Wert, ein Ereignis ändert ihn, und erst der Test am Gerät zeigt, was das Programm wirklich zählt.\n– Abweichungen sind erwünscht. Nicht versprechen, dass der Zähler stimmen wird.\n– Zeigt das Gerät sehr wenig oder gar nichts, ist auch das ein Ergebnis. Dann die Trageweise ändern, zum Beispiel fest am Hosenbund, und vergleichen.\n\nProgramm\n– beim Start: setze Schritte auf 0\n– wenn geschüttelt: ändere Schritte um 1\n– wenn Knopf A geklickt: zeige Zahl Schritte\n– Erweitert, Knopf B: setze Schritte auf 0\n– Erweitert, unter „ändere“: wenn Schritte = 50, dann spiele Ton\n– Die Blöcke heißen je nach Editor etwas anders.\n\nTafelbild\n– Variable Schritte: ein Platz für eine Zahl.\n– Start: 0. Ereignis Schütteln: plus 1. Ereignis Knopf A: zeigen.\n– Messwerte nach Gangart sammeln: gehen, hüpfen, schleichen.\n\nAblauf einer Messrunde\n– Aus- und einschalten, das Gerät ruhig halten.\n– Losgehen, das Partnerkind zählt laut bis 30.\n– Stehen bleiben, ruhig A drücken, ablesen. Zahlen über 9 laufen als Schrift durch, bei Bedarf noch einmal drücken.\n\nDifferenzierung\n– Basis: Blöcke liegen ausgewählt bereit, Gerät in der Hand, bei der Tabelle zusätzlich „mehr“, „gleich“, „weniger“ neben die Zahl schreiben.\n– Erweitert: Knopf B und Signal bei 50 (Test: 50-mal sanft schütteln), Unterschied zu 30 ausrechnen, Sternaufgabe.\n– Alle stecken, gehen, zählen und tragen ein.\n\nSicherheit\n– Gegangen und gehüpft wird nur in der abgesteckten Bahn, mit Abstand zum nächsten Paar.\n– Das Gerät wird nicht geworfen oder fest geschlagen. Batterien setzt die Lehrkraft ein.\n\nWenn die Zeit knapp wird\n– In Messung 1 nur gehen und schleichen.\n– Erweiterung mit Knopf B und Ton weglassen.",
+  "material": "Je Paar (12): Laptop oder Tablet mit Editor, 1 Minicomputer (Calliope mini 3), USB-Kabel, Batteriefach mit 2 Batterien, Klemmbrett, Bleistift\nLehrkraft: 1 fertiges Gerät, Dose mit Schild „Schritte“ und Zahlenzetteln, Kreide, Ersatzbatterien, Ersatzkabel, Zielscheibe, 24 Klebepunkte\nReserve: die Geräte der Paare",
+  "notizen": "Plan B\n– Weniger als 12 Geräte: Vierergruppen, zwei gehen und zählen, zwei stecken und tragen ein, dann Tausch.\n– Regen: Laufbahn im Flur.\n– Zeit knapp: in Messung 1 nur gehen und schleichen, Knopf B und Ton weglassen.\nErwartete Ergebnisse\n– Die Anzeige weicht meist deutlich von 30 ab. Nicht versprechen, dass der Zähler stimmt.\n– Zahlen ab 10 laufen als Schrift durch, bei Bedarf noch einmal A drücken.\n– Die Blöcke heißen je nach Editor etwas anders.\nSicherheit\n– Gehen und hüpfen nur in der Bahn, mit Abstand zum nächsten Paar.\n– Das Gerät nicht werfen oder schlagen. Batterien setzt die Lehrkraft ein.",
   "sachanalyse": "Speichern und reagieren\n– Eine Variable ist ein Platz mit Namen, an dem das Programm einen Wert speichert [[calab]]\n– Bei einem Ereignis geschieht etwas, und das Programm reagiert darauf [[bbfb3]]\n– Beim Schrittzähler erhöht jede starke Bewegung die Variable um 1, die Anzeige nennt den Stand [[calsz]]\n– Als Beispiel für ein Ereignis erscheint erst beim Drücken von Knopf A ein Smiley [[calab]]\nDas Gerät\n– Der Calliope mini 3 hat zwei programmierbare Tasten, einen Lautsprecher und Sensoren für Bewegung [[caldoc]]\n– Per USB-Kabel lässt sich jederzeit ein neues Programm aufspielen [[calfaq]]\nTesten und Verbessern\n– Manche Fehler zeigen sich erst auf dem echten Gerät, deshalb werden die Programme übertragen [[hsecal]]\n– Kindern fällt es schwer zu durchschauen, dass sich der Wert einer Sensor-Variable laufend ändert [[hsecal]]\n– Manche stellen sich vor, eine Variable könne mehrere Werte gleichzeitig speichern [[evidokunz]]\n– Debugging endet damit, den Fehler zu beheben und erneut zu testen [[mdiss]]\n– Testen ist im Simulator oder auf dem Gerät möglich [[lpwe26 20]]",
   "lernvoraussetzungen": "Die Kinder können bis über 50 zählen, haben schon einen Minicomputer oder eine Blockumgebung benutzt und tragen Zahlen in eine Tabelle ein. Variablen sind für sie neu.",
   "lv": {
@@ -337,6 +381,111 @@
    "Die Schülerinnen und Schüler können zu zweit am Minicomputer vollständig ein Programm mit Startwert, Schütteln und Knopfdruck zusammenstecken.",
    "Die Schülerinnen und Schüler können mit der Testtabelle sorgfältig die Anzeige mit den laut gezählten Schritten vergleichen.",
    "Die Schülerinnen und Schüler können an den eigenen Messwerten mit einem „weil“-Satz eine Änderung am Programm oder an der Trageweise begründen."
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Rückwärts zum Ziel",
+   "min": 6,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Aufgaben bearbeiten",
+    "Versuch"
+   ],
+   "tz": [
+    2
+   ],
+   "lehrer": "Stellt eine neue Aufgabe: „Euer Gerät soll zeigen, wie viele Schritte bis 20 noch fehlen.“\nFragt: „Womit beginnt die Variable jetzt? Was passiert bei jedem Schütteln?“",
+   "kinder": "Ändern den Startwert auf 20 und „ändere um“ auf −1.\nSagen voraus: „Nach dreimal Schütteln steht 17.“ und prüfen es im Simulator.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "Rechner und Minicomputer der Paare"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn die zweite Messung früh fertig ist. Dieselben Blöcke leisten etwas anderes, sobald Startwert und Änderung andere sind. Das Stundenziel ist ohne diese Aufgabe erreicht."
+  },
+  "dida": {
+   "exemplar": "Der Schrittzähler steht für alle Programme, die etwas mitzählen: Punktestand, Besucherzähler, Rundenzähler. An ihm lässt sich zeigen, dass ein solches Gerät nur das zählt, was sein Sensor meldet, und nicht das, was der Name verspricht.",
+   "gegenwart": "Schrittzähler stecken in Sportuhren und Telefonen der Erwachsenen, manche Kinder tragen selbst eine Uhr damit. Die angezeigte Zahl wird dort meist ohne Nachfrage geglaubt. Hier können die Kinder sie selbst nachzählen.",
+   "zukunft": "Die Variable als Speicher für eine veränderliche Zahl wird später für Spiele, Messreihen und Rechenprogramme gebraucht. Das faire Vergleichen mit nur einer Änderung kehrt bei jedem Versuch und beim Verbessern eines Werkstücks wieder.",
+   "struktur": "Der Startwert legt fest, wo das Zählen beginnt. Jedes Ereignis Schütteln ersetzt den Wert durch den um eins größeren. Knopf A liest ihn nur. Die Anzeige hängt also vom Programm ab und davon, wie oft der Sensor eine Erschütterung meldet.",
+   "zugang": "Vor dem Programm steht das eigene Mitzählen, das bei einer Zwischenfrage leicht durcheinandergerät. Der Unterschied zwischen 30 gezählten Schritten und der Anzeige ist dann eine echte Überraschung, die nach einer Erklärung verlangt.",
+   "reduktion": "Ausgewählt sind eine Variable und drei Ereignisse. Wie der Sensor Beschleunigung misst, bleibt weg. „Geschüttelt“ steht vereinfacht für eine kräftige Bewegung. Das genügt, weil die Kinder nur beurteilen, wann das Gerät eine meldet und wann nicht.",
+   "methodik": "Die Dose kommt vor den Blöcken, damit der Name Variable an einer Handlung hängt. Erst danach zeigt der Hof, was der Simulator verschweigt. Geändert wird nur eine Sache, weil sonst niemand sagen könnte, was gewirkt hat. Eine Verschlechterung ist deshalb ein gültiges Ergebnis.",
+   "diff": "Alle stecken, gehen, zählen und begründen eine Änderung. Die Basis hat bereitgelegte Blöcke, Merk-Karten und den Vergleich mit „mehr, gleich, weniger“. Erweitert kommen Knopf B, Signal bei 50, Unterschiede rechnen und die Sternaufgabe dazu. Wer nach Aufgabe 1 nicht weiß, welcher Block in „beim Start“ gehört, bekommt die Merk-Karten.",
+   "schwierig": "Das Gerät zeigt fast nichts: fest am Hosenbund tragen und vergleichen, auch das ist ein Ergebnis. Nach der zweiten Runde steht eine zu große Zahl da: Das Ausschalten wurde vergessen, gemeinsam den Startwert suchen. Ein Kind will, dass 30 herauskommt, und drückt heimlich nach: fragen, was der Zähler dann noch prüft."
+  },
+  "vorher": [
+   {
+    "t": "Am Schulgerät ausprobieren: Übertragung per USB, Betrieb an der Batterie, dreimal Schütteln und A, Aus- und Einschalten ergibt 0, 30 Schritte in der Hand ergeben eine ablesbare Zahl",
+    "tage": 7
+   },
+   {
+    "t": "Dose mit Schild „Schritte“ und Zahlenzettel von 0 bis 6 vorbereiten",
+    "tage": 1
+   },
+   {
+    "t": "Merk-Karten und Messkarten drucken und schneiden",
+    "tage": 1
+   },
+   {
+    "t": "Geräte laden und Batterien in die Batteriefächer setzen",
+    "tage": 0
+   },
+   {
+    "t": "Laufbahn auf dem Hof mit Kreide abstecken",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Merk-Karten",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "basis",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Start: 0",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Schütteln: plus 1",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Knopf A: zeigen",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Messkarte",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 12,
+    "liste": [
+     {
+      "v": "1 Einschalten.\n2 30 Schritte zählen.\n3 Stehen bleiben.\n4 A drücken.\n5 Zahl eintragen.\n6 Aus und wieder ein.",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Tafelbild und Programm",
+    "art": "text",
+    "text": "Variable Schritte: ein Platz für eine Zahl\n\nbeim Start:                    setze Schritte auf 0\nwenn geschüttelt:          ändere Schritte um 1\nwenn Knopf A geklickt:   zeige Zahl Schritte\n\nErweitert\nwenn Knopf B geklickt:   setze Schritte auf 0\nunter „ändere“: wenn Schritte = 50, dann spiele Ton\n\nUnsere Werte\ngehen          hüpfen          schleichen"
+   }
   ]
  },
  "blaetter": [
@@ -346,7 +495,8 @@
    "s": {
     "titel": "Unser Schrittzähler im Test",
     "groesse": 13,
-    "lin": "4"
+    "lin": "3",
+    "klasse": "3"
    },
    "bs": [
     {

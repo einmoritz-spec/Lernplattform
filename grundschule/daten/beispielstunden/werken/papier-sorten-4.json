@@ -1,0 +1,737 @@
+{
+ "thema": "werken/papier-sorten",
+ "titel": "Weiß oder grau? Die 4. Klasse streitet um das Schulpapier",
+ "kurz": "Die Kinder testen weißes und graues Kopierpapier, führen ein Streitgespräch mit Belegen und schreiben eine Empfehlung an die Schulleitung.",
+ "klasse": "4",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "quellenThemen": [
+  "werken/kleisterpapier-schoepfen"
+ ],
+ "plan": {
+  "grobziel": "Papier aus ökonomischen und ökologischen Gesichtspunkten beurteilen und den Einsatz verantwortungsbewusst begründen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "sozial",
+    "selbst"
+   ],
+   "quelle": {
+    "id": "th26-we-3",
+    "t": "aus ökonomischen und ökologischen Erkenntnissen heraus Papierwerkstoffe verantwortungsbewusst und sparsam verwenden"
+   }
+  },
+  "kinderziel": "Heute teste ich zwei Papiere und sage mit guten Gründen, welches wir nehmen sollen.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit vier Tests an beiden Papieren",
+     "mass": "unter gleichen Bedingungen",
+     "inhalt": "ihre Gebrauchseigenschaften",
+     "op": "prüfen"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit einem Test pro Kind und der Anleitungskarte",
+     "erw": "und Messfehler benennen, zum Beispiel verschiedene Stifte"
+    },
+    "daw": "erkunden"
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit Infokarten",
+     "mass": "mit eigenen Worten",
+     "inhalt": "Vor- und Nachteile von Frischfaser- und Recyclingpapier",
+     "op": "benennen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit zwei Infokarten und markierten Schlüsselwörtern",
+     "erw": "mit allen vier Infokarten und einem eigenen Beispiel"
+    },
+    "daw": "planen"
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "im Streitgespräch in einer Rolle",
+     "mass": "mit einem Testwert oder einer Infokarte",
+     "inhalt": "eine Position zum Schulpapier",
+     "op": "begründen"
+    },
+    "th": [
+     "sozial",
+     "selbst"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit einer Argumentkarte und Satzanfang",
+     "erw": "und auf das stärkste Gegenargument antworten"
+    },
+    "daw": "praesentieren"
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "in der Empfehlung an die Schulleitung",
+     "mass": "nach Verwendungszweck getrennt",
+     "inhalt": "ein Urteil zur Papierwahl",
+     "op": "formulieren"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Für Arbeitsblätter nehmen wir …, weil …“",
+     "erw": "mit einem Gegenargument und dem, was noch zu prüfen ist"
+    },
+    "daw": "praesentieren"
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Zweimal dasselbe Blatt",
+    "min": 10,
+    "soz": [
+     "kl",
+     "ea"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Think-Pair-Share"
+    ],
+    "tz": [
+     2,
+     4
+    ],
+    "lehrer": "Heftet zwei Ausdrucke desselben Arbeitsblatts an die Tafel: einen weiß, einen grau.\nSagt: „Die Schulleiterin will ab dem nächsten Schuljahr nur noch ein Papier kaufen. Sie bittet euch um Rat.“\nVerteilt das Blatt: „Schreib bei 1 deine erste Wahl mit Grund. Sag sie noch niemandem.“\nLässt mit geschlossenen Augen abstimmen und notiert die Zahlen, ohne zu werten.",
+    "kinder": "Vergleichen die Ausdrucke.\nSchreiben still ihre Wahl und den Grund.\nStimmen mit geschlossenen Augen durch Handheben ab.\nTauschen sich danach kurz mit dem Partnerkind über ihren Grund aus.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "2 Ausdrucke desselben Arbeitsblatts, weiß und grau"
+     }
+    ],
+    "kommentar": "Die erste Meinung wird festgehalten. Am Ende wird sichtbar, ob sich das Urteil durch Belege verändert."
+   },
+   {
+    "phase": "Testlabor",
+    "min": 22,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Versuch",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Teilt 6 Gruppen zu 4 ein. Verteilt je Gruppe 4 weiße und 4 graue Blätter aus demselben Paket.\nBestimmt Ämter: Stift-Tester, Radier-Tester, Rückseiten-Tester, Fern-Leser.\nErklärt: „Beide Papiere werden gleich behandelt: derselbe Stift, gleich viele Striche, gleich viel Druck.“\nFragt an den Tischen: „Woher wisst ihr, dass euer Vergleich fair ist?“",
+    "kinder": "Schreiben mit Füller und Filzstift auf beide Sorten und drehen um.\nRadieren auf beiden je 10-mal.\nHalten ein Blatt über ein beschriftetes und lesen nach.\nSchreiben ein Wort groß, ein Kind geht 3 Meter weg und liest.\nTragen Ergebnisse in die Tabelle ein.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Testanleitungen"
+     },
+     {
+      "typ": "frei",
+      "name": "je Gruppe Füller, Filzstift, Bleistift, Radiergummi, Maßband, beide Papiere"
+     }
+    ],
+    "kommentar": "Jedes Kind verantwortet einen Test. Der gleiche Ablauf an beiden Papieren macht den Vergleich fair.",
+    "auftrag": [
+     "22 Minuten",
+     "Teste beide Papiere unter gleichen Bedingungen.",
+     "Vierergruppe mit je einem Amt",
+     "Testanleitungen, Maßband",
+     "Fertig, wenn alle vier Zeilen der Tabelle gefüllt sind.",
+     "Gruppe liest sich die Einträge vor",
+     "Testlabor Papier"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Einen Test mit der Anleitungskarte durchführen, zum Beispiel das Radieren, und ihn für die Gruppe eintragen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Zusätzlich für die Gruppe überlegen, was den Vergleich unfair machen könnte, und das an den Rand schreiben."
+     }
+    ]
+   },
+   {
+    "phase": "Was steckt dahinter? Infokarten",
+    "min": 12,
+    "soz": [
+     "pa"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Textarbeit",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Verteilt je Paar die vier Infokarten.\nSagt: „Lest und sortiert: Was spricht für graues Papier, was für weißes?“\nKlärt Frischfaser und Blauer Engel.\nFragt: „Was steht nicht auf den Karten?“",
+    "kinder": "Lesen die Karten und legen sie in zwei Reihen.\nNennen: „Recycling spart viel Wasser und Energie.“ und „Fasern werden kürzer.“\nBemerken: „Über den Preis steht nichts da.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Infokarten"
+     }
+    ],
+    "kommentar": "Die Testergebnisse sagen nichts über die Herstellung. Erst die Karten ergänzen die Umweltseite.",
+    "auftrag": [
+     "12 Minuten",
+     "Lest die Karten und sortiert sie nach Vorteilen.",
+     "Zu zweit",
+     "Worterklärungen an der Tafel",
+     "Fertig, wenn jede Karte in einer Reihe liegt.",
+     "Das Nachbarpaar vergleicht",
+     "Infokarten Papier"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Die Karten 1 und 2 lesen und je ein Schlüsselwort unterstreichen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Alle vier Karten lesen und ein eigenes Beispiel finden, wo in der Schule Papier gespart werden kann."
+     }
+    ]
+   },
+   {
+    "phase": "Bewegungspause",
+    "min": 4,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Bewegungspause"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Ruft Wörter: „Radieren!“ (mit dem Arm wischen), „Holz!“ (breitbeinig stehen), „Recycling!“ (im Kreis drehen).",
+    "kinder": "Machen die Bewegungen und sagen dazu, was das Wort mit dem Papier zu tun hat.",
+    "medien": [],
+    "kommentar": "Kurze Bewegung vor dem langen Gespräch."
+   },
+   {
+    "phase": "Streitgespräch",
+    "min": 18,
+    "soz": [
+     "ga",
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Rollenspiel",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Stellt sechs Stühle für die Rollen nach vorne und einen leeren Stuhl für Gegenargumente.\nLost jeder Gruppe eine Rollenkarte zu. Zeit zum Vorbereiten: 5 Minuten.\nLegt die Regel fest: „Jedes Argument braucht einen Testwert oder eine Infokarte.“\nLeitet die Runde als Schulleiterin und fragt nach: „Woher weißt du das?“\nLässt die Zuschauer bei Belegen den Daumen heben.",
+    "kinder": "Bereiten in der Gruppe Argumente vor und wählen ein Sprecherkind.\nSprechen je eine Minute in der Rolle.\nAntworten auf dem leeren Stuhl auf ein Gegenargument.\nBeobachten, ob Belege genannt werden.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Rollenkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Argumentkarten"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Die Rolle schützt die eigene Meinung. Wer für eine fremde Sicht argumentiert, prüft die Belege genauer.",
+    "auftrag": [
+     "18 Minuten",
+     "Vertrete deine Rolle mit Belegen.",
+     "Gruppe bereitet vor, ein Kind spricht, alle dürfen auf den leeren Stuhl",
+     "Argumentkarten, Tabelle",
+     "Fertig, wenn jede Rolle gesprochen hat.",
+     "Zuschauer zeigen, ob ein Beleg da war",
+     "Streitgespräch Schulpapier"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Eine Argumentkarte wählen und mit dem Testwert aus der Tabelle vortragen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Ein Gegenargument auf dem leeren Stuhl aufnehmen und mit einem Beleg beantworten."
+     }
+    ]
+   },
+   {
+    "phase": "Empfehlung schreiben",
+    "min": 14,
+    "soz": [
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Schreiben",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Zeigt die Abstimmung vom Anfang: „Jetzt darfst du dich neu entscheiden.“\nSagt: „Schreibe auf, was wir für Arbeitsblätter und was für Urkunden nehmen sollen. Gib Gründe an.“\nLegt Satzanfänge an die Tafel.\nLässt zwei Kinder ihre Empfehlung gegenseitig prüfen: „Steht ein Beleg drin?“",
+    "kinder": "Schreiben die Empfehlung.\nPrüfen beim Partner den Beleg und ergänzen.\nStarke Schreiber notieren auch das Gegenargument.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Ein Urteil nach Zweck ist anspruchsvoller als eine einfache Wahl und zeigt, dass Umwelt und Gebrauch gewogen werden.",
+    "auftrag": [
+     "14 Minuten",
+     "Schreibe deine Empfehlung mit Gründen.",
+     "Jedes Kind für sich, Partnerkind prüft",
+     "Tabelle, Infokarten, Satzanfänge",
+     "Fertig, wenn ein Beleg in jedem Satz steht.",
+     "Partnerkind sucht den Beleg",
+     "Empfehlung an die Schulleitung"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Mit dem Satzanfang „Für Arbeitsblätter nehmen wir …, weil …“ einen Satz schreiben."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Zwei Verwendungen und die Frage mit den zwei Sternen beantworten."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Hat sich etwas geändert?",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Zielscheibe"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Lässt noch einmal mit geschlossenen Augen über weiß oder grau abstimmen und schreibt die neuen Zahlen neben die alten.\nFragt: „Wer möchte erzählen, ob sich etwas geändert hat? Was hat dich überzeugt?“\nZeichnet eine Zielscheibe mit „Mein Urteil hat gute Gründe“.\nSagt: „Die Empfehlungen bringe ich zur Schulleitung.“",
+    "kinder": "Stimmen erneut ab.\nNennen den Test oder die Karte, die überzeugt hat.\nSetzen ein Kreuz auf der Zielscheibe.\nLegen ihre Blätter in die Mappe für die Schulleitung.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "die Zahlen der ersten Abstimmung, Zielscheibe an der Tafel"
+     }
+    ],
+    "kommentar": "Der Vergleich der zwei Abstimmungen zeigt, ob Belege das Urteil bewegt haben. Meinungswechsel ist ausdrücklich erlaubt."
+   }
+  ],
+  "material": "Je Kind: 1 Testbericht\nJe Gruppe (6): 4 weiße und 4 graue Blätter (80 g/m²), 1 beschriftetes Blatt, Füller, Filzstift, Bleistift, Radiergummi, Maßband (3 m)\nLehrkraft: 2 Ausdrucke desselben Arbeitsblatts, 6 Stühle und 1 leerer Stuhl",
+  "notizen": "Erwartete Ergebnisse\n– Die Testergebnisse hängen von den Sorten ab. Oft sind die Unterschiede klein.\n– Es gibt keine einzig richtige Empfehlung. Wichtig sind Belege und der Zweck.\n\nSicherheit\n– Beim Fern-Test nicht rennen, Stühle nicht in den Weg stellen.\n\nOrganisation\n– Rollen zulosen, niemand muss vor der Klasse sprechen, der nicht will: Die Gruppe wählt ein Sprecherkind.\n– Fragen nach Preis und Kopierer auf der Empfehlung notieren lassen.\n\nPlan B\n– Kein graues Papier mit Blauem Engel: ein anderes Recyclingpapier nehmen und den Aufdruck gemeinsam lesen.\n– Zeit knapp: nur drei Tests, Streitgespräch mit drei Rollen.",
+  "sachanalyse": "Papier als Werkstoff\n– Rohstoff ist vor allem Holz, seltener Stroh oder Lumpen, außerdem Altpapier [[guvpap]]\n– Fasern werden bei jedem Recycling kürzer, darum kommen immer auch frische dazu [[lwfpap]]\n– Bis etwa 150 Gramm je Quadratmeter spricht man von Papier [[guvpap]]\n– Auf der Papiermaschine richten sich die Fasern aus, darum verhält sich das Papier längs anders als quer [[guvpap]]\nPrüfen und Verwerten\n– Papierschöpfen ist ein Beispiel für das Wiederverwerten von Papier [[lpwe26 10]]\n– Beim Erkunden werden verschiedene Papiere gerissen, geschnitten und geknüllt und die Eigenschaften beschrieben [[oot 30–31]]\n– Wird Papier einseitig feucht, dehnt es sich stark quer zur Richtung der Fasern [[guvpap]]\n– Die Papiere werden nach ihrem Gewicht je Fläche von Karton und Pappe unterschieden [[guvpap]]",
+  "lernvoraussetzungen": "Die Kinder kennen Arbeitsblätter auf verschiedenen Papieren und haben schon von Recycling gehört. Sie lesen Sachtexte und begründen mit weil. Tabellen können sie ausfüllen.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Ergebnisse in eine Tabelle eintragen",
+     "kb": "methode",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "einen Sachtext in Stichworten zusammenfassen",
+     "kb": "sach",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "in einer Rolle sprechen und zuhören",
+     "kb": "selbst",
+     "tz": [
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Recyclingpapier ist schlechter, weil es grau ist."
+    },
+    {
+     "t": "Ein Blatt Papier verbraucht kaum etwas."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Ein Test, zwei Karten und Argumentkarte für Kinder mit Unterstützungsbedarf",
+     "art": "diff"
+    },
+    {
+     "t": "Fairness, Gegenargument und offene Fragen für starke Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Fachwörter Frischfaser, Recycling, Holzschliff klären",
+     "art": "sprache"
+    },
+    {
+     "t": "Beide Papiere in gleicher Stärke besorgen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können mit vier Tests an beiden Papieren unter gleichen Bedingungen ihre Gebrauchseigenschaften prüfen.",
+   "Die Schülerinnen und Schüler können mit Infokarten mit eigenen Worten Vor- und Nachteile von Frischfaser- und Recyclingpapier benennen.",
+   "Die Schülerinnen und Schüler können im Streitgespräch in einer Rolle mit einem Testwert oder einer Infokarte eine Position zum Schulpapier begründen.",
+   "Die Schülerinnen und Schüler können in der Empfehlung an die Schulleitung nach Verwendungszweck getrennt ein Urteil zur Papierwahl formulieren."
+  ],
+  "vorher": [
+   {
+    "t": "Je 30 Blatt weißes Frischfaserpapier und graues Recyclingpapier (Blauer Engel) mit 80 g besorgen",
+    "tage": 7
+   },
+   {
+    "t": "Alle vier Tests mit beiden Sorten ausprobieren und Ergebnisse merken",
+    "tage": 3
+   },
+   {
+    "t": "Info-, Rollen-, Argument- und Testkarten drucken, Blätter kopieren",
+    "tage": 1
+   },
+   {
+    "t": "Zwei gleiche Ausdrucke auf beiden Papieren machen",
+    "tage": 1
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Testanleitungen",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Stift-Test: Schreibe auf jedes Papier ein Wort mit dem Füller und eines mit dem Filzstift. Dreh um. Scheint es durch?",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Radier-Test: Male je ein Kästchen mit Bleistift aus. Radiere 10-mal. Schau und fühle.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Rückseiten-Test: Lege das Papier auf das beschriftete Blatt. Liest du die Schrift durch?",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Fern-Test: Schreibe mit Filzstift ein Wort, 2 cm hoch. Ein Kind liest es aus 3 m.",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Infokarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 12,
+    "liste": [
+     {
+      "v": "1. Frischfaserpapier entsteht aus Holz. Für 1 kg braucht man viel Holz, Wasser und Energie.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "2. Recyclingpapier entsteht aus Altpapier. Mit dem Blauen Engel spart es einen großen Teil davon.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "3. Aus Holz macht man Holzschliff (zerfasert) oder Zellstoff (gekocht). In Deutschland ist Altpapier heute der wichtigste Rohstoff.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "4. Bei jedem Recycling werden die Fasern kürzer. Deshalb braucht der Kreislauf auch frische Fasern.",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Rollenkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Sekretärin: Du druckst jeden Tag. Dir ist wichtig, dass man alles gut lesen kann.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Försterin: Du kennst den Wald. Du fragst, woher die Fasern kommen.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Kunstlehrer: Deine Klassen malen mit Filzstift und radieren viel.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Umwelt-AG: Du willst Holz, Wasser und Energie sparen.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Kassenwartin des Fördervereins: Du musst rechnen. Den Preis kennst du noch nicht.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Elternvertreter: Die Urkunden deines Kindes sollen schön aussehen.",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Argumentkarten Basis",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "basis",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Man kann es gut lesen, weil …",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Beim Radieren …",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Es spart Wasser und Energie, weil …",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Die Fasern werden kürzer, darum …",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Der Filzstift scheint …",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Für Urkunden ist mir wichtig, …",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k5",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Weiß oder grau?\n\nTests: durchdrücken | radieren | durchscheinen | lesen aus 3 m\nUmwelt: Holz | Wasser | Energie\n\nSatzanfänge:\nFür Arbeitsblätter nehmen wir …, weil …\nFür Urkunden nehmen wir …, weil …\nDagegen spricht …"
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Wie viele Blätter sind das?",
+   "min": 10,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Aufgaben bearbeiten",
+    "Unterrichtsgespräch"
+   ],
+   "tz": [
+    4
+   ],
+   "lehrer": "Schreibt an die Tafel (erfundene Schule): „200 Kinder, jedes Kind bekommt am Tag 2 Arbeitsblätter, die Schule hat 200 Tage. Ein Paket hat 500 Blätter.“\nFragt: „Wie viele Blätter und Pakete sind das? Was ändert sich, wenn jedes Blatt beidseitig bedruckt wird?“",
+   "kinder": "Rechnen zu zweit: 200 · 2 · 200 = 80 000 Blätter, das sind 160 Pakete.\nRechnen beidseitig: 40 000 Blätter, 80 Pakete.\nErgänzen ihre Empfehlung um einen Satz zum Sparen.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "Tafel, Empfehlungsblätter"
+    }
+   ],
+   "kommentar": "Neben der Frage, welches Papier, steht nun die Frage, wie viel. Lohnt sich, wenn die Empfehlungen früh fertig sind. Das Stundenziel ist auch ohne die Rechnung erreicht."
+  },
+  "dida": {
+   "exemplar": "An der Wahl des Schulpapiers lässt sich üben, was für viele Entscheidungen gilt: Eigenschaften selbst prüfen, die Herkunft erfragen, beides gegen den Zweck abwägen und sagen, was man noch nicht weiß. Das Beispiel ist klein genug, um alle Belege in einer Stunde zu sammeln.",
+   "gegenwart": "Viertklässler verbrauchen täglich Arbeitsblätter, Hefte und Zeichenpapier und hören, man solle Papier sparen. Graues Papier halten manche für schlechter. Hier können sie diese Meinung an zwei Blättern prüfen, die sie selbst beschreiben und radieren.",
+   "zukunft": "Ein Urteil aus Test und Information nach dem Verwendungszweck brauchen die Kinder in Sachunterricht und Werken immer wieder, etwa bei Verpackungen oder Kleidung. In der weiterführenden Schule wird daraus das begründete Abwägen von Nutzen und Folgen.",
+   "struktur": "Zwei Fragen stehen nebeneinander. Taugt das Papier für den Zweck? Das zeigen die Tests. Was kostet seine Herstellung an Holz, Wasser und Energie? Das sagen nur die Infokarten. Weil Fasern beim Wiederverwerten kürzer werden, ist Recyclingpapier auf frische Fasern angewiesen. Die Empfehlung muss beides je nach Verwendung gewichten.",
+   "zugang": "Die Schulleiterin, die nur ein Papier kaufen will, gibt den Tests einen Adressaten. Die geheime erste Wahl macht neugierig, ob man dabei bleibt. Schreiben, Radieren und Lesen aus drei Metern sind Handlungen, die jedes Kind aus dem eigenen Schulalltag kennt.",
+   "reduktion": "Geprüft werden vier Gebrauchseigenschaften an je einer Sorte; das Ergebnis gilt für diese beiden Papiere und nicht für jedes Recyclingpapier. Die Farbe beweist nichts, maßgeblich ist der Aufdruck auf dem Paket. Zahlen zu Holz, Wasser und Energie bleiben weg, es genügt „ein großer Teil weniger“. Preis und Kopierer werden als offene Fragen festgehalten.",
+   "methodik": "Erst testen die Kinder selbst, dann lesen sie, damit die Karten auf eigene Beobachtungen treffen. Das Streitgespräch mit zugelosten Rollen lässt Argumente vertreten, die nicht die eigenen sein müssen, und verlangt jedes Mal einen Beleg. Die Empfehlung schreibt jedes Kind allein, weil hier sichtbar werden soll, wie es selbst abwägt.",
+   "diff": "Alle testen, lesen, hören das Streitgespräch und schreiben eine Empfehlung. Basis verantwortet einen Test, liest zwei Karten und nutzt Argumentkarte und Satzanfang. Erweitert prüft die Fairness, antwortet auf ein Gegenargument und schreibt zu zwei Verwendungen. Wer nach fünf Minuten an den Infokarten noch bei der ersten ist, erhält nur Karte 1 und 2.",
+   "schwierig": "Die Tests werden ungleich ausgeführt: gemeinsam an einem Paar Blätter vormachen lassen, was „gleich“ heißt. Ein Kind urteilt nur nach der Farbe: nach dem Testwert dazu fragen. Die Gruppen finden kaum Unterschiede: Das ist ein Ergebnis und spricht in der Empfehlung für das sparsamere Papier."
+  }
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Testbericht Schulpapier",
+   "s": {
+    "titel": "Weiß oder grau? Unser Testbericht",
+    "groesse": 13,
+    "lin": "4",
+    "klasse": "4"
+   },
+   "bs": [
+    {
+     "anw": "Meine erste Wahl (bleibt geheim): weiß oder grau? Ich meine, weil …",
+     "loesung": "eigene Meinung",
+     "niveau": 0,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Testet beide Papiere gleich und tragt ein, was ihr seht.",
+     "loesung": "eigene Beobachtungen",
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Test",
+       "weißes Papier",
+       "graues Papier"
+      ],
+      [
+       "Füller und Filzstift: Drückt es auf die Rückseite durch?",
+       "",
+       ""
+      ],
+      [
+       "10-mal radieren: Wird es rau oder reißt es?",
+       "",
+       ""
+      ],
+      [
+       "Auf Schrift gelegt: Scheint sie durch?",
+       "",
+       ""
+      ],
+      [
+       "Aus 3 Metern: Kann ich das Wort lesen?",
+       "",
+       ""
+      ]
+     ],
+     "zl": 5,
+     "sp": 3,
+     "kopf": true,
+     "zh": 11,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "★ Streitgespräch: Welches Argument war das stärkste? Womit wurde es belegt?",
+     "loesung": "Argument mit Testwert oder Infokarte",
+     "niveau": 0,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Deine Empfehlung an die Schulleitung: Für Arbeitsblätter nehmen wir …, für Urkunden …, weil …",
+     "loesung": "Arbeitsblätter: Recyclingpapier, weil es lesbar ist und Holz, Wasser, Energie spart.",
+     "niveau": 0,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "★★ Was spricht dagegen, und was habt ihr noch nicht geprüft?",
+     "loesung": "zum Beispiel: Preis, Kopierer, Haltbarkeit",
+     "niveau": 0,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

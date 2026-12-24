@@ -148,11 +148,11 @@
       "name": "Tafel mit der Forscherfrage"
      }
     ],
-    "kommentar": "Die Vermutung vor dem Aufklappen regt das Spiegeln im Kopf an [[mrdk 239]]. Das Vormachen klärt nebenbei, wie die halbe Figur an der Faltkante liegen muss."
+    "kommentar": "Die Vermutung vor dem Aufklappen regt das Spiegeln im Kopf an. Das Vormachen klärt nebenbei, wie die halbe Figur an der Faltkante liegen muss."
    },
    {
     "phase": "Bearbeitungsphase",
-    "min": 22,
+    "min": 20,
     "soz": [
      "ea",
      "pa"
@@ -183,15 +183,25 @@
       "name": "Timer"
      }
     ],
-    "kommentar": "Die Kinder stellen die Symmetrie selbst her und überprüfen sie mit den Händen. Weil auch eigene Figuren möglich sind, bestimmt jedes Kind seinen Schwierigkeitsgrad mit [[pkcfsu 3]].",
+    "kommentar": "Die Kinder stellen die Symmetrie selbst her und überprüfen sie mit den Händen. Weil auch eigene Figuren möglich sind, bestimmt jedes Kind seinen Schwierigkeitsgrad mit.",
     "auftrag": [
-     "18 Minuten",
+     "17 Minuten",
      "Schneidet Faltschnitte, klappt sie auf und zieht die Faltlinie rot nach.",
      "Erst allein schneiden, dann zu zweit vergleichen",
      "Vorlagen mit Sternen, Vormachen an der Tafel",
      "Fertig, wenn du zwei Faltschnitte hast und einer auf dem Plakat klebt.",
      "Faltet noch einmal zu: Liegt alles genau aufeinander?",
      "Schneidevorlagen und eigene Faltschnitte"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Schneidet zwei Vorlagen mit einem Stern, faltet an der gestrichelten Linie und zieht die Faltlinie rot nach."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Zeichnet eine eigene halbe Figur an die Faltkante oder faltet zweimal und erklärt dem Nachbarkind, was auf beiden Seiten gleich weit von der Kante ist."
+     }
     ]
    },
    {
@@ -221,11 +231,17 @@
       "name": "Handspiegel"
      },
      {
-      "typ": "frei",
-      "name": "Wortkarten „Spiegelachse“, „achsensymmetrisch“, „Hälfte“"
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Tafelbild und Lösungen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Wortkarten"
      }
     ],
-    "kommentar": "Erst nach den eigenen Entdeckungen kommen die Fachwörter. Der Spiegel auf der Achse zeigt, dass die eine Hälfte als Bild die andere ergibt [[pkcfsu 4]]."
+    "kommentar": "Erst nach den eigenen Entdeckungen kommen die Fachwörter. Der Spiegel auf der Achse zeigt, dass die eine Hälfte als Bild die andere ergibt."
    },
    {
     "phase": "Bewegungspause",
@@ -241,55 +257,135 @@
     "lehrer": "Sagt an: „Stellt euch gegenüber. Zwischen euch ist eine unsichtbare Spiegelachse. Ein Kind bewegt sich langsam, das andere ist sein Spiegelbild.“\nWechselt nach zwei Minuten die Rollen.",
     "kinder": "Bewegen Arme und Körper spiegelgleich und tauschen die Rollen.",
     "medien": [],
-    "kommentar": "Symmetrische Körperformen gehören zu den Grunderfahrungen der Symmetrie [[pkcsy1 3]]. Zugleich bekommen die Kinder die nötige Bewegung."
+    "kommentar": "Symmetrische Körperformen gehören zu den Grunderfahrungen der Symmetrie. Zugleich bekommen die Kinder die nötige Bewegung."
    },
    {
-    "phase": "Bearbeitungsphase",
-    "min": 31,
+    "phase": "Bearbeitungsphase: Zuordnen",
+    "min": 14,
     "soz": [
-     "pa",
-     "ea"
+     "pa"
     ],
     "ort": "am Platz",
     "methoden": [
      "Aufgaben bearbeiten",
-     "Partnerkontrolle",
-     "Selbstkontrolle"
+     "Partnerkontrolle"
     ],
     "tz": [
      3,
      4
     ],
-    "lehrer": "Erklärt an Faltschnitt a des Zuordnungsblattes: „Erst vorstellen, dann verbinden, dann prüfen.“\nLegt Tippkarten und Spiegel bereit: Faltkante in die Figur einzeichnen und nur eine Hälfte vergleichen.\nBittet nach etwa 12 Minuten zwei Kinder zu erzählen, wie sie vorgegangen sind.\nFragt bei Figur 2: „Die Hälften sind doch gleich. Warum passt sie trotzdem nicht?“\nVerweist Schnelle auf die Sternaufgaben mit dem Spiegelbild.",
-    "kinder": "Verbinden Faltschnitte und Figuren und prüfen Zweifelsfälle, indem sie nachschneiden oder den Spiegel anlegen.\nBegründen zu Figur 2: „Die eine Seite ist heruntergerutscht. Beim Falten liegt nichts genau aufeinander.“\nBearbeiten danach das Spiegelblatt und kontrollieren mit dem Spiegel.",
+    "lehrer": "Erklärt an Faltschnitt a des Zuordnungsblattes: „Erst vorstellen, dann verbinden, dann prüfen.“\nLegt Tippkarten, Spiegel und Faltpapier bereit.\nFragt am Tisch: „Woran siehst du das? Zeig mir die Faltkante in der Figur.“\nGibt Paaren, die früh fertig sind, Figur 2 zum Ausschneiden und Falten.",
+    "kinder": "Sagen zuerst, welche Figur entstehen wird, und verbinden dann.\nPrüfen Zweifelsfälle mit dem Spiegel oder durch Nachschneiden.\nSchreiben zur übrig gebliebenen Figur einen Satz.",
     "medien": [
      {
       "typ": "blatt",
       "ref": "b2"
      },
      {
+      "typ": "frei",
+      "name": "Handspiegel, Faltpapier zum Nachschneiden"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Tippkarten"
+     }
+    ],
+    "kommentar": "Ohne Schere muss das Aufklappen zuerst im Kopf geschehen. Spiegel und Nachschneiden stehen bereit, damit jedes Paar seine Vermutung selbst prüfen kann.",
+    "auftrag": [
+     "12 Minuten",
+     "Verbinde jeden Faltschnitt mit seiner Figur.",
+     "Zu zweit",
+     "Tippkarten, Spiegel, Faltpapier",
+     "Fertig, wenn alle vier Faltschnitte verbunden sind und ein Satz zur übrigen Figur steht.",
+     "Mit dem Spiegel prüfen oder nachschneiden",
+     "Zuordnungsblatt"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Zeichnet mit Tippkarte 1 zuerst die Faltkante in jede Figur ein und vergleicht nur eine Hälfte."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Verbindet ohne Hilfen und zeichnet zu einem eigenen Faltschnitt die aufgeklappte Figur."
+     }
+    ]
+   },
+   {
+    "phase": "Ergebnissicherung: Die Figur, die übrig bleibt",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Fragt zwei Kinder: „Wie habt ihr zugeordnet?“\nHält die große Figur 2 hoch: „Die Hälften sind doch gleich. Warum passt sie trotzdem nicht?“\nLässt ein Kind die Figur an der Mitte falten und gegen das Fenster halten.",
+    "kinder": "Berichten: „Ich habe nur eine Hälfte angeschaut.“\nBegründen: „Die eine Seite ist heruntergerutscht. Beim Falten liegt nicht alles aufeinander.“\nSehen am Fenster, wo etwas übersteht.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Große Figur 2 und Haus"
+     }
+    ],
+    "kommentar": "Die versetzte Figur zeigt allen, dass „zwei gleiche Hälften“ nicht ausreicht. Sie wird vor dem Spiegeln geklärt, damit beim Zeichnen niemand die Hälfte nur verschiebt."
+   },
+   {
+    "phase": "Übungsphase: Spiegeln",
+    "min": 13,
+    "soz": [
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Selbstkontrolle"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Zeigt am Karo, wie man Kästchen von der Achse aus zählt: „Zwei Kästchen links, also zwei Kästchen rechts.“\nHilft mit dem Spiegel und verweist Schnelle auf die Aufgabe mit der liegenden Achse.",
+    "kinder": "Zeichnen die Achse ein und ergänzen die Spiegelbilder, indem sie Kästchen zählen.\nStellen den Spiegel auf die Achse und vergleichen das Bild mit der Zeichnung.",
+    "medien": [
+     {
       "typ": "blatt",
       "ref": "b3"
      },
      {
       "typ": "frei",
-      "name": "Handspiegel, Tippkarten, Faltpapier zum Nachschneiden"
+      "name": "Handspiegel"
      }
     ],
-    "kommentar": "Manche Kinder können Faltschnitt und Figur im Kopf noch nicht sicher zuordnen, ihnen helfen die eingezeichnete Achse und der Blick auf eine Hälfte [[pkcfsu 4, 6]]. Die versetzte Figur zeigt, dass „zwei gleiche Hälften“ nicht ausreicht [[siemsym1 3]].",
+    "kommentar": "Beim Zeichnen wird der Abstand zur Achse gezählt. Damit bekommt das Aufeinanderliegen aus dem Falten eine Zahl.",
     "auftrag": [
-     "25 Minuten",
-     "Verbinde die Faltschnitte mit den Figuren, prüfe mit dem Spiegel und löse das Spiegelblatt.",
-     "Zuerst zu zweit das Zuordnen, dann allein das Spiegeln",
-     "Tippkarten, Spiegel, Faltpapier, Sternaufgaben zur Wahl",
-     "Fertig, wenn alle vier Faltschnitte verbunden sind und zwei Spiegelaufgaben gelöst sind.",
-     "Mit dem Spiegel prüfen oder nachschneiden",
-     "Zuordnungsblatt und Spiegelblatt"
+     "11 Minuten",
+     "Zeichne die Achse und die Spiegelbilder.",
+     "Allein",
+     "Spiegel, Kästchen zählen",
+     "Fertig, wenn zwei Aufgaben gelöst sind.",
+     "Spiegel auf die Achse stellen",
+     "Spiegelblatt"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Löst Aufgabe 1 und 2 und zählt bei jeder Ecke die Kästchen bis zur Achse."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Löst auch Aufgabe 3 mit der liegenden Achse."
+     }
     ]
    },
    {
     "phase": "Reflexion",
-    "min": 10,
+    "min": 9,
     "soz": [
      "kl"
     ],
@@ -302,19 +398,20 @@
      2,
      4
     ],
-    "lehrer": "Zeigt Figur 2 groß und fragt: „Wie sagst du es einem Kind, das nicht hier war: Warum hat diese Figur keine Spiegelachse?“\nZeigt ein neues Blatt mit einem Haus und lässt vermuten, wo die Spiegelachse liegt, dann faltet ein Kind.\nDaumenprobe: „Ich kann erklären, was eine Spiegelachse ist.“\nGibt den Auftrag für zu Hause: Sucht einen Gegenstand, der spiegelgleich ist.",
+    "lehrer": "Zeigt noch einmal die große Figur 2 und fragt: „Wie sagst du es einem Kind, das nicht hier war: Warum hat diese Figur keine Spiegelachse?“\nZeigt das große Haus und lässt vermuten, wo die Spiegelachse liegt, dann faltet ein Kind.\nDaumenprobe: „Ich kann erklären, was eine Spiegelachse ist.“\nGibt den Auftrag für zu Hause: „Such einen Gegenstand, der spiegelgleich ist.“",
     "kinder": "Erklären: „Beim Falten liegen die Hälften nicht aufeinander.“\nZeigen die vermutete Achse am Haus und prüfen durch Falten.\nSchätzen sich mit dem Daumen ein und nennen, was sie noch üben möchten.",
     "medien": [
      {
-      "typ": "frei",
-      "name": "Figur 2 und ein Haus als große Faltfigur"
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Große Figur 2 und Haus"
      }
     ],
-    "kommentar": "Der Rückgriff auf die versetzte Figur sichert den Kern der Stunde. Die Suche zu Hause öffnet den Blick auf Symmetrie in der Umwelt [[siemsym1 5]]."
+    "kommentar": "Der Rückgriff auf die versetzte Figur sichert den Kern der Stunde. Die Suche zu Hause öffnet den Blick auf Symmetrie in der Umwelt."
    }
   ],
-  "material": "Für die Lehrkraft: großes Faltpapier, große Schere, dicker Stift, Plakat, Handspiegel, Wortkarten „Spiegelachse“, „achsensymmetrisch“, „Hälfte“, Figur 2 und ein Haus als große Faltfigur, Timer\nJe Kind: Schneidevorlagen, buntes Faltpapier, Kinderschere, roter Stift, Klebestift, Zuordnungsblatt, Spiegelblatt\nJe Tischgruppe: zwei Handspiegel, Tippkarten („Zeichne die Faltkante in die Figur ein und vergleiche eine Hälfte.“ und „Halte den Spiegel an den Faltschnitt.“)",
-  "notizen": "Didaktischer Schwerpunkt\n– Eine Einsicht: An der Spiegelachse liegen beide Hälften beim Falten genau aufeinander. „Zwei gleiche Hälften“ genügt nicht.\n– Die Kinder stellen die Symmetrie erst selbst her, danach erkennen und prüfen sie sie.\n– Drehsymmetrie und Verschiebung werden nicht behandelt.\n\nDifferenzierung\n– Basis: Vorlagen mit einem Stern, Spiegel und Tippkarten, Antworten durch Zeigen und mit Satzanfang.\n– Erweitert: eigene halbe Figuren, zweimal falten, Spiegelbild an einer waagerechten Achse (drei Sterne).\n– Sprache: Die Wortkarten hängen mit kleiner Zeichnung an der Tafel.\n– Natürliche Differenzierung beim Faltschnitt, weil jedes Kind seine Figur wählen kann.\n\nSicherheit\n– Scheren mit abgerundeter Spitze, Scheren liegen beim Zuhören auf dem Tisch.\n– Spiegel aus Kunststoff verwenden.\n\nWenn die Zeit knapp wird\n– Es genügt ein Faltschnitt je Kind, das Spiegelblatt wird zur nächsten Stunde verschoben. Die Frage zu Figur 2 bleibt.",
+  "material": "Lehrkraft: 1 großes Faltpapier, große Schere, dicker Stift, Plakat, Handspiegel, Timer\nJe Kind: Schneidevorlagen, 2 Blätter buntes Faltpapier, Kinderschere, roter Stift, Klebestift, Zuordnungs- und Spiegelblatt\nJe Tischgruppe: 2 Handspiegel aus Kunststoff\nReserve je Paar: 2 Faltquadrate",
+  "notizen": "Plan B\n– Ist die Zeit knapp, genügt ein Faltschnitt je Kind. Das Spiegelblatt wird in der nächsten Stunde bearbeitet, die Frage zu Figur 2 bleibt.\n– Gelingt das Schneiden einem Kind nicht, reißt es die Figur entlang der Linie aus.\n\nErwartete Ergebnisse\n– Jede Figur hat eine Faltkante, an ihr liegen beide Hälften genau aufeinander.\n– Figur 2 hat gleiche Hälften und trotzdem keine Spiegelachse.\n\nOrganisation\n– Scheren, Papier und Spiegel liegen vorher auf den Gruppentischen.\n\nSicherheit\n– Scheren mit runder Spitze, beim Zuhören liegen sie auf dem Tisch.\n– Nur Spiegel aus Kunststoff.",
   "sachanalyse": "Was Achsensymmetrie ist\n– Ein Faltschnitt entsteht durch Falten und Ausschneiden einer Teilfigur, die an der Faltkante anliegt [[pkcfsb 1]]\n– Die aufgeklappte Figur ist achsensymmetrisch, ihre Symmetrieachse entspricht der Faltkante [[pkcfsu 1]]\n– „Zwei gleiche Hälften“ reicht nicht: Beim Falten an der Achse liegen beide Hälften genau aufeinander [[siemsym1 3]]\n– Die beiden Teilfiguren sind spiegelverkehrt und stimmen in Längen, Abständen zur Achse und Flächen überein [[pkcfsb 1]]\n– Bei Kongruenzabbildungen bleiben Form und Größe erhalten, die Figuren sind deckungsgleich [[pkcsy2 2, 4]]\n– Bei der Achsenspiegelung liegt der Bildpunkt so weit hinter der Achse wie der Urpunkt davor [[pkcsy2 1]]\nBegriffe und Zugänge\n– Nach den Entdeckungen werden Spiegelachse, Symmetrieachse und achsensymmetrisch eingeführt, der Spiegel auf der Achse zeigt die ganze Figur [[pkcfsu 4]]\n– Grunderfahrungen sind unter anderem Bewegen, Falten, Spiegeln, Klappen und Sortieren [[pkcsy1 3]]\n– Weil die Figuren frei gewählt werden, bestimmen die Kinder den Schwierigkeitsgrad selbst, Entdeckungen dürfen gezeichnet werden [[pkcfsu 3]]\nHürden und Bedeutung\n– Manche Kinder können Faltschnitt und Figur im Kopf zunächst schwer zuordnen, die eingezeichnete Achse und der Vergleich einer Hälfte helfen [[pkcfsu 4, 6]]\n– Symmetrie ist schön, nützlich und gerecht, zum Beispiel bei Schmuck, Stuhl und Spielfeld [[siemsym1 1–2]]",
   "lernvoraussetzungen": "Die Kinder können mit der Schere an einer Linie schneiden und ein Blatt in der Mitte falten. Spiegel und Klecksbilder kennen sie aus dem Alltag, die Fachwörter Spiegelachse und achsensymmetrisch sind neu.",
   "lv": {
@@ -387,7 +484,137 @@
    "Der Schüler kann am aufgeklappten Faltschnitt mit den Wörtern „Faltkante“, „Hälfte“ und „Spiegelachse“ die Eigenschaften der beiden Hälften beschreiben.",
    "Der Schüler kann durch Vorstellen und Überprüfen mit Faltschnitt oder Spiegel richtig Faltschnitte und aufgeklappte Figuren zuordnen.",
    "Der Schüler kann an einer Figur mit zwei versetzten Hälften mit einem eigenen Satz begründen, warum gleiche Hälften allein noch keine Spiegelachse ergeben."
-  ]
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Zweimal gefaltet",
+   "min": 8,
+   "soz": [
+    "pa"
+   ],
+   "ort": "Tischgruppen",
+   "methoden": [
+    "Erkunden"
+   ],
+   "tz": [
+    2
+   ],
+   "lehrer": "Faltet ein Quadrat zweimal und schneidet an der Ecke, die in der Blattmitte liegt, ein schiefes Dreieck ab, eine Seite lang und eine kurz. Klappt noch nicht auf.\nFragt: „Wie sieht das Blatt aufgeklappt aus? Wie viele Löcher hat es, und wo sind die Spiegelachsen?“",
+   "kinder": "Schneiden selbst nach, zeichnen ihre Vermutung auf, klappen auf und ziehen beide Faltlinien rot nach.\nSagen: „Ein Loch in der Mitte. Es gibt zwei Spiegelachsen, an jeder liegen die Hälften aufeinander.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "je Paar 2 Faltquadrate, Schere, roter Stift"
+    }
+   ],
+   "kommentar": "Lohnt sich nach dem Spiegelblatt. Die Kinder prüfen ihr Merkmal an einer Figur mit zwei Achsen."
+  },
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Wortkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Spiegelachse",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><polygon points='50,10 10,45 25,45 25,85 75,85 75,45 90,45' fill='%23a9c8f5' stroke='%23111' stroke-width='3' stroke-linejoin='round'/><path d='M50 0V98' stroke='%23c00' stroke-width='5' stroke-dasharray='8 5'/></svg>"
+     },
+     {
+      "v": "Faltkante",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><path d='M15 15H85V85H15Z' fill='%23fff' stroke='%23111' stroke-width='3'/><path d='M50 15V85' stroke='%23c00' stroke-width='6'/></svg>"
+     },
+     {
+      "v": "Hälfte",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><polygon points='50,10 10,45 25,45 25,85 50,85' fill='%23a9c8f5' stroke='%23111' stroke-width='3' stroke-linejoin='round'/><path d='M50 10L90 45H75V85H50' fill='none' stroke='%23999' stroke-width='3' stroke-dasharray='6 4'/></svg>"
+     },
+     {
+      "v": "achsensymmetrisch",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><path d='M50 85C10 55 5 20 30 18C42 17 50 28 50 34C50 28 58 17 70 18C95 20 90 55 50 85Z' fill='%23f4a3a0' stroke='%23111' stroke-width='3'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Tippkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "basis",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Tipp 1: Zeichne die Faltkante in die Figur. Vergleiche eine Hälfte.",
+      "r": "",
+      "bild": "zeichen:schreiben"
+     },
+     {
+      "v": "Tipp 2: Halte den Spiegel an den Faltschnitt.",
+      "r": "",
+      "bild": "zeichen:schauen"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Große Figur 2 und Haus",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Figur 2",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><path d='M50 6L8 36H20V74H38V54H50V70H62V90H80V52H92L50 22Z' fill='%23a9c8f5' stroke='%23111' stroke-width='3' stroke-linejoin='round'/></svg>"
+     },
+     {
+      "v": "Haus",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><path d='M50 12L8 42H20V80H38V60H62V80H80V42H92Z' fill='%23a9c8f5' stroke='%23111' stroke-width='3' stroke-linejoin='round'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Tafelbild und Lösungen",
+    "art": "text",
+    "text": "Tafelbild:\nWas ist das Besondere an dieser Figur?\nBeim Falten an der Spiegelachse liegen beide Hälften genau aufeinander.\nDie Figur ist achsensymmetrisch.\n\nZuordnungsblatt: a und 3, b und 5, c und 1, d und 4. Figur 2 bleibt übrig: Die Hälften sind gleich, aber gegeneinander verschoben. Sie liegen beim Falten nicht aufeinander.\nSpiegelblatt: Die Achse liegt bei Aufgabe 1 genau in der Mitte. Bei 2 und 3 hat jede Ecke auf beiden Seiten den gleichen Abstand zur Achse."
+   }
+  ],
+  "vorher": [
+   {
+    "t": "Wortkarten, Tippkarten, große Figur 2 und Haus drucken und schneiden",
+    "tage": 2
+   },
+   {
+    "t": "Schneidevorlagen, Zuordnungs- und Spiegelblatt kopieren",
+    "tage": 2
+   },
+   {
+    "t": "Selbst jede Vorlage einmal schneiden und prüfen, ob die Kinderscheren durch das doppelte Papier kommen",
+    "tage": 2
+   },
+   {
+    "t": "Kunststoffspiegel zählen und Faltpapier je Tischgruppe bereitlegen",
+    "tage": 0
+   }
+  ],
+  "dida": {
+   "exemplar": "Der Faltschnitt steht für die Achsensymmetrie insgesamt: Er entsteht durch eine Handlung, an der sich die Eigenschaft ablesen lässt. Was beim Schneiden aufeinanderlag, ist aufgeklappt spiegelgleich. Die Frage, ob beim Falten alles deckt, lässt sich danach an jede neue Figur stellen.",
+   "gegenwart": "Zweitklässler haben Herzen, Sterne und Ketten aus Papier geschnitten und kennen Schmetterlinge, Häuser und Gesichter, die ungefähr spiegelgleich aussehen. Meist wurde nie gefragt, woran das liegt. Die Stunde gibt dieser vertrauten Bastelei eine Regel, die sich prüfen lässt.",
+   "zukunft": "In Klasse 3 und 4 werden Figuren auf Raster gespiegelt, mehrere Achsen gesucht und Muster beschrieben. Dafür braucht es den Gedanken, dass jeder Punkt ein Gegenstück im gleichen Abstand hat. Beim Kästchenzählen auf dem Spiegelblatt wird er zum ersten Mal genau.",
+   "struktur": "Eine Spiegelachse teilt eine Figur in zwei Teile, die beim Umklappen um diese Linie aufeinanderfallen. Gleiche Form der Teile ist nötig, reicht aber nicht: Auch ihre Lage zur Achse muss stimmen. Die Faltkante, die Deckung beim Falten und der Spiegel sind drei Zugänge zu derselben Beziehung.",
+   "zugang": "Die nur halb gezeigte Figur am Anfang lässt die Kinder raten, was beim Aufklappen erscheint. Beim eigenen Schneiden erfahren sie, dass sie nur eine Hälfte zeichnen und trotzdem zwei bekommen. Die verschobene Figur stört die schnelle Erklärung und macht das Falten zum Prüfverfahren.",
+   "reduktion": "Behandelt wird nur die Spiegelung an einer Geraden, meist senkrecht. Drehsymmetrie und Verschiebung bleiben weg, die Abstandsregel wird als Kästchenzählen geführt und nicht als rechter Winkel formuliert. Für Figuren auf Papier ist „beim Falten aufeinander“ eine richtige Fassung der Achsensymmetrie.",
+   "methodik": "Erst schneiden, dann benennen: Die Fachwörter kommen, wenn die Kinder etwas zu benennen haben. Zuordnen und Spiegeln sind getrennt, dazwischen wird die versetzte Figur für alle geklärt. Ein Lehrfilm oder fertige Spiegelbilder kämen dem eigenen Prüfen zuvor.",
+   "diff": "Alle schneiden, ordnen zu und spiegeln. Die Basis hat Vorlagen mit einem Stern, Tippkarten und die Aufgaben 1 und 2, Erweitert zeichnet eigene halbe Figuren, faltet zweimal und spiegelt an der liegenden Achse. Die Lehrkraft gibt die Tippkarte, wenn ein Paar beim Zuordnen nur nach Farbe oder Umriss rät.",
+   "schwierig": "Die halbe Figur wird an der offenen Seite statt an der Faltkante gezeichnet und zerfällt: Die Lehrkraft lässt den Finger auf die Kante legen und schneidet neu. Figur 2 gilt als symmetrisch, weil die Teile gleich aussehen: Ausschneiden und falten lassen. Beim Spiegeln wird die Figur verschoben statt umgeklappt: Spiegel auf die Achse stellen und eine Ecke zählen."
+  }
  },
  "blaetter": [
   {
@@ -395,7 +622,9 @@
    "name": "Schneidevorlagen",
    "s": {
     "titel": "Schneidevorlagen",
-    "groesse": 15
+    "groesse": 15,
+    "klasse": "2",
+    "lin": "2"
    },
    "bs": [
     {
@@ -406,7 +635,7 @@
      "typ": "text"
     },
     {
-     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MDAgMzY0Ij48cmVjdCB4PSI0IiB5PSI0IiB3aWR0aD0iMTkyIiBoZWlnaHQ9IjE3MiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjNzc3IiBzdHJva2Utd2lkdGg9IjEiLz48bGluZSB4MT0iMTAwIiB5MT0iNCIgeDI9IjEwMCIgeTI9IjE3NiIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjEuNSIgc3Ryb2tlLWRhc2hhcnJheT0iNiA0Ii8+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTAwIDIyKSBzY2FsZSgxLjU1KSI+PHBhdGggZD0iTTAsMjIgQzgsMCA1NSwyIDU1LDMyIEM1NSw1NSAyMiw3MCAwLDg4IiBmaWxsPSJub25lIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMS44IiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PC9nPjx0ZXh0IHg9IjEyIiB5PSIyMiIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTQiIHRleHQtYW5jaG9yPSJzdGFydCIgZmlsbD0iI2M5OGEwMCI+4piFPC90ZXh0PjxyZWN0IHg9IjIwNCIgeT0iNCIgd2lkdGg9IjE5MiIgaGVpZ2h0PSIxNzIiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzc3NyIgc3Ryb2tlLXdpZHRoPSIxIi8+PGxpbmUgeDE9IjMwMCIgeTE9IjQiIHgyPSIzMDAiIHkyPSIxNzYiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIxLjUiIHN0cm9rZS1kYXNoYXJyYXk9IjYgNCIvPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDMwMCAyMikgc2NhbGUoMS41NSkiPjxwYXRoIGQ9Ik0wLDIgTDI4LDM0IEwxNCwzNCBMNDQsNjYgTDI0LDY2IEw1Miw4MCBMMTAsODAgTDEwLDkwIEwwLDkwIiBmaWxsPSJub25lIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMS44IiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PC9nPjx0ZXh0IHg9IjIxMiIgeT0iMjIiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIiBmb250LXNpemU9IjE0IiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZpbGw9IiNjOThhMDAiPuKYhTwvdGV4dD48cmVjdCB4PSI0IiB5PSIxODQiIHdpZHRoPSIxOTIiIGhlaWdodD0iMTcyIiBmaWxsPSJub25lIiBzdHJva2U9IiM3NzciIHN0cm9rZS13aWR0aD0iMSIvPjxsaW5lIHgxPSIxMDAiIHkxPSIxODQiIHgyPSIxMDAiIHkyPSIzNTYiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIxLjUiIHN0cm9rZS1kYXNoYXJyYXk9IjYgNCIvPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDEwMCAyMDIpIHNjYWxlKDEuNTUpIj48cGF0aCBkPSJNMCw4IEw1Miw0NCBMNDAsNDQgTDQwLDg4IEwyMCw4OCBMMjAsNjIgTDAsNjIiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIxLjgiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48L2c+PHRleHQgeD0iMTIiIHk9IjIwMiIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTQiIHRleHQtYW5jaG9yPSJzdGFydCIgZmlsbD0iI2M5OGEwMCI+4piF4piFPC90ZXh0PjxyZWN0IHg9IjIwNCIgeT0iMTg0IiB3aWR0aD0iMTkyIiBoZWlnaHQ9IjE3MiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjNzc3IiBzdHJva2Utd2lkdGg9IjEiLz48bGluZSB4MT0iMzAwIiB5MT0iMTg0IiB4Mj0iMzAwIiB5Mj0iMzU2IiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMS41IiBzdHJva2UtZGFzaGFycmF5PSI2IDQiLz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgzMDAgMjAyKSBzY2FsZSgxLjU1KSI+PHBhdGggZD0iTTAsMTQgQzE4LDAgNTUsMCA1NSwyMiBDNTUsNDAgMzQsNDQgMTgsNDUgQzQ2LDQ4IDU0LDgwIDMyLDg2IEMxOCw5MCA2LDc0IDAsNjYiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIxLjgiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48L2c+PHRleHQgeD0iMjEyIiB5PSIyMDIiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIiBmb250LXNpemU9IjE0IiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZpbGw9IiNjOThhMDAiPuKYheKYheKYhTwvdGV4dD48L3N2Zz4=",
+     "src": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 364'%3E%3Crect x='4' y='4' width='192' height='172' fill='none' stroke='%23777' stroke-width='1'/%3E%3Cline x1='100' y1='4' x2='100' y2='176' stroke='%23222' stroke-width='1.5' stroke-dasharray='6 4'/%3E%3Cg transform='translate(100 22) scale(1.5)'%3E%3Cpath d='M0,22 C8,0 55,2 55,32 C55,55 22,70 0,88' fill='none' stroke='%23222' stroke-width='1.8' stroke-linejoin='round'/%3E%3C/g%3E%3Ctext x='12' y='22' font-family='sans-serif' font-size='14' text-anchor='start' fill='%23c98a00'%3E%E2%98%85%3C/text%3E%3Crect x='204' y='4' width='192' height='172' fill='none' stroke='%23777' stroke-width='1'/%3E%3Cline x1='300' y1='4' x2='300' y2='176' stroke='%23222' stroke-width='1.5' stroke-dasharray='6 4'/%3E%3Cg transform='translate(300 22) scale(1.5)'%3E%3Cpath d='M0,2 L28,34 L14,34 L44,66 L24,66 L52,80 L10,80 L10,90 L0,90' fill='none' stroke='%23222' stroke-width='1.8' stroke-linejoin='round'/%3E%3C/g%3E%3Ctext x='212' y='22' font-family='sans-serif' font-size='14' text-anchor='start' fill='%23c98a00'%3E%E2%98%85%3C/text%3E%3Crect x='4' y='184' width='192' height='172' fill='none' stroke='%23777' stroke-width='1'/%3E%3Cline x1='100' y1='184' x2='100' y2='356' stroke='%23222' stroke-width='1.5' stroke-dasharray='6 4'/%3E%3Cg transform='translate(100 202) scale(1.5)'%3E%3Cpath d='M0,8 L52,44 L40,44 L40,88 L20,88 L20,62 L0,62' fill='none' stroke='%23222' stroke-width='1.8' stroke-linejoin='round'/%3E%3C/g%3E%3Ctext x='12' y='202' font-family='sans-serif' font-size='14' text-anchor='start' fill='%23c98a00'%3E%E2%98%85%E2%98%85%3C/text%3E%3Crect x='204' y='184' width='192' height='172' fill='none' stroke='%23777' stroke-width='1'/%3E%3Cline x1='300' y1='184' x2='300' y2='356' stroke='%23222' stroke-width='1.5' stroke-dasharray='6 4'/%3E%3Cg transform='translate(300 202) scale(1.5)'%3E%3Cpath d='M0,14 C18,0 55,0 55,22 C55,40 34,44 18,45 C46,48 54,80 32,86 C18,90 6,74 0,66' fill='none' stroke='%23222' stroke-width='1.8' stroke-linejoin='round'/%3E%3C/g%3E%3Ctext x='212' y='202' font-family='sans-serif' font-size='14' text-anchor='start' fill='%23c98a00'%3E%E2%98%85%E2%98%85%E2%98%85%3C/text%3E%3C/svg%3E",
      "ratio": 0.91,
      "breite": 100,
      "align": "mitte",
@@ -421,7 +650,9 @@
    "name": "Welche Figur gehört dazu?",
    "s": {
     "titel": "Welche Figur gehört dazu?",
-    "groesse": 15
+    "groesse": 15,
+    "klasse": "2",
+    "lin": "2"
    },
    "bs": [
     {
@@ -433,7 +664,7 @@
      "typ": "aufgabe"
     },
     {
-     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MTUgNTY1Ij48dGV4dCB4PSI4IiB5PSI2NyIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMjAiIHRleHQtYW5jaG9yPSJzdGFydCIgZmlsbD0iIzIyMiI+YTwvdGV4dD48cmVjdCB4PSI0MCIgeT0iMTUiIHdpZHRoPSI3MiIgaGVpZ2h0PSIxMDAiIGZpbGw9IiNmMWYxZjEiIHN0cm9rZT0iIzg4OCIgc3Ryb2tlLXdpZHRoPSIxIi8+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoNDAgMjApIj48cGF0aCBkPSJNMCwyMiBDOCwwIDU1LDIgNTUsMzIgQzU1LDU1IDIyLDcwIDAsODggWiIgZmlsbD0iI2Y0YTNhMCIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjEuNiIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjwvZz48bGluZSB4MT0iNDAiIHkxPSIxMSIgeDI9IjQwIiB5Mj0iMTE5IiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWRhc2hhcnJheT0iNiA0Ii8+PGNpcmNsZSBjeD0iMTM4IiBjeT0iNjUiIHI9IjQiIGZpbGw9IiMyMjIiLz48dGV4dCB4PSI4IiB5PSIyMDQiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIiBmb250LXNpemU9IjIwIiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZpbGw9IiMyMjIiPmI8L3RleHQ+PHJlY3QgeD0iNDAiIHk9IjE1MiIgd2lkdGg9IjcyIiBoZWlnaHQ9IjEwMCIgZmlsbD0iI2YxZjFmMSIgc3Ryb2tlPSIjODg4IiBzdHJva2Utd2lkdGg9IjEiLz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSg0MCAxNTcpIj48cGF0aCBkPSJNMCwyIEwyOCwzNCBMMTQsMzQgTDQ0LDY2IEwyNCw2NiBMNTIsODAgTDEwLDgwIEwxMCw5MCBMMCw5MCBaIiBmaWxsPSIjYjllMmJkIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMS42IiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PC9nPjxsaW5lIHgxPSI0MCIgeTE9IjE0OCIgeDI9IjQwIiB5Mj0iMjU2IiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWRhc2hhcnJheT0iNiA0Ii8+PGNpcmNsZSBjeD0iMTM4IiBjeT0iMjAyIiByPSI0IiBmaWxsPSIjMjIyIi8+PHRleHQgeD0iOCIgeT0iMzQxIiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiIgZm9udC1zaXplPSIyMCIgdGV4dC1hbmNob3I9InN0YXJ0IiBmaWxsPSIjMjIyIj5jPC90ZXh0PjxyZWN0IHg9IjQwIiB5PSIyODkiIHdpZHRoPSI3MiIgaGVpZ2h0PSIxMDAiIGZpbGw9IiNmMWYxZjEiIHN0cm9rZT0iIzg4OCIgc3Ryb2tlLXdpZHRoPSIxIi8+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoNDAgMjk0KSI+PHBhdGggZD0iTTAsNiBDMzUsNiA1NSwzMCA1NSw1MCBMMTgsNTAgTDIyLDg4IEwwLDg4IFoiIGZpbGw9IiNmYmUwOGEiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIxLjYiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48L2c+PGxpbmUgeDE9IjQwIiB5MT0iMjg1IiB4Mj0iNDAiIHkyPSIzOTMiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtZGFzaGFycmF5PSI2IDQiLz48Y2lyY2xlIGN4PSIxMzgiIGN5PSIzMzkiIHI9IjQiIGZpbGw9IiMyMjIiLz48dGV4dCB4PSI4IiB5PSI0NzgiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIiBmb250LXNpemU9IjIwIiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZpbGw9IiMyMjIiPmQ8L3RleHQ+PHJlY3QgeD0iNDAiIHk9IjQyNiIgd2lkdGg9IjcyIiBoZWlnaHQ9IjEwMCIgZmlsbD0iI2YxZjFmMSIgc3Ryb2tlPSIjODg4IiBzdHJva2Utd2lkdGg9IjEiLz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSg0MCA0MzEpIj48cGF0aCBkPSJNMCw4IEw1Miw0NCBMNDAsNDQgTDQwLDg4IEwyMCw4OCBMMjAsNjIgTDAsNjIgWiIgZmlsbD0iI2E5YzhmNSIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjEuNiIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjwvZz48bGluZSB4MT0iNDAiIHkxPSI0MjIiIHgyPSI0MCIgeTI9IjUzMCIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1kYXNoYXJyYXk9IjYgNCIvPjxjaXJjbGUgY3g9IjEzOCIgY3k9IjQ3NiIgcj0iNCIgZmlsbD0iIzIyMiIvPjxjaXJjbGUgY3g9IjI2MiIgY3k9IjU2IiByPSI0IiBmaWxsPSIjMjIyIi8+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMzMwIDgpIj48ZyBmaWxsPSJub25lIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI+PHBhdGggZD0iTTAsNiBDMzUsNiA1NSwzMCA1NSw1MCBMMTgsNTAgTDIyLDg4IEwwLDg4IFoiIHRyYW5zZm9ybT0ic2NhbGUoLTEsMSkiLz48cGF0aCBkPSJNMCw2IEMzNSw2IDU1LDMwIDU1LDUwIEwxOCw1MCBMMjIsODggTDAsODggWiIgLz48L2c+PGcgZmlsbD0iI2ZiZTA4YSIgc3Ryb2tlPSIjZmJlMDhhIiBzdHJva2Utd2lkdGg9IjAuOSI+PHBhdGggZD0iTTAsNiBDMzUsNiA1NSwzMCA1NSw1MCBMMTgsNTAgTDIyLDg4IEwwLDg4IFoiIHRyYW5zZm9ybT0ic2NhbGUoLTEsMSkiLz48cGF0aCBkPSJNMCw2IEMzNSw2IDU1LDMwIDU1LDUwIEwxOCw1MCBMMjIsODggTDAsODggWiIgLz48L2c+PC9nPjx0ZXh0IHg9IjM5OCIgeT0iNjIiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIiBmb250LXNpemU9IjIwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjMjIyIj4xPC90ZXh0PjxjaXJjbGUgY3g9IjI2MiIgY3k9IjE2NyIgcj0iNCIgZmlsbD0iIzIyMiIvPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDMzMCAxMTkpIj48ZyBmaWxsPSJub25lIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI+PHBhdGggZD0iTTAsOCBMNTIsNDQgTDQwLDQ0IEw0MCw4OCBMMjAsODggTDIwLDYyIEwwLDYyIFoiIHRyYW5zZm9ybT0ic2NhbGUoLTEsMSkiLz48cGF0aCBkPSJNMCw4IEw1Miw0NCBMNDAsNDQgTDQwLDg4IEwyMCw4OCBMMjAsNjIgTDAsNjIgWiIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMCAxNikiLz48L2c+PGcgZmlsbD0iI2E5YzhmNSIgc3Ryb2tlPSIjYTljOGY1IiBzdHJva2Utd2lkdGg9IjAuOSI+PHBhdGggZD0iTTAsOCBMNTIsNDQgTDQwLDQ0IEw0MCw4OCBMMjAsODggTDIwLDYyIEwwLDYyIFoiIHRyYW5zZm9ybT0ic2NhbGUoLTEsMSkiLz48cGF0aCBkPSJNMCw4IEw1Miw0NCBMNDAsNDQgTDQwLDg4IEwyMCw4OCBMMjAsNjIgTDAsNjIgWiIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMCAxNikiLz48L2c+PC9nPjx0ZXh0IHg9IjM5OCIgeT0iMTczIiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiIgZm9udC1zaXplPSIyMCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzIyMiI+MjwvdGV4dD48Y2lyY2xlIGN4PSIyNjIiIGN5PSIyNzgiIHI9IjQiIGZpbGw9IiMyMjIiLz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgzMzAgMjMwKSI+PGcgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPjxwYXRoIGQ9Ik0wLDIyIEM4LDAgNTUsMiA1NSwzMiBDNTUsNTUgMjIsNzAgMCw4OCBaIiB0cmFuc2Zvcm09InNjYWxlKC0xLDEpIi8+PHBhdGggZD0iTTAsMjIgQzgsMCA1NSwyIDU1LDMyIEM1NSw1NSAyMiw3MCAwLDg4IFoiIC8+PC9nPjxnIGZpbGw9IiNmNGEzYTAiIHN0cm9rZT0iI2Y0YTNhMCIgc3Ryb2tlLXdpZHRoPSIwLjkiPjxwYXRoIGQ9Ik0wLDIyIEM4LDAgNTUsMiA1NSwzMiBDNTUsNTUgMjIsNzAgMCw4OCBaIiB0cmFuc2Zvcm09InNjYWxlKC0xLDEpIi8+PHBhdGggZD0iTTAsMjIgQzgsMCA1NSwyIDU1LDMyIEM1NSw1NSAyMiw3MCAwLDg4IFoiIC8+PC9nPjwvZz48dGV4dCB4PSIzOTgiIHk9IjI4NCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMjAiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiMyMjIiPjM8L3RleHQ+PGNpcmNsZSBjeD0iMjYyIiBjeT0iMzg5IiByPSI0IiBmaWxsPSIjMjIyIi8+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMzMwIDM0MSkiPjxnIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBkPSJNMCw4IEw1Miw0NCBMNDAsNDQgTDQwLDg4IEwyMCw4OCBMMjAsNjIgTDAsNjIgWiIgdHJhbnNmb3JtPSJzY2FsZSgtMSwxKSIvPjxwYXRoIGQ9Ik0wLDggTDUyLDQ0IEw0MCw0NCBMNDAsODggTDIwLDg4IEwyMCw2MiBMMCw2MiBaIiAvPjwvZz48ZyBmaWxsPSIjYTljOGY1IiBzdHJva2U9IiNhOWM4ZjUiIHN0cm9rZS13aWR0aD0iMC45Ij48cGF0aCBkPSJNMCw4IEw1Miw0NCBMNDAsNDQgTDQwLDg4IEwyMCw4OCBMMjAsNjIgTDAsNjIgWiIgdHJhbnNmb3JtPSJzY2FsZSgtMSwxKSIvPjxwYXRoIGQ9Ik0wLDggTDUyLDQ0IEw0MCw0NCBMNDAsODggTDIwLDg4IEwyMCw2MiBMMCw2MiBaIiAvPjwvZz48L2c+PHRleHQgeD0iMzk4IiB5PSIzOTUiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIiBmb250LXNpemU9IjIwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjMjIyIj40PC90ZXh0PjxjaXJjbGUgY3g9IjI2MiIgY3k9IjUwMCIgcj0iNCIgZmlsbD0iIzIyMiIvPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDMzMCA0NTIpIj48ZyBmaWxsPSJub25lIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI+PHBhdGggZD0iTTAsMiBMMjgsMzQgTDE0LDM0IEw0NCw2NiBMMjQsNjYgTDUyLDgwIEwxMCw4MCBMMTAsOTAgTDAsOTAgWiIgdHJhbnNmb3JtPSJzY2FsZSgtMSwxKSIvPjxwYXRoIGQ9Ik0wLDIgTDI4LDM0IEwxNCwzNCBMNDQsNjYgTDI0LDY2IEw1Miw4MCBMMTAsODAgTDEwLDkwIEwwLDkwIFoiIC8+PC9nPjxnIGZpbGw9IiNiOWUyYmQiIHN0cm9rZT0iI2I5ZTJiZCIgc3Ryb2tlLXdpZHRoPSIwLjkiPjxwYXRoIGQ9Ik0wLDIgTDI4LDM0IEwxNCwzNCBMNDQsNjYgTDI0LDY2IEw1Miw4MCBMMTAsODAgTDEwLDkwIEwwLDkwIFoiIHRyYW5zZm9ybT0ic2NhbGUoLTEsMSkiLz48cGF0aCBkPSJNMCwyIEwyOCwzNCBMMTQsMzQgTDQ0LDY2IEwyNCw2NiBMNTIsODAgTDEwLDgwIEwxMCw5MCBMMCw5MCBaIiAvPjwvZz48L2c+PHRleHQgeD0iMzk4IiB5PSI1MDYiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIiBmb250LXNpemU9IjIwIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjMjIyIj41PC90ZXh0Pjwvc3ZnPg==",
+     "src": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 415 565'%3E%3Ctext x='8' y='67' font-family='sans-serif' font-size='20' text-anchor='start' fill='%23222'%3Ea%3C/text%3E%3Crect x='40' y='15' width='72' height='100' fill='%23f1f1f1' stroke='%23888' stroke-width='1'/%3E%3Cg transform='translate(40 20)'%3E%3Cpath d='M0,22 C8,0 55,2 55,32 C55,55 22,70 0,88 Z' fill='%23f4a3a0' stroke='%23222' stroke-width='1.6' stroke-linejoin='round'/%3E%3C/g%3E%3Cline x1='40' y1='11' x2='40' y2='119' stroke='%23222' stroke-width='2' stroke-dasharray='6 4'/%3E%3Ccircle cx='138' cy='65' r='4' fill='%23222'/%3E%3Ctext x='8' y='204' font-family='sans-serif' font-size='20' text-anchor='start' fill='%23222'%3Eb%3C/text%3E%3Crect x='40' y='152' width='72' height='100' fill='%23f1f1f1' stroke='%23888' stroke-width='1'/%3E%3Cg transform='translate(40 157)'%3E%3Cpath d='M0,2 L28,34 L14,34 L44,66 L24,66 L52,80 L10,80 L10,90 L0,90 Z' fill='%23b9e2bd' stroke='%23222' stroke-width='1.6' stroke-linejoin='round'/%3E%3C/g%3E%3Cline x1='40' y1='148' x2='40' y2='256' stroke='%23222' stroke-width='2' stroke-dasharray='6 4'/%3E%3Ccircle cx='138' cy='202' r='4' fill='%23222'/%3E%3Ctext x='8' y='341' font-family='sans-serif' font-size='20' text-anchor='start' fill='%23222'%3Ec%3C/text%3E%3Crect x='40' y='289' width='72' height='100' fill='%23f1f1f1' stroke='%23888' stroke-width='1'/%3E%3Cg transform='translate(40 294)'%3E%3Cpath d='M0,6 C35,6 55,30 55,50 L18,50 L22,88 L0,88 Z' fill='%23fbe08a' stroke='%23222' stroke-width='1.6' stroke-linejoin='round'/%3E%3C/g%3E%3Cline x1='40' y1='285' x2='40' y2='393' stroke='%23222' stroke-width='2' stroke-dasharray='6 4'/%3E%3Ccircle cx='138' cy='339' r='4' fill='%23222'/%3E%3Ctext x='8' y='478' font-family='sans-serif' font-size='20' text-anchor='start' fill='%23222'%3Ed%3C/text%3E%3Crect x='40' y='426' width='72' height='100' fill='%23f1f1f1' stroke='%23888' stroke-width='1'/%3E%3Cg transform='translate(40 431)'%3E%3Cpath d='M0,8 L52,44 L40,44 L40,88 L20,88 L20,62 L0,62 Z' fill='%23a9c8f5' stroke='%23222' stroke-width='1.6' stroke-linejoin='round'/%3E%3C/g%3E%3Cline x1='40' y1='422' x2='40' y2='530' stroke='%23222' stroke-width='2' stroke-dasharray='6 4'/%3E%3Ccircle cx='138' cy='476' r='4' fill='%23222'/%3E%3Ccircle cx='262' cy='56' r='4' fill='%23222'/%3E%3Cg transform='translate(330 8)'%3E%3Cg fill='none' stroke='%23222' stroke-width='4' stroke-linejoin='round'%3E%3Cpath d='M0,6 C35,6 55,30 55,50 L18,50 L22,88 L0,88 Z' transform='scale(-1,1)'/%3E%3Cpath d='M0,6 C35,6 55,30 55,50 L18,50 L22,88 L0,88 Z' /%3E%3C/g%3E%3Cg fill='%23fbe08a' stroke='%23fbe08a' stroke-width='0.9'%3E%3Cpath d='M0,6 C35,6 55,30 55,50 L18,50 L22,88 L0,88 Z' transform='scale(-1,1)'/%3E%3Cpath d='M0,6 C35,6 55,30 55,50 L18,50 L22,88 L0,88 Z' /%3E%3C/g%3E%3C/g%3E%3Ctext x='398' y='62' font-family='sans-serif' font-size='20' text-anchor='middle' fill='%23222'%3E1%3C/text%3E%3Ccircle cx='262' cy='167' r='4' fill='%23222'/%3E%3Cg transform='translate(330 119)'%3E%3Cg fill='none' stroke='%23222' stroke-width='4' stroke-linejoin='round'%3E%3Cpath d='M0,8 L52,44 L40,44 L40,88 L20,88 L20,62 L0,62 Z' transform='scale(-1,1)'/%3E%3Cpath d='M0,8 L52,44 L40,44 L40,88 L20,88 L20,62 L0,62 Z' transform='translate(0 16)'/%3E%3C/g%3E%3Cg fill='%23a9c8f5' stroke='%23a9c8f5' stroke-width='0.9'%3E%3Cpath d='M0,8 L52,44 L40,44 L40,88 L20,88 L20,62 L0,62 Z' transform='scale(-1,1)'/%3E%3Cpath d='M0,8 L52,44 L40,44 L40,88 L20,88 L20,62 L0,62 Z' transform='translate(0 16)'/%3E%3C/g%3E%3C/g%3E%3Ctext x='398' y='173' font-family='sans-serif' font-size='20' text-anchor='middle' fill='%23222'%3E2%3C/text%3E%3Ccircle cx='262' cy='278' r='4' fill='%23222'/%3E%3Cg transform='translate(330 230)'%3E%3Cg fill='none' stroke='%23222' stroke-width='4' stroke-linejoin='round'%3E%3Cpath d='M0,22 C8,0 55,2 55,32 C55,55 22,70 0,88 Z' transform='scale(-1,1)'/%3E%3Cpath d='M0,22 C8,0 55,2 55,32 C55,55 22,70 0,88 Z' /%3E%3C/g%3E%3Cg fill='%23f4a3a0' stroke='%23f4a3a0' stroke-width='0.9'%3E%3Cpath d='M0,22 C8,0 55,2 55,32 C55,55 22,70 0,88 Z' transform='scale(-1,1)'/%3E%3Cpath d='M0,22 C8,0 55,2 55,32 C55,55 22,70 0,88 Z' /%3E%3C/g%3E%3C/g%3E%3Ctext x='398' y='284' font-family='sans-serif' font-size='20' text-anchor='middle' fill='%23222'%3E3%3C/text%3E%3Ccircle cx='262' cy='389' r='4' fill='%23222'/%3E%3Cg transform='translate(330 341)'%3E%3Cg fill='none' stroke='%23222' stroke-width='4' stroke-linejoin='round'%3E%3Cpath d='M0,8 L52,44 L40,44 L40,88 L20,88 L20,62 L0,62 Z' transform='scale(-1,1)'/%3E%3Cpath d='M0,8 L52,44 L40,44 L40,88 L20,88 L20,62 L0,62 Z' /%3E%3C/g%3E%3Cg fill='%23a9c8f5' stroke='%23a9c8f5' stroke-width='0.9'%3E%3Cpath d='M0,8 L52,44 L40,44 L40,88 L20,88 L20,62 L0,62 Z' transform='scale(-1,1)'/%3E%3Cpath d='M0,8 L52,44 L40,44 L40,88 L20,88 L20,62 L0,62 Z' /%3E%3C/g%3E%3C/g%3E%3Ctext x='398' y='395' font-family='sans-serif' font-size='20' text-anchor='middle' fill='%23222'%3E4%3C/text%3E%3Ccircle cx='262' cy='500' r='4' fill='%23222'/%3E%3Cg transform='translate(330 452)'%3E%3Cg fill='none' stroke='%23222' stroke-width='4' stroke-linejoin='round'%3E%3Cpath d='M0,2 L28,34 L14,34 L44,66 L24,66 L52,80 L10,80 L10,90 L0,90 Z' transform='scale(-1,1)'/%3E%3Cpath d='M0,2 L28,34 L14,34 L44,66 L24,66 L52,80 L10,80 L10,90 L0,90 Z' /%3E%3C/g%3E%3Cg fill='%23b9e2bd' stroke='%23b9e2bd' stroke-width='0.9'%3E%3Cpath d='M0,2 L28,34 L14,34 L44,66 L24,66 L52,80 L10,80 L10,90 L0,90 Z' transform='scale(-1,1)'/%3E%3Cpath d='M0,2 L28,34 L14,34 L44,66 L24,66 L52,80 L10,80 L10,90 L0,90 Z' /%3E%3C/g%3E%3C/g%3E%3Ctext x='398' y='506' font-family='sans-serif' font-size='20' text-anchor='middle' fill='%23222'%3E5%3C/text%3E%3C/svg%3E",
      "ratio": 1.3614,
      "breite": 62,
      "align": "mitte",
@@ -456,7 +687,9 @@
    "name": "Spiegelblatt",
    "s": {
     "titel": "Spiegeln",
-    "groesse": 15
+    "groesse": 15,
+    "klasse": "2",
+    "lin": "2"
    },
    "bs": [
     {
@@ -467,10 +700,43 @@
      "achse": "senkrecht",
      "k": "7",
      "modus": "finden",
-     "figurArt": "motiv",
+     "figurArt": "eigen",
      "motiv": "",
      "stufe": "mittel",
      "typ": "punktfeld",
+     "niveau": 1,
+     "seite": "a",
+     "eigLinien": [
+      {
+       "p": [
+        [
+         6,
+         1
+        ],
+        [
+         2,
+         3
+        ],
+        [
+         4,
+         3
+        ],
+        [
+         4,
+         7
+        ],
+        [
+         6,
+         7
+        ]
+       ]
+      }
+     ],
+     "motivName": "",
+     "sx": 1,
+     "sy": 1,
+     "eigSx": 1,
+     "eigLinienIdx": 0,
      "figur": [
       [
        [
@@ -494,11 +760,7 @@
         7
        ]
       ]
-     ],
-     "sx": 1,
-     "sy": 1,
-     "motivName": "",
-     "niveau": 1
+     ]
     },
     {
      "anw": "Zeichne das Spiegelbild.",
@@ -508,10 +770,51 @@
      "achse": "senkrecht",
      "k": "7",
      "modus": "spiegeln",
-     "figurArt": "motiv",
+     "figurArt": "eigen",
      "motiv": "",
      "stufe": "mittel",
      "typ": "punktfeld",
+     "niveau": 2,
+     "seite": "a",
+     "eigLinien": [
+      {
+       "p": [
+        [
+         6,
+         1
+        ],
+        [
+         4,
+         1
+        ],
+        [
+         4,
+         3
+        ],
+        [
+         2,
+         5
+        ],
+        [
+         4,
+         5
+        ],
+        [
+         4,
+         7
+        ],
+        [
+         6,
+         7
+        ]
+       ]
+      }
+     ],
+     "motivName": "",
+     "sx": 1,
+     "sy": 1,
+     "eigSx": 1,
+     "eigLinienIdx": 0,
      "figur": [
       [
        [
@@ -543,11 +846,7 @@
         7
        ]
       ]
-     ],
-     "sx": 1,
-     "sy": 1,
-     "motivName": "",
-     "niveau": 2
+     ]
     },
     {
      "anw": "Zeichne das Spiegelbild unter die Achse.",
@@ -557,10 +856,51 @@
      "achse": "waagerecht",
      "k": "7",
      "modus": "spiegeln",
-     "figurArt": "motiv",
+     "figurArt": "eigen",
      "motiv": "",
      "stufe": "mittel",
      "typ": "punktfeld",
+     "niveau": 3,
+     "seite": "a",
+     "eigLinien": [
+      {
+       "p": [
+        [
+         1,
+         4
+        ],
+        [
+         1,
+         1
+        ],
+        [
+         4,
+         1
+        ],
+        [
+         6,
+         3
+        ],
+        [
+         8,
+         1
+        ],
+        [
+         11,
+         3
+        ],
+        [
+         13,
+         4
+        ]
+       ]
+      }
+     ],
+     "motivName": "",
+     "sx": 1,
+     "sy": 1,
+     "eigSx": 1,
+     "eigLinienIdx": 0,
      "figur": [
       [
        [
@@ -592,11 +932,7 @@
         13
        ]
       ]
-     ],
-     "sx": 1,
-     "sy": 1,
-     "motivName": "",
-     "niveau": 3
+     ]
     }
    ]
   }

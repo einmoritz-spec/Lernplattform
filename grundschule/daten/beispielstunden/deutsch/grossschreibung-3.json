@@ -1,0 +1,458 @@
+{
+ "thema": "deutsch/grossschreibung",
+ "titel": "Mein Name fängt groß an und deiner auch",
+ "kurz": "Die Kinder legen ihren Namen aus großen und kleinen Kärtchen, erleben die Buchstaben mit dem ganzen Körper und gestalten ihr Garderobenschild.",
+ "klasse": "1",
+ "dauer": 45,
+ "funktion": "Einführung",
+ "plan": {
+  "grobziel": "Erste Regeln der Groß- und Kleinschreibung am eigenen Namen beachten",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "kb": "Schreiben",
+   "quelle": {
+    "id": "th26-d-11",
+    "t": "erste Regeln der Groß- und Kleinschreibung beachten"
+   }
+  },
+  "grobziel2": "Gesprochene und geschriebene Namen vergleichen und den großen Anfang als Schreibbesonderheit entdecken",
+  "grobMeta2": {
+   "th": [
+    "sach"
+   ],
+   "kb": "Sprache und Sprachgebrauch untersuchen",
+   "quelle": {
+    "id": "th26-d-betrachten",
+    "t": "gesprochene und geschriebene Sprache miteinander vergleichen und davon ausgehend Schreibbesonderheiten entdecken"
+   }
+  },
+  "kinderziel": "Heute lerne ich: Mein Name fängt mit einem großen Buchstaben an.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "an drei Namensschildern an der Tafel",
+     "mass": "durch Zeigen auf den großen Anfang",
+     "inhalt": "das richtig geschriebene Schild",
+     "op": "auswählen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "kb": "Sprache und Sprachgebrauch untersuchen",
+    "diff": {
+     "an": true,
+     "basis": "durch Zeigen auf das richtige Schild",
+     "erw": "mit einem Satz, was bei den anderen Schildern nicht stimmt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "aus großen und kleinen Buchstabenkärtchen",
+     "mass": "mit großem Anfang und kleinem Rest",
+     "inhalt": "den eigenen Namen",
+     "op": "legen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "kb": "Schreiben",
+    "diff": {
+     "an": true,
+     "basis": "nach der Vorlage auf dem Umschlag",
+     "erw": "zusätzlich nach Gehör den Namen eines Haustiers oder Kuscheltiers"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Partnercheck",
+     "mass": "freundlich und genau",
+     "inhalt": "den ersten und die übrigen Buchstaben eines gelegten Namens",
+     "op": "prüfen"
+    },
+    "th": [
+     "sozial",
+     "selbst"
+    ],
+    "ab": "II",
+    "kb": "Sprache und Sprachgebrauch untersuchen",
+    "diff": {
+     "an": true,
+     "basis": "mit den Fingern: Daumen hoch beim richtigen Namen",
+     "erw": "durch Reparieren der vertauschten Schilder „lARA“ und „tIM“"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "auf dem eigenen Garderobenschild",
+     "mass": "sorgsam und mit einem großen Anfangsbuchstaben",
+     "inhalt": "den Namen",
+     "op": "schreiben"
+    },
+    "th": [
+     "methode",
+     "selbst"
+    ],
+    "ab": "I",
+    "kb": "Schreiben",
+    "diff": {
+     "an": true,
+     "basis": "durch Nachspuren der dünnen Vorlage und Ausmalen des großen Buchstabens",
+     "erw": "frei nach Vorlage und mit einem zweiten Namen darunter"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Welches Schild ist richtig?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Hängt die drei Schilder auf und sagt nichts.\nFragt nach einer Weile: „Welches sieht aus wie ein richtig geschriebener Name? Zeig still darauf.“\nFragt: „Was ist bei den anderen anders?“\nLiest die drei Namen vor: „Alle klingen richtig. Aber nur einer sieht richtig aus.“\nSagt das Ziel: „Namen fangen groß an. Danach geht es klein weiter.“ Macht die Gesten dazu: Arme hoch für groß, Hände auf die Knie für klein.",
+    "kinder": "Schauen und zeigen auf ein Schild.\nBegründen zum Beispiel: „Da ist der erste Buchstabe klein“ oder „In der Mitte sind große“.\nSprechen den Merksatz im Chor und machen die Gesten mit.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Vergleichsschilder"
+     }
+    ],
+    "kommentar": "Drei Schilder, die gleich klingen und verschieden aussehen, lenken den Blick auf die Schreibung. Am Hören allein ließe sich die Frage nicht entscheiden.",
+    "kommentarAp": "Alle dürfen zuerst still schauen. Vermutungen sind willkommen, auch falsche."
+   },
+   {
+    "phase": "Meinen Namen legen",
+    "min": 9,
+    "soz": [
+     "ea",
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Gibt jedem Kind seinen Umschlag mit Namen als Vorlage auf der Außenseite.\nZeigt an einem eigenen Namen: erst alle Kärtchen auf den Tisch, dann den großen Anfang, dann den Rest.\nSagt: „Zwei Kärtchen bleiben übrig. Sie sehen falsch aus.“\nLässt danach das Partnerkind prüfen: „Erster groß? Alle anderen klein?“\nGeht herum und lässt jedes Kind zeigen, welche zwei Kärtchen übrig sind.\nHat ein Kind einen Doppelnamen, klärt sie: Jeder Teil beginnt groß.",
+    "kinder": "Legen ihren Namen, sortieren das falsche große und kleine Kärtchen aus.\nTippen nacheinander auf jeden Buchstaben und sagen „groß“ oder „klein“.\nPartner schauen und zeigen den Daumen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "24 Umschläge mit Namenskärtchen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Reparaturschilder"
+     }
+    ],
+    "kommentar": "Die zwei überzähligen Kärtchen zwingen dazu, große und kleine Formen desselben Buchstabens zu vergleichen. So wird aus dem Legen eine Entscheidung.",
+    "kommentarAp": "Der eigene Name ist vertraut und wichtig. So gelingt der Einstieg ins Schreiben fast jedem Kind.",
+    "auftrag": [
+     "9 Minuten",
+     "Lege deinen Namen: erst groß, dann klein.",
+     "Allein, dann prüft das Partnerkind",
+     "Vorlage auf dem Umschlag",
+     "Fertig, wenn der Name liegt und geprüft ist.",
+     "Partnercheck mit Daumen",
+     "Namenskärtchen"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Legt den Namen Kärtchen für Kärtchen auf die Vorlage am Umschlag und malt dort den großen Buchstaben bunt an."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Legt den Namen, ohne hinzuschauen, vergleicht dann und repariert die Schilder „lARA“ und „tIM“ für das Partnerkind."
+     }
+    ]
+   },
+   {
+    "phase": "Namensrunde: Arme hoch, Hände auf die Knie",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Lernspiel",
+     "Bewegungspause"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Nimmt nacheinander jeden Umschlag, zeigt den Namen und ruft das Kind auf.\nSpricht die Buchstaben des Namens langsam mit: beim großen Anfang Arme hoch, bei jedem weiteren die Hände auf die Knie.\nFragt nach einigen Namen: „Wie oft waren die Arme oben? Warum nur einmal?“",
+    "kinder": "Stehen auf, sobald ihr Name gezeigt wird.\nMachen mit der Klasse die Bewegungen: einmal Arme hoch, dann Hände auf die Knie.\nAntworten: „Nur der Anfang ist groß.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "die 24 Umschläge mit den Namen"
+     }
+    ],
+    "kommentar": "Die Regel wird an vielen verschiedenen Namen mit derselben Bewegung wiederholt. Jedes Kind erlebt, dass sie nicht nur für den eigenen Namen gilt.",
+    "kommentarAp": "Jedes Kind steht einmal im Mittelpunkt. Wer nicht allein buchstabieren mag, macht mit der Klasse mit."
+   },
+   {
+    "phase": "Mein Garderobenschild",
+    "min": 12,
+    "soz": [
+     "ea"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Schreiben",
+     "Selbstkontrolle"
+    ],
+    "tz": [
+     2,
+     4
+    ],
+    "lehrer": "Teilt die vorbereiteten Pappstreifen mit dünn vorgeschriebenem Namen aus.\nZeigt: großen Buchstaben bunt nachfahren und verzieren, Rest in einer Farbe.\nGeht herum und fragt: „Wo ist dein großer Buchstabe?“\nLocht die fertigen Schilder.",
+    "kinder": "Fahren den Namen nach und verzieren den Anfang.\nKontrollieren mit dem Zeigefinger: groß, klein, klein.\nZeigen dem Nachbarkind ihr Schild.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "24 Pappstreifen mit Vorschrift, Stifte, Locher, Schnur"
+     }
+    ],
+    "kommentar": "Das Schild wird am Haken gebraucht. Der verzierte Anfang hebt genau das Merkmal hervor, um das es geht.",
+    "kommentarAp": "Ein eigenes Produkt, das man am nächsten Tag wiedersieht, gibt Stolz und Orientierung.",
+    "auftrag": [
+     "12 Minuten",
+     "Schreibe deinen Namen und verziere den großen Buchstaben.",
+     "Jedes Kind für sich",
+     "Dünne Vorschrift auf dem Pappstreifen",
+     "Fertig, wenn alle Buchstaben nachgefahren sind.",
+     "Selbst mit dem Finger prüfen und dem Nachbarkind zeigen",
+     "Garderobenschild"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Spurt den Namen nach und malt den großen Buchstaben farbig aus."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Schreibt den Namen nach und darunter den Namen eines Haustiers oder Kuscheltiers, ebenfalls groß begonnen."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Wo fängt es groß an?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     1,
+     3
+    ],
+    "lehrer": "Legt das Schild „ben“ noch einmal in die Mitte: „Was braucht dieser Name?“\nZeigt drei Schilder der Kinder und fragt: „Was haben alle gemeinsam?“\nDaumenprobe: „Ich weiß, wie mein Name anfängt.“\nKündigt an, dass die Schilder an die Haken kommen.",
+    "kinder": "Antworten: „Ein großes B!“\nZeigen den großen Anfang auf den Schildern.\nZeigen mit dem Daumen, wie sicher sie sind.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Vergleichsschilder"
+     },
+     {
+      "typ": "frei",
+      "name": "3 fertige Garderobenschilder"
+     }
+    ],
+    "kommentar": "Die Rückkehr zum Schild „ben“ zeigt, ob die Kinder den Fehler vom Anfang jetzt benennen und beheben können.",
+    "kommentarAp": "Der Schluss im Kreis würdigt die Ergebnisse der Kinder."
+   }
+  ],
+  "material": "24 Umschläge mit Namen außen, darin die Kärtchen des Namens, dazu der Anfangsbuchstabe klein und ein weiterer Buchstabe groß\n24 gelochte Pappstreifen (etwa 21 × 7 cm) mit vorgeschriebenem Namen, 3 Ersatzstreifen\nBuntstifte, 24 Schnüre, Tafel, Klebestreifen",
+  "notizen": "Plan B\n– Verwechselt ein Kind die Formen stark, legt es nur mit den richtigen Kärtchen nach der Vorlage.\nErwartete Ergebnisse\n– „Emma“ ist richtig. „mILA“ hat den Anfang klein und die Mitte groß, „ben“ braucht ein großes B.\nOrganisation\n– Heißt ein Kind Mila, Ben, Emma, Lara oder Tim, andere Namen auf die Schilder schreiben.\n– Namen mit großem Buchstaben in der Mitte so schreiben wie die Familie und kurz erklären.\n– Bei Doppelnamen beginnt jeder Teil groß.\n– Sehr schnelle Kinder prüfen den gelegten Namen am Nachbartisch.\nWenn die Zeit knapp wird\n– Namensrunde nur mit der halben Klasse, die andere Hälfte am nächsten Tag.",
+  "sachanalyse": "Eigennamen\n– Ein Wort kann ein Eigenname sein, etwa Luisa, Heidelberg oder Deutschland, dann beginnt es groß [[gwb 203]] [[ssf 18]]\n– Zu den Konkreta, also Wörtern für Sichtbares und Anfassbares, gehören auch Eigennamen [[gsg 9]]\n– Ein Eigenname zu sein, ist eines der Merkmale, mit denen man ein Nomen beweist [[ssf 21]]\nLernen\n– Die Großschreibung von Eigennamen und Satzanfängen fällt viel leichter als die mitten im Satz [[hgr 10]]\n– Wichtig ist, zu verstehen, welche Wörter groß geschrieben werden, nicht welche klein [[hgr 10]]\n– Erst durch eigenes Erkunden entsteht eine Orientierung, später helfen Proben [[hgr 21]]\n– Von Anfang an sollen verschiedene Wörter vorkommen, auch Namen, damit „Nomen kann man anfassen“ nicht zur einzigen Regel wird [[hgr 21]]",
+  "lernvoraussetzungen": "Die meisten Kinder kennen ihren Namen als Schriftbild und einige Buchstaben. Große und kleine Formen sind noch nicht sicher zugeordnet. Sie können Kärtchen legen und beim Partner nachschauen.",
+  "lv": {
+   "vw": [
+    {
+     "t": "den eigenen Namen wiedererkennen",
+     "kb": "sach",
+     "tz": [
+      2,
+      4
+     ]
+    },
+    {
+     "t": "Buchstaben nebeneinander in Schreibrichtung legen",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "kurz zu zweit zusammenarbeiten",
+     "kb": "selbst",
+     "tz": [
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Ein Name darf überall groß oder klein sein, Hauptsache er klingt richtig."
+    },
+    {
+     "t": "Große Buchstaben sind „wichtiger“ und dürfen auch in der Mitte stehen."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Vorlage auf dem Umschlag und Nachspuren für unsichere Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Reparaturschilder und Tiernamen für sichere Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Groß und klein mit Gesten begleiten, auch für Kinder mit Deutsch als Zweitsprache",
+     "art": "sprache"
+    },
+    {
+     "t": "Umschläge mit den richtigen Schreibweisen der Familien vorbereiten",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können an drei Namensschildern an der Tafel durch Zeigen auf den großen Anfang das richtig geschriebene Schild auswählen.",
+   "Die Schülerinnen und Schüler können aus großen und kleinen Buchstabenkärtchen mit großem Anfang und kleinem Rest den eigenen Namen legen.",
+   "Die Schülerinnen und Schüler können beim Partnercheck freundlich und genau den ersten und die übrigen Buchstaben eines gelegten Namens prüfen.",
+   "Die Schülerinnen und Schüler können auf dem eigenen Garderobenschild sorgsam und mit einem großen Anfangsbuchstaben den Namen schreiben."
+  ],
+  "vorher": [
+   {
+    "t": "Schreibweise aller Namen mit der Klassenliste prüfen",
+    "tage": 5
+   },
+   {
+    "t": "24 Umschläge mit Namen und Buchstabenkärtchen vorbereiten",
+    "tage": 3
+   },
+   {
+    "t": "24 Pappstreifen dünn mit dem Namen vorschreiben und lochen",
+    "tage": 1
+   },
+   {
+    "t": "Vergleichsschilder und Reparaturschilder drucken",
+    "tage": 1
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Vergleichsschilder",
+    "art": "karten",
+    "gr": "gross",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "mILA",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "ben",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Emma",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Reparaturschilder",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "erw",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "lARA",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "tIM",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Namensdetektive",
+   "min": 5,
+   "soz": [
+    "kl"
+   ],
+   "ort": "Sitzkreis",
+   "methoden": [
+    "Lernspiel"
+   ],
+   "tz": [
+    1
+   ],
+   "lehrer": "Schreibt nacheinander an die Tafel: „Momo“, „rex“, „MiA“, „Fips“.\nFragt: „Das sind Namen für Tiere. Passt der Anfang? Daumen hoch oder runter.“\nLässt ein Kind den Fehler mit dem Finger zeigen und bessert ihn aus.",
+   "kinder": "Zeigen den Daumen.\nZeigen an der Tafel, welcher Buchstabe groß oder klein sein muss.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "Tafel"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn die Schilder früh fertig sind. Die Regel wird auf Tiernamen übertragen, die nicht im Klassenraum vorkommen."
+  },
+  "dida": {
+   "exemplar": "Der eigene Name ist das Wort, an dem ein Kind zum ersten Mal erlebt, dass Groß- und Kleinschreibung nicht beliebig ist. Was für Mila gilt, gilt für jeden Namen in der Klasse, und daran lässt sich die Regel 24-mal prüfen.",
+   "gegenwart": "Erstklässler finden ihren Namen am Haken, auf Heften und an der Geburtstagswand. Viele schreiben ihn aus der Kita noch ganz in Großbuchstaben und sehen jetzt in der Schule eine andere Form.",
+   "zukunft": "Die Unterscheidung von großem und kleinem Anfang wird bald auf Satzanfänge und Namenwörter ausgedehnt. Wer jetzt darauf achtet, an welcher Stelle im Wort der große Buchstabe steht, hat dafür den Blick.",
+   "struktur": "Ein Name besteht aus Buchstaben in fester Reihenfolge. Jeder Buchstabe hat zwei Formen, und die Stelle im Wort bestimmt die Form: vorn die große, danach die kleine. Am Klang ist davon nichts zu hören, es zeigt sich nur in der Schrift.",
+   "zugang": "Die falsch geschriebenen Schilder sehen für Kinder sofort komisch aus, noch bevor sie den Grund sagen können. Legen, Bewegen und Verzieren machen denselben Unterschied mit den Händen und dem ganzen Körper wiederholbar.",
+   "reduktion": "Es geht nur um Namen. Die Wörter Nomen und Großschreibung fallen nicht, Satzanfänge und Dingwörter bleiben weg. „Danach geht es klein weiter“ ist vereinfacht, denn einzelne Namen haben innen große Buchstaben, sie werden bei Bedarf als besondere Schreibweise der Familie erklärt.",
+   "methodik": "Zuerst wird verglichen, dann selbst gelegt, erst zuletzt geschrieben, weil das Formen der Buchstaben die Aufmerksamkeit sonst ganz bindet. Kärtchen sind hier besser als ein Arbeitsblatt, denn ein falsch gewählter Buchstabe lässt sich ohne Radieren austauschen. Die Namensrunde liegt in der Mitte als Bewegungsphase zwischen zwei Arbeiten am Platz.",
+   "diff": "Alle legen und gestalten ihren eigenen Namen. Basis legt auf der Vorlage und spurt nach, Erweitert legt ohne Vorlage, repariert vertauschte Schilder und schreibt einen zweiten Namen. Die Lehrkraft entscheidet in der Legephase daran, ob das Kind den Anfang ohne Blick auf den Umschlag richtig wählt.",
+   "schwierig": "Kinder greifen bei gleich aussehenden Formen wie o und s zur falschen Größe, dann legen sie beide Kärtchen auf die Vorlage und vergleichen die Höhe. Manche beginnen rechts, dann setzt die Lehrkraft einen Punkt an den linken Anfang. Wer den Namen ganz groß schreibt, spurt zuerst die Vorschrift nach."
+  }
+ },
+ "blaetter": []
+}

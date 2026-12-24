@@ -1,12 +1,12 @@
 {
  "thema": "deutsch/satzzeichen",
- "titel": "Wer spricht was? Die Redezeichen machen Gespräche lesbar",
- "kurz": "Die Kinder lesen mit verteilten Rollen, setzen die Zeichen der wörtlichen Rede und schreiben ein eigenes Gespräch.",
+ "titel": "Wer spricht? Die Redezeichen entscheiden es",
+ "kurz": "Die Kinder lösen einen doppeldeutigen Satz, erforschen die Zeichen der wörtlichen Rede und schreiben ein eigenes Gespräch.",
  "klasse": "4",
  "dauer": 90,
  "funktion": "Erarbeitung",
  "plan": {
-  "grobziel": "Zeichen der wörtlichen Rede in eigenen Texten richtig verwenden",
+  "grobziel": "Wörtliche Rede im eigenen Text einsetzen und mit den Redezeichen richtig kennzeichnen",
   "grobMeta": {
    "th": [
     "sach",
@@ -14,8 +14,8 @@
    ],
    "kb": "Schreiben",
    "quelle": {
-    "id": "th10-d-8",
-    "t": "Zeichen der wörtlichen Rede richtig verwenden"
+    "id": "th26-d-10",
+    "t": "sprachgestalterische Mittel (z. B. wörtliche Rede, unterschiedliche Satzanfänge) ausdruckverstärkend einsetzen"
    }
   },
   "grobziel2": "Die Wirkung von Satzzeichen beim Vorlesen untersuchen",
@@ -35,7 +35,7 @@
    {
     "teile": {
      "subj": "Die Schülerinnen und Schüler",
-     "bed": "beim Lesen mit verteilten Rollen",
+     "bed": "an einem Satz mit zwei Lesarten und beim Markieren",
      "mass": "sicher",
      "inhalt": "das Gesprochene und den Begleitsatz",
      "op": "unterscheiden"
@@ -129,16 +129,21 @@
     "tz": [
      1
     ],
-    "lehrer": "Schreibt ohne Zeichen an die Tafel: „Lea fragt kommst du mit Tim ruft nein ich habe keine Lust“\nBittet zwei Kinder, das Gespräch mit verteilten Rollen zu lesen.\nFragt: „Wo wart ihr unsicher? Was fehlt den Lesenden?“",
-    "kinder": "Versuchen zu lesen und geraten ins Stocken: „Wer sagt ich habe keine Lust?“\nVermuten: „Da fehlen Zeichen.“\nNennen, was sie über Redezeichen schon wissen.",
+    "lehrer": "Schreibt ohne Zeichen an die Tafel: „Mama sagt Tim kann heute nicht kommen“\nFragt: „Wer kann heute nicht kommen? Und wer redet hier?“ Lässt zu zweit beraten.\nBittet zwei Paare, ihre Lesart mit passender Stimme vorzulesen.\nSagt: „Beide haben recht. Was fehlt der Tafel, damit man es weiß?“",
+    "kinder": "Lesen den Satz leise und streiten: „Tim kommt nicht.“ „Nein, Mama kommt nicht!“\nLesen beide Fassungen laut vor und betonen verschieden.\nVermuten: „Da fehlen Zeichen.“\nNennen, was sie über Redezeichen schon wissen.",
     "medien": [
      {
       "typ": "frei",
       "name": "Tafel mit dem Text ohne Zeichen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Tafelbild"
      }
     ],
-    "kommentar": "Satzzeichen helfen Lesenden, den Bau eines Satzes schnell zu erfassen [[hgr 10]]. Am Text ohne Zeichen erleben die Kinder selbst, was diese Hilfe leistet.",
-    "kommentarAp": "Die Leserollen machen den Einstieg spielerisch und geben ängstlichen Kindern eine klare Aufgabe."
+    "kommentar": "Derselbe Wortlaut hat zwei Bedeutungen mit verschiedenen Sprechern. Damit ist sofort klar, wozu die Zeichen der wörtlichen Rede da sind, noch bevor eine Regel fällt.",
+    "kommentarAp": "Jede Lesart ist richtig, niemand kann sich blamieren. Das Streiten zu zweit bringt auch leise Kinder ins Gespräch."
    },
    {
     "phase": "Erarbeitung: Zeichen erforschen",
@@ -178,6 +183,16 @@
      "Fertig, wenn alle Sätze markiert sind und die Fragen beantwortet sind.",
      "Vergleicht in der Gruppe.",
      "Blatt „Wer spricht was?“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Zwei Farben, zuerst nur die Sätze mit Begleitsatz vorne (Zeile 1 und 3), dann mit dem Partnerkind die anderen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Alle Zeilen, danach den Begleitsatz eines Satzes im Kopf in die Mitte stellen und dem Partnerkind vorsprechen."
+     }
     ]
    },
    {
@@ -230,6 +245,16 @@
       "typ": "werkz",
       "ref": "timer",
       "name": "Timer"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Zeichenkarte und Prüffragen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Lösungen für die Lehrkraft"
      }
     ],
     "kommentar": "Zuerst kommen Sätze mit vorangestelltem, dann mit nachgestelltem Begleitsatz. Dort bleiben Frage- und Ausrufezeichen vor dem Redezeichen, nur der Punkt entfällt [[gramanf]]. Das Komma danach ist die erwartete Schwierigkeit.",
@@ -242,6 +267,16 @@
      "Fertig, wenn jedes Kästchen ausgefüllt ist.",
      "Sprecht jeden Satz mit verteilter Stimme und vergleicht.",
      "Blatt „Zeichen einsetzen“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Sätze 1 bis 3 (Begleitsatz vorne) mit der Zeichenkarte, dann Satz 4 bis 6 gemeinsam mit dem Partnerkind."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Alle sechs Sätze ohne Karte, dann Aufgabe 2 und 3 (Begleitsatz umstellen)."
+     }
     ]
    },
    {
@@ -281,6 +316,16 @@
      "Fertig, wenn dein Gespräch mindestens drei Sätze hat und die Zeichen stimmen.",
      "Lies laut und hake jedes Zeichenpaar ab.",
      "Blatt „Unser Gespräch“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Zwei Sprechblasen und mindestens drei Sätze mit Verben aus dem Wortkasten."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Fünf Sätze, Begleitsätze vorne, hinten und einmal in der Mitte."
+     }
     ]
    },
    {
@@ -302,6 +347,11 @@
      {
       "typ": "frei",
       "name": "Prüffragen an der Tafel"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Zeichenkarte und Prüffragen"
      }
     ],
     "kommentar": "Beim Vorlesen wird hörbar, ob die Zeichen stimmen [[hgr 11]]. Überarbeiten gehört zum Schreiben.",
@@ -322,20 +372,25 @@
      2,
      3
     ],
-    "lehrer": "Liest mit zwei Freiwilligen den Text vom Anfang mit Zeichen.\nFragt: „Was ist jetzt anders? Was hast du verbessert?“\nLässt mit dem Daumen einschätzen: „Ich kann die Zeichen der wörtlichen Rede setzen.“",
-    "kinder": "Vergleichen den Anfang mit dem Ende: „Jetzt weiß ich, wer spricht.“\nNennen eine Verbesserung und schätzen sich ein.",
+    "lehrer": "Zeigt noch einmal den Satz vom Anfang und lässt beide Fassungen an die Tafel setzen: „Wer setzt die Zeichen für Mama, wer für Tim?“\nFragt: „Was hat sich nur durch die Zeichen geändert?“\nLässt mit dem Daumen einschätzen: „Ich kann die Zeichen der wörtlichen Rede setzen.“",
+    "kinder": "Setzen mit Ansage die Zeichen: Doppelpunkt, unten, oben, Kommas.\nErklären: „Jetzt ist einmal Mama und einmal Tim der Sprecher.“\nSchätzen sich ein.",
     "medien": [
      {
       "typ": "frei",
       "name": "Text vom Anfang mit Zeichen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Tafelbild"
      }
     ],
-    "kommentar": "Die Rückkehr zum ersten Text macht den Zuwachs sichtbar. Die Selbsteinschätzung zeigt, wer weitere Übung braucht.",
+    "kommentar": "Die Rückkehr zum Rätsel prüft, ob die Kinder Sprecher und Gesprochenes selbst durch Zeichen festlegen können.",
     "kommentarAp": "Im Kreis würdigen die Kinder gegenseitig ihre Fortschritte."
    }
   ],
-  "material": "Tafelbild mit den beiden Mustern, Zeichenkarte mit „ und “\nFür jedes Kind: Blatt 1 „Wer spricht was?“, Blatt 2 „Zeichen einsetzen“, Blatt 3 „Unser Gespräch“, Farbstifte in Blau und Grün\nWerkzeug der App: Timer",
-  "notizen": "Didaktischer Schwerpunkt\n– Redezeichen schließen genau das Gesprochene ein, der Begleitsatz steht vorne oder hinten.\n– Kommas bei Aufzählungen und im Satzgefüge folgen in eigenen Stunden. Der Begleitsatz in der Mitte bleibt Zusatzaufgabe.\n\nDifferenzierung\n– Basis: Zeichenkarte, zuerst vorangestellter Begleitsatz, Gespräch mit drei Sätzen.\n– Erweitert: Begleitsatz hinten und in der Mitte, Gespräch mit fünf Sätzen.\n– Sprache: Verben des Sagens mit Stimme vormachen. Kinder mit wenig Deutsch nutzen die Satzbausteine.\n\nWenn die Zeit knapp wird\n– Die Schreibkonferenz wird zur Hausaufgabe, Blatt 2 wird nur halb bearbeitet.",
+  "material": "Für jedes Kind: Blatt 1 „Wer spricht was?“, Blatt 2 „Zeichen einsetzen“, Blatt 3 „Unser Gespräch“, Farbstifte in Blau und Grün, Buntstift zum Verbessern\nTafel; Werkzeug der App: Timer",
+  "notizen": "Plan B\n– Zeit knapp: Die Schreibkonferenz wird nachgeholt, von Blatt 2 nur die Sätze 1 bis 4.\n– Der Satz am Anfang bleibt rätselhaft: Zwei Kinder spielen Mama und Tim, die Klasse sagt, wer redet.\nErwartete Ergebnisse\n– Die Redezeichen schließen genau das Gesprochene ein, nie den Begleitsatz.\n– Lösungen zu Blatt 2 stehen auf der Lösungskarte.\n– Kommas bei Aufzählungen und im Satzgefüge folgen in eigenen Stunden. Der Begleitsatz in der Mitte ist Zusatz.\nOrganisation\n– Gedachtes steht im Text ebenfalls in Redezeichen, im Begleitsatz steht „denkt“.\n– Verben des Sagens mit der Stimme vormachen, besonders für Kinder mit wenig Deutsch.",
   "sachanalyse": "Wozu Satzzeichen\n– Satzzeichen gliedern Texte und zeigen Satzende, Satzart und wer spricht, damit Lesende den Bau schnell erfassen [[hgr 10]]\n– In der Grundschule sind vor allem Satzschlusszeichen, Zeichen der wörtlichen Rede und Kommas bei Aufzählungen und festen Satzgefügen wichtig [[hgr 11]]\n\nWörtliche Rede\n– Redezeichen schließen das Gesprochene ein, der Begleitsatz sagt, wer spricht [[rdrreg]]\n– Zeichen, die zum Gesprochenen gehören, stehen vor dem schließenden Redezeichen, Frage- und Ausrufezeichen bleiben auch vor dem Begleitsatz, nur der Punkt entfällt [[gramanf]]\n– Wörtliche Rede sollte beim Vorlesen durch Stimme oder verteilte Rollen hörbar gemacht werden [[hgr 11]]\n\nSatzschlusszeichen\n– Ein Fragezeichen macht eine Äußerung zur Frage, auch wenn sie wie eine Aussage gebaut ist [[grampunkt]] [[betzdroll20 138–139]]\n– Das Ausrufezeichen verleiht Nachdruck [[grampunkt]] [[betzdroll20 138–139]]\n\nLernen\n– Kinder reihen oft Gedanken aneinander und setzen Satzgrenzen nicht, manchmal fehlen Punkte bis zum Textende [[frankei]]\n– Fehlen Punkte, bauen Lesende den ersten Satz zu weit und stolpern [[betzdroll20 143]]",
   "lernvoraussetzungen": "Die Kinder setzen Punkt, Frage- und Ausrufezeichen und kennen wörtliche Rede aus Büchern. Die Regeln für vorangestellte und nachgestellte Begleitsätze sind noch unsicher.",
   "lv": {
@@ -399,11 +454,87 @@
    "erT": ""
   },
   "ziele": [
-   "Die Schülerinnen und Schüler können beim Lesen mit verteilten Rollen sicher das Gesprochene und den Begleitsatz unterscheiden.",
+   "Die Schülerinnen und Schüler können an einem Satz mit zwei Lesarten und beim Markieren sicher das Gesprochene und den Begleitsatz unterscheiden.",
    "Die Schülerinnen und Schüler können bei vorangestelltem und nachgestelltem Begleitsatz richtig die Zeichen der wörtlichen Rede setzen.",
    "Die Schülerinnen und Schüler können in einem eigenen kurzen Gespräch verständlich wörtliche Rede mit Begleitsätzen verwenden.",
    "Die Schülerinnen und Schüler können in der Schreibkonferenz freundlich einem Partnerkind eine Rückmeldung zu den Zeichen geben."
-  ]
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Zu Beginn (ohne Zeichen):\nMama sagt Tim kann heute nicht kommen\n\nAm Ende, zwei Lösungen:\nMama sagt: „Tim kann heute nicht kommen.“\n„Mama“, sagt Tim, „kann heute nicht kommen.“\n\nZwei Muster:\nBegleitsatz vorne:   Lea fragt: „Kommst du mit?“\nBegleitsatz hinten:  „Kommst du mit?“, fragt Lea."
+   },
+   {
+    "id": "k2",
+    "name": "Zeichenkarte und Prüffragen",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 12,
+    "liste": [
+     {
+      "v": "Redezeichen: unten „ und oben “\nvorne: Doppelpunkt :\nhinten: Komma ,",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Wo beginnt und endet das Gesprochene?\nWeiß ich, wer spricht?",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Lösungen für die Lehrkraft",
+    "art": "text",
+    "text": "Blatt 2: 1 Mia sagt: „Ich habe eine Katze gefunden.“\n2 Ben fragt: „Wo ist sie jetzt?“\n3 Mia ruft: „Komm schnell her!“\n4 „Darf ich sie streicheln?“, fragt Ben.\n5 „Sie schläft gerade“, flüstert Mia.\n6 „Wie süß sie ist!“, ruft Ben.\nAufgabe 2: „Wo ist sie jetzt?“, fragt Ben.\nAufgabe 3: „Ich habe“, sagt Mia, „eine Katze gefunden.“"
+   }
+  ],
+  "vorher": [
+   {
+    "t": "Blätter 1 bis 3 kopieren, Zeichen- und Prüfkarten drucken und schneiden",
+    "tage": 2
+   },
+   {
+    "t": "Den Satz ohne Zeichen verdeckt an die Tafel schreiben",
+    "tage": 0
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Ein Satz, zwei Sprecher",
+   "min": 8,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Aufgaben bearbeiten",
+    "Partnerkontrolle"
+   ],
+   "tz": [
+    2,
+    4
+   ],
+   "lehrer": "Schreibt an die Tafel: „Der Trainer sagt Paul ist der Schnellste“\nSagt: „Setzt die Zeichen zweimal: Einmal lobt der Trainer Paul, einmal lobt Paul den Trainer. Lest euch beides vor.“\nLässt ein Paar beide Fassungen erklären.",
+   "kinder": "Schreiben: Der Trainer sagt: „Paul ist der Schnellste.“\nUnd: „Der Trainer“, sagt Paul, „ist der Schnellste.“\nLesen mit passender Betonung vor und prüfen die Zeichen.",
+   "medien": [],
+   "kommentar": "Die Kinder übertragen die Einsicht vom Anfang auf einen neuen Satz und setzen dabei alle Zeichen selbst, auch beim Begleitsatz in der Mitte. Lohnt sich für Paare, die ihr Gespräch früh überarbeitet haben.",
+   "kommentarAp": "Das Rätsel zu zweit belohnt genaue Arbeit mit einem sichtbaren Aha."
+  },
+  "dida": {
+   "exemplar": "An der wörtlichen Rede wird deutlich, was Satzzeichen überhaupt leisten: Sie legen fest, wie Wörter zusammengehören und wer etwas sagt. Wer das an „Mama sagt Tim“ erlebt hat, sucht auch bei Komma und Punkt nach dem Nutzen für die Lesenden.",
+   "gegenwart": "Viertklässler lesen Bücher und Comics voller Gespräche und schreiben eigene Geschichten, in denen Figuren reden. Ohne Zeichen weiß beim Vorlesen in der Klasse oft niemand, wer spricht. Sprechblasen beherrschen sie, der Schritt in den Fließtext ist die neue Arbeit.",
+   "zukunft": "Die Muster vorne, hinten und Mitte braucht man beim Erzählen in allen späteren Klassen und beim Zitieren aus Texten. Das Komma nach dem schließenden Redezeichen ist zudem ein erster Fall, in dem das Komma eine Satzgrenze markiert.",
+   "struktur": "Gesprochenes und Begleitsatz sind zwei Teile, deren Stellung die Zeichen bestimmt: vorne der Doppelpunkt, hinten das Komma. Frage- und Ausrufezeichen gehören zum Gesprochenen und bleiben, der Punkt fällt vor dem Begleitsatz weg.",
+   "zugang": "Der Einstiegssatz hat zwei richtige Lesarten. Weil die Kinder über den Sprecher streiten, brauchen sie ein Mittel zur Entscheidung. Die Zeichen erscheinen so als Lösung eines echten Problems.",
+   "reduktion": "Im Mittelpunkt stehen Begleitsätze vorne und hinten. Die Mittelstellung ist Zusatz, mehrere Sätze innerhalb einer Rede und Zitate bleiben weg. Gedankenrede wird nur kurz genannt. Die Regeln bleiben dabei vollständig richtig für die geübten Fälle.",
+   "methodik": "Die Kinder markieren erst fertige Sätze und lesen daraus die Muster ab, bevor sie selbst Zeichen setzen. Kästchen in Blatt 2 lenken den Blick auf die Stellen, ohne das Abschreiben zu verlangen. Das eigene Gespräch startet in Sprechblasen, damit Inhalt und Zeichensetzung nicht gleichzeitig neu sind.",
+   "diff": "Alle markieren, setzen Zeichen, schreiben ein Gespräch und geben Rückmeldung. Basis: Zeichenkarte, zuerst Begleitsatz vorne, drei Sätze. Erweitert: ohne Karte, Umstellaufgaben, fünf Sätze. Wer in Blatt 2 die Sätze 1 bis 3 fehlerfrei hat, legt die Karte weg.",
+   "schwierig": "Die Redezeichen umschließen auch den Begleitsatz: nur das Gesprochene laut lesen lassen und dort die Zeichen setzen. Das Komma nach dem schließenden Zeichen wird vergessen: beide Muster an der Tafel vergleichen. Beim eigenen Text entsteht eine lange Geschichte ohne Rede: auf die Sprechblasen zurückverweisen."
+  }
  },
  "blaetter": [
   {
@@ -412,7 +543,8 @@
    "s": {
     "titel": "Wer spricht was?",
     "groesse": 14,
-    "lin": "3"
+    "lin": "4",
+    "klasse": "4"
    },
    "bs": [
     {
@@ -449,7 +581,8 @@
    "s": {
     "titel": "Zeichen einsetzen",
     "groesse": 14,
-    "lin": "3"
+    "lin": "4",
+    "klasse": "4"
    },
    "bs": [
     {
@@ -539,7 +672,8 @@
    "s": {
     "titel": "Unser Gespräch",
     "groesse": 14,
-    "lin": "3"
+    "lin": "4",
+    "klasse": "4"
    },
    "bs": [
     {

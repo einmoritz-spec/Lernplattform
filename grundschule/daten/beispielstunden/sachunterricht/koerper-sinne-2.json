@@ -113,12 +113,17 @@
     "tz": [
      3
     ],
-    "lehrer": "Zeigt wortlos das Plakat mit der weißen Vase auf schwarzem Grund.\nSagt: „Flüstere deinem Partnerkind, was du siehst.“\nSammelt: Vase oder zwei Gesichter. Fährt mit dem Finger die Gesichter nach, bis alle sie finden.\nFragt: „Hat sich das Bild verändert? Was hat sich dann verändert?“\nKündigt an: „Heute eröffnen wir ein Museum der Täuschungen. Ihr seid die Führer.“",
+    "lehrer": "Zeigt wortlos das Plakat mit der weißen Vase auf schwarzem Grund.\nLässt die Kinder einen Moment still schauen.\nSagt: „Flüstere deinem Partnerkind, was du siehst.“\nSammelt: Vase oder zwei Gesichter. Fährt mit dem Finger die Gesichter nach, bis alle sie finden.\nFragt: „Hat sich das Bild verändert? Was hat sich dann verändert?“\nKündigt an: „Heute eröffnen wir ein Museum der Täuschungen. Ihr seid die Führer.“",
     "kinder": "Schauen still.\nFlüstern: „Eine Vase.“ „Zwei, die sich anschauen.“\nZeigen Nase, Mund und Kinn am Bild.\nÜberlegen: „Das Bild ist gleich. In meinem Kopf ist es anders.“",
     "medien": [
      {
       "typ": "frei",
       "name": "Plakat „Vase oder Gesichter“"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Vorlage Vase"
      }
     ],
     "kommentar": "Am selben Bild sehen Kinder Verschiedenes. Damit ist sofort fraglich, dass die Augen die Welt einfach so zeigen, wie sie ist."
@@ -138,12 +143,22 @@
      1,
      2
     ],
-    "lehrer": "Gibt jeder Vierergruppe eine Kiste mit Führerkarte und Material. Stücke 1 und 2 gehen an Gruppen, die eine klare Hilfe brauchen.\nLiest jede Führerkarte am Tisch mit der Gruppe einmal.\nSagt: „Probiert zuerst selbst aus. Dann übt zu zweit die Führung: zeigen, raten lassen, nachprüfen.“\nFragt an den Tischen: „Was denkt ein Besucher? Wie beweist du ihm, was wirklich stimmt?“\nLässt ein Museumsschild schreiben: Name des Stücks und „Achtung, Gehirn!“.",
-    "kinder": "Lesen die Karte und probieren das Stück aus.\nÜben die Führung in zwei Paaren, das andere Paar spielt Besucher.\nMalen das Schild. Wer fertig ist, übt die Führung mit verstellter Museumsstimme.",
+    "lehrer": "Gibt jeder Vierergruppe eine Kiste mit Führerkarte und Material. Stücke 1 und 2 gehen an Gruppen, die eine klare Hilfe brauchen.\nLiest jede Führerkarte am Tisch mit der Gruppe einmal vor.\nSagt: „Probiert zuerst selbst aus. Dann übt zu zweit die Führung: zeigen, raten lassen, nachprüfen.“\nFragt an den Tischen: „Was denkt ein Besucher? Wie beweist du ihm, was wirklich stimmt?“\nLässt ein Museumsschild schreiben: Name des Stücks und „Achtung, Gehirn!“.",
+    "kinder": "Lesen die Karte und probieren das Stück aus.\nTeilen sich in Paar A und Paar B und üben die Führung voreinander.\nSchreiben und malen das Schild. Wer fertig ist, übt die Führung mit verstellter Museumsstimme.",
     "medien": [
      {
       "typ": "frei",
-      "name": "6 Stationskisten, Führerkarten, Schilder, Stifte"
+      "name": "6 Stationskisten, Schilder, Stifte"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Führerkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Bild Ente oder Hase"
      },
      {
       "typ": "werkz",
@@ -160,6 +175,16 @@
      "Fertig, wenn beide Paare die Führung einmal ganz gezeigt haben und das Schild steht.",
      "Das andere Paar sagt: Habe ich geraten und nachgeprüft?",
      "Ausstellungsstück mit Schild"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Bekommt Stück 1 oder 2. Hier beweist Aufeinanderlegen oder Anlegen sofort, was stimmt. Führt mit den drei Schritten der Karte."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Bekommt Stück 3 bis 6 und beantwortet auch die Chefführer-Frage auf der Rückseite der Karte."
+     }
     ]
    },
    {
@@ -195,12 +220,17 @@
      2,
      3
     ],
-    "lehrer": "Teilt jede Gruppe in Paar A und Paar B. Zuerst führt A, B besucht.\nErklärt den Weg: Jedes Besucherpaar beginnt beim nächsthöheren Stück und geht im Kreis, 5 Stücke, je 3 Minuten.\nGibt das Wechselzeichen. Nach 15 Minuten tauschen A und B.\nBesucht die Stationen und fragt Besucher: „Was dachtest du zuerst? Was hast du geprüft?“",
+    "lehrer": "Erklärt den Weg: In jeder Gruppe führt zuerst Paar A, Paar B besucht. Jedes Besucherpaar beginnt beim nächsthöheren Stück und geht im Kreis, 5 Stücke, je 3 Minuten.\nGibt das Wechselzeichen. Nach 15 Minuten tauschen A und B.\nBesucht die Stationen und fragt Besucher: „Was dachtest du zuerst? Was hast du geprüft?“",
     "kinder": "Führen: „Was glaubst du?“ Dann: „Jetzt prüf nach.“\nBesucher raten laut, prüfen und staunen.\nFührer setzen das Stück für das nächste Paar auf Anfang.\nNach dem Tausch führt Paar B, Paar A besucht.",
     "medien": [
      {
       "typ": "frei",
-      "name": "die 6 Ausstellungsstücke, für jedes Besucherkind ein eigenes Blatt für die Papierrolle"
+      "name": "die 6 Ausstellungsstücke, 24 eigene Blätter für die Papierrolle"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Führerkarten"
      },
      {
       "typ": "werkz",
@@ -242,6 +272,11 @@
      {
       "typ": "frei",
       "name": "Tafel, Hefte, Stück 1 und das Vasen-Plakat"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Tafelbild und Satzanfänge"
      }
     ],
     "kommentar": "Die Frage „Auge oder Gehirn“ verlangt eine Begründung an einem erlebten Fall. Der Ort der Wahrnehmung, den Kinder oft übersehen, wird so ausdrücklich benannt.",
@@ -253,6 +288,16 @@
      "Fertig, wenn Satz und Bild im Heft stehen.",
      "Zeige dem Nachbarkind, wo in deinem Bild das Gehirn mitgemacht hat.",
      "Hefteintrag „Achtung, Gehirn!“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Schreibt „Mein Gehirn kann sich irren.“ ab und zeichnet ein Stück dazu."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Schreibt den ganzen Merksatz und ergänzt ein eigenes Beispiel mit „Ich dachte …, dabei war es …“."
+     }
     ]
    },
    {
@@ -280,8 +325,8 @@
     "kommentar": "Die Kinder übertragen die Erfahrung auf den Alltag. Dass auch Erwachsene getäuscht werden, nimmt dem Irrtum die Peinlichkeit."
    }
   ],
-  "material": "Plakat „Vase oder Gesichter“: weißes A3 längs falten, am offenen Rand ein Gesicht im Profil zeichnen (Stirn, Nase, Mund, Kinn; Nase zeigt zum Falz), ausschneiden. Das Faltstück aufgeklappt ist die Vase, auf schwarzen Karton kleben.\n6 Stationskisten, je mit Führerkarte und leerem Schild:\n– 1 Zwei Bögen: zwei deckungsgleiche gebogene Stücke aus Tonkarton (Außenkreis 15 cm, Innenkreis 10 cm Radius, etwa ein Fünftel des Rings), gleiche Farbe\n– 2 Pfeilstreifen: zwei weiße Blätter mit je einer 20 cm langen dicken Linie, einmal mit Spitzen <–> , einmal >–< (Flügel 5 cm), dazu ein leerer Papierstreifen von 20 cm\n– 3 Ente oder Hase: ein großes selbst gezeichnetes Bild (Beschreibung in den Notizen)\n– 4 Geräuschetheater: Sichtwand aus Karton, Reis, Metallschüssel, Butterbrotpapier, zwei Joghurtbecher\n– 5 Loch in der Hand: 24 Blätter A5\n– 6 Aus eins wird zwei: eine Holzperle (etwa 2 cm) in einem flachen Schälchen\nFührerkarten: Basis bei Stück 1 und 2; bei allen Stücken auf der Rückseite die Chefführer-Frage „Was hat dein Gehirn hier geraten?“ für Erweitert\nAußerdem: Stifte, Hefte, Timer\nVorher ausprobieren: Alle sechs Täuschungen mit zwei Erwachsenen testen; beim Geräuschetheater klingen Reis wie Regen und Papier wie Feuer.",
-  "notizen": "Didaktischer Schwerpunkt\n– Die Sinnesorgane melden, das Gehirn macht daraus, was wir wahrnehmen. Nicht: Welcher Sinn kann was.\n– Sagen Sie nicht „Die Augen lügen“. Das Auge meldet, das Gehirn deutet.\n– Kinder dürfen sich täuschen lassen, obwohl sie die Lösung kennen. Das ist das Verblüffende.\nFührerkarten (wörtlich abschreiben)\n– 1 „Lege die Bögen übereinander, links bündig, mit etwas Abstand, beide nach oben gewölbt. Frag: Welcher ist größer? Dann: Leg sie aufeinander.“\n– 2 „Frag: Welche Linie ist länger? Dann: Leg den Streifen an beide Linien.“\n– 3 „Frag: Welches Tier ist das? Dann: Findest du auch ein anderes? Zeig Schnabel oder Ohren.“\n– 4 „Der Besucher schließt die Augen oder du machst das Geräusch hinter der Wand. Frag: Was ist das? Dann: Schau nach.“ (Reis in die Schüssel rieseln, Papier knüllen, Becher im Takt klopfen)\n– 5 „Roll dein Blatt zum Rohr. Halte es ans rechte Auge. Halte die linke Hand mit der Innenfläche zu dir neben das Rohr. Lass beide Augen offen und schau weit weg. Was siehst du in der Hand? Dann: Mach das rechte Auge zu.“\n– 6 „Kreuze Zeige- und Mittelfinger. Augen zu. Rolle die Perle mit den gekreuzten Fingerspitzen. Wie viele spürst du? Dann: Augen auf.“\nEnte oder Hase\n– Ein querliegendes Oval als Kopf, links daran zwei lange schmale Blätter übereinander, in der Kopfmitte ein Punkt als Auge, rechts eine kleine Kerbe als Maul.\n– Blick nach links: Die Blätter sind der Entenschnabel. Blick nach rechts: Sie sind Hasenohren.\nTafelbild\n– Achtung, Gehirn!\n– Auge, Ohr, Haut: melden. Eine Linie führt zum Gehirn: macht daraus, was ich wahrnehme.\n– Merksatz: Die Sinne melden. Mein Gehirn macht etwas daraus. Dabei kann es sich irren.\nDifferenzierung\n– Basis: Stücke 1 und 2 führen, Karte mit drei Schritten, Satzanfänge.\n– Erweitert: Chefführer-Frage beantworten und am Geräuschetheater ein eigenes Geräuschrätsel erfinden.\n– Wer beim Besuch etwas nicht wahrnimmt (zum Beispiel wegen einer Sehschwäche), sagt das einfach. Jede ehrliche Beschreibung zählt.\nSicherheit\n– Jedes Kind nimmt ein eigenes Blatt für das Rohr. Mit dem Rohr niemanden ans Auge stoßen.\n– Die Perle bleibt im Schälchen und kommt nicht in den Mund. Geräusche leise, nicht direkt am Ohr.\nWenn die Zeit knapp wird\n– Beim Museumsgang je Runde nur vier Stücke, dafür den Gesprächskreis behalten.\n– Den Hefteintrag auf den Merksatz kürzen.",
+  "material": "Vasen-Plakat auf schwarzem Karton\n6 Stationskisten mit je 1 leeren Schild:\n– 1: zwei gleiche Bogenstücke aus Tonkarton\n– 2: 2 Blätter mit 20-cm-Linie (Pfeilspitzen einmal nach außen, einmal nach innen, Flügel 5 cm), 1 Papierstreifen 20 cm\n– 3: Bild Ente oder Hase\n– 4: Sichtwand, Reis, Metallschüssel, Butterbrotpapier, 2 Joghurtbecher\n– 5: 24 Blätter A5\n– 6: 1 Holzperle (2 cm) im flachen Schälchen\nJe Paar 1 Papierstreifen, Stifte, Hefte, Timer",
+  "notizen": "Plan B\n– Zeit knapp: je Runde nur vier Stücke, den Gesprächskreis behalten, den Eintrag auf den Merksatz kürzen.\n– Ein Stück wirkt nicht: Das Kind beschreibt ehrlich, was es wahrnimmt. Die Frage lautet dann, warum andere etwas anderes wahrnehmen.\nErwartete Ergebnisse\n– Die Bögen und Linien sind gleich, obwohl sie verschieden wirken. Im Tierbild sind Ente und Hase möglich. In der Hand erscheint ein Loch. Mit gekreuzten Fingern spüren viele zwei Perlen.\nSicherheit\n– Jedes Kind nimmt ein eigenes Blatt für das Rohr und stößt damit niemanden.\n– Die Perle bleibt im Schälchen. Geräusche leise, nicht am Ohr.\nOrganisation\n– Wer eine Seh- oder Hörschwäche hat, muss nichts vorführen, was damit schwerfällt.",
   "sachanalyse": "Wahrnehmen ist Deuten\n– Derselbe Reiz wird nicht immer gleich gedeutet [[boeschl18 123]]\n– Ein bekanntes Kippbild zeigt je nach Deutung eine Hexe oder eine Dame mit Hut, nie beides zugleich [[boeschl18 123]]\n– Nur ein Bruchteil der Signale gelangt ins Bewusstsein [[boeschl18 123]]\n– Reichen die Daten der Sinnesorgane nicht aus, ergänzt das Gehirn sie aus der Erfahrung und kann sich irren, etwa bei optischen Täuschungen [[dgillu]]\n– Das Ohr wandelt Schallwellen in Impulse um, erst das Gehirn erkennt darin Sprache, Musik oder ein Klingeln [[iqohr]]\nVorstellungen der Kinder\n– Verbreitet ist die Annahme, die Sinne zeigten die Welt so, wie sie wirklich ist [[boeschl18 128]]\n– Das Gehirn wird als Ort der Wahrnehmung meist übersehen [[boeschl18 128]]\n– Auch dem Ohr schreiben jüngere Kinder eine aktive Rolle zu [[boeschl18 128]]\nFolgerung für den Unterricht\n– Optische Täuschungen eignen sich, um die Rolle des Gehirns zu besprechen [[boeschl18 134]]",
   "lernvoraussetzungen": "Die Kinder können die Sinnesorgane benennen und kurze Anweisungen von einer Karte oder nach Vorlesen ausführen. Dass das Gehirn an der Wahrnehmung beteiligt ist, ist vielen noch nicht bewusst.",
   "lv": {
@@ -345,7 +390,162 @@
    "Der Schüler kann als Museumsführer zu zweit verständlich ein Ausstellungsstück in drei Schritten vorführen.",
    "Der Schüler kann am Beispiel eines Ausstellungsstücks in einem Satz beschreiben, dass erst das Gehirn aus den Meldungen der Sinne etwas macht.",
    "Der Schüler kann im Gesprächskreis mit einem eigenen Erlebnis aus dem Museum nachvollziehbar begründen, warum der erste Eindruck täuschen kann."
-  ]
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Zwei gleiche Kreise?",
+   "min": 5,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Versuch",
+    "Beobachten"
+   ],
+   "tz": [
+    1,
+    3
+   ],
+   "lehrer": "Legt jedem Paar die Kreiskarte hin und fragt: „Welcher Punkt in der Mitte ist größer?“\nSagt dann: „Ihr wisst jetzt, wie Forscher prüfen. Zeigt es mir.“",
+   "kinder": "Sagen ihren ersten Eindruck, messen beide Mittelkreise mit einem Papierstreifen und vergleichen.\nSagen: „Sie sind gleich. Mein Gehirn hat sie mit den Nachbarn verglichen.“",
+   "medien": [
+    {
+     "typ": "karten",
+     "ref": "k5",
+     "name": "Kreiskarte"
+    },
+    {
+     "typ": "frei",
+     "name": "je Paar 1 Papierstreifen und 1 Stift"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn Gespräch und Eintrag früh fertig sind. Die Kinder wenden Eindruck, Prüfung und Erklärung an einer neuen Täuschung ohne Führerin an."
+  },
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Führerkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "1 Zwei Bögen: Lege sie übereinander. Frag: Welcher ist größer? Dann leg sie aufeinander.",
+      "r": "Chefführer: Sind sie wirklich gleich? Was hat dein Gehirn verglichen?",
+      "bild": ""
+     },
+     {
+      "v": "2 Zwei Linien: Frag: Welche ist länger? Dann leg den Streifen an beide Linien.",
+      "r": "Chefführer: Was an den Spitzen verwirrt dein Gehirn?",
+      "bild": ""
+     },
+     {
+      "v": "3 Ein Tier: Frag: Welches Tier ist das? Dann: Findest du auch ein anderes?",
+      "r": "Chefführer: Das Bild bleibt gleich. Was ändert sich im Kopf?",
+      "bild": ""
+     },
+     {
+      "v": "4 Geräusche: Augen zu. Mach ein Geräusch. Frag: Was ist das? Dann: Schau nach.",
+      "r": "Chefführer: Was hat dein Gehirn geraten? Erfinde ein neues Geräuschrätsel.",
+      "bild": ""
+     },
+     {
+      "v": "5 Loch in der Hand: Rohr ans rechte Auge, linke Hand daneben. Schau weit weg. Dann rechtes Auge zu.",
+      "r": "Chefführer: Jedes Auge meldet etwas. Was macht das Gehirn daraus?",
+      "bild": ""
+     },
+     {
+      "v": "6 Eine oder zwei: Finger kreuzen, Augen zu. Rolle die Perle. Wie viele spürst du? Schau nach.",
+      "r": "Chefführer: Warum wundert sich dein Gehirn bei gekreuzten Fingern?",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Vorlage Vase oder Gesichter",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Was siehst du?",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 210' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><rect x='5' y='5' width='290' height='200' fill='black'/><path fill='white' stroke='none' d='M95 5H205C205 30 195 45 188 60C184 70 200 82 198 90C196 96 182 96 184 104C186 112 196 112 192 120C188 126 196 132 190 140C184 150 166 148 172 165C178 180 198 185 205 205H95C102 185 122 180 128 165C134 148 116 150 110 140C104 132 112 126 108 120C104 112 114 112 116 104C118 96 104 96 102 90C100 82 116 70 112 60C105 45 95 30 95 5Z'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Bild Ente oder Hase",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Welches Tier?",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 40 270 135' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><ellipse cx='180' cy='110' rx='75' ry='55'/><path d='M108 92C80 75 40 58 18 62C16 80 55 96 106 104'/><path d='M107 116C70 118 34 130 22 148C44 160 84 142 112 130'/><circle cx='160' cy='92' r='7' fill='black'/><path d='M254 104q-10 6 0 12'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Tafelbild und Satzanfänge",
+    "art": "text",
+    "text": "Achtung, Gehirn!\n\nAuge, Ohr, Haut: melden\n        |\n     Gehirn: macht daraus, was ich wahrnehme\n\nMerksatz: Die Sinne melden. Mein Gehirn macht etwas daraus. Dabei kann es sich irren.\n\nSatzanfänge:\nZuerst dachte ich …\nMein Gehirn hat gedacht, …"
+   },
+   {
+    "id": "k5",
+    "name": "Kreiskarte",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 12,
+    "liste": [
+     {
+      "v": "Größer?",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='8 18 320 164' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='90' cy='100' r='15' fill='black'/><circle cx='90.0' cy='48.0' r='26'/><circle cx='139.5' cy='83.9' r='26'/><circle cx='120.6' cy='142.1' r='26'/><circle cx='59.4' cy='142.1' r='26'/><circle cx='40.5' cy='83.9' r='26'/><circle cx='290' cy='100' r='15' fill='black'/><circle cx='290.0' cy='76.0' r='7'/><circle cx='307.0' cy='83.0' r='7'/><circle cx='314.0' cy='100.0' r='7'/><circle cx='307.0' cy='117.0' r='7'/><circle cx='290.0' cy='124.0' r='7'/><circle cx='273.0' cy='117.0' r='7'/><circle cx='266.0' cy='100.0' r='7'/><circle cx='273.0' cy='83.0' r='7'/></svg>"
+     }
+    ]
+   }
+  ],
+  "vorher": [
+   {
+    "t": "Alle sechs Täuschungen und die Kreiskarte mit zwei Erwachsenen testen. Beim Geräuschetheater sollen Reis wie Regen und Papier wie Feuer klingen",
+    "tage": 5
+   },
+   {
+    "t": "Vasen-Plakat auf A3 herstellen: weißes Blatt längs falten, am offenen Rand ein Gesicht im Profil zeichnen, die Nase zum Falz, ausschneiden, die aufgeklappte Vase auf schwarzen Karton kleben. Die Vorlage k2 zeigt die Form",
+    "tage": 3
+   },
+   {
+    "t": "Zwei deckungsgleiche Bogenstücke (Außenradius 15 cm, Innenradius 10 cm, ein Fünftel des Rings) und die beiden Linienblätter mit 20 cm Linien und Papierstreifen herstellen",
+    "tage": 2
+   },
+   {
+    "t": "Führerkarten beidseitig drucken, übrige Karten drucken, sechs Kisten packen und 24 Blätter A5 bereitlegen",
+    "tage": 1
+   }
+  ],
+  "dida": {
+   "exemplar": "Die Täuschungen stehen für den Unterschied zwischen dem, was ein Sinnesorgan meldet, und dem, was wir wahrnehmen. An den gleich großen Bögen lässt er sich beweisen, weil das Aufeinanderlegen den ersten Eindruck widerlegt. Wer das erlebt hat, kann auch bei anderen Eindrücken fragen, ob das Gehirn geraten hat.",
+   "gegenwart": "Zweitklässler kennen den Schreck bei einem Schatten im dunklen Zimmer oder ein Geräusch, das sie falsch gedeutet haben. Zaubertricks und Suchbilder finden sie spannend. Die Stunde gibt diesen Erlebnissen eine Erklärung, ohne jemanden für das Hereinfallen auszulachen.",
+   "zukunft": "Dass Wahrnehmung Deutung ist, hilft später beim genauen Beobachten in Versuchen: Man misst, statt nur hinzusehen. Auch die Frage, ob ein Bild in den Medien zeigt, was man zu sehen meint, knüpft hier an.",
+   "struktur": "Reiz, Meldung und Deutung sind drei Dinge. Das Bild auf dem Plakat bleibt gleich, die Meldung des Auges auch, und doch wechselt, was man sieht. Prüfen ersetzt das Deuten durch Vergleichen und Messen, hebt den Eindruck aber oft nicht auf.",
+   "zugang": "Die Vase mit den Gesichtern macht in Sekunden fraglich, dass alle dasselbe sehen. Die Rolle als Museumsführer verlangt, ein Stück erst selbst zu durchschauen. Nachprüfen geschieht mit den Händen und ist für Kinder ohne lange Erklärung verständlich.",
+   "bildung": "Die Kinder erfahren, dass sie die Welt nicht einfach abfotografieren, sondern deuten, und dass auch Erwachsene sich täuschen. Sie erleben, dass Irren kein Zeichen von Dummheit ist, sondern ein Anlass zu prüfen. Damit wächst die Bereitschaft, die eigene erste Meinung zu ändern.",
+   "reduktion": "Ausgewählt sind sechs Täuschungen für Sehen, Hören und Tasten, die ohne Geräte gelingen. Wie das Gehirn im Einzelnen rechnet, bleibt weg. Der Satz „Das Gehirn macht etwas daraus“ ist vereinfacht, aber richtig: Die Wahrnehmung entsteht erst dort.",
+   "lernaufgabe": "„Führe dein Stück so vor, dass der Besucher erst rät und dann selbst beweist, was wirklich stimmt.“ Die Aufgabe zwingt dazu, den Irrtum vorauszudenken und eine Prüfung zu wählen. Sie führt zu der Frage, wer sich geirrt hat, das Auge oder das Gehirn.",
+   "methodik": "Zuerst probieren die Führer ihr Stück selbst, dann führen sie es vor, erst danach wird erklärt. So hat jedes Kind eigene Erlebnisse, an denen die Frage nach dem Gehirn hängt. Der Museumsgang mit festen Paaren vermeidet Schlangen, was bei einer Vorführung vor der ganzen Klasse nicht gelänge.",
+   "diff": "Alle führen ein Stück vor, besuchen fünf andere und schreiben ins Heft. Basis hat Stück 1 oder 2 mit sofortigem Beweis und einen kurzen Satz zum Abschreiben. Erweitert hat die Chefführer-Frage und ein eigenes Beispiel. Die Lehrkraft verteilt die Stücke nach der Lesesicherheit und hilft, wo ein Paar beim Üben stockt.",
+   "schwierig": "Ein Besucher kennt die Lösung schon: Er darf trotzdem sagen, was er sieht, und merkt, dass der Eindruck bleibt. Ein Führer verrät alles sofort: auf den Schritt „raten lassen“ der Karte zeigen. Ein Kind sagt „Meine Augen haben gelogen“: fragen, was das Auge gemeldet hat und wer entschieden hat.",
+   "momente": "Beim Üben: Lässt das Paar erst raten, bevor es prüft? Beim Museumsgang: Misst oder vergleicht der Besucher selbst? Im Kreis: Nennt das Kind das Gehirn und zeigt es an einem erlebten Stück, oder bleibt es bei „die Augen haben sich geirrt“?"
+  }
  },
  "blaetter": []
 }

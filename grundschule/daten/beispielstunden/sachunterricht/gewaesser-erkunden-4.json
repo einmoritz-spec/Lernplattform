@@ -1,0 +1,571 @@
+{
+ "thema": "sachunterricht/gewaesser-erkunden",
+ "titel": "Mit dem Fernglas-Führerschein zu Ente und Reiher",
+ "kurz": "Die Kinder stellen ein Fernglas ein, suchen Wasservogelbilder mit Kennwort, erproben den nötigen Abstand und legen zu zweit den Führerschein ab.",
+ "klasse": "3",
+ "dauer": 90,
+ "funktion": "Übung",
+ "quellenThemen": [
+  "sachunterricht/wasservoegel"
+ ],
+ "plan": {
+  "grobziel": "Gezielte Beobachtungen mit dem Fernglas durchführen und den Abstand zu Wasservögeln begründen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-s-4",
+    "t": "gezielte Beobachtungen an einem Gewässer durchführen"
+   }
+  },
+  "kinderziel": "Heute lerne ich, mit dem Fernglas genau zu schauen, ohne Tiere zu stören.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "zu zweit nach den fünf Schritten",
+     "mass": "selbstständig",
+     "inhalt": "das Fernglas scharf",
+     "op": "einstellen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit der Schrittkarte am Gurt",
+     "erw": "ohne Schrittkarte und mit Erklärung für das Partnerkind"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "vom Startplatz aus mit dem Fernglas",
+     "mass": "genau",
+     "inhalt": "an den Vogelbildern je ein Merkmal",
+     "op": "beschreiben"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "an großen Karten in 10 bis 15 Metern Entfernung",
+     "erw": "an kleinen, halb verdeckten Karten in 30 Metern mit zwei Merkmalen und Skizze"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit der Störprobe",
+     "mass": "nachvollziehbar",
+     "inhalt": "einen Beobachtungsplatz mit genügend Abstand",
+     "op": "bestimmen"
+    },
+    "th": [
+     "sach",
+     "selbst",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "durch Zeigen, wo der Reiher ruhig bleibt",
+     "erw": "mit einer Begründung für Nester und Brut"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "in der Prüfung mit dem Partnerkind",
+     "mass": "mit eigenen Worten",
+     "inhalt": "",
+     "op": "erklären",
+     "nach": "warum man scheue Tiere mit dem Fernglas beobachtet"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Wir gehen nicht näher, weil …“",
+     "erw": "mit einem Vergleich: Was sieht man mit dem Glas, was ohne"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Raten oder sehen?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "draußen",
+    "methoden": [
+     "Beobachten",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Hängt ein Foto einer Stockente in 20 Schritten Entfernung an den Zaun. Darunter klebt ein Zettel mit einer kleinen Zahl.\nFragt: „Welche Zahl steht unter der Ente? Ratet erst, ohne näher zu gehen.“\nSammelt die Vermutungen, lässt dann drei Kinder durch das Glas schauen und berichten.\nFragt: „Am Teich sitzt die Ente im Wasser. Warum gehen wir nicht einfach näher?“\nNennt das Ziel: Jedes Kind legt heute den Fernglas-Führerschein ab.",
+    "kinder": "Raten, etwa „Sieben?“, „Man sieht sie nicht“.\nSchauen durch das Fernglas und melden die Zahl.\nAntworten: „Die Ente fliegt weg.“, „Da ist Wasser dazwischen.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Foto Stockente (Männchen, A4) mit Zahlenzettel, Ziffer 2 cm hoch, 1 Fernglas"
+     }
+    ],
+    "kommentar": "Die Zahl kann niemand aus Vorwissen erraten. So erleben die Kinder den Unterschied zwischen Raten und Sehen, bevor die Technik erklärt wird."
+   },
+   {
+    "phase": "Fernglas einstellen",
+    "min": 14,
+    "soz": [
+     "pa"
+    ],
+    "ort": "draußen",
+    "methoden": [
+     "Vormachen",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Macht die fünf Schritte vor (Schrittkarte) und erinnert: „Nie in die Sonne schauen.“\nVerteilt je Team ein Fernglas und die Schrittkarte. Kinder mit Brille drehen die Augenmuscheln hinein.\nLässt abwechselnd üben: Ziele in 10, 20 und 30 Schritten (Schild, Baumrinde, Fensterrahmen).\nFragt: „Sieht man ein Bild oder zwei Kreise?“ und „Wo dreht ihr zum Scharfstellen?“",
+    "kinder": "Hören zu und probieren jeden Schritt mit.\nKnicken das Glas, bis ein Kreis erscheint.\nSuchen erst mit bloßem Auge, heben dann das Glas.\nDas Partnerkind prüft mit der Karte und tauscht.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "12 Ferngläser (8-fach)"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Schrittkarten"
+     }
+    ],
+    "kommentar": "Die Reihenfolge erst ansehen, dann Glas heben verhindert das verbreitete Suchen mit dem Glas vor den Augen. Der Partner prüft, so wird geübt und nicht nur ausprobiert.",
+    "auftrag": [
+     "14 Minuten",
+     "Stellt das Fernglas so ein, dass ihr ein klares Bild in einem Kreis seht.",
+     "Zu zweit, abwechselnd",
+     "Schrittkarte am Gurt",
+     "Fertig, wenn jedes Kind dreimal in Folge ein Ziel scharf gefunden hat.",
+     "Das Partnerkind stellt eine Frage zum Ziel, die nur mit dem Glas zu beantworten ist.",
+     "Eingestelltes Fernglas"
+    ]
+   },
+   {
+    "phase": "Vogelsuche am Zaun",
+    "min": 22,
+    "soz": [
+     "pa"
+    ],
+    "ort": "draußen",
+    "methoden": [
+     "Erkunden",
+     "Beobachten"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Hat vorher die Karten mit Kennwort an Zaun und Sträuchern aufgehängt und zwei Startlinien gelegt.\nZeigt die Startlinien: vorn für die großen Karten, hinten für die kleinen.\nSagt: „Ihr bleibt hinter eurer Linie. Notiert Kartennummer, Kennwort, Vogel und ein Merkmal.“\nGeht zwischen den Teams und fragt: „Woran erkennt ihr ihn? Schnabel, Beine, Farbe?“",
+    "kinder": "Gehen zu ihrer Startlinie und schauen nacheinander durch das Glas.\nOrdnen mit den Bestimmungskarten den Namen zu und schreiben ins Beobachtungsblatt.\nWechseln sich ab: eines schaut und beschreibt, das andere prüft mit dem Glas, dann schreiben beide ihre Zeile.\nErweiterte Teams zeichnen eine Skizze.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "10 Suchkarten, 5 Bestimmungskarten mit Namen, 2 Startlinien aus Seil"
+     }
+    ],
+    "kommentar": "Beim Suchen von der Linie aus zählt nur, was das Glas zeigt. Das Kennwort lässt sich nicht erraten, das Merkmal zwingt zum genauen Hinsehen.",
+    "auftrag": [
+     "22 Minuten",
+     "Findet die Vogelkarten von eurer Linie aus und notiert Kennwort, Vogel und Merkmal.",
+     "Zu zweit, abwechselnd schauen und beschreiben",
+     "Bestimmungskarten mit Namen",
+     "Fertig, wenn fünf Zeilen ausgefüllt sind.",
+     "Vergleicht euer Merkmal mit dem Partnerkind: Sieht es dasselbe?",
+     "Beobachtungseinträge"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Schaut von der vorderen Linie auf die großen Karten, ordnet den Vogel mit den Bestimmungskarten zu und notiert ein Merkmal."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Schaut von der hinteren Linie auf die kleinen, halb verdeckten Karten, notiert zwei Merkmale und zeichnet eine Skizze."
+     }
+    ]
+   },
+   {
+    "phase": "Störprobe: Wie nah ist zu nah?",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "draußen",
+    "methoden": [
+     "Rollenspiel",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Bestimmt ein Kind als Reiher am Zaun. Es hebt die Flügel, sobald ihm jemand zu nah erscheint.\nLässt fünf Kinder einzeln langsam näher kommen und beim Zeichen stehen bleiben. Markiert die Stelle mit einem Hütchen.\nLässt ein Kind von dort mit dem Glas ein Detail beschreiben.\nFragt: „Was wäre, wenn hier ein Nest läge?“",
+    "kinder": "Kommen langsam näher und bleiben beim Flügelzeichen stehen.\nSchauen durch das Glas und nennen ein Detail.\nAntworten: „Dann verlässt der Vogel das Nest, und die Jungen haben es schwer.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "6 Hütchen, 1 Fernglas"
+     }
+    ],
+    "kommentar": "Der Abstand wird mit dem eigenen Körper erlebt, nicht nur als Regel gehört. Das Glas macht den Abstand zum Vorteil."
+   },
+   {
+    "phase": "Führerscheinprüfung",
+    "min": 18,
+    "soz": [
+     "pa"
+    ],
+    "ort": "draußen",
+    "methoden": [
+     "Partnerkontrolle",
+     "Selbstkontrolle"
+    ],
+    "tz": [
+     1,
+     2,
+     4
+    ],
+    "lehrer": "Hängt die zwei Prüfkarten an den Platz der großen Karten.\nSagt: „Ein Kind wird geprüft, das andere prüft mit der Prüfliste auf dem Blatt. Jedes Paar beginnt an der vorderen Linie. Dann tauscht ihr.“\nPrüft selbst bei sechs Paaren nach: „Zeig mir ein Merkmal.“ Stempelt das Blatt.\nLässt das Warum in einem Satz aufschreiben.",
+    "kinder": "Stellen ein, finden die neue Karte, nennen ein Merkmal und das Kennwort.\nDas Partnerkind kreuzt die Prüfliste an.\nTauschen, dann schreibt jedes Kind den Satz „Wir gehen nicht näher, weil …“.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "2 neue Prüfkarten, Stempel"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Alle 24 Kinder werden in 18 Minuten geprüft, weil Partner prüfen. Die Prüfliste macht sichtbar, was gelungen ist, und wer unsicher ist, übt am Glas weiter.",
+    "auftrag": [
+     "18 Minuten, je Kind etwa 8 Minuten",
+     "Stellt das Glas ein, findet die neue Karte und nennt Kennwort und Merkmal.",
+     "Zu zweit, erst das eine, dann das andere Kind",
+     "Prüfliste auf dem Blatt",
+     "Fertig, wenn vier Häkchen gesetzt sind und der Warum-Satz steht.",
+     "Die Lehrkraft prüft bei einigen Teams selbst nach.",
+     "Fernglas-Führerschein"
+    ]
+   },
+   {
+    "phase": "Was haben wir entdeckt?",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "draußen",
+    "methoden": [
+     "Unterrichtsgespräch",
+     "Galeriegang"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Sammelt Karten und Gläser ein und hängt die Suchkarten in der Nähe auf.\nFragt je Vogel: „Welches Merkmal hat euch verraten, wer es ist?“\nLiest zwei Merkmale vor und lässt raten.",
+    "kinder": "Geben Gläser und Karten ab.\nBerichten: „Der Graureiher hat lange Beine und einen langen Schnabel.“\nRaten den Vogel.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Suchkarten, Blätter"
+     }
+    ],
+    "kommentar": "Die Merkmale werden verglichen und zusammengefasst. Erst jetzt zählt, dass Vögel sich an Schnabel, Beinen und Farbe unterscheiden lassen."
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "draußen",
+    "methoden": [
+     "Blitzlicht",
+     "Daumenprobe"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Fragt: „Was war beim Fernglas am schwersten? Was hat geholfen?“\nFragt: „Wo würdet ihr am Teich sitzen, und warum dort?“\nLässt mit dem Daumen zeigen: „Ich schaffe das am echten Wasser.“",
+    "kinder": "Antworten mit einem Satz.\nNennen einen Platz mit Abstand, etwa auf der Bank.\nZeigen den Daumen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Führerscheine"
+     }
+    ],
+    "kommentar": "Die Kinder übertragen den Abstand auf einen echten Ort und schätzen sich selbst ein."
+   }
+  ],
+  "material": "12 Ferngläser mit 8-facher Vergrößerung (zur Not 6 für Vierergruppen, dann wechseln 2 Paare je Glas)\nFotos aus dem Thema Wasservögel: Blässhuhn, Stockente (Männchen und Weibchen), Graureiher, Höckerschwan, Haubentaucher\n5 große Suchkarten A4 (Kennwort 1 cm hoch): 1 SCHILF Blässhuhn, 2 STEG Stockente, 3 KIES Graureiher, 4 MOOS Höckerschwan, 5 RUDER Haubentaucher\n5 kleine Suchkarten A6, halb von Zweigen verdeckt (Kennwort 2 cm): 6 NEBEL, 7 ANKER, 8 WOLKE, 9 LAUB, 10 BOOT, gleiche Vögel in gleicher Reihenfolge\n2 Prüfkarten A4 mit Stockentenweibchen: BINSE und ERLE (1 cm)\n5 Bestimmungskarten mit Foto und Name, Zettel mit Zahl für den Einstieg\nKlemmbretter, Bleistifte, Wäscheklammern, 2 Seile, 6 Hütchen, Stempel, Timer",
+  "notizen": "Plan B\n– Zeit knapp: nur fünf Karten je Linie, die Störprobe mit drei Kindern.\n– Kind sieht zwei Kreise: das Glas weiter knicken.\nErwartete Merkmale\n– Blässhuhn: schwarz, weißer Schnabel und Stirnfleck.\n– Stockente Männchen: grüner Kopf, gelber Schnabel. Weibchen: braun gefleckt.\n– Graureiher: grau, lange Beine, langer Schnabel.\n– Höckerschwan: weiß, langer Hals, orangefarbener Schnabel.\n– Haubentaucher: Federschopf, weißer Hals.\nSicherheit\n– Nie in die Sonne schauen. Gurt um den Hals, nicht am Gurt ziehen, beim Gehen das Glas festhalten.\n– Die Gruppe bleibt auf dem abgesprochenen Gelände in Sichtweite.\nOrganisation\n– Geübt wird auf dem Schulgelände, die Vögel sind Bilder.\n– Große Karten 10 bis 15 m, kleine 30 m von ihrer Linie.",
+  "sachanalyse": "Beobachten mit dem Fernglas\n– Ein Fernglas mit 8- bis 10-facher Vergrößerung ist geeignet, um scheue und geschützte Tiere aus großer Entfernung zu beobachten [[tpw 51]]\n– In der Dämmerung sollte das Glas lichtstark sein [[tpw 51]]\n– An Teichen und Seen sieht man damit Schwäne, Blässhühner, Graureiher und Enten beim Fressen [[tpw 51]]\n– Haubentaucher tauchen immer wieder nach kleinen Fischen [[tpw 51]]\nVögel am Wasser\n– Bei Wasservögeln lohnt es sich, sich an einen vielversprechenden Platz zu setzen und zu warten [[tpw 47]]\n– Stockenten haben im Prachtkleid als Männchen einen grün glänzenden Kopf und einen weißen Halsring, die Weibchen sind bräunlich [[tpw 68–69]]\n– Das Blässhuhn liegt beim Schwimmen hoch im Wasser und nickt mit dem Kopf [[tpw 88–89]]\n– Graureiher brüten in Kolonien auf großen Bäumen [[tpw 66–67]] [[tpw 80–83]]\nAbstand und Schutz\n– An kleineren Gewässern haben Tiere oft nur wenig Rückzugsmöglichkeiten, darum hält man Abstand [[tpw 46–48]] [[tpw 48]]\n– An ihren Nestern stört man Wasservögel nie, sonst kann die Brut misslingen [[tpw 46–48]] [[tpw 48]]\n– Aus Beobachtungsstationen und von Aussichtstürmen lässt sich schauen, ohne die Tiere zu stören [[tpw 47]] [[tpw 51–52]]",
+  "lernvoraussetzungen": "Die Kinder kennen Ferngläser meist nur vom Sehen und haben Enten und Schwäne schon gefüttert oder beobachtet. Sie können zu zweit nach Schritten arbeiten und kurze Einträge schreiben.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Fünf Schritte in der richtigen Reihenfolge befolgen",
+     "kb": "methode",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "Farben und Körperteile eines Vogels benennen",
+     "kb": "sach",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "zu zweit abwechseln und sich Rückmeldung geben",
+     "kb": "selbst",
+     "tz": [
+      1,
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Je näher man herangeht, desto besser sieht man das Tier."
+    },
+    {
+     "t": "Das Fernglas vor die Augen halten und dann erst suchen, wo das Ziel ist."
+    },
+    {
+     "t": "Wasservögel sehen alle gleich aus wie Enten."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Basis sucht große Karten von der vorderen Linie und ordnet mit Bestimmungskarten zu",
+     "art": "diff"
+    },
+    {
+     "t": "Erweitert sucht kleine, halb verdeckte Karten aus 30 Metern und beschreibt zwei Merkmale",
+     "art": "diff"
+    },
+    {
+     "t": "Wörter Schnabel, Halsring, Federschopf, scharf stellen an der Karte zeigen",
+     "art": "sprache"
+    },
+    {
+     "t": "Karten drucken, laminieren, vorher mit Glas testen; Ferngläser ausleihen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann zu zweit nach den fünf Schritten selbstständig das Fernglas scharf einstellen.",
+   "Der Schüler kann vom Startplatz aus mit dem Fernglas genau an den Vogelbildern je ein Merkmal beschreiben.",
+   "Der Schüler kann mit der Störprobe nachvollziehbar einen Beobachtungsplatz mit genügend Abstand bestimmen.",
+   "Der Schüler kann in der Prüfung mit dem Partnerkind mit eigenen Worten erklären, warum man scheue Tiere mit dem Fernglas beobachtet."
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Vogelrätsel durch das Glas",
+   "min": 6,
+   "soz": [
+    "pa"
+   ],
+   "ort": "draußen",
+   "methoden": [
+    "Lernspiel",
+    "Beobachten"
+   ],
+   "tz": [
+    2
+   ],
+   "lehrer": "Sagt: „Ein Kind sucht sich durch das Glas eine Karte aus und verrät nur, was es sieht: Farbe, Schnabel, Beine, Hals. Den Namen sagt es nicht. Das andere rät und prüft dann selbst durch das Glas.“",
+   "kinder": "Beschreiben abwechselnd, zum Beispiel „dunkel, mit weißem Schnabel“.\nRaten den Vogel und schauen nach.\nSagen, welches Merkmal die Lösung verraten hat.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "12 Ferngläser, die aufgehängten Suchkarten"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn Paare früh fertig geprüft sind. Wer nur Merkmale nennen darf, muss entscheiden, woran sich ein Vogel wirklich von den anderen unterscheidet."
+  },
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Schrittkarten für das Fernglas",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 12,
+    "liste": [
+     {
+      "v": "1 Gurt um den Hals.\n2 Knicken bis ein Kreis.\n3 Ziel ohne Glas ansehen.\n4 Glas heben, Blick bleibt.\n5 Am Rad scharf drehen.\nNie in die Sonne!",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   }
+  ],
+  "vorher": [
+   {
+    "t": "12 Ferngläser mit 8-facher Vergrößerung ausleihen",
+    "tage": 14
+   },
+   {
+    "t": "Suchkarten drucken: 5 große (A4) und 5 kleine (A6) mit Foto, Nummer und Kennwort, dazu 2 Prüfkarten mit dem Stockentenweibchen und 5 Bestimmungskarten mit Namen",
+    "tage": 3
+   },
+   {
+    "t": "Auf dem Gelände ausprobieren: Kennwörter ohne Glas nicht lesbar, mit Glas lesbar, sonst Abstand ändern",
+    "tage": 2
+   },
+   {
+    "t": "Schrittkarten drucken, Seile, Hütchen, Klemmbretter und Stempel packen",
+    "tage": 1
+   },
+   {
+    "t": "Karten aufhängen und Startlinien legen",
+    "tage": 0
+   }
+  ],
+  "dida": {
+   "exemplar": "Das Fernglas steht für jedes Werkzeug, das die Sinne erweitert und erst nach Übung etwas taugt. An ihm zeigt sich auch, dass ein Forschungsgerät zwei Seiten hat: Man sieht mehr und muss dem Tier dafür nicht nahekommen.",
+   "gegenwart": "Drittklässler haben Ferngläser oft schon in der Hand gehabt, meist kurz und mit unscharfem Bild. Enten und Schwäne kennen viele vom Füttern aus nächster Nähe. Dass gerade scheue Vögel anderes verlangen, widerspricht dieser Erfahrung.",
+   "zukunft": "Gerät einstellen, Merkmal benennen, mit Bildern vergleichen ist die Vorform des Bestimmens. Darauf bauen spätere Beobachtungen am Gewässer, im Wald und im Winter an der Futterstelle auf.",
+   "struktur": "Abstand, Störung und Sichtbarkeit hängen zusammen: Je näher man geht, desto eher reagiert der Vogel, je weiter man bleibt, desto weniger erkennt das Auge. Das Fernglas löst diesen Konflikt. Die Merkmale an Schnabel, Beinen und Gefieder sind das, was man damit gewinnt.",
+   "zugang": "Die kleine Zahl unter dem Entenfoto macht das Problem in Sekunden erfahrbar. Die Suchkarten mit Kennwort verwandeln das Üben in eine Aufgabe, deren Ergebnis sich nicht erraten lässt. In der Störprobe wird der Abstand mit den eigenen Schritten gemessen.",
+   "bildung": "Die Kinder erfahren, dass Rücksicht auf ein Tier und genaues Wissen über es zusammengehen können. Über sich selbst erfahren sie, dass sie ein anspruchsvolles Gerät sicher bedienen und einem anderen Kind erklären können.",
+   "reduktion": "Fünf Wasservögel und fünf Bedienschritte sind ausgewählt. Vergrößerungszahlen, Dioptrienausgleich und Lichtstärke bleiben weg. Fotos ersetzen echte Vögel: Sie halten still, deshalb ist das Finden leichter als am Teich. Das wird in der Schlussrunde angesprochen.",
+   "lernaufgabe": "„Findet von eurer Linie aus heraus, welcher Vogel auf der Karte ist und woran ihr ihn erkennt.“ Weil Kennwort und Merkmal nur durch das Glas zu haben sind, muss jedes Kind Einstellen, Suchen und genaues Hinsehen selbst leisten und dem Partner gegenüber belegen.",
+   "methodik": "Das Einstellen wird zuerst allein geübt, weil ein unscharfes Glas jede Beobachtung verhindert. Die Störprobe folgt erst nach der Vogelsuche, wenn die Kinder wissen, was das Glas leistet, und den Abstand als Gewinn statt als Verbot sehen. Die Prüfung in Partnerarbeit gibt 24 Kindern in kurzer Zeit eine Rückmeldung.",
+   "diff": "Alle stellen selbst ein, suchen und legen die Prüfung ab. Basis nutzt die Schrittkarte, die großen Karten und die vordere Linie. Erweitert arbeitet an den kleinen, verdeckten Karten aus 30 Metern, nennt zwei Merkmale und zeichnet. Die Lehrkraft schickt Paare nach hinten, die vorn die ersten zwei Karten rasch gefunden haben.",
+   "schwierig": "Kinder heben das Glas und suchen dann erst: absetzen, Ziel ansehen, Glas davorschieben. Zwei Kreise statt eines Bildes: die Hälften weiter knicken. Beim Merkmal steht nur „schön“ oder „groß“: fragen, welche Farbe Schnabel oder Beine haben.",
+   "momente": "Beim Einstellen: Behält das Kind das Ziel im Blick, während es das Glas hebt? Auf dem Blatt: Unterscheidet das notierte Merkmal diesen Vogel von den anderen? In der Prüfung: Begründet das Kind den Abstand mit dem Vogel und seinem Nest?"
+  }
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Fernglas-Führerschein",
+   "s": {
+    "titel": "Fernglas-Führerschein",
+    "groesse": 13,
+    "lin": "4",
+    "klasse": "3"
+   },
+   "bs": [
+    {
+     "zellen": [
+      [
+       "Karte und Kennwort",
+       "Welcher Vogel?",
+       "Das sehe ich (Merkmal, Skizze)"
+      ],
+      [
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       ""
+      ]
+     ],
+     "zl": 6,
+     "sp": 3,
+     "kopf": true,
+     "zh": 22,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "text": "**Prüfung.** Das Partnerkind kreuzt an:\n☐ Glas so geknickt, dass ich einen Kreis sehe  ☐ Ziel zuerst ohne Glas gesucht\n☐ Bild scharf gestellt  ☐ neue Karte gefunden und ein Merkmal genannt",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "anw": "Warum gehen wir nicht näher an die Vögel? Wir gehen nicht näher, weil …",
+     "loesung": "Zum Beispiel: Die Vögel fliegen weg oder verlassen ihr Nest. Mit dem Fernglas sehen wir sie trotzdem.",
+     "niveau": 0,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Führerschein bestanden am",
+       "Unterschrift"
+      ],
+      [
+       "",
+       ""
+      ]
+     ],
+     "zl": 2,
+     "sp": 2,
+     "kopf": true,
+     "zh": 14,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    }
+   ]
+  }
+ ]
+}

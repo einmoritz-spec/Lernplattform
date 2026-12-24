@@ -34,7 +34,7 @@
     "ab": "I",
     "diff": {
      "an": true,
-     "basis": "mit der Regelkarte mit Bildern und einem Kind, das vormacht",
+     "basis": "mit der Regelkarte mit Bild und einem Kind, das vormacht",
      "erw": "indem die Regeln einer anderen Gruppe mit eigenen Worten erklärt werden"
     }
    },
@@ -120,7 +120,7 @@
     "medien": [
      {
       "typ": "frei",
-      "name": "eine Murmel, ein Gummitwistband"
+      "name": "1 Murmel, 1 Gummitwistband"
      }
     ],
     "kommentar": "Zwei kleine Dinge geben Anlass, eigene Erfahrungen zu erzählen. Die Schätzfrage zeigt, wie unklar Zeitabstände sind, und der Gast macht „früher“ zu einer Lebenszeit, die man erfragen kann."
@@ -139,12 +139,28 @@
     "tz": [
      1
     ],
-    "lehrer": "Bittet den Gast, ein Spiel kurz vorzumachen, das er kennt.\nZeigt an jeder der drei Stationen mit einem Kind einen Spielzug nach der Regelkarte.\nNennt die Sicherheitsregeln: Gummiband nur an Knöcheln oder unter den Knien, Murmeln bleiben am Boden und im Säckchen.\nTeilt sechs Vierergruppen ein, je zwei Gruppen beginnen beim selben Spiel.",
+    "lehrer": "Bittet den Gast, ein Spiel kurz vorzumachen, das er kennt.\nZeigt für jedes der drei Spiele mit einem Kind einen Spielzug und liest die Regelkarte dazu vor.\nNennt die Sicherheitsregeln: „Das Band bleibt unter den Knien. Murmeln bleiben am Boden.“\nTeilt sechs Vierergruppen ein. Jedes Spiel gibt es zweimal, je eine Gruppe beginnt an jeder Station.",
     "kinder": "Schauen zu und vergleichen: „Bei uns geht das anders.“\nMachen einen Spielzug vor.\nWiederholen die Regeln.\nGehen mit ihrer Gruppe zur ersten Station.",
     "medien": [
      {
-      "typ": "frei",
-      "name": "6 Stationen mit Regelkarten (Texte in den Notizen)"
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Regelkarte Murmeln"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Regelkarte Gummitwist"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Regelkarte Himmel und Hölle"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Regeln zum Erklären"
      }
     ],
     "kommentar": "Vormachen entlastet das Lesen. Abweichende Regeln sind erwünscht, denn Spiele werden von Ort zu Ort und von Zeit zu Zeit anders weitergegeben."
@@ -163,12 +179,27 @@
     "tz": [
      1
     ],
-    "lehrer": "Stellt den Timer für drei Runden auf je 8 Minuten. Die übrigen 3 Minuten sind für Aufräumen und Wechseln.\nGeht mit dem Gast von Station zu Station. Der Gast spielt mit oder erzählt.\nFragt: „Was braucht ihr für das Spiel? Was davon muss man kaufen?“\nErinnert beim Wechsel: Station aufräumen, Regelkarte liegen lassen.",
-    "kinder": "Spielen in der Vierergruppe: Murmeln, Gummitwist, Himmel und Hölle.\nWechseln die Aufgaben: springen, halten, ansagen, werfen.\nAntworten: „Nur ein Gummiband“, „Kreide und einen Stein“.\nErweitert: erklären der Gruppe an der Nachbarstation die Regeln, bevor sie weitergehen.",
+    "lehrer": "Stellt den Timer auf drei Runden zu je 8 Minuten. Die übrigen 3 Minuten sind für Wechseln und Aufräumen.\nGeht mit dem Gast von Station zu Station. Der Gast spielt mit oder erzählt.\nFragt: „Was braucht ihr für das Spiel? Muss man das kaufen?“\nErinnert beim Wechsel: „Murmeln zählen, Karte liegen lassen.“",
+    "kinder": "Spielen in der Vierergruppe Murmeln, Gummitwist oder Himmel und Hölle.\nWechseln die Aufgaben: springen, halten, ansagen, werfen.\nAntworten: „Nur ein Gummiband.“ „Kreide und einen Stein.“\nRäumen auf und wechseln.",
     "medien": [
      {
       "typ": "frei",
-      "name": "je Spiel 2 Stationen: Murmeln, Gummitwistbänder, Hüpffelder aus Kreide oder Klebeband"
+      "name": "je Spiel 2 Stationen mit Murmeln, Gummitwistband, Hüpffeld"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Regelkarte Murmeln"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Regelkarte Gummitwist"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Regelkarte Himmel und Hölle"
      },
      {
       "typ": "werkz",
@@ -181,10 +212,20 @@
      "3 mal 8 Minuten",
      "Spielt nach der Regelkarte und wechselt die Aufgaben.",
      "In der Vierergruppe",
-     "Regelkarte, Gast, Vormachen",
-     "Fertig, wenn alle jede Aufgabe einmal hatten.",
-     "Schaut auf der Regelkarte nach, wenn ihr euch nicht einig seid.",
+     "Regelkarte mit Bild, Gast, Vormachen",
+     "Fertig, wenn jedes Kind jede Aufgabe einmal hatte.",
+     "Schaut gemeinsam auf die Regelkarte, wenn ihr euch nicht einig seid.",
      "Spielestationen"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Spielt nach dem Vormachen mit. Wer nicht hüpfen möchte, hält das Band, sagt die Schritte an oder rollt Murmeln."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Erklärt vor dem Wechsel der nächsten Gruppe die Regel des eigenen Spiels mit eigenen Worten."
+     }
     ]
    },
    {
@@ -207,8 +248,13 @@
     "kinder": "Üben ihre Frage in der Gruppe.\nStellen die Frage, eine zweite Gruppenhälfte fragt nach.\nEntscheiden beim Zeichen mit, fragen beim Gast nach.\nAntworten: „Weil jemand es erzählt hat, der dabei war.“",
     "medien": [
      {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Fragekarten"
+     },
+     {
       "typ": "frei",
-      "name": "6 Fragekarten, Tafel mit Auge und Ohr"
+      "name": "Tafel mit den Zeichen Auge und Ohr"
      }
     ],
     "kommentar": "Vorbereitete Fragen geben jedem Kind den Mut zu sprechen. Auge und Ohr trennen auf einfache Weise eigenes Erleben von Weitererzähltem.",
@@ -242,8 +288,13 @@
     "kinder": "Schauen die Schilder an.\nZeichnen allein ein Ding aus den Stationen, dem Gespräch oder dem eigenen Zimmer.\nZeigen reihum ihr Blatt, die Gruppe entscheidet mit.\nFragen den Gast bei Zweifeln.\nHängen ihr Blatt auf und sagen: „Murmeln gehören zu beides, weil unser Gast und ich damit spielen.“",
     "medien": [
      {
+      "typ": "karten",
+      "ref": "k6",
+      "name": "Schilder für die Leine"
+     },
+     {
       "typ": "frei",
-      "name": "Leine, Wäscheklammern, 3 Schilder, 24 Blätter A6 und 6 Ersatzblätter, Stifte, Korb mit Fragezeichen"
+      "name": "Leine, Wäscheklammern, 30 Blätter A6, Stifte, Korb mit Fragezeichen"
      }
     ],
     "kommentar": "Jedes Kind trifft selbst eine Zuordnung und begründet sie. Die Leine macht sichtbar, was geblieben ist und was sich verändert hat, der Korb erlaubt ehrliches Nichtwissen.",
@@ -255,6 +306,16 @@
      "Fertig, wenn dein Blatt hängt und du den Grund sagen kannst.",
      "Die Gruppe prüft: Woher wissen wir das?",
      "Vergleichsleine"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Zeichnet ein Spielding, hängt es auf und sagt: „Das gehört zu …“."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Schreibt dazu, woher das Wissen stammt: Auge für selbst erlebt, Ohr für nur gehört."
+     }
     ]
    },
    {
@@ -272,8 +333,8 @@
      3,
      4
     ],
-    "lehrer": "Zeigt auf die Leine und fragt: „Wo hängt am meisten? Was ist gleich geblieben, was ist anders?“\nFragt: „War Spielen früher besser oder nur anders?“ und lässt Gründe nennen.\nFragt den Gast: „Was gefällt Ihnen an den Spielen von heute?“\nLässt reihum sagen: „Zu Hause frage ich …, ob …“\nDankt dem Gast gemeinsam.",
-    "kinder": "Antworten, zum Beispiel „Murmeln gibt es immer noch“, „Das Tablet gab es nicht“.\nBegründen: „Anders. Draußen war vielleicht mehr Platz, heute gibt es mehr Spielsachen.“\nHören zu.\nNennen eine Person und eine Frage oder geben weiter.\nVerabschieden sich.",
+    "lehrer": "Zeigt auf die Leine und fragt: „Wo hängt am meisten? Was ist gleich geblieben, was ist anders?“\nFragt: „War Spielen früher besser oder nur anders?“ und lässt Gründe nennen.\nFragt den Gast: „Was gefällt Ihnen an den Spielen von heute?“\nSagt: „Wer mag, fragt zu Hause nach einem Spiel von früher.“\nDankt dem Gast gemeinsam mit der Klasse.",
+    "kinder": "Antworten: „Murmeln gibt es immer noch.“ „Das Tablet gab es nicht.“\nBegründen: „Anders. Heute gibt es mehr Spielsachen, früher vielleicht mehr Platz draußen.“\nHören zu.\nNennen, wenn sie mögen, eine Person und eine Frage.\nBedanken sich.",
     "medien": [
      {
       "typ": "frei",
@@ -283,8 +344,8 @@
     "kommentar": "Am Ende werden Wandel und Gleichgebliebenes an den eigenen Zeichnungen benannt. Die Frage nach „besser“ verhindert ein schnelles Urteil über früher."
    }
   ],
-  "material": "2 Stationen Murmeln: je 13 Murmeln (12 im Säckchen, 1 Zielmurmel), Klebeband als Abwurflinie 2 m vor dem Ziel, Regelkarte\n2 Stationen Gummitwist: je 1 Gummiband, etwa 4 m lang, zum Ring geknotet, Regelkarte\n2 Stationen Himmel und Hölle: je 1 Hüpffeld aus Kreide oder Klebeband, 1 flacher Stein oder Säckchen, Regelkarte\n6 Fragekarten (Texte in den Notizen), Tafel, Murmel und Gummiband für den Kreis\nLeine (etwa 4 m), 30 Wäscheklammern, 3 Schilder „gab es früher“, „beides“, „gibt es heute“, 30 Blätter A6, Stifte, Korb mit Fragezeichenzetteln\nGast: eine ältere Person (Großeltern, Nachbarschaft, Kollegium). Kommt niemand, erzählt eine ältere Lehrkraft aus ihrer eigenen Kindheit.",
-  "notizen": "Didaktischer Schwerpunkt\n– Kinder haben früher wie heute gespielt. Manches ist geblieben, manches ist anders. Die Schule früher ist eine eigene Stunde.\n– Der Gast erzählt von seiner Kindheit. Das ist eine Erinnerung an eine Zeit und einen Ort, nicht an „alle Kinder früher“.\n– Keine Geschichten erfinden, wenn kein Gast da ist. Dann erzählt eine ältere Lehrkraft Echtes aus ihrem Leben.\nVorbereitung\n– Gast früh einladen, die sechs Fragen vorher schicken, klären, ob fotografiert werden darf.\nRegelkarte Murmeln (mit Skizze: Linie, Zielmurmel)\n– „Legt die Zielmurmel hin. Jedes Kind rollt 3 Murmeln von der Linie. Wessen Murmel am nächsten an der Zielmurmel liegt, bekommt einen Punkt.“\nRegelkarte Gummitwist (mit Skizze: zwei Kinder, Band an den Knöcheln)\n– „Zwei Kinder halten das Band mit den Knöcheln. Eins springt: rein, raus, rein, auf die Bänder, raus. Bei einem Fehler wird getauscht.“\n– „rein“: beide Füße zwischen die Bänder. „raus“: ein Fuß links, einer rechts außen. „auf die Bänder“: auf jedes Band ein Fuß.\nRegelkarte Himmel und Hölle (mit Skizze des Feldes)\n– Feld: 1, 2, 3 hintereinander, 4 und 5 nebeneinander, 6 allein, 7 und 8 nebeneinander, oben der Himmel.\n– „Wirf den Stein auf die 1. Hüpfe über dieses Feld hinweg bis zum Himmel und zurück: einzelne Felder auf einem Bein, Felder nebeneinander mit je einem Fuß. Im Himmel drehst du dich um. Hebe auf dem Rückweg den Stein auf. Dann wirf auf die 2, danach auf die 3 und so weiter. Wirfst du daneben oder trittst du auf eine Linie, ist das nächste Kind dran.“\nFragekarten\n– 1: „Wo haben Sie gespielt?“ 2: „Welches Spielzeug hatten Sie?“ 3: „Was gab es bei Ihnen noch nicht?“\n– 4: „Mit wem haben Sie gespielt?“ 5: „Wer hat Ihnen das Spiel gezeigt?“ 6: „Welches Spiel mochten Sie am liebsten?“\nDifferenzierung\n– Basis: mitspielen, die Fragekarte vorlesen oder mit dem Partner sprechen, ein Bild zeichnen und aufhängen.\n– Erweitert: einer anderen Gruppe die Regeln erklären, beim Gast nachfragen, auf dem Blatt Auge (selbst erlebt) oder Ohr (nur gehört) ergänzen.\n– Familiengeschichten sind verschieden (andere Länder, DDR, BRD). Jede Antwort gilt.\n– Wer nicht hüpfen kann, hält das Band, sagt die Schritte an oder spielt Murmeln am Tisch.\nSicherheit\n– Band höchstens bis unter die Knie, freie Fläche, feste Schuhe.\n– Murmeln nicht in den Mund nehmen, herumliegende sofort einsammeln (Rutschgefahr).\nWenn die Zeit knapp wird\n– Zwei Spielrunden zu 8 Minuten, jede Gruppe wählt zwei Spiele.",
+  "material": "2 mal Murmeln: je 13 Murmeln im Säckchen, Klebeband als Abwurflinie 2 m vor dem Ziel\n2 Gummitwistbänder, je etwa 4 m, zum Ring geknotet\n2 Hüpffelder aus Kreide oder Klebeband, 2 Säckchen oder flache Steine\nLeine (etwa 4 m), 30 Wäscheklammern, 30 Blätter A6, Stifte, Korb mit Fragezeichenzetteln\n1 Murmel und 1 Gummiband für den Kreis",
+  "notizen": "Plan B\n– Zeit knapp: Zwei Spielrunden, jede Gruppe wählt zwei Spiele.\n– Regen: Alle Stationen im Raum oder Flur, Hüpffelder aus Klebeband.\nErwartete Ergebnisse\n– Murmeln und Gummiband hängen oft bei „beides“. Zweifelsfälle kommen in den Korb zum Gast.\nSicherheit\n– Band höchstens bis unter die Knie, freie Fläche, feste Schuhe.\n– Murmeln nicht in den Mund, herumliegende sofort einsammeln (Rutschgefahr).\nSensibles\n– Der Gast erzählt von seinem Ort und seiner Zeit, nicht von allen Kindern früher. Familien haben verschiedene Geschichten, jede Antwort gilt.",
   "sachanalyse": "Wandel und Gleichgebliebenes\n– Zum Verstehen von Geschichte gehört eine Vorstellung davon, was sich verändert hat und was gleich geblieben ist [[prsu13 58]]\n– Kinder vergleichen zum Beispiel zwei Zeitpunkte und fragen nach Ursachen [[prsu13 59]]\n– Drei Fragen helfen beim Vergleichen: Was ist gleich geblieben, was hat sich verändert, was verändert sich schnell oder langsam [[krautter16 122]]\nSpiele und Erzählungen\n– Himmel und Hölle, Gummitwist, Murmeln und Teekesselchen sind Spiele von früher [[musham 20–22]]\n– Für ein Zeitzeugengespräch werden vorher Fragen vorbereitet, der Termin ausgemacht und Aufnahme und Auswertung geklärt [[blaseio15 22]]\nVorstellungen der Kinder\n– Zeitabstände bleiben für Kinder oft unklar [[kuebler18 242]]\n– Die Vergangenheit wird mit heutigen Motiven und Vorstellungen gedeutet, Aufgaben zum Alltag der Menschen helfen [[kuebler18 235]]\n– Hilfreich sind Zeitwörter, der Vergleich von früher und heute und Geschichten aus der näheren Umgebung [[kuebler18 245]]",
   "lernvoraussetzungen": "Die Kinder kennen eigene Spiele und Spielregeln und können in kleinen Gruppen abwechseln. Dass die Erwachsenen selbst einmal Kinder waren, wissen sie; wie lange das her ist und was es damals gab, ist oft unklar.",
   "lv": {
@@ -325,7 +386,7 @@
    ],
    "kons": [
     {
-     "t": "Regelkarten mit Skizzen und Vormachen, Fragekarten zum Ablesen",
+     "t": "Regelkarten mit Bild und Vormachen, Fragekarten zum Ablesen",
      "art": "diff"
     },
     {
@@ -349,7 +410,181 @@
    "Der Schüler kann im Gespräch mit dem Gast höflich und verständlich eine vorbereitete Frage zum Spielen früher stellen.",
    "Der Schüler kann an der Wäscheleine begründet Spiele und Spielsachen nach „früher“, „heute“ und „beides“ ordnen.",
    "Der Schüler kann im Abschlussgespräch an einem Beispiel erklären, warum „anders“ nicht dasselbe ist wie „besser“ oder „schlechter“."
-  ]
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Regelkarte Murmeln",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 2,
+    "liste": [
+     {
+      "v": "Zielmurmel hinlegen. Jedes Kind rollt 3 Murmeln von der Linie. Am nächsten dran: 1 Punkt.",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M6 10v44M6 54h4'/><circle cx='50' cy='32' r='8'/><circle cx='34' cy='22' r='4'/><circle cx='26' cy='40' r='4'/><path d='M10 32h8M14 28l6 4-6 4'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Regelkarte Gummitwist",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 2,
+    "liste": [
+     {
+      "v": "Zwei halten das Band an den Knöcheln. Eins springt: rein, raus, rein, drauf, raus. Fehler: tauschen.",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='10' cy='12' r='5'/><circle cx='54' cy='12' r='5'/><path d='M10 17v26l-4 16M10 43l4 16M54 17v26l-4 16M54 43l4 16M8 52h48M12 57h40'/><circle cx='32' cy='18' r='5'/><path d='M32 23v18l-7 9M32 41l7 9M22 30l10-2 10 2'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Regelkarte Himmel und Hölle",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 2,
+    "liste": [
+     {
+      "v": "Stein auf 1 werfen. Darüber hüpfen bis zum Himmel und zurück. Stein holen. Dann auf die 2. Auf der Linie: nächstes Kind.",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M24 50h16v10H24zM24 40h16v10H24zM24 30h16v10H24zM16 20h16v10H16zM32 20h16v10H32zM24 10h16v10H24zM16 2h32M20 2v8M44 2v8M29 55h6'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Regeln zum Erklären (Lehrkraft)",
+    "art": "text",
+    "text": "Murmeln: Wer am nächsten an der Zielmurmel liegt, bekommt einen Punkt.\n\nGummitwist: rein = beide Füße zwischen die Bänder. raus = ein Fuß links, einer rechts außen.\ndrauf = auf jedes Band ein Fuß.\n\nHimmel und Hölle: Feld mit 1, 2, 3 hintereinander, 4 und 5 nebeneinander, 6 allein, 7 und 8 nebeneinander, oben der Himmel.\nAuf einzelnen Feldern auf einem Bein, auf Doppelfeldern mit je einem Fuß. Im Himmel umdrehen.\nDanach auf die 2, die 3 und so weiter werfen."
+   },
+   {
+    "id": "k5",
+    "name": "Fragekarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "1  Wo haben Sie gespielt?",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "2  Welches Spielzeug hatten Sie?",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "3  Was gab es bei Ihnen noch nicht?",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "4  Mit wem haben Sie gespielt?",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "5  Wer hat Ihnen das Spiel gezeigt?",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "6  Welches Spiel mochten Sie am liebsten?",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k6",
+    "name": "Schilder für die Leine",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "gab es früher",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "beides",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "gibt es heute",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Teekesselchen",
+   "min": 8,
+   "soz": [
+    "kl"
+   ],
+   "ort": "Halbkreis",
+   "methoden": [
+    "Lernspiel"
+   ],
+   "tz": [
+    1,
+    4
+   ],
+   "lehrer": "Erklärt: „Teekesselchen ist ein altes Spiel ohne Spielzeug. Zwei Kinder denken sich ein Wort mit zwei Bedeutungen und sagen: Mein Teekesselchen …“\nMacht es mit dem Gast vor, zum Beispiel mit „Schloss“.\nGibt leise die Wörter „Bank“, „Birne“, „Blatt“ und „Maus“ an die Paare und fragt am Ende: „Was braucht man dafür?“",
+   "kinder": "Beschreiben abwechselnd: „Mein Teekesselchen kann man essen.“ „Mein Teekesselchen leuchtet.“\nRaten das Wort.\nAntworten: „Nichts, nur Wörter. Das kann man heute auch noch spielen.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "4 Wörter: Bank, Birne, Blatt, Maus"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn die Leine früh voll ist oder es draußen zu unruhig war. Ein Spiel ganz ohne Gegenstand zeigt, dass manches gleich geblieben ist, gerade weil man nichts kaufen muss."
+  },
+  "vorher": [
+   {
+    "t": "Eine ältere Person als Gast einladen, die sechs Fragen mitschicken und klären, ob fotografiert werden darf",
+    "tage": 14
+   },
+   {
+    "t": "Kommt kein Gast, eine ältere Lehrkraft bitten, Echtes aus der eigenen Kindheit zu erzählen",
+    "tage": 7
+   },
+   {
+    "t": "Regel-, Fragekarten und Schilder drucken",
+    "tage": 1
+   },
+   {
+    "t": "Sechs Stationen aufbauen, Hüpffelder mit Kreide oder Klebeband anlegen, Leine spannen",
+    "tage": 0
+   }
+  ],
+  "dida": {
+   "exemplar": "Spiele stehen für den Teil des Alltags, den Kinder früher und heute selbst gestalten. An Murmeln, Gummiband und Hüpffeld lässt sich zeigen, dass manches über Generationen weitergegeben wird und anderes neu dazukommt. Dieselben Fragen passen später zu Schule, Wohnen und Kleidung.",
+   "gegenwart": "Die Kinder haben eigene Lieblingsspiele und streiten in der Pause über Regeln. Einige kennen Hüpfspiele oder Murmeln, andere spielen vor allem mit Spielzeug und Bildschirm. Dass die Erwachsenen neben ihnen ebenso gespielt haben, ist oft nicht bewusst.",
+   "zukunft": "Der Vergleich zweier Zeiten mit der Frage, was bleibt und was sich ändert, ist das Werkzeug für alle späteren Themen der Geschichte. Die Unterscheidung von selbst erlebt und nur gehört bereitet das Prüfen von Berichten vor.",
+   "struktur": "Ein Spiel besteht aus Regeln, Gegenständen und Mitspielenden. Gegenstände ändern sich leicht, Regeln wandern mit den Menschen und werden dabei abgewandelt. Über früher erfahren wir durch Menschen, die dabei waren, und durch das, was geblieben ist.",
+   "zugang": "Selbst hüpfen und rollen geht ohne Vorwissen und gibt jedem Kind etwas zu erzählen. Der Gast macht die ferne Zeit zu einem Menschen, den man fragen kann. Fragwürdig wird es, wenn ein Kind merkt, dass es dasselbe Spiel kennt.",
+   "bildung": "Bildungsinhalt ist, dass die eigene Spielwelt eine Vorgeschichte hat und dass ältere Menschen sie erzählen können. Die Kinder erfahren, dass Fragen an andere Wissen bringt und dass anders nicht schlechter heißt.",
+   "reduktion": "Drei Spiele und ein Gast stehen für die Kindheit früher. Jahreszahlen, Unterschiede zwischen Regionen und das Spielzeug aus Fabriken werden nicht behandelt. Die Erinnerung einer Person ist nur ein Ausschnitt, was die Lehrkraft im Gespräch deutlich macht.",
+   "lernaufgabe": "„Findet heraus, was beim Spielen gleich geblieben ist, und sagt, woher ihr das wisst.“ Die Kinder können die Antwort nicht nachschlagen, sie müssen spielen, fragen und vergleichen. Die Zeichnung an der Leine verlangt eine eigene Entscheidung.",
+   "methodik": "Gespielt wird vor dem Gespräch, weil eigene Erfahrung die Fragen an den Gast füllt. Sechs Stationen für sechs Gruppen halten die Wartezeit kurz. Die Leine mit drei Plätzen lässt „beides“ gleichrangig erscheinen, was eine Tabelle mit früher und heute nicht leistet.",
+   "diff": "Alle spielen, hören dem Gast zu und hängen ein Bild auf. Basis lernt die Regeln am Vormachen, bekommt die Fragekarte vorgelesen und spricht einen Satzanfang. Erweitert erklärt Regeln weiter, fragt nach und kennzeichnet Selbsterlebtes. Die Lehrkraft entscheidet beim Spielen, wer die Erklärrolle übernimmt.",
+   "schwierig": "Ein Kind ordnet nach Geschmack: fragen, wer das früher gehabt haben könnte, und den Gast einbeziehen. „Früher gab es nichts“: auf die Leine bei „beides“ zeigen. Streit um Regeln: die Regelkarte gilt, andere Varianten werden gesammelt, denn auch früher gab es verschiedene.",
+   "momente": "Beim Spielen: Kann ein Kind sagen, was man für das Spiel braucht? Im Gespräch: Hakt es nach oder wiederholt es nur die Kartenfrage? An der Leine: Nennt es als Grund, was der Gast erzählt oder was es selbst erlebt hat?"
+  }
  },
  "blaetter": []
 }

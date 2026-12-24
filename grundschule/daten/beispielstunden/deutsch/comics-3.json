@@ -1,0 +1,537 @@
+{
+ "thema": "deutsch/comics",
+ "titel": "Sagt er das oder denkt er das nur?",
+ "kurz": "Die Kinder stellen Standbilder, bemalen Sprech- und Denkblasen und raten, was eine Figur sagt und was sie nur denkt.",
+ "klasse": "1",
+ "dauer": 45,
+ "funktion": "Einführung",
+ "plan": {
+  "grobziel": "Die Zeichen für Gesagtes und Gedachtes im Comic unterscheiden und benennen",
+  "grobMeta": {
+   "kb": "Sich mit Texten und anderen Medien auseinandersetzen",
+   "th": [
+    "sach"
+   ],
+   "quelle": {
+    "id": "th26-d-textwissen",
+    "t": "Fachbegriffe in der Auseinandersetzung mit Texten und Medien verwenden"
+   }
+  },
+  "grobziel2": "Eine Rolle im Standbild gestalten und darüber sprechen",
+  "grobMeta2": {
+   "kb": "Sprechen",
+   "th": [
+    "methode",
+    "sozial"
+   ],
+   "quelle": {
+    "id": "th26-d-2",
+    "t": "Rollen im szenischen Spiel gestalten"
+   }
+  },
+  "kinderziel": "Heute finde ich heraus, was eine Figur sagt und was sie nur denkt.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit zwei Blasenkarten",
+     "mass": "sicher",
+     "inhalt": "Gesagtes und Gedachtes",
+     "op": "unterscheiden"
+    },
+    "kb": "Sich mit Texten und anderen Medien auseinandersetzen",
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "wählt zwischen Sprechblase und Denkblase",
+     "erw": "nimmt die Flüsterblase als dritte Möglichkeit dazu"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "im Standbild der Gruppe",
+     "mass": "mit passendem Gesicht und Körper",
+     "inhalt": "eine Lage, in der eine Figur anders spricht als denkt,",
+     "op": "darstellen"
+    },
+    "kb": "Sprechen",
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "hält eine Blase oder spielt das Gegenüber",
+     "erw": "spielt die Figur und zeigt mit dem Körper das Gedachte"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "in der Sprechblase und in der Denkblase",
+     "mass": "für andere verständlich",
+     "inhalt": "je ein Bildzeichen",
+     "op": "malen"
+    },
+    "kb": "Sich mit Texten und anderen Medien auseinandersetzen",
+    "th": [
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "malt ein lachendes oder trauriges Gesicht",
+     "erw": "malt ein eigenes Zeichen für die Flüsterblase oder schreibt ein Wort"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Raten der Standbilder",
+     "mass": "mit eigenen Worten",
+     "inhalt": "",
+     "op": "begründen",
+     "nach": "warum eine Figur etwas anderes sagt, als sie denkt"
+    },
+    "kb": "Sprechen",
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "sagt mit Satzanfang „Er denkt …“, was die Figur verbirgt",
+     "erw": "nennt einen Grund, warum die Figur das Gedachte nicht sagt"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Tom und der Spinat",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Kreisgespräch"
+    ],
+    "tz": [
+     1,
+     4
+    ],
+    "lehrer": "Legt das große Bild in die Mitte und wartet.\nFragt: „Was ist hier los?“\nFährt die runde Blase mit dem Finger nach: „Was kommt aus Toms Mund?“\nFährt die Wolke nach: „Und was ist in seinem Kopf?“\nFragt: „Mag Tom den Spinat? Woran siehst du das?“\nBenennt: „Sprechblase und Denkblase.“ Alle sprechen nach und zeichnen die Form in die Luft.",
+    "kinder": "Beschreiben: „Er hat Spinat.“ „Da ist ein Herz.“ „Da guckt einer eklig.“\nErklären: „Er sagt, er mag das. Aber er denkt igitt.“\nSprechen die beiden Wörter nach und malen Zacke und Wölkchen in die Luft.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Großes Bild: Tom und der Spinat"
+     },
+     {
+      "typ": "karten",
+      "ref": "k6",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Toms Bild widerspricht sich selbst: Herz am Mund, Ekel im Kopf. Ohne diesen Widerspruch gäbe es keinen Grund, zwei Blasenformen auseinanderzuhalten.",
+    "kommentarAp": "Niemand muss von sich erzählen, alle reden über Tom."
+   },
+   {
+    "phase": "Zeigespiel: laut oder leise im Kopf",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Vormachen",
+     "Lernspiel"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Gibt jedem Kind beide Zeigekarten.\nSpielt Runde 1 (Sätze für das Zeigespiel): spricht laut oder schaut nur stumm. „Zeigt mir die richtige Blase.“\nDreht um, Runde 2: hält eine Karte hoch. „Bei der Sprechblase ruft ihr Hallo. Bei der Denkblase Finger auf den Mund und Hallo nur denken.“\nLässt am Ende zwei Kinder die Karten führen.",
+    "kinder": "Halten die passende Karte hoch.\nRufen oder schweigen mit dem Finger auf dem Mund.\nZwei Kinder zeigen Karten, die anderen reagieren.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Zeigekarten: zwei Blasen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k7",
+      "name": "Sätze für das Zeigespiel"
+     }
+    ],
+    "kommentar": "Der Unterschied wird gehört und gespürt, bevor gemalt wird. Jedes Kind antwortet bei jedem Satz und die Lehrkraft sieht sofort, wer unsicher ist.",
+    "kommentarAp": "Das stumme Hallo sorgt für Lachen und gleich danach für Stille.",
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Legt nur die beiden Karten vor sich und hebt die passende hoch."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Führt in Runde 2 die Karten und denkt sich eine Geste zum Gedachten aus."
+     }
+    ]
+   },
+   {
+    "phase": "Standbilder bauen und Blasen bemalen",
+    "min": 12,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Rollenspiel",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Bildet 6 Vierergruppen. Je zwei Gruppen bekommen dieselbe Lage und hören sie vorgelesen.\nVerteilt Rollen: Figur, Sprechblasen-Kind, Denkblasen-Kind, Gegenüber.\nSagt: „Erst malt ihr die zwei Blasen. Ein Zeichen, kein Text. Dann baut ihr das Bild und bleibt stocksteif.“\nGeht zu jeder Gruppe und fragt leise die Figur: „Was sagst du? Was denkst du?“\nRuft nach 8 Minuten: „Jetzt proben. Zählt bis fünf und haltet still.“",
+    "kinder": "Sprechblasen-Kind und Figur malen die Sprechblase, Denkblasen-Kind und Gegenüber die Denkblase.\nStellen sich auf. Die Blasen halten zwei Kinder neben den Kopf der Figur.\nHalten das Bild fünf Zählzeiten still.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Drei Lagen zum Vorlesen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Große Blasen zum Bemalen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Flüsterblase zum Bemalen"
+     },
+     {
+      "typ": "frei",
+      "name": "Buntstifte"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Die Figur muss zwei Dinge zugleich zeigen, eine Blase für den Mund und eine für den Kopf. Weil zwei Gruppen dieselbe Lage haben, lässt sich später vergleichen.",
+    "kommentarAp": "Vier feste Rollen verhindern, dass ein Kind nur zusieht.",
+    "auftrag": [
+     "12 Minuten",
+     "Malt eure zwei Blasen und baut ein Standbild.",
+     "In der Vierergruppe mit festen Rollen",
+     "Zeichen an der Tafel, Lehrkraft liest die Lage noch einmal",
+     "Fertig, wenn zwei Blasen bemalt sind und das Bild fünf Zählzeiten steht.",
+     "Die Lehrkraft fragt die Figur, was sie sagt und was sie denkt.",
+     "Standbild zur Lage"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Malt in die Blase ein lachendes oder trauriges Gesicht und hält die Blase oder spielt das Gegenüber."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Spielt die Figur. Gruppen, die früher fertig sind, malen eine Flüsterblase: Was flüstert die Figur zur Freundin?"
+     }
+    ]
+   },
+   {
+    "phase": "Fotowand: Wir raten",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Präsentation",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     2,
+     4
+    ],
+    "lehrer": "Ruft die Gruppen nacheinander nach vorn. Die Blasen sind zuerst hinter dem Rücken.\nFragt: „Was sagt die Figur wohl? Was denkt sie?“\nLässt die Blasen zeigen: „Habt ihr es erraten?“\nFotografiert das Standbild mit Blasen (nur Kinder mit Fotoerlaubnis, sonst nur die Blasen).\nBeim zweiten Bild zu einer Lage: „Was ist gleich, was anders?“\nFragt: „Warum sagt die Figur nicht, was sie denkt?“",
+    "kinder": "Raten: „Er sagt danke.“ „Er denkt, das ist doof.“\nVergleichen die Blasen mit der Vermutung.\nBegründen: „Er will Oma nicht traurig machen.“ „Er will nicht ängstlich aussehen.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Kamera oder Schultablet"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Große Blasen zum Bemalen"
+     }
+    ],
+    "kommentar": "Erst raten, dann die Blasen sehen: So wird sichtbar, dass Gesicht und Körper das Gedachte verraten können.",
+    "kommentarAp": "Jede Gruppe bekommt ihren Auftritt und Applaus, auch wenn das Raten danebenging."
+   },
+   {
+    "phase": "Reflexion: Welche Blase brauche ich?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     1,
+     4
+    ],
+    "lehrer": "Zeigt noch einmal Tom: „Was würde fehlen ohne die Wolke?“\nLiest die Schlusssätze A bis C. Die Kinder zeigen die passende Karte.\nSagt mit allen den Merksatz: „Rund: Ich sage es. Wolke: Ich denke es.“\nDaumenprobe: „Ich finde im Comic die Denkblase.“\nKündigt an: „Eure Fotos hänge ich an die Wand. Schaut beim nächsten Comic nach den Wölkchen.“",
+    "kinder": "Sagen: „Dann denkt man, er mag Spinat.“\nZeigen bei jedem Satz eine Karte.\nSprechen den Merksatz mit den Gesten.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Großes Bild: Tom und der Spinat"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Zeigekarten: zwei Blasen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k7",
+      "name": "Sätze für das Zeigespiel"
+     }
+    ],
+    "kommentar": "Die drei Sätze prüfen jedes Kind einzeln ohne Lesen.",
+    "kommentarAp": "Der Merksatz mit Gesten ist ein ruhiger, gemeinsamer Abschluss."
+   }
+  ],
+  "material": "Je Gruppe (6 Gruppen): Buntstifte oder dicke Filzstifte\nLehrkraft: Kamera oder Schultablet\nFür die Lagen nach Wunsch: ein Paar Socken in Geschenkpapier, ein paar Bauklötze",
+  "notizen": "Organisation\n– Sechs Vierergruppen, je zwei mit derselben Lage. Rollen vorab festlegen.\n– Lesen ist an keiner Stelle nötig, alle Lagen werden vorgelesen.\n– Kinder ohne Fotoerlaubnis spielen mit, werden aber nicht fotografiert.\nErwartete Ergebnisse\n– Blasen mit einfachen Zeichen, zum Beispiel Herz oder Lachgesicht außen, Fragezeichen oder Trauergesicht im Kopf.\nPlan B\n– Ohne Kamera zeichnet die Lehrkraft Strichfiguren an die Tafel und hängt die Blasen der Gruppen dazu.\n– Frühe Gruppen bemalen die Flüsterblase.\n– Wird die Zeit knapp, spielt jede Lage nur eine Gruppe vor, die zweite hängt ihre Blasen daneben.",
+  "sachanalyse": "Comics und Sprechblasen\n– Comics gehören zu den visuell-erzählenden Texten, die mit Bildern und Wörtern zugleich arbeiten [[lpdlsa26 20]]\n– Beim Lesen wird gedeutet, was Bild und Schrift gemeinsam über die Geschichte verraten [[kmkdp22 18]]\n– Eine Geschichte kann auch in anderen Medien erzählt und damit verglichen werden [[kmkdp22 19]]\n– Bilderbücher sind wie Comics auf Bild und Text angewiesen [[lpdlsa26 20]]\nGesagtes und Gedachtes\n– Sprechblasen und Panels sind Mittel des Comics, die auch Bilderbücher übernehmen [[staiger22 3–4]]\n– Sprache eignet sich besonders für Gedanken, Bilder zeigen Konkretes [[staiger22 16–17]]\n– Mimik und Gestik im Bild und die Figurenrede können sich ergänzen oder widersprechen [[staiger22 7]]\n– Szenen lassen sich als Standbild oder Pantomime nachspielen [[eder17 26]]",
+  "lernvoraussetzungen": "Die Kinder kennen Figuren aus Bildergeschichten oder Comics und wissen, dass man etwas denken kann, ohne es zu sagen. Lesen ist nicht nötig. Arbeiten in Vierergruppen mit Rollen ist angebahnt.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Gesichtsausdrücke wie froh und traurig deuten",
+     "kb": "sach",
+     "tz": [
+      2,
+      3
+     ]
+    },
+    {
+     "t": "in der Gruppe eine zugeteilte Rolle übernehmen",
+     "kb": "selbst",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "eine Karte als Antwort hochhalten",
+     "kb": "methode",
+     "tz": [
+      1
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Die Wolke ist eine zweite Stimme, die alle hören."
+    },
+    {
+     "t": "Was in der Sprechblase steht, ist immer wahr."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Zeigekarten statt Sprechen für zurückhaltende Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Flüsterblase und Begründung für Kinder, die schnell sicher sind",
+     "art": "diff"
+    },
+    {
+     "t": "Sprechblase, Denkblase, sagen, denken mit Geste einführen",
+     "art": "sprache"
+    },
+    {
+     "t": "Lagen und Rollen vorab festlegen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können mit zwei Blasenkarten sicher Gesagtes und Gedachtes unterscheiden.",
+   "Die Schülerinnen und Schüler können im Standbild der Gruppe mit passendem Gesicht und Körper eine Lage, in der eine Figur anders spricht als denkt, darstellen.",
+   "Die Schülerinnen und Schüler können in der Sprechblase und in der Denkblase für andere verständlich je ein Bildzeichen malen.",
+   "Die Schülerinnen und Schüler können beim Raten der Standbilder mit eigenen Worten begründen, warum eine Figur etwas anderes sagt, als sie denkt."
+  ],
+  "vorher": [
+   {
+    "t": "Fotoerlaubnis der Eltern prüfen. Kinder ohne Erlaubnis übernehmen eine Rolle, die nicht fotografiert wird.",
+    "tage": 14
+   },
+   {
+    "t": "Großes Bild, Zeigekarten und Blasen drucken und ausschneiden",
+    "tage": 1
+   },
+   {
+    "t": "Kamera oder Tablet laden",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Großes Bild: Tom und der Spinat",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 360 225' width='360' height='225'><path fill='none' stroke='%23222' stroke-width='3' stroke-linejoin='round' stroke-linecap='round' d='M60 8 H180 Q192 8 192 20 V45 Q192 58 180 58 H165 L172 92 L140 58 H60 Q48 58 48 45 V20 Q48 8 60 8 Z'/><path fill='%23d33' d='M118 45 C100 30 95 15 108 12 C114 11 117 15 118 18 C119 15 122 11 128 12 C141 15 136 30 118 45 Z'/><path fill='none' stroke='%23222' stroke-width='3' stroke-linejoin='round' stroke-linecap='round' d='M248 8 Q270 -2 292 8 Q326 8 322 34 Q340 66 300 70 Q285 82 262 70 Q232 76 238 50 Q222 20 248 8 Z'/><circle fill='none' stroke='%23222' stroke-width='3' stroke-linejoin='round' stroke-linecap='round' cx='244' cy='86' r='6'/><circle fill='none' stroke='%23222' stroke-width='3' stroke-linejoin='round' stroke-linecap='round' cx='232' cy='100' r='4'/><circle fill='none' stroke='%23222' stroke-width='3' stroke-linejoin='round' stroke-linecap='round' cx='282' cy='40' r='26'/><path fill='none' stroke='%23222' stroke-width='3' stroke-linejoin='round' stroke-linecap='round' d='M269 30 l8 6 M295 30 l-8 6 M268 54 q7 -8 14 0 t14 0'/><path fill='%233a3' d='M278 52 h10 v12 q-5 6 -10 0 z'/><circle fill='none' stroke='%23222' stroke-width='3' stroke-linejoin='round' stroke-linecap='round' cx='185' cy='128' r='32'/><path fill='none' stroke='%23222' stroke-width='3' stroke-linejoin='round' stroke-linecap='round' d='M172 120 v2 M198 120 v2 M170 138 q15 14 30 0 M165 102 q20 -20 45 2'/><path fill='none' stroke='%23222' stroke-width='3' stroke-linejoin='round' stroke-linecap='round' d='M185 160 V205 M185 172 L140 196 M185 172 L232 192'/><path fill='none' stroke='%23222' stroke-width='3' stroke-linejoin='round' stroke-linecap='round' d='M40 215 H320'/><ellipse fill='none' stroke='%23222' stroke-width='3' stroke-linejoin='round' stroke-linecap='round' cx='118' cy='206' rx='46' ry='9'/><path fill='%233a3' d='M88 204 q8 -22 24 -12 q10 -16 24 -2 q18 -2 14 14 z'/><path fill='none' stroke='%23222' stroke-width='3' stroke-linejoin='round' stroke-linecap='round' d='M232 192 l26 -20 m-4 -4 l8 8'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Zeigekarten: zwei Blasen",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 24,
+    "liste": [
+     {
+      "v": "",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 150' width='200' height='150'><path fill='none' stroke='%23222' stroke-width='3' stroke-linejoin='round' stroke-linecap='round' d='M30 15 H170 Q190 15 190 35 V85 Q190 105 170 105 H80 L45 135 L55 105 H30 Q10 105 10 85 V35 Q10 15 30 15 Z'/></svg>"
+     },
+     {
+      "v": "",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 150' width='200' height='150'><path fill='none' stroke='%23222' stroke-width='3' stroke-linejoin='round' stroke-linecap='round' d='M50 30 Q70 5 100 20 Q135 5 155 30 Q192 35 182 65 Q195 95 155 98 Q140 120 105 105 Q75 122 55 100 Q15 102 22 70 Q8 40 50 30 Z'/><circle fill='none' stroke='%23222' stroke-width='3' stroke-linejoin='round' stroke-linecap='round' cx='55' cy='122' r='9'/><circle fill='none' stroke='%23222' stroke-width='3' stroke-linejoin='round' stroke-linecap='round' cx='36' cy='137' r='5'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Große Blasen zum Bemalen",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 150' width='200' height='150'><path fill='none' stroke='%23222' stroke-width='3' stroke-linejoin='round' stroke-linecap='round' d='M30 15 H170 Q190 15 190 35 V85 Q190 105 170 105 H80 L45 135 L55 105 H30 Q10 105 10 85 V35 Q10 15 30 15 Z'/></svg>"
+     },
+     {
+      "v": "",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 150' width='200' height='150'><path fill='none' stroke='%23222' stroke-width='3' stroke-linejoin='round' stroke-linecap='round' d='M50 30 Q70 5 100 20 Q135 5 155 30 Q192 35 182 65 Q195 95 155 98 Q140 120 105 105 Q75 122 55 100 Q15 102 22 70 Q8 40 50 30 Z'/><circle fill='none' stroke='%23222' stroke-width='3' stroke-linejoin='round' stroke-linecap='round' cx='55' cy='122' r='9'/><circle fill='none' stroke='%23222' stroke-width='3' stroke-linejoin='round' stroke-linecap='round' cx='36' cy='137' r='5'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Flüsterblase zum Bemalen",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "erw",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 150' width='200' height='150'><path fill='none' stroke='%23222' stroke-width='3' stroke-linejoin='round' stroke-linecap='round' stroke-dasharray='10 9' d='M30 15 H170 Q190 15 190 35 V85 Q190 105 170 105 H80 L45 135 L55 105 H30 Q10 105 10 85 V35 Q10 15 30 15 Z'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k5",
+    "name": "Drei Lagen zum Vorlesen",
+    "art": "text",
+    "text": "Lage 1: Das Geschenk\nDu packst ein Geschenk aus. Darin sind Socken. Oma strahlt.\nDu sagst: „Danke, toll!“\nDu denkst: „Och, nur Socken.“\n\nLage 2: Der Sprung\nDu stehst am Beckenrand. Alle schauen zu.\nDu sagst: „Kinderleicht!“\nDu denkst: „Hilfe, ist das hoch!“\n\nLage 3: Der Turm\nDein Freund stößt aus Versehen deinen Klötzeturm um.\nDu sagst: „Macht nichts.“\nDu denkst: „So ein Mist!“"
+   },
+   {
+    "id": "k6",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "(links eine große Sprechblase, rechts eine große Denkblase, darunter Toms Bild)\n\nSprechblase: Das sage ich. Alle hören es.\nDenkblase: Das denke ich. Keiner hört es.\nGestrichelte Blase: Das flüstere ich."
+   },
+   {
+    "id": "k7",
+    "name": "Sätze für das Zeigespiel",
+    "art": "text",
+    "text": "Runde 1 (Lehrkraft spielt, Kinder zeigen die Karte):\n1. laut: „Guten Morgen!“\n2. stumm, Hand am Kinn, ratlos schauen\n3. laut: „Wer hat meine Brille?“\n4. stumm, Bauch reiben, hungrig schauen\n5. laut: „Komm her!“\n6. stumm, gähnen und auf die Uhr schauen\nRunde 2 (Lehrkraft zeigt die Karte, Kinder spielen „Hallo“): Sprechblase, Denkblase, Denkblase, Sprechblase, Denkblase, Sprechblase\nSchlusssätze:\nA „Ich will ein Eis!“, ruft Mia. (Sprechblase)\nB Ben sitzt still und überlegt: Wo ist mein Ball? (Denkblase)\nC „Stopp!“, schreit Ali. (Sprechblase)"
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Wenn beides zusammenpasst",
+   "min": 5,
+   "soz": [
+    "pa"
+   ],
+   "ort": "Sitzkreis",
+   "methoden": [
+    "Rollenspiel",
+    "Think-Pair-Share"
+   ],
+   "tz": [
+    1,
+    4
+   ],
+   "lehrer": "Zeigt noch einmal Tom: „Oma fragt: Schmeckt es? Was kann Tom sagen, damit es ehrlich ist und trotzdem nett?“\nSagt: „Spielt es zu zweit. Erst mit der Sprechblase sprechen, dann mit der Denkblase flüstern, was Tom denkt.“\nFragt: „Passen eure zwei Blasen zusammen?“",
+   "kinder": "Probieren zu zweit, zum Beispiel: Sagen „Ich mag lieber Möhren.“ Denken „Spinat ist nicht meins.“\nHalten beim Sprechen die passende Karte hoch.\nEntscheiden: „Jetzt sagt er, was er denkt.“",
+   "medien": [
+    {
+     "typ": "karten",
+     "ref": "k1",
+     "name": "Großes Bild: Tom"
+    },
+    {
+     "typ": "karten",
+     "ref": "k2",
+     "name": "Zeigekarten"
+    }
+   ],
+   "kommentar": "Sonst bleibt leicht hängen, Gedachtes sei immer das Gegenteil des Gesagten. Die Reserve zeigt, dass beides auch übereinstimmen kann. Sie lohnt sich, wenn das Raten an der Fotowand schnell ging."
+  },
+  "dida": {
+   "exemplar": "Sprechblase und Denkblase stehen für das, was Comics dem Alltag voraushaben: Man sieht, was jemand nur denkt. An diesem einen Zeichenpaar erfahren die Kinder, dass die Form eines Bildzeichens Bedeutung trägt. So funktionieren auch Flüsterblase, Zacken und Bewegungsstriche.",
+   "gegenwart": "Kinder der ersten Klasse kennen Blasen aus Bilderheften und Büchern, lesen den Text darin aber oft noch nicht. Die Form können sie sofort deuten. Dass man höflich etwas anderes sagt, als man denkt, haben viele selbst erlebt, etwa bei einem Geschenk.",
+   "zukunft": "Wer weiß, dass eine Figur innen anders sein kann als außen, versteht später Gefühle und Absichten in Geschichten. Die Frage „Sagt sie das oder denkt sie das?“ hilft beim Lesen wörtlicher Rede und beim eigenen Erzählen.",
+   "struktur": "Drei Dinge gehören zusammen: die Figur mit Gesicht und Körper, das Gesagte mit einem Zeiger zum Mund und das Gedachte mit Wölkchen zum Kopf. Gesagtes hören die anderen Figuren, Gedachtes nur die Leserin. Stimmen beide nicht überein, entsteht Spannung.",
+   "zugang": "Ein Kind mit Spinat, ein Herz aus dem Mund und ein angeekeltes Gesicht in der Wolke: Der Widerspruch ist ohne ein Wort zu sehen und zum Lachen. Das stumme Hallo im Zeigespiel macht den Unterschied zwischen laut und nur im Kopf körperlich spürbar.",
+   "reduktion": "Behandelt werden nur Sprechblase und Denkblase, die Flüsterblase kommt für Schnelle dazu. Schrift in den Blasen wird durch Bildzeichen ersetzt. Panelfolge, Geräuschwörter und Leserichtung bleiben weg. Dass Denken keine zweite Stimme ist, wird vereinfacht als „keiner hört es“ gesagt, und das stimmt für die Figuren der Geschichte.",
+   "methodik": "Erst zeigen alle mit Karten, dann bauen Gruppen Standbilder: So hat jedes Kind das Unterscheiden geübt, bevor es eine Rolle spielt. Das Standbild hält den Moment an wie ein Comicbild. Ein Ausmalblatt mit Blasen läge näher, zeigte aber nicht, dass Gesicht und Körper das Gedachte verraten.",
+   "diff": "Alle zeigen Karten, stehen im Standbild oder halten eine Blase und raten mit. Basis malt ein lachendes oder trauriges Gesicht und wählt zwischen zwei Blasen. Erweitert spielt die Figur, ergänzt die Flüsterblase und nennt einen Grund fürs Verschweigen. Wer im Zeigespiel sicher und vor den anderen zeigt, bekommt die Figur.",
+   "schwierig": "Kinder halten die Denkblase für leises Sprechen: die Flüsterblase daneben zeigen und fragen, wer das hören kann. In der Gruppe will jedes die Figur sein: Rollen vorher festlegen und auf den zweiten Durchgang der Lage verweisen. „Lügt Tom?“: Manchmal behält man etwas für sich, um nett zu sein, niemand muss Beispiele erzählen."
+  }
+ },
+ "blaetter": [],
+ "quellenThemen": [
+  "deutsch/bilderbuch"
+ ]
+}

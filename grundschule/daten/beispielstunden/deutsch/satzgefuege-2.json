@@ -1,7 +1,7 @@
 {
  "thema": "deutsch/satzgefuege",
  "titel": "Regenpause: Raus, obwohl es gießt?",
- "kurz": "In einem Streitgespräch zur Regenpause argumentieren die Kinder mit weil, obwohl, damit und wenn und beschließen eine Klassenregel.",
+ "kurz": "Im Streitgespräch zur Regenpause argumentieren die Kinder mit weil, obwohl, damit und wenn und einigen sich auf eine Regel.",
  "klasse": "4",
  "dauer": 45,
  "funktion": "Übung",
@@ -18,15 +18,15 @@
     "t": "grundlegende sprachliche Strukturen erkennen, anwenden und begründen"
    }
   },
-  "grobziel2": "Eine Meinung im Streitgespräch in Standardsprache vortragen",
+  "grobziel2": "Im Streitgespräch eine Meinung begründet vortragen und an Beiträge der Gegenseite anknüpfen",
   "grobMeta2": {
    "th": [
     "sozial"
    ],
    "kb": "Sprechen",
    "quelle": {
-    "id": "kmk-d-su2",
-    "t": "nutzen die Konventionen der gesprochenen Standardsprache für die Gestaltung ihrer Äußerungen"
+    "id": "th26-d-3",
+    "t": "an Gesprächsbeiträge anderer anknüpfen"
    }
   },
   "kinderziel": "Heute streiten wir mit Sätzen, ob wir bei Regen rausgehen.",
@@ -46,7 +46,7 @@
     "kb": "Sprache und Sprachgebrauch untersuchen",
     "diff": {
      "an": true,
-     "basis": "mit weil (Grund) und wenn (Bedingung) und zwei Bildkarten dazu",
+     "basis": "mit weil (Grund) und wenn (Bedingung) an den Basisstreifen",
      "erw": "zusätzlich mit obwohl (Gegengrund), damit (Zweck) und falls"
     }
    },
@@ -66,14 +66,14 @@
     "kb": "Sprechen",
     "diff": {
      "an": true,
-     "basis": "mit Satzanfängen und dem Verbkärtchen, das ans Ende gelegt wird",
+     "basis": "mit einem Satzstreifen, auf dem nur das letzte Wort fehlt, und dem passenden Verbkärtchen",
      "erw": "mit dem Nebensatz vorn oder eingeschoben und mit obwohl gegen ein Argument"
     }
    },
    {
     "teile": {
      "subj": "Die Schülerinnen und Schüler",
-     "bed": "beim Anschreiben der stärksten Sätze",
+     "bed": "an vorbereiteten Sätzen zur Pause",
      "mass": "richtig",
      "inhalt": "das Komma zwischen Haupt- und Nebensatz",
      "op": "setzen"
@@ -127,12 +127,12 @@
     "tz": [
      1
     ],
-    "lehrer": "Schreibt zwei Sätze an die Tafel und deckt ein Regenbild daneben auf: „Wir gehen raus, weil es regnet.“ und „Wir gehen raus, obwohl es regnet.“\nFragt: „Was ändert sich, wenn nur ein Wort anders ist?“\nSammelt und stellt die Streitfrage: „Raus oder drin, wenn es gießt?“\nVerteilt die Gruppen: 3 Gruppen „raus“, 3 Gruppen „drin“.",
-    "kinder": "Lesen beide Sätze.\nAntworten: „Bei weil ist der Regen der Grund, bei obwohl ist er ein Hindernis.“\nFreuen sich oder murren über ihre Seite.\nMerken: Man darf auch eine Seite vertreten, die man selbst nicht gut findet.",
+    "lehrer": "Schreibt an und zeigt das Regenbild: „Wir gehen raus, weil es regnet.“ und „Wir gehen raus, obwohl es regnet.“\nFragt: „Nur ein Wort ist anders. Was ändert sich für den Regen?“\nSammelt und stellt die Streitfrage: „Es gießt. Raus oder drin?“\nTeilt sechs Gruppen ein: drei für „raus“, drei für „drin“. „Ihr vertretet eure Seite, auch wenn ihr privat anders denkt.“",
+    "kinder": "Lesen beide Sätze.\nAntworten: „Bei weil wollen sie wegen des Regens raus. Bei obwohl stört der Regen, sie gehen trotzdem.“\nMurren oder freuen sich über ihre Seite.",
     "medien": [
      {
       "typ": "frei",
-      "name": "Tafel mit den zwei Sätzen, ein Regenbild"
+      "name": "Tafel mit den zwei Sätzen, 1 Regenbild"
      }
     ],
     "kommentar": "Zwei fast gleiche Sätze zeigen, dass das Bindewort die Bedeutung bestimmt. Die Streitfrage aus dem Schulalltag gibt jedem Argument ein Ziel.",
@@ -152,16 +152,27 @@
      1,
      2
     ],
-    "lehrer": "Gibt jeder Gruppe 4 Bindewortkarten und 4 Satzstreifen: „Jedes Kind hat ein anderes Wort und schreibt damit ein Argument für eure Seite.“\nZeigt an einem Beispiel: „Wir bleiben drin, damit niemand ausrutscht.“ und unterstreicht das Verb am Ende.\nGeht herum, fragt: „Wo steht das Verb? Welches Wort gibt an, was folgt?“\nGibt Basis-Kindern das Verbkärtchen: Es wird im Satz ans Ende gelegt.",
-    "kinder": "Nehmen je eine Karte: weil, obwohl, damit, wenn. Basis-Kinder bekommen weil oder wenn.\nSchreiben ein Argument, zum Beispiel „Wir gehen raus, damit wir frische Luft bekommen.“\nLesen der Gruppe vor und prüfen gemeinsam das Verb am Ende.\nBasis-Kinder schreiben mit weil oder wenn, Erweiterte nehmen zusätzlich falls und stellen den Nebensatz voran.",
+    "lehrer": "Gibt jeder Gruppe die Bindewortkarten und vier Streifen: „Jedes Kind hat ein anderes Wort und schreibt damit ein Argument für eure Seite.“\nZeigt an einem Beispiel: „Wir bleiben drin, damit niemand ausrutscht.“ und unterstreicht „ausrutscht“.\nErklärt obwohl: „Nenne, was gegen deine Seite spricht, und bleib trotzdem dabei.“\nGeht herum und fragt: „Wo steht das Verb? Was verrät dein Bindewort?“",
+    "kinder": "Ziehen je eine Karte: weil, obwohl, damit, wenn.\nSchreiben ein Argument, zum Beispiel: „Wir gehen raus, obwohl wir nass werden.“\nLesen reihum vor, die Gruppe zeigt auf das Verb und prüft das Komma.",
     "medien": [
      {
-      "typ": "frei",
-      "name": "je Gruppe 4 Bindewortkarten, 4 Satzstreifen, 1 Karte falls"
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Bindewortkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Basisstreifen und Verbkärtchen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Satzanfänge"
      },
      {
       "typ": "frei",
-      "name": "Verbkärtchen für die Basis"
+      "name": "je Gruppe 5 leere Satzstreifen und 2 dicke Stifte"
      },
      {
       "typ": "werkz",
@@ -175,10 +186,20 @@
      "9 Minuten",
      "Schreibt je ein Argument mit eurem Bindewort.",
      "In der Vierergruppe, jedes Kind mit eigenem Wort",
-     "Satzanfänge an der Tafel, Verbkärtchen",
-     "Fertig, wenn vier Sätze mit Verb am Ende auf den Streifen stehen.",
+     "Satzanfänge, Basisstreifen",
+     "Fertig, wenn vier Sätze auf den Streifen stehen.",
      "Lest reihum, die Gruppe zeigt auf das Verb.",
      "Vier Satzstreifen"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Hat weil oder wenn. Bekommt statt des leeren Streifens einen Basisstreifen und legt das passende Verbkärtchen ans Ende, dann schreibt es das Wort dazu."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Nimmt zusätzlich die Karte falls oder stellt den eigenen Nebensatz nach vorn und schreibt beide Fassungen."
+     }
     ]
    },
    {
@@ -195,24 +216,29 @@
     "tz": [
      2
     ],
-    "lehrer": "Setzt „raus“ und „drin“ gegenüber und bestimmt: „Die Seite, die zuhört, ist das Schiedsgericht: Steht im Teil mit dem Bindewort das Verb am Ende? Daumen hoch oder quer.“\nRuft abwechselnd eine Seite auf, je ein Kind spricht und hält seine Karte hoch.\nHilft bei einem Daumen quer: „Sag es noch einmal und hör, welches Wort den Teil mit dem Bindewort abschließt.“\nLädt ab der zweiten Runde zu Kontern mit obwohl ein.",
-    "kinder": "Heben ihre Karte und sprechen ihr Argument.\nDie Gegenseite zeigt den Daumen und nennt das Verb am Ende des Nebensatzes.\nVerbessern, wenn nötig, ihren Satz.\nErweiterte kontern: „Obwohl wir nass werden, gehen wir raus.“",
+    "lehrer": "Setzt „raus“ und „drin“ gegenüber und hängt an die Tafel zwei Spalten.\nErklärt: „Wer spricht, hält seine Karte hoch und klebt den Streifen danach in seine Spalte. Die andere Seite prüft: Steht im Nebensatz das Verb am Ende? Daumen hoch oder quer.“\nRuft abwechselnd auf. Bei Daumen quer: „Sag es noch einmal. Welches Wort kommt zuletzt?“\nLädt ab der zweiten Hälfte ein: „Antwortet auf den Satz davor mit obwohl.“",
+    "kinder": "Sprechen ihr Argument und hängen den Streifen an.\nDie Gegenseite zeigt den Daumen und nennt das Verb am Ende.\nVerbessern, wenn nötig.\nKontern: „Obwohl ihr Jacken habt, werden eure Schuhe nass.“",
     "medien": [
      {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Bindewortkarten"
+     },
+     {
       "typ": "frei",
-      "name": "die Bindewortkarten und Satzstreifen der Gruppen"
+      "name": "Satzstreifen der Gruppen, Klebestreifen, Gong"
      }
     ],
-    "kommentar": "Das Verb am Ende wird hörbar geprüft, so bleibt das Schiedsgericht beschäftigt. Beim Kontern mit obwohl verlangt die Sache den Gegengrund.",
+    "kommentar": "Das Verb am Ende wird hörbar geprüft, dadurch hat die zuhörende Seite eine Aufgabe. Die Streifen wandern gleich an die Tafel, so entsteht die Argumentwand ohne Wartezeit.",
     "kommentarAp": "Jede Gruppe spricht abwechselnd, niemand muss länger als einen Satz sprechen. Ein gemeinsamer Ruhezeichen-Gong sorgt für Ordnung.",
     "auftrag": [
      "12 Minuten",
-     "Trage dein Argument vor und hör auf die andere Seite.",
-     "Zwei Seiten im Halbkreis, die andere Seite prüft",
+     "Trage dein Argument vor und prüfe die andere Seite.",
+     "Zwei Seiten im Halbkreis",
      "Karte mit dem Bindewort",
      "Fertig, wenn jedes Kind einmal gesprochen hat.",
      "Die Gegenseite prüft mit dem Daumen.",
-     "Satzstreifen"
+     "Argumentwand"
     ]
    },
    {
@@ -231,28 +257,44 @@
      3,
      4
     ],
-    "lehrer": "Wählt mit der Klasse je zwei starke Streifen aus jeder Seite und hängt sie in eine Tabelle: „dafür raus“, „dafür drin“.\nSchreibt die vier Sätze ohne Komma noch einmal groß an die Tafel.\nLässt die Kinder mit Kreide das Komma setzen: „Wo endet der erste Teil?“\nStellt die Frage: „Welche Regel passt für beide Seiten? Beginnt mit wenn oder falls.“\nSchreibt die Regel an und lässt sie ins Heft übertragen.",
-    "kinder": "Wählen starke Streifen und begründen die Wahl.\nSetzen Kommas vor weil, obwohl, damit und nach einem vorangestellten Nebensatz.\nSchlagen Regeln vor: „Wenn es nur leicht regnet, gehen wir mit Jacke raus.“, „Falls es gewittert, bleiben wir drin.“\nSchreiben die Regel und einen eigenen Grund ins Heft.",
+    "lehrer": "Deckt die vorbereiteten Tafelsätze ohne Komma auf und gibt Kindern die Kreide: „Wo endet der eine Teil, wo beginnt der andere?“ Beim letzten Satz: „Hier steckt der Nebensatz in der Mitte.“\nVergleicht mit zwei Streifen von der Argumentwand.\nFragt: „Welche Regel passt für beide Seiten? Beginnt mit wenn oder falls.“\nSammelt Vorschläge, lässt abstimmen und schreibt die Regel an.",
+    "kinder": "Setzen die Kommas und begründen: „Vor weil“, „nach ‚regnet‘, weil der Nebensatz vorn steht“.\nSchlagen vor: „Wenn es nur leicht regnet, gehen wir mit Jacke raus.“ „Falls es gewittert, bleiben wir drin.“\nSchreiben die Regel und darunter „Ich finde das gut, weil …“ ins Heft.",
     "medien": [
      {
-      "typ": "frei",
-      "name": "Tafel mit der Argumentwand, Kreide, Klebestreifen"
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Tafelsätze ohne Komma"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Tafelbild und Lösungen"
      },
      {
       "typ": "frei",
-      "name": "Hefte"
+      "name": "Kreide, je Kind Heft"
      }
     ],
-    "kommentar": "Das Komma wird an selbst gesprochenen Sätzen gesetzt. Die Regel macht aus dem Streit eine gemeinsame Vereinbarung und braucht wenn und falls.",
+    "kommentar": "Vorbereitete Sätze sorgen dafür, dass hinten, vorn und in der Mitte stehende Nebensätze sicher vorkommen. Die Regel braucht wenn oder falls und muss beiden Seiten gerecht werden.",
     "kommentarAp": "Die Kinder sehen, dass ihre Argumente gebraucht werden. Die Regel ist ein Vorschlag an die Schule, die Aufsicht entscheidet.",
     "auftrag": [
      "10 Minuten",
-     "Setzt Kommas und schreibt die Klassenregel mit einem Grund ins Heft.",
-     "Gemeinsam an der Tafel, dann mit dem Nachbarkind",
-     "Argumentwand",
-     "Fertig, wenn die Regel und ein Grund im Heft stehen.",
+     "Setzt die Kommas, findet die Regel und schreibt sie mit Grund ins Heft.",
+     "Gemeinsam an der Tafel, dann allein",
+     "Satzmuster „Wenn …, dann …“",
+     "Fertig, wenn Regel und Grund im Heft stehen.",
      "Das Nachbarkind prüft Komma und Verb.",
      "Heft"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Schreibt die Regel von der Tafel ab und ergänzt „Ich finde das gut, weil …“."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Ergänzt eine eigene Ausnahme, die mit „Falls“ beginnt, und setzt das Komma selbst."
+     }
     ]
    },
    {
@@ -270,21 +312,21 @@
      1,
      4
     ],
-    "lehrer": "Zeigt die zwei Sätze vom Anfang: „Welcher Satz passt jetzt besser zu unserer Regel?“\nVerteilt Zettel: „Schreibe einen Satz mit obwohl oder mit wenn über die Pause.“\nLiest drei Zettel vor und lässt die Klasse bei jedem sagen, ob Verb und Komma stimmen.",
+    "lehrer": "Zeigt die zwei Sätze vom Anfang: „Welcher passt zu unserer Regel für leichten Regen? Warum?“\nVerteilt Zettel: „Schreibe über die Pause einen Satz mit obwohl oder mit wenn.“\nSammelt ein, liest drei Sätze ohne Namen vor und lässt Verb und Komma prüfen.",
     "kinder": "Entscheiden: „obwohl“, weil der Regen ein Hindernis ist, und begründen.\nSchreiben ihren Satz, zum Beispiel „Wir spielen Fangen, obwohl der Boden nass ist.“\nPrüfen die vorgelesenen Sätze.",
     "medien": [
      {
       "typ": "frei",
-      "name": "je Kind ein Zettel"
+      "name": "24 Zettel"
      }
     ],
     "kommentar": "Der Zettel zeigt, ob jedes Kind das Bindewort passend wählt und das Verb ans Ende stellt.",
     "kommentarAp": "Vorlesen ohne Namen schützt alle, die noch unsicher sind."
    }
   ],
-  "material": "Tafelsätze „Wir gehen raus, weil es regnet.“ und „Wir gehen raus, obwohl es regnet.“, Bild mit Regen\n6 Gruppen, je: Bindewortkarten weil, obwohl, damit, wenn (A5, gelb) und 1 Karte falls, 5 Satzstreifen, dicker Stift\nBasis: je ein Streifen mit Satzanfang („Wir gehen raus, weil …“ oder „Wir bleiben drin, wenn …“) und Verbkärtchen zum Ans-Ende-Legen, 2 Bildkarten (Regenjacke, nasse Schuhe)\nErweitert: Karte falls, Auftragskarte „Stelle den Nebensatz nach vorn oder schiebe ihn ein. Kontere mit obwohl.“\nKlebestreifen, Kreide, je Kind Heft und Zettel, Timer, Gong",
-  "notizen": "Didaktischer Schwerpunkt\n– Das Bindewort bestimmt, was der Nebensatz sagt: Grund (weil), Gegengrund (obwohl), Zweck (damit), Bedingung (wenn, falls).\n– Die Verbstellung wird nicht neu entdeckt, sondern beim Argumentieren angewendet und gehört.\n\nSatzanfänge an der Tafel\n– Wir gehen raus, weil … · Wir gehen raus, obwohl … · Wir bleiben drin, damit … · Wenn …, bleiben wir drin.\n\nBeispiele für starke Argumente\n– raus: „Wir gehen raus, weil wir uns bewegen wollen.“ „Wir gehen raus, obwohl es gießt.“ „Wir gehen raus, damit wir frische Luft bekommen.“ „Wenn wir Gummistiefel tragen, gehen wir raus.“\n– drin: „Wir bleiben drin, weil unsere Schuhe nass werden.“ „Wir bleiben drin, obwohl wir gern toben.“ „Wir bleiben drin, damit niemand ausrutscht.“ „Falls es stärker regnet, bleiben wir drin.“\n– Sätze mit „weil es regnet“ für „raus“ klingen seltsam. Darüber kurz sprechen.\n\nTafelbild\n– Überschrift: Raus oder drin?\n– Spalten „raus“ und „drin“ mit den Streifen, darunter: weil = Grund, obwohl = Gegengrund, damit = Zweck, wenn/falls = Bedingung\n– Regel, zum Beispiel: „Wenn es nur leicht regnet, gehen wir mit Jacke raus. Falls es gewittert, bleiben wir drin.“\n\nDifferenzierung\n– Basis: weil und wenn, Satzanfang, Verbkärtchen.\n– Erweitert: falls, Nebensatz vorn oder eingeschoben, Konter mit obwohl.\n– Sprache: „gießt“ und „gewittert“ vorher klären. Kinder mit Deutsch als Zweitsprache sprechen ihren Satz zuerst in der Gruppe.\n\nWenn die Zeit knapp wird\n– Im Streitgespräch spricht jede Gruppe nur zweimal, die Regel wird mündlich beschlossen.\n\nOrganisation\n– Die Seiten wechseln nicht. Es geht um Sprache, nicht um Sieg.\n– Wer früher fertig ist, stellt seinen Satz um oder schreibt ein Gegenargument mit obwohl.",
-  "sachanalyse": "Zusammengesetzte Sätze\n– Ein zusammengesetzter Satz besteht aus zwei Hauptsätzen oder aus Hauptsatz und Nebensatz [[gsg 114]]\n– Ein Bindewort verknüpft den Nebensatz mit dem Hauptsatz, die Verbindung heißt Satzgefüge [[gsg 116]]\nWas Bindewörter sagen\n– Weil und da nennen den Grund oder die Ursache [[gsg 117–119]]\n– Obwohl und auch wenn nennen einen Gegengrund: warum trotzdem etwas geschieht [[gsg 117–119]]\n– Damit nennt den Zweck oder die Absicht [[gsg 117–119]]\n– Falls, wenn und sofern nennen eine Bedingung [[gsg 117–119]]\nStellung und Zeichen\n– Der Nebensatz kann hinter dem Hauptsatz, davor oder eingeschoben stehen, die Stellung hebt etwas hervor [[gsg 123]]\n– Haupt- und Nebensatz werden durch ein Komma getrennt [[gsg 123]]\n– Beim Erzählen oder Schreiben helfen bereitliegende Bindewortkarten, die Wörter zu verwenden [[sks 64]]",
+  "material": "1 Bild mit Regen\n6 Gruppen, je: 5 leere Papierstreifen und 2 dicke Stifte\nKlebestreifen, Kreide, Gong\nJe Kind Heft und 1 Zettel\nWerkzeug der App: Timer",
+  "notizen": "Plan B\n– Wird die Zeit knapp, spricht im Streitgespräch jede Gruppe nur zweimal und die Regel wird mündlich beschlossen.\n– Kippt das Gespräch in Lautstärke, lesen die Gruppen ihre Streifen nacheinander ohne Konter.\nErwartete Ergebnisse\n– raus: „Wir gehen raus, damit wir frische Luft bekommen.“ „Wenn wir Gummistiefel tragen, gehen wir raus.“\n– drin: „Wir bleiben drin, obwohl wir gern toben.“ „Falls es stärker regnet, bleiben wir drin.“\n– „Wir gehen raus, weil es regnet“ klingt seltsam. Kurz klären: Das passt nur, wenn jemand den Regen mag.\nOrganisation\n– Die Seiten werden nicht gewechselt. Es geht um die Sätze, nicht um den Sieg.\n– „gießt“ und „gewittert“ vorher klären.\nSicherheit\n– Bei Gewitter bleibt die Klasse drinnen. Die Regel ist ein Vorschlag, die Aufsicht entscheidet.",
+  "sachanalyse": "Zusammengesetzte Sätze\n– Ein zusammengesetzter Satz besteht aus zwei Hauptsätzen oder aus Hauptsatz und Nebensatz [[gsg 114]]\n– Ein Bindewort verknüpft den Nebensatz mit dem Hauptsatz, die Verbindung heißt Satzgefüge [[gsg 116]]\nWas Bindewörter sagen\n– Weil und da nennen den Grund oder die Ursache [[gsg 117–119]]\n– Obwohl und auch wenn nennen einen Gegengrund: warum trotzdem etwas geschieht [[gsg 117–119]]\n– Damit nennt den Zweck oder die Absicht [[gsg 117–119]]\n– Falls, wenn und sofern nennen eine Bedingung [[gsg 117–119]]\nStellung und Zeichen\n– Der Nebensatz kann hinter dem Hauptsatz, davor oder eingeschoben stehen, die Stellung hebt etwas hervor [[gsg 123]]\n– Haupt- und Nebensatz werden durch ein Komma getrennt [[gsg 123]]\n– Beim Erzählen oder Schreiben können Wortkarten mit den gewünschten Bindewörtern bereitliegen [[sks 64]]",
   "lernvoraussetzungen": "Die Kinder kennen weil-Sätze und wissen, dass im Nebensatz das Verb am Ende steht. Sie können ihre Meinung in einem Satz sagen. Arbeit in Vierergruppen und Melderegeln sind ihnen vertraut.",
   "lv": {
    "vw": [
@@ -345,7 +387,7 @@
      "art": "sprache"
     },
     {
-     "t": "Karten und Streifen vorher in Gruppenumschläge packen",
+     "t": "Karten und Streifen vorher je Gruppe in Umschläge packen",
      "art": "orga"
     }
    ],
@@ -355,8 +397,153 @@
   "ziele": [
    "Die Schülerinnen und Schüler können an Sätzen zur Regenpause zutreffend die Bedeutung der Bindewörter weil, obwohl, damit und wenn unterscheiden.",
    "Die Schülerinnen und Schüler können im Streitgespräch mit dem Verb am Ende des Nebensatzes ein Argument als Satzgefüge vortragen.",
-   "Die Schülerinnen und Schüler können beim Anschreiben der stärksten Sätze richtig das Komma zwischen Haupt- und Nebensatz setzen.",
+   "Die Schülerinnen und Schüler können an vorbereiteten Sätzen zur Pause richtig das Komma zwischen Haupt- und Nebensatz setzen.",
    "Die Schülerinnen und Schüler können für die Klassenregel nachvollziehbar begründen, warum die Regel mit „wenn“ oder „falls“ zu den Argumenten beider Seiten passt."
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Ein Einwand gegen unsere Regel",
+   "min": 5,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Unterrichtsgespräch"
+   ],
+   "tz": [
+    1,
+    4
+   ],
+   "lehrer": "Liest die Regel vor: „Stellt euch vor, jemand sagt: Obwohl es nur leicht regnet, will ich drin bleiben.“\nSagt: „Findet eine Ausnahme, die mit falls beginnt und auf diesen Einwand antwortet.“\nLässt zwei Paare vorlesen und fragt: „Ist die Ausnahme fair für beide Seiten?“",
+   "kinder": "Überlegen, wer einen guten Grund zum Drinbleiben haben könnte, ohne Namen zu nennen.\nFormulieren: „Falls jemand keine Jacke dabeihat, darf er mit einer Aufsicht drin bleiben.“\nPrüfen Verb und Komma und beurteilen die Ausnahme.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "Heft oder Zettel"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn die Regel früh im Heft steht. Ein Einwand zeigt, dass eine Regel Bedingungen braucht, und verlangt obwohl und falls in einem echten Zusammenhang."
+  },
+  "dida": {
+   "exemplar": "Am Regenstreit zeigt sich, was Bindewörter leisten: Aus demselben Sachverhalt wird ein Grund, ein Gegengrund, ein Zweck oder eine Bedingung. Wer diese vier Beziehungen an der Pause unterscheidet, kann sie beim Erklären in Sachunterricht und Mathematik ebenso wählen.",
+   "gegenwart": "Ob bei Regen Hofpause ist, betrifft die Kinder unmittelbar und wird an vielen Schulen kurzfristig entschieden. Sie haben dazu eine Meinung und hören oft nur „Weil es so ist“. In der Stunde bekommen ihre Gründe eine Form, mit der man Erwachsene ansprechen kann.",
+   "zukunft": "Schriftliche Stellungnahmen in Klasse 5 und 6 verlangen Argument, Gegenargument und Einschränkung. Genau diese drei Züge entsprechen weil, obwohl und wenn. Auch Klassenrat und Abstimmungen leben davon, auf den Beitrag davor zu antworten.",
+   "struktur": "Jedes Bindewort legt fest, wie der Nebensatz zum Hauptsatz steht. Die Form bleibt dabei gleich: Verb am Ende und Komma an der Grenze. Erst beides zusammen ergibt ein Argument: die richtige Beziehung und ein hörbar gebauter Satz.",
+   "zugang": "Zwei Sätze, die sich nur in einem Wort unterscheiden, erzeugen Widerspruch: Will jemand wegen des Regens hinaus? Die zugeteilte Seite macht daraus ein Spiel, in dem man jeden Grund ausprobieren darf. Die Antwort der Gegenseite gibt jedem Satz eine Wirkung.",
+   "reduktion": "Vier Bindewörter stehen im Mittelpunkt, falls nur für Schnelle. Die Namen der Beziehungen (Grund, Gegengrund, Zweck, Bedingung) werden genannt, die Begriffe Konjunktion und Satzgefüge nicht abgefragt. Dass gesprochen nach weil und obwohl auch eine andere Stellung vorkommt, wird nicht vertieft: Im Streit gilt die geschriebene Form, damit sie geübt wird.",
+   "methodik": "Erst wird geschrieben, dann gestritten: So hat beim Gespräch jedes Kind einen fertigen Satz und kann zuhören statt zu grübeln. Jedes Kind in der Gruppe hat ein anderes Wort, dadurch kommen alle vier Beziehungen sicher vor. Eine freie Diskussion wäre näher am Alltag, ließe aber offen, wer Nebensätze bildet.",
+   "diff": "Alle tragen ein Argument vor und prüfen die Gegenseite. Die Basis hat weil oder wenn, einen fast fertigen Streifen und ein Verbkärtchen. Erweitert nimmt falls, stellt Sätze um und kontert mit obwohl. Die Lehrkraft entscheidet beim Herumgehen: Wer nach drei Minuten keinen Satzanfang hat, bekommt den Basisstreifen.",
+   "schwierig": "Obwohl wird wie weil gebraucht: Die Lehrkraft fragt „Hilft das deiner Seite oder spricht es dagegen?“. Aus dem Streit wird ein Wortgefecht: Der Gong stoppt, und gesprochen wird nur mit hochgehaltener Karte. Nach vorangestelltem Nebensatz schreiben manche „…, wir bleiben drin“: Das Kind liest den Hauptsatz ab dem Komma und sucht zuerst das Verb."
+  },
+  "vorher": [
+   {
+    "t": "6 Sätze Bindewortkarten und die Basisstreifen mit Verbkärtchen drucken und schneiden",
+    "tage": 1
+   },
+   {
+    "t": "Je Gruppe einen Umschlag mit Karten und 5 leeren Papierstreifen (etwa 10 cm mal 60 cm) packen",
+    "tage": 1
+   },
+   {
+    "t": "Die vier Tafelsätze ohne Komma groß anschreiben und abdecken",
+    "tage": 0
+   },
+   {
+    "t": "Regenbild besorgen und zwei Anfangssätze anschreiben",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Bindewortkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "weil",
+      "r": ""
+     },
+     {
+      "v": "obwohl",
+      "r": ""
+     },
+     {
+      "v": "damit",
+      "r": ""
+     },
+     {
+      "v": "wenn",
+      "r": ""
+     },
+     {
+      "v": "falls",
+      "r": ""
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Basisstreifen und Verbkärtchen",
+    "art": "karten",
+    "gr": "streifen",
+    "stufe": "basis",
+    "saetze": 3,
+    "liste": [
+     {
+      "v": "Wir gehen raus, weil wir Bewegung …",
+      "r": ""
+     },
+     {
+      "v": "Wir gehen raus, wenn wir Jacken …",
+      "r": ""
+     },
+     {
+      "v": "Wir bleiben drin, weil die Schuhe nass …",
+      "r": ""
+     },
+     {
+      "v": "Wir bleiben drin, wenn es stark …",
+      "r": ""
+     },
+     {
+      "v": "brauchen",
+      "r": ""
+     },
+     {
+      "v": "tragen",
+      "r": ""
+     },
+     {
+      "v": "werden",
+      "r": ""
+     },
+     {
+      "v": "regnet",
+      "r": ""
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Satzanfänge",
+    "art": "text",
+    "text": "Wir gehen raus, weil …\nWir gehen raus, obwohl …\nWir bleiben drin, damit …\nWenn …, bleiben wir drin."
+   },
+   {
+    "id": "k4",
+    "name": "Tafelsätze ohne Komma",
+    "art": "text",
+    "text": "Wir bleiben drin damit niemand ausrutscht.\nWir gehen raus obwohl es regnet.\nWenn es stark regnet bleiben wir drin.\nWir wollen weil wir Bewegung brauchen nach draußen."
+   },
+   {
+    "id": "k5",
+    "name": "Tafelbild und Lösungen",
+    "art": "text",
+    "text": "Raus oder drin?\n     raus          drin\n  (Streifen)    (Streifen)\n\nweil = Grund        obwohl = Gegengrund\ndamit = Zweck       wenn, falls = Bedingung\n\nLösungen:\nWir bleiben drin, damit niemand ausrutscht.\nWir gehen raus, obwohl es regnet.\nWenn es stark regnet, bleiben wir drin.\nWir wollen, weil wir Bewegung brauchen, nach draußen.\n\nRegel, zum Beispiel:\nWenn es nur leicht regnet, gehen wir mit Jacke raus.\nFalls es gewittert, bleiben wir drin."
+   }
   ]
  },
  "blaetter": []

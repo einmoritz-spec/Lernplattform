@@ -1,0 +1,584 @@
+{
+ "thema": "deutsch/digital-schreiben",
+ "titel": "Der blinkende Strich: Sätze reparieren, ohne neu zu schreiben",
+ "kurz": "Erst spielen die Kinder einen Satz mit blinkender Lampe, dann reparieren sie zu zweit Sätze am Gerät und lassen einen Satz wachsen.",
+ "klasse": "2",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Mit einem digitalen Schreibgerät einen Satz an der richtigen Stelle ändern",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "kb": "Schreiben",
+   "quelle": {
+    "id": "th26-d-10",
+    "t": "erste Erfahrungen mit digitalen Schreibgeräten (z.B. Tastatur, Tablet, Smartpen) sammeln"
+   }
+  },
+  "grobziel2": "Sätze verändern und prüfen, wie sich ihre Bedeutung ändert",
+  "grobMeta2": {
+   "th": [
+    "sach"
+   ],
+   "kb": "Sprache und Sprachgebrauch untersuchen",
+   "quelle": {
+    "id": "th26-d-experimentieren",
+    "t": "Sätze umstellen und sprachliche Wirkungen entdecken"
+   }
+  },
+  "kinderziel": "Heute repariere ich Sätze, ohne sie neu zu schreiben.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "am Gerät",
+     "mass": "genau an der passenden Stelle",
+     "inhalt": "den blinkenden Strich",
+     "op": "setzen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "I",
+    "kb": "Schreiben",
+    "diff": {
+     "an": true,
+     "basis": "mit der Basiskarte, auf der die Stelle mit einem roten Strich markiert ist",
+     "erw": "anhand der Auftragskarte ohne markierte Stelle"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "in vorbereiteten Sätzen",
+     "mass": "ohne den Satz neu zu schreiben",
+     "inhalt": "falsche, fehlende und doppelte Wörter",
+     "op": "verbessern"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "kb": "Schreiben",
+    "diff": {
+     "an": true,
+     "basis": "durch Löschen und Einfügen ganzer Wörter an markierten Stellen",
+     "erw": "zusätzlich durch Ausschneiden und Einfügen zweier Wörter"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "nach einem Löschen am Gerät",
+     "mass": "sicher",
+     "inhalt": "die Zeile mit „Rückgängig“",
+     "op": "zurückholen"
+    },
+    "th": [
+     "methode",
+     "selbst"
+    ],
+    "ab": "I",
+    "kb": "Schreiben",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Partnerkind, das auf den Pfeil zeigt",
+     "erw": "und dem Partnerkind erklären, was der Pfeil macht"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Vorlesen der eigenen ersten und letzten Fassung",
+     "mass": "verständlich",
+     "inhalt": "die Veränderung der Bedeutung durch ein neues Wort",
+     "op": "beschreiben"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "kb": "Sprache und Sprachgebrauch untersuchen",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Jetzt weiß man auch …“",
+     "erw": "und begründen, an welcher Stelle das Wort passen muss"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Der lebende Satz",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Rollenspiel",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1,
+     4
+    ],
+    "lehrer": "Gibt fünf Kindern die Wortkarten „Der“, „Hund“, „frisst“, „die“, „Wurst.“ und stellt sie in eine Reihe. Ein sechstes Kind bekommt die Taschenlampe: „Du bist der blinkende Strich.“\n„Der Hund soll klein sein. Wo muss der Strich hin?“\nLässt das Kind mit „kleine“ genau dort einsteigen.\n„Nun soll ‚die‘ weg. Die Zurück-Taste nimmt immer weg, was links vom Strich steht. Am Gerät Buchstabe für Buchstabe, wir nehmen gleich das ganze Wort. Wo stellst du dich hin?“",
+    "kinder": "Lesen den Satz im Chor.\nSchicken den Strich zwischen „Der“ und „Hund“: „Da!“\nDer Satz rückt auseinander, „kleine“ passt hinein.\nStellen den Strich rechts neben „die“. Lesen „Der kleine Hund frisst Wurst.“ und merken: „Alles andere bleibt stehen.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Wortkarten für den lebenden Satz"
+     },
+     {
+      "typ": "frei",
+      "name": "1 Taschenlampe mit Blinkfunktion"
+     }
+    ],
+    "kommentar": "Der Körper macht sichtbar, was am Bildschirm winzig ist: Eingefügt und gelöscht wird nur dort, wo der Strich blinkt.",
+    "kommentarAp": "Alle sechs Rollen sind stumm lösbar. Die Zuschauenden geben die Befehle und sind so beteiligt."
+   },
+   {
+    "phase": "Erarbeitung: So kommt der Strich an seinen Platz",
+    "min": 5,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Kinositz",
+    "methoden": [
+     "Vormachen"
+    ],
+    "tz": [
+     1,
+     3
+    ],
+    "lehrer": "Zeigt am Beamer die Übungszeile „Die Sonne scheint.“\nKlickt vor „Sonne“ und tippt „helle“ mit Leertaste.\nMarkiert die Zeile mit dreimal Klicken, drückt die Zurück-Taste, dann „Rückgängig“.\nLässt ein Kind die Schritte ansagen.\nFragt: „Wohin musst du klicken, damit das neue Wort vor ‚Sonne‘ steht?“",
+    "kinder": "Schauen zu und sagen die Schritte mit: „Klicken, tippen, Leertaste.“\nRufen beim Verschwinden „Weg!“ und beim Zurückholen „Wieder da!“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Gerät mit Beamer"
+     }
+    ],
+    "kommentar": "Drei Handgriffe einmal langsam vorgemacht ersparen in der Werkstatt Einzelerklärungen.",
+    "kommentarAp": "Ein Kind als Ansager hält die Aufmerksamkeit hoch und zeigt, dass Kinder das selbst können."
+   },
+   {
+    "phase": "Übung: Die Satzwerkstatt",
+    "min": 15,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     1,
+     2,
+     3
+    ],
+    "lehrer": "Verteilt je Paar ein Gerät mit geöffneter Datei und die Reparaturkarten. „Ein Kind klickt, eines tippt. Nach jedem Satz tauscht ihr.“\nGeht herum und fragt: „Wo blinkt dein Strich? Was steht links davon?“\nHilft bei fehlenden Leertasten mit der Frage: „Kleben zwei Wörter zusammen?“",
+    "kinder": "Lesen Karte und Satz, klicken, ändern und lesen den reparierten Satz laut.\nHaken die Karte ab, indem sie sie umdrehen.\nProbieren beim letzten Satz „Rückgängig“ aus.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "12 Geräte mit Datei"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Reparaturkarten Basis"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Reparaturkarten ohne Strich"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Tauschkarte"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Sätze für die Datei"
+     }
+    ],
+    "kommentar": "Jeder Satz verlangt eine andere Änderung. Weil der Rest stehen bleibt, erleben die Kinder den Vorteil gegenüber dem Abschreiben.",
+    "kommentarAp": "Der Rollenwechsel nach jedem Satz gibt beiden Kindern beide Handgriffe. Umgedrehte Karten zeigen den Fortschritt.",
+    "auftrag": [
+     "15 Minuten",
+     "Repariert jeden Satz genau an der Stelle, ohne neu zu schreiben.",
+     "Zu zweit: ein Kind klickt, eines tippt",
+     "Reparaturkarten, Partnerkind, dann Lehrkraft",
+     "Fertig, wenn alle vier Karten umgedreht sind.",
+     "Lest den Satz laut: Klingt er richtig?",
+     "Satzwerkstatt: Datei „Werkstatt“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Karten mit rotem Strich „|“ an der Stelle: dort klicken, ganze Wörter einfügen oder löschen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Karten ohne Strich, danach die Tauschkarte: zwei Wörter ausschneiden und an der anderen Stelle einfügen."
+     }
+    ]
+   },
+   {
+    "phase": "Anwendung: Der wachsende Satz",
+    "min": 9,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Schreiben",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     2,
+     4
+    ],
+    "lehrer": "Schreibt an die Tafel: „Die Maus läuft.“\n„Tippt den Satz zweimal untereinander. Nur die untere Zeile wächst. Ihr dürft dreimal etwas einfügen, mitten hinein oder vor den Punkt.“\nGibt Ideenfragen: „Wie ist die Maus? Wohin läuft sie? Wann?“",
+    "kinder": "Tippen den Ausgangssatz zweimal, lassen die untere Zeile wachsen.\nEntstehen zum Beispiel: „Die kleine Maus läuft schnell in ihr Loch.“\nLesen beide Fassungen vor und sagen: „Jetzt weiß man auch, wohin sie läuft.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "12 Geräte"
+     },
+     {
+      "typ": "karten",
+      "ref": "k6",
+      "name": "Ideenkarten zum Einfügen"
+     }
+    ],
+    "kommentar": "Beide Fassungen untereinander machen den Zuwachs sichtbar. Höchstens drei Einfügungen zwingen zur Auswahl.",
+    "kommentarAp": "Hier gibt es kein Falsch bei den Ideen. Jedes Paar entscheidet selbst, was die Maus tut.",
+    "auftrag": [
+     "9 Minuten",
+     "Lasst den Satz mit höchstens drei Einfügungen wachsen.",
+     "Zu zweit, jedes Kind fügt mindestens einmal ein",
+     "Ideenfragen an der Tafel",
+     "Fertig, wenn ihr beide Fassungen vorlesen könnt.",
+     "Partnerkind liest und prüft Leertasten und Punkt.",
+     "Wachsender Satz"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Fügen ganze Wörter von den Ideenkarten ein: kleine, schnell, heute. Sie klicken vor die Stelle und tippen das Wort mit Leertaste."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Finden eigene Wörter. Dann stellen sie ein Wort wie „heute“ an den Satzanfang, merken, dass „läuft“ mit nach vorn muss, und stellen auch die Großschreibung richtig."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Wozu der Strich?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Blitzlicht"
+    ],
+    "tz": [
+     1,
+     4
+    ],
+    "lehrer": "Lässt drei Paare erste und letzte Fassung vorlesen.\nFragt: „Was wäre auf Papier passiert?“\nZeigt den Satz „Der Hund die Wurst frisst.“ und fragt: „Wo klickst du, was tust du?“\nBlitzlicht: „Das kann ich jetzt am Gerät …“",
+    "kinder": "Vergleichen: „Auf Papier hätte ich radiert oder alles neu geschrieben.“\nBeschreiben: „‚frisst‘ ausschneiden, hinter ‚Hund‘ klicken, einfügen.“\nSagen zum Beispiel: „Ich kann ein Wort dazwischen schreiben.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Tafel, 3 Geräte zum Vorlesen"
+     }
+    ],
+    "kommentar": "Der neue Fehlersatz verlangt, das Gelernte zu übertragen und in Worte zu fassen.",
+    "kommentarAp": "Das Vorlesen eigener Sätze ist der Höhepunkt. Wer nicht vorliest, gibt im Blitzlicht seinen Beitrag."
+   }
+  ],
+  "material": "12 Laptops oder Tablets mit Tastatur und Textprogramm, 1 Gerät mit Beamer\n1 Taschenlampe mit Blinkfunktion",
+  "notizen": "Plan B\n– Zu wenige Geräte: Vierergruppen, zwei Kinder reparieren am Gerät, zwei legen denselben Satz mit Wortzetteln und wechseln nach zwei Sätzen.\n– Wenn die Zeit knapp wird: Beim wachsenden Satz nur eine Einfügung je Kind, Satz 4 darf entfallen.\n\nErwartete Ergebnisse\n– Vier reparierte Sätze je Paar, ein gewachsener Satz wie „Die kleine Maus läuft schnell in ihr Loch.“\n\nOrganisation\n– Ein Kind klickt, eines tippt, Wechsel nach jedem Satz. Früh fertig: eigenen Fehlersatz tippen und dem Nachbarpaar geben.\n– Tablets: lange auf die Stelle tippen und den Strich ziehen. Vorher selbst üben.",
+  "sachanalyse": "Ändern am Bildschirm\n– Zu den Arbeitstechniken am Gerät gehören einfügen, löschen, umstellen und rückgängig machen [[lpdlsa26 26]]\n– Textteile lassen sich am Bildschirm ändern, ohne dass Spuren sichtbar bleiben [[hennes22 1–2]]\n– Planen, Formulieren und Überarbeiten greifen mehrfach ineinander [[hennes22 1–2]]\n– Das Arbeitsgedächtnis wird erst entlastet, wenn die Schreibtechnik weitgehend von selbst läuft [[hennes22 1–2]]\nBefunde und Grenzen\n– In einer Studie überarbeiteten Drittklässler, die häufiger am Computer schrieben, den Inhalt schon beim Schreiben [[goergen23 6]]\n– Schwache Schreiberinnen und Schreiber profitierten laut einer Metaanalyse vom Computer bei Qualität, Länge und Aufbau [[goergen23 6]]\n– Fehlt Tastaturerfahrung, kann schon das Kopieren und Einfügen Mühe machen [[goergen23 7]]",
+  "lernvoraussetzungen": "Die Kinder können kurze Sätze lesen und einzelne Wörter tippen. Sie kennen Leertaste und Zurück-Taste vom ersten Ausprobieren. Ein Satz beginnt groß und endet mit einem Punkt.",
+  "lv": {
+   "vw": [
+    {
+     "t": "kurze Sätze lesen und auf Fehler anhören",
+     "kb": "sach",
+     "tz": [
+      2,
+      4
+     ]
+    },
+    {
+     "t": "einzelne Wörter mit Leertaste tippen",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "mit Maus oder Finger eine Stelle antippen",
+     "kb": "methode",
+     "tz": [
+      1
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Was falsch ist, muss man ganz neu schreiben."
+    },
+    {
+     "t": "Die Zurück-Taste löscht, was rechts vom Strich steht."
+    },
+    {
+     "t": "Gelöschtes ist für immer weg."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Basiskarten mit markierter Stelle",
+     "art": "diff"
+    },
+    {
+     "t": "Tauschkarte mit Ausschneiden und Einfügen für Sichere",
+     "art": "diff"
+    },
+    {
+     "t": "Die Wörter einfügen, löschen, rückgängig an der Tafel mit Zeichen zeigen",
+     "art": "sprache"
+    },
+    {
+     "t": "Datei auf alle Geräte kopieren und Rückgängig-Pfeil vorher testen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Datei „Werkstatt“ nach dem Text „Sätze für die Datei“ auf 12 Geräte legen, Autokorrektur ausschalten.",
+    "tage": 3
+   },
+   {
+    "t": "Auf einem Gerät ausprobieren: Dreimal klicken markiert die Zeile, Zurück-Taste löscht, ein Klick auf „Rückgängig“ holt die ganze Zeile zurück.",
+    "tage": 3
+   },
+   {
+    "t": "Wortkarten und Reparaturkarten drucken und schneiden.",
+    "tage": 1
+   },
+   {
+    "t": "Geräte laden und Datei auf jedem Gerät öffnen.",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Wortkarten für den lebenden Satz",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Der",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Hund",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "frisst",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "die",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Wurst.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "kleine",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Reparaturkarten Basis",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "basis",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "1 Neu: kleine\nDer | Hund frisst die Wurst.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "2 Eins zu viel\nDie Katze trinkt trinkt| Milch.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "3 Neu: Ente\nIm Teich schwimmt eine Kuh|.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "4 Leertaste\nDer Frosch springt ins|Wasser.",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Reparaturkarten ohne Strich",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "erw",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "1 Der Hund ist klein.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "2 Ein Wort ist zu viel.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "3 Im Teich schwimmt keine Kuh!",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "4 Zwei Wörter kleben.",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Tauschkarte",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "erw",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "5 Erst die Socken! Tauscht zwei Wörter.",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k5",
+    "name": "Sätze für die Datei",
+    "art": "text",
+    "text": "Überschrift: Werkstatt\nDer Hund frisst die Wurst.\nDie Katze trinkt trinkt Milch.\nIm Teich schwimmt eine Kuh.\nDer Frosch springt insWasser.\nErst zieht Lea die Schuhe an, dann die Socken.\n\nLösungen\nDer kleine Hund frisst die Wurst.\nDie Katze trinkt Milch.\nIm Teich schwimmt eine Ente.\nDer Frosch springt ins Wasser.\nErst zieht Lea die Socken an, dann die Schuhe.\n\nZum Vormachen: Die Sonne scheint.\nWachsender Satz: Die Maus läuft."
+   },
+   {
+    "id": "k6",
+    "name": "Ideenkarten zum Einfügen",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "basis",
+    "saetze": 12,
+    "liste": [
+     {
+      "v": "kleine",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "schnell",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "heute",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   }
+  ],
+  "ziele": [
+   "Die Schülerinnen und Schüler können am Gerät genau an der passenden Stelle den blinkenden Strich setzen.",
+   "Die Schülerinnen und Schüler können in vorbereiteten Sätzen ohne den Satz neu zu schreiben falsche, fehlende und doppelte Wörter verbessern.",
+   "Die Schülerinnen und Schüler können nach einem Löschen am Gerät sicher die Zeile mit „Rückgängig“ zurückholen.",
+   "Die Schülerinnen und Schüler können beim Vorlesen der eigenen ersten und letzten Fassung verständlich die Veränderung der Bedeutung durch ein neues Wort beschreiben."
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Der schrumpfende Satz",
+   "min": 6,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Aufgaben bearbeiten",
+    "Partnerkontrolle"
+   ],
+   "tz": [
+    2,
+    4
+   ],
+   "lehrer": "Sagt: „Jetzt schrumpft euer Satz. Löscht immer ein Wort. Nach jedem Löschen liest das Partnerkind: Ist es noch ein Satz?“\nFragt am Ende: „Welche Wörter konntet ihr nicht wegnehmen? Warum?“",
+   "kinder": "Löschen aus „Die kleine Maus läuft schnell in ihr Loch.“ Wort für Wort und lesen jedes Mal.\nStellen fest: „Die Maus läuft.“ bleibt übrig.\nSagen: „Ohne läuft weiß man nicht, was die Maus macht.“\nHolen mit „Rückgängig“ Wörter zurück.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "die Geräte mit dem gewachsenen Satz"
+    }
+   ],
+   "kommentar": "Das Weglassen kehrt das Einfügen um und zeigt, welche Wörter den Satz tragen. Die Kinder üben Löschen und Rückgängig noch einmal. Das lohnt sich für Paare, deren Satz früh gewachsen ist, oder für alle vor der Reflexion."
+  },
+  "dida": {
+   "exemplar": "Die fünf Reparatursätze stehen für jede Änderung an einem schon getippten Text: einfügen, löschen, ersetzen, Abstand setzen und umstellen. Gemeinsam ist allen, dass man zuerst die Stelle findet und nur dort eingreift. Das ist der Unterschied zum Abschreiben auf Papier.",
+   "gegenwart": "Zweitklässler tippen Namen, Suchwörter oder kurze Nachrichten. Bei einem Fehler löschen viele alles vom Ende her, bis die Stelle erreicht ist. Die Stunde zeigt ihnen, dass man direkt an die Stelle gehen kann.",
+   "zukunft": "Das gezielte Ändern ist die Voraussetzung dafür, Texte am Gerät zu überarbeiten: Sätze umstellen, treffendere Wörter einsetzen, Fehler verbessern. Die Einsicht, dass ein Satz wachsen und schrumpfen kann, trägt auch beim Schreiben mit der Hand.",
+   "struktur": "Alles geschieht an der Stelle, wo der Strich blinkt: Getipptes erscheint dort, die Zurück-Taste nimmt weg, was links davon steht. Deshalb hängt jede Änderung zuerst vom Ort ab und dann von der Taste. Ein neues Wort ändert zugleich, was der Satz erzählt.",
+   "zugang": "Der lebende Satz macht den Strich zu einem Kind mit blinkender Lampe, das man an die richtige Stelle schickt. Die Wörter rücken sichtbar auseinander. Danach ist der Fehler im Satz selbst der Anlass: Er soll weg, ohne dass alles neu geschrieben wird.",
+   "reduktion": "Geübt werden Stelle setzen, Löschen, Einfügen, Rückgängig und für Sichere Ausschneiden und Einfügen. Formatieren, Speichern und Entf-Taste bleiben weg. Der Strich heißt beim Namen „blinkender Strich“, das Wort Cursor ist freiwillig. Beim Rollenspiel wird ein ganzes Wort auf einmal entfernt, am Gerät sind es einzelne Buchstaben.",
+   "methodik": "Erst spielen, dann vormachen, dann am Gerät reparieren: So verstehen die Kinder die Stelle, bevor die Maus ins Spiel kommt. Vorbereitete Sätze sparen Tippzeit und verlangen jeweils eine andere Änderung. Ein Gerät je Paar mit getrennten Rollen Klicken und Tippen zwingt dazu, die Stelle auszusprechen.",
+   "diff": "Alle reparieren Sätze und lassen einen Satz wachsen. Basis hat Karten mit einem Strich an der Stelle und fügt ganze Wörter ein. Erweitert findet die Stelle selbst, tauscht zwei Wörter und stellt beim wachsenden Satz um. Wer beim ersten Satz sofort an der falschen Stelle tippt, bekommt zunächst eine Basiskarte.",
+   "schwierig": "Die Kinder klicken mitten in ein Wort: Sie lesen laut, was links und rechts vom Strich steht, und klicken neu. Die Zurück-Taste bleibt gedrückt und löscht zu viel: „Rückgängig“ gemeinsam anklicken. Beim Einfügen fehlt die Leertaste, und Wörter kleben: Das Partnerkind liest den Satz und hört die Lücke."
+  }
+ },
+ "blaetter": []
+}

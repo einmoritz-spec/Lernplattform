@@ -81,7 +81,7 @@
      "bed": "im Vergleich zweier Spielverläufe",
      "mass": "begründet",
      "inhalt": "eine eigene Entscheidung für eine nächste Runde",
-     "op": "beurteilen"
+     "op": "treffen"
     },
     "th": [
      "sach",
@@ -119,8 +119,9 @@
       "ref": "b1"
      },
      {
-      "typ": "frei",
-      "name": "3 Sparziel-Karten groß"
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Sparziel-Karten"
      }
     ],
     "kommentar": "Die erfundene Figur erlaubt, über Geld zu sprechen, ohne dass ein Kind von zu Hause berichten muss. Die Schätzung wird am Ende mit dem Spielverlauf verglichen."
@@ -149,8 +150,14 @@
       "ref": "b1"
      },
      {
-      "typ": "blatt",
-      "ref": "b2"
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Ereigniskarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Tafelbild mit Ablauf"
      },
      {
       "typ": "frei",
@@ -181,8 +188,9 @@
       "ref": "b1"
      },
      {
-      "typ": "blatt",
-      "ref": "b2"
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Ereigniskarten"
      },
      {
       "typ": "werkz",
@@ -211,7 +219,9 @@
     "methoden": [
      "Bewegungspause"
     ],
-    "tz": [],
+    "tz": [
+     3
+    ],
     "lehrer": "Ruft Dinge: „Trinken. Neue Sticker. Warme Jacke. Kinokarte.“ Sagt: „Brauchst du es, stell dich hin. Wünschst du es dir, streck dich nach den Sternen.“",
     "kinder": "Stehen auf oder strecken sich und sehen, wo andere anders entscheiden.",
     "medien": [],
@@ -241,8 +251,14 @@
       "ref": "b1"
      },
      {
-      "typ": "blatt",
-      "ref": "b2"
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Ratenkarte und Hinweis"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Satzanfänge"
      }
     ],
     "kommentar": "Die Ausgaben werden erst nach dem Spiel bewertet, damit beim Spielen wirklich entschieden wird. Die Ratenkarte zeigt Schnellen eine Grenze, die man nicht aus dem Rechnen allein sieht.",
@@ -271,7 +287,7 @@
      3,
      4
     ],
-    "lehrer": "Zeichnet an die Tafel drei Spalten für die Sparziele. Jedes Paar setzt einen Strich bei „erreicht“ oder „noch nicht“.\nFragt: „Zwei Paare mit dem gleichen Ziel: Warum hat es bei einem gereicht?“\nFragt: „War das Eis falsch?“ und lässt Gründe von beiden Seiten sagen.\nFragt: „Was hat die Dose Für alle Fälle bewirkt?“ und „Wie kann man eine Freude machen, ohne zu kaufen?“\nHält drei Merksätze fest (siehe Notizen) und lässt sie auf die Rückseite des Plans schreiben.",
+    "lehrer": "Zeichnet an die Tafel drei Spalten für die Sparziele. Jedes Paar setzt einen Strich bei „erreicht“ oder „noch nicht“.\nFragt: „Zwei Paare mit dem gleichen Ziel: Warum hat es bei einem gereicht?“\nFragt: „War das Eis falsch?“ und lässt Gründe von beiden Seiten sagen.\nFragt: „Was hat die Dose Für alle Fälle bewirkt?“ und „Wie kann man eine Freude machen, ohne zu kaufen?“\nHält drei Merksätze fest (Karte „Tafelbild“) und lässt sie auf die Rückseite des Plans schreiben.",
     "kinder": "Tragen ihren Strich ein.\nVergleichen: „Wir haben in Woche 4 gebastelt und 4 € gespart.“\nAntworten: „Nicht falsch, aber dann dauert es länger.“\nSagen: „Als der Stift weg war, mussten wir nichts aus Später nehmen.“ Nennen Basteln, Leihen, Tauschen, gemeinsam spielen.\nSchreiben die Merksätze ab.",
     "medien": [
      {
@@ -279,8 +295,9 @@
       "ref": "b1"
      },
      {
-      "typ": "frei",
-      "name": "Tafel, 3 Spalten"
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Tafelbild und Merksätze"
      }
     ],
     "kommentar": "Erst im Vergleich wird aus vier Entscheidungen eine Regel. Kein Weg wird zum richtigen erklärt, gefragt wird nach Folgen und Gründen."
@@ -312,8 +329,8 @@
     "kommentar": "Der Zettel zeigt für jedes Kind einzeln, ob es vor dem Ausgeben einteilt und die Summe stimmt."
    }
   ],
-  "material": "Je Kind: Blatt 1 „Budgetplan“, 1 Zettel für den Schluss, Bleistift\nJe Vierergruppe (6 Gruppen): Blatt 2 einmal kopiert und zerschnitten (4 Ereigniskarten als verdeckter Stapel, Karte 1 oben; 1 Karte mit den 3 Sparzielen; 1 Ratenkarte mit Hinweiskarte), 6 Becher mit den Schildern Jetzt, Später, Für alle Fälle, 46 Euro-Münzen als Spielgeld (oder Plättchen), 1 Tüte\nFür jedes Paar mit Stern zusätzlich: 6 Münzen zu 50 ct, 12 zu 20 ct, 12 zu 10 ct\nLehrkraft: 3 Sparziel-Karten groß, Tafel mit Ablaufkarte (1 holen, 2 verteilen, 3 Karte, 4 eintragen), Timer",
-  "notizen": "Didaktischer Schwerpunkt\n– Erst einteilen, dann ausgeben. Werbung und ihre Tricks sind Thema der anderen Beispielstunde.\n– Keine Entscheidung wird bewertet, gefragt wird nach Folge und Grund. Familienregeln und Geld zu Hause sind kein Thema.\n– Die Figur ist 10: Das Heft „Geld verstehen“ nennt dafür 5 bis 5,60 € je Woche, das ist eine Empfehlung und keine Regel.\nSpielregeln\n– Jede Woche: Bank zahlt, Paar verteilt alles, dann erst wird die Karte aufgedeckt. Gezahlt wird sofort, dann eingetragen.\n– Wünsche dürfen aus Jetzt oder Später bezahlt werden, nicht aus Für alle Fälle. Der Stift kommt aus Für alle Fälle; reicht es nicht, aus Jetzt oder Später.\n– Geld darf jederzeit von Jetzt nach Später wandern. Auf der Sparleiste zählt nur Später (★ auf halbe Euro ungefähr eintragen und die genaue Zahl dazuschreiben).\nZum Nachrechnen\n– Ohne Stern: 4 Wochen zu 5 € und 3 € von Oma sind 23 €. Stift 2 €, Eis 2 €, gekauftes Geschenk 4 €. Kauft ein Paar alles, bleiben 15 €: Der Kasten (16 €) ist knapp verfehlt. Ohne Eis (17 €) oder mit selbst gemachtem Geschenk (19 €) kann er klappen.\n– Mit Stern: 22 € und 3 € sind 25 €. Alles gekauft bleiben 18 €, der Kasten (18,90 €) fehlt um 90 ct. Ohne Eis 19,80 €.\n– Diese Beträge sind alles, was in den drei Dosen zusammen liegen kann. Für das Sparziel zählt nur Später: Was in Jetzt oder Für alle Fälle bleibt, fehlt dort.\n– Federball (9 €) und Drachen (12 €) sind gut erreichbar, wenn früh genug gespart wird.\nTafelbild\n– Ich teile ein, bevor ich ausgebe. / Eine Reserve hilft bei Überraschungen. / Was ich heute ausgebe, fehlt später beim Sparziel.\n– Satzanfänge: „Das brauche ich, weil …“ „Das wünsche ich mir, weil …“ „Nächstes Mal …, weil …“\nDifferenzierung\n– Basis: ganze Euro, Münzen zählen, Partnerkind liest die Karte vor.\n– Erweitert: Paare mit Stern spielen mit 5,50 € und Cent-Preisen und lösen die Ratenkarte. Beide Gruppen sitzen gemischt an einem Tisch.\nWenn die Zeit knapp wird\n– Nur drei Wochen spielen (Karte 3 entfällt, die Sparziele bleiben) und beim Vergleichen sagen, dass Oma nicht kam. Die Ratenkarte wird Hausaufgabe für Interessierte.",
+  "material": "24 Budgetpläne, 24 Zettel, Bleistifte\n36 Becher, Spielgeld, 6 Tüten\nTimer\nTafel mit drei Spalten",
+  "notizen": "Plan B\n– Zeit knapp: Nur drei Wochen spielen (Karte 3 entfällt) und beim Vergleichen sagen, dass Oma nicht kam.\nErwartete Ergebnisse\n– Ohne Stern: 20 € und 3 € von Oma sind 23 €. Alles gekauft bleiben 15 €, der Kasten fehlt um 1 €. Ohne Eis 17 €, mit selbst gemachtem Geschenk 19 €.\n– Mit Stern: 25 €. Alles gekauft bleiben 18 €, es fehlen 90 ct.\n– Für das Ziel zählt nur, was in Später liegt.\nSpielregeln\n– Erst alles verteilen, dann die Karte aufdecken.\n– Wünsche aus Jetzt oder Später zahlen. Der Stift kommt aus Für alle Fälle.\n– Geld darf jederzeit von Jetzt nach Später wandern.\nOrganisation und Rücksicht\n– Keine Entscheidung wird bewertet. Geld zu Hause ist kein Thema.",
   "sachanalyse": "Taschengeld und Budget\n– Taschengeld kommt regelmäßig von den Eltern, ist eigenes Geld und dient zum Üben eines verantwortungsvollen Umgangs [[gvs 8–12, 33]]\n– Feste Regeln für die Höhe gibt es nicht, nur Empfehlungen nach Alter; für 10 Jahre nennt das Heft 5 bis 5,60 € je Woche [[gvs 8–12, 33]]\n– Ein Budgetplan teilt das Geld so ein, dass es für Wichtiges reicht und noch etwas für später bleibt [[gvs 20–22]]\n– Ein Budgetplaner hilft, Ausgaben und Ziele im Blick zu behalten [[gvs gvs:2]]\nEntscheiden\n– Ein Bedürfnis ist etwas, das man wirklich zum Leben braucht; ein Wunsch ist etwas, das man gern hätte, aber nicht unbedingt braucht [[gvs 7]]\n– Kinder überlegen, ob es besser ist, Geld auszugeben, zu sparen oder etwas zu leihen [[prsu13 33]]\nRechtlicher Rahmen\n– Ab 7 Jahren sind Kinder beschränkt geschäftsfähig, Verträge brauchen grundsätzlich die Zustimmung der Eltern [[bgb]]\n– Mit dem überlassenen Taschengeld sofort bezahlte Käufe sind wirksam, eine feste Betragsgrenze nennt das Gesetz nicht [[bgb]]\n– Ratenkäufe und Verträge mit laufenden Kosten deckt der Taschengeldparagraph nicht [[bgb]]",
   "lernvoraussetzungen": "Die Kinder kennen Münzen und haben schon selbst etwas bezahlt oder dabei zugesehen. Im Zahlenraum bis 25 rechnen sie sicher, mit Kommabeträgen unterschiedlich sicher. Kartenspiele nach Reihenfolge in Vierergruppen sind bekannt. Wie viel Geld Kinder selbst haben, ist verschieden und wird nicht erfragt.",
   "lv": {
@@ -386,8 +403,153 @@
    "Der Schüler kann mit Spielgeld und drei Dosen rechnerisch richtig das wöchentliche Taschengeld vor der Ereigniskarte aufteilen.",
    "Der Schüler kann im Budgetplan und auf der Sparleiste nachvollziehbar den Stand der drei Dosen nach jeder Woche festhalten.",
    "Der Schüler kann an den eigenen Ausgaben im Spiel mit je einem Grund Bedürfnisse und Wünsche unterscheiden.",
-   "Der Schüler kann im Vergleich zweier Spielverläufe begründet eine eigene Entscheidung für eine nächste Runde beurteilen."
-  ]
+   "Der Schüler kann im Vergleich zweier Spielverläufe begründet eine eigene Entscheidung für eine nächste Runde treffen."
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Geht es auch ohne Kaufen?",
+   "min": 8,
+   "soz": [
+    "pa",
+    "kl"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Think-Pair-Share",
+    "Unterrichtsgespräch"
+   ],
+   "tz": [
+    4
+   ],
+   "lehrer": "Fragt: „Mika will das Federballspiel. Findet zwei Wege, ohne es neu zu kaufen. Was ist bei jedem Weg gut, was ist schwierig?“\nSammelt Wege und schreibt Vorteil und Nachteil daneben.\nFragt: „Bei welchem Weg bliebe das Geld in der Dose Später, und wofür?“",
+   "kinder": "Nennen zum Beispiel leihen, tauschen, gebraucht kaufen oder zum Geburtstag wünschen.\nSagen: „Leihen kostet nichts, aber man muss es zurückgeben.“\nÜberlegen, was mit dem gesparten Geld geschieht.",
+   "medien": [
+    {
+     "typ": "karten",
+     "ref": "k2",
+     "name": "Sparziel-Karten"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn alle Gruppen früh verglichen haben. Die Kinder merken, dass ein Wunsch mehrere Wege haben kann und jeder Weg eigene Folgen hat."
+  },
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Ereigniskarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "r": "",
+      "bild": "",
+      "v": "1 Eisdiele: Alle gehen Eis essen. Eine Kugel kostet 2 € (★ 1,80 €). Kaufst du eine oder gehst du ohne Eis mit?"
+     },
+     {
+      "r": "",
+      "bild": "",
+      "v": "2 Stift weg: Dein Schulstift ist weg. Ein neuer kostet 2 € (★ 1,70 €). Du musst ihn kaufen."
+     },
+     {
+      "r": "",
+      "bild": "",
+      "v": "3 Oma: Oma schenkt dir 3 €. In welche Dosen legst du sie?"
+     },
+     {
+      "r": "",
+      "bild": "",
+      "v": "4 Geburtstag: Ein Geschenk kostet 4 € (★ 3,50 €). Selbst gemacht kostet es nichts. Was tust du?"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Sparziel-Karten",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "r": "",
+      "bild": "zeichen:bewegen",
+      "v": "A Federballspiel 9 €"
+     },
+     {
+      "r": "",
+      "bild": "zeichen:wind",
+      "v": "B Lenkdrachen 12 €"
+     },
+     {
+      "r": "",
+      "bild": "zeichen:lupe",
+      "v": "C Experimentierkasten 16 € (★ 18,90 €)"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Ratenkarte und Hinweis",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "erw",
+    "saetze": 3,
+    "liste": [
+     {
+      "r": "",
+      "bild": "",
+      "v": "★ Fahrrad-Tacho: heute mitnehmen, später in 4 Raten zu je 3 € bezahlen. Wie viel kostet er? Darf Mika das allein?"
+     },
+     {
+      "r": "",
+      "bild": "",
+      "v": "★ Erst nach deiner Antwort lesen: Mit Taschengeld darf ein Kind kaufen, was es sofort ganz bezahlt. Für Raten müssen die Eltern zustimmen."
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Tafelbild, Ablauf und Satzanfänge",
+    "art": "text",
+    "text": "Reicht es in vier Wochen bis zum Wunsch?\n\n1 Geld holen\n2 auf Jetzt, Später, Für alle Fälle verteilen\n3 Karte lesen und zahlen\n4 eintragen\n\nBedürfnis: brauchst du wirklich zum Leben.\nWunsch: hättest du gern.\n\n„Das brauche ich, weil …“\n„Das wünsche ich mir, weil …“\n„Nächstes Mal …, weil …“\n\nMerksätze\nIch teile ein, bevor ich ausgebe.\nEine Reserve hilft bei Überraschungen.\nWas ich heute ausgebe, fehlt später beim Sparziel."
+   }
+  ],
+  "vorher": [
+   {
+    "t": "Spielgeld zählen: je Vierergruppe 46 Euro-Münzen, für Paare mit Stern zusätzlich 6 Münzen zu 50 ct, 12 zu 20 ct und 12 zu 10 ct",
+    "tage": 3
+   },
+   {
+    "t": "36 Becher mit Jetzt, Später und Für alle Fälle beschriften",
+    "tage": 1
+   },
+   {
+    "t": "Ereigniskarten, Sparziel-Karten und Ratenkarten drucken und schneiden",
+    "tage": 1
+   },
+   {
+    "t": "6 Tüten packen: Becher, Geld, Kartenstapel mit Karte 1 oben",
+    "tage": 1
+   },
+   {
+    "t": "Budgetplan für 24 Kinder kopieren, 24 kleine Zettel schneiden",
+    "tage": 1
+   }
+  ],
+  "dida": {
+   "exemplar": "Mikas vier Wochen stehen für jede Lage, in der ein begrenztes Geld regelmäßig kommt und zugleich für heute, für später und für Unvorhergesehenes reichen soll. Der Verlust des Stifts und die Einladung zum Eis sind Beispiele, die sich gegen viele andere tauschen ließen.",
+   "gegenwart": "Viele Viertklässler bekommen Geld zum Geburtstag oder regelmäßig, andere gar nicht. Alle kennen den Augenblick, in dem etwas Kleines lockt, obwohl man auf Größeres sparen wollte.",
+   "zukunft": "Einteilen, eine Reserve halten und Folgen überschlagen trägt später den Umgang mit Lohn, Verträgen und Ratenangeboten. In der Mathematik vertieft sich das Rechnen mit Kommabeträgen und Tabellen.",
+   "struktur": "Was in eine Dose geht, fehlt in den anderen. Jede Ausgabe verschiebt den Zeitpunkt, an dem das Sparziel erreicht ist, und die Reserve entscheidet, ob eine Überraschung das Ziel trifft. Wünsche lassen sich verschieben, der Schulstift nicht.",
+   "zugang": "Die erfundene Mika und echte Münzen in drei Bechern machen Planen anfassbar. Die verdeckten Karten erzeugen Spannung: Man muss verteilen, bevor man weiß, was kommt.",
+   "bildung": "Die Kinder erfahren, dass Geld begrenzt ist und Entscheidungen über Wochen nachwirken. Sie erleben sich als Menschen, die planen und umplanen dürfen, und lernen, dass andere mit guten Gründen anders wählen.",
+   "reduktion": "Das Spiel hat ein festes Taschengeld, drei Dosen und vier Ereignisse. Zinsen, Werbung und wechselnde Preise bleiben weg. Der Taschengeldparagraph kommt nur als Grenze beim Ratenkauf vor und wird in einem Satz gesagt, der die Hauptsache trifft: Sofort bezahlen geht, Raten brauchen die Eltern.",
+   "lernaufgabe": "„Teile Mikas Geld vier Wochen lang so ein, dass es vielleicht bis zum Wunsch reicht, und sage, was du nächstes Mal anders machst.“ Kein Weg ist vorgegeben. Jede Karte zwingt zu einer Entscheidung, deren Folge in der Dose zu sehen ist.",
+   "methodik": "Eine gemeinsame erste Woche klärt die Regeln, danach spielt jede Gruppe in ihrem Tempo mit festem Zeitrahmen. Ein Arbeitsblatt mit fertigen Rechenaufgaben ließe die Entscheidung weg. Bewertet werden die Ausgaben erst nach dem Spiel, damit niemand beim Spielen nach der erwarteten Antwort greift.",
+   "diff": "Alle führen eine eigene Kasse, tragen ein und vergleichen. Die Basis spielt mit ganzen Euro und zählt Münzen, Paare mit Stern rechnen mit 5,50 € und Cent-Preisen und prüfen die Ratenkarte. Die Lehrkraft gibt den Stern nach Woche 1, wenn ein Paar den Stand im Kopf sicher nennt.",
+   "schwierig": "Ein Paar trägt ein, ohne zu zahlen: Münzen und Tabelle gemeinsam nachzählen. Die Reserve wird für Eis benutzt: auf die Spielregel zeigen und fragen, was beim Stift geschieht. Kinder streiten, wer richtig entschieden hat: nach der Folge für das Ziel fragen statt nach richtig oder falsch.",
+   "momente": "Beim Verteilen: Legt das Kind vor der Karte bewusst etwas zurück? Beim Stift: Greift es zur Reserve und kann sagen, warum? Beim Vergleich: Nennt es eine Folge für das Sparziel oder nur, was ihm besser schmeckt?"
+  }
  },
  "blaetter": [
   {
@@ -396,7 +558,8 @@
    "s": {
     "titel": "Mikas Budgetplan für vier Wochen",
     "groesse": 13,
-    "lin": "4"
+    "lin": "4",
+    "klasse": "4"
    },
    "bs": [
     {
@@ -407,7 +570,7 @@
      "typ": "text"
     },
     {
-     "anw": "Unser Sparziel, sein Preis und unsere Schätzung (nach wie vielen Wochen reicht es?):",
+     "anw": "Sparziele: A Federball 9 €, B Drachen 12 €, C Experimentierkasten 16 € (★ 18,90 €). Unser Ziel und unsere Schätzung (nach wie vielen Wochen reicht es?):",
      "loesung": "Beispiel: Experimentierkasten, 16 €, nach 4 Wochen.",
      "niveau": 0,
      "z": 1,
@@ -464,7 +627,7 @@
      "kopfSp": true
     },
     {
-     "anw": "Sparleiste: Schreibe nach jeder Woche die Wochenzahl an den Stand von „Später“.",
+     "anw": "Sparleiste: Kreise den Preis deines Ziels ein. Schreibe nach jeder Woche die Wochenzahl an den Stand von „Später“.",
      "von": 0,
      "bis": 26,
      "schritt": 1,
@@ -475,10 +638,10 @@
      "eigenAn": true,
      "eigStrahl": "",
      "marken": [
-      3,
       11,
-      21,
-      25
+      13,
+      15,
+      21
      ]
     },
     {
@@ -496,66 +659,6 @@
      "z": 2,
      "lin": "",
      "typ": "aufgabe"
-    }
-   ]
-  },
-  {
-   "id": "b2",
-   "name": "Spielkarten (je Gruppe zum Zerschneiden)",
-   "s": {
-    "titel": "Spielkarten",
-    "groesse": 13,
-    "lin": "4"
-   },
-   "bs": [
-    {
-     "titel": "Karte 1: Eisdiele",
-     "text": "Deine Freunde gehen Eis essen. Eine Kugel kostet **2 €** (★ 1,80 €). Kaufst du eine oder gehst du ohne Eis mit?",
-     "stil": "rahmen",
-     "align": "links",
-     "typ": "kasten"
-    },
-    {
-     "titel": "Karte 2: Stift weg",
-     "text": "Dein Stift für die Schule ist weg. Ein neuer kostet **2 €** (★ 1,70 €). Du musst ihn kaufen.",
-     "stil": "rahmen",
-     "align": "links",
-     "typ": "kasten"
-    },
-    {
-     "titel": "Karte 3: Oma",
-     "text": "Oma schenkt dir **3 €**. In welche Dosen legst du sie?",
-     "stil": "rahmen",
-     "align": "links",
-     "typ": "kasten"
-    },
-    {
-     "titel": "Karte 4: Geburtstag",
-     "text": "Deine Freundin hat Geburtstag. Ein gekauftes Geschenk kostet **4 €** (★ 3,50 €). Selbst gemacht kostet es nichts. Was tust du?",
-     "stil": "rahmen",
-     "align": "links",
-     "typ": "kasten"
-    },
-    {
-     "titel": "Unsere Sparziele (eins wählen)",
-     "text": "A Federballspiel: **9 €**\nB Lenkdrachen: **12 €**\nC Experimentierkasten: **16 €** (★ 18,90 €)",
-     "stil": "info",
-     "align": "links",
-     "typ": "kasten"
-    },
-    {
-     "titel": "★ Ratenkarte",
-     "text": "Fahrrad-Tacho: heute mitnehmen und später in **4 Raten zu je 3 €** bezahlen. Wie viel kostet er? Darf Mika das allein abschließen?",
-     "stil": "tipp",
-     "align": "links",
-     "typ": "kasten"
-    },
-    {
-     "titel": "★ Hinweis zum Nachlesen (erst nach deiner Antwort)",
-     "text": "Mit Taschengeld darf ein Kind kaufen, was es sofort ganz bezahlt. Für Ratenkäufe braucht es die Zustimmung der Eltern.",
-     "stil": "strich",
-     "align": "links",
-     "typ": "kasten"
     }
    ]
   }

@@ -6,26 +6,26 @@
  "dauer": 45,
  "funktion": "Übung",
  "plan": {
-  "grobziel": "Aus Sachtext und Tabelle Informationen entnehmen",
+  "grobziel": "Informationen in Sachtext und Tabelle finden und ihre Fundstelle angeben",
   "grobMeta": {
    "th": [
     "sach"
-   ],
-   "kb": "Sich mit Texten und anderen Medien auseinandersetzen",
-   "quelle": {
-    "id": "kmk-d-tm3",
-    "t": "entnehmen nicht-linearen Darstellungsformen Informationen"
-   }
-  },
-  "grobziel2": "Informationen finden und diese mit Textstellen belegen",
-  "grobMeta2": {
-   "th": [
-    "methode"
    ],
    "kb": "Lesen",
    "quelle": {
     "id": "th26-d-15",
     "t": "Informationen finden und diese mit Textstellen belegen"
+   }
+  },
+  "grobziel2": "Aussagen aus Text und Tabelle für eigene Fragen nutzen und am Material belegen",
+  "grobMeta2": {
+   "th": [
+    "methode"
+   ],
+   "kb": "Sich mit Texten und anderen Medien auseinandersetzen",
+   "quelle": {
+    "id": "th26-d-mediennutzen",
+    "t": "Inhalte und Handlungen nachvollziehen sowie mit Textstellen belegen"
    }
   },
   "kinderziel": "Heute finden wir heraus, wo in einem Sachtext die Antwort auf unsere Frage steht.",
@@ -143,6 +143,11 @@
      {
       "typ": "frei",
       "name": "Dokumentenkamera, Absätze und Antwortspalte mit Papierstreifen abgedeckt"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Worterklärungen und Merksatz"
      }
     ],
     "kommentar": "Vor dem Lesen nutzen die Kinder Überschriften und Tabelle zur Orientierung. So wird aus dem Lesen ein gezieltes Suchen. Manche Kinder überspringen Bilder und Darstellungen neben dem Text, deshalb steht die Tabelle von Anfang an im Blick.",
@@ -180,6 +185,16 @@
       "typ": "werkz",
       "ref": "timer",
       "name": "Timer"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Worterklärungen und Merksatz"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Lösungen für die Lehrkraft"
      }
     ],
     "kommentar": "Die Spalte „Wo gefunden?“ macht sichtbar, dass Informationen an verschiedenen Orten stehen und belegt werden können. Die Frage mit drei Sternen verbindet Text und Tabelle.",
@@ -189,9 +204,19 @@
      "Finde die Antworten und trage den Fundort ein.",
      "Zuerst allein, dann vergleichen zu zweit",
      "Überschriften, Tabelle, Worterklärungen an der Tafel",
-     "Fertig, wenn bei Frage A bis E Antwort und Fundort stehen.",
+     "Fertig, wenn Antwort und Fundort bei deinen Fragen stehen.",
      "Zeigt euch gegenseitig die Stellen.",
      "Blatt „Wo steht die Antwort?“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Liest den Text zu zweit halblaut, markiert die drei Überschriften und die Tabelle mit je einem Farbpunkt und löst die Fragen A bis C."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Liest allein, löst A bis E und dann die Aufgabe mit drei Sternen."
+     }
     ]
    },
    {
@@ -257,16 +282,17 @@
       "ref": "b1"
      },
      {
-      "typ": "frei",
-      "name": "Tafelbild mit dem Merksatz"
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Worterklärungen und Merksatz"
      }
     ],
     "kommentar": "Die Strategie wird in Worte gefasst und lässt sich auf Sachbücher und Lexika übertragen.",
     "kommentarAp": "Jedes Kind schätzt sich ein, ohne sich vor anderen rechtfertigen zu müssen."
    }
   ],
-  "material": "Blätter „Meerschweinchen“ und „Wo steht die Antwort?“ für jedes Kind\nDokumentenkamera, Papierstreifen zum Abdecken der Absätze und der Antwortspalte\nTafel für die Worterklärungen Rasse und gescheckt und den Merksatz\nBleistift, Buntstifte",
-  "notizen": "Didaktischer Schwerpunkt\n– Überschriften und Tabelle sagen, wo man suchen muss. Jede Antwort bekommt einen Fundort.\n– Die Zahlen zu Jungen und Tragezeit stehen nur in der Tabelle. So lässt sich die Tabelle nicht überspringen.\n\nDifferenzierung\n– Basis: Text zu zweit laut lesen, Fragen A bis C, Überschriften farbig markieren.\n– Erweitert: die Frage mit drei Sternen und eine eigene Frage, die Text und Tabelle braucht.\n– Sprache: Nagetier, Rasse, gescheckt und Jungtier werden am Bild geklärt.\n\nWenn die Zeit knapp wird\n– Die Frage für das Nachbarkind wird nur mündlich gestellt.",
+  "material": "Je Kind: Blatt „Meerschweinchen“ und Blatt „Wo steht die Antwort?“\nDokumentenkamera, 5 Papierstreifen zum Abdecken\nJe Kind Bleistift und Buntstifte\nTimer und Lautstärke-Anzeige der App",
+  "notizen": "Plan B\n– Keine Dokumentenkamera: Die drei Überschriften und die linke Tabellenspalte an die Tafel schreiben und dort vermuten lassen.\n– Zeit knapp: Die Frage für das Nachbarkind nur mündlich stellen.\nErwartete Ergebnisse\n– Die meisten lösen A bis C sicher. Bei C und E wird zuerst im Fließtext gesucht, die Zahlen stehen nur in der Tabelle.\nSicherheit und Organisation\n– Ein echtes Meerschweinchen nicht in die Klasse bringen, wegen Allergien und Stress für das Tier.\n– Blatt 2 erst austeilen, wenn Vermutungen gesammelt sind.",
   "sachanalyse": "Sachtexte und ihre Sorten\n– Man unterscheidet informierende, instruierende und regulierende Sachtexte, zum Beispiel Lexikonartikel, Spielanleitung und Klassenregeln [[kmkdp22 18]]\n– Auch Sachbuch, Steckbrief, Rezept, Schaubild und Tabelle gehören zu den Sachtexten [[lpdlsa26 20]]\nOrientieren und Entnehmen\n– Überschriften, Zwischenüberschriften, Absätze und Abbildungen helfen Kindern, sich im Text zurechtzufinden [[lpdlsa26 28]]\n– Kinder entnehmen auch Tabellen, Diagrammen und Karten Informationen [[kmkdp22 19]]\n– Nach dem Lesen beantworten sie Fragen, erstellen Schaubilder und prüfen Aussagen [[lpdth26 25]]\nNachschlagen und Weiterverwenden\n– Beim Nachschlagen hilft das Inhaltsverzeichnis [[lpdlsa26 20]]\n– Auch Glossar und Register helfen beim Nachschlagen [[lpdlsa26 29]]\n– Kinder prüfen, wie verlässlich eine Information ist [[lpdlsa26 29]]\n– Inhalte aus Sachtexten lassen sich in eine andere Textform überführen, dabei wird das Eigentum an Texten respektiert [[lpdlsa26 30]]",
   "lernvoraussetzungen": "Die Kinder lesen kurze Absätze selbstständig. Überschriften und einfache Tabellen sind ihnen begegnet. Das Angeben eines Fundorts wird am Beispiel eingeführt.",
   "lv": {
@@ -335,7 +361,66 @@
    "Die Schülerinnen und Schüler können in Text und Tabelle vollständig gefragte Informationen finden.",
    "Die Schülerinnen und Schüler können mit Überschrift oder Tabelle als Angabe genau die Fundstelle jeder Antwort angeben.",
    "Die Schülerinnen und Schüler können zum Sachtext verständlich eine eigene Frage formulieren."
-  ]
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Worterklärungen und Merksatz",
+    "art": "text",
+    "text": "Nagetier: Tier mit großen Zähnen zum Nagen\nRasse: eine Gruppe von Tieren einer Art, die sich ähnlich sehen\ngescheckt: mit Flecken in verschiedenen Farben\nJungtier: ein junges Tier\n\nTafelsatz beim Einstieg:\nErst überlegen, wo es steht. Dann lesen.\n\nMerksatz:\nÜberschriften und Tabelle zeigen mir, wo ich suchen muss."
+   },
+   {
+    "id": "k2",
+    "name": "Lösungen für die Lehrkraft",
+    "art": "text",
+    "text": "A Südamerika (Woher kommen sie?)\nB weiß, braun, schwarz (Wie sehen sie aus?)\nC 3 bis 4 (Tabelle)\nD nach wenigen Stunden (Wie kommen die Jungen zur Welt?)\nE etwa 2 Monate (Tabelle)\n\nDrei Sterne: etwa Anfang März (Tabelle). Junge gibt es das ganze Jahr über (Wie kommen die Jungen zur Welt?)."
+   }
+  ],
+  "vorher": [
+   {
+    "t": "Blätter „Meerschweinchen“ und „Wo steht die Antwort?“ kopieren",
+    "tage": 1
+   },
+   {
+    "t": "Papierstreifen zuschneiden und an der Dokumentenkamera das Abdecken ausprobieren",
+    "tage": 1
+   },
+   {
+    "t": "Worterklärungen und Merksatz an die verdeckte Tafelseite schreiben",
+    "tage": 0
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Der Text schweigt",
+   "min": 6,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Think-Pair-Share"
+   ],
+   "tz": [
+    1,
+    3
+   ],
+   "lehrer": "Stellt die Frage: „Was fressen Meerschweinchen? Wo steht das?“\nLässt kurz suchen und fragt dann: „Was macht ihr, wenn die Antwort nicht da ist?“",
+   "kinder": "Suchen unter den Überschriften und in der Tabelle.\nStellen fest: „Das steht hier gar nicht.“\nSchlagen eine neue Überschrift vor, etwa „Was fressen sie?“, und nennen ein Buch oder Lexikon.",
+   "medien": [],
+   "kommentar": "Lohnt sich, wenn die Partnerfragen geklärt sind. Die Kinder merken, dass ein Text nicht jede Frage beantwortet und dass Vorwissen kein Fundort ist.",
+   "kommentarAp": "Auch wer langsam liest, kann mitreden, weil die Überschriften für die Antwort genügen."
+  },
+  "dida": {
+   "exemplar": "Der kurze Text über Meerschweinchen mit drei Überschriften und einer Tabelle steht für Sachbuchseiten. Auch dort verteilen sich Antworten auf Fließtext und Darstellung, und wer die Seite überblickt, muss nicht alles lesen.",
+   "gegenwart": "Drittklässler suchen Antworten in Tierbüchern, Spielanleitungen und auf Kinderseiten. Oft lesen sie von vorn, bis zufällig das Richtige kommt, oder sie antworten aus der Erinnerung. Ein Tier, das viele kennen, macht diesen Unterschied gut sichtbar.",
+   "zukunft": "Stellen benennen ist die Vorstufe zum Zitieren und zur Quellenangabe. Wer im Sachunterricht der vierten Klasse ein Referat vorbereitet, muss Überschriften überfliegen und eine Angabe wiederfinden können.",
+   "struktur": "Frage, Ordnung des Textes und Fundort gehören zusammen. Die Überschrift kündigt an, worum es im Absatz geht. Die Tabelle bündelt Zahlen. Manche Frage braucht zwei Stellen, die erst zusammen eine Antwort ergeben.",
+   "zugang": "Die Absätze sind zuerst verdeckt. Die Kinder wollen die Antwort wissen und haben nur Überschriften und Tabellenzeilen, um zu raten, wo sie steht. Das Aufdecken prüft ihre Vermutung.",
+   "reduktion": "Es gibt einen einzigen Text, vier klar getrennte Überschriften und eine Tabelle mit zwei Zeilen. Register, Inhaltsverzeichnis und der Vergleich von Quellen fehlen. Statt Zeilennummern genügt die Überschrift als Fundort, weil die Absätze kurz sind.",
+   "methodik": "Das Vermuten kommt vor dem Lesen, sonst würde niemand die Überschriften beachten. Beim Suchen arbeitet jedes Kind zuerst allein, damit es eine eigene Stelle zeigen kann. Die eigene Frage am Ende kehrt die Rolle um: Wer fragt, muss wissen, wo die Antwort steht.",
+   "diff": "Alle vermuten, suchen mit Fundort und stellen eine Frage. Basis hat dieselben Blätter, liest zu zweit, markiert mit Farbpunkten und löst A bis C. Erweitert löst alle Fragen und die Schlussfrage aus Tabelle und Text. Die Lehrkraft entscheidet nach Frage A: Wer die Stelle erst nach Zeigen findet, liest im Basisweg.",
+   "schwierig": "Antworten kommen aus dem eigenen Wissen: „Zeig mir die Stelle“ fragen. Die Tabelle wird nicht gelesen: mit dem Finger erst die linke, dann die rechte Spalte führen. Ganze Sätze werden abgeschrieben: auf die schmale Spalte zeigen und höchstens drei Wörter verlangen."
+  }
  },
  "blaetter": [
   {
@@ -344,7 +429,8 @@
    "s": {
     "titel": "Meerschweinchen",
     "groesse": 13,
-    "lin": "4"
+    "lin": "4",
+    "klasse": "3"
    },
    "bs": [
     {
@@ -364,7 +450,7 @@
      "typ": "ueberschrift"
     },
     {
-     "text": "Meerschweinchen sind Nagetiere. Sie stammen aus Südamerika. Dort werden sie schon seit Jahrhunderten als Haustiere gehalten, und ihre wilden Verwandten leben dort noch heute frei. Bei uns kennt man sie seit fast 500 Jahren als Haustiere.",
+     "text": "Das Meerschweinchen gehört zu den Nagetieren. Seine Heimat ist Südamerika. Dort halten Menschen es schon seit vielen Hundert Jahren, und wilde Verwandte leben dort noch immer draußen. Zu uns kam es vor fast 500 Jahren.",
      "align": "links",
      "gr": "normal",
      "zeilenNr": false,
@@ -377,7 +463,7 @@
      "typ": "ueberschrift"
     },
     {
-     "text": "Es gibt verschiedene Rassen. Sie unterscheiden sich zum Beispiel durch die Länge ihrer Haare. Manche Tiere sind einfarbig, andere gescheckt. Ihr Fell kann weiß, braun und schwarz sein.",
+     "text": "Nicht alle sehen gleich aus. Es gibt mehrere Rassen, zum Beispiel mit kurzem oder mit langem Haar. Das Fell kann weiß, braun oder schwarz sein. Ein Tier mit nur einer Farbe heißt einfarbig, ein Tier mit Flecken heißt gescheckt.",
      "align": "links",
      "gr": "normal",
      "zeilenNr": false,
@@ -390,7 +476,7 @@
      "typ": "ueberschrift"
     },
     {
-     "text": "Meerschweinchen können das ganze Jahr über Junge bekommen. Nach der Geburt leckt die Mutter die Jungtiere sauber. Sie kommen mit Fell auf die Welt und können schon nach wenigen Stunden laufen.",
+     "text": "Nachwuchs ist in jeder Jahreszeit möglich. Sind die Kleinen geboren, leckt die Mutter sie sauber. Sie haben schon ein Fell, und nach wenigen Stunden laufen sie los.",
      "align": "links",
      "gr": "normal",
      "zeilenNr": false,
@@ -427,13 +513,6 @@
      "farbe": "grau",
      "typ": "tabelle",
      "anw": ""
-    },
-    {
-     "text": "Quelle: nach Duden – Basiswissen Grundschule Deutsch",
-     "align": "links",
-     "gr": "klein",
-     "zeilenNr": false,
-     "typ": "text"
     }
    ]
   },
@@ -443,7 +522,8 @@
    "s": {
     "titel": "Wo steht die Antwort?",
     "groesse": 13,
-    "lin": "4"
+    "lin": "4",
+    "klasse": "3"
    },
    "bs": [
     {
@@ -498,8 +578,8 @@
      "anw": ""
     },
     {
-     "anw": "Wann im Jahr kann ein Weibchen Junge bekommen, und wie lange dauert es bis zur Geburt? Wo stehen die beiden Antworten?",
-     "loesung": "Das ganze Jahr über (Text). Etwa 2 Monate (Tabelle).",
+     "anw": "Ein Weibchen wird Anfang Januar trächtig. Wann etwa kommen die Jungen? Warum geht das auch im Winter? Schreibe beide Fundorte dazu.",
+     "loesung": "Etwa Anfang März (Tabelle). Junge gibt es das ganze Jahr über (Wie kommen die Jungen zur Welt?).",
      "niveau": 3,
      "z": 2,
      "lin": "",

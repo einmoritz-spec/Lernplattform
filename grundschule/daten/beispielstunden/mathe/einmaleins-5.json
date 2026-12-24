@@ -1,0 +1,568 @@
+{
+ "thema": "mathe/einmaleins",
+ "titel": "Unser Mal-Spiel für die Klasse 2: Erklären schlägt Raten",
+ "kurz": "Die Kinder bauen ein Brettspiel, bei dem man schwere Malaufgaben über Helferaufgaben erklärt, testen es und verbessern es.",
+ "klasse": "4",
+ "dauer": 90,
+ "funktion": "Übung",
+ "plan": {
+  "grobziel": "Verschiedene Rechenwege zu Malaufgaben beschreiben, vergleichen und in einem Spiel für andere nutzbar machen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "leitidee": "Zahl und Operation",
+   "quelle": {
+    "id": "th26-m-3",
+    "t": "verschiedene Rechenwege beschreiben, vergleichen und bewerten"
+   }
+  },
+  "amk": [
+   "Mathematisch kommunizieren",
+   "Mathematisch argumentieren"
+  ],
+  "kinderziel": "Heute baue ich ein Spiel, mit dem Zweitklässler schwere Aufgaben erklären lernen.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "bei einer schweren Malaufgabe wie 7 · 8",
+     "mass": "richtig",
+     "inhalt": "zwei verschiedene Wege über Helferaufgaben",
+     "op": "notieren"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mathematisch darstellen"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit Aufgaben der Vierer- und Sechserreihe",
+     "erw": "mit selbst gewählten Aufgaben, auch mit Wegnehmen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "beim Vergleich zweier Wege",
+     "mass": "mit einem Grund",
+     "inhalt": "den für Zweitklässler leichteren Weg",
+     "op": "auswählen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "III",
+    "pk": [
+     "Mathematisch argumentieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Leichter ist …, weil …“",
+     "erw": "indem er erklärt, bei welcher Aufgabe der andere Weg besser ist"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "in der Vierergruppe",
+     "mass": "verständlich",
+     "inhalt": "ein Brettspiel mit 16 Karten und höchstens vier Regelsätzen",
+     "op": "entwickeln"
+    },
+    "th": [
+     "sozial",
+     "methode"
+    ],
+    "ab": "III",
+    "pk": [
+     "Mathematisch kommunizieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit vorgezeichnetem Spielfeld",
+     "erw": "mit eigenem Spielfeld und Faktorkarten"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "nach der Testrunde",
+     "mass": "gezielt",
+     "inhalt": "eine unklare Stelle des eigenen Spiels",
+     "op": "verbessern"
+    },
+    "th": [
+     "selbst",
+     "sozial"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mathematisch kommunizieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit dem Vorschlag von der Rückmeldekarte",
+     "erw": "und die Änderung mit einem Grund erklären"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Die Stolperaufgaben",
+    "min": 10,
+    "soz": [
+     "ea",
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Brainstorming",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Sagt: „Auch Profis haben Aufgaben, bei denen sie kurz stocken. Welche ist deine?“\nLässt jedes Kind eine Aufgabe auf einen Zettel schreiben, ohne Namen, und sortiert die Zettel an der Tafel nach Häufigkeit.\nNimmt die häufigste, zum Beispiel 7 · 8: „Wie kann man sie sich erschließen, ohne sie auswendig zu wissen?“\nSchreibt zwei Wege an.",
+    "kinder": "Schreiben ihre Aufgabe auf und heften sie an.\nStellen fest, dass oft dieselben Aufgaben genannt werden.\nNennen Wege, zum Beispiel „5 · 8 und 2 · 8“ oder „7 · 7 und noch eine 7“.\nPrüfen beide Wege auf dasselbe Ergebnis.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "24 Zettel, Magnete"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Die Namen bleiben weg, damit niemand sich für eine Lücke schämt. Die gesammelten Aufgaben werden gleich zum Stoff des Spiels."
+   },
+   {
+    "phase": "Der Auftrag und seine Regeln",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Lehrervortrag",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Stellt den Auftrag: „Die Klasse 2 lernt gerade das Einmaleins. Baut ein Brettspiel, bei dem Erklären mehr zählt als Raten.“\nHängt die drei Kriterien an und liest sie vor.\nZeigt eine Musterkarte 7 · 8: vorne die Aufgabe, hinten zwei Wege und das Ergebnis.\nFragt: „Welchen Weg würdet ihr einem Zweitklässler zuerst zeigen? Warum?“",
+    "kinder": "Lesen die Kriterien mit.\nVergleichen die beiden Wege und begründen, zum Beispiel „5 · 8 ist leicht, weil es die Hälfte von 10 · 8 ist“.\nStellen Rückfragen zum Spiel.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Kriterien"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Musterkarte"
+     }
+    ],
+    "kommentar": "Die Regel „Erklären bringt mehr Felder“ legt fest, was das Spiel belohnt. Das Vergleichen am Muster zeigt, was auf eine Karte gehört."
+   },
+   {
+    "phase": "Werkstatt: Das Spiel entsteht",
+    "min": 28,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Lernwerkstatt",
+     "Schreiben"
+    ],
+    "tz": [
+     1,
+     2,
+     3
+    ],
+    "lehrer": "Verteilt die Rollenkarten (Material holen, Zeit im Blick, Regel schreiben, Wege prüfen) und die Materialien. Sagt an: nach 8 Minuten Regel und Feld, nach 20 Minuten 16 Karten.\nGeht herum und prüft bei jeder Gruppe zwei Karten: „Rechne diesen Weg nach. Ist der zweite wirklich anders?“\nFragt: „Versteht ein Zweitklässler den Satz eurer Regel?“\nNutzt die Lösungsliste zur Kontrolle.",
+    "kinder": "Teilen die 16 Aufgaben auf: jedes Kind schreibt vier Karten.\nSchreiben vorne die Aufgabe, hinten zwei Wege und das Ergebnis.\nTauschen die Karten und rechnen die Wege eines anderen Kindes nach.\nZeichnen oder ergänzen das Spielfeld und formulieren höchstens vier Regelsätze.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Gruppe 24 Blankokarten (A7), 1 Blatt A3, 1 Würfel, 4 Spielfiguren, Stifte"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Aufgabenvorrat mit zwei Wegen"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     },
+     {
+      "typ": "karten",
+      "ref": "k6",
+      "name": "Rollenkarten"
+     }
+    ],
+    "kommentar": "Die vier Karten pro Kind machen alle verantwortlich. Das Nachrechnen untereinander fängt falsche Wege ab, bevor das Spiel getestet wird.",
+    "auftrag": [
+     "28 Minuten",
+     "Baut ein Spiel mit 16 Karten, Spielfeld und Regel.",
+     "Vierergruppe, jedes Kind schreibt vier Karten",
+     "Kriterien, Aufgabenvorrat, Abdeckwinkel",
+     "Fertig, wenn alle Karten nachgerechnet sind und die Regel höchstens vier Sätze hat.",
+     "Jede Karte von einem anderen Kind prüfen lassen",
+     "Brettspiel für die Klasse 2"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Vorgezeichnetes Spielfeld mit 20 Feldern. Die 16 Aufgaben der Vierer- und Sechserreihe und ihrer Nachbarn aus dem Aufgabenvorrat, jedes Kind schreibt vier Karten."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Zeichnet ein eigenes Spielfeld, wählt auch schwere Aufgaben wie 7 · 8 und baut 4 Faktorkarten: „Welche Malaufgaben haben das Ergebnis 24?“"
+     }
+    ]
+   },
+   {
+    "phase": "Bewegungspause: Aufgaben laufen",
+    "min": 4,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Bewegungspause"
+    ],
+    "tz": [],
+    "lehrer": "Ruft ein Ergebnis, zum Beispiel 24.",
+    "kinder": "Stehen auf, suchen ein Kind und stellen sich als Faktorenpaar mit Fingern vor, zum Beispiel 4 und 6.",
+    "medien": [],
+    "kommentar": "Kurzes Aufstehen nach dem langen Schreiben, das Denken rückwärts vom Ergebnis bleibt in Gang."
+   },
+   {
+    "phase": "Testrunde mit der Nachbargruppe",
+    "min": 15,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Lernspiel",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     2,
+     4
+    ],
+    "lehrer": "Paart je zwei Gruppen. Zwei Kinder jeder Gruppe spielen beim Nachbarspiel, zwei bleiben und beobachten das eigene.\nWechselt nach 6 Minuten die Rollen.\nLegt fest: „Ein Mitspielkind hält die Karte und liest hinten mit. So prüft ihr den Weg.“\nSagt den Beobachtenden: „Notiert eine Stelle, die unklar ist.“",
+    "kinder": "Spielen das fremde Spiel nach dessen Regel, die Spielenden erklären jede gezogene Aufgabe mit einem Weg.\nBeobachten still, wo die Mitspielenden stocken.\nSchreiben einen Verbesserungswunsch und ein Lob auf die Rückmeldekarte.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "die sechs fertigen Spiele"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Rückmeldekarten"
+     }
+    ],
+    "kommentar": "Die Erfinder sehen, wo ihre Regel nicht funktioniert. Jedes Kind spielt einmal und beobachtet einmal.",
+    "auftrag": [
+     "15 Minuten",
+     "Teste das Spiel der Nachbargruppe oder beobachte dein eigenes.",
+     "Halbe Gruppe spielt, halbe schaut zu",
+     "Rückmeldekarte",
+     "Fertig, wenn jedes Kind einmal gespielt und einmal beobachtet hat.",
+     "Rückmeldekarte an die Erfinder geben",
+     "Testspiel"
+    ]
+   },
+   {
+    "phase": "Überarbeiten",
+    "min": 15,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Gibt den Auftrag: „Wählt eine Sache aus der Rückmeldung und verbessert sie zuerst.“\nFragt: „Was hat die andere Gruppe nicht verstanden? Wie ändert ihr den Satz?“\nSammelt eine Kurzanleitung in die Spieletüte.",
+    "kinder": "Lesen die Rückmeldungen und wählen eine Änderung.\nÄndern Regel, Karte oder Feld und probieren die Stelle noch einmal aus.\nPacken Spiel, Regel und Karten in eine Tüte mit dem Gruppennamen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Gruppe 1 Spieletüte, Ersatzkarten"
+     }
+    ],
+    "kommentar": "Verbessern braucht eine Entscheidung. Die Tüte macht sichtbar, dass das Spiel weitergegeben wird.",
+    "auftrag": [
+     "15 Minuten",
+     "Verbessere dein Spiel an einer Stelle.",
+     "Vierergruppe",
+     "Rückmeldekarte, Kriterien",
+     "Fertig, wenn die Änderung umgesetzt und die Tüte gepackt ist.",
+     "Kriterien noch einmal abhaken",
+     "Fertiges Spiel"
+    ]
+   },
+   {
+    "phase": "Reflexion: Was macht ein gutes Mal-Spiel aus?",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Präsentation"
+    ],
+    "tz": [
+     2,
+     4
+    ],
+    "lehrer": "Fragt: „Welche Aufgabe habt ihr beim Spielen über einen Weg gefunden, die ihr sonst nur gewusst oder geraten hättet?“\nLässt zwei Gruppen ihre Änderung zeigen.\nFragt: „Welchen Weg gebt ihr den Zweitklässlern mit auf den Weg? Warum?“\nKündigt die Übergabe an.",
+    "kinder": "Nennen Aufgaben und Wege.\nZeigen die Änderung und sagen, was die Rückmeldung bewirkt hat.\nBegründen einen Weg, zum Beispiel „Die Fünferaufgabe zuerst, weil man sie schnell weiß“.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Spieletüten"
+     }
+    ],
+    "kommentar": "Das Gespräch über Wege verbindet das Spiel mit dem Rechnen. Die Übergabe an die Klasse 2 gibt der Arbeit einen Adressaten."
+   }
+  ],
+  "material": "Je Gruppe (6): 24 Blankokarten A7, 1 Blatt A3, 1 Würfel, 4 Spielfiguren, Stifte, 1 Tüte\n24 Zettel und Magnete, Timer",
+  "notizen": "Plan B\n– Fehlt die Klasse 2 als Abnehmer, wird das Spiel in der Freiarbeit eingesetzt.\n– Zeit knapp: 12 statt 16 Karten, jedes Kind schreibt drei.\nErwartete Ergebnisse\n– Spielfeld, 16 Karten mit je zwei richtigen Wegen, höchstens vier Regelsätze.\nOrganisation\n– Frühe Gruppen schreiben Faktorkarten zu 18, 36 und 40 (Zahlen bis 10).\n– Den Würfel darf jede Gruppe in ihre Regel einbauen, sie muss es nicht.",
+  "sachanalyse": "Wege zu schweren Aufgaben\n– Unterschieden wird nicht nach Reihen, sondern nach leicht merkbaren und schwierigen Aufgaben [[pkarsv 44]]\n– 7 · 8 lässt sich aus 5 · 8 und 2 · 8 gewinnen, also 40 + 16 [[pka1x1 2]]\n– Eine Aufgabe in Kernaufgaben zu zerlegen geht auch durch Abziehen, etwa 8 · 4 als 10 · 4 weniger 2 · 4 [[pkarsv 45]]\n– Die Frage „Warum ist es schlau, so zu zerlegen?“ gehört zum Erklären dazu [[pkarsv 45]]\nSpielen und Üben\n– Spielkarten mit Darstellungen einer Aufgabe können zu Bingo, Memory oder Domino werden [[pkarsv 27]]\n– Ableitungswege werden sicher, bevor einzelne Aufgaben automatisiert werden [[pkarsv 46]]\n– Vom Ergebnis her alle Malaufgaben zu suchen ist wertvoller als nur auszurechnen [[gallin12 18]]\n– Fordernd ist die Frage, warum es zu einem Ergebnis wie 12 nicht noch mehr Malaufgaben geben kann [[pkarsv 55]]",
+  "lernvoraussetzungen": "Die Kinder können das kleine Einmaleins weitgehend wiedergeben, kennen Kernaufgaben und haben schon in Vierergruppen mit Rollen gearbeitet.",
+  "lv": {
+   "vw": [
+    {
+     "t": "die Kernaufgaben mit 1, 2, 5 und 10 sicher wissen",
+     "kb": "sach",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "einen Rechenweg in Worten erklären",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "Aufgaben in der Gruppe aufteilen und Absprachen einhalten",
+     "kb": "selbst",
+     "tz": [
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Zwei Wege müssen ganz verschieden aussehen. Ein bloßes Vertauschen der Zahlen zählt als zweiter Weg."
+    },
+    {
+     "t": "Beim Ableiten wird die falsche Zahl dazugerechnet, zum Beispiel 5 · 8 plus 7 · 2.",
+     "b": [
+      "pkagmh",
+      "2"
+     ]
+    }
+   ],
+   "kons": [
+    {
+     "t": "Vorrat mit fertigen Aufgaben und vorgezeichnetes Spielfeld",
+     "art": "diff"
+    },
+    {
+     "t": "Faktorkarten als Zusatz für starke Gruppen",
+     "art": "diff"
+    },
+    {
+     "t": "Für die Regel Sätze mit „Wer …, darf …“ anbieten",
+     "art": "sprache"
+    },
+    {
+     "t": "Spielmaterial gruppenweise in Schalen vorbereiten",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Mit der Lehrkraft der Klasse 2 die Übergabe der Spiele absprechen",
+    "tage": 7
+   },
+   {
+    "t": "6 Spielfelder mit 20 Feldern von Start bis Ziel auf A3 vorzeichnen (für die Basisgruppen reichen 2 bis 3)",
+    "tage": 1
+   },
+   {
+    "t": "Je Gruppe Blankokarten, Würfel, Figuren und eine Tüte bereitlegen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Kriterien für das Spiel",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Jede Karte hat vorne die Aufgabe, hinten zwei richtige Wege und das Ergebnis.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Wer die Aufgabe erklärt, darf 3 Felder vor. Wer nur das Ergebnis sagt, darf 1 Feld vor.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Die Regel hat höchstens vier kurze Sätze.",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Musterkarte",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "7 · 8",
+      "r": "5 · 8 + 2 · 8\n= 40 + 16 = 56\n7 · 7 + 7\n= 49 + 7 = 56",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Aufgabenvorrat mit zwei Wegen",
+    "art": "text",
+    "text": "Vierer und Sechser und ihre Nachbarn (Ergebnis: Weg 1 | Weg 2)\n3 · 4 = 12:  2 · 4 + 1 · 4 = 8 + 4  |  4 · 4 − 1 · 4 = 16 − 4\n4 · 4 = 16:  2 · 4 + 2 · 4 = 8 + 8  |  5 · 4 − 1 · 4 = 20 − 4\n6 · 4 = 24:  5 · 4 + 1 · 4 = 20 + 4  |  3 · 4 + 3 · 4 = 12 + 12\n7 · 4 = 28:  5 · 4 + 2 · 4 = 20 + 8  |  8 · 4 − 1 · 4 = 32 − 4\n8 · 4 = 32:  10 · 4 − 2 · 4 = 40 − 8  |  4 · 4 + 4 · 4 = 16 + 16\n9 · 4 = 36:  10 · 4 − 1 · 4 = 40 − 4  |  8 · 4 + 1 · 4 = 32 + 4\n3 · 6 = 18:  2 · 6 + 1 · 6 = 12 + 6  |  5 · 6 − 2 · 6 = 30 − 12\n4 · 6 = 24:  2 · 6 + 2 · 6 = 12 + 12  |  5 · 6 − 1 · 6 = 30 − 6\n6 · 6 = 36:  5 · 6 + 1 · 6 = 30 + 6  |  7 · 6 − 1 · 6 = 42 − 6\n7 · 6 = 42:  5 · 6 + 2 · 6 = 30 + 12  |  8 · 6 − 1 · 6 = 48 − 6\n8 · 6 = 48:  10 · 6 − 2 · 6 = 60 − 12  |  4 · 6 + 4 · 6 = 24 + 24\n9 · 6 = 54:  10 · 6 − 1 · 6 = 60 − 6  |  8 · 6 + 1 · 6 = 48 + 6\n4 · 7 = 28:  2 · 7 + 2 · 7 = 14 + 14  |  5 · 7 − 1 · 7 = 35 − 7\n6 · 7 = 42:  5 · 7 + 1 · 7 = 35 + 7  |  7 · 7 − 1 · 7 = 49 − 7\n4 · 9 = 36:  2 · 9 + 2 · 9 = 18 + 18  |  5 · 9 − 1 · 9 = 45 − 9\n6 · 8 = 48:  5 · 8 + 1 · 8 = 40 + 8  |  7 · 8 − 1 · 8 = 56 − 8\n\nFaktorkarten:\n18: 2 · 9, 3 · 6, 6 · 3, 9 · 2\n24: 3 · 8, 4 · 6, 6 · 4, 8 · 3\n36: 4 · 9, 6 · 6, 9 · 4\n40: 4 · 10, 5 · 8, 8 · 5, 10 · 4"
+   },
+   {
+    "id": "k4",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "7 · 8\nWeg 1: 5 · 8 + 2 · 8 = 40 + 16 = 56\nWeg 2: 7 · 7 + 7 = 49 + 7 = 56\n\nGutes Spiel: erklären, verständliche Regel, richtige Karten"
+   },
+   {
+    "id": "k5",
+    "name": "Rückmeldekarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Das hat gut geklappt: …\nDiese Stelle war unklar: …\nUnser Vorschlag: …",
+      "r": "",
+      "bild": "zeichen:schreiben"
+     }
+    ]
+   },
+   {
+    "id": "k6",
+    "name": "Rollenkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Material holen",
+      "r": "",
+      "bild": "zeichen:holen"
+     },
+     {
+      "v": "Zeit im Blick",
+      "r": "",
+      "bild": "zeichen:warten"
+     },
+     {
+      "v": "Regel schreiben",
+      "r": "",
+      "bild": "zeichen:schreiben"
+     },
+     {
+      "v": "Wege prüfen",
+      "r": "",
+      "bild": "zeichen:lupe"
+     }
+    ]
+   }
+  ],
+  "ziele": [
+   "Der Schüler kann bei einer schweren Malaufgabe wie 7 · 8 richtig zwei verschiedene Wege über Helferaufgaben notieren.",
+   "Der Schüler kann beim Vergleich zweier Wege mit einem Grund den für Zweitklässler leichteren Weg auswählen.",
+   "Der Schüler kann in der Vierergruppe verständlich ein Brettspiel mit 16 Karten und höchstens vier Regelsätzen entwickeln.",
+   "Der Schüler kann nach der Testrunde gezielt eine unklare Stelle des eigenen Spiels verbessern."
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Welcher Weg passt zu welcher Aufgabe?",
+   "min": 7,
+   "soz": [
+    "ga"
+   ],
+   "ort": "Tischgruppen",
+   "methoden": [
+    "Mathekonferenz"
+   ],
+   "tz": [
+    1,
+    2
+   ],
+   "lehrer": "Schreibt an: 9 · 7, 8 · 6, 6 · 9. Fragt: „Ordnet jeder Aufgabe den Weg zu, der euch am schnellsten hilft: dazulegen, wegnehmen oder verdoppeln. Begründet.“",
+   "kinder": "Entscheiden zum Beispiel: 9 · 7 = 70 − 7 = 63, 8 · 6 = 24 + 24 = 48, 6 · 9 = 45 + 9 = 54 oder 60 − 6 = 54.\nBegründen: „Bei 9 ist man nah an 10.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "Tafel"
+    }
+   ],
+   "kommentar": "Statt zweier Wege zu einer Aufgabe wird nun die Wahl zum Thema: Welcher Weg lohnt sich, hängt von den Zahlen ab. Lohnt sich, wenn die Tüten früh gepackt sind."
+  },
+  "dida": {
+   "exemplar": "Ein Spiel für Jüngere zwingt dazu, einen Rechenweg so zu fassen, dass ein anderer ihn nachgehen kann. An 7 · 8 und wenigen weiteren Aufgaben wird geübt, was für jedes Rechnen gilt: Es gibt mehrere richtige Wege, und man kann begründet wählen.",
+   "gegenwart": "Viertklässler kennen Brett- und Kartenspiele und haben eigene Meinungen dazu, wann eine Regel gerecht ist. Viele haben noch zwei oder drei Aufgaben, die sie nicht sofort wissen, und erfahren hier, dass man sie sich holen kann.",
+   "zukunft": "Zerlegen, Verdoppeln und Ausgleichen tragen das halbschriftliche Malnehmen mit großen Zahlen. Die Faktorkarten bereiten Teiler und Vielfache der Klassenstufe 5 vor.",
+   "struktur": "Eine Malaufgabe lässt sich über verschiedene Nachbarn erreichen: durch Zerlegen der Gruppenzahl, durch Wegnehmen oder durch Verdoppeln. Welcher Weg leicht ist, hängt davon ab, welche Aufgaben man sicher weiß. Ein richtiger Weg endet immer beim selben Ergebnis.",
+   "zugang": "Die eigenen Stolperaufgaben ohne Namen geben dem Spiel Stoff, der die Kinder selbst betrifft. Der Auftrag für eine echte Klasse 2 verlangt Verständlichkeit, die man beim Rechnen nur für sich nicht braucht. Die Regel mit 3 Feldern für das Erklären macht den Wert des Weges spielbar.",
+   "reduktion": "Verlangt werden zwei Wege, nicht alle. Schreibweisen mit Klammern und der Name Distributivgesetz bleiben weg. Vertauschte Faktoren gelten nicht als zweiter Weg, weil sie keine neue Helferaufgabe benutzen.",
+   "methodik": "Die Musterkarte steht vor der Werkstatt, damit alle wissen, was auf eine Karte gehört. Nachgerechnet wird innerhalb der Gruppe, getestet wird in einer fremden Gruppe, weil Erfinder ihre eigene Regel nicht missverstehen. Ein fertiges Spiel zu spielen wäre kürzer, verlangte aber keinen Vergleich der Wege.",
+   "diff": "Alle schreiben vier Karten, spielen und verbessern. Basis: vorgezeichnetes Feld und die 16 Aufgaben des Vorrats. Erweitert: eigenes Feld, schwere Aufgaben und Faktorkarten. Beim ersten Rundgang entscheidet die Lehrkraft: Kommt ein Kind nicht auf zwei Wege, legt es mit Punktefeld und Abdeckwinkel die Kernaufgabe darin frei.",
+   "schwierig": "Als zweiter Weg steht nur die Tauschaufgabe: nach der Helferaufgabe fragen, die darin steckt. Die falsche Zahl wird dazugerechnet, etwa 5 · 8 und 2 · 7: die gemeinsame Zahl in beiden Malaufgaben einkreisen. Regeln sind lang und unklar: ein Kind einer anderen Gruppe liest sie vor und spielt sie nach Wortlaut."
+  }
+ },
+ "blaetter": []
+}

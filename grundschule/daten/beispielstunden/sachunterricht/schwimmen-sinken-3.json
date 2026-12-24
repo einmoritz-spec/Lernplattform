@@ -1,0 +1,599 @@
+{
+ "thema": "sachunterricht/schwimmen-sinken",
+ "titel": "Eine Schwimmweste für die Schraubenmutter",
+ "kurz": "Die Kinder erfinden eine Schwimmhilfe für eine Schraubenmutter, messen ihre Tragezahl und klären, was Luft beim Schwimmen kann.",
+ "klasse": "2",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Vermutungen zum Schwimmen und Sinken erproben, indem eine Schwimmweste für eine Schraubenmutter gebaut und nachgebessert wird",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-s-8",
+    "t": "mit Hilfe von Versuchen Vermutungen zum Schwimmen, Schweben und Sinken unterschiedlicher Stoffe überprüfen"
+   }
+  },
+  "kinderziel": "Heute erfinde ich eine Schwimmweste, mit der eine Schraubenmutter oben bleibt.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "vor dem Bauen mit einer Skizze",
+     "mass": "nachvollziehbar",
+     "inhalt": "eine Idee für eine Schwimmweste",
+     "op": "entwerfen"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Bildbeispiel aus Korken und Gummi als Vorlage",
+     "erw": "mit eigener Idee und dem Namen der Teile"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an der Wanne zu zweit",
+     "mass": "durch Ausprobieren und Nachbessern",
+     "inhalt": "eine Weste, die eine Schraubenmutter oben hält,",
+     "op": "bauen"
+    },
+    "th": [
+     "methode",
+     "selbst",
+     "sozial"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "nach dem Bildbeispiel mit zwei Korken",
+     "erw": "ohne Vorlage und mit möglichst wenig Material"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an der eigenen Weste",
+     "mass": "genau",
+     "inhalt": "die Zahl der Muttern, die sie trägt,",
+     "op": "ermitteln"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "durch Auffädeln und Zählen bis zum Untergehen",
+     "erw": "mit Vermutung vorher und Vergleich mit dem Nachbarpaar"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Vergleich von prallem und plattem Beutel",
+     "mass": "mit eigenen Worten",
+     "inhalt": "",
+     "op": "erklären",
+     "nach": "warum eine Weste mit viel Luft mehr trägt als eine ohne Luft"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Mit Luft … ohne Luft …“",
+     "erw": "mit der dicken Dose als Gegenbeispiel, die trotz Luft sinkt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Beispiel der Schwimmflügel",
+     "mass": "richtig",
+     "inhalt": "eine Baderegel",
+     "op": "nennen"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "durch Ankreuzen am Daumen „richtig“ oder „falsch“",
+     "erw": "mit einem Satz, warum auch mit Schwimmflügeln ein Erwachsener dabei sein muss"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Die Ente und die Mutter",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Kreisgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Setzt die Gummiente in die Wanne und lässt dann eine große Schraubenmutter danebenfallen. Schweigt.\nHebt die Mutter heraus: „Die Mutter will auch oben bleiben. Ihr dürft sie nicht verbiegen und nichts abschneiden.“\nFragt: „Was hat die Ente, das die Mutter nicht hat?“ und hält die Ideen fest.\nSagt: „Ihr baut ihr eine Schwimmweste.“",
+    "kinder": "Sehen die Ente schwimmen und die Mutter plumpsen.\nVermuten: „Die Ente ist innen hohl.“ „Sie hat Luft.“ „Die Mutter ist zu schwer.“\nStellen sich vor, was die Mutter tragen könnte.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 große Wanne halb mit Wasser, 1 Gummiente, 1 große Schraubenmutter, Handtuch"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Ente und Weste"
+     }
+    ],
+    "kommentar": "Die schwimmende Ente neben der sinkenden Mutter erzeugt die Frage ohne Erklärung. Das Verbot, die Mutter zu verändern, lenkt auf eine Hilfe von außen."
+   },
+   {
+    "phase": "Ideen zeichnen",
+    "min": 10,
+    "soz": [
+     "pa"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Think-Pair-Share"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Breitet das Material auf dem Vorratstisch aus und benennt es: Korken, Styropor, Joghurtbecher, Zipbeutel, Gummiringe, Pfeifenputzer.\nSagt: „Zeichnet, wie eure Weste aussehen soll. Eine Mutter gehört auf die Zeichnung.“\nLässt jedes Paar die Zeichnung dem Nachbarpaar zeigen.\nTeilt die Bildkarte an die Paare aus, die eine Idee suchen.",
+    "kinder": "Überlegen erst jeder allein, dann zu zweit.\nZeichnen eine Weste mit Mutter.\nErklären dem Nachbarpaar: „Die Korken halten die Mutter oben.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Bildbeispiel Korkweste"
+     },
+     {
+      "typ": "frei",
+      "name": "je Paar 1 A5-Blatt und Stifte, Vorratstisch mit Material"
+     }
+    ],
+    "kommentar": "Die Zeichnung hält die erste Idee fest und macht das spätere Nachbessern sichtbar.",
+    "auftrag": [
+     "10 Minuten",
+     "Zeichnet eure Schwimmweste.",
+     "Zu zweit",
+     "Bildkarte Korkweste, Vorratstisch",
+     "Fertig, wenn eine Mutter und alle Teile gezeichnet sind.",
+     "Dem Nachbarpaar erklären",
+     "Skizze der Weste"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Die Bildkarte ansehen und die Weste nachzeichnen oder abwandeln."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Eine eigene Idee zeichnen und die Teile benennen."
+     }
+    ]
+   },
+   {
+    "phase": "Bauen, testen, nachbessern",
+    "min": 25,
+    "soz": [
+     "pa"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Versuch",
+     "Erkunden"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Sagt die Regeln: „Eine Mutter pro Weste. Die Mutter wird nicht verbogen. Wasser bleibt in der Wanne.“\nGeht herum und fragt: „Was passiert? Was änderst du?“\nLobt ausdrücklich Versuche, die noch untergehen: „Jetzt weißt du, was fehlt.“\nBietet Paaren, die nach zehn Minuten nichts halten, einen zweiten Korken an.",
+    "kinder": "Holen Material, bauen und setzen ihre Weste mit Mutter vorsichtig ins Wasser.\nÄndern, wenn die Weste kippt oder sinkt.\nSagen zum Beispiel: „Ein Korken reicht nicht, wir nehmen zwei.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je 2 Paare 1 Wanne und 1 Handtuch, je Paar 1 Schraubenmutter M12, Vorratstisch mit Material"
+     },
+     {
+      "typ": "frei",
+      "name": "für Erweitert: 1 dicke Porzellandose mit Deckel in eigener Schüssel"
+     }
+    ],
+    "kommentar": "Das Sinken gibt sofort Rückmeldung. Die Änderung geschieht am eigenen Gegenstand und wird dadurch begründet.",
+    "auftrag": [
+     "25 Minuten",
+     "Baut die Weste und probiert sie im Wasser aus. Bessert nach.",
+     "Zu zweit, das Nachbarpaar teilt die Wanne",
+     "Vorratstisch, Bildkarte, Lehrkraft",
+     "Fertig, wenn die Mutter eine Minute oben bleibt.",
+     "Nachbarpaar zählt langsam bis 60",
+     "Schwimmweste für die Mutter"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Nach dem Bildbeispiel mit zwei Korken und einem Gummi bauen und dann eine Sache ändern."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Ohne Vorlage mit möglichst wenig Material bauen. Danach in der eigenen Schüssel die dicke Dose testen und vermuten, warum Luft allein nicht reicht."
+     }
+    ]
+   },
+   {
+    "phase": "Die Tragezahl",
+    "min": 10,
+    "soz": [
+     "pa"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Versuch",
+     "Beobachten"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Sagt: „Wie viele Muttern trägt eure Weste? Schreibt zuerst eure Vermutung auf.“\nZeigt, wie man eine Mutter nach der anderen auf den Pfeifenputzer fädelt, der unter der Weste hängt.\nSagt: „Die Mutter in der Weste zählt mit. Die Mutter, die die Weste untergehen lässt, zählt nicht. Bei 15 hört ihr auf.“",
+    "kinder": "Schreiben ihre Vermutung auf die Zeichnung.\nHängen den Pfeifenputzer an, fädeln Muttern und zählen laut.\nSchreiben die Tragezahl groß neben ihre Zeichnung.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Tischgruppe 30 Muttern M12 und 4 Pfeifenputzer"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Regeln für die Tragezahl"
+     }
+    ],
+    "kommentar": "Eine Zahl macht Westen vergleichbar und reizt zum Verbessern. Der Vergleich mit der Vermutung zeigt, wie schwer die Schätzung war.",
+    "auftrag": [
+     "10 Minuten",
+     "Fädelt Muttern auf, bis die Weste untergeht.",
+     "Zu zweit",
+     "Regelkarte",
+     "Fertig, wenn die Tragezahl neben der Zeichnung steht.",
+     "Nachbarpaar zählt nach",
+     "Tragezahl messen"
+    ]
+   },
+   {
+    "phase": "Bewegungspause: Schwimmer und Taucher",
+    "min": 5,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Bewegungspause"
+    ],
+    "tz": [],
+    "lehrer": "Ruft „Korken“: alle wippen wie auf Wellen. Ruft „Mutter“: alle gehen in die Hocke. Ruft „Ente“: alle paddeln. Steigert das Tempo.",
+    "kinder": "Bewegen sich passend und tauchen wieder auf.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "freie Fläche"
+     }
+    ],
+    "kommentar": "Nach dem konzentrierten Bauen braucht der Körper einen Wechsel, der im Bild der Stunde bleibt."
+   },
+   {
+    "phase": "Vergleich: prall oder platt?",
+    "min": 12,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Präsentation",
+     "Vormachen",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Lässt drei Westen mit hoher Tragezahl und eine mit niedriger zeigen: „Was haben die starken Westen?“\nHält einen prallen Beutel hoch, hängt eine Mutter daran und setzt ihn ins Wasser. Dann drückt sie die Luft heraus und verschließt ihn: „Was vermutet ihr jetzt?“\nSetzt den platten Beutel mit Mutter ins Wasser.\nFragt: „Was ist gleich, was ist anders?“",
+    "kinder": "Vergleichen die Westen: „Die großen mit Luft tragen mehr.“\nVermuten und beobachten, wie der platte Beutel mit Mutter sinkt.\nSagen: „Der Beutel ist derselbe, nur die Luft fehlt.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "2 Zipbeutel 10 × 15 cm, 2 Muttern M12, Wanne, Westen der Kinder"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Derselbe Beutel mit und ohne Luft ändert nur eine Sache. So wird die Luft als Unterschied greifbar, ohne ein Fachwort.",
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Auf die volle oder platte Seite zeigen und sagen, welche oben bleibt."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Von der dicken Dose berichten: Sie hat Luft und sinkt trotzdem."
+     }
+    ]
+   },
+   {
+    "phase": "Ente und Schwimmflügel",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Erzählen",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     5
+    ],
+    "lehrer": "Zeigt das Entenbild und erzählt: „Zwischen den Federn der Ente steckt Luft.“\nHält Schwimmflügel hoch: „Auch hier ist Luft. Halten sie dich sicher?“\nLiest die Baderegel vor und lässt nachsprechen: „Schwimmflügel helfen beim Schwimmen. Sie schützen nicht vor dem Ertrinken.“\nFragt: „Wer muss dabei sein?“",
+    "kinder": "Vergleichen die Ente mit ihren Westen.\nVermuten zunächst oft: „Ja, sie halten mich.“\nSprechen die Regel nach.\nAntworten: „Ein Erwachsener, der aufpasst.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Ente und Baderegel"
+     },
+     {
+      "typ": "frei",
+      "name": "1 Schwimmflügel"
+     }
+    ],
+    "kommentar": "Das Prinzip aus dem Versuch führt zu einer Sicherheitsfrage aus dem Leben. Die Regel begrenzt, was eine Schwimmhilfe leistet."
+   },
+   {
+    "phase": "Reflexion: Was half der Mutter?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Daumenprobe"
+    ],
+    "tz": [
+     4,
+     5
+    ],
+    "lehrer": "Stellt die leere Mutter neben eine Weste: „Was hat sich geändert?“\nLässt jedes Paar einen Satz sagen: „Die Mutter bleibt oben, weil …“\nStellt zwei Sätze zur Daumenprobe: „Die Mutter ist leichter geworden.“ „Sie hängt an etwas Großem und Leichtem.“\nFragt: „Was würdet ihr morgen anders bauen?“",
+    "kinder": "Sagen: „Die Mutter ist noch gleich, aber sie hängt an Korken.“\nZeigen beim ersten Satz Daumen runter, beim zweiten hoch.\nNennen Verbesserungen: „Mehr Luft.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Tafelbild"
+     },
+     {
+      "typ": "frei",
+      "name": "1 Weste, 1 Mutter"
+     }
+    ],
+    "kommentar": "Die Prüfsätze bringen die typische Verwechslung zur Sprache: Die Mutter selbst ändert sich nicht."
+   }
+  ],
+  "material": "Lehrkraft: 1 große durchsichtige Wanne, 1 Gummiente, 1 große Schraubenmutter, 2 Zipbeutel, 1 Schwimmflügel\nJe 2 Paare (6 Wannen): 1 Wanne, 1 Handtuch\nJe Paar (12): 1 Mutter M12, 1 A5-Blatt, Stifte\nVorratstisch: 40 Korken, 12 Styroporstücke etwa 10 × 5 × 3 cm, 12 Joghurtbecher, 12 Zipbeutel 10 × 15 cm, 60 Gummiringe, 40 Pfeifenputzer\nJe Tischgruppe: 30 Muttern M12\nFür Erweitert: 1 dicke Porzellandose oder kleines dickwandiges Glas mit Deckel in eigener Schüssel\nFür die Reserve: je Tisch 1 Orange mit Schale und 1 geschälte",
+  "notizen": "Plan B\n– Zeit knapp: die Tragezahl nur von drei Paaren messen lassen und gemeinsam zählen.\n– Keine Styroporstücke: mehr Korken oder leere Plastikflaschen mit Deckel.\nErwartete Ergebnisse\n– Korken, Styropor, Becher mit Öffnung nach unten und Beutel halten die Mutter oben, wenn sie genug Raum mit Luft mitbringen.\n– Der platte Beutel mit Mutter sinkt, der pralle schwimmt. Die dicke Dose sinkt trotz Luft.\nSicherheit\n– Beutel nur unter Aufsicht, nie über Mund oder Kopf ziehen. Verschüttetes sofort wischen, Rutschgefahr.\n– Die Dose kann zerbrechen: nur im Beisein der Lehrkraft, mit Handtuch in der Schüssel.",
+  "sachanalyse": "Luft und Hohlräume\n– Ein Stahlschiff ist hohl und enthält viel Luft, ein voller Stahlquader geht dagegen unter [[leist]]\n– Luft allein genügt nicht: Eine dickwandige Porzellandose mit Deckel enthält Luft und sinkt trotzdem [[moelsw 35]]\n– Enten trägt ein Luftpolster zwischen Daunen und Deckfedern [[schieente]]\n– Fett aus der Bürzeldrüse hält das Gefieder der Ente wasserabweisend [[schieente]]\n– Fische verändern mit der Schwimmblase ihr Volumen und können so schweben [[leifi2]]\nSicher am Wasser\n– Schwimmflügel, Schwimmtiere und Luftmatratzen schwimmen zwar, schützen aber nicht vor dem Ertrinken [[dlrgbade]]\nForschen und Vorstellungen\n– Kinder leiten aus Naturphänomenen Fragen ab und planen Versuche, mit denen sie Vermutungen prüfen [[prsu13 40]]\n– Viele Vier- bis Sechsjährige sagen, eine Styroporkugel wiege gar nichts [[leuch17 51]]\n– Jüngere Kinder verstehen unter Gewicht vermutlich das Gewicht, das sie fühlen [[leuch17 51]]",
+  "lernvoraussetzungen": "Die Kinder kennen Schwimmen und Sinken aus der Badewanne und vom Schwimmbad. Sie können mit Gummiringen und Draht hantieren, zu zweit planen und bis 20 zählen. Die Regel „Wasser bleibt in der Wanne“ ist eingeübt.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Dinge ins Wasser setzen und beobachten, ob sie oben bleiben",
+     "kb": "sach",
+     "tz": [
+      2,
+      3
+     ]
+    },
+    {
+     "t": "eine Idee zeichnen und zu zweit besprechen",
+     "kb": "methode",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "nach einem Fehlversuch geduldig weiterprobieren",
+     "kb": "selbst",
+     "tz": [
+      2
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Die Mutter sinkt, weil sie schwer ist, und nichts kann sie oben halten."
+    },
+    {
+     "t": "Luft macht alles schwimmfähig."
+    },
+    {
+     "t": "Mit Schwimmflügeln kann mir im Wasser nichts passieren."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Bildbeispiel für Paare ohne eigene Idee",
+     "art": "diff"
+    },
+    {
+     "t": "Weniger Material und die dicke Dose für schnelle Paare",
+     "art": "diff"
+    },
+    {
+     "t": "Wörter oben, unten, trägt, Luft beim Bauen sprechen",
+     "art": "sprache"
+    },
+    {
+     "t": "Wannen auf Handtücher stellen und Vorrat an einem Tisch",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Alle Materialien mit einer Mutter M12 ausprobieren: Ein Korken soll sie knapp tragen, sonst kleinere Muttern nehmen",
+    "tage": 7
+   },
+   {
+    "t": "Eine dicke Dose oder ein dickwandiges Glas mit Deckel suchen, das leer und fest verschlossen untergeht, und das selbst testen",
+    "tage": 5
+   },
+   {
+    "t": "Korken, Styropor und Muttern besorgen, Eltern um Joghurtbecher und Korken bitten",
+    "tage": 14
+   },
+   {
+    "t": "Karten drucken, Entenbild bereitlegen",
+    "tage": 1
+   },
+   {
+    "t": "Orangen für die Reserve ausprobieren: mit Schale soll sie schwimmen, geschält untergehen",
+    "tage": 2
+   },
+   {
+    "t": "Wannen halb füllen und Handtücher auslegen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Bildbeispiel Korkweste",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "basis",
+    "saetze": 4,
+    "liste": [
+     {
+      "v": "Zwei Korken, ein Gummi, eine Mutter",
+      "r": "",
+      "bild": "data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cg fill='none' stroke='%231e2633' stroke-width='2.5' stroke-linejoin='round' stroke-linecap='round'%3E%3Cpath d='M4 24h56' stroke-dasharray='3 4'/%3E%3Crect x='10' y='10' width='14' height='24' rx='3'/%3E%3Crect x='40' y='10' width='14' height='24' rx='3'/%3E%3Cpath d='M24 26c5 0 11 0 16 0M32 26v14M24 48l4-8h8l4 8-4 8h-8z'/%3E%3Ccircle cx='32' cy='48' r='3'/%3E%3C/g%3E%3C/svg%3E"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Regeln für die Tragezahl",
+    "art": "text",
+    "text": "1. Fädelt eine Mutter nach der anderen auf den Pfeifenputzer unter der Weste.\n2. Zählt laut. Die Mutter in der Weste ist Nummer 1.\n3. Die Mutter, mit der die Weste untergeht, zählt nicht.\n4. Bei 15 hört ihr auf. Das ist eine Spitzenweste.\nVorher aufschreiben: Ich vermute, die Weste trägt … Muttern."
+   },
+   {
+    "id": "k3",
+    "name": "Ente und Baderegel",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "So schwimmt die Ente",
+      "r": "",
+      "bild": "bilder/sachunterricht/tpw/voegel/stockente-a.webp"
+     },
+     {
+      "v": "Schwimmflügel helfen beim Schwimmen. Sie schützen nicht vor dem Ertrinken.",
+      "r": "",
+      "bild": "data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cg fill='none' stroke='%231e2633' stroke-width='2.5' stroke-linejoin='round' stroke-linecap='round'%3E%3Ccircle cx='32' cy='18' r='8'/%3E%3Cpath d='M6 46c8-6 12 6 20 0s12 6 20 0 8 2 12 0M22 44c0-20 20-20 20 0'/%3E%3Cellipse cx='18' cy='34' rx='7' ry='9'/%3E%3Cellipse cx='46' cy='34' rx='7' ry='9'/%3E%3C/g%3E%3C/svg%3E"
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Ente und Weste",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Was hat die Ente, das die Mutter nicht hat?",
+      "r": "",
+      "bild": "zeichen:fragen"
+     }
+    ]
+   },
+   {
+    "id": "k5",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Eine Schwimmweste für die Mutter\n\nDie Mutter allein geht unter.\nDie Mutter mit Weste bleibt oben.\n\nGute Westen: groß, leicht, voller Luft.\n\nBeutel prall: bleibt oben.\nBeutel platt: geht unter."
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Die Orange mit und ohne Jacke",
+   "min": 6,
+   "soz": [
+    "ga"
+   ],
+   "ort": "Tischgruppen",
+   "methoden": [
+    "Versuch",
+    "Think-Pair-Share"
+   ],
+   "tz": [
+    4
+   ],
+   "lehrer": "Gibt jedem Tisch eine Orange mit Schale und eine geschälte: „Welche schwimmt? Erst vermuten.“\nFragt danach: „Welche Jacke hatte die Orange? Was steckt wohl in der Schale?“\nSagt: „Vergleicht mit euren Westen.“",
+   "kinder": "Vermuten, setzen beide Orangen ins Wasser und vergleichen.\nSagen: „Die Schale ist wie eine Weste.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "je Tisch 1 Orange mit Schale, 1 geschälte Orange, Wanne"
+    }
+   ],
+   "kommentar": "Die Schale wirkt wie eine natürliche Weste und überträgt den Gedanken auf etwas, das niemand gebaut hat. Vorher mit den gekauften Orangen ausprobieren. Ohne die Reserve ist das Ziel erreicht."
+  },
+  "dida": {
+   "gegenwart": "Schwimmflügel, Schwimmnudel und Poolnudel kennen die Kinder vom Baden. Dass sie oben bleiben, erleben sie am eigenen Körper, fragen aber selten, warum gerade diese leichten Dinge tragen. Eine Schraubenmutter kennen viele aus dem Werkzeugkasten.",
+   "zukunft": "In Klasse 3 und 4 werden Verdrängung, Dichte und Auftrieb untersucht, und Schiffe werden aus schwerem Material gebaut. Das Erlebnis, dass etwas Schweres an etwas Großem, Leichtem oben bleibt, ist dafür eine anschauliche Vorerfahrung. Auch die Baderegeln werden beim Schwimmunterricht gebraucht.",
+   "struktur": "Die Mutter allein geht unter. Zusammen mit einem großen, leichten Körper bleibt sie oben, weil beide gemeinsam für ihr Gewicht viel Raum einnehmen. Die Weste trägt umso mehr Muttern, je mehr luftgefüllten Raum sie mitbringt, und der Beutel ohne Luft verliert diesen Raum.",
+   "exemplar": "Die Weste steht für alle Schwimmhilfen und für das Prinzip, einen Körper mit einem leichten Teil zu verbinden. Ente, Rettungsring und Boot funktionieren verwandt. Am selbst gebauten Gegenstand lässt sich die Wirkung zählen und verändern.",
+   "zugang": "Der Gegensatz zwischen Ente und Mutter ist sofort sichtbar und verlangt eine Lösung. Die Aufgabe, der Mutter zu helfen, gibt ihr ein Gesicht. Bauen, Ausprobieren und Zählen geben auch Kindern, die wenig sprechen, einen Weg, ihre Idee zu zeigen.",
+   "bildung": "Die Kinder erfahren, dass sich eine Schwierigkeit durch Erfinden und Nachbessern lösen lässt und dass ein Fehlversuch Hinweise gibt. Sie erleben sich als Erfinder, die Entscheidungen treffen. Zugleich erfahren sie, dass Hilfen beim Baden Grenzen haben.",
+   "reduktion": "Dichte, Verdrängung und Auftrieb werden nicht benannt. Die Regel „groß, leicht, voller Luft“ ist eine Vereinfachung, die für die Westen der Kinder gilt; die dicke Dose zeigt, dass Luft allein nicht genügt. Schweben und Salzwasser bleiben weg.",
+   "lernaufgabe": "„Baut eine Schwimmweste, die die Mutter oben hält, und findet heraus, wie viele Muttern sie trägt.“ Die Aufgabe hat viele Lösungen, das Wasser prüft jede, und die Tragezahl ruft zum Verbessern auf. Das Paar muss entscheiden, was es ändert.",
+   "methodik": "Gezeichnet wird vor dem Bauen, damit die Idee nicht aus dem Material entsteht und die Änderung sichtbar wird. Partnerarbeit an geteilten Wannen hält die Wartezeit klein. Der Beutel prall und platt folgt erst nach dem Bauen, als Prüfung der eigenen Erklärung, nicht als Vorgabe.",
+   "diff": "Alle bauen und messen die Tragezahl. Basis hat die Bildkarte mit zwei Korken und ändert eine Sache daran. Erweitert baut ohne Vorlage mit wenig Material und testet die dicke Dose. Entschieden wird nach der Zeichnung: Wer eine eigene Idee mit Grund erklärt, bekommt keine Vorlage.",
+   "schwierig": "Die Weste kippt, die Mutter hängt oben und zieht alles um: tiefer anbinden lassen und fragen, wo sie ruhig liegt. Kinder füllen den Becher mit Wasser: nachschauen lassen, wo die Luft geblieben ist. Sie glauben, Luft rette alles: an die Dose erinnern.",
+   "momente": "Beim Zeichnen zeigt sich, ob ein Kind an Größe oder Leichtigkeit denkt. Beim Nachbessern ist zu hören, was es ändert und warum. Bei der Tragezahl zeigt die Vermutung, wie es Luft einschätzt. Im Vergleich prall und platt wird sichtbar, ob es die Luft als Unterschied nennt."
+  },
+  "ziele": [
+   "Der Schüler kann vor dem Bauen mit einer Skizze nachvollziehbar eine Idee für eine Schwimmweste entwerfen.",
+   "Der Schüler kann an der Wanne zu zweit durch Ausprobieren und Nachbessern eine Weste, die eine Schraubenmutter oben hält, bauen.",
+   "Der Schüler kann an der eigenen Weste genau die Zahl der Muttern, die sie trägt, ermitteln.",
+   "Der Schüler kann am Vergleich von prallem und plattem Beutel mit eigenen Worten erklären, warum eine Weste mit viel Luft mehr trägt als eine ohne Luft.",
+   "Der Schüler kann am Beispiel der Schwimmflügel richtig eine Baderegel nennen."
+  ]
+ },
+ "blaetter": []
+}

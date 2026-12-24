@@ -129,16 +129,22 @@
     "tz": [
      3
     ],
-    "lehrer": "Legt das Winterbild in die Mitte: Stoff und Holzstäbchen sind abgefallen.\nErzählt: „Ayla und Kuba haben gestern alles mit dem Klebestift aufgeklebt. Heute Morgen lag die Hälfte auf dem Boden. Das Papier klebt noch.“\nFragt: „Woran kann das liegen? Was hättet ihr genommen?“\nSchreibt die Ideen an die Tafel und darüber die Frage: Klebt das morgen noch?\nStellt die vier Kleber auf und heftet die Kürzel dazu: KS Klebestift, BK Bastelkleber, WL Weißleim, KL Kleister.\nNennt das Ziel: „Wir testen, welcher Kleber wozu passt, und schreiben einen Klebe-Ratgeber.“",
-    "kinder": "Sehen sich die losen Teile an.\nVermuten, zum Beispiel „Der Klebestift ist zu schwach für Holz“, „Sie haben nicht fest gedrückt“, „Es war zu wenig Kleber“.\nBenennen die vier Kleber und sagen, wo sie ihn schon benutzt haben.",
+    "lehrer": "Legt das Winterbild in die Mitte: Stoff und Holzstäbchen sind abgefallen.\nErzählt die Geschichte von Ayla und Kuba.\nFragt: „Woran kann das liegen? Was hättet ihr genommen?“\nSchreibt die Ideen an und darüber die Frage: „Klebt das morgen noch?“\nStellt die vier Kleber auf und heftet die Kürzelkarten dazu.\nNennt das Ziel: „Wir testen, welcher Kleber wozu passt, und schreiben einen Klebe-Ratgeber.“",
+    "kinder": "Sehen sich die losen Teile an.\nHören die Geschichte.\nVermuten: „Der Klebestift ist zu schwach für Holz“, „Sie haben nicht fest gedrückt“, „Es war zu wenig Kleber“.\nBenennen die vier Kleber und sagen, wo sie ihn schon benutzt haben.",
     "medien": [
      {
       "typ": "frei",
-      "name": "Winterbild auf Pappe mit abgefallenem Stoffstück und zwei Holzstäbchen"
+      "name": "Winterbild mit abgefallenem Stoffstück und zwei Holzstäbchen, je 1 Klebstoff jeder Sorte"
      },
      {
-      "typ": "frei",
-      "name": "Klebestift, Bastelkleber, Weißleim, Kleister und vier Kürzelkarten"
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Geschichte zum Winterbild"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Kürzelkarten der Kleber"
      }
     ],
     "kommentar": "Ein missglücktes Werkstück gibt der Stunde eine echte Frage. Die Ideen der Kinder bleiben an der Tafel stehen, denn Kleberwahl, Menge und Andrücken werden alle geprüft oder geübt."
@@ -165,6 +171,11 @@
      {
       "typ": "blatt",
       "ref": "b1"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Kürzelkarten der Kleber"
      },
      {
       "typ": "frei",
@@ -205,17 +216,18 @@
       "ref": "b2"
      },
      {
-      "typ": "frei",
-      "name": "vier Stationen A bis D mit Streifen, Stoff, Holzstäbchen und je zwei Sätzen der vier Kleber"
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Startkarten"
      },
      {
       "typ": "frei",
-      "name": "24 Startkarten und 24 Trockenpappen"
+      "name": "vier Stationen A bis D, 24 Trockenpappen"
      },
      {
       "typ": "werkz",
       "ref": "timer",
-      "name": "Timer für 6 Minuten"
+      "name": "Timer"
      }
     ],
     "kommentar": "Jedes Kind arbeitet an jedem Werkstoffpaar und benutzt jeden Kleber einmal selbst. So wird das richtige Auftragen viermal geübt. Die Proben von heute müssen trocknen und werden in der nächsten Stunde geprüft.",
@@ -227,6 +239,16 @@
      "Fertig, wenn vier beschriftete Proben auf deiner Trockenpappe liegen.",
      "Nachbarkind prüft: Liegen die Streifen bündig? Steht das Kürzel darauf?",
      "Vier Klebeproben an den Stationen A bis D"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Legt die 3-cm-Schablone statt des Lineals an und lässt sich das Auftragen am ersten Platz noch einmal zeigen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Klebt mit demselben Kleber eine zweite Probe mit viel Kleber und prüft vor dem Wechsel, ob das Material für die nächste Gruppe reicht."
+     }
     ]
    },
    {
@@ -243,8 +265,8 @@
     "tz": [
      2
     ],
-    "lehrer": "Zeigt: „Diese Proben habe ich gestern geklebt. Sie sind trocken.“\nMacht die Schnabelprobe an einer Reserveprobe vor: zehnmal schütteln. Das obere lose Ende festhalten, an das untere die Klammer mit dem Becher hängen und 20 Steine einzeln hineinlegen. Becher abnehmen und beide Enden langsam auseinanderziehen.\nErklärt die Urteile: „los“ geht beim Schütteln oder am Becher auf. „mittel“ hält den Becher, geht mit den Fingern sauber auf. „fest“ bleibt zu oder das Material reißt.\nBildet acht Teams zu dritt, je zwei Teams prüfen dasselbe Werkstoffpaar.\nFragt herum: „Löst sich der Kleber oder geht das Material kaputt?“",
-    "kinder": "Prüfen die vier Proben ihres Paars. Ein Kind hält, eines legt Steine ein, eines zieht auf. Nach jeder Probe wandern die Aufgaben weiter.\nAlle drei sehen sich die Klebestelle an und kreisen auf ihrem Blatt „fest“, „mittel“ oder „los“ ein.\nKreuzen an, ob die Probe glatt oder wellig ist.",
+    "lehrer": "Zeigt: „Diese Proben habe ich gestern geklebt. Sie sind trocken.“\nMacht die Schnabelprobe an der Reserveprobe vor: zehnmal schütteln, das obere lose Ende halten, den Becher ans untere klammern, 20 Steine einzeln hineinlegen, Becher abnehmen und beide Enden langsam auseinanderziehen.\nErklärt die Urteile: „los“, „mittel“, „fest“.\nBildet acht Teams zu dritt, je zwei prüfen dasselbe Werkstoffpaar.\nFragt herum: „Löst sich der Kleber oder geht das Material kaputt?“",
+    "kinder": "Hören, woher die trockenen Proben kommen.\nSehen die drei Schritte.\nVerteilen die Aufgaben: halten, Steine einlegen, aufziehen. Nach jeder Probe wandern sie weiter.\nPrüfen die vier Proben ihres Paars und kreisen „fest“, „mittel“ oder „los“ und „glatt“ oder „wellig“ ein.\nSagen zum Beispiel: „Hier reißt das Papier, der Kleber hält.“",
     "medien": [
      {
       "typ": "blatt",
@@ -256,11 +278,7 @@
      },
      {
       "typ": "frei",
-      "name": "32 trockene Proben in 8 Tüten"
-     },
-     {
-      "typ": "frei",
-      "name": "je Team: Becher an Wäscheklammer, 20 Muggelsteine"
+      "name": "32 trockene Proben in 8 Tüten, je Team 1 Becher an Wäscheklammer und 20 Muggelsteine"
      }
     ],
     "kommentar": "Die Schnabelprobe geht für alle vier Werkstoffe gleich und braucht kein Messgerät. Die Finger zeigen am deutlichsten den Unterschied: Entweder lässt der Kleber los oder das Material gibt zuerst nach. Zwei Teams je Paar machen Zufallsergebnisse sichtbar.",
@@ -272,6 +290,16 @@
      "Fertig, wenn bei jedem Kleber ein Wort eingekreist ist.",
      "Vergleich mit dem zweiten Team, das dasselbe Paar prüft",
      "Blatt „Unser Klebe-Protokoll“, Teil „Schnabelprobe“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Liest die Testkarte Schritt für Schritt vor, während die anderen handeln, und kreist das Urteil ein."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Achtet im Team darauf, dass fair geprüft wird: gleich viele Steine, gleich langsames Ziehen."
+     }
     ]
    },
    {
@@ -289,20 +317,26 @@
     "tz": [
      3
     ],
-    "lehrer": "Trägt die Urteile der acht Teams in die Tabelle auf dem Ratgeber-Plakat ein.\nFragt bei Unterschieden: „Was kann bei einer Probe anders gewesen sein?“\nLenkt den Blick auf das Papier: „Wenn mehrere Kleber halten, woran entscheiden wir dann?“\nFragt: „Und wozu ist der Kleister gut?“ und ergänzt: Kleister für große Flächen und Pappmaché.\nGibt jedem Team einen Ratstreifen und lässt ihn mit dem Klebestift aufs Plakat kleben.\nRepariert mit zwei Kindern das Winterbild: Stoff mit Bastelkleber, Holz mit Weißleim.",
-    "kinder": "Stellen ihre Ergebnisse vor, zum Beispiel „Bei Holz blieb der Weißleim zu, der Klebestift ging schon am Becher auf“.\nVergleichen beide Teams eines Paars und mit ihrer Vermutung.\nBegründen: „Für Papier nehmen wir den Klebestift, weil er hält und das Papier glatt bleibt.“\nSchreiben den Ratstreifen, kleben ihn auf und ergänzen die Spalte „Unser Test zeigt“ und Aufgabe 1 mit dem Rat.",
+    "lehrer": "Trägt die Urteile der acht Teams in die Tabelle auf dem Plakat ein.\nFragt bei Unterschieden: „Was kann bei einer Probe anders gewesen sein?“\nFragt: „Wenn mehrere Kleber halten, woran entscheiden wir dann?“\nErgänzt: „Kleister nimmt man für große Flächen und Pappmaché.“\nGibt jedem Team einen Ratstreifen.\nRepariert mit zwei Kindern das Winterbild mit den Klebern, die der Ratgeber nennt.",
+    "kinder": "Lesen ihre Ergebnisse vor: „Bei Holz blieb der Weißleim zu.“\nVergleichen beide Teams eines Paars und ihre Vermutung.\nAntworten: „Er soll halten und das Papier soll glatt bleiben.“\nHören zu.\nSchreiben ihren Rat auf den Streifen, kleben ihn auf und füllen Aufgabe 1 aus.\nSehen beim Reparieren zu oder helfen.",
     "medien": [
      {
       "typ": "blatt",
       "ref": "b1"
      },
      {
-      "typ": "frei",
-      "name": "Plakat Klebe-Ratgeber, 8 Ratstreifen, Klebestifte"
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Wortkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Tafelbild und Merksatz"
      },
      {
       "typ": "frei",
-      "name": "Winterbild, Bastelkleber, Weißleim mit Pinsel"
+      "name": "Plakat mit Tabelle, 8 Ratstreifen, Winterbild"
      }
     ],
     "kommentar": "Aus acht Einzelbefunden entsteht eine Regel der Klasse. Die Kinder merken, dass Halten allein nicht reicht: Passend ist ein Kleber, der hält und das Werkstück glatt lässt. Das reparierte Bild führt zum Anfang zurück.",
@@ -337,19 +371,15 @@
     "medien": [
      {
       "typ": "frei",
-      "name": "24 kleine Zettel"
-     },
-     {
-      "typ": "frei",
-      "name": "Ratgeber-Plakat und Trockenpappen"
+      "name": "24 kleine Zettel, Ratgeber-Plakat und Trockenpappen"
      }
     ],
     "kommentar": "Der Zettel zeigt für jedes Kind einzeln, ob es die Regel auf einen neuen Fall anwenden kann. Die eigenen Proben halten die Frage bis zur nächsten Stunde offen."
    }
   ],
-  "material": "Winterbild: Pappe (A4) mit Papierformen, einem Stoffstück und zwei Holzstäbchen, alles nur mit Klebestift geklebt, Stoff und Holz abgelöst\nKleber je Station zweimal, also insgesamt: 8 Klebestifte, 8 Flaschen Bastelkleber, 8 Näpfe Weißleim und 8 Näpfe Kleister (reine Methylcellulose), je Napf ein Pinsel\nStation A: 72 Streifen Tonpapier, 10 cm × 3 cm\nStation B: 72 Streifen Graupappe (1 mm dick), 10 cm × 3 cm\nStation C: 36 Streifen Baumwollstoff und 36 Streifen Graupappe, je 10 cm × 3 cm\nStation D: 72 Holzstäbchen (Mundspatel oder breite Eisstiele)\nJe Station: Zeitungspapier, feuchter Lappen, zwei Lineale, Bleistifte, Blatt 2 (Stationskarten); 6 Schablonen aus Pappe (3 cm lang) für die Basis\nJe Kind: Blatt 1 (Klebe-Protokoll), eine Startkarte (je sechsmal KS, BK, WL, KL), eine Trockenpappe (A4) mit Namen, ein kleiner Zettel\nFür die Lehrkraft zum Einstieg und Vormachen: vier Kürzelkarten (KS, BK, WL, KL), Probestreifen, je ein Kleber jeder Sorte mit zwei Pinseln, Lineal, Timer\nAm Vortag kleben: 32 Proben, für jedes Paar A bis D mit jedem der vier Kleber zwei Stück, die zwei Streifen deckungsgleich nur an einem Ende 3 cm verklebt, am anderen Ende bleiben beide lose, beschriftet mit Stationsbuchstabe und Kürzel, ohne Gewicht getrocknet; dafür zusätzlich 16 Streifen Tonpapier, 24 Streifen Graupappe, 8 Streifen Baumwollstoff und 16 Holzstäbchen; 8 Tüten mit je 4 Proben desselben Paars; 1 Reserveprobe\nFür die Schnabelprobe je Team (8 Teams): 1 kleiner Joghurtbecher mit Schnur an einer Wäscheklammer, 20 Muggelsteine, Testkarte auf Blatt 2\nFür die Sicherung: Plakat „Klebe-Ratgeber“ mit Tabelle (Zeilen A bis D, Spalten KS, BK, WL, KL und „Unser Rat“), 8 Ratstreifen, Wortkarten (Papier, Pappe, Stoff, Holz, KS, BK, WL, KL, hält, bleibt glatt)\nVorher ausprobieren: Jede der 16 Verbindungen einmal mit der Schnabelprobe prüfen, mit genau diesem Material und diesen Klebern",
-  "notizen": "Didaktischer Schwerpunkt\n– Die Kinder wählen den Kleber nach den Werkstoffen. Dazu gehören zwei Prüffragen: Hält es? Bleibt das Werkstück glatt?\n– Auftragen und Andrücken werden an den Stationen geübt, geprüft werden die trockenen Proben vom Vortag.\n\nText zum Einstieg\n– „Ayla und Kuba haben gestern alles mit dem Klebestift aufgeklebt. Heute Morgen lag die Hälfte auf dem Boden. Das Papier klebt noch.“\n\nSo läuft die Schnabelprobe\n– Probe: zwei Streifen liegen aufeinander und sind nur an einem Ende verklebt. Bei Paar C hält man die Pappe, der Becher hängt am Stoff.\n– Schütteln: die Probe an einem Ende halten und zehnmal schütteln.\n– Becher: das obere lose Ende festhalten, die Klammer mit Becher ans untere, 20 Steine einzeln hineinlegen. Der Becher hängt knapp über dem Tisch.\n– Aufziehen: Becher abnehmen, beide losen Enden langsam auseinanderziehen.\n– Urteil: „los“ geht beim Schütteln oder am Becher auf, „mittel“ hält den Becher und geht sauber auf, „fest“ bleibt zu oder das Material reißt oder splittert.\n\nWomit zu rechnen ist (vorher prüfen, die Ergebnisse hängen vom Material ab)\n– Papier: oft halten alle vier Kleber. Dann entscheidet, ob das Papier glatt bleibt: Klebestift.\n– Pappe und Holz: Weißleim sollte sicher halten. Klebestift und Kleister gehen eher wieder auf.\n– Stoff auf Pappe: Bastelkleber oder Weißleim.\n– Weicht ein Ergebnis ab, gilt das Beobachtete. Gemeinsam fragen: War das Klebefeld gleich, wurde gedrückt, ist die Probe trocken?\n\nRatgeber und Tafelbild\n– Frage: Klebt das morgen noch?\n– Merksatz: Ein Kleber passt, wenn er hält und das Werkstück glatt bleibt. Passende Menge auftragen, fest andrücken, trocknen lassen.\n– Papier auf Papier: Klebestift. Pappe und Holz: Weißleim. Stoff: Bastelkleber. Große Flächen und Pappmaché: Kleister.\n\nStationen organisieren\n– Vier Gruppen zu sechs, jede Station ein Gruppentisch. Gewechselt wird im Uhrzeigersinn: A, B, C, D, A.\n– In jeder Gruppe kommt jede Startkarte ein- oder zweimal vor, dann reichen je zwei Kleber jeder Sorte.\n\nDifferenzierung\n– Basis: 3-cm-Schablone statt Messen, Auftragen wird noch einmal am Platz vorgemacht, Urteil nur einkreisen, Satzmuster und Wortkarten. Alle Stationen und alle Rollen.\n– Erweitert: an den Stationen zusätzliche Probe „viel“ und vor dem Wechsel das Material prüfen, beim Prüfen auf gleiche Bedingungen achten, Aufgabe 2 mit zwei Sternen auf dem Blatt.\n– Sprache: Klebefeld, andrücken, wellig, glatt, lose und hält werden am Gegenstand gezeigt.\n\nSicherheit\n– Nur die vier genannten Kleber. Kein Alleskleber, kein Sekundenkleber, keine Klebepistole.\n– Kleber nicht in Mund und Augen, nach den Stationen Hände waschen.\n– Holzstäbchen nur langsam auseinanderziehen, nicht zerbrechen; bei Splittern aufhören.\n– Heruntergefallene Steine gleich aufheben.\n\nNächste Stunde (etwa 10 Minuten)\n– Jedes Kind macht die Schnabelprobe an seinen vier Proben und vergleicht mit dem Ratgeber; die Proben „viel“ zeigen Wellen und Trockenzeit.\n\nWenn die Zeit knapp wird\n– An den Stationen entfällt die Sternprobe. In der Sicherung schreibt die Lehrkraft die Ratstreifen nach Diktat.\n– Reicht es auch dann nicht, klebt jedes Kind nur an zwei Stationen; die Schnabelprobe und der Ratgeber bleiben vollständig.",
-  "sachanalyse": "Kleber passend zum Werkstoff\n– Weißleim, auch Holzleim genannt, eignet sich für Karton, Pappe und Holz [[guvpap]]\n– Flüssiger Bastelkleber eignet sich für Papier, Karton und Stoff [[guvpap]]\n– Der Klebestift passt zu Papier auf Papier: Er bringt wenig Feuchtigkeit mit, sodass das Papier kaum wellt [[guvpap]]\n– Kleister ist für Kleisterpapier, Pappmaché und große Flächen geeignet [[guvpap]]\n\nRichtig auftragen\n– Bastelkleber wird sparsam aufgetragen und der Deckel wieder geschlossen [[guvpap]]\n– Weißleim wird mit dem Pinsel aufgetragen, die Teile werden zusammengepresst, und er trocknet durchsichtig [[guvpap]]\n– Kleister bleibt lange offen und lässt sich auswaschen, er enthält kein Lösemittel [[guvpap]]\n\nSicher kleben\n– Kleister aus Methylcellulose sowie Holzleim und Dispersionskleber gelten als unbedenklich [[guvpap]]\n– Alleskleber mit Lösemittel braucht ausreichende Lüftung, Sekundenkleber wird in der Schule nicht verwendet [[guvpap]]\n\nKleben als Prüfauftrag\n– Ein Stationenlernen der Handreichung lässt prüfen, welche Arbeitsmittel für welchen Werkstoff besonders gut geeignet sind [[swk 29]]\n– An der Klebestation der Handreichung stehen Holzleim, Alleskleber und Heißklebepistole für Holz, Kunststoffe und Stoff bereit [[swk 28, 29]]",
+  "material": "Kleber je Station zweimal: insgesamt je 8 Klebestifte, Flaschen Bastelkleber, Näpfe Weißleim und Näpfe Kleister (reine Methylcellulose), 16 Pinsel\nStreifen 10 cm × 3 cm: Station A 72 Tonpapier, B 72 Graupappe (1 mm), C 36 Baumwollstoff und 36 Graupappe; Station D 72 Mundspatel\nJe Station: Zeitungspapier, feuchter Lappen, 2 Lineale, Bleistifte\nJe Kind: Blatt 1 und 2, 1 Trockenpappe (A4), 1 Zettel\nPrüfen: 32 trockene Proben (dafür zusätzlich 16 Streifen Tonpapier, 24 Graupappe, 8 Stoff, 16 Mundspatel) und 1 Reserveprobe; 8 Becher an Wäscheklammern, 160 Muggelsteine\nSicherung: Plakat, 8 Ratstreifen, Winterbild",
+  "notizen": "Plan B\n– Zeit knapp: Sternprobe weglassen, Ratstreifen nach Diktat schreiben. Reicht es nicht, klebt jedes Kind nur an zwei Stationen.\nStationen\n– Vier Gruppen zu sechs, Wechsel im Uhrzeigersinn. Die Startkarte nennt den ersten Kleber, danach weiter in der Folge KS, BK, WL, KL.\nErwartete Ergebnisse\n– Papier: oft halten alle vier, dann entscheidet „glatt“. Pappe und Holz: Weißleim. Stoff: Bastelkleber oder Weißleim. Das hängt vom Material ab.\nSicherheit\n– Nur diese vier Kleber. Kein Alleskleber, kein Sekundenkleber, keine Klebepistole.\n– Nicht in Mund und Augen, danach Hände waschen.\n– Holzstäbchen langsam ziehen, bei Splittern aufhören. Steine gleich aufheben.\nNächste Stunde\n– Etwa 10 Minuten: Jedes Kind prüft seine vier eigenen Proben.",
+  "sachanalyse": "Kleber passend zum Werkstoff\n– Weißleim, auch Holzleim genannt, eignet sich für Karton, Pappe und Holz [[guvpap]]\n– Flüssiger Bastelkleber eignet sich für Papier, Karton und Stoff [[guvpap]]\n– Der Klebestift passt zu Papier auf Papier: Er bringt wenig Feuchtigkeit mit, sodass das Papier kaum wellt [[guvpap]]\n– Kleister ist für Kleisterpapier, Pappmaché und große Flächen geeignet [[guvpap]]\n\nRichtig auftragen\n– Bastelkleber wird sparsam aufgetragen und der Deckel wieder geschlossen [[guvpap]]\n– Weißleim wird mit dem Pinsel aufgetragen, die Teile werden zusammengepresst, und er trocknet durchsichtig [[guvpap]]\n– Kleister bleibt lange offen und lässt sich auswaschen, er enthält kein Lösemittel [[guvpap]]\n\nSicher kleben\n– Kleister aus Methylcellulose sowie Holzleim und Dispersionskleber gelten als unbedenklich [[guvpap]]\n– Alleskleber mit Lösemittel braucht ausreichende Lüftung, Sekundenkleber wird in der Schule nicht verwendet [[guvpap]]\n\nKleben als Prüfauftrag\n– Ein Stationenlernen der Handreichung lässt prüfen, welche Arbeitsmittel für welchen Werkstoff besonders gut geeignet sind [[swk 29]]",
   "lernvoraussetzungen": "Die Kinder haben mit Klebestift und flüssigem Kleber gebastelt und können mit dem Lineal in Zentimetern messen. Weißleim und Kleister mit dem Pinsel sind für manche neu. Oft wählen Kinder den Kleber, der gerade zur Hand ist. Der Wechsel an Stationen nach einem Zeichen sollte bekannt sein.",
   "lv": {
    "vw": [
@@ -420,6 +450,195 @@
    "Die Schülerinnen und Schüler können bei der Schnabelprobe nach den gleichen drei Schritten die Haltbarkeit von vier Klebstoffen prüfen.",
    "Die Schülerinnen und Schüler können mithilfe der Testergebnisse begründet einen passenden Klebstoff für ein Werkstoffpaar auswählen.",
    "Die Schülerinnen und Schüler können beim Wechsel der Stationen ordentlich und unfallsicher den Arbeitsplatz aufräumen."
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Der schwierige Fall",
+   "min": 6,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Think-Pair-Share"
+   ],
+   "tz": [
+    3
+   ],
+   "lehrer": "Stellt eine neue Aufgabe: „Ayla will ein Holzstäbchen als Mast auf eine Karte aus Pappe kleben. Das habt ihr nicht geprüft. Was ratet ihr ihr?“\nFragt: „Welche zwei Tests helfen euch bei der Antwort? Wie würdet ihr es prüfen?“",
+   "kinder": "Vergleichen die Ergebnisse von Pappe und Holz auf dem Plakat.\nSagen: „Weißleim, weil er bei Pappe und bei Holz gehalten hat. Prüfen würden wir es mit einer Probe.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "Ratgeber-Plakat, 1 Pappe, 1 Holzstäbchen"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn die Sicherung zügig läuft. Die Kinder schließen aus zwei Ergebnissen auf ein ungeprüftes Paar und merken, dass erst die Probe Gewissheit gibt. Das Stundenziel ist auch ohne die Aufgabe erreicht."
+  },
+  "dida": {
+   "exemplar": "Die vier Werkstoffpaare stehen für die Frage, die vor jeder Klebearbeit kommt: Was soll woran halten? An ihnen lässt sich zeigen, dass es keinen besten Kleber gibt, sondern einen passenden, und dass man das prüfen kann.",
+   "gegenwart": "Kinder dieser Klasse kleben beim Basteln und bei Plakaten und erleben, dass etwas wieder abfällt oder das Papier Wellen schlägt. Meist greifen sie zu dem Kleber, der gerade daliegt.",
+   "zukunft": "Kleber nach Werkstoff zu wählen, braucht jedes spätere Werkstück aus Pappe, Stoff oder Holz. Die Probe mit gleichen Bedingungen und dem Urteil nach festen Stufen kehrt beim Prüfen anderer Materialien wieder.",
+   "struktur": "Ob eine Verbindung hält, hängt von Kleber, Werkstoff, Menge, Andrücken und Trockenzeit ab. Im Versuch wird nur der Kleber je Werkstoffpaar verglichen, die anderen Größen bleiben gleich. Dazu kommt eine zweite Forderung: Das Werkstück soll glatt bleiben.",
+   "zugang": "Das auseinandergefallene Winterbild macht aus der Kleberwahl ein Problem, das jemand lösen muss. An der Schnabelprobe spüren die Finger, ob der Kleber loslässt oder das Material nachgibt.",
+   "reduktion": "Ausgewählt sind vier Kleber und vier Werkstoffpaare. Zwingen, Heißkleber und lösemittelhaltige Kleber bleiben weg. „Hält“ ist auf drei Stufen vereinfacht und gilt nur für diese Proben. Warum Kleber haftet, wird nicht erklärt, weil es nicht beobachtbar ist.",
+   "methodik": "Die Proben vom Vortag sind nötig, weil frisch geklebte noch nicht trocken sind. Trotzdem klebt jedes Kind selbst an jeder Station, damit das Auftragen geübt wird. Vermutet wird vor dem ersten Kleben, sonst gäbe es am Ende nichts zu vergleichen.",
+   "diff": "Alle kleben an vier Stationen, prüfen im Team und begründen eine Wahl. Die Basis hat Schablone, erneutes Vormachen, Testkarte zum Vorlesen und Wortkarten. Erweitert folgen die Probe mit viel Kleber, der Blick auf faires Prüfen und die Frage zum welligen Papier. Wer an der ersten Station falsch dosiert, bekommt die Schablone und das Vormachen.",
+   "schwierig": "Ein Ergebnis weicht von der Erwartung ab: Es gilt das Beobachtete, gemeinsam nach Klebefeld, Andrücken und Trockenzeit fragen. Kinder reißen mit Schwung: an der Reserveprobe langsames Ziehen noch einmal zeigen. Der Stationswechsel stockt: eine Minute früher ankündigen und nur die Kinder wandern lassen, das Material bleibt liegen."
+  },
+  "vorher": [
+   {
+    "t": "Alle 16 Verbindungen aus Werkstoffpaar und Kleber mit genau diesem Material kleben, trocknen lassen und mit der Schnabelprobe prüfen",
+    "tage": 7
+   },
+   {
+    "t": "Plakat „Klebe-Ratgeber“ mit Tabelle (Zeilen A bis D, Spalten KS, BK, WL, KL und „Unser Rat“) und 8 Ratstreifen vorbereiten",
+    "tage": 3
+   },
+   {
+    "t": "Winterbild auf Pappe (A4) kleben, alles nur mit Klebestift, Stoff und Holzstäbchen lösen",
+    "tage": 2
+   },
+   {
+    "t": "32 Proben kleben: je Paar A bis D mit jedem Kleber zwei Stück, nur an einem Ende 3 cm, beschriften, ohne Gewicht trocknen lassen; dazu 1 Reserveprobe",
+    "tage": 1
+   },
+   {
+    "t": "Streifen für die Stationen schneiden, 6 Schablonen (3 cm) und Start-, Kürzel- und Wortkarten vorbereiten, je 4 Proben eines Paars in 8 Tüten sortieren",
+    "tage": 1
+   },
+   {
+    "t": "Becher mit Schnur an Wäscheklammern und je 20 Muggelsteine für 8 Teams bereitlegen, Stationstische einrichten",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Geschichte zum Winterbild",
+    "art": "text",
+    "text": "Ayla und Kuba haben gestern alles mit dem Klebestift aufgeklebt.\nHeute Morgen lag die Hälfte auf dem Boden.\nDas Papier klebt noch."
+   },
+   {
+    "id": "k2",
+    "name": "Kürzelkarten der Kleber",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "KS\nKlebestift",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "BK\nBastelkleber",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "WL\nWeißleim",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "KL\nKleister",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Startkarten",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "KS",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "BK",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "WL",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "KL",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Wortkarten",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "basis",
+    "saetze": 2,
+    "liste": [
+     {
+      "v": "Papier",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Pappe",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Stoff",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Holz",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "hält",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "bleibt glatt",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Klebefeld",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "andrücken",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "wellig",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k5",
+    "name": "Tafelbild und Merksatz",
+    "art": "text",
+    "text": "Klebt das morgen noch?\n\nEin Kleber passt, wenn er hält und das Werkstück glatt bleibt.\nPassende Menge auftragen, fest andrücken, trocknen lassen.\n\nErwartet, es gilt euer Versuch:\nPapier auf Papier: Klebestift\nPappe auf Pappe: Weißleim\nStoff auf Pappe: Bastelkleber\nHolz auf Holz: Weißleim\nGroße Flächen und Pappmaché: Kleister"
+   }
   ]
  },
  "blaetter": [
@@ -429,7 +648,8 @@
    "s": {
     "titel": "Unser Klebe-Protokoll",
     "groesse": 13,
-    "lin": "4"
+    "lin": "3",
+    "klasse": "3"
    },
    "bs": [
     {
@@ -491,7 +711,7 @@
      "typ": "ueberschrift"
     },
     {
-     "text": "Wir prüfen Paar (A, B, C oder D): ______",
+     "text": "Wir prüfen Paar (einkreisen):   **A**  ·  **B**  ·  **C**  ·  **D**",
      "align": "links",
      "gr": "normal",
      "zeilenNr": false,
@@ -506,22 +726,22 @@
       ],
       [
        "KS",
-       "fest     mittel     los",
+       "fest  ·  mittel  ·  los",
        "glatt  /  wellig"
       ],
       [
        "BK",
-       "fest     mittel     los",
+       "fest  ·  mittel  ·  los",
        "glatt  /  wellig"
       ],
       [
        "WL",
-       "fest     mittel     los",
+       "fest  ·  mittel  ·  los",
        "glatt  /  wellig"
       ],
       [
        "KL",
-       "fest     mittel     los",
+       "fest  ·  mittel  ·  los",
        "glatt  /  wellig"
       ]
      ],
@@ -559,7 +779,9 @@
    "name": "Stationskarten und Testkarte",
    "s": {
     "titel": "Klebestationen",
-    "groesse": 14
+    "groesse": 14,
+    "klasse": "3",
+    "lin": "3"
    },
    "bs": [
     {

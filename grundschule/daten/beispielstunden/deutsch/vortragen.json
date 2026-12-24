@@ -18,7 +18,7 @@
     "t": "Redebeiträge (z. B. Vorträge, Gedichte, Buchvorstellungen, Rollenspiele, Interviews, Tonaufnahmen, Podcasts, Erklärvideos) planen und funktionsangemessen vortragen bzw. aufnehmen (erzählend, erklärend, informierend, argumentierend, präsentierend)"
    }
   },
-  "grobziel2": "Aufmerksam zuhören und zum Gehörten gezielt nachfragen",
+  "grobziel2": "Zum gehörten Vortrag bei Unklarheit nachfragen",
   "grobMeta2": {
    "th": [
     "sozial",
@@ -26,8 +26,8 @@
    ],
    "kb": "Zuhören",
    "quelle": {
-    "id": "th10-d-4",
-    "t": "gezielt nachfragen"
+    "id": "th26-d-6",
+    "t": "bei (inhaltlichem oder akustischem) Unverständnis nachfragen bzw. Medium mehrmals hören"
    }
   },
   "kinderziel": "Heute erzählst du frei von deinem Hobby und brauchst dafür nur ein paar Stichwörter.",
@@ -160,16 +160,22 @@
     "tz": [
      5
     ],
-    "lehrer": "Hält zweimal denselben Vortrag „Meine Zimmerpflanze“. Zuerst liest sie ganze Sätze vom Blatt ab, den Kopf gesenkt und leise.\nDann spricht sie mit vier Stichwortkarten, schaut die Kinder an.\nFragt: „Was war beim zweiten Mal anders? Was stand wohl auf meinen Karten?“\nZeigt die Karten: „Name: Ben. Gießen: sonntags.“ und nennt das Ziel: „Heute hältst du selbst einen kurzen Vortrag mit Stichwörtern.“",
-    "kinder": "Vergleichen beide Versionen und nennen Unterschiede, zum Beispiel „Du hast uns angeschaut“ oder „Beim ersten Mal war es eintönig“.\nVermuten, was auf den Karten steht, und lesen die vier Überschriften.",
+    "lehrer": "Hält zweimal denselben Vortrag „Meine Zimmerpflanze“. Zuerst liest sie den ganzen Text vom Blatt ab, den Kopf gesenkt und eintönig.\nDann spricht sie mit den vier Stichwortkarten und schaut die Kinder an.\nFragt: „Was war beim zweiten Mal anders? Was stand wohl auf meinen Karten?“\nZeigt die Karten, ordnet sie unter Anfang, Teil 1, Teil 2, Schluss und nennt das Ziel: „Heute hältst du selbst einen kurzen Vortrag mit Stichwörtern.“",
+    "kinder": "Vergleichen beide Fassungen und nennen Unterschiede, zum Beispiel: „Du hast uns angeschaut.“ oder „Beim ersten Mal war es eintönig.“\nVermuten, was auf den Karten steht, und lesen die vier Überschriften.",
     "medien": [
      {
-      "typ": "frei",
-      "name": "Vortrag der Lehrkraft mit vier Karten"
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Vortrag zum Vormachen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Karten zum Vormachen"
      },
      {
       "typ": "frei",
-      "name": "Tafel mit Gliederung: Anfang, Teil 1, Teil 2, Schluss"
+      "name": "eine Zimmerpflanze, Tafel mit der Gliederung"
      }
     ],
     "kommentar": "Der direkte Vergleich macht sichtbar, was Stichwörter bewirken: Blickkontakt und lebendige Sätze. Die Gliederung an der Tafel gibt allen denselben Bauplan.",
@@ -177,7 +183,7 @@
    },
    {
     "phase": "Planungsphase",
-    "min": 10,
+    "min": 9,
     "soz": [
      "ea"
     ],
@@ -189,7 +195,7 @@
     "tz": [
      1
     ],
-    "lehrer": "Teilt das Blatt „Meine Stichwortkarten“ aus. Lässt ein Thema wählen, das jedes Kind gut kennt: Hobby, Lieblingstier, Lieblingsspiel.\nSagt: „Schreibe nur Stichwörter, höchstens drei auf eine Zeile.“\nGeht herum und fragt: „Kannst du aus diesem Wort einen Satz sagen?“\nHilft Kindern mit Startschwierigkeiten mit einer Frage zum Thema.",
+    "lehrer": "Teilt das Blatt „Meine Stichwortkarten“ aus. Lässt ein Thema wählen, das jedes Kind gut kennt: Hobby, Lieblingstier oder Lieblingsspiel. Niemand muss etwas Privates erzählen.\nSagt: „Schreibe nur Stichwörter, höchstens drei auf eine Zeile.“\nGeht herum und fragt: „Kannst du aus diesem Wort einen Satz sagen?“\nHilft bei Startschwierigkeiten mit einer Frage zum Thema.",
     "kinder": "Wählen ein Thema, notieren auf jede Karte Stichwörter, schneiden die Karten aus und legen sie in die Reihenfolge.\nSchnelle Kinder zeichnen ein kleines Bild zum Zeigen dazu.",
     "medien": [
      {
@@ -209,32 +215,41 @@
     "kommentar": "Kurz und in Stichwörtern zu schreiben, zwingt dazu, das Wichtige auszuwählen. Ein vertrautes Thema entlastet, weil kein neues Wissen nötig ist.",
     "kommentarAp": "Jedes Kind wählt selbst, das macht das Sprechen persönlich bedeutsam. Die Lehrkraft hilft durch Nachfragen, nicht durch Vorsagen.",
     "auftrag": [
-     "10 Minuten",
+     "9 Minuten",
      "Schreibe auf jede Karte Stichwörter und schneide die Karten aus.",
      "Allein, bei Fragen leise mit dem Nachbarkind",
      "Gliederung an der Tafel, Beispielkarten der Lehrkraft",
      "Fertig, wenn vier Karten Stichwörter haben und in der richtigen Reihenfolge liegen.",
-     "Lies deine Karten leise und prüfe, ob du zu jedem Stichwort einen Satz sagen kannst.",
+     "Zu jedem Stichwort kannst du leise einen Satz sagen.",
      "Blatt „Meine Stichwortkarten“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Schreibt je Karte ein Stichwort und malt ein kleines Bild dazu."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Schreibt zwei bis drei Stichwörter je Karte und überlegt, welchen Gegenstand man zeigen kann."
+     }
     ]
    },
    {
     "phase": "Übungsphase",
-    "min": 10,
+    "min": 9,
     "soz": [
      "pa"
     ],
-    "ort": "an Stationen",
+    "ort": "am Platz",
     "methoden": [
-     "Partnerinterview",
-     "Rollenspiel"
+     "Partnerkontrolle"
     ],
     "tz": [
      2,
      5
     ],
-    "lehrer": "Stellt die Kinder zu zweit auf und erklärt: „Ein Kind spricht, das andere hört zu und zeigt mit dem Daumen, ob es alles gehört hat.“\nGibt nach vier Minuten das Wechselsignal.\nSagt: „Sprich im Stehen. Schau nach jeder Karte dein Partnerkind an.“\nBietet Kindern, die stark stocken, einen ruhigen Ort an.",
-    "kinder": "Halten ihren Vortrag zweimal, erst dem ersten, dann einem neuen Partnerkind.\nDie Zuhörenden sagen, welches Wort sie sich gemerkt haben. Die Vortragenden ändern eine Karte, wenn sie ins Stocken kommen.",
+    "lehrer": "Lässt Paare bilden: „Ein Kind spricht, das andere hört zu und merkt sich ein Wort.“\nGibt nach vier Minuten das Wechselsignal. Jedes Kind sucht sich ein neues Partnerkind.\nSagt: „Sprich im Stehen. Schau nach jeder Karte dein Partnerkind an.“\nBietet Kindern, die stark stocken, einen ruhigen Platz an.",
+    "kinder": "Halten ihren Vortrag zweimal, erst dem ersten, dann einem neuen Partnerkind.\nDie Zuhörenden nennen das Wort, das sie sich gemerkt haben.\nWer ins Stocken kommt, ändert das Stichwort auf der Karte.",
     "medien": [
      {
       "typ": "blatt",
@@ -248,16 +263,16 @@
      {
       "typ": "werkz",
       "ref": "laut",
-      "name": "Lautstärke"
+      "name": "Lautstärke-Anzeige"
      }
     ],
     "kommentar": "Zweimal mit verschiedenen Partnern zu üben macht die Sätze sicherer. Die Karten werden dabei auf ihre Brauchbarkeit geprüft.",
     "kommentarAp": "Zu zweit ist die Hemmschwelle niedrig. Kein Kind muss sofort vor der ganzen Klasse sprechen.",
     "auftrag": [
-     "10 Minuten",
+     "9 Minuten",
      "Halte deinen Vortrag zweimal mit den Stichwortkarten.",
      "Zu zweit, dann mit neuem Partnerkind",
-     "Stichwortkarten, Satzanfänge an der Tafel",
+     "Stichwortkarten, Satzanfänge auf dem Blatt",
      "Fertig, wenn du zweimal gesprochen und zweimal zugehört hast.",
      "Das Partnerkind sagt ein Wort, das es sich gemerkt hat.",
      "Stichwortkarten"
@@ -265,7 +280,7 @@
    },
    {
     "phase": "Vortragsphase",
-    "min": 10,
+    "min": 12,
     "soz": [
      "ga"
     ],
@@ -279,17 +294,22 @@
      3,
      4
     ],
-    "lehrer": "Bildet Vierergruppen und teilt das Blatt „So war dein Vortrag“ aus. Jedes Kind schreibt seinen Namen darauf und gibt es dem Kind rechts.\nSagt: „Nach jedem Vortrag stellt ein Kind eine Frage, dann gibt es ein Lob und höchstens einen Tipp.“\nHört bei mehreren Gruppen zu und notiert gelungene Formulierungen.",
-    "kinder": "Halten nacheinander ihren Kurzvortrag (etwa eine Minute).\nDas Kind mit dem Blatt hakt die Checkliste ab, alle dürfen fragen. Die Zuhörenden sagen: „Mir hat gefallen, dass …“, „Mein Tipp: …“.",
+    "lehrer": "Bildet Vierergruppen und teilt das Blatt „So war dein Vortrag“ aus. Jedes Kind schreibt seinen Namen darauf und gibt es dem Kind rechts.\nSagt: „Du hast das Blatt deines Nachbarn. Spricht er, hakst du ab. Danach stellt jemand eine Frage, dann gibt es ein Lob und höchstens einen Tipp.“\nGibt nach je 2,5 Minuten das Zeichen für das nächste Kind.\nHört bei mehreren Gruppen zu und notiert gelungene Sätze.",
+    "kinder": "Halten nacheinander ihren Kurzvortrag (etwa eine Minute).\nDas Kind mit dem Blatt hakt die Liste ab, alle dürfen nachfragen, zum Beispiel: „Wie oft machst du das?“\nEs sagt: „Mir hat gefallen, dass …“ und „Mein Tipp: …“.\nDanach bekommt jedes Kind sein Blatt zurück und füllt Aufgabe 4 aus.",
     "medien": [
      {
       "typ": "blatt",
       "ref": "b2"
      },
      {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Satzanfänge für Frage und Rückmeldung"
+     },
+     {
       "typ": "werkz",
       "ref": "gruppen",
-      "name": "Gruppen bilden"
+      "name": "Gruppen"
      },
      {
       "typ": "werkz",
@@ -300,13 +320,23 @@
     "kommentar": "In der Kleingruppe halten alle Kinder ihren Vortrag in derselben Zeit. Die feste Folge aus Frage, Lob und Tipp lenkt das Zuhören auf Inhalt und Vortragsweise.",
     "kommentarAp": "Die Satzanfänge sorgen dafür, dass Rückmeldungen freundlich bleiben. Die Gruppe ist ein geschützter Rahmen.",
     "auftrag": [
-     "10 Minuten",
+     "12 Minuten, je Kind etwa 2,5 Minuten",
      "Halte deinen Vortrag, höre zu und gib eine Rückmeldung.",
      "In der Vierergruppe",
-     "Checkliste und Satzanfänge auf dem Blatt",
+     "Liste auf dem Blatt und Satzanfänge",
      "Fertig, wenn jedes Kind gesprochen und eine Rückmeldung bekommen hat.",
-     "Das Kind mit deinem Blatt zeigt dir, was gelungen ist.",
+     "Du liest auf deinem Blatt, was gelungen ist.",
      "Blatt „So war dein Vortrag“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Darf im Sitzen vortragen, hakt die Liste ab und lobt mit „Mir hat gefallen, dass …“. Fragt mit „Wie oft …?“ oder „Wer hat dir …?“."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Spricht fast ohne Blick auf die Karten, fragt mit „Warum …?“ und belegt den Tipp mit einer Stelle aus dem Vortrag."
+     }
     ]
    },
    {
@@ -324,20 +354,20 @@
      4,
      5
     ],
-    "lehrer": "Fragt: „Wann hat dir deine Karte geholfen? Wann hast du sie gar nicht gebraucht?“\nBittet zwei freiwillige Kinder, ihren Vortrag zu zeigen oder nur den Anfang.\nLiest gelungene Rückmeldungen vor und lässt einschätzen: „Ich kann mit Stichwörtern frei sprechen.“",
-    "kinder": "Berichten von ihren Erfahrungen, zum Beispiel „Beim Wort Sonntag wusste ich sofort den ganzen Satz“.\nFreiwillige tragen vor, die anderen geben ein Lob. Alle schätzen sich mit dem Daumen ein.",
+    "lehrer": "Fragt: „Wann hat dir deine Karte geholfen? Was wäre passiert, wenn dort ganze Sätze gestanden hätten?“\nLässt den Satz „Mit Stichwörtern kann ich …“ beenden und schreibt zwei Antworten an.\nFragt: „Wer mag den Anfang seines Vortrags zeigen?“\nLässt mit dem Daumen einschätzen: „Ich kann mit Stichwörtern frei sprechen.“",
+    "kinder": "Berichten, zum Beispiel: „Beim Wort sonntags wusste ich sofort den ganzen Satz.“\nErgänzen: „Mit Stichwörtern kann ich euch anschauen.“\nFreiwillige zeigen den Anfang, die anderen geben ein Lob.\nSchätzen sich mit dem Daumen ein.",
     "medien": [
      {
       "typ": "frei",
-      "name": "Gliederung an der Tafel"
+      "name": "Tafel mit der Gliederung und dem Satzanfang „Mit Stichwörtern kann ich …“"
      }
     ],
     "kommentar": "Die Kinder benennen selbst, was die Karten leisten, und verbinden den Vergleich vom Anfang mit ihrer Erfahrung.",
     "kommentarAp": "Vor der Klasse vortragen ist freiwillig. Die Daumenprobe zeigt ehrlich, wer weiter Übung in der Kleingruppe braucht."
    }
   ],
-  "material": "Für jedes Kind: Blatt „Meine Stichwortkarten“ (zum Ausschneiden) und Blatt „So war dein Vortrag“, Schere\nFür die Lehrkraft: vier vorbereitete Stichwortkarten zum Vormachen, ein Zettel mit ganzen Sätzen zum Ablesen, eine Pflanze oder ein anderer Gegenstand, Timer\nTafel: Gliederung Anfang, Teil 1, Teil 2, Schluss und die Satzanfänge „Mir hat gefallen, dass …“, „Mein Tipp: …“",
-  "notizen": "Didaktischer Schwerpunkt\n– Im Mittelpunkt steht eine Fertigkeit: von Stichwörtern aus in ganzen Sätzen sprechen.\n– Plakat und digitale Präsentation folgen in eigenen Stunden.\n\nDifferenzierung\n– Basis: ein Stichwort und eine Zeichnung pro Karte, Satzanfänge, Vortrag zuerst nur vor einem Kind.\n– Erweitert: fast freies Sprechen mit Blickkontakt, ein Gegenstand zum Zeigen, Warum-Frage, Rückmeldung mit Beispiel.\n– Kinder, die stottern oder nicht vor anderen sprechen möchten: nur zu zweit, alternativ eine Aufnahme zuhause oder in einem ruhigen Raum. Niemand wird nach Sitzordnung aufgerufen.\n– Sprache: Die Wörter Stichwort, Anfang, Schluss, Blickkontakt und Rückmeldung mit Beispiel an der Tafel.\n\nWenn die Zeit knapp wird\n– In der Übungsphase reicht ein Partnerdurchgang. In der Vortragsphase genügen ein Lob und eine Frage.",
+  "material": "Für jedes Kind: Blatt „Meine Stichwortkarten“ und Blatt „So war dein Vortrag“, Schere, Stift\n1 Zimmerpflanze\nTafel, Timer",
+  "notizen": "Plan B\n– Wird die Zeit knapp, reicht in der Übungsphase ein Partnerdurchgang.\n– Ohne Pflanze wird der Vortrag mit einem anderen Gegenstand aus dem Raum gehalten.\nErwartete Ergebnisse\n– Vier Karten mit Stichwörtern, ein gehaltener Vortrag, eine Rückmeldung auf dem Blatt.\nRücksicht\n– Kinder, die stottern oder nicht vor anderen sprechen möchten, tragen nur einem Kind vor oder nehmen den Vortrag in Ruhe auf.\n– Niemand wird nach Sitzordnung aufgerufen.\nOrganisation\n– Bei 23 oder 25 Kindern entsteht eine Dreier- oder Fünfergruppe.\n– Die Wörter Stichwort, Anfang, Schluss und Rückmeldung vorab an die Tafel.",
   "sachanalyse": "Gesprochenes gut gestalten\n– Beim Informieren zählen ein zusammenhängender Aufbau sowie Sprechen in angemessener Lautstärke mit Blickkontakt vor einer Gruppe [[sks 38–39]]\n– Zu den Ausdrucksmitteln Stimme und Körpersprache gehören Tempo, Betonung, Pausen, Melodie, Lautstärke, Mimik und Gestik [[sks 38–39]]\n– Texte für den Vortrag werden in Einleitung, Hauptteil und Schlussteil gegliedert, das Vorwissen der Zuhörer wird mitgedacht [[sks 38–39]]\n\nPräsentieren und Rückmelden\n– Beim Vorstellen eigener Produkte helfen fachgerechte Begriffe, angemessene Lautstärke und angemessenes Tempo sowie wertschätzende Formulierungen wie „Dein Werk gefällt mir, weil …“ [[sks 76]]\n– Sprachliche Hilfen können in der Präsentations- und Reflexionsphase eine wertvolle Unterstützung sein [[sks 76]]\n– Mit Auftragskarten für Sprecher, Hörer und Zeiger lässt sich eine Präsentation in Rollen aufteilen [[sks 77]]\n\nAnlässe zum Sprechen\n– Wiederkehrende Sprechanlässe wie ein Kalender-Dienst müssen nicht jedes Mal neu begründet werden [[sks 53]]\n– Sprachrituale wie Kalender-Dienst, Begrüßungs-Dienst oder Lied der Woche schaffen Sprechanlässe [[sks 54]]\n\nKinder, denen das Sprechen schwerfällt\n– Bei Stottern Methoden mit hohem Erwartungsdruck vermeiden und in Zweier- oder Kleingruppen üben [[sks 82]]\n– Kinder mit selektivem Mutismus nicht unter Druck setzen und nicht in den Mittelpunkt der Klasse stellen [[sks 83]]",
   "lernvoraussetzungen": "Die Kinder können in ganzen Sätzen von Erlebnissen erzählen, lesen und schreiben einfache Wörter sicher und kennen Partner- und Gruppenarbeit. Das Planen mit Stichwörtern und das Rückmelden nach Kriterien ist für viele neu.",
   "lv": {
@@ -403,7 +433,133 @@
    "Die Schülerinnen und Schüler können nach einem Vortrag der Kleingruppe passend zum Gehörten eine Nachfrage stellen.",
    "Die Schülerinnen und Schüler können mit der Checkliste und zwei Satzanfängen wertschätzend zu einem Vortrag eine Rückmeldung geben.",
    "Die Schülerinnen und Schüler können am Vergleich eines abgelesenen und eines frei gehaltenen Vortrags nachvollziehbar begründen, warum Stichwörter beim freien Sprechen helfen."
-  ]
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Karten weg",
+   "min": 5,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Partnerkontrolle"
+   ],
+   "tz": [
+    2,
+    5
+   ],
+   "lehrer": "Sagt: „Dreh deine Karten um. Halte den Vortrag noch einmal. Schau nur nach, wenn du nicht weiterweißt.“\nFragt danach: „Welche Karte hast du gebraucht? Warum gerade die?“",
+   "kinder": "Sprechen aus dem Kopf und drehen bei Bedarf eine Karte um.\nSagen zum Beispiel: „Die Tipp-Karte, weil ich den Tipp erst heute ausgedacht habe.“",
+   "medien": [
+    {
+     "typ": "blatt",
+     "ref": "b1"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn alle zweimal geübt haben. Die Kinder merken, dass ein Stichwort an einen ganzen Gedanken erinnert, ohne dass etwas auswendig gelernt wurde."
+  },
+  "vorher": [
+   {
+    "t": "Vier Karten zum Vormachen drucken und den Vortragstext zum Ablesen ausdrucken",
+    "tage": 1
+   },
+   {
+    "t": "Blätter kopieren, Satzanfänge drucken, Scheren bereitlegen",
+    "tage": 1
+   },
+   {
+    "t": "Gliederung an die Tafel schreiben, Pflanze bereitstellen",
+    "tage": 0
+   },
+   {
+    "t": "Vierergruppen festlegen; Kindern, die nicht vor anderen sprechen möchten, vorab eine Partnerlösung anbieten",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Vortrag zum Ablesen",
+    "art": "text",
+    "text": "Mein Thema ist meine Zimmerpflanze. Ich habe sie Ben genannt. Ben steht am Fenster, weil er viel Licht mag. Jeden Sonntag gieße ich ihn mit einem kleinen Becher Wasser. Am liebsten mag ich, wenn ein neues Blatt wächst. Es ist erst zusammengerollt und geht dann langsam auf. Mein Tipp für euch ist: Gießt nicht zu viel, sonst werden die Wurzeln faul."
+   },
+   {
+    "id": "k2",
+    "name": "Karten zum Vormachen",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Name: Ben, am Fenster",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Gießen: sonntags, 1 Becher",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "neues Blatt: rollt auf",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Tipp: nicht zu nass",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Satzanfänge Frage und Rückmeldung",
+    "art": "karten",
+    "gr": "streifen",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Wie oft …?",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Wer hat dir …?",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Warum …?",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Mir hat gefallen, dass …",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Mein Tipp: …",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   }
+  ],
+  "dida": {
+   "exemplar": "Der Kurzvortrag über ein Hobby steht für jedes Informieren vor Zuhörern: Man ordnet, was man weiß, merkt sich die Reihenfolge an wenigen Wörtern und bildet die Sätze beim Sprechen. Das eigene Thema ist gewählt, damit die ganze Aufmerksamkeit auf dieser Technik liegen kann.",
+   "gegenwart": "Drittklässler sollen in mehreren Fächern Ergebnisse vorstellen, etwa ein Tier oder ein Buch. Viele schreiben dafür den ganzen Text auf und lesen ihn ab. Von Hobbys erzählen sie dagegen frei und lebendig, und daran knüpft die Stunde an.",
+   "zukunft": "Gliederung und Stichwortzettel werden für Referate in Klasse 4 und für jede Präsentation danach gebraucht. Auf dem Verdichten zu Stichwörtern bauen auch das Mitschreiben und das Zusammenfassen von Texten auf.",
+   "struktur": "Gliederung, Stichwort und Satz hängen zusammen: Die Gliederung legt die Reihenfolge fest, das Stichwort ruft einen Gedanken auf, der Satz entsteht erst im Moment. Steht ein ganzer Satz auf der Karte, wird aus dem Sprechen Lesen, und der Blick verlässt die Zuhörer.",
+   "zugang": "Die Lehrkraft zeigt denselben Vortrag abgelesen und frei. Den Unterschied hört und sieht jedes Kind sofort, und die Karten werden zur gesuchten Erklärung. Wer beim Schreiben Mühe hat, kann ein Bild auf die Karte malen.",
+   "reduktion": "Vier Karten mit vorgegebenen Teilen ersetzen eine selbst entworfene Gliederung. Plakat, Folien und Zeitvorgaben bleiben weg. Dass ein Vortrag immer mit einem Tipp endet, ist eine Vereinfachung für diesen Anlass. Anfang und Schluss braucht er aber in jedem Fall.",
+   "methodik": "Geübt wird zweimal zu zweit, bevor die Vierergruppe zuhört: Stockstellen zeigen sich so im kleinen Rahmen und die Karte kann noch geändert werden. Vor der ganzen Klasse trägt niemand verpflichtend vor, weil 24 Vorträge die Stunde sprengen und viele nur warten würden. Die Liste liegt beim Nachbarkind, damit der Sprecher nur sprechen muss.",
+   "diff": "Alle planen vier Karten, üben zweimal und halten den Vortrag in der Gruppe. Basis hat ein Stichwort und ein Bild je Karte, die Satzanfänge auf dem Blatt und darf im Sitzen sprechen. Erweitert spricht fast ohne Karte, zeigt einen Gegenstand und stellt Warum-Fragen. Die Lehrkraft entscheidet in der Übungsphase, wem sie den Gegenstand oder die Sitzmöglichkeit anbietet.",
+   "schwierig": "Kinder schreiben ganze Sätze: ein Wort unterstreichen lassen und den Rest streichen. Ein Kind findet kein Thema: nach dem Weg zur Schule oder dem Lieblingsessen fragen. Die Rückmeldung wird allgemein („war gut“): auf eine Zeile der Liste zeigen und „An welcher Stelle?“ fragen."
+  }
  },
  "blaetter": [
   {
@@ -412,7 +568,8 @@
    "s": {
     "titel": "Meine Stichwortkarten",
     "groesse": 14,
-    "lin": "3"
+    "lin": "3",
+    "klasse": "3"
    },
    "bs": [
     {
@@ -445,7 +602,8 @@
    "s": {
     "titel": "So war dein Vortrag",
     "groesse": 13,
-    "lin": "3"
+    "lin": "3",
+    "klasse": "3"
    },
    "bs": [
     {
@@ -454,7 +612,6 @@
      "punkte": false,
      "name": false,
      "spalten": 12,
-     "titelAn": false,
      "typ": "bewertung",
      "text": "Blick | Du hast die Zuhörer angeschaut.\nStimme | Du hast laut und deutlich gesprochen.\nSätze | Du hast in ganzen Sätzen gesprochen.\nAufbau | Es gab einen Anfang und einen Schluss."
     },
@@ -479,6 +636,14 @@
      "loesung": "Zum Beispiel: Sprich beim Schluss etwas langsamer.",
      "niveau": 2,
      "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Wenn du dein Blatt zurückhast: Das mache ich beim nächsten Vortrag:",
+     "loesung": "Zum Beispiel: Ich schaue nach jeder Karte hoch.",
+     "niveau": 0,
+     "z": 3,
      "lin": "",
      "typ": "aufgabe"
     }

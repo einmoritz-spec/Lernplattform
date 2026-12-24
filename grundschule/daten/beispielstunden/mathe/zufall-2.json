@@ -65,7 +65,7 @@
     "diff": {
      "an": true,
      "basis": "mit zwei Farben und den Wörtern sicher, möglich, unmöglich",
-     "erw": "mit ungleich großen Flächen und einer Punkteregel, die das Spiel fair macht"
+     "erw": "mit einer Bestellung samt Punkteregel, die das Spiel fair macht"
     },
     "quelle": {
      "id": "th26-m-22",
@@ -136,15 +136,20 @@
     "tz": [
      1
     ],
-    "lehrer": "Hängt zwei Räder mit 8 Feldern auf: Rad 1 mit 4 roten und 4 blauen, Rad 2 mit 7 roten und 1 blauen Feld.\nFragt: „Du gewinnst bei Blau. Welches Rad nimmst du?“\nDreht Rad 2 fünfmal mit der Büroklammer (flach auf dem Tisch, ein Kind nennt die Farbe).\nNennt das Vorhaben: „Für unseren Jahrmarkt baut jede Gruppe ein Rad auf Bestellung.“",
+    "lehrer": "Hängt zwei Räder mit je 8 Feldern auf: Rad 1 mit 4 roten und 4 blauen, Rad 2 mit 7 roten und 1 blauen Feld.\nFragt: „Du gewinnst bei Blau. Welches Rad nimmst du?“\nDreht Rad 2 fünfmal mit der Büroklammer (flach auf dem Tisch, ein Kind nennt die Farbe).\nKündigt an: „Für unseren Jahrmarkt baut jede Gruppe ein Rad auf Bestellung.“",
     "kinder": "Stellen sich vor das gewählte Rad.\nBegründen: „Bei Rad 1 ist die blaue Fläche größer.“ „Beide haben Blau, also ist es egal.“\nSehen: Blau kommt bei Rad 2 selten, kann aber kommen.\nHören den Auftrag und überlegen, was eine Bestellung sein könnte.",
     "medien": [
      {
       "typ": "frei",
       "name": "zwei große Räder, Büroklammer, Bleistift"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Räder für den Einstieg und die Reserve"
      }
     ],
-    "kommentar": "Beide Räder zeigen dieselben Farben. So kann nur die Fläche den Unterschied erklären, und die Idee „jede Farbe ist gleich wahrscheinlich“ kommt zur Sprache."
+    "kommentar": "Beide Räder zeigen dieselben Farben. So kann nur die Fläche den Unterschied erklären, und die Annahme „jede Farbe ist gleich wahrscheinlich“ kommt zur Sprache."
    },
    {
     "phase": "Werkstatt: Bestellung entwerfen",
@@ -161,8 +166,8 @@
     "tz": [
      2
     ],
-    "lehrer": "Lässt jede Gruppe eine Bestellkarte ziehen (Basisgruppen aus dem Stapel 1 und 2, Erweitert aus 5 und 6, die anderen aus 3 und 4).\nZeigt das Blatt: „Erst malt jedes Kind seinen Vorschlag, dann einigt ihr euch.“\nFragt: „Wie viele Felder braucht Rot mindestens? Geht es auch anders?“\nGibt jeder fertigen Gruppe ein leeres Rad für das Gruppenrad.",
-    "kinder": "Lesen die Bestellung vor und klären jedes Wort.\nMalen allein einen Vorschlag auf ihr Blatt.\nVergleichen die vier Räder: Welche passen, welche nicht? Sie finden oft mehrere richtige.\nMalen ein Vorschlagsrad als Gruppenrad aus. Erweitertgruppen erfinden dazu die Punkteregel.",
+    "lehrer": "Lässt jede Gruppe eine Bestellkarte ziehen: zwei Basisgruppen aus den Karten 1 und 2, zwei Gruppen aus 3 und 4, zwei Erweitertgruppen aus 5 und 6.\nZeigt das Blatt: „Erst malt jedes Kind seinen Vorschlag, dann einigt ihr euch.“\nFragt: „Wie viele Felder braucht Rot mindestens? Geht es auch anders?“\nGibt jeder fertigen Gruppe ein weiteres Blatt für das Gruppenrad.",
+    "kinder": "Lesen die Bestellung vor und klären jedes Wort.\nMalen allein einen Vorschlag auf ihr Blatt.\nVergleichen die vier Räder: Welche passen, welche nicht? Oft sind mehrere richtig.\nMalen das Gruppenrad aus.",
     "medien": [
      {
       "typ": "blatt",
@@ -171,6 +176,16 @@
      {
       "typ": "frei",
       "name": "Bestellkarten 1 bis 6, je Gruppe ein weiteres Blatt als Gruppenrad, Buntstifte rot, blau, gelb"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Bestellkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Bildkarten für die Chance von Blau"
      }
     ],
     "kommentar": "Erst allein, dann vergleichen: Jedes Kind muss die Bedingung selbst in Felder übersetzen. Mehrere passende Lösungen zeigen, dass es auf die Anteile und nicht auf die Lage ankommt.",
@@ -182,6 +197,16 @@
      "Fertig, wenn das Gruppenrad ausgemalt ist.",
      "Zählt die Felder jeder Farbe und lest die Bestellung noch einmal.",
      "Gruppenrad"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Karte 1 oder 2 mit zwei Farben. Die Bildkarten sicher, möglich, unmöglich liegen daneben."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Karte 5 oder 6: Das Rad ist vorgegeben. Die Gruppe erfindet dazu eine Punkteregel, die das Spiel fair macht, und rechnet nach."
+     }
     ]
    },
    {
@@ -246,6 +271,11 @@
      {
       "typ": "frei",
       "name": "Tafel, Protokolle"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Tafelbild und Lösungen"
      }
     ],
     "kommentar": "Die Abweichungen werden nicht wegerklärt. An ihnen trennt sich die Chance, die man am Rad abliest, vom einzelnen Ergebnis, das niemand vorhersagt."
@@ -264,17 +294,26 @@
     "tz": [
      4
     ],
-    "lehrer": "Lässt je Gruppe zwei Kinder als Schausteller am Rad, zwei besuchen. Nach 12 Minuten Tausch.\nGibt jedem Besuchspaar Laufzettel: Standnummer, Bestellung erfüllt ja oder nein, ein Satz.\nNennt die Spielregel: Felder ansehen, Chance beschreiben, auf eine Farbe tippen, fünfmal drehen.\nFragt an den Ständen: „Woran prüfst du die Bestellung: am Drehen oder an den Feldern?“",
-    "kinder": "Schausteller lesen ihre Bestellung vor und erklären ihr Rad.\nBesucher sagen: „Rot ist wahrscheinlicher als Blau, Gelb ist unmöglich“, tippen und drehen.\nPrüfen die Bestellung durch Zählen der Felder und notieren ja oder nein mit Grund.\nBesuchen in 12 Minuten etwa drei Stände. An Erweitertständen spielen sie 8 Drehungen mit Punkten.",
+    "lehrer": "Lässt je Gruppe zwei Kinder als Schausteller am Rad und zwei als Besuchspaar herumgehen. Nach 12 Minuten wird getauscht.\nGibt jedem Besuchspaar einen Laufzettel.\nNennt die Spielregel: Felder ansehen, Chancen beschreiben, auf eine Farbe tippen, fünfmal drehen.\nFragt an den Ständen: „Woran prüfst du die Bestellung: am Drehen oder an den Feldern?“",
+    "kinder": "Schausteller lesen ihre Bestellung vor und erklären ihr Rad.\nBesucher sagen zum Beispiel: „Rot ist wahrscheinlicher als Blau, Gelb ist unmöglich“, tippen und drehen.\nPrüfen die Bestellung durch Zählen der Felder und schreiben ja oder nein mit Grund.\nBesuchen in 12 Minuten bis zu drei Stände. Bei Punkterädern spielen sie 8 Drehungen um Punkte.",
     "medien": [
      {
-      "typ": "frei",
-      "name": "6 Gruppenräder mit Bestellkarte, 12 Laufzettel, 12 Büroklammern"
+      "typ": "blatt",
+      "ref": "b2"
      },
      {
       "typ": "werkz",
       "ref": "timer",
       "name": "Timer"
+     },
+     {
+      "typ": "frei",
+      "name": "6 Gruppenräder mit Bestellkarte, 12 Büroklammern"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Bildkarten für die Chance von Blau"
      }
     ],
     "kommentar": "Die Kinder lesen Chancen an fremden Rädern ab. Das Prüfen der Bestellung gelingt nur über die Fläche, nicht über das Glück beim Tippen.",
@@ -283,7 +322,7 @@
      "Spielt an drei Ständen und prüft die Bestellung.",
      "Zu zweit",
      "Bildkarten sicher, möglich, unmöglich; Wortkarten",
-     "Fertig, wenn der Laufzettel drei Zeilen hat.",
+     "Fertig, wenn der Laufzettel mindestens zwei Zeilen hat.",
      "Die Schausteller zeigen ihre Bestellkarte zum Vergleich.",
      "Laufzettel"
     ]
@@ -314,8 +353,8 @@
     "kommentar": "Der Satz mit „wahrscheinlich“ sichert den Unterschied zu „sicher“. Die Änderungsfrage verbindet Fläche und Chance ein letztes Mal."
    }
   ],
-  "material": "Je Kind: Blatt „Unser Glücksrad auf Bestellung“, Buntstifte rot, blau, gelb, Bleistift\nJe Gruppe (6): 1 zusätzliches Blatt für das Gruppenrad (auf Pappe geklebt), 2 Büroklammern, 1 Bestellkarte\nJahrmarkt: 12 Laufzettel mit drei Zeilen „Stand ___ Bestellung erfüllt? ja / nein, weil ___“\nTafel: 2 große Räder (4 rot und 4 blau; 7 rot und 1 blau), Wortkarten sicher, wahrscheinlich, möglich, unmöglich\nBasis: Bildkarten „sicher“ (alle Felder voll), „möglich“ (einige Felder), „unmöglich“ (kein Feld)\nErweitert: Karte „Macht das Spiel fair: Wer bei Rot oder Blau wie viele Punkte bekommt, bestimmt ihr.“",
-  "notizen": "Didaktischer Schwerpunkt\n– Die Fläche einer Farbe bestimmt ihre Chance, den einzelnen Dreh sagt sie nicht voraus.\n– Die Felder werden gezählt, mit Brüchen wird nicht gerechnet.\nBestellkarten (mögliche Lösung in Klammern, Felder von 8)\n– 1 (Basis): „Rot ist wahrscheinlicher als Blau. Gelb ist unmöglich.“ (z. B. 6 rot, 2 blau)\n– 2 (Basis): „Blau ist möglich, aber nicht sicher. Rot ist unmöglich.“ (z. B. 3 blau, 5 gelb)\n– 3: „Gelb ist am wahrscheinlichsten. Rot ist am wenigsten wahrscheinlich.“ Alle drei Farben kommen vor. (z. B. 5 gelb, 2 blau, 1 rot)\n– 4: „Rot und Blau haben die gleiche Chance. Gelb ist möglich, aber weniger wahrscheinlich als Rot.“ (z. B. 3 rot, 3 blau, 2 gelb)\n– 5 (Erweitert): „6 rote und 2 blaue Felder. Macht das Spiel mit Punkten fair.“ (Rot 1 Punkt, Blau 3 Punkte: 6 mal 1 und 2 mal 3)\n– 6 (Erweitert): „5 rote und 3 blaue Felder. Macht das Spiel mit Punkten fair.“ (Rot 3 Punkte, Blau 5 Punkte: 5 mal 3 und 3 mal 5)\n– Fair heißt hier: Nach sehr vielen Drehungen haben beide ungefähr gleich viele Punkte. In einem kurzen Spiel kann trotzdem eine Seite klar vorn liegen.\nDrehen\n– Das Rad liegt flach. Vorher ausprobieren: Die Klammer muss frei um die Bleistiftspitze kreisen.\n– Auf einer Linie oder neben dem Rad: noch einmal.\nTafelbild\n– Mehr Felder, größere Chance.\n– Was beim nächsten Dreh kommt, weiß niemand (außer die Farbe ist sicher oder unmöglich).\nDifferenzierung\n– Basis: Bestellung 1 oder 2, zwei Farben, Bildkarten; im Jahrmarkt Chancen mit den drei Bildkarten zeigen.\n– Erweitert: Bestellung 5 oder 6 mit Punkteregel; am Stand spielen die Gäste 8 Drehungen um Punkte.\n– Alle drehen, schreiben und erklären.\nSicherheit\n– Bleistift senkrecht halten und Abstand zum Gesicht, Büroklammer nicht wegschnippen.\nWenn die Zeit knapp wird\n– Nur 20 Drehungen (in der Tabelle 40 durch 20 ersetzen lassen), im Jahrmarkt nur zwei Stände je Paar.",
+  "material": "Je Kind: Blatt „Unser Glücksrad“, Buntstifte rot, blau, gelb, Bleistift\nJe Gruppe (6): 1 weiteres Blatt als Gruppenrad, 1 Pappe, Klebestift, 2 Büroklammern\nJahrmarkt: 12 Laufzettel\nTafel: Magnete, Wörter sicher, wahrscheinlich, möglich, unmöglich\nTimer",
+  "notizen": "Plan B\n– Zeit knapp: nur 20 Drehungen (in der Tabelle 40 durch 20 ersetzen), im Jahrmarkt zwei Stände je Paar.\n– Büroklammer dreht schlecht: etwas aufbiegen oder einen fertigen Zeiger benutzen.\nErwartete Ergebnisse\n– Siehe Karte „Tafelbild und Lösungen“. Viele Räder sind richtig, solange die Bedingung an den Feldern stimmt.\n– Die Strichlisten weichen von der Felderzahl ab. Das ist Zufall.\nSicherheit\n– Bleistift senkrecht halten, Abstand zum Gesicht, Büroklammer nicht wegschnippen.\nOrganisation\n– Stände mit Nummern 1 bis 6 versehen und den Wechsel ansagen. Liegt die Klammer auf einer Linie, wird noch einmal gedreht.",
   "sachanalyse": "Glücksrad und Fläche\n– Beim Glücksrad hängt die Chance nicht nur von der Zahl der Farben ab, entscheidend ist, wie viel Fläche eine Farbe hat [[pkdgsrad pkdgsrad:1]]\n– Ein Rad mit 8 gleich großen Feldern kann etwa 1 weißes, 2 blaue, 2 rote und 3 grüne Felder haben [[pkdgsrad pkdgsrad:1]]\n– Kinder können eigene Glücksräder und Gewinnregeln erfinden [[pkdgsrad pkdgsrad:1]] [[pkdgsab4 pkdgsab4:1]]\nBegriffe und Grenzen der Vorhersage\n– In der Grundschule beschränkt man sich auf Wörter wie sicher, wahrscheinlich und unmöglich und verzichtet auf Zahlenwerte [[pkddhwbasis 1]] [[pkdzzbasis 1]]\n– Sicher heißt, ein Ereignis tritt auf jeden Fall ein, unmöglich, es tritt niemals ein [[pkdfm16 21]]\n– Eine Wahrscheinlichkeit sagt nicht vorher, was eintritt, sie gibt nur die Chance an [[pkdfm16 32]]\nTypische Vorstellungen\n– Manche meinen, ein früheres Ergebnis beeinflusse, was als Nächstes wahrscheinlich ist [[pkdzzbasis 2]]\n– Auch die Lieblingsfarbe oder gutes Zureden sollen nach Meinung mancher Kinder helfen [[pkddhwbasis 3]]\nAlltag\n– Glücksräder auf der Kirmes und Brettspiele bringen Zufall in den Alltag der Kinder [[pkddhwbasis 1]]",
   "lernvoraussetzungen": "Die Kinder haben mit Würfeln, Losen oder Glücksrädern gespielt und benutzen Wörter wie sicher und möglich im Alltag. Strichlisten können sie führen. Chancen planvoll herzustellen ist neu.",
   "lv": {
@@ -392,7 +431,154 @@
    "Der Schüler kann nach einer Bestellkarte passend ein Glücksrad mit acht gleich großen Feldern entwerfen.",
    "Der Schüler kann bei 40 Drehungen in der Gruppe vollständig die Ergebnisse in einer Strichliste festhalten.",
    "Der Schüler kann beim Jahrmarkt an fremden Rädern mit den Wörtern sicher, wahrscheinlich, möglich und unmöglich die Chancen beschreiben."
-  ]
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Kommt es auf die Lage an?",
+   "min": 6,
+   "soz": [
+    "pa"
+   ],
+   "ort": "Halbkreis",
+   "methoden": [
+    "Think-Pair-Share"
+   ],
+   "tz": [
+    1
+   ],
+   "lehrer": "Zeigt zwei Räder mit je 4 roten und 4 blauen Feldern: eines halb und halb, eines immer abwechselnd. „Auf welchem gewinnt Blau eher?“",
+   "kinder": "Überlegen erst allein, dann zu zweit.\nZählen die Felder und begründen: „Beide haben 4 blaue Felder. Die Chance ist gleich, auch wenn sie anders liegen.“",
+   "medien": [
+    {
+     "typ": "karten",
+     "ref": "k3",
+     "name": "Räder für den Einstieg und die Reserve"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn der Jahrmarkt früh endet. Die Frage trennt die Anordnung von der Fläche, die allein über die Chance entscheidet."
+  },
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Bestellkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Nr. 1: Rot ist wahrscheinlicher als Blau. Gelb ist unmöglich.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Nr. 2: Blau ist möglich, aber nicht sicher. Rot ist unmöglich.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Nr. 3: Gelb ist am wahrscheinlichsten. Rot ist am wenigsten wahrscheinlich. Alle drei Farben kommen vor.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Nr. 4: Rot und Blau haben die gleiche Chance. Gelb ist möglich, aber weniger wahrscheinlich als Rot.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Nr. 5: 6 Felder rot, 2 Felder blau. Macht das Spiel mit Punkten fair.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Nr. 6: 5 Felder rot, 3 Felder blau. Macht das Spiel mit Punkten fair.",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Bildkarten für die Chance von Blau",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "basis",
+    "saetze": 4,
+    "liste": [
+     {
+      "v": "sicher",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' width='400' height='400'><path d='M50 50 L50.00 3.00 A47 47 0 0 1 83.23 16.77 Z' fill='%233b7be0' stroke='black' stroke-width='2'/><path d='M50 50 L83.23 16.77 A47 47 0 0 1 97.00 50.00 Z' fill='%233b7be0' stroke='black' stroke-width='2'/><path d='M50 50 L97.00 50.00 A47 47 0 0 1 83.23 83.23 Z' fill='%233b7be0' stroke='black' stroke-width='2'/><path d='M50 50 L83.23 83.23 A47 47 0 0 1 50.00 97.00 Z' fill='%233b7be0' stroke='black' stroke-width='2'/><path d='M50 50 L50.00 97.00 A47 47 0 0 1 16.77 83.23 Z' fill='%233b7be0' stroke='black' stroke-width='2'/><path d='M50 50 L16.77 83.23 A47 47 0 0 1 3.00 50.00 Z' fill='%233b7be0' stroke='black' stroke-width='2'/><path d='M50 50 L3.00 50.00 A47 47 0 0 1 16.77 16.77 Z' fill='%233b7be0' stroke='black' stroke-width='2'/><path d='M50 50 L16.77 16.77 A47 47 0 0 1 50.00 3.00 Z' fill='%233b7be0' stroke='black' stroke-width='2'/></svg>"
+     },
+     {
+      "v": "möglich",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' width='400' height='400'><path d='M50 50 L50.00 3.00 A47 47 0 0 1 83.23 16.77 Z' fill='%233b7be0' stroke='black' stroke-width='2'/><path d='M50 50 L83.23 16.77 A47 47 0 0 1 97.00 50.00 Z' fill='%233b7be0' stroke='black' stroke-width='2'/><path d='M50 50 L97.00 50.00 A47 47 0 0 1 83.23 83.23 Z' fill='%233b7be0' stroke='black' stroke-width='2'/><path d='M50 50 L83.23 83.23 A47 47 0 0 1 50.00 97.00 Z' fill='white' stroke='black' stroke-width='2'/><path d='M50 50 L50.00 97.00 A47 47 0 0 1 16.77 83.23 Z' fill='white' stroke='black' stroke-width='2'/><path d='M50 50 L16.77 83.23 A47 47 0 0 1 3.00 50.00 Z' fill='white' stroke='black' stroke-width='2'/><path d='M50 50 L3.00 50.00 A47 47 0 0 1 16.77 16.77 Z' fill='white' stroke='black' stroke-width='2'/><path d='M50 50 L16.77 16.77 A47 47 0 0 1 50.00 3.00 Z' fill='white' stroke='black' stroke-width='2'/></svg>"
+     },
+     {
+      "v": "unmöglich",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' width='400' height='400'><path d='M50 50 L50.00 3.00 A47 47 0 0 1 83.23 16.77 Z' fill='white' stroke='black' stroke-width='2'/><path d='M50 50 L83.23 16.77 A47 47 0 0 1 97.00 50.00 Z' fill='white' stroke='black' stroke-width='2'/><path d='M50 50 L97.00 50.00 A47 47 0 0 1 83.23 83.23 Z' fill='white' stroke='black' stroke-width='2'/><path d='M50 50 L83.23 83.23 A47 47 0 0 1 50.00 97.00 Z' fill='white' stroke='black' stroke-width='2'/><path d='M50 50 L50.00 97.00 A47 47 0 0 1 16.77 83.23 Z' fill='white' stroke='black' stroke-width='2'/><path d='M50 50 L16.77 83.23 A47 47 0 0 1 3.00 50.00 Z' fill='white' stroke='black' stroke-width='2'/><path d='M50 50 L3.00 50.00 A47 47 0 0 1 16.77 16.77 Z' fill='white' stroke='black' stroke-width='2'/><path d='M50 50 L16.77 16.77 A47 47 0 0 1 50.00 3.00 Z' fill='white' stroke='black' stroke-width='2'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Räder für den Einstieg und die Reserve",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Rad 1",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' width='400' height='400'><path d='M50 50 L50.00 3.00 A47 47 0 0 1 83.23 16.77 Z' fill='%23e53935' stroke='black' stroke-width='2'/><path d='M50 50 L83.23 16.77 A47 47 0 0 1 97.00 50.00 Z' fill='%233b7be0' stroke='black' stroke-width='2'/><path d='M50 50 L97.00 50.00 A47 47 0 0 1 83.23 83.23 Z' fill='%23e53935' stroke='black' stroke-width='2'/><path d='M50 50 L83.23 83.23 A47 47 0 0 1 50.00 97.00 Z' fill='%233b7be0' stroke='black' stroke-width='2'/><path d='M50 50 L50.00 97.00 A47 47 0 0 1 16.77 83.23 Z' fill='%23e53935' stroke='black' stroke-width='2'/><path d='M50 50 L16.77 83.23 A47 47 0 0 1 3.00 50.00 Z' fill='%233b7be0' stroke='black' stroke-width='2'/><path d='M50 50 L3.00 50.00 A47 47 0 0 1 16.77 16.77 Z' fill='%23e53935' stroke='black' stroke-width='2'/><path d='M50 50 L16.77 16.77 A47 47 0 0 1 50.00 3.00 Z' fill='%233b7be0' stroke='black' stroke-width='2'/></svg>"
+     },
+     {
+      "v": "Rad 2",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' width='400' height='400'><path d='M50 50 L50.00 3.00 A47 47 0 0 1 83.23 16.77 Z' fill='%23e53935' stroke='black' stroke-width='2'/><path d='M50 50 L83.23 16.77 A47 47 0 0 1 97.00 50.00 Z' fill='%23e53935' stroke='black' stroke-width='2'/><path d='M50 50 L97.00 50.00 A47 47 0 0 1 83.23 83.23 Z' fill='%23e53935' stroke='black' stroke-width='2'/><path d='M50 50 L83.23 83.23 A47 47 0 0 1 50.00 97.00 Z' fill='%23e53935' stroke='black' stroke-width='2'/><path d='M50 50 L50.00 97.00 A47 47 0 0 1 16.77 83.23 Z' fill='%23e53935' stroke='black' stroke-width='2'/><path d='M50 50 L16.77 83.23 A47 47 0 0 1 3.00 50.00 Z' fill='%23e53935' stroke='black' stroke-width='2'/><path d='M50 50 L3.00 50.00 A47 47 0 0 1 16.77 16.77 Z' fill='%23e53935' stroke='black' stroke-width='2'/><path d='M50 50 L16.77 16.77 A47 47 0 0 1 50.00 3.00 Z' fill='%233b7be0' stroke='black' stroke-width='2'/></svg>"
+     },
+     {
+      "v": "Rad 3",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' width='400' height='400'><path d='M50 50 L50.00 3.00 A47 47 0 0 1 83.23 16.77 Z' fill='%23e53935' stroke='black' stroke-width='2'/><path d='M50 50 L83.23 16.77 A47 47 0 0 1 97.00 50.00 Z' fill='%23e53935' stroke='black' stroke-width='2'/><path d='M50 50 L97.00 50.00 A47 47 0 0 1 83.23 83.23 Z' fill='%23e53935' stroke='black' stroke-width='2'/><path d='M50 50 L83.23 83.23 A47 47 0 0 1 50.00 97.00 Z' fill='%23e53935' stroke='black' stroke-width='2'/><path d='M50 50 L50.00 97.00 A47 47 0 0 1 16.77 83.23 Z' fill='%233b7be0' stroke='black' stroke-width='2'/><path d='M50 50 L16.77 83.23 A47 47 0 0 1 3.00 50.00 Z' fill='%233b7be0' stroke='black' stroke-width='2'/><path d='M50 50 L3.00 50.00 A47 47 0 0 1 16.77 16.77 Z' fill='%233b7be0' stroke='black' stroke-width='2'/><path d='M50 50 L16.77 16.77 A47 47 0 0 1 50.00 3.00 Z' fill='%233b7be0' stroke='black' stroke-width='2'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Tafelbild und Lösungen",
+    "art": "text",
+    "text": "Mehr Felder, größere Chance.\nWas beim nächsten Dreh kommt, weiß niemand. Außer die Farbe ist sicher oder unmöglich.\n\nMögliche Räder (8 Felder)\n1: 6 rot, 2 blau\n2: 3 blau, 5 gelb\n3: 5 gelb, 2 blau, 1 rot\n4: 3 rot, 3 blau, 2 gelb\n5: Rot 1 Punkt, Blau 3 Punkte (6 mal 1 und 2 mal 3)\n6: Rot 3 Punkte, Blau 5 Punkte (5 mal 3 und 3 mal 5)\n\nFair heißt: Nach sehr vielen Drehungen haben beide ungefähr gleich viele Punkte. In einem kurzen Spiel kann trotzdem eine Seite vorn liegen."
+   }
+  ],
+  "vorher": [
+   {
+    "t": "Ein Rad ausdrucken und prüfen, ob die Büroklammer frei um die Bleistiftspitze kreist",
+    "tage": 3
+   },
+   {
+    "t": "Blätter „Unser Glücksrad“ (30 Stück, davon 6 für die Gruppenräder) und 12 Laufzettel kopieren",
+    "tage": 1
+   },
+   {
+    "t": "6 leere Pappen für die Gruppenräder, Bestellkarten, Bildkarten und Einstiegsräder drucken und schneiden",
+    "tage": 1
+   }
+  ],
+  "dida": {
+   "exemplar": "Am Glücksrad liegt die Chance sichtbar vor Augen: Jede Farbe nimmt einen Teil der Fläche ein. Deshalb lässt sich hier zeigen, dass man Zufall nicht vorhersagen, seine Chancen aber gezielt herstellen kann.",
+   "gegenwart": "Glücksräder kennen Drittklässler vom Schulfest, von der Kirmes und aus Spielen. Sie haben dort gehofft und vielleicht geglaubt, die Lieblingsfarbe helfe. Jetzt stellen sie selbst her, was sie sonst nur erleben.",
+   "zukunft": "Aus Feldern zählen werden später Anteile und Wahrscheinlichkeiten als Brüche. Das Prüfen einer Vorgabe am Modell statt am Einzelversuch braucht man, sobald Daten und Chancen auseinandergehalten werden müssen.",
+   "struktur": "Die Zahl gleich großer Felder einer Farbe bestimmt ihre Chance. Die Lage der Felder ist gleichgültig. Ein Versuch mit wenigen Drehungen kann von dieser Chance weit abweichen. Bei Punkteregeln gleichen größere Gewinne kleinere Chancen aus.",
+   "zugang": "Die Bestellung dreht die Frage um: Statt zu raten, was kommt, bauen die Kinder, was kommen soll. Das Gegeneinander zweier Räder mit denselben Farben macht die Fläche zum Thema, und der Jahrmarkt gibt den eigenen Rädern Publikum.",
+   "reduktion": "Acht gleich große Felder und drei Farben. Ungleiche Feldgrößen und Brüche bleiben weg, gezählt wird nur. „Fair“ wird als gleiche Punktzahl auf lange Sicht erklärt. Dass 40 Drehungen nur eine Tendenz zeigen, wird nicht verschwiegen.",
+   "methodik": "Erst entwirft jedes Kind allein, damit alle die Sprache der Bestellung in Felder übersetzen, dann vergleicht die Gruppe die Lösungen. Getestet wird vor dem Gespräch, damit die Abweichungen echte eigene Daten sind. Der Jahrmarkt trennt am Ende Glück beim Tippen von der Prüfung an den Feldern.",
+   "diff": "Alle entwerfen, drehen, zählen und besuchen Stände. Basis arbeitet mit zwei Farben, einfachen Wörtern und Bildkarten. Erweitert bekommt ein fertiges Rad und muss Punkte so setzen, dass es fair ist. Entschieden wird bei der Gruppenbildung nach dem sicheren Umgang mit dem kleinen Einmaleins und den Wörtern möglich und unmöglich.",
+   "schwierig": "„Gelb ist möglich“ wird als „Gelb soll oft kommen“ verstanden: an einem Rad mit einem gelben Feld zeigen. Die Strichliste passt nicht zu den Feldern und das Rad gilt als kaputt: Felder zählen lassen und an die fünf Drehungen beim Einstieg erinnern. Punkte werden je Feld statt je Farbe vergeben: eine Runde von 8 Drehungen mit jedem Feld einmal durchrechnen."
+  }
  },
  "blaetter": [
   {
@@ -401,7 +587,8 @@
    "s": {
     "titel": "Unser Glücksrad auf Bestellung",
     "groesse": 13,
-    "lin": "4"
+    "lin": "4",
+    "klasse": "3"
    },
    "bs": [
     {
@@ -423,7 +610,7 @@
     {
      "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20100%20100%22%20width%3D%22600%22%20height%3D%22600%22%3E%3Ccircle%20cx%3D%2250%22%20cy%3D%2250%22%20r%3D%2247%22%20fill%3D%22none%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%220.8%22/%3E%3Cline%20x1%3D%2250%22%20y1%3D%2250%22%20x2%3D%2297.00%22%20y2%3D%2250.00%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%220.8%22/%3E%3Cline%20x1%3D%2250%22%20y1%3D%2250%22%20x2%3D%2283.23%22%20y2%3D%2283.23%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%220.8%22/%3E%3Cline%20x1%3D%2250%22%20y1%3D%2250%22%20x2%3D%2250.00%22%20y2%3D%2297.00%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%220.8%22/%3E%3Cline%20x1%3D%2250%22%20y1%3D%2250%22%20x2%3D%2216.77%22%20y2%3D%2283.23%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%220.8%22/%3E%3Cline%20x1%3D%2250%22%20y1%3D%2250%22%20x2%3D%223.00%22%20y2%3D%2250.00%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%220.8%22/%3E%3Cline%20x1%3D%2250%22%20y1%3D%2250%22%20x2%3D%2216.77%22%20y2%3D%2216.77%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%220.8%22/%3E%3Cline%20x1%3D%2250%22%20y1%3D%2250%22%20x2%3D%2250.00%22%20y2%3D%223.00%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%220.8%22/%3E%3Cline%20x1%3D%2250%22%20y1%3D%2250%22%20x2%3D%2283.23%22%20y2%3D%2216.77%22%20stroke%3D%22%231d2733%22%20stroke-width%3D%220.8%22/%3E%3Ccircle%20cx%3D%2250%22%20cy%3D%2250%22%20r%3D%221.8%22%20fill%3D%22%231d2733%22/%3E%3C/svg%3E",
      "ratio": 1,
-     "breite": 30,
+     "breite": 36,
      "align": "mitte",
      "rahmen": false,
      "unter": "",
@@ -496,6 +683,63 @@
      "z": 2,
      "lin": "",
      "typ": "aufgabe"
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "name": "Laufzettel",
+   "s": {
+    "titel": "Unser Laufzettel",
+    "groesse": 13,
+    "lin": "4",
+    "klasse": "3"
+   },
+   "bs": [
+    {
+     "text": "Besucht drei Stände. Seht euch die Felder an und beschreibt die Chancen mit den Wörtern **sicher**, **wahrscheinlich**, **möglich** oder **unmöglich**. Tippt auf eine Farbe und dreht fünfmal. Prüft dann die Bestellung an den Feldern.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "zellen": [
+      [
+       "Stand",
+       "So sind die Chancen",
+       "Unser Tipp",
+       "Bestellung erfüllt?\nweil …"
+      ],
+      [
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       ""
+      ]
+     ],
+     "zl": 4,
+     "sp": 4,
+     "kopf": true,
+     "zh": 38,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": true
     }
    ]
   }

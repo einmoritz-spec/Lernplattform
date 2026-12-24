@@ -1,0 +1,502 @@
+{
+ "thema": "sachunterricht/luft",
+ "titel": "Pustebilder: Wie malt man mit etwas, das man nicht sieht?",
+ "kurz": "Die Kinder spüren Luft, probieren, was sie anschiebt, und pusten Farbkleckse zu Sturmbildern.",
+ "klasse": "1",
+ "dauer": 45,
+ "funktion": "Einführung",
+ "plan": {
+  "grobziel": "Mit Versuchen erforschen, dass man Luft spüren kann und dass bewegte Luft Dinge anschiebt",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-s-8",
+    "t": "Eigenschaften von Luft mit Hilfe von Versuchen oder Experimenten erforschen"
+   }
+  },
+  "kinderziel": "Heute finde ich heraus, was Luft kann, obwohl ich sie nicht sehe.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit geschlossenen Augen",
+     "mass": "mit einem Wort oder einer Geste",
+     "inhalt": "den Luftzug auf der Haut",
+     "op": "beschreiben"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "durch Zeigen der Stelle, an der es kalt wurde",
+     "erw": "mit einem Satz „Ich spüre …, aber ich sehe …“"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "durch Pusten und Fächeln",
+     "mass": "richtig",
+     "inhalt": "die vier Dinge auf dem Tablett",
+     "op": "sortieren"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit der Pappe und den beiden Sortierschildern",
+     "erw": "und vorher mit dem Daumen vermuten, was sich bewegen wird"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit dem eigenen Trinkhalm",
+     "mass": "abwechselnd sanft und kräftig",
+     "inhalt": "einen Farbklecks",
+     "op": "lenken"
+    },
+    "th": [
+     "methode",
+     "selbst"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit Hilfe eines Partnerkindes, das den Deckel hält, in eine beliebige Richtung",
+     "erw": "gezielt zu einem aufgeklebten Punkt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am eigenen Pustebild",
+     "mass": "mit eigenen Worten",
+     "inhalt": "",
+     "op": "erklären",
+     "nach": "dass die bewegte Luft die Farbe geschoben hat"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Die Luft hat …“",
+     "erw": "und dabei sagen, von welcher Seite gepustet wurde"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Was hat mich berührt?",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Erzählen",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Liest den Erzähltext und fächelt dabei an allen vorbei.\nFragt: „Was war das? Wo hast du es gespürt? Kannst du es mir zeigen?“\nSagt das Ziel: „Wir finden heraus, was bewegte Luft alles kann.“",
+    "kinder": "Schließen die Augen und halten die Hände offen.\nSagen: „Kalt!“ „Das war Wind.“ „Das war die Pappe.“\nVersuchen, die Luft zu zeigen, und merken, dass es nicht geht.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 Stück Pappe (etwa A3)"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Erzähltext zum Anfang"
+     }
+    ],
+    "kommentar": "Ohne die Augen wird die Haut zum Messgerät. Dass niemand die Luft zeigen kann, macht aus dem Alltäglichen eine Frage."
+   },
+   {
+    "phase": "Was wandert, was bleibt?",
+    "min": 11,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Versuch",
+     "Beobachten"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Stellt jeder Vierergruppe ein Tablett mit Feder, Wattebausch, Korken und Stein hin, daneben die zwei Sortierschilder.\nFragt vorher: „Was wird sich bewegen? Zeigt mit dem Daumen.“\nZeigt Pappe und Pusten und sagt: „Jedes Kind probiert ein Ding, dann wandert die Pappe weiter.“\nFragt an den Tischen: „Warum bleibt der Stein? Was müsste die Luft tun?“",
+    "kinder": "Vermuten mit dem Daumen.\nPusten und fächeln, legen jedes Ding auf ein Schild.\nSagen: „Die Feder fliegt.“ „Der Korken rollt.“ „Der Stein ist zu schwer.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Gruppe 1 Tablett mit Feder, Wattebausch, Korken, Stein, 1 Pappe"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Sortierschilder"
+     }
+    ],
+    "kommentar": "Vier sehr verschiedene Dinge zeigen den Unterschied ohne Erklärung. Der Stein hält die Frage offen, ob mehr Luft mehr schiebt.",
+    "auftrag": [
+     "11 Minuten",
+     "Puste und fächle. Was wandert, was bleibt?",
+     "In der Vierergruppe, jedes Kind ein Ding",
+     "Zwei Schilder mit Bildzeichen",
+     "Fertig, wenn jedes Ding auf einem Schild liegt.",
+     "Die Lehrkraft fragt an jedem Tisch ein Kind",
+     "Versuch „Was wandert?“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Bewegt die Dinge mit der Pappe, legt sie auf die Schilder und zeigt dazu."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Pustet nur mit dem Mund, sagt vorher eine Vermutung und versucht am Ende, den Stein mit kräftigem Fächeln zu bewegen."
+     }
+    ]
+   },
+   {
+    "phase": "Sturmbilder pusten",
+    "min": 12,
+    "soz": [
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Vormachen",
+     "Erkunden"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Verteilt Trinkhalme und lässt zuerst trocken üben: „Puste in deine Hand. Sanft. Kräftig.“\nMacht vor: Papier in den Deckel, ein Teelöffel Farbe, pusten von hinten.\nZeigt die Pustregeln.\nJe Gruppe stehen ein Becher Farbe und ein Teelöffel. Jedes Kind nimmt sich selbst einen Löffel.\nFragt einzelne: „Wo soll dein Ast hin? Von wo musst du pusten?“\nLegt fertige Bilder zum Trocknen auf den Boden.",
+    "kinder": "Üben das Pusten an der Hand.\nGeben einen Löffel Farbe auf ihr Blatt.\nPusten sanft, dann kräftig, drehen den Deckel.\nSagen: „Ich habe von hier gepustet, da ging die Farbe dort hin.“\nWerfen den benutzten Halm in den Müll und waschen die Hände.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Kind 1 Papiertrinkhalm mit Loch, 1 Blatt festes Papier A5, 1 Schuhkartondeckel oder flache Schale"
+     },
+     {
+      "typ": "frei",
+      "name": "je Gruppe 1 Becher verdünnte Farbe, 1 Teelöffel, Malunterlage, Malkittel"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Pustregeln"
+     }
+    ],
+    "kommentar": "Die Farbe hält fest, was sonst sofort verschwindet: Richtung und Stärke des Luftstroms bleiben auf dem Blatt sichtbar.",
+    "auftrag": [
+     "12 Minuten",
+     "Puste die Farbe zu Ästen, erst sanft, dann kräftig.",
+     "Jedes Kind für sich, Farbe teilt die Gruppe",
+     "Pustregeln mit Bildzeichen",
+     "Fertig, wenn drei Äste gewachsen sind.",
+     "Zeig deinem Nachbarkind die Richtung",
+     "Pustebild „Sturm“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Ein Partnerkind hält den Deckel still. Das Kind pustet in eine Richtung, die ihm gefällt."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Klebt vorher einen Klebepunkt als Ziel auf den Rand und lenkt die Farbe dorthin. Es überlegt, von welcher Seite es pusten muss."
+     }
+    ]
+   },
+   {
+    "phase": "Bilderrundgang: Wo war dein Sturm?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "an Stationen",
+    "methoden": [
+     "Galeriegang",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Geht mit den Kindern an den Bildern vorbei und bleibt bei drei Bildern stehen: „Wo wurde hier kräftig gepustet? Woran siehst du das?“\nStellt die drei Windzeichen vor und lässt alle mit Armen und Stimme mitmachen: leiser Hauch, Wind, Sturm.\nHält vor einem Bild ein Zeichen hoch: „Welcher Ast passt dazu?“",
+    "kinder": "Zeigen lange und kurze Äste.\nSagen: „Da war Sturm, da ging die Farbe weit.“\nSäuseln, rauschen und heulen mit den Armen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "die Pustebilder"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Windzeichen"
+     }
+    ],
+    "kommentar": "Lange und kurze Äste lassen sich mit Stärke verbinden. Die Körperbewegung gibt drei Wörter für Windstärken ohne Zahlen."
+   },
+   {
+    "phase": "Reflexion: Unsichtbar und doch stark",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     1,
+     4
+    ],
+    "lehrer": "Legt Feder und Stein in die Mitte und zeigt ein Pustebild.\nFragt: „Wer hat die Farbe geschoben? Hast du den Schieber gesehen?“\nSchreibt und malt den Satz an die Tafel: „Luft sieht man nicht. Man spürt sie. Bewegte Luft schiebt.“\nDaumenprobe: „Ich kann erklären, was meine Farbe geschoben hat.“",
+    "kinder": "Antworten: „Die Luft aus meinem Mund.“ „Man hat sie nicht gesehen, nur die Farbe.“\nSprechen den Satz im Chor.\nZeigen mit dem Daumen.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Tafelbild"
+     },
+     {
+      "typ": "frei",
+      "name": "Feder, Stein, ein Pustebild"
+     }
+    ],
+    "kommentar": "Der Satz bündelt Spüren, Sortieren und Malen. Das eigene Bild dient als Beleg."
+   }
+  ],
+  "material": "1 große Pappe für die Lehrkraft, 6 kleinere Pappen\nje Gruppe (6): 1 Tablett mit 1 Feder, 1 Wattebausch, 1 Korken, 1 Stein, 1 Becher mit verdünnter flüssiger Wasserfarbe, 1 Teelöffel, Malunterlage\n24 Papiertrinkhalme mit kleinem Loch oben, 30 Blätter festes Papier A5, 24 Schuhkartondeckel oder flache Schalen\nMalkittel, Lappen, 24 Klebepunkte\nFür die Reserve: je Paar 1 Wattebausch, 2 Korken und 2 neue Halme ohne Loch",
+  "notizen": "Plan B\n– Farbe läuft nicht: mit etwas Wasser verdünnen.\n– Zu wenig Deckel: je zwei Kinder teilen sich einen und pusten nacheinander.\nErwartete Ergebnisse\n– Feder, Watte und liegender Korken wandern, der Stein bleibt. Kräftiges Pusten macht längere Äste.\nSicherheit\n– Das Loch im Halm verhindert, dass Farbe hochgesaugt wird. Trotzdem „nur pusten“ üben.\n– Jedes Kind benutzt nur seinen Halm. Bei Schwindel aufhören und ruhig atmen.\n– Kinder mit Atemproblemen fächeln die Farbe mit einer kleinen Pappe.\nOrganisation\n– Trockenplatz am Boden vorher freiräumen.",
+  "sachanalyse": "Bewegte Luft\n– Wind ist bewegte Luft [[dwdwe]]\n– Gleichen sich Luftdruckunterschiede aus, strömt die Luft vom Hoch zum Tief [[dwdld]]\nLuft ist da\n– Luft ist unsichtbar, aber nicht nichts, sie ist ein Gemisch aus Gasen [[dwdlu]]\n– Wie stark der Wind weht, schätzt man an seinen Wirkungen, die Skala reicht von 0 bis 12 [[dwdbft]]\nWas Kinder mitbringen\n– Manche Kinder erklären Wind mit Bäumen, Meereswellen oder Propellern [[schubert18 147–148]]\n– Erst vermuten, dann prüfen: Schon das Äußern der Vermutung gehört zum Lernen [[hartinger18 58]]\nZum Weiterdenken\n– Wind treibt an und wird technisch genutzt: Segelboote, Windmühlen und Windräder [[wodz 33]]",
+  "lernvoraussetzungen": "Die Kinder kennen Wind vom Spielen draußen und können gezielt pusten. Lesen ist nicht nötig. Arbeiten mit Farbe braucht eine feste Regel.",
+  "lv": {
+   "vw": [
+    {
+     "t": "einen kurzen Auftrag nach Vormachen ausführen",
+     "kb": "methode",
+     "tz": [
+      2,
+      3
+     ]
+    },
+    {
+     "t": "die Wörter pusten, fächeln, schwer, leicht verstehen",
+     "kb": "sach",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "mit Farbe sorgsam umgehen",
+     "kb": "selbst",
+     "tz": [
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Luft ist nichts, weil man sie nicht sieht."
+    },
+    {
+     "t": "Wind machen die Bäume, wenn sie wackeln.",
+     "b": [
+      "schubert18",
+      "147–148"
+     ]
+    }
+   ],
+   "kons": [
+    {
+     "t": "Partnerkind hält den Deckel, Pappe statt Halm",
+     "art": "diff"
+    },
+    {
+     "t": "Zielpunkt und Begründung der Pustrichtung",
+     "art": "diff"
+    },
+    {
+     "t": "Wörter Hauch, Wind, Sturm mit Gesten",
+     "art": "sprache"
+    },
+    {
+     "t": "Farbe und Papier vorher ausprobieren",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Eltern um Schuhkartondeckel bitten",
+    "tage": 21
+   },
+   {
+    "t": "Ausprobieren: Ein Teelöffel verdünnte Farbe muss sich auf diesem Papier mit sanftem Pusten in Äste ziehen. Feder, Watte und liegender Korken müssen sich mit Pappe bewegen, der Stein nicht.",
+    "tage": 3
+   },
+   {
+    "t": "Mit einer Nadel ein kleines Loch nahe dem oberen Ende in jeden Trinkhalm stechen, Tabletts packen",
+    "tage": 1
+   },
+   {
+    "t": "Farbe anrühren und auf 6 Becher verteilen, Trockenplatz freiräumen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Sortierschilder",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Das wandert",
+      "r": "",
+      "bild": "zeichen:wind"
+     },
+     {
+      "v": "Das bleibt liegen",
+      "r": "",
+      "bild": "zeichen:stein"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Windzeichen",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "leiser Hauch",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 130' fill='none' stroke='black' stroke-width='3' stroke-linejoin='round' stroke-linecap='round'><path d='M50 65 q25 -14 50 0 t50 0'/></svg>"
+     },
+     {
+      "v": "Wind",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 130' fill='none' stroke='black' stroke-width='3' stroke-linejoin='round' stroke-linecap='round'><path d='M35 45 q25 -14 50 0 t50 0 t35 0 M35 85 q25 -14 50 0 t50 0 t35 0' stroke-width='5'/></svg>"
+     },
+     {
+      "v": "Sturm",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 130' fill='none' stroke='black' stroke-width='3' stroke-linejoin='round' stroke-linecap='round'><path d='M20 30 q25 -24 50 0 t50 0 t60 0 M20 65 q25 -24 50 0 t50 0 t60 0 M20 100 q25 -24 50 0 t50 0 t60 0' stroke-width='9'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Pustregeln",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Nur pusten, nie saugen.",
+      "r": "",
+      "bild": "zeichen:wind"
+     },
+     {
+      "v": "Dein Halm gehört nur dir.",
+      "r": "",
+      "bild": "zeichen:allein"
+     },
+     {
+      "v": "Nach dreimal Pusten eine Pause.",
+      "r": "",
+      "bild": "zeichen:warten"
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Erzähltext zum Anfang",
+    "art": "text",
+    "text": "„Setzt euch bequem. Schließt die Augen und haltet die Hände offen.“\n(Mit einer Pappe nacheinander an jeder Gruppe vorbeifächeln.)\n„Augen auf. Was war das? Zeig mir, was dich berührt hat.“\n„Niemand kann es zeigen. Und doch war es da. Heute finden wir heraus, was bewegte Luft alles kann.“"
+   },
+   {
+    "id": "k5",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Was kann bewegte Luft?\n\nSie streichelt die Haut.\nSie schiebt: Feder, Watte, Korken.\nDen Stein schafft unser Pusten nicht.\nSie malt Äste aus Farbe.\n\nLuft sieht man nicht. Man spürt sie. Bewegte Luft schiebt."
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Pusttor",
+   "min": 5,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Lernspiel"
+   ],
+   "tz": [
+    2,
+    3
+   ],
+   "lehrer": "Lässt jedes Paar aus zwei Korken ein Tor auf den Tisch stellen und gibt einen Wattebausch.\nSagt: „Puste die Watte durch das Tor. Wie musst du pusten, damit sie nicht vorbeifliegt?“",
+   "kinder": "Pusten abwechselnd, jedes mit einem neuen eigenen Halm.\nMerken: „Ganz sanft geht sie durch. Zu fest, und sie fliegt vorbei.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "je Paar 1 Wattebausch, 2 Korken, 2 neue Halme"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn die Bilder schnell fertig sind: Die Kinder dosieren jetzt Stärke und Richtung mit einem klaren Erfolg. Für das Stundenziel ist sie nicht nötig."
+  },
+  "dida": {
+   "gegenwart": "Erstklässler pusten Kerzen und Pusteblumen, lassen Drachen und Windrädchen drehen und spüren Wind auf dem Schulhof. Über die Luft selbst sprechen sie dabei selten, weil man sie nicht anschauen kann.",
+   "zukunft": "Die Erfahrung, dass Luft da ist und etwas bewirkt, trägt später die Versuche dazu, dass Luft Platz braucht und bremst, und die Wetterbeobachtung mit Windstärken.",
+   "struktur": "Luft ist unsichtbar, ihre Wirkung sichtbar. Je kräftiger sie sich bewegt, desto mehr schiebt sie, und je schwerer ein Ding ist, desto eher bleibt es liegen. An diesen zwei Beziehungen hängt jede Beobachtung der Stunde.",
+   "exemplar": "Das gepustete Bild steht für alle Fälle, in denen bewegte Luft etwas antreibt: Segelboot, Windrad, fliegende Blätter. Es ist ein Fall, den jedes Kind selbst steuern kann.",
+   "zugang": "Der Luftzug bei geschlossenen Augen ist überraschend und körperlich. Das Sortieren braucht keine Sprache, und das Bild gibt jedem Kind ein eigenes Ergebnis.",
+   "bildung": "Die Kinder erfahren, dass es Dinge in der Welt gibt, die man nicht sieht und trotzdem untersuchen kann. Sie erleben sich als jemanden, der mit dem eigenen Atem etwas bewirkt und gestaltet.",
+   "reduktion": "Vom Stoff Luft bleiben nur Spürbarkeit und Schieben. Zusammensetzung, Luftdruck und die Entstehung von Wind fehlen. Dass „der Stein zu schwer ist“, gilt für unser Pusten, ein Sturm bewegt auch Schweres.",
+   "lernaufgabe": "„Du siehst die Luft nicht. Zeig mit Dingen und Farbe, dass sie trotzdem etwas tut.“ Die Aufgabe verlangt eigene Versuche und lässt jedem Kind die Richtung und Stärke selbst in der Hand.",
+   "methodik": "Spüren, ordnen, gestalten folgen aufeinander: vom Empfinden über das Vergleichen zum eigenen Steuern. Ein Gruppentablett statt wechselnder Stationen spart in Klasse 1 Wege und Regeln. Das Gestalten kommt nach dem Versuch, damit die Kinder schon wissen, dass Pusten schiebt.",
+   "diff": "Alle spüren, sortieren, pusten und erklären. Basis: Pappe statt Halm beim Sortieren, Partnerkind am Deckel, freie Richtung. Erweitert: Vermutung, Zielpunkt und Begründung der Seite. Entschieden wird beim Trockenüben: Wer noch nicht gezielt in die Hand pustet, bekommt Hilfe.",
+   "schwierig": "Ein Kind saugt statt zu pusten: Loch im Halm und Üben an der Hand. Die Farbe läuft über den Rand: nur ein Löffel, Deckel flach halten. Die Antwort „die Pappe hat mich berührt“: fragen, ob die Pappe die Haut erreicht hat.",
+   "momente": "Beim Fächeln: Findet das Kind ein Wort für das Gespürte? Beim Sortieren: Probiert es ein zweites Mal kräftiger? Beim Bild: Dreht es Deckel oder Kopf, um die Richtung zu ändern? Das zeigt, dass es den Luftstrom als Ursache nutzt."
+  },
+  "ziele": [
+   "Der Schüler kann mit geschlossenen Augen mit einem Wort oder einer Geste den Luftzug auf der Haut beschreiben.",
+   "Der Schüler kann durch Pusten und Fächeln richtig die vier Dinge auf dem Tablett sortieren.",
+   "Der Schüler kann mit dem eigenen Trinkhalm abwechselnd sanft und kräftig einen Farbklecks lenken.",
+   "Der Schüler kann am eigenen Pustebild mit eigenen Worten erklären, dass die bewegte Luft die Farbe geschoben hat."
+  ]
+ },
+ "blaetter": []
+}

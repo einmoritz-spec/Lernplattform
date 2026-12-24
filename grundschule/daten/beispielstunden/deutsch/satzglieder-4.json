@@ -1,0 +1,556 @@
+{
+ "thema": "deutsch/satzglieder",
+ "titel": "„Der Hund bellt.“ Wann? Wo? Warum? Ein Satz wächst zur Treppe",
+ "kurz": "Die Kinder erweitern kurze Sätze mit Antworten auf Wann, Wo und Warum, schreiben sie als Treppengedicht und lesen sie beim Treppensteigen vor.",
+ "klasse": "2",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "kinderziel": "Ich mache aus einem kurzen Satz Stufe für Stufe einen längeren und genaueren.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "durch Antworten auf Wann, Wo und Warum",
+     "mass": "schrittweise",
+     "inhalt": "einen kurzen Satz wie „Oma lacht.“",
+     "op": "erweitern"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "kb": "Sprache und Sprachgebrauch untersuchen",
+    "diff": {
+     "an": true,
+     "basis": "mit den Wortstreifen, aus denen die Antwort gewählt wird",
+     "erw": "mit eigenen Angaben und einer Überraschungsstufe"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit einem Partnerkind auf Zetteln",
+     "mass": "abwechselnd und nachvollziehbar",
+     "inhalt": "eine Treppe aus vier Sätzen",
+     "op": "planen"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "II",
+    "kb": "Schreiben",
+    "diff": {
+     "an": true,
+     "basis": "durch Anlegen von je einem Wortstreifen pro Stufe",
+     "erw": "durch Probieren, an welcher Stelle eine Angabe am besten klingt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "auf dem Treppenblatt",
+     "mass": "sauber und mit großem Satzanfang und Punkt",
+     "inhalt": "die vier Stufen der eigenen Treppe",
+     "op": "aufschreiben"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "I",
+    "kb": "Schreiben",
+    "diff": {
+     "an": true,
+     "basis": "mit Abschreiben von den gelegten Streifen",
+     "erw": "mit der Zusatzstufe und dem Abbau Stufe für Stufe"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Vorlesen in der Vierergruppe",
+     "mass": "aufmerksam",
+     "inhalt": "das, was durch eine neue Angabe genauer wird,",
+     "op": "nennen"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "III",
+    "kb": "Sprache und Sprachgebrauch untersuchen",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satz „Jetzt weiß ich, wann …“",
+     "erw": "mit dem Vergleich, welche Angabe das Bild im Kopf am stärksten verändert"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Was siehst du, wenn der Hund bellt?",
+    "min": 7,
+    "soz": [
+     "kl",
+     "pa"
+    ],
+    "ort": "Kinositz",
+    "methoden": [
+     "Stummer Impuls",
+     "Think-Pair-Share"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Schreibt „Der Hund bellt.“ an die Tafel und liest vor.\nSagt: „Macht die Augen zu und seht euren Hund. Dann erzählt dem Nachbarn, was ihr seht.“\nSammelt drei Bilder. Fragt: „Warum sieht jedes anders aus?“\nSagt: „Der Satz verrät wenig. Wir bauen heute Treppen, auf denen er immer mehr verrät.“",
+    "kinder": "Schließen die Augen und erzählen: „Ein kleiner Hund im Garten.“ „Ein großer Hund an der Tür.“\nVermuten: „Der Satz sagt nicht, wo er ist.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Die unterschiedlichen Bilder zeigen, dass ein kurzer Satz Lücken lässt, die man füllen kann.",
+    "kommentarAp": "Alle haben ein eigenes Bild, niemand kann falsch liegen. Das Nachbargespräch bringt jedes Kind zum Reden."
+   },
+   {
+    "phase": "Die Treppe wächst gemeinsam",
+    "min": 9,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Tafelbild entwickeln",
+     "Lernspiel"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Legt drei Fragekarten verdeckt in eine Reihe: Wann? Wo? Warum?\nDeckt die erste auf und sagt: „Antworte mit ein paar Wörtern.“ Schreibt die neue Stufe unter die alte, dann folgen die zweite und dritte Karte.\nLiest jede Stufe laut und fragt: „Was wisst ihr jetzt, was ihr vorher nicht wusstet?“\nStellt einmal um: „Nachts bellt der Hund.“ Fragt: „Klingt das auch gut? Wo steht ‚bellt‘?“",
+    "kinder": "Lesen oder hören die aufgedeckte Frage und antworten: „Nachts.“ „Im Garten.“ „Vor Angst.“\nSprechen die Stufen im Chor und halten die Faust über die Faust.\nStellen fest: „bellt“ steht immer als zweites.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Fragekarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Die Fragen kommen in derselben Reihenfolge wie später auf dem Treppenblatt. So entsteht die Vorlage für die eigene Treppe, und die Stellung des Verbs wird nebenbei hörbar.",
+    "kommentarAp": "Das Aufdecken der nächsten Karte macht neugierig. Die Fäuste lassen auch stille Kinder mitbauen."
+   },
+   {
+    "phase": "Zu zweit: Unsere Treppe auf Zetteln",
+    "min": 10,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Think-Pair-Share"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Gibt jedem Paar einen Startsatz: „Oma lacht.“ oder „Ein Kind rennt.“\nSagt: „Legt auf Zettel Stufe um Stufe. Einer fragt, einer antwortet, dann tauscht ihr.“\nReicht Basis-Paaren die Wortstreifen.\nFragt herumgehend: „Klingt das so? Wo gehört ‚am Abend‘ hin?“",
+    "kinder": "Schreiben oder legen die Stufen auf vier Zettel und lesen sie laut.\nProbieren die Stellung aus: „Am Abend rennt ein Kind.“\nTauschen die Rolle.\nWer fertig ist, erfindet die Überraschungsstufe.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Wortstreifen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Fragekarten"
+     },
+     {
+      "typ": "frei",
+      "name": "Notizzettel, Bleistifte"
+     }
+    ],
+    "kommentar": "Auf Zetteln darf ausprobiert und verworfen werden, bevor in Schönschrift geschrieben wird.",
+    "kommentarAp": "Beide sind nacheinander Fragende und Antwortende. Fehlversuche kosten nur einen Zettel.",
+    "auftrag": [
+     "10 Minuten",
+     "Baut eine Treppe aus vier Stufen",
+     "Zu zweit, abwechselnd",
+     "Fragekarten, Wortstreifen, Tafel",
+     "Vier Zettel liegen untereinander",
+     "Lest euch die Treppe laut vor",
+     "Zetteltreppe"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Legt zu jeder Frage einen passenden Wortstreifen an und liest den Satz mit dem Partnerkind."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Erfindet eigene Angaben und eine Stufe, die alles überraschend ändert, zum Beispiel „mit einem Frosch auf dem Kopf“."
+     }
+    ]
+   },
+   {
+    "phase": "Die Treppe in Schönschrift",
+    "min": 10,
+    "soz": [
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Schreiben",
+     "Selbstkontrolle"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Teilt das Treppenblatt aus. Sagt: „Jede Stufe ist ein neuer Satz. Groß anfangen, Punkt am Ende.“\nZeigt die Reihenfolge an der Tafel.\nErinnert: „Lest jede Stufe leise, bevor ihr die nächste schreibt.“\nBietet Schnellen an: „Baut darunter die Treppe wieder Stufe für Stufe ab.“",
+    "kinder": "Schreiben die vier Stufen ab, jedes Kind für sich.\nPrüfen Satzanfang und Punkt.\nSchnelle Kinder schreiben die Überraschungsstufe oder lesen ihre Treppe rückwärts Stufe für Stufe.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "Zetteltreppen, Bleistifte"
+     }
+    ],
+    "kommentar": "Das Abschreiben mit wachsender Länge festigt, dass jede Stufe die vorige enthält.",
+    "kommentarAp": "Jedes Kind nimmt ein eigenes Blatt mit. Wer langsam schreibt, darf bei drei Stufen aufhören.",
+    "auftrag": [
+     "10 Minuten",
+     "Schreibe deine Treppe auf das Blatt",
+     "Jedes Kind allein, leise",
+     "Zettel, Tafel",
+     "Vier Stufen mit Punkt",
+     "Lies jede Stufe leise, Partner prüft Punkte",
+     "Treppenblatt „Unsere Satztreppe“"
+    ]
+   },
+   {
+    "phase": "Reflexion: Treppensteigen beim Vorlesen",
+    "min": 9,
+    "soz": [
+     "ga",
+     "kl"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Präsentation",
+     "Partnerkontrolle",
+     "Daumenprobe"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Setzt zwei Paare zusammen. Sagt: „Ein Paar liest Stufe für Stufe vor. Die anderen legen bei jeder neuen Angabe eine Faust obendrauf und sagen: ‚Jetzt weiß ich …‘“\nBittet danach zwei Kinder, ihre Überraschungsstufe vorzulesen.\nFragt: „Welche Angabe hat dein Bild im Kopf am meisten verändert?“\nDaumenprobe: „Ich kann einen Satz mit Wann, Wo oder Warum länger machen.“\nSammelt die Blätter für die Fensterwand ein.",
+    "kinder": "Lesen die Treppen vor und steigen mit den Fäusten mit.\nSagen: „Jetzt weiß ich, wo Oma lacht.“\nNennen das stärkste Bild: „Der Frosch!“\nZeigen den Daumen.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Beim Steigen wird sichtbar, dass jede Angabe dem Hörer etwas Neues verrät.",
+    "kommentarAp": "Jede Treppe wird gehört, nicht nur die der Schnellen. Die Fensterwand würdigt die Arbeit."
+   }
+  ],
+  "material": "Je Paar: 6 Notizzettel, 2 Bleistifte\nJe Kind: Treppenblatt\nLehrkraft: Tafel, Klebestreifen für die Fensterwand",
+  "notizen": "Plan B\n– Schreiben dauert: Nur drei Stufen abschreiben, die vierte mündlich beim Treppensteigen.\n– Ein Paar findet nichts zum „Warum“: Wortstreifen „vor Freude“ oder „wegen der Katze“ anbieten.\nErwartetes Ergebnis\n– Vier Sätze, jede Stufe eine Angabe länger, mit großem Satzanfang und Punkt. Die Stellung der Angaben darf verschieden sein.\nHinweise\n– Unschöne Reihungen laut lesen und gemeinsam umstellen, nicht als falsch abtun.\n– Blätter erst nach der Kontrolle aufhängen.",
+  "sachanalyse": "Sätze erweitern\n– Angaben zu Ort, Zeit, Grund sowie Art und Weise ergänzen einen Satz und beginnen oft mit einer Präposition [[gsg 100]]\n– Die Frage nach der Zeit lautet unter anderem wann oder wie lange [[gsg 103]]\n– Nach einem Ort fragt man unter anderem mit wo und wohin [[gsg 102]]\n– Nach der Art und Weise fragt man mit wie oder auf welche Weise [[gsg 105]]\nKern und Stellung\n– Subjekt und Prädikat können zusammen einen vollständigen Satz bilden [[gsg 90]]\n– Auch beim Umstellen bleibt das Prädikat im Aussagesatz an zweiter Stelle [[gsg 88]]\n– Was man umstellen kann, ohne den Sinn zu ändern, ist ein Satzglied [[gsg 85]]\n– Ein Satzglied kann aus einem oder aus mehreren Wörtern bestehen [[gsg 85]]",
+  "lernvoraussetzungen": "Die Kinder schreiben kurze Sätze und kennen den großen Satzanfang und den Punkt. Fragewörter wie Wann, Wo und Warum sind ihnen aus der Alltagssprache vertraut. Fachbegriffe für Satzglieder sind nicht eingeführt.",
+  "lv": {
+   "vw": [
+    {
+     "t": "kurze Sätze abschreiben",
+     "kb": "sach",
+     "tz": [
+      3
+     ]
+    },
+    {
+     "t": "auf Wann, Wo und Warum mündlich antworten",
+     "kb": "methode",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "mit einem Partnerkind abwechseln",
+     "kb": "selbst",
+     "tz": [
+      2
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Kinder hängen Angaben ohne Punkt aneinander oder beginnen mit „und dann“."
+    },
+    {
+     "t": "Die Angabe wird ans Ende gesetzt, auch wenn es ungelenk klingt."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Wortstreifen zum Anlegen für Kinder mit wenig Wortschatz",
+     "art": "diff"
+    },
+    {
+     "t": "Überraschungsstufe und Treppenabbau für schnelle Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Angaben als ganze Wortgruppe sprechen: im Bad, vor Freude",
+     "art": "sprache"
+    },
+    {
+     "t": "Fensterwand mit Klebestreifen vorbereiten",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Treppenblatt 24-mal drucken, Fragekarten und Wortstreifen ausschneiden und in 12 Umschläge sortieren",
+    "tage": 1
+   },
+   {
+    "t": "Tafelbild als Entwurf auf Papier notieren",
+    "tage": 1
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Fragekarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 12,
+    "liste": [
+     {
+      "v": "Wann?",
+      "r": "",
+      "bild": "zeichen:sonne"
+     },
+     {
+      "v": "Wo?",
+      "r": "",
+      "bild": "zeichen:haus"
+     },
+     {
+      "v": "Warum?",
+      "r": "",
+      "bild": "zeichen:fragen"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Wortstreifen",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "basis",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "am Morgen",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "am Abend",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "heute",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "im Bad",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "in der Küche",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "im Garten",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "über den Hof",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "vor Freude",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "wegen der Katze",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "aus Spaß",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Der Hund bellt.\nNachts bellt der Hund.\nNachts bellt der Hund im Garten.\nNachts bellt der Hund im Garten vor Angst.\n\nWann?  Wo?  Warum?\n„bellt“ steht immer an zweiter Stelle."
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Das Verschwinde-Spiel",
+   "min": 6,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Lernspiel"
+   ],
+   "tz": [
+    1,
+    4
+   ],
+   "lehrer": "Sagt: „Ein Kind deckt eine Stufe zu. Das andere sagt, was man jetzt nicht mehr weiß.“\nZeigt es an der Treppe vom Hund.",
+   "kinder": "Decken die vierte oder dritte Stufe ab und nennen die fehlende Angabe: „Ich weiß nicht mehr, warum.“\nTauschen und decken eine andere ab.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "Zetteltreppen"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn die Treppen früh fertig sind. Vom Wegnehmen her sehen die Kinder, was jede Angabe leistet. Das Ziel ist auch ohne die Reserve erreicht."
+  },
+  "dida": {
+   "exemplar": "„Oma lacht.“ steht für jeden Kernsatz aus Wer und Tun. An ihm lernen die Kinder, dass Angaben wie Zeit, Ort und Grund hinzukommen können und den Satz genauer machen, ohne dass der Kern sich ändert.",
+   "gegenwart": "Beim Erzählen vom Wochenende bleibt es in einer zweiten Klasse leicht bei „Wir waren da“. Nachfragen wie „Wo denn?“ kennen sie von zu Hause. Die Stunde macht aus diesen Nachfragen ein eigenes Werkzeug.",
+   "zukunft": "In Klasse 3 werden die Angaben mit der Frageprobe als adverbiale Bestimmungen benannt und mit der Umstellprobe abgegrenzt. Die Treppe ist die Vorerfahrung dafür und hilft auch beim Überarbeiten eigener Texte.",
+   "struktur": "Der Kern aus Verb und Subjekt bleibt, jede Angabe antwortet auf eine Frage und steht als Wortgruppe zusammen. Die Stellung ist beweglich, das Verb bleibt an zweiter Stelle.",
+   "zugang": "Die vielen Hunde im Kopf werfen die Frage auf, was dem Satz fehlt. Die Treppenform und die Fäuste machen das Wachsen körperlich sichtbar.",
+   "reduktion": "Ausgewählt sind drei Fragen: Wann, Wo, Warum. Art und Weise, Objekte und Fachwörter bleiben weg, damit die Kinder eine Richtung haben. Dass nicht jede Angabe in jeder Reihenfolge gut klingt, wird hörend erfahren, ohne Regel.",
+   "methodik": "Zuerst gemeinsam an der Tafel, dann zu zweit auf Zetteln, erst danach in Schönschrift: Das Ausprobieren braucht ein Material, das sich verschieben lässt, das Schreiben ein festes. Ein Treppengedicht statt Lückensätzen, weil das Ergebnis den Kindern gehört und an der Wand gelesen wird. Das Vorlesen geschieht in Vierergruppen, damit jede Treppe Zuhörer bekommt.",
+   "diff": "Alle bauen die Treppe zu einem Startsatz und lesen sie vor. Basis legt Wortstreifen und schreibt von ihnen ab, drei Stufen genügen. Erweitert erfindet eigene Angaben, eine Überraschungsstufe und baut die Treppe wieder ab. Die Streifen bekommt ein Paar, das nach zwei Minuten noch keine zweite Stufe hat.",
+   "schwierig": "Die Angabe wird zum ganzen Satz („Weil er hungrig ist“): den Kern dazusagen lassen und „Der Hund bellt …“ davor setzen. Ein Kind schreibt nur die neue Angabe: auf die Treppe zeigen und fragen, was in der alten Stufe stand. Alle wählen „im Bett“: nach einem anderen Ort fragen."
+  },
+  "grobziel": "Kurze Sätze durch Angaben erweitern und die Wirkung beim Umstellen untersuchen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "kb": "Sprache und Sprachgebrauch untersuchen",
+   "quelle": {
+    "id": "th26-d-experimentieren",
+    "t": "Sätze umstellen und sprachliche Wirkungen entdecken"
+   }
+  },
+  "grobziel2": "Einen Text mit sprachgestalterischen Mitteln unter Anleitung verfassen und vorstellen",
+  "grobMeta2": {
+   "th": [
+    "sach",
+    "selbst"
+   ],
+   "kb": "Schreiben",
+   "quelle": {
+    "id": "th26-d-10",
+    "t": "einfache sprachgestalterische Mittel verwenden"
+   }
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können durch Antworten auf Wann, Wo und Warum schrittweise einen kurzen Satz wie „Oma lacht.“ erweitern.",
+   "Die Schülerinnen und Schüler können mit einem Partnerkind auf Zetteln abwechselnd und nachvollziehbar eine Treppe aus vier Sätzen planen.",
+   "Die Schülerinnen und Schüler können auf dem Treppenblatt sauber und mit großem Satzanfang und Punkt die vier Stufen der eigenen Treppe aufschreiben.",
+   "Die Schülerinnen und Schüler können beim Vorlesen in der Vierergruppe aufmerksam das, was durch eine neue Angabe genauer wird, nennen."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Unsere Satztreppe",
+   "s": {
+    "titel": "Unsere Satztreppe",
+    "klasse": "2",
+    "lin": "2",
+    "groesse": 15
+   },
+   "bs": [
+    {
+     "anw": "Stufe 1: Wer macht was?",
+     "loesung": "Oma lacht.",
+     "niveau": 0,
+     "z": 1,
+     "lin": "2",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Stufe 2: Wann?",
+     "loesung": "Am Morgen lacht Oma.",
+     "niveau": 0,
+     "z": 1,
+     "lin": "2",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Stufe 3: Wo?",
+     "loesung": "Am Morgen lacht Oma im Bad.",
+     "niveau": 0,
+     "z": 2,
+     "lin": "2",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Stufe 4: Warum?",
+     "loesung": "Am Morgen lacht Oma im Bad vor Freude.",
+     "niveau": 0,
+     "z": 2,
+     "lin": "2",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Extra: Überraschungsstufe",
+     "loesung": "Am Morgen lacht Oma im Bad vor Freude mit einem Frosch auf dem Kopf.",
+     "niveau": 3,
+     "z": 2,
+     "lin": "2",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

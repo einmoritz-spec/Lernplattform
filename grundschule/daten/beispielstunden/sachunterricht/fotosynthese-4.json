@@ -1,0 +1,550 @@
+{
+ "thema": "sachunterricht/fotosynthese",
+ "quellenThemen": [
+  "sachunterricht/pflanzen-wachstum"
+ ],
+ "titel": "Jedem Blatt sein Platz an der Sonne: Wir bauen Lichtfänger",
+ "kurz": "Die Kinder bauen Modellpflanzen aus sechs Pappblättern, messen ihre Schatten im Kästchenraster und bauen um, bis mehr Licht gefangen wird.",
+ "klasse": "2",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Am selbst gebauten Modell untersuchen, wie die Stellung der Blätter einer Pflanze beim Auffangen von Licht hilft",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-s-2",
+    "t": "verschiedene standortspezifische Lebensbedingungen von Tieren und Pflanzen erkunden"
+   }
+  },
+  "kinderziel": "Heute baue ich eine Pflanze, die mit ihren Blättern viel Licht auffängt.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "zu zweit mit sechs gleich großen Pappblättern",
+     "mass": "standfest",
+     "inhalt": "eine Modellpflanze, die viel Licht auffängt,",
+     "op": "bauen"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "durch Umstecken der Blätter an einer fertigen Stapelpflanze",
+     "erw": "von Grund auf mit Blättern in verschiedenen Höhen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "im Kästchenraster",
+     "mass": "nach der Regel „mehr als halb zählt“",
+     "inhalt": "die Schatten vor und nach dem Umbau",
+     "op": "vergleichen"
+    },
+    "th": [
+     "methode",
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "an der gemeinsamen Zählung mit dem Partnerkind, Kästchen für Kästchen",
+     "erw": "zusätzlich bei schräg gehaltener Lampe"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am eigenen Modell",
+     "mass": "mit einem „weil“-Satz",
+     "inhalt": "",
+     "op": "begründen",
+     "nach": "warum versetzte Blätter mehr Licht auffangen als gestapelte"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Mehr Licht fängt meine Pflanze, weil …“",
+     "erw": "auch dafür, warum die unteren Blätter Platz brauchen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "im Vergleich mit echten Pflanzen",
+     "mass": "genau",
+     "inhalt": "mindestens eine Ähnlichkeit und einen Unterschied zum eigenen Modell",
+     "op": "benennen"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "durch Zeigen an Pflanze und Modell mit den Wörtern „gleich“ und „anders“",
+     "erw": "mit einer Vermutung, warum der Unterschied der Pflanze nützt"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Der Schatten unter der Pflanze",
+    "min": 12,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Dunkelt etwas ab, stellt die Topfpflanze auf ein weißes Plakat und leuchtet von oben darauf.\nWartet, dann: „Was seht ihr unter der Pflanze?“\nFragt: „Das Licht kam von oben. Wo ist es geblieben?“ und schreibt an: „Pflanzen brauchen Licht zum Leben.“\nLässt zwei Kinder die Pflanze von oben ansehen: „Wie viele Blätter seht ihr ganz?“\nStellt die Frage des Tages: „Wie müssen Blätter stehen, damit viele Licht abbekommen?“ und sammelt Vermutungen.",
+    "kinder": "Beschreiben: „Da ist ein Schatten“, „Er sieht aus wie Blätter.“\nAntworten: „Die Blätter haben es aufgehalten.“\nSchauen von oben und berichten: „Fast jedes Blatt guckt ein bisschen hervor.“\nVermuten: „Nebeneinander“, „oben ein großes“.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 buschige Topfpflanze, 1 starke Taschenlampe, 1 weißes Plakat, Vorhänge"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Der Schatten zeigt: Wo Blätter das Licht auffangen, kommt unten keines an. Damit ist das Messprinzip der Stunde schon gesehen, und der Blick von oben lenkt auf die Sicht, aus der das Licht kommt."
+   },
+   {
+    "phase": "Erfinderwerkstatt: Wir bauen Lichtfänger",
+    "min": 18,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Lernwerkstatt",
+     "Vormachen"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Zeigt das Material und macht einen Stiel vor: Pfeifenreiniger einmal eng um den Trinkhalm wickeln, ans Ende ein Pappblatt kleben.\nNennt die Regeln: genau sechs Blätter, alle gleich groß, nichts zerschneiden, die Pflanze steht allein in der Knete.\nGibt 14 Minuten und fragt an den Tischen: „Schaut von oben. Welches Blatt versteckt sich?“\nStellt selbst zwei Vergleichsmodelle auf: eines gestapelt, eines versetzt.",
+    "kinder": "Drücken den Trinkhalm in die Knetkugel und befestigen nacheinander sechs Blätter.\nSchauen immer wieder von oben und drehen Blätter zur Seite.\nWer fertig ist, sagt dem Partnerkind, welches Blatt am wenigsten sieht.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Paar 1 Knetkugel, 1 dicker Papiertrinkhalm, 3 lange Pfeifenreiniger, 6 Pappblätter, Klebestreifen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Bauregeln"
+     }
+    ],
+    "kommentar": "Sechs gleiche Blätter halten die Fläche fest. Was sich ändern kann, ist nur die Stellung, und genau darum geht es.",
+    "auftrag": [
+     "14 Minuten",
+     "Baut eine Pflanze, die viel Licht auffängt.",
+     "Zu zweit, abwechselnd kleben und halten",
+     "Vergleichsmodelle, Blick von oben",
+     "Fertig, wenn sechs Blätter fest sind",
+     "Blick von oben mit dem Partnerkind",
+     "Modellpflanze"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Bekommt eine fertig gesteckte Stapelpflanze mit sechs Blättern übereinander und steckt die Blätter so um, dass von oben mehr zu sehen ist."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Baut ohne Vorlage und ordnet die Blätter in mindestens drei Höhen an."
+     }
+    ]
+   },
+   {
+    "phase": "Lichtprobe: Wessen Schatten ist am größten?",
+    "min": 18,
+    "soz": [
+     "ga"
+    ],
+    "ort": "an Stationen",
+    "methoden": [
+     "Versuch",
+     "Beobachten"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Dunkelt ab und verteilt je zwei Paaren eine Lampe und vier Rasterblätter, für jedes Paar eines pro Test.\nMacht vor: Modell mitten aufs Raster, Lampe senkrecht darüber, immer so hoch wie der Meterstab. Ein Kind hält die Lampe, das Partnerpaar fährt den Schatten der Blätter nach.\nZeigt die Zählregel an der Tafel: Ein Kästchen zählt, wenn mehr als die Hälfte im Schatten liegt.\nHilft beim Zählen in Fünferschritten.",
+    "kinder": "Ein Paar leuchtet und hält den Stab, das andere umfährt den Schatten. Dann wird getauscht.\nMalen die gezählten Kästchen mit einem Punkt an und schreiben die Zahl unter „1. Test“.\nSagen: „Unser Schatten hat 14 Kästchen.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "6 Taschenlampen, 6 Meterstäbe, 24 Rasterblätter mit 2-cm-Kästchen"
+     },
+     {
+      "typ": "frei",
+      "name": "12 Rasterblätter mit 2-cm-Kästchen, Bleistifte"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Zählregel"
+     }
+    ],
+    "kommentar": "Ein großer Schatten heißt: Hier wurde viel Licht aufgehalten. Die gleiche Lampenhöhe macht die Zahlen der Paare vergleichbar.",
+    "auftrag": [
+     "18 Minuten",
+     "Umfahrt den Schatten und zählt die Kästchen.",
+     "Zwei Paare an einer Lampe",
+     "Zählregel, Meterstab",
+     "Fertig, wenn eine Zahl beim 1. Test steht",
+     "Das andere Paar zählt nach",
+     "Lichtprobe"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Legt auf jedes gezählte Kästchen einen Plättchen und zählt dann die Plättchen in Zehnern."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Zählt direkt im Raster und vergleicht mit dem Höchstwert: Sechs Blätter könnten etwa 30 Kästchen bedecken."
+     }
+    ]
+   },
+   {
+    "phase": "Bewegungspause: Wir sind Blätter",
+    "min": 4,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Bewegungspause"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Stellt drei Kinder dicht hintereinander vor eine Wandseite: „Ich bin die Sonne.“ Fragt das hinterste: „Siehst du mich?“\nAlle: „Stellt euch so, dass jedes Blatt die Sonne sieht.“",
+    "kinder": "Stehen hintereinander, merken, dass hinten niemand etwas sieht, und rücken zur Seite oder gehen in die Hocke.\nStrecken die Arme als Blätter aus.",
+    "medien": [],
+    "kommentar": "Der eigene Körper macht erfahrbar, was Verdecken heißt, und lockert nach der Arbeit am Tisch."
+   },
+   {
+    "phase": "Umbauen und neu prüfen",
+    "min": 18,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Versuch",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Fragt: „Welches Blatt hat beim ersten Test kein Licht bekommen?“\nStellt das gestapelte und das versetzte Vergleichsmodell unter die Lampe und lässt beide zählen.\nGibt die Regel: „Ändert nur die Stellung. Kein Blatt dazu, keines weg.“\nLässt danach ein zweites Mal prüfen, Lampe wieder gleich hoch.",
+    "kinder": "Sehen: Der gestapelte Schatten ist klein, etwa vier bis sechs Kästchen, der versetzte viel größer.\nDrehen und biegen ihre Blätter, prüfen erneut und schreiben die Zahl unter „2. Test“.\nVergleichen: „Vorher 14, jetzt 19, also 5 mehr.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "2 Vergleichsmodelle, Rasterblätter, Lampen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Modellbilder von oben"
+     }
+    ],
+    "kommentar": "Der zweite Versuch zeigt, dass eine Idee besser werden kann. Weil nur die Stellung geändert wird, erklärt sie den Unterschied.",
+    "auftrag": [
+     "18 Minuten",
+     "Stellt die Blätter um und prüft noch einmal.",
+     "Zu zweit",
+     "Vergleichsmodelle, Bilder von oben",
+     "Fertig, wenn zwei Zahlen dastehen",
+     "Größere Zahl einkreisen",
+     "Zweiter Test"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Wählt zwischen dem gestapelten und dem versetzten Vergleichsmodell, sagt „weil“ und baut die eigene Pflanze wie das bessere um."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Hält die Lampe schräg wie die Abendsonne, zählt erneut und verbessert die Pflanze für beide Lampenstellungen."
+     }
+    ]
+   },
+   {
+    "phase": "Und die echten Pflanzen?",
+    "min": 10,
+    "soz": [
+     "ga"
+    ],
+    "ort": "an Stationen",
+    "methoden": [
+     "Erkunden",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Stellt auf jeden Gruppentisch eine andere Topfpflanze oder einen belaubten Zweig.\nSagt: „Stellt euer Modell daneben und schaut von oben. Was ist gleich, was ist anders?“\nSammelt je Tisch eine Beobachtung und schreibt sie in zwei Spalten.",
+    "kinder": "Vergleichen von oben und von der Seite.\nSagen: „Die Blätter stehen auch in verschiedene Richtungen“, „Unten sind manche verdeckt“, „Die echten sind verschieden groß“.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "6 verschiedene Topfpflanzen oder Zweige"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Das Modell wird an der Wirklichkeit geprüft. Unterschiede sind erwünscht und zeigen, was das Modell weglässt."
+   },
+   {
+    "phase": "Reflexion: Der beste Lichtfänger",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Zielscheibe"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Stellt drei Modelle mit ihren Zahlen in die Mitte: „Warum ist dieser Schatten größer?“\nLässt den Satz vervollständigen: „Mehr Licht fängt eine Pflanze, wenn …, weil …“\nFragt: „Wozu braucht die Pflanze das Licht?“ und ergänzt: „Mit Licht macht sie in den Blättern ihre Nahrung.“\nZielscheibe zum Kinderziel.",
+    "kinder": "Zeigen auf die Blätter und sagen: „Weil sie nebeneinander stehen und sich nicht verdecken.“\nNennen: „Damit sie leben kann.“\nKleben ihren Punkt auf die Zielscheibe.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "3 Modelle mit Rasterblättern"
+     },
+     {
+      "typ": "frei",
+      "name": "Zielscheibe, 24 Klebepunkte"
+     }
+    ],
+    "kommentar": "Der Satz verbindet Bauweise und Licht. Die Antwort auf das Wozu bleibt knapp, weil das Geschehen im Blatt eine eigene Stunde braucht."
+   }
+  ],
+  "material": "Je Paar (12): 1 Knetkugel, 1 dicker Papiertrinkhalm, 3 Pfeifenreiniger (30 cm, halbiert), 6 Pappblätter 4 cm mal 4 cm, 2 Rasterblätter A4 mit 2-cm-Kästchen, Klebestreifen, Bleistift\nFür 6 Lampenplätze: 6 Taschenlampen, 6 Meterstäbe, je 30 Plättchen\nLehrkraft: 1 buschige Topfpflanze, 1 weißes Plakat, 1 Lampe, 6 Topfpflanzen oder Zweige, 2 Vergleichsmodelle, 6 Stapelpflanzen für Basis, Zielscheibe, 24 Klebepunkte\nFür die Reserve: 12 Blätter A4, Scheren",
+  "notizen": "Plan B\n– Raum nicht dunkel genug: Lichtprobe unter den Tischen oder im Flur.\n– Zeit knapp: beim zweiten Test nur die Vergleichsmodelle für alle prüfen, eigene Pflanzen von oben ansehen.\nErwartetes Ergebnis\n– Gestapelt etwa 4 bis 8 Kästchen, weit versetzt 20 bis 35. Die Lampe vergrößert Schatten etwas, verglichen werden nur Zahlen bei gleicher Höhe.\nSicherheit\n– Nicht in die Lampen schauen. Drahtenden der Pfeifenreiniger umbiegen. Kabel und Stäbe nicht in die Gänge.\n– Knete nach der Stunde abwischen, Allergien bei Pflanzen vorher klären.\nOrganisation\n– Material je Paar in eine Schale, die Zahlen bleiben bei der Pflanze stehen.",
+  "sachanalyse": "Licht und Pflanze\n– Grüne Pflanzen stellen mit Sonnenenergie in den Blättern aus Kohlenstoffdioxid und Wasser Kohlenhydrate her [[wb 12]]\n– Das Licht liefert dafür die Energie [[wb 24]]\n– Aus dem Zucker baut die Pflanze Blätter, Wurzeln, Früchte und Holz [[wb 24]]\nWenn Licht fehlt\n– Im Dunkeln bleiben die Blätter klein, die Sprossabschnitte werden sehr lang, meist bildet sich kein Blattgrün [[spetio]]\n– Schattenpflanzen geben schon bei viel weniger Licht mehr Sauerstoff ab, als sie veratmen, Lichtpflanzen erst bei mehr Licht [[splkp]]\nBau der Pflanze\n– Sprosspflanzen haben drei Grundorgane: Wurzel, Sprossachse und Blatt [[splgo]]\n– Im Zimmer ist für das Wachstum viel Licht nötig, direkte Sonne kann aber austrocknen [[lkb 34]]\nWas Kinder mitbringen\n– Manche Kinder halten Pflanzen für tote Lebewesen und trauen ihnen kaum Aktivität zu [[schrenk18 95]]",
+  "lernvoraussetzungen": "Die Kinder können zu zweit etwas bauen, kleben und bis 30 in Schritten zählen. Sie wissen, dass Pflanzen Wasser brauchen. Kurze Regeln an der Tafel können sie lesen.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Materialien nach einer gezeigten Anleitung verbinden",
+     "kb": "methode",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "Anzahlen bis 30 sicher zählen und vergleichen",
+     "kb": "sach",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "sich mit dem Partnerkind beim Halten und Arbeiten abwechseln",
+     "kb": "selbst",
+     "tz": [
+      1,
+      2
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Je mehr Blätter übereinander liegen, desto mehr Licht wird gefangen."
+    },
+    {
+     "t": "Die Pflanze braucht Licht nur, damit ihr warm ist."
+    },
+    {
+     "t": "Eine Pflanze tut nichts.",
+     "b": [
+      "schrenk18",
+      "95"
+     ]
+    }
+   ],
+   "kons": [
+    {
+     "t": "Fertige Stapelpflanze zum Umbauen und Plättchen zum Zählen",
+     "art": "diff"
+    },
+    {
+     "t": "Schräge Lampe als zweite Bedingung für schnelle Paare",
+     "art": "diff"
+    },
+    {
+     "t": "Die Wörter verdecken, versetzt und Schatten am Modell zeigen",
+     "art": "sprache"
+    },
+    {
+     "t": "Material je Paar vorher in Schalen packen",
+     "art": "material"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Lichtprobe selbst ausprobieren: Stapelpflanze und versetzte Pflanze müssen bei Lampenhöhe 1 m deutlich verschiedene Schatten werfen",
+    "tage": 5
+   },
+   {
+    "t": "72 Pappblätter 4 cm mal 4 cm schneiden und 24 Rasterblätter mit 2-cm-Kästchen (8 mal 10) kopieren, dazu Reserveblätter",
+    "tage": 2
+   },
+   {
+    "t": "6 Stapelpflanzen und 2 Vergleichsmodelle bauen, Pflanzen und Lampen bereitstellen",
+    "tage": 1
+   },
+   {
+    "t": "Prüfen, ob sich der Raum so weit abdunkeln lässt, dass der Schatten auf dem Plakat gut zu sehen ist",
+    "tage": 1
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Wie müssen Blätter stehen, damit viele Licht abbekommen?\n\nPflanzen brauchen Licht zum Leben.\nMit Licht machen sie in den Blättern ihre Nahrung.\n\nUnser Modell und die echte Pflanze\ngleich          anders\n\nMehr Licht fängt eine Pflanze, wenn ihre Blätter nebeneinander stehen,\nweil sie sich dann wenig verdecken."
+   },
+   {
+    "id": "k2",
+    "name": "Bauregeln",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "6 Blätter",
+      "r": "",
+      "bild": "punkte:6"
+     },
+     {
+      "v": "Stiel wickeln, Blatt kleben",
+      "r": "",
+      "bild": "zeichen:kleben"
+     },
+     {
+      "v": "Zu zweit bauen",
+      "r": "",
+      "bild": "zeichen:zuzweit"
+     },
+     {
+      "v": "Von oben schauen",
+      "r": "",
+      "bild": "zeichen:schauen"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Zählregel",
+    "art": "text",
+    "text": "So zählen wir Schatten\n1. Die Pflanze steht in der Mitte.\n2. Die Lampe ist genau darüber, so hoch wie der Meterstab.\n3. Umfahrt den Schatten der Blätter.\n4. Ein Kästchen zählt, wenn mehr als die Hälfte im Schatten liegt.\n5. Zählt in Fünfern. Schreibt die Zahl auf.\n\n1. Test: ____ Kästchen\n2. Test: ____ Kästchen"
+   },
+   {
+    "id": "k4",
+    "name": "Modellbilder von oben",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "gestapelt",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 140' width='200' height='140' fill='none' stroke='%23222' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='100' cy='70' r='8' fill='%23222'/><rect x='108' y='53' width='34' height='34' rx='6'/><rect x='112' y='57' width='34' height='34' rx='6'/><rect x='116' y='61' width='34' height='34' rx='6'/></svg>"
+     },
+     {
+      "v": "versetzt",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 140' width='200' height='140' fill='none' stroke='%23222' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='100' cy='70' r='8' fill='%23222'/><rect x='83' y='8' width='34' height='34' rx='6'/><rect x='130' y='30' width='34' height='34' rx='6'/><rect x='130' y='82' width='34' height='34' rx='6'/><rect x='83' y='100' width='34' height='34' rx='6'/><rect x='36' y='82' width='34' height='34' rx='6'/><rect x='36' y='30' width='34' height='34' rx='6'/></svg>"
+     }
+    ]
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Lichtfänger aus einem Blatt Papier",
+   "min": 8,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Lernwerkstatt"
+   ],
+   "tz": [
+    3
+   ],
+   "lehrer": "Gibt jedem Paar ein Blatt A4: „Schneidet sechs Blätter und legt sie auf dem Tisch so um einen Stift, dass keines ein anderes verdeckt. Passt es in einen Kreis, so groß wie eure Hand mit Daumen?“\nFragt: „Was macht ihr, wenn der Platz zu klein ist?“",
+   "kinder": "Schneiden, legen und merken, dass es im kleinen Kreis eng wird.\nSchlagen vor: „Höher und tiefer setzen“, „kleinere Blätter“.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "12 Blätter A4, Scheren, Stifte"
+    }
+   ],
+   "kommentar": "Der enge Platz fordert dazu auf, die Höhe als zweiten Ausweg zu nutzen. Lohnt sich, wenn der Vergleich mit den Pflanzen früh abgeschlossen ist."
+  },
+  "dida": {
+   "gegenwart": "Zweitklässler sehen täglich Zimmerpflanzen, Büsche und Bäume, achten aber selten auf die Stellung der Blätter. Dass man selbst im Schatten steht, wenn jemand davor ist, kennen sie vom Pausenhof.",
+   "zukunft": "Aus der Einsicht, dass Blätter Licht auffangen, wächst später die Frage, was im Blatt damit geschieht. Außerdem üben die Kinder, ein Modell zu bauen, gezielt zu ändern und an der Natur zu prüfen.",
+   "struktur": "Die Menge aufgefangenen Lichts hängt davon ab, wie viel Blattfläche von der Lichtquelle aus frei zu sehen ist. Verdeckt ein Blatt ein anderes, zählt die Fläche nur einmal. Stellung und Höhe sind die Stellschrauben, die Blattzahl bleibt gleich.",
+   "exemplar": "Die Modellpflanze steht für den Zusammenhang von Körperbau und Lebensbedingung: Eine Form hilft einem Lebewesen, etwas zu bekommen, was es braucht. Dieselbe Frage lässt sich später an Wurzeln, Schnäbel oder Pfoten stellen.",
+   "zugang": "Der Schatten unter der angeleuchteten Pflanze zeigt, dass Blätter das Licht abfangen. Beim Bauen wird aus der Frage eine Aufgabe für die Hände, und derselbe Schatten macht später das aufgefangene Licht zählbar.",
+   "bildung": "Die Kinder erfahren, dass an Lebewesen die Form mit dem Leben zusammenhängt und dass man das prüfen kann. Sie erleben sich als Erfinder, die aus einem schwachen ersten Ergebnis eine bessere Lösung machen.",
+   "reduktion": "Ausgewählt ist nur das Auffangen von Licht durch Stellung der Blätter. Der Stoffwechsel wird auf den Satz „in den Blättern entsteht Nahrung“ verkürzt. Schräges Licht im Tageslauf kommt nur für Erweitert vor. Schattenfläche als Maß für Licht ist vereinfacht und bei fester Lampenhöhe ausreichend richtig.",
+   "lernaufgabe": "„Baut mit sechs Blättern eine Pflanze, die so viel Licht wie möglich auffängt. Prüft mit der Lampe und baut sie noch besser.“ Die Aufgabe hat viele Lösungen, ein messbares Ergebnis und verlangt, das eigene Werk kritisch anzusehen.",
+   "methodik": "Erst bauen, dann messen: So hat jedes Paar eine eigene Idee, an der die Zahl etwas bedeutet. Die Vergleichsmodelle kommen erst nach dem ersten Test, damit niemand nur nachbaut. Echte Pflanzen folgen am Schluss, weil die Kinder dann wissen, worauf sie schauen.",
+   "diff": "Alle bauen, messen, verbessern und vergleichen. Basis steckt eine fertige Stapelpflanze um und zählt mit Plättchen auf den Kästchen. Erweitert baut frei in mehreren Höhen und prüft zusätzlich mit schräger Lampe. Wer nach fünf Minuten noch kein Blatt befestigt hat, erhält die Stapelpflanze.",
+   "schwierig": "Paare bauen hoch statt breit: von oben schauen lassen und fragen, welches Blatt man nicht sieht. Die Lampe wandert beim Messen: der Meterstab steht immer auf dem Tisch. Gezählt wird unterschiedlich: Zählregel zeigen und das zweite Paar nachzählen lassen.",
+   "momente": "Beim Bauen: Dreht das Kind ein verdecktes Blatt von sich aus weg? Beim zweiten Test: Sagt es voraus, ob die Zahl größer wird? Beim Vergleich: Sieht es auch, wo die echte Pflanze anders ist? Der „weil“-Satz zeigt, ob Verdecken als Grund verstanden wurde."
+  },
+  "ziele": [
+   "Der Schüler kann zu zweit mit sechs gleich großen Pappblättern standfest eine Modellpflanze, die viel Licht auffängt, bauen.",
+   "Der Schüler kann im Kästchenraster nach der Regel „mehr als halb zählt“ die Schatten vor und nach dem Umbau vergleichen.",
+   "Der Schüler kann am eigenen Modell mit einem „weil“-Satz begründen, warum versetzte Blätter mehr Licht auffangen als gestapelte.",
+   "Der Schüler kann im Vergleich mit echten Pflanzen genau mindestens eine Ähnlichkeit und einen Unterschied zum eigenen Modell benennen."
+  ]
+ },
+ "blaetter": []
+}

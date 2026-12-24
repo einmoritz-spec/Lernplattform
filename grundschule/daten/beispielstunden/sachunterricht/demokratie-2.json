@@ -118,12 +118,22 @@
      "Unterrichtsgespräch"
     ],
     "tz": [],
-    "lehrer": "Legt den Modellplan „Alte Wiese in Amselrode“ mit 6 leeren Plätzen in die Mitte und stellt 10 beschriftete Bausteine daneben. Wartet.\nLiest die „Meldung aus Amselrode“ vor (Notizen).\nFragt: „Was ist hier das Problem?“\nFragt: „Wer darf das entscheiden?“ Sammelt Antworten an der Tafel.\nErklärt: „In einem Ort entscheidet so etwas der Gemeinderat, in Städten heißt er Stadtrat. Die Menschen wählen ihn. In Thüringen darf man das mit 16.“\nKlärt: „Heute spielen wir diesen Rat, und zwar zweimal gleichzeitig.“",
+    "lehrer": "Legt den Modellplan „Alte Wiese in Amselrode“ mit 6 leeren Plätzen in die Mitte und stellt 10 beschriftete Bausteine daneben. Wartet.\nLiest die „Meldung aus Amselrode“ vor.\nFragt: „Was ist hier das Problem?“\nFragt: „Wer darf das entscheiden?“ Sammelt Antworten an der Tafel.\nErklärt: „In einem Ort entscheidet so etwas der Gemeinderat, in Städten heißt er Stadtrat. Die Menschen wählen ihn. In Thüringen darf man das mit 16.“\nKlärt: „Heute spielen wir diesen Rat, und zwar zweimal gleichzeitig.“",
     "kinder": "Schauen und zählen Plätze und Bausteine.\nHören zu.\nErklären: „Es passen nur 6, aber es sind 10 Wünsche.“\nVermuten, zum Beispiel „der Bürgermeister“, „die Kinder“, „alle zusammen“.\nHören zu und fragen nach.",
     "medien": [
      {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Meldung aus Amselrode und Tafelbild"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Bausteine für den Modellplan"
+     },
+     {
       "typ": "frei",
-      "name": "Modellplan (A2), 10 beschriftete Bausteine, Meldung aus den Notizen"
+      "name": "Modellplan (A2) „Alte Wiese in Amselrode“ mit 6 leeren Kästen"
      }
     ],
     "kommentar": "Die Zahlen 6 und 10 machen den Konflikt ohne lange Erklärung sichtbar: Nicht jeder Wunsch kann erfüllt werden, also muss jemand entscheiden."
@@ -146,13 +156,29 @@
     "kinder": "Finden sich in ihren Gruppen und lesen die Gruppenkarte.\nVerteilen die Sätze: Jedes Kind nimmt einen Wunsch oder Grund.\nSchreiben oder zeichnen zu jedem eigenen Baustein einen Grund auf die Karte.\nÜben einmal leise in 1 Minute.\nWer fertig ist, überlegt eine Frage, die eine andere Gruppe stellen könnte, und eine Antwort.",
     "medien": [
      {
-      "typ": "frei",
-      "name": "2 Sätze Gruppenkarten, 20 Bausteine, 2 Vorsitzkarten, 8 Prüfkarten"
-     },
-     {
       "typ": "werkz",
       "ref": "timer",
       "name": "Timer"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Gruppenkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Bausteine für den Modellplan"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Vorsitzkarte"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Prüfkarte"
      }
     ],
     "kommentar": "Vor dem Reden steht das Nachdenken in der kleinen Gruppe. Die Rolle entlastet: Die Kinder vertreten ein Anliegen, das nicht ihr eigenes sein muss, und üben, sich in andere hineinzuversetzen.",
@@ -164,6 +190,20 @@
      "Fertig, wenn jeder Wunsch einen Grund hat und jedes Kind weiß, was es sagt.",
      "Übt einmal in 1 Minute und schaut auf die Sanduhr.",
      "Vortrag für die Ratssitzung"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Liest mit der Gruppe die Gruppenkarte, nimmt einen Baustein in die Hand und übt den Satz „Uns ist wichtig, weil …“."
+     },
+     {
+      "n": "Erweitert: Vorsitz",
+      "t": "Übt 3 Minuten mit der Lehrkraft die Vorsitzkarte und bereitet Zusammenfassungen vor. Stimmt später nicht mit."
+     },
+     {
+      "n": "Erweitert: Prüfkind",
+      "t": "Hat die Prüfkarte, redet in der Gruppe mit und achtet später darauf, ob jemand leer ausgeht."
+     }
     ]
    },
    {
@@ -182,6 +222,16 @@
     "lehrer": "Stellt für jeden Rat einen Stuhlkreis in einer Raumhälfte mit dem Modellplan in der Mitte.\nGibt den Vorsitzenden Redestein und Sanduhr und hält sich zurück. Hört abwechselnd in beiden Räten zu.\nErinnert bei Bedarf: „Erst ausreden lassen. Jeder darf seine Meinung sagen, niemand wird beleidigt.“\nLegt gegen Ende eine Hand auf den Plan: „Zählt nach, wie viele Bausteine jetzt Platz finden wollen.“",
     "kinder": "Der Vorsitz eröffnet: „Die Sitzung beginnt.“ und ruft die Gruppen auf.\nJede Gruppe trägt 1 Minute vor und stellt ihre Bausteine neben den Plan.\nNach jeder Gruppe gibt es zwei Nachfragen, zum Beispiel „Warum braucht ihr ein Sonnendach?“\nDer Vorsitz wiederholt jeden Wunsch in einem Satz.\nZählen: 10 Bausteine, 6 Plätze.",
     "medien": [
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Gruppenkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Vorsitzkarte"
+     },
      {
       "typ": "frei",
       "name": "je Rat: Modellplan, Redestein, Sanduhr (1 Minute)"
@@ -238,13 +288,28 @@
     "kinder": "Beraten 4 Minuten in der Gruppe.\nSetzen je einen Baustein auf den Plan, 4 Plätze sind belegt.\nVerhandeln um die 2 freien Plätze, zum Beispiel: „Die Bäume geben Schatten, dann brauchen wir kein Sonnendach.“\nDie Kinder mit Prüfkarte fragen: „Geht jemand leer aus? Wer kann nicht selbst reden?“\nStimmen mit Handzeichen ab: 11 Stimmen, ab 6 Ja ist der Plan beschlossen. Bei Nein wird ein Baustein geändert und noch einmal abgestimmt.\nDer Vorsitz füllt mit einem Kind den Beschlusszettel aus.",
     "medien": [
      {
-      "typ": "frei",
-      "name": "je Rat: Modellplan, 10 Bausteine, Beschlusszettel"
-     },
-     {
       "typ": "werkz",
       "ref": "timer",
       "name": "Timer"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Meldung aus Amselrode und Tafelbild"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Bausteine für den Modellplan"
+     },
+     {
+      "typ": "karten",
+      "ref": "k6",
+      "name": "Beschlusszettel"
+     },
+     {
+      "typ": "frei",
+      "name": "je Rat 1 Modellplan"
      }
     ],
     "kommentar": "Weil jede Gruppe zuerst einen Baustein sicher hat, verhandeln die Kinder ohne Angst, alles zu verlieren, und der Streit dreht sich um zwei Plätze. Dass es mehrere gute Lösungen geben kann, erleben sie, statt es nur zu hören.",
@@ -278,8 +343,23 @@
     "kinder": "Legen ihre Karten weg.\nVergleichen die beiden Pläne.\nAntworten etwa: „Nein, beide haben Gründe. Wir haben anders entschieden.“\nNennen, wessen Wunsch kaum vorkommt.\nSchreiben allein: „Der Beschluss ist für … gut oder schwer, weil …“ und lesen zu zweit vor.\nZeigen die Zahl und begründen, zum Beispiel „Polizei ist Sache des Landes, das sitzt in Erfurt.“",
     "medien": [
      {
+      "typ": "karten",
+      "ref": "k7",
+      "name": "Meinungskärtchen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k8",
+      "name": "Schilder Gemeinde, Land, Bund"
+     },
+     {
+      "typ": "karten",
+      "ref": "k9",
+      "name": "Beispielkarten mit Lösung"
+     },
+     {
       "typ": "frei",
-      "name": "beide Pläne und Beschlusszettel, 24 Meinungskärtchen, 3 Schilder, 4 Beispielkarten"
+      "name": "beide Pläne mit Beschlusszetteln"
      }
     ],
     "kommentar": "Das Ablegen der Rolle trennt Spielmeinung und eigene Meinung. Der Vergleich beider Räte zeigt, dass demokratische Ergebnisse ausgehandelt sind. Die Beispielkarten ordnen den Gemeinderat in die weiteren Ebenen ein, ohne das Spiel zu überfrachten.",
@@ -318,8 +398,8 @@
     "kommentar": "Der Schluss führt vom Spiel in das Leben der Kinder: Mitreden geht auch vor dem Wahlalter. Die zwei Daumenfragen trennen das Vertreten und das Nachgeben, die beide zu einem Kompromiss gehören."
    }
   ],
-  "material": "Je Rat (2 Räte): 1 Modellplan (A2) mit der Überschrift „Alte Wiese in Amselrode“ und 6 Kästen (je 10 mal 10 cm), 10 Bausteine mit Aufklebern, 1 Redestein, 1 Sanduhr (1 Minute), 1 Vorsitzkarte, 4 Gruppenkarten, 4 Prüfkarten (je Gruppe 1), 1 Beschlusszettel\nAufkleber je Rat, Farbe nach Gruppe: Kletterturm, Rutsche, Bolzwiese (rot) / Sandkasten, Zaun zur Straße, Sonnendach (gelb) / Bäume gegen Lärm, Mülleimer (grün) / zwei Bänke, ebener Weg (blau). Jeder Aufkleber ist ein Baustein.\nGruppenkarte Kinder (3 Kinder): „Wir wünschen: Kletterturm, Rutsche, Bolzwiese. Am Nachmittag wissen viele Kinder nicht, wo sie spielen sollen.“\nGruppenkarte Familien mit Kleinkindern (3): „Wir wünschen: Sandkasten, Zaun zur Straße, Sonnendach. Unsere Kleinen laufen schnell los und vertragen wenig Sonne.“\nGruppenkarte Anwohnende (3): „Wir wünschen: Bäume gegen Lärm, Mülleimer. Wir wohnen direkt neben der Wiese und wollen Ruhe und Sauberkeit.“\nGruppenkarte ältere Menschen (2): „Wir wünschen: zwei Bänke, einen ebenen Weg. Langes Stehen fällt uns schwer, manche haben einen Rollator.“\nJede Gruppenkarte unten: „Uns ist wichtig, weil …“ und ein Bildzeichen je Wunsch\nVorsitzkarte (Erweitert): „1. Die Sitzung beginnt. 2. Gruppe aufrufen, Sanduhr drehen, Redestein geben. 3. Zwei Nachfragen erlauben. 4. Wunsch in einem Satz wiederholen. 5. Beim Abstimmen: Wer ist dafür? Wer ist dagegen? Zählen und das Ergebnis sagen.“\nPrüfkarte (Erweitert): „Geht eine Gruppe leer aus? Wer kann nicht selbst reden? Ist an die Kleinsten gedacht? Kann ein Baustein zwei Wünsche erfüllen?“\nBeschlusszettel: „Rat … beschließt. Gebaut wird: … (6). Das muss warten: … (4). Ja-Stimmen: … Nein-Stimmen: … Unser wichtigster Grund: …“\nAußerdem: 24 Meinungskärtchen mit „Der Beschluss ist für … gut / schwer, weil …“, 3 Schilder „1 Gemeinde (Rathaus)“, „2 Land (Erfurt)“, „3 Bund (Berlin)“, 4 Beispielkarten, Timer",
-  "notizen": "Didaktischer Schwerpunkt\n– Die Kinder erleben, was nach einer Wahl geschieht: Gewählte hören Anliegen, begründen, streiten, geben nach und stimmen ab.\n– Es gibt keine Musterlösung. Gut ist ein Beschluss, der Gründe hat und niemanden übergeht. Keinen der beiden Pläne als Sieger bewerten.\n– Vereinfachung offen sagen: Im echten Rat sitzen gewählte Erwachsene, und Dinge kosten verschieden viel. Heute kostet jeder Baustein gleich viel.\n– Parteien und echte örtliche Streitfragen bleiben außen vor.\nText zum Vorlesen: Meldung aus Amselrode\n– „Die Alte Wiese am Bach wird frei. Die Gemeinde möchte daraus einen Treffpunkt machen. Das Geld reicht für 6 Bausteine. Im Rathaus liegen aber Wünsche für 10 Bausteine. Jetzt muss entschieden werden.“\nBeispielkarten mit Lösung\n– „Auf der Alten Wiese soll ein Spielplatz entstehen.“ (1 Gemeinde)\n– „Für die Polizei in Thüringen wird etwas neu geregelt.“ (2 Land)\n– „Für die Schulen in Thüringen wird entschieden, was alle lernen.“ (2 Land)\n– „Ein neues Gesetz soll in ganz Deutschland gelten.“ (3 Bund)\nBeispiel für einen Kompromiss (nicht vorgeben)\n– Kletterturm, Sandkasten, Bäume, zwei Bänke, dazu Zaun und ebener Weg. Die Bäume spenden später Schatten.\nTafelbild\n– Wer entscheidet im Ort? Der Gemeinderat, mit Bürgermeisterin oder Bürgermeister.\n– Anliegen, Gründe, Kompromiss, Abstimmung, Beschluss\n– Kompromiss: Alle stecken ein Stück zurück.\nDifferenzierung\n– Basis: ein fester Satz mit Baustein in der Hand, Bildzeichen auf der Gruppenkarte, Satzanfang beim Meinungskärtchen. Zeichnen statt Schreiben ist möglich.\n– Erweitert: 2 Kinder mit Vorsitzkarte (leiten, stimmen nicht mit), je Gruppe 1 Kind mit Prüfkarte.\n– Alle Gruppenmitglieder reden und stimmen ab.\nOrganisation\n– Räume für die zwei Räte möglichst weit auseinander, leise Stimmen vereinbaren.\n– Bei anderer Klassengröße die Gruppen verkleinern oder vergrößern. Die Zahl der Stimmenden im Rat sollte ungerade sein.\nWenn die Zeit knapp wird\n– Den Besuch beim anderen Rat durch zwei Sätze der Vorsitzenden ersetzen. Die Beispielkarten auf zwei kürzen.",
+  "material": "Je Rat (2 Räte): 1 Modellplan (A2), 10 Klötze als Bausteine, 1 Redestein, 1 Sanduhr (1 Minute), 1 Beschlusszettel\nKlebestifte, Stifte, Timer",
+  "notizen": "Plan B\n– Zeit knapp: Besuch beim anderen Rat durch zwei Sätze der Vorsitzenden ersetzen, nur zwei Beispielkarten.\n\nErwartetes Ergebnis\n– Jeder Rat beschließt 6 Bausteine mit mindestens 6 von 11 Ja-Stimmen.\n– Es gibt keine Musterlösung. Gut ist ein Beschluss mit Gründen, der niemanden übergeht.\n\nOrganisation\n– Die zwei Räte sitzen weit auseinander, leise Stimmen vereinbaren.\n– Bei anderer Klassengröße Gruppen anpassen. Die Zahl der Stimmenden soll ungerade sein.\n– Parteien und echte örtliche Streitfragen bleiben außen vor.",
   "sachanalyse": "Entscheiden in der Gemeinde\n– In der Gemeinde gibt es den Gemeinderat oder Stadtrat, im Landkreis den Kreistag [[bpbkw]]\n– Dazu kommt eine Bürgermeisterin oder ein Bürgermeister [[bpbep]]\n– Bei Kommunalwahlen dürfen in vielen Bundesländern schon 16-Jährige wählen, auch in Thüringen (Stand 2021) [[bpbw16]]\n\nAushandeln\n– Alle dürfen ihre Meinung frei sagen, aber niemanden beleidigen [[hlmei]]\n– Bei einem Kompromiss stecken alle ein Stück zurück [[bpbkom]]\n– Wichtige Entscheidungen dürfen die berechtigten Interessen von Minderheiten nicht übergehen [[hldekl]]\n– Im Parlament geht es um öffentliche Angelegenheiten, persönliche Streitigkeiten sind etwas anderes [[daengeli18 261]]\n\nWeitere Ebenen\n– Im Land arbeiten Landtag und Landesregierung, in Thüringen sitzt der Landtag in Erfurt [[bpbep]]\n– Das Land ist zum Beispiel für Schulen und Polizei zuständig [[bpbbl]]\n– Den Bundestag in Berlin wählt das Volk, er entscheidet über wichtige Fragen [[bpbep]]\n– Im Bundesrat wirken die Länder im Bund mit [[bpbbl]]",
   "lernvoraussetzungen": "Die Kinder kennen Abstimmungen aus der Klasse und haben Spiel- und Treffplätze in ihrem Ort erlebt. Was ein Gemeinderat tut, ist für viele neu. Gruppenarbeit mit Rollen ist angebahnt.",
   "lv": {
@@ -390,7 +470,223 @@
    "Der Schüler kann beim Verhandeln am Modellplan unter Einhaltung der sechs Plätze einen Kompromiss aushandeln.",
    "Der Schüler kann am Beschluss des eigenen Rates aus der Sicht einer Gruppe aus dem Ort beurteilen, was der Beschluss für das Leben dieser Menschen bedeutet.",
    "Der Schüler kann an vier Beispielkarten richtig die Beispiele der Gemeinde, dem Land oder dem Bund zuordnen."
-  ]
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Meldung aus Amselrode und Tafelbild",
+    "art": "text",
+    "text": "Zum Vorlesen:\n„Die Alte Wiese am Bach wird frei. Die Gemeinde möchte daraus einen Treffpunkt machen. Das Geld reicht für 6 Bausteine. Im Rathaus liegen aber Wünsche für 10 Bausteine. Jetzt muss entschieden werden.“\n\nTafel:\nWer entscheidet im Ort? Der Gemeinderat, mit Bürgermeisterin oder Bürgermeister.\nAnliegen, Gründe, Kompromiss, Abstimmung, Beschluss\nKompromiss: Alle stecken ein Stück zurück.\n\nSchritte der Verhandlung:\n1. In der Gruppe: Was ist uns am wichtigsten?\n2. Jede Gruppe setzt einen Baustein.\n3. Um zwei Plätze verhandeln und abstimmen."
+   },
+   {
+    "id": "k2",
+    "name": "Bausteine für den Modellplan",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 2,
+    "liste": [
+     {
+      "v": "Kletterturm",
+      "r": ""
+     },
+     {
+      "v": "Rutsche",
+      "r": ""
+     },
+     {
+      "v": "Bolzwiese",
+      "r": ""
+     },
+     {
+      "v": "Sandkasten",
+      "r": ""
+     },
+     {
+      "v": "Zaun zur Straße",
+      "r": ""
+     },
+     {
+      "v": "Sonnendach",
+      "r": ""
+     },
+     {
+      "v": "Bäume gegen Lärm",
+      "r": ""
+     },
+     {
+      "v": "Mülleimer",
+      "r": ""
+     },
+     {
+      "v": "zwei Bänke",
+      "r": ""
+     },
+     {
+      "v": "ebener Weg",
+      "r": ""
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Gruppenkarten",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 2,
+    "liste": [
+     {
+      "v": "Kinder: Wir wünschen Kletterturm, Rutsche, Bolzwiese. Am Nachmittag wissen viele Kinder nicht, wo sie spielen sollen. Uns ist wichtig, weil …",
+      "r": "",
+      "bild": "zeichen:bewegen"
+     },
+     {
+      "v": "Familien mit Kleinkindern: Wir wünschen Sandkasten, Zaun zur Straße, Sonnendach. Unsere Kleinen laufen schnell los und vertragen wenig Sonne. Uns ist wichtig, weil …",
+      "r": "",
+      "bild": "zeichen:sonne"
+     },
+     {
+      "v": "Anwohnende: Wir wünschen Bäume gegen Lärm und Mülleimer. Wir wohnen direkt neben der Wiese und wollen Ruhe und Sauberkeit. Uns ist wichtig, weil …",
+      "r": "",
+      "bild": "zeichen:haus"
+     },
+     {
+      "v": "Ältere Menschen: Wir wünschen zwei Bänke und einen ebenen Weg. Langes Stehen fällt uns schwer, manche haben einen Rollator. Uns ist wichtig, weil …",
+      "r": "",
+      "bild": "zeichen:warten"
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Vorsitzkarte",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "erw",
+    "saetze": 2,
+    "liste": [
+     {
+      "v": "1. „Die Sitzung beginnt.“\n2. Gruppe aufrufen, Sanduhr drehen, Redestein geben.\n3. Zwei Nachfragen.\n4. Wunsch in einem Satz wiederholen.\n5. „Wer ist dafür? Wer dagegen?“ Zählen.",
+      "r": ""
+     }
+    ]
+   },
+   {
+    "id": "k5",
+    "name": "Prüfkarte",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "erw",
+    "saetze": 8,
+    "liste": [
+     {
+      "v": "Geht eine Gruppe leer aus? Wer kann nicht selbst reden? Ist an die Kleinsten gedacht? Kann ein Baustein zwei Wünsche erfüllen?",
+      "r": "",
+      "bild": "zeichen:lupe"
+     }
+    ]
+   },
+   {
+    "id": "k6",
+    "name": "Beschlusszettel",
+    "art": "text",
+    "text": "Rat …………… beschließt.\n\nGebaut wird (6 Bausteine):\n\n……………………………\n\nDas muss warten (4 Bausteine):\n\n……………………………\n\nJa-Stimmen: ……   Nein-Stimmen: ……\n\nUnser wichtigster Grund:\n\n……………………………"
+   },
+   {
+    "id": "k7",
+    "name": "Meinungskärtchen",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 24,
+    "liste": [
+     {
+      "v": "Der Beschluss ist für …… gut oder schwer, weil ……",
+      "r": ""
+     }
+    ]
+   },
+   {
+    "id": "k8",
+    "name": "Schilder Gemeinde, Land, Bund",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "1 Gemeinde (Rathaus)",
+      "r": ""
+     },
+     {
+      "v": "2 Land (Erfurt)",
+      "r": ""
+     },
+     {
+      "v": "3 Bund (Berlin)",
+      "r": ""
+     }
+    ]
+   },
+   {
+    "id": "k9",
+    "name": "Beispielkarten mit Lösung",
+    "art": "text",
+    "text": "Auf der Alten Wiese soll ein Spielplatz entstehen. (1 Gemeinde)\nFür die Polizei in Thüringen wird etwas neu geregelt. (2 Land)\nFür die Schulen in Thüringen wird entschieden, was alle lernen. (2 Land)\nEin neues Gesetz soll in ganz Deutschland gelten. (3 Bund)\n\nEin möglicher Kompromiss (nicht vorgeben):\nKletterturm, Sandkasten, Bäume, zwei Bänke, Zaun und ebener Weg. Die Bäume spenden später Schatten."
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Wer wurde nicht gefragt?",
+   "min": 7,
+   "soz": [
+    "ga",
+    "kl"
+   ],
+   "ort": "Halbkreis",
+   "methoden": [
+    "Unterrichtsgespräch"
+   ],
+   "tz": [
+    3
+   ],
+   "lehrer": "Liest vor: „Eine Woche später meldet sich Jana, 15: Uns Jugendliche hat niemand gefragt.“\nFragt: „Was kann der Rat jetzt tun? Muss er den Beschluss ändern?“",
+   "kinder": "Beraten in ihrer Gruppe eine Minute.\nSchlagen vor, zum Beispiel Jugendliche beim nächsten Mal einladen oder einen Baustein teilen, und begründen.",
+   "medien": [],
+   "kommentar": "Lohnt sich, wenn beide Räte früh beschlossen haben. Die Kinder merken, dass auch ein Beschluss mit Mehrheit Menschen übersehen kann."
+  },
+  "vorher": [
+   {
+    "t": "Zwei Modellpläne (A2) mit je 6 Kästen von 10 mal 10 cm zeichnen",
+    "tage": 3
+   },
+   {
+    "t": "Karten und Texte drucken und schneiden, Bausteine auf Holz- oder Pappklötze kleben",
+    "tage": 2
+   },
+   {
+    "t": "Plätze für zwei Stuhlkreise klären",
+    "tage": 1
+   },
+   {
+    "t": "Zwei Vorsitzkinder und die Gruppen einteilen",
+    "tage": 1
+   }
+  ],
+  "dida": {
+   "exemplar": "Zehn Wünsche für sechs Plätze auf einer Wiese stehen für die Entscheidungen, die eine Gemeinde ständig treffen muss: Das Geld ist begrenzt, und mehrere haben gute Gründe. Wer diesen einen Fall durchgespielt hat, kann auch beim Schwimmbad oder beim Radweg fragen, wer etwas will, wer verzichtet und wer beschließt.",
+   "gegenwart": "Drittklässler nutzen Spielplätze, Wege und Bänke und merken, dass manches fehlt oder kaputt ist. Dass darüber Gewählte in einem Rat entscheiden, ist vielen neu. Den Streit um zu wenig Platz kennen sie dagegen vom Pausenhof.",
+   "zukunft": "Aus Anliegen, Grund, Kompromiss und Beschluss wird später das Verständnis von Parlamenten in Land und Bund. Die Kinder dürfen in Thüringen schon mit 16 bei Kommunalwahlen wählen. Die Frage, was ein Beschluss für andere bedeutet, brauchen sie dann für ihr eigenes Urteil.",
+   "struktur": "Knappheit erzwingt eine Auswahl, die Auswahl braucht Gründe, und erst wer die Gründe der anderen kennt, kann nachgeben. Die Abstimmung beendet das Verhandeln, der Beschluss trifft Menschen, die nicht alle mitgeredet haben. Gemeinde, Land und Bund sind für Verschiedenes zuständig.",
+   "zugang": "Der Modellplan macht den Konflikt ohne Erklärung sichtbar: Zehn Klötze passen nicht in sechs Kästen. Die Rolle gibt jedem Kind ein Anliegen, für das es sprechen kann. Erst beim Ablegen der Rolle wird die Frage persönlich, was der Beschluss für jemanden bedeutet.",
+   "bildung": "Die Kinder erfahren, dass ein Ort von Menschen gestaltet wird, die Verschiedenes brauchen, und dass Streit dabei kein Fehler ist. Sie erleben, wie es ist, für andere zu sprechen und selbst etwas herzugeben. Daran sollen sie ein Ergebnis beurteilen, statt nur zu fragen, ob sie gewonnen haben.",
+   "reduktion": "Im Spiel sind alle Kinder der Rat und vertreten Gruppen, im wirklichen Rat sitzen gewählte Erwachsene. Jeder Baustein kostet gleich viel, und Verwaltung, Parteien und Ausschüsse bleiben weg. Richtig bleibt das Wesentliche: Ein gewähltes Gremium hört Anliegen, wägt ab und beschließt mit Mehrheit.",
+   "lernaufgabe": "„Auf der Alten Wiese sind 6 Plätze frei, gewünscht sind 10 Dinge. Beschließt als Rat, was gebaut wird, und sagt, was das für die Menschen im Ort bedeutet.“ Die Aufgabe lässt viele Lösungen zu und zwingt trotzdem zu einer. So entstehen die Fragen nach Gründen und nach den Übergangenen von selbst.",
+   "methodik": "Die Kinder bereiten sich erst in der kleinen Gruppe vor, sprechen dann im Rat und verhandeln zuletzt. Zwei Räte zugleich verdoppeln die Redezeit und liefern zwei Pläne zum Vergleich, was ein einzelnes Planspiel nicht kann. Die Pause zwischen Vortrag und Verhandlung trennt Zuhören und Nachgeben.",
+   "diff": "Alle tragen vor, verhandeln, stimmen ab und schreiben ein Urteil; nur der Vorsitz zählt statt abzustimmen. Basis hat den Satzanfang und den eigenen Klotz in der Hand, Erweitert die Vorsitz- oder Prüfkarte. Die Lehrkraft wählt für den Vorsitz Kinder, die zuhören und zusammenfassen können, nicht die lautesten.",
+   "schwierig": "Eine Gruppe will keinen Wunsch hergeben: fragen, was bis nächstes Jahr warten kann oder was ein Klotz mitlöst. Kinder stimmen nach Freundschaft statt nach Gründen: vor der Abstimmung je Gruppe einen Grund wiederholen lassen. Der andere Plan wird „falsch“ genannt: nach den Gründen dort fragen.",
+   "momente": "Beim Vortragen: Gibt das Kind zum Wunsch einen Grund aus Sicht seiner Gruppe? Beim Verhandeln: Geht es auf den Grund einer anderen Gruppe ein? Auf dem Meinungskärtchen: Nennt es eine Gruppe und was sich für sie ändert, oder nur den eigenen Geschmack?"
+  }
  },
  "blaetter": []
 }

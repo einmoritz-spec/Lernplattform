@@ -42,8 +42,8 @@
     ],
     "diff": {
      "an": true,
-     "basis": "mit Zahlen bis 53 und den Stellenwertkarten",
-     "erw": "mit Zahlen bis 64, auch mit reinen Zehnerzahlen"
+     "basis": "mit Zahlen bis 53 und der Legeunterlage mit den Feldern Zehner und Einer",
+     "erw": "mit Zahlen bis 64 ohne Unterlage, auch mit reinen Zehnerzahlen"
     }
    },
    {
@@ -149,15 +149,15 @@
     "tz": [
      2
     ],
-    "lehrer": "Setzt vier Reihen zu sechs Kindern und flüstert den ersten Kindern „vierunddreißig“ zu.\nLässt die letzten Kinder gleichzeitig ihre Tafeln hochhalten.\nSpielt zwei weitere Runden mit 52 und 67, die Plätze rücken weiter.\nSchreibt alles Angekommene an und fragt: „Wo kann eine Zahl unterwegs durcheinandergeraten?“",
+    "lehrer": "Setzt vier Reihen zu sechs Kindern und flüstert jedem ersten Kind „vierunddreißig“ zu.\nLässt die letzten Kinder gleichzeitig ihre Tafeln hochhalten.\nSpielt zwei weitere Runden mit 52 und 67. Vorher rückt jeweils das letzte Kind nach vorn.\nSchreibt alles Angekommene an und fragt: „Wo kann eine Zahl unterwegs durcheinandergeraten?“",
     "kinder": "Flüstern das Zahlwort weiter.\nDas letzte Kind schreibt die Zahl und zeigt sie.\nVergleichen die Reihen.\nVermuten, zum Beispiel: „Man hört die Vier zuerst, aber sie kommt hinten hin.“",
     "medien": [
      {
       "typ": "frei",
-      "name": "4 kleine Whiteboards oder Zettel, Tafel"
+      "name": "4 kleine Whiteboards mit Stift oder Zettel, Tafel"
      }
     ],
-    "kommentar": "Das Spiel macht das Zahlwort zum Gegenstand: Es muss gehört, behalten und übersetzt werden. Vertauschungen wie 43 statt 34 sind erwünschte Gesprächsanlässe [[padbenz21 82]]."
+    "kommentar": "Das Zahlwort muss gehört, behalten und in Ziffern übersetzt werden. Kommt irgendwo 43 an, liegt ein echter Anlass an der Tafel, ohne dass ein einzelnes Kind als Fehlerquelle benannt wird."
    },
    {
     "phase": "Hören und Legen",
@@ -174,15 +174,15 @@
      1,
      4
     ],
-    "lehrer": "Sagt langsam „drei-und-vierzig“ und legt genau beim Sprechen: zuerst 3 Würfel rechts, dann 4 Stangen links.\nSchreibt darunter in Rot die 3 rechts, dann in Blau die 4 links.\nFragt: „Was habe ich zuerst gehört? Was steht zuerst da, wenn ich lese?“\nSchreibt 4Z 3E und 43 und lässt „vierunddreißig“ daneben legen.",
-    "kinder": "Sprechen leise mit.\nBeschreiben: „Zuerst die Drei, aber sie steht rechts.“\nEin Kind legt 34 und erklärt: „Das sind 3 Zehner und 4 Einer.“\nVergleichen beide Legebilder.",
+    "lehrer": "Sagt langsam „drei-und-vierzig“ und legt genau beim Sprechen: zuerst 3 Würfel rechts, dann 4 Stangen links.\nSchreibt darunter von links nach rechts: zuerst die 4 in Blau, dann die 3 in Rot.\nFragt: „Was habe ich zuerst gehört? Was steht zuerst da, wenn ich lese?“\nSchreibt 4Z 3E und 43 und lässt „vierunddreißig“ daneben legen.",
+    "kinder": "Sprechen leise mit.\nBeschreiben: „Gehört habe ich zuerst die Drei, geschrieben steht zuerst die Vier.“\nEin Kind legt 34 und erklärt: „Das sind 3 Zehner und 4 Einer.“\nVergleichen beide Legebilder.",
     "medien": [
      {
       "typ": "frei",
       "name": "Zehnerstangen und Einerwürfel zum Zeigen, roter und blauer Stift"
      }
     ],
-    "kommentar": "Legen in Sprechreihenfolge zeigt die Umkehrung sichtbar. Die beiden Legebilder nebeneinander begründen, warum die Reihenfolge der Ziffern zählt [[pkabk 9]]."
+    "kommentar": "Beim Legen in der Sprechreihenfolge wandert die Hand erst nach rechts und dann nach links. So wird die Umkehrung als Bewegung sichtbar, die man in der Schrift nicht sieht."
    },
    {
     "phase": "Sprachenforscher",
@@ -200,15 +200,20 @@
      3,
      4
     ],
-    "lehrer": "Sagt: „Auf Englisch heißt 43 forty-three. Was hört ihr zuerst?“\nLädt ein: „Wer mag, sagt 43 in einer anderen Sprache.“ Niemand muss.\nFragt: „Wie müsste das Wort heißen, wenn wir zuerst die Zehner sagten?“ Sammelt „vierzigdrei“.\nTrägt alles ins Plakat ein und spricht mit den Kindern einige Zahlen auf die neue Art.",
-    "kinder": "Beraten zu zweit und zeigen blau oder rot für das, was zuerst kommt.\nSprechen freiwillig Zahlwörter vor.\nErfinden: „sechzigsieben“, „zwanzigfünf“.\nSagen: „Die Zahl ist dieselbe, nur das Wort ist anders gebaut.“",
+    "lehrer": "Sagt: „Auf Englisch heißt 43 forty-three. Was hört ihr zuerst?“\nLässt die Paare blau für Zehner oder rot für Einer hochhalten.\nLädt ein: „Wer mag, sagt 43 in einer anderen Sprache.“ Niemand muss.\nFragt: „Wie müsste das Wort heißen, wenn wir zuerst die Zehner sagten?“ Sammelt „vierzigdrei“.\nFüllt das Plakat und spricht mit den Kindern einige Zahlen auf die neue Art.",
+    "kinder": "Beraten zu zweit und zeigen blau.\nHalten dagegen bei dreiundvierzig rot hoch.\nSprechen freiwillig Zahlwörter vor.\nErfinden: „sechzigsieben“, „zwanzigfünf“.\nSagen: „Die Zahl ist dieselbe, nur das Wort ist anders gebaut.“",
     "medien": [
      {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Plakat „So sagen wir 43“"
+     },
+     {
       "typ": "frei",
-      "name": "Plakat mit drei Spalten, rote und blaue Karte je Paar oder Stifte"
+      "name": "je Paar 1 rote und 1 blaue Karte"
      }
     ],
-    "kommentar": "Der Vergleich zeigt, dass die Umkehrung eine Eigenheit der Sprache ist und kein Denkfehler. Familiensprachen werden dabei zu einer Stärke [[padbenz21 82–83]]."
+    "kommentar": "Der Vergleich zeigt, dass die Umkehrung an der Sprache liegt und nicht an den Kindern. Die Farbkarten holen von jedem Paar eine Entscheidung, bevor einzelne sprechen."
    },
    {
     "phase": "Geheimes Zahlendiktat",
@@ -226,12 +231,37 @@
      2,
      5
     ],
-    "lehrer": "Erklärt den Ablauf mit einem Kind: Karte ziehen, ansagen, legen, „Zehner, Einer“ sagen, schreiben, Sichtschutz weg.\nGeht herum und hört auf die Zahlwörter.\nFragt bei Vertauschungen nicht „falsch?“, sondern: „Lege, was auf der Karte steht. Was ist anders?“\nGibt schnellen Paaren die Rätselkarten.",
-    "kinder": "Sagen an, legen und schreiben abwechselnd.\nVergleichen Zettel, Material und Karte.\nBerichtigen selbst: „Ich habe die 2 und die 5 getauscht.“\nErweitert sucht Spiegelzahlen und spricht sie laut.",
+    "lehrer": "Erklärt den Ablauf mit einem Kind: Karte ziehen, ansagen, legen, „Zehner, Einer“ sagen, schreiben, Sichtschutz weg.\nGeht herum und hört auf die Zahlwörter.\nFragt bei Vertauschungen: „Lege, was auf der Karte steht. Was ist jetzt anders?“\nLässt am Ende jedes Paar auf seinem Zettel die schwierigste Zahl einkreisen.",
+    "kinder": "Kind A zieht und sagt an, Kind B legt, spricht und schreibt.\nVergleichen Zettel, Material und Karte, dann tauschen sie.\nBerichtigen selbst: „Ich habe die 2 und die 5 getauscht.“\nKreisen ihre schwierigste Zahl ein.",
     "medien": [
      {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Zahlenkarten Basis"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Zahlenkarten Erweitert"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Legeunterlage"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Rätselkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k6",
+      "name": "Lösungen"
+     },
+     {
       "typ": "frei",
-      "name": "je Paar: Stangen, Würfel, Sichtschutz, Kartenstapel, Zettel; Stellenwertkarten, Rätselkarten"
+      "name": "je Paar 6 Stangen, 9 Würfel, 1 Sichtschutz, Zettel"
      },
      {
       "typ": "werkz",
@@ -244,10 +274,20 @@
      "12 Minuten",
      "Sagt Zahlen an, legt sie und schreibt sie auf.",
      "Zu zweit mit Rollenwechsel",
-     "Stellenwertkarten, Plakat",
+     "Legeunterlage, Plakat",
      "Fertig, wenn euer Kartenstapel leer ist.",
      "Vergleicht Zettel und Material mit der Karte.",
      "Zahlen hören, legen, schreiben"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Zieht aus dem Stapel mit den Zahlen bis 53, legt auf der Unterlage mit den Feldern Zehner und Einer und sagt vor dem Schreiben „… Zehner, … Einer“."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Zieht aus dem Stapel mit den Zahlen bis 64, legt ohne Unterlage und löst danach die Rätselkarten zu den Spiegelzahlen mit Sprechen und Schreiben."
+     }
     ]
    },
    {
@@ -266,19 +306,24 @@
      2,
      4
     ],
-    "lehrer": "Diktiert drei Zahlen auf einen kleinen Zettel (siehe Notizen).\nFragt: „Welchen Rat gibst du einem Kind, das für siebenundvierzig 74 schreibt?“\nFragt zuletzt: „Welche Sprechweise würdest du dir aussuchen und warum?“",
-    "kinder": "Schreiben die drei Zahlen und zeigen die Zettel.\nRaten: „Erst das ganze Wort hören, dann die Zehner zuerst schreiben.“\nBegründen ihre Wahl, zum Beispiel: „Vierzigsieben, weil man dann so schreibt, wie man spricht.“",
+    "lehrer": "Diktiert „siebenundvierzig“, „vierundsiebzig“, „achtzehn“ auf einen Zettel.\nFragt: „Welchen Rat gibst du einem Kind, das für siebenundvierzig 74 schreibt?“\nFragt zuletzt: „Welche Sprechweise würdest du dir aussuchen und warum?“\nSammelt die Zettel ein.",
+    "kinder": "Schreiben die drei Zahlen.\nRaten: „Hör erst das ganze Wort. Dann schreib die Zehner zuerst.“\nBegründen ihre Wahl, zum Beispiel: „Vierzigsieben, weil man dann so schreibt, wie man spricht.“",
     "medien": [
      {
       "typ": "frei",
-      "name": "kleine Zettel, Plakat"
+      "name": "je Kind 1 kleiner Zettel"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Plakat"
      }
     ],
-    "kommentar": "Die Zettel zeigen, wer noch in Sprechreihenfolge schreibt. Der Rat an ein anderes Kind verlangt, die Regel in eigene Worte zu fassen; in Sprechreihenfolge zu schreiben soll nicht zur Dauerlösung werden [[padbenz21 83–84]]."
+    "kommentar": "Die Zettel zeigen, wer noch in Sprechreihenfolge schreibt. Der Rat an ein anderes Kind verlangt, die Schreibfolge in eigene Worte zu fassen."
    }
   ],
-  "material": "Flüsterpost: 4 Reihen zu 6 Kindern, je Reihe ein kleines Whiteboard mit Stift oder 3 Zettel\nJe Paar (12 Paare): 6 Zehnerstangen, 9 Einerwürfel, 1 Sichtschutz (aufgestellter Ordner), 1 Kartenstapel, 2 Zettel, Bleistift\nKartenstapel Basis (6 Paare): 14, 41, 23, 32, 35, 53\nKartenstapel für die anderen (6 Paare): 12, 40, 25, 52, 36, 63, 46, 64\nJe Basispaar: Stellenwertkarten zum Übereinanderschieben (Zehnerkarten 10 bis 60, Einerkarten 1 bis 9, halb so breit)\n3 Rätselkarten (Erweitert), Text in den Notizen\nFür das Sprachengespräch: je Paar 1 rote und 1 blaue Karte\nFür die Tafel: 7 Zehnerstangen und 7 Einerwürfel zum Zeigen (groß oder unter der Dokumentenkamera), Plakat mit drei Spalten, roter und blauer Stift; für jedes Kind 1 kleiner Zettel",
-  "notizen": "Didaktischer Schwerpunkt\n– Eine Einsicht: Im Deutschen hören wir bei den meisten zweistelligen Zahlen zuerst den Einer, schreiben aber den Zehner links.\n– Blau steht in der ganzen Stunde für Zehner, Rot für Einer.\n– Kommt in der Flüsterpost alles richtig an, ist das kein Problem: Dann erzählen die letzten Kinder, wie sie sich die Zahl gemerkt haben.\nFlüsterpost\n– Runde 1: 34, Runde 2: 52, Runde 3: 67. Alle Reihen bekommen dieselbe Zahl.\n– Geflüstert wird das Zahlwort, erst das letzte Kind schreibt Ziffern.\n– Nach jeder Runde rückt das letzte Kind nach vorn.\nAblauf hinter dem Sichtschutz\n– Kind A zieht eine Karte und sagt das Zahlwort.\n– Kind B legt mit Stangen und Würfeln, sagt „… Zehner, … Einer“ und schreibt dann die Zahl.\n– Sichtschutz weg, mit der Karte vergleichen, Rollen tauschen.\nPlakat „So sagen wir 43“\n– Spalten: Sprache, So klingt es, Was kommt zuerst?\n– Deutsch: drei-und-vierzig, zuerst die Einer\n– Englisch: forty-three, zuerst die Zehner\n– Erfunden: vierzigdrei, zuerst die Zehner\n– Weitere Zeilen nur, wenn Kinder ihre Familiensprache freiwillig vorsprechen. Zum Nachfragen: Türkisch „kırk üç“, Spanisch „cuarenta y tres“, Italienisch „quarantatré“ nennen alle zuerst die Zehner.\n– Darunter: „Geschrieben steht immer: 4 Zehner links, 3 Einer rechts.“\nRätselkarten (Erweitert) mit Lösungen\n– „Meine Zahl ist um 9 größer als ihre Spiegelzahl. Findet viele.“ 21, 32, 43, 54, 65, 76, 87, 98\n– „Meine Zahl ist um 18 größer als ihre Spiegelzahl.“ 31, 42, 53, 64, 75, 86, 97\n– „Meine Zahl ist genauso groß wie ihre Spiegelzahl.“ 11, 22, 33, 44, 55, 66, 77, 88, 99\n– Beispiel zum Erklären: Die Spiegelzahl von 43 ist 34, 43 ist um 9 größer.\nSchlussaufgabe\n– Vorlesen: „siebenundvierzig“, „vierundsiebzig“, „achtzehn“. Lösung: 47, 74, 18.\nDifferenzierung\n– Basis: kleiner Kartenstapel, Stellenwertkarten zum Kontrollieren, erst „4 Zehner 3 Einer“ sagen, dann schreiben.\n– Erweitert: nach dem Stapel die Rätselkarten, dabei die Zahlwörter laut sprechen.\n– Alle hören, sprechen, legen und schreiben.\n– Kinder, die Deutsch neu lernen, sehen das Zahlwort an gelegtem Material und sprechen es im Chor mit.\nWenn die Zeit knapp wird\n– Die Flüsterpost hat nur zwei Runden.\n– Am Plakat stehen nur Deutsch, Englisch und die erfundene Sprache.",
+  "material": "Flüsterpost: je Reihe 1 kleines Whiteboard mit Stift oder 3 Zettel\nZum Zeigen: 7 Zehnerstangen und 7 Einerwürfel (groß oder unter der Dokumentenkamera), 1 roter und 1 blauer Stift, 1 Plakat\nJe Paar (12 Paare): 6 Zehnerstangen, 9 Einerwürfel, 1 Sichtschutz (aufgestellter Ordner), 2 Zettel, 1 Bleistift, 1 rote und 1 blaue Karte\nFür die Reflexion: 24 kleine Zettel\n1 Timer",
+  "notizen": "Plan B\n– Zeit knapp: nur zwei Runden Flüsterpost, am Plakat nur Deutsch, Englisch und die erfundene Sprache.\n– Kommt in der Flüsterpost alles richtig an, erzählen die letzten Kinder, wie sie sich die Zahl gemerkt haben.\nErwartete Ergebnisse\n– Flüsterpost: 34, 52, 67. Schlusszettel: 47, 74, 18.\nOrganisation\n– Alle Reihen bekommen in einer Runde dieselbe Zahl. Geflüstert wird das Wort, erst das letzte Kind schreibt Ziffern.\n– Blau steht in der ganzen Stunde für Zehner, Rot für Einer.\n– Kinder, die Deutsch neu lernen, sehen das Zahlwort am gelegten Material und sprechen im Chor mit.",
   "sachanalyse": "Zahlwörter im Deutschen\n– Im Deutschen passt die Reihenfolge im Zahlwort nicht zur Reihenfolge der Ziffern, anders als bei „twenty-three“ [[pkarsv 32]]\n– Stolperstellen sind „elf“ statt zehn-eins, „siebzig“ statt siebenzig und „dreißig“ statt dreizig [[pkarsv 32]]\n– Bei zweistelligen Zahlen wird zuerst der Einer gesprochen, nicht aber bei reinen Zehnerzahlen, elf und zwölf [[padbenz21 82]]\n– Kinder mit Herkunftssprachen ohne diese Umkehrung sind besonders betroffen, der Unterschied wird ausdrücklich angesprochen [[padbenz21 82–83]]\nSprache und Schrift klären\n– Über die unregelmäßigen Zahlwörter wird gesprochen und die richtige Sprechweise am Material gezeigt: 54 sind 50 + 4, 45 sind 40 + 5 [[pkabk 9]]\n– Gaidoschik schlägt drei Lernschritte für Schreiben und Sprechen vor, anfangs mit Schreibweisen wie 3Z4E [[padbenz21 83]]\n– Erst den Einer und dann links davon den Zehner zu schreiben hilft nur kurz und soll früh abgebaut werden [[padbenz21 83–84]]\n– Norwegen hat die umgekehrte Sprechweise in den 1950er-Jahren abgeschafft, zum Beispiel mit „zwanzigfünf“ [[padbenz21 84]]\nÜben am Material\n– Ein Kind legt eine Zahl mit Zehnermaterial, das andere nennt das Zahlwort, und umgekehrt [[pkarsv 33, 35]]\n– Kinder sollen den Unterschied zwischen Schreib- und Sprechweise mehrstelliger Zahlen beachten [[pkaw100zd]]",
   "lernvoraussetzungen": "Die Kinder kennen die Zahlen bis 100 und haben Zehnerstangen und Einerwürfel schon benutzt. Sie wissen, dass zehn Einer ein Zehner sind. Zahlen nach Gehör schreiben sie noch unterschiedlich sicher.",
   "lv": {
@@ -352,6 +397,200 @@
    "Der Schüler kann am Sprachenplakat genau die Sprechweise im Deutschen mit einer anderen Sprache vergleichen.",
    "Der Schüler kann am gelegten Material mit eigenen Worten erklären, warum vierunddreißig und dreiundvierzig verschiedene Zahlen sind.",
    "Der Schüler kann hinter dem Sichtschutz verlässlich die abwechselnden Aufgaben Ansagen und Legen ausführen."
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Diktat auf Zwanzigfünf-Art",
+   "min": 5,
+   "soz": [
+    "kl"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Lernspiel",
+    "Unterrichtsgespräch"
+   ],
+   "tz": [
+    3,
+    4
+   ],
+   "lehrer": "Sagt: „Jetzt spreche ich die Zehner zuerst.“ Diktiert „dreißigfünf“, „sechzigzwei“, „zwanzigneun“.\nFragt nach jeder Zahl: „Wie sagen wir sie sonst?“\nFragt: „Was war beim Schreiben anders?“",
+   "kinder": "Schreiben 35, 62, 29 und sprechen jede Zahl auf die gewohnte Art.\nVergleichen: „Ich konnte gleich von links losschreiben.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "die Zettel aus dem Zahlendiktat"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn alle Stapel leer sind. Die Kinder erleben am eigenen Stift, was sich an der Schreibfolge ändert, und übersetzen zurück."
+  },
+  "dida": {
+   "exemplar": "Am Zahlenpaar 34 und 43 wird sichtbar, dass Sprache und Ziffernschrift zwei verschiedene Ordnungen haben. Dasselbe gilt für fast alle zweistelligen Zahlen ab dreizehn. Wer die Übersetzung einmal bewusst vollzogen hat, kann sie bei jeder gehörten Zahl prüfen.",
+   "gegenwart": "Die Kinder hören Zahlen täglich als Seitenangabe, Hausnummer, Preis oder Trikotnummer und sollen sie aufschreiben. Wird dabei vertauscht, finden sie die falsche Seite oder notieren einen falschen Preis. Manche kennen aus der Familie Sprachen, die die Zehner zuerst nennen.",
+   "zukunft": "Bei dreistelligen Zahlen kommt die Umkehrung mitten im Wort vor, etwa bei dreihundertvierunddreißig. Sicheres Hören und Schreiben ist die Voraussetzung für Kopfrechnen nach Diktat und für das Eingeben von Zahlen. Darauf baut die Arbeit im Zahlenraum bis 1000 auf.",
+   "struktur": "Die Zahl ist dieselbe, das Wort und die Ziffernfolge ordnen ihre Teile aber verschieden. Das gelegte Material ist die Brücke: Stangen und Würfel lassen sich in jeder Reihenfolge hinlegen, ihre Anzahl ändert sich nicht. Die Schrift dagegen legt fest, dass die Zehner links stehen.",
+   "zugang": "Die Flüsterpost macht aus dem Zahlwort etwas, das unterwegs verändert werden kann. Die Frage, wo eine Zahl durcheinandergerät, kommt damit aus dem eigenen Spiel. Der Blick auf forty-three zeigt, dass man auch anders sprechen könnte.",
+   "reduktion": "Am Material wird nur mit Zahlen bis 67 gearbeitet, damit es auf der Bank Platz hat. Elf und zwölf bleiben weg, weil man an ihren Wörtern keinen Einer und Zehner heraushört, an denen sich die Umkehrung zeigen ließe. Die Aussage „wir hören zuerst den Einer“ gilt ausdrücklich nicht für reine Zehnerzahlen, die deshalb nur Erweitert legt.",
+   "methodik": "Erst wird das Problem erspielt, dann einmal langsam vorgelegt, danach verglichen und zuletzt zu zweit geübt. Ein Diktat an die ganze Klasse würde nur das Ergebnis zeigen, beim Partnerdiktat liegt jeder Zwischenschritt sichtbar auf dem Tisch. Der Sichtschutz verhindert, dass Kind B die Ziffern von der Karte abschreibt.",
+   "diff": "Alle hören, legen, schreiben und vergleichen mit der Karte. Basis hat sechs Karten bis 53 und die Unterlage mit zwei Feldern. Erweitert hat acht Karten bis 64 samt 40 und die Rätselkarten. Wer im ersten Durchgang zweimal vertauscht, bekommt die Unterlage dazu, gleich welcher Stapel.",
+   "schwierig": "Ein Kind schreibt in der Sprechreihenfolge und damit 43 für vierunddreißig: Es legt die Karte nach und zeigt zuerst auf die Zehner. Kind A liest die Karte selbst verdreht vor: Der Vergleich mit dem Material deckt es auf, dann liest A noch einmal „Zehner, Einer“. Bei 40 sucht ein Kind Würfel: Es zeigt auf das leere Einerfeld und schreibt dafür die 0."
+  },
+  "vorher": [
+   {
+    "t": "Zahlenkarten, Rätselkarten und Legeunterlagen drucken und schneiden",
+    "tage": 1
+   },
+   {
+    "t": "Plakat mit den Spalten Sprache, So klingt es, Was kommt zuerst vorbereiten",
+    "tage": 1
+   },
+   {
+    "t": "Je Paar 6 Zehnerstangen und 9 Einerwürfel in eine Schale zählen, 12 Ordner als Sichtschutz holen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Zahlenkarten Basis",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "basis",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "14",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "41",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "23",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "32",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "35",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "53",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Zahlenkarten Erweitert",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "erw",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "16",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "40",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "25",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "52",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "36",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "63",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "46",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "64",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Legeunterlage",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "basis",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 190' font-family='sans-serif' font-size='30' text-anchor='middle'%3E%3Cpath d='M2 2h296v186H2zM150 2v186M2 44h296' fill='none' stroke='black' stroke-width='3'/%3E%3Ctext x='76' y='34'%3EZehner%3C/text%3E%3Ctext x='224' y='34'%3EEiner%3C/text%3E%3C/svg%3E"
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Rätselkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "erw",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Meine Zahl ist um 9 größer als ihre Spiegelzahl.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Meine Zahl ist um 18 größer als ihre Spiegelzahl.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Meine Zahl ist genauso groß wie ihre Spiegelzahl.",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k5",
+    "name": "Plakat „So sagen wir 43“",
+    "art": "text",
+    "text": "Sprache      So klingt es       Was kommt zuerst?\nDeutsch      drei-und-vierzig   die Einer (rot)\nEnglisch     forty-three        die Zehner (blau)\nErfunden     vierzigdrei        die Zehner (blau)\n\nWeitere Zeilen nur, wenn Kinder ihre Familiensprache freiwillig vorsprechen. Zum Nachfragen: Türkisch „kırk üç“, Spanisch „cuarenta y tres“, Italienisch „quarantatré“ nennen alle zuerst die Zehner.\n\nGeschrieben steht immer: 4 Zehner links, 3 Einer rechts."
+   },
+   {
+    "id": "k6",
+    "name": "Lösungen Rätselkarten",
+    "art": "text",
+    "text": "Spiegelzahl: die Ziffern tauschen. Beispiel: 43 und 34, 43 ist um 9 größer.\num 9 größer: 21, 32, 43, 54, 65, 76, 87, 98\num 18 größer: 31, 42, 53, 64, 75, 86, 97\ngenauso groß: 11, 22, 33, 44, 55, 66, 77, 88, 99"
+   }
   ]
  },
  "blaetter": []

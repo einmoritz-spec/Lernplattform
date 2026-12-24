@@ -1,0 +1,450 @@
+{
+ "thema": "deutsch/realistische-kinderliteratur",
+ "titel": "„Das kenn ich auch!“ Sami ist neu und versteht kein Wort",
+ "kurz": "Die Kinder hören von Samis erstem Schultag, vergleichen sein Erleben mit ihrem eigenen und malen: so wie bei mir, anders als bei mir.",
+ "klasse": "1",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Figuren einer vorgelesenen Geschichte verstehen und mit eigenen Erfahrungen vergleichen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "selbst"
+   ],
+   "kb": "Sich mit Texten und anderen Medien auseinandersetzen",
+   "quelle": {
+    "id": "th26-d-mediennutzen",
+    "t": "eigene Gedanken und Meinungen zu Texten und Medien entwickeln und äußern"
+   }
+  },
+  "grobziel2": "Gedanken und Gefühle zu Geschichten im Gespräch mitteilen",
+  "grobMeta2": {
+   "th": [
+    "sozial",
+    "selbst"
+   ],
+   "kb": "Sprechen",
+   "quelle": {
+    "id": "th26-d-2",
+    "t": "von eigenen Erfahrungen und Erlebnissen erzählen"
+   }
+  },
+  "kinderziel": "Heute hören wir von Sami und überlegen: Was kennst du auch? Was ist anders?",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Zuhören an drei Haltestellen",
+     "mass": "passend",
+     "inhalt": "Gefühle von Sami in der neuen Klasse",
+     "op": "benennen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "kb": "Sich mit Texten und anderen Medien auseinandersetzen",
+    "diff": {
+     "an": true,
+     "basis": "mit den drei Gefühlsbildern auf eines zeigen",
+     "erw": "ein Gefühlswort sagen und die Stelle nennen, die es verrät"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit einem Doppelbild",
+     "mass": "anschaulich",
+     "inhalt": "etwas Vertrautes und etwas Anderes aus Samis Geschichte",
+     "op": "darstellen"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "II",
+    "kb": "Sich mit Texten und anderen Medien auseinandersetzen",
+    "diff": {
+     "an": true,
+     "basis": "eine Seite malen, links das Vertraute, und dazu erzählen",
+     "erw": "beide Seiten malen und ein Wort dazuschreiben oder diktieren"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "im Gespräch zu zweit",
+     "mass": "verständlich",
+     "inhalt": "zu ihrem Bild",
+     "op": "erzählen"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "I",
+    "kb": "Sprechen",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Bei mir ist das …“",
+     "erw": "zusätzlich ohne Worte vorspielen, wie man zum Mitspielen einlädt, und sagen, was Sami dabei denkt"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Ankommen: Ein Satz, den keiner versteht",
+    "min": 5,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Kreisgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Begrüßt die Kinder lächelnd mit: „Lumo taka? Bibo naru!“ und wartet auf Antwort.\nWiederholt den Satz freundlich und zeigt auf einen Stuhl.\nLöst auf: „Das war eine erfundene Sprache. Ich wollte: Setz dich.“\nFragt: „Wie fühlt sich das an, wenn man nichts versteht?“ Sammelt Wörter und zeigt dazu die Gefühlsbilder.\nSagt: „Gleich hört ihr von Sami. Ihm geht es so. Wir schauen: Was kennt ihr auch? Was ist anders?“",
+    "kinder": "Schauen verwundert und lachen oder raten.\nVersuchen, dem Zeigen zu folgen.\nSagen: „Komisch.“, „Man weiß nicht, was man tun soll.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Gefühlsbilder"
+     }
+    ],
+    "kommentar": "Die Kinder erleben für einen kurzen Moment, was Sami erlebt. Das Erlebnis macht die Geschichte zugänglich.",
+    "kommentarAp": "Der Unsinnssatz ist freundlich und wird sofort aufgelöst, damit niemand sich bloßgestellt fühlt."
+   },
+   {
+    "phase": "Vorlesen mit drei Haltestellen",
+    "min": 12,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Vorlesen",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Liest Abschnitt 1, zeigt die Gefühlsbilder: „Welches passt zu Sami? Zeigt.“\nFragt: „Woran habt ihr das gemerkt?“\nSagt: „Wer so etwas kennt, legt still eine Hand auf den Bauch. Niemand muss.“ Fragt, wer erzählen mag.\nVerfährt genauso nach Abschnitt 2 und 3.\nFragt nach Abschnitt 3: „Warum lacht Sami jetzt, obwohl er die Sprache nicht versteht?“",
+    "kinder": "Zeigen auf ein Gefühlsbild und sagen zum Beispiel „traurig“.\nNennen die Stelle: „Er hält die Brotdose ganz fest.“\nLegen die Hand auf den Bauch oder nicht.\nErzählen freiwillig, etwa vom ersten Tag im Turnverein.\nVermuten: „Weil Jule mit ihm spielt. Dafür braucht man keine Wörter.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Geschichte „Sami“"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Gefühlsbilder"
+     }
+    ],
+    "kommentar": "Die drei Haltestellen zerlegen die Geschichte in kleine Teile. An jeder Stelle bestimmen die Kinder erst Samis Gefühl und woran man es merkt, und denken dann an sich.",
+    "kommentarAp": "Die Hand auf dem Bauch zeigt leise, wer etwas kennt. Niemand wird nachgefragt, der nicht selbst erzählen will."
+   },
+   {
+    "phase": "Malen: So wie bei Sami, anders als bei mir",
+    "min": 12,
+    "soz": [
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Zeigt das Blatt und die Zeichen: „Links zwei gleiche Gesichter: Das ist bei dir wie bei Sami. Rechts zwei verschiedene: Das ist bei dir anders.“\nMacht an der Tafel vor: links eine Brotdose („Die habe ich auch.“), rechts eine Freundin an der Hand („Ich hatte am ersten Tag schon eine.“).\nSagt den Basis-Kindern: „Male erst links.“ Fragt beim Herumgehen: „Was hat Sami gemacht? Was war bei dir anders?“\nSchreibt auf Wunsch ein Wort zum Bild.",
+    "kinder": "Sehen die zwei Felder an.\nHören das Beispiel.\nMalen links etwas, das sie kennen, etwa eine Brotdose oder eine Bank.\nMalen rechts etwas, das anders war, und diktieren vielleicht ein Wort.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "Buntstifte, Tafel"
+     }
+    ],
+    "kommentar": "Zwei Felder zwingen zum Vergleich: Es genügt nicht, die eigenen Erlebnisse zu malen. Das zweite Feld hält die Geschichte von Sami im Blick.",
+    "kommentarAp": "Malen gibt Zeit zum Nachdenken. Ein Blatt mit zwei großen Feldern verlangt kein Schreiben.",
+    "auftrag": [
+     "12 Minuten",
+     "Male links etwas wie bei Sami, rechts etwas, das bei dir anders ist.",
+     "Allein",
+     "Beispiel an der Tafel",
+     "Fertig, wenn du zu deinem Bild etwas erzählen kannst.",
+     "Zeige auf ein Feld und sag einen Satz dazu.",
+     "Dein Doppelbild"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Malen links eine Sache, die sie wie Sami kennen, und zeigen dabei auf das Zeichen mit den gleichen Gesichtern."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Malen beide Seiten und schreiben oder diktieren zu jeder ein Wort."
+     }
+    ]
+   },
+   {
+    "phase": "Erzählen und zeigen: Wie lädt man ohne Worte ein?",
+    "min": 8,
+    "soz": [
+     "pa"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Partnerinterview",
+     "Rollenspiel"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Setzt Partner: „Zeig dein Bild und erzähle. Das andere Kind hört und zeigt auf das Feld, das es meint.“\nBittet zwei oder drei Paare mit Zusatzauftrag: „Spielt vor, wie man Sami ohne ein Wort zum Spielen einlädt.“\nFragt die Zuschauenden: „Was denkt Sami in diesem Moment?“",
+    "kinder": "Erzählen abwechselnd ihre Bilder.\nSpielen vor: winken, den Ball hinhalten, auf den Platz neben sich klopfen.\nAntworten: „Er denkt: Die wollen mich dabeihaben.“",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "1 Ball, 1 Schnur"
+     }
+    ],
+    "kommentar": "Die Kinder geben ihr Verständnis in eigenen Worten weiter. Das Vorspielen zeigt, dass man Sami helfen kann, ohne zu reden.",
+    "kommentarAp": "Zu zweit ist Sprechen leichter als vor allen. Die Zusatzrolle gibt schnellen Kindern eine eigene Aufgabe.",
+    "auftrag": [
+     "8 Minuten",
+     "Zeige dein Bild und erzähle zwei Sätze.",
+     "Mit dem Nachbarkind",
+     "Satzanfang „Bei mir ist das …“",
+     "Fertig, wenn jedes Kind erzählt hat.",
+     "Das Partnerkind zeigt auf das Feld, das gemeint ist.",
+     "Zwei Sätze zu deinem Bild"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Erzählen dem Nachbarkind mit „Bei mir ist das …“ zu ihrem Bild."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Erzählen und spielen dann vor, wie man Sami ohne Worte zum Mitmachen einlädt, und sagen, was Sami dabei denkt."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Erzählkreis",
+     "Daumenprobe"
+    ],
+    "tz": [
+     1,
+     3
+    ],
+    "lehrer": "Fragt: „Was hätte Sami noch geholfen?“\nFragt: „Gibt es Sami wirklich? Könnte so etwas bei uns passieren?“\nSammelt einen gemeinsamen Tipp: „Wenn ein neues Kind kommt, …“ und malt dazu ein Zeichen an die Tafel.\nLässt den Daumen zeigen: „Ich habe heute etwas von Sami verstanden.“",
+    "kinder": "Nennen: „Jemand, der ihm den Weg zeigt.“\nAntworten: „Ja, könnte. Aber die Geschichte ist ausgedacht.“\nErgänzen: „… zeige ich ihm, wie das Spiel geht.“\nZeigen den Daumen.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "Tafel"
+     }
+    ],
+    "kommentar": "Die Kinder trennen die ausgedachte Geschichte von dem, was wirklich sein kann. Der gemeinsame Tipp macht aus Verstehen Handeln.",
+    "kommentarAp": "Ein Schlusswort aus der Gruppe stärkt das Miteinander. Niemand muss Privates erzählen."
+   }
+  ],
+  "material": "Je Kind Blatt „Sami und ich“ und Buntstifte\n1 Ball und 1 Schnur (etwa 1 m, verknotet) zum Vorspielen\nTafel",
+  "notizen": "Plan B\n– Zeit knapp: Hand auf den Bauch nur nach Abschnitt 2 und 3, kein Vorspielen.\n– Die Klasse ist unruhig: Abschnitt 2 und 3 mit kurzem Aufstehen und Hinsetzen verbinden.\nErwartete Ergebnisse\n– Abschnitt 1 unsicher, Abschnitt 2 traurig oder unsicher, Abschnitt 3 froh. Begründete andere Antworten gelten.\n– Tipp: „Wenn ein neues Kind kommt, zeige ich ihm, wie etwas geht.“\nSicherheit\n– Kinder, die selbst neu aus einem anderen Land gekommen sind, nicht vor der Klasse befragen. Wer möchte, darf in seiner Familiensprache ein Wort sagen.\nOrganisation\n– Partner vor der Stunde festlegen. Die Schnur ist kurz und wird nur um die Finger gelegt.",
+  "sachanalyse": "Warum solche Geschichten ansprechen\n– Kinder mögen, was wahr ist oder sein könnte, ihr Weltwissen wird dabei gebraucht und erweitert [[kruse12 5–6]]\n– Handlung, Figuren, Raum und Zeit passen zur Welt der Kinder, so entsteht Vertrautes für die Vorstellung [[kruse12 5–6]]\n– Schon ein Vorschulkind kommentiert beim Vorlesen, wie es in seinem eigenen Kindergarten ist [[kruse12 5–6]]\n– Kinder erzählen gern, wie es bei ihnen ist, und urteilen spontan [[kruse12 6–7]]\nVertrautes und Fremdes\n– Eine Figur aus der wirklichen Welt lässt sich leichter vorstellen als ein Gnom oder eine Hexe [[kruse12 6–7]]\n– Die Kinder können in zwei Spalten sammeln, was sie kennen und was ihnen fremd ist [[kruse12 5–6]]\n– Die Verankerung im Alltag hilft, das Fremde an einer Figur zu verarbeiten [[kruse12 6–7]]\nNicht nur Thema\n– Realistische Bücher sollten nicht nur als Träger von Sachinformationen genutzt werden [[kruse12 5]]",
+  "lernvoraussetzungen": "Die Kinder haben gerade erlebt, wie es ist, in eine neue Gruppe zu kommen. Sie hören gern Geschichten und erzählen von sich. Lesen wird nicht vorausgesetzt, Malen und kurze Sätze sind ihnen vertraut.",
+  "lv": {
+   "vw": [
+    {
+     "t": "einer vorgelesenen Geschichte folgen",
+     "kb": "sach",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "Gefühle mit einfachen Wörtern nennen",
+     "kb": "sach",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "zu zweit abwechselnd erzählen",
+     "kb": "selbst",
+     "tz": [
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Die Geschichte ist wirklich passiert."
+    },
+    {
+     "t": "Kinder malen nur eigene Erlebnisse, ohne auf Sami zu achten.",
+     "b": [
+      "spin06ll",
+      "5"
+     ]
+    },
+    {
+     "t": "Wer die Sprache nicht versteht, will nicht mitspielen."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Nur eine Seite malen für Basis",
+     "art": "diff"
+    },
+    {
+     "t": "Ohne Worte einladen und Gedanken erklären für Erweitert",
+     "art": "diff"
+    },
+    {
+     "t": "Gefühlswörter zum Zeigen mit Bildern",
+     "art": "sprache"
+    },
+    {
+     "t": "Blätter kopieren, Text und Schnur bereitlegen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können beim Zuhören an drei Haltestellen passend Gefühle von Sami in der neuen Klasse benennen.",
+   "Die Schülerinnen und Schüler können mit einem Doppelbild anschaulich etwas Vertrautes und etwas Anderes aus Samis Geschichte darstellen.",
+   "Die Schülerinnen und Schüler können im Gespräch zu zweit verständlich zu ihrem Bild erzählen."
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Hallo ohne Worte",
+   "min": 5,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Rollenspiel"
+   ],
+   "tz": [
+    3
+   ],
+   "lehrer": "„Erfindet zu zweit ein Hallo ganz ohne Worte, das auch Sami versteht.“\nLässt zwei Paare vormachen und die anderen nachmachen. Fragt: „Woran hat man gemerkt, dass es freundlich ist?“",
+   "kinder": "Erfinden zum Beispiel Winken und Lächeln oder ein Klatschzeichen.\nMachen es vor und nach.\nSagen: „Er hat gelacht und die Hand aufgehalten.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "Platz zum Stehen"
+    }
+   ],
+   "kommentar": "Die Kinder übertragen Jules Idee auf eine eigene Geste und müssen überlegen, was ohne Sprache verständlich ist. Die Reserve lohnt sich, wenn das Erzählen schnell geht."
+  },
+  "dida": {
+   "exemplar": "Sami steht für Figuren, deren Lage man kennt und doch nicht ganz kennt: Neu sein haben viele erlebt, kein Wort zu verstehen nur manche. An diesem Abstand lernen Erstklässler, dass eine Figur nicht sie selbst ist und trotzdem verstanden werden kann.",
+   "gegenwart": "Alle Kinder waren vor kurzem neu in der Schule und kennen das Zögern, wenn die anderen schon wissen, was zu tun ist. Manche Klassen haben Kinder, die gerade Deutsch lernen. Die Geschichte gibt dafür Bilder, ohne ein Kind zum Beispiel zu machen.",
+   "zukunft": "Gefühle einer Figur aus dem zu erschließen, was sie tut, wird später beim eigenen Lesen gebraucht. Das Nebeneinander von „wie bei mir“ und „anders“ ist eine erste Form des Vergleichens, die später in Gesprächen über Kinderbücher wiederkehrt.",
+   "struktur": "Sami versteht die Sprache nicht, darum hält er sich fest und zurück. Jule bietet etwas an, das ohne Sprache geht, darum kann er mitmachen und lachen. Gefühl, Grund und Veränderung hängen aneinander; die eigene Erfahrung hilft dabei, ersetzt sie aber nicht.",
+   "zugang": "Der unverständliche Begrüßungssatz lässt die Kinder wenige Sekunden lang dasselbe Problem spüren wie Sami. Danach tragen Stimme, Gesichterkarten und das sichtbare Fadenspiel die Geschichte. Gelesen wird nichts, auch das Blatt arbeitet mit Zeichen.",
+   "reduktion": "Die Geschichte hat drei kurze Abschnitte, eine Hauptfigur und einen Wendepunkt. Herkunftsland, Flucht und Familie bleiben ungenannt, weil sie vom Erleben der Figur wegführen. Ob erfunden oder passiert, wird nur an der einfachen Frage „Gibt es Sami?“ berührt.",
+   "methodik": "Vorlesen mit Halt statt am Stück, weil Erstklässler sonst nur das Ende behalten. Das Malen kommt vor dem Partnergespräch, damit jedes Kind etwas zum Zeigen hat. Zwei Felder statt eines freien Bildes, weil sonst nur eigene Erlebnisse ohne Bezug zu Sami entstehen.",
+   "diff": "Alle hören, zeigen ein Gefühl, malen und erzählen. Basis: Gesichter zum Zeigen, ein Bild im linken Feld, fester Satzanfang. Erweitert: beide Felder mit Wort, die Stelle zum Gefühl nennen und ohne Worte einladen. Wer beim Vorlesen die Textstelle von sich aus nennt, bekommt den Spielauftrag.",
+   "schwierig": "Ein Kind malt nur Eigenes ohne Bezug: „Hatte Sami das auch?“ und auf die Zeichen zeigen. „Sami will nicht mitspielen“: den Abschnitt mit der Schnur noch einmal lesen und fragen, was seine Finger tun. Ein Kind wird beim Erzählen traurig: nicht nachfragen, später allein ansprechen."
+  },
+  "vorher": [
+   {
+    "t": "Gefühlsbilder drucken und schneiden, Blätter kopieren",
+    "tage": 1
+   },
+   {
+    "t": "Die Geschichte einmal laut üben; das Fadenspiel mit der Schnur ausprobieren, um es vormachen zu können",
+    "tage": 1
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Gefühlsbilder",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "froh",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='32' cy='32' r='27'/><circle cx='22' cy='26' r='2.5' fill='black'/><circle cx='42' cy='26' r='2.5' fill='black'/><path d='M19 40q13 14 26 0'/></svg>"
+     },
+     {
+      "v": "traurig",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='32' cy='32' r='27'/><circle cx='22' cy='26' r='2.5' fill='black'/><circle cx='42' cy='26' r='2.5' fill='black'/><path d='M19 47q13 -14 26 0'/><path d='M18 33q-3 5 0 7t3-2'/></svg>"
+     },
+     {
+      "v": "unsicher",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='32' cy='32' r='27'/><circle cx='22' cy='26' r='2.5' fill='black'/><circle cx='42' cy='26' r='2.5' fill='black'/><path d='M19 44q4-5 8 0t8 0t10 0'/><path d='M16 19l11-4M48 19l-11-4'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Geschichte „Sami“",
+    "art": "text",
+    "text": "Abschnitt 1: Heute ist Samis erster Tag in der neuen Klasse. Er ist mit Mama und Papa aus einem anderen Land gekommen. Die Lehrerin lächelt und sagt etwas. Alle Kinder stehen auf. Sami versteht kein Wort. Er steht auch auf, als Letzter. In seinem Bauch ist ein Knoten.\n\nAbschnitt 2: In der Pause rennen die Kinder auf den Hof. Sami setzt sich auf die Bank neben der Tür. Er hält seine Brotdose ganz fest. Drüben lachen drei Jungen. Lachen sie über ihn? Er weiß es nicht. Er schaut auf seine Schuhe.\n\nAbschnitt 3: Da kommt ein Mädchen mit einer Schnur. Sie sagt nichts. Sie spannt die Schnur zwischen ihren Fingern zu einem Netz und hält es Sami hin. Sami sieht lange hin. Dann greift er mit zwei Fingern hinein und zieht. Jetzt hat er das Netz in seinen Händen. Das Mädchen klatscht. Sami muss lachen. Sie zeigt auf sich und sagt: „Jule.“ Er zeigt auf sich und sagt: „Sami.“"
+   }
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Wie bei mir, anders als bei mir",
+   "s": {
+    "titel": "Sami und ich",
+    "groesse": 16,
+    "klasse": "1",
+    "lin": "1"
+   },
+   "bs": [
+    {
+     "src": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%20600%20780%27%20width%3D%27600%27%20height%3D%27780%27%3E%3Cg%20fill%3D%27none%27%20stroke%3D%27%23333%27%20stroke-width%3D%273%27%3E%3Crect%20x%3D%276%27%20y%3D%2780%27%20width%3D%27288%27%20height%3D%27676%27%20rx%3D%2714%27/%3E%3Crect%20x%3D%27306%27%20y%3D%2780%27%20width%3D%27288%27%20height%3D%27676%27%20rx%3D%2714%27/%3E%3C/g%3E%3Cg%20fill%3D%27none%27%20stroke%3D%27%23222%27%20stroke-width%3D%273%27%20stroke-linecap%3D%27round%27%20stroke-linejoin%3D%27round%27%3E%3Ccircle%20cx%3D%27115%27%20cy%3D%2745%27%20r%3D%2721%27/%3E%3Ccircle%20cx%3D%27108%27%20cy%3D%2740%27%20r%3D%272%27%20fill%3D%27%23222%27/%3E%3Ccircle%20cx%3D%27122%27%20cy%3D%2740%27%20r%3D%272%27%20fill%3D%27%23222%27/%3E%3Cpath%20d%3D%27M106%2052q9%209%2018%200%27/%3E%3Ccircle%20cx%3D%27185%27%20cy%3D%2745%27%20r%3D%2721%27/%3E%3Ccircle%20cx%3D%27178%27%20cy%3D%2740%27%20r%3D%272%27%20fill%3D%27%23222%27/%3E%3Ccircle%20cx%3D%27192%27%20cy%3D%2740%27%20r%3D%272%27%20fill%3D%27%23222%27/%3E%3Cpath%20d%3D%27M176%2052q9%209%2018%200%27/%3E%3Ccircle%20cx%3D%27415%27%20cy%3D%2745%27%20r%3D%2721%27/%3E%3Ccircle%20cx%3D%27408%27%20cy%3D%2740%27%20r%3D%272%27%20fill%3D%27%23222%27/%3E%3Ccircle%20cx%3D%27422%27%20cy%3D%2740%27%20r%3D%272%27%20fill%3D%27%23222%27/%3E%3Cpath%20d%3D%27M406%2052q9%209%2018%200%27/%3E%3Crect%20x%3D%27465%27%20y%3D%2725%27%20width%3D%2740%27%20height%3D%2740%27%20rx%3D%274%27/%3E%3Ccircle%20cx%3D%27478%27%20cy%3D%2740%27%20r%3D%272%27%20fill%3D%27%23222%27/%3E%3Ccircle%20cx%3D%27492%27%20cy%3D%2740%27%20r%3D%272%27%20fill%3D%27%23222%27/%3E%3Cpath%20d%3D%27M476%2052q9%209%2018%200%27/%3E%3Cpath%20d%3D%27M469%2025l6-10%206%2010%206-10%206%2010%206-10%204%2010%27/%3E%3C/g%3E%3C/svg%3E",
+     "ratio": 1.3,
+     "breite": 100,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "typ": "bild"
+    }
+   ]
+  }
+ ]
+}

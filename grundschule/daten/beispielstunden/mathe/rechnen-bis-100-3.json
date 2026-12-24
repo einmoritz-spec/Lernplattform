@@ -1,0 +1,663 @@
+{
+ "thema": "mathe/rechnen-bis-100",
+ "titel": "Die kleine Aufgabe wohnt unten: 3 + 4 hilft bei 13 + 4",
+ "kurz": "Mit Eierkartons übertragen die Kinder Plus- und Minusaufgaben bis 10 auf die Aufgaben mit einem Zehner und bauen Aufgabenhäuser.",
+ "klasse": "1",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Grundaufgaben bis 10 auf analoge Aufgaben im Zahlenraum bis 20 übertragen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode",
+    "sozial"
+   ],
+   "leitidee": "Zahl und Operation",
+   "quelle": {
+    "id": "th26-m-3",
+    "t": "die Grundaufgaben auf analoge Aufgaben im entsprechenden Zahlenraum übertragen"
+   }
+  },
+  "amk": [
+   "Mathematisch darstellen",
+   "Mathematisch argumentieren"
+  ],
+  "kinderziel": "Heute lege ich Aufgaben in Eierkartons und finde heraus, wie die kleine der großen hilft.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit dem vollen Zehnerkarton und Perlen",
+     "mass": "richtig",
+     "inhalt": "zur kleinen Aufgabe die große",
+     "op": "legen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "I",
+    "pk": [
+     "Mathematisch darstellen"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit den Plusaufgaben und zwei Perlenfarben",
+     "erw": "auch rückwärts von der großen Aufgabe zur kleinen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an den zwei Kartons",
+     "mass": "ohne Zählen von eins an",
+     "inhalt": "das Ergebnis der großen Aufgabe",
+     "op": "nennen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mathematisch darstellen"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "nachdem die Zehn einmal nachgezählt wurde",
+     "erw": "beim kurzen Zeigen im Blitzblick ohne Nachzählen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Material mit dem Finger",
+     "mass": "nachvollziehbar",
+     "inhalt": "",
+     "op": "erklären",
+     "nach": "dass bei beiden Aufgaben dasselbe im offenen Karton liegt und ein Zehner dazukommt"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "pk": [
+     "Mathematisch argumentieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "durch Zeigen auf den vollen und den offenen Karton",
+     "erw": "in einem Satz mit „weil“"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "im Aufgabenhaus",
+     "mass": "passend",
+     "inhalt": "ein Paar aus kleiner und großer Minusaufgabe",
+     "op": "eintragen"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mathematisch darstellen"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit den Aufgabenkarten zum Abschreiben",
+     "erw": "mit einer selbst gewählten Aufgabe"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Zehn sind schon zu",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Vormachen",
+     "Kreisgespräch"
+    ],
+    "tz": [
+     1,
+     3
+    ],
+    "lehrer": "Legt 10 Perlen einzeln in den Zehnerkarton, alle zählen laut mit, dann Deckel zu: „Da sind 10 drin.“\nÖffnet daneben einen zweiten Karton und legt 3 rote und 4 blaue Perlen hinein: „Wie viele sind es zusammen?“\nStellt den geschlossenen Zehnerkarton daneben: „Und jetzt? Musst du alles zählen?“\nSpricht dazu: „3 und 4 sind 7. 13 und 4 sind 17.“ Schreibt beide Aufgaben übereinander (Tafelbild).\nSagt: „Heute findet ihr heraus, wie die kleine Aufgabe der großen hilft.“",
+    "kinder": "Zählen bis 10 mit und sagen: „Zehn!“\nNennen „7“ zur kleinen Menge.\nRufen „17“ und erklären: „Die Zehn ist zu, dann noch 7.“\nSprechen die beiden Aufgaben mit.\nHören, was sie heute herausfinden.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "2 Zehner-Eierkartons, 10 Perlen, 3 rote und 4 blaue Perlen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Der geschlossene Karton macht den Zehner zu einem Ding, das nicht mehr gezählt wird. So wird die analoge Aufgabe sichtbar."
+   },
+   {
+    "phase": "Spiel: Zehn dazu",
+    "min": 12,
+    "soz": [
+     "pa"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Lernspiel",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Spielt eine Runde mit einem Kind vor und hängt dabei die Zeichen nacheinander an die Tafel: ziehen, legen, sagen, Zehn dazu, tauschen.\nGeht herum und fragt: „Wo ist die 3? Wo ist die Zehn? Musst du noch zählen?“",
+    "kinder": "Ziehen eine Karte, legen mit zwei Farben, sagen zum Beispiel „5 und 3 sind 8“.\nStellen den vollen Karton daneben und sagen „15 und 3 sind 18“.\nWechseln nach jeder Karte: Wer gelegt hat, stellt jetzt den Zehner dazu.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Paar 2 Zehner-Eierkartons (einer zugeklebt mit 10 Perlen), 10 rote und 10 blaue Perlen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Plus-Karten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k6",
+      "name": "Zeichen für den Ablauf"
+     }
+    ],
+    "kommentar": "Jedes Paar handelt beide Aufgaben. Der Partner muss die kleine Aufgabe hören, um die große zu sagen, so wird das Verbinden zur gemeinsamen Arbeit.",
+    "auftrag": [
+     "12 Minuten",
+     "Legt die kleine Aufgabe und sagt die große.",
+     "Zu zweit, nach jeder Karte tauschen",
+     "Die zwei Kartons und die Perlen",
+     "Fertig, wenn ihr 6 Karten gespielt habt.",
+     "Partnerkind hört zu und prüft",
+     "Spiel „Zehn dazu“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Zählt die Zehn zuerst einmal nach, dann bleibt der Karton zu und heißt „Zehn“. Spielt mit den Karten, deren Ergebnis 7 oder 8 ist."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Spielt mit den übrigen sechs Karten. Danach zeigt ein Kind eine große Aufgabe, das andere legt die kleine darunter."
+     }
+    ]
+   },
+   {
+    "phase": "Blitzblick: Wie viele?",
+    "min": 7,
+    "soz": [
+     "kl",
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Lernspiel",
+     "Selbstkontrolle"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Zeigt nur kurz den geschlossenen Karton und einen offenen mit Perlen, dann deckt sie ein Tuch darüber: 12, 15, 17, 14, 19, 16.\nFragt nach jedem Bild: „Zeigt eure Karte. Wie habt ihr es gesehen?“\nDeckt auf und zählt nur bei Unsicherheit nach.",
+    "kinder": "Suchen zu zweit die passende Zahlenkarte und halten sie auf ein Klangzeichen hoch.\nSagen: „Zehn und 2, also 12.“\nVergleichen mit dem aufgedeckten Karton.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "2 Vorführkartons, Perlen, 1 Tuch"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Zahlenkarten 11 bis 19"
+     }
+    ],
+    "kommentar": "Beim kurzen Zeigen hilft Zählen nicht. Die Kinder nutzen den Zehner und die bekannte kleine Menge."
+   },
+   {
+    "phase": "Auch Minus wohnt unten",
+    "min": 11,
+    "soz": [
+     "pa"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Vormachen"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Legt 7 Perlen in den offenen Karton, nimmt 4 weg: „7 weg 4?“ Stellt den Zehnerkarton dazu: „Und 17 weg 4?“\nZeigt das Aufgabenhaus: unten die kleine Aufgabe, oben die große. In den Kreis kommt das Zeichen + oder −.\nHilft beim Eintragen und fragt: „Wohnt die 4 in beiden Stockwerken?“\nLässt die Häuser in die Mitte des Halbkreises legen.",
+    "kinder": "Legen 7, nehmen 4 weg und sagen „3“, dann „17 weg 4 ist 13“.\nTragen in ein Haus eine Plusaufgabe und in das zweite eine Minusaufgabe ein, jedes Kind schreibt ein Haus.\nBringen beide Häuser in die Mitte.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Kartons und Perlen wie vorher, je Kind 1 Stift"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Minus-Karten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Aufgabenhäuser"
+     }
+    ],
+    "kommentar": "Beim Minus wird nur aus dem offenen Karton genommen. Dass der Zehner unberührt bleibt, erklärt die Regel.",
+    "auftrag": [
+     "11 Minuten",
+     "Legt eine Aufgabe und tragt die kleine und die große ins Haus.",
+     "Zu zweit, jedes Kind füllt ein Haus",
+     "Karton, Perlen, Plus- und Minus-Karten",
+     "Fertig, wenn zwei Häuser gefüllt sind.",
+     "Partnerkind legt nach",
+     "Aufgabenhäuser"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Nimmt je eine Plus- und eine Minus-Karte und schreibt beide Aufgaben von den Kartons ab. Die große Aufgabe darf am Ende nachgezählt werden."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Bekommt zuerst die große Aufgabe, etwa 18 − 5, sucht die kleine für unten und erfindet im zweiten Haus eine eigene."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Was wohnt unten?",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Unterrichtsgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Sammelt die Kinder um die Häuser am Boden: „Such ein Haus. Was ist oben anders als unten?“\nDeckt bei einem Haus die obere Zeile zu: „Kannst du sie trotzdem sagen?“\nFragt: „Warum ist das so?“ und lässt am Karton zeigen.\nDaumenprobe: „Ich kann die große Aufgabe sagen, wenn ich die kleine kenne.“",
+    "kinder": "Zeigen: „Oben steht noch eine 1 davor.“\nSagen die obere Zeile.\nAntworten: „Weil die Zehn dazukommt.“ und zeigen auf den vollen Karton.\nZeigen mit dem Daumen.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "die ausgefüllten Häuser"
+     },
+     {
+      "typ": "frei",
+      "name": "2 Kartons"
+     }
+    ],
+    "kommentar": "An den eigenen Häusern lässt sich der Zusammenhang benennen, ohne neu zu rechnen. Der Karton daneben verbindet die neue 1 in der Schrift wieder mit den zehn Perlen."
+   }
+  ],
+  "material": "Je Paar (12 Paare): 2 Zehner-Eierkartons (2 Reihen zu 5), 10 rote und 10 blaue Perlen, 10 weitere Perlen für den zugeklebten Karton\nJe Kind: 1 Stift\nLehrkraft: 2 Vorführkartons, 20 große Perlen, 1 Tuch, Klangzeichen",
+  "notizen": "Plan B\n– Wird die Zeit knapp, im Blitzblick nur drei Bilder zeigen und beim Haus nur eines je Paar füllen.\n– Fehlen Eierkartons, zwei Zwanzigerfelder verwenden und die obere Reihe als Zehner mit Papier abdecken.\nErwartete Ergebnisse\n– Die große Aufgabe hat immer ein um 10 größeres Ergebnis als die kleine. Alle Ergebnisse bleiben bis 19.\nOrganisation\n– Die Zehn wird nur beim ersten Mal nachgezählt, danach bleibt der Karton zu.\n– Paare, die früher fertig sind, spielen mit den übrigen Karten weiter.\nSicherheit\n– Perlen nicht in den Mund nehmen. Heruntergefallene sofort aufheben.",
+  "sachanalyse": "Aufgaben verwandt machen\n– Aufgaben wie 27 + 5, 37 + 5 und 47 + 5 bilden operative Serien, an denen Kinder Beziehungen zwischen Aufgaben erkennen können [[pkarsv 41]]\n– Wer nicht zählend rechnen will, braucht auswendig gewusste Aufgaben und ein tragfähiges Stellenwertverständnis [[pkarsv 42]]\n– Auch ein Zahlen- und Aufgabenblick gehört zu den Voraussetzungen nicht zählender Rechenstrategien [[pkarsv 42]]\nZählendes Rechnen\n– Zählendes Rechnen erschwert das Erkennen von Zahlstrukturen, also von Zusammenhängen zwischen Aufgaben [[pkarsv 40]]\n– Beim Zählen ist die volle Aufmerksamkeit gebunden, sodass Zusammenhänge zwischen Aufgaben leicht übersehen werden [[pkarsv 40]]\n– Rechenfehler in Teilschritten hängen auch damit zusammen, dass das kleine Minus noch nicht automatisiert ist [[pkahsh 4]]\nMaterial und Sprache\n– Rechenwege sollen auf verschiedene Weisen dargestellt und beschrieben werden, auch mit Würfelmaterial [[pkaw100hs]] [[pkaw100ha]]\n– Wörter wie Einer, Zehner und zusammenlegen werden gemeinsam erarbeitet und in einem Sprachspeicher festgehalten [[pkahas pkahas:1]]",
+  "lernvoraussetzungen": "Die Kinder kennen die Zahlen bis 20 und können Plus- und Minusaufgaben bis 10 mit Material lösen. Einzelne Ziffern und Rechenzeichen schreiben sie.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Plus- und Minusaufgaben bis 10 mit Perlen legen",
+     "kb": "sach",
+     "tz": [
+      1,
+      4
+     ]
+    },
+    {
+     "t": "bis 20 zählen und die Zahlen lesen",
+     "kb": "sach",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "zu zweit abwechselnd handeln",
+     "kb": "selbst",
+     "tz": [
+      1
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Bei 13 + 4 muss man wieder von eins an zählen."
+    },
+    {
+     "t": "Die 1 in 13 ist eine weitere Perle und kein Zehner."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Nachzählen der Zehn und Karten zum Abschreiben für die Basis",
+     "art": "diff"
+    },
+    {
+     "t": "Rückwärts von der großen Aufgabe und eigenes Haus für schnelle Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Satzmuster „3 und 4 sind 7, 13 und 4 sind 17“ gemeinsam sprechen",
+     "art": "sprache"
+    },
+    {
+     "t": "Kartons mit zehn Mulden besorgen und die Zehnerkartons vorher füllen und zukleben",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann mit dem vollen Zehnerkarton und Perlen richtig zur kleinen Aufgabe die große legen.",
+   "Der Schüler kann an den zwei Kartons ohne Zählen von eins an das Ergebnis der großen Aufgabe nennen.",
+   "Der Schüler kann am Material mit dem Finger nachvollziehbar erklären, dass bei beiden Aufgaben dasselbe im offenen Karton liegt und ein Zehner dazukommt.",
+   "Der Schüler kann im Aufgabenhaus passend ein Paar aus kleiner und großer Minusaufgabe eintragen."
+  ],
+  "vorher": [
+   {
+    "t": "24 Zehner-Eierkartons sammeln, Eltern früh bitten",
+    "tage": 10
+   },
+   {
+    "t": "12 Kartons mit je 10 Perlen füllen und zukleben, mit „10“ beschriften",
+    "tage": 1
+   },
+   {
+    "t": "Karten und Häuser drucken und schneiden, Plus-Karten je Paar in zwei Stapel sortieren (Ergebnis 7 oder 8 und die übrigen)",
+    "tage": 1
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Plus-Karten",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 12,
+    "liste": [
+     {
+      "v": "3 + 4",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "2 + 5",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "5 + 3",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "6 + 2",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "4 + 4",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "1 + 6",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "7 + 2",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "3 + 3",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "4 + 5",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "2 + 2",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "8 + 1",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "6 + 3",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Minus-Karten",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 12,
+    "liste": [
+     {
+      "v": "7 − 4",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "8 − 3",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "9 − 5",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "6 − 2",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "5 − 1",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "9 − 3",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "8 − 6",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "7 − 2",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Zahlenkarten 11 bis 19",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 12,
+    "liste": [
+     {
+      "v": "11",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "12",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "13",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "14",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "15",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "16",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "17",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "18",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "19",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Die kleine Aufgabe wohnt unten.\n\n13 + 4 = 17\n 3 + 4 = 7\n\n17 − 4 = 13\n 7 − 4 = 3"
+   },
+   {
+    "id": "k5",
+    "name": "Aufgabenhäuser",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 24,
+    "liste": [
+     {
+      "v": "",
+      "r": "",
+      "bild": "data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 320 212' width='320' height='212'%3E%3Cg fill='white' stroke='black' stroke-width='2.5'%3E%3Cpath d='M4 62 L160 4 L316 62 Z'/%3E%3Crect x='20' y='62' width='280' height='146'/%3E%3Cline x1='20' y1='135' x2='300' y2='135'/%3E%3Crect x='34' y='78' width='52' height='42'/%3E%3Ccircle cx='112' cy='99' r='16'/%3E%3Crect x='138' y='78' width='52' height='42'/%3E%3Crect x='236' y='78' width='52' height='42'/%3E%3Crect x='34' y='151' width='52' height='42'/%3E%3Ccircle cx='112' cy='172' r='16'/%3E%3Crect x='138' y='151' width='52' height='42'/%3E%3Crect x='236' y='151' width='52' height='42'/%3E%3C/g%3E%3Cg stroke='black' stroke-width='3'%3E%3Cline x1='202' y1='94' x2='224' y2='94'/%3E%3Cline x1='202' y1='105' x2='224' y2='105'/%3E%3Cline x1='202' y1='167' x2='224' y2='167'/%3E%3Cline x1='202' y1='178' x2='224' y2='178'/%3E%3C/g%3E%3C/svg%3E"
+     }
+    ]
+   },
+   {
+    "id": "k6",
+    "name": "Zeichen für das Spiel",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "ziehen",
+      "r": "",
+      "bild": "zeichen:holen"
+     },
+     {
+      "v": "legen",
+      "r": "",
+      "bild": "zeichen:bauen"
+     },
+     {
+      "v": "sagen",
+      "r": "",
+      "bild": "zeichen:sprechen"
+     },
+     {
+      "v": "Zehn dazu",
+      "r": "",
+      "bild": "zeichen:plus"
+     },
+     {
+      "v": "tauschen",
+      "r": "",
+      "bild": "zeichen:tauschen"
+     }
+    ]
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Welche kleine Aufgabe versteckt sich?",
+   "min": 5,
+   "soz": [
+    "pa"
+   ],
+   "ort": "Tischgruppen",
+   "methoden": [
+    "Lernspiel"
+   ],
+   "tz": [
+    1,
+    3
+   ],
+   "lehrer": "Stellt den geschlossenen Zehnerkarton und einen offenen mit 6 Perlen hin: „Das ist eine große Zahl. Legt eine große Plusaufgabe dazu und sagt, welche kleine drinsteckt.“\nFragt: „Gibt es noch eine andere?“",
+   "kinder": "Legen die Perlen im offenen Karton mit zwei Farben, zum Beispiel 4 rote und 2 blaue, und sagen „14 und 2 sind 16, unten wohnt 4 und 2“.\nFinden mit anderen Farben weitere Paare.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "2 Kartons und Perlen je Paar"
+    }
+   ],
+   "kommentar": "Lohnt sich für Paare, die ihr Haus früh fertig haben. Hier wird von der großen Zahl her gedacht und zu einem Ergebnis mehr als eine Aufgabe gefunden."
+  },
+  "dida": {
+   "exemplar": "3 + 4 und 13 + 4 stehen für alle Aufgabenpaare, die sich nur um einen unberührten Zehner unterscheiden. Wer diese Beziehung sieht, muss nicht jede Aufgabe bis 20 einzeln lernen, sondern führt sie auf eine bekannte zurück.",
+   "gegenwart": "Viele Erstklässler zählen bei 13 + 4 wieder an den Fingern und kommen dabei über zehn nicht mehr sicher mit. Eierschachteln kennen sie von zu Hause. Der zugeklappte Karton zeigt ihnen, dass die Zehn nicht noch einmal angefasst werden muss.",
+   "zukunft": "Dieselbe Übertragung trägt in Klasse 2 von 3 + 4 zu 53 + 4 und 30 + 40, in Klasse 3 bis 1000. Auch das spätere Trennen in Zehner und Einer beim halbschriftlichen Rechnen baut darauf auf.",
+   "struktur": "Die große Aufgabe besteht aus einem Zehner und der kleinen Aufgabe. Ändert sich nur der offene Karton, ändert sich nur die Einerstelle. Beim Minus gilt das ebenso, solange nur aus dem offenen Karton genommen wird.",
+   "zugang": "Ein Karton ist zu und voll, der andere offen. Die Frage „Musst du alles zählen?“ fordert zum Widerspruch auf. Weil die Perlen der kleinen Aufgabe liegen bleiben, sehen die Kinder, dass nur der Deckel daneben dazugekommen ist.",
+   "reduktion": "Gewählt sind nur Aufgaben ohne Zehnerübergang bis 19, denn sonst würde auch der Zehner verändert. Fachwörter wie Analogie fallen nicht, die Kinder sagen „kleine“ und „große“ Aufgabe. Stellenwerttafel und Zehnerstange folgen erst später.",
+   "methodik": "Der zugeklebte Karton wird dem Zwanzigerfeld vorgezogen, weil er sich als ein Ding dazustellen lässt und seine Perlen nicht mehr abgezählt werden können. Erst handeln beide Kinder im Spiel, dann wird im Blitzblick das Zählen unmöglich gemacht, zuletzt wird im Haus geschrieben. So kommt die Schrift erst, wenn die Handlung klar ist.",
+   "diff": "Alle legen, sprechen und füllen ein Haus. Die Basis hat die sechs Karten mit Ergebnis 7 oder 8 und darf die Zehn nachzählen, Erweitert die übrigen sechs und den Weg von der großen zur kleinen Aufgabe. Die Lehrkraft gibt die Basiskarten dem Kind, das beim Vormachen die Zehn erneut zählen will.",
+   "schwierig": "Kinder zählen den zugeklebten Karton im Kopf noch einmal ab: ihn schütteln lassen und fragen, ob etwas dazugekommen ist. Sie schreiben 71 statt 17: auf den vollen Karton links und den offenen rechts zeigen. Beim Minus nehmen sie den Zehnerkarton weg: die Karte wieder lesen und nach der Zahl im offenen Karton fragen."
+  }
+ },
+ "blaetter": []
+}

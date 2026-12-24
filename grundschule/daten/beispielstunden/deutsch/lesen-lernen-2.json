@@ -13,11 +13,11 @@
    ],
    "kb": "Lesen",
    "quelle": {
-    "id": "th10-d-6",
-    "t": "Wörter, Sätze und altersgemäße Texte sinnverstehend lesen"
+    "id": "th26-d-15",
+    "t": "Leseaufträge verstehen"
    }
   },
-  "grobziel2": "Sich mit einem Partnerkind über Gelesenes verständigen und gemeinsam handeln",
+  "grobziel2": "Gelesenes im Lesepaar durch Zeigen und Sprechen klären",
   "grobMeta2": {
    "th": [
     "sozial",
@@ -25,8 +25,8 @@
    ],
    "kb": "Sprechen",
    "quelle": {
-    "id": "th10-d-6",
-    "t": "sich mit anderen über Texte verständigen"
+    "id": "th26-d-3",
+    "t": "auf Gehörtes/Gesehenes reagieren und Verstehen bzw. Nichtverstehen zum Ausdruck bringen (verbal oder gestischmimisch)"
    }
   },
   "kinderziel": "Heute lesen wir Zettel, und wer sie versteht, findet den Schatz.",
@@ -47,8 +47,8 @@
     "kb": "Lesen",
     "diff": {
      "an": true,
-     "basis": "Zettel „am So-fa“ mit farbigen Silben",
-     "erw": "ganze Sätze mit zwei Angaben, zum Beispiel „Schau unter den roten Stuhl.“"
+     "basis": "Zettel wie „am So·fa“ mit Silbenpunkten",
+     "erw": "ganze Sätze mit Angaben wie „Schau unter den roten Stuhl.“"
     },
     "quelle": {
      "id": "th10-d-6",
@@ -139,16 +139,18 @@
      2,
      1
     ],
-    "lehrer": "Hält ohne ein Wort den Zettel „Lach!“ hoch, danach „Ruf: Oma!“ und „Ma-le in die Luft!“.\nFragt: „Warum habt ihr gelacht? Ich habe nichts gesagt.“\nZeigt Blitzkarten „der“, „im“, „am“, „unter“ je kurz, zweimal durch, dann gemischt.\nStellt einen Würfel unter einen umgedrehten kleinen Karton und dann hinein: „Er ist unter dem Karton. Jetzt ist er im Karton.“ Nennt das Ziel: „Heute führt euch das Lesen zu einem Schatz.“",
-    "kinder": "Lesen still und tun, was auf dem Zettel steht.\nAntworten: „Das stand da.“ „Ich habe es gelesen.“\nLesen die Karte im Chor, dann einzeln Kinder.\nFühren die Wörter am Würfel vor und freuen sich auf die Suche.",
+    "lehrer": "Hält ohne ein Wort den Zettel „Lach!“ hoch, danach „Ruf: Oma!“ und „Ma·le in die Luft!“.\nFragt: „Warum habt ihr gelacht? Ich habe nichts gesagt.“\nZeigt die Blitzkarten „der“, „im“, „am“, „unter“ kurz, zweimal durch, dann gemischt.\nStellt einen Würfel unter den umgedrehten Karton, dreht den Karton um und legt den Würfel hinein: „Er war unter dem Karton. Jetzt ist er im Karton.“",
+    "kinder": "Lesen still und tun, was auf dem Zettel steht.\nAntworten: „Das stand da.“ „Ich habe es gelesen.“\nLesen die Karten im Chor, dann einzeln.\nZeigen am Würfel mit, wo er ist, und sagen „unter“ und „im“.",
     "medien": [
      {
-      "typ": "frei",
-      "name": "3 Befehlszettel „Lach!“, „Ruf: Oma!“, „Ma-le in die Luft!“"
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Befehlszettel"
      },
      {
-      "typ": "frei",
-      "name": "4 Blitzkarten: der, im, am, unter"
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Blitzkarten"
      },
      {
       "typ": "frei",
@@ -159,8 +161,34 @@
     "kommentarAp": "Der stumme Start ist ein Spiel, kein Test. Alle dürfen sofort mitmachen, auch wer noch langsam liest, weil er sich am Tun der anderen rückversichern kann."
    },
    {
+    "phase": "Zielangabe und Probelauf",
+    "min": 5,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Vormachen"
+    ],
+    "tz": [
+     1,
+     3
+    ],
+    "lehrer": "Sagt: „Irgendwo ist ein Schatz versteckt. Wer die Zettel versteht, findet ihn.“\nMacht mit einem Kind und dem Probezettel „an der Tür“ vor: Ein Kind liest, das andere zeigt mit dem Finger mit. Dann gehen beide hin.\nZeigt: „An jedem Ort nehmt ihr genau eine Karte aus dem Umschlag eurer Farbe. Nach drei Karten ist eure Spur zu Ende.“\nFragt: „Was tut ihr, wenn ihr ein Wort nicht versteht?“",
+    "kinder": "Schauen zu und lesen den Probezettel mit.\nWiederholen die Regel: „Lesen, gehen, Karte nehmen, weiterlesen.“\nSchlagen vor: „Noch einmal lesen.“ „Silbe für Silbe.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k7",
+      "name": "Probezettel"
+     }
+    ],
+    "kommentar": "Der ganze Ablauf wird einmal gesehen, bevor die Paare loslaufen. So müssen unterwegs keine Regeln geklärt werden und die Aufmerksamkeit bleibt beim Lesen.",
+    "kommentarAp": "Ein Kind macht mit und steht dabei nicht unter Druck, weil der Probezettel nur drei Wörter hat. Alle wissen vor dem Start, dass Nachlesen erlaubt ist."
+   },
+   {
     "phase": "Verstehensphase: Die Zettelspur",
-    "min": 17,
+    "min": 12,
     "soz": [
      "pa"
     ],
@@ -174,32 +202,64 @@
      3,
      2
     ],
-    "lehrer": "Zeigt an einem Probezettel: „Kind A liest, Kind B prüft mit dem Finger. Dann geht ihr beide. Am Ort hängt euer nächster Zettel.“\nErklärt: „An jedem Ort nehmt ihr genau eine Karte aus dem Umschlag. Drei Karten, dann ist eure Spur zu Ende.“\nGibt jedem Paar den Startzettel seiner Farbe und schickt die Paare gestaffelt los.\nGeht mit, fragt am Zettel: „Wo genau? Welches Wort sagt dir das?“ Lässt beim Raten nach dem Anfang noch einmal Silbe für Silbe lesen.",
-    "kinder": "Verfolgen den Probezettel und wiederholen die Regel.\nLesen abwechselnd, gehen zum Ort, finden dort den Zettel in ihrer Farbe.\nNehmen je Ort eine Satzkarte und lesen den nächsten Zettel.\nLegen am Platz die drei Karten zu einem Satz und flüstern ihn der Lehrkraft zu. Schnelle Paare holen schon ihren Kartensatz und legen leise den ersten Auftrag.",
+    "lehrer": "Gibt jedem Paar den Startzettel seiner Farbe und schickt die Paare kurz nacheinander los.\nGeht mit und fragt am Ort: „Wo genau? Welches Wort sagt dir das?“\nLässt beim Raten nach dem Anfang noch einmal Silbe für Silbe lesen.",
+    "kinder": "Lesen abwechselnd, gehen zum Ort und finden dort den Zettel in ihrer Farbe.\nNehmen je Ort eine Satzkarte und lesen den nächsten Zettel.\nLegen am Platz die drei Karten zu einem Satz und flüstern ihn der Lehrkraft zu.",
     "medien": [
      {
-      "typ": "frei",
-      "name": "12 Ortszettel in vier Farben, 12 Umschläge mit Satzkarten (Aufbau in den Notizen)"
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Spur Rot"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Spur Blau"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Spur Gelb"
+     },
+     {
+      "typ": "karten",
+      "ref": "k6",
+      "name": "Spur Grün"
+     },
+     {
+      "typ": "karten",
+      "ref": "k8",
+      "name": "Satzkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k11",
+      "name": "Aufbau der Spuren"
      },
      {
       "typ": "frei",
-      "name": "12 Startzettel"
-     },
-     {
-      "typ": "frei",
-      "name": "Gegenstände zu den Orten: Dose, Rose, Palme (Bild)"
+      "name": "12 Umschläge"
      }
     ],
     "kommentar": "Ob ein Kind den Zettel verstanden hat, zeigt der Weg, ohne Nachfragen oder Abhören. Die Ringform verteilt die Paare auf zwölf Orte, sodass kaum Staus entstehen.",
     "kommentarAp": "Bewegung und gemeinsames Suchen machen Lesen zur Sache zu zweit. Weil jede Spur gleich lang ist, gibt es keinen Sieger und keinen Letzten.",
     "auftrag": [
-     "17 Minuten",
+     "12 Minuten",
      "Lest einen Zettel, geht zum Ort, nehmt eine Karte und lest den nächsten Zettel.",
-     "Zu zweit, abwechselnd liest eines und das andere zeigt mit.",
-     "Silbenfarben, Blitzkarten an der Tafel",
+     "Zu zweit, eines liest, eines zeigt mit, dann wechseln.",
+     "Silbenpunkte, Blitzkarten an der Tafel",
      "Fertig, wenn ihr drei Karten habt und den Satz gelegt habt.",
-     "Ihr findet am Ort den Zettel eurer Farbe: Dann stimmt es.",
+     "Am Ort hängt der Zettel eurer Farbe: Dann stimmt es.",
      "Folgt eurer Farbspur."
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Spuren Rot und Blau: Jeder Zettel nennt nur einen Ort, zum Beispiel „am So·fa“."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Spuren Gelb und Grün: Ganze Sätze, die Lage und Farbe nennen. Wer früh fertig ist, holt leise den Kartensatz für den eigenen Auftrag."
+     }
     ]
    },
    {
@@ -217,12 +277,18 @@
      4,
      3
     ],
-    "lehrer": "Zeigt an der Tafel zwei Karten, „Geh zum“ und „Schrank“: „Legt selbst einen Auftrag. Das Partnerpaar führt ihn aus.“\nGibt jedem Paar seinen Kartensatz. Lässt erst leise lesen, dann legen.\nPaart jeweils zwei Paare mit dem gleichen Kartensatz. Fragt bei Fehlgriffen: „Lest den Auftrag zusammen noch einmal. Was steht da?“\nLässt ein neues Wort aus den Karten ergänzen, wer früher fertig ist: eigener Zettel mit Bleistift.",
-    "kinder": "Lesen die Karten und wählen eine Handlung und einen Ort.\nLegen den Auftrag, lesen ihn laut und prüfen, ob er Sinn ergibt.\nLesen den Auftrag des anderen Paares, führen ihn aus und berichten: „Ihr wolltet, dass wir zum Regal gehen.“\nSchnelle schreiben: „Geh zur Tür.“ oder einen eigenen Ort und lassen ihn lesen.",
+    "lehrer": "Zeigt an der Tafel zwei Karten, „Geh zum“ und „Schrank“: „Legt selbst einen Auftrag. Ein anderes Paar führt ihn aus.“\nGibt jedem Paar seinen Kartensatz und lässt erst leise lesen, dann legen.\nBringt je zwei Paare mit gleichem Kartensatz zusammen.\nFragt bei Fehlgriffen: „Lest den Auftrag zusammen noch einmal. Was steht da?“",
+    "kinder": "Sehen das Beispiel und lesen es vor.\nLesen ihre Karten und wählen eine Handlung und einen Ort.\nLegen den Auftrag, lesen ihn leise und prüfen, ob er Sinn ergibt.\nLesen den Auftrag des anderen Paares, führen ihn aus und berichten: „Ihr wolltet, dass wir zum Regal gehen.“",
     "medien": [
      {
-      "typ": "frei",
-      "name": "je Paar ein Kartensatz (Basis oder Erweitert, Texte in den Notizen)"
+      "typ": "karten",
+      "ref": "k9",
+      "name": "Auftragskarten Basis"
+     },
+     {
+      "typ": "karten",
+      "ref": "k10",
+      "name": "Auftragskarten Erweitert"
      },
      {
       "typ": "werkz",
@@ -232,7 +298,7 @@
      {
       "typ": "werkz",
       "ref": "laut",
-      "name": "Lautstärke-Anzeige"
+      "name": "Lautstärke"
      }
     ],
     "kommentar": "Selbst einen Auftrag zu legen verlangt, den Sinn vorher zu denken. Ob er verständlich ist, zeigt das Handeln der anderen sofort.",
@@ -245,6 +311,16 @@
      "Fertig, wenn ihr den Auftrag der anderen ausgeführt habt.",
      "Passt die Handlung zum Zettel? Sonst lest ihr gemeinsam.",
      "Legt einen Auftrag."
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Legen „Geh zum“ und eine Ortskarte, zum Beispiel „So·fa“."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Legen „Schau unter“ oder „Schau hinter“ mit einer längeren Ortskarte. Wer früh fertig ist, schreibt einen eigenen Zettel."
+     }
     ]
    },
    {
@@ -262,20 +338,25 @@
      1,
      3
     ],
-    "lehrer": "Lässt ein Paar den Schatzsatz vorlesen: „Der Schatz ist unter dem Pult.“ Ein Kind holt die Kiste.\nFragt: „Welches Wort hat verraten, wo ihr suchen müsst?“\nFragt: „Was hast du gemacht, wenn ein Wort schwer war?“ Sammelt: Silben, mit dem Finger, noch einmal.\nÖffnet die Kiste, gibt jedem Kind ein Lesezeichen „Ich lese und finde.“ Daumenprobe: „Ich habe verstanden, was auf meinem Zettel stand.“",
+    "lehrer": "Lässt ein Paar den Schatzsatz vorlesen: „Der Schatz ist unter dem Pult.“ Ein Kind holt die Kiste.\nFragt: „Welche Wörter haben verraten, wo ihr suchen müsst?“\nFragt: „Was hast du gemacht, wenn ein Wort schwer war?“\nÖffnet die Kiste und gibt jedem Kind ein Lesezeichen. Daumenprobe: „Ich habe verstanden, was auf meinen Zetteln stand.“",
     "kinder": "Lesen gemeinsam den Satz und schauen unter das Pult.\nNennen: „unter“, „dem Pult“.\nBerichten eigene Wege: „Ich habe So und fa zusammen gelesen.“\nNehmen ein Lesezeichen und zeigen den Daumen.",
     "medien": [
      {
       "typ": "frei",
-      "name": "Schatzkiste (Schuhkarton) mit 24 Lesezeichen, unter dem Pult versteckt"
+      "name": "Schatzkiste unter dem Pult"
+     },
+     {
+      "typ": "karten",
+      "ref": "k12",
+      "name": "Lesezeichen"
      }
     ],
     "kommentar": "Erst am Ende wird die Kiste geholt. So lesen alle Paare ihre Karten zu Ende, und die kleinen Wörter werden noch einmal am Sinn geprüft.",
     "kommentarAp": "Die Kiste gehört allen. Niemand hat gewonnen, jede Spur hat zum Fund beigetragen."
    }
   ],
-  "material": "Schatzkiste (Schuhkarton) mit 24 Lesezeichen, vorher unter das Pult schieben\n3 Befehlszettel, 4 große Blitzkarten (der, im, am, unter), 1 Würfel, 1 kleiner Karton\n12 Ortszettel (vier Farben je 3, Texte in den Notizen), je Ort 1 Umschlag mit 3 gleichen Satzkarten\n12 Startzettel (Texte in den Notizen)\nBasis (6 Paare, Farbe Rot und Blau): Zettel mit Silbenfarben; Kartensatz „Geh zum“ und So-fa, Re-gal, Fens-ter, Schrank (6 Sätze)\nErweitert (6 Paare, Gelb und Grün): Satzzettel; Kartensatz „Schau unter“, „Schau hinter“, den roten Stuhl, den grünen Eimer, den Tisch (6 Sätze)\nOrte im Raum: Sofa, Tafel, Regal, Fenster, Dose, Rose, Palme (Bild), Stühle, Eimer, Korb, Tuch, Karton\nWerkzeuge der App: Timer, Lautstärke-Anzeige; je Paar 1 Bleistift und 1 Zettel",
-  "notizen": "Didaktischer Schwerpunkt\n– Lesen heißt verstehen: Das Handeln zeigt, ob es gelungen ist. Deshalb nie beim Lesen unterbrechen, sondern am Ort nachfragen.\n– Orte an den eigenen Raum anpassen und jeden Weg vorher selbst ablaufen. Gelber Stern und blauer Punkt sind aus Papier. Stuhl, Eimer, Korb, Tuch und Karton notfalls mit farbigem Papier in Rot, Grün oder Blau markieren.\n– Die Lehrkraft sitzt am Pult: Der Satz wird geflüstert, die Kiste erst in der Reflexion geholt.\nSpuren (Ort: dort hängender Zettel; Umschlag daneben)\n– Rot (Basis): am So-fa: „an der Ta-fel“; an der Tafel: „am Re-gal“; am Regal: „am So-fa“\n– Blau (Basis): an der Do-se: „an der Ro-se“; an der Rose: „an der Pal-me“; an der Palme: „an der Do-se“\n– Gelb: unter dem roten Stuhl: „Such im blauen Korb.“; im Korb: „Geh zum Fenster mit dem gelben Stern.“; am Fenster: „Schau unter den roten Stuhl.“\n– Grün: unter dem grünen Tuch: „Schau im roten Karton nach.“; im Karton: „Such am Schrank mit dem blauen Punkt.“; am Schrank: „Schau unter das grüne Tuch.“\nSatzkarten: am ersten Ort der Liste „Der Schatz ist“, am zweiten „unter“, am dritten „dem Pult.“ (je Ort 3 Karten)\nStartzettel (je 1 Paar)\n– Rot: „am So-fa“ / „an der Ta-fel“ / „am Re-gal“. Blau: „an der Do-se“ / „an der Ro-se“ / „an der Pal-me“\n– Gelb: „Schau unter den roten Stuhl.“ / „Such im blauen Korb.“ / „Geh zum Fenster mit dem gelben Stern.“\n– Grün: „Schau unter das grüne Tuch.“ / „Schau im roten Karton nach.“ / „Such am Schrank mit dem blauen Punkt.“\n– Probezettel: „an der Tür“. Die drei Paare einer Farbe starten an verschiedenen Orten und stehen so selten gleichzeitig am selben Ort.\nDifferenzierung\n– Basis: Wörter mit Silbenfarben (Silben abwechselnd blau und rot schreiben), eine Angabe je Zettel; Partnerkind liest mit, Silbe für Silbe.\n– Erweitert: ganze Sätze mit zwei Angaben (Ort und Farbe); beim Auftrag „unter“ oder „hinter“.\n– Wer nach dem Anfang rät, legt den Finger unter jede Silbe und sagt am Ende das Wort noch einmal.\nWenn die Zeit knapp wird\n– Jedes Paar läuft nur zwei Orte; die fehlende Satzkarte gibt die Lehrkraft. Beim eigenen Auftrag genügt ein Versuch.",
+  "material": "Schatzkiste (Schuhkarton)\n1 Würfel, 1 kleiner Karton\n12 Umschläge, farbiges Papier in Rot, Blau, Gelb und Grün\nOrte im Raum: Sofa, Tafel, Regal, Dose, Rose, Palme (Bild), roter Stuhl, blauer Korb, Fenster mit gelbem Papierstern, grünes Tuch, roter Karton, Schrank mit blauem Punkt\nKreppband\nJe Paar 1 Bleistift und 1 leerer Zettel",
+  "notizen": "Plan B\n– Fehlt ein Gegenstand, ersetzt ein beschriftetes Bild den Ort.\n– Wird die Zeit knapp, läuft jedes Paar nur zwei Orte. Die fehlende Satzkarte gibt die Lehrkraft.\nErwartete Ergebnisse\n– Jedes Paar legt „Der Schatz ist unter dem Pult.“\n– Mögliche Aufträge: „Geh zum Regal.“ „Schau hinter den Tisch.“\nSicherheit\n– Im Raum wird gegangen. Niemand steigt auf Stühle oder öffnet ein Fenster. Ranzen aus den Wegen räumen.\nOrganisation\n– Stuhl, Eimer, Korb, Tuch und Karton notfalls mit farbigem Papier markieren.\n– Stern und Punkt sind aus Papier.\n– Der Satz wird geflüstert, die Kiste erst in der Reflexion geholt.",
   "sachanalyse": "Lesen als Verstehen\n– Kinder erlesen Wörter manchmal, ohne sie zu verstehen, deshalb wird nach dem Sinn gefragt [[schruender13 50]]\n– In der Phase des Erlesens freuen sich viele Kinder so über ihr Können, dass der Inhalt kurz in den Hintergrund tritt [[scheer06 520]]\n– Je schneller das Worterkennen wird, desto mehr nähert sich das Leseverstehen dem Hörverstehen an [[scheer06 523]]\nKleine häufige Wörter\n– Häufige Wörter wie und, der, ist werden mit der Zeit ohne Erlesen erkannt und bilden den Sichtwortschatz [[scheer06 521]]\n– Entscheidend für den Sichtwortschatz ist, wie oft ein Wort vorkommt [[scheer06 521]]\n– Sehr häufige kleine Wörter lassen sich als Blitzwörter üben [[forster 108]]\n– Geübte Leser erkennen häufige Wörter direkt, andere Wörter erlesen sie über die Laute [[scheer06 515]]\nTexte für Leseanfänger\n– Leseanfänger starten mit lautgetreuen Wörtern und steigern das Material schrittweise [[schruender13 268]]\n– Lesetexte für den Anfang haben etwa 14 bis 16 Punkt, keine Worttrennung und je Zeile einen Sinnschritt [[conrady98 9–11]]\n– Ein Verleser muss nicht sofort verbessert werden, wenn der Sinn erhalten bleibt [[schruender13 53]]\n– Wo ein Kind steht, zeigt sich an unbekannten Wörtern, geübte Lernwörter täuschen [[valt97 84]]",
   "lernvoraussetzungen": "Die Kinder kennen die meisten Buchstaben und können kurze lautgetreue Wörter zusammenschleifen. Die Ortswörter im Klassenraum sind ihnen mündlich vertraut. Zu zweit arbeiten und sich leise im Raum bewegen haben sie schon geübt.",
   "lv": {
@@ -341,6 +422,399 @@
    "Die Schülerinnen und Schüler können beim Blitzlesen auf einen Blick die Wörter „der“, „im“, „am“ und „unter“ lesen.",
    "Die Schülerinnen und Schüler können im Lesepaar mit Worten oder Zeigen ihr Verständnis eines Zettels erklären.",
    "Die Schülerinnen und Schüler können mit Wortkarten in sinnvoller Reihenfolge einen Suchauftrag für ein anderes Paar legen."
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Ein Wort ändert den Ort",
+   "min": 5,
+   "soz": [
+    "kl"
+   ],
+   "ort": "Halbkreis",
+   "methoden": [
+    "Lernspiel"
+   ],
+   "tz": [
+    1,
+    2
+   ],
+   "lehrer": "Legt „Der Würfel ist“ an die Tafel und dahinter „unter dem Karton.“ Ein Kind liest und legt den Würfel passend hin.\nTauscht nur den zweiten Streifen: „hinter dem Karton.“, „im Karton.“, „am Karton.“\nFragt: „Welches Wort hat sich geändert?“",
+   "kinder": "Lesen den Satz still, ein Kind handelt, die anderen prüfen mit dem Daumen.\nNennen das neue Wort: „hinter“, „im“, „am“.\nEin Kind wählt selbst den nächsten Streifen.",
+   "medien": [
+    {
+     "typ": "karten",
+     "ref": "k13",
+     "name": "Würfelsätze"
+    },
+    {
+     "typ": "frei",
+     "name": "Würfel und Karton"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn die Aufträge schnell ausgeführt sind. Die Sätze gleichen sich bis auf ein kleines Wort, deshalb zeigt jede Handlung, ob genau gelesen wurde."
+  },
+  "dida": {
+   "exemplar": "Ein Zettel, der an einen Ort schickt, steht für alle Gebrauchstexte, nach denen man handelt. An ihm lässt sich prüfen, was Lesen in Klasse 1 leisten soll: Aus den Wörtern entsteht eine Handlung im Raum.",
+   "gegenwart": "Im Klassenraum hängen Schilder, Dienstpläne und Zeichen, die sagen, was wo zu tun ist. Zettel von Erwachsenen oder Spielanleitungen begegnen den Kindern schon jetzt. Eine Schatzsuche kennen viele vom Kindergeburtstag.",
+   "zukunft": "Später folgen Arbeitsaufträge, Bastelanleitungen und Rezepte, die ohne Vorlesen ausgeführt werden. Wer früh erlebt, dass ein überlesenes kleines Wort an den falschen Ort führt, liest auch später genau.",
+   "struktur": "Der Satz nennt ein Ziel und eine Lage zum Ziel, und das kleine Wort „unter“, „am“ oder „im“ legt die Lage fest. Die Handlung ist der Beleg für das Verstehen. Die drei Satzteile der Spur ergeben erst in der richtigen Ordnung den Fundort.",
+   "zugang": "Der stumme Befehlszettel zeigt ohne Erklärung, dass Geschriebenes etwas bewirkt. Die versteckte Kiste gibt jedem Zettel einen Zweck. Am Würfel werden die Lagewörter gesehen, bevor sie allein gelesen werden müssen.",
+   "reduktion": "Die Zettel enthalten nur Orte, die im Raum wirklich zu sehen sind. Basis liest kurze Wortgruppen mit Silbenpunkten, ganze Sätze bleiben den sicheren Paaren vorbehalten. Grammatische Begriffe wie Verhältniswort kommen nicht vor.",
+   "methodik": "Die Paare gehen auf farbigen Ringspuren, weil so zwölf Orte gleichzeitig genutzt werden und niemand am selben Zettel Schlange steht. Ein Arbeitsblatt mit Lesen und Malen läge näher, zeigt aber das Verstehen nicht so unmittelbar wie der Weg. Danach legen die Kinder selbst Aufträge und wechseln vom Befolgen zum Formulieren.",
+   "diff": "Alle laufen eine Spur mit drei Orten und legen einen Auftrag. Basis hat die Spuren Rot und Blau und die Karten mit „Geh zum“, Erweitert die Spuren Gelb und Grün und die Karten mit „Schau unter“ und „Schau hinter“. Stolpert ein Paar schon am Startzettel, bekommt es eine Spur mit Silbenpunkten.",
+   "schwierig": "Ein Paar rät nach dem ersten Buchstaben und läuft zum falschen Ort: Es geht zurück, liest mit dem Finger unter jeder Silbe und sagt das Wort noch einmal. Ein Kind läuft dem anderen Paar nach: Die Farbe des Zettels wird verglichen. Ein Kind liest, das andere wartet nur: Nach jedem Ort wechselt das Zeigen und Lesen."
+  },
+  "vorher": [
+   {
+    "t": "Orte an den Raum anpassen und jede der vier Spuren selbst ablaufen",
+    "tage": 2
+   },
+   {
+    "t": "Spur Rot, Blau, Gelb und Grün je auf Papier in dieser Farbe drucken und schneiden",
+    "tage": 1
+   },
+   {
+    "t": "Satzkarten je Ort zu dritt in einen Umschlag mit Farbpunkt stecken, Aufgabekarten und Lesezeichen schneiden",
+    "tage": 1
+   },
+   {
+    "t": "Zettel und Umschläge an den Orten befestigen und die Schatzkiste unter das Pult stellen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Befehlszettel",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Lach!",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Ruf: Oma!",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Ma·le in die Luft!",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Blitzkarten",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "der",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "im",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "am",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "unter",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Spur Rot",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "an der Ta·fel",
+      "r": "",
+      "bild": "",
+      "n": 2
+     },
+     {
+      "v": "am Re·gal",
+      "r": "",
+      "bild": "",
+      "n": 2
+     },
+     {
+      "v": "am So·fa",
+      "r": "",
+      "bild": "",
+      "n": 2
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Spur Blau",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "an der Ro·se",
+      "r": "",
+      "bild": "",
+      "n": 2
+     },
+     {
+      "v": "an der Pal·me",
+      "r": "",
+      "bild": "",
+      "n": 2
+     },
+     {
+      "v": "an der Do·se",
+      "r": "",
+      "bild": "",
+      "n": 2
+     }
+    ]
+   },
+   {
+    "id": "k5",
+    "name": "Spur Gelb",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Such im blauen Korb.",
+      "r": "",
+      "bild": "",
+      "n": 2
+     },
+     {
+      "v": "Geh zum Fenster mit dem gelben Stern.",
+      "r": "",
+      "bild": "",
+      "n": 2
+     },
+     {
+      "v": "Schau unter den roten Stuhl.",
+      "r": "",
+      "bild": "",
+      "n": 2
+     }
+    ]
+   },
+   {
+    "id": "k6",
+    "name": "Spur Grün",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Schau im roten Karton nach.",
+      "r": "",
+      "bild": "",
+      "n": 2
+     },
+     {
+      "v": "Such am Schrank mit dem blauen Punkt.",
+      "r": "",
+      "bild": "",
+      "n": 2
+     },
+     {
+      "v": "Schau unter das grüne Tuch.",
+      "r": "",
+      "bild": "",
+      "n": 2
+     }
+    ]
+   },
+   {
+    "id": "k7",
+    "name": "Probezettel",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "an der Tür",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k8",
+    "name": "Satzkarten",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 12,
+    "liste": [
+     {
+      "v": "Der Schatz ist",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "unter",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "dem Pult.",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k9",
+    "name": "Auftragskarten Basis",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "basis",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Geh zum",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "So·fa",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Re·gal",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Fens·ter",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Schrank",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k10",
+    "name": "Auftragskarten Erweitert",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "erw",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Schau unter",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Schau hinter",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "den roten Stuhl",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "den grünen Eimer",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "den Tisch",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k11",
+    "name": "Aufbau der Spuren",
+    "art": "text",
+    "text": "Jede Karte einer Spur liegt zweimal vor: einmal als Ortszettel, einmal als Startzettel.\n\nOrtszettel (dort hängt, daneben der Umschlag):\nRot: Sofa „an der Tafel“ · Tafel „am Regal“ · Regal „am Sofa“\nBlau: Dose „an der Rose“ · Rose „an der Palme“ · Palme „an der Dose“\nGelb: roter Stuhl (unten) „Such im blauen Korb.“ · Korb „Geh zum Fenster mit dem gelben Stern.“ · Fenster „Schau unter den roten Stuhl.“\nGrün: grünes Tuch (darunter) „Schau im roten Karton nach.“ · Karton „Such am Schrank mit dem blauen Punkt.“ · Schrank „Schau unter das grüne Tuch.“\n\nSatzkarten im Umschlag, je Ort 3 gleiche:\nerster Ort jeder Farbe „Der Schatz ist“, zweiter Ort „unter“, dritter Ort „dem Pult.“\n\nStartzettel: Jede Farbe hat 3 Paare. Jedes Paar bekommt einen anderen Zettel seiner Farbe."
+   },
+   {
+    "id": "k12",
+    "name": "Lesezeichen",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 24,
+    "liste": [
+     {
+      "v": "Ich lese und finde.",
+      "r": "",
+      "bild": "zeichen:lesen"
+     }
+    ]
+   },
+   {
+    "id": "k13",
+    "name": "Würfelsätze",
+    "art": "karten",
+    "gr": "streifen",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Der Würfel ist",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "unter dem Karton.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "hinter dem Karton.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "im Karton.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "am Karton.",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   }
   ]
  },
  "blaetter": []

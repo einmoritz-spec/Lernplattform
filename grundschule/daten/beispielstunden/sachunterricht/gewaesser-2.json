@@ -114,12 +114,22 @@
     "tz": [
      1
     ],
-    "lehrer": "Legt ein langes blaues Tuch als Fluss aus, an einem Ende eine Schale als Meer.\nErzählt „Lenas Lachs“ (Text in den Notizen) und führt dabei den Papierlachs vom Flussanfang ins Meer und zurück.\nStellt beim Rückweg einen Stuhl quer über das Tuch: „Hier steht seit Kurzem ein Wehr.“\nFragt: „Was nun? Warum ist das für den Lachs schlimm?“\nSchreibt die Forscherfrage an: Wie kommt der Lachs über das Wehr?\nGibt Paaren, die einen Halt brauchen, die drei Bildkarten der Lachsreise zum Ordnen.",
+    "lehrer": "Legt ein langes blaues Tuch als Fluss aus, an einem Ende eine Schale als Meer.\nErzählt „Lenas Lachs“ und führt dabei den Papierlachs vom Flussanfang ins Meer und zurück.\nStellt beim Rückweg einen Stuhl quer über das Tuch: „Hier steht seit Kurzem ein Wehr.“\nFragt: „Was nun? Warum ist das für den Lachs schlimm?“\nSchreibt die Forscherfrage an: Wie kommt der Lachs über das Wehr?\nSagt: „Ihr baut heute eine Lösung und prüft, was sie kann.“\nGibt Paaren, die einen Halt brauchen, die drei Bildkarten der Lachsreise zum Ordnen.",
     "kinder": "Sitzen um den Fluss und sehen zu.\nVerfolgen den Lachs und benennen Fluss und Meer.\nReagieren spontan: „Der kommt nicht durch!“\nErklären: „Er muss zurück, um dort zu laichen, wo er geschlüpft ist.“\nNennen Ideen, zum Beispiel „Tür einbauen“, „Treppe“, „Wehr abreißen“.\nOrdnen zu zweit die Bildkarten und erzählen die Reise nach.",
     "medien": [
      {
       "typ": "frei",
       "name": "blaues Tuch, Schale, Papierlachs, Stuhl"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Lenas Lachs"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Bildkarten Lachsreise"
      }
     ],
     "kommentar": "Der Stuhl macht das Problem körperlich sichtbar. Erst wer weiß, wohin der Lachs will, versteht, wozu die Gruppe baut."
@@ -138,12 +148,12 @@
     "tz": [
      2
     ],
-    "lehrer": "Zeigt an einer Rinne: oberes Ende auf den Bücherstapel, unteres Ende in die Wanne. Legt den Korken oben ein und gießt 1 Liter gleichmäßig nach.\nStellt klar: „Der Korken ist kein Fisch. Er zeigt, wie schnell das Wasser ist. Der Lachs muss gegen diese Strömung hinauf.“\nVerteilt je Gruppe Aufgaben: Gießen, Stoppen, Korken einsetzen, Aufschreiben. Nach jedem Lauf wird gewechselt.\nLässt drei Läufe ohne Stufen messen und die mittlere Zeit einkreisen.\nSammelt an der Tafel die Zeiten und fragt: „Könnte ein Fisch hier ausruhen?“",
+    "lehrer": "Zeigt an einer Rinne: oberes Ende auf den Bücherstapel, unteres Ende in die Wanne. Legt den Korken oben ein und gießt 2 Liter gleichmäßig nach.\nStellt klar: „Der Korken ist kein Fisch. Er zeigt, wie schnell das Wasser ist. Der Lachs muss gegen diese Strömung hinauf.“\nVerteilt je Gruppe Aufgaben: Gießen, Stoppen, Korken einsetzen, Aufschreiben. Nach jedem Lauf wird gewechselt.\nLässt drei Läufe ohne Stufen messen und die mittlere Zeit einkreisen.\nSammelt an der Tafel die Zeiten und fragt: „Könnte ein Fisch hier ausruhen?“",
     "kinder": "Schauen zu und wiederholen den Ablauf.\nBegründen: „Wenn das Wasser schnell ist, muss der Fisch stark schwimmen.“\nVerteilen die vier Aufgaben.\nMessen, schreiben drei Zeiten ins Heft und kreisen die mittlere ein.\nAntworten: „Nein, hier ist überall Strömung.“",
     "medien": [
      {
       "typ": "frei",
-      "name": "je Gruppe Rinne, Wanne, Bücher, Messbecher mit 1 Liter Wasser, Korken, Stoppuhr, Lappen"
+      "name": "je Gruppe Rinne, Wanne, Bücher, Gießkanne mit Markierung bei 2 Liter, Korkscheibe, Stoppuhr, Lappen"
      }
     ],
     "kommentar": "Die Messung ohne Stufen ist der Vergleichswert. Ohne ihn ließe sich später nicht sagen, ob die Treppe etwas verändert.",
@@ -170,12 +180,22 @@
     "tz": [
      3
     ],
-    "lehrer": "Lässt die Rinnen leeren und gut trocken wischen, damit die Knete hält.\nZeigt eine Stufe: ein Knetwall quer durch die Rinne, niedrig, mit einer Lücke an einer Seite. Das Feld zwischen zwei Stufen heißt Becken.\nNennt die zwei Prüffragen: „Ist jede Stufe niedrig? Gibt es Plätze zum Ausruhen?“\nGibt Basisgruppen den Bauplan, den anderen die Planungskarte.\nFragt an den Tischen: „Wo liegt eure nächste Lücke und warum?“",
+    "lehrer": "Lässt die Rinnen leeren und gut trocken wischen, damit die Knete hält.\nZeigt eine Stufe: ein Knetwall quer durch die Rinne, niedrig, mit einer Lücke an einer Seite. Das Feld zwischen zwei Stufen heißt Becken.\nNennt die zwei Prüffragen: „Ist jede Stufe niedrig? Gibt es Plätze zum Ausruhen?“\nGibt Basisgruppen den Bauplan, den anderen die Planungskarte, und sagt: „Jede Lücke ist breiter als die Korkscheibe.“\nFragt an den Tischen: „Wo liegt eure nächste Lücke und warum?“",
     "kinder": "Trocknen die Rinne.\nSehen zu und zeigen, wo das Becken ist.\nLesen die Prüffragen.\nZeichnen kurz ihren Plan oder legen den Bauplan bereit, drücken dann Stufen aus Knete und Steinen ein.\nBegründen: „Links, rechts, links, dann muss das Wasser im Zickzack laufen.“",
     "medien": [
      {
       "typ": "frei",
-      "name": "je Gruppe Knete, flache Kiesel, Bauplan oder Planungskarte, Lappen"
+      "name": "je Gruppe Knete, flache Kiesel, Lappen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Bauplan"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Planungskarte"
      },
      {
       "typ": "werkz",
@@ -192,6 +212,16 @@
      "Fertig, wenn mindestens fünf Stufen dicht am Rand sitzen.",
      "Prüft mit dem Daumen: Keine Stufe höher als zwei Daumenbreiten, jede hat eine Lücke.",
      "Modell-Fischtreppe"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Baut fünf Stufen genau nach dem Bauplan und prüft jede mit zwei Daumenbreiten."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Plant mit der Planungskarte selbst, zeichnet den Plan und begründet, wo die Lücken liegen."
+     }
     ]
    },
    {
@@ -229,7 +259,12 @@
     "medien": [
      {
       "typ": "frei",
-      "name": "Rinnen, Messbecher, Stoppuhr, Lappen, Eimer"
+      "name": "Rinnen, Gießkannen, Stoppuhr, Lappen, Eimer"
+     },
+     {
+      "typ": "karten",
+      "ref": "k8",
+      "name": "Tafelbild mit Prüffragen"
      }
     ],
     "kommentar": "Nachbessern mit nur einer Änderung zeigt, was wirkt. Die längere Zeit allein genügt nicht, erst die ruhigen Becken mit offenem Durchlass machen die Treppe brauchbar.",
@@ -265,6 +300,11 @@
      {
       "typ": "frei",
       "name": "die gebauten Rinnen, Hefte"
+     },
+     {
+      "typ": "karten",
+      "ref": "k8",
+      "name": "Besuchsfragen"
      }
     ],
     "kommentar": "Vor dem Abräumen wird das Ergebnis gesichert. Der Besuch zeigt, dass verschiedene Bauweisen dieselben zwei Prüffragen erfüllen können.",
@@ -293,15 +333,40 @@
      1,
      4
     ],
-    "lehrer": "Liest die Meldung vom Wehr in Erlengrund vor (Notizen) und gibt jedem Paar eine Grundkarte, schnellen Paaren auch die Aal-Karte.\nLässt 1 Minute allein, 2 Minuten zu zweit überlegen.\nLegt eine Linie: ein Ende „Treppe bauen“, anderes Ende „Wehr abreißen“. Die Paare stellen sich auf und begründen.\nFragt: „Hat unser Versuch bewiesen, dass ein echter Lachs die Treppe findet?“",
+    "lehrer": "Liest die Meldung vom Wehr in Erlengrund vor und gibt jedem Paar eine Grundkarte, schnellen Paaren auch die Aal-Karte.\nLässt 1 Minute allein, 2 Minuten zu zweit überlegen.\nLegt eine Linie: ein Ende „Treppe bauen“, anderes Ende „Wehr abreißen“. Die Paare stellen sich auf und begründen.\nFragt: „Hat unser Versuch bewiesen, dass ein echter Lachs die Treppe findet?“",
     "kinder": "Hören die Meldung.\nDenken erst allein, dann zu zweit.\nStellen sich auf und begründen, zum Beispiel: „Abreißen, dann kommt jeder Fisch durch.“ „Treppe, dann macht das Wasserrad weiter Strom.“\nAntworten: „Nein, wir hatten nur einen Korken.“",
     "medien": [
      {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Meldung aus Erlengrund"
+     },
+     {
+      "typ": "karten",
+      "ref": "k6",
+      "name": "Grundkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k7",
+      "name": "Aal-Karte"
+     },
+     {
       "typ": "frei",
-      "name": "Meldung, Grundkarten, Aal-Karten, Kreppband"
+      "name": "Kreppband"
      }
     ],
-    "kommentar": "Es gibt keine richtige Seite, aber gute Gründe. Die letzte Frage trennt, was das Modell zeigt, von dem, was man nur an echten Fischen prüfen kann."
+    "kommentar": "Es gibt keine richtige Seite, aber gute Gründe. Die letzte Frage trennt, was das Modell zeigt, von dem, was man nur an echten Fischen prüfen kann.",
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Bekommt die Grundkarte, wählt eine Seite und sagt „Ich bin für …, weil …“."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Nennt zwei Gründe und einen Gegengrund und klärt mit der Aal-Karte, ob eine Treppe allen Wanderfischen hilft."
+     }
+    ]
    },
    {
     "phase": "Reflexion",
@@ -323,14 +388,24 @@
     "medien": [
      {
       "typ": "frei",
-      "name": "die Rinnen als Anschauung, Tafelbild"
+      "name": "die gebauten Rinnen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k8",
+      "name": "Tafelbild"
+     },
+     {
+      "typ": "karten",
+      "ref": "k9",
+      "name": "Erwartete Antworten"
      }
     ],
     "kommentar": "Die falschen Sätze greifen Richtung der Wanderung und Grenze des Modells noch einmal auf."
    }
   ],
-  "material": "Je Gruppe (6 Gruppen): 1 Rinne (Dachrinnenstück oder Kabelkanal, 1 m lang, etwa 10 cm breit), 1 Wanne für das untere Ende, Bücherstapel 10 cm hoch, 1 Messbecher (1 Liter), 1 Eimer Wasser, 1 Korkscheibe, 1 Stoppuhr, etwa 500 g Knete, 10 flache Kiesel, 1 Lappen, 1 Handtuch\nFür die Lehrkraft: blaues Tuch, Schale, Papierlachs, 1 Stuhl, 1 Rinne zum Vormachen, Kreppband, Tafel\nJe Kind: Forscherheft, Bleistift\nBildkarten der Lachsreise (Basis, 6 Sätze zu 3 Karten, je mit Zeichnung): „Der Lachs schlüpft im Fluss.“ „Im Meer wird er groß.“ „Er will zurück, aber ein Wehr steht im Weg.“\nBauplan (Basis, 3 Stück), Aufschrift:\n– „1. Teilt die Rinne mit Bleistiftstrichen in 6 gleiche Teile. 2. Baut auf jeden Strich eine Stufe, so hoch wie ein Daumen breit. 3. Lasst eine Lücke: erst links, dann rechts, immer im Wechsel. 4. Legt in zwei Becken einen Kiesel.“\nPlanungskarte (Erweitert, 3 Stück): „Plant die Treppe selbst. Wie viele Stufen? Wo liegen die Lücken? Schreibt zu einer Entscheidung: Wir machen das, weil …“\nGrundkarte (12 Stück, je Paar), Aufschrift: „Treppe: Das Wehr bleibt, sein Wasserrad macht weiter Strom. Abriss: Der Fluss ist wieder frei für alle Tiere.“\nAal-Karte (Erweitert, 3 Stück): „Aale wachsen im Fluss auf und laichen im Meer. In welche Richtung muss der erwachsene Aal am Wehr vorbei? Hilft ihm eine Treppe auch dabei, oder braucht er noch etwas?“",
-  "notizen": "Didaktischer Schwerpunkt\n– Ein Bauwerk kann Wanderfischen den Weg zum Laichplatz versperren; eine Fischtreppe teilt den Höhenunterschied in kleine Stufen mit ruhigeren Becken.\n– Das Ordnen in stehend und fließend wird nicht wiederholt.\nVorher ausprobieren\n– Eine Rinne mit genau diesem Gefälle testen. Klappen muss: Ohne Stufen kommt der Korken in wenigen Sekunden unten an, mit Stufen deutlich später oder er bleibt in einem Becken liegen, und das Wasser läuft durch die Lücken statt über den Rand.\n– Ist die Zeit ohne Stufen zu kurz zum Stoppen, das Gefälle auf 5 cm verringern.\nText zum Vorlesen: Lenas Lachs\n– „Weit oben im Fluss schlüpft ein kleiner Lachs. Lena nennt ihn Silas. Silas wächst und schwimmt eines Tages den Fluss hinab bis ins Meer. Dort wird er groß und stark. Dann will er laichen, und zwar genau dort, wo er geschlüpft ist. Also schwimmt er den Fluss wieder hinauf, gegen die Strömung. Doch mitten im Fluss steht jetzt eine Mauer.“\nMeldung zum Vorlesen (erfunden)\n– „Im Ort Erlengrund steht ein altes Wehr mit einem Wasserrad, das Strom erzeugt. Fische kommen nicht daran vorbei. Frau Demir vom Fischereiverein will es abreißen. Herr Novak betreibt das Wasserrad und schlägt eine Fischtreppe vor.“\nErwartete Antworten\n– Aal: Zum Laichen muss der erwachsene Aal flussabwärts ins Meer. Eine Treppe hilft vor allem Fischen hinauf. Für den Weg hinab braucht er auch einen sicheren Durchlass.\n– Korkensatz: falsch, der Korken treibt nur mit, ein Fisch schwimmt selbst und muss den Weg finden.\nTafelbild\n– Überschrift: Wie kommt der Lachs über das Wehr?\n– Skizze von der Seite: hohe Mauer, daneben viele kleine Stufen mit Becken.\n– Prüffragen: Ist jede Stufe niedrig? Gibt es Plätze zum Ausruhen?\n– Merksatz: Eine Fischtreppe kann Wanderfischen helfen. Sie ersetzt keinen freien Fluss.\nDifferenzierung\n– Basis: Bildkarten der Lachsreise; Bauplan; vergleicht früher oder später; Grundkarte mit einem Grund.\n– Erweitert: Planungskarte mit eigener Begründung, Aal-Karte, Grund und Gegengrund, Grenze des Modells.\n– Alle bauen mindestens eine Stufe und übernehmen beim Messen jede Aufgabe einmal.\nSicherheit\n– Rinnen mit glatten Kanten, Schnittkanten abkleben. Verschüttetes Wasser sofort aufwischen (Rutschgefahr).\n– Kiesel nur in die Rinne legen, nicht werfen. Keine elektrischen Geräte auf den Versuchstischen.\nWenn die Zeit knapp wird\n– Nur zwei statt drei Läufe messen. Galeriegang streichen, Zeichnung als Hausaufgabe nach einem Foto.",
+  "material": "Je Gruppe (6): 1 Rinne (1 m lang, etwa 10 cm breit), 1 Wanne, Bücherstapel 10 cm, 1 Gießkanne mit Markierung bei 2 Liter, 1 Eimer Wasser, 1 Korkscheibe, 1 Stoppuhr, etwa 500 g Knete, 10 flache Kiesel, Lappen, Handtuch\nLehrkraft: blaues Tuch, Schale, Papierlachs, 1 Stuhl, 1 Rinne zum Vormachen, Kreppband\nJe Kind: Forscherheft, Bleistift",
+  "notizen": "Plan B\n– Zeit knapp: nur zwei statt drei Läufe, den Galeriegang streichen und nur zeichnen.\n– Die Knete hält nicht: Rinne ganz trocken wischen oder Stufen aus längeren Steinen setzen.\nErwartete Ergebnisse\n– Mit Stufen braucht der Korken länger oder bleibt in einem Becken. Beides ist in Ordnung, wenn die Becken beschrieben werden.\nSicherheit\n– Schnittkanten abkleben. Verschüttetes Wasser sofort aufwischen (Rutschgefahr).\n– Kiesel nur in die Rinne legen, nicht werfen. Keine elektrischen Geräte auf den Versuchstischen.\nOrganisation\n– Vier Aufgaben je Gruppe: Gießen, Stoppen, Korken einsetzen, Aufschreiben. Nach jedem Lauf wechseln.",
   "sachanalyse": "Bauwerke im Fluss\n– Wehre, Schleusen und Kraftwerke unterbrechen ein Gewässer [[tpw 25–26]]\n– Wanderfische kommen dann nicht mehr zu ihren Laichplätzen [[tpw 25–26]]\n– In Mitteleuropa ist kein Fluss mehr von der Quelle bis zur Mündung ganz naturnah [[tpw 25–26]]\nWanderfische\n– Lachse schlüpfen im Fluss, wandern ins Meer und kehren zum Laichen an ihren Geburtsort zurück [[gwf 55]] [[gwf 65]]\n– Aale wachsen in Flüssen auf und wandern bis zu 7000 Kilometer zum Laichen in die Sargassosee [[gwf 55]] [[gwf 65]]\n– Staustufen versperren den Weg, Fischtreppen helfen [[gwf 55]] [[gwf 65]]\nStrömung und Lebensraum\n– Im freien Wasser eines Fließgewässers kommen nur gute Schwimmer wie Fische zurecht [[tpw 10]] [[tpw 24]]\n– Begradigte Flüsse und Deiche haben viele Auen zerstört; heute werden Auen wiederhergestellt [[gwf 57]] [[gwf 61]] [[gwf 89]]",
   "lernvoraussetzungen": "Die Kinder können Fluss und Meer unterscheiden und wissen, dass Fische im Wasser leben und sich fortpflanzen. Sie haben in Gruppen schon einfache Versuche durchgeführt. Dass manche Fische weite Wege zurücklegen und Bauwerke diese Wege unterbrechen, ist vielen neu.",
   "lv": {
@@ -396,6 +471,170 @@
    "Der Schüler kann mit Rinne, Korken und Stoppuhr fair und mit gleicher Wassermenge die Fließzeiten ohne und mit Stufen vergleichen.",
    "Der Schüler kann in der Rinne aus Knete und flachen Steinen sorgfältig eine Modell-Fischtreppe mit niedrigen Stufen und ruhigen Becken bauen.",
    "Der Schüler kann im Gespräch über das eigene Modell und das Wehr von Erlengrund begründet eine Meinung zu Fischtreppe oder Abriss äußern."
-  ]
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Hochwasser an der Treppe",
+   "min": 7,
+   "soz": [
+    "ga"
+   ],
+   "ort": "Tischgruppen",
+   "methoden": [
+    "Versuch",
+    "Beobachten"
+   ],
+   "tz": [
+    2,
+    4
+   ],
+   "lehrer": "Sagt: „Nach starkem Regen kommt viel mehr Wasser. Vermutet: Was machen eure Becken?“\nLässt 4 Liter doppelt so schnell gießen und auf die Becken schauen.\nFragt: „Was heißt das für eine echte Fischtreppe?“",
+   "kinder": "Vermuten, gießen zu zweit und beobachten: „Das Wasser läuft über die Stufen, die Becken sind unruhig.“\nFolgern: „Man muss prüfen, ob sie auch dann noch geht.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "je Gruppe die Rinne, 4 Liter Wasser, Wanne, Lappen"
+    }
+   ],
+   "kommentar": "Lohnt sich für Gruppen, deren Treppe früh steht und gezeichnet ist. Die Kinder prüfen ihre Lösung unter veränderter Bedingung und erfahren, dass ein Bauwerk nicht in jeder Lage gleich wirkt. Das Stundenziel braucht sie nicht."
+  },
+  "vorher": [
+   {
+    "t": "Eine Rinne genau so aufbauen und testen: Ohne Stufen muss man die Zeit noch stoppen können, mit Stufen läuft das Wasser durch die Lücken und nicht über den Rand. Sonst das Gefälle auf 5 cm verringern",
+    "tage": 7
+   },
+   {
+    "t": "Rinnen, Wannen, Knete, Kiesel und Stoppuhren besorgen",
+    "tage": 7
+   },
+   {
+    "t": "Karten drucken und schneiden, Papierlachs ausschneiden",
+    "tage": 1
+   },
+   {
+    "t": "Gießkannen bei 2 Litern markieren, Eimer füllen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Lenas Lachs (Vorlesetext, erfunden)",
+    "art": "text",
+    "text": "Weit oben im Fluss schlüpft ein kleiner Lachs. Lena nennt ihn Silas.\nSilas wächst und schwimmt eines Tages den Fluss hinab bis ins Meer.\nDort wird er groß und stark.\nDann will er laichen, und zwar genau dort, wo er geschlüpft ist.\nAlso schwimmt er den Fluss wieder hinauf, gegen die Strömung.\nDoch mitten im Fluss steht jetzt eine Mauer."
+   },
+   {
+    "id": "k2",
+    "name": "Bildkarten Lachsreise",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "basis",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Der Lachs schlüpft im Fluss.",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 80' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M6 18h108M6 66h108'/><g transform='translate(52 42) scale(.7)'><path d='M0 0q14-14 34 0-20 14-34 0zM0 0l-10-8v16z'/><circle cx='24' cy='-2' r='1'/></g></svg>"
+     },
+     {
+      "v": "Im Meer wird er groß.",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 80' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M6 16q9-9 18 0t18 0 18 0 18 0 18 0 18 0'/><g transform='translate(42 48) scale(1.5)'><path d='M0 0q14-14 34 0-20 14-34 0zM0 0l-10-8v16z'/><circle cx='24' cy='-2' r='1'/></g></svg>"
+     },
+     {
+      "v": "Er will zurück, aber ein Wehr steht im Weg.",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 80' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M76 8h16v64H76z'/><path d='M76 24h16M76 40h16M76 56h16M6 72h108'/><g transform='translate(24 46)'><path d='M0 0q14-14 34 0-20 14-34 0zM0 0l-10-8v16z'/><circle cx='24' cy='-2' r='1'/></g></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Bauplan (3-mal drucken)",
+    "art": "text",
+    "text": "1. Teilt die Rinne mit Bleistiftstrichen in 6 gleiche Teile.\n2. Baut auf jeden Strich eine Stufe, so hoch wie ein Daumen breit.\n3. Lasst eine Lücke: erst links, dann rechts, immer im Wechsel.\n4. Legt in zwei Becken einen Kiesel."
+   },
+   {
+    "id": "k4",
+    "name": "Planungskarte",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "erw",
+    "saetze": 3,
+    "liste": [
+     {
+      "v": "Plant die Treppe selbst. Wie viele Stufen? Wo liegen die Lücken? Schreibt zu einer Entscheidung: Wir machen das, weil …",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k5",
+    "name": "Meldung aus Erlengrund (erfunden)",
+    "art": "text",
+    "text": "Im Ort Erlengrund steht ein altes Wehr mit einem Wasserrad, das Strom erzeugt.\nFische kommen nicht daran vorbei.\nFrau Demir vom Fischereiverein will das Wehr abreißen.\nHerr Novak betreibt das Wasserrad und schlägt eine Fischtreppe vor."
+   },
+   {
+    "id": "k6",
+    "name": "Grundkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 12,
+    "liste": [
+     {
+      "v": "Treppe: Das Wehr bleibt. Sein Wasserrad macht weiter Strom.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Abriss: Der Fluss ist wieder frei für alle Tiere.",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k7",
+    "name": "Aal-Karte",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "erw",
+    "saetze": 3,
+    "liste": [
+     {
+      "v": "Aale wachsen im Fluss auf und laichen im Meer. In welche Richtung muss der erwachsene Aal am Wehr vorbei? Reicht ihm eine Treppe?",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k8",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Wie kommt der Lachs über das Wehr?\n(Skizze von der Seite: hohe Mauer, daneben viele kleine Stufen mit Becken)\nPrüffragen: Ist jede Stufe niedrig? Gibt es Plätze zum Ausruhen?\nBesuchsfragen: Wo ruht der Fisch? Welche Stufe ist am höchsten?\nUnsere Treppe teilt die Höhe in …     Ruhig ist das Wasser …\nMerksatz: Eine Fischtreppe kann Wanderfischen helfen. Sie ersetzt keinen freien Fluss."
+   },
+   {
+    "id": "k9",
+    "name": "Erwartete Antworten",
+    "art": "text",
+    "text": "Aal: Zum Laichen muss der erwachsene Aal flussabwärts ins Meer. Eine Treppe hilft vor allem hinauf. Für den Weg hinab braucht er auch einen sicheren Durchlass.\nDaumenprobe: falsch, richtig, falsch. Der Korken treibt nur mit, ein Fisch schwimmt selbst und muss den Weg finden.\nTreppe oder Abriss: Beides ist vertretbar, es zählt der Grund."
+   }
+  ],
+  "dida": {
+   "exemplar": "Das Wehr im Lachsfluss steht für Eingriffe, mit denen Menschen einen Lebensraum nutzen und dabei Wege von Tieren zerschneiden. An der Fischtreppe sieht man, dass Technik einen Teil des Schadens mildern kann, aber nicht jeden. Straßen und Krötenwanderungen werfen dieselbe Frage auf.",
+   "gegenwart": "Wehre und kleine Stauanlagen gibt es an vielen Bächen und Flüssen, Kinder sehen sie beim Spaziergang als rauschende Kante. Sie bauen selbst gern Dämme im Bach. Dass dahinter für Fische ein Hindernis liegt, haben sie meist nicht bedacht.",
+   "zukunft": "Die Abwägung zwischen Stromgewinnung und freiem Fluss begegnet den Kindern später bei Energie und Naturschutz wieder. Fair messen, nur eine Sache ändern und die Grenze eines Modells benennen sind Werkzeuge für jeden weiteren Versuch.",
+   "struktur": "Wanderfische brauchen zwei Orte und den Weg dazwischen. Ein Höhensprung unterbricht ihn. Viele kleine Stufen teilen die Höhe, Becken und Lücken bremsen das Wasser und lassen Platz zum Ausruhen. Stufenzahl, Stufenhöhe und Durchlass hängen also zusammen.",
+   "zugang": "Ein Papierlachs wandert über ein Tuch bis ins Meer und steht auf dem Rückweg vor einem Stuhl. Das Problem ist damit sichtbar, bevor ein Fachwort fällt. Die Rinne macht daraus eine Aufgabe, an der man mit den Händen Lösungen ausprobieren kann.",
+   "bildung": "Die Kinder erfahren, dass Menschen Flüsse umbauen und damit Verantwortung für die Folgen tragen. Sie erleben sich als jemand, der eine Lösung entwerfen, prüfen und verbessern kann. In der Abwägung lernen sie, dass zwei berechtigte Anliegen gegeneinanderstehen können.",
+   "reduktion": "Ausgewählt sind Lachs, Aal am Rand und eine Treppe aus Becken. Laichverhalten im Einzelnen, verschiedene Bautypen, Turbinen und Gesetze bleiben weg. Ein Korken misst nur die Strömung und ist kein Fisch. Dass eine Treppe hilft, gilt nicht für jede Art und jede Richtung, darum heißt der Merksatz „kann helfen“.",
+   "lernaufgabe": "„Baut in eure Rinne eine Treppe, über die ein Fisch nach oben kommen könnte, und zeigt mit zwei Messungen und zwei Prüffragen, was sie leistet.“ Die Kinder müssen Bedürfnisse des Fisches in Bauentscheidungen übersetzen und diese am Ergebnis rechtfertigen oder ändern.",
+   "methodik": "Gemessen wird vor dem Bauen, sonst gibt es keinen Vergleich. Das Bauen folgt erst nach dem Problem und nicht nach einer Erklärung von Fischtreppen, damit eigene Ideen Platz haben. Vierergruppen mit wechselnden Aufgaben geben jedem eine Handlung am Wasser. Die Debatte liegt am Ende, weil Gründe erst mit dem Modell vor Augen möglich sind.",
+   "diff": "Alle bauen mindestens eine Stufe, messen und vertreten eine Seite. Basis hat Bildkarten, Bauplan und die Grundkarte. Erweitert plant selbst, misst dreimal, bedenkt den Aal und die Grenze des Modells. Die Lehrkraft entscheidet beim Einstieg und beim Messen: Gruppen, die den Zweck der Stufen selbst erklären, bekommen die Planungskarte.",
+   "schwierig": "Die Stufen werden so hoch, dass das Wasser über den Rand läuft: mit dem Daumen messen und eine Stufe niedriger machen. Gruppen ändern alles auf einmal: fragen, woran sie dann die Wirkung erkennen wollen. Kinder halten den schnellen Korken für gut: an den Lachs erinnern, der gegen das Wasser muss.",
+   "momente": "Am Stuhl: Erklärt das Kind das Problem mit dem Laichplatz? Beim Messen: Achtet die Gruppe von sich aus auf gleiche Wassermenge? Beim Nachbessern: Begründet sie die eine Änderung mit Ruhe oder Höhe? Auf der Linie zeigt sich, ob ein Gegengrund gehört und das Modell nicht als Beweis genommen wird."
+  }
  }
 }

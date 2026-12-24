@@ -1,0 +1,492 @@
+{
+ "thema": "deutsch/kreatives-schreiben",
+ "titel": "Elemaus und Krokofant: Unser Klapptierbuch",
+ "kurz": "Aus Tierhälften basteln die Kinder ein Klappbuch, mischen Silben zu neuen Tiernamen und erzählen, was ihr Fantasietier frisst und kann.",
+ "klasse": "1",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "quellenThemen": [
+  "deutsch/gedichte"
+ ],
+ "plan": {
+  "grobziel": "Mit Wortteilen spielerisch neue Wörter bilden",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "kb": "Sprache und Sprachgebrauch untersuchen",
+   "quelle": {
+    "id": "th26-d-experimentieren",
+    "t": "Möglichkeiten der Wortbildung entdecken"
+   }
+  },
+  "grobziel2": "Ein erfundenes Tier in einfachen Sätzen verständlich beschreiben",
+  "grobMeta2": {
+   "th": [
+    "sach",
+    "sozial"
+   ],
+   "kb": "Sprechen",
+   "quelle": {
+    "id": "th26-d-2",
+    "t": "einfache Sachverhalte beschreiben"
+   }
+  },
+  "kinderziel": "Heute baue ich neue Tiernamen und erzähle von meinem Fantasietier.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Klatschen der Tiernamen",
+     "mass": "deutlich",
+     "inhalt": "die Silben",
+     "op": "mitsprechen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "kb": "Sprache und Sprachgebrauch untersuchen",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Vorklatschen der Lehrkraft bei Maus und Papagei",
+     "erw": "selbst vor der Gruppe mit Krokodil und eigenen Wörtern"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit den eigenen Klapptier-Stapeln",
+     "mass": "spielerisch",
+     "inhalt": "aus zwei Tierhälften neue Namen",
+     "op": "bilden"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "kb": "Sprache und Sprachgebrauch untersuchen",
+    "diff": {
+     "an": true,
+     "basis": "durch Nachsprechen von zwei Namen",
+     "erw": "mit drei Namen, von denen einer aufgeschrieben wird"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "zu ihrem Klapptier",
+     "mass": "verständlich",
+     "inhalt": "in zwei oder drei Sätzen ihre Ideen",
+     "op": "mitteilen"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "II",
+    "kb": "Sprechen",
+    "diff": {
+     "an": true,
+     "basis": "mit den drei Bildzeichen als Hilfe und einem Satz",
+     "erw": "mit drei eigenen Sätzen und einem „weil“"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Vorstellen",
+     "mass": "aufmerksam",
+     "inhalt": "dem Partnerkind",
+     "op": "zuhören"
+    },
+    "th": [
+     "sozial"
+    ],
+    "ab": "I",
+    "kb": "Sprechen",
+    "diff": {
+     "an": true,
+     "basis": "und zeigt danach auf eine passende Bildkarte",
+     "erw": "und stellt danach eine Frage zum Tier"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Aktivierungs- und Hinführungsphase: Wer ist denn das?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Lernspiel",
+     "Stummer Impuls"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Klatscht Tiernamen vor: E-le-fant, Kro-ko-dil, Pa-pa-gei, Spitz-maus, und lässt alle mitklatschen.\nLegt die Kopfkarte vom Elefanten in die Mitte, dann die Hinterteilkarte der Spitzmaus daneben. Wartet.\nFragt: „Wer ist das? Wie heißt er?“\nTauscht die Karten: „Und wenn jetzt die Spitzmaus den Kopf gibt und der Elefant das Hinterteil?“\nSagt: „Heute baut ihr ein Buch, in dem ihr solche Tiere klappen könnt.“",
+    "kinder": "Klatschen und sprechen die Silben mit.\nStaunen und rufen: „Elefantenmaus!“, „Elemaus!“\nProbieren mit: „Spitzfant!“\nSagen: „Das gibt es gar nicht!“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Große Tierhälften"
+     }
+    ],
+    "kommentar": "Erst werden die Silben als Bausteine hörbar, dann werden sie neu zusammengesetzt. Das Kinderlachen zeigt, dass das Wort neu ist.",
+    "kommentarAp": "Die zusammengeschobenen Karten sind ein stiller Impuls, auf den jedes Kind antworten darf, auch mit nur einem Wort."
+   },
+   {
+    "phase": "Erarbeitungsphase: Die Klapptiere entstehen",
+    "min": 12,
+    "soz": [
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Zeigt an einem Beispiel: „Erst in der Mitte durchschneiden. Dann jede Hälfte an den drei Linien. Dann ausmalen.“\nHält die Scherenregel fest: am Tisch sitzen, die Schere ist nur zum Schneiden da.\nZeigt das Stapeln: alle Köpfe übereinander, daneben alle Hinterteile. Umblättern heißt: oberste Karte nach hinten.",
+    "kinder": "Schneiden an den gestrichelten Linien.\nLegen die vier Köpfe übereinander und die vier Hinterteile übereinander, Reihenfolge egal.\nMalen aus.\nLegen die beiden Stapel nebeneinander auf den Tisch und probieren das erste neue Tier.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "Scheren, Buntstifte, 48 Büroklammern"
+     }
+    ],
+    "kommentar": "Das Schneiden in der Mitte macht die Fuge zwischen den Wortteilen sichtbar. Lose Stapel statt Heften sparen die Wartezeit am Heftgerät, und jedes Kind hat sofort sein eigenes Sprachspiel.",
+    "kommentarAp": "Feste Schrittfolge an der Tafel mit Bildzeichen gibt Sicherheit. Frühe Kinder dürfen helfen und zuerst probieren.",
+    "auftrag": [
+     "12 Minuten",
+     "Schneide, stapele und male.",
+     "Jedes Kind für sich, mit Nachbarhilfe",
+     "Beispielstapel, Lehrkraft",
+     "Fertig, wenn zwei Stapel nebeneinander liegen.",
+     "Zeig dem Nachbarkind ein neues Tier.",
+     "Blatt „Mein Klapptier“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Die Mittellinie ist schon vorgeschnitten. Das Kind schneidet die drei kurzen Linien, stapelt und malt ein Tier aus."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Schneidet alles selbst, malt Muster auf die Tiere und hilft danach einem Nachbarkind beim Stapeln."
+     }
+    ]
+   },
+   {
+    "phase": "Übungsphase: Klappen und sprechen",
+    "min": 9,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Lernspiel",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Macht vor: beim Kopf die oberste Karte nach hinten, beim Hinterteil auch, Namen Silbe für Silbe sprechen und klatschen: „Pa-pa-fant“.\nSagt: „Abwechselnd klappt eins, das andere sagt den Namen.“\nGeht herum und lässt sich Namen vorsprechen.\nFragt: „Welcher Name klingt am lustigsten?“\nSchreibt auf Wunsch den Namen auf einen Zettel.",
+    "kinder": "Klappen und sprechen: Kroko-gei, Ele-dil, Papa-maus, Spitz-fant.\nKlatschen die Silben.\nWählen ihr Lieblingstier und lassen es obenauf liegen.\nWer mag, schreibt den Namen ab.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Klapptier-Stapel der Kinder"
+     },
+     {
+      "typ": "frei",
+      "name": "Zettelstreifen und Bleistift"
+     }
+    ],
+    "kommentar": "Wiederholtes Kombinieren und Sprechen festigt die Silben. Schreiben ist freiwillig, weil der Klang hier zählt.",
+    "kommentarAp": "Zu zweit lacht es sich leichter. Niemand muss vor der ganzen Klasse sprechen.",
+    "auftrag": [
+     "9 Minuten",
+     "Klappt ein neues Tier und sprecht den Namen.",
+     "Zu zweit, abwechselnd",
+     "Klatschen, Silben unter den Bildern",
+     "Fertig, wenn jedes Kind ein Lieblingstier hat.",
+     "Das Partnerkind klatscht den Namen nach.",
+     "Klapptierspiel"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Kombiniert zwei Tiere und spricht den Namen nach, das Partnerkind hilft beim Klatschen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Findet drei Namen, schreibt das Lieblingstier auf einen Streifen und denkt sich aus, was es besonders kann."
+     }
+    ]
+   },
+   {
+    "phase": "Anwendungsphase: Mein Tier stellt sich vor",
+    "min": 9,
+    "soz": [
+     "pa",
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Erzählkreis",
+     "Erzählen"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Legt die drei Bildzeichenkarten in die Mitte: essen, wohnen, bewegen.\nMacht vor: „Mein Krokofant frisst Bananen. Er wohnt im Planschbecken. Er kann rückwärts hüpfen.“\nLässt zuerst zu zweit erzählen, dann wer mag im Kreis.\nSchreibt genannte Tiernamen an die Tafel.\nFragt die Zuhörenden: „Was möchtet ihr noch wissen?“",
+    "kinder": "Erzählen ihrem Partnerkind und zeigen dabei auf die Zeichen.\nLegen im Kreis ihr Tier vor sich und sagen ihre Sätze.\nHören zu und fragen zum Beispiel: „Was trinkt dein Tier?“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Bildzeichenkarten: Tier erzählen"
+     },
+     {
+      "typ": "frei",
+      "name": "Klapptier-Stapel"
+     }
+    ],
+    "kommentar": "Die Bildzeichen geben jedem Satz einen Anker. So wird aus dem neuen Wort eine kleine erfundene Welt.",
+    "kommentarAp": "Freiwilliges Vorstellen im Kreis schützt stille Kinder. Fragen der anderen zeigen echtes Interesse."
+   },
+   {
+    "phase": "Reflexion: Unsere Wörter-Sammlung",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Daumenprobe"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Liest die Namen an der Tafel vor, alle klatschen mit.\nFragt: „Woraus haben wir die neuen Namen gemacht?“\nFragt: „Gibt es dieses Tier wirklich? Wo lebt es dann?“\nDaumenprobe: „Ich kann neue Wörter bauen.“\nSammelt die Stapel mit zwei Büroklammern ein und kündigt an: „Ich hefte sie, dann sind es Bücher für die Leseecke.“",
+    "kinder": "Klatschen die Namen mit.\nAntworten: „Aus Stücken von zwei Tieren.“ „Nur in unserem Kopf und in unserem Buch.“\nZeigen mit dem Daumen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Tafel mit den Tiernamen"
+     }
+    ],
+    "kommentar": "Die Kinder benennen, was sie gemacht haben: Teile von Wörtern zu neuen verbunden.",
+    "kommentarAp": "Jedes Kind findet seinen Namen an der Tafel wieder, das ist die Würdigung."
+   }
+  ],
+  "material": "Je Kind Schere, Buntstifte, 2 Büroklammern\nZettelstreifen, Bleistifte, Tafel\n1 fertiges Beispiel\nNach der Stunde: Heftgerät",
+  "notizen": "Plan B\n– Zeit knapp: nur ein Tier ausmalen, im Kreis stellen drei Kinder vor.\n– Ein Stapel gerät durcheinander: alle Köpfe links, alle Hinterteile rechts neu sortieren.\nErwartete Ergebnisse\n– Namen wie Elemaus, Krokofant, Papadil, Spitzgei. Jede Mischung ist richtig.\nSicherheit\n– Scheren mit runder Spitze. Nur im Sitzen schneiden, Schere mit geschlossenen Klingen weitergeben.\nOrganisation\n– Nach der Stunde heften: Kopfstapel am linken Rand, Hinterteilstapel am rechten Rand, je zwei Klammern.\n– Niemand muss vor der Klasse vorstellen.",
+  "sachanalyse": "Spielen mit Sprache\n– Beim Schreiben dürfen Kinder Sprache kreativ formen und verändern [[kmkdp22 13]]\n– Auch Bilder können ein Anstoß für eigene Texte sein [[kmkdp22 15]]\n– Sprachspiele verfahren experimentell und doch nach einer Regel, wer sie durchschaut, spielt mit [[reger00 80–81]]\n– Kinder, die gerade in die Sprachnormen hineinwachsen, sind für solche Abweichungen besonders offen [[reger00 80–81]]\n– Das Spiel mit Klang schult die phonologische Bewusstheit und erweitert den Wortschatz [[ajum21 4]]\n– Unsinn und Tiergedichte prägen viele neuere Bände für Kinder [[ajum21 4–5]]\nUmgang mit den Ergebnissen\n– Regeln der Rechtschreibung spielen beim Erfinden zunächst keine Rolle [[wag14]]\n– Die Werke werden nicht zensiert, sondern passend gezeigt [[wag14]]\n– Wer nicht vortragen möchte, muss das nicht [[wag14]]",
+  "lernvoraussetzungen": "Die Kinder kennen Tiernamen, klatschen Silben mit und haben schon mit der Schere an Linien geschnitten. Lesen ist nicht nötig.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Tiernamen in Silben klatschen",
+     "kb": "sach",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "mit der Schere an geraden Linien schneiden",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "einem Partnerkind zuhören und abwechseln",
+     "kb": "selbst",
+     "tz": [
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Ein Wort, das es nicht gibt, gilt als falsch."
+    },
+    {
+     "t": "Die Tierhälften passen nur in ihrer ursprünglichen Ordnung zusammen."
+    },
+    {
+     "t": "Beim Erzählen wird nur ein Wort genannt."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Vorgeschnittene Mittellinie und Bildzeichen für Basis",
+     "art": "diff"
+    },
+    {
+     "t": "Schreibstreifen und Fragen für Erweitert",
+     "art": "diff"
+    },
+    {
+     "t": "Tiernamen mit Bildern vorab klären, auch Spitzmaus",
+     "art": "sprache"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können beim Klatschen der Tiernamen deutlich die Silben mitsprechen.",
+   "Die Schülerinnen und Schüler können mit den eigenen Klapptier-Stapeln spielerisch aus zwei Tierhälften neue Namen bilden.",
+   "Die Schülerinnen und Schüler können zu ihrem Klapptier verständlich in zwei oder drei Sätzen ihre Ideen mitteilen.",
+   "Die Schülerinnen und Schüler können beim Vorstellen aufmerksam dem Partnerkind zuhören."
+  ],
+  "vorher": [
+   {
+    "t": "Ein Klapptier als Beispiel basteln und das Stapeln ausprobieren",
+    "tage": 2
+   },
+   {
+    "t": "Blatt für jedes Kind einmal kopieren, möglichst auf festem Papier",
+    "tage": 1
+   },
+   {
+    "t": "Große Tierhälften und Bildzeichenkarten drucken und schneiden",
+    "tage": 1
+   },
+   {
+    "t": "Für einige Kinder die Mittellinie vorschneiden",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Große Tierhälften",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Ele",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 160'><g fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M200 45C180 45 165 40 150 28C130 12 96 14 80 34C68 50 66 70 62 88C58 106 44 110 36 102C32 96 38 90 44 96'/><path d='M44 96C52 96 54 84 56 70C60 90 80 92 96 84C104 100 130 108 150 105'/><path d='M150 105V128H178V105H200'/><path d='M122 30C160 30 160 82 128 84C114 70 112 44 122 30Z'/><path d='M84 82Q78 100 62 102'/><circle cx='90' cy='48' r='4' fill='black'/><text opacity='0' x='100' y='148' font-family='Arial' font-size='22' text-anchor='middle' stroke='none' fill='black'>Ele</text></g></svg>"
+     },
+     {
+      "v": "maus",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='200 0 200 160'><g fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M200 45C252 42 296 60 300 90C296 102 284 105 268 105H200'/><path d='M298 82C330 70 340 120 392 100'/><path d='M230 105v17h-14M272 105v17h-14'/><text opacity='0' x='300' y='148' font-family='Arial' font-size='22' text-anchor='middle' stroke='none' fill='black'>maus</text></g></svg>"
+     },
+     {
+      "v": "Spitz",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 160'><g fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M200 45C170 45 150 48 128 54C98 62 62 70 26 88C60 96 100 104 140 105H200'/><circle cx='140' cy='46' r='17'/><path d='M26 88l-14-2M26 88l-12 8M52 86L30 66M58 86L44 62M54 90L36 116'/><path d='M120 104v18h-14M160 105v17h-14'/><circle cx='24' cy='88' r='5' fill='black'/><circle cx='88' cy='74' r='4' fill='black'/><text opacity='0' x='100' y='148' font-family='Arial' font-size='22' text-anchor='middle' stroke='none' fill='black'>Spitz</text></g></svg>"
+     },
+     {
+      "v": "fant",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='200 0 200 160'><g fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M200 45C250 30 320 38 332 72V105'/><path d='M200 105H222V128H250V105Q275 112 296 105V128H326V105H332'/><path d='M332 66Q352 74 348 100M348 100l-6 10M348 100l4 10M348 100v12'/><text opacity='0' x='300' y='148' font-family='Arial' font-size='22' text-anchor='middle' stroke='none' fill='black'>fant</text></g></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Bildzeichenkarten: Tier erzählen",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "frisst …",
+      "r": "",
+      "bild": "zeichen:essen"
+     },
+     {
+      "v": "wohnt …",
+      "r": "",
+      "bild": "zeichen:haus"
+     },
+     {
+      "v": "kann …",
+      "r": "",
+      "bild": "zeichen:bewegen"
+     }
+    ]
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Finde mein Tier",
+   "min": 6,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Lernspiel"
+   ],
+   "tz": [
+    2,
+    3
+   ],
+   "lehrer": "Sagt: „Beschreibe ein Tier, ohne seinen Namen zu sagen. Dein Partnerkind klappt, bis es passt.“\nMacht vor: „Vorn hat es einen Rüssel. Hinten hat es einen langen Mäuseschwanz.“",
+   "kinder": "Beschreiben Vorderteil und Hinterteil, zum Beispiel: „Vorn ein Schnabel, hinten ein Krokodilschwanz.“\nDas Partnerkind klappt und ruft mit Klatschen: „Pa-pa-dil!“",
+   "medien": [],
+   "kommentar": "Lohnt sich, wenn alle schon erzählt haben. Die Kinder gehen den umgekehrten Weg, vom Aussehen zurück zum Wortteil. Das Ziel ist auch ohne die Reserve erreicht."
+  },
+  "dida": {
+   "exemplar": "An den Klapptieren erfahren die Kinder, dass Wörter aus Teilen bestehen, die man lösen und neu zusammensetzen kann. Das neue Wort bekommt eine neue Bedeutung, die man sich ausdenkt. So spielen auch Unsinnsgedichte mit Sprache.",
+   "gegenwart": "Erstklässler verdrehen gern Namen und lachen über Wörter, die es nicht gibt. Fantasiewesen kennen sie aus Bilderbüchern und eigenen Zeichnungen. Hier dürfen sie das Verdrehen selbst steuern, ohne lesen zu müssen.",
+   "zukunft": "Das Hören von Wortteilen beim Klatschen brauchen die Kinder für das lautgetreue Schreiben. Später setzen sie Wörter aus Wörtern und Wortbausteinen zusammen. Das Erzählen zum erfundenen Tier ist eine Vorstufe der Fantasiegeschichte.",
+   "struktur": "Jeder Name hat zwei Teile, so wie das Bild zwei Hälften hat: Der vordere Teil gehört zum Kopf, der hintere zum Hinterteil. Tauscht man eine Hälfte, ändern sich Bild und Name gemeinsam. Vier Köpfe und vier Hinterteile ergeben weit mehr Tiere, als auf dem Blatt standen.",
+   "zugang": "Ein Elefantenkopf mit Mäuseschwanz liegt stumm in der Mitte und verlangt nach einem Namen. Die Kinder antworten lachend, bevor etwas erklärt wird. Schneiden und Umblättern machen das Zusammensetzen zu einer Handlung der Hände.",
+   "reduktion": "Die Teile werden so getrennt, wie sie zum Bild passen: Ele und fant, Kroko und dil, Papa und gei, Spitz und maus. Das sind Klatschteile und keine Wortbausteine im grammatischen Sinn, und Kroko hat sogar zwei Silben. Für das Spielen mit Klang reicht das, Fachwörter fallen nicht.",
+   "methodik": "Zuerst zeigt die Klasse im Kreis mit großen Karten, worum es geht, dann baut jedes Kind sein eigenes Spielzeug, dann wird zu zweit gespielt und erst danach erzählt. Die Namen sind so schon geläufig, wenn Sätze dazukommen. Lose Stapel ersetzen das geheftete Buch während der Stunde, weil 24 Kinder sonst beim Heften anstehen.",
+   "diff": "Alle schneiden, klappen, sprechen Namen und erzählen dem Partnerkind von ihrem Tier. Basis hat die vorgeschnittene Mitte und sagt einen Satz mit den Bildzeichen. Erweitert schreibt einen Namen auf und begründet etwas mit „weil“. Entschieden wird beim Schneiden: Wer die erste Linie nicht trifft, bekommt Hilfe und das vorgeschnittene Blatt.",
+   "schwierig": "Die Hälften werden beim Stapeln vertauscht: Köpfe schauen alle zur linken Seite, das am Elefanten zeigen. Ein Kind spricht nur den echten Tiernamen: Kopf abdecken lassen, hinten benennen, dann beide Teile zusammenklatschen. Beim Erzählen bleibt es bei einem Wort: die Essenskarte hinlegen und den Satz anfangen."
+  }
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Mein Klapptier",
+   "s": {
+    "titel": "Mein Klapptier",
+    "groesse": 16,
+    "klasse": "1",
+    "lin": "1"
+   },
+   "bs": [
+    {
+     "src": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 640'><g fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><g transform='translate(0 0)'><path d='M200 45C180 45 165 40 150 28C130 12 96 14 80 34C68 50 66 70 62 88C58 106 44 110 36 102C32 96 38 90 44 96'/><path d='M44 96C52 96 54 84 56 70C60 90 80 92 96 84C104 100 130 108 150 105'/><path d='M150 105V128H178V105H200'/><path d='M122 30C160 30 160 82 128 84C114 70 112 44 122 30Z'/><path d='M84 82Q78 100 62 102'/><circle cx='90' cy='48' r='4' fill='black'/><path d='M200 45C250 30 320 38 332 72V105'/><path d='M200 105H222V128H250V105Q275 112 296 105V128H326V105H332'/><path d='M332 66Q352 74 348 100M348 100l-6 10M348 100l4 10M348 100v12'/><text x='100' y='152' font-family='Arial' font-size='22' text-anchor='middle' stroke='none' fill='black'>Ele</text><text x='300' y='152' font-family='Arial' font-size='22' text-anchor='middle' stroke='none' fill='black'>fant</text></g><g transform='translate(0 160)'><path d='M200 45H150C142 30 120 30 114 46L20 60Q8 66 20 72H96L20 80Q10 86 24 90L130 105H160'/><path d='M34 72l6 6 6-6 6 6 6-6 6 6 6-6 6 6 6-6 6 6 6-6'/><path d='M160 105l-10 20h-16M160 105l8 20h14M168 105H200'/><path d='M160 45l8-12 8 12 8-12 8 12'/><circle cx='128' cy='46' r='4' fill='black'/><path d='M200 45C250 45 290 62 388 98C330 100 270 105 200 105'/><path d='M200 45l8-12 8 12 8-11 8 13 8-11 8 14 8-10 8 14 8-9 8 13'/><path d='M228 105l-8 20h-14M228 105l10 20h16'/><text x='100' y='152' font-family='Arial' font-size='22' text-anchor='middle' stroke='none' fill='black'>Kroko</text><text x='300' y='152' font-family='Arial' font-size='22' text-anchor='middle' stroke='none' fill='black'>dil</text></g><g transform='translate(0 320)'><path d='M200 45C176 45 166 16 134 14C110 12 94 28 92 46C60 48 52 74 66 90C68 78 78 72 92 72C94 84 102 88 108 86C118 100 140 108 160 105H200'/><path d='M92 46C104 52 102 66 92 72M112 16Q112 2 128 2M128 14Q134 2 150 6'/><circle cx='120' cy='40' r='4' fill='black'/><path d='M200 45C230 45 262 58 280 80L386 118L376 130L360 122L352 134L262 100C244 104 222 105 200 105'/><path d='M200 62C232 60 258 74 272 92C244 96 218 90 200 80'/><path d='M222 105v24M222 129l-12 8M222 129v10M222 129l12 8M246 103v26M246 129l-10 8M246 129v10M246 129l12 8'/><text x='100' y='152' font-family='Arial' font-size='22' text-anchor='middle' stroke='none' fill='black'>Papa</text><text x='300' y='152' font-family='Arial' font-size='22' text-anchor='middle' stroke='none' fill='black'>gei</text></g><g transform='translate(0 480)'><path d='M200 45C170 45 150 48 128 54C98 62 62 70 26 88C60 96 100 104 140 105H200'/><circle cx='140' cy='46' r='17'/><path d='M26 88l-14-2M26 88l-12 8M52 86L30 66M58 86L44 62M54 90L36 116'/><path d='M120 104v18h-14M160 105v17h-14'/><circle cx='24' cy='88' r='5' fill='black'/><circle cx='88' cy='74' r='4' fill='black'/><path d='M200 45C252 42 296 60 300 90C296 102 284 105 268 105H200'/><path d='M298 82C330 70 340 120 392 100'/><path d='M230 105v17h-14M272 105v17h-14'/><text x='100' y='152' font-family='Arial' font-size='22' text-anchor='middle' stroke='none' fill='black'>Spitz</text><text x='300' y='152' font-family='Arial' font-size='22' text-anchor='middle' stroke='none' fill='black'>maus</text></g><path d='M0 159H400' stroke-width='1.2' stroke-dasharray='7 5'/><path d='M0 319H400' stroke-width='1.2' stroke-dasharray='7 5'/><path d='M0 479H400' stroke-width='1.2' stroke-dasharray='7 5'/><path d='M200 0V640' stroke-width='1.2' stroke-dasharray='7 5'/></g></svg>",
+     "ratio": 1.6,
+     "breite": 76,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "typ": "bild"
+    }
+   ]
+  }
+ ]
+}

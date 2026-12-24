@@ -1,0 +1,501 @@
+{
+ "thema": "sachunterricht/medien-nutzung",
+ "titel": "Regen aus der Tüte: Wir machen eine Hörgeschichte",
+ "kurz": "Erstklässler erzeugen mit einfachen Dingen Geräusche, nehmen eine Geschichte auf und merken: Es klingt echt und ist doch gemacht.",
+ "klasse": "1",
+ "dauer": 45,
+ "funktion": "Einführung",
+ "plan": {
+  "grobziel": "Geräusche selbst herstellen und aufnehmen und dabei Medien als von Menschen gemacht erfahren",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-s-11",
+    "t": "ausgewählte technische Geräte und digitale Anwendungen verantwortungsvoll, altersangemessen und reflektiert nutzen"
+   }
+  },
+  "kinderziel": "Heute mache ich Geräusche und merke, dass Hören echt klingen kann, obwohl es gemacht ist.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit den Dingen auf dem Gruppentisch",
+     "mass": "so passend wie möglich",
+     "inhalt": "ein Geräusch zu einem Bild",
+     "op": "erzeugen"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "an einem Geräusch mit festem Gegenstand, gezeigt auf dem Bildzeichen",
+     "erw": "mit einem zweiten, selbst erfundenen Geräusch zum selben Bild"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "bei der Aufnahme der Geschichte",
+     "mass": "an der richtigen Stelle",
+     "inhalt": "das Geräusch der Gruppe",
+     "op": "einsetzen"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "auf das Zeichen der Lehrkraft an der gezeigten Bildkarte",
+     "erw": "selbstständig beim Hören des Stichworts in der Geschichte"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "nach dem Anhören",
+     "mass": "mit eigenen Worten",
+     "inhalt": "",
+     "op": "erklären",
+     "nach": "dass Menschen die Geräusche gemacht haben"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "durch Zeigen auf den Gegenstand: „Das war der Reis.“",
+     "erw": "mit dem Satz, dass es echt klingt, aber nicht echt ist, und mit der Wirkung auf die Stimmung"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an drei kurzen Hörbeispielen",
+     "mass": "durch Zeigen auf ein Bildzeichen",
+     "inhalt": "den Zweck eines Beitrags",
+     "op": "angeben"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit zwei Bildzeichen zur Auswahl, Spaß oder Kaufen, bei Beispiel 2 und 3",
+     "erw": "mit allen drei Bildzeichen und einem Grund aus dem Gehörten"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Was hörst du hinter dem Tuch?",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Vormachen",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Sitzt hinter einem aufgehängten Tuch. Legt den Finger auf den Mund und knistert lange mit Folie.\nFragt: „Was habt ihr gehört?“ Sammelt Antworten, etwa „Feuer“, „Regen“.\nKlopft mit zwei Bechern auf ein Buch: „Und jetzt?“\nTritt hervor und zeigt Folie und Becher: „So habe ich das gemacht.“\nSagt: „Heute macht ihr selbst eine Geschichte zum Hören.“",
+    "kinder": "Lauschen mit geschlossenen Augen, raten „Feuer!“, „Pferd!“.\nStaunen beim Anblick von Folie und Bechern und sagen: „Das war gar kein Pferd!“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 Tuch als Sichtschutz, Knisterfolie, 2 Becher, 1 dickes Buch"
+     }
+    ],
+    "kommentar": "Die Kinder werden zuerst überzeugt und dann überrascht. Genau dieser Moment trägt die Einsicht der Stunde."
+   },
+   {
+    "phase": "Geräusche-Werkstatt",
+    "min": 12,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Erkunden",
+     "Vormachen"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Legt an jeden der sechs Gruppentische eine Bildkarte und die passenden Dinge: Regen, Wind, Donner, Schritte, Tür, Katze.\nZeigt die Karte, sagt das Wort und macht leise vor: „Hört ihr? Ein Körnchen ist noch kein Regen.“\nSpricht das Zeichen ab: Hand hoch heißt Stopp, Hand auf den Tisch heißt leise probieren.\nGeht herum und fragt: „Klingt es stark oder leise? Wie klingt ein langer Regen?“",
+    "kinder": "Probieren aus, hören einander zu und entscheiden sich für die beste Art.\nJedes Kind macht das Geräusch einmal allein vor.\nZeigen der Gruppe, wie laut und wie lang es sein soll.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Geräuschkarten"
+     },
+     {
+      "typ": "frei",
+      "name": "Reis mit Backblech, dünnes Backblech zum Wackeln, 2 Bücher zum Aufeinanderklopfen, Stoffstück, 1 Holzbrett zum Klopfen"
+     }
+    ],
+    "kommentar": "Ausprobieren geht vor Vormachen. Die Kinder merken, dass ein Geräusch erst durch Dauer und Lautstärke wie das echte klingt.",
+    "auftrag": [
+     "10 Minuten",
+     "Probiert aus, wie euer Geräusch am besten klingt.",
+     "In der Vierergruppe an eurem Tisch",
+     "Bildkarte, Zeichen für Stopp, Lehrkraft",
+     "Fertig, wenn jedes Kind es einmal allein gemacht hat.",
+     "Zeigt eurer Nachbargruppe das Geräusch",
+     "Geräusch zu eurem Bild"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Macht das Geräusch mit dem Gegenstand auf dem Tisch, zum Beispiel Reis aufs Blech rieseln."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Erfindet zusätzlich ein zweites Geräusch zum selben Bild, etwa Regen auf dem Schirm mit den Fingern."
+     }
+    ]
+   },
+   {
+    "phase": "Die Geschichte bekommt Geräusche",
+    "min": 12,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Erzählen",
+     "Vormachen"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Hängt die sechs Geräuschkarten in Reihenfolge an die Tafel: Regen, Wind, Donner, Schritte, Tür, Katze.\nErzählt die Geschichte langsam und zeigt an jeder Stelle auf die Karte. Die Gruppe macht ihr Geräusch, bis die Hand hochgeht.\nProbt einmal ganz ohne Aufnahme.\nSagt: „Jetzt läuft die Aufnahme. Zu hören sein sollen nur die Geschichte und eure Geräusche.“ Nimmt mit dem Gerät nur den Ton auf.",
+    "kinder": "Hören die Geschichte und warten auf ihr Zeichen.\nMachen ihr Geräusch und hören beim Handzeichen auf.\nBleiben während der Aufnahme still.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Geräuschkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Geschichte"
+     },
+     {
+      "typ": "frei",
+      "name": "Gerät zum Aufnehmen (nur Ton)"
+     }
+    ],
+    "kommentar": "Die Karten an der Tafel ersetzen Lesen und zeigen, wann man dran ist. Die Probe nimmt die Aufregung vor der Aufnahme.",
+    "auftrag": [
+     "12 Minuten",
+     "Macht euer Geräusch, wenn eure Karte gezeigt wird.",
+     "Die ganze Klasse, jede Gruppe mit ihrem Geräusch",
+     "Bildkarten an der Tafel, Handzeichen",
+     "Fertig, wenn die Geschichte einmal aufgenommen ist.",
+     "Beim Anhören",
+     "Unsere Hörgeschichte"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Wartet auf das Zeigen der Lehrkraft und macht dann das Geräusch."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Hört auf das Wort in der Geschichte und beginnt selbst, ein Kind der Gruppe gibt dabei das Zeichen."
+     }
+    ]
+   },
+   {
+    "phase": "Hören wir richtig?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Präsentation",
+     "Kreisgespräch"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Spielt die Aufnahme ab.\nFragt: „War draußen wirklich ein Gewitter? Wer hat den Donner gemacht?“\nFragt: „Klingt es echt? Wie ist es dir beim Donner gegangen?“\nLegt drei Zeichen in die Mitte: Smiley (Spaß), Lupe (Wissen), Münze (Kaufen). Liest drei kurze Hörbeispiele vor und lässt jedes Mal auf das passende Zeichen zeigen.",
+    "kinder": "Hören zu und erkennen ihr eigenes Geräusch.\nAntworten: „Das war unser Blech.“\nZeigen beim Wetterbericht auf die Lupe, bei der Schirmwerbung auf die Münze und beim Froschwitz auf das lachende Gesicht und begründen.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Zweckzeichen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Hörbeispiele"
+     },
+     {
+      "typ": "frei",
+      "name": "Abspielgerät"
+     }
+    ],
+    "kommentar": "Die eigene Aufnahme zeigt, dass alles gemacht ist. Die drei fremden Beispiele übertragen die Frage auf andere Medien.",
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Wählt bei der Schirmwerbung und beim Froschwitz zwischen Münze und lachendem Gesicht."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Entscheidet bei allen drei Beispielen und nennt ein Wort, das den Zweck verraten hat."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Echt oder gemacht?",
+    "min": 6,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Daumenprobe"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Fragt: „Wenn ihr morgen im Radio Regen hört: Was wisst ihr jetzt?“\nLässt reihum Kinder zwei Sätze sprechen: „Das klang wie … Das war aber …“\nDaumenprobe: „Ich weiß, dass Geräusche gemacht werden können.“\nSagt: „Fragt ruhig: Wer hat das gemacht und wozu?“",
+    "kinder": "Sprechen die Sätze: „Das klang wie Regen. Das war aber Reis.“\nZeigen mit dem Daumen.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Geräuschkarten"
+     }
+    ],
+    "kommentar": "Die Satzform trennt Eindruck und Herstellung. Sie ist auch ohne Lesen und Schreiben verfügbar."
+   }
+  ],
+  "material": "Lehrkraft: 1 Tuch als Sichtschutz, Knisterfolie, 2 Becher, 1 dickes Buch, Gerät zum Aufnehmen und Abspielen\nRegen: 1 Backblech, 200 g Reis, 1 Schale\nWind: 1 Stück Stoff zum Reiben, Stimme\nDonner: 1 dünnes Backblech\nSchritte: 2 Bücher\nTür: 1 Holzbrett, Stimme zum Knarren\nKatze: Stimme\nFür die Reserve: Reis und Backblech",
+  "notizen": "Plan B\n– Aufnahme klappt nicht: Geschichte live mit Geräuschen aufführen, eine Gruppe nach der anderen hört zu.\n– Zeit knapp: nur vier Geräusche (Regen, Donner, Schritte, Katze).\nErwartetes Ergebnis\n– Eine Aufnahme von etwa einer Minute.\n– Kinder sagen: „Das klang wie Regen, war aber Reis.“\nSicherheit und Organisation\n– Reis nicht in den Mund, Körner gleich aufsammeln. Blech nur vorsichtig wackeln.\n– Nur Ton, keine Bilder. Aufnahme nur im Klassenraum hören und danach löschen, wenn keine Einwilligung zum Behalten vorliegt.",
+  "sachanalyse": "Medien im Alltag\n– Über Medien werden Nachrichten, Informationen, Bilder und Filme verbreitet [[bpbmed]]\n– Mit Medien kann man sich informieren, weiterbilden, austauschen und unterhalten [[bpbmed]]\nAbsichten\n– Medien können informieren, unterhalten, bilden, werben, überzeugen und auch manipulieren [[lpsth15 25]]\nSelbst machen\n– Kinder können eigene Medien herstellen, zum Beispiel ein Hörspiel, eine Klassenzeitung oder ein Video [[bpbmko]] [[lpsth15 25]]\n– Selbst gestalten gehört neben Medienkunde, Medienkritik und Mediennutzung zur Medienkompetenz [[bpbmko]] [[lpsth15 25]]\nKinder begleiten\n– Erwachsene zeigen am besten Interesse und sprechen früh über Risiken [[shsucht]]\n– Bei Sorgen hilft ein ruhiger Moment für ein Gespräch ohne Urteil [[shsucht]]",
+  "lernvoraussetzungen": "Die Kinder kennen Hörgeschichten oder Vorlesen und können Geräusche wie Regen und Wind benennen. Lesen und Schreiben sind nicht nötig.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Geräusche wie Regen, Wind und Donner benennen",
+     "kb": "sach",
+     "tz": [
+      1,
+      3
+     ]
+    },
+    {
+     "t": "auf ein Zeichen still werden und wieder beginnen",
+     "kb": "selbst",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "in einer kleinen Gruppe gemeinsam mit Dingen probieren",
+     "kb": "selbst",
+     "tz": [
+      1
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Was man hört, ist auch so passiert."
+    },
+    {
+     "t": "Im Radio und Video ist alles echt."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Feste Gegenstände und Zeichen der Lehrkraft für Kinder, die Sicherheit brauchen",
+     "art": "diff"
+    },
+    {
+     "t": "Zweites Geräusch und eigenes Stichwort für schnelle Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Wörter Geräusch, echt, gemacht beim Handeln benutzen",
+     "art": "sprache"
+    },
+    {
+     "t": "Einwilligung für Tonaufnahmen prüfen, Aufnahme nur für die Klasse",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann mit den Dingen auf dem Gruppentisch so passend wie möglich ein Geräusch zu einem Bild erzeugen.",
+   "Der Schüler kann bei der Aufnahme der Geschichte an der richtigen Stelle das Geräusch der Gruppe einsetzen.",
+   "Der Schüler kann nach dem Anhören mit eigenen Worten erklären, dass Menschen die Geräusche gemacht haben.",
+   "Der Schüler kann an drei kurzen Hörbeispielen durch Zeigen auf ein Bildzeichen den Zweck eines Beitrags angeben."
+  ],
+  "vorher": [
+   {
+    "t": "Einwilligung der Eltern für Tonaufnahmen prüfen oder einholen",
+    "tage": 14
+   },
+   {
+    "t": "Geräuschkarten und Zweckzeichen drucken",
+    "tage": 2
+   },
+   {
+    "t": "Alle Geräusche selbst ausprobieren: Reis muss hörbar rieseln, das Blech deutlich rumpeln",
+    "tage": 1
+   },
+   {
+    "t": "Aufnahmegerät laden und Probeaufnahme im Raum machen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Geräuschkarten",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Regen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><path d='M28 46 C14 46 14 26 30 28 C34 12 62 10 66 28 C86 24 90 46 72 46 Z'/><path d='M30 56 l-5 14 M50 56 l-5 14 M70 56 l-5 14 M40 74 l-5 14 M60 74 l-5 14'/></svg>"
+     },
+     {
+      "v": "Wind",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><path d='M10 36 H60 C76 36 76 14 62 16 C54 17 54 26 60 28'/><path d='M10 52 H78 C94 52 94 76 78 74 C70 73 70 64 76 62'/><path d='M10 68 H50'/></svg>"
+     },
+     {
+      "v": "Donner",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><path d='M28 46 C14 46 14 26 30 28 C34 12 62 10 66 28 C86 24 90 46 72 46 Z'/><path d='M52 50 L38 70 H50 L42 92 L66 62 H52 L62 50'/></svg>"
+     },
+     {
+      "v": "Schritte",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><path d='M30 20 C18 22 20 48 30 52 C42 52 42 20 30 20Z'/><path d='M28 58 C22 58 22 68 30 70 C38 70 38 58 28 58Z'/><path d='M70 40 C58 42 60 68 70 72 C82 72 82 40 70 40Z'/><path d='M68 78 C62 78 62 88 70 90 C78 90 78 78 68 78Z'/></svg>"
+     },
+     {
+      "v": "Tür",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><path d='M22 92 V8 H62 V92'/><path d='M62 14 L82 22 V84 L62 92'/><circle cx='52' cy='52' r='3'/><path d='M10 92 H92'/></svg>"
+     },
+     {
+      "v": "Katze",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><path d='M24 42 L22 14 L40 28 H60 L78 14 L76 42 C84 62 72 84 50 84 C28 84 16 62 24 42Z'/><circle cx='38' cy='52' r='3'/><circle cx='62' cy='52' r='3'/><path d='M46 62 h8 l-4 5 z M50 67 v5 M30 66 L8 62 M30 72 L10 76 M70 66 L92 62 M70 72 L90 76'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Geschichte",
+    "art": "text",
+    "text": "Mia sucht ihre Katze.\nDraußen beginnt es zu regnen. (Regen)\nDer Wind pfeift um das Haus. (Wind)\nPlötzlich rumpelt der Donner. (Donner)\nMia läuft durch den Flur. (Schritte)\nSie öffnet die Haustür. (Tür)\nIhre Katze Tiger sitzt unter der Bank und miaut. (Katze)\nMia lacht: „Da bist du ja!“"
+   },
+   {
+    "id": "k3",
+    "name": "Zweckzeichen",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Spaß",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><circle cx='50' cy='50' r='40'/><circle cx='36' cy='40' r='3'/><circle cx='64' cy='40' r='3'/><path d='M28 58 C38 80 62 80 72 58 Z'/></svg>"
+     },
+     {
+      "v": "Wissen",
+      "r": "",
+      "bild": "zeichen:lupe"
+     },
+     {
+      "v": "Kaufen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><circle cx='50' cy='50' r='34'/><path d='M62 36 C50 26 36 36 36 50 C36 64 50 74 62 64 M26 46 H52 M26 56 H52'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Hörbeispiele",
+    "art": "text",
+    "text": "Beispiel 1: „Guten Morgen. Am Vormittag regnet es. Nachmittags scheint die Sonne. Zieht eine Jacke an.“ (Wissen)\n\nBeispiel 2: „Platsch, platsch! Mit dem Schirm Tropfi bleibt ihr trocken. Er ist bunt und lustig. Jetzt im Laden holen!“ (Kaufen)\n\nBeispiel 3: „Warum hat der Frosch immer nasse Füße? Weil er seine Gummistiefel nicht findet! Quak, quak!“ (Spaß)"
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Ein Geräusch, zwei Stimmungen",
+   "min": 5,
+   "soz": [
+    "kl"
+   ],
+   "ort": "Sitzkreis",
+   "methoden": [
+    "Lernspiel"
+   ],
+   "tz": [
+    2,
+    3
+   ],
+   "lehrer": "Sagt: „Die Regengruppe macht erst ganz leisen, dann ganz lauten Regen. Wie fühlt sich das an?“\nFragt: „Welcher Regen passt zu einem schönen Tag, welcher zu einem Gewitter?“",
+   "kinder": "Hören beide Fassungen und zeigen mit Gesichtern, wie es sich anfühlt.\nSagen: „Der laute Regen ist gruselig.“",
+   "medien": [
+    {
+     "typ": "karten",
+     "ref": "k1",
+     "name": "Geräuschkarten"
+    },
+    {
+     "typ": "frei",
+     "name": "Reis und Backblech"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn die Aufnahme schnell gelingt. Die Kinder merken, dass Geräusche Gefühle lenken, und entscheiden selbst darüber."
+  },
+  "dida": {
+   "exemplar": "Das Knisterfeuer steht für jede Art von Medium, in der jemand etwas herstellt, damit andere etwas erleben. Wer weiß, dass sich Regen mit Reis machen lässt, kann später auch bei Bildern und Filmen fragen, wer sie gemacht hat.",
+   "gegenwart": "Erstklässler hören Hörspiele, sehen Videos und lassen sich vorlesen. Dabei erleben sie Donner, Tierlaute und Stimmen, ohne sich zu fragen, woher sie kommen. In dieser Stunde erzeugen sie solche Geräusche selbst.",
+   "zukunft": "Die Fragen „Wer hat das gemacht, und wozu?“ begleiten Kinder, wenn sie später Nachrichten, Werbung und bearbeitete Fotos einordnen. Außerdem bereitet das gemeinsame Aufnehmen auf Interviews, Hörspiele und Klassenradio vor.",
+   "struktur": "Zwischen Ursache und Gehörtem muss keine feste Verbindung bestehen: Derselbe Klang kann vom Original oder von einem Gegenstand kommen. Was gehört wird, entscheidet, wie man sich fühlt. Wer etwas gemacht hat, hatte dabei eine Absicht.",
+   "zugang": "Hinter dem Tuch ist die Täuschung sinnlich und ohne Worte erfahrbar. Alle Kinder können raten. Die Auflösung weckt die Frage, wie man so etwas selbst machen kann, und führt direkt in die Werkstatt.",
+   "reduktion": "Nur Ton, kein Bild: Schnitt, Kamera und Bildschirmzeit bleiben weg. Statt „Manipulation“ heißt es „gemacht“ und „wozu“. Das ist richtig, weil die Grundfrage nach Hersteller und Zweck dieselbe bleibt, auch wenn die Mittel später komplizierter werden.",
+   "lernaufgabe": "„Macht eine Hörgeschichte, bei der man glaubt, es regnet, stürmt und donnert.“ Die Aufgabe hat ein Ergebnis, das man hören kann. Die Kinder probieren, verwerfen und entscheiden, und erst dieses eigene Herstellen macht die Frage nach echt und gemacht wirklich.",
+   "bildung": "Die Kinder erfahren, dass Medien von Menschen gemacht werden und dass auch sie selbst etwas herstellen können. Sie erleben sich als Macher und nicht nur als Zuhörer und gewinnen die Haltung, freundlich nachzufragen.",
+   "methodik": "Erst hören, dann machen, dann noch einmal hören. Die Gruppen haben je ein Geräusch, damit niemand lange warten muss und bei der Aufnahme alle gebraucht werden. Bildkarten steuern den Ablauf, weil noch niemand liest. Ein fertiges Hörspiel anzuhören wäre ruhiger, zeigte aber nicht, wie es entsteht.",
+   "diff": "Alle erzeugen, spielen ein und sprechen darüber. Basis macht ein Geräusch mit dem vorgegebenen Gegenstand und zeigt bei Werbung und Witz auf zwei Zeichen. Erweitert erfindet ein zweites Geräusch, achtet selbst auf das Stichwort und unterscheidet alle drei Zwecke. Gewählt wird am Tisch nach dem ersten Probieren.",
+   "schwierig": "Alle spielen zugleich: das Handzeichen einüben und jede Gruppe nur nach Karte spielen lassen. Kinder lachen in die Aufnahme: freundlich neu aufnehmen, nicht tadeln. Ein Kind hält das Geräusch für echt: den Gegenstand noch einmal zeigen und hören lassen, ohne bloßzustellen.",
+   "momente": "Beim Einstieg: Rät das Kind aus dem Klang oder aus Erwartung? In der Werkstatt: Verändert es Dauer oder Lautstärke, bis es passt? Beim Anhören: Nennt es den Gegenstand, wenn es vom Regen spricht? Bei den Hörbeispielen: Zeigt es auf die Münze und kann sagen, was verkauft wird?"
+  }
+ },
+ "blaetter": []
+}

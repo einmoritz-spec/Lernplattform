@@ -1,20 +1,20 @@
 {
  "thema": "sachunterricht/obst-gemuese",
  "titel": "Krumm und lecker? Möhren mit allen Sinnen testen",
- "kurz": "Die Kinder schneiden eine krumme und eine gerade Möhre, testen beide mit allen Sinnen und entscheiden selbst.",
+ "kurz": "Die Kinder schneiden eine krumme und eine gerade Möhre, testen beide mit allen Sinnen und prüfen mit geschlossenen Augen ihre Vermutung.",
  "klasse": "1",
  "dauer": 90,
  "funktion": "Erarbeitung",
  "plan": {
-  "grobziel": "Die Sinnesleistungen mit Hilfe von Versuchen wahrnehmen und beschreiben",
+  "grobziel": "Zwei unterschiedlich gewachsene Möhren mit den Sinnen untersuchen und die Beobachtungen vergleichen",
   "grobMeta": {
    "th": [
     "sach",
     "methode"
    ],
    "quelle": {
-    "id": "th15-s-2",
-    "t": "die Sinnesleistungen mit Hilfe von Versuchen wahrnehmen und beschreiben"
+    "id": "th26-s-1",
+    "t": "die Leistungsfähigkeit der menschlichen Sinne anhand von Versuchen erfahren und deren Bedeutung erfassen."
    }
   },
   "kinderziel": "Heute testen wir, ob eine krumme Möhre anders schmeckt als eine gerade.",
@@ -33,8 +33,8 @@
     "ab": "I",
     "diff": {
      "an": true,
-     "basis": "mit zwei Smiley-Karten zum Zeigen",
-     "erw": "mit dem Satz „Ich vermute, dass …, weil …“"
+     "basis": "durch Hochhalten einer Smiley-Karte",
+     "erw": "mit dem Satz „Ich vermute, …, weil …“"
     }
    },
    {
@@ -59,7 +59,7 @@
    {
     "teile": {
      "subj": "Der Schüler",
-     "bed": "beim Sinnetest",
+     "bed": "beim Sinnetest mit den Wortkarten",
      "mass": "mit passenden Sinneswörtern",
      "inhalt": "zwei Möhren",
      "op": "beschreiben"
@@ -71,7 +71,7 @@
     "ab": "II",
     "diff": {
      "an": true,
-     "basis": "mit Wortkarten und Zeigen auf Auge, Nase, Ohr, Hand und Mund",
+     "basis": "durch Ankreuzen „gleich“ oder „anders“ und Zeigen auf eine Wortkarte",
      "erw": "mit zwei Sätzen, die die Möhren vergleichen"
     },
     "quelle": {
@@ -95,14 +95,14 @@
     "ab": "III",
     "diff": {
      "an": true,
-     "basis": "mit dem Satzanfang „Krumme Möhren …“",
-     "erw": "mit einem Vorschlag, was man mit unschönem Obst und Gemüse machen kann"
+     "basis": "mit einem Bild: Was wird aus der krummen Möhre?",
+     "erw": "mit einem Grund aus dem Test und einem Vorschlag zur Verwendung"
     }
    }
   ],
   "phasen": [
    {
-    "phase": "Einstieg",
+    "phase": "Einstieg: Zwei Möhren",
     "min": 10,
     "soz": [
      "kl"
@@ -115,23 +115,29 @@
     "tz": [
      1
     ],
-    "lehrer": "Legt eine gerade und eine krumme Möhre nebeneinander auf ein Tuch und wartet.\nFragt: „Welche würdest du kaufen? Warum?“\nLässt mit Smiley-Karten vermuten: „Schmeckt die krumme Möhre gut oder nicht so gut?“ und zählt die Karten gemeinsam.",
-    "kinder": "Beschreiben die Möhren: „Die ist krumm und hat zwei Beine.“\nWählen eine Möhre und zeigen ihre Vermutung mit der Karte.",
+    "lehrer": "Legt eine gerade und eine krumme Möhre auf ein Tuch und wartet.\nFragt: „Welche würdest du kaufen? Warum?“\nFragt: „Schmeckt die krumme anders?“ und lässt jedes Kind eine Smiley-Karte hochhalten. Hängt die Zahl als Striche an die Tafel.\nSagt das Ziel: „Heute testen wir das mit allen Sinnen.“",
+    "kinder": "Beschreiben die Möhren: „Die ist krumm und hat zwei Beine.“\nWählen eine Möhre und begründen.\nZeigen ihre Vermutung zur krummen Möhre mit der Karte.",
     "medien": [
      {
       "typ": "frei",
-      "name": "eine gerade und eine krumme Möhre, Tuch"
+      "name": "1 gerade und 1 krumme Möhre, 1 Tuch"
      },
      {
-      "typ": "frei",
+      "typ": "karten",
+      "ref": "k1",
       "name": "Smiley-Karten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Fragen und Tafelbild"
      }
     ],
-    "kommentar": "Die Vermutung „Nur Schönes schmeckt“ wird sichtbar, ohne sie zu bewerten. Die Kinder dürfen sie im Versuch selbst prüfen."
+    "kommentar": "Die Kinder legen sich vor dem Probieren fest. Nur so können sie später merken, ob der Test ihre Erwartung bestätigt."
    },
    {
-    "phase": "Hinführung",
-    "min": 12,
+    "phase": "Vormachen: Schneiden und testen",
+    "min": 10,
     "soz": [
      "kl"
     ],
@@ -143,24 +149,29 @@
     "tz": [
      2
     ],
-    "lehrer": "Zeigt das Händewaschen und den Krallengriff: Kralle halten, Messer vor den Fingerknöcheln, Krallenhand wandert zurück.\nLässt die Bewegung mit den Händen in der Luft üben.\nBespricht die Testregeln: leise probieren, nicht „iiih“ sagen, Ergebnis nicht verraten.",
-    "kinder": "Waschen sich die Hände.\nMachen die Kralle mit und wiederholen die Regeln in eigenen Worten.",
+    "lehrer": "Zeigt Händewaschen und den Krallengriff: Die Kralle hält, das Messer schneidet vor den Fingerknöcheln, die Kralle wandert zurück.\nLässt die Bewegung in der Luft mitmachen.\nZeigt nacheinander die fünf Sinneskarten und die drei Testregeln. Fragt: „Was darfst du nicht sagen?“",
+    "kinder": "Waschen sich die Hände.\nMachen die Kralle mit.\nZeigen zu jeder Sinneskarte auf Auge, Nase, Ohr, Finger und Mund und wiederholen die Regeln.",
     "medien": [
      {
       "typ": "frei",
-      "name": "Schneidebrett, Kindermesser, feuchtes Tuch"
+      "name": "Brett, Kindermesser, feuchtes Tuch, Möhre zum Vormachen"
      },
      {
-      "typ": "thema",
-      "ref": "sachunterricht/obst-gemuese?abschnitt=ideen",
-      "name": "Wie kommt die Möhre auf den Teller?"
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Sinne in der Testreihenfolge"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Testregeln"
      }
     ],
-    "kommentar": "Sichere Bewegungen werden vor dem Schneiden geübt, damit niemand erst beim Arbeiten raten muss. Die Regeln schützen Kinder, denen etwas nicht schmeckt."
+    "kommentar": "Griff und Testregeln sind geklärt, bevor Messer und Essen auf dem Tisch liegen. Die Bildkarten ersetzen das Lesen."
    },
    {
-    "phase": "Arbeitsphase",
-    "min": 20,
+    "phase": "Schneiden",
+    "min": 12,
     "soz": [
      "pa"
     ],
@@ -171,28 +182,62 @@
     "tz": [
      2
     ],
-    "lehrer": "Teilt jedem Paar eine geschälte, halbierte gerade und krumme Möhre aus, Brett und Messer. Die Lehrkraft und eine Hilfe schneiden bei sehr harten Stücken selbst.\nBeobachtet die Kralle und erinnert: „Schnittfläche nach unten.“\nLegt die Stifte getrennt auf Teller A (gerade) und Teller B (krumm).",
-    "kinder": "Schneiden mit dem Krallengriff Möhrenstifte.\nLegen die Stücke der geraden Möhre auf Teller A, die der krummen auf Teller B.\nRäumen Brett und Messer weg.",
+    "lehrer": "Teilt jedem Paar Brett, Messer und die Hälften einer geraden und einer krummen Möhre aus, jedes Kind bekommt von jeder eine Hälfte.\nHilft mit einer zweiten erwachsenen Person, besonders bei den krummen Stücken: erst an der Biegung teilen, dann flach auflegen.\nSammelt die Messer ein.",
+    "kinder": "Schneiden mit dem Krallengriff Stifte.\nLegen die gerade Möhre auf Teller A, die krumme auf Teller B.\nGeben die Messer ab.",
     "medien": [
      {
       "typ": "frei",
-      "name": "je Paar: zwei halbierte Möhren, Brett, Kindermesser, Teller A und B"
+      "name": "je Paar 1 gerade und 1 krumme Möhre, halbiert, 2 Bretter, 2 Kindermesser, Teller A und B"
      }
     ],
-    "kommentar": "Das eigene Schneiden macht neugierig auf das Probieren. Halbierte Möhren liegen auf der Schnittfläche sicher und rollen nicht.",
+    "kommentar": "Beim Schneiden sehen die Kinder, dass die krumme Möhre innen aus demselben Orange und Kern besteht. Flach liegende Hälften rollen nicht.",
     "auftrag": [
-     "18 Minuten",
+     "12 Minuten",
      "Schneidet Möhrenstifte mit dem Krallengriff.",
-     "Zu zweit, jedes Kind eine gerade und eine krumme Hälfte",
-     "Krallengriff-Bild an der Tafel, Lehrkraft hilft",
+     "Zu zweit, jedes Kind für seine Stücke",
+     "Vormachen, Erwachsene am Tisch",
      "Fertig, wenn die Stifte auf Teller A und B liegen.",
-     "Zeigt der Lehrkraft eure Kralle.",
+     "Zeig deinem Partnerkind die Kralle.",
      "Möhren schneiden"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Schneidet die längere, gerade liegende Hälfte zuerst. Eine erwachsene Person führt bei Bedarf die Hand."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Schneidet beide Hälften selbst und verteilt danach die feuchten Tücher."
+     }
     ]
    },
    {
-    "phase": "Versuch",
-    "min": 23,
+    "phase": "Bewegungspause: Sinne-Turnen",
+    "min": 5,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Bewegungspause"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Ruft einen Sinn: „sehen“ (Fernglas), „riechen“ (schnuppern), „hören“ (Hand ans Ohr), „fühlen“ (Finger reiben), „schmecken“ (Bauch streicheln). Wird schneller.",
+    "kinder": "Machen die passende Bewegung und sprechen den Sinn mit.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Sinne in der Testreihenfolge"
+     }
+    ],
+    "kommentar": "Die Reihenfolge des Tests wird in Bewegung wiederholt, dann braucht sie beim Probieren niemand zu lesen."
+   },
+   {
+    "phase": "Sinnetest",
+    "min": 12,
     "soz": [
      "pa"
     ],
@@ -204,65 +249,150 @@
     "tz": [
      3
     ],
-    "lehrer": "Verteilt das Forscherblatt und liest die Sinne vor.\nLeitet in Ruhe an: erst sehen, riechen, beim Abbeißen hören, fühlen, zum Schluss schmecken. Zuletzt probiert das Partnerkind mit geschlossenen Augen.\nFragt: „Merkst du einen Unterschied?“",
-    "kinder": "Testen Möhre A und B nacheinander mit den Sinnen.\nMalen oder schreiben ein Wort in jedes Feld und raten beim Blindtest: A oder B?",
+    "lehrer": "Verteilt das Blatt und zeigt auf die Zeile 1. Gibt jeden Sinn einzeln an: ansehen, riechen, abbeißen und hören, fühlen, schmecken.\nFragt nach jedem Sinn: „Gleich oder anders?“\nLegt die Wortkarten aus und fragt: „Welches Wort passt?“",
+    "kinder": "Testen A und B nacheinander.\nSagen dem Partnerkind, was sie merken, und kreuzen „gleich“ oder „anders“ an.\nZeigen auf eine Wortkarte.",
     "medien": [
      {
       "typ": "blatt",
       "ref": "b1"
      },
      {
-      "typ": "frei",
-      "name": "Augenbinde oder Augen zu"
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Wortkarten Sinne"
      },
      {
       "typ": "frei",
-      "name": "Wortkarten: knackig, saftig, süß, hart, weich, rau, glatt"
+      "name": "Teller A und B"
      }
     ],
-    "kommentar": "Die feste Reihenfolge hilft, mit allen Sinnen zu beobachten. Beim Blindtest zählt der Geschmack, nicht das Aussehen.",
+    "kommentar": "Ein Sinn nach dem anderen verhindert, dass nur der Geschmack zählt. Das Kreuz hält auch bei Kindern etwas fest, die noch nicht schreiben.",
     "auftrag": [
-     "20 Minuten",
+     "12 Minuten",
      "Testet beide Möhren mit allen Sinnen.",
      "Zu zweit",
-     "Wortkarten, Bilder von Auge, Nase, Ohr, Hand und Mund",
-     "Fertig, wenn in jedem Feld etwas steht.",
-     "Sagt eurem Partner ein Wort zu Möhre B.",
-     "Sinnetest auf dem Forscherblatt"
+     "Sinneskarten an der Tafel, Wortkarten",
+     "Fertig, wenn jede Zeile ein Kreuz hat.",
+     "Sag deinem Partnerkind ein Wort zu Möhre B.",
+     "Sinnetest auf dem Blatt"
+    ]
+   },
+   {
+    "phase": "Ratespiel mit geschlossenen Augen",
+    "min": 10,
+    "soz": [
+     "pa",
+     "kl"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Versuch",
+     "Lernspiel"
+    ],
+    "tz": [
+     3,
+     1
+    ],
+    "lehrer": "Erklärt: „Du machst die Augen zu. Dein Partnerkind gibt dir einen Stift. Rate: gerade oder krumm?“\nLässt jedes Kind zweimal raten.\nFragt jedes Paar nach richtig und falsch und macht Striche.\nFragt: „Kann man krumm schmecken?“",
+    "kinder": "Raten mit geschlossenen Augen und tauschen.\nHeben die Hand für richtig oder falsch.\nVergleichen die Striche: Liegen beide Reihen nah beieinander, hat man die Form kaum geschmeckt.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Möhrenstifte auf Teller A und B"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Strichliste"
+     }
+    ],
+    "kommentar": "Ohne Augen kann das Aussehen nicht mehr mitentscheiden. Die Striche zeigen der ganzen Klasse, wie oft richtig geraten wurde.",
+    "auftrag": [
+     "10 Minuten",
+     "Rate mit geschlossenen Augen.",
+     "Zu zweit, abwechselnd",
+     "Vormachen mit einem Kind",
+     "Fertig, wenn jedes Kind zweimal geraten hat.",
+     "Partnerkind sagt richtig oder falsch.",
+     "Ratespiel"
     ]
    },
    {
     "phase": "Sicherung",
-    "min": 15,
+    "min": 12,
     "soz": [
      "kl"
     ],
     "ort": "Halbkreis",
     "methoden": [
-     "Präsentation",
-     "Tafelbild entwickeln"
+     "Tafelbild entwickeln",
+     "Unterrichtsgespräch"
     ],
     "tz": [
      3,
      4
     ],
-    "lehrer": "Zeigt das Tafelbild mit zwei Möhren und sammelt die Sinneswörter.\nFragt: „Was hast du beim Blindtest geschmeckt?“ und lässt die Vermutung vom Anfang vergleichen.\nEntwickelt den Merksatz: „Krumm oder gerade: Beide Möhren kann man essen.“\nFragt: „Was machen wir mit Obst und Gemüse, das nicht schön aussieht?“",
-    "kinder": "Nennen Sinneswörter und vergleichen mit ihrer Vermutung.\nSchlagen vor: Suppe, Saft, Obstsalat, Apfelmus.\nLegen die Smiley-Karte erneut.",
+    "lehrer": "Zeigt das Tafelbild und sammelt Sinneswörter zu A und B.\nHält die Striche vom Einstieg neben die vom Ratespiel: „Was habt ihr gedacht? Was habt ihr gemerkt?“\nEntwickelt den Merksatz: „Krumm oder gerade: Beide Möhren kann man essen.“",
+    "kinder": "Nennen Wörter und zeigen die Karte.\nVergleichen Vermutung und Ergebnis.\nSprechen den Merksatz mit Gesten nach.",
     "medien": [
      {
-      "typ": "frei",
-      "name": "Tafelbild mit zwei Möhren"
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Tafelbild"
      },
      {
-      "typ": "frei",
-      "name": "Smiley-Karten"
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Wortkarten Sinne"
      }
     ],
-    "kommentar": "Falls Kinder Unterschiede schmecken, wird das ehrlich besprochen: Sorten und Frische machen Geschmack aus, die krumme Form nicht. Unschönes Obst und Gemüse ist gut verwendbar."
+    "kommentar": "Schmecken Kinder einen Unterschied, wird er ernst genommen: Er kann von Sorte, Alter oder Frische kommen. Die Form allein macht eine Möhre nicht schlecht."
+   },
+   {
+    "phase": "Aus krumm wird lecker",
+    "min": 11,
+    "soz": [
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Fragt: „Im Laden fehlt die krumme Möhre oft. Was kann man aus ihr machen?“\nSammelt Ideen und erzählt, dass krumme Möhren oft zu Saft oder Tierfutter werden.\nLässt jedes Kind seine Idee in den Kasten auf dem Blatt malen.",
+    "kinder": "Schlagen vor: Suppe, Saft, Salat.\nMalen ihre Idee und erzählen sie dem Nachbarkind mit „weil“.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     }
+    ],
+    "kommentar": "Jedes Kind wendet das Ergebnis des Tests auf eine Entscheidung an und zeigt sie in einem eigenen Bild.",
+    "auftrag": [
+     "11 Minuten",
+     "Male, was aus der krummen Möhre wird.",
+     "Allein, dann mit dem Nachbarkind",
+     "Ideen an der Tafel",
+     "Fertig, wenn dein Bild gemalt ist.",
+     "Nachbarkind hört deine Idee.",
+     "Aufgabe 2 auf dem Blatt"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Malt ein Gericht und sagt das Wort dazu."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Malt, schreibt den Satz „Möhre B ist …“ und begründet mit dem Ratespiel."
+     }
+    ]
    },
    {
     "phase": "Reflexion",
-    "min": 10,
+    "min": 8,
     "soz": [
      "kl"
     ],
@@ -274,19 +404,19 @@
     "tz": [
      4
     ],
-    "lehrer": "Fragt: „Würdest du die krumme Möhre jetzt kaufen? Warum?“\nLässt mit dem Daumen zeigen: „Ich habe mit allen Sinnen getestet.“\nGibt die übrigen Möhrenstifte als Pausensnack mit.",
-    "kinder": "Begründen ihre Entscheidung mit eigenen Worten.\nSchätzen sich ein und räumen auf.",
+    "lehrer": "Fragt: „Würdest du die krumme Möhre jetzt kaufen? Warum?“\nLässt mit dem Daumen zeigen: „Ich habe mit allen Sinnen getestet.“\nStellt die übrigen Stifte für die Pause bereit.",
+    "kinder": "Begründen ihre Entscheidung. Auch „nein“ ist erlaubt, wenn ein Grund folgt.\nSchätzen sich ein und räumen auf.",
     "medien": [
      {
       "typ": "frei",
       "name": "übrige Möhrenstifte"
      }
     ],
-    "kommentar": "Jede Entscheidung ist erlaubt, wenn sie begründet wird. Wer nicht möchte, muss die Möhre nicht essen."
+    "kommentar": "Die Frage vom Anfang wird noch einmal gestellt, so merkt jedes Kind, ob sich seine Meinung geändert hat."
    }
   ],
-  "material": "Je Paar: eine gerade und eine krumme Möhre (vorher gewaschen, geschält, halbiert), Brett, Kindermesser, feuchtes Tuch, zwei Teller\nEin Tuch für den Einstieg, Tafelbild mit zwei Möhren, Smiley-Karten, Wortkarten, Bild zum Krallengriff, Forscherblatt, Augenbinde oder Augen schließen\nEinige Tage vorher: Elternbrief mit Abfrage zu Allergien und der Bitte, Möhren mitzubringen.",
-  "notizen": "Didaktischer Schwerpunkt\n– Kern: Ob eine Möhre schmeckt, prüfe ich mit den Sinnen und nicht am Aussehen. Frühstück und Saison sind Themen anderer Stunden.\n– Niemand muss probieren, niemand wird für Geschmack bewertet.\n\nDifferenzierung\n– Basis: Smiley-Karten, Zeigen auf die Sinne, Malen statt Schreiben, Aufgabe mit einem Stern.\n– Erweitert: Möhren im Vergleich beschreiben und überlegen, was mit unschönem Gemüse passieren kann.\n– Sprache: Sinneswörter mit Bild an der Tafel.\n\nSicherheit\n– Allergien vorher abfragen [[mfj 8]], Hände waschen [[mot mot:4]].\n– Krallengriff vorher üben, scharfe und stumpfe Messer sind beide gefährlich, die Lehrkraft prüft die Messer [[mot 2]] [[sas 13]].\n– Bei hartem Gemüse helfen Erwachsene.\n\nWenn die Zeit knapp wird\n– Möhren vorher schneiden und direkt testen, den Merksatz in der nächsten Stunde abschreiben.",
+  "material": "Je Paar: 1 gerade und 1 krumme Möhre, 2 Bretter, 2 Kindermesser, feuchtes Tuch, Teller A und B\n2 Möhren und 1 Tuch für den Einstieg, 6 Stoffbeutel mit je 2 Möhren für die Reserve",
+  "notizen": "Plan B\n– Zeit knapp: Möhren vorschneiden, das Malen entfällt, die Ideen werden mündlich gesammelt.\n– Keine krummen Möhren zu bekommen: verschieden dicke oder kleine Möhren vergleichen.\nErwartetes Ergebnis\n– Sehen: anders. Riechen, Hören, Fühlen im Mund und Schmecken: meist gleich. Beim Ratespiel liegen richtig und falsch oft nah beieinander. Anderes Ergebnis offen besprechen.\nSicherheit\n– Allergien vorher klären, Hände waschen. Messer nur beim Schneiden, danach einsammeln, Erwachsene helfen bei harten Stücken.\n– Dünne Stifte, gegessen wird im Sitzen. Mit geschlossenen Augen nimmt das Kind den Stift selbst in die Hand.\n– Niemand muss probieren.",
   "sachanalyse": "Unperfekt heißt nicht schlechter\n– Krumme Möhren, kleine Äpfel und lustig gewachsene Kartoffeln sind genauso lecker und wertvoll wie Ware der Handelsklasse I [[oss 1]]\n– Fast alle Früchte im Geschäft haben Handelsklasse I, dadurch wird geschmacklich gute Ware entsorgt oder weiterverarbeitet [[oss 1]]\n– Krumme oder „beinige“ Möhren kommen kaum in den Handel und werden meist zu Tierfutter oder Saft [[mot 3]]\n– Unperfektes Obst ohne Faulstellen lässt sich zum Beispiel zu Apfelmus oder Obstsalat verarbeiten [[oss 1]]\n\nMöhren\n– Es gibt weiße, gelbe und violette Sorten, bei uns sind orange Möhren am häufigsten [[mot 3]]\n\nMit allen Sinnen testen\n– Beim Probieren werden die Sinne nacheinander angeleitet: sehen, riechen, hören, fühlen, schmecken, beim blinden Probieren kommt das Sehen zuletzt [[mog 6]] [[sas 12–15]]\n– Kinder beschreiben ihre Eindrücke zum Beispiel als süßlich, weich, fest, knackig oder saftig [[mog 6]] [[sas 12–15]]\n\nSicher schneiden\n– Eine Hand formt eine Kralle, die andere schneidet deutlich vor den Fingerknöcheln [[mot 2]] [[sas 13]]",
   "lernvoraussetzungen": "Die Kinder kennen Möhren vom Essen. Mit Messern haben sie unterschiedlich viel Erfahrung. Lesen und Schreiben sind am Anfang der Schulzeit sehr verschieden weit, deshalb darf gemalt werden.",
   "lv": {
@@ -353,8 +483,200 @@
   "ziele": [
    "Der Schüler kann vor dem Probieren mit einer Smiley-Karte eine Vermutung zum Geschmack der krummen Möhre äußern.",
    "Der Schüler kann mit dem Krallengriff sicher eine halbe Möhre in Stifte schneiden.",
-   "Der Schüler kann beim Sinnetest mit passenden Sinneswörtern zwei Möhren beschreiben.",
+   "Der Schüler kann beim Sinnetest mit den Wortkarten mit passenden Sinneswörtern zwei Möhren beschreiben.",
    "Der Schüler kann nach dem Test mit eigenen Worten begründen, warum eine krumme Möhre nicht in den Müll muss."
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Smiley-Karten",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 24,
+    "liste": [
+     {
+      "v": "gut",
+      "r": "",
+      "bild": "zeichen:gut"
+     },
+     {
+      "v": "nicht so gut",
+      "r": "",
+      "bild": "zeichen:schlecht"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Sinne in der Testreihenfolge",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "1 sehen",
+      "r": "",
+      "bild": "zeichen:schauen"
+     },
+     {
+      "v": "2 riechen",
+      "r": "",
+      "bild": "zeichen:riechen"
+     },
+     {
+      "v": "3 hören",
+      "r": "",
+      "bild": "zeichen:hoeren"
+     },
+     {
+      "v": "4 fühlen",
+      "r": "",
+      "bild": "zeichen:fuehlen"
+     },
+     {
+      "v": "5 schmecken",
+      "r": "",
+      "bild": "zeichen:schmecken"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Testregeln",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "leise probieren",
+      "r": "",
+      "bild": "zeichen:leise"
+     },
+     {
+      "v": "nichts verraten",
+      "r": "",
+      "bild": "zeichen:warten"
+     },
+     {
+      "v": "nicht „iiih“ sagen",
+      "r": "",
+      "bild": "zeichen:nein"
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Wortkarten Sinne",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 7,
+    "liste": [
+     {
+      "v": "knackig",
+      "r": "",
+      "bild": "zeichen:hoeren"
+     },
+     {
+      "v": "saftig",
+      "r": "",
+      "bild": "zeichen:wasser"
+     },
+     {
+      "v": "süß",
+      "r": "",
+      "bild": "zeichen:schmecken"
+     },
+     {
+      "v": "hart",
+      "r": "",
+      "bild": "zeichen:stein"
+     },
+     {
+      "v": "weich",
+      "r": "",
+      "bild": "zeichen:fuehlen"
+     },
+     {
+      "v": "rau",
+      "r": "",
+      "bild": "zeichen:fuehlen"
+     },
+     {
+      "v": "glatt",
+      "r": "",
+      "bild": "zeichen:fuehlen"
+     }
+    ]
+   },
+   {
+    "id": "k5",
+    "name": "Vorlesen, Tafelbild und Strichliste",
+    "art": "text",
+    "text": "Frage zum Einstieg: „Welche Möhre würdest du kaufen? Warum?“\nVermutung: „Schmeckt die krumme Möhre anders?“\n\nTafelbild:\n          gerade (A)        krumm (B)\n          Zeichnung         Zeichnung\n          Sinneswörter      Sinneswörter\n\nRatespiel mit geschlossenen Augen:   richtig  ||||     falsch  ||||\n\nMerksatz: Krumm oder gerade: Beide Möhren kann man essen."
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Möhrenfühlsack",
+   "min": 6,
+   "soz": [
+    "ga"
+   ],
+   "ort": "Tischgruppen",
+   "methoden": [
+    "Erkunden"
+   ],
+   "tz": [
+    3
+   ],
+   "lehrer": "Legt in jeden Stoffbeutel eine ganze gerade und eine ganze krumme Möhre.\nSagt: „Fühle, ohne zu schauen. Welche holst du heraus? Sag vorher ein Fühlwort.“",
+   "kinder": "Fühlen nacheinander, sagen „krumm“, „rau“, „dick“ und ziehen die Möhre zur Kontrolle heraus.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "6 Stoffbeutel mit je 2 ganzen Möhren"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn die Gruppen früh fertig sind. Beim Fühlen erkennt man die Form sofort, beim Schmecken kaum: Das macht deutlich, dass jeder Sinn etwas anderes prüft. Für das Ziel ist es nicht nötig."
+  },
+  "dida": {
+   "exemplar": "Die krumme Möhre steht für Obst und Gemüse, das anders aussieht als im Laden gewohnt. Was die Kinder an ihr tun, nämlich erst prüfen und dann urteilen, lässt sich auf den fleckigen Apfel oder die kleine Kartoffel übertragen.",
+   "gegenwart": "Erstklässler kennen Möhren aus der Brotdose und entscheiden bei Essen leicht schon mit den Augen. Die Stunde gibt ihnen eine Lage, in der sie mit dem Urteil warten, bis sie probiert haben.",
+   "zukunft": "Vermuten, mit den Sinnen prüfen und vergleichen ist die Form, in der später Versuche geplant werden. Die Frage, warum gute Ware aussortiert wird, kehrt beim Einkaufen und beim Thema Wegwerfen wieder.",
+   "struktur": "Aussehen und Geschmack sind zwei verschiedene Eigenschaften. Jeder Sinn liefert eigene Auskünfte: Die Augen sehen die Form sofort, die Zunge kaum. Erst wenn die Augen ausgeschaltet sind, zeigt sich, was der Mund allein unterscheiden kann.",
+   "zugang": "Zwei Möhren nebeneinander lösen ohne ein Wort die Frage aus, welche man nehmen würde. Selbst geschnitten und mit geschlossenen Augen probiert, wird aus der Meinung eine Frage, die jedes Kind an sich selbst prüfen kann.",
+   "bildung": "Die Kinder erfahren, dass man eine Behauptung über Lebensmittel nachprüfen kann und dass die eigenen Augen das Urteil mitbestimmen. Sie erleben sich als Menschen, deren Beobachtung zählt und die ihre Meinung ändern dürfen.",
+   "reduktion": "Verglichen wird nur die Form, deshalb sollen beide Möhren aus derselben Sorte und gleich frisch sein. Farbsorten, Anbau und Handelsklassen bleiben weg. Das Ratespiel ist kein strenger Test, zeigt aber richtig, dass man die Form kaum schmecken kann.",
+   "lernaufgabe": "„Schmeckt die krumme Möhre anders? Teste mit allen Sinnen und rate dann mit geschlossenen Augen.“ Die Frage kommt aus der Wahl im Einstieg, die Kinder stellen die Proben selbst her und beantworten sie mit ihrem Mund.",
+   "methodik": "Die Vermutung kommt vor dem Messer, weil sie nach dem ersten Bissen nicht mehr ehrlich wäre. Die Kinder schneiden selbst, sonst bliebe die Möhre ein Vorführstück. Kreuze statt Sätze halten die Ergebnisse ohne Schreibhürde fest. Das Ratespiel folgt nach dem offenen Test, weil erst dann klar ist, was die Augen beigetragen haben.",
+   "diff": "Alle vermuten, schneiden, testen und raten. Basis: Smiley zeigen, Kreuze setzen, auf Wortkarten zeigen, Idee malen. Erweitert: Vermutung mit „weil“, zwei Vergleichssätze, Satz „Möhre B ist …“. Die Lehrkraft entscheidet beim Sinnetest: Wer beim zweiten Sinn schon mit Worten vergleicht, bekommt den Schreibauftrag.",
+   "schwierig": "Ein Kind ruft „Die krumme ist eklig“: an die Regel erinnern und fragen, mit welchem Sinn es das geprüft hat. Jemand will nicht probieren: sehen, riechen, hören und fühlen genügen, beim Ratespiel führt das Kind die Strichliste. Die krumme Möhre schmeckt wirklich anders: gemeinsam nach Frische und Sorte fragen und nichts wegreden.",
+   "momente": "Beim Vermuten: Zeigt das Kind seine eigene Karte oder schaut es erst zum Nachbarn? Beim Sinnetest: Trennt es, was es sieht, von dem, was es schmeckt? In der Reflexion: Nennt es als Grund etwas aus dem Test oder nur das Aussehen?"
+  },
+  "vorher": [
+   {
+    "t": "Eltern nach Allergien und Unverträglichkeiten fragen und um je eine Möhre bitten",
+    "tage": 7
+   },
+   {
+    "t": "Je Paar eine gerade und eine krumme Möhre derselben Sorte besorgen",
+    "tage": 2
+   },
+   {
+    "t": "Zweite erwachsene Person für das Schneiden anfragen",
+    "tage": 7
+   },
+   {
+    "t": "Karten drucken und schneiden, Arbeitsblatt kopieren",
+    "tage": 1
+   },
+   {
+    "t": "Möhren waschen, schälen und längs halbieren",
+    "tage": 0
+   }
   ]
  },
  "blaetter": [
@@ -364,11 +686,12 @@
    "s": {
     "titel": "Mein Möhren-Test",
     "groesse": 16,
-    "lin": "2"
+    "lin": "1",
+    "klasse": "1"
    },
    "bs": [
     {
-     "anw": "Teste Möhre A und Möhre B. Male oder schreibe in jedes Feld.",
+     "anw": "Teste A und B. Kreuze an.",
      "loesung": "",
      "niveau": 1,
      "z": 0,
@@ -378,32 +701,32 @@
     {
      "zellen": [
       [
-       "Sinn",
-       "Möhre A",
-       "Möhre B"
+       "",
+       "gleich",
+       "anders"
       ],
       [
-       "sehen",
+       "1 sehen",
        "",
        ""
       ],
       [
-       "riechen",
+       "2 riechen",
        "",
        ""
       ],
       [
-       "hören",
+       "3 hören",
        "",
        ""
       ],
       [
-       "fühlen",
+       "4 fühlen",
        "",
        ""
       ],
       [
-       "schmecken",
+       "5 schmecken",
        "",
        ""
       ]
@@ -411,8 +734,8 @@
      "zl": 6,
      "sp": 3,
      "kopf": true,
-     "zh": 16,
-     "align": "links",
+     "zh": 14,
+     "align": "mitte",
      "breiten": "gleich",
      "linien": "alle",
      "farbe": "grau",
@@ -420,25 +743,34 @@
      "kopfSp": true
     },
     {
-     "titel": "Wörter",
-     "text": "knackig · saftig · süß · hart · weich · rau · glatt",
-     "stil": "tipp",
-     "align": "links",
-     "typ": "kasten"
-    },
-    {
-     "anw": "Möhre B ist …",
-     "loesung": "zum Beispiel: süß und knackig",
-     "niveau": 2,
-     "z": 1,
+     "anw": "Was wird aus der krummen Möhre? Male.",
+     "loesung": "Zum Beispiel: Suppe, Saft oder Salat.",
+     "niveau": 1,
+     "z": 0,
      "lin": "",
      "typ": "aufgabe"
     },
     {
-     "anw": "Darf die krumme Möhre in den Müll? Warum?",
-     "loesung": "Nein. Sie schmeckt auch und man kann sie essen.",
+     "zellen": [
+      [
+       ""
+      ]
+     ],
+     "zl": 1,
+     "sp": 1,
+     "kopf": false,
+     "zh": 45,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Möhre B ist …",
+     "loesung": "zum Beispiel: süß und hart",
      "niveau": 3,
-     "z": 2,
+     "z": 1,
      "lin": "",
      "typ": "aufgabe"
     }

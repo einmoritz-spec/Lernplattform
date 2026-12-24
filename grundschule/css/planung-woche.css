@@ -183,7 +183,7 @@
 .pl-rumpf.nav-zu{grid-template-columns:minmax(0,1fr)}
 .pl-rumpf.nav-zu .pl-nav{display:none}
 .pl-nav{position:sticky;top:calc(var(--kopf-h,100px) + 12px);display:flex;flex-direction:column;gap:1px;margin-left:-10px}
-.pl-nav a{display:flex;align-items:center;gap:9px;padding:7px 10px;border-radius:10px;font-weight:700;font-size:14px;color:#3b4250;text-decoration:none}
+.pl-nav a{display:flex;align-items:center;gap:9px;padding:7px 10px;border-radius:10px;font-weight:700;font-size:14px;color:color-mix(in srgb,var(--tinte) 82%,transparent);text-decoration:none}
 .pl-nav a:hover{background:color-mix(in srgb,var(--flaeche) 70%,transparent)}
 .pl-nav a.an{background:var(--karte);box-shadow:var(--schatten);color:var(--akzent)}
 .pl-nav a:first-of-type{padding-right:34px}
@@ -250,7 +250,7 @@ body.ph-auf{overflow:hidden}
 .ph-dann svg{width:34px;height:34px;transform:rotate(180deg);color:var(--hell)}
 .ph-ort{font-size:clamp(16px,1.6vw,22px);font-weight:700;color:var(--grau)}
 .ph-mat{display:flex;flex-wrap:wrap;gap:8px;justify-content:center}
-.ph-mat span{background:var(--karte);box-shadow:var(--schatten);border-radius:10px;padding:6px 14px;font-weight:800;font-size:clamp(14px,1.4vw,19px)}
+.ph-mat span,.ph-mat button{border:0;color:inherit;font-family:inherit;background:var(--karte);box-shadow:var(--schatten);border-radius:10px;padding:6px 14px;font-weight:800;font-size:clamp(14px,1.4vw,19px)}
 .ph-pfeil{border:0;background:var(--karte);box-shadow:var(--schatten);width:56px;height:56px;border-radius:50%;display:grid;place-items:center;color:var(--tinte);cursor:pointer;flex:none}
 .ph-pfeil svg{width:26px;height:26px}
 .ph-pfeil.rechts svg{transform:rotate(180deg)}
@@ -371,3 +371,4 @@ body.ph-auf{overflow:hidden}
 .pw-stufen.misch button[data-s].an{box-shadow:none;background:color-mix(in srgb,var(--akzent) 14%,var(--karte))}
 .pw-stufen.misch button[data-s].anl{border-top-left-radius:0;border-bottom-left-radius:0;margin-left:-2px;padding-left:13px}
 .pw-stufen.misch button[data-s].anr{border-top-right-radius:0;border-bottom-right-radius:0}
+.ph-mat button{cursor:pointer;color:var(--f)}

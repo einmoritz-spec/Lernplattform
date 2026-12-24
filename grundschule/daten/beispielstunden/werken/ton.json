@@ -145,20 +145,17 @@
     "tz": [
      1
     ],
-    "lehrer": "Lässt reihum in einen Stoffbeutel greifen, in dem ein Klumpen Ton in einer offenen Tüte liegt: „Fühle, aber verrate nichts.“\nFragt: „Wie fühlt es sich an? Sage nur ein Wort.“ Hängt Wortkarten weich, kühl, feucht, schwer dazu.\nDeckt den Ton auf, zeigt daneben eine gebrannte Schale und sagt: „Aus so einem Klumpen wurde diese Schale. Heute formt jeder eine eigene.“",
+    "lehrer": "Gibt vier Stoffbeutel gleichzeitig in den Kreis, in jedem liegt ein Klumpen Ton in einer offenen Tüte: „Fühle, aber verrate nichts.“\nFragt: „Wie fühlt es sich an? Sage nur ein Wort.“ Legt die Wortkarten weich, kühl, feucht, schwer in die Mitte.\nDeckt den Ton auf, zeigt daneben eine gebrannte Schale und sagt: „Aus so einem Klumpen wurde diese Schale. Heute formt jedes Kind eine eigene.“",
     "kinder": "Fühlen mit geschlossenen Augen.\nNennen Wörter wie weich, kalt, nass, glitschig.\nVermuten den Stoff und vergleichen Klumpen und Schale.",
     "medien": [
      {
       "typ": "frei",
-      "name": "Stoffbeutel mit Ton in offener Tüte"
+      "name": "4 Stoffbeutel mit Ton in offener Tüte, 1 gebrannte Tonschale"
      },
      {
-      "typ": "frei",
-      "name": "gebrannte Tonschale"
-     },
-     {
-      "typ": "frei",
-      "name": "Wortkarten mit Bild"
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Fühlwörter"
      }
     ],
     "kommentar": "Ton wird zuerst mit den Händen erlebt, nicht erklärt. Die gebrannte Schale gibt ein klares Ziel, ohne die Form bis ins Kleinste vorzugeben."
@@ -179,7 +176,7 @@
      1,
      3
     ],
-    "lehrer": "Gibt jedem Kind einen kleinen Klumpen: „Drücke, rolle, klopfe. Was kann der Ton?“\nGibt schnellen Kindern ein angetrocknetes Stück zum Vergleichen.\nStoppt nach fünf Minuten und drückt selbst einen Klumpen mit trockenen Händen auf einmal breit, sodass er am Rand reißt.\nFormt daneben mit feuchten Fingern in kleinen Schritten und fragt: „Was habe ich anders gemacht?“\nZeigt das Bild mit den Schalen A und B.",
+    "lehrer": "Gibt jedem Kind einen kleinen Probierklumpen: „Drücke, rolle, klopfe. Was kann der Ton?“\nGibt schnellen Kindern ein angetrocknetes Stück zum Vergleichen.\nStoppt nach fünf Minuten und drückt selbst einen Klumpen mit trockenen Händen auf einmal breit, sodass er am Rand reißt.\nDrückt daneben mit feuchten Fingern in kleinen Schritten und fragt: „Was habe ich anders gemacht?“\nZeigt auf dem Blatt die Schalen A und B und lässt die bessere einkreisen.",
     "kinder": "Probieren frei aus und sagen, was geht: rollen, platt drücken, Löcher bohren, wieder zusammenkneten.\nBeschreiben: „Der eine hat Risse.“\nErklären: „Langsam drücken und nasse Finger, dann bricht er nicht.“\nZeigen auf die bessere Schale und begründen die Wahl.",
     "medien": [
      {
@@ -188,15 +185,30 @@
      },
      {
       "typ": "frei",
-      "name": "je Kind ein kleiner Klumpen Ton auf einer Unterlage, ein Schälchen Wasser für zwei Kinder"
+      "name": "je Kind 1 Probierklumpen und 1 Unterlage, je Paar 1 Wasserschälchen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Fühlwörter"
      },
      {
       "typ": "werkz",
       "ref": "laut",
-      "name": "Lautstärke-Ampel"
+      "name": "Lautstärke"
      }
     ],
-    "kommentar": "Freies Erproben stillt zuerst die Neugier. Der sichtbare Riss zeigt dann, warum es kleine Schritte braucht: Bei starker Verformung auf einmal wird der Werkstoff rissig [[dgk 11]]."
+    "kommentar": "Erst darf alles ausprobiert werden, damit die Neugier auf den Werkstoff gestillt ist. Der Riss vor den Augen der Kinder liefert dann den Grund, warum es gleich kleine Schritte braucht.",
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Probiert mit dem frischen Klumpen und wählt zu jedem Versuch eine Wortkarte."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Vergleicht frischen und angetrockneten Ton und sagt, was mit dem trockenen nicht mehr geht."
+     }
+    ]
    },
    {
     "phase": "Planungsphase",
@@ -212,20 +224,25 @@
     "tz": [
      2
     ],
-    "lehrer": "Macht die vier Schritte langsam vor und lässt die Kinder in der Luft mitmachen.\nHängt die vier Bilder an die Tafel und fragt: „Was kommt zuerst? Was danach?“\nZeigt den Platz: Unterlage, Ton, Wasser, Tuch. Essen und Trinken stehen weg.",
-    "kinder": "Machen die Bewegungen mit: rollen, Daumen rein, drücken und drehen, streichen.\nOrdnen die Bilder und sprechen zu jedem ein Wort.\nRichten den Platz ein.",
+    "lehrer": "Macht die vier Schritte langsam am eigenen Ton vor und lässt die Kinder in der Luft mitmachen.\nZeigt das Bild mit den vier Schritten auf dem Blatt groß und fragt: „Was kommt zuerst? Was danach?“\nZeigt den Platz: Unterlage, Ton, Wasser, Tuch. Essen und Trinken stehen weg.",
+    "kinder": "Machen die Bewegungen mit: rollen, Daumen rein, drücken und drehen, streichen.\nSprechen zu jedem Bild ein Wort.\nRichten den Platz ein.",
     "medien": [
      {
       "typ": "blatt",
       "ref": "b1"
      },
      {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Tafelbild"
+     },
+     {
       "typ": "werkz",
       "ref": "ablauf",
-      "name": "Ablauf: rollen, Daumen rein, drücken und drehen, glatt streichen"
+      "name": "Ablauf"
      }
     ],
-    "kommentar": "Wer eine Bewegung gleich mitmacht, merkt sie sich leichter. Die Bilder bleiben als Gedächtnisstütze an der Tafel."
+    "kommentar": "Wer eine Bewegung sofort mitmacht, hat sie beim eigenen Klumpen schon einmal ausgeführt. Die vier Bilder bleiben als Gedächtnisstütze sichtbar."
    },
    {
     "phase": "Arbeitsphase",
@@ -242,7 +259,7 @@
      2,
      3
     ],
-    "lehrer": "Teilt jedem Kind eine Portion Ton aus, etwa so groß wie eine Orange.\nGeht herum, fragt: „Ist deine Wand überall gleich dick? Spürst du eine dünne Stelle?“\nZeigt bei Bedarf den Griff am eigenen Klumpen, nicht am Werk des Kindes.\nHilft bei Rissen: mit feuchtem Finger zustreichen oder neu zur Kugel formen.\nGibt schnellen Kindern ein Stäbchen für ein Muster und ritzt mit jedem Kind den Namen in den Boden.",
+    "lehrer": "Teilt jedem Kind eine Portion Ton aus.\nGeht herum, fragt: „Ist deine Wand überall gleich dick? Spürst du eine dünne Stelle?“\nZeigt bei Bedarf den Griff am eigenen Klumpen, nicht am Werk des Kindes.\nHilft bei Rissen: mit feuchtem Finger zustreichen oder neu zur Kugel formen.\nGibt schnellen Kindern ein Modellierholz für ein Muster und ritzt mit jedem Kind das Namenszeichen in den Boden.",
     "kinder": "Rollen eine Kugel, drücken den Daumen in die Mitte und weiten die Schale Stück für Stück.\nBefeuchten die Finger, wenn der Ton trocken wird.\nStreichen die Oberfläche glatt und prüfen den Rand mit den Fingern.\nSchnelle Kinder drücken ein Muster ein.",
     "medien": [
      {
@@ -251,12 +268,12 @@
      },
      {
       "typ": "frei",
-      "name": "je Kind eine Portion Ton, Unterlage, Wasserschälchen, Schwämmchen, Modellierstäbchen"
+      "name": "je Kind 1 Portion Ton, 1 Unterlage, 1 Modellierholz, je Paar Wasserschälchen und Schwämmchen"
      },
      {
       "typ": "thema",
       "ref": "werken/ton?abschnitt=ideen",
-      "name": "Ideen zum Werken mit Ton"
+      "name": "Ideen mit Ton"
      },
      {
       "typ": "werkz",
@@ -264,15 +281,25 @@
       "name": "Timer"
      }
     ],
-    "kommentar": "Jedes Kind arbeitet an seiner eigenen Schale. Die lange, ruhige Arbeitszeit erlaubt, einen misslungenen Versuch neu zu kneten, ohne unter Druck zu geraten.",
+    "kommentar": "Jedes Kind arbeitet an der eigenen Schale. Die lange Zeit erlaubt, eine gerissene Schale ohne Druck wieder zur Kugel zu kneten und neu zu beginnen.",
     "auftrag": [
-     "28 Minuten",
+     "30 Minuten",
      "Forme aus deiner Kugel eine Daumenschale.",
-     "Allein, das Nachbarkind darf zeigen",
-     "Bildfolge an der Tafel und auf dem Blatt",
+     "Jedes Kind allein, das Nachbarkind darf zeigen",
+     "Bilder auf dem Blatt und an der Tafel",
      "Fertig, wenn die Schale steht, keine Risse hat und dein Name im Boden ist.",
      "Fühle den Rand mit Daumen und Finger.",
      "Daumenschale aus Ton"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Beginnt mit einer vorgerollten Kugel und schaut nach jedem Schritt auf das nächste Bild. Fertig ist eine Schale, die steht."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Drückt den Rand überall gleich dick und drückt mit dem Modellierholz ein Muster ein."
+     }
     ]
    },
    {
@@ -288,28 +315,25 @@
     "tz": [
      5
     ],
-    "lehrer": "Verteilt die Dienste mit Bildkarten: Ton einpacken, Unterlagen nass wischen, Wasser wegbringen.\nErinnert: „Ton wischen wir nass auf, wir kehren nicht.“\nLässt das Waschwasser in einen Eimer geben und die Hände waschen und eincremen.",
-    "kinder": "Stellen die Schalen auf das Trockenbrett.\nErledigen ihren Dienst, wischen feucht und packen den Rest in feuchte Tücher und luftdicht ein.\nWaschen die Hände erst im Eimer, dann am Becken, und cremen sie ein.",
+    "lehrer": "Verteilt die Dienste mit den Karten.\nLegt unter jede fertige Schale ein Pappstück mit Namen und stellt sie in die Tischmitte.\nErinnert: „Ton wischen wir nass auf, wir kehren nicht.“\nLässt die Hände erst im Eimer, dann am Becken waschen und eincremen.",
+    "kinder": "Stellen die Schale mit der Pappe in die Tischmitte.\nErledigen ihren Dienst, wischen feucht und packen den Restton in feuchte Tücher und luftdicht ein.\nWaschen die Hände erst im Eimer, dann am Becken, und cremen sie ein.",
     "medien": [
      {
-      "typ": "frei",
-      "name": "Bildkarten für die Dienste"
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Aufräumdienste"
      },
      {
       "typ": "frei",
-      "name": "Eimer mit Wasser, feuchte Lappen, luftdichte Kiste, Hautcreme"
-     },
-     {
-      "typ": "frei",
-      "name": "Trockenbrett an einem Platz ohne Zugluft"
+      "name": "1 Eimer mit Wasser, feuchte Lappen, luftdichte Kiste, feuchte Tücher, Hautcreme"
      }
     ],
-    "kommentar": "Das Aufräumen ist Teil der Werkaufgabe. Nasses Wischen hält den Staub gering [[nepsi]], Creme schützt die Haut, die der Ton stark entfettet [[dgk 10]].",
+    "kommentar": "Das Aufräumen gehört zur Werkaufgabe. Nasses Wischen wirbelt keinen Staub auf, und das Eincremen schützt die Haut, die der Ton austrocknet.",
     "auftrag": [
      "6 Minuten",
      "Erledige deinen Dienst und wasche deine Hände.",
      "In der Tischgruppe",
-     "Bildkarten für die Dienste",
+     "Dienstkarten",
      "Fertig, wenn der Tisch feucht gewischt ist.",
      "Die Gruppe schaut gemeinsam auf den Tisch.",
      "Aufräumdienst"
@@ -320,9 +344,9 @@
     "min": 12,
     "soz": [
      "pa",
-     "kl"
+     "ga"
     ],
-    "ort": "Halbkreis",
+    "ort": "Tischgruppen",
     "methoden": [
      "Partnerkontrolle",
      "Galeriegang"
@@ -330,20 +354,16 @@
     "tz": [
      4
     ],
-    "lehrer": "Stellt die drei Merkmale vor: ohne Risse, Rand gleich dick, steht fest.\nBittet, zuerst die eigene Schale zu prüfen und dann die des Nachbarkindes zu loben: „Mir gefällt …, weil …“\nLädt zu einem leisen Rundgang zum Trockenbrett ein.\nWer fertig ist, malt seine Schale auf das Blatt „Meine Daumenschale“.",
-    "kinder": "Prüfen die eigene Schale und kreuzen auf der Prüfkarte an.\nLoben eine Schale mit Grund.\nBetrachten die Vielfalt der Formen.\nMalen ihre Schale.",
+    "lehrer": "Stellt die drei Merkmale vor: ohne Risse, Rand gleich dick, steht fest.\nLässt zuerst die eigene Schale prüfen und dann eine am Tisch loben: „Mir gefällt …, weil …“\nSchickt die Tischgruppen nacheinander zu einem Nachbartisch.\nWer fertig ist, malt seine Schale auf das Blatt „Meine Daumenschale“.",
+    "kinder": "Prüfen die eigene Schale und kreuzen auf der Prüfkarte an.\nLoben eine Schale mit Grund.\nSchauen am Nachbartisch, ohne anzufassen.\nMalen ihre Schale.",
     "medien": [
-     {
-      "typ": "blatt",
-      "ref": "b1"
-     },
      {
       "typ": "blatt",
       "ref": "b2"
      },
      {
-      "typ": "frei",
-      "name": "Schalen auf dem Trockenbrett"
+      "typ": "blatt",
+      "ref": "b1"
      }
     ],
     "kommentar": "Die Merkmale richten den Blick auf das Handwerk. Keine Schale muss aussehen wie die andere."
@@ -364,8 +384,8 @@
      3,
      4
     ],
-    "lehrer": "Zeigt noch einmal A und B und fragt: „Was rätst du einem Kind, dessen Schale reißt?“\nFragt: „Ist deine Schale jetzt fertig wie die vom Anfang?“ und erklärt, dass sie tagelang trocknen und erst im Ofen fest werden kann.\nLässt einen Smiley ankreuzen.",
-    "kinder": "Geben Tipps: „kleine Schritte“, „nasse Finger“.\nVermuten, was beim Trocknen passiert: „Sie wird hell und hart.“\nSchätzen ihre Arbeit mit einem Smiley ein.",
+    "lehrer": "Zeigt noch einmal A und B und fragt: „Was rätst du einem Kind, dessen Schale reißt?“\nFragt: „Ist deine Schale jetzt so fertig wie die vom Anfang?“ und erklärt, dass sie tagelang trocknen muss und erst im Ofen hart genug wird.\nLässt den Smiley ankreuzen und trägt mit den Kindern die Schalen auf das Trockenbrett.",
+    "kinder": "Geben Tipps: „kleine Schritte“, „nasse Finger“.\nVermuten, was beim Trocknen passiert: „Sie wird hell und hart.“\nKreuzen den Smiley an und bringen die Schale mit der Pappe auf das Trockenbrett.",
     "medien": [
      {
       "typ": "blatt",
@@ -373,14 +393,14 @@
      },
      {
       "typ": "frei",
-      "name": "gebrannte Tonschale"
+      "name": "1 gebrannte Tonschale, 1 Trockenbrett ohne Zugluft"
      }
     ],
     "kommentar": "Der Rat an ein anderes Kind sichert die Begründung in eigenen Worten. Der Blick auf Trocknen und Brennen erklärt, warum die Schale noch nicht benutzt werden darf."
    }
   ],
-  "material": "Für jedes Kind: Portion Ton (etwa wie eine Orange) und ein kleiner Probierklumpen (dazu einige angetrocknete Stücke zum Vergleichen), wasserfeste Unterlage, Modellierstäbchen, Bildfolge und Prüfkarte; bei Bedarf dünne Handschuhe\nFür je zwei Kinder: Wasserschälchen, Schwämmchen\nFür die Lehrkraft: Stoffbeutel mit Ton in einer Tüte, gebrannte Tonschale, Wortkarten mit Bild, vier große Schrittbilder, Bildkarten für die Dienste\nZum Aufräumen: Eimer, Lappen, luftdichte Kiste, feuchte Tücher, Hautcreme, Trockenbrett\nVorher ausprobieren: Ist der Ton weich genug? Gibt es eine Möglichkeit zum Brennen? Ton mit möglichst geringen Gefahrenhinweisen wählen.",
-  "notizen": "Didaktischer Schwerpunkt\n– Die Stunde übt eine einzige Technik, die Daumenschale: kleine Schritte, feuchte Finger, drehen nach jedem Druck.\n– Aufbaukeramik und Glasieren folgen später. Die Schalen trocknen einige Tage langsam und ohne Zugluft, gebrannt wird nur im geeigneten Ofen durch Erwachsene.\n\nDifferenzierung\n– Basis: vorgerollte Kugel, Partnerkind zeigt, Wörter einkreisen und Ankreuzen statt Schreiben.\n– Erweitert: Muster mit dem Stäbchen, Rand besonders gleichmäßig, Vergleich mit angetrocknetem Ton, Satz mit „weil“.\n– Sprache: Wortkarten weich, kühl, feucht, Riss und Rand mit Bild und zum Fühlen.\n– Wahrnehmung: Kinder, die Ton ungern anfassen, beginnen mit Werkzeug oder dünnen Handschuhen.\n\nSicherheit\n– Ton und Werkzeug kommen nicht in den Mund, am Werkplatz wird nicht gegessen und getrunken.\n– Verschüttetes sofort beseitigen und nass putzen, nicht trocken kehren.\n– Nasser Ton ist glatt: Den Boden gleich wischen.\n– Nach der Arbeit Hände waschen und eincremen. Kinder mit offenen Stellen an den Händen tragen Handschuhe.\n\nWenn die Zeit knapp wird\n– Die Präsentation nur in der Tischgruppe durchführen.\n– Das Muster weglassen.",
+  "material": "Je Kind: 1 Portion Ton (etwa wie eine Orange), 1 kleiner Probierklumpen, 1 wasserfeste Unterlage, 1 Modellierholz, 1 Pappstück mit Namen; bei Bedarf dünne Handschuhe\nJe Paar: 1 Wasserschälchen, 1 Schwämmchen; für die Reserve 2 Probierklumpen\nEinige angetrocknete Tonstücke, 4 Stoffbeutel mit Ton in Tüten, 1 gebrannte Tonschale\nAufräumen: 1 Eimer, Lappen, luftdichte Kiste, feuchte Tücher, Hautcreme, Trockenbrett",
+  "notizen": "Plan B\n– Ist der Ton zu trocken, wird er am Vortag in ein nasses Tuch gewickelt.\n– Wird die Zeit knapp, prüfen die Kinder nur die eigene Schale, und das Muster entfällt.\nErwartete Ergebnisse\n– Jedes Kind hat eine Schale, die steht. Nicht alle Ränder sind gleich dick.\nSicherheit\n– Ton und Werkzeug nicht in den Mund, am Werkplatz nicht essen und trinken.\n– Verschüttetes sofort nass wischen, nie trocken kehren. Nasser Ton ist glatt.\n– Nach der Arbeit Hände waschen und eincremen. Kinder mit offenen Stellen an den Händen tragen Handschuhe.\nOrganisation\n– Schalen einige Tage langsam und ohne Zugluft trocknen. Gebrannt wird nur ganz trocken und nur durch Erwachsene.\n– Ohne Brennofen bleiben die Schalen zerbrechlich und sind nicht für Wasser geeignet.",
   "sachanalyse": "Formen der Daumenschale\n– Ein handlicher Klumpen wird in der Handfläche mit dem Daumen eingedrückt und nach und nach schalenförmig aufgeweitet [[dgk 11]]\n– Das geschieht in vielen kleinen Schritten, denn bei starker Verformung wird der Werkstoff rissig; die Hände bleiben etwas feucht [[dgk 11]]\n– Nach der Formung wird mit nassen Fingern oder Schwämmchen geglättet, Verzierungen gelingen mit Stäbchen oder Formstempeln [[dgk 11]]\n\nDer Werkstoff\n– Lehm ist Ton, der mit Sand oder Kies angereichert ist; die Plättchengestalt der kleinsten Teile bestimmt seine Bildsamkeit [[dgk 7]]\n– Wasser umgibt die Plättchen wie eine Haut, dann lassen sie sich leicht verschieben und halten doch zusammen [[dgk 7]]\n– Ton wird feucht gehalten, in luftdichten Behältern und mit feuchten Tüchern umwickelt [[dgk 9]]\n\nTrocknen und Brennen\n– Die Grünlinge trocknen in einem warmen, zugfrei gelüfteten Raum; einseitige Zugluft verursacht Risse [[dgk 16]]\n– Noch feuchte Rohlinge dürfen auf keinen Fall in den Ofen [[dgk 16]]\n– Im Rohbrand werden die trockenen Formlinge bei etwa 900 °C verfestigt [[dgk 17]]\n\nGesundheit und Ordnung\n– Ton entfettet die Haut relativ stark, nach der Arbeit ist eine Hautcreme zu verwenden [[dgk 10]]\n– Verschüttetes Material sofort beseitigen und nass oder mit Staubsauger reinigen, nicht trocken kehren [[nepsi]]\n– In Fachräumen wird nicht gegessen und getrunken, nach der Arbeit werden bei Bedarf die Hände gewaschen [[kmbwte 2, 3]]",
   "lernvoraussetzungen": "Die Kinder haben mit Knete oder Sand gespielt und können eine Kugel zwischen den Händen rollen. Kurze Sätze können die meisten lesen, Bilder und Vormachen stützen die Anleitung. Das Arbeiten mit Ton ist für manche neu.",
   "lv": {
@@ -457,7 +477,147 @@
    "Die Schülerinnen und Schüler können nach dem Vergleich zweier Tonschalen mit eigenen Worten begründen, warum man Ton nur langsam und mit feuchten Fingern drückt.",
    "Die Schülerinnen und Schüler können mit Hilfe der Prüfkarte an drei Merkmalen die eigene Schale prüfen.",
    "Die Schülerinnen und Schüler können beim Arbeiten mit Ton sorgfältig den eigenen Platz und die Hände säubern."
-  ]
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Fühlwörter",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "weich",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M10 40q4-18 22-16t22 16q-6 12-22 10T10 40z'/><path d='M32 8v12M26 15l6 7 6-7'/></svg>"
+     },
+     {
+      "v": "kühl",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M32 6v52M10 19l44 26M54 19L10 45M26 10l6 6 6-6M26 54l6-6 6 6'/></svg>"
+     },
+     {
+      "v": "feucht",
+      "r": "",
+      "bild": "zeichen:wasser"
+     },
+     {
+      "v": "schwer",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M14 54l6-28h24l6 28z'/><circle cx='32' cy='18' r='8'/></svg>"
+     },
+     {
+      "v": "der Riss",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M10 16q0 40 22 40t22-40H44q0 26-12 26T20 16z'/><path d='M46 18l6 9-5 6 4 7'/></svg>"
+     },
+     {
+      "v": "der Rand",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M10 20q0 34 22 34t22-34'/><ellipse cx='32' cy='20' rx='22' ry='7' stroke-width='7'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Aufräumdienste",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Ton einpacken",
+      "r": "",
+      "bild": "zeichen:aufraeumen"
+     },
+     {
+      "v": "Tisch wischen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M8 44h34v12H8zM42 50h14M14 36q4-6 8 0t8 0t8 0'/></svg>"
+     },
+     {
+      "v": "Wasser weg",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M14 18h36l-5 40H19zM14 18q18-16 36 0M19 30q6-4 13 0t13 0'/></svg>"
+     },
+     {
+      "v": "Hände",
+      "r": "",
+      "bild": "zeichen:waschen"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "So reißt der Ton nicht:\nkleine Schritte\nnasse Finger\nnach jedem Druck drehen\n\n(Darunter die vier Fühlwörter und die Schalen A und B)"
+   }
+  ],
+  "vorher": [
+   {
+    "t": "Brennmöglichkeit klären (Schule, Töpferei) und Ton mit möglichst geringen Gefahrenhinweisen besorgen",
+    "tage": 28
+   },
+   {
+    "t": "Eine Tonschale als Muster formen, trocknen und wenn möglich brennen",
+    "tage": 14
+   },
+   {
+    "t": "Ausprobieren: Ist der Ton weich genug, und reißt ein Klumpen sichtbar, wenn man ihn mit trockenen Händen auf einmal breit drückt?",
+    "tage": 5
+   },
+   {
+    "t": "Einige kleine Tonstücke zum Antrocknen offen hinlegen",
+    "tage": 0
+   },
+   {
+    "t": "24 Portionen (etwa wie eine Orange) und 24 Probierklumpen abschneiden und feucht abdecken, Namenskärtchen aus Pappe bereitlegen",
+    "tage": 0
+   },
+   {
+    "t": "Wortkarten, Dienstkarten und Blätter drucken, 4 Stoffbeutel mit Ton in offener Tüte füllen",
+    "tage": 1
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Dick oder dünn?",
+   "min": 6,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Erkunden",
+    "Unterrichtsgespräch"
+   ],
+   "tz": [
+    3,
+    4
+   ],
+   "lehrer": "Gibt jedem Paar zwei Probierklumpen: „Ein Kind drückt eine Wand so dünn wie ein Blatt Pappe, das andere so dick wie den kleinen Finger. Vermutet: Welche bleibt stehen?“\nFragt: „Was heißt das für den Rand deiner Schale?“",
+   "kinder": "Formen zwei kleine Wände, stellen sie auf und tippen sie sanft an.\nVergleichen: „Die dünne kippt um und reißt. Die dicke bleibt stehen.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "je Paar 2 Probierklumpen"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn die meisten Schalen früh geprüft sind. Die Kinder begründen das Merkmal „Rand gleich dick“ an einem Vergleich, ohne die eigene Schale zu gefährden."
+  },
+  "dida": {
+   "exemplar": "Die Daumenschale ist die kürzeste Verbindung zwischen Klumpen und Gefäß: Nur Finger, Wasser und Geduld sind nötig. An ihr erfahren die Kinder, dass ein plastischer Werkstoff sich formen lässt, aber nicht beliebig schnell, und dass Form und Wandstärke zusammenhängen.",
+   "gegenwart": "Schalen und Tassen aus Keramik benutzen die Kinder beim Frühstück, ohne ihre Herstellung gesehen zu haben. Knete und Matsch kennen sie vom Spielen. Ton ist ähnlich und doch anders: kühler, schwerer und nicht sofort haltbar.",
+   "zukunft": "Der Sinn für gleiche Wandstärke, feuchte Oberfläche und Risse wird beim Aufbauen aus Würsten und beim Ansetzen von Teilen gebraucht. Das Prüfen an drei Merkmalen ist der Anfang jeder Beurteilung eines Werkstücks.",
+   "struktur": "Ton bleibt nur plastisch, solange genug Wasser darin ist. Wird er schnell und weit verformt oder trocken, reißt er. Jeder Daumendruck macht die Wand an einer Stelle dünner, deshalb gleicht das Drehen die Dicke aus. Trocknen und Brennen folgen erst nach dem Formen.",
+   "zugang": "Der Griff in den Beutel lässt den Werkstoff zuerst ohne Augen erleben. Zwei Drucke mit verschiedenem Ergebnis machen aus dem Riss eine Frage. Die gebrannte Schale zeigt, wohin die Arbeit führen kann.",
+   "reduktion": "Geübt wird nur eine Technik ohne Werkzeug. Aufbauen, Ansetzen und Glasieren bleiben weg. Dass Ton aus winzigen Plättchen besteht, wird nicht erklärt. Die Aussage, dass Wasser den Ton weich hält, genügt und ist richtig.",
+   "methodik": "Die freie Erkundung steht vor dem Vormachen, damit die Kinder den Riss einordnen können. Die Schritte werden vorgemacht und nicht nur vom Blatt gelesen, weil die Drehbewegung im Bild kaum zu sehen ist. Geprüft wird am Gruppentisch, damit niemand mit einer weichen Schale durch den Raum läuft.",
+   "diff": "Alle erkunden den Ton, formen eine Schale, räumen auf und prüfen. Basis startet mit einer vorgerollten Kugel, kreist Wörter ein und kreuzt mit einem Partnerkind an. Erweitert gleicht den Rand an, drückt ein Muster und schreibt den Grund für nasse Finger auf. Entschieden wird bei der Erkundung: Wer keine Kugel rund bekommt oder den Ton ungern anfasst, erhält die vorbereitete Kugel und dünne Handschuhe.",
+   "schwierig": "Der Daumen stößt unten durch: Das Kind formt neu zur Kugel und hört einen Daumennagel vor dem Boden auf. Der Rand reißt: Es befeuchtet die Finger und streicht den Riss sofort zu. Ein Kind gießt zu viel Wasser auf den Ton, und er wird schmierig: Die Schale ruht einige Minuten, nur die Fingerspitzen werden befeuchtet."
+  }
  },
  "blaetter": [
   {
@@ -465,7 +625,9 @@
    "name": "Bildfolge: Meine Daumenschale",
    "s": {
     "titel": "Meine Daumenschale",
-    "groesse": 16
+    "groesse": 16,
+    "klasse": "2",
+    "lin": "2"
    },
    "bs": [
     {
@@ -509,7 +671,8 @@
    "s": {
     "titel": "Meine Tonschale",
     "groesse": 16,
-    "lin": "2"
+    "lin": "2",
+    "klasse": "2"
    },
    "bs": [
     {

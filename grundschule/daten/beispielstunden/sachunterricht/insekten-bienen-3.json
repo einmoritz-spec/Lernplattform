@@ -1,0 +1,536 @@
+{
+ "thema": "sachunterricht/insekten-bienen",
+ "titel": "Wohin mit den sechs Beinen? Unser Rieseninsekt auf dem Boden",
+ "kurz": "Die Kinder legen ein Insekt in Körpergröße, zählen an Tieren die Beine und bauen ein Knet-Insekt mit drei Körperteilen und sechs Beinen an der Brust.",
+ "klasse": "1",
+ "dauer": 45,
+ "funktion": "Einführung",
+ "plan": {
+  "grobziel": "Am Körperbau Insekten von anderen kleinen Tieren unterscheiden",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-s-2",
+    "t": "verschiedene Tier- und Pflanzenarten der Schul- oder Wohnumgebung unterscheiden"
+   }
+  },
+  "kinderziel": "Heute lerne ich, woran man ein Insekt erkennt.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Ameisenbild und am Bodeninsekt",
+     "mass": "richtig",
+     "inhalt": "die drei Körperteile Kopf, Brust und Hinterleib",
+     "op": "zeigen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Finger an drei farbigen Punkten",
+     "erw": "mit den drei Wörtern dazu"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit Reifen, Seilen, Stäben und Tüchern",
+     "mass": "in der Halbgruppe gemeinsam",
+     "inhalt": "ein Insekt mit sechs Beinen an der Brust",
+     "op": "legen"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "durch Legen eines Beinpaars mit einem Partnerkind",
+     "erw": "mit allen drei Beinpaaren und dem Satz, wo die Beine sitzen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an den Bildern von Marienkäfer, Ameise, Spinne und Assel",
+     "mass": "durch Zählen der Beine",
+     "inhalt": "Insekten von anderen Tieren",
+     "op": "unterscheiden"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "durch Legen der Bildkarte zu „sechs Beine“ oder „nicht sechs Beine“",
+     "erw": "mit zwei Unterschieden zwischen Spinne und Insekt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "aus Knete und Pfeifenputzern",
+     "mass": "sorgfältig",
+     "inhalt": "ein Insekt mit drei Körperteilen und sechs Beinen an der Brust",
+     "op": "bauen"
+    },
+    "th": [
+     "selbst",
+     "sach"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit einem Legeplan aus drei Punkten",
+     "erw": "mit Fühlern, Flügeln und einer Spinne zum Vergleich"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Meine Biene aus dem Kopf",
+    "min": 7,
+    "soz": [
+     "ea",
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Kreisgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Zeigt das Zeichen Malen: „Malt eine Biene, so wie ihr sie kennt. Ihr habt eine Minute.“\nRuft die Kinder mit ihren Bildern in den Kreis und legt die Bilder nebeneinander.\nFragt: „Wo sind bei euren Bienen die Beine? Wie viele?“\nSagt: „Wir lassen die Bilder liegen. Am Ende schauen wir wieder.“",
+    "kinder": "Malen eine Biene ohne Vorlage.\nZählen an ihrem Bild die Beine und nennen ihre Zahl.\nSehen: Die Bilder sind verschieden.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Papier und Stifte"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Das erste Bild zeigt die Vorstellung ohne Vorgabe. Niemand wird korrigiert, die Kinder prüfen es selbst."
+   },
+   {
+    "phase": "Zählen am Bild und Riesen-Insekt legen",
+    "min": 12,
+    "soz": [
+     "kl",
+     "ga"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Beobachten",
+     "Erkunden"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Zeigt das große Ameisenbild: „Wir zählen.“ Zeigt Kopf, Brust, Hinterleib mit den Karten und zählt mit den Kindern die Beine an der Brust.\nTeilt die Klasse in zwei Halbkreise. Jede Hälfte bekommt 3 Reifen, 6 Seile, 2 Stäbe, 4 Tücher.\nMacht vor: erst die drei Reifen, dann die Beine an den mittleren Reifen.\nZeigt auf die Fühler: „Sind das auch Beine? Womit läuft die Ameise?“",
+    "kinder": "Zählen laut mit: „Eins, zwei, drei, vier, fünf, sechs.“\nLegen reihum ein Teil und sagen, was es ist: „Das ist ein Bein. Es kommt an die Brust.“\nDie Wartenden zählen mit und prüfen.\nAntworten: „Das sind Fühler, die stehen nicht auf dem Boden.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Ameisenbild groß"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Körperteile zum Zeigen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Zeichen beim Bauen"
+     },
+     {
+      "typ": "frei",
+      "name": "6 Reifen, 12 Seile, 4 Stäbe, 8 Tücher"
+     }
+    ],
+    "kommentar": "In zwei Halbkreisen legt jedes Kind mindestens ein Teil. Der große Körper macht sichtbar, dass die Beine nicht irgendwo sitzen.",
+    "auftrag": [
+     "12 Minuten",
+     "Legt das Riesen-Insekt.",
+     "Zwei Halbkreise, reihum",
+     "Ameisenbild und Karten Kopf, Brust, Hinterleib",
+     "Fertig, wenn sechs Beine am mittleren Reifen liegen.",
+     "Beine zählen, die andere Hälfte prüft.",
+     "Insekt aus Reifen und Seilen"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Legt zusammen mit einem Partnerkind ein Beinpaar an die Brust."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Legt Fühler und Flügel und erklärt, wo die Beine sitzen."
+     }
+    ]
+   },
+   {
+    "phase": "Ist das ein Insekt?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Legt eine Gästekarte neben das Bodeninsekt: „Darf der Gast mit? Zählt die Beine.“\nBeginnt mit dem Marienkäfer, dann Ameise, Spinne, Assel.\nLässt bei jedem Gast zuerst vermuten, dann zählen.\nSagt bei der Assel: „Zählt an jeder Seite. Sind es mehr als sechs?“",
+    "kinder": "Zeigen mit den Fingern die Zahl der Beine.\nEntscheiden: Marienkäfer und Ameise sind Insekten, die Spinne hat acht Beine, die Assel viele.\nSagen: „Die Spinne passt nicht, sie hat acht Beine.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Gäste am Bodeninsekt"
+     },
+     {
+      "typ": "frei",
+      "name": "zwei Bodeninsekten"
+     }
+    ],
+    "kommentar": "Das Zählen wird zum Werkzeug für die Entscheidung. Die Gegenbeispiele Spinne und Assel schärfen den Begriff.",
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Legt die Karte auf die Seite „sechs Beine“ oder „nicht sechs Beine“."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Nennt zwei Unterschiede zwischen Spinne und Insekt: Beine und Körperteile."
+     }
+    ]
+   },
+   {
+    "phase": "Mein Knet-Insekt",
+    "min": 10,
+    "soz": [
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Gibt jedem Kind Knete für drei Kugeln, sechs kurze und zwei sehr kurze Pfeifenputzerstücke.\nZeigt nur die drei Kugeln in einer Reihe, nicht wo die Beine sitzen.\nGeht herum und fragt: „Wo sitzen die Beine? Zeig es am Bodeninsekt.“",
+    "kinder": "Rollen drei Kugeln und drücken sie zu einer Reihe zusammen.\nStecken je drei Beine links und rechts in die mittlere Kugel.\nWer fertig ist, steckt Fühler an oder baut eine Spinne daneben.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Knete"
+     },
+     {
+      "typ": "frei",
+      "name": "192 Pfeifenputzerstücke"
+     },
+     {
+      "typ": "frei",
+      "name": "zwei Bodeninsekten"
+     }
+    ],
+    "kommentar": "Jetzt muss jedes Kind die Lage selbst bestimmen. Das Bodeninsekt bleibt als Vorbild zum Nachschauen liegen.",
+    "auftrag": [
+     "10 Minuten",
+     "Baue dein Insekt.",
+     "Jedes Kind für sich",
+     "Das Bodeninsekt, der Reim",
+     "Fertig, wenn drei Körperteile und sechs Beine an der Brust sind.",
+     "Partnerkind zählt Körperteile und Beine.",
+     "Knet-Insekt"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Legt drei Kugeln auf den Legeplan und steckt die Beine paarweise an."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Baut Fühler und Flügel dazu und stellt eine Spinne daneben."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Was mache ich jetzt anders?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Legt die ersten Bienenbilder aus und lässt jedes Kind sein Bild neben sein Knet-Insekt stellen.\nZeigt ein Foto einer echten Biene und fragt: „Ist die Biene auch ein Insekt?“\nSpricht mit allen den Reim.\nDaumenprobe: „Ich weiß, wie viele Beine ein Insekt hat.“",
+    "kinder": "Vergleichen: „Jetzt habe ich sechs Beine“ oder „Meine Beine waren am Bauch.“\nBestätigen: Die Biene hat Kopf, Brust, Hinterleib und sechs Beine.\nSprechen den Reim und zeigen mit den Fingern.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "erste Bienenbilder"
+     },
+     {
+      "typ": "frei",
+      "name": "Foto Biene"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Reim und Tafelbild"
+     }
+    ],
+    "kommentar": "Der Vergleich mit dem eigenen ersten Bild macht den Lernzuwachs ohne Bewertung sichtbar."
+   }
+  ],
+  "material": "Je Kind: 1 Blatt Papier, Buntstifte, Knete für 3 Kugeln, 6 Pfeifenputzerstücke zu 4 cm (Beine), 2 zu 2 cm (Fühler)\nFür die Klasse: 6 Reifen, 12 Seilstücke zu etwa 60 cm, 4 Stäbe, 8 leichte Tücher, 2 gelegte Vorbild-Insekten aus Knete, 3 Fehler-Insekten, Legeplan (3 aufgemalte Kreise), großes Ameisenbild und Bienenfoto, Timer",
+  "notizen": "Plan B\n– Zeit knapp: Nur eine Klassenhälfte legt das Bodeninsekt fertig, die andere zählt am Bild. Das Knet-Insekt bleibt ohne Fühler.\n– Kein Platz am Boden: beide Insekten auf zwei zusammengeschobenen Tischgruppen mit Schnüren legen.\nErwartete Ergebnisse\n– Marienkäfer und Ameise sind Insekten. Spinne (8 Beine) und Assel (14 Beine) sind keine.\n– Die Fühler zählen nicht als Beine.\nSicherheit\n– Pfeifenputzerenden können piksen: Enden zum Körper hin eindrücken. Seile nicht um Hals oder Körper legen. Reifen flach liegen lassen.\nUmgang mit Angst\n– Es liegen Bilder, keine echten Tiere. Wer sich vor Spinnen gruselt, darf die Karte mit Abstand ansehen.",
+  "sachanalyse": "Der Körper der Insekten\n– Insekten haben drei Körperabschnitte, nämlich Kopf, Brust und Hinterleib, und sechs Beine [[lhins]]\n– Dazu kommen Fühler und meistens zwei bis vier Flügel [[lhins]]\n– Ihr Körper steckt in einem Außenskelett [[lhins]]\nWer dazugehört\n– Fliegen, Schmetterlinge und Heuschrecken zählen zu den Insekten [[nabheu]]\n– Spinnen haben acht Beine und gehören nicht zu den Insekten [[nabspi]]\n– Spinnen haben nur zwei Körperabschnitte [[nabbwi]] [[lkb 160]]\nVielfalt und Vorstellungen\n– Rund eine Million Insektenarten sind bekannt, es gibt wohl noch viel mehr [[spinse]]\n– Harmlose Tiere wie Schwebfliegen und Libellen halten manche Drittklässler für sehr gefährlich [[schrenk18 93]]",
+  "lernvoraussetzungen": "Die Kinder kennen Bienen, Käfer, Ameisen und Spinnen aus dem Alltag. Lesen ist nicht nötig, Zählen bis 8 gelingt den meisten.",
+  "lv": {
+   "vw": [
+    {
+     "t": "bis acht zählen",
+     "kb": "sach",
+     "tz": [
+      2,
+      3
+     ]
+    },
+    {
+     "t": "Knete zu Kugeln rollen",
+     "kb": "selbst",
+     "tz": [
+      4
+     ]
+    },
+    {
+     "t": "im Halbkreis reihum ein Teil legen",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Beine sitzen am Bauch oder rund um den ganzen Körper."
+    },
+    {
+     "t": "Alle kleinen Tiere mit vielen Beinen sind Insekten."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Legeplan und Partnerkind für Kinder mit Unterstützungsbedarf",
+     "art": "diff"
+    },
+    {
+     "t": "Spinne und Flügel als Zusatz für schnelle Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Die Wörter Kopf, Brust, Hinterleib beim Zeigen sprechen",
+     "art": "sprache"
+    },
+    {
+     "t": "Kinder mit Angst vor Spinnen vorher im Blick haben",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann am Ameisenbild und am Bodeninsekt richtig die drei Körperteile Kopf, Brust und Hinterleib zeigen.",
+   "Der Schüler kann mit Reifen, Seilen, Stäben und Tüchern in der Halbgruppe gemeinsam ein Insekt mit sechs Beinen an der Brust legen.",
+   "Der Schüler kann an den Bildern von Marienkäfer, Ameise, Spinne und Assel durch Zählen der Beine Insekten von anderen Tieren unterscheiden.",
+   "Der Schüler kann aus Knete und Pfeifenputzern sorgfältig ein Insekt mit drei Körperteilen und sechs Beinen an der Brust bauen."
+  ],
+  "vorher": [
+   {
+    "t": "Reifen, Seile, Tücher und Stäbe für zwei Insekten zusammenstellen",
+    "tage": 3
+   },
+   {
+    "t": "192 Pfeifenputzerstücke schneiden und Knete portionieren",
+    "tage": 1
+   },
+   {
+    "t": "Gästekarten und Zeichenkarten drucken, Ameisenbild groß ausdrucken oder zur Projektion bereitlegen",
+    "tage": 1
+   },
+   {
+    "t": "Drei farbige Punkte auf den Legeplan malen und Platz für zwei Kreise schaffen",
+    "tage": 0
+   },
+   {
+    "t": "Für die Reserve drei Knettiere mit je einem Fehler bauen",
+    "tage": 1
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Gäste am Bodeninsekt",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Marienkäfer",
+      "r": "",
+      "bild": "bilder/schulgarten/fibel/marienkaefer.webp"
+     },
+     {
+      "v": "Ameise",
+      "r": "",
+      "bild": "bilder/schulgarten/fibel/ameise.webp"
+     },
+     {
+      "v": "Spinne",
+      "r": "",
+      "bild": "bilder/schulgarten/fibel/spinne.webp"
+     },
+     {
+      "v": "Assel",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20100%20100%22%20fill%3D%22none%22%20stroke%3D%22%23000%22%20stroke-width%3D%222%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cellipse%20cx%3D%2250%22%20cy%3D%2250%22%20rx%3D%2234%22%20ry%3D%2217%22/%3E%3Cpath%20d%3D%22M28%2037.0L24%2024.0L19%2019.0M28%2063.0L24%2076.0L19%2081.0%22/%3E%3Cpath%20d%3D%22M36%2034.5L32%2021.5L27%2016.5M36%2065.5L32%2078.5L27%2083.5%22/%3E%3Cpath%20d%3D%22M44%2033.3L40%2020.3L35%2015.3M44%2066.7L40%2079.7L35%2084.7%22/%3E%3Cpath%20d%3D%22M52%2033.0L48%2020.0L43%2015.0M52%2067.0L48%2080.0L43%2085.0%22/%3E%3Cpath%20d%3D%22M60%2033.8L56%2020.8L51%2015.8M60%2066.2L56%2079.2L51%2084.2%22/%3E%3Cpath%20d%3D%22M68%2035.6L64%2022.6L59%2017.6M68%2064.4L64%2077.4L59%2082.4%22/%3E%3Cpath%20d%3D%22M76%2039.0L72%2026.0L67%2021.0M76%2061.0L72%2074.0L67%2079.0%22/%3E%3Cpath%20d%3D%22M17%2045L6%2038M17%2055L6%2062%22/%3E%3C/svg%3E"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Körperteile zum Zeigen",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Kopf",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20100%20100%22%20fill%3D%22none%22%20stroke%3D%22%23000%22%20stroke-width%3D%222.5%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Ccircle%20cx%3D%2218%22%20cy%3D%2250%22%20r%3D%2211%22%20fill%3D%22%23000%22/%3E%3Ccircle%20cx%3D%2241%22%20cy%3D%2250%22%20r%3D%2212%22/%3E%3Cellipse%20cx%3D%2272%22%20cy%3D%2250%22%20rx%3D%2219%22%20ry%3D%2216%22/%3E%3Cpath%20d%3D%22M36%2039l-10-20M41%2038V16M47%2040l12-20M36%2061l-10%2020M41%2062v22M47%2060l12%2020M11%2042Q2%2038%206%2026M19%2039Q14%2030%2022%2022%22/%3E%3C/svg%3E"
+     },
+     {
+      "v": "Brust",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20100%20100%22%20fill%3D%22none%22%20stroke%3D%22%23000%22%20stroke-width%3D%222.5%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Ccircle%20cx%3D%2218%22%20cy%3D%2250%22%20r%3D%2211%22/%3E%3Ccircle%20cx%3D%2241%22%20cy%3D%2250%22%20r%3D%2212%22%20fill%3D%22%23000%22/%3E%3Cellipse%20cx%3D%2272%22%20cy%3D%2250%22%20rx%3D%2219%22%20ry%3D%2216%22/%3E%3Cpath%20d%3D%22M36%2039l-10-20M41%2038V16M47%2040l12-20M36%2061l-10%2020M41%2062v22M47%2060l12%2020M11%2042Q2%2038%206%2026M19%2039Q14%2030%2022%2022%22/%3E%3C/svg%3E"
+     },
+     {
+      "v": "Hinterleib",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20100%20100%22%20fill%3D%22none%22%20stroke%3D%22%23000%22%20stroke-width%3D%222.5%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Ccircle%20cx%3D%2218%22%20cy%3D%2250%22%20r%3D%2211%22/%3E%3Ccircle%20cx%3D%2241%22%20cy%3D%2250%22%20r%3D%2212%22/%3E%3Cellipse%20cx%3D%2272%22%20cy%3D%2250%22%20rx%3D%2219%22%20ry%3D%2216%22%20fill%3D%22%23000%22/%3E%3Cpath%20d%3D%22M36%2039l-10-20M41%2038V16M47%2040l12-20M36%2061l-10%2020M41%2062v22M47%2060l12%2020M11%2042Q2%2038%206%2026M19%2039Q14%2030%2022%2022%22/%3E%3C/svg%3E"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Zeichen beim Bauen",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Malen",
+      "r": "",
+      "bild": "zeichen:malen"
+     },
+     {
+      "v": "Schauen",
+      "r": "",
+      "bild": "zeichen:schauen"
+     },
+     {
+      "v": "Gruppe",
+      "r": "",
+      "bild": "zeichen:gruppe"
+     },
+     {
+      "v": "Bauen",
+      "r": "",
+      "bild": "zeichen:bauen"
+     },
+     {
+      "v": "Zu zweit",
+      "r": "",
+      "bild": "zeichen:zuzweit"
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Reim und Tafelbild",
+    "art": "text",
+    "text": "Reim zum Mitsprechen (mit Bewegung: an den Kopf, auf die Brust, auf den Bauch, dann sechs Finger zeigen)\nKopf und Brust und Hinterleib,\ndrei Teile hat der kleine Leib.\nSechs Beine sitzen an der Brust,\ndas weiß ich jetzt und hab die Lust,\nsie nachzuzählen, eins bis sechs.\n\nTafelbild: ein großes Insekt aus drei Kreisen, Zahlen 1 bis 6 an den Beinen, alle am mittleren Kreis"
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Das Fehler-Insekt",
+   "min": 5,
+   "soz": [
+    "kl"
+   ],
+   "ort": "Sitzkreis",
+   "methoden": [
+    "Stummer Impuls",
+    "Kreisgespräch"
+   ],
+   "tz": [
+    1,
+    3
+   ],
+   "lehrer": "Stellt nacheinander drei vorbereitete Knettiere in die Mitte: eines mit Beinen am Hinterleib, eines mit acht Beinen, eines mit nur zwei Körperteilen.\nFragt jedes Mal: „Was stimmt hier nicht? Zeig es und mach es richtig.“",
+   "kinder": "Schauen und zählen.\nZeigen den Fehler, zum Beispiel: „Die Beine müssen an die Brust.“\nEin Kind steckt die Pfeifenputzer um, die anderen zählen nach.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "3 Knettiere mit je einem Fehler"
+    }
+   ],
+   "kommentar": "Einen Fehler zu finden verlangt alle Merkmale auf einmal, nicht nur das Zählen. Die Kinder begründen mit dem Körperplan, den sie selbst gebaut haben. Lohnt sich, wenn die Knet-Insekten früh fertig sind."
+  },
+  "dida": {
+   "exemplar": "Am Körperplan der Insekten lernen die Kinder, Tiere nach festen Merkmalen zu ordnen statt nach Größe oder Gefühl. Die Ameise zeigt den Plan besonders deutlich, Marienkäfer und Biene sehen anders aus und folgen ihm doch.",
+   "gegenwart": "Kinder in Klasse 1 begegnen Ameisen auf dem Pausenhof, Marienkäfern an Fenstern und Spinnen in Zimmerecken. Alle heißen bei ihnen leicht Krabbeltiere oder Käfer. Beine zählen können die meisten schon.",
+   "zukunft": "Ordnen nach Merkmalen trägt später bei Vögeln, Fischen und Pflanzen. Wer die drei Körperteile kennt, kann bei der Verwandlung und beim Blütenbesuch benennen, womit ein Insekt läuft, fliegt und frisst.",
+   "struktur": "Zum Insekt gehören drei Körperteile, und alle sechs Beine sitzen am mittleren, der Brust. Fühler und Flügel kommen dazu. Die Zahl der Beine genügt, um Spinne und Assel auszuschließen, die Lage der Beine zeigt, dass der Körper einem Plan folgt.",
+   "zugang": "Das eigene Bild einer Biene legt offen, wo die Kinder die Beine vermuten. Das Riesen-Insekt am Boden macht den Körper begehbar groß, die Gäste stellen die Frage, wer dazugehört.",
+   "bildung": "Die Kinder erfahren, dass man durch Zählen und genaues Hinsehen selbst entscheiden kann, zu welcher Gruppe ein Tier gehört. Sie erleben, dass das erste Bild im Kopf sich verbessern lässt, ohne dass es jemand als falsch abtut.",
+   "reduktion": "Ausgewählt sind drei Körperteile und sechs Beine an der Brust. Flügelzahl, Augen und Außenskelett bleiben weg. Spinne und Assel stehen nur als Gegenbeispiele da, ohne eigene Gruppennamen. Knetkugeln ersetzen Körperteile, die in Wirklichkeit verschieden geformt sind.",
+   "lernaufgabe": "„Baue ein Insekt mit drei Körperteilen und überlege selbst, wo die sechs Beine hingehören.“ Vorgemacht werden nur die Kugeln. Das Kind muss sich für eine Stelle entscheiden und am Vorbild nachsehen, ob sie stimmt.",
+   "methodik": "Vom eigenen Bild über das gemeinsame Legen und das Prüfen an Gästen führt der Weg zum Bauen allein. Zwei Halbkreise statt eines Kreises geben jedem Kind ein Teil in die Hand. Ein Ausmalblatt wäre ruhiger, verlangte aber keine Entscheidung über die Lage der Beine.",
+   "diff": "Alle legen mit, zählen und bauen. Basis hat den Legeplan mit drei Kreisen und legt Gästekarten auf zwei Plätze, Erweitert baut Fühler und Flügel und vergleicht mit der Spinne. Wer die Beine an den Hinterleib steckt, bekommt das Vorbild daneben gestellt und zählt an der Brust nach.",
+   "schwierig": "Fühler werden als Beine mitgezählt: fragen, womit das Tier auf dem Boden steht. Beine stecken am Hinterleib: am Bodeninsekt den mittleren Reifen zeigen. Beim Marienkäfer verdeckt der Panzer den Körper: nur die Beine zählen und sagen, dass die Teile darunter liegen.",
+   "momente": "Beim ersten Bild: Wo setzt das Kind die Beine an? Bei den Gästen: Zählt es, bevor es entscheidet? Beim Kneten: Steckt es alle sechs Beine in die mittlere Kugel? Im Vergleich mit dem ersten Bild: Nennt es selbst einen Unterschied?"
+  }
+ },
+ "blaetter": []
+}

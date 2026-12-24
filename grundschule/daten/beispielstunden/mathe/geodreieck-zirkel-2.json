@@ -134,12 +134,17 @@
     "tz": [
      1
     ],
-    "lehrer": "Gibt jeder Vierergruppe eine Schnur (80 cm) mit Kreide am Ende: „Zeichnet den rundesten Kreis, den ihr schafft. Ohne Schablone.“\nLässt ein zweites Mal zeichnen, diesmal darf das haltende Kind langsam gehen.\nFragt im Kreis: „Was muss fest bleiben, damit es ein Kreis wird?“\nFührt an einem gelungenen Kreis die Wörter Mittelpunkt und Radius ein und zeigt beides.",
+    "lehrer": "Gibt jeder Vierergruppe eine Schnur mit Kreide am Ende: „Zeichnet den rundesten Kreis, den ihr schafft. Ohne Schablone.“\nLässt ein zweites Mal zeichnen, diesmal darf das haltende Kind langsam gehen.\nFragt im Kreis: „Was muss fest bleiben, damit es ein Kreis wird?“\nFührt an einem gelungenen Kreis die Wörter Mittelpunkt und Radius ein und zeigt beides.\nStellt die Frage der Stunde: „Wie baut man ein Kreisbild so nach, dass es genau gleich wird?“",
     "kinder": "Verteilen die Rollen: halten, zeichnen, auf straffe Schnur achten, an vier Stellen nachmessen.\nVergleichen beide Figuren: Die zweite ist verbeult.\nAntworten: „Der Punkt darf nicht wandern.“ „Die Schnur muss immer gleich lang und straff sein.“\nZeigen Mittelpunkt und Radius und legen die Schnur an mehrere Stellen der Kreislinie.",
     "medien": [
      {
       "typ": "frei",
       "name": "je Gruppe eine Schnur 80 cm mit Schlaufe und Straßenkreide"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Tafelbild und Wortspeicher"
      }
     ],
     "kommentar": "Die Kinder erleben mit dem ganzen Körper, was der Zirkel später verbirgt: ein fester Punkt und ein fester Abstand. Die absichtlich verbeulte zweite Figur macht beide Bedingungen sichtbar.",
@@ -168,22 +173,22 @@
      1,
      2
     ],
-    "lehrer": "Macht die Haltung vor: Unterlage darunter, Spitze einstechen, nur oben am Griff fassen, leicht schräg halten, aus dem Handgelenk drehen.\nZeigt, wie man am Lineal 3 cm einstellt.\nGibt den Auftrag: „Zeichnet um denselben Punkt Kreise mit dem Radius 2 cm, 3 cm und 5 cm.“\nFragt danach: „Was veränderst du, wenn der Kreis größer werden soll?“",
-    "kinder": "Probieren die Haltung zuerst mit zwei freien Kreisen.\nStellen den Radius am Lineal ein und zeichnen drei Kreise um einen Mittelpunkt.\nVergleichen mit dem Nachbarkind: „Die Kreise liegen ineinander wie eine Zielscheibe.“\nAntworten: „Ich ziehe den Zirkel weiter auf. Der Radius wird größer.“",
+    "lehrer": "Macht die Haltung vor: Unterlage darunter, Spitze einstechen, nur oben am Griff fassen, leicht schräg halten, aus dem Handgelenk drehen.\nZeigt, wie man am Lineal 3 cm einstellt.\nSagt: „Zeichnet um denselben Punkt Kreise mit dem Radius 2 cm, 3 cm und 5 cm.“\nLässt durch den Punkt eine Linie ziehen: „Messt den größten Kreis quer von Rand zu Rand. Was fällt auf?“\nNennt das Wort Durchmesser und fragt: „Was veränderst du, wenn der Kreis größer werden soll?“",
+    "kinder": "Probieren die Haltung mit zwei freien Kreisen.\nStellen den Radius am Lineal ein und zeichnen drei Kreise um einen Mittelpunkt.\nMessen quer: 10 cm, also zweimal 5 cm.\nAntworten: „Ich ziehe den Zirkel weiter auf. Der Radius wird größer.“",
     "medien": [
      {
       "typ": "frei",
       "name": "je Kind Zirkel, Lineal, spitzer Bleistift, Unterlage, Blatt"
      }
     ],
-    "kommentar": "Freies Erproben vor dem Muster nimmt den Druck, sofort genau sein zu müssen. Drei Kreise um einen Punkt trennen die Rolle des Mittelpunkts von der des Radius.",
+    "kommentar": "Freies Erproben vor dem Muster nimmt den Druck, sofort genau sein zu müssen. Das Quermessen macht den Durchmesser zu einer gemessenen Strecke, bevor er für die Pläne und das Rätsel gebraucht wird.",
     "auftrag": [
-     "7 Minuten",
-     "Zeichne drei Kreise um denselben Punkt: Radius 2 cm, 3 cm, 5 cm.",
+     "10 Minuten",
+     "Zeichne drei Kreise um denselben Punkt: Radius 2 cm, 3 cm, 5 cm. Miss den größten quer.",
      "Allein, Vergleich zu zweit",
      "Haltung an der Tafel, Hilfe durch das Nachbarkind",
-     "Fertig, wenn alle drei Kreise geschlossen sind.",
-     "Miss vom Punkt zur Kreislinie nach.",
+     "Fertig, wenn drei Kreise geschlossen sind und das Maß quer notiert ist.",
+     "Quer gemessen ist doppelt so lang wie der Radius.",
      "Probeblatt"
     ]
    },
@@ -212,9 +217,14 @@
       "name": "vorbereitete Sechserblüte auf A3, 7 Klebepunkte"
      },
      {
+      "typ": "karten",
+      "ref": "k6",
+      "name": "Lösungen"
+     },
+     {
       "typ": "werkz",
       "ref": "timer",
-      "name": "Timer"
+      "name": "timer"
      }
     ],
     "kommentar": "Erst den Bauplan finden, dann zeichnen: So wird aus dem Abmalen ein Nachbauen. Der letzte Bogen, der wieder P treffen soll, ist eine Selbstkontrolle der Genauigkeit.",
@@ -226,6 +236,16 @@
      "Fertig, wenn sechs Blütenblätter zu sehen sind.",
      "Der letzte Kreis trifft wieder den Punkt P.",
      "Sechserblüte"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Zeichnen die Blüte im Beraterkreis Bogen für Bogen mit. Ein Klebepunkt an der A3-Blüte zeigt jeweils den nächsten Einstich."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Zeichnen die Blüte allein und prüfen am Ende, ob der letzte Bogen wieder P trifft. Sie erklären eine Abweichung."
+     }
     ]
    },
    {
@@ -259,17 +279,42 @@
      2,
      3
     ],
-    "lehrer": "Zeigt den Auftrag: „Entwirf ein Kreisbild mit höchstens fünf Kreisen und schreibe den Bauplan in drei bis vier Schritten.“\nSchreibt den Wortspeicher an (siehe Notizen) und liest die Beispielanleitung vor.\nVerteilt Musterkarten (Basis) und die Durchmesserkarte (Erweitert).\nFragt beim Herumgehen: „Wo genau stichst du ein? Steht das in deinem Satz?“",
-    "kinder": "Entwerfen auf Karo- oder Blankopapier und kreuzen jeden Mittelpunkt an.\nSchreiben die Anleitung auf ein eigenes Blatt, das Bild bleibt auf dem anderen.\nBasiskinder zeichnen nach ihrer Musterkarte oder verändern sie und ergänzen die Satzstreifen.\nLesen ihre Anleitung Schritt für Schritt und fahren dabei mit dem Finger über das Bild.",
+    "lehrer": "Sagt: „Entwirf ein Kreisbild mit höchstens fünf Kreisen und schreibe den Bauplan in drei bis vier Schritten.“\nZeigt den Wortspeicher und liest die Beispielanleitung vor, dabei zeigt ein Kind die Stellen am Tafelbild.\nVerteilt Musterkarten und Satzstreifen (Basis) und die Durchmesserkarte (Erweitert).\nFragt beim Herumgehen: „Wo genau stichst du ein? Steht das in deinem Satz?“",
+    "kinder": "Entwerfen auf Karo- oder Blankopapier und kreuzen jeden Mittelpunkt an.\nSchreiben die Anleitung auf ein eigenes Blatt, das Bild bleibt auf dem anderen.\nLesen ihre Anleitung Schritt für Schritt und fahren dabei mit dem Finger über das Bild.",
     "medien": [
      {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Musterkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Satzstreifen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Durchmesserkarte"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Tafelbild und Wortspeicher"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Beispielanleitung"
+     },
+     {
       "typ": "frei",
-      "name": "Musterkarten A, B, C mit Satzstreifen, Durchmesserkarte, Karopapier und Blankopapier"
+      "name": "Karopapier und Blankopapier"
      },
      {
       "typ": "werkz",
       "ref": "timer",
-      "name": "Timer"
+      "name": "timer"
      }
     ],
     "kommentar": "Die Anleitung zwingt dazu, das Bild in Mittelpunkte und Radien zu zerlegen. Die Grenze von fünf Kreisen hält die Texte so kurz, dass sie in der Zeit genau werden können.",
@@ -281,6 +326,16 @@
      "Fertig, wenn Bild und drei bis vier Schritte vorliegen. Danach: ausmalen.",
      "Lies jeden Schritt und prüfe: Mittelpunkt und Radius genannt?",
      "Ornament und Bauplan"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Zeichnen eine Musterkarte (A, B oder C) auf Karopapier nach oder verändern sie und ergänzen die Satzstreifen mit Mittelpunkt und Radius."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Arbeiten auf Blankopapier mit der Durchmesserkarte, rechnen die Radien aus und schreiben den Plan in eigenen Sätzen mit den Fachwörtern."
+     }
     ]
    },
    {
@@ -298,7 +353,7 @@
      3,
      4
     ],
-    "lehrer": "Sagt: „Gib nur den Bauplan weiter. Dein Bild bleibt umgedreht liegen.“\nGibt nach 11 Minuten das Zeichen zum Vergleichen: Bilder übereinander ans Fenster halten.\nGibt die Fragen: „Wo wird es verschieden? Welcher Satz war schuld?“\nLässt den Satz verbessern, nicht die Person erklären.",
+    "lehrer": "Sagt: „Gib nur den Bauplan weiter. Dein Bild bleibt umgedreht liegen.“\nGibt nach 11 Minuten das Zeichen zum Vergleichen: Die Blätter ans Fenster halten und verschieben, bis M auf M liegt.\nFragt: „Wo wird es verschieden? Welcher Satz war schuld?“\nLässt den Satz verbessern, niemand muss sich rechtfertigen.",
     "kinder": "Tauschen die Anleitungen und bauen nach, ohne nachzufragen. Unklare Stellen bekommen einen Bleistiftpunkt.\nVergleichen Nachbau und Vorlage am Fenster.\nFinden den Schritt: „Du hast nicht gesagt, ob der Kreis rechts oder links von M sitzt.“\nSchreiben den verbesserten Satz unter die Anleitung. Wer fertig ist, zeichnet das verbesserte Bild noch einmal auf ein freies Blatt.",
     "medien": [
      {
@@ -337,14 +392,24 @@
     "medien": [
      {
       "typ": "frei",
-      "name": "drei Beispielpaare aus der Klasse, Tafel"
+      "name": "drei Beispiele aus der Klasse: Vorlage, Bauplan, Nachbau"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Tafelbild und Wortspeicher"
+     },
+     {
+      "typ": "karten",
+      "ref": "k6",
+      "name": "Lösungen"
      }
     ],
     "kommentar": "Die hilfreichen Sätze sammeln, woran eine gute Anleitung hängt. Das Rätsel überträgt Radius und Durchmesser auf einen neuen Fall."
    }
   ],
-  "material": "Je Kind: Zirkel mit fester Mine, spitzer Bleistift, Lineal, Pappunterlage, 4 Blankoblätter A4, 1 Blatt Karopapier (5 mm), 2 Buntstifte\nHof: 6 Schnüre (je 80 cm, an einem Ende Schlaufe um die Kreide), 6 Stücke Straßenkreide. Bei Regen Packpapier und dicke Stifte in der Aula\nTafel: Sechserblüte auf A3 (Radius 8 cm, vorher gezeichnet), 7 Klebepunkte, Wortspeicher\nBasis (je 3 Kärtchen auf Karopapier, etwa 3-mal kopiert): Musterkarte A, B, C mit fertigem Bild und Kreuzen (siehe Notizen), dazu Satzstreifen\nErweitert: Durchmesserkarte „Dein größter Kreis hat den Durchmesser 10 cm. Zeichne darin zwei Kreise mit dem Durchmesser 5 cm, die sich in M berühren. Erfinde weiter.“\nErsatz: 3 Zirkel, Minen, Anspitzer",
-  "notizen": "Didaktischer Schwerpunkt\n– Ein Kreisbild ist planbar: Wer Mittelpunkte und Radien kennt, kann es nachbauen. Schönheit ist Anlass, Genauigkeit das Lernziel.\n– Das Geodreieck spielt heute keine Rolle.\nSechserblüte (vorher selbst zeichnen)\n– Kreis um M mit Radius 4 cm. Irgendwo auf der Linie P markieren und um P mit demselben Radius zeichnen.\n– Dieser Kreis schneidet den ersten zweimal. In einem Schnittpunkt einstechen, dann im gleichen Drehsinn weiter, insgesamt sechs Mittelpunkte auf dem Rand.\n– Es genügen die Bögen innerhalb des ersten Kreises. Ganze Kreise passen auch auf A4.\nMusterkarten (Radius immer 2 cm, das sind 4 Kästchen)\n– A Kette: drei Kreuze auf einer Linie, jeweils 4 Kästchen Abstand.\n– B Kleeblatt: vier Kreuze als Ecken eines Quadrats mit 4 Kästchen Seitenlänge.\n– C Stern: ein Kreuz in der Mitte, je eines 4 Kästchen oben, unten, links und rechts.\nSatzstreifen (Basis)\n– „Mache ein Kreuz in die Mitte und nenne es M.“\n– „Mache ein weiteres Kreuz ___ Kästchen ___ von M.“ (rechts, links, oben, unten)\n– „Stich in ___ ein und zeichne einen Kreis mit dem Radius ___ cm.“\nWortspeicher\n– der Mittelpunkt M, der Radius, der Durchmesser, der Schnittpunkt, die Kreislinie, einstechen\nBeispielanleitung zum Vorlesen\n– „1. Mache in der Blattmitte ein Kreuz und nenne es M. 2. Zeichne um M einen Kreis mit dem Radius 6 cm. 3. Ziehe eine waagerechte Linie durch M. 4. Zeichne um die beiden Schnittpunkte je einen Kreis mit dem Radius 3 cm.“\n– Bedingung für eigene Pläne: höchstens fünf Kreise, kein Radius größer als 8 cm.\nTafelbild\n– Jeder Kreis hat einen Mittelpunkt M. Vom Mittelpunkt zur Kreislinie ist es überall der Radius r. Der Durchmesser ist doppelt so lang wie der Radius.\nDifferenzierung\n– Basis: Musterkarte auf Karopapier, immer 2 cm Radius, Satzstreifen. Sie bauen ebenfalls nach einem Partnerplan.\n– Erweitert: Durchmesserkarte (Radien 5 cm und 2 cm 5 mm), Plan in eigenen Sätzen mit den Fachwörtern.\n– Paare möglichst ähnlich stark bilden, damit der Plan baubar bleibt.\nSicherheit\n– Zirkelspitze zeigt nach unten, Zirkel wird nie in der Hand getragen oder weitergeworfen, nach Gebrauch zuklappen und ins Etui.\n– Auf dem Hof eine Fläche ohne Verkehr wählen, Abstand zwischen den Gruppen.\nWenn die Zeit knapp wird\n– Den zweiten Schnurkreis nur eine Gruppe vorführen lassen. In der Tauschwerkstatt baut nur ein Kind je Paar nach, den zweiten Plan prüfen beide durch Lesen.",
+  "material": "Je Kind: Zirkel mit fester Mine, spitzer Bleistift, Lineal, Pappunterlage, 4 Blankoblätter A4, 1 Blatt Karopapier (5 mm), 2 Buntstifte\n6 Schnüre (je 80 cm mit Schlaufe), 6 Stücke Straßenkreide\n1 Sechserblüte auf A3, 7 Klebepunkte\n3 Ersatzzirkel, Minen, Anspitzer",
+  "notizen": "Plan B\n– Regen: Schnurkreise mit dicken Stiften auf Packpapier in der Aula.\n– Zeitnot: Den zweiten Schnurkreis führt nur eine Gruppe vor. In der Tauschwerkstatt baut nur ein Kind je Paar nach, den zweiten Plan prüfen beide lesend.\nErwartete Ergebnisse\n– Jedes Kind hat drei Kreise um einen Punkt und eine Sechserblüte, meist mit kleiner Lücke beim letzten Bogen.\n– Ein Bauplan mit 3 bis 4 Schritten. Oft fehlt zuerst, wo eingestochen wird.\nSicherheit\n– Zirkelspitze zeigt nach unten. Zirkel nicht in der Hand herumtragen, nach Gebrauch zuklappen und ins Etui.\n– Auf dem Hof Abstand zwischen den Gruppen, Schnur nicht um Körperteile wickeln.\nOrganisation\n– Paare möglichst ähnlich stark bilden, damit die Pläne baubar bleiben.\n– Zum Vergleichen am Fenster nacheinander je drei Paare.",
   "sachanalyse": "Kreis, Radius, Durchmesser\n– Jeder Kreis hat einen Mittelpunkt, der Abstand von dort zur Kreislinie heißt Radius [[mrdk 276]]\n– Der Durchmesser verläuft durch den Mittelpunkt und ist doppelt so lang wie der Radius [[mrdk 277]]\n– Ist der Durchmesser vorgegeben, wird er zuerst halbiert, denn am Zirkel stellt man den Radius ein [[mrdk 277]]\nUmgang mit dem Zirkel\n– Man zeichnet mit Unterlage, fasst den Zirkel oben am Griff, hält ihn leicht schräg und dreht locker aus dem Handgelenk [[mrdk 277]]\n– Ein typischer Fehler ist, an den Schenkeln statt an der Halterung zu drehen [[pkepkze]]\n– Auf Karopapier lässt sich der Radius gut einstellen [[pkepkze]]\n– Das weiße Blatt zwingt zum genauen Zeichnen und folgt am besten nach dem Zeichnen auf Rastern [[pkepkze]]\nKreisbilder planen und beschreiben\n– Bei Kreismustern findet man zuerst die Mittelpunkte, misst dann den Radius und zeichnet weiter [[mrdk 273–279]]\n– Eigene Muster lassen sich ausstellen, in Zeichenanleitungen beschreiben oder in einer Musterkartei sammeln [[mrdk 273–279]]\n– Zum Zeichnen braucht es Wissen, wie ein Objekt aufs Papier abgebildet wird und wie man die Zeichnung ausführt [[pkepkze]]\n– Kinder sollen Wörter wie Radius und Kreisbogen fachgerecht verwenden und Bögen mit dem Zirkel zeichnen [[pkcwzg]]",
   "lernvoraussetzungen": "Die Kinder messen und zeichnen Strecken mit dem Lineal in cm und mm. Den Zirkel haben manche schon benutzt, Kreise gezielt nach Radius zu planen ist neu. Kurze Sätze in der Reihenfolge eines Vorgangs können sie schreiben.",
   "lv": {
@@ -413,7 +478,152 @@
    "Der Schüler kann mit dem Zirkel an der Sechserblüte genau Kreise mit gegebenem Radius um vorgegebene Mittelpunkte zeichnen.",
    "Der Schüler kann für ein eigenes Kreisornament so genau, dass ein Partnerkind danach bauen kann, eine Zeichenanleitung in drei bis vier Schritten schreiben.",
    "Der Schüler kann durch den Vergleich von Nachbau und Vorlage am Text der Anleitung klären, welcher Schritt ungenau war."
-  ]
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Musterkarten",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "basis",
+    "saetze": 3,
+    "liste": [
+     {
+      "v": "A",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='-2 -2 184 104'><path d='M0 0V100' stroke='#bbb' stroke-width='.6'/><path d='M10 0V100' stroke='#bbb' stroke-width='.6'/><path d='M20 0V100' stroke='#bbb' stroke-width='.6'/><path d='M30 0V100' stroke='#bbb' stroke-width='.6'/><path d='M40 0V100' stroke='#bbb' stroke-width='.6'/><path d='M50 0V100' stroke='#bbb' stroke-width='.6'/><path d='M60 0V100' stroke='#bbb' stroke-width='.6'/><path d='M70 0V100' stroke='#bbb' stroke-width='.6'/><path d='M80 0V100' stroke='#bbb' stroke-width='.6'/><path d='M90 0V100' stroke='#bbb' stroke-width='.6'/><path d='M100 0V100' stroke='#bbb' stroke-width='.6'/><path d='M110 0V100' stroke='#bbb' stroke-width='.6'/><path d='M120 0V100' stroke='#bbb' stroke-width='.6'/><path d='M130 0V100' stroke='#bbb' stroke-width='.6'/><path d='M140 0V100' stroke='#bbb' stroke-width='.6'/><path d='M150 0V100' stroke='#bbb' stroke-width='.6'/><path d='M160 0V100' stroke='#bbb' stroke-width='.6'/><path d='M170 0V100' stroke='#bbb' stroke-width='.6'/><path d='M180 0V100' stroke='#bbb' stroke-width='.6'/><path d='M0 0H180' stroke='#bbb' stroke-width='.6'/><path d='M0 10H180' stroke='#bbb' stroke-width='.6'/><path d='M0 20H180' stroke='#bbb' stroke-width='.6'/><path d='M0 30H180' stroke='#bbb' stroke-width='.6'/><path d='M0 40H180' stroke='#bbb' stroke-width='.6'/><path d='M0 50H180' stroke='#bbb' stroke-width='.6'/><path d='M0 60H180' stroke='#bbb' stroke-width='.6'/><path d='M0 70H180' stroke='#bbb' stroke-width='.6'/><path d='M0 80H180' stroke='#bbb' stroke-width='.6'/><path d='M0 90H180' stroke='#bbb' stroke-width='.6'/><path d='M0 100H180' stroke='#bbb' stroke-width='.6'/><circle cx='50' cy='50' r='40' fill='none' stroke='black' stroke-width='1.6'/><path d='M46 46l8 8M54 46l-8 8' stroke='red' stroke-width='2'/><circle cx='90' cy='50' r='40' fill='none' stroke='black' stroke-width='1.6'/><path d='M86 46l8 8M94 46l-8 8' stroke='red' stroke-width='2'/><circle cx='130' cy='50' r='40' fill='none' stroke='black' stroke-width='1.6'/><path d='M126 46l8 8M134 46l-8 8' stroke='red' stroke-width='2'/></svg>"
+     },
+     {
+      "v": "B",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='-2 -2 164 164'><path d='M0 0V160' stroke='#bbb' stroke-width='.6'/><path d='M10 0V160' stroke='#bbb' stroke-width='.6'/><path d='M20 0V160' stroke='#bbb' stroke-width='.6'/><path d='M30 0V160' stroke='#bbb' stroke-width='.6'/><path d='M40 0V160' stroke='#bbb' stroke-width='.6'/><path d='M50 0V160' stroke='#bbb' stroke-width='.6'/><path d='M60 0V160' stroke='#bbb' stroke-width='.6'/><path d='M70 0V160' stroke='#bbb' stroke-width='.6'/><path d='M80 0V160' stroke='#bbb' stroke-width='.6'/><path d='M90 0V160' stroke='#bbb' stroke-width='.6'/><path d='M100 0V160' stroke='#bbb' stroke-width='.6'/><path d='M110 0V160' stroke='#bbb' stroke-width='.6'/><path d='M120 0V160' stroke='#bbb' stroke-width='.6'/><path d='M130 0V160' stroke='#bbb' stroke-width='.6'/><path d='M140 0V160' stroke='#bbb' stroke-width='.6'/><path d='M150 0V160' stroke='#bbb' stroke-width='.6'/><path d='M160 0V160' stroke='#bbb' stroke-width='.6'/><path d='M0 0H160' stroke='#bbb' stroke-width='.6'/><path d='M0 10H160' stroke='#bbb' stroke-width='.6'/><path d='M0 20H160' stroke='#bbb' stroke-width='.6'/><path d='M0 30H160' stroke='#bbb' stroke-width='.6'/><path d='M0 40H160' stroke='#bbb' stroke-width='.6'/><path d='M0 50H160' stroke='#bbb' stroke-width='.6'/><path d='M0 60H160' stroke='#bbb' stroke-width='.6'/><path d='M0 70H160' stroke='#bbb' stroke-width='.6'/><path d='M0 80H160' stroke='#bbb' stroke-width='.6'/><path d='M0 90H160' stroke='#bbb' stroke-width='.6'/><path d='M0 100H160' stroke='#bbb' stroke-width='.6'/><path d='M0 110H160' stroke='#bbb' stroke-width='.6'/><path d='M0 120H160' stroke='#bbb' stroke-width='.6'/><path d='M0 130H160' stroke='#bbb' stroke-width='.6'/><path d='M0 140H160' stroke='#bbb' stroke-width='.6'/><path d='M0 150H160' stroke='#bbb' stroke-width='.6'/><path d='M0 160H160' stroke='#bbb' stroke-width='.6'/><circle cx='60' cy='60' r='40' fill='none' stroke='black' stroke-width='1.6'/><path d='M56 56l8 8M64 56l-8 8' stroke='red' stroke-width='2'/><circle cx='100' cy='60' r='40' fill='none' stroke='black' stroke-width='1.6'/><path d='M96 56l8 8M104 56l-8 8' stroke='red' stroke-width='2'/><circle cx='60' cy='100' r='40' fill='none' stroke='black' stroke-width='1.6'/><path d='M56 96l8 8M64 96l-8 8' stroke='red' stroke-width='2'/><circle cx='100' cy='100' r='40' fill='none' stroke='black' stroke-width='1.6'/><path d='M96 96l8 8M104 96l-8 8' stroke='red' stroke-width='2'/></svg>"
+     },
+     {
+      "v": "C",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='-2 -2 164 164'><path d='M0 0V160' stroke='#bbb' stroke-width='.6'/><path d='M10 0V160' stroke='#bbb' stroke-width='.6'/><path d='M20 0V160' stroke='#bbb' stroke-width='.6'/><path d='M30 0V160' stroke='#bbb' stroke-width='.6'/><path d='M40 0V160' stroke='#bbb' stroke-width='.6'/><path d='M50 0V160' stroke='#bbb' stroke-width='.6'/><path d='M60 0V160' stroke='#bbb' stroke-width='.6'/><path d='M70 0V160' stroke='#bbb' stroke-width='.6'/><path d='M80 0V160' stroke='#bbb' stroke-width='.6'/><path d='M90 0V160' stroke='#bbb' stroke-width='.6'/><path d='M100 0V160' stroke='#bbb' stroke-width='.6'/><path d='M110 0V160' stroke='#bbb' stroke-width='.6'/><path d='M120 0V160' stroke='#bbb' stroke-width='.6'/><path d='M130 0V160' stroke='#bbb' stroke-width='.6'/><path d='M140 0V160' stroke='#bbb' stroke-width='.6'/><path d='M150 0V160' stroke='#bbb' stroke-width='.6'/><path d='M160 0V160' stroke='#bbb' stroke-width='.6'/><path d='M0 0H160' stroke='#bbb' stroke-width='.6'/><path d='M0 10H160' stroke='#bbb' stroke-width='.6'/><path d='M0 20H160' stroke='#bbb' stroke-width='.6'/><path d='M0 30H160' stroke='#bbb' stroke-width='.6'/><path d='M0 40H160' stroke='#bbb' stroke-width='.6'/><path d='M0 50H160' stroke='#bbb' stroke-width='.6'/><path d='M0 60H160' stroke='#bbb' stroke-width='.6'/><path d='M0 70H160' stroke='#bbb' stroke-width='.6'/><path d='M0 80H160' stroke='#bbb' stroke-width='.6'/><path d='M0 90H160' stroke='#bbb' stroke-width='.6'/><path d='M0 100H160' stroke='#bbb' stroke-width='.6'/><path d='M0 110H160' stroke='#bbb' stroke-width='.6'/><path d='M0 120H160' stroke='#bbb' stroke-width='.6'/><path d='M0 130H160' stroke='#bbb' stroke-width='.6'/><path d='M0 140H160' stroke='#bbb' stroke-width='.6'/><path d='M0 150H160' stroke='#bbb' stroke-width='.6'/><path d='M0 160H160' stroke='#bbb' stroke-width='.6'/><circle cx='80' cy='80' r='40' fill='none' stroke='black' stroke-width='1.6'/><path d='M76 76l8 8M84 76l-8 8' stroke='red' stroke-width='2'/><circle cx='80' cy='40' r='40' fill='none' stroke='black' stroke-width='1.6'/><path d='M76 36l8 8M84 36l-8 8' stroke='red' stroke-width='2'/><circle cx='80' cy='120' r='40' fill='none' stroke='black' stroke-width='1.6'/><path d='M76 116l8 8M84 116l-8 8' stroke='red' stroke-width='2'/><circle cx='40' cy='80' r='40' fill='none' stroke='black' stroke-width='1.6'/><path d='M36 76l8 8M44 76l-8 8' stroke='red' stroke-width='2'/><circle cx='120' cy='80' r='40' fill='none' stroke='black' stroke-width='1.6'/><path d='M116 76l8 8M124 76l-8 8' stroke='red' stroke-width='2'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Satzstreifen",
+    "art": "karten",
+    "gr": "streifen",
+    "stufe": "basis",
+    "saetze": 9,
+    "liste": [
+     {
+      "v": "Mache ein Kreuz in die Mitte. Nenne es M.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Mache ein Kreuz ___ Kästchen ______ von ___.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Stich bei ___ ein. Kreis mit Radius ___ cm.",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Durchmesserkarte",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "erw",
+    "saetze": 8,
+    "liste": [
+     {
+      "v": "Zeichne einen Kreis mit dem Durchmesser 10 cm um M. Zeichne darin zwei Kreise mit dem Durchmesser 5 cm, die sich in M berühren. Erfinde weiter.",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Tafelbild und Wortspeicher",
+    "art": "text",
+    "text": "Jeder Kreis hat einen Mittelpunkt M.\nVom Mittelpunkt zur Kreislinie ist es überall gleich weit: der Radius r.\nDer Durchmesser geht durch M. Er ist doppelt so lang wie der Radius.\n\nWortspeicher: der Mittelpunkt M, der Radius, der Durchmesser, der Schnittpunkt, die Kreislinie, einstechen\n\nRegeln für eigene Pläne: höchstens 5 Kreise, kein Radius größer als 6 cm."
+   },
+   {
+    "id": "k5",
+    "name": "Beispielanleitung zum Vorlesen",
+    "art": "text",
+    "text": "1. Mache in der Blattmitte ein Kreuz und nenne es M.\n2. Zeichne um M einen Kreis mit dem Radius 6 cm.\n3. Ziehe eine gerade Linie von links nach rechts durch M.\n4. Die Linie trifft den Kreis zweimal. Zeichne um diese beiden Punkte je einen Kreis mit dem Radius 3 cm."
+   },
+   {
+    "id": "k6",
+    "name": "Lösungen",
+    "art": "text",
+    "text": "Sechserblüte: Kreis um M mit Radius 4 cm. P auf der Kreislinie markieren, um P mit demselben Radius einen Bogen zeichnen. In einem Schnittpunkt mit dem ersten Kreis einstechen und so weiter, sechs Mittelpunkte auf dem Rand. Die Bögen innerhalb des ersten Kreises genügen.\n\nRätsel in der Reflexion: 12 cm ist der Durchmesser, der Zirkel wird auf 6 cm geöffnet.\n\nReserve (beide Radien 3 cm): einmal berühren bei 6 cm Abstand der Mittelpunkte, zweimal schneiden bei weniger als 6 cm (aber nicht 0), nicht treffen bei mehr als 6 cm."
+   }
+  ],
+  "vorher": [
+   {
+    "t": "Sechserblüte mit Radius 8 cm auf A3 zeichnen (nur die Bögen im großen Kreis), Einstichstellen nicht markieren",
+    "tage": 2
+   },
+   {
+    "t": "Sechserblüte, die drei Musterbilder und die Beispielanleitung einmal selbst auf A4 zeichnen",
+    "tage": 2
+   },
+   {
+    "t": "Zirkel prüfen: Gelenk fest, Mine spitz. 3 Ersatzzirkel bereitlegen",
+    "tage": 1
+   },
+   {
+    "t": "6 Schnüre von je 80 cm mit einer Schlaufe für die Kreide knoten",
+    "tage": 1
+   },
+   {
+    "t": "Musterkarten, Satzstreifen und Durchmesserkarten drucken und schneiden",
+    "tage": 1
+   },
+   {
+    "t": "Hofplatz ohne Verkehr festlegen, bei Regen die Aula und Packpapier bereitlegen",
+    "tage": 0
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Berühren, schneiden, verfehlen",
+   "min": 6,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Erkunden"
+   ],
+   "tz": [
+    2
+   ],
+   "lehrer": "Schreibt an: berühren, zweimal schneiden, nicht treffen. Sagt: „Zwei Kreise, beide mit Radius 3 cm. Wohin kommt der zweite Mittelpunkt, damit sie sich genau einmal berühren? Vermutet erst, dann zeichnet alle drei Fälle.“\nFragt: „Wie weit sind die Mittelpunkte beim Berühren auseinander?“",
+   "kinder": "Zeichnen eine Gerade, setzen M1 darauf und wählen M2.\nProbieren alle drei Fälle und messen den Abstand der Mittelpunkte.\nSagen: „Beim Berühren sind es 6 cm, das sind zweimal 3 cm.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "1 Blankoblatt je Kind, Zirkel, Lineal"
+    }
+   ],
+   "kommentar": "Lohnt sich für Paare, deren Pläne geprüft sind. Der Abstand der Mittelpunkte wird zur dritten Größe neben Mittelpunkt und Radius und erklärt, warum Kreise in Mustern sich treffen oder nicht."
+  },
+  "dida": {
+   "exemplar": "Ein Kreisbild wie die Sechserblüte steht für alle Muster, die aus wenigen festen Größen entstehen. Wer Mittelpunkte und Radien kennt, kann es nachbauen, auch ohne es gesehen zu haben. Der Weg vom Sehen über das Zerlegen zum Beschreiben lässt sich auf Schrägbilder und Baupläne übertragen.",
+   "gegenwart": "Blütenmuster mit dem Zirkel kennen viele Kinder aus Kunstunterricht, Mandalaheften oder von Kirchenfenstern und Pflaster. Anleitungen zum Nachbauen kennen sie von Spielzeug und Bastelbögen. Sie wissen, wie ärgerlich ein Schritt ist, der etwas verschweigt.",
+   "zukunft": "Radius und Durchmesser braucht man später für Umfang und Flächen. Das genaue Beschreiben einer Konstruktion ist der Anfang von Konstruktionstexten in der Sekundarstufe. Auch digitale Zeichenprogramme fragen nach Mittelpunkt und Radius.",
+   "struktur": "Ein Kreis ist durch Mittelpunkt und Radius vollständig festgelegt: Der eine bestimmt, wo er liegt, der andere, wie groß er ist. Der Durchmesser hängt am Radius und ist doppelt so lang. In der Sechserblüte liegen die neuen Mittelpunkte auf dem ersten Kreis, und weil der Radius gleich bleibt, passt er genau sechsmal herum.",
+   "zugang": "Auf dem Hof wird der Körper selbst zum Zirkel: Ein Kind ist der feste Punkt, die Schnur der Abstand. Die absichtlich verbeulte zweite Figur macht fragwürdig, was am Zirkel unsichtbar bleibt. Die aufgehängte Blüte ohne Einstichstellen stellt danach das Rätsel, wo gestochen wurde.",
+   "reduktion": "Ausgewählt sind Kreise, ihre Mittelpunkte und Radien; Umfang, Kreisfläche und Kreisbogenlänge bleiben weg. Gezeichnete Kreislinien haben eine Breite und sind nie exakt, „genau gleich“ heißt deshalb, dass die Bilder beim Übereinanderlegen kaum abweichen. Dass der Radius sechsmal auf den Kreis passt, wird zeichnend erfahren und nicht bewiesen.",
+   "methodik": "Die Schnur kommt vor dem Zirkel, damit die zwei festen Größen erlebt sind, bevor ein Gerät sie versteckt. Die Kinder zeichnen die Blüte erst, nachdem sie ihren Bauplan vermutet haben, sonst wäre es Abmalen. Die Anleitung wird nicht der Lehrkraft gegeben, sondern einem Kind, weil erst dessen Nachbau zeigt, was im Text fehlt.",
+   "diff": "Alle zeichnen die Blüte, schreiben einen Plan und bauen nach einem fremden Plan. Basis arbeitet auf Karopapier mit Musterkarte, festem Radius 2 cm und Satzstreifen. Erweitert rechnet mit der Durchmesserkarte Radien aus und formuliert frei. Die Lehrkraft entscheidet am Probeblatt: Wer die drei Kreise nicht um denselben Punkt schließt, bekommt Karopapier und Musterkarte.",
+   "schwierig": "Der Zirkel verstellt sich, weil er an den Schenkeln gedreht wird: Die Hand wandert an den Griff, der Radius wird am Lineal neu geprüft. Der Durchmesser wird als Radius eingestellt: Das Kind zeigt am Tafelbild, welche Strecke am Zirkel liegt, und halbiert. Im Plan fehlt der Einstichpunkt: Die Lehrkraft liest den Satz vor und setzt den Zirkel absichtlich an eine falsche Stelle."
+  }
  },
  "blaetter": []
 }

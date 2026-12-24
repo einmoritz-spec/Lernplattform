@@ -6,7 +6,7 @@
  "dauer": 45,
  "funktion": "Erarbeitung",
  "plan": {
-  "grobziel": "Formmerkmale der Adjektive vor und nach dem Nomen anwenden und begründen",
+  "grobziel": "Adjektive in der Wortgruppe vor dem Nomen richtig beugen und begründen, wann eine Endung dazukommt",
   "grobMeta": {
    "th": [
     "sach",
@@ -14,11 +14,11 @@
    ],
    "kb": "Sprache und Sprachgebrauch untersuchen",
    "quelle": {
-    "id": "th10-d-10",
-    "t": "Formmerkmale der Wortarten anwenden und Bezüge zur Satzkonstruktion herstellen"
+    "id": "th26-d-einsichten",
+    "t": "Nomen deklinieren"
    }
   },
-  "grobziel2": "Beim Vorsprechen eigener Sätze die gesprochene Standardsprache nutzen",
+  "grobziel2": "Gebaute Sätze mit hörbaren Endungen deutlich und verständlich vorsprechen",
   "grobMeta2": {
    "th": [
     "methode",
@@ -26,8 +26,8 @@
    ],
    "kb": "Sprechen",
    "quelle": {
-    "id": "kmk-d-su2",
-    "t": "nutzen die Konventionen der gesprochenen Standardsprache für die Gestaltung ihrer Äußerungen"
+    "id": "th26-d-2",
+    "t": "deutlich und für andere verständlich sprechen"
    }
   },
   "kinderziel": "Heute finden wir heraus, wann ein Wiewort hinten etwas dazubekommt.",
@@ -133,16 +133,17 @@
      1,
      3
     ],
-    "lehrer": "Gibt vier Kindern die großen Karten „Die“, „Gans“, „ist“, „alt“ und stellt sie als Satz auf.\nBittet „alt“: „Lauf vor die Gans.“ Das Kind mit „ist“ setzt sich.\nLässt alle lesen und fragt: „Klingt das richtig? Was fehlt?“\nKlammert dem Kind eine große Endung „e“ an die Karte und lässt neu lesen.\nSchreibt die Forscherfrage an die Tafel: Wann wächst dem Wort ein Ende?",
+    "lehrer": "Gibt vier Kindern die großen Karten „Die“, „Gans“, „ist“, „alt“ und stellt sie als Satz auf.\nBittet „alt“: „Lauf vor die Gans.“ Das Kind mit „ist“ setzt sich.\nLässt alle lesen und fragt: „Klingt das richtig? Was fehlt?“\nKlammert dem Kind eine große Endung „e“ an die Karte und lässt neu lesen.\nSchreibt die Forscherfrage an die Tafel: Wann wächst dem Wort ein Ende?\nSagt: „Heute findet ihr heraus, wann ein Wiewort hinten etwas dazubekommt.“",
     "kinder": "Lesen im Chor: „Die Gans ist alt.“\nSehen zu, wie „alt“ zwischen „Die“ und „Gans“ läuft.\nLesen „Die alt Gans“ und rufen: „Da fehlt ein e!“\nLesen: „Die alte Gans.“ und hängen die Stimme an das e.\nLesen die Frage und äußern erste Vermutungen.",
     "medien": [
      {
-      "typ": "frei",
-      "name": "Wortkarten A4: „Die“, „Gans“, „ist“, „alt“"
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Große Satzkarten mit Endung e"
      },
      {
       "typ": "frei",
-      "name": "große Endungskarte „e“ mit Wäscheklammer"
+      "name": "2 Wäscheklammern"
      }
     ],
     "kommentar": "Der falsche Satz „Die alt Gans“ lässt die Kinder die Endung selbst verlangen. Sie erleben die Beugung, bevor sie benannt wird.",
@@ -164,12 +165,33 @@
      2,
      3
     ],
-    "lehrer": "Verteilt die Gruppenkörbe und erklärt an einem Beispiel die Runde: Satz legen, Adjektiv nach vorn schieben, Klammer wählen, laut lesen, eintragen.\nStartet den Timer: 8 Minuten für Teil 1, dann ein Gong für Teil 2 „Ich helfe …“.\nFragt in den Gruppen: „Welches Ende hört ihr? Wo steht das Wort jetzt?“\nLegt beim Gong die Karten „Ich“, „helfe“, „dem“, „der“, „dem“ in jeden Korb.\nGibt den Prüfer-Kindern die Fallkarte.",
+    "lehrer": "Verteilt je Gruppe einen Korb und macht eine Runde vor: Satz legen, Adjektiv vor das Nomen schieben, Endung wählen, laut lesen, eintragen.\nStartet den Timer: 8 Minuten für Teil 1, dann ein Gong für Teil 2 „Ich helfe …“.\nFragt in den Gruppen: „Welches Ende hört ihr? Wo steht das Wort jetzt?“\nÖffnet beim Gong mit allen den Umschlag und liest vor: „Ich helfe dem …“\nGibt den Prüfer-Kindern die Fallkarte.",
     "kinder": "Legen: „Der Esel ist alt.“, „Die Gans ist nass.“, „Das Schaf ist klein.“\nSchieben das Adjektiv vor das Nomen, klammern die Endung an und lesen die Wortgruppe laut: „die nasse Gans“.\nTragen beide Fassungen in die Spalten „vorn“ und „hinten“ ein.\nBauen „Ich helfe dem alten Esel.“, „… der nassen Gans.“, „… dem kleinen Schaf.“ und merken: „Jetzt ist es en!“\nPrüfer-Kinder sagen die Endung voraus und setzen „die nasse Gans“ in vier Sätze.",
     "medien": [
      {
-      "typ": "frei",
-      "name": "je Gruppe ein Korb mit Wortkarten und Endungsklammern"
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Gruppenkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Endungskarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Teil 2: Ich helfe"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Fallkarte für die Prüfer"
+     },
+     {
+      "typ": "karten",
+      "ref": "k8",
+      "name": "Lösung der Fallkarte"
      },
      {
       "typ": "blatt",
@@ -178,12 +200,12 @@
      {
       "typ": "werkz",
       "ref": "timer",
-      "name": "Timer"
+      "name": "timer"
      },
      {
       "typ": "werkz",
       "ref": "laut",
-      "name": "Lautstärke-Anzeige"
+      "name": "laut"
      }
     ],
     "kommentar": "Die Karten lassen sich verschieben, so bleibt das Wort gleich und nur der Platz ändert sich. Mit „Ich helfe“ wechselt der Fall und damit die Endung, ohne dass ein Fachbegriff nötig ist.",
@@ -196,6 +218,16 @@
      "Fertig, wenn die Spalten vorn und hinten und die drei Sätze mit „Ich helfe“ stehen.",
      "Der Vorleser liest jede Zeile laut, die Gruppe prüft mit dem Ohr.",
      "Korb mit Karten und Blatt „Forschertabelle“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Satzbauer, Klammerer und Vorleser legen die drei Sätze, klammern die bereitgelegten e-Endungen an und lesen laut. In Teil 2 wechseln sie auf „en“."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Das Prüfer-Kind sagt jede Endung voraus, bevor geklammert wird, und setzt mit der Fallkarte „die nasse Gans“ in alle vier Fälle ein."
+     }
     ]
    },
    {
@@ -218,12 +250,13 @@
     "kinder": "Die drei Kinder spielen, alle raten das Wort.\nAntworten in ganzen Sätzen: „Die Gans singt falsch.“\nProbieren „singt falsche“ und lachen: „Das geht nicht, beim Verb bleibt es so.“\nErgänzen: „dem falschen Lied“, „das falsche Lied“, „der ruhige Blick“.\nTragen die drei Sätze in die Spalte „beim Verb“ ein.\nAntworten: „Der Platz entscheidet. Vor dem Nomen wächst eine Endung.“",
     "medien": [
      {
-      "typ": "frei",
-      "name": "drei Spielzettel mit den Sätzen aus den Notizen"
+      "typ": "karten",
+      "ref": "k6",
+      "name": "Spielzettel"
      },
      {
       "typ": "frei",
-      "name": "Tafel"
+      "name": "Tafel, Endungsklammern"
      }
     ],
     "kommentar": "Die Kinder sehen, dass Adjektive auch ein Tun beschreiben und dort unverändert bleiben. Die Gegenprobe vor dem Nomen zeigt, dass dasselbe Wort dort eine Endung bekommt.",
@@ -252,8 +285,9 @@
       "ref": "b1"
      },
      {
-      "typ": "frei",
-      "name": "Tafel mit dem Satzanfang „Vor dem Nomen …“"
+      "typ": "karten",
+      "ref": "k7",
+      "name": "Tafelbild"
      }
     ],
     "kommentar": "Die eigene Formulierung zwingt dazu, die Stellung als Grund zu nennen. Die Prüfung am Beispiel macht eine ungenaue Regel sichtbar.",
@@ -287,16 +321,17 @@
     "kinder": "Zeigen nach jedem Satz ihr Zeichen und begründen einzelne: „Mutige steht vor Hund.“\nBeantworten die Frage: „Ein Ende wächst vor dem Nomen.“\nSchätzen sich mit dem Daumen ein und nennen ein Wort, bei dem sie noch unsicher sind.",
     "medien": [
      {
-      "typ": "frei",
-      "name": "Wortkarten „Die“, „Gans“, „ist“, „alt“"
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Große Satzkarten mit Endung e"
      }
     ],
     "kommentar": "Neue Wörter prüfen, ob die Regel übertragen wird. Die Rückkehr zum Anfangssatz schließt den Bogen.",
     "kommentarAp": "Die Körperzeichen lassen alle gleichzeitig antworten, niemand steht allein vorn."
    }
   ],
-  "material": "Für vorn: Wortkarten A4 „Die“, „Gans“, „ist“, „alt“, eine große Endungskarte „e“, 2 Wäscheklammern; 3 Spielzettel\n6 Gruppenkörbe, je: Wortkarten „Der“, „Die“, „Das“, „Ein“, „Esel“, „Gans“, „Schaf“, „ist“, „alt“, „nass“, „klein“\nJe Korb: 6 Endungsklammern (je 2 mit „e“ und „en“, je 1 mit „er“ und „es“)\nJe Korb in einem Umschlag für Teil 2: „Ich“, „helfe“, „dem“, „der“, „dem“\nBasis: 2 extra e-Klammern, schon bereitgelegt. Erweitert (Prüfer): 6 Fallkarten, je eine mit vier Satzrahmen (Notizen)\nJe Kind 1 Blatt „Forschertabelle“, Bleistift; Tafel, Timer, Lautstärke-Anzeige",
-  "notizen": "Didaktischer Schwerpunkt\n– Eine Einsicht: Vor dem Nomen wird das Adjektiv gebeugt, nach „ist, wird, bleibt“ und beim Verb bleibt es unverändert.\n– Nur die Stellung wird untersucht. Die Namen der Fälle fallen nicht, außer die Kinder bringen sie mit.\n\nKarten und Rollen\n– Satzbauer: legt den Satz. Klammerer (Basis): klammert die Endung an. Vorleser: liest laut. Prüfer (Erweitert): hört zu und prüft, in Teil 2 mit der Fallkarte.\n– Die Adjektivkarten haben rechts Platz für die Klammer.\n– Spielzettel: „Du bist die Gans: Singe falsch.“, „Du bist der Esel: Rufe leise.“, „Du bist das Schaf: Warte ruhig.“\n– Fallkarte: 1. … schnattert. 2. Der Stall … ist leer. 3. Ich gebe … Futter. 4. Ich sehe … . Setze „die nasse Gans“ ein. Sage zuerst das Ende voraus.\n– Lösung Fallkarte: Die nasse Gans schnattert. Der Stall der nassen Gans ist leer. Ich gebe der nassen Gans Futter. Ich sehe die nasse Gans.\n\nTafelbild\n– Überschrift: Wann wächst dem Wort ein Ende?\n– vorn: die alte Gans, das falsche Lied (Endung unterstrichen)\n– hinten: Die Gans ist alt. Die Suppe wird kalt.\n– beim Verb: Die Gans singt falsch.\n– Regel: Vor dem Nomen bekommt das Adjektiv eine Endung. Nach „ist, wird, bleibt“ und beim Verb bleibt es gleich.\n\nZu erwarten\n– „ein alter Esel“ statt „der alte Esel“ ist richtig: Auch hier steht das Wort vor dem Nomen und bekommt eine Endung, diesmal „er“. Dafür liegen „Ein“ und die er- und es-Klammern im Korb.\n– Bei Wörtern auf e wie „leise“ hört man vor „das Lied“ keine neue Endung. Darum vorn mit „falsch“ und „zornig“ üben.\n\nDifferenzierung\n– Basis: erster Fall mit der, die, das, e-Klammern liegen bereit, Satzanfang für die Regel.\n– Erweitert: Prüfer-Rolle mit Fallkarte, Vorhersage der Endung, Beispiele für alle drei Plätze.\n– Sprache: Endungen beim Sprechen deutlich betonen und vor dem Schreiben nachsprechen.\n\nWenn die Zeit knapp wird\n– Teil 2 „Ich helfe“ nur mit dem Esel bauen, die anderen zwei mündlich.\n– In der Verwandlung genügen Gans und Esel.",
+  "material": "6 Körbe, 6 kleine Wäscheklammern je Korb, 6 Umschläge\n2 große Wäscheklammern für die Satzkarten\nJe Kind 1 Blatt „Forschertabelle“ und 1 Bleistift\nTafel, Timer, Lautstärke-Anzeige",
+  "notizen": "Plan B\n– Zeit knapp: In Teil 2 nur den Esel bauen, Gans und Schaf mündlich. In der Verwandlung genügen Gans und Esel.\n– Eine Gruppe ist blockiert: Satz für sie vorlesen und nur die Endung wählen lassen.\nErwartete Ergebnisse\n– vorn: der alte Esel, die nasse Gans, das kleine Schaf. hinten: Der Esel ist alt. Die Gans ist nass. Das Schaf ist klein.\n– Teil 2: Ich helfe dem alten Esel, der nassen Gans, dem kleinen Schaf.\nOrganisation\n– Rollen: Satzbauer legt, Klammerer klammert, Vorleser liest, Prüfer prüft.\n– Endungskarten nach jedem Satz zurück in den Korb, „ein“ braucht „er“ (Esel) oder „es“ (Schaf).",
   "sachanalyse": "Platz vor dem Nomen\n– Steht das Adjektiv direkt vor dem Nomen, verändert es sich mit dem Nomen, es wird gebeugt (dekliniert) [[gsg 27]]\n– Männlich: der alte Esel, des alten Esels, dem alten Esel, den alten Esel [[gsg 27]]\n– Weiblich: die alte Gans, der alten Gans [[gsg 27]]\n– Sächlich: das alte Schaf, des alten Schafes, dem alten Schaf [[gsg 28]]\n– Auch in der Mehrzahl wird gebeugt: die alten Esel, den alten Eseln [[gsg 28]]\nPlatz nach dem Nomen und beim Verb\n– Nach dem Nomen ist das Adjektiv meist mit sein, werden oder bleiben verbunden und bleibt unverändert: Die Suppe ist salzig [[gsg 29]]\n– Es kann auch ein Verb näher beschreiben und ist dann ein Adverb, ebenfalls unverändert: Felix singt falsch [[gsg 29]]\nSchreibung\n– Adjektive werden kleingeschrieben [[gsg 26]]",
   "lernvoraussetzungen": "Die Kinder kennen Adjektive als Wiewörter und erkennen Nomen und ihre Artikel. Sie bilden mündlich meist richtige Endungen, haben aber noch nicht darüber nachgedacht, wann sie stehen. Arbeit mit Wortkarten in kleinen Gruppen ist ihnen vertraut.",
   "lv": {
@@ -361,6 +396,272 @@
    "Die Schülerinnen und Schüler können mit Endungsklammern richtig die Endung eines Adjektivs vor dem Nomen ergänzen.",
    "Die Schülerinnen und Schüler können beim Vorsprechen der gebauten Sätze deutlich Sätze mit passenden Adjektivformen formulieren.",
    "Die Schülerinnen und Schüler können mit der Forschertabelle mit eigenen Worten begründen, warum dasselbe Adjektiv nur an manchen Stellen eine Endung bekommt."
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Und wenn es viele sind?",
+   "min": 6,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Think-Pair-Share"
+   ],
+   "tz": [
+    2,
+    4
+   ],
+   "lehrer": "Schreibt an: „Der Esel ist alt.“ und daneben „die ___ Esel“.\nFragt: „Jetzt sind es viele. Was wächst vorn, was passiert hinten? Sagt es erst voraus, dann probiert es mit Gans und Schaf.“\nNimmt zum Schluss „Ich helfe den ___ Gänsen.“ dazu.",
+   "kinder": "Sagen voraus und sprechen: „die alten Esel“, „Die Esel sind alt.“\nBilden „die nassen Gänse“ und „die kleinen Schafe“ und setzen „Ich helfe den nassen Gänsen.“ ein.\nStellen fest: „Vorn kommt en dazu, hinten bleibt das Wort gleich.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "Tafel"
+    }
+   ],
+   "kommentar": "Die Mehrzahl prüft, ob die Regel auch bei neuen Formen trägt: Die Endung vorn ändert sich, nach „sind“ bleibt das Wort trotzdem unverändert. Sie lohnt sich, wenn die Regel früh steht."
+  },
+  "dida": {
+   "exemplar": "Drei Tiere mit männlichem, weiblichem und sächlichem Nomen stehen für jede Wortgruppe aus Artikel, Adjektiv und Nomen. Was an „alt“, „nass“ und „klein“ sichtbar wird, gilt für die vielen anderen Adjektive: Ihre Form richtet sich nach dem Platz im Satz.",
+   "gegenwart": "Die Kinder setzen diese Endungen täglich beim Sprechen, meist ohne sie zu bemerken. Beim Schreiben fehlen sie bei manchen oder werden verwechselt, besonders wenn Deutsch die zweite Sprache ist. Die Klammer macht das überhörte Wortende einmal anfassbar.",
+   "zukunft": "Die vier Fälle, die hier nur in Sätzen auftreten, werden später benannt. Wer weiß, dass sich das Adjektiv vor dem Nomen mit ihm verändert, kann in Aufsätzen Endungen prüfen und hat in weiteren Sprachen einen Anhaltspunkt für angepasste Wortformen.",
+   "struktur": "Entscheidend ist nicht das Wort, sondern seine Stellung. Vor dem Nomen gehört das Adjektiv zur Wortgruppe und übernimmt eine Endung, die von Geschlecht und Fall abhängt. Nach „ist“ oder beim Verb gehört es nicht zu dieser Gruppe und bleibt in der Grundform.",
+   "zugang": "Ein Kind läuft als „alt“ vor die Gans, und der Satz klingt plötzlich falsch. Diesen Fehler hören fast alle sofort und wollen ihn richten. Aus dem Hörurteil wird die Frage, warum dieselbe Karte hinten ohne Endung auskam.",
+   "reduktion": "Untersucht wird die Stellung, nicht das System der Fälle. Deren Namen fallen nicht; der Wechsel wird nur an „Ich helfe“ und in der Prüferaufgabe erlebt. Dass das Adjektiv beim Verb grammatisch als Adverb gilt, bleibt unerwähnt, weil sich an der Form nichts ändert.",
+   "methodik": "Verschiebbare Karten halten das Wort gleich und ändern nur den Platz, das leistet ein Lückentext nicht. Die Gruppe arbeitet vor dem Eintragen, damit jede Endung erst laut geprüft wird. Die Verbsätze folgen als Spiel im Halbkreis, weil die Kinder sie dort im Vergleich zur Tabelle deuten können.",
+   "diff": "Alle legen Sätze, hören die Endung und tragen die Tabelle ein. Basis: Klammern mit e liegen bereit, dazu der Satzanfang für die Regel. Erweitert: Prüferrolle mit Vorhersage und Fallkarte. Die Prüferrolle erhält, wer im Einstieg die fehlende Endung begründen konnte oder nach der ersten Runde ohne Zögern klammert.",
+   "schwierig": "„Die Gans ist alte“: beide Sätze nacheinander sprechen und die Klammer wieder abnehmen lassen. „Ein alter Esel“ ist richtig, auch dort steht das Wort vor dem Nomen, nur mit „er“. Bei „leise“ hört man vor „das Lied“ nichts Neues: lieber „falsch“ oder „zornig“ nehmen."
+  },
+  "vorher": [
+   {
+    "t": "Satz-, Gruppen-, Endungs- und Fallkarten drucken und schneiden; die Adjektivkarten rechts so lassen, dass eine Klammer Platz hat",
+    "tage": 2
+   },
+   {
+    "t": "Sechs Körbe packen, je 1 Umschlag mit den Karten für Teil 2 und 6 kleine Wäscheklammern dazulegen",
+    "tage": 1
+   },
+   {
+    "t": "Spielzettel falten, damit die Klasse sie nicht lesen kann",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Große Satzkarten mit Endung e",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Die",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Gans",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "ist",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "alt",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "e",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Gruppenkarten",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Der",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Die",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Das",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Ein",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Esel",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Gans",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Schaf",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "ist",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "alt",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "nass",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "klein",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Endungskarten",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "e",
+      "r": "",
+      "bild": "",
+      "n": 4
+     },
+     {
+      "v": "en",
+      "r": "",
+      "bild": "",
+      "n": 2
+     },
+     {
+      "v": "er",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "es",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Teil 2: Ich helfe",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Ich",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "helfe",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "dem",
+      "r": "",
+      "bild": "",
+      "n": 2
+     },
+     {
+      "v": "der",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k5",
+    "name": "Fallkarte für die Prüfer",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "erw",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Setze „die nasse Gans“ ein. Sage zuerst das Ende voraus.\n1. ___ schnattert.\n2. Der Stall ___ ist leer.\n3. Ich gebe ___ Futter.\n4. Ich sehe ___ .",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k6",
+    "name": "Spielzettel",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Du bist die Gans:\nSinge falsch.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Du bist der Esel:\nRufe leise.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Du bist das Schaf:\nWarte ruhig.",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k7",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Wann wächst dem Wort ein Ende?\n\nvorn:      die alte Gans, das falsche Lied\nhinten:    Die Gans ist alt. Die Suppe wird kalt.\nbeim Verb: Die Gans singt falsch.\n\nRegel: Vor dem Nomen bekommt das Adjektiv eine Endung.\nNach „ist, wird, bleibt“ und beim Verb bleibt es gleich."
+   },
+   {
+    "id": "k8",
+    "name": "Lösung der Fallkarte",
+    "art": "text",
+    "text": "Die nasse Gans schnattert.\nDer Stall der nassen Gans ist leer.\nIch gebe der nassen Gans Futter.\nIch sehe die nasse Gans."
+   }
   ]
  },
  "blaetter": [
@@ -370,7 +671,8 @@
    "s": {
     "titel": "Wann wächst dem Wort ein Ende?",
     "groesse": 13,
-    "lin": "4"
+    "lin": "4",
+    "klasse": "4"
    },
    "bs": [
     {

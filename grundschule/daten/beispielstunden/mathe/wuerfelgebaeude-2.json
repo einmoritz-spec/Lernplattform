@@ -134,12 +134,17 @@
     "tz": [
      1
     ],
-    "lehrer": "Steckt zwei Würfel zusammen: „Das ist ein Zwilling.“\nGibt jedem Kind 3 Würfel: „Baue eine Form, Fläche an Fläche. Gibt es mehr als eine?“\nLegt zwei Winkel in verschiedener Lage nebeneinander: „Sind das zwei Formen?“\nFragt: „Wie könnt ihr das prüfen, ohne umzubauen?“\nSchreibt an: „Verschieden sind zwei Formen nur, wenn man sie durch Drehen und Kippen nicht gleich hinlegen kann.“\nStellt Stange und Winkel als die beiden Drillinge aus.",
+    "lehrer": "Steckt zwei Würfel zusammen: „Das ist ein Zwilling.“\nGibt jedem Kind 3 Würfel: „Baue eine Form, Fläche an Fläche. Gibt es mehr als eine?“\nLegt zwei Winkel in verschiedener Lage nebeneinander: „Sind das zwei Formen?“\nFragt: „Wie könnt ihr das prüfen, ohne umzubauen?“\nSchreibt an: „Verschieden sind zwei Formen nur, wenn man sie durch Drehen und Kippen nicht gleich hinlegen kann.“\nStellt Stange und Winkel als die beiden Drillinge aus.\nSagt das Ziel: „Heute finden wir alle Formen aus vier Würfeln und beweisen, dass keine fehlt.“",
     "kinder": "Bauen Stange oder Winkel und zeigen ihre Form.\nVermuten: „Der liegt anders, also ist er anders.“\nDrehen und kippen ihren Winkel, bis er wie der des Nachbarn liegt.\nHalten fest: Es gibt nur zwei Drillinge.",
     "medien": [
      {
       "typ": "frei",
-      "name": "Steckwürfel, allseitig steckbar; je Kind 3"
+      "name": "Steckwürfel, je Kind 3"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Tafelbild und Regeln"
      }
     ],
     "kommentar": "Ohne geklärte Regel zählen Kinder jede Lage als neue Form. Die Klärung an nur zwei Drillingen ist überschaubar und wird gleich bei den Vierlingen gebraucht [[pkcso6 2–4]]."
@@ -167,9 +172,14 @@
       "name": "je Gruppe: 50 Steckwürfel, 1 Fundmatte (Blatt A3 mit 10 Feldern), Karopapier"
      },
      {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Lösungen"
+     },
+     {
       "typ": "werkz",
       "ref": "timer",
-      "name": "Timer"
+      "name": "timer"
      }
     ],
     "kommentar": "Ein fester Ausgangsbau macht aus Probieren eine Suche: Man geht die Anlegestellen der Reihe nach durch [[pkcso6 2–4]]. Das Drehen mit der Hand bereitet das Drehen im Kopf vor.",
@@ -181,6 +191,16 @@
      "Fertig, wenn ihr an keiner Stelle mehr eine neue Form findet.",
      "Jeder Fund wird von einem zweiten Kind durch Drehen geprüft.",
      "Fundmatte mit allen Vierlingen"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Beginnen an der Stange und setzen den vierten Würfel Platz für Platz an. Sie drehen jeden neuen Fund neben jede Form auf der Matte."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Schreiben zu jedem Fund den Bauplan auf Karopapier und suchen, aus welchem Drilling die Form auch entstehen kann."
+     }
     ]
    },
    {
@@ -205,7 +225,17 @@
     "medien": [
      {
       "typ": "frei",
-      "name": "die Fundmatten, Tafel"
+      "name": "Fundmatten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Tafelbild und Regeln"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Lösungen"
      }
     ],
     "kommentar": "Die Vollständigkeit folgt erst aus dem geordneten Vorgehen, nicht aus der Zahl der Funde [[pkcso6 2–4]]. Die spiegelbildlichen Formen sind der schwierigste Streitfall und werden deshalb gemeinsam geklärt.",
@@ -234,17 +264,32 @@
      1,
      4
     ],
-    "lehrer": "Sagt: „Die Stange und die Platte gehen in den Vorrat. Holt den Winkel-Drilling dazu.“\nFragt: „Wie viele Würfel haben eure sieben Teile zusammen?“ Schreibt an: 6 · 4 + 3 = 27.\nFragt: „Was kann man mit 27 Würfeln bauen?“ Zeigt die Kanten: 3 mal 3 mal 3.\nNennt die Regeln: Reihum legt jedes Kind ein Teil. Wer dran ist, darf stattdessen ein Teil zurücknehmen und sagt, warum.\nGibt nach 10 Minuten den Tipp: „Beginnt mit den sperrigen Teilen. Das T legt ihr an eine Kante, sodass es zwei Ecken füllt.“\nGibt nach 20 Minuten der Gruppe ohne Lösung die Schicht 1 (Notizen).",
+    "lehrer": "Sagt: „Die Stange und die Platte gehen in den Vorrat. Holt den Winkel-Drilling dazu.“\nFragt: „Wie viele Würfel haben eure sieben Teile zusammen?“ Schreibt an: 6 · 4 + 3 = 27.\nFragt: „Was kann man mit 27 Würfeln bauen?“ Zeigt die Kanten: 3 mal 3 mal 3.\nNennt die Regeln: Reihum legt jedes Kind ein Teil. Wer dran ist, darf stattdessen ein Teil zurücknehmen und sagt, warum.\nGibt nach 10 Minuten den Tipp: „Beginnt mit den sperrigen Teilen. Das T legt ihr an eine Kante, sodass es zwei Ecken füllt.“\nGibt nach 20 Minuten der Gruppe ohne Lösung die Schicht 1 (Lösungen).",
     "kinder": "Legen Stange und Platte weg, rechnen und vermuten: „Einen großen Würfel!“\nLegen reihum Teile, drehen sie im Kopf und in der Hand.\nSagen, warum etwas nicht passt: „Hier bleibt ein Loch, das nur ein einzelner Würfel füllt.“\nBasisgruppen bauen zuerst einen Quader aus drei Teilen.\nWer den Würfel hat, zeichnet drei Schichtpläne oder sucht eine zweite Lösung.",
     "medien": [
      {
       "typ": "frei",
-      "name": "je Gruppe die sieben Teile: Winkel, L, T, Z, Dreibein, Schraube A, Schraube B; Tippkarte"
+      "name": "je Gruppe die sieben Teile: Winkel, L, T, Z, Dreibein, Schraube A, Schraube B"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Tippkarte"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Quaderkarte"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Lösungen"
      },
      {
       "typ": "werkz",
       "ref": "timer",
-      "name": "Timer"
+      "name": "timer"
      }
     ],
     "kommentar": "Die selbst gebauten Teile werden zum Rätsel. Jeder Versuch verlangt, ein Teil gedreht vorauszusehen. Die Regel mit dem Wechsel verhindert, dass ein Kind allein baut.",
@@ -256,6 +301,16 @@
      "Fertig, wenn alle Teile im Würfel stecken. Dann Schichtpläne zeichnen.",
      "Zählt die Kanten: überall drei Würfel.",
      "SOMA-Würfel"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Bauen zuerst den Quader der Quaderkarte und setzen ihn als Anfang in den Würfel. Ab Minute 20 bekommen sie die unterste Schicht."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Bauen den Würfel ohne Hilfe, zeichnen drei Schichtpläne und suchen eine zweite Lösung."
+     }
     ]
    },
    {
@@ -284,8 +339,8 @@
     "kommentar": "Am Ende wird die Einsicht noch einmal ohne Zeitdruck an einem Fall angewendet. Ein ungelöster Würfel ist kein Misserfolg, denn das Lernziel liegt im Prüfen und Ordnen."
    }
   ],
-  "material": "Würfel, die sich an allen Seiten verbinden lassen: je Gruppe 50, bei 6 Gruppen 300. Holzwürfel mit Klebepunkten oder doppelseitigem Klebeband, oder Steckwürfel\nVorher ausprobieren: Zwei fertige Teile müssen sich ohne Lücke flach aneinanderlegen lassen, und ein Teil muss beim Drehen halten. Stören vorstehende Zapfen, Holzwürfel nehmen\nJe Gruppe: 1 Fundmatte (A3 mit 10 nummerierten Feldern und dem Satz „Prüfe: drehen, kippen, vergleichen“), 2 Blatt Karopapier, 1 Schachtel für Teile\nTippkarte je Gruppe (verdeckt): „Beginnt mit den sperrigen Teilen. Das T liegt an einer Kante und füllt zwei Ecken.“\nBasis-Kinder: Prüfaufgabe in der Gruppe „Dreh-Prüfer“ und Quader-Karte: „Baut aus L, Schraube A und Schraube B einen Quader: 3 lang, 2 breit, 2 hoch.“\nErweitert-Kinder: „Plan-Schreiber“ mit Karopapier, Zahlen im Kästchen wie im Bauplan\nTafel, Kreide, Timer",
-  "notizen": "Didaktischer Schwerpunkt\n– „Verschieden“ heißt: nicht durch Drehen und Kippen ineinander überführbar. Daran hängen Suche, Konferenz und Rätsel.\n– Nicht die Zahl 8 vorgeben. Die Begründung der Vollständigkeit ist das Ziel.\nDie acht Vierlinge als Baupläne (hintere Reihe / vordere Reihe)\n– Stange: 1 1 1 1. Platte: 1 1 / 1 1. L: 1 1 1 / 1 0 0. T: 1 1 1 / 0 1 0.\n– Z: 1 1 0 / 0 1 1. Dreibein: 2 1 / 1 0. Schraube A: 1 2 / 1 0. Schraube B: 1 1 / 2 0.\n– Aus der Stange (1 1 1) entstehen Stange, L und T. Aus dem Winkel (1 1 / 1 0) außerdem Platte, Z, Dreibein und die beiden Schrauben, auch L und T.\nEine Lösung für den Würfel (Reihen hinten, Mitte, vorn; W Winkel, L, T, Z, D Dreibein, A und B Schrauben)\n– Unten: WWL / ZTL / TTT\n– Mitte: ZWL / ZBA / DBB\n– Oben: ZAL / DAA / DDB\n– Es gibt viele weitere Lösungen. Gelingt der Aufbau nicht, die Teile Schicht für Schicht nach diesem Plan einsetzen.\nDifferenzierung\n– Basis: Dreh-Prüfer, der jeden Fund neben jeden anderen dreht, und zuerst der Quader aus L und beiden Schrauben.\n– Erweitert: Baupläne notieren, die Schrauben begründet unterscheiden, Schichtpläne der Würfellösung.\n– In der Gruppe bauen, prüfen und legen alle.\nSicherheit\n– Würfel nicht werfen und nicht in den Mund nehmen. Heruntergefallene gleich aufheben, damit niemand ausrutscht.\nWenn die Zeit knapp wird\n– Konferenz ohne Gruppenpaare direkt im Kreis, das Rätsel in der Knobelzeit fortsetzen.",
+  "material": "Würfel zum Verbinden: je Gruppe 50 (Steckwürfel oder Holzwürfel mit Klebepunkten)\nJe Gruppe: 1 Fundmatte A3, 2 Blatt Karopapier, 1 Schachtel für die Teile, 1 Handspiegel\nTafel, Kreide, Timer",
+  "notizen": "Plan B\n– Zeitnot: Die Konferenz direkt im Kreis, das Rätsel in einer Knobelzeit fortsetzen.\n– Kein Würfel gelingt: Die Teile Schicht für Schicht nach dem Lösungsplan einsetzen. Ab Minute 20 hilft die unterste Schicht.\nErwartete Ergebnisse\n– Jede Gruppe findet 6 bis 8 Vierlinge. Die zwei Schrauben fehlen oft oder gelten als gleich.\n– Nicht jede Gruppe baut den Würfel. Das ist erwartbar.\nSicherheit\n– Würfel nicht werfen und nicht in den Mund nehmen. Heruntergefallene gleich aufheben.\nOrganisation\n– Rollen in Phase 2: zwei bauen an der Stange, zwei am Winkel, jede Form prüft ein anderes Kind.\n– Basiskinder übernehmen zusätzlich das Drehprüfen auf der Matte.",
   "sachanalyse": "Der SOMA-Würfel\n– Der SOMA-Würfel besteht aus 27 Würfeln: einem der zwei Drillinge und sechs Vierlingen, ohne Viererstange und Viererquadrat [[pkcso6 1]]\n– Die Arbeit damit gehört zur kombinatorischen Geometrie [[pkcso6 1]]\n– Piet Hein, ein dänischer Mathematiker, erfand ihn 1936 [[pkcsom 2]]\n– Die sieben Teile lassen sich, Symmetrien nicht mitgezählt, auf 240 Weisen zum großen Würfel setzen [[pkcsom 2]]\nGleich oder verschieden\n– Ein Vierling ist nur dann neu, wenn er sich durch Drehen und Kippen nicht in einen anderen überführen lässt [[pkcso6 2–4]]\n– Zwei Drillinge entstehen aus dem Zwilling, die Vierlinge durch Anlegen an Stange oder Winkel, auch nach oben [[pkcso6 2–4]]\n– Nur ein geordnetes Vorgehen führt zur Begründung, dass alle gefunden sind [[pkcso6 2–4]]\n– Auf der Bauunterlage werden aus vier Würfeln dagegen 15 Gebäude gezählt, weil dort die Lage im Raum mitzählt [[pkckbau 6]] [[pkcw15 pkcw15:1]]\n– Gebäude, die nur gedreht sind, werden beim Ordnen als doppelt erkannt [[mrdk 236]]",
   "lernvoraussetzungen": "Die Kinder haben schon mit Würfeln gebaut, kennen die Regel Fläche an Fläche und können einfache Baupläne lesen. Gegenstände drehen und vergleichen sie aus dem Alltag, das systematische Suchen aller Möglichkeiten ist noch ungewohnt.",
   "lv": {
@@ -359,7 +414,108 @@
    "Der Schüler kann durch Anlegen eines vierten Würfels an beide Drillinge planvoll möglichst alle Vierlinge finden.",
    "Der Schüler kann in der Mathekonferenz mit Hilfe der Anlegestellen begründen, dass es genau acht Vierlinge gibt.",
    "Der Schüler kann aus sechs Vierlingen und dem Winkel ausdauernd und im Wechsel einen Würfel aus 27 Würfeln zusammensetzen."
-  ]
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Tafelbild und Regeln",
+    "art": "text",
+    "text": "Verschieden sind zwei Formen nur, wenn man sie durch Drehen und Kippen nicht gleich hinlegen kann.\n\n2 Drillinge: Stange, Winkel\nAus der Stange: Stange, L, T\nNeu aus dem Winkel: Platte, Z, Dreibein, Schraube A, Schraube B\nZusammen 8 Vierlinge.\n\nSOMA: 6 mal 4 und 3 sind 27. Das ist ein Würfel mit 3 mal 3 mal 3.\n\nFundmatte: Prüfe: drehen, kippen, vergleichen."
+   },
+   {
+    "id": "k2",
+    "name": "Tippkarte",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Beginnt mit den sperrigen Teilen. Das T liegt an einer Kante und füllt dort zwei Ecken.",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Quaderkarte",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "basis",
+    "saetze": 3,
+    "liste": [
+     {
+      "v": "Baut zuerst aus L, Schraube A und Schraube B einen Quader: 3 lang, 2 breit, 2 hoch.",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Lösungen",
+    "art": "text",
+    "text": "Die acht Vierlinge als Baupläne (hintere Reihe / vordere Reihe):\nStange: 1 1 1 1\nPlatte: 1 1 / 1 1\nL: 1 1 1 / 1 0 0\nT: 1 1 1 / 0 1 0\nZ: 1 1 0 / 0 1 1\nDreibein: 2 1 / 1 0\nSchraube A: 1 2 / 1 0\nSchraube B: 1 1 / 2 0\n\nEine Lösung für den SOMA-Würfel (hinten / Mitte / vorne; W Winkel, D Dreibein, A und B Schrauben):\nunten:  WWL / ZTL / TTT\nMitte:  ZWL / ZBA / DBB\noben:   ZAL / DAA / DDB\nEs gibt viele weitere Lösungen."
+   }
+  ],
+  "vorher": [
+   {
+    "t": "Steckwürfel prüfen: Zwei fertige Teile müssen sich flach aneinanderlegen lassen und beim Drehen halten. Stören die Zapfen, Holzwürfel mit Klebepunkten nehmen",
+    "tage": 7
+   },
+   {
+    "t": "Die sieben Teile selbst bauen und die Lösung einmal nach Plan zusammensetzen",
+    "tage": 3
+   },
+   {
+    "t": "6 Fundmatten auf A3 mit 10 nummerierten Feldern und dem Satz „Prüfe: drehen, kippen, vergleichen“ zeichnen",
+    "tage": 2
+   },
+   {
+    "t": "Tipp- und Quaderkarten drucken und schneiden",
+    "tage": 1
+   },
+   {
+    "t": "Würfel in 6 Gruppenkisten zu je 50 abzählen",
+    "tage": 1
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Die Spiegelprobe",
+   "min": 8,
+   "soz": [
+    "ga"
+   ],
+   "ort": "Tischgruppen",
+   "methoden": [
+    "Erkunden",
+    "Beobachten"
+   ],
+   "tz": [
+    1
+   ],
+   "lehrer": "Stellt einen Spiegel an jeden Tisch: „Baut zu jeder Form ihr Spiegelbild. Bei welchen Formen ist das Spiegelbild wieder dieselbe Form?“\nFragt: „Was ist bei den zwei Schrauben anders?“",
+   "kinder": "Sehen in den Spiegel, bauen das Spiegelbild und drehen es neben das Original.\nStellen fest: Sechs Formen passen zu ihrem eigenen Spiegelbild. Schraube A und Schraube B sind Spiegelbilder voneinander.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "je Gruppe die 8 Vierlinge, 1 Handspiegel"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn die Konferenz früh fertig ist oder nach dem Rätsel Zeit bleibt. Sie klärt den häufigsten Streitfall der Stunde an allen acht Formen."
+  },
+  "dida": {
+   "exemplar": "Die acht Vierlinge sind ein kleines, vollständig erforschbares Problem: Man kann alle finden und begründen, warum keiner fehlt. Die Kinder erleben den Unterschied zwischen vielen Funden und allen Funden. Dasselbe fragen sie später bei Würfelnetzen und beim Kombinieren.",
+   "gegenwart": "Knobelwürfel und Spiele mit krummen Klötzen liegen in vielen Kinderzimmern, und Computerspiele lassen Steine drehen, damit sie passen. Die Kinder drehen dort schnell, ohne zu sagen, wann zwei Teile gleich sind.",
+   "zukunft": "Das Drehen und Kippen in der Vorstellung wird bei Netzen, Ansichten und in der Sekundarstufe bei Kongruenz und Raumgeometrie gebraucht. Geordnetes Suchen ist das Werkzeug der Kombinatorik.",
+   "struktur": "Jede Viererform entsteht aus einem Drilling durch einen weiteren Würfel. Weil es nur zwei Drillinge gibt, lassen sich alle Anlegestellen der Reihe nach abarbeiten. Gleich sind Formen, die durch Drehen ineinander übergehen, Spiegeln zählt nicht. Darum sind die beiden Schrauben zwei Formen.",
+   "zugang": "Die Kinder bauen jede Form selbst und halten sie in der Hand, die Gleichheit wird durch Drehen geprüft statt behauptet. Aus den eigenen Funden entsteht das Rätsel: Passen sieben Teile zu einem Würfel?",
+   "reduktion": "Ausgewählt sind Formen aus vier Würfeln mit ganzen Flächen aneinander. Die 240 Lösungen und der Erfinder sind höchstens eine Randnotiz. Die Vollständigkeit wird durch Abgehen der Anlegestellen begründet, das ist für diese kleine Zahl ein vollwertiges Argument, auch ohne Formelsprache.",
+   "methodik": "Die Drillinge kommen vor den Vierlingen, weil sich „gleich“ an zwei Formen ohne Streit um Mengen klären lässt. Die Zahl acht wird nicht verraten, sonst würde nur bis acht gesucht. Das Rätsel steht am Ende, damit die Teile vertraut sind, wenn sie in Gedanken gedreht werden müssen. Reihum zu legen verhindert, dass ein Kind allein baut.",
+   "diff": "Alle bauen, prüfen und legen am Würfel. Basis sucht an der Stange Platz für Platz und beginnt beim Rätsel mit dem Quader aus drei Teilen. Erweitert notiert Baupläne, begründet die Schrauben und sucht eine zweite Lösung. Die Lehrkraft entscheidet in der Jagd: Wer Formen doppelt hinlegt, ohne sie zu drehen, wird zum Drehprüfer mit fester Fundmatte.",
+   "schwierig": "Gedrehte Formen gelten als neu: Beide nebeneinanderlegen und so lange kippen, bis sie gleich liegen. Die Schrauben gelten als gleich: Im Spiegel zeigen und dann versuchen, die eine in die Lage der anderen zu drehen. Beim Würfel gibt eine Gruppe auf: Die unterste Schicht vorgeben und das Zurücknehmen als normalen Zug loben."
+  }
  },
  "blaetter": []
 }

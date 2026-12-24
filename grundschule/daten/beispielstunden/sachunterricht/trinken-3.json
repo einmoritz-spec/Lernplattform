@@ -1,0 +1,573 @@
+{
+ "thema": "sachunterricht/trinken",
+ "titel": "Sechs Becher am Tag: Wann trinkst du deine?",
+ "kurz": "Die Kinder füllen einen Liter in Becher, prüfen auf der Trinkuhr ihren gestrigen Tag, verteilen sechs Becher neu und beschließen eine Trinkabmachung.",
+ "klasse": "2",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Das eigene Trinken über den Tag untersuchen, festhalten und unter Anleitung überdenken",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "selbst"
+   ],
+   "quelle": {
+    "id": "th26-s-5",
+    "t": "ihr eigenes Verhalten in Bezug auf Maßnahmen zur gesunden Lebensweise analysieren, dokumentieren und unter Anleitung reflektieren (BNE)."
+   }
+  },
+  "kinderziel": "Heute plane ich, wann ich meine sechs Becher trinke.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an den gefüllten Bechern",
+     "mass": "mit dem Wort „etwa“",
+     "inhalt": "die Zahl der Becher für einen Tag",
+     "op": "nennen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit den sechs gefüllten Bechern vor sich",
+     "erw": "mit der Angabe, dass das etwa ein Liter ist"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "auf der Trinkuhr",
+     "mass": "so genau wie möglich",
+     "inhalt": "das eigene Trinken von gestern",
+     "op": "eintragen"
+    },
+    "th": [
+     "methode",
+     "selbst"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit den Tageskarten als Hilfe",
+     "erw": "mit dem Satz, wo die größte Lücke ist"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "auf dem Plan für morgen",
+     "mass": "ohne lange Lücken",
+     "inhalt": "sechs Becher über den Tag",
+     "op": "verteilen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "durch Aufkleben von sechs Becherbildern",
+     "erw": "mit zwei zusätzlichen Bechern für einen heißen Sporttag"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "im Klassenrat",
+     "mass": "mit einem Grund",
+     "inhalt": "eine Abmachung für das Trinken in der Klasse",
+     "op": "vorschlagen"
+    },
+    "th": [
+     "sozial",
+     "selbst"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Ich wünsche mir …“",
+     "erw": "mit einem Vorschlag, wie man die Abmachung prüft"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Wie viele Becher sind das?",
+    "min": 9,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Erzählen",
+     "Vormachen"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Erzählt Linas Kopfweh und fragt: „Was könnte ihr geholfen haben?“\nStellt eine Flasche mit 1 Liter Wasser auf: „So viel soll ein Kind an einem Tag etwa trinken. Wie viele Becher sind das?“\nLässt schätzen, füllt dann Becher bis zum Strich und zählt laut mit.",
+    "kinder": "Vermuten: „Sie hatte Durst.“\nSchätzen: „Vier!“ „Zehn!“\nZählen mit: „… fünf, sechs.“ Sehen den Rest in der Flasche und sagen „etwa sechs“.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 Flasche mit 1 l Wasser, 6 durchsichtige Becher mit Strich bei 165 ml, Tablett"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Geschichte"
+     }
+    ],
+    "kommentar": "Ein Liter bleibt abstrakt. Sechs sichtbare Becher machen die Menge zählbar."
+   },
+   {
+    "phase": "Wann habe ich gestern getrunken?",
+    "min": 9,
+    "soz": [
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Hängt die Tageskarten an die Tafel und geht den Tag laut durch: „Was war beim Aufstehen?“\nSagt: „Niemand muss perfekt sein. Malt so, wie es war.“\nGeht herum, ohne zu bewerten.",
+    "kinder": "Denken an ihren gestrigen Tag.\nMalen die Becher auf der Trinkuhr aus.\nWer mit der Uhr fertig ist, zeigt die Zeiten ohne Becher.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Trinkuhr"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Tageskarten"
+     }
+    ],
+    "kommentar": "Der eigene Tag macht die Lücken zum persönlichen Anlass. Die Tageskarten stützen die Erinnerung.",
+    "auftrag": [
+     "9 Minuten",
+     "Male die Becher von gestern aus.",
+     "Jedes Kind für sich",
+     "Tageskarten an der Tafel",
+     "Fertig, wenn alle Zeiten geprüft sind.",
+     "Zeig der Lehrkraft eine Lücke, wenn du willst",
+     "Trinkuhr, Seite 1"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Denkt mit den Tageskarten nur an Frühstück, Pause, Mittag und Abend."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Prüft alle sechs Zeiten und kreist die größte Lücke ein."
+     }
+    ]
+   },
+   {
+    "phase": "Sechs Becher gut verteilen",
+    "min": 10,
+    "soz": [
+     "pa",
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Think-Pair-Share",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Fragt: „Ist es gut, alles am Abend zu trinken?“\nZeigt an der Tafel einen Vorschlag mit den Becherkarten und sagt, dass es andere gute Pläne gibt.\nLässt jedes Kind seinen Plan füllen und dem Nachbarkind zeigen.",
+    "kinder": "Antworten: „Nein, dann hat man den ganzen Tag Durst.“\nMalen oder kleben sechs Becher.\nZählen beim Nachbarkind nach und geben einen Tipp.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Trinkuhr, Seite 2"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Becherbilder"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Becher für die Tafel"
+     }
+    ],
+    "kommentar": "Das Verteilen verlangt eine Entscheidung. Das Nachzählen prüft, ob es sechs sind.",
+    "auftrag": [
+     "10 Minuten",
+     "Verteile sechs Becher auf deinen Tag.",
+     "Allein, dann zu zweit",
+     "Tafelbeispiel und Becherkarten",
+     "Fertig, wenn sechs Becher liegen.",
+     "Das Nachbarkind zählt nach",
+     "Mein Plan für morgen"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Klebt sechs Becherbilder in die Felder."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Malt sechs Becher und beantwortet die beiden Fragen mit dem heißen Sporttag."
+     }
+    ]
+   },
+   {
+    "phase": "Klassenrat: Unsere Trinkabmachung",
+    "min": 9,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Tafelbild entwickeln"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Fragt: „Wo dürfen eure Flaschen stehen? Wann darf getrunken werden?“\nSammelt Vorschläge mit Grund an der Tafel.\nLässt über je einen Vorschlag zu Ort und Zeit abstimmen und legt fest: eine Woche ausprobieren.",
+    "kinder": "Schlagen vor: „Flasche an den Tisch“, „Nach der Pause trinken wir zusammen“.\nBegründen: „Damit ich nicht vergesse.“\nStimmen mit Handzeichen ab.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Die Klasse bestimmt selbst, was sie ändern will. Eine Abmachung mit Grund und fester Probezeit lässt sich nach einer Woche prüfen."
+   },
+   {
+    "phase": "Reflexion: Was mache ich morgen?",
+    "min": 8,
+    "soz": [
+     "kl",
+     "pa"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Daumenprobe"
+    ],
+    "tz": [
+     1,
+     3
+    ],
+    "lehrer": "Zeigt die sechs Becher: „Wann trinkst du morgen deinen ersten Becher?“\nFragt: „Was hat Lina geholfen?“\nDaumenprobe: „Ich weiß, wann ich trinke.“\nSagt, dass in einer Woche über die Abmachungen gesprochen wird.",
+    "kinder": "Nennen ihren Zeitpunkt.\nSagen: „Trinken am Vormittag, nicht erst bei Kopfweh.“\nZeigen den Daumen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "6 gefüllte Becher"
+     }
+    ],
+    "kommentar": "Der Bezug zum Einstieg schließt den Bogen. Der nächste Zeitpunkt macht den Vorsatz konkret."
+   }
+  ],
+  "material": "1 Flasche mit 1 Liter Leitungswasser, 6 durchsichtige Becher mit Strich bei 165 ml, 1 Tablett, 1 Trichter\n24 Klebestifte, blaue Stifte\nfür die Reserve: je Paar 1 leere Flasche 0,5 Liter und 3 Becher",
+  "notizen": "Plan B\n– Kein Klassenrat möglich: die zwei Abmachungen an der Tafel sammeln und am Folgetag abstimmen.\n– Zeit knapp: beim Plan nur kleben, die Zusatzfragen als Hausgespräch.\nErwartetes Ergebnis\n– Etwa sechs Becher, verteilt über Aufstehen, Frühstück, Pause, Mittag, Nachmittag, Abend.\nSicherheit\n– Wer aus gesundheitlichen Gründen anders trinken soll, folgt den Elternangaben.\n– Verschüttetes Wasser sofort wischen.\nOrganisation\n– Mengen nicht vergleichen, niemand zeigt seine Uhr, wenn er nicht möchte.",
+  "sachanalyse": "Trinken braucht der Körper\n– Kinder zwischen vier und zwölf Jahren bleiben mit etwa einem Liter Getränke am Tag fit [[lef 37]]\n– Wer zu wenig trinkt, bekommt Kopfweh und kann sich schlecht konzentrieren [[lef 37]]\n– In der Ernährungspyramide stehen sechs Getränkebausteine am Tag [[sas 10]]\n– Zu jeder Mahlzeit gehört ein energiefreies Getränk [[cdl 1]] [[sas 11]]\nWas zählt\n– Ideal sind Trinkwasser, Mineralwasser und ungesüßte Tees [[cdl 1]] [[sas 11]]\n– Milch ist kein Durstlöscher [[cdl 1]] [[sas 11]]\nIn der Schule\n– Kinder sollten in Kita und Schule ungehindert Wasser trinken dürfen [[cdl 1–2]] [[sas 11]]\n– Wann und wo getrunken werden darf, lässt sich mit den Kindern vereinbaren [[cdl 1–2]] [[sas 11]]",
+  "lernvoraussetzungen": "Die Kinder kennen ihre Trinkflasche und die Tageszeiten. Zählen bis zehn gelingt, die Zeit nach der Uhr ist noch nicht sicher. Sich an gestern zu erinnern, braucht Hilfe durch den Tagesablauf.",
+  "lv": {
+   "vw": [
+    {
+     "t": "den Tag in Abschnitte gliedern",
+     "kb": "sach",
+     "tz": [
+      2,
+      3
+     ]
+    },
+    {
+     "t": "Gegenstände abzählen",
+     "kb": "methode",
+     "tz": [
+      1,
+      3
+     ]
+    },
+    {
+     "t": "über eigene Gewohnheiten ehrlich nachdenken",
+     "kb": "selbst",
+     "tz": [
+      2
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Man trinkt nur, wenn man Durst hat."
+    },
+    {
+     "t": "Auf einmal viel trinken reicht für den ganzen Tag."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Becherbilder zum Kleben und Tageskarten",
+     "art": "diff"
+    },
+    {
+     "t": "Sporttag und Begründung für schnelle Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Wörter Becher, Liter, etwa beim Umfüllen sprechen",
+     "art": "sprache"
+    },
+    {
+     "t": "Becher mit Strich vorbereiten und Trinkregel der Schule kennen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Umfüllen ausprobieren: Strich bei 165 ml, ein Liter füllt sechs Becher",
+    "tage": 2
+   },
+   {
+    "t": "Trinkuhren und Becherbilder drucken und Becherbilder ausschneiden",
+    "tage": 1
+   },
+   {
+    "t": "Trinkregel der Schule erfragen",
+    "tage": 3
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Becherbilder",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "basis",
+    "saetze": 8,
+    "liste": [
+     {
+      "v": "Becher",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20100%20100%22%20fill%3D%22none%22%20stroke%3D%22%23000%22%20stroke-width%3D%222.5%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M28%2018h44l-8%2068H36z%22/%3E%3Cpath%20d%3D%22M32%2046h36%22/%3E%3C/svg%3E",
+      "n": 6
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Tageskarten für die Tafel",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Aufstehen",
+      "r": "",
+      "bild": "zeichen:sonne"
+     },
+     {
+      "v": "Frühstück",
+      "r": "",
+      "bild": "zeichen:essen"
+     },
+     {
+      "v": "Pause",
+      "r": "",
+      "bild": "zeichen:bewegen"
+     },
+     {
+      "v": "Mittag",
+      "r": "",
+      "bild": "zeichen:essen"
+     },
+     {
+      "v": "Nachmittag",
+      "r": "",
+      "bild": "zeichen:haus"
+     },
+     {
+      "v": "Abend",
+      "r": "",
+      "bild": "zeichen:leise"
+     },
+     {
+      "v": "Nach dem Sport",
+      "r": "",
+      "bild": "zeichen:bewegen"
+     },
+     {
+      "v": "Becher",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20100%20100%22%20fill%3D%22none%22%20stroke%3D%22%23000%22%20stroke-width%3D%222.5%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M28%2018h44l-8%2068H36z%22/%3E%3Cpath%20d%3D%22M32%2046h36%22/%3E%3C/svg%3E",
+      "n": 8
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Einstiegsgeschichte und Lösung",
+    "art": "text",
+    "text": "Einstieg:\n„Lina hat in der vierten Stunde Kopfweh. Sie hat seit dem Frühstück nichts getrunken.“\n\nRechnung zum Umfüllen:\nStrich am Becher bei 165 ml. 1 Liter füllt 6 Becher, ein kleiner Rest bleibt. Darum sagen wir: etwa sechs Becher.\n\nEin Vorschlag für den Plan: je 1 Becher bei Aufstehen, Frühstück, Pause, Mittag, Nachmittag und Abend.\nAn heißen Tagen und beim Sport kommen Becher dazu, zum Beispiel nach dem Sport und am Nachmittag."
+   },
+   {
+    "id": "k4",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Mein Trinktag\n\nEtwa 1 Liter, das sind etwa 6 Becher.\nÜber den Tag verteilt, nicht alles auf einmal.\nNicht warten, bis der Kopf weh tut.\n\nUnsere zwei Abmachungen:\n1.\n2."
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Meine Flasche in Bechern",
+   "min": 5,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Versuch"
+   ],
+   "tz": [
+    1,
+    3
+   ],
+   "lehrer": "Gibt jedem Paar eine leere 0,5-Liter-Flasche und drei Becher: „Wie viele Becher passen hinein? Wie oft müsst ihr die Flasche an einem Tag leeren?“ Die Becher werden mit Wasser gefüllt und umgegossen.",
+   "kinder": "Füllen und zählen: drei Becher. Folgern: „Zweimal die ganze Flasche.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "je Paar 1 Flasche 0,5 l, 3 Becher, Tablett, Wasser"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn der Plan früh fertig ist. Die Kinder übersetzen die Bechermenge auf ihre eigene Flasche. Fürs Stundenziel ist sie nicht nötig."
+  },
+  "dida": {
+   "gegenwart": "Die Kinder haben Trinkflaschen dabei und vergessen sie oft bis zur Mittagszeit. Kopfweh oder Müdigkeit kennen manche, ohne sie mit dem Trinken zu verbinden.",
+   "zukunft": "Wer seinen Tag einmal nach Trinkzeiten durchsehen kann, übt eine Art der Selbstbeobachtung, die später bei Schlaf, Bewegung und Bildschirmzeit wieder gebraucht wird.",
+   "struktur": "Menge und Zeitpunkt gehören zusammen: Etwa sechs Becher sind wenig sinnvoll, wenn sie alle am Abend getrunken werden. Körper, Tagesablauf und Regeln der Klasse hängen voneinander ab.",
+   "exemplar": "Das Trinken steht für Gewohnheiten, die man nicht spürt, bis etwas fehlt. An ihm lässt sich gut üben, Verhalten zu beobachten, zu planen und zu prüfen.",
+   "zugang": "Linas Kopfweh stellt die Frage, das Umfüllen macht die Menge sichtbar und die Trinkuhr holt den eigenen Tag dazu. So wird aus einer Regel eine Planung.",
+   "bildung": "Die Kinder erfahren, dass sie ihrem Körper mit einfachen, selbst gewählten Schritten helfen können. Sie erleben ihre Klasse als Ort, an dem Regeln gemeinsam verändert werden dürfen.",
+   "reduktion": "Etwa sechs Becher sind ein Richtwert für Kinder und kein Messwert für jedes einzelne. Zucker, Getränkesorten und Schwitzen bleiben außer dem Sporttag weg. Das Wort „etwa“ hält die Vereinfachung richtig.",
+   "lernaufgabe": "„Plane, wann du morgen deine sechs Becher trinkst, und schlage eine Abmachung für unsere Klasse vor.“ Die Aufgabe verlangt eine eigene Entscheidung aus dem eigenen Tag und eine gemeinsame aus der Klasse.",
+   "methodik": "Erst die Menge sehen, dann den Ist-Stand, dann den Plan, erst dann die Klassenregel. Die Trinkuhr ist einer Liste vorzuziehen, weil der Tag als Runde sichtbar wird und Lücken auffallen. Der Klassenrat gibt jedem eine Stimme.",
+   "diff": "Alle planen sechs Becher. Basis: vier Zeiten auf der Uhr, Becherbilder kleben, Satzanfang. Erweitert: sechs Zeiten, größte Lücke, Sporttag begründen. Entschieden wird beim Ausmalen: Wer unsicher erinnert, bekommt die Tageskarten an den Platz.",
+   "schwierig": "Ein Kind weiß nicht mehr, was es gestern trank: auf „heute bis jetzt“ ausweichen. Ein Kind will sehr viel trinken: sagen, dass über den Tag verteilt genügt. Kinder vergleichen: die Uhr gehört nur ihnen.",
+   "momente": "Beim Umfüllen: Sagt das Kind „etwa sechs“ statt „genau“? Auf der Uhr: Unterscheidet es Zeiten mit und ohne Trinken? Beim Plan: Verteilt es über den Tag? Im Klassenrat: Nennt es einen Grund?"
+  },
+  "ziele": [
+   "Der Schüler kann an den gefüllten Bechern mit dem Wort „etwa“ die Zahl der Becher für einen Tag nennen.",
+   "Der Schüler kann auf der Trinkuhr so genau wie möglich das eigene Trinken von gestern eintragen.",
+   "Der Schüler kann auf dem Plan für morgen ohne lange Lücken sechs Becher über den Tag verteilen.",
+   "Der Schüler kann im Klassenrat mit einem Grund eine Abmachung für das Trinken in der Klasse vorschlagen."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Meine Trinkuhr",
+   "s": {
+    "titel": "Meine Trinkuhr",
+    "groesse": 15,
+    "lin": "2",
+    "klasse": "2"
+   },
+   "bs": [
+    {
+     "anw": "Male jeden Becher blau aus, den du gestern getrunken hast.",
+     "loesung": "",
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "src": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%2220%200%20620%20600%22%20fill%3D%22none%22%20stroke%3D%22%23000%22%20stroke-width%3D%222.5%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Ccircle%20cx%3D%22330%22%20cy%3D%22300%22%20r%3D%22290%22/%3E%3Ccircle%20cx%3D%22330%22%20cy%3D%22300%22%20r%3D%2260%22/%3E%3Cpath%20d%3D%22M330%20240L330%2010%22/%3E%3Ctext%20x%3D%22420%22%20y%3D%22116%22%20text-anchor%3D%22middle%22%20font-family%3D%22sans-serif%22%20font-size%3D%2226%22%20fill%3D%22%23000%22%20stroke%3D%22none%22%3EAufstehen%3C/text%3E%3Cpath%20d%3D%22M378%20134h34l-5%2052h-24z%22/%3E%3Cpath%20d%3D%22M428%20134h34l-5%2052h-24z%22/%3E%3Cpath%20d%3D%22M382%20270L581%20155%22/%3E%3Ctext%20x%3D%22510%22%20y%3D%22272%22%20text-anchor%3D%22middle%22%20font-family%3D%22sans-serif%22%20font-size%3D%2226%22%20fill%3D%22%23000%22%20stroke%3D%22none%22%3EFr%C3%BChst%C3%BCck%3C/text%3E%3Cpath%20d%3D%22M468%20290h34l-5%2052h-24z%22/%3E%3Cpath%20d%3D%22M518%20290h34l-5%2052h-24z%22/%3E%3Cpath%20d%3D%22M382%20330L581%20445%22/%3E%3Ctext%20x%3D%22420%22%20y%3D%22428%22%20text-anchor%3D%22middle%22%20font-family%3D%22sans-serif%22%20font-size%3D%2226%22%20fill%3D%22%23000%22%20stroke%3D%22none%22%3EPause%3C/text%3E%3Cpath%20d%3D%22M378%20446h34l-5%2052h-24z%22/%3E%3Cpath%20d%3D%22M428%20446h34l-5%2052h-24z%22/%3E%3Cpath%20d%3D%22M330%20360L330%20590%22/%3E%3Ctext%20x%3D%22240%22%20y%3D%22428%22%20text-anchor%3D%22middle%22%20font-family%3D%22sans-serif%22%20font-size%3D%2226%22%20fill%3D%22%23000%22%20stroke%3D%22none%22%3EMittag%3C/text%3E%3Cpath%20d%3D%22M198%20446h34l-5%2052h-24z%22/%3E%3Cpath%20d%3D%22M248%20446h34l-5%2052h-24z%22/%3E%3Cpath%20d%3D%22M278%20330L79%20445%22/%3E%3Ctext%20x%3D%22150%22%20y%3D%22272%22%20text-anchor%3D%22middle%22%20font-family%3D%22sans-serif%22%20font-size%3D%2226%22%20fill%3D%22%23000%22%20stroke%3D%22none%22%3ENachmittag%3C/text%3E%3Cpath%20d%3D%22M108%20290h34l-5%2052h-24z%22/%3E%3Cpath%20d%3D%22M158%20290h34l-5%2052h-24z%22/%3E%3Cpath%20d%3D%22M278%20270L79%20155%22/%3E%3Ctext%20x%3D%22240%22%20y%3D%22116%22%20text-anchor%3D%22middle%22%20font-family%3D%22sans-serif%22%20font-size%3D%2226%22%20fill%3D%22%23000%22%20stroke%3D%22none%22%3EAbend%3C/text%3E%3Cpath%20d%3D%22M198%20134h34l-5%2052h-24z%22/%3E%3Cpath%20d%3D%22M248%20134h34l-5%2052h-24z%22/%3E%3Ctext%20x%3D%22330%22%20y%3D%22310%22%20text-anchor%3D%22middle%22%20font-family%3D%22sans-serif%22%20font-size%3D%2228%22%20fill%3D%22%23000%22%20stroke%3D%22none%22%3Egestern%3C/text%3E%3C/svg%3E",
+     "ratio": 0.97,
+     "breite": 82,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "typ": "bild"
+    },
+    {
+     "typ": "umbruch"
+    },
+    {
+     "anw": "Mein Plan für morgen: Male oder klebe sechs Becher in die Zeiten.",
+     "loesung": "",
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Aufstehen",
+       "Frühstück",
+       "Pause"
+      ],
+      [
+       "",
+       "",
+       ""
+      ],
+      [
+       "Mittag",
+       "Nachmittag",
+       "Abend"
+      ],
+      [
+       "",
+       "",
+       ""
+      ]
+     ],
+     "zl": 4,
+     "sp": 3,
+     "kopf": false,
+     "zh": 26,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Warum trinke ich nicht alles auf einmal am Abend?",
+     "loesung": "Weil ich dann in der Schule Durst habe und Kopfweh bekommen kann.",
+     "niveau": 2,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Heute ist es heiß und du hast Sport. Wohin kommen zwei Becher mehr? Warum?",
+     "loesung": "Zum Beispiel nach dem Sport und am Nachmittag, weil ich dann mehr schwitze und Durst habe.",
+     "niveau": 3,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

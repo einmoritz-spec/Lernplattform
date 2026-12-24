@@ -1,0 +1,728 @@
+{
+ "thema": "deutsch/adjektive",
+ "titel": "Sauer, saftig, mehlig: Wir schreiben eine Apfel-Speisekarte",
+ "kurz": "Die Kinder verkosten drei Apfelsorten, prüfen Wiewörter mit zwei Probesätzen und schreiben eine Speisekarte, nach der andere bestellen.",
+ "klasse": "2",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Wörter mit zwei Probesätzen prüfen und als Wiewörter ordnen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "kb": "Sprache und Sprachgebrauch untersuchen",
+   "quelle": {
+    "id": "th26-d-betrachten",
+    "t": "Wörter nach vorgegebenen Kriterien sammeln und ordnen"
+   }
+  },
+  "grobziel2": "Angebote mit treffenden Wiewörtern aufschreiben und die Wiewörter auch vor dem Nomen kleinschreiben",
+  "grobMeta2": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "kb": "Schreiben",
+   "quelle": {
+    "id": "th26-d-11",
+    "t": "erste Regeln der Groß- und Kleinschreibung beachten"
+   }
+  },
+  "kinderziel": "Heute beschreibe ich Äpfel so genau, dass jemand den richtigen bestellen kann.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Verkosten von drei Apfelsorten",
+     "mass": "passend",
+     "inhalt": "Wiewörter zu Geschmack und Biss",
+     "op": "auswählen"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "II",
+    "kb": "Sprache und Sprachgebrauch untersuchen",
+    "diff": {
+     "an": true,
+     "basis": "aus den sechs Geschmackskarten, ein Wort je Apfel",
+     "erw": "zwei Wörter je Apfel und ein eigenes dazu"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit den zwei Probesätzen",
+     "mass": "richtig",
+     "inhalt": "Wiewörter von anderen Wörtern",
+     "op": "unterscheiden"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "kb": "Sprache und Sprachgebrauch untersuchen",
+    "diff": {
+     "an": true,
+     "basis": "durch lautes Einsetzen der Wortkarte in beide Sätze",
+     "erw": "mit der Begründung, warum ein Wort die Probe nicht besteht"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "auf der Speisekarte",
+     "mass": "mit kleinem Anfangsbuchstaben",
+     "inhalt": "Angebote mit Wiewörtern vor dem Nomen",
+     "op": "aufschreiben"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "kb": "Schreiben",
+    "diff": {
+     "an": true,
+     "basis": "zwei Angebote mit je einem Wiewort, die Form steht auf der Kartenrückseite",
+     "erw": "ein Angebot mit zwei Wiewörtern und eines mit einem besseren Wort als „gut“"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Bestellen am Nachbartisch",
+     "mass": "ehrlich und freundlich",
+     "inhalt": "",
+     "op": "prüfen",
+     "nach": "ob der Apfel zum Angebot passt"
+    },
+    "th": [
+     "sozial",
+     "selbst"
+    ],
+    "ab": "III",
+    "kb": "Sprache und Sprachgebrauch untersuchen",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Der Apfel ist wirklich …“",
+     "erw": "mit einem Vorschlag für ein treffenderes Wort"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Die falsche Bestellung",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Vormachen",
+     "Kreisgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Stellt einen Korb mit sechs verschiedenen Äpfeln in die Mitte und bittet ein Kind: „Bring mir bitte den Apfel.“\nSchüttelt freundlich den Kopf: „Den meinte ich nicht.“ Wiederholt das mit zwei Kindern.\nFragt: „Was hätte ich sagen müssen?“\nSchreibt die genannten Wörter an und stellt die Aufgabe: „Heute schreiben wir eine Apfel-Speisekarte für die Obstpause einer anderen Klasse.“",
+    "kinder": "Bringen irgendeinen Apfel und wundern sich.\nSchlagen vor: „den roten“, „den kleinen gelben“, „den mit dem Blatt“.\nHören, wofür die Speisekarte gebraucht wird.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Korb mit 6 verschiedenen Äpfeln"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Die missglückte Bestellung zeigt, wozu man Wiewörter braucht: Sie wählen aus vielen gleichen Dingen das richtige aus.",
+    "kommentarAp": "Die Lehrkraft als schwierige Kundin bringt zum Lachen und lädt ein, ihr zu helfen. Falsch bringen ist hier erwünscht."
+   },
+   {
+    "phase": "Verkosten: Wie schmeckt Sorte A?",
+    "min": 18,
+    "soz": [
+     "pa"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Erkunden",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Lässt alle Hände waschen und stellt je Paar einen Teller mit Stücken der Sorten A, B und C hin.\nMacht es an einem Stück vor: ansehen, riechen, beißen, erst dann ein Wort suchen.\nGeht herum und fragt: „Was heißt bei dir saftig? Woran merkst du mehlig?“\nSammelt nach dem Probieren je Sorte zwei Wörter an der Tafel. Verschiedene Meinungen bleiben stehen.",
+    "kinder": "Probieren eine Sorte nach der anderen und trinken dazwischen einen Schluck Wasser.\nLegen die passenden Wortkarten unter den Buchstaben der Sorte.\nSagen: „Sorte B ist sauer und knackig.“\nVergleichen mit dem Nachbarpaar.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Paar 1 Teller, je Kind 1 Becher Wasser und 1 Stück jeder Sorte"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Geschmackskarten"
+     }
+    ],
+    "kommentar": "Erst schmecken, dann benennen: Die Wörter bekommen eine Erfahrung. Die Karten liefern auch sprachschwächeren Kindern den Wortschatz.",
+    "kommentarAp": "Essen im Unterricht ist etwas Besonderes. Wer nicht probieren darf oder mag, beschreibt Aussehen, Geruch und Gefühl in der Hand.",
+    "auftrag": [
+     "12 Minuten",
+     "Probiert jede Sorte und legt passende Wörter dazu.",
+     "Zu zweit",
+     "Geschmackskarten, Lehrkraft",
+     "Fertig, wenn bei A, B und C mindestens ein Wort liegt.",
+     "Sagt dem Nachbarpaar eure Wörter",
+     "Teller mit drei Sorten"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Legt zu jeder Sorte eine Karte aus süß, sauer, saftig, mehlig, knackig, weich und spricht den Satz „Sorte A ist …“."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Legt zwei Karten je Sorte und schreibt ein eigenes Wort auf eine leere Karte."
+     }
+    ]
+   },
+   {
+    "phase": "Die Wortprobe: Wiewort oder nicht?",
+    "min": 14,
+    "soz": [
+     "kl",
+     "pa"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Vormachen",
+     "Tafelbild entwickeln"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Hängt zwei Probesätze auf: „Der Apfel ist ___.“ und „der ___ Apfel“.\nSetzt „saftig“ in beide ein und liest vor. Dann „Kern“: Klingt das richtig?\nVerteilt je Paar eine Probekarte und lässt prüfen, danach vorführen.\nZeigt an „sauer“ und „der saure Apfel“: „Was ändert sich? Womit beginnt das Wort?“ Schreibt die Regel an.",
+    "kinder": "Sprechen: „Der Apfel ist saftig. Der saftige Apfel.“\nLachen über „Der Apfel ist Kern.“\nPrüfen zu zweit ihr Wort und hängen die Karte unter Ja oder Nein.\nEntdecken die Endung und den kleinen Anfang: „Wiewörter schreibt man klein, auch vor Apfel.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Probekarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Zwei Sätze sind eine Probe, die Zweitklässler selbst durchführen können. Die Gegenbeispiele Kern und beißen schärfen die Grenze.",
+    "kommentarAp": "Jedes Paar hat ein Wort in der Hand und führt es vor. Der Unsinnssatz darf lustig sein, ein Irrtum ist kein Makel."
+   },
+   {
+    "phase": "Bewegungspause: Apfelernte",
+    "min": 5,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Bewegungspause"
+    ],
+    "tz": [],
+    "lehrer": "Ruft Sätze: „Pflückt einen hohen Apfel!“, „Hebt einen schweren Korb!“, „Balanciert einen kleinen Apfel!“\nLässt zwei Kinder selbst einen Auftrag mit Wiewort rufen.",
+    "kinder": "Recken, bücken und balancieren neben dem Stuhl.\nRufen eigene Aufträge, zum Beispiel „Tragt eine volle Kiste!“",
+    "medien": [],
+    "kommentar": "Nach dem Sitzen bewegt sich der ganze Körper. Die Wiewörter bleiben dabei im Ohr, ohne dass geprüft wird.",
+    "kommentarAp": "Eigene Aufträge geben zwei Kindern kurz die Leitung."
+   },
+   {
+    "phase": "Unsere Speisekarte",
+    "min": 22,
+    "soz": [
+     "ea",
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Schreiben",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Zeigt das Blatt und liest die Aufträge vor. Erinnert: „Wähle die Sorte, die du selbst bestellen würdest.“\nLegt die Wortkarten mit der Rückseite bereit und hilft beim Ablesen der Form.\nFragt beim Herumgehen: „Passt dein Wort in beide Probesätze?“",
+    "kinder": "Kreisen oben die Wiewörter in der Wörterreihe ein.\nSchreiben ihre Angebote, zum Beispiel „der saure grüne Apfel“.\nKreisen die Wiewörter in ihren Angeboten ein und tauschen das Blatt zum Prüfen: Fängt jedes klein an?",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Geschmackskarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Bessere Wörter für gut"
+     }
+    ],
+    "kommentar": "Jedes Kind schreibt eine eigene Karte. Die Rückseite der Wortkarten gibt die gebeugte Form, damit die Endung das Schreiben nicht aufhält.",
+    "kommentarAp": "Die Speisekarte hat echte Leser. Das macht sorgfältiges Schreiben verständlich. Die Sternaufgaben lassen jedes Kind weiterkommen.",
+    "auftrag": [
+     "20 Minuten",
+     "Schreibe Angebote für die Speisekarte.",
+     "Allein, dann tauschen",
+     "Geschmackskarten, Probesätze an der Tafel",
+     "Fertig, wenn deine Angebote geschrieben und eingekreist sind.",
+     "Partnerkind prüft: Wiewort klein?",
+     "Blatt „Unsere Apfel-Speisekarte“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Aufgabe mit einem Stern: zwei Angebote mit je einem Wiewort, die Karte mit der Rückseite liegt daneben."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Aufgaben mit zwei und drei Sternen: zwei Wiewörter vor „Apfel“ und ein besseres Wort als „gut“."
+     }
+    ]
+   },
+   {
+    "phase": "Bitte bestellen und probieren",
+    "min": 13,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Rollenspiel",
+     "Partnerinterview"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Setzt je zwei Paare zusammen. Ein Paar ist Bedienung, eines Gast, dann wird gewechselt.\nStellt zurückgelegte Stücke in einer Dose je Vierergruppe bereit, neu und mit Zahnstocher.\nFragt nach: „Habt ihr bekommen, was versprochen war? Welches Wort hat geholfen?“",
+    "kinder": "Der Gast liest ein Angebot vom Blatt: „Ich hätte gern den süßen roten Apfel.“\nDie Bedienung wählt die Sorte und bringt ein Stück.\nDer Gast probiert und antwortet: „Der Apfel ist wirklich süß.“ oder „Ich finde ihn eher sauer.“",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "je Vierergruppe 1 Dose mit Apfelstücken, Zahnstocher"
+     }
+    ],
+    "kommentar": "Beim Bestellen zeigt sich, ob die Wörter genau genug sind. Das Probieren ist die Kontrolle durch die Sache.",
+    "kommentarAp": "Gast und Bedienung sprechen höflich miteinander. Eine abweichende Meinung ist kein Fehler, denn Geschmack ist verschieden.",
+    "auftrag": [
+     "11 Minuten",
+     "Bestellt nach der Karte, bringt und probiert.",
+     "Zwei Paare zusammen, dann Rollentausch",
+     "Probesätze, eigenes Blatt",
+     "Fertig, wenn jedes Kind einmal bestellt hat.",
+     "Der Gast sagt, ob es passt",
+     "Speisekarte und Dose mit Stücken"
+    ]
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Blitzlicht"
+    ],
+    "tz": [
+     2,
+     4
+    ],
+    "lehrer": "Fragt: „Bei welchem Angebot wusste die Bedienung sofort, was gemeint war?“\nLiest ein Angebot vor und fragt: „Welches Wort ist das Wiewort? Woran merkt ihr es?“\nSammelt die Blätter in einer Sammelmappe: „Die bekommt die andere Klasse zur Obstpause.“\nBlitzlicht: „Mein bestes Wiewort heute war …“",
+    "kinder": "Nennen Angebote und das Wort, das geholfen hat.\nWenden die Probe an: „Der Apfel ist saftig, der saftige Apfel.“\nLegen ihr Blatt in die Sammelmappe und nennen reihum ein Wort.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Sammelmappe für die Speisekarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Die Probe wird am Ende noch einmal ohne Karten angewendet. Die Sammelmappe für die andere Klasse schließt den Auftrag ab.",
+    "kommentarAp": "Jedes Kind sagt genau ein Wort. So kommen alle zu Ende, ohne lange warten zu müssen."
+   }
+  ],
+  "material": "12 Äpfel aus 3 gut unterscheidbaren Sorten (je 4) für das Verkosten, 6 verschiedene Äpfel für den Korb, 6 weitere Äpfel zum Nachschneiden\nJe Paar 1 Teller, je Kind 1 Becher Wasser, je Vierergruppe 1 verschließbare Dose, Zahnstocher, Schneidebrett und Messer für die Lehrkraft\n1 Sammelmappe für die Speisekarten, Magnete oder Klebestreifen\nFür die Reserve 1 Möhre und 1 Birne",
+  "notizen": "Plan B\n– Keine andere Klasse nimmt die Karte: Die Tische bestellen untereinander, die Sammelmappe kommt in die Leseecke.\n– Zeit knapp: Bewegungspause kürzen, beim Bestellen nur eine Runde je Paar.\nErwartete Ergebnisse\n– Wiewörter auf dem Blatt: saftig, rot, knackig, mehlig, sauer, süß, gelb.\n– Bei „der süße, saftige Apfel“ steht ein Komma. Es ist heute kein Thema; die Lehrkraft ergänzt es ohne Korrekturzeichen.\nSicherheit\n– Betroffene Kinder probieren nicht. Sie beschreiben Aussehen, Geruch und Gefühl.\n– Hände waschen, nur die Lehrkraft schneidet. Keine Stücke mit Kerngehäuse.\nOrganisation\n– Wer früh fertig ist, schreibt auf die Rückseite weitere Angebote.",
+  "sachanalyse": "Wozu Wiewörter dienen\n– Adjektive bezeichnen Eigenschaften und helfen, Ähnliches voneinander zu unterscheiden und zu bewerten [[gsg 26]]\n– Beispiele für Adjektive sind lang, dick, spannend, lustig und laut [[gsg 26]]\n– Man schreibt sie klein [[gsg 26]]\nVor und hinter dem Nomen\n– Unmittelbar vor dem Nomen wird das Adjektiv gebeugt und richtet sich nach ihm [[gsg 27]]\n– Aus „alt“ wird vor einem männlichen Nomen „der alte Esel“, als Objekt „den alten Esel“ [[gsg 27]]\n– Hinter dem Nomen, verbunden mit sein, werden oder bleiben, bleibt es unverändert [[gsg 29]]\nTreffender sagen\n– Wer ein genaueres Wort sucht, findet im Wörterbuch unter „Sag es besser!“ Vorschläge [[gwb 208, 211]]",
+  "lernvoraussetzungen": "Die Kinder lesen kurze Wörter und Sätze und schreiben Wortgruppen ab. Sie kennen den Artikel und wissen, dass Namen von Dingen großgeschrieben werden. Partnerarbeit nach klaren Schritten ist vertraut.",
+  "lv": {
+   "vw": [
+    {
+     "t": "kurze Wortkarten lesen",
+     "kb": "sach",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "eine Wortgruppe in Druckschrift oder Grundschrift aufschreiben",
+     "kb": "methode",
+     "tz": [
+      3
+     ]
+    },
+    {
+     "t": "abwechselnd sprechen und zuhören",
+     "kb": "selbst",
+     "tz": [
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Jedes Wort, das mit dem Apfel zu tun hat, gilt als Wiewort, auch „Kern“ oder „beißen“."
+    },
+    {
+     "t": "Vor dem Nomen wird das Wiewort großgeschrieben, weil es zum Nomen gehört."
+    },
+    {
+     "t": "Die Endung wird weggelassen („der sauer Apfel“)."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Wortkarten mit gebeugter Form auf der Rückseite",
+     "art": "diff"
+    },
+    {
+     "t": "Sternaufgaben mit zwei Wiewörtern für schnelle Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Probesätze immer laut sprechen, auch für Kinder mit Deutsch als Zweitsprache",
+     "art": "sprache"
+    },
+    {
+     "t": "Allergien erfragen und Äpfel besorgen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Eltern nach Allergien und Unverträglichkeiten gegen Äpfel fragen",
+    "tage": 7
+   },
+   {
+    "t": "Eine andere Klasse fragen, ob sie die Speisekarte für ihre Obstpause annimmt",
+    "tage": 7
+   },
+   {
+    "t": "Drei Apfelsorten kaufen und selbst probieren: Sie müssen sich in Geschmack oder Biss deutlich unterscheiden",
+    "tage": 2
+   },
+   {
+    "t": "Wort- und Probekarten drucken und schneiden, Geschmackskarten je Paar bündeln",
+    "tage": 1
+   },
+   {
+    "t": "Äpfel waschen und kurz vor der Stunde schneiden, Sorten auf den Tellern mit A, B, C kennzeichnen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Unsere Apfel-Speisekarte\n\nSorte A: ______\nSorte B: ______\nSorte C: ______\n\nWiewort-Probe\n1. Der Apfel ist ______.\n2. der ______ Apfel\n\nBeides klingt richtig: ein Wiewort.\nWiewörter schreibt man klein, auch vor dem Nomen."
+   },
+   {
+    "id": "k2",
+    "name": "Geschmackskarten",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 12,
+    "liste": [
+     {
+      "v": "süß",
+      "r": "der süße Apfel",
+      "bild": ""
+     },
+     {
+      "v": "sauer",
+      "r": "der saure Apfel",
+      "bild": ""
+     },
+     {
+      "v": "saftig",
+      "r": "der saftige Apfel",
+      "bild": ""
+     },
+     {
+      "v": "mehlig",
+      "r": "der mehlige Apfel",
+      "bild": ""
+     },
+     {
+      "v": "knackig",
+      "r": "der knackige Apfel",
+      "bild": ""
+     },
+     {
+      "v": "weich",
+      "r": "der weiche Apfel",
+      "bild": ""
+     },
+     {
+      "v": "rot",
+      "r": "der rote Apfel",
+      "bild": ""
+     },
+     {
+      "v": "gelb",
+      "r": "der gelbe Apfel",
+      "bild": ""
+     },
+     {
+      "v": "grün",
+      "r": "der grüne Apfel",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Probekarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "rot",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "klein",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "knackig",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "mehlig",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "sauer",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "saftig",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Kern",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Schale",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "beißen",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "essen",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Stiel",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "rund",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Bessere Wörter für gut",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "erw",
+    "saetze": 3,
+    "liste": [
+     {
+      "v": "lecker",
+      "r": "der leckere Apfel",
+      "bild": ""
+     },
+     {
+      "v": "köstlich",
+      "r": "der köstliche Apfel",
+      "bild": ""
+     },
+     {
+      "v": "herrlich",
+      "r": "der herrliche Apfel",
+      "bild": ""
+     },
+     {
+      "v": "fein",
+      "r": "der feine Apfel",
+      "bild": ""
+     }
+    ]
+   }
+  ],
+  "ziele": [
+   "Die Schülerinnen und Schüler können beim Verkosten von drei Apfelsorten passend Wiewörter zu Geschmack und Biss auswählen.",
+   "Die Schülerinnen und Schüler können mit den zwei Probesätzen richtig Wiewörter von anderen Wörtern unterscheiden.",
+   "Die Schülerinnen und Schüler können auf der Speisekarte mit kleinem Anfangsbuchstaben Angebote mit Wiewörtern vor dem Nomen aufschreiben.",
+   "Die Schülerinnen und Schüler können beim Bestellen am Nachbartisch ehrlich und freundlich prüfen, ob der Apfel zum Angebot passt."
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Neues auf der Karte",
+   "min": 6,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Schreiben",
+    "Partnerkontrolle"
+   ],
+   "tz": [
+    2,
+    3
+   ],
+   "lehrer": "Zeigt eine Möhre und eine Birne: „Die Karte bekommt Nachschub. Macht die Probe mit euren Wörtern und schreibt je ein Angebot.“\nFragt: „Was ist anders als beim Apfel? Womit beginnt das Wiewort?“",
+   "kinder": "Prüfen: „Die Möhre ist knackig. die knackige Möhre“\nSchreiben auf die Rückseite zum Beispiel „die saftige Birne“ und „die süße Möhre“.\nLesen dem Partnerkind vor, das auf den kleinen Anfang achtet.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "1 Möhre, 1 Birne"
+    },
+    {
+     "typ": "blatt",
+     "ref": "b1"
+    }
+   ],
+   "kommentar": "Die Probe und die Kleinschreibung werden auf Nomen mit „die“ übertragen. Die Reserve lohnt sich für Paare, die früh mit der Karte fertig sind, und zeigt, ob sie das Muster vom Apfel lösen können."
+  },
+  "dida": {
+   "exemplar": "Der Apfel steht für alle Dinge, die sich nur durch Eigenschaften unterscheiden lassen. Wer drei Sorten so beschreibt, dass jemand die richtige bringt, hat erfahren, wozu Wiewörter da sind, und kann die Probe auf jedes andere Wort anwenden.",
+   "gegenwart": "Äpfel essen die Kinder in der Obstpause und zu Hause, und sie haben klare Vorlieben. „Lecker“ reicht meist, um sie zu äußern, aber nicht, um einen bestimmten Apfel zu bekommen. Genau diese Lücke erleben sie bei der falschen Bestellung.",
+   "zukunft": "Die Probe mit zwei Sätzen ist das Werkzeug, mit dem später Wortarten sicher getrennt werden. Die Kleinschreibung vor dem Nomen gehört zu den Regeln, die ab Klasse 3 beim Überarbeiten eigener Texte gebraucht werden.",
+   "struktur": "Ein Wiewort passt an zwei Stellen: allein nach „ist“ und zwischen Artikel und Nomen, dort mit Endung. Nomen und Verben bestehen diese Probe nicht. Das Wiewort bleibt auch direkt vor dem Nomen klein, obwohl es zu ihm gehört.",
+   "zugang": "Die Lehrkraft lehnt jeden gebrachten Apfel ab, bis jemand fragt, welchen sie meint. Das Verkosten liefert danach Unterschiede, die man schmeckt, und die Speisekarte bekommt Leser in einer anderen Klasse. So hat jedes Wort eine Aufgabe.",
+   "reduktion": "Weggelassen sind Steigerung, die Fälle und das Komma zwischen zwei Adjektiven. Die gebeugte Form wird nach Gehör gebildet oder von der Kartenrückseite abgelesen. Die Probe gilt für die hier gewählten Wörter; Wörter, die nur an einer Stelle stehen können, kommen nicht vor.",
+   "methodik": "Schmecken kommt vor dem Sortieren, damit die Wörter schon etwas bedeuten, wenn sie geprüft werden. Die Probe folgt vor dem Schreiben, damit die Kleinschreibung dort angewendet wird. Bestellen am Nachbartisch ersetzt das Vorlesen im Plenum: Jedes Angebot findet sofort einen Leser.",
+   "diff": "Alle probieren, prüfen, schreiben und bestellen. Basis: sechs Geschmackskarten zur Wahl, ein Wiewort je Angebot, die Form auf der Rückseite. Erweitert: eigene Wörter, zwei Wiewörter und ein besseres Wort als „gut“. Wer beim Verkosten selbst ein neues Wort findet, beginnt auf dem Blatt bei zwei Sternen.",
+   "schwierig": "„Kern“ gilt als Wiewort, weil er zum Apfel gehört: beide Probesätze laut sprechen lassen. „Der Saftige Apfel“: fragen, ob man den Saftige anfassen kann, das Ding ist der Apfel. „Der sauer Apfel“: die Kartenrückseite umdrehen und den Satz nachsprechen."
+  }
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Unsere Apfel-Speisekarte",
+   "s": {
+    "titel": "Unsere Apfel-Speisekarte",
+    "groesse": 15,
+    "lin": "2",
+    "klasse": "2"
+   },
+   "bs": [
+    {
+     "anw": "Kreise nur die Wiewörter ein.",
+     "text": "[saftig], Kern, [rot], beißen, [knackig], Schale, [mehlig], essen, [sauer], Stiel, [süß], [gelb]",
+     "art": "kreis",
+     "liste": true,
+     "gsgm": "",
+     "mkmodus": "haupt",
+     "mzahl": 4,
+     "typ": "markieren"
+    },
+    {
+     "titel": "Wiewort-Probe",
+     "text": "Der Apfel ist saftig. Also: der saftige Apfel",
+     "stil": "tipp",
+     "align": "links",
+     "typ": "kasten"
+    },
+    {
+     "anw": "Schreibe zwei Angebote mit je einem Wiewort. So: der saure Apfel",
+     "loesung": "Zum Beispiel: der süße Apfel, der mehlige Apfel",
+     "niveau": 1,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Schreibe ein Angebot mit zwei Wiewörtern vor „Apfel“.",
+     "loesung": "Zum Beispiel: der saure grüne Apfel",
+     "niveau": 2,
+     "z": 1,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Sage es besser als „gut“. Schreibe ein Angebot.",
+     "loesung": "Zum Beispiel: der köstliche rote Apfel",
+     "niveau": 3,
+     "z": 1,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Kreise in deinen Angeboten alle Wiewörter ein. Fangen sie klein an?",
+     "loesung": "",
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

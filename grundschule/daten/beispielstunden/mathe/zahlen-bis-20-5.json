@@ -1,0 +1,774 @@
+{
+ "thema": "mathe/zahlen-bis-20",
+ "titel": "Wo gibt dein Auge auf? Der Blitzversuch mit 1 bis 20 Punkten",
+ "kurz": "Die Kinder untersuchen in Dreiergruppen, welche Anzahlen sie auf einen Blick sehen, stellen die Treffer dar und entwickeln eine Regel für gute Blitzkarten.",
+ "klasse": "4",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "in einem eigenen Sehversuch Daten erfassen, als Diagramm darstellen und daraus begründet schließen, wie Fünfer- und Zehnerordnung das Erkennen von Anzahlen verändert",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "leitidee": "Daten und Zufall",
+   "quelle": {
+    "id": "th26-m-21",
+    "t": "die in Befragungen, Beobachtungen oder Zufallsexperimenten gewonnenen Daten in Strichlisten und Häufigkeitstabellen erfassen und strukturieren"
+   }
+  },
+  "amk": [
+   "Mathematisch darstellen",
+   "Mathematisch argumentieren"
+  ],
+  "kinderziel": "Heute untersuche ich mit meiner Gruppe, ab wann das Auge aufgibt, und zeige es in einem Diagramm.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "im Blitzversuch in der Gruppe",
+     "mass": "genau",
+     "inhalt": "die Treffer zu jeder Anzahl",
+     "op": "festhalten"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "I",
+    "pk": [
+     "Mathematisch darstellen"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit Anzahlen bis 10",
+     "erw": "mit Anzahlen bis 20 und zusätzlichem Vergleich der Würfelbilder"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit den Ergebnissen der Gruppe",
+     "mass": "übersichtlich",
+     "inhalt": "beide Versuchsreihen als Säulen",
+     "op": "darstellen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mathematisch darstellen"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "durch Ausmalen der Kästchen",
+     "erw": "mit einem eigenen Satz zum Unterschied der Säulen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Diagramm",
+     "mass": "begründet",
+     "inhalt": "die Wirkung der Fünfer- und Zehnerordnung",
+     "op": "erklären"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "pk": [
+     "Mathematisch argumentieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "durch Zeigen der Zehner- und Fünfergruppe in der 16",
+     "erw": "mit dem Vergleich von Würfelbildern, Fünferreihen und Feld"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "für eine neue Blitzkarte",
+     "mass": "überprüfbar",
+     "inhalt": "eine Gestaltungsregel",
+     "op": "entwickeln"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "III",
+    "pk": [
+     "Probleme mathematisch lösen"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "durch Legen der 17 aus Zehner, Fünfer und Rest",
+     "erw": "mit einem Test an zwei verschiedenen Entwürfen"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Bis wohin siehst du?",
+    "min": 5,
+    "soz": [
+     "kl",
+     "ea"
+    ],
+    "ort": "Kinositz",
+    "methoden": [
+     "Vormachen",
+     "Stummer Impuls"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Deckt an der Tafel 4 Punkte für 1 Sekunde auf, dann 15 ungeordnete Punkte.\nFragt: „Was habt ihr gesehen? Warum war das zweite Bild schwerer?“\n„Bis zu welcher Anzahl erkennt euer Auge Punkte ohne zu zählen? Schreibt euren Tipp oben auf das Blatt. Heute prüfen wir das.“",
+    "kinder": "Zeigen die 4 mit den Fingern, rufen nichts laut.\nSind bei 15 verschiedener Meinung.\nSchreiben ihren Tipp.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k6",
+      "name": "Einstiegsbilder und Lösungen"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     }
+    ],
+    "kommentar": "Der Tipp macht die Vermutung zur eigenen. Am Ende wird er mit den Daten verglichen."
+   },
+   {
+    "phase": "Blitzversuch in Dreiergruppen",
+    "min": 14,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Versuch",
+     "Beobachten"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Teilt 8 Dreiergruppen ein: zeigen, nennen, Striche machen.\nMacht einmal vor: Karte hochhalten, leise „einundzwanzig“ sagen, umdrehen.\nSagt: „Erst der ungeordnete Stapel, dann der geordnete. Ein Kind nennt alle Karten eines Stapels, dann wechseln die Rollen.“\nFragt an den Tischen: „Bekommen alle die gleiche Zeit? Habt ihr gemischt?“",
+    "kinder": "Mischen den Stapel.\nEin Kind nennt die Zahlen, ein Kind zeigt, ein Kind macht für jeden Treffer einen Strich.\nNach jedem Stapeldurchgang wechseln die Rollen, und es wird neu gemischt.\nSchnelle Gruppen prüfen mit den Vergleichskarten.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Blitzkarten ungeordnet"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Blitzkarten geordnet"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Vergleichskarten zur 12"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Rollenkarten"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Die festen Rollen halten die Bedingungen für alle Karten gleich. Störkarten verhindern, dass ein Kind die bekannten Anzahlen bloß durch Ausschließen errät.",
+    "auftrag": [
+     "14 Minuten",
+     "Testet, welche Anzahlen ihr auf einen Blick seht.",
+     "Dreiergruppe mit Rollen",
+     "Rollenkarten",
+     "Fertig, wenn jedes Kind beide Stapel einmal genannt hat.",
+     "Die Zeigekarte hat die Zahl auf der Rückseite.",
+     "Blitzversuch"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Nutzt aus beiden Stapeln nur 3, 5, 7 und 9. Die Karten 12 und 16 liegen als Störkarten dabei und werden nicht eingetragen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Nutzt die Karten 3 bis 20 mit den Störkarten 11 und 18. Danach vergleicht die Gruppe Würfelbilder, Fünferreihen und Zehnerfelder zur 12."
+     }
+    ]
+   },
+   {
+    "phase": "Treffer als Säulen",
+    "min": 8,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Zeigt am Raster: „Jedes Kästchen ist ein Treffer. Teilt jede Spalte in zwei Hälften: links blau für ungeordnet, rechts rot für geordnet.“\nFragt: „Wo ist die blaue Säule zum ersten Mal niedriger? Und die rote?“",
+    "kinder": "Übertragen die Striche und malen die Kästchen von unten aus.\nVergleichen die Säulen und suchen die Anzahl, ab der sie sich unterscheiden.\nSchreiben den Satz unter das Raster.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "je Gruppe blaue und rote Stifte"
+     }
+    ],
+    "kommentar": "Die Säulen nebeneinander machen den Unterschied sichtbar, den die Liste allein versteckt.",
+    "auftrag": [
+     "8 Minuten",
+     "Malt eure Treffer als Säulen.",
+     "Dreiergruppe",
+     "Raster auf dem Blatt, blau und rot",
+     "Fertig, wenn beide Säulen zu jeder Anzahl stehen.",
+     "Vergleich mit der Strichliste",
+     "Diagramm"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Nur die Spalten 3, 5, 7, 9 ausmalen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Alle Spalten und dazu ein Satz: „Ab der Anzahl … fällt die blaue Säule.“"
+     }
+    ]
+   },
+   {
+    "phase": "Die schnellste 17",
+    "min": 10,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Erkunden",
+     "Präsentation"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Fragt: „Warum seht ihr die 16 im Feld so schnell?“ Sammelt „10, 5 und 1“.\nSagt: „Legt eine 17, die man in 1 Sekunde erkennt, und zeichnet sie groß auf ein Blatt. Testet sie bei der Nachbargruppe, gemischt mit zwei eurer Karten.“\nBittet jede Gruppe um eine Regel auf dem Plakat: „Eine gute Blitzkarte …“",
+    "kinder": "Zeigen an der 16 die Zehnerreihe, die Fünfergruppe und den Rest.\nLegen die 17 mit Plättchen, zeichnen sie ab und testen sie.\nNotieren, wie viele der drei Kinder richtig lagen, und schreiben ihre Regel.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Blitzkarten geordnet"
+     },
+     {
+      "typ": "frei",
+      "name": "8 Blätter A4 für die 17, 8 Plakate A3, Klebepunkte oder Stifte"
+     }
+    ],
+    "kommentar": "Die Regel wird aus dem eigenen Versuch gebildet und sofort an Fremden geprüft.",
+    "auftrag": [
+     "10 Minuten",
+     "Erfindet eine gute 17 und testet sie.",
+     "Dreiergruppe, Test mit der Nachbargruppe",
+     "Denkt an Fünfer und Zehner",
+     "Fertig, wenn Regel und Testergebnis auf dem Plakat stehen.",
+     "Testergebnis der Nachbargruppe",
+     "Plakat"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Legen die 17 aus Zehnerreihe, Fünfer und 2 mit Plättchen und kleben Punkte."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Entwerfen zwei verschiedene Ordnungen und begründen, welche bei mehr Kindern gewinnt."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Was sagt unser Diagramm?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Unterrichtsgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     2,
+     3,
+     4
+    ],
+    "lehrer": "Hängt zwei Diagramme nebeneinander: „Was ist bei beiden gleich? Was ist anders?“\n„Wo lag euer Tipp?“\n„Haben alle die gleiche Zeit bekommen? Was wäre unfair?“\nDaumenprobe: „Ich kann erklären, warum geordnete Punkte schneller zu erkennen sind.“",
+    "kinder": "Vergleichen die Diagramme.\nSagen zum Beispiel: „Mein Tipp war 10, ungeordnet ging es nur bis 6.“\nNennen Fehlerquellen: „Er hat länger gezeigt.“ „Ich kannte die Karte schon.“\nZeigen mit dem Daumen und erklären mit „weil“.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "karten",
+      "ref": "k6",
+      "name": "Einstiegsbilder und Lösungen"
+     }
+    ],
+    "kommentar": "Die Frage nach fairen Bedingungen zeigt, wie weit die eigenen Daten tragen. Unterschiede zwischen Gruppen sind erlaubt."
+   }
+  ],
+  "material": "24 Arbeitsblätter\nJe Gruppe: blaue und rote Stifte, 20 Plättchen, 1 Blatt A4 für die 17, 1 Plakat A3\nTimer",
+  "notizen": "Plan B\n– Wird es knapp, wird die 17 nur gezeichnet und begründet, ohne Test.\n– Ist es im Raum zu unruhig, zeigt die Lehrkraft die Karten groß und alle Kinder notieren verdeckt.\nErwartete Ergebnisse\n– Ungeordnet sinken die Treffer meist zwischen 5 und 9 Punkten, geordnet später. Abweichungen sind möglich und werden besprochen.\n– Gute Regeln: erst volle Zehner und Fünfer, gleiche Abstände, deutliche Lücke zwischen den Gruppen.\nOrganisation\n– Acht Dreiergruppen. Jede Gruppe trägt in ein gemeinsames Blatt ein, die anderen Blätter nehmen die Kinder danach für ihren Satz.\n– Karten so halten, dass nur das nennende Kind die Punkte sieht.\n– Bei Sehschwäche Brille bereitlegen lassen, niemand wird mit anderen verglichen.",
+  "sachanalyse": "Auf einen Blick\n– Anzahlen bis etwa 4 oder 5 werden bei Schulanfängern meist auf einen Blick erkannt, man spricht von simultaner Zahlauffassung [[pkarsv 22]]\n– Bei größeren Mengen hilft das Zerlegen in Untergruppen, die man im Kopf wieder zusammensetzt [[pkarsv 22]]\n– Nicht zählende Rechenstrategien sind schneller und weniger fehleranfällig als das Zählen [[pkazlh 1]]\nWas die Ordnung bringt\n– Eine Fünfer- und Zehnerstruktur im Material unterstützt diese Erfassung [[pkarsv 22]]\n– Auch Würfelbilder und andere Gliederungen helfen beim Erfassen auf den zweiten Blick [[pkazsh 1]]\n– Wer Anzahlen in Gruppen gut bestimmt, kann später sicherer rechnen [[pkarsv 22]]\n– Das Beschreiben des Gesehenen hilft, die Menge im Kopf nachzubauen [[pkazwf pkazwf:1]]\n– Ein Ziel ist, Strukturen in Zahldarstellungen zu entdecken, zu beschreiben und zu nutzen [[pkaw20ss]]",
+  "lernvoraussetzungen": "Die Kinder kennen das Zwanzigerfeld, führen Strichlisten und lesen einfache Säulendiagramme. Sie arbeiten in Dreiergruppen mit festen Rollen.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Treffer in eine Strichliste eintragen",
+     "kb": "methode",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "Säulen in einem Raster ausmalen",
+     "kb": "sach",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "faire Regeln in der Gruppe einhalten",
+     "kb": "selbst",
+     "tz": [
+      1,
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Wer mehr Punkte sieht, hat schneller gezählt, die Ordnung spielt keine Rolle."
+    },
+    {
+     "t": "Ein Ergebnis aus einer Gruppe gilt für alle Menschen."
+    }
+   ],
+   "kons": [
+    {
+     "t": "nur Anzahlen bis 10 für Basisgruppen",
+     "art": "diff"
+    },
+    {
+     "t": "Würfelbilder, Fünferreihen und zwei Entwürfe für Erweitert",
+     "art": "diff"
+    },
+    {
+     "t": "Satzmuster „Ich habe … und … gesehen“",
+     "art": "sprache"
+    },
+    {
+     "t": "Karten vorher in Stapel sortieren",
+     "art": "material"
+    },
+    {
+     "t": "Rollen vor dem Start verteilen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Versuch mit einem Kind ausprobieren: Bis zu welcher Anzahl gelingen ungeordnete Punkte bei 1 Sekunde?",
+    "tage": 3
+   },
+   {
+    "t": "Blitzkarten auf festes Papier drucken, schneiden und je Gruppe in zwei Stapel sortieren",
+    "tage": 2
+   },
+   {
+    "t": "24 Arbeitsblätter kopieren",
+    "tage": 1
+   },
+   {
+    "t": "4 und 15 Punkte an die Tafel malen und abdecken",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Blitzkarten ungeordnet",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 8,
+    "liste": [
+     {
+      "v": "",
+      "r": "3",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 96 64' fill='%231e2633'><circle cx='9' cy='23' r='3.4'/><circle cx='23' cy='34' r='3.4'/><circle cx='52' cy='47' r='3.4'/></svg>"
+     },
+     {
+      "v": "",
+      "r": "5",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 96 64' fill='%231e2633'><circle cx='39' cy='31' r='3.4'/><circle cx='67' cy='21' r='3.4'/><circle cx='15' cy='24' r='3.4'/><circle cx='48' cy='6' r='3.4'/><circle cx='14' cy='35' r='3.4'/></svg>"
+     },
+     {
+      "v": "",
+      "r": "7",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 96 64' fill='%231e2633'><circle cx='50' cy='9' r='3.4'/><circle cx='60' cy='40' r='3.4'/><circle cx='48' cy='21' r='3.4'/><circle cx='70' cy='29' r='3.4'/><circle cx='10' cy='55' r='3.4'/><circle cx='8' cy='11' r='3.4'/><circle cx='66' cy='51' r='3.4'/></svg>"
+     },
+     {
+      "v": "",
+      "r": "9",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 96 64' fill='%231e2633'><circle cx='13' cy='27' r='3.4'/><circle cx='57' cy='12' r='3.4'/><circle cx='46' cy='53' r='3.4'/><circle cx='75' cy='37' r='3.4'/><circle cx='11' cy='48' r='3.4'/><circle cx='40' cy='14' r='3.4'/><circle cx='63' cy='51' r='3.4'/><circle cx='33' cy='59' r='3.4'/><circle cx='82' cy='23' r='3.4'/></svg>"
+     },
+     {
+      "v": "",
+      "r": "12",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 96 64' fill='%231e2633'><circle cx='39' cy='8' r='3.4'/><circle cx='70' cy='35' r='3.4'/><circle cx='52' cy='31' r='3.4'/><circle cx='9' cy='13' r='3.4'/><circle cx='25' cy='56' r='3.4'/><circle cx='57' cy='58' r='3.4'/><circle cx='28' cy='27' r='3.4'/><circle cx='61' cy='45' r='3.4'/><circle cx='61' cy='5' r='3.4'/><circle cx='25' cy='15' r='3.4'/><circle cx='66' cy='19' r='3.4'/><circle cx='85' cy='22' r='3.4'/></svg>"
+     },
+     {
+      "v": "",
+      "r": "16",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 96 64' fill='%231e2633'><circle cx='76' cy='5' r='3.4'/><circle cx='65' cy='46' r='3.4'/><circle cx='71' cy='24' r='3.4'/><circle cx='34' cy='11' r='3.4'/><circle cx='52' cy='44' r='3.4'/><circle cx='13' cy='26' r='3.4'/><circle cx='87' cy='21' r='3.4'/><circle cx='7' cy='53' r='3.4'/><circle cx='11' cy='42' r='3.4'/><circle cx='8' cy='14' r='3.4'/><circle cx='54' cy='20' r='3.4'/><circle cx='90' cy='9' r='3.4'/><circle cx='32' cy='38' r='3.4'/><circle cx='75' cy='36' r='3.4'/><circle cx='48' cy='55' r='3.4'/><circle cx='64' cy='14' r='3.4'/></svg>"
+     },
+     {
+      "v": "",
+      "r": "20",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 96 64' fill='%231e2633'><circle cx='44' cy='23' r='3.4'/><circle cx='78' cy='14' r='3.4'/><circle cx='66' cy='34' r='3.4'/><circle cx='47' cy='7' r='3.4'/><circle cx='16' cy='47' r='3.4'/><circle cx='28' cy='14' r='3.4'/><circle cx='35' cy='45' r='3.4'/><circle cx='6' cy='31' r='3.4'/><circle cx='85' cy='55' r='3.4'/><circle cx='91' cy='14' r='3.4'/><circle cx='81' cy='41' r='3.4'/><circle cx='18' cy='24' r='3.4'/><circle cx='42' cy='55' r='3.4'/><circle cx='17' cy='7' r='3.4'/><circle cx='27' cy='59' r='3.4'/><circle cx='54' cy='49' r='3.4'/><circle cx='45' cy='40' r='3.4'/><circle cx='76' cy='29' r='3.4'/><circle cx='33' cy='31' r='3.4'/><circle cx='66' cy='6' r='3.4'/></svg>"
+     },
+     {
+      "v": "",
+      "r": "11",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 96 64' fill='%231e2633'><circle cx='36' cy='58' r='3.4'/><circle cx='69' cy='40' r='3.4'/><circle cx='25' cy='20' r='3.4'/><circle cx='75' cy='21' r='3.4'/><circle cx='55' cy='40' r='3.4'/><circle cx='64' cy='51' r='3.4'/><circle cx='85' cy='26' r='3.4'/><circle cx='80' cy='47' r='3.4'/><circle cx='51' cy='29' r='3.4'/><circle cx='40' cy='30' r='3.4'/><circle cx='5' cy='59' r='3.4'/></svg>"
+     },
+     {
+      "v": "",
+      "r": "18",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 96 64' fill='%231e2633'><circle cx='79' cy='17' r='3.4'/><circle cx='31' cy='52' r='3.4'/><circle cx='10' cy='17' r='3.4'/><circle cx='62' cy='30' r='3.4'/><circle cx='50' cy='23' r='3.4'/><circle cx='38' cy='33' r='3.4'/><circle cx='83' cy='31' r='3.4'/><circle cx='18' cy='5' r='3.4'/><circle cx='67' cy='18' r='3.4'/><circle cx='65' cy='53' r='3.4'/><circle cx='14' cy='33' r='3.4'/><circle cx='75' cy='47' r='3.4'/><circle cx='53' cy='47' r='3.4'/><circle cx='52' cy='8' r='3.4'/><circle cx='17' cy='55' r='3.4'/><circle cx='90' cy='54' r='3.4'/><circle cx='22' cy='24' r='3.4'/><circle cx='34' cy='6' r='3.4'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Blitzkarten geordnet",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 8,
+    "liste": [
+     {
+      "v": "",
+      "r": "3",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 96 64' fill='%231e2633'><circle cx='40' cy='32' r='3.4'/><circle cx='48' cy='32' r='3.4'/><circle cx='56' cy='32' r='3.4'/></svg>"
+     },
+     {
+      "v": "",
+      "r": "5",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 96 64' fill='%231e2633'><circle cx='32' cy='32' r='3.4'/><circle cx='40' cy='32' r='3.4'/><circle cx='48' cy='32' r='3.4'/><circle cx='56' cy='32' r='3.4'/><circle cx='64' cy='32' r='3.4'/></svg>"
+     },
+     {
+      "v": "",
+      "r": "7",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 96 64' fill='%231e2633'><circle cx='21' cy='32' r='3.4'/><circle cx='29' cy='32' r='3.4'/><circle cx='37' cy='32' r='3.4'/><circle cx='45' cy='32' r='3.4'/><circle cx='53' cy='32' r='3.4'/><circle cx='67' cy='32' r='3.4'/><circle cx='75' cy='32' r='3.4'/></svg>"
+     },
+     {
+      "v": "",
+      "r": "9",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 96 64' fill='%231e2633'><circle cx='13' cy='32' r='3.4'/><circle cx='21' cy='32' r='3.4'/><circle cx='29' cy='32' r='3.4'/><circle cx='37' cy='32' r='3.4'/><circle cx='45' cy='32' r='3.4'/><circle cx='59' cy='32' r='3.4'/><circle cx='67' cy='32' r='3.4'/><circle cx='75' cy='32' r='3.4'/><circle cx='83' cy='32' r='3.4'/></svg>"
+     },
+     {
+      "v": "",
+      "r": "12",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 96 64' fill='%231e2633'><circle cx='9' cy='27' r='3.4'/><circle cx='17' cy='27' r='3.4'/><circle cx='25' cy='27' r='3.4'/><circle cx='33' cy='27' r='3.4'/><circle cx='41' cy='27' r='3.4'/><circle cx='55' cy='27' r='3.4'/><circle cx='63' cy='27' r='3.4'/><circle cx='71' cy='27' r='3.4'/><circle cx='79' cy='27' r='3.4'/><circle cx='87' cy='27' r='3.4'/><circle cx='9' cy='37' r='3.4'/><circle cx='17' cy='37' r='3.4'/></svg>"
+     },
+     {
+      "v": "",
+      "r": "16",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 96 64' fill='%231e2633'><circle cx='9' cy='27' r='3.4'/><circle cx='17' cy='27' r='3.4'/><circle cx='25' cy='27' r='3.4'/><circle cx='33' cy='27' r='3.4'/><circle cx='41' cy='27' r='3.4'/><circle cx='55' cy='27' r='3.4'/><circle cx='63' cy='27' r='3.4'/><circle cx='71' cy='27' r='3.4'/><circle cx='79' cy='27' r='3.4'/><circle cx='87' cy='27' r='3.4'/><circle cx='9' cy='37' r='3.4'/><circle cx='17' cy='37' r='3.4'/><circle cx='25' cy='37' r='3.4'/><circle cx='33' cy='37' r='3.4'/><circle cx='41' cy='37' r='3.4'/><circle cx='55' cy='37' r='3.4'/></svg>"
+     },
+     {
+      "v": "",
+      "r": "20",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 96 64' fill='%231e2633'><circle cx='9' cy='27' r='3.4'/><circle cx='17' cy='27' r='3.4'/><circle cx='25' cy='27' r='3.4'/><circle cx='33' cy='27' r='3.4'/><circle cx='41' cy='27' r='3.4'/><circle cx='55' cy='27' r='3.4'/><circle cx='63' cy='27' r='3.4'/><circle cx='71' cy='27' r='3.4'/><circle cx='79' cy='27' r='3.4'/><circle cx='87' cy='27' r='3.4'/><circle cx='9' cy='37' r='3.4'/><circle cx='17' cy='37' r='3.4'/><circle cx='25' cy='37' r='3.4'/><circle cx='33' cy='37' r='3.4'/><circle cx='41' cy='37' r='3.4'/><circle cx='55' cy='37' r='3.4'/><circle cx='63' cy='37' r='3.4'/><circle cx='71' cy='37' r='3.4'/><circle cx='79' cy='37' r='3.4'/><circle cx='87' cy='37' r='3.4'/></svg>"
+     },
+     {
+      "v": "",
+      "r": "11",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 96 64' fill='%231e2633'><circle cx='9' cy='27' r='3.4'/><circle cx='17' cy='27' r='3.4'/><circle cx='25' cy='27' r='3.4'/><circle cx='33' cy='27' r='3.4'/><circle cx='41' cy='27' r='3.4'/><circle cx='55' cy='27' r='3.4'/><circle cx='63' cy='27' r='3.4'/><circle cx='71' cy='27' r='3.4'/><circle cx='79' cy='27' r='3.4'/><circle cx='87' cy='27' r='3.4'/><circle cx='9' cy='37' r='3.4'/></svg>"
+     },
+     {
+      "v": "",
+      "r": "18",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 96 64' fill='%231e2633'><circle cx='9' cy='27' r='3.4'/><circle cx='17' cy='27' r='3.4'/><circle cx='25' cy='27' r='3.4'/><circle cx='33' cy='27' r='3.4'/><circle cx='41' cy='27' r='3.4'/><circle cx='55' cy='27' r='3.4'/><circle cx='63' cy='27' r='3.4'/><circle cx='71' cy='27' r='3.4'/><circle cx='79' cy='27' r='3.4'/><circle cx='87' cy='27' r='3.4'/><circle cx='9' cy='37' r='3.4'/><circle cx='17' cy='37' r='3.4'/><circle cx='25' cy='37' r='3.4'/><circle cx='33' cy='37' r='3.4'/><circle cx='41' cy='37' r='3.4'/><circle cx='55' cy='37' r='3.4'/><circle cx='63' cy='37' r='3.4'/><circle cx='71' cy='37' r='3.4'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Vergleichskarten zur 12",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "erw",
+    "saetze": 2,
+    "liste": [
+     {
+      "v": "Würfelbilder",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 32'><g fill='none' stroke='%231e2633' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><rect x='2' y='2' width='28' height='28' rx='4'/><circle cx='8' cy='8' r='2.8' fill='%231e2633' stroke='none'/><circle cx='24' cy='8' r='2.8' fill='%231e2633' stroke='none'/><circle cx='8' cy='16' r='2.8' fill='%231e2633' stroke='none'/><circle cx='24' cy='16' r='2.8' fill='%231e2633' stroke='none'/><circle cx='8' cy='24' r='2.8' fill='%231e2633' stroke='none'/><circle cx='24' cy='24' r='2.8' fill='%231e2633' stroke='none'/><rect x='34' y='2' width='28' height='28' rx='4'/><circle cx='40' cy='8' r='2.8' fill='%231e2633' stroke='none'/><circle cx='56' cy='8' r='2.8' fill='%231e2633' stroke='none'/><circle cx='40' cy='16' r='2.8' fill='%231e2633' stroke='none'/><circle cx='56' cy='16' r='2.8' fill='%231e2633' stroke='none'/><circle cx='40' cy='24' r='2.8' fill='%231e2633' stroke='none'/><circle cx='56' cy='24' r='2.8' fill='%231e2633' stroke='none'/></g></svg>",
+      "n": 1
+     },
+     {
+      "v": "Fünferreihen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 96 64' fill='%231e2633'><circle cx='32' cy='22' r='3.4'/><circle cx='40' cy='22' r='3.4'/><circle cx='48' cy='22' r='3.4'/><circle cx='56' cy='22' r='3.4'/><circle cx='64' cy='22' r='3.4'/><circle cx='32' cy='32' r='3.4'/><circle cx='40' cy='32' r='3.4'/><circle cx='48' cy='32' r='3.4'/><circle cx='56' cy='32' r='3.4'/><circle cx='64' cy='32' r='3.4'/><circle cx='32' cy='42' r='3.4'/><circle cx='40' cy='42' r='3.4'/></svg>"
+     },
+     {
+      "v": "Zehnerfeld",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 206 46'><g fill='none' stroke='black' stroke-width='1.5'><rect x='2' y='2' width='20' height='21'/><rect x='22' y='2' width='20' height='21'/><rect x='42' y='2' width='20' height='21'/><rect x='62' y='2' width='20' height='21'/><rect x='82' y='2' width='20' height='21'/><rect x='104' y='2' width='20' height='21'/><rect x='124' y='2' width='20' height='21'/><rect x='144' y='2' width='20' height='21'/><rect x='164' y='2' width='20' height='21'/><rect x='184' y='2' width='20' height='21'/><rect x='2' y='23' width='20' height='21'/><rect x='22' y='23' width='20' height='21'/><rect x='42' y='23' width='20' height='21'/><rect x='62' y='23' width='20' height='21'/><rect x='82' y='23' width='20' height='21'/><rect x='104' y='23' width='20' height='21'/><rect x='124' y='23' width='20' height='21'/><rect x='144' y='23' width='20' height='21'/><rect x='164' y='23' width='20' height='21'/><rect x='184' y='23' width='20' height='21'/></g><g fill='%231e2633'><circle cx='12' cy='12.5' r='7.5'/><circle cx='32' cy='12.5' r='7.5'/><circle cx='52' cy='12.5' r='7.5'/><circle cx='72' cy='12.5' r='7.5'/><circle cx='92' cy='12.5' r='7.5'/><circle cx='114' cy='12.5' r='7.5'/><circle cx='134' cy='12.5' r='7.5'/><circle cx='154' cy='12.5' r='7.5'/><circle cx='174' cy='12.5' r='7.5'/><circle cx='194' cy='12.5' r='7.5'/><circle cx='12' cy='33.5' r='7.5'/><circle cx='32' cy='33.5' r='7.5'/></g></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k5",
+    "name": "Rollenkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 8,
+    "liste": [
+     {
+      "v": "Zeigen: Karte 1 Sekunde hochhalten, „einundzwanzig“ sagen, umdrehen.",
+      "r": "",
+      "bild": "zeichen:schauen"
+     },
+     {
+      "v": "Nennen: Leise die Zahl flüstern. Nicht zählen.",
+      "r": "",
+      "bild": "zeichen:sprechen"
+     },
+     {
+      "v": "Striche machen: Auf die Rückseite schauen. Für jeden Treffer ein Strich. Störkarten zählen nicht.",
+      "r": "",
+      "bild": "zeichen:schreiben"
+     }
+    ]
+   },
+   {
+    "id": "k6",
+    "name": "Einstiegsbilder und Lösungen",
+    "art": "text",
+    "text": "Einstieg: erst 4 Punkte, dann 15 ungeordnete Punkte je 1 Sekunde zeigen (groß an die Tafel malen und bis zum Zeigen abdecken).\n\nErwartbar: Ungeordnet gelingen 3 und 5 meist, ab etwa 7 wird es unsicher. Geordnet gelingen auch größere Anzahlen oft. Die Ergebnisse gelten nur für diesen Versuch.\n\n16 gesehen als 10 + 5 + 1. 20 als zwei volle Zehner."
+   }
+  ],
+  "ziele": [
+   "Der Schüler kann im Blitzversuch in der Gruppe genau die Treffer zu jeder Anzahl festhalten.",
+   "Der Schüler kann mit den Ergebnissen der Gruppe übersichtlich beide Versuchsreihen als Säulen darstellen.",
+   "Der Schüler kann am Diagramm begründet die Wirkung der Fünfer- und Zehnerordnung erklären.",
+   "Der Schüler kann für eine neue Blitzkarte überprüfbar eine Gestaltungsregel entwickeln."
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Aus acht Gruppen wird ein Ergebnis",
+   "min": 8,
+   "soz": [
+    "kl"
+   ],
+   "ort": "Halbkreis",
+   "methoden": [
+    "Tafelbild entwickeln",
+    "Unterrichtsgespräch"
+   ],
+   "tz": [
+    2,
+    3
+   ],
+   "lehrer": "Schreibt eine Tabelle mit den Spalten „ungeordnet“ und „geordnet“ für die Anzahlen 7 und 9 an die Tafel. Fragt jede Gruppe nach ihren Treffern.\n„Wie viele Versuche waren es zusammen? Traut ihr dem Klassenergebnis mehr als eurem eigenen? Warum?“",
+   "kinder": "Melden ihre Treffer, addieren sie und vergleichen mit 24 Versuchen.\nSagen zum Beispiel: „Ein Fehler in unserer Gruppe fällt bei allen zusammen kaum auf.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "Tafel und die acht ausgefüllten Blätter"
+    }
+   ],
+   "kommentar": "Die Kinder sehen, dass mehr Versuche Zufälle ausgleichen. 7 und 9 haben alle Gruppen geprüft, auch die mit dem kleinen Kartensatz. Lohnt sich, wenn die Gruppen die 17 zügig getestet haben."
+  },
+  "dida": {
+   "exemplar": "Der Sehversuch steht für den Weg von der Behauptung zum Beleg: vermuten, unter gleichen Bedingungen messen, darstellen, deuten. Inhaltlich zeigt er an Punktmustern, was eine Ordnung für das Erfassen von Mengen leistet.",
+   "gegenwart": "Viertklässler schätzen täglich Mengen, lesen Spielwürfel auf einen Blick und testen gern, wer schneller ist. Dass das eigene Auge bei verstreuten Punkten an eine Grenze stößt, haben sie so noch nicht an sich selbst geprüft.",
+   "zukunft": "Säulen zum Vergleich zweier Reihen brauchen die Kinder in Sachfächern und in der weiterführenden Schule. Die Frage nach fairen Bedingungen ist der Anfang davon, Daten zu beurteilen. Und die Gliederung in Zehner trägt auch die großen Zahlen.",
+   "struktur": "Zwei Größen stehen sich gegenüber: die Anzahl der Punkte und ihre Anordnung. Die Blickzeit bleibt gleich, damit ein Unterschied der Treffer nicht an ihr liegt. Mit wachsender Anzahl sinken die Treffer ungeordnet voraussichtlich früher als geordnet.",
+   "zugang": "Der eigene Tipp macht aus der Untersuchung eine persönliche Wette. Die Kinder sind zugleich Versuchspersonen und Forschende, die Ergebnisse stammen von ihnen selbst. Schon der Einstieg mit 4 und 15 Punkten lässt die Grenze spüren.",
+   "reduktion": "Verglichen werden nur zwei Anordnungen bei etwa 1 Sekunde Blickzeit. Messungen der Zeit, Mittelwerte und Augenbewegungen bleiben weg. Drei Treffer je Spalte sind wenig, deshalb heißt es „bei uns in diesem Versuch“ und nicht „bei allen Menschen“.",
+   "methodik": "Der ungeordnete Stapel kommt zuerst, damit die Kinder die Grenze erleben, bevor die Ordnung hilft. Dadurch könnte Übung die zweite Reihe begünstigen, was in der Reflexion offen angesprochen werden kann. Die eigene 17 kommt erst nach dem Diagramm, weil die Regel aus dem Befund folgen soll.",
+   "diff": "Alle zeigen, nennen, notieren und gestalten. Basis prüft 3 bis 9 und legt die 17 mit Plättchen nach Vorbild des Feldes. Erweitert prüft bis 20, vergleicht drei Ordnungen zur 12 und entwirft zwei Karten. Bricht in einer Gruppe das Nennen schon bei 7 geordneten Punkten ab, verlängert die Lehrkraft für alle Karten die Zeit.",
+   "schwierig": "Die Kinder zeigen unterschiedlich lange: immer „einundzwanzig“ mitsprechen lassen. Sie zählen die Punkte nachträglich aus der Erinnerung: die erste Antwort zählt. Das Diagramm zeigt keinen Unterschied: nicht korrigieren, sondern nach Ursachen suchen und mit den anderen Gruppen vergleichen."
+  }
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Forscherblatt",
+   "s": {
+    "titel": "Wo gibt dein Auge auf?",
+    "groesse": 13,
+    "lin": "4",
+    "klasse": "4"
+   },
+   "bs": [
+    {
+     "anw": "Mein Tipp: Ohne Zählen erkenne ich Anzahlen bis …",
+     "loesung": "zum Beispiel 6",
+     "niveau": 0,
+     "z": 1,
+     "lin": "4",
+     "typ": "aufgabe"
+    },
+    {
+     "text": "**Treffer-Liste:** Für jedes richtige Nennen ein Strich. Höchstens 3.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "zellen": [
+      [
+       "Anzahl",
+       "3",
+       "5",
+       "7",
+       "9",
+       "12",
+       "16",
+       "20"
+      ],
+      [
+       "ungeordnet",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "geordnet",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ]
+     ],
+     "zl": 3,
+     "sp": 8,
+     "kopf": true,
+     "zh": 14,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": true
+    },
+    {
+     "text": "**Unser Diagramm:** Je Spalte links blau (ungeordnet), rechts rot (geordnet).",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "zellen": [
+      [
+       "Treffer",
+       "3",
+       "5",
+       "7",
+       "9",
+       "12",
+       "16",
+       "20"
+      ],
+      [
+       "3",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "2",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "1",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ]
+     ],
+     "zl": 4,
+     "sp": 8,
+     "kopf": true,
+     "zh": 18,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": true
+    },
+    {
+     "anw": "Vergleiche blau und rot. Schreibe einen Satz.",
+     "loesung": "Beispiel: Ungeordnet gibt das Auge ab etwa 7 auf. Geordnet sehe ich auch 16, weil ich 10, 5 und 1 sehe.",
+     "niveau": 0,
+     "z": 3,
+     "lin": "4",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

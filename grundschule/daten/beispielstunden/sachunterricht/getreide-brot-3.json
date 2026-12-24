@@ -1,0 +1,841 @@
+{
+ "thema": "sachunterricht/getreide-brot",
+ "titel": "Fladen, Reis, Popcorn: Welches Korn steckt dahinter?",
+ "kurz": "Die Kinder kosten an vier Tischen Speisen aus Weizen, Reis, Mais und Hafer und decken damit gemeinsam einen Welttisch auf der Weltkarte.",
+ "klasse": "2",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "An Speisen aus verschiedenen Ländern kulturelle Gemeinsamkeiten und Unterschiede beim Essen von Getreide erkennen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "sozial"
+   ],
+   "quelle": {
+    "id": "th26-s-27",
+    "t": "an ausgewählten Beispielen kulturelle Unterschiede und Gemeinsamkeiten zwischen Menschen bzw. Gruppen erkennen"
+   }
+  },
+  "kinderziel": "Heute finde ich heraus, welches Korn hinter Brot, Reis und Popcorn steckt.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an den vier Tischen mit Hilfe der Tischschilder",
+     "mass": "richtig",
+     "inhalt": "die Körner von Weizen, Reis, Mais und Hafer",
+     "op": "benennen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit den Kornbildern als Stütze",
+     "erw": "auch mit Roggen und Gerste von den Speisenkarten"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "im Korn-Reisepass",
+     "mass": "passend",
+     "inhalt": "Speisen ihrem Getreide",
+     "op": "zuordnen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit drei Speisen und den Bildern auf den Karten",
+     "erw": "mit den Zutaten auf zwei Packungen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an der Weltkarte",
+     "mass": "in einem ganzen Satz",
+     "inhalt": "eine Speise, ihren Ort und ihr Getreide",
+     "op": "beschreiben"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzstreifen",
+     "erw": "frei und mit einem zweiten Beispiel"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am fertigen Welttisch",
+     "mass": "mit eigenen Worten",
+     "inhalt": "",
+     "op": "erklären",
+     "nach": "was die Speisen verbindet und worin sie sich unterscheiden"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Alle diese Speisen sind aus …“",
+     "erw": "warum es an verschiedenen Orten verschiedene Speisen gibt"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Die Reisetasche",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Vorlesen",
+     "Brainstorming"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Stellt eine Tasche in die Mitte und holt nacheinander Reispackung, Popcornmais im Glas, Fladenbrot, Haferflocken und Couscous heraus. Sagt nichts dazu.\nLiest den Einstiegstext und fragt: „Was haben diese fünf gemeinsam?“\nSammelt alle Ideen ohne Bewertung und legt die Dinge ab.\nNennt das Ziel: „Heute findet ihr heraus, welches Korn hinter welcher Speise steckt.“",
+    "kinder": "Schauen und raten: „Das kann man essen.“ „Das ist alles trocken.“ „Das Brot ist weich.“\nVermuten, was drin steckt: „Mehl“, „Körner“.\nLegen die Vermutungen für später fest, indem sie auf die Dinge zeigen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Tasche mit Reispackung, Popcornmais, Fladenbrot, Haferflocken, Couscous"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Einstiegstext"
+     }
+    ],
+    "kommentar": "Fünf sehr verschieden aussehende Dinge machen die Frage nach dem Gemeinsamen echt. Die Antwort bleibt offen, bis die Tische sie liefern."
+   },
+   {
+    "phase": "Vier Körner kennenlernen",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Präsentation",
+     "Vormachen"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Zeigt vier Gläser mit Weizen, Reis, Mais und Hafer und legt zu jedem sein Tischschild.\nLässt ein paar Körner durch die Hände gehen und fragt: „Welches ist am größten? Welches am längsten?“\nErklärt: „Weizen, Reis, Mais und Hafer sind Getreide. Die Körner wachsen in Ähren, Rispen oder beim Mais an einem Kolben.“\nZeigt die Regeln für die Tische: Hände waschen, ein Stück pro Kind nehmen, erst riechen, dann kosten.",
+    "kinder": "Befühlen die Körner und vergleichen: „Der Mais ist der dickste.“\nSprechen die vier Namen nach und klatschen die Silben.\nWaschen sich die Hände.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "4 Gläser mit Körnern, ein Schälchen zum Herumgeben"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Tischschilder"
+     },
+     {
+      "typ": "frei",
+      "name": "Waschbecken, Seife"
+     }
+    ],
+    "kommentar": "Die Namen sind gesichert, bevor die Gruppen allein arbeiten. So kann an den Tischen über die Speise gesprochen werden."
+   },
+   {
+    "phase": "Weltreise an vier Tischen",
+    "min": 32,
+    "soz": [
+     "ga"
+    ],
+    "ort": "an Stationen",
+    "methoden": [
+     "Stationenlernen",
+     "Erkunden"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Teilt 8 Dreierteams ein und setzt je zwei Teams an jeden der vier Tische.\nGibt 7 Minuten je Tisch und wechselt im Uhrzeigersinn, mit dem Timer.\nGeht herum und fragt: „Woran siehst du, dass das aus diesem Korn ist? Wo wächst es in der Ähre, Rispe oder am Kolben?“\nErinnert am Ende jeder Runde: „Kornbild einkleben, Gesicht malen.“",
+    "kinder": "Schauen die Körner an, befühlen sie und kosten eine kleine Portion.\nKleben das Kornbild in den Reisepass und malen ein Gesicht.\nFlüstern im Team: „Das knackt“, „Das ist weich“.\nWechseln beim Signal zum nächsten Tisch.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Tisch: Korn in 2 Schälchen, 2 Teller mit Kostprobe, Tischschild"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Kornbilder"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Tischschilder"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Korn-Reisepass"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Jedes Team hat eigenes Material, darum wartet niemand. Kosten verbindet den Namen des Korns mit einer Erfahrung.",
+    "auftrag": [
+     "28 Minuten, 7 je Tisch",
+     "Schaut, fühlt, kostet und klebt das Korn ein.",
+     "In Dreierteams, zwei Teams je Tisch",
+     "Tischschild und Kornbilder",
+     "Fertig, wenn alle vier Zeilen gefüllt sind.",
+     "Ein Kind zeigt seinen Reisepass im Team",
+     "Korn-Reisepass"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Klebt die Kornbilder ein, malt die Gesichter und zeigt auf dem Tischschild, welches Korn zur Speise gehört."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Vergleicht am Weizentisch Fladenbrot und Couscous und sagt, warum beide in dieselbe Zeile gehören. Wer früher fertig ist, liest schon die Packungen auf dem Blatt."
+     }
+    ]
+   },
+   {
+    "phase": "Bewegungspause: Wachsen und ernten",
+    "min": 5,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Bewegungspause"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Ruft die Körner: „Weizen“ (Arme gerade nach oben), „Reis“ (Füße nass, Zehen heben), „Mais“ (Hüpfen wie Popcorn), „Hafer“ (Arme locker schaukeln).\nRuft immer schneller, am Ende langsam.",
+    "kinder": "Machen die Bewegung zum Namen.\nLachen, schütteln sich aus und setzen sich.",
+    "medien": [],
+    "kommentar": "Die Namen werden mit einer Bewegung wiederholt. Nach der Stationsarbeit braucht der Körper Ausgleich."
+   },
+   {
+    "phase": "Der Welttisch",
+    "min": 15,
+    "soz": [
+     "pa",
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Präsentation",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Breitet die Weltkarte aus und zeigt Deutschland.\nGibt jedem Paar eine Speisenkarte und zeigt nacheinander die Orte. Das Paar rät das Korn und dreht die Karte um.\nLässt das Paar die Karte an den Ort legen und den Satz sagen.\nLegt die Familienkarten bereit: „Wer möchte, malt eine Speise, die zu Hause gegessen wird. Niemand muss.“\nSagt: „Das isst man dort oft, aber nicht nur dort.“",
+    "kinder": "Lesen die Karte, raten das Korn und drehen um.\nLegen die Karte an den Ort und sagen: „In Mexiko isst man oft Tortillas, das ist aus Mais.“\nErgänzen, wenn sie mögen, eine eigene Speise und legen sie in die Mitte.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "große Wand- oder Bodenweltkarte, Klebepunkte"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Speisenkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Satzstreifen"
+     }
+    ],
+    "kommentar": "Auf der Karte liegen viele Speisen nebeneinander. Erst so wird sichtbar, dass dasselbe Korn an mehreren Orten anders verarbeitet wird.",
+    "auftrag": [
+     "15 Minuten",
+     "Ratet das Korn, legt die Karte an den Ort und sagt den Satz.",
+     "Zu zweit",
+     "Satzstreifen, Rückseite der Karte",
+     "Fertig, wenn eure Karte liegt und der Satz gesagt ist.",
+     "Die Klasse hört zu und nickt oder fragt nach",
+     "Speisenkarte für den Welttisch"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Nimmt eine Karte mit Bild und spricht den Satz mit dem Satzstreifen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Nimmt Schwarzbrot oder Graupensuppe, sagt den Satz frei und findet eine zweite Speise aus demselben Korn."
+     }
+    ]
+   },
+   {
+    "phase": "Sicherung: Gleich und verschieden",
+    "min": 10,
+    "soz": [
+     "ea",
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Tafelbild entwickeln"
+    ],
+    "tz": [
+     2,
+     4
+    ],
+    "lehrer": "Lässt das Blatt fertig machen: Speisen verbinden und den eigenen Satz schreiben.\nEntwickelt an der Tafel die Liste Korn und Speise aus den Antworten.\nFragt: „Was ist bei allen gleich? Was ist verschieden?“",
+    "kinder": "Verbinden Speisen und Körner und schreiben den Satz.\nNennen Speisen zu jedem Korn.\nAntworten: „Alles ist aus Getreide.“ „Die Menschen machen daraus Verschiedenes.“",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Korn-Reisepass"
+     },
+     {
+      "typ": "karten",
+      "ref": "k6",
+      "name": "Tafelbild"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Lösungen"
+     }
+    ],
+    "kommentar": "Was auf der Karte lag, steht nun geordnet an der Tafel. Jedes Kind hat eine eigene schriftliche Sicherung.",
+    "auftrag": [
+     "7 Minuten",
+     "Verbinde die Speisen und schreibe deinen Satz.",
+     "Jedes Kind für sich",
+     "Tafelbild, Satzstreifen",
+     "Fertig, wenn Satz und Linien stehen.",
+     "Vergleich mit dem Nachbarkind",
+     "Rest des Reisepasses"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Verbindet drei Speisen mit dem Korn und spricht den Satz, statt ihn zu schreiben."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Bearbeitet die Packungen und die Frage zu Schwarzbrot und Graupen."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Was steckt dahinter?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Smileys"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Legt die fünf Dinge aus der Tasche wieder in die Mitte: „Was haben sie gemeinsam?“\nFragt: „Warum isst man nicht überall dasselbe?“ und gibt, wenn nötig, den Hinweis: „Denkt daran, was bei uns gut wächst.“\nLässt mit Smileys zeigen: „Ich habe etwas Neues gekostet.“",
+    "kinder": "Ordnen die Dinge: Reis, Mais, Weizen, Hafer.\nSagen: „Alle sind aus Getreide.“ „Dort, wo etwas gut wächst, kocht man oft damit.“\nZeigen den Smiley und erzählen, wenn sie möchten, von einer Speise.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "die fünf Dinge vom Einstieg"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Satzstreifen"
+     }
+    ],
+    "kommentar": "Die Kinder beantworten die Frage vom Anfang selbst und begründen die Vielfalt mit dem, was wachsen kann."
+   }
+  ],
+  "material": "Körner: je etwa 100 g Weizen, Reis, Popcornmais, Hafer in Gläsern, dazu 8 Schälchen\nKostproben: 2 Fladenbrote in kleinen Stücken, 1 Packung Reiswaffeln, 1 große Schüssel Popcorn ohne Zucker, 250 g Haferflocken, 24 kleine Löffel, 8 Teller\n1 Reispackung, 1 Beutel Couscous, 1 Tasche\n1 große Weltkarte, 24 Klebestifte für die Kornbilder, Buntstifte, Klebepunkte",
+  "notizen": "Plan B\n– Zeit knapp: nur drei Tische (Hafer im Kreis zeigen) und die Speisenkarten auf 6 Karten kürzen.\n– Keine Kostproben möglich: Speisen ansehen, riechen, Verpackung betrachten. Der Reisepass bleibt gleich.\nErwartetes Ergebnis\n– Getreide ist in allen Speisen. Verschieden ist die Form, weil dort jeweils etwas anderes gut wächst.\nSicherheit\n– Allergien und Zöliakie vorab schriftlich abfragen. Betroffene Kinder kosten nur, was die Eltern freigegeben haben, mit eigenem Teller.\n– Hände waschen, je Kind ein eigener Löffel, niemand muss kosten. Beim Popcorn im Sitzen kauen.\nOrganisation\n– Weizen- und Maisportionen getrennt halten.",
+  "sachanalyse": "Getreide und seine Arten\n– Die häufigsten Getreidearten sind Weizen, Roggen, Gerste, Hafer, Mais, Reis und Hirse [[mgt 2]]\n– Die Körner sitzen in Ähren oder Rispen und sind von Spelzen umhüllt [[mgt 2]]\n– Aus dem Mehl entstehen Backwaren und Nudeln [[mgt 2]]\n– Couscous wird aus dem Grieß von Weizen, Gerste oder Hirse hergestellt [[mgt 2]]\n– Graupen werden aus Gerste hergestellt [[mgt 2]]\nSpeisen in der Welt\n– In verschiedenen Kulturen haben sich unterschiedliche Essgewohnheiten entwickelt [[mgt 4]]\n– Ein Grund ist, dass das jeweilige Getreide dort gut wächst und verfügbar ist [[mgt 4]]\n– Die ersten Nudeln wurden in China gekocht, nicht in Italien [[lef 13]]\n– Manche asiatische Nudeln bestehen aus gemahlenem Reis [[lef 13]]\nGetreide bei uns\n– Roggen wächst im kühleren Klima Deutschlands besser als in Südeuropa und wurde neben Weizen zum zweiten Brotgetreide [[laf 15]]\n– Schon vor über 2.000 Jahren aßen Menschen im antiken Griechenland morgens Brei aus Gerstenschrot [[lef 11]]",
+  "lernvoraussetzungen": "Die Kinder kennen Brot, Reis und Popcorn als Speisen, meist aber nicht die Körner dazu. Kurze Sätze lesen sie mit Hilfe, einzelne Wörter schreiben sie selbst. An Stationen zu arbeiten, ist bekannt oder wird mit dem Signal geübt.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Lebensmittel mit allen Sinnen ansehen, riechen und kosten",
+     "kb": "methode",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "Regeln beim Probieren einhalten",
+     "kb": "selbst",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "Wörter für Speisen nennen",
+     "kb": "sach",
+     "tz": [
+      2,
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Reis und Mais sind kein Getreide.",
+     "b": [
+      "mgt",
+      "2"
+     ]
+    },
+    {
+     "t": "Brot wächst oder kommt fertig aus dem Supermarkt."
+    },
+    {
+     "t": "Überall auf der Welt isst man dasselbe."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Bildkarten und Satzstreifen für Kinder mit wenig Lesesicherheit",
+     "art": "diff"
+    },
+    {
+     "t": "Packungen lesen und Roggen und Gerste einordnen für schnelle Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Kornnamen mit Silbenklatschen und Schild sichern",
+     "art": "sprache"
+    },
+    {
+     "t": "Allergien abfragen und Kostproben vorbereiten",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Elternbrief mit Abfrage zu Allergien und Zöliakie verschicken und die Antworten sammeln",
+    "tage": 10
+   },
+   {
+    "t": "Körner, Kostproben und eine große Weltkarte besorgen",
+    "tage": 4
+   },
+   {
+    "t": "Karten und Reisepässe drucken, Kornbilder ausschneiden",
+    "tage": 1
+   },
+   {
+    "t": "Popcorn frisch zubereiten, Fladenbrot klein schneiden, Teller je Tisch richten",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Tischschilder mit Korn",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Weizen: Hier kostet ihr Fladenbrot und seht Couscous.",
+      "r": "",
+      "bild": "bilder/sachunterricht/landwirtschaft/weichweizen.webp"
+     },
+     {
+      "v": "Reis: Hier kostet ihr Reiswaffel.",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20100%20100%22%20fill%3D%22none%22%20stroke%3D%22%23000%22%20stroke-width%3D%222.5%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M20%2092C35%2060%2045%2030%2072%2014%22/%3E%3Cpath%20d%3D%22M45%2045C58%2046%2068%2052%2072%2066%22/%3E%3Cpath%20d%3D%22M36%2062C46%2062%2054%2070%2056%2082%22/%3E%3Cellipse%20cx%3D%2276%22%20cy%3D%2214%22%20rx%3D%224%22%20ry%3D%228%22%20transform%3D%22rotate%2845%2076%2014%29%22/%3E%3Cellipse%20cx%3D%2273%22%20cy%3D%2272%22%20rx%3D%224%22%20ry%3D%228%22%20transform%3D%22rotate%28-20%2073%2072%29%22/%3E%3Cellipse%20cx%3D%2257%22%20cy%3D%2288%22%20rx%3D%224%22%20ry%3D%228%22/%3E%3Cellipse%20cx%3D%2262%22%20cy%3D%2250%22%20rx%3D%224%22%20ry%3D%228%22%20transform%3D%22rotate%28-40%2062%2050%29%22/%3E%3Cellipse%20cx%3D%2262%22%20cy%3D%2226%22%20rx%3D%224%22%20ry%3D%228%22%20transform%3D%22rotate%2835%2062%2026%29%22/%3E%3C/svg%3E"
+     },
+     {
+      "v": "Mais: Hier kostet ihr Popcorn.",
+      "r": "",
+      "bild": "bilder/sachunterricht/landwirtschaft/mais.webp"
+     },
+     {
+      "v": "Hafer: Hier kostet ihr Haferflocken.",
+      "r": "",
+      "bild": "bilder/sachunterricht/landwirtschaft/hafer.webp"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Kornbilder zum Einkleben",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 24,
+    "liste": [
+     {
+      "v": "Weizen",
+      "r": "",
+      "bild": "bilder/sachunterricht/landwirtschaft/weichweizen.webp"
+     },
+     {
+      "v": "Reis",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20100%20100%22%20fill%3D%22none%22%20stroke%3D%22%23000%22%20stroke-width%3D%222.5%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M20%2092C35%2060%2045%2030%2072%2014%22/%3E%3Cpath%20d%3D%22M45%2045C58%2046%2068%2052%2072%2066%22/%3E%3Cpath%20d%3D%22M36%2062C46%2062%2054%2070%2056%2082%22/%3E%3Cellipse%20cx%3D%2276%22%20cy%3D%2214%22%20rx%3D%224%22%20ry%3D%228%22%20transform%3D%22rotate%2845%2076%2014%29%22/%3E%3Cellipse%20cx%3D%2273%22%20cy%3D%2272%22%20rx%3D%224%22%20ry%3D%228%22%20transform%3D%22rotate%28-20%2073%2072%29%22/%3E%3Cellipse%20cx%3D%2257%22%20cy%3D%2288%22%20rx%3D%224%22%20ry%3D%228%22/%3E%3Cellipse%20cx%3D%2262%22%20cy%3D%2250%22%20rx%3D%224%22%20ry%3D%228%22%20transform%3D%22rotate%28-40%2062%2050%29%22/%3E%3Cellipse%20cx%3D%2262%22%20cy%3D%2226%22%20rx%3D%224%22%20ry%3D%228%22%20transform%3D%22rotate%2835%2062%2026%29%22/%3E%3C/svg%3E"
+     },
+     {
+      "v": "Mais",
+      "r": "",
+      "bild": "bilder/sachunterricht/landwirtschaft/mais.webp"
+     },
+     {
+      "v": "Hafer",
+      "r": "",
+      "bild": "bilder/sachunterricht/landwirtschaft/hafer.webp"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Speisenkarten für die Weltkarte",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Reis: in China oft auf dem Tisch",
+      "r": "aus Reis",
+      "bild": "bilder/sachunterricht/getreide-brot/reis.webp"
+     },
+     {
+      "v": "Tortilla: ein Fladen aus Mexiko",
+      "r": "aus Mais",
+      "bild": "zeichen:essen"
+     },
+     {
+      "v": "Popcorn: aus Amerika bekannt",
+      "r": "aus Mais",
+      "bild": "bilder/sachunterricht/getreide-brot/popcorn.webp"
+     },
+     {
+      "v": "Fladenbrot: in der Türkei beliebt",
+      "r": "aus Weizen",
+      "bild": "bilder/sachunterricht/getreide-brot/fladenbrot.webp"
+     },
+     {
+      "v": "Couscous: in Marokko beliebt",
+      "r": "aus Weizen",
+      "bild": "zeichen:essen"
+     },
+     {
+      "v": "Nudeln: in Italien beliebt",
+      "r": "aus Weizen",
+      "bild": "bilder/sachunterricht/getreide-brot/nudeln.webp"
+     },
+     {
+      "v": "Porridge, ein Brei: in Schottland beliebt",
+      "r": "aus Hafer",
+      "bild": "bilder/sachunterricht/getreide-brot/haferflocken.webp"
+     },
+     {
+      "v": "Brötchen: in Deutschland beliebt",
+      "r": "aus Weizen",
+      "bild": "bilder/sachunterricht/getreide-brot/broetchen.webp"
+     },
+     {
+      "v": "Schwarzbrot: in Deutschland bekannt",
+      "r": "aus Roggen",
+      "bild": "bilder/sachunterricht/getreide-brot/vollkornbrot-fein.webp"
+     },
+     {
+      "v": "Graupensuppe: auch in Deutschland gekocht",
+      "r": "aus Gerste",
+      "bild": "zeichen:essen"
+     },
+     {
+      "v": "Milchreis: in Deutschland beliebt",
+      "r": "aus Reis",
+      "bild": "bilder/sachunterricht/getreide-brot/reis.webp"
+     },
+     {
+      "v": "Polenta, ein Brei: in Italien beliebt",
+      "r": "aus Mais",
+      "bild": "zeichen:essen"
+     },
+     {
+      "v": "Unsere Familienspeise:",
+      "r": "aus …",
+      "bild": "malen",
+      "n": 4
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Satzstreifen",
+    "art": "karten",
+    "gr": "streifen",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "In … isst man oft …, das ist aus …",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Alle diese Speisen sind aus …",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Verschieden ist …",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k5",
+    "name": "Einstieg und Lösungen",
+    "art": "text",
+    "text": "Einstieg, zur Tasche gesprochen:\n„Ich war auf einer Reise durch die Küchen. In meiner Tasche sind fünf Dinge: Reis, Popcornmais, Fladenbrot, Haferflocken und Couscous. Eines ist hart, eines weich, eines ganz klein. Und doch haben sie etwas gemeinsam. Was?“\n\nLösungen Reisepass:\nFladenbrot und Couscous: Weizen. Reiswaffel: Reis. Popcorn: Mais. Haferflocken: Hafer.\nVerbinden: Tortilla = Mais, Porridge = Hafer, Nudeln = Weizen, Milchreis = Reis.\nPackungen: A = Weizen, B = Mais.\nZusatz: Schwarzbrot = Roggen, Graupen = Gerste."
+   },
+   {
+    "id": "k6",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Was steckt dahinter?\n\nWeizen: Fladenbrot, Nudeln, Couscous, Brötchen\nReis: gekochter Reis, Milchreis, Reiswaffel\nMais: Popcorn, Tortilla, Polenta\nHafer: Haferflocken, Porridge\n\nGleich: Alles kommt von Getreide.\nVerschieden: was man daraus macht."
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Welches Korn fehlt?",
+   "min": 5,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Lernspiel"
+   ],
+   "tz": [
+    2
+   ],
+   "lehrer": "Legt drei Speisenkarten vor jedes Paar, eine davon aus einem anderen Korn: „Welche passt nicht? Begründet.“ Beispiele: Popcorn, Tortilla, Couscous. Porridge, Brötchen, Nudeln.",
+   "kinder": "Zeigen auf die fremde Karte, drehen die Karten um und begründen: „Couscous ist aus Weizen, die anderen aus Mais.“ „Porridge ist aus Hafer.“",
+   "medien": [
+    {
+     "typ": "karten",
+     "ref": "k3",
+     "name": "Speisenkarten"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn der Welttisch früh steht. Die Kinder ordnen neu, statt nur abzulesen. Fürs Stundenziel ist sie nicht nötig."
+  },
+  "dida": {
+   "gegenwart": "Die Kinder essen täglich Brötchen, Nudeln, Reis oder Cornflakes, oft ohne zu wissen, dass ein Korn dahintersteht. In der Klasse und im Supermarkt begegnen ihnen Speisen aus vielen Ländern, etwa Tortillas oder Couscous.",
+   "zukunft": "Wer weiß, dass verschiedene Speisen aus Getreide sind, kann später Anbau, Verarbeitung und Handel verstehen. Auch der Gedanke, dass Essgewohnheiten mit dem Ort zu tun haben, trägt ins Fragen nach Kultur und Herkunft.",
+   "struktur": "Entscheidend sind zwei Zuordnungen: Jede Speise hat ein Korn, und jedes Korn wird an verschiedenen Orten zu Verschiedenem. Was wo gegessen wird, hängt auch davon ab, was dort gut wächst. Das Korn verbindet, die Zubereitung unterscheidet.",
+   "exemplar": "Die vier Körner stehen für alle Grundnahrungsmittel: Ein und dieselbe Pflanzengruppe ernährt Menschen auf ganz verschiedene Weisen. Daran lässt sich üben, hinter einem fertigen Lebensmittel nach seiner Herkunft zu fragen.",
+   "zugang": "Die Reisetasche mit fünf sehr verschiedenen Dingen fordert zum Vergleichen heraus. An den Tischen wird die Frage mit Händen, Nase und Zunge untersucht und auf der Weltkarte mit Orten verbunden.",
+   "bildung": "Die Kinder erfahren, dass Menschen überall etwas Gemeinsames brauchen und damit verschieden umgehen. Verschiedenheit beim Essen ist keine Frage von besser oder seltsam. Wer eine eigene Familienspeise einbringt, erlebt, dass sie dazugehört.",
+   "reduktion": "Ausgewählt sind vier Körner und wenige Speisen mit einem oft genannten Ort. Kontinente, Anbaubedingungen und Nährstoffe bleiben weg. „Dort isst man oft“ ist eine Vereinfachung, die mit dem Zusatz „nicht nur dort“ richtig bleibt.",
+   "lernaufgabe": "„Findet heraus, welches Korn hinter jeder Speise steckt, und deckt damit den Welttisch.“ Die Kinder müssen untersuchen, zuordnen und sich festlegen, und ihre Karte wird Teil eines gemeinsamen Ergebnisses, das Fragen nach Gleich und Verschieden auslöst.",
+   "methodik": "Erst werden die Körner gemeinsam benannt, dann an Tischen erkundet, danach auf der Karte zusammengeführt. Kleine Teams mit eigenem Material halten die Wege kurz. Die Weltkarte ist hier besser als eine Liste, weil Orte und Speisen nebeneinander liegen und sich vergleichen lassen.",
+   "diff": "Alle kosten, kleben ein und legen eine Karte. Basis: Kornbilder als Stütze, drei Verbindungen, Satz mit Streifen. Erweitert: Packungstexte lesen, Roggen und Gerste einordnen, Satz frei sagen. Entschieden wird an den Tischen: Wer die Kornnamen sicher nennt, bekommt Schwarzbrot oder Graupensuppe.",
+   "schwierig": "Mais sieht anders aus als die anderen Körner: am Kolbenbild zeigen, dass auch er ein Getreide ist. Kinder sagen „Brot ist aus Mehl“: nachfragen, woraus das Mehl gemahlen wird. Ein Kind will nichts kosten: riechen und beschreiben genügt.",
+   "momente": "Am Tisch: Nennt das Kind den Kornnamen ohne Schild? Beim Einkleben: Steht das Bild in der richtigen Zeile? An der Karte: Verbindet der Satz Ort, Speise und Korn? In der Reflexion: Sagt ein Kind, was gleich und was verschieden ist?"
+  },
+  "ziele": [
+   "Der Schüler kann an den vier Tischen mit Hilfe der Tischschilder richtig die Körner von Weizen, Reis, Mais und Hafer benennen.",
+   "Der Schüler kann im Korn-Reisepass passend Speisen ihrem Getreide zuordnen.",
+   "Der Schüler kann an der Weltkarte in einem ganzen Satz eine Speise, ihren Ort und ihr Getreide beschreiben.",
+   "Der Schüler kann am fertigen Welttisch mit eigenen Worten erklären, was die Speisen verbindet und worin sie sich unterscheiden."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Mein Korn-Reisepass",
+   "s": {
+    "titel": "Mein Korn-Reisepass",
+    "groesse": 15,
+    "lin": "2",
+    "klasse": "2"
+   },
+   "bs": [
+    {
+     "anw": "Klebe an jedem Tisch das Kornbild ein. Male ein Gesicht: So schmeckt es mir.",
+     "loesung": "",
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Korn",
+       "Hier klebe ich das Korn",
+       "Ich koste",
+       "So schmeckt es"
+      ],
+      [
+       "Weizen",
+       "",
+       "Fladenbrot",
+       ""
+      ],
+      [
+       "Reis",
+       "",
+       "Reiswaffel",
+       ""
+      ],
+      [
+       "Mais",
+       "",
+       "Popcorn",
+       ""
+      ],
+      [
+       "Hafer",
+       "",
+       "Haferflocken",
+       ""
+      ]
+     ],
+     "zl": 5,
+     "sp": 4,
+     "kopf": true,
+     "zh": 29,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Verbinde Speise und Korn.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "",
+     "text": "Tortilla = Mais\nPorridge = Hafer\nNudeln = Weizen\nMilchreis = Reis",
+     "reihe": [
+      2,
+      0,
+      3,
+      1
+     ],
+     "typ": "zuordnen"
+    },
+    {
+     "typ": "umbruch"
+    },
+    {
+     "anw": "Mein Satz für den Welttisch: In … isst man oft … . Das ist aus … .",
+     "loesung": "In Mexiko isst man oft Tortillas. Das ist aus Mais.",
+     "niveau": 2,
+     "z": 4,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Lies auf den Packungen, was drin ist. Schreibe das Korn auf.",
+     "loesung": "",
+     "niveau": 3,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Packung",
+       "Zutaten",
+       "Korn"
+      ],
+      [
+       "A: Tortillas",
+       "Weizenmehl, Wasser, Öl, Salz",
+       "[Weizen]"
+      ],
+      [
+       "B: Tortillas",
+       "Maismehl, Wasser, Salz",
+       "[Mais]"
+      ]
+     ],
+     "zl": 3,
+     "sp": 3,
+     "kopf": true,
+     "zh": 10,
+     "align": "links",
+     "breiten": "inhalt",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Zu welchem Korn gehören Schwarzbrot und Graupen?",
+     "loesung": "Schwarzbrot: Roggen. Graupen: Gerste.",
+     "niveau": 3,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Male deine Lieblingsspeise aus Getreide. Aus welchem Korn ist sie?",
+     "loesung": "",
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "h": 30,
+     "typ": "abstand"
+    }
+   ]
+  }
+ ]
+}

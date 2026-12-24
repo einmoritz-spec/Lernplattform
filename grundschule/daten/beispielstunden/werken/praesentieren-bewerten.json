@@ -126,11 +126,12 @@
     "medien": [
      {
       "typ": "frei",
-      "name": "Stiftehalter aus Karton mit einer offenen Kante"
+      "name": "eigener Stiftehalter mit einer offenen Kante"
      },
      {
-      "typ": "frei",
-      "name": "Wortkarten „Schön!“ und „Blöd!“"
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Wortkarten Schön und Blöd"
      }
     ],
     "kommentar": "Am fremden Werkstück lässt sich ohne Kränkung über Mängel sprechen. Die Kinder merken selbst, dass ein Urteil ohne Grund nicht weiterhilft."
@@ -159,7 +160,17 @@
      },
      {
       "typ": "frei",
-      "name": "Tafel mit den vier Prüfpunkten und den Satzanfängen"
+      "name": "eigener Stiftehalter"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Prüfpunkte für die Tafel"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Satzanfänge für Stern und Wunsch"
      }
     ],
     "kommentar": "Die Kriterien sind vorher bekannt und in Kindersprache formuliert. Das Üben an Beispielsätzen und am Lehrerwerkstück ist die Probe, bevor es um die Werkstücke der Kinder geht.",
@@ -223,8 +234,8 @@
     "tz": [
      3
     ],
-    "lehrer": "Teilt die Klasse in Tandems ein. Die eine Hälfte bleibt als Museumsführerin oder Museumsführer beim Werkstück, die andere besucht. Nach 5 Minuten wird getauscht.\nErinnert an die Regel: „Erst schauen und anfassen nur mit Erlaubnis. Zwei Sterne, ein Wunsch.“\nHört zu, hilft mit Satzanfängen und lobt genaue Sätze.",
-    "kinder": "Stellen ihr Werkstück in zwei Sätzen vor: „Das ist mein Stiftehalter. Schwierig war …“\nBesuchende prüfen mit den Augen und den Fingern, füllen eine Karte mit zwei Sternen und einem Wunsch aus und lesen sie vor.\nBedanken sich und legen die Karte zum Werkstück.",
+    "lehrer": "Bildet Paare: Ein Kind bleibt als Museumsführerin oder Museumsführer beim Werkstück, eines besucht. Nach 5 Minuten wird getauscht.\nSagt: „Besuche einen Stiftehalter, bei dem noch kein Besuch steht.“ So bekommt jedes Kind genau eine Karte.\nLiest die drei Museumsregeln vor.\nHört zu, hilft mit Satzanfängen und lobt genaue Sätze.",
+    "kinder": "Stellen ihr Werkstück in zwei Sätzen vor: „Das ist mein Stiftehalter. Schwierig war …“\nBesuchende prüfen mit den Augen und, wenn erlaubt, mit den Fingern, füllen eine Karte mit zwei Sternen und einem Wunsch aus und lesen sie vor.\nBedanken sich und legen die Karte zum Werkstück.",
     "medien": [
      {
       "typ": "blatt",
@@ -233,12 +244,17 @@
      {
       "typ": "thema",
       "ref": "werken/praesentieren-bewerten?abschnitt=spiele",
-      "name": "Museumsrundgang und zwei Sterne, ein Wunsch"
+      "name": "Spiele zum Präsentieren"
      },
      {
       "typ": "werkz",
       "ref": "timer",
       "name": "Timer"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Regeln und erwartete Antworten"
      }
     ],
     "kommentar": "Jedes Kind wird gehört und bekommt eine schriftliche Rückmeldung. Die Rolle als Museumsführerin oder Museumsführer macht das Vorstellen zu einer echten Aufgabe.",
@@ -250,6 +266,16 @@
      "Fertig, wenn die Karte zwei Sterne und einen Wunsch hat.",
      "Lest die Karte dem Kind vor, das sein Werkstück zeigt.",
      "Karte „Zwei Sterne und ein Wunsch“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Prüft nur „steht fest“ und „dicht geklebt“ und spricht die Sterne mit den Satzstreifen. Als Museumsführer zeigt das Kind die Stelle, wenn Worte fehlen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Begründet jeden Stern mit dem, was man sieht, und formuliert einen Wunsch, der sich in wenigen Minuten umsetzen lässt."
+     }
     ]
    },
    {
@@ -282,8 +308,8 @@
     "kommentar": "Die Rückmeldung wird erst durch einen eigenen Plan wirksam. Die Frage nach Übereinstimmung verbindet Selbsteinschätzung und Fremdeinschätzung."
    }
   ],
-  "material": "Von jedem Kind ein fertiger Stiftehalter aus Karton aus der letzten Werkstunde, einige Stifte zum Ausprobieren\nFür die Lehrkraft: eigener Stiftehalter mit einer offenen Kante, Wortkarten „Schön!“ und „Blöd!“, Tafel mit Prüfpunkten und Satzanfängen\nJe Kind: Blatt „Welche Rückmeldung hilft?“, Museumsschild, je eine Rückmeldekarte pro Besuch (das Blatt ergibt zwei Karten), Timer",
-  "notizen": "Didaktischer Schwerpunkt\n– Im Mittelpunkt steht eine Einsicht: Eine hilfreiche Rückmeldung nennt, was man sieht, und sagt, was man tun kann.\n– Die Prüfpunkte wurden schon vor dem Bauen vereinbart. Sonst wird nachträglich nach unbekannten Maßstäben geurteilt.\n– Bewertet wird nicht mit Noten. Die Stunde übt die Selbsteinschätzung und die Fremdeinschätzung.\n\nDifferenzierung\n– Basis: zwei Sätze zur Auswahl, Satzanfänge, nur die Prüfpunkte „steht fest“ und „dicht geklebt“.\n– Erweitert: eigenen Prüfpunkt ergänzen, jeden Stern begründen, Arbeitsschritte für die Verbesserung aufschreiben.\n– Sprache: die Wörter Stern, Wunsch, dicht, Kante und Arbeitsweg mit Bild oder Gegenstand zeigen.\n– Wer nicht vorstellen möchte, zeigt auf die Stellen und liest nur die Karte vor oder lässt sie vorlesen.\n\nSicherheit\n– Werkstücke nur mit Erlaubnis anfassen und beim Rundgang langsam gehen.\n\nWenn die Zeit knapp wird\n– Nur eine Besuchsrunde mit je zwei Kindern, den Plan als Satz mündlich nennen.",
+  "material": "Je Kind: der selbst gebaute Stiftehalter aus Karton, 4 bis 5 Stifte zum Ausprobieren, 1 Rückmeldekarte\nZum Zeigen: eigener Stiftehalter mit einer offenen Kante\nTimer\nReserve: Klebestifte, Klebeband, Kartonstreifen, Scheren",
+  "notizen": "Plan B\n– Fehlt einem Kind das Werkstück, besucht es zweimal und bekommt beim nächsten Mal eine Karte.\n– Gibt es keine vorher vereinbarten Prüfpunkte, werden sie zu Beginn gemeinsam festgelegt und nur zum Üben genutzt.\nErwartete Ergebnisse\n– Eine hilfreiche Rückmeldung nennt, was man sieht, und was man tun kann.\n– Häufige Wünsche: Kanten nachkleben, Boden fester ankleben.\nSicherheit\n– Werkstücke nur mit Erlaubnis anfassen, beim Rundgang langsam gehen.\nOrganisation\n– Noten gibt es in dieser Stunde nicht.\n– Wird die Zeit knapp, gibt es nur eine Besuchsrunde und der Plan wird mündlich genannt.\n– Wer nicht vorstellen mag, zeigt nur auf die Stellen.",
   "sachanalyse": "Kriterien\n– Es gibt prozessbezogene Kriterien (wie gearbeitet wurde) und produktbezogene Kriterien (wie das Ergebnis ist) [[lpwe26 21–22]]\n– Prozessbezogen sind zum Beispiel die eingehaltene Reihenfolge der Schritte, sicheres und sachgerechtes Arbeiten und Ordnung am Arbeitsplatz [[lpwe26 21–22]]\n– Produktbezogen sind zum Beispiel Genauigkeit und Vollständigkeit [[lpwe26 21–22]]\n\nAblauf der Auswertung\n– Bewertungskriterien werden schon vor dem Fertigen festgelegt [[swk 7, 11, 15, 20, 27]]\n– Danach wird das Produkt erprobt und präsentiert, und es wird gefragt, wo Schwierigkeiten lagen und wie sie gelöst wurden [[swk 7, 11, 15, 20, 27]]\n– In Klasse 3 gehört auch das Optimieren des Produktes zur Auswertung [[swk 7, 11, 15, 20, 27]]\n\nPräsentieren und Würdigen\n– Die Kinder präsentieren ihre Werkergebnisse, betrachten sie vergleichend und wertschätzen kreative Ausdrucksformen [[lpwe26 11]]\n– Die Leistungseinschätzung im Werken ist fördernd und ermutigend [[lpwe26 21]]\n– Leistungsdruck, Zeitdruck, Kritik und Spott bremsen Lernen und Kreativität [[oot 35]]\n– In der 3. Schulstufe werden Ergebnisse gemeinsam geprüft, beschrieben und bewertet, dabei werden Fachausdrücke verwendet [[oot 23]]",
   "lernvoraussetzungen": "Die Kinder haben in der letzten Werkstunde einen Stiftehalter aus Karton gebaut und vorher gemeinsam Prüfpunkte vereinbart. Sie haben schon Arbeiten gezeigt, eine begründete Rückmeldung wird in dieser Stunde angeleitet.",
   "lv": {
@@ -350,7 +376,157 @@
    "Die Schülerinnen und Schüler können mit Hilfe der Prüfpunkte ehrlich den eigenen Stiftehalter und den eigenen Arbeitsweg einschätzen.",
    "Die Schülerinnen und Schüler können beim Museumsrundgang mit den vereinbarten Kriterien einem anderen Kind zwei Sterne und einen Wunsch geben.",
    "Die Schülerinnen und Schüler können anhand der erhaltenen Karten nachvollziehbar eine Verbesserung für den eigenen Stiftehalter planen."
-  ]
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Wortkarten Schön und Blöd",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Schön!",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Blöd!",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Prüfpunkte für die Tafel",
+    "art": "karten",
+    "gr": "streifen",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Er steht fest.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Die Kanten sind dicht geklebt.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Alle Teile sind dran.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Die Stifte passen hinein.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Was war schwierig? Wie hast du es gelöst?",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Satzanfänge für Stern und Wunsch",
+    "art": "karten",
+    "gr": "streifen",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Gelungen ist …, das sehe ich an …",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Gut finde ich auch …, weil …",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Du könntest …",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Schwierig war …",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Regeln und erwartete Antworten",
+    "art": "text",
+    "text": "Regeln für das Museum\n1. Erst schauen. Anfassen nur mit Erlaubnis.\n2. Zwei Sterne, dann ein Wunsch.\n3. Du sprichst über das Werkstück, nicht über das Kind.\n\nBlatt 1, Aufgabe 1: Er steht fest. / Klebe die linke Kante noch einmal. / Dein Arbeitsplatz war aufgeräumt.\n\nEin Stern nennt, was man sieht. Ein Wunsch nennt, was man tun kann."
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Den Wunsch gleich erfüllen",
+   "min": 8,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Aufgaben bearbeiten",
+    "Partnerkontrolle"
+   ],
+   "tz": [
+    4
+   ],
+   "lehrer": "Legt Kleber, Klebeband und Kartonstreifen auf einen Tisch: „Setze deinen Plan um, wenn das in fünf Minuten geht. Dann prüft dein Besuch den Punkt noch einmal.“\nFragt: „Ist der Punkt jetzt ein Ja?“",
+   "kinder": "Holen das Material, das sie in ihrem Plan genannt haben.\nBessern die Stelle aus.\nLassen den Besuch denselben Prüfpunkt noch einmal ausprobieren und kreuzen auf dem Museumsschild neu an.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "Klebestifte, Klebeband, Kartonstreifen, Scheren"
+    }
+   ],
+   "kommentar": "So wird aus dem Wunsch eine sichtbare Verbesserung, und das Kind erlebt, wozu Rückmeldung gut ist. Die Reserve lohnt sich, wenn die Pläne früh stehen. Sonst beginnt die nächste Werkstunde damit."
+  },
+  "vorher": [
+   {
+    "t": "Mit der Klasse vor dem Bauen die vier Prüfpunkte vereinbaren und die Stiftehalter bauen lassen",
+    "tage": 7
+   },
+   {
+    "t": "Eigenen Stiftehalter bauen und eine Kante offen lassen",
+    "tage": 1
+   },
+   {
+    "t": "Wortkarten und Satzstreifen drucken und schneiden",
+    "tage": 1
+   },
+   {
+    "t": "Blatt 3 für die halbe Klasse kopieren (12 Bogen) und in je zwei Karten schneiden",
+    "tage": 1
+   },
+   {
+    "t": "Stiftehalter der Kinder bereitstellen",
+    "tage": 0
+   }
+  ],
+  "dida": {
+   "exemplar": "Die Rückmeldung zum Stiftehalter zeigt, wie man ein Werk beurteilt, ohne die Person zu bewerten: an einem vereinbarten Punkt, mit dem, was man sieht, und mit einem nächsten Schritt. Dieses Muster passt auf ein gemaltes Bild, einen Text oder einen Turm ebenso.",
+   "gegenwart": "Sätze wie „Voll schön“ oder „Das ist doof“ hören und sagen die Kinder täglich, oft auch in der Pause. Sie erleben, dass Lob ohne Grund schnell verpufft und Kritik ohne Vorschlag kränkt. Am eigenen Stiftehalter liegt ihnen an der Antwort.",
+   "zukunft": "Selbst- und Fremdeinschätzung an bekannten Punkten kommt in jeder weiteren Werkstunde und in anderen Fächern wieder, etwa bei Schreibkonferenzen. Wer heute einen Wunsch in einen Plan verwandelt, kann später einen Arbeitsablauf selbst verbessern.",
+   "struktur": "Ein Urteil hilft nur, wenn drei Dinge zusammenkommen: ein vorher bekanntes Kriterium, eine Beobachtung dazu und ein möglicher nächster Schritt. Die Prüfpunkte schauen auf das Ergebnis, die Frage nach dem Arbeitsweg auf das Handeln. Die eigene Einschätzung steht vor der fremden, damit beide verglichen werden können.",
+   "zugang": "Zwei Karten, „Schön!“ und „Blöd!“, vor einem absichtlich mangelhaften Werkstück der Lehrkraft machen das Problem sofort erlebbar. Über ein fremdes Stück lässt sich gefahrlos sprechen. Die Satzanfänge tragen auch Kinder, die nach Worten suchen.",
+   "reduktion": "Von den vielen Kriterien bleiben vier sichtbare Prüfpunkte am Stiftehalter und eine Frage zum Arbeitsweg. Schönheit, Originalität und Noten sind nicht Thema. Dass eine Rückmeldung immer zwei Sterne und einen Wunsch hat, ist eine Übungsform, keine Regel für jedes Gespräch.",
+   "methodik": "Geübt wird an Beispielsätzen und am Lehrerstück, bevor eine Karte für ein Mitkind geschrieben wird, weil missglückte Sätze dort niemanden treffen. Der Rundgang statt eines Sitzkreises mit Vorzeigen gibt jedem Kind gleichzeitig eine Zuhörerin oder einen Zuhörer. Die Karte hält den Wortlaut fest, so dass er beim Planen noch da ist.",
+   "diff": "Alle prüfen ihr Werkstück, geben eine Karte und bekommen eine. Basis arbeitet mit zwei Prüfpunkten und Satzstreifen. Erweitert ergänzt einen eigenen Prüfpunkt, begründet jeden Stern und plant Arbeitsschritte. Die Lehrkraft entscheidet bei Aufgabe 3, wer die Satzstreifen an den Platz bekommt: wer nach zwei Minuten nur „schön“ geschrieben hat.",
+   "schwierig": "Kinder kreuzen beim eigenen Stück alles mit Ja an: den Punkt vor ihren Augen ausprobieren lassen. Ein Wunsch wird zum Vorwurf: „Du hast schlecht geklebt“ gemeinsam in „Klebe die Ecke noch einmal“ umwandeln. Befreundete Kinder loben nur: nach der Stelle fragen, an der man das sieht."
+  }
  },
  "blaetter": [
   {
@@ -359,7 +535,8 @@
    "s": {
     "titel": "Welche Rückmeldung hilft?",
     "groesse": 14,
-    "lin": "3"
+    "lin": "3",
+    "klasse": "3"
    },
    "bs": [
     {
@@ -399,7 +576,8 @@
    "s": {
     "titel": "Mein Museumsschild",
     "groesse": 14,
-    "lin": "3"
+    "lin": "3",
+    "klasse": "3"
    },
    "bs": [
     {
@@ -482,7 +660,9 @@
    "name": "Rückmeldekarten: Zwei Sterne und ein Wunsch",
    "s": {
     "titel": "Zwei Sterne und ein Wunsch",
-    "groesse": 14
+    "groesse": 14,
+    "klasse": "3",
+    "lin": "3"
    },
    "bs": [
     {

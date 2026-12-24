@@ -65,7 +65,7 @@
     "teile": {
      "subj": "Der Schüler",
      "bed": "mit den drei Fragen vom Regel-Check",
-     "mass": "begründet",
+     "mass": "anhand der Situation überprüfbar",
      "inhalt": "die eigene Regel",
      "op": "prüfen"
     },
@@ -75,7 +75,7 @@
     "ab": "III",
     "diff": {
      "an": true,
-     "basis": "mit Ankreuzen und einem gezeigten Beispiel aus der Situation",
+     "basis": "durch Ankreuzen und Zeigen einer Antwort an der Situation",
      "erw": "mit einer Verbesserung der Regel, wenn eine Frage mit „Nein“ beantwortet ist"
     }
    },
@@ -114,15 +114,15 @@
     "tz": [
      1
     ],
-    "lehrer": "Bittet drei Kinder, gleichzeitig vom Wochenende zu erzählen, während die anderen zuhören.\nFragt: „Was hast du verstanden?“ und „Wie ging es dir als Erzähler?“\nBenennt: „Das ist ein Problem. Heute machen wir daraus eine Regel, die uns hilft.“",
-    "kinder": "Erleben das Durcheinander und sagen zum Beispiel „Ich habe gar nichts verstanden“ oder „Keiner hat mir zugehört“.\nNennen Stellen im Schulalltag, an denen etwas stört.",
+    "lehrer": "Bittet drei Kinder, gleichzeitig laut zu erzählen, was ihr Lieblingstier kann. Die anderen sollen sich alles merken.\nFragt: „Was hast du verstanden?“ und die drei: „Wie war das Erzählen für dich?“\nFragt: „Wo stört euch in der Schule manchmal etwas? Nennt den Ort, keine Namen.“\nBenennt: „Heute machen wir aus so einem Problem eine Regel, die uns hilft. Am Ende wählt ihr drei Regeln für unsere Klasse.“",
+    "kinder": "Erleben das Durcheinander und sagen zum Beispiel „Ich habe nur Hund gehört“ oder „Keiner hat mir zugehört“.\nNennen Orte wie den Stuhlkreis, die Garderobe oder die Bauecke.\nWiederholen, was am Ende der Stunde entstehen soll.",
     "medien": [
      {
       "typ": "frei",
-      "name": "Gesprächsstein oder Erzählball"
+      "name": "1 Erzählball"
      }
     ],
-    "kommentar": "Das Problem wird zuerst erlebt. So entsteht die Regel aus einem Anlass, den alle kennen, und wird nicht einfach von oben vorgegeben."
+    "kommentar": "Das Problem wird zuerst erlebt, ohne dass jemand Privates erzählt. So hat die Regel einen Anlass, den alle gerade gehört haben, und das Ziel der Stunde ist von Anfang an klar."
    },
    {
     "phase": "Erarbeitung: Regelwerkstatt",
@@ -139,20 +139,27 @@
      2,
      3
     ],
-    "lehrer": "Gibt jeder Gruppe eine Situationskarte und das Blatt „Unsere Regelwerkstatt“.\nErklärt an einem eigenen Beispiel: „Das Problem ist, dass die Jacken auf dem Boden liegen. Unsere Regel: Wir hängen unsere Jacke an den Haken.“\nGeht herum und fragt: „Sagt eure Regel, was wir tun, oder nur, was wir nicht sollen?“",
-    "kinder": "Lesen oder lassen die Karte vorlesen und beschreiben das Problem.\nSchreiben oder diktieren eine Regel, die mit „Wir“ beginnt.\nPrüfen die Regel mit dem Regel-Check und verbessern sie, wenn nötig.",
+    "lehrer": "Gibt jeder der 6 Gruppen eine andere Situationskarte, das Blatt „Unsere Regelwerkstatt“ und die Wortkarten.\nMacht an einem eigenen Beispiel vor: „Das Problem ist, dass die Jacken auf dem Boden liegen. Unsere Regel: Wir hängen unsere Jacke an den Haken.“\nVerteilt die Rollen: lesen, schreiben, prüfen, vorstellen.\nSagt: „Spielt eure Situation einmal mit der neuen Regel durch. Hilft sie?“\nGeht herum und fragt: „Sagt eure Regel, was wir tun, oder nur, was wir nicht sollen?“",
+    "kinder": "Lesen die Karte und beschreiben das Problem: Was passiert, wen stört es?\nSchreiben eine Regel, die mit „Wir“ beginnt.\nSpielen die Situation kurz mit der Regel.\nKreuzen den Regel-Check an und verbessern die Regel, wenn ein „Nein“ dasteht.",
     "medien": [
      {
       "typ": "blatt",
       "ref": "b1"
      },
      {
-      "typ": "blatt",
-      "ref": "b2"
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Situationskarten"
      },
      {
-      "typ": "frei",
-      "name": "Wortkarten an der Tafel: Wir hören, wechseln, helfen, fragen"
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Wortkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Tafelbild"
      },
      {
       "typ": "werkz",
@@ -160,19 +167,29 @@
       "name": "Timer"
      }
     ],
-    "kommentar": "Eine Gruppe bearbeitet eine Situation gründlich, statt viele Regeln auf einmal zu sammeln, denn zu viele Regeln überfordern. Der Check macht aus einem guten Vorsatz eine Regel, die man wirklich befolgen kann.",
+    "kommentar": "Eine Gruppe bearbeitet nur eine Situation, dafür gründlich. Das kurze Probespiel zeigt vor dem Ankreuzen, ob die Regel im Handeln wirklich hilft.",
     "auftrag": [
      "14 Minuten",
-     "Findet das Problem und schreibt eine Regel mit „Wir“.",
-     "In der Gruppe: eine Person liest, eine schreibt, eine prüft, eine stellt vor.",
-     "Beispiel an der Tafel, Wortkarten „Wir hören, wechseln, helfen, fragen“",
+     "Findet das Problem, schreibt eine Regel mit „Wir“ und probiert sie aus.",
+     "In der Gruppe zu viert: eine Person liest, eine schreibt, eine prüft, eine stellt vor.",
+     "Beispiel an der Tafel, Wortkarten",
      "Fertig, wenn der Regel-Check ausgefüllt ist.",
      "Prüft eure Regel mit den drei Fragen.",
      "Blatt „Unsere Regelwerkstatt“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Legt die Regel mit einer Wortkarte an und schreibt sie weiter oder diktiert sie der Lehrkraft. Beim Regel-Check ankreuzen und eine Antwort an der Situation zeigen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Schreibt zusätzlich Aufgabe 3: Was machen wir, wenn es doch passiert? Verbessert die Regel, wenn eine Frage mit „Nein“ beantwortet ist."
+     }
     ]
    },
    {
-    "phase": "Sicherung: Klassenrunde",
+    "phase": "Sicherung: Klassenrunde und Abstimmung",
     "min": 12,
     "soz": [
      "kl"
@@ -187,16 +204,21 @@
      3,
      4
     ],
-    "lehrer": "Lässt jede Gruppe Problem und Regel vorstellen und schreibt die Regeln an die Tafel.\nFasst gleiche Regeln zusammen.\nFragt: „Mehr als drei Regeln merken wir uns schwer. Welche helfen uns am meisten?“\nJedes Kind setzt zwei Klebepunkte. Die drei Regeln mit den meisten Punkten kommen auf den Klassenvertrag.",
-    "kinder": "Stellen vor und hören zu.\nVergleichen Regeln und sagen, welche zusammengehören.\nSetzen Punkte und begründen ihre Wahl, zum Beispiel „Mir hilft diese Regel, weil ich dann drankomme“.",
+    "lehrer": "Lässt jede Gruppe Problem und Regel in zwei Sätzen vorstellen und schreibt die Regel mit Nummer an die Tafel.\nFasst gleiche Regeln nur zusammen, wenn beide Gruppen zustimmen.\nFragt: „Sechs Regeln merkt man sich schwer. Welche drei helfen unserer Klasse am meisten?“\nLässt tischweise punkten: je Kind zwei Punkte, mindestens einer für eine Regel aus einer anderen Gruppe.\nBei Gleichstand stimmen alle noch einmal mit der Hand ab. Die übrigen Regeln kommen in den „Regelspeicher“ und gehen nicht verloren.",
+    "kinder": "Stellen vor und hören zu.\nSagen, welche Regeln zusammengehören.\nSetzen ihre zwei Punkte und begründen: „Mir hilft diese Regel, weil ich dann drankomme.“\nZählen die Punkte laut mit und nennen die drei Regeln mit den meisten Punkten.",
     "medien": [
      {
       "typ": "blatt",
-      "ref": "b2"
+      "ref": "b1"
      },
      {
       "typ": "frei",
-      "name": "Tafel oder Plakat, je Kind zwei Klebepunkte"
+      "name": "Tafel, je Kind 2 Klebepunkte"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Satzanfang zur Wahl"
      },
      {
       "typ": "kl",
@@ -204,12 +226,13 @@
       "name": "Vertrag mit Kind oder Klasse"
      }
     ],
-    "kommentar": "Die Kinder erleben Mitbestimmung: Alle haben die gleiche Stimme, und die Entscheidung gilt für alle. Die Begrenzung auf drei Regeln hält sie merkbar."
+    "kommentar": "Alle haben gleich viele Stimmen, und die Kinder zählen selbst aus. Der Punkt für eine fremde Regel zwingt zum Zuhören, der Regelspeicher zeigt, dass Überstimmtes nicht falsch war."
    },
    {
     "phase": "Reflexion",
     "min": 8,
     "soz": [
+     "pa",
      "kl"
     ],
     "ort": "Sitzkreis",
@@ -220,20 +243,20 @@
     "tz": [
      4
     ],
-    "lehrer": "Liest die drei Regeln vor und fragt: „Welche Regel probierst du morgen als Erstes aus?“\nLässt mit dem Daumen einschätzen: „Ich kann erklären, wozu unsere Regel da ist.“\nVerabredet: „Am Freitag schauen wir, ob die Regeln helfen.“",
-    "kinder": "Nennen eine Regel und einen Ort, an dem sie gilt.\nUnterschreiben den Vertrag oder setzen ihr Zeichen darunter.",
+    "lehrer": "Schreibt die drei gewählten Regeln auf das Plakat und liest sie vor.\nFragt: „Welche Regel probierst du morgen als Erstes aus, und wo?“ Zuerst ein kurzes Gespräch mit dem Nachbarkind, dann nennen einige.\nLässt mit dem Daumen einschätzen: „Ich kann erklären, wozu unsere Regel da ist.“\nVerabredet: „Am Freitag schauen wir, ob die Regeln helfen.“ Lässt das Plakat herumgehen.",
+    "kinder": "Sagen dem Nachbarkind eine Regel und einen Ort, an dem sie gilt.\nZeigen mit dem Daumen.\nSetzen ihr Zeichen unter den Klassenvertrag: „Ich probiere es aus.“",
     "medien": [
      {
       "typ": "frei",
-      "name": "Plakat mit den drei Regeln, Stifte"
+      "name": "Plakat für den Klassenvertrag, Stifte"
      }
     ],
     "kommentar": "Die Verabredung zum Nachschauen zeigt: Eine Regel ist keine Strafe, sondern eine Abmachung, die man prüfen und ändern kann."
    }
   ],
-  "material": "Blatt „Situationskarten“ ausgeschnitten, je Gruppe eine Karte\nBlatt „Unsere Regelwerkstatt“ je Gruppe\nWortkarten an der Tafel: Wir hören, Wir wechseln, Wir helfen, Wir fragen\nGesprächsstein oder Erzählball, je Kind zwei Klebepunkte, Plakat für den Klassenvertrag, Stifte, Timer\nVorher: Die Situationen an die eigene Klasse anpassen",
-  "notizen": "Didaktischer Schwerpunkt\n– Eine Regel entsteht aus einem Problem, das die Kinder kennen, sagt, was wir tun, und lässt sich prüfen.\n– Am Ende stehen höchstens drei Regeln, nicht mehr.\n– Die Situationskarten sind erfunden. Kein Kind der Klasse wird als Problemfall vorgeführt.\n\nDifferenzierung\n– Basis: Karte vorlesen lassen, Regel mit Wortkarten legen oder diktieren, Regel-Check nur ankreuzen.\n– Erweitert: zweiten Satz für den Fall schreiben, dass die Regel nicht klappt, und die Karte „In der Pause“ bearbeiten.\n– Wer noch nicht sicher schreibt, zeichnet die Regel als Bildzeichen auf das Plakat.\n\nWenn die Zeit knapp wird\n– Die Gruppen stellen nur die Regel vor. Die Unterschriften folgen am nächsten Morgen.",
-  "sachanalyse": "Klasse als Gemeinschaft\n– Die Klasse ist eine Gemeinschaft wie Familie, Freunde oder Nachbarschaft [[lpslsa26 20]]\n– Werte wie Respekt, Toleranz, Solidarität und Verantwortung lassen sich an der eigenen Lerngruppe erklären [[lpslsa26 28]]\n– Kinder nehmen in der Schulgemeinschaft ihre Rechte wahr und erfüllen ihre Pflichten [[lpslsa26 19]]\n– Kinder verteilen und übernehmen verschiedene Klassendienste [[lpslsa26 19]]\nStreit als Chance\n– In der gewaltfreien Kommunikation gelten Konflikte als Chance auf eine Lösung, die für alle passt [[langwoj20 176]]\n– Eine Bitte ist machbar und positiv formuliert, und das andere Kind darf Nein sagen [[langwoj20 178–179]]\n– Entscheidend für den Umgang mit der Giraffensprache ist die Haltung der Erwachsenen [[langwoj20 181, 186]]\nWas Kinder bewegt\n– In einer Befragung machte es Kinder der Klassen 3 und 4 unter anderem glücklich, dazuzugehören, zu spielen und andere glücklich zu machen [[biethand18 273]]\n– Traurig sind Kinder bei Streit mit anderen Kindern, wenn sie allein sind oder sich langweilen [[biethand18 277]]\nVielfalt und Ausgrenzung\n– Kinder lernen, Vielfalt anzuerkennen und sich solidarisch zu verhalten [[prsu13 33]]\n– Sie lernen, eigene Vorurteile zu prüfen und etwas gegen Ausgrenzung und Gewalt zu tun [[lpslsa26 28]]",
+  "material": "1 Erzählball\n6 Blätter „Unsere Regelwerkstatt“\n48 Klebepunkte\n1 Plakat für den Klassenvertrag, 6 dicke Stifte\nTimer",
+  "notizen": "Plan B\n– Zeit knapp: Die Gruppen lesen nur ihre Regel vor. Die Zeichen unter den Vertrag folgen am nächsten Morgen.\n– Eine Gruppe findet keine Regel: Wortkarte wählen lassen und fragen, was die Kinder in der Situation tun sollen.\nErwartete Ergebnisse\n– Zum Beispiel: Wir lassen ausreden. Wir wechseln uns beim Bauen ab. Wir räumen alle mit auf. Wir fragen, wer allein ist. Wir stellen uns der Reihe nach an. Wir stecken den Deckel auf.\nOrganisation\n– Freitag 5 Minuten: Welche Regel hat geholfen, welche ändern wir?\n– Kommt ein echter Streitfall zur Sprache, später unter vier Augen klären.",
+  "sachanalyse": "Zusammenleben und Mitbestimmen\n– Die Klasse ist eine Gemeinschaft wie Familie, Freunde oder Nachbarschaft [[lpslsa26 20]]\n– Kinder nehmen in der Schulgemeinschaft ihre Rechte wahr und erfüllen ihre Pflichten [[lpslsa26 19]]\n– Werte wie Respekt, Toleranz, Solidarität und Verantwortung lassen sich an der eigenen Lerngruppe erklären [[lpslsa26 28]]\nGemeinsam beschließen\n– Was bei einer Abstimmung die Mehrheit entscheidet, wird gemacht [[hldir]]\n– Wichtige Entscheidungen dürfen die berechtigten Interessen von Minderheiten nicht übergehen [[hldekl]]\nStreit als Anlass\n– In der gewaltfreien Kommunikation gelten Konflikte als Chance auf eine Lösung, die für alle passt [[langwoj20 176]]\nVielfalt\n– Kinder lernen, Vielfalt anzuerkennen und sich solidarisch zu verhalten [[prsu13 33]]\n– Sie lernen, eigene Vorurteile zu prüfen und etwas gegen Ausgrenzung und Gewalt zu tun [[lpslsa26 28]]",
   "lernvoraussetzungen": "Die Kinder kennen den Sitzkreis und erste Gesprächsregeln aus dem Schulalltag. Kurze Sätze lesen viele selbst, beim Schreiben brauchen einige Hilfe. In Gruppen zu arbeiten und sich zu einigen, wird noch geübt.",
   "lv": {
    "vw": [
@@ -299,37 +322,173 @@
   "ziele": [
    "Der Schüler kann an einer Situationskarte mit eigenen Worten das Problem und die betroffenen Kinder beschreiben.",
    "Der Schüler kann in der Gruppe freundlich und kurz eine Regel mit „Wir …“ zu dem Problem formulieren.",
-   "Der Schüler kann mit den drei Fragen vom Regel-Check begründet die eigene Regel prüfen.",
+   "Der Schüler kann mit den drei Fragen vom Regel-Check anhand der Situation überprüfbar die eigene Regel prüfen.",
    "Der Schüler kann bei der Abstimmung der Klasse mit einem Grund die Wahl einer Regel begründen."
-  ]
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Regeltest durch eine andere Gruppe",
+   "min": 6,
+   "soz": [
+    "ga"
+   ],
+   "ort": "Tischgruppen",
+   "methoden": [
+    "Rollenspiel",
+    "Unterrichtsgespräch"
+   ],
+   "tz": [
+    3
+   ],
+   "lehrer": "Lässt je zwei Gruppen ihre Blätter und Karten tauschen.\nSagt: „Spielt die Situation der anderen mit ihrer Regel. Findet einen Fall, in dem die Regel noch nicht reicht.“\nFragt: „Was würdet ihr an der Regel ergänzen?“",
+   "kinder": "Spielen die fremde Situation mit der fremden Regel.\nSagen der anderen Gruppe: „Gut ist, dass …“ und „Schwierig wird es, wenn …“",
+   "medien": [
+    {
+     "typ": "blatt",
+     "ref": "b1"
+    },
+    {
+     "typ": "karten",
+     "ref": "k1",
+     "name": "Situationskarten"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn die Gruppen vor der Klassenrunde fertig sind oder am Ende Zeit bleibt. Wer eine fremde Regel testet, merkt, dass Regeln Grenzen haben und verbessert werden dürfen."
+  },
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Situationskarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "r": "",
+      "bild": "zeichen:sprechen",
+      "v": "Stuhlkreis: Viele reden gleichzeitig. Mia versteht nichts."
+     },
+     {
+      "r": "",
+      "bild": "zeichen:bauen",
+      "v": "Bauecke: Alle wollen die langen Steine haben."
+     },
+     {
+      "r": "",
+      "bild": "zeichen:aufraeumen",
+      "v": "Aufräumen: Immer räumen nur zwei Kinder alles auf."
+     },
+     {
+      "r": "",
+      "bild": "zeichen:allein",
+      "v": "Pause: Ben steht allein. Keiner fragt ihn."
+     },
+     {
+      "r": "",
+      "bild": "zeichen:warten",
+      "v": "Anstellen: Alle wollen vorne stehen. Es wird geschubst."
+     },
+     {
+      "r": "",
+      "bild": "zeichen:malen",
+      "v": "Maltisch: Die Stifte liegen offen herum und trocknen aus."
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Wortkarten",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 7,
+    "liste": [
+     {
+      "r": "",
+      "bild": "zeichen:hoeren",
+      "v": "Wir hören"
+     },
+     {
+      "r": "",
+      "bild": "zeichen:tauschen",
+      "v": "Wir wechseln"
+     },
+     {
+      "r": "",
+      "bild": "zeichen:zuzweit",
+      "v": "Wir helfen"
+     },
+     {
+      "r": "",
+      "bild": "zeichen:fragen",
+      "v": "Wir fragen"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Unsere Klassenregeln\n\nBeispiel\nProblem: Die Jacken liegen auf dem Boden.\nRegel: Wir hängen unsere Jacke an den Haken.\n\nRegel-Check\n1. Sagt die Regel, was wir tun?\n2. Kann jedes Kind sie schaffen?\n3. Hilft sie bei unserem Problem?"
+   },
+   {
+    "id": "k4",
+    "name": "Satzanfang zur Wahl",
+    "art": "karten",
+    "gr": "streifen",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "r": "",
+      "bild": "",
+      "v": "Mir hilft diese Regel, weil …"
+     }
+    ]
+   }
+  ],
+  "vorher": [
+   {
+    "t": "Die sechs Situationen an die eigene Klasse anpassen. Keinen echten Vorfall abbilden und keine Namen von Kindern der Klasse verwenden.",
+    "tage": 2
+   },
+   {
+    "t": "Situationskarten und Wortkarten drucken und schneiden",
+    "tage": 1
+   },
+   {
+    "t": "6 Gruppen zu viert einteilen, Blatt „Unsere Regelwerkstatt“ 6-mal kopieren",
+    "tage": 1
+   },
+   {
+    "t": "Plakat für den Klassenvertrag beschriften",
+    "tage": 1
+   }
+  ],
+  "dida": {
+   "exemplar": "Die sechs Situationen stehen für alle Momente, in denen viele Kinder denselben Raum, dasselbe Material oder dieselbe Aufmerksamkeit brauchen. An ihnen übt die Klasse den Weg vom Ärger zur Abmachung: Problem benennen, Regel vorschlagen, prüfen, gemeinsam beschließen.",
+   "gegenwart": "Zweitklässler erleben täglich, dass im Kreis durcheinandergeredet oder beim Anstellen gedrängelt wird. Regeln kennen sie oft als Verbote, die Erwachsene aussprechen. Hier sind sie selbst diejenigen, die eine Regel vorschlagen und darüber abstimmen.",
+   "zukunft": "Aus der Regelwerkstatt wird später die Arbeit im Klassenrat: Anliegen beschreiben, Vorschläge prüfen, abstimmen, nach einer Probezeit ändern. In Klasse 3 und 4 kommen Wahlen und der Schutz derer dazu, die überstimmt wurden.",
+   "struktur": "Eine Regel antwortet auf ein Problem, sie sagt ein Verhalten, und sie gilt nur, wenn Menschen sie tragen. Darum hängen die drei Prüffragen an drei Dingen: am Tun, an den Kindern und am Anlass. Die Abstimmung entscheidet, welche Vorschläge für alle gelten.",
+   "zugang": "Das gleichzeitige Erzählen erzeugt in einer Minute ein Problem, das alle gerade selbst gehört haben. Die erfundenen Situationen erlauben, über Ärger zu sprechen, ohne ein Kind zum Fall zu machen.",
+   "bildung": "Die Kinder erfahren, dass Zusammenleben gestaltbar ist und Regeln von Menschen für Menschen gemacht werden. Sie erleben, dass ihre Stimme so viel zählt wie jede andere und dass eine überstimmte Idee trotzdem gehört wurde.",
+   "reduktion": "Ausgewählt sind sechs kleine Alltagsprobleme und drei Prüffragen. Kinderrechte, Strafen und Ausnahmen bleiben weg. Dass die Mehrheit entscheidet, wird ohne den Schutz von Minderheiten im Einzelnen erklärt, der Regelspeicher hält die anderen Vorschläge aber sichtbar.",
+   "lernaufgabe": "„Findet das Problem auf eurer Karte und macht daraus eine Regel mit Wir, die wirklich hilft.“ Die Karte nennt nur, was geschieht. Was gelten soll, müssen die Kinder aushandeln und am Probespiel und an den drei Fragen selbst prüfen.",
+   "methodik": "Auf das erlebte Durcheinander folgt die Gruppenarbeit mit je einer anderen Situation, damit in der Klassenrunde sechs verschiedene Regeln zur Wahl stehen. Eine Sammlung im Plenum wäre schneller, aber dann formulieren wenige Kinder. Erst wird geprüft, dann abgestimmt, sonst gewinnt die lauteste Idee.",
+   "diff": "Alle beschreiben das Problem, finden eine Regel und kreuzen den Check an. Die Basis hat die Wortkarten und darf diktieren, die Erweiterung schreibt Aufgabe 3 für den Fall, dass die Regel nicht klappt. Wer nach drei Minuten noch nichts geschrieben hat, bekommt die Wortkarte in die Hand.",
+   "schwierig": "Die Gruppe schreibt ein Verbot: fragen, was man stattdessen tut, und diesen Satz aufschreiben lassen. Zwei Kinder wollen ihre eigene Regel: beide am Probespiel testen lassen. Ein Kind ist enttäuscht, weil seine Regel nicht gewählt wurde: auf den Regelspeicher und den Freitag zeigen.",
+   "momente": "Beim Probespiel: Merkt die Gruppe, dass die Regel nicht reicht, und ändert sie sie? Beim Check: Kann das Kind sein Kreuz an der Situation erklären? Beim Punkten: Begründet es mit dem Nutzen für die Klasse oder wählt es die Regel der eigenen Freunde?"
+  }
  },
  "blaetter": [
   {
    "id": "b1",
-   "name": "Situationskarten",
-   "s": {
-    "titel": "Situationskarten zum Ausschneiden",
-    "groesse": 16
-   },
-   "bs": [
-    {
-     "karten": "Im Stuhlkreis | Viele reden gleichzeitig. Mia versteht nichts.\nIn der Bauecke | Alle wollen die langen Steine.\nBeim Aufräumen | Immer räumen die zwei gleichen Kinder alles auf.\nIn der Pause | Ben steht allein. Keiner fragt ihn.",
-     "inhalt": "worterkl",
-     "proSeite": "4",
-     "artikel": false,
-     "schnitt": true,
-     "quelle": false,
-     "typ": "begriffskarten"
-    }
-   ]
-  },
-  {
-   "id": "b2",
    "name": "Unsere Regelwerkstatt",
    "s": {
     "titel": "Unsere Regelwerkstatt",
     "groesse": 15,
-    "lin": "2"
+    "lin": "2",
+    "klasse": "2"
    },
    "bs": [
     {
@@ -390,13 +549,16 @@
     },
     {
      "anw": "Was machen wir, wenn es doch passiert?",
-     "loesung": "Wir sagen freundlich Stopp.",
+     "loesung": "Wir sagen freundlich Stopp. Dann probieren wir die Regel noch einmal.",
      "niveau": 3,
-     "z": 1,
+     "z": 2,
      "lin": "",
      "typ": "aufgabe"
     }
    ]
   }
+ ],
+ "quellenThemen": [
+  "sachunterricht/demokratie"
  ]
 }

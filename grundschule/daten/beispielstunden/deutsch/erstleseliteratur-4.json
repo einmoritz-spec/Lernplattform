@@ -1,0 +1,666 @@
+{
+ "thema": "deutsch/erstleseliteratur",
+ "titel": "„Er begab sich missmutig“: Wir übersetzen für Leseanfänger",
+ "kurz": "Die Kinder übersetzen eine verschnörkelte Rittergeschichte in leichtes Deutsch, vergleichen Fassungen und schreiben eine Leseseite für Klasse 1.",
+ "klasse": "4",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Einen Text mit Blick auf Leseanfänger sprachlich vereinfachend umschreiben",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "kb": "Schreiben",
+   "quelle": {
+    "id": "th26-d-10",
+    "t": "unter Berücksichtigung der Textabsicht formulieren"
+   }
+  },
+  "grobziel2": "Mit einem erzählenden Text handlungs- und produktionsorientiert arbeiten",
+  "grobMeta2": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "kb": "Sich mit Texten und anderen Medien auseinandersetzen",
+   "quelle": {
+    "id": "th26-d-mediennutzen",
+    "t": "mit Texten unterschiedlicher Textsorten handlungs- und produktionsorientiert arbeiten"
+   }
+  },
+  "kinderziel": "Heute übersetze ich eine schwere Geschichte so, dass Erstklässler sie lesen können und lachen.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "an einer schweren Vorlage",
+     "mass": "mit Beispielen aus dem Text",
+     "inhalt": "die Stolperstellen für Leseanfänger",
+     "op": "benennen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "kb": "Sich mit Texten und anderen Medien auseinandersetzen",
+    "diff": {
+     "an": true,
+     "basis": "bei Wörtern mit Hilfe der Wortliste",
+     "erw": "auch bei Zeitform und Satzbau"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "in drei Durchgängen",
+     "mass": "passend für Leseanfänger",
+     "inhalt": "schwere Sätze",
+     "op": "umformen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "kb": "Schreiben",
+    "diff": {
+     "an": true,
+     "basis": "an den Sätzen 1 bis 3 mit Wortliste",
+     "erw": "an den Sätzen 1 bis 6 ohne Wortliste und mit wiederkehrender Zeile"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "in der Konferenz",
+     "mass": "im Vergleich zweier Fassungen",
+     "inhalt": "",
+     "op": "beurteilen",
+     "nach": "ob die Geschichte trotz der einfachen Sprache noch Spaß macht"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "III",
+    "kb": "Sich mit Texten und anderen Medien auseinandersetzen",
+    "diff": {
+     "an": true,
+     "basis": "mit den Satzanfängen „Leichter ist …“ und „Lustiger ist …“",
+     "erw": "mit einer Begründung, was eine wiederkehrende Zeile Anfängern bringt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "für ein Kind der ersten Klasse",
+     "mass": "sinnvoll",
+     "inhalt": "die Zeilenumbrüche der ausgewählten Fassung",
+     "op": "setzen"
+    },
+    "th": [
+     "methode",
+     "selbst"
+    ],
+    "ab": "II",
+    "kb": "Schreiben",
+    "diff": {
+     "an": true,
+     "basis": "mit der Sprechprobe, Zeile für Zeile",
+     "erw": "und eine Zeile nach dem Lesetest mit Begründung verbessern"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Rätsel im Spiegel",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Kinositz",
+    "methoden": [
+     "Stummer Impuls",
+     "Erzählen"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Zeigt wortlos die Karte mit dem Spiegelschrift-Satz an der Dokumentenkamera und wartet.\nLässt leise entziffern, dann laut versuchen: „Was habt ihr gerade mit euren Augen gemacht?“\nErzählt: „So ähnlich mühsam kann Lesen für Kinder am Anfang sein. Ich habe eine Rittergeschichte, die ist für sie viel zu schwer.“\nSagt: „Heute seid ihr Übersetzer. Von schwerem Deutsch in leichtes Deutsch.“",
+    "kinder": "Entziffern Buchstabe für Buchstabe und lachen über das Stocken.\nLesen den Satz „Der Ritter sucht den Handschuh.“\nBeschreiben: „Ich musste jeden Buchstaben einzeln anschauen.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Spiegelschrift-Satz"
+     }
+    ],
+    "kommentar": "Die Spiegelschrift macht erlebbar, warum Anfänger kurze und klare Sätze brauchen. Daraus entsteht der Übersetzungsgrund.",
+    "kommentarAp": "Alle stocken gleich, auch starke Leser. Niemand wird bloßgestellt."
+   },
+   {
+    "phase": "Vormachen: Ein Satz wird leicht",
+    "min": 12,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Vormachen",
+     "Tafelbild entwickeln"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Liest Satz 1 der Vorlage laut vor: „Was macht ihn schwer?“ Unterstreicht die genannten Stellen.\nSchreibt die drei Durchgänge an und macht sie an einem anderen Satz laut denkend vor: „Die Königin betrat den prächtigen Thronsaal.“\nDurchgang 1: „Betrat“ wird zu „betritt“. Durchgang 2: eine Sache je Satz. Durchgang 3: „prächtiger Thronsaal“ wird zu „schöner Saal“. Ergänzt: „Oh!“\nFragt: „Was darf beim Vereinfachen nicht verloren gehen?“",
+    "kinder": "Nennen die Stellen: „Rüstungshandschuhe“, „begab sich“, „Nachdem“, „so lang“.\nVerfolgen die drei Durchgänge und sagen beim Vereinfachen mit.\nAntworten: „Was passiert“, „dass es lustig ist“.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Tafelbild: Drei Durchgänge"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     }
+    ],
+    "kommentar": "Das laute Denken zeigt, dass Umschreiben Entscheidungen verlangt. Ein fremder Beispielsatz nimmt die eigentliche Aufgabe nicht vorweg.",
+    "kommentarAp": "Die Frage nach dem Verlorenen lädt ein, die Geschichte ernst zu nehmen, nicht nur zu kürzen."
+   },
+   {
+    "phase": "Übersetzerwerkstatt",
+    "min": 22,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Textarbeit"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Teilt die Übersetzerblätter aus, 6 Paare bekommen Basis und 6 Paare Erweitert. Sagt: „Erst leise lesen, dann drei Durchgänge. Am Ende einmal laut vorlesen: Stockt ein Anfänger hier?“\nGeht herum und fragt: „Welches Wort kennt ein Sechsjähriger nicht? Was passiert zuerst?“\nZeigt Schnellen: „Lest euren Text und unterstreicht, was noch lang ist.“\nKündigt nach 18 Minuten die letzten Minuten an.",
+    "kinder": "Lesen die Vorlage, klären unbekannte Wörter im Paar.\nSchreiben ihre Fassung, ein Kind schreibt, das andere diktiert, nach jedem Satz wird gewechselt.\nLesen sich die Fassung laut vor und verbessern.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     }
+    ],
+    "kommentar": "Die Durchgänge verhindern, dass alles auf einmal geändert werden soll. Lautes Vorlesen deckt Stolperstellen auf.",
+    "kommentarAp": "Der feste Wechsel zwischen Diktieren und Schreiben beteiligt beide gleich.",
+    "auftrag": [
+     "22 Minuten",
+     "Übersetzt eure Sätze in leichtes Deutsch.",
+     "Zu zweit, Schreiben und Diktieren wechseln",
+     "Drei Durchgänge an der Tafel, Wortliste auf Blatt Basis",
+     "Fertig, wenn jeder Satz alle drei Durchgänge hinter sich hat.",
+     "Lautes Vorlesen im Paar",
+     "Übersetzerblatt"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Übersetzerblatt mit den Sätzen 1 bis 3 und der Wortliste."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Übersetzerblatt mit den Sätzen 1 bis 6 ohne Liste, dazu eine wiederkehrende Zeile, die dreimal stärker wird."
+     }
+    ]
+   },
+   {
+    "phase": "Bewegungspause: Kuno steckt fest",
+    "min": 5,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Bewegungspause"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Spricht: „Kuno zieht. Nichts.“, „Kuno zieht und zieht. Nichts.“, „Kuno zieht, zieht, zieht. Plopp!“ und zieht dabei an einem unsichtbaren Seil.\nVariiert das Tempo.",
+    "kinder": "Ziehen mit, werden immer kräftiger und springen bei „Plopp“ in die Höhe.",
+    "medien": [],
+    "kommentar": "Die gesteigerte Zeile wird körperlich erlebt. Paare mit dem Auftrag der wiederkehrenden Zeile bekommen ein Vorbild im Ohr.",
+    "kommentarAp": "Entlastung nach langem Sitzen mit gemeinsamem Lachen."
+   },
+   {
+    "phase": "Übersetzerkonferenz",
+    "min": 15,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Partnerkontrolle",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Setzt je ein Basispaar und ein Erweitertpaar zu 6 Vierergruppen zusammen.\nSagt: „Erst liest ein Paar die Sätze 1 bis 3 vor, dann das andere. Entscheidet für jeden Satz: Welche Fassung ist leichter? Ist sie noch lustig?“\nSchreibt die zwei Fragen an die Tafel.\nLässt danach zwei Gruppen ihre Lieblingszeile vorlesen.",
+    "kinder": "Lesen ihre Fassungen vor, vergleichen Satz für Satz und markieren die ausgewählte Zeile.\nBenennen Verluste: „Ohne ‚Klonk‘ ist es langweilig.“\nHören die Fortsetzung mit den Sätzen 4 bis 6 an und geben eine Rückmeldung.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Tafelbild: Drei Durchgänge"
+     }
+    ],
+    "kommentar": "Zwei Fassungen derselben Sätze machen Unterschiede sichtbar. So wird leicht gegen lustig abgewogen.",
+    "kommentarAp": "Jedes Paar bringt etwas mit, auch das Erweitertpaar bekommt Rückmeldung zu seinem Zusatzteil.",
+    "auftrag": [
+     "15 Minuten",
+     "Vergleicht und wählt die beste Fassung.",
+     "Vierergruppe aus zwei Paaren",
+     "Zwei Fragen an der Tafel",
+     "Fertig, wenn für jeden Satz eine Fassung markiert ist.",
+     "Gruppenmitglieder prüfen sich gegenseitig",
+     "Vergleich der Fassungen"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Liest seine Sätze zuerst vor und entscheidet mit: „Leichter ist … Lustiger ist …“"
+     },
+     {
+      "n": "Erweitert",
+      "t": "Liest die Sätze 1 bis 3, danach 4 bis 6, und erklärt, warum die wiederkehrende Zeile Anfängern hilft."
+     }
+    ]
+   },
+   {
+    "phase": "Reinschrift in Sinnzeilen und Lesetest",
+    "min": 20,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Schreiben",
+     "Selbstkontrolle"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Gibt jeder Gruppe zwei Leseseiten.\nSagt: „Ein Paar schreibt Teil 1, das andere Teil 2. Schreibt groß und lasst nach jeder Zeile eine Linie frei. Eine Zeile ist ein Sinnschritt. Sprecht die Zeile, bevor ihr sie schreibt.“\nSchreibt an: „Die Köchin / zieht an / seinen Beinen.“ und als falsches Beispiel „Die Köchin zieht an seinen / Beinen.“\nNach 13 Minuten tauschen je zwei Gruppen ihre Seiten: „Lest mit dem Finger wie ein Anfänger. Wo stolpert ihr?“",
+    "kinder": "Schreiben die ausgewählten Sätze groß und in Sinnzeilen, ein Kind spricht vor, eines prüft.\nLesen die Seiten der anderen Gruppe mit dem Finger und kleben bei Stolperstellen einen Punkt.\nVerbessern eine Zeile.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b3"
+     },
+     {
+      "typ": "frei",
+      "name": "Klebepunkte"
+     }
+    ],
+    "kommentar": "Die Seite bekommt Leser. Der Fingertest macht sinnwidrige Umbrüche sofort hörbar.",
+    "kommentarAp": "Ein Produkt, das an die erste Klasse geht, gibt Ernsthaftigkeit und Stolz.",
+    "auftrag": [
+     "20 Minuten",
+     "Schreibt eure Geschichte in Sinnzeilen und testet sie.",
+     "Vierergruppe, je Paar ein Teil",
+     "Beispielzeilen an der Tafel",
+     "Fertig, wenn beide Seiten geschrieben, getestet und eine Zeile verbessert ist.",
+     "Lesetest durch eine andere Gruppe",
+     "Leseseite für Klasse 1"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Das Basispaar schreibt Teil 1 und spricht vor jeder Zeile die Sätze aus."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Das Erweitertpaar schreibt Teil 2 mit der wiederkehrenden Zeile und begründet die Verbesserung nach dem Test."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Was ging verloren?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Blitzlicht"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Legt die Vorlage und eine fertige Leseseite nebeneinander.\nFragt: „Was ist jetzt leichter? Was ist verloren gegangen? War es das wert?“\nFragt: „Für wen schreibt ihr beim nächsten Mal anders?“\nSagt: „Die Seiten gehen an die erste Klasse. Wir hören, wo sie gestolpert sind.“",
+    "kinder": "Vergleichen: „Die Sätze sind kurz“, „‚Missmutig‘ fehlt, aber man merkt, dass er sauer ist.“\nNennen eine Entscheidung, die sie wieder treffen würden.\nBlitzlicht: „Am schwierigsten war …“",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b3"
+     }
+    ],
+    "kommentar": "Das Abwägen zwischen Verständlichkeit und Ausdruck führt zurück zum Kern: Einfach heißt angemessen, nicht lieblos.",
+    "kommentarAp": "Jede Stimme zählt, weil es keine einzige richtige Fassung gibt."
+   }
+  ],
+  "material": "Je Paar 1 Übersetzerblatt (6 Basis, 6 Erweitert)\n12 Leseseiten, je Gruppe 2\nKlebepunkte, Stifte\n12 linierte Blätter (Reserve)\nDokumentenkamera",
+  "notizen": "Plan B\n– Wird die Zeit knapp, schreibt jede Gruppe nur Teil 1 ins Reine, der Lesetest läuft auf einer Seite.\n– Antwortet keine erste Klasse, liest eine Gruppe wie ein Anfänger stockend mit dem Finger.\n\nErwartete Ergebnisse\n– Präsens, kurze Sätze, bekannte Wörter, Handlung vollständig. Die Lösungen auf den Blättern sind Beispiele.\n– Schnelle Paare zeichnen ein kleines Bild zu ihrer lustigsten Stelle.\n\nOrganisation\n– Zweierteams und Vierergruppen vorher festlegen: je ein Basis- und ein Erweitertpaar.",
+  "sachanalyse": "Leicht heißt angemessen\n– Ein Text für Anfänger ist angemessen, wenn er Rücksicht darauf nimmt, was das Kind wahrnehmen und lernen kann [[conrady98 6]]\n– Ein Erstlesebuch soll gleich Freude machen und nicht nur auf spätere Bücher vorbereiten [[conrady98 5]]\nWas beim Umschreiben hilft\n– Im Präsens entfallen Zeitsprünge, darum ist es leichter als das Präteritum [[nefzer15 27]]\n– Lange oder ungewohnte zusammengesetzte Wörter und Substantivierungen sind Stolperstellen [[nefzer15 27–28]]\n– Aneinandergereihte Sätze mit einfacher Ordnung sind überschaubarer als Schachtelsätze [[nefzer15 28]]\n– Lange Zusätze vor dem Nomen und Wechsel der Perspektive bremsen das Lesen [[conrady98 8–9]]\nWas Freude erhält\n– Ein Muster, das wiederholt und gesteigert wird, lässt Kinder Erlesenes wiedererkennen und weiterlesen [[nefzer15 27]]\n– Ausrufe, Lautmalerei und Wortneuschöpfungen zeigen, dass Sprache Spaß macht [[nefzer15 28]]\n– Zeilen, die dem Sinn folgen, verhindern, dass Kinder zunächst das Gegenteil verstehen [[conrady98 10–11]]",
+  "lernvoraussetzungen": "Die Kinder lesen auch längere Sätze sicher, kennen Präsens und Vergangenheit und arbeiten zu zweit mit festen Rollen. Gemeinsames Überarbeiten eines Textes ist ihnen bekannt.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Gegenwart und Vergangenheit eines Verbs unterscheiden",
+     "kb": "sach",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "unbekannte Wörter aus dem Zusammenhang erschließen",
+     "kb": "methode",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "Rückmeldung zu einem Text annehmen",
+     "kb": "selbst",
+     "tz": [
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Kürzer ist immer besser."
+    },
+    {
+     "t": "Lange Wörter klingen klug und sollen bleiben."
+    },
+    {
+     "t": "Jede Zeile endet, wo das Blatt voll ist."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Wortliste und nur drei Sätze für Kinder mit Schwierigkeiten beim Umformulieren",
+     "art": "diff"
+    },
+    {
+     "t": "Zweiter Teil und wiederkehrende Zeile für sichere Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "schwere Wörter wie missmutig vorab im Paar klären lassen",
+     "art": "sprache"
+    },
+    {
+     "t": "Zweierteams und Vierergruppen vorher festlegen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Eine erste Klasse fragen, ob sie die Leseseiten ausprobiert und Stolperstellen zurückmeldet",
+    "tage": 2
+   },
+   {
+    "t": "Übersetzerblätter nach Paaren sortiert kopieren und 12 Leseseiten drucken",
+    "tage": 1
+   },
+   {
+    "t": "Spiegelschrift-Karte drucken",
+    "tage": 1
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Spiegelschrift-Satz",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 520 132'%3E%3Cg transform='translate(520 0) scale(-1 1)' font-family='sans-serif' font-size='44' fill='%23000'%3E%3Ctext x='260' y='54' text-anchor='middle'%3EDer Ritter%3C/text%3E%3Ctext x='260' y='110' text-anchor='middle'%3Esucht den Handschuh.%3C/text%3E%3C/g%3E%3C/svg%3E",
+      "v": "",
+      "r": ""
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Tafelbild: Drei Durchgänge",
+    "art": "text",
+    "text": "Übersetzen in leichtes Deutsch\n1. Alles passiert jetzt: aus „betrat“ wird „betritt“\n2. In jeden Satz nur eine Sache\n3. Keine Wortungetüme: aus „prächtiger Thronsaal“ wird „schöner Saal“\nZum Schluss: ein Ausruf oder Geräusch: Oh!\n\nVorbildsatz: Die Königin betrat den prächtigen Thronsaal.\nLeicht: Die Königin geht in den Saal. Oh, ist der schön!\n\nKonferenzfragen\nWelche Fassung ist leichter?\nIst sie noch lustig?"
+   }
+  ],
+  "ziele": [
+   "Die Schülerinnen und Schüler können an einer schweren Vorlage mit Beispielen aus dem Text die Stolperstellen für Leseanfänger benennen.",
+   "Die Schülerinnen und Schüler können in drei Durchgängen passend für Leseanfänger schwere Sätze umformen.",
+   "Die Schülerinnen und Schüler können in der Konferenz im Vergleich zweier Fassungen beurteilen, ob die Geschichte trotz der einfachen Sprache noch Spaß macht.",
+   "Die Schülerinnen und Schüler können für ein Kind der ersten Klasse sinnvoll die Zeilenumbrüche der ausgewählten Fassung setzen."
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Absichtlich schwer",
+   "min": 8,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Schreiben",
+    "Lernspiel"
+   ],
+   "tz": [
+    1
+   ],
+   "lehrer": "Schreibt „Der Hund frisst die Wurst.“ an die Tafel: „Macht diesen Satz so schwer wie möglich, aber er muss richtig bleiben.“\nMacht ein Beispiel vor: „Nachdem er sie lange betrachtet hatte, …“\nLässt zwei Paare vorlesen und die Klasse die eingebauten Stolperstellen nennen.",
+   "kinder": "Bauen zu zweit ein: Vergangenheit, lange Wörter, Zusätze vor dem Nomen, einen Nebensatz.\nZum Beispiel: „Der außerordentlich hungrige Dackelwelpe verschlang, nachdem niemand hingesehen hatte, die knusprige Bratwurstschnecke.“\nRaten bei den anderen: „Ihr habt ein Wortungetüm und die Vergangenheit versteckt.“",
+   "medien": [
+    {
+     "typ": "karten",
+     "ref": "k2",
+     "name": "Tafelbild: Drei Durchgänge"
+    },
+    {
+     "typ": "frei",
+     "name": "je Paar 1 liniertes Blatt"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn die Reinschrift früh fertig ist oder am Ende Zeit bleibt. Wer Stolperstellen gezielt einbaut, muss wissen, wodurch sie bremsen, und erkennt sie in eigenen Texten leichter."
+  },
+  "dida": {
+   "exemplar": "Die Geschichte vom Ritterlehrling steht für jeden Text, der für bestimmte Leser umgeschrieben wird. Zeitform, Wortwahl und Satzbau sind die Stellschrauben, die sich auch an einer Spielanleitung oder Einladung drehen lassen. Am Witz der Vorlage zeigt sich, dass Vereinfachen mehr ist als Kürzen.",
+   "gegenwart": "Viertklässler treffen täglich auf Texte, die ihnen zu verschachtelt sind, etwa in Sachbüchern oder Spielregeln. Manche erklären Jüngeren an der Schule etwas und merken, dass ihre Sätze nicht ankommen. Die erste Klasse ist für sie ein Publikum, das sie kennen.",
+   "zukunft": "Adressatenbezogenes Überarbeiten wird in weiterführenden Klassen bei Briefen, Vorträgen und Inhaltsangaben verlangt. Die Durchgänge mit je einem Prüfblick sind ein Vorläufer des Überarbeitens nach Kriterien. Auch das Erkennen von Zeitformen wird hier an einem Zweck gebraucht.",
+   "struktur": "Verständlichkeit und Wirkung ziehen in verschiedene Richtungen: Wer „missmutig“ durch „sauer“ ersetzt, gewinnt Klarheit und verliert Klang. Ausrufe, Geräusche und die gesteigerte Zeile holen Wirkung zurück, ohne schwerer zu werden. Die Handlung muss in beiden Fassungen dieselbe bleiben.",
+   "zugang": "Die Spiegelschrift bremst auch geübte Leser und macht mühsames Lesen für einen Moment erfahrbar. Die Vorlage ist mit Absicht übertrieben gespreizt, sodass die Kinder lachen und zugleich sehen, was niemand so lesen kann. Der echte Empfänger gibt dem Umschreiben ein Ziel.",
+   "reduktion": "Die Kinder ändern Zeitform, Satzlänge und Wörter und setzen Zeilen. Zeichensetzung bei wörtlicher Rede und Schriftbild werden nicht bearbeitet. „In jeden Satz nur eine Sache“ ist eine Faustregel für Anfängertexte. Gute Texte für Geübte dürfen und sollen Nebensätze haben, das wird im Gespräch offen gesagt.",
+   "methodik": "Vorgemacht wird an einem fremden Satz, damit die Kinder das Vorgehen sehen, ohne ihre Lösung zu bekommen. Zu zweit muss eine Fassung ausgesprochen werden, bevor sie geschrieben wird. Die Konferenz stellt zwei Fassungen derselben Sätze nebeneinander. Ein Urteil der Lehrkraft allein würde nicht zeigen, dass es mehrere gute Lösungen gibt.",
+   "diff": "Alle übersetzen die Sätze 1 bis 3 und können sie deshalb vergleichen. Basis hat dazu die Wortliste. Erweitert übersetzt alle sechs Sätze ohne Liste und baut die wiederkehrende Zeile ein. Die Paare werden vorher eingeteilt. Kommt ein Erweitertpaar bei Satz 2 nicht voran, bekommt es die Wortliste.",
+   "schwierig": "Kinder tauschen nur Wörter und behalten den Schachtelsatz: Die Lehrkraft fragt, was zuerst passiert, und lässt genau das als ersten Satz sagen. Beim Kürzen verschwindet die Handlung: Die Fassung wird einem anderen Paar vorgelesen, das sie nacherzählt. Die Reinschrift wird zu lang: Jede Gruppe schreibt nur Teil 1."
+  }
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Übersetzerblatt Basis",
+   "s": {
+    "titel": "Übersetze für Anfänger: Teil 1",
+    "groesse": 13,
+    "lin": "4",
+    "klasse": "4"
+   },
+   "bs": [
+    {
+     "text": "1. Nachdem der tollpatschige Ritterlehrling Kuno seine Rüstungshandschuhe verlegt hatte, begab er sich missmutig auf die Suche.\n2. Er durchwühlte die riesige Waffenkammer, wobei ihm ein verbeulter Ritterhelm auf den Fuß krachte.\n3. Schließlich erblickte er die Handschuhe, die sein verschmitzter Hund Brutus in der Hundehütte versteckt hatte.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "zellen": [
+      [
+       "Schwer",
+       "Leicht",
+       "Schwer",
+       "Leicht"
+      ],
+      [
+       "tollpatschig",
+       "schusselig",
+       "durchwühlte",
+       "sucht in"
+      ],
+      [
+       "Rüstungshandschuhe",
+       "Handschuhe",
+       "Waffenkammer",
+       "Kammer"
+      ],
+      [
+       "verlegt hatte",
+       "sind weg",
+       "erblickte",
+       "sieht"
+      ],
+      [
+       "missmutig",
+       "sauer",
+       "verschmitzt",
+       "frech"
+      ]
+     ],
+     "zl": 5,
+     "sp": 4,
+     "kopf": true,
+     "zh": 0,
+     "align": "links",
+     "breiten": "inhalt",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "titel": "So übersetzt ihr",
+     "text": "**Durchgang 1:** Alles passiert jetzt. **Durchgang 2:** In jeden Satz nur eine Sache. **Durchgang 3:** Keine Wortungetüme. **Zum Schluss:** ein Ausruf oder Geräusch.",
+     "stil": "tipp",
+     "align": "links",
+     "typ": "kasten"
+    },
+    {
+     "anw": "Eure Fassung, jeder Satz in eine neue Zeile:",
+     "loesung": "Kuno will ein Ritter sein.\nAber seine Handschuhe sind weg!\nKuno ist sauer.\nEr sucht in der Kammer.\nKlonk! Ein Helm fällt auf seinen Fuß.\nDa sind die Handschuhe!\nSie liegen bei Brutus in der Hütte.",
+     "niveau": 0,
+     "z": 8,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "name": "Übersetzerblatt Erweitert",
+   "s": {
+    "titel": "Übersetze für Anfänger: ganze Geschichte",
+    "groesse": 13,
+    "lin": "4",
+    "klasse": "4"
+   },
+   "bs": [
+    {
+     "text": "1. Nachdem der tollpatschige Ritterlehrling Kuno seine Rüstungshandschuhe verlegt hatte, begab er sich missmutig auf die Suche.\n2. Er durchwühlte die riesige Waffenkammer, wobei ihm ein verbeulter Ritterhelm auf den Fuß krachte.\n3. Schließlich erblickte er die Handschuhe, die sein verschmitzter Hund Brutus in der Hundehütte versteckt hatte.\n4. Als Kuno hineinkroch, um sie zurückzuholen, blieb er mitsamt seinem Brustpanzer im schmalen Eingang stecken.\n5. Brutus, der dieses Schauspiel außerordentlich vergnüglich fand, schleckte ihm ausgiebig die Ohren ab.\n6. Erst nachdem die Burgköchin kräftig an seinen Beinen gezogen hatte, war der arme Lehrling wieder befreit.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "titel": "So übersetzt ihr",
+     "text": "**Durchgang 1:** Alles passiert jetzt. **Durchgang 2:** In jeden Satz nur eine Sache. **Durchgang 3:** Keine Wortungetüme. **Zum Schluss:** ein Ausruf oder Geräusch. Baut außerdem eine Zeile ein, die **dreimal** wiederkommt und jedes Mal stärker wird.",
+     "stil": "tipp",
+     "align": "links",
+     "typ": "kasten"
+    },
+    {
+     "anw": "Sätze 1 bis 3 in leichtem Deutsch:",
+     "loesung": "Kuno will ein Ritter sein.\nAber seine Handschuhe sind weg!\nKuno ist sauer.\nEr sucht in der Kammer.\nKlonk! Ein Helm fällt auf seinen Fuß.\nDa sind die Handschuhe!\nSie liegen bei Brutus in der Hütte.",
+     "niveau": 0,
+     "z": 8,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "typ": "umbruch"
+    },
+    {
+     "anw": "Sätze 4 bis 6 mit der wiederkehrenden Zeile:",
+     "loesung": "Kuno kriecht in die Hütte.\nKuno steckt fest.\nKuno zieht. Nichts.\nBrutus leckt seine Ohren. Schlabber!\nKuno zieht und zieht. Nichts.\nDie Köchin zieht an seinen Beinen.\nKuno zieht, zieht, zieht. Plopp!\nKuno ist frei.",
+     "niveau": 0,
+     "z": 10,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Warum hilft die wiederkehrende Zeile einem Anfänger?",
+     "loesung": "Er erkennt sie wieder und kann sie schneller lesen. Die Steigerung macht neugierig.",
+     "niveau": 0,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  },
+  {
+   "id": "b3",
+   "name": "Leseseite",
+   "s": {
+    "titel": "Kuno und die Handschuhe",
+    "groesse": 16,
+    "lin": "4",
+    "klasse": "4"
+   },
+   "bs": [
+    {
+     "z": 24,
+     "lin": "4",
+     "modus": "leer",
+     "text": "",
+     "typ": "linien"
+    }
+   ]
+  }
+ ]
+}

@@ -1,7 +1,7 @@
 {
  "thema": "deutsch/vortragen",
  "titel": "Messe der verrückten Erfindungen: Zeigen, erklären, Antwort geben",
- "kurz": "Paare bauen eine Erfindung aus Verpackungen und erklären sie dreimal vor neuem Publikum, mit Zeigen, Rückfragen und Verbesserung.",
+ "kurz": "Paare bauen eine Erfindung aus Verpackungen und erklären sie mehrmals vor neuem Publikum, mit Zeigen, Rückfragen und Verbesserung.",
  "klasse": "4",
  "dauer": 90,
  "funktion": "Übung",
@@ -18,7 +18,7 @@
     "t": "Redebeiträge (z. B. Vorträge, Gedichte, Buchvorstellungen, Rollenspiele, Interviews, Tonaufnahmen, Podcasts, Erklärvideos) planen und funktionsangemessen vortragen bzw. aufnehmen (erzählend, erklärend, informierend, argumentierend, präsentierend)"
    }
   },
-  "grobziel2": "Fragen des Publikums verstehen und zusammenhängend beantworten",
+  "grobziel2": "Fragen zum Vortrag verstehen und das eigene Verständnis ausdrücken",
   "grobMeta2": {
    "th": [
     "sach",
@@ -26,8 +26,8 @@
    ],
    "kb": "Zuhören",
    "quelle": {
-    "id": "th10-d-4",
-    "t": "komplexe Äußerungen verstehen und zusammenhängende Antworten formulieren,"
+    "id": "th26-d-6",
+    "t": "ihr Verständnis zum Ausdruck bringen"
    }
   },
   "kinderziel": "Heute erklärst du deine Erfindung so, dass andere sie verstehen und nachfragen können.",
@@ -114,34 +114,35 @@
   ],
   "phasen": [
    {
-    "phase": "Einstieg: Die schlechteste Vorführung der Welt",
+    "phase": "Einstieg: Was ist das und wozu?",
     "min": 10,
     "soz": [
      "kl"
     ],
     "ort": "Kinositz",
     "methoden": [
-     "Rollenspiel",
-     "Kreisgespräch"
+     "Stummer Impuls",
+     "Unterrichtsgespräch"
     ],
     "tz": [
      1,
      2
     ],
-    "lehrer": "Hält einen Karton mit Strohhalmen hoch, dreht der Klasse den Rücken zu und murmelt: „Also, das da ist so ein Ding. Da macht man das da rein, und dann geht das da halt. Fertig.“\nFragt: „Würdet ihr das kaufen? Was habt ihr verstanden?“\nSammelt drei Tipps an der Tafel: zum Publikum schauen, auf das Teil zeigen, Teile beim Namen nennen.\nFührt neu vor: „Unser Problem: Schnürsenkel gehen auf. Das ist der Greifarm, er hält die Schleife. So bleibt der Schuh zu.“\nKündigt an: „Gleich baut ihr eigene Erfindungen für eine Erfindermesse.“",
-    "kinder": "Lachen und rufen: „Wir sehen nichts!“\nAntworten: „Was ist ‚das da‘?“\nFormulieren die drei Tipps in eigenen Worten.\nVergleichen: „Jetzt weiß ich, wozu der Arm da ist.“",
+    "lehrer": "Hält den Kirschentkerner hoch und sagt nichts.\nNach einer Weile: „Ihr dürft fragen. Ich antworte nur auf das, was ihr fragt.“\nErklärt dann in drei Schritten (Erklärtext) und zeigt dabei auf jedes Teil.\nFragt: „Was hat euch beim Verstehen geholfen?“ Sammelt drei Tipps an der Tafel: zum Publikum schauen, auf das Teil zeigen, Teile beim Namen nennen.\nKündigt an: „Gleich erfindet ihr selbst etwas und erklärt es auf einer Erfindermesse.“",
+    "kinder": "Vermuten und fragen: „Ist das eine Zange?“, „Wozu ist der Stift?“\nHören der Erklärung zu und verfolgen den Finger.\nNennen, was geholfen hat: „Du hast gezeigt, wo der Stift ist.“, „Du hast gesagt, wie das Teil heißt.“",
     "medien": [
      {
       "typ": "frei",
-      "name": "Karton mit zwei Strohhalmen als „Schuh-Binde-Maschine“"
+      "name": "1 Kirschentkerner oder ein anderes wenig bekanntes Küchengerät"
      },
      {
-      "typ": "frei",
-      "name": "Tafel mit den drei Tipps"
+      "typ": "karten",
+      "ref": "k6",
+      "name": "Erklärung des Küchengeräts"
      }
     ],
-    "kommentar": "Ein übertrieben schlechtes Beispiel macht sichtbar, was eine Erklärung zum Verstehen braucht. Die Kinder finden die Kriterien selbst.",
-    "kommentarAp": "Gelacht wird über die Lehrkraft, nicht über ein Kind. Das entlastet für die eigene Vorführung."
+    "kommentar": "Beim Raten merken die Kinder, welche Fragen ein unbekannter Gegenstand aufwirft. Dieselben Fragen muss ihre eigene Erklärung beantworten.",
+    "kommentarAp": "Ein echter Gegenstand macht neugierig. Jede Vermutung ist erlaubt, niemand kann falsch liegen."
    },
    {
     "phase": "Werkstatt: Erfinden und Zeigefahrplan",
@@ -163,19 +164,27 @@
     "medien": [
      {
       "typ": "frei",
-      "name": "je Paar eine Materialschale"
+      "name": "je Paar eine Materialschale und 3 Klebepunkte mit 1, 2, 3"
      },
      {
-      "typ": "frei",
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Satzanfänge"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Zeigerkarte"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Profikarte"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
       "name": "Ideenliste"
-     },
-     {
-      "typ": "frei",
-      "name": "Klebepunkte, Stifte"
-     },
-     {
-      "typ": "frei",
-      "name": "Satzanfang-, Zeiger- und Profikarten"
      },
      {
       "typ": "werkz",
@@ -193,6 +202,16 @@
      "Fertig, wenn das Modell steht, die Punkte kleben und jedes Teil einen Namen hat.",
      "Partnerkind fragt: „Was ist Punkt 2?“",
      "Verpackungsmaterial, Klebeband, Punkte"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Bekommt Satzanfänge und Zeigerkarte, klärt vor dem Bauen mit dem Partnerkind die Namen der Teile und schreibt sie auf kleine Zettel."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Bekommt die Profikarte und übt die Erklärung so, dass ein Kind aus Klasse 1 sie versteht."
+     }
     ]
    },
    {
@@ -210,12 +229,13 @@
      1,
      2
     ],
-    "lehrer": "Setzt je zwei Paare zusammen: „Ein Paar führt vor, das andere hört. Dann ein Tipp. Dann Tausch.“\nZeigt an der Tafel die Tipps als Prüffragen: „Haben sie uns angeschaut? Haben sie gezeigt? Haben sie Namen gesagt?“\nHört bei drei Tischen zu und lobt eine konkrete Stelle.",
+    "lehrer": "Setzt je zwei Paare zusammen: „Ein Paar führt vor, das andere hört. Dann ein Tipp. Dann Tausch.“\nHängt die drei Prüffragen auf: „Haben sie uns angeschaut? Haben sie gezeigt? Haben sie Namen gesagt?“\nHört bei drei Tischen zu und lobt eine bestimmte Stelle.",
     "kinder": "Jedes Paar führt zweimal vor, beim zweiten Mal tauschen Erklärer und Zeiger.\nGeben einen Tipp mit „Ich habe eine Idee für euch: …“.\nProbieren den Tipp sofort kurz aus.",
     "medien": [
      {
-      "typ": "frei",
-      "name": "Tafel mit den drei Prüffragen"
+      "typ": "karten",
+      "ref": "k7",
+      "name": "Prüffragen"
      },
      {
       "typ": "werkz",
@@ -233,6 +253,16 @@
      "Fertig, wenn beide Paare vorgeführt und einen Tipp bekommen haben.",
      "Das zuhörende Paar prüft die drei Fragen",
      "Modell"
+    ],
+    "teile": [
+     {
+      "n": "Vorführendes Paar",
+      "t": "Ein Kind erklärt, eines zeigt, dann wird getauscht."
+     },
+     {
+      "n": "Zuhörendes Paar",
+      "t": "Prüft die drei Fragen und gibt einen Tipp mit „Ich habe eine Idee für euch: …“."
+     }
     ]
    },
    {
@@ -253,7 +283,7 @@
      3,
      4
     ],
-    "lehrer": "Nummeriert die Paare 1 bis 12. Paare 1 bis 6 bauen Stände auf, 7 bis 12 sind Besucher und starten an Stand 1 bis 6 (Paar 7 an Stand 1, Paar 8 an Stand 2 und so weiter).\nErklärt: „Vorführen, jedes Besucherkind stellt eine Frage, beim Signal rücken die Besucher einen Stand weiter.“ Stellt 4 Minuten.\nNach dem ersten Besuch: „Erfinder, ändert jetzt eine Stelle.“\nNach 3 Besuchen tauscht die ganze Klasse: Paare 7 bis 12 an die Stände, 1 bis 6 besuchen und starten am Stand mit ihrer Nummer.",
+    "lehrer": "Nummeriert die Paare 1 bis 12. Paare 1 bis 6 sind zuerst an den Ständen, 7 bis 12 sind Besucher. Paar 7 startet an Stand 1, Paar 8 an Stand 2 und so weiter.\nErklärt: „Vorführen, jedes Besucherkind stellt eine Frage, beim Signal gehen die Besucher einen Stand weiter.“ Stellt 4 Minuten.\nNach dem ersten Besuch: „Erfinder, ändert jetzt eine Stelle.“\nNach drei Besuchen tauscht die ganze Klasse: Paare 7 bis 12 an die Stände, 1 bis 6 besuchen und starten am Stand mit ihrer Nummer.",
     "kinder": "Stände: Ein Kind erklärt, eines zeigt. Bei jedem neuen Besuch tauschen sie die Rollen.\nBesucher ziehen eine Fragekarte und fragen: „Wie funktioniert der Arm?“, „Was passiert, wenn es regnet?“\nErfinder antworten mit Zeigen, fragen nach, wenn sie die Frage nicht verstehen: „Meinst du …?“\nÄndern eine Stelle und führen die neue Fassung vor.",
     "medien": [
      {
@@ -261,12 +291,14 @@
       "name": "6 Stände mit Modellen"
      },
      {
-      "typ": "frei",
-      "name": "6 Sätze Fragekarten"
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Fragekarten"
      },
      {
-      "typ": "frei",
-      "name": "Schilder Stand 1 bis 6"
+      "typ": "karten",
+      "ref": "k8",
+      "name": "Standschilder"
      },
      {
       "typ": "werkz",
@@ -284,6 +316,16 @@
      "Fertig, wenn ihr dreimal vorgeführt und dreimal besucht habt.",
      "Besucher sagen, ob sie die Erfindung verstanden haben.",
      "Modell, Fragekarte"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Erklärt mit Satzanfängen und antwortet, indem es auf das Teil zeigt und einen Satz sagt."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Spricht frei, beantwortet auch unerwartete Fragen mit „Ich denke, …, weil …“ und fragt nach: „Meinst du …?“"
+     }
     ]
    },
    {
@@ -310,19 +352,15 @@
      },
      {
       "typ": "frei",
-      "name": "Zielscheibe mit zwei Feldern, Klebepunkte"
-     },
-     {
-      "typ": "frei",
-      "name": "Tafel"
+      "name": "Plakat mit Zielscheibe in zwei Feldern, 48 Klebepunkte"
      }
     ],
     "kommentar": "Die Kinder benennen, wie sie sich angepasst haben. Das verbindet das Erlebte mit dem Kriterium.",
     "kommentarAp": "Eigene Erfahrungen stehen im Mittelpunkt, die Zielscheibe gibt auch leisen Kindern eine Stimme."
    }
   ],
-  "material": "Lehrkraft: Karton mit zwei Strohhalmen\nJe Paar eine Materialschale: 1 Schachtel, 3 Papprollen oder Becher, 5 Deckel, 2 Strohhalme, Papierreste; dazu 1 Schere, 1 Klebeband, 3 Klebepunkte mit 1, 2, 3\nIdeenliste an der Tafel: Hausaufgaben-Wecker, Socken-Finder, Regenschirm für den Ranzen, Pausenbrot-Wächter, Stift-Aufheb-Arm, Aufräum-Roboter\nKarten (Text in den Notizen): 6 Satzanfangs-Karten und 6 Zeigerkarten für Basis, 6 Profikarten für Erweitert, 6 Sätze mit je 3 Fragekarten\nSchilder „Stand 1“ bis „Stand 6“; Tafel mit drei Prüffragen; Zielscheibe mit zwei Feldern, 48 Klebepunkte; Timer",
-  "notizen": "Didaktischer Schwerpunkt\n– Wer erklärt, zeigt auf das Gemeinte, spricht zum Publikum und passt die Erklärung an Nachfragen an.\n– Das Modell muss nicht funktionieren. Gebaut wird nur so viel, dass man darauf zeigen kann.\n\nKarten\n– Satzanfänge: „Unser Problem ist …“, „Das ist … (Name des Teils). Es …“, „Damit kann man …“.\n– Zeigerkarte: „Ich zeige 1, 2, 3. Ich warte, bis alle schauen. Bei einer Frage zeige ich das Teil.“\n– Profikarte: „Erkläre so, dass ein Kind aus Klasse 1 es versteht.“ und „Weißt du etwas nicht: ‚Gute Frage. Ich denke, …, weil …‘“\n– Fragekarten: „Wie funktioniert …?“, „Was passiert, wenn …?“, „Für wen ist das gedacht?“\n\nDifferenzierung\n– Basis: erklärt mit Satzanfängen ein Teil und zeigt, wenn das Partnerkind erklärt; beide Rollen werden geübt. Üben nur vor dem Partnerkind ist möglich.\n– Erweitert: Profikarte, unerwartete Fragen, Erklärung für jüngere Kinder.\n– Kinder, die stottern oder nicht vor Fremden sprechen möchten: kleiner Stand, Zeigen mit einem Satz, oder vorher eine Aufnahme abspielen. Niemand wird vor die ganze Klasse gestellt.\n– Sprache: Die Namen der Teile vor dem Probelauf mit dem Paar klären und auf kleine Zettel schreiben.\n\nOrganisation\n– Bei 23 oder 25 Kindern bildet ein Trio; das dritte Kind stellt die Fragen und zeigt mit.\n– Die Besucherpaare bleiben zusammen und wechseln im Uhrzeigersinn.\n\nWenn die Zeit knapp wird\n– Bauzeit auf 18 Minuten; je Halbzeit zwei statt drei Besuche.\n– Die Modelle können in der Pause ausgestellt werden.\n\nSicherheit\n– Nur saubere Verpackungen, keine Dosen oder Glas. Schere im Sitzen benutzen und mit den Griffen zuerst weitergeben.\n– Vor der Messe Scheren wegräumen.",
+  "material": "1 Kirschentkerner\nJe Paar 1 Materialschale: 1 Schachtel, 3 Papprollen oder Becher, 5 Deckel, 2 Strohhalme, Papierreste; 1 Schere, 1 Klebeband, 3 Klebepunkte mit 1, 2, 3\n1 Plakat mit Zielscheibe in zwei Feldern, 48 Klebepunkte\nTimer, Tafel",
+  "notizen": "Plan B\n– Wird die Zeit knapp: Bauzeit auf 18 Minuten, je Halbzeit zwei statt drei Besuche.\n– Ohne Küchengerät taugt ein anderes unbekanntes Ding, das man gefahrlos zeigen kann.\nErwartete Ergebnisse\n– Ein Modell mit drei Zeigepunkten; jedes Paar führt mehrmals vor und ändert eine Stelle.\nSicherheit\n– Nur saubere Verpackungen, keine Dosen oder Glas. Schere im Sitzen benutzen, mit den Griffen voran weitergeben, vor der Messe wegräumen.\n– Den Kirschentkerner hält nur die Lehrkraft.\nRücksicht\n– Kinder, die stottern oder nicht vor Fremden sprechen möchten, bekommen einen ruhigen Stand oder nehmen ihre Erklärung vorher auf. Niemand wird vor die ganze Klasse gestellt.\nOrganisation\n– Bei 23 oder 25 Kindern bildet sich ein Trio; das dritte Kind fragt und zeigt mit.",
   "sachanalyse": "Was Präsentationen leisten\n– Beim Vorstellen von Werken werden sie betrachtet und mitteilbar, zwischen Gestalter und Betrachter entsteht ein Austausch, der Toleranz und Akzeptanz fordert [[sks 76]]\n– Auch konstruktive Kritik soll geäußert werden [[sks 76]]\n– Präsentationen ermöglichen, den Arbeitsprozess und die getroffenen Entscheidungen zu reflektieren [[sks 76]]\n– Sie helfen auch, Unterschiede zwischen den Arbeitsergebnissen zu erkennen und zu benennen [[sks 76]]\n– Der Anspruch an die Sprache ist dabei hoch [[sks 76]]\n– In einer Forscherkonferenz berichten Kinder von Ergebnissen und verwenden nach und nach die Fachsprache [[sks 76]]\nRollen und Rückmeldung\n– Ein Zeigerkind zeigt während des Sprechens auf das, was beschrieben wird; Sprecher und Hörer haben eigene Auftragskarten [[sks 77]]\n– In einer Tipp-Kiste sammeln Kinder wertschätzende Tipps zur Weiterarbeit, etwa Ich habe eine Idee für dich [[sks 77]]\n– Ein Werk erhöht in die Mitte zu stellen, lenkt die Aufmerksamkeit darauf [[sks 77]]\nSprechdruck senken\n– Bei Stottern kann in Zweier- oder Kleingruppen geübt oder ein Text aufgenommen und abgespielt werden [[sks 82]]",
   "lernvoraussetzungen": "Die Kinder haben schon etwas vor einer kleinen Gruppe erzählt oder erklärt und können mit Schere und Klebeband umgehen. Auf Nachfragen frei zu antworten ist für viele neu.",
   "lv": {
@@ -394,7 +432,209 @@
    "Die Schülerinnen und Schüler können mit dem Zeigefahrplan zusammenhängend und mit Namen für die Teile ihre Erfindung erklären.",
    "Die Schülerinnen und Schüler können bei Fragen der Besucher passend zur Frage ihre Erklärung anpassen.",
    "Die Schülerinnen und Schüler können nach der ersten Vorführung gezielt eine Stelle ihres Vortrags verbessern."
-  ]
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Werbung in einem Satz",
+   "min": 7,
+   "soz": [
+    "pa"
+   ],
+   "ort": "Tischgruppen",
+   "methoden": [
+    "Präsentation"
+   ],
+   "tz": [
+    2
+   ],
+   "lehrer": "Sagt: „Eine Zeitung hat nur Platz für einen Satz. Sagt, für wen eure Erfindung ist und was sie kann.“\nLässt drei Paare ihren Satz sagen und fragt die anderen: „Weiß man jetzt, ob man sie braucht?“",
+   "kinder": "Probieren Sätze, zum Beispiel: „Der Socken-Finder hilft allen, die morgens suchen, denn er piept am verlorenen Socken.“\nStreichen Wörter, bis ein Satz bleibt.",
+   "medien": [],
+   "kommentar": "Lohnt sich, wenn die Messe früher endet. Das Kürzen zwingt zur Entscheidung, was an der Erklärung das Wichtigste ist, und zum Denken an die Zuhörer."
+  },
+  "vorher": [
+   {
+    "t": "Eltern um saubere Verpackungen, Papprollen und Deckel bitten",
+    "tage": 14
+   },
+   {
+    "t": "12 Materialschalen packen, Klebepunkte mit 1, 2, 3 beschriften",
+    "tage": 1
+   },
+   {
+    "t": "Karten drucken und schneiden, Kirschentkerner besorgen und die Erklärung proben",
+    "tage": 1
+   },
+   {
+    "t": "Zielscheibe mit zwei Feldern zeichnen, sechs Stände planen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Satzanfänge",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "basis",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Unser Problem ist …",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Das ist … . Es …",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Damit kann man …",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Zeigerkarte",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "basis",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Ich zeige 1, 2, 3.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Ich warte, bis alle schauen.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Bei einer Frage zeige ich das Teil.",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Profikarte",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "erw",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Erkläre es für ein Kind aus Klasse 1.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Weißt du es nicht: „Gute Frage. Ich denke, …, weil …“",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Fragekarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Wie funktioniert …?",
+      "r": "",
+      "bild": "zeichen:fragen"
+     },
+     {
+      "v": "Was passiert, wenn …?",
+      "r": "",
+      "bild": "zeichen:fragen"
+     },
+     {
+      "v": "Für wen ist das gedacht?",
+      "r": "",
+      "bild": "zeichen:fragen"
+     }
+    ]
+   },
+   {
+    "id": "k5",
+    "name": "Ideenliste",
+    "art": "text",
+    "text": "Ideen für Erfindungen\nHausaufgaben-Wecker\nSocken-Finder\nRegenschirm für den Ranzen\nPausenbrot-Wächter\nStift-Aufheb-Arm\nAufräum-Roboter\nOder eine eigene Idee"
+   },
+   {
+    "id": "k6",
+    "name": "Erklärung des Küchengeräts",
+    "art": "text",
+    "text": "1. Das Problem: In Kirschen stecken Kerne. Beim Backen stören sie.\n2. Die Teile: Das sind die Griffe. Das ist die Mulde für die Kirsche. Das ist der Stift.\n3. Der Nutzen: Ich drücke die Griffe. Der Stift schiebt den Kern hinaus.\n\nBei einem anderen Gerät in denselben drei Schritten erklären."
+   },
+   {
+    "id": "k7",
+    "name": "Prüffragen",
+    "art": "text",
+    "text": "Haben sie uns angeschaut?\nHaben sie gezeigt?\nHaben sie die Teile beim Namen genannt?"
+   },
+   {
+    "id": "k8",
+    "name": "Standschilder",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Stand 1",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Stand 2",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Stand 3",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Stand 4",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Stand 5",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Stand 6",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   }
+  ],
+  "dida": {
+   "exemplar": "Die eigene Erfindung steht für jeden Gegenstand, den außer dem Sprecher niemand kennt. Gerade darum muss die Erklärung alles leisten: Problem, Teile und Nutzen. Dieselbe Lage haben die Kinder, wenn sie ein selbst gebautes Modell, einen Versuch oder ein Spiel erklären.",
+   "gegenwart": "Viertklässler erklären Mitschülern Spiele, Bauwerke und Apps und setzen dabei oft voraus, dass der andere sieht, was sie meinen. Sätze mit „das da“ und „dann geht das so“ sind ihnen vertraut und werden hier zum Thema.",
+   "zukunft": "Erklären vor wechselndem Publikum bereitet auf Vorträge mit Rückfragen in der weiterführenden Schule vor. Wer Teile benennt und auf Fragen die Erklärung anpasst, hat auch das Muster für Versuchsberichte und Vorgangsbeschreibungen.",
+   "struktur": "Die Erklärung hat eine feste Folge: Erst das Problem, weil es dem Zuhörer sagt, wozu er hinhören soll, dann die Teile, dann der Nutzen. Das Zeigen verbindet jedes Wort mit einer Stelle am Modell. Eine Nachfrage zeigt, wo diese Verbindung beim Zuhörer noch fehlt.",
+   "zugang": "Ein unbekanntes Küchengerät erzeugt Fragen, ohne dass jemand belehrt wird. Das Bauen aus Verpackungen gibt jedem Paar etwas, auf das es zeigen kann. So beginnt das Sprechen beim Gegenstand und nicht bei einem auswendigen Text.",
+   "reduktion": "Verlangt werden drei Zeigepunkte und die Teile Problem, Aufbau und Nutzen. Ob die Erfindung technisch funktionieren würde, bleibt offen, denn geübt wird das Erklären. Werbesprache und Verkaufstricks gehören nicht dazu. Erklärt wird ehrlich, auch mit „Ich denke“.",
+   "methodik": "Erst Probelauf am Nachbartisch, dann die Messe: Die erste Rückmeldung kommt von Bekannten und ist noch umsetzbar. Sechs Stände mit wandernden Besuchern geben jedem Paar mehrere Versuche, während eine Vorstellungsrunde vor der Klasse jedem nur einen gäbe und eine halbe Stunde Warten bedeutete. Die Bauzeit ist begrenzt, damit das Modell nicht wichtiger wird als die Sprache.",
+   "diff": "Alle bauen, erklären, zeigen, fragen und verbessern eine Stelle. Basis hat Satzanfänge, Zeigerkarte und Namenszettel und darf am kleinen Stand mit einem Satz beginnen. Erweitert hat die Profikarte und unerwartete Fragen. Die Lehrkraft verteilt die Karten in der Bauzeit nach der Antwort auf die Frage „Wie heißt dieses Teil und was macht es?“.",
+   "schwierig": "Ein Paar baut endlos: nach 15 Minuten fragen, auf welche drei Stellen die Punkte kommen. Besucher fragen nur „Geht das wirklich?“: auf die Fragekarten verweisen. Ein Kind will nicht erklären: es zeigt und nennt ein Teil, der Rollentausch wird später angeboten."
+  }
  },
  "blaetter": []
 }

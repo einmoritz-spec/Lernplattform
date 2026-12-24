@@ -6,7 +6,7 @@
  "dauer": 90,
  "funktion": "Erarbeitung",
  "plan": {
-  "grobziel": "Kommas in Aufzählungen beim Schreiben richtig setzen",
+  "grobziel": "Eine Zutatenzeile als Satz verständlich formulieren und die Kommas der Aufzählung setzen",
   "grobMeta": {
    "th": [
     "sach",
@@ -14,8 +14,8 @@
    ],
    "kb": "Schreiben",
    "quelle": {
-    "id": "th10-d-8",
-    "t": "Satzzeichen richtig setzen"
+    "id": "th26-d-10",
+    "t": "Texte verständlich und strukturiert formulieren"
    }
   },
   "grobziel2": "Die Wirkung von Kommas auf die Bedeutung eines Satzes untersuchen",
@@ -52,8 +52,8 @@
      "erw": "mit Wortgruppen wie „zwei kleine Mandarinen“ und ohne vorheriges Legen"
     },
     "quelle": {
-     "id": "th10-d-8",
-     "t": "Satzzeichen richtig setzen"
+     "id": "th26-d-10",
+     "t": "Texte verständlich und strukturiert formulieren"
     }
    },
    {
@@ -142,6 +142,11 @@
      {
       "typ": "frei",
       "name": "zwei große Zettel"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Einkaufszettel"
      }
     ],
     "kommentar": "Die beiden Zettel unterscheiden sich sichtbar nur an einer Stelle. So wird das Komma als Träger von Bedeutung erlebt.",
@@ -173,6 +178,16 @@
      {
       "typ": "frei",
       "name": "Tafel, Magnete"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Wortkarten und Kommakarten für die Tafel"
+     },
+     {
+      "typ": "karten",
+      "ref": "k7",
+      "name": "Tafelbild und Lösungen"
      }
     ],
     "kommentar": "Die Aufzählung wandert von der Liste in den Satz. Komma und „und“ übernehmen sichtbar die Aufgabe der Zeilenumbrüche.",
@@ -207,6 +222,21 @@
       "typ": "werkz",
       "ref": "timer",
       "name": "Timer"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Zutatenkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Karte Satzanfang"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Wortgruppen und Bindewörter"
      }
     ],
     "kommentar": "Legen vor dem Schreiben erlaubt Probieren. Die vier Kommakarten sind absichtlich eine zu viel, so muss entschieden werden.",
@@ -219,6 +249,16 @@
      "Fertig, wenn Satz im Blatt und auf dem Streifen steht.",
      "Ein Kind liest den Satz, die anderen heben bei jeder Zutat einen Finger.",
      "Zutatenzeile (Blatt Aufgabe 1)"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Zutaten- und Kommakarten legen, die „und“-Karte vor die letzte Zutat schieben, dann ins Blatt schreiben."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Wortgruppen wie „zwei kleine Mandarinen“ verwenden und den Satz ohne vorheriges Legen schreiben, dann mit den Karten prüfen."
+     }
     ]
    },
    {
@@ -235,8 +275,8 @@
      2,
      3
     ],
-    "lehrer": "Lässt die Streifen tauschen: Gruppe 1 mit 2, 3 mit 4, 5 mit 6.\nSagt: „Holt am Buffet nur, was auf dem Streifen steht. Zählt vorher die Zutaten.“\nLässt die Autorengruppe die Lieferung prüfen: „Ist alles da? Ist etwas zu viel?“",
-    "kinder": "Lesen den fremden Satz, zählen an den Fingern und holen die Zutaten auf einem Tablett.\nPrüfer vergleichen: Komma für Komma.\nDie Autorengruppe liest ihren Satz und hakt ab; bei Unklarheit verbessert sie das Zeichen.",
+    "lehrer": "Lässt die Streifen tauschen: Gruppe 1 mit 2, 3 mit 4, 5 mit 6.\nSagt: „Holt am Buffet nur, was auf dem Streifen steht. Zählt vorher die Zutaten. Bringt das Tablett zu den Autoren.“\nLässt die Autorengruppe die Lieferung prüfen: „Ist alles da? Ist etwas zu viel?“",
+    "kinder": "Lesen den fremden Satz, zählen an den Fingern und stellen die Zutaten auf ein Tablett.\nBringen das Tablett der Autorengruppe.\nDie Autoren vergleichen Komma für Komma, lesen ihren Satz und haken ab. Bei Unklarheit verbessern sie das Zeichen.",
     "medien": [
      {
       "typ": "frei",
@@ -249,10 +289,25 @@
      {
       "typ": "frei",
       "name": "Zutatenstreifen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k6",
+      "name": "Höchstmengen für das Buffet"
      }
     ],
     "kommentar": "Eine andere Gruppe als Leser zeigt ohne Lehrkorrektur, ob die Zeichen verständlich sind.",
-    "kommentarAp": "Bewegung und ein kurzer Auftrag lockern auf. Lieferfehler werden gemeinsam und freundlich geklärt."
+    "kommentarAp": "Bewegung und ein kurzer Auftrag lockern auf. Lieferfehler werden gemeinsam und freundlich geklärt.",
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Als Einkäufer zu jeder Zutat einen Finger heben und holen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Als Prüfer die Kommas laut mit dem Tablett vergleichen und bei Streit erklären, was die Zeile sagt."
+     }
+    ]
    },
    {
     "phase": "Zubereitung: Unser Quark",
@@ -267,7 +322,7 @@
     "tz": [
      3
     ],
-    "lehrer": "Lässt alle Hände waschen, das Obst abspülen, Tische abwischen, Haare zurückbinden.\nZeigt den Tunnelgriff beim Schneiden.\nVerteilt Ämter: Quarkrührer, zwei Schneider, Zutatenleser.\nGeht herum und achtet auf Messer, Allergien und darauf, dass nichts doppelt gelöffelt wird.",
+    "lehrer": "Lässt alle Hände waschen, Obst abspülen, Tische abwischen, lange Haare zurückbinden.\nZeigt den Krallengriff beim Schneiden.\nVerteilt die Ämter: Zutatenleser, Quarkrührer, zwei Schneider.\nGeht herum und achtet auf Messer, Allergien und darauf, dass nur mit sauberen Löffeln probiert wird.",
     "kinder": "Zutatenleser liest die Zeile vor, die anderen geben nur Genanntes dazu.\nSchneider schälen Banane und Mandarine, schneiden Birne mit Kinderküchenmessern.\nQuarkrührer verrührt Quark mit Milch oder Saft.\nVerteilen in vier Schälchen, räumen und wischen auf.",
     "medien": [
      {
@@ -295,7 +350,7 @@
      2,
      4
     ],
-    "lehrer": "Lässt probieren und dabei die Zutatenzeile prüfen: „Hat alles im Quark ein Wort im Satz?“\nVerweist auf die Aufgaben 2 bis 4 im Blatt.\nLiest für Aufgabe 2 den ersten Satz vor, mit deutlicher Pause.\nLegt nach zehn Minuten die Lösung zum Vergleichen aus.",
+    "lehrer": "Lässt probieren und dabei die Zutatenzeile prüfen: „Hat alles im Quark ein Wort im Satz?“\nVerweist auf die Aufgaben 2 bis 4 im Blatt.\nSagt zu Aufgabe 2: „Zählt, was getrennt aufgezählt ist.“\nLegt nach zehn Minuten die Lösung zum Vergleichen aus.",
     "kinder": "Essen und vergleichen Zeile und Schüssel.\nSchreiben zu jedem Einkauf die Zahl der Dinge.\nSetzen Kommas in zwei Sätzen.\nErweitert schreibt einen Satz mit „aber“ oder „sondern“.\nVergleichen mit der Lösung und verbessern mit Farbe.",
     "medien": [
      {
@@ -310,6 +365,11 @@
       "typ": "werkz",
       "ref": "laut",
       "name": "Lautstärke-Anzeige"
+     },
+     {
+      "typ": "karten",
+      "ref": "k7",
+      "name": "Tafelbild und Lösungen"
      }
     ],
     "kommentar": "Nach dem Handeln folgt die Übertragung auf neue Sätze. Die Lösung gibt sofort Rückmeldung.",
@@ -345,14 +405,19 @@
      {
       "typ": "frei",
       "name": "die beiden Einkaufszettel"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Einkaufszettel"
      }
     ],
     "kommentar": "Die Rückkehr zum Anfang zeigt den Lernzuwachs an derselben Frage.",
     "kommentarAp": "Eigene Erlebnisse aus Küche und Einkauf zählen. Die Daumenprobe ist freundlich und schnell."
    }
   ],
-  "material": "Einstieg: 1 Apfel, 1 Flasche Orangensaft, 1 Flasche Apfelsaft, 1 Becher Quark, 1 Korb, 2 große Zettel\nTafel: große Wortkarten Banane, Birne, Zimt; 3 große Kommakarten; 1 „und“-Karte\nJe Gruppe (6): 8 Zutatenkarten (Quark, Milch, eine Banane, eine Birne, eine Mandarine, Apfelsaft, Haferflocken, Zimt), 4 Kommakarten, 1 „und“-Karte, 1 Karte „Für unseren Quark brauchen wir“, 1 Papierstreifen\nZusätzlich für Erweitert je Gruppe: Karten „eine reife Banane“, „zwei kleine Mandarinen“, „drei Löffel Haferflocken“, „aber“, „sondern“\nBuffet: 6 Becher Quark (je 250 g), 1 l Milch, 6 Bananen, 6 Birnen, 12 Mandarinen, 1 l Apfelsaft, 500 g Haferflocken, Zimt\nJe Gruppe: Tablett, Schüssel, 2 Brettchen, 2 Kinderküchenmesser, Löffel, 4 Schälchen, 4 Probierlöffel, Lappen, 3 kleine Becher für Milch, Apfelsaft und Haferflocken\nJe Kind: Blatt „Mein Küchenzettel“; Lösungsblatt 2-mal; Werkzeuge der App: Timer, Lautstärke-Anzeige",
-  "notizen": "Didaktischer Schwerpunkt\n– Eine Einsicht: Das Komma trennt die Glieder einer Aufzählung, vor „und“ und „oder“ steht dort keines, und es verändert, was eingekauft wird.\n– Das Komma wird nicht mit Atempausen begründet, sondern damit, welche Dinge einzeln aufgezählt werden.\n\nTafelbild\n– Apfel, Saft, Quark: 3 Dinge. Apfelsaft, Quark: 2 Dinge.\n– Wir brauchen Banane, Birne und Zimt.\n– Regel: In einer Aufzählung steht zwischen den Dingen ein Komma. Vor „und“ und „oder“ steht dort keines. Vor „aber“ und „sondern“ steht ein Komma.\n\nLösungen zum Blatt\n– Aufgabe 1: frei, zum Beispiel „Für unseren Quark brauchen wir Quark, Milch, eine Banane, Zimt und Haferflocken.“\n– Aufgabe 2: 3, 2, 4, 2.\n– Aufgabe 3: „Mila wäscht, schält und schneidet die Birne.“ „In die Schüssel kommen Quark, Milch, Banane und Zimt.“\n– Aufgabe 4: zum Beispiel „Ich mag Birne, aber keine Mandarine.“\n\nRegeln für den Einkauf\n– Nur Genanntes holen. Höchstmengen je Gruppe: 1 Becher Quark, 3 Löffel Milch, 1 Banane, 1 Birne, 2 Mandarinen, 3 Löffel Saft, 4 Löffel Haferflocken, 1 Prise Zimt.\n\nÄmter\n– Zutatenleser, Quarkrührer, Schneider 1, Schneider 2. Bei drei Kindern liest der Rührer auch vor, bei fünf gibt es ein Amt „Tisch und Ordnung“.\n\nDifferenzierung\n– Basis: Wort- und Kommakarten legen, „und“ vor die letzte Zutat schieben, Amt Einkäufer mit Fingerzählen, Blatt Aufgaben 1 bis 3.\n– Erweitert: Wortgruppen bilden, als Prüfer die Kommas vergleichen, Aufgabe 4 mit „aber“ oder „sondern“.\n– Sprache: Zutaten mit dem echten Gegenstand benennen, auch in anderen Sprachen möglich.\n\nWenn die Zeit knapp wird\n– Obst vorher waschen und die Birnen vorschneiden; Aufgabe 4 und Teile von Aufgabe 3 als Nacharbeit.\n\nSicherheit\n– Vorher Allergien und Unverträglichkeiten (Milch, Gluten, Obst) bei den Eltern erfragen; für betroffene Kinder Ersatz bereitstellen.\n– Hände und Obst waschen, saubere Geräte, Quark gekühlt lagern und am selben Tag verzehren.\n– Messer nur im Sitzen mit Tunnelgriff, nie damit umhergehen.\n– Probieren nur mit dem eigenen Löffel.",
+  "material": "Einstieg: 1 Apfel, 1 Flasche Orangensaft, 1 Flasche Apfelsaft, 1 Becher Quark, 1 Korb\nBuffet: 6 Becher Quark (je 250 g), 1 l Milch, 6 Bananen, 6 Birnen, 12 Mandarinen, 1 l Apfelsaft, 500 g Haferflocken, Zimt\nJe Gruppe (6): Tablett, Schüssel, 2 Brettchen, 2 Kinderküchenmesser, Löffel, 4 Schälchen, 4 Probierlöffel, Lappen, 3 kleine Becher\nJe Kind: Blatt „Mein Küchenzettel“; 2 Lösungsblätter; Timer und Lautstärke-Anzeige der App",
+  "notizen": "Plan B\n– Zeit knapp: Obst vorher waschen und Birnen vorschneiden; Aufgabe 4 und Teile von Aufgabe 3 als Nacharbeit.\n– Keine Zubereitung möglich: Die Tabletts werden nur gepackt und geprüft.\nErwartete Ergebnisse\n– Lösungen stehen auf der Lösungskarte.\n– Das Komma wird nicht mit Atempausen begründet, sondern damit, was einzeln aufgezählt wird.\nOrganisation\n– Ämter: Zutatenleser, Quarkrührer, Schneider 1 und 2. Bei drei Kindern liest der Rührer vor, bei fünf gibt es „Tisch und Ordnung“.\n– Nur Genanntes holen, Höchstmengen auf der Buffetkarte.\nSicherheit\n– Für Kinder mit Allergien Ersatz bereitstellen.\n– Hände und Obst waschen, Quark am selben Tag verzehren.\n– Messer nur im Sitzen, Fingerkuppen einrollen, nie damit umhergehen.\n– Jedes Kind probiert nur mit dem eigenen Löffel.",
   "sachanalyse": "Kommas in Aufzählungen\n– Das Komma trennt gleichrangige Glieder einer Aufzählung, sind sie durch „und“ oder „oder“ verbunden, steht keines [[rdrreg]]\n– Vor aber, doch, jedoch und sondern steht ein Komma [[rdrreg]]\n– Die aufgezählten Wörter werden zuerst untereinander als Liste und dann nebeneinander mit Komma oder und geschrieben [[betzdroll20 133]]\n– In der Grundschule sind unter anderem Kommas bei Aufzählungen wichtig [[hgr 11]]\nWarum das Komma zählt\n– Ein gesetztes oder fehlendes Komma kann ändern, was Lesende verstehen [[betzdroll20 137]]\n– Das Komma zeigt, welche Wörter zu welchem Verb gehören [[betzdroll20 136]]\n– Wo ein Komma steht, ergibt sich aus dem Bau des Satzes und nicht aus Atempausen [[betzdroll20 125]]\nWie Kinder Kommas lernen\n– Das Aufzählungskomma fällt leichter und ist nach einer Studie bis Klasse 6 weitgehend erworben [[betzdroll20 121–122]]\n– Kommas setzen Kinder in eigenen Texten etwa ab Klasse 3 [[sappok]]",
   "lernvoraussetzungen": "Die Kinder schreiben einfache Sätze mit Punkt und kennen Wörter für Obst und Küchengeräte. Sie haben Kommas in Büchern gesehen, setzen sie aber noch selten. Arbeiten mit einfachen Küchengeräten ist eingeführt oder wird angeleitet.",
   "lv": {
@@ -414,7 +479,247 @@
    "Die Schülerinnen und Schüler können an zwei Einkaufszetteln anschaulich erklären, wie ein Komma verändert, was eingekauft wird.",
    "Die Schülerinnen und Schüler können nach der Zutatenzeile einer anderen Gruppe genau die genannten Zutaten bereitstellen.",
    "Die Schülerinnen und Schüler können mit eigenen Sätzen verständlich die Regel für Kommas in Aufzählungen formulieren."
-  ]
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Einkaufszettel",
+    "art": "karten",
+    "gr": "streifen",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Apfel, Saft, Quark",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Apfelsaft, Quark",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Wortkarten und Kommakarten für die Tafel",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Banane",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Birne",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Zimt",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": ",",
+      "r": "",
+      "bild": "",
+      "n": 3
+     },
+     {
+      "v": "und",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Zutatenkarten",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Quark",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Milch",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "eine Banane",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "eine Birne",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "eine Mandarine",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Apfelsaft",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Haferflocken",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Zimt",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "und",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='34' cy='30' r='9' fill='black'/><path d='M42 30q2 18-16 28' stroke-width='7'/></svg>",
+      "n": 4
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Karte Satzanfang",
+    "art": "karten",
+    "gr": "streifen",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Für unseren Quark brauchen wir",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k5",
+    "name": "Wortgruppen und Bindewörter",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "erw",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "eine reife Banane",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "zwei kleine Mandarinen",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "drei Löffel Haferflocken",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "aber",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "sondern",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k6",
+    "name": "Höchstmengen für das Buffet",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Je Gruppe höchstens:\n1 Becher Quark, 3 Löffel Milch,\n1 Banane, 1 Birne, 2 Mandarinen,\n3 Löffel Apfelsaft,\n4 Löffel Haferflocken,\n1 Prise Zimt",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k7",
+    "name": "Tafelbild und Lösungen",
+    "art": "text",
+    "text": "Apfel, Saft, Quark: 3 Dinge. Apfelsaft, Quark: 2 Dinge.\nWir brauchen Banane, Birne und Zimt.\nWir nehmen keine Nuss, sondern Zimt.\n\nRegel:\nIn einer Aufzählung steht zwischen den Dingen ein Komma.\nVor „und“ und „oder“ steht dort keines.\nVor „aber“ und „sondern“ steht ein Komma.\n\nLösungen zum Blatt\n1: frei, zum Beispiel: Für unseren Quark brauchen wir Quark, Milch, eine Banane, Zimt und Haferflocken.\n2: 3, 2, 4, 2\n3: Mila wäscht, schält und schneidet die Birne.\nIn die Schüssel kommen Quark, Milch, Banane und Zimt.\n4: zum Beispiel: Ich mag Birne, aber keine Mandarine."
+   }
+  ],
+  "vorher": [
+   {
+    "t": "Bei den Eltern Allergien und Unverträglichkeiten (Milch, Gluten, Obst) erfragen",
+    "tage": 14
+   },
+   {
+    "t": "Karten und Streifen drucken und schneiden, je Gruppe in einen Umschlag stecken",
+    "tage": 3
+   },
+   {
+    "t": "Quark, Milch, Obst, Apfelsaft, Haferflocken und Zimt einkaufen, Orangensaft für den Einstieg mitnehmen",
+    "tage": 1
+   },
+   {
+    "t": "Buffet aufbauen, Quark gekühlt lassen bis zur Zubereitung",
+    "tage": 0
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Der Zettel-Trick",
+   "min": 8,
+   "soz": [
+    "ga"
+   ],
+   "ort": "Tischgruppen",
+   "methoden": [
+    "Lernspiel",
+    "Aufgaben bearbeiten"
+   ],
+   "tz": [
+    2,
+    4
+   ],
+   "lehrer": "Schreibt an die Tafel: „Butter Brot Milch Reis“.\nSagt: „Setzt Kommas oder schreibt Wörter zusammen. Wie viele verschiedene Einkäufe könnt ihr bauen? Sagt zu jedem, wie viele Dinge im Korb liegen.“",
+   "kinder": "Schreiben zum Beispiel: „Butter, Brot, Milch, Reis“ (4 Dinge), „Butterbrot, Milch, Reis“ (3), „Butterbrot, Milchreis“ (2).\nZeichnen oder nennen den Korb und vergleichen.",
+   "medien": [],
+   "kommentar": "Die Kinder verändern selbst die Zeichen und erleben die Folge für den Einkauf. Lohnt sich für Gruppen, die vor dem Ende mit dem Blatt fertig sind.",
+   "kommentarAp": "Ein offenes Knobeln mit sofort sichtbarem Ergebnis, bei dem jede Idee zählt."
+  },
+  "dida": {
+   "exemplar": "Die Aufzählung ist der häufigste Kommafall in Kindertexten und der durchsichtigste. An ihr erleben die Kinder, dass ein Komma Wörter voneinander trennt und damit die Bedeutung bestimmt, was für alle weiteren Kommas gilt.",
+   "gegenwart": "Einkaufszettel, Wunschlisten und Rezepte kennen die Kinder von zu Hause. Beim Schreiben eigener Sätze müssen sie nun selbst entscheiden, wie sie mehrere Dinge trennen. Beim Kochen zählt sofort, ob ein Leser die Zeile richtig versteht.",
+   "zukunft": "Das Komma als Trennzeichen zwischen gleichrangigen Teilen wird später auf Wortgruppen und Sätze ausgedehnt. Die Gegenüberstellung mit „aber“ und „sondern“ bereitet die Kommas zwischen Satzteilen vor.",
+   "struktur": "Liste und Satz enthalten dieselben Dinge. Die Zeilenumbrüche der Liste werden im Satz zu Kommas, nur vor dem letzten Ding übernimmt „und“ die Trennung. Fehlt das Zeichen und rücken Wörter zusammen, entsteht ein neues Ding.",
+   "zugang": "Zwei Zettel mit fast gleichen Buchstaben füllen den Korb verschieden. Der sichtbare Unterschied im Korb macht das kleine Zeichen wichtig, noch ehe über Regeln gesprochen wird.",
+   "reduktion": "Behandelt werden Aufzählungen mit Wörtern und kurzen Wortgruppen sowie „aber“ und „sondern“. Satzreihen, Nebensätze und Anreden fehlen. „Vor und steht kein Komma“ wird ausdrücklich nur für die Aufzählung gesagt, weil es an anderer Stelle nicht immer stimmt.",
+   "methodik": "Die Zutatenzeile wird von einer fremden Gruppe wortwörtlich ausgeführt, die Rückmeldung kommt also vom Tablett und nicht vom Rotstift. Gelegt wird vor dem Schreiben, damit Kommas versetzt werden können. Die Übungssätze folgen erst nach dem Kochen und zeigen, ob die Regel ohne die Gegenstände trägt.",
+   "diff": "Alle schreiben die Zeile, kaufen ein, kochen und prüfen die Sätze. Basis: Karten legen, Finger zählen, Aufgaben 1 bis 3. Erweitert: Wortgruppen, Prüferamt, Aufgabe 4. Die Lehrkraft gibt die Wortgruppenkarten aus, wenn die erste Zeile ohne Fehler gelegt ist.",
+   "schwierig": "Ein Komma vor „und“ wird gesetzt: die vierte Kommakarte zurücklegen lassen und erklären. „eine Banane“ wird zu zwei Dingen getrennt: fragen, was man in der Hand hält. Beim Kochen rückt die Sprache in den Hintergrund: Der Zutatenleser liest die Zeile laut vor, bevor etwas in die Schüssel kommt."
+  }
  },
  "blaetter": [
   {
@@ -423,7 +728,8 @@
    "s": {
     "titel": "Mein Küchenzettel",
     "groesse": 13,
-    "lin": "4"
+    "lin": "4",
+    "klasse": "3"
    },
    "bs": [
     {

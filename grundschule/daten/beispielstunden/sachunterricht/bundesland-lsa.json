@@ -6,15 +6,15 @@
  "dauer": 90,
  "funktion": "Erarbeitung",
  "plan": {
-  "grobziel": "Auffällige Aspekte der Naturraumgliederung Sachsen-Anhalts herausstellen und dabei grundlegende geographische Darstellungsmittel nutzen",
+  "grobziel": "Mit Kompass und Himmelsrichtungen die Lage von Städten, Flüssen und Landschaften Sachsen-Anhalts auf Karte und Bodenkarte bestimmen und beschreiben",
   "grobMeta": {
    "th": [
     "sach",
     "methode"
    ],
    "quelle": {
-    "id": "lsa-s34-bundesland",
-    "t": "auffällige Aspekte der Naturraumgliederung Sachsen-Anhalts herausstellen und dabei grundlegende geographische Darstellungsmittel nutzen"
+    "id": "th26-s-17",
+    "t": "Himmelsrichtungen mit Hilfe von analogen (z. B. Kompass) und/oder digitalen Hilfsmitteln bestimmen und zur Orientierung im Raum nutzen"
    }
   },
   "kinderziel": "Heute bauen wir eine Landkarte von Sachsen-Anhalt und sagen, was wo liegt.",
@@ -98,7 +98,7 @@
   "phasen": [
    {
     "phase": "Einstieg",
-    "min": 12,
+    "min": 10,
     "soz": [
      "kl"
     ],
@@ -110,23 +110,19 @@
     "tz": [
      4
     ],
-    "lehrer": "Hängt einen großen Umriss von Sachsen-Anhalt auf, nur mit Elbe, Saale und dem Punkt für Magdeburg, und wartet.\nFragt: „Welchen Ort in unserem Land kennst du? Wo liegt er, was meinst du?“\nJedes Kind klebt einen Punkt und nennt den Ort. Schreibt den Namen daneben, ohne zu berichtigen.\nSchreibt die Forscherfrage an: Was liegt wo in unserem Land?",
-    "kinder": "Nennen Orte, die sie von zu Hause, von Verwandten oder Ausflügen kennen, zum Beispiel „Halle, da wohnt meine Tante“.\nKleben ihren Punkt an die vermutete Stelle und sagen, warum sie dort kleben.",
+    "lehrer": "Hängt das Plakat mit dem Umriss auf, nur mit Elbe, Saale und dem Punkt für Magdeburg, und wartet.\nFragt: „Welchen Ort in unserem Land kennst du? Wo liegt er, was meinst du?“\nJedes Kind klebt einen Punkt mit seinen Anfangsbuchstaben und nennt den Ort. Schreibt den Ortsnamen daneben, ohne zu berichtigen.\nSchreibt Forscherfrage und Ziel an: „Heute bauen wir eine Landkarte und finden heraus, was wo liegt.“",
+    "kinder": "Nennen Orte, die sie von zu Hause, von Verwandten oder Ausflügen kennen, zum Beispiel „Halle, da wohnt meine Tante“.\nKleben ihren Punkt an die vermutete Stelle und sagen kurz, warum dort.\nSprechen die Forscherfrage nach.",
     "medien": [
      {
       "typ": "frei",
-      "name": "Plakat mit Umriss, Elbe, Saale und Punkt für Magdeburg"
-     },
-     {
-      "typ": "frei",
-      "name": "Klebepunkte und Filzstift"
+      "name": "Plakat mit Umriss, Elbe, Saale und Punkt für Magdeburg, 24 Klebepunkte, Filzstift"
      }
     ],
-    "kommentar": "Die Orte der Kinder sind der Anfang des Lernens: Sie kennen einzelne Orte, aber oft nicht, wie diese zueinander liegen [[adaerde18 224]]. Die Punkte bleiben bewusst unkorrigiert, damit die Kinder sie am Ende selbst prüfen."
+    "kommentar": "Die Orte der Kinder sind der Anfang des Lernens: Sie kennen einzelne Orte, aber nicht, wie diese zueinander liegen [[adaerde18 224]]. Die Punkte bleiben bewusst unkorrigiert, damit die Kinder sie am Ende selbst prüfen."
    },
    {
     "phase": "Hinführung",
-    "min": 10,
+    "min": 12,
     "soz": [
      "kl"
     ],
@@ -138,19 +134,15 @@
     "tz": [
      3
     ],
-    "lehrer": "Legt eine Windrose in die Mitte und zeigt die vier Richtungen am Raum: „Wo ist in unserem Zimmer Norden auf der Karte?“\nLegt mit einem Seil den Umriss des Landes auf den Boden und mit blauem Band Elbe und Saale.\nLässt ein Kind den Lauf der Saale mit dem Finger bis zur Elbe verfolgen und fragt: „In welche Richtung fließt das Wasser?“",
-    "kinder": "Zeigen N, O, S und W und merken sich „oben auf der Karte ist Norden“.\nVerfolgen Saale und Elbe mit dem Finger: Die Saale fließt von Süden nach Norden in die Elbe, die Elbe weiter nach Norden.",
+    "lehrer": "Legt den Kompass in die Mitte und fragt: „Wo ist in unserem Zimmer Norden?“ Lässt ein Kind ablesen und legt die Windrose danach aus.\nLegt mit einem Seil den Umriss des Landes so auf den Boden, dass Norden nach Norden zeigt, dazu blaues Band für Elbe und Saale.\nLässt ein Kind die Saale mit dem Finger bis zur Elbe verfolgen: „In welche Richtung fließt das Wasser?“",
+    "kinder": "Lesen den Kompass ab und zeigen Norden, Osten, Süden und Westen.\nMerken sich: Auf der Karte ist Norden oben.\nVerfolgen Saale und Elbe: Die Saale fließt nach Norden in die Elbe, die Elbe weiter nach Norden.",
     "medien": [
      {
       "typ": "frei",
-      "name": "Windrose aus Karton"
-     },
-     {
-      "typ": "frei",
-      "name": "langes Seil und blaues Band für die Bodenkarte"
+      "name": "1 Kompass, Windrose aus Karton, langes Seil und blaues Band"
      }
     ],
-    "kommentar": "Manche Kinder denken, Flüsse fließen vom Meer ins Land. Am Band lässt sich der Weg des Wassers verfolgen [[schubert18 150]]. Die Himmelsrichtungen werden vor der Gruppenarbeit gesichert, weil jede Expertengruppe sie braucht."
+    "kommentar": "Der Kompass macht aus „oben auf der Karte“ eine Richtung im Raum, und die Bodenkarte liegt richtig herum. Am Band lässt sich zugleich der Weg des Wassers verfolgen, weil manche Kinder meinen, Flüsse flössen vom Meer ins Land [[schubert18 150]]."
    },
    {
     "phase": "Erarbeitung",
@@ -166,12 +158,13 @@
      2,
      3
     ],
-    "lehrer": "Teilt Stammgruppen zu vier Kindern ein und gibt jedem Kind eine der vier Karten: Norden, Mitte, Westen, Süden und Osten.\nErklärt den Ablauf: erst mit den Kindern der gleichen Karte lesen und ein Zeichen wählen, dann in der Stammgruppe berichten.\nUnterstützt mit Fragen: „Wo liegt eure Landschaft? Was gibt es dort?“",
+    "lehrer": "Teilt sechs Stammgruppen zu vier Kindern ein und gibt jedem Kind eine der vier Karten: Norden, Mitte, Westen, Süden und Osten.\nErklärt den Ablauf: erst 12 Minuten mit den Kindern der gleichen Karte lesen und ein Zeichen malen, dann in der Stammgruppe berichten.\nFragt an den Tischen: „Wo liegt eure Landschaft? Was gibt es dort?“",
     "kinder": "Lesen ihre Karte in der Expertengruppe, unterstreichen die Himmelsrichtung und malen ein Zeichen, zum Beispiel Ähre, Berg oder Trauben.\nStellen ihre Landschaft in der Stammgruppe vor, die anderen fragen nach.",
     "medien": [
      {
-      "typ": "blatt",
-      "ref": "b2"
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Vier Landschaftskarten"
      },
      {
       "typ": "werkz",
@@ -180,11 +173,7 @@
      },
      {
       "typ": "frei",
-      "name": "Atlas oder Wandkarte zum Nachschlagen"
-     },
-     {
-      "typ": "frei",
-      "name": "kleine Zeichenkarten und Stifte"
+      "name": "Atlas oder Wandkarte, 24 kleine Zeichenkarten und Stifte"
      }
     ],
     "kommentar": "Vier kurze Texte verteilen die Lesearbeit, jedes Kind wird für seine Gruppe gebraucht. Das selbst gewählte Zeichen verdichtet den Text zu einem Merkmal der Landschaft.",
@@ -195,7 +184,17 @@
      "Satzmuster an der Tafel, Atlas, Windrose",
      "Fertig, wenn jedes Kind seine Landschaft vorgestellt hat.",
      "Die Stammgruppe nennt zu jeder Landschaft Richtung und Merkmal.",
-     "Landschaftskarten (Blatt, auseinandergeschnitten) und Zeichenkarte"
+     "Landschaftskarte und Zeichenkarte"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Liest die Karte mit Partnerhilfe, unterstreicht die Himmelsrichtung und berichtet mit dem Satzmuster „Meine Landschaft liegt im … Dort gibt es …“."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Sucht die Landschaft zusätzlich im Atlas, berichtet frei und stellt der Stammgruppe eine Frage dazu."
+     }
     ]
    },
    {
@@ -216,7 +215,7 @@
     "medien": [
      {
       "typ": "frei",
-      "name": "Windrose an der Wand"
+      "name": "Windrose am Boden"
      }
     ],
     "kommentar": "Die Richtungen werden mit dem Körper wiederholt, bevor sie an der Karte gebraucht werden. Nach der langen Lesephase tut die Bewegung gut."
@@ -236,12 +235,18 @@
      2,
      3
     ],
-    "lehrer": "Bittet aus jeder Expertengruppe ein Kind, das Zeichen auf die Bodenkarte zu legen und die Lage in einem Satz zu nennen.\nSetzt die Städte dazu: „Wo liegt Halle? Wo der Brocken?“\nKlärt: Landeshauptstadt ist Magdeburg, Halle ist fast so groß, aber nicht die Hauptstadt.",
+    "lehrer": "Bittet aus jeder Expertengruppe ein Kind, das Zeichen auf die Bodenkarte zu legen und die Lage in einem Satz zu nennen.\nLässt dann die Namensschilder legen: „Wo liegt Halle? Wo der Brocken?“\nKlärt: Landeshauptstadt ist Magdeburg. Halle ist fast so groß, aber nicht die Hauptstadt.",
     "kinder": "Legen Zeichen und Namensschilder auf die Karte und sagen: „Die Börde liegt in der Mitte. Dort sind die Böden besonders fruchtbar.“\nBerichtigen sich gegenseitig freundlich.",
     "medien": [
      {
-      "typ": "frei",
-      "name": "Bodenkarte mit Zeichen und Namensschildern"
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Namensschilder für die Bodenkarte"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Tafelbild und Lösungen"
      }
     ],
     "kommentar": "Die Karte entsteht sichtbar aus den Beiträgen aller. Die Verwechslung von Halle und Magdeburg wird ausdrücklich angesprochen, weil Halle fast so groß ist wie die Landeshauptstadt [[lsast]]."
@@ -262,12 +267,21 @@
      1,
      3
     ],
-    "lehrer": "Verteilt die stumme Karte. Stellt die Aufgaben mit einem, zwei und drei Sternen vor.\nDeckt die Bodenkarte für schnelle Kinder ab.",
-    "kinder": "Beschriften die Karte, lösen mindestens eine Aufgabe und vergleichen mit dem Nachbarkind.",
+    "lehrer": "Verteilt die stumme Karte und stellt die Aufgaben mit einem, zwei und drei Sternen vor.\nDeckt die Bodenkarte für schnelle Kinder mit einem Tuch ab.\nRuft während der Arbeit Kinder mit benachbarten Orten an die Wandkarte und zeigt ihnen, wo ihr Ort vom Anfang liegt.",
+    "kinder": "Beschriften die Karte, lösen mindestens eine Aufgabe und vergleichen mit dem Nachbarkind.\nSuchen an der Wandkarte ihren Ort und merken sich die Lage zu Magdeburg.",
     "medien": [
      {
       "typ": "blatt",
       "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "Wandkarte oder Atlas von Sachsen-Anhalt"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Tafelbild und Lösungen"
      }
     ],
     "kommentar": "Die Karte auf dem eigenen Blatt zeigt, ob das Kind die Lage wirklich allein überträgt. Die Sternaufgaben führen vom Ablesen zum Weg und zu den Nachbarländern.",
@@ -295,24 +309,20 @@
     "tz": [
      4
     ],
-    "lehrer": "Zeigt das Plakat vom Anfang: „Bleibt dein Punkt, wo er ist, oder verschiebst du ihn? Warum?“\nFragt: „Was liegt wo? Sagt einen Satz mit einer Himmelsrichtung.“\nKündigt an, die Orte in ein paar Wochen noch einmal zu suchen.",
-    "kinder": "Prüfen ihren Punkt, verschieben ihn bei Bedarf und begründen: „Der Ort liegt südlich von Magdeburg, deshalb rutscht mein Punkt nach unten.“",
+    "lehrer": "Zeigt das Plakat vom Anfang: „Bleibt dein Punkt, oder verschiebst du ihn? Warum?“\nLässt die Kinder in kleinen Gruppen ans Plakat und fünf oder sechs ihre Entscheidung begründen.\nFragt: „Was liegt wo? Sagt einen Satz mit einer Himmelsrichtung.“\nKündigt an, die Orte in ein paar Wochen noch einmal zu suchen.",
+    "kinder": "Prüfen ihren Punkt und verschieben ihn bei Bedarf.\nBegründen: „Mein Ort liegt südlich von Magdeburg, deshalb rutscht der Punkt nach unten.“\nWer nicht drankommt, sagt den Grund dem Nachbarkind.",
     "medien": [
      {
       "typ": "frei",
-      "name": "Plakat mit den Klebepunkten"
-     },
-     {
-      "typ": "frei",
-      "name": "Bodenkarte"
+      "name": "Plakat mit den Klebepunkten, Bodenkarte"
      }
     ],
     "kommentar": "Der Vergleich mit dem eigenen Punkt macht den Lernzuwachs sichtbar. Lage und Entfernung werden erst durch Wiederholung sicherer, darum wird die Aufgabe später noch einmal gestellt [[adaerde18 224–225]]."
    }
   ],
-  "material": "Plakat mit Umriss von Sachsen-Anhalt, Elbe, Saale und Magdeburg, Klebepunkte, Filzstift\nLanges Seil und blaues Band für die Bodenkarte, Windrose aus Karton, Namensschilder für Städte, Flüsse und Berg\nFür jede Stammgruppe: die vier Landschaftskarten (Blatt, auseinandergeschnitten), Zeichenkarten, Stifte\nFür jedes Kind: Blatt „Unsere Karte von Sachsen-Anhalt“\nAtlas oder Wandkarte, Timer",
-  "notizen": "Didaktischer Schwerpunkt\n– Die Kinder ordnen Städte, Flüsse und Landschaften mit Himmelsrichtungen zueinander. Wappen, Geschichte und Welterbe kommen in eigenen Stunden.\n– Die Orte der Kinder sind der Ausgangspunkt und am Ende der Prüfstein.\n\nDifferenzierung\n– Basis: Wortspeicher, Satzmuster, Bodenkarte als Vorbild, Sternaufgabe 1.\n– Erweitert: Weg von Magdeburg nach Halle und Nachbarländer, Beschriften ohne Blick auf die Bodenkarte.\n– Sprache: Börde, Altmark, Fläming und Brocken hängen als Wortkarten mit Zeichen an der Tafel.\n– Kinder, die neu in der Region sind, wählen den Ort, an dem sie jetzt wohnen, oder die Schule.\n\nWenn die Zeit knapp wird\n– Die Stammgruppe entfällt, je ein Kind jeder Expertengruppe berichtet direkt an der Bodenkarte. Die Übung reicht mit der Karte und Sternaufgabe 1.",
-  "sachanalyse": "Lage und Landschaften\n– Im Norden liegt die Altmark, teils eben, teils flachwellig, mit der Colbitz-Letzlinger Heide [[lsagm]]\n– In der Mitte liegt die Magdeburger Börde mit besonders fruchtbaren Schwarzböden [[lsakk]]\n– Im Westen liegt der Harz mit dem Brocken, mit 1141 m der höchste Berg [[lsakk]]\n– Im Osten liegt der Fläming an der Grenze zu Brandenburg, südlich davon die Dübener Heide [[lsagm]]\n– Im Süden gibt es Weinberge in den Tälern von Saale und Unstrut, Teil des nördlichsten Qualitätsweingebiets Deutschlands [[lsawein]]\nFlüsse, Städte und Verwaltung\n– Im Land fließt die Elbe 302 km, die Saale 179 km und die Bode 161 km [[lsageb]]\n– Magdeburg ist Landeshauptstadt und größte Stadt, danach folgen Halle (Saale) und Dessau-Roßlau [[lsast]]\n– Magdeburg liegt an der Elbe [[lsawill 28]]\n– Es gibt 11 Landkreise und 3 kreisfreie Städte: Magdeburg, Halle und Dessau-Roßlau [[lsakk]]\n– Nachbarländer sind Niedersachsen im Westen, Brandenburg im Osten sowie Sachsen und Thüringen im Süden [[bpbst]]\nNatur im Harz\n– Der Nationalpark Harz hat den Brocken als höchsten Punkt [[nphar]]\n– Von 2000 bis 2006 wurden im Nationalpark 24 Luchse freigelassen, seitdem vermehren sie sich dort [[pwharz]]\nWie Kinder Räume ordnen\n– Kinder kennen einzelne Orte, aber oft nicht deren Lage zueinander [[adaerde18 224]]\n– Lage und Entfernung werden sicherer, wenn solche Aufgaben mehrmals gelöst werden [[adaerde18 224–225]]\n– Manche Kinder glauben, Flüsse fließen vom Meer ins Land; an Saale und Elbe lässt sich der Weg des Wassers verfolgen [[schubert18 150]]",
+  "material": "Plakat mit Umriss, 24 Klebepunkte, Filzstift\n1 Kompass, 1 Windrose aus Karton, 1 langes Seil, blaues Band\n24 kleine Zeichenkarten, Stifte, 1 Tuch\n1 Wandkarte oder Atlas von Sachsen-Anhalt, Timer",
+  "notizen": "Plan B\n– Zeit knapp: Die Stammgruppe entfällt, je ein Kind jeder Expertengruppe berichtet an der Bodenkarte. In der Übung reicht die Karte und die Aufgabe mit einem Stern.\n– Kompass schwankt: von Tischen und Heizkörpern wegtragen oder Norden mit der Wandkarte festlegen.\nErwartete Ergebnisse\n– Jedes Kind beschriftet mindestens fünf der neun Stellen richtig.\n– Viele Punkte vom Anfang werden verschoben.\nOrganisation\n– 6 Stammgruppen zu 4, daraus 4 Expertengruppen zu 6.\n– Wer neu in der Gegend ist, wählt den Ort, an dem er jetzt wohnt, oder die Schule.",
+  "sachanalyse": "Lage und Landschaften\n– Im Norden liegt die Altmark, teils eben, teils flachwellig, mit der Colbitz-Letzlinger Heide [[lsagm]]\n– In der Mitte liegt die Magdeburger Börde mit besonders fruchtbaren Schwarzböden [[lsakk]]\n– Im Westen liegt der Harz mit dem Brocken, mit 1141 m der höchste Berg [[lsakk]]\n– Im Osten liegt der Fläming an der Grenze zu Brandenburg, südlich davon die Dübener Heide [[lsagm]]\n– Im Süden gibt es Weinberge in den Tälern von Saale und Unstrut, Teil des nördlichsten Qualitätsweingebiets Deutschlands [[lsawein]]\nFlüsse, Städte und Verwaltung\n– Im Land fließt die Elbe 302 km, die Saale 179 km und die Bode 161 km [[lsageb]]\n– Magdeburg ist Landeshauptstadt und größte Stadt, danach folgen Halle (Saale) und Dessau-Roßlau [[lsast]]\n– Magdeburg liegt an der Elbe [[lsawill 28]]\n– Es gibt 11 Landkreise und 3 kreisfreie Städte: Magdeburg, Halle und Dessau-Roßlau [[lsakk]]\n– Nachbarländer sind Niedersachsen im Westen, Brandenburg im Osten sowie Sachsen und Thüringen im Süden [[bpbst]]\nNatur im Harz\n– Der Nationalpark Harz hat den Brocken als höchsten Punkt [[nphar]]\n– Von 2000 bis 2006 wurden im Nationalpark 24 Luchse freigelassen, seitdem vermehren sie sich dort [[pwharz]]\nWie Kinder Räume ordnen\n– Kinder kennen einzelne Orte, aber nicht deren Lage zueinander [[adaerde18 224]]\n– Lage und Entfernung werden sicherer, wenn solche Aufgaben mehrmals gelöst werden [[adaerde18 224–225]]\n– Manche Kinder glauben, Flüsse fließen vom Meer ins Land; an Saale und Elbe lässt sich der Weg des Wassers verfolgen [[schubert18 150]]",
   "lernvoraussetzungen": "Die Kinder kennen einzelne Orte in Sachsen-Anhalt aus dem eigenen Leben und haben schon einen Plan oder eine Karte angeschaut. Die vier Himmelsrichtungen sind teilweise bekannt. Kurze Sachtexte lesen sie mit Unterstützung, Gruppenarbeit mit festen Rollen ist eingeübt.",
   "lv": {
    "vw": [
@@ -395,7 +405,189 @@
    "Der Schüler kann mit Hilfe einer Landschaftskarte verständlich der Stammgruppe eine Landschaft Sachsen-Anhalts vorstellen.",
    "Der Schüler kann an der Bodenkarte mit den Wörtern Norden, Osten, Süden und Westen die Lage von Landschaften und Städten beschreiben.",
    "Der Schüler kann im Vergleich mit dem Klebepunkt vom Anfang begründet die Lage eines bekannten Ortes überprüfen."
-  ]
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Vier Landschaftskarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Im Norden liegt die Altmark. Das Land ist dort teils eben und teils flachwellig. Dort liegt auch die Colbitz-Letzlinger Heide.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "In der Mitte liegt die Magdeburger Börde. Die schwarzen Böden sind besonders fruchtbar. Magdeburg ist unsere Landeshauptstadt und liegt an der Elbe.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Im Westen liegt der Harz mit dem Brocken. Er ist 1141 Meter hoch und unser höchster Berg. Im Nationalpark Harz leben wieder Luchse.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Im Süden wachsen Weintrauben an Saale und Unstrut. Im Osten liegt der Fläming an der Grenze zu Brandenburg. Halle ist eine große Stadt an der Saale.",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Namensschilder für die Bodenkarte",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Magdeburg",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Halle",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Dessau-Roßlau",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Elbe",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Saale",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Brocken",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Harz",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Altmark",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Börde",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Fläming",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Weinberge",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Niedersachsen",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Brandenburg",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Sachsen",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Thüringen",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Tafelbild und Lösungen",
+    "art": "text",
+    "text": "Was liegt wo in unserem Land?\n\nNorden: Altmark\nMitte: Börde, Magdeburg an der Elbe (Landeshauptstadt)\nWesten: Harz mit dem Brocken\nSüden: Halle an der Saale, Weinberge an Saale und Unstrut\nOsten: Fläming\n\nSatzmuster: Meine Landschaft liegt im Norden (in der Mitte). Dort gibt es …\n\nNachbarländer: Niedersachsen im Westen, Brandenburg im Osten, Sachsen und Thüringen im Süden.\nSaale: fließt nach Norden in die Elbe. Elbe: fließt weiter nach Norden."
+   }
+  ],
+  "vorher": [
+   {
+    "t": "Plakat mit dem Umriss von Sachsen-Anhalt, Elbe, Saale und Punkt für Magdeburg groß zeichnen",
+    "tage": 5
+   },
+   {
+    "t": "Wandkarte oder Atlas von Sachsen-Anhalt und einen Kompass besorgen und im Klassenraum prüfen, wo Norden ist",
+    "tage": 3
+   },
+   {
+    "t": "Windrose aus Karton basteln, Seil und blaues Band bereitlegen",
+    "tage": 2
+   },
+   {
+    "t": "Landschaftskarten sechsmal drucken und schneiden, Namensschilder drucken, Blatt kopieren",
+    "tage": 1
+   },
+   {
+    "t": "Platz für die Bodenkarte freiräumen, etwa 3 mal 4 Meter",
+    "tage": 0
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Richtungsrätsel",
+   "min": 6,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Lernspiel"
+   ],
+   "tz": [
+    3
+   ],
+   "lehrer": "Gibt ein Rätsel vor: „Ich bin eine große Stadt an der Saale, südlich von Magdeburg. Wer bin ich?“\nLässt jedes Paar zwei eigene Rätsel mit einer Himmelsrichtung erfinden und dem Nachbarpaar stellen.",
+   "kinder": "Raten: „Halle!“\nErfinden mit der Karte, zum Beispiel „Ich bin der höchste Berg und liege westlich von der Börde.“\nPrüfen die Antwort an der Karte.",
+   "medien": [
+    {
+     "typ": "blatt",
+     "ref": "b1"
+    }
+   ],
+   "kommentar": "Wer ein Rätsel baut, muss eine Lagebeziehung selbst formulieren und nicht nur ablesen. Lohnt sich, wenn die Sternaufgaben früh gelöst sind."
+  },
+  "dida": {
+   "exemplar": "Sachsen-Anhalt ist das Beispiel dafür, wie man sich einen Raum erschließt, den man nur in Teilen kennt: Orte, Flüsse und Landschaften werden zueinander in Lage gebracht. Dasselbe Vorgehen trägt beim eigenen Landkreis, bei Deutschland und bei Europa.",
+   "gegenwart": "Die Kinder hören Ortsnamen bei Besuchen, im Verkehrsfunk oder beim Sport. Viele dieser Orte sind für sie Inseln, zu denen jemand hinfährt. Die Bodenkarte zeigt, wie nah oder fern sie voneinander liegen.",
+   "zukunft": "Auf dem Gerüst aus Magdeburg, Elbe, Saale und Harz lässt sich später Neues einordnen, etwa Geschichte, Wirtschaft oder Nachbarländer. Die Himmelsrichtungen werden bei jeder Karte und im Gelände wieder gebraucht.",
+   "struktur": "Lage ist immer eine Beziehung: Ein Ort liegt nördlich, südlich, westlich oder östlich von einem anderen. Flüsse verbinden Orte, die Saale mündet in die Elbe, Magdeburg und Halle liegen an Flüssen. Die Karte stellt diese Beziehungen verkleinert und von oben dar.",
+   "zugang": "Die Kinder setzen zuerst einen eigenen Ort und legen sich dabei auf eine Vermutung fest. Auf der großen Bodenkarte können sie Richtungen abschreiten. Am Ende entscheidet jedes Kind selbst, ob sein Punkt bleiben darf.",
+   "bildung": "Die Kinder erfahren, dass ein Bundesland geordnet ist und dass man diese Ordnung mit Richtung und Lage beschreiben kann. Über sich lernen sie, dass ihr Wissen über einzelne Orte wertvoll ist und zu einem Ganzen wachsen kann.",
+   "reduktion": "Ausgewählt sind zwei Flüsse, zwei Städte, der Brocken, die Weinberge, Altmark, Börde und Fläming. Landkreise, Wappen, Geschichte und weitere Flüsse bleiben weg. Jede Landschaft bekommt nur ein bis zwei Merkmale und eine einzige Himmelsrichtung. Das ist grob, stimmt aber für die Lage im Land.",
+   "lernaufgabe": "„Baut gemeinsam eine Karte von Sachsen-Anhalt: Was liegt wo, und stimmt euer Punkt vom Anfang?“ Die Aufgabe braucht das Wissen aller vier Expertengruppen. Die Frage nach dem eigenen Punkt führt jedes Kind zurück zu seinem Vorwissen.",
+   "methodik": "Der Kompass kommt vor der Gruppenarbeit, weil jede Karte eine Himmelsrichtung nennt. Das Gruppenpuzzle teilt die Lesearbeit, ein gemeinsamer Lehrervortrag über alle vier Gegenden wäre schneller vergessen. Die Bodenkarte entsteht aus den Beiträgen der Kinder und wird erst danach auf das kleine Blatt übertragen. So muss jedes Kind den Maßstabswechsel selbst leisten.",
+   "diff": "Alle setzen einen Punkt, lesen eine Karte, legen mit an der Bodenkarte und beschriften das Blatt. Basis nutzt Satzmuster, Wortspeicher und die sichtbare Bodenkarte. Erweitert arbeitet mit dem Atlas, ohne Blick auf den Boden und mit den Aufgaben zu Wegen und Nachbarländern. Liest ein Kind in der Expertengruppe stockend, liest ein Partner mit.",
+   "schwierig": "Oben und Norden werden verwechselt, sobald die Karte gedreht liegt: die Karte nach dem Kompass ausrichten. Halle wird zur Hauptstadt erklärt: beide Städte vergleichen und den Sitz des Landtags nennen. Die Saale wird von der Elbe weg verfolgt: am Band von Süden her mit dem Finger laufen.",
+   "momente": "Beim Punktkleben: Begründet das Kind mit einem Nachbarort oder setzt es beliebig? In der Stammgruppe: Nennt es die Richtung zum Merkmal? Auf dem Blatt: Gelingt die Beschriftung ohne Blick auf den Boden? Beim Verschieben: Argumentiert es mit Himmelsrichtung und Bezugsort?"
+  }
  },
  "blaetter": [
   {
@@ -404,7 +596,8 @@
    "s": {
     "titel": "Unsere Karte von Sachsen-Anhalt",
     "groesse": 13,
-    "lin": "4"
+    "lin": "4",
+    "klasse": "3"
    },
    "bs": [
     {
@@ -440,44 +633,6 @@
      "z": 2,
      "lin": "",
      "typ": "aufgabe"
-    }
-   ]
-  },
-  {
-   "id": "b2",
-   "name": "Landschaftskarten",
-   "s": {
-    "titel": "Vier Landschaftskarten",
-    "groesse": 14
-   },
-   "bs": [
-    {
-     "titel": "Karte 1: Im Norden",
-     "text": "Im Norden liegt die Altmark.\nDas Land ist dort teils eben und teils flachwellig.\nDort liegt auch die Colbitz-Letzlinger Heide.",
-     "stil": "rahmen",
-     "align": "links",
-     "typ": "kasten"
-    },
-    {
-     "titel": "Karte 2: In der Mitte",
-     "text": "In der Mitte liegt die Magdeburger Börde.\nDie schwarzen Böden sind dort besonders fruchtbar.\nMagdeburg ist unsere Landeshauptstadt. Die Stadt liegt an der Elbe.",
-     "stil": "rahmen",
-     "align": "links",
-     "typ": "kasten"
-    },
-    {
-     "titel": "Karte 3: Im Westen",
-     "text": "Im Westen liegt der Harz.\nDort steht der Brocken. Er ist 1141 Meter hoch und unser höchster Berg.\nIm Nationalpark Harz leben wieder Luchse.",
-     "stil": "rahmen",
-     "align": "links",
-     "typ": "kasten"
-    },
-    {
-     "titel": "Karte 4: Im Süden und Osten",
-     "text": "Im Süden wachsen Weintrauben in den Tälern von Saale und Unstrut.\nIm Osten liegt der Fläming. Er grenzt an Brandenburg.\nHalle ist eine große Stadt an der Saale.",
-     "stil": "rahmen",
-     "align": "links",
-     "typ": "kasten"
     }
    ]
   }

@@ -102,12 +102,14 @@ Unterleiste **Klassenleben · Didaktik**. Klassenleben: Kategorien für Rituale,
 
 ## Beispielstunden
 
-Zu jedem Thema zwei fertig geplante Stunden mit verschiedenem Kern (45 oder 90 Minuten): `daten/beispielstunden/<fach>/<id>.json` und `<id>-2.json`, Verzeichnis `daten/beispielstunden.json`, Oberfläche `js/planung-beispiele.js`. Fundorte: Themenseite (Reiter „Unterricht“), Stundenplanung (Knopf „Beispielstunden“, Fenster „Neue Stunde“, leere Stunde mit Thema), Suche. Aufbau und Regeln: `plan/BEISPIELSTUNDEN_PLAN.md`.
+Zu jedem Thema mindestens vier fertig geplante Stunden mit verschiedenem Kern (45 oder 90 Minuten), für jede Klasse mindestens eine: `daten/beispielstunden/<fach>/<id>.json` und `<id>-2.json` bis `<id>-5.json`, Verzeichnis `daten/beispielstunden.json`, Oberfläche `js/planung-beispiele.js`. Fundorte: Themenseite (Reiter „Unterricht“), Stundenplanung (Knopf „Beispielstunden“, Fenster „Neue Stunde“, leere Stunde mit Thema), Suche. Aufbau und Regeln: `plan/BEISPIELSTUNDEN_PLAN.md`.
 
 Nach jeder Änderung, auch an Sachinfos, Quellen oder Bausteinen (Server im Repo-Ordner: `python3 -m http.server 8765`):
 
 - `node tools/beispielstunden/werkzeug.js pruefen alle` prüft Ziele, Zeiten, Differenzierung, Quellenmarken gegen die Themenseite und die Arbeitsblätter
 - `node tools/beispielstunden/werkzeug.js index` schreibt das Verzeichnis neu
+- Ansicht eines Beispiels und eigene Planung zeichnet derselbe Code: `editor(el, p, lesen)` in `js/planung.js`. Änderungen am Layout nur dort und in den Planungs-Stilen vornehmen, sie gelten dann für beides.
+- `node tools/test/planung_ansicht_test.js` prüft gemeinsame Ansicht, Lehrplanwahl, didaktische Reserve und Didaktische Überlegungen
 - `node tools/test/beispielstunden_test.js` übernimmt jede Stunde in die Planung und erstellt den Word-Entwurf
 
 ## Klassenwerkzeuge und Tafelansicht

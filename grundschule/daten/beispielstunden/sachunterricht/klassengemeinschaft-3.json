@@ -1,0 +1,558 @@
+{
+ "thema": "sachunterricht/klassengemeinschaft",
+ "titel": "Glück gehabt oder glücklich? Wir denken über uns nach",
+ "kurz": "Die Kinder sortieren Erlebnisse, philosophieren über Glück und Glücklichsein und bauen aus kleinen Vorsätzen eine Gedankenmauer für die Klasse.",
+ "klasse": "3",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Erlebnisse aus der Klassengemeinschaft mit Blick auf Zugehörigkeit und Rücksicht nachdenklich besprechen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "sozial",
+    "selbst"
+   ],
+   "quelle": {
+    "id": "th26-s-22",
+    "t": "Handlungssituationen in ausgewählten Gemeinschaften (Klassengemeinschaft, Schulgemeinschaft, Familie, Verein, …) mit Blick auf demokratische Werte und Normen reflektieren"
+   }
+  },
+  "kinderziel": "Heute denke ich darüber nach, was Glück haben und was glücklich sein ist.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an Beispielkarten aus dem Alltag",
+     "mass": "begründet",
+     "inhalt": "„Glück gehabt“ und „glücklich sein“",
+     "op": "unterscheiden"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "an zwei Karten mit dem Satzanfang „Das ist …, weil …“",
+     "erw": "mit einem Beispiel, das in kein Feld richtig passt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "im Gesprächskreis",
+     "mass": "mit Bezug auf einen Beitrag davor",
+     "inhalt": "eine eigene Meinung zum Glücklichsein",
+     "op": "begründen"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Ich sehe das wie …“",
+     "erw": "mit einem Gegenbeispiel und dem Satz „Ich sehe das anders, weil …“"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "beim Vergleich mit den Antworten anderer Kinder",
+     "mass": "nachdenklich",
+     "inhalt": "fehlende Dinge für das Glücklichsein in der eigenen Klasse",
+     "op": "benennen"
+    },
+    "th": [
+     "selbst"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit einem Wort von der Vergleichskarte oder einem eigenen",
+     "erw": "mit der Erklärung, warum das Gemeinschaft stärkt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "auf dem eigenen Ziegel",
+     "mass": "ehrlich und konkret",
+     "inhalt": "einen kleinen Beitrag für die Woche",
+     "op": "aufschreiben"
+    },
+    "th": [
+     "selbst",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Ich halte …“ oder „Ich frage …“",
+     "erw": "mit Angabe, woran man den Beitrag sieht"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Ist das beides Glück?",
+    "min": 6,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Legt zwei Satzstreifen in die Mitte: „Ich habe 2 Euro gefunden.“ und „Jemand hat mir den Platz freigehalten.“ Wartet.\nFragt: „Ist beides Glück?“ Lässt kurz mit dem Nachbarkind murmeln.\nSagt: „Heute denken wir nach wie Philosophen. Es gibt nicht sofort eine richtige Antwort. Wichtig ist euer Grund. Niemand muss etwas Privates erzählen.“",
+    "kinder": "Lesen beide Sätze.\nMurmeln und melden sich: „Beim Geld hatte man nichts dafür getan.“ „Beim Platz hat jemand an mich gedacht.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Satzstreifen"
+     }
+    ],
+    "kommentar": "Zwei nahe Fälle machen den Unterschied zwischen Zufall und Zuwendung spürbar, ohne dass er vorgegeben wird."
+   },
+   {
+    "phase": "Beispiele sortieren",
+    "min": 11,
+    "soz": [
+     "ea",
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Think-Pair-Share"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Teilt jedem Kind eine leere Karte aus: „Schreibe ein Beispiel aus der Schule oder vom Spielen, bei dem jemand froh ist. Du darfst es auch erfinden. Ein Satz genügt.“\nTeilt nach 4 Minuten an jedes Paar die drei Feldkarten und vier Beispielkarten aus.\nSagt: „Legt alle sechs Karten in ein Feld. Sprecht euch ab. ‚Schwer zu sagen‘ ist erlaubt, wenn ihr sagen könnt, warum.“\nGeht herum und fragt: „Hättet ihr selbst etwas dafür tun können?“",
+    "kinder": "Schreiben ein eigenes Beispiel.\nSortieren zu zweit die sechs Karten und begründen.\nMerken sich die schwierigste Karte.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Feldkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Beispielkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Leere Karten"
+     }
+    ],
+    "kommentar": "Erst allein, dann zu zweit: Jedes Kind bringt ein eigenes Beispiel mit ins Gespräch und hat schon einmal begründet.",
+    "auftrag": [
+     "11 Minuten",
+     "Schreibt ein Beispiel und sortiert dann alle Karten.",
+     "Erst allein, dann zu zweit",
+     "Die drei Feldkarten",
+     "Alle sechs Karten liegen und ihr kennt eure schwierigste.",
+     "Du kannst zu jeder Karte „weil“ sagen.",
+     "Glück gehabt oder glücklich?"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Sortiert zuerst die zwei Karten „2 Euro“ und „Regen“, dann die eigene Karte und sagt „Das ist …, weil …“."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Bekommt die Wackelkarte: Es sucht ein Beispiel, das in zwei Felder passt, und erklärt, warum."
+     }
+    ]
+   },
+   {
+    "phase": "Gesprächskreis: Glücklich ohne Glück?",
+    "min": 13,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Philosophisches Gespräch"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Legt den Redestein in die Mitte und zeigt zwei Satzanfänge: „Ich sehe das wie …, weil …“ und „Ich sehe das anders, weil …“.\nLegt die schwierigsten Karten der Paare in die Mitte.\nFragt: „Kann man glücklich sein, ohne Glück zu haben?“ Vor den Antworten 1 Minute Murmeln zu zweit.\nFragt später: „Kann man allein glücklich sein?“\nHält sich zurück, wiederholt nur knapp und fragt nach: „Wer kennt ein Beispiel, wo das nicht stimmt?“",
+    "kinder": "Murmeln zu zweit.\nGeben den Stein weiter und knüpfen an: „Ich sehe das wie Ben, weil man sich freut, wenn man etwas schafft.“\nZeigen mit einer leisen Faust, dass sie widersprechen möchten.\nWer nicht sprechen will, gibt den Stein weiter.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Redestein"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Satzanfänge"
+     }
+    ],
+    "kommentar": "Die Murmelminute gibt jedem Kind eine Stimme, auch wenn im Kreis nicht alle drankommen. Die Lehrkraft moderiert, sie urteilt nicht."
+   },
+   {
+    "phase": "Vergleich und Gedankenmauer",
+    "min": 8,
+    "soz": [
+     "kl",
+     "ea"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Unterrichtsgespräch",
+     "Schreiben"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Deckt die Vergleichskarte auf: „142 Kinder aus Klasse 3 und 4 wurden gefragt, was sie glücklich macht. Hier stehen einige Antworten.“\nFragt: „Was davon kam in unseren Karten vor? Was fehlt bei uns, was fehlt dort?“\nTeilt Ziegelkarten aus: „Was kannst du diese Woche beitragen, damit jemand in unserer Klasse glücklicher ist? Schreibe nur etwas, das du wirklich tun kannst. Dein Name muss nicht darauf.“\nKlebt mit den Kindern die Ziegel reihenweise zur Mauer „Glücklich in unserer Klasse“.",
+    "kinder": "Vergleichen die Liste mit ihren Karten.\nNennen Fehlendes, zum Beispiel „Ruhe“ oder „jemand hört mir zu“.\nSchreiben ihren Ziegel und kleben ihn an.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k6",
+      "name": "Vergleichskarte"
+     },
+     {
+      "typ": "karten",
+      "ref": "k7",
+      "name": "Ziegelkarten"
+     },
+     {
+      "typ": "frei",
+      "name": "Plakat mit der Überschrift „Glücklich in unserer Klasse“, Klebestifte"
+     }
+    ],
+    "kommentar": "Die Befragung zeigt: Auch andere glücklich zu machen, gehört dazu. Der Ziegel macht aus dem Gedanken einen Vorsatz.",
+    "auftrag": [
+     "8 Minuten",
+     "Schreibe einen Beitrag auf den Ziegel und klebe ihn an.",
+     "Allein",
+     "Die Vergleichskarte",
+     "Dein Ziegel klebt an der Mauer.",
+     "Die Klasse liest die Mauer in der Reflexion.",
+     "Mein Ziegel"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Schreibt mit dem Satzanfang „Ich halte …“ oder „Ich frage …“ einen kurzen Beitrag."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Schreibt dazu, woran man am Freitag merkt, dass es geklappt hat."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Was habe ich gedacht?",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     2,
+     4
+    ],
+    "lehrer": "Liest drei Ziegel vor, ohne Namen.\nFragt: „Hat sich heute bei dir ein Gedanke geändert? Welcher?“\nFragt: „Ist Glück für alle gleich?“\nDaumenprobe: „Ich kann erklären, was Glück haben und glücklich sein unterscheidet.“\nKündigt an: „Am Freitag schauen wir die Mauer noch einmal an.“",
+    "kinder": "Hören zu.\nSagen: „Ich dachte erst, Glück ist nur Zufall.“\nAntworten: „Nein, für jeden ist es ein bisschen anders.“\nZeigen mit dem Daumen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Gedankenmauer"
+     }
+    ],
+    "kommentar": "Der Blick auf den eigenen Gedanken zeigt, dass Nachdenken etwas verändern kann. Der Termin am Freitag nimmt die Vorsätze ernst."
+   }
+  ],
+  "material": "1 Redestein\n1 Plakat (A1) mit der Überschrift „Glücklich in unserer Klasse“\nStifte, Klebestifte",
+  "notizen": "Plan B\n– Das Gespräch stockt: „Kann man Glück haben und trotzdem traurig sein?“\n– Zeit knapp: Die Vergleichskarte nur vorlesen, Ziegel in der nächsten Stunde.\nErwartete Ergebnisse\n– „2 Euro gefunden“ und „Regen hört auf“: meist Glück gehabt. „Aufgabe geschafft“ und „Platz freigehalten“ liegen oft bei glücklich oder schwer zu sagen. Jede begründete Lage zählt.\nOrganisation und Rücksicht\n– Niemand muss Privates erzählen. Nicht abstimmen, was stimmt.\n– Erzählt ein Kind etwas Belastendes: danken, nicht vertiefen, später allein ansprechen.\n– Frühe Kinder schreiben ein zweites Beispiel.\n– Am Freitag 5 Minuten: Wer hat seinen Ziegel eingelöst? Freiwillig.",
+  "sachanalyse": "Was Kinder glücklich macht\n– In einer Befragung von Dritt- und Viertklässlern machte es unter anderem glücklich, Erfolg zu haben, dazuzugehören, zu spielen und andere glücklich zu machen [[biethand18 273]]\n– Streit mit anderen Kindern, Alleinsein und Langeweile machen Kinder traurig [[biethand18 277]]\nDarüber nachdenken\n– Im philosophischen Gespräch können Kinder „Glück haben“ und „glücklich sein“ unterscheiden und merken, dass Glück für jeden etwas anderes ist [[biethand18 272–273]]\n– Kinder, die das ausprobiert hatten, fanden es anstrengend, hatten aber Freude daran und neue Einsichten [[biethand18 272–273]]\nDie Klasse als Gemeinschaft\n– Neben Familie, Freunden und Nachbarschaft ist auch die Klasse eine Gemeinschaft [[lpslsa26 20]]\n– An der eigenen Lerngruppe lässt sich zeigen, was Respekt, Toleranz, Solidarität und Verantwortung bedeuten [[lpslsa26 28]]\n– Vielfalt anzuerkennen und solidarisch zu handeln, gehört zum Lernen [[prsu13 33]]\n– Kinder nehmen in der Schule ihre Rechte wahr und erfüllen ihre Pflichten [[lpslsa26 19]]",
+  "lernvoraussetzungen": "Die Kinder schreiben kurze Sätze selbst und kennen den Gesprächskreis mit Redestein. Sie können eine Meinung mit „weil“ begründen.",
+  "lv": {
+   "vw": [
+    {
+     "t": "einen Satz selbstständig schreiben",
+     "kb": "methode",
+     "tz": [
+      1,
+      4
+     ]
+    },
+    {
+     "t": "andere ausreden lassen und auf Beiträge eingehen",
+     "kb": "selbst",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "eine Meinung mit „weil“ begründen",
+     "kb": "methode",
+     "tz": [
+      1,
+      2
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Glück ist immer etwas, das man findet oder gewinnt."
+    },
+    {
+     "t": "Was mich glücklich macht, macht alle glücklich."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Satzanfänge und weniger Karten",
+     "art": "diff"
+    },
+    {
+     "t": "Wackelkarte und Gegenbeispiele",
+     "art": "diff"
+    },
+    {
+     "t": "Wörter Zufall, dazugehören, Beitrag klären",
+     "art": "sprache"
+    },
+    {
+     "t": "Vorher vereinbaren: Niemand muss Privates erzählen",
+     "art": "methode"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann an Beispielkarten aus dem Alltag begründet „Glück gehabt“ und „glücklich sein“ unterscheiden.",
+   "Der Schüler kann im Gesprächskreis mit Bezug auf einen Beitrag davor eine eigene Meinung zum Glücklichsein begründen.",
+   "Der Schüler kann beim Vergleich mit den Antworten anderer Kinder nachdenklich fehlende Dinge für das Glücklichsein in der eigenen Klasse benennen.",
+   "Der Schüler kann auf dem eigenen Ziegel ehrlich und konkret einen kleinen Beitrag für die Woche aufschreiben."
+  ],
+  "vorher": [
+   {
+    "t": "Karten und Streifen drucken und schneiden",
+    "tage": 1
+   },
+   {
+    "t": "Plakat mit Überschrift vorbereiten",
+    "tage": 1
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Satzstreifen zum Einstieg",
+    "art": "karten",
+    "gr": "streifen",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Ich habe 2 Euro gefunden.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Jemand hat mir den Platz freigehalten.",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Feldkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 12,
+    "liste": [
+     {
+      "v": "Glück gehabt",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "glücklich",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "schwer zu sagen",
+      "r": "",
+      "bild": "zeichen:fragen"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Beispielkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 12,
+    "liste": [
+     {
+      "v": "Ich habe 2 Euro gefunden.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Jemand hat mir den Platz freigehalten.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Der Regen hat genau vor der Pause aufgehört.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Ich habe eine schwere Aufgabe endlich geschafft.",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Leere Karten und Wackelkarte",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Mein Beispiel:",
+      "r": "",
+      "bild": "malen",
+      "n": 24
+     },
+     {
+      "v": "Findet ein Beispiel, das in zwei Felder passt.",
+      "r": "",
+      "bild": "zeichen:fragen",
+      "n": 6
+     }
+    ]
+   },
+   {
+    "id": "k5",
+    "name": "Satzanfänge",
+    "art": "karten",
+    "gr": "streifen",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Ich sehe das wie …, weil …",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Ich sehe das anders, weil …",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Ein Beispiel dafür ist …",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k6",
+    "name": "Vergleichskarte",
+    "art": "text",
+    "text": "Das macht Kinder aus Klasse 3 und 4 glücklich (Beispiele aus einer Befragung von 142 Kindern):\nErfolg haben\netwas Besonderes erleben\ndazugehören\nspielen\nandere glücklich machen"
+   },
+   {
+    "id": "k7",
+    "name": "Ziegelkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Diese Woche trage ich bei:",
+      "r": "",
+      "bild": "malen",
+      "n": 24
+     }
+    ]
+   },
+   {
+    "id": "k8",
+    "name": "Gedankenexperiment",
+    "art": "text",
+    "text": "Ein erfundenes Kind gewinnt jeden Tag jedes Spiel.\nIst es jeden Tag glücklich?\nWas fehlt ihm vielleicht?"
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Jeden Tag gewonnen",
+   "min": 6,
+   "soz": [
+    "pa",
+    "kl"
+   ],
+   "ort": "Sitzkreis",
+   "methoden": [
+    "Philosophisches Gespräch",
+    "Think-Pair-Share"
+   ],
+   "tz": [
+    1,
+    2
+   ],
+   "lehrer": "Liest vor: „Stell dir ein erfundenes Kind vor. Es gewinnt jeden Tag jedes Spiel. Ist es jeden Tag glücklich?“\nLässt zwei Minuten zu zweit sprechen.\nFragt: „Was fehlt diesem Kind vielleicht? Und was müsste man ihm wünschen?“",
+   "kinder": "Überlegen zu zweit.\nBegründen: „Am Anfang freut es sich, dann ist es normal.“ „Vielleicht will keiner mehr mitspielen.“\nWidersprechen oder stimmen zu mit „weil“.",
+   "medien": [
+    {
+     "typ": "karten",
+     "ref": "k8",
+     "name": "Gedankenexperiment"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn das Gespräch früh an ein Ende kommt oder die Mauer schnell steht. Der ausgedachte Fall treibt das Glückhaben auf die Spitze und prüft, ob es allein glücklich macht."
+  },
+  "dida": {
+   "exemplar": "Die Frage nach Glückhaben und Glücklichsein steht für Fragen, auf die es keine nachschlagbare Antwort gibt, die man aber mit Gründen und Beispielen klären kann. Wer hier lernt, ein Wort an Fällen zu prüfen, kann ebenso über Freundschaft oder Gerechtigkeit nachdenken.",
+   "gegenwart": "Drittklässler sagen „Glück gehabt“ beim Würfeln und „Ich bin glücklich“ am Geburtstag und halten beides leicht für dasselbe. In der Klasse erleben sie jeden Tag, ob jemand sie mitspielen lässt oder ihnen einen Platz freihält.",
+   "zukunft": "Das Begründen mit Beispiel und Gegenbeispiel und das Anknüpfen an einen Beitrag davor tragen jedes spätere Gespräch im Klassenrat und über Werte des Zusammenlebens in Klasse 4.",
+   "struktur": "Zufall trifft einen, ohne dass man etwas dafür tut. Zufriedenheit hängt dagegen oft daran, was man selbst schafft und wie andere mit einem umgehen. Beide können zusammenfallen oder getrennt auftreten, und gerade die unklaren Fälle zeigen, wo die Grenze liegt.",
+   "zugang": "Zwei ähnliche Sätze vom Finden eines Geldstücks und vom freigehaltenen Platz werfen die Frage auf, ohne eine Definition vorzugeben. Die Karten lassen sich anfassen und verschieben, ein eigenes oder erfundenes Beispiel holt jedes Kind hinein.",
+   "bildung": "Die Kinder erfahren, dass das eigene Wohlergehen nicht nur Zufall ist und dass sie zu dem der anderen beitragen können. Sie erleben sich als Denkende, deren Gründe zählen und die ihre Meinung ändern dürfen.",
+   "reduktion": "Ausgewählt ist allein die Unterscheidung von Zufallsglück und Glücklichsein. Lehren über das gute Leben bleiben weg. Dass die Befragung nur 142 Kinder umfasst, wird genannt, damit die Liste als Beispiel und nicht als Regel verstanden wird.",
+   "lernaufgabe": "„Kann man glücklich sein, ohne Glück zu haben? Gib einen Grund und ein Beispiel.“ Die Frage hat mehrere vertretbare Antworten. Darum müssen die Kinder zuhören, vergleichen und ihre eigene Sortierung vom Anfang prüfen.",
+   "methodik": "Erst schreibt jedes Kind allein, dann wird zu zweit sortiert, erst danach folgt der Kreis. So kommt jeder mit einem durchdachten Fall ins Gespräch. Die Befragung wird bewusst spät aufgedeckt, damit sie die eigenen Gedanken ergänzt und nicht ersetzt.",
+   "diff": "Alle schreiben, sortieren, nehmen am Kreis teil und kleben einen Ziegel. Die Basis beginnt mit zwei klaren Karten und Satzanfängen, die Erweiterung sucht zur Wackelkarte einen Fall für zwei Felder und ergänzt beim Ziegel ein Prüfmerkmal. Die Lehrkraft gibt die Wackelkarte, wenn ein Paar ohne Streit fertig ist.",
+   "schwierig": "Alle Karten landen bei „Glück gehabt“: fragen, bei welcher jemand etwas getan hat. Im Kreis reden nur wenige: nach jeder neuen Frage eine Murmelminute. Ein Kind sagt, Glück sei nur Geld: die Karte vom freigehaltenen Platz danebenlegen und nach dem Grund fragen.",
+   "momente": "Beim Sortieren: Nennt das Kind, ob jemand etwas dafür tun konnte? Im Kreis: Bezieht es sich auf einen Beitrag davor oder wiederholt es nur seinen eigenen? Auf dem Ziegel: Steht dort etwas Tubares mit Ort oder Person oder nur „nett sein“?"
+  }
+ },
+ "blaetter": []
+}

@@ -6,7 +6,7 @@
  "dauer": 45,
  "funktion": "Einführung",
  "plan": {
-  "grobziel": "Wörter mit kurzem und langem Vokal richtig schreiben und ihre Schreibung am Silbenhaus begründen",
+  "grobziel": "Wörter mit doppeltem Mitlaut als Nachdenkwörter von Mitsprechwörtern unterscheiden und am Silbenhaus begründet schreiben",
   "grobMeta": {
    "th": [
     "sach",
@@ -69,7 +69,7 @@
     "diff": {
      "an": true,
      "basis": "mit vier Wörtern und vorgegebenem Beispiel",
-     "erw": "mit sechs Wörtern und einem eigenen Wortpaar"
+     "erw": "mit den Wörtern Ofen, offen, Rabe, Welle und einem eigenen Wortpaar"
     }
    },
    {
@@ -110,19 +110,20 @@
     "tz": [
      1
     ],
-    "lehrer": "Legt zwei Hüte und ein Bild einer Hütte in die Mitte und schreibt „Hüte“ und „Hütte“ verdeckt auf zwei Karten.\nSpricht beide Wörter ganz normal und fragt: „Was hört ihr anders?“\nDeckt die Karten auf und fragt: „Woher weiß ich beim Schreiben, ob ein oder zwei t?“",
+    "lehrer": "Legt zwei Hüte und ein Bild einer Hütte in die Mitte und daneben verdeckt die Wortkarten „Hüte“ und „Hütte“.\nSpricht beide Wörter ganz normal und fragt: „Was hört ihr anders?“\nDeckt die Karten auf und fragt: „Woher weiß ich beim Schreiben, ob ein oder zwei t?“",
     "kinder": "Hören genau und zeigen, welches Ding gemeint ist.\nVermuten: „Das ü klingt anders.“ oder „Bei Hütte spricht man kürzer.“\nSehen zwei t und merken: Man hört nur eines.",
     "medien": [
      {
       "typ": "frei",
-      "name": "zwei Hüte oder Bild davon, Bild einer Hütte"
+      "name": "2 Hüte, 1 Bild einer Hütte"
      },
      {
-      "typ": "frei",
-      "name": "zwei Wortkarten Hüte und Hütte"
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Wortkarten Hüte und Hütte"
      }
     ],
-    "kommentar": "In Hütte hört man nur ein t, obwohl man zwei schreibt [[betzdroll20 51]]. Deshalb brauchen die Kinder ein Werkzeug zum Sehen.",
+    "kommentar": "Hüte und Hütte unterscheiden sich für das Ohr nur im Selbstlaut, auf dem Papier aber auch im t. Dieser Widerspruch erzeugt die Frage, die das Haus beantworten soll.",
     "kommentarAp": "Der Gegenstand in der Mitte lädt alle zum Mitreden ein, ohne dass jemand schon schreiben muss."
    },
    {
@@ -143,18 +144,24 @@
      3
     ],
     "lehrer": "Zeichnet das Silbenhaus mit drei Zimmern und eine Garage: „In das Haus kommt die starke Silbe, in die Garage die schwache.“\nTrägt Na-se und Hüt-te ein und fragt: „Wo ist der Selbstlaut? Bleibt das dritte Zimmer leer?“\nLässt die Kinder „Hü“ und „Hüt“ sprechen und dabei den Mund beobachten: „Ist er weit oder eng, gespannt oder locker?“\nHält fest: „Ist das dritte Zimmer besetzt, klingt der Selbstlaut kurz. Hörst du nach dem kurzen Selbstlaut nur einen Mitlaut, steht er in Haus und Garage.“",
-    "kinder": "Legen Buchstabenkarten in die Zimmer und lesen mit.\nSpüren mit der Hand am Kinn, wie sich der Mund bei Hü und Hüt unterscheidet.\nSagen: „Bei Hü bleibt das Zimmer leer.“ und „Bei Hüt steht ein t drin.“\nErklären, warum das t in Hüt-te in beide Silben gehört.",
+    "kinder": "Einzelne Kinder heften Buchstabenkarten in die Zimmer, alle lesen Silbe für Silbe mit.\nSpüren mit der Hand am Kinn, wie sich der Mund bei Hü und Hüt unterscheidet.\nSagen: „Bei Hü bleibt das Zimmer leer.“ und „Bei Hüt steht ein t drin.“\nErklären, warum das t in Hüt-te in beide Silben gehört.",
     "medien": [
      {
       "typ": "frei",
-      "name": "Silbenhaus groß an der Tafel, Buchstabenkarten"
+      "name": "Silbenhaus mit Garage groß an der Tafel, 12 Handspiegel"
      },
      {
-      "typ": "frei",
-      "name": "Handspiegel je Paar"
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Buchstabenkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Tafelbild"
      }
     ],
-    "kommentar": "Das Haus und die Garage zeigen, dass der Konsonant in beiden Räumen stehen kann [[betzdroll20 50–53]]. Lang und kurz wird über Mundöffnung und Spannung erklärt, nicht über die Dauer [[hgr 9]].",
+    "kommentar": "Das Haus macht sichtbar, ob hinter dem Selbstlaut in der ersten Silbe noch etwas steht. Die Kinder prüfen den Klang am eigenen Mund statt an der Sprechdauer.",
     "kommentarAp": "Die Kinder handeln selbst mit Karten und Spiegel, so bleibt auch das Zuhören aktiv."
    },
    {
@@ -173,8 +180,8 @@
      2,
      3
     ],
-    "lehrer": "Teilt Blatt 1 (vier Wörter) oder Blatt 2 (sechs Wörter und ein eigenes Paar) aus und zeigt das Beispiel oben.\nFragt beim Herumgehen: „Lies Silbe für Silbe. Bleibt das Zimmer leer?“\nGibt Profikindern den Auftrag, ein Wortpaar zu finden.",
-    "kinder": "Lesen jedes Wort in Silben, tragen die Buchstaben in die Zimmer ein.\nVergleichen mit dem Partnerkind und erklären an einem Wort, was im dritten Zimmer steht.",
+    "lehrer": "Teilt Blatt 1 (vier Wörter) oder Blatt 2 (sechs Wörter und ein eigenes Paar) aus und zeigt das Beispiel oben.\nFragt beim Herumgehen: „Lies Silbe für Silbe. Bleibt das Zimmer leer?“\nVergleicht am Ende mit allen an der Tafel die Frage a: „Bei welchen Wörtern bleibt das Zimmer leer?“",
+    "kinder": "Lesen jedes Wort in Silben, tragen die Buchstaben in die Zimmer ein.\nVergleichen mit dem Partnerkind und erklären an einem Wort, was im dritten Zimmer steht.\nNennen an der Tafel die Wörter mit leerem Zimmer.",
     "medien": [
      {
       "typ": "blatt",
@@ -190,16 +197,26 @@
       "name": "Timer"
      }
     ],
-    "kommentar": "Zweisilbige, vorn betonte Wörter eignen sich für den Anfang, das Haus ist eine Hilfe auf Zeit [[betzdroll20 49]].",
+    "kommentar": "Beim Eintragen muss jedes Kind für jedes Wort neu entscheiden, was in Zimmer 3 gehört. Die Frage a bündelt die Entscheidungen zu einer Beobachtung.",
     "kommentarAp": "Zwei Blätter lassen jedes Kind Erfolg erleben. Die Partnerkontrolle gibt sofort Rückmeldung.",
     "auftrag": [
-     "12 Minuten",
-     "Trage jedes Wort in Haus und Garage ein.",
-     "Zuerst allein, dann mit dem Nachbarkind",
+     "14 Minuten",
+     "Silbe für Silbe lesen, dann eintragen",
+     "Zuerst allein, dann zu zweit",
      "Beispiel oben auf dem Blatt und das Tafelbild",
      "Fertig, wenn jedes Wort eingetragen ist und du die erste Frage beantwortet hast.",
-     "Vergleiche mit dem Nachbarkind.",
-     "Blatt „Silbenhäuser“ oder „Häuser für Profis“"
+     "Vergleiche mit dem Nachbarkind, dann an der Tafel.",
+     "Trage jedes Wort in Haus und Garage ein."
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Blatt „Silbenhäuser“: Hase, Tante, Hüte, Hütte. Erst jedes Wort in Silben klatschen, dann eintragen. Beispiele Nase und Lampe stehen oben."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Blatt „Häuser für Profis“: Ofen, offen, Rabe, Welle, auch mit leerem ersten Zimmer. Danach ein eigenes Paar wie Hüte und Hütte finden."
+     }
     ]
    },
    {
@@ -221,17 +238,18 @@
     "kinder": "Erklären das Paar mit dem Wort Zimmer.\nBegründen: „In Son steht ein n, darum klingt das o kurz.“\nSchätzen sich mit dem Daumen ein.",
     "medien": [
      {
-      "typ": "frei",
+      "typ": "karten",
+      "ref": "k1",
       "name": "Wortkarten Hüte und Hütte"
      }
     ],
-    "kommentar": "Das Paar vom Anfang wird mit dem neuen Werkzeug erklärt. Kleine Wörter wie man und mit folgen der Regel nicht [[rdrreg]], darum wird die Grenze benannt.",
+    "kommentar": "Das Paar vom Anfang wird jetzt mit dem Haus erklärt. Am Beispiel man und mit wird die Grenze benannt, damit die Kinder kleine Wörter nicht verdoppeln.",
     "kommentarAp": "Im Kreis hören die Kinder Erklärungen voneinander. Der Daumen zeigt, wer in der nächsten Stunde noch Hilfe braucht."
    }
   ],
-  "material": "Zwei Hüte oder Bild davon, Bild einer Hütte, Wortkarten „Hüte“ und „Hütte“\nSilbenhaus mit Garage groß an der Tafel, Buchstabenkarten, Handspiegel je Paar\nFür jedes Kind: Blatt 1 „Silbenhäuser“ oder Blatt 2 „Häuser für Profis“\nWerkzeug der App: Timer",
-  "notizen": "Didaktischer Schwerpunkt\n– Nur der Unterschied zwischen offener und geschlossener erster Silbe bei zweisilbigen Wörtern. ie, ck, tz und das h folgen in eigenen Stunden.\n– Die Silbenhäuser sind eine Hilfe auf Zeit.\n\nDifferenzierung\n– Basis: Blatt 1 mit vier Wörtern, Mundform mit dem Spiegel, Beispiel auf dem Blatt.\n– Erweitert: Blatt 2 mit sechs Wörtern und ein eigenes Wortpaar suchen.\n– Sprache: Die Wörter Hut, Hüte, Hütte mit Gegenstand und Bild klären. Kinder mit anderem Dialekt bekommen die Mundform als Zeichen.\n\nWenn die Zeit knapp wird\n– Die zweite Frage auf dem Blatt wird mündlich in der Reflexion beantwortet.",
-  "sachanalyse": "Hören und Sehen\n– In Hütte und fallen hört man nur ein t und ein l, der doppelte Buchstabe zeigt beim Lesen den kurzen Vokal davor [[betzdroll20 51]]\n– Übertrieben gesprochene Silben wie Wet-ter helfen nur, wer die Schreibung schon kennt [[betzdroll20 52–53]]\n– Lang und kurz meint die Vokalqualität, Kinder sollten auf Mundöffnung, Zungenlage und Lippenspannung achten statt auf die Dauer [[hgr 9]]\n\nHaus und Garage\n– Die betonte Silbe steht im Haus, die unbetonte in der Garage, beide haben drei Räume [[betzdroll20 47–48]]\n– Ist der dritte Raum leer, klingt der Vokal lang, ist er besetzt, klingt er kurz, ein Konsonant kann in beiden Räumen stehen [[betzdroll20 50–53]]\n– Das Muster passt auf rund 90 % der Wörter des Kernwortschatzes [[betzdroll20 45]]\n– Für den Anfang eignen sich zweisilbige, vorn betonte Wörter [[betzdroll20 49]]\n\nRegel und Grenzen\n– Verdoppelt wird nur, wenn im Wortstamm auf den betonten kurzen Vokal ein einzelner Konsonant folgt [[rdrreg]]\n– Die Regel hat vier Bedingungen, ein kurzer Vokal allein reicht nicht [[riegler19 3–4]]\n– Kinder legen sich oft die falsche Regel zurecht, nach kurzem Selbstlaut stehe immer ein doppelter Mitlaut [[mann10 17]]",
+  "material": "2 Hüte, 1 Bild einer Hütte\n12 bruchsichere Handspiegel (einer je Paar)\nSilbenhaus groß an der Tafel, Magnete\nJe Kind Blatt 1 oder Blatt 2",
+  "notizen": "Plan B\n– Ohne Spiegel legen die Kinder zwei Finger ans Kinn und vergleichen „Hü“ und „Hüt“.\n– Hören Kinder keinen Unterschied, mit den Paaren Ofen und offen noch einmal vergleichen und auf die Lippen zeigen.\nErwartete Ergebnisse\n– Zimmer 3 leer: Hase, Hüte, Ofen, Rabe. Besetzt: Tante (n), Hütte (t), offen (f), Welle (l).\n– Eigenes Paar, zum Beispiel raten und Ratten.\nOrganisation\n– Zu Beginn der Übung entscheiden: Wer in der Erarbeitung sicher „leer“ oder „besetzt“ gezeigt hat, bekommt Blatt 2.\n– Wird die Zeit knapp, wird Frage b nur mündlich in der Reflexion beantwortet.\n– Kinder mit anderer Aussprache nehmen die Mundform der Lehrkraft als Vorbild.",
+  "sachanalyse": "Hören und Sehen\n– In Hütte und fallen hört man nur ein t und ein l, der doppelte Buchstabe zeigt beim Lesen den kurzen Vokal davor [[betzdroll20 51]]\n– Übertrieben gesprochene Silben wie Wet-ter helfen nur denen, die die Schreibung schon kennen [[betzdroll20 52–53]]\n– Lang und kurz meint die Vokalqualität, Kinder sollten auf Mundöffnung, Zungenlage und Lippenspannung achten statt auf die Dauer [[hgr 9]]\n\nHaus und Garage\n– Die betonte Silbe steht im Haus, die unbetonte in der Garage, beide haben drei Räume [[betzdroll20 47–48]]\n– Ist der dritte Raum leer, klingt der Vokal lang, ist er besetzt, klingt er kurz, ein Konsonant kann in beiden Räumen stehen [[betzdroll20 50–53]]\n– Das Muster passt auf rund 90 % der Wörter des Kernwortschatzes [[betzdroll20 45]]\n– Für den Anfang eignen sich zweisilbige, vorn betonte Wörter [[betzdroll20 49]]\n\nRegel und Grenzen\n– Verdoppelt wird nur, wenn im Wortstamm auf den betonten kurzen Vokal ein einzelner Konsonant folgt [[rdrreg]]\n– Die Regel hat vier Bedingungen, ein kurzer Vokal allein reicht nicht [[riegler19 3–4]]\n– Manche Kinder legen sich die falsche Regel zurecht, nach kurzem Selbstlaut stehe immer ein doppelter Mitlaut [[mann10 17]]",
   "lernvoraussetzungen": "Die Kinder klatschen zweisilbige Wörter in Silben und kennen Selbstlaute und Mitlaute. Dass lang und kurz für die Schreibung wichtig sind, ist für die meisten neu.",
   "lv": {
    "vw": [
@@ -283,11 +301,11 @@
    ],
    "kons": [
     {
-     "t": "Blatt 1 mit vier Wörtern, Blatt 2 mit sechs Wörtern",
+     "t": "Blatt 1 mit vier Wörtern, Blatt 2 mit vier schwereren Wörtern und eigenem Paar",
      "art": "diff"
     },
     {
-     "t": "Buchstabenkarten zum Legen für unsichere Kinder",
+     "t": "Silbenklatschen vor dem Eintragen für unsichere Kinder",
      "art": "diff"
     },
     {
@@ -306,7 +324,127 @@
    "Die Schülerinnen und Schüler können beim genauen Sprechen der Wörter „Hüte“ und „Hütte“ richtig den langen und den kurzen Vokal unterscheiden.",
    "Die Schülerinnen und Schüler können mit dem Silbenhaus richtig zweisilbige Wörter eintragen.",
    "Die Schülerinnen und Schüler können an einem Wortpaar mit eigenen Worten begründen, warum in einem Wort zwei gleiche Konsonanten stehen."
-  ]
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Wortkarten für die Mitte",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Hüte",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Hütte",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Buchstabenkarten für das große Haus",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "N",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "a",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "s",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "e",
+      "r": "",
+      "bild": "",
+      "n": 2
+     },
+     {
+      "v": "H",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "ü",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "t",
+      "r": "",
+      "bild": "",
+      "n": 2
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Haus: starke Silbe      Garage: schwache Silbe\n\n[ N | a |   ]   [ s | e |   ]     Zimmer 3 leer: a klingt lang\n[ H | ü |   ]   [ t | e |   ]     Zimmer 3 leer: ü klingt lang\n[ H | ü | t ]   [ t | e |   ]     Zimmer 3 besetzt: ü klingt kurz\n\nMerksatz:\nNach kurzem Selbstlaut hörst du nur einen Mitlaut?\nDann steht er im Haus und in der Garage."
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Erst hören, dann bauen",
+   "min": 6,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Lernspiel",
+    "Partnerkontrolle"
+   ],
+   "tz": [
+    1,
+    2
+   ],
+   "lehrer": "Sagt nacheinander „Rose“, „Rolle“, „Dose“, „Kanne“, ohne sie zu zeigen: „Ist Zimmer 3 leer oder besetzt? Leer: flache Hand. Besetzt: Faust.“\nLässt danach jedes Wort auf die Rückseite schreiben und Silbenbögen malen.\nSchreibt die vier Wörter zum Vergleichen an die Tafel.",
+   "kinder": "Sprechen das Wort leise nach und zeigen Hand oder Faust.\nSchreiben Rose, Rolle, Dose, Kanne und malen die Bögen.\nVergleichen mit der Tafel.",
+   "medien": [],
+   "kommentar": "Hier läuft der Weg wie beim echten Schreiben: vom Klang zur Schreibung, ohne Vorlage. Lohnt sich, wenn die Blätter früh fertig sind. Ohne die Reserve ist das Ziel trotzdem erreicht."
+  },
+  "vorher": [
+   {
+    "t": "Silbenhaus mit Garage groß an die Tafel oder auf ein Plakat zeichnen, je drei Zimmer",
+    "tage": 0
+   },
+   {
+    "t": "Wortkarten und Buchstabenkarten drucken, schneiden und Magnete ankleben",
+    "tage": 1
+   },
+   {
+    "t": "Zwei Hüte und ein Bild einer Hütte besorgen, 12 Handspiegel ausleihen",
+    "tage": 2
+   }
+  ],
+  "dida": {
+   "exemplar": "Das Paar Hüte und Hütte steht für alle zweisilbigen Wörter, bei denen nur der Selbstlaut der ersten Silbe über einen doppelten Mitlaut entscheidet. Wer hier prüft, was nach dem Selbstlaut in der starken Silbe steht, kann dieselbe Frage bei Welle, offen oder Puppe stellen.",
+   "gegenwart": "In der zweiten Klasse schreiben die Kinder eigene Sätze und hören dabei genau in die Wörter hinein. Bei Wörtern wie Mutter, Sonne oder rennen hilft ihnen das Hören allein nicht, und sie bekommen ihr Heft mit Korrekturen zurück, ohne den Grund zu sehen.",
+   "zukunft": "Auf der Frage nach offener und geschlossener Silbe bauen später ck und tz, das Verlängern bei kommt oder Ball und der Vergleich mit ie auf. Auch beim Trennen am Zeilenende und beim flüssigen Lesen neuer Wörter hilft der Blick auf den Silbenbau.",
+   "struktur": "Drei Dinge hängen zusammen: die betonte Silbe, das, was nach ihrem Selbstlaut steht, und der Klang dieses Selbstlauts. Bleibt Zimmer 3 leer, klingt er lang. Steht dort ein Mitlaut, klingt er kurz. Ist nur ein Mitlaut zu hören, gehört derselbe Buchstabe in beide Silben.",
+   "zugang": "Zwei Dinge in der Mitte, Hüte und eine Hütte, geben den zwei fast gleichen Wörtern eine Bedeutung. Fragwürdig wird die Sache erst beim Aufdecken: Man hört ein t und sieht zwei. Das Haus mit Zimmern macht daraus etwas, das man legen und anschauen kann.",
+   "reduktion": "Ausgewählt sind zweisilbige Wörter, vorn betont, mit offener oder geschlossener erster Silbe. ie, ck, tz, sch, das Dehnungs-h und das Verlängern bleiben weg. Statt Silbengelenk heißt es, der Buchstabe steht im Haus und in der Garage. Für die gewählten Wörter stimmt das ohne Ausnahme.",
+   "methodik": "Erst wird das große Haus gemeinsam gefüllt, weil die Zimmer eine neue Darstellung sind und allein leicht falsch benutzt werden. Danach trägt jedes Kind selbst ein und vergleicht erst dann mit dem Nachbarkind. Silbenklatschen allein reicht nicht, denn es zeigt nicht, was nach dem Selbstlaut steht.",
+   "diff": "Alle tragen Wörter ins Haus ein und erklären an einem davon Zimmer 3. Basis: Blatt 1 mit Hase, Tante, Hüte, Hütte und Silbenklatschen davor. Erweitert: Blatt 2 mit Ofen, offen, Rabe, Welle und eigenem Paar. Entschieden wird nach der Erarbeitung: Wer beim Zeigen leer oder besetzt sicher war, bekommt Blatt 2.",
+   "schwierig": "Bei Ofen und offen bleibt das erste Zimmer leer, und Kinder schieben das o nach vorn: auf die gestrichelte Linie zeigen, der Selbstlaut steht immer in Zimmer 2. Kinder sprechen „Hüt-te“ mit zwei deutlichen t und halten das für den Beweis: normal sprechen lassen und auf das Haus verweisen. Andere verdoppeln nun überall: das Wort Nase dagegenhalten."
+  }
  },
  "blaetter": [
   {
@@ -315,7 +453,8 @@
    "s": {
     "titel": "Silbenhäuser",
     "groesse": 15,
-    "lin": "2"
+    "lin": "2",
+    "klasse": "2"
    },
    "bs": [
     {
@@ -336,7 +475,8 @@
    "s": {
     "titel": "Häuser für Profis",
     "groesse": 15,
-    "lin": "2"
+    "lin": "2",
+    "klasse": "2"
    },
    "bs": [
     {
@@ -346,71 +486,14 @@
       "forschen"
      ],
      "satz": "eigen",
-     "text": "Hü-te\nHüt-te\nO-fen\nof-fen\nRa-be\nWel-le",
+     "text": "O-fen\nof-fen\nRa-be\nWel-le",
      "typ": "worthaus"
     },
     {
-     "anw": "Finde ein eigenes Paar wie Hüte und Hütte.",
+     "anw": "Finde ein eigenes Paar wie Ofen und offen.",
      "loesung": "Zum Beispiel: raten und Ratten.",
      "niveau": 3,
-     "z": 2,
-     "lin": "",
-     "typ": "aufgabe"
-    },
-    {
-     "zellen": [
-      [
-       "Wort",
-       "Selbstlaut lang oder kurz?",
-       "Zimmer 3 im Haus: leer oder besetzt?"
-      ],
-      [
-       "Nase",
-       "[lang]",
-       "[leer]"
-      ],
-      [
-       "Tanne",
-       "[kurz]",
-       "[besetzt: n]"
-      ],
-      [
-       "Hose",
-       "[lang]",
-       "[leer]"
-      ],
-      [
-       "Puppe",
-       "[kurz]",
-       "[besetzt: p]"
-      ],
-      [
-       "Besen",
-       "[lang]",
-       "[leer]"
-      ],
-      [
-       "Mutter",
-       "[kurz]",
-       "[besetzt: t]"
-      ]
-     ],
-     "zl": 7,
-     "sp": 3,
-     "kopf": true,
-     "zh": 12,
-     "align": "links",
-     "breiten": "gleich",
-     "linien": "alle",
-     "farbe": "grau",
-     "anw": "Fülle die Tabelle aus.",
-     "typ": "tabelle"
-    },
-    {
-     "anw": "Erkläre einem Kind aus deiner Klasse: Wann schreibst du zwei gleiche Mitlaute?",
-     "loesung": "Zum Beispiel: Wenn der Selbstlaut kurz klingt und nur ein Mitlaut zu hören ist.",
-     "niveau": 3,
-     "z": 2,
+     "z": 1,
      "lin": "",
      "typ": "aufgabe"
     }

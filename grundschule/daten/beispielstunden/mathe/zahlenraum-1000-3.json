@@ -1,0 +1,516 @@
+{
+ "thema": "mathe/zahlenraum-1000",
+ "titel": "Mehr als zehn? Viel mehr? Unsere Schätzgläser",
+ "kurz": "Die Kinder schätzen mit einem Zehnerglas, ob viel weniger, etwa 10 oder viel mehr Dinge im Glas sind, prüfen am Zehnerfeld und ordnen die Gläser.",
+ "klasse": "1",
+ "dauer": 45,
+ "funktion": "Einführung",
+ "plan": {
+  "grobziel": "Anzahlen bis 20 durch Vergleich mit einem Zehnerglas schätzen, am Zehnerfeld nachprüfen und der Größe nach ordnen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "leitidee": "Zahl und Operation",
+   "quelle": {
+    "id": "th26-m-2",
+    "t": "Zahlen vergleichen, der Größe nach ordnen und Nachbarzahlen bestimmen"
+   }
+  },
+  "amk": [
+   "Mathematisch argumentieren",
+   "Mathematisch darstellen"
+  ],
+  "kinderziel": "Ich schätze, ob im Glas viel weniger, etwa 10 oder viel mehr sind, und prüfe nach.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "vor dem Zählen im Vergleich mit dem Zehnerglas",
+     "mass": "durch Legen eines Steins",
+     "inhalt": "die Anzahl in einem Rateglas",
+     "op": "schätzen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mathematisch argumentieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "nur mit „mehr“ oder „weniger“ als im Zehnerglas",
+     "erw": "mit einem zweiten Vergleichsglas mit 20 Dingen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an zwei Zehnerfeldern",
+     "mass": "ohne ein Ding doppelt zu legen",
+     "inhalt": "die Dinge aus dem Glas",
+     "op": "ordnen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "pk": [
+     "Mathematisch darstellen"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "indem er sie neben die zehn Dinge aus dem Vergleichsglas legt",
+     "erw": "und sagt die Anzahl als volle Felder und übrige Dinge"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an der Gläserreihe",
+     "mass": "mit den Wörtern „mehr“ und „weniger“",
+     "inhalt": "sechs Gläser vom wenigsten zum meisten",
+     "op": "sortieren"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mathematisch darstellen"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit den Punktekarten am Glas",
+     "erw": "und nennt, um wie viele zwei Nachbargläser sich unterscheiden"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an zwei sehr verschieden vollen Gläsern",
+     "mass": "in eigenen Worten",
+     "inhalt": "",
+     "op": "erklären",
+     "nach": "warum ein volles Glas nicht die meisten Dinge haben muss"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "pk": [
+     "Mathematisch argumentieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "durch Zeigen auf die großen und kleinen Dinge",
+     "erw": "mit einem Satz mit „weil“"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Zwei Gläser, eine Frage",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Präsentation",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Stellt ein Glas mit genau 10 Kastanien in die Mitte und zählt sie mit allen hinein.\nStellt wortlos ein gleiches Glas mit 17 Kastanien daneben.\nFragt: „Sind es viel weniger, etwa 10 oder viel mehr? Nicht zählen, nur schauen.“\nLässt mit den Armen zeigen: eng für viel weniger, gerade für etwa 10, weit für viel mehr.\nFragt: „Woran hast du das gesehen?“",
+    "kinder": "Zählen beim Füllen laut bis 10.\nSchauen und zeigen mit den Armen.\nSagen: „Das zweite ist höher voll.“ „Da liegen mehr übereinander.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "2 gleiche Gläser, 27 Kastanien"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Tippkarten"
+     }
+    ],
+    "kommentar": "Das Zehnerglas wird gemeinsam gefüllt, damit es alle als Maß kennen. Der Vergleich ersetzt das Raten ins Blaue."
+   },
+   {
+    "phase": "Hinführung: So wird geprüft",
+    "min": 6,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Vormachen"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Schüttet die 17 Kastanien auf ein Tablett und legt sie in zwei Zehnerfelder, eine in jedes Kästchen.\nSagt mit: „Ein volles Feld sind 10. Und noch 7. Das sind 17.“\nZeigt den Ablauf mit Bildkarten: schauen, Stein legen, ausschütten, ins Feld legen, zurück ins Glas.",
+    "kinder": "Sprechen mit: „Voll, das sind 10.“\nZählen die übrigen.\nEin Kind wiederholt den Ablauf an den Bildkarten.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "2 Zehnerfelder, die 17 Kastanien"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Ablaufkarten"
+     }
+    ],
+    "kommentar": "Das volle Feld spart das Zählen bis 10 und macht „mehr als zehn“ sichtbar."
+   },
+   {
+    "phase": "Glaswerkstatt: Schätzen und prüfen",
+    "min": 12,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Erkunden",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Gibt jeder der sechs Gruppen ein Tablett: ihr Zehnerglas, die Gläser A, B, C, 2 Zehnerfelder, 3 Tippkarten.\nSagt und zeigt: „Erst legt jeder seinen Stein. Dann schüttet ihr aus.“\nGeht herum und fragt: „Warum liegt dein Stein hier?“\nRuft nach je vier Minuten mit dem Gong das nächste Glas auf.",
+    "kinder": "Stellen Glas A neben das Zehnerglas.\nLegen ihren Stein auf eine Tippkarte.\nSchütten aus, legen der Reihe nach je ein Ding ins Feld und sagen das Ergebnis.\nFüllen zurück und nehmen Glas B, dann C.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "6 Tabletts mit je 4 Gläsern, 2 Zehnerfeldern, 4 Steinen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Tippkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Füllplan"
+     }
+    ],
+    "kommentar": "Jede Gruppe schätzt dreimal mit demselben Vergleichsglas. Die Rückmeldung nach jedem Glas verbessert den nächsten Tipp.",
+    "auftrag": [
+     "12 Minuten",
+     "Schätzt Glas A, B und C und prüft mit den Zehnerfeldern.",
+     "In der Vierergruppe, jedes Kind legt reihum eins ins Feld",
+     "Zehnerglas, Ablaufkarten",
+     "Fertig, wenn alle drei Gläser geprüft und wieder gefüllt sind.",
+     "Die Zehnerfelder zeigen die Anzahl",
+     "Gläser A, B, C"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Legt die Dinge aus dem Rateglas einzeln neben die aus dem Zehnerglas. Was übrig bleibt, zeigt mehr oder weniger."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Bekommt zusätzlich ein Glas mit 20 Dingen der Gruppe als zweiten Vergleich und sagt vor dem Ausschütten: „näher an 10“ oder „näher an 20“."
+     }
+    ]
+   },
+   {
+    "phase": "Die große Gläserreihe",
+    "min": 11,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Unterrichtsgespräch",
+     "Lernspiel"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Holt von jeder Gruppe das Glas, das auf dem Füllplan markiert ist.\nStellt die sechs Gläser durcheinander: „Vom wenigsten zum meisten. Wer weiß, wie viele drin sind, hilft.“\nLegt zu jedem Glas die Punktekarte.\nFragt: „Welches hat eins mehr als dieses? Wie viele fehlen bis 10?“",
+    "kinder": "Nennen ihre Anzahl, ein Kind stellt das Glas in die Reihe.\nVergleichen die Punktekarten.\nSagen: „9 ist weniger als 11.“\nZeigen die Lücke bis 10 mit den Fingern.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Gruppe 1 ausgewähltes Glas"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Punktekarten"
+     }
+    ],
+    "kommentar": "In der Reihe werden aus einzelnen Schätzungen Zahlen, die zueinander in Beziehung stehen.",
+    "auftrag": [
+     "11 Minuten",
+     "Stellt die sechs Gläser vom wenigsten zum meisten.",
+     "Alle im Kreis, je Gruppe ein Kind",
+     "Punktekarten",
+     "Fertig, wenn jedes Glas seinen Platz hat.",
+     "Punktebilder von links nach rechts vergleichen",
+     "Gläserreihe"
+    ]
+   },
+   {
+    "phase": "Reflexion: Voll heißt nicht viele",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Stellt ein Glas mit 12 Korken neben ein Glas mit 20 Linsen: „Wo sind mehr Dinge?“\nSchüttet beide aus und legt je in Zehnerfelder.\nFragt: „Warum sah das Korkenglas voller aus?“\nDaumenprobe: „Ich kann mit dem Zehnerglas besser schätzen.“",
+    "kinder": "Vermuten: „Bei den Korken.“\nZählen: 12 Korken, 20 Linsen.\nSagen: „Die Korken sind groß und brauchen viel Platz.“\nZeigen mit dem Daumen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 Glas mit 12 Korken, 1 Glas mit 20 Linsen, 4 Zehnerfelder"
+     }
+    ],
+    "kommentar": "Der Irrtum am Ende schützt vor der Regel „voll gleich viel“. Ein Glas taugt nur zum Vergleich, wenn die Dinge darin gleich groß sind."
+   }
+  ],
+  "material": "24 gleiche Gläser aus Kunststoff (etwa 1 l) für die Gruppen, 4 weitere für vorn, je Gruppe 1 Glas mit 20 Dingen für Erweitert\nKastanien, Muggelsteine, Nudeln, Bausteine, Korken, Kronkorken nach Füllplan\n27 Kastanien für den Einstieg; 12 Korken und 20 Linsen für die Reflexion\n6 Tabletts, 18 Zehnerfelder mit großen Kästchen, 24 Steine zum Tippen, 1 Gong",
+  "notizen": "Plan B\n– Zeit knapp: nur die Gläser A und C prüfen.\n– Keine Kastanien: Holzperlen oder große Knöpfe nehmen, in einer Gruppe immer dieselbe Sorte.\nErwartete Ergebnisse\n– Siehe Füllplan. 9 bis 11 gilt als „etwa 10“.\nSicherheit\n– Nichts in den Mund. Gläser auf dem Tablett lassen. Keine Nüsse verwenden.\n– Kronkorken ohne scharfe Kanten aussuchen.\nOrganisation\n– In der Gläserreihe zeigen die Kinder, die gerade kein Glas tragen, die Lücke mit den Fingern.",
+  "sachanalyse": "Schätzen und ordnen\n– Eine größere Menge wird zuerst geschätzt und dann durch Ordnen genau gezählt [[padbenz21 84–85]]\n– Ein fundiertes Zahlverständnis im kleinen Zahlraum geht den größeren Zahlräumen voraus [[pkbor1000 1]]\n– Das Ordnen von Zahlen gibt Aufschluss über die ordinale Zahlvorstellung, denn jede Zahl hat einen zugewiesenen Rang in der Zahlenfolge [[pkbor1000 2]]\n– Nachbarzahlen zu nennen prüft die Vorstellung von der Reihenfolge [[pkbor1000 2]]\n– Strukturiertes Anschauungsmaterial stützt Kinder, die beim Zahlaufbau unsicher sind [[pkbkzl 2]]\nAnzahlen erfassen und vergleichen\n– Mengen lassen sich durch Abzählen, Eins-zu-Eins-Zuordnung oder Strukturen vergleichen [[pkazvh 1]]\n– Schulanfänger erfassen meist nur bis zu vier oder fünf Dinge auf einen Blick [[pkarsv 22]]\n– Material mit Fünfern und Zehnern erleichtert das Erfassen größerer Anzahlen [[pkarsv 22]]\n– Ein Zehnerfeld sollte nicht durchnummeriert sein, weil es um die Gesamtmenge geht [[pkabk 5]]",
+  "lernvoraussetzungen": "Zählen bis 20 wird geübt, das Zehnerfeld ist eingeführt. Die Wörter mehr und weniger sind bekannt. Arbeiten in Vierergruppen am Tablett braucht klare Zeichen.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Dinge einzeln abzählen, ohne eins auszulassen",
+     "kb": "sach",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "die Wörter mehr und weniger gebrauchen",
+     "kb": "sach",
+     "tz": [
+      1,
+      3
+     ]
+    },
+    {
+     "t": "reihum an der Reihe sein",
+     "kb": "selbst",
+     "tz": [
+      2,
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Das vollste Glas hat die meisten Dinge."
+    },
+    {
+     "t": "Schätzen ist geratenes Zählen und soll genau stimmen."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Eins-zu-Eins-Zuordnung für die Basis, zweites Vergleichsglas für Erweitert",
+     "art": "diff"
+    },
+    {
+     "t": "Frage nach dem Unterschied zweier Nachbargläser für schnelle Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Satzmuster „Ich schätze …, weil …“ vorsprechen",
+     "art": "sprache"
+    },
+    {
+     "t": "Ablaufkarten mit Bildzeichen",
+     "art": "material"
+    },
+    {
+     "t": "Gläser vorher füllen und beschriften",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Bei den Eltern nach gleichen Gläsern aus Kunststoff fragen (etwa 1 Liter)",
+    "tage": 14
+   },
+   {
+    "t": "Probefüllen: 20 Kastanien und 12 Korken passen in ein Glas, 17 Korken im Glas von Gruppe 5 auch",
+    "tage": 7
+   },
+   {
+    "t": "Gläser nach Füllplan füllen und unten mit Gruppe und Buchstabe beschriften",
+    "tage": 1
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Tippkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "viel weniger",
+      "r": "",
+      "bild": "punkte:5"
+     },
+     {
+      "v": "etwa 10",
+      "r": "",
+      "bild": "punkte:10"
+     },
+     {
+      "v": "viel mehr",
+      "r": "",
+      "bild": "punkte:20"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Ablaufkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "1 schauen",
+      "r": "",
+      "bild": "zeichen:schauen"
+     },
+     {
+      "v": "2 Stein legen",
+      "r": "",
+      "bild": "zeichen:stein"
+     },
+     {
+      "v": "3 ausschütten und ins Feld",
+      "r": "",
+      "bild": "zeichen:bauen"
+     },
+     {
+      "v": "4 zurück ins Glas",
+      "r": "",
+      "bild": "zeichen:aufraeumen"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Füllplan",
+    "art": "text",
+    "text": "Gruppe: Zehnerglas, A, B, C (das Glas mit * kommt in die Reihe)\n1 Kastanien: 10, 4*, 11, 20\n2 Muggelsteine: 10, 5*, 9, 19\n3 Nudeln: 10, 5, 11, 18*\n4 Bausteine: 10, 4, 9*, 20\n5 Korken: 10, 5, 11*, 17\n6 Kronkorken: 10, 3, 9, 20*\n\nReihe: 4, 5, 9, 11, 18, 20"
+   },
+   {
+    "id": "k4",
+    "name": "Punktekarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "4",
+      "r": "",
+      "bild": "punkte:4"
+     },
+     {
+      "v": "5",
+      "r": "",
+      "bild": "punkte:5"
+     },
+     {
+      "v": "9",
+      "r": "",
+      "bild": "punkte:9"
+     },
+     {
+      "v": "11",
+      "r": "",
+      "bild": "punkte:11"
+     },
+     {
+      "v": "18",
+      "r": "",
+      "bild": "punkte:18"
+     },
+     {
+      "v": "20",
+      "r": "",
+      "bild": "punkte:20"
+     }
+    ]
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Handvoll schätzen",
+   "min": 5,
+   "soz": [
+    "pa"
+   ],
+   "ort": "Tischgruppen",
+   "methoden": [
+    "Lernspiel"
+   ],
+   "tz": [
+    1,
+    2
+   ],
+   "lehrer": "Sagt: „Ein Kind nimmt eine Handvoll Muggelsteine. Das andere schätzt: viel weniger, etwa 10 oder viel mehr. Dann legt ihr ins Zehnerfeld.“\nFragt: „Wer hat die größere Hand? Passt da immer mehr hinein?“",
+   "kinder": "Greifen, schätzen, legen und tauschen die Rollen.\nVergleichen Hände und Anzahlen.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "Muggelsteine, Zehnerfelder"
+    }
+   ],
+   "kommentar": "Die Menge entsteht aus der eigenen Hand und ist jedes Mal neu. Lohnt sich, wenn die Reihe früh steht."
+  },
+  "dida": {
+   "exemplar": "Das Zehnerglas steht für jede Stützgröße beim Schätzen: Man behält eine bekannte Menge im Blick und hält Unbekanntes daneben. Später übernehmen das der Hunderter im Glas und der Meter am Körper.",
+   "gegenwart": "Sechsjährige fragen, ob noch genug Kekse in der Dose sind oder wer mehr Kastanien gesammelt hat. Sie entscheiden dabei oft nach Höhe oder Größe und merken selten, dass das täuschen kann.",
+   "zukunft": "Aus dem Zehnerfeld wird der Zehner als Bündel und damit die Grundlage des Stellenwertsystems. Die Vergleichssprache mehr, weniger und wie viele mehr trägt später Ergänzen und Minusaufgaben.",
+   "struktur": "Ob eine Menge groß wirkt, hängt von der Anzahl, von der Größe der Dinge und von der Lage ab. Nur die Anzahl bleibt beim Umschütten gleich. Sie lässt sich an vollen Zehnern und Resten ablesen.",
+   "zugang": "Gläser mit Dingen zum Anfassen, eine Frage ohne richtige Antwort vor dem Prüfen und ein Stein als Tipp. Auch wer noch unsicher zählt, kann schätzen und eins neben das andere legen.",
+   "reduktion": "Höchstens 20 Dinge und nur drei Schätzstufen statt genauer Zahlen. Gleiche Gläser und je Gruppe eine einzige Sorte machen den Vergleich fair. Dass „etwa 10“ von 9 bis 11 reicht, wird als Spielregel gesetzt.",
+   "methodik": "Jede Gruppe behält ihr Zehnerglas, damit die Kinder nicht wandern und jedes Mal dasselbe Maß vor sich haben. Der Stein liegt vor dem Ausschütten, so kann niemand den Tipp nachbessern. Die Gläser mit verschiedenen Sorten treffen erst am Ende aufeinander, weil dann das Maß gesichert ist.",
+   "diff": "Alle legen Tippsteine und prüfen. Basis: nur mehr oder weniger, Prüfen durch Gegenüberlegen. Erweitert: zwei Vergleichsgläser und Unterschiede in der Reihe nennen. Die Lehrkraft entscheidet nach Glas A: Wer beim Legen ins Feld Kästchen doppelt belegt, legt gegenüber.",
+   "schwierig": "Kinder zählen heimlich durch das Glas: das Glas nach kurzem Zeigen zudecken. Ein Kind will den Stein umlegen: erklären, dass ein daneben liegender Tipp erlaubt ist. Beim Zurückfüllen fehlen Dinge: Tablett absuchen und mit dem Füllplan zählen."
+  },
+  "ziele": [
+   "Der Schüler kann vor dem Zählen im Vergleich mit dem Zehnerglas durch Legen eines Steins die Anzahl in einem Rateglas schätzen.",
+   "Der Schüler kann an zwei Zehnerfeldern ohne ein Ding doppelt zu legen die Dinge aus dem Glas ordnen.",
+   "Der Schüler kann an der Gläserreihe mit den Wörtern „mehr“ und „weniger“ sechs Gläser vom wenigsten zum meisten sortieren.",
+   "Der Schüler kann an zwei sehr verschieden vollen Gläsern in eigenen Worten erklären, warum ein volles Glas nicht die meisten Dinge haben muss."
+  ]
+ },
+ "blaetter": [],
+ "quellenThemen": [
+  "mathe/zahlen-bis-20"
+ ]
+}

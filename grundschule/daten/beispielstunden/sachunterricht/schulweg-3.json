@@ -1,0 +1,646 @@
+{
+ "thema": "sachunterricht/schulweg",
+ "titel": "Kürzer ist nicht sicherer: Unser Schulwegplan für die Neuen",
+ "kurz": "Die Kinder prüfen drei Wege auf einem Übungsplan, einigen sich auf Prüffragen und machen daraus einen Schulwegplan für die Neuen.",
+ "klasse": "3",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Wege auf Plänen nach Sicherheit prüfen, begründet vergleichen und für Jüngere festhalten",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode",
+    "sozial"
+   ],
+   "quelle": {
+    "id": "th26-s-19",
+    "t": "Verkehrssituationen beobachten, beschreiben und verkehrssichere Verhaltensweisen ableiten (DS),"
+   }
+  },
+  "kinderziel": "Heute finde ich heraus, welcher Weg der sicherste ist, und erkläre es anderen.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Übungsplan mit den Beobachtungskarten",
+     "mass": "richtig",
+     "inhalt": "die Gefahrenstellen der drei Wege",
+     "op": "markieren"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "für die Wege A und B mit den drei Prüfzeichen",
+     "erw": "für alle drei Wege mit Ausfahrt und Kurve"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an der Tabelle",
+     "mass": "anhand von mindestens zwei Merkmalen",
+     "inhalt": "die drei Wege nach ihrer Sicherheit",
+     "op": "vergleichen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Urteil „sicher“ oder „nicht sicher“",
+     "erw": "mit dem Fall der ausgefallenen Ampel und abgewogenen Vor- und Nachteilen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "in der Wegekonferenz",
+     "mass": "nachvollziehbar",
+     "inhalt": "",
+     "op": "begründen",
+     "nach": "warum der kürzeste Weg nicht immer der sicherste ist"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit einem Grund von den Karten",
+     "erw": "gegen Nachfragen und auch mit einem Haken des eigenen Vorschlags"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "auf dem Ortsplan der Schulumgebung",
+     "mass": "gemeinsam mit Hilfe der Prüffragen",
+     "inhalt": "sichere und unsichere Stellen",
+     "op": "eintragen"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "an zwei bekannten Stellen",
+     "erw": "mit einem Hinweis für Eltern zu einer Stelle mit Haken"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Drei Wege, eine Wahl",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Kinositz",
+    "methoden": [
+     "Stummer Impuls",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Projiziert den Übungsplan und wartet.\nErzählt: „Mia geht ab morgen allein zur Schule. Sie hat drei Wege: A ist 300 m lang, B 420 m, C 500 m.“\nLässt jedes Kind still einen Zettel mit A, B oder C in eine Dose legen.\nZählt die Zettel, schreibt die Zahlen an und fragt: „Was müssten wir über die Wege wissen, um sicher zu sein?“\nHält die Antworten als Vermutungen fest.",
+    "kinder": "Schauen den Plan an und wählen still.\nVermuten: „A ist am schnellsten.“ Fragen: „Gibt es da eine Ampel?“ „Parken da Autos?“",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "24 kleine Zettel, 1 Dose"
+     }
+    ],
+    "kommentar": "Die Wahl ohne Informationen erzeugt ein Problem, das sich nur durch Prüfen lösen lässt. Die stille Wahl verhindert, dass alle dem Ersten folgen."
+   },
+   {
+    "phase": "Den Übungsplan prüfen",
+    "min": 20,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Mathekonferenz"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Teilt Gruppen zu je vier Kindern ein und gibt jeder die Beobachtungskarten und das Blatt.\nErklärt: „Lest die Karte, sucht die Zahl im Plan, zeichnet ein Zeichen. Dann erst urteilen.“\nFragt an den Tischen: „Was stört auf diesem Weg? Und was ist gut?“\nGibt Basisgruppen die Prüfzeichen und Weg B zum Anfang.",
+    "kinder": "Lesen die Karten, zeichnen Ampel, Zebrastreifen, parkende Autos, Ausfahrt oder Auge mit Strich an die Zahlen.\nFüllen die Tabelle aus und einigen sich auf ein Urteil.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Beobachtungen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Prüfzeichen"
+     }
+    ],
+    "kommentar": "Die Informationen stehen getrennt vom Plan, so müssen die Kinder Karte und Ort zusammenbringen. Das Zeichnen macht ein Urteil erst möglich.",
+    "auftrag": [
+     "20 Minuten",
+     "Prüft alle Wege und tragt ein, was gut und schlecht ist.",
+     "In Vierergruppen mit Aufgaben: Vorlesen, Zeichnen, Schreiben, Prüfen",
+     "Beobachtungskarten, Prüfzeichen",
+     "Fertig, wenn die Tabelle voll ist.",
+     "Die Gruppe vergleicht mit einer zweiten Gruppe",
+     "Übungsplan und Tabelle"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Prüft Weg B und Weg A mit den drei Prüfzeichen und trägt nur das Urteil ein."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Prüft alle drei Wege und bearbeitet danach den Fall zur ausgefallenen Ampel."
+     }
+    ]
+   },
+   {
+    "phase": "Wegekonferenz",
+    "min": 16,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Präsentation",
+     "Unterrichtsgespräch",
+     "Tafelbild entwickeln"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Lässt drei Gruppen je ihr Urteil zu einem Weg vertreten.\nFragt: „Warum ist der kurze Weg nicht der beste?“ „Ist der sicherste Weg ganz ohne Haken?“\nStellt den Fall vor: „Die Ampel ist heute aus.“ Lässt Meinungen begründen.\nSchreibt die Prüffragen an die Tafel und lässt sie von den Kindern formulieren.\nZeigt noch einmal die Wahl vom Anfang: „Wer wählt jetzt anders? Warum?“",
+    "kinder": "Vertreten ihr Urteil und hören zu.\nBegründen: „A geht schnell, aber man sieht die Autos zu spät.“\nFormulieren Prüffragen wie „Sehe ich weit?“ und schreiben sie bei Aufgabe 2 aufs Blatt.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Die Kinder begründen vor anderen, weshalb die Länge allein nicht zählt. Aus den Urteilen entstehen die Prüffragen, die gleich gebraucht werden.",
+    "auftrag": [
+     "16 Minuten",
+     "Stellt euer Urteil vor und begründet es.",
+     "Klasse, je Gruppe eine Sprecherin oder ein Sprecher",
+     "Plan an der Wand, Tabelle",
+     "Fertig, wenn vier Prüffragen an der Tafel stehen.",
+     "Alle prüfen, ob die Fragen zu jedem Weg passen",
+     "Wegekonferenz"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Nennt zu einem Weg einen Grund, den die Karte zeigt."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Verteidigt das Urteil zum Fall mit ausgefallener Ampel gegen Nachfragen."
+     }
+    ]
+   },
+   {
+    "phase": "Bewegungspause: Ampel",
+    "min": 4,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Bewegungspause"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Ruft: „Grün!“, die Kinder gehen auf der Stelle, „Rot!“, sie stehen still, „Kurve!“, sie halten an und drehen den Kopf nach links, rechts, links.",
+    "kinder": "Gehen auf der Stelle, stoppen und schauen.",
+    "medien": [],
+    "kommentar": "Kurze Bewegung mit den Zeichen der Straße entlastet, bevor es um den eigenen Weg geht."
+   },
+   {
+    "phase": "Unser Schulwegplan für die Neuen",
+    "min": 32,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Galeriegang"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Legt jeder Gruppe den Ortsplan der Schulumgebung hin und zeigt die Schule.\nGibt drei Aufgaben an die Tafel: 1. Gefahrenstellen rot einkreisen. 2. Sichere Übergänge grün markieren. 3. Einen Tipp in einem Satz schreiben.\nFragt: „Welche Prüffrage passt hier?“\nLässt die Gruppen nach 20 Minuten in einem Galeriegang die Pläne vergleichen und Fragen stellen.\nSagt deutlich: „Wir schlagen vor. Ob der Weg stimmt, prüfen wir vor Ort mit Erwachsenen.“",
+    "kinder": "Zeigen auf dem Plan bekannte Stellen, prüfen sie mit den Fragen und markieren.\nSchreiben den Tipp auf den Streifen und bei Aufgabe 4 aufs Blatt.\nVergleichen Pläne und überarbeiten eine Stelle.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Gruppe 1 Ortsplan in A3, rote und grüne Stifte"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Tippstreifen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Prüffragen"
+     }
+    ],
+    "kommentar": "Die Prüffragen wandern vom erfundenen Plan auf den eigenen Ort. Ein Ergebnis für die Neuen macht das Urteilen ernst.",
+    "auftrag": [
+     "32 Minuten",
+     "Markiert Gefahren und sichere Übergänge und schreibt einen Tipp.",
+     "In Vierergruppen mit festen Aufgaben",
+     "Prüffragen, Ortsplan, Lehrkraft",
+     "Fertig, wenn mindestens zwei Stellen und ein Tipp eingetragen sind.",
+     "Galeriegang: eine Gruppe fragt nach",
+     "Schulwegplan „Für die Neuen“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Markiert zwei Stellen mit den Prüfzeichen und diktiert oder schreibt den Tipp in einem Satz."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Entscheidet für eine Stelle mit Haken und schreibt dazu einen Hinweis für Eltern."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Welchen Weg würdest du gehen?",
+    "min": 8,
+    "soz": [
+     "kl",
+     "ea"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Exit-Ticket"
+    ],
+    "tz": [
+     1,
+     3
+    ],
+    "lehrer": "Kommt auf Mia zurück: „Welchen Weg empfiehlst du ihr, und was sagst du ihr mit?“\nLässt jedes Kind auf einen Zettel schreiben: „Ich empfehle … , weil …“\nFragt: „Was weißt du über deinen eigenen Weg, was du heute neu prüfen willst?“",
+    "kinder": "Schreiben die Empfehlung mit Grund, lesen zwei vor.\nNennen eine Stelle, die sie mit den Eltern noch einmal ansehen wollen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "24 Zettel"
+     }
+    ],
+    "kommentar": "Der Zettel zeigt, ob jedes Kind selbst ein Urteil mit Grund bilden kann, nicht nur die Gruppe."
+   }
+  ],
+  "material": "Beamer oder großer Ausdruck des Übungsplans\nJe Gruppe 1 Ortsplan der Schulumgebung in A3 (6 Stück), rote und grüne Stifte, Buntstifte\n48 kleine Zettel, 1 Dose",
+  "notizen": "Plan B\n– Kein Ortsplan: Die Kinder zeichnen den Weg um die Schule selbst als Skizze.\n– Zeit knapp: Nur die Gefahrenstellen rot markieren, den Tipp im Klassengespräch sammeln.\nErwartete Ergebnisse\n– A nicht sicher, B möglich, C am sichersten. Beim Fall ist B vertretbar, wenn Vorsicht am Lieferwagen genannt wird.\nSicherheit\n– Die Pläne sind Vorschläge. Vor der Weitergabe an die neuen Kinder die Stellen selbst vor Ort prüfen.\n– Keine Wohnadressen einzeichnen.",
+  "sachanalyse": "Sicherer statt kürzer\n– Empfohlen wird der sicherste und nicht unbedingt der kürzeste Weg [[dguvsw]]\n– Ein Schulwegplan zeigt sichere Übergänge [[dguvsw]]\n– Der Schulweg wird zu Fuß mit den Eltern geübt, bis das Kind ihn sicher allein schafft [[dvrsw]]\nÜber die Straße\n– Ohne Ampel quert man nur dort, wo die Straße gut einsehbar ist [[dvrsw]]\n– Am Zebrastreifen wartet man auf das Anhalten, sucht Blickkontakt und geht zügig [[adamo]]\n– Nie aus einer Parklücke, hinter Baustellen oder Bäumen direkt auf die Straße laufen [[vmssw]]\nWarum Kinder aufpassen müssen\n– Sie haben ein engeres Blickfeld und sehen Fahrzeuge von der Seite später [[vmsfg]]\n– Geschwindigkeiten können sie erst ab etwa zehn bis zwölf Jahren schätzen [[dvrkv]]",
+  "lernvoraussetzungen": "Die Kinder kennen Ampel und Zebrastreifen, wissen, wie man eine Straße quert, und haben Pläne ihres Klassenraums oder Schulhofs gesehen. Sie lesen kurze Texte und arbeiten in der Gruppe mit verteilten Aufgaben.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Zeichen auf einem einfachen Plan lesen",
+     "kb": "methode",
+     "tz": [
+      1,
+      4
+     ]
+    },
+    {
+     "t": "Regeln zum Überqueren kennen",
+     "kb": "sach",
+     "tz": [
+      2,
+      3
+     ]
+    },
+    {
+     "t": "in der Gruppe Aufgaben übernehmen",
+     "kb": "selbst",
+     "tz": [
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Der kürzeste Weg ist der beste."
+    },
+    {
+     "t": "An einem Zebrastreifen ist man immer sicher."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Prüfzeichen und nur zwei Wege für Unsichere",
+     "art": "diff"
+    },
+    {
+     "t": "Fall mit ausgefallener Ampel für sichere Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Wörter Übergang, Ausfahrt, Sicht gemeinsam klären",
+     "art": "sprache"
+    },
+    {
+     "t": "Ortsplan vorher drucken und selbst abgehen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Ortsplan der Schulumgebung (etwa 500 m um die Schule) besorgen und sechsmal in A3 kopieren",
+    "tage": 7
+   },
+   {
+    "t": "Die Umgebung selbst abgehen und gefährliche Stellen notieren",
+    "tage": 5
+   },
+   {
+    "t": "Arbeitsblatt kopieren, Beobachtungskarten drucken und schneiden",
+    "tage": 1
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Beobachtungen von Mia und Papa",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Punkt 1: Hier gibt es keinen Übergang. Die Straße macht eine Kurve. Autos sieht man erst spät.",
+      "r": "",
+      "bild": "zeichen:lupe"
+     },
+     {
+      "v": "Punkt 2: Am Rand parken viele Autos dicht hintereinander.",
+      "r": "",
+      "bild": "zeichen:lupe"
+     },
+     {
+      "v": "Punkt 3: Ein Zebrastreifen. Man wartet, bis das Auto angehalten hat.",
+      "r": "",
+      "bild": "zeichen:lupe"
+     },
+     {
+      "v": "Punkt 4: Morgens hält hier oft der Lieferwagen des Bäckers direkt vor dem Zebrastreifen.",
+      "r": "",
+      "bild": "zeichen:lupe"
+     },
+     {
+      "v": "Punkt 5: Eine Ampel für Fußgänger. Die Straße ist hier gerade, man sieht weit.",
+      "r": "",
+      "bild": "zeichen:lupe"
+     },
+     {
+      "v": "Punkt 6: Aus der Tiefgarage fahren Autos über den Gehweg.",
+      "r": "",
+      "bild": "zeichen:lupe"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Prüfzeichen für Basis",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "basis",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Übergang? Zebrastreifen oder Ampel",
+      "r": "",
+      "bild": "zeichen:pfeil"
+     },
+     {
+      "v": "Sicht? Kann ich weit sehen?",
+      "r": "",
+      "bild": "zeichen:schauen"
+     },
+     {
+      "v": "Autos? Steht etwas im Weg?",
+      "r": "",
+      "bild": "zeichen:nein"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Streifen für unseren Tipp",
+    "art": "karten",
+    "gr": "streifen",
+    "stufe": "",
+    "saetze": 12,
+    "liste": [
+     {
+      "v": "Unser Tipp für dich:",
+      "r": "",
+      "bild": "zeichen:schreiben"
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Tafelbild und Lösung zum Übungsplan",
+    "art": "text",
+    "text": "Unsere Prüffragen\n1. Wo gehe ich über die Straße? (Ampel, Zebrastreifen, keine Hilfe)\n2. Kann ich weit sehen?\n3. Steht etwas im Weg? (parkende Autos, Lieferwagen)\n4. Gibt es Ausfahrten?\n\nWeg A (300 m): kein Übergang, Kurve, parkende Autos. Nicht sicher.\nWeg B (420 m): Zebrastreifen, aber morgens oft der Lieferwagen. Geht, wenn man genau schaut.\nWeg C (500 m): Ampel, weite Sicht, eine Ausfahrt. Am sichersten.\n\nAm sichersten heißt nicht ohne Haken. Kürzer heißt nicht sicherer."
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Ein Zeichen für die Neuen",
+   "min": 8,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Aufgaben bearbeiten"
+   ],
+   "tz": [
+    4
+   ],
+   "lehrer": "Sagt: „Die Neuen lesen noch nicht. Erfindet bei Aufgabe 5 ein Zeichen für eine Gefahrenstelle, das man ohne Wörter versteht.“",
+   "kinder": "Zeichnen ein Zeichen und lassen ein Partnerkind raten, was es bedeutet.",
+   "medien": [
+    {
+     "typ": "blatt",
+     "ref": "b1"
+    }
+   ],
+   "kommentar": "Der Perspektivwechsel zu den Jüngeren verlangt, das Wichtigste eines Ortes herauszufiltern. Lohnt sich, wenn die Pläne fertig sind."
+  },
+  "dida": {
+   "gegenwart": "Viele Drittklässler gehen schon allein oder wollen es. Sie wählen Wege nach Gewohnheit oder Länge und hören von Eltern, was gefährlich sei, ohne selbst Merkmale zu prüfen.",
+   "zukunft": "Wer einen Plan nach Merkmalen liest, kann später Wege mit dem Rad, zur neuen Schule oder in fremden Orten beurteilen. Das Abwägen zweier Nachteile wird in Urteilen über Verkehr und Umwelt wieder gebraucht.",
+   "struktur": "Ein Weg ist nicht sicher oder unsicher an sich, sondern an einzelnen Stellen: wo man quert, was man sieht, was im Weg steht. Länge und Sicherheit sind unabhängig voneinander, deshalb muss man beides getrennt prüfen.",
+   "exemplar": "Mias drei Wege stehen für jede Entscheidung zwischen Abkürzung und Umweg. Die vier Prüffragen lassen sich auf den Weg zum Sport oder zu Freunden übertragen.",
+   "zugang": "Eine Wahl ohne Wissen macht die Kinder neugierig, die Karten liefern die fehlenden Beobachtungen. Der Plan ordnet sie an einem Ort, die Tabelle zwingt zum Vergleichen.",
+   "bildung": "Die Kinder erfahren, dass öffentliche Räume gestaltet sind und dass man sie prüfen und beurteilen kann. Sie erleben sich als Menschen, die Jüngeren mit gut begründetem Rat helfen.",
+   "reduktion": "Ausgewählt sind Übergang, Sicht, Hindernisse und Ausfahrten. Verkehrszeichen und Verkehrsmenge bleiben weg, ebenso die Geschwindigkeit, die Kinder erst mit etwa zehn bis zwölf Jahren schätzen können. Der Übungsplan ist erfunden und bewusst vereinfacht, damit jeder Weg genau prüfbare Haken hat.",
+   "lernaufgabe": "„Macht einen Plan, der den neuen Kindern zeigt, wo sie sicher gehen können, und schreibt einen Tipp.“ Die Aufgabe verlangt, für andere zu entscheiden. Das führt zu der Frage, woran man Sicherheit erkennt und was man noch nicht weiß.",
+   "methodik": "Erst der erfundene Plan mit festen Merkmalen, dann der eigene Ort. Umgekehrt wüsste niemand, worauf er achten soll. Die Beobachtungen liegen auf Karten, damit die Kinder sie dem Ort zuordnen müssen, und die Konferenz macht aus Urteilen Prüffragen.",
+   "diff": "Alle prüfen, begründen und zeichnen. Basis hat drei Prüfzeichen und zwei Wege, Erweitert alle Wege und den Fall mit ausgefallener Ampel. Die Lehrkraft entscheidet nach den ersten fünf Minuten am Tisch, wer die Prüfzeichen braucht.",
+   "schwierig": "Kinder wählen C nur, weil er der längste ist: nach dem Grund am Ort fragen. Der Zebrastreifen gilt als völlig sicher: die Karte zum Lieferwagen vorlesen. Die Gruppe streitet um den eigenen Ort: als offene Frage notieren und später vor Ort prüfen.",
+   "momente": "Beim Zeichnen: Findet das Kind die Zahl und wählt das passende Zeichen? In der Konferenz: Nennt es einen Ort und nicht nur ein Gefühl? Beim eigenen Plan: Prüft es eine Stelle mit den Fragen oder markiert es nach Erinnerung?"
+  },
+  "ziele": [
+   "Der Schüler kann am Übungsplan mit den Beobachtungskarten richtig die Gefahrenstellen der drei Wege markieren.",
+   "Der Schüler kann an der Tabelle anhand von mindestens zwei Merkmalen die drei Wege nach ihrer Sicherheit vergleichen.",
+   "Der Schüler kann in der Wegekonferenz nachvollziehbar begründen, warum der kürzeste Weg nicht immer der sicherste ist.",
+   "Der Schüler kann auf dem Ortsplan der Schulumgebung gemeinsam mit Hilfe der Prüffragen sichere und unsichere Stellen eintragen."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Übungsplan: Mias drei Wege",
+   "s": {
+    "titel": "Mias drei Wege zur Schule",
+    "groesse": 13,
+    "lin": "4",
+    "klasse": "3"
+   },
+   "bs": [
+    {
+     "src": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 360' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><g stroke-width='2'><path d='M5 118C20 140 35 150 70 150H395M5 160C20 182 35 192 70 192H395'/><text x='282' y='176' font-family='sans-serif' font-size='13' font-weight='normal' text-anchor='middle' fill='black' stroke='none'>Lindenstraße</text><rect x='14' y='255' width='68' height='34'/><text x='48' y='277' font-family='sans-serif' font-size='12' font-weight='normal' text-anchor='middle' fill='black' stroke='none'>Mias Haus</text><rect x='315' y='28' width='70' height='40'/><text x='350' y='53' font-family='sans-serif' font-size='14' font-weight='bold' text-anchor='middle' fill='black' stroke='none'>Schule</text><path d='M40 255V85H315' stroke-dasharray='9 5'/><path d='M65 255V235H190V100H315 ' stroke-width='3'/><path d='M82 275H330V68' stroke-dasharray='2 5' stroke-width='4'/><path d='M172 150v42M180 150v42M188 150v42M196 150v42M204 150v42'/><rect x='320' y='140' width='8' height='22' fill='black'/><rect x='332' y='140' width='8' height='0'/><rect x='10' y='180' width='26' height='13' transform='rotate(28 23 186)'/><rect x='46' y='195' width='28' height='14'/><rect x='80' y='195' width='28' height='14'/><rect x='138' y='194' width='34' height='18' fill='gray'/><path d='M330 235h40M355 228l15 7-15 7'/><text x='50' y='75' font-family='sans-serif' font-size='12' font-weight='bold' text-anchor='middle' fill='black' stroke='none'>Weg A</text><text x='235' y='115' font-family='sans-serif' font-size='12' font-weight='bold' text-anchor='middle' fill='black' stroke='none'>Weg B</text><text x='365' y='108' font-family='sans-serif' font-size='12' font-weight='bold' text-anchor='middle' fill='black' stroke='none'>Weg C</text><circle cx='19' cy='160' r='11' fill='white' stroke-width='2'/><text x='19' y='164' font-family='sans-serif' font-size='13' font-weight='bold' text-anchor='middle' fill='black' stroke='none'>1</text><circle cx='95' cy='224' r='11' fill='white' stroke-width='2'/><text x='95' y='228' font-family='sans-serif' font-size='13' font-weight='bold' text-anchor='middle' fill='black' stroke='none'>2</text><circle cx='218' cy='171' r='11' fill='white' stroke-width='2'/><text x='218' y='175' font-family='sans-serif' font-size='13' font-weight='bold' text-anchor='middle' fill='black' stroke='none'>3</text><circle cx='155' cy='224' r='11' fill='white' stroke-width='2'/><text x='155' y='228' font-family='sans-serif' font-size='13' font-weight='bold' text-anchor='middle' fill='black' stroke='none'>4</text><circle cx='308' cy='128' r='11' fill='white' stroke-width='2'/><text x='308' y='132' font-family='sans-serif' font-size='13' font-weight='bold' text-anchor='middle' fill='black' stroke='none'>5</text><circle cx='355' cy='214' r='11' fill='white' stroke-width='2'/><text x='355' y='218' font-family='sans-serif' font-size='13' font-weight='bold' text-anchor='middle' fill='black' stroke='none'>6</text><path d='M5 305H395'/><text x='8' y='322' font-family='sans-serif' font-size='12' font-weight='normal' text-anchor='start' fill='black' stroke='none'>gestrichelt: Weg A, 300 m</text><text x='8' y='338' font-family='sans-serif' font-size='12' font-weight='normal' text-anchor='start' fill='black' stroke='none'>durchgezogen: Weg B, 420 m</text><text x='8' y='354' font-family='sans-serif' font-size='12' font-weight='normal' text-anchor='start' fill='black' stroke='none'>gepunktet: Weg C, 500 m</text><text x='230' y='322' font-family='sans-serif' font-size='12' font-weight='normal' text-anchor='start' fill='black' stroke='none'>Die Zahlen: Dort schau nach</text><text x='230' y='338' font-family='sans-serif' font-size='12' font-weight='normal' text-anchor='start' fill='black' stroke='none'>auf den Beobachtungskarten.</text></g></svg>",
+     "ratio": 0.9,
+     "breite": 100,
+     "align": "mitte",
+     "rahmen": true,
+     "unter": "",
+     "typ": "bild"
+    },
+    {
+     "zellen": [
+      [
+       "Weg",
+       "Wie komme ich hinüber?",
+       "Was ist der Haken?",
+       "Mein Urteil"
+      ],
+      [
+       "A, 300 m",
+       "[kein Übergang]",
+       "[Kurve, parkende Autos]",
+       "[nicht sicher]"
+      ],
+      [
+       "B, 420 m",
+       "[Zebrastreifen]",
+       "[Lieferwagen]",
+       "[geht]"
+      ],
+      [
+       "C, 500 m",
+       "[Ampel]",
+       "[Ausfahrt]",
+       "[am sichersten]"
+      ]
+     ],
+     "zl": 4,
+     "sp": 4,
+     "kopf": true,
+     "zh": 12,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "anw": "Zeichne an jede Zahl ein Zeichen. Fülle dann die Tabelle aus."
+    },
+    {
+     "anw": "Schreibe unsere Prüffragen für jeden Weg auf.",
+     "loesung": "Wo gehe ich über die Straße? Kann ich weit sehen? Steht etwas im Weg? Gibt es Ausfahrten?",
+     "niveau": 1,
+     "z": 4,
+     "lin": "4",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Der Fall: Die Ampel an Weg C ist heute aus. Welchen Weg soll Mia nehmen? Schreibe die Begründung für ihre Eltern.",
+     "loesung": "Zum Beispiel Weg B: Der Zebrastreifen ist ein Übergang. Vor dem Lieferwagen bleibt Mia stehen, schaut vorbei und geht erst, wenn das Auto hält. Weg C ohne Ampel nur mit einem Erwachsenen.",
+     "niveau": 3,
+     "z": 6,
+     "lin": "4",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Unser Tipp für die neuen Kinder:",
+     "loesung": "Zum Beispiel: Nimm den Weg mit der Ampel, auch wenn er länger ist.",
+     "niveau": 1,
+     "z": 3,
+     "lin": "4",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Erfinde ein Zeichen für eine Gefahrenstelle. Male es.",
+     "loesung": "Zum Beispiel ein Auge mit einem Strich für schlechte Sicht.",
+     "niveau": 0,
+     "z": 0,
+     "lin": "0",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       ""
+      ]
+     ],
+     "zl": 1,
+     "sp": 1,
+     "kopf": false,
+     "zh": 35,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    }
+   ]
+  }
+ ]
+}

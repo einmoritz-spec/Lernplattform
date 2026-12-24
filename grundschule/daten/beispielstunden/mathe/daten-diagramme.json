@@ -155,8 +155,8 @@
     "tz": [
      1
     ],
-    "lehrer": "Gibt jedem Kind genau einen Klebezettel: „Male oder schreibe dein Spiel darauf.“\nLässt alle Zettel durcheinander auf den Boden legen und fragt: „Wer gewinnt? Kann man das sehen?“\nZeigt, wie man beim Zählen abhakt und Fünfer bündelt.",
-    "kinder": "Geben ihre Stimme ab, jedes Kind genau einmal.\nSagen, dass man im Durcheinander schlecht zählen kann.\nLesen reihum die Zettel vor, die anderen führen die Strichliste und zählen am Ende zusammen.",
+    "lehrer": "Gibt jedem Kind genau einen Klebezettel: „Male oder schreibe dein Spiel darauf.“\nLässt alle Zettel durcheinander auf den Boden legen und fragt: „Wer gewinnt? Kann man das sehen?“\nLegt das Blatt „Unsere Umfrage“ auf Klemmbretter und zeigt an der Tafel: ein Zettel, ein Strich, der fünfte Strich quer.\nLässt reihum je ein Kind einen Zettel aufheben und vorlesen. Fragt am Ende: „Wie viele Striche müssten es zusammen sein?“",
+    "kinder": "Geben ihre Stimme ab, jedes Kind genau einmal.\nSagen, dass man im Durcheinander schlecht zählen kann.\nSehen beim Bündeln zu und machen den ersten Fünfer in der Luft nach.\nLesen reihum die Zettel vor, alle machen für jeden Zettel einen Strich. Zählen zusammen: so viele Striche wie Kinder.",
     "medien": [
      {
       "typ": "blatt",
@@ -185,7 +185,7 @@
      "kl",
      "ga"
     ],
-    "ort": "Sitzkreis",
+    "ort": "Tischgruppen",
     "methoden": [
      "Unterrichtsgespräch",
      "Erkunden"
@@ -194,8 +194,8 @@
      2,
      3
     ],
-    "lehrer": "Klebt die Zettel an die Tafel, aber absichtlich schief: ungleiche Abstände, eine Reihe beginnt höher. Fragt: „Die Reihe sieht am höchsten aus. Gewinnt sie wirklich?“\nLässt die Kinder das Bild reparieren.\nFührt die Wörter Säule, Grundlinie und Säulendiagramm ein.\nGibt jeder Gruppe Steckwürfel für vier Türme.",
-    "kinder": "Entdecken, dass das Bild täuscht: „Die fängt weiter oben an.“\nSetzen alle Reihen auf eine Linie, gleiche Abstände.\nBauen die vier Säulen mit Steckwürfeln nach und vergleichen: „Fangen ist höher als Klettern.“",
+    "lehrer": "Holt alle vor die Tafel und klebt die Zettel an, aber absichtlich schief: ungleiche Abstände, die Reihe „Klettern“ beginnt höher. Fragt: „Diese Reihe reicht am höchsten. Gewinnt sie wirklich?“\nLässt Kinder das Bild reparieren.\nHängt die Wortkarten Säule, Grundlinie und Säulendiagramm an die passenden Stellen.\nSchickt die Gruppen an die Tische: „Jedes Kind baut eine Säule als Würfelturm.“",
+    "kinder": "Entdecken, dass das Bild täuscht: „Die fängt weiter oben an.“\nSetzen alle Reihen auf eine Linie, mit gleichen Abständen.\nZeigen Säule und Grundlinie mit dem Finger.\nBauen an den Tischen vier Türme und vergleichen: „Fangen ist höher als Klettern.“",
     "medien": [
      {
       "typ": "frei",
@@ -204,9 +204,19 @@
      {
       "typ": "frei",
       "name": "je Gruppe etwa 30 Steckwürfel"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Wortkarten Säulendiagramm"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Tafelbild"
      }
     ],
-    "kommentar": "Der absichtlich falsche Aufbau führt zur Regel, dass alle Säulen an der Grundlinie beginnen [[pkdcheck pkdcheck:1]]. Klebezettel und Würfel sichern den handelnden Zugang, bevor gezeichnet wird.",
+    "kommentar": "Der absichtlich falsche Aufbau führt zur Regel, dass alle Säulen an der Grundlinie beginnen [[pkdcheck pkdcheck:1]]. Die Kinder formulieren die Regel als Reparatur und bauen sie mit Würfeln nach.",
     "auftrag": [
      "12 Minuten",
      "Repariert das Zettelbild und baut die Säulen mit Würfeln nach.",
@@ -249,8 +259,8 @@
      2,
      3
     ],
-    "lehrer": "Zeigt am Kästchenraster: „Ein Kind ist ein Kästchen. Wo beginnt ihr?“\nGeht herum und lässt einzelne Kinder mit dem Finger zeigen, wie viele Kästchen zu einer Antwort gehören.\nFragt: „Wie viele mehr sind es bei Fangen als bei Klettern? Wie findest du das?“",
-    "kinder": "Malen die vier Säulen und schreiben die Anzahl darüber.\nPrüfen mit dem Prüfsatz bei Aufgabe 3 und tauschen die Blätter mit dem Nachbarkind.\nSchreiben zwei Sätze mit „mehr“ oder „weniger“.",
+    "lehrer": "Zeigt am Kästchenraster: „Ein Kind ist ein Kästchen. Wo beginnt ihr?“\nGeht herum und lässt einzelne Kinder mit dem Finger zeigen, wie viele Kästchen zu einer Antwort gehören.\nFragt: „Wie viele mehr sind es bei Fangen als bei Klettern? Wie findest du das?“\nSammelt zwei Sätze mit „mehr“ und „weniger“ ein.",
+    "kinder": "Malen die vier Säulen von der Grundlinie aus und schreiben die Anzahl darüber.\nZeigen an ihren Säulen und erklären.\nStellen zwei Türme nebeneinander und zählen die überstehenden Würfel.\nPrüfen mit Aufgabe 3, schreiben zwei Sätze und tauschen die Blätter mit dem Nachbarkind.",
     "medien": [
      {
       "typ": "blatt",
@@ -266,7 +276,7 @@
       "name": "Timer"
      }
     ],
-    "kommentar": "Das Raster nimmt das Messen ab, die Aufmerksamkeit bleibt bei Anzahl und Grundlinie [[pkdkosammeln 3]]. „Wie viel mehr?“ wird ausdrücklich gefragt, denn manche Kinder nennen dann nur die höchste Säule [[pkdkolesen 3]].",
+    "kommentar": "Das Raster nimmt das Messen ab, die Aufmerksamkeit bleibt bei Anzahl und Grundlinie. „Wie viele mehr?“ wird ausdrücklich gefragt, denn manche Kinder verbinden „mehr“ nur mit der höchsten Säule [[pkdkolesen 3]].",
     "auftrag": [
      "15 Minuten",
      "Zeichne das Säulendiagramm und schreibe zwei Sätze.",
@@ -294,23 +304,38 @@
      3,
      4
     ],
-    "lehrer": "Gibt das Diagramm der Klasse 2b aus: „Eine andere Klasse hat dieselbe Frage gestellt.“\nLässt die Fragen allein lösen, die Aussagen zu zweit.\nFragt bei „weiß man nicht“: „Was müssten wir dafür noch herausfinden?“",
-    "kinder": "Lesen Anzahlen ab, rechnen Unterschiede und die Gesamtzahl.\nEntscheiden bei jeder Aussage, ob sie stimmt, und zeigen die Stelle im Diagramm.\nSagen zum Beispiel: „Ob Mädchen das wählen, steht da nicht. Man müsste Mädchen und Jungen getrennt zählen.“",
+    "lehrer": "Verteilt das Blatt „Die Klasse nebenan“: „Die Klasse 2b hat dieselbe Frage gestellt.“\nLässt die Aufgaben 1 bis 5 allein lösen, die Aussagen in Aufgabe 6 zu zweit.\nFragt bei „weiß man nicht“: „Was müssten wir dafür noch herausfinden?“\nBespricht zum Schluss zwei Aussagen an der Tafel: eine, die nicht stimmt, und eine, die man nicht prüfen kann.",
+    "kinder": "Lesen Anzahlen ab, rechnen Unterschied und Gesamtzahl.\nEntscheiden bei jeder Aussage zu zweit und zeigen die Stelle im Diagramm.\nSagen zum Beispiel: „Ob Mädchen das wählen, steht da nicht. Man müsste Mädchen und Jungen getrennt zählen.“\nBegründen die zwei Aussagen mit dem Finger am Diagramm.",
     "medien": [
      {
       "typ": "blatt",
       "ref": "b2"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Lösungen Klasse 2b"
      }
     ],
     "kommentar": "Ein fremdes Diagramm zeigt, ob die Kinder ablesen können, ohne die Werte schon zu kennen. Aussagen zu prüfen, auch solche ohne Antwort im Diagramm, gehört zum Lesen von Daten [[pkddiakds pkddiakds:1]].",
     "auftrag": [
      "13 Minuten",
      "Beantworte die Fragen und prüfe die Aussagen.",
-     "Fragen allein, Aussagen mit dem Nachbarkind",
-     "Lineal oder Papierstreifen zum Ablesen",
-     "Fertig, wenn Fragen und Aussagen bearbeitet sind.",
+     "Aufgaben 1 bis 5 allein, Aufgabe 6 mit dem Nachbarkind",
+     "Papierstreifen quer an die Säule legen und links ablesen",
+     "Fertig, wenn alle Aussagen angekreuzt sind.",
      "Vergleicht und zeigt euch die Stelle im Diagramm.",
      "Blatt „Die Klasse nebenan“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Aufgaben 1 bis 3 mit Papierstreifen zum Ablesen, in Aufgabe 6 die ersten zwei Aussagen. Die Frage „Wo siehst du das?“ wird mit dem Finger beantwortet."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Alle Aufgaben, zu jedem „weiß man nicht“ sagen, was man noch fragen müsste, dann in Aufgabe 7 eigene Fragen für das Nachbarkind."
+     }
     ]
    },
    {
@@ -340,11 +365,11 @@
       "name": "Plakat mit Zielscheibe und Klebepunkte"
      }
     ],
-    "kommentar": "Die Antwort auf die Eingangsfrage macht den Nutzen der Daten sichtbar. Die Zielscheibe zeigt, wer in der nächsten Stunde noch mit Würfeln bauen sollte."
+    "kommentar": "Die Antwort auf die Eingangsfrage zeigt, wozu gezählt wurde. Die Zielscheibe zeigt der Lehrkraft, wer beim nächsten Diagramm noch mit Würfeln beginnen sollte."
    }
   ],
-  "material": "Je Kind: Blatt „Unsere Umfrage“, Blatt „Die Klasse nebenan“, ein Klebezettel\nJe Tischgruppe: etwa 30 Steckwürfel in vier Farben\nFür die Lehrkraft: Ball, Springseil, Fangtuch, Foto vom Klettergerüst, Plakat mit Zielscheibe, Klebepunkte, Lineale oder Papierstreifen zum Ablesen, Timer\nHat eine Antwort mehr als 15 Stimmen, werden auf dem Raster oben Kästchen dazugezeichnet.",
-  "notizen": "Didaktischer Schwerpunkt\n– Ein Kind ist ein Kästchen und alle Säulen beginnen an derselben Linie. Erst dann kann man Säulen vergleichen.\n– Vom echten Zettel über den Würfelturm zum gezeichneten Diagramm wird schrittweise abstrahiert.\n\nDifferenzierung\n– Basis: Säulen zuerst mit Würfeln bauen, im Blatt 2 reichen die ersten beiden Fragen und zwei Aussagen.\n– Erweitert: eigene Frage mit „Wie viele mehr?“, begründen, was man für „weiß man nicht“ noch fragen müsste.\n– Sprache: Säule, Grundlinie, mehr, weniger hängen mit Bild an der Tafel.\n\nWenn die Zeit knapp wird\n– Die Würfeltürme baut nur die Lehrkraft mit zwei Kindern vor, die Aussagen auf Blatt 2 werden gemeinsam gelöst.",
+  "material": "Je Kind: Blatt „Unsere Umfrage“, Blatt „Die Klasse nebenan“, 1 gleich großer Klebezettel, 1 Klebepunkt, 1 Klemmbrett, 1 Papierstreifen zum Ablesen\nJe Tischgruppe: etwa 60 Steckwürfel in vier Farben\nFür die Lehrkraft: Ball, Springseil, Fangtuch, Foto vom Klettergerüst, Plakat mit Zielscheibe, Timer",
+  "notizen": "Plan B\n– Sind die Würfel knapp, baut jede Gruppe nur die zwei höchsten Säulen und zeigt die anderen am Zettelbild.\n– Wenn die Zeit knapp wird, werden die Aussagen auf dem Blatt „Die Klasse nebenan“ gemeinsam gelöst.\n\nErwartete Ergebnisse\n– Die Striche ergeben zusammen die Zahl der anwesenden Kinder.\n– Die Säulen beginnen an einer Linie, ein Kind ist ein Kästchen.\n\nOrganisation\n– Hat eine Antwort mehr als 15 Stimmen, werden auf dem Raster oben Kästchen dazugezeichnet.\n– Wer ein anderes Spiel nennt, wählt aus den vier Antworten das, was ihm am nächsten kommt.",
   "sachanalyse": "Von der Frage zum Diagramm\n– Von einer Frage ausgehend wird die Erhebung geplant und durchgeführt, die Daten werden dokumentiert, aufbereitet und gedeutet [[pkdfm15 11]]\n– Ungeordnete Urlisten werden von strukturierten Darstellungen wie Tabellen und Diagrammen unterschieden [[pkdfm15 17]]\n– Alle Kinder einer Klasse bilden eine Grundgesamtheit, gefragt wird nach einem bestimmten Merkmal [[pkdfm15 15]]\n– Eigene Erhebungen können das Verständnis und die Bedeutsamkeit der Auswertung erhöhen [[pkdfm15 7]]\n\nDas Säulendiagramm\n– Säulen beginnen immer an der Grundlinie und werden von dort nach oben gezeichnet [[pkdcheck pkdcheck:1]]\n– Der handelnde Zugang mit Steckwürfeln, Perlenstäben oder Klebezetteln sichert das Verständnis und wird zunehmend abstrahiert [[pkdcheck pkdcheck:1]]\n– Im Säulendiagramm lassen sich Häufigkeiten übersichtlich darstellen und vergleichen, es ist aber nicht selbsterklärend [[pkdkolesen 2]]\n\nLesen und deuten\n– Aus Diagrammen werden einzelne Werte und Aussagen über die ganze Verteilung entnommen [[pkdfm15 21]]\n– Aussagen werden darauf geprüft, ob sie sich überhaupt prüfen lassen und ob sie stimmen [[pkddiakds pkddiakds:1]]\n– Bei „Wie viel mehr?“ wird der Unterschied zwischen zwei Säulen rechnerisch bestimmt [[pkdkolesen 3]]\n– Typische Fehler sind ungleiche Abstände, fehlende Beschriftungen und Säulen, die nicht an der Grundlinie beginnen [[pkdfehler pkdfehler:1]]",
   "lernvoraussetzungen": "Die Kinder zählen sicher bis 30 und können Unterschiede in diesem Zahlenraum bestimmen. Strichlisten mit Fünferbündeln haben sie vielleicht schon gesehen. Das Säulendiagramm als Darstellung wird in dieser Stunde aufgebaut.",
   "lv": {
@@ -420,7 +445,99 @@
    "Der Schüler kann auf dem Kästchenraster mit gleicher Grundlinie und einem Kästchen je Kind die Ergebnisse als Säulendiagramm darstellen.",
    "Der Schüler kann durch Ablesen am Säulendiagramm rechnerisch richtig den Unterschied zwischen zwei Säulen bestimmen.",
    "Der Schüler kann am Beispiel des Diagramms der Klasse 2b mit Begründung entscheiden, ob eine Aussage stimmt, nicht stimmt oder sich am Diagramm nicht prüfen lässt."
-  ]
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Wortkarten Säulendiagramm",
+    "art": "karten",
+    "gr": "streifen",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "die Säule"
+     },
+     {
+      "v": "die Grundlinie"
+     },
+     {
+      "v": "das Säulendiagramm"
+     },
+     {
+      "v": "mehr"
+     },
+     {
+      "v": "weniger"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Was spielst du in der Pause am liebsten?\nFangen · Seilspringen · Ball spielen · Klettern\n\nSo vergleichen wir Säulen:\n1. Alle beginnen an derselben Grundlinie.\n2. Ein Kind ist ein Kästchen.\n3. Zwischen den Säulen ist gleich viel Platz.\n4. Unter jeder Säule steht ein Name."
+   },
+   {
+    "id": "k3",
+    "name": "Lösungen Klasse 2b",
+    "art": "text",
+    "text": "Fangen 9, Seilspringen 4, Ball spielen 7, Klettern 3\nAufgabe 2: 3 Kinder\nAufgabe 3: Fangen\nAufgabe 4: 9 − 3 = 6 Kinder\nAufgabe 5: 9 + 4 + 7 + 3 = 23 Kinder\nAufgabe 6 der Reihe nach: stimmt · stimmt nicht · weiß man nicht · stimmt · stimmt nicht · weiß man nicht\nAufgabe 7: zum Beispiel „Wie viele Kinder mehr wählen Ball spielen als Klettern?“ (4)"
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Ein Diagramm nach Sätzen",
+   "min": 7,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Lernspiel"
+   ],
+   "tz": [
+    2,
+    3
+   ],
+   "lehrer": "Liest drei Sätze vor und schreibt die Zahlen mit: „Sechs Kinder wählen Fangen. Klettern hat zwei weniger. Ball spielen hat so viele wie Fangen und Klettern zusammen.“\nLässt jedes Paar die drei Säulen aus Würfeln bauen.\nFragt: „Welchen Satz musstet ihr zuerst wissen?“",
+   "kinder": "Bauen zu zweit Türme mit 6, 4 und 10 Würfeln, alle auf einer Linie.\nLegen den Vergleichssatz mit den Würfeln nach.\nErklären: „Erst Fangen, sonst weiß man die anderen nicht.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "je Paar 20 Steckwürfel"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn Paare vor der Reflexion fertig sind. Hier geht der Weg umgekehrt: Aus Sätzen wird ein Diagramm, der Unterschied muss dabei selbst hergestellt werden."
+  },
+  "vorher": [
+   {
+    "t": "Foto vom Klettergerüst der Schule machen und groß zeigen können",
+    "tage": 2
+   },
+   {
+    "t": "Plakat mit Zielscheibe zeichnen",
+    "tage": 1
+   },
+   {
+    "t": "Steckwürfel je Tischgruppe nach Farben abzählen",
+    "tage": 1
+   },
+   {
+    "t": "Wortkarten drucken und schneiden",
+    "tage": 1
+   }
+  ],
+  "dida": {
+   "exemplar": "Die Pausenspielumfrage steht für jede Befragung mit wenigen festen Antworten: Aus einzelnen Stimmen wird erst eine Liste, dann ein Bild, an dem man vergleichen kann. Die Regel „gleiche Grundlinie, ein Kästchen je Kind“ gilt für jedes Säulendiagramm mit Anzahlen.",
+   "gegenwart": "Zweitklässler streiten in der Pause darüber, was alle spielen sollen, und behaupten schnell, „alle“ wollten dasselbe. Mit ihren eigenen Zetteln können sie nachzählen, ob das stimmt.",
+   "zukunft": "Später steht ein Kästchen für fünf oder zehn Dinge und die Daten kommen aus Tabellen, die andere erhoben haben. Beides setzt voraus, dass die Kinder wissen, was eine Säule zählt und wo sie beginnt.",
+   "struktur": "Jedes Kind gibt eine Stimme, jede Stimme wird genau ein Strich und genau ein Kästchen. Deshalb passen Summe der Striche und Klassenstärke zusammen, und die Höhenunterschiede der Säulen sind Unterschiede der Anzahlen. Das gilt nur, wenn alle Säulen auf einer Linie stehen und die Kästchen gleich groß sind.",
+   "zugang": "Die Zettel liegen zuerst als Haufen am Boden, die Frage nach dem Sieger lässt sich so nicht beantworten. An der Tafel wird dann ein Bild gezeigt, das ordentlich aussieht und trotzdem täuscht, weil eine Reihe höher beginnt. Erst dieser Widerspruch macht die Grundlinie zur eigenen Forderung der Kinder.",
+   "reduktion": "Vier Antworten sind vorgegeben, jedes Kind wählt nur eine, und ein Kästchen steht immer für ein Kind. Mehrfachnennungen, Skalen und weitere Diagrammarten bleiben weg, weil sie die Eins-zu-eins-Zuordnung verdecken würden. Der Satz „je höher, desto mehr“ ist unter diesen Bedingungen richtig.",
+   "methodik": "Erhoben wird im Kreis, damit jedes Kind sieht, dass sein Zettel in der Liste landet. Würfeltürme kommen vor dem Raster, weil man Türme nebeneinanderschieben und Unterschiede abzählen kann. Erst das fremde Diagramm der 2b zeigt am Ende, ob die Kinder ablesen können, ohne die Zahlen aus der eigenen Erhebung zu kennen.",
+   "diff": "Alle geben eine Stimme ab, führen die Strichliste und zeichnen vier Säulen. Basis baut jede Säule erst mit Würfeln und liest mit dem Papierstreifen ab, in Aufgabe 6 reichen zwei Aussagen. Erweitert begründet „weiß man nicht“ und schreibt eigene Fragen; die Lehrkraft entscheidet beim Zeichnen daran, ob ein Kind Kästchen ohne Turm abzählen kann.",
+   "schwierig": "Manche Kinder malen eine Säule von oben nach unten oder lassen unten Kästchen frei; die Lehrkraft stellt den Würfelturm daneben und fragt, wo er steht. Bei „Wie viele mehr?“ nennen manche die höhere Zahl; dann werden zwei Türme nebeneinandergestellt und nur die überstehenden Würfel gezählt. „Was nicht da steht, ist falsch“ wird an den Mädchen in der 2b besprochen."
+  }
  },
  "blaetter": [
   {
@@ -429,7 +546,8 @@
    "s": {
     "titel": "Unsere Umfrage",
     "groesse": 15,
-    "lin": "4"
+    "lin": "2",
+    "klasse": "2"
    },
    "bs": [
     {
@@ -488,9 +606,9 @@
      "typ": "aufgabe"
     },
     {
-     "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20418%20291%22%20width%3D%22418%22%20height%3D%22291%22%3E%3Crect%20x%3D%2268%22%20y%3D%226%22%20width%3D%2244%22%20height%3D%2217%22%20fill%3D%22%23fff%22%20stroke%3D%22%238a96a3%22%20stroke-width%3D%221%22/%3E%3Crect%20x%3D%2268%22%20y%3D%2223%22%20width%3D%2244%22%20height%3D%2217%22%20fill%3D%22%23fff%22%20stroke%3D%22%238a96a3%22%20stroke-width%3D%221%22/%3E%3Crect%20x%3D%2268%22%20y%3D%2240%22%20width%3D%2244%22%20height%3D%2217%22%20fill%3D%22%23fff%22%20stroke%3D%22%238a96a3%22%20stroke-width%3D%221%22/%3E%3Crect%20x%3D%2268%22%20y%3D%2257%22%20width%3D%2244%22%20height%3D%2217%22%20fill%3D%22%23fff%22%20stroke%3D%22%238a96a3%22%20stroke-width%3D%221%22/%3E%3Crect%20x%3D%2268%22%20y%3D%2274%22%20width%3D%2244%22%20height%3D%2217%22%20fill%3D%22%23fff%22%20stroke%3D%22%238a96a3%22%20stroke-width%3D%221%22/%3E%3Crect%20x%3D%2268%22%20y%3D%2291%22%20width%3D%2244%22%20height%3D%2217%22%20fill%3D%22%23fff%22%20stroke%3D%22%238a96a3%22%20stroke-width%3D%221%22/%3E%3Crect%20x%3D%2268%22%20y%3D%22108%22%20width%3D%2244%22%20height%3D%2217%22%20fill%3D%22%23fff%22%20stroke%3D%22%238a96a3%22%20stroke-width%3D%221%22/%3E%3Crect%20x%3D%2268%22%20y%3D%22125%22%20width%3D%2244%22%20height%3D%2217%22%20fill%3D%22%23fff%22%20stroke%3D%22%238a96a3%22%20stroke-width%3D%221%22/%3E%3Crect%20x%3D%2268%22%20y%3D%22142%22%20width%3D%2244%22%20height%3D%2217%22%20fill%3D%22%23fff%22%20stroke%3D%22%238a96a3%22%20stroke-width%3D%221%22/%3E%3Crect%20x%3D%2268%22%20y%3D%22159%22%20width%3D%2244%22%20height%3D%2217%22%20fill%3D%22%23fff%22%20stroke%3D%22%238a96a3%22%20stroke-width%3D%221%22/%3E%3Crect%20x%3D%2268%22%20y%3D%22176%22%20width%3D%2244%22%20height%3D%2217%22%20fill%3D%22%23fff%22%20stroke%3D%22%238a96a3%22%20stroke-width%3D%221%22/%3E%3Crect%20x%3D%2268%22%20y%3D%22193%22%20width%3D%2244%22%20height%3D%2217%22%20fill%3D%22%23fff%22%20stroke%3D%22%238a96a3%22%20stroke-width%3D%221%22/%3E%3Crect%20x%3D%2268%22%20y%3D%22210%22%20width%3D%2244%22%20height%3D%2217%22%20fill%3D%22%23fff%22%20stroke%3D%22%238a96a3%22%20stroke-width%3D%221%22/%3E%3Crect%20x%3D%2268%22%20y%3D%22227%22%20width%3D%2244%22%20height%3D%2217%22%20fill%3D%22%23fff%22%20stroke%3D%22%238a96a3%22%20stroke-width%3D%221%22/%3E%3Crect%20x%3D%2268%22%20y%3D%22244%22%20width%3D%2244%22%20height%3D%2217%22%20fill%3D%22%23fff%22%20stroke%3D%22%238a96a3%22%20stroke-width%3D%221%22/%3E%3Ctext%20x%3D%2290%22%20y%3D%22283%22%20font-family%3D%22Arial%2C%20sans-serif%22%20font-size%3D%2213%22%20text-anchor%3D%22middle%22%20fill%3D%22%231f2933%22%3EFangen%3C/text%3E%3Crect%20x%3D%22160%22%20y%3D%226%22%20width%3D%2244%22%20height%3D%2217%22%20fill%3D%22%23fff%22%20stroke%3D%22%238a96a3%22%20stroke-width%3D%221%22/%3E%3Crect%20x%3D%22160%22%20y%3D%2223%22%20width%3D%2244%22%20height%3D%2217%22%20fill%3D%22%23fff%22%20stroke%3D%22%238a96a3%22%20stroke-width%3D%221%22/%3E%3Crect%20x%3D%22160%22%20y%3D%2240%22%20width%3D%2244%22%20height%3D%2217%22%20fill%3D%22%23fff%22%20stroke%3D%22%238a96a3%22%20stroke-width%3D%221%22/%3E%3Crect%20x%3D%22160%22%20y%3D%2257%22%20width%3D%2244%22%20height%3D%2217%22%20fill%3D%22%23fff%22%20stroke%3D%22%238a96a3%22%20stroke-width%3D%221%22/%3E%3Crect%20x%3D%22160%22%20y%3D%2274%22%20width%3D%2244%22%20height%3D%2217%22%20fill%3D%22%23fff%22%20stroke%3D%22%238a96a3%22%20stroke-width%3D%221%22/%3E%3Crect%20x%3D%22160%22%20y%3D%2291%22%20width%3D%2244%22%20height%3D%2217%22%20fill%3D%22%23fff%22%20stroke%3D%22%238a96a3%22%20stroke-width%3D%221%22/%3E%3Crect%20x%3D%22160%22%20y%3D%22108%22%20width%3D%2244%22%20height%3D%2217%22%20fill%3D%22%23fff%22%20stroke%3D%22%238a96a3%22%20stroke-width%3D%221%22/%3E%3Crect%20x%3D%22160%22%20y%3D%22125%22%20width%3D%2244%22%20height%3D%2217%22%20fill%3D%22%23fff%22%20stroke%3D%22%238a96a3%22%20stroke-width%3D%221%22/%3E%3Crect%20x%3D%22160%22%20y%3D%22142%22%20width%3D%2244%22%20height%3D%2217%22%20fill%3D%22%23fff%22%20stroke%3D%22%238a96a3%22%20stroke-width%3D%221%22/%3E%3Crect%20x%3D%22160%22%20y%3D%22159%22%20width%3D%2244%22%20height%3D%2217%22%20fill%3D%22%23fff%22%20stroke%3D%22%238a96a3%22%20stroke-width%3D%221%22/%3E%3Crect%20x%3D%22160%22%20y%3D%22176%22%20width%3D%2244%22%20height%3D%2217%22%20fill%3D%22%23fff%22%20stroke%3D%22%238a96a3%22%20stroke-width%3D%221%22/%3E%3Crect%20x%3D%22160%22%20y%3D%22193%22%20width%3D%2244%22%20height%3D%2217%22%20fill%3D%22%23fff%22%20stroke%3D%22%238a96a3%22%20stroke-width%3D%221%22/%3E%3Crect%20x%3D%22160%22%20y%3D%22210%22%20width%3D%2244%22%20height%3D%2217%22%20fill%3D%22%23fff%22%20stroke%3D%22%238a96a3%22%20stroke-width%3D%221%22/%3E%3Crect%20x%3D%22160%22%20y%3D%22227%22%20width%3D%2244%22%20height%3D%2217%22%20fill%3D%22%23fff%22%20stroke%3D%22%238a96a3%22%20stroke-width%3D%221%22/%3E%3Crect%20x%3D%22160%22%20y%3D%22244%22%20width%3D%2244%22%20height%3D%2217%22%20fill%3D%22%23fff%22%20stroke%3D%22%238a96a3%22%20stroke-width%3D%221%22/%3E%3Ctext%20x%3D%22182%22%20y%3D%22283%22%20font-family%3D%22Arial%2C%20sans-serif%22%20font-size%3D%2213%22%20text-anchor%3D%22middle%22%20fill%3D%22%231f2933%22%3ESeilspringen%3C/text%3E%3Crect%20x%3D%22252%22%20y%3D%226%22%20width%3D%2244%22%20height%3D%2217%22%20fill%3D%22%23fff%22%20stroke%3D%22%238a96a3%22%20stroke-width%3D%221%22/%3E%3Crect%20x%3D%22252%22%20y%3D%2223%22%20width%3D%2244%22%20height%3D%2217%22%20fill%3D%22%23fff%22%20stroke%3D%22%238a96a3%22%20stroke-width%3D%221%22/%3E%3Crect%20x%3D%22252%22%20y%3D%2240%22%20width%3D%2244%22%20height%3D%2217%22%20fill%3D%22%23fff%22%20stroke%3D%22%238a96a3%22%20stroke-width%3D%221%22/%3E%3Crect%20x%3D%22252%22%20y%3D%2257%22%20width%3D%2244%22%20height%3D%2217%22%20fill%3D%22%23fff%22%20stroke%3D%22%238a96a3%22%20stroke-width%3D%221%22/%3E%3Crect%20x%3D%22252%22%20y%3D%2274%22%20width%3D%2244%22%20height%3D%2217%22%20fill%3D%22%23fff%22%20stroke%3D%22%238a96a3%22%20stroke-width%3D%221%22/%3E%3Crect%20x%3D%22252%22%20y%3D%2291%22%20width%3D%2244%22%20height%3D%2217%22%20fill%3D%22%23fff%22%20stroke%3D%22%238a96a3%22%20stroke-width%3D%221%22/%3E%3Crect%20x%3D%22252%22%20y%3D%22108%22%20width%3D%2244%22%20height%3D%2217%22%20fill%3D%22%23fff%22%20stroke%3D%22%238a96a3%22%20stroke-width%3D%221%22/%3E%3Crect%20x%3D%22252%22%20y%3D%22125%22%20width%3D%2244%22%20height%3D%2217%22%20fill%3D%22%23fff%22%20stroke%3D%22%238a96a3%22%20stroke-width%3D%221%22/%3E%3Crect%20x%3D%22252%22%20y%3D%22142%22%20width%3D%2244%22%20height%3D%2217%22%20fill%3D%22%23fff%22%20stroke%3D%22%238a96a3%22%20stroke-width%3D%221%22/%3E%3Crect%20x%3D%22252%22%20y%3D%22159%22%20width%3D%2244%22%20height%3D%2217%22%20fill%3D%22%23fff%22%20stroke%3D%22%238a96a3%22%20stroke-width%3D%221%22/%3E%3Crect%20x%3D%22252%22%20y%3D%22176%22%20width%3D%2244%22%20height%3D%2217%22%20fill%3D%22%23fff%22%20stroke%3D%22%238a96a3%22%20stroke-width%3D%221%22/%3E%3Crect%20x%3D%22252%22%20y%3D%22193%22%20width%3D%2244%22%20height%3D%2217%22%20fill%3D%22%23fff%22%20stroke%3D%22%238a96a3%22%20stroke-width%3D%221%22/%3E%3Crect%20x%3D%22252%22%20y%3D%22210%22%20width%3D%2244%22%20height%3D%2217%22%20fill%3D%22%23fff%22%20stroke%3D%22%238a96a3%22%20stroke-width%3D%221%22/%3E%3Crect%20x%3D%22252%22%20y%3D%22227%22%20width%3D%2244%22%20height%3D%2217%22%20fill%3D%22%23fff%22%20stroke%3D%22%238a96a3%22%20stroke-width%3D%221%22/%3E%3Crect%20x%3D%22252%22%20y%3D%22244%22%20width%3D%2244%22%20height%3D%2217%22%20fill%3D%22%23fff%22%20stroke%3D%22%238a96a3%22%20stroke-width%3D%221%22/%3E%3Ctext%20x%3D%22274%22%20y%3D%22283%22%20font-family%3D%22Arial%2C%20sans-serif%22%20font-size%3D%2213%22%20text-anchor%3D%22middle%22%20fill%3D%22%231f2933%22%3EBall%20spielen%3C/text%3E%3Crect%20x%3D%22344%22%20y%3D%226%22%20width%3D%2244%22%20height%3D%2217%22%20fill%3D%22%23fff%22%20stroke%3D%22%238a96a3%22%20stroke-width%3D%221%22/%3E%3Crect%20x%3D%22344%22%20y%3D%2223%22%20width%3D%2244%22%20height%3D%2217%22%20fill%3D%22%23fff%22%20stroke%3D%22%238a96a3%22%20stroke-width%3D%221%22/%3E%3Crect%20x%3D%22344%22%20y%3D%2240%22%20width%3D%2244%22%20height%3D%2217%22%20fill%3D%22%23fff%22%20stroke%3D%22%238a96a3%22%20stroke-width%3D%221%22/%3E%3Crect%20x%3D%22344%22%20y%3D%2257%22%20width%3D%2244%22%20height%3D%2217%22%20fill%3D%22%23fff%22%20stroke%3D%22%238a96a3%22%20stroke-width%3D%221%22/%3E%3Crect%20x%3D%22344%22%20y%3D%2274%22%20width%3D%2244%22%20height%3D%2217%22%20fill%3D%22%23fff%22%20stroke%3D%22%238a96a3%22%20stroke-width%3D%221%22/%3E%3Crect%20x%3D%22344%22%20y%3D%2291%22%20width%3D%2244%22%20height%3D%2217%22%20fill%3D%22%23fff%22%20stroke%3D%22%238a96a3%22%20stroke-width%3D%221%22/%3E%3Crect%20x%3D%22344%22%20y%3D%22108%22%20width%3D%2244%22%20height%3D%2217%22%20fill%3D%22%23fff%22%20stroke%3D%22%238a96a3%22%20stroke-width%3D%221%22/%3E%3Crect%20x%3D%22344%22%20y%3D%22125%22%20width%3D%2244%22%20height%3D%2217%22%20fill%3D%22%23fff%22%20stroke%3D%22%238a96a3%22%20stroke-width%3D%221%22/%3E%3Crect%20x%3D%22344%22%20y%3D%22142%22%20width%3D%2244%22%20height%3D%2217%22%20fill%3D%22%23fff%22%20stroke%3D%22%238a96a3%22%20stroke-width%3D%221%22/%3E%3Crect%20x%3D%22344%22%20y%3D%22159%22%20width%3D%2244%22%20height%3D%2217%22%20fill%3D%22%23fff%22%20stroke%3D%22%238a96a3%22%20stroke-width%3D%221%22/%3E%3Crect%20x%3D%22344%22%20y%3D%22176%22%20width%3D%2244%22%20height%3D%2217%22%20fill%3D%22%23fff%22%20stroke%3D%22%238a96a3%22%20stroke-width%3D%221%22/%3E%3Crect%20x%3D%22344%22%20y%3D%22193%22%20width%3D%2244%22%20height%3D%2217%22%20fill%3D%22%23fff%22%20stroke%3D%22%238a96a3%22%20stroke-width%3D%221%22/%3E%3Crect%20x%3D%22344%22%20y%3D%22210%22%20width%3D%2244%22%20height%3D%2217%22%20fill%3D%22%23fff%22%20stroke%3D%22%238a96a3%22%20stroke-width%3D%221%22/%3E%3Crect%20x%3D%22344%22%20y%3D%22227%22%20width%3D%2244%22%20height%3D%2217%22%20fill%3D%22%23fff%22%20stroke%3D%22%238a96a3%22%20stroke-width%3D%221%22/%3E%3Crect%20x%3D%22344%22%20y%3D%22244%22%20width%3D%2244%22%20height%3D%2217%22%20fill%3D%22%23fff%22%20stroke%3D%22%238a96a3%22%20stroke-width%3D%221%22/%3E%3Ctext%20x%3D%22366%22%20y%3D%22283%22%20font-family%3D%22Arial%2C%20sans-serif%22%20font-size%3D%2213%22%20text-anchor%3D%22middle%22%20fill%3D%22%231f2933%22%3EKlettern%3C/text%3E%3Ctext%20x%3D%2232%22%20y%3D%22265%22%20font-family%3D%22Arial%2C%20sans-serif%22%20font-size%3D%2211%22%20text-anchor%3D%22end%22%20fill%3D%22%231f2933%22%3E0%3C/text%3E%3Ctext%20x%3D%2232%22%20y%3D%22248%22%20font-family%3D%22Arial%2C%20sans-serif%22%20font-size%3D%2211%22%20text-anchor%3D%22end%22%20fill%3D%22%231f2933%22%3E1%3C/text%3E%3Ctext%20x%3D%2232%22%20y%3D%22231%22%20font-family%3D%22Arial%2C%20sans-serif%22%20font-size%3D%2211%22%20text-anchor%3D%22end%22%20fill%3D%22%231f2933%22%3E2%3C/text%3E%3Ctext%20x%3D%2232%22%20y%3D%22214%22%20font-family%3D%22Arial%2C%20sans-serif%22%20font-size%3D%2211%22%20text-anchor%3D%22end%22%20fill%3D%22%231f2933%22%3E3%3C/text%3E%3Ctext%20x%3D%2232%22%20y%3D%22197%22%20font-family%3D%22Arial%2C%20sans-serif%22%20font-size%3D%2211%22%20text-anchor%3D%22end%22%20fill%3D%22%231f2933%22%3E4%3C/text%3E%3Ctext%20x%3D%2232%22%20y%3D%22180%22%20font-family%3D%22Arial%2C%20sans-serif%22%20font-size%3D%2211%22%20text-anchor%3D%22end%22%20fill%3D%22%231f2933%22%3E5%3C/text%3E%3Ctext%20x%3D%2232%22%20y%3D%22163%22%20font-family%3D%22Arial%2C%20sans-serif%22%20font-size%3D%2211%22%20text-anchor%3D%22end%22%20fill%3D%22%231f2933%22%3E6%3C/text%3E%3Ctext%20x%3D%2232%22%20y%3D%22146%22%20font-family%3D%22Arial%2C%20sans-serif%22%20font-size%3D%2211%22%20text-anchor%3D%22end%22%20fill%3D%22%231f2933%22%3E7%3C/text%3E%3Ctext%20x%3D%2232%22%20y%3D%22129%22%20font-family%3D%22Arial%2C%20sans-serif%22%20font-size%3D%2211%22%20text-anchor%3D%22end%22%20fill%3D%22%231f2933%22%3E8%3C/text%3E%3Ctext%20x%3D%2232%22%20y%3D%22112%22%20font-family%3D%22Arial%2C%20sans-serif%22%20font-size%3D%2211%22%20text-anchor%3D%22end%22%20fill%3D%22%231f2933%22%3E9%3C/text%3E%3Ctext%20x%3D%2232%22%20y%3D%2295%22%20font-family%3D%22Arial%2C%20sans-serif%22%20font-size%3D%2211%22%20text-anchor%3D%22end%22%20fill%3D%22%231f2933%22%3E10%3C/text%3E%3Ctext%20x%3D%2232%22%20y%3D%2278%22%20font-family%3D%22Arial%2C%20sans-serif%22%20font-size%3D%2211%22%20text-anchor%3D%22end%22%20fill%3D%22%231f2933%22%3E11%3C/text%3E%3Ctext%20x%3D%2232%22%20y%3D%2261%22%20font-family%3D%22Arial%2C%20sans-serif%22%20font-size%3D%2211%22%20text-anchor%3D%22end%22%20fill%3D%22%231f2933%22%3E12%3C/text%3E%3Ctext%20x%3D%2232%22%20y%3D%2244%22%20font-family%3D%22Arial%2C%20sans-serif%22%20font-size%3D%2211%22%20text-anchor%3D%22end%22%20fill%3D%22%231f2933%22%3E13%3C/text%3E%3Ctext%20x%3D%2232%22%20y%3D%2227%22%20font-family%3D%22Arial%2C%20sans-serif%22%20font-size%3D%2211%22%20text-anchor%3D%22end%22%20fill%3D%22%231f2933%22%3E14%3C/text%3E%3Ctext%20x%3D%2232%22%20y%3D%2210%22%20font-family%3D%22Arial%2C%20sans-serif%22%20font-size%3D%2211%22%20text-anchor%3D%22end%22%20fill%3D%22%231f2933%22%3E15%3C/text%3E%3Cline%20x1%3D%2240%22%20y1%3D%22176%22%20x2%3D%22414%22%20y2%3D%22176%22%20stroke%3D%22%232f3a46%22%20stroke-width%3D%221.2%22%20stroke-dasharray%3D%226%204%22/%3E%3Cline%20x1%3D%2240%22%20y1%3D%2291%22%20x2%3D%22414%22%20y2%3D%2291%22%20stroke%3D%22%232f3a46%22%20stroke-width%3D%221.2%22%20stroke-dasharray%3D%226%204%22/%3E%3Cline%20x1%3D%2240%22%20y1%3D%226%22%20x2%3D%22414%22%20y2%3D%226%22%20stroke%3D%22%232f3a46%22%20stroke-width%3D%221.2%22%20stroke-dasharray%3D%226%204%22/%3E%3Cline%20x1%3D%2240%22%20y1%3D%22261%22%20x2%3D%22414%22%20y2%3D%22261%22%20stroke%3D%22%231f2933%22%20stroke-width%3D%224%22/%3E%3Cline%20x1%3D%2240%22%20y1%3D%220%22%20x2%3D%2240%22%20y2%3D%22261%22%20stroke%3D%22%231f2933%22%20stroke-width%3D%222%22/%3E%3C/svg%3E",
+     "src": "data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 418 291' width='418' height='291'%3E%3Cg font-family='Arial' fill='%231f2933'%3E%3Cpath d='M68 6H112V261H68ZM68 244h44M68 227h44M68 210h44M68 193h44M68 176h44M68 159h44M68 142h44M68 125h44M68 108h44M68 91h44M68 74h44M68 57h44M68 40h44M68 23h44M160 6H204V261H160ZM160 244h44M160 227h44M160 210h44M160 193h44M160 176h44M160 159h44M160 142h44M160 125h44M160 108h44M160 91h44M160 74h44M160 57h44M160 40h44M160 23h44M252 6H296V261H252ZM252 244h44M252 227h44M252 210h44M252 193h44M252 176h44M252 159h44M252 142h44M252 125h44M252 108h44M252 91h44M252 74h44M252 57h44M252 40h44M252 23h44M344 6H388V261H344ZM344 244h44M344 227h44M344 210h44M344 193h44M344 176h44M344 159h44M344 142h44M344 125h44M344 108h44M344 91h44M344 74h44M344 57h44M344 40h44M344 23h44' fill='none' stroke='%238a96a3'/%3E%3Ctext x='90' y='283' font-size='13' text-anchor='middle'%3EFangen%3C/text%3E%3Ctext x='182' y='283' font-size='13' text-anchor='middle'%3ESeilspringen%3C/text%3E%3Ctext x='274' y='283' font-size='13' text-anchor='middle'%3EBall spielen%3C/text%3E%3Ctext x='366' y='283' font-size='13' text-anchor='middle'%3EKlettern%3C/text%3E%3Ctext x='32' y='265' font-size='11' text-anchor='end'%3E0%3C/text%3E%3Ctext x='32' y='248' font-size='11' text-anchor='end'%3E1%3C/text%3E%3Ctext x='32' y='231' font-size='11' text-anchor='end'%3E2%3C/text%3E%3Ctext x='32' y='214' font-size='11' text-anchor='end'%3E3%3C/text%3E%3Ctext x='32' y='197' font-size='11' text-anchor='end'%3E4%3C/text%3E%3Ctext x='32' y='180' font-size='11' text-anchor='end'%3E5%3C/text%3E%3Ctext x='32' y='163' font-size='11' text-anchor='end'%3E6%3C/text%3E%3Ctext x='32' y='146' font-size='11' text-anchor='end'%3E7%3C/text%3E%3Ctext x='32' y='129' font-size='11' text-anchor='end'%3E8%3C/text%3E%3Ctext x='32' y='112' font-size='11' text-anchor='end'%3E9%3C/text%3E%3Ctext x='32' y='95' font-size='11' text-anchor='end'%3E10%3C/text%3E%3Ctext x='32' y='78' font-size='11' text-anchor='end'%3E11%3C/text%3E%3Ctext x='32' y='61' font-size='11' text-anchor='end'%3E12%3C/text%3E%3Ctext x='32' y='44' font-size='11' text-anchor='end'%3E13%3C/text%3E%3Ctext x='32' y='27' font-size='11' text-anchor='end'%3E14%3C/text%3E%3Ctext x='32' y='10' font-size='11' text-anchor='end'%3E15%3C/text%3E%3Cpath d='M40 176H405M40 91H405M40 6H405' stroke='%231f2933' stroke-dasharray='5 4'/%3E%3Cpath d='M40 4V261H405' fill='none' stroke='%231f2933' stroke-width='3'/%3E%3C/g%3E%3C/svg%3E",
      "ratio": 0.6962,
-     "breite": 60,
+     "breite": 52,
      "align": "mitte",
      "rahmen": false,
      "unter": "",
@@ -512,34 +630,58 @@
    "s": {
     "titel": "Die Klasse nebenan",
     "groesse": 15,
-    "lin": "4"
+    "lin": "2",
+    "klasse": "2"
    },
    "bs": [
     {
-     "anw": "So hat die Klasse 2b geantwortet. Lies das Diagramm und beantworte die Fragen.",
-     "modus": "lesen",
-     "thema": "obst",
-     "kategorien": 4,
-     "max": 10,
-     "fragen": true,
-     "typ": "daten",
-     "eigenAn": true,
-     "eigDaten": "Fangen 9\nSeilspringen 4\nBall spielen 7\nKlettern 3",
-     "eigFrage": "Was spielt die Klasse 2b am liebsten?",
-     "eigWer": "Kinder",
-     "kat": [
-      "Fangen",
-      "Seilspringen",
-      "Ball spielen",
-      "Klettern"
-     ],
-     "werte": [
-      9,
-      4,
-      7,
-      3
-     ],
-     "niveau": 1
+     "anw": "So hat die Klasse 2b geantwortet. Schau dir das Diagramm genau an.",
+     "loesung": "Fangen 9, Seilspringen 4, Ball spielen 7, Klettern 3",
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%20-10%20420%20260%22%20width%3D%22420%22%20height%3D%22260%22%3E%3Cg%20font-family%3D%22Arial%2C%20sans-serif%22%20fill%3D%22%231f2933%22%3E%3Cline%20x1%3D%2240%22%20y1%3D%22212%22%20x2%3D%22410%22%20y2%3D%22212%22%20stroke%3D%22%23b9c2cc%22%20stroke-width%3D%221%22/%3E%3Ctext%20x%3D%2232%22%20y%3D%22217%22%20font-size%3D%2214%22%20text-anchor%3D%22end%22%3E0%3C/text%3E%3Cline%20x1%3D%2240%22%20y1%3D%22191%22%20x2%3D%22410%22%20y2%3D%22191%22%20stroke%3D%22%23b9c2cc%22%20stroke-width%3D%221%22/%3E%3Ctext%20x%3D%2232%22%20y%3D%22196%22%20font-size%3D%2214%22%20text-anchor%3D%22end%22%3E1%3C/text%3E%3Cline%20x1%3D%2240%22%20y1%3D%22170%22%20x2%3D%22410%22%20y2%3D%22170%22%20stroke%3D%22%23b9c2cc%22%20stroke-width%3D%221%22/%3E%3Ctext%20x%3D%2232%22%20y%3D%22175%22%20font-size%3D%2214%22%20text-anchor%3D%22end%22%3E2%3C/text%3E%3Cline%20x1%3D%2240%22%20y1%3D%22149%22%20x2%3D%22410%22%20y2%3D%22149%22%20stroke%3D%22%23b9c2cc%22%20stroke-width%3D%221%22/%3E%3Ctext%20x%3D%2232%22%20y%3D%22154%22%20font-size%3D%2214%22%20text-anchor%3D%22end%22%3E3%3C/text%3E%3Cline%20x1%3D%2240%22%20y1%3D%22128%22%20x2%3D%22410%22%20y2%3D%22128%22%20stroke%3D%22%23b9c2cc%22%20stroke-width%3D%221%22/%3E%3Ctext%20x%3D%2232%22%20y%3D%22133%22%20font-size%3D%2214%22%20text-anchor%3D%22end%22%3E4%3C/text%3E%3Cline%20x1%3D%2240%22%20y1%3D%22107%22%20x2%3D%22410%22%20y2%3D%22107%22%20stroke%3D%22%23b9c2cc%22%20stroke-width%3D%221%22/%3E%3Ctext%20x%3D%2232%22%20y%3D%22112%22%20font-size%3D%2214%22%20text-anchor%3D%22end%22%3E5%3C/text%3E%3Cline%20x1%3D%2240%22%20y1%3D%2286%22%20x2%3D%22410%22%20y2%3D%2286%22%20stroke%3D%22%23b9c2cc%22%20stroke-width%3D%221%22/%3E%3Ctext%20x%3D%2232%22%20y%3D%2291%22%20font-size%3D%2214%22%20text-anchor%3D%22end%22%3E6%3C/text%3E%3Cline%20x1%3D%2240%22%20y1%3D%2265%22%20x2%3D%22410%22%20y2%3D%2265%22%20stroke%3D%22%23b9c2cc%22%20stroke-width%3D%221%22/%3E%3Ctext%20x%3D%2232%22%20y%3D%2270%22%20font-size%3D%2214%22%20text-anchor%3D%22end%22%3E7%3C/text%3E%3Cline%20x1%3D%2240%22%20y1%3D%2244%22%20x2%3D%22410%22%20y2%3D%2244%22%20stroke%3D%22%23b9c2cc%22%20stroke-width%3D%221%22/%3E%3Ctext%20x%3D%2232%22%20y%3D%2249%22%20font-size%3D%2214%22%20text-anchor%3D%22end%22%3E8%3C/text%3E%3Cline%20x1%3D%2240%22%20y1%3D%2223%22%20x2%3D%22410%22%20y2%3D%2223%22%20stroke%3D%22%23b9c2cc%22%20stroke-width%3D%221%22/%3E%3Ctext%20x%3D%2232%22%20y%3D%2228%22%20font-size%3D%2214%22%20text-anchor%3D%22end%22%3E9%3C/text%3E%3Cline%20x1%3D%2240%22%20y1%3D%222%22%20x2%3D%22410%22%20y2%3D%222%22%20stroke%3D%22%23b9c2cc%22%20stroke-width%3D%221%22/%3E%3Ctext%20x%3D%2232%22%20y%3D%227%22%20font-size%3D%2214%22%20text-anchor%3D%22end%22%3E10%3C/text%3E%3Crect%20x%3D%2262%22%20y%3D%2223%22%20width%3D%2244%22%20height%3D%22189%22%20fill%3D%22%23cfe0f7%22%20stroke%3D%22%232d6cdf%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%2284%22%20y%3D%22238%22%20font-size%3D%2215%22%20text-anchor%3D%22middle%22%3EFangen%3C/text%3E%3Crect%20x%3D%22152%22%20y%3D%22128%22%20width%3D%2244%22%20height%3D%2284%22%20fill%3D%22%23cfe0f7%22%20stroke%3D%22%232d6cdf%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%22174%22%20y%3D%22238%22%20font-size%3D%2215%22%20text-anchor%3D%22middle%22%3ESeilspringen%3C/text%3E%3Crect%20x%3D%22242%22%20y%3D%2265%22%20width%3D%2244%22%20height%3D%22147%22%20fill%3D%22%23cfe0f7%22%20stroke%3D%22%232d6cdf%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%22264%22%20y%3D%22238%22%20font-size%3D%2215%22%20text-anchor%3D%22middle%22%3EBall%20spielen%3C/text%3E%3Crect%20x%3D%22332%22%20y%3D%22149%22%20width%3D%2244%22%20height%3D%2263%22%20fill%3D%22%23cfe0f7%22%20stroke%3D%22%232d6cdf%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%22354%22%20y%3D%22238%22%20font-size%3D%2215%22%20text-anchor%3D%22middle%22%3EKlettern%3C/text%3E%3Cpath%20d%3D%22M40%200V212H410%22%20fill%3D%22none%22%20stroke%3D%22%231f2933%22%20stroke-width%3D%222.5%22/%3E%3C/g%3E%3C/svg%3E",
+     "ratio": 0.6190476190476191,
+     "breite": 72,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "typ": "bild"
+    },
+    {
+     "anw": "Wie viele Kinder haben „Klettern“ gewählt?",
+     "loesung": "3 Kinder",
+     "niveau": 1,
+     "z": 1,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Was wurde am häufigsten genannt?",
+     "loesung": "Fangen",
+     "niveau": 0,
+     "z": 1,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Wie viele Kinder mehr haben „Fangen“ als „Klettern“ gewählt?",
+     "loesung": "9 − 3 = 6 Kinder",
+     "niveau": 0,
+     "z": 1,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Wie viele Kinder sind es zusammen?",
+     "loesung": "9 + 4 + 7 + 3 = 23 Kinder",
+     "niveau": 0,
+     "z": 1,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
      "anw": "Stimmt das? Kreuze an. Denke daran: Manches kann man am Diagramm gar nicht sehen.",
@@ -547,6 +689,14 @@
      "nebeneinander": true,
      "typ": "auswahl",
      "niveau": 3
+    },
+    {
+     "anw": "Schreibe zwei eigene Fragen zum Diagramm. Dein Nachbarkind beantwortet sie.",
+     "loesung": "Zum Beispiel: Wie viele Kinder mehr wählen Ball spielen als Klettern? (4)",
+     "niveau": 3,
+     "z": 4,
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   }

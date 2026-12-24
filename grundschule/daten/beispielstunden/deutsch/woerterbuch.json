@@ -6,20 +6,8 @@
  "dauer": 90,
  "funktion": "Übung",
  "plan": {
-  "grobziel": "Wörter selbstständig im Wörterbuch nachschlagen und dieses als Rechtschreibhilfe nutzen",
+  "grobziel": "Wörter auf ihre Suchform zurückführen und nach dem Alphabet im Wörterbuch nachschlagen",
   "grobMeta": {
-   "th": [
-    "sach",
-    "methode"
-   ],
-   "kb": "Schreiben",
-   "quelle": {
-    "id": "th10-d-8",
-    "t": "Wörter selbstständig nachschlagen und dabei Wörterbuch und Computerprogramme als Rechtschreibhilfe nutzen"
-   }
-  },
-  "grobziel2": "Wörter auf ihre Suchform zurückführen und das Alphabet als Ordnungsprinzip nutzen",
-  "grobMeta2": {
    "th": [
     "sach",
     "methode"
@@ -28,6 +16,18 @@
    "quelle": {
     "id": "th26-d-betrachten",
     "t": "das Alphabet als Ordnungsprinzip nutzen sowie Wörter analog und digital nachschlagen, überprüfen und berichtigen"
+   }
+  },
+  "grobziel2": "Das Nachschlagen als Rechtschreibstrategie anwenden und den eigenen Suchweg beurteilen",
+  "grobMeta2": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "kb": "Schreiben",
+   "quelle": {
+    "id": "th26-d-11",
+    "t": "Rechtschreibstrategien anwenden und reflektieren"
    }
   },
   "kinderziel": "Heute machen wir den Wörterbuch-Führerschein und finden auch versteckte Wörter.",
@@ -48,14 +48,14 @@
     "kb": "Sprache und Sprachgebrauch untersuchen",
     "diff": {
      "an": true,
-     "basis": "mit der Abc-Leiste und dem Finger unter den Buchstaben",
+     "basis": "mit dem Abc-Streifen und dem Finger unter den Buchstaben",
      "erw": "mit den Wörtern Blut, Bluse und Blume, bei denen erst der vierte Buchstabe entscheidet"
     }
    },
    {
     "teile": {
      "subj": "Die Schülerinnen und Schüler",
-     "bed": "bei gebeugten Verben und Mehrzahlwörtern",
+     "bed": "bei gebeugten Verben, Mehrzahlwörtern und gesteigerten Adjektiven",
      "mass": "sachgerecht",
      "inhalt": "die Suchform im Wörterbuch",
      "op": "bilden"
@@ -88,7 +88,7 @@
     "kb": "Schreiben",
     "diff": {
      "an": true,
-     "basis": "mit Lesezeichen und Leitwörtern am Seitenrand",
+     "basis": "mit dem Abc-Streifen und den Wörtern oben auf der Seite als Wegweiser",
      "erw": "mit zerlegten Wörtern und schwierigem Wortanfang"
     }
    },
@@ -129,7 +129,7 @@
     "tz": [
      2
     ],
-    "lehrer": "Schreibt an die Tafel: „Er aß den Apfel.“ und sagt: „Ich will wissen, wie man aß schreibt. Ich schlage unter a-ß nach.“\nSucht vor der Klasse sichtbar und findet nichts.\nFragt: „Was mache ich falsch? Unter welchem Wort müsste ich suchen?“",
+    "lehrer": "Schreibt an die Tafel: „Er aß den Apfel.“ und sagt: „Ich will wissen, wie man aß schreibt. Ich schlage unter a und ß nach.“\nSucht vor der Klasse sichtbar und findet nichts.\nFragt: „Was mache ich falsch? Unter welchem Wort müsste ich suchen?“\nSagt das Ziel: „Heute findet ihr auch Wörter, die sich versteckt haben.“",
     "kinder": "Beraten zu zweit und vermuten: „Du musst bei essen suchen.“\nNennen weitere Wörter, die man so nicht findet, zum Beispiel Träume oder lief.\nSagen, was sie beim Nachschlagen schon wissen.",
     "medien": [
      {
@@ -137,7 +137,7 @@
       "name": "Wörterbuch für die Lehrkraft, Tafel mit dem Satz"
      }
     ],
-    "kommentar": "Das Problem ist echt: Gebeugte Formen direkt zu suchen ist ein typischer Fehler. Die Kinder sehen, dass Nachschlagen eine Suchform braucht.",
+    "kommentar": "Die Lehrkraft scheitert an einer Form, die die Kinder selbst oft suchen. Daraus entsteht die Frage nach der Suchform, ohne dass eine Regel vorweg genannt wird.",
     "kommentarAp": "Die Lehrkraft zeigt selbst, dass sie nicht weiterkommt. Das nimmt den Kindern die Scheu, beim Suchen zu scheitern."
    },
    {
@@ -156,48 +156,56 @@
      1,
      2
     ],
-    "lehrer": "Entwickelt ein Suchplakat mit den Kindern: Nomen in der Einzahl, Verben in der Grundform, Adjektive in der Grundstufe, Zusammengesetztes zerlegen.\nZeigt an Baum, Blatt und Blitz, dass erst der zweite, dann der dritte Buchstabe entscheidet.\nSchlägt mit den Kindern „Äpfel“ unter „Apfel“ nach und benennt Haupt- und Nebeneintrag.",
-    "kinder": "Ordnen Beispiele den Regeln zu, zum Beispiel „er aß“ zur Grundform essen.\nOrdnen Wortkarten Baum, Blatt, Blitz am Boden nach dem Abc.\nZeigen im eigenen Wörterbuch ein fett gedrucktes Wort.",
+    "lehrer": "Entwickelt das Suchplakat mit den Kindern: Nomen in der Einzahl, Verben in der Grundform, Adjektive in der Grundstufe, Zusammengesetztes zerlegen.\nLässt jedes Paar die Karten Baum, Blatt und Blitz ordnen und fragt: „Welcher Buchstabe hat entschieden?“\nSchlägt mit allen „Äpfel“ unter „Apfel“ nach und zeigt Haupteintrag und Nebeneintrag.",
+    "kinder": "Ordnen Beispiele den Regeln zu, zum Beispiel „er aß“ zu essen und „älter“ zu alt.\nLegen zu zweit Baum, Blatt, Blitz nach dem Abc und erklären: erst der zweite, dann der dritte Buchstabe.\nZeigen im eigenen Wörterbuch ein fett gedrucktes Wort.",
     "medien": [
      {
       "typ": "frei",
-      "name": "Plakat mit den vier Suchregeln"
+      "name": "12 Grundschulwörterbücher"
      },
      {
       "typ": "frei",
-      "name": "Wortkarten Baum, Blatt, Blitz"
+      "name": "leeres Plakat für die Suchregeln"
      },
      {
-      "typ": "frei",
-      "name": "Duden Grundschulwörterbuch je Paar"
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Wortkarten zum Ordnen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Tafelbild: Suchplakat"
      }
     ],
-    "kommentar": "Die Regeln stammen aus den Nachschlagetipps des Grundschulwörterbuchs [[gwb 5–7]]. Die Sucharbeit an drei B-Wörtern macht den zweiten und dritten Buchstaben erlebbar.",
-    "kommentarAp": "Die Wortkarten bringen Bewegung in die Erklärung und geben allen etwas zu tun."
+    "kommentar": "Die Regeln werden an je einem Beispiel aufgeschrieben, bevor geblättert wird, damit sie an den Stationen nachgeschaut werden können. Die Karten legen alle Paare selbst, niemand schaut nur zu.",
+    "kommentarAp": "Weil jedes Paar die Karten selbst legt, haben alle etwas zu tun und niemand schaut nur zu."
    },
    {
-    "phase": "Bewegungspause: Abc-Aufstellung",
+    "phase": "Bewegungspause: Vier Ecken der Suchform",
     "min": 6,
     "soz": [
      "kl"
     ],
-    "ort": "Halbkreis",
+    "ort": "am Platz",
     "methoden": [
+     "Vier Ecken",
      "Bewegungspause"
     ],
     "tz": [
-     1
+     2
     ],
-    "lehrer": "Sagt: „Stellt euch nach euren Vornamen nach dem Abc auf, ohne zu sprechen.“\nFragt am Ende: „Bei wem musste der zweite Buchstabe entscheiden?“",
-    "kinder": "Zeigen ihren Anfangsbuchstaben mit den Fingern und stellen sich auf.\nVergleichen bei gleichem Anfang den zweiten Buchstaben.",
+    "lehrer": "Hängt in vier Ecken die Schilder Einzahl, Grundform, Grundstufe und Zerlegen auf.\nRuft ein Wort, zum Beispiel „sie lief“, „die Bälle“, „größer“, „Haustür“: „Geht in die Ecke, die euch beim Suchen hilft.“\nBittet in jeder Runde ein Kind: „Sag, welches Wort du jetzt nachschlägst.“\nSpielt sechs Runden.",
+    "kinder": "Hören das Wort und gehen leise in eine Ecke.\nNennen die Suchform, zum Beispiel: „Ich suche laufen.“\nWechseln die Ecke, wenn sie sich umentscheiden.",
     "medien": [
      {
-      "typ": "frei",
-      "name": "Platz im Raum oder Flur"
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Schilder für die vier Ecken"
      }
     ],
-    "kommentar": "Die Aufstellung nach Vornamen übt das Ordnen mit dem Körper und gibt eine echte Pause.",
-    "kommentarAp": "Ohne Sprechen achten die Kinder aufeinander und helfen sich mit Zeichen."
+    "kommentar": "Die Wahl der Ecke verlangt, die Art des Wortes zu bestimmen, bevor geblättert wird. Zwischen Tafelgespräch und langer Stationsarbeit kommen alle in Bewegung.",
+    "kommentarAp": "Wer unsicher ist, kann sich an anderen orientieren und danach die Suchform selbst hören."
    },
    {
     "phase": "Stationen: Führerschein",
@@ -216,8 +224,8 @@
      2,
      3
     ],
-    "lehrer": "Erklärt die Stationen: 1 Abc ordnen, 2 Einzahl finden, 3 Grundform finden, 4 Wörter zerlegen. Station 5 ist die Profistation.\nStellt Lösungsblätter an einer Station bereit.\nBegleitet, fragt: „Welches Wort suchst du?“ und lässt Kinder die Suchform laut nennen.",
-    "kinder": "Arbeiten zu zweit an jeder Station, nachschlagen und tragen Seitenzahlen ein.\nKontrollieren mit dem Lösungsblatt und verbessern.\nSchnelle Paare gehen zur Station 5.",
+    "lehrer": "Zeigt die Stationstische: 1 Abc ordnen, 2 Einzahl und Grundstufe, 3 Grundform, 4 Zerlegen. Station 5 ist die Profistation.\nSagt: „An jedem Tisch liegt das Lösungsblatt verdeckt. Erst suchen, dann umdrehen.“\nVerteilt die Paare auf die Tische und nennt die Reihenfolge des Wechsels.\nBegleitet und fragt: „Welches Wort suchst du gerade?“",
+    "kinder": "Arbeiten zu zweit, ein Kind nennt die Suchform, das andere blättert, dann wird getauscht.\nTragen Wörter und Seitenzahlen auf ihr Blatt ein.\nVergleichen an jedem Tisch mit dem Lösungsblatt und verbessern mit Buntstift.\nHaken die Station ab und gehen weiter.",
     "medien": [
      {
       "typ": "blatt",
@@ -239,18 +247,46 @@
      {
       "typ": "frei",
       "name": "Duden Grundschulwörterbuch je Paar, Lösungsblätter"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Tafelbild: Suchplakat"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Abc-Streifen"
      }
     ],
-    "kommentar": "Die Stationen trennen die Schritte, die beim Nachschlagen zusammenkommen. Nur wer viel mit dem Wörterbuch arbeitet, wird ein schneller Nachschlager [[gwb 4]].",
+    "kommentar": "Jede Station verlangt einen anderen Schritt vor dem Blättern, so wird geübt, welcher Schritt zu welchem Wort passt. Das Lösungsblatt am Tisch meldet Fehler sofort zurück.",
     "kommentarAp": "Im Tandem darf ein Kind lesen, das andere blättern. So sind beide beteiligt und unterstützen sich.",
     "auftrag": [
      "36 Minuten",
      "Bilde die Suchform, schlage nach und trage die Seitenzahl ein.",
-     "Zu zweit, abwechselnd lesen und blättern",
-     "Suchplakat, Abc-Leiste, Lösungsblatt an der Kontrollstation",
+     "Zu zweit, abwechselnd nennen und blättern",
+     "Suchplakat, Abc-Streifen, Lösungsblatt am Tisch",
      "Fertig, wenn die Stationen 1 bis 4 abgehakt sind.",
-     "Kontrolliere mit dem Lösungsblatt und verbessere mit Buntstift.",
+     "Mit dem Lösungsblatt vergleichen und mit Buntstift verbessern",
      "Blätter „Führerschein“ Teil 1 und 2, Profis Teil 3"
+    ],
+    "teile": [
+     {
+      "n": "Station 1 und 2",
+      "t": "Blatt „Führerschein Teil 1“: sechs Wörter nach dem Abc ordnen, dann Einzahl und Grundstufe suchen."
+     },
+     {
+      "n": "Station 3 und 4",
+      "t": "Blatt „Führerschein Teil 2“: Grundformen bilden, dann zusammengesetzte Wörter zerlegen."
+     },
+     {
+      "n": "Station 5",
+      "t": "Nur für schnelle Paare: Blatt „Profistation“ mit schwierigem Wortanfang und Haupteintrag."
+     },
+     {
+      "n": "Wechsel",
+      "t": "Ein Paar wechselt, sobald es mit dem Lösungsblatt verglichen hat und am nächsten Tisch Platz ist. Die Reihenfolge ist frei."
+     }
     ]
    },
    {
@@ -268,15 +304,20 @@
      2,
      4
     ],
-    "lehrer": "Bittet Paare, an einem Wort ihren Suchweg vorzumachen.\nFragt: „Was hat dir geholfen, als du es nicht gefunden hast?“\nErgänzt am Plakat einen Tipp der Kinder.",
+    "lehrer": "Bittet zwei oder drei Paare, an einem Wort ihren Suchweg vorzumachen.\nFragt: „Was hat dir geholfen, als du ein Wort nicht gefunden hast?“\nErgänzt am Plakat einen Tipp der Kinder und lässt alle den Satz sprechen: „Erst die Suchform, dann blättern.“",
     "kinder": "Zeigen den Weg: „Ich habe geritten zu reiten gemacht, dann R, dann Rei.“\nNennen Tipps wie „Nicht aufgeben, auch bei V nachsehen“.",
     "medien": [
      {
       "typ": "frei",
       "name": "Plakat mit den Suchregeln, Dokumentenkamera oder Tafel"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Tafelbild: Suchplakat"
      }
     ],
-    "kommentar": "Die Kinder machen ihren Weg sichtbar und lernen voneinander. Der Tipp, nicht aufzugeben, steht schon in den Nachschlagetipps [[gwb 5–7]].",
+    "kommentar": "Wer seinen Weg vormacht, muss die Schritte in Worte fassen. Die anderen vergleichen ihn mit dem eigenen.",
     "kommentarAp": "Vorzeigen ist freiwillig. Die anderen bekommen die Aufgabe, einen Tipp zurückzugeben."
    },
    {
@@ -299,14 +340,19 @@
      {
       "typ": "frei",
       "name": "Zielscheibe als Plakat, Klebepunkte"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Zielscheibe"
      }
     ],
-    "kommentar": "Die Selbsteinschätzung an vier Teilschritten zeigt, welche Station in der nächsten Stunde nachgeholt werden muss.",
+    "kommentar": "Die Selbsteinschätzung nach vier Teilschritten zeigt, was geübt werden muss. Aus den Punkten liest die Lehrkraft die Stationen für die nächste Übungszeit ab.",
     "kommentarAp": "Alle zeigen ihre Einschätzung gleichzeitig, niemand wird einzeln bewertet."
    }
   ],
-  "material": "Je Paar ein Duden „Das Grundschulwörterbuch“ (Ausgabe 2012; die Seitenzahlen auf den Blättern gelten dafür), sonst Lösungen ohne Seitenzahlen verwenden\nWortkarten „Baum“, „Blatt“, „Blitz“, Suchplakat, Abc-Leiste, Lesezeichen, Zielscheibe, Klebepunkte, Lösungsblätter an der Kontrollstation\nBlätter „Führerschein“ Teil 1, Teil 2 und Profistation\nWerkzeug der App: Timer",
-  "notizen": "Didaktischer Schwerpunkt\n– Vor dem Blättern steht die Suchform: Einzahl, Grundform, Grundstufe, Wortteile.\n– Das Abc wird nur als Werkzeug wiederholt, nicht neu eingeführt.\n\nDifferenzierung\n– Basis: Stationen 1 bis 4, Abc-Leiste, Lesezeichen, Tandem mit festen Rollen.\n– Erweitert: Profistation mit schwierigem Wortanfang und Haupteintrag.\n– Sprache: Die Verbformen an der Tafel mit „heute“ und „gestern“ sprechen.\n\nWenn die Zeit knapp wird\n– Station 4 wird zur Hausaufgabe oder zum Einstieg der nächsten Stunde.\n– Die Bewegungspause auf drei Minuten kürzen.",
+  "material": "12 Grundschulwörterbücher (je Paar eines)\nJe Kind „Führerschein“ Teil 1 und 2, 8-mal Profistation\n5 Lösungsblätter für die Stationstische, Buntstifte\n2 Plakate, 96 Klebepunkte\nWerkzeug der App: Timer",
+  "notizen": "Plan B\n– Stauen sich Paare an einem Tisch, arbeiten sie dort am Platz mit Blatt und Buch weiter und holen die Lösung später.\n– Mit einem anderen Wörterbuch entfallen die Seitenzahlen. Vorher prüfen, ob alle Suchwörter darin stehen.\nErwartete Ergebnisse\n– Stehen auf den Lösungsblättern der App.\nOrganisation\n– Paare vorher festlegen, ein lesestarkes und ein langsameres Kind.\n– Die Seitenzahlen gelten für Duden „Das Grundschulwörterbuch“, Ausgabe 2012.\nWenn die Zeit knapp wird\n– Station 4 in die nächste Übungszeit verschieben.\n– Vier Ecken mit drei Runden.",
   "sachanalyse": "Warum nachschlagen\n– Nachschlagen hilft, wenn man unsicher ist, wie ein Wort geschrieben wird [[ssf 44]]\n– Mit den Strategien lassen sich viele Wörter herleiten, ganz ohne Wörterbuch kommt man aber nicht aus [[gwb 4]]\n– Nachschlagen ist die vierte der fünf Rechtschreibstrategien [[gwb 204]]\n\nSo schlägt man nach\n– Man achtet erst auf den Anfangsbuchstaben, dann auf den zweiten und dritten, Haupteinträge sind fett, Nebeneinträge gehören zur gleichen Wortfamilie [[gwb 5–7]]\n– Nomen sucht man in der Einzahl, Verben in der Grundform, Adjektive in der Grundstufe [[gwb 5–7]]\n– Zusammengesetzte Wörter zerlegt man und sucht beide Teile [[gwb 5–7]]\n– Umlaute werden wie Vokale in das Alphabet eingeordnet [[gwb 5–7]]\n– Ein schwieriger Anfang kann an verschiedenen Stellen stehen, etwa Vogel bei V und Clown bei C [[gwb 5–7]]\n\nZeichen und Übung\n– Ein Strich im Wörterbuch zeigt, wie ein Wort getrennt werden kann [[gwb 3]]\n– Im Wörterbuch sind die Wörter alphabetisch geordnet, wer das Abc gut kennt, schlägt leichter nach [[ssf 46]]\n– Schwierige Wörter schlägt man immer wieder nach und prüft, ob sie richtig geschrieben sind [[ssf 58]]",
   "lernvoraussetzungen": "Die Kinder können das Abc aufsagen und Wörter nach dem ersten Buchstaben ordnen. Sie kennen Einzahl und Mehrzahl und die Grundform einfacher Verben. Das Suchen mit dem zweiten und dritten Buchstaben ist noch unsicher.",
   "lv": {
@@ -355,7 +401,7 @@
      "art": "diff"
     },
     {
-     "t": "Abc-Leiste und feste Tandemrollen für unsichere Kinder",
+     "t": "Abc-Streifen und feste Tandemrollen für unsichere Kinder",
      "art": "diff"
     },
     {
@@ -372,10 +418,141 @@
   },
   "ziele": [
    "Die Schülerinnen und Schüler können mit Hilfe des zweiten und dritten Buchstabens richtig Wörter mit gleichem Anfang ordnen.",
-   "Die Schülerinnen und Schüler können bei gebeugten Verben und Mehrzahlwörtern sachgerecht die Suchform im Wörterbuch bilden.",
+   "Die Schülerinnen und Schüler können bei gebeugten Verben, Mehrzahlwörtern und gesteigerten Adjektiven sachgerecht die Suchform im Wörterbuch bilden.",
    "Die Schülerinnen und Schüler können im Wörterbuch selbstständig gesuchte Wörter nachschlagen.",
    "Die Schülerinnen und Schüler können nach der Stationsarbeit ehrlich den eigenen Nachschlageweg einschätzen."
-  ]
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Wörterbuch-Frage für die Nachbarn",
+   "min": 8,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Lernspiel"
+   ],
+   "tz": [
+    2,
+    3
+   ],
+   "lehrer": "Sagt: „Sucht eine gebeugte Form, bei der man überlegen muss. Schreibt sie auf einen Zettel und auf die Rückseite Suchwort und Seite.“\nLässt die Zettel mit dem Nachbarpaar tauschen.",
+   "kinder": "Schreiben zum Beispiel „du nimmst“ und prüfen Suchwort und Seite im Buch.\nTauschen, suchen das Wort des anderen Paars und vergleichen mit der Rückseite.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "12 Zettel"
+    }
+   ],
+   "kommentar": "Lohnt sich für Paare, die alle Stationen fertig haben. Wer eine schwierige Form sucht, muss überlegen, wodurch sich ein Wort beim Nachschlagen versteckt."
+  },
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Wortkarten zum Ordnen",
+    "art": "karten",
+    "gr": "klein",
+    "saetze": 12,
+    "liste": [
+     {
+      "v": "Baum",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Blatt",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Blitz",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Schilder für die vier Ecken",
+    "art": "karten",
+    "gr": "gross",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Einzahl",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Grundform",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Grundstufe",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Zerlegen",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Tafelbild: Suchplakat",
+    "art": "text",
+    "text": "Erst die Suchform, dann blättern.\nNomen: Einzahl        die Äpfel   der Apfel\nVerben: Grundform      er aß       essen\nAdjektive: Grundstufe  älter       alt\nZusammengesetzt: zerlegen   Türschloss   Tür, Schloss\nNicht gefunden? Bei V, C oder Qu nachsehen."
+   },
+   {
+    "id": "k5",
+    "name": "Zielscheibe",
+    "art": "text",
+    "text": "Großer Kreis mit vier Feldern auf ein Plakat: Abc, Suchform, Zerlegen, Nachschlagen.\nInnen heißt: Das kann ich sicher. Außen heißt: Das übe ich noch."
+   },
+   {
+    "id": "k4",
+    "name": "Abc-Streifen",
+    "art": "karten",
+    "gr": "streifen",
+    "stufe": "basis",
+    "saetze": 8,
+    "liste": [
+     {
+      "v": "A B C D E F G H I J K L M\nN O P Q R S T U V W X Y Z",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   }
+  ],
+  "vorher": [
+   {
+    "t": "12 Grundschulwörterbücher ausleihen und prüfen, ob es die Ausgabe zu den Seitenzahlen ist, sonst die Blätter auf „ohne Seitenzahlen“ stellen",
+    "tage": 7
+   },
+   {
+    "t": "Blätter und Lösungsblätter für die Stationstische kopieren",
+    "tage": 1
+   },
+   {
+    "t": "Karten drucken und schneiden, Zielscheibe auf ein Plakat zeichnen",
+    "tage": 1
+   }
+  ],
+  "dida": {
+   "exemplar": "„Er aß“ steht für alle Wörter, die man so, wie sie im Text stehen, nicht findet. Wer hier erst zu essen zurückgeht, hat das Vorgehen, das auch bei Mäuse, älter oder Türschloss nötig ist: vor dem Blättern das Wort umformen.",
+   "gegenwart": "In Klasse 3 schreiben die Kinder längere Texte und sollen Zweifelsfälle selbst klären. Viele schlagen die Form auf, die in ihrem Satz steht, finden nichts und fragen dann doch die Lehrkraft.",
+   "zukunft": "Die Suchform hilft ab Klasse 5 beim Nachschlagen in Wörterbüchern anderer Sprachen ebenso wie im Lexikon. Das Zurückführen auf Grundform und Einzahl stützt außerdem das Ableiten beim Rechtschreiben.",
+   "struktur": "Ein Wörterbuch ordnet nur Grundwörter, und zwar Buchstabe für Buchstabe nach dem Alphabet. Daraus folgen zwei Schritte, die nicht vertauscht werden dürfen: zuerst die Art des Wortes bestimmen und die Suchform bilden, dann mit erstem, zweitem und drittem Buchstaben eingrenzen.",
+   "zugang": "Die Kinder sehen die Lehrkraft erfolglos blättern, obwohl das Wort gewiss im Buch sein müsste. Diese Irritation macht das Plakat mit den Suchformen zur Antwort auf eine eigene Frage.",
+   "reduktion": "Ausgewählt sind vier Suchregeln und ein kurzer Blick auf schwierige Anfänge. Wortbausteine wie ver und ent, Trennstriche und Pfeile im Buch bleiben weg. „Verben stehen in der Grundform“ vereinfacht, denn manche Formen haben zusätzlich einen Nebeneintrag, der Weg über die Grundform führt trotzdem sicher zum Ziel.",
+   "methodik": "Die Stationen zerlegen das Nachschlagen in seine Schritte, die später bei jedem Wort zusammenkommen. Ein Wettlauf um die schnellste Seite läge nahe, belohnt aber Tempo, bevor die Suchform sitzt. Die Lösungsblätter an den Tischen lösen die Lehrkraft von der Kontrolle, damit sie Suchwege anhören kann.",
+   "diff": "Alle durchlaufen die Stationen 1 bis 4 mit demselben Wörterbuch. Basis hat den Abc-Streifen und einen festen Partner, Erweitert bearbeitet zusätzlich die Profistation mit Vase, Clown und gefährlich. Die Lehrkraft hört an Station 3 zu: Wer die Grundform nicht nennen kann, bekommt den Satz „Heute aß er, morgen wird er essen“ als Brücke.",
+   "schwierig": "Bei du siehst oder er aß finden Kinder die Grundform nicht, dann setzen sie wir davor und sprechen den Satz. Manche blättern Seite für Seite, hier lässt die Lehrkraft das erste Wort der Seite lesen und davor oder dahinter entscheiden. Bei Vogel wird unter F gesucht und aufgegeben, das Plakat nennt V als zweiten Versuch."
+  }
  },
  "blaetter": [
   {
@@ -384,7 +561,8 @@
    "s": {
     "titel": "Führerschein Teil 1",
     "groesse": 13,
-    "lin": "3"
+    "lin": "3",
+    "klasse": "3"
    },
    "bs": [
     {
@@ -437,7 +615,7 @@
      "wbBuch": "duden"
     },
     {
-     "text": "Station 2: Suche die Einzahl",
+     "text": "Station 2: Suche die Einzahl und die Grundstufe",
      "stufe": "3",
      "align": "links",
      "typ": "ueberschrift"
@@ -446,7 +624,7 @@
      "zellen": [
       [
        "Im Text steht",
-       "Ich suche (Einzahl)",
+       "Ich suche",
        "Seite"
       ],
       [
@@ -473,9 +651,19 @@
        "die Hühner",
        "[das Huhn]",
        "[75]"
+      ],
+      [
+       "älter",
+       "[alt]",
+       "[11]"
+      ],
+      [
+       "am höchsten",
+       "[hoch]",
+       "[74]"
       ]
      ],
-     "zl": 6,
+     "zl": 8,
      "sp": 3,
      "kopf": true,
      "zh": 10,
@@ -493,7 +681,8 @@
    "s": {
     "titel": "Führerschein Teil 2",
     "groesse": 13,
-    "lin": "3"
+    "lin": "3",
+    "klasse": "3"
    },
    "bs": [
     {
@@ -603,7 +792,8 @@
    "s": {
     "titel": "Profistation",
     "groesse": 13,
-    "lin": "3"
+    "lin": "3",
+    "klasse": "3"
    },
    "bs": [
     {

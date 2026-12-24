@@ -1,0 +1,477 @@
+{
+ "thema": "werken/bohren-nageln-leimen",
+ "titel": "Tock, tock! Sechs Nägel für den Klopf-Igel",
+ "kurz": "Die Kinder lernen den sicheren Hammergriff und schlagen in kleinen Gruppen Nägel als Stacheln in ihren eigenen Holzigel.",
+ "klasse": "1",
+ "dauer": 45,
+ "funktion": "Einführung",
+ "plan": {
+  "grobziel": "Arbeitsregeln beachten und Nägel mit dem Hammer sicher in Weichholz einschlagen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode",
+    "selbst"
+   ],
+   "quelle": {
+    "id": "th26-we-3",
+    "t": "Arbeitsregeln und sicherheitsrelevante Maßnahmen beim Umgang mit Werkzeugen beachten (BO),"
+   }
+  },
+  "kinderziel": "Ich klopfe Nägel so ein, dass meinen Fingern nichts passiert.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Ausprobieren mit Holzlöffel und Hammer",
+     "mass": "durch Vormachen und mit wenigen Wörtern",
+     "inhalt": "den günstigen Griff weit hinten am Stiel",
+     "op": "zeigen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "daw": "erkunden",
+    "diff": {
+     "an": true,
+     "basis": "mit dem roten Klebeband am Stiel als Griffmarke",
+     "erw": "mit dem Grund, dass der Hammer hinten weiter schwingt und kräftiger trifft"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "am fest eingelegten Klotz",
+     "mass": "sicher nach dem Klopfspruch",
+     "inhalt": "mehrere Nägel als Stacheln",
+     "op": "einschlagen"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "II",
+    "daw": "ausfuehren",
+    "diff": {
+     "an": true,
+     "basis": "mit sechs Nägeln in vorgestochenen Löchern",
+     "erw": "mit bis zu zehn Nägeln ohne Löcher in zwei Fünferreihen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "nach dem Nageln",
+     "mass": "durch Antippen und Abzählen",
+     "inhalt": "die Stacheln des eigenen Igels",
+     "op": "prüfen"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "II",
+    "daw": "praesentieren",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Abzählen bis sechs und der Frage „Wackelt einer?“",
+     "erw": "mit dem Vergleich beider Reihen und dem Zeigen des geradesten Nagels"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "am Nagelplatz",
+     "mass": "zuverlässig",
+     "inhalt": "die drei Regeln für den Hammer",
+     "op": "einhalten"
+    },
+    "th": [
+     "selbst",
+     "sozial"
+    ],
+    "ab": "I",
+    "daw": "ausfuehren",
+    "diff": {
+     "an": true,
+     "basis": "mit den drei Bildzeichen am Platz als Erinnerung",
+     "erw": "mit dem Vorsprechen der Regeln für die nächste Gruppe"
+    },
+    "quelle": {
+     "id": "th26-we-3",
+     "t": "den Arbeitsplatz zweckmäßig und unfallsicher einrichten sowie aufräumen (BO),"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Der Klopfkreis",
+    "min": 9,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Lernspiel",
+     "Vormachen",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1,
+     4
+    ],
+    "lehrer": "Klopft ohne Worte mit der Faust auf den Oberschenkel und lässt mitmachen. Spricht dazu den Klopfspruch: „Halten, tipp, tipp. Finger weg. Tock!“\nZeigt einen fertigen Igelklotz: „So einen baut heute jedes Kind.“\nGibt jedem Paar einen Holzlöffel: erst vorn anfassen, dann ganz hinten, auf die Sitzfläche des eigenen Stuhls klopfen. Fragt: „Wo klingt es lauter?“\nZeigt am Demoklotz den Hammer mit rotem Band hinten und nagelt einen Nagel langsam mit Pappstreifen ein.\nHängt drei Bildzeichen auf und lässt nachsprechen: „Brille auf. Hammer liegt, wenn ich nicht klopfe. Jedes Kind bleibt an seinem Platz.“",
+    "kinder": "Klopfen mit und sprechen den Spruch.\nProbieren beide Griffe aus, hören und sagen „hinten ist lauter“.\nSchauen zu, sprechen beim Nageln mit.\nZeigen zu jedem Bildzeichen die passende Bewegung.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Demoklotz, Hammer mit rotem Band, 12 Holzlöffel, fertiger Igel"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Regelkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Klopfspruch"
+     }
+    ],
+    "kommentar": "Der Takt und der Spruch ordnen die Bewegung, bevor ein Werkzeug in der Hand ist. Am Löffel erleben die Kinder den Unterschied der Griffe ohne Verletzungsgefahr."
+   },
+   {
+    "phase": "Runde 1",
+    "min": 9,
+    "soz": [
+     "ga",
+     "ea"
+    ],
+    "ort": "an Stationen",
+    "methoden": [
+     "Stationenlernen",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     2,
+     4
+    ],
+    "lehrer": "Gibt das Wechselzeichen (Triangel) und zeigt die Farbpunkte: Rot geht zum Nageln, Blau zu den Zwingen, Gelb zum Igelgesicht.\nAm Nagelplatz: Schutzbrillen aufsetzen, jeden Klotz in ein Spannbrett schieben und rütteln, dann erst Hammer und Nägel ausgeben. Bleibt die ganze Runde dort.\nSpricht mit: „Halten, tipp, tipp. Finger weg. Tock!“ Fragt: „Wo ist deine Hand am Stiel?“",
+    "kinder": "Gehen leise an ihren Platz.\nNageln: Nagel in den Schlitz des Pappstreifens stecken, am Streifen halten, zweimal leicht tippen, Streifen abreißen, kräftig klopfen. Aufhören, wenn der Nagel noch halb herausschaut.\nZwingen: Zu zweit die Zwinge auf ihren Umriss legen, dann zwei Holzreste einspannen.\nGesicht: Augen und Schnauze vorn auf den eigenen Klotz malen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "8 Spannbretter, Zwingenstation, Maltisch, Triangel"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Stationskarten"
+     }
+    ],
+    "kommentar": "Nur am Nagelplatz steht die Lehrkraft, deshalb liegen an den beiden anderen Stationen weder Hammer noch Spitzes. Die erste Gruppe beginnt, solange der Spruch noch frisch ist.",
+    "auftrag": [
+     "9 Minuten",
+     "Nagle, spanne oder male an deiner Station.",
+     "8 Kinder je Station, beim Spannen zu zweit",
+     "Klopfspruch, Bildzeichen, Umrissblatt",
+     "Fertig, wenn die Triangel klingt.",
+     "Tippe deine Stacheln an: Wackelt einer?",
+     "Holzigel und Zwingen"
+    ],
+    "teile": [
+     {
+      "n": "Nageln",
+      "t": "8 Kinder mit der Lehrkraft. Basisklötze: 6 vorgestochene Löcher, Breitkopfnägel. Erweitert: 10 Punkte ohne Löcher, Flachkopfnägel."
+     },
+     {
+      "n": "Zwingen",
+      "t": "8 Kinder zu zweit: Zwinge auf ihren Umriss legen, dann zwei Holzreste einspannen und lösen."
+     },
+     {
+      "n": "Gesicht",
+      "t": "8 Kinder malen Augen und Schnauze auf die Stirnseite ihres Klotzes. Beim Triangelzeichen wird reihum gewechselt."
+     }
+    ]
+   },
+   {
+    "phase": "Runde 2",
+    "min": 9,
+    "soz": [
+     "ga",
+     "ea"
+    ],
+    "ort": "an Stationen",
+    "methoden": [
+     "Stationenlernen",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     2,
+     4
+    ],
+    "lehrer": "Lässt am Nagelplatz die erste Gruppe Hämmer in die Kiste legen, bevor jemand aufsteht. Klingelt und lässt wechseln.\nLegt die Klötze der neuen Gruppe in die Spannbretter und gibt Hämmer erst aus, wenn alle Brillen sitzen.\nHilft beim Griff: tippt auf das rote Band. Fragt Schnelle: „Wird deine zweite Reihe auch gerade?“",
+    "kinder": "Legen Hammer und Nägel ab, wechseln im Uhrzeigersinn.\nNageln, spannen oder malen an der neuen Station.\nWer früher fertig ist, legt den Hammer in die Mitte des Platzes und zählt die Stacheln oder malt am eigenen Klotz Striche als Fell.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "dieselben Stationen, Ersatznägel und Pappstreifen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Stationskarten"
+     }
+    ],
+    "kommentar": "Gleicher Ablauf, neue Gruppe: Das Ritual entlastet. Das Ablegen vor dem Aufstehen verhindert, dass ein Hammer durch den Raum wandert."
+   },
+   {
+    "phase": "Runde 3",
+    "min": 9,
+    "soz": [
+     "ga",
+     "ea"
+    ],
+    "ort": "an Stationen",
+    "methoden": [
+     "Stationenlernen",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     2,
+     3,
+     4
+    ],
+    "lehrer": "Wechselt wie vorher. Fragt am Nagelplatz bei krummen Nägeln: „Hast du leicht getippt, bevor du fest geklopft hast?“ Zieht krumme Nägel selbst mit der Kneifzange heraus.\nLässt am Ende alle Hämmer und Brillen in die Kisten legen und zählt sie sichtbar.",
+    "kinder": "Nageln, spannen oder malen an der dritten Station.\nLegen Werkzeug in die Kisten und zählen mit.\nBringen den eigenen Igel mit in den Kreis.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Kneifzange, Werkzeugkisten"
+     }
+    ],
+    "kommentar": "Jetzt hat jedes Kind genagelt. Das sichtbare Zählen macht das Aufräumen zu einem Teil der Werkzeugarbeit."
+   },
+   {
+    "phase": "Reflexion: Unsere Igel",
+    "min": 9,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Daumenprobe"
+    ],
+    "tz": [
+     1,
+     3
+    ],
+    "lehrer": "Bittet: „Setz deinen Igel vor dich. Tippe jeden Stachel an und zähle.“\nFragt: „Welcher Nagel ist dein geradester?“ und lässt reihum zeigen.\nHält den Hammer vorn und klopft in die Luft: „So richtig?“ Lässt ein Kind den Griff verbessern.\nFragt: „Wo waren deine Finger beim festen Klopfen?“\nDaumenprobe: „Ich kann nageln, ohne dass es weh tut.“",
+    "kinder": "Zählen und tippen, nennen ihre Zahl.\nZeigen den geradesten Nagel.\nVerbessern: „Weiter hinten!“\nSagen: „Weg, am Streifen“ oder „weg“.\nZeigen den Daumen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "die fertigen Igel, ein Hammer bei der Lehrkraft"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Regelkarten"
+     }
+    ],
+    "kommentar": "Die Kinder prüfen am eigenen Stück und erklären die zwei wichtigsten Handgriffe selbst. Der falsche Griff der Lehrkraft lädt zum Verbessern ein."
+   }
+  ],
+  "material": "Je Kind: 1 Weichholzklotz etwa 12 × 8 × 4 cm mit Namensschild (16 mit 6 vorgestochenen Löchern, 8 mit 10 Punkten, 2 bis 3 cm vom Rand), dazu Ersatz\nNagelplatz (8 Plätze, zwei Armlängen Abstand): 8 Spannbretter, 8 leichte Hämmer (100 bis 200 g) mit rotem Band, 8 Schutzbrillen, etwa 120 Breitkopfnägel 25 mm, 120 Flachkopfnägel 30 mm in Schälchen, 200 Pappstreifen, Werkzeugkiste, Kneifzange, Vorstecher (nur Lehrkraft), 10 Schraubzwingen\nZwingenstation: 4 Schraubzwingen, 4 Klemmzwingen, 16 Holzreste, 4 Umrissblätter\nMaltisch: Wachsmalstifte\nKreis: Demoklotz, fertiger Igel, 12 Holzlöffel, Triangel, je 8 Farbpunkte Rot, Blau, Gelb",
+  "notizen": "Plan B\n– Zeit knapp: Das Igelgesicht wird an einem anderen Tag fertig. Im Kreis nur Daumenprobe und geradesten Nagel zeigen.\n– Ein Klotz wackelt im Spannbrett: mit einem Pappstreifen verkeilen oder mit einer Zwinge festspannen.\nErwartete Ergebnisse\n– Jedes Kind hat mehrere Stacheln, viele davon schief. Das ist beim ersten Mal normal.\nOrganisation\n– Drei feste Gruppen zu je 8: Rot nagelt zuerst, Blau beginnt an den Zwingen, Gelb beim Gesicht.\n– Ist die Lehrkraft allein, steht sie am Nagelplatz mit Blick auf die anderen Stationen.\nSicherheit\n– Hammer und Nägel nur am Nagelplatz und nur, solange die Lehrkraft dort ist. Höchstens bis zur Schulter heben.\n– Schutzbrille, lange Haare zusammenbinden, Nägel nie in den Mund.\n– Werkzeug vor und nach der Stunde zählen, heruntergefallene Nägel mit dem Magneten suchen.",
+  "sachanalyse": "Nageln\n– Wer nagelt, fasst den Hammer weit hinten am Stiel an [[hhholz]]\n– Am Anfang wird nur leicht auf den Nagel geschlagen [[hhholz]]\n– Ein Stück Pappe mit Einschnitt kann einen kleinen Nagel beim Anschlagen halten [[hhholz]]\n– Zum Rand hält man beim Nageln Abstand, etwa das Fünffache der Nageldicke [[urwfha]]\nWerkzeuge in der Grundschule\n– Der Hammer ist in der Handreichung das Arbeitsmittel zum Nageln [[swk 39–43]]\n– Mit der Schraubzwinge wird ein einzelnes Werkstückteil festgespannt [[swk 39–43]]\n– Leim- oder Klemmzwingen halten kleine Teile, während der Kleber abbindet [[swk 39–43]]\n– Beim Spannen zeigt die Metallschiene nach unten, möglichst arbeiten zwei zusammen [[lihhwz]]\n– Der Vorstecher verlangt Aufsicht und eine eigene Belehrung [[swk 39–43]]\n– Er wird flach angesetzt, dann aufgestellt und gedrückt, nie mit dem Hammer geschlagen [[lihhwz]]",
+  "lernvoraussetzungen": "Die Kinder kennen Stationsarbeit noch wenig und lesen noch nicht sicher. Regeln werden deshalb gesprochen, gezeigt und mit Bildzeichen festgehalten. Mit dem Hammer haben die wenigsten schon gearbeitet.",
+  "lv": {
+   "vw": [
+    {
+     "t": "einen mündlichen Auftrag in drei Schritten befolgen",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "bis zehn zählen",
+     "kb": "sach",
+     "tz": [
+      3
+     ]
+    },
+    {
+     "t": "an einem Platz bleiben und auf ein Zeichen wechseln",
+     "kb": "selbst",
+     "tz": [
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Vorn am Stiel kann man besser zielen, also ist der Griff dort richtig."
+    },
+    {
+     "t": "Wer von Anfang an fest schlägt, ist schneller fertig."
+    },
+    {
+     "t": "Ein Nagel muss immer ganz im Holz verschwinden."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Klötze mit Löchern und ohne Löcher vorher vorbereiten und unterschiedlich markieren",
+     "art": "diff"
+    },
+    {
+     "t": "Rotes Griffband und Regelzeichen für Kinder, die Erinnerung brauchen",
+     "art": "diff"
+    },
+    {
+     "t": "Klopfspruch und Werkzeugnamen mit Zeigen einführen",
+     "art": "sprache"
+    },
+    {
+     "t": "Zweite erwachsene Person für die Stunde anfragen",
+     "art": "orga"
+    },
+    {
+     "t": "Werkzeuge in gezählten Kisten bereitstellen",
+     "art": "material"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können beim Ausprobieren mit Holzlöffel und Hammer durch Vormachen und mit wenigen Wörtern den günstigen Griff weit hinten am Stiel zeigen.",
+   "Die Schülerinnen und Schüler können am fest eingelegten Klotz sicher nach dem Klopfspruch mehrere Nägel als Stacheln einschlagen.",
+   "Die Schülerinnen und Schüler können nach dem Nageln durch Antippen und Abzählen die Stacheln des eigenen Igels prüfen.",
+   "Die Schülerinnen und Schüler können am Nagelplatz zuverlässig die drei Regeln für den Hammer einhalten."
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Stopp, so nicht!",
+   "min": 4,
+   "soz": [
+    "pa"
+   ],
+   "ort": "Sitzkreis",
+   "methoden": [
+    "Rollenspiel"
+   ],
+   "tz": [
+    1,
+    4
+   ],
+   "lehrer": "Gibt jedem Paar den Holzlöffel zurück: „Ein Kind nagelt in der Luft und macht einen Fehler. Das andere ruft Stopp und zeigt, wie es richtig geht. Dann wird getauscht.“\nMacht es einmal vor: fasst den Löffel ganz vorn an.",
+   "kinder": "Spielen Fehler vor: vorn anfassen, Finger beim festen Klopfen am Nagel, Hammer hochschwingen.\nRufen „Stopp!“, zeigen den richtigen Griff und sprechen den Klopfspruch.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "12 Holzlöffel"
+    }
+   ],
+   "kommentar": "Wer den Fehler eines anderen findet, muss die Regel selbst im Kopf haben. Die Reserve lohnt sich, wenn das Aufräumen schnell ging."
+  },
+  "dida": {
+   "exemplar": "Der Klopf-Igel steht für das erste sichere Schlagen mit einem Werkzeug. Am Nagel, der nur halb ins Holz muss, üben die Kinder Griff, Fingerschutz und Schlag, die später bei jeder genagelten Verbindung gebraucht werden.",
+   "gegenwart": "Klopfen und Hämmern kennen die Kinder von Klopfbänken aus dem Kindergarten und vom Zuschauen zu Hause. Viele möchten einen echten Hammer benutzen und hören dort eher „Lass das“. Hier dürfen sie es mit klaren Regeln.",
+   "zukunft": "Wer den Nagel nur noch zum Anschlagen festhält und vom Stielende aus schlägt, kann in Klasse 3 Holzteile verbinden. Auch das Ritual aus Brille, abgelegtem Werkzeug und Zählen trägt jede spätere Werkstattstunde.",
+   "struktur": "Zwei Dinge hängen zusammen: der Griff am Stiel und die Sicherheit der Finger. Weit hinten schwingt der Hammer kräftiger. Die zweite Hand braucht den Nagel nur, bis er steht, danach muss sie weg.",
+   "zugang": "Der Klopfspruch wird zuerst mit der Faust auf dem Oberschenkel erlebt, dann mit dem Löffel gehört. Der Igel gibt den halb eingeschlagenen Nägeln einen Sinn, und niemand muss dafür lesen.",
+   "reduktion": "Ausgewählt ist nur das Einschlagen. Nichts wird verbunden, Nagellängen und Holzarten bleiben weg, und das Herausziehen übernimmt die Lehrkraft. „Halten, tipp, tipp, Finger weg, Tock“ verkürzt die Handfolge auf das, was ein Kind beim Tun mitsprechen kann.",
+   "methodik": "Stationen erlauben, dass immer nur 8 Kinder hämmern und die Lehrkraft sie im Blick hat. Die Spannbretter sind vorher am Tisch befestigt, damit beim Wechsel keine Zeit mit Einspannen vergeht. Gleichzeitiges Nageln aller 24 Kinder wäre nicht zu beaufsichtigen.",
+   "diff": "Alle durchlaufen die drei Stationen und prüfen ihre Stacheln. Die Basis schlägt in vorgestochene Löcher mit breiten Köpfen, die Erweiterung ohne Löcher in zwei Fünferreihen. Entschieden wird nach den ersten Schlägen am Demoklotz oder in der ersten Minute am Platz: Wer unsicher hält, nimmt den Lochklotz.",
+   "schwierig": "Ein Kind hält den Nagel beim festen Schlag weiter fest: sofort anhalten, „Finger weg“ sprechen lassen. Der Nagel fällt immer wieder um: Loch vorstechen oder Pappstreifen nutzen. Ein Kind erschrickt vom Lärm: Gehörschutz anbieten und den Platz am Rand geben."
+  },
+  "vorher": [
+   {
+    "t": "Möglichst eine zweite erwachsene Person für die Stunde anfragen",
+    "tage": 14
+   },
+   {
+    "t": "Einen 25-mm-Nagel in genau diesem Holz erproben: Er muss sich mit wenigen Schlägen halb einschlagen lassen, ohne zu spalten",
+    "tage": 7
+   },
+   {
+    "t": "8 Spannbretter bauen: zwei Leisten so aufschrauben, dass der Klotz fest dazwischen passt, und einen Klotz zur Probe einlegen",
+    "tage": 7
+   },
+   {
+    "t": "Klötze zuschneiden und schleifen, 16 mit 6 Löchern vorstechen, 8 mit 10 Punkten anzeichnen, Namensschilder ankleben",
+    "tage": 3
+   },
+   {
+    "t": "Pappstreifen mit Einschnitt schneiden, Hammerstiele mit rotem Band bekleben, Karten drucken, Umrissblätter zeichnen",
+    "tage": 1
+   },
+   {
+    "t": "Spannbretter mit Schraubzwingen am Nageltisch befestigen und die ersten 8 Klötze einlegen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Regelkarten",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Brille auf",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='18' cy='34' r='12'/><circle cx='46' cy='34' r='12'/><path d='M30 32q2-3 4 0M6 30l-2-6M58 30l2-6'/></svg>"
+     },
+     {
+      "v": "Hammer liegt",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><rect x='6' y='30' width='16' height='22' rx='2'/><path d='M22 38h38v6H22M4 56h58'/></svg>"
+     },
+     {
+      "v": "Am Platz",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='32' cy='14' r='8'/><path d='M32 22v18M20 30h24M32 40l-10 16M32 40l10 16M8 60h48'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Klopfspruch",
+    "art": "text",
+    "text": "Halten, tipp, tipp.\nFinger weg.\nTock!\n\n(Bei „Finger weg“ wird der Pappstreifen abgerissen.)"
+   },
+   {
+    "id": "k3",
+    "name": "Stationskarten",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Nageln",
+      "r": "",
+      "bild": "zeichen:klopfen"
+     },
+     {
+      "v": "Zwingen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M14 6v50M8 6h12M14 16h30M14 46h30M44 16v8M44 46V36M38 36h12M38 24h12M14 56h-6'/><rect x='34' y='24' width='20' height='12'/></svg>"
+     },
+     {
+      "v": "Malen",
+      "r": "",
+      "bild": "zeichen:malen"
+     }
+    ]
+   }
+  ]
+ },
+ "blaetter": []
+}

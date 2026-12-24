@@ -111,7 +111,7 @@
     "tz": [
      3
     ],
-    "lehrer": "Stellt zwei Papierblüten mit gelbem und blauem Staub weit auseinander in die Kreismitte und legt einen Apfel dazu.\nSagt: „Damit es Früchte gibt, muss Pollen von einer Blüte auf die Narbe einer anderen kommen. Blumen können nicht laufen.“\nFragt: „Wie kommt der Pollen dorthin?“\nHält die Vermutungen der Kinder mit Namenszeichen an der Tafel fest, auch „Die Biene bringt ihn hin“.",
+    "lehrer": "Stellt zwei Papierblüten mit gelbem und blauem Staub weit auseinander in die Kreismitte und legt einen Apfel dazu.\nSagt: „Damit es Früchte gibt, muss Pollen von einer Blüte auf die Narbe einer anderen Blüte derselben Art kommen. Blumen können nicht laufen.“\nFragt: „Wie kommt der Pollen dorthin?“\nHält die Vermutungen der Kinder mit Namenszeichen an der Tafel fest, auch „Die Biene bringt ihn hin“.",
     "kinder": "Vermuten, zum Beispiel „Der Wind“, „Die Bienen tragen ihn rüber“ oder „Die wollen das für die Blume machen“.\nBeziehen sich aufeinander: „Ich glaube wie … / anders, weil …“.",
     "medien": [
      {
@@ -144,12 +144,22 @@
      1,
      2
     ],
-    "lehrer": "Verteilt Auftragskarten: „Du bist eine Biene. Du willst nur Nektar. Hole den Glasstein aus der gelben Blüte, dann aus der blauen.“ Vom Staub sagt die Lehrkraft nichts.\nBeobachtet, erinnert: „Erst in die Tabelle schauen und ankreuzen, dann der nächste Besuch.“\nFragt leise nach: „Was siehst du jetzt in der blauen Blüte?“",
-    "kinder": "Schreiben eine Vermutung auf.\nFühren nacheinander mit der Pfeifenputzer-Biene den Besuch in der gelben und dann in der blauen Blüte durch.\nSchauen mit der Lupe in Blüte und Biene und tragen die Farben in die Tabelle ein.\nWechseln die Rollen Biene, Beobachter, Schreiber und wiederholen den Flug. Schnelle Gruppen nehmen eine dritte, rote Blüte dazu und vermuten vorher.",
+    "lehrer": "Verteilt die Auftragskarten und zeigt auf Schritt 1. Vom Staub sagt sie nichts.\nLässt jedes Kind zuerst allein seine Vermutung auf den Forscherbogen schreiben.\nSagt nach dem ersten Flug: „Stopp. Alle drei schauen nach und kreuzen an.“\nLässt danach zurückfliegen und fragt leise: „Schau noch einmal in die gelbe Blüte. Was ist neu?“",
+    "kinder": "Lesen den Auftrag und schreiben ihre Vermutung auf.\nDas erste Kind fliegt mit der Pfeifenputzer-Biene zur gelben, dann zur blauen Blüte und holt je einen Stein.\nSchauen mit der Lupe in beide Blüten und auf die Biene. Jedes Kind kreuzt seine Tabelle an.\nSteine zurücklegen, Rollen tauschen: Das zweite Kind fliegt zurück zur gelben Blüte, das dritte wieder zur blauen.\nSagen zum Beispiel: „Jetzt ist auch Blau im Gelben.“",
     "medien": [
      {
       "typ": "blatt",
       "ref": "b1"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Auftragskarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Schrittkarten"
      },
      {
       "typ": "frei",
@@ -161,15 +171,25 @@
       "name": "Timer"
      }
     ],
-    "kommentar": "Die Kinder bekommen nur den Auftrag, Nektar zu holen. Dass der Staub trotzdem mitwandert, erleben sie als Nebenwirkung. Das ist die Einsicht, die ein Erklären allein nicht liefert [[bfp 19]].",
+    "kommentar": "Angekreuzt wird gleich nach dem ersten Flug, weil sich die Farben bei jedem weiteren Flug stärker mischen. So bleibt das erste Ergebnis eindeutig, und die weiteren Flüge zeigen, dass Pollen in beide Richtungen mitreist.",
     "auftrag": [
      "12 Minuten",
-     "Vermutet, spielt die Biene und tragt nach jedem Besuch ein, was ihr seht.",
-     "Zu dritt: Biene, Beobachterin oder Beobachter, Schreiber",
-     "Auftragskarte, Ankreuzkästchen in der Tabelle",
-     "Fertig, wenn alle drei Zeilen der Tabelle ausgefüllt sind.",
+     "Vermutet, spielt die Biene und schaut nach.",
+     "Zu dritt: Biene, Beobachten, Blüte halten",
+     "Auftragskarte, Bildkarten, Ankreuzkästchen",
+     "Fertig, wenn die Tabelle angekreuzt ist und jedes Kind einmal Biene war.",
      "Vergleicht eure Tabelle mit einer anderen Gruppe.",
      "Forscherbogen „Die Biene im Versuch“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Hat die Bildkarten zu den drei Schritten vor sich, kreuzt die Farben an und zeigt auf den fremden Staub in der Blüte."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Nimmt nach den drei Flügen die rote Blüte dazu, vermutet vorher und beschreibt, welche Farben in welcher Reihenfolge ankommen."
+     }
     ]
    },
    {
@@ -188,16 +208,22 @@
      3,
      4
     ],
-    "lehrer": "Zeigt eine benutzte blaue Blüte: „Was liegt hier?“ Fragt: „Wollte deine Biene den gelben Staub zur blauen Blüte tragen?“\nErgänzt: „Die echte Biene sammelt Nektar und Pollen zum Fressen. Dabei bleibt Pollen an ihr hängen.“\nZeichnet mit den Kindern die Reihenfolge an: Blüte 1, Pollen an der Biene, Blüte 2.\nFragt: „Was ist im Versuch anders als bei der echten Biene?“",
-    "kinder": "Stellen fest: „Die gelbe Farbe ist in der blauen Blüte.“ und „Ich wollte nur den Stein.“\nNehmen die Vermutung vom Anfang zurück oder verändern sie.\nNennen Unterschiede: Die echte Biene saugt Nektar mit dem Rüssel und ist viel kleiner.",
+    "lehrer": "Zeigt eine benutzte blaue Blüte: „Was liegt hier?“ Fragt: „Wollte deine Biene den gelben Staub zur blauen Blüte tragen?“\nErgänzt: „Die echte Biene sammelt Nektar und Pollen zum Fressen. Dabei bleibt Pollen an ihr hängen.“\nZeichnet mit den Kindern die Reihenfolge an: Blüte 1, Pollen an der Biene, Blüte 2.\nFragt: „Was ist im Versuch anders als bei der echten Biene?“\nSchließt an den Apfel an: „Wir halten Honigbienen. Was haben wir davon außer Honig?“",
+    "kinder": "Stellen fest: „Die gelbe Farbe ist in der blauen Blüte.“ und „Ich wollte nur den Stein.“\nNehmen die Vermutung vom Anfang zurück oder verändern sie.\nNennen Unterschiede: Die echte Biene saugt Nektar mit dem Rüssel und ist viel kleiner.\nAntworten: „Sie bestäuben Blüten, dann wachsen Äpfel.“",
     "medien": [
      {
       "typ": "frei",
       "name": "benutzte Blüten"
      },
      {
-      "typ": "frei",
-      "name": "Tafelbild „Blüte, Biene, nächste Blüte“"
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Wortkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Tafelbild"
      }
     ],
     "kommentar": "Die Frage nach der Absicht trennt das Ziel der Biene vom Ergebnis für die Pflanze. Die Grenzen des Modells werden ausdrücklich besprochen, damit niemand Kreide mit Pollen gleichsetzt."
@@ -267,8 +293,8 @@
     "kommentar": "Der Rückblick macht den Lernweg sichtbar. Die letzte Frage führt behutsam zum Insektenschutz, ohne Vorhersagen zu versprechen."
    }
   ],
-  "material": "Für jede Dreiergruppe: Tablett, 2 Becher mit Papierblüte, gelber und blauer Kreidestaub, 2 Glassteine (Nektar), Pfeifenputzer-Biene, Lupe, Auftragskarte, Bildkarten zu den drei Schritten, Forscherbogen „Die Biene im Versuch“\nFür jedes Kind: Blatt „So wandert der Pollen“\nFür die Lehrkraft: Apfel, zwei Vorführblüten, Tafel, Wortkarten Blüte, Pollen, Nektar, Narbe, bestäuben mit Bild\nFür schnelle Gruppen: dritter Becher mit Papierblüte und rotem Kreidestaub\nErwartetes Ergebnis nach dem ersten Flug: gelbe Blüte bleibt gelb, in der blauen Blüte liegt Blau und Gelb, die Biene trägt Gelb und Blau.\nVorher ausprobieren: Der Kreidestaub muss am Pfeifenputzer haften. Alternative mit echter Blüte: Pollen mit dem Wattestäbchen übertragen.",
-  "notizen": "Didaktischer Schwerpunkt\n– Kern ist eine einzige Einsicht: Die Biene sucht Nahrung. Die Bestäubung geschieht dabei nebenbei.\n– Körperbau und Bienenvolk gehören in andere Stunden. Die Honigbiene steht hier für viele Bestäuber.\n– Angst vor Insekten kann bei harmlosen Tieren vorkommen [[schrenk18 93]]. Deshalb wird zuerst mit dem Modell gearbeitet.\n\nDifferenzierung\n– Basis: Bildkarten zu den Schritten, Ankreuzkästchen statt Sätze, Wortkasten, feste Rolle.\n– Erweitert: dritte Blüte, Grenzen des Modells nennen, Sternaufgaben zur Wiese ohne Bienen.\n– Sprache: Die Wörter Blüte, Pollen, Nektar, Narbe und bestäuben hängen mit Bild an der Tafel.\n\nSicherheit\n– Kreidestaub nicht pusten und danach Hände waschen. Bei einem Unterrichtsgang zu echten Bienen Allergien gegen Bienen- und Wespengift vorher klären und Notfallmedikamente mitnehmen.\n\nWenn die Zeit knapp wird\n– Nur ein Flug je Gruppe, die Sternaufgabe wird Hausaufgabe.",
+  "material": "8 Tabletts, je 2 Becher mit Papierblüte, gelber und blauer Kreidestaub, 2 Glassteine, 1 Pfeifenputzer-Biene, 1 Lupe\n8 Becher mit Papierblüte und rotem Kreidestaub für schnelle Gruppen\n2 Vorführblüten, 1 Apfel, Tafel, feuchte Lappen",
+  "notizen": "Plan B\n– Der Staub haftet nicht: Pfeifenputzer leicht anfeuchten oder Pollen mit dem Wattestäbchen übertragen.\n– Zeit knapp: nur ein Flug je Gruppe, Sternaufgabe 3 als Hausaufgabe.\nErwartete Ergebnisse\n– Nach dem ersten Flug liegt gelber Staub in der blauen Blüte. Beim Zurückfliegen kommt auch Blau in die gelbe Blüte.\nSicherheit\n– Kreidestaub nicht pusten, danach Hände waschen und Tische feucht wischen. Kinder mit Asthma beobachten und schreiben mit Abstand.\n– Glassteine gehören nicht in den Mund.\nOrganisation\n– Jedes Kind hat einen eigenen Forscherbogen. Die Honigbiene steht hier für viele Bestäuber, Körperbau und Bienenvolk bleiben weg.\n– Bei Angst vor Insekten wird nur mit dem Modell gearbeitet.",
   "sachanalyse": "Bestäubung\n– Bestäubung heißt: Pollen gelangt auf die Narbe einer Blüte derselben Pflanzenart, durch Wind oder durch Tiere [[dibbe]]\n– Beim Blütenbesuch bleibt Pollen am Körper hängen, Reste davon bestäuben die nächste Blüte [[bfp 19]]\n– Bienen sammeln Nektar und Pollen, um sich und ihren Nachwuchs zu ernähren [[bfp 18]]\n– Den Nektar saugen Bestäuber mit dem Rüssel vom Blütenboden auf, bei Honigbienen gelangt er in den Honigmagen [[bfp 18]]\n– Aus dem Nektar machen Honigbienen Honig als Vorrat für den Winter [[bfp 19]]\nWer bestäubt und warum das zählt\n– Neben Honigbienen gibt es in Deutschland fast 600 Wildbienenarten, die meisten leben allein [[bfp 4]]\n– Auch Hummeln, Schwebfliegen, Schmetterlinge und manche Käfer bestäuben [[bfp 4]]\n– Rund 80 Prozent der Pflanzenarten, die uns Nahrung liefern, sind auf Bestäubung durch Insekten angewiesen [[bfp 10]]\n– Ohne Bestäuber gäbe es viel weniger Obst, Gemüse und Raps [[bfp 3]]\n– Etwa die Hälfte der heimischen Wildbienenarten ist bedroht, es fehlen Blühflächen und Pflanzenschutzmittel setzen ihnen zu [[bfp 10]]\nTier und Vorstellungen\n– Insekten haben sechs Beine, drei Körperabschnitte, Fühler und meist zwei bis vier Flügel [[lhins]]\n– Noch Kinder in Klasse 5 meinen, Bienen bestäubten Blüten mit Absicht [[kater20 80]]\n– Drittklässlerinnen und Drittklässler halten harmlose Tiere wie Schwebfliegen nicht selten für sehr gefährlich [[schrenk18 93]]",
   "lernvoraussetzungen": "Die Kinder haben Bienen und Blüten schon beobachtet und wissen, dass Honig von Bienen kommt. Den Zusammenhang zwischen Blütenbesuch und Früchten kennen die meisten noch nicht sicher. Das Arbeiten mit Rollen in kleinen Gruppen und das Ankreuzen in Tabellen sind geübt.",
   "lv": {
@@ -335,7 +361,7 @@
      "art": "material"
     },
     {
-     "t": "Kinder mit Insektengiftallergie vorab erfragen",
+     "t": "Kreide vorher ausprobieren, Kinder mit Asthma im Blick haben",
      "art": "orga"
     }
    ],
@@ -347,7 +373,177 @@
    "Der Schüler kann anhand der beiden Kreidefarben genau die Veränderung in den Blüten und an der Biene beschreiben.",
    "Der Schüler kann mit Hilfe des Versuchsergebnisses mit eigenen Worten erklären, wie der Pollen nebenbei von einer Blüte zur nächsten gelangt.",
    "Der Schüler kann mit Hilfe der Zuordnung Versuch und Wiese sachlich richtig das Modell mit der Wirklichkeit vergleichen."
-  ]
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Bestäubt oder nicht?",
+   "min": 5,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Think-Pair-Share"
+   ],
+   "tz": [
+    3,
+    4
+   ],
+   "lehrer": "Gibt jedem Paar die vier Fallkarten: „Wird hier eine Blüte bestäubt? Legt Ja oder Nein und sagt, warum.“\nErinnert: „Denkt an die Art der Blüte.“",
+   "kinder": "Ordnen und begründen: „Von Apfelblüte zu Apfelblüte geht es.“ „Von Apfelblüte zu Löwenzahn nicht, das ist eine andere Art.“ „Mit dem Wind geht es auch.“",
+   "medien": [
+    {
+     "typ": "karten",
+     "ref": "k4",
+     "name": "Fallkarten"
+    }
+   ],
+   "kommentar": "Im Versuch war jede Blüte gleich viel wert. Die Fälle ergänzen die Bedingung, dass der Pollen zur selben Pflanzenart gelangen muss, und zeigen den Wind als zweiten Weg. Lohnt sich, wenn die Übung früh fertig ist."
+  },
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Auftragskarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 8,
+    "liste": [
+     {
+      "v": "Du bist eine Biene. Du willst nur Nektar. Hole den Stein aus der gelben Blüte. Dann hole den Stein aus der blauen Blüte.",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20100%20100%22%20fill%3D%22none%22%20stroke%3D%22%23000%22%20stroke-width%3D%222.5%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cellipse%20cx%3D%2250%22%20cy%3D%2256%22%20rx%3D%2226%22%20ry%3D%2218%22/%3E%3Cpath%20d%3D%22M42%2040v32M58%2040v32%22/%3E%3Ccircle%20cx%3D%2220%22%20cy%3D%2250%22%20r%3D%2210%22/%3E%3Cpath%20d%3D%22M14%2041L8%2030M24%2040L26%2028%22/%3E%3Cellipse%20cx%3D%2248%22%20cy%3D%2226%22%20rx%3D%2212%22%20ry%3D%2216%22/%3E%3C/svg%3E"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Schrittkarten für die Basis",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "basis",
+    "saetze": 4,
+    "liste": [
+     {
+      "v": "1 gelbe Blüte",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20100%20100%22%20fill%3D%22none%22%20stroke%3D%22%23000%22%20stroke-width%3D%222.5%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cellipse%20cx%3D%2250%22%20cy%3D%2224%22%20rx%3D%2211%22%20ry%3D%2218%22%20transform%3D%22rotate%280%2050%2046%29%22/%3E%3Cellipse%20cx%3D%2250%22%20cy%3D%2224%22%20rx%3D%2211%22%20ry%3D%2218%22%20transform%3D%22rotate%2872%2050%2046%29%22/%3E%3Cellipse%20cx%3D%2250%22%20cy%3D%2224%22%20rx%3D%2211%22%20ry%3D%2218%22%20transform%3D%22rotate%28144%2050%2046%29%22/%3E%3Cellipse%20cx%3D%2250%22%20cy%3D%2224%22%20rx%3D%2211%22%20ry%3D%2218%22%20transform%3D%22rotate%28216%2050%2046%29%22/%3E%3Cellipse%20cx%3D%2250%22%20cy%3D%2224%22%20rx%3D%2211%22%20ry%3D%2218%22%20transform%3D%22rotate%28288%2050%2046%29%22/%3E%3Ccircle%20cx%3D%2250%22%20cy%3D%2246%22%20r%3D%2210%22/%3E%3Cpath%20d%3D%22M50%2074v22%22/%3E%3C/svg%3E"
+     },
+     {
+      "v": "2 blaue Blüte",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20100%20100%22%20fill%3D%22none%22%20stroke%3D%22%23000%22%20stroke-width%3D%222.5%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cellipse%20cx%3D%2250%22%20cy%3D%2224%22%20rx%3D%2211%22%20ry%3D%2218%22%20transform%3D%22rotate%280%2050%2046%29%22/%3E%3Cellipse%20cx%3D%2250%22%20cy%3D%2224%22%20rx%3D%2211%22%20ry%3D%2218%22%20transform%3D%22rotate%2872%2050%2046%29%22/%3E%3Cellipse%20cx%3D%2250%22%20cy%3D%2224%22%20rx%3D%2211%22%20ry%3D%2218%22%20transform%3D%22rotate%28144%2050%2046%29%22/%3E%3Cellipse%20cx%3D%2250%22%20cy%3D%2224%22%20rx%3D%2211%22%20ry%3D%2218%22%20transform%3D%22rotate%28216%2050%2046%29%22/%3E%3Cellipse%20cx%3D%2250%22%20cy%3D%2224%22%20rx%3D%2211%22%20ry%3D%2218%22%20transform%3D%22rotate%28288%2050%2046%29%22/%3E%3Ccircle%20cx%3D%2250%22%20cy%3D%2246%22%20r%3D%2210%22/%3E%3Cpath%20d%3D%22M50%2074v22%22/%3E%3C/svg%3E"
+     },
+     {
+      "v": "3 nachsehen",
+      "r": "",
+      "bild": "zeichen:lupe"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Wortkarten für die Tafel",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "die Blüte",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20100%20100%22%20fill%3D%22none%22%20stroke%3D%22%23000%22%20stroke-width%3D%222.5%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cellipse%20cx%3D%2250%22%20cy%3D%2224%22%20rx%3D%2211%22%20ry%3D%2218%22%20transform%3D%22rotate%280%2050%2046%29%22/%3E%3Cellipse%20cx%3D%2250%22%20cy%3D%2224%22%20rx%3D%2211%22%20ry%3D%2218%22%20transform%3D%22rotate%2872%2050%2046%29%22/%3E%3Cellipse%20cx%3D%2250%22%20cy%3D%2224%22%20rx%3D%2211%22%20ry%3D%2218%22%20transform%3D%22rotate%28144%2050%2046%29%22/%3E%3Cellipse%20cx%3D%2250%22%20cy%3D%2224%22%20rx%3D%2211%22%20ry%3D%2218%22%20transform%3D%22rotate%28216%2050%2046%29%22/%3E%3Cellipse%20cx%3D%2250%22%20cy%3D%2224%22%20rx%3D%2211%22%20ry%3D%2218%22%20transform%3D%22rotate%28288%2050%2046%29%22/%3E%3Ccircle%20cx%3D%2250%22%20cy%3D%2246%22%20r%3D%2210%22/%3E%3Cpath%20d%3D%22M50%2074v22%22/%3E%3C/svg%3E"
+     },
+     {
+      "v": "der Pollen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20100%20100%22%20fill%3D%22none%22%20stroke%3D%22%23000%22%20stroke-width%3D%222.5%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Ccircle%20cx%3D%2235%22%20cy%3D%2240%22%20r%3D%229%22/%3E%3Ccircle%20cx%3D%2260%22%20cy%3D%2232%22%20r%3D%227%22/%3E%3Ccircle%20cx%3D%2252%22%20cy%3D%2258%22%20r%3D%2210%22/%3E%3Ccircle%20cx%3D%2272%22%20cy%3D%2256%22%20r%3D%226%22/%3E%3Ccircle%20cx%3D%2233%22%20cy%3D%2268%22%20r%3D%226%22/%3E%3C/svg%3E"
+     },
+     {
+      "v": "der Nektar",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20100%20100%22%20fill%3D%22none%22%20stroke%3D%22%23000%22%20stroke-width%3D%222.5%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M50%2014C66%2040%2076%2052%2076%2066a26%2026%200%200%201-52%200c0-14%2010-26%2026-52z%22/%3E%3C/svg%3E"
+     },
+     {
+      "v": "die Narbe",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20100%20100%22%20fill%3D%22none%22%20stroke%3D%22%23000%22%20stroke-width%3D%222.5%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M38%2088c-4-18%202-26%208-32V24M62%2088c4-18-2-26-8-32V24%22/%3E%3Cellipse%20cx%3D%2250%22%20cy%3D%2218%22%20rx%3D%2214%22%20ry%3D%228%22%20fill%3D%22%23000%22/%3E%3C/svg%3E"
+     },
+     {
+      "v": "bestäuben",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20100%20100%22%20fill%3D%22none%22%20stroke%3D%22%23000%22%20stroke-width%3D%222.5%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cellipse%20cx%3D%2250%22%20cy%3D%2256%22%20rx%3D%2226%22%20ry%3D%2218%22/%3E%3Cpath%20d%3D%22M42%2040v32M58%2040v32%22/%3E%3Ccircle%20cx%3D%2220%22%20cy%3D%2250%22%20r%3D%2210%22/%3E%3Cpath%20d%3D%22M14%2041L8%2030M24%2040L26%2028%22/%3E%3Cellipse%20cx%3D%2248%22%20cy%3D%2226%22%20rx%3D%2212%22%20ry%3D%2216%22/%3E%3C/svg%3E"
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Fallkarten zur Reserve",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 12,
+    "liste": [
+     {
+      "v": "Eine Biene fliegt von einer Apfelblüte zur nächsten Apfelblüte.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Eine Biene fliegt von einer Apfelblüte zum Löwenzahn.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Der Wind trägt Pollen zu einer Blüte derselben Art.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Der Pollen fällt von der Blüte auf den Boden.",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k5",
+    "name": "Tafelbild und Lösungen",
+    "art": "text",
+    "text": "So wandert der Pollen\n\nBlüte 1: Pollen bleibt an der Biene hängen.\nBiene: sucht Nektar.\nBlüte 2: Etwas Pollen kommt auf die Narbe.\n\nDas heißt Bestäubung. Die Biene macht es nicht mit Absicht.\n\nVersuch nach Flug 1: gelbe Blüte nur gelb, blaue Blüte blau und gelb, Biene gelb und blau.\nFallkarten: ja, nein, ja, nein."
+   }
+  ],
+  "vorher": [
+   {
+    "t": "Probelauf: Haftet fein geriebene Kreide am Pfeifenputzer und kommt sie sichtbar in der zweiten Blüte an?",
+    "tage": 3
+   },
+   {
+    "t": "Für 8 Gruppen Papierblüten in Bechern, Kreidestaub in Gelb und Blau, Glassteine und Pfeifenputzer-Bienen richten, je Gruppe eine rote Reserveblüte",
+    "tage": 1
+   },
+   {
+    "t": "Forscherbögen und Blatt 2 kopieren, Karten drucken und schneiden",
+    "tage": 1
+   },
+   {
+    "t": "Tabletts auf die Tische stellen, zwei Vorführblüten und einen Apfel in den Sitzkreis legen",
+    "tage": 0
+   }
+  ],
+  "dida": {
+   "exemplar": "Der Flug mit zwei Kreidefarben steht für eine Beziehung, die in der Natur oft vorkommt: Ein Tier sucht etwas für sich und bewirkt nebenbei etwas für eine Pflanze. Die Honigbiene ist das bekannteste Beispiel, Hummeln, Schwebfliegen und manche Käfer bestäuben auf dieselbe Weise.",
+   "gegenwart": "Kinder in Klasse 3 sehen Bienen und Hummeln auf Klee, Löwenzahn und in Obstbäumen, essen Honig und Äpfel. Viele halten die Biene für eine Helferin, die Blumen etwas Gutes tun will. Genau an dieser Vorstellung setzt der Versuch an.",
+   "zukunft": "Wer weiß, wie Bestäubung geschieht, kann später erklären, warum aus Blüten Früchte werden und warum Blühflächen geschützt werden. Auch der Umgang mit Modellen, die nur einen Teil der Wirklichkeit zeigen, wird in jedem weiteren Versuch gebraucht.",
+   "struktur": "Zwei Zwecke treffen sich in einer Handlung. Die Biene sucht Nahrung, die Pflanze braucht Pollen auf der Narbe einer Blüte derselben Art. Dass beides zusammenkommt, hängt daran, dass Pollen am Körper haften bleibt und die Biene mehrere Blüten nacheinander besucht.",
+   "zugang": "Der Apfel und die Feststellung, dass Blumen nicht laufen können, machen den Weg des Pollens zur Frage. Im Spiel wollen die Kinder nur den Glasstein holen und finden dann fremde Farbe in der zweiten Blüte. Die Überraschung entsteht aus dem eigenen Handeln.",
+   "bildung": "Die Kinder erfahren, dass eine Wirkung in der Natur ohne Absicht zustande kommen kann. Sie sehen, dass auch ihre Obstmahlzeit von kleinen Tieren mit abhängt, und üben, eine liebgewonnene Erklärung an einer Beobachtung zu prüfen und zu ändern.",
+   "reduktion": "Ausgewählt ist nur der Weg des Pollens von Blüte zu Blüte. Befruchtung, Blütenbau bis auf die Narbe und das Bienenvolk bleiben weg. Kreide steht für Pollen und ein Glasstein für Nektar, der in Wirklichkeit flüssig ist und gesaugt wird. Die Vereinfachung trägt, weil das Haftenbleiben und Abstreifen gleich bleibt.",
+   "lernaufgabe": "„Du bist eine Biene und willst nur Nektar. Hole den Stein aus der gelben Blüte, dann aus der blauen, und schau nach, was sich verändert hat.“ Die Aufgabe verlangt ein Ziel und lässt die Nebenwirkung offen. Deshalb fragen die Kinder selbst, wie das Gelb in die blaue Blüte kam.",
+   "methodik": "Vermutet wird vor dem Flug und angekreuzt direkt danach, damit niemand sein Ergebnis anpasst. In Dreiergruppen ist jedes Kind einmal Biene, während die anderen die Blüte halten und hinschauen. Ein Film würde den Pollentransport zeigen, aber nicht die Erfahrung, dass man ihn verursacht, ohne ihn zu wollen.",
+   "diff": "Alle fliegen, kreuzen an und vergleichen Versuch und Wiese. Basis hat Schrittkarten, Wortkasten und Ankreuzkästchen, Erweitert die rote dritte Blüte und die Frage nach den Grenzen des Modells. Wer beim zweiten Flug schon sagt, dass nun auch Blau wandert, bekommt die dritte Blüte sofort.",
+   "schwierig": "Die Kinder sagen, die Biene wolle der Blume helfen: nach dem eigenen Auftrag im Spiel fragen. Kreide wird für echten Pollen gehalten: das Paar Kreidestaub und Pollen auf dem Forscherbogen verbinden lassen. Nach mehreren Flügen sind alle Farben gemischt: auf die Kreuze nach dem ersten Flug zurückgehen.",
+   "momente": "Beim Vermuten: Rechnet das Kind damit, dass Staub mitwandert? Beim Nachsehen: Benennt es die fremde Farbe und ihren Weg? In der Sicherung: Trennt es, was die Biene sucht, von dem, was für die Blüte geschieht? Beim Jüngeren-Erklären zeigt sich, ob „ohne Absicht“ verstanden ist."
+  }
  },
  "blaetter": [
   {
@@ -356,7 +552,8 @@
    "s": {
     "titel": "Die Biene im Versuch",
     "groesse": 14,
-    "lin": "4"
+    "lin": "4",
+    "klasse": "3"
    },
    "bs": [
     {
@@ -436,7 +633,8 @@
    "s": {
     "titel": "So wandert der Pollen",
     "groesse": 14,
-    "lin": "4"
+    "lin": "4",
+    "klasse": "3"
    },
    "bs": [
     {
@@ -462,7 +660,7 @@
      "anw": "Erkläre einem jüngeren Kind: Wie hilft die Biene der Blume, ohne es zu wollen?",
      "loesung": "Die Biene sucht Futter. Pollen bleibt an ihr hängen und kommt in die nächste Blüte. So wird die Blume bestäubt.",
      "niveau": 2,
-     "z": 4,
+     "z": 5,
      "lin": "",
      "typ": "aufgabe"
     },
@@ -470,7 +668,7 @@
      "anw": "Stell dir eine Wiese ohne Insekten vor. Was könnte fehlen? Begründe.",
      "loesung": "Viele Früchte und Samen würden fehlen, weil weniger Pollen von Blüte zu Blüte kommt. Niemand weiß genau, was passiert.",
      "niveau": 3,
-     "z": 4,
+     "z": 5,
      "lin": "",
      "typ": "aufgabe"
     }

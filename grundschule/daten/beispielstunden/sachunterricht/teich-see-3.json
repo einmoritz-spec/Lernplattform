@@ -1,0 +1,465 @@
+{
+ "thema": "sachunterricht/teich-see",
+ "titel": "Pfütze, Teich oder See? Wir bauen Wasser in der Wanne",
+ "kurz": "Die Kinder formen in der Sandwanne drei Mulden, vergleichen mit dem Stab die Tiefe und klären, warum ein Tümpel austrocknet und ein Teich gebaut ist.",
+ "klasse": "1",
+ "dauer": 45,
+ "funktion": "Einführung",
+ "plan": {
+  "grobziel": "Stehende Gewässer am Modell nach Tiefe, Dauer und Herkunft unterscheiden",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-s-4",
+    "t": "Gewässerarten unterscheiden."
+   }
+  },
+  "kinderziel": "Heute baue ich drei Gewässer und finde heraus, wie sie sich unterscheiden.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "in der Sandwanne der Gruppe",
+     "mass": "mit sichtbarem Unterschied",
+     "inhalt": "drei Mulden mit verschiedener Tiefe",
+     "op": "formen"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "an einer Mulde, deren Rand das Partnerkind zeigt",
+     "erw": "an allen drei Mulden und mit dem Vergleich zum Bildstreifen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit dem Holzstab",
+     "mass": "durch Zeigen und Sprechen",
+     "inhalt": "die Wassertiefe in den Mulden",
+     "op": "vergleichen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit den Wörtern „flach“ und „tief“",
+     "erw": "mit der Reihenfolge „am flachsten, mittel, am tiefsten“"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Modell",
+     "mass": "richtig",
+     "inhalt": "den Mulden die Fähnchen „Tümpel“, „Teich“ und „See“",
+     "op": "zuordnen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "nach dem Bild auf dem Fähnchen",
+     "erw": "nach dem Bild und mit einem Grund, zum Beispiel „groß und tief“"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Tümpel und am Teich",
+     "mass": "mit eigenen Worten",
+     "inhalt": "",
+     "op": "erklären",
+     "nach": "dass ein Tümpel austrocknen kann und ein Teich von Menschen angelegt ist"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Im Tümpel ist kein Fisch, weil …“ und Zeigen auf die leere Schale",
+     "erw": "warum im Tümpel kein Fisch bleiben kann, Frösche dort aber trotzdem Eier legen"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Wo könnte ein Fisch wohnen?",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Kreisgespräch"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Legt nacheinander die Bilder in die Mitte: die Zeichnung vom Tümpel mit Sonne, das Foto vom Teich mit Ablauf, das Foto vom großen See. Zuletzt das Fischbild.\nFragt: „Wo würde der Fisch gern wohnen? Zeig mit dem Finger.“\nFragt: „Warum nicht dort?“\nKlärt die Wörter Tümpel, Teich, See und spricht sie mit allen nach: „Tümpel“ ist eine große Pfütze, die länger bleibt.\nSagt: „Heute bauen wir sie nach.“",
+    "kinder": "Zeigen auf ein Bild und begründen: „Im See ist viel Wasser“, „Die Pfütze ist gleich weg“.\nSprechen die drei Wörter im Chor.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Gewässerbilder"
+     }
+    ],
+    "kommentar": "Der Fisch gibt dem Vergleich einen Zweck. So wird schon am Anfang nach Größe, Tiefe und Dauer gefragt."
+   },
+   {
+    "phase": "Wir formen drei Mulden",
+    "min": 12,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Vormachen",
+     "Erkunden"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Zeigt an einer Wanne: „Mit den Fingern graben. Eine ganz flache, eine mittlere und eine tiefe Mulde.“\nZeigt auf die Bildkarten: „Flach ist der Tümpel, tief ist der See.“\nHilft dann jeder Gruppe, ein Stück Folie über alles zu legen und in jede Mulde zu drücken.\nFragt: „Welche Mulde ist die tiefste? Woran siehst du das?“",
+    "kinder": "Graben zu viert, jedes Kind eine Aufgabe: Tümpel, Teich, See, Rand glatt drücken.\nDrücken die Folie vorsichtig in die Mulden.\nZeigen und sagen: „Die ist tiefer.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Gruppe 1 Wanne mit 5 cm feuchtem Sand, 1 Stück Folie (etwa 50 x 40 cm)"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Fähnchenbilder"
+     }
+    ],
+    "kommentar": "Graben macht die Tiefe mit der Hand spürbar. Die Folie hält das Wasser und bereitet die Erfahrung vor, dass Menschen Wasser zurückhalten können.",
+    "auftrag": [
+     "10 Minuten",
+     "Grabt drei Mulden: flach, mittel und tief.",
+     "In der Vierergruppe, jedes Kind eine Aufgabe",
+     "Bildkarten, Lehrkraft",
+     "Fertig, wenn alle drei Mulden unter der Folie zu sehen sind.",
+     "Die Nachbargruppe zeigt auf die tiefste",
+     "Unsere Landschaft in der Wanne"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Gräbt die flache Mulde und streicht den Rand glatt, ein Kind der Gruppe zeigt, wie tief."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Plant die mittlere und die tiefe Mulde und sagt vorher, wo das meiste Wasser hineinpasst."
+     }
+    ]
+   },
+   {
+    "phase": "Wasser marsch und wie tief ist es?",
+    "min": 10,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Versuch",
+     "Beobachten"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Sagt: „Erst wenig, dann mehr. Jede Mulde bekommt Wasser, bis sie fast voll ist.“\nZeigt, wie der Stab gerade bis auf den Boden gesteckt wird und wie das nasse Ende mit dem Finger markiert wird.\nLässt nacheinander drei Fähnchen stecken: „Wo wohnt der Tümpel?“\nFragt: „In welche Mulde passt der Fisch am besten? Warum?“",
+    "kinder": "Gießen mit dem Becher, warten, bis nichts mehr schwappt.\nStecken den Stab hinein, halten die Finger an die nasse Stelle und vergleichen.\nStecken die Fähnchen und erklären: „Der See ist am tiefsten.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Gruppe 1 Becher mit 1 Liter Wasser, 1 Holzstab, 1 Handtuch"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Fähnchenbilder"
+     }
+    ],
+    "kommentar": "Am nassen Stab wird Tiefe sichtbar und vergleichbar, auch ohne Zahlen. Die Fähnchen verbinden das Modell mit den Wörtern.",
+    "auftrag": [
+     "10 Minuten",
+     "Füllt Wasser ein und vergleicht mit dem Stab, wie tief es ist.",
+     "In der Vierergruppe, Stab wandert",
+     "Bildfähnchen",
+     "Fertig, wenn drei Fähnchen stecken.",
+     "Zeigt der Lehrkraft die tiefste Mulde",
+     "Tiefe prüfen"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Zeigt am Stab mit den Fingern, wo er nass ist, und sagt „flach“ oder „tief“."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Legt drei Stäbe nebeneinander und ordnet sie von flach nach tief, dann begründet es die Fähnchen."
+     }
+    ]
+   },
+   {
+    "phase": "Teich und Tümpel im Vergleich",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Vormachen",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Zeigt den Becher mit kleinem Loch unten, mit Knete verstopft, voll Wasser: „Das ist ein Teich. Wer hat ihn gebaut?“\nZieht die Knete heraus: Das Wasser läuft in die Schale ab.\nSagt: „Menschen können einen Teich leeren und wieder füllen.“\nStellt flachen Teller mit wenig Wasser und hohes Glas mit viel Wasser ans Fenster, markiert beide Stände und fragt: „Welcher ist zuerst leer?“\nErzählt: „Ein Tümpel trocknet oft aus. Fische können dort nicht bleiben. Frösche legen gern dort Eier.“",
+    "kinder": "Sehen das Wasser ablaufen und antworten: „Die Menschen.“\nVermuten: „Der flache Teller ist zuerst leer.“\nErklären: „Wenn der Tümpel trocken ist, hat der Fisch kein Wasser.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 Becher mit kleinem Loch und Knete, 1 Auffangschale, 1 flacher Teller, 1 hohes Glas, 1 Filzstift"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Erzählsatz"
+     }
+    ],
+    "kommentar": "Zwei Dinge unterscheiden die Gewässer, die man in der Wanne nicht sieht: wer sie angelegt hat und ob sie bleiben. Beides wird nun sichtbar gemacht."
+   },
+   {
+    "phase": "Reflexion: Wo wohnt der Fisch nun?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Daumenprobe"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Legt die Bilder und das Fischbild vom Anfang hin.\nFragt: „Wo wohnt der Fisch? Warum dort?“\nFragt: „Wo wohnt er nicht? Warum?“\nDaumenprobe: „Ich kenne Tümpel, Teich und See.“\nKündigt an: „In einigen Tagen schauen wir nach Teller und Glas.“",
+    "kinder": "Legen den Fisch zum See oder Teich und begründen.\nSagen: „Nicht in den Tümpel, der wird trocken.“\nZeigen mit dem Daumen.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Gewässerbilder"
+     },
+     {
+      "typ": "frei",
+      "name": "Teller und Glas am Fenster"
+     }
+    ],
+    "kommentar": "Die Antwort vom Anfang wird jetzt mit Tiefe und Dauer begründet. Das offene Ergebnis am Fenster hält die Frage wach."
+   }
+  ],
+  "material": "Je Gruppe (6): 1 Plastikwanne etwa 40 x 30 cm mit 5 cm feuchtem Spielsand, 1 Stück Folie aus Müllbeutel (etwa 50 x 40 cm), 1 Becher mit 1 Liter Wasser, 1 Holzstab, 1 Handtuch, 3 Fähnchenbilder an Zahnstochern, Zeitungen\nLehrkraft: 1 Joghurtbecher mit kleinem Loch, Knete, Auffangschale, 1 flacher Teller, 1 hohes Glas, wasserfester Stift\nFür die Reserve: 6 Knetefrösche",
+  "notizen": "Plan B\n– Sand oder Wannen fehlen: Mulden aus Knete auf Tellern formen.\n– Zeit knapp: nur Tümpel und See graben.\nErwartetes Ergebnis\n– See am tiefsten, Tümpel am flachsten. Der Becher läuft leer. Der flache Teller ist nach wenigen Tagen trocken, das Glas noch nicht.\nSicherheit\n– Kein Sand in Augen oder Mund, danach Hände waschen. Nasse Stellen sofort wischen.\n– Echtes Gewässer nie ohne Erwachsene.\nOrganisation\n– Wannen auf Zeitung stellen, Wasser erst nach dem Graben verteilen.",
+  "sachanalyse": "Stehende Gewässer\n– Teiche, Weiher und Seen sind stehende Gewässer, in denen die Strömung kaum eine Rolle spielt [[tpw 10]] [[tpw 12]]\n– Tümpel trocknen ab und zu aus, Teiche und Stauseen hat der Mensch angelegt, viele Seen entstanden nach der letzten Eiszeit [[gwf 70]] [[gwf 72]]\nDie drei Typen\n– Ein Tümpel führt nur zeitweise Wasser und entsteht etwa aus Regenpfützen, Radspuren oder Mulden [[tpw 12]] [[tpw 16–18]]\n– Ein Teich führt dauerhaft Wasser, ist flach und künstlich angelegt, oft lässt er sich ablassen und wieder füllen [[tpw 12]] [[tpw 16–18]]\n– Ein See führt dauerhaft Wasser und hat eine Tiefen- oder Freiwasserzone [[tpw 12]] [[tpw 16–18]]\n– In Tümpeln können weder Fische noch echte Wasserpflanzen auf Dauer überleben [[tpw 16–17]]\n– Trotzdem sind sie wichtige Laichgewässer für seltene Amphibien wie Gelbbauchunke und Bergmolch [[tpw 17]]\n– Auch Grasfrösche laichen gern in Tümpeln, Weihern und Teichen [[tpw 16]]\nSicher am Wasser\n– Kinder gehen nie ohne Aufsicht ans Gewässer, für den Unterricht wählt man flache Ufer [[tpw 46–48]]",
+  "lernvoraussetzungen": "Die Kinder kennen Pfützen und haben Teich oder See schon gesehen. Sie können mit den Händen formen und mit Wasser gießen. Lesen ist nicht nötig.",
+  "lv": {
+   "vw": [
+    {
+     "t": "die Wörter tief und flach verstehen",
+     "kb": "sach",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "vorsichtig mit Wasser gießen",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "in der Vierergruppe Aufgaben teilen",
+     "kb": "selbst",
+     "tz": [
+      1
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Jedes Wasser mit Ufer ist ein See."
+    },
+    {
+     "t": "Ein kleiner Tümpel ist ein Teich mit Fischen."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Eine Mulde und die Wörter flach, tief für Kinder mit Unterstützungsbedarf",
+     "art": "diff"
+    },
+    {
+     "t": "Planen und Ordnen der Stäbe für schnelle Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Tümpel, Teich, See im Chor sprechen und am Modell zeigen",
+     "art": "sprache"
+    },
+    {
+     "t": "Wannen mit Sand und Folie vorher bereitstellen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann in der Sandwanne der Gruppe mit sichtbarem Unterschied drei Mulden mit verschiedener Tiefe formen.",
+   "Der Schüler kann mit dem Holzstab durch Zeigen und Sprechen die Wassertiefe in den Mulden vergleichen.",
+   "Der Schüler kann am Modell richtig den Mulden die Fähnchen „Tümpel“, „Teich“ und „See“ zuordnen.",
+   "Der Schüler kann am Tümpel und am Teich mit eigenen Worten erklären, dass ein Tümpel austrocknen kann und ein Teich von Menschen angelegt ist."
+  ],
+  "vorher": [
+   {
+    "t": "Modell selbst ausprobieren: Folie muss in den drei Mulden Wasser halten, der Teller in wenigen Tagen austrocknen",
+    "tage": 3
+   },
+   {
+    "t": "Spielsand befeuchten und Wannen füllen, Folie zuschneiden",
+    "tage": 1
+   },
+   {
+    "t": "Gewässerbilder und Fähnchenbilder drucken, Fähnchen an Zahnstocher kleben",
+    "tage": 1
+   },
+   {
+    "t": "Loch in den Becher stechen, mit Knete verschließen und mit Wasser testen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Gewässerbilder",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Tümpel",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><path d='M6 44 H20 C30 44 34 62 50 62 C66 62 70 44 80 44 H94'/><path d='M27 52 H73'/><circle cx='78' cy='20' r='9'/><path d='M78 4 v3 M78 33 v3 M62 20 h3 M91 20 h3'/></svg>"
+     },
+     {
+      "v": "Teich",
+      "r": "",
+      "bild": "bilder/sachunterricht/gewaesser-tpw/teich-see/teich-zu-ablauf.webp"
+     },
+     {
+      "v": "See",
+      "r": "",
+      "bild": "bilder/sachunterricht/gewaesser-tpw/teich-see/bodensee-abend.webp"
+     },
+     {
+      "v": "Fisch",
+      "r": "",
+      "bild": "bilder/sachunterricht/gewaesser/rotauge.webp"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Fähnchenbilder",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Tümpel",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><path d='M6 44 H20 C30 44 34 62 50 62 C66 62 70 44 80 44 H94'/><path d='M27 52 H73'/><circle cx='78' cy='20' r='9'/><path d='M78 4 v3 M78 33 v3 M62 20 h3 M91 20 h3'/></svg>"
+     },
+     {
+      "v": "Teich",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><path d='M4 34 H14 C24 34 24 70 40 70 H62 C76 70 76 34 86 34 H96'/><path d='M19 46 H81'/><path d='M62 70 V86 H88'/><rect x='58' y='64' width='8' height='8'/></svg>"
+     },
+     {
+      "v": "See",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'><path d='M2 20 H8 C20 20 22 90 50 92 C78 90 80 20 92 20 H98'/><path d='M13 30 H87'/><path d='M36 56 c8 -8 18 -8 24 0 c-6 8 -16 8 -24 0 z M36 56 l-7 -6 v12 z'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Erzählsatz",
+    "art": "text",
+    "text": "Der Tümpel ist flach. Im Sommer kann er austrocknen.\nDer Teich ist von Menschen angelegt.\nDer See ist groß und tief.\nAm Gewässer gehen wir nur mit einem Erwachsenen."
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Frosch sucht ein Zuhause",
+   "min": 5,
+   "soz": [
+    "ga"
+   ],
+   "ort": "Tischgruppen",
+   "methoden": [
+    "Lernspiel"
+   ],
+   "tz": [
+    3,
+    4
+   ],
+   "lehrer": "Gibt jeder Gruppe ein Knetefröschchen: „Wo legt der Frosch seine Eier ab? Zeig die Mulde und sag, warum.“",
+   "kinder": "Setzen den Frosch in eine Mulde und begründen, zum Beispiel „In den Tümpel, da kann er Eier legen.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "je Gruppe 1 Frosch aus Knete"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn die Mulden schnell stehen. Die Kinder sehen, dass auch ein trocknender Tümpel wertvoll ist."
+  },
+  "dida": {
+   "exemplar": "Tümpel, Teich und See stehen für die Frage, worin sich stehende Gewässer unterscheiden: in Tiefe, Größe, Dauer und Herkunft. An drei Mulden lässt sich üben, was die Kinder später an jedem Gewässer ihrer Umgebung prüfen können.",
+   "gegenwart": "Pfützen, Dorfteich und Badesee kennen Erstklässler vom Schulweg und aus dem Sommer. Dass eine Pfütze verschwindet, ein See aber bleibt, haben sie gesehen, ohne beides je nebeneinander betrachtet zu haben.",
+   "zukunft": "Wer flach und tief, bleibt und trocknet aus unterscheidet, kann später Zonen eines Sees, Lebewesen und den Schutz von Kleingewässern einordnen. Auch das Messen beginnt hier mit dem nassen Stab.",
+   "struktur": "Die Eigenschaften hängen zusammen: Ein flaches, kleines Wasser verdunstet rasch und kann keine Fische dauerhaft halten. Ein von Menschen angelegter Teich lässt sich leeren und füllen. Wer die Tiefe kennt, kann auch die Dauer besser vermuten.",
+   "zugang": "Die Kinder graben selbst, gießen selbst und sehen das Ergebnis sofort. Die Frage nach der Wohnung des Fisches gibt dem Bauen ein Ziel. Alles geht ohne Lesen, denn Bildkarten und Gesten tragen die Wörter.",
+   "reduktion": "Weiher, Stausee und Seenschichten bleiben weg. Die Folie ersetzt den dichten Boden in der Natur und wird nicht als Teil der Gewässer erklärt. „Ein Teich ist von Menschen angelegt“ wird gesagt, obwohl manche Leute jedes kleine Wasser Teich nennen. Das stimmt nach der fachlichen Unterscheidung.",
+   "lernaufgabe": "„Baut in eurer Wanne drei Wasserwohnungen, flach, mittel und tief, und findet heraus, wo der Fisch bleiben kann.“ Sie führt vom Bauen zum Vergleichen und lässt die Kinder selbst prüfen, ob ihre Mulden so tief sind, wie sie dachten.",
+   "bildung": "Die Kinder erfahren, dass Wasser in der Natur ganz verschieden sein kann und dass auch ein kleines, vergängliches Gewässer Leben trägt. Sie lernen, dass Menschen manche Gewässer angelegt haben und darum für sie Verantwortung haben.",
+   "methodik": "Zuerst Bilder, dann der Bau, dann das Wasser, erst danach die Eigenschaften, die man im Modell nicht sieht. In Vierergruppen hat jedes Kind eine Mulde oder Aufgabe. Ein fertiges Wandbild wäre ruhiger, gäbe aber kein Gefühl für Tiefe. Die Demonstration mit dem Becher bleibt bei der Lehrkraft, weil sie nur einmal gut gelingen muss.",
+   "diff": "Alle graben, gießen und zeigen. Basis bekommt eine Mulde und die Wörter flach und tief. Erweitert plant die tieferen Mulden, ordnet die Stäbe und erklärt die Froschfrage. Die Lehrkraft entscheidet beim Graben: Wer lange zögert, übernimmt die flache Mulde mit Hilfe.",
+   "schwierig": "Die Folie verrutscht oder lässt Wasser durch: an den Rändern mit Sand beschweren und eine zweite Lage bereithalten. Kinder nennen jede Mulde See: Stab vergleichen und auf die Fähnchen zeigen. Ein Kind meint, im Tümpel gebe es kleine Fische: nach dem Austrocknen fragen und den leeren Teller später zeigen.",
+   "momente": "Beim Graben: Gibt es wirklich einen Unterschied zwischen den Mulden? Beim Stab: Zeigt das Kind an die nasse Stelle und sagt flach oder tief? Beim Becher: Antwortet es, dass Menschen den Teich gebaut haben? In der Reflexion: Begründet es mit Wasser oder nur mit Größe?"
+  }
+ },
+ "blaetter": []
+}

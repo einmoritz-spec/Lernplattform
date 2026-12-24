@@ -1,0 +1,471 @@
+{
+ "thema": "mathe/kombinatorik",
+ "titel": "Bitte lächeln! Drei Freunde und immer ein neues Foto",
+ "kurz": "Die Kinder stellen sich zu dritt immer neu auf, legen jedes Foto mit Plättchen und zeigen, warum es genau sechs gibt.",
+ "klasse": "1",
+ "dauer": 45,
+ "funktion": "Einführung",
+ "plan": {
+  "grobziel": "Alle Reihenfolgen von drei Kindern durch Stellen und Legen finden und ordnen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "leitidee": "Daten und Zufall",
+   "quelle": {
+    "id": "th26-m-21",
+    "t": "kombinatorische Fragestellungen durch heuristisches Vorgehen (z. B. Probieren) und mit Hilfsmitteln (z. B. Material, Baumdiagramm) bearbeiten"
+   }
+  },
+  "amk": [
+   "Probleme mathematisch lösen",
+   "Mathematisch darstellen"
+  ],
+  "kinderziel": "Heute finde ich heraus, wie viele verschiedene Fotos drei Freunde machen können.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit drei Farbtüchern in der Dreiergruppe",
+     "mass": "immer anders als zuvor",
+     "inhalt": "neue Reihenfolgen für ein Gruppenfoto",
+     "op": "aufstellen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "I",
+    "pk": [
+     "Probleme mathematisch lösen"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit drei Tierfiguren auf drei markierten Plätzen",
+     "erw": "mit einer Vorhersage, wie viele Fotos möglich sind"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit drei Farbplättchen auf der Fotokarte",
+     "mass": "in der richtigen Reihenfolge von links nach rechts",
+     "inhalt": "jedes Foto",
+     "op": "festhalten"
+    },
+    "th": [
+     "methode",
+     "selbst"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mathematisch darstellen"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "durch Legen direkt unter die stehenden Figuren",
+     "erw": "mit dem Vergleich jeder neuen Karte mit allen alten Karten"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an den sortierten Fotokarten im Sitzkreis",
+     "mass": "mit Zeigen auf das linke Kind",
+     "inhalt": "",
+     "op": "erklären",
+     "nach": "warum es kein siebtes Foto gibt"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "III",
+    "pk": [
+     "Mathematisch argumentieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "durch Zeigen der zwei Karten, auf denen Rot links steht",
+     "erw": "für vier Kinder, von denen eines immer links steht"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Zwei Freunde, ein Foto?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Rollenspiel",
+     "Stummer Impuls"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Klebt drei Fußspuren nebeneinander auf den Boden und setzt sich mit einem leeren Bilderrahmen davor.\nStellt ein Kind mit rotem und eines mit blauem Tuch auf zwei Spuren, „knipst“ und legt ein rotes und ein blaues Plättchen nebeneinander.\nFragt: „Geht noch ein anderes Foto mit diesen beiden?“\nHolt ein drittes Kind mit gelbem Tuch dazu: „Jetzt sind es drei Freunde. Wie viele verschiedene Fotos gibt es? Zeigt es mit den Fingern.“\nMalt die genannten Zahlen als Punkte an die Tafel und sagt: „Heute findet ihr alle Fotos und merkt, wann keines mehr fehlt.“",
+    "kinder": "Schauen durch den Rahmen und beschreiben: „Rot steht hier, Blau daneben.“\nZwei Kinder tauschen die Plätze. Rufen: „Jetzt ist Blau vorne!“\nZeigen mit den Fingern eine Vermutung, oft drei, vier oder sechs.\nSagen das Ziel in eigenen Worten: „Wir suchen alle Fotos.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "3 Tücher in Rot, Blau, Gelb, 1 leerer Bilderrahmen, 3 Fußspuren aus Klebeband"
+     },
+     {
+      "typ": "frei",
+      "name": "3 große Plättchen in Rot, Blau, Gelb"
+     }
+    ],
+    "kommentar": "Mit zwei Kindern ist die Sache sofort klar. Das dritte Kind macht sie zur echten Frage, und die Fingerzahl lässt jedes Kind vorher Stellung beziehen."
+   },
+   {
+    "phase": "Das Fotostudio",
+    "min": 12,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Erkunden",
+     "Rollenspiel"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Zeigt an einer Gruppe den Ablauf: aufstellen, das Fotokind legt die Plättchen auf die Karte, die Karte wird mit den alten verglichen.\nBindet jedem Fotokind ein Band an die linke Hand und sagt: „Die Karte beginnt auf der Seite mit dem Band.“\nSchlägt nach je zwei Minuten die Klangschale: „Rollen wechseln.“\nFragt an den Gruppen: „Gibt es dieses Foto schon? Wie habt ihr nachgeschaut?“",
+    "kinder": "Drei Kinder stellen sich mit Tüchern auf die Fußspuren, das vierte sitzt davor.\nLegt ein Plättchen nach dem anderen, links zuerst.\nHalten die neue Karte neben die alten und rufen „Neu!“ oder „Hatten wir schon.“\nBeim Klang gibt das Fotokind sein Band weiter und nimmt das Tuch des nächsten Kindes, die Farben bleiben im Spiel.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Gruppe 3 Tücher, 3 Fußspuren, 1 Band, je 10 Plättchen in Rot, Blau und Gelb"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Fotokarten"
+     },
+     {
+      "typ": "frei",
+      "name": "Klangschale"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Figurenplätze (Basis)"
+     }
+    ],
+    "kommentar": "Die Kinder sind selbst die Dinge, die angeordnet werden. Das Tuch trägt die Farbe, so zählt nicht, wer drinsteht, sondern wo welche Farbe steht.",
+    "auftrag": [
+     "12 Minuten",
+     "Stellt euch immer neu auf und legt jedes Foto mit Plättchen.",
+     "Zu viert, ein Kind ist Fotokind, Wechsel beim Klang",
+     "Band an der linken Hand, Kind nebenan, Lehrkraft",
+     "Fertig, wenn euch kein neues Foto mehr einfällt.",
+     "Jede Karte mit den anderen vergleichen",
+     "Fotostudio"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Die Gruppe stellt drei Tierfiguren mit rotem, blauem und gelbem Band auf den Figurenplätzen um. Die Plättchen werden auf der Fotokarte darunter gelegt."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Bei sechs Karten klebt die Gruppe links eine vierte Fußspur und legt das grüne Tuch darauf. Es steht für einen vierten Freund, der immer links bleibt. Wie viele Fotos gibt es jetzt? Erst raten, dann stellen. Grün wird nicht mitgelegt."
+     }
+    ]
+   },
+   {
+    "phase": "Alle Fotos auf einen Blick",
+    "min": 11,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Unterrichtsgespräch",
+     "Tafelbild entwickeln"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Lässt jede Gruppe eine ihrer Karten in die Mitte legen, dann nur noch Karten, die fehlen.\nLegt zu jedem neuen Muster die große Wandkarte daneben.\nFragt: „Sind zwei gleich?“ und „Fehlt noch eines? Wie finden wir das heraus?“\nSagt: „Sortiert nach dem Kind ganz links.“ Legt drei Reihen: Rot links, Blau links, Gelb links.\nFragt: „Rot bleibt links stehen. Was können die anderen beiden tun?“",
+    "kinder": "Legen Karten ab und prüfen Doppelte Farbe für Farbe von links.\nSchieben die Karten in drei Reihen.\nStellen zu dritt nach: Rot bleibt stehen, Blau und Gelb tauschen.\nSagen: „Mit Rot links gibt es zwei. Mit Blau zwei und mit Gelb zwei.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Wandkarten: sechs Fotos"
+     },
+     {
+      "typ": "frei",
+      "name": "Fotokarten der Gruppen mit den Plättchen"
+     }
+    ],
+    "kommentar": "Erst die Ordnung nach dem linken Kind macht sichtbar, ob etwas fehlt. Das Nachstellen mit einem stehenden Kind zeigt, warum es je Farbe genau zwei sind."
+   },
+   {
+    "phase": "Meine Fotowand",
+    "min": 7,
+    "soz": [
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Faltet mit den Kindern ein Blatt in drei Reihen und zwei Spalten.\nSagt: „Male in jedes Feld drei Punkte für ein Foto. In jeder Reihe steht links dieselbe Farbe.“\nLässt die Wandkarten liegen, dreht sie aber um, sobald die Kinder beginnen.\nFragt einzelne Kinder: „Zeig mir die beiden Fotos mit Gelb links.“",
+    "kinder": "Malen sechs Fotos als Farbpunkte, Reihe für Reihe.\nPrüfen am Ende: In jeder Reihe zwei verschiedene Bilder.\nZeigen und erzählen: „Hier bleibt Gelb stehen, die zwei tauschen.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Kind 1 gefaltetes A4-Blatt mit 6 Feldern, Stifte in Rot, Blau, Gelb"
+     }
+    ],
+    "kommentar": "Jedes Kind baut die Ordnung noch einmal allein auf. Am Blatt zeigt sich, wer die Reihen nutzt und wer noch einzeln sucht.",
+    "auftrag": [
+     "7 Minuten",
+     "Male alle sechs Fotos, jede Reihe mit einer Farbe links.",
+     "Jedes Kind für sich",
+     "Wandkarten vorher ansehen, Plättchen zum Legen",
+     "Fertig, wenn sechs Felder gefüllt sind.",
+     "Mit dem Nachbarkind Reihe für Reihe vergleichen",
+     "Meine Fotowand"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Die erste Farbe jeder Reihe ist mit einem Punkt schon vorgemalt. Die Kinder ergänzen zwei Punkte und dürfen dazu Plättchen umlegen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Nach den sechs Feldern auf die Rückseite: Wie sehen die Fotos aus, wenn Rot immer in der Mitte steht? Alle malen."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Welches Foto ist weg?",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Lernspiel",
+     "Daumenprobe"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Legt die sechs Wandkarten in drei Reihen, alle schließen die Augen, eine Karte verschwindet.\nFragt: „Welches Foto fehlt? Woher weißt du das?“ Spielt zwei Runden.\nKommt zu den Punkten an der Tafel zurück: „Was hattet ihr vermutet, was wissen wir jetzt?“\nFragt: „Warum kommt kein siebtes?“ und lässt die Daumen zeigen: „Ich kann es einem anderen Kind zeigen.“",
+    "kinder": "Nennen die fehlenden Farben: „Bei Blau links ist nur eines da, also fehlt Blau, Gelb, Rot.“\nVergleichen mit ihrer Fingerzahl vom Anfang.\nErklären: „Jede Farbe steht zweimal links. Mehr Farben haben wir nicht.“\nZeigen mit dem Daumen.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Wandkarten: sechs Fotos"
+     }
+    ],
+    "kommentar": "Die Lücke lässt sich nur über die Reihen finden. Die Kinder benutzen so die Ordnung als Werkzeug und nicht nur als schöne Ablage."
+   }
+  ],
+  "material": "6 Gruppensätze: je 3 Tücher in Rot, Blau, Gelb, 3 Fußspuren aus Klebeband, 1 Band, je 10 Plättchen in Rot, Blau, Gelb\nZusätzlich 6 grüne Tücher (Erweitert), für Basisgruppen je 3 Tierfiguren mit farbigen Bändern\nLehrkraft: 3 Tücher, 3 große Plättchen, leerer Bilderrahmen, Klangschale\nJe Kind: 1 A4-Blatt, Stifte in Rot, Blau, Gelb",
+  "notizen": "Plan B\n– Kein Platz zum Stellen an den Tischen: Fotostudios an den Wänden und im Flur einrichten.\n– Zeit knapp: Fotowand nur mit den drei Reihenanfängen zeigen und mündlich ergänzen.\nErwartete Ergebnisse\n– Sechs Fotos: Rot-Blau-Gelb, Rot-Gelb-Blau, Blau-Rot-Gelb, Blau-Gelb-Rot, Gelb-Rot-Blau, Gelb-Blau-Rot.\n– Rot immer in der Mitte: zwei Fotos. Vier Kinder, Grün immer links: sechs Fotos.\nOrganisation\n– Sechs Gruppen zu viert. Bei ungerader Zahl gibt es zwei Fotokinder in einer Gruppe.\nSicherheit\n– Tücher nur um die Schultern legen oder in der Hand halten, nicht knoten.",
+  "sachanalyse": "Worum es bei den Fotos geht\n– Gesucht ist, wie viele Möglichkeiten es insgesamt gibt; jede davon muss erst aus den Elementen hergestellt werden [[pkdfm16 24]]\n– Zur Einordnung fragt man, ob alle Elemente gebraucht werden, ob sie öfter vorkommen dürfen und ob die Reihenfolge zählt [[pkdfm16 27]]\n– Kommt es auf die Reihenfolge an und wird jedes Element genau einmal verwendet, handelt es sich um eine Permutation ohne Wiederholung [[pkdfm16 28]]\nWie Kinder vorgehen\n– Geburtstagsfotos mit drei Freunden lassen sich als Anordnungen mit Legematerial suchen [[pkdpikofoto pkdpikofoto:1]]\n– Am Anfang wird probiert, erst nach und nach gehen Kinder geordnet vor [[pkdwkombi]]\n– Tricks zum Finden werden gesammelt und die Ergebnisse darauf geprüft, ob alle da sind [[pkdwkombi]]\n– Neben dem Finden gehört dazu, Doppelte auszuschließen und zu begründen, dass nichts fehlt [[pkdfm16 24]]\nWozu das gut ist\n– An einfachen Aufgaben dieser Art lernen schon Grundschulkinder, Anzahlen planvoll zu bestimmen [[pkdwwahr]]",
+  "lernvoraussetzungen": "Die Kinder kennen die Farben Rot, Blau, Gelb und Grün, können sich zu viert abwechseln und bis sechs zählen. Lesen und Schreiben werden nicht gebraucht.",
+  "lv": {
+   "vw": [
+    {
+     "t": "die Farben sicher benennen",
+     "kb": "sach",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "in der Gruppe Rollen wechseln",
+     "kb": "selbst",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "Plättchen nacheinander von links nach rechts legen",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Wenn andere Kinder dieselben Farben tragen, ist es ein neues Foto."
+    },
+    {
+     "t": "Ein Foto von vorn und eines vom Fotokind aus gesehen werden verwechselt."
+    },
+    {
+     "t": "Wer lange nichts Neues findet, hat schon alle."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Figurenplätze und vorgemalte Punkte für Kinder, die mehr Halt brauchen",
+     "art": "diff"
+    },
+    {
+     "t": "viertes Tuch und feste Plätze für schnelle Gruppen",
+     "art": "diff"
+    },
+    {
+     "t": "Satzmuster „Rot steht links, dann …“ vormachen",
+     "art": "sprache"
+    },
+    {
+     "t": "Fotokind sitzt immer an derselben Stelle",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Tücher, Plättchen und Tierfiguren je Gruppe in Körbe packen",
+    "tage": 1
+   },
+   {
+    "t": "Fotokarten, Figurenplätze und die sechs Wandkarten farbig drucken und schneiden",
+    "tage": 1
+   },
+   {
+    "t": "Fußspuren an sechs Stellen mit Klebeband markieren",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Fotokarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Foto",
+      "r": "",
+      "bild": "data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 224 80' width='224' height='80'%3E%3Crect x='8' y='8' width='64' height='64' fill='white' stroke='black' stroke-width='3'/%3E%3Crect x='80' y='8' width='64' height='64' fill='white' stroke='black' stroke-width='3'/%3E%3Crect x='152' y='8' width='64' height='64' fill='white' stroke='black' stroke-width='3'/%3E%3C/svg%3E",
+      "n": 8
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Figurenplätze (Basis)",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "basis",
+    "saetze": 2,
+    "liste": [
+     {
+      "v": "links · Mitte · rechts",
+      "r": "",
+      "bild": "data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 224 80' width='224' height='80'%3E%3Crect x='8' y='8' width='64' height='64' fill='white' stroke='black' stroke-width='3'/%3E%3Crect x='80' y='8' width='64' height='64' fill='white' stroke='black' stroke-width='3'/%3E%3Crect x='152' y='8' width='64' height='64' fill='white' stroke='black' stroke-width='3'/%3E%3C/svg%3E"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Wandkarten: sechs Fotos",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "",
+      "r": "",
+      "bild": "data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 220 70' width='220' height='70'%3E%3Ccircle cx='40' cy='35' r='26' fill='%23e53935' stroke='black' stroke-width='3'/%3E%3Ccircle cx='110' cy='35' r='26' fill='%231e63d6' stroke='black' stroke-width='3'/%3E%3Ccircle cx='180' cy='35' r='26' fill='%23ffd600' stroke='black' stroke-width='3'/%3E%3C/svg%3E"
+     },
+     {
+      "v": "",
+      "r": "",
+      "bild": "data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 220 70' width='220' height='70'%3E%3Ccircle cx='40' cy='35' r='26' fill='%23e53935' stroke='black' stroke-width='3'/%3E%3Ccircle cx='110' cy='35' r='26' fill='%23ffd600' stroke='black' stroke-width='3'/%3E%3Ccircle cx='180' cy='35' r='26' fill='%231e63d6' stroke='black' stroke-width='3'/%3E%3C/svg%3E"
+     },
+     {
+      "v": "",
+      "r": "",
+      "bild": "data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 220 70' width='220' height='70'%3E%3Ccircle cx='40' cy='35' r='26' fill='%231e63d6' stroke='black' stroke-width='3'/%3E%3Ccircle cx='110' cy='35' r='26' fill='%23e53935' stroke='black' stroke-width='3'/%3E%3Ccircle cx='180' cy='35' r='26' fill='%23ffd600' stroke='black' stroke-width='3'/%3E%3C/svg%3E"
+     },
+     {
+      "v": "",
+      "r": "",
+      "bild": "data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 220 70' width='220' height='70'%3E%3Ccircle cx='40' cy='35' r='26' fill='%231e63d6' stroke='black' stroke-width='3'/%3E%3Ccircle cx='110' cy='35' r='26' fill='%23ffd600' stroke='black' stroke-width='3'/%3E%3Ccircle cx='180' cy='35' r='26' fill='%23e53935' stroke='black' stroke-width='3'/%3E%3C/svg%3E"
+     },
+     {
+      "v": "",
+      "r": "",
+      "bild": "data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 220 70' width='220' height='70'%3E%3Ccircle cx='40' cy='35' r='26' fill='%23ffd600' stroke='black' stroke-width='3'/%3E%3Ccircle cx='110' cy='35' r='26' fill='%23e53935' stroke='black' stroke-width='3'/%3E%3Ccircle cx='180' cy='35' r='26' fill='%231e63d6' stroke='black' stroke-width='3'/%3E%3C/svg%3E"
+     },
+     {
+      "v": "",
+      "r": "",
+      "bild": "data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 220 70' width='220' height='70'%3E%3Ccircle cx='40' cy='35' r='26' fill='%23ffd600' stroke='black' stroke-width='3'/%3E%3Ccircle cx='110' cy='35' r='26' fill='%231e63d6' stroke='black' stroke-width='3'/%3E%3Ccircle cx='180' cy='35' r='26' fill='%23e53935' stroke='black' stroke-width='3'/%3E%3C/svg%3E"
+     }
+    ]
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Blau will in die Mitte",
+   "min": 5,
+   "soz": [
+    "ga"
+   ],
+   "ort": "Tischgruppen",
+   "methoden": [
+    "Erkunden"
+   ],
+   "tz": [
+    1,
+    3
+   ],
+   "lehrer": "Sagt: „Blau will nur noch in der Mitte stehen. Wie viele Fotos bleiben? Ratet zuerst, dann stellt euch auf.“\nFragt: „Wo findet ihr diese Fotos auf eurer Fotowand?“",
+   "kinder": "Raten mit den Fingern, stellen sich auf und finden zwei Fotos.\nZeigen sie auf der eigenen Fotowand: eines in der Rot-Reihe, eines in der Gelb-Reihe.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "die Tücher der Gruppe, die eigene Fotowand"
+    }
+   ],
+   "kommentar": "Eine neue Bedingung verkleinert die Menge der Fotos. Die Kinder suchen sie in der fertigen Ordnung wieder. Lohnt sich, wenn die Fotowände früh fertig sind."
+  },
+  "dida": {
+   "gegenwart": "Aufstellen fürs Foto kennen Erstklässler vom Geburtstag und vom Schulanfang. Dabei streiten sie oft darum, wer neben wem steht. Dass es dafür nur eine begrenzte Zahl von Reihenfolgen gibt, haben sie noch nicht bedacht.",
+   "zukunft": "Das Festhalten eines Elements, während die anderen wechseln, kehrt bei Zahlen aus Ziffernkarten, bei Türmen und später im Baumdiagramm wieder. Auch das Begründen, dass nichts fehlt, wird in jeder weiteren kombinatorischen Aufgabe gebraucht.",
+   "struktur": "Ein Foto ist durch drei Plätze bestimmt. Wer links steht, lässt für die Mitte zwei Farben übrig, und danach ist rechts festgelegt. Aus drei Möglichkeiten links und je zwei dahinter entstehen sechs Bilder. Diese Abhängigkeit erleben die Kinder als drei Reihen mit je zwei Fotos.",
+   "exemplar": "Drei Kinder auf drei Plätzen stehen für alle Aufgaben, in denen jedes Ding genau einmal vorkommt und die Reihenfolge zählt, etwa Perlen auf einer Schnur oder drei Bilder an der Wand. Drei ist die kleinste Zahl, bei der Probieren allein unsicher wird.",
+   "zugang": "Die Kinder stehen selbst im Bild. Der Rahmen macht aus dem Aufstellen ein festes Ergebnis, das man mit Plättchen aufheben kann. Die Frage „Geht noch ein anderes?“ lässt sich sofort mit dem Körper beantworten.",
+   "reduktion": "Gesucht werden nur die Reihenfolgen von drei Farben. Rechnungen wie drei mal zwei, Fachwörter und das Baumdiagramm bleiben weg. Dass nicht das Kind, sondern die Farbe zählt, ist eine Vereinbarung, die das Vergleichen erst möglich macht.",
+   "methodik": "Erst wird ohne Ordnung gesucht, dann gemeinsam sortiert. Gäbe die Lehrkraft die Ordnung vorab, führten die Kinder nur eine Vorschrift aus. Die Plättchenkarte ist nötig, weil ein Standbild verschwindet, sobald sich jemand bewegt, und dann nichts mehr verglichen werden kann. Das feste Fotokind legt die Blickrichtung fest.",
+   "diff": "Alle suchen Fotos, halten sie fest und ordnen mit. Basis stellt Figuren um und ergänzt in der Fotowand vorgemalte Reihen. Erweitert untersucht feste Plätze: ein viertes Kind bleibt links oder Rot bleibt in der Mitte. Die Figuren bekommt, wer nach zwei Fotos Farbe und Platz noch verwechselt.",
+   "schwierig": "Links und rechts werden vertauscht: Das Band am Fotokind zeigen und immer mit diesem Platz beginnen. Eine Gruppe hält Fotos mit neuen Kindern, aber gleichen Farben für neu: die Karten nebeneinanderlegen und nur auf die Plättchen schauen lassen. Die Suche stockt bei vier: ein Kind stehen lassen und fragen, was die anderen tun können."
+  },
+  "ziele": [
+   "Der Schüler kann mit drei Farbtüchern in der Dreiergruppe immer anders als zuvor neue Reihenfolgen für ein Gruppenfoto aufstellen.",
+   "Der Schüler kann mit drei Farbplättchen auf der Fotokarte in der richtigen Reihenfolge von links nach rechts jedes Foto festhalten.",
+   "Der Schüler kann an den sortierten Fotokarten im Sitzkreis mit Zeigen auf das linke Kind erklären, warum es kein siebtes Foto gibt."
+  ]
+ },
+ "blaetter": []
+}

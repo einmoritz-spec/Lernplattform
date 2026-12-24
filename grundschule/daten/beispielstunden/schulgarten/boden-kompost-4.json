@@ -1,0 +1,772 @@
+{
+ "thema": "schulgarten/boden-kompost",
+ "titel": "Braucht das Beet bei Platzregen eine Decke?",
+ "kurz": "Die Kinder lassen es auf drei Kisten regnen, fühlen nach drei Tagen Sonne nach und decken danach ihr eigenes Beetstück zu.",
+ "klasse": "3",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Aus einem Versuch eine Pflegemaßnahme für den Boden ableiten und am Beet umsetzen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode",
+    "sozial"
+   ],
+   "quelle": {
+    "id": "th26-sg-4",
+    "t": "Pflegemaßnahmen ableiten und umsetzen"
+   }
+  },
+  "kinderziel": "Heute prüfe ich, ob eine Decke unser Beet bei Platzregen schützt.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "vor dem Regenversuch",
+     "mass": "richtig",
+     "inhalt": "mindestens drei gleiche Bedingungen für die drei Kisten",
+     "op": "benennen"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit den vier Rollenkarten: gleiche Erde, gleiches Wasser, gleiche Höhe",
+     "erw": "mit einer Begründung, was ohne eine Bedingung schiefgehen würde"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "an der Regenkiste der eigenen Gruppe",
+     "mass": "sorgfältig und nach den vereinbarten Regeln",
+     "inhalt": "den Versuch zum Bodenschutz",
+     "op": "durchführen"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit fester Rolle und Rollenkarte",
+     "erw": "zusätzlich mit einer genauen Beschreibung der Spritzer (Höhe, Größe, Anzahl)"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "anhand der Spritzerpapiere und der Wassergläser",
+     "mass": "mit zwei Beobachtungen",
+     "inhalt": "die Wirkung der Decke",
+     "op": "beschreiben"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "durch Ordnen der Papiere nach viel, mittel, wenig",
+     "erw": "mit Vergleich von Stroh und Grasschnitt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "für das Gemüsebeet",
+     "mass": "in einem Satz mit „weil“",
+     "inhalt": "eine Pflegeregel zum Bodenschutz",
+     "op": "formulieren"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Wir decken das Beet zu, weil …“",
+     "erw": "mit einem begründeten Rat zu Holzhäcksel von der Infokarte"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Mulchen des eigenen Beetstücks",
+     "mass": "rücksichtsvoll gegenüber den Pflanzen",
+     "inhalt": "eine gleichmäßige Decke",
+     "op": "anlegen"
+    },
+    "th": [
+     "selbst",
+     "sozial"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Lineal als Höhenprüfer",
+     "erw": "mit dem Kontrollschild, auf dem Regel und Prüftermin stehen"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Was ist am Salat passiert?",
+    "min": 8,
+    "soz": [
+     "pa",
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Think-Pair-Share"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Stellt einen Salatkopf mit braunen Spritzern und eine Schale mit hart verkrusteter Erde in die Mitte. Wartet.\nSagt: „Gestern hat es hier wie aus Eimern geregnet.“ (Text auf der Karte)\nFragt: „Wie kommen die braunen Punkte auf die Blätter? Was ist mit der Erde passiert?“\nSammelt Erklärungen und fragt: „Was hätte dem Beet geholfen?“ Schreibt die Ideen an.",
+    "kinder": "Schauen und überlegen erst allein, dann zu zweit.\nErklären: „Die Tropfen haben die Erde hochgeschleudert“, „Die Erde ist zugeklebt.“\nSchlagen vor: „Ein Dach“, „Eine Decke aus Stroh“, „Pflanzen dichter setzen.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 Salatkopf mit Erdspritzern, 1 Schale mit Erdkruste"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Text zum Einstieg"
+     }
+    ],
+    "kommentar": "Die Spritzer sind ein echtes Problem aus dem Garten. Die Kinder bringen die Decke selbst ins Gespräch und bekommen so eine Vermutung zum Prüfen."
+   },
+   {
+    "phase": "Einen fairen Regenversuch planen",
+    "min": 10,
+    "soz": [
+     "kl",
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Unterrichtsgespräch",
+     "Schreiben"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Zeigt drei gleiche Kisten: nackte Erde, Stroh, Grasschnitt. Fragt: „Was muss bei allen gleich sein, damit nur die Decke den Unterschied macht?“\nSammelt: gleiche Erde, gleiches Wasser (500 ml), gleiche Gießhöhe (30 cm), gleiche Schräge, gleich schnell gießen.\nVerteilt die Blätter: „Kreuzt in der ersten Tabelle an oder schreibt, wo ihr viel oder wenig Spritzer erwartet.“\nVerteilt die Rollenkarten.",
+    "kinder": "Nennen Bedingungen und begründen: „Sonst weiß man nicht, woran es liegt.“\nSchreiben in Spalte „Vermutung“ je Kiste „viel“ oder „wenig“.\nNehmen ihre Rolle: Gießkind, Höhenwart, Kistenwart, Protokollkind.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Rollenkarten"
+     },
+     {
+      "typ": "frei",
+      "name": "3 Kisten mit Erde, Stroh, Grasschnitt zum Zeigen"
+     }
+    ],
+    "kommentar": "Die Vermutung wird vor dem Versuch notiert. Die festen Rollen geben jedem Kind eine Aufgabe, die für den fairen Vergleich wichtig ist."
+   },
+   {
+    "phase": "Platzregen im Modell",
+    "min": 20,
+    "soz": [
+     "ga"
+    ],
+    "ort": "draußen",
+    "methoden": [
+     "Versuch",
+     "Beobachten"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Teilt 6 Gruppen ein: Gruppen 1 und 4 nackte Erde (A), 2 und 5 Stroh (B), 3 und 6 Grasschnitt (C).\nHilft beim Aufbau: offene Kante über die Auffangschüssel, hintere Kante auf den Holzklotz, weißes Papier hinten und an den Seiten. Die Erde wird überall gleich fest angedrückt.\nPrüft bei jeder Gruppe Höhe und Wassermenge, dann erst gießen.\nFragt: „Wohin fliegen die Tropfen? Was läuft unten heraus? Was bleibt in der Kiste?“\nLässt das Schüsselwasser in ein Glas gießen und Papier und Glas mit A, B oder C beschriften.",
+    "kinder": "Bauen auf und legen 3 cm Decke auf (B und C).\nGießen 500 ml durch die Brause aus 30 cm Höhe, langsam über die ganze Fläche.\nSchauen aufs Papier und ins Glas und tragen beides in die erste Tabelle ein.\nFüllen für die anderen Kisten nach dem Vergleich aus.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Gruppe: 1 flache Kiste mit offener Kante, Holzklotz, 1 Liter Erde, Gießkanne mit Brause, 500-ml-Messbecher, Auffangschüssel, Glas, 2 Blätter weißes A3-Papier, Lineal"
+     },
+     {
+      "typ": "frei",
+      "name": "Stroh für Gruppen 2 und 5, frischer Grasschnitt für Gruppen 3 und 6"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Versuchsblatt"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Rollenkarten"
+     }
+    ],
+    "kommentar": "Jede Bedingung wird von zwei Gruppen geprüft. Weicht ein Ergebnis ab, lässt sich nach dem Fehler suchen.",
+    "auftrag": [
+     "20 Minuten",
+     "Lasst es auf eure Kiste regnen: 500 ml aus 30 cm Höhe.",
+     "In der Vierergruppe, jedes Kind in seiner Rolle",
+     "Rollenkarte, Versuchsblatt",
+     "Fertig, wenn Papier und Glas beschriftet und eingetragen sind.",
+     "Vergleich an der Ergebnisstrecke",
+     "Regenversuch"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Als Höhenwart oder Kistenwart die 30 cm und die Schräge prüfen, Spritzer mit „viel, mittel, wenig“ eintragen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Als Protokollkind zusätzlich beschreiben, wie hoch und wie groß die Spritzer sind."
+     }
+    ]
+   },
+   {
+    "phase": "Ergebnisstrecke: Wer hat am meisten gespritzt?",
+    "min": 12,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Galeriegang",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Lässt die sechs Papiere und Gläser in einer Reihe auslegen, erst ungeordnet.\nBittet die Ordnergruppe: „Legt die Papiere von den meisten zu den wenigsten Spritzern.“\nFragt: „Welches Wasser ist am dunkelsten? Passt das zu den Papieren?“\nFragt: „Haben die beiden Gruppen mit derselben Decke das Gleiche gesehen? Wenn nein, woran kann es liegen?“",
+    "kinder": "Ordnen die Papiere und die Gläser.\nVergleichen: „Bei A sind viele Punkte und das Wasser ist braun. Unter Stroh spritzt es kaum.“\nSuchen Gründe für Abweichungen: „Vielleicht zu hoch gegossen.“\nErgänzen die erste Tabelle.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "6 Spritzerpapiere, 6 Gläser"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Sortierschilder"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     }
+    ],
+    "kommentar": "Das Nebeneinander macht den Unterschied ohne Erklärung sichtbar. Doppelte Ergebnisse zeigen, wann man einem Versuch trauen kann.",
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Die Papiere und Gläser ordnen und die Schilder „viel, mittel, wenig“ darunterlegen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Erklären, warum die Decke wirkt: Tropfen treffen erst auf Stroh oder Gras und nicht auf die Erde."
+     }
+    ]
+   },
+   {
+    "phase": "Zweite Frage: Wo ist es noch feucht?",
+    "min": 14,
+    "soz": [
+     "ga"
+    ],
+    "ort": "draußen",
+    "methoden": [
+     "Vormachen",
+     "Beobachten"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Zeigt drei Kistenpaare, die seit drei Tagen an der Sonne stehen: je eine mit und eine ohne Strohdecke, gleich gegossen.\nMacht vor: Stroh zur Seite schieben, mit zwei Fingern in die oberste Erde fassen, einen Löffel davon auf Küchenpapier drücken.\nJe zwei Gruppen an ein Paar.\nFragt: „Welche Erde ist oben trocken? Warum wohl?“\nGibt den Erweitert-Kindern die Infokarte zum Holzhäcksel.",
+    "kinder": "Fühlen beide Kisten und drücken je einen Löffel Erde auf Küchenpapier.\nBerichten: „Unter dem Stroh ist die Erde noch feucht, ohne Decke ist sie trocken.“\nTragen in die zweite Tabelle ein.\nSchreiben die Regel für das Beet in die erste Aufgabe.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "3 Kistenpaare mit und ohne Stroh, Küchenpapier, Löffel"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Infokarte Holzhäcksel"
+     }
+    ],
+    "kommentar": "Die zweite Beobachtung zeigt eine weitere Wirkung der Decke. Damit hat die Pflegeregel zwei Gründe.",
+    "auftrag": [
+     "14 Minuten",
+     "Fühlt beide Kisten und schreibt die Regel für das Beet auf.",
+     "Zu viert, dann jedes Kind für sich",
+     "Vormachen, Versuchsblatt, Satzanfang",
+     "Fertig, wenn die zweite Tabelle und eure Regel stehen.",
+     "Regel dem Nachbarkind vorlesen",
+     "Feuchteprobe"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Fühlen, „feucht“ oder „trocken“ eintragen und die Regel mit dem Satzanfang schreiben."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Mit der Infokarte begründen, warum Holzhäcksel im Gemüsebeet keine gute Wahl ist."
+     }
+    ]
+   },
+   {
+    "phase": "Unser Beet bekommt eine Decke",
+    "min": 18,
+    "soz": [
+     "ga"
+    ],
+    "ort": "draußen",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Vormachen"
+    ],
+    "tz": [
+     4,
+     5
+    ],
+    "lehrer": "Hat ein Gemüsebeet in 6 Abschnitte von je 1 m abgesteckt und jeden mit einer Schnur halbiert: eine Hälfte bekommt eine Decke, die andere bleibt frei.\nMacht vor: Unkraut ziehen, Stroh etwa 3 cm hoch oder angewelkten Grasschnitt dünn, höchstens 2 cm, zwischen die Pflanzen legen, um jeden Stängel etwas Platz lassen.\nSagt: „Frisches Gras klebt und fault, wenn es dick liegt.“\nStreut bei Stroh etwas Hornspäne (Menge nach Packung) und erklärt: „Stroh holt beim Verrotten Stickstoff aus dem Boden.“\nVereinbart den Prüftermin in einer Woche.",
+    "kinder": "Ziehen Unkraut auf beiden Hälften.\nVerteilen Stroh oder Grasschnitt auf der markierten Hälfte und messen die Höhe mit dem Lineal.\nSchreiben das Kontrollschild: Gruppe, Decke, Prüftermin, Regel.\nRäumen Geräte weg und waschen die Hände.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Gemüsebeet 6 m, Schnur, Stroh und angewelkter Grasschnitt, Hornspäne, 6 Holzschilder, wasserfeste Stifte, 6 Lineale, Handschuhe, Seife"
+     }
+    ],
+    "kommentar": "Die freie Hälfte ist die Vergleichsfläche. So bleibt der Versuch im Beet offen und die Kinder prüfen ihre Regel selbst.",
+    "auftrag": [
+     "18 Minuten",
+     "Deckt eine Hälfte eures Beetstücks zu und stellt ein Schild auf.",
+     "In der Vierergruppe: zwei legen, ein Kind misst, ein Kind schreibt",
+     "Vormachen, Lineal, Regel vom Blatt",
+     "Fertig, wenn die Decke gleichmäßig liegt und das Schild steht.",
+     "Rundgang mit der Lehrkraft",
+     "Beet mulchen"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Unkraut ziehen, Decke auflegen und die Höhe mit dem Lineal prüfen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Zusätzlich das Kontrollschild mit Regel und Prüftermin schreiben."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Braucht das Beet eine Decke?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Zielscheibe"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Zeigt die Vermutungen vom Anfang: „Was hat gestimmt?“\nFragt: „Jemand sagt: Nackte Erde sieht ordentlich aus. Was antwortet ihr?“\nLässt auf der Zielscheibe einschätzen: „Ich kann begründen, warum wir das Beet zudecken.“\nErinnert an den Prüftermin: „Was wollen wir dann auf beiden Hälften prüfen?“",
+    "kinder": "Vergleichen Vermutung und Ergebnis.\nAntworten: „Ohne Decke schleudern die Tropfen Erde weg und die Erde trocknet schneller aus.“\nKleben ihren Punkt auf die Zielscheibe.\nSchlagen vor: „Fühlen, ob es feucht ist“, „Schauen, ob Kruste da ist“, und schreiben das in Aufgabe 2.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "Zielscheibe auf Plakat, 24 Klebepunkte"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Tafelbild und Lösungen"
+     }
+    ],
+    "kommentar": "Die Rede von der ordentlichen Erde zwingt, die Regel mit den Beobachtungen zu verteidigen."
+   }
+  ],
+  "material": "Je Gruppe (6): 1 flache Kiste mit niedriger offener Kante (etwa 30 × 20 cm), 1 Holzklotz (etwa 8 cm), 1 Liter feinkrümelige Erde, Gießkanne mit Brause, Messbecher, Auffangschüssel, Glas, 2 Blätter A3 weiß, Lineal\nStroh, frischer und angewelkter Grasschnitt, Hornspäne\n3 Kistenpaare für die Feuchteprobe, Küchenpapier, 6 Löffel\nBeet 6 m, Schnur, 6 Holzschilder, wasserfeste Stifte, Salatkopf, Schale mit Erdkruste, Zielscheibe, 24 Klebepunkte, Handschuhe, Seife",
+  "notizen": "Plan B\n– Regen oder kein Beet: Versuch in der Klasse auf Folie, statt des Beetes 6 große Pflanzkisten mulchen.\n– Kein Grasschnitt: Gruppen 3 und 6 prüfen Laub.\n– Zeit knapp: Feuchteprobe an nur einem Paar gemeinsam vorführen.\nSicherheit\n– Nasse Stellen auf Wegen abstreuen oder meiden.\n– Stroh und Erde können Allergien reizen, Betroffene arbeiten am Schild.\n– Grasschnitt ohne Hundekot. Handschuhe beim Jäten und bei Hornspänen, danach Hände waschen.\nOrganisation\n– Ergebnisse dürfen abweichen. Dann gemeinsam nach der ungleichen Bedingung suchen.\n– Wer früher fertig ist, zeichnet, was ein Tropfen auf nackter Erde und auf Stroh tut.",
+  "sachanalyse": "Warum abdecken?\n– Mulchen heißt, den Boden mit organischem Material abzudecken, das schafft eine günstige Schattengare [[lkb 27]]\n– Möglichst wenig Boden soll nackt bleiben, denn auf einer Decke prallen Regentropfen weniger auf [[lkb 27]]\n– Unter einer Decke bleibt der Wasserhaushalt ausgeglichen und Bodenlebewesen finden Nahrung [[lkb 27]]\n– Beschattung gleicht Klimaextreme aus [[lkb 25]]\nWelches Material?\n– Stroh enthält kaum Stickstoff und entzieht ihn beim Verrotten dem Boden, darum düngt man dazu, etwa mit Hornspänen [[lkb 27]]\n– Holzhäcksel und Rindenmulch sind im Gemüsebeet sehr ungünstig, weil sie dem Boden Stickstoff entziehen [[lkb 27]]\n– Rasenschnitt klebt leicht zusammen und fault, darum nur dünn oder gut gemischt verwenden [[lkb 59]]\n– In dünner Schicht unter Hecken deckt Grasschnitt den Boden gut ab [[lkb 59]]\nBoden schonen\n– Schwere, lehmige Böden nur vorsichtig lockern und nicht umgraben, so werden die Bodenlebewesen geschont [[lkb 27]]\n– Betreten verdichtet die Beete und schadet dem Boden [[lkb 25]]",
+  "lernvoraussetzungen": "Die Kinder haben schon im Garten gegraben und gegossen. Sie können in einer Gruppe nach Schritten arbeiten und kurze Sätze begründen.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Wasser mit dem Messbecher abmessen",
+     "kb": "methode",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "eine Vermutung aufschreiben und mit dem Ergebnis vergleichen",
+     "kb": "methode",
+     "tz": [
+      3
+     ]
+    },
+    {
+     "t": "in einer Rolle zuverlässig mitarbeiten",
+     "kb": "selbst",
+     "tz": [
+      2,
+      5
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Nackte, glatte Erde ist ein gepflegtes Beet."
+    },
+    {
+     "t": "Eine Decke nimmt den Pflanzen das Wasser weg, weil es nicht mehr durchkommt."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Rollenkarten und Satzanfang für Kinder mit Unterstützungsbedarf",
+     "art": "diff"
+    },
+    {
+     "t": "Infokarte Holzhäcksel als Zusatz für schnelle Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Wörter Mulch, Decke, Spritzer, Kruste an der Tafel festhalten",
+     "art": "sprache"
+    },
+    {
+     "t": "Drei Tage vorher die Kistenpaare ansetzen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Versuch ausprobieren: Nackte Erde muss deutlich mehr Spritzer und braueres Wasser geben als Stroh. Läuft unten kein Wasser heraus, Erde vorher anfeuchten oder mit 1 Liter gießen, dann für alle gleich.",
+    "tage": 14
+   },
+   {
+    "t": "Eine Schale lehmige Erde kräftig begießen und trocknen lassen, bis eine Kruste entsteht",
+    "tage": 5
+   },
+   {
+    "t": "3 Kistenpaare gleich begießen, je eine mit Stroh abdecken und sonnig stellen. Vor der Stunde prüfen, dass ohne Decke die Erde oben trocken und mit Decke feucht ist",
+    "tage": 3
+   },
+   {
+    "t": "Stroh und Hornspäne besorgen, Rasenschnitt beim Hausmeister anmelden",
+    "tage": 7
+   },
+   {
+    "t": "Salatkopf in eine Kiste mit Erde stellen und aus der Höhe begießen, bis Spritzer auf den Blättern sind",
+    "tage": 0
+   },
+   {
+    "t": "Karten drucken und schneiden, Blätter kopieren, Beet in 6 Abschnitte abstecken",
+    "tage": 1
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Text zum Einstieg",
+    "art": "text",
+    "text": "Gestern Nachmittag kam ein Platzregen über unseren Garten.\nHeute Morgen sieht der Salat so aus und die Erde ist hart wie ein Brett.\nWas ist da passiert?"
+   },
+   {
+    "id": "k2",
+    "name": "Rollenkarten",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Gießkind: 500 ml durch die Brause",
+      "r": "",
+      "bild": "zeichen:holen"
+     },
+     {
+      "v": "Höhenwart: 30 cm mit dem Lineal",
+      "r": "",
+      "bild": "zeichen:schauen"
+     },
+     {
+      "v": "Kistenwart: Schräge und Papierwand",
+      "r": "",
+      "bild": "zeichen:bauen"
+     },
+     {
+      "v": "Protokollkind: schaut und schreibt",
+      "r": "",
+      "bild": "zeichen:schreiben"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Sortierschilder",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "basis",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "viel",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "mittel",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "wenig",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Infokarte Holzhäcksel",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "erw",
+    "saetze": 4,
+    "liste": [
+     {
+      "v": "Holzhäcksel decken den Boden gut ab. Beim Verrotten holen sie aber Stickstoff aus dem Boden. Stickstoff brauchen die Gemüsepflanzen zum Wachsen.",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k5",
+    "name": "Tafelbild und Lösungen",
+    "art": "text",
+    "text": "Tafel:\nPlatzregen auf nackter Erde: Tropfen schleudern Erde weg, das Wasser wird braun.\nMit Decke: wenige Spritzer, die Erde bleibt länger feucht.\nUnsere Regel: Wir decken das Beet zu.\n\nErwartet: A viele Spritzer und braunes Wasser, B und C wenige Spritzer und helleres Wasser.\nFeuchteprobe: mit Decke feucht, ohne Decke oben trocken.\nHolzhäcksel: nicht ins Gemüsebeet, sie holen Stickstoff aus dem Boden. Besser dünn Grasschnitt oder Stroh mit Hornspänen.\nFälle: Winter: Laub oder Gründüngung. Kürbisse: Stroh mit Hornspänen. Streifen: Stroh, damit der Regen nicht auf nackte Erde trifft."
+   },
+   {
+    "id": "k6",
+    "name": "Fallkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 2,
+    "liste": [
+     {
+      "v": "Das Beet ist abgeerntet. Bald kommt der Winter.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Zwischen den Kürbissen ist viel nackte Erde.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Zwischen zwei Beeten liegt ein Streifen nackte Erde, auf den oft der Regen fällt.",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   }
+  ],
+  "ziele": [
+   "Die Schülerinnen und Schüler können vor dem Regenversuch richtig mindestens drei gleiche Bedingungen für die drei Kisten benennen.",
+   "Die Schülerinnen und Schüler können an der Regenkiste der eigenen Gruppe sorgfältig und nach den vereinbarten Regeln den Versuch zum Bodenschutz durchführen.",
+   "Die Schülerinnen und Schüler können anhand der Spritzerpapiere und der Wassergläser mit zwei Beobachtungen die Wirkung der Decke beschreiben.",
+   "Die Schülerinnen und Schüler können für das Gemüsebeet in einem Satz mit „weil“ eine Pflegeregel zum Bodenschutz formulieren.",
+   "Die Schülerinnen und Schüler können beim Mulchen des eigenen Beetstücks rücksichtsvoll gegenüber den Pflanzen eine gleichmäßige Decke anlegen."
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Drei Gartenfälle",
+   "min": 8,
+   "soz": [
+    "ga"
+   ],
+   "ort": "draußen",
+   "methoden": [
+    "Think-Pair-Share"
+   ],
+   "tz": [
+    4
+   ],
+   "lehrer": "Gibt jeder Gruppe eine Fallkarte: „Decken oder nicht? Womit? Warum?“\nSammelt je Fall eine Antwort und ergänzt: „Über den Winter deckt man Beete mit Laub oder sät Pflanzen ein, die den Boden bedecken.“",
+   "kinder": "Beraten erst zu zweit, dann in der Gruppe.\nAntworten mit „weil“, zum Beispiel „Den Weg zwischen den Beeten decken wir mit Stroh ab, weil dort der Regen die Erde festschlägt.“",
+   "medien": [
+    {
+     "typ": "karten",
+     "ref": "k6",
+     "name": "Fallkarten"
+    }
+   ],
+   "kommentar": "Die Regel wird auf Orte übertragen, die der Versuch nicht gezeigt hat: Winter, Pflanzabstand, Weg. Lohnt sich, wenn das Mulchen früh fertig ist; das Stundenziel ist auch ohne die Fälle erreicht."
+  },
+  "dida": {
+   "exemplar": "Die Strohdecke auf dem eigenen Beet steht für Bodenschutz überhaupt. An ihr zeigt sich, dass Pflege nicht nur Gießen und Jäten ist, sondern auch den Boden selbst schützt. Dieselbe Überlegung gilt für Laub unter Sträuchern, Gründüngung im Winter und Hänge in der Landschaft.",
+   "gegenwart": "Nach starkem Regen sehen die Kinder braune Pfützen, verschlammte Wege und Erdspritzer auf dem Salat. Zu Hause gilt ein glatt geharktes Beet oft als ordentlich. Die Stunde stellt dieses Urteil mit eigenen Beobachtungen auf die Probe.",
+   "zukunft": "Wer weiß, warum eine Decke hilft, kann später zwischen Materialien wählen und Stickstoff als Nährstoff mitdenken. Die Frage nach Starkregen und Trockenheit kehrt beim Thema Klima wieder. Der faire Versuch mit nur einem Unterschied ist die Grundform jedes weiteren Experiments.",
+   "struktur": "Regen, Sonne, Decke und Boden wirken zusammen. Die Decke fängt die Wucht der Tropfen ab und beschattet die Oberfläche, darum spritzt weniger Erde weg und sie trocknet langsamer. Das Material der Decke entscheidet mit, ob es dem Boden nebenbei Stickstoff nimmt.",
+   "zugang": "Die Spritzer auf dem Salat sind ein sichtbarer Schaden, für den die Kinder selbst eine Lösung vorschlagen. Die Decke ist damit ihre Vermutung und keine Belehrung. Papierwand und Glas machen den Unterschied ohne Worte sichtbar.",
+   "reduktion": "Verglichen wird nur mit und ohne Decke, die Bodenart bleibt gleich. Verschlämmung, Erosion als Fachwort und die Vorgänge beim Verrotten bleiben weg. „Stroh holt Stickstoff“ vereinfacht, dass Kleinstlebewesen beim Abbau Stickstoff binden, und ist für die Entscheidung im Beet richtig.",
+   "methodik": "Erst planen die Kinder gemeinsam die gleichen Bedingungen, dann gießt jede Gruppe selbst. Zwei Gruppen je Decke machen Abweichungen sichtbar. Die Feuchteprobe an vorbereiteten Kisten holt drei Tage Sonne in die Stunde. Das Mulchen folgt erst danach, damit die Kinder mit ihrer eigenen Regel ans Beet gehen und eine freie Hälfte zum Nachprüfen lassen.",
+   "diff": "Alle führen den Regenversuch in einer Rolle durch, fühlen nach und decken ein Beetstück zu. Basis: Höhe und Schräge prüfen, Papiere ordnen, Satzanfang. Erweitert: Spritzer genau beschreiben, die Wirkung erklären, Holzhäcksel mit der Infokarte beurteilen, das Schild schreiben. Die Lehrkraft gibt die Infokarte erst, wenn die Regel mit „weil“ steht.",
+   "schwierig": "Gruppen gießen ungleich hoch oder schnell: dann die Höhe mit dem Lineal neu einstellen und den Guss wiederholen. Manche sagen, die Decke lasse kein Wasser durch: an die nasse Erde unter dem Stroh bei der Feuchteprobe erinnern. Beim Mulchen wird die Decke an die Stängel gedrückt: eine Handbreit zeigen und gemeinsam freiräumen.",
+   "bildung": "Die Kinder erfahren, dass Boden durch Wetter verändert wird und dass Menschen ihn davor schützen können. Sie erleben ihr Handeln am Beet als begründete Verantwortung, die sie eine Woche später selbst prüfen. Bildungsziel ist, Pflege aus Beobachtung abzuleiten statt aus Gewohnheit.",
+   "lernaufgabe": "„Braucht unser Beet bei Platzregen eine Decke? Prüft es und handelt danach.“ Die Kinder müssen dafür einen fairen Vergleich aufbauen, die Ergebnisse deuten und ihre Entscheidung am Beet umsetzen. Die freie Hälfte hält die Frage über die Stunde hinaus offen.",
+   "momente": "Beim Planen: Schlägt das Kind eine Bedingung vor und sagt, was sonst schiefginge? Bei der Ergebnisstrecke: Stützt es sich auf Papier und Glas oder auf das, was es erwartet hat? Beim Mulchen: Achtet es von selbst auf die Pflanzen und auf eine gleichmäßige Höhe?"
+  }
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Versuchsblatt Regendecke",
+   "s": {
+    "titel": "Braucht das Beet eine Decke?",
+    "groesse": 13,
+    "lin": "4",
+    "klasse": "3"
+   },
+   "bs": [
+    {
+     "text": "**Frage 1:** Was passiert bei Platzregen? Vermute zuerst, dann gießt.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "zellen": [
+      [
+       "Kiste",
+       "Ich vermute: Spritzer",
+       "Spritzer auf dem Papier",
+       "Wasser im Glas"
+      ],
+      [
+       "A: nackte Erde",
+       "",
+       "",
+       ""
+      ],
+      [
+       "B: Stroh",
+       "",
+       "",
+       ""
+      ],
+      [
+       "C: Grasschnitt",
+       "",
+       "",
+       ""
+      ]
+     ],
+     "zl": 4,
+     "sp": 4,
+     "kopf": true,
+     "zh": 12,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": true
+    },
+    {
+     "text": "**Frage 2:** Zwei Kisten standen drei Tage in der Sonne. Wo ist die Erde noch feucht?",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "zellen": [
+      [
+       "Kiste",
+       "feucht oder trocken?",
+       "Fleck auf dem Küchenpapier?"
+      ],
+      [
+       "mit Decke",
+       "",
+       ""
+      ],
+      [
+       "ohne Decke",
+       "",
+       ""
+      ]
+     ],
+     "zl": 3,
+     "sp": 3,
+     "kopf": true,
+     "zh": 11,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": true
+    },
+    {
+     "anw": "Schreibe eure Regel für das Beet auf. Nutze das Wort „weil“.",
+     "loesung": "Wir decken das Beet zu, weil dann weniger Erde wegspritzt und die Erde länger feucht bleibt.",
+     "niveau": 1,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Was wollt ihr in einer Woche auf beiden Beethälften prüfen?",
+     "loesung": "Wo die Erde noch feucht ist und wo sich eine Kruste gebildet hat.",
+     "niveau": 2,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Herr Brandt will Holzhäcksel zwischen seinen Salat streuen. Was rätst du ihm? Warum?",
+     "loesung": "Besser nicht: Holzhäcksel holen beim Verrotten Stickstoff aus dem Boden. Dünn Grasschnitt ist besser.",
+     "niveau": 3,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

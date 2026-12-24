@@ -1,0 +1,554 @@
+{
+ "thema": "sachunterricht/wasser",
+ "titel": "Gefangen im Eis: Wie befreit ihr die Tiere am schnellsten?",
+ "kurz": "Die Kinder vermuten und vergleichen vier Wege, ein Tier aus dem Eis zu holen, und malen, wie aus Eis wieder Wasser wird.",
+ "klasse": "1",
+ "dauer": 45,
+ "funktion": "Einführung",
+ "plan": {
+  "grobziel": "Mit Versuchen erforschen, wie festes Wasser durch Wärme flüssig wird",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-s-8",
+    "t": "Zustandsformen von Wasser (fest, flüssig, gasförmig) mit Hilfe von Versuchen oder Experimenten erforschen"
+   }
+  },
+  "kinderziel": "Heute finde ich heraus, was aus Eis wird, wenn es warm wird.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "vor dem Versuch",
+     "mass": "mit einem Grund oder durch Zeigen",
+     "inhalt": "den schnellsten Weg zum Befreien der Figur",
+     "op": "vermuten"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "durch Legen eines Steins auf eines von vier Bildern",
+     "erw": "mit einem Satz mit „weil“"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an den vier Eisblöcken der Gruppe",
+     "mass": "geduldig und sorgsam",
+     "inhalt": "das Schmelzen",
+     "op": "beobachten"
+    },
+    "th": [
+     "methode",
+     "selbst"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit den Wörtern „hart, kalt, nass“",
+     "erw": "mit dem Vergleich der vier Blöcke in der Gruppe"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "auf dem Faltblatt",
+     "mass": "in drei Bildern",
+     "inhalt": "den Weg vom Eis zum Wasser",
+     "op": "zeichnen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit drei Feldern und vorgedruckten Bildzeichen",
+     "erw": "mit den Wörtern „Eis“ und „Wasser“ unter den Bildern"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an der Schale mit Wasser",
+     "mass": "mit eigenen Worten",
+     "inhalt": "",
+     "op": "erklären",
+     "nach": "dass das Eis durch Wärme zu Wasser geworden ist"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Das Eis ist jetzt …“",
+     "erw": "warum lauwarmes Wasser schneller befreit und was mit dem Wasser im Gefrierfach passiert"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Gefangen im Eis",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Erzählen"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Stellt eine Schale mit einem Eisblock in die Mitte, darin eine kleine Tierfigur. Wartet.\nLässt jedes Kind kurz mit einem Finger fühlen: „Sag ein Wort.“\nErzählt: „Das Tier ist eingefroren. Ihr dürft nicht klopfen und nicht werfen. Wie holt ihr es heraus?“\nSammelt Ideen und zeigt vier Bilder: Hände, kaltes Wasser, lauwarmes Wasser, nur Luft.",
+    "kinder": "Fühlen und sagen zum Beispiel „kalt“, „hart“, „nass“, „glatt“.\nSchlagen vor: „Warten“, „In die Sonne“, „Mit den Händen reiben“, „Ins Wasser“.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 Vorführeisblock mit Figur in einer Schale"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Erzähltext"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Wegekarten für den Kreis"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Fühlwörter"
+     }
+    ],
+    "kommentar": "Das Tier gibt dem Schmelzen einen Zweck. Die Verbote lenken auf Wege, die mit Wärme zu tun haben."
+   },
+   {
+    "phase": "Wer ist zuerst frei? Wir vermuten",
+    "min": 6,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Vormachen",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Stellt jeder Gruppe das Tablett hin: vier Blöcke, ein Teller, drei Schalen, vor jedem Block eine Bildkarte.\nSagt: „Jedes Kind legt seinen Stein auf den Weg, der am schnellsten ist.“\nMacht vor, wie man den Block über der Schale in der Hand hält, reibt, langsam bis 20 zählt und an das nächste Kind weitergibt.",
+    "kinder": "Legen ihren Stein auf ein Bild und sagen: „Ich vermute, das Wasser ist am schnellsten.“\nÜben das Weitergeben mit dem Handtuch.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Gruppe ein Tablett mit 4 Eisblöcken und 4 Steinen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Wegekarten für die Tische"
+     }
+    ],
+    "kommentar": "Jedes Kind legt sich vor dem Versuch fest. So hat später jedes etwas, das es prüfen kann.",
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Den Stein auf eines der vier Bilder legen und zeigen: „Hier.“"
+     },
+     {
+      "n": "Erweitert",
+      "t": "Zum Stein einen Satz mit „weil“ sagen."
+     }
+    ]
+   },
+   {
+    "phase": "Vier Wege, ein Ziel",
+    "min": 12,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Versuch",
+     "Beobachten"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Gießt kaltes und lauwarmes Wasser selbst in die Schalen und startet.\nSchlägt alle 2 Minuten den Gong: „Daumen: Wie weit ist euer Tier?“\nMalt an die Tafel, welches Bild zuerst ein freies Tier hat.\nFragt: „Wo wird der Block schon kleiner? Was tropft?“",
+    "kinder": "Legen den Luft-Block auf den Teller, die anderen in die Schalen, der Hand-Block wandert von Kind zu Kind.\nSchauen und zeigen beim Gong mit dem Daumen: unten, Mitte oder oben.\nRufen, wenn ein Tier frei ist, und lassen den Stein liegen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Eisblöcke, Schalen, Teller, Handtücher"
+     },
+     {
+      "typ": "frei",
+      "name": "Gong"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     },
+     {
+      "typ": "karten",
+      "ref": "k6",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Vier gleiche Blöcke nebeneinander machen den Vergleich fair. Jedes Kind hat die Hände am Block und muss nicht warten.",
+    "auftrag": [
+     "12 Minuten",
+     "Holt euer Tier auf vier Wegen heraus und schaut genau.",
+     "In der Vierergruppe, der Hand-Block wandert nach jedem Zählen bis 20",
+     "Bildkarten, Lehrkraft",
+     "Fertig, wenn mindestens ein Tier frei ist.",
+     "Daumenzeichen beim Gong",
+     "Versuch „Befreit die Tiere“"
+    ]
+   },
+   {
+    "phase": "Wo ist das Eis hin?",
+    "min": 11,
+    "soz": [
+     "ea",
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Nimmt eine Schale mit freiem Tier hoch: „Wo ist das Eis hin?“\nVerteilt die Faltblätter mit drei Feldern und zeigt, was hinein kommt: Block mit Tier, halb geschmolzen, Wasser mit Tier.\nHilft beim Zeichnen und fragt einzelne Kinder: „Was hat das Eis zu Wasser gemacht?“\nFüllt einen Becher aus der Schale und sagt: „Er kommt ins Gefrierfach. Was wird morgen sein?“",
+    "kinder": "Antworten: „Es ist jetzt Wasser.“\nZeichnen drei Bilder. Manche schreiben „Eis“ und „Wasser“ darunter.\nSagen: „Die Wärme hat es geschmolzen.“\nVermuten, was im Gefrierfach passiert: „Es wird wieder hart.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Faltblätter mit 3 Feldern, Buntstifte"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Wörter zum Abschreiben"
+     },
+     {
+      "typ": "frei",
+      "name": "Becher für das Gefrierfach"
+     }
+    ],
+    "kommentar": "Die drei Bilder halten den Übergang fest, ohne dass Schreiben nötig ist. Der Becher öffnet den Weg zurück zum Gefrieren.",
+    "auftrag": [
+     "7 Minuten",
+     "Male in drei Bildern, was mit dem Eis passiert ist.",
+     "Jedes Kind für sich",
+     "Bildzeichen auf dem Blatt, Wortkarten",
+     "Fertig, wenn drei Felder gefüllt sind.",
+     "Zeig deinem Nachbarkind",
+     "Faltblatt „Vom Eis zum Wasser“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Auf dem Faltblatt sind die drei Rahmen und je ein kleines Bildzeichen schon vorgezeichnet. Die Kinder malen das Eis und das Tier hinein."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Drei Bilder ohne Vorlage. „Eis“ und „Wasser“ von den Wortkarten darunterschreiben und überlegen, was im Gefrierfach geschieht."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Wer war am schnellsten?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Zeigt die Tafelzeichnung: „Welcher Weg war zuerst fertig? Und welcher zuletzt?“\nFragt: „Was hat dem Eis in der Schale geholfen?“\nStellt den Luft-Block ans Fenster: „Wir schauen nach der Pause.“\nDaumenprobe: „Ich weiß, was aus Eis wird, wenn es warm wird.“",
+    "kinder": "Nennen die Reihenfolge an der Tafel.\nAntworten: „Das Wasser war wärmer als das Eis.“\nVergleichen mit ihrem Stein vom Anfang: „Ich hatte recht“ oder „Ich habe mich geirrt, das war trotzdem gut.“\nZeigen mit dem Daumen.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k6",
+      "name": "Tafelbild"
+     },
+     {
+      "typ": "frei",
+      "name": "1 Eisblock am Fenster"
+     }
+    ],
+    "kommentar": "Der Vergleich mit der Vermutung zeigt, dass sich Irren lohnt. Der liegen gelassene Block hält die Neugier für später wach."
+   }
+  ],
+  "material": "Je Gruppe (6 Gruppen): Tablett mit 4 Eisblöcken, 1 Teller (Luft), 3 Schalen für je etwa 0,5 Liter (kalt, lauwarm, Auffangschale für den Hand-Block), 2 Handtücher, 4 Steine\nLehrkraft: Thermoskanne mit handwarmem Wasser, kaltes Leitungswasser, Gong, 1 Vorführblock und 1 Ersatz, Becher für das Gefrierfach\nJe Kind: gefaltetes A4-Blatt mit drei Feldern, Buntstifte\nFür die Reserve: 24 Eiswürfel in der Kühltasche, 12 Teller",
+  "notizen": "Plan B\n– Zeit knapp: nur zwei Bilder zeichnen (vorher und nachher), das Gefrierfach mündlich.\n– Blöcke zu hart: 10 Minuten vor der Stunde aus dem Gefrierfach nehmen, damit sie außen antauen.\nErwartetes Ergebnis\n– Lauwarm zuerst, kaltes Wasser später, die Luft zuletzt. Wo die Hände landen, zeigt der Probelauf.\nSicherheit\n– Kein heißes Wasser. Nichts in den Mund, Figuren zählen.\n– Wer friert, gibt den Block sofort weiter. Verschüttetes Wasser sofort wischen.",
+  "sachanalyse": "Eis und Wasser\n– Eis, Wasser und Wasserdampf sind Wasser in drei Zuständen: fest, flüssig, gasförmig [[tpw 8]]\n– Vom festen zum flüssigen Zustand heißt der Übergang Schmelzen, zurück Gefrieren [[spwag]]\n– Wasser gefriert bei 0 °C [[spwab]]\n– Gleich viel Wasser braucht als Eis mehr Platz als flüssig [[leiaw]]\n– Ein Stück Eis ist leichter als ein gleich großes Stück Wasser und schwimmt darum [[leiaw]]\nWas Kinder mitbringen\n– Eine Fehlvorstellung lautet: Eis schwimmt, weil es Luft enthält [[leiaw]]\n– Verschwindet Wasser, meinen manche, jemand habe es weggeholt, statt an eine Zustandsänderung zu denken [[langesch17 30]]\nWasser zum Staunen\n– Am dichtesten ist Wasser bei 4 °C, darum liegen im Winter kälteres Wasser und Eis oben im See [[tpw 8]]",
+  "lernvoraussetzungen": "Die Kinder kennen Eiswürfel und Schnee und wissen, dass Eis kalt ist. Vermuten und Beobachten wird angeleitet. Lesen ist nicht nötig, Zeichnen gelingt.",
+  "lv": {
+   "vw": [
+    {
+     "t": "eine Vermutung durch Zeigen äußern",
+     "kb": "methode",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "Gegenstände vorsichtig halten und weitergeben",
+     "kb": "selbst",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "die Wörter kalt, hart, nass verstehen",
+     "kb": "sach",
+     "tz": [
+      2,
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Das Eis ist einfach weg, wenn es geschmolzen ist."
+    },
+    {
+     "t": "Eis und Wasser sind zwei verschiedene Stoffe."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Fühlkarte und Hilfsrahmen für Kinder mit Unterstützungsbedarf",
+     "art": "diff"
+    },
+    {
+     "t": "Begründungen und Beschriften für schnelle Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Die Wörter schmelzen, Eis, Wasser beim Handeln sprechen",
+     "art": "sprache"
+    },
+    {
+     "t": "Blöcke am Vortag einfrieren und den Versuch vorher ausprobieren",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann vor dem Versuch mit einem Grund oder durch Zeigen den schnellsten Weg zum Befreien der Figur vermuten.",
+   "Der Schüler kann an den vier Eisblöcken der Gruppe geduldig und sorgsam das Schmelzen beobachten.",
+   "Der Schüler kann auf dem Faltblatt in drei Bildern den Weg vom Eis zum Wasser zeichnen.",
+   "Der Schüler kann an der Schale mit Wasser mit eigenen Worten erklären, dass das Eis durch Wärme zu Wasser geworden ist."
+  ],
+  "vorher": [
+   {
+    "t": "Probelauf mit genau diesen Förmchen: Das lauwarme Wasser muss das Tier in etwa 5 Minuten freigeben, das kalte deutlich später, die Luft erst nach der Stunde.",
+    "tage": 3
+   },
+   {
+    "t": "26 Eisblöcke in Muffinförmchen aus Silikon einfrieren, je etwa 60 ml mit einer Tierfigur aus Kunststoff. Erst halb füllen und anfrieren lassen, dann auffüllen, damit die Figur in der Mitte sitzt.",
+    "tage": 1
+   },
+   {
+    "t": "Für die Basisgruppe auf einigen Blättern die drei Rahmen mit je einem kleinen Bildzeichen (Block, halber Block, Schale) vorzeichnen",
+    "tage": 1
+   },
+   {
+    "t": "Wegekarten drucken und schneiden, für jedes Kind ein A4-Blatt zu drei Feldern falten",
+    "tage": 1
+   },
+   {
+    "t": "Handwarmes Wasser (etwa 35 °C) in die Thermoskanne füllen, Platz im Gefrierfach für den Becher klären",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Wegekarten für die Tische",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Luft",
+      "r": "",
+      "bild": "zeichen:warten"
+     },
+     {
+      "v": "Kalt",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M16 14l4 44h24l4-44'/><path d='M19 30q6-5 13 0t13 0'/><path d='M32 36v16M25 40l14 8M39 40l-14 8'/></svg>"
+     },
+     {
+      "v": "Lauwarm",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M16 24l4 36h24l4-36'/><path d='M19 36q6-5 13 0t13 0'/><path d='M24 18q-5-5 0-10M34 18q-5-5 0-10M44 18q-5-5 0-10'/></svg>"
+     },
+     {
+      "v": "Hände",
+      "r": "",
+      "bild": "zeichen:fuehlen"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Wegekarten für den Kreis",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Luft",
+      "r": "",
+      "bild": "zeichen:warten"
+     },
+     {
+      "v": "Kalt",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M16 14l4 44h24l4-44'/><path d='M19 30q6-5 13 0t13 0'/><path d='M32 36v16M25 40l14 8M39 40l-14 8'/></svg>"
+     },
+     {
+      "v": "Lauwarm",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M16 24l4 36h24l4-36'/><path d='M19 36q6-5 13 0t13 0'/><path d='M24 18q-5-5 0-10M34 18q-5-5 0-10M44 18q-5-5 0-10'/></svg>"
+     },
+     {
+      "v": "Hände",
+      "r": "",
+      "bild": "zeichen:fuehlen"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Fühlwörter",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "basis",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "hart",
+      "r": "",
+      "bild": "zeichen:stein"
+     },
+     {
+      "v": "kalt",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M32 6v52M10 19l44 26M54 19L10 45M26 10l6 6 6-6M26 54l6-6 6 6'/></svg>"
+     },
+     {
+      "v": "nass",
+      "r": "",
+      "bild": "zeichen:wasser"
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Wörter zum Abschreiben",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "erw",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Eis",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Wasser",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k5",
+    "name": "Erzähltext",
+    "art": "text",
+    "text": "Heute Morgen habe ich im Gefrierfach etwas Seltsames gefunden.\nEin Tier ist eingefroren.\nEs friert nicht, denn es ist aus Plastik. Aber es will heraus.\nHelft ihr ihm, ohne zu klopfen und ohne zu werfen?"
+   },
+   {
+    "id": "k6",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Wer ist zuerst frei?\n\n(Neben jede Zeile eine Wegekarte heften)\nLuft          Platz __\nKalt          Platz __\nLauwarm          Platz __\nHände          Platz __\n\nEis  +  Wärme  =  Wasser"
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Eis-Wettlauf im Becher",
+   "min": 5,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Versuch",
+    "Beobachten"
+   ],
+   "tz": [
+    2,
+    4
+   ],
+   "lehrer": "Gibt jedem Paar zwei gleich große Eiswürfel auf einem Teller: „Einer bleibt liegen. Den anderen dürft ihr schneller zu Wasser machen. Ohne Werkzeug, ohne Klopfen.“\nFragt nach zwei Minuten: „Was hast du gemacht? Woher kam die Wärme?“",
+   "kinder": "Hauchen, reiben oder umschließen den Würfel und vergleichen ihn mit dem liegenden.\nSagen: „Meine Hand ist warm. Darum ist mein Eis kleiner.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "je Paar 2 Eiswürfel auf einem Teller, 1 Handtuch"
+    }
+   ],
+   "kommentar": "Die Kinder wenden an, was sie am Block gesehen haben, und erzeugen die Wärme selbst. Der liegende Würfel ist der Vergleich. Lohnt sich, wenn die Tiere früh frei sind. Bleibt die Reserve ungenutzt, fehlt für das Stundenziel nichts."
+  },
+  "dida": {
+   "gegenwart": "Eis kennen die Kinder vom Getränk, von der Pfütze im Winter und aus dem Gefrierfach. Dass es verschwindet und Wasser zurückbleibt, haben alle schon gesehen, aber kaum jemand hat gezielt darauf geachtet.",
+   "zukunft": "Fest und flüssig sind die ersten beiden Zustandsformen. Auf dieser Erfahrung bauen später das Verdunsten, der Wasserkreislauf und das Wetter auf. Auch das Vermuten und Vergleichen wird in jedem weiteren Versuch gebraucht.",
+   "struktur": "Ein Stoff bleibt derselbe, auch wenn er anders aussieht und sich anders anfühlt. Ursache der Veränderung ist die Wärme. Diese Beziehung von Ursache und Wirkung ordnet alle vier Wege: Wo mehr Wärme an das Eis kommt, schmilzt es schneller.",
+   "exemplar": "Der Eisblock steht für alle Stoffe, die beim Erwärmen flüssig werden, etwa Schokolade oder Wachs. Wasser eignet sich als Beispiel besonders, weil die Kinder den Übergang in wenigen Minuten sehen, fühlen und im Gefrierfach umkehren können.",
+   "zugang": "Das eingefrorene Tier gibt dem Schmelzen einen Zweck. Alle Kinder kommen über Fühlen und Schauen hinein, auch ohne Lesen und Schreiben. Die Frage nach dem schnellsten Weg lässt sich mit einem Stein auf einem Bild beantworten.",
+   "bildung": "Bildungsinhalt ist die Einsicht, dass Veränderungen in der Natur einen Grund haben, den man herausfinden kann. Die Kinder erleben sich als Menschen, die eine Vermutung wagen, sie prüfen und sie ohne Beschämung ändern dürfen.",
+   "reduktion": "Ausgewählt ist nur der Übergang von fest zu flüssig. Verdunsten, Wasserdampf und die Temperatur in Grad bleiben weg, weil sie in Klasse 1 unsichtbar oder nur Zahlen wären. Statt „Schmelzpunkt“ heißt es „wird warm und schmilzt“. Der Weg zurück wird mit dem Becher im Gefrierfach nur angebahnt.",
+   "lernaufgabe": "„Holt das Tier aus dem Eis, ohne zu klopfen und zu werfen. Welcher Weg ist der schnellste?“ Die Aufgabe hat ein klares Ziel, aber keinen vorgegebenen Grund. Das Verbot von Gewalt lenkt auf Wärme, und erst der Vergleich der vier Blöcke führt zur Erklärung.",
+   "methodik": "Die Vermutung liegt als Stein auf dem Bild, bevor Wasser eingegossen wird. So kann später niemand sein Ergebnis anpassen. Vier gleiche Blöcke starten gleichzeitig, das macht den Vergleich fair. In Vierergruppen wandert der Hand-Block, damit jedes Kind handelt und die Finger nicht zu kalt werden. Gezeichnet wird erst nach dem Versuch, weil die Bilder dann eine echte Erinnerung ordnen.",
+   "diff": "Alle vermuten, beobachten und zeichnen. Basis: Vermutung durch Zeigen, Fühlwörter als Karten, Faltblatt mit Hilfsrahmen und Bildzeichen. Erweitert: Satz mit „weil“, leeres Faltblatt mit Beschriftung, Vermutung zum Gefrierfach. Entschieden wird am Tisch: Wer beim Zeichnen nach einer Minute noch nicht begonnen hat, bekommt den Hilfsrahmen.",
+   "schwierig": "Die Blöcke schmelzen zu langsam: handwarmes Wasser nachgießen, den Luft-Block als offene Frage für nach der Pause stehen lassen. Kinder spielen mit den Tieren: Figuren nach dem Befreien auf die Tischmitte stellen. Ein Kind sagt „Das Eis ist weg“: die Schale zeigen und fragen, was jetzt darin ist.",
+   "momente": "Beim Vermuten: Legt das Kind den Stein begründet oder nach der Mehrheit? Beim Gong: Beschreibt es, was sich am Block ändert? Beim Zeichnen: Ist im dritten Bild Wasser zu sehen oder nur das freie Tier? Dieses Bild zeigt am deutlichsten, ob der Übergang verstanden ist."
+  }
+ },
+ "blaetter": []
+}

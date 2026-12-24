@@ -1,0 +1,588 @@
+{
+ "thema": "sachunterricht/ortsgeschichte",
+ "titel": "Warum steht da ein Stein? Wir bauen unser eigenes Denkmal",
+ "kurz": "Die Kinder prüfen ein Denkmal aus dem Ort, entscheiden, woran sie erinnern möchten, bauen ein Modell mit Inschrift und raten bei den anderen.",
+ "klasse": "2",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "An einem Denkmal im Ort und am eigenen Modell entdecken, dass Menschen entscheiden, woran es erinnert und was es zeigt",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode",
+    "sozial"
+   ],
+   "quelle": {
+    "id": "th26-s-13",
+    "t": "verstehen, dass Geschichte aus Quellen rekonstruiert wird und Darstellungen der Vergangenheit von Perspektiven und Interessen geprägt sind"
+   }
+  },
+  "kinderziel": "Heute entscheide ich mit meiner Gruppe, woran wir erinnern.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Foto eines Denkmals im Ort",
+     "mass": "genau",
+     "inhalt": "Anlass, Zeichen und Inschrift",
+     "op": "zeigen"
+    },
+    "th": [
+     "methode",
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "durch Zeigen auf das Zeichen und die Inschrift am Foto",
+     "erw": "und dazu sagen, was das Denkmal nicht zeigt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "aus Ton, Steinen und Karton",
+     "mass": "in der Vierergruppe gemeinsam",
+     "inhalt": "ein eigenes Denkmal",
+     "op": "gestalten"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit einem Zeichen aus der Ideenkarte",
+     "erw": "mit einem selbst erfundenen Zeichen und einem passenden Standort"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "für das eigene Denkmal",
+     "mass": "in einem vollständigen Satz",
+     "inhalt": "eine Inschrift",
+     "op": "schreiben"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "durch Ergänzen des Satzes „Hier erinnern wir an …“",
+     "erw": "mit einem ganzen Satz und „weil“"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "beim Rundgang",
+     "mass": "mit eigenen Worten",
+     "inhalt": "",
+     "op": "erklären",
+     "nach": "dass jemand entschieden hat, woran ein Denkmal erinnert"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit „Es erinnert an …“",
+     "erw": "und warum jemand entschieden hat, was es zeigt"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Wer steht da?",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Brainstorming"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Zeigt groß ein Foto eines Denkmals oder einer Gedenktafel aus dem eigenen Ort. Wartet.\nFragt: „Was seht ihr? Was steht darauf?“\nLiest die Inschrift langsam vor.\nFragt: „Warum wohl steht das hier?“ Sammelt Antworten an der Tafel.",
+    "kinder": "Beschreiben: „Ein Stein.“ „Da ist eine Figur.“ „Da sind Zahlen.“\nHören die Inschrift.\nVermuten: „Da hat jemand etwas Wichtiges gemacht.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Foto eines Denkmals oder einer Gedenktafel aus dem Ort"
+     }
+    ],
+    "kommentar": "Am Denkmal aus der Nähe können die Kinder an Gesehenes anknüpfen. Die unsortierten Antworten an der Tafel werden gleich darauf geordnet."
+   },
+   {
+    "phase": "Drei Fragen an das Denkmal",
+    "min": 10,
+    "soz": [
+     "kl",
+     "pa"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Erzählen",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1,
+     4
+    ],
+    "lehrer": "Erzählt kurz, was über das Denkmal bekannt ist: Wer oder was, wann, wer wollte es.\nHeftet drei Fragekarten an: „Woran?“, „Welches Zeichen?“, „Was steht da?“\nGibt jedem Paar eine kleine Kopie des Fotos: „Kreist das Zeichen ein und unterstreicht die Inschrift.“\nFragt: „Was zeigt das Denkmal nicht?“ und sammelt neben den Karten.",
+    "kinder": "Hören zu.\nKreisen zu zweit ein und unterstreichen.\nHeften die Antworten von der Tafel unter die passende Karte.\nÜberlegen, was fehlt, zum Beispiel: „Man sieht nicht, wer mitgeholfen hat.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Drei Fragekarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Notizen zum Denkmal"
+     },
+     {
+      "typ": "frei",
+      "name": "je Paar 1 kleine Kopie des Fotos, 1 Bleistift"
+     }
+    ],
+    "kommentar": "Die drei Fragen sind derselbe Bauplan, nach dem die Gruppen gleich ihr eigenes Denkmal planen. Die Frage nach dem Fehlenden zeigt, dass ausgewählt wurde.",
+    "auftrag": [
+     "8 Minuten",
+     "Findet Zeichen und Inschrift am Denkmal.",
+     "Zu zweit, dann alle",
+     "Die drei Fragekarten",
+     "Fertig, wenn zu jeder Karte etwas an der Tafel steht.",
+     "Ein Paar zeigt Zeichen und Inschrift am großen Foto.",
+     "Denkmal untersuchen"
+    ]
+   },
+   {
+    "phase": "Woran wollen wir erinnern?",
+    "min": 12,
+    "soz": [
+     "ga",
+     "kl"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Kreisgespräch",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     2,
+     4
+    ],
+    "lehrer": "Sagt: „Bei einem Denkmal hat jemand entschieden, woran man denken soll. Heute entscheidet ihr.“\nBildet sechs Vierergruppen und gibt jeder die Ideenkarten.\nLässt jede Gruppe wählen oder etwas Eigenes finden und zeichnen. Zeigt dabei auf die drei Fragekarten: „Woran? Welches Zeichen? Was soll da stehen?“\nFragt jede Gruppe: „Warum soll man sich daran erinnern?“",
+    "kinder": "Wählen: erster Schultag, alter Baum im Hof, ein hilfsbereiter Mensch.\nStimmen mit Daumen ab.\nZeichnen ihr Denkmal auf ein Blatt.\nSagen: „Weil uns der Baum Schatten gegeben hat.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Ideenkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Rollenkarten"
+     },
+     {
+      "typ": "frei",
+      "name": "je Gruppe 1 Blatt und Stifte"
+     }
+    ],
+    "kommentar": "Die Gruppe muss unter mehreren Möglichkeiten eine auswählen und erlebt so, dass andere Vorschläge wegfallen. Genau das ist bei jedem Denkmal geschehen.",
+    "auftrag": [
+     "10 Minuten",
+     "Entscheidet, woran euer Denkmal erinnert, und zeichnet es.",
+     "Vierergruppe mit Rollen",
+     "Ideenkarten",
+     "Fertig, wenn ein Thema gewählt und gezeichnet ist.",
+     "Gruppensprecher sagt das Thema in einem Satz",
+     "Plan"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Eine Ideenkarte wählen und ein Zeichen darauf zeigen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Eine eigene Idee vorschlagen und den Grund nennen."
+     }
+    ]
+   },
+   {
+    "phase": "Unser Denkmal entsteht",
+    "min": 28,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Lernwerkstatt"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Stellt das Material auf einen Tisch, die Materialholer gehen zuerst.\nSagt: „Erst den Sockel, dann das Zeichen.“\nUnterbricht nach 15 Minuten: „Geht drei Schritte zurück. Erkennt man euer Zeichen? Was müsst ihr größer machen?“\nFragt an den Tischen: „Was zeigt ihr, und was lasst ihr weg?“\nSagt nach 22 Minuten die Restzeit an und lässt Lappen und Hände waschen.",
+    "kinder": "Holen Ton, Steine, Karton und Zweige.\nBauen Sockel und Zeichen und verteilen die Arbeit.\nProbieren den Blick aus drei Schritten und ändern, was man nicht erkennt.\nNennen, was sie weggelassen haben.\nRäumen auf und waschen die Hände.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Gruppe 1 kg lufttrocknender Ton, Steine, Karton, Zweige, Zahnstocher, Unterlage"
+     }
+    ],
+    "kommentar": "Ton und Karton lassen nur wenige Einzelheiten zu. Die Probe aus drei Schritten zwingt zur Frage, was andere sehen sollen.",
+    "auftrag": [
+     "28 Minuten",
+     "Baut euer Denkmal so, wie ihr es gezeichnet habt.",
+     "Vierergruppe",
+     "Zeichnung der Gruppe, Ideenkarten",
+     "Fertig, wenn das Denkmal steht und erkennbar ist.",
+     "Blick von drei Schritten Abstand: Erkennt man das Zeichen?",
+     "Bauen"
+    ]
+   },
+   {
+    "phase": "Die Inschrift",
+    "min": 10,
+    "soz": [
+     "ga"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Schreiben",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Schreibt den Satzanfang an die Tafel: „Hier erinnern wir an … , weil …“\nLässt jede Gruppe erst sprechen, dann schreibt ein Kind auf den Streifen, die anderen helfen.\nZeigt, wie man das Schild vor das Modell klappt und abdeckt.",
+    "kinder": "Sagen den Satz laut.\nEin Kind schreibt, die anderen lesen mit.\nKlappen das Schild um, sodass man es noch nicht lesen kann.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Gruppe 1 Kartonstreifen und Filzstift"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Satzanfang"
+     }
+    ],
+    "kommentar": "Der Satz mit „weil“ holt den Grund aus der Gruppenentscheidung heraus. Das Schild bleibt verdeckt, damit die anderen erst am Zeichen raten.",
+    "auftrag": [
+     "8 Minuten",
+     "Schreibt die Inschrift für euer Denkmal.",
+     "Vierergruppe, ein Schreiber",
+     "Satzanfang an der Tafel",
+     "Fertig, wenn der Satz auf dem Schild steht.",
+     "Ein zweites Kind liest ihn leise vor",
+     "Schild"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Den Satzanfang mit einem Wort ergänzen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Den ganzen Satz mit „weil“ schreiben und den Standort dazu."
+     }
+    ]
+   },
+   {
+    "phase": "Rundgang: Erst raten, dann lesen",
+    "min": 12,
+    "soz": [
+     "ga",
+     "kl"
+    ],
+    "ort": "an Stationen",
+    "methoden": [
+     "Galeriegang",
+     "Präsentation"
+    ],
+    "tz": [
+     4,
+     2
+    ],
+    "lehrer": "Schickt die Gruppen im Uhrzeigersinn von Modell zu Modell, je anderthalb Minuten, mit Klangsignal.\nSagt: „Raten, dann Schild aufklappen. Danach wieder schließen.“\nFünf Stationen, danach zurück zum eigenen Tisch.",
+    "kinder": "Gehen von Station zu Station.\nRaten: „Das ist für die Hausmeisterin!“\nKlappen das Schild auf und lesen.\nKlappen es zu und gehen weiter.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "die sechs Modelle mit Schildern, Klangschale"
+     }
+    ],
+    "kommentar": "Die Kinder merken am Raten der anderen, ob ihr Zeichen verstanden wird. An fünf fremden Modellen sehen sie, wie verschieden Gruppen entschieden haben.",
+    "auftrag": [
+     "12 Minuten",
+     "Raten, woran erinnert wird, dann lesen.",
+     "Als Gruppe im Kreis",
+     "Klangsignal",
+     "Fertig, wenn alle fünf fremden Denkmale besucht sind.",
+     "Vergleich mit dem Schild",
+     "Rundgang"
+    ]
+   },
+   {
+    "phase": "Reflexion: Was versteht man in 50 Jahren noch?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Blitzlicht"
+    ],
+    "tz": [
+     4,
+     1
+    ],
+    "lehrer": "Fragt: „Was konntet ihr erraten, was nicht?“\nFragt: „Was versteht man an eurem Denkmal in 50 Jahren noch?“\nKommt auf den Anfang zurück: „Wer hat wohl beim Denkmal vom Foto entschieden, woran man denken soll? Was hätte man auch zeigen können?“\nSchließt: „Ein Denkmal soll erinnern. Jemand hat entschieden, woran.“",
+    "kinder": "Sagen: „Den Baum hat man erkannt.“\nÜberlegen: „Die Zahl versteht man noch.“ „Die Leute kennt dann keiner mehr, darum braucht man das Schild.“\nAntworten: „Vielleicht die Leute aus der Stadt.“ „Man hätte auch ein Haus zeigen können.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Foto vom Anfang und die drei Fragekarten"
+     }
+    ],
+    "kommentar": "Die Zukunftsfrage zeigt, warum Inschriften wichtig sind, und führt an den Anfang zurück."
+   }
+  ],
+  "material": "Foto eines Denkmals oder einer Gedenktafel aus dem Ort\nJe Gruppe (6 Gruppen): 1 kg lufttrocknender Ton, 6 kleine Steine, Kartonreste, Zweige, Zahnstocher, 1 Unterlage, 1 Blatt, 1 Kartonstreifen, Filzstift\nTafel, Magnete, Klangschale, Lappen",
+  "notizen": "Plan B\n– Kein Ton: mit Karton, Steinen und Knete bauen.\n– Zeit knapp: Rundgang nur an drei Stationen, die Frage nach 50 Jahren bleibt.\n– Kein passendes Denkmal im Ort: eine Gedenktafel an einem Haus oder eine benannte Straße nehmen.\nErwartete Ergebnisse\n– Sicher sind Sätze, die man am Denkmal lesen oder sehen kann.\n– Sechs Modelle mit einem Zeichen und einem Satz.\nSicherheit\n– Zahnstocher nur unter Aufsicht in den Ton stecken, nicht damit herumlaufen.\n– Nach dem Ton Hände waschen, Tonreste nicht in den Ausguss.\nOrganisation\n– Ein Denkmal mit gut erklärbarem Anlass wählen.\n– An Verstorbene erinnern Kinder nur, wenn sie das selbst vorschlagen. Niemand muss etwas Privates erzählen.\n– Modelle über Nacht trocknen lassen und ausstellen.",
+  "sachanalyse": "Was ein Denkmal ist\n– Ein Denkmal im engeren Sinn wird öffentlich aufgestellt und erinnert an Personen oder Ereignisse [[draeg23 177–178]]\n– Auch Gedenktafeln gehören dazu [[draeg23 177–178]]\n– Es verbindet Erinnerung, Deutung in der Gegenwart und einen Appell an die Zukunft [[draeg23 179–180]]\n– Auch Straßennamen erinnern oft an jemanden oder an ein Ereignis [[draeg23 178]]\nWas Kinder fragen können\n– Wer hat es errichtet und warum [[draeg23 180–181]]\n– Wo steht es, und was sagt die Inschrift [[draeg23 184–185]]\nErhalten\n– Denkmale sind Zeugnisse der Geschichte [[denkakt 6]]\n– Ihr Schutz ist eine Aufgabe der ganzen Gesellschaft, zu der jeder beitragen kann [[denkakt 20]]\n– Ein verlorenes Denkmal lässt sich nicht zurückholen [[denkakt 8]]",
+  "lernvoraussetzungen": "Die Kinder kennen Denkmäler oder Tafeln vom Vorbeigehen. Kurze Sätze schreiben sie mit Hilfe. In Gruppen mit Rollen haben sie schon gearbeitet, mit Ton umzugehen ist bekannt.",
+  "lv": {
+   "vw": [
+    {
+     "t": "in der Gruppe eine Entscheidung treffen",
+     "kb": "selbst",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "einen Satzanfang schriftlich ergänzen",
+     "kb": "methode",
+     "tz": [
+      3
+     ]
+    },
+    {
+     "t": "die Wörter erinnern und Denkmal verstehen",
+     "kb": "sach",
+     "tz": [
+      1,
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Denkmäler zeigen nur Könige oder tote Menschen."
+    },
+    {
+     "t": "Was auf einem Denkmal steht, stimmt ganz sicher und ist alles."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Ideenkarten und Wort-Ergänzung für Kinder, denen Schreiben schwerfällt",
+     "art": "diff"
+    },
+    {
+     "t": "Standort und Begründung für schnelle Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Die Wörter Denkmal, Inschrift, erinnern mit Beispiel klären",
+     "art": "sprache"
+    },
+    {
+     "t": "Denkmal vorher ansehen und Fakten prüfen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann am Foto eines Denkmals im Ort genau Anlass, Zeichen und Inschrift zeigen.",
+   "Der Schüler kann aus Ton, Steinen und Karton in der Vierergruppe gemeinsam ein eigenes Denkmal gestalten.",
+   "Der Schüler kann für das eigene Denkmal in einem vollständigen Satz eine Inschrift schreiben.",
+   "Der Schüler kann beim Rundgang mit eigenen Worten erklären, dass jemand entschieden hat, woran ein Denkmal erinnert."
+  ],
+  "vorher": [
+   {
+    "t": "Denkmal im Ort aussuchen, fotografieren und nachlesen, was sicher bekannt ist (Stadtarchiv, Chronik)",
+    "tage": 14
+   },
+   {
+    "t": "Die Notizen zum Denkmal ausfüllen und das Foto 12-mal klein für die Paare kopieren",
+    "tage": 5
+   },
+   {
+    "t": "Ton, Steine, Karton und Zweige zusammenstellen",
+    "tage": 3
+   },
+   {
+    "t": "Karten drucken und schneiden",
+    "tage": 1
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Drei Fragekarten",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Woran?",
+      "r": "",
+      "bild": "zeichen:fragen"
+     },
+     {
+      "v": "Welches Zeichen?",
+      "r": "",
+      "bild": "zeichen:schauen"
+     },
+     {
+      "v": "Was steht da?",
+      "r": "",
+      "bild": "zeichen:lesen"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Notizen zum Denkmal",
+    "art": "text",
+    "text": "Vor der Stunde ausfüllen. Nur eintragen, was belegt ist.\n\nDas Denkmal erinnert an: ____\nAufgestellt im Jahr: ____\nWer wollte es: ____\nZeichen, das man sieht: ____\nInschrift im Wortlaut: ____\nWoher wir das wissen: ____"
+   },
+   {
+    "id": "k3",
+    "name": "Ideenkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Unser erster Schultag",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M20 16h24L32 60z'/><path d='M20 16q2-8 8-6M44 16q-2-8-8-6M27 32h10'/></svg>"
+     },
+     {
+      "v": "Der alte Baum im Schulhof",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M28 60V40M36 60V40M22 60h20'/><path d='M22 40c-12 0-14-14-4-17c-2-12 12-18 18-10c12-4 18 10 10 15c6 8-4 16-12 12z'/></svg>"
+     },
+     {
+      "v": "Ein Mensch, der uns oft hilft",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M8 50l14-16v-16a4 4 0 0 1 8 0v18L18 56M56 50L42 34V18a4 4 0 0 0-8 0v18l12 20'/></svg>"
+     },
+     {
+      "v": "Ein schönes Klassenfest",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M4 12q28 18 56 0'/><path d='M12 17l2 16l10-11M27 21l5 16l6-16M42 21l9 12l3-17'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Rollenkarten",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Materialholer",
+      "r": "",
+      "bild": "zeichen:holen"
+     },
+     {
+      "v": "Baumeister",
+      "r": "",
+      "bild": "zeichen:bauen"
+     },
+     {
+      "v": "Schreiber",
+      "r": "",
+      "bild": "zeichen:schreiben"
+     },
+     {
+      "v": "Sprecher",
+      "r": "",
+      "bild": "zeichen:sprechen"
+     }
+    ]
+   },
+   {
+    "id": "k5",
+    "name": "Satzanfang",
+    "art": "text",
+    "text": "Hier erinnern wir an ____, weil ____."
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Wer anders schaut, baut anders",
+   "min": 8,
+   "soz": [
+    "pa",
+    "kl"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Think-Pair-Share"
+   ],
+   "tz": [
+    4
+   ],
+   "lehrer": "Wählt ein Modell, etwa zum ersten Schultag, und fragt: „Die Hausmeisterin baut ein Denkmal für denselben Tag. Was würde sie zeigen?“\nLässt die Paare flüstern und eine Sache nennen.\nFragt: „Welches Denkmal ist richtig?“",
+   "kinder": "Überlegen zu zweit: „Viele Stühle, die sie stellen muss.“ „Die vielen Schuhe im Flur.“\nAntworten zum Beispiel: „Beide. Jeder hat etwas anderes erlebt.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "1 Modell aus der Klasse"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn der Rundgang früh endet. Die Kinder sehen an demselben Anlass, dass das Gezeigte davon abhängt, wer entscheidet."
+  },
+  "dida": {
+   "exemplar": "Das eine Denkmal aus dem Ort steht für Gedenktafeln, Figuren und Steine überall. Am eigenen Modell erleben die Kinder, was bei jedem davon geschehen ist: Jemand hat ausgewählt, woran erinnert wird, welches Zeichen man sieht und was nicht gezeigt wird.",
+   "gegenwart": "Die Kinder kommen an Steinen und Tafeln vorbei und halten sie oft für etwas, das schon immer dasteht. Selbst wählen sie ständig aus, was sie aufheben oder fotografieren, um sich zu erinnern.",
+   "zukunft": "Die Frage, wer etwas darstellt und warum gerade so, begleitet später den Umgang mit Bildern, Berichten und Gedenktagen. In Klasse 3 und 4 lässt sich daran die Erforschung der Ortsgeschichte anschließen.",
+   "struktur": "Ein Denkmal hat einen Anlass in der Vergangenheit, Menschen, die es wollten, und Menschen, die es heute sehen. Zeichen und Inschrift tragen die Absicht. Was man daran wissen kann, ist weniger als das, was man sich dazu denkt.",
+   "zugang": "Die Frage, warum gerade hier ein Stein steht, lässt sich nicht durch Hinsehen allein beantworten. Beim Bauen wird sie zur eigenen: Die Gruppe muss selbst sagen, woran sie erinnern will.",
+   "bildung": "Die Kinder erfahren, dass Erinnern gemacht wird und dass Menschen dabei Verschiedenes wichtig finden. Sie erleben, dass auch sie begründet bestimmen können, was nicht vergessen werden soll.",
+   "reduktion": "Betrachtet wird ein Denkmal mit gut erklärbarem Anlass. Krieg, Verfolgung und Stolpersteine bleiben weg, sie brauchen eigene Vorbereitung und Zeit. „Perspektive“ und „Quelle“ werden nicht als Wörter eingeführt. Dass Denkmäler umgedeutet oder entfernt werden, kommt nicht vor.",
+   "lernaufgabe": "„Baut ein Denkmal: Woran soll man sich erinnern, und was soll man sehen? Die anderen raten, bevor sie euer Schild lesen.“ Die Aufgabe lässt keine richtige Lösung zu, verlangt aber einen Grund und wird durch das Raten geprüft.",
+   "methodik": "Zuerst das fremde Denkmal, dann das eigene: So haben die Kinder die Wörter Zeichen und Inschrift schon gebraucht. Gezeichnet wird vor dem Ton, weil sonst gebaut wird, bevor die Gruppe einig ist. Vierergruppen mit Rollenkarten statt Einzelarbeit, denn die Auswahl soll ausgehandelt werden.",
+   "diff": "Alle untersuchen das Foto, wählen, bauen und raten mit. Basis: Zeichen und Inschrift am Foto zeigen, Ideenkarte mit Bild, Satz mit einem Wort ergänzen. Erweitert: sagen, was nicht gezeigt wird, eigene Idee, Satz mit „weil“ und Standort. Die Lehrkraft entscheidet beim Zeichnen: Eine Gruppe, die nach vier Minuten noch streitet, wählt aus zwei Ideenkarten.",
+   "schwierig": "Kinder halten Zeichen und Anlass für dasselbe, etwa „Es erinnert an eine Hand“: nachfragen, wofür die Hand steht. Eine Gruppe will alles zeigen: nach dem einen Zeichen fragen, das bleiben muss. Niemand errät ein Modell: Das Schild hilft, und die Gruppe überlegt, was ihr Zeichen deutlicher machen würde.",
+   "momente": "Am Foto zeigt sich, ob ein Kind vom Zeichen auf den Anlass schließt. Beim Zwischenblick ist zu hören, ob die Gruppe an die Betrachter denkt. In der Reflexion verrät die Antwort auf „Was hätte man auch zeigen können?“, ob das Denkmal als Ergebnis einer Wahl verstanden wird."
+  }
+ },
+ "blaetter": []
+}

@@ -14,7 +14,7 @@
    ],
    "quelle": {
     "id": "th26-s-8",
-    "t": "physikalische und chemische Phänomene mit Hilfe von Versuchen und Experimenten erforschen in Bezug auf"
+    "t": "physikalische und chemische Phänomene mit Hilfe von Versuchen und Experimenten erforschen in Bezug auf Schall"
    }
   },
   "kinderziel": "Heute finden wir heraus, warum eine Flasche beim Pusten anders klingt als beim Klopfen.",
@@ -142,7 +142,7 @@
     "medien": [
      {
       "typ": "frei",
-      "name": "1 halb volle Flasche, Holzlöffel, Tuch"
+      "name": "1 halb volle Flasche, 1 Holzlöffel, 1 Tuch"
      }
     ],
     "kommentar": "Beide Spielweisen an derselben Flasche machen das Rätsel sichtbar: Am Gefäß ändert sich nichts, trotzdem klingt es anders."
@@ -166,7 +166,12 @@
     "medien": [
      {
       "typ": "frei",
-      "name": "je Gruppe: 4 Glasflaschen, Messbecher, Holzlöffel, Handtuch"
+      "name": "je Gruppe 4 Glasflaschen, 1 Messbecher, 1 Holzlöffel, 1 Handtuch"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Tischregeln"
      },
      {
       "typ": "werkz",
@@ -183,6 +188,16 @@
      "Fertig, wenn die vier Flaschen in der Reihe stehen.",
      "Spielt die Reihe: Sie muss immer höher klingen.",
      "Flaschenreihe"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Füllt bis zur Klebemarke und ordnet zuerst nur die tiefste und die höchste Flasche, dann die beiden anderen dazwischen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Ordnet alle vier und stimmt danach eine fünfte Flasche ohne Marke so, dass ihr Ton zwischen zwei Nachbartönen liegt."
+     }
     ]
    },
    {
@@ -236,12 +251,17 @@
      3,
      5
     ],
-    "lehrer": "Zeigt mit einem Lineal an der Tischkante: lang überstehend schwingt es langsam und brummt tief, kurz schwingt es schnell und klingt höher.\nGibt den Festhalte-Auftrag: „Umfasst die Flasche fest mit beiden Händen. Erst anschlagen, dann anpusten.“\nFragt: „Wann ändert die Hand den Ton? Was schwingt also?“\nEntwickelt das Tafelbild (Notizen).\nLässt etwas kräftiger und dann ganz leise anschlagen und fragt: „Wird der Ton jetzt höher?“",
+    "lehrer": "Zeigt mit einem Lineal an der Tischkante: lang überstehend schwingt es langsam und brummt tief, kurz schwingt es schnell und klingt höher.\nGibt den Festhalte-Auftrag: „Umfasst die Flasche fest mit beiden Händen. Erst anschlagen, dann anpusten.“\nFragt: „Wann ändert die Hand den Ton? Was schwingt also?“\nEntwickelt das Tafelbild.\nLässt etwas kräftiger und dann ganz leise anschlagen und fragt: „Wird der Ton jetzt höher?“",
     "kinder": "Vergleichen: „Beim Schlagen klingt es mit Hand dumpf und kurz, beim Pusten fast wie vorher.“\nFolgern: Beim Schlagen schwingt das Glas, beim Pusten die Luft in der Flasche.\nSagen: „Viel Wasser, wenig Luft: Die Luft schwingt schnell, der Ton ist hoch.“\nSchlagen kräftiger und leiser: „Nur lauter, nicht höher.“",
     "medien": [
      {
       "typ": "frei",
-      "name": "Lineal, Flaschen, Tafel"
+      "name": "1 Lineal, die Flaschenreihen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Tafelbild"
      }
     ],
     "kommentar": "Die Hand ist der Gegenversuch: Sie stört nur, was am Glas schwingt. Erst danach bekommt die Umkehrung eine Erklärung."
@@ -265,8 +285,13 @@
     "kinder": "Legen die Zahlen vor ihre Flaschen.\nSchreiben eine Reihe, zum Beispiel „1 2 3 4 4 3 2 1“.\nÜben, jedes Kind schlägt nur seine Flasche, wenn seine Zahl kommt.\nWer fertig ist, übt die Reihe leise und dann laut.",
     "medien": [
      {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Zahlenschilder"
+     },
+     {
       "typ": "frei",
-      "name": "je Gruppe 4 Zahlenschilder, 1 Blatt, Stift"
+      "name": "je Gruppe 1 Blatt Papier, 1 Stift"
      },
      {
       "typ": "werkz",
@@ -283,6 +308,16 @@
      "Fertig, wenn ihr die Melodie zweimal ohne Pause spielt.",
      "Klingt es zweimal gleich?",
      "Melodie mit vier Flaschen"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Schreibt eine Reihe aus vier Zahlen und spielt sie im Takt."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Erfindet acht Zahlen mit einer lauten und einer leisen Stelle."
+     }
     ]
    },
    {
@@ -336,8 +371,8 @@
     "kommentar": "Die beiden Antworten zeigen, ob die Kinder die Fälle trennen. Die Zettel geben Hinweise für die nächste Stunde."
    }
   ],
-  "material": "24 gleiche, leere Glasflaschen (0,5 Liter) ohne Sprünge, frisch gespült, dazu 6 Flaschen ohne Farbpunkt und Marke für schnelle Gruppen, 2 Ersatz und 2 für die Lehrkraft\nAn jeder Flasche Farbpunkt: rot, blau, gelb, grün. Klebestreifen als Füllmarke in 8 cm (blau), 11 cm (gelb), 14 cm (grün), rot bleibt leer\nJe Gruppe (6 Vierergruppen): 1 Messbecher oder Krug mit Wasser, 1 Holzlöffel, 1 Handtuch, 4 Zahlenschilder 1 bis 4, 1 Blatt, 1 Stift\nLehrkraft: Lineal aus Kunststoff oder Metall, Tuch, Timer\n4 geknickte Trinkhalme je Gruppe als Pusthilfe, 24 Zettel für die Reflexion\nVorher ausprobieren: Die vier Flaschen müssen beim Anschlagen hörbar verschieden klingen, und jede muss beim Pusten tönen. Sonst Marken verschieben. Prüfen, ob beim Festhalten der angeschlagene Ton dumpf wird und der gepustete bleibt.",
-  "notizen": "Didaktischer Schwerpunkt\n– Schnell schwingen heißt hoch, langsam heißt tief. Bei der Flasche entscheidet die Spielweise, was schwingt.\n– Ohr, Lärm und Ausbreitung kommen nicht vor.\n– Beim Anschlagen ist es bei Basiskindern genug zu sagen: „Mehr Wasser bremst das Glas.“\nRegeln am Tisch\n– Flaschen stehen auf dem Handtuch, werden nicht geschwungen, beim Schlagen nur sanft antippen.\n– Jedes Kind pustet nur auf seine eigene Flasche oder nutzt seinen eigenen Halm.\nTafelbild\n– Überschrift: Eine Flasche, zwei Töne\n– Anschlagen: Das Glas schwingt. Mehr Wasser bremst. Der Ton wird tiefer.\n– Anpusten: Die Luft schwingt. Mehr Wasser heißt weniger Luft. Der Ton wird höher.\n– Fester schlagen: lauter, aber nicht höher.\n– Lückensatz (Basis): Beim Anschlagen schwingt das …, beim Pusten die …\nErwartete Reihenfolge von tief nach hoch\n– Anschlagen: grün, gelb, blau, rot. Pusten: rot, blau, gelb, grün.\n– Klingen zwei Flaschen beim Schlagen gleich, Wasser um 1 cm ändern. Dann kurz sagen: Erst bei deutlichem Unterschied hört man ihn.\nDifferenzierung\n– Basis: Flaschen mit Füllmarken, Handzeichen, Melodie aus vier Zahlen, Lückensatz.\n– Erweitert: eine fünfte Flasche ohne Marke nach Gehör zwischen zwei Töne stimmen und die Füllhöhe notieren, Melodie aus acht Zahlen mit laut und leise, Zusammenhang Wasser und Luft erklären.\n– Kinder, die nicht pusten können oder möchten, übernehmen den Takt oder schlagen an.\nSicherheit\n– Glasflaschen: nur unbeschädigte, nicht aneinanderschlagen. Scherben räumt nur die Lehrkraft weg.\n– Wasser sofort aufwischen, nicht rennen. Bei Schwindel beim Pusten Pause.\n– Hörempfindlichen Kindern einen ruhigeren Platz oder Gehörschutz anbieten.\nWenn die Zeit knapp wird\n– In der Aufführung nur drei Gruppen spielen, die anderen in der nächsten Stunde.",
+  "material": "24 gleiche Glasflaschen (0,5 Liter), 8 weitere ohne Marke oder als Ersatz, 2 für die Lehrkraft\nJe Gruppe (6 Vierergruppen): 1 Messbecher mit Wasser, 1 Holzlöffel, 1 Handtuch, 1 Blatt, 1 Stift, 4 geknickte Trinkhalme\nLehrkraft: Lineal, Tuch, Sichtschutz, Timer\n24 Zettel",
+  "notizen": "Plan B\n– Zwei Flaschen klingen beim Schlagen gleich: Wasser um 1 bis 2 cm ändern und sagen, dass man erst deutliche Unterschiede hört.\n– Zeit knapp: nur drei Gruppen spielen vor, die anderen in der nächsten Stunde.\nErwartetes Ergebnis\n– Anschlagen von tief nach hoch: grün, gelb, blau, rot. Pusten umgekehrt.\nSicherheit\n– Nur unbeschädigte Flaschen, nicht aneinanderschlagen. Scherben räumt nur die Lehrkraft weg. Wasser sofort aufwischen.\n– Bei Schwindel beim Pusten Pause. Hörempfindlichen Kindern einen ruhigen Platz oder Gehörschutz anbieten.\nOrganisation\n– Jedes Kind pustet nur auf die eigene Flasche oder den eigenen Halm. Wer nicht pusten kann oder mag, schlägt an oder zählt den Takt.",
   "sachanalyse": "Was in der Flasche schwingt\n– Beim Anschlagen gilt: Mehr Wasser ergibt einen tieferen Ton, weil das Wasser die Schwingung des Glases bremst [[tmwk 76]]\n– Beim Anpusten ist es umgekehrt: Die Luft schwingt, und mehr Luft klingt tiefer [[kintsch 12]]\n– Bei der angeblasenen Flasche ist wie bei der Flöte die Luft das Schwingende [[kintsch 12]]\nSchnell, langsam, Klang\n– Schnelle Schwingungen klingen hoch, langsame tief [[kintsch 11–12]]\n– Die Schwingungen pro Sekunde heißen Frequenz und werden in Hertz angegeben [[kintsch 21]]\n– Was Instrumente erzeugen, nennen wir „Ton“, genau genommen sind es Klänge aus Grundton und Obertönen [[kintsch 21]]\n– Wird ein Gegenstand in seiner eigenen Frequenz angeregt, schwingt er kräftig mit, man spricht von Resonanz [[kintsch 26]]\nWas Kinder oft denken\n– Laut und hoch werden verwechselt, ebenso leise und tief [[kintsch 12]]\n– Die meisten Kinder verbinden Lautstärke mit der Kraft beim Erzeugen [[boeschl18 133–134]]",
   "lernvoraussetzungen": "Die Kinder haben erlebt, dass beim Klingen etwas schwingt. Sie können Wasser mit einem Messbecher eingießen. Sie kennen die Wörter hoch und tief aus dem Singen.",
   "lv": {
@@ -407,7 +442,130 @@
    "Der Schüler kann mit Hilfe des Festhalte-Versuchs mit den Wörtern Glas, Luft und schwingen begründen, warum dieselbe Flasche beim Anschlagen und beim Pusten verschieden klingt.",
    "Der Schüler kann in der Gruppe im vereinbarten Takt eine Melodie aus vier Tönen spielen.",
    "Der Schüler kann am Spiel mit der eigenen Flasche richtig laut und leise von hoch und tief unterscheiden."
-  ]
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Zahlenschilder",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "1",
+      "r": "",
+      "bild": "punkte:1"
+     },
+     {
+      "v": "2",
+      "r": "",
+      "bild": "punkte:2"
+     },
+     {
+      "v": "3",
+      "r": "",
+      "bild": "punkte:3"
+     },
+     {
+      "v": "4",
+      "r": "",
+      "bild": "punkte:4"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Tischregeln",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Die Flasche bleibt auf dem Tuch",
+      "r": "",
+      "bild": "zeichen:ja"
+     },
+     {
+      "v": "Nur sanft antippen",
+      "r": "",
+      "bild": "zeichen:klopfen"
+     },
+     {
+      "v": "Nur auf die eigene Flasche pusten",
+      "r": "",
+      "bild": "zeichen:wind"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Eine Flasche, zwei Töne\n\nAnschlagen: Das Glas schwingt. Mehr Wasser bremst. Der Ton wird tiefer.\nAnpusten: Die Luft schwingt. Mehr Wasser heißt weniger Luft. Der Ton wird höher.\nFester schlagen: lauter, aber nicht höher.\n\nLückensatz: Beim Anschlagen schwingt das ______, beim Pusten die ______.\n\nErwartet von tief nach hoch:\nAnschlagen: grün, gelb, blau, rot\nAnpusten: rot, blau, gelb, grün"
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Die verdeckte Flasche",
+   "min": 7,
+   "soz": [
+    "kl"
+   ],
+   "ort": "Halbkreis",
+   "methoden": [
+    "Lernspiel"
+   ],
+   "tz": [
+    3,
+    5
+   ],
+   "lehrer": "Stellt zwei gleiche Flaschen hinter einen Sichtschutz, eine fast leer, eine gut gefüllt: „Ich schlage Flasche 1 und dann Flasche 2 an. In welcher ist mehr Wasser? Warum?“\nPustet danach beide an: „Passt eure Antwort noch?“\nZeigt am Ende die Flaschen.",
+   "kinder": "Hören, zeigen 1 oder 2 und begründen: „Flasche 2 klingt beim Schlagen tiefer, also ist mehr Wasser drin.“\nPrüfen beim Pusten: „Jetzt klingt 2 höher, weil weniger Luft drin ist.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "2 Flaschen, 1 Sichtschutz, 1 Holzlöffel"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn die Aufführung schnell geht. Die Kinder schließen vom Ton auf die Füllung und müssen dafür beide Regeln umgekehrt anwenden. Für das Stundenziel ist das nicht nötig."
+  },
+  "vorher": [
+   {
+    "t": "24 gleiche Glasflaschen und Ersatz sammeln, spülen, auf Sprünge prüfen",
+    "tage": 14
+   },
+   {
+    "t": "Ausprobieren: Die vier Füllhöhen müssen beim Anschlagen hörbar verschieden klingen und jede Flasche beim Pusten tönen, sonst Marken weiter auseinander setzen. Prüfen, ob beim Umfassen der angeschlagene Ton dumpf wird und der gepustete bleibt",
+    "tage": 7
+   },
+   {
+    "t": "Farbpunkte und Klebestreifen als Füllmarken anbringen: rot leer, blau 8 cm, gelb 11 cm, grün 14 cm",
+    "tage": 1
+   },
+   {
+    "t": "Zahlenschilder und Regelkarten drucken und schneiden",
+    "tage": 1
+   },
+   {
+    "t": "Krüge mit Wasser füllen, Handtücher auf die Tische legen",
+    "tage": 0
+   }
+  ],
+  "dida": {
+   "gegenwart": "Viele Drittklässler haben schon über eine leere Flasche gepustet oder an Gläser geklopft und gemerkt, dass sich der Ton mit dem Füllstand ändert. Dass derselbe Füllstand beim Klopfen und beim Pusten Gegenteiliges bewirkt, ist ihnen neu und lässt sich nicht aus dem Bauch erklären.",
+   "zukunft": "Die Frage, welcher Teil eines Gegenstands eigentlich schwingt, trägt später das Verständnis von Blas-, Saiten- und Schlaginstrumenten. Der Gegenversuch mit der festhaltenden Hand ist eine Forschungsstrategie, die in Physik und Technik wiederkehrt.",
+   "struktur": "Die Tonhöhe hängt davon ab, wie schnell etwas schwingt. Beim Anschlagen schwingt das Glas, und Wasser bremst es. Beim Pusten schwingt die Luftsäule, und Wasser verkürzt sie. Die Kraft des Anstoßes ändert nur die Lautstärke.",
+   "exemplar": "Die Wasserflasche zeigt an einem einzigen Gegenstand zwei Arten der Klangerzeugung, die sonst auf verschiedene Instrumente verteilt sind, Schlagzeug und Flöte. Weil sich am Gefäß nichts ändert außer der Spielweise, liegt die Ursache des Unterschieds offen.",
+   "zugang": "Zwei Töne aus derselben Flasche sind ein Widerspruch, den jedes Kind hört. Die eigene gestimmte Flasche macht jedes Kind verantwortlich für einen Ton, und die Umkehrung beim Pusten trifft deshalb etwas, das es selbst hergestellt hat.",
+   "bildung": "Die Kinder erfahren, dass eine Regel nur unter ihren Bedingungen gilt: „Mehr Wasser macht tiefer“ stimmt beim Klopfen und ist beim Pusten falsch. Sie erleben außerdem, dass ein Zusammenspiel nur klingt, wenn jede Stimme zur rechten Zeit kommt.",
+   "reduktion": "Ausgewählt sind hoch und tief und die Frage, was schwingt, daneben die Abgrenzung zu laut und leise. Frequenzen, Obertöne und Resonanz bleiben weg. „Viel Wasser, wenig Luft, die Luft schwingt schnell“ vereinfacht die Schwingung der Luft in der Flasche, gibt ihre Richtung aber richtig wieder.",
+   "lernaufgabe": "„Stimmt vier Flaschen und findet heraus, warum ihre Reihenfolge beim Pusten auf dem Kopf steht.“ Die Kinder stellen die Ordnung selbst her, geraten in den Widerspruch und müssen mit der Hand am Glas prüfen, was schwingt, bevor sie erklären können.",
+   "methodik": "Erst wird geschlagen und geordnet, dann gepustet, damit die Umkehrung auf eine gesicherte Reihe trifft. Vermutungen werden vorher getrennt notiert. Die Melodie folgt nach der Erklärung und verlangt, die Tonfolge bewusst zu nutzen, statt die Stunde mit dem Rätsel zu beenden.",
+   "diff": "Alle füllen, ordnen, pusten und spielen. Basis hat Füllmarken, ordnet über die beiden äußeren Töne und ergänzt den Lückensatz. Erweitert stimmt eine fünfte Flasche nach Gehör und begründet beide Spielweisen. Die Lehrkraft gibt die fünfte Flasche an die Gruppe, deren Reihe beim ersten Vorspielen ohne Umstellen stimmt.",
+   "schwierig": "Ein Kind bekommt keinen Ton beim Pusten: Lippe an den Rand, flach blasen, sonst Trinkhalm oder Löffelrolle. „Hoch“ wird für „laut“ gebraucht: dieselbe Flasche leise und laut anschlagen und die Hand auf gleicher Höhe halten. Zwei Gruppen stören sich beim Stimmen: eine pausiert, während die andere hört.",
+   "momente": "Beim Ordnen: Vergleicht das Kind durch wiederholtes Anschlagen oder nur nach dem Wasserstand? Beim Festhalten: Sagt es, dass die Hand nur beim Schlagen etwas ändert? Im Exit-Ticket: Stehen beide Pfeilwörter richtig, und nennt jemand die Luft?"
+  }
  },
  "blaetter": []
 }

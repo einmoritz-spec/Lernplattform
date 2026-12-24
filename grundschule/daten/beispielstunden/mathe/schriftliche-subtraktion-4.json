@@ -1,0 +1,650 @@
+{
+ "thema": "mathe/schriftliche-subtraktion",
+ "titel": "Wer hat zuerst nichts mehr? Das Spiel mit der Wechselbank",
+ "kurz": "Die Kinder würfeln sich von 40 auf 0 und tauschen dabei an der Bank eine Zehnerstange gegen zehn Einer.",
+ "klasse": "2",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Beim Subtrahieren mit Zehnerübergang das Bündelungsprinzip am Material nutzen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "leitidee": "Zahl und Operation",
+   "quelle": {
+    "id": "th26-m-2",
+    "t": "das dezimale Stellenwertsystem verständig nutzen (Bündelungs- und Stellenwertprinzip, Funktion der Null)"
+   }
+  },
+  "amk": [
+   "Mit mathematischen Objekten und Werkzeugen arbeiten",
+   "Mathematisch argumentieren"
+  ],
+  "kinderziel": "Heute lerne ich, eine Zehnerstange zu tauschen, wenn die Einer nicht reichen.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit Zehnerstangen und Einerwürfeln",
+     "mass": "richtig",
+     "inhalt": "eine gewürfelte Zahl vom Bestand",
+     "op": "wegnehmen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "pk": [
+     "Mit mathematischen Objekten und Werkzeugen arbeiten"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "bei Zahlen bis 30 mit einem Würfel",
+     "erw": "bei Zahlen bis 100 mit zwei Würfeln"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an der Wechselbank",
+     "mass": "wertgleich",
+     "inhalt": "eine Zehnerstange gegen zehn Einer",
+     "op": "eintauschen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mit mathematischen Objekten und Werkzeugen arbeiten"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit Nachzählen der zehn Einer",
+     "erw": "und dabei die neue Zahl vorher nennen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "im Spielprotokoll",
+     "mass": "passend zum Zug",
+     "inhalt": "jeden Spielzug",
+     "op": "notieren"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mathematisch darstellen"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit den drei Zahlen nach dem Legen",
+     "erw": "mit dem Ergebnis vor dem Legen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Beispiel 41 − 6",
+     "mass": "mit eigenen Worten",
+     "inhalt": "",
+     "op": "begründen",
+     "nach": "warum vor dem Wegnehmen getauscht werden muss"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "pk": [
+     "Mathematisch argumentieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit dem Material und dem Satz „Ich habe nur … Einer“",
+     "erw": "ohne Material und an einem eigenen Beispiel"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "als Bankkind",
+     "mass": "aufmerksam",
+     "inhalt": "jeden Tausch der Mitspielenden",
+     "op": "prüfen"
+    },
+    "th": [
+     "sozial",
+     "selbst"
+    ],
+    "ab": "I",
+    "pk": [
+     "Mathematisch argumentieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "durch Nachzählen der zehn Einer",
+     "erw": "und auch die neue Zahl kontrollieren"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Kein Einer da",
+    "min": 9,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Vormachen",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Legt 4 Zehnerstangen auf den Tisch und sagt: „Ich habe 40. Ich würfle eine 4. Ich muss 4 wegnehmen.“\nWartet. „Hier liegt kein einziger Einer. Was nun?“\nLässt Vorschläge zeigen und tauscht dann an der Wechselbank eine Stange gegen 10 Einer.\nFragt: „Ist es jetzt mehr, weniger oder gleich viel? Prüft es.“\nSpielt einen zweiten Zug und erklärt die Rollen: zwei Spieler, ein Bankkind.",
+    "kinder": "Schauen auf die Stangen und sagen, dass 4 Einer fehlen.\nSchlagen vor: „Eine Stange kaputt machen“ oder „tauschen“.\nZählen die 10 Einer nach und sagen: „Gleich viel.“\nNehmen 4 Einer weg und sagen: „Jetzt sind es 36.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Zehnerstangen und Einerwürfel unter der Dokumentenkamera, 1 Würfel"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Spielregeln"
+     }
+    ],
+    "kommentar": "Die Not mit dem fehlenden Einer macht den Tausch nötig, bevor eine Regel gesagt wird. Das Nachzählen sichert, dass sich die Menge nicht ändert."
+   },
+   {
+    "phase": "Spiel an der Wechselbank",
+    "min": 20,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Lernspiel",
+     "Selbstkontrolle"
+    ],
+    "tz": [
+     1,
+     2,
+     3,
+     5
+    ],
+    "lehrer": "Teilt Dreiergruppen ein, gibt Material, Spielregeln und Protokoll aus: „Jeder Spieler beginnt mit 4 Stangen. Wer genau 0 erreicht, gewinnt.“\nZeigt den ersten Eintrag im Protokoll.\nGeht herum und fragt: „Wie viele Einer liegen da? Reicht das? Was holst du von der Bank?“\nGibt nach je 6 Minuten ein Zeichen: „Neue Runde, ein anderes Kind ist die Bank. Gewonnen hat, wer weniger übrig hat.“",
+    "kinder": "Würfeln, lesen die Zahl und nehmen die Einer weg.\nReichen die Einer nicht, legt das Kind eine Stange zur Bank und bekommt 10 Einer.\nTragen jeden Zug in das Protokoll ein und schreiben bei einem Tausch „ja“ dazu.\nDas Bankkind zählt die 10 Einer ab und prüft jeden Tausch.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "je Gruppe 2 Spielmatten, 10 Zehnerstangen und 30 Einerwürfel, 1 Würfel"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Spielregeln"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Die Handlung am Material wird in jedem Zug sofort aufgeschrieben. Das Bankkind sorgt dafür, dass richtig getauscht wird.",
+    "auftrag": [
+     "20 Minuten",
+     "Würfle, nimm weg und tausche, wenn die Einer nicht reichen.",
+     "Zu dritt: zwei spielen, ein Kind ist die Bank",
+     "Spielregeln, Bankkind, Lehrkraft",
+     "Fertig, wenn ein Kind genau 0 hat oder das Zeichen ertönt.",
+     "Die Bank zählt jeden Tausch nach.",
+     "Spiel „Wechselbank“ mit Protokoll"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Beginnt mit 3 Zehnerstangen (30), würfelt mit einem Würfel und legt nach jedem Zug die neue Zahl."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Beginnt mit 10 Stangen (100) und würfelt mit zwei Würfeln. Ab 10 Augen nimmt das Kind zuerst eine ganze Stange, dann die restlichen Einer. Unter 13 würfelt es nur noch mit einem Würfel. Es sagt das Ergebnis vor dem Legen."
+     }
+    ]
+   },
+   {
+    "phase": "Woran sehe ich es vorher?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Unterrichtsgespräch",
+     "Think-Pair-Share"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Schreibt 46 − 5 und 46 − 8 an: „Bei welcher muss man tauschen? Woran sieht man das, bevor man würfelt?“\nLässt zu zweit kurz sprechen.\nZeigt dann die Aufgabe 41 − 6 mit der Antwort „45“: „Mia rechnet 6 minus 1 und schreibt 45. Was sagst du ihr?“\nLegt 41 mit Material vor, lässt ein Kind tauschen.",
+    "kinder": "Vergleichen die Einer: 6 Einer reichen für 5, aber nicht für 8.\nErklären: „41 hat nur 1 Einer. 6 kann man nicht wegnehmen. Erst eine Stange tauschen.“\nLegen nach: 41 wird zu 3 Stangen und 11 Einern, dann bleiben 35.\nSchreiben ihre Antwort auf das Protokollblatt.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "Material für 41"
+     }
+    ],
+    "kommentar": "Der Blick auf die Einer vor dem Rechnen ist die Regel, die das Tauschen ankündigt. Der Fehler „6 minus 1“ wird am Material widerlegt.",
+    "auftrag": [
+     "8 Minuten",
+     "Erkläre, woran man sieht, dass getauscht werden muss.",
+     "Erst zu zweit, dann alle",
+     "Material zum Nachlegen",
+     "Fertig, wenn du einen Satz über die Einer gesagt oder geschrieben hast.",
+     "Mit dem Material prüfen",
+     "Aufgaben 3 und 4 auf dem Protokollblatt"
+    ]
+   },
+   {
+    "phase": "Reflexion: Gleich viel, anders gelegt",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Daumenprobe"
+    ],
+    "tz": [
+     2,
+     4
+    ],
+    "lehrer": "Legt 3 Stangen und 12 Einer: „Wie viel ist das? Wie sah es vorher aus?“\nFragt: „Was bleibt beim Tauschen gleich? Was ändert sich?“\nLässt 53 − 7 im Kopf überlegen: „Daumen hoch, wenn man tauschen muss.“\nBlitzlicht: „Beim Tauschen achte ich darauf, …“",
+    "kinder": "Sagen: „42. Vorher waren es 4 Stangen und 2 Einer.“\nAntworten: „Die Menge bleibt, die Stücke sind anders.“\nZeigen den Daumen hoch, weil 3 Einer nicht für 7 reichen.\nSagen ihr Blitzlicht.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Zehnerstangen und Einer"
+     }
+    ],
+    "kommentar": "Die Frage rückwärts von den 12 Einern aus zeigt den Tausch als etwas, das sich umkehren lässt. Die Menge bleibt dabei erhalten."
+   }
+  ],
+  "material": "Je Gruppe (8 Dreiergruppen): 2 Spielmatten mit den Feldern „Zehner“ und „Einer“, 10 Zehnerstangen und 30 Einerwürfel, 1 Würfel\nErweitert-Gruppen: zusätzlich 10 Zehnerstangen und 1 Würfel\nDokumentenkamera oder ein Tisch in der Mitte, Timer",
+  "notizen": "Plan B\n– Ohne Zehnersystem-Material: Streifen und Kästchen aus Karopapier.\n– Zeit knapp: nur zwei Spielrunden, die dritte Bank ist in der nächsten Stunde dran.\n– Frühe Gruppen spielen rückwärts von 0 bis 40: dazulegen und zehn Einer in eine Stange tauschen.\nErwartete Ergebnisse\n– 46 − 5 ohne Tausch, 46 − 8 mit Tausch, 41 − 6 = 35.\nOrganisation\n– Untereinander wird noch nicht geschrieben.",
+  "sachanalyse": "Tauschen beim Abziehen\n– Beim Entbündeln wird die Vorstellung vom Wegnehmen genutzt, Stelle für Stelle [[pkbbi2 4]]\n– Reichen die Einheiten nicht, wird eine Einheit der nächsthöheren Stelle in zehn kleinere getauscht [[pkbbi2 4]]\n– Die Aufgabe selbst bleibt dabei unverändert [[pkbbi2 4]]\n– In der Erprobung nutzten die Kinder am häufigsten die Namen „Wechseltrick“ oder „Eintausch-Trick“ [[pkbbi2 4]]\nMaterial und Verstehen\n– Zum Tauschen eignen sich Zehner-System-Blöcke und die Darstellung mit Strichen und Punkten [[pkbbi2 4–5]]\n– Die Rechnung mit Würfelmaterial nachzulegen macht den Übertrag sichtbar [[pkbmsk7b 145]]\n– Schriftliche Verfahren beruhen auf Stellenwert und Bündeln [[pkbsr 2]]\nTypischer Fehler\n– Manche rechnen immer die größere minus die kleinere Ziffer, auch wenn oben die kleinere steht [[pkbmsk7b 147]]",
+  "lernvoraussetzungen": "Die Kinder kennen Zehnerstangen und Einerwürfel, können Zahlen bis 100 damit legen und Minusaufgaben ohne Zehnerübergang lösen.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Zahlen bis 100 mit Stangen und Würfeln legen",
+     "kb": "sach",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "eine Zahl in einer Tabelle an die richtige Stelle schreiben",
+     "kb": "methode",
+     "tz": [
+      3
+     ]
+    },
+    {
+     "t": "Rollen in der Gruppe einhalten",
+     "kb": "selbst",
+     "tz": [
+      5
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Bei zu wenig Einern wird einfach andersherum abgezogen.",
+     "b": [
+      "pkbmsk7b",
+      "147"
+     ]
+    },
+    {
+     "t": "Nach dem Tauschen sind es mehr als vorher, weil mehr Teile daliegen."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Kleiner Zahlenraum und legen nach jedem Zug für die Basisgruppen",
+     "art": "diff"
+    },
+    {
+     "t": "Großer Zahlenraum und Vorhersage für starke Gruppen",
+     "art": "diff"
+    },
+    {
+     "t": "„Tauschen“, „Stange“ und „Einer“ mit dem Material sprechen",
+     "art": "sprache"
+    },
+    {
+     "t": "Material vorher in Schalen abzählen",
+     "art": "material"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "8 Schalen mit 10 Zehnerstangen, 30 Einerwürfeln und 1 Würfel abzählen, für die Erweitert-Gruppen 10 Stangen und 1 Würfel zusätzlich",
+    "tage": 1
+   },
+   {
+    "t": "16 Spielmatten mit den Feldern „Zehner“ und „Einer“ zeichnen, Spielregeln schneiden, das Protokoll je Kind kopieren",
+    "tage": 1
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Spielregeln",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 8,
+    "liste": [
+     {
+      "v": "Würfle. Nimm so viele Einer weg. Reichen sie nicht, tausche an der Bank 1 Stange gegen 10 Einer.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Hast du weniger, als du würfelst, setzt du aus. Wer genau 0 hat, gewinnt.",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   }
+  ],
+  "ziele": [
+   "Der Schüler kann mit Zehnerstangen und Einerwürfeln richtig eine gewürfelte Zahl vom Bestand wegnehmen.",
+   "Der Schüler kann an der Wechselbank wertgleich eine Zehnerstange gegen zehn Einer eintauschen.",
+   "Der Schüler kann im Spielprotokoll passend zum Zug jeden Spielzug notieren.",
+   "Der Schüler kann am Beispiel 41 − 6 mit eigenen Worten begründen, warum vor dem Wegnehmen getauscht werden muss.",
+   "Der Schüler kann als Bankkind aufmerksam jeden Tausch der Mitspielenden prüfen."
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Drei Gesichter einer Zahl",
+   "min": 6,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Erkunden"
+   ],
+   "tz": [
+    2,
+    4
+   ],
+   "lehrer": "Legt 5 Stangen und 2 Einer: „Legt 52 noch auf zwei andere Arten. Ihr dürft nur an der Bank tauschen.“\nFragt: „Mit welcher Legung kannst du 8 wegnehmen, ohne noch einmal zu tauschen?“",
+   "kinder": "Tauschen eine Stange und legen 4 Stangen und 12 Einer, dann 3 Stangen und 22 Einer.\nZeigen: Bei 4 Stangen und 12 Einern kann man 8 sofort wegnehmen.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "je Paar Stangen und Einer aus dem Spiel"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn die Frage nach dem Tauschen früh geklärt ist. Die Kinder sehen, dass eine Zahl verschieden gebündelt sein kann und dass man die Legung passend zur Aufgabe wählt."
+  },
+  "dida": {
+   "exemplar": "Die Wechselbank zeigt den Kern jedes Übertrags beim Abziehen: Eine größere Einheit wird gegen zehn kleinere getauscht, die Menge bleibt. Was hier mit Stange und Würfel geschieht, gilt genauso für Hunderter, Tausender und für Geld.",
+   "gegenwart": "Zweitklässler kennen das Wechseln vom Bezahlen: Ein Zehn-Euro-Schein ist so viel wie zehn Ein-Euro-Münzen. Beim Rechnen stoßen sie auf Aufgaben wie 46 − 8, bei denen die Einer scheinbar nicht reichen.",
+   "zukunft": "Das Tauschen wird beim halbschriftlichen Rechnen und später beim schriftlichen Subtrahieren wieder gebraucht. Wer erlebt hat, dass die Zahl gleich bleibt, kann eine durchgestrichene Ziffer in Klasse 3 oder 4 deuten.",
+   "struktur": "Zehner und Einer hängen durch das Bündeln zusammen. Wegnehmen lässt sich nur, was einzeln daliegt. Reichen die Einer nicht, ändert der Tausch die Stücke, nicht den Wert, und erst danach wird abgezogen.",
+   "zugang": "Vier Stangen liegen da, und kein einziger Einer, obwohl 4 wegmüssen. Diese Lage lässt sich nicht wegreden. Im Spiel kehrt sie immer wieder, sodass jedes Kind den Tausch oft selbst ausführt und dabei ein Ziel hat.",
+   "reduktion": "Gespielt wird nur mit Zehnern und Einern, abgezogen werden meist einstellige Zahlen. Die schriftliche Form bleibt weg. Dass man bei zu großem Wurf aussetzt, ist eine Spielregel und keine Rechenregel.",
+   "methodik": "Das Vormachen zeigt nur einen Tausch, dann handeln alle. Ein Kind als Bank macht den Tausch zu einem sichtbaren Geschäft, das geprüft wird, statt nebenbei zu passieren. Das Protokoll folgt jedem Zug, damit Handlung und Zahlen zusammenbleiben.",
+   "diff": "Alle legen, tauschen und schreiben auf. Basis spielt ab 30 mit einem Würfel und legt jede neue Zahl. Erweitert spielt ab 100 mit zwei Würfeln und sagt das Ergebnis vorher. Wer beim Vormachen die zehn Einer nicht als eine Stange deutet, beginnt in der Basisgruppe.",
+   "schwierig": "Ein Kind nimmt eine Stange weg und legt nichts zurück: Die Bank gibt erst Einer, wenn die Stange bei ihr liegt. Kinder zählen nach dem Tausch von vorn und verlieren den Stand: Stangen und Einer getrennt auf die Matte legen. Spalte „Ich hatte“ wird nicht weitergeführt: letzte Zahl mit dem Finger nach unten ziehen lassen."
+  }
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Spielprotokoll Wechselbank",
+   "s": {
+    "titel": "Spiel mit der Wechselbank",
+    "groesse": 15,
+    "lin": "2",
+    "klasse": "2"
+   },
+   "bs": [
+    {
+     "zellen": [
+      [
+       "Ich hatte",
+       "minus",
+       "Ich habe noch",
+       "Tausch?"
+      ],
+      [
+       "40",
+       "4",
+       "36",
+       "ja"
+      ],
+      [
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       ""
+      ]
+     ],
+     "zl": 14,
+     "sp": 4,
+     "kopf": true,
+     "zh": 9,
+     "align": "mitte",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "anw": "Runde 1: Schreibe jeden Zug auf. Die erste Zeile ist ein Beispiel."
+    },
+    {
+     "typ": "umbruch"
+    },
+    {
+     "zellen": [
+      [
+       "Ich hatte",
+       "minus",
+       "Ich habe noch",
+       "Tausch?"
+      ],
+      [
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       ""
+      ]
+     ],
+     "zl": 13,
+     "sp": 4,
+     "kopf": true,
+     "zh": 9,
+     "align": "mitte",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "anw": "Runde 2"
+    },
+    {
+     "anw": "Woran siehst du vorher, ob du zur Bank musst?",
+     "loesung": "Ich schaue auf die Einer. Habe ich weniger Einer, als ich wegnehmen muss, dann tausche ich.",
+     "niveau": 0,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "41 − 6: Mia rechnet 6 minus 1 und schreibt 45. Was sagst du ihr?",
+     "loesung": "Du hast nur 1 Einer. Tausche eine Stange. 11 minus 6 sind 5. Also 35.",
+     "niveau": 0,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

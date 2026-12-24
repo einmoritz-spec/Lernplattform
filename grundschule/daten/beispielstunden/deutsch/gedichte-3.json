@@ -1,0 +1,510 @@
+{
+ "thema": "deutsch/gedichte",
+ "titel": "Ene mene miste: Wen trifft der letzte Schlag?",
+ "kurz": "Die Kinder zählen im Takt ab, finden heraus, warum der Finger genau beim letzten Reimwort landet, und erfinden ein neues Ende.",
+ "klasse": "1",
+ "dauer": 45,
+ "funktion": "Einführung",
+ "plan": {
+  "grobziel": "Abzählverse auswendig im Takt sprechen und im Spiel anwenden",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "kb": "Sich mit Texten und anderen Medien auseinandersetzen",
+   "quelle": {
+    "id": "th26-d-praesentieren",
+    "t": "einen selbst gewählten, altersgerechten Text nach Vorbereitung auswendig vortragen (z. B. Reim, Gedicht, Dialog)"
+   }
+  },
+  "grobziel2": "Den Rhythmus gesprochener Verse hörend wahrnehmen und mit dem Körper wiedergeben",
+  "grobMeta2": {
+   "th": [
+    "sach"
+   ],
+   "kb": "Zuhören",
+   "quelle": {
+    "id": "th26-d-5",
+    "t": "Sprachrhythmen wahrnehmen, aufnehmen und wiedergeben (z. B. in Versen, Reimen, Liedern, Sprechgesängen)"
+   }
+  },
+  "kinderziel": "Heute zähle ich mit einem Vers ab und finde heraus, warum er genau bei einem Kind aufhört.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Sprechen der Verse mit Klatschen auf die Schenkel",
+     "mass": "gleichmäßig",
+     "inhalt": "den Takt",
+     "op": "wiedergeben"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "kb": "Zuhören",
+    "diff": {
+     "an": true,
+     "basis": "mit Klatschen und den Reimwörtern am Zeilenende",
+     "erw": "als Vorsprecherin oder Vorsprecher für den ganzen Sitzkreis"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "im Sechserkreis beim Abzählen",
+     "mass": "ohne zu hasten",
+     "inhalt": "je Schlag auf genau ein Kind",
+     "op": "zeigen"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "II",
+    "kb": "Sprechen",
+    "diff": {
+     "an": true,
+     "basis": "mit dem kurzen Vers und der Hand eines Partnerkindes als Hilfe",
+     "erw": "allein mit einer Vorhersage, bei welchem Kind der Vers enden wird"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "nach dem Ausprobieren von Hetzen, Schleichen und Holpern",
+     "mass": "mit eigenen Worten",
+     "inhalt": "",
+     "op": "beschreiben",
+     "nach": "wann der Finger beim letzten Wort ankommt"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "kb": "Zuhören",
+    "diff": {
+     "an": true,
+     "basis": "an einem vorgemachten Beispiel mit „passt“ oder „passt nicht“",
+     "erw": "mit einer Begründung, die Schlag, Wort und Finger nennt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "für ein neues Versende",
+     "mass": "passend zum Reim",
+     "inhalt": "ein Reimwort",
+     "op": "vorschlagen"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "II",
+    "kb": "Sich mit Texten und anderen Medien auseinandersetzen",
+    "diff": {
+     "an": true,
+     "basis": "durch Wählen zwischen zwei vorgesprochenen Wörtern",
+     "erw": "mit einer eigenen ganzen letzten Zeile, die im Takt bleibt"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Einer bekommt den Ball",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Vormachen"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Hält einen weichen Ball hoch und wartet: „Nur ein Kind darf ihn jetzt werfen. Wie finden wir das gerecht heraus?“\nSammelt zwei, drei Vorschläge und sagt: „Kinder machen das schon sehr lange mit einem Vers.“\nSpricht „Ich und du, Müllers Kuh“ ruhig und zeigt bei jedem Schlag auf das nächste Kind. Das getroffene Kind wirft den Ball zurück.\nSpricht den Vers Zeile für Zeile vor und klatscht auf die Schenkel. Wiederholt ihn dreimal.\nNennt das Ziel: „Heute zählt ihr selbst ab und findet heraus, warum der Vers genau bei einem Kind aufhört.“",
+    "kinder": "Schlagen vor: „Du sollst es sein“, „Die Jüngste“, „Schnick schnack“, „Ein Spruch“.\nSchauen dem Finger nach. Das getroffene Kind wirft den Ball.\nSprechen Zeile für Zeile nach und klatschen mit.\nSagen am Ende den ganzen Vers gemeinsam.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 weicher Ball"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Verse und Schläge"
+     }
+    ],
+    "kommentar": "Ein echtes Problem macht den Vers nötig. Das Klatschen liegt auf den betonten Silben und legt den Takt in den Körper, bevor gezeigt wird.",
+    "kommentarAp": "Alle sind sofort beteiligt, niemand muss allein sprechen. Der Ball sorgt für Spannung, ohne dass jemand verliert."
+   },
+   {
+    "phase": "Abzählen im Sechserkreis",
+    "min": 10,
+    "soz": [
+     "ga"
+    ],
+    "ort": "im Schulhaus",
+    "methoden": [
+     "Lernspiel"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Bildet vier Sechserkreise in der Aula oder im Klassenraum mit beiseitegestellten Tischen. Gibt jedem Kreis einen Zählstein.\nMacht in einem Kreis vor: „Wer den Stein hat, zählt. Er fängt bei sich an. Ein Schlag, ein Kind. Wer getroffen wird, hüpft einmal. Dann wandert der Stein ein Kind nach links.“\nZeigt die Auftragskarten: sprechen, zeigen, hüpfen, Stein weitergeben.\nGeht von Kreis zu Kreis, klatscht den Takt leise mit und fragt: „Hat jeder Schlag nur ein Kind bekommen?“",
+    "kinder": "Stellen sich im Kreis auf. Das Kind mit dem Stein spricht „Ich und du …“ und zeigt bei jedem Schlag auf das nächste Kind, angefangen bei sich.\nDas getroffene Kind hüpft. Der Stein wandert nach links, bis alle sechs einmal gezählt haben.\nSprechen leise mit, auch wenn sie nicht zählen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "4 Zählsteine"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Auftragskarten für den Kreis"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Verse und Schläge"
+     }
+    ],
+    "kommentar": "Hier wird die Zuordnung Schlag zu Kind handelnd geübt. Der wandernde Stein gibt jedem Kind genau eine Zählrunde.",
+    "kommentarAp": "Kleine Kreise verkürzen das Warten. Weil niemand ausscheidet, muss kein Kind zusehen.",
+    "auftrag": [
+     "10 Minuten",
+     "Zählt euch mit dem Vers ab.",
+     "Im Sechserkreis, der Zählstein wandert nach links",
+     "Partnerkind führt die Hand, Lehrkraft klatscht mit",
+     "Fertig, wenn alle sechs einmal gezählt haben.",
+     "Alle Kinder rufen „Stein war bei allen“",
+     "Abzählspiel „Ich und du“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Zählt mit „Ich und du“. Ein Partnerkind darf beim Zeigen leicht die Hand führen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Sagt vor dem Zählen leise ins Ohr des Nachbarkindes, wer am Ende hüpft, und prüft es."
+     }
+    ]
+   },
+   {
+    "phase": "Hetzen, schleichen, holpern",
+    "min": 10,
+    "soz": [
+     "kl",
+     "ga"
+    ],
+    "ort": "im Schulhaus",
+    "methoden": [
+     "Vormachen",
+     "Lernspiel"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Stellt den neuen Vers vor: „Ene, mene, miste“. Spricht ihn zweimal, die Klasse spricht als Echo nach.\nZählt selbst einmal absichtlich hastig und lässt den Finger hinterherlaufen: „Was ist passiert?“\nGibt jedem Kreis nacheinander drei Sprechkarten: hetzen, schleichen, holpern. „Probiert aus: Wann kommt der Finger beim Wort ‚weg‘ an?“\nRuft die Kreise nach vier Minuten zusammen und fragt: „Beim Schleichen war es langsam. Warum hat es trotzdem geklappt?“",
+    "kinder": "Sprechen als Echo und klatschen mit.\nRufen: „Du hast schneller geredet als gezeigt!“\nProbieren alle drei Sprechweisen aus. Zeigen bei „weg“ auf ein Kind und vergleichen.\nAntworten zum Beispiel: „Beim Schleichen kriegt jeder Schlag ein Kind. Beim Holpern zeigt man manchmal zweimal.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Sprechkarten: hetzen, schleichen, holpern"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Verse und Schläge"
+     },
+     {
+      "typ": "frei",
+      "name": "4 Zählsteine"
+     }
+    ],
+    "kommentar": "Die Störungen machen sichtbar, was vorher selbstverständlich lief: Nicht das Tempo zählt, sondern dass jeder Schlag genau ein Zeigen bekommt.",
+    "kommentarAp": "Das absichtliche Danebenmachen der Lehrkraft erlaubt Fehler. Das Albern beim Hetzen hat ein klares Ende durch die Zusammenkunft.",
+    "auftrag": [
+     "10 Minuten",
+     "Sprecht den Vers einmal gehetzt, einmal geschlichen, einmal holprig.",
+     "Im Sechserkreis",
+     "Sprechkarten, Lehrkraft",
+     "Fertig, wenn alle drei Arten ausprobiert sind.",
+     "Daumen hoch: Finger und „weg“ passten zusammen",
+     "Versuch „Wann klappt das Zählen?“"
+    ]
+   },
+   {
+    "phase": "Unser neues Ende",
+    "min": 9,
+    "soz": [
+     "pa",
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Brainstorming",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     4,
+     1
+    ],
+    "lehrer": "Spricht „Ene, mene, miste, es rappelt in der Kiste, ene, mene …“ und bricht ab.\nSagt: „Erfindet ein neues Ende. Es muss sich reimen und in den Takt passen.“ Macht ein Beispiel vor: „ene, mene, maus, und du bist raus“.\nLässt Partner flüstern und sammelt Vorschläge. Klatscht jeden Vorschlag mit: „Passt es zu den Schlägen?“\nLässt mit Handzeichen zwischen zwei Vorschlägen wählen und übt das neue Ende. Schreibt es mit Schlagpunkten an die Tafel.",
+    "kinder": "Hören, wo der Vers abbricht.\nFlüstern zu zweit Reimwörter, zum Beispiel „ene, mene, meins, und du bekommst eins“ oder „ene, mene, matz, such dir einen Platz“.\nKlatschen mit und sagen: „Das ist zu lang“ oder „Das passt.“\nStimmen ab und sprechen den neuen Vers im Chor.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Notfallvorschläge für das neue Ende"
+     },
+     {
+      "typ": "frei",
+      "name": "Tafel oder Plakat für das neue Ende"
+     }
+    ],
+    "kommentar": "Reimen und Takt müssen gleichzeitig stimmen. Das Mitklatschen ist der Prüfstein, den die Kinder selbst anwenden.",
+    "kommentarAp": "Jeder Vorschlag wird ernst genommen und ausprobiert. Die Wahl gehört der Klasse, so wird es ihr Vers.",
+    "auftrag": [
+     "9 Minuten",
+     "Erfindet ein neues Ende, das sich reimt.",
+     "Zu zweit, dann alle",
+     "Beispiel „maus, raus“, Mitklatschen",
+     "Fertig, wenn die Klasse ein Ende gewählt hat.",
+     "Alle sprechen den neuen Vers mit Klatschen",
+     "Neues Versende"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Wählt zwischen „Maus“ und „Matz“ und spricht das Reimwort laut mit."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Erfindet eine ganze letzte Zeile, klatscht sie selbst vor und zählt, ob sie in den Takt passt."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Warum landet der Finger dort?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Spricht den neuen Vers und zählt absichtlich einmal ein Kind doppelt. Die Klasse soll „Stopp“ rufen.\nFragt: „Was braucht man, damit der Finger beim letzten Wort bei einem Kind ankommt?“\nSchreibt als Bild an die Tafel: ein Schlag, ein Finger, ein Kind.\nLässt ein Kind den neuen Vers einmal für alle zählen.\nDaumenprobe: „Ich kann mit einem Vers gerecht abzählen.“",
+    "kinder": "Rufen „Stopp“ beim Doppelzeigen.\nSagen: „Immer nur ein Kind bei einem Schlag.“ „Nicht schneller reden als zeigen.“\nZählen gemeinsam leise mit, während ein Kind zählt.\nZeigen mit dem Daumen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Tafel mit dem Bild: Schlag, Finger, Kind"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Verse und Schläge"
+     }
+    ],
+    "kommentar": "Die Regel wird in eigenen Worten gefasst und sofort noch einmal erprobt. So hängt sie am Tun.",
+    "kommentarAp": "Am Ende hat die Klasse ihren eigenen Vers. Das Daumenzeichen zeigt, wer beim nächsten Mal Hilfe braucht."
+   }
+  ],
+  "material": "1 weicher Ball, 4 Zählsteine (ein Stein je Sechserkreis), Tafel oder Plakat\nFür die Reserve: 12 Becher mit je 11 Muggelsteinen (ein Becher je Paar)\nRaum: Platz für vier Kreise, Aula oder Klassenraum mit beiseitegeschobenen Tischen",
+  "notizen": "Plan B\n– Kein Platz für Kreise: an vier Gruppentischen sitzend abzählen, sonst alles gleich.\n– Keine 24 Kinder: Kreise zu fünft oder sechst. Die Vorhersage „gegenüber“ gilt nur bei sechs.\nErwartete Ergebnisse\n– „Ich und du“ hat 8 Schläge, „Ene, mene, miste“ hat 10 Schläge.\n– Im Sechserkreis trifft „Ich und du“ das zweite Kind, „Ene, mene, miste“ das Kind gegenüber.\nOrganisation\n– Nach links wandert immer der Stein, nicht das getroffene Kind. So zählen alle.",
+  "sachanalyse": "Sprachspiel und Klang\n– Abzählreime mit Klängen ohne Sinn zählen zu den Sprachspielen, die mit Lauten und Klang spielen [[reger00 90–98]]\n– Sprachspiele weichen vom gewohnten Sprachgebrauch ab, folgen aber Regeln, und wer sie durchschaut, spielt mit [[reger00 80–81]]\n– Kinder, die erst in die Sprachregeln hineinwachsen, sind für solche Abweichungen besonders offen [[reger00 80–81]]\nReim und Rhythmus\n– Ein Reim ist gleicher Klang ab dem letzten betonten Vokal [[dudlyr]]\n– Rhythmus ist meist ein regelmäßiger Wechsel betonter und unbetonter Silben [[lhrhy]]\n– Beim Paarreim folgt das Reimschema aabb [[kjmrei]]\nZuhören und Behalten\n– Das Spiel mit Klang unterstützt die phonologische Bewusstheit, die für das Lesenlernen wichtig ist, und erweitert den Wortschatz [[ajum21 4]]\n– Schon Fingerspiele und Lieder machen Säuglinge mit Melodie und Rhythmus der Sprache bekannt [[ajum21 4]]\n– Kinder können kurze Verse auswendig vortragen und szenisch gestalten [[kmkdp22 19]]",
+  "lernvoraussetzungen": "Die Kinder können einen kurzen Satz nachsprechen und auf die Schenkel klatschen. Viele kennen Abzählverse vom Pausenhof. Lesen ist nicht nötig.",
+  "lv": {
+   "vw": [
+    {
+     "t": "kurze Verszeilen nachsprechen",
+     "kb": "sach",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "im Kreis stehen und auf ein Kind zeigen, ohne es anzutippen",
+     "kb": "selbst",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "Wörter hören, die gleich klingen",
+     "kb": "sach",
+     "tz": [
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Manche Kinder zeigen je Wort statt je Schlag und kommen beim Zählen durcheinander."
+    },
+    {
+     "t": "Manche meinen, der Zählende könne durch die Wahl des Verses beliebig jemanden treffen."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Partnerkind führt die Hand beim Zeigen",
+     "art": "diff"
+    },
+    {
+     "t": "Vorhersage und eigene Schlusszeile für sichere Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Verse langsam vorsprechen und als Echo wiederholen, besonders für Kinder, die Deutsch neu lernen",
+     "art": "sprache"
+    },
+    {
+     "t": "Vier Kreise vorher räumlich festlegen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Beide Verse laut mit Schlägen üben und bei jedem Schlag auf eine Person zeigen",
+    "tage": 1
+   },
+   {
+    "t": "Raum klären: Platz für vier Sechserkreise",
+    "tage": 1
+   },
+   {
+    "t": "Auftragskarten und Sprechkarten drucken und schneiden",
+    "tage": 1
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Verse und Schläge",
+    "art": "text",
+    "text": "Jeder Großbuchstaben-Teil ist ein Schlag. Beim Schlag klatschen und beim Abzählen auf ein Kind zeigen.\n\nICH und DU,\nMÜLlers KUH,\nMÜLlers Esel,\nDER bist DU.\n(8 Schläge: ICH, DU, MÜL, KUH, MÜL, E, DER, DU)\n\nENe, MEne, MISte,\nes RAPpelt in der KISte,\nENe, MEne, MECK,\nund DU bist WEG.\n(10 Schläge: E, Me, Mis, rap, Kis, E, Me, meck, du, weg)\n\nTafelbild: unter jede Zeile je Schlag ein dicker Punkt. Darunter: ein Schlag, ein Finger, ein Kind."
+   },
+   {
+    "id": "k2",
+    "name": "Auftragskarten für den Kreis",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 4,
+    "liste": [
+     {
+      "v": "Vers sprechen",
+      "r": "",
+      "bild": "zeichen:sprechen"
+     },
+     {
+      "v": "Ein Schlag, ein Kind zeigen",
+      "r": "",
+      "bild": "zeichen:kreis"
+     },
+     {
+      "v": "Getroffen? Hüpfen",
+      "r": "",
+      "bild": "zeichen:bewegen"
+     },
+     {
+      "v": "Stein nach links",
+      "r": "",
+      "bild": "zeichen:tauschen"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Sprechkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 4,
+    "liste": [
+     {
+      "v": "hetzen",
+      "r": "",
+      "bild": "zeichen:wind"
+     },
+     {
+      "v": "schleichen",
+      "r": "",
+      "bild": "zeichen:leise"
+     },
+     {
+      "v": "holpern",
+      "r": "",
+      "bild": "zeichen:stein"
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Notfallvorschläge",
+    "art": "text",
+    "text": "Nur vorsprechen, wenn die Klasse nicht weiterkommt:\n„ENe, MEne, MAUS, und DU bist RAUS.“\n„ENe, MEne, MATZ, SUCH dir Einen PLATZ.“ (ein Schlag mehr: Der Vers trifft im Sechserkreis dann ein anderes Kind.)\n„ENe, MEne, MORGEN, LASS die SORGen.“ Erst klatschen, ob es passt."
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Für jeden Schlag ein Stein",
+   "min": 5,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Lernspiel"
+   ],
+   "tz": [
+    1,
+    2
+   ],
+   "lehrer": "Gibt jedem Paar einen Becher mit 11 Muggelsteinen: „Ein Kind spricht ‚Ene, mene, miste‘, das andere legt bei jedem Schlag einen Stein in eine Reihe. Wie viele sind es?“\nLässt tauschen und danach den Klassenvers legen: „Ist er länger oder kürzer?“",
+   "kinder": "Legen beim Sprechen Stein für Stein, zählen die Reihe und vergleichen beide Verse.\nSagen: „Es sind zehn Steine. Unser Vers hat so viele.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "je Paar 11 Muggelsteine"
+    }
+   ],
+   "kommentar": "Die Steine machen die Schläge sichtbar und zählbar. Lohnt sich, wenn das neue Ende schnell gefunden ist. Ohne die Reserve ist das Stundenziel erreicht."
+  },
+  "dida": {
+   "exemplar": "Die beiden Abzählverse stehen für alle gesprochenen Texte, die durch ihren Takt zusammengehalten werden, vom Seilspringreim bis zum Zungenbrecher. Wer hier erfährt, dass Silben, Schläge und Bewegung zusammengehören, kann jeden neuen Vers auf dieselbe Weise angehen.",
+   "gegenwart": "Sechsjährige müssen auf dem Hof ständig entscheiden, wer fängt, wer anfängt oder wer den Ball bekommt. Ein Vers, der das ohne Streit regelt, ist unmittelbar brauchbar. Manche kennen solche Sprüche schon und dürfen sie beim Einstieg nennen.",
+   "zukunft": "Das Hören des Takts trägt später das Silbenschwingen beim Rechtschreiben und das betonte Vortragen von Gedichten. Auch das Reimen mit eigenem Wort ist ein erster Schritt zum eigenen Schreiben von Versen.",
+   "struktur": "Drei Dinge müssen zusammenpassen: die betonte Silbe, die Bewegung und das gezählte Kind. Der Versanfang, die Zahl der Schläge und die Größe des Kreises legen fest, wer am Ende getroffen wird. Gerät eines durcheinander, stimmt das Ende nicht mehr.",
+   "zugang": "Der Ball, den nur ein Kind bekommen soll, macht eine Frage nach Gerechtigkeit auf. Der Körper liefert die Antwort: Wer klatscht und zeigt, spürt den Takt, bevor er ihn benennen kann. Das Danebenzählen der Lehrkraft macht ihn zum Thema.",
+   "reduktion": "Ausgewählt ist nur der Takt als gleichmäßige Folge betonter Silben. Fachwörter wie Vers, Hebung oder Versmaß bleiben weg, auch der Reim wird nur hörend genutzt. Dass es in Versen mit anderem Takt Abweichungen gibt, wird nicht thematisiert, für diese zwei Sprüche stimmt die Regel Schlag gleich Zeigen.",
+   "methodik": "Erst im Sitzkreis gemeinsam, dann in kleinen Kreisen selbst, dann mit absichtlicher Störung, schließlich das eigene Ende. Die Störung kommt erst, wenn das Zählen sicher ist, sonst wäre sie nicht unterscheidbar. Der wandernde Stein ersetzt die Regel „wer getroffen wird, zählt“, weil im Sechserkreis sonst nur zwei Kinder abwechselnd zählen würden.",
+   "diff": "Alle sprechen, klatschen und zählen. Basis darf sich beim Zeigen führen lassen und wählt beim Versende zwischen zwei Wörtern. Erweitert sagt vor dem Zählen das getroffene Kind voraus und erfindet eine ganze Zeile. Entschieden wird beim ersten Kreisbesuch: Wer beim zweiten Vers noch Schlag und Kind vermischt, bekommt die führende Hand.",
+   "schwierig": "Kinder zeigen je Wort statt je Schlag: den Vers langsam mit Klatschen wiederholen und die Hand auf die Schenkel legen. Ein Kreis lacht beim Hetzen weg: kurz stoppen, ein Kind zählt vor, die anderen prüfen. Beim Erfinden fallen Vorschläge ohne Reim: beide Wörter nebeneinander laut sprechen lassen."
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können beim Sprechen der Verse mit Klatschen auf die Schenkel gleichmäßig den Takt wiedergeben.",
+   "Die Schülerinnen und Schüler können im Sechserkreis beim Abzählen ohne zu hasten je Schlag auf genau ein Kind zeigen.",
+   "Die Schülerinnen und Schüler können nach dem Ausprobieren von Hetzen, Schleichen und Holpern mit eigenen Worten beschreiben, wann der Finger beim letzten Wort ankommt.",
+   "Die Schülerinnen und Schüler können für ein neues Versende passend zum Reim ein Reimwort vorschlagen."
+  ]
+ },
+ "blaetter": []
+}

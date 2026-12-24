@@ -1,0 +1,661 @@
+{
+ "thema": "deutsch/anlaute",
+ "titel": "Schtern? Stern! Was das Ohr anders hört als der Stift",
+ "kurz": "Die Kinder forschen mit Spiegel und Bildkarten, warum man am Anfang „scht“ hört und „St“ schreibt, und bauen Zungenbrecher.",
+ "klasse": "2",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Gesprochene und geschriebene Wörter vergleichen und dabei die Schreibbesonderheit Sp und St am Wortanfang entdecken",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "kb": "Sprache und Sprachgebrauch untersuchen",
+   "quelle": {
+    "id": "th26-d-betrachten",
+    "t": "gesprochene und geschriebene Sprache miteinander vergleichen und davon ausgehend Schreibbesonderheiten entdecken"
+   }
+  },
+  "grobziel2": "Anfangslaute von Wörtern genau anhören, vergleichen und Wörter mit gleichem Anfang sammeln",
+  "grobMeta2": {
+   "th": [
+    "sach"
+   ],
+   "kb": "Zuhören",
+   "quelle": {
+    "id": "th26-d-5",
+    "t": "Wörter mit gleichen Lauten sammeln"
+   }
+  },
+  "kinderziel": "Heute finden wir heraus, warum wir am Anfang „scht“ hören und „St“ schreiben.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Sprechen vor dem Handspiegel",
+     "mass": "deutlich",
+     "inhalt": "den gleichen Anfang von Schal, Stein und Spinne",
+     "op": "beschreiben"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "I",
+    "kb": "Zuhören",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Meine Lippen sind …“",
+     "erw": "mit einem Vergleich zum Anfang von Sofa oder Nest"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit zwölf Bildkarten und der Wortseite zur Kontrolle",
+     "mass": "richtig",
+     "inhalt": "Wörter nach der Schreibung Sch, Sp oder St",
+     "op": "ordnen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "kb": "Sprache und Sprachgebrauch untersuchen",
+    "diff": {
+     "an": true,
+     "basis": "mit den Buchstabenkarten „Sch“, „Sp“ und „St“, die vor dem Umdrehen auf das Bild gelegt werden",
+     "erw": "mit vier Profikarten, bei denen st oder sp nicht am Anfang steht"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "in der Vierergruppe",
+     "mass": "vollständig",
+     "inhalt": "in einem eigenen Zungenbrecher jedes Sp und St am Wortanfang rot",
+     "op": "markieren"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "II",
+    "kb": "Sprache und Sprachgebrauch untersuchen",
+    "diff": {
+     "an": true,
+     "basis": "mit einem Satzteil, den das Kind vom Wortspeicher abschreibt",
+     "erw": "mit einem zweiten Satzteil, der mit „und“ angehängt wird und ein weiteres Sp- oder St-Wort enthält"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "an einem neuen Wort",
+     "mass": "mit eigenen Worten",
+     "inhalt": "",
+     "op": "erklären",
+     "nach": "warum man anders schreibt, als man es am Anfang hört"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "III",
+    "kb": "Sprache und Sprachgebrauch untersuchen",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satz „Ich höre …, ich schreibe …“",
+     "erw": "mit dem Gegenbeispiel Nest, in dem man st so hört, wie man es schreibt"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Schtein oder Stein?",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Legt einen Stein in die Mitte und wartet.\nSagt: „Diktiert mir das Wort, Laut für Laut.“ Schreibt genau das an, was gerufen wird: „Schtein“.\nDreht danach die Wortkarte „Stein“ um und hängt sie daneben. Fragt: „Ich habe genau geschrieben, was ihr gesagt habt. Was ist im Buch anders?“\nLässt vermuten: „Kennt ihr noch so ein Wort?“\nSchreibt die Forscherfrage an.",
+    "kinder": "Schauen und benennen: „Ein Stein!“\nDiktieren: „sch, t, ei, n“.\nVergleichen: „Da fehlt das ch!“, „So steht es aber im Buch.“\nVermuten und nennen Wörter, zum Beispiel „Stern“, „Spiel“.\nSprechen die Forscherfrage nach.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "ein Stein"
+     },
+     {
+      "typ": "frei",
+      "name": "Wortkarte „Stein“, Tafel"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Wortkarten für vorn"
+     }
+    ],
+    "kommentar": "Das Kind, das lautgetreu schreibt, macht hier alles richtig und landet trotzdem nicht bei der Schreibung im Buch. Der Widerspruch entsteht an einem Wort, das alle sehen und anfassen.",
+    "kommentarAp": "Die Lehrkraft schreibt selbst „falsch“. So muss sich kein Kind für seine Schreibung schämen."
+   },
+   {
+    "phase": "Spiegelforschen",
+    "min": 9,
+    "soz": [
+     "pa",
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Erkunden",
+     "Beobachten"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Gibt je Paar einen Handspiegel. Sagt: „Ein Kind spricht und schaut in den Spiegel, das andere schaut auf den Mund. Sagt ‚Schal‘, ‚Stein‘, ‚Spinne‘. Dann tauschen.“\nFragt: „Was machen eure Lippen am Anfang?“\nLässt „Sofa“ und „Nase“ dagegen sprechen.\nSchreibt die drei Wörter untereinander an und kreist den Anfang ein: Sch, St, Sp. Fragt: „Die Lippen machen dreimal dasselbe. Und die Buchstaben?“",
+    "kinder": "Sprechen und beobachten abwechselnd.\nBeschreiben: „Die Lippen gehen nach vorn“, „Sie werden rund.“\nMerken: Bei Sofa und Nase bleiben sie anders.\nStellen fest: „Bei Stein und Spinne steht kein sch da, nur ein S.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "12 Handspiegel"
+     },
+     {
+      "typ": "frei",
+      "name": "Tafel"
+     },
+     {
+      "typ": "karten",
+      "ref": "k7",
+      "name": "Tafelbild und Lösungen"
+     }
+    ],
+    "kommentar": "Die Mundstellung macht den gleichen Anfangslaut sichtbar. Damit ist belegt, dass die Kinder richtig gehört haben und der Unterschied allein in der Schreibung liegt.",
+    "kommentarAp": "Der Spiegel ist ein Forschergerät. Auch leise Kinder kommen zu zweit zum Sprechen.",
+    "auftrag": [
+     "9 Minuten",
+     "Sprecht in den Spiegel und schaut auf die Lippen.",
+     "Zu zweit",
+     "Spiegel, Wörter an der Tafel",
+     "Fertig, wenn jedes Kind alle drei Wörter einmal gesprochen hat.",
+     "Sag deinem Partnerkind, was deine Lippen machen.",
+     "Spiegelforschen"
+    ]
+   },
+   {
+    "phase": "Zwei Kreise: Sch oder nur S?",
+    "min": 10,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Selbstkontrolle"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Legt je Gruppe zwei Wollfadenkreise mit den Schildern „Ich schreibe Sch“ und „Ich schreibe Sp oder St“ und die Bildkarten mit dem Bild nach oben.\nMacht eine Karte vor: „Schaf. Ich höre sch. Ich vermute den Kreis Sch. Jetzt drehe ich um und prüfe.“\nSagt: „Der Reihe nach: Wort sprechen, Kreis wählen, umdrehen, prüfen.“\nGeht herum und fragt: „Was hörst du? Was liest du?“\nGibt schnellen Gruppen die vier Profikarten: „Hörst du hier auch sch?“",
+    "kinder": "Ziehen reihum eine Karte, sprechen das Wort und wählen einen Kreis.\nDrehen um, lesen und legen bei Bedarf in den anderen Kreis.\nAntworten: „Ich höre sch, aber da steht S.“\nProfis sprechen Nest, Ast, Wurst, Wespe und stellen fest: „Hier höre ich s, so wie es da steht.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Gruppe: 12 Bildkarten, 2 Wollfäden, 2 Kreisschilder, 3 Buchstabenkarten, 4 Profikarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Bildkarten: Wort auf die Rückseite"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Kreisschilder"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Buchstabenkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Profikarten"
+     }
+    ],
+    "kommentar": "Bei allen zwölf Karten hören die Kinder am Anfang dasselbe. Geraten hilft also nicht, sie müssen sich die Schreibung am Wort ansehen. Die Rückseite meldet sofort, ob die Vermutung stimmte.",
+    "kommentarAp": "Reihum ziehen sichert jedem Kind drei Karten. Umdrehen und selbst prüfen macht unabhängig vom Lob.",
+    "auftrag": [
+     "10 Minuten",
+     "Sortiert die Bilder in die zwei Kreise.",
+     "In der Vierergruppe, reihum",
+     "Wortseite der Karten, Buchstabenkarten",
+     "Fertig, wenn alle zwölf Karten liegen.",
+     "Umdrehen und lesen: Passt der Kreis?",
+     "Bildkarten sortieren"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Vor dem Umdrehen die Buchstabenkarte Sch, Sp oder St auf das Bild legen und dann erst vergleichen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Nach den zwölf Karten die vier Profikarten sprechen: Hörst du hier auch sch? Wo im Wort steht st oder sp?"
+     }
+    ]
+   },
+   {
+    "phase": "Unser Zungenbrecher",
+    "min": 11,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Schreiben",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Hängt den Wortspeicher auf und liest ihn vor.\nBaut ein Beispiel: „Sieben Spinnen spielen auf spitzen Steinen.“ Spricht es zweimal schnell. Zeigt den großen Anfang und den Punkt.\nVerteilt je Gruppe ein A3-Blatt und die Aufgaben: Wer, Was, Wo, Rotstift.\nFragt beim Herumgehen: „Zeig mir ein Wort, bei dem du etwas anderes hörst, als du schreibst.“\nSagt nach 8 Minuten: „Jetzt üben: erst langsam, dann schnell.“",
+    "kinder": "Hören zu und probieren das Beispiel.\nWählen aus jeder Spalte, das Wer-Kind, das Was-Kind und das Wo-Kind schreiben ihren Teil nacheinander in einen Satz.\nDas vierte Kind markiert alle Sp und St am Wortanfang rot und liest gegen.\nÜben den Satz gemeinsam.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Wortspeicher an der Tafel"
+     },
+     {
+      "typ": "frei",
+      "name": "je Gruppe ein A3-Blatt, Bleistifte, ein Rotstift"
+     },
+     {
+      "typ": "karten",
+      "ref": "k6",
+      "name": "Wortspeicher"
+     }
+    ],
+    "kommentar": "Die neue Schreibweise wird beim eigenen Satz gebraucht, nicht nur beim Sortieren. Das Markieren lenkt den Blick genau auf die beiden Buchstaben, um die es geht.",
+    "kommentarAp": "Ein Zungenbrecher darf misslingen, und darüber lachen alle. Feste Aufgaben verhindern, dass nur ein Kind schreibt.",
+    "auftrag": [
+     "11 Minuten",
+     "Baut einen Zungenbrecher und malt jedes Sp und St am Anfang rot an.",
+     "In der Vierergruppe",
+     "Wortspeicher, Beispielsatz",
+     "Fertig, wenn der Satz steht, die Buchstaben rot sind und ihr ihn einmal gemeinsam gesprochen habt.",
+     "Das Rotstift-Kind zeigt auf jedes markierte Wort, alle sprechen es.",
+     "Zungenbrecher-Plakat"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Schreibt einen Teil vom Wortspeicher ab (Wer, Was oder Wo) und zeigt auf das Sp oder St."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Hängt mit „und“ einen zweiten Satzteil an, in dem noch ein Sp- oder St-Wort vorkommt."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Präsentation",
+     "Daumenprobe"
+    ],
+    "tz": [
+     1,
+     4
+    ],
+    "lehrer": "Lässt jede Gruppe ihr Plakat zeigen und den Satz einmal gemeinsam sprechen (höchstens eine halbe Minute je Gruppe).\nHält die Karte „Nest“ hoch: „Hier steht auch st. Was hört ihr?“\nFragt nach dem neuen Wort „Stempel“: „Wie schreibst du den Anfang? Erkläre.“\nSchreibt den Merksatz an: Am Wortanfang höre ich schp und scht. Ich schreibe Sp und St.\nDaumenprobe: „Ich weiß, wann ich mein Ohr fragen kann und wann ich nachsehen muss.“",
+    "kinder": "Zeigen und sprechen, die anderen hören die Sp- und St-Wörter mit.\nAntworten: „Bei Nest höre ich s, t. Das steht nicht am Anfang.“\nErklären: „Ich höre scht, ich schreibe St.“\nLesen den Merksatz gemeinsam.\nZeigen mit dem Daumen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "die sechs Plakate, Karte „Nest“, Tafel"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Wortkarten für vorn"
+     },
+     {
+      "typ": "karten",
+      "ref": "k7",
+      "name": "Tafelbild und Lösungen"
+     }
+    ],
+    "kommentar": "Nest grenzt die Regel ein: Sie gilt für den Anfang. Stempel zeigt, wer sie auf ein nicht geübtes Wort übertragen kann.",
+    "kommentarAp": "Jede Gruppe wird gehört. Das gemeinsame Sprechen schützt Kinder, die allein noch unsicher sind."
+   }
+  ],
+  "material": "Für die Klasse: ein Stein, 12 Handspiegel, Wortspeicher auf Plakat, Tafel\nJe Gruppe (6 Gruppen): 2 Wollfäden, 1 A3-Blatt, Bleistifte, 1 Rotstift",
+  "notizen": "Plan B\n– Zeit knapp: Nur acht Karten sortieren (Schaf, Schal, Schiff, Schuh, Stern, Stein, Spinne, Spiegel). Zwei Gruppen sprechen ihr Plakat, die anderen am nächsten Tag.\n– Die Lippenform ist bei einzelnen Kindern nicht deutlich: Die Lehrkraft macht sie groß vor, die Kinder vergleichen mit Sofa.\nErwartete Ergebnisse\n– Sortierung siehe Lösungskarte.\n– „Schtein“ ist genau gehört und wird gewürdigt.\n– Spricht jemand oder die Gegend „S-tein“, ist auch das richtig gehört. Dann beide Sprechweisen vergleichen.\nOrganisation\n– Sechs Vierergruppen vorab einteilen, reihum ziehen.\n– Die Plakate bleiben hängen und werden in den nächsten Tagen gemeinsam gesprochen.\nSicherheit\n– Handspiegel aus Kunststoff verwenden.",
+  "sachanalyse": "Was man hört und was man schreibt\n– Schreibungen wie sp und st lassen sich nicht heraushören [[senbjs05 26]]\n– Ein Laut braucht nicht immer genau einen Buchstaben, sch steht für einen einzigen Laut [[senbjs05 15]]\n– Am Anfang schreiben Kinder, wie sie hören. Solche Schreibungen zeigen, was sie schon verstanden haben [[schruender13 69]]\n– Danach nutzen Kinder erste Rechtschreibmuster und setzen sie manchmal auch dort ein, wo sie nicht passen [[valt97 81]]\n– Die Stufen des Schreibens werden nicht nacheinander abgehakt, sie zeigen die gerade vorherrschende Strategie [[scheer17 77]]\nLaute untersuchen\n– Kinder sprechen Wörter deutlich aus, untersuchen Laute und Silben und lernen Begriffe wie Anlaut [[lpdlsa26 23]]\n– Im Spiegel wird die Mundstellung beim Sprechen sichtbar [[kuespert 18]]\n– Ein Laut am Anfang eines Wortes ist leichter herauszuhören als einer in der Mitte [[senbjs05 16]]",
+  "lernvoraussetzungen": "Die Kinder können kurze Wörter lautgetreu schreiben und Anfangslaute nennen. Sch als Schreibung für einen Laut ist bekannt. Die Besonderheit bei Sp und St haben viele noch nicht bewusst betrachtet. Arbeiten zu viert mit verteilten Aufgaben ist geübt.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Wörter lautierend schreiben",
+     "kb": "sach",
+     "tz": [
+      3,
+      4
+     ]
+    },
+    {
+     "t": "den Anfangslaut eines Wortes heraushören",
+     "kb": "sach",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "kurze Wörter selbst erlesen",
+     "kb": "methode",
+     "tz": [
+      2,
+      3
+     ]
+    },
+    {
+     "t": "in der Gruppe reihum arbeiten",
+     "kb": "selbst",
+     "tz": [
+      2,
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Schreibe, wie du sprichst, gilt für jedes Wort."
+    },
+    {
+     "t": "Wer sch hört, muss auch sch schreiben."
+    },
+    {
+     "t": "Die Regel gilt überall, wo st steht, auch in Nest."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Buchstabenkarten Sch, Sp, St als Hilfe beim Sortieren",
+     "art": "diff"
+    },
+    {
+     "t": "Profikarten mit st und sp im Wortinneren",
+     "art": "diff"
+    },
+    {
+     "t": "Satzmuster „Ich höre …, ich schreibe …“ anbieten",
+     "art": "sprache"
+    },
+    {
+     "t": "Bildkarten vorher herstellen und Wörter mit den Kindern benennen",
+     "art": "material"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können beim Sprechen vor dem Handspiegel deutlich den gleichen Anfang von Schal, Stein und Spinne beschreiben.",
+   "Die Schülerinnen und Schüler können mit zwölf Bildkarten und der Wortseite zur Kontrolle richtig Wörter nach der Schreibung Sch, Sp oder St ordnen.",
+   "Die Schülerinnen und Schüler können in der Vierergruppe vollständig in einem eigenen Zungenbrecher jedes Sp und St am Wortanfang rot markieren.",
+   "Die Schülerinnen und Schüler können an einem neuen Wort mit eigenen Worten erklären, warum man anders schreibt, als man es am Anfang hört."
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Bildkarten: Wort auf die Rückseite",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "",
+      "r": "Schaf",
+      "bild": "bilder/sachunterricht/landwirtschaft/schaf.webp"
+     },
+     {
+      "v": "",
+      "r": "Schal",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><ellipse cx='32' cy='14' rx='20' ry='10'/><ellipse cx='32' cy='14' rx='9' ry='3'/><path d='M18 22v30h12V24M34 24v22h12V22'/><path d='M18 34h12M18 42h12M34 34h12M20 52v8M24 52v8M28 52v8M36 46v8M40 46v8M44 46v8'/></svg>"
+     },
+     {
+      "v": "",
+      "r": "Schiff",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M6 40h52L48 56H16z'/><path d='M32 40V6M32 10l18 24H32M28 16L14 34h14'/></svg>"
+     },
+     {
+      "v": "",
+      "r": "Schuh",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M8 20h18l6 14q22 4 24 12v8H8z'/><path d='M8 46h48M28 26l-7 3M31 32l-7 3'/></svg>"
+     },
+     {
+      "v": "",
+      "r": "Schere",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='16' cy='50' r='9'/><circle cx='48' cy='50' r='9'/><path d='M22 43L48 8M42 43L16 8'/></svg>"
+     },
+     {
+      "v": "",
+      "r": "Schaukel",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M6 8h52M10 8L4 60M54 8l6 52M22 8v36M42 8v36'/><path d='M18 44h28v6H18z'/></svg>"
+     },
+     {
+      "v": "",
+      "r": "Stern",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M32 6l8 18 20 2-15 13 4 20-17-10-17 10 4-20L4 26l20-2z'/></svg>"
+     },
+     {
+      "v": "",
+      "r": "Stein",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M6 46L14 28l14-10l18 4l12 16l-4 14H16z'/><path d='M28 18l4 14l14-10M32 32l-6 8'/></svg>"
+     },
+     {
+      "v": "",
+      "r": "Stift",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M10 54l4-16L44 8l12 12-30 30z'/><path d='M14 38l12 12M38 14l12 12'/></svg>"
+     },
+     {
+      "v": "",
+      "r": "Stuhl",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M18 6v54M18 34h30v26M18 8h6v26'/></svg>"
+     },
+     {
+      "v": "",
+      "r": "Spinne",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='32' cy='38' r='12'/><circle cx='32' cy='20' r='7'/><path d='M22 32L8 22L4 30M22 38H6L4 48M22 44L12 52v8M42 32l14-10l4 8M42 38h16l2 10M42 44l10 8v8'/></svg>"
+     },
+     {
+      "v": "",
+      "r": "Spiegel",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><ellipse cx='32' cy='24' rx='18' ry='20'/><path d='M32 44v16M22 60h20M24 18l8-8'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Kreisschilder",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Ich schreibe Sch",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Ich schreibe Sp oder St",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Buchstabenkarten",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "basis",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Sch",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Sp",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "St",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Profikarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "erw",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Nest",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M6 34q26 34 52 0'/><path d='M8 36l48 8M10 44l44-10M16 50l34-12'/><ellipse cx='24' cy='28' rx='6' ry='8'/><ellipse cx='40' cy='28' rx='6' ry='8'/></svg>"
+     },
+     {
+      "v": "Ast",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M4 50Q30 40 60 16'/><path d='M22 42q-2-14 8-22M38 33q12 2 18 12'/><path d='M30 20q8-12 14-6q-6 10-14 6z'/></svg>"
+     },
+     {
+      "v": "Wurst",
+      "r": "",
+      "bild": "bilder/sachunterricht/ernaehrung/wurst.webp"
+     },
+     {
+      "v": "Wespe",
+      "r": "",
+      "bild": "bilder/schulgarten/fibel/wespe.webp"
+     }
+    ]
+   },
+   {
+    "id": "k5",
+    "name": "Wortkarten für vorn",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Stein",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Nest",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Stempel",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k6",
+    "name": "Wortspeicher",
+    "art": "text",
+    "text": "Wer?              Was tun sie?     Wo?\nSieben Spinnen    spielen          auf spitzen Steinen\nSechs Störche     stehen           im Stall\nZwei Sportler     springen         vor dem Spiegel\nStarke Stiere     staunen          auf dem Spielplatz\n                  spazieren        unter den Sternen\n\nBeispiel: Sieben Spinnen spielen auf spitzen Steinen."
+   },
+   {
+    "id": "k7",
+    "name": "Tafelbild und Lösungen",
+    "art": "text",
+    "text": "Forscherfrage: Was hören wir am Anfang, und was schreiben wir?\n\nMerksatz:\nAm Wortanfang höre ich schp und scht.\nIch schreibe Sp und St.\n\nLösungen\nKreis Sch: Schaf, Schal, Schiff, Schuh, Schere, Schaukel\nKreis Sp oder St: Stern, Stein, Stift, Stuhl, Spinne, Spiegel\nNest, Ast, Wurst, Wespe: st und sp stehen nicht am Anfang, man hört s."
+   }
+  ],
+  "vorher": [
+   {
+    "t": "Bildkarten (Wort auf die Rückseite), Kreisschilder, Buchstaben- und Profikarten drucken und je Gruppe in einen Umschlag stecken",
+    "tage": 3
+   },
+   {
+    "t": "12 Handspiegel und 12 Wollfäden besorgen",
+    "tage": 2
+   },
+   {
+    "t": "Vor dem Spiegel selbst prüfen: Sind bei Schal, Stein und Spinne die Lippen am Anfang vorn und bei Sofa und Nase nicht?",
+    "tage": 1
+   },
+   {
+    "t": "Wortspeicher groß auf ein Plakat schreiben",
+    "tage": 1
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Ohr oder Nachschauen?",
+   "min": 5,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Think-Pair-Share"
+   ],
+   "tz": [
+    2,
+    4
+   ],
+   "lehrer": "Spricht nacheinander: Sport, Sofa, Stadt, Schule, Ast.\nSagt: „Sagt eurem Partnerkind, womit ihr das Wort beginnen würdet. Und dann: Könnt ihr das hören, oder müsst ihr es wissen?“\nLöst an der Tafel auf: Sport, Sofa, Stadt, Schule, Ast.",
+   "kinder": "Flüstern den Anfang, entscheiden „hören“ oder „wissen“ und begründen: „Sport höre ich als schp, ich schreibe Sp.“\nVergleichen mit dem Wort an der Tafel.",
+   "medien": [],
+   "kommentar": "Die Kinder wenden die Einsicht auf nicht sortierte Wörter an und mischen Fälle, in denen das Ohr genügt, mit Fällen, in denen es nicht genügt. Lohnt sich, wenn die Plakate früh fertig sind.",
+   "kommentarAp": "Zu zweit darf man sich irren, bevor die Lösung erscheint."
+  },
+  "dida": {
+   "exemplar": "Sp und St zeigen an einer häufigen und gut hörbaren Stelle, dass unsere Schrift nicht jedes Geräusch einzeln abbildet. Die Frage „Höre ich das, oder muss ich es wissen?“ stellt sich später bei vielen anderen Schreibungen wieder.",
+   "gegenwart": "In der zweiten Klasse schreiben die Kinder Wörter wie Stift, Stuhl, Spiel und Sport fast täglich. Wer nach Gehör schreibt, setzt dort „Sch“ und hat richtig gehört. Die Stunde erklärt, warum die Schreibung trotzdem anders aussieht.",
+   "zukunft": "Mit diesem ersten Muster beginnt der Schritt vom lautgetreuen zum regelgeleiteten Schreiben. Später kommen Verlängern und Ableiten dazu, die ebenfalls etwas zeigen, was man nicht hören kann.",
+   "struktur": "Laut, Stelle im Wort und Schreibung hängen zusammen: Nur am Wortanfang wird der Laut sch vor t und p als S geschrieben. In Nest oder Wespe steht sp und st mitten im Wort und wird so gesprochen, wie man liest. Vor anderen Lauten bleibt es bei Sch.",
+   "zugang": "Die Lehrkraft schreibt genau, was die Kinder diktieren, und hängt daneben das Buchwort. Dieser Widerspruch ist sichtbar und verlangt eine Erklärung. Der Spiegel zeigt anschließend, dass das Ohr sich nicht geirrt hat.",
+   "reduktion": "Behandelt werden nur Sp und St am Anfang einfacher Wörter. Zusammensetzungen, Vorsilben wie in „verstehen“ und Fremdwörter bleiben weg. Der Merksatz spricht deshalb vom Wortanfang und wird durch Nest sichtbar eingegrenzt, ohne eine vollständige Regel zu behaupten.",
+   "methodik": "Erst wird der Höreindruck am Spiegel bestätigt, dann sortiert. So erscheint die Schreibung nicht als Verbesserung eines Hörfehlers. Die Rückseite der Karten meldet das Ergebnis ohne Lehrkraft. Der eigene Zungenbrecher kommt zuletzt, weil die Kinder die Buchstaben dort selbst setzen müssen.",
+   "diff": "Alle sprechen, sortieren, schreiben am Zungenbrecher und hören die Erklärung. Basis: Buchstabenkarten vor dem Umdrehen und ein abgeschriebener Satzteil. Erweitert: Profikarten und zweiter Satzteil. Die Lehrkraft sieht beim Sortieren, wer ohne Umdrehen sicher legt, und gibt dieser Gruppe die Profikarten.",
+   "schwierig": "Ein Kind legt Stern in den Kreis Sch und besteht darauf: „Dein Ohr hat recht, jetzt lies die Rückseite.“ Die Regel wird auf Nest übertragen und dort „schest“ gesprochen: beide Wörter nebeneinander sprechen. In der Gruppe schreibt nur ein Kind: auf die vier Ämter verweisen."
+  }
+ },
+ "blaetter": []
+}

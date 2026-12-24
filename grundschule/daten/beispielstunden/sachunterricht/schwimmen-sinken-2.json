@@ -116,12 +116,17 @@
     "tz": [
      1
     ],
-    "lehrer": "Legt einen großen Holzklotz und eine kleine Schraube in die Mitte. Wartet.\nFragt: „Schwimmt der Klotz? Und die Schraube?“ Zeigt je eine Raumecke: „beide schwimmen“, „nur der Klotz“, „nur die Schraube“, „beide sinken“.\nFragt in jeder Ecke ein Kind: „Warum denkst du das?“\nTaucht beide ganz unter und lässt los.",
+    "lehrer": "Legt einen großen Holzklotz und eine kleine Schraube in die Mitte. Wartet.\nFragt: „Was passiert im Wasser?“ Stellt in jede Raumecke eine Eckenkarte und erklärt sie: beide oben, nur der Klotz oben, nur die Schraube oben, beide unten.\nFragt in jeder Ecke ein Kind: „Warum denkst du das?“\nTaucht beide ganz unter und lässt los.",
     "kinder": "Schauen und benennen die Dinge.\nGehen in eine Ecke.\nBegründen, etwa: „Der Klotz ist schwer.“\nSehen: Der Klotz kommt hoch, die Schraube bleibt unten. Staunen und melden sich.",
     "medien": [
      {
       "typ": "frei",
-      "name": "Wanne mit Wasser, Holzklotz, Schraube, vier Eckenkarten"
+      "name": "Wanne mit Wasser, Holzklotz, Schraube"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Eckenkarten"
      }
     ],
     "kommentar": "Die Ecken legen jedes Kind auf eine Vermutung fest, bevor das Wasser entscheidet. Das Paar widerspricht der Faustregel, dass Schweres sinkt."
@@ -145,8 +150,9 @@
     "kinder": "Nennen ihre Regel.\nZeigen, welcher sie glauben.\nWiederholen den Auftrag mit eigenen Worten.",
     "medien": [
      {
-      "typ": "frei",
-      "name": "Bildkarten mit den drei Regeln"
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Regelkarten"
      }
     ],
     "kommentar": "Die Regeln werden ausgesprochen und sichtbar, damit sie geprüft werden können. So lässt sich ein Ergebnis nicht still in die eigene Vorstellung einpassen."
@@ -171,7 +177,17 @@
     "medien": [
      {
       "typ": "frei",
-      "name": "je Gruppe Wanne, Kiste mit 7 Dingen, Handtuch, Paar-Karte"
+      "name": "je Gruppe Wanne, Kiste mit 7 Dingen, Handtuch"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Paar-Karte"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Regelkarten"
      },
      {
       "typ": "werkz",
@@ -188,6 +204,16 @@
      "Fertig, wenn alle sieben Dinge geprüft sind.",
      "Vergleicht Vermutung und Ergebnis.",
      "Regel-Umwerfer"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Die Dinge in der Hand wiegen, mit dem Daumen „oben“ oder „unten“ zeigen, untertauchen und loslassen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Die Paar-Karte: erst das kleine Holz prüfen, dann für das große voraussagen und begründen. Danach ebenso mit den zwei Steinen."
+     }
     ]
    },
    {
@@ -212,7 +238,17 @@
     "medien": [
      {
       "typ": "frei",
-      "name": "2 Reifen, 2 Schilder, Handtuch, Kerze, Wachskrümel, Wanne"
+      "name": "2 Reifen, Handtuch, große Kerze, Wachskrümel, Wanne"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Ringschilder"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Tafelbild"
      }
     ],
     "kommentar": "Nach Material geordnet wird das Muster sichtbar. Kerze und Krümel sehen ganz verschieden aus; dass Kinder sie oft nicht für dasselbe Material halten, macht den Vergleich nötig."
@@ -236,15 +272,20 @@
     "kinder": "Zeigen Daumen runter bei allen drei Regeln.\nNennen Klotz, Kerze oder Schraube.\nSprechen den Merksatz im Chor.\nZeigen auf das Stöckchen und begründen: „Es ist aus Holz.“ Helfen beim Abtrocknen.",
     "medien": [
      {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Regelkarten"
+     },
+     {
       "typ": "frei",
-      "name": "Regelkarten, Stein, Stöckchen"
+      "name": "1 großer Stein, 1 Stöckchen"
      }
     ],
     "kommentar": "Die alten Regeln werden ausdrücklich verabschiedet. Die letzte Frage zeigt, wer das Material nutzt statt Größe oder Gewicht."
    }
   ],
-  "material": "Je Gruppe (6): 1 Wanne halb voll Wasser, 1 Handtuch, 1 Kiste mit 7 Dingen:\n– Holz: großer Klotz und kleines Stäbchen (Buche oder Fichte, ohne Metall)\n– Metall: großer Esslöffel und kleine Schraube\n– Stein: großer Stein (etwa faustgroß, kein Bimsstein) und kleiner Kiesel\n– Kork: ein Flaschenkorken\nLehrkraft: 1 Wanne, 1 Holzklotz, 1 Schraube, 1 große Kerze ohne Halter (Stumpenkerze), 1 Wachskrümel, 1 Stein, 1 Stöckchen\nRegelkarten mit Bild: „Große Dinge gehen unter.“ (großer Kreis, Pfeil nach unten), „Schwere Dinge gehen unter.“ (Gewicht), „Kleine Dinge schwimmen.“ (kleiner Kreis auf Wellen)\n4 Eckenkarten: „beide schwimmen“, „nur der Klotz“, „nur die Schraube“, „beide sinken“\n2 Reifen, Schilder „schwimmt“ und „sinkt“, Küchenrolle\nBasis: die 7 Dinge zum Heben und Legen. Erweitert: je Gruppe eine Paar-Karte: „Prüfe zuerst das kleine Holz. Was macht dann wohl das große? Sag zuerst, dann prüfe. Mach es genauso mit den zwei Steinen.“",
-  "notizen": "Didaktischer Schwerpunkt\n– Bei vollen Dingen entscheidet das Material, nicht Größe oder Gewicht. Keine Verdrängung, keine Boote, keine hohlen Dinge.\n– Nicht jedes Holz schwimmt: Manches Tropenholz sinkt. Darum nur Holz verwenden, das vorher getestet ist, und nicht „alles Holz“ als Naturgesetz sagen.\nVor der Stunde unbedingt testen\n– Jedes Ding ganz untertauchen und loslassen: Klotz, Stäbchen, Korken, Kerze, Krümel müssen oben bleiben; Löffel, Schraube, beide Steine müssen unten bleiben.\n– Sinkt die Kerze (Metallfuß, sehr dichtes Wachs), eine andere nehmen.\n– Der Krümel kann an der Oberfläche haften: Darum immer untertauchen.\nTafelbild\n– Zwei Kreise „schwimmt“ und „sinkt“ mit Bildern: Holz, Kork, Wachs oben; Stein, Metall unten\n– Satz: Es kommt darauf an, woraus ein Ding ist.\nDifferenzierung\n– Basis: heben, vermuten, tauchen, in den Ring legen; Satzanfänge mündlich.\n– Erweitert: Paar-Karte, erst vorhersagen und begründen, dann prüfen; in der Ringrunde die Materialgruppe benennen.\n– Alle Kinder tauchen und legen; die Paar-Karte liest bei Bedarf die Lehrkraft vor.\nSicherheit\n– Wasser auf dem Boden ist rutschig: Tropfen sofort aufwischen, Handtücher bereitlegen.\n– Steine und Klotz langsam ins Wasser setzen, nicht werfen.\nWenn die Zeit knapp wird\n– Ohne Ecken, nur Daumen zeigen. Die Ringrunde nur mit Holz, Stein und Metall.",
+  "material": "Je Gruppe (6): 1 Wanne halb voll, 1 Handtuch, 1 Kiste mit 7 Dingen: großer Holzklotz und kleines Stäbchen (Buche oder Fichte), großer Esslöffel und kleine Schraube, etwa faustgroßer Stein und kleiner Kiesel (kein Bimsstein), 1 Flaschenkorken\nLehrkraft: 1 Wanne, 1 Holzklotz, 1 Schraube, 1 große Stumpenkerze ohne Halter, 1 Wachskrümel, 1 Stein, 1 Stöckchen, 2 Reifen, Küchenrolle\nFür die Reserve: 1 Münze, 1 Glasmurmel, 1 großer Korken",
+  "notizen": "Plan B\n– Zeit knapp: statt der Raumecken Daumen zeigen. In der Ringrunde nur Holz, Stein und Metall.\n– Sinkt die Kerze (Metallfuß), eine andere nehmen. Bleibt der Krümel an der Oberfläche haften, immer ganz untertauchen.\nErwartete Ergebnisse\n– Oben bleiben: Holzklotz, Stäbchen, Korken, Kerze, Krümel. Unten: Löffel, Schraube, beide Steine.\n– Reserve: Münze und Glasmurmel sinken, der Korken schwimmt.\nFachlich\n– Nicht jedes Holz schwimmt. Darum nur getestetes Holz verwenden und nicht „alles Holz“ als Naturgesetz sagen.\nSicherheit\n– Tropfen sofort aufwischen, Rutschgefahr. Steine und Klotz langsam ins Wasser setzen, nicht werfen. Kleine Dinge nicht in den Mund.",
   "sachanalyse": "Material entscheidet\n– Ob ein voller Gegenstand schwimmt, hängt vom Material ab, nicht von Form, Größe oder Gewicht [[moelsw 20]]\n– Ein kleines Stück Eisen geht unter, ein großer Holzklotz schwimmt [[moelsw 35]]\n– Nicht jedes Holz schwimmt: Manches Tropenholz wie Pockholz geht unter [[niemzs03]]\n– Ist die Dichte eines Körpers kleiner als die von Wasser, schwimmt er, ist sie größer, sinkt er [[dlrsalz]] [[moelsw 20]]\nWas Kinder mitbringen\n– Bis etwa neun Jahre begründen Kinder bei Vollkörpern vor allem mit Gewicht, Form oder Größe statt mit dem Material [[leuch17 51]]\n– Nur knapp die Hälfte der Drei- bis Sechsjährigen sagt, eine weiße Wachskerze und ein kleines rotes Wachsstück seien aus demselben Material [[leuch17 50–51]]\n– Widersprechende Ergebnisse passen Kinder oft an ihre Theorie an, meist an „schwere Dinge sinken“ [[sodkoe11 22]]\n– Ohne Anleitung finden sie oft keine passende andere Erklärung [[sodkoe11 22]]\nForschen\n– Vermutungen werden vor dem Versuch ausgesprochen und danach mit dem Ergebnis verglichen [[prsu13 23]]",
   "lernvoraussetzungen": "Die Kinder kennen Wasser aus Bad und Spiel und die Wörter groß, klein, schwer und leicht. Holz, Stein und Metall benennen sie meist sicher. Arbeiten an einer Wanne braucht klare Regeln.",
   "lv": {
@@ -321,6 +362,161 @@
    "Der Schüler kann an der Wanne mit den Dingen aus der Kiste durch eigenes Ausprobieren eine Regel wie „Groß geht unter“ prüfen.",
    "Der Schüler kann in den beiden Ringen „schwimmt“ und „sinkt“ nach dem Material geordnet die getesteten Dinge sortieren.",
    "Der Schüler kann am Vergleich von Kerze und Wachskrümel in einem Satz begründen, warum beide das Gleiche tun."
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Neue Dinge, erst raten",
+   "min": 5,
+   "soz": [
+    "kl"
+   ],
+   "ort": "Sitzkreis",
+   "methoden": [
+    "Versuch",
+    "Kreisgespräch"
+   ],
+   "tz": [
+    1,
+    4
+   ],
+   "lehrer": "Zeigt nacheinander eine Münze, eine Glasmurmel und einen zweiten, größeren Korken.\nFragt jedes Mal: „Woraus ist es? Was passiert? Daumen.“\nTaucht erst danach unter und lässt los.",
+   "kinder": "Nennen das Material, zeigen mit dem Daumen oben oder unten und begründen: „Die Münze ist aus Metall wie der Löffel.“\nVergleichen mit dem Ergebnis. Beim Glas, das neu ist, sagen sie, dass sie es noch nicht wissen können, und lernen es dazu.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "1 Münze, 1 Glasmurmel, 1 großer Korken, Wanne"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn die Ringe rasch sortiert sind. Vom bekannten Material lässt sich auf neue Dinge schließen, beim unbekannten Material muss man prüfen."
+  },
+  "dida": {
+   "exemplar": "Klotz und Schraube stehen für die Entdeckung, dass eine einleuchtende Alltagsregel falsch sein kann. Bei vollen Dingen sagt das Material mehr über das Schwimmen als Größe oder Gewicht. Die Kinder lernen an wenigen Dingen, eine Regel an einem Gegenbeispiel zu prüfen.",
+   "gegenwart": "Erstklässler spielen in der Badewanne und am Bach und werfen Steine und Stöcke ins Wasser. Ihre Regel „schwer geht unter“ stammt aus solchen Erlebnissen. Die Wörter Holz, Stein und Metall benutzen sie täglich, meist ohne sie als Grund für etwas heranzuziehen.",
+   "zukunft": "Später vergleichen die Kinder, wie schwer Dinge gegenüber gleich viel Wasser sind, und finden so die Dichte. Dafür hilft der frühe Blick auf das Material. Auch die Gewohnheit, erst zu vermuten und dann zu prüfen, brauchen sie in jedem weiteren Versuch.",
+   "struktur": "Ein Ding hat Größe, Gewicht und Material. Größe und Gewicht ändern sich, wenn man ein großes Holzstück durch ein kleines ersetzt, das Verhalten im Wasser bleibt aber gleich. Erst beim Wechsel des Materials kann es sich ändern.",
+   "zugang": "Der große Klotz schwimmt und die winzige Schraube sinkt, das widerspricht dem, was die Kinder erwarten. In den Raumecken legt sich jedes Kind mit dem ganzen Körper fest. Alle Dinge lassen sich anfassen, wiegen und selbst untertauchen, gelesen werden muss nichts.",
+   "bildung": "Die Kinder erfahren, dass man Behauptungen über die Natur nachprüfen kann und dass ein einziges Ding eine Regel umwerfen darf. Sie erleben, dass eine falsche Vermutung niemanden schlecht dastehen lässt. Gleiche Stoffe verhalten sich gleich, auch wenn die Dinge ganz verschieden aussehen.",
+   "reduktion": "Behandelt werden nur volle Dinge ohne Hohlräume aus Holz, Kork, Wachs, Stein und Metall. Schiffe, Verdrängung und Dichte bleiben weg. Der Satz „Es kommt darauf an, woraus ein Ding ist“ gilt für solche vollen Dinge und wird den Kindern auch so eingeschränkt gesagt.",
+   "lernaufgabe": "„Sucht ein Ding, das eure Regel umwirft.“ Die Kinder müssen überlegen, welches Ding zu einer Regel passen müsste, und es dann prüfen. Das gelungene Gegenbeispiel führt zur Frage, was stattdessen entscheidet.",
+   "methodik": "Die Regeln der Kinder werden vor dem Versuch ausgesprochen, damit das Ergebnis eine Regel trifft und nicht nur vorbeizieht. Geprüft wird in Vierergruppen mit festen Aufgaben, geordnet wird gemeinsam in zwei Ringen. Ein Protokollblatt läge nahe, würde aber Schreiben und Zeichnen vor das Hinsehen setzen.",
+   "diff": "Alle heben, vermuten, tauchen und legen in die Ringe. Basis zeigt mit dem Daumen und legt die Dinge, Erweitert sagt mit der Paar-Karte aus dem kleinen Ding auf das große voraus und begründet. Die Paar-Karte bekommt eine Gruppe, sobald sie beim Tauchen von selbst das Material nennt.",
+   "schwierig": "Kinder halten das Ergebnis beim Klotz für eine Ausnahme: das kleine Stäbchen danebenlegen und fragen, was gleich ist. Sie drücken Dinge fest und lassen nicht los: „Loslassen und zählen bis drei.“ Die Kerze gilt wegen ihres Gewichts als Sinker: den Krümel danebenhalten und beide gemeinsam untertauchen.",
+   "momente": "In der Raumecke zeigt sich, mit welcher Regel ein Kind beginnt. An der Wanne ist zu hören, ob es „groß“, „schwer“ oder „Holz“ als Grund sagt. Bei der letzten Frage mit Stein und Stöckchen wird sichtbar, wer das Material heranzieht."
+  },
+  "vorher": [
+   {
+    "t": "Kisten mit je sieben Dingen zusammenstellen, Kerze, Krümel, Münze und Murmel besorgen",
+    "tage": 5
+   },
+   {
+    "t": "Jedes Ding ganz untertauchen und loslassen: Holz, Korken, Kerze und Krümel müssen oben bleiben, Löffel, Schraube und Steine unten. Sonst austauschen.",
+    "tage": 3
+   },
+   {
+    "t": "Karten drucken und schneiden",
+    "tage": 1
+   },
+   {
+    "t": "Wannen halb füllen, Handtücher und Reifen bereitlegen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Eckenkarten",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "beide oben",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 120' width='200' height='120' fill='none' stroke='%23222' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 40q12-9 24 0t24 0t24 0t24 0t24 0t24 0t24 0t24 0' stroke='%231769aa' stroke-width='4'/%3E%3Crect x='35' y='22' width='46' height='34' fill='%23e2b877'/%3E%3Cpath d='M125 22h36v10h-36zM137 32v24h12v-24M137 39h12M137 46h12' fill='%23bbb'/%3E%3Cpath d='M5 115h190'/%3E%3C/svg%3E"
+     },
+     {
+      "v": "Klotz oben",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 120' width='200' height='120' fill='none' stroke='%23222' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 40q12-9 24 0t24 0t24 0t24 0t24 0t24 0t24 0t24 0' stroke='%231769aa' stroke-width='4'/%3E%3Crect x='35' y='22' width='46' height='34' fill='%23e2b877'/%3E%3Cpath d='M125 80h36v10h-36zM137 90v24h12v-24M137 97h12M137 104h12' fill='%23bbb'/%3E%3Cpath d='M5 115h190'/%3E%3C/svg%3E"
+     },
+     {
+      "v": "Schraube oben",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 120' width='200' height='120' fill='none' stroke='%23222' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 40q12-9 24 0t24 0t24 0t24 0t24 0t24 0t24 0t24 0' stroke='%231769aa' stroke-width='4'/%3E%3Crect x='35' y='80' width='46' height='34' fill='%23e2b877'/%3E%3Cpath d='M125 22h36v10h-36zM137 32v24h12v-24M137 39h12M137 46h12' fill='%23bbb'/%3E%3Cpath d='M5 115h190'/%3E%3C/svg%3E"
+     },
+     {
+      "v": "beide unten",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 120' width='200' height='120' fill='none' stroke='%23222' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 40q12-9 24 0t24 0t24 0t24 0t24 0t24 0t24 0t24 0' stroke='%231769aa' stroke-width='4'/%3E%3Crect x='35' y='80' width='46' height='34' fill='%23e2b877'/%3E%3Cpath d='M125 80h36v10h-36zM137 90v24h12v-24M137 97h12M137 104h12' fill='%23bbb'/%3E%3Cpath d='M5 115h190'/%3E%3C/svg%3E"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Regelkarten",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Groß geht unter.",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 120' width='200' height='120' fill='none' stroke='%23222' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 40q12-9 24 0t24 0t24 0t24 0t24 0t24 0t24 0t24 0' stroke='%231769aa' stroke-width='4'/%3E%3Ccircle cx='90' cy='83' r='30' fill='%23ccc'/%3E%3Cpath d='M160 30v70M148 88l12 13l12-13'/%3E%3Cpath d='M5 115h190'/%3E%3C/svg%3E"
+     },
+     {
+      "v": "Schwer geht unter.",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 120' width='200' height='120' fill='none' stroke='%23222' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 40q12-9 24 0t24 0t24 0t24 0t24 0t24 0t24 0t24 0' stroke='%231769aa' stroke-width='4'/%3E%3Cpath d='M75 112l10-36h30l10 36z' fill='%23999'/%3E%3Cpath d='M90 76a10 10 0 1 1 20 0'/%3E%3Cpath d='M100 6v48M88 42l12 13l12-13'/%3E%3Cpath d='M5 115h190'/%3E%3C/svg%3E"
+     },
+     {
+      "v": "Klein schwimmt.",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 120' width='200' height='120' fill='none' stroke='%23222' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 40q12-9 24 0t24 0t24 0t24 0t24 0t24 0t24 0t24 0' stroke='%231769aa' stroke-width='4'/%3E%3Ccircle cx='100' cy='38' r='9' fill='%23ccc'/%3E%3Cpath d='M150 100V65M138 77l12-13l12 13'/%3E%3Cpath d='M5 115h190'/%3E%3C/svg%3E"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Ringschilder",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "schwimmt",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 120' width='200' height='120' fill='none' stroke='%23222' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 55q12-9 24 0t24 0t24 0t24 0t24 0t24 0t24 0t24 0' stroke='%231769aa' stroke-width='4'/%3E%3Crect x='70' y='32' width='60' height='34' fill='%23e2b877'/%3E%3Cpath d='M5 115h190'/%3E%3C/svg%3E"
+     },
+     {
+      "v": "sinkt",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 120' width='200' height='120' fill='none' stroke='%23222' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 30q12-9 24 0t24 0t24 0t24 0t24 0t24 0t24 0t24 0' stroke='%231769aa' stroke-width='4'/%3E%3Cpath d='M70 113l10-30l30-6l22 20l-4 16z' fill='%23aaa'/%3E%3Cpath d='M5 115h190'/%3E%3C/svg%3E"
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Paar-Karte",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "klein, dann groß",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 120' width='200' height='120' fill='none' stroke='%23222' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Crect x='15' y='70' width='30' height='24' fill='%23e2b877'/%3E%3Cpath d='M55 82h30M75 72l12 10l-12 10'/%3E%3Crect x='100' y='40' width='80' height='60' fill='%23e2b877'/%3E%3Cpath d='M128 58a12 12 0 1 1 14 14v8M142 90v1'/%3E%3C/svg%3E"
+     }
+    ]
+   },
+   {
+    "id": "k5",
+    "name": "Tafelbild und Paar-Auftrag",
+    "art": "text",
+    "text": "Tafel: zwei Kreise mit kleinen Zeichnungen\nschwimmt: Holz, Kork, Wachs\nsinkt: Stein, Metall\nEs kommt darauf an, woraus ein Ding ist.\n\nZur Paar-Karte vorlesen:\n„Prüft zuerst das kleine Holz. Was macht dann wohl das große? Sagt es zuerst, dann prüft. Macht es genauso mit den zwei Steinen.“"
+   }
   ]
  },
  "blaetter": []

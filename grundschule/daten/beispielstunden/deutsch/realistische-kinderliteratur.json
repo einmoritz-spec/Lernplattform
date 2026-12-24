@@ -6,28 +6,28 @@
  "dauer": 45,
  "funktion": "Erarbeitung",
  "plan": {
-  "grobziel": "Aussagen über einen Text mit Textstellen belegen",
+  "grobziel": "Die Gründe einer Figur erschließen und mit Textstellen belegen",
   "grobMeta": {
    "th": [
     "sach",
     "methode"
    ],
-   "kb": "Lesen",
+   "kb": "Sich mit Texten und anderen Medien auseinandersetzen",
    "quelle": {
-    "id": "th10-d-6",
-    "t": "Aussagen mit Textstellen belegen"
+    "id": "th26-d-mediennutzen",
+    "t": "Inhalte und Handlungen nachvollziehen sowie mit Textstellen belegen"
    }
   },
-  "grobziel2": "Zu Texten Stellung nehmen und mit anderen über Texte sprechen",
+  "grobziel2": "In der Ich-Form aus der Sicht einer Figur schreiben",
   "grobMeta2": {
    "th": [
     "selbst",
     "sozial"
    ],
-   "kb": "Sprechen",
+   "kb": "Schreiben",
    "quelle": {
-    "id": "th10-d-6",
-    "t": "zu Texten Stellung nehmen und mit anderen über Texte sprechen"
+    "id": "th26-d-10",
+    "t": "offene und an Vorgaben gebundene Schreibanlässe aufgreifen"
    }
   },
   "kinderziel": "Heute finden wir heraus, warum Paul lügt, und überlegen: Hätte ich das auch gemacht?",
@@ -132,11 +132,12 @@
      "Brainstorming"
     ],
     "tz": [],
-    "lehrer": "Legt eine Geburtstagseinladung in die Mitte und sagt: „Manchmal freut man sich und sagt trotzdem ab.“\nFragt: „Wann könnte das passieren?“ und sammelt ohne Bewertung.",
+    "lehrer": "Legt eine Geburtstagseinladung in die Mitte und sagt: „Manchmal freut man sich und sagt trotzdem ab.“\nFragt: „Wann könnte das passieren?“ und sammelt ohne Bewertung.\nNennt das Ziel: „Gleich hört ihr von Paul. Er lügt. Wir finden heraus, warum, und überlegen: Hätte ich das auch gemacht?“",
     "kinder": "Nennen Gründe, zum Beispiel „man ist krank“ oder „man muss woanders hin“.",
     "medien": [
      {
-      "typ": "frei",
+      "typ": "karten",
+      "ref": "k1",
       "name": "Einladungskarte"
      }
     ],
@@ -168,10 +169,10 @@
      {
       "typ": "werkz",
       "ref": "timer",
-      "name": "Timer"
+      "name": "timer"
      }
     ],
-    "kommentar": "Der Grund steht nicht im Text als Satz, die Kinder müssen ihn erschließen und an zwei Stellen festmachen. So wird die Figur verstanden, statt sie nur an das eigene Leben anzupassen [[spin06ll 5]].",
+    "kommentar": "Der Grund steht in keinem Satz, die Kinder müssen ihn aus der Antwort der Mutter und den teuren Geschenken der anderen zusammensetzen. Die Zeilenangabe zwingt sie zurück in den Text.",
     "kommentarAp": "Die Lesegruppe am Tisch entlastet unauffällig. Vorlesen gibt allen denselben Zugang zur Geschichte.",
     "auftrag": [
      "10 Minuten",
@@ -181,6 +182,16 @@
      "Fertig, wenn alle Fragen beantwortet und eine Stelle unterstrichen ist.",
      "Vergleicht eure Zeilennummern.",
      "Blatt „Die Ausrede“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Lesen den Text ein zweites Mal mit der Lehrkraft am Tisch, beantworten Frage 1 und 2 und unterstreichen eine Zeile."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Beantworten alle drei Fragen, unterstreichen zwei Stellen, die nur zusammen den Grund zeigen, und erklären dem Partnerkind den Zusammenhang."
+     }
     ]
    },
    {
@@ -198,19 +209,21 @@
      2,
      4
     ],
-    "lehrer": "Fragt: „Hätte ich das auch gemacht?“ Legt eine Linie mit den Enden „genauso“ und „ganz anders“.\nHält nach einer Äußerung die Figur im Blick: „Was weiß Paul? Was weiß Lena?“\nBringt bei Bedarf eine Gegenstimme ein: „Er lügt ja. Ist er deshalb ein schlechter Freund?“",
-    "kinder": "Stellen sich an die Linie, begründen ihre Position und hören auf andere.\nÄußern zum Beispiel „Ich hätte mich auch geschämt“ oder „Ich würde es Lena sagen, weil Freunde helfen“.\nPrüfen an der Geschichte, ob Paul das wissen konnte.",
+    "lehrer": "Fragt: „Hätte ich das auch gemacht?“ Legt eine Linie mit den Enden „genauso“ und „ganz anders“.\nSobald alle stehen: „Sag dem Kind neben dir deinen Grund.“\nHält nach einer Äußerung die Figur im Blick: „Was weiß Paul? Was weiß Lena?“\nBringt bei Bedarf eine Gegenstimme ein: „Er lügt ja. Ist er deshalb ein schlechter Freund?“",
+    "kinder": "Stellen sich an die Linie und begründen dem Nachbarkind ihren Platz.\nÄußern zum Beispiel „Ich hätte mich auch geschämt“ oder „Ich würde es Lena sagen, weil Freunde helfen“.\nHören einzelne Gründe in der Runde und dürfen den Platz wechseln.\nPrüfen an der Geschichte, ob Paul das wissen konnte.",
     "medien": [
      {
-      "typ": "frei",
-      "name": "Linie mit zwei Schildern am Boden"
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Linienschilder"
      },
      {
-      "typ": "frei",
-      "name": "Tafel mit den Spalten „Ich“ und „Paul“"
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Tafelbild"
      }
     ],
-    "kommentar": "An der Konfliktstelle wird Stellung bezogen und im Text nach Gründen gesucht [[kruse12 6]]. Die Impulse halten das Gespräch bei der Figur, damit es kein reines Sachgespräch über Geld wird.",
+    "kommentar": "An der Konfliktstelle wird Stellung bezogen und im Text nach Gründen gesucht. Die Rückfragen nach Pauls und Lenas Wissen halten das Gespräch bei den Figuren, damit es kein Sachgespräch über Geld wird.",
     "kommentarAp": "Jede Position auf der Linie ist erlaubt. Die Bewegung macht Meinungen sichtbar, ohne dass jemand sprechen muss."
    },
    {
@@ -237,10 +250,15 @@
      {
       "typ": "werkz",
       "ref": "laut",
-      "name": "Lautstärke-Ampel"
+      "name": "laut"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Tafelbild"
      }
     ],
-    "kommentar": "Erst die eigene Haltung, dann die Figur: Der Wechsel macht den Unterschied zwischen Ich und Paul bewusst. Das Schreiben in der Ich-Form führt in seine Innensicht [[spin10 194]].",
+    "kommentar": "Erst die eigene Haltung, dann die Figur: Der Wechsel macht den Unterschied zwischen Ich und Paul bewusst. Das Schreiben in der Ich-Form führt in seine Innensicht.",
     "kommentarAp": "Leises Schreiben gibt Raum für Kinder, die im Gespräch wenig sagten. Die Wahlaufgaben sind freiwillige Erweiterungen.",
     "auftrag": [
      "11 Minuten",
@@ -265,20 +283,20 @@
     "tz": [
      2
     ],
-    "lehrer": "Bittet freiwillig um einen Satz aus dem Tagebuch und fragt: „Warum kann die Geschichte so geschehen und ist doch erfunden?“",
-    "kinder": "Lesen einen Satz vor oder nennen, was sie an Paul jetzt anders sehen.",
+    "lehrer": "Bittet freiwillig um einen Satz aus dem Tagebuch und fragt: „Was siehst du an Paul jetzt anders als am Anfang?“\nFragt dann: „Hat es Paul wirklich gegeben? Könnte es ihn geben?“",
+    "kinder": "Lesen einen Satz vor oder nennen, was sie an Paul jetzt anders sehen.\nAntworten zum Beispiel: „Die Geschichte ist erfunden, aber so etwas kann passieren.“",
     "medien": [
      {
       "typ": "blatt",
       "ref": "b2"
      }
     ],
-    "kommentar": "Die Kinder halten fest, dass eine erfundene Geschichte so passieren könnte und dass sie dabei eine Figur verstehen [[kruse12 4]].",
+    "kommentar": "Die Kinder halten fest, dass eine erfundene Geschichte so passieren könnte und dass sie dabei eine Figur verstehen.",
     "kommentarAp": "Kein Kind muss vorlesen. Der freiwillige Satz schützt persönliche Gedanken."
    }
   ],
-  "material": "Blatt „Die Ausrede“ mit Zeilennummern und Fragen, Blatt „In Pauls Haut“\nEine Einladungskarte für den Einstieg\nEine Linie aus Kreppband mit den Schildern „genauso“ und „ganz anders“\nTafel mit den Spalten „Ich“ und „Paul“ und den Wörtern beschämt, traurig, unsicher\nWerkzeuge der App: Timer, Lautstärke-Ampel",
-  "notizen": "Didaktischer Schwerpunkt\n– Im Mittelpunkt steht, eine Figur aus ihren Gründen zu verstehen und davon die eigene Meinung zu unterscheiden.\n– Die Geschichte „Die Ausrede“ ist eigens für die Stunde geschrieben. Sie endet offen.\n– Geldsorgen können Kinder der Klasse selbst betreffen. Niemand wird nach eigenen Erfahrungen gefragt, und die Figur wird nicht bewertet.\n\nDifferenzierung\n– Basis: Text wird in einer Lesegruppe ein zweites Mal gelesen, Satzanfänge, Gefühlswörter, kürzerer Tagebucheintrag.\n– Erweitert: Zwei Belegstellen, Lenas Sicht schreiben, auf Beiträge anderer eingehen.\n– Sprache: Ausrede, beschämt, Monatsende und dabeigehabt werden vor dem Lesen kurz erklärt.\n\nWenn die Zeit knapp wird\n– Die Aufgabe zu „Könnte das passieren?“ wird mündlich in der Reflexion besprochen.",
+  "material": "Je Kind Blatt „Die Ausrede“ und Blatt „In Pauls Haut“\nKreppband für die Linie, Tafel\nTimer, Lautstärke-Ampel",
+  "notizen": "Plan B\n– Zeit knapp: Die Aufgabe „Könnte das wirklich passieren?“ wird mündlich in der Reflexion besprochen.\n– Das Gespräch an der Linie stockt: eine Gegenstimme vorlesen, etwa „Freunde lügen nie.“\nErwartete Ergebnisse\n– Grund: Paul hat kein Geld für ein Geschenk (die Mutter sagt „Diese Woche geht es nicht“) und schämt sich vor Lena und den anderen.\n– Die Geschichte ist erfunden, sie könnte aber so geschehen.\nSicherheit\n– Geldsorgen können Kinder der Klasse selbst betreffen. Niemand wird nach eigenen Erfahrungen gefragt, die Figur wird nicht verurteilt.\nOrganisation\n– Ausrede, beschämt, Monatsende und dabeigehabt vor dem Vorlesen kurz klären. Die Geschichte ist eigens für die Stunde geschrieben und endet offen.",
   "sachanalyse": "Was ist realistisch?\n– Realistisch heißt bei Literatur: Das Erzählte lässt sich mit unserem Verständnis von Wirklichkeit vereinbaren [[kruse12 4]]\n– Fantastische Literatur führt in Welten, in denen Unmögliches möglich wird [[kruse12 4]]\n– Realistische Literatur erfasst die äußere Wirklichkeit und auch Gedanken, Gefühle und Träume [[kruse12 4]]\n– Beim realistischen Kinderroman gibt es unter anderem problemorientierte, psychologische und (tragi-)komische Spielarten [[kruse12 4–5]]\n\nWas Kinder dabei lernen\n– Kinder erkennen Vertrautes wieder und können sich auch im Fremden erkennen [[kruse12 5–6]]\n– Die Perspektive einer Figur lässt sich leichter übernehmen, weil ihre Motive aus der kindlichen Gefühls- und Erfahrungswelt stammen [[kruse12 6–7]]\n– Neben Identifikation erzeugt auch Abgrenzung persönliches Angesprochensein, daraus entstehen Fragen wie „Hätte ich das auch gemacht?“ [[kruse12 6–7]]\n– Jede Figur bleibt ein anderes Subjekt, Literatur führt so über das eigene Ich hinaus [[kruse12 6–7]]\n\nIm Unterricht beachten\n– Wird nur das Thema behandelt, bleibt viel von der Wirkung der Bücher ungenutzt [[kruse12 5]]\n– Kinder ordnen dem Text oft eigene Alltagserfahrungen zu, statt genau hinzusehen [[spin06ll 5]]",
   "lernvoraussetzungen": "Die Kinder lesen kurze Erzählungen sinnverstehend und haben Erfahrung mit Gesprächen über Texte. Gründe aus Andeutungen zu erschließen und Figur und eigene Meinung zu trennen, gelingt noch nicht allen.",
   "lv": {
@@ -358,6 +376,94 @@
    "Die Schülerinnen und Schüler können im Gespräch an der Positionslinie mit Begründung eine eigene Meinung zu Pauls Handeln vertreten.",
    "Die Schülerinnen und Schüler können in einem Tagebucheintrag in der Ich-Form Pauls Gedanken und Gefühle darstellen.",
    "Die Schülerinnen und Schüler können beim Vergleich von eigener Sicht und Figurensicht genau zwischen dem eigenen Handeln und Pauls Handeln unterscheiden."
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Am nächsten Morgen am Zaun",
+   "min": 7,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Rollenspiel"
+   ],
+   "tz": [
+    2,
+    4
+   ],
+   "lehrer": "„Am nächsten Morgen steht Lena wieder am Zaun. Spielt das Gespräch. Paul darf die Wahrheit sagen, er muss aber nicht.“\nFragt danach zwei Paare: „Was hat Paul sich getraut oder nicht getraut? Passt das zu dem Paul aus der Geschichte?“",
+   "kinder": "Spielen zu zweit Paul und Lena und tauschen einmal die Rollen.\nBegründen: „Er sagt es nicht gleich, weil er sich schämt.“ oder „Er sagt es, weil er nicht schlafen konnte.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "zwei Stühle oder eine Tischkante als Zaun"
+    }
+   ],
+   "kommentar": "Die Kinder müssen Pauls Scham in wörtliche Rede übersetzen und prüfen, ob sein Handeln zu ihm passt. Die Reserve lohnt sich, wenn die Tagebücher früh fertig sind; bewertet wird nur die Figur, nicht das Kind."
+  },
+  "dida": {
+   "exemplar": "Paul steht für Figuren, die etwas anderes sagen, als sie meinen, und deren Grund man aus Andeutungen erschließen muss. Wer hier Geldbörse, Geschenke der anderen und die Ausrede verbindet, übt das Lesen zwischen den Zeilen, das jede Erzählung mit Innenleben verlangt.",
+   "gegenwart": "Einladungen, Geschenke und der Vergleich mit anderen gehören zum Alltag in Klasse 4. Viele haben schon eine Ausrede benutzt, um sich nicht zu schämen. Die Figur erlaubt, darüber zu sprechen, ohne dass jemand die eigene Lage offenlegen muss.",
+   "zukunft": "Figurenmotive aus Textsignalen zu erschließen wird für längere Kinderromane gebraucht, deren Figuren sich selten selbst erklären. Auch die Trennung von „ich würde“ und „die Figur tut“ ist Grundlage für spätere Charakterisierungen und begründete Urteile.",
+   "struktur": "Pauls Handeln folgt aus drei Dingen: dem Wunsch zu kommen, dem fehlenden Geld und dem Vergleich mit den Geschenken der anderen. Daraus entsteht Scham, aus der Scham die Lüge, aus der Lüge Lenas Enttäuschung, weil ihr genau dieses Wissen fehlt.",
+   "zugang": "Die Einladung auf dem Boden und der Satz, man freue sich und sage trotzdem ab, werfen die Frage nach dem Grund auf, bevor Paul auftritt. Am Schluss der Geschichte bleibt er wach liegen; diese offene Stelle drängt zur eigenen Antwort.",
+   "reduktion": "Gewählt ist eine kurze, eigens geschriebene Geschichte mit nur einem Konflikt und einer erschließbaren Ursache. Fragen nach Armut in der Gesellschaft bleiben weg. Fachbegriffe wie Erzählperspektive werden nicht eingeführt; die Ich-Form des Tagebuchs macht den Blickwechsel praktisch erfahrbar.",
+   "methodik": "Vorlesen mit Zeilenblatt statt stillem Erstlesen, damit alle zur selben Zeit beim Problem sind. Erst Belege, dann Meinung: Sonst würde die Linie nur Vorlieben abbilden. Das Tagebuch folgt nach dem Gespräch, weil die Kinder dann wissen, was Paul weiß und was nicht.",
+   "diff": "Alle belegen Pauls Grund, beziehen Stellung und schreiben als Paul. Basis: zweite Lesung am Tisch, eine Belegzeile, Satzanfänge und Gefühlswörter. Erweitert: zwei Belegstellen, die Frage nach der Wirklichkeit und Lenas Sicht. Die Lehrkraft entscheidet nach Frage 1: Wer sie nicht ohne Vorlesen lösen kann, kommt an den Tisch.",
+   "schwierig": "„Paul fährt wirklich zur Oma“: die letzten beiden Zeilen lesen und fragen, wie weit es zur Oma ist. Ein Kind erzählt nur Eigenes: „Und was weiß Paul?“ Wird über Geld geurteilt, lenkt die Lehrkraft zur Figur zurück und lässt niemanden nach der eigenen Familie antworten."
+  },
+  "vorher": [
+   {
+    "t": "Einladungskarte und Linienschilder drucken und schneiden",
+    "tage": 1
+   },
+   {
+    "t": "Kreppband als Linie im Gesprächskreis kleben",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Einladungskarte",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Einladung!\nAm Samstag werde ich zehn.\nKomm um drei!\nDeine Lena",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Linienschilder",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "genauso",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "ganz anders",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Hätte ich das auch gemacht?\n\nIch                      Paul\n...                      ...\n\nGefühle: beschämt, traurig, unsicher\nSatzanfänge: Ich hätte auch …, weil …\n             Ich würde nie …, weil …\nTagebuch: Heute habe ich …"
+   }
   ]
  },
  "blaetter": [
@@ -367,7 +473,8 @@
    "s": {
     "titel": "Die Ausrede",
     "groesse": 13,
-    "lin": "3"
+    "lin": "4",
+    "klasse": "4"
    },
    "bs": [
     {
@@ -383,7 +490,7 @@
      "zeilen": 2,
      "titel": "Die Ausrede",
      "eigenText": "Am Montag legt Lena einen Zettel auf Pauls Tisch. „Am Samstag werde ich zehn. Komm um drei!“ Paul liest den Zettel zweimal. Er freut sich. Dann denkt er an die anderen. Jonas hat Lena im letzten Jahr ein großes Spiel geschenkt. Mira will ihr Kopfhörer kaufen.\n\nZu Hause fragt Paul seine Mutter nach Geld. Sie schaut lange in ihre Geldbörse. „Diese Woche geht es nicht“, sagt sie leise. „Erst am Monatsende wieder.“ Paul nickt. Er fragt nicht noch einmal.\n\nAm Mittwoch steht Lena neben ihm am Zaun. „Du kommst doch am Samstag?“, fragt sie. Paul schaut auf seine Schuhe. „Geht nicht“, sagt er. „Wir fahren zu meiner Oma.“ Lena wird still. „Schade“, sagt sie. „Ich hätte dich gern dabeigehabt.“ Dann geht sie weg.\n\nAm Abend liegt Paul wach. Seine Oma wohnt nur zwei Häuser weiter.",
-     "eigenFragen": "★ Was sagt Paul am Mittwoch zu Lena? = Er sagt, dass er nicht kommen kann, weil sie zur Oma fahren.\n★★ Warum sagt Paul nicht die Wahrheit? Schreibe auch eine Zeilennummer dazu. = Er hat kein Geld für ein Geschenk und schämt sich (zum Beispiel Zeile 6: Die Mutter sagt, dass es diese Woche nicht geht).\n★★★ Woran merkst du, dass Paul seine Ausrede nicht egal ist? = Er liegt am Abend wach und die Oma wohnt nur zwei Häuser weiter.",
+     "eigenFragen": "★ Was sagt Paul am Mittwoch zu Lena? = Er sagt, dass er nicht kommen kann, weil sie zur Oma fahren.\n★★ Warum sagt Paul nicht die Wahrheit? Schreibe auch eine Zeilennummer dazu. = Er hat kein Geld für ein Geschenk und schämt sich (zum Beispiel Zeile 6: Die Mutter sagt, dass es diese Woche nicht geht).\n★★★ Woran merkst du, dass Paul seine Ausrede nicht egal ist? = Er liegt am Abend wach und denkt daran. (Dass die Oma nah wohnt, zeigt: Die Ausrede stimmt nicht.)",
      "typ": "lesetext"
     }
    ]
@@ -394,7 +501,8 @@
    "s": {
     "titel": "In Pauls Haut",
     "groesse": 13,
-    "lin": "3"
+    "lin": "4",
+    "klasse": "4"
    },
    "bs": [
     {

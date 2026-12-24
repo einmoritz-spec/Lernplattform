@@ -40,7 +40,7 @@
    {
     "teile": {
      "subj": "Die Schülerinnen und Schüler",
-     "bed": "mit Hilfe der Schrittkarte",
+     "bed": "mit Hilfe der Schrittkarten",
      "mass": "sorgfältig",
      "inhalt": "einen Becher mit zehn Kressesamen für den Vergleichsversuch",
      "op": "vorbereiten"
@@ -122,9 +122,14 @@
      {
       "typ": "frei",
       "name": "Becher mit grüner Kresse"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Wortkarten mit Bildern"
      }
     ],
-    "kommentar": "Der Gegensatz zwischen trockener Tüte und grüner Kresse macht die Frage für alle sichtbar. Die Ideen bleiben stehen, damit die Kinder sie später selbst prüfen oder offen lassen."
+    "kommentar": "Der Gegensatz zwischen trockener Tüte und grüner Kresse macht die Frage für alle sichtbar. Die Ideen bleiben an der Tafel, damit die Kinder sie später selbst prüfen oder offen lassen."
    },
    {
     "phase": "Versuch planen",
@@ -151,9 +156,19 @@
      {
       "typ": "frei",
       "name": "vier Becher mit Watte, Buchstabenkarten A bis D, Karton"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Becherkarten A bis D"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Satzstreifen"
      }
     ],
-    "kommentar": "Der faire Vergleich ist der schwierigste Gedanke der Stunde [[lkbm 5.1]]. Deshalb wird er an echten Bechern besprochen, bevor die Kinder selbst handeln. A ist der Becher, mit dem alle anderen verglichen werden.",
+    "kommentar": "Die Kinder sehen die vier Becher vor sich, während sie über den Vergleich sprechen. A ist der Becher, mit dem alle anderen verglichen werden.",
     "auftrag": [
      "4 Minuten",
      "Vermute bei jedem Becher: Keimt der Samen? Kreise ja oder nein ein.",
@@ -162,6 +177,16 @@
      "Fertig, wenn vier Antworten eingekreist sind.",
      "Zu zweit die Antworten vergleichen und eine Vermutung begründen.",
      "Forscherbogen, Spalte „Ich vermute“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Kreist ja oder nein ein und sagt die Vermutung mit dem Satzstreifen „Ich vermute, dass …“."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Nennt bei einem Becher zusätzlich, was dem Samen fehlt, und warum er darum nicht keimt."
+     }
     ]
    },
    {
@@ -178,16 +203,17 @@
     "tz": [
      2
     ],
-    "lehrer": "Zeigt kurz, wie man zehn Samen abzählt und auf die Watte legt.\nVerteilt je Gruppe das Material und die Schrittkarte. Jedes Kind übernimmt einen Becher.\nHilft beim Abzählen und fragt: „Was darf bei deinem Becher anders sein als bei A?“\nSammelt die Becher ein: C kommt in den Kühlschrank, die anderen unter den Karton.",
-    "kinder": "Lesen die Schrittkarte und wählen die Becher A bis D.\nZählen zehn Samen ab, legen sie auf die Watte und geben bei A und C Wasser dazu, bei D viel Wasser.\nSchreiben Buchstabe, Datum und „Kresse“ auf das Klebeschild.\nPrüfen in der Gruppe, ob alles gleich ist außer der einen Sache, und waschen die Hände.",
+    "lehrer": "Zeigt kurz, wie man zehn Samen abzählt und auf die Watte legt.\nVerteilt je Gruppe das Material und die Schrittkarten mit Bildern. Jedes Kind übernimmt einen Becher.\nHilft beim Abzählen und fragt: „Was darf bei deinem Becher anders sein als bei A?“\nStellt den Timer auf 18 Minuten. Sammelt danach die Becher ein: C kommt in den Kühlschrank, die anderen unter den Karton.",
+    "kinder": "Legen die Schrittkarten der Reihe nach hin und wählen die Becher A bis D.\nZählen zehn Samen ab, legen sie auf die Watte und geben bei A und C Wasser dazu, bei D viel Wasser.\nSchreiben Buchstabe, Datum und „Kresse“ auf das Klebeschild.\nPrüfen in der Gruppe, ob alles gleich ist außer der einen Sache, und waschen die Hände.",
     "medien": [
-     {
-      "typ": "blatt",
-      "ref": "b3"
-     },
      {
       "typ": "frei",
       "name": "je Gruppe: vier Becher, Watte, Kressesamen, Sprühflasche, Wasser, Klebeschilder, Bleistift"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Schrittkarten"
      },
      {
       "typ": "frei",
@@ -199,15 +225,25 @@
       "name": "Timer"
      }
     ],
-    "kommentar": "Jedes Kind ist für einen Becher verantwortlich und wartet später auf sein eigenes Ergebnis. Zehn Samen machen das Ergebnis zählbar, wie bei der Keimprobe [[lkb 33]].",
+    "kommentar": "Jedes Kind ist für einen Becher verantwortlich und wartet später auf sein eigenes Ergebnis. Zehn Samen machen das Ergebnis zählbar, wie bei einer Keimprobe.",
     "auftrag": [
      "18 Minuten",
-     "Setzt die vier Becher genau nach der Schrittkarte an.",
+     "Setzt die vier Becher genau nach den Schrittkarten an.",
      "In der Vierergruppe, jedes Kind hat einen Becher.",
-     "Schrittkarte, vorgemachtes Beispiel, Samen in zwei Fünferhäufchen legen",
+     "Schrittkarten, vorgemachtes Beispiel, Samen in zwei Fünferhäufchen legen",
      "Fertig, wenn alle vier Becher beschriftet sind.",
-     "Vergleicht in der Gruppe mit der Schrittkarte.",
+     "Vergleicht in der Gruppe mit den Schrittkarten.",
      "Versuch „Was braucht der Samen?“ mit vier Bechern"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Bereitet Becher A oder B vor und zählt die zehn Samen in zwei Fünferhäufchen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Bereitet Becher C oder D vor und erklärt der Gruppe, was an diesem Becher anders ist als bei A."
+     }
     ]
    },
    {
@@ -224,7 +260,7 @@
     "lehrer": "Spricht langsam: „Du bist ein Samen und ruhst. Es wird nass und warm. Zuerst wächst die Wurzel, dann der Stängel, dann die Blätter.“",
     "kinder": "Hocken sich klein zusammen, strecken zuerst einen Fuß als Wurzel, richten sich als Stängel auf und breiten die Arme als Blätter aus.",
     "medien": [],
-    "kommentar": "Die Pause lockert nach der Feinarbeit und prägt nebenbei die Reihenfolge Wurzel, Stängel, Blätter ein [[lkb 32–33]]."
+    "kommentar": "Die Pause lockert nach der Feinarbeit. Nebenbei prägen sich die Kinder mit dem Körper die Reihenfolge Wurzel, Stängel, Blätter ein, die sie beim Keimtagebuch brauchen."
    },
    {
     "phase": "Beobachten",
@@ -261,7 +297,7 @@
       "name": "Timer"
      }
     ],
-    "kommentar": "Die vorbereiteten Becher liefern das Ergebnis noch in derselben Stunde. Erwartet wird: Nur A zeigt deutlich viele Keimlinge. In C oder D können sich einzelne Wurzelspitzen zeigen, das wird genau so notiert und besprochen.",
+    "kommentar": "Die vorbereiteten Becher liefern das Ergebnis noch in derselben Stunde. Erwartet wird, dass A deutlich die meisten Keimlinge zeigt. Zeigen sich in C oder D einzelne Wurzelspitzen, wird genau das notiert und besprochen.",
     "auftrag": [
      "12 Minuten",
      "Schaut die vier Becher an und schreibt auf, wie viele Samen gekeimt sind.",
@@ -295,7 +331,17 @@
      },
      {
       "typ": "frei",
-      "name": "vorbereitete Becher, Wortkarten Wasser, Wärme, Luft an der Tafel"
+      "name": "vorbereitete Becher"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Wortkarten Wasser, Wärme, Luft"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Tafelbild und Lösungen"
      }
     ],
     "kommentar": "Jede Bedingung wird an einem eigenen Becher belegt. Die Erde wird aufgegriffen, weil viele Kinder sie genannt haben werden: Zum Keimen reicht hier feuchte Watte."
@@ -322,7 +368,7 @@
       "ref": "b2"
      }
     ],
-    "kommentar": "Die Aufgaben übertragen die drei Bedingungen auf neue Fälle: Aussaat auf trockener Watte, Keimprobe mit wenigen Keimlingen und die Frage nach der Erde.",
+    "kommentar": "Die Aufgaben übertragen die Bedingungen auf neue Fälle: trockene Watte, Samen im Schnee und die Frage nach der Erde. Wer das Gelernte nur nachspricht, gerät hier ins Stocken und kann noch einmal an die Becher.",
     "auftrag": [
      "4 Minuten",
      "Wähle eine Sternaufgabe und löse sie.",
@@ -362,8 +408,8 @@
     "kommentar": "Die Anfangsfrage wird jetzt mit dem Gelernten beantwortet. Das Keimtagebuch führt den Versuch mit den eigenen Bechern weiter."
    }
   ],
-  "material": "Für jede Vierergruppe: vier gleiche durchsichtige Becher, Watte, etwa 40 unbehandelte Kressesamen, Sprühflasche, Krug mit Wasser, vier Klebeschilder, Bleistift, Lupen, Schrittkarte, Forscherbogen, Satzstreifen „Ich vermute, dass …“\nDrei Tage vorher: für jede Gruppe oder zum Wandern einen Satz vorbereiteter Becher A bis D ansetzen und unter gleichen Bedingungen stehen lassen wie im Unterricht\nFür die Lehrkraft: Samentüte, trockene Kressesamen, Becher mit grüner Kresse, Buchstabenkarten A bis D mit den vier Bedingungen, Wortkarten mit Bildern (Samen, keimen, Wurzel, nass, trocken, warm, kalt, Wasser, Wärme, Luft, viele, wenige, keine)\nDazu: Karton zum Abdunkeln, Kühlschrank, Arbeitsblätter, Timer",
-  "notizen": "Didaktischer Schwerpunkt\n– Eine einzige Einsicht: Ein Kressesamen braucht zum Keimen Wasser, Wärme und Luft. Licht und Erde sind nicht Thema des Versuchs.\n– Die Kinder planen den Vergleich mit: Nur eine Sache ist anders als bei Becher A.\n– Vorher unbedingt ausprobieren: Kresse ist robust. Im Kühlschrank und unter Wasser können sich nach einigen Tagen einzelne Wurzelspitzen zeigen. Dann heißt das Ergebnis „wenige“, und es geht dort viel langsamer. Unter Wasser muss die Schicht über den Samen mehrere Zentimeter hoch sein.\n\nDifferenzierung\n– Basis: ja oder nein einkreisen, mit den Wörtern viele, wenige, keine antworten, Lückentext mit Wortspeicher, Becher A oder B.\n– Erweitert: gekeimte Samen zählen, Becher C oder D erklären, Sternaufgaben zwei und drei.\n– Sprache: Die Wörter Samen, keimen, Wurzel, nass, trocken, warm, kalt und Luft hängen mit Bild an der Tafel.\n\nWenn die Zeit knapp wird\n– Die Zeichnung im Forscherbogen weglassen, die Übung wird zur Aufgabe in der nächsten Stunde.\n\nSicherheit\n– Nur unbehandeltes Saatgut verwenden. Aus den Versuchsbechern wird nichts gegessen, denn auf nasser Watte kann Schimmel wachsen.\n– Nach dem Ansetzen Hände waschen, verschüttetes Wasser sofort aufwischen.\n– Die Becher nach etwa einer Woche entsorgen.",
+  "material": "Je Vierergruppe (6): 4 gleiche durchsichtige Becher, Watte, etwa 40 unbehandelte Kressesamen, Sprühflasche, Krug mit Wasser, 4 Klebeschilder, Bleistift, 4 Lupen\nLehrkraft: Samentüte, trockene Kressesamen, 1 Becher mit grüner Kresse, 6 vorbereitete Bechersätze A bis D, Karton zum Abdunkeln, Kühlschrank, Timer\nReserve: je Gruppe 1 Becher, Watte, 10 Kressesamen",
+  "notizen": "Plan B\n– Zeit knapp: Die Zeichnung im Forscherbogen weglassen, die Übung in die nächste Stunde legen.\n– Vorbereitete Becher misslungen: Die eigenen Becher nach drei Tagen auswerten.\nErwartete Ergebnisse\n– A: die meisten Samen mit Wurzel. B: keine Keimung. C und D: keine oder wenige, und viel langsamer.\n– Einzelne Wurzelspitzen in C oder D heißen „wenige“. Kresse ist robust.\n– Licht und Erde sind nicht Thema des Versuchs.\nSicherheit\n– Nur unbehandeltes Saatgut. Nichts aus den Bechern essen, auf nasser Watte kann Schimmel wachsen.\n– Hände waschen, Wasser sofort aufwischen. Becher nach etwa einer Woche entsorgen.\nOrganisation\n– Jede Gruppe bekommt die Schrittkarten als Stapel und legt sie in der Reihenfolge 1 bis 8 aus.",
   "sachanalyse": "Was im Samen steckt\n– Jeder Same enthält einen Embryo (ein Pflanzenkind), einen Nährstoffvorrat und eine Samenschale [[lkb 50–51]]\n– Im trockenen Samen befindet sich der pflanzliche Embryo im Zustand ruhenden Lebens [[lkb 32–33]]\nWas der Samen zum Keimen braucht\n– Die meisten Pflanzen brauchen zum Keimen Wasser, eine bestimmte Temperatur und Luftsauerstoff [[lkb 32–33]]\n– Es gibt Wärme- und Kältekeimer sowie Licht- und Dunkelkeimer, Angaben dazu stehen auf der Samentüte [[lkb 32–33]]\n– Lichtkeimer wie Basilikum, Sellerie oder Männertreu bleiben unbedeckt, andere Samen werden etwa fingerdick mit Erde bedeckt [[lkb 32–33]]\nVom Keimling zur Pflanze\n– Aus dem Nährstoffvorrat bilden sich zuerst die Wurzel, dann die Sprossachse, dann die Blätter [[lkb 32–33]]\n– Erst danach ernährt sich die Pflanze selbst durch Fotosynthese [[lkb 32–33]]\nVersuchen und prüfen\n– Vier Schalen mit Kresse lassen sich vergleichen: feucht und warm, trocken, feucht im Kühlschrank, unter Wasser [[lkb 32]]\n– Bei einem fairen Versuch bleiben alle Bedingungen außer einer gleich [[lkbm 5.1]]\n– Keimprobe: 10 Samen auf gut befeuchteten Zellstoff legen, sodass sie im, aber nicht unter Wasser liegen, dazu Datum und Art notieren [[lkb 33]]\n– Nach ein bis zwei Wochen wird das Ergebnis notiert, keimt das Saatgut schlecht, wird dichter gesät oder neues besorgt [[lkb 33]]\n– Samen haben ein „Verfallsdatum“, das selten mit dem Aufdruck auf der Tüte übereinstimmt [[lkb 32–33]]",
   "lernvoraussetzungen": "Die Kinder kennen Samen aus dem Alltag, etwa vom Obst oder vom Gärtnern. Dass ein trockener Samen ruht und erst unter bestimmten Bedingungen keimt, ist für viele neu. Vergleichsversuche, bei denen nur eine Sache verändert wird, werden in dieser Stunde angeleitet.",
   "lv": {
@@ -432,10 +478,219 @@
   },
   "ziele": [
    "Die Schülerinnen und Schüler können anhand der vier Becher in einem ganzen Satz eine Vermutung zum Keimen der Kressesamen formulieren.",
-   "Die Schülerinnen und Schüler können mit Hilfe der Schrittkarte sorgfältig einen Becher mit zehn Kressesamen für den Vergleichsversuch vorbereiten.",
+   "Die Schülerinnen und Schüler können mit Hilfe der Schrittkarten sorgfältig einen Becher mit zehn Kressesamen für den Vergleichsversuch vorbereiten.",
    "Die Schülerinnen und Schüler können beim Vergleich der vorbereiteten Becher genau die Beobachtungen in der Tabelle des Forscherbogens festhalten.",
    "Die Schülerinnen und Schüler können am Beispiel der vier Becher mit eigenen Worten begründen, warum ein Kressesamen zum Keimen Wasser, Wärme und Luft braucht."
-  ]
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Becher E, braucht Kresse Licht?",
+   "min": 8,
+   "soz": [
+    "ga"
+   ],
+   "ort": "Tischgruppen",
+   "methoden": [
+    "Versuch",
+    "Unterrichtsgespräch"
+   ],
+   "tz": [
+    2,
+    4
+   ],
+   "lehrer": "Fragt: „Unsere Becher standen dunkel. Braucht Kresse Licht zum Keimen? Plant Becher E. Was muss gleich sein wie bei A, was ist anders?“\nGibt jeder Gruppe einen Becher.\nFragt nach: „Warum darf bei E nicht auch das Wasser anders sein?“",
+   "kinder": "Planen zu viert: Watte nass, zehn Samen, warm, aber ohne Karton.\nSagen: „Nur das Licht ist anders.“\nSetzen den Becher an, beschriften ihn mit E und vermuten, was in drei Tagen zu sehen ist.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "je Gruppe 1 Becher, Watte, 10 Kressesamen, Klebeschild"
+    }
+   ],
+   "kommentar": "Die Kinder wenden die Regel vom fairen Versuch selbst auf eine neue Frage an. Sie lohnt sich, wenn die Gruppen früh fertig sind. Das Ergebnis wird erst im Keimtagebuch abgelesen."
+  },
+  "vorher": [
+   {
+    "t": "Versuch mit allen vier Bedingungen ausprobieren, auch den Becher unter Wasser: Die Samen müssen untergetaucht bleiben, sonst die Watte mit einem Steinchen beschweren.",
+    "tage": 10
+   },
+   {
+    "t": "Für jede Gruppe (6) einen Satz Becher A bis D mit je 10 Kressesamen ansetzen und unter denselben Bedingungen stehen lassen wie im Unterricht. Fällt das auf ein Wochenende, B und D nicht vergessen, C bleibt im Kühlschrank.",
+    "tage": 3
+   },
+   {
+    "t": "Einen Becher mit grüner Kresse für den Einstieg säen",
+    "tage": 6
+   },
+   {
+    "t": "Schrittkarten, Becherkarten, Satzstreifen und Wortkarten drucken und schneiden",
+    "tage": 1
+   },
+   {
+    "t": "Platz im Kühlschrank für 12 Becher klären",
+    "tage": 1
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Becherkarten A bis D",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "A: nass und warm",
+      "r": "",
+      "bild": "zeichen:sonne"
+     },
+     {
+      "v": "B: trocken",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M16 20l4 38h24l4-38'/><path d='M24 52h16'/></svg>"
+     },
+     {
+      "v": "C: nass und kalt",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M16 20l4 38h24l4-38'/><path d='M20 34q6-5 12 0t12 0'/><path d='M32 2v14M26 5l12 8M38 5l-12 8'/></svg>"
+     },
+     {
+      "v": "D: unter Wasser",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M16 8l4 50h24l4-50'/><path d='M18 18q7-6 14 0t14 0'/><path d='M27 50h2M34 52h2M39 49h2'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Schrittkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "1: Watte in den Becher",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M16 20l4 38h24l4-38'/><path d='M22 50q4-7 10-2q6-6 10 2'/></svg>"
+     },
+     {
+      "v": "2: 10 Samen auf die Watte",
+      "r": "",
+      "bild": "punkte:10"
+     },
+     {
+      "v": "3: A, C: nass machen",
+      "r": "",
+      "bild": "zeichen:wasser"
+     },
+     {
+      "v": "4: B: trocken lassen",
+      "r": "",
+      "bild": "zeichen:nein"
+     },
+     {
+      "v": "5: D: fast voll Wasser",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M16 8l4 50h24l4-50'/><path d='M18 18q7-6 14 0t14 0'/></svg>"
+     },
+     {
+      "v": "6: Schild schreiben",
+      "r": "",
+      "bild": "zeichen:schreiben"
+     },
+     {
+      "v": "7: C in den Kühlschrank",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M16 4h32v56H16zM16 24h32M22 10v8M22 30v12'/></svg>"
+     },
+     {
+      "v": "8: Hände waschen",
+      "r": "",
+      "bild": "zeichen:waschen"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Satzstreifen",
+    "art": "karten",
+    "gr": "streifen",
+    "stufe": "basis",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Ich vermute, dass …",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Bei … fehlt …",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Wortkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Wasser",
+      "r": "",
+      "bild": "zeichen:wasser"
+     },
+     {
+      "v": "Wärme",
+      "r": "",
+      "bild": "zeichen:sonne"
+     },
+     {
+      "v": "Luft",
+      "r": "",
+      "bild": "zeichen:wind"
+     },
+     {
+      "v": "Samen",
+      "r": "",
+      "bild": "bilder/schulgarten/samentuete.svg"
+     },
+     {
+      "v": "keimen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><ellipse cx='32' cy='22' rx='11' ry='9'/><path d='M32 31q-2 14 6 24'/></svg>"
+     },
+     {
+      "v": "Wurzel",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M8 18h48M32 18v40M32 30l-14 14M32 36l14 14'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k5",
+    "name": "Tafelbild und Lösungen",
+    "art": "text",
+    "text": "Was braucht ein Samen zum Keimen?\n\nBecher A: Wasser   Wärme   Luft\nB fehlt: Wasser\nC fehlt: Wärme\nD fehlt: Luft\n\nMerksatz: Unsere Kresse braucht zum Keimen Wasser, Wärme und Luft. So ist es bei den meisten Samen.\n\nBlatt 1, Lückentext: Wasser, Wärme, Luft (Reihenfolge frei)"
+   }
+  ],
+  "dida": {
+   "gegenwart": "Kinder dieser Klasse kennen Kerne im Apfel, Kresse auf dem Brot und vielleicht Samentüten aus dem Baumarkt. Dass die Körner in der Tüte monatelang gleich bleiben und auf feuchter Watte nach wenigen Tagen aufbrechen, haben die meisten nie verglichen.",
+   "zukunft": "Wer die drei Bedingungen kennt, versteht später, warum man angießt, warum Aussaatschalen warm stehen und warum man nicht in Schlamm sät. Der Vergleich mit einer veränderten Sache ist die Grundform aller weiteren Gartenversuche bis Klasse 4.",
+   "struktur": "Der Samen enthält schon ein Pflanzenkind und einen Vorrat, er ruht aber, solange etwas fehlt. Wasser, Wärme und Luft sind jeweils notwendig und ersetzen sich nicht. Erde und Licht gehören nicht in diese Reihe, sie werden erst für das weitere Wachsen wichtig.",
+   "exemplar": "Die Kresse steht für die vielen Samen, die zum Keimen Wasser, eine passende Temperatur und Sauerstoff brauchen. Sie eignet sich, weil ihre Wurzeln nach wenigen Tagen ohne Erde zu sehen sind und zehn Samen leicht zu zählen sind.",
+   "zugang": "Trockene Körner und grüne Kresse liegen nebeneinander und widersprechen sich scheinbar. Aus der Frage, warum in der Tüte nichts wächst, ergeben sich die Vermutungen der Kinder. Die vier beschrifteten Becher machen jede Vermutung anfassbar.",
+   "bildung": "Die Kinder erfahren, dass man eine Frage an die Natur durch einen gerechten Vergleich beantworten kann, ohne jemandem glauben zu müssen. Sie erleben sich als verantwortlich für einen eigenen Becher, dessen Ergebnis sie ehrlich aufschreiben, auch wenn es der Vermutung widerspricht.",
+   "reduktion": "Untersucht werden nur Wasser, Wärme und Luft. Licht, Kältekeimer und Mineralstoffe bleiben weg. Dass unter Wasser die Luft fehlt, ist vereinfacht: Gemeint ist der Sauerstoff, von dem unter Wasser nur wenig zum Samen gelangt. Der Kühlschrank ist zugleich dunkel, darum stehen die anderen Becher unter einem Karton.",
+   "lernaufgabe": "„Setzt vier Becher so an, dass in B, C und D jeweils genau eine Sache anders ist als in A, und schreibt auf, was wirklich keimt.“ Die Kinder müssen dafür überlegen, was gleich bleiben muss, und handeln danach selbst. Das Ergebnis beantwortet ihre eigene Vermutung.",
+   "methodik": "Zuerst wird an vier leeren Bechern geplant, dann erst gebaut. So hantiert niemand, ohne zu wissen wozu. Jedes Kind versorgt einen Becher, weil vier Becher genau zur Vierergruppe passen. Weil eigene Becher Tage brauchen, liefert ein drei Tage altes Set das Ergebnis, ohne den eigenen Versuch zu ersetzen.",
+   "diff": "Alle planen, setzen einen Becher an und vergleichen. Basis hat Satzstreifen, Becher A oder B und schreibt „viele“, „wenige“, „keine“. Erweitert hat Becher C oder D, zählt die Keimlinge und löst die Sternaufgaben zwei und drei. Gewechselt wird, wenn ein Kind beim Planen den Unterschied zu A selbst benennen kann.",
+   "schwierig": "Kinder gießen aus Gewohnheit auch in Becher B: die Karte „B: trocken lassen“ danebenlegen und den Becher neu füllen. Sie sagen „ohne Erde geht es nicht“: auf Becher A zeigen. Sie meinen, ihr eigener Becher sei misslungen, weil noch nichts wächst: auf das Keimtagebuch und das drei Tage alte Set verweisen.",
+   "momente": "Beim Planen: Nennt das Kind bei einem Becher genau eine fehlende Sache? Beim Ansetzen: Fragt es nach, bevor es Wasser in B gibt? Beim Beobachten: Schreibt es auf, was es sieht, oder was es vermutet hat? Bei Aufgabe 3: Belegt es die Antwort mit Becher A?"
+  }
  },
  "blaetter": [
   {
@@ -444,7 +699,8 @@
    "s": {
     "titel": "Was braucht ein Samen?",
     "groesse": 15,
-    "lin": "2"
+    "lin": "2",
+    "klasse": "2"
    },
    "bs": [
     {
@@ -507,7 +763,7 @@
     },
     {
      "anw": "Setze ein.",
-     "text": "Ein Samen braucht zum Keimen [Wasser], [Wärme] und [Luft].",
+     "text": "Ein Kressesamen braucht zum Keimen [Wasser], [Wärme] und [Luft].",
      "speicher": true,
      "laenge": "gleich",
      "reihe": [
@@ -530,7 +786,8 @@
    "s": {
     "titel": "Denken wie ein Gärtner",
     "groesse": 15,
-    "lin": "2"
+    "lin": "2",
+    "klasse": "2"
    },
    "bs": [
     {
@@ -542,8 +799,8 @@
      "typ": "aufgabe"
     },
     {
-     "anw": "Ben legt 10 Samen auf nasse Watte. Nur 3 keimen. Was macht er beim Säen im Beet?",
-     "loesung": "Er sät dichter oder besorgt neue Samen.",
+     "anw": "Ben stellt nasse Watte mit Kressesamen draußen in den Schnee. Keimen sie bald? Warum?",
+     "loesung": "Nein. Es ist zu kalt. Dem Samen fehlt die Wärme.",
      "niveau": 2,
      "z": 2,
      "lin": "",
@@ -570,26 +827,6 @@
      "tage": "frei",
      "eigenSp": "Tag, Mein Becher, Das sehe ich",
      "typ": "beobachtung"
-    }
-   ]
-  },
-  {
-   "id": "b3",
-   "name": "Schrittkarte: So setzt ihr die Becher an",
-   "s": {
-    "titel": "Schrittkarte",
-    "groesse": 16
-   },
-   "bs": [
-    {
-     "nr": 1,
-     "titel": "Unsere vier Becher",
-     "auftrag": "1. Jedes Kind nimmt einen Becher: A, B, C oder D.\n2. Lege Watte hinein.\n3. Zähle 10 Samen ab und lege sie auf die Watte.\n4. A und C: Mach die Watte nass.\nB: Die Watte bleibt trocken.\nD: Gieße den Becher fast voll mit Wasser.\n5. Schreibe Buchstabe, Datum und Kresse auf das Schild.\n6. C kommt in den Kühlschrank.\nA, B und D kommen unter den Karton.\n7. Wasche deine Hände.",
-     "material": "Becher, Watte, Samen, Wasser",
-     "sozial": "gruppe",
-     "zeit": 18,
-     "hoehe": "ganz",
-     "typ": "stationskarte"
     }
    ]
   }

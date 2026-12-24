@@ -1,0 +1,623 @@
+{
+ "thema": "sachunterricht/muell",
+ "titel": "Zweites Leben oder bloß Bastelkram? Die Upcycling-Werkstatt prüft",
+ "kurz": "Zweierteams bauen aus sauberem Abfall etwas, das die Klasse braucht, prüfen es mit Gütezettel und ordnen Upcycling in die Rangfolge ein.",
+ "klasse": "4",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Die Wiederverwendung von Wertstoffen am eigenen Werkstück erproben und nach Nutzen und Rangfolge beurteilen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-s-9",
+    "t": "Aufbereitung und Wiederverwendung von Wertstoffen durch ausgewählte Recyclingmaßnahmen erkennen."
+   }
+  },
+  "kinderziel": "Heute bauen wir aus Abfall etwas Neues und prüfen, ob es sich lohnt.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "im Zweierteam mit sauberen Materialien",
+     "mass": "funktionstüchtig",
+     "inhalt": "für einen echten Bedarf in der Klasse ein Werkstück aus Abfall",
+     "op": "herstellen"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "eine Stiftebox nach Muster",
+     "erw": "mit eigener Lösung und Skizze"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit dem Gütezettel",
+     "mass": "ehrlich",
+     "inhalt": "Nutzen, Haltbarkeit und neu verwendetes Material des eigenen Werkstücks",
+     "op": "beurteilen"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit zwei Fragen des Gütezettels",
+     "erw": "mit allen vier Fragen und einer Verbesserung"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an Beispielen aus dem Alltag",
+     "mass": "richtig",
+     "inhalt": "die Stufen vermeiden, wiederverwenden, recyceln, anders verwerten und beseitigen",
+     "op": "ordnen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit drei Beispielkarten",
+     "erw": "mit allen fünf Karten"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am eigenen Werkstück",
+     "mass": "mit einem Grund",
+     "inhalt": "",
+     "op": "begründen",
+     "nach": "warum Vermeiden besser ist als Basteln"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satz „Ich hätte … gar nicht gebraucht, weil …“",
+     "erw": "mit einem Vergleich zwischen Einschmelzen und Wiederbefüllen"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Mehr wert oder weniger?",
+    "min": 10,
+    "soz": [
+     "kl",
+     "pa"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Think-Pair-Share"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Legt eine Tasche aus alten Jeans, einen Putzlappen aus einem alten T-Shirt und eine leere Shampooflasche in die Mitte.\nFragt: „Was ist mehr wert als vorher, was weniger? Was ist noch offen?“\nSchreibt die Wörter Upcycling (wertvoller, nützlicher) und Downcycling (weniger wert) an die Tafel.\nSagt: „Heute erfindet ihr ein zweites Leben. Danach prüfen wir ehrlich, ob es sich lohnt.“",
+    "kinder": "Schauen die Dinge an.\nÜberlegen allein, tauschen sich zu zweit aus.\nSortieren: Tasche ist mehr wert, Lappen weniger, Flasche ist offen.\nNennen eigene Beispiele.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 Tasche aus alten Jeans, 1 Putzlappen aus einem T-Shirt, 1 leere Shampooflasche"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Tafelbild und Rangfolge"
+     }
+    ],
+    "kommentar": "Der Vergleich dreier Dinge führt das Werturteil an Gegenständen ein, bevor die Fachwörter fallen. Die offene Flasche macht Lust, selbst etwas daraus zu machen."
+   },
+   {
+    "phase": "Bedarf und Skizze",
+    "min": 12,
+    "soz": [
+     "pa"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Brainstorming",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Sammelt mit der Klasse Bedarf an der Tafel: Was fehlt uns hier? Zum Beispiel Platz für Stifte, Kreide, Zettel oder eine Tasche für die Bücherei.\nZeigt den Materialtisch.\nSagt: „Wählt zuerst, was gebraucht wird, dann das Material. Zeichnet, dann baut.“\nFragt: „Wie hält das Stück, wenn es jeden Tag benutzt wird?“",
+    "kinder": "Nennen Bedarf.\nWählen Bedarf und Material zu zweit.\nZeichnen eine Skizze auf den Bogen und zählen, was neu dazukommt.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "Materialtisch"
+     }
+    ],
+    "kommentar": "Zuerst steht der Bedarf, nicht das Material. So entsteht kein Bastelstück ohne Zweck, und die Skizze zwingt, über Haltbarkeit nachzudenken."
+   },
+   {
+    "phase": "Erfinderwerkstatt",
+    "min": 26,
+    "soz": [
+     "pa"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Lernwerkstatt"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Gibt Werkzeug aus und klärt die Sicherheit: Scheren liegen beim Weitergeben geschlossen, harten Kunststoff schneidet niemand selbst.\nFragt die Teams: „Was braucht ihr an neuem Material? Geht es mit weniger Kleber?“\nGibt Teams, die stocken, eine Anleitung.\nRuft nach der Hälfte der Zeit zum ersten Test auf.",
+    "kinder": "Bauen nach Skizze, kleben, knoten, umwickeln.\nTesten: hineinlegen, hochheben, schütteln.\nVerbessern.\nWer früher fertig ist, beschriftet das Stück mit Material und Zweck.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Materialtisch, Scheren, Kleber, Klebeband, Schnur, Muster"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Anleitungen für Teams"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Beim Bauen merken die Kinder, was es kostet, Abfall nutzbar zu machen: Zeit, Klebstoff und manchmal neues Material. Genau das prüfen sie gleich.",
+    "auftrag": [
+     "26 Minuten",
+     "Baut nach eurer Skizze ein Stück, das wirklich benutzt wird, und testet es.",
+     "Im Zweierteam",
+     "Muster Stiftebox, Sicherheitsregeln an der Tafel",
+     "Fertig, wenn das Stück den Test besteht.",
+     "Stellt drei Dinge hinein und kippt das Stück vorsichtig.",
+     "Werkstück"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Baut eine Stiftebox aus einer Dose oder einen T-Shirt-Beutel nach der Anleitung."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Erfindet für einen eigenen Bedarf eine Lösung ohne Anleitung und zeichnet Verbesserungen in die Skizze."
+     }
+    ]
+   },
+   {
+    "phase": "Gütezettel und Prüfrunde",
+    "min": 18,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Partnerkontrolle",
+     "Galeriegang"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Lässt jedes Kind den Gütezettel zum eigenen Werkstück ausfüllen.\nBildet Prüfteams: Zwei Zweierteams tauschen Werkstück und Zettel.\nStellt drei Tische mit den Schildern auf.\nSagt: „Begründet mit dem Zettel. Freundlich und ehrlich. Lieber recyceln heißt nicht schlecht gebaut.“",
+    "kinder": "Füllen allein den Gütezettel aus.\nPrüfen das fremde Stück: ansehen, anfassen, benutzen.\nStellen es auf den passenden Tisch und sagen einen Grund.\nHolen ihr eigenes Stück zurück und lesen das Urteil.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Tischschilder für die Prüfrunde"
+     }
+    ],
+    "kommentar": "Fremde Prüfer sehen Mängel, die man selbst übersieht. Drei Stufen erlauben ein Urteil ohne Verlierer und zeigen, dass Recyceln manchmal die bessere Wahl ist.",
+    "auftrag": [
+     "8 Minuten Zettel, 10 Minuten Prüfrunde",
+     "Prüft das Werkstück eines anderen Teams mit dem Gütezettel.",
+     "Zwei Teams zusammen",
+     "Gütezettel mit vier Fragen",
+     "Fertig, wenn das Stück auf einem Tisch steht und ein Grund genannt ist.",
+     "Die Lehrkraft fragt bei zwei Stücken nach.",
+     "Urteil"
+    ]
+   },
+   {
+    "phase": "Was hätten wir gar nicht kaufen müssen?",
+    "min": 14,
+    "soz": [
+     "ga",
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Unterrichtsgespräch",
+     "Tafelbild entwickeln"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Gibt jeder Vierergruppe die fünf Beispielkarten.\nFragt: „Was ist am besten für die Umwelt, was am wenigsten gut? Legt eine Reihe.“\nLässt zwei Gruppen ihre Reihe begründen und klärt Unterschiede.\nSchreibt die fünf Wörter an: vermeiden, wiederverwenden, recyceln, anders verwerten, beseitigen.\nFragt: „Wohin gehört unser Upcycling? Und was hätten wir gar nicht erst kaufen müssen?“",
+    "kinder": "Legen die Karten in eine Reihe.\nBegründen: „Nichts kaufen ist am besten.“\nOrdnen Upcycling bei Wiederverwenden ein.\nNennen Beispiele: „Die Einwegflasche, weil wir Leitungswasser trinken können.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Beispielkarten für die Rangfolge"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Tafelbild und Rangfolge"
+     }
+    ],
+    "kommentar": "Erst nach dem Bauen ordnen die Kinder ihr eigenes Stück ein. Weil sie Zeit, Kleber und neues Material gerade selbst gespürt haben, wird verständlich, warum Basteln nicht an erster Stelle steht.",
+    "auftrag": [
+     "14 Minuten",
+     "Ordnet die fünf Karten von am besten bis am wenigsten gut und begründet.",
+     "In Vierergruppen",
+     "Wörter an der Tafel",
+     "Fertig, wenn die Reihenfolge liegt und ein Grund gesagt ist.",
+     "Vergleich mit dem Tafelbild",
+     "Rangfolge"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Ordnet zuerst die drei Karten zu Möhren, Flasche und Glas und legt dann die beiden anderen dazu."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Ordnet alle fünf und schreibt einen Satz ins Heft: Warum ist Wiederbefüllen besser als Einschmelzen?"
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Daumenprobe"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Fragt: „Welches Stück benutzen wir wirklich?“ und lässt die Teams sagen, was damit geschieht.\nFragt: „Ist jedes Upcycling gut? Wann nicht?“\nLässt die letzte Aufgabe auf dem Gütezettel ausfüllen: Was willst du nächstes Mal nicht kaufen?\nStellt die benutzbaren Stücke an ihren Platz in der Klasse.",
+    "kinder": "Berichten und vergleichen mit der ersten Frage.\nAntworten: „Wenn man viel Neues dazukaufen muss.“, „Wenn es gleich kaputtgeht.“\nSchreiben einen Vorsatz in den Bogen.\nGeben Werkstücke ab.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "die Werkstücke"
+     }
+    ],
+    "kommentar": "Die Kritikfrage schließt den Bogen zur Leitfrage und hält die Kinder davon ab, jedes Basteln für Umweltschutz zu halten."
+   }
+  ],
+  "material": "Je Kind: Gütezettel\nEinstieg: 1 Tasche aus alten Jeans, 1 Putzlappen aus einem T-Shirt, 1 leere Shampooflasche\nMaterialtisch: 12 Dosen mit abgeklebtem Rand, 12 Kartons und Pappen, 8 vorgeschnittene Shampooflaschen, 6 alte T-Shirts, Stoff- und Papierreste, Schnur\nJe Team: Schere, Klebestift, Klebeband, Stifte; lösemittelfreier Bastelkleber an 6 Plätzen\n3 Muster (Stiftebox, T-Shirt-Beutel); 15 Stifte und 2 Bücher zum Testen; Timer",
+  "notizen": "Plan B\n– Zeit knapp: Bauzeit 20 Minuten, nur Stiftebox. Die Rangfolge im Klassengespräch.\n– Zu wenig T-Shirts: alle bauen mit Dosen und Kartons.\nErwartete Ergebnisse\n– Die Rangfolge steht im Tafelbild. Beim Gütezettel sind verschiedene Urteile richtig, wenn sie begründet sind.\nSicherheit\n– Nur gespülte, trockene Materialien, kein Glas, keine scharfen Ränder.\n– Harten Kunststoff schneidet nur die Lehrkraft, vorher. Kein Heißkleber in Kinderhand.\nOrganisation\n– 12 Zweierteams, je zwei Teams an einem Tisch.\n– Werkstücke, die niemand benutzt, werden nach einer Woche zerlegt und getrennt entsorgt.",
+  "sachanalyse": "Zweites Leben\n– Beim Upcycling wird aus Altem oder scheinbar Wertlosem etwas Neues, das nützlicher oder schöner ist [[knoerzer20 151]]\n– Beim Downcycling verliert das Material an Wert [[knoerzer20 151]]\n– Aus Kleiderresten entstanden früher Flickenteppiche und Patchworkdecken [[knoerzer20 152]]\n– Heute werden etwa Planen zu Taschen und Autoreifen zu Schuhsohlen [[knoerzer20 152]]\n– Upcycling spart Rohstoffe und braucht weniger Energie als die Aufbereitung beim Recycling [[knoerzer20 152]]\n– Als Klassenidee eignet sich etwa eine Stiftebox aus einer Shampooflasche oder ein Beutel aus einem T-Shirt [[knoerzer20 157]]\nDie Rangfolge\n– An erster Stelle steht vermeiden, dann wiederverwenden, recyceln, anders verwerten und zuletzt beseitigen [[bmugsa]]\n– Pfandgläser und Pfandflaschen werden gereinigt und erneut befüllt [[bfnmue]]\n– Glas lässt sich beliebig oft wieder einschmelzen [[ubagla]]\n– Aufladbare Batterien und Mehrweg statt Einweg vermeiden Abfall [[ubaah]]\n– Getränkekartons sind aus mehreren Stoffen und darum aufwendig zu recyceln [[mwt 15]]",
+  "lernvoraussetzungen": "Die Kinder kennen die Mülltonnen und haben schon gebastelt. Sie haben selten beurteilt, ob ein gebasteltes Ding wirklich gebraucht wird und hält. Sie können zu zweit bauen und kurze Begründungen schreiben.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Schere und Kleber sicher benutzen",
+     "kb": "methode",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "Abfälle nach Material unterscheiden",
+     "kb": "sach",
+     "tz": [
+      2,
+      3
+     ]
+    },
+    {
+     "t": "Rückmeldungen annehmen und sachlich geben",
+     "kb": "selbst",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "eine Meinung mit „weil“ begründen",
+     "kb": "methode",
+     "tz": [
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Alles, was man aus Müll bastelt, ist gut für die Umwelt."
+    },
+    {
+     "t": "Wegwerfen ist egal, weil man es ja recyceln kann."
+    },
+    {
+     "t": "Ein schönes Stück ist automatisch nützlich."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Basisteams bauen nach Muster und beantworten die Fragen mit einem Stern",
+     "art": "diff"
+    },
+    {
+     "t": "Erweiterte Teams entwickeln eigene Lösungen und vergleichen Wiederbefüllen mit Einschmelzen",
+     "art": "diff"
+    },
+    {
+     "t": "Die Wörter Upcycling, Downcycling, vermeiden, wiederverwenden, recyceln sichtbar aufhängen",
+     "art": "sprache"
+    },
+    {
+     "t": "Material sammeln, spülen, Ränder abkleben, Kunststoff vorschneiden",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann im Zweierteam mit sauberen Materialien funktionstüchtig für einen echten Bedarf in der Klasse ein Werkstück aus Abfall herstellen.",
+   "Der Schüler kann mit dem Gütezettel ehrlich Nutzen, Haltbarkeit und neu verwendetes Material des eigenen Werkstücks beurteilen.",
+   "Der Schüler kann an Beispielen aus dem Alltag richtig die Stufen vermeiden, wiederverwenden, recyceln, anders verwerten und beseitigen ordnen.",
+   "Der Schüler kann am eigenen Werkstück mit einem Grund begründen, warum Vermeiden besser ist als Basteln."
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Beispielkarten für die Rangfolge",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Möhren lose kaufen, ohne Plastik",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Eine Mehrwegflasche noch einmal befüllen",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Aus altem Glas neues Glas machen",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Restmüll verbrennen und die Wärme nutzen",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Müll auf eine Deponie kippen",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Tischschilder für die Prüfrunde",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "behalten wir",
+      "r": "",
+      "bild": "zeichen:ja"
+     },
+     {
+      "v": "noch verbessern",
+      "r": "",
+      "bild": "zeichen:bauen"
+     },
+     {
+      "v": "lieber recyceln",
+      "r": "",
+      "bild": "zeichen:tauschen"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Anleitungen für Teams, die Hilfe brauchen",
+    "art": "text",
+    "text": "Stiftebox aus einer Dose\n1. Rand prüfen: Er ist abgeklebt und nicht scharf.\n2. Papier oder Stoff so zuschneiden, dass er um die Dose passt.\n3. Ankleben, gut andrücken.\n4. Test: 15 Stifte hinein, einmal hochheben.\n\nBeutel aus einem T-Shirt, ohne Nähen\n1. Ärmel und Halsausschnitt abschneiden, das werden Öffnung und Henkel.\n2. Unten etwa 8 cm lange Fransen einschneiden, vorn und hinten.\n3. Je eine vordere und eine hintere Franse fest verknoten.\n4. Test: zwei Bücher hinein, hochheben."
+   },
+   {
+    "id": "k4",
+    "name": "Tafelbild und Rangfolge",
+    "art": "text",
+    "text": "Upcycling: Das Ding wird wertvoller oder nützlicher.\nDowncycling: Das Material wird weniger wert.\n\nRangfolge\n1. vermeiden: Möhren lose kaufen\n2. wiederverwenden: Mehrwegflasche befüllen (hierhin gehört unser Upcycling)\n3. recyceln: aus Altglas neues Glas\n4. anders verwerten: verbrennen und die Wärme nutzen\n5. beseitigen: auf eine Deponie kippen"
+   },
+   {
+    "id": "k5",
+    "name": "Zwei verzwickte Fälle",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Gurke in Plastikfolie, sie bleibt lange frisch. Oder Gurke ohne Folie, sie kommt manchmal beschädigt an. Was wählt ihr?",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Äpfel aus der Gegend, monatelang im Kühlhaus. Oder frisch geerntete Äpfel von weit her. Was wählt ihr?",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   }
+  ],
+  "vorher": [
+   {
+    "t": "Saubere Dosen, Kartons, Shampooflaschen und alte T-Shirts von der Klasse sammeln lassen",
+    "tage": 21
+   },
+   {
+    "t": "Eine Tasche aus alten Jeans oder ein ähnliches Upcycling-Stück besorgen",
+    "tage": 7
+   },
+   {
+    "t": "Stiftebox und T-Shirt-Beutel einmal selbst bauen, als Muster mitbringen",
+    "tage": 3
+   },
+   {
+    "t": "Flaschen aufschneiden, Ränder von Flaschen und Dosen abkleben und prüfen",
+    "tage": 1
+   },
+   {
+    "t": "Karten drucken und schneiden, Materialtisch aufbauen",
+    "tage": 0
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Keine einfache Antwort",
+   "min": 8,
+   "soz": [
+    "ga"
+   ],
+   "ort": "Tischgruppen",
+   "methoden": [
+    "Unterrichtsgespräch",
+    "Blitzlicht"
+   ],
+   "tz": [
+    3,
+    4
+   ],
+   "lehrer": "Gibt je drei Gruppen einen der zwei Fälle: „Hier gibt es keine sichere Antwort. Sagt, was dafür und was dagegen spricht.“\nFragt: „Hilft euch die Rangfolge? Was müsstet ihr noch wissen?“",
+   "kinder": "Lesen den Fall und sammeln Gründe für beide Seiten.\nSagen etwa: „Ohne Folie ist weniger Müll, aber vielleicht wird die Gurke weggeworfen.“\nNennen eine Frage, die offen bleibt.",
+   "medien": [
+    {
+     "typ": "karten",
+     "ref": "k5",
+     "name": "Zwei verzwickte Fälle"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn die Rangfolge schnell steht. Die Kinder erfahren, dass eine Regel Orientierung gibt, aber nicht jeden Fall allein entscheidet, und üben ein begründetes, vorläufiges Urteil."
+  },
+  "dida": {
+   "gegenwart": "Viertklässler haben oft schon aus Rollen und Kartons gebastelt und kennen den Satz, das sei gut für die Umwelt. Was danach mit den Stücken geschah, fragt selten jemand. Die Stunde prüft genau das an einem Ding, das in ihrer Klasse gebraucht werden soll.",
+   "zukunft": "Ein Erzeugnis an Kriterien prüfen und das Urteil begründen wird in Werken und im Sachunterricht der weiterführenden Schule verlangt. Die Rangfolge vom Vermeiden bis zum Beseitigen begegnet den Kindern später bei Kaufentscheidungen und in der Umweltpolitik wieder.",
+   "struktur": "Ob Upcycling lohnt, hängt an mehreren Bedingungen zugleich: Wird das Ding gebraucht, hält es, wie viel Neues kommt dazu, lässt es sich wieder trennen. Und auch ein gutes Werkstück steht hinter dem Vermeiden, weil es das Entstehen des Abfalls nicht verhindert hat.",
+   "exemplar": "Stiftebox und Beutel stehen für jedes Wiederverwenden eines Gegenstands in neuer Gestalt. Die vier Fragen des Gütezettels kann man an eine reparierte Jacke, ein Geschenk aus Altmaterial oder eine gekaufte Sache anlegen.",
+   "zugang": "Jeanstasche, Putzlappen und Shampooflasche zeigen auf einen Blick, dass aus Altem Wertvolleres oder Geringeres werden kann. Das Bauen für einen echten Platz in der Klasse macht die Frage nach dem Nutzen ernst.",
+   "bildung": "Die Kinder erfahren, dass gut gemeint noch nicht sinnvoll ist und dass man beides durch Prüfen unterscheidet. Sie erleben sich als Menschen, die etwas herstellen, ihr eigenes Werk ehrlich beurteilen und ein fremdes Urteil annehmen.",
+   "reduktion": "Energiebedarf, Herstellungswege und Schadstoffe werden nicht untersucht. Die Rangfolge wird als Faustregel behandelt. Upcycling wird zum Wiederverwenden gestellt, obwohl beim Umbauen oft neues Material dazukommt, darüber sprechen die Kinder.",
+   "lernaufgabe": "„Baut aus Abfall etwas, das in unserer Klasse wirklich gebraucht wird, und prüft ehrlich, ob es sich gelohnt hat.“ Die Aufgabe verlangt Planen und Herstellen und lässt das Ergebnis offen. Auch ein Urteil „lieber recyceln“ erfüllt sie.",
+   "methodik": "Der Bedarf steht vor dem Material, sonst entstehen Ziergegenstände. Zu zweit hält eine Person, während die andere klebt oder knotet. Fremde Teams prüfen, weil man am eigenen Stück Mängel übersieht. Die Rangfolge kommt nach der Prüfung und nicht davor, damit sie an eigene Erfahrung anschließt.",
+   "diff": "Alle planen, bauen, füllen den Gütezettel aus und ordnen. Basis baut nach Anleitung und beantwortet die Fragen mit einem Stern, beginnt bei der Rangfolge mit drei Karten. Erweitert entwickelt eine eigene Lösung, beantwortet alle Fragen und vergleicht Wiederbefüllen mit Einschmelzen. Wer nach der Skizze noch keinen Zweck nennen kann, bekommt zuerst die Frage, wo das Stück stehen soll.",
+   "schwierig": "Ein Team baut Schmuckwerk ohne Zweck: auf die Bedarfsliste an der Tafel zurücklenken. Das Stück hält nicht: als Befund auf den Gütezettel schreiben und eine Verbesserung nennen lassen. Ein Urteil kränkt: Die Prüfenden nennen zuerst, was funktioniert, und begründen dann mit dem Zettel.",
+   "momente": "Bei der Skizze zeigt sich, ob ein Team vom Bedarf oder vom Material ausgeht. In der Prüfrunde wird hörbar, ob mit Kriterien oder mit Gefallen geurteilt wird. Beim Legen der Karten zeigt sich, ob Upcycling noch ganz vorn liegt."
+  }
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Gütezettel",
+   "s": {
+    "titel": "Gütezettel für unser Werkstück",
+    "groesse": 13,
+    "lin": "4",
+    "klasse": "4"
+   },
+   "bs": [
+    {
+     "anw": "Unsere Skizze: Zeichne dein Werkstück und schreibe Material und Zweck dazu.",
+     "loesung": "Freie Skizze mit Beschriftung, zum Beispiel: Stiftebox aus einer Dose für unseren Stifteplatz.",
+     "niveau": 0,
+     "z": 5,
+     "lin": "0",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Wer braucht das Ding? Wofür?",
+     "loesung": "Zum Beispiel: Unsere Klasse, für die Stifte am Zeichentisch.",
+     "niveau": 1,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Wie lange hält es wohl? Was könnte kaputtgehen?",
+     "loesung": "Zum Beispiel: Ein paar Monate. Das Papier kann sich lösen.",
+     "niveau": 2,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Was mussten wir neu dazunehmen?",
+     "loesung": "Zum Beispiel: Kleber, Klebeband, Band.",
+     "niveau": 1,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Kann man es später trennen? Wohin kämen die Teile?",
+     "loesung": "Zum Beispiel: Dose in die Gelbe Tonne, Papier in die Blaue Tonne. Der Kleber macht das Trennen schwer.",
+     "niveau": 2,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Das will ich nächstes Mal nicht kaufen, weil …",
+     "loesung": "Zum Beispiel: Eine neue Trinkflasche aus Plastik, weil ich meine Flasche wieder füllen kann.",
+     "niveau": 0,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

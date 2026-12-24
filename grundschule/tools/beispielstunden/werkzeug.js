@@ -1,4 +1,4 @@
-/* Beispielstunden (daten/beispielstunden/<fach>/<id>.json, zweite Stunde <id>-2.json): Arbeitsmappen erzeugen, prüfen, Arbeitsblätter als Bild ausgeben, Verzeichnis bauen.
+/* Beispielstunden (daten/beispielstunden/<fach>/<id>.json, weitere Stunden <id>-2.json bis <id>-9.json): Arbeitsmappen erzeugen, prüfen, Arbeitsblätter als Bild ausgeben, Verzeichnis bauen.
    Server: im Ordner des Repos  python3 -m http.server 8765      (anderer Ort: Umgebungsvariable BASIS)
    node tools/beispielstunden/werkzeug.js mappen <Ordner> [thema …]     je Thema eine .md mit Sachinfo samt Quellenmarken, Lehrplan, Vorschlägen; dazu bausteine.md
    node tools/beispielstunden/werkzeug.js pruefen <thema …|alle> [--bilder <Ordner>]
@@ -41,11 +41,21 @@ async function teil(liste, bilder, fest, alles) {
     /* Teilziele entstehen immer aus ihren vier Teilen (zieleMeta.teile) */
     const z = await g.evaluate(m => (m || []).map(x => x.teile ? ZielWerkstatt.satz({ form: "k", ...x.teile }) : ""), b.plan?.zieleMeta);
     if (z.length && z.every(Boolean) && JSON.stringify(z) !== JSON.stringify(b.plan.ziele)) { b.plan.ziele = z; fs.writeFileSync(path.join(DATEN, t + ".json"), JSON.stringify(b, null, 1) + "\n"); }
-    let erste = null; if (/-2$/.test(t)) try { erste = lies(path.join(DATEN, t.replace(/-2$/, ".json"))); } catch { }
-    const r = await g.evaluate(([t, b, erste]) => BSP.pruefe(t, b, erste), [t, b, erste]).catch(e => ({ f: ["Absturz: " + e.message], w: [], svg: [] }));
+    const andere = {}; for (const x of themen()) if (x !== t && x.replace(/-[2-9]$/, "") === b.thema) try { andere[x] = lies(path.join(DATEN, x + ".json")); } catch { }
+    const r = await g.evaluate(([t, b, a]) => BSP.pruefe(t, b, a), [t, b, andere]).catch(e => ({ f: ["Absturz: " + e.message], w: [], svg: [] }));
     r.f.push(...fehler.map(x => "Seite: " + x)); if (r.f.length) schlecht++;
     if (r.f.length || r.w.length || alles) console.log(`${r.f.length ? "✗" : "✓"} ${t}${r.f.map(x => "\n   FEHLER " + x).join("")}${r.w.map(x => "\n   Hinweis " + x).join("")}`);
     if (fest && !r.f.length) { for (const x of b.blaetter) if (r.fest[x.id]) x.bs = r.fest[x.id]; fs.writeFileSync(path.join(DATEN, t + ".json"), JSON.stringify(b, null, 1) + "\n"); }
+    /* Karten und Texte: ein Satz, je Bild vier Druckseiten nebeneinander; Bilder früherer Läufe vorher weg */
+    if (bilder && fs.existsSync(bilder)) for (const x of fs.readdirSync(bilder)) if (x.startsWith(t.replace("/", "-") + "-") && !/^-[2-9]-/.test(x.slice(t.length)) && x.endsWith(".png")) fs.unlinkSync(path.join(bilder, x));
+    if (bilder) for (const x of r.karten || []) {
+      const f = path.join(bilder, `${t.replace("/", "-")}-karten-${x.name}.png`); fs.mkdirSync(bilder, { recursive: true });
+      const k = await g.context().newPage(); await k.setViewportSize({ width: 800, height: 600 });
+      await k.goto(new URL("css/planung-karten.css", BASIS).href); await k.setContent(`<base href="${new URL(".", BASIS).href}"><link rel="stylesheet" href="css/app.css"><link rel="stylesheet" href="css/planung-karten.css"><body class="pk-druck"><style>body{display:flex;gap:6mm;background:#999;zoom:.5;width:max-content}section{background:#fff;flex:none;margin:0!important}.pk-seite{width:190mm;height:276mm}.pk-text{width:210mm;min-height:200mm;box-sizing:border-box}</style>${x.html}`, { waitUntil: "load", timeout: 60000 }); await k.evaluate(() => document.fonts.ready);
+      const n = await k.evaluate(() => { window.S = [...document.querySelectorAll("section")]; return S.length; });
+      for (let i = 0; i < n; i += 4) { const y = i ? f.replace(/\.png$/, `-${i / 4 + 1}.png`) : f; await k.evaluate(a => S.forEach((q, j) => { q.style.display = j >= a && j < a + 4 ? "" : "none"; }), i); await k.screenshot({ path: y, fullPage: true }); console.log("   Bild " + y); }
+      await k.close();
+    }
     if (bilder) for (const x of r.svg) {
       const f = path.join(bilder, `${t.replace("/", "-")}-${x.name}.png`); fs.mkdirSync(bilder, { recursive: true });
       await g.evaluate(async s => { const d = document.createElement("div"); d.id = "bspBild"; d.style.cssText = "position:fixed;left:0;top:0;width:660px;background:#fff;z-index:99999"; d.innerHTML = s; document.body.append(d); d.firstElementChild.style.cssText = "width:660px;height:auto;display:block;fill:revert;stroke:revert;stroke-width:revert;stroke-linecap:revert;stroke-linejoin:revert"; await Promise.all([...d.querySelectorAll("image, img")].map(b => { const u = b.getAttribute("href") || b.getAttribute("xlink:href") || b.src; if (!u) return; const q = new Image(); q.src = u; return q.decode().catch(() => { }); })); await new Promise(f => requestAnimationFrame(() => requestAnimationFrame(f))); }, x.svg);

@@ -42,8 +42,8 @@
     ],
     "diff": {
      "an": true,
-     "basis": "mit vorgezeichneten Gruppenfeldern für Vierergruppen",
-     "erw": "mit Fünfergruppen ohne Gruppenfelder"
+     "basis": "mit Gruppenfeldern, auf die für jede Vierergruppe vier Plättchen kommen",
+     "erw": "zusätzlich mit Siebenergruppen ohne Gruppenfelder"
     }
    },
    {
@@ -107,7 +107,7 @@
     ],
     "diff": {
      "an": true,
-     "basis": "mit Bildern zu der Situation",
+     "basis": "mit Plättchen auf Gruppenfeldern, die als Boote dienen",
      "erw": "mit einer eigenen Rechengeschichte, in der man aufrunden muss"
     }
    },
@@ -149,8 +149,8 @@
     "tz": [
      1
     ],
-    "lehrer": "Lässt die Kinder im Raum gehen und ruft: „Bildet Dreiergruppen!“, dann „Vierergruppen!“ und „Fünfergruppen!“.\nFragt nach jeder Runde: „Wie viele Gruppen? Wer steht noch allein?“\nSchreibt die Zahlen an und stellt die Frage: „Was machen wir mit den Kindern, die übrig sind?“",
-    "kinder": "Bilden Gruppen, zählen die Gruppen und die Übrigen.\nVermuten, wann keiner übrig bleibt, zum Beispiel: „Manchmal passt es genau, manchmal bleibt jemand übrig.“",
+    "lehrer": "Lässt die Kinder im Raum gehen und ruft nacheinander: „Bildet Sechsergruppen!“, „Fünfergruppen!“, „Siebenergruppen!“\nBittet die Übrigen jedes Mal in die Mitte: „Ihr seid jetzt die Restzähler. Wie viele Gruppen gibt es, wie viele seid ihr?“\nSchreibt nach jeder Runde an: 24 Kinder, Sechsergruppen: 4 Gruppen, 0 übrig. Fünfergruppen: 4 Gruppen, 4 übrig. Siebenergruppen: 3 Gruppen, 3 übrig.\nFragt: „Wie viele Kinder können bei Fünfergruppen höchstens übrig bleiben?“ und lässt die Vermutungen stehen.",
+    "kinder": "Bilden Gruppen, zählen die Gruppen und die Übrigen.\nDie Übrigen stellen sich in die Mitte und nennen ihre Anzahl.\nVermuten zum Beispiel: „Höchstens vier.“ „Vielleicht auch sieben.“ „Das kommt darauf an, wie viele wir sind.“",
     "medien": [
      {
       "typ": "frei",
@@ -161,7 +161,7 @@
       "name": "Tafel für die Zahlen"
      }
     ],
-    "kommentar": "Aufteilen wird zuerst mit dem eigenen Körper erlebt [[pka1d1 1]]. Die Übrigen sind nicht zu übersehen und werden zum Gesprächsanlass, bevor das Wort Rest fällt."
+    "kommentar": "Die Gruppengrößen sind so gewählt, dass bei 24 Kindern einmal nichts und zweimal etwas übrig bleibt. Wer übrig ist, bekommt eine Aufgabe und steht nicht abseits."
    },
    {
     "phase": "Hinführung",
@@ -182,15 +182,16 @@
     "kinder": "Legen Vierergruppen und sagen: „Drei Vierer passen in die 14, 2 bleiben übrig.“\nPrüfen: „3 · 4 = 12 und 12 + 2 = 14.“",
     "medien": [
      {
-      "typ": "blatt",
-      "ref": "b3"
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Tafelkarten Rest"
      },
      {
       "typ": "frei",
       "name": "14 Magnetplättchen"
      }
     ],
-    "kommentar": "Die Schreibweise mit R wird direkt an die Handlung gebunden [[pkemhdvw]]. Die Probe verbindet das Teilen mit der Malaufgabe."
+    "kommentar": "Die Schreibweise mit R entsteht Zeichen für Zeichen an der gelegten Menge: Die erste Zahl sind alle Plättchen, die zweite die Gruppengröße. Die Probe zeigt, dass kein Plättchen verloren ging."
    },
    {
     "phase": "Erarbeitung",
@@ -209,12 +210,22 @@
      3,
      5
     ],
-    "lehrer": "Erklärt den Auftrag und lässt die ersten beiden Zeilen gemeinsam beginnen.\nGeht herum und fragt: „Wie viele Gruppen sind es jetzt? Was passiert mit dem Rest, wenn du ein Plättchen dazulegst?“\nBittet Paare, die fertig sind: „Kann der Rest auch 4 sein? Legt es aus.“",
-    "kinder": "Legen nacheinander 12 bis 19 Plättchen in Vierergruppen und tragen Gruppen, Rest und Aufgabe ein. Ein Kind legt, das andere schreibt, dann tauschen.\nMarkieren gleiche Reste und untersuchen, warum es keinen Rest 4 gibt.\nSchnelle Paare teilen durch 5.",
+    "lehrer": "Erklärt den Auftrag und legt mit allen die Zeile für 12 Plättchen.\nGeht herum und fragt: „Was passiert mit dem Rest, wenn du ein Plättchen dazulegst?“\nRuft nach etwa 12 Minuten: „Jetzt alle zur zweiten Tabelle: Fünfergruppen.“\nFragt Paare, die fertig sind: „Welche Reste wird es beim Teilen durch 7 geben? Sagt es vorher, dann legt.“",
+    "kinder": "Legen 12 bis 18 Plättchen in Vierergruppen und tragen Gruppen, Rest und Aufgabe ein. Ein Kind legt, das andere schreibt, dann tauschen sie.\nLegen danach 20 bis 25 Plättchen in Fünfergruppen.\nVergleichen die Reste beider Tabellen und schreiben ihre Vermutung auf.",
     "medien": [
      {
       "typ": "blatt",
       "ref": "b1"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Gruppenfelder (Basis)"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Rollenkärtchen"
      },
      {
       "typ": "frei",
@@ -223,18 +234,28 @@
      {
       "typ": "werkz",
       "ref": "timer",
-      "name": "Timer"
+      "name": "timer"
      }
     ],
-    "kommentar": "Die Zahlen wachsen um 1, so wird das Muster der Reste 0, 1, 2, 3 sichtbar. Legen bleibt erlaubt, damit die Kinder sich später vom Material lösen können [[pka1d1 2]]. Erwartete Schwierigkeit: Manche schreiben Rest 4 und übersehen, dass das eine neue Gruppe ist.",
+    "kommentar": "Die Anzahl wächst immer um 1, so wird die Folge der Reste sichtbar. Erst die zweite Tabelle mit Fünfergruppen zeigt, dass die Grenze des Rests von der Gruppengröße abhängt. Manche schreiben Rest 4 bei Vierergruppen und übersehen die neue Gruppe.",
     "auftrag": [
      "25 Minuten",
-     "Legt die Plättchen in Vierergruppen und tragt Gruppen, Rest und Aufgabe ein.",
+     "Legt die Plättchen erst in Vierergruppen, dann in Fünfergruppen und tragt ein.",
      "Zu zweit: ein Kind legt, eines schreibt, dann wird getauscht",
      "Plättchen, Gruppenfelder, Satzanfang an der Tafel",
-     "Fertig, wenn alle Zeilen ausgefüllt sind und eure Vermutung zum Rest dasteht.",
-     "Prüft jede Zeile mit der Probe: Gruppen mal 4 plus Rest.",
+     "Fertig, wenn beide Tabellen ausgefüllt sind und eure Vermutung zum Rest dasteht.",
+     "Prüft Zeilen mit der Probe: Gruppen mal Gruppengröße plus Rest.",
      "Forscherblatt „Die Reste untersuchen“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Legt jede Anzahl auf die Gruppenfelder und sagt den Satz „… Vierer passen in die …, … bleiben übrig.“ Bei den Fünfergruppen genügen 20 bis 22 Plättchen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Schreibt zu jeder Zeile die Probe leise dazu und sagt danach alle Reste beim Teilen durch 7 voraus, bevor sie mit 15 bis 21 Plättchen prüfen."
+     }
     ]
    },
    {
@@ -247,7 +268,9 @@
     "methoden": [
      "Bewegungspause"
     ],
-    "tz": [],
+    "tz": [
+     1
+    ],
     "lehrer": "Ruft Zahlen und Gruppengrößen: „9 Kinder, Zweiergruppen.“ Die Kinder zeigen mit Fingern den Rest.",
     "kinder": "Stehen auf, strecken sich und zeigen mit den Fingern, wie viele übrig bleiben.",
     "medien": [],
@@ -267,16 +290,17 @@
     "tz": [
      3
     ],
-    "lehrer": "Überträgt die Tabelle an die Tafel und fragt: „Was fällt euch bei den Resten auf?“\nLegt 19 Plättchen aus, dann ein Plättchen dazu und fragt: „Was passiert mit dem Rest?“\nFragt weiter: „Welche Reste kann es beim Teilen durch 5 geben?“\nHält den Merksatz fest.",
-    "kinder": "Beschreiben: „Die Reste gehen 0, 1, 2, 3 und dann wieder von vorn.“\nBegründen: „Beim vierten Plättchen gibt es eine neue Gruppe.“\nSagen für 5er-Gruppen die Reste 0 bis 4 voraus.",
+    "lehrer": "Überträgt die Reste beider Tabellen untereinander an die Tafel und fragt: „Was ist gleich, was ist verschieden?“\nLegt 19 Plättchen in Vierergruppen, dann ein Plättchen dazu und fragt: „Wohin gehört das zwanzigste?“\nFragt: „Welche Reste gibt es beim Teilen durch 7?“\nHängt den Merksatz auf und vergleicht ihn mit den Vermutungen vom Einstieg.",
+    "kinder": "Beschreiben: „Bei Vierern 0, 1, 2, 3, bei Fünfern 0 bis 4, dann wieder von vorn.“\nBegründen: „Mit dem vierten Plättchen ist eine neue Gruppe voll.“\nSagen für Siebenergruppen die Reste 0 bis 6 voraus und berichtigen die Vermutungen vom Anfang.",
     "medien": [
      {
       "typ": "blatt",
       "ref": "b1"
      },
      {
-      "typ": "blatt",
-      "ref": "b3"
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Merksatz"
      },
      {
       "typ": "frei",
@@ -301,12 +325,17 @@
      2,
      4
     ],
-    "lehrer": "Stellt die Aufgaben vor und berät. Fragt bei der Bootsaufgabe: „Was passiert mit den Kindern, die übrig sind?“\nLässt ein Kind erklären, warum man hier eins mehr braucht.",
-    "kinder": "Rechnen die Aufgaben mit Rest und prüfen sie mit der Probe.\nBearbeiten die schwereren Aufgaben: Mias Fehler finden und die Bootsfrage beantworten.\nVergleichen zu zweit.",
+    "lehrer": "Stellt die Aufgaben vor und berät. Fragt bei der Bootsaufgabe: „Was passiert mit den Kindern, die übrig sind?“\nBespricht am Ende kurz die Bootsfrage: Ein Kind erklärt, warum es 6 Boote sind.",
+    "kinder": "Rechnen Aufgaben mit Rest und prüfen sie mit der Probe.\nVergleichen zu zweit und erklären: „Fünf Boote reichen nicht, drei Kinder stünden noch am Ufer.“",
     "medien": [
      {
       "typ": "blatt",
       "ref": "b2"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Gruppenfelder (Basis)"
      },
      {
       "typ": "frei",
@@ -322,6 +351,16 @@
      "Fertig, wenn Aufgabe 1 und mindestens eine weitere Aufgabe gelöst sind.",
      "Probe mit der Malaufgabe, dann mit dem Nachbarkind vergleichen.",
      "Blatt „Teilen mit Rest“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Aufgabe 1 mit Plättchen auf den Gruppenfeldern. Die Bootsfrage mit den Feldern als Booten nachlegen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Aufgaben 1 bis 4 ohne Material. Wer fertig ist, erfindet eine eigene Geschichte, bei der man wegen des Rests eins mehr braucht."
+     }
     ]
    },
    {
@@ -339,8 +378,8 @@
      3,
      4
     ],
-    "lehrer": "Kommt auf die Spielfrage vom Anfang zurück: „Wann steht niemand allein?“\nStellt die Frage: „Ein Kind sagt: 17 : 5 = 2 R 7. Was denkst du?“\nDaumenprobe: „Ich kann erklären, warum der Rest kleiner sein muss.“",
-    "kinder": "Antworten: „Wenn die Zahl in der Reihe ist.“\nWiderlegen: „7 ist mehr als 5, da passt noch eine Gruppe hinein, also 3 R 2.“\nSchätzen sich mit dem Daumen ein.",
+    "lehrer": "Kommt auf den Anfang zurück: „Wann steht beim Gruppenbilden niemand in der Mitte?“\nZeigt: „Ein Kind rechnet 17 : 5 = 2 R 7. Was sagst du ihm?“\nDaumenprobe: „Ich kann erklären, warum der Rest kleiner sein muss.“",
+    "kinder": "Antworten: „Wenn die Zahl der Kinder in der Reihe der Gruppengröße ist.“\nErklären: „Aus 7 kann man noch eine Fünfergruppe machen. Richtig ist 3 R 2.“\nSchätzen sich mit dem Daumen ein.",
     "medien": [
      {
       "typ": "frei",
@@ -350,9 +389,9 @@
     "kommentar": "Die falsche Lösung zeigt, ob die Kinder die Regel anwenden. Wer noch unsicher ist, arbeitet in der nächsten Stunde erneut mit Plättchen."
    }
   ],
-  "material": "Je Paar: Forscherblatt „Die Reste untersuchen“, etwa 30 Plättchen\nJe Kind: Blatt „Teilen mit Rest“\nFür die Tafel: Blatt „Tafelkarten“ ausdrucken, Magnetplättchen\nAußerdem: freie Fläche, Timer\nFür die Basis: ein Blatt mit gezeichneten Feldern für Vierergruppen, ein Bild von Kindern und Booten\nZwei Rollenkärtchen je Paar („Ich lege“, „Ich schreibe“)",
-  "notizen": "Didaktischer Schwerpunkt\n– Eine Einsicht: Der Rest ist immer kleiner als die Zahl, durch die geteilt wird.\n– Aufteilen (Vierergruppen) steht im Mittelpunkt, das Verteilen folgt in einer eigenen Stunde.\n\nDifferenzierung\n– Basis: Gruppenfelder, Satzanfang, Legen bei jeder Aufgabe.\n– Erweitert: Teilen durch 5, Reste beim Teilen durch 7 vorhersagen, eigene Rechengeschichte.\n– Sprache: Wörter Gruppe, übrig, Rest mit Bild an der Tafel.\n\nSicherheit\n– Vor dem Gruppenspiel Stühle und Ranzen zur Seite stellen, im Raum wird gegangen und nicht gerannt. Niemand wird zurückgewiesen, Übrige zählen ausdrücklich mit.\n\nWenn die Zeit knapp wird\n– Die Übung wird auf die Aufgaben 1 und 2 gekürzt, die Bootsaufgabe kommt in die nächste Stunde.",
-  "sachanalyse": "Grundvorstellungen\n– Beim Aufteilen ist die Gruppengröße bekannt und die Anzahl der Gruppen gesucht, beim Verteilen umgekehrt [[pkarsv 24]]\n– Aufteil- und Verteilhandlungen führen die Kinder selbst aus, in Alltagssituationen und mit gleichartigem Material [[pka1d1 1]]\nTeilen mit Rest\n– Aus dem Alltag kennen Kinder Mengen, die sich nicht ohne Rest verteilen lassen, etwa 14 Äpfel auf 3 Kinder [[pkemhdvw]]\n– Der Rest wird mit R und der übrigen Menge notiert, zum Beispiel R2 [[pkemhdvw]]\n– Die Division mit Rest bereitet ein Verständnis von Brüchen und Dezimalzahlen vor [[pkemhdvw]]\n– Gerecht heißt, dass alle gleich viele erhalten; Plättchen eignen sich, weil sie gleichwertig sind [[pkemhdvw]]\nBeziehungen zu anderen Rechenarten\n– Die Multiplikation ist die Umkehroperation der Division und hilft beim Lösen [[pkarsv 28]]\n– 24 : 8 lässt sich über die Umkehraufgabe, wiederholtes Subtrahieren oder Addieren lösen [[pka1d1 1]]\n– Das Kommutativgesetz gilt nicht für die Division [[pkarsv 28]]\n– Wiederholte Addition und Subtraktion sind fehleranfällig und bei großen Zahlen unpraktisch [[pkarsv 28]]\n– Nach ausreichendem Handeln löst man sich schrittweise vom Material [[pka1d1 2]]",
+  "material": "Je Paar: etwa 30 Plättchen, Forscherblatt\nJe Kind: Blatt „Teilen mit Rest“\nTafel: 20 Magnetplättchen\nAußerdem: freie Fläche, Timer",
+  "notizen": "Plan B\n– Ist der Raum zu eng, stehen nur 14 Kinder vorn auf, die anderen zählen.\n– Wird die Zeit knapp, entfallen Aufgabe 2 und 3 der Übung, die Bootsfrage wird gemeinsam gelöst.\nErwartete Ergebnisse\n– Vierergruppen: Reste 0, 1, 2, 3. Fünfergruppen: 0 bis 4. Durch 7: 0 bis 6.\n– Andere Klassengröße: Gruppenzahlen im Einstieg so wählen, dass einmal nichts und zweimal etwas übrig bleibt.\nSicherheit\n– Stühle und Ranzen vor dem Gruppenspiel zur Seite stellen, gehen statt rennen.\nOrganisation\n– Niemand wird weggeschickt. Die Übrigen heißen Restzähler.",
+  "sachanalyse": "Teilen mit Rest\n– Aus dem Alltag kennen Kinder Mengen, die sich nicht ohne Rest verteilen lassen, etwa 14 Äpfel auf 3 Kinder [[pkemhdvw]]\n– Der Rest wird mit R und der übrigen Menge notiert, zum Beispiel R2 [[pkemhdvw]]\n– Die Division mit Rest bereitet ein Verständnis von Brüchen und Dezimalzahlen vor [[pkemhdvw]]\n– Plättchen eignen sich für gerechtes Teilen, weil jedes Stück gleich viel gilt [[pkemhdvw]]\nAufteilen als Grundvorstellung\n– Beim Aufteilen ist die Gruppengröße bekannt und die Anzahl der Gruppen gesucht, beim Verteilen umgekehrt [[pkarsv 24]]\n– Aufteil- und Verteilhandlungen führen die Kinder selbst aus, in Alltagssituationen und mit gleichartigem Material [[pka1d1 1]]\nBeziehungen zu anderen Rechenarten\n– Die Multiplikation ist die Umkehroperation der Division und hilft beim Lösen [[pkarsv 28]]\n– Wiederholte Addition und Subtraktion sind fehleranfällig und bei großen Zahlen unpraktisch [[pkarsv 28]]\n– Nach ausreichendem Handeln löst man sich schrittweise vom Material [[pka1d1 2]]",
   "lernvoraussetzungen": "Die Kinder kennen das Teilen ohne Rest als Aufteilen und viele Einmaleinsaufgaben. Sie können Plättchen abzählen und in Gruppen ordnen. Dass etwas übrig bleiben darf und wie groß der Rest höchstens ist, wird in dieser Stunde erarbeitet.",
   "lv": {
    "vw": [
@@ -408,7 +447,7 @@
      "art": "diff"
     },
     {
-     "t": "Wortkarten Gruppe, übrig und Rest sichtbar aufhängen",
+     "t": "Tafelkarten Gruppe, übrig und Rest sichtbar aufhängen",
      "art": "sprache"
     },
     {
@@ -425,6 +464,137 @@
    "Der Schüler kann mit Hilfe der Tabelle mit eigenen Worten begründen, warum der Rest immer kleiner ist als die Zahl, durch die er teilt.",
    "Der Schüler kann bei Sachsituationen begründet die Bedeutung des Rests bestimmen.",
    "Der Schüler kann in der Partnerarbeit abwechselnd die Aufgaben Legen und Aufschreiben übernehmen."
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Wie viele Plättchen waren es?",
+   "min": 8,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Erkunden"
+   ],
+   "tz": [
+    2,
+    3
+   ],
+   "lehrer": "Sagt: „Ich habe Plättchen in Vierergruppen gelegt. Es sind 5 Gruppen und 3 bleiben übrig. Wie viele Plättchen hatte ich?“\nDann: „Bei Fünfergruppen sind es 3 Gruppen und der größte Rest, den es geben kann. Wie viele Plättchen sind das?“\nLässt die Paare eigene Rätsel dieser Art stellen.",
+   "kinder": "Legen nach oder rechnen rückwärts: 5 · 4 + 3 = 23.\nBestimmen den größten Rest 4 und rechnen 3 · 5 + 4 = 19.\nStellen dem Nachbarpaar ein Rätsel und prüfen die Antwort durch Legen.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "je Paar 30 Plättchen"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn die Übung früh fertig ist. Die Kinder kehren die Divisionsaufgabe um und brauchen dafür die Probe und die Grenze des Rests zugleich."
+  },
+  "dida": {
+   "exemplar": "Vierer- und Fünfergruppen stehen für jedes Teilen durch eine feste Zahl. Wer hier gesehen hat, warum beim Teilen durch 4 nie vier Plättchen übrig bleiben, kann dieselbe Überlegung auf jeden anderen Teiler anwenden. Die Regel wird deshalb an zwei Teilern gewonnen und an einem dritten, der 7, vorhergesagt.",
+   "gegenwart": "Beim Bilden von Mannschaften oder Tischgruppen bleibt in der Klasse oft jemand übrig. Genau diese Lage erleben die Kinder im Einstieg mit dem eigenen Körper. Auch beim Verteilen von Karten oder Süßigkeiten kennen sie den Fall, dass es nicht aufgeht.",
+   "zukunft": "Die halbschriftliche und später die schriftliche Division arbeiten in jedem Schritt mit einem Rest, der kleiner als der Teiler sein muss, sonst ist die Teilziffer zu klein. Auch Brüche und Kommazahlen beginnen mit der Frage, was mit dem Übrigen geschieht.",
+   "struktur": "Gesamtzahl, Gruppengröße, Anzahl der Gruppen und Rest hängen zusammen: Gruppen mal Gruppengröße plus Rest ergibt die Gesamtzahl. Wächst die Gesamtzahl um 1, wächst der Rest um 1, bis er eine volle Gruppe ist. Darum durchläuft der Rest immer wieder die Zahlen von 0 bis eins weniger als der Teiler.",
+   "zugang": "Die offene Frage, wie viele Kinder höchstens übrig bleiben können, entsteht im Gruppenspiel und lässt sich nicht durch Nachsehen beantworten. Danach wird sie an Plättchen untersucht, bei denen jede Veränderung um ein Stück mit der Hand ausgeführt wird.",
+   "reduktion": "Behandelt wird nur das Aufteilen in Gruppen fester Größe, weil man dabei sieht, wann eine neue Gruppe voll ist. Das Verteilen folgt an anderer Stelle. Die Zahlen bleiben unter 40, damit alles gelegt werden kann. Was mit dem Rest in einer Sachfrage geschieht, wird nur an der Bootsaufgabe angetippt.",
+   "methodik": "Erst der Körper, dann eine gemeinsame Aufgabe an der Tafel, dann die Tabelle zu zweit. Die Tabelle mit fortlaufenden Zahlen ist einzelnen Sachaufgaben vorzuziehen, weil nur so das Muster der Reste entsteht. Die Rollen Legen und Schreiben sorgen dafür, dass beide Kinder die Menge verändern. Der Merksatz kommt erst, wenn zwei Tabellen nebeneinander stehen.",
+   "diff": "Alle legen, tragen ein und begründen die Grenze des Rests. Basis hat Gruppenfelder und den Satzanfang, die Fünfertabelle darf kürzer sein. Erweitert sagt die Reste beim Teilen durch 7 voraus. Die Lehrkraft gibt die Gruppenfelder an Paare, die in der ersten Minute Plättchen nur häufen statt zu ordnen.",
+   "schwierig": "Rest 4 bei Vierergruppen: auf die vier übrigen Plättchen zeigen und fragen, ob daraus etwas wird. Gruppenzahl und Rest werden vertauscht: die Gruppen mit dem Finger zählen lassen, danach die einzelnen. Bei der Bootsfrage steht 5 als Antwort: fragen, wo die drei Kinder sitzen."
+  },
+  "vorher": [
+   {
+    "t": "30 Plättchen je Paar in Dosen abzählen",
+    "tage": 1
+   },
+   {
+    "t": "Gruppenfelder, Rollenkärtchen, Tafelkarten und Merksatz drucken und schneiden",
+    "tage": 1
+   },
+   {
+    "t": "Im Raum eine freie Fläche für das Gruppenspiel herrichten",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Tafelkarten Rest",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "die Gruppe",
+      "r": ""
+     },
+     {
+      "v": "übrig",
+      "r": ""
+     },
+     {
+      "v": "der Rest",
+      "r": ""
+     },
+     {
+      "v": "14 : 4 = 3 R 2",
+      "r": ""
+     },
+     {
+      "v": "3 · 4 + 2 = 14",
+      "r": ""
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Gruppenfelder",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "basis",
+    "saetze": 4,
+    "liste": [
+     {
+      "v": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 110 110' width='110' height='110'%3E%3Ccircle cx='30' cy='30' r='17' fill='none' stroke='black' stroke-width='3'/%3E%3Ccircle cx='80' cy='30' r='17' fill='none' stroke='black' stroke-width='3'/%3E%3Ccircle cx='30' cy='80' r='17' fill='none' stroke='black' stroke-width='3'/%3E%3Ccircle cx='80' cy='80' r='17' fill='none' stroke='black' stroke-width='3'/%3E%3Crect x='4' y='4' width='102' height='102' rx='12' fill='none' stroke='black' stroke-width='4'/%3E%3C/svg%3E",
+      "r": "",
+      "n": 8
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Rollenkärtchen",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 12,
+    "liste": [
+     {
+      "v": "Ich lege",
+      "r": "",
+      "bild": "zeichen:bauen"
+     },
+     {
+      "v": "Ich schreibe",
+      "r": "",
+      "bild": "zeichen:schreiben"
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Merksatz",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Der Rest ist immer kleiner als die Zahl, durch die du teilst.",
+      "r": ""
+     }
+    ]
+   }
   ]
  },
  "blaetter": [
@@ -433,8 +603,9 @@
    "name": "Die Reste untersuchen",
    "s": {
     "titel": "Die Reste untersuchen",
-    "groesse": 14,
-    "lin": "3"
+    "groesse": 13,
+    "lin": "3",
+    "klasse": "3"
    },
    "bs": [
     {
@@ -493,18 +664,12 @@
        "[4]",
        "[2]",
        "[18 : 4 = 4 R 2]"
-      ],
-      [
-       "19",
-       "[4]",
-       "[3]",
-       "[19 : 4 = 4 R 3]"
       ]
      ],
-     "zl": 9,
+     "zl": 8,
      "sp": 4,
      "kopf": true,
-     "zh": 10,
+     "zh": 7,
      "align": "mitte",
      "breiten": "gleich",
      "linien": "alle",
@@ -513,16 +678,79 @@
      "kopfSp": true
     },
     {
-     "anw": "Welche Reste kommen vor? Warum gibt es keinen Rest 4?",
-     "loesung": "Es gibt nur die Reste 0, 1, 2 und 3. Bei 4 übrigen Plättchen entsteht eine neue Gruppe.",
+     "text": "Legt die Plättchen jetzt in **Fünfergruppen**.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "zellen": [
+      [
+       "Plättchen",
+       "Fünfergruppen",
+       "Es bleiben",
+       "Aufgabe"
+      ],
+      [
+       "20",
+       "[4]",
+       "[0]",
+       "[20 : 5 = 4]"
+      ],
+      [
+       "21",
+       "[4]",
+       "[1]",
+       "[21 : 5 = 4 R 1]"
+      ],
+      [
+       "22",
+       "[4]",
+       "[2]",
+       "[22 : 5 = 4 R 2]"
+      ],
+      [
+       "23",
+       "[4]",
+       "[3]",
+       "[23 : 5 = 4 R 3]"
+      ],
+      [
+       "24",
+       "[4]",
+       "[4]",
+       "[24 : 5 = 4 R 4]"
+      ],
+      [
+       "25",
+       "[5]",
+       "[0]",
+       "[25 : 5 = 5]"
+      ]
+     ],
+     "zl": 7,
+     "sp": 4,
+     "kopf": true,
+     "zh": 7,
+     "align": "mitte",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": true
+    },
+    {
+     "anw": "Welche Reste gibt es? Warum ist dann Schluss?",
+     "loesung": "Vierer: 0 bis 3. Fünfer: 0 bis 4. Dann ist eine Gruppe voll.",
      "niveau": 2,
-     "z": 2,
+     "z": 1,
      "lin": "",
      "typ": "aufgabe"
     },
     {
-     "anw": "Jetzt teilt ihr durch 5. Welche Reste kann es geben?",
-     "loesung": "0, 1, 2, 3 und 4",
+     "anw": "Welche Reste gibt es beim Teilen durch 7? Sagt es voraus.",
+     "loesung": "0, 1, 2, 3, 4, 5 und 6",
      "niveau": 3,
      "z": 1,
      "lin": "",
@@ -536,7 +764,8 @@
    "s": {
     "titel": "Teilen mit Rest",
     "groesse": 14,
-    "lin": "3"
+    "lin": "3",
+    "klasse": "3"
    },
    "bs": [
     {
@@ -626,48 +855,6 @@
      "z": 2,
      "lin": "",
      "typ": "aufgabe"
-    }
-   ]
-  },
-  {
-   "id": "b3",
-   "name": "Tafelkarten: Rest",
-   "s": {
-    "titel": "Karten für die Tafel",
-    "groesse": 16,
-    "kopf": {
-     "name": false,
-     "datum": false,
-     "klasse": false,
-     "nr": false
-    },
-    "seitenzahl": false
-   },
-   "bs": [
-    {
-     "woerter": "die Gruppe, übrig, der Rest, R",
-     "art": "karte",
-     "proZeile": 2,
-     "artikel": false,
-     "groesse": 3,
-     "typ": "wortkarten"
-    },
-    {
-     "woerter": "14 : 4 = 3 R 2, 3 · 4 + 2 = 14",
-     "art": "karte",
-     "proZeile": 1,
-     "artikel": false,
-     "groesse": 3,
-     "typ": "wortkarten"
-    },
-    {
-     "titel": "Merke",
-     "text": "Der **Rest** ist immer **kleiner** als die Zahl, durch die du teilst.",
-     "beispiel": "Teilst du durch 4, sind die Reste 0, 1, 2 oder 3.",
-     "symbol": "merken",
-     "farbe": "gelb",
-     "hoehe": "inhalt",
-     "typ": "merkplakat"
     }
    ]
   }

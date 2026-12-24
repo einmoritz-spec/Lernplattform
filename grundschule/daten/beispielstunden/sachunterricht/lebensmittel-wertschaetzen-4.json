@@ -1,0 +1,731 @@
+{
+ "thema": "sachunterricht/lebensmittel-wertschaetzen",
+ "titel": "Drei Tage gewogen: Was landet bei uns wirklich im Eimer?",
+ "kurz": "Aus drei Wiegetagen wird ein Diagramm, aus Fragen an die Nachbarklasse werden Gründe und am Ende ein Antrag an die Schulleitung.",
+ "klasse": "4",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Mit eigenen Messwerten und einer Befragung Maßnahmen gegen Lebensmittelabfall an der Schule begründet vorschlagen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode",
+    "sozial"
+   ],
+   "quelle": {
+    "id": "th26-s-9",
+    "t": "verantwortungsbewusst zur Ressourcenschonung im Klassen- und Schulkontext beitragen."
+   }
+  },
+  "kinderziel": "Heute messe ich, was bei uns im Eimer landet, frage nach Gründen und schlage etwas vor, das helfen kann.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit den Messwerten von drei Tagen",
+     "mass": "genau und mit selbst gewählten Schritten",
+     "inhalt": "die Mengen als Säulendiagramm",
+     "op": "darstellen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "auf dem Raster mit Lineal, ein Kästchen für 100 g als Vorschlag",
+     "erw": "mit Summe, Durchschnitt pro Tag und eigener Frage an das Diagramm"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an der Rechnung für ein Schuljahr",
+     "mass": "kritisch",
+     "inhalt": "die Jahresmenge als bloße Schätzung",
+     "op": "beurteilen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Wir haben nur … Tage gemessen“",
+     "erw": "mit zwei Gründen und dem Vergleich mit den 74,5 kg je Person im Haushalt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "in der Befragung der Nachbarklasse",
+     "mass": "höflich und ohne Namen zu notieren",
+     "inhalt": "Gründe für übrig gebliebenes Essen",
+     "op": "erfragen"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit vorbereiteten Satzanfängen für die Fragen",
+     "erw": "mit selbst formulierten Fragen und einer Nachfrage"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am eigenen Vorschlag der Gruppe",
+     "mass": "nachvollziehbar nach Wirkung, Aufwand und Hygiene",
+     "inhalt": "eine Maßnahme gegen Lebensmittelabfall an der Schule",
+     "op": "begründen"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit drei Punktzahlen und einem Grund aus der Befragung",
+     "erw": "mit Abwägung eines Zielkonflikts, etwa zwischen Wirkung und Hygiene"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Wie viel waren es wirklich?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Brainstorming"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Stellt die beiden geschlossenen Eimer mit den Schildern „vermeidbar“ und „nicht vermeidbar“ auf eine Unterlage und deckt die Wandliste mit den Messwerten zu.\nFragt: „Drei Tage haben wir gesammelt. Was schätzt ihr: Wie viel Gramm Essbares lag an einem Tag im Eimer?“\nSchreibt jede Schätzung an, fragt: „Wovon geht ihr aus?“\nSagt das Ziel: „Heute messen wir nach, fragen nach Gründen und schreiben einen Antrag, der bei uns etwas ändern kann.“",
+    "kinder": "Schätzen in Gramm und begründen: „So viel wie zwei Äpfel“, „Mindestens eine Packung Mehl“.\nKlären, was vermeidbar ist: „Das Brot hätte man essen können, die Bananenschale nicht.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "2 Eimer mit Deckel und Schildern"
+     },
+     {
+      "typ": "frei",
+      "name": "Wandliste mit den Messwerten (verdeckt)"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Die Schätzung vorab macht den Messwert zur Antwort auf eine eigene Vermutung. Der Eimer bleibt zu, damit niemand Reste einzelner bewertet."
+   },
+   {
+    "phase": "Messwerte lesen, zeichnen und hochrechnen",
+    "min": 22,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Think-Pair-Share"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Deckt die Wandliste auf und verteilt das Protokollblatt.\nKlärt an Tag 1, wie eine Zeile ins Protokoll kommt. Fragt je Gruppe: „Wie viel ist bei euch ein Kästchen?“\nGeht herum und lässt laut rechnen: „Summe, dann durch 3.“\nGibt für die Hochrechnung an: „Ein Schuljahr hat bei uns ungefähr 190 Schultage.“",
+    "kinder": "Tragen die drei Tageswerte ein, bilden Summe und Durchschnitt.\nEinigen sich auf den Maßstab und zeichnen die sechs Säulen.\nRechnen den Durchschnitt mal 190 und wandeln Gramm in Kilogramm um.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "Lineal, Buntstifte"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Übungszahlen (nur falls die Messung fehlt)"
+     }
+    ],
+    "kommentar": "Jede Gruppe macht aus denselben Zahlen ein Bild und wählt den Maßstab selbst. Das Hochrechnen zeigt, dass kleine Mengen am Tag im Jahr groß werden.",
+    "auftrag": [
+     "22 Minuten",
+     "Tragt die Werte ein, zeichnet Säulen und rechnet auf ein Schuljahr hoch.",
+     "In der Vierergruppe, jedes Kind füllt sein Blatt aus",
+     "Wandliste, Lineal, Taschenrechner zum Prüfen",
+     "Fertig, wenn Aufgabe 1 bis 3 gelöst sind.",
+     "Vergleicht mit der Nachbargruppe.",
+     "Protokollblatt „Unser Eimer“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Trägt die Werte ein, addiert schriftlich und zeichnet die Säulen. Ein Kästchen für 100 g ist vorgeschlagen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Rechnet Durchschnitt und Jahresmenge, prüft mit dem Überschlag 600 mal 200 und überlegt, was die Zahl über ein Kind aussagt."
+     }
+    ]
+   },
+   {
+    "phase": "Nur eine Schätzung?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Unterrichtsgespräch",
+     "Tafelbild entwickeln"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Fragt: „Ist diese Jahreszahl sicher? Was könnte an anderen Tagen anders sein?“\nZeigt die Karte mit der Zahl 74,5 kg: „So viel wirft im Haushalt eine Person im Jahr weg, auch Schalen. Dürfen wir das mit unserer Zahl vergleichen?“\nHält an der Tafel fest: Unsere Zahl gilt für eine Klasse, nur für die Pause, aus drei Tagen. Jedes Kind schreibt danach zwei Gründe bei Aufgabe 4 auf.",
+    "kinder": "Nennen Gründe: „Freitags essen viele weniger“, „In der Projektwoche ist es anders“, „Kranke Kinder fehlen“.\nErkennen am Vergleich: „Das eine ist eine Person zu Hause, das andere unsere ganze Klasse in der Pause.“\nSchreiben ihre zwei Gründe auf.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Wer die Grenzen der eigenen Daten benennt, kann später ehrlich mit ihnen argumentieren."
+   },
+   {
+    "phase": "Bewegungspause: Wohin damit?",
+    "min": 4,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Bewegungspause"
+    ],
+    "tz": [],
+    "lehrer": "Ruft Dinge: „Apfelschale!“, „halbes Käsebrot!“, „Bananenschale!“, „ganze Birne!“\nBei vermeidbar strecken alle die Arme hoch, bei nicht vermeidbar gehen sie in die Hocke.",
+    "kinder": "Stehen neben dem Stuhl und bewegen sich bei jedem Ruf.\nDiskutieren kurz beim Apfel mit Druckstelle.",
+    "medien": [],
+    "kommentar": "Die Unterscheidung wird beim Bewegen wiederholt, bevor es an Gründe geht."
+   },
+   {
+    "phase": "Nach den Gründen fragen",
+    "min": 18,
+    "soz": [
+     "ga"
+    ],
+    "ort": "im Schulhaus",
+    "methoden": [
+     "Interview",
+     "Partnerinterview"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Fragt: „Die Zahl sagt, wie viel. Was sagt sie nicht?“\nLässt jede Gruppe drei Fragen notieren und prüft, dass keine nach Namen fragt und keine beschämt.\nSchickt aus jeder Gruppe zwei Reporter zur Nachbarklasse (abgesprochen), jedes Paar befragt drei Kinder.\nArbeitet mit den übrigen an ersten Ideen.",
+    "kinder": "Formulieren drei Fragen, etwa „Was bleibt oft übrig?“, „Warum?“, „Was würde helfen?“\nDie Reporter befragen und machen Striche zu jeder Antwort.\nDie anderen prüfen die Rechnung und schreiben zwei Ideen auf, die zur Zahl passen.\nDann berichten die Reporter.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Fragehilfen"
+     },
+     {
+      "typ": "frei",
+      "name": "Notizzettel, Klemmbretter"
+     }
+    ],
+    "kommentar": "Zahlen zeigen das Problem, Antworten zeigen die Ursache. Erst beides zusammen führt zu einer passenden Maßnahme.",
+    "auftrag": [
+     "18 Minuten",
+     "Findet heraus, warum Essen übrig bleibt.",
+     "Vierergruppe: zwei Reporter, zwei Ideenschreiber",
+     "Fragehilfen, Nachbarlehrkraft",
+     "Fertig, wenn drei Antworten je Frage notiert und zwei Ideen aufgeschrieben sind.",
+     "Reporter berichten der eigenen Gruppe.",
+     "Befragung in der Nachbarklasse"
+    ],
+    "teile": [
+     {
+      "n": "Reporter",
+      "t": "Stellen die Fragen, notieren Antworten als Stichwörter ohne Namen und bedanken sich."
+     },
+     {
+      "n": "Ideenschreiber",
+      "t": "Prüfen die Rechnung, lesen die Wegwerfgründe von der Tafel und notieren zwei Ideen."
+     },
+     {
+      "n": "Basis",
+      "t": "Fragt mit den Satzanfängen der Fragehilfe."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Stellt eine Nachfrage, etwa „Wann passiert das besonders oft?“"
+     }
+    ]
+   },
+   {
+    "phase": "Ideen bewerten",
+    "min": 14,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Zeigt die Bewertungstabelle: Wirkt es? Ist es leicht zu machen? Ist es sauber und sicher? Je 1 bis 3 Punkte.\nStellt Grenzfragen: „Darf ein angebissenes Brot in die Tauschkiste?“\nLässt jede Gruppe eine Idee wählen und einen Grund aus der Befragung aufschreiben.",
+    "kinder": "Tragen Tauschkiste, kleine Portion, Zettel für Eltern und eine eigene Idee ein.\nVergeben Punkte und streiten um Hygiene: „Nur Obst mit Schale und Verpacktes.“\nWählen eine Idee und begründen.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     }
+    ],
+    "kommentar": "Die drei Kriterien zwingen zum Abwägen: Die wirksamste Idee ist nicht immer die, die sich umsetzen lässt.",
+    "auftrag": [
+     "14 Minuten",
+     "Bewertet vier Ideen und wählt eine.",
+     "In der Vierergruppe",
+     "Tabelle auf dem Blatt, Notizen der Reporter",
+     "Fertig, wenn Punkte und ein Grund stehen. Wer fertig ist, löst Aufgabe 7.",
+     "Gruppensprecher liest die Idee vor.",
+     "Aufgaben 5 bis 7 auf dem Protokollblatt"
+    ]
+   },
+   {
+    "phase": "Abstimmen und Antrag schreiben",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Präsentation",
+     "Tafelbild entwickeln"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Sammelt je Gruppe die Idee mit einem Grund.\nLässt abstimmen: jedes Kind hat zwei Punkte, nicht beide auf die eigene Idee.\nFüllt mit der Klasse den Antrag an die Schulleitung aus und fragt: „Wann wiegen wir wieder?“",
+    "kinder": "Stellen ihre Idee in zwei Sätzen vor.\nKleben Punkte.\nDiktieren den Antrag und legen den Wiegetermin in vier Wochen fest.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Antrag an die Schulleitung"
+     },
+     {
+      "typ": "frei",
+      "name": "48 Klebepunkte"
+     }
+    ],
+    "kommentar": "Ein echter Adressat macht aus der Stunde eine Handlung. Der Wiegetermin verhindert, dass niemand mehr nachschaut."
+   },
+   {
+    "phase": "Reflexion: Was haben unsere Zahlen bewirkt?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Daumenprobe"
+    ],
+    "tz": [
+     2,
+     4
+    ],
+    "lehrer": "Zeigt die Schätzungen vom Anfang neben den Messwerten: „Wo lagt ihr richtig?“\nFragt: „Womit habt ihr im Antrag überzeugt, mit der Zahl oder mit den Gründen?“\nDaumenprobe: „Ich traue unserer Jahreszahl ein bisschen, sehr oder gar nicht, weil …“",
+    "kinder": "Vergleichen Schätzung und Messung.\nSagen zum Beispiel: „Die Gründe, weil die Schulleitung weiß, was hilft.“\nBegründen ihr Daumenzeichen mit der kurzen Messzeit.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Tafelbild"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     }
+    ],
+    "kommentar": "Der Rückblick trennt, was gemessen und was vermutet wurde, und hält die Aufgabe offen, bis erneut gewogen ist."
+   }
+  ],
+  "material": "Vorbereitet: 2 Eimer mit Deckel und 6 Beutel zum Einhängen, Schilder „vermeidbar“ und „nicht vermeidbar“, Einmalhandschuhe, Küchenwaage, Wandliste für die Messwerte\nJe Kind: Protokollblatt, Lineal, Stifte\nJe Gruppe: Klemmbrett, Notizzettel\n48 Klebepunkte, Taschenrechner zum Prüfen",
+  "notizen": "Plan B\n– Messung ausgefallen: Übungszahlen verwenden und so benennen.\n– Keine Nachbarklasse frei: Die Gruppen befragen sich gegenseitig, jeweils reihum die nächste Gruppe.\nErwartete Ergebnisse\n– Gründe etwa: keinen Hunger, zu viel in der Dose, zu wenig Zeit, schmeckt nicht.\nSicherheit und Organisation\n– Sammeln nur mit Deckel, Wiegen mit Handschuhen, Reste täglich in die Biotonne, danach Hände waschen.\n– Nie fragen oder sagen, wer etwas weggeworfen hat.\n– Tauschkiste nur mit Obst in Schale und Verpacktem, mit der Schulleitung klären.\n– Den Antrag übergibt die Klasse erst, wenn die Lehrkraft ihn gelesen hat.",
+  "sachanalyse": "Wie viel und wo\n– In Deutschland fallen jährlich rund 11 Millionen Tonnen Lebensmittelabfälle an, 58 % in privaten Haushalten [[zgt 1]]\n– Je Person sind es im Haushalt 74,5 kg im Jahr; darin stecken auch Schalen und Kaffeesatz, knapp die Hälfte wäre vermeidbar [[zgt 1]]\n– Unter den vermeidbaren Abfällen liegen Obst und Gemüse mit 35 % vorn, Brot und Backwaren machen 13 % aus [[zgt 1]]\nWarum\n– Verdorben ist der häufigste Grund (36 %), dann zu viel gekocht oder aufgetan (21 %) und unappetitlich oder alt (18 %); das Mindesthaltbarkeitsdatum ist nur selten der Grund (5 %) [[zgt 1]]\nFolgen\n– Verschwendung heißt, dass mehr erzeugt werden muss, mit mehr Wasser, Energie und Fläche, was Preise treiben kann [[zgt 4]]\n– Für ein Kilogramm Äpfel werden mehr als 800 Liter Wasser gebraucht [[zgt 4]]\nSelbst erforschen\n– Eine anonyme Umfrage zu Wegwerfen und Resten eignet sich als Forscherprojekt [[zgt 2–3]]\n– Eine Mensa-Recherche mit eigenen Fragen und Auswertung fordert fortgeschrittene Kinder heraus [[mlr mlr:8]]\n– Was einzelne Kinder wegwerfen, wird nicht vor der Klasse besprochen oder bewertet [[zgt 2]]",
+  "lernvoraussetzungen": "Die Kinder können Tabellen ausfüllen, schriftlich addieren und multiplizieren und ein Säulendiagramm lesen. Gramm und Kilogramm sind bekannt. Befragungen haben nicht alle schon durchgeführt.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Gramm in Kilogramm umwandeln",
+     "kb": "sach",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "Säulen mit gleichem Maßstab zeichnen",
+     "kb": "methode",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "jemandem eine Frage stellen und die Antwort notieren",
+     "kb": "selbst",
+     "tz": [
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Weggeworfen wird vor allem im Supermarkt."
+    },
+    {
+     "t": "Eine hochgerechnete Zahl ist genauso sicher wie eine gemessene."
+    },
+    {
+     "t": "Was in den Eimer kommt, ist sowieso verdorben."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Vorschlag zum Maßstab und Fragehilfen für Kinder mit Unterstützungsbedarf",
+     "art": "diff"
+    },
+    {
+     "t": "Durchschnitt, Überschlag und Zielkonflikt für schnelle Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "vermeidbar, Durchschnitt und Schätzung an der Tafel erklären",
+     "art": "sprache"
+    },
+    {
+     "t": "Nachbarklasse und Schulleitung vorab einbeziehen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Nachbarklasse um eine Befragung von 20 Minuten bitten und die Schulleitung über den Antrag informieren",
+    "tage": 14
+   },
+   {
+    "t": "Eimer beschriften, Beutel zum Einhängen, Küchenwaage und Handschuhe bereitstellen. Gewogen wird nur der Beutel, nicht der Eimer. Mit der Klasse die Regel für das Sammeln verabreden",
+    "tage": 5
+   },
+   {
+    "t": "Erster Sammeltag: nach der Pause wiegen und Werte an die Wandliste schreiben",
+    "tage": 3
+   },
+   {
+    "t": "Zweiter Sammeltag: wiegen und eintragen",
+    "tage": 2
+   },
+   {
+    "t": "Dritter Sammeltag: wiegen, eintragen, Eimer leeren und säubern",
+    "tage": 1
+   },
+   {
+    "t": "Protokollblätter, Fragehilfen und Antrag drucken",
+    "tage": 1
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Übungszahlen",
+    "art": "text",
+    "text": "Nur verwenden, wenn die eigene Messung ausfällt. Den Kindern sagen, dass es Übungszahlen sind.\n\nTag 1: vermeidbar 640 g, nicht vermeidbar 410 g\nTag 2: vermeidbar 520 g, nicht vermeidbar 390 g\nTag 3: vermeidbar 580 g, nicht vermeidbar 460 g\n\nLösung: Summe 1740 g und 1260 g. Durchschnitt 580 g und 420 g.\nSchuljahr mit 190 Tagen: 580 g mal 190 = 110200 g, etwa 110 kg vermeidbar. 420 g mal 190 = 79800 g, etwa 80 kg nicht vermeidbar."
+   },
+   {
+    "id": "k2",
+    "name": "Fragehilfen",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "basis",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Was bleibt bei dir oft übrig?",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Warum bleibt es übrig?",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Was würde dir helfen, dass es nicht im Eimer landet?",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Wann passiert das besonders oft?",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Antrag an die Schulleitung",
+    "art": "text",
+    "text": "Liebe Schulleitung,\nwir haben drei Tage lang in unserer Klasse gewogen, was in der Pause im Eimer landet. Im Durchschnitt waren es am Tag ____ g Essbares. Das wären in einem Schuljahr ungefähr ____ kg. Das ist nur eine Schätzung, weil ____.\nAls Gründe haben Kinder genannt: ____.\nWir schlagen vor: ____.\nDafür brauchen wir: ____.\nAm ____ wiegen wir noch einmal und berichten.\nViele Grüße, die Klasse ____"
+   },
+   {
+    "id": "k4",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Unser Eimer\n\nUnsere Schätzung: ____ g\nGemessen im Durchschnitt: ____ g\nIm Schuljahr ungefähr: ____ kg (Schätzung!)\n\nNur unsere Klasse, nur Pause, nur 3 Tage\nHaushalt: 74,5 kg je Person im Jahr, mit Schalen\n\nWarum bleibt etwas übrig?  |  Was hilft?"
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Wasser im Apfel",
+   "min": 6,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Aufgaben bearbeiten"
+   ],
+   "tz": [
+    2
+   ],
+   "lehrer": "Sagt: „Für 1 kg Äpfel braucht man mehr als 800 Liter Wasser. Ihr werft 500 g Äpfel weg. Wie viel Wasser war darin ungefähr?“\nFragt: „Was zählt außer dem Wasser noch mit?“",
+   "kinder": "Rechnen: die Hälfte von 800 Litern sind mehr als 400 Liter.\nNennen Arbeit, Fahrt und Verpackung.",
+   "medien": [],
+   "kommentar": "Lohnt sich, wenn der Antrag früh steht. Die Gramm aus dem Eimer bekommen eine zweite Bedeutung."
+  },
+  "dida": {
+   "exemplar": "Die Reste in der Pause stehen für die Frage, wie man aus einem Alltagsärger ein Vorhaben macht: erst messen, dann Ursachen erkunden, dann eine Lösung prüfen. Dieser Weg lässt sich auf Strom, Papier oder Wasser an der Schule übertragen.",
+   "gegenwart": "Viertklässler sehen täglich, was aus der Brotdose im Eimer landet, und viele ärgern sich darüber oder tun es selbst. Die Stunde nutzt ihre eigene Klasse als Untersuchungsfeld und gibt ihnen mit dem Antrag eine Stimme gegenüber Erwachsenen.",
+   "zukunft": "Diagramme mit selbst gewähltem Maßstab, Durchschnitt und Hochrechnung werden in Mathematik und in weiterführenden Fächern wieder gebraucht. Die Unterscheidung von gemessen und geschätzt ist eine Grundlage, um Zahlen in Nachrichten zu prüfen.",
+   "struktur": "Menge, Ursache und Maßnahme hängen zusammen: Die Waage sagt, wie groß das Problem ist, die Befragung, woher es kommt. Eine Maßnahme wirkt nur, wenn sie zur Ursache passt. Die Hochrechnung hängt davon ab, wie typisch die drei Tage waren.",
+   "zugang": "Der verschlossene Eimer mit der Frage nach den Gramm weckt eine Vermutung, die man nur durch Nachsehen entscheiden kann. Die eigene Schätzung an der Tafel macht den Messwert spannend. Der echte Antrag gibt jeder Rechnung einen Zweck.",
+   "reduktion": "Untersucht wird nur die Pause einer Klasse über drei Tage. Die Kette vom Feld bis zum Handel bleibt weg. Der Durchschnitt wird als Summe geteilt durch drei eingeführt. Die 190 Schultage sind eine runde Annahme, die für eine Schätzung genügt.",
+   "methodik": "Gemessen wird schon an den Tagen davor, damit die Stunde mit echten Zahlen beginnt. Die Befragung folgt erst nach dem Diagramm, weil die Kinder dann wissen, was sie erklären wollen. Reporter in einer Nachbarklasse liefern Antworten, die die eigene Klasse nicht schon kennt.",
+   "diff": "Alle zeichnen, rechnen, bewerten und stimmen ab. Basis hat den Vorschlag zum Maßstab und die Fragehilfen. Erweitert rechnet mit Überschlag, fragt nach und benennt den Nachteil der eigenen Idee. Entschieden wird bei der ersten Tabelle: Wer die Summe sicher bildet, rechnet weiter.",
+   "schwierig": "Kinder verwechseln Summe und Durchschnitt: an drei gleich hohen Türmen zeigen, was Aufteilen heißt. Jemand nennt, wer viel wegwirft: sofort stoppen, es zählt nur die Summe. Die Nachbarklasse antwortet albern: höflich danken und nur brauchbare Stichwörter zählen.",
+   "bildung": "Die Kinder erfahren, dass Zahlen ein Problem sichtbar machen, aber nicht erklären, und dass sie mit Belegen Erwachsene überzeugen können. Sie erleben, dass Mitbestimmen bedeutet, auch die Schwächen des eigenen Vorschlags zu nennen.",
+   "lernaufgabe": "„Findet heraus, wie viel bei uns im Eimer landet und warum, und schlagt der Schulleitung etwas vor, das wirklich helfen kann.“ Die Aufgabe ist offen, verlangt eigene Entscheidungen zu Maßstab, Fragen und Idee und hat einen Adressaten, der antworten kann.",
+   "momente": "Beim Maßstab: Prüft die Gruppe, ob die höchste Säule passt? Beim Vergleich mit 74,5 kg: Bemerkt ein Kind, dass Person und Klasse verschieden sind? Beim Bewerten: Stützt sich der Grund auf die Befragung oder nur auf Geschmack der Gruppe?"
+  },
+  "ziele": [
+   "Der Schüler kann mit den Messwerten von drei Tagen genau und mit selbst gewählten Schritten die Mengen als Säulendiagramm darstellen.",
+   "Der Schüler kann an der Rechnung für ein Schuljahr kritisch die Jahresmenge als bloße Schätzung beurteilen.",
+   "Der Schüler kann in der Befragung der Nachbarklasse höflich und ohne Namen zu notieren Gründe für übrig gebliebenes Essen erfragen.",
+   "Der Schüler kann am eigenen Vorschlag der Gruppe nachvollziehbar nach Wirkung, Aufwand und Hygiene eine Maßnahme gegen Lebensmittelabfall an der Schule begründen."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Unser Eimer: Messprotokoll",
+   "s": {
+    "titel": "Unser Eimer: Messen, rechnen, vorschlagen",
+    "groesse": 13,
+    "lin": "4",
+    "klasse": "4"
+   },
+   "bs": [
+    {
+     "anw": "Trage die Messwerte der drei Tage ein. Berechne die Summe und den Durchschnitt pro Tag.",
+     "loesung": "",
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "",
+       "vermeidbar (g)",
+       "nicht vermeidbar (g)"
+      ],
+      [
+       "Tag 1",
+       "",
+       ""
+      ],
+      [
+       "Tag 2",
+       "",
+       ""
+      ],
+      [
+       "Tag 3",
+       "",
+       ""
+      ],
+      [
+       "Summe",
+       "",
+       ""
+      ],
+      [
+       "pro Tag (Summe : 3)",
+       "",
+       ""
+      ]
+     ],
+     "zl": 6,
+     "sp": 3,
+     "kopf": true,
+     "zh": 8,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": true
+    },
+    {
+     "anw": "Wähle: Ein Kästchen sind . . . . . Gramm. Schreibe die Zahlen an die Achse und zeichne sechs Säulen.",
+     "loesung": "",
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "src": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 240 192' width='960' height='768' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M36 138H236' stroke='%23999' stroke-width='0.7'/%3E%3Cpath d='M36 126H236' stroke='%23999' stroke-width='0.7'/%3E%3Cpath d='M36 114H236' stroke='%23999' stroke-width='0.7'/%3E%3Cpath d='M36 102H236' stroke='%23999' stroke-width='0.7'/%3E%3Cpath d='M36 90H236' stroke='%23999' stroke-width='0.7'/%3E%3Cpath d='M36 78H236' stroke='%23999' stroke-width='0.7'/%3E%3Cpath d='M36 66H236' stroke='%23999' stroke-width='0.7'/%3E%3Cpath d='M36 54H236' stroke='%23999' stroke-width='0.7'/%3E%3Cpath d='M36 42H236' stroke='%23999' stroke-width='0.7'/%3E%3Cpath d='M36 30H236' stroke='%23999' stroke-width='0.7'/%3E%3Cpath d='M36 20V150H236'/%3E%3Ctext x='70' y='172' font-family='sans-serif' font-size='10' text-anchor='middle' fill='black' stroke='none'%3ETag 1%3C/text%3E%3Ctext x='59' y='161' font-family='sans-serif' font-size='9' text-anchor='middle' fill='black' stroke='none'%3Ev%3C/text%3E%3Ctext x='81' y='161' font-family='sans-serif' font-size='9' text-anchor='middle' fill='black' stroke='none'%3En%3C/text%3E%3Cpath d='M48 150v3h44v-3M70 150v3'/%3E%3Ctext x='135' y='172' font-family='sans-serif' font-size='10' text-anchor='middle' fill='black' stroke='none'%3ETag 2%3C/text%3E%3Ctext x='124' y='161' font-family='sans-serif' font-size='9' text-anchor='middle' fill='black' stroke='none'%3Ev%3C/text%3E%3Ctext x='146' y='161' font-family='sans-serif' font-size='9' text-anchor='middle' fill='black' stroke='none'%3En%3C/text%3E%3Cpath d='M113 150v3h44v-3M135 150v3'/%3E%3Ctext x='200' y='172' font-family='sans-serif' font-size='10' text-anchor='middle' fill='black' stroke='none'%3ETag 3%3C/text%3E%3Ctext x='189' y='161' font-family='sans-serif' font-size='9' text-anchor='middle' fill='black' stroke='none'%3Ev%3C/text%3E%3Ctext x='211' y='161' font-family='sans-serif' font-size='9' text-anchor='middle' fill='black' stroke='none'%3En%3C/text%3E%3Cpath d='M178 150v3h44v-3M200 150v3'/%3E%3Ctext x='20' y='14' font-family='sans-serif' font-size='9' text-anchor='middle' fill='black' stroke='none'%3EGramm%3C/text%3E%3Ctext x='4' y='188' font-family='sans-serif' font-size='9' text-anchor='start' fill='black' stroke='none'%3Ev = vermeidbar     n = nicht vermeidbar%3C/text%3E%3C/svg%3E",
+     "ratio": 0.8,
+     "breite": 66,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "typ": "bild"
+    },
+    {
+     "anw": "Rechne: Durchschnitt (vermeidbar) mal 190 Schultage. Wie viele Kilogramm sind das ungefähr?",
+     "loesung": "Beispiel: 580 g · 190, etwa 110 kg.",
+     "niveau": 2,
+     "z": 3,
+     "lin": "k5",
+     "typ": "aufgabe"
+    },
+    {
+     "typ": "umbruch"
+    },
+    {
+     "anw": "Warum ist deine Jahreszahl nur eine Schätzung? Schreibe zwei Gründe.",
+     "loesung": "Nur drei Tage gemessen. An anderen Tagen fehlen Kinder.",
+     "niveau": 2,
+     "z": 4,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Bewertet die Ideen mit 1 bis 3 Punkten. 3 heißt: wirkt stark, ist leicht zu machen, ist sehr sauber.",
+     "loesung": "Punkte mit Grund. Tauschkiste nur für Verpacktes.",
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Idee",
+       "wirkt",
+       "leicht",
+       "sauber",
+       "Summe"
+      ],
+      [
+       "Tauschkiste",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "erst kleine Portion",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Zettel für Eltern",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       "",
+       ""
+      ]
+     ],
+     "zl": 5,
+     "sp": 5,
+     "kopf": true,
+     "zh": 11,
+     "align": "links",
+     "breiten": "inhalt",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Unsere Idee und ein Grund aus der Befragung:",
+     "loesung": "Beispiel: kleine Portion, die Dose ist oft zu voll.",
+     "niveau": 0,
+     "z": 4,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Welcher Nachteil bleibt bei eurer Idee? Wie geht ihr damit um?",
+     "loesung": "Beispiel: Wer Hunger hat, holt nach.",
+     "niveau": 3,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

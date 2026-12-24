@@ -1,0 +1,958 @@
+{
+ "thema": "sachunterricht/koerper-sinne",
+ "titel": "Apfel oder Birne? Wir prüfen, ob die Nase mitschmeckt",
+ "kurz": "Die Kinder planen einen fairen Geschmackstest, führen ihn mit und ohne Nase durch, werten Säulen aus und prüfen, was der Versuch wirklich zeigt.",
+ "klasse": "4",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "In einem selbst geplanten Versuch die Leistung der Sinne untersuchen und die Aussagekraft der Ergebnisse beurteilen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-s-1",
+    "t": "die Leistungsfähigkeit der menschlichen Sinne anhand von Versuchen erfahren und deren Bedeutung erfassen"
+   }
+  },
+  "kinderziel": "Heute prüfe ich selbst, ob meine Nase beim Schmecken hilft.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit den Planungsfragen",
+     "mass": "so, dass sich zwischen zwei Proben nur die Nase unterscheidet,",
+     "inhalt": "einen Geschmackstest",
+     "op": "planen"
+    },
+    "th": [
+     "methode",
+     "sach"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "durch Ordnen der Karten des Bildplans",
+     "erw": "mit einer Störung, die der Plan ausschaltet"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "in der Vierergruppe nach dem Ablaufplan",
+     "mass": "genau und ohne zu verraten",
+     "inhalt": "den Test",
+     "op": "durchführen"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit Strichen für richtig geratene Proben",
+     "erw": "mit einer Notiz zu allem, was beim Testen stört"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an der Klassentabelle und im Säulendiagramm",
+     "mass": "mit Zahlen",
+     "inhalt": "die richtigen Antworten mit offener und zugehaltener Nase",
+     "op": "vergleichen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "an den Summen für offen und zu",
+     "erw": "je Lebensmittel, auch mit Blick auf das Raten"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "im Forscherkongress",
+     "mass": "begründet",
+     "inhalt": "",
+     "op": "beurteilen",
+     "nach": "was der Versuch zeigt und was er offen lässt"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Wir wissen jetzt, dass …“",
+     "erw": "mit einer Grenze des Versuchs und einer Verbesserung für den zweiten Durchgang"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Eine Behauptung auf dem Prüfstand",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Blitzlicht"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Schreibt an: „Geschmack passiert nur auf der Zunge.“ Wartet.\nLässt jedes Kind mit dem Daumen zeigen: stimmt, stimmt nicht, weiß nicht. Zählt und notiert die Zahlen.\nFragt: „Woher weißt du das? Wie könnten wir es prüfen?“",
+    "kinder": "Stimmen ab und begründen: „Bei Schnupfen schmecke ich weniger.“ „Die Zunge merkt süß.“\nSchlagen vor: „Nase zuhalten“, „Augen zu“, „verschiedene Sachen probieren“.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Eine prüfbare Behauptung mit offenem Ausgang gibt dem Versuch einen Zweck. Die erste Abstimmung wird am Ende wieder gebraucht."
+   },
+   {
+    "phase": "Planen: Wie prüfen wir das fair?",
+    "min": 14,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Think-Pair-Share",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Zeigt vier Schalen mit Würfeln: Apfel, Birne, Möhre, Kohlrabi.\nStellt die Frage: „Plant einen Test, der zeigt, ob die Nase beim Schmecken hilft. Was darf sich ändern, was muss gleich bleiben?“\nGibt jedem Kind 3 Minuten allein, dann der Gruppe.\nFragt an den Tischen: „Woran merkt ihr, dass es an der Nase liegt und nicht an etwas anderem?“",
+    "kinder": "Denken allein, dann planen sie gemeinsam und schreiben Plan auf Seite 1.\nSagen zum Beispiel: „Gleiche Würfel, Augen zu, einmal Nase zu, einmal offen.“",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Bildplan"
+     },
+     {
+      "typ": "frei",
+      "name": "4 Vorzeigeschalen"
+     }
+    ],
+    "kommentar": "Die Kinder erfinden das faire Prüfen selbst. So wird die Regel „nur eine Sache ändern“ zur eigenen Einsicht.",
+    "auftrag": [
+     "14 Minuten",
+     "Plant den Test: Was ändert ihr, was bleibt gleich?",
+     "Erst allein, dann zu viert",
+     "Planungsfragen auf dem Blatt, Bildplan",
+     "Fertig, wenn alle vier Felder gefüllt sind.",
+     "Vergleich in der Planprüfung",
+     "Blatt Seite 1, Aufgaben 1 bis 4"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Die Gruppe ordnet die sechs Karten des Bildplans in eine sinnvolle Reihenfolge und schreibt danach den Plan ab."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Die Gruppe plant ohne Karten und nennt zwei Dinge, die den Test verderben könnten."
+     }
+    ]
+   },
+   {
+    "phase": "Planprüfung: Was würde den Versuch verderben?",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Unterrichtsgespräch",
+     "Tafelbild entwickeln"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Lässt zwei Gruppen ihren Plan vorstellen.\nSpielt Störfälle: „Die Testerin sieht den Würfel.“ „Der Würfel ist doppelt so groß.“ „Vorher war noch Birne im Mund.“ „Der Geber sagt: mmh, süß.“\nEinigt die Klasse auf einen Plan und hängt ihn an.\nZeigt Ablaufkarten A bis D: „Jede Reihenfolge ist anders. Die Testerin darf die Karte nicht sehen.“",
+    "kinder": "Erklären zu jedem Störfall, was man dann nicht mehr weiß.\nErgänzen: Augen zu, gleiche Würfelgröße, Wasser trinken, niemand verrät etwas.\nHalten ihren Plan in den Rahmen auf dem Blatt fest.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Störfälle"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Störfälle machen Fairness anschaulich. Ein gemeinsamer Plan ist nötig, damit die Zahlen aller Gruppen addiert werden dürfen."
+   },
+   {
+    "phase": "Testen: Kosten, raten, notieren",
+    "min": 26,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Versuch",
+     "Beobachten"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Erinnert an Händewaschen und verteilt Teller mit 32 Würfeln, Zahnstocher, Wasser und Ablaufkarten.\nLegt fest: Das Kind mit Allergie oder ohne Lust zum Kosten gibt, protokolliert oder wacht.\nGeht herum und prüft: Augen zu, Würfel ohne Kommentar. Bei „zu“ bleibt die Nase zu, bis geraten ist.\nSagt nach je 6 Minuten: „Rollen wechseln.“",
+    "kinder": "Vier Rollen: Testerin oder Tester, Geber, Protokoll, Wächter.\nDie Testperson hält bei „zu“ die Nase zu, bevor der Würfel in den Mund kommt, kaut und nennt eines der vier Lebensmittel. Erst dann lässt sie los.\nDas Protokollkind trägt auf dem Blatt der Testperson ein. Nach 8 Proben wechseln alle eine Rolle weiter.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Ablaufkarten A bis D"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "je Gruppe 1 Teller mit Würfeln, 32 Zahnstocher, 4 Becher Wasser"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Feste Reihenfolgen verhindern Erraten durch Abzählen. Jedes Kind ist einmal Testperson, jede Sorte wird je Kind einmal mit und einmal ohne Nase gekostet.",
+    "auftrag": [
+     "26 Minuten",
+     "Testet nach eurer Ablaufkarte: 8 Proben je Testperson.",
+     "Vierergruppe mit Rollen",
+     "Plan an der Tafel, Ablaufkarte",
+     "Fertig, wenn alle vier Kinder getestet haben.",
+     "Wächter prüft, ob alle 8 Zeilen ausgefüllt sind.",
+     "Protokoll auf Seite 1"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Führt den Plan mit Karten aus und zählt am Ende die Striche für richtig."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Achtet zusätzlich auf Störungen und notiert, wodurch jemand raten konnte."
+     }
+    ]
+   },
+   {
+    "phase": "Auswerten: Klassentabelle und Säulen",
+    "min": 14,
+    "soz": [
+     "kl",
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Tafelbild entwickeln",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Ruft Gruppe für Gruppe die Zahlen ab und schreibt sie in die Tafeltabelle: je Lebensmittel „offen richtig“ und „zu richtig“.\nLässt die Summen im Kopf rechnen. Jede Zahl ist höchstens 24.\nFragt: „Wenn man nur rät, trifft man etwa jedes vierte Mal. Wie viele von 24 sind das?“\nZeigt, wie zwei Kästchen für 2 richtige Antworten ausgemalt werden.",
+    "kinder": "Nennen ihre Zahlen, addieren und tragen die Summen ein.\nMalen die Säulen.\nRechnen: „24 geteilt durch 4 ist 6.“\nVergleichen: „Ohne Nase sind es bei Apfel und Birne weniger.“ Oder: „Bei uns ist kaum ein Unterschied.“",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Erst die große Zahl der ganzen Klasse macht einen Unterschied glaubwürdig. Die Rate-Zahl schützt davor, jeden Treffer für Schmecken zu halten.",
+    "auftrag": [
+     "14 Minuten",
+     "Tragt die Klassenzahlen ein und malt die Säulen.",
+     "Zu zweit",
+     "Tafeltabelle, Beispielkästchen",
+     "Fertig, wenn eure Säulen gemalt sind.",
+     "Vergleich mit dem Partnerkind",
+     "Blatt Seite 2, Klassenergebnis und Säulen"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Malt die vier Säulen für Apfel und Birne."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Malt alle acht Säulen und sucht eine Sorte, die auch ohne Nase oft erkannt wird."
+     }
+    ]
+   },
+   {
+    "phase": "Forscherkongress",
+    "min": 10,
+    "soz": [
+     "kl",
+     "ga"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Fragt: „Warum wird Möhre vielleicht auch mit zugehaltener Nase erkannt?“ „Was hat der Mund außer Geschmack noch gemeldet?“\nFragt: „Was wissen wir jetzt, was noch nicht?“ Legt zwei Spalten an.\nBeziffert: „Wer hat eine Idee für einen zweiten Durchgang?“",
+    "kinder": "Antworten: „Sie ist hart und knackt, das fühlt man.“ „Manches war nur geraten.“\nUnterscheiden: „Die Nase half hier.“ „Ob das bei jedem Essen so ist, wissen wir nicht.“\nSchlagen vor: alles gerieben reichen, damit man nichts fühlt.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     }
+    ],
+    "kommentar": "Die ehrliche Grenze gehört zur Forschung: Ein Versuch beantwortet eine Frage, nicht alle.",
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Ergänzt den Satz „Wir wissen jetzt, dass …“."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Schreibt eine Störung und eine Verbesserung für den zweiten Durchgang auf."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Stimmt die Behauptung noch?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Daumenprobe"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Zeigt auf die Zahlen vom Anfang: „Stimmt: Geschmack passiert nur auf der Zunge?“\nLässt erneut mit dem Daumen abstimmen und vergleicht.\nSagt: „Sinne arbeiten zusammen, und das Gehirn setzt die Meldungen zusammen.“\nBlitzlicht: „Beim Planen war für mich schwer …“",
+    "kinder": "Stimmen ab und begründen mit einer Zahl aus der Tabelle.\nNennen: „gleiche Würfel“, „nicht verraten“, „nur die Nase ändern“.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Der Vergleich der beiden Abstimmungen zeigt, ob Daten die Meinung verändern. Der letzte Impuls sichert das Vorgehen."
+   }
+  ],
+  "material": "Für 6 Gruppen: 3 Äpfel, 3 Birnen, 4 Möhren, 2 Kohlrabi, geschält und in Würfel von 1 cm geschnitten (48 Würfel je Sorte)\nJe Gruppe: 1 Teller mit Fächern für die 4 Sorten, 32 Zahnstocher, 4 Becher mit Wasser, 1 Küchentuch\nSchälmesser und Brett für die Lehrkraft, 4 Vorzeigeschalen",
+  "notizen": "Plan B\n– Zeit knapp: nur die vier Säulen für Apfel und Birne malen.\n– Lebensmittel nicht möglich: mit zwei Sorten Fruchtsaft in Bechern testen.\nErwartete Ergebnisse\n– Mit zugehaltener Nase werden Apfel und Birne meist schlechter erkannt. Möhre und Kohlrabi erkennt man oft auch an der Härte. Ein anderes Ergebnis bleibt stehen, dann wird nach Störungen gesucht.\n– Gruppen, die früh fertig sind, prüfen ihr Protokoll und überlegen eine Verbesserung.\nSicherheit und Hygiene\n– Manche Kinder mit Pollenallergie vertragen Apfel, Birne oder Möhre nicht. Wer nicht kosten darf, gibt, schreibt oder wacht.\n– Hände waschen, jeder Würfel mit eigenem Zahnstocher, im Sitzen kauen.\n– Niemand muss probieren.",
+  "sachanalyse": "Schmecken und Riechen\n– Die Zunge schmeckt nur wenige Richtungen, die Nase erkennt Obst an seinen Aromastoffen [[gigleich]] [[ods 10]]\n– Mit zugehaltener Nase sind Apfel und Birne schwer zu unterscheiden [[gigleich]] [[ods 10]]\n– Die Zunge unterscheidet süß, sauer, salzig, bitter und umami [[gigesch]] [[ods 10]]\nVom Reiz zur Wahrnehmung\n– Reize laufen über Nerven zum Gehirn, erst dort entsteht die Wahrnehmung [[iqohr]]\n– Reichen die Angaben der Sinne nicht, ergänzt das Gehirn aus Erfahrung und kann sich irren [[dgillu]]\n– Derselbe Reiz wird nicht immer gleich gedeutet [[boeschl18 123]]\nRegeln beim Kosten\n– Beim bewussten Kosten ist man ruhig und setzt alle Sinne ein [[mot 17]] [[sas 7]]\n– Niemand verrät seine Eindrücke vorab [[mot 17]] [[sas 7]]",
+  "lernvoraussetzungen": "Die Kinder können mit Tabellen umgehen, bis 24 addieren, durch 4 teilen und in Gruppen Rollen übernehmen. Versuche wurden schon durchgeführt, eigenständiges Planen ist neu.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Säulen nach Zahlen ausmalen",
+     "kb": "methode",
+     "tz": [
+      3
+     ]
+    },
+    {
+     "t": "Aussagen mit „weil“ begründen",
+     "kb": "sach",
+     "tz": [
+      1,
+      4
+     ]
+    },
+    {
+     "t": "eine Gruppenrolle zuverlässig übernehmen",
+     "kb": "selbst",
+     "tz": [
+      2
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Geschmack entsteht nur auf der Zunge."
+    },
+    {
+     "t": "Ein einziger Versuch beweist etwas für immer und für alle."
+    },
+    {
+     "t": "Wenn jemand richtig rät, hat er geschmeckt."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Bildplan und vier Säulen für Gruppen mit Unterstützungsbedarf",
+     "art": "diff"
+    },
+    {
+     "t": "Störquellen und zweiter Durchgang für schnelle Gruppen",
+     "art": "diff"
+    },
+    {
+     "t": "Die Wörter fair, gleich halten, ändern beim Planen nutzen",
+     "art": "sprache"
+    },
+    {
+     "t": "Würfel frisch und gleich groß schneiden",
+     "art": "material"
+    },
+    {
+     "t": "Rollen vor dem Austeilen der Lebensmittel festlegen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann mit den Planungsfragen so, dass sich zwischen zwei Proben nur die Nase unterscheidet, einen Geschmackstest planen.",
+   "Der Schüler kann in der Vierergruppe nach dem Ablaufplan genau und ohne zu verraten den Test durchführen.",
+   "Der Schüler kann an der Klassentabelle und im Säulendiagramm mit Zahlen die richtigen Antworten mit offener und zugehaltener Nase vergleichen.",
+   "Der Schüler kann im Forscherkongress begründet beurteilen, was der Versuch zeigt und was er offen lässt."
+  ],
+  "vorher": [
+   {
+    "t": "Eltern nach Lebensmittelallergien fragen und das Einverständnis zum Kosten einholen",
+    "tage": 7
+   },
+   {
+    "t": "Den Test mit zwei Erwachsenen durchspielen: 8 Proben sollen in etwa 5 Minuten gelingen, Möhre und Kohlrabi dürfen nicht zu hart sein",
+    "tage": 2
+   },
+   {
+    "t": "Blatt doppelseitig kopieren, Ablauf-, Bild- und Störfallkarten drucken und schneiden",
+    "tage": 1
+   },
+   {
+    "t": "Obst, Möhren und Kohlrabi waschen, schälen, kurz vor der Stunde würfeln und abgedeckt lagern",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Ablaufkarten A bis D",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Karte A: 1 Möhre zu, 2 Apfel offen, 3 Birne zu, 4 Kohlrabi offen, 5 Apfel zu, 6 Möhre offen, 7 Kohlrabi zu, 8 Birne offen",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Karte B: 1 Birne offen, 2 Kohlrabi zu, 3 Apfel offen, 4 Möhre zu, 5 Kohlrabi offen, 6 Apfel zu, 7 Möhre offen, 8 Birne zu",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Karte C: 1 Apfel zu, 2 Birne offen, 3 Möhre offen, 4 Apfel offen, 5 Kohlrabi zu, 6 Birne zu, 7 Kohlrabi offen, 8 Möhre zu",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Karte D: 1 Kohlrabi offen, 2 Möhre zu, 3 Birne zu, 4 Apfel offen, 5 Möhre offen, 6 Kohlrabi zu, 7 Apfel zu, 8 Birne offen",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Bildplan",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "basis",
+    "saetze": 3,
+    "liste": [
+     {
+      "v": "Hände waschen",
+      "r": "",
+      "bild": "zeichen:waschen"
+     },
+     {
+      "v": "Augen zu",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 80' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M15 35q35 28 70 0M28 47l-6 10M50 52v11M72 47l6 10'/></svg>"
+     },
+     {
+      "v": "Nase zuhalten oder offen lassen",
+      "r": "",
+      "bild": "zeichen:fragen"
+     },
+     {
+      "v": "Würfel kauen",
+      "r": "",
+      "bild": "zeichen:essen"
+     },
+     {
+      "v": "Raten und Strich machen",
+      "r": "",
+      "bild": "zeichen:schreiben"
+     },
+     {
+      "v": "Wasser trinken",
+      "r": "",
+      "bild": "zeichen:wasser"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Störfälle",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Die Testperson sieht den Würfel.",
+      "r": "",
+      "bild": "zeichen:schauen"
+     },
+     {
+      "v": "Ein Würfel ist doppelt so groß.",
+      "r": "",
+      "bild": "zeichen:messen"
+     },
+     {
+      "v": "Im Mund ist noch Birne.",
+      "r": "",
+      "bild": "zeichen:essen"
+     },
+     {
+      "v": "Der Geber sagt „mmh, süß“.",
+      "r": "",
+      "bild": "zeichen:sprechen"
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Geschmack passiert nur auf der Zunge?\nStimmt ___   Stimmt nicht ___   Weiß nicht ___\n\nUnser Plan: Nur die Nase ändert sich.\nGleich bleiben: Augen zu, Würfelgröße, Wasser, Schweigen.\n\nRichtig geraten (höchstens 24):\n          Apfel | Birne | Möhre | Kohlrabi | alle\noffen:\nzu:\n\nRaten trifft etwa 1 von 4, bei 24 Proben etwa 6."
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Schmecken die Augen mit?",
+   "min": 8,
+   "soz": [
+    "ga"
+   ],
+   "ort": "Tischgruppen",
+   "methoden": [
+    "Think-Pair-Share",
+    "Unterrichtsgespräch"
+   ],
+   "tz": [
+    1,
+    4
+   ],
+   "lehrer": "Fragt: „Schmeckt roter Saft anders als gelber, auch wenn es derselbe ist? Plant den Test. Was ändert sich, was bleibt gleich?“\nLässt eine Gruppe vorstellen und die anderen nach Störungen suchen. Gekostet wird nichts.",
+   "kinder": "Planen in drei Sätzen, etwa: „Derselbe Apfelsaft, einmal rot gefärbt. Gleiche Becher, gleiche Menge. Die Testperson weiß nicht, dass es derselbe ist.“\nPrüfen den Plan der anderen Gruppe und nennen eine Störung.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "Heft und Stift für jede Gruppe"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn der Forscherkongress früh endet. Die Regel „nur eine Sache ändern“ wird auf eine neue Frage übertragen, ohne dass wieder gekostet werden muss."
+  },
+  "dida": {
+   "exemplar": "Der Apfel-Birne-Test steht für die Prüfung einer Behauptung durch einen fairen Vergleich. Er zeigt an einem Fall aus dem eigenen Mund, dass Sinne zusammenwirken. Der Weg von der Behauptung über den Plan zu den Zahlen lässt sich auf andere Fragen der Naturwissenschaft übertragen.",
+   "gegenwart": "Viertklässler wissen, dass bei Schnupfen alles fade schmeckt, und halten trotzdem die Zunge für das einzige Organ des Geschmacks. Behauptungen aus Gesprächen und Videos nehmen sie oft ungeprüft. Die Stunde lässt sie eine davon selbst testen.",
+   "zukunft": "Nur eine Sache ändern, alles andere gleich halten und viele Werte sammeln ist die Grundform späterer Experimente. Auch das Lesen von Säulen und das Vergleichen mit der Zahl, die man durch Raten erreichen würde, kommen in Mathematik und Naturwissenschaften wieder.",
+   "struktur": "Die Frage, der Plan und die Aussage hängen zusammen: Nur wenn sich allein die Nase ändert, darf ein Unterschied ihr zugeschrieben werden. Die Aussage gilt für die getesteten Sorten und Personen. Treffer entstehen auch durch Raten und durch Fühlen der Härte.",
+   "zugang": "Die Behauptung „Geschmack passiert nur auf der Zunge“ spaltet die Klasse, und die Abstimmung macht die eigene Meinung sichtbar. Jedes Kind prüft sie im eigenen Mund. Die Störfälle zeigen anschaulich, was Fairness beim Testen heißt.",
+   "bildung": "Die Kinder erfahren, dass sich eine Behauptung prüfen lässt und dass ein ehrliches Ergebnis auch sagt, was offen bleibt. Sie erleben, dass ihre Wahrnehmung aus mehreren Sinnen entsteht und dass sie selbst nicht merken, woher ein Eindruck kommt, bis sie etwas weglassen.",
+   "reduktion": "Getestet werden nur vier Sorten und nur der Unterschied zwischen offener und zugehaltener Nase. Geschmacksrichtungen und der Weg der Reize bleiben weg. Die Aussage „Die Nase schmeckt mit“ vereinfacht, dass der Geruch zum Geschmackseindruck beiträgt, was für den Schulversuch richtig bleibt.",
+   "lernaufgabe": "„Plant einen Test, der zeigt, ob die Nase beim Schmecken hilft, und sagt danach, was ihr wirklich wisst.“ Die Aufgabe gibt das Ziel, aber nicht den Weg. Sie verlangt Entscheidungen über Gleiches und Verschiedenes und am Ende ein Urteil über die eigene Methode.",
+   "methodik": "Die Kinder planen vor dem Kosten, weil ein nachträglich erklärter Versuch nur noch befolgt wird. Die gemeinsame Planprüfung einigt die Klasse auf ein Verfahren, damit sich die Zahlen addieren lassen. Feste Ablaufkarten verhindern, dass jemand die Reihenfolge errät. Ein Vorführversuch mit einer Testperson gäbe zu wenige Werte.",
+   "diff": "Alle planen mit, übernehmen eine Rolle und malen Säulen. Basis ordnet den Bildplan, zählt Striche, malt vier Säulen und hat den Satzanfang. Erweitert plant ohne Karten, sucht Störquellen und malt acht Säulen. Die Lehrkraft gibt den Bildplan, wenn eine Gruppe nach der Einzelzeit keinen ersten Schritt findet.",
+   "schwierig": "Die Testperson lässt die Nase vor dem Raten los: Wächter erinnert, die Probe wird mit neuem Würfel wiederholt. Die Ergebnisse zeigen keinen Unterschied: die Störfallkarten auflegen und fragen, was der Plan nicht ausgeschlossen hat. Ein Kind sagt „Bewiesen“: fragen, für welche Sorten und wie viele Kinder das gilt.",
+   "momente": "Beim Planen: Nennt ein Kind etwas, das gleich bleiben muss, und kann sagen warum? Beim Testen: Verrät der Geber etwas, und bemerkt es jemand? Im Kongress: Trennt das Kind zwischen „bei uns war es so“ und „so ist es immer“?"
+  }
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Forscherprotokoll",
+   "s": {
+    "titel": "Schmeckt die Nase mit?",
+    "groesse": 13,
+    "lin": "4",
+    "klasse": "4"
+   },
+   "bs": [
+    {
+     "anw": "Unsere Frage:",
+     "loesung": "Beispiel: Hilft die Nase beim Erkennen von Lebensmitteln?",
+     "niveau": 0,
+     "z": 1,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Nur das ändern wir:",
+     "loesung": "die Nase: offen oder zugehalten",
+     "niveau": 0,
+     "z": 1,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Das bleibt gleich:",
+     "loesung": "Beispiel: Augen zu, gleich große Würfel, Wasser dazwischen, niemand verrät etwas.",
+     "niveau": 0,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "So läuft eine Probe ab:",
+     "loesung": "Beispiel: Nase zu oder offen, Würfel in den Mund, kauen, raten, eintragen, Wasser trinken.",
+     "niveau": 0,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "text": "**Mein Test** (das Protokollkind schreibt)",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "zellen": [
+      [
+       "Probe",
+       "Nase offen oder zu",
+       "Ich rate",
+       "War richtig?"
+      ],
+      [
+       "1",
+       "",
+       "",
+       ""
+      ],
+      [
+       "2",
+       "",
+       "",
+       ""
+      ],
+      [
+       "3",
+       "",
+       "",
+       ""
+      ],
+      [
+       "4",
+       "",
+       "",
+       ""
+      ],
+      [
+       "5",
+       "",
+       "",
+       ""
+      ],
+      [
+       "6",
+       "",
+       "",
+       ""
+      ],
+      [
+       "7",
+       "",
+       "",
+       ""
+      ],
+      [
+       "8",
+       "",
+       "",
+       ""
+      ]
+     ],
+     "zl": 9,
+     "sp": 4,
+     "kopf": true,
+     "zh": 8,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "typ": "umbruch"
+    },
+    {
+     "text": "**Klassenergebnis:** Wie oft wurde richtig geraten? (höchstens 24)",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "zellen": [
+      [
+       "",
+       "Apfel",
+       "Birne",
+       "Möhre",
+       "Kohlrabi",
+       "alle"
+      ],
+      [
+       "Nase offen",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Nase zu",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ]
+     ],
+     "zl": 3,
+     "sp": 6,
+     "kopf": true,
+     "zh": 9,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "text": "Male für 2 richtige Antworten 1 Kästchen an, für 1 ein halbes.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "zellen": [
+      [
+       "richtig",
+       "Apfel offen",
+       "Apfel zu",
+       "Birne offen",
+       "Birne zu",
+       "Möhre offen",
+       "Möhre zu",
+       "Kohlr. offen",
+       "Kohlr. zu"
+      ],
+      [
+       "24",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "22",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "20",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "18",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "16",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "14",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "12",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "10",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "8",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "6",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "4",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "2",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ]
+     ],
+     "zl": 13,
+     "sp": 9,
+     "kopf": true,
+     "zh": 6,
+     "align": "mitte",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Wir wissen jetzt:",
+     "loesung": "Beispiel: In unserem Test half die Nase beim Erkennen.",
+     "niveau": 0,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Für Profis: Das hat gestört, und so ändern wir es:",
+     "loesung": "Beispiel: Die harte Möhre hat man gefühlt. Beim nächsten Mal reiben wir alles fein.",
+     "niveau": 3,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

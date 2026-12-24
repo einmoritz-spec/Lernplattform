@@ -6,15 +6,15 @@
  "dauer": 45,
  "funktion": "Erarbeitung",
  "plan": {
-  "grobziel": "Die Bedeutung des Torfmooses für den Lebensraum Moor erläutern",
+  "grobziel": "An einem Versuch die Bedeutung des Torfmooses für den Lebensraum Moor erläutern",
   "grobMeta": {
    "th": [
     "sach",
     "methode"
    ],
    "quelle": {
-    "id": "th15-s-6",
-    "t": "Bedeutung und Nutzen der Gewässer für Pflanzen, Tiere und Menschen erläutern"
+    "id": "th26-s-4",
+    "t": "die Bedeutung des Ökosystems Gewässer für Tiere, Pflanzen und Menschen verstehen (BNE)"
    }
   },
   "kinderziel": "Heute messen wir, wie viel Wasser ein Moos festhalten kann.",
@@ -100,7 +100,7 @@
   ],
   "phasen": [
    {
-    "phase": "Einstieg: Der Wettschein",
+    "phase": "Einstieg: Kann ein Moos mit Watte mithalten?",
     "min": 7,
     "soz": [
      "kl",
@@ -114,8 +114,8 @@
     "tz": [
      1
     ],
-    "lehrer": "Legt drei gleich schwere Portionen auf drei Teller: Watte, Sand und trockenes Torfmoos aus der Gärtnerei. Legt je eine auf die Waage: 10 Gramm.\nFragt: „Gleich schwer und so verschieden groß. Wer hält nach einem Bad am meisten Wasser fest?“\nStellt das Moos vor: „Das ist Torfmoos, es wächst im Moor. Wir sammeln es nie selbst.“\nGibt den Wettschein aus.",
-    "kinder": "Vergleichen die drei Häufchen, zum Beispiel „Der Sand ist ganz klein“.\nTragen zu zweit Platz 1 bis 3 ein und nennen einen Grund.\nZeigen mit den Fingern, welchen Stoff sie auf Platz 1 setzen.",
+    "lehrer": "Legt drei gleich schwere Portionen auf drei Teller: Watte, groben Sand und trockenes Torfmoos aus der Gärtnerei. Wiegt jede vor den Augen: 10 Gramm.\nSagt: „Watte kennt ihr als guten Sauger. Dieses trockene Moos wächst lebend im Moor. Kann es mithalten?“\nFragt: „Wer hält nach einem Bad am meisten Wasser fest?“\nTeilt das Blatt aus. Der Wettschein steht oben.",
+    "kinder": "Vergleichen die drei Häufchen: „Der Sand ist ganz klein, obwohl er gleich schwer ist.“\nTragen zu zweit Platz 1 bis 3 ein und nennen einen Grund.\nZeigen mit den Fingern, wen sie auf Platz 1 setzen.",
     "medien": [
      {
       "typ": "blatt",
@@ -123,10 +123,10 @@
      },
      {
       "typ": "frei",
-      "name": "3 Teller, Waage, Watte, Sand, Torfmoos"
+      "name": "3 Teller, 1 Waage, je 10 g Watte, Sand, Torfmoos"
      }
     ],
-    "kommentar": "Der Wettschein legt jede Vermutung vor dem Messen fest. Die gleiche Trockenmasse macht den Vergleich fair, obwohl die Häufchen verschieden groß sind."
+    "kommentar": "Der Vergleich mit der bekannten Watte gibt der Frage einen Maßstab. Gleiche Trockenmasse macht den Wettkampf fair, und der Wettschein hält jede Vermutung fest, bevor etwas nass ist."
    },
    {
     "phase": "Wettversuch an der Waage",
@@ -142,16 +142,26 @@
     "tz": [
      2
     ],
-    "lehrer": "Zeigt den Ablauf an der Tafel: tauchen, abtropfen, wiegen, Trockengewicht abziehen.\nVerteilt je Gruppe drei Netzsäckchen mit 10 g Inhalt, Schüssel mit Wasser, Löffel und Sieb. Stellt den Timer: 2 Minuten tauchen, 1 Minute abtropfen.\nSagt: „Nicht drücken und nicht wringen. Sonst ist der Wettkampf unfair.“\nSchreibt vor: „Waage mit Teller und nassem leerem Säckchen auf Null. Dann zeigt sie: Stoff mit Wasser.“\nHilft beim Abziehen: „Vorher waren es 10 Gramm. Wie viel ist Wasser?“",
-    "kinder": "Verteilen die Rollen Zeitwächter, Taucher, Wäger, Schreiber.\nDrücken die Säckchen mit dem Löffel unter Wasser, bis sie durchnässt sind, und lassen sie abtropfen.\nWiegen nacheinander und tragen „nass“ ein.\nRechnen: „nass minus 10 Gramm = Wasser“. Basis baut je 10 Gramm Wasser einen Steckwürfel.\nErweitert rechnet: „Wasser geteilt durch 10“ und vergleicht.",
+    "lehrer": "Zeigt den Ablauf an der Tafel und verteilt die Rollenkarten.\nGibt jeder Gruppe drei gefüllte Netzsäckchen mit je 10 g, ein leeres Säckchen, Schüssel, Löffel, Sieb und Steckwürfel.\nMacht das Tarieren einmal an der Waage vor: „Teller und nasses leeres Säckchen, dann Null.“\nSagt: „Alle drei Säckchen kommen gleichzeitig ins Wasser. Nach dem Herausheben nicht mehr drücken.“\nFragt beim Herumgehen: „Die Waage zeigt Stoff und Wasser. Was davon ist Wasser?“",
+    "kinder": "Verteilen die Rollen.\nDrücken die Säckchen mit dem Löffel unter Wasser und lassen sie im Sieb abtropfen.\nWiegen nacheinander und tragen „nass“ ein.\nRechnen „nass minus 10 g“ und bauen für je 10 g Wasser einen Steckwürfel.",
     "medien": [
      {
-      "typ": "blatt",
-      "ref": "b1"
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Rollenkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Ablauf an der Tafel"
      },
      {
       "typ": "frei",
-      "name": "je Gruppe 3 Säckchen, Schüssel, Löffel, Sieb, Handtuch, Steckwürfel; 3 Waagen"
+      "name": "je Gruppe 3 Säckchen, leeres Säckchen, Schüssel, Löffel, Sieb, Handtuch, Steckwürfel; 3 Waagen"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1"
      },
      {
       "typ": "werkz",
@@ -159,15 +169,25 @@
       "name": "Timer"
      }
     ],
-    "kommentar": "Die Kinder messen selbst, was sonst nur behauptet würde. Das Abziehen des Trockengewichts trennt Stoff und Wasser, und die Würfeltürme machen die Zahlen anschaulich.",
+    "kommentar": "Die Kinder erzeugen die Zahlen selbst und sehen, dass die Waage nicht sofort die Antwort zeigt. Das Abziehen trennt Stoff und Wasser, die Würfeltürme machen die Unterschiede auf einen Blick sichtbar.",
     "auftrag": [
      "18 Minuten",
      "Taucht, lasst abtropfen, wiegt und rechnet das Wasser aus.",
-     "Zu viert mit Rollen",
+     "Zu viert mit Rollenkarten",
      "Ablauf an der Tafel, Steckwürfel",
-     "Fertig, wenn alle drei Zeilen der Messtabelle voll sind.",
+     "Fertig, wenn alle drei Zeilen der Tabelle voll sind.",
      "Ein Kind wiegt nach, ein anderes rechnet noch einmal.",
-     "Messtabelle und Rangliste"
+     "Messtabelle im Blatt"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Ordnet die Stoffe nach dem Wasser und baut je 10 g einen Steckwürfel. Die Türme stehen nebeneinander."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Berechnet in der Sternspalte, wie oft die 10 g Trockengewicht in der Wassermenge stecken, und vergleicht mit dem Turm."
+     }
     ]
    },
    {
@@ -187,34 +207,51 @@
      3,
      4
     ],
-    "lehrer": "Sammelt die Wassermengen je Stoff an der Tafel und fragt: „Stimmen die Ranglisten überein? Woran könnten Unterschiede liegen?“\nSagt: „Ein Buch sagt: Torfmoos kann das 20-Fache seines Trockengewichts speichern. Wie viel wäre das bei 10 Gramm?“\nErzählt zum Bild: „Im Hochmoor wachsen Torfmoose auf kleinen Hügeln, den Bulten. In den Vertiefungen, den Schlenken, steht braunes Wasser. Aus Torfmoos entsteht dort Torf.“\nErgänzt: „Das Wasser ist sauer und nährstoffarm, die Temperatur schwankt stark. Darum leben dort nur wenige Wasserorganismen.“\nLässt das Moorbild beschriften. Erweitert deckt dabei die Wörter mit einem Papierstreifen ab.",
-    "kinder": "Vergleichen Werte, nennen Gründe: „Unterschiedlich lange getaucht“, „anderes Abtropfen“.\nRechnen: „20 mal 10 sind 200 Gramm“ und vergleichen mit dem eigenen Wert.\nHören zu und zeigen Bulte und Schlenke im Bild.\nBeschriften Bulte, Schlenke, Torfmoos und Torf.",
+    "lehrer": "Sammelt die Wassermengen aller Gruppen an der Tafel und fragt: „Stimmen eure Ranglisten überein? Woran liegen Unterschiede?“\nSagt: „Ein Buch sagt: Torfmoos kann das 20-Fache seines Trockengewichts speichern. Wie viel wäre das bei 10 Gramm?“\nHängt das Moorbild auf und erzählt den Text dazu.\nLässt das Bild im Blatt beschriften.",
+    "kinder": "Vergleichen die Werte und nennen Gründe: „Unterschiedlich lange getaucht“, „anders abgetropft“.\nRechnen: „20 mal 10 sind 200 Gramm“ und vergleichen mit dem eigenen Wert.\nZeigen Bulte und Schlenke am großen Bild.\nBeschriften Bulte, Torfmoos, Schlenke und Torf.",
     "medien": [
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Moorbild"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Erzähltext und Tafelbild"
+     },
      {
       "typ": "blatt",
       "ref": "b1"
-     },
-     {
-      "typ": "frei",
-      "name": "Tafel, Moorbild groß"
      }
     ],
-    "kommentar": "Die eigene Zahl bekommt einen Maßstab. Das Bild verbindet die Eigenschaft des Mooses mit dem Lebensraum, in dem sie zählt.",
+    "kommentar": "Die Zahl aus dem Buch gibt dem eigenen Messwert einen Maßstab und zeigt, dass ein Versuch im Klassenraum abweichen kann. Das Bild bringt die Eigenschaft des Mooses dorthin, wo sie zählt.",
     "auftrag": [
      "12 Minuten",
-     "Beschrifte das Moorbild.",
-     "Allein, dann Vergleich mit dem Nachbarkind",
-     "Wortleiste, Erzählung",
+     "Vergleiche die Werte und beschrifte das Moorbild.",
+     "Gemeinsam, dann allein mit Vergleich zu zweit",
+     "Wortleiste unter dem Bild, großes Moorbild",
      "Fertig, wenn alle vier Schilder beschriftet sind.",
-     "Vergleicht mit dem Nachbarkind.",
-     "Blatt „Wettschein und Moor“"
+     "Vergleiche mit dem Nachbarkind.",
+     "Blatt „Wer hält das meiste Wasser?“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Beschriftet das Bild mit der Wortleiste."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Deckt die Wortleiste mit einem Papierstreifen ab, beschriftet und prüft dann."
+     }
     ]
    },
    {
     "phase": "Reflexion",
     "min": 8,
     "soz": [
-     "kl"
+     "kl",
+     "ea"
     ],
     "ort": "Halbkreis",
     "methoden": [
@@ -224,8 +261,8 @@
     "tz": [
      4
     ],
-    "lehrer": "Legt den Wettschein neben die Rangliste: „Wessen Tipp stimmt? Was hat überrascht?“\nFragt: „Was wäre, wenn die Watte gewonnen hat: Ist Torfmoos dann nicht besonders?“\nLässt auf dem Blatt die beiden Sätze schreiben.\nFragt: „Warum nehmen wir im Moor nichts mit?“",
-    "kinder": "Berichten, zum Beispiel „Ich hatte auf Sand getippt“.\nAntworten: „Doch, es ist eine lebende Pflanze, die viel Wasser hält, und daraus wird Torf.“\nSchreiben zwei Sätze.\nSagen: „Moore sind empfindlich, wir pflücken und sammeln dort nichts.“",
+    "lehrer": "Legt einen Wettschein neben die Messwerte: „Wessen Tipp stimmt? Was hat überrascht?“\nFragt: „Die Watte hat vielleicht gewonnen. Ist Torfmoos dann nichts Besonderes?“\nLässt die beiden Sätze im Blatt schreiben.\nFragt: „Warum nehmen wir aus dem Moor nichts mit?“",
+    "kinder": "Berichten: „Ich hatte auf Sand getippt.“\nAntworten: „Doch. Es ist eine Pflanze, die so viel Wasser hält, und daraus wird Torf.“\nSchreiben zwei Sätze.\nSagen: „Moore sind empfindlich, dort pflücken und sammeln wir nichts.“",
     "medien": [
      {
       "typ": "blatt",
@@ -233,14 +270,14 @@
      },
      {
       "typ": "frei",
-      "name": "Rangliste an der Tafel"
+      "name": "Messwerte an der Tafel"
      }
     ],
-    "kommentar": "Die Frage zur Watte verhindert, dass der Wettkampf das Ergebnis über die Einsicht stellt. Die Sätze zeigen, ob Eigenschaft und Lebensraum verbunden sind."
+    "kommentar": "Die Frage zur Watte verhindert, dass der Wettkampf das Ergebnis über die Einsicht stellt. Die zwei Sätze verbinden Eigenschaft und Lebensraum und zeigen, wer das allein kann."
    }
   ],
-  "material": "Je Gruppe (6): 3 Netzsäckchen (Stücke vom Nylonstrumpf, zugeknotet) mit je 10 g Watte, 10 g Sand, 10 g trockenem Torfmoos (Gärtnerei, Orchideenmoos); dazu 3 leere nasse Säckchen als Tara\nZusammen: 70 g Watte, 70 g grober, gewaschener Sand, 70 g Torfmoos (mit Vorführportion); vorher abwiegen und beschriften\nJe Gruppe: große Schüssel mit Wasser, Löffel, Sieb, Handtuch, 50 Steckwürfel; 3 Küchenwaagen (1-g-Anzeige) und 6 Teller (3 für die Waagen, 3 zum Vorführen)\nJe Kind: Blatt „Wettschein und Moor“; Tafel mit Ablauf, Moorbild groß; Timer",
-  "notizen": "Didaktischer Schwerpunkt\n– Torfmoos hält ein Vielfaches seines Gewichts an Wasser und bildet im Hochmoor den Torf. Teichzonen gehören nicht in diese Stunde.\nVorher ausprobieren (unbedingt)\n– Torfmoos muss deutlich mehr Wasser halten als Sand, mindestens das 5-Fache seines Gewichts. Trockenes Moos braucht oft mehrere Minuten, bis es nass wird: heißes Wasser nicht nötig, aber durchdrücken.\n– Watte kann sehr viel Wasser halten und gewinnt vielleicht. Dann lautet die Einsicht: Torfmoos gehört zu den besonders guten Wasserspeichern und ist dabei eine lebende Pflanze im Moor.\n– Sand: Säckchen dicht genug, sonst Kaffeefilter verwenden.\nMessen\n– Leeres nasses Säckchen auf den Teller, Tara drücken. Danach das volle Säckchen: Anzeige = Stoff mit Wasser. Wasser = Anzeige minus 10 g.\n– Beispielrechnung: Anzeige 130 g, Wasser 120 g, 120 geteilt durch 10 = 12-fach. Das Buch nennt bis zum 20-Fachen, also 200 g.\nLösungen Moorbild\n– 1 Bulte (Hügel), 2 Torfmoos, 3 Schlenke (Vertiefung mit braunem Wasser), 4 Torf.\nDifferenzierung\n– Basis: nach der Waagenanzeige ordnen, je 10 g Wasser ein Steckwürfel, Wortleiste am Moorbild.\n– Erweitert: berechnen, das Wievielfache aufgenommen wurde, mit dem 20-Fachen vergleichen, Bild ohne Wortleiste beschriften.\nSicherheit\n– Kein Moos in der Natur sammeln. Nach dem Versuch Hände waschen, wer Hautprobleme hat, trägt Handschuhe.\n– Wasser auf dem Boden sofort aufwischen.\nWenn die Zeit knapp wird\n– Die Gruppen messen nur Sand und Torfmoos. Die Watte misst die Lehrkraft vorn für alle.",
+  "material": "Je Gruppe (6): je 1 Säckchen mit 10 g Watte, 10 g Sand, 10 g Torfmoos, 1 leeres Säckchen, große Schüssel mit Wasser, Löffel, Sieb, Handtuch, 50 Steckwürfel\n3 Küchenwaagen (1-g-Anzeige), 6 Teller\nZum Vorführen: je 10 g Watte, Sand, Torfmoos",
+  "notizen": "Plan B\n– Zeit knapp: nur Sand und Torfmoos messen, die Watte misst die Lehrkraft vorn.\n– Watte gewinnt: Dann lautet die Einsicht, dass eine Pflanze mit dem Saugprofi mithält.\nErwartete Ergebnisse\n– Sand hält wenig (nur wenige Gramm), Torfmoos und Watte ein Vielfaches ihres Gewichts. Genaue Werte zeigt der Probelauf.\n– Beispiel: Anzeige 130 g, Wasser 120 g, also 12-mal 10 g.\n– Moorbild: 1 Bulte, 2 Torfmoos, 3 Schlenke, 4 Torf.\nSicherheit\n– Kein Moos in der Natur sammeln. Nach dem Versuch Hände waschen, bei Hautproblemen Handschuhe.\n– Verschüttetes Wasser sofort aufwischen.\nOrganisation\n– Das Moos trocknen lassen und wieder verwenden.",
   "sachanalyse": "Torfmoos\n– Torfmoos wächst in dichten Polstern und hat grüne, rote oder bräunliche Blättchen [[tpw 296–297]]\n– Es kann das 20-Fache seines Trockengewichts an Wasser speichern [[tpw 296–297]]\n– Im Hochmoor bildet es den Torf [[tpw 296–297]]\nLebensraum Hochmoor\n– Auf den Bulten, kleinen Erhebungen, wachsen Torfmoose, die Schlenken sind mit braunem Moorwasser gefüllt [[tpw 22–23]]\n– Das Wasser ist sauer und nährstoffarm und die Temperatur schwankt stark, deshalb gibt es nur wenige Wasserorganismen [[tpw 22–23]]\nPflanzen und Schutz\n– Fieberklee wächst in Flach- und Quellmooren [[tpw 274–275]] [[tpw 284–285]]\n– Die seltene und geschützte Sibirische Schwertlilie ist durch Düngung und Trockenlegung nasser Wiesen zurückgegangen [[tpw 290–291]]\n– In empfindlichen Mooren hilft ein Fernglas, Pflanzen zu betrachten, ohne sie auszureißen [[tpw 47]] [[tpw 49]]",
   "lernvoraussetzungen": "Die Kinder können mit der Küchenwaage in Gramm ablesen, Zahlen bis 1000 abziehen und durch 10 teilen. Das Wort Moor ist vielen nur ungefähr bekannt.",
   "lv": {
@@ -301,7 +338,142 @@
    "Der Schüler kann in der Gruppe mit Küchenwaage und Messtabelle sorgfältig die Wassermenge in drei Stoffen bestimmen.",
    "Der Schüler kann im Bild vom Hochmoor richtig Bulte, Schlenke, Torfmoos und Torf benennen.",
    "Der Schüler kann am Ende der Stunde in zwei bis drei Sätzen erklären, was Torfmoos besonders macht und warum im Hochmoor wenige Wasserorganismen leben."
-  ]
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Rollenkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Zeitwächter: stellt die Uhr und sagt Bescheid",
+      "r": "",
+      "bild": "zeichen:warten"
+     },
+     {
+      "v": "Taucher: drückt die Säckchen unter Wasser",
+      "r": "",
+      "bild": "zeichen:wasser"
+     },
+     {
+      "v": "Wäger: legt auf die Waage und liest ab",
+      "r": "",
+      "bild": "zeichen:messen"
+     },
+     {
+      "v": "Schreiber: trägt ein und rechnet vor",
+      "r": "",
+      "bild": "zeichen:schreiben"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Ablauf an der Tafel",
+    "art": "text",
+    "text": "1. Alle drei Säckchen 3 Minuten unter Wasser drücken.\n2. Herausheben und 1 Minute im Sieb abtropfen. Nicht drücken.\n3. Leeres nasses Säckchen auf den Teller. Waage auf Null stellen.\n4. Volles Säckchen wiegen: das ist „nass“.\n5. Wasser = nass minus 10 g."
+   },
+   {
+    "id": "k3",
+    "name": "Moorbild für die Tafel",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Ein Hochmoor von der Seite",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 270' ><rect x='0' y='175' width='600' height='95' fill='#6b4a2f'/><rect x='0' y='150' width='600' height='28' fill='#8a5a2b' opacity='.75'/><path d='M5 175 Q110 40 215 175 Z' fill='#7a5a36'/><path d='M5 175 Q110 40 215 175 Q110 80 5 175 Z' fill='#8fb04a' stroke='#4d6b25' stroke-width='3'/><path d='M70 126 l0 -26 m0 8 l-9 -8 m9 8 l9 -8' stroke='#a8432f' stroke-width='4' fill='none'/><path d='M100 116 l0 -26 m0 8 l-9 -8 m9 8 l9 -8' stroke='#a8432f' stroke-width='4' fill='none'/><path d='M132 120 l0 -26 m0 8 l-9 -8 m9 8 l9 -8' stroke='#a8432f' stroke-width='4' fill='none'/><path d='M158 134 l0 -26 m0 8 l-9 -8 m9 8 l9 -8' stroke='#a8432f' stroke-width='4' fill='none'/><path d='M345 175 Q450 40 555 175 Z' fill='#7a5a36'/><path d='M345 175 Q450 40 555 175 Q450 80 345 175 Z' fill='#8fb04a' stroke='#4d6b25' stroke-width='3'/><path d='M410 126 l0 -26 m0 8 l-9 -8 m9 8 l9 -8' stroke='#a8432f' stroke-width='4' fill='none'/><path d='M440 116 l0 -26 m0 8 l-9 -8 m9 8 l9 -8' stroke='#a8432f' stroke-width='4' fill='none'/><path d='M472 120 l0 -26 m0 8 l-9 -8 m9 8 l9 -8' stroke='#a8432f' stroke-width='4' fill='none'/><path d='M498 134 l0 -26 m0 8 l-9 -8 m9 8 l9 -8' stroke='#a8432f' stroke-width='4' fill='none'/><line x1='30' y1='45' x2='60' y2='135' stroke='#111' stroke-width='3'/><circle cx='30' cy='45' r='20' fill='#fff' stroke='#111' stroke-width='3'/><text x='30' y='53' font-size='24' text-anchor='middle' font-family='Andika, sans-serif' fill='#222'>1</text><line x1='195' y1='35' x2='128' y2='95' stroke='#111' stroke-width='3'/><circle cx='195' cy='35' r='20' fill='#fff' stroke='#111' stroke-width='3'/><text x='195' y='43' font-size='24' text-anchor='middle' font-family='Andika, sans-serif' fill='#222'>2</text><line x1='280' y1='70' x2='280' y2='162' stroke='#111' stroke-width='3'/><circle cx='280' cy='70' r='20' fill='#fff' stroke='#111' stroke-width='3'/><text x='280' y='78' font-size='24' text-anchor='middle' font-family='Andika, sans-serif' fill='#222'>3</text><line x1='330' y1='235' x2='300' y2='215' stroke='#111' stroke-width='3'/><circle cx='330' cy='235' r='20' fill='#fff' stroke='#111' stroke-width='3'/><text x='330' y='243' font-size='24' text-anchor='middle' font-family='Andika, sans-serif' fill='#222'>4</text></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Erzähltext und Tafelbild",
+    "art": "text",
+    "text": "Zum Moorbild erzählen:\n„Im Hochmoor wachsen Torfmoose auf kleinen Hügeln. Sie heißen Bulten.\nIn den Vertiefungen, den Schlenken, steht braunes Wasser.\nAus Torfmoos entsteht dort Torf.\nDas Wasser ist sauer und nährstoffarm, die Temperatur schwankt stark.\nDarum leben dort nur wenige Wasserorganismen.“\n\nTafel:\n                    Watte      Sand      Torfmoos\nWasser in g      ____        ____       ____\n\nEin Buch sagt: Torfmoos speichert bis zum 20-Fachen.\n20 mal 10 g = 200 g"
+   },
+   {
+    "id": "k5",
+    "name": "Erde im Gartenmarkt (Reserve)",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 12,
+    "liste": [
+     {
+      "v": "Blumenerde A: mit Torf. Sie speichert gut Wasser.",
+      "r": "",
+      "bild": "zeichen:pflanze"
+     },
+     {
+      "v": "Blumenerde B: ohne Torf. Aus Kompost und Holzfasern.",
+      "r": "",
+      "bild": "zeichen:pflanze"
+     }
+    ]
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Welche Erde kaufst du?",
+   "min": 5,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Unterrichtsgespräch"
+   ],
+   "tz": [
+    4
+   ],
+   "lehrer": "Zeigt die zwei Karten und erklärt: „In vielen Säcken mit Blumenerde steckt Torf aus Mooren. Torf wächst nur sehr langsam nach.“\nFragt: „Welche Erde würdet ihr kaufen? Sagt einen Satz mit weil.“",
+   "kinder": "Beraten zu zweit und entscheiden: „Ohne Torf, weil der Torf aus Torfmoos entsteht und im Moor fehlt.“\nNennen auch Gegengründe: „Mit Torf hält die Erde gut Wasser.“",
+   "medien": [
+    {
+     "typ": "karten",
+     "ref": "k5",
+     "name": "Erde im Gartenmarkt"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn alle Gruppen früh gemessen haben. Die Kinder wenden die Einsicht auf eine echte Kaufentscheidung an und wägen den Nutzen gegen den Schaden ab."
+  },
+  "vorher": [
+   {
+    "t": "Trockenes Torfmoos (Orchideenmoos, am besten aus Anbau), Watte und groben Sand besorgen",
+    "tage": 7
+   },
+   {
+    "t": "Probelauf: 10 g Torfmoos 3 Minuten unter Wasser drücken. Es soll mindestens 50 g Wasser halten, sonst länger einweichen",
+    "tage": 3
+   },
+   {
+    "t": "18 Netzsäckchen aus Nylonstrumpf mit je 10 g füllen, zuknoten und beschriften, 6 leere dazu",
+    "tage": 1
+   },
+   {
+    "t": "Rollenkarten, Moorbild, Blatt und Erdekarten drucken und schneiden",
+    "tage": 1
+   }
+  ],
+  "dida": {
+   "exemplar": "Torfmoos steht für Lebewesen, deren Eigenschaft einen ganzen Lebensraum prägt: Es speichert Wasser und bildet Torf. An ihm lässt sich zeigen, dass eine unscheinbare Pflanze für ein Ökosystem mehr zählt als ihre Größe vermuten lässt.",
+   "gegenwart": "Moos kennen die Kinder von Mauern, Waldboden und Rasen, meist als etwas Störendes. Blumenerde mit Torf steht in vielen Gärtnereien. Dass beides mit Mooren zu tun hat, ist vielen neu.",
+   "zukunft": "Aus Messen, Abziehen und Vergleichen wird später das Auswerten jedes Versuchs. Der Gedanke, dass ein Lebensraum langsam entsteht und schnell zerstört ist, trägt den Moorschutz und die Debatte um Torf.",
+   "struktur": "Das Moos hält Wasser, das Moos bildet Torf, und im nassen Hochmoor herrschen saures, nährstoffarmes Wasser und starke Temperaturschwankungen. Darum leben dort wenige Wasserorganismen. Die Stunde hält die Eigenschaft der Pflanze und die Bedingungen des Ortes auseinander und verbindet sie am Bild.",
+   "zugang": "Die Wette mit der Watte spricht alle an, weil jedes Kind tippen kann. Die Menge Wasser wird in Gramm und in Würfeltürmen sichtbar. Das Moorbild gibt der Zahl einen Ort.",
+   "bildung": "Die Kinder erfahren, dass man Behauptungen über Lebewesen messen kann und dass das Ergebnis die eigene Vermutung ändern darf. Am Moor erleben sie, dass Menschen einen Lebensraum durch Entnahme verändern und deshalb Verantwortung tragen.",
+   "reduktion": "Ausgewählt sind Wasserspeicherung, Bulte, Schlenke und Torf. Zellbau des Mooses, Klimawirkung der Moore und die Artenvielfalt bleiben weg. Das 20-Fache ist als Obergrenze aus dem Buch gemeint. Gemessen wird trockenes Moos, das nicht mehr lebt, was offen gesagt wird.",
+   "lernaufgabe": "„Findet mit der Waage heraus, wer das meiste Wasser festhält, und erklärt, was das für das Moor bedeutet.“ Die Aufgabe hat eine messbare Antwort und eine zweite, die nur durch Verbinden mit dem Lebensraum gelingt.",
+   "methodik": "Die Vermutung steht vor dem Wasser, damit niemand sein Ergebnis anpassen kann. Vier Rollen verteilen die Arbeit, sodass in der Vierergruppe niemand zusieht. Das Buchwissen kommt erst nach dem eigenen Messen, sonst würde nur bestätigt. Das Moorbild folgt der Zahl und gibt ihr Bedeutung.",
+   "diff": "Alle tippen, messen und beschriften. Basis ordnet die Stoffe mit Würfeltürmen und nutzt die Wortleiste. Erweitert rechnet das Vielfache aus, deckt die Wortleiste ab und vergleicht mit dem 20-Fachen. Die Lehrkraft lässt die Sternspalte aus, wenn eine Gruppe noch beim Abziehen unsicher ist.",
+   "schwierig": "Die Anzeige wird als Wassermenge gelesen: fragen, was noch auf dem Teller liegt. Das Moos schwimmt oben und bleibt trocken: länger mit dem Löffel unterdrücken. Kinder drücken das Säckchen aus: Versuch neu starten und erklären, warum der Vergleich sonst nicht fair ist.",
+   "momente": "Beim Wettschein: Nennt das Kind einen Grund oder folgt es dem Partner? Beim Rechnen: Erklärt es, warum 10 Gramm abgezogen werden? Am Ende: Verbindet der Satz das Speichern mit dem Torf oder nennt er nur den Sieger?"
+  }
  },
  "blaetter": [
   {
@@ -310,7 +482,8 @@
    "s": {
     "titel": "Wer hält das meiste Wasser?",
     "groesse": 13,
-    "lin": "4"
+    "lin": "4",
+    "klasse": "4"
    },
    "bs": [
     {

@@ -1,0 +1,539 @@
+{
+ "thema": "deutsch/zuhoeren",
+ "titel": "Gesagt oder nur gewusst? Das Fledermaus-Quiz in drei Ecken",
+ "kurz": "Die Kinder hören einen Sachtext, ordnen Aussagen in drei Ecken, erfinden eigene und prüfen beim zweiten Hören den Wortlaut.",
+ "klasse": "3",
+ "dauer": 45,
+ "funktion": "Übung",
+ "plan": {
+  "grobziel": "Einem Sachhörtext Informationen entnehmen und einfache Schlussfolgerungen ziehen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "kb": "Zuhören",
+   "quelle": {
+    "id": "th26-d-6",
+    "t": "zentrale Inhalte wiedergeben und einfache Schlussfolgerungen ziehen"
+   }
+  },
+  "grobziel2": "Im Gespräch über Gehörtes begründet an Beiträge anderer anknüpfen",
+  "grobMeta2": {
+   "th": [
+    "sach",
+    "sozial"
+   ],
+   "kb": "Sprechen",
+   "quelle": {
+    "id": "th26-d-3",
+    "t": "an Gesprächsbeiträge anderer anknüpfen"
+   }
+  },
+  "kinderziel": "Heute unterscheide ich, was der Text gesagt hat und was ich schon wusste.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "vor dem ersten Hören",
+     "mass": "in Stichwörtern",
+     "inhalt": "das eigene Vorwissen über Fledermäuse",
+     "op": "nennen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "kb": "Zuhören",
+    "diff": {
+     "an": true,
+     "basis": "mit einem Wort oder einer Geste",
+     "erw": "mit einer Vermutung, die der Text prüfen soll"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "in den drei Ecken",
+     "mass": "nachvollziehbar",
+     "inhalt": "eine Aussage als „gesagt“, „falsch“ oder „nicht gesagt“",
+     "op": "einordnen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "kb": "Zuhören",
+    "diff": {
+     "an": true,
+     "basis": "mit den Bildkarten aus der Hörreihenfolge als Beleg",
+     "erw": "mit einem Satz aus dem Text oder einem Schluss daraus"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "in der Vierergruppe",
+     "mass": "gezielt",
+     "inhalt": "für jede der drei Ecken eine eigene Aussage",
+     "op": "erfinden"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "III",
+    "kb": "Sprechen",
+    "diff": {
+     "an": true,
+     "basis": "mit Hilfe einer Bildkarte",
+     "erw": "so, dass eine Aussage nur durch Schließen lösbar ist"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Streit um eine Aussage",
+     "mass": "sachlich",
+     "inhalt": "die eigene Einordnung mit dem Gehörten",
+     "op": "begründen"
+    },
+    "th": [
+     "sozial",
+     "selbst"
+    ],
+    "ab": "II",
+    "kb": "Sprechen",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Ich habe gehört …“",
+     "erw": "mit dem Satzanfang „Das kann man daraus schließen, weil …“ und Eingehen auf andere"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Aktivierungsphase: Was weißt du schon?",
+    "min": 5,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Brainstorming"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Schreibt „Fledermaus“ an die Tafel: „Was wisst ihr? Und was vermutet ihr?“\nNotiert alle Vorschläge ungeprüft und ohne Namen, auch Widersprüche.\nSagt: „Das bleibt stehen. Am Ende schauen wir, was der Text davon gesagt hat.“",
+    "kinder": "Rufen Stichwörter nach Aufruf: „Sie fliegen nachts“, „Sie saugen Blut“, „Sie sind blind“.\nVermuten: „Sie schlafen im Winter.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Tafel"
+     }
+    ],
+    "kommentar": "Das sichtbare Vorwissen ist später der Vergleich: Manches davon steht im Text, manches nicht.",
+    "kommentarAp": "Nichts wird bewertet. So wagen auch unsichere Kinder eine Vermutung."
+   },
+   {
+    "phase": "Hörphase: Erstes Hören",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Kinositz",
+    "methoden": [
+     "Vorlesen"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Gibt den Hörauftrag: „Merkt euch drei Dinge, die der Text sagt.“\nLiest den Text langsam vor, Blickkontakt, zwei kurze Pausen.\nFragt: „Welches Wort war neu?“ und klärt Echo und Flughaut.\nLässt kurz zu zweit erzählen.",
+    "kinder": "Hören zu. Basiskinder legen danach fünf Bildkarten in die gehörte Reihenfolge.\nErzählen der Nachbarin drei Dinge.\nFragen nach, zum Beispiel: „Was ist ein Echo?“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Hörtext Fledermäuse"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Bildkarten zum Hörtext"
+     }
+    ],
+    "kommentar": "Ein Hörauftrag lenkt die Aufmerksamkeit. Die gelegten Bilder sind später ein Gedächtnisanker.",
+    "kommentarAp": "Ruhiger Sitz und feste Stimme schaffen eine angenehme Hörsituation.",
+    "auftrag": [
+     "8 Minuten",
+     "Höre zu und merke dir drei Dinge.",
+     "Jedes Kind für sich, dann zu zweit",
+     "Bildkarten (Basis)",
+     "Fertig, wenn du drei Dinge erzählt hast.",
+     "Das Partnerkind zählt mit.",
+     "Hörtext Fledermäuse"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Legt nach dem Vorlesen fünf Bildkarten in die Reihenfolge des Textes."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Merkt sich eine Stelle, an der man etwas schließen kann."
+     }
+    ]
+   },
+   {
+    "phase": "Verstehensphase: Drei Ecken",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "im Schulhaus",
+    "methoden": [
+     "Vier Ecken",
+     "Kreisgespräch"
+    ],
+    "tz": [
+     2,
+     4
+    ],
+    "lehrer": "Hängt in drei Ecken die Schilder GESAGT, FALSCH, NICHT GESAGT auf. „Falsch heißt: Der Text sagt etwas anderes. Gesagt heißt auch: Man kann es sicher daraus schließen.“\nLiest nacheinander Aussagen 1 bis 6 vor, zählt bis 5 und ruft: „Ecke!“\nFragt je Ecke ein Kind: „Warum stehst du hier?“\nBei Aussage 4: „Ist das falsch oder nur nicht gesagt?“\nBei Aussage 6: „Steht das Wort dunkel im Text? Woraus kann man es schließen?“\nHält nach jeder Aussage die richtige Ecke und den Grund fest.",
+    "kinder": "Gehen in eine Ecke und begründen: „Ich habe gehört, die Jungen trinken Milch.“\nStreiten bei „Fledermäuse sind blind“: „Das stimmt doch!“, „Das hat der Text nicht gesagt.“\nDürfen die Ecke wechseln und sagen, warum.\nVerbinden bei Aussage 6 zwei Stellen: „Sie jagen nachts und finden die Beute mit dem Echo.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Aussagen für die Ecken"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Eckenschilder"
+     }
+    ],
+    "kommentar": "Die dritte Ecke ist der Kern: Etwas kann wahr sein oder geglaubt werden und trotzdem nicht im Text stehen.",
+    "kommentarAp": "Bewegung nach dem Stillsitzen. Ecke wechseln gilt als klug, nicht als verloren.",
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Nimmt seine Bildkarten mit und zeigt darauf als Beleg."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Begründet mit dem Satz aus dem Text oder sagt, warum man es daraus schließen kann."
+     }
+    ]
+   },
+   {
+    "phase": "Übung: Unsere Fragen für die Ecken",
+    "min": 10,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Schreiben"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Verteilt je Gruppe drei Zettel mit den Ecken als Überschrift. „Erfindet für jede Ecke eine Aussage.“\nGibt eine Probe: „Könnte jemand bei eurer Aussage streiten?“\nMarkiert auf jeder Gruppe einen Zettel, der gespielt wird.",
+    "kinder": "Sammeln aus dem Gedächtnis, streiten über die Ecke und schreiben je eine Aussage.\nNotieren auf der Rückseite die Lösung mit Grund.\nZum Beispiel: „Fledermäuse haben Federn.“ (falsch)",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "18 Zettel, Stifte"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Bildkarten"
+     }
+    ],
+    "kommentar": "Eigene Aussagen verlangen, den Text genau im Kopf zu haben. Die Lösung auf der Rückseite zwingt zum Festlegen.",
+    "kommentarAp": "In der Vierergruppe hat jedes Kind eine Aufgabe: Vorschlagen, Schreiben, Prüfen, Vorlesen.",
+    "auftrag": [
+     "10 Minuten",
+     "Erfindet je eine Aussage für gesagt, falsch und nicht gesagt.",
+     "Vierergruppe: Vorschlagen, Schreiben, Prüfen, Vorlesen",
+     "Bildkarten, Lehrkraft",
+     "Fertig, wenn drei Zettel mit Lösung da sind.",
+     "Probiert die Aussage an einem Kind der Gruppe.",
+     "Ecken-Zettel"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Sucht zu einer Bildkarte eine Aussage für „gesagt“ oder „falsch“."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Erfindet eine Aussage, die man erschließen muss, etwa „Im Winter finden sie kaum Nahrung.“"
+     }
+    ]
+   },
+   {
+    "phase": "Anwendung: Das zweite Hören entscheidet",
+    "min": 6,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Vorlesen",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     2,
+     4
+    ],
+    "lehrer": "Lässt je Gruppe eine Aussage vorlesen, die Klasse zeigt mit den Fingern 1, 2 oder 3 für die Ecke.\nLiest den Text noch einmal. „Hebt die Hand, wenn ihr hört, was eure Aussage entscheidet.“\nHält an strittigen Stellen an.",
+    "kinder": "Zeigen die Finger, hören erneut und heben an der passenden Stelle die Hand.\nBestätigen oder ändern ihre Entscheidung.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Hörtext Fledermäuse"
+     },
+     {
+      "typ": "frei",
+      "name": "die Ecken-Zettel"
+     }
+    ],
+    "kommentar": "Der Wortlaut entscheidet, nicht die lauteste Meinung. Genau das zeigt das zweite Hören.",
+    "kommentarAp": "Sechs Aussagen, eine je Gruppe: Jede Gruppe wird gehört."
+   },
+   {
+    "phase": "Reflexion: Gesagt, falsch oder nur gewusst?",
+    "min": 6,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Exit-Ticket"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Geht zur Tafel vom Anfang: „Was davon hat der Text gesagt?“\nKreist ein: gesagt, und fragt bei den anderen: „Woher wisst ihr das?“\nExit-Ticket: „Schreibe eine Sache, die du schon wusstest, aber nicht gehört hast.“",
+    "kinder": "Ordnen die Stichwörter ein.\nSagen: „Dass sie blind sind, hat keiner gesagt. Und es stimmt auch nicht.“\nSchreiben einen Zettel.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Tafel, 24 kleine Zettel"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Eckenschilder"
+     }
+    ],
+    "kommentar": "Der Rückgriff auf das Vorwissen macht den Unterschied zwischen Wissen und Gehörtem persönlich.",
+    "kommentarAp": "Das Zettelchen ist anonym möglich. Niemand muss sich für eine falsche Vermutung schämen."
+   }
+  ],
+  "material": "3 Eckenschilder, 18 Zettel für Gruppenaussagen, 24 Exit-Zettel, Stifte",
+  "notizen": "Organisation\n– „Nicht gesagt“ bedeutet nicht „falsch“. Das muss mindestens einmal ausdrücklich fallen.\n– Fledermäuse sind nicht blind. Erst nach der Einordnung sagen.\n– Die Vampirfledermäuse, die Blut lecken, leben in Amerika, nicht bei uns. Nur sagen, wenn ein Kind fragt.\n– Freie Laufwege, gehen statt rennen. Wer nicht laufen kann, zeigt die Ecke.\nPlan B\n– Zeit knapp: nur Aussagen 1, 2, 4 und 6, beim zweiten Hören drei Gruppen.\n– Kein Platz für Ecken: Die Kinder zeigen 1, 2 oder 3 Finger.\n– Früh fertig: eine vierte Aussage schreiben, bei der die Ecke schwer zu finden ist.\nErwartete Ergebnisse\n– Gesagt: 2 und 6. Falsch: 1 und 5. Nicht gesagt: 3 und 4.",
+  "sachanalyse": "Hören als Verarbeiten\n– Auditive Wahrnehmung betrifft nicht das Hören an sich, sondern das, was mit dem Gehörten geschieht [[sks 57]]\n– Wichtige und unwichtige Reize müssen unterschieden werden [[sks 57]]\n– Eine Überforderung durch zu lange Einheiten soll vermieden werden [[sks 58]]\nBedingungen und Gespräch\n– Zuhörverhalten und seine Wirkung auf Sprechende lassen sich im Morgenkreis besprechen [[sks 65]]\n– Blickkontakt und das Einhalten des Sprecherwechsels sind Ansatzpunkte der Förderung [[sks 38]]\n– Wichtige Stichworte werden beim Sprechen zusätzlich aufgeschrieben [[sks 84]]\n– Schlechte Hörbedingungen kosten Konzentration und machen schneller müde [[sks 42]]\n– Manche Kinder kommen mit Informationsbruchstücken aus [[sks 50]]",
+  "lernvoraussetzungen": "Die Kinder können einem kurzen Sachtext zuhören, in Gruppen schreiben und eine Meinung mit „weil“ begründen. Vorwissen über Fledermäuse ist sehr unterschiedlich.",
+  "lv": {
+   "vw": [
+    {
+     "t": "einem Vorlesetext von etwa zwei Minuten folgen",
+     "kb": "selbst",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "eine Entscheidung mit „weil“ begründen",
+     "kb": "sach",
+     "tz": [
+      4
+     ]
+    },
+    {
+     "t": "in der Gruppe Aufgaben verteilen",
+     "kb": "methode",
+     "tz": [
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Was ich schon weiß, stand auch im Text."
+    },
+    {
+     "t": "Was der Text nicht sagt, ist falsch."
+    },
+    {
+     "t": "Wer die Ecke wechselt, hat verloren."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Bildkarten zum Legen für die Basisgruppe",
+     "art": "diff"
+    },
+    {
+     "t": "Erschlossene Aussagen für Sichere",
+     "art": "diff"
+    },
+    {
+     "t": "Echo, Flughaut, Winterschlaf vorab an Bildern klären",
+     "art": "sprache"
+    },
+    {
+     "t": "Ecken freiräumen, Schilder aufhängen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Hörtext zweimal laut üben, Stellen für Pausen markieren.",
+    "tage": 2
+   },
+   {
+    "t": "Bildkarten 8-mal drucken und schneiden, Eckenschilder aufhängen.",
+    "tage": 1
+   },
+   {
+    "t": "Laufwege zwischen den Ecken freiräumen.",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Hörtext Fledermäuse",
+    "art": "text",
+    "text": "Fledermäuse sind Säugetiere. Sie bringen lebende Junge zur Welt, und die Jungen trinken Milch bei der Mutter.\nSie sind die einzigen Säugetiere, die richtig fliegen können. Ihre Flügel sind eine dünne Haut zwischen den langen Fingern, den Armen und den Beinen. Sie heißt Flughaut.\n(Pause)\nBei uns fressen Fledermäuse vor allem Insekten. Sie jagen in der Nacht. Dabei rufen sie so hoch, dass wir die Rufe meist nicht hören. Die Rufe prallen an Dingen ab und kommen als Echo zurück. So finden die Fledermäuse ihren Weg und ihre Beute.\n(Pause)\nWenn sie ruhen, hängen sie mit dem Kopf nach unten.\nIm Winter gibt es kaum Insekten. Dann halten die Fledermäuse Winterschlaf, zum Beispiel in Höhlen oder Kellern. Dabei leben sie von ihrem Fettvorrat."
+   },
+   {
+    "id": "k2",
+    "name": "Bildkarten zum Hörtext",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "basis",
+    "saetze": 8,
+    "liste": [
+     {
+      "v": "Flughaut",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 160' width='200' height='160'><path d='M100 70Q60 20 10 50Q30 55 35 80Q55 65 65 90Q80 75 100 100Q120 75 135 90Q145 65 165 80Q170 55 190 50Q140 20 100 70Z' stroke='black' stroke-width='5' fill='white'/><circle cx='100' cy='70' r='14' fill='black'/></svg>"
+     },
+     {
+      "v": "Junges trinkt Milch",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 160' width='200' height='160'><path d='M100 70Q60 20 10 50Q30 55 35 80Q55 65 65 90Q80 75 100 100Q120 75 135 90Q145 65 165 80Q170 55 190 50Q140 20 100 70Z' stroke='black' stroke-width='5' fill='white'/><circle cx='100' cy='70' r='14' fill='black'/><g transform='translate(60 85) scale(.4)'><path d='M100 70Q60 20 10 50Q30 55 35 80Q55 65 65 90Q80 75 100 100Q120 75 135 90Q145 65 165 80Q170 55 190 50Q140 20 100 70Z' stroke='black' stroke-width='10' fill='black'/></g></svg>"
+     },
+     {
+      "v": "Nachtjagd mit Echo",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 160' width='200' height='160'><path d='M50 20a40 40 0 1 0 25 70a32 32 0 0 1-25-70Z' stroke='black' stroke-width='5' fill='white'/><path d='M120 60q15 20 0 40M145 45q28 35 0 70M170 30q40 50 0 100' stroke='black' stroke-width='6' fill='none'/></svg>"
+     },
+     {
+      "v": "Kopfüber",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 160' width='200' height='160'><path d='M10 20H190' stroke='black' stroke-width='10'/><path d='M90 22V55M110 22V55' stroke='black' stroke-width='5'/><ellipse cx='100' cy='88' rx='28' ry='40' stroke='black' stroke-width='5' fill='white'/><path d='M84 120L80 148L95 128M116 120L120 148L105 128' stroke='black' stroke-width='5' fill='white'/></svg>"
+     },
+     {
+      "v": "Winterschlaf",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' width='500' height='500' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M6 58V34Q6 6 32 6t26 28v24' /><path d='M32 8v8'/><ellipse cx='32' cy='30' rx='7' ry='13' fill='black'/><path d='M27 16l-1 8M37 16l1 8M28 43l2 8 2-6 2 6 2-8'/><path d='M44 40h8l-8 8h8'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Aussagen für die Ecken",
+    "art": "text",
+    "text": "1. Fledermäuse legen Eier. (FALSCH: Sie bringen lebende Junge zur Welt.)\n2. Fledermäuse jagen in der Nacht. (GESAGT)\n3. Fledermäuse können sehr alt werden. (NICHT GESAGT)\n4. Fledermäuse sind blind. (NICHT GESAGT. Es stimmt auch nicht, sie können sehen.)\n5. Im Winter fressen die Fledermäuse Insekten. (FALSCH: Es gibt kaum Insekten, sie schlafen und leben vom Fett.)\n6. Fledermäuse finden ihre Beute auch im Dunkeln. (GESAGT, durch Schließen: Sie jagen in der Nacht und finden die Beute mit dem Echo.)\n\nTipp: Aussage 4 erst einordnen lassen, dann sagen, dass Fledermäuse sehen können."
+   },
+   {
+    "id": "k4",
+    "name": "Eckenschilder",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "GESAGT\nSo sagt es der Text,\noder man kann es schließen.",
+      "r": "",
+      "bild": "zeichen:ja"
+     },
+     {
+      "v": "FALSCH\nDer Text sagt\netwas anderes.",
+      "r": "",
+      "bild": "zeichen:nein"
+     },
+     {
+      "v": "NICHT GESAGT\nDazu sagt\nder Text nichts.",
+      "r": "",
+      "bild": "zeichen:fragen"
+     }
+    ]
+   }
+  ],
+  "ziele": [
+   "Die Schülerinnen und Schüler können vor dem ersten Hören in Stichwörtern das eigene Vorwissen über Fledermäuse nennen.",
+   "Die Schülerinnen und Schüler können in den drei Ecken nachvollziehbar eine Aussage als „gesagt“, „falsch“ oder „nicht gesagt“ einordnen.",
+   "Die Schülerinnen und Schüler können in der Vierergruppe gezielt für jede der drei Ecken eine eigene Aussage erfinden.",
+   "Die Schülerinnen und Schüler können beim Streit um eine Aussage sachlich die eigene Einordnung mit dem Gehörten begründen."
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Zwei Sätze, ein Schluss",
+   "min": 5,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Think-Pair-Share",
+    "Unterrichtsgespräch"
+   ],
+   "tz": [
+    2,
+    4
+   ],
+   "lehrer": "Sagt: „Warum halten unsere Fledermäuse im Winter Winterschlaf? Sucht zu zweit die zwei Dinge aus dem Text, die zusammen die Antwort geben.“\nLiest bei Bedarf die letzten Sätze noch einmal vor und fragt: „Welcher Teil steht so da, welchen habt ihr verbunden?“",
+   "kinder": "Besprechen sich zu zweit und antworten zum Beispiel: „Sie fressen Insekten. Im Winter gibt es kaum Insekten. Darum schlafen sie und leben vom Fett.“",
+   "medien": [
+    {
+     "typ": "karten",
+     "ref": "k1",
+     "name": "Hörtext Fledermäuse"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn die Ecken zügig laufen. Die Kinder verknüpfen zwei Angaben selbst, statt eine fertige Aussage nur einzuordnen.",
+   "kommentarAp": "Auch eine halbe Antwort wird aufgenommen und von anderen ergänzt."
+  },
+  "dida": {
+   "exemplar": "Der Text über Fledermäuse steht für jede gehörte Sachinformation, in die sich eigenes Wissen mischt. An ihm lernen die Kinder zu trennen, was gesagt wurde, was dem widerspricht und worüber der Text schweigt.",
+   "gegenwart": "Kinder erzählen Gehörtes aus Erklärvideos oder Gesprächen weiter und ergänzen dabei, was sie schon zu wissen glauben. Bei Tieren wie der Fledermaus liegen feste Meinungen bereit, etwa dass sie blind sei.",
+   "zukunft": "Wer Quelle und Vorwissen trennt, kann später Sachtexte belegen, Nachrichten prüfen und beim Zitieren genau sein. Das Schließen aus zwei Angaben ist die Grundlage für jedes Arbeiten mit Informationen.",
+   "struktur": "Es gibt drei Beziehungen zwischen einer Aussage und einem Text: Er stützt sie, er widerspricht ihr oder er sagt nichts dazu. Ob sie in Wirklichkeit stimmt, ist davon unabhängig. Gestützt kann eine Aussage auch durch einen Schluss sein.",
+   "zugang": "Die eigenen Vermutungen stehen an der Tafel. In den Ecken wird der Unterschied körperlich: Man muss sich für eine stellen. Der Streit um „blind“ macht fraglich, ob das, was man weiß, auch gehört wurde.",
+   "reduktion": "Der Text ist kurz und nennt nur heimische Insektenjäger, Flughaut, Echo und Winterschlaf. Arten, Schutz und Ultraschall als Begriff bleiben weg. „So hoch, dass wir die Rufe meist nicht hören“ ersetzt die Messgröße und bleibt richtig.",
+   "methodik": "Vorwissen kommt vor dem Hören, damit es später vom Text unterschieden werden kann. Vier Ecken statt Ankreuzblatt, weil Begründungen dabei hörbar werden. Selbst Aussagen zu erfinden verlangt, den Text genauer zu prüfen als beim Antworten. Das zweite Hören entscheidet Streitfälle.",
+   "diff": "Alle hören, stellen sich in eine Ecke und schreiben an einer Aussage mit. Basis: Bildkarten legen und als Beleg mitnehmen, eine Aussage zu einem Bild. Erweitert: mit dem Wortlaut oder einem Schluss begründen und eine Aussage erfinden, die man erschließen muss. Wer nach dem Hören keine drei Dinge nennt, erhält die Bildkarten.",
+   "schwierig": "Kinder wählen „falsch“, wenn etwas nicht vorkam: Schild lesen lassen und fragen, ob der Text etwas anderes sagt. Alle laufen dem ersten Kind nach: vor dem Ruf „Ecke“ mit geschlossenen Augen die Zahl 1, 2 oder 3 mit den Fingern festlegen. Ein Kind beharrt auf seinem Wissen: als mögliches Wissen stehen lassen und die Textstelle suchen."
+  }
+ },
+ "blaetter": []
+}

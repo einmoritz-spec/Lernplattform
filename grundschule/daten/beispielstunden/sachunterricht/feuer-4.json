@@ -1,0 +1,654 @@
+{
+ "thema": "sachunterricht/feuer",
+ "titel": "Ratsch und Flamme: Wir machen den Streichholz-Führerschein",
+ "kurz": "Die Kinder ordnen fünf Schritte, üben ohne Feuer, zünden am Prüftisch einzeln eine Kerze an und erklären, was ihr Führerschein nicht erlaubt.",
+ "klasse": "2",
+ "dauer": 90,
+ "funktion": "Übung",
+ "plan": {
+  "grobziel": "Ein Streichholz unter Aufsicht sorgsam anzünden und die Grenzen dieses Könnens benennen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode",
+    "selbst"
+   ],
+   "quelle": {
+    "id": "th26-s-8",
+    "t": "mit Geräten und Materialien bei Versuchen und Experimenten sorgsam umgehen."
+   }
+  },
+  "kinderziel": "Heute lerne ich, ein Streichholz sicher anzuzünden, und wann ich das darf.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit den fünf Schrittkarten",
+     "mass": "richtig",
+     "inhalt": "die Reihenfolge beim Anzünden eines Streichholzes",
+     "op": "ordnen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit den Karten in der Hand und dem Vormachen als Hilfe",
+     "erw": "ohne Vorbild, mit Begründung, warum die Schachtel zuerst geschlossen wird"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Prüftisch unter Aufsicht",
+     "mass": "in der richtigen Reihenfolge und ruhig",
+     "inhalt": "eine Kerze mit dem Streichholz",
+     "op": "anzünden"
+    },
+    "th": [
+     "methode",
+     "selbst"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit dem langen Kaminholz und Schritt für Schritt angesagt",
+     "erw": "mit dem gewöhnlichen Streichholz, ohne dass die Schritte angesagt werden"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "auf dem Bild vom unaufgeräumten Tisch",
+     "mass": "genau",
+     "inhalt": "drei Brandgefahren",
+     "op": "benennen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "durch Einkreisen und ein Wort je Gefahr",
+     "erw": "mit einem Satz je Gefahr, was man stattdessen tun muss"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "beim Überreichen des Führerscheins",
+     "mass": "mit einem Grund",
+     "inhalt": "",
+     "op": "erklären",
+     "nach": "was der Führerschein erlaubt und was nicht"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satz „Ich zünde nur an, wenn …“",
+     "erw": "auch für den Fall, dass ein Freund zum Zündeln überredet"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Was darf man mit dieser Schachtel?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Kreisgespräch"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Legt eine geschlossene Streichholzschachtel auf eine Steinplatte in die Mitte und wartet.\nSchüttelt sie neben dem Ohr eines Kindes: „Was ist darin? Wozu braucht man das?“\nFragt: „Wer darf damit etwas machen?“ Sammelt Meinungen ohne zu werten.\nNennt das Ziel: „Heute lernt ihr, ein Streichholz sicher anzuzünden. Am Ende bekommt ihr einen Führerschein. Ihr erklärt mir dann, was er erlaubt.“",
+    "kinder": "Schauen und vermuten: „Streichhölzer“, „Für Kerzen“, „Zum Grillen“.\nSagen: „Nur Große“, „Ich habe das schon mit Opa gemacht“.\nHören das Ziel und stellen Fragen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 Streichholzschachtel (bleibt bei der Lehrkraft)"
+     },
+     {
+      "typ": "frei",
+      "name": "1 Steinplatte"
+     }
+    ],
+    "kommentar": "Die Frage nach der Erlaubnis steht am Anfang, damit das Können von Beginn an mit einer Grenze verbunden ist."
+   },
+   {
+    "phase": "Fünf Schritte: erst schauen, dann ordnen",
+    "min": 12,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Vormachen",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Bindet die eigenen Haare zurück, schiebt die Ärmel hoch, stellt die Kerze auf die Steinplatte und den Becher Wasser daneben: „Warum mache ich das zuerst?“\nZündet langsam an, ohne zu sprechen. Die Kinder zählen mit den Fingern die Schritte.\nVerteilt die fünf Schrittkarten an fünf Kinder: „Stellt euch in die richtige Reihenfolge.“\nZündet noch einmal an und prüft mit der Klasse Karte für Karte.\nFragt: „Was mache ich mit einem abgebrochenen oder schon abgebrannten Holz?“",
+    "kinder": "Beobachten still und zeigen an den Fingern, wie viele Schritte sie sehen.\nSagen: „Damit die Haare nicht brennen.“\nFünf Kinder stellen sich mit den Karten auf, die anderen helfen.\nAntworten: „Nicht mehr benutzen, es kann brechen.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Schrittkarten Anzünden"
+     },
+     {
+      "typ": "frei",
+      "name": "1 Kerze, 1 Steinplatte, 1 Becher Wasser, Haargummi"
+     }
+    ],
+    "kommentar": "Das stumme Vormachen zwingt zum genauen Hinsehen. Beim Aufstellen wird die Reihenfolge verhandelt, ehe eine Hand ein Holz hält."
+   },
+   {
+    "phase": "Trocken üben ohne Feuer",
+    "min": 8,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Vormachen",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Gibt jedem Paar eine Schachtel mit abgeklebter Reibefläche und zwei Holzstäbchen ohne Zündkopf.\nZeigt: „Streichen, waagrecht halten, pusten, ablegen.“\nLegt die Prüfkarte dazu und geht herum: „Wohin zeigt deine Hand beim Streichen?“",
+    "kinder": "Ein Kind führt die fünf Schritte mit dem Stäbchen aus, das andere liest oder zeigt die Prüfkarte und hakt mit dem Finger ab.\nDann wird getauscht.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Paar 1 Schachtel mit abgeklebter Reibefläche, 2 Holzstäbchen ohne Zündkopf, 1 Unterlage aus Pappe"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Prüfkarten"
+     }
+    ],
+    "kommentar": "Die Bewegung sitzt, bevor die Aufregung durch die Flamme dazukommt. Ohne Zündkopf und Reibefläche kann nichts passieren.",
+    "auftrag": [
+     "7 Minuten",
+     "Übt die fünf Schritte ohne Feuer.",
+     "Zu zweit, dann Rollen tauschen",
+     "Prüfkarte, Schrittkarten an der Tafel",
+     "Fertig, wenn jeder zweimal ohne Fehler geübt hat.",
+     "Das Partnerkind prüft.",
+     "Trockenübung mit Holzstäbchen"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Legt die Prüfkarte vor sich und fährt nach jedem Schritt mit dem Finger eine Zeile weiter."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Führt die Schritte ohne Karte aus und erklärt dem Partnerkind bei jedem Schritt, was schiefgehen könnte."
+     }
+    ]
+   },
+   {
+    "phase": "Bewegungspause: Flamme und Wasser",
+    "min": 4,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Bewegungspause"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Ruft Befehle: „Schachtel zu!“ (Hände klappen zu), „Vom Körper weg!“ (Arm streckt sich nach vorn), „Waagrecht!“ (Arme gerade zur Seite), „Auspusten!“ (kräftig pusten).\nRuft sie zuletzt in der richtigen Reihenfolge.",
+    "kinder": "Stehen neben dem Stuhl und machen die Bewegungen mit.\nNennen am Ende selbst die Reihenfolge.",
+    "medien": [],
+    "kommentar": "Nach dem Sitzen kommt Bewegung, die die Schritte noch einmal einprägt."
+   },
+   {
+    "phase": "Prüftisch und Werkstatt",
+    "min": 40,
+    "soz": [
+     "ga",
+     "ea"
+    ],
+    "ort": "an Stationen",
+    "methoden": [
+     "Stationenlernen",
+     "Vormachen",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Liest vor dem Start alle Aufgaben des Blattes vor und zeigt die Reihenfolge an der Tafel. Sagt: „An den Prüftisch kommt nur, wen ich rufe.“\nBleibt die ganze Zeit am Prüftisch, mit Blick in die Klasse. Ruft Gruppe für Gruppe (6 Minuten je Gruppe).\nGibt immer nur einem Kind ein Holz, die Schachtel bleibt sonst in der eigenen Hand. Sagt nur an, wo nötig: „Schachtel zu. Vom Körper weg.“\nLässt die anderen drei mit der Prüfkarte zuschauen und hakt den Führerschein nach jedem Versuch ab.",
+    "kinder": "Arbeiten am Platz am Blatt, bis ihre Gruppe gerufen wird. Am Prüftisch: Haare zusammenbinden, Ärmel hoch, dann nacheinander eine Kerze anzünden.\nWer nicht anzünden möchte, ist Prüfer und zeigt jeden Schritt trocken.\nZurück am Platz bearbeiten sie das Blatt weiter. Wer fertig ist, malt ein Schild „Streichhölzer nur mit Erwachsenen“.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Prüfkarten"
+     },
+     {
+      "typ": "frei",
+      "name": "Prüftisch: 1 Kerze auf Steinplatte, 1 Schachtel, 60 Streichhölzer, 6 lange Kaminhölzer, Teller für abgebrannte Hölzer, 1 Eimer Wasser, Löschdecke"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Nur am Prüftisch brennt etwas, und dort kommt ein Kind nach dem anderen dran. Die übrigen haben einen Auftrag, den sie ohne Hilfe schaffen.",
+    "auftrag": [
+     "40 Minuten, davon 6 am Prüftisch",
+     "Zünde unter Aufsicht eine Kerze an und bearbeite das Blatt.",
+     "Am Prüftisch in der Vierergruppe, am Platz allein",
+     "Schrittkarten an der Tafel, Prüfkarte",
+     "Fertig, wenn du am Prüftisch warst und die Aufgaben 1 bis 4 gelöst sind.",
+     "Lehrkraft am Prüftisch, Blatt im Kreis",
+     "Prüftisch und Blatt „Mein Streichholz-Wissen“"
+    ],
+    "teile": [
+     {
+      "n": "Basis am Prüftisch",
+      "t": "Zündet mit dem langen Kaminholz an. Die Lehrkraft sagt jeden Schritt an und hält die Schachtel mit."
+     },
+     {
+      "n": "Erweitert am Prüftisch",
+      "t": "Zündet mit dem Streichholz ohne Ansage an und erklärt als Co-Prüfer, warum man das Holz waagrecht hält."
+     },
+     {
+      "n": "Am Platz",
+      "t": "Alle anderen lösen das Blatt, Aufgabe 5 nur wer will. Danach Schild malen."
+     }
+    ]
+   },
+   {
+    "phase": "Sicherung: Fehler im Bild finden",
+    "min": 10,
+    "soz": [
+     "pa",
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Partnerkontrolle",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Lässt die Paare ihre Kreise im Fehlerbild vergleichen.\nZeigt das Bild groß und fragt: „Was ist gefährlich, und was machst du anders?“\nFragt: „Was fehlt auf diesem Tisch noch?“\nHält an der Tafel fest: feuerfeste Unterlage, nichts Brennbares daneben, Schachtel zu, Wasser bereit.",
+    "kinder": "Vergleichen zu zweit und zeigen ihre Kreise.\nSagen: „Der Vorhang ist zu nah“, „Die Kerze steht auf der Zeitung“, „Die Schachtel ist offen“.\nErgänzen: „Das Wasser fehlt.“",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Tafelbild Sichere Kerze"
+     }
+    ],
+    "kommentar": "Das Wissen vom Prüftisch wird auf eine neue Situation angewendet, so wie zu Hause, wo niemand die Schritte vorsagt."
+   },
+   {
+    "phase": "Reflexion: Was erlaubt der Führerschein?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Exit-Ticket"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Überreicht jedem Kind seinen Führerschein. Vorher sagt jedes einen Halbsatz: „Ich zünde nur an, wenn …“\nSpielt eine Lage: „Ein Freund sagt: Du hast doch den Führerschein, zünd an!“ Fragt: „Was antwortest du?“\nHält fest: Der Führerschein erlaubt nicht, allein zu zündeln.",
+    "kinder": "Sagen reihum ihren Satz, zum Beispiel „wenn Mama dabei ist und es erlaubt“.\nAntworten dem Freund: „Nein, nur mit Erwachsenen.“\nBegründen: „Allein kann keiner schnell helfen.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Führerscheine"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Elternbrief zum Nachlesen"
+     }
+    ],
+    "kommentar": "Der Führerschein könnte als Freibrief missverstanden werden. Darum spricht jedes Kind seine Grenze selbst aus."
+   }
+  ],
+  "material": "Prüftisch: 1 Kerze mit sicherem Stand auf einer Steinplatte, 1 Schachtel, 60 Streichhölzer, 6 lange Kaminhölzer, 1 Teller für abgebrannte Hölzer, 1 Eimer Wasser, 1 Löschdecke, 6 Haargummis\nVorne zum Vormachen: 1 Kerze, 1 Steinplatte, 1 Becher Wasser\nJe Paar (12 Paare): 1 Schachtel mit abgeklebter Reibefläche, 2 Holzstäbchen ohne Zündkopf, 1 Unterlage aus Pappe\nJe Kind: Blatt, Stifte",
+  "notizen": "Plan B\n– Feuer im Raum nicht erlaubt: Prüftisch draußen im Windschatten oder nur Trockenübung, dann keinen Führerschein, sondern eine Übungskarte.\n– Zeit am Prüftisch zu knapp: Die letzte Gruppe kommt in der nächsten Stunde dran.\nErwartete Ergebnisse\n– Aufgabe 1 von oben: 3, 1, 5, 2, 4. Aufgaben 2 und 3: Vorhang an der Flamme, Kerze auf Zeitung, offene Schachtel.\nSicherheit\n– Nur am Prüftisch brennt etwas. Schachtel und Hölzer bleiben bei der Lehrkraft und werden am Ende gezählt.\n– Haare zusammenbinden, Ärmel hoch, keine Schals.\n– Bei kleiner Brandwunde sofort mit kühlem Wasser kühlen.\n– Ein Kind mit Brandangst muss nichts anzünden.",
+  "sachanalyse": "Ein Streichholz sicher anzünden\n– Zuerst ein Holz aus der Schachtel nehmen und die Schachtel schließen [[lfr 39]]\n– Das Holz wird zwischen Daumen und Zeigefinger gehalten und vom Körper weg über die Reibefläche gestrichen [[lfr 39]]\n– Das brennende Holz bleibt waagrecht und zeigt weder nach oben noch nach unten [[lfr 39]]\n– Nach dem Auspusten kurz warten und das Holz auf eine feuerfeste Unterlage legen [[lfr 39]]\n– Kurze, abgebrannte oder zerbrochene Zündhölzer werden nicht mehr verwendet [[lfr 48]]\nSichere Umgebung\n– Lange Haare werden zusammengebunden, Löschmittel stehen bereit, die Kerze steht fest [[lfr 41]]\n– Ein sicheres Lagerfeuer hat einen Ring aus Steinen, trockenes Holz in der Mitte und daneben einen Eimer Wasser [[lfr 46–47]]\n– Am Ende wird die Glut gelöscht, damit sich nachts nichts neu entzündet [[lfr 69]]\nIm Unterricht\n– Beim Streichholz-Führerschein zünden Kinder in Partner- oder Gruppenarbeit unter Aufsicht eine Kerze an [[lfr lfr:1]]",
+  "lernvoraussetzungen": "Die Kinder können kurze Sätze lesen und eine kleine Bewegung mit zwei Fingern gezielt ausführen. Sie kennen die Regel, dass Feuer nur mit Erwachsenen benutzt wird, unterschiedlich gut.",
+  "lv": {
+   "vw": [
+    {
+     "t": "eine Folge von fünf Schritten behalten",
+     "kb": "methode",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "warten, bis man aufgerufen wird",
+     "kb": "selbst",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "Gefahren wie Hitze und Flamme benennen",
+     "kb": "sach",
+     "tz": [
+      3,
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Wenn ich es kann, darf ich es auch allein."
+    },
+    {
+     "t": "Ein ausgepustetes Streichholz ist sofort kalt."
+    },
+    {
+     "t": "Zum Kind hin streichen geht leichter und ist genauso sicher."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Kaminholz und Ansage am Prüftisch für unsichere Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Co-Prüfer mit Begründung für sichere Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Prüferrolle für Kinder, die nicht anzünden möchten",
+     "art": "diff"
+    },
+    {
+     "t": "Elternbrief und Genehmigung rechtzeitig einholen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Schulleitung informieren und klären, ob offene Flamme im Raum erlaubt ist; Rauchwarnmelder und Löschdecke prüfen",
+    "tage": 14
+   },
+   {
+    "t": "Elternbrief kopieren und austeilen, die Antworten einsammeln. Kinder ohne Zustimmung sind am Prüftisch Prüfer",
+    "tage": 10
+   },
+   {
+    "t": "Schachteln für die Trockenübung abkleben, Holzstäbchen besorgen, Karten und Führerscheine drucken",
+    "tage": 2
+   },
+   {
+    "t": "Zu Hause ausprobieren: Zünden die Hölzer gut? Feuchte Schachteln ersetzen",
+    "tage": 1
+   },
+   {
+    "t": "Prüftisch aufbauen, Hölzer abzählen, Wasser holen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Schrittkarten Anzünden",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Ich nehme ein Holz und schließe die Schachtel.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Ich halte das Holz mit Daumen und Zeigefinger.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Ich streiche vom Körper weg über die Reibefläche.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Ich halte das Holz waagrecht und zünde die Kerze an.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Ich puste aus, warte und lege es auf die Steinplatte.",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Prüfkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 12,
+    "liste": [
+     {
+      "v": "Schachtel zu?\nZwei Finger am Holz?\nVom Körper weg?\nWaagrecht?\nAus, gewartet, abgelegt?",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Führerscheine",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 24,
+    "liste": [
+     {
+      "v": "STREICHHOLZ-FÜHRERSCHEIN\nName: . . . . . . . . . . . . . . .\n\nIch zünde nur an, wenn ein Erwachsener dabei ist und es erlaubt.",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' width='400' height='400' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M50 82c-28.799999999999997 -4.8 -33.6 -38.4 -14.399999999999999 -62.4c2.4 16.8 12.0 19.2 14.399999999999999 14.399999999999999c-4.8 -24.0 4.8 -38.4 16.8 -48.0c-2.4 28.799999999999997 26.4 40.8 21.599999999999998 67.2c-2.4 19.2 -19.2 28.799999999999997 -38.4 28.799999999999997z'/%3E%3C/svg%3E"
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Tafelbild Sichere Kerze",
+    "art": "text",
+    "text": "Sichere Kerze\n\n1. feuerfeste Unterlage\n2. nichts Brennbares daneben\n3. Streichholzschachtel zu\n4. Wasser bereit\n5. ein Erwachsener ist da"
+   },
+   {
+    "id": "k5",
+    "name": "Elternbrief",
+    "art": "text",
+    "text": "Liebe Eltern,\n\nam ______ üben wir in der Klasse, ein Streichholz sicher anzuzünden. Jedes Kind zündet einzeln eine Kerze an. Ich sitze die ganze Zeit daneben, Wasser und Löschdecke stehen bereit.\n\nDer „Streichholz-Führerschein“ erlaubt nicht, allein zu zündeln. Bitte sprechen Sie zu Hause darüber.\n\nBitte geben Sie Ihrem Kind an diesem Tag keine weiten Ärmel und keinen Schal mit.\n\nMit freundlichen Grüßen\n\n- - - - - - - - - - - - - - - - - - - -\nMein Kind ______________ darf unter Aufsicht eine Kerze anzünden.     ja / nein\n\nDatum, Unterschrift: ______________"
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Meine Regel für zu Hause",
+   "min": 6,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Rollenspiel"
+   ],
+   "tz": [
+    4
+   ],
+   "lehrer": "Gibt zwei Lagen vor: „Deine kleine Schwester hat die Streichhölzer.“ und „Oma sagt: Zünde bitte die Kerze an.“\nFragt: „Was sagst du? Was tust du?“",
+   "kinder": "Spielen beide Lagen zu zweit und entscheiden: Bei der Schwester sofort Erwachsene holen, bei Oma ruhig und mit den fünf Schritten anzünden.",
+   "medien": [],
+   "kommentar": "Lohnt sich, wenn alle Gruppen früh durch sind. Die Kinder unterscheiden Verbot und erlaubtes Handeln an zwei echten Lagen."
+  },
+  "dida": {
+   "exemplar": "Das Streichholz steht für Werkzeuge, die man erst nach Anleitung und nur unter Aufsicht benutzt, etwa die Herdplatte oder ein Schälmesser. Die Kinder üben an ihm, dass eine feste Reihenfolge Sicherheit schafft und dass Können nicht schon Erlaubnis bedeutet.",
+   "gegenwart": "Zweitklässler sehen Erwachsene Kerzen, Grill oder Gasherd anzünden und wollen mitmachen. Manche haben es schon heimlich probiert. Die Stunde nimmt diese Neugier ernst und gibt ihr einen Rahmen, in dem ein Erwachsener danebensitzt.",
+   "zukunft": "Das sichere Anzünden ist Voraussetzung für alle späteren Versuche mit Teelichtern, etwa zur Frage, was ein Feuer braucht. Auch die Gewohnheit, vor einem Versuch Haare, Unterlage und Löschwasser zu prüfen, wird dort wieder verlangt.",
+   "struktur": "Jeder Schritt schützt vor einer bestimmten Gefahr: Die geschlossene Schachtel kann nicht mitbrennen, das Streichen nach vorn hält den Funken vom Körper fern, das waagrechte Holz schützt die Finger, das Ablegen schützt den Tisch. Diese Zuordnung von Handgriff und Grund trägt die Stunde.",
+   "zugang": "Die geschlossene Schachtel weckt sofort die Frage nach dem Dürfen. Das stumme Vormachen macht jeden Handgriff sichtbar, die Stäbchen ohne Zündkopf lassen alle ohne Angst üben. Erst dann erlebt jedes Kind einzeln die echte Flamme.",
+   "reduktion": "Gelernt wird nur das Anzünden einer Kerze mit dem Streichholz. Feuerzeug, Lagerfeuer machen, Verbrennungsdreieck und Löschversuche bleiben weg. Das Lagerfeuer erscheint nur als Bild einer sicheren Stelle. Die Regel „nur mit Erwachsenen“ wird ohne Ausnahme gesetzt.",
+   "methodik": "Vormachen, ordnen, trocken üben, dann erst zünden: So wird die Handlung in Teilen aufgebaut, bevor Aufregung dazukommt. Am Prüftisch arbeitet die Lehrkraft mit einer Vierergruppe, weil Feuer keine parallele Aufsicht erlaubt. Ein Erklärfilm ersetzt das eigene Anzünden nicht.",
+   "diff": "Alle üben trocken, kommen an den Prüftisch und bearbeiten das Blatt. Basis hat das lange Kaminholz und hört jeden Schritt. Erweitert zündet ohne Ansage und erklärt als Co-Prüfer. Entschieden wird bei der Trockenübung: Wer ohne Prüfkarte fehlerfrei handelt, bekommt das Streichholz.",
+   "schwierig": "Ein Kind lässt das Holz vor Schreck fallen: Es fällt auf die Steinplatte, die Lehrkraft löscht und lobt das Zurücktreten. Ein Kind streicht zu schwach: die Hand kurz führen oder Kaminholz geben. Ein Kind will zu Hause üben: an die Regel und den Elternbrief erinnern.",
+   "bildung": "Die Kinder erfahren, dass man eine gefährliche Sache beherrschen kann, wenn man sie ernst nimmt. Sie erleben sich als jemanden, dem etwas zugetraut wird, und zugleich als jemanden, der eine Grenze selbst aussprechen kann.",
+   "lernaufgabe": "„Zünde die Kerze so an, dass nichts passieren kann, und erkläre, was dein Führerschein erlaubt.“ Die Aufgabe verbindet Handgriff und Urteil. Sie führt zu eigenen Fragen, weil die Kinder für jeden Schritt wissen wollen, wovor er schützt.",
+   "momente": "Am Prüftisch: Schließt das Kind von selbst die Schachtel und wartet es nach dem Pusten? Am Fehlerbild: Findet es auch das fehlende Wasser? Beim Freund, der zum Zündeln überredet: Sagt es Nein mit eigenem Grund oder nur den gelernten Satz?"
+  },
+  "ziele": [
+   "Der Schüler kann mit den fünf Schrittkarten richtig die Reihenfolge beim Anzünden eines Streichholzes ordnen.",
+   "Der Schüler kann am Prüftisch unter Aufsicht in der richtigen Reihenfolge und ruhig eine Kerze mit dem Streichholz anzünden.",
+   "Der Schüler kann auf dem Bild vom unaufgeräumten Tisch genau drei Brandgefahren benennen.",
+   "Der Schüler kann beim Überreichen des Führerscheins mit einem Grund erklären, was der Führerschein erlaubt und was nicht."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Mein Streichholz-Wissen",
+   "s": {
+    "titel": "Mein Streichholz-Wissen",
+    "groesse": 15,
+    "lin": "2",
+    "klasse": "2"
+   },
+   "bs": [
+    {
+     "anw": "Bringe die Schritte in die richtige Reihenfolge.",
+     "loesung": "",
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Nr.",
+       "Das mache ich"
+      ],
+      [
+       "[3]",
+       "Ich streiche vom Körper weg."
+      ],
+      [
+       "[1]",
+       "Ich nehme ein Holz. Schachtel zu!"
+      ],
+      [
+       "[5]",
+       "Ich puste aus, warte und lege es ab."
+      ],
+      [
+       "[2]",
+       "Ich halte es mit Daumen und Zeigefinger."
+      ],
+      [
+       "[4]",
+       "Ich halte es waagrecht an den Docht."
+      ]
+     ],
+     "zl": 6,
+     "sp": 2,
+     "kopf": true,
+     "zh": 10,
+     "align": "links",
+     "breiten": "inhalt",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Kreise im Bild drei Gefahren ein.",
+     "loesung": "",
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "src": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 240 150' width='960' height='600' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M8 118H232M24 118v26M216 118v26'/%3E%3Cpath d='M58 118l10-16h92l-10 16z'/%3E%3Ctext x='88' y='114' font-family='sans-serif' font-size='11' text-anchor='middle' fill='black' stroke='none'%3EZEITUNG%3C/text%3E%3Cpath d='M114 108V66h18v42z' fill='white'/%3E%3Cpath d='M123 64c-10.8-1.8-12.6-14.4-5.4-23.4c0.9 6.3 4.5 7.2 5.4 5.4c-1.8-9 1.8-14.4 6.3-18c-0.9 10.8 9.9 15.3 8.1 25.2c-0.9 7.2-7.2 10.8-14.4 10.8z'/%3E%3Cpath d='M134 6h70M136 6q14 26-2 56t6 46M158 6q16 30-2 60t6 34M182 6q12 34 0 62t4 34M204 6v100'/%3E%3Cpath d='M20 118v-14h36v14M20 104l-4-16h36l4 16'/%3E%3Cpath d='M26 104l8-22M36 104l6-24M46 104l12-20'/%3E%3Ccircle cx='34' cy='82' r='3' fill='black'/%3E%3Ccircle cx='42' cy='80' r='3' fill='black'/%3E%3Ccircle cx='58' cy='84' r='3' fill='black'/%3E%3C/svg%3E",
+     "ratio": 0.625,
+     "breite": 60,
+     "align": "mitte",
+     "rahmen": true,
+     "unter": "",
+     "typ": "bild"
+    },
+    {
+     "anw": "Was ist gefährlich?",
+     "loesung": "Vorhang an der Flamme, Kerze auf Zeitung, offene Schachtel.",
+     "niveau": 0,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "typ": "umbruch"
+    },
+    {
+     "anw": "Male ein sicheres Lagerfeuer: Steine rundherum, Holz in der Mitte, ein Eimer Wasser.",
+     "loesung": "Holz in der Mitte, ein Ring aus Steinen, daneben ein Eimer Wasser.",
+     "niveau": 0,
+     "z": 10,
+     "lin": "0",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Warum halte ich das Holz waagrecht und nicht nach unten?",
+     "loesung": "Nach unten läuft die Flamme schnell zu den Fingern hoch.",
+     "niveau": 2,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

@@ -139,7 +139,7 @@
       "ref": "b1"
      }
     ],
-    "kommentar": "Auch ohne die beiden Rechtschreibfehler wäre der Text für die Klasse 3 kaum brauchbar. So wird die verbreitete Vorstellung, Überarbeiten sei nur Fehlerverbessern, an einem fremden Text geprüft, bevor es um den eigenen geht.",
+    "kommentar": "Auch ohne die beiden Rechtschreibfehler wäre der Text für die Klasse 3 kaum brauchbar. So wird die Annahme, Überarbeiten sei nur Fehlerverbessern, an einem fremden Text geprüft, bevor es um den eigenen geht.",
     "kommentarAp": "Über Pauls Text darf man offen reden, ohne ein Kind der Klasse zu treffen."
    },
    {
@@ -167,11 +167,17 @@
       "ref": "b1"
      },
      {
-      "typ": "frei",
-      "name": "Tafelbild mit vier Prüffragen"
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Rückmeldekarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Tafelbild Prüffragen"
      }
     ],
-    "kommentar": "Der Vergleich mit den Notizen ist eine Überarbeitungsstrategie, die die Kinder selbst anwenden können [[kmkdp22 16]]. Die beiden Rückmeldungen zeigen, was eine hilfreiche von einer allgemeinen unterscheidet.",
+    "kommentar": "Die Planungsnotizen geben den Kindern einen Maßstab außerhalb des Textes: Sie sehen, was Paul sagen wollte und nicht gesagt hat. Zwei Rückmeldungen nebeneinander zeigen, womit ein Autor etwas anfangen kann.",
     "kommentarAp": "Die Paarphase gibt Sicherheit. Die Prüffragen entstehen aus den Funden der Kinder und gehören dadurch ihnen.",
     "auftrag": [
      "8 Minuten",
@@ -181,6 +187,16 @@
      "Fertig, wenn ihr zwei Stellen markiert habt.",
      "Vergleicht mit den Prüffragen an der Tafel.",
      "Blatt „Pauls Entwurf“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Haken in Pauls Notizen ab, was im Text steht, und beantworten die Aufgaben 1 und 2."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Erklären, warum ein Kind der Klasse 3 an ihren Stellen stolpert, und schreiben bei Aufgabe 3 zwei Sätze neu."
+     }
     ]
    },
    {
@@ -204,6 +220,11 @@
       "ref": "b2"
      },
      {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Tafelbild Prüffragen"
+     },
+     {
       "typ": "werkz",
       "ref": "timer",
       "name": "Timer"
@@ -211,7 +232,7 @@
      {
       "typ": "werkz",
       "ref": "laut",
-      "name": "Lautstärke-Anzeiger"
+      "name": "Lautstärke"
      }
     ],
     "kommentar": "Der Plan entlastet beim Formulieren und ist später die Vergleichsgrundlage. Die freien Zeilen sagen ohne Worte: Ein Entwurf darf sich ändern.",
@@ -224,6 +245,16 @@
      "Fertig, wenn Überschrift und alle Schritte dastehen.",
      "Lies den Text leise flüsternd und vergleiche mit deinem Plan.",
      "Blatt „Mein Plan und mein Entwurf“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Schreiben zum Thema Bücherei mit den Satzanfängen mindestens fünf Sätze."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Wählen ein eigenes Thema und fügen einen Rat hinzu, was man tun kann, wenn etwas schiefgeht."
+     }
     ]
    },
    {
@@ -274,7 +305,7 @@
       "name": "Timer"
      }
     ],
-    "kommentar": "Die Konferenz ist eine Form gemeinsamen Überarbeitens [[kmkdp22 15]]. Feste Rollen lenken den Blick auf zwei Kriterien, die zu dieser Textsorte passen: Verständlichkeit und Reihenfolge.",
+    "kommentar": "Jedes Kind hört, wo ein Leser stockt, und entscheidet selbst, was es ändert. Die festen Rollen lenken den Blick auf Verständlichkeit und Reihenfolge statt auf „gut“ oder „schlecht“.",
     "kommentarAp": "Jedes Kind hat nacheinander das Wort. Die Rollen schützen vor bloßem „Gut“ und vor verletzender Kritik.",
     "auftrag": [
      "15 Minuten, je Text 5 Minuten",
@@ -312,8 +343,13 @@
       "ref": "b3"
      },
      {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Änderungszeichen"
+     },
+     {
       "typ": "frei",
-      "name": "liniertes Schmuckblatt je Kind, Wörterbücher"
+      "name": "Schmuckblätter und Wörterbücher"
      }
     ],
     "kommentar": "Das Überarbeiten folgt unmittelbar auf die Rückmeldung, solange der Tipp noch im Kopf ist. Die Rechtschreibung kommt nach dem Inhalt, weil sonst Sätze verbessert werden, die noch wegfallen.",
@@ -326,6 +362,16 @@
      "Fertig, wenn der Tipp geprüft und die Stelle geändert ist.",
      "Lies die neue Stelle deinem Sitznachbarn vor.",
      "Entwurf und Schmuckblatt"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Setzen den einen Tipp von der Konferenzkarte um und beginnen die Reinschrift."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Ändern zwei Stellen, stellen dabei einen Satz um und begründen die Änderung am Rand."
+     }
     ]
    },
    {
@@ -346,16 +392,17 @@
     "kinder": "Lesen freiwillig vorher und nachher vor.\nNennen die Verbesserung, zum Beispiel „Jetzt weiß ich, an welchem Tag offen ist.“\nAntworten: „Überarbeiten heißt, an die Leser zu denken.“",
     "medien": [
      {
-      "typ": "frei",
-      "name": "Tafelbild mit vier Prüffragen"
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Tafelbild Prüffragen"
      }
     ],
     "kommentar": "Vorher und nachher machen den Gewinn hörbar. Die Rückkehr zu Paul zeigt, ob sich die Vorstellung vom Überarbeiten erweitert hat.",
     "kommentarAp": "Wer vorliest, zeigt Mut zum Ändern und wird dafür gewürdigt, nicht für einen fehlerfreien Text."
    }
   ],
-  "material": "Für jedes Kind: Blatt „Pauls Entwurf“, Blatt „Mein Plan und mein Entwurf“, Blatt „Unsere Schreibkonferenz“, liniertes Schmuckblatt für die Reinschrift\nFür die Klasse: Pauls Entwurf zum Projizieren, zwei Rückmeldekarten („Gut!“ und die genaue Rückmeldung), Wörterbücher, ein Hefter als Tipp-Heft für die Klasse 3\nWerkzeuge der App: Timer und Lautstärke-Anzeiger\nVorher: Dreiergruppen festlegen, Schreibthemen an die eigene Schule anpassen",
-  "notizen": "Didaktischer Schwerpunkt\n– Eine Einsicht steht im Mittelpunkt: Überarbeiten heißt, den Text mit den Augen der Leser zu prüfen. Rechtschreibung gehört dazu, kommt aber nach dem Inhalt.\n– Geprüft wird an zwei Kriterien, Verständlichkeit und Reihenfolge. Spannung und Erzählweise sind hier nicht das Thema.\n\nDifferenzierung\n– Basis: vorgegebenes Thema, Satzanfänge, fünf Sätze, nur ein Tipp wird umgesetzt. Diktierfunktion für Kinder mit großer Schreibhürde.\n– Erweitert: Rat für den Fall, dass etwas schiefgeht, Sätze umstellen und die Änderung begründen.\n– Sprache: Die Bezugswörter „er“, „sie“, „es“ an Pauls Text mit Pfeilen klären.\n\nWenn die Zeit knapp wird\n– Bei Pauls Text entfällt die dritte Aufgabe. Die Reinschrift entsteht in der nächsten Schreibzeit.",
+  "material": "Je Kind 1 liniertes Schmuckblatt für die Reinschrift\nWörterbücher, 1 je Tischgruppe\n1 Hefter als Tipp-Heft für die Klasse 3",
+  "notizen": "Plan B\n– Fehlt ein Projektor, liest die Lehrkraft Pauls Text zweimal vor und die Kinder lesen auf dem Blatt mit.\n– Wird die Zeit knapp, entfällt Aufgabe 3 zu Paul. Die Reinschrift entsteht in der nächsten Schreibzeit.\nErwartete Ergebnisse\n– Bei Paul fehlen der Werkraum, der Tag, die große Pause und das Zurückbringen. Das Buch wird zu spät ausgesucht, „es“ ist unklar.\n– Rechtschreibfehler im Entwurf: „Ausweiß“ statt „Ausweis“, „mitnemen“ statt „mitnehmen“.\nOrganisation\n– Die Rollen wechseln nach jeweils fünf Minuten.\n– Die Autorin oder der Autor entscheidet, was geändert wird.",
   "sachanalyse": "Schreiben als Prozess\n– Ein geschriebener Text entsteht langsamer und überlegter als Gesprochenes, man kann über ihn nachdenken und ihn überarbeiten [[kmkdp22 13]]\n– Zum Planen gehören Ideen sammeln und ordnen, Wörter sammeln, an die Leser denken und das Schreibziel klären [[kmkdp22 14–15]]\n– Formuliert wird verständlich, gegliedert und passend zur Textsorte [[kmkdp22 15]]\n– Zum Überarbeiten gilt der Text als erster Entwurf, er wird laut vorgelesen und mit den Planungsnotizen verglichen [[kmkdp22 16]]\n– Beim Korrigieren wird die Rechtschreibung geprüft [[kmkdp22 14]]\n– Zum Veröffentlichen wird der Text angemessen gestaltet [[lpdlsa26 18]]\nGemeinsam überarbeiten\n– Schreibkonferenz und Textlupe sind Formen gemeinsamer Überarbeitung [[kmkdp22 15]]\n– Geprüft werden Aufbau, Inhalt, Formulierungen, Wortwahl, Rechtschreibung, Gestaltung, Verständlichkeit und der Blick auf die Leser [[lpdlsa26 27]]\n– Welche Kriterien gelten, hängt von der Textsorte ab [[kmkdp22 15]]\n– In einer Autorenrunde spricht die Klasse regelmäßig über Inhalt, Sprache und Form eigener Texte [[iqshld]]",
   "lernvoraussetzungen": "Die Kinder können eine kurze Anweisung in ganzen Sätzen aufschreiben und in einer Kleingruppe nach Rollen arbeiten. Stichwörter als Plan sind bekannt. Eine Rückmeldung an eine genaue Stelle zu binden und den Inhalt nachträglich zu ändern, ist für viele noch ungewohnt.",
   "lv": {
@@ -436,6 +483,90 @@
    "Die Schülerinnen und Schüler können mit Hilfe des Schreibplans in verständlichen Sätzen und in richtiger Reihenfolge einen Tipp-Text für die Kinder der Klasse 3 entwerfen.",
    "Die Schülerinnen und Schüler können in der Schreibkonferenz freundlich und an einer genauen Textstelle eine Rückmeldung zum Entwurf eines anderen Kindes geben.",
    "Die Schülerinnen und Schüler können nach der Schreibkonferenz mit Blick auf die Leserinnen und Leser mindestens eine Stelle im eigenen Entwurf überarbeiten."
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Ein neues Kind liest mit",
+   "min": 7,
+   "soz": [
+    "pa",
+    "kl"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Think-Pair-Share"
+   ],
+   "tz": [
+    1,
+    4
+   ],
+   "lehrer": "Sagt: „Morgen kommt ein neues Kind. Es kennt unsere Schule gar nicht. Reicht dein Text auch für dieses Kind?“\nLässt die Paare je einen Text prüfen und eine Angabe suchen, die nur Kinder unserer Schule verstehen.\nFragt: „Was wusstet ihr, was der neue Leser nicht weiß?“",
+   "kinder": "Lesen sich die Texte vor.\nFinden Stellen wie „bei Frau Weber“ oder „neben dem Werkraum“.\nErgänzen eine Erklärung, zum Beispiel: „Frau Weber leitet die Bücherei.“\nNennen, was der neue Leser nicht wissen kann.",
+   "medien": [
+    {
+     "typ": "blatt",
+     "ref": "b2"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn die Reinschrift läuft. Ein Leser ohne jedes Vorwissen macht Angaben sichtbar, die für die Klasse 3 gerade noch durchgehen, und schärft die Frage, für wen man schreibt."
+  },
+  "dida": {
+   "exemplar": "Pauls Bücherei-Text steht für jeden Gebrauchstext, nach dem ein Fremder handeln soll. An ihm lässt sich zeigen, dass die meisten Mängel nicht in der Rechtschreibung liegen, sondern in fehlenden Angaben, falscher Reihenfolge und unklaren Bezugswörtern.",
+   "gegenwart": "Die Viertklässler wissen Dinge über die Schule, die den Kindern der Klasse 3 noch fehlen, und geben dieses Wissen weiter. Anleitungen für Spiele oder Nachrichten an Freunde schreiben sie jetzt schon, oft ohne zu prüfen, ob der andere sie versteht.",
+   "zukunft": "In der weiterführenden Schule werden Versuchsprotokolle, Berichte und Referate für Leser geschrieben, die nicht nachfragen können. Die Gewohnheit, Entwürfe an Kriterien und an Rückmeldungen zu prüfen, trägt dort.",
+   "struktur": "Ein Text ist für Leser da, deshalb hängt jede Änderung davon ab, was diese schon wissen. Vollständigkeit, Reihenfolge und eindeutige Wörter wirken zusammen. Die Rückmeldung zeigt nur ein Problem, die Entscheidung über die Änderung bleibt beim Autor.",
+   "zugang": "Paul erklärt, er sei fast fertig, und die Kinder merken beim Lesen, dass sie den Weg nicht fänden. Der fremde Entwurf lässt sich ohne Scham kritisieren. Danach steht der eigene Text mit einem echten Leser vor ihnen.",
+   "reduktion": "Geprüft werden nur zwei Kriterien, Verständlichkeit und Reihenfolge, die Rechtschreibung folgt am Schluss. Spannung, Wortschmuck und Erzählweise passen nicht zum Tipp. Überarbeiten wird auf Streichen, Ergänzen und Umstellen begrenzt, das reicht für diesen Text vollständig aus.",
+   "methodik": "Erst wird an Pauls Text geübt und dann am eigenen, weil die Prüffragen aus Beobachtungen entstehen und nicht vorgegeben werden. Geschrieben wird allein auf jede zweite Zeile, beraten in Dreiergruppen mit Rollen, weil eine Runde mit der ganzen Klasse nur wenige Texte erreichte. Die Pause schafft Abstand zum eigenen Entwurf.",
+   "diff": "Alle prüfen Pauls Text, schreiben, beraten und ändern. Basis hat das Thema Bücherei, Satzanfänge und fünf Sätze und setzt einen Tipp um. Erweitert wählt selbst, ergänzt den Rat für Probleme und ändert zwei Stellen mit Begründung. Kinder mit großer Schreibhürde diktieren oder nutzen die Diktierfunktion.",
+   "schwierig": "Ein Kind sagt „alles gut“ und bleibt dabei: Das Klasse-3-Kind muss eine Frage an eine Stelle richten. Ein Kind verbessert nur Buchstaben: Die Lehrkraft fragt, was ein Leser noch nicht weiß. Ein Kind fühlt sich angegriffen: Die Rückmeldung beginnt mit dem, was gefällt, und das Kind entscheidet selbst."
+  },
+  "vorher": [
+   {
+    "t": "Dreiergruppen festlegen und Schreibthemen an die eigene Schule anpassen",
+    "tage": 2
+   },
+   {
+    "t": "Blätter und Schmuckblätter kopieren, Rückmeldekarten drucken",
+    "tage": 1
+   },
+   {
+    "t": "Pauls Entwurf zum Zeigen bereitlegen und Tafelbild vorbereiten",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Rückmeldekarten",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Gut!",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Bei „es“ weiß ich nicht, was ich zwei Wochen behalten darf.",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Tafelbild Prüffragen",
+    "art": "text",
+    "text": "Ich lese wie ein Kind der Klasse 3\n\n1. Fehlt etwas?\n2. Stimmt die Reihenfolge?\n3. Weiß ich bei „er“, „sie“, „es“, was gemeint ist?\n4. Zum Schluss: Ist alles richtig geschrieben?"
+   },
+   {
+    "id": "k3",
+    "name": "Änderungszeichen",
+    "art": "text",
+    "text": "So ändere ich meinen Entwurf:\n\nstreichen: einen geraden Strich durchs Wort\nergänzen: in die freie Zeile darüber schreiben\numstellen: den Satz einkreisen und mit einem Pfeil an die neue Stelle ziehen"
+   }
   ]
  },
  "blaetter": [
@@ -445,7 +576,8 @@
    "s": {
     "titel": "Pauls Entwurf",
     "groesse": 13,
-    "lin": "4"
+    "lin": "4",
+    "klasse": "4"
    },
    "bs": [
     {
@@ -494,7 +626,8 @@
    "s": {
     "titel": "Mein Plan und mein Entwurf",
     "groesse": 13,
-    "lin": "4"
+    "lin": "4",
+    "klasse": "4"
    },
    "bs": [
     {
@@ -563,12 +696,13 @@
    "s": {
     "titel": "Unsere Schreibkonferenz",
     "groesse": 13,
-    "lin": "4"
+    "lin": "4",
+    "klasse": "4"
    },
    "bs": [
     {
      "titel": "So läuft die Konferenz",
-     "text": "**Autorin oder Autor:** liest laut vor und entscheidet am Ende selbst.\n**Klasse-3-Kind:** „Ich verstehe nicht, …“ · „Wo genau ist …?“\n**Reihenfolge-Prüfer:** zählt die Schritte mit. „Zuerst muss man doch …“\nAlle sagen zum Schluss: „Mir gefällt, dass …“",
+     "text": "**Autorin oder Autor:** liest laut vor und entscheidet am Ende selbst.\n**Klasse-3-Kind:** „Ich verstehe nicht, …“ · „Wo genau ist …?“ · „Was ist mit „es“ gemeint?“\n**Reihenfolge-Prüfer:** zählt die Schritte mit. „Zuerst muss man doch …“\nAlle sagen zum Schluss: „Mir gefällt, dass …“",
      "stil": "tipp",
      "align": "links",
      "typ": "kasten"

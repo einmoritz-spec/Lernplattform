@@ -1,0 +1,543 @@
+{
+ "thema": "deutsch/lesestrategien",
+ "titel": "Erst raten, dann lauschen: Was sucht der Igel in der Nacht?",
+ "kurz": "Die Kinder vermuten in vier Ecken, was der Igel sucht, prüfen an zwei Haltestellen und kleben Vermutung und Ende untereinander.",
+ "klasse": "1",
+ "dauer": 45,
+ "funktion": "Einführung",
+ "plan": {
+  "grobziel": "Beim Vorlesen eine Hörerwartung entwickeln und sie am Gehörten überprüfen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "kb": "Zuhören",
+   "quelle": {
+    "id": "th26-d-6",
+    "t": "eine Hörerwartung entwickeln"
+   }
+  },
+  "grobziel2": "Textteile vorwegnehmen und die eigene Vermutung mit dem Ende der Geschichte vergleichen",
+  "grobMeta2": {
+   "th": [
+    "methode",
+    "selbst"
+   ],
+   "kb": "Lesen",
+   "quelle": {
+    "id": "th26-d-15",
+    "t": "Textteile antizipieren"
+   }
+  },
+  "kinderziel": "Ich rate vorher und höre dann genau hin, ob es stimmt.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "vor dem Vorlesen zur Überschrift",
+     "mass": "durch die Wahl einer Ecke",
+     "inhalt": "",
+     "op": "vermuten",
+     "nach": "was der Igel sucht"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "I",
+    "kb": "Lesen",
+    "diff": {
+     "an": true,
+     "basis": "durch die Wahl eines Bildkärtchens und den Gang in die Ecke mit demselben Bild",
+     "erw": "mit einem Grund, warum ein Igel das suchen könnte"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "an den beiden Haltestellen",
+     "mass": "anhand des Gehörten",
+     "inhalt": "die eigene Vermutung",
+     "op": "überprüfen"
+    },
+    "th": [
+     "methode",
+     "selbst"
+    ],
+    "ab": "II",
+    "kb": "Zuhören",
+    "diff": {
+     "an": true,
+     "basis": "bleiben oder wechseln und auf das Bild zeigen",
+     "erw": "den Satz aus der Geschichte nennen, der zum Bleiben oder Wechseln führt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit zwei Bildkarten auf der Bilderleiste",
+     "mass": "in der richtigen Zeile",
+     "inhalt": "die erste Vermutung und das Ende der Geschichte",
+     "op": "gegenüberstellen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "kb": "Lesen",
+    "diff": {
+     "an": true,
+     "basis": "oben die erste Karte und unten die richtige Karte aufkleben",
+     "erw": "ein weiteres Bild zu dem Satz malen, der die Lösung verraten hat"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "im Abschlusskreis",
+     "mass": "mit eigenen Worten",
+     "inhalt": "",
+     "op": "erklären",
+     "nach": "warum man eine Vermutung beim Zuhören ändern darf"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "III",
+    "kb": "Zuhören",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Ich habe gewechselt, weil …“ oder durch Zeigen",
+     "erw": "mit einer Stelle aus der Geschichte, die vieles offen ließ"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Aktivierungsphase: Es raschelt im Karton",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Brainstorming",
+     "Vier Ecken"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Stellt wortlos einen Karton mit trockenem Laub in die Mitte und lässt ihn zweimal rascheln.\nHebt den Deckel nur so weit, dass die Igelfigur herausschaut: „Das ist Piks. Die Geschichte heißt: Der Igel sucht. Was sucht er?“\nSammelt Ideen, ohne richtig oder falsch zu sagen.\nZeigt die vier Eckbilder Blatt, Apfel, Maus, Brief, sagt jedes Wort und legt sie in die vier Ecken.\nGibt jedem Kind die Tüte mit den Kärtchen und das Blatt mit zwei Zeilen und zeigt: „Eine Karte legst du oben auf dein Blatt. Das denkst du jetzt. Das Blatt bleibt auf deinem Platz liegen.“",
+    "kinder": "Lauschen und raten, was raschelt.\nSagen Ideen: „Essen“, „ein Haus“, „seine Mama“.\nSprechen die vier Wörter nach.\nWählen still eine Karte, legen sie oben auf das Blatt und lassen es auf ihrem Platz.\nGehen mit Igelschritten in die Ecke mit demselben Bild.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Karton mit trockenem Laub, Igelfigur"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Eckbilder"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Bildkärtchen für die Leiste"
+     }
+    ],
+    "kommentar": "Die Festlegung vor dem Hören gibt jedem Kind einen eigenen Grund, zuzuhören.",
+    "kommentarAp": "Rascheln und Figur wecken Neugier. Die stille Wahl schützt vor dem bloßen Nachlaufen."
+   },
+   {
+    "phase": "Verstehensphase 1: Bleiben oder wechseln?",
+    "min": 9,
+    "soz": [
+     "kl"
+    ],
+    "ort": "an Stationen",
+    "methoden": [
+     "Vorlesen",
+     "Vier Ecken",
+     "Kreisgespräch"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Bittet alle, in ihrer Ecke zu sitzen. Liest Teil 1 langsam vor, mit Pausen beim Schnuppern.\nHält an: „Glaubst du noch das Gleiche? Du darfst wechseln.“\nFragt ein oder zwei Kinder je Ecke: „Warum bist du hier?“\nSagt: „Wechseln ist kein Fehler. Du hast etwas Neues gehört.“",
+    "kinder": "Hören im Sitzen zu.\nStehen auf, bleiben oder wechseln leise.\nSagen: „Er friert, ein Brief wärmt nicht.“ oder zeigen auf das Bild.\nSehen, dass auch andere ihre Meinung ändern.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Geschichte: Der Igel sucht"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Eckbilder"
+     }
+    ],
+    "kommentar": "Die Haltestelle macht aus dem Zuhören ein Prüfen: passt das Gehörte noch zu meiner Vermutung?",
+    "kommentarAp": "Das Aufstehen zwischendurch entspricht dem Bewegungsbedarf der Klasse 1."
+   },
+   {
+    "phase": "Verstehensphase 2: Was macht Piks damit?",
+    "min": 9,
+    "soz": [
+     "kl"
+    ],
+    "ort": "an Stationen",
+    "methoden": [
+     "Vorlesen",
+     "Think-Pair-Share"
+    ],
+    "tz": [
+     2,
+     4
+    ],
+    "lehrer": "Liest Teil 2 vor und hält nach der Maus an.\nLässt erst bleiben oder wechseln, dann mit einem Nachbarn in der Ecke flüstern: „Was macht Piks damit?“\nSammelt drei Ideen und wiederholt jede als ganzen Satz.\nLiest noch nicht weiter. Sagt: „Jetzt das Ende. Setzt euch.“",
+    "kinder": "Hören, wechseln oder bleiben.\nFlüstern zu zweit: „Er baut ein Haus.“, „Er isst es.“\nSetzen sich im Halbkreis für das Ende.\nWer schon sicher ist, hält den Daumen auf sein Herz und verrät nichts.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Geschichte: Der Igel sucht"
+     }
+    ],
+    "kommentar": "Die zweite Haltestelle verlangt, zwei Hinweise zu verbinden: es muss rascheln, und es braucht viele davon.",
+    "kommentarAp": "Das Flüstern zu zweit gibt auch leisen Kindern eine Stimme.",
+    "auftrag": [
+     "9 Minuten",
+     "Hör zu, bleib oder wechsle und flüstere, was Piks macht.",
+     "Allein hören, zu zweit flüstern",
+     "Eckbilder",
+     "Fertig, wenn du mit deinem Nachbarn geflüstert hast.",
+     "Lehrkraft fragt drei Paare",
+     "Haltestelle 2"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Zeigt auf das Eckbild und macht vor, was Piks damit tut."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Sagt mit „weil“, welches Wort aus der Geschichte geholfen hat, zum Beispiel „rascheln“."
+     }
+    ]
+   },
+   {
+    "phase": "Anschlussphase: So dachte ich, so war es",
+    "min": 11,
+    "soz": [
+     "ea",
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Vorlesen",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Liest Teil 3 vor und wartet auf das Ende.\nZeigt die Leiste: „Oben liegt, was du zuerst dachtest. Klebe es jetzt fest. Unten klebst du, was Piks wirklich gesucht hat.“\nMacht beide Schritte an der Tafel vor.\nGeht herum und fragt: „Ist oben und unten gleich? Wann hast du es gemerkt?“",
+    "kinder": "Hören das Ende, viele rufen „Blätter!“.\nKleben oben die erste Karte und unten die Blattkarte auf.\nZeigen dem Nachbarn ihre Leiste: „Ich dachte Apfel, es war das Blatt.“\nMalen bei Zeitrest die Hecke mit dem schlafenden Igel daneben.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Bildkärtchen für die Leiste"
+     },
+     {
+      "typ": "frei",
+      "name": "A5-Blatt je Kind, quer in zwei Zeilen geteilt, Klebestifte, Buntstifte"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Zeichen für die Leiste"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Geschichte: Der Igel sucht"
+     }
+    ],
+    "kommentar": "Die beiden Bilder untereinander machen den Unterschied zwischen Vermutung und Text sichtbar, ohne Schreiben.",
+    "kommentarAp": "Auch ein anderes oberes Bild ist ein gutes Ergebnis. Das wird beim Herumgehen ausdrücklich gesagt.",
+    "auftrag": [
+     "11 Minuten",
+     "Klebe oben, was du dachtest, und unten, was Piks suchte.",
+     "Allein, dann dem Nachbarn zeigen",
+     "Beispielleiste an der Tafel",
+     "Fertig, wenn oben und unten ein Bild klebt.",
+     "Nachbarkind schaut auf die untere Karte",
+     "Bilderleiste"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Klebt zwei Karten auf und sagt ein Wort zu jeder."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Malt zusätzlich ein Bild zu dem Satz, der die Lösung verraten hat, und erzählt ihn dem Nachbarn."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: War falsches Raten schlimm?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Legt die Igelfigur in das Laub und bittet die Kinder, ihre Leiste vor sich zu legen.\nFragt: „Wer hat oben etwas anderes als unten? War das schlimm?“\nFragt: „Was hat dir verraten, dass du wechseln musst?“\nDaumenprobe: „Ich habe genau hingehört, ob meine Idee noch passt.“",
+    "kinder": "Vergleichen oben und unten.\nSagen: „Ich dachte Maus, aber er hat Nein gesagt.“\nErklären: „Raten hilft, dann will ich wissen, ob es stimmt.“\nZeigen mit dem Daumen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Bilderleisten, Igelfigur im Karton"
+     }
+    ],
+    "kommentar": "Die Kinder erleben: Vermutungen sind Werkzeuge zum Zuhören und dürfen sich ändern.",
+    "kommentarAp": "Lob für das Wechseln, nicht nur für das richtige Raten."
+   }
+  ],
+  "material": "1 Karton mit trockenem Laub, 1 Igelfigur oder Plüschigel\nJe Kind: 1 A5-Blatt mit zwei Zeilen, 1 Tüte mit Bildkärtchen, Klebestift, Buntstifte\nPlatz in vier Raumecken (Klassenraum oder Flur)",
+  "notizen": "Plan B\n– Zu wenig Platz oder Unruhe: Statt in Ecken zu gehen, legen die Kinder ihre Karte vor sich und tauschen sie an den Haltestellen.\n– Wird die Zeit knapp: Haltestelle 2 ohne Flüstern, die Leiste nur unten bekleben und oben die lose Karte liegen lassen.\nErwartetes Ergebnis\n– Jede Leiste zeigt oben die erste Vermutung und unten das Blatt.\nSicherheit\n– Regel vor dem ersten Gehen: Igelschritte, leise, nicht schieben. Vor dem Laub an Allergien denken.\nOrganisation\n– Die vier Ecken sollen vom Sitzkreis aus zu sehen sein. Kinder mit wenig Deutsch hören die vier Wörter vorher zu den Bildern und dürfen in der Familiensprache flüstern.",
+  "sachanalyse": "Vermuten als Lesestrategie\n– Vorhersagen beziehen sich auf den weiteren Inhalt und stützen sich auf Überschrift, Bild oder den vorigen Abschnitt [[lsb 44, 45]]\n– Vorhersagen aktivieren das Vorwissen und sollen das Interesse am Inhalt wachhalten [[lsb 44, 45]]\n– Strategien helfen schon vor dem Lesen, nicht erst danach [[lsb 11]]\n– Die Strategien ahmen nach, was gute Leserinnen und Leser von selbst tun, und Kinder können dieses Vorgehen lernen [[lsb 44]]\n– Auch das dialogische Vorlesen gehört zu den Situationen, in denen Strategien immer wieder gebraucht werden [[lsb 12]]\nÜben mit Kindern\n– Ein sicheres Textverständnis entsteht erst durch wiederkehrendes Üben [[lsb 12]]\n– Kinder sollen auch darüber nachdenken, was ihnen eine Strategie bringt [[lsb 11]]\nWörter im Text\n– Zu viele unbekannte Wörter machen einen Text schwer verständlich [[lsb 6]]\n– Wichtige Schlüsselwörter eines Textes sollen vorher gemeinsam erarbeitet werden [[lsb 6]]\n– Wort-Bild-Karten helfen dabei, neue Wörter zu erarbeiten [[hellm12 28–29]]",
+  "lernvoraussetzungen": "Die Kinder hören kurzen Geschichten zu und kennen den Igel aus Bildern. Lesen und Schreiben sind nicht nötig. Der Wechsel zwischen Ecken wird angeleitet.",
+  "lv": {
+   "vw": [
+    {
+     "t": "einer vorgelesenen Geschichte einige Minuten zuhören",
+     "kb": "selbst",
+     "tz": [
+      2,
+      4
+     ]
+    },
+    {
+     "t": "eine Idee durch Zeigen oder ein Wort äußern",
+     "kb": "methode",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "Kärtchen an die richtige Stelle kleben",
+     "kb": "methode",
+     "tz": [
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Ein falsch geratenes Bild heißt, verloren zu haben."
+    },
+    {
+     "t": "Ich muss in der Ecke bleiben, die ich zuerst gewählt habe."
+    },
+    {
+     "t": "Ich gehe dorthin, wo meine Freunde stehen."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Zeigen statt Begründen für Kinder mit wenig Sprache",
+     "art": "diff"
+    },
+    {
+     "t": "Begründung und Zusatzbild für sichere Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Blatt, Apfel, Maus, Brief, rascheln vorab zeigen und sprechen",
+     "art": "sprache"
+    },
+    {
+     "t": "Vier Ecken und Wege vorher freiräumen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Trockenes Laub sammeln und in einen Karton füllen; nach Allergien fragen",
+    "tage": 2
+   },
+   {
+    "t": "Geschichte zweimal laut lesen, die beiden Haltestellen markieren",
+    "tage": 1
+   },
+   {
+    "t": "Eckbilder und Bildkärtchen drucken und je Kind in eine Tüte legen",
+    "tage": 1
+   },
+   {
+    "t": "A5-Blätter mit zwei Zeilen vorbereiten und vorn an jede Zeile das Zeichen „So dachte ich“ oder „So war es“ kleben",
+    "tage": 1
+   },
+   {
+    "t": "Vier Ecken freiräumen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Eckbilder",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Blatt",
+      "r": "",
+      "bild": "bilder/sachunterricht/baeume/ahorn-blatt.webp"
+     },
+     {
+      "v": "Apfel",
+      "r": "",
+      "bild": "bilder/sachunterricht/ernaehrung/apfel.webp"
+     },
+     {
+      "v": "Maus",
+      "r": "",
+      "bild": "bilder/sachunterricht/landwirtschaft/feldmaus.webp"
+     },
+     {
+      "v": "Brief",
+      "r": "",
+      "bild": "bilder/deutsch/brief.svg"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Bildkärtchen für die Leiste",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 24,
+    "liste": [
+     {
+      "v": "Blatt",
+      "r": "",
+      "bild": "bilder/sachunterricht/baeume/ahorn-blatt.webp",
+      "n": 2
+     },
+     {
+      "v": "Apfel",
+      "r": "",
+      "bild": "bilder/sachunterricht/ernaehrung/apfel.webp"
+     },
+     {
+      "v": "Maus",
+      "r": "",
+      "bild": "bilder/sachunterricht/landwirtschaft/feldmaus.webp"
+     },
+     {
+      "v": "Brief",
+      "r": "",
+      "bild": "bilder/deutsch/brief.svg"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Geschichte: Der Igel sucht",
+    "art": "text",
+    "text": "Teil 1\nEs ist Abend. Der kleine Igel Piks wacht auf.\nDer Wind pfeift. Piks friert an der Nase.\n„Brr“, sagt Piks. „Bald kommt der Winter. Ich muss etwas suchen. Noch heute Nacht!“\nEr schnuppert nach links. Er schnuppert nach rechts. Dann trippelt er los.\n(Haltestelle 1: Glaubst du noch das Gleiche?)\n\nTeil 2\nUnter dem Baum liegt ein roter Apfel. Piks schnuppert daran.\n„Nein“, sagt er, „der macht mich nicht warm.“\nAm Zaun piepst eine Maus: „Suchst du mich?“\nPiks schüttelt den Kopf. „Nein. Ich suche etwas, das leise raschelt. Und ich brauche ganz, ganz viel davon.“\n(Haltestelle 2: Bleiben oder wechseln? Was macht Piks damit?)\n\nTeil 3\nDa klappert der Briefkasten. Darin liegt ein Brief. Er raschelt, aber es ist nur einer.\nDa fährt der Wind in den großen Ahorn. Gelbe und rote Blätter segeln herab.\n„Da seid ihr ja!“, ruft Piks.\nEr schiebt Blatt um Blatt unter die Hecke. Dann kriecht er mitten hinein und rollt sich ein.\nJetzt ist ihm warm. „Gute Nacht“, murmelt er."
+   },
+   {
+    "id": "k4",
+    "name": "Zeichen für die Leiste",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 24,
+    "liste": [
+     {
+      "v": "So dachte ich",
+      "r": "",
+      "bild": "zeichen:fragen"
+     },
+     {
+      "v": "So war es",
+      "r": "",
+      "bild": "zeichen:hoeren"
+     }
+    ]
+   },
+   {
+    "id": "k5",
+    "name": "Frühlingstext für die Reserve",
+    "art": "text",
+    "text": "Piks wacht auf. Die Sonne ist warm. Sein Bauch knurrt. Er sucht etwas.\n(Halt: Was sucht er?)\nEtwas Kleines krabbelt im Gras. Schmatz! Das war ein dicker Käfer."
+   }
+  ],
+  "ziele": [
+   "Die Schülerinnen und Schüler können vor dem Vorlesen zur Überschrift durch die Wahl einer Ecke vermuten, was der Igel sucht.",
+   "Die Schülerinnen und Schüler können an den beiden Haltestellen anhand des Gehörten die eigene Vermutung überprüfen.",
+   "Die Schülerinnen und Schüler können mit zwei Bildkarten auf der Bilderleiste in der richtigen Zeile die erste Vermutung und das Ende der Geschichte gegenüberstellen.",
+   "Die Schülerinnen und Schüler können im Abschlusskreis mit eigenen Worten erklären, warum man eine Vermutung beim Zuhören ändern darf."
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Und was sucht Piks im Frühling?",
+   "min": 6,
+   "soz": [
+    "kl",
+    "pa"
+   ],
+   "ort": "Sitzkreis",
+   "methoden": [
+    "Vorlesen",
+    "Think-Pair-Share"
+   ],
+   "tz": [
+    1,
+    2
+   ],
+   "lehrer": "Sagt: „Piks hat den ganzen Winter geschlafen. Jetzt hört genau hin.“\nLiest: „Piks wacht auf. Die Sonne ist warm. Sein Bauch knurrt. Er sucht etwas.“\nLässt zu zweit flüstern: „Was sucht er? Warum denkst du das?“\nLiest weiter: „Etwas Kleines krabbelt im Gras. Schmatz! Das war ein dicker Käfer.“\nFragt: „Was hat es dir verraten?“",
+   "kinder": "Hören zu und flüstern eine Vermutung: „Er sucht Futter.“\nVergleichen mit dem Ende und zeigen mit dem Daumen, ob es passt.\nNennen den Hinweis: „Sein Bauch knurrt.“",
+   "medien": [
+    {
+     "typ": "karten",
+     "ref": "k5",
+     "name": "Frühlingstext"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn die Leisten früh geklebt sind. Die Kinder wenden das Vermuten an einem neuen Anfang an, diesmal ohne Bilder zur Auswahl. Das Stundenziel ist auch ohne die Reserve erreicht."
+  },
+  "dida": {
+   "exemplar": "Die Suche des Igels steht für jede Geschichte, die etwas verschweigt und erst spät verrät. Wer hier erlebt, dass eine Idee vor dem Hören das Zuhören lenkt und unterwegs geprüft werden kann, hat die früheste Form einer Lesestrategie in der Hand, noch bevor er selbst lesen kann.",
+   "gegenwart": "Erstklässler raten beim Vorlesen gern dazwischen und sind manchmal enttäuscht, wenn es anders kommt. Manche halten dann an ihrer Idee fest oder schauen, was die anderen sagen. Die Stunde gibt dem Raten einen Platz und dem Umdenken ein sichtbares Zeichen.",
+   "zukunft": "Sobald die Kinder selbst lesen, soll die Überschrift eine Erwartung wecken, die beim Lesen geprüft wird. Dieses Vorgehen wird in Klasse 2 an kurzen Texten und später an Sachtexten weitergeführt. Hier entsteht es im Hören und in der Bewegung.",
+   "struktur": "Die Geschichte öffnet schrittweise weniger Möglichkeiten: Zuerst passt jedes der vier Bilder, dann schließen die Sätze „macht nicht warm“ und „leise rascheln, ganz viel davon“ Apfel und Maus aus, zuletzt den einzelnen Brief. Vermuten und Prüfen hängen so an Hinweisen im Text, nicht am Glück.",
+   "zugang": "Das Rascheln im Karton macht neugierig, bevor ein Wort fällt, und ist später der Hinweis, der den Fall löst. Die vier Ecken machen eine Vermutung zu einem Ort, an dem man steht. Ein Ortswechsel zeigt jedem, dass man seine Meinung geändert hat, ganz ohne Schreiben.",
+   "reduktion": "Ausgewählt ist nur eine Strategie: vorher vermuten und beim Hören prüfen. Fragen stellen, Klären und Zusammenfassen bleiben weg. Dass ein Igel Laub für sein Winterquartier sammelt, ist der sachliche Kern der Geschichte; dass Piks spricht und eine Maus anbietet, ist erzählt und nicht Sachwissen.",
+   "methodik": "Die Wahl wird vor dem Gehen still auf das Blatt gelegt, damit kein Kind nur dem Freund folgt. Zwei Haltestellen statt einer Auflösung am Ende, weil erst der zweite Halt zeigt, dass Hinweise sich addieren. Die Leiste hält Anfang und Ende nebeneinander fest, die sonst schon beim Aufräumen vergessen wären.",
+   "diff": "Alle wählen, hören, bleiben oder wechseln und kleben zwei Bilder. Basis zeigt auf das Bild und sagt ein Wort. Erweitert nennt den Satz, der zum Wechseln geführt hat, und malt ein Bild dazu. Die Lehrkraft entscheidet an der ersten Haltestelle: Wer von sich aus „weil“ sagt, wird beim nächsten Halt nach dem Satz aus der Geschichte gefragt.",
+   "schwierig": "Ein Kind will nicht wechseln, weil es „verloren“ hätte: das Wechseln an der eigenen Person vormachen und als gutes Zuhören benennen. Alle laufen in eine Ecke: fragen, was in der Geschichte für eine andere sprechen könnte. Die Ecken werden laut: vor jedem Halt das Leisezeichen zeigen und erst dann aufstehen lassen."
+  }
+ },
+ "blaetter": []
+}

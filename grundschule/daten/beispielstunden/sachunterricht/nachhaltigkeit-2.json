@@ -114,12 +114,21 @@
     "tz": [
      1
     ],
-    "lehrer": "Legt einen Ball als Erdkugel in die Mitte und sechs verdeckte Zielkarten ringsum.\nSagt: „Die Vereinten Nationen haben Ziele für die ganze Welt beschlossen, damit es allen gut geht, heute und später. Es sind 17, und alle Länder sollen mithelfen.“\nFragt: „Glaubt ihr, eines dieser Ziele wohnt in unserer Schule?“\nErklärt den Rätselweg: Ein Team liest ein Rätsel, alle raten leise, gemeinsam gehen wir hin.\nVerteilt je Team ein Rätsel, einen Fundzettel und ein Klemmbrett. Jedes Team bestimmt, wer vorliest und wer zuerst schreibt.\nBespricht die Flurregeln: zusammenbleiben, leise gehen, an Treppen warten.",
+    "lehrer": "Legt einen Ball als Erdkugel in die Mitte und sechs verdeckte Zielkarten ringsum.\nSagt: „Die Vereinten Nationen haben Ziele für die ganze Welt beschlossen, damit es allen gut geht, heute und später. Dafür gibt es ein Wort: nachhaltig. Es sind 17, und alle Länder sollen mithelfen.“\nFragt: „Glaubt ihr, eines dieser Ziele wohnt in unserer Schule?“\nErklärt den Rätselweg: Ein Team liest ein Rätsel, alle raten leise, gemeinsam gehen wir hin.\nVerteilt je Team eine Rätselkarte, einen Fundzettel und ein Klemmbrett. Jedes Team bestimmt, wer vorliest und wer zuerst schreibt.\nBespricht die Flurregeln: zusammenbleiben, leise gehen, an Treppen warten.",
     "kinder": "Schauen auf den Ball und die Karten.\nHören zu und fragen nach.\nVermuten: „Beim Wasser“, „im Müll“, „nirgends, das ist für die Großen“.\nWiederholen den Ablauf.\nBestimmen, wer zuerst schreibt.",
     "medien": [
      {
       "typ": "frei",
-      "name": "Ball, sechs Zielkarten, Fundzettel, Klemmbretter"
+      "name": "1 Ball als Erdkugel, Klemmbretter"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Zielkarten"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1"
      }
     ],
     "kommentar": "Das große Wort Weltziele wird an eine Vermutung über die eigene Schule gebunden. Die Regeln sind vor dem Losgehen klar, damit der Weg ruhig bleibt."
@@ -144,11 +153,36 @@
     "kinder": "Lesen oder hören das Rätsel, flüstern Lösungen im Team.\nSehen sich am Ort um und nennen Funde, zum Beispiel „Der Hahn tropft“, „Hier gibt es nur einen Eimer“.\nZeichnen oder schreiben je ein ☺ und ein !.\nGehen leise weiter.\nGeben das Klemmbrett weiter.",
     "medien": [
      {
-      "typ": "frei",
-      "name": "sechs Rätselkarten, sechs Zielkarten, Fundzettel"
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Rätselkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Zielkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Symbolkarten"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1"
      }
     ],
-    "kommentar": "Die Klasse bleibt zusammen, so reicht eine Aufsicht. Weil jedes Team an jedem Ort schreibt, wartet niemand, und die Funde werden später vergleichbar."
+    "kommentar": "Die Klasse bleibt zusammen, so reicht eine Aufsicht. Weil jedes Team an jedem Ort schreibt, wartet niemand, und die Funde werden später vergleichbar.",
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Halten beim Raten die Symbolkarte hoch, die zum Ort passt, und zeichnen auf den Fundzettel."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Schreiben Stichwörter und notieren eine Frage an die Hausmeisterin oder den Hausmeister."
+     }
+    ]
    },
    {
     "phase": "Fundkarten für den Schulplan",
@@ -169,7 +203,12 @@
     "medien": [
      {
       "typ": "frei",
-      "name": "Schulplan, Fundkarten, Klebstoff, Profikarte"
+      "name": "großer Schulplan, 6 Fundkarten A5, Klebestift"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Profikarte"
      },
      {
       "typ": "werkz",
@@ -186,6 +225,16 @@
      "Fertig, wenn Symbol, ☺, ! und Zeichnung auf der Karte sind.",
      "Lest die Karte euren Fundzetteln gegenüber vor.",
      "Fundkarte"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Malen das Symbol und die Zeichnung auf die Fundkarte."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Schreiben ☺ und ! auf die Karte. Ist die Karte fertig, erfinden sie mit der Profikarte ein neues Rätsel."
+     }
     ]
    },
    {
@@ -219,12 +268,22 @@
     "tz": [
      3
     ],
-    "lehrer": "Legt den Schulplan in die Mitte. Gibt jedem Team einen grünen und einen roten Faden.\nErklärt: „Grün: Unser Ziel hilft einem anderen. Rot: Es kann einem anderen im Weg stehen.“\nGibt 4 Minuten Beratung. Fragt schwache Teams: „Braucht euer Ort etwas von einem anderen?“\nLässt Team für Team den Faden zwischen zwei Orte spannen, die Enden mit Klebepunkten festkleben und den Satz sagen.\nFragt bei Rot: „Müssen wir dann eines aufgeben, oder geht beides?“",
+    "lehrer": "Legt den Schulplan in die Mitte. Gibt jedem Team einen grünen und einen roten Faden.\nErklärt: „Grün: Unser Ziel hilft einem anderen. Rot: Es kann einem anderen im Weg stehen.“\nGibt 4 Minuten Beratung. Fragt schwache Teams: „Braucht euer Ort etwas von einem anderen?“\nLässt Team für Team den Faden zwischen zwei Orte spannen, die Enden mit Klebeband festkleben und den Satz sagen.\nFragt bei Rot: „Müssen wir dann eines aufgeben, oder geht beides?“",
     "kinder": "Sitzen um den Plan.\nHören die Farbregel.\nBeraten.\nSpannen und sagen zum Beispiel: „Sauberes Wasser hilft der Gesundheit, weil man es trinken kann.“ „Gießen im Garten braucht Wasser, das kann das Wasser verschwenden.“\nSchlagen vor: „Regenwasser in der Tonne sammeln.“",
     "medien": [
      {
       "typ": "frei",
-      "name": "Schulplan, 6 grüne und 6 rote Fäden, Klebepunkte"
+      "name": "Schulplan, 6 grüne und 6 rote Fäden, Klebeband"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Satzanfänge"
+     },
+     {
+      "typ": "karten",
+      "ref": "k8",
+      "name": "Lösungen und mögliche Fäden"
      }
     ],
     "kommentar": "Die Fäden machen sichtbar, dass Ziele nicht einzeln stehen. Der rote Faden lässt Widersprüche zu, ohne dass eine Seite falsch sein muss.",
@@ -236,6 +295,16 @@
      "Fertig, wenn euer Team einen „weil“-Satz gesagt hat.",
      "Die Klasse prüft: Leuchtet das „weil“ ein?",
      "Fadennetz"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Spannen den grünen Faden und sagen den Satz mit „… hilft …, weil …“."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Suchen auch einen roten Faden und nennen, was das für Menschen anderswo bedeutet."
+     }
     ]
    },
    {
@@ -253,12 +322,17 @@
     "tz": [
      4
     ],
-    "lehrer": "Bittet jedes Team um einen Vorschlag zu einem ! auf dem Plan.\nStellt zwei Prüffragen: „Können wir das selbst ab morgen? Wen stört es?“\nLässt jedes Kind eine Wäscheklammer an seinen Favoriten stecken.\nVerteilt für die Gewinnersache einen Wochendienst.\nSchreibt den Klassensatz an und lässt ihn ins Heft schreiben.",
+    "lehrer": "Bittet jedes Team um einen Vorschlag zu einem ! auf dem Plan.\nStellt zwei Prüffragen: „Können wir das selbst ab morgen? Wen stört es?“\nLässt jedes Kind eine Wäscheklammer an seinen Favoriten stecken.\nVerteilt für die Gewinnersache einen Wochendienst.\nBei Gleichstand beginnt die Klasse mit der Sache, die nichts kostet.\nSchreibt den Klassensatz an und lässt ihn ins Heft schreiben.",
     "kinder": "Suchen ein ! und machen einen Vorschlag, etwa „Licht aus, wenn wir rausgehen“.\nPrüfen und streichen, was nur Erwachsene können.\nStimmen ab.\nMelden sich für den Dienst.\nSchreiben: „Wir …, weil …“",
     "medien": [
      {
+      "typ": "karten",
+      "ref": "k6",
+      "name": "Vorschlagskarten"
+     },
+     {
       "typ": "frei",
-      "name": "Vorschlagskarten, 24 Wäscheklammern, Hefte"
+      "name": "24 Wäscheklammern, Hefte"
      }
     ],
     "kommentar": "Die Wahl macht aus dem Wissen eine Handlung, die in der Hand der Kinder liegt. Die Prüffragen verhindern Vorsätze, die niemand halten kann."
@@ -283,15 +357,15 @@
     "medien": [
      {
       "typ": "frei",
-      "name": "Zielscheibe, Klebepunkte"
+      "name": "Fadennetz, Zielscheibe auf einem Plakat, 24 Klebepunkte"
      }
     ],
     "kommentar": "Die Zielscheibe zeigt ehrlich, wie fest der Vorsatz sitzt. Hindernisse vorab zu nennen, erhöht die Chance, dass er eingehalten wird."
    }
   ],
-  "material": "Lehrkraft: 1 Ball als Erdkugel, 6 Zielkarten, 6 Rätselkarten, großer Schulplan (selbst gezeichneter Grundriss mit den sechs Orten, A1), Zielscheibe, 6 grüne und 6 rote Wollfäden (je etwa 80 cm), 24 Wäscheklammern, Klebepunkte, Timer\nJe Team (6 Teams): 1 Klemmbrett, 1 Fundzettel mit sechs Zeilen (Ort, ☺, !), 1 Fundkarte A5, 1 Stift, 1 Vorschlagskarte\nBasis: je Kind 6 kleine Symbolkarten (Tropfen, Einkaufstasche, Buch, Blatt, Glühbirne, Herz) und eine Bildhinweis-Karte mit den sechs Orten. Erweitert: 1 Profikarte je Team\nZielkarten (Wort und selbst gezeichnetes Symbol): siehe Notizen. Keine offiziellen Symbolbilder nötig.\nVorher: Weg abgehen, Schulleitung und Hausmeister informieren, Orte anpassen, wenn es einen nicht gibt.",
-  "notizen": "Didaktischer Schwerpunkt\n– Die Ziele der Welt haben mit Orten an unserer Schule zu tun und hängen zusammen. Es geht nicht darum, alle 17 zu lernen.\n– Streitfälle bleiben offen. Keine Meinung der Lehrkraft aufdrängen [[wulfgr20 27]].\nRätsel, Lösung, Zielkarte\n– 1: „Ich habe einen Hals, aus dem es laufen kann. Drehst du an mir, wird es nass.“ Wasserhahn. Tropfen: „Alle haben sauberes Wasser und Toiletten.“\n– 2: „Mein Mund steht oft offen. Was keiner mehr will, schlucke ich.“ Mülleimer. Tasche: „Überlegt herstellen und einkaufen.“\n– 3: „Bei mir stehen Geschichten dicht an dicht. Du darfst sie mitnehmen und bringst sie zurück.“ Bücherei oder Leseecke. Buch: „Alle sollen gut lernen können.“\n– 4: „Ein kleiner Druck, und es wird hell.“ Lichtschalter. Glühbirne: „Alle haben bezahlbare und saubere Energie.“\n– 5: „Bei mir wird gerannt und gelacht, meist in der großen Pause.“ Pausenhof. Herz: „Alle sollen gesund leben können.“\n– 6: „In mir wohnen Würmer, und was du in mich steckst, will wachsen.“ Beet im Schulgarten. Blatt: „Wälder, Böden, Tiere und Pflanzen schützen.“\n– Ohne Schulgarten Rätsel 6 ersetzen: „Ich stehe still auf einem Bein und trage eine Krone, bin aber kein König.“ Baum.\nProfikarte (Erweitert)\n– „Erfindet ein Rätsel für einen Ort, an dem wir nicht waren. Überlegt: Was hat das, was wir an unserem Fundort tun, mit Menschen anderswo zu tun?“\nSatzanfänge an der Tafel\n– „… hilft …, weil …“\n– „… kann … im Weg stehen, weil …“\nMögliche Fäden (andere gelten mit gutem „weil“)\n– Grün: Wasser hilft Gesundheit, weil man sauberes Wasser zum Trinken braucht. Lernen hilft allen Zielen, weil man wissen muss, was zu tun ist.\n– Rot: Gießen im Garten kann viel Wasser verbrauchen. Viel Licht zum Lesen braucht Energie. Ballspielen neben dem Beet kann Pflanzen knicken.\nDifferenzierung\n– Basis: Bildhinweise, Symbolkarten zum Hochhalten beim Raten, Zeichnen statt Schreiben, Satzanfang.\n– Erweitert: eigenes Rätsel, Folge für Menschen anderswo, Frage an den Hausmeister.\n– Jedes Kind rät, sucht Funde, spannt mit und stimmt ab.\nSicherheit\n– Nur eine Klasse, gemeinsam gehen, an Treppen warten. Mülleimer nur ansehen, nichts anfassen. Draußen auf dem Hof bleiben.\nWenn die Zeit knapp wird\n– Den Ort Lichtschalter im Klassenraum vor dem Losgehen behandeln, beim Netz nur grüne Fäden und einen roten gemeinsam.",
-  "sachanalyse": "Was nachhaltig meint\n– Nachhaltig ist eine Entwicklung, die weltweit und über Generationen weitergehen kann, ohne dass Natur und Gesellschaft Schaden nehmen [[wulfgr20 7]]\n– Die Menschen heute sollen gut leben, die Menschen später sollen noch selbst wählen können, wie sie leben [[wulfzi20 37]]\nZusammenhänge\n– Was in einem Bereich geschieht, wirkt auf die anderen [[wulfzi20 36]]\n– Auch Orte hängen zusammen: Was wir hier tun, hat Folgen anderswo und umgekehrt [[wulfzi20 36]]\n– Zu den 17 Zielen gehören 169 Unterziele [[wulfzi20 38]]\n– Fünf Wörter fassen sie zusammen: Menschen, Planet, Wohlstand, Frieden und Partnerschaft [[wulfzi20 37–38]]\nUnterricht\n– Die Symbole der Ziele eignen sich, um zu vermuten, welches Problem dahintersteckt [[wulfzi20 44–45]]\n– Das Vorwissen der Kinder ist sehr verschieden und stammt oft aus Medien und Gesprächen mit Eltern [[adaerde18 218–219]]",
+  "material": "Lehrkraft: 1 Ball als Erdkugel, großer Schulplan (A1), Zielscheibe, 6 grüne und 6 rote Wollfäden (je etwa 80 cm), Klebeband, 24 Wäscheklammern, 24 Klebepunkte, Timer\nJe Team (6): 1 Klemmbrett, 1 Fundzettel, 1 Fundkarte A5, Stifte\nJe Kind: 1 Heft",
+  "notizen": "Plan B\n– Zeit knapp: den Lichtschalter im Klassenraum vor dem Losgehen behandeln, beim Netz nur grüne Fäden und einen roten gemeinsam.\n– Kein Schulgarten: Ersatzrätsel „Baum“ nehmen.\n– Regen: Den Pausenhof vom Fenster aus ansehen.\nErwartete Ergebnisse\n– Je Ort mindestens ein „hilft schon“ und ein „fehlt“, etwa „Seife ist da“ und „Der Hahn tropft“.\nSicherheit\n– Nur eine Klasse, gemeinsam gehen, an Treppen warten. Mülleimer nur ansehen, nichts anfassen. Auf dem Hof in Sichtweite bleiben.\nOrganisation\n– Die Zielkarten trägt die Lehrkraft. In einer Woche gemeinsam nachsehen, ob die gewählte Sache noch läuft.\n– Streitfälle bleiben offen, die Lehrkraft drängt keine Meinung auf.",
+  "sachanalyse": "Was nachhaltig meint\n– Nachhaltig ist eine Entwicklung, die weltweit und über Generationen weitergehen kann, ohne dass Natur und Gesellschaft Schaden nehmen [[wulfgr20 7]]\n– Die Menschen heute sollen gut leben, die Menschen später sollen noch selbst wählen können, wie sie leben [[wulfzi20 37]]\nZiele und Zusammenhänge\n– Die Ziele wirken nur zusammen und bedingen einander [[wulfzi20 37]]\n– Zu den Zielen gehören Wasser, Energie, Gesundheit, Lernen, überlegtes Einkaufen und der Schutz von Böden, Tieren und Pflanzen [[wulfzi20 39]]\n– Was in einem Bereich geschieht, wirkt auf die anderen [[wulfzi20 36]]\n– Auch Orte hängen zusammen: Was wir hier tun, hat Folgen anderswo und umgekehrt [[wulfzi20 36]]\nUnterricht\n– Die Symbole der Ziele eignen sich, um zu vermuten, welches Problem dahintersteckt [[wulfzi20 44–45]]\n– Das Vorwissen der Kinder ist sehr verschieden und stammt oft aus Medien und Gesprächen mit Eltern [[adaerde18 218–219]]",
   "lernvoraussetzungen": "Die Kinder kennen die Räume der Schule und haben Wörter wie Müll, Strom sparen oder Umwelt gehört. Von den Zielen für die Welt wissen die meisten noch nichts Genaues. Arbeiten im Team ist bekannt.",
   "lv": {
    "vw": [
@@ -367,7 +441,342 @@
    "Der Schüler kann an den sechs Fundorten mit dem Fundzettel genau was schon hilft und was noch fehlt festhalten.",
    "Der Schüler kann am Fadennetz auf dem Schulplan mit einem „weil“-Satz begründen, wie zwei Ziele zusammenhängen.",
    "Der Schüler kann in der Klassenrunde mit einem Grund eine kleine Sache für die eigene Schule auswählen."
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Unsere Schule und das Meer",
+   "min": 8,
+   "soz": [
+    "ga",
+    "kl"
+   ],
+   "ort": "Sitzkreis",
+   "methoden": [
+    "Think-Pair-Share",
+    "Unterrichtsgespräch"
+   ],
+   "tz": [
+    3
+   ],
+   "lehrer": "Legt die Zusatzkarte „Das Meer schützen“ neben den Schulplan: „Ein Meer haben wir hier nicht. Hat unsere Schule trotzdem etwas damit zu tun?“\nLässt die Teams eine Minute überlegen und einen Weg vom Schulort zum Meer erzählen.",
+   "kinder": "Überlegen im Team und erklären zum Beispiel: „Müll, der auf dem Hof liegt, kann in den Bach wehen und weiter bis ins Meer.“ „Wasser aus dem Abfluss kommt nach der Kläranlage in den Fluss.“",
+   "medien": [
+    {
+     "typ": "karten",
+     "ref": "k7",
+     "name": "Zusatzkarte Meer"
+    }
+   ],
+   "kommentar": "Die Kinder übertragen den Zusammenhang vom Schulplan auf einen Ort weit weg. Sie lohnt sich, wenn das Netz schnell gespannt ist."
+  },
+  "dida": {
+   "exemplar": "Sechs Orte der Schule stehen für sechs Weltziele und zeigen, dass große Ziele an kleinen Stellen sichtbar werden. Hahn, Mülleimer und Beet lassen sich mit eigenen Augen prüfen. Dasselbe Suchen gelingt später am Schulweg oder im Wohnort.",
+   "gegenwart": "Die Kinder drehen täglich Wasser auf, schalten Licht an und werfen etwas weg. Wörter wie Umwelt oder Strom sparen haben sie gehört, meist als Ermahnung von Erwachsenen. Selbst nachzusehen, was an ihrer Schule schon gut läuft, ist ihnen neu.",
+   "zukunft": "Orte nach einem Kriterium zu untersuchen und Funde auf einem Plan festzuhalten, kehrt bei Verkehrserkundungen und in der Kartenarbeit wieder. Dass Ziele einander helfen und stören können, ist die Grundlage für das Abwägen in Klasse 4.",
+   "struktur": "Jedes Ziel hat an der Schule einen Ort, und die Orte hängen zusammen: Sauberes Wasser dient der Gesundheit, das Beet braucht Wasser, Licht zum Lesen braucht Energie. Eine Verbindung kann helfen oder im Weg stehen. Beides zeigt, dass man ein Ziel nicht allein betrachten kann.",
+   "zugang": "Ein Rätsel, das zu einem Ort führt, macht aus einem abstrakten Ziel eine Suche. Die Zielkarte wird erst am Fundort geöffnet. So erleben die Kinder zuerst die Stelle, die sie kennen, und hören dann, welches große Ziel dazu gehört.",
+   "bildung": "Die Kinder erfahren, dass Fragen der ganzen Welt in ihrem Schulhaus vorkommen und dass sie dort selbst etwas bewirken können. Sie erleben, dass eine Gruppe aus Beobachtungen eine gemeinsame Entscheidung macht, die sie in einer Woche wieder prüft.",
+   "reduktion": "Ausgewählt sind sechs der 17 Ziele, die sich an der Schule zeigen lassen. Zahlen, Unterziele und die übrigen elf Ziele bleiben weg. Ein Ziel wird an einem einzigen Ort festgemacht, obwohl es viele Orte berührt. Das Netz macht diese Vereinfachung am Ende wieder auf.",
+   "lernaufgabe": "„Findet die Weltziele in unserer Schule: Was hilft dort schon, was fehlt, und welche Ziele hängen zusammen? Wählt eine Sache, die wir ab morgen selbst tun.“ Die Kinder müssen dafür hinsehen, urteilen und gemeinsam entscheiden.",
+   "methodik": "Die Klasse geht gemeinsam, damit eine Lehrkraft reicht, und jedes Team schreibt an jedem Ort, damit niemand nur mitläuft. Erst nach dem Weg verdichtet jedes Team einen Ort, denn das Netz braucht sechs fertige Orte. Fotos am Bildschirm könnten das Nachsehen nicht ersetzen: Ob der Hahn tropft, sieht man nur dort.",
+   "diff": "Alle raten, suchen, spannen mit und stimmen ab. Basis hat Symbolkarten zum Hochhalten, zeichnet statt zu schreiben und nutzt den Satzanfang. Erweitert formuliert eine Frage an den Hausmeister, sucht einen roten Faden und erfindet ein Rätsel. Die Lehrkraft entscheidet am zweiten Ort: Wer noch nichts notiert hat, zeichnet ab jetzt.",
+   "schwierig": "Auf dem Flur wird es laut: stehen bleiben und erst weitergehen, wenn es leise ist. Kinder notieren Vermutungen als Funde: fragen, was man hier gerade sieht. Der rote Faden wird als Vorwurf verstanden: klarstellen, dass auch Gutes Nebenwirkungen haben kann und man nach einem Weg für beide sucht.",
+   "momente": "Am Fundort: Nennt das Team etwas Beobachtetes oder nur, was man immer sagt? Beim Fadenspannen: Erklärt das „weil“ eine Wirkung oder wiederholt es nur die Zielkarte? Bei der Wahl: Prüft das Kind, ob Kinder die Sache selbst tun können?"
+  },
+  "vorher": [
+   {
+    "t": "Weg abgehen, Rätselorte prüfen und bei Bedarf ersetzen, Schulleitung und Hausmeister informieren",
+    "tage": 7
+   },
+   {
+    "t": "Grundriss mit den sechs Orten groß auf A1 zeichnen",
+    "tage": 2
+   },
+   {
+    "t": "Karten drucken und schneiden, Fundzettel kopieren, Fäden zuschneiden",
+    "tage": 1
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Zielkarten",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Alle haben sauberes Wasser und Toiletten.",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M32 6C22 22 14 32 14 42a18 18 0 0 0 36 0c0-10-8-20-18-36z'/></svg>"
+     },
+     {
+      "v": "Überlegt herstellen und einkaufen.",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M12 22h40l-4 34H16zM22 22v-6a10 10 0 0 1 20 0v6'/></svg>"
+     },
+     {
+      "v": "Alle sollen gut lernen können.",
+      "r": "",
+      "bild": "zeichen:lesen"
+     },
+     {
+      "v": "Alle haben bezahlbare und saubere Energie.",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M24 42c-6-4-10-10-10-18a18 18 0 0 1 36 0c0 8-4 14-10 18v6H24zM25 54h14M28 60h8'/></svg>"
+     },
+     {
+      "v": "Alle sollen gesund leben können.",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M32 56C8 40 6 28 10 20c5-10 18-9 22 2 4-11 17-12 22-2 4 8 2 20-22 36z'/></svg>"
+     },
+     {
+      "v": "Wälder, Böden, Tiere und Pflanzen schützen.",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M10 54C10 24 28 10 54 10c0 28-16 44-44 44zM14 50L42 22'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Rätselkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "1: Ich habe einen Hals, aus dem es laufen kann. Drehst du an mir, wird es nass.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "2: Mein Mund steht oft offen. Was keiner mehr will, schlucke ich.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "3: Bei mir stehen Geschichten dicht an dicht. Du darfst sie mitnehmen und bringst sie zurück.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "4: Ein kleiner Druck, und es wird hell.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "5: Bei mir wird gerannt und gelacht, meist in der großen Pause.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "6: In mir wohnen Würmer, und was du in mich steckst, will wachsen.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Ersatz: Ich stehe still auf einem Bein und trage eine Krone, bin aber kein König.",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Symbolkarten",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "basis",
+    "saetze": 8,
+    "liste": [
+     {
+      "v": "Wasser",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M32 6C22 22 14 32 14 42a18 18 0 0 0 36 0c0-10-8-20-18-36z'/></svg>"
+     },
+     {
+      "v": "Einkaufen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M12 22h40l-4 34H16zM22 22v-6a10 10 0 0 1 20 0v6'/></svg>"
+     },
+     {
+      "v": "Lernen",
+      "r": "",
+      "bild": "zeichen:lesen"
+     },
+     {
+      "v": "Energie",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M24 42c-6-4-10-10-10-18a18 18 0 0 1 36 0c0 8-4 14-10 18v6H24zM25 54h14M28 60h8'/></svg>"
+     },
+     {
+      "v": "Gesund",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M32 56C8 40 6 28 10 20c5-10 18-9 22 2 4-11 17-12 22-2 4 8 2 20-22 36z'/></svg>"
+     },
+     {
+      "v": "Natur",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M10 54C10 24 28 10 54 10c0 28-16 44-44 44zM14 50L42 22'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Profikarte",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "erw",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Erfindet ein Rätsel für einen Ort, an dem wir nicht waren.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Was hat das, was wir an eurem Ort tun, mit Menschen anderswo zu tun?",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k5",
+    "name": "Satzanfänge",
+    "art": "karten",
+    "gr": "streifen",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "… hilft …, weil …",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "… kann … im Weg stehen, weil …",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Das können wir selbst, weil …",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Wir …, weil …",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k6",
+    "name": "Vorschlagskarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Unsere Sache: … Sie hilft dem Ziel …",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k7",
+    "name": "Zusatzkarte Meer",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Das Meer schützen.",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M4 14q7-7 14 0t14 0 14 0 14 0M16 40q14-16 32 0-18 16-32 0zM48 40l12-10v20z'/><circle cx='25' cy='37' r='2'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k8",
+    "name": "Lösungen und mögliche Fäden",
+    "art": "text",
+    "text": "Rätsel: 1 Wasserhahn (Wasser), 2 Mülleimer (Einkaufen), 3 Bücherei oder Leseecke (Lernen), 4 Lichtschalter (Energie), 5 Pausenhof (Gesund), 6 Beet im Schulgarten (Natur), Ersatz: Baum (Natur).\n\nGrün: Wasser hilft Gesundheit, weil man sauberes Wasser zum Trinken braucht. Lernen hilft allen Zielen, weil man wissen muss, was zu tun ist.\n\nRot: Gießen im Garten kann viel Wasser verbrauchen. Viel Licht zum Lesen braucht Energie. Ballspielen neben dem Beet kann Pflanzen knicken.\n\nAndere Fäden gelten, wenn das „weil“ einleuchtet."
+   }
   ]
  },
- "blaetter": []
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Fundzettel",
+   "s": {
+    "titel": "Unser Fundzettel",
+    "groesse": 14,
+    "lin": "3",
+    "klasse": "3"
+   },
+   "bs": [
+    {
+     "text": "**Team:** ………   ☺ Das hilft schon.   ! Das fehlt.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "zellen": [
+      [
+       "Ort",
+       "☺",
+       "!"
+      ],
+      [
+       "1",
+       "",
+       ""
+      ],
+      [
+       "2",
+       "",
+       ""
+      ],
+      [
+       "3",
+       "",
+       ""
+      ],
+      [
+       "4",
+       "",
+       ""
+      ],
+      [
+       "5",
+       "",
+       ""
+      ],
+      [
+       "6",
+       "",
+       ""
+      ]
+     ],
+     "zl": 7,
+     "sp": 3,
+     "kopf": true,
+     "zh": 30,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    }
+   ]
+  }
+ ]
 }

@@ -117,16 +117,18 @@
      "Unterrichtsgespräch"
     ],
     "tz": [],
-    "lehrer": "Zeigt das Foto einer Blumen-Rabatte im Frühling.\nFragt: „So sieht es im April aus. Wie sieht dasselbe Beet im August aus, wenn wir nur diese Blumen pflanzen?“\nSchreibt den Auftrag an: Wir planen ein Beet, in dem von März bis Oktober immer etwas blüht.\nKlärt, was ein Beet außerdem leisten soll: „Wer freut sich noch über die Blüten?“",
-    "kinder": "Beschreiben das Foto und vermuten: „Im August sind die Tulpen weg.“\nNennen, dass auch Bienen und Hummeln Blüten brauchen.\nÜberlegen, was sie wissen müssen: wann eine Blume blüht und wie groß sie wird.",
+    "lehrer": "Zeigt das Foto einer Rabatte im Frühling und wartet.\nFragt: „So sieht es im April aus. Wie sieht dasselbe Beet im August aus, wenn wir nur Blumen pflanzen, die jetzt blühen?“\nSchreibt den Auftrag an: Wir planen ein Beet, in dem von März bis Oktober immer etwas blüht.\nFragt: „Wer freut sich außer uns über die Blüten?“\n„Was müsst ihr über eine Blume wissen, um zu planen?“",
+    "kinder": "Beschreiben das Foto und vermuten: „Im August sind die Tulpen weg.“\nLesen den Auftrag.\nNennen Bienen und Hummeln, die lange im Jahr Nahrung brauchen.\nSammeln: Wann blüht sie? Wie hoch wird sie? Kommt sie wieder?",
     "medien": [
      {
-      "typ": "frei",
-      "name": "großes Foto der Blumen-Rabatte (Themenseite Blumen und Zierpflanzen)"
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Foto der Rabatte"
      },
      {
-      "typ": "frei",
-      "name": "Tafel mit dem Auftrag"
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Tafelbild und Lösung"
      }
     ],
     "kommentar": "Das Problem, dass ein Beet nach dem Frühling leer wirkt, macht alle Angaben zur Pflanze bedeutsam. Blüten sind außerdem Nahrung für Bestäuber [[lkb 109]]."
@@ -146,27 +148,44 @@
      1,
      4
     ],
-    "lehrer": "Teilt die Kartenbögen aus und stellt die vier Wörter vor: einjährig, zweijährig, Staude, Zwiebelpflanze.\nFragt: „Welche Blume musst du jedes Jahr neu säen?“ und „Welche Blume ist hoch, welche niedrig?“\nLässt an der Tafel eine Höhenleiter entstehen: bis 30 cm vorne, bis 60 cm in der Mitte, darüber hinten.",
-    "kinder": "Schneiden die zwölf Karten aus und lesen sie zu zweit.\nSuchen die Blumen, die im März blühen.\nLegen die Karten nach Höhe in drei Stapel und erklären, was „einjährig“ bedeutet.",
+    "lehrer": "Teilt jedem Paar einen Satz Blumenkarten aus und hängt die vier Wortkarten zur Lebensdauer an die Tafel.\nZeichnet eine Höhenleiter: bis 30 cm vorne, bis 60 cm Mitte, darüber hinten.\nFragt nach dem Legen: „Welche Blumen blühen im März?“\n„Welche müsst ihr jedes Jahr neu säen?“",
+    "kinder": "Lesen die zwölf Karten zu zweit.\nLegen sie nach der Höhe in drei Stapel.\nSuchen die Frühblüher: Schneeglöckchen, Krokus, Narzisse, Vergissmeinnicht.\nZeigen die einjährigen Karten und erklären das Wort.",
     "medien": [
      {
-      "typ": "blatt",
-      "ref": "b1"
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Blumenkarten"
      },
      {
-      "typ": "frei",
-      "name": "Scheren, Tafel mit Höhenleiter und vier Wortkarten zur Lebensdauer"
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Wortkarten Lebensdauer"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Höhenleiter im Tafelbild"
      }
     ],
-    "kommentar": "An den Karten werden die drei Angaben klar, bevor geplant wird. Die Lebensdauer entscheidet, ob man jedes Jahr neu säen muss [[lkb 111]].",
+    "kommentar": "Die drei Angaben Blühzeit, Höhe und Lebensdauer werden geklärt, bevor geplant wird. Das Stapeln nach Höhe nimmt die Beetreihen vorweg.",
     "auftrag": [
      "8 Minuten",
-     "Schneidet die Karten aus und legt drei Stapel: niedrig, mittel, hoch.",
+     "Legt die Karten in drei Stapel: niedrig, mittel, hoch.",
      "Zu zweit",
      "Höhenleiter und Wortkarten an der Tafel",
      "Fertig, wenn alle zwölf Karten in einem Stapel liegen.",
-     "Vergleicht eure Stapel mit dem Nachbarpaar.",
+     "Vergleicht mit dem Nachbarpaar.",
      "Zwölf Blumenkarten"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Liest mit dem Partnerkind, streicht auf zwei Karten die Blühzeit an und legt nur die Höhenstapel."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Legt danach alle Karten ein zweites Mal nach Lebensdauer und nennt die Zahl je Gruppe."
+     }
     ]
    },
    {
@@ -182,25 +201,31 @@
     "tz": [
      2
     ],
-    "lehrer": "Stellt die Regeln vor: Sechs Blumen, je zwei vorne, in der Mitte und hinten. Von März bis Oktober blühen in jedem Monat mindestens zwei.\nZeigt am Blühkalender, wie man die Monate ausmalt und zählt.\nGibt Zeit und fragt in den Gruppen: „Wo ist eine Lücke? Welche Karte könnte sie füllen?“",
-    "kinder": "Wählen Karten und legen sie im Beet von vorne nach hinten.\nTragen die Namen ins Beet und in den Blühkalender ein und malen die Monate aus.\nZählen je Monat, wie viele blühen.\nTauschen Karten aus, bis die Regel stimmt, und begründen einander die Wahl.",
+    "lehrer": "Stellt die Regeln vor: sechs Blumen, je zwei vorne, in der Mitte und hinten. Von März bis Oktober blühen in jedem Monat mindestens zwei.\nZeigt an einer Beispielblume, wie man die Monate ankreuzt.\nGeht zu den Gruppen: „Wo ist eure Lücke? Welche Karte füllt sie?“\nKündigt fünf Minuten vor Schluss an: „Jetzt schreibt ihr eure Begründung.“",
+    "kinder": "Wählen Karten und legen sie von vorne nach hinten.\nTragen die Namen in Beet und Blühkalender ein.\nZählen je Monat, wie viele blühen.\nTauschen Karten, bis die Regel stimmt, und begründen ihre Wahl schriftlich mit zwei Blumen.",
     "medien": [
      {
-      "typ": "blatt",
-      "ref": "b1"
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Blumenkarten"
      },
      {
       "typ": "blatt",
       "ref": "b2"
      },
      {
-      "typ": "frei",
-      "name": "Buntstifte"
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Tafelbild"
      },
      {
       "typ": "werkz",
       "ref": "timer",
       "name": "Timer"
+     },
+     {
+      "typ": "frei",
+      "name": "Buntstifte"
      }
     ],
     "kommentar": "Die Regeln verbinden Aussehen und Wissen. Der Blühkalender macht Lücken sofort sichtbar, sodass die Gruppen ihren Plan selbst verbessern.",
@@ -212,6 +237,16 @@
      "Fertig, wenn in jeder Monatsspalte von März bis Oktober mindestens zwei Kreuze stehen.",
      "Zählt die Kreuze je Monat.",
      "Planungsblatt mit Beet und Blühkalender"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Beginnt mit Schneeglöckchen, Gelber Narzisse und Ringelblume und sucht drei Karten dazu."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Plant frei und erfüllt zusätzlich: eine Blume zum Fühlen und drei verschiedene Lebensdauern."
+     }
     ]
    },
    {
@@ -245,16 +280,17 @@
     "tz": [
      3
     ],
-    "lehrer": "Lässt die Pläne auf den Tischen liegen und gibt jeder Gruppe eine Prüfkarte mit zwei Fragen: Blühen in jedem Monat mindestens zwei Sorten? Stehen die hohen Blumen hinten?\nBittet um eine Stärke und einen Tipp.\nSammelt danach: „Welche Blumen stecken in vielen Plänen? Warum?“",
-    "kinder": "Wandern zu einem anderen Plan, zählen die Kreuze und schauen auf die Höhen.\nSchreiben oder sagen eine Stärke und einen Tipp.\nPrüfen den Rat zu ihrem Plan und entscheiden, ob sie ändern.",
+    "lehrer": "Die Pläne bleiben auf den Tischen. Jede Gruppe rückt einen Tisch weiter und nimmt eine Prüfkarte mit.\nSagt: „Zählt selbst nach. Glaubt nicht der letzten Zeile.“\nLässt eine Stärke und einen Tipp unten auf das fremde Blatt schreiben.\nSchickt die Gruppen zurück: „Lest den Tipp. Ändert ihr etwas? Warum?“\nFragt: „Welche Blumen stecken in vielen Plänen? Warum?“",
+    "kinder": "Zählen im fremden Blühkalender die Kreuze je Monat nach.\nPrüfen, ob die hohen Blumen hinten stehen.\nSchreiben eine Stärke und einen Tipp.\nEntscheiden am eigenen Platz, ob sie ändern, und begründen.\nAntworten: „Ringelblume, weil sie so lange blüht.“",
     "medien": [
      {
       "typ": "blatt",
       "ref": "b2"
      },
      {
-      "typ": "frei",
-      "name": "Prüfkarten mit zwei Fragen und Satzanfängen"
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Prüfkarte"
      }
     ],
     "kommentar": "Das Prüfen eines fremden Plans verlangt, die Regeln anzuwenden, und zeigt, dass es mehrere gute Lösungen gibt."
@@ -274,7 +310,7 @@
      1,
      4
     ],
-    "lehrer": "Stellt die Tabelle zur Lebensdauer und die Sternaufgaben vor.\nErklärt kurz, dass man im naturnahen Garten ungefüllte Blüten bevorzugt, weil gefüllte keinen Pollen haben.",
+    "lehrer": "Stellt die Tabelle und die Sternaufgaben vor.\nErklärt: „Manche Blüten sind gefüllt. Sie haben viele Blütenblätter, aber keinen Pollen für Insekten.“\nGeht herum und lässt eine Antwort mit „weil“ vorlesen.",
     "kinder": "Kreuzen die Gruppe jeder Blume an und lösen mindestens eine Sternaufgabe.\nBegründen ihre Antwort dem Partnerkind.",
     "medien": [
      {
@@ -282,8 +318,14 @@
       "ref": "b3"
      },
      {
-      "typ": "blatt",
-      "ref": "b1"
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Blumenkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Wortkarten Lebensdauer"
      }
     ],
     "kommentar": "Die Aufgaben sichern, was beim Planen nebenbei genutzt wurde, und übertragen es auf neue Fälle.",
@@ -295,6 +337,16 @@
      "Fertig, wenn die Tabelle voll ist und eine Aufgabe gelöst ist.",
      "Vergleiche mit den Karten.",
      "Blatt „Wer kommt wieder?“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Kreuzt mit den Karten in der Hand die Gruppen an und löst Aufgabe 2."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Kreuzt ohne Karten an und löst die Aufgaben 3 und 4."
+     }
     ]
    },
    {
@@ -320,16 +372,17 @@
       "ref": "b2"
      },
      {
-      "typ": "frei",
-      "name": "Foto der Blumen-Rabatte"
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Foto der Rabatte"
      }
     ],
     "kommentar": "Die Anfangsfrage wird mit dem eigenen Plan beantwortet. Der Ausblick verbindet den Plan mit dem echten Pflanzen, denn Frühblüher werden im Herbst gesteckt [[lkb 113–114]]."
    }
   ],
-  "material": "Für jedes Zweierteam: ein Kartenbogen (zum Ausschneiden) und eine Schere\nFür jede Vierergruppe: Planungsblatt, Buntstifte, Prüfkarte\nFür jedes Kind: Blatt „Wer kommt wieder?“\nFür die Lehrkraft: großes Foto einer Blumen-Rabatte, Wortkarten einjährig, zweijährig, Staude, Zwiebelpflanze, Höhenleiter an der Tafel, Timer\nWenn möglich: ein Stück freie Beetfläche zum Ansehen",
-  "notizen": "Didaktischer Schwerpunkt\n– Eine Planungsfertigkeit: Ein Beet so zusammenstellen, dass es lange blüht und jede Blume zu sehen ist.\n– Es gibt mehrere richtige Lösungen. Eine Lösung steht auf dem Lösungsblatt als Beispiel.\n– Die Kartenangaben stammen aus den Tabellen im Fachbuch, die Höhe ist jeweils die größte Angabe.\n\nDifferenzierung\n– Basis: Schneeglöckchen, Gelbe Narzisse und Ringelblume sind vorgegeben, Prüfkarte mit Satzanfängen, Sternaufgabe 1.\n– Erweitert: eine Tastpflanze und drei Lebensdauern als Zusatzregel, Sternaufgaben 2 und 3.\n– Sprache: Die vier Wörter zur Lebensdauer hängen mit einem Zeichen an der Tafel.\n\nWenn die Zeit knapp wird\n– Die Vertiefung wird Hausaufgabe, der Galeriegang dauert nur 10 Minuten.\n\nSicherheit\n– Pollenallergien beachten. Von Blumen wird nichts gegessen. Akelei und Rittersporn sind giftig und kommen nicht in das Schulbeet.",
-  "sachanalyse": "Ein Beet planen\n– Im Schulgarten blühen Sommerblumen und Stauden in Zierpflanzenbeeten oder umranden als Rabatten die Nutzpflanzenbeete [[lkb 109]]\n– Beim Bepflanzen beachtet man Blütenfarbe, Blütezeit, Wuchshöhe und Lebensdauer [[lkb 111]]\n– Die Vielfalt der Pflanzen lockt viele Tiere an, Blüten sind Nahrung für Bestäuber [[lkb 109]]\n– Im naturnahen Garten bevorzugt man ungefüllte Sorten, weil gefüllte keinen Pollen für Insekten bereithalten [[lkb 111]]\nLebensdauer\n– Einjährige Sommerblumen keimen, blühen und bilden Samen in einem Gartenjahr und sterben dann ab [[lkb 111–113]]\n– Zweijährige werden im Sommer ausgesät, überwintern als Rosette und blühen erst im zweiten Jahr [[lkb 113]]\n– Stauden wachsen jahrelang am gleichen Standort [[lkb 113]]\n– Manche Pflanzen überwintern mit Zwiebeln oder Knollen, Frühblüher werden schon im Herbst gesteckt [[lkb 113–114]]\nPflege und Vorsicht\n– Entfernt man abgeblühte Teile, bilden Einjährige neue Blüten [[lkb 111–113]]\n– Viele Sommerblumen sind kälteempfindlich, werden im März vorgezogen und Mitte Mai ins Beet gesetzt [[lkb 111–113]]\n– Akelei und Rittersporn sind giftig [[lkb 114]]",
+  "material": "Je Zweierteam: ein Satz Blumenkarten (geschnitten)\nJe Vierergruppe: Planungsblatt, Buntstifte, Prüfkarte\nJe Kind: Blatt „Wer kommt wieder?“\nTafel, Timer",
+  "notizen": "Plan B\n– Zeit knapp: Blatt „Wer kommt wieder?“ als Hausaufgabe, Galeriegang 10 Minuten.\n– Eine Gruppe findet keine Lösung: die drei Startblumen geben.\nErwartetes Ergebnis\n– Viele Lösungen sind richtig. März und April gelingen nur mit Frühblühern, die Ringelblume füllt den Sommer.\n– Die Höhe auf den Karten ist die größte Angabe.\nOrganisation\n– Rollen: lesen, legen, schreiben, prüfen.\nSicherheit\n– Beim echten Pflanzen: Narzissen sind giftig, nur mit Handschuhen und ohne Kinderhände an den Zwiebeln. Akelei und Rittersporn kommen nicht ins Schulbeet.\n– Pollenallergien erfragen. Nichts essen.",
+  "sachanalyse": "Ein Beet planen\n– Im Schulgarten blühen Sommerblumen und Stauden in Zierpflanzenbeeten oder umranden als Rabatten die Nutzpflanzenbeete [[lkb 109]]\n– Beim Bepflanzen beachtet man Blütenfarbe, Blütezeit, Wuchshöhe und Lebensdauer [[lkb 111]]\n– Die Vielfalt der Pflanzen lockt viele Tiere an, Blüten sind Nahrung für Bestäuber [[lkb 109]]\n– Im naturnahen Garten bevorzugt man ungefüllte Sorten, weil gefüllte keinen Pollen für Insekten bereithalten [[lkb 111]]\nLebensdauer\n– Einjährige Sommerblumen keimen, blühen und bilden Samen in einem Gartenjahr und sterben dann ab [[lkb 111–113]]\n– Zweijährige werden im Sommer ausgesät, überwintern als Rosette und blühen erst im zweiten Jahr [[lkb 113]]\n– Stauden wachsen jahrelang am gleichen Standort [[lkb 113]]\n– Manche Pflanzen überwintern mit Zwiebeln oder Knollen, Frühblüher werden schon im Herbst gesteckt [[lkb 113–114]]\nPflege und Vorsicht\n– Entfernt man abgeblühte Teile, bilden Einjährige neue Blüten [[lkb 111–113]]\n– Viele Sommerblumen sind kälteempfindlich, werden im März vorgezogen und Mitte Mai ins Beet gesetzt [[lkb 111–113]]\n– Akelei und Rittersporn sind giftig [[lkb 114]]\n– Im naturnahen Garten lässt man einige Stauden als Überwinterungsort für Insekten stehen und schneidet sie erst im Frühjahr [[lkb 113]]",
   "lernvoraussetzungen": "Die Kinder kennen einige Blumen aus dem Garten oder vom Schulweg. Die Wörter für die Lebensdauer und das Lesen eines Kalenders über mehrere Monate werden in dieser Stunde eingeführt oder aufgefrischt. Die Arbeit in Vierergruppen mit Rollen ist bekannt.",
   "lv": {
    "vw": [
@@ -410,65 +463,214 @@
    "Die Schülerinnen und Schüler können mit Hilfe der Blumenkarten und des Blühkalenders begründet ein Beet mit sechs Blumen, in dem von März bis Oktober immer mindestens zwei Sorten blühen, planen.",
    "Die Schülerinnen und Schüler können im Galeriegang anhand der Regeln für Blühzeit und Höhe den Beetplan einer anderen Gruppe prüfen.",
    "Die Schülerinnen und Schüler können am Beispiel der gewählten Blumen mit eigenen Worten erklären, warum manche Blumen jedes Jahr neu gesät werden müssen und andere wiederkommen."
-  ]
- },
- "blaetter": [
-  {
-   "id": "b1",
-   "name": "Blumenkarten zum Ausschneiden",
-   "s": {
-    "titel": "Blumenkarten",
-    "groesse": 13
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Blumenkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 12,
+    "liste": [
+     {
+      "v": "Schneeglöckchen\nFebruar bis März\nbis 15 cm hoch\nZwiebelpflanze",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Krokus\nMärz bis April\nbis 15 cm hoch\nZwiebelpflanze",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Gelbe Narzisse\nMärz bis April\nbis 30 cm hoch\nZwiebelpflanze",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Studentenblume\nJuli bis Oktober\nbis 30 cm hoch\neinjährig",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Vergissmeinnicht\nMärz bis Mai\nbis 40 cm hoch\nzweijährig",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Woll-Ziest (zum Fühlen)\nJuni bis August\nbis 40 cm hoch\nStaude",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Kornblume\nMai bis August\nbis 50 cm hoch\neinjährig",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Ringelblume\nApril bis Oktober\nbis 60 cm hoch\neinjährig",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Pfingstrose\nMai bis Juni\nbis 60 cm hoch\nStaude",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Roter Scheinsonnenhut\nJuli bis September\nbis 100 cm hoch\nStaude",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Schmuckkörbchen\nJuli bis Oktober\nbis 120 cm hoch\neinjährig",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Sonnenblume\nJuli bis Oktober\nbis 400 cm hoch\neinjährig",
+      "r": "",
+      "bild": ""
+     }
+    ]
    },
-   "bs": [
+   {
+    "id": "k2",
+    "name": "Foto: Rabatte im Frühling",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "So sieht es im April aus.",
+      "r": "",
+      "bild": "bilder/schulgarten/blumen/rabatte.webp"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Wortkarten Lebensdauer",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "einjährig: lebt ein Gartenjahr",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "zweijährig: blüht im zweiten Jahr",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Staude: bleibt viele Jahre",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Zwiebelpflanze: überwintert als Zwiebel",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Prüfkarte für den Galeriegang",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "1. Blühen in jedem Monat von März bis Oktober mindestens zwei?\n2. Stehen die hohen Blumen hinten?\n„Im Monat … blüht …“\n„Hinten steht …“\n„Unser Tipp: …“",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k5",
+    "name": "Tafelbild und Beispiellösung",
+    "art": "text",
+    "text": "Wir planen ein Beet, in dem von März bis Oktober immer etwas blüht.\n\nhinten:   über 60 cm\nMitte:    31 bis 60 cm\nvorne:    bis 30 cm\n\nEine Lösung von vielen:\nhinten: Sonnenblume, Scheinsonnenhut\nMitte: Ringelblume, Kornblume\nvorne: Schneeglöckchen, Gelbe Narzisse\nBlühende Sorten von März bis Oktober: 2, 2, 2, 2, 4, 4, 3, 2\n\nTipp am Lehrertisch: Beginnt mit den Frühblühern."
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Schneiden wir im Herbst alles ab?",
+   "min": 6,
+   "soz": [
+    "pa",
+    "kl"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Think-Pair-Share",
+    "Unterrichtsgespräch"
+   ],
+   "tz": [
+    2,
+    4
+   ],
+   "lehrer": "Zeigt auf einen Plan: „Es ist November. Der Hausmeister will alles kurz schneiden. Was ratet ihr?“\nGibt den Hinweis: „In stehenden Stängeln können Insekten überwintern.“\nFragt: „Welche Blumen eures Beetes kommen aus demselben Stock oder derselben Zwiebel wieder?“",
+   "kinder": "Überlegen zu zweit und sortieren ihre sechs Karten: stirbt ab oder bleibt.\nRaten zum Beispiel: „Ein paar Stauden stehen lassen und erst im Frühjahr schneiden.“",
+   "medien": [
     {
-     "text": "Schneide die Karten aus. Jede Karte zeigt: Name, Blütezeit, Höhe und Lebensdauer.",
-     "align": "links",
-     "gr": "normal",
-     "zeilenNr": false,
-     "typ": "text"
+     "typ": "karten",
+     "ref": "k1",
+     "name": "Blumenkarten"
     },
     {
-     "zellen": [
-      [
-       "Schneeglöckchen\nFebruar bis März\nbis 15 cm hoch\nZwiebelpflanze",
-       "Krokus\nMärz bis April\nbis 15 cm hoch\nZwiebelpflanze",
-       "Gelbe Narzisse\nMärz bis April\nbis 30 cm hoch\nZwiebelpflanze"
-      ],
-      [
-       "Studentenblume\nJuli bis Oktober\nbis 30 cm hoch\neinjährig",
-       "Vergissmeinnicht\nMärz bis Mai\nbis 40 cm hoch\nzweijährig",
-       "Woll-Ziest (zum Fühlen)\nJuni bis August\nbis 40 cm hoch\nStaude"
-      ],
-      [
-       "Kornblume\nMai bis August\nbis 50 cm hoch\neinjährig",
-       "Ringelblume\nApril bis Oktober\nbis 60 cm hoch\neinjährig",
-       "Pfingstrose\nMai bis Juni\nbis 60 cm hoch\nStaude"
-      ],
-      [
-       "Roter Scheinsonnenhut\nJuli bis September\nbis 100 cm hoch\nStaude",
-       "Schmuckkörbchen\nJuli bis Oktober\nbis 120 cm hoch\neinjährig",
-       "Sonnenblume\nJuli bis Oktober\nbis 400 cm hoch\neinjährig"
-      ]
-     ],
-     "zl": 4,
-     "sp": 3,
-     "kopf": false,
-     "zh": 34,
-     "align": "mitte",
-     "breiten": "gleich",
-     "linien": "alle",
-     "farbe": "grau",
-     "typ": "tabelle"
+     "typ": "blatt",
+     "ref": "b2"
     }
-   ]
+   ],
+   "kommentar": "Lohnt sich, wenn die Tabellen früh fertig sind. Die Kinder denken ihr Beet über den Oktober hinaus und brauchen dafür die Lebensdauer."
   },
+  "vorher": [
+   {
+    "t": "Blumenkarten 12-mal auf festes Papier drucken und schneiden, je Satz in einen Umschlag",
+    "tage": 2
+   },
+   {
+    "t": "Planungsblätter, Arbeitsblätter und Prüfkarten drucken",
+    "tage": 1
+   },
+   {
+    "t": "Ein Stück freie Beetfläche suchen und klären, ob dort im Herbst gepflanzt werden darf",
+    "tage": 7
+   }
+  ],
+  "dida": {
+   "exemplar": "Das Blumenbeet steht für jede Planung, bei der lebende Dinge sich über die Zeit verändern. Wer hier Blühzeit, Höhe und Lebensdauer zusammendenkt, plant später auch ein Kübelbeet oder eine Anbaufolge. Am Beet lässt sich sofort prüfen, ob eine Entscheidung trägt.",
+   "gegenwart": "Die Kinder gehen an Vorgärten, Kübeln und Parkbeeten vorbei, die im Frühling bunt und im Sommer oft leer oder ganz anders sind. Auf dem Schulgelände können sie selbst mitreden, was dort wachsen soll. Die Blumen aus den Karten kennen sie teils vom Sehen, aber selten mit Namen und Blühzeit.",
+   "zukunft": "Planen nach Zeit und Platz kehrt bei Mischkultur und Fruchtfolge wieder. Die Lebensdauer ist die Grundlage für das Verständnis, wie Pflanzen den Winter überstehen. Das Lesen eines Kalenders mit Kreuzen bereitet auf phänologische Kalender und Pflanzpläne vor.",
+   "struktur": "Ein Beet blüht nur so lange wie die Blühzeiten seiner Pflanzen zusammen. Jede Sorte besetzt einen Abschnitt im Jahr und einen Platz in der Höhe. Die Lebensdauer entscheidet, was man im nächsten Jahr neu tun muss. Aussehen und Wissen hängen also zusammen: Eine Lücke im Kalender ist eine Lücke im Beet.",
+   "zugang": "Das Foto zeigt ein volles Frühlingsbeet und wirft die Frage auf, was davon im August noch da ist. Die Karten machen aus zwölf Pflanzen Dinge, die man schieben und tauschen kann. Im Blühkalender wird eine Lücke als leere Spalte sichtbar.",
+   "bildung": "Die Kinder erfahren, dass ein schöner Garten über Monate geplant ist und dass dieselben Blüten Tiere ernähren. Sie erleben sich als Mitgestaltende eines Stücks Schule, die ihre Wahl begründen und nach einem Rat ändern dürfen. Ziel ist, Geschmack und Sachwissen gemeinsam in eine Entscheidung zu bringen.",
+   "reduktion": "Gewählt sind zwölf Arten mit klar verschiedenen Blühzeiten und Höhen. Standort, Boden und Farbe als Regel bleiben weg, weil drei Merkmale für eine Planung genug sind. Je Art steht nur die größte Höhe auf der Karte, das reicht für vorne, Mitte und hinten. Die Regel zwei Sorten je Monat ist eine Setzung der Stunde und keine Gartenregel.",
+   "lernaufgabe": "„Plant ein Beet mit sechs Blumen, in dem von März bis Oktober in jedem Monat mindestens zwei blühen und die hohen hinten stehen.“ Die Regeln lassen viele Lösungen zu, schließen aber Raten aus. Die Kinder stoßen selbst auf die Frage, welche Blume eine Lücke füllt, und brauchen dafür die Karten.",
+   "methodik": "Erst werden die Karten geordnet, dann wird geplant, damit beim Planen niemand mehr am Lesen hängt. Gelegt wird vor dem Schreiben, weil man Karten ohne Radieren tauschen kann. Das Prüfen eines fremden Plans ersetzt die Vorstellung aller Pläne, so arbeiten alle gleichzeitig. Die Lebensdauer wird danach am Blatt für jedes Kind einzeln gesichert.",
+   "diff": "Alle lesen die Karten, planen mit, prüfen einen Plan und kreuzen die Lebensdauer an. Basis startet mit drei vorgegebenen Blumen und darf beim Ankreuzen die Karten nutzen. Erweitert plant mit zwei Zusatzregeln und löst die Aufgaben ohne Karten. Entschieden wird nach dem Stapeln: Wer dort noch Monate oder Höhen verwechselt, bekommt die Startblumen.",
+   "schwierig": "Gruppen wählen nach dem Aussehen und übersehen den März: auf die leere Spalte zeigen und nur die Karten suchen lassen, die März nennen. „Mai bis Oktober“ wird als zwei Kreuze gelesen: die Monate dazwischen laut aufzählen lassen. Einjährig wird mit einmal blühen verwechselt: auf das eine Gartenjahr von Keimung bis Samen hinweisen.",
+   "momente": "Beim Stapeln zeigt sich, ob ein Kind Zentimeter einer Reihe zuordnet. Beim Planen ist entscheidend, ob eine Gruppe nach einer Lücke gezielt tauscht oder wahllos. Im Galeriegang zählt, ob ein Tipp eine Regel nennt. In der Reflexion zeigt der Satz zum August, ob der Kalender gelesen und nicht nur ausgefüllt wurde."
+  }
+ },
+ "blaetter": [
   {
    "id": "b2",
    "name": "Planungsblatt: Beet und Blühkalender",
    "s": {
     "titel": "Unser Blumenbeet",
-    "groesse": 13
+    "groesse": 13,
+    "klasse": "4",
+    "lin": "4"
    },
    "bs": [
     {
@@ -504,7 +706,7 @@
      "zl": 4,
      "sp": 3,
      "kopf": true,
-     "zh": 12,
+     "zh": 10,
      "align": "mitte",
      "breiten": "gleich",
      "linien": "alle",
@@ -612,12 +814,28 @@
      "zl": 8,
      "sp": 9,
      "kopf": true,
-     "zh": 10,
+     "zh": 8,
      "align": "mitte",
      "breiten": "inhalt",
      "linien": "alle",
      "farbe": "gruen",
      "typ": "tabelle"
+    },
+    {
+     "anw": "Warum passt euer Beet so? Begründet mit zwei Blumen.",
+     "loesung": "Zum Beispiel: Das Schneeglöckchen blüht schon im März. Die Sonnenblume steht hinten, weil sie hoch wird.",
+     "niveau": 0,
+     "z": 2,
+     "lin": "4",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Prüfgruppe: Schreibt eine Stärke und einen Tipp.",
+     "loesung": "Zum Beispiel: Jeden Monat blühen zwei. Tipp: Die niedrige Blume nach vorne.",
+     "niveau": 0,
+     "z": 2,
+     "lin": "4",
+     "typ": "aufgabe"
     }
    ]
   },
@@ -627,7 +845,8 @@
    "s": {
     "titel": "Wer kommt wieder?",
     "groesse": 13,
-    "lin": "4"
+    "lin": "4",
+    "klasse": "4"
    },
    "bs": [
     {
@@ -638,12 +857,12 @@
      "modus": "leben",
      "n": 6,
      "items": [
-      "Sonnenblume",
-      "Wald-Vergissmeinnicht",
-      "Gewöhnliche Pfingstrose",
-      "Kornblume",
       "Kleines Schneeglöckchen",
-      "Woll-Ziest"
+      "Gewöhnliche Pfingstrose",
+      "Wald-Vergissmeinnicht",
+      "Kornblume",
+      "Woll-Ziest",
+      "Sonnenblume"
      ],
      "fest": true,
      "speicher": true,
@@ -651,70 +870,70 @@
      "erste": false,
      "loesText": true,
      "typ": "blumen",
-     "perm": [
-      1,
-      2,
-      4,
-      3,
-      5,
-      0
-     ],
-     "perm2": [
-      2,
-      3,
-      0,
-      4,
-      1,
-      5
-     ],
      "mix": [
-      0.10754120567652592,
-      0.13495908915192434,
-      0.1704188136290109,
-      0.9842924033885697,
-      0.15928177005826227,
-      0.05439588337471024,
-      0.1895482027150206,
-      0.7677116400337777,
-      0.1336839470415777,
-      0.3751584606570896,
-      0.2640235125345386,
-      0.12403827961533453,
-      0.1106098441794039,
-      0.45213285814688087,
-      0.7237136449866591,
-      0.45480628006416235,
-      0.752873892960459,
-      0.7100240672624679,
-      0.5446223054394086,
-      0.4043914495245615,
-      0.8257640348748493,
-      0.45944176054523944,
-      0.9383643645185875,
-      0.7758623597233774,
-      0.5266348505020129,
-      0.6156770056543752,
-      0.9097599435046252,
-      0.23780881354286776,
-      0.819094792801471,
-      0.027347751018985456
+      0.4887165913846031,
+      0.0716207806319411,
+      0.44036284258144665,
+      0.717431573305246,
+      0.5422439756210502,
+      0.528965831179695,
+      0.9081155935627663,
+      0.3784350462841477,
+      0.23528156928454447,
+      0.13360350681475675,
+      0.7798149545902779,
+      0.20207430882226263,
+      0.3893237139815867,
+      0.3351999224756015,
+      0.9402817874290369,
+      0.8445178621252313,
+      0.6425783075454828,
+      0.9724440034965172,
+      0.8610037310748091,
+      0.37609315864226356,
+      0.2273319277602186,
+      0.17763856302373604,
+      0.381087640347595,
+      0.974578071084505,
+      0.7337767520069158,
+      0.8552338638575879,
+      0.6498938878918381,
+      0.42707610100290627,
+      0.47712040673259504,
+      0.053413733577266975
      ],
      "_items": [
-      "Sonnenblume",
-      "Wald-Vergissmeinnicht",
-      "Gewöhnliche Pfingstrose",
-      "Kornblume",
       "Kleines Schneeglöckchen",
-      "Woll-Ziest"
+      "Gewöhnliche Pfingstrose",
+      "Wald-Vergissmeinnicht",
+      "Kornblume",
+      "Woll-Ziest",
+      "Sonnenblume"
      ],
      "_n": 6,
-     "_sig": "[[\"Sonnenblume\",\"Wald-Vergissmeinnicht\",\"Gewöhnliche Pfingstrose\",\"Kornblume\",\"Kleines Schneeglöckchen\",\"Woll-Ziest\"],\"leben\",6,true]"
+     "_sig": "[[\"Kleines Schneeglöckchen\",\"Gewöhnliche Pfingstrose\",\"Wald-Vergissmeinnicht\",\"Kornblume\",\"Woll-Ziest\",\"Sonnenblume\"],\"leben\",6,true]",
+     "perm": [
+      4,
+      0,
+      2,
+      1,
+      5,
+      3
+     ],
+     "perm2": [
+      1,
+      2,
+      0,
+      5,
+      3,
+      4
+     ]
     },
     {
      "anw": "Welche Blumen in eurem Beet müsst ihr jedes Jahr neu säen? Schreibe sie auf.",
      "loesung": "die einjährigen, zum Beispiel Sonnenblume, Ringelblume und Kornblume",
      "niveau": 1,
-     "z": 1,
+     "z": 3,
      "lin": "",
      "typ": "aufgabe"
     },
@@ -722,7 +941,7 @@
      "anw": "Du säst im Sommer Vergissmeinnicht. Wann blüht es? Erkläre.",
      "loesung": "Erst im nächsten Jahr. Es ist zweijährig und überwintert zuerst als Rosette.",
      "niveau": 2,
-     "z": 2,
+     "z": 3,
      "lin": "",
      "typ": "aufgabe"
     },
@@ -730,7 +949,7 @@
      "anw": "Im Geschäft gibt es Blumen mit gefüllten Blüten. Warum nehmt ihr für die Bienen lieber ungefüllte?",
      "loesung": "Gefüllte Blüten haben keinen Pollen für Insekten.",
      "niveau": 3,
-     "z": 2,
+     "z": 4,
      "lin": "",
      "typ": "aufgabe"
     }

@@ -1387,7 +1387,7 @@ function bandAktion(a, el) {
     }, "ab-farbpop");
   }
   else if (a.startsWith("gr:")) { const b = selBaustein(); if (!b) return; const cur = (s.groesse || 15) * (b.fs || 1), neu = Math.max(6, Math.min(40, cur + (a.endsWith("+") ? .5 : -.5))); merken(); b.fs = Math.round(neu / (s.groesse || 15) * 1000) / 1000; if (Math.abs(b.fs - 1) < .001) delete b.fs; geaendert(true); }
-  else if (a === "lineatur") bandPopup(el, a, () => `<div class="ab-felder">${felder([{ t: "lin", k: "lin", ohneBlatt: true }, { t: "wahl", k: "haus", l: "Schreibhaus am Zeilenanfang", o: [["", "Bei Lineatur 1 und 2"], ["an", "Immer"], ["aus", "Aus"]], std: "" }, { t: "wahl", k: "band", l: "Mittelband", o: [["", "Farbig"], ["aus", "Ohne Farbe"]], std: "" }, ...linMassFelder(doc.s)], doc.s, "s", "lp")}</div>`, pop => bindeFelder(pop, doc.s, false), "ab-linbandpop");
+  else if (a === "lineatur") bandPopup(el, a, () => `<div class="ab-felder">${felder([{ t: "lin", k: "lin", ohneBlatt: true }, { t: "wahl", k: "haus", l: "Schreibhaus am Zeilenanfang", o: [["", "Bei Lineatur 1 (Klasse 1)"], ["an", "Immer"], ["aus", "Aus"]], std: "" }, { t: "wahl", k: "band", l: "Mittelband", o: [["", "Farbig"], ["aus", "Ohne Farbe"]], std: "" }, ...linMassFelder(doc.s)], doc.s, "s", "lp")}</div>`, pop => bindeFelder(pop, doc.s, false), "ab-linbandpop");
   else if (a === "breite") { const A = auswahlFelder(); if (!A) return; bandPopup(el, a, () => `<div class="ab-felder">${felder([{ t: "breite" }], A.d, "b", "bb")}</div>`, pop => bindeFelder(pop, A.d, true), "ab-breitepop"); }
   else if (a === "symbole") { const A = auswahlFelder(); if (!A) return; bandPopup(el, a, () => symRaster(A.d), pop => bindeFelder(pop, A.d, true), "ab-sympop"); }
   else if (a.startsWith("fach:")) {
@@ -1492,7 +1492,7 @@ function mehrMenue(knopf) {
       else if (m === "vor") vor(); else if (m === "wuerfel") alleWuerfeln();
       else if (m === "blaetter" || m === "neu" || m === "bausteine") dateiZeigen(m);
       else if (m === "laden") laden(); else if (m === "sichern") sichern();
-      else if (m === "zu") location.hash = "#/";
+      else if (m === "zu") window.abSchliessen();
     }, "ab-blaetterpop ab-mehrpop");
 }
 const datum = t => t ? new Date(t).toLocaleDateString("de-DE", { day: "numeric", month: "short", year: "numeric" }) : "";
@@ -5448,7 +5448,7 @@ function binden() {
       case "abDruck": ausgabeMenue(b, drucken); break;
       case "abPdf": ausgabeMenue(b, art => exportieren("pdf", art)); break;
       case "abWord": ausgabeMenue(b, art => exportieren("word", art)); break;
-      case "abSchliessen": location.hash = "#/"; break;
+      case "abSchliessen": window.abSchliessen(); break;
     }
   };
   $("#abFab")?.addEventListener("click", () => { bandAuf = false; bibUmschalten(); });

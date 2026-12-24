@@ -1,0 +1,641 @@
+{
+ "thema": "deutsch/nomen",
+ "titel": "Museum der unsichtbaren Dinge: Passt Mut in eine Kiste?",
+ "kurz": "Die Kinder prüfen Wörter mit zwei Proben, stellen unsichtbare Nomen in Schaukästen aus und entdecken Endungen, die den Artikel verraten.",
+ "klasse": "4",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Abstrakte Nomen mit Artikel- und Adjektivprobe begründet von anderen Wortarten unterscheiden",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "kb": "Sprache und Sprachgebrauch untersuchen",
+   "quelle": {
+    "id": "th26-d-einsichten",
+    "t": "grundlegende sprachliche Strukturen erkennen, anwenden und begründen"
+   }
+  },
+  "grobziel2": "Zu einem abstrakten Nomen einen verständlichen Ausstellungstext planen und schreiben",
+  "grobMeta2": {
+   "th": [
+    "sach",
+    "selbst"
+   ],
+   "kb": "Schreiben",
+   "quelle": {
+    "id": "th26-d-10",
+    "t": "Texte verständlich und strukturiert formulieren"
+   }
+  },
+  "kinderziel": "Heute finde ich heraus, woran man Nomen erkennt, die man nicht anfassen kann.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit Artikelprobe und Adjektivprobe",
+     "mass": "begründet",
+     "inhalt": "unsichtbare Nomen von anderen Wörtern",
+     "op": "unterscheiden"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "III",
+    "kb": "Sprache und Sprachgebrauch untersuchen",
+    "diff": {
+     "an": true,
+     "basis": "an Wortkarten mit der Probenkarte",
+     "erw": "auch an Grenzfällen wie „lachen“ und „das Lachen“ und mit selbst gefundenen Wörtern"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "für das Schild im Schaukasten",
+     "mass": "verständlich",
+     "inhalt": "zu einem unsichtbaren Nomen eine Erklärung und einen Beispielsatz",
+     "op": "schreiben"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "kb": "Schreiben",
+    "diff": {
+     "an": true,
+     "basis": "mit den Satzanfängen „… ist, wenn …“ und „Ich spüre …“",
+     "erw": "mit einem zusammengesetzten oder abgeleiteten Wort derselben Familie"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Museumsgang",
+     "mass": "aufmerksam",
+     "inhalt": "Vermutungen zu den Schaukästen anderer Gruppen",
+     "op": "äußern"
+    },
+    "th": [
+     "sozial",
+     "selbst"
+    ],
+    "ab": "II",
+    "kb": "Sprechen",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Ich glaube, hier ist …“",
+     "erw": "mit dem Grund, welcher Gegenstand darauf hinweist"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "an Wörtern mit den Endungen -heit, -keit, -ung und -schaft",
+     "mass": "richtig",
+     "inhalt": "den Artikel aus der Endung",
+     "op": "ableiten"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "kb": "Sprache und Sprachgebrauch untersuchen",
+    "diff": {
+     "an": true,
+     "basis": "an Wörtern aus der Sammlung der Klasse",
+     "erw": "durch eigene Ableitungen aus Adjektiven und Verben wie frei oder hoffen"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Betrug im Museum?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Think-Pair-Share"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Stellt eine leere Kiste mit dem Schild „die Geduld“ auf den Tisch und wartet.\nFragt: „Betrug im Museum, oder ist da etwas?“\nLässt eine Minute zu zweit überlegen und sammelt.\nStellt die Leitfrage: „Woran erkennt man ein Nomen, das man nicht anfassen kann?“",
+    "kinder": "Lesen das Schild und rätseln.\nSagen: „Die Kiste ist leer!“, „Geduld kann man nicht sehen.“, „Aber es gibt sie doch.“\nVermuten: „Man schreibt es groß.“, „Man kann ‚die‘ davor sagen.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 leere Kiste mit Schild „die Geduld“"
+     }
+    ],
+    "kommentar": "Die leere Kiste widerspricht der Merkhilfe vom Anfassen. So entsteht der Bedarf nach einer besseren Probe.",
+    "kommentarAp": "Das Rätsel erlaubt jede Meinung. Wer vorher nur mit „anfassen“ argumentiert hat, darf sich umentscheiden."
+   },
+   {
+    "phase": "Probenlabor: Nomen oder nicht?",
+    "min": 17,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Erkunden"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Verteilt je Gruppe die Wortkarten in Großbuchstaben, damit die Schreibung nichts verrät.\nMacht beide Proben an ANGST vor: „die ___“ und „die große ___“, das Wort steht am Ende.\nLegt drei Stapel fest: Nomen, kein Nomen, „wird nur mit das zum Nomen“.\nGeht herum und fragt: „Was passiert, wenn du ‚das große Schnell‘ sagst?“\nLässt danach die Wörter richtig abschreiben: Nomen groß, die anderen klein.",
+    "kinder": "Setzen jedes Wort in beide Proben ein und legen es auf einen der drei Stapel.\nBemerken: „Das große Mutig klingt falsch.“\nStreiten über HOFFEN: „Das große Hoffen geht!“ und prüfen: „Ich will hoffen“ braucht keinen Begleiter.\nSchreiben die Wörter richtig ins Heft.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Wortkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Probenkarte"
+     }
+    ],
+    "kommentar": "Zwei Proben sind zuverlässiger als die Merkhilfe vom Anfassen. Der dritte Stapel gibt dem Streitfall HOFFEN einen Ort, statt ihn als falsch abzutun.",
+    "kommentarAp": "In der Gruppe darf man sich widersprechen. Am Streitfall „hoffen“ wird sichtbar, dass Grenzfälle spannend sind.",
+    "auftrag": [
+     "12 Minuten",
+     "Prüft jedes Wort mit beiden Proben und schreibt es richtig auf.",
+     "Zu viert",
+     "Probenkarte",
+     "Fertig, wenn alle Wörter eingeordnet und abgeschrieben sind.",
+     "Nachbargruppe vergleicht",
+     "Wortkarten in Großbuchstaben"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Legt die Probenkarten vor sich, spricht jedes Wort hinein und entscheidet Nomen oder nicht. HOFFEN und LACHEN kommen mit der Gruppe auf den dritten Stapel."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Bildet zu HOFFEN und LACHEN je zwei Sätze, einen mit „das“ und einen ohne, und erklärt die Schreibung. Sucht danach ein eigenes Wort für jeden Stapel."
+     }
+    ]
+   },
+   {
+    "phase": "Bewegungspause: Unsichtbares spielen",
+    "min": 5,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Bewegungspause"
+    ],
+    "tz": [],
+    "lehrer": "Flüstert nacheinander: „die Angst“, „die Freude“, „die Geduld“. Die Kinder spielen es stumm.\nFragt nach jedem Spiel: „Welches Ding habt ihr nicht gesehen und trotzdem erkannt?“",
+    "kinder": "Stehen auf und spielen die Wörter mit dem ganzen Körper.\nSehen sich um und nennen, was sie erkennen.",
+    "medien": [],
+    "kommentar": "Nach der Forscherarbeit wird Bewegung nötig. Das Spielen bereitet die Ausstellung vor: Unsichtbares lässt sich zeigen.",
+    "kommentarAp": "Stummes Spielen gelingt auch Kindern, die wenig sagen."
+   },
+   {
+    "phase": "Werkstatt: Unser Schaukasten",
+    "min": 28,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Schreiben",
+     "Lernwerkstatt"
+    ],
+    "tz": [
+     2,
+     4
+    ],
+    "lehrer": "Lässt jede Gruppe ein Wort ziehen und verteilt Karton und leere Schildkärtchen.\nZeigt das Musterschild an der Tafel: Artikel und Wort, Erklärung, Beispielsatz.\nSagt: „Der Gegenstand liegt sichtbar im offenen Karton. Das Schild kommt daneben und wird mit einem Papierstreifen zugeklappt.“\nSagt auch: „Niemand muss etwas Privates erzählen. Ein erfundenes Beispiel ist genauso gut.“\nBerät beim Überarbeiten: „Versteht ein Viertklässler deinen Satz ohne dich?“",
+    "kinder": "Verteilen Aufgaben: Gegenstand suchen oder basteln, Erklärung, Beispielsatz, Gestaltung.\nSprechen erst und schreiben dann, zum Beispiel: „der Mut: Mut ist, etwas zu tun, obwohl man sich nicht traut.“\nStellen den Gegenstand in den Karton und kleben die Klappe über das Schild.\nLesen sich die Texte vor und verbessern sie.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Exponatwörter"
+     },
+     {
+      "typ": "frei",
+      "name": "je Gruppe 1 Schuhkarton, 2 leere Schildkärtchen, Schere, Kleber, Stifte, Fundsachen"
+     }
+    ],
+    "kommentar": "Für eine Erklärung muss das Wort gedacht werden. Der Gegenstand zeigt, dass Abstraktes über Dinge greifbar werden kann, ohne eines zu sein.",
+    "kommentarAp": "Jede Person hat eine sichtbare Aufgabe. Die Sorge vor dem Schreiben sinkt, weil erst gesprochen und dann notiert wird.",
+    "auftrag": [
+     "28 Minuten",
+     "Baut einen Schaukasten zu eurem Wort.",
+     "Zu viert mit verteilten Aufgaben",
+     "Satzanfänge, Musterschild an der Tafel",
+     "Fertig, wenn Gegenstand, Artikel, Erklärung und Beispielsatz im Karton sind.",
+     "Die Nachbargruppe liest das Schild und sagt, ob sie es versteht.",
+     "Schaukasten"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Bekommt das Wort mit Artikel und schreibt die Erklärung mit „… ist, wenn …“."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Bildet aus einem Adjektiv oder Verb das passende Nomen (frei, die Freiheit; hoffen, die Hoffnung) und schreibt es als Zusatzzeile."
+     }
+    ]
+   },
+   {
+    "phase": "Museumsgang",
+    "min": 15,
+    "soz": [
+     "ga"
+    ],
+    "ort": "an Stationen",
+    "methoden": [
+     "Galeriegang"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Stellt die sechs Kartons aus, Gegenstand sichtbar, Schild verdeckt, und gibt Klebezettel aus.\nZwei Kinder je Gruppe bleiben als Führer am eigenen Kasten, die anderen wandern; nach 7 Minuten wird getauscht.\nSchlägt alle 2 Minuten die Klangschale.",
+    "kinder": "Besucher sehen den Gegenstand, raten „Ich glaube, hier ist die Freiheit, weil …“, heben die Klappe und lesen.\nSchreiben auf einen Klebezettel ohne Namen: „Mut ist für mich auch …“ und kleben ihn an den Karton.\nFührer erklären, warum sie diesen Gegenstand gewählt haben.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "6 Schaukästen, Klebezettel, Klangschale"
+     }
+    ],
+    "kommentar": "Das Raten vor dem Aufklappen lässt über den Zusammenhang von Ding und Wort nachdenken. Die Zettel sammeln weitere Bedeutungen.",
+    "kommentarAp": "Zwei Rollen verhindern, dass ein Kasten unbewacht bleibt. Die namenlosen Zettel schützen persönliche Gedanken.",
+    "auftrag": [
+     "15 Minuten",
+     "Ratet vor dem Aufklappen, was im Kasten ist, und schreibt einen Gedanken dazu.",
+     "Als Besucher zu zweit, als Führer am eigenen Kasten",
+     "Satzanfang „Ich glaube, hier ist …“",
+     "Fertig, wenn ihr drei Kästen besucht habt.",
+     "Die Besucher heben die Klappe und vergleichen ihre Vermutung.",
+     "Schaukästen"
+    ],
+    "teile": [
+     {
+      "n": "Führer",
+      "t": "Zwei Kinder bleiben am eigenen Karton, fragen die Besucher nach ihrer Vermutung und erklären den Gegenstand."
+     },
+     {
+      "n": "Besucher",
+      "t": "Die anderen wandern zu zweit, raten, öffnen und schreiben einen Zettel. Nach 7 Minuten wird gewechselt."
+     }
+    ]
+   },
+   {
+    "phase": "Endungen, die verraten",
+    "min": 9,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Tafelbild entwickeln",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Schreibt Freiheit, Freundschaft, Hoffnung, Fröhlichkeit an.\nFragt: „Welcher Artikel gehört dazu? Was fällt euch am Ende auf?“\nUmkreist mit den Kindern -heit, -keit, -ung, -schaft und lässt neue Wörter bilden.\nSchreibt „der Sprung“ dazu: „Warum gilt die Regel hier nicht?“",
+    "kinder": "Sagen: „Bei den vier Wörtern passt die.“\nUmkreisen die Bausteine und bilden: die Klugheit, die Sauberkeit, die Werbung, die Verwandtschaft.\nPrüfen am Sprung: „Nimmt man ung weg, bleibt kein Wort. Das ist kein Baustein.“\nBemerken: „Bei Mut und Traum hilft nur die Probe.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Die Endung ist eine dritte, schnelle Erkennungshilfe. Die Ausnahmen ohne Endung zeigen, dass die Proben nötig bleiben.",
+    "kommentarAp": "Jedes Kind kann ein eigenes Wort beitragen. Ausnahmen werden als Entdeckung behandelt."
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl",
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Exit-Ticket",
+     "Blitzlicht"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Schreibt SCHNELLIGKEIT und EHRLICH an und sagt: „Welches ist ein Nomen? Begründe mit einer Probe.“\nFragt danach im Blitzlicht: „Passt Mut in eine Kiste?“",
+    "kinder": "Schreiben ihre Antwort mit Probe auf einen Zettel.\nAntworten: „Nein, aber ein Ding, das an Mut erinnert, passt hinein.“\nGeben den Zettel ab.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Kind 1 Zettel"
+     }
+    ],
+    "kommentar": "Die Transferaufgabe prüft Probe und Endung an neuen Wörtern. Die Schlussfrage greift das Rätsel vom Anfang auf.",
+    "kommentarAp": "Der Zettel zeigt jedem Kind den eigenen Stand. Die Antwort im Blitzlicht ist kurz."
+   }
+  ],
+  "material": "1 leere Kiste mit Schild, 6 Schuhkartons, je Gruppe 2 leere Schildkärtchen und 1 Papierstreifen als Klappe, Schere, Kleber, Stifte\nFundsachen als Hinweisgegenstände (Feder, Schnur, Spielfigur, Taschenlampe, Band, Schlüssel)\nKlebezettel, 1 Klangschale, je Kind 1 Zettel und das Heft\nFür die Reserve: je Paar die fünf Satzstreifen",
+  "notizen": "Plan B\n– Zeit knapp: Museumsgang mit drei Kästen, Wortbausteine mit je einem Wort.\n– Kartons fehlen: Ein gefaltetes A3-Blatt als Schaukasten.\nErwartete Ergebnisse\n– Nomen: Mut, Angst, Freiheit, Freundschaft, Traum, Glück. Kein Nomen: mutig, schnell. Mit „das“ zum Nomen: hoffen, lachen.\n– Exit-Zettel: Schnelligkeit ist ein Nomen (die große Schnelligkeit, -keit), ehrlich ist ein Adjektiv.\nSensibles\n– Bei Wörtern wie Angst erzählt niemand aus dem eigenen Leben, wenn er nicht möchte. Klebezettel ohne Namen, vor dem Aushängen kurz lesen.\nOrganisation\n– Gruppen gemischt zu viert, Aufgaben im Kasten sichtbar verteilen.",
+  "sachanalyse": "Nomen, die man nicht anfassen kann\n– Abstrakte Nomen bezeichnen Nichtgegenständliches, das man fühlt, denkt oder sich vorstellt, etwa Glück, Klugheit oder Traum [[gsg 9]]\n– Sie fallen Kindern schwerer auf als Nomen für Greifbares [[gsg 9]]\nWoran man Nomen erkennt\n– Zwischen Artikel und Nomen können andere Wörter stehen, oft Adjektive: der erste Kuss [[gsg 21]]\n– Am Artikel zeigt sich das Geschlecht [[gsg 10]]\nEndungen als Hinweis\n– Wörter auf -heit, -keit und -ung sind weiblich [[gsg 12]]\n– Auch -schaft gehört zu den weiblichen Endungen: die Freundschaft, die Verwandtschaft [[gsg 12]]\nOhne Mehrzahl\n– Wörter wie das Glück, die Wut oder der Hunger werden nicht in die Mehrzahl gesetzt [[gsg 15]]",
+  "lernvoraussetzungen": "Die Kinder unterscheiden Nomen, Verben und Adjektive an einfachen Beispielen, kennen die Artikel und die Großschreibung der Nomen. Sie können in der Gruppe eine Aufgabe verteilen und kurze Texte schreiben.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Nomen für Dinge mit Artikel benennen",
+     "kb": "sach",
+     "tz": [
+      1,
+      4
+     ]
+    },
+    {
+     "t": "Adjektive vor ein Nomen setzen",
+     "kb": "sach",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "einen kurzen erklärenden Satz schreiben",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Nur was man anfassen kann, ist ein Nomen."
+    },
+    {
+     "t": "Ein großgeschriebenes Wort ist immer ein Nomen."
+    },
+    {
+     "t": "Jedes Verb mit Artikel bleibt ein Verb."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Probenkarte und vorgegebene Wörter für Kinder, die mehr Halt brauchen",
+     "art": "diff"
+    },
+    {
+     "t": "Ableitungen und Grenzfälle für sichere Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Abstrakte Wörter mit Spielen klären, besonders für Kinder mit Deutsch als Zweitsprache",
+     "art": "sprache"
+    },
+    {
+     "t": "Kartons und Gegenstände früh sammeln",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "6 Schuhkartons und kleine Gegenstände sammeln, Eltern um Kartons bitten",
+    "tage": 7
+   },
+   {
+    "t": "Wortkarten, Probenkarten, Exponatwörter und Satzstreifen drucken und schneiden",
+    "tage": 1
+   },
+   {
+    "t": "Leere Kiste mit dem Schild „die Geduld“ vorbereiten und Musterschild an die Tafel zeichnen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Wortkarten",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "MUT",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "MUTIG",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "ANGST",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "HOFFEN",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "FREIHEIT",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "FREUNDSCHAFT",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "SCHNELL",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "TRAUM",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "GLÜCK",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "LACHEN",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Probenkarte",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "basis",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "die/der/das ___",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "die/der/das große ___",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "nur mit „das“",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Exponatwörter",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "der Mut",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "die Angst",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "die Freiheit",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "die Freundschaft",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "der Traum",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "das Glück",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Nomen, die man nicht anfassen kann\n\nProbe 1:  der, die, das ___\nProbe 2:  der, die, das große ___\n\nNomen            kein Nomen          wird mit „das“ zum Nomen\ndie Angst        mutig               das Hoffen\nder Traum        schnell             das Lachen\n\nDiese Wortbausteine verraten „die“:\n-heit   -keit   -ung   -schaft\n(„der Sprung“ hat keinen Baustein -ung.)\n\nOhne Baustein: der Mut, der Traum (mit Proben prüfen)"
+   },
+   {
+    "id": "k5",
+    "name": "Sätze für die Reserve",
+    "art": "karten",
+    "gr": "streifen",
+    "stufe": "",
+    "saetze": 12,
+    "liste": [
+     {
+      "v": "SIE HAT MUT.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "ER IST MUTIG.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "ICH HABE HUNGER.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "WIR HABEN SPASS.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "DAS GEHT SCHNELL.",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   }
+  ],
+  "ziele": [
+   "Die Schülerinnen und Schüler können mit Artikelprobe und Adjektivprobe begründet unsichtbare Nomen von anderen Wörtern unterscheiden.",
+   "Die Schülerinnen und Schüler können für das Schild im Schaukasten verständlich zu einem unsichtbaren Nomen eine Erklärung und einen Beispielsatz schreiben.",
+   "Die Schülerinnen und Schüler können beim Museumsgang aufmerksam Vermutungen zu den Schaukästen anderer Gruppen äußern.",
+   "Die Schülerinnen und Schüler können an Wörtern mit den Endungen -heit, -keit, -ung und -schaft richtig den Artikel aus der Endung ableiten."
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Nomen ohne Begleiter",
+   "min": 7,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Think-Pair-Share"
+   ],
+   "tz": [
+    1
+   ],
+   "lehrer": "Gibt jedem Paar die Satzstreifen in Großbuchstaben.\nSagt: „In keinem Satz steht ein Begleiter vor dem Wort am Ende. Findet trotzdem heraus, was groß geschrieben wird. Ihr dürft den Satz umbauen.“\nFragt: „Welchen Umbau habt ihr versucht?“",
+   "kinder": "Bauen die Probe selbst: „der große Mut“, „der große Hunger“, „der große Spaß“.\nSchreiben richtig ab: Mut, Hunger, Spaß groß; mutig und schnell klein.",
+   "medien": [
+    {
+     "typ": "karten",
+     "ref": "k5",
+     "name": "Sätze für die Reserve"
+    }
+   ],
+   "kommentar": "Im Satz fehlt der Begleiter oft, die Kinder müssen die Probe selbst herstellen. Das ist der Schritt vom Kartenwort zum eigenen Schreiben. Lohnt sich bei frühem Ende; das Stundenziel ist ohne sie erreicht."
+  },
+  "dida": {
+   "exemplar": "Mut, Geduld und Freundschaft stehen für die vielen Nomen, bei denen die vertraute Regel vom Anfassen versagt. Die Kinder lernen an ihnen, eine zu enge Merkhilfe durch eine sprachliche Probe zu ersetzen. Das gilt auch für Wörter wie Idee, Zeit oder Ferien.",
+   "gegenwart": "Viertklässler schreiben in Aufsätzen und Nachrichten über Angst, Spaß, Streit und Glück. Gerade diese Wörter geraten oft klein. Dass man über Freundschaft streiten kann, ohne sie zeigen zu können, kennen sie aus dem Alltag.",
+   "zukunft": "Die Proben helfen in weiterführenden Klassen bei Nominalisierungen wie das Lachen oder beim Lesen. Die Wortbausteine -heit, -keit, -ung und -schaft tragen die Bildung vieler Fachwörter und die Entscheidung über Großschreibung.",
+   "struktur": "Zwischen Sache und Wortart besteht kein fester Zusammenhang: Ein Nomen kann etwas Unsichtbares benennen. Sichtbar wird die Wortart am Verhalten im Satz, nämlich an Begleiter und eingeschobenem Adjektiv. Manche Endungen legen zusätzlich den Artikel fest, und Verben können mit „das“ zu Nomen werden.",
+   "zugang": "Die leere Kiste mit dem Schild behauptet, etwas auszustellen. Der Widerspruch lässt sich nur auflösen, wenn man klärt, was Geduld für ein Wort ist. Im Schaukasten müssen die Kinder selbst eine sichtbare Spur für das Unsichtbare finden.",
+   "reduktion": "Ausgewählt sind zwei Proben, vier weibliche Wortbausteine und zehn Wörter. Andere Bausteine wie -nis oder -tum und die Fälle bleiben weg. Die Nominalisierung wird nur an hoffen und lachen gezeigt. Die Aussage „wird mit das zum Nomen“ reicht dafür und bleibt später richtig.",
+   "methodik": "Zuerst wird geprüft, dann ausgestellt, dann die Endung betrachtet. Die Großbuchstaben nehmen die Lösung aus dem Schriftbild. Der Schaukasten verlangt, das Wort zu erklären, was eine reine Sortierübung nicht täte. Die Bewegungspause liegt nach dem langen Prüfen und bereitet mit dem Darstellen die Ausstellung vor.",
+   "diff": "Alle prüfen dieselben Karten, gestalten einen Kasten und besuchen die Ausstellung. Basis hat Probenkarten und den Satzanfang „… ist, wenn …“. Erweitert bearbeitet die Grenzfälle mit Sätzen und bildet abgeleitete Nomen. Entschieden wird im Probenlabor: Gruppen, die HOFFEN sofort begründet ablegen, erhalten eigene Wörter zu suchen.",
+   "schwierig": "Kinder halten alles, was man fühlt, für ein Nomen, also auch „traurig“: beide Proben mit traurig und Trauer nebeneinander sprechen. Die Probe wird mit falschem Artikel versucht und verworfen: alle drei Artikel durchprobieren lassen. Die Schilderklärung dreht sich im Kreis („Mut ist mutig sein“): nach einer Situation fragen, in der man ihn bemerkt."
+  }
+ },
+ "blaetter": []
+}

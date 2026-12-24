@@ -136,9 +136,14 @@
     "tz": [
      1
     ],
-    "lehrer": "Erzählt die Geschichte „Der einsame Apfelbaum“ (Wortlaut in den Notizen) und zeichnet ihn an die Tafel.\nFragt: „Er blüht wie verrückt und trägt nichts. Warum?“\nSammelt die Vermutungen ungeprüft an der Tafel und stellt die Frage der Stunde: Welchen Apfelbaum sollen wir empfehlen?",
+    "lehrer": "Liest „Der einsame Apfelbaum“ vor und zeichnet den Baum an die Tafel.\nFragt: „Er blüht wie verrückt und trägt nichts. Warum?“\nSammelt die Vermutungen ungeprüft an der Tafel.\nNennt die Aufgabe: „Heute seid ihr eine Baumschule. Ihr ratet Leuten, welchen Apfelbaum sie pflanzen sollen.“",
     "kinder": "Hören zu.\nVermuten zu zweit: „Er hat zu wenig Wasser“, „Ihm fehlen die Bienen.“\nNennen ihre Vermutung und hören die anderen.",
     "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Text: Der einsame Apfelbaum"
+     },
      {
       "typ": "frei",
       "name": "Tafelzeichnung Apfelbaum"
@@ -160,15 +165,30 @@
     "tz": [
      1
     ],
-    "lehrer": "Verteilt an 16 Kinder Papierblüten mit je zwei Pollenpunkten, an 8 Kinder die Rolle Biene.\nRunde 1: Alle Blüten rot. Regel: „Die Biene nimmt einen Punkt und bringt ihn zu einer anderen Blüte. Einen Apfel (Karte) gibt es nur, wenn der Punkt eine andere Farbe hat.“\nFragt nach 1 Minute: „Wie viele Äpfel?“\nRunde 2: 8 Blüten werden gelb, mit neuen Punkten. Erklärt danach das Wort Befruchtersorte.",
+    "lehrer": "Stellt 16 Kinder als Blüten in den Kreis, 8 Kinder sind Bienen. Jede Blütenkarte hat zwei rote Punkte, auf der Rückseite klebt noch nichts.\nRunde 1, alle rot: „Die Biene nimmt einen Punkt und klebt ihn auf eine andere Blütenkarte. Kommt eine andere Farbe an, hebt die Blüte ihren Apfel.“\nFragt nach einer Minute: „Wie viele Äpfel?“\nRunde 2: Jede zweite Blüte dreht ihre Karte um. Dort kleben zwei gelbe Punkte. Erklärt danach das Wort Befruchtersorte und sagt: „In echt sieht man den Pollen nicht. Die Biene sammelt Futter und bestäubt nebenbei.“",
     "kinder": "Stellen sich als Baum auf oder sind Bienen.\nBienen tragen Punkte von Blüte zu Blüte. Keine Blüte hebt die Apfelkarte.\nAntworten: „Kein einziger, alle sind gleich.“\nSpielen noch einmal, viele Blüten heben die Apfelkarte, und sagen: „Jetzt kommt Pollen von der anderen Sorte.“",
     "medien": [
      {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Rollenkarten Blüte und Biene"
+     },
+     {
       "typ": "frei",
-      "name": "16 Blütenkarten, rote und gelbe Klebepunkte, 16 Apfelkarten"
+      "name": "40 rote und 40 gelbe Klebepunkte, 16 Apfelkarten"
      }
     ],
-    "kommentar": "Die Regel macht die Fremdbestäubung als Bedingung erlebbar. Runde 1 und 2 unterscheiden sich nur in einer Sache, daraus folgt die Erklärung."
+    "kommentar": "Die Regel macht die Fremdbestäubung als Bedingung erlebbar. Runde 1 und 2 unterscheiden sich nur in einer Sache, daraus folgt die Erklärung.",
+    "teile": [
+     {
+      "n": "Blüten",
+      "t": "16 Kinder halten eine Karte, stehen still und heben die Apfelkarte, wenn Pollen einer anderen Farbe ankommt."
+     },
+     {
+      "n": "Bienen",
+      "t": "8 Kinder tragen je einen Punkt von einer Blüte zur nächsten, so oft sie in der Zeit können."
+     }
+    ]
    },
    {
     "phase": "Abschreiten: 4 und 50 Quadratmeter",
@@ -184,20 +204,20 @@
     "tz": [
      2
     ],
-    "lehrer": "Steckt mit vier Stöcken und Seil ein Quadrat von 2 m mal 2 m und eines von 7 m mal 7 m ab.\nSagt: „So viel Platz braucht eine Spindel, so viel ein Hochstamm. Stellt euch hinein.“\nFragt: „Wie viele kleine Felder passen ungefähr in das große?“ und lässt vier Kinder mit Schritten prüfen.\nZeigt an der Hauswand oder einem Fenster, wie hoch 3 m sind.",
-    "kinder": "Messen die Seiten mit dem Maßband mit.\nStehen erst zu viert im kleinen, dann alle im großen Feld.\nSchätzen und zählen: „Ungefähr 12.“\nSchauen an der Wand hoch und vergleichen mit über 10 m: „So hoch wie ein Haus.“",
+    "lehrer": "Steckt mit Stöcken und Seil ein Quadrat von 2 m mal 2 m und eines von 7 m mal 7 m ab.\nSagt: „So viel Platz braucht eine Spindel, so viel ungefähr ein Hochstamm. Stellt euch hinein.“\nFragt: „Wie viele kleine Felder passen ungefähr in das große?“ und lässt jede Gruppe schätzen.\nPrüft mit dem kleinen Seil Feld für Feld und zeigt an der Hauswand, wie hoch 3 m sind.",
+    "kinder": "Messen die Seiten mit dem Maßband nach.\nStehen erst zu viert im kleinen, dann alle im großen Feld.\nSchätzen und prüfen: „Ungefähr zwölf.“\nSchauen an der Wand hoch und vergleichen mit über 10 m: „Höher als unser Schulhaus“ oder „So hoch wie ein Haus“.",
     "medien": [
      {
       "typ": "frei",
-      "name": "2 Maßbänder, 8 Stöcke, 2 Seile (8 m und 28 m)"
+      "name": "2 Maßbänder, 8 Stöcke, 1 Seil von 8 m, 1 Seil von 28 m"
      }
     ],
     "kommentar": "Die Zahlen 4 m² und 50 m² bekommen eine Körpererfahrung. Das Gehen nach draußen ersetzt eine eigene Bewegungspause.",
     "auftrag": [
      "10 Minuten",
      "Stellt euch in beide Felder und schätzt, wie oft das kleine ins große passt.",
-     "Ganze Klasse, in Vierergruppen",
-     "Maßband, Stöcke",
+     "Ganze Klasse, geschätzt wird in Vierergruppen",
+     "Maßband, Stöcke, Seile",
      "Fertig, wenn jede Gruppe eine Schätzung mit Grund gesagt hat.",
      "Vier Kinder legen das kleine Seil Feld für Feld ins große.",
      "Platzvergleich"
@@ -224,7 +244,17 @@
       "ref": "b1"
      }
     ],
-    "kommentar": "Der gemeinsame Probelauf entlastet die Beratung und klärt die Befruchtersorte an einem Fall."
+    "kommentar": "Der gemeinsame Probelauf entlastet die Beratung und klärt die Befruchtersorte an einem Fall.",
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Suchen im Katalog nur die Zeilen und Zeichen, die zu ihrem Wunsch gehören, und legen den Finger darauf."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Suchen zu jeder Sorte die Befruchtersorte und prüfen, ob sie selbst im Katalog steht."
+     }
+    ]
    },
    {
     "phase": "Beratung, Runde 1",
@@ -272,6 +302,20 @@
      "Fertig, wenn die Kundschaft alle vier Haken gesetzt hat.",
      "Kundschaft prüft gegen ihre Karte.",
      "Bestellzettel"
+    ],
+    "teile": [
+     {
+      "n": "Baumschule",
+      "t": "Stellt Rückfragen zu Platz, Wartezeit und Ferien, wählt Baumform und Sorten und schreibt den Grund auf den Bestellzettel."
+     },
+     {
+      "n": "Kundschaft",
+      "t": "Spielt den Auftrag von der Karte, prüft die Empfehlung und hakt die vier Felder ab oder fragt nach."
+     },
+     {
+      "n": "Schon fertig",
+      "t": "Beantworten die Profi-Frage auf dem Zettel."
+     }
     ]
    },
    {
@@ -331,7 +375,12 @@
     "medien": [
      {
       "typ": "frei",
-      "name": "Bestellzettel der Gruppen"
+      "name": "Bestellzettel der Paare"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Lösungen der Aufträge"
      }
     ],
     "kommentar": "Gleiche Aufträge mit verschiedenen Lösungen zeigen, dass mehrere Wahlen richtig sein können, solange sie begründet sind."
@@ -360,11 +409,21 @@
       "name": "Zielscheibe, 24 Klebepunkte, 24 Zettel"
      }
     ],
-    "kommentar": "Die Rückkehr zum Rätsel schließt den Bogen. Die Schulfrage verlangt, Zeit und Platz gegeneinander abzuwägen."
+    "kommentar": "Die Rückkehr zum Rätsel schließt den Bogen. Die Schulfrage verlangt, Zeit und Platz gegeneinander abzuwägen.",
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Schreiben den Satz „Ich wähle …, weil …“ mit einem Grund."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Wägen ab, was bald nützt und was Kindern in vielen Jahren nützt."
+     }
+    ]
    }
   ],
-  "material": "Je Kind: Katalog; je Beratungspaar ein Bestellzettel (pro Runde 6, zusammen 12, plus 2 Ersatz); Blatt Auftragskarten 2 mal, zerschnitten: Karten 1 bis 3 für Runde 1, Karten 4 bis 6 für Runde 2, je zweimal\nBlütenspiel: 16 Blütenkarten (rot, auf der Rückseite gelb), je 40 rote und gelbe Klebepunkte, 16 Apfelkarten\nDraußen: 2 Maßbänder, 8 Stöcke, Seil 8 m und Seil 28 m\nTafel, Zielscheibe, 24 Klebepunkte, 24 kleine Zettel, Timer\nBasis: Aufträge mit ★ und die Zeichen im Katalog; Erweitert: Aufträge mit ★★ und die Profi-Frage",
-  "notizen": "Didaktischer Schwerpunkt\n– Eine Fertigkeit: eine Pflanzentscheidung mit vier Prüfpunkten begründen: Platz, Wartezeit, Erntezeit, Befruchtersorte.\n– Die Sortentabelle ist eine Auswahl für Schulgärten. Ob die Sorten am Standort passen, sagen Baumschule oder Obst- und Gartenbauverein.\n– Der Katalog nennt für jede Sorte eine Befruchtersorte. Im Spiel und Rollenspiel gilt nur diese Angabe.\n\nText zum Vorlesen: Der einsame Apfelbaum\n– „Am Ende des Feldwegs steht ein Apfelbaum. Er ist gesund. Im Frühling ist er weiß vor Blüten, die Bienen summen. Sonst wächst weit und breit kein Apfelbaum. Im Herbst kommt Tarek mit dem Korb. Er sucht und sucht. Kein einziger Apfel hängt am Baum.“\n\nBlütenspiel\n– 16 Blüten stehen im Kreis, 8 Bienen dazwischen. Jede Blüte hat zwei Punkte in ihrer Farbe.\n– Biene: nimmt einen Punkt, klebt ihn auf die Hand oder die Blütenkarte einer anderen Blüte.\n– Blüte: hebt die Apfelkarte, sobald ein Punkt anderer Farbe auf ihr klebt.\n– Runde 1 alle rot: kein Apfel. Runde 2 acht rot, acht gelb im Wechsel: Äpfel.\n– Das Spiel vereinfacht: In echt ist der Pollen unsichtbar, und die Biene sammelt Futter, sie bestäubt nebenbei.\n\nLösungen der Aufträge (Beispiele, andere passende Wahlen gelten)\n– 1: Spindel, Topaz mit Rubinola (auch Rubinola mit Pinova)\n– 2: Spindel, Pinova mit Pilot\n– 3: Hochstamm, Topaz mit Rubinola oder Pinova mit Pilot\n– 4: Spindel, Topaz mit Rubinola, Rubinola mit Pinova oder Pinova mit Pilot\n– 5: Spindel, Klarapfel mit James Grieve\n– 6: Hochstamm, Pinova mit Pilot\n\nDifferenzierung\n– Basis: Karten mit ★ (in jeder Runde bekommen stärkere Paare die ★★-Karten), nach Zeichen suchen, Satzanfang „Wir empfehlen …, weil …“.\n– Erweitert: Karten mit ★★, mehrere passende Lösungen, Profi-Frage.\n– Sprache: Spindel, Hochstamm, Sorte, Pollen und Befruchtersorte mit Skizze an die Tafel.\n– Früher fertig: einen eigenen Auftrag erfinden und mit der Kundschaft durchspielen.\n– Ungerade Zahl: ein Dreierteam mit einem Kind als Prüferin oder Prüfer.\n\nSicherheit\n– Draußen nur im sichtbaren Bereich. Seile flach legen, Stöcke nicht in Gesichtshöhe tragen.\n– Die Klebepunkte gehören auf Karte oder Handrücken, nicht ins Gesicht.\n\nWenn die Zeit knapp wird\n– Nur eine Runde Blütenspiel mit zwei Farben.\n– Runde 2 mit den Karten 4 und 5 und ohne Baumschulrat.",
+  "material": "Je Kind: Katalog. Je Beratungspaar: 1 Bestellzettel pro Runde (12, dazu 2 Ersatz). Auftragskarten 2 mal: Karten 1 bis 3 für Runde 1, 4 bis 6 für Runde 2\nBlütenspiel: 24 Rollenkarten, 16 Apfelkarten, je 40 rote und gelbe Klebepunkte\nDraußen: 2 Maßbänder, 8 Stöcke, Seile 8 m und 28 m\nTafel, Zielscheibe, 24 Klebepunkte, 24 Zettel, Timer",
+  "notizen": "Plan B\n– Regen: Die Felder in der Turnhalle abstecken oder nur das kleine Feld im Raum kleben.\n– Zeit knapp: Runde 2 nur mit Karte 4 und 5, ohne Baumschulrat.\nErwartete Ergebnisse\n– Lösungen auf dem Textblatt. In das große Feld passen etwa 12 kleine.\nOrganisation\n– Die Sorten sind eine Auswahl für Schulgärten. Was am Standort gedeiht, sagen Baumschule oder Obst- und Gartenbauverein.\n– Im Spiel zählt nur die Befruchtersorte aus dem Katalog.\n– Ungerade Kinderzahl: ein Dreierteam mit Prüfkind.\nSicherheit\n– Seile flach legen, Stöcke nicht in Gesichtshöhe tragen. Klebepunkte nur auf Karten.",
   "sachanalyse": "Bestäubung und Sortenwahl\n– Äpfel sind auf Fremdbestäubung angewiesen, sonst entwickeln sie keine Früchte [[lkb 99]]\n– Meist stehen im Umkreis von 300 m weitere Apfelbäume, sonst braucht man mehrere Sorten, die sich gegenseitig Pollen spenden [[lkb 99]]\n– Für Gärten ohne Pflanzenschutzmittel eignen sich wenig pilzanfällige Sorten [[lkb 99]]\n– Fällt die Haupternte in die Sommerferien, kann an der Schule niemand ernten [[lkb 97–98]]\nBaumformen\n– Spindelbüsche werden bis 3 m hoch, tragen nach 2 bis 3 Jahren und spielen im kleinen Hausgarten die wichtigste Rolle [[lkb 98]]\n– Hochstämme auf stark wachsenden Unterlagen bringen die erste bescheidene Ernte frühestens nach 10 Jahren [[lkb 97–98]]\n– Eine Spindel braucht etwa 4 m² Platz und wird rund 25 Jahre alt, ein stark wachsender Baum braucht etwa 50 m² und wird über 80 Jahre alt [[lkb 99]]\n– Die Spindel braucht immer einen Pfahl, der stark wachsende Baum steht nach 5 Jahren fest [[lkb 99]]\nObstbäume in der Schule\n– Abschlussklassen setzen oft einen Jahrgangsbaum, meist einen Obstbaum [[lkb 97–98]]\n– Pflanzzeit ist in der Regel der Herbst [[lkbm 4.16]] [[lkb 99]]",
   "lernvoraussetzungen": "Die Kinder kennen Äpfel und wissen, dass Bienen Blüten besuchen. Tabellen lesen sie mit etwas Übung. Mit dem Quadratmeter haben sie noch wenig anschauliche Erfahrung. Gespräche in Rollen zu führen, ist für einige ungewohnt.",
   "lv": {
@@ -446,7 +505,100 @@
    "Die Schülerinnen und Schüler können als Beratungsteam mit dem Katalog passend zum Auftrag eine Baumform, eine Sorte und ihre Befruchtersorte empfehlen.",
    "Die Schülerinnen und Schüler können als Kundin oder Kunde genau eine Empfehlung am eigenen Auftrag prüfen.",
    "Die Schülerinnen und Schüler können im Urteil für die eigene Schule mit zwei Gründen begründen, warum man heute Spindel oder Hochstamm pflanzen sollte."
-  ]
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Der einsame Apfelbaum",
+    "art": "text",
+    "text": "„Am Ende des Feldwegs steht ein Apfelbaum. Er ist gesund.\nIm Frühling ist er weiß vor Blüten, die Bienen summen.\nSonst wächst weit und breit kein Apfelbaum.\nIm Herbst kommt Tarek mit dem Korb. Er sucht und sucht.\nKein einziger Apfel hängt am Baum.“\n\nDie Geschichte ist erfunden."
+   },
+   {
+    "id": "k2",
+    "name": "Rollenkarten Blüte und Biene",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Blüte",
+      "r": "",
+      "bild": "zeichen:pflanze",
+      "n": 16
+     },
+     {
+      "v": "Biene",
+      "r": "",
+      "bild": "zeichen:bewegen",
+      "n": 8
+     },
+     {
+      "v": "Apfel!",
+      "r": "",
+      "bild": "zeichen:essen",
+      "n": 16
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Lösungen der Aufträge",
+    "art": "text",
+    "text": "Beispiele. Andere Wahlen gelten, wenn alle vier Punkte passen.\n\n1  Spindel, Topaz mit Rubinola (auch Rubinola mit Pinova)\n2  Spindel, Pinova mit Pilot\n3  Hochstamm, Topaz mit Rubinola oder Pinova mit Pilot\n4  Spindel, Topaz mit Rubinola, Rubinola mit Pinova oder Pinova mit Pilot\n5  Spindel, Klarapfel mit James Grieve\n6  Hochstamm, Pinova mit Pilot"
+   }
+  ],
+  "vorher": [
+   {
+    "t": "Ebene Fläche von mindestens 7 mal 7 Metern draußen aussuchen, Seile auf 8 m und 28 m zuschneiden",
+    "tage": 7
+   },
+   {
+    "t": "Blätter drucken: Katalog 24 mal, Bestellzettel 14 mal, Auftragskarten 2 mal und zerschneiden. Rollenkarten drucken.",
+    "tage": 1
+   },
+   {
+    "t": "Auf jede Blütenkarte vorn 2 rote Punkte kleben, auf die Rückseite von 8 Karten 2 gelbe",
+    "tage": 0
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Wann pflanzen wir?",
+   "min": 6,
+   "soz": [
+    "pa"
+   ],
+   "ort": "Tischgruppen",
+   "methoden": [
+    "Think-Pair-Share"
+   ],
+   "tz": [
+    5
+   ],
+   "lehrer": "Sagt: „Eure Schule will den Baum im Mai pflanzen, wenn er schon Blätter hat. Was ratet ihr?“\nLöst auf: „Meist pflanzt man im Herbst. Dann bildet der Baum schon vor dem Austrieb neue feine Wurzeln.“\nFragt: „Wer gießt in eurem Plan, und wann wird zum ersten Mal geerntet?“",
+   "kinder": "Überlegen zu zweit, nennen einen Rat mit Grund und ergänzen auf ihrem Zettel Pflanzzeit und erstes Erntejahr.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "die Bestellzettel"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn beide Runden zügig liefen. Die Empfehlung wird um den Zeitpunkt ergänzt, den jede echte Pflanzung braucht."
+  },
+  "dida": {
+   "exemplar": "Die Wahl eines Apfelbaums steht für gärtnerische Entscheidungen, die man nicht rückgängig machen kann und deren Folgen erst Jahre später sichtbar werden. Platz, Zeit, Ernte und Bestäubung müssen dabei zusammen bedacht werden.",
+   "gegenwart": "Äpfel sind den Kindern alltäglich, Apfelbäume sehen sie in Gärten und an Feldwegen. Dass ein Baum blühen und trotzdem leer bleiben kann, wissen die wenigsten. Ob an der eigenen Schule Platz für einen Baum wäre, können sie selbst abschreiten.",
+   "zukunft": "Die Bedingung Bestäubung trägt den Kreislauf von der Blüte zur Frucht, der auch für Kürbis und Bohne gilt. Das Abwägen mehrerer Kriterien mit Tabelle und Begründung brauchen die Kinder bei jeder späteren Planung.",
+   "struktur": "Die Baumform bestimmt Platz, Wartezeit und Lebensdauer. Die Sorte bestimmt Erntezeit und Anfälligkeit. Jede Sorte braucht zusätzlich Pollen einer anderen. Eine Empfehlung ist erst gut, wenn alle diese Bedingungen zum Wunsch passen.",
+   "zugang": "Der einsame Apfelbaum stellt ein Rätsel, das sich mit Wasser und Bienen allein nicht lösen lässt. Das Blütenspiel macht den unsichtbaren Pollen als Punkt greifbar. Die abgesteckten Felder übersetzen Quadratmeter in Schritte.",
+   "bildung": "Die Kinder erfahren, dass Pflanzen auf Partner angewiesen sind und Gärtnern vorausschauendes Entscheiden verlangt. Sie erleben sich als Beratende, deren Rat für andere Folgen hat und deshalb begründet sein muss.",
+   "reduktion": "Von vielen Baumformen bleiben zwei, von vielen Sorten fünf mit je einem festen Partner. Blühzeit, Unterlagennamen und Schnitt fehlen. Die feste Paarung vereinfacht: In Wirklichkeit taugen oft mehrere Sorten als Befruchter, die Regel „andere Sorte nötig“ bleibt aber richtig.",
+   "lernaufgabe": "„Berate deine Kundschaft: Welche Baumform, welche Sorte und welcher Befruchter passen zu ihrem Wunsch? Die Kundschaft prüft euren Rat an ihrer Karte.“ Die Aufgabe zwingt, Angaben aus zwei Tabellen auf eine Lage anzuwenden und zu begründen.",
+   "methodik": "Spiel und Feld kommen vor dem Katalog, damit seine Spalten Bedeutung haben. Als Beratungsgespräch müssen Wünsche erfragt und Antworten verteidigt werden, was beim stillen Ausfüllen wegfiele. Der Rollentausch gibt jedem Kind beide Aufgaben und neue Fälle.",
+   "diff": "Alle spielen, schreiten die Felder ab, beraten und prüfen. Die Basis bekommt Aufträge mit einem Stern, sucht nach den Zeichen und nutzt „Ich wähle …, weil …“. Erweiterte Paare bearbeiten Aufträge mit zwei Sternen, stellen kritische Rückfragen und die Profi-Frage. Die Karten werden nach der Sicherheit beim Lesen der Tabelle verteilt.",
+   "schwierig": "Paare wählen nach dem Sortennamen: nach der Zeile fragen, die den Wunsch erfüllt. Die Befruchtersorte wird vergessen: die Geschichte vom einsamen Baum erinnern. Kinder lesen „braucht Pollen von“ als Ersatzsorte: Im Spiel zeigen, dass zwei Bäume gepflanzt werden.",
+   "momente": "Nach dem Spiel: Erklärt das Kind den leeren Baum mit der fehlenden zweiten Sorte? Bei der Beratung: Belegt es seinen Rat mit einer Angabe aus dem Katalog? Im Schlusssatz zeigt sich, ob es Gegenwart und spätere Jahre abwägt."
+  }
  },
  "blaetter": [
   {
@@ -455,7 +607,8 @@
    "s": {
     "titel": "Baumschul-Katalog",
     "groesse": 13,
-    "lin": "4"
+    "lin": "4",
+    "klasse": "4"
    },
    "bs": [
     {
@@ -600,7 +753,8 @@
    "s": {
     "titel": "Unser Bestellzettel",
     "groesse": 13,
-    "lin": "4"
+    "lin": "4",
+    "klasse": "4"
    },
    "bs": [
     {
@@ -698,7 +852,8 @@
    "s": {
     "titel": "Auftragskarten (zum Zerschneiden)",
     "groesse": 13,
-    "lin": "4"
+    "lin": "4",
+    "klasse": "4"
    },
    "bs": [
     {

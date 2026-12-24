@@ -261,16 +261,17 @@
     vorbelegen(p);
     const g = gruppeVon(p), z = zaehlen(p), v = lv(p), n = anzahl(g);
     const zeile = (tab, name, wert, leer) => `<button class="pl-lv-z ${wert ? "" : "leer"}" data-lvtab="${tab}"><span>${name}</span><b>${wert || leer}</b></button>`;
+    const punkte = l => { const x = l.filter(Boolean); return x.length ? `<ul class="pl-lv-l">${x.map(t => `<li>${esc(t)}</li>`).join("")}</ul>` : ""; };
     const st = z.vw ? `<span class="pl-lv-st">${[["sicher", "sicher"], ["unsicher", "unsicher"], ["neu", "neu"]].filter(([k]) => z.st[k]).map(([k, nn]) => `<i class="${k}"></i>${z.st[k]} ${nn}`).join("")}${z.vw - z.st.sicher - z.st.unsicher - z.st.neu > 0 ? `<i></i>${z.vw - z.st.sicher - z.st.unsicher - z.st.neu} offen` : ""}</span>` : "";
     const er = v.er.map(id => LV?.erheben.liste.find(m => m.id === id)?.name || (id.startsWith("sb:") ? "Standortbestimmung" : "")).filter(Boolean);
     const kz = kuerzel(g), blick = Object.keys(v.blick).map(id => nameIm(g, id, kz)).filter(Boolean);
     return `<div class="pl-lv">
       ${zeile("gruppe", "Lerngruppe", g ? esc(`${g.name || "Lerngruppe"}${n ? " · " + n + " Kinder" : ""}`) : "", "wählen")}
       ${zeile("kinder", "Im Blick", blick.length ? esc(blick.join(", ")) : "", "–")}
-      ${zeile("lernstand", "Lernstand", st, "–")}
-      ${zeile("vst", "Vorstellungen", z.vst ? (() => { const a = Object.values(v.vst).filter(x => x.s === "erwartet").length, b = z.vst - a; return [a ? a + " erwartet" : "", b ? b + " beobachtet" : ""].filter(Boolean).join(" · "); })() : "", "–")}
+      ${zeile("lernstand", "Lernstand", st, "–")}${punkte(v.vw.map(x => x.t))}
+      ${zeile("vst", "Vorstellungen", z.vst ? (() => { const a = Object.values(v.vst).filter(x => x.s === "erwartet").length, b = z.vst - a; return [a ? a + " erwartet" : "", b ? b + " beobachtet" : ""].filter(Boolean).join(" · "); })() : "", "–")}${punkte(Object.values(v.vst).map(x => x.t))}
       ${zeile("erheben", "Erhebung", er.length ? esc(er.join(", ")) : "", "–")}
-      ${zeile("folgen", "Folgen", z.kons ? `${z.kons} für die Planung` : "", "–")}
+      ${zeile("folgen", "Folgen", z.kons ? `${z.kons} für die Planung` : "", "–")}${punkte(v.kons.map(x => x.t))}
     </div>`;
   }
 

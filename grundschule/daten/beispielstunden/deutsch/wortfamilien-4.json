@@ -1,0 +1,723 @@
+{
+ "thema": "deutsch/wortfamilien",
+ "titel": "Sauber und Sauberkeit: Was verrät die Nachsilbe?",
+ "kurz": "Teams sammeln Wörter mit Nachsilben, stellen eine Regel zur Wortart auf, suchen Stolperwörter und testen sie an Erfinderwörtern.",
+ "klasse": "4",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Nachsilben nutzen, um die Schreibung von Wörtern abzuleiten und zu begründen",
+  "grobMeta": {
+   "kb": "Sprache und Sprachgebrauch untersuchen",
+   "th": [
+    "sach"
+   ],
+   "quelle": {
+    "id": "th26-d-einsichten",
+    "t": "Vor- und Nachsilben nutzen"
+   }
+  },
+  "grobziel2": "Rechtschreibstrategien anwenden und Wörter nach ihrem Aufbau richtig groß oder klein schreiben",
+  "grobMeta2": {
+   "kb": "Schreiben",
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th10-d-10",
+    "t": "Schreibweise von Wörtern ableiten und begründen"
+   }
+  },
+  "kinderziel": "Heute finde ich heraus, was Nachsilben über die Großschreibung verraten.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "in einer Sammlung aus Zeitungen und Wortkarten",
+     "mass": "richtig",
+     "inhalt": "Wörter mit Nachsilben nach ihrem Endstück",
+     "op": "ordnen"
+    },
+    "kb": "Sprache und Sprachgebrauch untersuchen",
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "ordnet die fertigen Wortkarten zu -ung und -lich",
+     "erw": "sucht selbst Wörter mit mehreren Nachsilben"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "im Team an den gesammelten Wörtern",
+     "mass": "nachprüfbar",
+     "inhalt": "eine Vermutung zur Wortart ihrer Nachsilbe",
+     "op": "aufstellen"
+    },
+    "kb": "Sprache und Sprachgebrauch untersuchen",
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "ergänzt den Satz „Wörter mit … sind …“",
+     "erw": "sucht zusätzlich ein Gegenbeispiel und schränkt die Regel ein"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "in der Konferenz mit der Artikelprobe",
+     "mass": "überzeugend",
+     "inhalt": "an Beispielen",
+     "op": "begründen",
+     "nach": "warum ein Wort groß oder klein geschrieben wird"
+    },
+    "kb": "Sprechen",
+    "th": [
+     "methode"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "zeigt mit der, die, das, dass das Wort ein Nomen ist",
+     "erw": "erklärt, warum „König“ nicht zur Regel gehört"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Diktat erfundener Wörter",
+     "mass": "richtig",
+     "inhalt": "die Großschreibung oder Kleinschreibung nach der Nachsilbe",
+     "op": "entscheiden"
+    },
+    "kb": "Schreiben",
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "entscheidet mit der Abschrift der zwei Spalten",
+     "erw": "entscheidet ohne Hilfe und erklärt es mit der Nachsilbe"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Groß oder klein?",
+    "min": 6,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Stummer Impuls",
+     "Think-Pair-Share"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Schreibt in Großbuchstaben an: die SAUBERKEIT, sehr SAUBER.\nFragt: „Wie schreibt ihr das richtig? Woher wisst ihr das?“\nSammelt Antworten.\nStellt die Frage der Stunde: „Kann die Endung eines Wortes verraten, ob es groß geschrieben wird?“",
+    "kinder": "Überlegen, tauschen sich zu zweit aus.\nAntworten: „Sauberkeit ist groß, weil die davor steht.“ „Keit macht ein Nomen.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Zwei verwandte Wörter mit verschiedener Schreibung führen direkt zur Frage nach der Nachsilbe.",
+    "kommentarAp": "Vermutungen bleiben offen stehen, alle dürfen sie später ändern."
+   },
+   {
+    "phase": "Forschen: Wörter sammeln und ordnen",
+    "min": 10,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Erkunden",
+     "Recherche"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Teilt sechs Teams ein und gibt jedem ein Endstück.\nVerteilt Zeitungen, Sachbücher und die Wortspender.\nSagt: „Kreist in den Zeitungen ein (Bücher nur abschreiben), sammelt alle Wörter in eine Liste.“\nGeht herum und fragt: „Ist das angehängt oder gehört es zum Wort?“",
+    "kinder": "Suchen Wörter mit ihrem Endstück.\nKreisen ein oder schreiben ab.\nLegen die Karten nach dem Endstück aus.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "alte Zeitungen, Sachbücher, rote Stifte"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Wortspender-ung und -lich (Basis)"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Wortspender für die anderen Teams"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Teamaufträge, Lösungen und Konferenzregeln"
+     },
+     {
+      "typ": "frei",
+      "name": "je Team 1 Blatt für die Liste"
+     }
+    ],
+    "kommentar": "Das eigene Sammeln liefert die Daten für die Vermutung. Die Wortspender sichern, dass auch seltene Endstücke genügend Beispiele haben.",
+    "kommentarAp": "Vier Rollen im Team: Sucher, Schreiber, Prüfer, Sprecher.",
+    "auftrag": [
+     "10 Minuten",
+     "Sammelt Wörter mit eurem Endstück.",
+     "Im Team zu viert",
+     "Wortspender, Zeitungen",
+     "Fertig, wenn ihr mindestens sechs Wörter habt.",
+     "Prüfer liest die Liste vor",
+     "Forscherliste"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Teams 1 und 4: ordnen die fertigen Karten zu -ung (Team 1) und -lich (Team 4) und prüfen jede mit der Artikelprobe."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Teams 2, 3, 5 und 6: nutzen die Wortspender, suchen zusätzlich in Zeitungen und bauen Ketten wie Freund, freundlich, Freundlichkeit."
+     }
+    ]
+   },
+   {
+    "phase": "Vermutung und Gegenbeispiel",
+    "min": 9,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Textarbeit",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Schreibt den Satzrahmen an: „Wörter mit … sind Nomen/Adjektive, denn …“\nSagt: „Sucht dann ein Wort, bei dem es nicht stimmt.“\nGibt nach 5 Minuten eine Karte mit König oder jung an Teams, die noch nichts gefunden haben.\nFragt: „Ist hier wirklich etwas angehängt?“",
+    "kinder": "Formulieren ihre Vermutung.\nPrüfen Wörter mit der Artikelprobe.\nFinden oder untersuchen ein Stolperwort und schränken die Regel ein: „Nur wenn die Silbe wirklich angehängt ist.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Teamaufträge, Lösungen und Konferenzregeln"
+     },
+     {
+      "typ": "frei",
+      "name": "Satzrahmen an der Tafel"
+     }
+    ],
+    "kommentar": "Das Suchen nach Gegenbeispielen macht aus einem Eindruck eine prüfbare Regel und zeigt ihre Grenze.",
+    "kommentarAp": "Ein gefundenes Gegenbeispiel wird als Erfolg gefeiert."
+   },
+   {
+    "phase": "Forscherkonferenz",
+    "min": 9,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Präsentation",
+     "Kreisgespräch"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Ruft die Teams nacheinander auf, je eine Minute: Endstück, Vermutung, ein Beispiel, ein Stolperwort.\nLässt die Klasse mit der Artikelprobe prüfen.\nTrägt das Ergebnis in die beiden Spalten am Tafelbild ein.\nFragt am Ende: „Was haben alle Nomen-Endstücke gemeinsam?“",
+    "kinder": "Sprecher tragen vor.\nDie anderen prüfen: „die Freiheit“, „eine freundliche Frau“.\nÜbertragen die Spalten ins Heft.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Tafelbild"
+     },
+     {
+      "typ": "frei",
+      "name": "Heft"
+     }
+    ],
+    "kommentar": "Die Klasse prüft, nicht die Lehrkraft. So wird aus Teilwissen eine gemeinsame Regel.",
+    "kommentarAp": "Jedes Team hat Redezeit und die anderen hören zu.",
+    "auftrag": [
+     "9 Minuten",
+     "Stellt eure Regel vor und prüft die anderen.",
+     "Ganze Klasse, je Team eine Minute",
+     "Artikelprobe",
+     "Fertig, wenn alle Endstücke an der Tafel stehen.",
+     "Klasse prüft mit der Probe",
+     "Forscherliste"
+    ]
+   },
+   {
+    "phase": "Härtetest mit Erfinderwörtern",
+    "min": 5,
+    "soz": [
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Schreiben",
+     "Selbstkontrolle"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Sagt: „Diese Wörter gibt es nicht. Eure Regel muss trotzdem helfen.“\nKlappt die Tafel zu.\nDiktiert die sechs Wörter langsam.\nSchreibt die Lösung an und fragt: „Woran habt ihr es gemerkt?“",
+    "kinder": "Schreiben die Wörter und entscheiden sich für groß oder klein.\nVergleichen und erklären mit der Nachsilbe.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Härtetest: erfundene Wörter"
+     },
+     {
+      "typ": "frei",
+      "name": "Heft"
+     }
+    ],
+    "kommentar": "Fantasiewörter lassen sich nicht auswendig wissen. Nur die Nachsilbe hilft.",
+    "kommentarAp": "Fehler sind hier nur Hinweise auf die Regel.",
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Legen die eigene Abschrift der zwei Spalten daneben, entscheiden und unterstreichen die Nachsilbe."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Decken die Spalten im Heft ab, entscheiden aus dem Kopf und schreiben zu einem Wort den Grund dazu."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Wann hilft die Regel?",
+    "min": 6,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Exit-Ticket",
+     "Blitzlicht"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Fragt: „Hat die Regel den Test bestanden? Wann reicht sie nicht?“\nLässt jedes Kind auf einen Zettel schreiben: ein Wort mit Nachsilbe, groß oder klein, und den Grund.\nSammelt die Zettel ein.",
+    "kinder": "Antworten: „Bei König geht es nicht.“\nSchreiben ihren Zettel.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Zettel"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Der Zettel zeigt, ob jedes Kind die Regel selbst anwenden kann.",
+    "kommentarAp": "Die Grenze der Regel darf offen benannt werden."
+   }
+  ],
+  "material": "Alte Zeitungen und einige Sachbücher, rote Stifte\nJe Team: 1 Blatt für die Forscherliste\nJe Kind: Heft, 1 Zettel",
+  "notizen": "Plan B\n– Fehlen Zeitungen, sammeln die Teams Wörter aus dem Kopf und prüfen sie im Wörterbuch.\n– Zeit knapp: Härtetest mit drei Wörtern.\nErwartete Ergebnisse\n– -ung, -heit, -keit, -nis: Nomen. -lich, -ig, -bar, -los: Adjektive.\n– König, Honig, Nachbar und jung: Die Buchstaben sehen aus wie eine Nachsilbe, sind aber nicht angehängt.\nOrganisation\n– Rollen: Sucher, Schreiber, Prüfer, Sprecher.\n– Kommt ein großgeschriebenes Adjektiv am Satzanfang vor, die Artikelprobe nutzen.",
+  "sachanalyse": "Nachsilben und Wortarten\n– Suffixe stehen hinten und können nicht allein stehen [[gsg 78]]\n– Aus Verben werden mit -ung Nomen, aus Adjektiven mit -heit und -keit [[gsg 80]]\n– -bar, -lich, -sam und -isch machen aus Verben Adjektive, -lich, -isch, -ig und -los aus Nomen [[gsg 81]]\n– Auch ohne Nachsilbe kann die Wortart wechseln, etwa bei rufen und Ruf [[gsg 82]]\n– Zu einer Wortfamilie gehören zusammengesetzte und abgeleitete Wörter mit gleichem Stamm [[gsg 73]]\nVorsilben und Zusammenspiel\n– Die Vorsilbe steht vorn, etwa un- in unbequem [[gsg 78]]\n– Ableiten geht auch mit mehreren Bausteinen zugleich, wie in er-find-er-isch [[gsg 78]]\n– Nachsilben sind zum Beispiel -heit, -keit, -ung, -bar, -lich, -los und -ig [[gsg 126–127]]",
+  "lernvoraussetzungen": "Die Kinder unterscheiden Nomen, Verben und Adjektive und kennen die Artikelprobe. Sie arbeiten in Teams mit Rollen und schreiben Listen.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Nomen und Adjektive unterscheiden",
+     "kb": "sach",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "den Artikel passend setzen",
+     "kb": "methode",
+     "tz": [
+      3
+     ]
+    },
+    {
+     "t": "im Team eine Rolle übernehmen",
+     "kb": "selbst",
+     "tz": [
+      1,
+      2
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Endet ein Wort auf -ig oder -bar, ist es immer ein Adjektiv."
+    },
+    {
+     "t": "Großschreiben ist Zufall und muss auswendig gelernt werden."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Fertige Karten zu zwei Endstücken für schwächere Teams",
+     "art": "diff"
+    },
+    {
+     "t": "Ketten und Gegenbeispiele für starke Teams",
+     "art": "diff"
+    },
+    {
+     "t": "Fachwörter Nachsilbe, Nomen, Adjektiv am Tafelbild",
+     "art": "sprache"
+    },
+    {
+     "t": "Zeitungen vorab nach geeigneten Seiten sortieren",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können in einer Sammlung aus Zeitungen und Wortkarten richtig Wörter mit Nachsilben nach ihrem Endstück ordnen.",
+   "Die Schülerinnen und Schüler können im Team an den gesammelten Wörtern nachprüfbar eine Vermutung zur Wortart ihrer Nachsilbe aufstellen.",
+   "Die Schülerinnen und Schüler können in der Konferenz mit der Artikelprobe überzeugend an Beispielen begründen, warum ein Wort groß oder klein geschrieben wird.",
+   "Die Schülerinnen und Schüler können beim Diktat erfundener Wörter richtig die Großschreibung oder Kleinschreibung nach der Nachsilbe entscheiden."
+  ],
+  "vorher": [
+   {
+    "t": "Alte Zeitungen sammeln, ungeeignete Seiten aussortieren und prüfen, ob genug Wörter darin stehen",
+    "tage": 3
+   },
+   {
+    "t": "Wortkarten drucken und schneiden, je Team einen Umschlag packen",
+    "tage": 1
+   },
+   {
+    "t": "Härtetest und Tafelbild vorbereiten, Tafelbild zunächst verdeckt",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Wortspender-ung und -lich (Basis)",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "basis",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "ZEITUNG",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "WOHNUNG",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "RECHNUNG",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "ÜBUNG",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "HOFFNUNG",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "MEINUNG",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "JUNG",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "FREUNDLICH",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "ÄNGSTLICH",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "FRÖHLICH",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "HERZLICH",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "NÜTZLICH",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "SPORTLICH",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "PLÖTZLICH",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Wortspender für die anderen Teams",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "erw",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "FREIHEIT",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "SCHÖNHEIT",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "GESUNDHEIT",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "SAUBERKEIT",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "FRÖHLICHKEIT",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "DUNKELHEIT",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "ERLEBNIS",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "ZEUGNIS",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "ERGEBNIS",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "GEHEIMNIS",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "HINDERNIS",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "FINSTERNIS",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "LUSTIG",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "SONNIG",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "WINDIG",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "MUTIG",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "KÖNIG",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "HONIG",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "ESSBAR",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "LESBAR",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "NACHBAR",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "MUTLOS",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "ZAHNLOS",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "RATLOS",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Teamaufträge, Lösungen und Konferenzregeln",
+    "art": "text",
+    "text": "Teams: 1 -ung, 2 -heit und -keit, 3 -nis, 4 -lich, 5 -ig, 6 -bar und -los.\nTeam 1 und 4 sind die Basis-Teams. Team 1 bekommt die Karten auf -ung (mit JUNG), Team 4 die Karten auf -lich. Die Wörter stehen in Großbuchstaben ohne Artikel, die Kinder entscheiden selbst.\nAuftrag: 1. Wörter suchen und sammeln. 2. Vermutung aufschreiben: „Wörter mit … sind Nomen/Adjektive.“ 3. Gegenbeispiel suchen.\n\nLösung:\n-ung, -heit, -keit, -nis: Nomen (groß).\n-lich, -ig, -bar, -los: Adjektive (klein).\nStolperwörter: JUNG ist ein Adjektiv (kein -ung angehängt). KÖNIG, HONIG, NACHBAR sind Nomen (dort ist nichts angehängt).\n\nArtikelprobe: Passt der, die oder das davor, ist es ein Nomen. Passt das Wort zwischen Artikel und Nomen („die ___ Sache“), ist es ein Adjektiv."
+   },
+   {
+    "id": "k4",
+    "name": "Härtetest: erfundene Wörter",
+    "art": "text",
+    "text": "Diktiere nur das Wort, ohne Artikel. Die Kinder schreiben und entscheiden: groß oder klein?\n\n1. Blunzigkeit (groß, die)\n2. schnorpelbar (klein)\n3. Flimsung (groß, die)\n4. knirfig (klein)\n5. Grummnis (groß, das)\n6. flauklos (klein)\n\nSprich die Wörter langsam zweimal. Lösung anschreiben und nach der Nachsilbe fragen."
+   },
+   {
+    "id": "k5",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Was verrät die Nachsilbe?\n\nNomen: groß          Adjektiv: klein\n-ung  -heit          -lich  -ig\n-keit  -nis          -bar  -los\ndie Zeitung          freundlich\n\nAchtung: König, Honig, Nachbar, jung. Dort ist nichts angehängt.\nPrüfe mit der Artikelprobe."
+   },
+   {
+    "id": "k6",
+    "name": "Ketten für die Reserve",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "FREUND, FREUNDLICH, FREUNDLICHKEIT",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "LESEN, LESBAR, LESBARKEIT",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "MUT, MUTLOS, MUTLOSIGKEIT",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "ENDE, ENDLOS, ENDLOSIGKEIT",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Zwei Nachsilben, wer entscheidet?",
+   "min": 6,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Think-Pair-Share"
+   ],
+   "tz": [
+    2,
+    3
+   ],
+   "lehrer": "Schreibt in Großbuchstaben an: FREUND, FREUNDLICH, FREUNDLICHKEIT.\nFragt: „Hier hängen zwei Nachsilben. Welche entscheidet über groß oder klein?“\nGibt jedem Paar eine Kettenkarte: „Schreibt jedes Glied richtig auf und prüft eure Vermutung.“",
+   "kinder": "Schreiben die Kette und unterstreichen die letzte Nachsilbe.\nSagen: „Die letzte zählt. -keit macht ein Nomen, auch wenn davor -lich steht.“",
+   "medien": [
+    {
+     "typ": "karten",
+     "ref": "k6",
+     "name": "Ketten"
+    }
+   ],
+   "kommentar": "Die Kette verschärft die Regel vom Endstück: Entscheidend ist die letzte Nachsilbe. Die Reserve lohnt sich, wenn der Härtetest ohne Fehler lief."
+  },
+  "dida": {
+   "exemplar": "An acht Nachsilben erfahren die Kinder, dass Rechtschreibung an Wortbausteinen hängt und sich erforschen lässt. Dieselbe Vorgehensweise, sammeln, vermuten, ein Gegenbeispiel suchen, trägt auch bei anderen Regeln.",
+   "gegenwart": "Viertklässler schreiben Wörter wie Gesundheit oder Erlebnis oft klein, weil man sie nicht anfassen kann. Die Probe „Kann man es sehen?“ versagt bei ihnen. Die Nachsilbe gibt ihnen ein Merkmal, das am Wort selbst steht.",
+   "zukunft": "In den weiterführenden Schulen wird die Großschreibung abstrakter Nomen und nominalisierter Wörter vorausgesetzt. Wer Nachsilben als Wortartzeichen kennt, hat dafür eine erste verlässliche Stütze und kann Wortfamilien gezielt erweitern.",
+   "struktur": "Die angehängte Nachsilbe legt die Wortart fest, und von der Wortart hängt bei diesen Wörtern die Groß- oder Kleinschreibung ab. Die Regel gilt nur für echte Bausteine. Gleiche Buchstaben am Ende, wie in Honig, reichen nicht.",
+   "zugang": "SAUBERKEIT und SAUBER stehen in Großbuchstaben an der Tafel, die Schreibung ist damit verdeckt und muss begründet werden. Die Erfinderwörter am Ende reizen, weil niemand sie nachschlagen oder auswendig wissen kann.",
+   "reduktion": "Ausgewählt sind vier Nomen- und vier Adjektivendungen. -chen, -schaft, -sam und -isch bleiben weg, damit jedes Team genug Zeit für sein Endstück hat. Nominalisierungen wie „das Gute“ und Satzanfänge werden nicht behandelt. Die Regel gilt deshalb für das Wort im Satzinneren.",
+   "methodik": "Jedes Team forscht an nur einem Endstück und trägt es bei, so entsteht die Gesamtregel aus Teilergebnissen. Ein Merkblatt zu Beginn wäre schneller, ließe aber nichts zu vermuten. Das Gegenbeispiel kommt vor der Konferenz, damit die Regel schon eingeschränkt vorgetragen wird.",
+   "diff": "Alle prüfen mit der Artikelprobe, tragen vor und machen den Härtetest. Basis arbeitet mit fertigen Karten zu -ung oder -lich und darf beim Härtetest die Abschrift der zwei Spalten nutzen. Erweitert sucht frei, baut Ketten und entscheidet ohne Hilfe. Die Lehrkraft setzt die Teams nach dem letzten Diktat oder Text: Wer Nomen am Artikel noch unsicher erkennt, arbeitet mit den Karten.",
+   "schwierig": "Teams zählen jedes Wort mit passenden Endbuchstaben: Die Silbe abdecken lassen und fragen, ob ein sinnvoller Teil übrig bleibt. Die Artikelprobe wird auf Adjektive angewendet, etwa „das Lustige“: Ein Nomen danebenstellen lassen. Zeitungen lenken ab: Nach drei Minuten auf die Wortspender verweisen."
+  }
+ },
+ "blaetter": []
+}

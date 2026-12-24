@@ -18,15 +18,15 @@
     "t": "Inhalte und Handlungen nachvollziehen sowie mit Textstellen belegen"
    }
   },
-  "grobziel2": "Einfache Schlussfolgerungen aus Text und Bild ziehen",
+  "grobziel2": "Eine Bild-Text-Geschichte um das fehlende Bild passend ergänzen",
   "grobMeta2": {
    "th": [
     "sach"
    ],
    "kb": "Lesen",
    "quelle": {
-    "id": "th10-d-6",
-    "t": "einfache Schlussfolgerungen ziehen"
+    "id": "th26-d-15",
+    "t": "Texte ergänzen"
    }
   },
   "kinderziel": "Heute finden wir heraus, was zwischen zwei Comicbildern passiert.",
@@ -122,7 +122,7 @@
   "phasen": [
    {
     "phase": "Aktivierungs- und Hinführungsphase",
-    "min": 10,
+    "min": 8,
     "soz": [
      "kl"
     ],
@@ -146,12 +146,12 @@
       "name": "Dokumentenkamera, der untere Teil des Blattes abgedeckt"
      }
     ],
-    "kommentar": "Die Geschichte ist sofort verständlich, obwohl der wichtigste Moment fehlt. So erleben die Kinder, dass sie beim Lesen selbst etwas ergänzen, und lernen, das an Hinweisen festzumachen.",
+    "kommentar": "Kaktus, Fetzen und leere Schnur sind eindeutig. So erleben alle, dass sie den fehlenden Moment sicher wissen, obwohl ihn niemand gezeigt hat.",
     "kommentarAp": "Das Vorspielen beteiligt auch Kinder, die sich sprachlich zurückhalten. Jede Vermutung wird angehört."
    },
    {
     "phase": "Verstehensphase",
-    "min": 15,
+    "min": 17,
     "soz": [
      "ea",
      "pa"
@@ -165,16 +165,17 @@
      1,
      2
     ],
-    "lehrer": "Teilt „Was passiert dazwischen?“ aus und liest die Aufgaben vor.\nZeigt Karten mit Geräuschwörtern: KLIRR, PENG, PLATSCH, KRACH.\nGeht herum und fragt: „Was in Bild 1 und Bild 3 verrät dir das?“\nFragt Kinder, die etwas ganz anderes malen: „Passt das noch zu Bild 3?“",
-    "kinder": "Sehen zuerst Bild 1 und Bild 3 genau an.\nMalen Feld 2 mit einem Geräuschwort, meist mit dem Ball im Fenster.\nSchreiben, was passiert ist und woran sie es merken.\nVergleichen mit dem Nachbarkind. Schnelle Kinder finden eine zweite Möglichkeit.",
+    "lehrer": "Teilt „Was passiert dazwischen?“ aus und liest die Aufgaben vor.\nHängt die Geräuschkarten KLIRR, PENG, PLATSCH, KRACH an die Tafel und liest sie mit den Kindern.\nGeht herum und fragt: „Was in Bild 1 und Bild 3 verrät dir das?“\nFragt Kinder, die etwas ganz anderes malen: „Passt das noch zu Bild 3?“\nStoppt nach 12 Minuten. Legt zwei verschiedene Blätter unter die Kamera: „Passt das? Zeigt auf den Beweis.“\nSchreibt die Hinweise an die Tafel: Fenster kaputt, Scherben, Ball, Schreckgesicht.",
+    "kinder": "Sehen zuerst Bild 1 und Bild 3 genau an.\nSuchen ein passendes Geräuschwort, meist KLIRR.\nMalen Feld 2 und schreiben, was passiert ist und woran sie es merken.\nVergleichen mit dem Nachbarkind. Schnelle Kinder finden eine zweite Möglichkeit.\nPrüfen an zwei Beispielen, ob das gemalte Feld zu Bild 3 passt.\nNennen die Hinweise und zeigen sie im Bild.",
     "medien": [
      {
       "typ": "blatt",
       "ref": "b1"
      },
      {
-      "typ": "frei",
-      "name": "Karten mit den Wörtern KLIRR, PENG, PLATSCH, KRACH"
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Geräuschkarten"
      },
      {
       "typ": "werkz",
@@ -182,7 +183,7 @@
       "name": "Timer"
      }
     ],
-    "kommentar": "Das fehlende Feld muss zu dem passen, was davor und danach zu sehen ist. Die Frage nach den Hinweisen verhindert beliebiges Erfinden. Typisch ist, dass Kinder nur die Sprechblasen beachten; hier tragen vor allem die Bilder die Information.",
+    "kommentar": "Die Frage nach den Hinweisen verhindert beliebiges Erfinden. Die gemeinsame Sicherung zeigt allen, dass verschiedene Felder richtig sein können, wenn die Spuren in Bild 3 dazu passen.",
     "kommentarAp": "Gemalt wird zuerst, geschrieben danach. So kommen alle Kinder zu einem Ergebnis, auch wenn das Schreiben noch mühsam ist.",
     "auftrag": [
      "12 Minuten",
@@ -192,6 +193,16 @@
      "Fertig, wenn Feld 2 gemalt ist und Aufgabe 2 beantwortet ist.",
      "Zeige deinem Nachbarkind, welche Dinge zu deinem Bild passen.",
      "Blatt „Was passiert dazwischen?“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Malen Feld 2 nach der Frage „Wo ist der Ball jetzt?“, wählen eine Geräuschkarte, zeigen zwei Spuren in Bild 3 und sagen „Ich sehe …“. Schreiben dürfen sie ein Wort."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Lösen alle Aufgaben, begründen mit „weil“ und denken sich eine zweite Möglichkeit aus, die auch zum kaputten Fenster passt."
+     }
     ]
    },
    {
@@ -218,12 +229,17 @@
       "ref": "b2"
      },
      {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Tafelbild mit Rätselideen"
+     },
+     {
       "typ": "werkz",
       "ref": "laut",
-      "name": "Lautstärke-Ampel"
+      "name": "Lautstärke-Anzeige"
      }
     ],
-    "kommentar": "Wer selbst eine Lücke baut, muss überlegen, welche Hinweise davor und danach nötig sind. Das Raten des Partnerkindes prüft sofort, ob die Hinweise reichen.",
+    "kommentar": "Wer selbst eine Lücke baut, muss überlegen, welche Spuren davor und danach nötig sind. Das Raten des Partnerkindes prüft sofort, ob sie reichen.",
     "kommentarAp": "Kleine Rätsel für das Nachbarkind sind ein echter Anlass zum Zeichnen. Eine andere Vermutung gilt nicht als Fehler, wenn sie zu den Bildern passt.",
     "auftrag": [
      "10 Minuten",
@@ -233,6 +249,16 @@
      "Fertig, wenn dein Nachbarkind eine Vermutung gesagt hat.",
      "Passt die Vermutung zu beiden Bildern?",
      "Blatt „Die Lücke im Comic“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Wählen eine Idee von der Tafel (Eis oder Turm) und malen Vorher und Nachher mit Strichfiguren."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Erfinden eine eigene Geschichte mit Sprech- oder Denkblase, zu der zwei verschiedene Lösungen passen."
+     }
     ]
    },
    {
@@ -260,15 +286,20 @@
      {
       "typ": "blatt",
       "ref": "b2"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Tafelbild"
      }
     ],
     "kommentar": "Die Kinder sprechen aus, was beim Comiclesen meist unbemerkt geschieht. Das Fachwort kommt erst am Ende, wenn die Sache verstanden ist.",
     "kommentarAp": "Die eigenen Arbeiten stehen im Mittelpunkt. Die Daumenprobe gibt jedem Kind eine Stimme."
    }
   ],
-  "material": "Blatt „Was passiert dazwischen?“ und Blatt „Die Lücke im Comic“ für jedes Kind\nDokumentenkamera, ein Blatt zum Abdecken\nKarten mit den Wörtern KLIRR, PENG, PLATSCH, KRACH\nBleistift und Buntstifte",
-  "notizen": "Didaktischer Schwerpunkt\n– Eine Einsicht steht im Mittelpunkt: Zwischen zwei Bildern fehlt etwas, und beim Lesen ergänzen wir es mit den Hinweisen aus den Bildern.\n– Die Comics sind für diese Stunde gezeichnet. Sprechblasenarten und weitere Comic-Zeichen können in einer eigenen Stunde folgen.\n\nDifferenzierung\n– Erwartet: In Feld 2 fliegt der Ball in das Fenster, dazu ein Geräusch wie KLIRR.\n– Basis: Aufgaben werden vorgelesen, Antworten dürfen gemalt, gezeigt oder diktiert werden, Geräuschkarten helfen beim Schreiben.\n– Erweitert: eine zweite Möglichkeit finden und im eigenen Comic eine Lücke bauen, die mehrere Lösungen zulässt.\n– Sprache: Die Wörter Fenster, Scherben, Ballon, Kaktus, platzen und kaputt werden beim Zeigen genannt.\n\nWenn die Zeit knapp wird\n– Aufgabe 4 auf dem Blatt „Was passiert dazwischen?“ entfällt, in der Anschlussphase genügt ein mündliches Rätsel mit zwei Skizzen.",
-  "sachanalyse": "Comics als Texte\n– Comics erzählen ebenso wie Bilderbücher mit Bild und Text [[lpdlsa26 20]]\n– Solche Texte heißen auch visuell-erzählende Texte [[lpdlsa26 20]]\nText und Bild im Unterricht\n– Kinder werten aus, wie Text und Bild zusammenwirken, um eine Geschichte zu verstehen und zu deuten [[kmkdp22 18]]\n– Dieselbe Geschichte lässt sich in verschiedenen Medien vergleichen, zum Beispiel als Buch und als Film [[kmkdp22 19]]",
+  "material": "Blatt „Was passiert dazwischen?“ und Blatt „Die Lücke im Comic“, je 24\n1 Dokumentenkamera, 1 Blatt zum Abdecken\n12 leere Blätter für die Reserve\nJe Kind Bleistift und Buntstifte",
+  "notizen": "Erwartete Ergebnisse\n– Feld 2: Der Ball fliegt in das Fenster, dazu ein Geräusch wie KLIRR. Andere Ideen zählen, wenn sie das kaputte Fenster erklären.\n– Eigene Rätsel: Strichfiguren genügen.\nOrganisation\n– Basis-Kindern die Aufgaben noch einmal vorlesen. Antworten dürfen gemalt, gezeigt oder diktiert werden.\n– Die Wörter Fenster, Scherben, Ballon, Kaktus, platzen und kaputt beim Zeigen nennen.\nPlan B\n– Ohne Dokumentenkamera den Ballon-Comic mit Strichfiguren an die Tafel zeichnen.\n– Wird die Zeit knapp, Aufgabe 4 weglassen und das Rätsel nur als zwei schnelle Skizzen malen.",
+  "sachanalyse": "Die Lücke zwischen den Bildern\n– Was zwischen zwei Bildern geschieht, ergänzen die Betrachtenden aus dem, was sie sehen und über die Welt wissen [[eder17 11–12]]\n– Kinder werten aus, wie Text und Bild zusammenwirken, um eine Geschichte zu verstehen und zu deuten [[kmkdp22 18]]\n– Bei Bilderbüchern heißt viel Bild nicht automatisch leicht verständlich [[staiger22 5–6]]\n– Wer ein Bilderbuch liest, füllt Leerstellen und verknüpft die Bilder einer Folge zu einem Zusammenhang [[staiger22 5–6]]\nComics als Texte\n– Comics erzählen ebenso wie Bilderbücher mit Bild und Text [[lpdlsa26 20]]\n– Solche Texte heißen auch visuell-erzählende Texte [[lpdlsa26 20]]\n– Sprechblasen und Panels sind Mittel des Comics, die auch Bilderbücher übernehmen [[staiger22 3–4]]\n– Dieselbe Geschichte lässt sich in verschiedenen Medien vergleichen, zum Beispiel als Buch und als Film [[kmkdp22 19]]",
   "lernvoraussetzungen": "Die Kinder kennen Bildergeschichten und können zu einem Bild erzählen. Das Ergänzen eines fehlenden Moments mit Begründung wird in der Stunde Schritt für Schritt angeleitet.",
   "lv": {
    "vw": [
@@ -336,6 +367,90 @@
    "Die Schülerinnen und Schüler können mit Hilfe von Einzelheiten aus den Bildern nachvollziehbar begründen, warum ihre Ergänzung zur Geschichte passt.",
    "Die Schülerinnen und Schüler können in einem eigenen Comic mit drei Feldern für ein anderes Kind verständlich eine Geschichte mit einer Lücke darstellen.",
    "Die Schülerinnen und Schüler können im Gespräch mit dem Nachbarkind aufmerksam eine Vermutung zum fehlenden Bild äußern."
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Anderes Ende, andere Mitte",
+   "min": 6,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Aufgaben bearbeiten",
+    "Think-Pair-Share"
+   ],
+   "tz": [
+    2,
+    4
+   ],
+   "lehrer": "Zeigt noch einmal Bild 1 vom Fußball: „Bild 1 bleibt. Ich will, dass in der Mitte ein Tor fällt. Was muss dann in Bild 3 zu sehen sein?“\nGibt jedem Paar ein leeres Blatt: „Malt ein neues Bild 3. Das Paar neben euch sagt, was dazwischen passiert ist.“",
+   "kinder": "Überlegen zu zweit und malen ein neues Bild 3, zum Beispiel den Ball im Tornetz und zwei hochgerissene Arme.\nLassen das Nachbarpaar raten und zeigen die Spur, die es verraten sollte.",
+   "medien": [
+    {
+     "typ": "blatt",
+     "ref": "b1"
+    },
+    {
+     "typ": "frei",
+     "name": "je Paar 1 leeres Blatt Papier"
+    }
+   ],
+   "kommentar": "Die Kinder drehen die Denkrichtung um: Das letzte Bild wird so gebaut, dass es eine bestimmte Mitte erzwingt. Lohnt sich, wenn die eigenen Rätsel früh fertig sind."
+  },
+  "dida": {
+   "exemplar": "Der Fußball, der zwischen zwei Bildern ins Fenster fliegt, steht für das Grundprinzip jeder Bildfolge: Das Entscheidende passiert oft in der Lücke, und der Leser baut es aus Spuren zusammen. Das gilt für Comics ebenso wie für Bildergeschichten und Anleitungen in Bildern.",
+   "gegenwart": "Zweitklässler blättern durch Comics, Bildergeschichten und Aufbauanleitungen und springen dabei von Bild zu Bild. Dass sie in diesem Sprung selbst etwas ergänzen, merken sie meist nicht. Ein geplatzter Ballon oder eine kaputte Scheibe sind Lagen, die sie sofort deuten können.",
+   "zukunft": "Wer Ergänzungen mit Spuren belegt, übt das Schlussfolgern, das später bei jedem Text zwischen den Zeilen nötig ist. Beim Schreiben eigener Geschichten hilft die Frage, was der Leser wissen muss und was er sich selbst denken kann.",
+   "struktur": "Bild 1 zeigt eine Absicht oder Bewegung, Bild 3 eine Folge. Das fehlende Bild muss beides verbinden. Je genauer die Spuren in Bild 3 sind, desto weniger Lösungen passen, und je offener sie sind, desto mehr Geschichten bleiben möglich.",
+   "zugang": "Die Lücke wird sichtbar gemacht: ein leeres, gestricheltes Feld. Es fordert zum Füllen heraus, und die Antwort lässt sich spielen, rufen und malen, bevor ein Wort geschrieben ist.",
+   "reduktion": "Ausgewählt ist allein die Lücke zwischen den Panels. Blasenformen, Tempozeichen und Leserichtung von Mangas bleiben weg. Drei Bilder statt einer ganzen Seite genügen, weil an ihnen Vorher, Dazwischen und Nachher vollständig vorkommen. Das Wort Lücke ersetzt Fachnamen für den Zwischenraum.",
+   "methodik": "Erst klärt die Klasse den Ballon gemeinsam, dann ergänzt jedes Kind allein, danach baut es selbst eine Lücke. Gemalt wird vor dem Schreiben, damit die Deutung nicht an der Rechtschreibung hängt. Ein fertiger Lückentext zur Geschichte läge näher, würde aber nur Wörter abfragen statt das Bildlesen.",
+   "diff": "Alle füllen dasselbe leere Feld und bauen ein Rätsel. Basis hat die Leitfrage zum Ball, Geräuschkarten und den Satzanfang „Ich sehe …“, Ideen dürfen von der Tafel kommen. Erweitert sucht eine zweite Lösung und baut eine mehrdeutige Lücke. Die Lehrkraft entscheidet nach drei Minuten: Wer nur Bild 1 abzeichnet, bekommt die Leitfrage.",
+   "schwierig": "Kinder malen in Feld 2 noch einmal Bild 1: Auf Bild 3 zeigen und fragen, was dazwischen kaputtgegangen ist. Kinder erfinden etwas, das nicht zu den Spuren passt: fragen, woran man das in Bild 3 sieht. Beim Rätsel verraten manche alles: ein Blatt Papier über Feld 2 legen lassen und nur Bild 1 und 3 zeigen."
+  },
+  "vorher": [
+   {
+    "t": "Beide Blätter für jedes Kind kopieren und die Geräuschkarten drucken",
+    "tage": 1
+   },
+   {
+    "t": "Dokumentenkamera prüfen und den unteren Teil des Blattes „Die Lücke im Comic“ abdecken",
+    "tage": 0
+   },
+   {
+    "t": "Tafel vorbereiten: Merksatz verdeckt, zwei Rätselideen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Geräuschkarten für die Tafel",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "KLIRR"
+     },
+     {
+      "v": "PENG"
+     },
+     {
+      "v": "PLATSCH"
+     },
+     {
+      "v": "KRACH"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Tafelbild und Lösungen",
+    "art": "text",
+    "text": "Zwischen den Bildern passiert etwas. Wir denken es uns dazu.\n\nSpuren beim Fußball: Fenster kaputt · Scherben · Ball · Schreckgesicht\nSpuren beim Ballon: Kaktus · Fetzen · leere Schnur · trauriges Gesicht\n\nIdeen für dein Rätsel: ein Eis und ein Hund · ein Turm aus Bechern\n\nErwartet beim Fußball: Der Ball fliegt in das Fenster (KLIRR).\nEin Bildfeld heißt Panel."
+   }
   ]
  },
  "blaetter": [
@@ -345,7 +460,8 @@
    "s": {
     "titel": "Was passiert dazwischen?",
     "groesse": 15,
-    "lin": "2"
+    "lin": "2",
+    "klasse": "2"
    },
    "bs": [
     {
@@ -398,7 +514,8 @@
    "s": {
     "titel": "Die Lücke im Comic",
     "groesse": 15,
-    "lin": "2"
+    "lin": "2",
+    "klasse": "2"
    },
    "bs": [
     {
@@ -447,5 +564,8 @@
    ]
   }
  ],
- "wenigBelege": true
+ "wenigBelege": true,
+ "quellenThemen": [
+  "deutsch/bilderbuch"
+ ]
 }

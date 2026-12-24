@@ -1,0 +1,592 @@
+{
+ "thema": "mathe/koerpernetze",
+ "titel": "Fünf Quadrate, kein Deckel: Welche Form wird zur Kiste?",
+ "kurz": "Die Kinder legen Formen aus fünf Quadraten, tippen, klappen und ordnen sie, bestimmen den Boden und bauen sich eine Kiste für Samen.",
+ "klasse": "2",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Ebene Figuren aus fünf Quadraten legen und durch Falten auf ihre Eigenschaft als Schachtelform untersuchen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "leitidee": "Raum und Form",
+   "quelle": {
+    "id": "th26-m-17",
+    "t": "ebene Figuren (Vierecke, Dreiecke, Kreise) herstellen (z. B. falten, ausschneiden, legen, spannen) und bzgl. ihrer Eigenschaften untersuchen"
+   }
+  },
+  "amk": [
+   "Mathematisch argumentieren",
+   "Mit mathematischen Objekten und Werkzeugen arbeiten"
+  ],
+  "kinderziel": "Heute finde ich heraus, welche Formen aus fünf Quadraten eine Kiste werden.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit fünf Pappquadraten und Klebestreifen",
+     "mass": "Kante an ganzer Kante",
+     "inhalt": "verschiedene Formen aus fünf Quadraten",
+     "op": "legen"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "I",
+    "pk": [
+     "Mit mathematischen Objekten und Werkzeugen arbeiten"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "vom T aus vier Quadraten durch Anlegen des fünften",
+     "erw": "frei und mit dem Ziel, möglichst viele Schachtelformen zu finden"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "durch Hochklappen",
+     "mass": "sorgfältig",
+     "inhalt": "bei jeder Form",
+     "op": "prüfen",
+     "nach": "ob eine offene Schachtel entsteht"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mathematisch argumentieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit dem Partnerkind Fläche für Fläche",
+     "erw": "nach einer Vorhersage, wo der Boden liegen wird"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an einer Form, die sich klappen lässt,",
+     "mass": "richtig",
+     "inhalt": "das Quadrat, das zum Boden wird,",
+     "op": "bestimmen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mathematisch darstellen"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "durch Anmalen nach dem Falten am Material",
+     "erw": "schon vor dem Falten mit einem Punkt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an einer Form, die nicht klappt,",
+     "mass": "mit dem Wort „übereinander“",
+     "inhalt": "",
+     "op": "erklären",
+     "nach": "warum keine Schachtel entsteht"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "pk": [
+     "Mathematisch kommunizieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "durch Zeigen der zwei Quadrate, die sich treffen",
+     "erw": "mit einem Vorschlag, welches Quadrat umziehen muss"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "beim Forschen zu zweit",
+     "mass": "fair abwechselnd",
+     "inhalt": "das Legen und das Vorhersagen",
+     "op": "übernehmen"
+    },
+    "th": [
+     "sozial"
+    ],
+    "ab": "I",
+    "pk": [
+     "Mathematisch kommunizieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit dem Rollenwechsel nach jeder Form",
+     "erw": "indem die Vorhersage des Partnerkindes erst geprüft und dann besprochen wird"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Eine Kiste für die Samen",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Vormachen",
+     "Think-Pair-Share"
+    ],
+    "tz": [
+     2,
+     4
+    ],
+    "lehrer": "Zeigt fünf Pappquadrate, mit Klebestreifen zu einer Reihe verbunden, und eine Handvoll Kürbiskerne: „Wir brauchen eine offene Kiste für unsere Samen. Wird aus dieser Reihe eine?“\nLässt erst allein überlegen, dann zu zweit flüstern.\nKlappt die Reihe langsam hoch und fragt: „Was passiert am Ende?“\nSchreibt an die Tafel: „Welche Formen aus 5 Quadraten werden eine Kiste?“",
+    "kinder": "Überlegen, tauschen sich aus und zeigen mit dem Daumen.\nSehen, dass sich die Reihe zum Ring schließt und ein Quadrat doppelt liegt.\nSagen: „Da liegen zwei übereinander, und unten ist ein Loch.“\nLesen die Frage mit.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "5 Pappquadrate zur Reihe geklebt"
+     },
+     {
+      "typ": "frei",
+      "name": "eine Handvoll Kürbiskerne"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Die Reihe sieht wie ein guter Plan aus und scheitert sichtbar. So entsteht die Frage aus dem Gegenstand und das Wort „übereinander“ wird gleich gebraucht."
+   },
+   {
+    "phase": "Forschen: Legen, tippen, klappen",
+    "min": 28,
+    "soz": [
+     "pa"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Erkunden"
+    ],
+    "tz": [
+     1,
+     2,
+     5
+    ],
+    "lehrer": "Legt an der Tafel zwei Quadrate vor: „Erlaubt ist nur ganze Kante an ganzer Kante. Ecke an Ecke zählt nicht.“\nMacht die Schritte vor: legen, kleben, tippen, klappen, auf den Formenzettel malen, anhängen.\nHängt zwei Plakate auf: „Wird eine Kiste“ und „Wird keine Kiste“.\nGeht herum und fragt: „Was hast du getippt? Welche Fläche trifft welche?“",
+    "kinder": "Legen Formen, verbinden sie mit Kreppband und tippen.\nKlappen hoch und vergleichen mit dem Tipp.\nMalen die Form in das Raster, schreiben ihre Namen darauf und hängen sie auf das passende Plakat.\nLösen ein Band und legen eine neue Form.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Paar 5 Pappquadrate (8 cm) und Kreppband"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Formenzettel"
+     },
+     {
+      "typ": "frei",
+      "name": "2 Plakate"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Forscherschritte"
+     }
+    ],
+    "kommentar": "Der Tipp vor dem Klappen zwingt zum Falten im Kopf. Das Aufzeichnen macht aus dem vergänglichen Klappen etwas, das man später vergleichen kann.",
+    "auftrag": [
+     "28 Minuten",
+     "Legt neue Formen aus 5 Quadraten, tippt und klappt.",
+     "Zu zweit, nach jeder Form wechseln",
+     "Forscherschritte, T-Form für den Start",
+     "Fertig, wenn ihr vier verschiedene Formen aufgehängt habt, dann sucht weiter.",
+     "Klappen: Liegt nichts übereinander?",
+     "Formen aus fünf Quadraten"
+    ],
+    "teile": [
+     {
+      "n": "Basis: Start mit dem T",
+      "t": "Legt vier Quadrate als T. Das fünfte wandert nacheinander an jede freie Kante. Jede neue Form tippen, klappen, aufmalen."
+     },
+     {
+      "n": "Erweitert: Formen jagen",
+      "t": "Sucht möglichst viele Schachtelformen ohne Start. Vor dem Klappen einen Punkt auf das Quadrat setzen, das Boden wird."
+     }
+    ]
+   },
+   {
+    "phase": "Forschertreffen an den Plakaten",
+    "min": 16,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Galeriegang",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     2,
+     4
+    ],
+    "lehrer": "Gibt 3 Minuten: „Schaut beide Plakate an. Findet zwei Zettel, die gleich sind, wenn man einen dreht.“\nLegt die Zettel aufeinander oder dreht sie am Fenster um und lässt prüfen.\nFragt: „Sucht auf dem rechten Plakat: Was haben viele dieser Formen gemeinsam?“\nZeigt an der Form mit vier Quadraten im Block, wie zwei übereinander landen.\nZählt: „So viele verschiedene Kistenformen haben wir gefunden.“",
+    "kinder": "Gehen an den Plakaten entlang und zeigen Paare.\nDrehen Zettel und sagen: „Das ist dieselbe.“\nSagen: „Wo vier Quadrate einen Block bilden, klappt es nie.“\nZählen die verschiedenen Formen mit.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "die 2 Plakate mit Formenzetteln"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Lösung: Schachtelformen"
+     }
+    ],
+    "kommentar": "Erst beim Vergleichen fällt auf, dass viele Zettel dieselbe Form zeigen. Die Blockregel entsteht aus den gesammelten Fehlversuchen."
+   },
+   {
+    "phase": "Wo ist der Boden?",
+    "min": 12,
+    "soz": [
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Selbstkontrolle"
+    ],
+    "tz": [
+     2,
+     3,
+     4
+    ],
+    "lehrer": "Verteilt das Blatt: „Erst im Kopf klappen. Dann darfst du nachlegen.“\nLiest die drei Aufgaben vor.\nLässt zur Kontrolle A und C aus Pappquadraten am Lehrertisch falten.",
+    "kinder": "Kreisen die Formen ein, die eine Kiste werden, und malen den Boden an.\nZeichnen eine eigene Form in das Karofeld.\nSchreiben oder sagen, warum B nicht klappt.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "5 Pappquadrate zum Prüfen je Paar"
+     }
+    ],
+    "kommentar": "Jetzt arbeitet jedes Kind allein am Bild. Das Material bleibt als Prüfung erreichbar, kommt aber erst nach dem eigenen Urteil.",
+    "auftrag": [
+     "12 Minuten",
+     "Kreise ein, was eine Kiste wird, und male den Boden an.",
+     "Allein",
+     "Pappquadrate zum Nachlegen",
+     "Fertig, wenn Aufgabe 1 bis 3 bearbeitet sind.",
+     "Nachfalten und mit dem Partnerkind vergleichen",
+     "Blatt „Unsere Schachtelformen“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Legt A bis D mit den Pappquadraten nach und klappt. Erst dann ankreuzen und den Boden anmalen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Entscheidet im Kopf und prüft nur eine Form am Material. Zeichnet zwei verschiedene eigene Formen."
+     }
+    ]
+   },
+   {
+    "phase": "Unsere Samenkiste entsteht",
+    "min": 16,
+    "soz": [
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Verteilt Tonkarton mit 5-cm-Raster: „Such dir eine Form vom linken Plakat aus. Male sie auf das Raster.“\nSagt: „Vor dem Schneiden vergleicht dein Partnerkind deine Zeichnung mit dem Zettel am Plakat.“ Geht herum und hilft dort, wo beide unsicher sind.\nZeigt: außen entlang schneiden, an den Linien knicken, Kanten von außen mit Kreppband kleben.\nGibt jedem Kind einige Kürbiskerne.",
+    "kinder": "Malen ihre Form, lassen das Partnerkind vergleichen und schneiden sie aus.\nKnicken, kleben und füllen die Kerne ein.\nSchreiben den Namen auf den Boden.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Kind 1 A4-Tonkarton mit 5-cm-Raster, Schere"
+     },
+     {
+      "typ": "frei",
+      "name": "Kreppband, Kürbiskerne"
+     }
+    ],
+    "kommentar": "Die eigene Kiste zeigt, dass die gefundene Form wirklich taugt. Geschnitten wird nur außen, damit die Quadrate zusammenbleiben."
+   },
+   {
+    "phase": "Reflexion: Reihe gegen Kiste",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Daumenprobe"
+    ],
+    "tz": [
+     2,
+     4
+    ],
+    "lehrer": "Zeigt noch einmal die Reihe vom Anfang: „Welches eine Quadrat muss umziehen, damit es eine Kiste wird?“ Lässt ein Kind probieren.\nFragt: „Woran habt ihr beim Tippen gemerkt, dass etwas übereinander landet?“\nDaumenprobe: „Ich kann vor dem Klappen den Boden zeigen.“",
+    "kinder": "Schieben das Endquadrat seitlich an und klappen zur Probe.\nAntworten: „Wenn vier in einer Reihe sind, muss das fünfte an die Seite.“\nZeigen mit dem Daumen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "die Reihe aus 5 Pappquadraten"
+     }
+    ],
+    "kommentar": "Die gescheiterte Reihe wird mit dem Gelernten repariert. Daran sehen die Kinder selbst, was sie jetzt können."
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Formenzettel",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 12,
+    "liste": [
+     {
+      "v": "Namen:",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200' width='200' height='200'%3E%3Cpath d='M0 0V200 M0 0H200' stroke='gray' stroke-width='1.5' fill='none'/%3E%3Cpath d='M40 0V200 M0 40H200' stroke='gray' stroke-width='1.5' fill='none'/%3E%3Cpath d='M80 0V200 M0 80H200' stroke='gray' stroke-width='1.5' fill='none'/%3E%3Cpath d='M120 0V200 M0 120H200' stroke='gray' stroke-width='1.5' fill='none'/%3E%3Cpath d='M160 0V200 M0 160H200' stroke='gray' stroke-width='1.5' fill='none'/%3E%3Cpath d='M200 0V200 M0 200H200' stroke='gray' stroke-width='1.5' fill='none'/%3E%3C/svg%3E",
+      "n": 8
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Forscherschritte",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "1 Legen: ganze Kante an ganze Kante",
+      "r": "",
+      "bild": "zeichen:bauen"
+     },
+     {
+      "v": "2 Tippen: Wird es eine Kiste?",
+      "r": "",
+      "bild": "zeichen:fragen"
+     },
+     {
+      "v": "3 Klappen und schauen",
+      "r": "",
+      "bild": "zeichen:schauen"
+     },
+     {
+      "v": "4 Aufmalen und aufhängen",
+      "r": "",
+      "bild": "zeichen:malen"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Welche Formen aus 5 Quadraten werden eine Kiste?\n\nLinks: Wird eine Kiste\nRechts: Wird keine Kiste\n\nDas Wort dafür: übereinander\n\nRegel nach dem Forschen:\nWenn vier Quadrate einen Block bilden, klappt es nicht."
+   },
+   {
+    "id": "k4",
+    "name": "Lösung: Schachtelformen",
+    "art": "text",
+    "text": "Aus 5 Quadraten gibt es 12 verschiedene Formen (gedreht und umgedreht gilt als gleich). 8 davon werden eine offene Kiste.\n\nKlappt (nach den Buchstaben, denen sie ähneln): F, L, N, T, W, X, Y, Z\nKlappt nicht: I (Reihe), P, U, V\n\nVom T aus vier Quadraten gibt es 8 freie Plätze für das fünfte:\n6 Plätze ergeben eine Kiste.\n2 Plätze ergeben einen Viererblock und klappen nicht (direkt unter dem linken und unter dem rechten Quadrat der Reihe)."
+   }
+  ],
+  "material": "Je Paar 5 Pappquadrate mit 8 cm Seitenlänge (60 Stück und 5 an der Tafel) und 1 Rolle Kreppband\n2 Plakate, Stifte, Klebestreifen zum Aufhängen\nJe Kind 1 A4-Tonkarton mit aufgedrucktem Raster aus 4 mal 5 Feldern zu 5 cm, Schere\nKürbiskerne zum Säen, etwa 10 je Kind\nDie Reihe aus 5 Pappquadraten für den Einstieg",
+  "vorher": [
+   {
+    "t": "65 Pappquadrate mit 8 cm schneiden und 5 davon zur Reihe kleben",
+    "tage": 3
+   },
+   {
+    "t": "Auf Tonkarton ein Raster aus 4 mal 5 Feldern zu 5 cm drucken oder zeichnen, 26 Blätter",
+    "tage": 2
+   },
+   {
+    "t": "Eine Probekiste falten und mit Kreppband kleben",
+    "tage": 2
+   },
+   {
+    "t": "Formenzettel und Forscherschritte drucken und schneiden",
+    "tage": 1
+   },
+   {
+    "t": "Zwei Plakate beschriften und das Blatt kopieren",
+    "tage": 1
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Deckel gesucht",
+   "min": 8,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Erkunden"
+   ],
+   "tz": [
+    2
+   ],
+   "lehrer": "Gibt jedem Paar ein sechstes Quadrat: „Eure Kiste soll einen Deckel bekommen. An welche Kanten darf er? Findet alle Stellen.“",
+   "kinder": "Falten eine Kiste, kleben das sechste Quadrat nacheinander an die oberen Kanten und klappen alles wieder flach.\nZählen: Es gibt vier Stellen.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "je Paar 1 sechstes Pappquadrat, Kreppband"
+    }
+   ],
+   "kommentar": "Für schnelle Paare nach dem Bauen. Aus der offenen Kiste wird der Würfel, ohne dass dafür etwas Neues gelernt werden muss."
+  },
+  "notizen": "Plan B\n– Zeit knapp: die Samenkiste in der nächsten Kunst- oder Freiarbeitsstunde bauen.\n– Kreppband hält nicht: Pappquadrate vorher mit Gewebeband verbinden, Kinder legen nur an.\nErwartete Ergebnisse\n– Meist werden L, T, Y und das Kreuz (X) schnell gefunden. Blatt: A und C klappen, B und D nicht.\nOrganisation\n– Plakate tief genug hängen. Paare, die eine Form doppelt aufhängen, nicht korrigieren, das klärt das Forschertreffen.\nSicherheit\n– Die Kerne sind zum Säen da und werden nicht in den Mund genommen.",
+  "sachanalyse": "Schachtelformen als Zwischenschritt\n– Schachtelnetze sind Formen aus fünf Quadraten, die sich zu einer offenen Schachtel falten lassen [[pkcinz 256–258]]\n– Man findet sie, indem man an Formen aus vier Quadraten ein fünftes ansetzt [[pkcinz 256–258]]\n– An jede Schachtel lässt sich ein sechstes Quadrat an vier Kanten ansetzen, so entstehen Würfelnetze [[pkcinz 256]]\nHandeln und Vorstellen\n– Vom Netz zum Körper gelangt man durch Zusammensetzen und Falten gleich großer Quadrate [[pkcinz 249]]\n– Aufgaben sollen Ebene und Raum verbinden und in beide Richtungen übersetzen lassen [[pkcinz 250]]\n– In Gedanken mit geometrischen Objekten zu handeln heißt Raumvorstellung [[pkcwnb 1]]\nSchwierigkeiten\n– Gedrehte und gespiegelte Formen halten Kinder oft für verschieden, das darf zunächst gelten [[pkcwnu1 5–6]]\n– Manche Kinder können ihr Falten im Kopf schwer in Worte fassen, Material und Zeichen helfen [[pkcwnu2 3]]",
+  "lernvoraussetzungen": "Die Kinder kennen das Quadrat und haben schon mit Papier gefaltet. Sie können mit Schere und Klebeband umgehen und zu zweit abwechselnd arbeiten. Kurze Sätze lesen sie selbst.",
+  "lv": {
+   "vw": [
+    {
+     "t": "ein Quadrat erkennbar legen und zeichnen",
+     "kb": "methode",
+     "tz": [
+      1,
+      3
+     ]
+    },
+    {
+     "t": "eine Vermutung äußern und danach prüfen",
+     "kb": "selbst",
+     "tz": [
+      2,
+      5
+     ]
+    },
+    {
+     "t": "die Wörter Kante, Fläche, Boden verstehen",
+     "kb": "sach",
+     "tz": [
+      3,
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Fünf Quadrate reichen immer, egal wie sie liegen."
+    },
+    {
+     "t": "Eine gedrehte Form ist eine neue Form."
+    }
+   ],
+   "kons": [
+    {
+     "t": "T-Form als Startpunkt und Nachlegen am Blatt",
+     "art": "diff"
+    },
+    {
+     "t": "Bodenpunkt vor dem Klappen und freie Suche",
+     "art": "diff"
+    },
+    {
+     "t": "Wörter Kante, Boden, übereinander an der Tafel mit Geste",
+     "art": "sprache"
+    },
+    {
+     "t": "feste Pappquadrate mit 8 cm, damit kleine Hände sie klappen können",
+     "art": "material"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "dida": {
+   "exemplar": "Die offene Kiste zeigt an fünf Flächen das, worum es bei allen Netzen geht: Nicht die Zahl der Teile entscheidet, sondern wie sie zusammenhängen. Fünf Quadrate sind wenig genug, um alle Lagen auszuprobieren.",
+   "gegenwart": "Kinder falten Faltschachteln auf und wickeln Geschenke ein. Eine Kiste für die eigenen Samen ist ein Ding, das sie danach wirklich benutzen und an dem sie die gefundene Form wiedersehen.",
+   "zukunft": "In Klasse 4 werden Netze von Würfel und Quader hergestellt und geprüft. Wer die Kiste falten kann, muss dann nur noch den Deckel suchen. Das Vorhersagen vor dem Klappen ist der Anfang des Faltens im Kopf.",
+   "struktur": "Jede Seite einer Kiste hat einen festen Platz. Zwei Quadrate, die beim Klappen denselben Platz bekommen, lassen eine andere Stelle leer. Daran hängen die Regeln: Ein Block aus vier Quadraten klappt nie, eine lange Reihe auch nicht.",
+   "zugang": "Die Reihe aus fünf Quadraten sieht brauchbar aus und versagt vor den Augen der Klasse. Danach lässt sich jede eigene Form in Sekunden prüfen, die Sache antwortet selbst.",
+   "reduktion": "Es geht um offene Kisten aus gleich großen Quadraten. Würfelnetze, Quader, Klebelaschen und das Wort Netz bleiben weg. Gleich heißt für die Kinder: passt nach Drehen oder Umdrehen genau aufeinander.",
+   "methodik": "Gelegt wird mit losen Quadraten und Kreppband, weil man damit in Sekunden umbauen kann. Vorgedruckte Formen zum Ausschneiden würden viel Zeit kosten und das Erfinden nehmen. Erst nach Forschen und Plakatvergleich kommt das Blatt, die Bastelkiste steht am Ende als Anwendung.",
+   "diff": "Alle legen, tippen und prüfen. Basis beginnt mit dem T und hat damit acht klare Versuche, von denen sechs gelingen. Erweitert sucht frei und sagt den Boden voraus. Die Lehrkraft bietet das T an, wenn ein Paar nach drei Minuten noch keine klappende Form hat.",
+   "schwierig": "Quadrate berühren sich nur an der Ecke oder versetzt: Kante mit dem Finger ganz entlangfahren lassen. Beim Klappen wechselt der Boden mitten im Falten: ein Quadrat festhalten, das liegen bleibt. Streit, ob zwei Zettel gleich sind: aufeinanderlegen und gegen das Fenster halten."
+  },
+  "ziele": [
+   "Der Schüler kann mit fünf Pappquadraten und Klebestreifen Kante an ganzer Kante verschiedene Formen aus fünf Quadraten legen.",
+   "Der Schüler kann durch Hochklappen sorgfältig bei jeder Form prüfen, ob eine offene Schachtel entsteht.",
+   "Der Schüler kann an einer Form, die sich klappen lässt, richtig das Quadrat, das zum Boden wird, bestimmen.",
+   "Der Schüler kann an einer Form, die nicht klappt, mit dem Wort „übereinander“ erklären, warum keine Schachtel entsteht.",
+   "Der Schüler kann beim Forschen zu zweit fair abwechselnd das Legen und das Vorhersagen übernehmen."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Unsere Schachtelformen",
+   "s": {
+    "titel": "Unsere Schachtelformen",
+    "klasse": "2",
+    "lin": "2",
+    "groesse": 15
+   },
+   "bs": [
+    {
+     "anw": "Welche Formen werden eine Kiste? Kreise den Buchstaben ein. Male bei diesen Formen den Boden an.",
+     "loesung": "A und C werden eine Kiste. Boden bei A: das Quadrat rechts unten. Boden bei C: das Quadrat in der Mitte.",
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "src": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 200' width='600' height='200'%3E%3Ctext x='10' y='22' font-size='24' font-family='sans-serif'%3EA%3C/text%3E%3Crect x='10' y='34' width='40' height='40' fill='none' stroke='black' stroke-width='2'/%3E%3Crect x='10' y='74' width='40' height='40' fill='none' stroke='black' stroke-width='2'/%3E%3Crect x='10' y='114' width='40' height='40' fill='none' stroke='black' stroke-width='2'/%3E%3Crect x='10' y='154' width='40' height='40' fill='none' stroke='black' stroke-width='2'/%3E%3Crect x='50' y='154' width='40' height='40' fill='none' stroke='black' stroke-width='2'/%3E%3Ctext x='160' y='22' font-size='24' font-family='sans-serif'%3EB%3C/text%3E%3Crect x='160' y='34' width='40' height='40' fill='none' stroke='black' stroke-width='2'/%3E%3Crect x='200' y='34' width='40' height='40' fill='none' stroke='black' stroke-width='2'/%3E%3Crect x='160' y='74' width='40' height='40' fill='none' stroke='black' stroke-width='2'/%3E%3Crect x='200' y='74' width='40' height='40' fill='none' stroke='black' stroke-width='2'/%3E%3Crect x='160' y='114' width='40' height='40' fill='none' stroke='black' stroke-width='2'/%3E%3Ctext x='300' y='22' font-size='24' font-family='sans-serif'%3EC%3C/text%3E%3Crect x='340' y='34' width='40' height='40' fill='none' stroke='black' stroke-width='2'/%3E%3Crect x='300' y='74' width='40' height='40' fill='none' stroke='black' stroke-width='2'/%3E%3Crect x='340' y='74' width='40' height='40' fill='none' stroke='black' stroke-width='2'/%3E%3Crect x='380' y='74' width='40' height='40' fill='none' stroke='black' stroke-width='2'/%3E%3Crect x='340' y='114' width='40' height='40' fill='none' stroke='black' stroke-width='2'/%3E%3Ctext x='460' y='22' font-size='24' font-family='sans-serif'%3ED%3C/text%3E%3Crect x='460' y='34' width='40' height='40' fill='none' stroke='black' stroke-width='2'/%3E%3Crect x='540' y='34' width='40' height='40' fill='none' stroke='black' stroke-width='2'/%3E%3Crect x='460' y='74' width='40' height='40' fill='none' stroke='black' stroke-width='2'/%3E%3Crect x='500' y='74' width='40' height='40' fill='none' stroke='black' stroke-width='2'/%3E%3Crect x='540' y='74' width='40' height='40' fill='none' stroke='black' stroke-width='2'/%3E%3C/svg%3E",
+     "ratio": 0.3333,
+     "breite": 90,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "typ": "bild"
+    },
+    {
+     "anw": "Zeichne eine eigene Form, die eine Kiste wird. Male den Boden an. Ein Quadrat ist 2 Kästchen breit.",
+     "loesung": "zum Beispiel vier Quadrate in einer Reihe und eines an der Seite",
+     "niveau": 0,
+     "z": 9,
+     "lin": "k5",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Warum wird aus B keine Kiste?",
+     "loesung": "Beim Klappen liegen zwei Quadrate übereinander.",
+     "niveau": 0,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

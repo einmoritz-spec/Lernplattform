@@ -131,12 +131,22 @@
     "tz": [
      1
     ],
-    "lehrer": "Hängt 16 große Karten in zwei Reihen zu je 8 auf: klatsch, klatsch, stampf, dreh, viermal hintereinander. Zeigt wortlos auf die erste.\nTippt die Karten im langsamen Takt an, alle tanzen.\nFragt: „16 Karten zum Aufschreiben. Was fällt euch beim Tanzen auf?“\nLässt ein Kind die Stellen einrahmen, an denen es wieder von vorn beginnt.",
-    "kinder": "Lesen die Karten und tanzen mit (dreh: Vierteldrehung nach rechts).\nAntworten: „Es kommt immer dasselbe.“ „Klatsch, klatsch, stampf, dreh, und das viermal.“\nEin Kind zieht vier Rahmen mit Kreide, die anderen prüfen durch Mitzählen.",
+    "lehrer": "Zeigt die vier Bewegungen kurz vor, bei „dreh“ eine Vierteldrehung nach rechts.\nHängt 16 Karten in zwei Reihen zu je 8 auf: klatsch, klatsch, stampf, dreh, viermal hintereinander. Zeigt wortlos auf die erste.\nTippt die Karten im langsamen Takt an, alle tanzen.\nFragt: „16 Karten zum Aufschreiben. Was fällt euch beim Tanzen auf?“\nLässt ein Kind die Stellen einrahmen, an denen es wieder von vorn beginnt.",
+    "kinder": "Machen die vier Bewegungen nach.\nLesen die Karten und tanzen mit.\nAntworten: „Es kommt immer dasselbe.“ „Klatsch, klatsch, stampf, dreh, und das viermal.“\nEin Kind zieht vier Rahmen mit Kreide, die anderen prüfen durch Mitzählen.",
     "medien": [
      {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "16 Karten für das lange Programm"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Befehle"
+     },
+     {
       "typ": "frei",
-      "name": "16 große Befehlskarten, Kreide, freie Fläche"
+      "name": "Kreide, freie Fläche"
      }
     ],
     "kommentar": "Der lange Tanz wird am eigenen Körper als mühsam und regelmäßig erlebt. Die Reihen zu je acht verraten die Vierergruppe nicht sofort, die Kinder müssen sie selbst finden."
@@ -160,8 +170,9 @@
     "kinder": "Tanzen das kurze Programm und zählen die Durchgänge an den Fingern mit.\nStellen fest: „Es ist genau derselbe Tanz.“\nAntworten: „Oben vier Karten, in der Schleife nur eine.“\nNennen die Rechnung und zählen die Karten: 4 Bewegungen und 1 Schleife statt 16.",
     "medien": [
      {
-      "typ": "frei",
-      "name": "Schleifenkarte „Wiederhole 4-mal“, Karte „Ende“, 4 neue Karten für die Viererfolge, 5 Karten „hüpf“"
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Schleifenkarte, Ende, 4 neue Karten, hüpf-Karten"
      }
     ],
     "kommentar": "Erst das Tanzen beweist, dass kurzes und langes Programm gleich sind. Der Tausch von stampf gegen hüpf zeigt den zweiten Nutzen der Schleife: Man ändert an einer Stelle."
@@ -181,12 +192,32 @@
      2,
      3
     ],
-    "lehrer": "Gibt je Gruppe einen Umschlag und nennt die Regeln: höchstens 6 Karten, eine Schleife zählt als eine Karte, Zahlen nur 2, 3 oder 4, höchstens 40 Bewegungen.\n„Schafft möglichst viele Bewegungen. Schreibt die Zahl verdeckt auf den Zettel, bevor ihr tanzt.“\nGibt Basisgruppen Wäscheklammern, Erweitertgruppen die zweite Schleife mit dem Auftrag „Schleife in der Schleife“.\nFragt: „Was passiert, wenn du diese Karte in die Schleife schiebst?“",
-    "kinder": "Legen das Programm von oben nach unten und verteilen die Rollen: vorlesen, tanzen, zählen.\nProbieren aus, dass eine Karte in der Schleife öfter zählt als eine außerhalb.\nBasis: hängen nach jedem Durchgang eine Klammer um und hören bei der genannten Zahl auf.\nRechnen, zum Beispiel 4 mal 5 = 20, und schreiben die Zahl auf. Wer fertig ist, baut mit gleich vielen Karten ein zweites Programm mit anderer Anzahl.",
+    "lehrer": "Gibt je Gruppe einen Umschlag und nennt die Regeln: höchstens 6 Karten, eine Schleife zählt als eine Karte, Zahlen nur 2, 3 oder 4, höchstens 40 Bewegungen.\n„Schafft möglichst viele Bewegungen. Schreibt die Zahl verdeckt auf den Zettel, bevor ihr tanzt.“\nFragt: „Was passiert, wenn du diese Karte in die Schleife schiebst?“",
+    "kinder": "Legen das Programm von oben nach unten und verteilen die Rollen: vorlesen, tanzen, zählen.\nProbieren aus, dass eine Karte in der Schleife öfter zählt als eine außerhalb.\nRechnen, zum Beispiel 4 mal 5 = 20, und schreiben die Zahl auf. Wer fertig ist, baut mit gleich vielen Karten ein zweites Programm mit anderer Anzahl.",
     "medien": [
      {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Gruppenkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Gruppenkarten Basis"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Zusatzkarten Erweitert"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Regeln"
+     },
+     {
       "typ": "frei",
-      "name": "6 Umschläge mit Karten, Wäscheklammern, Zettel"
+      "name": "Wäscheklammern, Zettel"
      },
      {
       "typ": "werkz",
@@ -199,10 +230,24 @@
      "12 Minuten",
      "Baut mit höchstens 6 Karten ein Tanzprogramm mit möglichst vielen Bewegungen.",
      "Vierergruppe mit Rollen",
-     "Tafelbild, Wäscheklammern",
+     "Befehle an der Tafel, Wäscheklammern",
      "Fertig, wenn das Programm liegt, die Zahl notiert ist und ihr es einmal getanzt habt.",
      "Zählt beim Tanzen mit und vergleicht mit eurer Zahl.",
      "Tanzprogramm"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Zwei Gruppen mit Basiskarten: eine Schleife um zwei oder drei Bildkarten. Nach jedem Durchgang eine Wäscheklammer vom linken an den rechten Ärmel hängen."
+     },
+     {
+      "n": "Alle anderen",
+      "t": "Zwei Gruppen mit Gruppenkarten: eine Schleife, so viele Bewegungen wie möglich. Die Zahl vorher ausrechnen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Zwei Gruppen mit Zusatzkarten: eine Schleife in der Schleife, höchstens 40 Bewegungen, vorher berechnen."
+     }
     ]
    },
    {
@@ -225,7 +270,7 @@
     "medien": [
      {
       "typ": "frei",
-      "name": "Tamburin oder Musik mit gleichmäßigem Takt"
+      "name": "Tamburin oder Musik"
      },
      {
       "typ": "werkz",
@@ -233,7 +278,7 @@
       "name": "Timer"
      }
     ],
-    "kommentar": "Nur die Karten sprechen: So zeigt sich, ob das Programm eindeutig ist. Jedes Paar arbeitet gleichzeitig, niemand schaut lange nur zu.",
+    "kommentar": "Weil die Erfinder schweigen, zeigt sich, ob allein die Karten den Tanz festlegen. Die vorhergesagte Anzahl macht jede Abweichung beim Zählen sofort bemerkbar.",
     "auftrag": [
      "8 Minuten",
      "Tanzt das Programm der Nachbargruppe und prüft die Anzahl.",
@@ -264,15 +309,20 @@
     "kinder": "Antworten: „Gleich, 3 mal 2 sind 6 Bewegungen.“\nNennen zum Beispiel das Austeilen: Für jeden Tisch ein Blatt hinlegen.\nSchreiben Merksatz, Programm und Rechnung ab.\nZeigen ihren Daumen.",
     "medien": [
      {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Tafelbild"
+     },
+     {
       "typ": "frei",
-      "name": "Tafel, Hefte"
+      "name": "Hefte"
      }
     ],
     "kommentar": "Der Vergleich prüft die Einsicht ohne Bewegung. Die Alltagsrituale zeigen, dass Schleifen nicht nur beim Tanzen vorkommen."
    }
   ],
-  "material": "Tafel: 16 große Karten (8-mal „klatsch“, 4-mal „stampf“, 4-mal „dreh“) für das lange Programm, noch einmal 2-mal „klatsch“, 1-mal „stampf“, 1-mal „dreh“ für das kurze, 5-mal „hüpf“, 1 Schleifenkarte „Wiederhole 4-mal“, 1 Karte „Ende“. Auf jeder Karte Wort und Bild\nJe Gruppe (6 Umschläge): je 3 Karten „klatsch“, „stampf“, „hüpf“, „dreh“ (Wort und Bild), 1 Schleifenkarte „Wiederhole ___ mal“ mit Karte „Ende“, Zahlenkärtchen 2, 3, 4, 1 Zettel „Unser Tanz hat ___ Bewegungen“\nBasis (2 Gruppen): nur je 2 Karten von „klatsch“, „stampf“, „hüpf“ und 4 Wäscheklammern zum Umhängen\nErweitert (2 Gruppen): zweite Schleifenkarte mit zweiter Karte „Ende“, zweiter Satz Zahlenkärtchen, Auftragskarte „Baut eine Schleife in die Schleife. Rechnet vorher.“\nTamburin oder eigene Musik mit gleichmäßigem, langsamem Takt, Kreide, je Kind Heft und Stift, freie Fläche",
-  "notizen": "Didaktischer Schwerpunkt\n– Eine Schleife fasst wiederholte Anweisungen zusammen: Das Programm wird kurz und lässt sich an einer Stelle ändern.\n– Kein Raster, kein Roboter, keine Fehlersuche mit versteckten Fehlern. Die Kinder führen selbst aus.\nBefehle (vorher gemeinsam zeigen)\n– klatsch: einmal in die Hände. stampf: einmal mit einem Fuß. hüpf: einmal auf der Stelle. dreh: Vierteldrehung nach rechts.\n– Alles zwischen „Wiederhole … mal“ und „Ende“ wird so oft getanzt, wie die Zahl sagt. Gezählt werden Bewegungen, nicht Karten.\nZählregel für die Werkstatt\n– Jede Bewegungskarte zählt 1. Eine Schleife (Anfang, Zahl, Ende) zählt zusammen 1. Höchstens 6.\nZum Nachrechnen\n– Basis (1 Schleife, bis 3 Bewegungen darin): in der Schleife höchstens 4 mal 3 = 12, mit zwei Karten außerhalb bis 14.\n– Eine Schleife: höchstens 4 mal 5 = 20.\n– Schleife in Schleife, höchstens 40: zum Beispiel außen 4, darin eine Schleife 3 mal mit 3 Karten und danach 1 Karte: 4 mal 10 = 40. Außen 4 mal innen 4 mal 3 Karten wären 48 und damit zu viel.\nTafelbild\n– Links das lange Programm (16 Karten), rechts: Wiederhole 4-mal / klatsch / klatsch / stampf / dreh / Ende\n– 4 mal 4 = 16 Bewegungen\n– Merksatz: Was sich wiederholt, schreibe ich nur einmal in eine Schleife.\nDifferenzierung\n– Basis: eine Schleife, zwei bis drei Bildkarten, Wäscheklammern: nach jedem Durchgang eine vom linken an den rechten Ärmel hängen.\n– Erweitert: zwei Schleifen ineinander, Anzahl vorher berechnen, höchstens 40.\n– Wer nicht hüpfen oder stampfen kann, ersetzt die Bewegung für die ganze Gruppe durch eine Armbewegung. Vorlesen und Zählen sind Rollen im Wechsel, jedes Kind legt Karten.\nSicherheit\n– Tische und Taschen aus der Tanzfläche räumen, Armlänge Abstand, keine rutschigen Socken. Beim Drehen auf der Stelle bleiben.\nWenn die Zeit knapp wird\n– In der Aufführung tanzt jeweils nur ein Programm je Gruppenpaar. Der Hefteintrag besteht nur aus Merksatz und Rechnung.",
+  "material": "6 Umschläge mit Gruppenkarten, 2 Umschläge mit Zusatzkarten\n6 Zettel „Unser Tanz hat ___ Bewegungen“, 8 Wäscheklammern (4 je Basisgruppe)\nTamburin oder Musik mit langsamem Takt, Kreide\nJe Kind Heft und Stift",
+  "notizen": "Plan B\n– Zeit knapp: In der Aufführung tanzt je Gruppenpaar nur ein Programm. Der Hefteintrag besteht aus Merksatz und Rechnung.\n– Zu laut: Stampfen durch Tippen mit der Fußspitze ersetzen.\nErwartete Ergebnisse\n– Basis höchstens 14 (4 mal 3 und 2 Karten außen). Eine Schleife höchstens 20 (4 mal 5).\n– Verschachtelt zum Beispiel 4 mal (3 mal 3 und 1) = 40. 4 mal 4 mal 3 wären 48 und damit zu viel.\nSicherheit\n– Tische und Taschen aus der Tanzfläche räumen, Armlänge Abstand, keine rutschigen Socken. Beim Drehen auf der Stelle bleiben.\nOrganisation\n– Wer nicht hüpfen oder stampfen kann: Die ganze Gruppe ersetzt die Bewegung durch eine Armbewegung.\n– Vorlesen, Tanzen und Zählen wechseln, jedes Kind legt Karten.",
   "sachanalyse": "Schleife und Block\n– Mehrere Anweisungen nacheinander bilden einen Block [[pkedform 5]]\n– Schleifen führen Anweisungen oder Blöcke mehrfach hintereinander aus [[pkedform 5]]\n– Für eine Schleife muss man die sich wiederholende Folge finden und sie genau als Block aufschreiben [[pkedformkv pkedformkv:1]]\n– Codes lassen sich durch Schleifen vereinfachen oder Schleifen verschachteln, das differenziert auf natürliche Weise [[pkedform 7–8]]\nLernhürden\n– Programmieren mit Blöcken setzt voraus, dass ein Muster als wiederkehrende Folge verstanden ist [[pkedform 8]]\n– Die häufigen Wechsel zwischen Bild, Zeichen und Sprache fordern besonders am Anfang [[pkedform 8]]\n– Ein Wortspeicher kann Begriffe wie Sequenz, Anweisung, Block und Schleife sichern [[pkedform 8]]\nZugang\n– Viele tägliche Rituale lassen sich mit Anweisungen, Blöcken und Schleifen darstellen [[pkedform 7]]\n– Bis Ende Klasse 4 sollen Kinder Algorithmen entwerfen, umsetzen und gewissenhaft testen [[giprim]]",
   "lernvoraussetzungen": "Die Kinder setzen einfache Klatsch- und Bewegungsfolgen fort und rechnen Aufgaben des Einmaleins sicher. Befehle in fester Reihenfolge auszuführen kennen sie aus Spielen, die Schreibweise mit Schleife ist neu.",
   "lv": {
@@ -338,7 +388,256 @@
    "Der Schüler kann mit Befehlskarten in der Gruppe mit höchstens sechs Karten ein Tanzprogramm mit Schleife entwickeln.",
    "Der Schüler kann vor dem Tanzen mit einer Rechnung die Anzahl der Bewegungen bestimmen.",
    "Der Schüler kann beim Nachtanzen eines fremden Programms streng nach den Karten Abweichungen durch Ändern des Programms beheben."
-  ]
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Tafelkarten für beide Programme",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "klatsch",
+      "r": "",
+      "bild": "zeichen:klatschen",
+      "n": 10
+     },
+     {
+      "v": "stampf",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><g fill='none' stroke='%231e2633' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M26 8v26c0 6-8 8-12 10v6h30v-8l-6-6V8M8 58h48M50 40l8-4M50 48h9'/></g></svg>",
+      "n": 5
+     },
+     {
+      "v": "dreh",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><g fill='none' stroke='%231e2633' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'><path d='M50 32a18 18 0 1 1-8-15M42 6v12H30'/></g></svg>",
+      "n": 5
+     },
+     {
+      "v": "hüpf",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><g fill='none' stroke='%231e2633' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='32' cy='10' r='6'/><path d='M32 16v20M32 22L18 12M32 22l14-10M32 36l-10 8 4 6M32 36l10 8-4 6M16 60h32'/></g></svg>",
+      "n": 5
+     },
+     {
+      "v": "Wiederhole 4‑mal",
+      "r": "",
+      "bild": "zeichen:pfeil"
+     },
+     {
+      "v": "Ende",
+      "r": "",
+      "bild": "zeichen:nein"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Gruppenkarten",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 4,
+    "liste": [
+     {
+      "v": "klatsch",
+      "r": "",
+      "bild": "zeichen:klatschen",
+      "n": 3
+     },
+     {
+      "v": "stampf",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><g fill='none' stroke='%231e2633' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M26 8v26c0 6-8 8-12 10v6h30v-8l-6-6V8M8 58h48M50 40l8-4M50 48h9'/></g></svg>",
+      "n": 3
+     },
+     {
+      "v": "hüpf",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><g fill='none' stroke='%231e2633' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='32' cy='10' r='6'/><path d='M32 16v20M32 22L18 12M32 22l14-10M32 36l-10 8 4 6M32 36l10 8-4 6M16 60h32'/></g></svg>",
+      "n": 3
+     },
+     {
+      "v": "dreh",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><g fill='none' stroke='%231e2633' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'><path d='M50 32a18 18 0 1 1-8-15M42 6v12H30'/></g></svg>",
+      "n": 3
+     },
+     {
+      "v": "Wiederhole __ mal",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Ende",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "2",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "3",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "4",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Gruppenkarten Basis",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "basis",
+    "saetze": 2,
+    "liste": [
+     {
+      "v": "klatsch",
+      "r": "",
+      "bild": "zeichen:klatschen",
+      "n": 2
+     },
+     {
+      "v": "stampf",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><g fill='none' stroke='%231e2633' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M26 8v26c0 6-8 8-12 10v6h30v-8l-6-6V8M8 58h48M50 40l8-4M50 48h9'/></g></svg>",
+      "n": 2
+     },
+     {
+      "v": "hüpf",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><g fill='none' stroke='%231e2633' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='32' cy='10' r='6'/><path d='M32 16v20M32 22L18 12M32 22l14-10M32 36l-10 8 4 6M32 36l10 8-4 6M16 60h32'/></g></svg>",
+      "n": 2
+     },
+     {
+      "v": "Wiederhole __ mal",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Ende",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "2",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "3",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "4",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Zusatzkarten Erweitert",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "erw",
+    "saetze": 2,
+    "liste": [
+     {
+      "v": "Wiederhole __ mal",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Ende",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "2",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "3",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "4",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k5",
+    "name": "Tafelbild und Befehle",
+    "art": "text",
+    "text": "Befehle\nklatsch: einmal in die Hände\nstampf: einmal mit einem Fuß\nhüpf: einmal auf der Stelle\ndreh: Vierteldrehung nach rechts\n\nRegeln der Werkstatt\nHöchstens 6 Karten. Eine Schleife (Anfang, Zahl, Ende) zählt als 1 Karte.\nZahlen nur 2, 3 oder 4. Höchstens 40 Bewegungen.\nAuftrag Erweitert: Baut eine Schleife in die Schleife. Rechnet vorher.\n\nTafelbild\nlanges Programm (16 Karten)        Wiederhole 4-mal\n                                                        klatsch\n                                                        klatsch\n                                                        stampf\n                                                        dreh\n                                                   Ende\n4 mal 4 = 16 Bewegungen\nMerksatz: Was sich wiederholt, schreibe ich nur einmal in eine Schleife."
+   }
+  ],
+  "vorher": [
+   {
+    "t": "Tafelkarten und Gruppenkarten drucken und schneiden, in 6 Umschläge sortieren (4 normal, 2 Basis), die Zusatzkarten in 2 kleine Umschläge",
+    "tage": 1
+   },
+   {
+    "t": "24 Wäscheklammern und 6 Zettel „Unser Tanz hat ___ Bewegungen“ bereitlegen",
+    "tage": 1
+   },
+   {
+    "t": "Tanzfläche frei räumen",
+    "tage": 0
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Zwei Programme, ein Tanz",
+   "min": 5,
+   "soz": [
+    "pa",
+    "kl"
+   ],
+   "ort": "Sitzkreis",
+   "methoden": [
+    "Think-Pair-Share"
+   ],
+   "tz": [
+    1,
+    3
+   ],
+   "lehrer": "Schreibt an: „Wiederhole 2-mal: klatsch, hüpf, klatsch, hüpf, Ende“ und „Wiederhole 4-mal: klatsch, hüpf, Ende“.\nFragt: „Tanzen wir dasselbe? Rechnet. Findet ein drittes Programm für diesen Tanz.“",
+   "kinder": "Rechnen 2 mal 4 = 8 und 4 mal 2 = 8.\nNennen als drittes Programm die acht Karten ohne Schleife oder eine Schleife in der Schleife: 2 mal (2 mal klatsch, hüpf).\nSagen, welches das kürzeste ist.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "Tafel, Heft"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn Tausch und Aufführung schnell liefen. Die Kinder sehen, dass zu einem Tanz mehrere Programme passen und die längste Wiederholfolge nicht die kürzeste Schreibweise ergibt."
+  },
+  "dida": {
+   "exemplar": "Der Tanz aus 16 Karten steht für jede Anweisung, in der sich ein Teil wiederholt. Die Schleife beschreibt diesen Teil einmal und sagt, wie oft er gilt. Damit lernen die Kinder das Verkürzen eines Programms an einer Folge, die sie mit dem Körper nachprüfen können.",
+   "gegenwart": "Viertklässler kennen Klatschspiele und Tanzschritte, die immer von vorn beginnen, und Ansagen wie „noch dreimal“. Sie benutzen Wiederholungen also schon mündlich. Neu ist, sie so aufzuschreiben, dass eine andere Gruppe ohne Erklärung richtig tanzt.",
+   "zukunft": "Die Schleife in der Schleife bereitet das Programmieren mit Blöcken vor. Das Berechnen der Bewegungen als Durchgänge mal Länge ist dieselbe Struktur wie beim Vervielfachen und später beim Rechnen mit Klammern.",
+   "struktur": "Die Zahl aller Bewegungen hängt von zwei Größen ab: der Zahl der Durchgänge und der Zahl der Karten im Inneren. Karten außerhalb der Schleife zählen nur einmal. Eine Änderung im Inneren wirkt in jedem Durchgang, eine Änderung außen nur einmal.",
+   "zugang": "Das lange Programm wird zuerst getanzt, dabei wird die Wiederholung als Gefühl von „schon wieder“ spürbar. Erst dann rahmen die Kinder die gleichen Stellen ein. Die Grenze von 6 Karten macht später aus der Schleife ein Werkzeug, das man wirklich braucht.",
+   "reduktion": "Vier Bewegungen, Zahlen von 2 bis 4 und höchstens 40 Bewegungen. Bedingungen wie „wenn“ fehlen, ebenso gleichzeitige Abläufe. Dass „Ende“ die Schleife schließt, ist eine vereinbarte Schreibweise; Programmierumgebungen zeigen dasselbe durch eine Klammer um die Blöcke.",
+   "methodik": "Die Schleifenkarte wird erst eingeführt, nachdem der lange Tanz getanzt ist, sonst löst sie kein Problem. Karten statt Schrift erlauben, Anweisungen zu verschieben und die Wirkung sofort zu tanzen. Der Tausch mit der Nachbargruppe prüft das Programm an Lesern, die nicht wissen, was gemeint war.",
+   "diff": "Alle tanzen, bauen und prüfen. Basis legt wenige Bildkarten in eine Schleife und zählt mit Klammern. Die mittleren Gruppen rechnen Durchgänge mal Karten. Erweitert verschachtelt zwei Schleifen und rechnet vorher. Die Lehrkraft teilt die Umschläge danach zu, wer in der Erarbeitung die 16 sicher als 4 mal 4 erklärt.",
+   "schwierig": "Die Schleife wird nur auf die erste Karte darunter bezogen: Die Gruppe legt alle inneren Karten eingerückt und zeigt von „Wiederhole“ bis „Ende“. Die Zahl an der Schleife wird für die Zahl aller Bewegungen gehalten: einmal durchtanzen, zählen, dann malnehmen. Beim Drehen geht der Takt verloren: langsamer schlagen."
+  }
  },
  "blaetter": []
 }

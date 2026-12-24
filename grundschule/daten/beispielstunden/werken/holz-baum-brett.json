@@ -14,7 +14,7 @@
    ],
    "quelle": {
     "id": "th26-we-8",
-    "t": "die Eigenschaften von Vollholz (Hart-/Weichholz)"
+    "t": "die Eigenschaften von Vollholz (Hart-/Weichholz) und dem Holzwerkstoff Sperrholz kennenlernen und unterscheiden"
    }
   },
   "kinderziel": "Heute finde ich heraus, welches Holz hart und welches weich ist.",
@@ -59,8 +59,8 @@
     "daw": "ausfuehren",
     "diff": {
      "an": true,
-     "basis": "mit Nagelhalter und angesagtem Ablauf durch ein Partnerkind",
-     "erw": "mit einer vierten Holzart oder einem Stück Sperrholz"
+     "basis": "mit einem Partnerkind, das jeden Schritt von den Ablaufkarten ansagt",
+     "erw": "mit einer zusätzlichen Probe an Kiefer oder Eiche"
     },
     "quelle": {
      "id": "th26-we-9",
@@ -82,8 +82,8 @@
     "daw": "erkunden",
     "diff": {
      "an": true,
-     "basis": "mit Balkenbildern aus Kästchen für jeden Messwert",
-     "erw": "mit dem Mittelwert aus den Werten der ganzen Gruppe"
+     "basis": "mit Balkenbildern aus Kästchen für die drei eigenen Messwerte",
+     "erw": "mit den vier Werten der Gruppe und einer Aussage, wie weit sie auseinanderliegen"
     }
    },
    {
@@ -146,12 +146,12 @@
     "tz": [
      4
     ],
-    "lehrer": "Legt ein Brett und eine Baumscheibe mit Jahresringen in die Mitte und zeigt auf dem Forscherbogen das Bild „Vom Baum zum Brett“.\nFragt: „Wie wird aus dem Baum so ein Brett? Was fällt euch an der Scheibe auf?“\nSchreibt eine Behauptung an die Tafel: „Laubholz ist hart, Nadelholz ist weich.“\nLässt abstimmen und nennt die Forscherfrage: „Stimmt das? Wie können wir es prüfen?“",
+    "lehrer": "Legt ein Brett und eine Baumscheibe mit Jahresringen in die Mitte und zeigt auf dem Forscherbogen das Bild „Vom Baum zum Brett“.\nFragt: „Wie wird aus dem Baum so ein Brett? Was fällt euch an der Scheibe auf?“\nSchreibt eine Behauptung an die Tafel: „Laubholz ist hart, Nadelholz ist weich.“\nLässt abstimmen, hält die Stimmen mit Strichen fest und nennt die Forscherfrage: „Stimmt das immer? Wie können wir es prüfen?“",
     "kinder": "Beschreiben Brett und Scheibe und nennen den Weg: Wald, fällen, Sägewerk, trocknen, Brett.\nZählen einige Jahresringe auf der Scheibe.\nStimmen über die Behauptung ab und begründen, zum Beispiel „Eiche ist doch ein Laubbaum“.",
     "medien": [
      {
       "typ": "frei",
-      "name": "Brett, Baumscheibe mit Jahresringen"
+      "name": "1 Brett, 1 Baumscheibe mit Jahresringen"
      },
      {
       "typ": "blatt",
@@ -175,19 +175,24 @@
     "tz": [
      1
     ],
-    "lehrer": "Zeigt drei gleich große Klötze aus Fichte, Buche und Linde und Nägel.\nImpuls: „Plant eine Probe, bei der kein Holz schummeln kann.“\nSammelt an der Tafel: gleiche Nägel, gleicher Hammer, gleich viele Schläge, gleiche Fallhöhe, dasselbe Kind schlägt alle drei Hölzer.\nMacht das Einspannen und den ersten Schlag mit Nagelhalter vor und klärt die Sicherheitsregeln.",
-    "kinder": "Überlegen zuerst allein, dann in der Gruppe: „Was muss bei allen gleich sein?“\nStellen die Regeln vor und begründen: „Sonst weiß man nicht, ob es am Holz liegt.“\nSchreiben ihre Vermutung auf: „Am tiefsten geht der Nagel in …“",
+    "lehrer": "Zeigt drei gleich große Klötze aus Fichte, Buche und Linde und eine Handvoll Nägel.\nImpuls: „Plant eine Probe, bei der kein Holz schummeln kann.“\nSammelt an der Tafel: gleicher Nagel, gleicher Hammer, gleich viele Schläge, gleiche Höhe, dasselbe Kind schlägt in alle drei Hölzer.\nMacht einmal alles vor: Klotz einspannen, Nagel im Nagelhalter antippen, bis er steht, Hammer bis zur Marke heben, fünf Schläge, Rest messen.\nKlärt die Sicherheitsregeln.",
+    "kinder": "Überlegen zuerst allein, dann in der Gruppe: „Was muss bei allen gleich sein?“\nStellen die Regeln vor und begründen: „Sonst weiß man nicht, ob es am Holz liegt.“\nSchauen beim Vormachen zu und wiederholen die Schritte.\nSchreiben ihre Vermutung auf: „Am tiefsten geht der Nagel in …“",
     "medien": [
      {
       "typ": "blatt",
       "ref": "b1"
      },
      {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Was bleibt gleich?"
+     },
+     {
       "typ": "frei",
-      "name": "drei gleich große Holzklötze, Nägel, Hammer, Nagelhalter, Schraubzwinge"
+      "name": "3 gleich große Klötze, Nägel, Hammer, Nagelhalter, Schraubzwinge"
      }
     ],
-    "kommentar": "Die faire Probe ist der wichtigste Denkschritt: Nur wenn alles gleich bleibt, sagt der Messwert etwas über das Holz. Dass ein Kind alle drei Hölzer schlägt, gleicht Unterschiede in der Schlagkraft aus."
+    "kommentar": "Die faire Probe ist der wichtigste Denkschritt: Nur wenn alles gleich bleibt, sagt der Messwert etwas über das Holz. Das Vormachen folgt erst auf die Planung, damit die Kinder die Bedingungen selbst finden."
    },
    {
     "phase": "Arbeitsphase",
@@ -204,21 +209,21 @@
      2,
      3
     ],
-    "lehrer": "Verteilt je Gruppe drei Klötze, Nägel (40 mm), Hammer, Schraubzwinge, Schutzbrillen und Lineal.\nGeht herum und prüft: „Ist der Klotz festgespannt? Zählt jemand die Schläge?“\nFragt beim Messen: „Wie tief steckt der Nagel? Woher weißt du das?“\nGibt schnellen Gruppen einen Sperrholzrest oder eine vierte Holzart.",
-    "kinder": "Spannen den Klotz fest, halten den Nagel mit dem Halter und schlagen genau vier Mal aus gleicher Höhe. Die Gruppe zählt laut.\nMessen, wie viel vom Nagel noch heraussteht, und rechnen die Eindringtiefe aus: 40 mm minus Rest.\nEin Kind schlägt nacheinander alle drei Nägel. Zählen, Messen und Notieren übernehmen die anderen und dürfen dabei wechseln.\nTragen die Werte ein und vergleichen.",
+    "lehrer": "Verteilt je Gruppe die drei Klötze, 12 Nägel (40 mm), Hammer, Nagelhalter, Schraubzwinge, Schutzbrillen, Lineal und die Ablaufkarten.\nPrüft vor dem ersten Schlag jeder Gruppe: „Sitzt der Klotz fest? Tragen alle die Brille?“\nFragt beim Messen: „Wie viel steht noch heraus? Wie tief steckt der Nagel also?“\nRuft nach je 8 Minuten: „Jetzt das nächste Holz.“\nGibt schnellen Gruppen einen Klotz Kiefer oder Eiche.",
+    "kinder": "Spannen den ersten Klotz aus Fichte fest.\nNacheinander tippt jedes Kind seinen Nagel im Nagelhalter an, bis er steht, hebt den Hammer bis zur Marke und schlägt fünfmal. Ein zweites zählt laut, ein drittes prüft die Höhe, das vierte achtet auf Brillen und Abstand. Nach jedem Nagel wechseln die Ämter.\nSpannen dann Buche und danach Linde ein. Jedes Kind schlägt wieder selbst.\nMessen den Rest seiner drei Nägel, rechnen 40 mm minus Rest und tragen die Werte ein.",
     "medien": [
      {
       "typ": "blatt",
       "ref": "b1"
      },
      {
-      "typ": "frei",
-      "name": "je Gruppe: Klötze aus Fichte, Buche und Linde, Nägel, Hammer, Nagelhalter, Schraubzwinge, Lineal, Schutzbrillen"
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Ablaufkarten mit Ämtern"
      },
      {
-      "typ": "werkz",
-      "ref": "gruppen",
-      "name": "Gruppen mit Rollen"
+      "typ": "frei",
+      "name": "je Gruppe 3 Klötze, 12 Nägel, Hammer, Nagelhalter, Schraubzwinge, Lineal, 4 Schutzbrillen"
      },
      {
       "typ": "werkz",
@@ -226,15 +231,25 @@
       "name": "Timer"
      }
     ],
-    "kommentar": "Der Versuch liefert echte Messwerte und verbindet Holz mit Rechnen. Feste Rollen sorgen dafür, dass alle handeln, und die Schraubzwinge hält die Hände vom Hammer fern.",
+    "kommentar": "Jedes Kind führt eine eigene faire Probe an allen drei Hölzern durch und niemand bleibt Zuschauer. Die vier Reihen einer Gruppe zeigen zugleich, dass einzelne Werte streuen und die Reihenfolge trotzdem wiederkehrt.",
     "auftrag": [
-     "25 Minuten",
-     "Führt die Nagelprobe an allen drei Hölzern durch und messt.",
-     "In der Gruppe, Rollen: Schlagen, Zählen, Messen, Notieren",
-     "Forscherbogen, Vormachen, Ablauf an der Tafel",
-     "Fertig, wenn bei allen Hölzern Rest und Eindringtiefe stehen.",
-     "Vergleicht: Passt euer Ergebnis zur Vermutung?",
+     "28 Minuten",
+     "Jedes Kind macht die Nagelprobe an allen drei Hölzern und misst.",
+     "In der Gruppe, die Ämter wechseln nach jedem Nagel",
+     "Forscherbogen, Ablaufkarten, Vormachen",
+     "Fertig, wenn alle vier Kinder drei Werte eingetragen haben.",
+     "Vergleicht in der Gruppe: Kommt bei allen dasselbe Holz am weitesten hinein?",
      "Nagelprobe mit drei Hölzern"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Ein Partnerkind sagt jeden Schritt von den Ablaufkarten an. Gemessen wird gemeinsam am Lineal, die Werte werden zusätzlich als Kästchenbalken gemalt."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Nach den drei eigenen Nägeln wird Kiefer oder Eiche geprüft und vorher begründet vermutet, wo das Holz in der Reihe steht."
+     }
     ]
    },
    {
@@ -252,19 +267,20 @@
      3,
      4
     ],
-    "lehrer": "Trägt die Werte aller Gruppen in eine Tafeltabelle ein.\nFragt: „In welches Holz ging der Nagel am wenigsten tief? Was bedeutet das?“\nLenkt auf die Linde: „Die Linde ist ein Laubbaum. Passt das zu unserer Behauptung?“\nSagt: „Hart heißt: Das trockene Holz ist dicht. Die Baumart allein verrät es nicht.“",
-    "kinder": "Lesen die Tabelle: Buche hat die kleinste Eindringtiefe, also ist sie am härtesten.\nStellen fest, dass die Linde tief wie die Fichte ist, obwohl sie ein Laubbaum ist.\nVerändern die Behauptung: „Laubholz kann hart sein, muss aber nicht.“",
+    "lehrer": "Legt eine Tafeltabelle an: je Gruppe die Summe der vier Eindringtiefen für Fichte, Buche und Linde.\nFragt: „In welches Holz ging der Nagel am wenigsten tief? Seht ihr das in jeder Zeile?“\nLässt die Klötze aus Buche und Linde herumgeben: „Wiegt sie in den Händen.“\nLenkt auf die Linde: „Die Linde ist ein Laubbaum. Passt das zu unserer Behauptung?“\nSagt: „Hart nennt man ein Holz, wenn es trocken sehr dicht ist. Die Baumart allein verrät das nicht.“",
+    "kinder": "Addieren in der Gruppe ihre vier Werte und nennen die drei Summen.\nLesen die Tabelle: „Bei Buche ist die Summe in jeder Gruppe am kleinsten, also ist sie am härtesten.“\nFühlen: „Die Buche ist schwerer als die Linde.“\nStellen fest, dass in die Linde viel tiefere Löcher gehen als in die Buche, obwohl beide Laubbäume sind.\nÄndern die Behauptung: „Laubholz kann hart sein, muss aber nicht.“",
     "medien": [
      {
-      "typ": "frei",
-      "name": "Tafeltabelle mit den Messwerten aller Gruppen"
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Tafelbild Nagelprobe"
      },
      {
       "typ": "frei",
-      "name": "ein gleich großer Klotz Buche und Linde zum Wiegen in der Hand"
+      "name": "je 1 gleich großer Klotz Buche und Linde zum Wiegen"
      }
     ],
-    "kommentar": "Aus den vielen Werten wird eine Aussage. Das Wiegen in der Hand macht die Dichte spürbar. Die Kinder ändern die Behauptung vom Anfang selbst und erleben, dass eine Faustregel Grenzen hat."
+    "kommentar": "Vier Werte zu addieren genügt, um Gruppen fair zu vergleichen, ohne einen Durchschnitt einzuführen. Das Wiegen macht die Dichte spürbar, bevor das Wort fällt."
    },
    {
     "phase": "Übungsphase",
@@ -282,8 +298,8 @@
      4,
      5
     ],
-    "lehrer": "Verteilt das zweite Blatt und erklärt: „Ordnet jedem Holz eine Verwendung zu.“\nLegt Gegenstände oder Bilder bereit: Schnitzfigur, Stuhl, Dachbalken, Werkzeugstiel.\nWeist auf die Aufgaben mit Sternen hin.",
-    "kinder": "Verbinden Holzarten und Verwendungen und vergleichen zu zweit.\nErklären, warum die Regel „Laubholz ist hart“ nicht immer stimmt, und sehen sich ein Stück Sperrholz an.\nKreuzen am Ende an, wie sicher sie sind.",
+    "lehrer": "Verteilt das zweite Blatt: „Ordnet jedem Holz eine Verwendung zu und entscheidet bei der Treppenstufe.“\nLegt Gegenstände oder Bilder bereit: Schnitzfigur, Stuhl, Dachbalken, Werkzeugstiel.\nFragt einzelne Paare: „Welche Eigenschaft braucht das Ding?“\nWeist auf die Aufgaben mit drei Sternen hin.",
+    "kinder": "Verbinden Holzarten und Verwendungen und vergleichen zu zweit.\nBegründen die Treppenstufe mit der eigenen Probe: „Buche, weil der Nagel kaum hineinging.“\nWählen ein Holz für einen Werkzeugstiel und nennen den Grund.\nKreuzen am Ende an, wie sicher sie sind.",
     "medien": [
      {
       "typ": "blatt",
@@ -291,16 +307,16 @@
      },
      {
       "typ": "frei",
-      "name": "Schnitzfigur, Stuhlteil, Holzbalken, Werkzeugstiel, je Paar ein Stück Sperrholz mit Schnittkante"
+      "name": "Schnitzfigur, Stuhlteil, Holzbalken, Werkzeugstiel"
      }
     ],
-    "kommentar": "Die Übung wendet das Wissen auf Dinge aus dem Alltag an. Sperrholz steht als Holzwerkstoff daneben, weil die Kinder es im Werkraum bald selbst verarbeiten.",
+    "kommentar": "Erst die Treppenstufe zeigt, wozu das Wissen über Härte gut ist: Die eigene Messung wird zum Grund für eine Wahl.",
     "auftrag": [
      "12 Minuten",
-     "Ordnet Holz und Verwendung zu und löst die Sternaufgaben.",
+     "Ordnet Holz und Verwendung zu und begründet eure Wahl.",
      "Zuerst allein, dann zu zweit",
-     "Kasten auf dem Blatt, Gegenstände auf dem Tisch",
-     "Fertig, wenn alle Paare verbunden sind und eine Sternaufgabe gelöst ist.",
+     "Merkkasten auf dem Blatt, Gegenstände auf dem Tisch",
+     "Fertig, wenn alle Paare verbunden sind und die Treppenfrage beantwortet ist.",
      "Vergleiche mit dem Nachbarkind.",
      "Blatt „Welches Holz wofür?“"
     ]
@@ -320,19 +336,19 @@
      1,
      4
     ],
-    "lehrer": "Fragt: „Was antwortest du jetzt auf die Behauptung vom Anfang?“\nFragt weiter: „Was musste bei unserer Probe gleich bleiben?“\nDaumenprobe: „Ich kann erklären, warum die Linde weich ist, obwohl sie ein Laubbaum ist.“\nGibt einen Ausblick: „Ein Brett verändert sich noch: Beim nächsten Mal legen wir eines ins Wasser.“",
-    "kinder": "Geben die neue Antwort in einem Satz.\nNennen die Bedingungen der fairen Probe.\nSchätzen sich mit dem Daumen ein und nennen, was sie überrascht hat.",
+    "lehrer": "Zeigt die Strichliste vom Anfang: „Was antwortest du jetzt auf die Behauptung?“\nFragt: „Was musste bei unserer Probe gleich bleiben? Was wäre passiert, wenn jedes Holz von einem anderen Kind geschlagen worden wäre?“\nDaumenprobe: „Ich kann erklären, warum die Linde weich ist, obwohl sie ein Laubbaum ist.“\nRäumt mit den Kindern auf: Alle 12 Nägel je Gruppe werden gezählt.",
+    "kinder": "Geben die neue Antwort in einem Satz.\nNennen die Bedingungen der fairen Probe: „Dann wüssten wir nicht, ob es am Holz oder am Kind liegt.“\nSchätzen sich mit dem Daumen ein und nennen, was sie überrascht hat.",
     "medien": [
      {
       "typ": "frei",
-      "name": "Brett und Baumscheibe vom Einstieg"
+      "name": "Strichliste an der Tafel, Brett und Baumscheibe"
      }
     ],
     "kommentar": "Die Kinder beantworten die Anfangsfrage selbst, mit dem Beleg aus der eigenen Probe. Die Rückfrage zur fairen Probe sichert die Methode, die beim nächsten Versuch wieder gebraucht wird."
    }
   ],
-  "material": "Für jede Gruppe: je ein etwa gleich großer, trockener und astfreier Klotz aus Fichte, Buche und Linde (etwa 10 cm lang, mindestens 4 cm dick), Nägel 40 mm, ein Hammer, ein Nagelhalter (Zange oder Kamm), eine Schraubzwinge mit Unterlage, Lineal, Schutzbrillen\nFür jedes Kind: Forscherbogen und Blatt „Welches Holz wofür?“\nFür die Basis: Satzkarten „Das bleibt gleich“ und „Das ändert sich“, Kästchenpapier für die Balkenbilder\nFür die Lehrkraft: Brett, Baumscheibe, Schnitzfigur, Stuhlteil, Holzbalken, Werkzeugstiel, je Paar ein Sperrholzrest, Tafeltabelle\nZusätzlich: ein Stück Sperrholz oder eine vierte Holzart für schnelle Gruppen\nVorher ausprobieren: Die Probe an den eigenen Klötzen durchführen. Schlagzahl und Nagellänge so wählen, dass der Nagel nie ganz verschwindet.",
-  "notizen": "Didaktischer Schwerpunkt\n– Im Mittelpunkt steht die faire Probe und die Einsicht, dass die Baumart allein nicht sagt, ob ein Holz hart ist.\n– Holzgewinnung, Trocknen und Quellen kommen in eigenen Stunden. Am Ende steht nur ein Ausblick.\n\nDifferenzierung\n– Basis: Satzkarten zur fairen Probe, Nagelhalter, Partnerkind sagt den Ablauf an, zwei Holzarten beim Zuordnen.\n– Erweitert: vierte Holzart oder Sperrholz, Mittelwert der Gruppe, Begründung mit den Begriffen Dichte und trocken.\n– Sprache: die Wörter Eindringtiefe, hart, weich, Dichte und die Holzarten mit Muster an die Tafel.\n– Motorik: Wer nicht sicher schlagen kann, übernimmt das Messen oder Zählen.\n\nSicherheit\n– Der Klotz ist immer mit der Zwinge festgespannt. Niemand hält ihn mit der Hand.\n– Der Nagel wird nur mit dem Nagelhalter gehalten, nie mit den Fingern unter dem Hammer.\n– Schutzbrille tragen, beim Schlagen hält die Gruppe Abstand. Hammer nach dem Schlagen flach ablegen.\n– Die Nägel werden danach gemeinsam eingesammelt und gezählt.\n\nErwartete Messwerte\n– Die Buche zeigt in der Regel die kleinste Eindringtiefe, Fichte und Linde liegen deutlich tiefer. Die Jahresringe der Fichte können die Werte streuen lassen, darum, wenn Zeit ist, mehrere Nägel an verschiedenen Stellen einschlagen.\n\nWenn die Zeit knapp wird\n– Jede Gruppe prüft nur mit einem Nagel je Holz und die Verwendungsaufgabe wird zur Hausaufgabe.",
+  "material": "6 Gruppen, je: 1 Klotz Fichte, Buche und Linde (etwa 15 cm lang, mindestens 5 cm dick), 12 Nägel 40 mm, 1 Hammer, 1 Nagelhalter, 1 Schraubzwinge mit Unterlage, 1 Lineal, 4 Schutzbrillen, 1 Pappstreifen als Höhenmarke\nFür schnelle Gruppen: 2 Klötze Kiefer oder Eiche\nJe Kind: Forscherbogen und Blatt „Welches Holz wofür?“; Basis: Kästchenpapier\nLehrkraft: Brett, Baumscheibe, Schnitzfigur, Stuhlteil, Holzbalken, Werkzeugstiel, ein Extraklotz Buche und Linde",
+  "notizen": "Sicherheit\n– Der Klotz ist immer mit der Zwinge festgespannt. Niemand hält ihn mit der Hand.\n– Den Nagel hält nur der Nagelhalter. Schutzbrille für die ganze Gruppe, ein Schritt Abstand.\n– Hammer nach dem Schlagen flach ablegen. Am Ende alle Nägel zählen.\nErwartete Ergebnisse\n– Die Buche zeigt die kleinste Eindringtiefe. Linde und Fichte liegen deutlich tiefer, ihre Reihenfolge kann von Gruppe zu Gruppe wechseln.\n– Fichte streut stärker: Ein Nagel kann auf einen harten dunklen Jahresring treffen.\nPlan B\n– Ist die Werkzeugmenge zu klein: nur 3 Gruppen prüfen, die anderen beginnen mit dem zweiten Blatt, nach 14 Minuten Wechsel.\n– Wird die Zeit knapp: je Kind nur Buche und Linde.\nOrganisation\n– Nägel mit 2 cm Abstand zueinander und zum Rand einschlagen, sonst reißt das Holz.",
   "sachanalyse": "Hart- und Weichholz\n– Liegt die Darrdichte, die Dichte des völlig trockenen Holzes, über 0,55 g/cm³, spricht man von Hartholz, darunter von Weichholz [[bnwdarr]]\n– Hartholz muss nicht vom Laubbaum stammen, entscheidend ist die Dichte des trockenen Holzes [[bnwdarr]]\nHeimische Hölzer und ihre Verwendung\n– Fichtenholz gilt als das Bauholz schlechthin, viele Dachstühle zeugen davon [[wf 13, 17, 23, 25, 27, 29, 31, 33, 35, 37, 39, 41, 43]]\n– Buchenholz lässt sich gut biegen und wird darum von Möbelbauern geschätzt [[wf 13, 17, 23, 25, 27, 29, 31, 33, 35, 37, 39, 41, 43]]\n– Das helle Holz der Linde ist in der Bildhauerei und Schnitzerei gefragt [[wf 13, 17, 23, 25, 27, 29, 31, 33, 35, 37, 39, 41, 43]]\n– Das zähe, elastische Holz der Esche dient für Werkzeuge, Treppen, Sportgeräte und Musikinstrumente [[wf 13, 17, 23, 25, 27, 29, 31, 33, 35, 37, 39, 41, 43]]\n– Die Hainbuche liefert das härteste einheimische Holz [[wf 13, 17, 23, 25, 27, 29, 31, 33, 35, 37, 39, 41, 43]]\nVom Baum zum Brett\n– Forstleute markieren die Bäume, die entnommen werden sollen [[wf 84]]\n– Die Bäume werden mit Motorsäge oder Harvester gefällt, der Rückezug bringt das Holz an den Waldweg, Lastwagen fahren es zum Sägewerk [[wf 84]]\n– Im Sägewerk vermessen Computer den Stamm und er wird nach Wunsch eingeschnitten [[wb 38]]\n– Holz schrumpft beim Trocknen und quillt bei Nässe [[wb 20]]\n– Für den Werkunterricht sind vor allem Schnittholz und Furniersperrholz von Bedeutung [[urwfho]]",
   "lernvoraussetzungen": "Die Kinder kennen Holz aus dem Alltag und einige Bäume. Sie können Längen in Millimetern messen. Den Hammer haben die meisten schon benutzt, das Einspannen mit der Zwinge und das Planen eines fairen Versuchs werden angeleitet.",
   "lv": {
@@ -391,7 +407,7 @@
      "art": "diff"
     },
     {
-     "t": "Vierte Holzart, Sperrholz und Mittelwert für schnelle Gruppen",
+     "t": "Vierte Holzart und Aussage zur Streuung der Werte für schnelle Gruppen",
      "art": "diff"
     },
     {
@@ -412,7 +428,168 @@
    "Die Schülerinnen und Schüler können anhand der gemessenen Eindringtiefen nachvollziehbar die drei Hölzer von weich nach hart ordnen.",
    "Die Schülerinnen und Schüler können am Beispiel der Linde mit eigenen Worten begründen, warum ein Laubholz nicht immer hart ist.",
    "Die Schülerinnen und Schüler können mit Hilfe der Holzbeschreibungen passend vier heimischen Holzarten eine Verwendung zuordnen."
-  ]
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Welches Laubholz täuscht?",
+   "min": 7,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Think-Pair-Share",
+    "Selbstkontrolle"
+   ],
+   "tz": [
+    4
+   ],
+   "lehrer": "Gibt jedem Paar die sechs Holzkarten: „Alle haben entweder Blätter oder Nadeln. Vermutet: hart oder weich? Dreht die Karte erst danach um.“\nFragt am Ende: „Bei welcher Karte hätte euch die alte Regel getäuscht?“",
+   "kinder": "Lesen die Vorderseite, legen die Karte auf den Stapel „hart“ oder „weich“ und prüfen auf der Rückseite.\nNennen Pappel und Weide: „Laubbaum und trotzdem weich.“",
+   "medien": [
+    {
+     "typ": "karten",
+     "ref": "k4",
+     "name": "Holzkarten hart oder weich"
+    }
+   ],
+   "kommentar": "Die Kinder wenden die geänderte Regel auf Bäume an, die sie nicht geprüft haben, und sehen: Die Linde ist kein Einzelfall. Lohnt sich, wenn die Auswertung zügig lief."
+  },
+  "vorher": [
+   {
+    "t": "Klötze aus Fichte, Buche und Linde zuschneiden: je etwa 15 cm lang, mindestens 5 cm dick, trocken und ohne Äste",
+    "tage": 14
+   },
+   {
+    "t": "Probe selbst durchführen: Nach fünf Schlägen muss der Nagel in der Linde deutlich tiefer stecken als in der Buche und darf nirgends ganz verschwinden. Sonst Schlagzahl oder Schlaghöhe für alle ändern.",
+    "tage": 7
+   },
+   {
+    "t": "Karten drucken und schneiden, Pappstreifen als Höhenmarke (20 cm) für jede Gruppe zuschneiden",
+    "tage": 1
+   },
+   {
+    "t": "Je Gruppe 12 Nägel abzählen, Werkzeug und Schutzbrillen auf Tabletts bereitstellen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Was bleibt gleich?",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "basis",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Das bleibt gleich"
+     },
+     {
+      "v": "Das ändert sich"
+     },
+     {
+      "v": "der Nagel"
+     },
+     {
+      "v": "der Hammer"
+     },
+     {
+      "v": "die Zahl der Schläge"
+     },
+     {
+      "v": "die Höhe beim Heben"
+     },
+     {
+      "v": "wer schlägt"
+     },
+     {
+      "v": "das Holz"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Ablaufkarten mit Ämtern",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Schlagen",
+      "r": "",
+      "bild": "zeichen:bauen"
+     },
+     {
+      "v": "Laut zählen",
+      "bild": "zeichen:sprechen"
+     },
+     {
+      "v": "Höhe prüfen",
+      "bild": "zeichen:schauen"
+     },
+     {
+      "v": "Brille und Abstand",
+      "bild": "zeichen:warten"
+     },
+     {
+      "v": "Rest messen",
+      "bild": "zeichen:messen"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Tafelbild Nagelprobe",
+    "art": "text",
+    "text": "Laubholz ist hart, Nadelholz ist weich. Stimmt das?\nEindringtiefe = 40 mm minus Rest\nGruppe     Fichte     Buche     Linde\n1\n2\n3\n4\n5\n6\nMerksatz: Buche ist hart. Linde ist weich, obwohl sie ein Laubbaum ist.\nHart heißt: Das trockene Holz ist sehr dicht."
+   },
+   {
+    "id": "k4",
+    "name": "Holzkarten hart oder weich",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 12,
+    "liste": [
+     {
+      "v": "Pappel: ein Laubbaum",
+      "r": "weich"
+     },
+     {
+      "v": "Weide: ein Laubbaum",
+      "r": "weich"
+     },
+     {
+      "v": "Birke: ein Laubbaum",
+      "r": "hart"
+     },
+     {
+      "v": "Eiche: ein Laubbaum",
+      "r": "hart"
+     },
+     {
+      "v": "Ahorn: ein Laubbaum",
+      "r": "hart"
+     },
+     {
+      "v": "Kiefer: ein Nadelbaum",
+      "r": "weich"
+     }
+    ]
+   }
+  ],
+  "dida": {
+   "exemplar": "Die Nagelprobe an Fichte, Buche und Linde steht dafür, eine Werkstoffeigenschaft durch einen fairen Vergleich zu prüfen statt sie am Namen abzulesen. Die Linde ist als weiches Laubholz genau das Beispiel, an dem eine geläufige Faustregel sichtbar versagt.",
+   "gegenwart": "Die Kinder sitzen auf Holzstühlen, schreiben an Tischen und kennen Kratzer und Dellen in Möbeln. Dass manche Hölzer leichter nachgeben als andere, haben sie beim Basteln oder mit dem Fingernagel erlebt, aber kaum verglichen.",
+   "zukunft": "Wer im Werkunterricht sägt, nagelt und bohrt, wählt das Holz danach aus, was das Werkstück aushalten soll. Die Idee der fairen Probe mit nur einer veränderten Bedingung wird bei jedem späteren Materialtest wieder gebraucht.",
+   "struktur": "Die Härte hängt mit der Dichte des trockenen Holzes zusammen: Je dichter, desto schwerer dringt der Nagel ein. Die Einteilung in Laub- und Nadelholz beschreibt dagegen den Baum. Beides fällt oft zusammen, aber nicht immer, und aus der Härte ergibt sich wiederum die Verwendung.",
+   "zugang": "Die Behauptung an der Tafel klingt richtig und wird von vielen geteilt. Das macht sie prüfenswert. Der Nagel übersetzt das unsichtbare Merkmal Härte in eine Länge, die man messen und vergleichen kann.",
+   "reduktion": "Geprüft werden nur drei Hölzer und nur die Härte beim Nageln. Darrdichte als Zahl, Holzfeuchte und Unterschiede zwischen Kern und Rand bleiben weg. „Trocken und dicht“ ist eine zulässige Vereinfachung, weil die Einteilung in Hart- und Weichholz tatsächlich nach der Dichte des trockenen Holzes erfolgt.",
+   "methodik": "Die Kinder planen die Probe, bevor sie Werkzeug bekommen, damit die Bedingungen ihre eigenen sind. Danach schlägt jedes Kind in alle drei Hölzer, denn so vergleicht es mit gleicher Kraft und übt selbst den Umgang mit Hammer und Zwinge. Ein Demonstrationsversuch wäre schneller, ließe aber 23 Kinder zusehen. Die Verwendung folgt erst nach dem Befund.",
+   "diff": "Alle planen, nageln, messen und entscheiden. Basis hat Sortierkarten, die angesagten Ablaufkarten und Kästchenbalken. Erweitert prüft ein viertes Holz und beurteilt, wie weit die Werte streuen. Wer beim Vormachen den Hammer unsicher greift, schlägt zuerst unter den Augen der Lehrkraft.",
+   "schwierig": "Kinder holen weit aus oder schlagen verschieden hoch: an die Höhenmarke erinnern und diese Reihe wiederholen lassen. Der Nagel verbiegt sich: neuer Nagel an neuer Stelle, Schläge von vorn zählen. „Je größer die Eindringtiefe, desto härter“ wird leicht verwechselt: am Klotz zeigen, welcher Nagel tiefer sitzt, und fragen, welches Holz sich stärker gewehrt hat."
+  }
  },
  "blaetter": [
   {
@@ -421,7 +598,8 @@
    "s": {
     "titel": "Die Nagelprobe",
     "groesse": 13,
-    "lin": "4"
+    "lin": "4",
+    "klasse": "4"
    },
    "bs": [
     {
@@ -450,7 +628,7 @@
      "typ": "aufgabe"
     },
     {
-     "anw": "Miss und trage ein. Eindringtiefe = 40 mm minus Rest.",
+     "anw": "Schlage, miss und trage ein. Eindringtiefe = 40 mm minus Rest.",
      "loesung": "Eigene Messwerte. Die Buche hat in der Regel die kleinste Eindringtiefe.",
      "niveau": 2,
      "z": 0,
@@ -462,12 +640,14 @@
       [
        "Holz",
        "Nadel oder Laub",
-       "Rest in mm",
-       "Eindringtiefe in mm"
+       "Mein Rest in mm",
+       "Meine Tiefe in mm",
+       "Gruppe zusammen"
       ],
       [
        "Fichte",
        "[Nadel]",
+       "",
        "",
        ""
       ],
@@ -475,23 +655,26 @@
        "Buche",
        "[Laub]",
        "",
+       "",
        ""
       ],
       [
        "Linde",
        "[Laub]",
        "",
+       "",
        ""
       ],
       [
-       "Unser viertes Holz:",
+       "Viertes Holz:",
+       "",
        "",
        "",
        ""
       ]
      ],
      "zl": 5,
-     "sp": 4,
+     "sp": 5,
      "kopf": true,
      "zh": 11,
      "align": "links",
@@ -502,7 +685,7 @@
     },
     {
      "anw": "Ordne die Hölzer von weich nach hart.",
-     "loesung": "Zum Beispiel: Fichte, Linde, Buche (nach den eigenen Messwerten).",
+     "loesung": "Zum Beispiel: Fichte, Linde, Buche. Buche ist am härtesten (nach den eigenen Messwerten).",
      "niveau": 2,
      "z": 1,
      "lin": "",
@@ -524,7 +707,8 @@
    "s": {
     "titel": "Welches Holz wofür?",
     "groesse": 13,
-    "lin": "4"
+    "lin": "4",
+    "klasse": "4"
    },
    "bs": [
     {
@@ -546,25 +730,24 @@
      "typ": "zuordnen"
     },
     {
-     "src": "bilder/werken/holzwerkstoffe.svg",
-     "ratio": 0.6667,
-     "breite": 42,
-     "align": "mitte",
-     "rahmen": false,
-     "unter": "",
-     "typ": "bild"
-    },
-    {
-     "anw": "Schau auf die Schnittkante deines Sperrholzes: Wie laufen die Fasern in den Schichten?",
-     "loesung": "Von Schicht zu Schicht um 90 Grad gedreht.",
+     "anw": "Eine Treppenstufe wird jeden Tag betreten. Nimmst du Buche oder Linde? Begründe mit eurer Probe.",
+     "loesung": "Buche, weil der Nagel in Buche am wenigsten tief eindrang. Sie ist härter und bekommt nicht so leicht Dellen.",
      "niveau": 2,
-     "z": 1,
+     "z": 2,
      "lin": "",
      "typ": "aufgabe"
     },
     {
      "anw": "Du baust einen Stiel für eine Hacke. Welches Holz nimmst du? Begründe.",
      "loesung": "Esche, weil ihr Holz zäh und elastisch ist.",
+     "niveau": 3,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Für Schnelle: Such im Klassenraum ein Ding aus Holz. Soll sein Holz hart sein? Begründe.",
+     "loesung": "Eigene Lösung, zum Beispiel: Tischplatte, ja, weil man darauf schreibt und Dinge abstellt.",
      "niveau": 3,
      "z": 2,
      "lin": "",

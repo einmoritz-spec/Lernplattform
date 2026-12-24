@@ -1,0 +1,808 @@
+{
+ "thema": "sachunterricht/milch",
+ "titel": "Drei Tage Zeltlager ohne Kühlschrank: Welche Milch hält durch?",
+ "kurz": "Teams lesen Angaben zu Erhitzung und Haltbarkeit, planen die Milch für drei Frühstücke im Zelt und prüfen gegenseitig ihre Pläne.",
+ "klasse": "4",
+ "dauer": 90,
+ "funktion": "Übung",
+ "plan": {
+  "grobziel": "Angaben zu Erhitzung, Haltbarkeit und Lagerung von Milch auswerten und damit eine Verpflegung sicher und sparsam planen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-s-5",
+    "t": "Maßnahmen zur gesunden Lebensweise (Ernährung, Bewegung) im Schul- und Klassenkontext planen und umsetzen (BNE)."
+   }
+  },
+  "kinderziel": "Heute plane ich für ein Zeltlager so, dass keine Milch verdirbt, und begründe meine Wahl.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit den Packungskarten",
+     "mass": "vollständig",
+     "inhalt": "Erhitzung, Haltbarkeit und Lagerung verschiedener Milchsorten",
+     "op": "zusammenstellen"
+    },
+    "th": [
+     "methode",
+     "sach"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit den Sortierfeldern „braucht Kühlung“ und „hält ohne“",
+     "erw": "mit allen Spalten und dem Unterschied der Erhitzungsarten"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "im Team für sechs Kinder",
+     "mass": "passend zu Menge und Kühlung",
+     "inhalt": "einen Packplan für drei Frühstücke",
+     "op": "entwickeln"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit den Packungskärtchen zum Legen vor dem Eintragen",
+     "erw": "mit Berechnung der Gesamtmenge und der Zahl kleiner Päckchen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Plan eines Nachbarteams",
+     "mass": "sachlich anhand von vier Prüffragen",
+     "inhalt": "Schwachstellen",
+     "op": "benennen"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit den vier Prüffragen zum Ankreuzen",
+     "erw": "mit einem Verbesserungsvorschlag und einer Begründung"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "in der Entscheidung für eine Packungsgröße",
+     "mass": "nachvollziehbar",
+     "inhalt": "Sicherheit, Verpackungsmüll und Geschmack",
+     "op": "abwägen"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Wir nehmen … , weil …“",
+     "erw": "mit zwei Gründen, die gegeneinander stehen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "aus den Ergebnissen",
+     "mass": "verständlich",
+     "inhalt": "drei Lagerregeln für die Küche zu Hause",
+     "op": "formulieren"
+    },
+    "th": [
+     "selbst"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit Satzstreifen zum Auswählen und Ergänzen",
+     "erw": "in eigenen Sätzen mit Begründung"
+    }
+   }
+  ],
+  "sachanalyse": "Erhitzen und Haltbarkeit\n– Frischmilch ist pasteurisiert, also kurz auf 72 bis 75 °C erhitzt [[mfj 23]]\n– ESL-Milch wird stärker erhitzt, auf mindestens 85 bis 127 °C, und schmeckt wie Frischmilch [[mfj 23]]\n– H-Milch ist ultrahocherhitzt, kurz auf mindestens 135 bis 150 °C [[mfj 23]]\n– Das Erhitzen tötet Keime ab, die Milch schneller verderben lassen und krank machen können [[lef 42]]\n– Ungeöffnet und gekühlt hält Frischmilch 7 bis 10 Tage, geöffnet bis zu 5 Tage [[mfj 7]]\n– ESL-Milch hält gekühlt bis zu 3 Wochen [[mfj 7]]\n– H-Milch hält verschlossen und ungekühlt 3 bis 6 Monate, geöffnet und gekühlt etwa 7 Tage [[mfj 7]]\nRichtig lagern\n– Milch und Milchprodukte verderben leicht und gehören in den Kühlschrank, außer verschlossene H-Produkte [[mfj 7]]\n– Das mittlere Kühlschrankfach mit etwa 5 °C ist am besten [[mfj 7]]\n– Geöffnete Packungen gut verschließen und angebrochene Milch zügig verbrauchen [[mfj 7]]\n– Das Mindesthaltbarkeitsdatum gilt nur für die verschlossene Packung; danach mit Nase und Zunge prüfen [[mfj 7]]\n– Beim Zubereiten sauber arbeiten, Milchprodukte kühlen und Reste verwerten [[mfj 35]]",
+  "lernvoraussetzungen": "Die Kinder lesen kurze Sachtexte, entnehmen Angaben und tragen sie in eine Tabelle ein. Sie multiplizieren und dividieren mit glatten Hunderten und kennen Milliliter und Liter. Sie arbeiten in Teams mit verteilten Rollen.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Angaben aus einer Karte in eine Tabelle übertragen",
+     "kb": "methode",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "mit Milliliter und Liter rechnen",
+     "kb": "sach",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "Rückmeldung sachlich geben und annehmen",
+     "kb": "selbst",
+     "tz": [
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Nach dem Mindesthaltbarkeitsdatum muss Milch immer weg.",
+     "b": [
+      "mfj",
+      "7"
+     ]
+    },
+    {
+     "t": "H-Milch hält auch geöffnet monatelang."
+    },
+    {
+     "t": "Eine große Packung ist immer die bessere Wahl."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Basis legt Packungskärtchen und sortiert nach Kühlung, Erweitert rechnet Mengen und erklärt das Erhitzen",
+     "art": "diff"
+    },
+    {
+     "t": "Sternaufgaben auf dem Blatt für Teams, die früh fertig sind",
+     "art": "diff"
+    },
+    {
+     "t": "pasteurisiert, ultrahocherhitzt und MHD an der Tafel mit Kurzerklärung",
+     "art": "sprache"
+    },
+    {
+     "t": "Je Team ein Kartensatz, Rollen Lesen, Rechnen, Schreiben, Zeit",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "phasen": [
+   {
+    "phase": "Einstieg: Das seltsame Müsli",
+    "min": 10,
+    "soz": [
+     "kl",
+     "pa"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Vorlesen",
+     "Think-Pair-Share"
+    ],
+    "tz": [
+     1,
+     5
+    ],
+    "lehrer": "Liest den Fall „Mats im Zelt“ vor und stellt eine saubere, leere Milchpackung neben ein Zelt aus einem Tuch.\nFragt: „Was ist mit der Milch passiert? Besprecht es zu zweit.“\nSammelt die Vermutungen an der Tafel: warm, offen, alt.\nStellt den Auftrag: „Eure Klasse fährt drei Tage ins Zeltlager. Kühlen könnt ihr nur am ersten Tag. Plant die Milch so, dass niemandem das passiert.“",
+    "kinder": "Vermuten zu zweit: „Die Milch ist schlecht geworden, weil es warm war.“ „Die Packung war auf.“\nFragen zurück: „Gibt es Milch, die das aushält?“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Fallgeschichte"
+     },
+     {
+      "typ": "frei",
+      "name": "1 leere Milchpackung, 1 Tuch als Zelt"
+     }
+    ],
+    "kommentar": "Der Fall stellt ein echtes Problem, für das Vorwissen allein nicht reicht. Die offenen Vermutungen werden später an den Karten geprüft."
+   },
+   {
+    "phase": "Packungen lesen",
+    "min": 18,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Textarbeit",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Bildet 6 Teams zu viert mit den Rollen Vorleser, Schreiber, Rechner, Zeitwächter.\nGibt je Team die Packungskarten und das Blatt und zeigt: „Jede Angabe in der Tabelle muss auf einer Karte stehen.“\nGeht herum und fragt: „Gilt diese Zahl für die verschlossene oder die offene Packung?“\nSichert kurz an der Tafel: Welche Packung hält verschlossen ohne Kühlschrank?",
+    "kinder": "Beantworten Aufgabe 1 zum Fall.\nLesen die Karten vor und tragen Erhitzen, Kühlung und Haltbarkeit ein.\nStellen fest: „Nur verschlossene H-Milch braucht keinen Kühlschrank.“",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Packplan fürs Zeltlager"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Packungskarten"
+     }
+    ],
+    "kommentar": "Die Kinder holen die Regeln selbst aus den Angaben. Die Unterscheidung offen und verschlossen wird sofort gesichert, weil der Plan an ihr hängt.",
+    "auftrag": [
+     "18 Minuten",
+     "Lest die Packungskarten und füllt die Tabelle aus.",
+     "Im Viererteam mit Rollen",
+     "Packungskarten, für Basis die Sortierfelder",
+     "Fertig, wenn alle Zeilen ausgefüllt sind.",
+     "Vergleich an der Tafel",
+     "Aufgaben 1 und 2"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Legt die Packungskarten zuerst auf die Felder „braucht Kühlung“ und „hält verschlossen ohne“ und füllt dann die Spalte „ohne Kühlung“ aus."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Füllt alle Spalten aus und erklärt im Team, warum stärker erhitzte Milch länger hält."
+     }
+    ]
+   },
+   {
+    "phase": "Unser Packplan",
+    "min": 22,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     2,
+     4
+    ],
+    "lehrer": "Liest Aufgabe 3 vor und klärt: „Freitagfrüh, Samstagfrüh, Sonntagfrüh. Es gibt Frischmilch mit 1 l, ESL-Milch mit 1 l und H-Milch mit 1 l, 500 ml und 200 ml.“\nFragt an den Tischen: „Was passiert mit dem, was in der Packung bleibt?“\nWeist schnelle Teams auf die Sternaufgaben hin.",
+    "kinder": "Rechnen den Bedarf für einen Morgen aus: 6 mal 200 ml.\nWählen Packungen für jeden Tag und entscheiden, wo sie stehen.\nBegründen im Team die Größe, zum Beispiel: „1 l und 200 ml, dann bleibt nichts offen.“",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Packplan fürs Zeltlager"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Packungsgrößen zum Legen"
+     }
+    ],
+    "kommentar": "Menge und Kühlung müssen zugleich stimmen, so wird aus Wissen eine Entscheidung. Mehrere Pläne sind richtig, das gibt der Prüfkonferenz Stoff.",
+    "auftrag": [
+     "22 Minuten",
+     "Plant die Milch für drei Frühstücke.",
+     "Im Viererteam",
+     "Tabelle aus Aufgabe 2 und Packungskärtchen",
+     "Fertig, wenn jeder Tag Packung, Platz und Rest hat.",
+     "Prüfkonferenz mit dem Nachbarteam",
+     "Aufgaben 3 bis 5"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Legt mit den Packungskärtchen 1200 ml je Morgen zusammen und trägt ein, was gelegt wurde."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Rechnet zusätzlich die Gesamtmenge und die Zahl der 200-ml-Päckchen aus und erklärt das Erhitzen (Aufgaben 4 und 5)."
+     }
+    ]
+   },
+   {
+    "phase": "Bewegungspause: Kühlkette",
+    "min": 4,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Bewegungspause"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Ruft: „Kühlschrank!“ Alle machen sich klein und zittern. „Zelt in der Sonne!“ Alle fächeln sich Luft zu. „H-Milch!“ Alle stehen fest wie ein verschlossener Karton.",
+    "kinder": "Bewegen sich passend und setzen sich danach an ihre Tische.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "freier Platz neben den Stühlen"
+     }
+    ],
+    "kommentar": "Nach fünfzig Minuten Lesen und Rechnen lockert kurze Bewegung. Die Rufe wiederholen nebenbei die Lagerbedingungen."
+   },
+   {
+    "phase": "Prüfkonferenz",
+    "min": 18,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Partnerkontrolle",
+     "Gruppentausch"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Paart die Teams und erklärt: „Zwei bleiben und erklären, zwei prüfen beim Nachbarn. Nach 5 Minuten tauscht ihr.“\nVerlangt zu jedem Nein eine Begründung aus der Tabelle.\nGibt nach dem Tausch 6 Minuten zum Überarbeiten.\nGreift einen strittigen Fall für alle auf, zum Beispiel eine halbe Literpackung am Samstag.",
+    "kinder": "Erklären den eigenen Plan und prüfen den fremden mit den vier Fragen.\nSagen: „Euer Rest vom Samstag steht offen im Zelt.“\nVerbessern den eigenen Plan in einer anderen Farbe.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Packplan fürs Zeltlager"
+     },
+     {
+      "typ": "frei",
+      "name": "je Kind 1 andersfarbiger Stift"
+     }
+    ],
+    "kommentar": "Fremde Augen finden offene Reste, die man selbst überliest. Das Überarbeiten macht die Rückmeldung wirksam.",
+    "auftrag": [
+     "18 Minuten",
+     "Prüft den Plan eures Nachbarteams und verbessert danach euren.",
+     "Zwei bleiben, zwei gehen",
+     "Die vier Prüffragen",
+     "Fertig, wenn alle vier Fragen beantwortet sind und der eigene Plan überarbeitet ist.",
+     "Änderungen in zweiter Farbe",
+     "Aufgabe 6"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Stellt je eine Prüffrage vor und kreuzt an."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Begründet jedes Nein und schlägt eine bessere Packungswahl vor."
+     }
+    ]
+   },
+   {
+    "phase": "Vom Zelt in die Küche",
+    "min": 10,
+    "soz": [
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Schreiben"
+    ],
+    "tz": [
+     5
+    ],
+    "lehrer": "Fragt: „Welche Regeln aus dem Zeltlager gelten auch bei euch in der Küche?“\nBietet Satzstreifen an und lässt drei Regeln schreiben.\nErinnert: „Das Datum gilt nur für die verschlossene Packung.“",
+    "kinder": "Schreiben drei Regeln, zum Beispiel: „Offene Milch verschließe ich und verbrauche sie bald.“",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1",
+      "name": "Packplan fürs Zeltlager"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Satzstreifen für die Regeln"
+     }
+    ],
+    "kommentar": "Die Übertragung in den Alltag zeigt, was über den Fall hinaus verstanden ist. Einzelarbeit macht den Stand jedes Kindes sichtbar."
+   },
+   {
+    "phase": "Reflexion: Was nehmt ihr mit ins Lager?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Blitzlicht"
+    ],
+    "tz": [
+     4,
+     5
+    ],
+    "lehrer": "Liest den Fall noch einmal vor: „Was hätte Mats anders machen können?“\nFragt zwei Teams: „Welche Packungsgröße habt ihr gewählt? Was spricht dagegen?“\nStellt die Frage: „Die Frischmilch zu Hause ist einen Tag über dem Datum, verschlossen und gekühlt. Was tust du?“",
+    "kinder": "Nennen Ursachen und Auswege: „H-Milch nehmen“, „nur so viel öffnen, wie wir brauchen“.\nWägen ab: „Kleine Päckchen machen mehr Müll, aber nichts verdirbt.“\nAntworten: „Erst riechen und probieren, nicht gleich wegschütten.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "die Pläne der Teams"
+     }
+    ],
+    "kommentar": "Der Rückbezug auf den Fall schließt die Frage der Stunde. Die letzte Aufgabe trennt verschlossene, gekühlte Ware von warm gestandener."
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Der halbe Liter am Abend",
+   "min": 8,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Think-Pair-Share"
+   ],
+   "tz": [
+    4,
+    5
+   ],
+   "lehrer": "Liest vor: „Am Samstagabend soll es Kakao geben. Es ist warm, ihr habt noch H-Milch. Von einer 1-l-Packung braucht ihr nur die Hälfte. Was macht ihr?“\nLässt zu zweit entscheiden und begründen.",
+   "kinder": "Überlegen: „Zwei Päckchen zu 200 ml mehr mitnehmen statt den Liter zu öffnen.“ „Den Liter nur öffnen, wenn alle mittrinken.“",
+   "medien": [
+    {
+     "typ": "karten",
+     "ref": "k3",
+     "name": "Packungsgrößen zum Legen"
+    }
+   ],
+   "kommentar": "Lohnt sich für die Klasse, wenn die Prüfkonferenz zügig war. Die Kinder wenden die Regel auf eine neue Tageszeit an. Das Stundenziel ist auch ohne sie erreicht."
+  },
+  "vorher": [
+   {
+    "t": "Leere, ausgespülte Packungen von Frischmilch, ESL-Milch und H-Milch in verschiedenen Größen sammeln",
+    "tage": 7
+   },
+   {
+    "t": "Blätter kopieren, Karten drucken und je Team in einen Umschlag legen",
+    "tage": 1
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Fallgeschichte",
+    "art": "text",
+    "text": "Mats im Zelt\n\nAm Freitagabend gießt sich Mats ein Glas Frischmilch ein. Die Packung stellt er offen neben seinen Schlafsack. Die Nacht ist warm.\nAm Samstagmorgen schüttet er den Rest über sein Müsli. Er hält die Schüssel an die Nase und verzieht das Gesicht. „Das riecht aber komisch“, sagt er.\n\nRegel für alle: Milch, die offen und warm gestanden hat, probieren wir nicht. Wir fragen Erwachsene."
+   },
+   {
+    "id": "k2",
+    "name": "Packungskarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Frischmilch, 1 l. Pasteurisiert: kurz auf 72 bis 75 °C erhitzt. Kühlen! Verschlossen 7 bis 10 Tage, offen bis 5 Tage.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "ESL-Milch „länger frisch“, 1 l. Kurz auf mindestens 85 bis 127 °C erhitzt. Gekühlt bis zu 3 Wochen.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "H-Milch, 1 l, 500 ml oder 200 ml. Kurz auf mindestens 135 bis 150 °C erhitzt. Verschlossen ohne Kühlung 3 bis 6 Monate, offen gekühlt etwa 7 Tage.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Joghurt und Käse. Milchprodukte verderben leicht und gehören in den Kühlschrank.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Feld: braucht Kühlung",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M32 6v52M10 19l44 26M54 19L10 45M26 10l6 6 6-6M26 54l6-6 6 6'/></svg>"
+     },
+     {
+      "v": "Feld: hält verschlossen ohne Kühlschrank",
+      "r": "",
+      "bild": "zeichen:sonne"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Packungsgrößen zum Legen",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Frisch 1 l",
+      "r": "",
+      "bild": "",
+      "n": 1
+     },
+     {
+      "v": "ESL-Milch 1 l",
+      "r": "",
+      "bild": "",
+      "n": 1
+     },
+     {
+      "v": "H-Milch 1 l",
+      "r": "",
+      "bild": "",
+      "n": 3
+     },
+     {
+      "v": "H-Milch 500 ml",
+      "r": "",
+      "bild": "",
+      "n": 3
+     },
+     {
+      "v": "H-Milch 200 ml",
+      "r": "",
+      "bild": "",
+      "n": 6
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Satzstreifen für die Regeln",
+    "art": "karten",
+    "gr": "streifen",
+    "stufe": "basis",
+    "saetze": 12,
+    "liste": [
+     {
+      "v": "Milch stelle ich …",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Eine offene Packung …",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Ist das Datum abgelaufen, …",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Beim Zubereiten …",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   }
+  ],
+  "material": "je Kind 1 Blatt „Unser Packplan fürs Zeltlager“, 1 Bleistift, 1 andersfarbiger Stift\n1 leere Milchpackung und 1 Tuch für den Einstieg, gesammelte Leerpackungen als Anschauung\nje Team 1 Umschlag mit Karten",
+  "notizen": "Plan B\n– Zeit knapp: nur Samstag planen, Freitag und Sonntag mündlich.\n– Kein Kartendruck: Packungskarte an die Tafel schreiben.\nErwartetes Ergebnis\n– Freitag Frisch- oder ESL-Milch aus der Kühltasche möglich, ab Samstag nur verschlossene H-Milch in Größen, die am selben Morgen leer werden, etwa 1 l und 200 ml.\n– 3600 ml für drei Morgen, 18 Päckchen zu 200 ml.\nSicherheit\n– Nur saubere, leere Packungen verwenden, nichts verkosten. Kinder mit Milcheiweißallergie planen mit und dürfen eine Alternative eintragen, wenn sie lange haltbar ist.\nOrganisation\n– Feste Teams, Rollenkarten sind nicht nötig, die Rollen reihum ansagen.",
+  "dida": {
+   "exemplar": "Die Milch im Zelt steht für alle verderblichen Lebensmittel. An ihr lernen die Kinder, dass Haltbarkeit von der Behandlung, vom Verschluss und von der Temperatur abhängt. Dieselben drei Fragen lassen sich an Saft, Wurst oder gekochte Nudeln stellen.",
+   "gegenwart": "Viertklässler packen Brotdosen, holen sich Milch aus dem Kühlschrank und fahren auf Klassenfahrt oder zelten im Garten. Ein Datum auf der Packung kennen sie, meist als Verfallsdatum, nach dem alles weg muss. Entscheidungen über Lagerung treffen sie allmählich selbst.",
+   "zukunft": "Angaben auf Verpackungen auswerten, Mengen planen und zwischen Sicherheit, Müll und Geschmack abwägen sind Bausteine bewussten Einkaufens. In der weiterführenden Schule kommen Keime und Konservierung hinzu, für die hier die Beobachtung angelegt wird.",
+   "struktur": "Erhitzen verringert Keime; je stärker erhitzt, desto länger hält die verschlossene Packung. Mit dem Öffnen und mit Wärme beginnt das Verderben schneller. Daraus folgt die Planung: Was ungekühlt steht, muss verschlossen und ultrahocherhitzt sein, und eine geöffnete Packung sollte sofort leer werden.",
+   "zugang": "Der Fall vom seltsam riechenden Müsli ist sofort vorstellbar und bleibt ohne Erklärung stehen. Das Zeltlager mit nur einem Tag Kühlung macht aus der Erklärung eine Aufgabe mit Bedingungen. Die Packungsangaben werden gebraucht, weil der Plan sonst nicht gelingt.",
+   "bildung": "Die Kinder erfahren, dass man Lebensmitteln ihre Gefahr nicht immer ansieht und dass Angaben darauf helfen, sie zu beurteilen. Sie erleben sich als Planende, deren Entscheidung Folgen für andere hat, für die Zeltgruppe und für den Müll, und die man begründen und ändern kann.",
+   "reduktion": "Ausgewählt sind drei Trinkmilchsorten und als Sammelkarte Joghurt und Käse. Rohmilch, Homogenisieren und Fettstufen bleiben weg. Die Zahlen zur Haltbarkeit sind Richtwerte und werden als solche von den Karten übernommen. Warum Käse in der Praxis manchmal länger ungekühlt liegt, wird nicht behandelt; für das Lager gilt die vorsichtige Regel.",
+   "lernaufgabe": "„Plant für sechs Kinder die Milch für drei Frühstücke. Nur am ersten Tag könnt ihr kühlen, und nichts soll verderben oder weggeschüttet werden.“ Die Aufgabe hat mehrere Lösungen und zwingt dazu, Angaben zu lesen, zu rechnen und eine Wahl gegenüber anderen zu verteidigen.",
+   "methodik": "Zuerst wird gelesen, dann geplant; umgekehrt würden die Teams mit Alltagsvermutungen Pläne festschreiben. Die Teams arbeiten am selben Fall, damit die Prüfkonferenz vergleichen kann. Zwei bleiben und zwei gehen, so muss jedes Kind entweder erklären oder prüfen. Die Küchenregeln schreibt jedes Kind allein, weil hier der eigene Stand sichtbar werden soll.",
+   "diff": "Alle lesen Karten, planen und prüfen. Basis sortiert auf zwei Felder und legt Mengen mit Packungskärtchen, bevor sie einträgt. Erweitert rechnet die Gesamtmenge und erklärt das Erhitzen in den Sternaufgaben. Die Lehrkraft entscheidet nach der ersten Tabellenzeile: Wer Angaben dort verwechselt, bekommt die Sortierfelder.",
+   "schwierig": "„Offen“ und „verschlossen“ werden vermischt: die Kinder auf der Karte den Unterschied mit zwei Farben markieren lassen. Teams öffnen einen Liter und lassen einen Rest: nach dem Verbleib fragen. Die Rechnung mit Litern und Millilitern stockt: nur in Millilitern rechnen und 1 l als 1000 ml an die Tafel schreiben.",
+   "momente": "Beim Eintragen: Unterscheidet das Kind verschlossene und geöffnete Packung? Beim Planen: Prüft es selbst, ob ein Rest bleibt? In der Prüfkonferenz: Stützt es ein Nein auf eine Angabe der Karte? Bei der letzten Kreisfrage zeigt sich, ob das Datum noch als Wegwerfbefehl verstanden wird."
+  },
+  "ziele": [
+   "Der Schüler kann mit den Packungskarten vollständig Erhitzung, Haltbarkeit und Lagerung verschiedener Milchsorten zusammenstellen.",
+   "Der Schüler kann im Team für sechs Kinder passend zu Menge und Kühlung einen Packplan für drei Frühstücke entwickeln.",
+   "Der Schüler kann am Plan eines Nachbarteams sachlich anhand von vier Prüffragen Schwachstellen benennen.",
+   "Der Schüler kann in der Entscheidung für eine Packungsgröße nachvollziehbar Sicherheit, Verpackungsmüll und Geschmack abwägen.",
+   "Der Schüler kann aus den Ergebnissen verständlich drei Lagerregeln für die Küche zu Hause formulieren."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Packplan fürs Zeltlager",
+   "s": {
+    "titel": "Unser Packplan fürs Zeltlager",
+    "klasse": "4",
+    "lin": "4",
+    "groesse": 13
+   },
+   "bs": [
+    {
+     "anw": "Der Fall: Warum riecht das Müsli von Mats so seltsam? Nenne zwei Gründe.",
+     "loesung": "Die Milch war angebrochen und stand die ganze Nacht warm. Frischmilch verdirbt leicht und gehört in den Kühlschrank.",
+     "niveau": 0,
+     "z": 2,
+     "lin": "4",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Forscht mit den Packungskarten und füllt die Tabelle aus.",
+     "loesung": "",
+     "niveau": 0,
+     "z": 0,
+     "lin": "4",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Packung",
+       "erhitzt auf",
+       "verschlossen ohne Kühlung?",
+       "so lange haltbar"
+      ],
+      [
+       "Frischmilch",
+       "[72 bis 75 °C]",
+       "[nein]",
+       "[gekühlt 7 bis 10 Tage, geöffnet bis 5 Tage]"
+      ],
+      [
+       "ESL-Milch",
+       "[85 bis 127 °C]",
+       "[nein]",
+       "[gekühlt bis 3 Wochen]"
+      ],
+      [
+       "H-Milch",
+       "[135 bis 150 °C]",
+       "[ja]",
+       "[3 bis 6 Monate, geöffnet und gekühlt etwa 7 Tage]"
+      ],
+      [
+       "Joghurt und Käse",
+       "—",
+       "[nein]",
+       "—"
+      ]
+     ],
+     "zl": 5,
+     "sp": 4,
+     "kopf": true,
+     "zh": 10,
+     "align": "links",
+     "breiten": "inhalt",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": true
+    },
+    {
+     "anw": "Plant die Milch für 6 Kinder. Jedes Kind bekommt jeden Morgen 200 ml. Die Kühltasche hält nur am Freitag kalt.",
+     "loesung": "",
+     "niveau": 0,
+     "z": 0,
+     "lin": "4",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Frühstück",
+       "Welche Packungen?",
+       "Wo steht sie?",
+       "Bleibt ein Rest?"
+      ],
+      [
+       "Freitag",
+       "[1 l Frischmilch und 1 Päckchen H-Milch (200 ml)]",
+       "[Kühltasche]",
+       "[nein]"
+      ],
+      [
+       "Samstag",
+       "[1 l H-Milch und 1 Päckchen (200 ml)]",
+       "[verschlossen im Zelt, im Schatten]",
+       "[nein]"
+      ],
+      [
+       "Sonntag",
+       "[1 l H-Milch und 1 Päckchen (200 ml)]",
+       "[verschlossen im Zelt, im Schatten]",
+       "[nein]"
+      ]
+     ],
+     "zl": 4,
+     "sp": 4,
+     "kopf": true,
+     "zh": 13,
+     "align": "links",
+     "breiten": "inhalt",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": true
+    },
+    {
+     "anw": "Wie viele Milliliter Milch braucht ihr für alle drei Frühstücke? Wie viele Päckchen mit 200 ml wären das?",
+     "loesung": "6 · 200 ml = 1200 ml an einem Morgen. 3 · 1200 ml = 3600 ml. 3600 ml : 200 ml = 18 Päckchen.",
+     "niveau": 2,
+     "z": 2,
+     "lin": "4",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Erkläre den Unterschied zwischen pasteurisierter und ultrahocherhitzter Milch. Warum darf nur eine davon ungekühlt ins Zelt?",
+     "loesung": "Pasteurisierte Milch wird nur kurz auf 72 bis 75 °C erhitzt, ultrahocherhitzte auf mindestens 135 bis 150 °C. Das tötet Keime ab. Nur die verschlossene H-Milch hält ungekühlt.",
+     "niveau": 3,
+     "z": 3,
+     "lin": "4",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Prüfkonferenz: Prüft den Packplan eines anderen Teams.",
+     "loesung": "",
+     "niveau": 0,
+     "z": 0,
+     "lin": "4",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Prüffrage",
+       "ja",
+       "nein",
+       "Das sollte das Team ändern"
+      ],
+      [
+       "Reicht die Milch jeden Morgen für 6 Kinder?",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Steht ab Samstag nur Verschlossenes ohne Kühlung da?",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Muss keine offene Packung aufgehoben werden?",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Muss nichts weggeschüttet werden?",
+       "",
+       "",
+       ""
+      ]
+     ],
+     "zl": 5,
+     "sp": 4,
+     "kopf": true,
+     "zh": 11,
+     "align": "links",
+     "breiten": "inhalt",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "anw": "Schreibe drei Regeln für die Milch in eurer Küche zu Hause auf.",
+     "loesung": "Zum Beispiel: Milch in den Kühlschrank. Geöffnete Packungen verschließen und bald verbrauchen. Nach Ablauf des Datums eine gekühlte, verschlossene Packung erst mit Nase und Zunge prüfen.",
+     "niveau": 0,
+     "z": 4,
+     "lin": "4",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

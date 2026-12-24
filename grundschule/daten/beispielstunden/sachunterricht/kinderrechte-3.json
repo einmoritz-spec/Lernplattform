@@ -1,0 +1,447 @@
+{
+ "thema": "sachunterricht/kinderrechte",
+ "titel": "Mein Name gehört zu mir: Jedes Kind wird gesehen",
+ "kurz": "Die Kinder klatschen ihre Namen, gestalten sie auf gleich großen Quadraten und hören, warum jedes Kind ein Recht auf seinen Namen hat.",
+ "klasse": "1",
+ "dauer": 45,
+ "funktion": "Einführung",
+ "plan": {
+  "grobziel": "Am eigenen Namen ein Recht entdecken, das für alle Kinder gleich gilt",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-s-22",
+    "t": "die Bedeutung von Schülerinnen und Schülerrechten als universelle Grundrechte verstehen"
+   }
+  },
+  "kinderziel": "Heute gestalte ich meinen Namen und höre, dass jedes Kind ein Recht darauf hat.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "im Namensecho",
+     "mass": "deutlich und freundlich",
+     "inhalt": "die Namen der anderen Kinder",
+     "op": "nachsprechen"
+    },
+    "th": [
+     "sozial",
+     "sach"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "beim Klatschen mit der Klasse",
+     "erw": "auch leise und mit einer eigenen Bewegung dazu"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "auf dem eigenen Quadrat",
+     "mass": "sorgfältig und mit eigener Idee",
+     "inhalt": "den eigenen Namen",
+     "op": "gestalten"
+    },
+    "th": [
+     "methode",
+     "selbst"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "nur den Anfangsbuchstaben nach der Namenskarte",
+     "erw": "den ganzen Namen ein zweites Mal in anderer Farbe oder Sprache"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "zur Geschichte vom Kind ohne Eintrag",
+     "mass": "mit eigenen Worten",
+     "inhalt": "",
+     "op": "erklären",
+     "nach": "warum jedes Kind einen Namen braucht, der aufgeschrieben ist"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "an einem Beispiel wie Arzt oder Schule",
+     "erw": "an zwei Beispielen und mit dem Satz „Jedes Kind hat ein Recht auf einen Namen“"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "vor der Namenswand",
+     "mass": "richtig",
+     "inhalt": "",
+     "op": "benennen",
+     "nach": "dass dieses Recht für alle Kinder gleich gilt"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satz „Jedes Kind hat einen Namen.“",
+     "erw": "mit dem Satz „Das ist das Recht von allen Kindern.“"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Wen suche ich?",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Lernspiel",
+     "Kreisgespräch"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Sagt: „Ich suche ein Kind. Es hat zwei Augen. Es hat Haare. Es spielt gern.“\nFragt: „Wer ist das?“\nSagt dann: „Ich suche Frau … (eigener Name).“\nFragt: „Warum ging es beim zweiten Mal sofort?“\nSagt: „Heute geht es um etwas, das jedes Kind hat: seinen Namen.“",
+    "kinder": "Schauen sich um und zeigen auf viele Kinder oder auf sich selbst.\nRufen „Das bin ich!“ oder „Das sind alle!“\nZeigen sofort auf die Lehrkraft.\nAntworten etwa „Weil Sie den Namen gesagt haben“.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Rätselsätze"
+     }
+    ],
+    "kommentar": "Die Beschreibung passt auf alle. Die Kinder merken selbst, dass erst der Name ein Kind eindeutig macht."
+   },
+   {
+    "phase": "Namensecho",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Vormachen",
+     "Lernspiel"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Macht mit dem eigenen Namen vor: klatschen nach Silben, flüstern, rufen, eine kleine Bewegung.\nLädt reihum jedes Kind ein: „Wie möchtest du genannt werden?“\nSpricht das Echo mit der Klasse vor, achtet auf die richtige Aussprache und fragt bei Unsicherheit beim Kind nach.\nNach der Hälfte: alle stehen auf, strecken sich und setzen sich wieder.\nLobt am Schluss: „Jeder Name hat seinen Platz bekommen.“",
+    "kinder": "Schauen zu.\nSagen den Namen, mit dem sie gerufen werden möchten, mit Klatschen und Bewegung. Wer nicht mag, lässt die Nachbarin oder den Nachbarn klatschen.\nSprechen, klatschen und bewegen nach.\nBewegen sich kurz mit.\nHören zu.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Klangzeichen"
+     }
+    ],
+    "kommentar": "Jeder Name wird von allen wiederholt und richtig gesprochen. Das zeigt Achtung, ohne dass jemand etwas Privates erzählen muss."
+   },
+   {
+    "phase": "Mein Name auf meinem Quadrat",
+    "min": 12,
+    "soz": [
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Vormachen"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Zeigt die gleich großen Quadrate: „Alle sind gleich groß. Jeder Name bekommt gleich viel Platz.“\nMacht an einem Quadrat vor: Name schreiben oder stempeln, mit Wachsmalern und Papierschnipseln schmücken.\nVerteilt Quadrate und Namenskarten.\nGeht herum, liest Namen vor und fragt: „Magst du etwas zu deinem Namen erzählen?“ Ein Nein ist in Ordnung.",
+    "kinder": "Sehen die Quadrate an.\nSchauen beim Vormachen zu.\nHolen ihr Material.\nGestalten ihren Namen. Wer mag, erzählt etwas.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Namenskarte zum Abschauen"
+     },
+     {
+      "typ": "frei",
+      "name": "24 Quadrate aus Tonkarton, 15 × 15 cm"
+     },
+     {
+      "typ": "frei",
+      "name": "4 Sätze Buchstabenstempel und Stempelkissen"
+     },
+     {
+      "typ": "frei",
+      "name": "Wachsmalstifte, bunte Papierschnipsel, Klebestifte"
+     }
+    ],
+    "kommentar": "Gleich große Quadrate machen Gleichheit sichtbar. Die Kinder wählen selbst, wie viel Schrift sie gestalten.",
+    "auftrag": [
+     "12 Minuten",
+     "Mach deinen Namen schön.",
+     "Jedes Kind für sich",
+     "Namenskarte, Stempel, Vormachquadrat",
+     "Fertig, wenn dein Name oder dein erster Buchstabe zu sehen ist.",
+     "Zeig es deinem Nachbarkind.",
+     "Namensquadrat"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Gestaltet den ersten Buchstaben groß, die Namenskarte liegt daneben, die Lehrkraft schreibt den Rest mit Bleistift vor."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Schreibt den ganzen Namen und dazu ein zweites Mal in einer anderen Farbe oder, wenn das Kind mag, in einer Sprache der Familie."
+     }
+    ]
+   },
+   {
+    "phase": "Ein Kind, das niemand aufschreibt",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Erzählen",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Liest die kurze Geschichte vom Kind Lumi vor.\nFragt: „Wer weiß dann, dass Lumi da ist?“ Sammelt: Arzt, Schule, Amt.\nZeigt die Rechtekarte „Jedes Kind hat ein Recht auf seinen Namen“ und liest sie vor.\nFragt: „Gilt das nur für Kinder bei uns?“\nErklärt: „Das steht in einem Vertrag, dem fast alle Länder zugestimmt haben. Er gilt für Kinder auf der ganzen Welt.“",
+    "kinder": "Hören zu.\nVermuten: „Der Arzt nicht“, „Die Schule kann sie nicht anmelden.“\nSprechen den Satz mit.\nAntworten etwa „Nein, für alle Kinder.“\nStaunen und fragen nach.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Geschichte von Lumi"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Rechtekarte"
+     }
+    ],
+    "kommentar": "Die erfundene Figur macht die Folge eines fehlenden Eintrags greifbar, ohne ein Kind der Klasse zu meinen."
+   },
+   {
+    "phase": "Reflexion: Die Namenswand",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Präsentation",
+     "Daumenprobe"
+    ],
+    "tz": [
+     4,
+     1
+    ],
+    "lehrer": "Hängt die Karte „Jedes Kind“ in die Mitte der Tafel.\nLässt jedes Kind sein Quadrat rundherum befestigen, immer sechs Kinder gleichzeitig, keines oben oder unten besser.\nFragt: „Ist ein Name wichtiger als ein anderer?“\nDaumenprobe: „Jedes Kind hat ein Recht auf seinen Namen.“\nSchließt: „Morgen hängt die Wand in unserem Klassenraum.“",
+    "kinder": "Sehen zu.\nHängen ihre Quadrate auf und lesen oder nennen ihren Namen.\nAntworten „Nein, alle sind gleich wichtig.“\nZeigen mit dem Daumen.\nHören zu.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Überschrift der Wand"
+     },
+     {
+      "typ": "frei",
+      "name": "Klebepunkte oder Magnete"
+     }
+    ],
+    "kommentar": "Die Wand ohne Reihenfolge hält fest, dass das Recht für jedes Kind gleich gilt."
+   }
+  ],
+  "material": "24 Quadrate aus Tonkarton 15 × 15 cm und einige Ersatzquadrate\n4 Sätze Buchstabenstempel mit Stempelkissen, Wachsmalstifte, bunte Papierschnipsel, Klebestifte\nMagnete oder Klebepunkte für die Wand, Klangzeichen\nReserve: je Paar 1 gefaltetes Blatt A5",
+  "notizen": "Plan B\n– Zeit knapp: beim Gestalten nur stempeln oder schreiben, Schmücken später.\n– Ein Kind möchte seinen Namen nicht vorsagen: Das Nachbarkind klatscht ein Zeichen, der Name steht später auf dem Quadrat.\n– Wer früh fertig ist, legt seinen Namen mit Steinchen nach.\nErwartete Ergebnisse\n– „Ohne Namen weiß die Ärztin nicht, wer das ist.“ „Jedes Kind hat einen Namen.“\nSensibel umgehen\n– Niemand muss etwas über Herkunft, Familie oder die Geschichte seines Namens sagen.\n– Erzählt ein Kind, dass es selbst nicht eingetragen ist, wird das nicht vor der Klasse vertieft. Später unter vier Augen und mit der Schulsozialarbeit sprechen.",
+  "sachanalyse": "Das Recht auf den Namen\n– Nach der Geburt ist ein Kind in ein Register einzutragen [[krkwl]]\n– Jedes Kind hat von Geburt an das Recht auf einen Namen [[krkwl]]\n– Dazu gehört auch das Recht, eine Staatsangehörigkeit zu erwerben [[krkwl]]\nDie Konvention\n– Die Konvention hat 54 Artikel [[mkr 2]]\n– Die Rechte gelten weltweit für alle jungen Menschen von 0 bis 18 Jahren [[mkr 2]]\n– Alle Kinder haben die gleichen Rechte, kein Kind darf benachteiligt werden [[mkr 2]]\n– Kinder haben das Recht, dass ihr Privatleben und ihre Würde geachtet werden [[mkr 2]]\n– Seit 2015 sind die USA der einzige Staat, der die Konvention nicht ratifiziert hat [[vnkrk16]]\nKinder und Gerechtigkeit\n– Schon kleine Kinder haben ein Gefühl dafür, was gerecht ist [[biethand18 284]]",
+  "lernvoraussetzungen": "Die Kinder kennen ihren Rufnamen und können ihn nennen. Manche schreiben ihn bereits, andere nur den ersten Buchstaben.",
+  "lv": {
+   "vw": [
+    {
+     "t": "sich im Sitzkreis abwechseln",
+     "kb": "selbst",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "den eigenen Namen nennen und teilweise schreiben",
+     "kb": "sach",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "zu einer Geschichte eine Vermutung sagen",
+     "kb": "methode",
+     "tz": [
+      3,
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Ein Recht ist etwas, das man sich verdienen muss."
+    },
+    {
+     "t": "Namen sind nur Wörter, die man beliebig ändern kann."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Namenskarte und vorgeschriebener Name für Kinder mit Unterstützungsbedarf",
+     "art": "diff"
+    },
+    {
+     "t": "Zweite Fassung des Namens für sichere Schreiber",
+     "art": "diff"
+    },
+    {
+     "t": "Aussprache der Namen beim Kind erfragen und üben",
+     "art": "sprache"
+    },
+    {
+     "t": "Quadrate und Stempel vorher bereitlegen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann im Namensecho deutlich und freundlich die Namen der anderen Kinder nachsprechen.",
+   "Der Schüler kann auf dem eigenen Quadrat sorgfältig und mit eigener Idee den eigenen Namen gestalten.",
+   "Der Schüler kann zur Geschichte vom Kind ohne Eintrag mit eigenen Worten erklären, warum jedes Kind einen Namen braucht, der aufgeschrieben ist.",
+   "Der Schüler kann vor der Namenswand richtig benennen, dass dieses Recht für alle Kinder gleich gilt."
+  ],
+  "vorher": [
+   {
+    "t": "Mit jedem neuen Kind klären, wie sein Name gesprochen wird",
+    "tage": 2
+   },
+   {
+    "t": "Für jedes Kind eine Namenskarte mit großen Druckbuchstaben von Hand beschriften",
+    "tage": 3
+   },
+   {
+    "t": "24 Quadrate aus Tonkarton zuschneiden, Stempel und Schnipsel bereitlegen",
+    "tage": 1
+   },
+   {
+    "t": "Geschichte, Rätselsätze, Rechtekarte und Überschrift drucken",
+    "tage": 1
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Rätselsätze",
+    "art": "text",
+    "text": "Ich suche ein Kind.\nEs hat zwei Augen.\nEs hat Haare.\nEs spielt gern.\nWer ist das?\n(Alle Sätze passen auf viele Kinder. Darum geht es.)"
+   },
+   {
+    "id": "k2",
+    "name": "Namenskarte zum Abschauen",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 24,
+    "liste": [
+     {
+      "v": "Mein Name",
+      "r": "",
+      "bild": "malen"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Geschichte von Lumi",
+    "art": "text",
+    "text": "Lumi wird geboren.\nSie lacht, sie schläft, sie hat Hunger.\nAber niemand schreibt sie auf. In keinem Buch beim Amt steht ihr Name.\nAls Lumi krank wird, fragt die Ärztin: „Wer bist du?“\nAls sie in die Schule soll, findet die Schule sie nicht.\nWer weiß, dass Lumi da ist?"
+   },
+   {
+    "id": "k4",
+    "name": "Rechtekarte",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Jedes Kind hat ein Recht auf seinen Namen.",
+      "r": "",
+      "bild": "zeichen:ja"
+     }
+    ]
+   },
+   {
+    "id": "k5",
+    "name": "Überschrift der Wand",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Jedes Kind",
+      "r": "",
+      "bild": "zeichen:gruppe"
+     }
+    ]
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Lumi wird eingetragen",
+   "min": 6,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Rollenspiel"
+   ],
+   "tz": [
+    3
+   ],
+   "lehrer": "Gibt jedem Paar ein gefaltetes Blatt als „Buch vom Amt“: „Ein Kind arbeitet im Amt. Das andere bringt Lumi und sagt: Das ist Lumi. Das Amt schreibt oder malt sie ein.“\nFragt danach: „Die Ärztin schaut ins Buch. Was weiß sie jetzt?“\nLässt die Rollen tauschen, dann trägt das Amt das Partnerkind ein.",
+   "kinder": "Spielen Amt und Eltern, schreiben den ersten Buchstaben oder malen ein Zeichen neben den Namen.\nSagen: „Jetzt weiß sie, dass Lumi da ist.“\nTauschen die Rollen.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "je Paar 1 gefaltetes Blatt A5 und 1 Stift"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn die Geschichte früh besprochen ist. Im Spiel tun die Kinder selbst, was bei Lumi fehlte, und erleben den Eintrag als Handlung. Für das Stundenziel ist es nicht nötig."
+  },
+  "dida": {
+   "exemplar": "Der Name ist das Recht, das jedes Kind der Klasse sichtbar bei sich trägt. An ihm lässt sich zeigen, was auch für die anderen Kinderrechte gilt: Man muss nichts dafür tun, und es steht dem Kind neben mir genauso zu.",
+   "gegenwart": "Erstklässler schreiben ihren Namen gerade selbst, finden ihn an Haken und Fach und merken genau, wenn jemand ihn falsch sagt. Ein richtig gesprochener Name ist für sie jetzt ein Zeichen, dazuzugehören, besonders in der neuen Klasse.",
+   "zukunft": "Aus „Jedes Kind hat ein Recht auf seinen Namen“ kann später die Einsicht wachsen, dass Rechte aufgeschrieben sind und für alle gelten. Daran schließen Regeln der Klasse, der Klassenrat und in Klasse 3 das Unterscheiden von Wunsch und Recht an.",
+   "struktur": "Ein Name macht aus „ein Kind“ ein bestimmtes Kind. Erst wenn er aufgeschrieben ist, können Arzt, Schule und Amt dieses Kind wiederfinden. Weil das für jedes Kind wichtig ist, gehört der Name allen Kindern als Recht, keinem mehr als dem anderen.",
+   "zugang": "Die Beschreibung „zwei Augen, Haare, spielt gern“ passt auf alle und führt ins Leere, der Name trifft sofort. Die Figur Lumi, die niemand aufschreibt, macht aus dem selbstverständlichen Namen die Frage, was ohne Eintrag geschieht.",
+   "bildung": "Die Kinder erfahren, dass sie als einzelne Person gemeint sind und dass andere dasselbe für sich beanspruchen dürfen. Daran hängt, den eigenen Namen zu zeigen und den des anderen richtig auszusprechen und stehen zu lassen.",
+   "reduktion": "Von Artikel 7 bleiben Name und Eintrag, Staatsangehörigkeit bleibt weg. „Amt“ und „Buch“ stehen für das Geburtenregister. Dass Kinder ohne Eintrag auch Hilfe bekommen können, wird nicht ausgeführt, die Aussage, dass er Arzt und Schule erleichtert, bleibt richtig.",
+   "lernaufgabe": "„Mach deinen Namen schön, auf einem Quadrat, so groß wie alle anderen. Überlege dann: Wer weiß, dass Lumi da ist?“ Die Gestaltung gibt jedem Kind etwas Eigenes, die Frage zu Lumi macht daraus ein Nachdenken über das Recht.",
+   "methodik": "Das Namensecho steht vor dem Gestalten, damit zuerst gehört wird, wie jeder Name klingt. Gleich große Quadrate zeigen Gleichheit, ohne dass ein Wort darüber nötig ist. Die Geschichte kommt nach dem eigenen Werk, weil die Kinder dann wissen, was Lumi fehlt. Ein Arbeitsblatt entfällt, es müsste gelesen werden.",
+   "diff": "Alle sprechen nach, gestalten und hängen auf. Basis: Anfangsbuchstabe mit Namenskarte, ein fester Satz zur Wand. Erweitert: ganzer Name in zweiter Fassung, zwei Beispiele, wofür ein Name gebraucht wird. Die Lehrkraft entscheidet nach dem ersten Buchstaben, ob sie den Rest vorschreibt.",
+   "schwierig": "Ein Kind will nicht klatschen: Nachbarkind übernimmt, niemand wird gedrängt. Kinder lachen über einen ungewohnten Namen: ruhig richtig vorsprechen und gemeinsam wiederholen. „Lumi hat doch einen Namen“: bestätigen und fragen, wo er aufgeschrieben steht.",
+   "momente": "Beim Echo: Spricht das Kind fremde Namen sorgfältig nach? Bei Lumi: Nennt es jemanden, der den Eintrag braucht? An der Namenswand: Sagt es „alle“ und „gleich“, oder will es sein Quadrat höher hängen? Daran sieht man, ob das Recht als gemeinsames verstanden ist."
+  }
+ },
+ "blaetter": []
+}

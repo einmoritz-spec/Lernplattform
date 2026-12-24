@@ -137,12 +137,17 @@
     "medien": [
      {
       "typ": "frei",
-      "name": "große Lernuhr, Tafelanschrieb mit Bens Rechnung"
+      "name": "große Lernuhr"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Tafelbild mit Bens Rechnung"
      },
      {
       "typ": "werkz",
       "ref": "ziehen",
-      "name": "Namen ziehen"
+      "name": "ziehen"
      }
     ],
     "kommentar": "Bens Rechnung ist ein Fehler, den man nachvollziehen kann: Er rechnet wie mit gewöhnlichen Zahlen. Die Lernuhr widerlegt ihn für alle sichtbar, das Bedürfnis nach einem besseren Weg entsteht so von selbst."
@@ -190,7 +195,7 @@
      3,
      4
     ],
-    "lehrer": "Verteilt den Ausflugsplan und bespricht die erste Zeile gemeinsam: 15 min bis 9 Uhr, 20 min danach.\nGeht herum und fragt: „Wo liegt die nächste volle Stunde? Zeig es am Zeitstrahl.“\nBietet Kindern, die unsicher sind, die Lernuhr und das Blatt „Weiterdenken“ mit den Uhren (ein Stern) an.\nGibt schnellen Paaren die Aufgaben mit zwei und drei Sternen.",
+    "lehrer": "Verteilt den Ausflugsplan und bespricht die erste Zeile gemeinsam: 15 Minuten bis 9 Uhr, 20 Minuten danach.\nGeht herum und fragt: „Wo liegt die nächste volle Stunde? Zeig es am Zeitstrahl.“\nFragt beim Rundgang von 9.35 Uhr bis 10.50 Uhr: „Wie viele Minuten sind es? Wie viele Stunden und Minuten?“",
     "kinder": "Zeichnen Bögen in den Zeitstrahl und füllen die Tabelle aus.\nErklären sich abwechselnd eine Zeile: „Bis zur vollen Stunde sind es … Minuten, dann noch …“\nPrüfen die Dauer an der Lernuhr, wenn sie unsicher sind.\nWählen Sternaufgaben: Uhren ablesen, Mias Rechnung prüfen oder den Beginn einer Führung finden.",
     "medien": [
      {
@@ -202,13 +207,18 @@
       "ref": "b2"
      },
      {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Satzanfänge zum Erklären"
+     },
+     {
       "typ": "frei",
-      "name": "je Paar eine Lernuhr"
+      "name": "je Paar 1 Lernuhr"
      },
      {
       "typ": "werkz",
       "ref": "timer",
-      "name": "Timer"
+      "name": "timer"
      }
     ],
     "kommentar": "Alle beginnen am selben Kontext, die Sternaufgaben geben Raum nach oben und unten. Das Sprechen beim Ausfüllen zwingt dazu, Zeitpunkt und Dauer auseinanderzuhalten. Erwartete Schwierigkeit: Kinder addieren die beiden Teilschritte falsch, wenn mehr als eine Stunde dabei ist.",
@@ -220,6 +230,16 @@
      "Fertig, wenn die vier Zeilen ausgefüllt sind. Profis lösen Sternaufgaben.",
      "Prüft eine Zeile an der Lernuhr.",
      "Blatt „Unser Zooausflug“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Stellt jede Zeile an der Lernuhr nach und zählt in Fünferschritten, beim Rundgang mit Hilfe der Lehrkraft. Wer fertig ist, bearbeitet im Blatt „Weiterdenken“ die Uhren mit einem Stern."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Füllt die Tabelle ohne Lernuhr aus und löst im Blatt „Weiterdenken“ Mias Rechnung und die Führung, deren Beginn gesucht ist."
+     }
     ]
    },
    {
@@ -242,8 +262,9 @@
     "kinder": "Erklären Bens Fehler mit eigenen Worten, zum Beispiel „Eine Stunde hat nur 60 Minuten, nicht 100“.\nZeigen ihren Weg.\nSchreiben die Antwort auf das Exit-Ticket und schätzen sich ein.",
     "medien": [
      {
-      "typ": "frei",
-      "name": "Tafelbild mit Zeitstrahl und Merksatz"
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Tafelbild mit Merksatz"
      },
      {
       "typ": "blatt",
@@ -253,9 +274,9 @@
     "kommentar": "Die Rückkehr zu Ben macht den Lernzuwachs sichtbar. Das Exit-Ticket mit einer neuen Zeitspanne zeigt, wer in der nächsten Stunde noch Unterstützung braucht."
    }
   ],
-  "material": "Große Lernuhr für die Tafel, je Paar eine kleine Lernuhr\nTafel: Bens Rechnung und ein Zeitstrahl\nJe Kind: Blatt „Unser Zooausflug“, ein Exit-Ticket (Blatt „Exit-Ticket“ zerschneiden), Blatt „Weiterdenken“ nach Bedarf\nTimer",
-  "notizen": "Didaktischer Schwerpunkt\n– Im Mittelpunkt steht die Zeitspanne und der Sprung zur vollen Stunde, nicht das Ablesen der Uhr. Uhrzeiten auf viertel und fünf Minuten sollten sicher sein.\n– Die Wörter Zeitpunkt und Dauer werden in jeder Phase benutzt.\n\nDifferenzierung\n– Basis: Lernuhr, erste Zeile vorgerechnet, Sätze zum Nachsprechen, Uhren-Aufgaben mit einem Stern.\n– Erweitert: eigener Rechenweg, mehr als eine Stunde, Aufgaben mit zwei und drei Sternen.\n– Sprache: Satzanfänge „Bis zur vollen Stunde sind es …“ und „Danach sind es noch …“ hängen an der Tafel.\n\nWenn die Zeit knapp wird\n– Die letzte Tabellenzeile und die Sternaufgaben werden zur Hausaufgabe, das Exit-Ticket bleibt.",
-  "sachanalyse": "Zeitpunkt und Zeitspanne\n– Die Uhr gibt Zeitpunkte an, für Zeitspannen verwendet man üblicherweise Stopp- oder Sanduhren [[pkepkgv]]\n– Aus zwei Zeitpunkten lässt sich durch Differenzbildung eine Zeitspanne berechnen [[pkepkgv]]\n– Zeitpunkte und Zeitspannen werden von Kindern nicht immer unterschieden [[pkepkmku]]\n– Für Zeitspannen gehören Stützpunkte wie Schulstunde oder große Pause zu den Vorstellungen, die Kinder aufbauen sollen [[pkepkgv]]\n\nDie Einheiten der Zeit\n– Für den Größenbereich Zeit werden keine Zehnerpotenzen genutzt, deshalb ist ein anderes Einheitensystem zu lernen als bei Längen und Gewichten [[pkepkgv]]\n– 1 h sind 60 min, 1 min sind 60 s [[ptbsi]]\n– Zeit wird nicht im Zehnersystem gerechnet: 1 h 30 min sind nicht 1,30 h [[pkdwmessen]]\n\nSachkontext Ausflug\n– Fahrpläne und Tabellen sind gebräuchliche Darstellungen, aus denen Zeitpunkte und Zeitspannen entnommen und gedeutet werden [[pkdsach 3]]\n– Ein sinnstiftender Kontext wie ein geplanter Ausflug eignet sich dafür [[pkdsach 3]]\n\nSprechweisen\n– „Viertel nach 12“, „halb 1“ für 12.30 Uhr und „Viertel vor 1“ sind umgangssprachliche Angaben [[pkddomzeit 1–2]]",
+  "material": "1 große Lernuhr, je Paar 1 Lernuhr\nJe Kind: Bleistift, 1 Exit-Ticket (aus Blatt „Exit-Ticket“)\nTimer",
+  "notizen": "Plan B\n– Zeit knapp: letzte Tabellenzeile und Sternaufgaben als Hausaufgabe, das Exit-Ticket bleibt.\n– Keine Lernuhren: je Paar ein Zifferblatt mit Minutenstrichen und zwei Büroklammern als Zeiger.\nErwartete Ergebnisse\n– Busfahrt 35 min, Rundgang 1 h 15 min, Fütterung 15 min, Picknick 45 min, Rückfahrt 35 min.\n– Weiterdenken: 30, 30, 20, 35 Minuten. Mia: 20 Minuten. Beginn der Führung 10.40 Uhr.\n– Exit-Ticket: 30 Minuten.\nOrganisation\n– Uhrzeiten auf fünf Minuten sollten vorher sicher sein.",
+  "sachanalyse": "Zeitpunkt und Zeitspanne\n– Die Uhr gibt Zeitpunkte an, für Zeitspannen verwendet man üblicherweise Stopp- oder Sanduhren [[pkepkgv]]\n– Aus zwei Zeitpunkten lässt sich durch Differenzbildung eine Zeitspanne berechnen [[pkepkgv]]\n– Ein typischer Fehler ist, Zeitpunkte und Zeitspannen nicht zu unterscheiden [[pkepkmku]]\n– Für Zeitspannen gehören Stützpunkte wie Schulstunde oder große Pause zu den Vorstellungen, die Kinder aufbauen sollen [[pkepkgv]]\n\nDie Einheiten der Zeit\n– Für den Größenbereich Zeit werden keine Zehnerpotenzen genutzt, deshalb ist ein anderes Einheitensystem zu lernen als bei Längen und Gewichten [[pkepkgv]]\n– 1 h sind 60 min, 1 min sind 60 s [[ptbsi]]\n– Zeit wird nicht im Zehnersystem gerechnet: 1 h 30 min sind nicht 1,30 h [[pkdwmessen]]\n\nSachkontext Ausflug\n– Fahrpläne und Tabellen sind gebräuchliche Darstellungen, aus denen Zeitpunkte und Zeitspannen entnommen und gedeutet werden [[pkdsach 3]]\n– Ein sinnstiftender Kontext wie ein geplanter Ausflug eignet sich dafür [[pkdsach 3]]\n\nSprechweisen\n– „Viertel nach 12“, „halb 1“ für 12.30 Uhr und „Viertel vor 1“ sind umgangssprachliche Angaben [[pkddomzeit 1–2]]",
   "lernvoraussetzungen": "Die Kinder lesen die Uhr auf fünf Minuten genau ab und kennen die Sprechweisen mit viertel und halb. Sie rechnen sicher bis 100. Dass Uhrzeiten anders gerechnet werden als Zahlen, ist für viele noch nicht klar.",
   "lv": {
    "vw": [
@@ -327,7 +348,89 @@
    "Der Schüler kann mit Hilfe des Sprungs zur vollen Stunde nachvollziehbar eine Zeitspanne in zwei Teilschritten notieren.",
    "Der Schüler kann am Ausflugsplan mit den Wörtern Zeitpunkt und Dauer den Unterschied zwischen einer Uhrzeit und einer Zeitspanne erklären.",
    "Der Schüler kann am Beispiel von Bens Rechnung nachvollziehbar begründen, warum man Uhrzeiten nicht wie gewöhnliche Zahlen voneinander abziehen darf."
-  ]
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Tafelbild: Bens Rechnung und Merksatz",
+    "art": "text",
+    "text": "Unser Zooausflug\nBen: „Der Bus fährt um 8.45 Uhr, um 9.20 Uhr sind wir da. 920 − 845 = 75. Wir fahren 75 Minuten.“\n\nWann? Zeitpunkt: 8.45 Uhr\nWie lange? Dauer: 35 Minuten\n\nvon 8.45 Uhr bis 9.00 Uhr: 15 min\nvon 9.00 Uhr bis 9.20 Uhr: 20 min\n15 min + 20 min = 35 min\n\nMerke: Eine Stunde hat 60 Minuten. Wir springen zuerst zur vollen Stunde."
+   },
+   {
+    "id": "k2",
+    "name": "Satzanfänge zum Erklären",
+    "art": "karten",
+    "gr": "streifen",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Bis zur vollen Stunde sind es …",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Danach sind es noch …",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Um … Uhr beginnt es. Es dauert …",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   }
+  ],
+  "vorher": [
+   {
+    "t": "Blätter „Unser Zooausflug“ und „Weiterdenken“ kopieren, das Exit-Ticket viermal kopieren und zerschneiden",
+    "tage": 1
+   },
+   {
+    "t": "12 Lernuhren mit gekoppelten Zeigern holen und prüfen, ob sich der Stundenzeiger mitdreht",
+    "tage": 1
+   },
+   {
+    "t": "Bens Rechnung und einen leeren Zeitstrahl an die Tafel schreiben",
+    "tage": 0
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Wann müssen wir los?",
+   "min": 6,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Think-Pair-Share"
+   ],
+   "tz": [
+    1,
+    2
+   ],
+   "lehrer": "Schreibt an: „Um 14.10 Uhr wollen wir an der Schule sein. Die Rückfahrt dauert 35 Minuten. Vorher essen wir 25 Minuten lang Eis.“\nFragt: „Wann muss der Bus abfahren? Wann beginnt das Eisessen?“",
+   "kinder": "Springen am Zeitstrahl rückwärts: 10 Minuten bis 14 Uhr, dann 25 Minuten bis 13.35 Uhr.\nSpringen weiter 25 Minuten zurück und nennen 13.10 Uhr.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "Tafel mit Zeitstrahl"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn die Tabelle früh stimmt. Gesucht ist jetzt ein Zeitpunkt statt einer Dauer, die volle Stunde hilft auch rückwärts."
+  },
+  "dida": {
+   "exemplar": "Die Busfahrt von 8.45 Uhr bis 9.20 Uhr steht für jede Zeitspanne über eine volle Stunde hinweg. An ihr zeigt sich, warum Rechnen wie mit gewöhnlichen Zahlen scheitert und wie ein Zwischenhalt bei der vollen Stunde das Problem löst.",
+   "gegenwart": "Drittklässler fragen, wie lange die Fahrt noch dauert, wann das Training endet oder ob die Pause für ein Spiel reicht. Sie sehen Uhrzeiten auf Fahrplänen und Geräten und rechnen dabei leicht wie mit Hundertern.",
+   "zukunft": "Fahrpläne mit Umstiegen, Zeiten über Mittag und Mitternacht und das Rechnen mit Sekunden bauen auf diesem Weg auf. Der Gedanke, erst bis zur nächsten vollen Einheit zu gehen, hilft auch beim Umrechnen anderer Größen.",
+   "struktur": "Zwei Zeitpunkte begrenzen eine Zeitspanne. Die Spanne lässt sich in Teilstücke zerlegen, die man addieren darf. Weil eine Stunde 60 Minuten hat, führt die volle Stunde als Haltepunkt sicher hindurch, eine Subtraktion der Zifferngruppen dagegen nicht.",
+   "zugang": "Bens Rechnung sieht richtig aus und ist es nicht. Wer abstimmt, hat eine Meinung, die die große Lernuhr bestätigt oder umwirft. Der Ausflugsplan gibt danach jeder Rechnung eine Frage, die man im Alltag wirklich hat.",
+   "reduktion": "Alle Zeiten sind auf fünf Minuten gerundet und liegen am Vormittag und frühen Nachmittag. Sekunden, Zeiten über Mitternacht und Umstiege bleiben weg. Die Uhrzeit wird mit Punkt geschrieben, ein Komma wird vermieden, damit niemand Zehntel liest.",
+   "methodik": "Der falsche Weg kommt vor dem richtigen, damit der Zeitstrahl eine Aufgabe zu lösen hat. Ein Zeitstrahl macht die Teilstücke als Längen sichtbar, die Uhr allein zeigt nur, wo der Zeiger jetzt steht. Getragen wird die Übung zu zweit, weil jede Zeile mit einem Satz erklärt wird.",
+   "diff": "Alle prüfen Bens Rechnung und füllen denselben Ausflugsplan aus. Basis nutzt die Lernuhr und die Uhrenaufgaben mit einem Stern. Erweitert arbeitet ohne Uhr und rechnet auch rückwärts. Wer die erste Zeile nicht nachstellen kann, bekommt die Lernuhr in die Hand.",
+   "schwierig": "Ein Kind zählt die Zahlen auf dem Zifferblatt als Minuten: in Fünferschritten mitsprechen lassen. 25 und 50 Minuten werden zu 75 addiert und so stehen gelassen: fragen, ob darin eine ganze Stunde steckt. Der Sprung geht über die falsche volle Stunde: die Stunde nach dem Beginn mit dem Finger suchen lassen."
+  }
  },
  "blaetter": [
   {
@@ -336,7 +439,8 @@
    "s": {
     "titel": "Unser Zooausflug",
     "groesse": 14,
-    "lin": "k7"
+    "lin": "k7",
+    "klasse": "3"
    },
    "bs": [
     {
@@ -433,7 +537,8 @@
    "s": {
     "titel": "Weiterdenken",
     "groesse": 14,
-    "lin": "k7"
+    "lin": "k7",
+    "klasse": "3"
    },
    "bs": [
     {
@@ -500,7 +605,9 @@
      "klasse": false,
      "nr": false
     },
-    "seitenzahl": false
+    "seitenzahl": false,
+    "klasse": "3",
+    "lin": "3"
    },
    "bs": [
     {

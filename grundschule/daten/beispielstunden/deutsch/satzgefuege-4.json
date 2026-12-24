@@ -1,0 +1,590 @@
+{
+ "thema": "deutsch/satzgefuege",
+ "titel": "Erst Schuhe, dann Socken? Der verrückte Morgen mit „bevor“",
+ "kurz": "Die Kinder ordnen Alltagshandlungen, sprechen Sätze mit „bevor“ und „während“ und prüfen, wann ein Satz zum Quatsch wird.",
+ "klasse": "2",
+ "dauer": 45,
+ "funktion": "Einführung",
+ "plan": {
+  "grobziel": "Zwei Handlungen mit „bevor“ und „während“ verbinden und untersuchen, wie sich beim Umstellen der Sinn ändert",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "kb": "Sprache und Sprachgebrauch untersuchen",
+   "quelle": {
+    "id": "th26-d-experimentieren",
+    "t": "Sätze umstellen und sprachliche Wirkungen entdecken"
+   }
+  },
+  "grobziel2": "Einfache Abläufe des Alltags in ganzen Sätzen verständlich beschreiben",
+  "grobMeta2": {
+   "th": [
+    "sach",
+    "sozial"
+   ],
+   "kb": "Sprechen",
+   "quelle": {
+    "id": "th26-d-2",
+    "t": "einfache Sachverhalte beschreiben"
+   }
+  },
+  "kinderziel": "Ich sage mit „bevor“ und „während“, was zuerst kommt und was gleichzeitig passiert.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit zwei Bildkarten",
+     "mass": "in der Reihenfolge des Geschehens",
+     "inhalt": "zwei Handlungen aus dem Alltag",
+     "op": "ordnen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "I",
+    "kb": "Sprache und Sprachgebrauch untersuchen",
+    "diff": {
+     "an": true,
+     "basis": "mit den Bildkarten und den zwei Satzstreifen",
+     "erw": "ohne Streifen, auch beginnend mit „Bevor“"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "zu zweit",
+     "mass": "mit dem Verb am Ende des zweiten Teils",
+     "inhalt": "einen Satz mit „bevor“ oder „während“",
+     "op": "sprechen"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "II",
+    "kb": "Sprechen",
+    "diff": {
+     "an": true,
+     "basis": "durch Zusammenlegen und Vorlesen der Satzstreifen und mit Vorspielen",
+     "erw": "auch mit „Bevor“ am Anfang"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Umstellen der Bildkarten",
+     "mass": "durch Vergleichen",
+     "inhalt": "",
+     "op": "erklären",
+     "nach": "warum ein umgestellter Satz mit „bevor“ Quatsch sein kann"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "kb": "Sprache und Sprachgebrauch untersuchen",
+    "diff": {
+     "an": true,
+     "basis": "durch Vormachen und „Das geht nicht, weil …“",
+     "erw": "und dabei sagen, welche Handlungen die Plätze getauscht haben"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "auf einem gefalteten Blatt",
+     "mass": "mit passendem Bild",
+     "inhalt": "einen richtigen Satz und einen Quatschsatz",
+     "op": "aufschreiben"
+    },
+    "th": [
+     "methode",
+     "selbst"
+    ],
+    "ab": "II",
+    "kb": "Schreiben",
+    "diff": {
+     "an": true,
+     "basis": "mit den Streifen zu Socken und Schuhen, für den Quatschsatz zwei Wörter tauschen",
+     "erw": "mit eigenen Sätzen, auch mit „während“"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Aktivierungsphase: Der verkehrte Morgen",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Vormachen",
+     "Stummer Impuls"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Spielt stumm einen Morgen: zieht den Schuh an und will die Socke darüberziehen, trocknet die Hände ab und wäscht sie danach, tut so, als beiße sie in die ungeschälte Banane.\nWartet auf die „Halt!“-Rufe.\nFragt: „Was ist verkehrt? Wie ist es richtig?“\nSagt: „Erst die Socke, dann der Schuh. Man kann auch sagen: Ich ziehe die Socken an, bevor ich die Schuhe anziehe.“ Lässt „bevor“ nachsprechen.",
+    "kinder": "Lachen und rufen „Halt!“.\nSagen: „Erst die Socke, dann der Schuh!“, „Erst waschen, dann abtrocknen!“\nSprechen das neue Wort nach: „bevor“.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 Schuh, 1 Socke, 1 Handtuch, 1 Banane"
+     }
+    ],
+    "kommentar": "Der sichtbare Fehler zwingt zum Ordnen und liefert die Sätze, die gebraucht werden.",
+    "kommentarAp": "Der Spaß am Verkehrten lädt alle ein, auch stille Kinder rufen mit."
+   },
+   {
+    "phase": "Erarbeitungsphase: Bevor und Quatsch",
+    "min": 10,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     1,
+     2,
+     3
+    ],
+    "lehrer": "Macht einmal vor: legt zwei Bildkarten, sagt den Satz und klopft auf „anziehe“.\nGibt jedem Paar einen Umschlag: „Legt und sprecht. Dann tauscht nur die zwei Bilder. Stimmt der Satz noch?“\nGeht herum und fragt: „Welches Tuwort steht ganz hinten? Geht das wirklich so?“\nLässt zum Schluss drei Paare einen richtigen Satz und einen Quatschsatz vorsprechen.",
+    "kinder": "Legen die Karten nebeneinander und sprechen den Satz.\nTauschen die Bilder und lachen über den Quatsch: „Ich ziehe die Schuhe an, bevor ich die Socken anziehe.“\nErklären, warum das nicht geht, und zeigen auf das Tuwort am Ende.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Handlungskarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Satzstreifen bevor"
+     }
+    ],
+    "kommentar": "Beim Kartentausch bleibt der Satzbau gleich, nur der Sinn kippt. So wird klar, dass „bevor“ die Reihenfolge festlegt.",
+    "kommentarAp": "Zu zweit darf jedes Kind legen und sprechen. Fehler sind hier gewollter Quatsch.",
+    "auftrag": [
+     "10 Minuten",
+     "Legt zwei Bilder, sprecht den bevor-Satz und tauscht die Bilder.",
+     "Zu zweit",
+     "Satzstreifen",
+     "Fertig, wenn beide Kartenpaare gelegt und getauscht sind.",
+     "Partnerkind prüft: Geht das wirklich?",
+     "Bevor-Sätze"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Legt Bildkarten und Streifen zusammen und liest vor. Dann tauscht es die Bilder und spielt den Quatschsatz vor."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Sagt jeden Satz auch mit „Bevor“ am Anfang und hört, dass „ziehe“ dann gleich nach dem ersten Teil kommt."
+     }
+    ]
+   },
+   {
+    "phase": "Spielphase: Während ich … Ratet!",
+    "min": 9,
+    "soz": [
+     "kl",
+     "pa"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Rollenspiel",
+     "Lernspiel"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Geht auf der Stelle und summt: „Ich summe, während ich gehe.“\nSchreibt „während“ an und fragt: „Geht das nacheinander?“\nLässt zwei Kinder eine Karte „Zwei auf einmal“ vorspielen und die Klasse den Satz bauen.\nDann spielen alle zu zweit: „Eines macht zwei Dinge zugleich, das andere sagt den Satz. Dann tauscht.“\nRuft am Ende zwei Paare nach vorn.",
+    "kinder": "Raten beim Vorspielen: „Du hüpfst, während du winkst.“\nDenken sich zu zweit eigene Paare aus, spielen und sprechen im Wechsel.\nHören, dass das Tuwort nach „während“ wieder hinten steht.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Zwei auf einmal"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Gleichzeitigkeit kann man nicht in eine Reihe legen, aber spielen. In der Paarrunde spricht jedes Kind selbst mehrere Sätze, statt nur vier Kindern zuzusehen.",
+    "kommentarAp": "Wer nicht vor der Klasse spielen mag, spielt nur mit dem Partnerkind. Die Bewegung lockert nach der Partnerarbeit."
+   },
+   {
+    "phase": "Schreibphase: Richtig und Quatsch",
+    "min": 11,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Schreiben",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Gibt jedem Paar ein geknicktes Blatt: „Links ein richtiger Satz mit Bild, rechts ein Quatschsatz mit Bild.“\nZeigt an der Tafel das Komma vor „bevor“ und „während“.\nHilft beim Schreiben und lässt leise vorlesen.",
+    "kinder": "Malen und schreiben gemeinsam: Ein Kind schreibt links, das andere rechts, beide malen.\nLesen ihre Sätze leise vor.\nWer früh fertig ist, schreibt ein drittes Paar mit „während“.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Satzstreifen bevor"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Tafelbild"
+     },
+     {
+      "typ": "frei",
+      "name": "12 geknickte A4-Blätter, Bleistifte, Buntstifte"
+     }
+    ],
+    "kommentar": "Das Nebeneinander von richtig und verkehrt hält die Einsicht fest. Das Komma wird gezeigt, aber noch nicht als Regel abgefragt.",
+    "kommentarAp": "Jedes Paar trägt ein Blatt zur gemeinsamen Bilderreihe bei.",
+    "auftrag": [
+     "11 Minuten",
+     "Schreibe und male links einen richtigen Satz, rechts einen Quatschsatz.",
+     "Zu zweit, jedes Kind eine Seite",
+     "Satzstreifen, Tafelbeispiel",
+     "Fertig, wenn beide Seiten Satz und Bild haben.",
+     "Nachbarpaar findet den Quatsch",
+     "Bilderreihe"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Schreibt links den Satz von den Streifen zu Socken und Schuhen ab. Rechts schreibt es ihn noch einmal und tauscht dabei „Socken“ und „Schuhe“."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Schreibt eigene Sätze, einen mit „Bevor“ am Anfang oder mit „während“."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Wer findet den Quatsch?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Präsentation",
+     "Daumenprobe"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Hängt vier Blätter auf und liest je einen Satz vor.\nBittet: „Daumen hoch, wenn es so geht, Daumen runter bei Quatsch.“ Fragt jeweils: „Warum?“\nFragt: „Wann sage ich bevor, wann während?“\nSammelt: bevor heißt nacheinander, während heißt gleichzeitig.",
+    "kinder": "Zeigen mit dem Daumen und begründen: „Erst muss man die Banane schälen, dann kann man sie essen.“\nSagen: „Bevor ist erst das eine, dann das andere. Während ist zusammen.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Tafelbild"
+     },
+     {
+      "typ": "frei",
+      "name": "Blätter der Paare, Magnete"
+     }
+    ],
+    "kommentar": "Der Abschluss prüft den Sinn mehrerer Sätze auf einmal und bringt die zwei Wörter auf einen Merksatz.",
+    "kommentarAp": "Alle Blätter kommen später in die Klassen-Bilderreihe."
+   }
+  ],
+  "material": "1 Schuh, 1 Socke, 1 Handtuch, 1 Banane\n12 Umschläge, 12 A4-Blätter, Magnete\nBleistifte und Buntstifte",
+  "notizen": "Plan B\n– Wird die Zeit knapp, schreiben die Paare nur den richtigen Satz und sagen den Quatschsatz mündlich.\n– Ist die Klasse beim Spielen zu laut, spielen nur vier Kinder nacheinander vorn und alle sprechen den Satz im Chor.\nErwartete Ergebnisse\n– „Ich trage Zahnpasta auf, bevor ich die Zähne putze.“\n– Quatsch: „Ich esse das Brot, bevor ich es schmiere.“\n– „Ich summe, während ich gehe.“\nOrganisation\n– Je Umschlag zwei verschiedene Kartenpaare mit passenden Streifen. In der Klasse kommen alle fünf vor.\nSicherheit und Hygiene\n– Die Banane wird nur zum Schein angebissen. Beim Vorspielen Abstand zu Tischen halten.",
+  "sachanalyse": "Zeit ausdrücken\n– Bindewörter wie seit, als, nachdem, während und bevor ordnen Zeit ein [[gsg 117–119]]\n– Ein Hauptsatz und ein Nebensatz bilden einen zusammengesetzten Satz, etwa mit „während“ [[gsg 114]]\nBau des Satzes\n– Das gebeugte Verb rückt im Nebensatz ans Ende [[gsg 116]]\n– Im Hauptsatz bleibt es an der zweiten Stelle [[gsg 115]]\n– Der Teil mit dem Bindewort darf auch zuerst kommen, dann wird er hervorgehoben [[gsg 123]]\n– Zwischen beide Teile gehört ein Komma [[gsg 123]]\nWas Kinder können\n– Einsprachige Kinder bringen die Verbstellung beim Schuleintritt meist mit [[sks 20]]\n– Kinder, die Deutsch als Zweitsprache lernen, können zu Schulbeginn mit Nebensätzen noch Schwierigkeiten haben, man beobachtet die Entwicklung [[sks 20]]",
+  "lernvoraussetzungen": "Die Kinder lesen kurze Sätze, schreiben einfache Sätze ab und kennen Abläufe wie Anziehen und Waschen aus dem Alltag. Partnerarbeit mit Karten ist vertraut.",
+  "lv": {
+   "vw": [
+    {
+     "t": "eine Abfolge mit „erst“ und „dann“ beschreiben",
+     "kb": "sach",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "kurze Sätze lesen und abschreiben",
+     "kb": "methode",
+     "tz": [
+      4
+     ]
+    },
+    {
+     "t": "zu zweit abwechselnd legen und sprechen",
+     "kb": "selbst",
+     "tz": [
+      1,
+      2
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Die Handlung, die im Satz zuerst genannt wird, geschieht immer zuerst."
+    },
+    {
+     "t": "Bevor und während bedeuten das Gleiche."
+    },
+    {
+     "t": "Das Tuwort steht auch nach „bevor“ an zweiter Stelle."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Satzstreifen mit Bildern für unsichere Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Sätze mit „Bevor“ am Anfang für sichere Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Wörter anziehen, schälen, abtrocknen vorab mit Gegenständen klären",
+     "art": "sprache"
+    },
+    {
+     "t": "Umschläge vorher packen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Karten und Streifen drucken, schneiden und 12 Umschläge packen (je zwei Handlungspaare)",
+    "tage": 2
+   },
+   {
+    "t": "Schuh, Socke, Handtuch und Banane bereitlegen",
+    "tage": 1
+   },
+   {
+    "t": "A4-Blätter in der Mitte knicken",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Handlungskarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 5,
+    "liste": [
+     {
+      "v": "Socken anziehen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='black' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M36 10h28v42c0 6-4 10-8 14L40 82c-8 8-26-4-18-16l14-16zM36 22h28'/%3E%3C/svg%3E"
+     },
+     {
+      "v": "Schuhe anziehen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='black' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M10 70V38h20c4 14 20 12 26 14 10 10 34 6 34 22v4H10zM10 70h80M36 48l8-8M46 52l8-8'/%3E%3C/svg%3E"
+     },
+     {
+      "v": "Zahnpasta auftragen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='black' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M14 30l46-6 6 24-46 6zM60 24l14 4 2 16-10 4M10 76h56M66 70h22v12H66zM70 70v-8M76 70v-8M82 70v-8'/%3E%3C/svg%3E"
+     },
+     {
+      "v": "Zähne putzen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='black' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='42' cy='46' r='32'/%3E%3Cpath d='M30 36h0M54 36h0M28 58q14 14 28 0zM50 62l40 18'/%3E%3C/svg%3E"
+     },
+     {
+      "v": "Brot schmieren",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='black' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 50c0-24 56-24 56 0v30H12zM40 14l48 40M82 48l12 16'/%3E%3C/svg%3E"
+     },
+     {
+      "v": "Brot essen",
+      "r": "",
+      "bild": "bilder/sachunterricht/ernaehrung/brot.webp"
+     },
+     {
+      "v": "Hände waschen",
+      "r": "",
+      "bild": "zeichen:waschen"
+     },
+     {
+      "v": "Hände abtrocknen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='black' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 16h76M24 16v66h52V16M24 68h52M32 82v8M44 82v8M56 82v8M68 82v8'/%3E%3C/svg%3E"
+     },
+     {
+      "v": "Banane schälen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100' fill='none' stroke='black' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M36 92c-4-20-6-40 4-72 10-14 24-12 20 4 8 30 6 48 2 68zM40 46C22 44 14 56 16 74M60 46c18-4 24 10 22 26'/%3E%3C/svg%3E"
+     },
+     {
+      "v": "Banane essen",
+      "r": "",
+      "bild": "bilder/sachunterricht/ernaehrung/banane.webp"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Satzstreifen bevor",
+    "art": "karten",
+    "gr": "streifen",
+    "stufe": "",
+    "saetze": 5,
+    "liste": [
+     {
+      "v": "Ich ziehe die Socken an,",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "bevor ich die Schuhe anziehe.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Ich trage Zahnpasta auf,",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "bevor ich die Zähne putze.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Ich schmiere das Brot,",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "bevor ich es esse.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Ich wasche die Hände,",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "bevor ich sie abtrockne.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Ich schäle die Banane,",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "bevor ich sie esse.",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Zwei auf einmal",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "winken und hüpfen",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "summen und gehen",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "lesen und essen",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "klatschen und drehen",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "bevor = zuerst das eine, dann das andere\nwährend = beides gleichzeitig\n\nIch ziehe die Socken an, bevor ich die Schuhe anziehe.\nIch summe, während ich gehe."
+   }
+  ],
+  "ziele": [
+   "Die Schülerinnen und Schüler können mit zwei Bildkarten in der Reihenfolge des Geschehens zwei Handlungen aus dem Alltag ordnen.",
+   "Die Schülerinnen und Schüler können zu zweit mit dem Verb am Ende des zweiten Teils einen Satz mit „bevor“ oder „während“ sprechen.",
+   "Die Schülerinnen und Schüler können beim Umstellen der Bildkarten durch Vergleichen erklären, warum ein umgestellter Satz mit „bevor“ Quatsch sein kann.",
+   "Die Schülerinnen und Schüler können auf einem gefalteten Blatt mit passendem Bild einen richtigen Satz und einen Quatschsatz aufschreiben."
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Satz drehen oder Bilder tauschen?",
+   "min": 5,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Unterrichtsgespräch"
+   ],
+   "tz": [
+    2,
+    3
+   ],
+   "lehrer": "Legt an der Tafel die zwei Streifen zum Zähneputzen um: „Bevor ich die Zähne putze, trage ich Zahnpasta auf.“\nFragt: „Ist das jetzt auch Quatsch? Macht es mit euren Karten.“",
+   "kinder": "Drehen ihre Streifen um, sprechen und spielen die Handlung.\nStellen fest: „Die Teile sind getauscht, aber ich mache es in derselben Reihenfolge. Es ist kein Quatsch.“",
+   "medien": [
+    {
+     "typ": "karten",
+     "ref": "k2",
+     "name": "Satzstreifen bevor"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn die Schreibblätter früh fertig sind. Die Kinder unterscheiden zwei Arten des Umstellens: Die Sätze zu drehen ändert den Sinn nicht, die Handlungen zu tauschen schon."
+  },
+  "dida": {
+   "exemplar": "An „bevor“ und „während“ wird sichtbar, dass ein kleines Wort die Reihenfolge von Ereignissen festlegt, unabhängig davon, was man zuerst sagt. Dieses Prinzip kehrt bei „nachdem“, „bis“ und „als“ wieder. Wer es an Socken und Schuhen geprüft hat, kann auch Anleitungen und Rezepte genau lesen.",
+   "gegenwart": "Zweitklässler hören Zeitsätze jeden Tag: Hände waschen, bevor ihr esst. Oft wird nur der erste Teil verstanden und in der gehörten Reihenfolge gehandelt. In der Stunde prüfen sie mit Bildern, was wirklich zuerst kommt.",
+   "zukunft": "Vorgangsbeschreibungen in Klasse 3 und 4 verlangen Reihenfolge und Gleichzeitigkeit in Sätzen. Die Kommasetzung vor dem Bindewort wird dort zur Regel, hier ist sie nur zu sehen. Auch Versuchsanleitungen im Sachunterricht arbeiten mit „bevor“.",
+   "struktur": "Zwei Handlungen stehen in einem zeitlichen Verhältnis, das Bindewort benennt es. Bei „bevor“ geschieht die Handlung im Hauptsatz zuerst, bei „während“ laufen beide zugleich. Die Stellung der Satzteile kann man wechseln, ohne das Verhältnis zu ändern.",
+   "zugang": "Ein sichtbar verkehrter Morgen fordert Widerspruch heraus, und der Widerspruch braucht Sprache. Mit den Bildkarten können die Kinder den Fehler selbst herstellen und wieder reparieren. Dass Quatsch erlaubt ist, macht das Ausprobieren ungefährlich.",
+   "reduktion": "Aus den Zeitwörtern sind nur „bevor“ und „während“ gewählt, weil eines ein Nacheinander und eines ein Zugleich zeigt. „Nachdem“ bleibt weg, weil es zusätzlich eine andere Zeitform verlangt. Das Komma wird geschrieben, aber nicht als Regel geprüft, Begriffe wie Nebensatz fallen nicht.",
+   "methodik": "Erst handeln und sprechen, dann spielen, zuletzt schreiben: Der Satz ist mehrfach im Mund gewesen, bevor er aufs Blatt soll. Der Tausch der Bilder ist der eigentliche Versuch, er verändert nur die Bedeutung und lässt den Satzbau stehen. Ein Lückentext würde das Wort abfragen, ohne die Folge prüfbar zu machen.",
+   "diff": "Alle legen, sprechen, tauschen und gestalten ein Blatt. Die Basis hat Streifen als Vorlage, spielt den Quatsch vor und tauscht beim Schreiben nur zwei Wörter. Erweitert beginnt Sätze mit „Bevor“ und erfindet während-Sätze. Entschieden wird beim Legen: Wer den Satz ohne Streifen richtig sagt, arbeitet erweitert weiter.",
+   "schwierig": "Kinder meinen, das zuerst Gesagte geschehe zuerst: Die Lehrkraft lässt den Satz mit „Bevor“ am Anfang vorspielen. Nach „bevor“ rutscht das Tuwort nach vorn: Sie spricht den Satz richtig vor und klopft auf das letzte Wort. Beim Quatschsatz bleiben manche beim richtigen Satz: Dann werden die beiden Bildkarten noch einmal sichtbar getauscht."
+  }
+ },
+ "blaetter": []
+}

@@ -1,0 +1,635 @@
+{
+ "thema": "deutsch/realistische-kinderliteratur",
+ "titel": "Drei Enden für Mats: Welches glaubst du ihm?",
+ "kurz": "Gruppen prüfen drei Schlüsse einer Hundegeschichte auf einem Seil-Strahl, streiten über das Lottoende und schreiben ein eigenes, getestetes Ende.",
+ "klasse": "3",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Die Handlungslogik einer realistischen Geschichte untersuchen und Urteile mit Textstellen belegen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "kb": "Sich mit Texten und anderen Medien auseinandersetzen",
+   "quelle": {
+    "id": "th26-d-mediennutzen",
+    "t": "Inhalte und Handlungen nachvollziehen sowie mit Textstellen belegen"
+   }
+  },
+  "grobziel2": "Einen eigenen Schluss schreiben und auf Stimmigkeit prüfen",
+  "grobMeta2": {
+   "th": [
+    "sach",
+    "selbst"
+   ],
+   "kb": "Schreiben",
+   "quelle": {
+    "id": "th26-d-10",
+    "t": "auf Stimmigkeit prüfen"
+   }
+  },
+  "kinderziel": "Heute prüfen wir, welchem Ende man glaubt, und schreiben selbst eins.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Prüfen dreier Schlüsse",
+     "mass": "mit einer Stelle aus der Geschichte",
+     "inhalt": "die Glaubwürdigkeit jedes Schlusses",
+     "op": "begründen"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "III",
+    "kb": "Sich mit Texten und anderen Medien auseinandersetzen",
+    "diff": {
+     "an": true,
+     "basis": "mit den Satzanfängen „Im Text steht …“ und „Das glaube ich, weil …“",
+     "erw": "auch sagen, welches Problem der Schluss offen lässt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "nach dem Gespräch",
+     "mass": "passend zu Mats, Mama und ihrem Problem",
+     "inhalt": "einen eigenen Schluss",
+     "op": "schreiben"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "III",
+    "kb": "Schreiben",
+    "diff": {
+     "an": true,
+     "basis": "einen der Schlüsse wählen und mit zwei Sätzen weiterführen",
+     "erw": "einen eigenen Schluss schreiben, der zuerst einen Einwand von Mama beantwortet"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "als Testleserin oder Testleser",
+     "mass": "konkret",
+     "inhalt": "einem Partnerkind eine Rückmeldung",
+     "op": "geben"
+    },
+    "th": [
+     "sozial",
+     "methode"
+    ],
+    "ab": "II",
+    "kb": "Lesen",
+    "diff": {
+     "an": true,
+     "basis": "mit den beiden Satzanfängen auf dem Blatt",
+     "erw": "eine Stelle nennen, die man ändern sollte"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "am Schluss mit dem Wunschstein und am Lottoschluss",
+     "mass": "richtig",
+     "inhalt": "den Unterschied zwischen möglich und glaubhaft",
+     "op": "erklären"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "kb": "Lesen",
+    "diff": {
+     "an": true,
+     "basis": "an Schluss A zeigen, was es in Wirklichkeit nicht gibt",
+     "erw": "an Schluss B erklären, warum er möglich, aber zu leicht ist"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Vorlesen ohne Ende",
+    "min": 12,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Vorlesen",
+     "Brainstorming"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Liest die Geschichte vom eigenen Blatt vor und endet bei „Dort steckt noch der Zettel.“ Die Kinder bekommen ihr Blatt erst danach.\nFragt: „Was ist Mats’ Problem? Was will Mama?“\nSammelt an der Tafel zwei Spalten: „Wunsch von Mats“ und „Sorge von Mama“.\nFragt: „Wie könnte es ausgehen?“ und notiert Vermutungen ohne Wertung.\nNennt das Ziel: „Heute prüft ihr, welchem Ende man glaubt, und schreibt selbst eins.“",
+    "kinder": "Hören zu.\nAntworten: „Er will einen Hund.“, „Mama arbeitet lange und die Wohnung ist klein.“\nNennen Sorgen: Platz, Zeit, allein bleiben.\nVermuten: „Sie holen doch einen.“, „Er geht mit Bella.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Tafelbild"
+     },
+     {
+      "typ": "frei",
+      "name": "ein Blatt „Drei Enden für Mats“ für die Lehrkraft"
+     }
+    ],
+    "kommentar": "Bevor die Schlüsse kommen, werden Wunsch und Sorge gesichert. Daran prüfen die Kinder später jedes Ende.",
+    "kommentarAp": "Vorlesen lässt alle gleich starten. Vermutungen werden nicht bewertet."
+   },
+   {
+    "phase": "Autorenkonferenz: Welchem Ende glaubst du?",
+    "min": 18,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Textarbeit",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     1,
+     4
+    ],
+    "lehrer": "Teilt das Blatt aus, bildet sechs Vierergruppen und gibt jeder ein Seil als Strahl mit den Schildern „glaube ich nicht“ und „glaube ich ganz“.\nStellt den Auftrag: „Legt die Karten A, B, C auf das Seil. Jede Stelle braucht eine Stelle aus dem Text.“\nFragt am Tisch: „Löst dieser Schluss das Problem von Mama auch?“\nKündigt nach 14 Minuten das Eintragen in die Tabelle an.",
+    "kinder": "Lesen die drei Schlüsse noch einmal.\nLegen die Karten auf dem Seil und streiten: „A geht nicht, es gibt keine Wunschsteine.“\nSuchen Belege: „Im Text steht, dass Mama um sechs kommt.“\nTragen jede Entscheidung mit Stelle ein.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Schilder für das Seil"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Karten A, B, C"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "timer"
+     },
+     {
+      "typ": "frei",
+      "name": "6 Seile"
+     }
+    ],
+    "kommentar": "Der Strahl erlaubt Zwischenstufen. Die Pflicht zur Textstelle trennt das Urteil von der bloßen Vorliebe.",
+    "kommentarAp": "Die Gruppe darf uneins sein. Jedes Kind legt selbst eine Karte oder sagt, wo sie hinsoll.",
+    "auftrag": [
+     "18 Minuten",
+     "Ordnet die drei Enden auf dem Seil und tragt Stellen ein.",
+     "In der Vierergruppe",
+     "Satzanfänge „Im Text steht …“ und „Das glaube ich, weil …“",
+     "Fertig, wenn alle drei Karten liegen und die Tabelle voll ist.",
+     "Lest für jede Karte die Stelle vor.",
+     "Seil mit Karten und Tabelle"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Lesen Schluss A vor, suchen in ihm, was es in Wirklichkeit nicht gibt, und legen die Karte mit dem Satz „Das glaube ich, weil …“."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Prüfen an B und C, welche Sorge von Mama gelöst wird und welche offen bleibt, und nennen dazu die Textstelle."
+     }
+    ]
+   },
+   {
+    "phase": "Streitfall: Kann man im Lotto gewinnen?",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Unterrichtsgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     1,
+     4
+    ],
+    "lehrer": "Fragt: „Wer sagt, B ist möglich? Zeigt den Daumen.“\nLässt je eine Gruppe mit hohem und niedrigem Platz für B begründen.\nStellt die Frage: „Möglich und glaubhaft: Ist das dasselbe?“\nSchreibt an: „Ein guter Schluss passt zu den Figuren und zum Problem.“",
+    "kinder": "Zeigen die Daumen.\nBegründen: „Lotto gibt es wirklich.“, „Aber dann hat Mama auf einmal keine Sorgen mehr.“\nAntworten: „Nein, möglich heißt nur, es geht.“\nPrüfen A und C an dem Satz.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Der Lottoschluss ist die Stelle, an der möglich und glaubhaft auseinanderfallen. Hier wird die Einsicht der Stunde gemeinsam erarbeitet.",
+    "kommentarAp": "Die Frage ist offen und lädt zum Widerspruch ein. Gegenmeinungen werden ausdrücklich gebraucht."
+   },
+   {
+    "phase": "Bewegungspause: Gassi gehen",
+    "min": 4,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Bewegungspause"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Spielt Frauchen vor: „Bella zieht an der Leine, schnüffelt, bleibt stehen.“\nDie Kinder machen mit und setzen sich beim Zuruf „Sitz!“.",
+    "kinder": "Gehen auf der Stelle, ziehen und schnüffeln.\nSetzen sich auf „Sitz!“.",
+    "medien": [],
+    "kommentar": "Bewegung vor der längeren Schreibzeit bringt neue Ruhe.",
+    "kommentarAp": "Ein kurzes Spiel aus der Geschichte hält alle bei der Sache."
+   },
+   {
+    "phase": "Schreiben: Mein Ende",
+    "min": 22,
+    "soz": [
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Schreiben",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Stellt die Aufgaben mit ein, zwei und drei Sternen auf dem Blatt vor und erinnert: „Nicht einfach alles gut machen.“\nSetzt sich kurz zu den Basis-Kindern und lässt sie den ersten Satz sagen.\nErinnert nach 15 Minuten: „Lies deinen Schluss leise. Passt er zu Mamas Sorge?“",
+    "kinder": "Wählen die Sterne-Stufe.\nSchreiben.\nÄndern eine Stelle, die zu leicht klingt.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "werkz",
+      "ref": "laut",
+      "name": "laut"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Die Sterne unterscheiden den Zugang, nicht das Lernziel: Jedes Ende muss zum Problem passen.",
+    "kommentarAp": "Ruhige Schreibzeit mit einem sichtbaren Ziel. Wer stockt, darf erst mit dem Nachbarkind reden.",
+    "auftrag": [
+     "22 Minuten",
+     "Schreibe deinen Schluss zu Mats.",
+     "Allein",
+     "Tafel mit Wunsch und Sorge",
+     "Fertig, wenn dein Schluss zu Mamas Sorge passt und du ihn einmal gelesen hast.",
+     "Frage dich: Glaubt man das?",
+     "Dein Schluss"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Wählen einen der drei Schlüsse und führen ihn mit zwei Sätzen weiter."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Schreiben einen eigenen Schluss, in dem Mama zuerst einen Einwand sagt, den die Geschichte dann beantwortet."
+     }
+    ]
+   },
+   {
+    "phase": "Testlesen zu zweit",
+    "min": 14,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Lerntempoduett",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Erklärt: „Wer fertig ist, stellt sich an die Fensterwand und sucht sich das nächste freie Kind.“\nFordert die beiden Sätze auf dem Blatt und eine Stelle: „Zeig, wo du das meinst.“\nWechselt nach sieben Minuten zu neuen Paaren.",
+    "kinder": "Tauschen die Blätter und lesen.\nSagen: „Das glaube ich dir, weil Mama erst zweifelt.“ oder „Zu leicht, weil Geld alles löst.“\nSchreiben die Rückmeldung unten hin und ändern, wenn sie zustimmen.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     }
+    ],
+    "kommentar": "Testlesende prüfen mit demselben Maßstab wie in der Konferenz. Die Autorin entscheidet selbst, ob sie ändert.",
+    "kommentarAp": "Wer früher fertig ist, liest ein weiteres Ende. Kritik richtet sich an den Text.",
+    "auftrag": [
+     "14 Minuten",
+     "Lest euch eure Enden vor und sagt „glaube ich“ oder „zu leicht“ mit Grund.",
+     "Zu zweit, später mit neuem Partner",
+     "Satzanfänge im Kasten",
+     "Fertig, wenn du zwei Enden gehört und eine Rückmeldung aufgeschrieben hast.",
+     "Zeigt die Stelle, die ihr meint.",
+     "Eine Rückmeldung auf dem Blatt"
+    ]
+   },
+   {
+    "phase": "Reflexion",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1,
+     4
+    ],
+    "lehrer": "Bittet um Freiwillige: „Lies deinen Schluss. Wer glaubt ihn?“\nFragt: „Was musste dein Schluss erklären, damit man ihn glaubt?“\nErgänzt den Tafelsatz um die Antworten und fragt: „Hätte Mats auch mit Nein leben können?“",
+    "kinder": "Lesen vor.\nSagen: „Wer mittags geht.“, „Was Mama denkt.“\nÜberlegen und antworten.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Tafelbild"
+     },
+     {
+      "typ": "frei",
+      "name": "Tafel"
+     }
+    ],
+    "kommentar": "Die Antwort auf die Erklärfrage macht den Maßstab greifbar und verbindet Schreiben und Lesen.",
+    "kommentarAp": "Nur wer will, liest. Auch ein Nein-Ende wird gewürdigt."
+   }
+  ],
+  "material": "Je Kind Blatt „Drei Enden für Mats“, dazu 1 für die Lehrkraft\n6 Seile (etwa 1,5 m), 6 Stühle für die Reserve\nTafel, Timer, Lautstärke-Anzeige",
+  "notizen": "Plan B\n– Zeit knapp: nur eine Testlese-Runde, die Tabelle darf in Stichwörtern bleiben.\n– Kein Seil: ein Streifen Kreppband auf dem Tisch.\nErwartete Ergebnisse (keine feste Lösung)\n– A ist fantastisch: Wunschsteine gibt es nicht.\n– B ist möglich, räumt aber Mamas Sorgen ohne Mühe weg.\n– C passt zu Frau Yilmaz’ Bein und zu Mamas Zeit, erfüllt den Wunsch aber nur zum Teil. Offen: Was ist, wenn Frau Yilmaz wieder laufen kann?\nSicherheit\n– Wünsche nach Tieren können mit Geld oder Wohnung zu tun haben. Niemand muss erzählen, warum er selbst kein Tier hat.\nOrganisation\n– Sechs Vierergruppen. Blätter erst nach dem Vorlesen austeilen.\n– Rückmeldungen richten sich an den Text, nicht an das Kind.",
+  "sachanalyse": "Möglich ist nicht gleich glaubhaft\n– Im Alltag heißt realistisch machbar oder wahrscheinlich, bei Literatur, dass sich das Erzählte mit unserem Verständnis der Wirklichkeit vereinbaren lässt [[kruse12 4]]\n– Kommen Magisches oder Märchenhaftes ins Spiel, spricht man von fantastischer Literatur [[kruse12 4]]\n– Probleme in der Familie können ernst erzählt werden, ohne die Lebenslust zu verlieren [[kruse12 4–5]]\nFiguren und Gründe\n– Weil die Motive aus der Erfahrungswelt der Kinder stammen, lassen sich Zusammenhänge zwischen Handeln und Empfinden gut entdecken [[kruse12 6–7]]\n– Abgrenzung erzeugt Fragen wie: Warum hat sie das getan? Wie kommt er da wieder heraus? [[kruse12 6–7]]\n– In einem Gespräch hält ein Kind den Vater für gemein, ein anderes widerspricht, solche Momente führen mitten in den Konflikt [[kruse12 6–7]]\n– Die Lehrkraft hält mit passenden Impulsen den Ball im Spiel [[kruse12 6–7]]\nUnterrichtlich\n– Die wachsende Psychologisierung der Kinderliteratur macht es wichtiger, Figurenperspektiven nachzuvollziehen [[spin06ll 10]]",
+  "lernvoraussetzungen": "Die Kinder lesen und hören längere Geschichten und kennen den Unterschied zwischen Märchen und Alltagsgeschichten. Sie schreiben eigene Texte mit mehreren Sätzen und geben einfache Rückmeldungen.",
+  "lv": {
+   "vw": [
+    {
+     "t": "eine Geschichte von etwa einer Seite verstehen",
+     "kb": "sach",
+     "tz": [
+      1,
+      4
+     ]
+    },
+    {
+     "t": "eine Meinung mit „weil“ begründen",
+     "kb": "methode",
+     "tz": [
+      1,
+      3
+     ]
+    },
+    {
+     "t": "eigene Sätze zu einem Text schreiben",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Ein Ende ist gut, wenn alle glücklich sind."
+    },
+    {
+     "t": "Realistisch heißt, dass etwas wirklich passiert ist.",
+     "b": [
+      "kruse12",
+      "4"
+     ]
+    },
+    {
+     "t": "Was möglich ist, ist auch glaubhaft."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Schluss wählen und zwei Sätze für Basis",
+     "art": "diff"
+    },
+    {
+     "t": "Einwand von Mama für Erweitert",
+     "art": "diff"
+    },
+    {
+     "t": "Satzanfänge für Urteil und Rückmeldung",
+     "art": "sprache"
+    },
+    {
+     "t": "Seile, Schilder und Karten bereitlegen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können beim Prüfen dreier Schlüsse mit einer Stelle aus der Geschichte die Glaubwürdigkeit jedes Schlusses begründen.",
+   "Die Schülerinnen und Schüler können nach dem Gespräch passend zu Mats, Mama und ihrem Problem einen eigenen Schluss schreiben.",
+   "Die Schülerinnen und Schüler können als Testleserin oder Testleser konkret einem Partnerkind eine Rückmeldung geben.",
+   "Die Schülerinnen und Schüler können am Schluss mit dem Wunschstein und am Lottoschluss richtig den Unterschied zwischen möglich und glaubhaft erklären."
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Der Mama-Stuhl",
+   "min": 8,
+   "soz": [
+    "ga"
+   ],
+   "ort": "Tischgruppen",
+   "methoden": [
+    "Rollenspiel"
+   ],
+   "tz": [
+    1,
+    3
+   ],
+   "lehrer": "Stellt in jede Gruppe einen Stuhl: „Wer hier sitzt, ist Mama.“\n„Ein Kind liest seinen Schluss. Mama fragt: Aber was ist, wenn …? Das Kind antwortet als Mats.“\nFragt am Ende: „Welche Frage konnte der Schluss noch nicht beantworten?“",
+   "kinder": "Lesen ihren Schluss vor.\nFragen als Mama, zum Beispiel: „Aber was ist, wenn Bella krank wird?“\nAntworten als Mats und entscheiden, ob sie einen Satz ergänzen.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "6 Stühle, die Blätter"
+    }
+   ],
+   "kommentar": "In der Rolle der Mutter müssen die Kinder die Sorge der Figur festhalten und gegen den Schluss richten. Die Reserve lohnt sich, wenn das Testlesen früh fertig ist."
+  },
+  "dida": {
+   "exemplar": "Mats’ Hundewunsch steht für Konflikte, in denen ein Wunsch auf berechtigte Gründe dagegen trifft. An den drei Schlüssen wird ein Maßstab gewonnen, den man an jede Geschichte legen kann: Folgt das Ende aus dem, was man über die Figuren und ihre Lage weiß?",
+   "gegenwart": "Viele Kinder dieses Alters wünschen sich ein Tier und kennen das Nein mit Gründen. Auch Enden, bei denen plötzlich alles gut wird, kennen sie aus Filmen und Büchern. Heute dürfen sie sagen, dass ihnen so ein Ende zu leicht ist.",
+   "zukunft": "Die Frage, ob ein Ende zum Problem passt, kehrt beim Schreiben eigener Erzählungen und beim Urteil über Kinderromane wieder. Beim Testlesen wird eingeübt, eine Kritik an einer Textstelle festzumachen, was Schreibkonferenzen in Klasse 4 voraussetzen.",
+   "struktur": "Die Handlung wird von zwei Kräften getragen: dem Wunsch von Mats und den Sorgen der Mutter um Platz, Zeit und Alleinsein. Ein Schluss überzeugt, wenn er beide ernst nimmt. Frau Yilmaz’ verletztes Bein bietet dafür eine im Text angelegte Möglichkeit.",
+   "zugang": "Die Geschichte bricht an der Stelle ab, an der alles offen ist. Drei sehr verschiedene Enden fordern sofort Widerspruch heraus. Das Seil macht daraus eine sichtbare Frage: Wie sehr glaube ich das, und wo genau liegt das nächste Ende?",
+   "reduktion": "Untersucht wird nur, ob ein Schluss glaubhaft ist. Aufbau, Erzählweise und Sprache der Enden bleiben unbeachtet. A ist deutlich fantastisch, B möglich, aber unwahrscheinlich, C naheliegend. Dass Literatur auch überraschende Enden gut begründen kann, wird nicht bestritten.",
+   "methodik": "Drei fertige Enden stehen vor dem eigenen, weil sich ein Maßstab leichter an fremden Texten finden lässt. Das Seil erlaubt Zwischentöne, die eine Abstimmung abschneiden würde. Der Lottofall wird im Plenum besprochen, denn hier gehen die Gruppen auseinander.",
+   "diff": "Alle ordnen die Enden, schreiben und testen. Basis: Satzanfänge, Schluss A als klarer Fall, zwei Sätze zu einem vorhandenen Schluss. Erweitert: offene Sorgen bei B und C, eigener Schluss mit Einwand. Die Lehrkraft rät zur Ein-Stern-Aufgabe, wenn ein Kind beim Legen keine Textstelle finden konnte.",
+   "schwierig": "„B ist wahr, also gut“: fragen, ob man es der Mama vom Anfang glaubt. Gruppen legen nach Geschmack: „Welcher Satz im Text sagt das?“ Beim Schreiben löst ein Zauberzufall alles: Mamas Sorge von der Tafel daneben halten und fragen, wer mittags mit dem Hund geht."
+  },
+  "vorher": [
+   {
+    "t": "Schilder und Karten A, B, C drucken und schneiden; 6 Seile bereitlegen",
+    "tage": 1
+   },
+   {
+    "t": "Die Geschichte zum Vorlesen üben, ein Blatt für die Lehrkraft drucken",
+    "tage": 1
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Wunsch von Mats: ein Hund\nSorge von Mama: zwei Zimmer, sie kommt um sechs, der Hund wäre mittags allein\n\nEin guter Schluss passt zu den Figuren und zum Problem."
+   },
+   {
+    "id": "k2",
+    "name": "Schilder für das Seil",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "glaube ich nicht",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "glaube ich ganz",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Karten A, B, C",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "A",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "B",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "C",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   }
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Drei Enden für Mats",
+   "s": {
+    "titel": "Drei Enden für Mats",
+    "groesse": 14,
+    "lin": "4",
+    "klasse": "3"
+   },
+   "bs": [
+    {
+     "text": "Mats bleibt vor dem Zaun stehen. Dahinter wedelt Bella, die alte Hündin von Frau Yilmaz. „Na, ihr zwei“, sagt Frau Yilmaz. Sie sitzt auf der Treppe, ihr linkes Bein steckt in einem dicken Verband.\n\nZu Hause legt Mats einen Zettel auf den Küchentisch: Gründe für einen Hund. Es sind sieben. Mama liest alle sieben. Dann reibt sie sich die Augen. „Wir haben zwei Zimmer“, sagt sie, „und ich komme erst um sechs. Wer geht mittags mit dem Hund raus?“ „Ich!“ „Du bist bis drei in der Schule. So lange kann ein Hund nicht allein bleiben.“ Mats faltet den Zettel ganz klein und steckt ihn in die Hosentasche.\n\nAm Abend hört er durch die Wand, wie Mama telefoniert. „Er wünscht es sich so sehr. Aber ich weiß nicht, wie das gehen soll.“\n\nAm nächsten Tag steht er wieder am Zaun. Bella legt den Kopf auf seine Schuhe. Frau Yilmaz seufzt: „Sie muss dringend laufen. Ich kann im Moment nicht.“ Mats greift in seine Hosentasche. Dort steckt noch der Zettel.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "titel": "Drei Enden",
+     "text": "**A** In der Nacht findet Mats im Hof einen glitzernden Stein. Er wünscht sich einen Hund. Am Morgen sitzt ein kleiner Hund vor seinem Bett, und niemand wundert sich.\n**B** Mama gewinnt im Lotto. Eine Woche später ziehen sie in ein Haus mit Garten. Mama hört auf zu arbeiten, und Mats darf sich drei Hunde aussuchen.\n**C** Mats fragt Frau Yilmaz, ob er Bella nachmittags ausführen darf. Mama ruft bei ihr an und sagt Ja. Ein eigener Hund ist das nicht. Aber um halb vier wartet Bella schon am Zaun.",
+     "stil": "rahmen",
+     "align": "links",
+     "typ": "kasten"
+    },
+    {
+     "typ": "umbruch"
+    },
+    {
+     "zellen": [
+      [
+       "Schluss",
+       "Glaube ich: ja, halb, nein",
+       "Im Text steht …"
+      ],
+      [
+       "A Wunschstein",
+       "",
+       ""
+      ],
+      [
+       "B Lotto",
+       "",
+       ""
+      ],
+      [
+       "C Bella",
+       "",
+       ""
+      ]
+     ],
+     "zl": 4,
+     "sp": 3,
+     "kopf": true,
+     "zh": 16,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": true
+    },
+    {
+     "anw": "★ Führe deinen Lieblingsschluss mit zwei Sätzen weiter. ★★ Schreibe einen eigenen Schluss. ★★★ Lass Mama erst einen Einwand sagen, den dein Schluss beantwortet.",
+     "loesung": "Zum Beispiel: Mama sagt: „Und wenn Frau Yilmaz wieder gesund ist?“ Mats fragt Frau Yilmaz. Sie sagt: „Dann gehen wir sonntags zusammen.“",
+     "niveau": 0,
+     "z": 9,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "titel": "Testlesen",
+     "text": "Das glaube ich dir, weil …\nDas ist mir zu leicht, weil …",
+     "stil": "tipp",
+     "align": "links",
+     "typ": "kasten"
+    },
+    {
+     "anw": "Rückmeldung beim Testlesen:",
+     "loesung": "Zum Beispiel: Das glaube ich dir, weil Mama nicht einfach Ja sagt.",
+     "niveau": 0,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

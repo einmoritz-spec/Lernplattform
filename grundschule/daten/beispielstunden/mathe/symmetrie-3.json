@@ -1,0 +1,459 @@
+{
+ "thema": "mathe/symmetrie",
+ "titel": "Mein Spiegelkind: Wenn du winkst, winke ich zurück",
+ "kurz": "Die Kinder spiegeln sich mit dem Körper an einem Seil, legen Spiegelbilder aus Plättchen und finden ein Bild, das nur verschoben ist.",
+ "klasse": "1",
+ "dauer": 45,
+ "funktion": "Einführung",
+ "plan": {
+  "grobziel": "Spiegelbilder durch Bewegen und Legen erzeugen und prüfen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "leitidee": "Raum und Form",
+   "quelle": {
+    "id": "th26-m-18",
+    "t": "achsensymmetrische Figuren erzeugen (z. B. durch Falten, Klecksen, Legen, Zeichnen)"
+   }
+  },
+  "amk": [
+   "Mathematisch darstellen",
+   "Mathematisch kommunizieren"
+  ],
+  "kinderziel": "Heute bin ich ein Spiegelkind und baue Spiegelbilder.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Seil gegenüber einem Kind",
+     "mass": "möglichst gleichzeitig und seitenrichtig",
+     "inhalt": "die Bewegungen des anderen",
+     "op": "spiegeln"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "I",
+    "pk": [
+     "Mathematisch darstellen"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit Bewegungen der Arme",
+     "erw": "mit Bewegungen von Armen, Beinen und dem ganzen Körper"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit Formplättchen an der Schnur",
+     "mass": "gleich weit entfernt und gegenüber",
+     "inhalt": "das Legebild des Partnerkindes",
+     "op": "spiegeln"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mathematisch darstellen"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit Plättchen, die die Schnur berühren",
+     "erw": "mit Abstand zur Schnur und schräg liegenden Formen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit dem Spiegel auf der Schnur",
+     "mass": "sorgfältig",
+     "inhalt": "das eigene Spiegelbild aus Plättchen",
+     "op": "prüfen"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mathematisch darstellen"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "durch Vergleichen eines Plättchens nach dem anderen",
+     "erw": "durch Vergleichen aller Plättchen und Berichtigen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an einem nur verschobenen Bild",
+     "mass": "mit Worten oder durch Zeigen",
+     "inhalt": "",
+     "op": "erklären",
+     "nach": "was geändert werden muss, damit es ein Spiegelbild wird"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "pk": [
+     "Mathematisch kommunizieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "durch Zeigen und Umlegen eines Plättchens",
+     "erw": "mit dem Satz „Was nah an der Schnur ist, muss auch drüben nah sein.“"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Der Spiegel aus Seil",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Vormachen",
+     "Lernspiel"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Legt ein Seil in die Mitte: „Das ist heute unser Spiegel.“\nStellt sich auf eine Seite, ein Kind gegenüber: „Du bist mein Spiegelkind. Du machst alles gleichzeitig mit.“\nHebt langsam einen Arm, winkt, tritt näher an das Seil und wieder weg.\nSagt: „Ruft Stopp, wenn das Spiegelkind etwas anders macht.“ Macht mit dem Kind absichtlich einen Fehler vor.",
+    "kinder": "Ein Kind spiegelt, die anderen schauen und rufen „Stopp“.\nZeigen, wie es richtig ist: „Wenn du näher kommst, muss es auch näher kommen.“\nMerken: Hebt das Vorbild den rechten Arm, hebt das Spiegelkind den Arm auf derselben Seite.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 Seil"
+     }
+    ],
+    "kommentar": "Der eigene Körper ist die erste Figur. Das Stopp-Rufen macht alle zu Prüfenden und klärt die Regel ohne Fachwörter."
+   },
+   {
+    "phase": "Spiegelpaare werden zu Standbildern",
+    "min": 10,
+    "soz": [
+     "pa"
+    ],
+    "ort": "im Schulhaus",
+    "methoden": [
+     "Lernspiel",
+     "Standbild"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Legt zwei lange Seile aus. Je ein Paar steht sich gegenüber, ein Seil dazwischen.\nSagt: „Ein Kind bewegt sich langsam, eines ist das Spiegelkind. Beim Klatschen friert ihr ein.“\nLässt nach dem Klatschen die halbe Klasse herumgehen: „Legt eine Schnur vom Seil bis zum Fuß. Haltet die Stelle fest. Legt sie auf die andere Seite.“\nTauscht die Hälften.",
+    "kinder": "Bewegen sich und spiegeln, erstarren beim Klatschen.\nMessen mit der Schnur bis zu den Füßen oder Händen auf beiden Seiten.\nSagen: „Gleich weit!“ oder „Du musst ein Stück zurück.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "2 lange Seile, 12 Messschnüre"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Zeichenkarten"
+     }
+    ],
+    "kommentar": "Die Schnur macht aus „sieht gleich aus“ eine prüfbare Aussage: beide sind gleich weit vom Spiegel entfernt.",
+    "auftrag": [
+     "10 Minuten",
+     "Spiegelt euch und bleibt beim Klatschen stehen.",
+     "Zu zweit, dann prüft die halbe Klasse",
+     "Zeichenkarten, Messschnur",
+     "Fertig, wenn jedes Kind einmal Vorbild und Spiegelkind war.",
+     "Ein anderes Kind misst mit der Schnur",
+     "Spiegelpaare"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Spiegeln Bewegungen mit den Armen, das Vorbild bewegt sich sehr langsam."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Spiegeln auch Beine, Drehungen des Kopfes und Schritte zum Seil hin und weg."
+     }
+    ]
+   },
+   {
+    "phase": "Spiegelbild aus Plättchen",
+    "min": 12,
+    "soz": [
+     "pa"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Selbstkontrolle"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Macht mit einem Kind vor: Wollfaden in die Mitte, links ein Plättchen, rechts das Spiegelkind davon.\nSagt: „Ein Kind legt links 4 bis 6 Plättchen. Das andere legt rechts das Spiegelbild. Dann kommt der Spiegel auf den Faden.“\nZeigt, wie der Spiegel steht und zur linken Seite schaut.\nFragt am Tisch: „Wie weit ist dieses Plättchen vom Faden weg? Und drüben?“\nNach 5 Minuten: Seiten tauschen.",
+    "kinder": "Legen abwechselnd Vorbild und Spiegelbild.\nStellen den Spiegel auf den Faden, schauen hinein, nehmen ihn weg und vergleichen mit der rechten Seite.\nBerichtigen: „Das Dreieck zeigt falsch herum.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Paar 1 Wollfaden, 2 gleiche Sätze Formplättchen, 1 Spiegel aus Kunststoff"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Zeichenkarten"
+     }
+    ],
+    "kommentar": "Jetzt liegt das Spiegeln still auf dem Tisch. Der Spiegel liefert die Kontrolle, ohne dass die Lehrkraft urteilen muss.",
+    "auftrag": [
+     "12 Minuten",
+     "Legt ein Bild und sein Spiegelbild.",
+     "Zu zweit, erst legt ein Kind, dann das andere",
+     "Spiegel auf dem Faden",
+     "Fertig, wenn beide einmal gespiegelt und mit dem Spiegel geprüft haben.",
+     "Spiegel",
+     "Plättchenbild"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Alle Plättchen berühren den Faden. Es werden Quadrate und Kreise benutzt, danach ein Dreieck."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Plättchen liegen auch mit Abstand zum Faden, Dreiecke liegen schräg. Wer fertig ist, legt ein Bild mit 8 Plättchen."
+     }
+    ]
+   },
+   {
+    "phase": "Was stimmt hier nicht?",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Kreisgespräch"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Legt an einem Seil ein großes Bild: Links liegt das Quadrat weit weg, der Kreis nah am Seil. Rechts liegt das Quadrat nah am Seil, der Kreis weit weg.\nWartet. Fragt: „Ist das ein Spiegelbild?“\nLässt ein Kind sich links und rechts wie die Plättchen hinstellen.\nFragt: „Was muss ich tauschen?“",
+    "kinder": "Schauen und zeigen: „Kreis und Quadrat sind drüben vertauscht.“\nBegründen: „Er ist links nah am Seil, also muss er rechts auch nah sein.“\nEin Kind legt um, die anderen prüfen mit der Schnur.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 Seil, je 2 große Quadrate, Kreise und Dreiecke"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Fehlerbilder und Lösungen"
+     }
+    ],
+    "kommentar": "Das verschobene Bild sieht ordentlich aus und hat die gleichen Formen. Erst der Abstand zum Spiegel zeigt den Fehler.",
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Zeigen das falsch liegende Plättchen und legen es um."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Prüfen das zweite Fehlerbild mit den Dreiecken und erklären, wohin die Spitze zeigen muss."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Was macht mein Spiegelkind?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     1,
+     4
+    ],
+    "lehrer": "Hebt die linke Hand: „Was macht mein Spiegelkind?“ Geht zwei Schritte vom Seil weg: „Und jetzt?“\nFragt: „Was ist am Spiegel immer so?“\nDaumenprobe: „Ich kann ein Spiegelbild legen.“",
+    "kinder": "Machen als Spiegelkinder mit.\nSagen: „Gegenüber.“ „Gleich weit weg.“\nZeigen mit dem Daumen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 Seil"
+     }
+    ],
+    "kommentar": "Zum Schluss fassen die Kinder die zwei Merkmale in eigene Worte: gegenüber und gleich weit."
+   }
+  ],
+  "material": "2 lange Seile (je etwa 6 m), 12 Messschnüre (je etwa 1,5 m)\nJe Paar (12 Paare): 1 Wollfaden, 2 gleiche Sätze Formplättchen (je 3 Quadrate, 3 Dreiecke, 3 Kreise), 1 Spiegel aus Kunststoff\nLehrkraft: je 2 große Quadrate, Kreise und Dreiecke aus Pappe",
+  "notizen": "Erwartete Ergebnisse\n– Die Kinder spiegeln gegenüber und gleich weit. Häufig wird zuerst verschoben statt gespiegelt.\n\nSicherheit\n– Nur Spiegel aus Kunststoff. Seile flach legen und ansagen, dass niemand darüber rennt.\n– Kleine Plättchen nicht in den Mund.\nWenn die Zeit knapp wird\n– Nur eine Runde Standbilder und nur das erste Fehlerbild.",
+  "sachanalyse": "Spiegeln an einer Geraden\n– Die geometrische Spiegelung bildet den wirklichen Spiegel nach [[pkcsy2 1]]\n– Der Bildpunkt liegt so weit hinter dem Spiegel wie der Urpunkt davor [[pkcsy2 1]]\n– Spiegelung, Drehung und Verschiebung sind verschiedene Grundtypen von Abbildungen [[pkcsy2 1]]\nErfahrungen für den Anfang\n– Zu den Grunderfahrungen gehört es, sich zu bewegen und symmetrische Körperformen zu bilden [[pkcsy1 3]]\n– Ausgewogenheit zeigt sich zum Beispiel in der Balance des Menschen beim Gehen [[pkcsy1 2]]\n– Symmetrische Figuren kann das Gehirn schneller erfassen und speichern als unsymmetrische [[pkcfsb 1]]\nLegen und Prüfen\n– Kinder können zu einem Ausgangsbild das passende Spiegelbild suchen und Fehler in Spiegelbildern verbessern [[pkcwsp]]\n– Figuren lassen sich mit Legeplättchen spiegelgleich nachlegen [[rsg rsg:3]]",
+  "lernvoraussetzungen": "Die Kinder können Bewegungen nachmachen, einfache Formen legen und kurze mündliche Aufträge mit Zeichen befolgen. Lesen ist nicht nötig.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Bewegungen eines anderen Kindes nachmachen",
+     "kb": "sach",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "Formplättchen geordnet legen",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "mit einem Partnerkind abwechseln",
+     "kb": "selbst",
+     "tz": [
+      2,
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Ein Spiegelbild ist dasselbe Bild, nur daneben."
+    },
+    {
+     "t": "Beide Seiten sind richtig, wenn die gleichen Formen darin liegen."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Plättchen am Faden und Armbewegungen für Kinder mit Unterstützungsbedarf",
+     "art": "diff"
+    },
+    {
+     "t": "Abstand und schräge Formen für sichere Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Die Wörter gegenüber und gleich weit immer mit Gesten sprechen",
+     "art": "sprache"
+    },
+    {
+     "t": "Plättchensätze je Paar in Beutel packen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann am Seil gegenüber einem Kind möglichst gleichzeitig und seitenrichtig die Bewegungen des anderen spiegeln.",
+   "Der Schüler kann mit Formplättchen an der Schnur gleich weit entfernt und gegenüber das Legebild des Partnerkindes spiegeln.",
+   "Der Schüler kann mit dem Spiegel auf der Schnur sorgfältig das eigene Spiegelbild aus Plättchen prüfen.",
+   "Der Schüler kann an einem nur verschobenen Bild mit Worten oder durch Zeigen erklären, was geändert werden muss, damit es ein Spiegelbild wird."
+  ],
+  "vorher": [
+   {
+    "t": "Plättchensätze je Paar in zwei gleiche Beutel packen",
+    "tage": 2
+   },
+   {
+    "t": "Platz im Raum oder Flur für zwei Seile mit je sechs Paaren freimachen",
+    "tage": 0
+   },
+   {
+    "t": "Große Formen aus Pappe für das Fehlerbild schneiden",
+    "tage": 1
+   },
+   {
+    "t": "Zeichenkarten drucken",
+    "tage": 1
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Zeichenkarten",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "zu zweit",
+      "r": "",
+      "bild": "zeichen:zuzweit"
+     },
+     {
+      "v": "schauen",
+      "r": "",
+      "bild": "zeichen:schauen"
+     },
+     {
+      "v": "leise",
+      "r": "",
+      "bild": "zeichen:leise"
+     },
+     {
+      "v": "bauen",
+      "r": "",
+      "bild": "zeichen:bauen"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Fehlerbilder und Lösungen",
+    "art": "text",
+    "text": "Bild 1 (nur verschoben, falsch):\nQuadrat weit, Kreis nah | Seil | Quadrat nah, Kreis weit\nRichtig:\nQuadrat weit, Kreis nah | Seil | Kreis nah, Quadrat weit\n\nBild 2 (für Schnelle):\nDreieck links, Spitze zeigt vom Seil weg.\nDreieck rechts, Spitze zeigt zum Seil. Falsch.\nRichtig: Auch rechts zeigt die Spitze vom Seil weg.\n\nTipp: Die Kinder sehen die Bilder von gegenüber. Vor dem Legen alle auf dieselbe Seite setzen.\n\nMerksatz mündlich: Gegenüber und gleich weit."
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Ein Plättchen fehlt",
+   "min": 6,
+   "soz": [
+    "pa"
+   ],
+   "ort": "Tischgruppen",
+   "methoden": [
+    "Lernspiel"
+   ],
+   "tz": [
+    2,
+    4
+   ],
+   "lehrer": "Sagt: „Ein Kind macht die Augen zu. Das andere nimmt auf einer Seite ein Plättchen weg. Dann findest du heraus, welches fehlt und wo es hingehört.“",
+   "kinder": "Vergleichen beide Seiten und legen das fehlende Plättchen gegenüber und gleich weit zurück.\nZeigen mit zwei Fingern den gleichen Abstand und tauschen die Rollen.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "die Plättchenbilder vom Tisch"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn ein Bild geprüft ist. Das fehlende Stück lässt sich nur aus der anderen Seite erschließen, also durch Denken im Spiegel."
+  },
+  "dida": {
+   "exemplar": "Das Spiegelkind am Seil zeigt die ganze Spiegelung an einem Fall, den der Körper versteht: Jede Bewegung hat ein Gegenstück auf der anderen Seite. Die zwei Merkmale, gegenüber und gleich weit, gelten später für jede gezeichnete oder gefaltete Figur.",
+   "gegenwart": "Erstklässler stehen morgens vor dem Spiegel und machen gern jemanden nach. Dass das Bild im Spiegel näher kommt, wenn sie näher kommen, haben sie gesehen, aber kaum ausgesprochen. Die Stunde lässt sie diese Erfahrung mit einem anderen Kind nachspielen.",
+   "zukunft": "In Klasse 2 wird gefaltet und geschnitten, ab Klasse 3 auf Karo gespiegelt. Wer früh „gleich weit von der Linie“ am eigenen Körper geprüft hat, hat dafür eine Vorstellung. Auch der Unterschied zwischen Spiegeln und Verschieben wird hier angebahnt.",
+   "struktur": "Zu jedem Teil auf der einen Seite gehört ein Teil genau gegenüber im gleichen Abstand zur Linie. Daraus folgt, dass nah nah bleibt und fern fern, und dass sich die Reihenfolge von der Mitte aus wiederholt. Ein verschobenes Bild hat dieselben Formen und verletzt diese Beziehung.",
+   "zugang": "Am Seil wird aus dem Spiegel ein Spiel mit zwei Kindern, in dem Fehler sofort auffallen. Die Messschnur macht den Abstand greifbar. Die Plättchen halten das Bild still, und das verschobene Beispiel wirft die Frage auf, warum es trotz gleicher Formen nicht stimmt.",
+   "reduktion": "Es gibt nur eine Spiegellinie, die quer vor dem Kind liegt oder auf dem Tisch von ihm weg zeigt. Wörter wie Achse oder symmetrisch fallen nicht. Links und rechts müssen nicht benannt werden, Zeigen genügt. Ein Mitspieler ist kein echtes Spiegelbild, erfüllt aber dieselbe Lagebeziehung zum Seil.",
+   "methodik": "Die Stunde geht vom ganzen Körper zum Tisch: erst bewegen, dann messen, dann legen. Der echte Spiegel kommt erst beim Legen dazu, damit die Kinder vorher selbst entscheiden. Ein Arbeitsblatt fehlt bewusst, weil Plättchen sich umlegen lassen und niemand lesen oder sauber zeichnen muss.",
+   "diff": "Alle spiegeln mit dem Körper und legen ein Bild. Die Basis bewegt nur die Arme und legt die Plättchen an den Faden, Erweitert spiegelt Schritte und Drehungen, legt mit Abstand und schrägen Formen bis acht Plättchen. Die Lehrkraft gibt Abstand frei, sobald ein Paar ein Bild am Faden ohne Hilfe richtig gespiegelt hat.",
+   "schwierig": "Kinder verschieben das Bild statt es zu spiegeln: Die Lehrkraft stellt das Paar am Seil auf und fragt, wer nah steht. Das Spiegelkind hebt den Arm auf der falschen Seite: Beide heben zuerst den Arm, der zum Fenster zeigt. Ein schräges Dreieck wird nicht gedreht: Spiegel aufstellen und die Spitze im Bild mit dem Finger verfolgen."
+  }
+ },
+ "blaetter": []
+}

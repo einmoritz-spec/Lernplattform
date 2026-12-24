@@ -1,0 +1,485 @@
+{
+ "thema": "sachunterricht/pubertaet",
+ "titel": "Von der Babysocke zum Riesenschuh: So verändern wir uns",
+ "kurz": "Mit Schuhen, Bildkarten und Standbildern legen die Kinder eine Wachstreppe und finden heraus, dass sich Menschen ein Leben lang verändern.",
+ "klasse": "1",
+ "dauer": 45,
+ "funktion": "Einführung",
+ "quellenThemen": [
+  "sachunterricht/lebensgeschichte"
+ ],
+ "plan": {
+  "grobziel": "Menschen in verschiedenen Lebensaltern vergleichen und Veränderungen vom Baby bis zum alten Menschen beschreiben",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "sozial"
+   ],
+   "quelle": {
+    "id": "th26-s-1",
+    "t": "körperliche Gemeinsamkeiten und Unterschiede zwischen Menschen vergleichen in Bezug auf:"
+   }
+  },
+  "kinderziel": "Heute finde ich heraus, wie sich Menschen verändern, wenn sie älter werden.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit Schuhen und Bildkarten in der Gruppe",
+     "mass": "passend",
+     "inhalt": "Schuhe und Lebensalter",
+     "op": "ordnen"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit drei Schuhen der Größe nach und drei Bildern",
+     "erw": "mit allen sechs Bildern und einem Grund für jede Stelle"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "im Standbild mit der Gruppe",
+     "mass": "deutlich",
+     "inhalt": "eine typische Haltung eines Lebensalters",
+     "op": "darstellen"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit der Haltung, die ein Kind vormacht",
+     "erw": "mit einem Satz dazu, was die Person schon oder noch kann"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an der gelegten Wachstreppe",
+     "mass": "mit einem Beispiel",
+     "inhalt": "etwas, das ein Mensch in einem höheren Alter besser kann,",
+     "op": "nennen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "zum Baby im Vergleich mit dem Schulkind",
+     "erw": "zwischen zwei beliebigen Stufen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Ende der Stunde",
+     "mass": "in eigenen Worten",
+     "inhalt": "",
+     "op": "erklären",
+     "nach": "dass sich Menschen auch verändern, wenn sie nicht mehr größer werden"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "an den zwei Schuhen: Die Füße wachsen irgendwann nicht mehr",
+     "erw": "warum die größte Person nicht die älteste sein muss"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Wem passt das?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Kreisgespräch"
+    ],
+    "tz": [],
+    "lehrer": "Legt eine Babysocke und einen großen Arbeitsschuh in die Mitte und wartet.\nFragt: „Wem passt was?“ und „War der Mensch mit dem großen Schuh auch einmal so klein?“\nSagt die Regel: „Wir lachen niemanden aus. Niemand muss etwas von sich erzählen.“\nSagt: „Heute schauen wir, wie Menschen größer und älter werden.“",
+    "kinder": "Schauen und vermuten: „Das passt einem Baby“, „Der gehört einem Mann“.\nÜberlegen: „Ja, alle waren einmal Babys.“\nSprechen die Regel im Chor: „Wir lachen niemanden aus.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 Babysocke, 1 großer Arbeitsschuh"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Sätze für die Regeln und den Schluss"
+     }
+    ],
+    "kommentar": "Der große Gegensatz macht Wachsen sichtbar, ohne ein Kind zum Vergleich heranzuziehen. Die Regel steht vor dem ersten Gespräch."
+   },
+   {
+    "phase": "Die Lebensalter-Reihe",
+    "min": 11,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Gibt jeder Gruppe 3 Schuhe und die Bildkarten gemischt.\nSagt: „Legt die Menschen vom jüngsten zum ältesten. Legt die Schuhe dazu, die passen können. Ein Schuh darf auch zwischen zwei Bildern liegen.“\nGeht herum und fragt: „Woran erkennt ihr, dass das Kind älter ist?“\nBleibt eine Gruppe beim sehr alten Menschen stecken, fragt sie: „Was hat er in der Hand?“",
+    "kinder": "Legen die Karten in eine Reihe und ordnen die Schuhe zu.\nBegründen: „Das Kind geht schon zur Schule, es hat einen Ranzen.“\nEntdecken: Der Schuh des alten Menschen ist nicht größer als der des Erwachsenen.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Bildkarten Lebensalter"
+     },
+     {
+      "typ": "frei",
+      "name": "je Gruppe 3 Schuhe"
+     }
+    ],
+    "kommentar": "Die Kinder ordnen selbst und streiten über Gründe. Schuhe sind anfassbar und gehören keinem Kind im Raum.",
+    "auftrag": [
+     "11 Minuten",
+     "Legt die Menschen vom jüngsten zum ältesten und die Schuhe dazu.",
+     "In der Vierergruppe, jedes Kind legt mindestens eine Karte",
+     "Zeichen auf den Bildern: Ranzen, Ball, Stock",
+     "Fertig, wenn alle Karten liegen und die Schuhe verteilt sind.",
+     "Schaut bei der Nachbargruppe: Liegt es gleich?",
+     "Karten und Schuhe"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Legt die drei Karten Baby, Schulkind und Erwachsene und ordnet die drei Schuhe der Größe nach."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Legt alle sechs Karten und erklärt, warum die sehr alte Person keinen größeren Schuh bekommt."
+     }
+    ]
+   },
+   {
+    "phase": "Standbilder: So bewegt sich ein Mensch",
+    "min": 10,
+    "soz": [
+     "ga",
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Rollenspiel",
+     "Lernspiel"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Gibt jeder Gruppe verdeckt eine Bildkarte mit ihrem Lebensalter.\nSagt: „Zeigt ohne Worte, wie dieser Mensch liegt, spielt oder geht. Erst einfrieren, dann raten die anderen.“\nErinnert: „Alte Menschen sind verschieden. Manche sind noch sehr flink.“\nTippt ein Kind im Standbild an: „Was kannst du schon? Was noch nicht?“",
+    "kinder": "Proben leise in der Gruppe.\nFrieren ein: ein liegendes Baby, ein hüpfendes Schulkind, ein langsam gehender alter Mensch.\nRaten: „Das ist ein Baby.“\nSagen als Figur: „Ich kann noch nicht laufen.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Bildkarten Lebensalter"
+     }
+    ],
+    "kommentar": "Im Körper erleben die Kinder, dass zu jedem Alter andere Fähigkeiten gehören. Der Hinweis zu alten Menschen verhindert Klischees.",
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Stellt sich ins Standbild und macht die Haltung eines Kindes vor."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Sagt als Figur einen Satz: „Ich kann schon …, aber noch nicht …“"
+     }
+    ]
+   },
+   {
+    "phase": "Unsere Wachstreppe",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Tafelbild entwickeln",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Legt mit Kreppband sechs Stufen auf den Boden. Jede Gruppe stellt das Bild aus ihrem Standbild und einen passenden Schuh auf die Stufe mit dem gleichen Schild.\nZeigt auf zwei Stufen und fragt: „Was kann der Mensch hier, was er dort noch nicht konnte?“\nFragt: „Was bleibt gleich?“\nFotografiert die fertige Treppe.",
+    "kinder": "Stellen Bild und Schuh auf die Stufe.\nAntworten: „Das Schulkind kann lesen, das Baby nicht.“\nSagen: „Der Mensch bleibt derselbe, er hat noch seinen Namen.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Kreppband, Kamera oder Tablet"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Bildkarten Lebensalter"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Treppenschilder"
+     }
+    ],
+    "kommentar": "Die Treppe ist das gemeinsame Ergebnis. Die Frage nach dem Gleichbleiben hält fest, dass Veränderung nicht heißt, jemand anderes zu werden."
+   },
+   {
+    "phase": "Reflexion: Und wenn der Fuß nicht mehr wächst?",
+    "min": 8,
+    "soz": [
+     "pa",
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Think-Pair-Share",
+     "Daumenprobe"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Zeigt auf den Schuh der erwachsenen Stufe: „Irgendwann wächst der Fuß nicht mehr. Verändert sich der Mensch trotzdem noch?“\nLässt erst zu zweit reden.\nFragt: „Ist der größte Mensch immer der älteste?“\nSchließt mit dem Satz: „Jeder wächst auf seine eigene Weise und in seinem eigenen Tempo.“",
+    "kinder": "Reden zu zweit und antworten: „Die Haare werden grau“, „Man lernt etwas Neues“.\nSagen: „Nein, mein großer Bruder ist größer als meine Oma.“\nZeigen mit dem Daumen, ob sie zustimmen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "die Wachstreppe"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Sätze für die Regeln und den Schluss"
+     }
+    ],
+    "kommentar": "Der Gedanke öffnet den Weg zu späteren Veränderungen, ohne sie vorwegzunehmen."
+   }
+  ],
+  "sachanalyse": "Wachsen und sich verändern\n– Alle Lebewesen wachsen und verändern sich [[taenzer14 109]]\n– Am Körper erleben Kinder das an Größe, Gewicht, Haaren und Zähnen und daran, was sie als Baby noch nicht konnten [[taenzer14 108, 120–121]]\n– Die Pubertät beginnt bei Mädchen etwa um das 9., bei Jungen um das 11. Lebensjahr, bei manchen früher oder später, das ist für diese Stunde nur Hintergrund [[iqpu]]\n– Nicht jedes Kind ist zur selben Zeit so weit, manche früher und manche später [[iqpu]]\nWas Kinder mitbringen und brauchen\n– In einer qualitativen Untersuchung hatten Kinder der 1. Klasse sehr unterschiedliche Vorstellungen davon, wie ein Kind gezeugt wird und sich entwickelt [[bietenhard18 76]]\n– Regeln wie zuhören, niemanden auslachen und Persönliches nicht weitersagen gehören vor das erste Gespräch [[bzgm29 11]]\n– Ein Faltbuch zur Babyzeit zeigt Kindern, wie verschieden sich Menschen entwickeln [[bzgm29 21]]\n– In Thüringen gehört Sexualerziehung zu den Aufgaben der Schule, Eltern werden über Ziel, Inhalt und Formen unterrichtet [[thschg 46]]",
+  "material": "1 Babysocke, 1 großer Arbeitsschuh\nJe Gruppe (6 Gruppen) 3 Schuhe in drei Größen (Baby, Kind, Erwachsene), zusammen 18, mitgebracht oder geliehen\nKreppband für die 6 Stufen, Kamera oder Tablet",
+  "notizen": "Plan B\n– Schuhe fehlen: je Gruppe drei verschieden lange Papierfüße aus Karton nehmen.\n– Die Zeit wird knapp: Nur drei Gruppen zeigen ihr Standbild, die anderen beim nächsten Mal.\nErwartete Ergebnisse\n– Reihe: Baby, Kindergartenkind, Schulkind, Jugendliche, Erwachsene, sehr alte Person. Der Schuh wächst bis zum Erwachsenen und bleibt dann etwa gleich.\nSicherheit und Schutz\n– Kein Kind wird gemessen, gewogen oder verglichen. Verglichen werden nur Schuhe, Bilder und Figuren.\n– Fragt ein Kind nach Babys im Bauch oder Geschlechtsmerkmalen, kurz und sachlich antworten und eine spätere Stunde ankündigen.\n– Beim Standbild niemanden anfassen, sicher stehen.\nOrganisation\n– Saubere Schuhe nur anfassen, nicht anziehen. Danach Hände waschen.",
+  "lernvoraussetzungen": "Die Kinder kennen aus der Familie Menschen verschiedenen Alters. Bilder beschreiben und etwas nach Größe ordnen gelingt den meisten. Lesen ist nicht nötig.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Schuhe oder Bilder nach der Größe ordnen",
+     "kb": "methode",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "eine Haltung nachmachen und stillhalten",
+     "kb": "selbst",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "in einem Satz beschreiben, was jemand kann",
+     "kb": "sach",
+     "tz": [
+      3,
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Wer größer ist, ist immer auch älter."
+    },
+    {
+     "t": "Erwachsene verändern sich nicht mehr."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Drei Karten und drei Schuhe für Kinder, die noch Sicherheit brauchen",
+     "art": "diff"
+    },
+    {
+     "t": "Begründungen und Vergleiche für schnelle Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Wörter Baby, Kind, erwachsen, alt beim Legen sprechen",
+     "art": "sprache"
+    },
+    {
+     "t": "Eltern vorab informieren und um Schuhe bitten",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Eltern über Inhalt und Ziel der Stunde informieren und um saubere alte Schuhe in drei Größen bitten",
+    "tage": 14
+   },
+   {
+    "t": "Schuhe sammeln und prüfen, 6 Sätze Bildkarten drucken und schneiden",
+    "tage": 2
+   },
+   {
+    "t": "Sechs Treppenstufen mit Kreppband vorbereiten",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Bildkarten Lebensalter",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Baby",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" fill=\"none\" stroke=\"%23222\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"%3E%3Cpath d=\"M8 97h84\"/%3E%3Ccircle cx=\"28\" cy=\"72\" r=\"13\"/%3E%3Cpath d=\"M42 78q22-8 32 8M52 80v16M68 84l8 12M46 84l-8 12\"/%3E%3C/svg%3E"
+     },
+     {
+      "v": "Kindergartenkind",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" fill=\"none\" stroke=\"%23222\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"%3E%3Cpath d=\"M8 97h84\"/%3E%3Ccircle cx=\"50\" cy=\"56\" r=\"6\"/%3E%3Cpath d=\"M50 63V80M50 80L44 96M50 80L56 96M50 67l-9 7M50 67l9 7\"/%3E%3Ccircle cx=\"74\" cy=\"88\" r=\"8\"/%3E%3C/svg%3E"
+     },
+     {
+      "v": "Schulkind",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" fill=\"none\" stroke=\"%23222\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"%3E%3Cpath d=\"M8 97h84\"/%3E%3Ccircle cx=\"50\" cy=\"44\" r=\"8\"/%3E%3Cpath d=\"M50 53V76M50 76L42 96M50 76L58 96M50 58l-12 10M50 58l12 10\"/%3E%3Cpath d=\"M36 58h-10v22h10z\"/%3E%3C/svg%3E"
+     },
+     {
+      "v": "Jugendliche Person",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" fill=\"none\" stroke=\"%23222\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"%3E%3Cpath d=\"M8 97h84\"/%3E%3Ccircle cx=\"50\" cy=\"29\" r=\"11\"/%3E%3Cpath d=\"M50 40V69M50 69L39 96M50 69L61 96M50 46l-16 12M50 46l16 12\"/%3E%3Cpath d=\"M40 15q10-8 20 0\"/%3E%3C/svg%3E"
+     },
+     {
+      "v": "Erwachsene Person",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" fill=\"none\" stroke=\"%23222\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"%3E%3Cpath d=\"M8 97h84\"/%3E%3Ccircle cx=\"50\" cy=\"20\" r=\"12\"/%3E%3Cpath d=\"M50 33V66M50 66L38 96M50 66L62 96M50 40l-18 14M50 40l18 14\"/%3E%3Cpath d=\"M68 62h14v12H68z M71 62v-5h8v5\"/%3E%3C/svg%3E"
+     },
+     {
+      "v": "Sehr alte Person",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" fill=\"none\" stroke=\"%23222\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"%3E%3Cpath d=\"M8 97h84\"/%3E%3Ccircle cx=\"46\" cy=\"25\" r=\"11\"/%3E%3Cpath d=\"M50 36q12 14 4 34M54 70l-12 26M54 70l10 26M52 44L72 56M72 56v40\"/%3E%3C/svg%3E"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Treppenschilder",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "1 Baby",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" fill=\"none\" stroke=\"%23222\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"%3E%3Cpath d=\"M8 97h84\"/%3E%3Ccircle cx=\"28\" cy=\"72\" r=\"13\"/%3E%3Cpath d=\"M42 78q22-8 32 8M52 80v16M68 84l8 12M46 84l-8 12\"/%3E%3C/svg%3E"
+     },
+     {
+      "v": "2 Kindergartenkind",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" fill=\"none\" stroke=\"%23222\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"%3E%3Cpath d=\"M8 97h84\"/%3E%3Ccircle cx=\"50\" cy=\"56\" r=\"6\"/%3E%3Cpath d=\"M50 63V80M50 80L44 96M50 80L56 96M50 67l-9 7M50 67l9 7\"/%3E%3Ccircle cx=\"74\" cy=\"88\" r=\"8\"/%3E%3C/svg%3E"
+     },
+     {
+      "v": "3 Schulkind",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" fill=\"none\" stroke=\"%23222\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"%3E%3Cpath d=\"M8 97h84\"/%3E%3Ccircle cx=\"50\" cy=\"44\" r=\"8\"/%3E%3Cpath d=\"M50 53V76M50 76L42 96M50 76L58 96M50 58l-12 10M50 58l12 10\"/%3E%3Cpath d=\"M36 58h-10v22h10z\"/%3E%3C/svg%3E"
+     },
+     {
+      "v": "4 Jugendliche Person",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" fill=\"none\" stroke=\"%23222\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"%3E%3Cpath d=\"M8 97h84\"/%3E%3Ccircle cx=\"50\" cy=\"29\" r=\"11\"/%3E%3Cpath d=\"M50 40V69M50 69L39 96M50 69L61 96M50 46l-16 12M50 46l16 12\"/%3E%3Cpath d=\"M40 15q10-8 20 0\"/%3E%3C/svg%3E"
+     },
+     {
+      "v": "5 Erwachsene Person",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" fill=\"none\" stroke=\"%23222\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"%3E%3Cpath d=\"M8 97h84\"/%3E%3Ccircle cx=\"50\" cy=\"20\" r=\"12\"/%3E%3Cpath d=\"M50 33V66M50 66L38 96M50 66L62 96M50 40l-18 14M50 40l18 14\"/%3E%3Cpath d=\"M68 62h14v12H68z M71 62v-5h8v5\"/%3E%3C/svg%3E"
+     },
+     {
+      "v": "6 Sehr alte Person",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" fill=\"none\" stroke=\"%23222\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"%3E%3Cpath d=\"M8 97h84\"/%3E%3Ccircle cx=\"46\" cy=\"25\" r=\"11\"/%3E%3Cpath d=\"M50 36q12 14 4 34M54 70l-12 26M54 70l10 26M52 44L72 56M72 56v40\"/%3E%3C/svg%3E"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Sätze für die Regeln und den Schluss",
+    "art": "text",
+    "text": "Regel (alle zusammen): „Wir lachen niemanden aus. Niemand muss etwas von sich erzählen.“\n\nImpulse: „Wem passt was?“\n„War der Mensch mit dem großen Schuh auch einmal so klein?“\n\nSchluss: „Jeder wächst auf seine eigene Weise und in seinem eigenen Tempo.“"
+   }
+  ],
+  "ziele": [
+   "Der Schüler kann mit Schuhen und Bildkarten in der Gruppe passend Schuhe und Lebensalter ordnen.",
+   "Der Schüler kann im Standbild mit der Gruppe deutlich eine typische Haltung eines Lebensalters darstellen.",
+   "Der Schüler kann an der gelegten Wachstreppe mit einem Beispiel etwas, das ein Mensch in einem höheren Alter besser kann, nennen.",
+   "Der Schüler kann am Ende der Stunde in eigenen Worten erklären, dass sich Menschen auch verändern, wenn sie nicht mehr größer werden."
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Wer kann was?",
+   "min": 5,
+   "soz": [
+    "kl"
+   ],
+   "ort": "Halbkreis",
+   "methoden": [
+    "Lernspiel",
+    "Unterrichtsgespräch"
+   ],
+   "tz": [
+    3,
+    4
+   ],
+   "lehrer": "Nennt nacheinander Tätigkeiten: krabbeln, Schleife binden, Auto fahren, Geschichten erzählen, Neues lernen.\nSagt: „Stellt euch in Gedanken auf die Treppe. Zeig mit dem Finger auf alle Stufen, wo ein Mensch das kann.“\nFragt: „Warum zeigt ihr auf mehr als eine Stufe?“",
+   "kinder": "Zeigen auf eine oder mehrere Stufen.\nBegründen: „Neues lernen kann auch die alte Frau.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "die gelegte Wachstreppe"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn die Treppe früh liegt. Die Kinder merken, dass Fähigkeiten nicht nur an eine Stufe gehören und dass man sich auch ohne Größerwerden verändert."
+  },
+  "dida": {
+   "exemplar": "Die Reihe vom Baby bis zur sehr alten Person zeigt an einem Menschenleben, dass Lebewesen sich ständig verändern und dabei sie selbst bleiben. Am Schuh lässt sich ein Merkmal verfolgen, das eine Zeit lang wächst und dann nicht mehr.",
+   "gegenwart": "Erstklässler haben Babys, Geschwister und Großeltern vor Augen und spüren selbst, dass Schuhe zu klein werden. Sie hören oft „Du bist aber groß geworden“ und halten Größe deshalb leicht für das Alter.",
+   "zukunft": "Auf der Treppe bauen der Lebenslauf, die Zeitleiste und in Klasse 3 und 4 die Entwicklung in der Pubertät auf. Das Unterscheiden von „größer“ und „älter“ wird beim Vergleich von Lebensaltern immer wieder gebraucht.",
+   "struktur": "Mit dem Alter ändern sich Körpergröße und Können, aber nicht im gleichen Takt. Am Anfang wächst beides schnell, später bleibt die Größe gleich und das Können verschiebt sich. Die Person bleibt über alle Stufen dieselbe.",
+   "zugang": "Babysocke und Arbeitsschuh sind ein Gegensatz, den jedes Kind mit den Augen versteht. Die Frage, ob der große Mensch einmal so klein war, führt ohne Text in das Nachdenken über die Zeit.",
+   "bildung": "Die Kinder erfahren, dass jeder Mensch einmal klein war und älter wird und dass jede Lebenszeit ihr eigenes Können hat. So können sie Menschen anderen Alters als Personen sehen und nicht nur als groß oder klein.",
+   "reduktion": "Ausgewählt sind sechs Lebensalter mit Schuhgröße und Fähigkeiten. Geschlechtsmerkmale, Pubertät und Körperfunktionen bleiben weg, weil sie für Klasse 1 nicht der Kern sind. Dass Schuhe im Erwachsenenalter gleich groß bleiben, ist eine Vereinfachung, die im Alltag gut trägt.",
+   "lernaufgabe": "„Legt die Menschen vom jüngsten zum ältesten und die Schuhe dazu, die passen können.“ Beim sehr alten Menschen stimmt die einfache Regel „älter, also größer“ nicht mehr. An dieser Stelle müssen die Kinder reden und neu überlegen.",
+   "methodik": "Die Gruppe legt erst selbst, dann spielt sie ein Alter und erst danach entsteht die gemeinsame Treppe auf dem Boden. So hat jedes Kind eine Reihenfolge im Kopf, bevor es sie im Kreis sieht. Fotos der Kinder als Babys werden bewusst nicht verlangt, weil nicht alle welche mitbringen können.",
+   "diff": "Alle legen, spielen und stellen an die Treppe. Basis legt drei Karten mit drei Schuhen und macht eine Haltung nach. Erweitert legt sechs Karten, begründet und spricht als Figur. Wer beim Legen nach zwei Minuten nichts bewegt, bekommt zuerst nur Baby und Erwachsene und setzt dann das Schulkind dazwischen.",
+   "schwierig": "Kinder ordnen nur nach Größe: auf Stock und Ranzen zeigen und fragen „Woran siehst du das Alter?“. Im Standbild wird die alte Person nur gebückt und gebrechlich: fragen, was alte Menschen gut können. Ein Kind nennt private Erlebnisse wie einen Todesfall: ruhig annehmen und später allein nachfragen.",
+   "momente": "Beim Legen zeigt sich, ob ein Kind den Ranzen oder den Stock als Hinweis nutzt. Beim alten Schuh wird sichtbar, ob es „älter“ und „größer“ trennt. Am Schluss zeigt die Antwort auf die Frage nach dem Weiterverändern, ob das Kind Veränderung auch ohne Wachsen denkt."
+  }
+ },
+ "blaetter": []
+}

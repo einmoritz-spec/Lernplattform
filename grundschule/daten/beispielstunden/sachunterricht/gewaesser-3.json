@@ -1,0 +1,558 @@
+{
+ "thema": "sachunterricht/gewaesser",
+ "quellenThemen": [
+  "sachunterricht/meer-kueste"
+ ],
+ "titel": "Daumen nass! Ist auf der Erde mehr Meer oder mehr Land?",
+ "kurz": "Die Kinder sammeln mit dem Globusball nasse und trockene Daumen, kosten süßes und salziges Wasser und ordnen Meer, Teich, Bach und See zu.",
+ "klasse": "1",
+ "dauer": 45,
+ "funktion": "Einführung",
+ "plan": {
+  "grobziel": "Meer, Teich, Bach und See als verschiedene Gewässer unterscheiden und erfahren, dass es auf der Erde viel mehr Wasser als Land gibt",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-s-4",
+    "t": "Gewässerarten unterscheiden."
+   }
+  },
+  "kinderziel": "Heute finde ich heraus, wovon es auf der Erde mehr gibt, und koste, wie das Meer schmeckt.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "beim Fangen des Globusballs",
+     "mass": "sicher nach der Farbe",
+     "inhalt": "Wasser und Land",
+     "op": "benennen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit den Rufen „nass“ und „trocken“ und der Handbewegung dazu",
+     "erw": "mit den Wörtern „Meer“ und „Land“"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an den zwei gleich geteilten Punktstreifen",
+     "mass": "durch Vergleich der Längen",
+     "inhalt": "",
+     "op": "begründen",
+     "nach": "dass auf der Erde mehr Wasser als Land ist"
+    },
+    "th": [
+     "methode",
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "durch Zeigen auf den längeren Streifen mit dem Wort „mehr“",
+     "erw": "mit einem Satz mit „weil“ und dem Blick auf den Globus"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "beim Kosten aus den zwei eigenen Bechern",
+     "mass": "vorsichtig mit kleinen Schlucken",
+     "inhalt": "salziges und süßes Wasser",
+     "op": "unterscheiden"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "durch Zeigen auf den Becher, der wie Meerwasser schmeckt",
+     "erw": "mit der Erklärung, warum Meerwasser kein Trinkwasser ist"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit den vier Bildkarten",
+     "mass": "richtig",
+     "inhalt": "Meer, Teich, Bach und See der salzigen oder der süßen Flasche",
+     "op": "zuordnen"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit einer Bildkarte, deren Gewässer vorher gemeinsam benannt wird",
+     "erw": "mit allen Namen und einem Meer auf dem Schulglobus"
+    }
+   }
+  ],
+  "sachanalyse": "Viel Wasser, wenig Süßwasser\n– Mehr als 70 von 100 Teilen der Erdoberfläche liegen unter Wasser [[tpw 5–6]]\n– Fast alles Wasser der Erde, 96,5 %, steckt in den Weltmeeren [[tpw 5–6]]\n– Nur etwa 2,5 % der Wasservorräte sind Süßwasser [[tpw 5–6]]\n– Alle Bäche, Flüsse, Tümpel, Teiche und Seen zusammen sind mit 0,013 % ein winziger Anteil [[tpw 5–6]]\nSalzig und süß\n– Das Leben im Meer ist vom hohen Salzgehalt geprägt, Binnengewässer enthalten meist nur sehr wenig Salz [[tpw 10]]\n– In 1 kg Nordseewasser sind rund 35 g Salz, die Ostsee ist viel weniger salzig [[tpw 34–36]]\n– Eine Wellhornschnecke aus dem Meer überlebt im Süßwassersee nicht [[tpw 7]]\nGewässer unterscheiden und Sicherheit\n– Teiche sind von Menschen angelegt, ein See hat eine tiefe oder freie Wasserzone [[tpw 10]] [[tpw 12]] [[tpw 16]] [[tpw 21]] [[gwf 70]] [[gwf 72]]\n– Bäche und Flüsse transportieren Wasser, Teiche und Seen halten es fest [[tpw 10]] [[tpw 24]]\n– Kinder spielen nie ohne Aufsicht am Wasser, gute Stellen sind flache Ufer [[tpw 46–48]]",
+  "lernvoraussetzungen": "Die Kinder kennen Wasser aus Alltag und Urlaub und unterscheiden Blau und Braun. Sie können einen großen Ball fangen und einen Klebepunkt in ein Kästchen setzen. Lesen und Zählen über die ersten Zahlen hinaus sind nicht nötig.",
+  "lv": {
+   "vw": [
+    {
+     "t": "die Farben Blau und Braun unterscheiden",
+     "kb": "sach",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "im Sitzkreis warten, bis der Ball kommt",
+     "kb": "selbst",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "zwei Reihen nach ihrer Länge vergleichen",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "„Süßes Wasser“ schmeckt nach Zucker."
+    },
+    {
+     "t": "Es gibt mehr Land als Wasser, weil wir selbst immer auf Land sind."
+    },
+    {
+     "t": "Teich, See und Meer sind dasselbe, nur verschieden groß."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Basis antwortet durch Zeigen und Bewegung, Erweitert erklärt und sucht auf dem Schulglobus",
+     "art": "diff"
+    },
+    {
+     "t": "Wer nicht kosten möchte, riecht, schaut und bleibt dabei; die Bildkarte sortiert es wie alle",
+     "art": "diff"
+    },
+    {
+     "t": "„süß“ ausdrücklich als „fast ohne Salz“ erklären",
+     "art": "sprache"
+    },
+    {
+     "t": "Salzwasser am Morgen anrühren, Becher vorher füllen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "phasen": [
+   {
+    "phase": "Einstieg: Mehr Wasser oder mehr Land?",
+    "min": 5,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Vier Ecken"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Legt links ein blaues und rechts ein braunes Tuch aus und wartet.\nSagt: „Blau ist Wasser. Braun ist Land. Wovon gibt es auf der ganzen Erde mehr?“\nLässt jedes Kind sich zu einem Tuch stellen und fragt zwei Kinder auf jeder Seite: „Warum hier?“\nZeigt den Globusball, noch zusammengefaltet: „Die Erde kann uns das sagen.“",
+    "kinder": "Schauen die Tücher an und sagen, was Blau und Braun sein könnten.\nStellen sich zu einem Tuch.\nBegründen zum Beispiel: „Da sind viele Häuser“ oder „Im Urlaub war so viel Meer“.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 blaues und 1 braunes Tuch"
+     },
+     {
+      "typ": "frei",
+      "name": "1 aufblasbarer Globusball"
+     }
+    ],
+    "kommentar": "Alle legen sich sichtbar fest, ohne ein Wort schreiben zu müssen. Die offene Streitfrage trägt durch die ganze Stunde."
+   },
+   {
+    "phase": "Daumen nass, Daumen trocken",
+    "min": 12,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Vormachen",
+     "Lernspiel"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Bläst den Ball auf, zeigt: „Blau ist nass, alles andere ist trocken.“\nMacht das Fangen vor: Ball mit beiden Händen halten, auf den rechten Daumen schauen. Klebt ein Bändchen an den rechten Daumen jedes Kindes.\nWirft jedem Kind den Ball einmal zu und hakt es mit dem Blick im Kreis ab.\nFragt nach jedem Fang: „Daumen?“ Gibt dem Kind einen blauen oder braunen Punkt. Der Punkt kommt ins nächste freie Kästchen des passenden Streifens.",
+    "kinder": "Fangen den Ball und schauen auf den rechten Daumen.\nAlle rufen mit: „Nass!“ und machen eine Welle mit der Hand, oder „Trocken!“ und klopfen auf den Boden.\nDas fangende Kind klebt seinen Punkt in den blauen oder braunen Streifen und setzt sich zurück.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Globusball"
+     },
+     {
+      "typ": "frei",
+      "name": "24 Stückchen Kreppband für die Daumen"
+     },
+     {
+      "typ": "frei",
+      "name": "2 Papierstreifen mit je 24 gleich großen Kästchen"
+     },
+     {
+      "typ": "frei",
+      "name": "je 24 blaue und braune Klebepunkte"
+     }
+    ],
+    "kommentar": "Jeder Fang ist eine Stichprobe von der Erdoberfläche. Die Rufe halten auch die wartenden Kinder dabei.",
+    "auftrag": [
+     "12 Minuten",
+     "Fange den Ball und schau auf deinen rechten Daumen.",
+     "Alle im Kreis, ein Kind nach dem anderen",
+     "Das Bändchen am Daumen, die Farbe am Ball",
+     "Fertig, wenn jedes Kind einen Punkt geklebt hat.",
+     "Alle rufen „nass“ oder „trocken“ mit",
+     "Daumen nass, Daumen trocken"
+    ]
+   },
+   {
+    "phase": "Welcher Streifen ist voller?",
+    "min": 5,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Unterrichtsgespräch",
+     "Beobachten"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Legt die beiden Streifen genau untereinander, Anfang an Anfang.\nFragt: „Was seht ihr? Welche Reihe ist länger? Was heißt das für unsere Erde?“\nDreht den Ball langsam und zeigt die große blaue Seite: „Das meiste Wasser auf der Erde ist Meer.“\nFragt: „Wer möchte jetzt das Tuch wechseln?“",
+    "kinder": "Zeigen auf die längere Reihe: „Blau ist mehr.“\nFolgern: „Auf der Erde ist mehr Wasser.“\nStellen sich noch einmal kurz zum Tuch, das sie jetzt für richtig halten.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "die 2 beklebten Punktstreifen"
+     },
+     {
+      "typ": "frei",
+      "name": "Globusball"
+     },
+     {
+      "typ": "frei",
+      "name": "die 2 Tücher"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Gleich große Kästchen machen den Vergleich ohne Zählen ehrlich. Das Wechseln zeigt, dass man eine Meinung ändern darf, wenn man etwas gesehen hat."
+   },
+   {
+    "phase": "Kosten: Welches Wasser ist wie das Meer?",
+    "min": 9,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Versuch",
+     "Beobachten"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Stellt jedem Kind zwei Becher hin, einer hat unten einen roten Punkt, und jeder Gruppe einen leeren Spuckbecher je Kind.\nSagt: „Erst schauen. Seht ihr einen Unterschied? Dann ein ganz kleiner Schluck. Ausspucken ist erlaubt.“\nLässt danach mit dem süßen Wasser nachspülen.\nFragt: „Welcher Becher schmeckt wie Meer?“ Hebt danach den Becher mit dem roten Punkt: „Salzwasser. So ähnlich ist es im Meer.“\nErklärt: „Das andere heißt Süßwasser. Es schmeckt nicht nach Zucker. Es ist nur fast ohne Salz.“\nSagt klar: „Aus Teich, Bach und See trinken wir nie. Unser Wasser kam aus der Leitung.“",
+    "kinder": "Vergleichen die Becher: „Beide sehen gleich aus.“\nKosten einen kleinen Schluck aus jedem Becher.\nZeigen auf den salzigen Becher und beschreiben: „salzig“, „bäh, scharf im Mund“, „wie im Urlaub“.\nSprechen nach: „Meerwasser ist salzig.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Kind 2 Becher (Leitungswasser und Salzwasser) und 1 Spuckbecher"
+     },
+     {
+      "typ": "frei",
+      "name": "Küchentücher"
+     }
+    ],
+    "kommentar": "Sehen reicht nicht, erst die Zunge findet den Unterschied. So wird aus zwei gleich aussehenden Flüssigkeiten eine Frage.",
+    "auftrag": [
+     "9 Minuten",
+     "Koste aus beiden Bechern und finde das Meerwasser.",
+     "Am Gruppentisch, jedes Kind aus seinen eigenen Bechern",
+     "Der rote Punkt unter einem Becher",
+     "Fertig, wenn du auf einen Becher zeigen kannst.",
+     "Alle zeigen gleichzeitig",
+     "Kostprobe süß und salzig"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Kostet, zeigt auf den Meerbecher und sagt „salzig“."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Erklärt der Gruppe, warum Meerwasser den Durst nicht löscht und kein Trinkwasser ist."
+     }
+    ]
+   },
+   {
+    "phase": "Wohin gehört das Bild?",
+    "min": 6,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Zeigt die vier großen Bilder und benennt sie mit den Kindern: Meer, Teich, Bach, See.\nGibt jeder Gruppe die zwei Flaschenkarten und vier Bildkarten: „Jedes Kind nimmt ein Bild. Legt es zur passenden Flasche und sagt den Namen.“\nGeht herum und fragt: „Woran erkennst du den Bach? Was ist beim Teich anders als beim Meer?“\nLässt eine Gruppe ihr Ergebnis zeigen.",
+    "kinder": "Sprechen die vier Namen nach.\nLegen reihum ihr Bild zu „salzig“ oder „süß“: „Der Teich hat süßes Wasser.“\nKontrollieren mit dem Nachbarkind.\nSagen zum Beispiel: „Der Bach fließt“, „Das Meer ist ganz groß“.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Bildkarten Meer, Teich, Bach, See"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Flaschenkarten salzig und süß"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Große Bilder"
+     }
+    ],
+    "kommentar": "Jedes Kind entscheidet über genau ein Bild und muss es benennen. Die vier Namen bekommen ein Merkmal und einen Platz.",
+    "auftrag": [
+     "6 Minuten",
+     "Lege dein Bild zur richtigen Flasche und sage den Namen.",
+     "Zu viert, reihum",
+     "Die Bilder auf den Flaschenkarten",
+     "Fertig, wenn alle vier Bilder liegen.",
+     "Das Nachbarkind nickt oder fragt nach",
+     "Bilder sortieren"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Bekommt das Bild Meer oder Teich und legt es mit dem Namen ab."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Bekommt Bach oder See, legt es ab und zeigt danach auf dem Schulglobus ein Meer und eine blaue Flusslinie."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Unsere Erde im Kreis",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     2,
+     3,
+     4
+    ],
+    "lehrer": "Legt Globusball, Punktstreifen und die großen Bilder in die Mitte: „Was weißt du jetzt über das Wasser?“\nSpricht Sätze vor, die Kinder zeigen Daumen oben oder unten: „Es gibt mehr Land als Wasser.“ „Meerwasser ist salzig.“ „Teichwasser darf ich trinken.“\nLässt jeden falschen Satz von einem Kind richtig sagen.\nFragt: „Was hat dich überrascht?“",
+    "kinder": "Zeigen auf die Dinge und erzählen: „Es gibt ganz viel Meer.“\nZeigen mit dem Daumen.\nVerbessern: „Es gibt mehr Wasser.“ „Teichwasser trinke ich nicht.“\nNennen eine Überraschung.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Globusball und die 2 Punktstreifen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Große Bilder"
+     }
+    ],
+    "kommentar": "Die falschen Sätze greifen die häufigen Irrtümer auf. Beim Verbessern zeigt sich, wer die Einsicht in eigene Worte bringt."
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Finger auf die Erde",
+   "min": 5,
+   "soz": [
+    "kl"
+   ],
+   "ort": "Sitzkreis",
+   "methoden": [
+    "Lernspiel"
+   ],
+   "tz": [
+    2
+   ],
+   "lehrer": "Holt den Schulglobus: „Ein Kind dreht und stoppt mit dem Finger. Vorher raten alle: nass oder trocken? Was rätst du, damit du oft recht hast?“\nSpielt fünf Runden.",
+   "kinder": "Raten vor dem Stoppen und zeigen Welle oder Klopfen.\nSagen: „Ich rate nass, weil es mehr Wasser gibt.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "1 Schulglobus"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn die Kostprobe schnell geht. Die Kinder nutzen ihr Ergebnis für eine Vorhersage. Ohne die Reserve fehlt nichts."
+  },
+  "vorher": [
+   {
+    "t": "Globusball besorgen und prüfen, ob Wasser und Land deutlich verschieden gefärbt sind",
+    "tage": 7
+   },
+   {
+    "t": "Eltern nach Gründen fragen, aus denen ein Kind kein Salzwasser kosten soll",
+    "tage": 7
+   },
+   {
+    "t": "Zwei Papierstreifen mit je 24 gleich großen Kästchen (4 × 4 cm) kleben, Karten drucken und schneiden",
+    "tage": 1
+   },
+   {
+    "t": "1 Liter Salzwasser anrühren (2 gestrichene Esslöffel Salz auf 1 Liter), je Kind 2 Becher füllen, Salzbecher unten mit rotem Punkt markieren",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Bildkarten Meer, Teich, Bach, See",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 7,
+    "liste": [
+     {
+      "v": "Meer",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 80' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M4 30h112'/><path d='M8 46q9-9 18 0t18 0 18 0 18 0 18 0'/><path d='M4 62q9-9 18 0t18 0 18 0 18 0 18 0 18 0'/><path d='M66 30l6-12 24 0-6 12M80 18V6l12 9z'/></svg>"
+     },
+     {
+      "v": "Teich",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 80' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><ellipse cx='60' cy='54' rx='50' ry='20'/><path d='M22 52V20M32 48V26'/><path d='M19 20h6v-10h-6zM29 26h6V16h-6z'/><path d='M62 50q0-10 10-10t10 8q10-2 12 4-6 10-22 8t-10-10zM78 45h8'/></svg>"
+     },
+     {
+      "v": "Bach",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 80' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M36 6c30 14-24 28 6 40s2 24-6 30'/><path d='M58 6c30 16-24 28 8 42s0 22-8 28'/><circle cx='56' cy='30' r='4'/><circle cx='52' cy='62' r='5'/></svg>"
+     },
+     {
+      "v": "See",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 80' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M10 50c0-20 30-24 52-20s50-2 48 20-30 26-56 24-44-6-44-24z'/><path d='M50 52h30l-6 9H56zM65 52V36l12 12z'/><path d='M14 28l8-16 8 16zM30 26l7-14 7 14z'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Flaschenkarten salzig und süß",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "salzig",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 80' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M48 6h24v12l10 14v42H38V32l10-14z'/><path d='M38 40h44'/><path d='M50 52h8v8h-8zM64 58h8v8h-8z'/></svg>"
+     },
+     {
+      "v": "süß",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 80' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M48 6h24v12l10 14v42H38V32l10-14z'/><path d='M38 40h44'/><path d='M60 48c10 12 10 20 0 20s-10-8 0-20z'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Unsere Erde\n\nviel WASSER  ▮▮▮▮▮▮▮▮▮▮▮▮▮▮▮▮▮\nwenig LAND    ▮▮▮▮▮▮▮\n\nsalzig: Meer\nsüß: Teich, Bach, See"
+   },
+   {
+    "id": "k4",
+    "name": "Große Bilder für den Kreis",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Meer",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 80' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M4 30h112'/><path d='M8 46q9-9 18 0t18 0 18 0 18 0 18 0'/><path d='M4 62q9-9 18 0t18 0 18 0 18 0 18 0 18 0'/><path d='M66 30l6-12 24 0-6 12M80 18V6l12 9z'/></svg>"
+     },
+     {
+      "v": "Teich",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 80' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><ellipse cx='60' cy='54' rx='50' ry='20'/><path d='M22 52V20M32 48V26'/><path d='M19 20h6v-10h-6zM29 26h6V16h-6z'/><path d='M62 50q0-10 10-10t10 8q10-2 12 4-6 10-22 8t-10-10zM78 45h8'/></svg>"
+     },
+     {
+      "v": "Bach",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 80' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M36 6c30 14-24 28 6 40s2 24-6 30'/><path d='M58 6c30 16-24 28 8 42s0 22-8 28'/><circle cx='56' cy='30' r='4'/><circle cx='52' cy='62' r='5'/></svg>"
+     },
+     {
+      "v": "See",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 80' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M10 50c0-20 30-24 52-20s50-2 48 20-30 26-56 24-44-6-44-24z'/><path d='M50 52h30l-6 9H56zM65 52V36l12 12z'/><path d='M14 28l8-16 8 16zM30 26l7-14 7 14z'/></svg>"
+     }
+    ]
+   }
+  ],
+  "material": "2 Tücher (blau, braun), 1 aufblasbarer Globusball, 1 Schulglobus\n2 Papierstreifen mit je 24 Kästchen und 2 Reservestreifen, je 30 blaue und braune Klebepunkte, Kreppband\n48 Becher für die Kostprobe, 24 Spuckbecher, 1 Liter Leitungswasser, 1 Liter Salzwasser, Küchentücher",
+  "notizen": "Plan B\n– Kein Globusball: Ein Schulglobus wandert im Kreis, jedes Kind tippt mit geschlossenen Augen.\n– Die Streifen werden fast gleich lang: 12 weitere Würfe auf zwei Reservestreifen kleben, ansetzen und gemeinsam auf den Globus schauen.\nErwartetes Ergebnis\n– Meist etwa 17 nasse und 7 trockene Daumen. Meer salzig, Teich, Bach und See süß.\nSicherheit\n– Nur kleine Schlucke, ausspucken erlaubt, niemand muss kosten. Jedes Kind nutzt nur seine Becher.\n– Ball nur sanft von unten werfen.\nOrganisation\n– Die Becher stehen vor der Stunde auf Tabletts, verteilt wird erst zur Kostprobe.",
+  "dida": {
+   "exemplar": "Meer, Teich, Bach und See stehen für die zwei großen Sorten Wasser, denen Menschen begegnen: salziges Meerwasser und Süßwasser an Land. An vier Beispielen lernen die Kinder, dass man Wasser nach Merkmalen ordnen kann, die man nicht immer sieht. So wird später jedes neue Gewässer eingeordnet.",
+   "gegenwart": "Viele Kinder kennen den Teich im Park oder den Bach am Schulweg. Das Meer kennen sie höchstens aus dem Urlaub oder aus Filmen, denn Thüringen hat keine Küste. Alle haben schon Wasser geschluckt, beim Baden oder Zähneputzen. Die Regel, nicht aus Gewässern zu trinken, brauchen sie bei jedem Ausflug.",
+   "zukunft": "Auf der Unterscheidung von salzig und süß und von großem Meer und kleinen Gewässern bauen Wasserkreislauf, Lebensräume und später Erdkunde mit Globus und Karte auf. Wer früh erfährt, dass nur wenig Wasser Süßwasser ist, hat einen Anker für den sorgsamen Umgang damit.",
+   "struktur": "Die Erde hat mehr Wasser- als Landfläche, das meiste Wasser liegt im Meer. Meerwasser enthält viel Salz, die Gewässer an Land fast keines. Vom Salz hängt ab, ob man Wasser trinken könnte und wer darin leben kann. Teich, See und Bach unterscheiden sich zusätzlich durch Größe und Bewegung.",
+   "zugang": "Der Ball macht die Erde anfassbar, und der Daumen entscheidet ohne Meinung, ob dort Wasser ist. Die Überraschung entsteht, wenn zwei Becher gleich aussehen und völlig verschieden schmecken. Beides braucht weder Lesen noch Zahlen.",
+   "bildung": "Die Kinder erfahren, dass die Welt anders verteilt ist, als man sie vom eigenen Standpunkt aus erlebt: Wir leben auf dem Land, die Erde ist aber vor allem Wasser. Sie erleben, dass man eine Vermutung durch Sammeln prüfen und dann ändern kann, und dass auch Gleichaussehendes verschieden sein kann.",
+   "reduktion": "Gezeigt werden nur vier Gewässer und zwei Sorten Wasser. Eis, Grundwasser, Salzseen und Brackwasser wie in der Ostsee bleiben weg, Prozentzahlen ebenso. „Meer ist salzig, Teich, Bach und See sind süß“ gilt für die Gewässer, denen die Kinder begegnen. Der Globusball liefert nur eine Schätzung, die aber eindeutig genug ist.",
+   "lernaufgabe": "„Wovon gibt es auf der Erde mehr, und wie schmeckt es? Finde es mit deinem Daumen und deiner Zunge heraus.“ Die Aufgabe beginnt mit einer Entscheidung am Tuch, die jedes Kind selbst trifft. Sie zwingt dazu, das Gesammelte mit der eigenen Vermutung zu vergleichen.",
+   "methodik": "Erst vermuten, dann sammeln: Sonst wäre der Ballwurf nur ein Spiel. Die Punkte kommen in vorbereitete Kästchen, weil freies Kleben unterschiedlich lange Reihen bei gleicher Anzahl ergäbe. Gekostet wird erst, wenn die Frage nach der Menge geklärt ist, damit nicht zwei Neuigkeiten zugleich kommen. Am Tisch sortiert jedes Kind selbst, statt der Lehrkraft beim Zuordnen zuzuschauen.",
+   "diff": "Alle fangen, kosten und legen ein Bild. Basis antwortet mit Ruf, Bewegung und Zeigen und erhält die vertrauten Bilder Meer oder Teich. Erweitert begründet mit „weil“, erklärt, warum Meerwasser kein Trinkwasser ist, und sucht auf dem Schulglobus. Entschieden wird nach dem Fangen: Wer die Antwort von sich aus in einem Satz gibt, bekommt die Erweiterung.",
+   "schwierig": "„Süßwasser“ wird als Zuckerwasser gehört: sofort sagen, es heißt so, weil fast kein Salz darin ist, und den Becher noch einmal kosten lassen. Ein Kind fängt und schaut auf den falschen Daumen: Das Bändchen zeigen lassen. Kinder ekeln sich beim Salzwasser lautstark: Ausspucken erlauben und nach dem Wort für den Geschmack fragen.",
+   "momente": "Beim Ball: Sagt das Kind „nass“ sicher nach der Farbe? Beim Vergleich der Streifen: Schließt es von der längeren Reihe auf die Erde oder nur auf das Papier? Beim Sortieren: Ordnet es den Teich sicher zu „süß“ und kann es den Namen nennen? Beim dritten Daumensatz zeigt sich, ob die Trinkregel angekommen ist."
+  },
+  "ziele": [
+   "Der Schüler kann beim Fangen des Globusballs sicher nach der Farbe Wasser und Land benennen.",
+   "Der Schüler kann an den zwei gleich geteilten Punktstreifen durch Vergleich der Längen begründen, dass auf der Erde mehr Wasser als Land ist.",
+   "Der Schüler kann beim Kosten aus den zwei eigenen Bechern vorsichtig mit kleinen Schlucken salziges und süßes Wasser unterscheiden.",
+   "Der Schüler kann mit den vier Bildkarten richtig Meer, Teich, Bach und See der salzigen oder der süßen Flasche zuordnen."
+  ]
+ },
+ "blaetter": []
+}

@@ -1,0 +1,559 @@
+{
+ "thema": "sachunterricht/muell",
+ "titel": "Ausgegraben! Was hat die Erde gefressen und was nicht?",
+ "kurz": "Die Kinder graben vor Wochen vergrabene Dinge aus, vergleichen sie mit frischen Stücken und sehen, was Erde wird und was bleibt.",
+ "klasse": "1",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Maßnahmen zur Abfallvermeidung an der Erfahrung begründen, dass manche Stoffe in der Natur bleiben",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-s-9",
+    "t": "Maßnahmen zur Abfallvermeidung in ihrer Bedeutung verstehen und anwenden"
+   }
+  },
+  "kinderziel": "Heute graben wir nach, was die Erde gefressen hat.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "beim Ausgraben mit Löffel und Handschuhen",
+     "mass": "sorgfältig",
+     "inhalt": "jeden Fund mit seinem frischen Vergleichsstück",
+     "op": "vergleichen"
+    },
+    "th": [
+     "sach",
+     "methode",
+     "sozial"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit Apfelschale und Alufolie",
+     "erw": "mit allen fünf Funden und einem Satz, was anders ist"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit den drei Zeichen auf der Fundtafel",
+     "mass": "richtig",
+     "inhalt": "die Funde nach „wird Erde“, „noch unterwegs“ und „bleibt“",
+     "op": "ordnen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit dem eigenen Fund in eines der Zeichen",
+     "erw": "mit allen Funden und einem Grund"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit dem Foto vom Strand",
+     "mass": "mit eigenen Worten",
+     "inhalt": "",
+     "op": "erklären",
+     "nach": "warum Plastik nicht in die Natur gehört"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satz „Der Becher bleibt, darum …“",
+     "erw": "mit dem Zusatz, wie es Tieren damit geht"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "für den nächsten Ausflug",
+     "mass": "konkret",
+     "inhalt": "eine Sache, die man wieder mitnimmt oder gar nicht erst einpackt,",
+     "op": "nennen"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "durch Zeigen auf ein Bild",
+     "erw": "mit einem eigenen Vorschlag zum Vermeiden"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Was ist wohl noch da?",
+    "min": 6,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Erzählen",
+     "Daumenprobe"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Zeigt das Foto vom Vergraben und erzählt: „Vor vielen Tagen haben wir fünf Dinge in die Erde gelegt. Dort liegen sie und warten.“\nHält nacheinander die fünf frischen Stücke hoch: Apfelschale, Salatblatt, Papier, Becherstück, Alufolie.\nFragt zu jedem: „Ist es noch da?“ Daumen hoch heißt ja, Daumen runter heißt weg.\nMalt bei jedem Ding einen Daumen an die Tafel, so wie die meisten zeigen.",
+    "kinder": "Erinnern sich und erzählen kurz.\nBenennen die fünf Dinge.\nZeigen mit dem Daumen ihren Tipp und halten ihn kurz hoch.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 Foto vom Vergraben"
+     },
+     {
+      "typ": "frei",
+      "name": "5 frische Vergleichsstücke in Beuteln"
+     }
+    ],
+    "kommentar": "Der Tipp vor dem Graben macht jedes Kind neugierig auf das eigene Ergebnis. Er wird am Ende mit den Funden verglichen."
+   },
+   {
+    "phase": "Die Schatzgrabung",
+    "min": 12,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Versuch",
+     "Beobachten"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Stellt jeder Gruppe zu viert eine Kiste hin, dazu Löffel, Handschuhe und eine Unterlage.\nMacht vor: vorsichtig neben dem Stäbchen graben und den Fund auf den weißen Teller legen.\nVerteilt die Aufgaben: graben, Teller halten, frisches Stück danebenlegen, ansagen. Nach jedem Fund wandern sie weiter.\nFragt: „Sieht er noch so aus wie das frische Stück? Was ist anders: Farbe, Loch, weich?“",
+    "kinder": "Ziehen die Handschuhe an.\nGraben an den fünf Stäbchen, eines nach dem anderen.\nLegen den Fund neben das frische Stück.\nBeschreiben: „Die Schale ist braun und weich.“, „Die Folie glänzt noch.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Bilder für die Stäbchen"
+     },
+     {
+      "typ": "frei",
+      "name": "6 Versuchskisten, 12 Löffel, Handschuhe, 6 weiße Teller, Unterlagen"
+     }
+    ],
+    "kommentar": "Jede Gruppe gräbt selbst und vergleicht mit einem frischen Stück. Erst der Vergleich zeigt, was sich verändert hat, die Erinnerung allein reicht bei Sechsjährigen nicht.",
+    "auftrag": [
+     "12 Minuten",
+     "Die Lehrkraft zeigt Stäbchen, Löffel und Teller und sagt: „Erst graben, dann neben das frische Stück legen.“",
+     "Vierergruppe, Aufgaben wechseln",
+     "Vergleichsstück, Zeichen auf dem Stäbchen",
+     "Fertig, wenn alle fünf Funde neben den frischen Stücken liegen.",
+     "Die Gruppe sagt bei jedem Fund: anders oder gleich.",
+     "Fünf Funde"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Sagt bei Apfelschale und Folie „anders“ oder „gleich“ und zeigt die Stelle."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Sagt bei allen fünf Funden, was anders ist. Steckt am Ende ein frisches Stück Zeitung neu in die Erde und vermutet, wie es in einigen Wochen aussieht."
+     }
+    ]
+   },
+   {
+    "phase": "Fundtafel: Wird Erde, noch unterwegs, bleibt",
+    "min": 10,
+    "soz": [
+     "ga",
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Legt das Plakat mit den drei Zeichenkarten hin und spricht sie vor: wird Erde, noch unterwegs, bleibt.\nSagt: „Jede Gruppe legt ihre Funde in Beuteln in ein Feld und sagt dazu einen Satz.“\nVergleicht mit den Daumen an der Tafel: „Bei welchem Ding haben wir uns geirrt?“\nSagt zur Klärung: „Aus Obstresten wird auf dem Kompost Erde. Folie und Becher bleiben.“\nSchickt die Kinder danach zum Händewaschen.",
+    "kinder": "Füllen die Funde in Beutel (mit Handschuhen).\nKleben die Beutel in ein Feld und sagen „Die Schale wird Erde.“, „Die Folie bleibt.“\nVergleichen mit den Tipps.\nWaschen gründlich die Hände.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Zeichen für die Fundtafel"
+     },
+     {
+      "typ": "karten",
+      "ref": "k6",
+      "name": "Sätze und Zeichen für die Lehrkraft"
+     },
+     {
+      "typ": "frei",
+      "name": "1 Plakat, 30 Klarsichtbeutel, Kreppband, Seife"
+     }
+    ],
+    "kommentar": "Die echten Funde bleiben als Beleg auf der Tafel. Das Feld „noch unterwegs“ ist ehrlich: Papier braucht länger und ist weder weg noch für immer da.",
+    "auftrag": [
+     "10 Minuten",
+     "Die Lehrkraft sagt: „Legt euren Fund zum passenden Zeichen.“ Sie klebt einen Beispielfund.",
+     "Vierergruppe",
+     "Zeichen auf der Tafel",
+     "Fertig, wenn alle Beutel kleben.",
+     "Gemeinsames Abgleichen an der Tafel",
+     "Fundtafel"
+    ]
+   },
+   {
+    "phase": "Am Strand liegt ein Becher",
+    "min": 9,
+    "soz": [
+     "pa",
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Think-Pair-Share"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Legt das Bild vom Becher am Strand in die Mitte und schweigt kurz.\nFragt: „Was passiert mit dem Becher, wenn keiner ihn aufhebt?“\nErzählt: „Plastik im Meer wird kaum abgebaut. Es zerbricht in immer kleinere Teile. Bei einer Flasche dauert das länger, als ein Mensch lebt. Tiere verschlucken Teile oder verfangen sich.“\nZeigt die drei Bilder und fragt: „Ihr macht einen Ausflug. Was packt ihr so ein, dass nichts liegen bleibt?“",
+    "kinder": "Schauen still.\nÜberlegen zu zweit und antworten: „Er bleibt liegen.“ „Die Fische fressen ihn.“\nZeigen auf ein Bild und sagen: „Ich nehme eine Brotdose.“ „Ich stecke den Becher in den Müllbeutel.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Bild vom Strand"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Bilder für unsere Ideen"
+     }
+    ],
+    "kommentar": "Die Funde haben gezeigt, dass das Becherstück bleibt. Erst jetzt, mit dieser eigenen Erfahrung, wird das auf die Natur übertragen und mit einer Handlung verbunden, die schon Sechsjährige ausführen können."
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Daumenprobe"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Zeigt die Fundtafel und fragt: „Was hat euch überrascht?“\nFragt: „Was legen wir nicht draußen hin?“\nSagt: „Morgen kommen die Funde in den richtigen Eimer oder auf den Kompost.“\nLässt mit dem Daumen zeigen: „Ich weiß jetzt, was in der Erde bleibt.“",
+    "kinder": "Sagen: „Die Schale ist fast weg.“\nAntworten: „Keine Folie, keinen Becher.“\nZeigen mit dem Daumen.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Zeichen für die Fundtafel"
+     },
+     {
+      "typ": "frei",
+      "name": "Fundtafel"
+     }
+    ],
+    "kommentar": "Die Antworten zeigen, ob die Kinder Bleibendes von Vergehendem unterscheiden. Die Funde verschwinden nicht in irgendeinem Eimer, sondern werden bewusst entsorgt."
+   }
+  ],
+  "material": "6 Versuchskisten (angesetzt), 6 Sätze frische Vergleichsstücke in Beuteln, 1 Foto vom Vergraben\nJe Gruppe (6 Gruppen): 2 Löffel, 4 Paar latexfreie Einmalhandschuhe, 1 weißer Teller, 1 Unterlage\n1 großes Plakat, 30 Klarsichtbeutel, Kreppband\nSeife, Handtücher, Müllbeutel zum Abräumen",
+  "notizen": "Plan B\n– Zeit knapp: nur Apfelschale, Papier und Folie ausgraben.\n– Eine Kiste schimmelt stark: geschlossen ansehen lassen oder durch Fotos ersetzen.\nErwartete Ergebnisse\n– Schale und Salat sind braun und weich, das Papier ist oft weich, Becher und Folie sehen aus wie vorher.\nSicherheit\n– Handschuhe tragen, nichts in den Mund, nicht an den Kisten riechen. Danach Hände mit Seife waschen.\n– Kinder mit Schimmelallergie oder Asthma sitzen mit Abstand und sagen an.\n– Becherstücke ohne scharfe Kanten zuschneiden.\nOrganisation\n– Echte Garten- oder Komposterde verwenden, abgepackte Blumenerde allein wirkt oft zu wenig.\n– Kisten bei Zimmerwärme stellen und feucht, nicht nass halten.",
+  "sachanalyse": "Was Erde wird und was nicht\n– Auf dem Kompost wird aus Bioabfall neue Erde [[bmugss]]\n– Reste von Obst und Gemüse gehören in die Biotonne [[ubasr]]\n– Welche Abfälle in die Biotonne dürfen, legt jede Gemeinde selbst fest [[vzbio]]\n– Plastik baut sich im Meer kaum ab, es zerbricht nur langsam in immer kleinere Stücke [[nabmee]]\n– Bei einer Plastikflasche aus PET dauert das ungefähr 450 Jahre [[nabmee]]\n– Tiere im Meer verschlucken Plastik oder bleiben in Netzresten hängen [[ubamee]]\nMüll nicht in die Natur\n– Aus Altpapier wird wieder neues Papier [[bfnmue]]\n– Verpackungen aus Kunststoff und Metall kommen in die Gelbe Tonne oder den Gelben Sack [[ubamt]]\n– Wer eine Verpackung in den Restmüll wirft, sorgt dafür, dass sie meist verbrannt wird [[ubamt]]\n– Lebensmittel gibt es oft ohne Verpackung, wenn man eigene Beutel oder Dosen mitbringt [[mle 6]]\n– Noch besser als Sortieren ist, Müll gar nicht erst entstehen zu lassen [[bmugsa]]",
+  "lernvoraussetzungen": "Die Kinder kennen Mülleimer zu Hause und in der Schule und haben beim Spielen in der Erde Blätter und Reste gefunden. Dass manche Dinge nach Wochen verschwinden und andere nicht, haben die meisten noch nicht gezielt angeschaut.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Dinge wie Apfelschale, Folie und Becher benennen",
+     "kb": "sach",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "in der Gruppe Aufgaben abwechseln",
+     "kb": "selbst",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "zwei Dinge anschauen und sagen, was gleich oder anders ist",
+     "kb": "methode",
+     "tz": [
+      1,
+      2
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Alles, was man in die Erde legt, verschwindet irgendwann ganz."
+    },
+    {
+     "t": "Plastik ist nach ein paar Wochen weg."
+    },
+    {
+     "t": "Alufolie verschwindet wie Papier."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Basis vergleicht zwei sehr verschiedene Funde",
+     "art": "diff"
+    },
+    {
+     "t": "Erweitert vermutet über Papier und prüft erneut",
+     "art": "diff"
+    },
+    {
+     "t": "Sätze „wird Erde“ und „bleibt“ mit Zeichen einführen",
+     "art": "sprache"
+    },
+    {
+     "t": "Kisten 4 bis 6 Wochen vorher ansetzen und feucht halten",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann beim Ausgraben mit Löffel und Handschuhen sorgfältig jeden Fund mit seinem frischen Vergleichsstück vergleichen.",
+   "Der Schüler kann mit den drei Zeichen auf der Fundtafel richtig die Funde nach „wird Erde“, „noch unterwegs“ und „bleibt“ ordnen.",
+   "Der Schüler kann mit dem Foto vom Strand mit eigenen Worten erklären, warum Plastik nicht in die Natur gehört.",
+   "Der Schüler kann für den nächsten Ausflug konkret eine Sache, die man wieder mitnimmt oder gar nicht erst einpackt, nennen."
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Zeichen für die Fundtafel",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "wird Erde",
+      "r": "",
+      "bild": "zeichen:pflanze"
+     },
+     {
+      "v": "noch unterwegs",
+      "r": "",
+      "bild": "zeichen:warten"
+     },
+     {
+      "v": "bleibt",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M8 50l6-20l14-12l18 4l12 14l-2 14zM28 18l4 14l14 6M32 32l-10 8'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Bilder für die Stäbchen",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Apfel",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M12 44q4 14 22 12t20-16q4-14-8-18t-20 6q-4 10 6 12t10-6'/></svg>"
+     },
+     {
+      "v": "Salat",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M32 8q14 4 12 14q12 6 4 18q4 12-16 18q-20-6-16-18q-8-12 4-18q-2-10 12-14zM32 58V20M32 34l-9-7M32 44l10-8'/></svg>"
+     },
+     {
+      "v": "Papier",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M12 12h40v40H12zM18 20h28M18 30h12M18 38h12M18 45h28M36 28h10v12H36z'/></svg>"
+     },
+     {
+      "v": "Becher",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M18 14h28l-5 42H23zM15 14h34'/></svg>"
+     },
+     {
+      "v": "Folie",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M14 18l12 4l10-10l6 14l12 2l-8 12l6 14l-16-2l-10 8l-4-14l-12-4l10-8z'/><path d='M26 22l8 14l12 4M34 36l-4 10'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Bild vom Strand",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "am Strand",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M26 22l18 8l-10 22l-16-8zM4 56q8-6 16 0t16 0t16 0t8 0M44 14a6 6 0 1 0 0.1 0'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Bilder für unsere Ideen",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Brotdose",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M10 26h44v26H10zM10 26l6-10h32l6 10M26 34h12'/></svg>"
+     },
+     {
+      "v": "Trinkflasche",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M27 6h10v10q8 5 8 12v30H19V28q0-7 8-12zM19 34h26'/></svg>"
+     },
+     {
+      "v": "Müllbeutel",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M24 18q-14 14-12 30q2 10 20 10t20-10q2-16-12-30zM22 8l8 10h4l8-10'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k5",
+    "name": "Picknick im Wald",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 12,
+    "liste": [
+     {
+      "v": "Apfelrest",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M18 16q7-5 14 1q7-6 14-1q-2 6-9 8q-6 8 0 18q8 2 9 9q-6 8-14 3q-8 5-14-3q1-7 9-9q6-10 0-18q-7-2-9-8zM32 17q0-7 5-11'/></svg>"
+     },
+     {
+      "v": "Taschentuch",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M12 12h34l6 6v34H12zM12 12l20 20h20M32 32v20M46 12v6h6'/></svg>"
+     },
+     {
+      "v": "Tüte",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M16 20h32l4 38H12zM24 26v-12q8-10 16 0v12'/></svg>"
+     },
+     {
+      "v": "Dose",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M18 14h28v40H18zM18 14q14-8 28 0M18 54q14 8 28 0M18 26h28M18 42h28'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k6",
+    "name": "Sätze und Zeichen für die Lehrkraft",
+    "art": "text",
+    "text": "Die drei Felder\nwird Erde: braun, weich, zerfällt (Apfelschale, Salatblatt)\nnoch unterwegs: verändert, aber gut zu erkennen (Zeitungspapier)\nbleibt: sieht aus wie das frische Stück (Becherstück, Alufolie)\nEntscheidend ist, was eure Gruppe findet.\n\nSatzhilfen zum Vorsprechen\n„Die Schale ist fast weg.“\n„Die Folie ist wie vorher.“\n„Das Papier ist noch unterwegs.“\n„Der Becher bleibt, darum nehme ich ihn mit.“"
+   }
+  ],
+  "vorher": [
+   {
+    "t": "6 durchsichtige Kisten mit Deckel und Luftlöchern mit feuchter Garten- oder Komposterde füllen, je 5 Dinge an Stäbchen mit Bildkarte vergraben und dabei fotografieren",
+    "tage": 42
+   },
+   {
+    "t": "Probekiste öffnen: Schale und Salat müssen deutlich anders aussehen, Becher und Folie wie vorher. Sonst zwei Wochen länger warten",
+    "tage": 7
+   },
+   {
+    "t": "Jede Woche prüfen, ob die Erde noch feucht ist",
+    "tage": 35
+   },
+   {
+    "t": "Nach Schimmelallergie und Asthma fragen",
+    "tage": 7
+   },
+   {
+    "t": "Frische Vergleichsstücke in 6 Sätzen in Beutel packen, Karten drucken",
+    "tage": 1
+   },
+   {
+    "t": "Unterlagen, Handschuhe, Teller und Seife bereitstellen",
+    "tage": 0
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Picknick im Wald",
+   "min": 6,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Lernspiel",
+    "Unterrichtsgespräch"
+   ],
+   "tz": [
+    2,
+    4
+   ],
+   "lehrer": "Gibt jedem Paar vier Bildkarten: „Das lag nach einem Picknick im Wald. Was wird Erde, was bleibt?“\nLässt die Karten auf zwei Haufen legen.\nFragt dann: „Und was nehmen wir alles wieder mit?“",
+   "kinder": "Legen Apfelrest und Taschentuch zu „wird Erde“, Tüte und Dose zu „bleibt“. Beim Taschentuch sagen manche „noch unterwegs“, das ist richtig.\nRufen: „Alles nehmen wir wieder mit!“",
+   "medien": [
+    {
+     "typ": "karten",
+     "ref": "k5",
+     "name": "Picknick im Wald"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn die Grabung zügig war. Die Kinder wenden die Ordnung auf Dinge an, die sie nicht ausgegraben haben, und merken, dass auch Vergängliches nicht liegen bleiben soll."
+  },
+  "dida": {
+   "gegenwart": "Sechsjährige sehen Bananenschalen, Bonbonpapier und Becher auf dem Schulweg und am Spielplatz liegen. Sie graben gern in Sand und Erde. Dass dort manches mit der Zeit verschwindet und anderes nicht, erleben sie jetzt an Dingen, die sie selbst anfassen.",
+   "zukunft": "Auf der Unterscheidung von vergänglich und bleibend bauen später Kompost, Bodenlebewesen, Stoffkreisläufe und das Recycling auf. Auch das Warten auf ein Ergebnis über Wochen und der Vergleich mit einem unveränderten Stück begegnen ihnen in vielen Versuchen wieder.",
+   "struktur": "Was mit einem Ding in der Erde geschieht, hängt davon ab, woraus es ist, und von der Zeit. Obst und Blätter werden zu Erde, Papier braucht länger, Folie und Becher bleiben. Darum ist Liegenlassen bei Plastik ein anderes Problem als bei einer Apfelschale.",
+   "exemplar": "Die fünf vergrabenen Dinge stehen für das, was bei einem Ausflug übrig bleibt. An ihnen lässt sich eine einfache Regel gewinnen: Manche Dinge holt sich die Natur nicht zurück, die muss man selbst mitnehmen oder gar nicht erst einpacken.",
+   "zugang": "Etwas selbst Vergrabenes wieder auszugraben hat Spannung. Die Kinder haben vorher getippt und wollen wissen, ob sie recht hatten. Der Vergleich mit dem frischen Stück macht die Veränderung sichtbar, ohne dass jemand lesen muss.",
+   "bildung": "Die Kinder erfahren, dass die Erde nicht alles verschwinden lässt, was man ihr gibt. Sie erleben, dass ihre Vermutung sich an der Sache prüfen lässt und dass sie selbst dafür sorgen können, dass draußen nichts Bleibendes liegt.",
+   "reduktion": "Bleibt weg: Bodenlebewesen, Pilze, das Wort verrotten, Tonnen und Recyclingwege. „Bleibt“ heißt hier: nach einigen Wochen unverändert. Dass Plastik in sehr langer Zeit in kleine Teile zerfällt, wird nur beim Strandbild erzählt.",
+   "lernaufgabe": "„Grabt eure fünf Dinge aus, legt sie neben die frischen Stücke und zeigt: Was wird Erde, was bleibt?“ Jeder Fund verlangt einen eigenen Blick. Die Kinder müssen entscheiden, ab wann etwas anders ist, und stoßen dabei auf Fälle, über die man streiten kann.",
+   "methodik": "Getippt wird vor dem Graben, sonst passt sich die Meinung dem Fund an. Das frische Stück liegt daneben, weil die Erinnerung an den Anfang nach Wochen nicht reicht. Echte Funde statt Fotos gehören auf die Tafel. Das Strandbild folgt erst danach und nicht als Einstieg, damit die Kinder mit eigener Erfahrung darüber sprechen.",
+   "diff": "Alle graben, legen einen Fund zu einem Zeichen und nennen eine Sache für den Ausflug. Basis vergleicht die zwei deutlichsten Funde mit „anders“ oder „gleich“. Erweitert beschreibt alle fünf und vergräbt ein Stück neu mit einer Vermutung. Wer beim Ansagen verstummt, bekommt den halben Satz vorgesprochen.",
+   "schwierig": "Ein Kind sagt „Die Schale ist weg“, obwohl Reste da sind: genau hinschauen lassen und „noch unterwegs“ anbieten. Kinder ekeln sich vor braunen Funden: Löffel und Rolle „ansagen“ erlauben. Ein Fund sieht anders aus als erwartet: ihn gelten lassen und fragen, woran es liegen könnte.",
+   "momente": "Beim Daumen vor dem Graben zeigt sich, ob ein Kind erwartet, dass alles verschwindet. Beim Danebenlegen wird sichtbar, ob es Farbe, Löcher oder Weichheit vergleicht. Beim Strandbild zeigt der Satz mit „darum“, ob es den Fund aus der Kiste auf draußen überträgt."
+  }
+ },
+ "blaetter": []
+}

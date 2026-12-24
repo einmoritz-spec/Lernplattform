@@ -1,0 +1,528 @@
+{
+ "thema": "mathe/zuordnungen",
+ "titel": "Noch ein Huhn im Stall: Wie viele Beine sind das jetzt?",
+ "kurz": "Die Kinder bauen Hühner und Schafe aus Knete, kleben die Beine in eine Bildertabelle und sagen, was beim nächsten Tier dazukommt.",
+ "klasse": "1",
+ "dauer": 45,
+ "funktion": "Einführung",
+ "quellenThemen": [
+  "mathe/zahlen-bis-20"
+ ],
+ "plan": {
+  "grobziel": "Die Beziehung zwischen Anzahl der Tiere und Anzahl der Beine mit Material darstellen und beschreiben",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "leitidee": "Muster, Strukturen und funktionaler Zusammenhang",
+   "quelle": {
+    "id": "th26-m-8",
+    "t": "funktionale Beziehungen in Sachsituationen erkennen, beschreiben und darstellen (z. B. Menge – Preis)"
+   }
+  },
+  "amk": [
+   "Mathematisch darstellen",
+   "Mathematisch kommunizieren"
+  ],
+  "kinderziel": "Ich weiß, wie viele Beine dazukommen, wenn noch ein Tier kommt.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit Knete und Halmstücken",
+     "mass": "Tier für Tier",
+     "inhalt": "zu einer Anzahl Tiere die passenden Beine",
+     "op": "zuordnen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "I",
+    "pk": [
+     "Mathematisch darstellen"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "bei bis zu fünf Hühnern durch Abzählen",
+     "erw": "auch beim sechsten Huhn oder fünften Schaf ohne zu bauen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "auf dem Bilderblatt",
+     "mass": "genau",
+     "inhalt": "die Anzahl der Beine mit Klebepunkten",
+     "op": "festhalten"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "I",
+    "pk": [
+     "Mathematisch darstellen"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "Punkt für Punkt auf die Kreise",
+     "erw": "und als Zahl in das Kästchen schreiben"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "beim Vergleich der Zeilen",
+     "mass": "mit den Worten „je mehr, desto mehr“",
+     "inhalt": "",
+     "op": "beschreiben",
+     "nach": "dass mit jedem Tier gleich viele Beine dazukommen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mathematisch kommunizieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit Zeigen und „immer 2 dazu“",
+     "erw": "auch, dass bei Schafen immer 4 dazukommen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "beim Rätsel mit 8 Beinen",
+     "mass": "durch Legen oder Zeigen",
+     "inhalt": "mindestens eine Lösung",
+     "op": "finden"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "III",
+    "pk": [
+     "Mathematisch kommunizieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "nur mit Hühnern",
+     "erw": "mit mehreren Lösungen aus Hühnern und Schafen"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Die Bäuerin braucht Gummistiefel",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Erzählen",
+     "Erkunden"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Erzählt die Geschichte mit dem Bild eines Huhns.\nFragt: „1 Huhn. Wie viele Stiefel braucht es?“ Lässt zwei Kinder Stiefel-Plättchen dazulegen.\nStellt ein zweites Huhn dazu: „Und jetzt?“ Danach ein drittes.\nZeigt ein Schaf: „Und bei einem Schaf? Zeig mit den Fingern.“\nNennt das Ziel: „Heute finden wir heraus, wie viele Beine dazukommen, wenn noch ein Tier kommt.“",
+    "kinder": "Hören zu und sehen das Huhn.\nLegen 2 Plättchen zum Huhn: „2 Stiefel.“\nZählen: „4“, dann „6“.\nZeigen 4 Finger.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Geschichte"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Tierbilder"
+     },
+     {
+      "typ": "frei",
+      "name": "8 große Plättchen als Stiefel"
+     }
+    ],
+    "kommentar": "Die Stiefel machen die Zuordnung zu jedem Tier sichtbar. Ein Tier mehr verändert die Anzahl in gleicher Weise."
+   },
+   {
+    "phase": "Tiere bauen",
+    "min": 10,
+    "soz": [
+     "pa"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Vormachen"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Macht vor: eine Knetkugel als Körper, die Halmstücke als Beine hineinstecken.\nSagt: „Sechs Paare bauen Hühner, sechs Paare Schafe.“\nGeht herum und fragt: „Wie viele Beine hat dein Tier? Zähle beim Stecken mit.“\nGibt nach 8 Minuten das Zeichen: „Alle Tiere auf dein Feld stellen.“",
+    "kinder": "Sehen zu und zählen die Beine laut.\nBauen abwechselnd: ein Kind den Körper, das andere die Beine.\nAntworten: „2 Beine beim Huhn, 4 beim Schaf.“\nStellen die Tiere in eine Reihe.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Knete, Halmstücke 3 cm"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Auftragszeichen"
+     }
+    ],
+    "kommentar": "Beim Bauen wird jedes Bein bewusst gesetzt. So erfahren die Kinder die feste Anzahl je Tier mit den Händen.",
+    "auftrag": [
+     "10 Minuten",
+     "Baue Hühner mit 2 Beinen oder Schafe mit 4 Beinen.",
+     "Zu zweit, abwechselnd",
+     "Bild an der Tafel",
+     "Fertig, wenn fünf Hühner oder vier Schafe stehen.",
+     "Beine zählen",
+     "Knettiere"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Hühner bauen: fünf Stück mit je 2 Beinen, jedes Bein beim Stecken zählen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Schafe bauen: vier Stück mit je 4 Beinen, dann ein fünftes im Kopf."
+     }
+    ]
+   },
+   {
+    "phase": "Die Bildertabelle",
+    "min": 12,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Zeigt das Blatt: „In jeder Zeile stehen Tiere. Stelle dein Tier dazu und klebe so viele Punkte, wie es jetzt Beine sind.“\nMacht die erste Zeile vor und schreibt die Zahl in das Kästchen.\nGeht herum: „Wie viele Punkte hattest du vorher? Wie viele kommen dazu?“\nSagt Schnellen: „In der grauen Zeile nicht bauen, erst vermuten und dann malen.“",
+    "kinder": "Sehen zu.\nStellen ein Tier nach dem anderen dazu, kleben Zeile für Zeile.\nAntworten: „Vorher 4, jetzt 6. 2 sind dazugekommen.“\nMalen die Vermutung und prüfen mit Knettieren.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     },
+     {
+      "typ": "frei",
+      "name": "Klebepunkte 8 mm, Bleistifte"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Lösungen"
+     }
+    ],
+    "kommentar": "Jede Zeile baut auf der vorigen auf. Die Kreise in zwei Zehnerreihen helfen beim Zählen der wachsenden Menge.",
+    "auftrag": [
+     "12 Minuten",
+     "Stelle ein Tier dazu und klebe die Beine als Punkte.",
+     "Zu zweit",
+     "Knettiere, Kreise auf dem Blatt",
+     "Fertig, wenn alle weißen Zeilen geklebt sind.",
+     "Partnerkind zählt nach",
+     "Blatt Bildertabelle"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Hühnerblatt: Zeilen 1 bis 5 kleben, Beine einzeln zählen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Schafblatt: Zeilen 1 bis 4 kleben, graue Zeile ohne Bauen malen und Zahlen eintragen."
+     }
+    ]
+   },
+   {
+    "phase": "Vergleichen und Rätseln",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Hängt ein Hühner- und ein Schafblatt nebeneinander: „Schau Zeile für Zeile. Was passiert?“\nLegt 8 Halmstücke hinter einen Karton-Zaun: „Ich sehe 8 Beine. Wer kann das sein?“\nSammelt Lösungen und legt sie mit Tieren nach.\nFragt: „Gibt es noch eine andere?“",
+    "kinder": "Sagen: „Je mehr Hühner, desto mehr Beine.“ „Bei Schafen kommen immer 4 dazu.“\nSchlagen vor: „4 Hühner.“ „2 Schafe.“\nStellen Tiere hinter den Zaun und zählen.\nFinden: „2 Hühner und 1 Schaf.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 Kartonzaun, 8 Halmstücke, Knettiere"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Lösungen"
+     }
+    ],
+    "kommentar": "Der Vergleich beider Blätter lässt die Regel aussprechen. Das Rätsel dreht die Richtung um: von den Beinen zurück zu den Tieren."
+   },
+   {
+    "phase": "Reflexion: Noch ein Tier",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Daumenprobe"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Stellt 3 Hühner auf, wartet und stellt ein viertes dazu: „Was passiert mit den Beinen?“\nFragt: „Kannst du eine Zahl an Beinen nennen, ohne alle zu zählen?“\nLässt Kinder den Satz sagen: „Je mehr Hühner, desto mehr …“\nDaumenprobe: „Ich weiß, wie viele Beine dazukommen.“",
+    "kinder": "Antworten: „2 mehr, jetzt 8.“\nErklären: „6 waren es, dann 2 dazu.“\nSprechen den Satz im Chor zu Ende.\nZeigen den Daumen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "4 Knethühner"
+     }
+    ],
+    "kommentar": "Die Kinder sagen die Änderung voraus, statt alles neu zu zählen. Das ist der erste Schritt zur Zuordnung."
+   }
+  ],
+  "material": "Knete für 12 Paare, etwa 180 Halmstücke von 3 cm\nKlebepunkte 8 mm: etwa 450, 12 Bleistifte\n8 große Plättchen, 1 Kartonstreifen als Zaun, 4 Knethühner, 3 Kieselsteine\nJe 6 Blätter „Hühner und Beine“ und „Schafe und Beine“",
+  "notizen": "Plan B\n– Ohne Knete werden die Tiere aus Papierkreisen und Halmstücken gelegt.\n– Wird die Zeit knapp, nur vier Hühnerzeilen und drei Schafzeilen kleben.\nErwartet\n– „Immer 2 dazu“ finden die meisten. Beim Rätsel nennen viele zuerst 4 Hühner.\nSicherheit\n– Keine spitzen Stäbchen, nur Halmstücke. Knete nicht in den Mund, Hände danach waschen.\nOrganisation\n– Schnelle Kinder legen das 8-Beine-Rätsel schon am Platz auf zwei Arten.",
+  "sachanalyse": "Je mehr, desto mehr\n– Ein typisches Beispiel für eine gleichmäßige Zuordnung ist Menge und Preis [[flpmlsa]]\n– Kinder lesen solche Zusammenhänge an Tabellen ab und beschreiben sie mit „je mehr, desto mehr“ [[flpmlsa]]\n– Wer Zusammenhänge untersucht, muss genau beachten, welche Größen aufeinander bezogen sind [[pkdfrisach 1]]\nDarstellen und wechseln\n– Handlungen mit Material, Bilder, Sprache und Mathesprache sollen immer wieder wechselseitig vernetzt werden [[pkarsv 20]]\n– Auch von einem Material zum anderen wird übersetzt, etwa von Plättchen zu Kastanien [[pkazwf pkazwf:1]]\nZählen\n– Beim Zählen gehört zu jedem Ding genau ein Zahlwort, und das letzte nennt die Anzahl [[pkazlh 1]]\n– Das Zählen in Zweierschritten ist eine wichtige Fertigkeit [[pkazlh 1]]",
+  "lernvoraussetzungen": "Die Kinder zählen sicher bis 20, schreiben die Ziffern und können Knete formen. Lesen ist nicht nötig.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Mengen bis 20 Stück für Stück zählen",
+     "kb": "sach",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "Klebepunkte genau setzen",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "zu zweit bauen und abwechseln",
+     "kb": "selbst",
+     "tz": [
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Mit jedem Tier kommt nur ein Bein dazu."
+    },
+    {
+     "t": "Die Zahl der Beine ist die Zahl der Tiere."
+    },
+    {
+     "t": "Zu 8 Beinen kann nur eine Lösung gehören."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Hühner mit 2 Beinen als einfacher Weg",
+     "art": "diff"
+    },
+    {
+     "t": "Schafe und Vorhersage für sichere Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "„Je mehr, desto mehr“ gemeinsam sprechen",
+     "art": "sprache"
+    },
+    {
+     "t": "Halmstücke schneiden und Material je Paar packen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann mit Knete und Halmstücken Tier für Tier zu einer Anzahl Tiere die passenden Beine zuordnen.",
+   "Der Schüler kann auf dem Bilderblatt genau die Anzahl der Beine mit Klebepunkten festhalten.",
+   "Der Schüler kann beim Vergleich der Zeilen mit den Worten „je mehr, desto mehr“ beschreiben, dass mit jedem Tier gleich viele Beine dazukommen.",
+   "Der Schüler kann beim Rätsel mit 8 Beinen durch Legen oder Zeigen mindestens eine Lösung finden."
+  ],
+  "vorher": [
+   {
+    "t": "Halme in 3 cm lange Stücke schneiden und je Paar abzählen",
+    "tage": 2
+   },
+   {
+    "t": "Blätter kopieren: Hühner für 6 Paare, Schafe für 6 Paare",
+    "tage": 1
+   },
+   {
+    "t": "Tierbilder und Zeichen drucken, Plättchen und Zaun bereitlegen",
+    "tage": 1
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Geschichte",
+    "art": "text",
+    "text": "„Es regnet auf dem Hof. Die Bäuerin sagt: Meine Hühner bekommen nasse Füße! Jedes Huhn braucht Gummistiefel. Helft ihr zählen.“"
+   },
+   {
+    "id": "k2",
+    "name": "Tierbilder",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Huhn",
+      "r": "",
+      "bild": "bilder/sachunterricht/landwirtschaft/haushuhn.webp"
+     },
+     {
+      "v": "Schaf",
+      "r": "",
+      "bild": "bilder/sachunterricht/landwirtschaft/schaf.webp"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Auftragszeichen",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Bauen",
+      "r": "",
+      "bild": "zeichen:bauen"
+     },
+     {
+      "v": "Zu zweit",
+      "r": "",
+      "bild": "zeichen:zuzweit"
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Lösungen",
+    "art": "text",
+    "text": "Hühner: 1 Huhn 2 Beine, 2 4, 3 6, 4 8, 5 10, 6 12.\nSchafe: 1 Schaf 4 Beine, 2 8, 3 12, 4 16, 5 20.\n8 Beine: 4 Hühner oder 2 Schafe oder 2 Hühner und 1 Schaf."
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Jetzt kommen Käfer",
+   "min": 5,
+   "soz": [
+    "kl"
+   ],
+   "ort": "Sitzkreis",
+   "methoden": [
+    "Vormachen",
+    "Unterrichtsgespräch"
+   ],
+   "tz": [
+    1,
+    3
+   ],
+   "lehrer": "Legt einen Kieselstein als Käfer in die Mitte: „Ein Käfer hat 6 Beine.“ Legt 6 Halmstücke an.\nStellt einen zweiten dazu: „Wie viele Beine kommen dazu? Zeig mit den Fingern, bevor wir legen.“\nMacht bis zum dritten Käfer weiter.",
+   "kinder": "Zeigen 6 Finger und legen mit.\nSagen: „6, dann 12, dann 18. Immer 6 dazu.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "3 Kieselsteine, 18 Halmstücke"
+    }
+   ],
+   "kommentar": "Die Kinder sagen den Schritt für ein neues Tier voraus, das sie noch nicht gebaut haben. Sinnvoll, wenn das Rätsel schnell gelöst ist. Das Stundenziel braucht die Käfer nicht."
+  },
+  "dida": {
+   "exemplar": "Huhn und Bein stehen für jede Zuordnung, bei der zu jedem Ding gleich viele andere gehören, etwa Räder zu Fahrrädern oder Schuhe zu Kindern. Mit zwei und vier Beinen erleben die Kinder zwei verschiedene gleichmäßige Schritte.",
+   "gegenwart": "Die Kinder decken den Tisch mit einem Teller für jeden, ziehen zwei Handschuhe an und zählen Räder an Fahrzeugen. Dass dabei die eine Anzahl von der anderen abhängt, sprechen sie selten aus.",
+   "zukunft": "Aus dem „immer 2 dazu“ wird in Klasse 2 die Malaufgabe und später die Preistabelle. Wer heute eine Zeile aus der vorigen bildet, kann dann Werte vorhersagen.",
+   "struktur": "Es gibt zwei Anzahlen, die der Tiere und die der Beine. Zu jedem Tier gehört dieselbe Beinzahl, deshalb wächst die zweite in gleichen Schritten. Umgekehrt kann man zu einer Beinzahl auf die Tiere schließen, bei gemischten Tieren auf mehrere Arten.",
+   "zugang": "Die Gummistiefel geben dem Zählen einen Anlass, und beim Bauen setzt jedes Kind jedes Bein selbst. Die Frage nach den 8 Beinen hinter dem Zaun lädt zum Raten ein und lässt sich mit den Tieren prüfen.",
+   "reduktion": "Es geht nur um ganze Tiere und höchstens 20 Beine. Malzeichen, Pfeile und das Wort Zuordnung bleiben weg. Dass es auch ungleichmäßige Zusammenhänge gibt, wird in Klasse 1 nicht thematisiert.",
+   "methodik": "Vom gemeinsamen Legen geht es zum Bauen und erst dann zum Kleben, damit jeder Punkt für ein gebautes Bein steht. Die halbe Klasse arbeitet mit Hühnern, die andere mit Schafen, damit beim Vergleich zwei Reihen vorliegen. Geklebt statt geschrieben wird, weil die wachsende Menge so ohne Zahlschrift sichtbar ist.",
+   "diff": "Alle bauen, kleben und sagen, was dazukommt. Basis sind die Hühnerpaare mit Schritten zu 2, Erweitert die Schafpaare mit Schritten zu 4 und einer Zeile zum Vorhersagen. Wer beim Stecken die Beine nicht sicher mitzählt, bekommt die Hühner.",
+   "schwierig": "Kinder kleben in jeder Zeile nur die Beine des neuen Tieres: Alle Tiere der Zeile werden hingestellt und ihre Beine angetippt. Sie verlieren beim Zählen den Faden: Nach fünf Punkten beginnt die zweite Kreisreihe als Halt. Beim Rätsel wird eine zweite Lösung abgelehnt: Beide Lösungen werden nebeneinander aufgebaut und gezählt."
+  }
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Bildertabelle Hühner",
+   "s": {
+    "titel": "Hühner und Beine",
+    "groesse": 16,
+    "klasse": "1",
+    "lin": "1"
+   },
+   "bs": [
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NDAgNjkyIiB3aWR0aD0iNjQwIiBoZWlnaHQ9IjY5MiIgZm9udC1mYW1pbHk9IkFyaWFsLCBzYW5zLXNlcmlmIj48ZGVmcz48ZyBpZD0idCI+PGVsbGlwc2UgY3g9IjIwIiBjeT0iMjIiIHJ4PSIxNyIgcnk9IjEyIiBmaWxsPSIjZmZmIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMiIvPjxjaXJjbGUgY3g9IjM2IiBjeT0iMTIiIHI9IjgiIGZpbGw9IiNmZmYiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIyIi8+PHBhdGggZD0iTTQzIDEyIGw4IDMgbC04IDMgeiIgZmlsbD0iI2U4YTAwMCIvPjxwYXRoIGQ9Ik0zMyA0IHEzIC03IDcgMCIgZmlsbD0iI2MzMyIvPjxjaXJjbGUgY3g9IjM4IiBjeT0iMTAiIHI9IjEuNiIgZmlsbD0iIzIyMiIvPjwvZz48ZyBpZD0iayIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOTk5IiBzdHJva2Utd2lkdGg9IjEuMiIgc3Ryb2tlLWRhc2hhcnJheT0iMyAzIj48Y2lyY2xlIGN4PSIyMTQiIGN5PSIzNCIgcj0iMTUiLz48Y2lyY2xlIGN4PSIyNDgiIGN5PSIzNCIgcj0iMTUiLz48Y2lyY2xlIGN4PSIyODIiIGN5PSIzNCIgcj0iMTUiLz48Y2lyY2xlIGN4PSIzMTYiIGN5PSIzNCIgcj0iMTUiLz48Y2lyY2xlIGN4PSIzNTAiIGN5PSIzNCIgcj0iMTUiLz48Y2lyY2xlIGN4PSIzOTQiIGN5PSIzNCIgcj0iMTUiLz48Y2lyY2xlIGN4PSI0MjgiIGN5PSIzNCIgcj0iMTUiLz48Y2lyY2xlIGN4PSI0NjIiIGN5PSIzNCIgcj0iMTUiLz48Y2lyY2xlIGN4PSI0OTYiIGN5PSIzNCIgcj0iMTUiLz48Y2lyY2xlIGN4PSI1MzAiIGN5PSIzNCIgcj0iMTUiLz48Y2lyY2xlIGN4PSIyMTQiIGN5PSI3NCIgcj0iMTUiLz48Y2lyY2xlIGN4PSIyNDgiIGN5PSI3NCIgcj0iMTUiLz48Y2lyY2xlIGN4PSIyODIiIGN5PSI3NCIgcj0iMTUiLz48Y2lyY2xlIGN4PSIzMTYiIGN5PSI3NCIgcj0iMTUiLz48Y2lyY2xlIGN4PSIzNTAiIGN5PSI3NCIgcj0iMTUiLz48Y2lyY2xlIGN4PSIzOTQiIGN5PSI3NCIgcj0iMTUiLz48Y2lyY2xlIGN4PSI0MjgiIGN5PSI3NCIgcj0iMTUiLz48Y2lyY2xlIGN4PSI0NjIiIGN5PSI3NCIgcj0iMTUiLz48Y2lyY2xlIGN4PSI0OTYiIGN5PSI3NCIgcj0iMTUiLz48Y2lyY2xlIGN4PSI1MzAiIGN5PSI3NCIgcj0iMTUiLz48L2c+PC9kZWZzPjxyZWN0IHg9IjIiIHk9IjYiIHdpZHRoPSI2MzYiIGhlaWdodD0iMTA4IiByeD0iOCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjNTU1IiBzdHJva2Utd2lkdGg9IjEuNSIvPjx0ZXh0IHg9IjEwIiB5PSI3MiIgZm9udC1zaXplPSIzNCIgZm9udC13ZWlnaHQ9ImJvbGQiPjE8L3RleHQ+PHVzZSBocmVmPSIjayIgeT0iNiIvPjxyZWN0IHg9IjU3MiIgeT0iMzUiIHdpZHRoPSI1OCIgaGVpZ2h0PSI1MCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjIiLz48dXNlIGhyZWY9IiN0IiB4PSIzNiIgeT0iMjIiLz48cmVjdCB4PSIyIiB5PSIxMjAiIHdpZHRoPSI2MzYiIGhlaWdodD0iMTA4IiByeD0iOCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjNTU1IiBzdHJva2Utd2lkdGg9IjEuNSIvPjx0ZXh0IHg9IjEwIiB5PSIxODYiIGZvbnQtc2l6ZT0iMzQiIGZvbnQtd2VpZ2h0PSJib2xkIj4yPC90ZXh0Pjx1c2UgaHJlZj0iI2siIHk9IjEyMCIvPjxyZWN0IHg9IjU3MiIgeT0iMTQ5IiB3aWR0aD0iNTgiIGhlaWdodD0iNTAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIyIi8+PHVzZSBocmVmPSIjdCIgeD0iMzYiIHk9IjEzNiIvPjx1c2UgaHJlZj0iI3QiIHg9IjkwIiB5PSIxMzYiLz48cmVjdCB4PSIyIiB5PSIyMzQiIHdpZHRoPSI2MzYiIGhlaWdodD0iMTA4IiByeD0iOCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjNTU1IiBzdHJva2Utd2lkdGg9IjEuNSIvPjx0ZXh0IHg9IjEwIiB5PSIzMDAiIGZvbnQtc2l6ZT0iMzQiIGZvbnQtd2VpZ2h0PSJib2xkIj4zPC90ZXh0Pjx1c2UgaHJlZj0iI2siIHk9IjIzNCIvPjxyZWN0IHg9IjU3MiIgeT0iMjYzIiB3aWR0aD0iNTgiIGhlaWdodD0iNTAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIyIi8+PHVzZSBocmVmPSIjdCIgeD0iMzYiIHk9IjI1MCIvPjx1c2UgaHJlZj0iI3QiIHg9IjkwIiB5PSIyNTAiLz48dXNlIGhyZWY9IiN0IiB4PSIxNDQiIHk9IjI1MCIvPjxyZWN0IHg9IjIiIHk9IjM0OCIgd2lkdGg9IjYzNiIgaGVpZ2h0PSIxMDgiIHJ4PSI4IiBmaWxsPSJub25lIiBzdHJva2U9IiM1NTUiIHN0cm9rZS13aWR0aD0iMS41Ii8+PHRleHQgeD0iMTAiIHk9IjQxNCIgZm9udC1zaXplPSIzNCIgZm9udC13ZWlnaHQ9ImJvbGQiPjQ8L3RleHQ+PHVzZSBocmVmPSIjayIgeT0iMzQ4Ii8+PHJlY3QgeD0iNTcyIiB5PSIzNzciIHdpZHRoPSI1OCIgaGVpZ2h0PSI1MCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjIiLz48dXNlIGhyZWY9IiN0IiB4PSIzNiIgeT0iMzY0Ii8+PHVzZSBocmVmPSIjdCIgeD0iOTAiIHk9IjM2NCIvPjx1c2UgaHJlZj0iI3QiIHg9IjE0NCIgeT0iMzY0Ii8+PHVzZSBocmVmPSIjdCIgeD0iMzYiIHk9IjQxMCIvPjxyZWN0IHg9IjIiIHk9IjQ2MiIgd2lkdGg9IjYzNiIgaGVpZ2h0PSIxMDgiIHJ4PSI4IiBmaWxsPSJub25lIiBzdHJva2U9IiM1NTUiIHN0cm9rZS13aWR0aD0iMS41Ii8+PHRleHQgeD0iMTAiIHk9IjUyOCIgZm9udC1zaXplPSIzNCIgZm9udC13ZWlnaHQ9ImJvbGQiPjU8L3RleHQ+PHVzZSBocmVmPSIjayIgeT0iNDYyIi8+PHJlY3QgeD0iNTcyIiB5PSI0OTEiIHdpZHRoPSI1OCIgaGVpZ2h0PSI1MCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjIiLz48dXNlIGhyZWY9IiN0IiB4PSIzNiIgeT0iNDc4Ii8+PHVzZSBocmVmPSIjdCIgeD0iOTAiIHk9IjQ3OCIvPjx1c2UgaHJlZj0iI3QiIHg9IjE0NCIgeT0iNDc4Ii8+PHVzZSBocmVmPSIjdCIgeD0iMzYiIHk9IjUyNCIvPjx1c2UgaHJlZj0iI3QiIHg9IjkwIiB5PSI1MjQiLz48cmVjdCB4PSIyIiB5PSI1NzYiIHdpZHRoPSI2MzYiIGhlaWdodD0iMTA4IiByeD0iOCIgZmlsbD0iI2YzZjNmMyIgc3Ryb2tlPSIjNTU1IiBzdHJva2Utd2lkdGg9IjEuNSIvPjx0ZXh0IHg9IjEwIiB5PSI2NDIiIGZvbnQtc2l6ZT0iMzQiIGZvbnQtd2VpZ2h0PSJib2xkIj42PC90ZXh0Pjx1c2UgaHJlZj0iI2siIHk9IjU3NiIvPjxyZWN0IHg9IjU3MiIgeT0iNjA1IiB3aWR0aD0iNTgiIGhlaWdodD0iNTAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIyIi8+PHVzZSBocmVmPSIjdCIgeD0iMzYiIHk9IjU5MiIvPjx1c2UgaHJlZj0iI3QiIHg9IjkwIiB5PSI1OTIiLz48dXNlIGhyZWY9IiN0IiB4PSIxNDQiIHk9IjU5MiIvPjx1c2UgaHJlZj0iI3QiIHg9IjM2IiB5PSI2MzgiLz48dXNlIGhyZWY9IiN0IiB4PSI5MCIgeT0iNjM4Ii8+PHVzZSBocmVmPSIjdCIgeD0iMTQ0IiB5PSI2MzgiLz48dGV4dCB4PSI1OTIiIHk9IjY0MSIgZm9udC1zaXplPSIzNCI+PzwvdGV4dD48L3N2Zz4=",
+     "ratio": 1.0813,
+     "breite": 100,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "typ": "bild"
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "name": "Bildertabelle Schafe",
+   "s": {
+    "titel": "Schafe und Beine",
+    "groesse": 16,
+    "klasse": "1",
+    "lin": "1"
+   },
+   "bs": [
+    {
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NDAgNTc4IiB3aWR0aD0iNjQwIiBoZWlnaHQ9IjU3OCIgZm9udC1mYW1pbHk9IkFyaWFsLCBzYW5zLXNlcmlmIj48ZGVmcz48ZyBpZD0idCI+PGNpcmNsZSBjeD0iMTIiIGN5PSIyMCIgcj0iOSIgZmlsbD0iI2ZmZiIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjIiLz48Y2lyY2xlIGN4PSIyMiIgY3k9IjE0IiByPSI5IiBmaWxsPSIjZmZmIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMiIvPjxjaXJjbGUgY3g9IjMzIiBjeT0iMTciIHI9IjkiIGZpbGw9IiNmZmYiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIyIi8+PGNpcmNsZSBjeD0iMTgiIGN5PSIyOCIgcj0iOSIgZmlsbD0iI2ZmZiIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjIiLz48Y2lyY2xlIGN4PSIzMCIgY3k9IjI4IiByPSI5IiBmaWxsPSIjZmZmIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMiIvPjxlbGxpcHNlIGN4PSI0NCIgY3k9IjE4IiByeD0iOCIgcnk9IjEwIiBmaWxsPSIjNDQ0Ii8+PGNpcmNsZSBjeD0iNDYiIGN5PSIxNSIgcj0iMS44IiBmaWxsPSIjZmZmIi8+PC9nPjxnIGlkPSJrIiBmaWxsPSJub25lIiBzdHJva2U9IiM5OTkiIHN0cm9rZS13aWR0aD0iMS4yIiBzdHJva2UtZGFzaGFycmF5PSIzIDMiPjxjaXJjbGUgY3g9IjIxNCIgY3k9IjM0IiByPSIxNSIvPjxjaXJjbGUgY3g9IjI0OCIgY3k9IjM0IiByPSIxNSIvPjxjaXJjbGUgY3g9IjI4MiIgY3k9IjM0IiByPSIxNSIvPjxjaXJjbGUgY3g9IjMxNiIgY3k9IjM0IiByPSIxNSIvPjxjaXJjbGUgY3g9IjM1MCIgY3k9IjM0IiByPSIxNSIvPjxjaXJjbGUgY3g9IjM5NCIgY3k9IjM0IiByPSIxNSIvPjxjaXJjbGUgY3g9IjQyOCIgY3k9IjM0IiByPSIxNSIvPjxjaXJjbGUgY3g9IjQ2MiIgY3k9IjM0IiByPSIxNSIvPjxjaXJjbGUgY3g9IjQ5NiIgY3k9IjM0IiByPSIxNSIvPjxjaXJjbGUgY3g9IjUzMCIgY3k9IjM0IiByPSIxNSIvPjxjaXJjbGUgY3g9IjIxNCIgY3k9Ijc0IiByPSIxNSIvPjxjaXJjbGUgY3g9IjI0OCIgY3k9Ijc0IiByPSIxNSIvPjxjaXJjbGUgY3g9IjI4MiIgY3k9Ijc0IiByPSIxNSIvPjxjaXJjbGUgY3g9IjMxNiIgY3k9Ijc0IiByPSIxNSIvPjxjaXJjbGUgY3g9IjM1MCIgY3k9Ijc0IiByPSIxNSIvPjxjaXJjbGUgY3g9IjM5NCIgY3k9Ijc0IiByPSIxNSIvPjxjaXJjbGUgY3g9IjQyOCIgY3k9Ijc0IiByPSIxNSIvPjxjaXJjbGUgY3g9IjQ2MiIgY3k9Ijc0IiByPSIxNSIvPjxjaXJjbGUgY3g9IjQ5NiIgY3k9Ijc0IiByPSIxNSIvPjxjaXJjbGUgY3g9IjUzMCIgY3k9Ijc0IiByPSIxNSIvPjwvZz48L2RlZnM+PHJlY3QgeD0iMiIgeT0iNiIgd2lkdGg9IjYzNiIgaGVpZ2h0PSIxMDgiIHJ4PSI4IiBmaWxsPSJub25lIiBzdHJva2U9IiM1NTUiIHN0cm9rZS13aWR0aD0iMS41Ii8+PHRleHQgeD0iMTAiIHk9IjcyIiBmb250LXNpemU9IjM0IiBmb250LXdlaWdodD0iYm9sZCI+MTwvdGV4dD48dXNlIGhyZWY9IiNrIiB5PSI2Ii8+PHJlY3QgeD0iNTcyIiB5PSIzNSIgd2lkdGg9IjU4IiBoZWlnaHQ9IjUwIiBmaWxsPSJub25lIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMiIvPjx1c2UgaHJlZj0iI3QiIHg9IjM2IiB5PSIyMiIvPjxyZWN0IHg9IjIiIHk9IjEyMCIgd2lkdGg9IjYzNiIgaGVpZ2h0PSIxMDgiIHJ4PSI4IiBmaWxsPSJub25lIiBzdHJva2U9IiM1NTUiIHN0cm9rZS13aWR0aD0iMS41Ii8+PHRleHQgeD0iMTAiIHk9IjE4NiIgZm9udC1zaXplPSIzNCIgZm9udC13ZWlnaHQ9ImJvbGQiPjI8L3RleHQ+PHVzZSBocmVmPSIjayIgeT0iMTIwIi8+PHJlY3QgeD0iNTcyIiB5PSIxNDkiIHdpZHRoPSI1OCIgaGVpZ2h0PSI1MCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjIiLz48dXNlIGhyZWY9IiN0IiB4PSIzNiIgeT0iMTM2Ii8+PHVzZSBocmVmPSIjdCIgeD0iOTAiIHk9IjEzNiIvPjxyZWN0IHg9IjIiIHk9IjIzNCIgd2lkdGg9IjYzNiIgaGVpZ2h0PSIxMDgiIHJ4PSI4IiBmaWxsPSJub25lIiBzdHJva2U9IiM1NTUiIHN0cm9rZS13aWR0aD0iMS41Ii8+PHRleHQgeD0iMTAiIHk9IjMwMCIgZm9udC1zaXplPSIzNCIgZm9udC13ZWlnaHQ9ImJvbGQiPjM8L3RleHQ+PHVzZSBocmVmPSIjayIgeT0iMjM0Ii8+PHJlY3QgeD0iNTcyIiB5PSIyNjMiIHdpZHRoPSI1OCIgaGVpZ2h0PSI1MCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjIiLz48dXNlIGhyZWY9IiN0IiB4PSIzNiIgeT0iMjUwIi8+PHVzZSBocmVmPSIjdCIgeD0iOTAiIHk9IjI1MCIvPjx1c2UgaHJlZj0iI3QiIHg9IjE0NCIgeT0iMjUwIi8+PHJlY3QgeD0iMiIgeT0iMzQ4IiB3aWR0aD0iNjM2IiBoZWlnaHQ9IjEwOCIgcng9IjgiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzU1NSIgc3Ryb2tlLXdpZHRoPSIxLjUiLz48dGV4dCB4PSIxMCIgeT0iNDE0IiBmb250LXNpemU9IjM0IiBmb250LXdlaWdodD0iYm9sZCI+NDwvdGV4dD48dXNlIGhyZWY9IiNrIiB5PSIzNDgiLz48cmVjdCB4PSI1NzIiIHk9IjM3NyIgd2lkdGg9IjU4IiBoZWlnaHQ9IjUwIiBmaWxsPSJub25lIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMiIvPjx1c2UgaHJlZj0iI3QiIHg9IjM2IiB5PSIzNjQiLz48dXNlIGhyZWY9IiN0IiB4PSI5MCIgeT0iMzY0Ii8+PHVzZSBocmVmPSIjdCIgeD0iMTQ0IiB5PSIzNjQiLz48dXNlIGhyZWY9IiN0IiB4PSIzNiIgeT0iNDEwIi8+PHJlY3QgeD0iMiIgeT0iNDYyIiB3aWR0aD0iNjM2IiBoZWlnaHQ9IjEwOCIgcng9IjgiIGZpbGw9IiNmM2YzZjMiIHN0cm9rZT0iIzU1NSIgc3Ryb2tlLXdpZHRoPSIxLjUiLz48dGV4dCB4PSIxMCIgeT0iNTI4IiBmb250LXNpemU9IjM0IiBmb250LXdlaWdodD0iYm9sZCI+NTwvdGV4dD48dXNlIGhyZWY9IiNrIiB5PSI0NjIiLz48cmVjdCB4PSI1NzIiIHk9IjQ5MSIgd2lkdGg9IjU4IiBoZWlnaHQ9IjUwIiBmaWxsPSJub25lIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMiIvPjx1c2UgaHJlZj0iI3QiIHg9IjM2IiB5PSI0NzgiLz48dXNlIGhyZWY9IiN0IiB4PSI5MCIgeT0iNDc4Ii8+PHVzZSBocmVmPSIjdCIgeD0iMTQ0IiB5PSI0NzgiLz48dXNlIGhyZWY9IiN0IiB4PSIzNiIgeT0iNTI0Ii8+PHVzZSBocmVmPSIjdCIgeD0iOTAiIHk9IjUyNCIvPjx0ZXh0IHg9IjU5MiIgeT0iNTI3IiBmb250LXNpemU9IjM0Ij4/PC90ZXh0Pjwvc3ZnPg==",
+     "ratio": 0.9031,
+     "breite": 100,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "typ": "bild"
+    }
+   ]
+  }
+ ]
+}

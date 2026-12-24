@@ -131,15 +131,34 @@
     "tz": [
      1
     ],
-    "lehrer": "Mischt zwei Stapel: Karten 0 bis 10 mit Punktebild und Karten 11 bis 20 ohne. Gibt 21 Kindern gezielt je eine Karte, drei Kinder werden Zahlenprüfer.\nZeigt auf die Klebebandstrecke: „Hier beginnt die Reihe, dort endet sie. Stellt euch der Reihe nach auf. Heute spricht dabei niemand.“\nLässt die Prüfer von 0 an abgehen und jede Zahl laut sagen.\nFragt: „Woher wusstet ihr, wo ihr hingehört?“",
-    "kinder": "Nehmen ihre Karte und schauen sie an.\nSuchen stumm ihren Platz, zeigen sich die Karten und rücken.\nDie Prüfer zählen mit, alle hören, ob eine Zahl fehlt oder falsch steht.\nAntworten zum Beispiel: „Ich habe die 12 gesucht, ich komme danach.“",
+    "lehrer": "Gibt 21 Kindern gezielt je eine Zahlenkarte, drei sichere Kinder werden Zahlenprüfer.\nZeigt auf die Klebebandstrecke: „Hier beginnt die Reihe bei 0, dort endet sie bei 20. Stellt euch der Reihe nach auf. Dabei spricht niemand.“\nLässt die Prüfer von 0 an abgehen und jede Zahl laut sagen.\nFragt: „Woher wusstet ihr, wo ihr hingehört?“ Nennt das Ziel: „Heute finden wir heraus, welchen Platz jede Zahl hat.“",
+    "kinder": "Nehmen ihre Karte und schauen sie an.\nSuchen stumm ihren Platz, zeigen sich die Karten und rücken.\nDie Prüfer gehen die Reihe ab, alle hören, ob eine Zahl fehlt oder falsch steht.\nAntworten zum Beispiel: „Ich habe die 11 gesucht, ich komme nach ihr.“",
     "medien": [
      {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Zahlenkarten 0 bis 20"
+     },
+     {
       "typ": "frei",
-      "name": "21 Zahlenkarten 0 bis 20, Klebebandstrecke in U-Form"
+      "name": "Klebebandstrecke in U-Form"
      }
     ],
-    "kommentar": "Ohne Sprechen muss jedes Kind die Zahlen der anderen lesen und mit der eigenen vergleichen. Die Prüfer sichern die Reihe durch Aufsagen, das die Grundlage für alle weiteren Phasen ist."
+    "kommentar": "Ohne Sprechen muss jedes Kind die Zahlen der anderen lesen und mit der eigenen vergleichen. Die Prüfer sichern die Reihe durch Aufsagen, das die Grundlage für alle weiteren Phasen ist.",
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Bekommt eine Karte von 0 bis 10 mit Punktebild und darf an den Punkten abzählen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Bekommt eine Karte von 11 bis 20 ohne Punktebild."
+     },
+     {
+      "n": "Zahlenprüfer",
+      "t": "Drei sichere Kinder beobachten und prüfen am Ende durch Aufsagen."
+     }
+    ]
    },
    {
     "phase": "Zahlendieb",
@@ -156,15 +175,29 @@
     "tz": [
      2
     ],
-    "lehrer": "Lässt die Reihe stehen: „Augen zu. Der Zahlendieb kommt.“ Tippt ein Kind an, es versteckt sich hinter der Lehrkraft, die Lücke bleibt.\nSagt: „Augen auf. Flüstert eurem Nachbarkind zu, wer fehlt.“\nLässt ein Kind antworten: „Welche Zahl ist der Vorgänger der Lücke, welche der Nachfolger?“\nMacht es einmal vor: „Die 13 fehlt. Ihr Vorgänger ist die 12, ihr Nachfolger die 14.“\nSpielt etwa fünf Runden, in zwei davon tauschen zwei Kinder die Plätze. Das geholte Kind darf in der nächsten Runde selbst leise ein Kind antippen.\nBeginnt danach rückwärts: Die Reihe zählt von 20 an, jedes Kind sagt seine Zahl.",
-    "kinder": "Schließen die Augen, ein Kind geht oder zwei tauschen.\nFlüstern ihre Vermutung.\nSagen zum Beispiel: „Die 8 fehlt. Sie kommt nach der 7 und vor der 9.“\nBei Tausch: „15 und 6 stehen falsch.“\nNennen ihre Zahl rückwärts der Reihe nach.",
+    "lehrer": "Lässt die Reihe stehen und legt die Wortkarten aus: „Vorgänger“ heißt die Zahl davor, „Nachfolger“ die Zahl danach.\n„Augen zu. Der Zahlendieb kommt.“ Tippt ein Kind an, es versteckt sich hinter der Lehrkraft, die Lücke bleibt.\n„Augen auf. Flüstert eurem Nachbarkind zu, wer fehlt.“\nMacht die Antwort einmal vor: „Die 13 fehlt. Ihr Vorgänger ist die 12, ihr Nachfolger die 14.“\nSpielt etwa fünf Runden, in zwei davon tauschen zwei Kinder die Plätze. Das gestohlene Kind tippt in der nächsten Runde selbst an.\nLässt zum Schluss die Reihe von 20 an rückwärts ihre Zahlen nennen.",
+    "kinder": "Schließen die Augen, ein Kind geht oder zwei tauschen.\nFlüstern ihre Vermutung. Die Prüfer stehen gegenüber und flüstern untereinander.\nSagen zum Beispiel: „Die 8 fehlt. Sie kommt nach der 7 und vor der 9.“\nBei Tausch: „15 und 6 stehen falsch.“\nNennen ihre Zahl rückwärts der Reihe nach.",
     "medien": [
      {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Wortkarten Vorgänger und Nachfolger"
+     },
+     {
       "typ": "frei",
-      "name": "die lebendige Reihe, Wortkarten „Vorgänger“ und „Nachfolger“ mit Pfeilbild auf dem Boden"
+      "name": "die lebendige Reihe"
      }
     ],
-    "kommentar": "Die Lücke macht den festen Platz einer Zahl sichtbar. Das Flüstern lässt alle antworten, nicht nur das aufgerufene Kind."
+    "kommentar": "Die Lücke macht den festen Platz einer Zahl sichtbar. Das Flüstern lässt alle antworten, nicht nur das aufgerufene Kind.",
+    "auftrag": [
+     "12 Minuten",
+     "Findet heraus, welche Zahl gestohlen oder vertauscht ist.",
+     "Alle in der Reihe, flüstern mit dem Nachbarkind",
+     "Wortkarten mit Pfeil, Satz „Die … kommt nach der …“",
+     "Fertig nach fünf Runden und dem Rückwärtszählen.",
+     "Das gestohlene Kind kommt zurück und zeigt seine Karte.",
+     "Spiel Zahlendieb"
+    ]
    },
    {
     "phase": "Die Siebte oder sieben?",
@@ -180,21 +213,26 @@
     "tz": [
      3
     ],
-    "lehrer": "Bildet drei Schlangen zu je sieben Kindern, je ein Kind ist Ansager. Jede Schlange bekommt ein Tuch für das vorderste Kind.\nMacht vor: „Das dritte Kind hebt die Hand.“ Dann: „Drei Kinder heben die Hand.“ Fragt: „Was war anders?“\nGibt den Ansagern die Auftragskarten, die Schlange mit den unsichersten Kindern beginnt mit Karte A. Schnelle Schlangen erfinden eigene Aufträge.\nLässt nach vier Aufträgen den Ansager mit dem letzten Kind tauschen.\nFragt zum Schluss: „Wie viele Kinder sind es, wenn das siebte das letzte ist?“",
-    "kinder": "Stellen sich hintereinander auf, das Kind mit dem Tuch ist das erste.\nAntworten: „Beim dritten nur eins, bei drei Kindern drei.“\nFühren die Aufträge aus, der Ansager prüft durch Abzählen.\nAntworten: „Sieben Kinder.“",
+    "lehrer": "Bildet drei Schlangen zu je sieben Kindern, je ein weiteres Kind ist Ansager. Jede Schlange gibt dem vordersten Kind ein Tuch.\nMacht vor: „Das dritte Kind hebt die Hand.“ Dann: „Drei Kinder heben die Hand.“ Fragt: „Was war anders?“\nLiest die Aufträge von der Auftragsliste laut vor, immer für alle drei Schlangen. Beginnt mit Teil A.\nLässt Ansager und letztes Kind tauschen. Nach Teil C dürfen die Ansager eigene Aufträge rufen.\nFragt zum Schluss: „Wie viele Kinder stehen da, wenn das siebte das letzte ist?“",
+    "kinder": "Stellen sich hintereinander auf, das Kind mit dem Tuch ist das erste.\nAntworten: „Beim dritten nur eins, bei drei Kindern drei.“\nFühren die Aufträge aus. Bei Anzahlen tippt der Ansager die Kinder an, die mitmachen. Der Ansager prüft vom Tuch aus.\nAntworten: „Sieben Kinder.“",
     "medien": [
      {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Auftragsliste für die Schlangen"
+     },
+     {
       "typ": "frei",
-      "name": "3 Tücher, 3 Auftragskarten"
+      "name": "3 Tücher"
      }
     ],
-    "kommentar": "Die Sprache unterscheidet Platz und Anzahl nur durch kleine Endungen. Erst das Handeln zeigt, dass bei „das dritte“ ein Kind und bei „drei“ drei Kinder gemeint sind.",
+    "kommentar": "Die Sprache unterscheidet Platz und Anzahl nur durch kleine Endungen. Erst das Handeln zeigt, dass bei „das dritte“ ein Kind und bei „drei“ drei Kinder gemeint sind. Vorgelesene Aufträge verlangen von niemandem, lesen zu können.",
     "auftrag": [
      "8 Minuten",
-     "Hört den Auftrag und hebt die Hand, wenn ihr gemeint seid.",
+     "Hört den Auftrag und macht mit, wenn ihr gemeint seid.",
      "In der Schlange mit Ansager",
-     "Auftragskarte, Tuch am Anfang der Schlange",
-     "Fertig, wenn alle vier Aufträge gespielt sind.",
+     "Tuch am Anfang der Schlange",
+     "Fertig, wenn alle Aufträge gespielt sind.",
      "Der Ansager zählt vom Tuch aus nach.",
      "Aufträge mit „das … Kind“ und „… Kinder“"
     ]
@@ -213,23 +251,47 @@
     "tz": [
      4
     ],
-    "lehrer": "Sammelt die Karten ein, klammert nur 0, 10 und 20 an die Leine und gibt die übrigen 18 neu aus, zuerst an die drei Prüfer. Kinder, die unsicher sind, bekommen Zahlen bis 10.\nSagt: „Hänge deine Zahl dorthin, wo sie ungefähr hingehört. Lass Platz für die anderen. Sag einen Satz.“\nDie drei Prüfer stellen je ein Rätsel: „Welche Zahl kommt drei Plätze nach der 14?“",
-    "kinder": "Klammern nacheinander an, je drei Kinder gleichzeitig.\nHängen die Karte auf, zum Beispiel: „Die 9 kommt kurz vor der 10.“ oder „Die 15 ist in der Mitte zwischen 10 und 20.“\nRücken Karten zurecht, wenn der Platz nicht reicht.\nLösen die Rätsel: „17.“",
+    "lehrer": "Sammelt die Karten ein, spannt die Leine und klammert nur 0, 10 und 20 an. Gibt die übrigen 18 Karten neu aus, die sechs Kinder ohne Karte sind das Prüfteam.\nSagt: „Hänge deine Zahl dorthin, wo sie ungefähr hingehört. Lass Platz für die anderen. Sag einen Satz.“\nRuft immer drei Kinder auf und fragt das Prüfteam: „Passt der Platz?“\nStellt danach die drei Rätsel von der Liste.",
+    "kinder": "Klammern zu dritt an und sagen zum Beispiel: „Die 9 kommt kurz vor der 10.“ oder „Die 15 liegt in der Mitte zwischen 10 und 20.“\nDas Prüfteam zeigt Daumen und nennt, wo eine Karte rücken muss.\nLösen die Rätsel mit Blick auf die Leine: 17, 8 und 19.",
     "medien": [
      {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Zahlenkarten 0 bis 20"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Zahlenrätsel"
+     },
+     {
       "typ": "frei",
-      "name": "Schnur mit 21 Wäscheklammern, die Zahlenkarten"
+      "name": "Schnur mit 21 Wäscheklammern"
      }
     ],
-    "kommentar": "An der Leine fehlen zuerst die Nachbarn. Die Kinder müssen die Lage an den Stützen 0, 10 und 20 abschätzen und begründen, das bereitet den Zahlenstrahl vor. Die Leine bleibt im Klassenraum.",
+    "kommentar": "An der Leine fehlen zuerst die Nachbarn. Die Kinder müssen die Lage an den Stützen 0, 10 und 20 abschätzen und begründen, das bereitet den Zahlenstrahl vor.",
     "auftrag": [
      "9 Minuten",
      "Hängt die Zahl an den passenden Platz und sagt einen Satz dazu.",
-     "18 Kinder hängen, die anderen prüfen",
+     "Zu dritt hängen, das Prüfteam prüft",
      "Stützen 0, 10, 20",
-     "Fertig, wenn alle 18 Karten zwischen den Stützen richtig hängen.",
-     "Die Prüfer lesen die Leine von 0 an vor.",
+     "Fertig, wenn alle 18 Karten in der richtigen Reihenfolge hängen.",
+     "Das Prüfteam liest die Leine von 0 an vor.",
      "Zahlenwäscheleine"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Hängt eine Zahl bis 10 und sagt „Die … kommt nach der …“."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Hängt eine Zahl ab 11 und begründet mit 10 oder 20."
+     },
+     {
+      "n": "Prüfteam",
+      "t": "Sechs Kinder prüfen jede Karte von unten und lesen zum Schluss die Leine vor."
+     }
     ]
    },
    {
@@ -249,7 +311,7 @@
      3,
      4
     ],
-    "lehrer": "Sagt: „Fragt euer Nachbarkind: Welche Zahl kommt vor deinem Lieblingsplatz auf der Leine? Welche danach?“\nLegt sieben Steine in eine Reihe und fragt: „Zeig mir den fünften. Zeig mir fünf.“\nFragt: „Was war heute leicht, was schwer?“ Daumen hoch, quer oder runter für „Ich finde Vorgänger und Nachfolger“.",
+    "lehrer": "Sagt: „Such dir auf der Leine eine Zahl aus. Frag dein Nachbarkind: Welche Zahl kommt davor? Welche danach?“\nLegt sieben Steine in eine Reihe, markiert den Anfang und bittet: „Zeig mir den fünften. Zeig mir fünf.“\nFragt: „Was war heute leicht, was schwer?“ Daumen hoch, quer oder runter für „Ich finde Vorgänger und Nachfolger.“",
     "kinder": "Fragen und antworten zu zweit.\nZwei Kinder zeigen: auf einen Stein, dann auf fünf Steine.\nZeigen mit dem Daumen und nennen ein Beispiel.",
     "medien": [
      {
@@ -260,8 +322,8 @@
     "kommentar": "Vorgänger, Nachfolger und die Unterscheidung von Platz und Anzahl werden ohne Spielrolle noch einmal abgefragt und zeigen, wer weiter üben muss."
    }
   ],
-  "material": "21 große Zahlenkarten (etwa A5) von 0 bis 20: 0 bis 10 mit Punkten in Fünferreihen (0 ohne Punkte), 11 bis 20 nur mit Ziffern. Basiskinder bekommen die Karten bis 10, die übrigen die Karten ab 11\nKreppband: eine U-förmige Strecke an drei Wänden entlang, Anfang und Ende markiert\n2 Wortkarten „Vorgänger“ (Pfeil zurück) und „Nachfolger“ (Pfeil vor)\n3 Tücher, 3 Auftragskarten (A, B, C, Aufschrift in den Notizen)\nSchnur (etwa 5 m) und 21 Wäscheklammern\n3 Rätselkarten für die Zahlenprüfer (Aufschrift in den Notizen), 7 Steine",
-  "notizen": "Didaktischer Schwerpunkt\n– Jede Zahl hat in der Reihe einen festen Platz. „Der siebte“ meint einen Platz, „sieben“ eine Anzahl.\n– Es wird nicht gerechnet.\nOrganisation\n– 24 Kinder: 21 mit Karte, 3 Zahlenprüfer. Die Prüfer sind Kinder, die sicher zählen. Bei weniger Kindern übernimmt ein Kind zwei Karten oder die Reihe beginnt bei 1.\n– In den Schlangen: 3 mal 7 Kinder und 3 Ansager. Als Ansager eignen sich die drei Zahlenprüfer.\nAuftragskarten (Ansager, die Lehrkraft liest bei Bedarf vor)\n– Karte A passt für die Basis (bis 5), eigene Aufträge für die Erweiterung (bis 7).\n– A: „Das zweite Kind winkt. Zwei Kinder winken. Das fünfte Kind hockt sich hin. Fünf Kinder hocken sich hin.“\n– B: „Drei Kinder klatschen. Das dritte Kind klatscht. Das erste Kind hüpft. Ein Kind hüpft.“ (Bei „ein Kind“ darf irgendeines.)\n– C: „Das vierte Kind hebt den Arm. Vier Kinder heben den Arm. Das siebte Kind dreht sich. Sieben Kinder drehen sich.“\nRätselkarten (Prüfer)\n– „Welche Zahl kommt drei Plätze nach der 14?“ (17)\n– „Welche Zahl kommt zwei Plätze vor der 10?“ (8)\n– „Meine Zahl kommt nach der 18 und vor der 20.“ (19)\nDifferenzierung\n– Basis: Karte bis 10 mit Punktebild, Nachbarn mit dem Finger zeigen, Satzmuster mit „nach“.\n– Erweitert: Karten ab 11, Vorgänger und Nachfolger in einem Satz, eigene Aufträge in der Schlange, Rätsel.\n– Alle stehen in der Reihe, spielen in der Schlange mit und hängen eine Karte auf.\nSicherheit\n– Vor dem Aufstellen Stühle und Ranzen wegräumen. Beim Tauschen wird gegangen, nicht gerannt.\nWenn die Zeit knapp wird\n– Nur drei Runden Zahlendieb, an der Leine nur neun Karten hängen lassen.",
+  "material": "Kreppband\n3 Tücher\n1 Schnur, etwa 6 m, und 21 Wäscheklammern\n7 Steine",
+  "notizen": "Plan B\n– Bei Zeitknappheit nur drei Runden Zahlendieb und an der Leine nur neun Karten.\n– Ist der Raum zu klein für die U-Form, stellt sich die Reihe im Flur oder auf dem Hof auf.\nErwartete Ergebnisse\n– Die Reihe steht nach etwa drei Minuten. Verwechslungen treten eher zwischen 11 und 20 auf.\n– Manche Kinder rücken an der Leine alle Karten dicht an den Anfang. Dann nach der Mitte fragen.\nOrganisation\n– 24 Kinder: 21 mit Karte, 3 Zahlenprüfer. Die Prüfer sind in Phase 3 die Ansager.\n– Bei weniger Kindern übernimmt ein Kind zwei Karten oder die Reihe beginnt bei 1.\nSicherheit\n– Freie Strecke ohne Stolperstellen. Beim Tauschen wird gegangen, nicht gerannt.\n– Die Leine niedrig und nicht quer durch einen Laufweg spannen.",
   "sachanalyse": "Zahlen als Reihe\n– Beim ordinalen Zahlaspekt bilden die Zahlen eine Reihe und lassen sich in linearen Darstellungen zeigen [[pkarsv 18]]\n– Für das ordinale Zahlverständnis ist das sichere Aufsagen der Zahlwortreihe zentral [[pkarsv 18]]\n– Beim Ordnen zählt die Rangstufe in der Zahlwortreihe, gefragt wird nach „der, die, das wievielte“ [[pkazoh 1]]\n– Die Ordnungszahl antwortet auf „das wievielte“, die Anzahl auf „wie viele“ [[pkarsv 18]]\nZählen und Nachbarn\n– Wichtig ist auch, von beliebigen Zahlen aus weiter- und rückwärtszuzählen [[pkazlh 1]]\n– An der Zwanzigerreihe kann man Vorgänger und Nachfolger ablesen [[pkarsv 19]]\n– Die Reihe lässt sich mit Fragen erkunden, etwa welche Zahlen vertauscht sind oder welche fehlt [[pkaw20zl]]\nBeobachten\n– Manche Kinder lassen beim Zählen Zahlwörter aus [[pkazdh 3]]\n– Bei „sie-ben“ ordnen manche Kinder zwei Dingen je eine Silbe zu [[pkazdh 3]]\n– Ist der Zahlraum bis 20 noch zu groß, wird gegebenenfalls nur bis 10 gezählt [[pkazlh 1]]",
   "lernvoraussetzungen": "Die Kinder sprechen die Zahlwortreihe mindestens bis 10, viele bis 20, und lesen Ziffern. Spiele mit Bewegung und klaren Regeln sind ihnen vertraut.",
   "lv": {
@@ -316,7 +378,7 @@
      "art": "diff"
     },
     {
-     "t": "Rätselkarten und Karten ab 11 für sichere Kinder",
+     "t": "Zahlenrätsel und Karten ab 11 für sichere Kinder",
      "art": "diff"
     },
     {
@@ -336,6 +398,206 @@
    "Der Schüler kann beim Spiel Zahlendieb mit den Wörtern „Vorgänger“ und „Nachfolger“ eine fehlende oder vertauschte Zahl benennen.",
    "Der Schüler kann in der Kinderschlange durch Zeigen richtig „das dritte Kind“ und „drei Kinder“ unterscheiden.",
    "Der Schüler kann an der Zahlenwäscheleine mit den Stützen 0, 10 und 20 mit einem Satz den Platz einer Zahl begründen."
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Zwei Nachbarn sind umgedreht",
+   "min": 5,
+   "soz": [
+    "pa"
+   ],
+   "ort": "Halbkreis",
+   "methoden": [
+    "Lernspiel",
+    "Think-Pair-Share"
+   ],
+   "tz": [
+    2,
+    4
+   ],
+   "lehrer": "Dreht an der Leine zwei benachbarte Karten um, zuerst 6 und 7, dann 14 und 15: „Welche zwei Zahlen verstecken sich? Woran merkst du das?“",
+   "kinder": "Flüstern mit dem Nachbarkind und sagen zum Beispiel: „Nach der 13 und vor der 16 sind 14 und 15.“",
+   "medien": [
+    {
+     "typ": "karten",
+     "ref": "k1",
+     "name": "Zahlenkarten an der Leine"
+    }
+   ],
+   "kommentar": "Mit zwei Lücken reicht der direkte Nachbar nicht mehr. Die Kinder müssen von einer Zahl aus zwei Schritte weiterzählen. Lohnt sich, wenn die Leine früh fertig ist."
+  },
+  "dida": {
+   "exemplar": "Die Zahlen bis 20 stehen für die Zahlenreihe überhaupt: Jede Zahl hat genau einen Vorgänger und einen Nachfolger, außer am Anfang der Reihe. An „das siebte“ und „sieben“ zeigt sich, dass dasselbe Zahlwort einen Platz oder eine Menge meinen kann.",
+   "gegenwart": "Die Kinder stellen sich täglich an, sind Erste oder Dritte und kennen Seitenzahlen und Stufen. Dabei sagen sie oft die richtige Zahl, ohne auf den Unterschied zwischen Platz und Menge zu achten. In der Schlange wird er sichtbar.",
+   "zukunft": "Zahlenstrahl, Hundertertafel und das Weiterzählen in Schritten beruhen auf der sicheren Reihenfolge. Die Stützen 0, 10 und 20 kehren später als Zehnerzahlen wieder, an denen man große Zahlen verortet.",
+   "struktur": "Vorgänger und Nachfolger sind Beziehungen zwischen Nachbarn: Ist die 12 Vorgänger der 13, dann ist die 13 Nachfolger der 12. Der Platz einer Zahl hängt nur von der Reihenfolge ab. Erst zusammen mit festen Stützen lässt er sich auch schätzen.",
+   "zugang": "Die Kinder sind selbst die Zahlen. Eine Lücke in der Reihe sieht und spürt jedes, ohne etwas lesen zu müssen außer der Ziffer. Der Dieb macht aus der Frage nach Vorgänger und Nachfolger ein Rätsel, das gelöst werden will.",
+   "reduktion": "Behandelt werden Reihenfolge, Nachbarn und die Trennung von Platz und Anzahl. Es wird nicht gerechnet, und die Schreibweise der Ordnungszahl mit Punkt bleibt weg. Die Leine ist noch kein maßstäblicher Zahlenstrahl, ungleiche Abstände sind erlaubt, solange die Reihenfolge stimmt.",
+   "methodik": "Die Reihenfolge führt von der ganzen Reihe über die Lücke zum Platz und erst dann an die Leine, wo die Nachbarn zunächst fehlen. So steigt der Anspruch bei gleichem Material. Geflüstert wird, damit beim Zahlendieb alle antworten und nicht nur das schnellste Kind.",
+   "diff": "Alle stehen in der Reihe, spielen in der Schlange mit und erleben die Leine. Basis hat Karten bis 10 mit Punkten und spricht den Satz mit „nach“. Erweitert hat Karten ab 11 und begründet mit den Stützen. Die Lehrkraft verteilt die Karten gezielt und gibt beim zweiten Austeilen eine leichtere, wenn ein Kind beim Aufstellen lange gesucht hat.",
+   "schwierig": "Vorgänger und Nachfolger werden vertauscht: auf die Wortkarte mit Pfeil zeigen und vom Anfang her zeigen, wer zuerst kommt. In der U-Form stehen sich Kinder gegenüber und lesen die Reihe in der falschen Richtung: Anfang mit einem Ranzen markieren. „Drei Kinder“ wird als drittes Kind verstanden: die drei nacheinander antippen lassen."
+  },
+  "vorher": [
+   {
+    "t": "Zahlenkarten, Wortkarten und Auftragsliste drucken, die Karten schneiden",
+    "tage": 2
+   },
+   {
+    "t": "Schnur, Wäscheklammern, Tücher und 7 Steine bereitlegen",
+    "tage": 1
+   },
+   {
+    "t": "U-förmige Strecke mit Kreppband kleben, Stühle und Ranzen wegräumen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Zahlenkarten 0 bis 20",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "0",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "1",
+      "r": "",
+      "bild": "punkte:1"
+     },
+     {
+      "v": "2",
+      "r": "",
+      "bild": "punkte:2"
+     },
+     {
+      "v": "3",
+      "r": "",
+      "bild": "punkte:3"
+     },
+     {
+      "v": "4",
+      "r": "",
+      "bild": "punkte:4"
+     },
+     {
+      "v": "5",
+      "r": "",
+      "bild": "punkte:5"
+     },
+     {
+      "v": "6",
+      "r": "",
+      "bild": "punkte:6"
+     },
+     {
+      "v": "7",
+      "r": "",
+      "bild": "punkte:7"
+     },
+     {
+      "v": "8",
+      "r": "",
+      "bild": "punkte:8"
+     },
+     {
+      "v": "9",
+      "r": "",
+      "bild": "punkte:9"
+     },
+     {
+      "v": "10",
+      "r": "",
+      "bild": "punkte:10"
+     },
+     {
+      "v": "11",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "12",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "13",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "14",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "15",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "16",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "17",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "18",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "19",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "20",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Wortkarten Vorgänger und Nachfolger",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Vorgänger",
+      "r": "",
+      "bild": "zeichen:links"
+     },
+     {
+      "v": "Nachfolger",
+      "r": "",
+      "bild": "zeichen:pfeil"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Auftragsliste für die Schlangen",
+    "art": "text",
+    "text": "Alle drei Schlangen machen zugleich mit. Bei Anzahlen tippt der Ansager an, wer mitmacht.\n\nTeil A (bis 5)\nDas zweite Kind winkt. Zwei Kinder winken.\nDas fünfte Kind hockt sich hin. Fünf Kinder hocken sich hin.\n\nTeil B (bis 5)\nDrei Kinder klatschen. Das dritte Kind klatscht.\nDas erste Kind hüpft. Ein Kind hüpft.\n\nTeil C (bis 7)\nDas vierte Kind hebt den Arm. Vier Kinder heben den Arm.\nDas siebte Kind dreht sich. Sieben Kinder drehen sich."
+   },
+   {
+    "id": "k4",
+    "name": "Zahlenrätsel",
+    "art": "text",
+    "text": "Welche Zahl kommt drei Plätze nach der 14? (17)\nWelche Zahl kommt zwei Plätze vor der 10? (8)\nMeine Zahl kommt nach der 18 und vor der 20. (19)"
+   }
   ]
  },
  "blaetter": []

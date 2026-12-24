@@ -154,8 +154,14 @@
       "name": "Schatztruhe aus Karton mit Flachbatterie, Schalter und dunkler Lampe"
      },
      {
-      "typ": "frei",
-      "name": "Bildkarten Batterie und Steckdose"
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Regelkarten Strom"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Stationen aufbauen und Lösungen"
      }
     ],
     "kommentar": "Die dunkle Truhe schafft ein echtes Problem. Viele Ursachen sind denkbar, deshalb braucht es gleich einen geordneten Weg der Suche."
@@ -183,13 +189,14 @@
       "ref": "b1"
      },
      {
-      "typ": "thema",
-      "ref": "werken/stromkreis-modell?abschnitt=spiele",
-      "name": "Schaltzeichen-Memory"
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Tafelbild"
      },
      {
-      "typ": "frei",
-      "name": "Tafelbild mit Schaltplan"
+      "typ": "thema",
+      "ref": "werken/stromkreis-modell?abschnitt=spiele",
+      "name": "Spiele zum Stromkreis"
      }
     ],
     "kommentar": "Der Vergleich von echtem Aufbau und Plan zeigt, was ein Schaltzeichen leistet: Es bildet die Verbindung ab und nicht das Aussehen."
@@ -208,7 +215,7 @@
      1,
      2
     ],
-    "lehrer": "Verteilt je Paar eine Materialschale und erinnert an die Rollen: Ein Kind liest den Plan, das andere steckt.\nFragt beim Herumgehen: „Wo bist du auf dem Plan? Was fehlt noch bis zum Minuspol?“\nLässt jedes Paar den Schalter prüfen: offen und geschlossen.\nGibt schnellen Paaren eine zweite Lampe und fragt, was sich ändert.",
+    "lehrer": "Verteilt je Paar eine Materialschale und erinnert an die Rollen: Ein Kind liest den Plan, das andere steckt.\nFragt beim Herumgehen: „Wo bist du auf dem Plan? Was fehlt noch bis zum Minuspol?“\nLässt jedes Paar den Schalter prüfen: offen und geschlossen.\nGibt schnellen Paaren eine zweite Lampe und ein viertes Kabel: „Hängt sie dahinter. Was ändert sich?“",
     "kinder": "Bauen den Stromkreis nach dem Plan und tauschen nach der Hälfte die Rollen.\nSchließen den Schalter und prüfen, ob die Lampe leuchtet.\nBeschreiben, was der Schalter bewirkt.\nSchnelle Paare hängen die zweite Lampe dahinter und vergleichen die Helligkeit.",
     "medien": [
      {
@@ -217,7 +224,12 @@
      },
      {
       "typ": "frei",
-      "name": "je Paar: Flachbatterie, Lampe mit Fassung, Schalter, Kabel mit Klemmen oder Elektrobaukasten"
+      "name": "je Paar: Flachbatterie, Lampe mit Fassung, Schalter, 3 Kabel mit Klemmen oder Elektrobaukasten, 2. Lampe und 4. Kabel für Schnelle"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Schaltzeichen-Karte"
      },
      {
       "typ": "werkz",
@@ -234,14 +246,23 @@
      "Fertig, wenn die Lampe nur bei geschlossenem Schalter leuchtet.",
      "Fahrt den Plan und euren Aufbau mit dem Finger nach.",
      "Stromkreis mit Schalter und Lampe"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Baut mit dem Elektrobaukasten und der Schaltzeichen-Karte; ein Kind zeigt das Zeichen, das andere steckt das Teil."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Baut mit Kabeln und Klemmen, hängt danach eine zweite Lampe hinter die erste und beschreibt die Helligkeit."
+     }
     ]
    },
    {
     "phase": "Fehlersuche",
     "min": 24,
     "soz": [
-     "pa",
-     "ga"
+     "pa"
     ],
     "ort": "an Stationen",
     "methoden": [
@@ -253,8 +274,8 @@
      4,
      5
     ],
-    "lehrer": "Stellt vier Stationen A bis D mit je einem Fehler vor. An jeder Station steht derselbe Schaltplan.\nZeigt den Prüfweg: Schalter zu, Lampe fest, Kabel an blankem Metall, Weg von Pol zu Pol, Batterie tauschen.\nFragt bei Raten: „Was hast du schon ausgeschlossen? Was prüfst du als Nächstes?“\nAchtet darauf, dass nur an einer Stelle geändert und danach wieder geprüft wird.",
-    "kinder": "Gehen zu zweit von Station zu Station und suchen den Fehler in der Reihenfolge des Prüfwegs.\nHalten den Fehler und die Reparatur im Protokoll fest und bauen den Fehler wieder ein.\nKreuzen an, welche der gezeichneten Lampen leuchten, und begründen.\nSchnelle Paare erklären, warum ihr Fehler den Kreis unterbricht.",
+    "lehrer": "Stellt die vier Fehlerarten A bis D vor, ohne sie zu verraten. An jedem Tablett liegt derselbe Schaltplan.\nZeigt den Prüfweg auf der Karte.\nFragt bei Raten: „Was hast du schon ausgeschlossen? Was prüfst du als Nächstes?“\nAchtet darauf, dass nur an einer Stelle geändert und danach wieder geprüft wird.\nGibt alle 5 Minuten das Signal zum Weitergeben.",
+    "kinder": "Untersuchen zu zweit nacheinander je ein Tablett A, B, C und D in der Reihenfolge des Prüfwegs.\nHalten Fehler und Reparatur im Protokoll fest und bauen den Fehler wieder ein.\nKreuzen in der restlichen Zeit die gezeichneten Lampen an, die leuchten.",
     "medien": [
      {
       "typ": "blatt",
@@ -262,11 +283,17 @@
      },
      {
       "typ": "frei",
-      "name": "vier Stationen: Kabel an der Batterie gelöst, Lämpchen locker in der Fassung, Klemme auf der Kunststoffhülle, leere Batterie"
+      "name": "12 Stationstabletts (A bis D je dreimal), Ersatzbatterien, Ersatzlampen"
      },
      {
-      "typ": "frei",
-      "name": "Ersatzbatterien, Ersatzlampen, Prüfweg-Karten"
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Prüfweg-Karte"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Stationen aufbauen und Lösungen"
      }
     ],
     "kommentar": "Die Fehler sind typisch und ungefährlich. Der feste Prüfweg ersetzt das Probieren auf gut Glück durch ein planvolles Vorgehen.",
@@ -295,12 +322,17 @@
      3,
      4
     ],
-    "lehrer": "Lässt je Station ein Paar den Fehler zeigen und fragt: „Was haben alle Fehler gemeinsam?“\nErgänzt im Tafelbild: „Die Lampe leuchtet nur, wenn der Stromkreis geschlossen ist.“\nFragt: „Warum half die Kunststoffhülle nicht beim Leiten?“",
+    "lehrer": "Lässt je Station ein Paar den Fehler zeigen und fragt: „Was haben alle Fehler gemeinsam?“\nErgänzt im Tafelbild: „Die Lampe leuchtet nur, wenn der Stromkreis geschlossen ist.“\nFragt: „Warum blieb die Lampe bei C dunkel, obwohl die Klemme festsaß?“",
     "kinder": "Nennen Fehler und Reparatur.\nErkennen das Gemeinsame: „Immer war der Weg an einer Stelle offen oder die Batterie hatte keine Energie.“\nErklären: „Kunststoff leitet nicht, nur das Metall innen.“",
     "medien": [
      {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Tafelbild"
+     },
+     {
       "typ": "frei",
-      "name": "Tafelbild mit Prüfweg und Merksatz"
+      "name": "je 1 Tablett A bis D zum Zeigen"
      }
     ],
     "kommentar": "Die vier Einzelfälle werden zu einer Regel gebündelt. Das Bild vom verbrauchten Strom wird dabei nicht verwendet, sondern der geschlossene Weg betont."
@@ -309,8 +341,8 @@
     "phase": "Anwendung",
     "min": 8,
     "soz": [
-     "ea",
-     "pa"
+     "kl",
+     "ea"
     ],
     "ort": "am Platz",
     "methoden": [
@@ -321,8 +353,8 @@
      1,
      4
     ],
-    "lehrer": "Kehrt zur Truhe zurück und lässt die Kinder den Fehler mit dem Prüfweg finden.\nStellt die Aufgabe: „Zeichne den Plan so, dass die Lampe in deiner Truhe leuchtet. Wer mag, plant zwei Lampen.“",
-    "kinder": "Finden und beheben den Fehler an der Truhe.\nZeichnen einen Schaltplan mit Schaltzeichen und vergleichen mit dem Nachbarkind.",
+    "lehrer": "Holt die Schatztruhe vom Einstieg zurück: „Jetzt habt ihr einen Prüfweg. Sagt mir, was ich tun soll.“\nLässt die Klasse Schritt für Schritt diktieren, ein Kind führt aus. Nach der ersten Reparatur bleibt die Lampe dunkel: „Und nun?“\nStellt danach die Aufgabe: „Zeichne den Schaltplan so, dass die Lampe in deiner Truhe leuchtet. Wer mag, plant zwei Lampen.“",
+    "kinder": "Diktieren den Prüfweg und nennen nach jeder Änderung, ob die Lampe leuchtet.\nMerken, dass ein zweiter Fehler da ist, und suchen weiter.\nZeichnen einen Schaltplan mit Schaltzeichen und vergleichen mit dem Nachbarkind.",
     "medien": [
      {
       "typ": "blatt",
@@ -331,9 +363,14 @@
      {
       "typ": "frei",
       "name": "Schatztruhe vom Einstieg"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Stationen aufbauen und Lösungen"
      }
     ],
-    "kommentar": "Die Truhe löst das Anfangsproblem und gibt dem eigenen Schaltplan einen Zweck.",
+    "kommentar": "Zwei Fehler zugleich zeigen, warum man nach jeder Reparatur prüft und den Prüfweg zu Ende geht. Die Truhe löst das Anfangsproblem und gibt dem eigenen Schaltplan einen Zweck.",
     "auftrag": [
      "7 Minuten",
      "Zeichne deinen Schaltplan für die Truhe.",
@@ -367,16 +404,22 @@
       "ref": "b2"
      },
      {
-      "typ": "frei",
+      "typ": "karten",
+      "ref": "k5",
       "name": "Tafelbild"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Regelkarten Strom"
      }
     ],
     "kommentar": "Am Ende steht das Vorgehen, nicht das einzelne Ergebnis. Die Sicherheitsregel wird auf den Alltag übertragen."
    }
   ],
-  "material": "Für jedes Paar: Flachbatterie (4,5 Volt), passende Glühlampe mit Fassung, Schalter, drei Kabel mit Krokodilklemmen oder Elektrobaukasten, Schaltzeichen-Karte, zweite Lampe für schnelle Paare\nFür die Stationen A bis D: je ein fertiger Stromkreis mit einem Fehler (Kabel gelöst, Lampe locker, Klemme auf der Kunststoffhülle, leere Batterie), Prüfweg-Karten, Ersatzteile; bei großen Klassen jede Station zwei- bis dreimal aufbauen, damit kein Paar warten muss\nFür die Lehrkraft: Schatztruhe aus Karton mit eingebauter Lampe und einem Fehler, Bildkarten Batterie und Steckdose, Tafelbild\nVorher ausprobieren: Jede Station testen, leere Batterie markieren, Lampen auf die Batteriespannung abstimmen.",
-  "notizen": "Didaktischer Schwerpunkt\n– Die Stunde setzt den einfachen Stromkreis voraus und geht einen Schritt weiter: Plan lesen und planvoll Fehler suchen.\n– Parallel- und Reihenschaltung sowie Leiter und Nichtleiter werden nur gestreift und bekommen eigene Stunden.\n\nDifferenzierung\n– Basis: Elektrobaukasten, Schaltzeichen-Karte, Prüfweg-Karte zum Abhaken, Ankreuzen statt Schreiben.\n– Erweitert: zweite Lampe beobachten, eigener Schaltplan mit zwei Lampen, Erklärungen zum Fehler schreiben.\n– Sprache: Satzanfang „Der Fehler ist …, weil …“ und Wortkarten geschlossen, offen, Pol, Leitung.\n– Sozial: Planleser und Bauer tauschen, an den Stationen sagt jedes Kind eine Vermutung.\n\nSicherheit\n– Ausschließlich Flachbatterien nutzen, niemals Strom aus der Steckdose.\n– Die Pole nie direkt mit einem Kabel verbinden. Wird etwas warm, sofort eine Klemme lösen und Bescheid sagen.\n– Beschädigte Kabel aussortieren, Batterien nach der Stunde getrennt lagern, damit die Pole sich nicht berühren.\n\nWenn die Zeit knapp wird\n– Nur drei Stationen anbieten.\n– Die Zeichnung in der Anwendung als Hausaufgabe geben.",
-  "sachanalyse": "Stromkreis und Schaltplan\n– Ein Stromkreis besteht aus Energiequelle, Leitungen und Verbraucher und funktioniert nur geschlossen; ein Schalter unterbricht den Stromfluss [[bfstrom]]\n– Die Kinder kennen die genormten Symbole für Spannungsquelle, Leitung, Schalter, Glühlampe und Motor [[lpwe10 24]]\n– Damit lesen sie den Schaltplan eines einfachen Stromkreises [[lpwe26 19]]\n– Kabel bestehen aus Kupferdraht mit Kunststoffhülle: Innen leitet das Metall, außen isoliert die Hülle [[scilu 4]]\n\nTypische Fehler und Vorstellungen\n– Viele Kinder verbinden Lampe und Batterie nur mit einer Leitung und halten eine dunkle Lampe für defekt [[moeller18 165]]\n– Das Lämpchen muss an beiden Kontakten angeschlossen sein: ein Pol am Fußkontakt, der andere am Sockel [[leifrag]]\n– Der Strom wird in der Lampe nicht verbraucht: Die Elektronen laufen im Kreis, übertragen wird Energie [[haifoe 473]]\n\nSicherheit\n– Für Experimente darf kein Strom aus der Steckdose genutzt werden [[bfstrom]]\n– Bereits 230 Volt Wechselspannung können tödlich sein [[suvast]]\n– Die Batterie nicht kurzschließen: Sie kann sich stark erhitzen, sogar explodieren, der Draht kann durchbrennen [[scilu 1]]\n– Genutzt wird nur die Schülerstromversorgung mit Flachbatterie oder zentral bis 24 Volt [[swk 20, 23]]",
+  "material": "Je Paar (12): 1 Flachbatterie 4,5 V, 1 Glühlampe mit Fassung, 1 Schalter, 3 Kabel mit Krokodilklemmen oder Elektrobaukasten, 1 zweite Lampe und 1 viertes Kabel für Schnelle\n12 Stationstabletts mit fertigen Stromkreisen (A bis D je dreimal), davon 3 leere Batterien\nSchatztruhe aus Karton mit Stromkreis, Ersatzbatterien, Ersatzlampen, Timer",
+  "notizen": "Plan B\n– Zu wenig Material: Je vier Kinder teilen ein Tablett, ein Kind liest den Prüfweg vor.\n– Zeit knapp: Nur Stationen A, B und C; die Zeichnung in der Anwendung als Hausaufgabe.\nErwartete Ergebnisse\n– Lösungen der Stationen auf der Karte. In der Schatztruhe reicht eine Reparatur nicht.\n– Zwei Lämpchen hintereinander leuchten deutlich schwächer.\nSicherheit\n– Nur Flachbatterien, niemals die Steckdose.\n– Die Pole nie direkt mit einem Kabel verbinden. Wird etwas warm, sofort eine Klemme lösen und Bescheid sagen.\n– Beschädigte Kabel aussortieren. Batterien getrennt lagern, damit sich die Pole nicht berühren.\nOrganisation\n– Nach jedem Signal prüft jedes Paar, ob der Fehler wieder eingebaut ist.",
+  "sachanalyse": "Stromkreis und Schaltplan\n– Ein Stromkreis besteht aus Energiequelle, Leitungen und Verbraucher und funktioniert nur geschlossen; ein Schalter unterbricht den Stromfluss [[bfstrom]]\n– Für Spannungsquelle, Leitung, Schalter, Glühlampe und Motor gibt es genormte Schaltzeichen [[lpwe10 24]]\n– Im Zeichen der Batterie steht der lange dünne Strich für den Pluspol, der kurze dicke für den Minuspol; die Glühlampe ist ein Kreis mit Kreuz [[isbsz 1]]\n– Mit diesen Zeichen liest man den Schaltplan eines einfachen Stromkreises [[lpwe26 19]]\n– Kabel bestehen aus Kupferdraht mit Kunststoffhülle: Innen leitet das Metall, außen isoliert die Hülle [[scilu 4]]\n– Zwei Lämpchen hintereinander leuchten schwächer als eines allein [[leizl]]\nTypische Fehler und Vorstellungen\n– Viele Kinder verbinden Lampe und Batterie nur mit einer Leitung und halten eine dunkle Lampe für defekt [[moeller18 165]]\n– Das Lämpchen muss an beiden Kontakten angeschlossen sein: ein Pol am Fußkontakt, der andere am Sockel [[leifrag]]\n– Der Strom wird in der Lampe nicht verbraucht: Die Elektronen laufen im Kreis, übertragen wird Energie [[haifoe 473]]\nSicherheit\n– Für Experimente darf kein Strom aus der Steckdose genutzt werden [[bfstrom]]\n– Bereits 230 Volt Wechselspannung können tödlich sein [[suvast]]\n– Die Batterie nicht kurzschließen: Sie kann sich stark erhitzen, sogar explodieren, der Draht kann durchbrennen [[scilu 1]]\n– Genutzt wird nur die Schülerstromversorgung mit Flachbatterie oder zentral bis 24 Volt [[swk 20, 23]]",
   "lernvoraussetzungen": "Die Kinder haben schon mit Batterie, Lampe und Draht gearbeitet und wissen, dass die Lampe an zwei Stellen angeschlossen sein muss. Schaltzeichen haben manche bereits gesehen. Das systematische Suchen von Fehlern ist neu und wird angeleitet.",
   "lv": {
    "vw": [
@@ -461,7 +504,170 @@
    "Die Schülerinnen und Schüler können an den Fehlerstationen mit einem festen Prüfweg den Fehler im Stromkreis finden und beheben.",
    "Die Schülerinnen und Schüler können an Bildern von Stromkreisen mit dem Wort „geschlossen“ begründen, warum eine Lampe leuchtet oder dunkel bleibt.",
    "Die Schülerinnen und Schüler können vor dem Experimentieren sicher die Regeln zum Umgang mit elektrischem Strom nennen."
-  ]
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Regelkarten Strom",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Batterie: ja",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><rect x='12' y='20' width='40' height='36' rx='3'/><path d='M22 20v-8h6v8M36 20v-10l8-4M24 36h8M28 32v8M38 36h8'/></svg>"
+     },
+     {
+      "v": "Steckdose: nie",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><rect x='14' y='10' width='36' height='44' rx='6'/><path d='M24 26v8M40 26v8M32 42v4M8 8l48 48'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Schaltzeichen-Karte",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 12,
+    "liste": [
+     {
+      "v": "Batterie",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M4 32h22M38 32h22M26 12v40' stroke-width='3'/><path d='M38 22v20' stroke-width='8'/></svg>"
+     },
+     {
+      "v": "Lampe",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='32' cy='32' r='16'/><path d='M4 32h12M48 32h12M21 21l22 22M43 21L21 43'/></svg>"
+     },
+     {
+      "v": "Schalter offen",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M4 40h14M46 40h14M18 40l26-18'/><circle cx='18' cy='40' r='3'/><circle cx='46' cy='40' r='3'/></svg>"
+     },
+     {
+      "v": "Schalter zu",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M4 32h56'/><circle cx='18' cy='32' r='4'/><circle cx='46' cy='32' r='4'/></svg>"
+     },
+     {
+      "v": "Leitung",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M4 32h56'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Prüfweg-Karte",
+    "art": "karten",
+    "gr": "streifen",
+    "stufe": "",
+    "saetze": 12,
+    "liste": [
+     {
+      "v": "1 Schalter zu?",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "2 Lampe fest?",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "3 Klemmen an blankem Metall?",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "4 Weg von Pol zu Pol?",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "5 Batterie tauschen",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Stationen aufbauen und Lösungen",
+    "art": "text",
+    "text": "Alle Stationen haben denselben Aufbau: Flachbatterie, Schalter, Lampe mit Fassung, 3 Kabel.\nJede Station dreimal aufbauen (12 Aufbauten), auf Tabletts mit Buchstaben.\n\nA  Ein Kabel an der Batterie ist gelöst. Reparatur: Klemme an den Pol.\nB  Die Lampe ist locker in der Fassung. Reparatur: Lampe festdrehen.\nC  Eine Klemme sitzt auf der Kunststoffhülle. Reparatur: Klemme ans blanke Metall.\nD  Die Batterie ist leer (markiert). Reparatur: Batterie tauschen.\n\nSchatztruhe (zwei Fehler): Lampe locker und ein Kabel an der Batterie gelöst."
+   },
+   {
+    "id": "k5",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Schaltplan der Schatztruhe: Batterie → Schalter → Lampe → zurück zur Batterie\n\nPrüfweg: Schalter zu? Lampe fest? Metall blank? Weg von Pol zu Pol? Batterie tauschen.\n\nDie Lampe leuchtet nur, wenn der Stromkreis geschlossen ist."
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Fehler für das Nachbarpaar",
+   "min": 8,
+   "soz": [
+    "ga"
+   ],
+   "ort": "Tischgruppen",
+   "methoden": [
+    "Lernspiel",
+    "Versuch"
+   ],
+   "tz": [
+    3,
+    4
+   ],
+   "lehrer": "Sagt: „Baut in euren eigenen Stromkreis einen Fehler ein, während das Nachbarpaar wegschaut. Erlaubt ist nur: Klemme lösen, Lampe lockern, Klemme auf die Hülle, Schalter offen.“\nFragt das suchende Paar: „Welche Schritte habt ihr schon ausgeschlossen?“",
+   "kinder": "Verstecken einen erlaubten Fehler.\nSuchen beim anderen Paar mit der Prüfweg-Karte und nennen jeden ausgeschlossenen Schritt laut.\nErklären am Ende mit dem Wort „geschlossen“, warum die Lampe dunkel war.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "die Stromkreise aus der Aufbauphase"
+    },
+    {
+     "typ": "karten",
+     "ref": "k3",
+     "name": "Prüfweg-Karte"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn die Stationen früh fertig sind. Wer selbst einen Fehler baut, muss vorhersagen, ob er den Kreis wirklich unterbricht."
+  },
+  "vorher": [
+   {
+    "t": "Flachbatterien, passende Lämpchen (3,5 bis 4,5 V), Fassungen, Schalter und Klemmkabel für 24 Aufbauten besorgen",
+    "tage": 14
+   },
+   {
+    "t": "Alle 12 Stationstabletts bauen und jeden Fehler testen; die leere Batterie markieren und prüfen, dass die Lampe mit ihr wirklich dunkel bleibt",
+    "tage": 2
+   },
+   {
+    "t": "Schatztruhe mit zwei Fehlern bauen: Lampe locker und ein Kabel an der Batterie gelöst",
+    "tage": 1
+   },
+   {
+    "t": "Karten drucken, Blätter kopieren, Ersatzteile bereitlegen",
+    "tage": 1
+   }
+  ],
+  "dida": {
+   "exemplar": "Die Fehlersuche am einfachen Stromkreis steht für das planvolle Prüfen jeder technischen Anordnung: Man kennt den Sollzustand aus dem Plan, prüft eine Stelle nach der anderen und ändert immer nur eines. Vier typische Fehler zeigen, dass ganz verschiedene Ursachen dieselbe Wirkung haben können.",
+   "gegenwart": "Viertklässlerinnen und Viertklässler erleben dunkle Taschenlampen, stumme Spielzeuge und wackelnde Ladekabel. Meist probieren sie dann wahllos oder geben das Gerät einem Erwachsenen, obwohl sie selbst einen Teil davon prüfen könnten, solange es mit Batterien läuft.",
+   "zukunft": "Schaltpläne und genormte Zeichen kehren in Physik und Technik wieder. Das Ausschließen von Ursachen in fester Reihenfolge brauchen die Kinder auch beim Reparieren, beim Programmieren und bei jedem Versuch, der nicht gelingt.",
+   "struktur": "Die Lampe leuchtet nur, wenn der Weg von einem Pol über Schalter und Lampe zum anderen lückenlos aus leitendem Material besteht und die Batterie Energie liefert. Jeder der vier Fehler verletzt eine dieser Bedingungen. Der Schaltplan zeigt die Verbindungen, nicht die Lage der Teile.",
+   "zugang": "Die Schatztruhe hat alle Teile und bleibt trotzdem dunkel. Dieser Widerspruch zum Erwarteten lässt Vermutungen sprudeln, die niemand prüfen kann, solange die Reihenfolge fehlt. Damit ist die Frage gestellt, die Plan und Prüfweg beantworten.",
+   "reduktion": "Behandelt wird ein Kreis mit einer Lampe und einem Schalter und vier sichtbare Fehler. Spannung, Stromstärke und Elektronen bleiben weg. Die zweite Lampe wird nur beobachtet, nicht berechnet. Die Aussage „geschlossen und mit Energie versorgt“ genügt für alle Fälle der Stunde und bleibt später richtig.",
+   "methodik": "Vor der Fehlersuche bauen die Paare einen funktionierenden Kreis, weil man Abweichungen nur erkennt, wenn man den Sollzustand kennt. Die Fehler liegen fertig auf Tabletts, damit sie vergleichbar sind und nicht vom Geschick des Nachbarn abhängen. Am Ende diktiert die Klasse den Prüfweg selbst, statt dass er vorgetragen wird.",
+   "diff": "Alle lesen den Plan, bauen und prüfen vier Fehler. Basis: Baukasten, Schaltzeichen-Karte, Prüfweg zum Abarbeiten, Ankreuzen. Erweitert: Klemmkabel, zweite Lampe, schriftliche Erklärung und eigener Plan mit zwei Lampen. Die Lehrkraft entscheidet nach dem ersten Schließen des Schalters: Wer die Lampe allein zum Leuchten bringt, bekommt die zweite.",
+   "schwierig": "Paare tauschen sofort die Batterie, ohne zu prüfen: nach dem ausgeschlossenen Schritt fragen und zur ersten Zeile der Karte zurückführen. Kinder ändern mehrere Dinge zugleich: eine Hand auf den Tisch legen lassen und nach jeder Änderung prüfen. Im Plan wird der offene Schalter als Leitung gelesen: den Weg mit dem Finger fahren und an der Lücke anhalten."
+  }
  },
  "blaetter": [
   {
@@ -470,7 +676,8 @@
    "s": {
     "titel": "Bauplan für den Strom",
     "groesse": 13,
-    "lin": "4"
+    "lin": "4",
+    "klasse": "4"
    },
    "bs": [
     {
@@ -524,7 +731,8 @@
    "s": {
     "titel": "Fehler-Detektive",
     "groesse": 12,
-    "lin": "4"
+    "lin": "4",
+    "klasse": "4"
    },
    "bs": [
     {

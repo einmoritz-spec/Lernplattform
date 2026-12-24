@@ -1,0 +1,622 @@
+{
+ "thema": "werken/foerdertechnik",
+ "titel": "Post ins Baumhaus: Wir bauen einen Seilaufzug",
+ "kurz": "Mia sitzt im Baumhaus und hat Hunger. Die Kinder legen eine Schnur über eine Garnrolle und bauen an zwei Stühlen einen Korbaufzug.",
+ "klasse": "2",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "An einem selbst gebauten Aufzug beschreiben, wie ein Seil über eine Rolle eine Last nach oben bringt",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-we-12",
+    "t": "bei Beobachtungen zur Funktionsweise eines Transport-/Fördermittels einfache Ursache-Wirkung-Zusammenhänge erfassen"
+   }
+  },
+  "kinderziel": "Heute baue ich einen Aufzug: Ich ziehe unten und der Korb fährt nach oben.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "an der Schnur über dem Stab",
+     "mass": "genau",
+     "inhalt": "das Ziehen mit und ohne Rolle",
+     "op": "vergleichen"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "II",
+    "daw": "erkunden",
+    "diff": {
+     "an": true,
+     "basis": "mit den Wörtern „leichter“, „schwerer“ oder „gleich“",
+     "erw": "mit einer Begründung, was die Rolle beim Ziehen tut"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "nach den Bauschritt-Karten",
+     "mass": "so sicher, dass nichts kippt oder abspringt,",
+     "inhalt": "einen Korbaufzug aus Stab, Rolle, Schnur und Becher",
+     "op": "montieren"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "II",
+    "daw": "konstruieren",
+    "diff": {
+     "an": true,
+     "basis": "mit schon befestigten Gummiringen neben der Rolle",
+     "erw": "mit einer zweiten Rolle, die das Ziehen von der Seite möglich macht"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "bei der Testfahrt",
+     "mass": "mit den Wörtern Rolle, ziehen, unten und oben richtig",
+     "inhalt": "den Weg von Hand und Korb",
+     "op": "beschreiben"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "daw": "erkundenT",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satz auf der Satzkarte und Zeigen",
+     "erw": "ohne Satzkarte und mit dem Wort Richtung"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Vorführen",
+     "mass": "passend",
+     "inhalt": "ein Beispiel für einen Aufzug mit Seil im Alltag",
+     "op": "nennen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "daw": "praesentierenT",
+    "diff": {
+     "an": true,
+     "basis": "mit Auswahl aus den Bildkarten",
+     "erw": "mit einem eigenen Beispiel und dem Grund, wem es hilft"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Bauen und Testen",
+     "mass": "rücksichtsvoll",
+     "inhalt": "die Regeln für das Heben von Lasten",
+     "op": "einhalten"
+    },
+    "th": [
+     "selbst",
+     "sozial"
+    ],
+    "ab": "I",
+    "daw": "ausfuehren",
+    "diff": {
+     "an": true,
+     "basis": "mit Erinnerung durch die Regelkarte",
+     "erw": "und in der Gruppe selbst darauf achten"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Mia hat Hunger",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Erzählen",
+     "Brainstorming"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Liest die Geschichte vor und hält dabei eine Brotdose in der Hand.\nFragt: „Wie kommt das Brot nach oben, ohne dass jemand die Leiter nimmt?“\nSammelt alle Ideen an der Tafel, ohne zu bewerten.\nLegt eine Schnur, eine Garnrolle und einen Becher in die Mitte: „Damit bauen wir heute. Unten ziehen, oben ankommen: Schafft ihr das?“",
+    "kinder": "Hören zu.\nSchlagen vor: „Werfen“, „Eine Stange“, „Ein Seil mit Korb“.\nPrüfen die Ideen: Beim Werfen fällt das Brot herunter.\nSagen, was man mit Schnur und Rolle machen könnte.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Geschichte von Mia"
+     },
+     {
+      "typ": "frei",
+      "name": "Brotdose, Schnur, Garnrolle, Becher"
+     }
+    ],
+    "kommentar": "Die Geschichte gibt ein echtes Bauproblem mit einem klaren Ziel. Die offene Ideensuche zeigt, dass es mehrere Wege gibt."
+   },
+   {
+    "phase": "Probe: Mit oder ohne Rolle?",
+    "min": 16,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Versuch",
+     "Beobachten"
+    ],
+    "tz": [
+     1,
+     5
+    ],
+    "lehrer": "Zeigt an zwei Stühlen mit den Lehnen zueinander, wie der Stab mit Krepp festgeklebt wird. Die Garnrolle steckt schon darauf.\nSagt: „Bindet die Schnur fest um den Flaschenhals. Zieht die Flasche erst mit der Schnur direkt über den Stab, neben der Rolle. Dann legt die Schnur in die Rille.“\nErinnert: „Die Flasche bleibt nie über einer Hand.“\nFragt an den Tischen: „Was ruckelt? Was dreht sich?“\nSammelt am Ende zwei Vergleiche und schreibt „ohne Rolle“ und „mit Rolle“ an die Tafel.",
+    "kinder": "Stellen die Stühle auf und kleben den Stab fest.\nLegen die Schnur auf das blanke Holz und ziehen die halb volle Flasche langsam hoch, jedes Kind einmal.\nLegen die Schnur in die Rille und ziehen noch einmal.\nSagen zum Beispiel: „Über der Rolle geht es glatter“ und „Die Rolle dreht sich mit“.\nNennen ihren Vergleich, die anderen zeigen mit dem Daumen, ob es bei ihnen auch so war.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Gruppe 2 Stühle, 1 Stab mit Garnrolle, Malerkrepp, 2 m Schnur, 1 halb volle Flasche (0,5 Liter)"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Regelkarten"
+     }
+    ],
+    "kommentar": "Beide Wege liegen auf demselben Stab nebeneinander. So ändert sich nur eine Sache und der Unterschied lässt sich spüren.",
+    "auftrag": [
+     "16 Minuten",
+     "Zieht die Flasche einmal ohne und einmal mit Rolle hoch.",
+     "Zu dritt, jedes Kind zieht beide Male",
+     "Vorgemachter Aufbau am Lehrertisch",
+     "Fertig, wenn jedes Kind beide Wege gezogen hat.",
+     "Jedes Kind sagt seinen Vergleich in der Gruppe",
+     "Versuch mit Stab und Rolle"
+    ]
+   },
+   {
+    "phase": "Bauwerkstatt: Vom Becher zum Aufzug",
+    "min": 26,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Lernwerkstatt"
+    ],
+    "tz": [
+     2,
+     5
+    ],
+    "lehrer": "Legt die vier Bauschritt-Karten aus und verteilt je Gruppe einen Becher mit zwei Löchern, eine kurze Henkelschnur und zwei Gummiringe.\n„Fädelt den Henkel selbst ein.“ Zeigt den Knoten langsam mit dicker Schnur.\nFragt: „Was hält die Rolle davon ab, zur Seite zu wandern?“\nHilft nur dort, wo nach zwei Versuchen nichts hält.\nKündigt 5 Minuten vor Schluss die Testfahrt an. Wer früh fertig ist, malt seinen Aufzug auf ein Blatt und zeichnet ein, wo die Schnur läuft.",
+    "kinder": "Lesen die Karten reihum vor und bauen nach ihnen.\nStreifen die Gummiringe links und rechts neben die Rolle.\nFädeln den Henkel durch die Löcher, knoten ihn, binden den Becher an die lange Schnur und legen sie in die Rille.\nZiehen den leeren Becher probeweise hoch und verbessern, was klemmt oder abspringt.\nFrühe Gruppen malen ihren Aufzug mit Stab, Rolle, Schnur und Becher.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Bauschritt-Karten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Regelkarten"
+     },
+     {
+      "typ": "frei",
+      "name": "je Gruppe 1 Becher mit zwei Löchern, 30 cm Henkelschnur, 2 Gummiringe"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Die Gruppen bauen auf der Probe auf und verlieren keine Zeit mit einem Neubau. Das Sichern der Rolle ist das eigentliche Konstruktionsproblem.",
+    "auftrag": [
+     "26 Minuten",
+     "Baut den Korbaufzug nach den vier Karten.",
+     "Zu dritt: ein Kind liest, eines hält, eines bindet, dann wechseln",
+     "Bauschritt-Karten, dann eine andere Gruppe, dann die Lehrkraft",
+     "Fertig, wenn der leere Becher dreimal oben angekommen ist.",
+     "Probefahrt mit dem leeren Becher",
+     "Unser Korbaufzug"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Die Rolle steckt schon auf dem Stab und die Gummiringe sind angebracht. Die Gruppe legt die Schnur ein und bindet den Becher an."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Zusätzlich einen zweiten Stab mit Rolle tiefer an die Lehnen kleben. Die Schnur läuft oben über die erste und unten unter der zweiten Rolle durch, sodass man waagerecht von der Seite zieht."
+     }
+    ]
+   },
+   {
+    "phase": "Bewegungspause: Wir sind Aufzug",
+    "min": 4,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Bewegungspause"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Sagt: „Ich ziehe an meinem Seil nach unten. Ihr seid der Korb.“\nZieht langsam, schnell und hält plötzlich an.",
+    "kinder": "Gehen in die Hocke und wachsen langsam nach oben, wenn die Lehrkraft nach unten zieht.\nBleiben bei „Halt“ stehen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "eine Schnur als Zeigeseil"
+     }
+    ],
+    "kommentar": "Die Bewegung macht die entgegengesetzten Richtungen körperlich spürbar und lockert nach dem Bauen."
+   },
+   {
+    "phase": "Testfahrt: Fünf Würfel für Mia",
+    "min": 14,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Versuch",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     3,
+     5
+    ],
+    "lehrer": "Gibt jeder Gruppe fünf Holzwürfel und die Satzkarte.\nMacht eine Fahrt vor und spricht dazu: „Ich ziehe nach unten, der Korb fährt nach oben.“\nGeht herum und fragt: „Wohin bewegt sich deine Hand? Wohin der Korb? Was dreht sich?“\nLässt bei verschütteter Ladung überlegen: „Was war zu schnell?“",
+    "kinder": "Ein Kind belädt den Becher, eines zieht und spricht den Satz, eines prüft, ob alles oben ankommt.\nWechseln nach jeder Fahrt, bis jedes Kind zweimal gezogen hat.\nZiehen langsam, damit die Würfel im Becher bleiben.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Satzkarten zur Testfahrt"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Regelkarten"
+     },
+     {
+      "typ": "frei",
+      "name": "je Gruppe 5 Holzwürfel"
+     }
+    ],
+    "kommentar": "Das Sprechen während der Handlung verbindet Ursache und Wirkung. Die Würfel zeigen, ob der Aufzug wirklich etwas transportiert.",
+    "auftrag": [
+     "14 Minuten",
+     "Bringt die fünf Würfel nach oben und sagt dabei, was passiert.",
+     "Zu dritt mit den Rollen Beladen, Ziehen, Prüfen",
+     "Satzkarte",
+     "Fertig, wenn jedes Kind zweimal gezogen hat.",
+     "Alle fünf Würfel sind noch im Becher",
+     "Testfahrt"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Den Satz von der Satzkarte mitsprechen und dabei auf Hand und Korb zeigen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Ohne Karte sprechen und sagen, in welche Richtung die Schnur an jeder Rolle läuft."
+     }
+    ]
+   },
+   {
+    "phase": "Vorführung: Wo hilft so ein Aufzug?",
+    "min": 12,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Präsentation",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Lässt vier Gruppen ihren Aufzug zeigen, die anderen vier stehen als Zuschauer dabei, danach wird gewechselt.\nLegt die Alltagskarten aus: „Wo zieht jemand an einem Seil, damit etwas hochkommt?“\nFragt: „Warum ist es praktisch, unten stehen zu bleiben?“",
+    "kinder": "Führen eine Fahrt vor und sprechen ihren Satz.\nSehen sich eine Nachbargruppe an und sagen, was dort gut hält.\nWählen eine Alltagskarte oder nennen ein eigenes Beispiel: Fahne, Bauaufzug, Eimer am Brunnen.\nSagen: „Man muss nicht klettern.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Alltagskarten"
+     },
+     {
+      "typ": "frei",
+      "name": "die acht Aufzüge"
+     }
+    ],
+    "kommentar": "Halbierte Vorführrunden halten alle Kinder beschäftigt. Die Alltagsbeispiele lösen die Einsicht vom Stuhlaufbau."
+   },
+   {
+    "phase": "Reflexion: Brot für Mia",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     1,
+     3
+    ],
+    "lehrer": "Legt die Brotdose in den Becher eines Aufzugs und lässt ein Kind ziehen.\nFragt: „Was macht die Rolle? Was war ohne Rolle anders?“\nZeichnet Stab, Rolle und Schnur an die Tafel und setzt Pfeile nach Ansage der Kinder.\nMacht eine Daumenprobe: „Unser Aufzug hält.“",
+    "kinder": "Schauen zu und sagen: „Du ziehst nach unten, das Brot fährt nach oben.“\nErklären: „Die Rolle dreht sich, die Schnur rutscht nicht über das Holz.“\nSagen, wohin die Pfeile zeigen.\nSchätzen ein und nennen eine Sache, die sie noch verbessern würden.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k6",
+      "name": "Tafelbild"
+     },
+     {
+      "typ": "frei",
+      "name": "1 Aufzug, Brotdose"
+     }
+    ],
+    "kommentar": "Die Rahmengeschichte schließt sich. Die Tafelskizze sichert die beiden Richtungen als Ergebnis."
+   }
+  ],
+  "material": "Je Gruppe (8 Gruppen zu dritt): 2 Stühle, 1 Rundstab (etwa 60 cm), 1 leere Garnrolle, die locker auf dem Stab dreht, 2 Gummiringe, Malerkrepp, 2 m glatte Schnur, 1 Becher mit zwei Löchern und 30 cm Henkelschnur, 5 Holzwürfel, 1 halb volle Flasche (0,5 Liter)\nZusätzlich für Erweitert: je 1 zweiter Stab mit Garnrolle\nLehrkraft: Brotdose, 1 Musteraufbau, Ersatzschnur",
+  "notizen": "Erwartete Ergebnisse\n– Über die Rolle zieht es sich glatter. Man zieht unten, der Korb fährt nach oben.\n\nOrganisation\n– 8 Gruppen zu dritt, Rollen nach jeder Fahrt wechseln.\n\nSicherheit\n– Auf die Stühle setzt und stellt sich niemand. Beim Ziehen hält ein Kind die Sitzfläche fest, damit nichts kippt.\n– Die Stabenden mit Krepp oder Korken abdecken. Die Schnur nicht um Finger oder Hals wickeln.\n– Unter den hängenden Becher greift niemand.\nFrühe Gruppen\n– Sie ändern eine Sache, etwa die Höhe des Stabs, und sagen, ob sie jetzt mehr oder weniger Schnur ziehen.\nWenn die Zeit knapp wird\n– Die Vorführung entfällt, die Alltagskarten kommen in die Reflexion.",
+  "sachanalyse": "Die feste Rolle\n– Eine Rolle ist ein Rad mit Rille, in der das Seil geführt wird [[leisr]]\n– Sitzt die Rolle fest, wechselt die Kraft ihre Richtung: Zug nach unten hebt die Last [[leisr]]\n– Das Ziehen wird bequemer, gespart wird dabei keine Kraft [[leisr]]\n– Erst zusammen mit einer losen Rolle halbiert sich die nötige Kraft [[leisr]]\n– Beim Flaschenzug muss man dafür mehr Seil ziehen [[leigr]]\nAufzüge früher und heute\n– Fördermittel transportieren Personen und Güter in einem begrenzten Bereich, sie heben, senken und schwenken Lasten [[lpwe10 22]]\n– Der Bauaufzug ist eines der Fördermittel, die als Modell nachgebaut werden können [[lpwe10 23]]\n– Schon in der Antike wurde mit Flaschenzügen gehoben [[tsele]]\n– Auf dem unfertigen Südturm des Kölner Doms stand jahrhundertelang ein Baukran aus Holz [[domkz]]\nSicherheit\n– Niemand hält sich unter einer schwebenden Last auf [[bglast]]",
+  "lernvoraussetzungen": "Die Kinder können in einer Dreiergruppe nacheinander arbeiten, kurze Sätze lesen und einen einfachen Knoten binden oder mit Hilfe nachvollziehen. Die Wörter oben, unten und ziehen sind bekannt.",
+  "lv": {
+   "vw": [
+    {
+     "t": "einen Überhandknoten mit Hilfe binden",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "kurze Bauschritte lesen und ausführen",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "die Richtungen oben und unten sicher benennen",
+     "kb": "sach",
+     "tz": [
+      3
+     ]
+    },
+    {
+     "t": "sich beim Ziehen und Halten abwechseln",
+     "kb": "selbst",
+     "tz": [
+      5
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Die Rolle macht die Flasche leichter."
+    },
+    {
+     "t": "Wenn man nach unten zieht, geht auch die Last nach unten."
+    },
+    {
+     "t": "Die Schnur springt ab, wenn sie nicht in der Rille läuft oder zu locker ist."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Vorbereiteter Stab mit gesicherter Rolle für unsichere Gruppen",
+     "art": "diff"
+    },
+    {
+     "t": "Zweite Rolle als Konstruktionsproblem für schnelle Gruppen",
+     "art": "diff"
+    },
+    {
+     "t": "Satzkarte beim Handeln laut mitsprechen",
+     "art": "sprache"
+    },
+    {
+     "t": "Stühle und Platz für acht Aufbauten vorher planen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "16 leere Garnrollen und 16 Rundstäbe besorgen, die Rolle muss locker darauf drehen",
+    "tage": 14
+   },
+   {
+    "t": "Einen Aufzug zur Probe bauen: Die halb volle Flasche muss sich über der Rolle spürbar ruhiger ziehen lassen als über das blanke Holz. Die zweite Rolle unten muss die Schnur halten.",
+    "tage": 4
+   },
+   {
+    "t": "8 Becher mit je zwei Löchern versehen und 8 Henkelschnüre zu 30 cm schneiden",
+    "tage": 2
+   },
+   {
+    "t": "Karten drucken und schneiden",
+    "tage": 1
+   },
+   {
+    "t": "Stühle, Stäbe und Material je Gruppe bereitstellen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Geschichte von Mia",
+    "art": "text",
+    "text": "Mia sitzt in ihrem Baumhaus und liest.\nDa knurrt ihr Magen.\nDas Pausenbrot liegt unten im Gras.\nDie Leiter ist steil und wackelt ein wenig.\n„Muss ich schon wieder hinunter?“, seufzt Mia.\nAuf dem Boden steht ihr Bruder Jonas. Er hat eine Schnur, eine leere Garnrolle und einen Becher.\n„Bleib oben“, ruft er. „Ich schicke dir Post!“"
+   },
+   {
+    "id": "k2",
+    "name": "Bauschritt-Karten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 8,
+    "liste": [
+     {
+      "v": "1. Stühle Lehne zu Lehne",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M6 8v54M6 38h18v24M58 8v54M58 38H40v24'/></svg>"
+     },
+     {
+      "v": "2. Stab mit Rolle festkleben",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M6 14v48M58 14v48M2 14h60'/><circle cx='32' cy='14' r='9'/><path d='M18 8v12M46 8v12'/></svg>"
+     },
+     {
+      "v": "3. Becher an die Schnur",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M32 2v20M32 22L14 34M32 22l18 12M12 34h40l-7 28H19z'/></svg>"
+     },
+     {
+      "v": "4. Schnur in die Rille. Zieht!",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><circle cx='32' cy='14' r='12'/><circle cx='32' cy='14' r='3'/><path d='M20 14v32M44 14v36'/><path d='M12 46h16l-3 15H15zM38 44l6 8 6-8'/></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Regelkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 8,
+    "liste": [
+     {
+      "v": "Nicht auf den Stuhl!",
+      "r": "",
+      "bild": "zeichen:nein"
+     },
+     {
+      "v": "Keine Hand unter den Becher.",
+      "r": "",
+      "bild": "zeichen:schauen"
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Satzkarten zur Testfahrt",
+    "art": "karten",
+    "gr": "streifen",
+    "stufe": "basis",
+    "saetze": 8,
+    "liste": [
+     {
+      "v": "Ich ziehe nach unten. Der Korb fährt nach oben.",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k5",
+    "name": "Alltagskarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 2,
+    "liste": [
+     {
+      "v": "Fahne am Mast",
+      "r": "",
+      "bild": "zeichen:wind"
+     },
+     {
+      "v": "Bauaufzug am Haus",
+      "r": "",
+      "bild": "zeichen:haus"
+     },
+     {
+      "v": "Eimer am Brunnen",
+      "r": "",
+      "bild": "zeichen:wasser"
+     }
+    ]
+   },
+   {
+    "id": "k6",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Unser Seilaufzug\nSkizze: Stab, Rolle, Schnur, Korb\nPfeil an der Hand: nach unten\nPfeil am Korb: nach oben\nDie Rolle dreht sich und ändert die Richtung."
+   }
+  ],
+  "ziele": [
+   "Die Schülerinnen und Schüler können an der Schnur über dem Stab genau das Ziehen mit und ohne Rolle vergleichen.",
+   "Die Schülerinnen und Schüler können nach den Bauschritt-Karten so sicher, dass nichts kippt oder abspringt, einen Korbaufzug aus Stab, Rolle, Schnur und Becher montieren.",
+   "Die Schülerinnen und Schüler können bei der Testfahrt mit den Wörtern Rolle, ziehen, unten und oben richtig den Weg von Hand und Korb beschreiben.",
+   "Die Schülerinnen und Schüler können beim Vorführen passend ein Beispiel für einen Aufzug mit Seil im Alltag nennen.",
+   "Die Schülerinnen und Schüler können beim Bauen und Testen rücksichtsvoll die Regeln für das Heben von Lasten einhalten."
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Wie weit fährt die Hand?",
+   "min": 7,
+   "soz": [
+    "ga"
+   ],
+   "ort": "Tischgruppen",
+   "methoden": [
+    "Versuch",
+    "Beobachten"
+   ],
+   "tz": [
+    3
+   ],
+   "lehrer": "Sagt: „Der Korb steht unten. Klebt einen Punkt an die Schnur, genau neben eure Ziehhand. Vermutet: Fährt der Punkt weiter, kürzer oder gleich weit wie der Korb?“\nLässt ziehen, bis der Korb etwa eine Unterarmlänge gestiegen ist, und beide Strecken mit je einem Schnurstück vergleichen.",
+   "kinder": "Vermuten und zeigen mit den Händen.\nEin Kind zieht, eines hält die Schnur an den Korbweg, eines an den Weg des Punktes.\nSagen: „Gleich lang. So viel Schnur ich ziehe, so hoch fährt der Korb.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "je Gruppe 1 Klebepunkt und 2 gleich lange lose Schnurstücke"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn die Testfahrten früh fertig sind. Der Vergleich zeigt, wie Hand und Korb über die Schnur zusammenhängen, und bereitet den Blick auf den Flaschenzug vor."
+  },
+  "dida": {
+   "exemplar": "Der Korbaufzug steht für alle Hebezeuge, bei denen ein Seil über eine oben befestigte Rolle läuft, etwa am Fahnenmast. Das Kind erfährt daran, dass eine Vorrichtung die Richtung ändern kann, in die man ziehen muss.",
+   "gegenwart": "Zweitklässler ziehen an Rollos, sehen Fahnen hochsteigen oder spielen mit Eimer und Seil am Klettergerüst oder Baumhaus. Dass dabei unten gezogen wird und oben etwas ankommt, nehmen sie hin, ohne auf die Rolle zu achten.",
+   "zukunft": "In Klasse 3 und 4 kommen Kurbel, Sperre und Flaschenzug dazu, die alle auf Seil und Rolle aufbauen. Auch das Bauen nach Bildschritten und das Prüfen mit einer echten Last werden dort wieder gebraucht.",
+   "struktur": "Die Schnur verbindet Hand und Korb. Läuft sie oben über die Rolle, geht die eine Seite hinunter und die andere hinauf. Die Rolle dreht sich mit, dadurch reibt die Schnur weniger als auf dem blanken Holz. Das Gewicht der Last bleibt dabei gleich.",
+   "zugang": "Mias Hunger im Baumhaus stellt ein Problem, das sich Kinder sofort vorstellen können. Die Dinge zum Bauen liegen sichtbar da, die Lösung nicht. Der Vergleich am selben Stab lässt den Nutzen der Rolle in der eigenen Hand spüren.",
+   "reduktion": "Es geht um eine feste Rolle und die Richtung. Lose Rolle, Flaschenzug, Kurbel und das Festhalten der Last fehlen. „Bequemer“ steht für die Richtungsänderung und die geringere Reibung. Die Kinder sagen nicht, dass die Rolle die Last leichter macht.",
+   "methodik": "Zuerst wird nur verglichen, dann gebaut, so weiß jede Gruppe, wozu die Rolle da ist. Die Stühle mit dem Stab bleiben stehen und werden weiterverwendet. Zu dritt kann ein Kind halten, eines binden und eines lesen.",
+   "diff": "Alle vergleichen, bauen und befördern fünf Würfel. Basis bekommt Rolle und Gummiringe fertig und eine Satzkarte, Erweitert baut eine zweite Rolle unten ein und spricht frei. Schafft eine Gruppe den Knoten nach zwei Versuchen nicht, bindet die Lehrkraft die erste Schlinge und das Kind zieht sie fest.",
+   "schwierig": "Die Schnur springt ab: in die Rille legen lassen und gleichmäßig ziehen. Die Rolle wandert: Gummiringe dichter an die Rolle schieben. „Mit Rolle ist der Becher leichter“: fragen, ob das Ziehen leichter geht oder der Becher weniger wiegt, und beide Male dieselbe Flasche zeigen."
+  }
+ },
+ "blaetter": []
+}

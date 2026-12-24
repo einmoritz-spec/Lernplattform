@@ -1,0 +1,728 @@
+{
+ "thema": "schulgarten/nuetzlinge",
+ "titel": "Kescher, Klopfschirm, Becherfalle: Wen erwischt welche Methode?",
+ "kurz": "Vier Teams sammeln mit verschiedenen Methoden Gartentiere, vergleichen ihre Funde und leiten für jeden Fundort einen Schutzvorschlag ab.",
+ "klasse": "4",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Gartentiere mit verschiedenen Fangmethoden erforschen und Maßnahmen zu ihrem Schutz beschreiben",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode",
+    "sozial"
+   ],
+   "quelle": {
+    "id": "th26-sg-8",
+    "t": "Maßnahmen zum Schutz von Pflanzen und Tieren im Garten beschreiben und Tierbehausungen bauen/anlegen (z. B. Vogelnistkasten, Ohrwurmglocke, Schmetterlingshaus, Wildbienenhaus, Vogeltränke)"
+   }
+  },
+  "kinderziel": "Heute forsche ich, welche Tiere wir mit welcher Methode finden, und mache einen Vorschlag zum Schützen.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit dem Fanggerät des Teams",
+     "mass": "behutsam und nach der Teamkarte",
+     "inhalt": "Gartentiere",
+     "op": "sammeln"
+    },
+    "th": [
+     "methode",
+     "selbst"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Abschauen und Festhalten des Bechers",
+     "erw": "mit dem Führen des Geräts und dem Erklären der Schritte für das Team"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "in der Becherlupe",
+     "mass": "richtig",
+     "inhalt": "gefundene Tiere nach der Beinzahl",
+     "op": "ordnen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit den Bildkarten und dem Zählen der Beine",
+     "erw": "mit eigener Zuordnung auch bei unbekannten Tieren"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "in der Vergleichstabelle",
+     "mass": "genau",
+     "inhalt": "die Funde der vier Methoden",
+     "op": "vergleichen"
+    },
+    "th": [
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit Zeigen, welches Tier nur ein Team fand",
+     "erw": "mit einem Vorschlag, wie man fairer vergleichen könnte"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "am Beispiel der eigenen Funde",
+     "mass": "mit einem Weil-Satz",
+     "inhalt": "",
+     "op": "begründen",
+     "nach": "warum man mit einer einzigen Methode Tiere übersieht"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit „Dieses Tier fand nur Team …, weil es dort lebt“",
+     "erw": "mit Methode und Ort zusammen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "für den Fundort des Teams",
+     "mass": "umsetzbar",
+     "inhalt": "einen Schutzvorschlag",
+     "op": "formulieren"
+    },
+    "th": [
+     "sach",
+     "selbst",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Die Ecke bleibt, weil …“",
+     "erw": "mit Begründung zu Nahrung, Versteck und Winterplatz"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Wie würdet ihr das herausfinden?",
+    "min": 12,
+    "soz": [
+     "kl",
+     "ga"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Unterrichtsgespräch",
+     "Recherche"
+    ],
+    "tz": [
+     1,
+     4
+    ],
+    "lehrer": "Fragt: „Wie viele Tierarten leben in unserem Garten? Wie würdet ihr das herausfinden?“\nSammelt Ideen und zeigt die Bilder der vier Methoden.\nBildet 4 Teams zu 6 und gibt jedem eine Teamkarte.\nSagt die Regeln: „Jedes Tier wird angeschaut und am Fundort wieder freigelassen. Nicht anfassen, nicht drücken.“\nLässt jedes Team vermuten, was es finden wird.",
+    "kinder": "Nennen Ideen: „Suchen.“ „Unter Steine schauen.“ „Fallen stellen.“\nLesen die Teamkarte und verteilen Rollen: 2 Sammler, 2 Lupenleute, 1 Protokoll, 1 Tierwächter.\nVermuten: „Unter den Töpfen finden wir Asseln.“\nSchreiben die Vermutung auf das Forscherblatt.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Teamkarten"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     }
+    ],
+    "kommentar": "Die Kinder überlegen zuerst selbst, wie man forschen könnte. Feste Rollen verhindern, dass einige nur zuschauen."
+   },
+   {
+    "phase": "Sammeln und bestimmen",
+    "min": 30,
+    "soz": [
+     "ga"
+    ],
+    "ort": "draußen",
+    "methoden": [
+     "Erkunden",
+     "Beobachten"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Führt die Teams an ihre vier Plätze und zeigt je einen Handgriff.\nStellt den Timer: 20 Minuten sammeln, 8 Minuten bestimmen.\nBeim Klopfschirm: nur einen Ast anklopfen, nicht abbrechen.\nSchaut bei den Becherfallen und unter Brettern zuerst selbst nach (Wespennest, Scherben), dann beginnt das Team.\nRuft vor dem Freilassen: „Zählt noch einmal, dann zurück an den Fundort.“\nWer früh fertig ist, zeichnet ein Tier aus der Becherlupe mit allen Beinen auf die Blattrückseite.",
+    "kinder": "Sammeln nach der Teamkarte.\nSetzen jedes Tier in die Becherlupe, zählen Beine, vergleichen mit den Bildkarten.\nTragen Tier oder Tiergruppe, Anzahl und Fundort ein.\nDer Tierwächter lässt die Tiere am Fundort frei.\nZeichnen, wenn Zeit bleibt, ein Tier mit allen Beinen.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Tierkarten"
+     },
+     {
+      "typ": "frei",
+      "name": "2 Kescher, 1 Tuch und Stock, 3 Becherfallen mit Laub und Dach, Becherlupen, Pinsel"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Jedes Team sieht nur seinen Ausschnitt. Die Beinzahl ist ein Merkmal, mit dem auch unbekannte Tiere eingeordnet werden können.",
+    "auftrag": [
+     "30 Minuten",
+     "Sammelt, schaut in die Becherlupe, zählt, schreibt auf und lasst frei.",
+     "Team mit 6 Rollen",
+     "Teamkarte, Bildkarten, Lehrkraft",
+     "Fertig, wenn mindestens drei Funde im Blatt stehen und alle Tiere frei sind.",
+     "Der Tierwächter meldet: Alle Tiere sind frei.",
+     "Die Feldforschung"
+    ],
+    "teile": [
+     {
+      "n": "Team Kescher",
+      "t": "Zügig im Zickzack durchs Kraut, besonders an blühenden Pflanzen. Kescher umschlagen."
+     },
+     {
+      "n": "Team Klopfschirm",
+      "t": "Tuch unter den Strauch, mit dem Stock kurz an einen Ast klopfen."
+     },
+     {
+      "n": "Team Becherfalle",
+      "t": "Die 3 Becher vom Vorabend leeren, Laub vorsichtig durchsehen."
+     },
+     {
+      "n": "Team Nachschauen",
+      "t": "Unter Brettern, Töpfen und Eimern schauen und alles wieder genauso hinlegen."
+     }
+    ]
+   },
+   {
+    "phase": "Vergleichen: Wen erwischt welche Methode?",
+    "min": 18,
+    "soz": [
+     "ga",
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Tafelbild entwickeln",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Lässt zuerst alle Hände waschen.\nZeichnet die Vergleichstabelle groß an: Beine in den Zeilen, die vier Methoden in den Spalten.\nLässt jedes Team seine Spalte füllen.\nFragt: „Welche Tiere hat nur ein Team gefunden? Was hätten wir übersehen, wenn wir nur gekeschert hätten?“\nFragt: „Ist der Vergleich fair? Was war bei den Teams verschieden?“",
+    "kinder": "Tragen die Zahlen ihres Teams ein und übertragen die Tabelle auf das Blatt.\nAntworten: „Asseln fand nur das Nachschauen-Team.“\nStellen fest: „Die Teams hatten verschieden viel Zeit und suchten an anderen Orten.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Tafelbild"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     }
+    ],
+    "kommentar": "Die Tabelle macht den Unterschied zwischen den Methoden sichtbar. Die Frage nach der Fairness führt zum Forscherdenken.",
+    "auftrag": [
+     "18 Minuten",
+     "Tragt eure Funde ein und findet heraus, wen nur ein Team gefunden hat.",
+     "Erst im Team, dann in der Klasse",
+     "Tabelle an der Tafel",
+     "Fertig, wenn alle vier Spalten gefüllt sind.",
+     "Die Klasse liest die Tabelle gemeinsam.",
+     "Die Vergleichstabelle"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Liest aus der Tabelle vor, welches Tier nur ein Team gefunden hat."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Plant eine zweite Messung so, dass sie fair ist: gleicher Ort, gleiche Uhrzeit, gleiche Dauer, gleiche Methode, Wetter notiert."
+     }
+    ]
+   },
+   {
+    "phase": "Schutzvorschläge auf die Gartenkarte",
+    "min": 20,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Schreiben",
+     "Präsentation"
+    ],
+    "tz": [
+     5
+    ],
+    "lehrer": "Hängt den großen Gartenplan auf und markiert die vier Fundorte.\nSagt: „Jedes Team schreibt einen Vorschlag: Was soll an diesem Ort bleiben oder dazukommen, damit die Tiere weiter leben können?“\nGibt Denkhilfen: Nahrung, Versteck, Platz für den Winter.\nLässt die Teams vorstellen und die Klasse eine Nachfrage stellen.\nLegt die Prüffragen an die Tafel: Gibt es dort Nahrung? Ein Versteck? Einen Platz für den Winter?",
+    "kinder": "Besprechen und schreiben den Vorschlag auf eine Karte und das Blatt, zum Beispiel: „Die Ecke mit den Töpfen bleibt, dort leben Asseln und Spinnen.“\nStellen vor und hängen die Karte an den Gartenplan.\nFragen: „Stört die Ecke jemanden?“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "großer Gartenplan, 4 Karteikarten, Klebestreifen"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     }
+    ],
+    "kommentar": "Aus den eigenen Befunden entsteht eine Maßnahme für den echten Garten. Die Nachfrage prüft, ob der Vorschlag durchführbar ist.",
+    "auftrag": [
+     "20 Minuten",
+     "Schreibt einen Vorschlag für euren Fundort und hängt ihn an den Gartenplan.",
+     "Team zu 6",
+     "Denkhilfen Nahrung, Versteck, Winter",
+     "Fertig, wenn die Karte am Plan hängt.",
+     "Ein anderes Team stellt eine Frage.",
+     "Unsere Gartenkarte"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Schreiben den Vorschlag mit „Die Ecke bleibt, weil …“ und zeichnen das gefundene Tier dazu."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Prüfen den Vorschlag an Nahrung, Versteck und Winterplatz und überlegen, wen die Ecke stören könnte."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Forscherrückblick",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Daumenprobe"
+    ],
+    "tz": [
+     4,
+     5
+    ],
+    "lehrer": "Fragt: „Wie viele Tiergruppen haben wir zusammen gefunden? Hat jemand eine Überraschung?“\nFragt: „Was müsste man beim nächsten Mal anders machen?“\nLässt mit dem Daumen einschätzen: „Ich weiß, warum wir verschiedene Methoden brauchen.“\nKündigt an, den Gartenplan bei der nächsten Gartenstunde wieder anzuschauen.",
+    "kinder": "Nennen Überraschungen, Verbesserungen und eine Frage, die offen bleibt.\nZeigen mit dem Daumen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "der Gartenplan"
+     }
+    ],
+    "kommentar": "Die Kinder bewerten das eigene Forschen. Offene Fragen sind ein gutes Ergebnis."
+   }
+  ],
+  "material": "2 Kescher, 1 helles Tuch und 1 Stock, 3 Becher mit Laub und je ein Brett als Dach, Bretter, Töpfe und Eimer am Fundort, 12 Becherlupen, 4 weiche Pinsel, 4 Klemmbretter\n24 Forscherblätter, großer Gartenplan, 4 Karteikarten, Klebestreifen, Stifte, Waschgelegenheit\nLehrkraft: Timer, fertige Bildkarten der vier Geräte\nReserve: 4 Sätze Aussagekarten",
+  "notizen": "Erwartete Ergebnisse\n– Asseln und Spinnen meist beim Nachschauen, fliegende und krautbewohnende Tiere im Kescher. Die Tabelle zeigt, was wirklich gefunden wurde.\n– Wenig oder nichts gefunden ist ein Ergebnis: Wetter, Jahreszeit und Ort besprechen.\nSicherheit und Tierschutz\n– Wespen und Bienen nicht fangen, sofort freilassen. Allergien gegen Stiche vorher klären.\n– Becherfallen ohne Flüssigkeit, mit Laub und Dach, nur eine Nacht und früh leeren, danach ausbauen.\n– Nicht anfassen, mit dem Pinsel umsetzen, an den Fundort zurück. Danach Hände waschen und auf Zecken achten.\nPlan B\n– Zeit knapp: nur bis zur Beinzahl bestimmen, die Fairness im Gespräch klären.",
+  "sachanalyse": "Fangen und Untersuchen\n– Viele Gartentiere leben versteckt und sind gut getarnt, darum braucht man Fanggeräte [[lkb 121]]\n– Barberfallen fangen Bodentiere, Kescher Fluginsekten und Tiere im Kraut, Klopfschirme Käfer und Wanzen auf Gehölzen [[lkb 121]]\n– Beim Keschern zieht man zügig im Zickzack, an blühenden Pflanzen gibt es besonders viele Tiere [[lkbm 3.4]]\n– Tiere fasst man nicht direkt an [[lkbm 3.4]]\nVerstecke\n– Unter Töpfen, Platten, Hölzern und Eimern leben etwa Asseln, Steinläufer, Spinnenläufer und Weberknechte [[lkb 127]]\n– Spinnen sind wichtige Räuber, Verstecke bieten Steinhaufen, Reisig, Totholz und Mulch [[lkb 127]]\nSchützen\n– Tiere brauchen Nahrung, Nist- und Rückzugsplätze, fehlt etwas davon, bleiben sie aus [[lkb 126]]\n– Strukturvielfalt, Totholz, Steinhaufen und ein wenig Unordnung helfen dem Artenschutz [[lkb 126–127]]",
+  "lernvoraussetzungen": "Die Kinder kennen häufige Gartentiere vom Sehen, können Beine zählen und lesen kurze Tabellen. In Teams mit Rollen haben sie schon gearbeitet.",
+  "lv": {
+   "vw": [
+    {
+     "t": "eine Vermutung aufschreiben",
+     "kb": "methode",
+     "tz": [
+      1,
+      4
+     ]
+    },
+    {
+     "t": "mit Becherlupe und Pinsel behutsam arbeiten",
+     "kb": "selbst",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "Zahlen in eine Tabelle eintragen und ablesen",
+     "kb": "methode",
+     "tz": [
+      3
+     ]
+    },
+    {
+     "t": "wissen, dass Tiere Nahrung und Verstecke brauchen",
+     "kb": "sach",
+     "tz": [
+      4,
+      5
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Im Garten leben nur die Tiere, die man sofort sieht."
+    },
+    {
+     "t": "Wer nichts findet, hat schlecht gesucht."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Tierkarten und Satzanfänge für Kinder, die Hilfe brauchen",
+     "art": "diff"
+    },
+    {
+     "t": "Planungsauftrag und Methodenvergleich für schnelle Teams",
+     "art": "diff"
+    },
+    {
+     "t": "Die Wörter Methode, Fundort und fair an Beispielen klären",
+     "art": "sprache"
+    },
+    {
+     "t": "Fallen am Vorabend setzen und morgens leeren",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können mit dem Fanggerät des Teams behutsam und nach der Teamkarte Gartentiere sammeln.",
+   "Die Schülerinnen und Schüler können in der Becherlupe richtig gefundene Tiere nach der Beinzahl ordnen.",
+   "Die Schülerinnen und Schüler können in der Vergleichstabelle genau die Funde der vier Methoden vergleichen.",
+   "Die Schülerinnen und Schüler können am Beispiel der eigenen Funde mit einem Weil-Satz begründen, warum man mit einer einzigen Methode Tiere übersieht.",
+   "Die Schülerinnen und Schüler können für den Fundort des Teams umsetzbar einen Schutzvorschlag formulieren."
+  ],
+  "vorher": [
+   {
+    "t": "Allergien gegen Insektenstiche erfragen",
+    "tage": 14
+   },
+   {
+    "t": "Fundplätze im Garten aussuchen und prüfen: Ast, Kraut, Bretter und Töpfe, möglichst bei warmem, trockenem Wetter von Mai bis September",
+    "tage": 7
+   },
+   {
+    "t": "Teamkarten und Tierkarten drucken und schneiden, Gartenplan zeichnen",
+    "tage": 2
+   },
+   {
+    "t": "3 Becher bündig in den Boden eingraben, Laub hineinlegen, ein Brett auf Steinchen als Dach darüber",
+    "tage": 1
+   },
+   {
+    "t": "Becher vor dem Unterricht kontrollieren und abdecken, damit keine Tiere lange warten",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Teamkarten",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Team Kescher: Zügig im Zickzack durchs Kraut, besonders an Blüten. Kescher sofort umschlagen. Tiere in die Becherlupe, nicht anfassen.",
+      "r": "",
+      "bild": "bilder/schulgarten/nuetzlinge/kescher.webp"
+     },
+     {
+      "v": "Team Klopfschirm: Tuch unter den Strauch. Mit dem Stock kurz an einen Ast klopfen, nichts abbrechen. Tiere mit dem Pinsel in die Becherlupe schieben.",
+      "r": "",
+      "bild": "bilder/schulgarten/nuetzlinge/klopfschirm.webp"
+     },
+     {
+      "v": "Team Becherfalle: Becher vom Vorabend hochnehmen und Laub vorsichtig durchsehen. Tiere in die Becherlupe. Becher erst am Ende ausbauen.",
+      "r": "",
+      "bild": "bilder/schulgarten/nuetzlinge/barberfalle.webp"
+     },
+     {
+      "v": "Team Nachschauen: Bretter, Töpfe, Eimer nach der Lehrkraft langsam anheben. Schauen, zählen, sammeln. Alles genau so zurücklegen.",
+      "r": "",
+      "bild": "bilder/schulgarten/nuetzlinge/lupe.webp"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Tierkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 4,
+    "liste": [
+     {
+      "v": "Marienkäfer",
+      "r": "6 Beine",
+      "bild": "bilder/schulgarten/fibel/marienkaefer.webp"
+     },
+     {
+      "v": "Ohrwurm",
+      "r": "6 Beine",
+      "bild": "bilder/schulgarten/fibel/ohrwurm.webp"
+     },
+     {
+      "v": "Spinne",
+      "r": "8 Beine",
+      "bild": "bilder/schulgarten/fibel/spinne.webp"
+     },
+     {
+      "v": "Assel",
+      "r": "viele Beine (14)",
+      "bild": "bilder/schulgarten/fibel/assel.webp"
+     },
+     {
+      "v": "Tausendfüßer",
+      "r": "viele Beine",
+      "bild": "bilder/schulgarten/nuetzlinge/schnurfuesser.webp"
+     },
+     {
+      "v": "Regenwurm",
+      "r": "keine Beine",
+      "bild": "bilder/schulgarten/fibel/regenwurm.webp"
+     },
+     {
+      "v": "Schnecke",
+      "r": "keine Beine",
+      "bild": "bilder/schulgarten/fibel/schnecke.webp"
+     },
+     {
+      "v": "Springschwanz",
+      "r": "6 Beine",
+      "bild": "bilder/schulgarten/fibel/springschwanz.webp"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Wen erwischt welche Methode?\n\n              Kescher  Klopfschirm  Falle  Nachschauen\n6 Beine\n8 Beine\nviele Beine\nkeine Beine\n\nNur ein Team fand: …\nFairer Vergleich: gleicher Ort, gleiche Zeit, gleiche Dauer"
+   },
+   {
+    "id": "k4",
+    "name": "Aussagen zum Prüfen",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 4,
+    "liste": [
+     {
+      "v": "„Im Kescher war keine Assel. Also gibt es im Garten keine Asseln.“",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "„Unter einem Topf waren 5 Asseln. Also leben im ganzen Garten 5.“",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "„Heute fanden wir keine Spinne. Also sind alle Spinnen weg.“",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Stimmt das wirklich?",
+   "min": 7,
+   "soz": [
+    "ga"
+   ],
+   "ort": "Tischgruppen",
+   "methoden": [
+    "Unterrichtsgespräch",
+    "Think-Pair-Share"
+   ],
+   "tz": [
+    3,
+    4
+   ],
+   "lehrer": "Gibt jedem Team die drei Aussagekarten: „Stimmt das? Begründet mit eurem Fang.“\nFragt: „Was müsste man tun, um sicherer zu sein?“",
+   "kinder": "Lesen, streiten kurz und antworten zum Beispiel: „Nein, mit dem Kescher fängt man keine Asseln.“\nSchlagen vor: öfter, an mehr Orten und mit mehreren Methoden suchen.",
+   "medien": [
+    {
+     "typ": "karten",
+     "ref": "k4",
+     "name": "Aussagen zum Prüfen"
+    }
+   ],
+   "kommentar": "Die Kinder lernen, was ein Fang belegt und was nicht. Lohnt sich, wenn die Vorschläge früh hängen, und schärft die Begründung aus der Vergleichsphase."
+  },
+  "dida": {
+   "exemplar": "Die vier Methoden stehen dafür, dass jedes Forschungswerkzeug nur einen Ausschnitt zeigt. Wer am Garten erlebt, dass der Kescher andere Tiere bringt als das Nachschauen, fragt auch bei anderen Untersuchungen: Womit wurde gesucht, und was konnte so nicht gefunden werden?",
+   "gegenwart": "Die Kinder kennen aus dem Garten vor allem Tiere, die man sofort sieht, wie Marienkäfer und Schmetterlinge. Unter Töpfe und Bretter schaut selten jemand. Viele haben schon Ecken aufgeräumt, ohne zu wissen, wer dort lebt.",
+   "zukunft": "Vermuten, sammeln, ordnen und vergleichen in einer Tabelle sind Arbeitsweisen, die in jedem späteren Forschen gebraucht werden. Die Überlegung zum fairen Vergleich bereitet geplante Versuche vor. Der Gartenplan bleibt für spätere Schutzmaßnahmen.",
+   "struktur": "Was man findet, hängt von Lebensort, Lebensweise und Fanggerät ab. Verschwindet ein Versteck, verschwinden seine Bewohner. Aus dem Fund an einem Ort folgt deshalb, was dort erhalten oder ergänzt werden sollte.",
+   "zugang": "Die Frage nach der Zahl der Tierarten ist offen und nicht durch Hinschauen zu beantworten. Jedes Team bekommt ein eigenes Gerät und dadurch ein eigenes Ergebnis. Dass die Ergebnisse auseinandergehen, erzeugt den Gesprächsanlass.",
+   "bildung": "Die Kinder erfahren, dass im Garten viel mehr Lebewesen wohnen, als man sieht, und dass das eigene Aufräumen sie treffen kann. Sie erleben sich als Forschende, deren Befund zu einem Vorschlag für den echten Schulgarten wird.",
+   "reduktion": "Geordnet wird nur nach der Beinzahl, Arten werden nicht bestimmt. Die Zahlen sind kein Maß für die Häufigkeit im Garten, weil Orte und Zeiten verschieden sind. Lichtfalle und Köder bleiben weg, weil sie in den Vormittag nicht passen.",
+   "lernaufgabe": "„Findet heraus, wen ihr mit eurer Methode erwischt, und macht einen Vorschlag, wie dieser Ort für die Tiere erhalten bleibt.“ Die Kinder müssen planvoll suchen, ihre Funde mit anderen vergleichen und daraus eine Folgerung ziehen, die jemand nachfragen kann.",
+   "methodik": "Die Kinder schlagen erst selbst Suchwege vor, dann bekommen sie die Geräte. Vier Teams mit verschiedenen Methoden sind sinnvoller als ein Rundlauf, weil die Zeit zum Fangen reicht und der Vergleich in der Klasse nötig wird. Feste Rollen verhindern Zuschauen und schützen die Tiere.",
+   "diff": "Alle sammeln, zählen Beine, tragen ein und machen einen Vorschlag. Basis: Bildkarten, Zeigen in der Tabelle, Satzanfang. Erweitert: fairen Vergleich planen und den Vorschlag an drei Fragen prüfen. Die Lehrkraft gibt den Planungsauftrag Teams, die ihre Tabelle richtig ausgefüllt haben.",
+   "schwierig": "Kinder wollen Tiere anfassen oder behalten: an den Tierwächter und die Freilassregel erinnern. Ein Team findet nichts: am Fundort gemeinsam fragen, was fehlen könnte, und das Ergebnis eintragen. Die Zahlen werden als Rangliste der Teams gelesen: auf die verschiedenen Orte und Geräte hinweisen.",
+   "momente": "Beim Vermuten sieht man, ob ein Kind Ort und Tier verbindet. An der Tabelle zeigt sich, ob es Unterschiede auf die Methode zurückführt. Beim Vorschlag wird deutlich, ob Nahrung, Versteck oder Winter als Grund genannt werden."
+  }
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Forscherblatt",
+   "s": {
+    "titel": "Wen erwischt welche Methode?",
+    "groesse": 13,
+    "lin": "4",
+    "klasse": "4"
+   },
+   "bs": [
+    {
+     "anw": "Unsere Methode: …  Wir vermuten, dass wir … finden.",
+     "loesung": "Beispiel: Nachschauen. Wir vermuten, dass wir Asseln und Spinnen finden.",
+     "niveau": 0,
+     "z": 1,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Tier",
+       "Beine",
+       "Anzahl",
+       "Fundort"
+      ],
+      [
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       "",
+       ""
+      ]
+     ],
+     "zl": 5,
+     "sp": 4,
+     "kopf": true,
+     "zh": 9,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "zellen": [
+      [
+       "Funde",
+       "Kescher",
+       "Schirm",
+       "Falle",
+       "Nachschauen"
+      ],
+      [
+       "6 Beine",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "8 Beine",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "viele Beine",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "keine Beine",
+       "",
+       "",
+       "",
+       ""
+      ]
+     ],
+     "zl": 5,
+     "sp": 5,
+     "kopf": true,
+     "zh": 9,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": true
+    },
+    {
+     "anw": "Mit nur einer Methode hätten wir … übersehen, weil …",
+     "loesung": "Beispiel: … Asseln übersehen, weil sie unter Töpfen leben und nicht in den Kescher kommen.",
+     "niveau": 2,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Unser Schutzvorschlag: … bleibt, weil …",
+     "loesung": "Beispiel: Die Ecke mit den Töpfen bleibt, weil dort Asseln und Spinnen ein Versteck finden.",
+     "niveau": 0,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Für Forscher: Plant eine zweite, faire Messung. Was bleibt gleich?",
+     "loesung": "Beispiel: gleicher Ort, gleiche Uhrzeit, gleiche Dauer, gleiche Methode. Das Wetter wird notiert.",
+     "niveau": 3,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

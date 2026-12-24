@@ -1,0 +1,681 @@
+{
+ "thema": "sachunterricht/erste-hilfe",
+ "titel": "Bis der Rettungswagen kommt: Was sagst du in den langen Minuten?",
+ "kurz": "Die Kinder sortieren Sätze aus Sicht eines Verletzten, spielen das Warten auf Hilfe und nehmen ein Hörspiel „Ich bleibe bei dir“ auf.",
+ "klasse": "3",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "In einer Notfallsituation eine verletzte Person bis zum Eintreffen der Hilfe angemessen betreuen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "selbst",
+    "sozial"
+   ],
+   "quelle": {
+    "id": "th26-s-6",
+    "t": "in Notfallsituationen angemessen und umsichtig reagieren,"
+   }
+  },
+  "kinderziel": "Heute übe ich, bei einem Verletzten zu bleiben, bis Hilfe da ist.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an Emils Lage",
+     "mass": "mit einem Grund aus Sicht des Verletzten",
+     "inhalt": "hilfreiche von ängstigenden Sätzen",
+     "op": "unterscheiden"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "an den zehn Satzkarten mit „hilft“ oder „hilft nicht“",
+     "erw": "mit einer Umformung eines kränkenden Satzes"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "in der gespielten Unfallszene",
+     "mass": "ruhig und ohne Emil zu bewegen",
+     "inhalt": "das Zudecken und Dabeibleiben",
+     "op": "vormachen"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit zwei Trostsätzen von der Satzkarte oder der Aufgabe als Decke oder Einweiser",
+     "erw": "mit freien Antworten auf schwere Sätze"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "nach dem Spielen",
+     "mass": "nachvollziehbar",
+     "inhalt": "an der Prüfkarte",
+     "op": "begründen",
+     "nach": "warum man eine gestürzte Person möglichst nicht bewegt"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit „damit“ zu einem Haken",
+     "erw": "zu einem schweren Satz, warum die eigene Antwort ehrlich und beruhigend ist"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "beim Anhören der eigenen Aufnahme",
+     "mass": "mit den anderen rücksichtsvoll",
+     "inhalt": "eine Stelle im Hörspiel",
+     "op": "verbessern"
+    },
+    "th": [
+     "sozial",
+     "methode"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "indem das Kind eine Stelle nennt, die zu leise oder zu schnell war",
+     "erw": "indem das Kind eine neue Formulierung vorschlägt und einspricht"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Zwei Minuten sind lang",
+    "min": 12,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Vorlesen",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Liest die Fallgeschichte vor und sagt: „Der Notruf ist schon gemacht. Jetzt heißt es warten.“\nDreht die Sanduhr oder stellt den Timer auf 2 Minuten: „Wir sitzen still und sind Emil.“\nFragt danach: „Wie lang kam es dir vor? Was hättest du gern gehört?“\nSchreibt als Leitfrage an: „Was hilft Emil, solange er wartet?“\nSagt: „Heute nehmt ihr ein Hörspiel auf, das einem Verletzten beim Warten hilft.“",
+    "kinder": "Hören zu und sitzen still, während die Zeit läuft.\nSagen: „Sehr lang.“ „Jemand soll bei mir sein.“ „Ich will wissen, ob Hilfe kommt.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Fallgeschichte"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Die Stille macht das Warten spürbar. Erst wer die Länge erlebt hat, versteht, warum die Hilfe nach dem Anruf weitergeht."
+   },
+   {
+    "phase": "Mit Emils Ohren hören",
+    "min": 14,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Think-Pair-Share",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Gibt jeder Gruppe einen Satz Karten: „Jeder zieht reihum eine Karte, liest sie, als wärst du Tröster, und die anderen hören als Emil.“\nBittet, die Karten auf zwei Haufen zu legen: „Das beruhigt“ und „Das macht Angst oder tut weh“.\nSammelt Streitfälle: „Vielleicht musst du operiert werden. Ist das ehrlich? Hilft es?“\nLeitet ab: Trost ist ruhig, ehrlich und verspricht nichts, was man nicht weiß.\nEntwickelt an der Tafel die Liste „Während wir warten“ bis Punkt 2.",
+    "kinder": "Lesen die Sätze vor, spüren die Wirkung und sortieren.\nBegründen: „Das macht Angst, weil Emil nichts tun kann.“\nFinden eigene Sätze dazu.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Sätze zum Sortieren"
+     },
+     {
+      "typ": "karten",
+      "ref": "k7",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Die Sätze werden nicht nur gelesen, sondern als Verletzter gehört. So entscheidet die Wirkung beim Gegenüber und nicht, ob ein Satz nett klingt.",
+    "auftrag": [
+     "14 Minuten",
+     "Lest und hört die Sätze, sortiert sie und begründet.",
+     "In der Sechsergruppe, reihum",
+     "Karten, die Lehrkraft",
+     "Fertig, wenn alle zehn Karten liegen und jeder Haufen einen Grund hat.",
+     "Die Gruppe nennt einen Streitfall",
+     "Sortieren „Das beruhigt, das macht Angst“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Liest die Karten vor, die zwischen zwei Haufen klar zuzuordnen sind, und sagt „hilft“ oder „hilft nicht“."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Begründet jeden Streitfall und formt einen kränkenden Satz in einen ehrlichen, ruhigen Satz um."
+     }
+    ]
+   },
+   {
+    "phase": "Die Szene erproben",
+    "min": 18,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Rollenspiel",
+     "Vormachen"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Zeigt mit einem Kind vor, was nicht geschieht: am Arm ziehen, aufsetzen. Sagt: „Emil bleibt liegen. Wir bewegen ihn nicht.“\nLegt die Rettungsdecke ohne Ziehen über das Kind, das Gesicht bleibt frei.\nVerteilt Rollenkarten und Material und stellt die Regel auf: „Alles ist gespielt, die Tür ist eure Straße, niemand verlässt den Raum.“\nBesucht jede Gruppe und fragt: „Wer ist jetzt bei Emil?“\nNach 9 Minuten ruft sie zum zweiten Durchgang mit den schweren Sätzen.",
+    "kinder": "Verteilen die Rollen, spielen einen Durchgang mit den Trostsätzen.\nTröster B wartet, bis Emil einen schweren Satz sagt, und antwortet frei.\nDer Prüfer hakt die Prüfkarte ab und gibt einen Tipp.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "je Gruppe 1 Rettungsdecke, 1 Jacke als Kopfunterlage"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Rollenkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Trostsätze"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Schwere Sätze"
+     },
+     {
+      "typ": "karten",
+      "ref": "k6",
+      "name": "Prüfkarte"
+     }
+    ],
+    "kommentar": "Die Kinder üben die Handlungsfolge mit dem Körper, bevor es um die Aufnahme geht. Die Prüfkarte lenkt den Blick auf das Ruhigliegen und das Bleiben.",
+    "auftrag": [
+     "18 Minuten",
+     "Spielt die Szene zweimal und prüft.",
+     "In der Sechsergruppe mit festen Rollen",
+     "Rollenkarten, Prüfkarte, Trostsätze",
+     "Fertig, wenn alle vier Haken gesetzt sind.",
+     "Der Prüfer liest die Haken vor",
+     "Probe „Ich bleibe bei dir“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Tröster A liest zwei Trostsätze von der Satzkarte ab und bleibt knien; Decke und Einweiser handeln ohne Text."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Tröster B reagiert frei auf einen schweren Satz, den Emil zieht, und sagt hinterher, warum er so geantwortet hat."
+     }
+    ]
+   },
+   {
+    "phase": "Aufnehmen, anhören, verbessern",
+    "min": 22,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Präsentation",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     2,
+     4
+    ],
+    "lehrer": "Erklärt die Aufnahme: „Höchstens 2 Minuten. Erst Probe, dann Aufnahme, dann anhören.“\nStellt zwei Gruppen an ruhige Plätze (Flurecke, Fensterseite) und lässt die beiden anderen ihre Verbesserungen planen. Tauscht nach 11 Minuten.\nFragt beim Anhören: „Wo klang der Tröster hektisch? Wo hat jemand Angst gemacht?“\nAchtet darauf, dass jede Gruppe genau eine Stelle verbessert.",
+    "kinder": "Nehmen die Szene auf, hören sie an und wählen eine Stelle.\nDie wartenden Gruppen üben den Text halblaut und hängen ihre Verbesserung an.\nNehmen die Stelle neu auf.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "4 Tablets oder Aufnahmegeräte"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Rollenkarten"
+     }
+    ],
+    "kommentar": "Beim Anhören werden die Kinder zum Zuhörer ihrer eigenen Sprache. Eine einzige Verbesserung ist schaffbar und bleibt im Gedächtnis.",
+    "auftrag": [
+     "22 Minuten",
+     "Nehmt das Hörspiel auf, hört es an und verbessert eine Stelle.",
+     "In der Sechsergruppe, nacheinander aufnehmen",
+     "Tablet, Prüfkarte",
+     "Fertig, wenn die verbesserte Stelle gespeichert ist.",
+     "Prüfer und Lehrkraft hören die Stelle",
+     "Hörspiel „Ich bleibe bei dir“"
+    ],
+    "teile": [
+     {
+      "n": "Gruppe 1 und 2",
+      "t": "Nehmen zuerst auf und hören an, verbessern danach."
+     },
+     {
+      "n": "Gruppe 3 und 4",
+      "t": "Planen die Verbesserung zuerst am Tisch und nehmen nach dem Tausch auf."
+     }
+    ]
+   },
+   {
+    "phase": "Hören und den besten Satz sammeln",
+    "min": 16,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Präsentation",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1,
+     4
+    ],
+    "lehrer": "Spielt jedes Hörspiel einmal ab. Gibt den Zuhörenden den Auftrag: „Seid Emil: Welcher Satz hat euch beruhigt?“\nLässt jede Gruppe ihren besten Trostsatz nennen und schreibt ihn auf ein Plakat.\nFragt: „Was hat man gehört, das man nicht tun soll?“\nErgänzt an der Tafel die Liste „Während wir warten“ um die Punkte 3 bis 5.\nSagt: „Reagiert jemand nicht und atmet normal, ist es anders: Dann holt ihr sofort Erwachsene, die ihn in die stabile Seitenlage bringen.“",
+    "kinder": "Hören mit geschlossenen Augen und nennen Sätze.\nWählen je Gruppe einen Satz und begründen ihn.\nErgänzen die Liste und schreiben in Stichworten ins Heft.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Lautsprecher, Plakat"
+     },
+     {
+      "typ": "karten",
+      "ref": "k7",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Aus vier Aufnahmen wird eine gemeinsame Sammlung. Der kurze Hinweis auf die Seitenlage grenzt ab, ohne sie jetzt zu üben.",
+    "auftrag": [
+     "16 Minuten",
+     "Hört zu, nennt Sätze und vergleicht.",
+     "Ganze Klasse, je Gruppe eine Sprecherin oder ein Sprecher",
+     "Plakat, Tafel",
+     "Fertig, wenn vier Sätze am Plakat stehen.",
+     "Die Klasse stimmt den Sätzen zu",
+     "Auswertung der Hörspiele"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Nennt einen Satz, der beruhigt hat."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Vergleicht zwei Sätze und sagt, welcher ehrlicher ist und warum."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Was nehme ich mit?",
+    "min": 8,
+    "soz": [
+     "kl",
+     "ea"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Exit-Ticket"
+    ],
+    "tz": [
+     1,
+     2,
+     4
+    ],
+    "lehrer": "Kommt auf Emil zurück: „Der Wagen ist noch nicht da. Was ist dein erster Satz?“\nGibt jedem Kind einen Zettel: „Schreibe: Während ich warte, …“\nFragt: „Was war schwer? Was ging leicht?“\nSagt: „Wenn dich etwas noch lange beschäftigt, rede mit einem Menschen, dem du vertraust. Das Kinder- und Jugendtelefon 116 111 ist montags bis samstags von 14 bis 20 Uhr da.“",
+    "kinder": "Nennen den ersten Satz und schreiben einen Zettel mit zwei Dingen, die sie tun.\nBerichten: „Ich hätte am liebsten geholfen, den Arm zu halten, aber das soll man nicht.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "24 Zettel"
+     }
+    ],
+    "kommentar": "Der Zettel zeigt, ob jedes Kind selbst die Handlungen beim Warten benennen kann, nicht nur die Gruppe. Der Hinweis zum Reden schützt Kinder, die ein eigenes Erlebnis mitbringen."
+   }
+  ],
+  "material": "4 Rettungsdecken, 4 Jacken als Unterlage, 4 Tablets oder Aufnahmegeräte mit Lautsprecher\nSanduhr (2 Minuten) oder Timer, Plakat, Stifte, 24 Zettel",
+  "notizen": "Plan B\n– Keine Geräte: Die Szene wird live vorgespielt, die Zuhörenden schließen die Augen.\n– Zeit knapp: Nur zwei Gruppen aufnehmen, die anderen spielen vor.\nErwartetes Ergebnis\n– Liste am Ende: bleiben, ruhig sprechen, nicht bewegen, zudecken, Weg zeigen.\nSicherheit\n– Niemand wird gezogen, gehoben oder umgedreht. Rettungsdecke nie über Gesicht und Kopf.\n– Die Straße wird nur an der Klassentür gespielt.\n– Einverständnis für Tonaufnahmen prüfen, Aufnahmen nach der Stunde löschen.\n– Wer einen Unfall erlebt hat, übernimmt Geräusche oder Prüfen oder darf zuhören.",
+  "sachanalyse": "Betreuen bis zur Hilfe\n– Verletzte Kinder werden angesprochen und getröstet [[dguveh 19–20]]\n– Zur Hilfe gehört, Verletzte zu beruhigen, zuzudecken und ständig bei ihnen zu sein [[dguveh 89–90]]\n– Bei Verdacht auf einen Knochenbruch nach einem Sturz soll die Person möglichst nicht bewegt werden und der Notruf 112 folgen [[dguveh 89–90]]\nDer Notruf im Hintergrund\n– Die Leitstelle fragt nach Ort, Ereignis, Zahl der Verletzten und Art der Verletzungen [[dguveh 8]]\n– Wer anruft, wartet auf Rückfragen und legt erst auf, wenn die Leitstelle das Gespräch beendet [[dguveh 8]]\n– Die 112 ist europaweit gültig [[dguveh 8]]\nAbgrenzung\n– Wer nicht reagiert, aber normal atmet, gehört in die stabile Seitenlage, mit Notruf, Zudecken und Beobachten der Atmung [[dguveh 31–35]]\n– So bleibt der Mund offen und Flüssigkeit kann abfließen [[dguveh 31–35]]\nWenn die Sorge bleibt\n– Die 116 111 ist das anonyme und kostenlose Kinder- und Jugendtelefon [[ngk]]",
+  "lernvoraussetzungen": "Die Kinder kennen die 112 und wissen, dass man bei einem Unfall Erwachsene holt. Sie können kurze Rollenkarten lesen und in einer Gruppe Aufgaben verteilen. Ein Aufnahmegerät haben sie mindestens einmal bedient.",
+  "lv": {
+   "vw": [
+    {
+     "t": "die Notrufnummer 112 und die Aufgabe der Leitstelle kennen",
+     "kb": "sach",
+     "tz": [
+      1,
+      3
+     ]
+    },
+    {
+     "t": "eine Rolle übernehmen und bis zum Ende halten",
+     "kb": "selbst",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "kurze Texte vorlesen und in eine Sprechweise bringen",
+     "kb": "methode",
+     "tz": [
+      1,
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Nach dem Notruf ist alles getan, man kann wieder spielen."
+    },
+    {
+     "t": "Wer gestürzt ist, soll schnell aufstehen, damit es nicht mehr weh tut."
+    },
+    {
+     "t": "Trösten heißt sagen, dass gar nichts passiert ist."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Satzkarten für Tröster A und Rollen ohne Text",
+     "art": "diff"
+    },
+    {
+     "t": "Schwere Sätze und freies Antworten für sichere Sprecher",
+     "art": "diff"
+    },
+    {
+     "t": "Sprechen üben: ruhig, langsam, kurze Sätze",
+     "art": "sprache"
+    },
+    {
+     "t": "Zwei ruhige Aufnahmeplätze vorbereiten",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Einverständnis der Eltern für Tonaufnahmen klären",
+    "tage": 10
+   },
+   {
+    "t": "4 Rettungsdecken besorgen und 4 Geräte laden, Aufnahme-App ausprobieren",
+    "tage": 3
+   },
+   {
+    "t": "Karten drucken und schneiden",
+    "tage": 1
+   },
+   {
+    "t": "Zwei Aufnahmeplätze (Flurecke, Fensterseite) absprechen",
+    "tage": 1
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Fallgeschichte zum Vorlesen",
+    "art": "text",
+    "text": "Emil ist in der Hofpause vom Klettergerüst gestürzt. Er liegt auf der Seite und hält seinen Arm. „Au, mein Arm tut so weh!“\nFrau Kaya, die Aufsicht, ruft die 112. Sie bleibt am Telefon, denn die Leitstelle fragt noch nach.\nDu bist Lina oder Ben. Frau Kaya sagt zu dir: „Bleib bei Emil. Der Rettungswagen ist unterwegs.“\nDer Wagen braucht ein paar Minuten. Was tust du und was sagst du?"
+   },
+   {
+    "id": "k2",
+    "name": "Sätze zum Sortieren",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 4,
+    "liste": [
+     {
+      "v": "Ich bin bei dir.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Die Helfer sind unterwegs.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Du darfst liegen bleiben.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Ich decke dich zu.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Erzähl mir von deinem Lieblingstier.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Das sieht ja schlimm aus!",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Steh doch auf, so schlimm ist es nicht.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Du bist selbst schuld.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Vielleicht musst du operiert werden.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Ich gehe jetzt spielen.",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Rollenkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 4,
+    "liste": [
+     {
+      "v": "Tröster A: Du beginnst. Knie neben Emil und sprich ruhig.",
+      "r": "",
+      "bild": "zeichen:sprechen"
+     },
+     {
+      "v": "Tröster B: Du übernimmst, wenn Emil einen schweren Satz sagt.",
+      "r": "",
+      "bild": "zeichen:hoeren"
+     },
+     {
+      "v": "Emil: Du liegst still. Du bewegst den Arm nicht.",
+      "r": "",
+      "bild": "zeichen:fuehlen"
+     },
+     {
+      "v": "Decke: Du holst die Rettungsdecke und deckst Emil zu. Das Gesicht bleibt frei.",
+      "r": "",
+      "bild": "zeichen:holen"
+     },
+     {
+      "v": "Einweiser: Du stehst an der Tür, als wäre sie die Straße. Du winkst und zeigst den Weg.",
+      "r": "",
+      "bild": "zeichen:pfeil"
+     },
+     {
+      "v": "Geräusche und Prüfer: Du machst leise Sirene und Pausenlärm und prüfst mit der Prüfkarte.",
+      "r": "",
+      "bild": "zeichen:lupe"
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Trostsätze für Tröster A",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "basis",
+    "saetze": 4,
+    "liste": [
+     {
+      "v": "Ich bin bei dir. Ich gehe nicht weg.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Die Helfer sind unterwegs. Du darfst liegen bleiben.",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k5",
+    "name": "Schwere Sätze für Emil",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "erw",
+    "saetze": 4,
+    "liste": [
+     {
+      "v": "Ich will aufstehen!",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Wo ist meine Mama?",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Mir ist so kalt.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Ist mein Arm kaputt?",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Geh nicht weg!",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Warum dauert das so lange?",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k6",
+    "name": "Prüfkarte",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 4,
+    "liste": [
+     {
+      "v": "Haken, wenn es stimmt:\n□ Niemand zieht am Arm.\n□ Emil bleibt liegen.\n□ Zugedeckt, Gesicht frei.\n□ Jemand bleibt bei ihm.",
+      "r": "",
+      "bild": "zeichen:lupe"
+     }
+    ]
+   },
+   {
+    "id": "k7",
+    "name": "Tafelbild und erwartete Antworten",
+    "art": "text",
+    "text": "Während wir warten\n1. Bei ihm bleiben.\n2. Ruhig sprechen.\n3. Nicht bewegen, nicht am Arm ziehen.\n4. Zudecken, Gesicht frei.\n5. Den Helfern den Weg zeigen (eine zweite Person).\n\nSortieren: Helfen: „Ich bin bei dir.“ / „Die Helfer sind unterwegs.“ / „Du darfst liegen bleiben.“ / „Ich decke dich zu.“ / „Erzähl mir von deinem Lieblingstier.“\nAngst machen oder kränken: die übrigen fünf.\n\nMögliche Antworten auf schwere Sätze:\n„Ich will aufstehen!“ Antwort: „Bleib bitte liegen, damit dein Arm ruhig ist. Ich bleibe neben dir.“\n„Wo ist meine Mama?“ Antwort: „Ich sage Frau Kaya, dass du nach ihr fragst.“\n„Ist mein Arm kaputt?“ Antwort: „Das weiß ich nicht. Die Helfer schauen nach.“"
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Der Satz im Alltag",
+   "min": 7,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Rollenspiel"
+   ],
+   "tz": [
+    1,
+    2
+   ],
+   "lehrer": "Gibt drei Lagen vor: „Deine Oma ist im Flur ausgerutscht.“ „Ein Kind weint mit aufgeschlagenem Knie.“ „Jemandem ist schlecht und er sitzt auf dem Boden.“\nLässt die Paare je einen ersten Satz und eine Handlung finden. Fragt: „Wen holst du zuerst?“",
+   "kinder": "Spielen zu zweit: eine Person in Not, eine tröstet. Sagen den Satz und nennen, wen sie holen.",
+   "medien": [],
+   "kommentar": "Die Kinder übertragen die Handlung auf Lagen ohne Klettergerüst. Lohnt sich, wenn die Aufnahmen früh fertig sind."
+  },
+  "dida": {
+   "gegenwart": "Drittklässler erleben Stürze auf dem Schulhof und beim Sport und merken, dass Umstehende oft schauen oder alle durcheinanderreden. Viele wissen, dass man Hilfe ruft, aber nicht, was man danach tun soll.",
+   "zukunft": "Zudecken, Beruhigen und Bleiben gehören zu jeder späteren Ersten Hilfe, auch zur Seitenlage und zum Verkehrsunfall. Wer als Kind erlebt, dass Zuwendung eine Hilfe ist, traut sich später eher, sich einer Person in Not zu nähern.",
+   "struktur": "Zwischen Notruf und Rettungswagen liegt eine Zeit, in der zwei Dinge zählen: Der Körper soll geschützt bleiben und der Mensch soll sich nicht allein fühlen. Beides bedingt sich: Wer Angst hat, bewegt sich eher, und wer ruhig angesprochen wird, bleibt liegen.",
+   "exemplar": "Der Armsturz steht für alle Verletzungen, bei denen Kinder nichts behandeln und trotzdem helfen können. Die Frage nach dem richtigen Satz lässt sich auf den Sturz von Erwachsenen, auf Übelkeit und auf Kummer übertragen.",
+   "zugang": "Zwei Minuten stilles Warten lassen die Kinder die Sache erfahren, bevor sie etwas darüber sagen. Aus Emils Sicht wird die Frage dringlich, welche Worte gut tun. Das Hörspiel gibt dem Üben ein Ziel, das man anhören kann.",
+   "bildung": "Die Kinder erfahren, dass Sprache in einer Notlage handelt: Ein Satz kann Angst größer oder kleiner machen. Sie erleben sich als jemand, der Verantwortung für einen anderen übernimmt und dabei die eigene Grenze kennt, denn behandeln müssen sie nicht.",
+   "reduktion": "Ausgewählt ist das Betreuen während des Wartens bei einem Sturz mit verletztem Arm. Anruf, Wundversorgung und Seitenlage bleiben außen vor oder werden nur als Grenze genannt. Die Regel „nicht bewegen“ wird vereinfacht: Im echten Notfall entscheiden Erwachsene, ob jemand aus einer Gefahr geholt werden muss.",
+   "lernaufgabe": "„Nehmt ein Hörspiel auf, das Emil beim Warten hilft. Ein Zuhörer soll danach ruhiger sein als vorher.“ Die Aufgabe verlangt, über die Wirkung beim anderen nachzudenken. Gelungen ist sie erst, wenn die Gruppe selbst hört, was noch Angst macht.",
+   "methodik": "Zuerst wird gefühlt, dann werden Sätze geprüft, erst dann wird gespielt und aufgenommen. Ein Plakat mit Regeln vorneweg hätte das Sortieren vorweggenommen. Die Aufnahme zwingt zum Zuhören, was beim bloßen Spielen untergeht. Die sechs Rollen halten auch die zurückhaltenden Kinder in Bewegung.",
+   "diff": "Alle sortieren, spielen, hören und schreiben den Zettel. Basis hat Satzkarten oder eine Rolle mit klarer Handlung wie Decke und Einweiser, Erweitert die schweren Sätze und das freie Antworten. Die Lehrkraft wählt nach dem ersten Durchgang, wer Tröster B wird.",
+   "schwierig": "Ein Kind lacht beim Spielen: an Emils Sicht erinnern und das Kind kurz tauschen lassen. Ein Tröster verspricht „Alles wird gut“: fragen, ob er das wissen kann, und nach einem ehrlichen Satz suchen. Jemand will Emil aufhelfen: die Prüfkarte zeigen und „Er bleibt liegen“ wiederholen.",
+   "momente": "Beim Sortieren: Argumentiert das Kind mit der Wirkung auf Emil oder mit Höflichkeit? Beim Spielen: Bleibt jemand bei ihm, wenn die Decke geholt wird? Beim Anhören: Findet die Gruppe selbst die Stelle, die noch hektisch klingt? Der Zettel am Ende zeigt, was jedes Kind allein behält."
+  },
+  "ziele": [
+   "Der Schüler kann an Emils Lage mit einem Grund aus Sicht des Verletzten hilfreiche von ängstigenden Sätzen unterscheiden.",
+   "Der Schüler kann in der gespielten Unfallszene ruhig und ohne Emil zu bewegen das Zudecken und Dabeibleiben vormachen.",
+   "Der Schüler kann nach dem Spielen nachvollziehbar an der Prüfkarte begründen, warum man eine gestürzte Person möglichst nicht bewegt.",
+   "Der Schüler kann beim Anhören der eigenen Aufnahme mit den anderen rücksichtsvoll eine Stelle im Hörspiel verbessern."
+  ]
+ },
+ "blaetter": []
+}

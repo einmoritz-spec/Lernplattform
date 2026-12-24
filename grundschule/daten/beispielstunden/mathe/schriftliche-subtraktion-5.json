@@ -1,0 +1,768 @@
+{
+ "thema": "mathe/schriftliche-subtraktion",
+ "titel": "Oma rechnet anders: Drei Wege, ein Ergebnis",
+ "kurz": "Die Kinder werden Experten für Tauschen, Auffüllen oder Erweitern, vergleichen die Wege und schreiben einen Elternbrief.",
+ "klasse": "4",
+ "dauer": 90,
+ "funktion": "Wiederholung",
+ "plan": {
+  "grobziel": "Verschiedene Verfahren der schriftlichen Subtraktion beschreiben, vergleichen und begründen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "leitidee": "Zahl und Operation",
+   "quelle": {
+    "id": "th26-m-3",
+    "t": "verschiedene Rechenwege beschreiben, vergleichen und bewerten"
+   }
+  },
+  "amk": [
+   "Mathematisch kommunizieren",
+   "Mathematisch argumentieren"
+  ],
+  "kinderziel": "Heute finde ich heraus, warum verschiedene Minuswege zum selben Ergebnis führen, und erkläre es meiner Familie.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit dem Expertenblatt",
+     "mass": "richtig",
+     "inhalt": "Minusaufgaben mit einem Verfahren",
+     "op": "berechnen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "pk": [
+     "Mit mathematischen Objekten und Werkzeugen arbeiten"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit der Sprechweise neben sich",
+     "erw": "auch mit einer Null in der oberen Zahl"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "in der Stammgruppe",
+     "mass": "in nachvollziehbaren Schritten",
+     "inhalt": "das eigene Verfahren an 5 204 − 1 876",
+     "op": "erklären"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mathematisch kommunizieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit dem Expertenblatt",
+     "erw": "und auf Rückfragen am Material"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "beim Vergleich der drei Rechnungen",
+     "mass": "genau",
+     "inhalt": "Gleiches und Verschiedenes beim Übertrag",
+     "op": "markieren"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mathematisch darstellen"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit zwei Farben an zwei Stellen",
+     "erw": "für alle Stellen und mit einem Satz dazu"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "im Elternbrief",
+     "mass": "an einem Zahlenbeispiel",
+     "inhalt": "",
+     "op": "begründen",
+     "nach": "warum verschiedene Rechenwege zum selben Ergebnis führen"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "III",
+    "pk": [
+     "Mathematisch argumentieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit dem Brief-Gerüst",
+     "erw": "mit der Erklärung, warum gleiches Vergrößern den Unterschied nicht ändert"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: So rechnet man bei uns",
+    "min": 12,
+    "soz": [
+     "kl",
+     "pa"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Präsentation",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Hängt die mitgebrachten Rechnungen zu 761 − 283 auf, ohne Namen.\nWartet, dann: „Alle kommen auf 478. Was fällt euch an den kleinen Zahlen auf?“\nHängt, falls ein Weg fehlt, die vorbereitete Rechnung dazu.\nFragt: „Ist einer der Wege falsch? Vermutet erst.“\nKündigt an: „Heute werdet ihr Fachleute für je einen Weg und schreibt euren Familien.“",
+    "kinder": "Betrachten die Rechnungen und flüstern zu zweit.\nNennen Unterschiede: „Hier ist eine Zahl durchgestrichen“, „Da steht unten eine kleine 1“, „Dort oben eine 1 an der Ziffer“.\nVermuten: „Alle richtig, nur anders gemerkt.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Drei Musterrechnungen"
+     },
+     {
+      "typ": "frei",
+      "name": "mitgebrachte Rechnungen der Familien"
+     }
+    ],
+    "kommentar": "Die Kinder sehen, dass Erwachsene verschieden rechnen. Das macht den Vergleich zu einer echten Frage."
+   },
+   {
+    "phase": "Expertengruppen",
+    "min": 22,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Gruppenpuzzle",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Teilt sechs Vierergruppen ein, je zwei für A, B und C.\nGibt Blatt und Material aus: „Erst die Sprechweise laut lesen, dann selbst rechnen. Jede Person muss es allein erklären können.“\nGeht herum und lässt jedes Kind einen Schritt vorsprechen: „Was tust du, wenn es nicht geht?“",
+    "kinder": "Lesen die Sprechweise reihum laut.\nRechnen die Aufgaben und vergleichen die Ergebnisse (474 und 367).\nProbieren die Frage am Material oder Rechenstrich aus und schreiben die Antwort auf.\nÜben in der Gruppe das Erklären.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b3"
+     },
+     {
+      "typ": "frei",
+      "name": "je Gruppe Zehner-System-Material, für B auch Papierstreifen für Rechenstriche"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Jedes Verfahren wird so tief erarbeitet, dass es weitergegeben werden kann. Das Material gibt auch den Experten für das Erweitern eine Begründung.",
+    "auftrag": [
+     "22 Minuten",
+     "Werde Experte für dein Verfahren.",
+     "Vierergruppe mit demselben Blatt",
+     "Sprechweise, Material, Lehrkraft",
+     "Fertig, wenn jede Person 652 − 178 laut vorrechnen kann.",
+     "Ergebnisse 474 und 367 vergleichen",
+     "Expertenblatt A, B oder C"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Arbeiten in einer Gruppe zu dem Verfahren, das die Klasse bisher nutzt, mit der Sprechweise neben sich."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Arbeiten in Gruppe C (Erweitern) und begründen mit 94 − 48, warum der Unterschied gleich bleibt."
+     }
+    ]
+   },
+   {
+    "phase": "Bewegungspause: Gleicher Abstand",
+    "min": 4,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Bewegungspause"
+    ],
+    "tz": [],
+    "lehrer": "Stellt zwei Kinder im Abstand von drei großen Schritten auf und sagt: „Beide gehen zwei Schritte nach rechts. Wie weit seid ihr jetzt auseinander?“",
+    "kinder": "Probieren zu zweit und rufen: „Immer noch drei Schritte.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "freie Fläche"
+     }
+    ],
+    "kommentar": "Der gleiche Abstand nach gemeinsamem Gehen ist die Körpererfahrung zum Erweitern."
+   },
+   {
+    "phase": "Stammgruppen: Drei Wege, eine Aufgabe",
+    "min": 22,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Gruppenpuzzle",
+     "Mathekonferenz"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Bildet acht Dreiergruppen aus je einem Kind A, B und C und schreibt 5 204 − 1 876 an.\nSagt: „Alle rechnen erst für sich auf eigene Art. Dann erklärt jedes reihum. Die anderen fragen nach.“\nFragt: „Wo merkt sich jeder Weg den Übertrag? Was ist gleich?“",
+    "kinder": "Rechnen 5 204 − 1 876 und erhalten 3 328, mit Zeit auch 7 000 − 2 456 = 4 544.\nErklären ihren Weg in der Reihenfolge A, B, C.\nMarkieren auf ihren Karoblättern Gleiches grün und Verschiedenes orange.\nHalten fest: „Alle rechnen Stelle für Stelle von rechts, nur der Übertrag wird anders behandelt.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Vergleichsauftrag"
+     },
+     {
+      "typ": "frei",
+      "name": "Karopapier, grüne und orange Stifte"
+     }
+    ],
+    "kommentar": "Die Aufgabe mit der Null verlangt von jedem Weg, seine Eigenart zu zeigen. Die Farben lenken den Blick auf den Übertrag.",
+    "auftrag": [
+     "22 Minuten",
+     "Erkläre deinen Weg und vergleicht alle drei.",
+     "Dreiergruppe mit A, B und C",
+     "Eigenes Expertenblatt",
+     "Fertig, wenn Gleiches und Verschiedenes markiert ist.",
+     "Alle kommen auf 3 328, Probe mit Plus",
+     "Vergleichsauftrag"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Rechnen mit dem eigenen Verfahren, das Expertenblatt liegt offen daneben."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Erklären zusätzlich am Material, warum beim Erweitern beide Zahlen wachsen und das Ergebnis bleibt."
+     }
+    ]
+   },
+   {
+    "phase": "Elternbrief: So rechnen wir",
+    "min": 20,
+    "soz": [
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Schreiben"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Schreibt den Anfang an: „Liebe Familie, so rechnen wir, und deshalb stimmt auch euer Weg.“\nNennt die drei Teile: mein Weg mit Beispiel, der andere Weg, warum beide stimmen.\nLiest mit und fragt: „Woran sieht eure Familie, dass der Übertrag stimmt?“",
+    "kinder": "Schreiben den Brief mit einem selbst gewählten Beispiel.\nRechnen ihr Beispiel mit der Probe nach: Ergebnis plus untere Zahl ergibt die obere.\nLesen den Brief einem Nachbarkind vor und verbessern eine Stelle.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Brief-Gerüst"
+     },
+     {
+      "typ": "frei",
+      "name": "Briefpapier, Expertenblätter"
+     }
+    ],
+    "kommentar": "Der Brief verlangt, das eigene Verfahren so zu erklären, dass Erwachsene folgen können. Er begründet auch, warum andere Wege stimmen.",
+    "auftrag": [
+     "20 Minuten",
+     "Schreibe deiner Familie, wie du rechnest und warum beides stimmt.",
+     "Allein, am Ende einem Nachbarkind vorlesen",
+     "Brief-Gerüst, Expertenblatt",
+     "Fertig, wenn Beispiel, Vergleich und Begründung dastehen.",
+     "Probe mit der Plusaufgabe",
+     "Elternbrief"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Füllen das Brief-Gerüst aus und erklären den eigenen Weg an 652 − 178."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Schreiben frei und begründen mit einem eigenen Zahlenbeispiel, warum gleiches Vergrößern beider Zahlen den Unterschied nicht ändert."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Welcher Weg ist richtig?",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Präsentation",
+     "Zielscheibe"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Lässt zwei Kinder ihre Begründung aus dem Brief vorlesen.\nFragt: „Muss eure Familie anders rechnen als ihr?“ und „Welche Frage bleibt?“\nLässt auf der Zielscheibe kleben: „Ich kann meinen Weg erklären.“",
+    "kinder": "Lesen vor und ergänzen.\nAntworten: „Nein. Jeder Weg kommt auf dasselbe, wenn man ihn richtig macht.“\nKleben ihren Punkt auf die Zielscheibe.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Zielscheibe auf Plakat, 24 Klebepunkte"
+     }
+    ],
+    "kommentar": "Die Familienwege werden gewürdigt statt ersetzt. Die Zielscheibe zeigt, wer beim Erklären noch Hilfe braucht."
+   }
+  ],
+  "material": "Je Expertengruppe (6): Zehner-System-Material, für die B-Gruppen Papierstreifen für Rechenstriche\nJe Kind: Karopapier, 1 Briefbogen, grüner und oranger Stift\nLehrkraft: 1 Plakat mit Zielscheibe, 24 Klebepunkte, Timer",
+  "notizen": "Plan B\n– Keine Familienrechnung da: die drei Musterrechnungen reichen. Niemand muss sagen, wer zu Hause hilft.\n– Zeit knapp: den Brief nur beginnen und als Hausaufgabe beenden.\nErwartete Ergebnisse\n– 652 − 178 = 474, 934 − 567 = 367, 903 − 456 = 447.\n– 5 204 − 1 876 = 3 328, 7 000 − 2 456 = 4 544.\nOrganisation\n– Kein Kind wechselt heute sein Verfahren.\n– Je zwei Gruppen A, B und C, danach acht Dreiergruppen aus A, B und C.",
+  "sachanalyse": "Die Verfahren\n– Sie unterscheiden sich in der Art, die Differenz zu bestimmen, und darin, wie der Übertrag behandelt wird [[pkbbi2 3]]\n– Welche Technik eingeführt wird, entscheidet die Lehrperson [[pkbmsk7b 144]]\n– Beim Entbündeln bleibt, anders als beim Erweitern, die Aufgabe selbst gleich [[pkbbi2 4]]\n– Beim Erweitern werden beide Zahlen verändert, etwa 94 − 48 zu 104 − 58, mit demselben Ergebnis [[pkbeentb 1]]\nVerstehen\n– Hinter dem Erweitern steht die Konstanz der Differenz [[pkbeentb 2]]\n– Es kann ausgeführt werden, ohne dass klar ist, woher die kleine Eins unten kommt [[pkbeentb 2]]\n– Jedes Kind sollte eine Übertragstechnik beherrschen [[pkbmsk7b 145]]\nElternhaus\n– Ein Elternbrief bittet, dem Kind nicht das eigene Verfahren beizubringen, und erklärt das Verfahren der Schule [[pkbpsub 1]]",
+  "lernvoraussetzungen": "Die Kinder beherrschen ein Verfahren der schriftlichen Subtraktion, lesen Zahlen mit Stellenwerten sicher und haben schon in Gruppen Rollen übernommen.",
+  "lv": {
+   "vw": [
+    {
+     "t": "ein Verfahren der schriftlichen Subtraktion ausführen",
+     "kb": "sach",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "einen Rechenschritt in einem Satz erklären",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "anderen beim Erklären zuhören und nachfragen",
+     "kb": "selbst",
+     "tz": [
+      2,
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Nur der gewohnte Weg ist richtig."
+    },
+    {
+     "t": "Die kleine Eins ist eine Regel, für die es keinen Grund gibt."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Expertenblatt zum gewohnten Verfahren für Kinder, die mehr Sicherheit brauchen",
+     "art": "diff"
+    },
+    {
+     "t": "Erweitern mit Begründung für starke Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "„Tauschen“, „Auffüllen“, „Erweitern“ als Wortkarten an der Tafel",
+     "art": "sprache"
+    },
+    {
+     "t": "Gruppeneinteilung für beide Runden vorher festlegen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Kinder bitten, sich zu Hause von einer erwachsenen Person zeigen zu lassen, wie sie 761 − 283 rechnet (freiwillig)",
+    "tage": 7
+   },
+   {
+    "t": "Expertenblätter je 8-mal kopieren und drei Musterrechnungen groß abschreiben",
+    "tage": 1
+   },
+   {
+    "t": "Zwei Gruppeneinteilungen notieren (6 Expertengruppen, 8 Stammgruppen)",
+    "tage": 1
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Drei Musterrechnungen",
+    "art": "text",
+    "text": "761 − 283 = 478, dreimal groß untereinander an die Tafel\n\nA Tauschen: 7 durchstreichen, 6 darüber; 6 durchstreichen, 15 darüber; 1 durchstreichen, 11 darüber\n\nB Auffüllen: kleine Übertrags-Eins an der Zehner- und an der Hunderterstelle der unteren Zahl\n\nC Erweitern: kleine 10 oben an Einer und Zehner, kleine 1 unten an Zehner und Hunderter"
+   },
+   {
+    "id": "k2",
+    "name": "Vergleichsauftrag",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 8,
+    "liste": [
+     {
+      "v": "5 204 − 1 876\n1. Jeder rechnet auf seine Art.\n2. A, B, C erklären reihum.\n3. Grün: gleich. Orange: verschieden.\nDann: 7 000 − 2 456",
+      "r": "",
+      "bild": "zeichen:gruppe"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Brief-Gerüst",
+    "art": "text",
+    "text": "Liebe Familie,\nso rechnen wir, und deshalb stimmt auch euer Weg.\nMein Weg heißt … Zum Beispiel: … − … = …\nBeim Übertrag mache ich …\nEin anderer Weg ist … Dort …\nBeide stimmen, weil …\nViele Grüße"
+   }
+  ],
+  "ziele": [
+   "Der Schüler kann mit dem Expertenblatt richtig Minusaufgaben mit einem Verfahren berechnen.",
+   "Der Schüler kann in der Stammgruppe in nachvollziehbaren Schritten das eigene Verfahren an 5 204 − 1 876 erklären.",
+   "Der Schüler kann beim Vergleich der drei Rechnungen genau Gleiches und Verschiedenes beim Übertrag markieren.",
+   "Der Schüler kann im Elternbrief an einem Zahlenbeispiel begründen, warum verschiedene Rechenwege zum selben Ergebnis führen."
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Welcher Übertrag fehlt?",
+   "min": 8,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Think-Pair-Share"
+   ],
+   "tz": [
+    3,
+    4
+   ],
+   "lehrer": "Schreibt 5 204 − 1 876 = 4 438 untereinander an: „So hat ein ausgedachtes Kind gerechnet. Überschlagt, findet den Fehler und sagt, wie er in eurem Verfahren aussähe.“",
+   "kinder": "Überschlagen 5 200 − 1 900 = 3 300 und merken, dass 4 438 viel zu groß ist.\nFinden: An keiner Stelle wurde der Übertrag berücksichtigt.\nZeigen, was beim Tauschen durchgestrichen oder beim Auffüllen und Erweitern unten als kleine 1 stehen müsste.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "Tafel mit der Fehlerrechnung"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn die Briefe früh fertig sind. Derselbe Fehler sieht in jedem Verfahren anders aus, das prüft, ob die Kinder die Überträge wirklich vergleichen können."
+  },
+  "dida": {
+   "exemplar": "Drei Verfahren für dieselbe Aufgabe zeigen, was ein schriftliches Verfahren überhaupt ist: eine vereinbarte Art, Stelle für Stelle zu rechnen und den Übertrag festzuhalten. Die Beziehung zwischen Vereinbarung und Begründung gilt für jeden Rechenalgorithmus.",
+   "gegenwart": "Viertklässler erleben oft, dass Eltern, Großeltern oder neu zugezogene Kinder anders untereinander rechnen. Dann steht schnell die Frage im Raum, wer es falsch macht. Die Stunde nimmt diese Erfahrung auf.",
+   "zukunft": "In den weiterführenden Schulen treffen Kinder aus verschiedenen Grundschulen mit verschiedenen Verfahren zusammen. Das gleichsinnige Verändern wird später bei Termen und beim Rechnen mit Kommazahlen wieder wichtig.",
+   "struktur": "Alle drei Wege rechnen von rechts und Stelle für Stelle. Tauschen verändert nur die Bündelung der oberen Zahl, Auffüllen deutet die Aufgabe als Ergänzung, Erweitern vergrößert beide Zahlen gleich. Jedes Mal bleibt der Unterschied erhalten.",
+   "zugang": "Die Rechnungen aus den Familien hängen nebeneinander, mit demselben Ergebnis und verschiedenen Zeichen. Der Widerspruch „anders geschrieben, trotzdem richtig“ verlangt eine Erklärung. Die Kinder wissen, für wen sie erklären, nämlich für ihre Familie.",
+   "reduktion": "Verglichen werden drei verbreitete Verfahren an Aufgaben mit zwei Zahlen. Das Auffüllen und das Erweitern stehen jeweils nur in einer Sprechweise da. Kein Kind muss ein zweites Verfahren beherrschen, ein Verfahren sicher zu können bleibt das Ziel.",
+   "methodik": "Im Gruppenpuzzle muss jedes Kind erklären, ein Vortrag der Lehrkraft zu drei Verfahren ginge an den meisten vorbei. Erst die Expertenphase sichert, dass in der Stammgruppe niemand mit leeren Händen kommt. Geschrieben wird am Ende, wenn der Vergleich gelaufen ist.",
+   "diff": "Alle rechnen, erklären, vergleichen und schreiben den Brief. Basis bleibt beim gewohnten Verfahren und nutzt Sprechweise und Brief-Gerüst. Erweitert übernimmt das Erweitern und begründet die gleiche Differenz. Die Lehrkraft setzt nach dem letzten Fehlerbild ein, wer welches Blatt bekommt.",
+   "schwierig": "Kinder mischen in der Stammgruppe zwei Verfahren: jedes rechnet zuerst still und zeigt dann nur seine Kästchen. Die Null in 5 204 stockt beim Tauschen: am Material zwei Mal nacheinander tauschen. Ein Kind hält den fremden Weg für falsch: mit der Plusaufgabe prüfen lassen."
+  }
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Expertenblatt A: Tauschen (Entbündeln)",
+   "s": {
+    "titel": "Experten A: Tauschen",
+    "groesse": 13,
+    "lin": "4",
+    "klasse": "4"
+   },
+   "bs": [
+    {
+     "titel": "So spreche ich bei 761 − 283",
+     "text": "Einer: 1 minus 3 geht nicht. Ich tausche 1 Zehner in 10 Einer. 11 minus 3 gleich 8.\nZehner: 5 minus 8 geht nicht. Ich tausche 1 Hunderter in 10 Zehner. 15 minus 8 gleich 7.\nHunderter: 6 minus 2 gleich 4. Ergebnis: 478.",
+     "stil": "merk",
+     "align": "links",
+     "typ": "kasten"
+    },
+    {
+     "zellen": [
+      [
+       "Stelle",
+       "H",
+       "Z",
+       "E",
+       "",
+       "H",
+       "Z",
+       "E"
+      ],
+      [
+       "neu oben",
+       "[5]",
+       "[14]",
+       "[12]",
+       "",
+       "[8]",
+       "[12]",
+       "[14]"
+      ],
+      [
+       "oben",
+       "6",
+       "5",
+       "2",
+       "",
+       "9",
+       "3",
+       "4"
+      ],
+      [
+       "minus",
+       "1",
+       "7",
+       "8",
+       "",
+       "5",
+       "6",
+       "7"
+      ],
+      [
+       "Ergebnis",
+       "[4]",
+       "[7]",
+       "[4]",
+       "",
+       "[3]",
+       "[6]",
+       "[7]"
+      ]
+     ],
+     "zl": 5,
+     "sp": 8,
+     "kopf": true,
+     "zh": 8,
+     "align": "mitte",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "anw": "Rechne 652 − 178. Streiche oben durch und schreibe die neuen Zahlen darüber. Ebenso 934 − 567."
+    },
+    {
+     "anw": "Lege 652 − 178 mit Material. Warum ist die Aufgabe nach dem Tauschen noch dieselbe?",
+     "loesung": "Ich tausche nur um. 1 Zehner sind 10 Einer. Die obere Zahl bleibt gleich groß.",
+     "niveau": 0,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Für Schnelle: Rechne 903 − 456 und erkläre die Stelle mit der 0.",
+     "loesung": "447. Bei den Zehnern liegt nichts: erst 1 Hunderter in 10 Zehner tauschen, dann 1 Zehner in 10 Einer.",
+     "niveau": 3,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "name": "Expertenblatt B: Auffüllen",
+   "s": {
+    "titel": "Experten B: Auffüllen",
+    "groesse": 13,
+    "lin": "4",
+    "klasse": "4"
+   },
+   "bs": [
+    {
+     "titel": "So spreche ich bei 761 − 283",
+     "text": "Einer: 3 plus wie viel gleich 11? 8. Ich schreibe 8 und übertrage 1.\nZehner: 9 plus wie viel gleich 16? 7. Ich schreibe 7 und übertrage 1.\nHunderter: 3 plus wie viel gleich 7? 4. Ergebnis: 478.",
+     "stil": "merk",
+     "align": "links",
+     "typ": "kasten"
+    },
+    {
+     "anw": "Rechne mit deinem Verfahren. Sprich dabei leise mit.",
+     "aufbau": "zufall",
+     "op": "−",
+     "n": 2,
+     "stellen": 3,
+     "summanden": 2,
+     "zweistellig": false,
+     "mitRest": false,
+     "frage": false,
+     "fz": 2,
+     "typ": "schriftlich",
+     "items": [
+      {
+       "zs": [
+        652,
+        178
+       ]
+      },
+      {
+       "zs": [
+        934,
+        567
+       ]
+      }
+     ],
+     "eigenAn": true,
+     "eigSchr": "652 − 178\n934 − 567",
+     "plusZ": 1
+    },
+    {
+     "anw": "Zeige 652 − 178 am Rechenstrich. Was bedeutet die kleine Übertrags-Eins?",
+     "loesung": "Die Eins entsteht, wenn ich über den nächsten Zehner oder Hunderter springe. Sie zählt an der nächsten Stelle zur unteren Zahl dazu.",
+     "niveau": 0,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Für Schnelle: Rechne 903 − 456 und erkläre die Stelle mit der 0.",
+     "loesung": "447. Von 6 bis 13 sind es 7. Bei den Zehnern heißt es dann 6 plus wie viel gleich 10? 4.",
+     "niveau": 3,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  },
+  {
+   "id": "b3",
+   "name": "Expertenblatt C: Erweitern",
+   "s": {
+    "titel": "Experten C: Erweitern",
+    "groesse": 13,
+    "lin": "4",
+    "klasse": "4"
+   },
+   "bs": [
+    {
+     "titel": "So spreche ich bei 761 − 283",
+     "text": "Einer: 3 bis 1 geht nicht. Ich gebe oben 10 Einer und unten 1 Zehner dazu. 3 plus 8 gleich 11.\nZehner: 9 bis 6 geht nicht. Ich gebe oben 10 Zehner und unten 1 Hunderter dazu. 9 plus 7 gleich 16.\nHunderter: 3 plus 4 gleich 7. Ergebnis: 478.",
+     "stil": "merk",
+     "align": "links",
+     "typ": "kasten"
+    },
+    {
+     "zellen": [
+      [
+       "Stelle",
+       "H",
+       "Z",
+       "E",
+       "",
+       "H",
+       "Z",
+       "E"
+      ],
+      [
+       "oben dazu",
+       "",
+       "[10]",
+       "[10]",
+       "",
+       "",
+       "[10]",
+       "[10]"
+      ],
+      [
+       "oben",
+       "6",
+       "5",
+       "2",
+       "",
+       "9",
+       "3",
+       "4"
+      ],
+      [
+       "minus",
+       "1",
+       "7",
+       "8",
+       "",
+       "5",
+       "6",
+       "7"
+      ],
+      [
+       "unten dazu",
+       "[1]",
+       "[1]",
+       "",
+       "",
+       "[1]",
+       "[1]",
+       ""
+      ],
+      [
+       "Ergebnis",
+       "[4]",
+       "[7]",
+       "[4]",
+       "",
+       "[3]",
+       "[6]",
+       "[7]"
+      ]
+     ],
+     "zl": 6,
+     "sp": 8,
+     "kopf": true,
+     "zh": 8,
+     "align": "mitte",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "anw": "Rechne 652 − 178. Trage ein, was du oben und unten dazugibst. Ebenso 934 − 567."
+    },
+    {
+     "anw": "Rechne 94 − 48 und (94 + 10) − (48 + 10). Lege beides. Warum darfst du beide Zahlen verändern?",
+     "loesung": "Beide Male 46. Werden beide Zahlen um gleich viel größer, bleibt der Unterschied gleich.",
+     "niveau": 0,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Für Schnelle: Rechne 903 − 456 und erkläre die Stelle mit der 0.",
+     "loesung": "447. Du gibst bei den Zehnern oben 10 Zehner und unten 1 Hunderter dazu. Die 0 ist dann 10 Zehner.",
+     "niveau": 3,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

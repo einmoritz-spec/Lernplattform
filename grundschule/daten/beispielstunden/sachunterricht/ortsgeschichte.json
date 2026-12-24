@@ -14,7 +14,7 @@
    ],
    "quelle": {
     "id": "th26-s-13",
-    "t": "die Geschichte des Wohnortes erkunden und Unterschiede zwischen Vergangenheit und Gegenwart darstellen"
+    "t": "die Geschichte des Wohnortes erkunden und Unterschiede zwischen Vergangenheit und Gegenwart darstellen (KB)."
    }
   },
   "kinderziel": "Heute finden wir Spuren von früher und prüfen, was wir wirklich wissen.",
@@ -53,7 +53,7 @@
     "ab": "I",
     "diff": {
      "an": true,
-     "basis": "mit zwei Spuren, die gezeichnet und mit einem Wort beschriftet werden",
+     "basis": "mit zwei Spuren, die als Zeiger oder Zeichner gezeigt und mit einem Wort beschriftet werden",
      "erw": "mit einer dritten Spur und einer eigenen Forscherfrage dazu"
     }
    },
@@ -98,9 +98,10 @@
   "phasen": [
    {
     "phase": "Einstieg",
-    "min": 10,
+    "min": 12,
     "soz": [
-     "kl"
+     "kl",
+     "pa"
     ],
     "ort": "Halbkreis",
     "methoden": [
@@ -110,26 +111,37 @@
     "tz": [
      1
     ],
-    "lehrer": "Zeigt nur das Bild vom Blatt „Die Spur am Haus“ und wartet. Sagt dazu: „Dieses Haus habe ich mir zum Üben ausgedacht.“\nSagt dann: „Dieses Haus erzählt uns etwas über früher. Was wisst ihr sicher, was vermutet ihr nur?“\nSchreibt die Antworten in zwei Spalten an die Tafel: „Das sehen wir“ und „Das vermuten wir“. Fragt bei jeder Antwort: „Kannst du darauf zeigen?“",
-    "kinder": "Beschreiben, was sie sehen, zum Beispiel „Über der Tür steht 1787“ und „Die Straße heißt Mühlgasse“.\nVermuten, zum Beispiel „Hier war früher eine Mühle“ oder „Der Stein ist ein Mühlstein“.\nEntscheiden, in welche Spalte ihr Satz gehört.",
+    "lehrer": "Zeigt groß das Haus vom Blatt „Die Spur am Haus“ und wartet. Sagt dann: „Dieses Haus habe ich mir zum Üben ausgedacht. Was erzählt es über früher?“\nTeilt das Blatt aus: „Schreibt zu zweit auf, was ihr seht und was ihr vermutet.“\nSchreibt danach die Antworten in zwei Spalten an die Tafel: „Das sehen wir“ und „Das vermuten wir“.\nFragt bei jeder Antwort: „Kannst du darauf zeigen?“",
+    "kinder": "Schauen still, dann sagen erste Kinder, was ihnen auffällt.\nBearbeiten zu zweit die Aufgaben 1 und 2.\nNennen zum Beispiel „Über der Tür steht 1787“, „Die Straße heißt Mühlgasse“, „Hier war früher eine Mühle“, „Der runde Stein ist ein Mühlstein“.\nEntscheiden, in welche Spalte ihr Satz gehört. Wer nicht darauf zeigen kann, setzt „Ich vermute“ davor.",
     "medien": [
      {
       "typ": "blatt",
       "ref": "b1"
      },
      {
-      "typ": "frei",
-      "name": "Tafel mit den Spalten „Das sehen wir“ und „Das vermuten wir“"
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Tafelbild"
      }
     ],
-    "kommentar": "Die Trennung von Sehen und Vermuten ist der Kern der Stunde. Sie wirkt der Vorstellung entgegen, alte Gebäude oder Dinge zeigten ohne Weiteres, wie es früher war [[kuebler18 243]]."
+    "kommentar": "Die Probe mit dem Finger gibt den Kindern ein Prüfzeichen, das sie draußen selbst anwenden können. Am erfundenen Haus kann niemand mehr wissen als die anderen.",
+    "auftrag": [
+     "4 Minuten",
+     "Schreibt auf, was ihr seht und was ihr vermutet.",
+     "Zu zweit",
+     "Satzanfänge „Ich sehe …“ und „Ich vermute …“",
+     "Fertig, wenn Aufgabe 1 und 2 beantwortet sind.",
+     "Zeigt auf jedes Ding aus Aufgabe 1.",
+     "Blatt „Die Spur am Haus“, Aufgaben 1 und 2"
+    ]
    },
    {
     "phase": "Hinführung",
     "min": 12,
     "soz": [
-     "kl",
-     "pa"
+     "ea",
+     "pa",
+     "kl"
     ],
     "ort": "am Platz",
     "methoden": [
@@ -141,23 +153,33 @@
      3,
      4
     ],
-    "lehrer": "Fragt: „1787 steht über der Tür. Wie lange ist das her?“ und lässt erst allein, dann zu zweit schätzen.\nZeichnet einen Zeitstrahl mit Strichen für 1700, 1800, 1900, 2000 und heute. Lässt 1787 eintragen und die Jahrhunderte abzählen.\nFragt zur Vermutung „Mühle“: „Wie könnten wir herausfinden, ob das stimmt?“\nSchreibt als dritte Spalte „So prüfen wir“ dazu.",
-    "kinder": "Schätzen, tauschen sich aus und rechnen: vom Jahr 1787 bis heute sind es ungefähr 240 Jahre.\nTragen die Jahreszahl am Zeitstrahl ein und vergleichen: „Da haben noch nicht einmal die Urgroßeltern gelebt.“\nSchlagen vor: Menschen fragen, in der Chronik nachlesen, ein altes Bild suchen.\nBearbeiten die Aufgaben 1 bis 4 auf dem Blatt „Die Spur am Haus“.",
+    "lehrer": "Fragt: „1787 steht über der Tür. Wie lange ist das her?“ Lässt erst allein schätzen, dann zu zweit.\nZeichnet einen Zeitstrahl: 1700, 1800, 1900, 2000 in gleichen Abständen, dahinter ein kurzes Stück bis heute. Lässt 1787 eintragen und die Abstände abzählen.\nFragt zur Mühle: „Wie könnten wir herausfinden, ob das stimmt?“ und schreibt die dritte Spalte „So prüfen wir“.\nLässt die Aufgaben 3 und 4 notieren.",
+    "kinder": "Schätzen still und vergleichen mit dem Partnerkind.\nZählen am Zeitstrahl: zwei ganze Jahrhunderte und noch etwa 40 Jahre, zusammen ungefähr 240 Jahre.\nVergleichen: „Da haben noch nicht einmal die Urgroßeltern gelebt.“\nSchlagen vor: Menschen fragen, in der Chronik nachlesen, ein altes Bild suchen.\nSchreiben die Aufgaben 3 und 4 auf.",
     "medien": [
      {
       "typ": "blatt",
       "ref": "b1"
      },
      {
-      "typ": "frei",
-      "name": "Zeitstrahl an der Tafel"
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Tafelbild"
      }
     ],
-    "kommentar": "Jahreszahlen sagen Kindern ohne Einordnung wenig; manche verlegen das Mittelalter 100, andere 2000 Jahre zurück [[kuebler18 242]]. Der Zeitstrahl macht den Abstand sichtbar. Am gemeinsamen Beispiel werden die drei Schritte geübt, die draußen allein gelingen sollen."
+    "kommentar": "Erst die eigene Schätzung macht den Abstand zu einer offenen Frage. Der maßstäbliche Zeitstrahl zeigt dann, dass zwei Jahrhunderte acht Mal so lang sind wie die Zeit seit 2000.",
+    "auftrag": [
+     "12 Minuten",
+     "Schätzt, zählt am Zeitstrahl und plant eine Prüfung.",
+     "Erst allein, dann zu zweit",
+     "Zeitstrahl an der Tafel",
+     "Fertig, wenn Aufgabe 3 und 4 beantwortet sind.",
+     "Vergleicht eure Zahl mit dem Nachbarpaar.",
+     "Blatt „Die Spur am Haus“, Aufgaben 3 und 4"
+    ]
    },
    {
     "phase": "Erarbeitung: Spurengang",
-    "min": 30,
+    "min": 28,
     "soz": [
      "ga"
     ],
@@ -170,34 +192,44 @@
      2,
      3
     ],
-    "lehrer": "Vereinbart die Gehweg-Regeln und die Gruppenaufgaben: Finder, Schreiber, Zeichner, Zeitwächter.\nFührt zu zwei oder drei vorher ausgesuchten Stellen in Schulnähe, zum Beispiel Haus mit Jahreszahl, Straßenschild, Denkmal oder Gedenktafel.\nFragt an jeder Stelle: „Worauf kannst du zeigen? Was denkst du dir dazu?“\nLässt an Gedenkorten zuerst still hinschauen und die Inschrift vorlesen.",
-    "kinder": "Suchen Spuren von früher, zeichnen sie und halten Stichworte fest.\nTrennen auf dem Protokoll, was sie sehen und was sie vermuten.\nNotieren zu jeder Spur eine Frage, zum Beispiel „Wer hat hier gewohnt?“ oder „Warum steht das Denkmal hier?“",
+    "lehrer": "Teilt Rollenkarten aus und übt an der Tür des Klassenzimmers: zeigen, fragen „Kann man darauf zeigen?“, schreiben, zeichnen. Vereinbart die Gehweg-Regeln.\nFührt die ganze Klasse zu zwei vorher ausgesuchten Stellen in Schulnähe. Jede Gruppe arbeitet dort etwa 8 Minuten.\nLässt an der zweiten Stelle die Rollen weitergeben.\nFragt an den Gruppen: „Worauf kannst du zeigen? Was denkst du dir dazu?“ Liest an Gedenkorten zuerst die Inschrift vor und lässt still hinschauen.\nFragt bei Jahreszahlen: „Ist das mehr oder weniger als 100 Jahre her?“",
+    "kinder": "Übernehmen ihre Rolle und proben sie einmal.\nSuchen an jeder Stelle eine Spur von früher.\nZeigen, zeichnen und halten Stichworte in den Spalten fest.\nPrüfen, ob alles unter „Das sehen wir“ wirklich zu sehen ist.\nNotieren zu jeder Spur eine Frage, zum Beispiel „Wer hat hier gewohnt?“.\nOrdnen eine Jahreszahl ein, zum Beispiel „mehr als 100 Jahre her“.",
     "medien": [
      {
       "typ": "blatt",
       "ref": "b2"
      },
      {
-      "typ": "frei",
-      "name": "Klemmbretter und Bleistifte"
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Rollenkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Stellenliste der Lehrkraft"
      },
      {
       "typ": "frei",
-      "name": "Kamera oder Tablet der Schule für Fotos der Spuren"
+      "name": "je Gruppe Klemmbrett und Bleistift"
      },
      {
       "typ": "frei",
-      "name": "Begleitperson und Warnwesten"
+      "name": "Kamera oder Tablet der Schule"
+     },
+     {
+      "typ": "frei",
+      "name": "Warnwesten, Begleitperson"
      }
     ],
-    "kommentar": "Geschichte bekommt einen Ort: Der eigene Lebensraum wird zu einem historischen Raum [[kuebler18 245]]. Feste Aufgaben in der Gruppe sorgen dafür, dass alle schauen und nicht nur laufen. Wenige, vorher geprüfte Stellen sichern, dass jede Gruppe etwas findet.",
+    "kommentar": "Der Prüfer stellt draußen die Frage, die drinnen die Lehrkraft gestellt hat. So wird die Trennung von Sehen und Vermuten zur Aufgabe der Gruppe und nicht nur eine Spalte zum Ausfüllen.",
     "auftrag": [
-     "25 Minuten draußen",
-     "Schaut genau hin, zeichnet und schreibt Stichworte.",
-     "In der Vierergruppe, jedes Kind hat eine Aufgabe.",
-     "Fragen der Lehrkraft, Spalten auf dem Protokoll",
-     "Fertig, wenn zwei Spuren mit Sehen, Vermuten und Frage auf dem Blatt stehen.",
-     "Die Gruppe prüft: Kann man auf alles in der Spalte „sehen“ zeigen?",
+     "28 Minuten mit Weg",
+     "Findet an jeder Stelle eine Spur und füllt eine Zeile aus.",
+     "Vierergruppe mit Rollen",
+     "Rollenkarten, Spalten auf dem Protokoll",
+     "Fertig, wenn zwei Zeilen mit Sehen, Vermuten und Frage gefüllt sind.",
+     "Der Prüfer zeigt auf alles, was unter „sehen“ steht.",
      "Spurenprotokoll"
     ]
    },
@@ -214,8 +246,8 @@
     "tz": [
      4
     ],
-    "lehrer": "Legt fest: „Jede Gruppe wählt die Spur, über die sie am meisten wissen will.“\nStellt das Blatt „Wer weiß Bescheid?“ vor und klärt die Wörter Chronik, Inschrift und Ansichtsbild.\nBeantwortet die Forscherfragen nicht selbst, sondern fragt zurück: „Wer könnte das wissen?“",
-    "kinder": "Verbinden Fragen mit passenden Quellen.\nWählen ihre Forscherfrage, entscheiden sich für eine Quelle und begründen die Wahl.\nSchnelle Gruppen untersuchen Endungen von Ortsnamen.",
+    "lehrer": "Lässt jede Gruppe die Spur wählen, über die sie am meisten wissen will.\nKlärt mit den Wortkarten „Quelle“, „Chronik“, „Inschrift“ und „Ansichtsbild“.\nBeantwortet Forscherfragen nicht selbst, sondern fragt zurück: „Wer könnte das wissen?“\nFragt bei jeder gewählten Quelle: „Was kann sie euch sagen, was nicht?“",
+    "kinder": "Verbinden auf dem Blatt Fragen mit Quellen.\nWählen eine Spur und formulieren ihre Forscherfrage.\nEntscheiden sich für eine Quelle und begründen, zum Beispiel „Die Chronik, weil dort steht, was früher im Ort geschah.“\nSchnelle Gruppen untersuchen eine Endung in einem Ortsnamen.",
     "medien": [
      {
       "typ": "blatt",
@@ -224,17 +256,32 @@
      {
       "typ": "blatt",
       "ref": "b2"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Wortkarten zu den Quellen"
      }
     ],
-    "kommentar": "Eine Spur allein beantwortet die Frage nicht. Indem die Kinder eine Quelle auswählen, erleben sie, dass Wissen über früher aus Quellen erarbeitet wird.",
+    "kommentar": "Die Wahl zwingt dazu, Frage und Quelle aufeinander zu beziehen. Eine Quelle, die zur Frage nichts sagen kann, fällt beim Begründen auf.",
     "auftrag": [
-     "12 Minuten",
+     "15 Minuten",
      "Verbindet, wählt eure Forscherfrage und eine Quelle.",
      "In der Spurengruppe",
-     "Wortliste an der Tafel, Blatt „Wer weiß Bescheid?“",
-     "Fertig, wenn eure Frage, die Quelle und ein Grund auf dem Blatt stehen.",
-     "Vergleicht die Verbindungen mit einer Nachbargruppe.",
+     "Wortkarten, Blatt „Wer weiß Bescheid?“",
+     "Fertig, wenn Frage, Quelle und Grund auf dem Blatt stehen.",
+     "Eine Nachbargruppe prüft, ob die Quelle zur Frage passt.",
      "Blatt „Wer weiß Bescheid?“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Verbinden die Fragen mit den Quellen und wählen für die eigene Frage eine davon. Den Grund sagen sie, ein Kind schreibt ihn in Stichworten."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Nennen zwei Quellen und warum eine allein nicht reicht. Dann lesen sie den Kasten zu den Ortsnamen und bearbeiten Aufgabe 4."
+     }
     ]
    },
    {
@@ -253,8 +300,8 @@
      2,
      4
     ],
-    "lehrer": "Hängt einen einfachen Plan der Schulumgebung auf.\nBittet jede Gruppe: „Zeigt eure Spur, sagt einen Satz zum Sehen, einen zum Vermuten und wen ihr fragen wollt.“\nLässt die anderen prüfen: „War das gesehen oder vermutet?“\nSammelt die Forscherfragen als Aufträge für zu Hause und für den Besuch im Stadtmuseum oder Archiv.",
-    "kinder": "Stellen ihre Spur vor und markieren den Fundort auf dem Plan.\nPrüfen bei den anderen Gruppen, ob Beobachtung und Vermutung richtig getrennt sind.\nVerabreden, wer Eltern oder Großeltern fragt.",
+    "lehrer": "Hängt den einfachen Plan der Schulumgebung auf.\nGibt jeder Gruppe zwei Minuten: „Zeigt eure Spur. Sagt einen Satz zum Sehen, einen zum Vermuten und wen ihr fragen wollt.“\nLässt die anderen mit Handzeichen prüfen: Finger ans Auge heißt „gesehen“, Finger an die Stirn heißt „vermutet“.\nSchreibt die Forscherfragen mit Quelle auf ein Plakat.",
+    "kinder": "Stellen ihre Spur vor und setzen einen Klebepunkt auf den Plan.\nZeigen bei jedem Satz der anderen das passende Handzeichen und widersprechen, wenn eine Vermutung als gesehen ausgegeben wird.\nVerabreden, wer zu Hause oder bei anderen Erwachsenen nachfragt.",
     "medien": [
      {
       "typ": "blatt",
@@ -262,10 +309,10 @@
      },
      {
       "typ": "frei",
-      "name": "Plan der Schulumgebung mit Klebepunkten"
+      "name": "Plan der Schulumgebung, Klebepunkte, 1 Plakat"
      }
     ],
-    "kommentar": "Aus Einzelfunden wird eine gemeinsame Spurenkarte des Ortes. Die offenen Fragen bleiben sichtbar und führen in die nächsten Stunden."
+    "kommentar": "Das Handzeichen holt auch die zuhörenden Gruppen in die Prüfung. Der Plan macht aus sechs Einzelfunden eine Spurenkarte, an der die nächste Stunde weiterarbeiten kann."
    },
    {
     "phase": "Reflexion",
@@ -282,8 +329,8 @@
      1,
      4
     ],
-    "lehrer": "Zeigt noch einmal das Haus aus dem Einstieg und fragt: „War hier früher eine Mühle?“\nLässt mit dem Daumen einschätzen: „Ich kann sagen, was ich sehe und was ich nur vermute.“\nFragt: „Welche Spur möchtest du jemandem zu Hause zeigen?“",
-    "kinder": "Antworten zum Beispiel: „Vielleicht. Das Straßenschild und der Stein passen dazu, aber wir müssen nachprüfen.“\nSchätzen sich ein und nennen eine Spur.",
+    "lehrer": "Zeigt noch einmal das Haus und fragt: „War hier früher eine Mühle?“\nFragt: „Was müsste in der Chronik stehen, damit wir Ja sagen können?“\nLässt mit dem Daumen einschätzen: „Ich kann sagen, was ich sehe und was ich nur vermute.“\nFragt: „Welche Spur zeigst du jemandem zu Hause, und was sagst du dazu?“",
+    "kinder": "Antworten: „Vielleicht. Die Straße und der Stein passen dazu, aber wir müssen nachprüfen.“\nSagen zum Beispiel: „Dass in dem Haus Korn gemahlen wurde.“\nSchätzen sich ein.\nNennen eine Spur mit einem Satz zum Sehen.",
     "medien": [
      {
       "typ": "blatt",
@@ -291,15 +338,15 @@
      },
      {
       "typ": "frei",
-      "name": "Forscherfragen der Gruppen an der Tafel"
+      "name": "Plakat mit den Forscherfragen"
      }
     ],
-    "kommentar": "Die Antwort „Vielleicht, wir prüfen nach“ zeigt den Lernzuwachs: Die Kinder halten eine plausible Geschichte nicht schon für bewiesen."
+    "kommentar": "Die Frage vom Anfang kommt wieder, jetzt ist „vielleicht“ eine begründete Antwort. Daran sehen die Kinder selbst, was sie dazugelernt haben."
    }
   ],
-  "material": "Blätter „Die Spur am Haus“, „Unser Spurenprotokoll“ und „Wer weiß Bescheid?“ (je Kind oder je Gruppe)\nDokumentenkamera oder Beamer für das Hausbild\nTafel mit drei Spalten und Zeitstrahl\nJe Gruppe: Klemmbrett, Bleistift, wenn vorhanden Kamera oder Tablet der Schule\nPlan der Schulumgebung, Klebepunkte, Warnwesten\nVorher: Weg abgehen, zwei oder drei Spuren aussuchen (Jahreszahl, Straßenschild, Denkmal oder Gedenktafel), selbst nachschlagen, was man darüber weiß, Begleitperson und Genehmigung für den Unterrichtsgang klären",
-  "notizen": "Didaktischer Schwerpunkt\n– Eine Einsicht steht im Mittelpunkt: Eine Spur zeigt etwas, aber nicht die ganze Geschichte. Sehen, vermuten, nachprüfen.\n– Die Mühlgasse ist ein erfundenes Übungsbeispiel, damit alle dieselben Schritte üben. Das wird den Kindern gesagt.\n\nDifferenzierung\n– Basis: Satzanfänge, Zeichnen statt Schreiben, zwei Spuren, Jahrhunderte am Zeitstrahl abzählen, Quellen zum Verbinden.\n– Erweitert: dritte Spur, eigene Forscherfrage, zwei Quellen vergleichen, Endungen von Ortsnamen untersuchen.\n– Kinder aus anderen Orten bringen Ortsnamen oder Spuren aus ihren Herkunftsorten ein.\n\nSicherheit\n– Vor dem Gang Regeln klären: auf dem Gehweg bleiben, nur gemeinsam und auf Zeichen über die Straße.\n– Aufsicht und Begleitperson nach den Vorgaben der Schule, keine privaten Grundstücke betreten.\n– Gedenkorte und Stolpersteine nur vorbereitet und mit Ruhe besuchen.\n\nWenn die Zeit knapp wird\n– Nur zwei Stellen anlaufen. Die Endungen der Ortsnamen und die dritte Spur entfallen.\n– Ohne Unterrichtsgang: Fotos von drei Spuren aus dem Ort an drei Stationen im Raum auslegen.",
-  "sachanalyse": "Spuren und Quellen vor Ort\n– Die Geschichte eines Ortes lässt sich vor Ort erforschen: mit Erkundungen, alten und neuen Ansichtsbildern, Luftbildern und Stadtplänen [[krautter16 121]]\n– Gebäude, Denkmäler und Gedenktafeln sind Quellen vor Ort, oft mit Jahreszahlen [[lpslsa26 29]]\n– Straßennamen erinnern oft an Personen oder Ereignisse [[draeg23 178]]\n– Auch Erinnerungen von Eltern und Großeltern gehören zu den Quellen [[denkakt 16]]\n– Ein Besuch im Stadtmuseum und die Suche in Chroniken erschließen weitere frühere Zustände [[krautter16 122]]\nOrtsnamen\n– -dorf ist wohl die häufigste Endung des Mittelalters, seit dem 5./6. Jahrhundert, oft mit einem Personen- oder Sippennamen davor [[nat23]]\n– -rode und -reut zeigen, dass hier Wald gerodet wurde, etwa seit dem 8. Jahrhundert [[nat23]]\n– -leben steht für vererbten Besitz, „Hinterlassenschaft, Erbe“ [[nileben]]\nErinnern und Erhalten\n– Ein Denkmal im engeren Sinn wird öffentlich errichtet und soll an Personen oder Ereignisse erinnern, dazu gehören auch Gedenktafeln und Stolpersteine [[draeg23 177–178]]\n– Kinder können fragen, wer ein Denkmal warum errichtet hat [[draeg23 180–181]]\n– Denkmale sind Zeugnisse der Geschichte [[denkakt 6]]\n– Geht ein Denkmal verloren, ist das endgültig [[denkakt 8]]\nZugang für Kinder\n– Für viele Kinder hat Geschichte keinen wirklichen Ort, sie ist einfach „früher“ [[kuebler18 242]]\n– Geschichten aus der näheren Umgebung verbinden das „Hier-und-Jetzt“ mit dem „Hier-und-Früher“ [[kuebler18 245]]",
+  "material": "Je Kind: 1 Blatt „Die Spur am Haus“\nJe Gruppe (6 Gruppen): 1 Spurenprotokoll, 1 Blatt „Wer weiß Bescheid?“, Klemmbrett, Bleistift, wenn vorhanden Kamera oder Tablet der Schule\nBeamer oder Dokumentenkamera\nPlan der Schulumgebung, 12 Klebepunkte, 1 Plakat\nWarnwesten",
+  "notizen": "Plan B\n– Kein Gang möglich: Fotos von drei Spuren aus dem Ort an drei Stationen auslegen, die Rollen bleiben.\n– Zeit knapp: nur eine Stelle anlaufen, die Ortsnamen entfallen.\nErwartete Ergebnisse\n– Gesehen: 1787, das Straßenschild, ein runder Stein. Vermutet: Mühle, Baujahr, Mühlstein.\n– 1787 ist ungefähr 240 Jahre her.\nSicherheit\n– Auf dem Gehweg bleiben, die Straße nur gemeinsam und auf Zeichen queren.\n– Keine privaten Grundstücke betreten, Aufsicht nach den Vorgaben der Schule.\n– Gedenkorte und Stolpersteine nur vorbereitet und in Ruhe besuchen.\nOrganisation\n– Kinder, die erst kurz hier wohnen, dürfen Spuren oder Ortsnamen aus ihrem früheren Ort nennen. Niemand muss etwas Privates erzählen.",
+  "sachanalyse": "Spuren und Quellen vor Ort\n– Kinder setzen alte Gebäude oder Geräte leicht mit der früheren Wirklichkeit gleich, als zeigten diese direkt, wie es war [[kuebler18 243]]\n– Die Geschichte eines Ortes lässt sich vor Ort erforschen: mit Erkundungen, alten und neuen Ansichtsbildern, Luftbildern und Stadtplänen [[krautter16 121]]\n– An Gebäuden, Denkmälern und Gedenktafeln lässt sich vor Ort nach Jahreszahlen suchen [[lpslsa26 29]]\n– Straßennamen erinnern oft an Personen oder Ereignisse [[draeg23 178]]\n– Auch Erinnerungen von Eltern und Großeltern gehören zu den Quellen [[denkakt 16]]\n– Ein Besuch im Stadtmuseum und die Suche in Chroniken erschließen weitere frühere Zustände [[krautter16 122]]\nJahreszahlen und Ortsnamen\n– Jahreszahlen ordnen Kinder oft nicht ein: Manchen liegt das Mittelalter 100 Jahre zurück, anderen 2000 [[kuebler18 242]]\n– -dorf ist wohl die häufigste Endung des Mittelalters, seit dem 5./6. Jahrhundert, oft mit einem Personen- oder Sippennamen davor [[nat23]]\n– -rode und -reut zeigen, dass hier Wald gerodet wurde, etwa seit dem 8. Jahrhundert [[nat23]]\n– -leben steht für vererbten Besitz, „Hinterlassenschaft, Erbe“ [[nileben]]\nErinnern und Erhalten\n– Ein Denkmal im engeren Sinn wird öffentlich errichtet und soll an Personen oder Ereignisse erinnern, dazu gehören auch Gedenktafeln und Stolpersteine [[draeg23 177–178]]\n– Denkmale sind Zeugnisse der Geschichte [[denkakt 6]]\n– Geht ein Denkmal verloren, ist das endgültig [[denkakt 8]]\nZugang für Kinder\n– Für viele Kinder hat Geschichte keinen wirklichen Ort, sie ist einfach „früher“ [[kuebler18 242]]\n– Geschichten aus der näheren Umgebung verbinden das „Hier-und-Jetzt“ mit dem „Hier-und-Früher“ [[kuebler18 245]]",
   "lernvoraussetzungen": "Die Kinder kennen Wege und auffällige Gebäude in der Schulumgebung. Sie haben Jahreszahlen schon gesehen, der Abstand zur Gegenwart ist für viele aber kaum vorstellbar. Kurze Notizen und Zeichnungen gelingen, das Trennen von Beobachtung und Vermutung wird in der Stunde angeleitet.",
   "lv": {
    "vw": [
@@ -375,6 +422,141 @@
    "Der Schüler kann beim Spurengang mit dem Spurenprotokoll in Stichworten Spuren aus der Vergangenheit festhalten.",
    "Der Schüler kann mit Hilfe des Zeitstrahls an der Tafel ungefähr richtig den Abstand zwischen einer Jahreszahl und heute angeben.",
    "Der Schüler kann zu einer selbst gefundenen Spur begründet eine Quelle zum Nachprüfen auswählen."
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Könnte es auch anders gewesen sein?",
+   "min": 8,
+   "soz": [
+    "pa",
+    "kl"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Think-Pair-Share"
+   ],
+   "tz": [
+    1,
+    4
+   ],
+   "lehrer": "Zeigt auf den runden Stein am Haus: „Viele sagen: Hier war eine Mühle. Findet zu zweit eine andere Erklärung, warum der Stein hier lehnt.“\nFragt dann: „Woran könnten wir entscheiden, welche Erklärung stimmt?“",
+   "kinder": "Denken sich zum Beispiel aus: „Jemand hat den Stein von woanders geholt“, „Er ist nur Schmuck“, „Ein Sammler wohnt hier“.\nNennen Prüfwege: die Hausbesitzer fragen, ein altes Bild vom Haus suchen, in der Chronik nach einer Mühle suchen.",
+   "medien": [
+    {
+     "typ": "blatt",
+     "ref": "b1"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn die Gruppen zügig geplant haben. Wer eine zweite Erklärung gefunden hat, merkt, dass auch eine einleuchtende Vermutung noch offen ist."
+  },
+  "dida": {
+   "exemplar": "Jahreszahl, Straßenschild und runder Stein stehen für die Reste, die fast jeder Ort hat. An ihnen lässt sich der Weg zeigen, auf dem man überhaupt etwas über früher erfährt: eine Spur bemerken, eine Vermutung bilden, eine passende Quelle suchen.",
+   "gegenwart": "Die Kinder laufen täglich an Schildern, Inschriften und alten Häusern vorbei, meist ohne hinzusehen. Sie hören auch Sätze wie „Das war schon immer so“ oder „Da war früher eine Schule“ und können nach der Stunde fragen, woher jemand das weiß.",
+   "zukunft": "Auf der Trennung von Befund und Deutung baut später jede Arbeit mit Quellen auf, in Geschichte ebenso wie beim Auswerten eines Versuchs. Das Einordnen einer Jahreszahl am Zeitstrahl wird bei jeder weiteren Zeitleiste gebraucht.",
+   "struktur": "Eine Spur ist etwas Heutiges, das von früher übrig ist. Sichtbar ist nur der Befund, die Geschichte dahinter ist eine Deutung. Ob die Deutung trägt, entscheidet eine zweite Quelle, und welche Quelle taugt, hängt von der Frage ab. Die Jahreszahl ordnet die Spur auf der Zeit ein.",
+   "zugang": "Am ausgedachten Haus klaffen Sehen und Wissen sofort auseinander: Fast alle wollen „Mühle“ sagen, zeigen kann man sie nicht. Draußen stellt sich dieselbe Lücke an echten Häusern und Schildern, die die Kinder vom Schulweg kennen.",
+   "bildung": "Die Kinder erfahren, dass ihr Ort eine Vergangenheit hat, die man an Resten ablesen, aber nicht einfach sehen kann. Bildungsziel ist, einer einleuchtenden Geschichte erst zu trauen, wenn sie geprüft ist, und sich selbst als jemanden zu erleben, der so etwas prüfen kann.",
+   "reduktion": "Ausgewählt sind zwei Stellen und drei Schritte: sehen, vermuten, nachprüfen. Baustile, Epochen und die Frage, ob eine Chronik selbst recht hat, bleiben weg. Die Jahreszahl wird nur auf ungefähr ganze Jahrzehnte eingeordnet. Dass eine Zahl über der Tür nicht immer das Baujahr ist, sagt die Lehrkraft, wenn jemand danach fragt.",
+   "lernaufgabe": "„Findet Spuren von früher. Was seht ihr, was vermutet ihr, und wer könnte euch sagen, ob es stimmt?“ Die Aufgabe hat an jeder Stelle mehrere Antworten. Die Kinder müssen selbst entscheiden, was sie zeigen können, und aus der eigenen Vermutung entsteht ihre Forscherfrage.",
+   "methodik": "Das erfundene Haus kommt vor dem Gang, damit die drei Schritte an einem Beispiel geübt sind, das niemand schon kennt. Ein Foto aus dem Ort an dieser Stelle würde Vorwissen einzelner Kinder zur Lösung machen. Die Quellen werden erst nach dem Gang gewählt, weil dann eine eigene Frage da ist. Gruppen mit Rollen halten draußen alle an derselben Stelle beschäftigt.",
+   "diff": "Alle trennen Sehen und Vermuten, gehen die Stellen ab und wählen eine Quelle. Basis: Satzanfänge, Rolle als Zeiger oder Zeichner, Quellen verbinden, Grund mündlich. Erweitert: Rolle als Prüfer oder Schreiber, dritte Spur, zwei Quellen mit Grund, Ortsnamen. Wer beim ersten Blatt nach zwei Minuten nur Vermutungen notiert hat, bekommt die Fingerprobe als Aufgabe.",
+   "schwierig": "Kinder schreiben „alte Mühle“ unter „sehen“: die Fingerprobe verlangen. Eine Gruppe findet an einer Stelle nichts: auf Türen, Schilder und Mauern lenken und eine Spur nennen, die Gruppe beschreibt sie selbst. „1787“ und „vor 1787 Jahren“ werden verwechselt: am Zeitstrahl den Pfeil von der Zahl bis heute nachfahren.",
+   "momente": "Beim ersten Blatt zeigt Aufgabe 1, ob ein Kind nur Sichtbares nennt. Am Zeitstrahl wird sichtbar, ob es vom Jahr bis heute zählt oder die Jahreszahl selbst als Abstand liest. Bei der Quellenwahl verrät der Grund, ob das Kind fragt, was diese Quelle wissen kann."
+  },
+  "vorher": [
+   {
+    "t": "Begleitperson anfragen und den Unterrichtsgang nach den Regeln der Schule genehmigen lassen",
+    "tage": 14
+   },
+   {
+    "t": "Weg abgehen und zwei Stellen mit genug Platz für sechs Gruppen aussuchen, dazu eine Ersatzstelle",
+    "tage": 10
+   },
+   {
+    "t": "Zu jeder Stelle nachlesen oder erfragen, was man sicher weiß, und die Stellenliste ausfüllen",
+    "tage": 7
+   },
+   {
+    "t": "Einfachen Plan der Schulumgebung groß zeichnen oder ausdrucken",
+    "tage": 2
+   },
+   {
+    "t": "Blätter kopieren, Karten drucken und schneiden, Klemmbretter und Warnwesten bereitlegen",
+    "tage": 1
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Rollenkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Zeiger: zeigt auf die Spur",
+      "r": "",
+      "bild": "zeichen:schauen"
+     },
+     {
+      "v": "Schreiber: schreibt Stichworte",
+      "r": "",
+      "bild": "zeichen:schreiben"
+     },
+     {
+      "v": "Zeichner: zeichnet die Spur",
+      "r": "",
+      "bild": "zeichen:malen"
+     },
+     {
+      "v": "Prüfer: „Kannst du darauf zeigen?“",
+      "r": "",
+      "bild": "zeichen:fragen"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Das sehen wir          Das vermuten wir          So prüfen wir\n1787 über der Tür      1787 gebaut?              Chronik\nSchild „Mühlgasse“     hier war eine Mühle?      altes Bild\nrunder Stein           ein Mühlstein?            Menschen fragen\n\nZeitstrahl (gleiche Abstände, am Ende ein kurzes Stück):\n1700 -------- 1800 -------- 1900 -------- 2000 -- heute\n                     1787"
+   },
+   {
+    "id": "k3",
+    "name": "Wortkarten zu den Quellen",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Quelle: woher man etwas über früher erfährt",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Chronik: Aufzeichnung, was im Ort geschah",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Inschrift: Schrift an Haus oder Denkmal",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Ansichtsbild: Bild, wie ein Ort aussah",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Stellenliste der Lehrkraft",
+    "art": "text",
+    "text": "Vor der Stunde ausfüllen.\n\nStelle 1: ______________\nZu sehen: ______________\nSicher bekannt (woher?): ______________\n\nStelle 2: ______________\nZu sehen: ______________\nSicher bekannt (woher?): ______________\n\nErsatzstelle: ______________"
+   }
   ]
  },
  "blaetter": [
@@ -384,11 +566,12 @@
    "s": {
     "titel": "Die Spur am Haus",
     "groesse": 14,
-    "lin": "4"
+    "lin": "4",
+    "klasse": "3"
    },
    "bs": [
     {
-     "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20600%20300%22%20fill%3D%22none%22%20stroke%3D%22%231f2a33%22%20stroke-width%3D%223%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%20font-family%3D%22sans-serif%22%3E%3Cpath%20d%3D%22M10%20270H590%22/%3E%3Cpath%20d%3D%22M170%20270V120L320%2030L470%20120V270Z%22%20fill%3D%22%23fff%22/%3E%3Cpath%20d%3D%22M155%20130L320%2030L485%20130%22%20stroke-width%3D%227%22/%3E%3Cpath%20d%3D%22M170%20140H470M245%20140V270M395%20140V270M170%20205H245M395%20205H470M170%20140L245%20205M470%20140L395%20205%22%20stroke-width%3D%222.5%22/%3E%3Crect%20x%3D%22190%22%20y%3D%22155%22%20width%3D%2240%22%20height%3D%2236%22%20fill%3D%22%23dde3e8%22/%3E%3Crect%20x%3D%22410%22%20y%3D%22155%22%20width%3D%2240%22%20height%3D%2236%22%20fill%3D%22%23dde3e8%22/%3E%3Crect%20x%3D%22300%22%20y%3D%2280%22%20width%3D%2240%22%20height%3D%2236%22%20fill%3D%22%23dde3e8%22/%3E%3Cpath%20d%3D%22M285%20270V212Q285%20188%20320%20188Q355%20188%20355%20212V270Z%22%20fill%3D%22%23dde3e8%22/%3E%3Crect%20x%3D%22272%22%20y%3D%22148%22%20width%3D%2296%22%20height%3D%2232%22%20rx%3D%224%22%20fill%3D%22%23fff%22/%3E%3Ctext%20x%3D%22320%22%20y%3D%22173%22%20text-anchor%3D%22middle%22%20font-size%3D%2227%22%20font-weight%3D%22bold%22%20fill%3D%22%231f2a33%22%20stroke%3D%22none%22%3E1787%3C/text%3E%3Cpath%20d%3D%22M75%20270V80%22%20stroke-width%3D%225%22/%3E%3Crect%20x%3D%2210%22%20y%3D%2250%22%20width%3D%22140%22%20height%3D%2240%22%20rx%3D%225%22%20fill%3D%22%23fff%22/%3E%3Ctext%20x%3D%2280%22%20y%3D%2278%22%20text-anchor%3D%22middle%22%20font-size%3D%2224%22%20fill%3D%22%231f2a33%22%20stroke%3D%22none%22%3EM%C3%BChlgasse%3C/text%3E%3Ccircle%20cx%3D%22520%22%20cy%3D%22228%22%20r%3D%2240%22%20fill%3D%22%23cfd5da%22/%3E%3Ccircle%20cx%3D%22520%22%20cy%3D%22228%22%20r%3D%2210%22%20fill%3D%22%23fff%22/%3E%3Cpath%20d%3D%22M520%20188V218M520%20238V268M480%20228H510M530%20228H560%22%20stroke-width%3D%222%22/%3E%3C/svg%3E",
+     "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20600%20300%22%20fill%3D%22none%22%20stroke%3D%22%231f2a33%22%20stroke-width%3D%223%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%20font-family%3D%22sans-serif%22%3E%3Cpath%20d%3D%22M10%20270H590%22/%3E%3Cpath%20d%3D%22M170%20270V120L320%2030L470%20120V270Z%22%20fill%3D%22%23fff%22/%3E%3Cpath%20d%3D%22M155%20130L320%2030L485%20130%22%20stroke-width%3D%227%22/%3E%3Cpath%20d%3D%22M170%20140H470M245%20140V270M395%20140V270M170%20205H245M395%20205H470M170%20140L245%20205M470%20140L395%20205%22%20stroke-width%3D%222.5%22/%3E%3Crect%20x%3D%22190%22%20y%3D%22155%22%20width%3D%2240%22%20height%3D%2236%22%20fill%3D%22%23dde3e8%22/%3E%3Crect%20x%3D%22410%22%20y%3D%22155%22%20width%3D%2240%22%20height%3D%2236%22%20fill%3D%22%23dde3e8%22/%3E%3Crect%20x%3D%22300%22%20y%3D%2280%22%20width%3D%2240%22%20height%3D%2236%22%20fill%3D%22%23dde3e8%22/%3E%3Cpath%20d%3D%22M285%20270V212Q285%20188%20320%20188Q355%20188%20355%20212V270Z%22%20fill%3D%22%23dde3e8%22/%3E%3Crect%20x%3D%22272%22%20y%3D%22148%22%20width%3D%2296%22%20height%3D%2232%22%20rx%3D%224%22%20fill%3D%22%23fff%22/%3E%3Ctext%20x%3D%22320%22%20y%3D%22173%22%20text-anchor%3D%22middle%22%20font-size%3D%2227%22%20font-weight%3D%22bold%22%20fill%3D%22%231f2a33%22%20stroke%3D%22none%22%3E1787%3C/text%3E%3Cpath%20d%3D%22M75%20270V80%22%20stroke-width%3D%225%22/%3E%3Crect%20x%3D%2210%22%20y%3D%2250%22%20width%3D%22140%22%20height%3D%2240%22%20rx%3D%225%22%20fill%3D%22%23fff%22/%3E%3Ctext%20x%3D%2280%22%20y%3D%2278%22%20text-anchor%3D%22middle%22%20font-size%3D%2224%22%20fill%3D%22%231f2a33%22%20stroke%3D%22none%22%3EM%C3%BChlgasse%3C/text%3E%3Ccircle%20cx%3D%22522%22%20cy%3D%22226%22%20r%3D%2244%22%20fill%3D%22%23cfd5da%22/%3E%3Crect%20x%3D%22513%22%20y%3D%22217%22%20width%3D%2218%22%20height%3D%2218%22%20fill%3D%22%23fff%22/%3E%3Cpath%20d%3D%22M522%20182Q534%20196%20531%20212M566%20226Q552%20238%20536%20235M522%20270Q510%20256%20513%20240M478%20226Q492%20214%20508%20217M553%20195Q552%20213%20538%20217M553%20257Q535%20256%20531%20241M491%20257Q492%20239%20506%20235M491%20195Q509%20196%20513%20211%22%20stroke-width%3D%222%22/%3E%3C/svg%3E",
      "ratio": 0.5,
      "breite": 66,
      "align": "mitte",
@@ -398,7 +581,7 @@
     },
     {
      "anw": "Was siehst du? Schreibe zwei Dinge auf, auf die du zeigen kannst.",
-     "loesung": "Über der Tür steht 1787. Die Straße heißt Mühlgasse. An der Seite lehnt ein runder Stein.",
+     "loesung": "Über der Tür steht 1787. Die Straße heißt Mühlgasse. Am Haus lehnt ein runder Stein.",
      "niveau": 1,
      "z": 2,
      "lin": "",
@@ -414,7 +597,7 @@
     },
     {
      "anw": "Wie viele Jahre ist 1787 ungefähr her? Rechne oder zähle am Zeitstrahl.",
-     "loesung": "Ungefähr 240 Jahre.",
+     "loesung": "Ungefähr 240 Jahre (zwei Jahrhunderte und etwa 40 Jahre).",
      "niveau": 2,
      "z": 2,
      "lin": "",
@@ -436,7 +619,8 @@
    "s": {
     "titel": "Unser Spurenprotokoll",
     "groesse": 14,
-    "lin": "3"
+    "lin": "3",
+    "klasse": "3"
    },
    "bs": [
     {
@@ -505,12 +689,13 @@
    "s": {
     "titel": "Wer weiß Bescheid?",
     "groesse": 13,
-    "lin": "4"
+    "lin": "4",
+    "klasse": "3"
    },
    "bs": [
     {
      "anw": "Wo findest du eine Antwort? Verbinde.",
-     "text": "Wie sah der Platz früher aus? = altes Ansichtsbild\nWie haben Oma und Opa hier gespielt? = Oma und Opa fragen\nWann wurde das Denkmal errichtet? = Inschrift lesen\nWas geschah vor sehr langer Zeit im Ort? = Chronik\nWelche alten Dinge gab es hier? = Stadtmuseum",
+     "text": "Wie sah der Platz früher aus? = altes Ansichtsbild\nWie haben ältere Leute hier gespielt? = ältere Leute fragen\nWelche Namen stehen am Denkmal? = Inschrift lesen\nWas geschah vor langer Zeit im Ort? = Chronik\nWelche alten Geräte gab es hier? = Stadtmuseum",
      "reihe": [
       3,
       0,
@@ -529,8 +714,8 @@
      "typ": "aufgabe"
     },
     {
-     "anw": "Diese Quelle nutzen wir, weil …",
-     "loesung": "Zum Beispiel: Wir lesen in der Chronik, weil dort Ereignisse aus der Geschichte des Ortes stehen.",
+     "anw": "Wen fragen wir oder wo lesen wir nach? Warum dort?",
+     "loesung": "Zum Beispiel: Wir lesen in der Chronik nach, weil dort steht, was früher im Ort geschah.",
      "niveau": 2,
      "z": 2,
      "lin": "",

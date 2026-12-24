@@ -161,13 +161,9 @@
     "tz": [
      2
     ],
-    "lehrer": "Gibt jeder Gruppe eine Läusejäger-Karte und das Forscherblatt. Liest schwierige Wörter vor.\nFragt: „Was frisst euer Tier? Was braucht es, damit es bei uns bleibt?“\nLässt jede Gruppe ihr Tier den anderen vorstellen.",
-    "kinder": "Lesen ihre Karte, betrachten das Bild und erzählen in der Gruppe, was ihr Tier tut.\nSchreiben die Namen unter die Bilder auf dem Forscherblatt.\nStellen ihr Tier in zwei Sätzen vor.",
+    "lehrer": "Gibt jeder der 5 Gruppen eine Läusejäger-Karte und jedem Kind das Forscherblatt. Liest die Karten auf Wunsch vor.\nFragt: „Was frisst euer Tier? Was ist das Besondere an ihm?“\nLässt jede Gruppe ihr Tier den anderen vorstellen und die Karte dabei an die Tafel hängen.",
+    "kinder": "Lesen ihre Karte, betrachten das Bild und erzählen in der Gruppe, was ihr Tier tut.\nStellen ihr Tier in zwei Sätzen vor.\nSchreiben nach jeder Vorstellung den Namen unter das passende Bild.",
     "medien": [
-     {
-      "typ": "blatt",
-      "ref": "b1"
-     },
      {
       "typ": "blatt",
       "ref": "b2"
@@ -175,23 +171,38 @@
      {
       "typ": "thema",
       "ref": "schulgarten/nuetzlinge?abschnitt=steckbriefe",
-      "name": "Steckbriefe „Feinde der Blattlaus“"
+      "name": "Steckbriefe"
      },
      {
       "typ": "werkz",
       "ref": "timer",
       "name": "Timer"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Läusejäger-Karten"
      }
     ],
-    "kommentar": "Jede Gruppe wird Expertin für ein Tier und braucht die anderen, um das ganze Blatt zu füllen. Die kurzen Karten halten den Leseaufwand für Klasse 2 klein, die Bilder helfen beim Wiedererkennen.",
+    "kommentar": "Jede Gruppe weiß etwas, das die anderen brauchen, um ihr Blatt zu füllen. So wird zugehört. Ein Satz oder zwei je Karte halten den Leseaufwand für Klasse 2 klein.",
     "auftrag": [
      "15 Minuten",
      "Lest eure Karte, merkt euch zwei Dinge und schreibt die Namen unter die Bilder.",
      "In der Tischgruppe",
      "Bild auf der Karte, Wörter zum Abschreiben auf dem Blatt, Steckbriefe",
      "Fertig, wenn alle Bilder einen Namen haben und ihr zwei Dinge über euer Tier sagen könnt.",
-     "Vergleicht die Namen mit der Lösung an der Tafel.",
+     "Vergleicht die Namen mit den Karten an der Tafel.",
      "Läusejäger-Karte und Forscherblatt"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Lesen den Tiernamen und den ersten Satz der Karte und zeigen beim Vorstellen auf das Bild."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Erklären beim Vorstellen auch die Besonderheit, zum Beispiel was eine Larve ist, und stellen der nächsten Gruppe eine Frage."
+     }
     ]
    },
    {
@@ -208,15 +219,20 @@
     "tz": [
      3
     ],
-    "lehrer": "Markiert ein Feld als „Bohnenbeet“. Spielt zuerst ohne Jäger: Alle paar Sekunden ruft sie eine wartende Laus dazu.\nSpielt dann mit zwei Marienkäfern: Gefangene Läuse setzen sich an den Rand.\nFragt nach jeder Runde: „Wie viele Läuse sitzen noch auf der Bohne?“",
-    "kinder": "Spielen Läuse, die auf der Bohne stehen und sich nur auf kleiner Fläche bewegen.\nZählen nach jeder Runde die Läuse auf dem Beet und vergleichen.\nBeschreiben: „Wenn der Marienkäfer Läuse frisst, werden es weniger.“",
+    "lehrer": "Markiert ein Feld als „Bohnenbeet“ und stellt 8 Kinder als Läuse hinein.\nRunde 1 ohne Jäger: Klatscht alle paar Sekunden, jedes Mal kommt eine wartende Laus dazu.\nRunde 2 mit 2 Marienkäfern: Angetippte Läuse gehen zurück an den Rand und dürfen beim nächsten Klatschen wieder hinein.\nFragt nach jeder Runde: „Wie viele Läuse sind auf der Bohne?“ und am Ende: „Was war anders? Was zeigt das Spiel nicht?“",
+    "kinder": "Spielen Läuse und Marienkäfer und gehen nur.\nZählen nach jeder Runde die Läuse im Beet und vergleichen die Zahlen.\nBeschreiben: „Wenn der Marienkäfer Läuse frisst, werden es weniger.“\nSagen: „In echt krabbeln gefressene Läuse nicht zurück.“",
     "medien": [
      {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Spielregeln Läusejagd"
+     },
+     {
       "typ": "frei",
-      "name": "Kreide oder Seil für das Beet, zwei Mützen oder Tücher für die Marienkäfer"
+      "name": "Kreide oder Seil, 2 Tücher für die Marienkäfer"
      }
     ],
-    "kommentar": "Das Spiel macht aus der Aussage „Der Käfer frisst Läuse“ eine erlebte Veränderung der Zahl. Es ist ein Modell: Kinder zählen selbst und vergleichen. Zugleich ist es die Bewegung der Stunde."
+    "kommentar": "Das Spiel macht aus „Der Käfer frisst Läuse“ eine gezählte Veränderung. Weil Gefangene zurück an den Rand gehen, sitzt niemand bis zum Ende draußen. Die Frage nach den Grenzen verhindert, das Spiel für die Wirklichkeit zu halten."
    },
    {
     "phase": "Ohrwurmtopf bauen",
@@ -232,8 +248,8 @@
     "tz": [
      4
     ],
-    "lehrer": "Zeigt einen fertigen Ohrwurmtopf. Fragt: „Warum hängen wir ihn umgedreht in den Baum?“\nVerteilt Blumentöpfe, Holzwolle und Schnur und zieht selbst die Schnur durch das Loch.\nSucht mit den Gruppen Obstbäume aus und hängt die Töpfe auf.",
-    "kinder": "Stopfen die Holzwolle fest in den Topf und prüfen, dass sie nicht herausfällt.\nHalten den Topf, während die Schnur befestigt wird.\nBringen ihren Topf in den Garten und helfen beim Aufhängen.",
+    "lehrer": "Zeigt den Mustertopf und fragt: „Wozu ist er offen nach unten? Warum die Holzwolle?“\nVerteilt an 5 Gruppen Topf, Holzwolle, Schnur und Stöckchen und hilft beim Knoten.\nLässt zuerst die Schnur durch das Loch ziehen, dann stopfen.\nGeht mit den Gruppen zu den Obstbäumen und hängt jeden Topf so auf, dass er einen Ast berührt.",
+    "kinder": "Binden die Schnur um die Mitte des Stöckchens und ziehen das freie Ende von innen durch das Loch.\nStopfen die Holzwolle fest in den Topf und schütteln vorsichtig.\nBringen den Topf in den Garten und helfen beim Aufhängen.",
     "medien": [
      {
       "typ": "blatt",
@@ -241,7 +257,7 @@
      },
      {
       "typ": "frei",
-      "name": "je Gruppe: Blumentopf aus Ton mit Loch, Holzwolle, Schnur, Stöckchen als Knebel"
+      "name": "je Gruppe: Blumentopf aus Ton mit Loch, Holzwolle, Schnur, Stöckchen"
      },
      {
       "typ": "werkz",
@@ -249,15 +265,25 @@
       "name": "Timer"
      }
     ],
-    "kommentar": "Die Kinder tun etwas, das den Nützlingen hilft, und sehen die Wirkung später selbst. Der umgedrehte Topf mit Holzwolle ist leicht zu bauen und führt zur Frage, warum Tiere ein Versteck brauchen.",
+    "kommentar": "Die Kinder stellen selbst her, was einem Nützling hilft. Dass der Topf den Ast berühren muss, führt zur Frage, wie der Ohrwurm hineinkommt, nämlich krabbelnd.",
     "auftrag": [
      "18 Minuten",
      "Baut in eurer Gruppe einen Ohrwurmtopf und hängt ihn auf.",
      "In der Tischgruppe mit festen Aufgaben",
      "Bauanleitung, vorgemachter Topf, Hilfe beim Knoten",
      "Fertig, wenn die Holzwolle fest sitzt und der Topf im Baum hängt.",
-     "Schüttelt vorsichtig: Die Holzwolle bleibt drin.",
+     "Vorsichtig schütteln: Die Holzwolle bleibt drin.",
      "Ohrwurmtopf nach der Bauanleitung"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Übernehmen feste Aufgaben: Schnur halten, Holzwolle stopfen, Topf tragen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Binden die Schnur, wählen den Platz im Baum und begründen ihn."
+     }
     ]
    },
    {
@@ -278,11 +304,17 @@
     "kinder": "Raten Ben, zum Beispiel „Warte, hilf den Jägern und sprühe nicht“.\nOrdnen die Bilder der Jäger um die Laus.\nÜberlegen, dass ein Marienkäfer ohne Läuse nichts zu fressen hat.",
     "medien": [
      {
-      "typ": "frei",
-      "name": "Tafelbild mit Bildkarten der Läusejäger"
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Tafelbild"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Läusejäger-Karten"
      }
     ],
-    "kommentar": "Die Rückkehr zu Ben bündelt, was die Gruppen herausgefunden haben. Die letzte Frage öffnet den Blick dafür, dass es nicht nur gute und böse Tiere gibt [[lkb 121]]."
+    "kommentar": "Die Rückkehr zu Ben bündelt, was die Gruppen herausgefunden haben. Die letzte Frage zeigt, dass auch ein Schädling für einen Helfer wichtig ist."
    },
    {
     "phase": "Übung",
@@ -348,8 +380,8 @@
     "kommentar": "Der Kontrollgang verbindet die Stunde mit dem Gartenjahr. Die Daumenprobe zeigt, wer in der nächsten Stunde noch einmal die Bilder braucht."
    }
   ],
-  "material": "Ein Zweig oder Blatt mit Blattläusen, weißes Tuch, Lupen, leere Flasche mit Schild „Gift“ als Zeichen\nJe Gruppe: eine ausgeschnittene Läusejäger-Karte, ein Blumentopf aus Ton mit Loch, Holzwolle, Schnur, ein Stöckchen als Knebel\nFür das Spiel: Kreide oder Seil, zwei Mützen oder Tücher\nFür die Lehrkraft: fertiger Ohrwurmtopf, Bildkarten der Läusejäger für die Tafel, Timer\nArbeitsblätter: Läusejäger-Karten, Forscherblatt, Bauanleitung mit Sternaufgaben, dazu die Steckbriefe aus dem Thema der App",
-  "notizen": "Didaktischer Schwerpunkt\n– Eine Einsicht: Tiere, die Blattläuse fressen, helfen dem Garten. Wir können ihnen ein Zuhause geben, statt Gift zu spritzen.\n– Die Kinder erleben die Räuber-Beute-Beziehung im Spiel als Veränderung der Zahl der Läuse.\n– Der Ohrwurm frisst auch süßes Obst und zarte Pflänzchen. Das kann bei Rückfragen ehrlich gesagt werden.\n\nDifferenzierung\n– Basis: Bilder und Namenswörter zum Abschreiben, Lückentext mit Wortspeicher, zwei Tiere nennen.\n– Erweitert: alle fünf Tiere nennen, Sternaufgaben zum Gift und zu den Marienkäfern ohne Läuse.\n– Sprache: Die Wörter Blattlaus, Larve, fressen, Jäger und Versteck hängen mit Bild an der Tafel.\n\nWenn die Zeit knapp wird\n– Das Spiel nur einmal mit Jägern spielen oder den Ohrwurmtopf am Nachmittag aufhängen.\n\nSicherheit\n– Tiere nicht anfassen, Läuse und Zweige nur anschauen.\n– Vor dem Gang in den Garten Allergien gegen Insektenstiche abfragen.\n– Die Flasche mit dem Schild „Gift“ ist leer und bleibt bei der Lehrkraft.\n– Beim Aufhängen nicht auf Bäume klettern, die Lehrkraft hängt hoch auf.",
+  "material": "1 Zweig oder Blatt mit Blattläusen (oder Foto), weißes Tuch, Lupen, leere Flasche mit Schild „Gift“\nJe Gruppe (5): 1 Blumentopf aus Ton mit Loch, Holzwolle, Schnur, 1 Stöckchen\nSpiel: Kreide oder Seil, 2 Tücher\nLehrkraft: fertiger Ohrwurmtopf, Timer\nReserve: je Paar 10 Zehnerstreifen",
+  "notizen": "Erwartete Ergebnisse\n– Lückentext: Blattläuse, Helfer, Holzwolle.\n– Fangspiel: in Runde 2 sind weniger Läuse im Beet als in Runde 1.\nPlan B\n– Keine Läuse zu finden: Foto zeigen.\n– Regen: Spiel in der Turnhalle, Töpfe später aufhängen.\n– Zeit knapp: nur eine Spielrunde mit Jägern, nachdem Runde 1 besprochen ist.\nSicherheit\n– Tiere nicht anfassen. Allergien gegen Stiche vorher erfragen.\n– Die Flasche mit dem Schild „Gift“ ist leer und bleibt bei der Lehrkraft.\n– Niemand klettert auf Bäume, hoch hängt nur die Lehrkraft.\nGut zu wissen\n– Der Ohrwurm frisst auch süßes Obst und zarte Pflänzchen.",
   "sachanalyse": "Blattläuse und ihre Feinde\n– Blattläuse sind wohl die häufigsten und lästigsten Pflanzenschädlinge, in Europa gibt es etwa 800 Arten [[gaf 76]]\n– Gegen Blattläuse helfen Schlupfwespen, Schwebfliegen, Marienkäfer und Florfliegen [[gaf 76]]\n– Ein einziger Marienkäfer vertilgt pro Tag durchschnittlich 50 Blattläuse [[gaf 77]]\n– Ameisen melken den süßen Honigtau der Blattläuse und schützen sie dafür vor Fressfeinden [[gaf 77]]\nNützlinge fördern statt Gift\n– Biologischer Pflanzenschutz ist im ökologischen Schulgarten die erste Wahl gegen Schädlinge [[lkb 66–67]]\n– Die Larven der Florfliegen fressen Blattläuse und heißen Blattlauslöwen, Florfliegenkästen bieten ihnen Unterschlupf [[lkb 66–67]]\n– Ohrwürmer fressen viele Kleininsekten an Obstbäumen und nehmen mit Holzwolle gefüllte, umgekehrt in die Bäume gehängte Blumentöpfe an [[lkb 66–67]]\n– Biozide schädigen auch Nützlinge wie räuberische Arten und Bestäuber [[lkb 64–65]]\nEinordnung\n– Die Einteilung in Nützlinge und Schädlinge ist einseitig: Ohne Blattläuse gibt es keine Marienkäfer [[lkb 121]]\n– Ein Marienkäfer mit wenigen Punkten ist nicht jünger als einer mit vielen [[lkb 125]]",
   "lernvoraussetzungen": "Die Kinder kennen aus dem Garten oder von zu Hause Marienkäfer und andere kleine Tiere. Dass viele Tiere Blattläuse fressen und dass man ihnen helfen kann, ist für die meisten neu. Kurze Sätze lesen sie mit Unterstützung, Regeln für die Arbeit im Garten sind bekannt.",
   "lv": {
@@ -434,109 +466,131 @@
    "Die Schülerinnen und Schüler können nach dem Fangspiel mit eigenen Worten die Räuber-Beute-Beziehung zwischen Marienkäfer und Blattlaus beschreiben.",
    "Die Schülerinnen und Schüler können in der Gruppe nach der Bauanleitung sorgfältig einen Ohrwurmtopf bauen.",
    "Die Schülerinnen und Schüler können am Beispiel der Bohnen mit Blattläusen mit eigenen Worten begründen, warum Tiere als Helfer besser sind als Gift."
-  ]
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Läusejäger-Karten",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Marienkäfer: Ich fresse am Tag etwa 50 Blattläuse.",
+      "r": "",
+      "bild": "bilder/schulgarten/fibel/marienkaefer.webp"
+     },
+     {
+      "v": "Florfliege: Meine Larven heißen Blattlauslöwen. Sie fressen Läuse.",
+      "r": "",
+      "bild": "bilder/schulgarten/fibel/florfliege.webp"
+     },
+     {
+      "v": "Schwebfliege: Viele meiner Larven jagen Blattläuse.",
+      "r": "",
+      "bild": "bilder/schulgarten/fibel/schwebfliege.webp"
+     },
+     {
+      "v": "Schlupfwespe: Ich lege mein Ei in die Laus. Meine Larve frisst sie von innen.",
+      "r": "",
+      "bild": "bilder/schulgarten/fibel/schlupfwespe.webp"
+     },
+     {
+      "v": "Ohrwurm: Ich fresse gern Läuse. Ich ziehe in Töpfe mit Holzwolle ein.",
+      "r": "",
+      "bild": "bilder/schulgarten/fibel/ohrwurm.webp"
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Spielregeln Läusejagd",
+    "art": "text",
+    "text": "Feld = Bohnenbeet. 8 Kinder stehen als Blattläuse darin, die anderen warten am Rand. Nur gehen, nicht rennen.\n\nRunde 1 (ohne Jäger, 1 Minute): Bei jedem Klatschen kommt eine wartende Laus dazu. Danach zählen alle.\n\nRunde 2 (mit 2 Marienkäfern, 1 Minute): Wieder 8 Läuse, wieder klatschen. Wer angetippt wird, geht zurück an den Rand und kann beim nächsten Klatschen wieder hinein. Danach zählen und vergleichen."
+   },
+   {
+    "id": "k3",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Wer kann uns gegen die Läuse helfen?\n\n            Marienkäfer\n   Florfliege      |      Schwebfliege\n              Blattlaus\n   Schlupfwespe            Ohrwurm\n\nVon jedem Jäger zeigt ein Pfeil zur Blattlaus. Er heißt: „frisst“.\nGift trifft auch die Helfer.\nOhne Blattläuse fehlt dem Marienkäfer das Futter."
+   }
+  ],
+  "vorher": [
+   {
+    "t": "Nach Blattläusen an einem Zweig suchen (Frühsommer). Ersatzfoto bereithalten.",
+    "tage": 7
+   },
+   {
+    "t": "Allergien gegen Insektenstiche erfragen.",
+    "tage": 7
+   },
+   {
+    "t": "5 Blumentöpfe aus Ton mit Loch, Holzwolle, Schnur und Stöckchen besorgen, einen Mustertopf bauen.",
+    "tage": 7
+   },
+   {
+    "t": "Obstbäume mit erreichbaren Ästen auswählen und die Erlaubnis zum Aufhängen klären.",
+    "tage": 3
+   },
+   {
+    "t": "Läusejäger-Karten drucken und schneiden, Blätter kopieren.",
+    "tage": 1
+   },
+   {
+    "t": "Läusezweig holen.",
+    "tage": 0
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Wie lange reicht das Futter?",
+   "min": 6,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Aufgaben bearbeiten",
+    "Unterrichtsgespräch"
+   ],
+   "tz": [
+    3,
+    5
+   ],
+   "lehrer": "Legt jedem Paar 10 Zehnerstreifen als 100 Blattläuse hin: „Auf unserer Bohne sitzen 100 Läuse. Ein Marienkäfer frisst an einem Tag etwa 50. Wie lange reichen sie? Und bei zwei Käfern?“\nFragt: „Was macht der Käfer, wenn alle Läuse weg sind?“",
+   "kinder": "Legen jeden Tag 5 Streifen weg und antworten: „Ein Käfer braucht 2 Tage, zwei Käfer 1 Tag.“\nÜberlegen: „Dann sucht er woanders Läuse.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "je Paar 10 Zehnerstreifen aus dem Rechenmaterial"
+    }
+   ],
+   "kommentar": "Die Zahl vom Kartenblatt wird mit dem Rechnen bis 100 verbunden und führt zum Gedanken, dass der Helfer die Beute braucht. 50 ist ein Durchschnitt und im Modell gerundet. Lohnt sich nach der Übung für schnelle Paare."
+  },
+  "dida": {
+   "exemplar": "Die Blattlaus und ihre Jäger stehen für das Verhältnis von Räuber und Beute im Garten. An fünf Tieren sieht man, dass viele verschiedene Jäger eine Beute nutzen können. Der Ohrwurmtopf zeigt daran, wie man einen Helfer gezielt unterstützt, statt den Schädling zu bekämpfen.",
+   "gegenwart": "Marienkäfer kennen und mögen die Kinder, Blattläuse haben manche an Pflanzen auf dem Balkon oder im Schulgarten gesehen. Ohrwürmer finden viele eher unheimlich. Dass alle diese Tiere miteinander zu tun haben, ist den meisten nicht klar.",
+   "zukunft": "Wer fressen und gefressen werden als Beziehung versteht, kann später Nahrungsketten und Netze aufbauen. Die Frage, was man statt Gift tun kann, führt zum biologischen Gärtnern und zu weiteren Nisthilfen. Der Kontrollgang übt, nach Tagen wieder nachzuschauen.",
+   "struktur": "Die Blattlaus schadet der Pflanze, die Jäger fressen die Blattlaus und brauchen sie als Futter. Ein Gift trifft Beute und Jäger zugleich. Ein Versteck hält einen Jäger in der Nähe. Die vier Beziehungen hängen aneinander.",
+   "zugang": "Der echte Zweig mit Läusen und Bens Plan, Gift zu spritzen, stellen ein Problem, das entschieden werden muss. Das Fangspiel lässt die Kinder selbst zählen, was Jäger bewirken. Die Karten mit Bild und einem Satz sind auch für schwache Leser zugänglich.",
+   "bildung": "Die Kinder erfahren, dass Tiere im Garten voneinander leben und dass Menschen dabei eingreifen, zum Guten oder zum Schlechten. Sie erleben, dass sie selbst etwas für Helfer tun können. Damit verbindet sich die Haltung, erst hinzuschauen, bevor man etwas vernichtet.",
+   "reduktion": "Ausgewählt sind fünf Jäger der Blattlaus, die Ameise als Beschützerin bleibt weg. Jäger und Helfer meinen hier auch die Schlupfwespe, die ihr Ei in die Laus legt. Im Spiel kehren gefangene Läuse zurück, damit alle mitspielen. Dass die Zahl der Läuse auch ohne Jäger aus anderen Gründen schwankt, bleibt unerwähnt.",
+   "lernaufgabe": "„Finde heraus, wer uns gegen die Läuse helfen kann, und baue einem Helfer ein Versteck.“ Die Aufgabe geht vom Problem auf der Bohne aus, verlangt Wissen aus den Karten und endet in einer Handlung, deren Wirkung man später nachprüft.",
+   "methodik": "Die Vermutung kommt vor den Karten, damit die Kinder ihr Vorwissen zeigen. Das Gruppenvorstellen ersetzt einen Lehrervortrag über fünf Tiere. Gespielt wird zwischen Lesen und Bauen, weil Bewegung dort nötig ist und die Zahl der Läuse sichtbar wird. Erst wenn die Kinder wissen, wozu, bauen sie den Topf.",
+   "diff": "Alle lernen Jäger kennen, spielen und bauen. Basis: ein Satz der Karte, Wörter zum Abschreiben, Lückentext mit Wortspeicher, feste Aufgabe beim Bau. Erweitert: Besonderheiten erklären, die Sternaufgaben zwei und drei, den Platz im Baum begründen. Wer beim Lesen nach zwei Minuten stockt, bekommt die Karte vorgelesen.",
+   "schwierig": "Kinder ekeln sich vor Läusen oder Ohrwürmern: nur anschauen lassen und das Tier als Teil der Geschichte benennen. Die Schnur rutscht durch das Loch: Stöckchen quer und die Schnur in der Mitte knoten. Im Spiel wird gerannt: stoppen und mit „nur gehen“ neu starten.",
+   "momente": "Beim Vermuten zeigt sich, ob ein Kind an Tiere oder nur an Spritzmittel denkt. Nach der zweiten Spielrunde sieht man, ob es die kleinere Zahl auf die Jäger zurückführt. Beim Rat an Ben wird hörbar, ob es „Gift trifft auch die Helfer“ in eigenen Worten sagen kann."
+  }
  },
  "blaetter": [
-  {
-   "id": "b1",
-   "name": "Läusejäger-Karten",
-   "s": {
-    "titel": "Läusejäger-Karten",
-    "groesse": 16
-   },
-   "bs": [
-    {
-     "titel": "Marienkäfer",
-     "text": "Ich fresse am Tag etwa **50** Blattläuse.",
-     "stil": "rahmen",
-     "align": "links",
-     "typ": "kasten"
-    },
-    {
-     "src": "bilder/schulgarten/fibel/marienkaefer.webp",
-     "ratio": 0.75,
-     "breite": 27,
-     "align": "mitte",
-     "rahmen": false,
-     "unter": "",
-     "typ": "bild"
-    },
-    {
-     "titel": "Florfliege",
-     "text": "Meine Larven heißen Blattlauslöwen. Sie fressen Läuse.",
-     "stil": "rahmen",
-     "align": "links",
-     "typ": "kasten"
-    },
-    {
-     "src": "bilder/schulgarten/fibel/florfliege.webp",
-     "ratio": 0.75,
-     "breite": 27,
-     "align": "mitte",
-     "rahmen": false,
-     "unter": "",
-     "typ": "bild"
-    },
-    {
-     "titel": "Schwebfliege",
-     "text": "Viele meiner Larven jagen Blattläuse.",
-     "stil": "rahmen",
-     "align": "links",
-     "typ": "kasten"
-    },
-    {
-     "src": "bilder/schulgarten/fibel/schwebfliege.webp",
-     "ratio": 0.75,
-     "breite": 27,
-     "align": "mitte",
-     "rahmen": false,
-     "unter": "",
-     "typ": "bild"
-    },
-    {
-     "typ": "umbruch"
-    },
-    {
-     "titel": "Schlupfwespe",
-     "text": "Ich lege mein Ei in die Laus. Meine Larve frisst die Laus von innen.",
-     "stil": "rahmen",
-     "align": "links",
-     "typ": "kasten"
-    },
-    {
-     "src": "bilder/schulgarten/fibel/schlupfwespe.webp",
-     "ratio": 0.75,
-     "breite": 27,
-     "align": "mitte",
-     "rahmen": false,
-     "unter": "",
-     "typ": "bild"
-    },
-    {
-     "titel": "Ohrwurm",
-     "text": "Ich fresse gern Läuse. Ich ziehe in Töpfe mit Holzwolle ein.",
-     "stil": "rahmen",
-     "align": "links",
-     "typ": "kasten"
-    },
-    {
-     "src": "bilder/schulgarten/fibel/ohrwurm.webp",
-     "ratio": 0.75,
-     "breite": 27,
-     "align": "mitte",
-     "rahmen": false,
-     "unter": "",
-     "typ": "bild"
-    }
-   ]
-  },
   {
    "id": "b2",
    "name": "Forscherblatt: Unsere Läusejäger",
    "s": {
     "titel": "Wer jagt die Läuse?",
     "groesse": 15,
-    "lin": "2"
+    "lin": "2",
+    "klasse": "2"
    },
    "bs": [
     {
@@ -559,9 +613,9 @@
      "speicher": true,
      "luecken": "vokale",
      "kart": "paare",
-     "gr": 26,
+     "gr": 24,
      "gross": "normal",
-     "spalten": "0",
+     "spalten": "3",
      "anordnung": "oben",
      "lage": "unter",
      "zeilen": 1,
@@ -614,37 +668,37 @@
      ],
      "abl": {
       "schulgarten/fibel/marienkaefer": [
-       "schulgarten/fibel/springschwanz",
-       "schulgarten/fibel/schwalbenschwanz",
-       "schulgarten/fibel/schwebfliege"
+       "schulgarten/fibel/ameise",
+       "schulgarten/fibel/maulwurf",
+       "schulgarten/fibel/spinne"
       ],
       "schulgarten/fibel/florfliege": [
-       "schulgarten/fibel/igel",
-       "schulgarten/fibel/grasfrosch",
-       "schulgarten/fibel/zitronenfalter"
+       "schulgarten/fibel/tagpfauenauge",
+       "schulgarten/fibel/ameise",
+       "schulgarten/fibel/gartenschlaefer"
       ],
       "schulgarten/fibel/schwebfliege": [
-       "schulgarten/fibel/florfliege",
        "schulgarten/fibel/ohrwurm",
-       "schulgarten/fibel/eichhoernchen"
+       "schulgarten/fibel/kleiner-fuchs",
+       "schulgarten/fibel/regenwurm"
       ],
       "schulgarten/fibel/schlupfwespe": [
-       "schulgarten/fibel/eichhoernchen",
-       "schulgarten/fibel/springschwanz",
-       "schulgarten/fibel/kleiner-kohlweissling"
-      ],
-      "schulgarten/fibel/ohrwurm": [
-       "schulgarten/fibel/ameise",
+       "schulgarten/fibel/ohrwurm",
        "schulgarten/fibel/eichhoernchen",
        "schulgarten/fibel/springschwanz"
+      ],
+      "schulgarten/fibel/ohrwurm": [
+       "schulgarten/fibel/feldmaus",
+       "schulgarten/fibel/hauhechel-blaeuling",
+       "schulgarten/fibel/florfliege"
       ]
      },
      "pos": {
-      "schulgarten/fibel/marienkaefer": 0.26805433136012424,
-      "schulgarten/fibel/florfliege": 0.4917785371006743,
-      "schulgarten/fibel/schwebfliege": 0.4009625572578912,
-      "schulgarten/fibel/schlupfwespe": 0.8974392381951879,
-      "schulgarten/fibel/ohrwurm": 0.19085558015298199
+      "schulgarten/fibel/marienkaefer": 0.8080108101467042,
+      "schulgarten/fibel/florfliege": 0.29772717748302613,
+      "schulgarten/fibel/schwebfliege": 0.8320486796749532,
+      "schulgarten/fibel/schlupfwespe": 0.4776902548586107,
+      "schulgarten/fibel/ohrwurm": 0.3724357472306373
      }
     },
     {
@@ -671,13 +725,15 @@
    "name": "Ohrwurmtopf und Sternaufgaben",
    "s": {
     "titel": "Unser Ohrwurmtopf",
-    "groesse": 16
+    "groesse": 16,
+    "klasse": "2",
+    "lin": "2"
    },
    "bs": [
     {
      "nr": 1,
      "titel": "Ein Versteck für Ohrwürmer",
-     "auftrag": "1. Stopft Holzwolle fest in den Topf.\n2. Die Lehrkraft zieht die Schnur mit dem Stöckchen durch das Loch.\n3. Dreht den Topf um. Die Öffnung zeigt nach unten.\n4. Hängt ihn in einen Obstbaum.\n5. Schaut nach zwei Wochen vorsichtig nach.",
+     "auftrag": "1. Bindet die Schnur um das Stöckchen.\n2. Zieht die Schnur von innen durch das Loch.\n3. Stopft Holzwolle fest in den Topf.\n4. Hängt ihn mit der Öffnung nach unten in einen Obstbaum. Er berührt einen Ast.\n5. Schaut nach zwei Wochen vorsichtig nach.",
      "material": "Blumentopf, Holzwolle, Schnur, Stöckchen",
      "sozial": "gruppe",
      "zeit": 18,

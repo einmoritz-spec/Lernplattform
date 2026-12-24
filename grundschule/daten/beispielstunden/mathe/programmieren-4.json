@@ -1,0 +1,673 @@
+{
+ "thema": "mathe/programmieren",
+ "titel": "Vom Blatt zum Trinkbecher: Wer schreibt die Anleitung ohne Lücke?",
+ "kurz": "Zwei Teams lernen je eine Faltfigur, schreiben dazu eine Anleitung mit Bild und Satz, lassen sie vom anderen Team testen und verbessern sie.",
+ "klasse": "2",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "ein Quadrat nach Anweisung falten und die Faltschritte so mit Bild und Wort darstellen, dass ein anderes Kind sie ausführen kann",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "leitidee": "Raum und Form",
+   "quelle": {
+    "id": "th26-m-17",
+    "t": "ebene Figuren (Vierecke, Dreiecke, Kreise) herstellen (z. B. falten, ausschneiden, legen, spannen) und bzgl. ihrer Eigenschaften untersuchen"
+   }
+  },
+  "amk": [
+   "Mathematisch darstellen",
+   "Mathematisch kommunizieren"
+  ],
+  "kinderziel": "Heute schreibe ich eine Faltanleitung, die ein anderes Kind ohne Fragen versteht.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "beim Falten eines Quadrats",
+     "mass": "Schritt für Schritt",
+     "inhalt": "die Ecken, Kanten und die Mitte",
+     "op": "benennen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "I",
+    "pk": [
+     "Mathematisch kommunizieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit den Wortkarten in der Hand",
+     "erw": "und die Wörter „oben“, „unten“, „Spitze“ dazu benutzen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "für ein anderes Paar",
+     "mass": "in einer klaren Reihenfolge",
+     "inhalt": "eine Faltanleitung mit Bild und Pfeil",
+     "op": "festhalten"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mathematisch darstellen"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "durch Ordnen fertiger Schrittbilder und Ergänzen von Pfeilen",
+     "erw": "nur mit selbst vereinbarten Zeichen ohne Wörter"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "als Testpaar",
+     "mass": "genau nach dem Blatt",
+     "inhalt": "eine fremde Anleitung",
+     "op": "ausführen"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mathematisch kommunizieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit dem Partnerkind, das den Schritt laut vorliest oder zeigt",
+     "erw": "und dem Autorenpaar sagen, welches Zeichen unklar ist"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am eigenen Blatt",
+     "mass": "gezielt",
+     "inhalt": "den Schritt mit Punkt",
+     "op": "verbessern"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "III",
+    "pk": [
+     "Probleme mathematisch lösen"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit einem neuen Pfeil im Bild",
+     "erw": "durch Vergleichen zweier Möglichkeiten, den Schritt zu zeigen"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: „Falte die Ecke da hin“",
+    "min": 8,
+    "soz": [
+     "kl",
+     "ea"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Gibt jedem Kind ein Quadrat und sagt nur: „Falte die Ecke da hin.“\nLässt die Ergebnisse hochhalten und nebeneinanderlegen.\nFragt: „Warum sieht es überall anders aus? Was hätte ich sagen müssen?“\nKündigt an: „Ihr schreibt heute eine Anleitung, nach der ein anderes Paar ohne Fragen falten kann.“",
+    "kinder": "Falten irgendwie.\nVergleichen: „Meins ist ein Rechteck, deins ein Dreieck.“\nSchlagen vor: „Welche Ecke! Wohin genau!“\nHören den Auftrag.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "24 Quadrate 15 × 15 cm, 1 Quadrat in groß zum Zeigen"
+     }
+    ],
+    "kommentar": "Die unklare Ansage erzeugt sofort verschiedene Ergebnisse. Die Kinder spüren, warum genaue Wörter nötig sind."
+   },
+   {
+    "phase": "Zwei Teams lernen je eine Figur",
+    "min": 20,
+    "soz": [
+     "ga"
+    ],
+    "ort": "an Stationen",
+    "methoden": [
+     "Vormachen",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Teilt die Klasse in Team Becher und Team Hund zu je 6 Paaren. Ein Team sitzt an der Tafel, das andere mit dem Rücken dazu am anderen Ende.\nZeigt einem Team 10 Minuten die Figur Schritt für Schritt und fragt nach jedem Schritt: „Wie nennt ihr diese Stelle?“\nDann wechselt sie zum anderen Team.",
+    "kinder": "Das gelehrte Team faltet Schritt für Schritt mit, übt die Figur zweimal und behält je Paar eine fertige Figur als Muster.\nDas andere Team malt Zeichen auf die Wortkarten und vereinbart: „So zeichnen wir eine Ecke.“\nNach 10 Minuten tauschen die Teams die Plätze.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Wortkarten zum Zeichnen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k6",
+      "name": "Faltschritte für die Lehrkraft"
+     },
+     {
+      "typ": "frei",
+      "name": "je Kind 3 Quadrate, Stifte"
+     }
+    ],
+    "kommentar": "Weil jedes Team nur seine Figur kennt, ist der spätere Test echt. Die Wortkarten geben dem wartenden Team eine sinnvolle Aufgabe.",
+    "teile": [
+     {
+      "n": "Team Becher",
+      "t": "Lernt zuerst bei der Lehrkraft die fünf Faltschritte. Danach zeichnet es Zeichen auf die Wortkarten."
+     },
+     {
+      "n": "Team Hund",
+      "t": "Zeichnet zuerst Zeichen auf die Wortkarten, mit dem Rücken zur Tafel. Danach lernt es den Hundekopf."
+     }
+    ]
+   },
+   {
+    "phase": "Unsere Anleitung entsteht",
+    "min": 22,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Schreiben",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Teilt jedem Paar einen Bogen aus: „Jede Zeile ist ein Schritt: Bild mit Pfeil und darunter ‚Falte …‘.“\nZeigt am Beispiel, wie ein Pfeil zeigt, wohin die Ecke wandert, ohne eine Figur vorzumachen.\nGeht herum und fragt: „Wohin genau? Woran erkennt das Testpaar die Stelle?“\nErinnert die Autoren: „Faltet euer Muster vorsichtig auf, wenn ihr einen Schritt vergessen habt.“",
+    "kinder": "Ein Kind faltet den Schritt langsam, das andere zeichnet ihn, dann wechseln sie.\nSchreiben „Falte die … auf die …“.\nPrüfen am Ende jedes Schrittes: „Steht die Ecke im Satz?“",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Schrittbilder Becher (Basis)"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Schrittbilder Hundekopf (Basis)"
+     },
+     {
+      "typ": "frei",
+      "name": "Klebestifte, Scheren"
+     }
+    ],
+    "kommentar": "Beim Aufschreiben zeigt sich, was man beim Vormachen nur gefühlt hat. Die Zeilen begrenzen jeden Schritt auf eine Handlung.",
+    "auftrag": [
+     "22 Minuten",
+     "Schreibt zu jedem Schritt Bild, Pfeil und Satz.",
+     "Zu zweit, abwechselnd falten und zeichnen",
+     "Wortkarten und eigene Zeichen",
+     "Fertig, wenn alle fünf Zeilen voll sind.",
+     "Selbst noch einmal nach dem Blatt falten",
+     "Bogen „Unsere Faltanleitung“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Auf dem A3-Bogen die Schrittbilder in die richtige Reihenfolge bringen, ins Bildfeld kleben, die Pfeile selbst einzeichnen und „Falte …“ mit Wörtern von den Wortkarten ergänzen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Anleitung ohne Wörter: Im Satzfeld stehen nur eure Zeichen und Pfeile."
+     }
+    ]
+   },
+   {
+    "phase": "Testlauf beim anderen Team",
+    "min": 16,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Partnerkontrolle",
+     "Beobachten"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Setzt jedes Becher-Paar zu einem Hunde-Paar. Liest die Testregel vor.\nStartet mit dem Becher-Paar als Test, nach 8 Minuten wird getauscht.\nAchtet darauf, dass die Autoren nur zeigen, wo der Punkt hinkommt.\nSchreibt auf die Tafel: „Wo ist euer Punkt?“",
+    "kinder": "Das Testpaar faltet ein neues Quadrat nur nach dem Blatt, ein Kind liest, eines faltet.\nDie Autoren schweigen und setzen Punkte.\nBeide halten am Ende die Figur hoch und vergleichen mit der Vorlage der Autoren.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "karten",
+      "ref": "k7",
+      "name": "Satz und Regeln für den Test"
+     },
+     {
+      "typ": "frei",
+      "name": "je Paar 2 neue Quadrate, Klebepunkte"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Weil die Autoren schweigen, muss das Blatt allein verständlich sein. Die Punkte zeigen genau, welcher Schritt noch zwei Deutungen zulässt."
+   },
+   {
+    "phase": "Verbessern, neu testen, Wasserprobe",
+    "min": 16,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Versuch"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Sagt: „Schaut eure Punkte an und bessert nur diese Zeilen aus.“\nSchickt das verbesserte Blatt zu einem Paar des anderen Teams, das es noch nicht kennt.\nRuft die Becher-Paare nacheinander mit Tablett und Wasser zur Probe.",
+    "kinder": "Prüfen ihre Zeile: neuer Pfeil, genaueres Wort, größeres Bild.\nTesten das neue Blatt beim fremden Paar.\nBecher-Paare gießen wenig Wasser in den Becher und zählen bis 10. Hunde-Paare zeigen ihren Hund am Tisch.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "Tablett, Krug mit wenig Wasser, Handtuch, neue Quadrate"
+     }
+    ],
+    "kommentar": "Erst ein neuer Test zeigt, ob die Änderung geholfen hat. Die Wasserprobe macht das Gefaltete zum brauchbaren Ding."
+   },
+   {
+    "phase": "Reflexion: Was braucht eine gute Anleitung?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Blitzlicht"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Legt zwei Blätter nebeneinander: „Bei welchem hätte ich sofort gewusst, was zu tun ist? Warum?“\nSammelt drei Regeln an der Tafel.\nFragt: „Wer bekommt unsere Anleitung?“ Schlägt die Parallelklasse vor und sammelt die besten Blätter ein.",
+    "kinder": "Zeigen Stellen auf den Blättern.\nNennen Regeln: „Ein Bild pro Schritt“, „Pfeil zeigt wohin“, „immer dasselbe Wort für Ecke“.\nUnterschreiben mit ihrem Zeichen und geben ab.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "Tafel, Kreide"
+     }
+    ],
+    "kommentar": "Die Regeln stammen aus eigenen Fehlern. Die Parallelklasse als Leserin gibt der Sorgfalt einen echten Anlass."
+   }
+  ],
+  "material": "Quadrate 15 × 15 cm aus Kopierpapier: etwa 180 Stück\n12 Arbeitsbögen und 6 Ersatzbögen (für Basis-Paare auf A3 vergrößert), Klebestifte, Scheren, Stifte, 40 Klebepunkte\n1 Tablett, 1 Krug mit wenig Wasser, 1 Handtuch",
+  "notizen": "Plan B\n– Zeit knapp: Kein zweiter Test, die Punkte werden verbessert und am Folgetag geprüft.\n– Früh fertig: die Figur mit einem größeren Quadrat falten und vergleichen.\nErwartete Ergebnisse\n– Je Paar ein Blatt mit fünf Schritten. Der Becher hält wenig Wasser kurz.\nSicherheit\n– Wasserprobe nur über dem Tablett, Nässe sofort wischen. Scheren nur zum Ausschneiden der Schrittbilder.\nOrganisation\n– Die Teams sitzen Rücken an Rücken an zwei Enden des Raums.",
+  "sachanalyse": "Anleitung und Programm\n– Beim Beschreiben von Faltanleitungen mit einem Wortspeicher lassen sich Ähnlichkeiten zur Programmiersprache finden [[pkdinfstat 46]]\n– Faltanleitungen sind eine Station, an der präzises Beschreiben geübt wird [[pkdinfstat 41–54]]\n– Eine Programmiersprache hat einen begrenzten Wortschatz, mit dem Sachverhalte beschrieben werden [[pkedform 5]]\n– Die Schritte eines Algorithmus müssen eindeutig sein [[giprim]]\nLernen mit Anleitungen\n– Gefordert ist gewissenhaftes Testen statt einfachem Ausprobieren [[giprim]]\n– Ein Wortspeicher kann wichtige Begriffe sichern [[pkedform 8]]\n– Häufige Wechsel zwischen Bild, Zeichen und Sprache sind vor allem am Anfang eine Herausforderung [[pkedform 8]]",
+  "lernvoraussetzungen": "Die Kinder können ein Blatt Kante auf Kante falten, kennen Wörter wie oben, unten, links und rechts und schreiben kurze Sätze mit vorgegebenem Satzanfang.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Kante auf Kante falten",
+     "kb": "methode",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "kurze Sätze mit einem Satzanfang schreiben",
+     "kb": "sach",
+     "tz": [
+      2,
+      4
+     ]
+    },
+    {
+     "t": "mit einem Partnerkind abwechselnd arbeiten",
+     "kb": "selbst",
+     "tz": [
+      2,
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "„Da hin“ ist für alle so klar wie für den Sprechenden."
+    },
+    {
+     "t": "Die Testpaare haben schlecht gefaltet, wenn etwas schiefgeht."
+    }
+   ],
+   "kons": [
+    {
+     "t": "fertige Schrittbilder zum Ordnen für die Basis",
+     "art": "diff"
+    },
+    {
+     "t": "Anleitung nur mit Zeichen für Erweitert",
+     "art": "diff"
+    },
+    {
+     "t": "Wortkarten mit eigenen Zeichen",
+     "art": "sprache"
+    },
+    {
+     "t": "Quadrate vorher zuschneiden, Basis-Bogen in A3",
+     "art": "material"
+    },
+    {
+     "t": "zwei Teams mit dem Rücken zueinander",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Beide Figuren selbst mit dem Kopierpapier falten und prüfen, ob der Becher wenig Wasser kurz hält",
+    "tage": 3
+   },
+   {
+    "t": "180 Quadrate 15 × 15 cm schneiden",
+    "tage": 2
+   },
+   {
+    "t": "12 Bögen und 6 Ersatzbögen kopieren, Bögen für Basis-Paare auf A3, Karten drucken und schneiden",
+    "tage": 1
+   },
+   {
+    "t": "Parallelklasse fragen, ob sie eine Anleitung testen möchte",
+    "tage": 2
+   }
+  ],
+  "karten": [
+   {
+    "id": "k3",
+    "name": "Schrittbilder Becher (Basis)",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "basis",
+    "saetze": 3,
+    "liste": [
+     {
+      "v": "",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><g fill='none' stroke='%231e2633' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'><polygon points='4,52 36.8,52 43.6,35.6 32,24'/><polygon points='20.4,35.6 43.6,35.6 36.8,52'/><polyline points='20.4,35.6 27.2,52' stroke-dasharray='3 4'/></g></svg>"
+     },
+     {
+      "v": "",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><g fill='none' stroke='%231e2633' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'><polygon points='32,4 60,32 32,60 4,32'/><polyline points='4,32 60,32' stroke-dasharray='3 4'/></g></svg>"
+     },
+     {
+      "v": "",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><g fill='none' stroke='%231e2633' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'><polygon points='20.4,35.6 43.6,35.6 36.8,52 27.2,52'/><polyline points='20.4,35.6 32,47.2 43.6,35.6'/><polyline points='20.4,35.6 32,24 43.6,35.6' stroke-dasharray='3 4'/></g></svg>"
+     },
+     {
+      "v": "",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><g fill='none' stroke='%231e2633' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'><polygon points='4,52 60,52 32,24'/><polyline points='43.6,35.6 36.8,52' stroke-dasharray='3 4'/></g></svg>"
+     },
+     {
+      "v": "",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><g fill='none' stroke='%231e2633' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'><polygon points='27.2,52 36.8,52 43.6,35.6 32,24 20.4,35.6'/><path d='M20.4 35.6L36.8 52M43.6 35.6L27.2 52'/><polyline points='20.4,35.6 43.6,35.6' stroke-dasharray='3 4'/></g></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Schrittbilder Hundekopf (Basis)",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "basis",
+    "saetze": 3,
+    "liste": [
+     {
+      "v": "",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><g fill='none' stroke='%231e2633' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'><polygon points='24,16 60,16 32,44 10,22'/><polygon points='24,16 10,22 10.2,30.5'/><polyline points='40,16 54,22' stroke-dasharray='3 4'/></g></svg>"
+     },
+     {
+      "v": "",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><g fill='none' stroke='%231e2633' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'><polygon points='32,4 60,32 32,60 4,32'/><polyline points='4,32 60,32' stroke-dasharray='3 4'/></g></svg>"
+     },
+     {
+      "v": "",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><g fill='none' stroke='%231e2633' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'><polygon points='24,16 40,16 54,22 32,44 10,22'/><polygon points='24,16 10,22 10.2,30.5'/><polygon points='40,16 54,22 53.8,30.5'/><polyline points='24,36 32,28 40,36'/><circle cx='25' cy='23' r='2.5'/><circle cx='39' cy='23' r='2.5'/><circle cx='32' cy='30' r='1.8'/></g></svg>"
+     },
+     {
+      "v": "",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><g fill='none' stroke='%231e2633' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'><polygon points='4,16 60,16 32,44'/><polyline points='24,16 10,22' stroke-dasharray='3 4'/></g></svg>"
+     },
+     {
+      "v": "",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><g fill='none' stroke='%231e2633' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'><polygon points='24,16 40,16 54,22 32,44 10,22'/><polygon points='24,16 10,22 10.2,30.5'/><polygon points='40,16 54,22 53.8,30.5'/><polyline points='24,36 40,36' stroke-dasharray='3 4'/></g></svg>"
+     }
+    ]
+   },
+   {
+    "id": "k5",
+    "name": "Wortkarten zum Zeichnen",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 12,
+    "liste": [
+     {
+      "v": "Ecke",
+      "r": "",
+      "bild": "malen"
+     },
+     {
+      "v": "Kante",
+      "r": "",
+      "bild": "malen"
+     },
+     {
+      "v": "Mitte",
+      "r": "",
+      "bild": "malen"
+     },
+     {
+      "v": "Spitze",
+      "r": "",
+      "bild": "malen"
+     },
+     {
+      "v": "falten",
+      "r": "",
+      "bild": "malen"
+     },
+     {
+      "v": "nach oben",
+      "r": "",
+      "bild": "malen"
+     },
+     {
+      "v": "nach unten",
+      "r": "",
+      "bild": "malen"
+     },
+     {
+      "v": "wenden",
+      "r": "",
+      "bild": "malen"
+     },
+     {
+      "v": "öffnen",
+      "r": "",
+      "bild": "malen"
+     }
+    ]
+   },
+   {
+    "id": "k6",
+    "name": "Faltschritte für die Lehrkraft",
+    "art": "text",
+    "text": "Vorbereitung: quadratisches Papier 15 × 15 cm.\n\nBecher\n1. Das Quadrat auf die Spitze legen. Untere Ecke auf die obere Ecke falten.\n2. Lange Kante unten. Die rechte Ecke so zur linken Kante falten, dass die neue obere Kante gerade liegt.\n3. Die linke Ecke auf die Ecke rechts falten, wo die erste Faltung endet.\n4. Die vordere Spitze nach vorne herunterklappen.\n5. Die hintere Spitze nach hinten klappen. Öffnen: Der Becher ist fertig.\n\nHundekopf\n1. Obere Ecke auf die untere Ecke falten.\n2. Lange Kante oben. Die linke Ecke schräg nach unten klappen, ein Ohr.\n3. Die rechte Ecke genauso klappen.\n4. Die vordere untere Spitze ein Stück nach oben klappen.\n5. Augen und Nase malen."
+   },
+   {
+    "id": "k7",
+    "name": "Satz und Regeln für den Test",
+    "art": "text",
+    "text": "Unsere Testregel: Das Testpaar faltet nur, was auf dem Blatt steht. Die Autoren schweigen.\nBleibt das Testpaar stecken, kleben die Autoren einen Punkt an diesen Schritt.\nBei zwei Möglichkeiten darf das Testpaar die falsche wählen."
+   }
+  ],
+  "ziele": [
+   "Der Schüler kann beim Falten eines Quadrats Schritt für Schritt die Ecken, Kanten und die Mitte benennen.",
+   "Der Schüler kann für ein anderes Paar in einer klaren Reihenfolge eine Faltanleitung mit Bild und Pfeil festhalten.",
+   "Der Schüler kann als Testpaar genau nach dem Blatt eine fremde Anleitung ausführen.",
+   "Der Schüler kann am eigenen Blatt gezielt den Schritt mit Punkt verbessern."
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Ein Satz, vier Faltungen",
+   "min": 6,
+   "soz": [
+    "pa",
+    "kl"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Think-Pair-Share"
+   ],
+   "tz": [
+    1,
+    4
+   ],
+   "lehrer": "Sagt: „Falte eine Ecke zur Mitte.“ Jedes Kind faltet ein neues Quadrat.\nFragt: „Legt eure Blätter zu zweit nebeneinander. Gleich oder verschieden? Macht den Satz so genau, dass nur eines herauskommt.“\nZeichnet ein Quadrat an die Tafel und markiert die gemeinte Ecke.",
+   "kinder": "Falten und vergleichen: Die Blätter sehen verschieden aus, je nachdem, welche Ecke gewählt wurde.\nVerbessern: „Falte die obere rechte Ecke zur Mitte.“\nPrüfen den neuen Satz am Nachbarkind.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "24 Quadrate 15 × 15 cm"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn die Teams früh getestet haben. Der Satz klingt genau und lässt doch vier Möglichkeiten, so schärft er den Blick für das eigene Blatt."
+  },
+  "dida": {
+   "exemplar": "Eine Faltanleitung ist ein Fall, in dem eine Beschreibung sofort an einem Gegenstand geprüft wird: Wer ungenau schreibt, bekommt eine andere Figur. Daran lässt sich für jede Anleitung lernen, dass Schritte eindeutig und geordnet sein müssen und dass erst fremde Leser die Lücken finden.",
+   "gegenwart": "Zweitklässler falten Hüte und Schiffchen und erklären Spiele, meist mit den Händen und Wörtern wie „so“ und „da“. Die Stunde nimmt ihnen die Hände weg, denn die Autoren dürfen beim Test nicht sprechen. So wird das genaue Wort nötig.",
+   "zukunft": "Das Wechseln zwischen Handlung, Bild und Satz brauchen die Kinder bei Bauplänen, Vorgangsbeschreibungen und Programmen. Die Wörter Ecke, Kante und Mitte werden in der Geometrie zu Bausteinen, mit denen sie Figuren beschreiben.",
+   "struktur": "Jeder Faltschritt setzt die Form voraus, die der vorige erzeugt hat. Eine Angabe braucht drei Dinge: welches Teil bewegt wird, wohin es kommt und in welcher Lage das Blatt liegt. Fehlt eines davon, sind mehrere Ergebnisse möglich.",
+   "zugang": "Der Satz „Falte die Ecke da hin“ führt bei 24 Kindern zu verschiedenen Blättern, die nebeneinander liegen. Die Frage nach dem Grund führt zum Auftrag. Zwei Teams mit verschiedenen Figuren machen den Test echt, weil niemand die fremde Figur kennt.",
+   "reduktion": "Zwei Figuren mit je fünf Schritten, ohne Fachzeichen für Berg und Tal. Die Kinder vereinbaren eigene Zeichen und Pfeile. Ein Programm für einen Computer verlangt noch strengere Regeln, die Forderung nach einer Handlung je Zeile und nach eindeutigen Wörtern ist aber dieselbe.",
+   "methodik": "Jedes Team lernt durch Vormachen nur seine Figur und wird dadurch zur Expertin für diese eine Anleitung. Danach folgen Schreiben, Testen mit Schweigegebot, Verbessern und ein neuer Test bei einem anderen Paar. Eine fertige Anleitung zum Nachfalten zeigte nicht, wo eigene Sätze versagen.",
+   "diff": "Alle lernen eine Figur, liefern eine Anleitung und testen eine fremde. Basis ordnet fertige Schrittbilder auf dem A3-Bogen, zeichnet Pfeile und ergänzt Wörter. Erweitert schreibt nur mit eigenen Zeichen. Die Lehrkraft entscheidet in der zweiten Phase: Wer die Figur beim zweiten Mal nicht allein falten kann, bekommt die Bilder.",
+   "schwierig": "Die Autoren zeichnen die fertige Figur statt den Schritt: ein Schritt je Zeile, vor dem Zeichnen nur diesen Schritt falten. Ein Team hat seine Figur vergessen: das Muster vorsichtig auffalten. Testpaare gelten als schuld, wenn die Figur misslingt: Die Testregel erinnern, dass der Punkt an den Schritt kommt und nicht an das Kind."
+  }
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Faltanleitung",
+   "s": {
+    "titel": "Unsere Faltanleitung",
+    "groesse": 15,
+    "lin": "2",
+    "klasse": "2"
+   },
+   "bs": [
+    {
+     "anw": "Diese Anleitung ist für:",
+     "loesung": "den Becher oder den Hundekopf",
+     "niveau": 0,
+     "z": 1,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Schritt",
+       "Bild mit Pfeil (zeichnen oder kleben)",
+       "Falte … (Satz oder Zeichen)",
+       "Punkt"
+      ],
+      [
+       "1",
+       "",
+       "",
+       ""
+      ],
+      [
+       "2",
+       "",
+       "",
+       ""
+      ],
+      [
+       "3",
+       "",
+       "",
+       ""
+      ],
+      [
+       "4",
+       "",
+       "",
+       ""
+      ],
+      [
+       "5",
+       "",
+       "",
+       ""
+      ]
+     ],
+     "zl": 6,
+     "sp": 4,
+     "kopf": true,
+     "zh": 29,
+     "align": "links",
+     "breiten": "inhalt",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": true
+    }
+   ]
+  }
+ ]
+}

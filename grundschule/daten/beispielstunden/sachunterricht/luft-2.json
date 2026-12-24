@@ -120,7 +120,7 @@
     "medien": [
      {
       "typ": "frei",
-      "name": "2 Blätter A4, eine Spielfigur"
+      "name": "2 Blätter A4, 1 Spielfigur"
      }
     ],
     "kommentar": "Gleiches Gewicht und verschiedene Form lenken den Blick von „schwer fällt schneller“ auf die Luft. Die Spielfigur gibt dem Forschen ein Ziel."
@@ -132,7 +132,7 @@
      "ga",
      "kl"
     ],
-    "ort": "am Platz",
+    "ort": "im Schulhaus",
     "methoden": [
      "Erkunden",
      "Think-Pair-Share"
@@ -181,7 +181,7 @@
      },
      {
       "typ": "frei",
-      "name": "je Gruppe Folienquadrate, Faden, Klebeband, Schere, Lineal, 4 Wäscheklammern"
+      "name": "je Gruppe Folienquadrate (2 mit 20 cm, 2 mit 40 cm), Faden, Klebeband, Schere, Lineal, 4 Wäscheklammern"
      }
     ],
     "kommentar": "Jedes Kind baut selbst, die Gruppe hat danach Vergleichspaare. Die vorgeschnittenen Quadrate sparen Zeit für das Forschen.",
@@ -217,10 +217,6 @@
       "ref": "b1"
      },
      {
-      "typ": "frei",
-      "name": "je Gruppe 2 kleine und 2 große Schirme"
-     },
-     {
       "typ": "werkz",
       "ref": "timer",
       "name": "Timer"
@@ -252,19 +248,29 @@
      2,
      3
     ],
-    "lehrer": "Gibt jedem Tandem eine Forscherkarte: „Dritte Größe“ (Basis) oder „Du änderst etwas“ (Erweitert).\nFragt die Erweitert-Tandems: „Was änderst du? Was bleibt gleich?“\nLässt vor dem Test die Vermutung eintragen.\nSagt bei Loch und Fadenlänge: „Das Ergebnis ist offen. Schreibt auf, was ihr seht, auch wenn es kein Unterschied ist.“\nSammelt nach dem Test Folienreste ein.",
-    "kinder": "Basis: bauen zu zweit einen Schirm mit 30 cm und testen ihn gegen ihren kleinen und großen.\nErweitert: bauen einen zweiten großen Schirm mit Loch, 60-cm-Fäden oder zwei Klammern und testen ihn gegen ihren unveränderten großen.\nTragen Vermutung und dreimal das Ergebnis in Zeile 2 ein.\nWer früher fertig ist, bearbeitet die Aufgaben unten auf dem Blatt.",
+    "lehrer": "Gibt jedem Zweierteam eine Forscherkarte.\nFragt die Teams mit eigener Änderung: „Was ändert ihr? Was bleibt gleich?“\nLässt vor dem Test die Vermutung eintragen.\nSagt bei Loch und Fadenlänge: „Das Ergebnis ist offen. Schreibt auf, was ihr seht, auch wenn es kein Unterschied ist.“\nSammelt nach dem Test die Folienreste ein.",
+    "kinder": "Lesen ihre Karte.\nBauen, vermuten und testen dreimal.\nTragen Vermutung und Ergebnisse in Zeile 2 ein.\nWer früher fertig ist, bearbeitet die Aufgaben unten auf dem Blatt.",
     "medien": [
      {
       "typ": "blatt",
       "ref": "b1"
      },
      {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Forscherkarte: Dritte Größe"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Forscherkarte: Ihr ändert etwas"
+     },
+     {
       "typ": "frei",
-      "name": "Forscherkarten, 30-cm- und 40-cm-Quadrate, Faden, Klammern"
+      "name": "Quadrate mit 30 und 40 cm, Faden, Klammern"
      }
     ],
-    "kommentar": "Die Basis übt dieselbe Frage mit einer Zwischengröße und kann vorhersagen. Die Erweiterung plant selbst einen fairen Vergleich, denn der unveränderte Schirm bleibt als Maßstab.",
+    "kommentar": "Die dritte Größe lässt sich vorhersagen und festigt die Regel. Wer selbst etwas ändert, muss entscheiden, was gleich bleiben muss, und behält dafür den unveränderten Schirm als Maßstab.",
     "auftrag": [
      "16 Minuten",
      "Untersucht eure Forscherfrage mit einem fairen Test.",
@@ -273,6 +279,16 @@
      "Fertig, wenn Vermutung und drei Versuche eingetragen sind.",
      "Prüft: Ist wirklich nur eine Sache anders?",
      "Forscherfrage"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Bauen den Schirm mit 30 cm nach den vier Bildern und vergleichen ihn mit ihrem kleinen und ihrem großen Schirm."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Bauen einen zweiten großen Schirm mit genau einer Änderung und vergleichen ihn mit dem unveränderten."
+     }
     ]
    },
    {
@@ -300,8 +316,18 @@
       "ref": "b1"
      },
      {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Wortkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Tafelbild"
+     },
+     {
       "typ": "frei",
-      "name": "2 Wortkarten, Federball, Bild Segelboot, Windrad"
+      "name": "1 Federball, 1 Bild eines Segelboots, 1 Windrad"
      }
     ],
     "kommentar": "Aus vielen Einzeltests wird eine Erklärung. Der Blick auf Segel und Windrad zeigt, dass bewegte Luft auch antreiben kann, und überträgt die Einsicht."
@@ -320,20 +346,20 @@
     "tz": [
      4
     ],
-    "lehrer": "Fragt: „Ein Kind sagt: Mein Schirm ist schöner, also fällt er langsamer. Was antwortet ihr?“\nFragt: „Wie soll ein Schirm für ein rohes Ei aussehen? Gebt einen Tipp.“\nLässt mit dem Daumen zeigen: „Ich kann fair testen.“\nLässt reihum sagen: „Die Luft …“",
-    "kinder": "Antworten: „Schön zählt nicht, die Größe zählt.“\nRaten: „Groß, damit er viel Luft fängt.“\nZeigen ihre Einschätzung.\nSagen: „Die Luft bremst den Schirm“, „Die Luft treibt das Segelboot an.“",
+    "lehrer": "Fragt: „Ein Kind sagt: Mein Schirm ist schöner, also fällt er langsamer. Was antwortet ihr?“\nFragt: „Eine Figur soll sanft landen. Welchen Tipp gebt ihr, und warum?“\nLässt mit dem Daumen zeigen: „Ich kann fair testen.“\nLässt reihum sagen: „Die Luft …“",
+    "kinder": "Antworten: „Schön zählt nicht, die Größe zählt.“\nSagen: „Ein großer Schirm, weil er mehr Luft fängt.“\nZeigen ihre Einschätzung.\nSagen: „Die Luft bremst den Schirm.“ „Die Luft treibt das Segelboot an.“",
     "medien": [
      {
       "typ": "frei",
-      "name": "ein großer Schirm"
+      "name": "1 großer Schirm"
      }
     ],
     "kommentar": "Die beiden Fälle prüfen, ob die Kinder die Größe als Ursache nutzen. Der Satz reihum bündelt die Einsicht in eigenen Worten."
    }
   ],
-  "material": "Je Kind: Blatt „Testprotokoll“; je Gruppe (6): 1 große Pappe (etwa 50 mal 70 cm), 1 Schere, 1 Lineal, 1 Rolle Klebeband, 1 Knäuel dünner Faden\nFolienquadrate aus dünnen Müllbeuteln, vorher zugeschnitten: 12 mit 20 cm, 18 mit 40 cm (davon 6 für die Forscherfrage), 6 mit 30 cm, dazu einige Ersatz\n45 gleiche Wäscheklammern aus Holz (Springer), ein Sack für Folienreste\nForscherkarten: „Dritte Größe: Baut den Schirm mit 30 cm. Wo landet er zwischen klein und groß?“ (Basis); „Du änderst etwas: Loch in der Mitte (etwa 5 cm), Fäden mit 60 cm oder eine zweite Klammer. Nur eines!“ (Erweitert)\nWortkarten „landet später“, „landet früher“, „mehr Luft“, „stärker gebremst“\nLehrkraft: 2 Blätter A4, 1 Spielfigur, 1 Musterschirm, 1 Federball, Bild eines Segelboots, 1 Windrad\nVorher ausprobieren: Aus hoch gestreckten Armen muss sich jeder Schirm öffnen und der 40-cm-Schirm in drei Versuchen hintereinander später landen als der 20-cm-Schirm. Sonst bei beiden zwei Klammern verwenden.",
-  "notizen": "Didaktischer Schwerpunkt\n– Eine Eigenschaft: Luft bremst. Dass Luft Platz braucht, kommt hier nicht vor.\n– Fair testen heißt: nur eine Sache ändern. Das ist das Methodenziel und wird bei jedem Test erfragt.\n– Bei Loch und Fadenlänge kein Ergebnis vorgeben.\n– „Schwerer fällt schneller“ gilt hier für denselben Schirm mit zwei Klammern, nicht als Regel für alle fallenden Dinge.\nTafelbild\n– Überschrift: Die Luft bremst.\n– Skizze: kleiner und großer Schirm mit Pfeilen der Luft von unten.\n– Ein großer Schirm fängt mehr Luft. Die Luft bremst ihn stärker. Er landet später.\n– Luft kann auch antreiben: Segelboot, Windrad.\nDifferenzierung\n– Basis: nach den vier Bildern bauen, Test 1 und 30-cm-Schirm, Wortkarten für den Weil-Satz, Aufgabe mit einem Stern.\n– Erweitert: eigene Änderung (Loch, Fadenlänge, Gewicht), Aufgabe mit drei Sternen.\n– Wer schlecht knoten kann, bekommt Hilfe vom Tandempartner, klebt aber selbst.\n– Wer die Arme nicht hoch heben kann, gibt das Kommando oder ist Schiedsrichter und lässt von einem anderen Kind fallen.\nSicherheit\n– Folie nie über Kopf oder Gesicht ziehen, Reste sofort in den Sack.\n– Nicht auf Stühle oder Tische steigen. Höher fallen lässt nur die Lehrkraft vom Boden aus.\n– Fäden nicht um Hals oder Finger wickeln.\nWenn die Zeit knapp wird\n– Test 2 nur für die schnellen Tandems, die anderen testen die 30 cm als Vorführung.",
-  "sachanalyse": "Luft bremst\n– Luft bietet jeder Bewegung einen Widerstand, zum Beispiel beim Fallschirm oder beim Laufen mit Regenschirm [[wodz 33]]\nBewegte Luft\n– Wind ist bewegte Luft [[dwdwe]]\n– Wind treibt an und wird technisch genutzt: Segelboote, Windmühlen und Windräder [[wodz 33]]\nForschen und Ordnen\n– Beim Ordnen von Fallschirm, Federball, Segelboot und Windmühle nach „Luft bremst“ und „Luft treibt an“ entstehen oft eigene Kategorien der Kinder [[hart13 11]]\n– Wie stark der Wind weht, lässt sich an seinen Auswirkungen schätzen, die Beaufort-Skala reicht von 0 bis 12 [[dwdbft]]\n– Vor dem Versuch zu sagen, was man denkt, ist schon Teil des Lernens [[hartinger18 58]]\nVorstellungen der Kinder\n– Wer Luft für „nichts“ hält, kann auch schwer verstehen, wie Schall weitergegeben wird [[boeschl18 135]]\n– „Das Windrad macht den Wind“ ist vom Föhn her nachvollziehbar und ein guter Gesprächsanlass [[hartinger18 57]]",
+  "material": "Je Kind: Testprotokoll\nJe Gruppe (6): 1 Pappe (etwa 50 mal 70 cm), 1 Schere, 1 Lineal, 1 Rolle Klebeband, 1 Knäuel dünner Faden\nFolienquadrate aus dünnen Müllbeuteln: 12 mit 20 cm, 16 mit 30 cm, 20 mit 40 cm; 48 gleiche Wäscheklammern aus Holz; 1 Sack für Reste\nLehrkraft: 2 Blätter A4, 1 Spielfigur, 1 Musterschirm, 1 Federball, 1 Bild eines Segelboots, 1 Windrad",
+  "notizen": "Plan B\n– Zeit knapp: Test 2 nur für schnelle Teams, die 30 cm testet die Lehrkraft vor.\n– Kein freier Gang: Pappe im Klassenraum mit beiden Händen kräftig durch die Luft schwenken.\nErwartete Ergebnisse\n– 40 cm landet später als 20 cm, 30 cm dazwischen. Zwei Klammern: früher unten. Loch und lange Fäden: offen, der Unterschied ist oft klein.\nSicherheit\n– Folie nie über Kopf oder Gesicht ziehen, Reste sofort in den Sack.\n– Nicht auf Stühle oder Tische steigen. Fäden nicht um Hals oder Finger wickeln.\nOrganisation\n– Wer schlecht knoten kann, bekommt Hilfe, klebt aber selbst.\n– Wer die Arme nicht hoch heben kann, gibt das Kommando oder ist Schiedsrichter.",
+  "sachanalyse": "Luft bremst\n– Luft bietet jeder Bewegung einen Widerstand, zum Beispiel beim Fallschirm oder beim Laufen mit Regenschirm [[wodz 33]]\nBewegte Luft\n– Wind ist bewegte Luft [[dwdwe]]\n– Wind treibt an und wird technisch genutzt: Segelboote, Windmühlen und Windräder [[wodz 33]]\nForschen und Ordnen\n– Beim Ordnen von Fallschirm, Federball, Segelboot und Windmühle nach „Luft bremst“ und „Luft treibt an“ entstehen oft eigene Kategorien der Kinder [[hart13 11]]\n– Luft ist unsichtbar, aber nicht nichts [[dwdlu]]\n– Vor dem Versuch zu sagen, was man denkt, ist schon Teil des Lernens [[hartinger18 58]]\nVorstellungen der Kinder\n– Luft hat Gewicht: Ein Liter wiegt etwa 1,3 Gramm [[wodz 33]]\n– „Das Windrad macht den Wind“ ist vom Föhn her nachvollziehbar und ein guter Gesprächsanlass [[hartinger18 57]]",
   "lernvoraussetzungen": "Die Kinder wissen, dass Luft überall ist, haben Wind erlebt und können mit Schere, Klebeband und Lineal umgehen. Dass Luft eine Bewegung bremst, haben viele noch nicht gezielt untersucht. Arbeiten zu zweit und zu viert ist bekannt.",
   "lv": {
    "vw": [
@@ -408,7 +434,132 @@
    "Der Schüler kann mit der Bildanleitung aus Folie, Faden und Wäscheklammer funktionstüchtig einen Fallschirm bauen.",
    "Der Schüler kann beim Falltest zu zweit fair, also mit nur einem Unterschied, zwei Fallschirme vergleichen.",
    "Der Schüler kann an den Ergebnissen der Falltests in einem Satz mit „weil“ begründen, warum der größere Schirm langsamer sinkt."
-  ]
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Forscherkarte: Dritte Größe",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "basis",
+    "saetze": 8,
+    "liste": [
+     {
+      "v": "Baut zu zweit einen Schirm mit 30 cm. Vermutet: Landet er vor oder nach eurem kleinen und eurem großen Schirm? Testet gegen beide.",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Forscherkarte: Ihr ändert etwas",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "erw",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Ändert nur eines an einem großen Schirm: ein Loch in der Mitte (etwa 5 cm), Fäden mit 60 cm oder zwei Klammern. Testet gegen den unveränderten.",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Wortkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "landet früher",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "landet später",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "mehr Luft",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "stärker gebremst",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Die Luft bremst.\n\n(Skizze: kleiner und großer Schirm, Pfeile der Luft von unten)\n\nEin großer Schirm fängt mehr Luft.\nDie Luft bremst ihn stärker.\nEr landet später.\n\nBewegte Luft kann auch antreiben: Segelboot, Windrad."
+   }
+  ],
+  "vorher": [
+   {
+    "t": "Alle Schirme einmal bauen und testen: Der 40-cm-Schirm muss dreimal hintereinander später landen als der 20-cm-Schirm, sonst bei beiden zwei Klammern nehmen",
+    "tage": 7
+   },
+   {
+    "t": "Aus dünnen Müllbeuteln zuschneiden: 12 Quadrate mit 20 cm, 16 mit 30 cm, 20 mit 40 cm",
+    "tage": 2
+   },
+   {
+    "t": "Einen Musterschirm bauen, Karten drucken, Material je Gruppe packen",
+    "tage": 1
+   },
+   {
+    "t": "Einen Flur oder freien Gang für die Pappen klären",
+    "tage": 1
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Gleiche Folie, weniger Fläche",
+   "min": 7,
+   "soz": [
+    "pa"
+   ],
+   "ort": "an Stationen",
+   "methoden": [
+    "Versuch",
+    "Think-Pair-Share"
+   ],
+   "tz": [
+    3,
+    4
+   ],
+   "lehrer": "Gibt jedem Zweierteam einen Streifen Klebeband: „Nehmt eure zwei großen Schirme. Klebt bei einem die Folie locker zu einem Bündel zusammen.“\nFragt vorher: „Beide wiegen fast gleich. Was wird geschehen?“\nFragt nach dem Test: „Was war anders, was war gleich?“",
+   "kinder": "Vermuten, lassen dreimal beide gleichzeitig fallen und sehen: Das Bündel ist früher unten.\nSagen: „Gleiche Folie, gleiche Klammer. Nur die Fläche ist kleiner. Darum bremst die Luft weniger.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "je Tandem 2 große Schirme aus Test 1, Klebeband"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn die Teams mit Test 2 früh fertig sind. Der große Schirm hat auch mehr Folie als der kleine. Hier bleibt das Gewicht fast gleich, so dass wirklich nur die Fläche den Unterschied macht."
+  },
+  "dida": {
+   "gegenwart": "Drittklässler kennen Fallschirme aus Filmen und von Spielfiguren und spüren Gegenwind beim Radfahren und am Regenschirm. Dass es in beiden Fällen dieselbe Ursache ist, haben die meisten nicht verbunden.",
+   "zukunft": "Faires Testen mit nur einem Unterschied ist das Werkzeug für alle späteren Versuche. Der Gedanke, dass Luft eine Bewegung bremst, trägt später Überlegungen zu Fahrzeugformen, Vogelflug und Bionik.",
+   "struktur": "Ein fallender Schirm wird nach unten gezogen und von der Luft unter ihm gebremst. Je größer die Fläche, desto mehr Luft ist im Weg und desto langsamer sinkt er. Mehr Gewicht bei gleicher Fläche lässt ihn schneller sinken. Beide Größen wirken gegeneinander.",
+   "exemplar": "Der Fallschirm steht für alle Dinge, bei denen die Form bestimmt, wie stark die Luft bremst, vom zerknüllten Blatt bis zum Federball. Das faire Vergleichen an ihm lässt sich auf jeden Versuch mit mehreren Einflüssen übertragen.",
+   "zugang": "Zwei gleiche Blätter, eines zerknüllt, fallen verschieden schnell. Das widerspricht der Idee, nur das Gewicht zähle. Mit der Pappe wird die bremsende Luft am Körper spürbar, bevor gebaut wird.",
+   "bildung": "Die Kinder erfahren, dass man eine Eigenschaft der Umwelt gezielt nutzen kann, wenn man sie untersucht hat. Sie erleben sich als Konstrukteure, deren Ergebnis von eigener Sorgfalt beim Bauen und Testen abhängt.",
+   "reduktion": "Die Erdanziehung wird nicht erklärt, der Luftwiderstand nur als Bremsen benannt. Messwerte in Sekunden gibt es nicht, verglichen wird, wer später landet. „Schwerer fällt schneller“ gilt hier für denselben Schirm mit mehr Klammern, nicht für alle fallenden Dinge.",
+   "lernaufgabe": "„Baut Fallschirme, die verschieden landen, und beweist mit einem fairen Test, woran es liegt.“ Die Kinder müssen bauen, vorhersagen und selbst entscheiden, was beim Vergleich gleich bleiben muss. Ein unerwartetes Ergebnis führt zurück zu Fäden, Höhe und Start.",
+   "methodik": "Gespürt wird vor dem Bauen, damit die Kinder schon eine Idee von der bremsenden Luft haben. Jedes baut einen eigenen Schirm, die Gruppe verfügt so über Vergleichspaare. Der erste Test ist für alle gleich, erst danach wird frei geforscht. Gleichzeitiges Loslassen ersetzt die Stoppuhr, die bei so kurzen Zeiten ungenau wäre.",
+   "diff": "Alle spüren, bauen, testen klein gegen groß und begründen. Basis baut eine dritte Größe und nutzt Wortkarten. Erweitert ändert selbst eine Eigenschaft und begründet die Fairness. Wer beim ersten Test ungleich loslässt oder verschiedene Höhen hält, bekommt vor Test 2 die Karte zur dritten Größe und ein geführtes Kommando.",
+   "schwierig": "Ein Schirm öffnet sich nicht: Fäden entwirren, Länge vergleichen, Schirm an der Mitte fassen und locker halten. Beide landen scheinbar zugleich: höher halten und eine Person in die Hocke schicken, die auf den Boden schaut. „Der große ist schwerer, darum müsste er früher unten sein“: an den ersten Versuch mit den Blättern erinnern.",
+   "momente": "Beim Falltest zeigt sich, ob Teams von selbst auf gleiche Höhe und gleichzeitiges Loslassen achten. Bei der Forscherfrage wird sichtbar, ob wirklich nur eines geändert wird. Im Weil-Satz zeigt sich, ob die Luft als Ursache vorkommt oder nur „weil er groß ist“."
+  }
  },
  "blaetter": [
   {
@@ -417,7 +568,8 @@
    "s": {
     "titel": "Sanfte Landung gesucht: Testprotokoll",
     "groesse": 13,
-    "lin": "4"
+    "lin": "4",
+    "klasse": "3"
    },
    "bs": [
     {

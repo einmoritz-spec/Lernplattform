@@ -1,0 +1,714 @@
+{
+ "thema": "sachunterricht/luft",
+ "titel": "Niemand saugt den Saft hoch: unser Erklärfilm zum Luftdruck",
+ "kurz": "Vierergruppen erforschen Heber, Saugnapf, Karte und Spritze und erklären in einem Film, dass die Luft von außen drückt.",
+ "klasse": "4",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Phänomene des Luftdrucks mit Versuchen erforschen und in einem Film mit einem Pfeilmodell erklären",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "quelle": {
+    "id": "th26-s-8",
+    "t": "Phänomene des Luftdrucks mit Hilfe von Versuchen oder Experimenten erforschen"
+   }
+  },
+  "kinderziel": "Ich erkläre in einem Film, was wirklich drückt, wenn etwas scheinbar saugt.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Versuch mit dem Trinkhalm",
+     "mass": "nachvollziehbar",
+     "inhalt": "eine eigene Vermutung darüber, was das Wasser im Halm hält,",
+     "op": "aufschreiben"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit einem Satzanfang „Ich vermute, …“",
+     "erw": "mit einer Begründung und dem Wort „Luft“"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an dem Phänomen der eigenen Gruppe",
+     "mass": "sorgfältig",
+     "inhalt": "mit und ohne eine Änderung den Versuch",
+     "op": "durchführen"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit der Forscherkarte Schritt für Schritt",
+     "erw": "und dazu am Dosenfall vorher vorhersagen, was das zweite Loch bewirkt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an der eigenen Versuchszeichnung",
+     "mass": "mit den zwei Pfeilsorten richtig",
+     "inhalt": "die Stellen, an denen die Luft stark oder schwach drückt,",
+     "op": "kennzeichnen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "durch richtiges Legen der zwei Pfeilsorten",
+     "erw": "und dazu die Zeichnung für den Dosenfall ohne Hilfe anfertigen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "im eigenen Erklärfilm",
+     "mass": "mit eigenen Worten",
+     "inhalt": "",
+     "op": "erklären",
+     "nach": "dass stärker drückende Luft von außen schiebt und nichts saugt"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit zwei vorbereiteten Sätzen am Pfeilbild",
+     "erw": "und dabei „saugen“ ausdrücklich richtigstellen und auf einen neuen Fall übertragen"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Wer hält das Wasser fest?",
+    "min": 10,
+    "soz": [
+     "ea",
+     "pa"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Think-Pair-Share"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Taucht einen durchsichtigen Trinkhalm in ein Wasserglas, legt den Finger oben darauf, hebt ihn heraus und wartet.\nNimmt den Finger weg.\nFragt: „Unten ist offen. Wer hält das Wasser fest?“\nLässt erst jedes Kind eine Vermutung auf einen Zettel schreiben, dann zu zweit vergleichen. Sammelt Vermutungen ohne Wertung.",
+    "kinder": "Schauen und staunen.\nSchreiben eine Vermutung.\nSagen: „Der Finger saugt es fest.“ „Die Luft unten drückt.“\nVergleichen zu zweit.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 durchsichtiger Trinkhalm, 1 Glas Wasser, 1 Wanne"
+     },
+     {
+      "typ": "frei",
+      "name": "24 Zettel"
+     }
+    ],
+    "kommentar": "Das herausgehobene Wasser widerspricht der Erwartung. Der Zettel hält die erste Idee fest, um sie am Ende zu prüfen."
+   },
+   {
+    "phase": "Modell: Die Luft drückt von allen Seiten",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Vormachen",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Hält eine Pappkarte hoch, zeichnet an der Tafel Pfeile von beiden Seiten darauf: „Die Luft drückt überall. Warum bewegt sich die Karte nicht?“\nZeigt einen Gefrierbeutel mit einem Schwamm darin, verschließt ihn um einen Trinkhalm und zieht Luft heraus: „Was passiert mit dem Schwamm? Wer drückt ihn zusammen?“\nFührt die zwei Pfeilsorten ein.\nSagt den Filmauftrag: „Zeigt Klasse 2, dass nichts saugt.“",
+    "kinder": "Antworten: „Von beiden Seiten gleich viel.“\nBeobachten, wie der Schwamm flach wird.\nSagen: „Innen ist weniger Luft, außen drückt mehr.“\nLegen an der Tafel die Pfeilkarten dazu.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Pappkarte, Gefrierbeutel, Schwamm, 1 Trinkhalm"
+     },
+     {
+      "typ": "karten",
+      "ref": "k7",
+      "name": "Tafelbild"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Pfeilkarten"
+     }
+    ],
+    "kommentar": "Ohne die Vorstellung, dass Luft von allen Seiten drückt, lässt sich kein Phänomen erklären. Der Beutel macht den Unterschied zwischen innen und außen sichtbar."
+   },
+   {
+    "phase": "Forschen: Vier Rätsel",
+    "min": 22,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Versuch",
+     "Beobachten"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Bildet 6 Vierergruppen: 2 mit Heber, 2 mit Karte, 1 mit Saugnapf, 1 mit Spritze.\nVerteilt Material und Drehplan und sagt: „Erst machen, dann ändern, dann Pfeile.“\nGeht herum und fragt: „Was ist innen, was außen? Wo drückt mehr?“\nGibt schnellen Gruppen den Forscherfall Dose.",
+    "kinder": "Führen den Versuch durch, halten Wannen unter Wasser.\nÄndern eine Sache und beschreiben den Unterschied.\nSkizzieren ihre Versuchsanordnung in den Drehplan und legen Pfeile.\nSagen: „Wenn Luft hineinkommt, hält es nicht mehr.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Forscherkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Pfeilkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Forscherfall Dose"
+     },
+     {
+      "typ": "karten",
+      "ref": "k6",
+      "name": "Erklärungen für die Lehrkraft"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "je Gruppe nach Rätsel: Trinkhalme (einer mit Loch), Saugnapf, Fliese und Schleifpapier, Becher mit glattem Rand, Karten, Spritze 20 ml ohne Nadel"
+     },
+     {
+      "typ": "frei",
+      "name": "Wannen, Tücher, 2 Dosen mit Loch"
+     }
+    ],
+    "kommentar": "Vier verschiedene Phänomene mit derselben Frage zwingen, den gemeinsamen Grund zu suchen. Die eine Änderung zeigt, was nötig ist.",
+    "auftrag": [
+     "22 Minuten",
+     "Macht den Versuch, ändert eine Sache und zeichnet Pfeile.",
+     "In der Vierergruppe",
+     "Forscherkarte, Pfeilkarten, Lehrkraft",
+     "Fertig, wenn Zeichnung mit Pfeilen und ein Satz im Drehplan stehen.",
+     "Zeigt eure Pfeile der Lehrkraft vor dem Drehen",
+     "Versuch und Drehplan"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Führt den Versuch mit der Forscherkarte vor und legt zu jeder Seite die richtige Pfeilkarte: außen stark, innen schwach."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Zeichnet die Pfeile frei, erklärt den Dosenfall vorher mit eigener Vermutung und prüft ihn dann."
+     }
+    ]
+   },
+   {
+    "phase": "Bewegungspause: Luftdruck spielen",
+    "min": 4,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Bewegungspause"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Stellt Paare auf, Handflächen aneinander: „Ihr seid die Luft innen und außen. Drückt gleich stark.“\nSagt: „Jetzt drückt die Innenluft schwächer. Was passiert?“",
+    "kinder": "Drücken gegeneinander, bewegen sich nicht.\nDer eine gibt nach, der andere schiebt ihn langsam ein Stück.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "freier Platz"
+     }
+    ],
+    "kommentar": "Das Gleichgewicht und sein Ende werden im eigenen Arm spürbar."
+   },
+   {
+    "phase": "Unser Erklärfilm",
+    "min": 22,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Präsentation",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     2,
+     3,
+     4
+    ],
+    "lehrer": "Verteilt die Rollenkarten und sagt: „Erst einmal proben, dann filmen. Höchstens eine Minute. Nur Hände im Bild.“\nErinnert: „Stellt das Wort ‚saugen‘ richtig.“\nHört bei jeder Gruppe einmal die Probe und gibt genau einen Tipp.\nHält die Kamera nur dort an, wo ein Gesicht ins Bild käme.",
+    "kinder": "Verteilen die Rollen.\nSchreiben ihren Sprechtext in den Drehplan.\nProben, filmen, schauen den Film an und drehen höchstens einmal neu.\nSagen: „Es sieht aus wie Saugen. In Wahrheit drückt die Außenluft.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Rollenkarten"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "6 Tablets mit Kamera"
+     }
+    ],
+    "kommentar": "Der Film verlangt eine Erklärung in eigenen Worten für jemanden, der den Versuch nicht kennt. Die Probe deckt Lücken auf, bevor aufgenommen wird.",
+    "auftrag": [
+     "22 Minuten",
+     "Plant vier Sätze, probt und filmt eure Erklärung.",
+     "In der Vierergruppe mit vier Rollen",
+     "Drehplan, Pfeilkarten, Tafelbild",
+     "Fertig, wenn der Film höchstens eine Minute dauert und das Wort „saugt“ richtigstellt.",
+     "Die Gruppe schaut den Film einmal an",
+     "Erklärfilm"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Übernimmt Versuch oder Pfeile: führt den Versuch vor und legt die Pfeile richtig, sagt dabei einen Satz."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Spricht die Erklärung und ergänzt am Ende einen neuen Fall, etwa die Dose mit nur einem Loch."
+     }
+    ]
+   },
+   {
+    "phase": "Premiere mit Prüfauftrag",
+    "min": 12,
+    "soz": [
+     "ga",
+     "kl"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Präsentation",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Bildet Gruppenpaare mit verschiedenen Rätseln und gibt die Prüfkarte: „Schaut den Film der anderen und prüft die drei Fragen.“\nZeigt danach zwei Filme für alle und fragt: „Was drückt hier? Von wo?“\nSchreibt die gemeinsame Antwort an die Tafel.",
+    "kinder": "Tauschen Tablets, schauen und geben Rückmeldung: „Die Pfeile waren klar.“ „Ihr habt einmal ‚zieht‘ gesagt.“\nAntworten: „Die Außenluft, von unten.“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Prüfkarte für die Zuschauer"
+     },
+     {
+      "typ": "frei",
+      "name": "6 Tablets, Beamer oder Bildschirm"
+     }
+    ],
+    "kommentar": "Alle schauen mit einem Auftrag, und jeder Film hat ein Publikum. Das spart die lange Vorführung aller sechs.",
+    "auftrag": [
+     "12 Minuten",
+     "Prüft den Film der anderen Gruppe mit drei Fragen.",
+     "Je zwei Gruppen",
+     "Prüfkarte",
+     "Fertig, wenn jede Frage beantwortet ist.",
+     "Die Gruppen sagen sich ein Lob und einen Tipp",
+     "Filmprüfung"
+    ]
+   },
+   {
+    "phase": "Reflexion: Und mein Saftpäckchen?",
+    "min": 10,
+    "soz": [
+     "ea",
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Exit-Ticket",
+     "Kreisgespräch"
+    ],
+    "tz": [
+     1,
+     4
+    ],
+    "lehrer": "Zeigt noch einmal den Trinkhalm und gibt die Vermutungszettel zurück.\nSagt: „Schreibe darunter, was du jetzt denkst.“\nFragt: „Du trinkst Saft mit dem Halm. Was saugt da?“\nLiest zwei Zettel vor und vergleicht mit den ersten.",
+    "kinder": "Ergänzen den Zettel.\nSagen: „In meinem Mund ist weniger Luft. Außen drückt die Luft den Saft hoch.“\nBesprechen: „Ich dachte zuerst, der Finger hält es fest.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Vermutungszettel"
+     },
+     {
+      "typ": "karten",
+      "ref": "k7",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Der Trinkhalm kehrt als Alltagsfall wieder. Der Vergleich beider Sätze macht den eigenen Lernweg sichtbar."
+   }
+  ],
+  "material": "1 Glas Wasser, durchsichtige Trinkhalme (12, davon 4 mit kleinem Loch 2 cm unter dem oberen Ende), Pappkarte, Gefrierbeutel, Schwamm\n1 Saugnapf, 1 Fliese, 1 Stück Schleifpapier, 2 Kunststoffbecher mit glattem Rand, 6 Postkarten oder laminierte Karten, 1 Spritze 20 ml ohne Nadel\n2 Kunststoffdosen mit Schraubdeckel, je ein 2-mm-Loch in Deckel und Boden, Klebeband\n4 Wannen, Lappen, 24 Zettel\n6 Tablets mit Kamera, Bildschirm\nFür die Reserve: 1 Vakuumpackung Kaffee, 1 Schere",
+  "notizen": "Plan B\n– Ohne Tablets: Jede Gruppe zeigt ihre Erklärung live mit denselben Rollen.\n– Becher und Karte halten nicht: Becher randvoll füllen, glatten Rand prüfen, Karte vorher anfeuchten.\n– Zeit knapp: nur einen Film gemeinsam ansehen.\nErwartete Ergebnisse\n– Alle vier Fälle: Außen drückt die Luft stärker als innen. Kommt Luft nach, ist der Effekt weg.\nSicherheit\n– Spritzen nur ohne Nadel und nicht in Mund oder Gesicht. Kein Glas für den Kartenversuch.\n– Wasser sofort aufwischen, Tablets trocken abseits der Wannen.\nOrganisation\n– Aufnahmen nur von Händen, Ton nur mit Einwilligung. Filme bleiben auf den Schulgeräten.",
+  "sachanalyse": "Warum Luft drückt\n– Durch die Masse der Luft und die Erdanziehung entsteht der Luftdruck [[dwdld]]\n– Bei Unterdruck drückt die Luft außen stärker als innen, so hält ein Saugnapf an der Wand [[wodz 34]]\n– Beim Trinken mit dem Strohhalm schiebt der höhere Luftdruck außen die Flüssigkeit hoch, nichts saugt [[hardy18 28]]\nFälle zum Erklären\n– Eine Dose mit nur einem Loch gibt keinen Inhalt ab, eine Vakuumpackung ist zusammengedrückt [[kleickm12 11]]\n– Ein gekochtes Ei wird in eine Flasche mit abgekühlter Luft hineingedrückt, nicht eingesaugt [[hart13 5–6]]\nWas Kinder mitbringen\n– Den Luftdruck verstehen Kinder erst, wenn sie wissen, dass Luft nicht „nichts“ ist und etwas wiegt [[kleickm12 11]]\n– Manche Kinder meinen, ein Vakuum ziehe den Saft im Strohhalm hoch [[hardy18 28]]\nWeiteres\n– Mit zunehmender Höhe nimmt der Luftdruck ab [[dwdld]]",
+  "lernvoraussetzungen": "Die Kinder wissen, dass Luft ein Stoff ist und Platz braucht. Sie können in Gruppen nach Karten Versuche durchführen und mit einem Tablet filmen.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Luft als etwas Vorhandenes beschreiben",
+     "kb": "sach",
+     "tz": [
+      1,
+      4
+     ]
+    },
+    {
+     "t": "einen Versuch nach Anleitung durchführen und eine Sache ändern",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "Rollen in der Gruppe übernehmen",
+     "kb": "selbst",
+     "tz": [
+      2,
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Ein Vakuum oder der Mund zieht die Flüssigkeit hoch.",
+     "b": [
+      "hardy18",
+      "28"
+     ]
+    },
+    {
+     "t": "Der Finger hält das Wasser im Halm fest."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Forscherkarten mit kurzen Schritten und fertige Pfeilkarten",
+     "art": "diff"
+    },
+    {
+     "t": "Forscherfall Dose und freie Pfeilzeichnung",
+     "art": "diff"
+    },
+    {
+     "t": "Wörter drücken, außen, innen statt saugen und ziehen",
+     "art": "sprache"
+    },
+    {
+     "t": "Alle Versuche vorher einmal durchspielen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "vorher": [
+   {
+    "t": "Einverständnis der Eltern für Ton- und Filmaufnahmen einholen",
+    "tage": 14
+   },
+   {
+    "t": "Tablets reservieren und laden, Kamera und Speicherplatz prüfen",
+    "tage": 2
+   },
+   {
+    "t": "Alle fünf Versuche durchführen: Karte muss am Becher halten, Wasser im Halm mit Finger bleiben und mit Loch fallen, die Dose mit einem Loch höchstens tropfen und mit zweitem Loch laufen",
+    "tage": 3
+   },
+   {
+    "t": "Dosen und Halme mit Loch vorbereiten, Karten drucken, Material je Gruppe in Wannen packen",
+    "tage": 1
+   },
+   {
+    "t": "Wannen mit Wasser füllen und Lappen verteilen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Forscherkarten",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Heber: Trinkhalm ins Wasser, Finger oben drauf, herausheben. Was geschieht? Dann Finger weg. Ändert etwas: Nehmt den Halm mit dem Loch knapp unter dem Finger. Zeichnet Pfeile: Wo drückt Luft stark, wo schwach?",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Saugnapf: Drückt ihn auf die glatte Fliese und hebt die Fliese daran knapp über dem Tisch an. Ändert etwas: Probiert Schleifpapier. Zeichnet Pfeile: Wo drückt Luft stark, wo schwach?",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Karte: Becher randvoll, Karte drauf, Hand darauf, über der Wanne umdrehen, Hand weg. Ändert etwas: Hebt eine Ecke der Karte ganz leicht an. Zeichnet Pfeile.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Spritze ohne Nadel: Kolben bis 2 ziehen, Öffnung zuhalten, weiter ziehen, loslassen. Ändert etwas: Lasst die Öffnung offen. Zeichnet Pfeile: Wo drückt Luft stark, wo schwach?",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Pfeilkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Luft drückt stark",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 130' fill='none' stroke='black' stroke-width='3' stroke-linejoin='round' stroke-linecap='round'><path d='M20 65 L130 65' stroke-width='22'/><path d='M125 25 L185 65 L125 105 Z' fill='black'/></svg>",
+      "n": 3
+     },
+     {
+      "v": "Luft drückt schwach",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 130' fill='none' stroke='black' stroke-width='3' stroke-linejoin='round' stroke-linecap='round'><path d='M80 65 L115 65' stroke-width='6'/><path d='M112 52 L132 65 L112 78 Z' fill='black'/></svg>",
+      "n": 3
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Rollenkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Versuch: Du machst den Versuch. Nur deine Hände sind im Bild.",
+      "r": "",
+      "bild": "zeichen:bauen"
+     },
+     {
+      "v": "Sprechen: Du erklärst mit vier Sätzen, was drückt.",
+      "r": "",
+      "bild": "zeichen:sprechen"
+     },
+     {
+      "v": "Pfeile: Du legst die Pfeilkarten dorthin, wo die Luft drückt.",
+      "r": "",
+      "bild": "zeichen:pfeil"
+     },
+     {
+      "v": "Kamera: Du filmst und sagst „Start“ und „Stopp“.",
+      "r": "",
+      "bild": "zeichen:schauen"
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Forscherfall Dose",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "erw",
+    "saetze": 2,
+    "liste": [
+     {
+      "v": "Neuer Fall: Eine Dose mit nur einem kleinen Loch im Deckel steht kopfüber. Das Wasser läuft nicht richtig heraus. Vermutet erst, warum. Zieht dann das Klebeband vom zweiten Loch im Boden ab. Erklärt mit Pfeilen.",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k5",
+    "name": "Prüfkarte für die Zuschauer",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "1. Sieht man den Versuch gut?\n2. Wird klar, was drückt und von wo?\n3. Sagt der Film irgendwo „saugt“ oder „zieht“, ohne es richtigzustellen?",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k6",
+    "name": "Erklärungen für die Lehrkraft",
+    "art": "text",
+    "text": "Heber: Unten drückt die Außenluft gegen das Wasser. Oben ist wenig Luft eingesperrt, sie drückt schwächer. Darum bleibt das Wasser. Mit Finger weg oder Loch drückt oben wieder gleich viel Luft, und das Wasser fällt.\n\nSaugnapf: Beim Andrücken geht Luft darunter weg. Außen drückt die Luft stärker und presst ihn an. Auf rauem Grund kriecht Luft unter den Rand.\n\nKarte: Von unten drückt die Außenluft gegen die Karte, stärker als das Wasser darüber. Kommt Luft in den Becher, fällt das Wasser.\n\nSpritze: Beim Ziehen verteilt sich wenig Luft auf mehr Platz und drückt schwächer. Die Außenluft drückt den Kolben zurück.\n\nDose: Mit nur einem Loch kann keine Luft nachkommen. Das zweite Loch lässt Luft hinein, dann läuft das Wasser."
+   },
+   {
+    "id": "k7",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "Nichts saugt. Die Luft drückt.\n\nLuft drückt von allen Seiten.\nDrückt sie auf beiden Seiten gleich: Nichts passiert.\nDrückt sie auf einer Seite schwächer: Die stärkere Seite schiebt.\n\nZeichen: dicker Pfeil = stark, dünner Pfeil = schwach"
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Die harte Kaffeepackung",
+   "min": 6,
+   "soz": [
+    "kl"
+   ],
+   "ort": "Halbkreis",
+   "methoden": [
+    "Vormachen",
+    "Unterrichtsgespräch"
+   ],
+   "tz": [
+    4
+   ],
+   "lehrer": "Lässt Kinder die vakuumierte Packung drücken: „Hart wie ein Stein. Wer macht sie so hart?“\nSchneidet ein kleines Loch hinein und lässt wieder fühlen.\nFragt: „Was ist jetzt anders? Erklärt mit Pfeilen.“",
+   "kinder": "Fühlen die Packung, hören es beim Aufschneiden zischen und fühlen, dass sie weich wird.\nSagen: „Außen hat die Luft gedrückt. Jetzt kommt Luft hinein und drückt von innen genauso.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "1 Vakuumpackung Kaffee, 1 Schere (nur Lehrkraft)"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn die Gruppen früh mit dem Film fertig sind: ein neuer Alltagsfall, an dem das Pfeilmodell ohne Hilfe angewendet wird. Die Packung nimmt die Lehrkraft, sie bleibt nach dem Aufschneiden in ihrer Hand oder auf dem Tisch."
+  },
+  "dida": {
+   "gegenwart": "Viertklässler trinken mit dem Halm, hängen Haken mit Saugnäpfen auf, ziehen Gläser beim Spülen aus dem Wasser und sehen Kaffee in harten Packungen. Überall sagen sie „saugen“ oder „ziehen“.",
+   "zukunft": "Das Pfeilmodell mit zwei Seiten bereitet das Wettergeschehen mit Hoch und Tief und später in Physik den Druckbegriff vor. Auch das Erklären für ein Publikum brauchen die Kinder bei Vorträgen weiter.",
+   "struktur": "Nicht der Unterdruck wirkt, sondern der Unterschied: Luft drückt von allen Seiten, und erst wenn eine Seite weniger drückt, bewegt oder hält die andere etwas. Kommt Luft nach, ist der Unterschied weg. Alle vier Rätsel und die Dose folgen dieser Regel.",
+   "exemplar": "Halm, Napf, Karte und Spritze sind verschiedene Gestalten desselben Prinzips. Wer es an ihnen erkennt, kann auch Vakuumpackung, Pipette und Saugheber einordnen.",
+   "zugang": "Der herausgehobene Halm ist klein, billig und verblüffend, jedes Kind kennt ihn. Die offene Frage „Wer hält das Wasser?“ lädt zum Vermuten ein, bevor ein Fachwort fällt.",
+   "bildung": "Die Kinder erfahren, dass ein alltägliches Wort wie „saugen“ eine falsche Erklärung tragen kann und dass man sie durch Versuche prüft. Sie erleben sich als Menschen, die anderen etwas verständlich machen können.",
+   "reduktion": "Keine Zahlen zum Luftdruck, keine Teilchen. „Schwach drücken“ steht für geringeren Druck. Beim Kartenversuch wirkt auch die Haftung am Rand mit, sie dichtet ab. Entscheidend bleibt der Druck von unten.",
+   "lernaufgabe": "„Macht einen Film, der Klasse 2 zeigt, dass hier nichts saugt, sondern die Luft drückt.“ Die Aufgabe verlangt, die Erklärung zu verstehen, bevor man sie sprechen kann, und hat ein echtes Publikum.",
+   "methodik": "Zuerst das gemeinsame Pfeilmodell, dann verschiedene Fälle: Ohne ein Werkzeug zum Erklären würden die Gruppen nur beschreiben. Der Film ersetzt den Vortrag, weil er Probe und Neuaufnahme erlaubt. Statt aller Filme für alle prüft jeweils eine Partnergruppe.",
+   "diff": "Alle forschen, zeichnen und filmen. Basis: Forscherkarte, fertige Pfeilkarten, Rolle Versuch oder Pfeile mit einem Satz. Erweitert: freie Zeichnung, Dosenfall und Sprecherrolle. Entschieden wird beim ersten Rundgang, ob die Pfeile richtig liegen.",
+   "schwierig": "„Innen ist gar keine Luft“: am Beutel zeigen, dass wenig Luft bleibt. Die Karte fällt: Becher neu füllen und erneut versuchen. Im Film fällt „saugt“: die Prüfgruppe meldet es, die Gruppe spricht den Satz neu.",
+   "momente": "Beim Forschen: Zeigt das Kind auf außen und innen? Beim Filmen: Nennt es, wer drückt, oder nur, was passiert? Beim Exit-Zettel: Ändert sich die Erklärung vom Festhalten zum Drücken?"
+  },
+  "ziele": [
+   "Der Schüler kann am Versuch mit dem Trinkhalm nachvollziehbar eine eigene Vermutung darüber, was das Wasser im Halm hält, aufschreiben.",
+   "Der Schüler kann an dem Phänomen der eigenen Gruppe sorgfältig mit und ohne eine Änderung den Versuch durchführen.",
+   "Der Schüler kann an der eigenen Versuchszeichnung mit den zwei Pfeilsorten richtig die Stellen, an denen die Luft stark oder schwach drückt, kennzeichnen.",
+   "Der Schüler kann im eigenen Erklärfilm mit eigenen Worten erklären, dass stärker drückende Luft von außen schiebt und nichts saugt."
+  ]
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Drehplan",
+   "s": {
+    "titel": "Drehplan: Nichts saugt, die Luft drückt",
+    "groesse": 13,
+    "lin": "5",
+    "klasse": "4"
+   },
+   "bs": [
+    {
+     "text": "Unser Film soll Klasse 2 zeigen: Nichts saugt, die Luft drückt. Plant hier zuerst.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "zellen": [
+      [
+       "Szene",
+       "Zeichnung mit Pfeilen",
+       "Unser Satz"
+      ],
+      [
+       "1 Versuch zeigen",
+       "",
+       ""
+      ],
+      [
+       "2 Wo drückt die Luft?",
+       "",
+       ""
+      ],
+      [
+       "3 Etwas ändern",
+       "",
+       ""
+      ],
+      [
+       "4 Unsere Erklärung",
+       "",
+       ""
+      ]
+     ],
+     "zl": 5,
+     "sp": 3,
+     "kopf": true,
+     "zh": 30,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": true
+    },
+    {
+     "titel": "Vor dem Filmen prüfen",
+     "text": "☐ Höchstens eine Minute   ☐ Nur Hände im Bild   ☐ Dicke und dünne Pfeile   ☐ Das Wort „saugt“ richtiggestellt",
+     "stil": "rahmen",
+     "align": "links",
+     "typ": "kasten"
+    },
+    {
+     "anw": "Schreibt zusammen: Es sieht aus, als würde etwas saugen. In Wahrheit …",
+     "loesung": "Zum Beispiel: In Wahrheit drückt die Außenluft stärker als die wenige Luft innen. Sie schiebt das Wasser, den Saugnapf oder den Kolben.",
+     "niveau": 0,
+     "z": 2,
+     "lin": "5",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

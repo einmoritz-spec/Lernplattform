@@ -1,0 +1,454 @@
+{
+ "thema": "deutsch/pronomen",
+ "titel": "Wer ist hier „ich“? Ein Wollfaden für ich, du und wir",
+ "kurz": "Mit Wollnetz, Zeigevers und Klassenbild erleben Erstklässler, dass „ich“, „du“ und „wir“ je nach Sprecher jemand anderen meinen.",
+ "klasse": "1",
+ "dauer": 45,
+ "funktion": "Einführung",
+ "quellenThemen": [
+  "deutsch/nomen"
+ ],
+ "plan": {
+  "grobziel": "Sich an Gesprächen beteiligen und dabei Sprecher- und Zuhörerrolle wahrnehmen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "sozial"
+   ],
+   "kb": "Sprechen",
+   "quelle": {
+    "id": "th26-d-3",
+    "t": "sich aktiv an Gesprächen beteiligen"
+   }
+  },
+  "grobziel2": "Mit Sprache spielerisch die Bedeutung von ich, du und wir untersuchen",
+  "grobMeta2": {
+   "th": [
+    "sach"
+   ],
+   "kb": "Sprache und Sprachgebrauch untersuchen",
+   "quelle": {
+    "id": "th26-d-experimentieren",
+    "t": "mit Sprache spielerisch und experimentell umgehen"
+   }
+  },
+  "kinderziel": "Heute finde ich heraus, wen „ich“, „du“ und „wir“ meinen.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Wollfadenspiel",
+     "mass": "mit den Wörtern „ich“ und „du“ passend zur Person",
+     "inhalt": "über sich und ein anderes Kind",
+     "op": "sprechen"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "I",
+    "kb": "Sprechen",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satz „Ich mag … Und du?“",
+     "erw": "mit einem Satz über ein drittes Kind mit „er“ oder „sie“"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Sprechvers",
+     "mass": "passend zur angesprochenen Person",
+     "inhalt": "die Gesten zu „ich“, „du“ und „wir“",
+     "op": "zeigen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "I",
+    "kb": "Sprache und Sprachgebrauch untersuchen",
+    "diff": {
+     "an": true,
+     "basis": "mit Blick auf die vormachende Lehrkraft",
+     "erw": "ohne Vormachen, auch bei durcheinandergerufenen Wörtern"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "an einem wiederholten Satz",
+     "mass": "mit eigenen Worten",
+     "inhalt": "",
+     "op": "erklären",
+     "nach": "dass „ich“ immer die Person meint, die gerade spricht"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "III",
+    "kb": "Sprache und Sprachgebrauch untersuchen",
+    "diff": {
+     "an": true,
+     "basis": "durch Zeigen auf die Person, die gemeint ist",
+     "erw": "warum derselbe Satz aus zwei Mündern zwei verschiedene Personen meint"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Gestalten des Klassenbildes",
+     "mass": "mit „ich“, „du“ und „wir“ passend",
+     "inhalt": "sich selbst und andere",
+     "op": "vorstellen"
+    },
+    "th": [
+     "selbst",
+     "sozial"
+    ],
+    "ab": "II",
+    "kb": "Sprechen",
+    "diff": {
+     "an": true,
+     "basis": "mit den Sätzen „Das bin ich“ und „Das bist du“",
+     "erw": "mit einem Satz über ein drittes Kind und einem Zeigen, zu wem man spricht"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Ich bin die Lehrerin?",
+    "min": 6,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Rollenspiel"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Setzt sich in den Kreis und sagt: „Ich bin hier die Lehrerin.“ (Ein Lehrer sagt „der Lehrer“.)\nBittet ein Kind: „Sag genau denselben Satz.“\nFragt die Klasse: „Stimmt der Satz jetzt noch?“\nLässt das Kind fragen: „Wen meint er denn, wenn du ihn sagst?“\nSagt das Ziel: „Heute finden wir heraus, wen ‚ich‘, ‚du‘ und ‚wir‘ meinen.“",
+    "kinder": "Hören den Satz und lachen, wenn ein Kind ihn wiederholt: „Du bist doch keine Lehrerin!“\nZeigen auf sich oder auf die Lehrkraft und nennen, wer gemeint ist.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Stuhlkreis"
+     }
+    ],
+    "kommentar": "Der Satz bleibt gleich, die gemeinte Person wechselt. Genau dieser Widerspruch ist die Einsicht der Stunde.",
+    "kommentarAp": "Ein komisches Rätsel öffnet die Stunde. Niemand muss Privates erzählen."
+   },
+   {
+    "phase": "Das Wollnetz",
+    "min": 9,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Lernspiel",
+     "Kreisgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Nimmt das Wollknäuel, sagt: „Ich mag Pfannkuchen. Und du?“ Schaut ein Kind an, hält den Faden fest und rollt das Knäuel hinüber.\nHilft leise beim Satz und fragt manchmal: „Zu wem sprichst du?“\nSchlägt bei Kindern, die nicht wissen, was sie mögen, vor: Äpfel, Schaukeln, Malen, Hunde.",
+    "kinder": "Jedes Kind hält den Faden fest, sagt „Ich mag … Und du?“, schaut das nächste Kind an und rollt weiter.\nWer das Knäuel schon hatte, bekommt es nicht noch einmal.\nAm Ende heben alle das Netz hoch.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 großes Wollknäuel, etwa 100 m"
+     }
+    ],
+    "kommentar": "Der Faden zeigt sichtbar, wer spricht und wen er anspricht. Jedes Kind benutzt „ich“ und „du“ einmal selbst.",
+    "kommentarAp": "Das gemeinsame Netz stiftet Zusammenhalt. Wer nicht sprechen mag, darf zeigen und das nächste Kind anschauen."
+   },
+   {
+    "phase": "Ich, du, wir: Der Zeigevers",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Vormachen",
+     "Lernspiel"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Spricht den Vers und zeigt dazu: bei „ich“ die Hand aufs Herz, bei „du“ die offene Hand zum Nachbarn, bei „wir“ beide Arme im Bogen um alle.\nSpricht den Vers noch einmal schneller, dann ruft sie einzelne Wörter durcheinander.",
+    "kinder": "Sprechen den Vers mit und zeigen.\nZeigen bei einzelnen Wörtern so schnell sie können.\nZwei Kinder rufen selbst Wörter.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Zeigevers"
+     }
+    ],
+    "kommentar": "Jedes Wort bekommt eine eigene Bewegung. So bleiben die drei Bezüge getrennt.",
+    "kommentarAp": "Rhythmus und Bewegung helfen auch Kindern mit wenig Deutsch."
+   },
+   {
+    "phase": "Alle, die gern schaukeln",
+    "min": 6,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Lernspiel"
+    ],
+    "tz": [
+     2,
+     4
+    ],
+    "lehrer": "Ruft: „Alle, die gern schaukeln, stehen auf und rufen: Wir!“\nFragt die Sitzenden: „Zeigt zu denen, die stehen. Was sagt ihr zu ihnen?“\nWechselt mit Malen, Äpfeln, Tieren. Wählt nur harmlose Dinge.",
+    "kinder": "Wer passt, steht auf und ruft „Wir!“.\nSitzende zeigen und sagen: „Ihr schaukelt gern.“\nEinzelne Kinder erfinden eine Alle-die-Frage.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Stuhlkreis"
+     }
+    ],
+    "kommentar": "„Ihr“ wird ohne Fachwort im Gebrauch erlebt: Die Gruppe wird angesprochen.",
+    "kommentarAp": "Alle stehen mehrmals, so gehört jedes Kind zu verschiedenen Gruppen.",
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Steht auf, ruft „Wir!“ und zeigt mit dem Bogen auf sich und die anderen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Sagt über ein Kind, das steht, „Er mag …“ oder „Sie mag …“ und schaut dabei das Kind an, zu dem es spricht."
+     }
+    ]
+   },
+   {
+    "phase": "Unser Klassenbild",
+    "min": 10,
+    "soz": [
+     "ea",
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Aufgaben bearbeiten",
+     "Präsentation"
+    ],
+    "tz": [
+     1,
+     4
+    ],
+    "lehrer": "Teilt Karten aus: „Mal dich selbst.“\nLegt auf jeden Gruppentisch ein A3-Blatt.\nMacht nach sechs Minuten am ersten Tisch vor: beim Aufkleben „Das bin ich“, zum Nachbarkind „Das bist du“ und mit dem Bogen „Das sind wir“.\nGeht von Tisch zu Tisch und hört zu.\nHängt am Ende die sechs Blätter zum Klassenbild zusammen.",
+    "kinder": "Malen sich.\nKleben reihum ihre Karte auf das Gruppenblatt und sagen „Das bin ich“, dann zum Nachbarkind „Das bist du“.\nRufen, wenn alle kleben, als Gruppe „Das sind wir“.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "24 Karten A6, 6 Blätter A3, Klebestifte, Stifte"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Satzbilder ich, du, wir"
+     }
+    ],
+    "kommentar": "Jedes Kind sagt die Sätze, während es wirklich sich und ein anderes Kind meint. In der Vierergruppe kommt jedes schnell an die Reihe und niemand wartet in einer langen Schlange am Plakat.",
+    "kommentarAp": "Aus sechs Gruppenbildern wird ein Klassenbild, an dem jedes Kind sichtbar ist.",
+    "auftrag": [
+     "10 Minuten",
+     "Male dich und klebe dein Bild auf.",
+     "Allein malen, in der Gruppe kleben",
+     "Drei Satzbilder an der Tafel und die Zeigegesten",
+     "Fertig, wenn dein Bild klebt und du die Sätze gesagt hast.",
+     "Die Gruppe hört zu und zeigt mit.",
+     "Karte, Stifte, Gruppenblatt"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Sagt beim Kleben „Das bin ich“ und zum Nachbarkind „Das bist du“ mit Geste."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Erzählt zusätzlich über ein drittes Kind: „Er malt gern“ oder „Sie mag Hunde“, und zeigt, zu wem es spricht."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Wen meine ich?",
+    "min": 7,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Zeigt auf das Klassenbild und sagt: „Ich habe mich gemalt.“ Fragt: „Wer hat sich gemalt?“\nBittet ein Kind, denselben Satz zu sagen: „Und jetzt?“\nDaumenprobe: „Ich weiß, wen ‚wir‘ meint.“",
+    "kinder": "Antworten: „Du!“ und beim Kind: „Jetzt meint es sich selbst.“\nZeigen mit dem Daumen.\nRufen zum Schluss gemeinsam den Vers.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Klassenbild"
+     }
+    ],
+    "kommentar": "Die Rückkehr zum Anfangsrätsel zeigt, was die Kinder nun erklären können.",
+    "kommentarAp": "Ein gemeinsamer Vers schließt die Stunde freundlich ab."
+   }
+  ],
+  "material": "1 großes Wollknäuel (etwa 100 m)\n24 weiße Karten A6, 6 Blätter A3, Wachsmalstifte, Klebestifte, Klebeband\nPlatz für einen Stuhlkreis",
+  "notizen": "Plan B\n– Das Netz verheddert sich oder das Werfen klappt nicht: Das Knäuel über den Boden rollen lassen.\n– Zeit knapp: nur Gesicht und Lieblingsfarbe malen.\nErwartete Ergebnisse\n– Fast alle Kinder wechseln richtig zwischen „ich“ und „du“ und zeigen beim Vers passend. Die Begründung „wer spricht“ gelingt manchen erst durch Zeigen.\nSicherheit und Rücksicht\n– Wolle nicht um Hals oder Finger wickeln.\n– Niemand muss etwas Persönliches sagen, „Ich mag Äpfel“ reicht. Wer nicht sprechen mag, zeigt.",
+  "sachanalyse": "Sprecherrollen\n– „Ich“ steht für die Person, die von sich spricht, „du“ für die angesprochene, die dritte Person für jemanden, über den gesprochen wird [[gsg 50–53]]\n– Zu jeder dieser Rollen gibt es Einzahl und Mehrzahl, etwa ich und wir [[gsg 50–53]]\n– Mit „er“, „sie“ und „es“ ersetzt man schon genannte Nomen [[gsg 50–53]]\nZugehörigkeit und Höflichkeit\n– Mit mein und dein sagt man, zu wem etwas oder jemand gehört [[gsg 54]]\n– Zu ich gehört mein, zu du gehört dein [[gsg 55]]\n– Das höfliche Anredepronomen Sie wird großgeschrieben, du schreibt man klein [[rdrreg]]\nNamen\n– Eigennamen wie Max, mit denen man jemanden benennt, zählen zu den Nomen [[gsg 9]]\n– Mein Freund, meine Freundin: Das Besitzwort richtet sich nach dem Nomen, das folgt [[gsg 56]]",
+  "lernvoraussetzungen": "Die Kinder sprechen in Ich-Sätzen und kennen die Namen der anderen. Gesten nachzumachen gelingt ihnen. Ob sie „ich“ und „du“ bewusst unterscheiden, zeigt sich erst im Spiel.",
+  "lv": {
+   "vw": [
+    {
+     "t": "die Namen der anderen Kinder kennen",
+     "kb": "sach",
+     "tz": [
+      1,
+      4
+     ]
+    },
+    {
+     "t": "im Kreis warten, bis man dran ist",
+     "kb": "selbst",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "Bewegungen nachmachen",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "„Ich“ meint immer die Lehrkraft, die das Wort eingeführt hat."
+    },
+    {
+     "t": "Beim Wiederholen wird „du“ nicht in „ich“ geändert, zum Beispiel „Du magst Hunde“ statt „Ich mag Hunde“."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Sätze mit Geste und Satzbeginn für Kinder, die wenig sprechen",
+     "art": "diff"
+    },
+    {
+     "t": "Sprechen über Dritte für sichere Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "ich, du, wir mit den Gesten einführen, auch für Kinder mit Deutsch als Zweitsprache",
+     "art": "sprache"
+    },
+    {
+     "t": "Stuhlkreis vorher aufbauen und Regeln für das Knäuel vormachen",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können beim Wollfadenspiel mit den Wörtern „ich“ und „du“ passend zur Person über sich und ein anderes Kind sprechen.",
+   "Die Schülerinnen und Schüler können beim Sprechvers passend zur angesprochenen Person die Gesten zu „ich“, „du“ und „wir“ zeigen.",
+   "Die Schülerinnen und Schüler können an einem wiederholten Satz mit eigenen Worten erklären, dass „ich“ immer die Person meint, die gerade spricht.",
+   "Die Schülerinnen und Schüler können beim Gestalten des Klassenbildes mit „ich“, „du“ und „wir“ passend sich selbst und andere vorstellen."
+  ],
+  "vorher": [
+   {
+    "t": "Wollknäuel abwickeln, neu locker wickeln und einen Probewurf machen",
+    "tage": 1
+   },
+   {
+    "t": "24 Karten A6 und 6 Blätter A3 bereitlegen, auf jedes Blatt „Das sind wir“ schreiben",
+    "tage": 1
+   },
+   {
+    "t": "Drei Satzbilder drucken und an die Tafel legen",
+    "tage": 1
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Zeigevers",
+    "art": "text",
+    "text": "Ich, ich, ich,\ndie Hand, die zeigt auf mich.\nDu, du, du,\ndir schau ich freundlich zu.\nWir, wir, wir,\nzusammen sind wir hier.\n\nich: Hand aufs Herz\ndu: offene Hand zum Nachbarkind\nwir: beide Arme im Bogen um alle"
+   },
+   {
+    "id": "k2",
+    "name": "Satzbilder ich, du, wir",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "r": "",
+      "bild": "zeichen:allein",
+      "v": "Das bin ich."
+     },
+     {
+      "r": "",
+      "bild": "zeichen:zuzweit",
+      "v": "Das bist du."
+     },
+     {
+      "r": "",
+      "bild": "zeichen:gruppe",
+      "v": "Das sind wir."
+     }
+    ]
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Wer sagt ich?",
+   "min": 5,
+   "soz": [
+    "kl"
+   ],
+   "ort": "Sitzkreis",
+   "methoden": [
+    "Lernspiel"
+   ],
+   "tz": [
+    3
+   ],
+   "lehrer": "Setzt ein Kind mit geschlossenen Augen in die Mitte.\nTippt leise ein Kind an: „Sag: Hier bin ich.“\nFragt das Kind in der Mitte: „Wer ist ich?“\nFragt am Ende: „Warum hieß ich jedes Mal jemand anderes?“",
+   "kinder": "Das angetippte Kind sagt „Hier bin ich.“\nDas Kind in der Mitte öffnet die Augen, zeigt und sagt: „Du bist es.“\nAntworten: „Weil immer ein anderes Kind geredet hat.“",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "Stuhlkreis"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn das Klassenbild früh hängt. Die Kinder müssen „ich“ allein an der Stimme der sprechenden Person festmachen, ohne eine Zeigegeste zu sehen."
+  },
+  "dida": {
+   "exemplar": "„Ich bin hier die Lehrerin“ aus dem Mund eines Kindes zeigt an einem einzigen Satz, dass es Wörter gibt, deren Bedeutung vom Sprecher abhängt. Was die Kinder an ich, du und wir erleben, gilt für alle Wörter, mit denen man im Gespräch auf Personen zeigt.",
+   "gegenwart": "Erstklässler benutzen ich und du ständig, denken aber nicht darüber nach. Beim Weitersagen merkt man die Mühe: „Er hat gesagt, ich bin doof“ lässt offen, wer gemeint ist. Wer Deutsch neu lernt, wiederholt vielleicht das Du, mit dem er angesprochen wurde.",
+   "zukunft": "In Klasse 2 ersetzen er, sie, es genannte Dinge, in Klasse 3 und 4 heißen diese Wörter Personalpronomen und helfen beim Überarbeiten. Auch wörtliche Rede versteht nur, wer weiß, dass das Ich darin zur sprechenden Figur gehört.",
+   "struktur": "Drei Rollen gehören zu jedem Gespräch: wer spricht, wer angesprochen wird und wer dazugehört. Ich, du und wir benennen diese Rollen und nicht bestimmte Menschen. Wechselt der Sprecher, wandern die Wörter mit.",
+   "zugang": "Ein Kind, das sagt, es sei die Lehrerin, ist komisch und ein Rätsel zugleich. Der Wollfaden macht danach sichtbar, von wem zu wem gesprochen wird, und die Gesten geben jedem der drei Wörter eine Richtung im Raum.",
+   "reduktion": "Ausgewählt sind ich, du und wir, weil die Kinder auf die gemeinten Personen zeigen können. Er und sie kommen nur als Angebot für Sichere vor, ihr nur im Gebrauch. Fachwörter und Schreibung bleiben weg. „Wir“ wird als die Gruppe mit mir erklärt; dass es den Angesprochenen nicht immer einschließt, ist für den Anfang entbehrlich.",
+   "methodik": "Das Rätsel steht am Anfang, damit das Wollspiel etwas zu klären hat. Im Kreis sehen alle, wohin der Faden geht, deshalb ist er besser als ein Spiel am Platz. Gemalt wird erst nach dem Sprechen, damit die Kinder beim Aufkleben die drei Sätze schon sicher sagen können. Ein Arbeitsblatt gibt es nicht: Die Wörter leben im Ansprechen, nicht auf Papier.",
+   "diff": "Alle sagen im Netz „Ich mag … Und du?“, sprechen den Vers und stellen sich beim Klassenbild vor. Basis stützt sich auf Vormachen, Satzanfang und Zeigen. Erweitert spricht über ein drittes Kind und zeigt, zu wem es redet. Wer im Netz nur den Gegenstand nennt, bekommt den Satzanfang vorgesprochen; wer sicher ist, wird nach dem dritten Kind gefragt.",
+   "schwierig": "Ein Kind wiederholt „Du magst Hunde“ statt „Ich mag Hunde“: auf seine Brust zeigen und den Satz neu beginnen. Jemand meint, ich sei immer die Lehrkraft: zwei Kinder denselben Satz sagen lassen und jeweils zeigen. Beim Vers gehen die Gesten durcheinander: langsamer sprechen und erst nur ich und du üben."
+  }
+ },
+ "blaetter": []
+}

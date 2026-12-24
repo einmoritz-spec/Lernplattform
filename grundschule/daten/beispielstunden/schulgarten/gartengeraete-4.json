@@ -1,0 +1,759 @@
+{
+ "thema": "schulgarten/gartengeraete",
+ "titel": "Hier kann’s krachen! Wir prüfen Gefahren und machen die Gartenordnung",
+ "kurz": "Gruppen stellen Gefahrenszenen als Standbilder, ordnen sie in eine Ampel ein und handeln eine unterschriebene Gartenordnung aus.",
+ "klasse": "4",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Regeln zu Arbeitsschutz, Unfallverhütung und Erster Hilfe gemeinsam vereinbaren",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "selbst",
+    "sozial"
+   ],
+   "quelle": {
+    "id": "th26-sg-4",
+    "t": "Regeln des Arbeitsschutzes, der Unfallprävention und der Ersten Hilfe gemeinsam vereinbaren und einhalten"
+   }
+  },
+  "kinderziel": "Heute erkenne ich Gefahren, bevor etwas passiert, und mache mit allen die Gartenordnung.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "an der Standbildszene der Gruppe",
+     "mass": "genau",
+     "inhalt": "die Gefahr",
+     "op": "beschreiben"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Gefährlich ist, dass …“",
+     "erw": "mit der Folge für eine zweite Person"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit der Gefahren-Ampel",
+     "mass": "nachvollziehbar",
+     "inhalt": "eine Szene nach Häufigkeit und Schwere des Schadens",
+     "op": "einschätzen"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit Zeigen auf das passende Feld und einem Wort dazu",
+     "erw": "mit einer Begründung für beide Richtungen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "für die eigene Szene",
+     "mass": "befolgbar und mit „weil“",
+     "inhalt": "eine Gartenregel",
+     "op": "formulieren"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "aus zwei Satzbausteinen",
+     "erw": "frei und mit einer Angabe, wer sie kontrolliert"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "für den Ernstfall",
+     "mass": "in der richtigen Reihenfolge",
+     "inhalt": "die ersten Schritte",
+     "op": "nennen"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit „Erwachsene holen“ und „ruhig bleiben“",
+     "erw": "zusätzlich mit dem Verhalten bei Haut- oder Augenkontakt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "in der Klassenversammlung",
+     "mass": "sachlich und fair",
+     "inhalt": "Regeln anderer Gruppen",
+     "op": "prüfen"
+    },
+    "th": [
+     "sozial",
+     "selbst"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit der Frage „Kann man das machen?“",
+     "erw": "mit der Frage, wer die Einhaltung sehen kann"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Zum Glück ist nichts passiert?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Vorlesen",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Meldung zum Einstieg"
+     },
+     {
+      "typ": "frei",
+      "name": "1 Spaten aus Pappe"
+     }
+    ],
+    "lehrer": "Liest die erfundene Meldung vor und hält dabei den Pappspaten über die Schulter.\nFragt: „Niemand ist verletzt. Ist dann alles in Ordnung?“\nFragt weiter: „Wie oft könnte so etwas passieren? Und wie schlimm wäre es geworden?“\nSchreibt die zwei Fragen an und sagt: „Ihr seid heute die Verantwortlichen und macht unsere Gartenordnung.“",
+    "kinder": "Hören zu und stellen sich die Szene vor.\nWidersprechen: „Nein, beim nächsten Mal trifft der Spaten vielleicht.“\nSchätzen: „Ziemlich oft, wenn alle ihre Geräte so tragen. Und sehr schlimm.“",
+    "kommentar": "Ein Beinahe-Unfall lässt über die Gefahr sprechen, ohne dass jemand von eigenen Verletzungen erzählen muss. Die zwei Fragen werden zum Werkzeug der Stunde."
+   },
+   {
+    "phase": "Standbilder bauen",
+    "min": 18,
+    "soz": [
+     "ga"
+    ],
+    "ort": "im Schulhaus",
+    "methoden": [
+     "Standbild",
+     "Rollenspiel"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Teilt 6 Gruppen zu 4 und gibt jeder eine Szenenkarte und Pappgeräte.\nSagt die Regel: „Keine echten Geräte, keine echten Beeren. Niemand fällt wirklich. Das Bild bleibt still.“\nHilft mit der Frage: „Woran erkennt man die Gefahr, ohne dass ihr redet?“",
+    "kinder": "Lesen die Szene und verteilen die Rollen: Gärtnerin oder Gärtner, Nachbarkind, Beobachter, Regie. Bei drei Personen in der Szene spielt auch der Beobachter mit.\nBauen ein Standbild und proben das Einfrieren.\nDie Regie prüft: „Sieht man, was passieren kann?“",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Szenenkarten"
+     },
+     {
+      "typ": "frei",
+      "name": "Pappgeräte: 3 Spaten, 1 Gartenschere, 2 Harken, 1 Handgrubber; Papierbeeren, 1 Paar große Flipflops, 1 Seil als Beetrand, 1 blaues Tuch als Teich"
+     }
+    ],
+    "kommentar": "Das Nachstellen macht den Abstand zwischen den Körpern sichtbar. Niemand verletzt sich, weil alles aus Pappe ist.",
+    "auftrag": [
+     "18 Minuten",
+     "Stellt eure Szene als stilles Bild: Man muss die Gefahr sehen.",
+     "Vierergruppe mit vier Rollen",
+     "Szenenkarte, Lehrkraft",
+     "Fertig, wenn das Bild 10 Sekunden still steht.",
+     "Die Regie schaut von außen.",
+     "Unser Standbild"
+    ],
+    "teile": [
+     {
+      "n": "Szene 1",
+      "t": "Gartenschere offen weiterreichen."
+     },
+     {
+      "n": "Szene 2",
+      "t": "Spaten über der Schulter tragen."
+     },
+     {
+      "n": "Szene 3",
+      "t": "Flipflops am Spaten."
+     },
+     {
+      "n": "Szene 4",
+      "t": "Zu viele Kinder an einem winzigen Beet."
+     },
+     {
+      "n": "Szene 5",
+      "t": "Eine unbekannte Beere."
+     },
+     {
+      "n": "Szene 6",
+      "t": "Rennen am Teich."
+     }
+    ]
+   },
+   {
+    "phase": "Gefahr benennen und in die Ampel setzen",
+    "min": 22,
+    "soz": [
+     "kl",
+     "ga"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Präsentation",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Zeichnet die Gefahren-Ampel an die Tafel: oben „oft“, unten „selten“, links „leicht“, rechts „schlimm“.\nLässt jede Gruppe ihr Bild 30 Sekunden einfrieren. Fragt die Zuschauer: „Was ist die Gefahr?“\nFragt: „Wie oft? Wie schlimm?“ und lässt die Gruppe ihre Szenenkarte in ein Feld hängen.\nZeigt: Oben rechts ist rot, unten links grün, die anderen Felder sind gelb.\nSagt: „Auch gelb braucht eine Regel. Selten kann trotzdem sehr schlimm sein.“",
+    "kinder": "Stellen ihr Standbild.\nZuschauer beschreiben: „Gefährlich ist, dass die Spitze der Schere zum Kind zeigt.“\nBegründen die Einordnung und widersprechen: „Selten, aber sehr schlimm.“\nSchreiben nach ihrem Auftritt die Gefahr auf das Blatt und kreisen ihr Ampelfeld ein.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Tafelbild: Gefahren-Ampel"
+     }
+    ],
+    "kommentar": "Häufigkeit und Schwere getrennt zu schätzen verhindert, dass nur das Schrecklichste zählt. Meinungsverschiedenheiten sind erwünscht.",
+    "auftrag": [
+     "22 Minuten",
+     "Benennt die Gefahr, schätzt wie oft und wie schlimm, und setzt die Karte in die Ampel.",
+     "Klasse, je Szene eine Gruppe vorn",
+     "Ampel an der Tafel",
+     "Fertig, wenn alle 6 Szenen in der Ampel hängen.",
+     "Die Klasse stimmt mit Daumen zu oder widerspricht.",
+     "Die Gefahren-Ampel"
+    ]
+   },
+   {
+    "phase": "Regel schreiben, Bild richtig stellen",
+    "min": 20,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Tischgruppen",
+    "methoden": [
+     "Schreiben",
+     "Standbild"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Gibt jeder Gruppe den Auftrag: eine Regel mit „weil“ und einen Satz „Wenn es doch passiert“.\nVerteilt die Notfallkarten und liest sie mit allen.\nFragt: „Wie sieht euer Bild richtig aus?“",
+    "kinder": "Schreiben die Regel auf das Blatt und auf einen großen Streifen.\nSuchen auf der Notfallkarte die Schritte, die zu ihrer Szene passen.\nBauen das Standbild noch einmal richtig: Schere geschlossen reichen, Spaten dicht am Körper und unten tragen, am Teich langsam gehen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "6 große Streifen, dicke Stifte, Pappgeräte"
+     },
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Satzbausteine"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Notfallkarte"
+     }
+    ],
+    "kommentar": "Die Regel entsteht aus der eigenen Szene, deshalb hat jede einen Grund. Mit der Notfallkarte wählen die Kinder aus, was zu ihrem Fall passt, statt alle Schritte nur abzuschreiben.",
+    "auftrag": [
+     "20 Minuten",
+     "Schreibt eine Regel mit „weil“ und was zu tun ist, wenn es doch passiert. Stellt dann das Bild richtig.",
+     "Vierergruppe",
+     "Satzbausteine, Notfallkarte, Lehrkraft",
+     "Fertig, wenn Regel, Notfallsatz und richtiges Bild stehen.",
+     "Eine Nachbargruppe prüft, ob die Regel ein „weil“ hat.",
+     "Unsere Regel"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Legt die Regel aus zwei Satzbausteinen zusammen und schreibt sie ab."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Zusätzlich plant ihr, wie zwei Halbgruppen sich am Beet abwechseln, damit es nicht zu eng wird."
+     }
+    ]
+   },
+   {
+    "phase": "Prüfen, abstimmen, unterschreiben",
+    "min": 14,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     5,
+     4
+    ],
+    "lehrer": "Hängt die 6 Regeln nebeneinander auf. Fragt zu jeder: „Kann man sie befolgen? Kann man sehen, ob sie befolgt wird?“\nWer eine Regel ändern will, hält den Daumen zur Seite und macht einen Vorschlag.\nStimmt über Änderungen ab.\nFragt: „Und wenn doch etwas passiert: Was tut ihr zuerst, was danach?“\nLässt alle, die zustimmen, ihren Namen auf das Plakat schreiben und sagt: „Sie gilt für uns alle. Auch für mich.“",
+    "kinder": "Lesen die Regeln vor.\nPrüfen: „‚Passt auf‘ kann man nicht sehen. Besser: ‚Spaten unten tragen‘.“\nStimmen ab und ändern bei Bedarf.\nNennen die Reihenfolge: „Ruhig bleiben, Erwachsene holen, dann helfen, wie die Karte es sagt.“\nSchreiben ihren Namen auf das Plakat.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Plakat „Unsere Schulgartenordnung“, 24 dünne Filzstifte"
+     }
+    ],
+    "kommentar": "Befolgbar und überprüfbar sind Maßstäbe, die Kinder an Regeln selbst anlegen können. Die eigene Unterschrift macht die Regel zur Absprache."
+   },
+   {
+    "phase": "Reflexion: Die Meldung von morgen",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Blitzlicht",
+     "Daumenprobe"
+    ],
+    "tz": [
+     2,
+     3,
+     5
+    ],
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Meldung zum Einstieg"
+     },
+     {
+      "typ": "frei",
+      "name": "Pappspaten, Plakat"
+     }
+    ],
+    "lehrer": "Liest die Meldung noch einmal vor und fragt: „Welche unserer Regeln hätte das verhindert?“\nLässt ein Kind den Pappspaten richtig tragen.\nFragt: „Welche Gefahr hättest du vorher unterschätzt?“\nDaumenprobe: „Ich kann eine Gefahr sehen, bevor etwas passiert.“\nSagt: „Beim nächsten Gartentag prüfen wir, ob die Ordnung klappt.“",
+    "kinder": "Nennen die Regel: „Spaten unten und dicht am Körper tragen.“\nEin Kind zeigt es mit dem Pappspaten.\nNennen eine unterschätzte Gefahr.\nZeigen mit dem Daumen.",
+    "kommentar": "Die bekannte Meldung wird jetzt mit der eigenen Ordnung gelesen, daran wird der Zuwachs sichtbar. Die angekündigte Prüfung hält die Regeln lebendig."
+   }
+  ],
+  "material": "Pappgeräte: 3 Spaten, 1 Gartenschere, 2 Harken, 1 Handgrubber\nPapierbeeren, 1 Paar große Flipflops, 1 Seil als Beetrand, 1 blaues Tuch als Teich\n24 Arbeitsblätter, 6 große Streifen, Plakat „Unsere Schulgartenordnung“, dicke und dünne Stifte, Klebestreifen\nFür die Reserve: 1 Stück Schlauch oder Seil, 2 Stühle",
+  "notizen": "Plan B\n– Zeit knapp: Nur drei Szenen werden vorgestellt, die anderen Gruppen hängen ihre Karte nach kurzer Begründung in die Ampel.\n– Eine Gruppe will nicht spielen: Sie stellt die Szene mit Spielfiguren auf dem Tisch.\nErwartete Regeln\n– Schere geschlossen reichen. Spaten unten tragen. Feste Schuhe. Nur zwei am kleinen Beet. Nur essen, was man sicher kennt. Am Teich gehen.\nSicherheit\n– Nur Pappgeräte. Die Flipflops stehen neben dem Kind, gegraben wird nicht wirklich. Keine echten Beeren.\n– Nummer der Giftnotrufzentrale sichtbar hängen.\nGesprächsführung\n– Eigene Unfälle muss niemand erzählen. Uneinigkeit in der Ampel ist gewollt, es zählt der Grund.",
+  "sachanalyse": "Gefahrenquellen\n– Die wichtigsten Gefahren sind offene Wasserflächen, giftige Pflanzen und falscher Umgang mit Geräten [[lkb 22]]\n– Kinder arbeiten oft eng in Gruppen, das braucht besonderes Gefahrenbewusstsein [[lkb 22]]\n– Gefahren werden regelmäßig beurteilt, die Betroffenen werden unterwiesen [[lkb 22]]\nGiftige Pflanzen\n– Nur essen, was man sicher kennt: „Nur schauen, nicht kauen!“ [[lkb 115–116]]\n– Bei Vergiftung Ruhe bewahren, weder Salzwasser zum Erbrechen noch Milch geben [[lkb 116]]\n– Nach Augen- oder Hautkontakt wird mit reichlich Wasser gespült [[lkb 116]]\nRegeln und Organisation\n– Die Schulgartenordnung soll auf den sicheren Umgang mit Geräten verweisen [[lkb 22]]\n– Die Klasse kann Regeln gemeinsam aufstellen und aufhängen [[lkb 139]]\n– Zwei Gruppen im Wechsel halten die Lage übersichtlich, eine arbeitet am Beet, die andere setzt Kompost um oder spielt [[lkb 139]]",
+  "lernvoraussetzungen": "Die Kinder haben im Schulgarten gearbeitet und kennen Geräte und erste Regeln. Sie können kurze Texte lesen und eine Meinung begründen.",
+  "lv": {
+   "vw": [
+    {
+     "t": "sich in eine Szene einfühlen und sie mit dem Körper darstellen",
+     "kb": "methode",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "zwei Merkmale gleichzeitig abschätzen",
+     "kb": "sach",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "eine Regel mit Begründung formulieren",
+     "kb": "methode",
+     "tz": [
+      3
+     ]
+    },
+    {
+     "t": "andere ausreden lassen und Kompromisse finden",
+     "kb": "selbst",
+     "tz": [
+      5
+     ]
+    },
+    {
+     "t": "wissen, wen man bei Gefahr holt",
+     "kb": "sach",
+     "tz": [
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Ein Unfall passiert nur, wenn jemand leichtsinnig ist."
+    },
+    {
+     "t": "Was selten passiert, ist nicht schlimm."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Satzbausteine und feste Rollen für Kinder mit Sprachhilfebedarf",
+     "art": "diff"
+    },
+    {
+     "t": "Arbeitsplan und freie Regel für schnelle Gruppen",
+     "art": "diff"
+    },
+    {
+     "t": "Die Wörter Gefahr, befolgen und überprüfen mit Beispiel klären",
+     "art": "sprache"
+    },
+    {
+     "t": "Pappgeräte vorher basteln",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können an der Standbildszene der Gruppe genau die Gefahr beschreiben.",
+   "Die Schülerinnen und Schüler können mit der Gefahren-Ampel nachvollziehbar eine Szene nach Häufigkeit und Schwere des Schadens einschätzen.",
+   "Die Schülerinnen und Schüler können für die eigene Szene befolgbar und mit „weil“ eine Gartenregel formulieren.",
+   "Die Schülerinnen und Schüler können für den Ernstfall in der richtigen Reihenfolge die ersten Schritte nennen.",
+   "Die Schülerinnen und Schüler können in der Klassenversammlung sachlich und fair Regeln anderer Gruppen prüfen."
+  ],
+  "vorher": [
+   {
+    "t": "Pappgeräte und Papierbeeren basteln",
+    "tage": 7
+   },
+   {
+    "t": "Nummer der nächsten Giftnotrufzentrale notieren und im Raum aufhängen",
+    "tage": 3
+   },
+   {
+    "t": "Meldung, Szenenkarten, Satzbausteine, Notfallkarten und Arbeitsblätter drucken und schneiden",
+    "tage": 1
+   },
+   {
+    "t": "Plakat mit der Überschrift „Unsere Schulgartenordnung“ vorbereiten",
+    "tage": 1
+   },
+   {
+    "t": "Raum freiräumen, damit sechs Standbilder Platz haben",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k4",
+    "name": "Meldung zum Einstieg (erfunden)",
+    "art": "text",
+    "text": "Erfundene Meldung aus einer anderen Schule:\n\n„Beinahe-Unfall im Schulgarten. Tom trug den Spaten über der Schulter. Lina rief ihn. Tom drehte sich schnell um. Das Blatt des Spatens sauste dicht an Ayses Kopf vorbei. Verletzt wurde niemand.“"
+   },
+   {
+    "id": "k1",
+    "name": "Szenenkarten",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "1: Ein Kind reicht die offene Gartenschere mit der Spitze nach vorn weiter. Ein zweites Kind greift schnell danach.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "2: Ein Kind trägt den Spaten über der Schulter und dreht sich um. Hinter ihm steht ein anderes Kind.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "3: Ein Kind gräbt in Flipflops mit dem Spaten um.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "4: Drei Kinder arbeiten mit Geräten an einem winzigen Beet und stehen Schulter an Schulter.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "5: Ein Kind will eine Beere essen, die es nicht kennt. Ein anderes schaut zu.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "6: Zwei Kinder rennen am Ufer des Gartenteichs um die Wette.",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Tafelbild und Lösungen",
+    "art": "text",
+    "text": "Gefahren-Ampel (an die Tafel):\n               leicht        schlimm\noft            gelb          rot\nselten         grün          gelb\n\nDie Einordnung ist eine Schätzung und darf begründet verschieden sein.\n\nWenn es doch passiert: siehe Notfallkarte.\nBei einem Notfall ruft der Erwachsene die 112."
+   },
+   {
+    "id": "k2",
+    "name": "Satzbausteine",
+    "art": "karten",
+    "gr": "streifen",
+    "stufe": "basis",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Wir reichen die Schere geschlossen,",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "weil die Spitze sonst verletzen kann.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Wir tragen Geräte unten am Körper,",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "weil sonst jemand getroffen wird.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Wir ziehen feste Schuhe an,",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "weil die Füße sonst ungeschützt sind.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "An einem kleinen Beet arbeiten nur zwei Kinder,",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "weil es sonst zu eng wird.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Wir essen nur, was wir sicher kennen,",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "weil manche Beeren giftig sind.",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "Am Teich gehen wir langsam,",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "weil man ins Wasser fallen kann.",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k5",
+    "name": "Notfallkarte: Wenn es doch passiert",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "1. Ruhig bleiben.\n2. Erwachsene holen.\n3. Haut oder Auge: mit viel Wasser spülen.\n4. Giftverdacht: nichts selbst geben, keine Milch, kein Salzwasser.",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Ein neuer Fall",
+   "min": 8,
+   "soz": [
+    "ga",
+    "kl"
+   ],
+   "ort": "Halbkreis",
+   "methoden": [
+    "Think-Pair-Share",
+    "Unterrichtsgespräch"
+   ],
+   "tz": [
+    2,
+    3
+   ],
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "ein Stück Schlauch oder Seil"
+    }
+   ],
+   "lehrer": "Legt den Schlauch quer über den Weg zwischen zwei Stühlen: „Diese Gefahr hatte keine Gruppe.“\nLässt erst jedes Kind allein ein Ampelfeld wählen, dann die Gruppe.\nFragt: „Reicht unsere Gartenordnung für diesen Fall oder fehlt eine Regel?“",
+   "kinder": "Schätzen ein und begründen: „Oft, weil beim Gießen der Schlauch herumliegt. Meist leicht, manchmal schlimm.“\nVergleichen mit den Regeln auf dem Plakat.\nFormulieren eine neue Regel mit „weil“ oder begründen, welche schon passt.",
+   "kommentar": "Lohnt sich, wenn die Abstimmung schnell geht. Die Kinder prüfen, ob ihr Verfahren mit den zwei Fragen auch bei einem Fall trägt, den sie nicht gestellt haben."
+  },
+  "dida": {
+   "exemplar": "Die sechs Szenen stehen für Gefahren, die durch Gerät, Kleidung, Enge, Pflanzen und Wasser entstehen. Das Verfahren, eine Lage nach Häufigkeit und Schwere zu befragen und daraus eine sichtbare Regel abzuleiten, gilt genauso für Küche, Werkraum und Schulweg.",
+   "gegenwart": "Viertklässlerinnen und Viertklässler arbeiten im Garten schon recht selbstständig und in engen Gruppen an den Beeten. Sie kennen Ermahnungen der Erwachsenen, haben aber selten selbst entschieden, welche Regel nötig ist und warum.",
+   "zukunft": "Wer Gefahren vorher abschätzt, kann später auch bei neuen Arbeiten und Geräten selbst Regeln finden. Das Aushandeln, Prüfen und Unterschreiben übt zugleich, wie eine Gruppe verbindliche Absprachen trifft und wieder ändert.",
+   "struktur": "Eine Gefahr entsteht aus Gegenstand, Verhalten und Umgebung zusammen: Die Schere wird erst gefährlich, wenn sie offen gereicht wird und jemand schnell zugreift. Wie dringend eine Regel ist, hängt davon ab, wie oft der Fall eintreten kann und wie schlimm er ausgeht. Die Regel setzt an dem Teil an, den man ändern kann.",
+   "zugang": "Die Meldung, bei der nichts passiert ist, wirft die Frage auf, ob damit alles gut ist. Im Standbild sehen die Kinder Abstände und Spitzen mit eigenen Augen, ohne dass etwas geschehen kann.",
+   "bildung": "Die Kinder erfahren, dass Sicherheit nicht nur von Vorsicht einzelner abhängt, sondern von Absprachen, die alle mittragen. Sie erleben sich als Mitbestimmende, deren Regel auch für die Lehrkraft gilt, und übernehmen damit Verantwortung für andere.",
+   "reduktion": "Aus den vielen Gefahren im Garten sind sechs ausgewählt, die sich ohne Risiko darstellen lassen. Elektrogeräte und Mäher bleiben weg, weil Kinder sie nicht bedienen. Die Ampel mit vier Feldern ist eine grobe Schätzung und kein Messverfahren. Erste Hilfe beschränkt sich auf das, was Kinder selbst tun dürfen: ruhig bleiben, Hilfe holen, mit Wasser spülen.",
+   "lernaufgabe": "„Macht aus eurer Gefahrenszene eine Regel, die alle befolgen können und bei der man sieht, ob sie befolgt wird.“ Die zwei Bedingungen verhindern Sätze wie „Passt auf“. Die Gruppe muss klären, welche Handlung die Gefahr wirklich beseitigt.",
+   "methodik": "Zuerst wird die Gefahr dargestellt und eingeschätzt, erst danach die Regel geschrieben, sonst entstehen Verbote ohne Grund. Standbilder ersetzen eine Regelliste an der Tafel, weil eingefrorene Haltungen genau betrachtet werden können. Jede Gruppe schreibt nur eine Regel, die Klasse prüft alle sechs.",
+   "diff": "Alle stellen, schätzen und prüfen. Die Basis legt die Regel aus zwei Satzbausteinen und liest die Notfallschritte von der Karte ab. Erweitert formuliert frei, nennt, wer die Einhaltung sieht, und plant den Wechsel zweier Halbgruppen. Die Lehrkraft gibt die Bausteine, wenn eine Gruppe nach drei Minuten noch keinen Satzanfang hat.",
+   "schwierig": "Eine Gruppe spielt den Unfall wild aus: an die Regel erinnern, dass das Bild vor dem Unfall stehen bleibt. Die Ampel wird zum Streit um richtig oder falsch: nach dem Grund fragen und beide Plätze gelten lassen. Die Regel heißt nur „Vorsichtig sein“: fragen, woran ein Zuschauer das sehen würde.",
+   "momente": "Beim Standbild: Zeigt die Gruppe, wer gefährdet ist, oder nur das Gerät? An der Ampel: Trennt das Kind „oft“ von „schlimm“ oder sagt es nur „gefährlich“? Beim Prüfen der Regeln: Nennt es eine sichtbare Handlung als Verbesserung?"
+  }
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Gefahr erkennen, Regel finden",
+   "s": {
+    "titel": "Gefahr erkennen, Regel finden",
+    "groesse": 13,
+    "lin": "4",
+    "klasse": "4"
+   },
+   "bs": [
+    {
+     "anw": "Unsere Szene: Gefährlich ist, dass …",
+     "loesung": "Beispiel: … die offene Schere mit der Spitze zum anderen Kind zeigt.",
+     "niveau": 0,
+     "z": 1,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Unser Feld einkreisen",
+       "leicht",
+       "schlimm"
+      ],
+      [
+       "oft",
+       "gelb",
+       "rot"
+      ],
+      [
+       "selten",
+       "grün",
+       "gelb"
+      ]
+     ],
+     "zl": 3,
+     "sp": 3,
+     "kopf": true,
+     "zh": 9,
+     "align": "mitte",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": true
+    },
+    {
+     "anw": "Unsere Regel: … weil …",
+     "loesung": "Beispiel: Wir reichen die Schere geschlossen, weil die Spitze verletzen kann.",
+     "niveau": 0,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Wenn es doch passiert, dann …",
+     "loesung": "… bleiben wir ruhig und holen sofort einen Erwachsenen. Bei Kontakt mit Haut oder Augen spülen wir mit viel Wasser.",
+     "niveau": 0,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Regel prüfen: Kann man sie befolgen? Kann man sehen, ob sie befolgt wird?",
+     "loesung": "Beispiel: Ja. Man sieht, ob die Schere zu ist.",
+     "niveau": 2,
+     "z": 1,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Plan für Planer",
+       "erste Hälfte",
+       "nach der Pause"
+      ],
+      [
+       "Halbgruppe A",
+       "",
+       ""
+      ],
+      [
+       "Halbgruppe B",
+       "",
+       ""
+      ]
+     ],
+     "zl": 3,
+     "sp": 3,
+     "kopf": true,
+     "zh": 9,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": true
+    },
+    {
+     "anw": "Für Planer: Schreibe auf, warum euer Wechsel das Beet entlastet.",
+     "loesung": "Beispiel: Nur halb so viele Kinder stehen am Beet, A gräbt, B setzt Kompost um.",
+     "niveau": 3,
+     "z": 1,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  }
+ ]
+}

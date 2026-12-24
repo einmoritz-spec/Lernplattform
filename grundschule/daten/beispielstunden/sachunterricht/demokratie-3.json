@@ -1,0 +1,462 @@
+{
+ "thema": "sachunterricht/demokratie",
+ "titel": "Was kommt in unsere Leseecke? Jedes Kind bestimmt mit",
+ "kurz": "Die Kinder malen Wünsche, erzählen sie im Redestein-Kreis und wählen mit Würfeltürmen drei Dinge aus, die wirklich in die Leseecke kommen.",
+ "klasse": "1",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Eigene Wünsche für die Leseecke begründet äußern und gemeinsam auswählen",
+  "grobMeta": {
+   "th": [
+    "selbst",
+    "sozial"
+   ],
+   "quelle": {
+    "id": "th26-s-18",
+    "t": "eigene Interessen, Wünsche und Anliegen kommunizieren, begründen und diskutieren"
+   }
+  },
+  "kinderziel": "Heute sage ich, was ich mir wünsche, und wir wählen gemeinsam aus.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit dem eigenen Wunschbild",
+     "mass": "deutlich",
+     "inhalt": "einen Wunsch für die Leseecke",
+     "op": "äußern"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Bild in der Hand und einem Wort",
+     "erw": "mit einem Satz mit „weil“"
+    },
+    "quelle": {
+     "id": "th26-s-18",
+     "t": "eigene Interessen, Wünsche und Anliegen kommunizieren, begründen und diskutieren"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "im Sechserkreis mit dem Redestein",
+     "mass": "aufmerksam",
+     "inhalt": "den Wunsch des Kindes davor",
+     "op": "wiedergeben"
+    },
+    "th": [
+     "sozial",
+     "methode"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "durch Zeigen auf das Bild und ein Wort",
+     "erw": "in einem ganzen Satz mit „Du wünschst dir …“"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an den Würfeltürmen",
+     "mass": "nachvollziehbar",
+     "inhalt": "drei Dinge für die Leseecke",
+     "op": "auswählen"
+    },
+    "th": [
+     "methode",
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "durch Einwerfen von zwei Würfeln in zwei verschiedene Becher",
+     "erw": "mit dem Erklären, warum der höchste Turm gewonnen hat"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "nach der Auswahl",
+     "mass": "fair",
+     "inhalt": "einen Vorschlag für einen Wunsch ohne Platz",
+     "op": "formulieren"
+    },
+    "th": [
+     "sozial",
+     "selbst"
+    ],
+    "ab": "III",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Zeigen, was bis Freitag zu tun ist",
+     "erw": "mit einer Lösung, die zwei Wünsche zugleich erfüllt"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Die leere Ecke",
+    "min": 6,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Stummer Impuls",
+     "Kreisgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Sitzt mit den Kindern vor der freigeräumten Ecke und legt nur ein Buch hinein. Wartet.\nFragt: „Würdest du hier gern lesen? Zeig mit dem Daumen.“\nSagt den Rahmen und legt drei leere Reifen in die Ecke: „Hier ist Platz für drei neue Dinge. Sie dürfen kein Geld kosten. Nichts brennt und nichts muss in die Steckdose.“\nFragt: „Wer soll aussuchen, was hineinkommt?“ und bestätigt: „Wir alle. Heute darf jedes Kind mitbestimmen.“",
+    "kinder": "Zeigen mit dem Daumen.\nBeschreiben die Ecke: „leer“, „hart“, „dunkel“.\nSehen die drei Reifen und zählen mit.\nAntworten zum Beispiel: „Du“, „Wir“, „Alle Kinder“.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 Buch, 3 Gymnastikreifen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Rahmen und Ablauf zum Vorlesen"
+     }
+    ],
+    "kommentar": "Der Rahmen steht vor dem ersten Wunsch fest. So wird nichts versprochen, was später doch nicht geht, und die Wahl ist ehrlich."
+   },
+   {
+    "phase": "Mein Wunschbild",
+    "min": 8,
+    "soz": [
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Teilt jedem Kind ein A5-Blatt aus: „Male genau ein Ding, das du dir für die Ecke wünschst. Groß, dass man es vom Stuhl aus sieht.“\nGeht herum und flüstert mit jedem Kind: „Was ist das? Warum möchtest du es?“\nSagt bei Unmöglichem sofort freundlich: „Das geht hier nicht, weil … Was wäre so ähnlich?“\nGibt nach 6 Minuten das Zeichen: noch 2 Minuten.",
+    "kinder": "Malen ein Ding.\nSagen leise, was es ist und warum sie es möchten.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "24 Blätter A5, dicke Stifte"
+     },
+     {
+      "typ": "frei",
+      "name": "Gong"
+     }
+    ],
+    "kommentar": "Malen gibt Zeit zum Nachdenken, bevor die Meinung der anderen dazukommt. Die Flüsterfrage ist eine Probe für den Kreis.",
+    "auftrag": [
+     "8 Minuten",
+     "Male ein Ding, das du dir wünschst.",
+     "Allein",
+     "Die drei Reifen zeigen: Es muss in die Ecke passen.",
+     "Du erkennst dein Ding vom Stuhl aus.",
+     "Du sagst mir leise, was es ist.",
+     "Dein Wunschbild"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Malt das Ding und sagt im Flüstergespräch ein Wort dazu, zum Beispiel „Kissen“."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Malt das Ding, sagt einen „weil“-Satz und malt auf die Rückseite ein kleines Bild für den Grund."
+     }
+    ]
+   },
+   {
+    "phase": "Redestein-Kreise",
+    "min": 10,
+    "soz": [
+     "ga"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Erzählkreis"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Macht mit zwei Kindern vor: Stein halten, Bild zeigen, „Ich wünsche mir …, weil …“. Das nächste Kind nimmt den Stein, sagt zuerst „Du wünschst dir …“ und dann den eigenen Wunsch.\nBildet 4 Kreise zu je 6 Kindern und legt in jeden einen Stein und die zwei Satzkarten.\nGeht von Kreis zu Kreis, hört zu und lobt genaues Wiederholen.\nSagt nach 7 Minuten: „Wer fertig ist, legt gleiche und ähnliche Bilder nebeneinander.“",
+    "kinder": "Sehen beim Vormachen zu.\nSprechen reihum mit dem Stein. Wer das erste Kind ist, wird am Ende vom letzten wiederholt.\nHören zu, ohne zu bewerten.\nLegen ähnliche Bilder im Kreis zusammen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "4 Steine"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Satzkarten für die Kreise"
+     }
+    ],
+    "kommentar": "In Sechserkreisen kommt jedes Kind zu Wort. Das Wiederholen zwingt zum Zuhören statt zum Warten auf den eigenen Einsatz.",
+    "auftrag": [
+     "10 Minuten",
+     "Zeig dein Bild. Sag deinen Wunsch. Wiederhole zuerst den Wunsch davor.",
+     "Im Kreis zu sechst",
+     "Satzkarten mit Ohr und Mund",
+     "Jedes Kind hatte einmal den Stein.",
+     "Das nächste Kind sagt, was du dir wünschst.",
+     "Redestein-Kreis"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Zeigt das Bild, sagt ein Wort. Beim Wiederholen auf das Bild des Kindes davor zeigen und das Wort sagen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Spricht mit „weil“ und wiederholt den Wunsch davor in einem ganzen Satz."
+     }
+    ]
+   },
+   {
+    "phase": "Gemeinsam auswählen",
+    "min": 12,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Unterrichtsgespräch",
+     "Lernspiel"
+    ],
+    "tz": [
+     3
+    ],
+    "lehrer": "Ruft die Kreise nacheinander. Jeder Kreis bringt seine Häufchen in die Mitte und legt sie zu gleichen oder ähnlichen. Ein Kind sagt: „Das passt zusammen, weil …“\nStellt vor jeden Stapel einen Becher und legt ein Bild obenauf.\nGibt jedem Kind 2 Steckwürfel: „Jeder Würfel ist eine Stimme. Wirf sie in zwei verschiedene Becher. Dein eigener Wunsch darf dabei sein.“\nRuft gruppenweise auf; die anderen schließen die Augen.\nSteckt mit den Kindern aus jedem Becher einen Turm, stellt die Türme nebeneinander und fragt: „Welche drei sind am höchsten?“\nSind zwei Türme auf Platz drei gleich hoch, stimmen alle noch einmal nur über diese zwei ab, jedes Kind mit einer Hand.\nLegt die drei Siegerbilder in die drei Reifen.",
+    "kinder": "Legen ihre Häufchen zusammen und begründen, warum die Bilder zueinander gehören.\nWerfen ihre zwei Würfel ein.\nSehen zu, wie die Türme wachsen, und vergleichen sie.\nSagen: „Der Turm für die Kissen ist höher als der für die Pflanze.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "48 Steckwürfel in einer Farbe, 10 Becher"
+     }
+    ],
+    "kommentar": "Türme machen das Ergebnis ohne Zählen über 20 sichtbar. Zwei Stimmen auf zwei Dinge lassen auch den zweiten Wunsch zählen."
+   },
+   {
+    "phase": "Reflexion: Und mein Wunsch?",
+    "min": 9,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     4
+    ],
+    "lehrer": "Zeigt auf ein Bild ohne Reifen: „Dieser Wunsch hat keinen Platz. Wie geht es dir, wenn es deiner war?“ Niemand muss antworten.\nFragt: „Was geht trotzdem?“ und sammelt, zum Beispiel: später einmal tauschen, das Bild an die Wand hängen, etwas davon neben ein Siegerding stellen.\nFragt: „Was müssen wir tun, damit die drei Dinge in die Ecke kommen? Wer übernimmt was bis Freitag?“ Malt zu jeder Aufgabe ein Zeichen an die Tafel und schreibt Namen dazu.\nDaumenprobe: „Ich durfte mitbestimmen.“",
+    "kinder": "Sagen, wie sich das anfühlt: „schade“, „ein bisschen traurig“.\nSchlagen Lösungen vor, die zwei Wünsche verbinden: „Die Kissen kommen neben das Regal.“\nMelden sich für Aufgaben: fragen, holen, basteln, einräumen.\nZeigen mit dem Daumen.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Aufgabenkarten"
+     },
+     {
+      "typ": "frei",
+      "name": "Tafel"
+     }
+    ],
+    "kommentar": "Die Enttäuschung bekommt Platz, ohne dass sich jemand erklären muss. Erst die verteilten Aufgaben zeigen, dass die Entscheidung wirklich gilt.",
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Zeigt auf eine Aufgabenkarte und sagt „Das mache ich.“"
+     },
+     {
+      "n": "Erweitert",
+      "t": "Sucht für zwei Wünsche eine Lösung, die beide erfüllt, und sagt sie dem Kreis."
+     }
+    ]
+   }
+  ],
+  "material": "Freigeräumte Ecke mit 1 Buch und 3 Gymnastikreifen\n24 Blätter A5, dicke Stifte, 1 Gong\n4 Redesteine\n10 Becher, 48 Steckwürfel in einer Farbe\nTafel und Kreide",
+  "notizen": "Plan B\n– Zeit knapp: Aufgaben am nächsten Morgen verteilen, die Frage nach dem Wunsch ohne Platz bleibt.\n– Ein Kind mag nicht sprechen: Es zeigt sein Bild, das Nachbarkind sagt, was es sieht, und fragt „Stimmt das?“.\n\nErwartetes Ergebnis\n– Stapel wie Kissen, Decke, Teppich, Pflanze, Kuscheltier, Bilder, Regal. Höchstens 10, sonst ähnliche zusammenlegen.\n– Mindestens ein Siegerding steht bis Freitag in der Ecke.\n\nOrganisation\n– Die Lehrkraft stimmt nicht mit ab und lenkt die Wahl nicht.\n– Schnelle Kinder malen beim Wunschbild den Grund als zweites Bild und ordnen im Kreis die Bilder.",
+  "sachanalyse": "Mitreden\n– Zur Demokratie gehört die Meinungsfreiheit: Alle dürfen ihre Meinung frei sagen, aber niemanden beleidigen [[hlmei]]\n– Demokratie heißt „Herrschaft des Volkes“: Das Volk bestimmt in Wahlen, wer regieren soll [[bpbvp]]\nEntscheiden\n– Bei einer Abstimmung wird gemacht, was die Mehrheit entscheidet [[hldir]]\n– Bei einem Kompromiss stecken alle ein Stück zurück [[bpbkom]]\n– Ein Konsens ist eine Einigung trotz verschiedener Meinungen [[bpbkon]]\nWer verliert\n– Auch Minderheiten werden geschützt, wichtige Entscheidungen dürfen ihre berechtigten Interessen nicht übergehen [[hldekl]]\n– Kinder gehen oft davon aus, dass es für alle eine einzige gute Lösung gibt, dabei gehört der Streit zum Aushandeln dazu [[daengeli18 260–261]]\nIm Klassenraum\n– Persönliche Streitigkeiten gehören nicht ohne Weiteres vor die ganze Klasse [[daengeli18 261]]",
+  "lernvoraussetzungen": "Die Kinder können ein Ding erkennbar malen und kurz davon erzählen. Lesen und Schreiben sind nicht nötig. Der Sitzkreis ist bekannt.",
+  "lv": {
+   "vw": [
+    {
+     "t": "ein Ding erkennbar malen",
+     "kb": "methode",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "kurz warten, bis man den Redestein hat",
+     "kb": "selbst",
+     "tz": [
+      2
+     ]
+    },
+    {
+     "t": "höher und niedriger bei Türmen unterscheiden",
+     "kb": "sach",
+     "tz": [
+      3
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Was ich mir am meisten wünsche, muss auch gewinnen."
+    },
+    {
+     "t": "Wer am lautesten ruft, bestimmt."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Zeigen und ein Wort genügen, die Satzkarten helfen",
+     "art": "diff"
+    },
+    {
+     "t": "Lösungen für zwei Wünsche für schnelle Denkerinnen und Denker",
+     "art": "diff"
+    },
+    {
+     "t": "Satzmuster „Ich wünsche mir …, weil …“ vormachen",
+     "art": "sprache"
+    },
+    {
+     "t": "Mit Schulleitung und Hausmeister klären, was in der Ecke stehen darf",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann mit dem eigenen Wunschbild deutlich einen Wunsch für die Leseecke äußern.",
+   "Der Schüler kann im Sechserkreis mit dem Redestein aufmerksam den Wunsch des Kindes davor wiedergeben.",
+   "Der Schüler kann an den Würfeltürmen nachvollziehbar drei Dinge für die Leseecke auswählen.",
+   "Der Schüler kann nach der Auswahl fair einen Vorschlag für einen Wunsch ohne Platz formulieren."
+  ],
+  "vorher": [
+   {
+    "t": "Mit Schulleitung und Hausmeister klären, welche Ecke frei ist und was dort stehen darf (Brandschutz, Fluchtweg)",
+    "tage": 7
+   },
+   {
+    "t": "Ecke freiräumen, Reifen, Becher und Steckwürfel bereitlegen",
+    "tage": 1
+   },
+   {
+    "t": "Satzkarten und Aufgabenkarten drucken und schneiden",
+    "tage": 1
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Rahmen und Ablauf zum Vorlesen",
+    "art": "text",
+    "text": "Unsere Ecke ist leer. Hier soll unsere Leseecke entstehen.\nEs ist Platz für drei neue Dinge.\nSie dürfen kein Geld kosten. Wir nehmen Dinge, die es in der Schule gibt, die wir ausleihen oder selbst machen.\nNichts brennt, nichts muss in die Steckdose.\nZuerst malt jedes Kind einen Wunsch. Dann erzählt ihr im Kreis. Dann wählen alle gemeinsam."
+   },
+   {
+    "id": "k2",
+    "name": "Satzkarten für die Kreise",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "",
+    "saetze": 4,
+    "liste": [
+     {
+      "v": "Du wünschst dir …",
+      "r": "",
+      "bild": "zeichen:hoeren"
+     },
+     {
+      "v": "Ich wünsche mir …, weil …",
+      "r": "",
+      "bild": "zeichen:sprechen"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Aufgabenkarten",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "fragen",
+      "r": "",
+      "bild": "zeichen:fragen"
+     },
+     {
+      "v": "holen",
+      "r": "",
+      "bild": "zeichen:holen"
+     },
+     {
+      "v": "basteln",
+      "r": "",
+      "bild": "zeichen:bauen"
+     },
+     {
+      "v": "einräumen",
+      "r": "",
+      "bild": "zeichen:aufraeumen"
+     }
+    ]
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Eine Regel für unsere Ecke",
+   "min": 6,
+   "soz": [
+    "kl"
+   ],
+   "ort": "Sitzkreis",
+   "methoden": [
+    "Kreisgespräch",
+    "Daumenprobe"
+   ],
+   "tz": [
+    1,
+    4
+   ],
+   "lehrer": "Fragt: „Alle wollen in die neue Ecke. Was machen wir dann?“\nSammelt zwei oder drei Vorschläge mit Grund und lässt mit dem Daumen abstimmen.\nMalt die gewählte Regel als Zeichen auf ein Blatt für die Ecke.",
+   "kinder": "Schlagen vor, zum Beispiel: „Immer vier Kinder“, „Die Sanduhr zeigt, wann man wechselt.“\nBegründen kurz und zeigen den Daumen.",
+   "medien": [],
+   "kommentar": "Lohnt sich, wenn die Aufgaben schnell verteilt sind. Die Kinder merken, dass auch nach der Auswahl noch etwas gemeinsam geregelt werden muss."
+  },
+  "dida": {
+   "exemplar": "Die leere Ecke steht für alles in der Klasse, das nicht schon festgelegt ist und das Kinder mitgestalten können. An drei freien Plätzen lässt sich zeigen, was Mitbestimmen heißt: sagen, zuhören, auswählen und dann auch tun. Weil die Dinge wirklich einziehen, ist es kein Spiel mit folgenlosen Wünschen.",
+   "gegenwart": "Erstklässler wünschen sich viel und erleben, dass meist Erwachsene entscheiden, was im Raum steht. Sie kennen auch, dass der Lauteste sich durchsetzt. Hier bekommt jedes Kind ein Bild, eine Redezeit und gleich viele Stimmen.",
+   "zukunft": "Wunsch mit Grund, Zuhören und Auszählen kehren im Klassenrat und bei der ersten Klassensprecherwahl wieder. Die Türme bereiten außerdem das Vergleichen von Anzahlen in einem Schaubild vor.",
+   "struktur": "Am Anfang steht eine Grenze, die für alle Wünsche gilt. Innerhalb dieser Grenze ist jeder Wunsch gleich viel wert, bis die Stimmen gezählt sind. Die Auswahl lässt Wünsche übrig, und erst verteilte Aufgaben machen aus dem Ergebnis eine Veränderung im Raum.",
+   "zugang": "Die wirklich leere, ungemütliche Ecke stellt die Frage ohne ein Wort. Das gemalte Bild hält den Wunsch fest, auch wenn ein Kind wenig spricht. Die Würfeltürme zeigen das Ergebnis zum Anschauen und Anfassen.",
+   "bildung": "Die Kinder erfahren, dass ihr Raum gemeinsam gemacht wird und dass sie dabei eine Stimme haben, die genau so viel zählt wie jede andere. Sie erleben auch, dass man nicht alles bekommt und trotzdem dazugehört. Daraus soll die Bereitschaft wachsen, für das Gewählte etwas zu tun.",
+   "reduktion": "Ausgewählt sind Wünschen, Wiederholen, Stimmen mit Würfeln und Aufgaben verteilen. Wörter wie Mehrheit oder Minderheit bleiben weg, die Kinder sagen „höher“ und „hat keinen Platz“. Zwei Stimmen je Kind sind kein Wahlgrundsatz aus der Politik, aber jedes Kind hat gleich viele, und darauf kommt es an.",
+   "lernaufgabe": "„Unsere Ecke ist leer. Wünsch dir etwas für die Leseecke, sag warum, und sucht gemeinsam drei Dinge aus, die wirklich hineinkommen.“ Die Aufgabe führt vom eigenen Bild zur Entscheidung aller. Weil am Freitag etwas dastehen soll, fragen die Kinder von selbst, wer was holt.",
+   "methodik": "Jedes Kind malt zuerst allein, damit es nicht einfach den Wunsch des Nachbarkindes übernimmt. Erzählt wird in Sechserkreisen statt im Kreis mit allen, sonst wartet ein Kind sehr lange. Würfel in Bechern sind einer Abstimmung per Handzeichen vorzuziehen, weil man dort leicht den anderen folgt.",
+   "diff": "Alle malen, erzählen, stimmen mit zwei Würfeln ab und hören, was mit den übrigen Wünschen wird. Basis zeigt das Bild, sagt ein Wort und zeigt auf eine Aufgabenkarte. Erweitert spricht mit „weil“, wiederholt in ganzen Sätzen und sucht eine Lösung für zwei Wünsche. Die Lehrkraft hört es im Flüstergespräch beim Malen.",
+   "schwierig": "Ein Kind wünscht etwas, das nicht geht: sofort freundlich sagen, warum, und nach etwas Ähnlichem fragen. Ein Kind weint, weil sein Turm niedrig bleibt: die Enttäuschung benennen und gemeinsam suchen, wo ein Stück davon Platz hat. Würfel wandern in denselben Becher: zwei Becher vorher mit dem Finger zeigen lassen.",
+   "momente": "Beim Malen: Kann das Kind sagen, wozu sein Ding in der Ecke gut ist? Im Kreis: Gibt es den Wunsch davor wieder oder wartet es nur auf den eigenen? An den Türmen: Liest es das Ergebnis an der Höhe ab, auch gegen den eigenen Wunsch?"
+  }
+ },
+ "blaetter": []
+}

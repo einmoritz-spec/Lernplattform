@@ -1,0 +1,712 @@
+{
+ "thema": "mathe/muster-folgen",
+ "titel": "Immer 9 weiter und plötzlich wird es schräg: Hüpfmuster bis 100",
+ "kurz": "Die Kinder hüpfen Zahlenfolgen auf der Hundertertafel, erklären den schrägen Weg bei +9 mit Zehnern und Einern und stellen Sprungrätsel.",
+ "klasse": "2",
+ "dauer": 45,
+ "funktion": "Erarbeitung",
+ "plan": {
+  "grobziel": "Zahlenfolgen im Zahlenraum bis 100 auf der Hundertertafel fortsetzen, ihr Muster beschreiben und mit Zehnern und Einern begründen",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "leitidee": "Muster, Strukturen und funktionaler Zusammenhang",
+   "quelle": {
+    "id": "th26-m-7",
+    "t": "in arithmetischen und geometrischen Darstellungen (z. B. in Zahlenfolgen, strukturierten Aufgabenpäckchen, Aufgabenformaten wie Zahlenmauer oder Rechendreieck, Bandornamenten) Muster erkennen, beschreiben, fortsetzen (z. B. passende Aufgaben oder Formen ergänzen) und nutzen"
+   }
+  },
+  "amk": [
+   "Mathematisch argumentieren",
+   "Mathematisch darstellen"
+  ],
+  "kinderziel": "Heute finden wir heraus, warum die Sprünge ein Bild malen.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "auf der Boden-Hundertertafel und dem Blatt",
+     "mass": "richtig",
+     "inhalt": "eine Zahlenfolge mit gleichen Sprüngen",
+     "op": "fortsetzen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "I",
+    "pk": [
+     "Mit mathematischen Objekten und Werkzeugen arbeiten"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit Plättchen bei +10, +5 oder +2",
+     "erw": "bei +9 oder +11, auch über den Rand der Tafel"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "an den gefärbten Feldern",
+     "mass": "mit den Wörtern „Zeile“ und „Feld“",
+     "inhalt": "den Weg der Sprünge",
+     "op": "beschreiben"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mathematisch darstellen"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit dem Finger und dem Satz „Es geht immer … runter“",
+     "erw": "mit der Ausnahme am linken Rand"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit Zehnerstangen und Einerwürfeln",
+     "mass": "nachvollziehbar",
+     "inhalt": "",
+     "op": "erklären",
+     "nach": "warum bei +9 ein Zehner dazukommt und ein Einer weggeht"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "III",
+    "pk": [
+     "Mathematisch argumentieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "durch Vorlegen eines Sprungs von +10",
+     "erw": "mit dem Vergleich von +9 und +11"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "für ein anderes Paar",
+     "mass": "genau",
+     "inhalt": "mit vier gefärbten Zahlen ein Sprungrätsel",
+     "op": "gestalten"
+    },
+    "th": [
+     "methode",
+     "selbst"
+    ],
+    "ab": "II",
+    "pk": [
+     "Mathematisch kommunizieren"
+    ],
+    "diff": {
+     "an": true,
+     "basis": "mit einer Geheimkarte zu +10, +5 oder +2",
+     "erw": "mit einer Geheimkarte zu +9 oder +11 und danach einer eigenen Minusfolge"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Lernspiel",
+     "Beobachten"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Zeigt die große Hundertertafel am Boden. Stellt ein Kind auf die 3: „Hüpfe immer 10 weiter. Alle anderen flüstern vorher, wo es landet.“\nLässt 13, 23, 33, 43 gehen und fragt: „Wie sieht der Weg aus?“\nWechselt das Kind: ab 3 immer 5 weiter (8, 13, 18, 23, 28). Die anderen zeigen die nächste Zahl vorher mit dem Finger auf ihrer Mini-Tafel.\nFragt: „Warum wird aus dem einen Weg ein Streifen und aus dem anderen zwei?“",
+    "kinder": "Flüstern die nächste Zahl, das Kind auf der Tafel prüft.\nSagen: „Er geht immer gerade nach unten.“\nZeigen auf der Mini-Tafel und rufen nach dem Sprung: „Stimmt!“\nVermuten: „Weil 5 halb so viel wie 10 ist, gibt es zwei Spalten.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Hundertertafel am Boden (10 mal 10 Felder), je zwei Kinder eine Mini-Hundertertafel"
+     }
+    ],
+    "kommentar": "Der Körper geht den Weg der Zahlen. Weil alle vorher die Zahl flüstern, sind auch die Zuschauenden beim Rechnen. Zwei bekannte Folgen zeigen, dass gleiche Sprünge ein Bild ergeben."
+   },
+   {
+    "phase": "Die 9er-Frage",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Unterrichtsgespräch",
+     "Lernspiel"
+    ],
+    "tz": [
+     1,
+     2
+    ],
+    "lehrer": "Stellt ein Kind auf die 9: „Wo landet man, wenn man immer 9 weiterhüpft?“\nJedes Kind legt auf seiner Mini-Tafel einen Finger auf die vermutete Zahl.\nLässt 18, 27, 36, 45 hüpfen und jedes Mal die Vermutung prüfen.\nFragt: „Was macht der Weg?“ und hält nur fest, was die Kinder sehen.",
+    "kinder": "Schätzen, zum Beispiel: „Er geht wieder gerade runter.“\nZeigen mit dem Finger.\nZählen mit, oft in Einerschritten.\nSagen: „Er geht schräg!“ „Immer eins nach links.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Boden-Hundertertafel, je zwei Kinder eine Mini-Hundertertafel"
+     }
+    ],
+    "kommentar": "Der schräge Weg widerspricht der Erwartung aus dem Zehnersprung. Daraus entsteht die Frage, die in der Partnerarbeit geklärt wird."
+   },
+   {
+    "phase": "Paare erforschen +9 und +11",
+    "min": 11,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Erkunden",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     1,
+     2,
+     3
+    ],
+    "lehrer": "Teilt Blatt und Material aus: je Paar 10 Zehnerstangen, 20 Einerwürfel und 2 Farbstifte.\nSagt: „Links immer 9 weiter, rechts fehlen Zahlen. Färbt und erklärt euch mit Stangen und Würfeln, was bei einem Sprung passiert.“\nFragt am Platz: „Lege 27. Lege dann 9 dazu. Kannst du das auch anders legen?“\nLässt Paare mit Schwierigkeit zuerst +10 legen, dann einen Einer wegnehmen.",
+    "kinder": "Färben links 9, 18, 27 bis 99.\nErgänzen rechts 1, 12, 23 bis 100 und finden den Sprung 11.\nLegen 27 mit 2 Stangen und 7 Einern, legen 1 Stange dazu und nehmen 1 Einer weg: 36.\nErklären einander: „Ein Zehner runter, ein Einer zurück.“",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "je Paar 10 Zehnerstangen, 20 Einerwürfel, 2 Buntstifte"
+     },
+     {
+      "typ": "werkz",
+      "ref": "timer",
+      "name": "Timer"
+     }
+    ],
+    "kommentar": "Das Legen macht den Sprung in Zehner und Einer sichtbar. Der Vergleich mit +11 auf demselben Blatt hilft, die Richtung nach links und rechts zu unterscheiden.",
+    "auftrag": [
+     "11 Minuten",
+     "Färbe und erkläre +9 und +11 mit Stangen und Würfeln.",
+     "Zu zweit",
+     "Mini-Tafel, Stangen, Satzanfang „Es kommt … dazu“",
+     "Fertig, wenn beide Tafeln gefärbt sind und jeder einen Sprung erklärt hat.",
+     "Vergleicht mit dem Nachbarpaar.",
+     "Blatt „Sprünge auf der Tafel“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Jeden Sprung erst mit Stangen und Würfeln legen: ein Zehner dazu, dann einen Einer wegnehmen. Zuerst nur die linke Tafel mit + 9."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Beide Tafeln, dann erklären, warum + 9 und + 11 in verschiedene Richtungen laufen."
+     }
+    ]
+   },
+   {
+    "phase": "Sprungrätsel",
+    "min": 8,
+    "soz": [
+     "pa",
+     "ga"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Lernspiel",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     4,
+     1
+    ],
+    "lehrer": "Gibt jedem Paar verdeckt eine Geheimkarte und ein Rätselblatt.\nSagt: „Färbt nur die ersten vier Zahlen. Verratet die Regel nicht.“\nTauscht die Blätter mit dem Nachbarpaar gleicher Stufe: „Setzt fort und schreibt die Regel.“\nSammelt zum Schluss ein Rätsel an die Tafel.",
+    "kinder": "Lesen die Karte und färben vier Felder.\nTauschen.\nFärben mit anderer Farbe die nächsten vier Zahlen und schreiben die Regel, etwa „immer + 9“.\nPrüfen mit der Geheimkarte. Schnelle erfinden eine Minusfolge.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b2"
+     },
+     {
+      "typ": "frei",
+      "name": "12 Geheimkarten, Buntstifte in zwei Farben"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Geheimkarten Basis"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Geheimkarten Erweitert"
+     }
+    ],
+    "kommentar": "Beim Fortsetzen eines fremden Musters müssen die Kinder die Abstände selbst lesen. Die Karte sichert lösbare Folgen und zwei Anforderungen.",
+    "auftrag": [
+     "8 Minuten",
+     "Färbt vier Zahlen als Rätsel und setzt ein fremdes Rätsel fort.",
+     "Zu zweit, Tausch mit dem Nachbarpaar",
+     "Geheimkarte",
+     "Fertig, wenn die Regel unter dem Rätsel steht.",
+     "Das Erfinderpaar prüft mit seiner Karte.",
+     "Sprungrätsel"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Geheimkarten 1 bis 6 (+ 10, + 5, + 2). Vor dem Färben Plättchen auf die Felder legen."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Geheimkarten 7 bis 12 (+ 11, + 9), danach eine eigene Minusfolge als Rätsel."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Unterrichtsgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     2,
+     3
+    ],
+    "lehrer": "Legt die große +9-Färbung in die Mitte: „Erklärt, was bei +9 passiert.“\nSichert den Satz: „Bei + 9 geht es eine Zeile runter und ein Feld zurück.“ Ein Kind legt dazu Stange und Würfel.\nZeigt 81 und fragt: „Wo landet man von 81? Gilt der Satz hier?“\nDaumenprobe: „Wo landet man von 45 mit + 9? Unten links, unten rechts oder gerade unten?“",
+    "kinder": "Beschreiben mit den Wörtern Zeile und Feld.\nSprechen den Satz mit und prüfen am Material.\nSchauen: 90 steht am rechten Ende derselben Zeile. „Am linken Rand springt man ans andere Ende.“\nZeigen mit dem Daumen und begründen: „54, unten links.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "vergrößerte Hundertertafel, Stangen und Würfel"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Tafelbild"
+     }
+    ],
+    "kommentar": "Der Satz fasst die Entdeckung in Worte. Der Randfall 81 prüft, wie weit er trägt, ohne dass alle Kinder ihn schon vollständig erklären müssen."
+   }
+  ],
+  "material": "Hundertertafel am Boden (10 mal 10 Felder zu etwa 30 cm, Klebeband oder Kreide, Zahlen 1 bis 100)\n1 große Hundertertafel (A2) mit gefärbten + 9 Feldern, 12 Mini-Hundertertafeln\n12 mal Blatt „Sprünge auf der Tafel“, 12 mal Blatt „Sprungrätsel“\nJe Paar 10 Zehnerstangen, 20 Einerwürfel, 2 Buntstifte in zwei Farben, für Basispaare 10 Plättchen\nTimer",
+  "notizen": "Plan B\n– Zeit knapp: Die 5er-Folge im Einstieg weglassen, beim Rätsel nur drei Zahlen weiterfärben.\n– Keine Bodentafel: ein Kind zeigt an der großen Tafel.\nErwartete Ergebnisse\n– + 9 ab 9: 9, 18, 27, 36, 45, 54, 63, 72, 81, 90, 99.\n– + 11 ab 1: 1, 12, 23, 34, 45, 56, 67, 78, 89, 100.\n– Rätsel, Zahl 5 bis 8: K1 44 bis 74, K2 47 bis 77, K3 21, 26, 31, 36, K4 25 bis 40, K5 10 bis 16, K6 39 bis 45, K7 45, 56, 67, 78, K8 47, 58, 69, 80, K9 46, 55, 64, 73, K10 44, 53, 62, 71, K11 66, 77, 88, 99, K12 65, 74, 83, 92.\nSicherheit\n– Auf der Boden-Tafel gehen oder auf zwei Beinen hüpfen, nicht in Socken. Klebeband liegt fest.\nOrganisation\n– 12 Paare, jedes bekommt eine Geheimkarte. Getauscht wird mit dem Nachbarpaar gleicher Stufe.",
+  "sachanalyse": "Zahlenfolgen lesen\n– Um eine Zahlenfolge fortzusetzen, achtet man auf die Abstände zwischen den schon vorhandenen Zahlen [[pkemhzf 1–3]]\n– Fragen wie „Welche Zahl müsstest du als nächstes eintragen? Warum?“ lenken den Blick auf diese Abstände [[pkemhzf pkemhzf:1]]\n– Farben und Pfeile helfen als Forschermittel, Auffälligkeiten in Folgen sichtbar zu machen [[pkemhzf pkemhzf:1]]\n– Lücken können am Anfang, in der Mitte oder am Ende einer Folge stehen [[pkemhzf 1–3]]\nZehner und Einer im Muster\n– In der Neunerreihe kommt von Ergebnis zu Ergebnis ein Zehner dazu und ein Einer weg, deshalb braucht jedes Ergebnis bis 90 mit Würfelmaterial 9 Teile [[pkbkzl 12]]\nWas ein Muster ausmacht\n– Muster meint Ordnungen, Beziehungen und Regelmäßigkeiten, nicht nur sichtbare Muster [[selter04 12–13]]\n– Muster sind keine beliebige Anordnung, sie enthalten wiederkehrende Strukturen [[pkedform 4]]\n– Zum Umgang mit Mustern gehören Sehen, Beschreiben, Erfinden, Untersuchen, Fortsetzen und Abwandeln [[selter04 14]]",
+  "lernvoraussetzungen": "Die Kinder orientieren sich auf der Hundertertafel, kennen Zehner und Einer und haben Folgen mit gleichen Schritten weitergezählt. Den Zusammenhang zwischen Sprung und Lage auf der Tafel haben sie noch nicht untersucht.",
+  "lv": {
+   "vw": [
+    {
+     "t": "Zahlen bis 100 auf der Hundertertafel finden",
+     "kb": "sach",
+     "tz": [
+      1,
+      2
+     ]
+    },
+    {
+     "t": "Zehnerstangen und Einerwürfel als Zahl lesen",
+     "kb": "sach",
+     "tz": [
+      3
+     ]
+    },
+    {
+     "t": "zu zweit abwechselnd legen und färben",
+     "kb": "selbst",
+     "tz": [
+      1,
+      3,
+      4
+     ]
+    },
+    {
+     "t": "eine Geheimkarte lesen und genau befolgen",
+     "kb": "methode",
+     "tz": [
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Manche Kinder zählen beim Sprung 9 in Einerschritten und verzählen sich beim Zeilenwechsel."
+    },
+    {
+     "t": "Manche Kinder erwarten, dass jede Folge gerade nach unten läuft."
+    },
+    {
+     "t": "Manche Kinder beschreiben nur die Farbe, nicht den Weg."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Folgen +10, +5 und +2 mit Plättchen",
+     "art": "diff"
+    },
+    {
+     "t": "Randfall, +11 und Minusfolge für sichere Paare",
+     "art": "diff"
+    },
+    {
+     "t": "Wörter Zeile, Feld, runter, zurück an die Tafel",
+     "art": "sprache"
+    },
+    {
+     "t": "Boden-Tafel vor der Stunde kleben",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann auf der Boden-Hundertertafel und dem Blatt richtig eine Zahlenfolge mit gleichen Sprüngen fortsetzen.",
+   "Der Schüler kann an den gefärbten Feldern mit den Wörtern „Zeile“ und „Feld“ den Weg der Sprünge beschreiben.",
+   "Der Schüler kann mit Zehnerstangen und Einerwürfeln nachvollziehbar erklären, warum bei +9 ein Zehner dazukommt und ein Einer weggeht.",
+   "Der Schüler kann für ein anderes Paar genau mit vier gefärbten Zahlen ein Sprungrätsel gestalten."
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Geheimkarten Basis",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "basis",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "1: Start 4, + 10",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "2: Start 7, + 10",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "3: Start 1, + 5",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "4: Start 5, + 5",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "5: Start 2, + 2",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "6: Start 31, + 2",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Geheimkarten Erweitert",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "erw",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "7: Start 1, + 11",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "8: Start 3, + 11",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "9: Start 10, + 9",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "10: Start 8, + 9",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "11: Start 22, + 11",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "12: Start 29, + 9",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Tafelbild",
+    "art": "text",
+    "text": "+ 9:    eine Zeile runter, ein Feld zurück\n        27 + 9 = 36   (1 Zehner dazu, 1 Einer weg)\n\n+ 11:   eine Zeile runter, ein Feld vor\n        27 + 11 = 38  (1 Zehner dazu, 1 Einer dazu)\n\nAm Rand: 81 + 9 = 90, das andere Ende derselben Zeile."
+   }
+  ],
+  "vorher": [
+   {
+    "t": "Hundertertafel mit Klebeband auf den Boden kleben oder einen trockenen Platz für Kreide klären, Zahlen 1 bis 100 eintragen",
+    "tage": 2
+   },
+   {
+    "t": "Geheimkarten drucken und schneiden",
+    "tage": 2
+   },
+   {
+    "t": "Blätter b1 und b2 je 12 mal kopieren, Zehnerstangen und Einerwürfel je Paar abzählen",
+    "tage": 1
+   },
+   {
+    "t": "Die große Hundertertafel mit den + 9 Feldern vorbereiten",
+    "tage": 1
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Hüpfen rückwärts",
+   "min": 6,
+   "soz": [
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Erkunden"
+   ],
+   "tz": [
+    2,
+    3
+   ],
+   "lehrer": "„Legt den Finger auf die 95 und hüpft immer 9 zurück. Sagt vorher: In welche Richtung läuft der Weg?“\nFragt: „Was passiert mit Zehnern und Einern?“",
+   "kinder": "Vermuten, hüpfen mit dem Finger: 86, 77, 68, 59, 50.\nSagen: „Eine Zeile hoch, ein Feld vor. Ein Zehner weg, ein Einer dazu.“\nSehen bei 50 und 41 den Sprung ans andere Ende.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "Mini-Hundertertafeln"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn die Rätsel früh gelöst sind. Die Umkehrung zeigt, ob der Satz mit Zehnern und Einern verstanden ist oder nur die Schräge gemerkt wurde."
+  },
+  "dida": {
+   "exemplar": "Die Sprünge auf der Hundertertafel zeigen für alle Folgen mit festem Abstand, dass dieselbe Veränderung an jeder Stelle dasselbe bewirkt. Bei + 9 ist diese Veränderung ein Zehner mehr und ein Einer weniger, und genau das sieht man als schrägen Weg.",
+   "gegenwart": "Hüpfkästchen auf dem Hof und Brettspiele, bei denen man Felder weiterzieht, kennen Zweitklässlerinnen und Zweitklässler gut. Die Hundertertafel hängt oft im Klassenraum, wird aber meist nur zum Suchen von Zahlen benutzt. Heute erzählt sie etwas über das Rechnen.",
+   "zukunft": "Wer + 9 als + 10 und − 1 sieht, hat eine Rechenstrategie, die später bis in den Tausender trägt. Auch die Einmaleinsreihen bilden auf der Tafel Bilder, die man dann lesen und begründen kann.",
+   "struktur": "Eine Zeile tiefer bedeutet zehn mehr, ein Feld weiter eins mehr. Jeder Sprung lässt sich aus diesen beiden Bewegungen zusammensetzen. Am Zeilenrand läuft der Weg am anderen Ende weiter, obwohl sich an der Rechnung nichts ändert.",
+   "zugang": "Bei + 10 läuft der Weg gerade nach unten, und viele erwarten das auch bei + 9. Wenn er schräg wird, stimmt die eigene Vorhersage nicht mehr. Aus dieser Überraschung kommt die Frage nach dem Grund.",
+   "reduktion": "Betrachtet werden Sprünge mit 2, 5, 9, 10 und 11 im Zahlenraum bis 100. Warum die 5er Sprünge zwei Streifen bilden, wird nur gesehen, nicht bewiesen. Die Ausnahme am Rand wird gezeigt, aber nicht von allen erklärt.",
+   "methodik": "Ein Kind hüpft, alle anderen sagen vorher an, damit niemand nur zuschaut. Danach legen Paare den Sprung mit Stangen und Würfeln, weil die Tafel den Weg zeigt, aber nicht, was mit der Zahl geschieht. Das Rätsel kommt zuletzt, denn ein fremdes Muster lässt sich nur fortsetzen, wenn man Abstände lesen kann.",
+   "diff": "Alle hüpfen mit, färben und stellen ein Rätsel. Basis legt jeden Sprung und nimmt Karten mit + 10, + 5 oder + 2. Erweitert vergleicht + 9 mit + 11 und baut Minusfolgen. Die Lehrkraft entscheidet bei der 9er-Frage: Wer 18 und 27 in Einerschritten abzählt, beginnt mit dem Material.",
+   "schwierig": "Beim Abzählen wird das Startfeld mitgezählt: den ersten Schritt neben dem Feld beginnen lassen. Am linken Rand stocken Kinder: die Zahlen der Reihe nach weiterzählen und das Feld suchen. Beim Rätsel wird nur das Bild fortgesetzt: die Nachbarzahlen subtrahieren lassen."
+  }
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Sprünge auf der Tafel",
+   "s": {
+    "titel": "Sprünge auf der Tafel",
+    "groesse": 15,
+    "klasse": "2",
+    "lin": "2"
+   },
+   "bs": [
+    {
+     "anw": "Beginne bei 9. Färbe immer 9 weiter.",
+     "start": 1,
+     "zeilen": 10,
+     "spalten": 10,
+     "luecken": 35,
+     "modus": "reihe",
+     "n": 4,
+     "typ": "hundertertafel",
+     "reihe": 9,
+     "bf": 0.5,
+     "frageText": "Welches Muster entsteht? Begründe.",
+     "items": [
+      77,
+      80,
+      40,
+      41,
+      24,
+      29,
+      46,
+      50,
+      78,
+      37,
+      33,
+      2,
+      10,
+      86,
+      99,
+      35,
+      61,
+      15,
+      19,
+      87,
+      34,
+      56,
+      72,
+      58,
+      82,
+      60,
+      49,
+      67,
+      66,
+      51,
+      31,
+      81,
+      84,
+      21,
+      85
+     ]
+    },
+    {
+     "anw": "Schreibe die fehlenden Zahlen. Färbe sie.",
+     "start": 1,
+     "zeilen": 10,
+     "spalten": 10,
+     "luecken": 35,
+     "modus": "muster",
+     "n": 4,
+     "typ": "hundertertafel",
+     "mart": "diagonale",
+     "bf": 0.5,
+     "frageText": "Beschreibe das Muster. Wie geht es weiter?",
+     "reihe": 3,
+     "items": [
+      0,
+      11,
+      22,
+      33,
+      44,
+      55,
+      66,
+      77,
+      88,
+      99
+     ]
+    },
+    {
+     "anw": "Bei + 9 geht es eine Zeile … und ein Feld …",
+     "loesung": "runter, zurück",
+     "niveau": 0,
+     "z": 1,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Bei + 11 geht es eine Zeile … und ein Feld …",
+     "loesung": "runter, vor",
+     "niveau": 0,
+     "z": 1,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Stern: Wo landest du von 81 mit + 9?",
+     "loesung": "auf 90, am anderen Ende der Zeile",
+     "niveau": 3,
+     "z": 1,
+     "lin": "",
+     "typ": "aufgabe"
+    }
+   ]
+  },
+  {
+   "id": "b2",
+   "name": "Sprungrätsel",
+   "s": {
+    "titel": "Sprungrätsel",
+    "groesse": 15,
+    "klasse": "2",
+    "lin": "2"
+   },
+   "bs": [
+    {
+     "text": "Färbt vier Zahlen. Das andere Paar färbt die nächsten vier.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "src": "data:image/svg+xml;charset=utf-8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 364 364' width='364' height='364'><path stroke='%23333' d='M2 2h360M2 2v360M2 38h360M38 2v360M2 74h360M74 2v360M2 110h360M110 2v360M2 146h360M146 2v360M2 182h360M182 2v360M2 218h360M218 2v360M2 254h360M254 2v360M2 290h360M290 2v360M2 326h360M326 2v360M2 362h360M362 2v360'/><g font-family='Arial,sans-serif' font-size='15' text-anchor='middle'><text x='20' y='26'>1</text><text x='56' y='26'>2</text><text x='92' y='26'>3</text><text x='128' y='26'>4</text><text x='164' y='26'>5</text><text x='200' y='26'>6</text><text x='236' y='26'>7</text><text x='272' y='26'>8</text><text x='308' y='26'>9</text><text x='344' y='26'>10</text><text x='20' y='62'>11</text><text x='56' y='62'>12</text><text x='92' y='62'>13</text><text x='128' y='62'>14</text><text x='164' y='62'>15</text><text x='200' y='62'>16</text><text x='236' y='62'>17</text><text x='272' y='62'>18</text><text x='308' y='62'>19</text><text x='344' y='62'>20</text><text x='20' y='98'>21</text><text x='56' y='98'>22</text><text x='92' y='98'>23</text><text x='128' y='98'>24</text><text x='164' y='98'>25</text><text x='200' y='98'>26</text><text x='236' y='98'>27</text><text x='272' y='98'>28</text><text x='308' y='98'>29</text><text x='344' y='98'>30</text><text x='20' y='134'>31</text><text x='56' y='134'>32</text><text x='92' y='134'>33</text><text x='128' y='134'>34</text><text x='164' y='134'>35</text><text x='200' y='134'>36</text><text x='236' y='134'>37</text><text x='272' y='134'>38</text><text x='308' y='134'>39</text><text x='344' y='134'>40</text><text x='20' y='170'>41</text><text x='56' y='170'>42</text><text x='92' y='170'>43</text><text x='128' y='170'>44</text><text x='164' y='170'>45</text><text x='200' y='170'>46</text><text x='236' y='170'>47</text><text x='272' y='170'>48</text><text x='308' y='170'>49</text><text x='344' y='170'>50</text><text x='20' y='206'>51</text><text x='56' y='206'>52</text><text x='92' y='206'>53</text><text x='128' y='206'>54</text><text x='164' y='206'>55</text><text x='200' y='206'>56</text><text x='236' y='206'>57</text><text x='272' y='206'>58</text><text x='308' y='206'>59</text><text x='344' y='206'>60</text><text x='20' y='242'>61</text><text x='56' y='242'>62</text><text x='92' y='242'>63</text><text x='128' y='242'>64</text><text x='164' y='242'>65</text><text x='200' y='242'>66</text><text x='236' y='242'>67</text><text x='272' y='242'>68</text><text x='308' y='242'>69</text><text x='344' y='242'>70</text><text x='20' y='278'>71</text><text x='56' y='278'>72</text><text x='92' y='278'>73</text><text x='128' y='278'>74</text><text x='164' y='278'>75</text><text x='200' y='278'>76</text><text x='236' y='278'>77</text><text x='272' y='278'>78</text><text x='308' y='278'>79</text><text x='344' y='278'>80</text><text x='20' y='314'>81</text><text x='56' y='314'>82</text><text x='92' y='314'>83</text><text x='128' y='314'>84</text><text x='164' y='314'>85</text><text x='200' y='314'>86</text><text x='236' y='314'>87</text><text x='272' y='314'>88</text><text x='308' y='314'>89</text><text x='344' y='314'>90</text><text x='20' y='350'>91</text><text x='56' y='350'>92</text><text x='92' y='350'>93</text><text x='128' y='350'>94</text><text x='164' y='350'>95</text><text x='200' y='350'>96</text><text x='236' y='350'>97</text><text x='272' y='350'>98</text><text x='308' y='350'>99</text><text x='344' y='350'>100</text></g></svg>",
+     "ratio": 1,
+     "breite": 66,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "typ": "bild"
+    },
+    {
+     "anw": "Die Regel heißt: immer …",
+     "loesung": "zum Beispiel: immer + 9",
+     "niveau": 0,
+     "z": 1,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "1.",
+       "2.",
+       "3.",
+       "4.",
+       "5.",
+       "6.",
+       "7.",
+       "8."
+      ],
+      [
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ]
+     ],
+     "zl": 2,
+     "sp": 8,
+     "kopf": true,
+     "zh": 14,
+     "align": "mitte",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "anw": "Schreibe alle acht Zahlen der Reihe nach auf."
+    }
+   ]
+  }
+ ]
+}

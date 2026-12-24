@@ -1,0 +1,544 @@
+{
+ "thema": "sachunterricht/fahrrad",
+ "titel": "Stopp vor dem Strich! Mit Roller und Helm rechtzeitig anhalten",
+ "kurz": "Die Kinder rollern langsam und schnell, markieren mit Kreide, wo ihr Rad steht, und finden heraus, dass Anhalten Platz braucht.",
+ "klasse": "1",
+ "dauer": 45,
+ "funktion": "Übung",
+ "plan": {
+  "grobziel": "Mit dem Roller im Schonraum sicher fahren und vor einer Linie kontrolliert anhalten",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "selbst"
+   ],
+   "quelle": {
+    "id": "th26-s-19",
+    "t": "einen Parcours im Schonraum (z.B. mit Roller oder Fahrrad) motorisch sicher befahren."
+   }
+  },
+  "kinderziel": "Heute übe ich, mit dem Roller vor einem Strich anzuhalten.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "nach den eigenen Fahrten an den blauen und roten Kreidekreisen",
+     "mass": "mit eigenen Worten",
+     "inhalt": "",
+     "op": "beschreiben",
+     "nach": "dass ein schneller Roller mehr Platz zum Anhalten braucht"
+    },
+    "th": [
+     "sach"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "durch Zeigen auf den Kreis, der weiter weg liegt",
+     "erw": "mit einem Satz mit „weil“"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "mit den drei Helmbildern",
+     "mass": "sorgfältig",
+     "inhalt": "am Partnerkind den Sitz des Helms",
+     "op": "prüfen"
+    },
+    "th": [
+     "methode",
+     "sozial"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "indem er auf das Bild zeigt und nachschaut",
+     "erw": "indem er zu jedem Bild sagt, was noch nicht stimmt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "auf der Rollerbahn",
+     "mass": "kontrolliert",
+     "inhalt": "den Roller vor dem dicken Strich zum Stehen",
+     "op": "bringen"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "II",
+    "diff": {
+     "an": true,
+     "basis": "mit einem Anschub, breiter Haltezone und Füßen als Hilfe",
+     "erw": "mit drei Anschüben, eigenem Bremsstein und höchstens eine Schuhlänge vor dem Strich"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Der Schüler",
+     "bed": "am Stoppschild der Bahn",
+     "mass": "in der richtigen Reihenfolge",
+     "inhalt": "das Anhalten mit abgesetztem Fuß und dem Blick nach links, rechts und links",
+     "op": "vorführen"
+    },
+    "th": [
+     "methode",
+     "selbst"
+    ],
+    "ab": "I",
+    "diff": {
+     "an": true,
+     "basis": "mit den Wörtern, die das Zählkind vorspricht",
+     "erw": "ohne Vorsprechen und auch nach einem plötzlich gehobenen Stoppschild"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Einstieg: Sofort stehen?",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "draußen",
+    "methoden": [
+     "Vormachen",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Führt alle in ein markiertes Feld: „Geht kreuz und quer. Wenn ich klatsche, steht ihr sofort.“\nDann: „Jetzt lauft ihr.“ Klatscht wieder und fragt: „Wer stand gleich? Wer brauchte noch Schritte?“\nSetzt den Teddy hinter einen dicken Kreidestrich und erzählt den Text „Teddy wartet“.\nFragt: „Wo muss ich anfangen zu bremsen? Zeigt die Stelle.“",
+    "kinder": "Gehen, laufen und bleiben beim Klatschen stehen.\nSagen: „Beim Laufen bin ich noch weitergerutscht.“\nHören zu.\nStellen sich dorthin, wo nach ihrer Meinung gebremst werden muss, ganz nah oder weit vor dem Strich.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "1 Teddy"
+     },
+     {
+      "typ": "frei",
+      "name": "Straßenkreide"
+     },
+     {
+      "typ": "frei",
+      "name": "4 Hütchen für das Feld"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Teddy wartet"
+     }
+    ],
+    "kommentar": "Die Kinder spüren am eigenen Körper, dass niemand auf der Stelle steht. Die Vermutung mit den Füßen kostet kein Wort und wird später geprüft."
+   },
+   {
+    "phase": "Helm auf und Bahnregeln",
+    "min": 9,
+    "soz": [
+     "pa"
+    ],
+    "ort": "draußen",
+    "methoden": [
+     "Vormachen",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     2,
+     4
+    ],
+    "lehrer": "Zeigt die drei Helmbilder einzeln und macht jedes am eigenen Kopf vor: gerade, Dreieck am Ohr, zu.\nGeht herum, prüft jeden Helm selbst und zieht nach.\nZeigt die Rollenkarten und spielt mit einem Kind eine Fahrt vor.\nÜbt mit allen ohne Roller: „Halt. Fuß auf den Boden. Links, rechts, links.“",
+    "kinder": "Setzen den Helm auf und schauen beim Partnerkind: Sitzt er gerade? Sieht der Riemen am Ohr wie ein Dreieck aus? Ist er zu?\nSchauen beim Vormachen zu.\nSpielen Halt, Fuß, Schauen im Stehen mit.",
+    "medien": [
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Helmbilder"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Rollenkarten"
+     },
+     {
+      "typ": "frei",
+      "name": "Helme (je Kind einer)"
+     }
+    ],
+    "kommentar": "Erst wenn jeder Helm geprüft ist, rollt ein Rad. Das Schauen beim anderen macht die drei Merkmale deutlicher als am eigenen Kopf.",
+    "auftrag": [
+     "4 Minuten",
+     "Schaut bei eurem Partnerkind den Helm an.",
+     "Zu zweit",
+     "drei Helmbilder",
+     "Fertig, wenn alle drei Bilder stimmen.",
+     "Die Lehrkraft fasst jeden Helm an.",
+     "Helm-Check"
+    ]
+   },
+   {
+    "phase": "Wo bleibt mein Rad stehen?",
+    "min": 12,
+    "soz": [
+     "ga"
+    ],
+    "ort": "draußen",
+    "methoden": [
+     "Erkunden",
+     "Beobachten"
+    ],
+    "tz": [
+     1,
+     3
+    ],
+    "lehrer": "Führt die Vierergruppen an die sechs Bahnen und zeigt: „Erst am gelben Strich bremsen. Nicht früher.“\nPfeift jede Runde an und ruft: „Kreidekinder, erst hingehen, wenn das Rad steht!“\nFragt an den Bahnen: „Wo ist der blaue Kreis? Wo der rote? Was war beim roten anders?“\nPfeift nach etwa 3 Minuten: „Weitertauschen.“",
+    "kinder": "Fahren zwischen den Kreidelinien einmal langsam und einmal schneller.\nBremsen erst am gelben Strich. Das Kreidekind malt danach am Vorderrad einen Kreis, blau für langsam, rot für schnell.\nSagen: „Der rote ist weiter hinten.“\nGeben die Rollenkarte im Kreis weiter.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "6 Roller"
+     },
+     {
+      "typ": "frei",
+      "name": "6 Bahnen aus Kreide"
+     },
+     {
+      "typ": "frei",
+      "name": "je Bahn blaue und rote Kreide"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Rollenkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k5",
+      "name": "Bahnenplan"
+     }
+    ],
+    "kommentar": "Alle bremsen an derselben Stelle. So unterscheidet sich nur das Tempo, und die beiden Farben zeigen den Unterschied ohne Messen und Zahlen.",
+    "auftrag": [
+     "12 Minuten",
+     "Fahrt langsam und schnell. Bremst erst am gelben Strich.",
+     "Zu viert mit Rollenkarten",
+     "Zählkind zählt die Anschübe laut",
+     "Fertig, wenn jedes Kind einen blauen und einen roten Kreis hat.",
+     "Kreise am Boden ansehen",
+     "Versuch „Wo bleibt mein Rad stehen?“"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Fährt beide Male langsamer (ein und zwei Anschübe) und darf die Füße beim Bremsen zu Hilfe nehmen. Wer noch nicht rollt, schiebt und läuft."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Fährt mit einem und mit drei Anschüben. Wer gerade Zählkind war, misst nach der Fahrt mit Fuß vor Fuß, wie viele Schuhlängen der blaue und der rote Kreis hinter dem gelben Strich liegen."
+     }
+    ]
+   },
+   {
+    "phase": "Halt vor dem dicken Strich",
+    "min": 8,
+    "soz": [
+     "ga"
+    ],
+    "ort": "draußen",
+    "methoden": [
+     "Erkunden",
+     "Rollenspiel"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Stellt an jeden dicken Strich ein Stoppschild: „Jetzt darf das Rad nicht über den Strich. Wo du anfängst zu bremsen, bestimmst du.“\nZeigt, wie das Fahrkind seinen Bremsstein neben die Bahn legt.\nFragt nach der Fahrt: „Legst du den Stein nun weiter nach vorn oder weiter zurück?“\nLobt genaues Halten, nicht schnelles Fahren.",
+    "kinder": "Legen ihren Bremsstein neben die Bahn, fahren los und beginnen dort zu bremsen.\nHalten vor dem Strich, setzen einen Fuß ab und schauen links, rechts, links.\nVerschieben den Stein, wenn das Rad darüber gerollt ist, und probieren beim nächsten Mal neu.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "6 Roller"
+     },
+     {
+      "typ": "frei",
+      "name": "6 Bremssteine"
+     },
+     {
+      "typ": "karten",
+      "ref": "k4",
+      "name": "Stoppschild"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Rollenkarten"
+     }
+    ],
+    "kommentar": "Jetzt muss das Kind vorausdenken und selbst entscheiden. Der Stein macht die Entscheidung sichtbar und lässt sich ohne Worte verbessern.",
+    "auftrag": [
+     "8 Minuten",
+     "Haltet vor dem dicken Strich. Der Stein zeigt, wo ihr bremst.",
+     "Zu viert mit Rollenkarten",
+     "Stoppschild und Zählkind",
+     "Fertig, wenn jedes Kind einmal vor dem Strich stand.",
+     "Das Kreidekind zeigt Daumen hoch oder Daumen quer.",
+     "Stopp-Aufgabe"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Ein Anschub, Haltezone zwischen zwei Strichen, das Zählkind spricht „Fuß, links, rechts, links“ vor."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Drei Anschübe, Halt höchstens eine Schuhlänge vor dem Strich. Danach hebt das Zählkind das Stoppschild überraschend neben der Bahn."
+     }
+    ]
+   },
+   {
+    "phase": "Reflexion: Blaue und rote Kreise",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "draußen",
+    "methoden": [
+     "Kreisgespräch",
+     "Daumenprobe"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Stellt alle um eine Bahn mit vielen Kreisen: „Was seht ihr?“\nFragt: „Warum liegen die roten weiter hinten?“\nGeht an die Stelle vom Anfang: „Wo würdest du jetzt anfangen zu bremsen, wenn du schnell bist?“\nDaumenprobe: „Ich habe heute vor dem Strich gehalten.“",
+    "kinder": "Zeigen auf die Kreise.\nSagen: „Schnell rollt man noch weiter.“\nStellen sich neu auf und merken, ob sie nun früher stehen als am Anfang.\nZeigen mit dem Daumen.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "die Kreidekreise der Bahnen"
+     },
+     {
+      "typ": "frei",
+      "name": "1 Teddy"
+     }
+    ],
+    "kommentar": "Die Spuren am Boden sind das Ergebnis, auf das alle schauen. Der zweite Platz zum Teddy zeigt jedem Kind, was sich an seiner Einschätzung geändert hat."
+   }
+  ],
+  "material": "6 Kinderroller (von der Schule oder ausgeliehen), 24 Helme, am besten die eigenen, dazu 2 Leihhelme\nStraßenkreide in Weiß, Gelb, Blau und Rot, 10 Hütchen (4 für das Feld, 6 als Wartepunkte)\n6 flache Steine als Bremssteine, 1 Teddy\nFreie Fläche auf dem Schulhof von etwa 15 mal 16 Metern ohne Autos\nReserve: 24 kleine Steine",
+  "notizen": "Plan B\n– Regen oder nasser Boden: nicht rollern. In der Turnhalle mit Klebeband, Kreise als farbige Bierdeckel.\n– Nur 3 Roller: 3 Bahnen mit je 8 Kindern. Zwei Vierergruppen wechseln sich an jeder Bahn ab, die wartende läuft die Strecke zu Fuß mit Stopp am Strich.\nErwartetes Ergebnis\n– Die roten Kreise liegen meist weiter hinter dem gelben Strich als die blauen. Einzelne Ausreißer besprechen: „Wann hast du gebremst?“\nSicherheit\n– Ohne passenden Helm und feste Schuhe fährt niemand. Helmbänder ohne Helm nach der Stunde abnehmen, nicht damit auf Klettergeräte.\n– Zurück wird der Roller rechts neben der Bahn geschoben. Gewartet wird am Hütchen.\n– Hinter dem dicken Strich bleiben 4 Meter frei.\nOrganisation\n– Eine zweite Aufsicht hilft beim Helmprüfen und übernimmt drei Bahnen.",
+  "sachanalyse": "Üben im geschützten Raum\n– Beim Radfahren trainieren Kinder Gleichgewicht und Reaktion und lernen Regeln des Verkehrs [[vmsel]]\n– Jugendverkehrsschulen bieten eine sichere Umgebung zum Üben, die Radfahrausbildung der Schule unterstützt das [[vmsel]]\nHelm\n– Der Helm schützt den Kopf am besten, darum sollten Kinder ihn beim Fahren immer tragen [[vmsra]]\n– Gut sitzt er waagerecht, die Riemen als Dreieck um das Ohr, Kinnriemen und Kopfring fest [[vmshe]]\n– War der Helm in einen Sturz verwickelt, braucht man einen neuen [[vmshe]]\nBremsen und Anhalten\n– Ein verkehrssicheres Fahrrad hat zwei Bremsen, die unabhängig voneinander wirken [[stvzo65]]\n– Am Stoppschild wird angehalten und anderen die Vorfahrt gelassen [[stvoan2]]\n– Auf dem Gehweg müssen Kinder bis zum 8. Geburtstag mit dem Rad fahren [[stvo13]]",
+  "lernvoraussetzungen": "Die Kinder kennen Roller aus der Freizeit, fahren aber sehr unterschiedlich sicher. Gehen und Stehenbleiben auf ein Zeichen gelingt. Lesen und Schreiben werden nicht gebraucht.",
+  "lv": {
+   "vw": [
+    {
+     "t": "sich mit dem Roller abstoßen und ein Stück rollen",
+     "kb": "sach",
+     "tz": [
+      3
+     ]
+    },
+    {
+     "t": "auf ein vereinbartes Zeichen sofort reagieren",
+     "kb": "selbst",
+     "tz": [
+      1,
+      4
+     ]
+    },
+    {
+     "t": "links und rechts durch Zeigen unterscheiden",
+     "kb": "sach",
+     "tz": [
+      4
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Wenn ich bremse, stehe ich sofort."
+    },
+    {
+     "t": "Wer schnell fährt, fährt gut."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Schieben, ein Anschub und Haltezone für unsichere Kinder; Kinder im Rollstuhl fahren die Bahn mit ihrem Stuhl",
+     "art": "diff"
+    },
+    {
+     "t": "Bremsstein und überraschendes Stoppzeichen für sichere Kinder",
+     "art": "diff"
+    },
+    {
+     "t": "Die Wörter bremsen, anhalten, früher, weiter beim Handeln sprechen",
+     "art": "sprache"
+    },
+    {
+     "t": "Eltern bitten, Helme zu Hause einzustellen und feste Schuhe mitzugeben",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Der Schüler kann nach den eigenen Fahrten an den blauen und roten Kreidekreisen mit eigenen Worten beschreiben, dass ein schneller Roller mehr Platz zum Anhalten braucht.",
+   "Der Schüler kann mit den drei Helmbildern sorgfältig am Partnerkind den Sitz des Helms prüfen.",
+   "Der Schüler kann auf der Rollerbahn kontrolliert den Roller vor dem dicken Strich zum Stehen bringen.",
+   "Der Schüler kann am Stoppschild der Bahn in der richtigen Reihenfolge das Anhalten mit abgesetztem Fuß und dem Blick nach links, rechts und links vorführen."
+  ],
+  "vorher": [
+   {
+    "t": "Eltern bitten: Helm zu Hause auf den Kopf anpassen und am Stundentag mit festen Schuhen mitgeben",
+    "tage": 7
+   },
+   {
+    "t": "6 Roller besorgen und Bremsen und Lenker prüfen",
+    "tage": 5
+   },
+   {
+    "t": "Probefahrt auf dem Hof: Mit drei Anschüben muss der Roller beim Bremsen am selben Strich deutlich weiter rollen als mit einem, etwa eine Rollerlänge. Sonst den Anlauf verlängern.",
+    "tage": 3
+   },
+   {
+    "t": "Sechs Bahnen mit Kreide aufzeichnen (siehe Bahnenplan)",
+    "tage": 0
+   },
+   {
+    "t": "Helmbilder, Rollenkarten und Stoppschilder drucken und schneiden",
+    "tage": 1
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Teddy wartet",
+    "art": "text",
+    "text": "Teddy sitzt hinter dem dicken Strich.\nDort ist für ihn die Straße.\nIch komme mit dem Roller angesaust.\nDer Roller darf nicht über den Strich fahren.\nWo muss ich anfangen zu bremsen?"
+   },
+   {
+    "id": "k2",
+    "name": "Helmbilder",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "Gerade",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 120'%3E%3Ccircle cx='60' cy='68' r='32' fill='%23f3c9a0' stroke='%23222' stroke-width='3'/%3E%3Ccircle cx='50' cy='62' r='3'/%3E%3Ccircle cx='70' cy='62' r='3'/%3E%3Cpath d='M50 82q10 8 20 0' fill='none' stroke='%23222' stroke-width='3'/%3E%3Cpath d='M22 52q3-38 38-38t38 38z' fill='%233a7bd5' stroke='%23222' stroke-width='3'/%3E%3Cpath d='M8 52h104' stroke='%23d33' stroke-width='4' stroke-dasharray='8 6'/%3E%3C/svg%3E"
+     },
+     {
+      "v": "Dreieck am Ohr",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 120'%3E%3Ccircle cx='60' cy='68' r='32' fill='%23f3c9a0' stroke='%23222' stroke-width='3'/%3E%3Ccircle cx='50' cy='62' r='3'/%3E%3Ccircle cx='70' cy='62' r='3'/%3E%3Cpath d='M50 82q10 8 20 0' fill='none' stroke='%23222' stroke-width='3'/%3E%3Cpath d='M22 52q3-38 38-38t38 38z' fill='%233a7bd5' stroke='%23222' stroke-width='3'/%3E%3Cpath d='M28 52l8 22 8-22M36 74q8 34 24 34t24-34M92 52l-8 22-8-22' fill='none' stroke='%23d33' stroke-width='4'/%3E%3C/svg%3E"
+     },
+     {
+      "v": "Zu und fest",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 120'%3E%3Ccircle cx='60' cy='68' r='32' fill='%23f3c9a0' stroke='%23222' stroke-width='3'/%3E%3Ccircle cx='50' cy='62' r='3'/%3E%3Ccircle cx='70' cy='62' r='3'/%3E%3Cpath d='M50 82q10 8 20 0' fill='none' stroke='%23222' stroke-width='3'/%3E%3Cpath d='M22 52q3-38 38-38t38 38z' fill='%233a7bd5' stroke='%23222' stroke-width='3'/%3E%3Cpath d='M32 54q0 48 28 48t28-48' fill='none' stroke='%23222' stroke-width='3'/%3E%3Ccircle cx='60' cy='102' r='9' fill='%23d33'/%3E%3C/svg%3E"
+     }
+    ]
+   },
+   {
+    "id": "k3",
+    "name": "Rollenkarten",
+    "art": "karten",
+    "gr": "klein",
+    "stufe": "",
+    "saetze": 6,
+    "liste": [
+     {
+      "v": "Ich fahre",
+      "r": "",
+      "bild": "zeichen:bewegen"
+     },
+     {
+      "v": "Ich male den Kreis",
+      "r": "",
+      "bild": "zeichen:malen"
+     },
+     {
+      "v": "Ich zähle die Anschübe",
+      "r": "",
+      "bild": "zeichen:sprechen"
+     },
+     {
+      "v": "Ich warte",
+      "r": "",
+      "bild": "zeichen:warten"
+     }
+    ]
+   },
+   {
+    "id": "k4",
+    "name": "Stoppschild",
+    "art": "karten",
+    "gr": "gross",
+    "stufe": "",
+    "saetze": 1,
+    "liste": [
+     {
+      "v": "",
+      "r": "",
+      "bild": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 120'%3E%3Crect x='47' y='82' width='6' height='36' fill='%23555'/%3E%3Cpolygon points='30,4 70,4 96,30 96,66 70,92 30,92 4,66 4,30' fill='%23c81e1e' stroke='%23222' stroke-width='3'/%3E%3Ctext x='50' y='59' font-size='29' font-family='sans-serif' font-weight='bold' text-anchor='middle' fill='%23fff'%3ESTOP%3C/text%3E%3C/svg%3E",
+      "n": 6
+     }
+    ]
+   },
+   {
+    "id": "k5",
+    "name": "Bahnenplan",
+    "art": "text",
+    "text": "Sechs Bahnen nebeneinander, je 1 Meter breit, 1,5 Meter Abstand.\nStartlinie (weiß).\n6 Meter weiter: gelber Bremsstrich.\n4 Meter weiter: dicker weißer Strich.\nDahinter 4 Meter Auslauf, dort steht niemand.\nWartehütchen hinter der Startlinie, Kreidekind rechts neben der Bahn.\nHaltezone für die Basis: zweiter weißer Strich 1 Meter vor dem dicken Strich."
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Ich sage voraus, wo ich stehe",
+   "min": 5,
+   "soz": [
+    "ga"
+   ],
+   "ort": "draußen",
+   "methoden": [
+    "Erkunden"
+   ],
+   "tz": [
+    1
+   ],
+   "lehrer": "Lässt jedes Fahrkind vor der Fahrt einen kleinen Stein dorthin legen, wo das Vorderrad stehen wird, wenn es am gelben Strich bremst: „Erst schnell oder langsam sagen, dann den Stein legen.“",
+   "kinder": "Sagen „schnell“ oder „langsam“, legen den Stein, fahren und vergleichen Stein und Rad.",
+   "medien": [
+    {
+     "typ": "frei",
+     "name": "6 Roller"
+    },
+    {
+     "typ": "frei",
+     "name": "je Kind 1 kleiner Stein"
+    }
+   ],
+   "kommentar": "Die Voraussage wendet den Zusammenhang von Tempo und Platz an, bevor gefahren wird. Sie lohnt sich, wenn alle Gruppen die Stopp-Aufgabe früh geschafft haben."
+  },
+  "dida": {
+   "gegenwart": "Die Kinder rollern auf dem Gehweg und Schulhof, halten an Bordsteinen oder Einfahrten und haben erlebt, dass man dabei leicht weiter rollt als gewollt. Manche bremsen erst, wenn die Gefahr schon da ist, oder springen ab.",
+   "zukunft": "Wer einplant, dass Anhalten Platz braucht, kann später an Bordsteinen und Kreuzungen rechtzeitig reagieren. Die Radfahrausbildung in Klasse 3 und 4 baut darauf auf, ebenso das Verstehen von Abständen im Verkehr.",
+   "struktur": "Drei Dinge hängen zusammen: das Tempo, die Stelle, an der das Bremsen beginnt, und die Stelle, an der das Rad steht. Bei gleichem Bremspunkt verschiebt ein höheres Tempo den Haltepunkt nach hinten. Soll der Haltepunkt gleich bleiben, muss der Bremspunkt nach vorn.",
+   "exemplar": "Der dicke Strich steht für jede Grenze, vor der man stehen muss: Bordsteinkante, Haltelinie, ein Kind im Weg. Am Roller lässt sich der Anhalteweg gefahrlos erfahren, weil jedes Kind absteigen kann und das Tempo selbst erzeugt.",
+   "zugang": "Zuerst läuft die Klasse und soll auf ein Klatschen sofort stehen. Dass das nicht geht, spüren alle, bevor ein Roller rollt. Der Teddy hinter dem Strich macht daraus eine Aufgabe mit Zweck, die die Kinder mit ihrem Standort beantworten.",
+   "bildung": "Die Kinder erfahren, dass Bewegung sich nicht schlagartig beenden lässt, und dass sie selbst durch Vorausschauen Einfluss haben. Bildungsziel ist, das eigene Können ehrlich einzuschätzen und Verantwortung für sich und andere zu übernehmen.",
+   "reduktion": "Ausgewählt ist nur der Zusammenhang von Tempo und Platz. Reaktionszeit, Reibung und nasse Fahrbahn bleiben weg. Gemessen wird nicht in Metern, sondern mit zwei Kreidefarben. Die Vorfahrtsregel am Stoppschild wird auf Halten und Schauen verkürzt, was für den Schonraum ausreicht.",
+   "lernaufgabe": "„Halte vor dem dicken Strich. Lege selbst fest, wo du anfängst zu bremsen.“ Die Aufgabe ist mit einem Blick verstanden, hat aber keine vorgegebene Lösung. Wer zu weit rollt, verschiebt den Stein und prüft seine eigene Vermutung.",
+   "methodik": "Der feste Bremsstrich kommt vor der freien Wahl, weil nur so das Tempo als einzige Veränderung sichtbar wird. Sechs kleine Bahnen statt eines langen Parcours halten die Wartezeit kurz. Jedes wartende Kind hat eine Rolle mit Bildzeichen. Ein Arbeitsblatt entfällt, die Kreise am Boden sind das Protokoll.",
+   "diff": "Alle prüfen Helme, fahren, markieren und halten. Basis: weniger Anschübe, Haltezone, Füße als Hilfe und vorgesprochene Wörter. Erweitert: Schuhlängen vergleichen, enger Haltebereich, überraschendes Stoppschild. Entschieden wird nach den ersten Probeschritten: Wer beim Rollen auf den Lenker schaut oder wackelt, bleibt bei der Basis.",
+   "schwierig": "Kinder bremsen vor dem gelben Strich: Die Fahrt wird wiederholt, das Zählkind ruft am Strich „jetzt“. Ein Kind will nur schnell sein: Gelobt wird der Halt, nicht das Tempo, sonst geht es eine Runde zu Fuß. Die Kreise liegen durcheinander: Jede Gruppe schaut nur auf die beiden Kreise eines Kindes.",
+   "momente": "Beim Aufstellen zum Teddy: Rechnet das Kind mit Weg? Beim roten Kreis: Stellt es selbst eine Verbindung zum Tempo her? Beim Bremsstein: Legt es ihn nach einer zu weiten Fahrt früher hin? Dieses Verschieben zeigt, dass die Einsicht zum Handeln geworden ist."
+  }
+ },
+ "blaetter": []
+}

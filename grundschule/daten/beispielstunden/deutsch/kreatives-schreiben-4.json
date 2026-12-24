@@ -1,0 +1,722 @@
+{
+ "thema": "deutsch/kreatives-schreiben",
+ "titel": "Was schleicht da heran? Schreiben, was die Musik erzählt",
+ "kurz": "Zu Griegs „In der Halle des Bergkönigs“ malen die Kinder eine Spannungslinie, schreiben eine Szene in drei Teilen und lesen sie zur Musik.",
+ "klasse": "3",
+ "dauer": 90,
+ "funktion": "Erarbeitung",
+ "quellenThemen": [
+  "deutsch/handlungs-produktionsorientiert",
+  "deutsch/erzaehlung-schreiben"
+ ],
+ "plan": {
+  "grobziel": "Zu einem Musikstück sprachliche Mittel für Spannung beim Schreiben gezielt verwenden",
+  "grobMeta": {
+   "th": [
+    "sach",
+    "methode"
+   ],
+   "kb": "Schreiben",
+   "quelle": {
+    "id": "th26-d-10",
+    "t": "sprachliche Mittel gezielt verwenden (zur Spannung, Beschreibung, Wirkung)"
+   }
+  },
+  "grobziel2": "Durch Umstellen und Kürzen von Sätzen ihre sprachliche Wirkung entdecken",
+  "grobMeta2": {
+   "th": [
+    "sach"
+   ],
+   "kb": "Sprache und Sprachgebrauch untersuchen",
+   "quelle": {
+    "id": "th26-d-experimentieren",
+    "t": "Sätze umstellen und sprachliche Wirkungen entdecken"
+   }
+  },
+  "kinderziel": "Heute schreibe ich eine Geschichte, die so spannend wird wie die Musik.",
+  "zieleMeta": [
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim zweiten Hören",
+     "mass": "mit einer Linie",
+     "inhalt": "den Verlauf von Lautstärke und Tempo",
+     "op": "darstellen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "I",
+    "kb": "Zuhören",
+    "diff": {
+     "an": true,
+     "basis": "in den drei Feldern Anfang, Mitte, Ende",
+     "erw": "zusätzlich mit Zeichen für Pausen und einen Knall"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "mit ihren gesammelten Wörtern",
+     "mass": "passend zur Linie",
+     "inhalt": "eine Szene in drei Teilen",
+     "op": "schreiben"
+    },
+    "th": [
+     "sach",
+     "selbst"
+    ],
+    "ab": "II",
+    "kb": "Schreiben",
+    "diff": {
+     "an": true,
+     "basis": "mit drei Bildern zur Linie und je einem Satz",
+     "erw": "so, dass der letzte Satz beim Höhepunkt der Musik ankommt"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "beim Überarbeiten",
+     "mass": "gezielt",
+     "inhalt": "Satzlänge und Verben an die Musik",
+     "op": "anpassen"
+    },
+    "th": [
+     "sach",
+     "methode"
+    ],
+    "ab": "III",
+    "kb": "Sprache und Sprachgebrauch untersuchen",
+    "diff": {
+     "an": true,
+     "basis": "an einem Satz mit den Verbkarten",
+     "erw": "an mehreren Stellen mit Begründung"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "in der Partnerlesung",
+     "mass": "mit eigenen Worten",
+     "inhalt": "die Wirkung von kurzen und langen Sätzen",
+     "op": "beschreiben"
+    },
+    "th": [
+     "sach",
+     "sozial"
+    ],
+    "ab": "II",
+    "kb": "Sprache und Sprachgebrauch untersuchen",
+    "diff": {
+     "an": true,
+     "basis": "mit dem Satzanfang „Hier wurde es spannend, weil …“",
+     "erw": "mit einem Vergleich zweier Fassungen"
+    }
+   },
+   {
+    "teile": {
+     "subj": "Die Schülerinnen und Schüler",
+     "bed": "bei der Hörlesung",
+     "mass": "aufmerksam",
+     "inhalt": "die spannendste Stelle eines fremden Textes",
+     "op": "nennen"
+    },
+    "th": [
+     "sozial",
+     "selbst"
+    ],
+    "ab": "II",
+    "kb": "Zuhören",
+    "diff": {
+     "an": true,
+     "basis": "durch Handheben an der Stelle",
+     "erw": "mit einem Grund aus Wortwahl oder Satzlänge"
+    }
+   }
+  ],
+  "phasen": [
+   {
+    "phase": "Aktivierungs- und Hinführungsphase: Augen zu",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Erzählen",
+     "Unterrichtsgespräch"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Sagt: „Legt den Kopf auf die Arme und schließt die Augen. Ich spiele ein Stück von Edvard Grieg. Stellt euch vor, da passiert etwas.“\nSpielt „In der Halle des Bergkönigs“ ganz ab.\nSagt: „Zeichnet beim Nachklang mit dem Finger in die Luft, wie es war.“\nFragt: „Was habt ihr gesehen? Wer war da? Was hat sich geändert?“\nSagt das Ziel: „Ihr schreibt, was die Musik erzählt.“",
+    "kinder": "Hören mit geschlossenen Augen.\nZeichnen in die Luft: erst flach und klein, dann steil.\nErzählen: „Jemand schleicht.“ „Dann rennen viele.“ „Am Ende kracht es.“\nBemerken: „Es wird immer schneller und lauter.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Aufnahme „In der Halle des Bergkönigs“ und Lautsprecher"
+     }
+    ],
+    "kommentar": "Ohne Bild und ohne Vorgabe entstehen eigene Vorstellungen. Die Bewegung in der Luft bereitet die Linie auf dem Blatt vor.",
+    "kommentarAp": "Die Augen dürfen auch offen bleiben, wer das nicht mag. Kein Bild ist falsch."
+   },
+   {
+    "phase": "Erarbeitungsphase: Meine Spannungslinie",
+    "min": 10,
+    "soz": [
+     "ea",
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Vormachen",
+     "Aufgaben bearbeiten"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Teilt das Blatt aus und zeigt an der Tafel: unten leise, oben laut, dazu eine flache und eine steile Linie von links nach rechts.\nSpielt das Stück ein zweites Mal.\nSagt: „Malt eure Linie mit. Macht ein Zeichen, wo es leise ist, wo es schneller wird und wo es kracht.“\nVergleicht zwei Linien an der Tafel.",
+    "kinder": "Malen beim Hören eine Linie in die drei Felder.\nSetzen Zeichen für leise, schneller und Knall.\nVergleichen mit dem Nachbarkind.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "frei",
+      "name": "Aufnahme und Lautsprecher"
+     }
+    ],
+    "kommentar": "Die Linie hält fest, was beim Hören vorbeizieht. Sie läuft über alle drei Felder. Sie wird zum Bauplan für den Text.",
+    "kommentarAp": "Das Zeichnen gibt allen einen Zugang, auch wenn das Schreiben noch schwerfällt."
+   },
+   {
+    "phase": "Sammelphase: Wörter zur Musik",
+    "min": 10,
+    "soz": [
+     "pa"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Brainstorming",
+     "Think-Pair-Share"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Schreibt drei Überschriften an die Tafel: leise, schneller, Knall.\nSagt: „Sucht zu zweit zu jedem Teil Verben, Geräusche und eine Figur, die etwas tut.“\nLegt für Basis die Verbkarten aus.\nSammelt je drei Vorschläge und schreibt sie an.",
+    "kinder": "Sammeln zum Beispiel: tappen, huschen, flüstern, schleichen, stolpern, rennen, keuchen, stürmen, krachen, donnern.\nSchreiben ihre Auswahl in die drei Wörterfelder auf Seite 1.\nErfinden eine Figur: ein Kind, ein Troll, ein Hund.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Verbkarten"
+     }
+    ],
+    "kommentar": "Treffende Verben sind der Stoff für Spannung. Erst sammeln entlastet das spätere Schreiben.",
+    "kommentarAp": "Zu zweit fällt mehr ein. Die Sammlung an der Tafel gehört allen."
+   },
+   {
+    "phase": "Schreibphase: Die Szene entsteht",
+    "min": 22,
+    "soz": [
+     "ea"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Schreiben"
+    ],
+    "tz": [
+     2
+    ],
+    "lehrer": "Sagt: „Schreibt drei Teile: leise, schneller, Knall. Rechtschreibung klären wir später.“\nSpielt das Stück zu Beginn und nach 10 Minuten noch einmal leise. Dazwischen bleibt es still.\nSetzt sich zuerst zu den Kindern mit Basisauftrag, dann geht herum und fragt: „Wo ist deine Figur? Was passiert gleich?“\nLässt nach 18 Minuten die Überschrift finden.",
+    "kinder": "Schreiben die drei Teile auf Seite 2.\nLesen leise vor sich hin und schauen auf ihre Linie.\nFinden eine Überschrift.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Verbkarten"
+     },
+     {
+      "typ": "karten",
+      "ref": "k2",
+      "name": "Mustertext für die Lehrkraft"
+     },
+     {
+      "typ": "frei",
+      "name": "Aufnahme und Lautsprecher"
+     }
+    ],
+    "kommentar": "Zweimaliges leises Hören ruft die Stimmung zurück, die Stille dazwischen lässt Platz für eigene Sätze. Fehler werden beim ersten Schreiben nicht korrigiert.",
+    "kommentarAp": "Ein ruhiger, gemeinsamer Schreibraum. Wer fertig ist, malt ein Bild zum Knall.",
+    "auftrag": [
+     "22 Minuten",
+     "Schreibe deine Szene in drei Teilen zur Linie.",
+     "Allein",
+     "Wortliste, Linie, Verbkarten",
+     "Fertig, wenn alle drei Teile und eine Überschrift dastehen.",
+     "Lies dir den Text leise vor.",
+     "Blatt Seite 2"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Malt je ein kleines Bild in die drei Wörterfelder und schreibt zu jedem Bild einen Satz bei Teil 1 bis 3. Die Verbkarten liegen daneben."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Schreibt die Szene so, dass Teil 3 mit dem lautesten Moment endet, und baut eine Andeutung ein."
+     }
+    ]
+   },
+   {
+    "phase": "Bewegungspause: Schleichen und fliehen",
+    "min": 5,
+    "soz": [
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Bewegungspause"
+    ],
+    "tz": [
+     1
+    ],
+    "lehrer": "Spielt den Anfang: „Schleicht auf der Stelle, ganz leise.“ Spielt das Ende: „Lauft auf der Stelle.“",
+    "kinder": "Schleichen und laufen auf der Stelle, frieren beim Schluss ein.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Aufnahme und Lautsprecher"
+     }
+    ],
+    "kommentar": "Der Körper erlebt den Verlauf noch einmal. Das hilft gleich beim Überarbeiten.",
+    "kommentarAp": "Bewegung nach der langen Schreibzeit, auf der Stelle und ohne Drängeln."
+   },
+   {
+    "phase": "Überarbeitungsphase: Kurze Sätze, schnelle Musik",
+    "min": 15,
+    "soz": [
+     "pa",
+     "kl"
+    ],
+    "ort": "am Platz",
+    "methoden": [
+     "Vormachen",
+     "Partnerkontrolle"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Zeigt an der Tafel zwei Fassungen: „Der Junge ging vorsichtig durch den dunklen Gang und hörte plötzlich ein Geräusch.“ und „Ein Gang. Dunkel. Da! Ein Geräusch.“\nFragt: „Welche klingt schneller? Warum?“\nSagt: „Sucht in eurem Teil 2 oder 3 eine Stelle, die ihr kürzen oder umstellen könnt.“\nLässt danach zu zweit vorlesen: „Wo wurde es spannend?“",
+    "kinder": "Vergleichen: „Kurze Sätze klingen gehetzt.“ „Die langen Sätze sind ruhig.“\nStreichen, kürzen, tauschen schwache Verben gegen starke.\nLesen ihrem Partnerkind vor, das die spannendste Stelle nennt.",
+    "medien": [
+     {
+      "typ": "blatt",
+      "ref": "b1"
+     },
+     {
+      "typ": "karten",
+      "ref": "k3",
+      "name": "Tafelbild: zwei Fassungen"
+     },
+     {
+      "typ": "karten",
+      "ref": "k1",
+      "name": "Verbkarten"
+     }
+    ],
+    "kommentar": "Am Vergleich sehen die Kinder, wie Satzlänge die Stimmung verändert. Die Änderung am eigenen Text macht die Einsicht brauchbar.",
+    "kommentarAp": "Partner helfen wohlwollend: Erst loben, dann eine Stelle nennen.",
+    "auftrag": [
+     "15 Minuten",
+     "Mache eine Stelle kürzer und wähle ein stärkeres Verb.",
+     "Allein, dann zu zweit vorlesen",
+     "Kasten auf Seite 2, Verbkarten",
+     "Fertig, wenn du eine Stelle geändert und vorgelesen hast.",
+     "Das Partnerkind nennt die spannendste Stelle.",
+     "Überarbeiten"
+    ],
+    "teile": [
+     {
+      "n": "Basis",
+      "t": "Tauscht ein Verb in einem Satz gegen eines von den Karten."
+     },
+     {
+      "n": "Erweitert",
+      "t": "Vergleicht seine alte und neue Fassung und begründet, welche zur Musik besser passt."
+     }
+    ]
+   },
+   {
+    "phase": "Präsentationsphase: Hörlesung zur Musik",
+    "min": 10,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Halbkreis",
+    "methoden": [
+     "Präsentation",
+     "Vorlesen"
+    ],
+    "tz": [
+     5
+    ],
+    "lehrer": "Bittet drei Kinder, die vorlesen möchten. Alle anderen Szenen kommen an den folgenden Tagen dran, wer mag.\nSpielt für jede Lesung das Stück leise und gibt beim Lesen Zeichen mit der Hand: Teil 1 am leisen Anfang, Teil 2, wenn es schneller wird, Teil 3 kurz vor dem Schluss.\nBittet die Zuhörenden, an der spannendsten Stelle die Hand zu heben.\nFragt kurz: „Was hat dich gepackt?“",
+    "kinder": "Lesen ihre Szene zur Musik.\nHören zu und heben die Hand.\nNennen: „Das Wort ‚stürmten‘ war stark.“ „Die kurzen Sätze.“",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Aufnahme mit notierten Zeitmarken und Lautsprecher"
+     }
+    ],
+    "kommentar": "Die Lesung würdigt die Texte durch eine passende Darbietung [[wag14]]. Das Zeichen der Hand macht Zuhören sichtbar.",
+    "kommentarAp": "Vorlesen ist freiwillig. Wer mag, gibt der Lehrkraft den Text zum Vorlesen."
+   },
+   {
+    "phase": "Reflexion: Was die Sätze tun",
+    "min": 8,
+    "soz": [
+     "kl"
+    ],
+    "ort": "Sitzkreis",
+    "methoden": [
+     "Kreisgespräch",
+     "Smileys"
+    ],
+    "tz": [
+     3,
+     4
+    ],
+    "lehrer": "Fragt: „Wann wurde euer Text schneller?“\nFragt: „Was nimmst du für deine nächste Geschichte mit?“\nSammelt drei Tipps auf einem Plakat.\nLässt auf einen Zettel ein Gesicht malen: So ging es mir beim Schreiben.",
+    "kinder": "Sagen: „Kurze Sätze.“ „Starke Verben.“ „Eine Andeutung.“\nMalen ihr Gesicht.",
+    "medien": [
+     {
+      "typ": "frei",
+      "name": "Plakat und Zettel"
+     }
+    ],
+    "kommentar": "Die Kinder formulieren selbst die Mittel für Spannung. Sie bleiben als Plakat für spätere Texte hängen.",
+    "kommentarAp": "Jedes Gesicht darf so sein, wie es sich anfühlt. Niemand muss es erklären."
+   }
+  ],
+  "material": "1 Aufnahme von Edvard Grieg, „In der Halle des Bergkönigs“, und Lautsprecher\nJe Kind Bleistift, Buntstifte, 1 kleiner Zettel\nTafel, 1 Plakat (A2)",
+  "notizen": "Plan B\n– Keine Aufnahme: Die Lehrkraft trommelt leise und langsam, dann immer schneller, zuletzt drei Schläge.\n– Zeit knapp: Bewegungspause 2 Minuten, zwei Lesungen. Teil 2 und 3 dürfen kurz bleiben.\nErwartete Ergebnisse\n– Die Linie steigt von flach nach steil und endet mit Zacken. Jede Handlung ist richtig, die zu diesem Verlauf passt.\nSchreibstockung\n– Erst erzählen lassen, dann einen Satz mitschreiben: „Wer schleicht? Wohin?“\nOrganisation\n– Vorlesen ist freiwillig. Wer mag, gibt der Lehrkraft den Text zum Vorlesen. Benotet wird nicht.",
+  "sachanalyse": "Schreiben zu Musik\n– Schreiben kann ein gestaltender und kreativer Umgang mit Sprache sein [[kmkdp22 13]]\n– Neben Texten und Bildern kann auch Musik zum Schreiben anregen [[kmkdp22 15]]\n– Literatur weckt innere Bilder und Klänge, ein Kino im Kopf, das akustische Verfahren unterstützen [[spin10 228]]\n– Gleiche Ergebnisse sind nicht das Ziel, jedes Kind darf anders verarbeiten [[spin06hpo 252–253]]\nMittel für Spannung\n– Spannung entsteht zum Beispiel durch wörtliche Rede, unterschiedliche Satzanfänge und eine passende Überschrift [[lpdth26 21]]\n– Vergleiche und Wiederholungen wirken im Text [[lpdth26 28]]\n– Vor dem Schreiben werden Wörter und Wortfelder gesammelt [[kmkdp22 14]]\nMit den Texten umgehen\n– Beim ersten Schreiben treten Rechtschreibung und Grammatik zurück [[wag14]]\n– Statt Noten bekommen die Texte eine Bühne, die zu ihnen passt [[wag14]]\n– Kein Kind muss seinen Text vorlesen [[wag14]]",
+  "lernvoraussetzungen": "Die Kinder schreiben kurze Texte, kennen Verben und Satzschlusszeichen und haben schon einen eigenen Text vorgelesen oder vorlesen gehört. Spezielle Musikkenntnisse sind nicht nötig.",
+  "lv": {
+   "vw": [
+    {
+     "t": "einem Musikstück ein paar Minuten aufmerksam zuhören",
+     "kb": "selbst",
+     "tz": [
+      1
+     ]
+    },
+    {
+     "t": "Verben und Adjektive finden",
+     "kb": "sach",
+     "tz": [
+      2,
+      3
+     ]
+    },
+    {
+     "t": "einen kurzen Text in Teilen planen",
+     "kb": "methode",
+     "tz": [
+      2
+     ]
+    }
+   ],
+   "vst": [
+    {
+     "t": "Zu Musik muss eine bestimmte Geschichte gehören."
+    },
+    {
+     "t": "Spannende Texte sind lange Texte."
+    },
+    {
+     "t": "Überarbeiten heißt nur Fehler verbessern."
+    }
+   ],
+   "kons": [
+    {
+     "t": "Bilder, Verbkarten und ein Satz je Teil für Basis",
+     "art": "diff"
+    },
+    {
+     "t": "Andeutung und Höhepunkt am Ende für Erweitert",
+     "art": "diff"
+    },
+    {
+     "t": "Verben mit Bewegung vormachen",
+     "art": "sprache"
+    },
+    {
+     "t": "Aufnahme vorher hören und Zeitmarken notieren",
+     "art": "orga"
+    }
+   ],
+   "er": [],
+   "erT": ""
+  },
+  "ziele": [
+   "Die Schülerinnen und Schüler können beim zweiten Hören mit einer Linie den Verlauf von Lautstärke und Tempo darstellen.",
+   "Die Schülerinnen und Schüler können mit ihren gesammelten Wörtern passend zur Linie eine Szene in drei Teilen schreiben.",
+   "Die Schülerinnen und Schüler können beim Überarbeiten gezielt Satzlänge und Verben an die Musik anpassen.",
+   "Die Schülerinnen und Schüler können in der Partnerlesung mit eigenen Worten die Wirkung von kurzen und langen Sätzen beschreiben.",
+   "Die Schülerinnen und Schüler können bei der Hörlesung aufmerksam die spannendste Stelle eines fremden Textes nennen."
+  ],
+  "vorher": [
+   {
+    "t": "Eine Aufnahme besorgen, die in der Schule abgespielt werden darf, und das Stück ganz hören",
+    "tage": 3
+   },
+   {
+    "t": "Beim Hören notieren, wann es deutlich schneller wird und wann die lauten Schläge kommen",
+    "tage": 2
+   },
+   {
+    "t": "Blatt für jedes Kind kopieren und Verbkarten schneiden",
+    "tage": 1
+   },
+   {
+    "t": "Lautsprecher und Abspielgerät testen",
+    "tage": 0
+   }
+  ],
+  "karten": [
+   {
+    "id": "k1",
+    "name": "Verbkarten",
+    "art": "karten",
+    "gr": "mittel",
+    "stufe": "basis",
+    "saetze": 4,
+    "liste": [
+     {
+      "v": "tappen",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "schleichen",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "huschen",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "flüstern",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "rennen",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "stürmen",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "stolpern",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "keuchen",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "krachen",
+      "r": "",
+      "bild": ""
+     },
+     {
+      "v": "donnern",
+      "r": "",
+      "bild": ""
+     }
+    ]
+   },
+   {
+    "id": "k2",
+    "name": "Mustertext für die Lehrkraft",
+    "art": "text",
+    "text": "Überschrift: Die Höhle der Trolle\n\nTeil 1 (leise)\nLina tappte durch den dunklen Gang. Irgendwo tropfte Wasser. Sie hielt den Atem an.\n\nTeil 2 (schneller)\nDa! Schritte. Noch mehr Schritte. „Haltet sie!“ Lina rannte los.\n\nTeil 3 (Knall)\nDer Fels wackelte. Steine rollten. Rumms! Die Tür fiel zu. Lina war draußen."
+   },
+   {
+    "id": "k3",
+    "name": "Tafelbild: zwei Fassungen",
+    "art": "text",
+    "text": "Der Junge ging vorsichtig durch den dunklen Gang und hörte plötzlich ein Geräusch.\n\nEin Gang. Dunkel. Da! Ein Geräusch.\n\nPlakat: So wird mein Text spannend"
+   }
+  ],
+  "reserve": {
+   "phase": "Didaktische Reserve: Nach dem Knall",
+   "min": 8,
+   "soz": [
+    "ea",
+    "pa"
+   ],
+   "ort": "am Platz",
+   "methoden": [
+    "Schreiben",
+    "Partnerkontrolle"
+   ],
+   "tz": [
+    3,
+    4
+   ],
+   "lehrer": "Sagt: „Die Musik ist vorbei. Es wird still. Schreibt Teil 4 mit zwei oder drei Sätzen, die man ganz langsam liest.“\nFragt: „Was hast du anders gemacht als beim Knall?“",
+   "kinder": "Schreiben unter ihre Szene, zum Beispiel: „Langsam legte sich der Staub, und irgendwo, weit hinter der Tür, tropfte noch immer das Wasser.“\nLesen es dem Partnerkind vor und erklären: „Lange Sätze, leise Wörter.“",
+   "medien": [
+    {
+     "typ": "blatt",
+     "ref": "b1"
+    }
+   ],
+   "kommentar": "Lohnt sich, wenn die Überarbeitung früh fertig ist. Die Kinder wenden die Einsicht in der Gegenrichtung an: Ruhe braucht andere Sätze als Flucht. Das Ziel ist auch ohne die Reserve erreicht."
+  },
+  "dida": {
+   "exemplar": "Griegs Stück steigert Tempo und Lautstärke so deutlich, dass man den Verlauf einer spannenden Szene darin hören kann. An diesem Beispiel erfahren die Kinder, dass auch ein Text ein Tempo hat, das Satzlänge und Verben machen.",
+   "gegenwart": "Drittklässler kennen Spannungsmusik aus Filmen, Hörspielen und Spielen und merken an ihr, dass gleich etwas passiert. Sie erzählen gern gruselige Szenen, schreiben sie aber oft als Aufzählung mit „und dann“.",
+   "zukunft": "Wer weiß, wie ein Höhepunkt entsteht, kann später Erzählungen mit Einleitung, Hauptteil und Schluss planen und gezielt überarbeiten. Auch beim Vorlesen hilft es, Tempo im Text zu erkennen.",
+   "struktur": "Drei Dinge laufen nebeneinander: die Musik wird schneller und lauter, die Linie steigt, die Sätze werden kürzer und die Verben heftiger. Der Aufbau in drei Teilen verbindet sie. Kurze Sätze wirken nur gehetzt, wenn vorher ruhigere standen.",
+   "zugang": "Die Kinder hören mit geschlossenen Augen ein Stück ohne Worte und sehen trotzdem etwas geschehen. Daraus entsteht die Frage, wie man dasselbe mit Sätzen schafft. Die eigene Linie macht den Verlauf sichtbar und bleibt beim Schreiben liegen.",
+   "reduktion": "Vom Stück zählen nur Tempo und Lautstärke. Komponist und Titel werden genannt, die Theatervorlage und die Instrumente bleiben weg, damit keine richtige Handlung vorgegeben ist. Dass kurze Sätze Spannung machen, ist eine Faustregel. Am Vergleich der zwei Fassungen sehen die Kinder, wo sie passt.",
+   "methodik": "Zweimal hören kommt vor dem Schreiben: zuerst für Bilder, dann für den Verlauf. Die Wörter werden zu zweit gesammelt, geschrieben wird allein, weil jedes Kind eine eigene Szene im Kopf hat. Überarbeitet wird erst nach einer Bewegungspause und nur an einer Stelle, sonst würde alles neu geschrieben.",
+   "diff": "Alle zeichnen die Linie, schreiben drei Teile und ändern mindestens eine Stelle. Basis schreibt je Teil einen Satz zu einem eigenen Bild und tauscht ein Verb. Erweitert setzt eine Andeutung und vergleicht beide Fassungen. Die Lehrkraft entscheidet nach der Sammelphase: Bleiben Wörterfelder leer, bekommt das Kind die Verbkarten.",
+   "schwierig": "Ein Kind findet keine Figur: fragen, wer in seiner Linie schleicht, und drei Vorschläge anbieten. Die Szene endet schon im ersten Teil: auf die Linie zeigen und fragen, was noch leise bleiben darf. Kürzen wird als Strafe verstanden: die alte Fassung stehen lassen und die neue daneben vorlesen."
+  }
+ },
+ "blaetter": [
+  {
+   "id": "b1",
+   "name": "Was schleicht da heran?",
+   "s": {
+    "titel": "Was schleicht da heran?",
+    "groesse": 13,
+    "lin": "4",
+    "klasse": "3"
+   },
+   "bs": [
+    {
+     "anw": "Male beim Hören deine Linie. Markiere: leise, schneller, Knall.",
+     "loesung": "",
+     "niveau": 0,
+     "z": 0,
+     "lin": "4",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Anfang",
+       "Mitte",
+       "Ende"
+      ]
+     ],
+     "zl": 1,
+     "sp": 3,
+     "kopf": false,
+     "zh": 100,
+     "align": "mitte",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "senk": "oben"
+    },
+    {
+     "anw": "Sammle Wörter zu jedem Teil.",
+     "loesung": "",
+     "niveau": 0,
+     "z": 0,
+     "lin": "4",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "leise",
+       "schneller",
+       "Knall"
+      ]
+     ],
+     "zl": 1,
+     "sp": 3,
+     "kopf": false,
+     "zh": 85,
+     "align": "mitte",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "senk": "oben"
+    },
+    {
+     "typ": "umbruch"
+    },
+    {
+     "anw": "Schreibe deine Szene. Überschrift:",
+     "loesung": "",
+     "niveau": 0,
+     "z": 1,
+     "lin": "4",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Teil 1: Noch ist es leise.",
+     "loesung": "Lina tappte durch den dunklen Gang der alten Höhle. Irgendwo tropfte Wasser.",
+     "niveau": 0,
+     "z": 3,
+     "lin": "4",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Teil 2: Es wird schneller.",
+     "loesung": "Da! Schritte. Noch mehr Schritte. Lina lief los. Die Trolle liefen hinterher.",
+     "niveau": 0,
+     "z": 4,
+     "lin": "4",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Teil 3: Jetzt kracht es.",
+     "loesung": "Der Fels wackelte. Rumms! Die Tür fiel zu. Geschafft.",
+     "niveau": 0,
+     "z": 3,
+     "lin": "4",
+     "typ": "aufgabe"
+    },
+    {
+     "titel": "Überarbeiten",
+     "text": "Wo wird es schneller? Mach die Sätze kurz.\nPasst ein stärkeres Verb als „ging“?",
+     "stil": "tipp",
+     "align": "links",
+     "typ": "kasten"
+    }
+   ]
+  }
+ ]
+}
