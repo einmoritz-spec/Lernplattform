@@ -47,8 +47,8 @@ Bei der Anlage fragt man zuerst: Wann kann ich mit einem nennenswerten Ertrag re
 | Pflege | regelmäßiger Schnitt | Verjüngung etwa alle 5 Jahre [[lkb 99]] |
 
 ### Bestäubung und Sortenwahl [[lkb 98]]
-**Äpfel sind auf Fremdbestäubung angewiesen**, sonst entwickeln sie keine Früchte. Meist stehen im Umkreis von 300 m weitere Apfelbäume. Wenn nicht, müssen mehrere Sorten gepflanzt werden, die sich gegenseitig den Pollen „spenden“. Rat gibt der örtliche Obst- und Gartenbauverein oder eine gute Baumschule, die auch weiß, welche Sorten regional geeignet sind. [[lkb 99]]
-- Damit die Sortenwahl keine Einzelentscheidung wird, kann eine **Apfelverkostung** stattfinden. [[mat 4.15]] Im Lerngarten des Buches war die Sorte „Rubinola“ der klare Favorit.
+**Äpfel sind auf Fremdbestäubung angewiesen**, sonst entwickeln sie keine Früchte. Meist stehen im Umkreis von 300 m weitere Apfelbäume. [[lkb 98]] Wenn nicht, müssen mehrere Sorten gepflanzt werden, die sich gegenseitig den Pollen „spenden“. Rat gibt der örtliche Obst- und Gartenbauverein oder eine gute Baumschule, die auch weiß, welche Sorten regional geeignet sind. [[lkb 99]]
+- Damit die Sortenwahl keine Einzelentscheidung wird, kann eine **Apfelverkostung** stattfinden. [[lkb 99]] [[mat 4.15]] Im Lerngarten des Buches war die Sorte „Rubinola“ der klare Favorit.
 - Im Schulgarten ohne Pflanzenschutzmittel eignen sich vor allem Sorten, die **wenig anfällig für Pilzkrankheiten** sind. [[lkb 99]]
 
 **Schulgartengeeignete Obstsorten (Auswahl)** – S = Sortenschutz [[lkb 100]]

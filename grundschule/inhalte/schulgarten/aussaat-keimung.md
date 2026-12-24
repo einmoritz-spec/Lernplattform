@@ -6,7 +6,7 @@ kurz: Was ein Samen zum Keimen braucht, wie man richtig sät und Pflanzen vorzie
 lehrplan: th26-sg-4, th10-sg-2, pr-nawi-tb4, pr-nawi-tb5, pr-nawi-dah2
 bild: schulgarten/keimung.svg
 laender: th
-buch: lkb 32–36 | mat 1.10–1.11, 5.1–5.3 | gaf 18, 41, 43 | spsruhe 1 | dwdlex 1 | ods 7 | spsakei 1
+buch: lkb 32–36 | mat 1.10–1.11, 5.1–5.3 | lkbm 1.10 | gaf 18, 41, 43 | spsruhe 1 | dwdlex 1 | ods 7 | spsakei 1
 schlagworte: Samen, Saatgut, Keimung, Keimling, Keimblätter, Aussaat, Saattiefe, Reihensaat, Breitsaat, Vorziehen, Pikieren, Lichtkeimer, Dunkelkeimer, Kresse, Bohne
 ---
 ## Sachinfo
@@ -71,7 +71,7 @@ Wer eigenes Saatgut ernten will, baut deshalb von jeder Art nur eine samenfeste 
 
 ## Versuche
 ### Keimungskarussell [[mat 1.10]]
-Samen (z. B. Radieschen, Kapuzinerkresse, Bohnen) in einem Marmeladenglas zwischen Küchenkrepp und Glaswand beobachten und so die Keimung sichtbar machen.
+Samen (z. B. Radieschen, Kapuzinerkresse, Bohnen) in einem Marmeladenglas zwischen Tonkarton und Glaswand beobachten (Küchenkrepp füllt die Mitte) und so die Keimung sichtbar machen. [[lkbm 1.10]]
 
 ### Saatband [[mat 1.11]]
 Ein Saatband aus Toilettenpapier legt die Abstände der Samen im Beet fest.

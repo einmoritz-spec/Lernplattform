@@ -37,7 +37,7 @@ Kopfsalat, Feldsalat, Spinat, Rucola, Kresse (ähnlich auch Weißkohl, Rotkohl, 
 - Blattgemüse wird **direkt vor der Zubereitung** gewaschen.
 
 ### Waschen oder nicht? [[lkb 48]]
-Gewaschenes Wurzelgemüse sieht appetitlich aus und macht in der Küche weniger Arbeit. Soll das Gemüse **gelagert** werden, wäscht man es **nicht**: Oberflächliche Verletzungen führen leicht zu **Fäulnis**.
+Gewaschenes Wurzelgemüse sieht appetitlich aus und macht in der Küche weniger Arbeit. Soll das Gemüse **gelagert** werden, wäscht man es **nicht**: Beim Waschen entstehen oft oberflächliche Verletzungen, die zu **Fäulnis** führen können.
 
 ### Fruchtgemüse [[lkb 48]]
 Es kommt auf den richtigen Reifezustand an. Die Früchte werden nacheinander reif, deshalb wird **mehrfach** mit **sauberen Gefäßen** geerntet.
@@ -218,7 +218,7 @@ Holzmenge abwiegen, Temperaturen von Backfläche, Decke und Wand alle 15 Minuten
 ### Lagern und Haltbarmachen
 - lagern: Gelagert wird nur unverletztes, einwandfreies Gemüse; Vorräte regelmäßig kontrollieren und faulige Stücke sofort aussortieren [[lkb 50]]
 - überwintern: Wurzelgemüse überwintert in Eimern in feuchtem Sand an einem kühlen, frostfreien Ort, ideal ist ein ungeheizter Keller [[lkb 49]]
-- die Fäulnis: Soll Gemüse gelagert werden, wäscht man es nicht: Oberflächliche Verletzungen führen leicht zu Fäulnis [[lkb 48]]
+- die Fäulnis: Soll Wurzelgemüse gelagert werden, wäscht man es nicht: Beim Waschen entstehen oft kleine Verletzungen, die zu Fäulnis führen können [[lkb 48]]
 - trocknen: Scharfe Paprika lassen sich zu Ketten auffädeln und luftig trocknen; Kräuter werden zu Sträußen gebunden kopfüber an einem luftigen Ort getrocknet [[lkb 49]]
 - dörren: Apfelringe im Backofen bei 80 °C Heißluft etwa 90 Minuten dörren, Tür einen Spalt offen lassen, damit die Feuchtigkeit abzieht [[mat 4.18]]
 - die Apfelringe: etwa 5 mm dick, in Zitronensaft getaucht; trocken gelagert mindestens ein Jahr haltbar [[mat 4.18]]

@@ -6,7 +6,7 @@ kurz: Pflanzgefäße von XS bis XL, Hochbeete, Kartoffeln im Eimer, Kübelpflanz
 lehrplan: th26-sg-2, th26-sg-4, th10-sg-6, pr-nawi-tb4
 bild: schulgarten/gemuesebeet.svg
 laender: th
-buch: lkb 69–76 | mat 2.1, 2.2, 2.3, 2.4, 2.5 | gaf 29, 37, 42–43, 51 | risu 47–48 | fuchs22 10–12 | ubapak 3
+buch: lkb 69–76 | mat 2.1, 2.2, 2.3, 2.4, 2.5 | gaf 29, 37, 42–43, 51 | risu 47–48 | fuchs22 10–12 | ubapak 3 | bgg4 1
 schlagworte: Urban Gardening, Pflanzgefäße, Hochbeet, Kistengarten, Kübelpflanzen, Kartoffel im Eimer, Autoreifen, Pflanzquadrate, Square Gardening, Container, Gießen, Bewässerung, Staunässe, Drainage, Fensterbank, Gurke, Radieschen, Mini-Hochbeet, Tischbeet, Rollibeet, Rollstuhl, unterfahrbar
 ---
 ## Sachinfo
@@ -48,6 +48,8 @@ Hochbeete sind die **größten Elemente (XL)** für das Gärtnern ohne Garten un
 - Hochbeete lassen sich gut mit Schülern bauen. [[mat 2.4]]
 
 ### Beete für Kinder im Rollstuhl [[fuchs22 12]]
+Barrierefrei ist etwas, wenn es für Menschen mit Behinderungen ohne besondere Erschwernis und grundsätzlich ohne fremde Hilfe auffindbar, zugänglich und nutzbar ist. [[bgg4]]
+
 An einem gewöhnlichen Hochbeet sitzt man im Rollstuhl nur seitlich. Bequemer sind Beete, unter die man mit den Knien fahren kann:
 | Beet | Vorteil | Was wächst gut |
 |---|---|---|

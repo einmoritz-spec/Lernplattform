@@ -5,7 +5,7 @@ klassen: 1, 2, 3, 4
 kurz: Ausrüstung, Verhaltensregeln, Tümpeln, Tiere und Pflanzen beobachten, Fernglas, Notizbuch, Watt und Strand – mit den Bestimmungszeichnungen des Buchs.
 lehrplan: lsa-s12-tiere, lsa-s34-vielfalt, he-s-natur, th26-s-4, th15-s-4, th15-s-6, pr-nawi-tb4, pr-nawi-tb5, pr-geo-tb2, pr-ls-nawi34
 bild: sachunterricht/gewaesser-tpw/gewaesser-erkunden/seerosenteich.webp
-buch: tpw 46–53, 320–326 | gwf 77 | bnatsg44 1 | bartgw 1
+buch: tpw 46–53, 82, 320–326 | gwf 77 | bnatsg44 1 | bartgw 1
 schlagworte: Exkursion, Packliste, Kescher, Becherlupe, Tümpeln, Fernglas, Beobachten, Bestimmen, Notizbuch, Verhaltensregeln, Watt, Strand, Spülsaum, Strandfunde, geschützte Pflanzen, Libellen, Wasservögel
 feld: wasser
 ---
@@ -44,7 +44,7 @@ Gegen Mückenstiche helfen lange Kleidung und für Kinder geeignete Schutzmittel
 - **Libellen:** fliegen oft nahe am Gewässer und setzen sich immer wieder auf dieselben Sitzwarten (Schilfstängel, Binsen, Zweige). [[tpw 47]]
 - **Kleintiere im Wasser:** einige Steine umdrehen – vor allem in Fließgewässern finden viele Wasserorganismen dort Schutz vor der Strömung. [[tpw 47]]
 - **Gartenteich:** ein idealer Ort, um in Ruhe und ungestört kleine Wassertiere zu beobachten. [[tpw 47]]
-- **Besondere Beobachtungsorte:** Beobachtungsstationen („Hides“) und Aussichtstürme in Schutzgebieten ermöglichen es, Wasservögel und andere Tiere zu fotografieren und zu beobachten, ohne sie im natürlichen Verhalten zu stören. An Dorfteichen und in Stadtparks sind Enten, Schwäne, Gänse, Bläss- und Teichhühner an die Nähe des Menschen gewöhnt; in Häfen an der Küste und an Binnengewässern gilt das meist für Möwen, Enten, Taucher und andere Wasservögel. [[tpw 47]] [[tpw 51–52]]
+- **Besondere Beobachtungsorte:** Beobachtungsstationen („Hides“) und Aussichtstürme in Schutzgebieten ermöglichen es, Wasservögel und andere Tiere zu fotografieren und zu beobachten, ohne sie im natürlichen Verhalten zu stören. [[tpw 52]] An Dorfteichen und in Stadtparks sind Enten, Schwäne, Gänse, Bläss- und Teichhühner an die Nähe des Menschen gewöhnt; in Häfen an der Küste und an Binnengewässern gilt das meist für Möwen, Enten, Taucher und andere Wasservögel. [[tpw 47]] [[tpw 51–52]]
 
 ### Tiere schonend beobachten und zurücksetzen
 Wassertiere sind meist weich und verletzlich und verdienen Respekt. So geht es: [[tpw 48]]
@@ -69,7 +69,7 @@ Alle heimischen Amphibien (Frösche, Kröten, Salamander, Lurche) und alle Libel
 
 ### Fernglas
 Ein Fernglas mit **8–10-facher Vergrößerung** ist das ideale Hilfsmittel, um scheue und geschützte Tiere aus großer Entfernung zu beobachten; in der Dämmerung sollte es lichtstark sein. [[tpw 51]] Gut beobachten lassen sich:
-- **Teiche und Seen:** Schwäne, Blässhühner, Graureiher, Enten und Möwen beim Fressen; [[art Haubentaucher]], [[art Zwergtaucher]], [[art Kormoran]] und [[art Gänsesäger]] tauchen immer wieder nach kleinen Fischen.
+- **Teiche und Seen:** Schwäne, Blässhühner, Graureiher, Enten und Möwen beim Fressen; [[art Haubentaucher]], [[art Zwergtaucher]], [[art Kormoran]] und [[art Gänsesäger]] tauchen immer wieder nach kleinen Fischen. Graureiher brüten in Kolonien auf großen Bäumen. [[tpw 82]]
 - **Bäche und Flüsse:** mit Glück [[art Wasseramsel]] oder [[art Eisvogel]].
 - **Wattenmeer:** Watvögel und andere Küstenvögel. Auf Helgoland sind [[art Basstölpel]], Dreizehenmöwen und [[art Trottellumme]] zu sehen, an der Ostsee zum Beispiel auf Fehmarn gute Vogelbeobachtungsorte.
 - **Spektive** (Fernrohre mit 20–60-facher Vergrößerung) sind an Küsten und großen Seen wie dem Bodensee sinnvoll, um sehr weit entfernte Wasservögel zu bestimmen. [[tpw 51]]
@@ -187,7 +187,7 @@ Mit einem kleinen Spaten ein Loch graben und die Schichten betrachten: helle Sch
 - das Spektiv: Fernrohr mit 20–60-facher Vergrößerung; an Küsten und großen Seen sinnvoll, um sehr weit entfernte Wasservögel zu bestimmen [[tpw 51]]
 - die Polarisationsbrille: Brille, die die Spiegelung auf dem Wasser verringert und beim Beobachten von Fischen helfen kann [[tpw 47]]
 - die Sitzwarte: Schilfstängel, Binse oder Zweig, auf den sich Libellen immer wieder setzen [[tpw 47]]
-- die Beobachtungsstation: auch „Hide“ genannt; in Schutzgebieten kann man von dort Tiere beobachten, ohne sie im natürlichen Verhalten zu stören [[tpw 47]]
+- die Beobachtungsstation: auch „Hide“ genannt; in Schutzgebieten kann man von dort Tiere beobachten, ohne sie im natürlichen Verhalten zu stören [[tpw 52]]
 - bestimmen: Pflanzen lassen sich meist gut bestimmen, ohne etwas auszureißen [[tpw 49]]
 - die Artenliste: entsteht aus Aufzeichnungen mit Notizblock oder Smartphone, zusammen mit Skizzen und Belegfotos [[tpw 48]]
 - tümpeln: Kleintiere im Bach, Tümpel, Teich und Weiher suchen und beobachten [[tpw 49]]

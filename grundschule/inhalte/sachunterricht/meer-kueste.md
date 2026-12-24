@@ -5,7 +5,7 @@ klassen: 3, 4
 kurz: Nord- und Ostsee, Watt und Gezeiten, Strand und Düne, Salzwiese, Strandfunde, Tiere und Pflanzen der Küste, Fischerei und Meeresschutz.
 lehrplan: lsa-s34-vielfalt, he-s-natur, th26-s-4, th15-s-6, pr-nawi-tb4, pr-nawi-tb5, pr-geo-tb2
 bild: sachunterricht/meer/kegelrobbe.webp
-buch: tpw 34–45, 52–53 | gwf 6–45 | nlpgez 1 | dsagez 326 | dwdmond 1 | dwdtide 1 | dwdsflut 1 | ubaostz 1 | ubameer 1 | ubatw 8 | dwdseeg 1 | dwdduen 1 | dwdwell 1 | dwdbran 1
+buch: tpw 34–45, 48, 52–53, 176 | gwf 6–45 | nlpgez 1 | dsagez 326 | dwdmond 1 | dwdtide 1 | dwdsflut 1 | ubaostz 1 | ubameer 1 | ubatw 8 | dwdseeg 1 | dwdduen 1 | dwdwell 1 | dwdbran 1
 schlagworte: Meer, Nordsee, Ostsee, Küste, Watt, Wattenmeer, Ebbe, Flut, Gezeiten, Tidenhub, Bodden, Förde, Haff, Schäre, Sandbank, Strand, Spülsaum, Strandfunde, Düne, Salzwiese, Priel, Steilküste, Kreideküste, Helgoland, Deich, Küstenschutz, Hering, Kabeljau, Scholle, Robbe, Schweinswal, Qualle, Muschel, Schnecke, Wattwurm, Seepocke, Möwe, Fischerei, Plastikmüll
 feld: wasser
 ---
@@ -144,7 +144,7 @@ Das offene Meer gliedert sich in das **Freiwasser** (Pelagial) und den **Meeresb
 [[tpw 44–45]]
 
 ### Strandfunde und Spuren
-Im Spülsaum lässt sich ein Spaziergang schnell zur Forschungsreise machen. Diese Funde und Spuren sind häufig; mehr steht in den Steckbriefen. [[tpw 53]]
+Im Spülsaum lässt sich ein Spaziergang schnell zur Forschungsreise machen. Diese Funde und Spuren lassen sich mit etwas Glück entdecken; mehr steht in den Steckbriefen. [[tpw 53]]
 
 | Fund | Was es ist |
 |---|---|
@@ -162,7 +162,7 @@ Im Spülsaum lässt sich ein Spaziergang schnell zur Forschungsreise machen. Die
 | [[art Ohrenqualle]] | trocknen am Strand schnell aus (über 95 % Wasser); für Menschen ungefährlich |
 | [[art Blättermoostierchen]], Seemooskolonien, [[art Brotkrumenschwamm]] | Tierkolonien bzw. Schwämme; trockene Brotkrumenschwämme zerkrümeln wie altes Brot |
 | Bohrlöcher in Holz, Kreide, Ton | von Bohrmuscheln ([[art Krause Bohrmuschel]]); durchlöcherte Kalksteine und Austernschalen: [[art Bohrschwamm]] |
-| Muscheln mit Löchern | vom Bohrschwamm oder von Nabelschnecken ([[art Glänzende Nabelschnecke]] bohrt Löcher und frisst den Weichkörper) |
+| Muscheln mit Löchern | vom Bohrschwamm oder von Nabelschnecken ([[art Glänzende Nabelschnecke]] bohrt Löcher und frisst den Weichkörper) [[tpw 176]] |
 | Bernstein, Hühnergötter | Hühnergötter sind Feuersteine mit Löchern |
 | leere Austernschalen | die [[art Pazifische Auster]] ist eingeführt; die Europäische Auster ist in der Nordsee durch Überfischung seit den 1920er-Jahren nahezu ausgestorben, leere Schalen findet man aber noch |
 [[tpw 53]] [[tpw 144–145]] [[tpw 148–149]] [[tpw 152–153]] [[tpw 156–157]] [[tpw 160–161]] [[tpw 176–177]] [[tpw 184–185]] [[tpw 192–197]] [[tpw 300–301]]
@@ -380,7 +380,7 @@ Mit einem kleinen Spaten ein Loch graben und die Wand betrachten: Oben liegt die
 ## Unterrichtsideen
 - **Watt im Klassenzimmer:** Bildkarten der Wattbewohner (Wattwurm, Strandkrabbe, Austernfischer, Sandklaffmuschel) dem Lebensraum zuordnen.
 - **Watt-Stockwerke:** Ein Wandbild „Querschnitt durch den Wattboden“ in drei Etagen (auf dem Watt, obere 10 cm, tiefer) mit Tierkarten füllen. Die Zahlen aus dem Buch (z. B. 100 000 Wattschnecken pro m²) als Größenvorstellung nutzen. [[tpw 42–43]]
-- **Strandfunde bestimmen:** Eine Kiste mit Fundstücken (leere Muschelschalen, Schneckenhäuser, Schulp, Seeigelgehäuse, Eikapseln, Tang, Feuerstein mit Loch) anlegen oder am Strand sammeln und mit dem Artbrowser und der Fundtabelle bestimmen: Wer hat das hinterlassen? Nur leere Schalen und Reste mitnehmen, keine lebenden Tiere; keine toten Quallen anfassen. [[tpw 53]]
+- **Strandfunde bestimmen:** Eine Kiste mit Fundstücken (leere Muschelschalen, Schneckenhäuser, Schulp, Seeigelgehäuse, Eikapseln, Tang, Feuerstein mit Loch) anlegen oder am Strand sammeln und mit dem Artbrowser und der Fundtabelle bestimmen: Wer hat das hinterlassen? [[tpw 53]] Nur leere Schalen und Reste mitnehmen, keine lebenden Tiere; keine toten Quallen anfassen. Zur Beobachtung gefangene Wassertiere werden nach kurzer Zeit am Fangort wieder freigelassen. [[tpw 48]]
 - **Spuren lesen:** Sandkringel und Trichter, Sandhäufchen, Vogelfedern und Fußspuren im Watt oder auf Fotos deuten.
 - **Wattwanderung vorbereiten:** Mit Tidenkalender die beste Startzeit bestimmen, Packliste und Sicherheitsregeln zusammenstellen (Führer, nie allein, Priele, Schlickwatt meiden). [[tpw 46]] [[tpw 52]]
 - **Dünenfolge legen:** Die Stufen Vordüne – Weißdüne – Graudüne – Braundüne als Bildstreifen ordnen und die typischen Pflanzen zuordnen.
@@ -461,7 +461,7 @@ Mit einem kleinen Spaten ein Loch graben und die Wand betrachten: Oben liegt die
 - die Seepocke: festsitzender Kleinkrebs, der sich bei Niedrigwasser in ein Kalkgehäuse zurückzieht und es verschließt [[tpw 37]] {bild: sachunterricht/gewaesser-tpw/meer-kueste/seepocken.webp}
 - der Wattwurm: lebt in einer Wohnröhre im Wattboden und scheidet den gefressenen Sand als Kotkringel wieder aus [[tpw 42]] [[tpw 164–165]]
 - der Kotkringel: Sandhäufchen, mit dem der Wattwurm den gefressenen Sand ausscheidet [[tpw 42]]
-- der Watvogel: Vogel mit langen Beinen und langen, spitzen Schnäbeln, mit denen er im nassen Boden stochert [[tpw 43]]
+- der Watvogel: viele Watvögel haben lange Beine und lange, spitze Schnäbel, mit denen sie im nassen Boden stochern [[tpw 43]]
 - der Strandhafer: Dünengras, das Überschüttung verträgt und mit seinem Wurzelsystem den Sand festigt [[tpw 40]]
 - der Queller: Pionier der Verlandungszone des Watts [[tpw 44]]
 - das Seegras: bildet Unterwasserwiesen und dient Meeresfischen als Laichplatz und Kinderstube [[tpw 260–261]]

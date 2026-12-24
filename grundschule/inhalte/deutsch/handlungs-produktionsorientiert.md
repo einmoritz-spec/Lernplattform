@@ -52,8 +52,8 @@ Der Begriff lehnt sich an die Proben im Grammatikunterricht an: Durch einfache E
 
 ### Textproduktive Verfahren [[spin10 222–228]]
 Beim textproduktiven Arbeiten schreiben Kinder selbst in literarischer Form zu Texten. Das fordert mehr Kreativität als operative Verfahren, erlaubt individuelles Arbeiten und fördert die Vorstellungsbildung; es eignet sich für alle Klassenstufen. [[spin10 222]] Die heutige Form geht vor allem auf zwei Bücher von 1984 zurück – von Günter Waldmann und Gerhard Haas –, die den Ansatz rezeptionsästhetisch begründen. [[spin10 223]] Für die Grundschule eignen sich unter anderem: [[spin10 224–227]]
-- eine **Fortsetzung** an einer Wendestelle schreiben oder einen anderen Schluss erfinden,
-- nach dem **Muster** eines Textes einen eigenen schreiben – auch ohne vorherige Analyse, weil Kinder oft mehr übernehmen, als sie benennen können,
+- eine **Fortsetzung** an einer Wendestelle schreiben oder einen anderen Schluss erfinden, [[spin10 224]]
+- nach dem **Muster** eines Textes einen eigenen schreiben – auch ohne vorherige Analyse, weil Kinder oft mehr übernehmen, als sie benennen können, [[spin10 224]]
 - sich selbst in die Handlung **hineinschreiben** – was würde ich tun? (schon ab der Grundschule geeignet),
 - zu einem **Stichwort** aus dem Text schreiben, bevor das Original gelesen wird,
 - eine Figur in Ich-Form vorstellen (**Rollenbiografie**) und von der Klasse befragen lassen,
@@ -88,6 +88,7 @@ Von ihr zu unterscheiden ist das darstellende Spiel, das auf eine Aufführung zi
 ### Aus Richter/Plath: Märchen gestalten
 - **Schneewittchen in Klasse 2:** Handlungsorte mit farbigem Krepppapier legen, eine Figur oder einen Gegenstand malen, auf den passenden Ort legen und aus dessen Sicht erzählen („Ich bin die Wiege …“); danach in Gruppen je Ort weiterschreiben. In Klasse 3/4 erzählen Kinder die ganze Geschichte aus dem Blickwinkel ihrer Figur – nur das, was diese Figur wissen kann. [[richter05 116–119]]
 - **Dornröschen weitererzählen** (ältere Grundschulkinder): über Illustrationen einsteigen, Herkunft und Varianten des Märchens kennenlernen und eigene Vor- und Nachgeschichten erfinden. [[richter05 120–123]]
+- **Bilder zu den Bremer Stadtmusikanten:** In Ensikats Illustrationen lässt sich eine Aussonderung der Alten lesen, die gemeinsam neu anfangen. [[richter05 127]]
 - Ausführlich unter [Märchen](#/thema/deutsch/maerchen).
 
 ### Aus der Lyrikdidaktik

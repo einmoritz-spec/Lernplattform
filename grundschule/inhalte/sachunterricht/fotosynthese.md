@@ -18,7 +18,7 @@ Grüne Pflanzen stellen ihre Nahrung **selbst** her. Das nennt man **Fotosynthes
 - **Wasser** nehmen die Wurzeln auf; weil über die Blätter Wasser verdunstet, wird es bis in die Baumkrone gesaugt. [[wb 12]]
 - **Kohlenstoffdioxid** kommt aus der Luft. [[wb 12]] Auf der Blattunterseite sitzen tausende winzige **Spaltöffnungen**, die sich öffnen und schließen können. [[wb 24–25]] Durch sie gelangt das Kohlenstoffdioxid ins Blatt, und zugleich verdunstet durch sie Wasser. Verengt die Pflanze die Öffnungen bei Trockenheit, nimmt sie auch weniger Kohlenstoffdioxid auf und betreibt weniger Fotosynthese. [[ubastom 14]]
 - **Licht** liefert die Energie. Eine zentrale Rolle spielt das **Blattgrün** (Chlorophyll), das die Blätter grün färbt. [[wb 24]]
-- Es entstehen **Zucker** und **Stärke**. Der Zucker wandert dorthin, wo die Pflanze wächst; sie baut daraus Blätter, Wurzeln, Früchte und Holz. [[wb 24]]
+- Es entstehen **Zucker** und **Stärke**. Der Zucker wandert dorthin, wo die Pflanze wächst; ein Baum baut daraus Blätter, Wurzeln, Früchte und Holz. [[wb 24]]
 - Dabei entsteht außerdem **Sauerstoff**, den wir zum Atmen brauchen. [[wb 25]]
 
 ### Zwei Teilschritte in den Chloroplasten

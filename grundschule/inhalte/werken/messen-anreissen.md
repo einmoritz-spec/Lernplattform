@@ -28,7 +28,7 @@ Aus der kleinen Werkzeug-, Geräte- und Maschinenkunde der Handreichung: [[swk 3
 | **Anschlagwinkel** | Prüfen und Anreißen der Winkel und der Bezugskante |
 | **Flachwinkel** | Prüfen der Winkligkeit |
 
-In den Arbeitsablaufplänen der Handreichung stehen Messen und Anreißen immer am Anfang: **Material prüfen** (Stahlmaßstab, Anschlagwinkel), dann **Länge messen und anreißen** (Stahlmaßstab, Anschlagwinkel, Bleistift); beim Wasserrad wird danach der **Anriss mit einer Schablone geprüft**. Beim Labyrinth werden die Platten mit dem **Filzstift**, die Leisten mit dem **Bleistift** angerissen; beim Bildhalter aus Acrylglas wird auch die **Biegelinie** gemessen und angerissen (beim Biegen liegt die Biegelinie/der Anriss auf der Außenseite); der textile Werkstoff für die Fangkörbe des Labyrinths wird mit Bleistift und Stahlmaßstab gemessen und angerissen. [[swk 22, 31, 33]]
+In den Arbeitsablaufplänen der Handreichung zu Wasserrad, Labyrinth und Bildhalter folgen Messen und Anreißen gleich am Anfang auf die Materialprüfung: **Material prüfen** (Stahlmaßstab, Anschlagwinkel), dann **Länge messen und anreißen** (Stahlmaßstab, Anschlagwinkel, Bleistift); beim Wasserrad wird danach der **Anriss mit einer Schablone geprüft**. Beim Labyrinth werden die Platten mit dem **Filzstift**, die Leisten mit dem **Bleistift** angerissen [[swk 31]]; beim Bildhalter aus Acrylglas wird auch die **Biegelinie** gemessen und angerissen (beim Biegen liegt die Biegelinie/der Anriss auf der Außenseite); der textile Werkstoff für die Fangkörbe des Labyrinths wird mit Bleistift und Stahlmaßstab gemessen und angerissen. [[swk 22, 31, 33]]
 
 ### Mit dem Stahlmaßstab messen
 In der Schuleingangsphase wird unter Anleitung mit dem **Stahlmaßstab** in **cm**-Einheiten gemessen und angerissen, in Klassenstufe 4 mit Stahlmaßstab und Geodreieck in **mm**-Einheiten geprüft, gemessen und angerissen. [[lpwe26 11]] Das Lineal sorgfältig am **Nullpunkt** anlegen. [[lihhwz 5]] Weitere Regeln:
@@ -45,9 +45,9 @@ Mit dem **Anschlagwinkel** zuerst kleine Markierungsstriche setzen, dann den dic
 - **Durch Betrachten und Betasten prüfen:** Härte, Oberflächenbeschaffenheit, Verwerfungen und Astlöcher des Materials. [[lpwe10 17]]
 
 ## Typische Fehler
-- Gemessen wird ab der Kante des Lineals statt ab dem Nullpunkt. [[lihhwz 5]]
+- Darauf achten: Das Lineal sorgfältig am Nullpunkt anlegen. [[lihhwz 5]]
 - Der Schnitt wird schief, weil nur an einer Seite angezeichnet ist. Beim Ablängen wird an mindestens zwei Kanten angerissen. [[lihhwz 5]]
-- Der Anschlagwinkel liegt nicht an. Der dicke Schenkel muss fest an der Holzkante sitzen. [[lihhwz 5]]
+- Der dicke Schenkel des Anschlagwinkels wird an der Holzkante angesetzt. [[lihhwz 5]]
 - Gesägt wird, ohne den Anriss zu prüfen. In der Handreichung folgt auf das Anreißen das Prüfen mit einer Schablone. [[swk 22]]
 
 ## Bilder

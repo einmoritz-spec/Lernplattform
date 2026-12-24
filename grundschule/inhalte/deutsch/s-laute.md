@@ -20,7 +20,7 @@ Für das s am Wortanfang zeigen Vorleseaufnahmen, die meist von Oberstufenschül
 Solche Karten helfen bei der Orientierung, sagen aber nichts Sicheres über das einzelne Kind. Ob es die beiden Laute unterscheiden kann, muss man prüfen. [[betzdroll20 70]] Auch der Rechtschreibrahmen Baden-Württemberg nennt die s-Schreibung für Süddeutsche schwierig, weil ihnen die Unterscheidung der beiden Laute fehlt. [[bwrsr 11]]
 
 ### ss nach kurzem Vokal [[ssf 19]] [[hgr 9, 48]]
-Nach einem kurz gesprochenen Vokal folgen meist mindestens zwei Konsonanten. Hört man nur ein zischendes s, wird es **verdoppelt**: **ss** gehört zu den Doppelkonsonanten (*ll, mm, nn, pp, rr, ss, tt*). [[ssf 26]]
+Nach einem kurz gesprochenen Vokal folgen meist mindestens zwei Konsonanten. Hört man nur ein zischendes s, wird es **verdoppelt**: **ss** gehört zu den Doppelkonsonanten (*ll, mm, nn, pp, rr, ss, tt*). [[ssf 26]] [[betzdroll20 69–70]]
 
 Beispiele aus dem Grundwortschatz NRW: *aufpassen, besser, bisschen, essen, fressen, frisst, isst, Klasse, lässt, lassen, Messer, müssen, muss, passieren, Schloss, Schluss, Tasse, vergessen, vergisst, vermissen, Wasser, wissen* [[hgr 49]]
 
@@ -48,7 +48,7 @@ Als **Auslautverhärtung** werden am Wort- oder Silbenende stimmlos gesprochene 
 
 Das morphematische Prinzip besteht darin, dass Morpheme, die kleinsten bedeutungstragenden Einheiten der Sprache, stets gleich geschrieben werden, damit Leserinnen und Leser die Bedeutung schnell erfassen können. Deshalb schreibt man *Los* mit s wie in *Lose*. [[hgr 10]]
 
-Auch bei *ss* und *ß* hilft das Verlängern: *Fluss – Flüsse* (kurzer Vokal → ss), *Fuß – Füße* (langer Vokal → ß). Nach langem Vokal oder Diphthong wird ß geschrieben, wenn im Wortstamm kein weiterer Konsonant folgt. Kein ß steht dagegen in Wörtern mit Auslautverhärtung wie *Haus, Maus* und *Preis* (*Häuser, Mäuse, Preise*) und als Ausnahme in *aus*. [[rdrreg 48]]
+Auch bei *ss* und *ß* hilft das Verlängern: *Fluss – Flüsse* (kurzer Vokal → ss), *Fuß – Füße* (langer Vokal → ß). [[betzdroll20 71]] Nach langem Vokal oder Diphthong wird ß geschrieben, wenn im Wortstamm kein weiterer Konsonant folgt. Kein ß steht dagegen in Wörtern mit Auslautverhärtung wie *Haus, Maus* und *Preis* (*Häuser, Mäuse, Preise*) und als Ausnahme in *aus*. [[rdrreg 48]]
 
 Bei einsilbigen Wörtern entscheidet die zweisilbige Form: *Gras* hat s wegen *Gräser*, *Kloß* hat ß wegen *Klöße*. Am Wort allein hört man den Unterschied nicht. [[betzdroll20 71]]
 
@@ -84,7 +84,7 @@ Kinder, die stimmhaft und stimmlos nicht unterscheiden, sollten häufige Wörter
 Ein Text aus Klasse 3 zeigt eine frühe Lösung: Das Kind schreibt jeden s-Laut mit einfachem s. Bei *sagte* oder *bis* ist das richtig, bei *gegesen, Eszimer* und *drausen* nicht. [[betzdroll20 66–67]]
 
 ### In der Schweiz
-In der Schweiz und in Liechtenstein kann man immer *ss* schreiben (*Straße – Strasse*). [[rdrreg 48]]
+In der Schweiz und in Liechtenstein kann man immer *ss* schreiben (*Straße – Strasse*). [[rdrreg 48]] Dort wird statt *ß* mit *ss* geschrieben. [[betzdroll20 72]]
 
 ## Typische Fehler
 - **Überall nur s** (*gegesen, drausen*): Ein Buchstabe steht für beide s-Laute; in *gegesen* fehlt außerdem die Verdopplung nach dem kurzen Vokal. [[betzdroll20 66–67]]
@@ -129,7 +129,7 @@ In der Schweiz und in Liechtenstein kann man immer *ss* schreiben (*Straße – 
 - der Vokal: kurz oder lang gesprochen; „lang“ und „kurz“ meinen die Vokalqualität, nicht die Dauer [[hgr 9]]
 ### Schreibung
 - der Doppelkonsonant: ll, mm, nn, pp, rr, ss, tt; folgt auf einen kurz gesprochenen Vokal [[ssf 26]]
-- das ss: wird nach kurz gesprochenem Vokal geschrieben, wenn man nur ein zischendes s hört (verdoppelt) [[ssf 19]]
+- das ss: wird nach kurz gesprochenem Vokal geschrieben, wenn man nur ein zischendes s hört (verdoppelt) [[betzdroll20 69–70]]
 - das ß: Eszett; scharfes s nach langem Vokal und nach Diphthong (Straße, reißen) [[hgr 9]]
 - der Wortstamm: Weil sich in manchen Wortstämmen die Vokallänge ändert, wechseln ß und ss (fließen – er floss) [[rdrreg 48]]
 - die Auslautverhärtung: Am Wort- oder Silbenende werden Laute stimmlos gesprochen, die im verlängerten Wort stimmhaft sind (Los – Lose) [[hgr 53]]

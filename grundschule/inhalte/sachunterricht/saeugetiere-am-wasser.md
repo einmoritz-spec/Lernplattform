@@ -5,7 +5,7 @@ klassen: 3, 4
 kurz: Biber als Baumeister, Fischotter, Bisam und Nutria im Vergleich, Wasserspitzmaus, Wasserfledermaus, Robben und Schweinswal.
 lehrplan: lsa-s34-vielfalt, he-s-natur, th26-s-4, th15-s-6, pr-nawi-tb4, pr-nawi-tb5, pr-geo-tb2, pr-ls-nawi34
 bild: sachunterricht/tpw/saeugetiere/biber-b.webp
-buch: tpw 56–63 | gwf 60–61 | rpbwbib 1 | shseeh 1 | spsaeu 1 | nabubib 1 | bfncast 1 | nabuunio 1 | bfnbisam 2–3 | bfnlutra 1 | nabufled 1 | bfnfled 1 | nabuschw 1 | bfnphoc 1 | nprobben 1–4, 9–10, 13–14
+buch: tpw 46, 56–63 | gwf 60–61 | rpbwbib 1 | shseeh 1 | spsaeu 1 | nabubib 1 | bfncast 1 | nabuunio 1 | bfnbisam 2–3 | bfnlutra 1 | nabufled 1 | bfnfled 1 | nabuschw 1 | bfnphoc 1 | nprobben 1–4, 9–10, 13–14
 schlagworte: Biber, Biberburg, Damm, Kelle, Fischotter, Bisam, Bisamratte, Nutria, Sumpfbiber, Wasserspitzmaus, Wasserfledermaus, Schermaus, Wanderratte, Iltis, Seehund, Kegelrobbe, Schweinswal, Nagetier, eingeschleppte Art, Fell
 feld: wasser
 ---
@@ -103,7 +103,7 @@ Die Anpassungen betreffen vor allem Wärmeschutz, Tauchen, Sinne und Fortbewegun
 - **Tauchen:** Robben speichern Sauerstoff im Muskel an das Eiweiß **Myoglobin** und versorgen beim Tauchen nur Gehirn, Herz und arbeitende Muskeln gut mit Blut, um Sauerstoff zu sparen. [[nprobben 1–2]]
 - **Sinne:** Robben spüren mit ihren Barthaaren Druck- und Strömungsänderungen und so auch die Bewegungen von Fischen. [[nprobben 1–4]]
 
-Angepasst sind die Tiere so: Schwimmhäute an den Hinterfüßen (Biber, Bisam, Nutria), Schwimmhäute zwischen den Zehen (Fischotter), Schwimmborsten (Wasserspitzmaus), zu Flossen umgeformte Gliedmaßen (Seehund), stromlinienförmiger Körper (Schweinswal), Schwanz als Kelle (Biber). [[tpw 56–63]]
+Angepasst sind die Tiere so: Schwimmhäute an den Hinterfüßen (Biber, Bisam, Nutria), Schwimmhäute zwischen den Zehen (Fischotter), Schwimmborsten (Wasserspitzmaus), zu Flossen umgeformte Gliedmaßen (Seehund), stromlinienförmiger Körper (Schweinswal), Schwanz als Kelle (Biber). [[tpw 56–63]] [[tpw 56]] [[tpw 62]]
 
 ### Hinweis: Widersprüche und Druckfehler
 - **Fischotter:** tpw nennt „vom Aussterben bedroht“, die Gewässerfibel „stark gefährdet“; beide Angaben sind älter als die Rote Liste von 2020, die ihn als „gefährdet“ führt. Im Unterricht „selten und gefährdet“ sagen. [[tpw 60–61]] [[gwf 60–61]] [[bfnlutra 1]]
@@ -139,7 +139,7 @@ Angepasst sind die Tiere so: Schwimmhäute an den Hinterfüßen (Biber, Bisam, N
 Mit Kärtchen (Kopf nur, Kopf mit Rücken, ganzer Rücken, Kopf mit Rücken und Schwanz) Tiere zuordnen. [[tpw 56–57]]
 
 ### Spuren am Ufer suchen
-Am Gewässer nach angefressenen Schneckenschalen, Fischgräten (Wasserspitzmaus), Nagespuren und gefällten Bäumen (Biber) suchen; nur ansehen, nichts anfassen. [[tpw 56–59]]
+Am Gewässer nach angefressenen Schneckenschalen, Fischgräten (Wasserspitzmaus), Nagespuren und gefällten Bäumen (Biber) suchen [[tpw 56–59]]; nur ansehen, nichts anfassen. Beim Beobachten genügend Abstand halten. [[tpw 46]]
 
 ## Unterrichtsideen
 - **Biber-Baumeister:** Modell einer Burg mit Unterwasser-Eingang (Ästen, Lehm) und eines Damms in der Wanne. [[tpw 56–57]]

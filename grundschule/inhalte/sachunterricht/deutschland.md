@@ -5,7 +5,7 @@ klassen: 3, 4
 kurz: Lage, Landschaften, Flüsse und Städte, die 16 Bundesländer, Staat und Symbole, Teilung und Einheit.
 lehrplan: th26-s-15, th26-s-17, th15-s-15, th15-s-18, lsa-s34-bundesland, he-s-raum
 bild: sachunterricht/bundesland.svg
-buch: hdk 1–2 | mat hdk:1, hdk:2 | tudgeo 1 | tudland 1 | dsfl 1 | dsbev 1 | bfngl 1 | dsflu 1 | ubafl 1 | dsberg 1 | sbbber 1 | snhh 1 | itnrwol 1 | btvo 1 | gg22 1 | bregh 1 | einigv2 1 | bpbtd 1 | spekthoehe 1 | schubert18 140, 148, 149–153 | daengeli18 260 | adaerde18 215, 223, 224, 225 | natgeo 34, 35 | hlklima 15, 23 | lsaklim 20 | ggvoll 1 | bpbbs 1 | dsnat 1 | dsgeb 1 | dseinw 1 | dserw 1 | dsbip 1 | dsaus 1 | bpbfoed 1 | bpbstadt 1 | bpbrep 1 | bpbvo 1 | bpbbtag 1 | bpbpraes 1 | bpbverfg 1 | bpbddr 1 | lsakk 1
+buch: hdk 1–2 | mat hdk:1, hdk:2 | tudgeo 1 | tudland 1 | dsfl 1 | dsbev 1 | bfngl 1 | dsflu 1 | ubafl 1 | dsberg 1 | sbbber 1 | snhh 1 | itnrwol 1 | btvo 1 | gg22 1 | bregh 1 | einigv2 1 | bpbtd 1 | spekthoehe 1 | schubert18 140, 148, 149–153 | daengeli18 260 | adaerde18 215, 223, 224, 225 | natgeo 34, 35 | hlklima 15, 23 | lsaklim 20 | ggvoll 1 | bpbbs 1 | bpbbl 1 | dsnat 1 | dsgeb 1 | dseinw 1 | dserw 1 | dsbip 1 | dsaus 1 | bpbfoed 1 | bpbstadt 1 | bpbrep 1 | bpbvo 1 | bpbbtag 1 | bpbpraes 1 | bpbverfg 1 | bpbddr 1 | lsakk 1
 schlagworte: Deutschland, Bundesrepublik, Bundesland, Bundesländer, Landeshauptstadt, Hauptstadt, Berlin, Stadtstaat, Freistaat, Föderalismus, Bundesrat, Rhein, Elbe, Donau, Deutschlandkarte
 ---
 ## Sachinfo
@@ -29,7 +29,7 @@ Die heutigen **Mittelgebirge** sind die Reste älterer Gebirge, der **Varisziden
 Deutschland gehört zur Zone des warm-gemäßigten Regenklimas der mittleren Breiten. Überwiegend westliche Winde bringen das ganze Jahr über feuchte Luft vom Atlantik. [[hlklima 15]] Im Zeitraum 1991 bis 2019 fielen im Mittel 794 mm Niederschlag im Jahr. [[lsaklim 20]] Regional gibt es Unterschiede: In Hessen etwa fallen die meisten Niederschläge in den Mittelgebirgen [[hlklima 23]], und die Gebiete im Regenschatten des Harzes sind besonders trocken. [[lsaklim 20]]
 
 ### Flüsse
-Große Flüsse mit ihrer Länge innerhalb Deutschlands (nach Destatis, Stand 2007): [[dsflu 1]]
+Große Flüsse mit ihrer Länge innerhalb Deutschlands (nach Destatis, Stand 2005): [[dsflu 1]]
 - **Rhein:** 865 km
 - **Elbe:** 700 km
 - **Donau:** 647 km
@@ -83,7 +83,7 @@ Für den Außenhandel ist die Industrie besonders wichtig: Zu den Kernbereichen 
 Das Plakat der Bundeszentrale für politische Bildung zeigt die Länder mit ihren Landeshauptstädten, Flüsse (Rhein, Elbe, Weser, Ems, Lippe, Main, Lahn, Mosel, Neckar, Saale, Spree, Naab, Isar) und Bilder aus den Ländern, z. B. Containerhafen, Windräder, Kreidefelsen, Brandenburger Tor, Semperoper, Kölner Dom, Hochhäuser, Alpen, sowie Ludwig van Beethoven, Käthe Kollwitz, Martin Luther und Sophie Scholl. [[mat hdk:1]]
 
 ### Bund und Länder
-Deutschland ist ein **Bundesstaat**: 16 Länder, die **Bundesländer**, bilden zusammen mit dem Gesamtstaat, dem **Bund**, die Bundesrepublik. Ein Bundesstaat steht zwischen dem **Staatenbund**, einem Bündnis selbstständiger Staaten, und dem **Einheitsstaat** mit nur einer staatlichen Ebene: Die Aufgaben sind auf den Zentralstaat und die Gliedstaaten verteilt. [[bpbbs 1]] Diese Ordnung heißt **Föderalismus** (von lateinisch *foedus* „Bund, Übereinkunft“). [[bpbfoed 1]] Drei Länder sind **Stadtstaaten**: Berlin, Hamburg und Bremen. [[bpbstadt 1]] Bayern, Sachsen und Thüringen nennen sich **Freistaat** und knüpfen damit an republikanische Traditionen an. [[bpbrep 1]]
+Deutschland ist ein **Bundesstaat**: 16 Länder, die **Bundesländer**, bilden zusammen mit dem Gesamtstaat, dem **Bund**, die Bundesrepublik. [[bpbbl 1]] Ein Bundesstaat steht zwischen dem **Staatenbund**, einem Bündnis selbstständiger Staaten, und dem **Einheitsstaat** mit nur einer staatlichen Ebene: Die Aufgaben sind auf den Zentralstaat und die Gliedstaaten verteilt. [[bpbbs 1]] Diese Ordnung heißt **Föderalismus** (von lateinisch *foedus* „Bund, Übereinkunft“). [[bpbfoed 1]] Drei Länder sind **Stadtstaaten**: Berlin, Hamburg und Bremen. [[bpbstadt 1]] Bayern, Sachsen und Thüringen nennen sich **Freistaat** und knüpfen damit an republikanische Traditionen an. [[bpbrep 1]]
 
 Nach dem Grundgesetz ist die Bundesrepublik Deutschland ein demokratischer und sozialer Bundesstaat, in dem alle Staatsgewalt vom Volk ausgeht. [[ggvoll 1]] Als förmlicher Bundesstaat bestand Deutschland erstmals im Kaiserreich von 1871. Die Weimarer Republik demokratisierte ihn, die Nationalsozialisten beseitigten ihn zugunsten eines Einheitsstaates, und 1949 wurde das Bundesstaatsprinzip im Grundgesetz verankert. [[bpbbs 1]] Die **Ewigkeitsklausel** schützt es besonders [[bpbbs 1]]: Die Gliederung des Bundes in Länder darf auch durch eine Verfassungsänderung nicht abgeschafft werden. [[ggvoll 1]]
 
@@ -108,7 +108,7 @@ Die Vorstellungen davon, wie die Erde aussieht, gehen weit auseinander: In einer
 
 Als Flüsse gelten vielen nur große, gewundene Gewässer, die eher auf dem Land fließen; kleine Bäche oder verbaute und verschmutzte Flüsse werden nicht dazugezählt. Als Ursache des Fließens nennen die meisten den Wind, nur wenige das Gefälle, und einige glauben, Flüsse fließen vom Meer ins Land (Studie in England, 31 Kinder der Klasse 5). [[schubert18 149–150]] Die meisten solchen Studien sind älter, und nur wenige stammen aus dem deutschsprachigen Raum. [[schubert18 153]]
 
-Europa zeichnen Kinder sehr verschieden: In einer Studie aus Schleswig-Holstein (240 Kinder, Klasse 3) war Europa am häufigsten eine Insel im Meer (32 %), bei 23 % ein in Staaten gegliedertes Ganzes. Deutschland nannten die Kinder am häufigsten, Nachbarländer wie Österreich, Polen, die Schweiz oder die Niederlande deutlich seltener. [[adaerde18 223]] Lage und Entfernungen fielen ihnen schwer, wurden nach dem Unterricht aber deutlich besser; vor allem half es, solche Aufgaben mehrmals zu lösen. [[adaerde18 224–225]]
+Europa zeichnen Kinder sehr verschieden: In einer Studie aus Schleswig-Holstein (240 Kinder, Klasse 3) war Europa am häufigsten eine Insel im Meer (32 %), bei 23 % ein in Staaten gegliedertes Ganzes. Deutschland nannten die Kinder am häufigsten, Nachbarländer wie Österreich, Polen, die Schweiz oder die Niederlande deutlich seltener. [[adaerde18 223]] Lage und Entfernungen fielen ihnen schwer, die Aufgaben zur Lage wurden nach dem Unterricht aber deutlich besser gelöst; vor allem half es, solche Aufgaben mehrmals zu lösen. [[adaerde18 224–225]]
 
 Vom eigenen Land haben Kinder oft einzelne Inseln im Kopf: Orte, an denen Verwandte wohnen oder an denen sie im Urlaub waren. Diese Orte sind untereinander noch wenig verbunden (Studie aus der Schweiz, Klassen 4 und 6). [[adaerde18 224]]
 
