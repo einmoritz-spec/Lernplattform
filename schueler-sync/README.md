@@ -30,6 +30,7 @@ Trennen (Schüler), Gerät entfernen oder Schüler löschen (Lehrkraft) löscht 
 node --no-warnings schueler/test/server_test.mjs
 node schueler/test/auswertung_test.mjs
 node --no-warnings schueler/test/ablauf_test.cjs [Bilderordner]
+node --no-warnings schueler/test/fremd_test.cjs
 node --no-warnings schueler/test/mathe_test.cjs [Bilderordner]
 ```
 
