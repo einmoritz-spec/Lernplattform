@@ -515,12 +515,16 @@
    },
    "bs": [
     {
-     "typ": "bild",
-     "anw": "Male.",
      "src": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 294' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><path d='M26 14h84v10l10 14v212q0 8-8 8h-88q-8 0-8-8V38l10-14Z' stroke-width='3'/><path d='M26 24h84'/><path d='M186 14h84v10l10 14v212q0 8-8 8h-88q-8 0-8-8V38l10-14Z' stroke-width='3'/><path d='M186 24h84'/><g stroke='none' fill='black' font-family='sans-serif' font-size='16' text-anchor='middle'><text x='68' y='286'>Heute</text><text x='228' y='286'>Bald</text></g></svg>",
      "ratio": 0.98,
      "breite": 100,
-     "align": "mitte"
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "bmm": 0,
+     "loesung": "",
+     "typ": "bild",
+     "anw": "Male."
     }
    ]
   }

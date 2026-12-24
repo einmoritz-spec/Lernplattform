@@ -517,14 +517,16 @@
    },
    "bs": [
     {
-     "typ": "rechendreieck",
      "anw": "Rechne außen. Oben links ist der Anfang. Danach liegt in einem Feld 1 mehr. Kreise die Außenzahlen ein, die größer werden.",
      "aufbau": "zufall",
      "max": 20,
      "n": 4,
      "modus": "innen",
+     "feld": "oben",
+     "schritt": "1",
      "frage": false,
      "fz": 2,
+     "typ": "rechendreieck",
      "items": [
       [
        4,
@@ -549,20 +551,20 @@
      ]
     },
     {
-     "typ": "aufgabe",
      "anw": "Lege in ein Feld 1 dazu. Wie viele Außenzahlen werden größer? Schreibe einen Satz.",
      "loesung": "Zwei Außenzahlen werden um 1 größer, eine bleibt gleich, weil jedes Feld zu zwei Seiten gehört.",
      "niveau": 0,
      "z": 1,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Für Schnelle: Lege in jedem Feld 1 mehr als am Anfang. Wie heißen die Außenzahlen jetzt?",
      "loesung": "9, 10 und 11: Jede ist um 2 größer.",
      "niveau": 3,
      "z": 1,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   }

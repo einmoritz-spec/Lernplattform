@@ -715,14 +715,15 @@
      "zl": 5,
      "sp": 6,
      "kopf": true,
-     "kopfSp": true,
      "zh": 11,
      "kh": 11,
      "align": "mitte",
      "breiten": "eigen",
      "spB": "30,21,31,35,22,0",
+     "ganz": false,
      "linien": "alle",
      "farbe": "grau",
+     "kopfSp": true,
      "typ": "tabelle"
     },
     {

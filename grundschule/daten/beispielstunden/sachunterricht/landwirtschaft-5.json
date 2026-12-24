@@ -631,15 +631,14 @@
    },
    "bs": [
     {
-     "typ": "aufgabe",
      "anw": "Lies zu jedem Problem die beiden Karten. Schreibe in Stichwörtern, was gut und was schwierig ist.",
      "loesung": "",
      "niveau": 1,
      "z": 0,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Problem",
@@ -687,22 +686,23 @@
      "spB": "32, 37, 37, 37, 37",
      "ganz": false,
      "linien": "alle",
-     "farbe": "grau"
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "kasten",
      "titel": "Wörter, die helfen",
+     "text": "schnell, langsam, viel Arbeit, wenig Arbeit, viel Ernte, wenig Ernte, teuer, Wasser, Käfer, Mist, viele Tiere",
      "stil": "tipp",
      "align": "links",
-     "text": "schnell, langsam, viel Arbeit, wenig Arbeit, viel Ernte, wenig Ernte, teuer, Wasser, Käfer, Mist, viele Tiere"
+     "typ": "kasten"
     },
     {
-     "typ": "aufgabe",
      "anw": "Was ist bei einem Hof gut? Welchen Preis hat das? Schreibe einen Satz mit „dafür“.",
      "loesung": "Zum Beispiel: Hof Birke schont Wasser und Käfer, dafür hat er mehr Arbeit und oft weniger Ernte.",
      "niveau": 2,
      "z": 3,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   },
@@ -717,34 +717,33 @@
    },
    "bs": [
     {
-     "typ": "aufgabe",
      "anw": "100 Kästchen sind alle Felder und Wiesen der Bauernhöfe in Deutschland. 2025 waren etwa 11 davon Bio. Male 11 Kästchen grün. Bis 2030 sollen es 30 sein. Wie viele fehlen noch?",
      "loesung": "Es fehlen noch 19 Kästchen.",
      "niveau": 1,
      "z": 1,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "bild",
      "src": "data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 700' width='700' height='700' font-family='sans-serif'%3E%3Crect width='700' height='700' fill='white'/%3E%3Cpath d='M0 0 V700 M0 0 H700' stroke='black' stroke-width='4'/%3E%3Cpath d='M70 0 V700 M0 70 H700' stroke='black' stroke-width='2'/%3E%3Cpath d='M140 0 V700 M0 140 H700' stroke='black' stroke-width='2'/%3E%3Cpath d='M210 0 V700 M0 210 H700' stroke='black' stroke-width='2'/%3E%3Cpath d='M280 0 V700 M0 280 H700' stroke='black' stroke-width='2'/%3E%3Cpath d='M350 0 V700 M0 350 H700' stroke='black' stroke-width='2'/%3E%3Cpath d='M420 0 V700 M0 420 H700' stroke='black' stroke-width='2'/%3E%3Cpath d='M490 0 V700 M0 490 H700' stroke='black' stroke-width='2'/%3E%3Cpath d='M560 0 V700 M0 560 H700' stroke='black' stroke-width='2'/%3E%3Cpath d='M630 0 V700 M0 630 H700' stroke='black' stroke-width='2'/%3E%3Cpath d='M700 0 V700 M0 700 H700' stroke='black' stroke-width='4'/%3E%3C/svg%3E",
-     "ratio": 1.0,
+     "ratio": 1,
      "breite": 34,
      "align": "mitte",
      "rahmen": false,
      "unter": "",
      "bmm": 0,
-     "loesung": ""
+     "loesung": "",
+     "typ": "bild"
     },
     {
-     "typ": "aufgabe",
      "anw": "Dein Urteil: Wie soll unser Beispielacker bewirtschaftet werden? Schreibe: „Ich würde …, weil …, aber …“",
      "loesung": "Zum Beispiel: Ich würde wie Hof Birke arbeiten, weil Wasser und Käfer geschont werden, aber man erntet oft weniger.",
      "niveau": 2,
      "z": 4,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Hof",
@@ -775,15 +774,16 @@
      "spB": "",
      "ganz": false,
      "linien": "alle",
-     "farbe": "grau"
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "aufgabe",
      "anw": "Die Tabelle ist ausgedacht. Rechne in der Tabelle die Wolken je Sack aus. Prüfe dann: „Bio ist immer besser für das Klima.“",
      "loesung": "Je Sack gleich viel: 1. Je Feld hat Birke weniger, je Sack nicht. Der Satz stimmt so nicht.",
      "niveau": 3,
      "z": 2,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   }

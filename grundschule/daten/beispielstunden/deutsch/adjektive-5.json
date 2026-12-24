@@ -610,21 +610,21 @@
    },
    "bs": [
     {
-     "typ": "kasten",
      "titel": "So prüfst du ein Wort",
      "text": "Sprich: ein **…es** Kind, ein **…es** Ding oder ein **…er** Tag.\nZum Beispiel: ein mutig**es** Kind, ein windig**er** Tag. Passt einer der Sätze?",
-     "stil": "tipp"
+     "stil": "tipp",
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "aufgabe",
      "anw": "Baue Adjektive mit deinen Karten. Trage jedes Wort, das es gibt, in die Tabelle ein.",
      "loesung": "z. B. mutig, mutlos, windig",
      "niveau": 0,
      "z": 0,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Wort",
@@ -673,26 +673,30 @@
      "sp": 4,
      "kopf": true,
      "zh": 11,
+     "kh": 0,
+     "align": "links",
      "breiten": "eigen",
      "spB": "34,24,48,0",
+     "ganz": false,
      "linien": "alle",
-     "farbe": "grau"
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "aufgabe",
      "anw": "Setze un- vor deine Adjektive. Schreibe zwei auf, die es gibt.",
      "loesung": "z. B. unfreundlich",
      "niveau": 0,
      "z": 2,
-     "lin": "3"
+     "lin": "3",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Erfinde ein Adjektiv, das es noch nicht gibt. Erkläre, was es bedeutet.",
      "loesung": "z. B. schlafsam: schläft gern",
      "niveau": 0,
      "z": 2,
-     "lin": "3"
+     "lin": "3",
+     "typ": "aufgabe"
     }
    ]
   }

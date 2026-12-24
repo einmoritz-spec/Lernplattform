@@ -17,14 +17,13 @@
    },
    "bs": [
     {
-     "typ": "text",
      "text": "Fair testen: gleich breite Streifen, gleiche Wassertiefe, genau 1 Minute.",
      "align": "links",
      "gr": "normal",
-     "zeilenNr": false
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Papier",
@@ -60,38 +59,40 @@
      "zl": 5,
      "sp": 4,
      "kopf": true,
-     "kopfSp": true,
      "zh": 22,
      "kh": 12,
      "align": "links",
      "breiten": "eigen",
      "spB": "58, 32, 0, 0",
+     "ganz": false,
      "linien": "alle",
-     "farbe": "grau"
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": true
     },
     {
-     "typ": "aufgabe",
      "anw": "Du willst Saft aufwischen. Welches Papier nimmst du? Warum?",
      "loesung": "Küchenpapier, weil es viel Wasser aufsaugt.",
      "niveau": 1,
      "z": 1,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Du schreibst einen Brief mit Füller. Welches Papier passt? Warum?",
      "loesung": "Kopierpapier, weil die Tinte nicht so stark verläuft.",
      "niveau": 2,
      "z": 1,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Für eine Laterne soll Licht durchscheinen. Welches Papier passt? Ist es auch saugfähig?",
      "loesung": "Zum Beispiel Transparentpapier. Es lässt viel Licht durch und saugt nur wenig.",
      "niveau": 3,
      "z": 2,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   }

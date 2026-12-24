@@ -760,15 +760,14 @@
    },
    "bs": [
     {
-     "typ": "aufgabe",
      "anw": "Vor dem Bauen: Tragt eure Stufen ein und schreibt, warum sie dort stehen. Danach: Was holt jede Stufe raus, was bleibt im Wasser?",
      "loesung": "",
      "niveau": 2,
      "z": 0,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Stufe",
@@ -811,23 +810,24 @@
      "spB": "",
      "ganz": false,
      "linien": "alle",
-     "farbe": "grau"
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "aufgabe",
      "anw": "Was schafft eure Anlage, was nicht? Wie macht es die echte Kläranlage?",
      "loesung": "Grobes und Trübes bleibt zurück, Farbe und Salz nicht. Die echte Anlage nutzt auch Bakterien und Mittel gegen Phosphor. Arzneimittelreste schaffen viele nicht.",
      "niveau": 2,
      "z": 4,
-     "lin": "4"
+     "lin": "4",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Warum sagt man: Wasser wird nicht verbraucht, sondern gebraucht?",
      "loesung": "Gereinigtes Abwasser fließt in den Fluss und kann über Boden und Wasserwerk wieder Trinkwasser werden.",
      "niveau": 3,
      "z": 3,
-     "lin": "4"
+     "lin": "4",
+     "typ": "aufgabe"
     }
    ]
   }

@@ -615,14 +615,13 @@
    },
    "bs": [
     {
-     "typ": "kasten",
      "titel": "Unsere Zählregeln",
      "text": "Eine Armlänge Abstand. Nichts anfassen. Still sein.\nEin Tier kommt in das Fenster und landet: ein Strich.\nBleibt es im Fenster, kommt kein neuer Strich dazu.",
      "stil": "tipp",
-     "align": "links"
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Unsere Blume",
@@ -644,19 +643,21 @@
      "kh": 8,
      "align": "links",
      "breiten": "gleich",
+     "spB": "",
+     "ganz": false,
      "linien": "alle",
-     "farbe": "grau"
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "aufgabe",
      "anw": "Zähle nur deine Tiere. Trage danach die Zahlen der anderen ein.",
      "loesung": "",
      "niveau": 0,
      "z": 0,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Tier",
@@ -697,19 +698,20 @@
      "align": "links",
      "breiten": "eigen",
      "spB": "48,0,26",
+     "ganz": false,
      "linien": "alle",
-     "farbe": "grau"
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "aufgabe",
      "anw": "Male die Säulen. Ein Kästchen nach oben ist ein Besuch.",
      "loesung": "Die Säulen sind so hoch wie die Zahlen in der Tabelle. Hier ein Beispiel.",
      "niveau": 0,
      "z": 0,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "bild",
      "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCA3MjAgNDcwJyBmb250LWZhbWlseT0nc2Fucy1zZXJpZicgZm9udC1zaXplPScxOSc+PHBhdGggZD0nTTcwIDQwMGg2NDBNNzAgMzgwaDY0ME03MCAzNjBoNjQwTTcwIDM0MGg2NDBNNzAgMzIwaDY0ME03MCAzMDBoNjQwTTcwIDI4MGg2NDBNNzAgMjYwaDY0ME03MCAyNDBoNjQwTTcwIDIyMGg2NDBNNzAgMjAwaDY0ME03MCAxODBoNjQwTTcwIDE2MGg2NDBNNzAgMTQwaDY0ME03MCAxMjBoNjQwTTcwIDEwMGg2NDBNNzAgODBoNjQwTTcwIDYwaDY0ME03MCA0MGg2NDBNNzAgMjBoNjQwTTkwIDQyMFYyME0xMTAgNDIwVjIwTTEzMCA0MjBWMjBNMTUwIDQyMFYyME0xNzAgNDIwVjIwTTE5MCA0MjBWMjBNMjEwIDQyMFYyME0yMzAgNDIwVjIwTTI1MCA0MjBWMjBNMjcwIDQyMFYyME0yOTAgNDIwVjIwTTMxMCA0MjBWMjBNMzMwIDQyMFYyME0zNTAgNDIwVjIwTTM3MCA0MjBWMjBNMzkwIDQyMFYyME00MTAgNDIwVjIwTTQzMCA0MjBWMjBNNDUwIDQyMFYyME00NzAgNDIwVjIwTTQ5MCA0MjBWMjBNNTEwIDQyMFYyME01MzAgNDIwVjIwTTU1MCA0MjBWMjBNNTcwIDQyMFYyME01OTAgNDIwVjIwTTYxMCA0MjBWMjBNNjMwIDQyMFYyME02NTAgNDIwVjIwTTY3MCA0MjBWMjBNNjkwIDQyMFYyME03MTAgNDIwVjIwJyBzdHJva2U9JyNiYmInIGZpbGw9J25vbmUnLz48cGF0aCBkPSdNNzAgMzIwaDY0ME03MCAyMjBoNjQwTTcwIDEyMGg2NDBNNzAgMjBoNjQwJyBzdHJva2U9JyM2NjYnIGZpbGw9J25vbmUnLz48dGV4dCB4PSc2MCcgeT0nNDI2JyB0ZXh0LWFuY2hvcj0nZW5kJz4wPC90ZXh0Pjx0ZXh0IHg9JzYwJyB5PSczMjYnIHRleHQtYW5jaG9yPSdlbmQnPjU8L3RleHQ+PHRleHQgeD0nNjAnIHk9JzIyNicgdGV4dC1hbmNob3I9J2VuZCc+MTA8L3RleHQ+PHRleHQgeD0nNjAnIHk9JzEyNicgdGV4dC1hbmNob3I9J2VuZCc+MTU8L3RleHQ+PHRleHQgeD0nNjAnIHk9JzI2JyB0ZXh0LWFuY2hvcj0nZW5kJz4yMDwvdGV4dD48cGF0aCBkPSdNNzAgMTJWNDIwSDcxMicgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPScyLjUnIGZpbGw9J25vbmUnLz48dGV4dCB4PScxNTAnIHk9JzQ1MCcgdGV4dC1hbmNob3I9J21pZGRsZSc+QmllbmVuPC90ZXh0Pjx0ZXh0IHg9JzMxMCcgeT0nNDUwJyB0ZXh0LWFuY2hvcj0nbWlkZGxlJz5IdW1tZWxuPC90ZXh0Pjx0ZXh0IHg9JzQ3MCcgeT0nNDUwJyB0ZXh0LWFuY2hvcj0nbWlkZGxlJz5TY2h3ZWJmbGllZ2VuPC90ZXh0Pjx0ZXh0IHg9JzYzMCcgeT0nNDUwJyB0ZXh0LWFuY2hvcj0nbWlkZGxlJz5hbmRlcmUgVGllcmU8L3RleHQ+PHRleHQgeD0nMjAnIHk9JzIyNScgdHJhbnNmb3JtPSdyb3RhdGUoLTkwIDIwIDIyNSknIHRleHQtYW5jaG9yPSdtaWRkbGUnPkJlc3VjaGU8L3RleHQ+PC9zdmc+",
      "ratio": 0.6527777777777778,
      "breite": 100,
@@ -718,6 +720,7 @@
      "unter": "",
      "bmm": 0,
      "loesung": "",
+     "typ": "bild",
      "bilder": [
       {
        "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCA3MjAgNDcwJyBmb250LWZhbWlseT0nc2Fucy1zZXJpZicgZm9udC1zaXplPScxOSc+PHBhdGggZD0nTTcwIDQwMGg2NDBNNzAgMzgwaDY0ME03MCAzNjBoNjQwTTcwIDM0MGg2NDBNNzAgMzIwaDY0ME03MCAzMDBoNjQwTTcwIDI4MGg2NDBNNzAgMjYwaDY0ME03MCAyNDBoNjQwTTcwIDIyMGg2NDBNNzAgMjAwaDY0ME03MCAxODBoNjQwTTcwIDE2MGg2NDBNNzAgMTQwaDY0ME03MCAxMjBoNjQwTTcwIDEwMGg2NDBNNzAgODBoNjQwTTcwIDYwaDY0ME03MCA0MGg2NDBNNzAgMjBoNjQwTTkwIDQyMFYyME0xMTAgNDIwVjIwTTEzMCA0MjBWMjBNMTUwIDQyMFYyME0xNzAgNDIwVjIwTTE5MCA0MjBWMjBNMjEwIDQyMFYyME0yMzAgNDIwVjIwTTI1MCA0MjBWMjBNMjcwIDQyMFYyME0yOTAgNDIwVjIwTTMxMCA0MjBWMjBNMzMwIDQyMFYyME0zNTAgNDIwVjIwTTM3MCA0MjBWMjBNMzkwIDQyMFYyME00MTAgNDIwVjIwTTQzMCA0MjBWMjBNNDUwIDQyMFYyME00NzAgNDIwVjIwTTQ5MCA0MjBWMjBNNTEwIDQyMFYyME01MzAgNDIwVjIwTTU1MCA0MjBWMjBNNTcwIDQyMFYyME01OTAgNDIwVjIwTTYxMCA0MjBWMjBNNjMwIDQyMFYyME02NTAgNDIwVjIwTTY3MCA0MjBWMjBNNjkwIDQyMFYyME03MTAgNDIwVjIwJyBzdHJva2U9JyNiYmInIGZpbGw9J25vbmUnLz48cGF0aCBkPSdNNzAgMzIwaDY0ME03MCAyMjBoNjQwTTcwIDEyMGg2NDBNNzAgMjBoNjQwJyBzdHJva2U9JyM2NjYnIGZpbGw9J25vbmUnLz48dGV4dCB4PSc2MCcgeT0nNDI2JyB0ZXh0LWFuY2hvcj0nZW5kJz4wPC90ZXh0Pjx0ZXh0IHg9JzYwJyB5PSczMjYnIHRleHQtYW5jaG9yPSdlbmQnPjU8L3RleHQ+PHRleHQgeD0nNjAnIHk9JzIyNicgdGV4dC1hbmNob3I9J2VuZCc+MTA8L3RleHQ+PHRleHQgeD0nNjAnIHk9JzEyNicgdGV4dC1hbmNob3I9J2VuZCc+MTU8L3RleHQ+PHRleHQgeD0nNjAnIHk9JzI2JyB0ZXh0LWFuY2hvcj0nZW5kJz4yMDwvdGV4dD48cGF0aCBkPSdNNzAgMTJWNDIwSDcxMicgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPScyLjUnIGZpbGw9J25vbmUnLz48dGV4dCB4PScxNTAnIHk9JzQ1MCcgdGV4dC1hbmNob3I9J21pZGRsZSc+QmllbmVuPC90ZXh0PjxyZWN0IHg9JzEzMCcgeT0nMjQwJyB3aWR0aD0nNDAnIGhlaWdodD0nMTgwJyBmaWxsPScjOTk5JyBzdHJva2U9J2JsYWNrJy8+PHRleHQgeD0nMTUwJyB5PScyMzQnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9JyNjMDAnPjk8L3RleHQ+PHRleHQgeD0nMzEwJyB5PSc0NTAnIHRleHQtYW5jaG9yPSdtaWRkbGUnPkh1bW1lbG48L3RleHQ+PHJlY3QgeD0nMjkwJyB5PSczMjAnIHdpZHRoPSc0MCcgaGVpZ2h0PScxMDAnIGZpbGw9JyM5OTknIHN0cm9rZT0nYmxhY2snLz48dGV4dCB4PSczMTAnIHk9JzMxNCcgdGV4dC1hbmNob3I9J21pZGRsZScgZmlsbD0nI2MwMCc+NTwvdGV4dD48dGV4dCB4PSc0NzAnIHk9JzQ1MCcgdGV4dC1hbmNob3I9J21pZGRsZSc+U2Nod2ViZmxpZWdlbjwvdGV4dD48cmVjdCB4PSc0NTAnIHk9JzM2MCcgd2lkdGg9JzQwJyBoZWlnaHQ9JzYwJyBmaWxsPScjOTk5JyBzdHJva2U9J2JsYWNrJy8+PHRleHQgeD0nNDcwJyB5PSczNTQnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9JyNjMDAnPjM8L3RleHQ+PHRleHQgeD0nNjMwJyB5PSc0NTAnIHRleHQtYW5jaG9yPSdtaWRkbGUnPmFuZGVyZSBUaWVyZTwvdGV4dD48cmVjdCB4PSc2MTAnIHk9JzM4MCcgd2lkdGg9JzQwJyBoZWlnaHQ9JzQwJyBmaWxsPScjOTk5JyBzdHJva2U9J2JsYWNrJy8+PHRleHQgeD0nNjMwJyB5PSczNzQnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZpbGw9JyNjMDAnPjI8L3RleHQ+PHRleHQgeD0nMjAnIHk9JzIyNScgdHJhbnNmb3JtPSdyb3RhdGUoLTkwIDIwIDIyNSknIHRleHQtYW5jaG9yPSdtaWRkbGUnPkJlc3VjaGU8L3RleHQ+PC9zdmc+",
@@ -726,20 +729,20 @@
      ]
     },
     {
-     "typ": "aufgabe",
      "anw": "Darf Pia sagen, dass Ringelblumen kaum ein Tier mag? Nenne zwei Gründe.",
      "loesung": "Nein. Pia hat nur 3 Minuten gezählt, Ole 10 Minuten. Bei Pia war es 8 Uhr und hat geregnet, bei Ole 11 Uhr und sonnig.",
      "niveau": 0,
      "z": 3,
-     "lin": "3"
+     "lin": "3",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Und deine Zählung? Schreibe: Sicher ist … Unsicher ist …",
      "loesung": "Sicher ist: In unserem Fenster kamen in 10 Minuten 9 Bienen. Unsicher ist: ob das morgen oder an einem anderen Fenster auch so ist.",
      "niveau": 0,
      "z": 3,
-     "lin": "3"
+     "lin": "3",
+     "typ": "aufgabe"
     }
    ]
   }

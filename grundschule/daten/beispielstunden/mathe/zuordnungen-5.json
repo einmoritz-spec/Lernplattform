@@ -642,7 +642,6 @@
    },
    "bs": [
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "A: Brötchen",
@@ -660,7 +659,6 @@
      "zl": 2,
      "sp": 4,
      "kopf": true,
-     "kopfSp": true,
      "zh": 11,
      "kh": 0,
      "align": "mitte",
@@ -668,18 +666,19 @@
      "spB": "",
      "ganz": true,
      "linien": "alle",
-     "farbe": "grau"
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": true
     },
     {
-     "typ": "aufgabe",
      "anw": "Station A: Was gehört zum Doppelten? Schreibe mit den Zahlen aus deiner Tabelle.",
      "loesung": "Doppelt so viele Brötchen kosten doppelt so viel, zum Beispiel 2 Brötchen 80 ct, 4 Brötchen 160 ct.",
      "niveau": 0,
      "z": 1,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "B: Stunden Leihrad",
@@ -697,7 +696,6 @@
      "zl": 2,
      "sp": 4,
      "kopf": true,
-     "kopfSp": true,
      "zh": 11,
      "kh": 0,
      "align": "mitte",
@@ -705,18 +703,19 @@
      "spB": "",
      "ganz": true,
      "linien": "alle",
-     "farbe": "grau"
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": true
     },
     {
-     "typ": "aufgabe",
      "anw": "Station B: Was gehört zum Doppelten? Schreibe mit den Zahlen aus deiner Tabelle.",
      "loesung": "Doppelt so viele Stunden kosten nicht doppelt so viel: 1 Stunde 5 €, 2 Stunden 7 €.",
      "niveau": 0,
      "z": 1,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "C: Kinder",
@@ -734,7 +733,6 @@
      "zl": 2,
      "sp": 4,
      "kopf": true,
-     "kopfSp": true,
      "zh": 11,
      "kh": 0,
      "align": "mitte",
@@ -742,18 +740,19 @@
      "spB": "",
      "ganz": true,
      "linien": "alle",
-     "farbe": "grau"
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": true
     },
     {
-     "typ": "aufgabe",
      "anw": "Station C: Was gehört zum Doppelten? Schreibe mit den Zahlen aus deiner Tabelle.",
      "loesung": "Doppelt so viele Kinder bekommen halb so viel: 1 Kind 24, 2 Kinder 12.",
      "niveau": 0,
      "z": 1,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "D: Mias Alter",
@@ -771,7 +770,6 @@
      "zl": 2,
      "sp": 4,
      "kopf": true,
-     "kopfSp": true,
      "zh": 11,
      "kh": 0,
      "align": "mitte",
@@ -779,15 +777,17 @@
      "spB": "",
      "ganz": true,
      "linien": "alle",
-     "farbe": "grau"
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": true
     },
     {
-     "typ": "aufgabe",
      "anw": "Station D: Was gehört zum Doppelten? Schreibe mit den Zahlen aus deiner Tabelle.",
      "loesung": "Doppelt so alt heißt nicht doppelt so groß: mit 4 Jahren 104 cm, mit 8 Jahren 128 cm.",
      "niveau": 0,
      "z": 1,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   },
@@ -802,7 +802,6 @@
    },
    "bs": [
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Stunden",
@@ -838,7 +837,6 @@
      "zl": 5,
      "sp": 4,
      "kopf": true,
-     "kopfSp": true,
      "zh": 11,
      "kh": 0,
      "align": "mitte",
@@ -846,31 +844,33 @@
      "spB": "",
      "ganz": true,
      "linien": "alle",
-     "farbe": "grau"
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": true
     },
     {
-     "typ": "aufgabe",
      "anw": "Fülle die Tabelle aus. Was fällt dir beim Unterschied auf?",
      "loesung": "Preis: 5, 7, 11. Mal 2: 10, 14, 22. Für doppelt so viele Stunden: 7, 11, 19. Unterschied: immer 3 €.",
      "niveau": 2,
      "z": 1,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Warum kosten 2 Stunden nicht doppelt so viel wie 1 Stunde? Schreibe mit den 3 € vom Start.",
      "loesung": "Der Start mit 3 € wird nur einmal bezahlt. Zweimal 1 Stunde wären 10 €, das sind 3 € mehr als 7 €.",
      "niveau": 2,
      "z": 3,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Erfinde drei Beispiele. Zum ersten gehört beim Doppelten das Doppelte, zum zweiten die Hälfte, zum dritten etwas anderes.",
      "loesung": "Zum Beispiel: 1 Eis 2 €, 2 Eis 4 €. 30 Bonbons für 3 oder 6 Kinder: 10 oder 5. Ein Kuchen braucht 40 Minuten im Ofen, zwei Kuchen nebeneinander auch.",
      "niveau": 3,
      "z": 6,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   }

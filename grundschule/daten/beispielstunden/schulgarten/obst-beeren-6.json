@@ -691,11 +691,15 @@
      "zl": 3,
      "sp": 12,
      "kopf": true,
-     "kopfSp": true,
      "zh": 10,
      "kh": 7,
+     "align": "links",
      "breiten": "eigen",
      "spB": "32,0,0,0,0,0,0,0,0,0,0,0",
+     "ganz": false,
+     "linien": "alle",
+     "farbe": "grau",
+     "kopfSp": true,
      "typ": "tabelle"
     },
     {
@@ -716,19 +720,21 @@
     },
     {
      "anw": "Zeichne einen Trieb, der nächstes Jahr bei deiner Roten Johannisbeere bleiben darf.",
-     "sym": [
-      "malen"
-     ],
      "loesung": "",
      "niveau": 0,
      "z": 0,
      "lin": "",
+     "sym": [
+      "malen"
+     ],
      "typ": "aufgabe"
     },
     {
      "n": 1,
      "h": 35,
+     "fb": 0,
      "rahmen": "voll",
+     "grund": "",
      "titel": "",
      "z": 0,
      "lin": "3",

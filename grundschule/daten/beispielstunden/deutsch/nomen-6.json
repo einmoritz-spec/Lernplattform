@@ -651,15 +651,14 @@
    },
    "bs": [
     {
-     "typ": "aufgabe",
      "anw": "Schreibe die Mehrzahl. Unterstreiche, was sich ändert.",
      "loesung": "",
      "niveau": 0,
      "z": 0,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Einzahl",
@@ -686,18 +685,22 @@
      "sp": 2,
      "kopf": true,
      "zh": 15,
+     "kh": 0,
+     "align": "links",
      "breiten": "gleich",
      "spB": "",
+     "ganz": false,
      "linien": "alle",
-     "farbe": "grau"
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "aufgabe",
      "anw": "Schreibe die Mehrzahl von Kaktus und Pizza.",
      "loesung": "die Kakteen, die Pizzen",
      "niveau": 3,
      "z": 2,
-     "lin": "2"
+     "lin": "2",
+     "typ": "aufgabe"
     }
    ]
   }

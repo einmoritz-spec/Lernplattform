@@ -498,14 +498,14 @@
    },
    "bs": [
     {
-     "typ": "aufgabe",
      "anw": "Schreibe die Vergangenheit auf. Schreibe dann die Gruppe als Zahl dazu.\n1 = nur -te · 2 = der Selbstlaut wechselt · 3 = beides",
-     "z": 0,
+     "loesung": "",
      "niveau": 1,
-     "loesung": ""
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Grundform",
@@ -558,26 +558,29 @@
      "kopf": true,
      "zh": 11,
      "kh": 0,
+     "align": "links",
      "breiten": "eigen",
      "spB": "45, 0, 30",
+     "ganz": false,
      "linien": "alle",
-     "farbe": "grau"
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "aufgabe",
      "anw": "Suche zwei Verben, die so tanzen wie **singen, sang**. Schreibe beide Formen auf.",
-     "z": 2,
+     "loesung": "Zum Beispiel: finden, fand · trinken, trank · springen, sprang",
      "niveau": 2,
+     "z": 2,
      "lin": "3",
-     "loesung": "Zum Beispiel: finden, fand · trinken, trank · springen, sprang"
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Erfinde ein Verb, das so tanzt wie **singen**. Würden es andere auch so sagen? Begründe.",
-     "z": 3,
+     "loesung": "Zum Beispiel: flingen, ich flang. Viele würden trotzdem „flingte“ sagen, weil neue Verben meist die Regel nehmen.",
      "niveau": 3,
+     "z": 3,
      "lin": "3",
-     "loesung": "Zum Beispiel: flingen, ich flang. Viele würden trotzdem „flingte“ sagen, weil neue Verben meist die Regel nehmen."
+     "typ": "aufgabe"
     }
    ]
   }

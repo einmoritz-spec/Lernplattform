@@ -792,14 +792,14 @@
    },
    "bs": [
     {
-     "typ": "aufgabe",
      "anw": "Schreibt eure Szene: 8 bis 12 Zeilen. Kein Erzähler! Was man tut oder wie man spricht, steht in Klammern.",
      "loesung": "Zum Beispiel: Nele (wühlt in der Tasche): „Wo ist es nur?“",
+     "niveau": 0,
      "z": 0,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Nr.",
@@ -870,19 +870,23 @@
      "zl": 13,
      "sp": 3,
      "kopf": true,
+     "zh": 14,
+     "kh": 0,
      "align": "links",
      "breiten": "eigen",
-     "farbe": "grau",
-     "linien": "alle",
      "spB": "14,34,0",
-     "zh": 14
+     "ganz": false,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "aufgabe",
      "anw": "Welche Dinge braucht ihr?",
      "loesung": "Zum Beispiel: Stuhl und Schultasche.",
+     "niveau": 0,
      "z": 1,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   },
@@ -897,14 +901,14 @@
    },
    "bs": [
     {
-     "typ": "aufgabe",
      "anw": "Ergänzt die Lücken. Nele sagt nie, dass sie Angst hat. In die Klammern kommt, wie man spricht oder was man tut.",
      "loesung": "Zum Beispiel: 2 Nele (schluckt): „Ich komme gleich.“ 3 Jonas (leise) 4 „Nichts, alles gut.“ 5 „Wo ist denn dein Plakat?“ 7 Jonas (lächelt): „Wir fragen, ob du es an die Tafel malen darfst.“ 8 „Gut, ich versuche es.“",
+     "niveau": 0,
      "z": 0,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Nr.",
@@ -946,12 +950,15 @@
      "zl": 9,
      "sp": 2,
      "kopf": true,
+     "zh": 20,
+     "kh": 0,
      "align": "links",
      "breiten": "eigen",
-     "farbe": "grau",
-     "linien": "alle",
      "spB": "14,0",
-     "zh": 20
+     "ganz": false,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     }
    ]
   }

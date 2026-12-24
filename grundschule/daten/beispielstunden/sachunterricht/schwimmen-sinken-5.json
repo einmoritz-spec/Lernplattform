@@ -561,13 +561,15 @@
      "zl": 4,
      "sp": 3,
      "kopf": true,
-     "kopfSp": true,
      "zh": 9,
+     "kh": 0,
      "align": "links",
      "breiten": "eigen",
      "spB": "0,45,55",
+     "ganz": false,
      "linien": "alle",
      "farbe": "grau",
+     "kopfSp": true,
      "typ": "tabelle"
     },
     {
@@ -604,13 +606,15 @@
      "zl": 4,
      "sp": 3,
      "kopf": true,
-     "kopfSp": true,
      "zh": 9,
+     "kh": 0,
      "align": "links",
      "breiten": "eigen",
      "spB": "0,45,55",
+     "ganz": false,
      "linien": "alle",
      "farbe": "grau",
+     "kopfSp": true,
      "typ": "tabelle"
     },
     {

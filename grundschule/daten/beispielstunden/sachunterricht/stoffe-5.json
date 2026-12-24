@@ -503,22 +503,21 @@
    },
    "bs": [
     {
-     "typ": "text",
      "text": "Löst sich heißt: Das Wasser ist klar. Unten liegt nichts.",
      "align": "links",
      "gr": "normal",
-     "zeilenNr": false
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "aufgabe",
      "anw": "Tippe zuerst. Rühre. Schau genau und kreuze an.",
      "loesung": "Salz und Zucker: klar, ja. Sand: klar, unten liegt etwas, nein. Mehl: trüb, unten liegt etwas, nein.",
      "niveau": 1,
      "z": 0,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Stoff",
@@ -561,30 +560,31 @@
      "spB": "24, 48, 0, 44",
      "ganz": false,
      "linien": "alle",
-     "farbe": "grau"
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "aufgabe",
      "anw": "Die Waage: Schreibe die Zahlen auf.",
      "loesung": "Zum Beispiel 62 g und 62 g. Die Zahl bleibt gleich.",
      "niveau": 2,
      "z": 0,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "text",
      "text": "vor dem Rühren: ________ g          nach dem Rühren: ________ g",
      "align": "links",
      "gr": "normal",
-     "zeilenNr": false
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "aufgabe",
      "anw": "Wo ist das Salz? Woher weißt du das?",
      "loesung": "Noch im Wasser. Die Waage zeigt gleich viel.",
      "niveau": 3,
      "z": 2,
-     "lin": "2"
+     "lin": "2",
+     "typ": "aufgabe"
     }
    ]
   }

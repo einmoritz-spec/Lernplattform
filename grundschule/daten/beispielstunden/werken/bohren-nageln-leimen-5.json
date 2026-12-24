@@ -590,20 +590,22 @@
    },
    "bs": [
     {
-     "typ": "text",
      "text": "Schneide dein Quadrat an der gestrichelten Linie aus. Lege es mittig auf dein Brettchen. Klebe es an zwei Ecken fest. Stich genau in jedes Kreuz.",
      "align": "links",
      "gr": "normal",
-     "zeilenNr": false
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "bild",
      "src": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='-1 -1 182 182' width='1820' height='1820'><defs><g id='q'><rect width='90' height='90' fill='none' stroke='black' stroke-width='.6' stroke-dasharray='3 2'/><path d='M13 32a2 2 0 1 0 4 0a2 2 0 1 0 -4 0M11 32h8M15 28v8' stroke='black' stroke-width='.4' fill='none'/><path d='M28 58a2 2 0 1 0 4 0a2 2 0 1 0 -4 0M26 58h8M30 54v8' stroke='black' stroke-width='.4' fill='none'/><path d='M43 40a2 2 0 1 0 4 0a2 2 0 1 0 -4 0M41 40h8M45 36v8' stroke='black' stroke-width='.4' fill='none'/><path d='M59 61a2 2 0 1 0 4 0a2 2 0 1 0 -4 0M57 61h8M61 57v8' stroke='black' stroke-width='.4' fill='none'/><path d='M73 28a2 2 0 1 0 4 0a2 2 0 1 0 -4 0M71 28h8M75 24v8' stroke='black' stroke-width='.4' fill='none'/><text x='45' y='85' font-size='5' text-anchor='middle' font-family='sans-serif'>Himmels-W (Kassiopeia)</text></g></defs><use href='%23q' x='0' y='0'/><use href='%23q' x='90' y='0'/><use href='%23q' x='0' y='90'/><use href='%23q' x='90' y='90'/></svg>",
      "ratio": 1,
      "breite": 100,
      "align": "mitte",
      "rahmen": false,
-     "unter": ""
+     "unter": "",
+     "bmm": 0,
+     "loesung": "",
+     "typ": "bild"
     }
    ]
   },
@@ -618,20 +620,22 @@
    },
    "bs": [
     {
-     "typ": "text",
      "text": "Große Kreise bohrst du mit dem 3-mm-Bohrer. Der kleine Kreis ist der schwächste Stern: Nimm den 2-mm-Bohrer. Schneide aus, klebe fest, stich ein.",
      "align": "links",
      "gr": "normal",
-     "zeilenNr": false
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "bild",
      "src": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='-1 -1 182 182' width='1820' height='1820'><defs><g id='q'><rect width='90' height='90' fill='none' stroke='black' stroke-width='.6' stroke-dasharray='3 2'/><path d='M8.5 48a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0M6.5 48h9.0M11 43.5v9.0' stroke='black' stroke-width='.4' fill='none'/><path d='M22.5 34a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0M20.5 34h9.0M25 29.5v9.0' stroke='black' stroke-width='.4' fill='none'/><path d='M37.5 36a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0M35.5 36h9.0M40 31.5v9.0' stroke='black' stroke-width='.4' fill='none'/><path d='M52.5 43a1.5 1.5 0 1 0 3.0 0a1.5 1.5 0 1 0 -3.0 0M50.5 43h7.0M54 39.5v7.0' stroke='black' stroke-width='.4' fill='none'/><path d='M54.5 60a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0M52.5 60h9.0M57 55.5v9.0' stroke='black' stroke-width='.4' fill='none'/><path d='M74.5 62a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0M72.5 62h9.0M77 57.5v9.0' stroke='black' stroke-width='.4' fill='none'/><path d='M77.5 37a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0M75.5 37h9.0M80 32.5v9.0' stroke='black' stroke-width='.4' fill='none'/><text x='45' y='85' font-size='5' text-anchor='middle' font-family='sans-serif'>Großer Wagen</text></g></defs><use href='%23q' x='0' y='0'/><use href='%23q' x='90' y='0'/><use href='%23q' x='0' y='90'/><use href='%23q' x='90' y='90'/></svg>",
      "ratio": 1,
      "breite": 100,
      "align": "mitte",
      "rahmen": false,
-     "unter": ""
+     "unter": "",
+     "bmm": 0,
+     "loesung": "",
+     "typ": "bild"
     }
    ]
   }

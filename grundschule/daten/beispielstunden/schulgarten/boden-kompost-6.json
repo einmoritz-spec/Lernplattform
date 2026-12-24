@@ -644,8 +644,6 @@
    },
    "bs": [
     {
-     "typ": "tabelle",
-     "anw": "Trage die Steine aus dem Spiel ein.",
      "zellen": [
       [
        "Beet",
@@ -679,21 +677,27 @@
      "zl": 4,
      "sp": 5,
      "kopf": true,
-     "kopfSp": true,
      "zh": 10,
      "kh": 11,
-     "align": "mitte"
+     "align": "mitte",
+     "breiten": "gleich",
+     "spB": "",
+     "ganz": false,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "anw": "Trage die Steine aus dem Spiel ein.",
+     "kopfSp": true
     },
     {
-     "typ": "aufgabe",
      "anw": "Ein Eimer (10 l) Kompost je m². 6 Beete sind je 2 m² groß. Rechne die Eimer und Liter aus.",
      "loesung": "6 · 2 = 12 Eimer, 12 · 10 = 120 Liter",
+     "niveau": 0,
      "z": 4,
-     "lin": "k5"
+     "lin": "k5",
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
-     "anw": "Unser Düngeplan. Jedes Beet ist 2 m² groß.",
      "zellen": [
       [
        "Beet",
@@ -723,18 +727,25 @@
      "zl": 4,
      "sp": 4,
      "kopf": true,
-     "kopfSp": true,
+     "zh": 15,
+     "kh": 10,
+     "align": "links",
      "breiten": "eigen",
      "spB": "26,30,42,0",
-     "zh": 15,
-     "kh": 10
+     "ganz": false,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "anw": "Unser Düngeplan. Jedes Beet ist 2 m² groß.",
+     "kopfSp": true
     },
     {
-     "typ": "aufgabe",
      "anw": "Warum ist Mineraldünger für das Bodenleben nicht so gut wie Kompost?",
      "loesung": "Er füttert die Bodenlebewesen nicht. Zu viel kann ins Grundwasser gelangen.",
+     "niveau": 3,
      "z": 2,
-     "niveau": 3
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   }

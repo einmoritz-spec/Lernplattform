@@ -17,7 +17,6 @@
    },
    "bs": [
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Weg",
@@ -43,30 +42,32 @@
      "zl": 4,
      "sp": 3,
      "kopf": true,
-     "kopfSp": true,
      "zh": 40,
      "kh": 9,
      "align": "links",
      "breiten": "eigen",
      "spB": "38, 0, 0",
+     "ganz": false,
      "linien": "alle",
-     "farbe": "grau"
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": true
     },
     {
-     "typ": "aufgabe",
      "anw": "Schreibe zu jedem Weg, wie man die Fasern vom Rest trennt.",
      "loesung": "Baumwolle: entkörnen. Flachs: brechen und hecheln.",
      "niveau": 1,
      "z": 2,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Ist eine Naturfaser immer besser? Nenne etwas dafür und dagegen. Was kannst du tun?",
      "loesung": "Dafür: sie wächst nach. Dagegen: Baumwolle braucht sehr viel Wasser. Ich kann Kleidung länger tragen, weitergeben oder tauschen.",
      "niveau": 3,
      "z": 3,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   },

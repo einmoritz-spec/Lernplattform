@@ -506,23 +506,22 @@
    },
    "bs": [
     {
-     "typ": "aufgabe",
      "anw": "Zuchtziel: ☐ Stängel ☐ Blüten ☐ Blätter",
      "loesung": "",
      "niveau": 1,
      "z": 0,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Große Zahl heißt starkes Merkmal. Kreist in jeder Reihe die 2 besten Pflanzen ein.",
      "loesung": "",
      "niveau": 1,
      "z": 0,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Generation",
@@ -577,25 +576,25 @@
      "spB": "38, 34, 34, 34, 34",
      "ganz": false,
      "linien": "alle",
-     "farbe": "grau"
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "kasten",
      "titel": "Würfeln",
+     "text": "Pflanze 1, 2: Kinder des 1. Kreises. Pflanze 3, 4: Kinder des 2.\nJe Kind würfeln: 1, 2: Elternzahl minus 1. 3, 4: gleich. 5, 6: plus 1. Nie unter 1.",
      "stil": "tipp",
      "align": "links",
-     "text": "Pflanze 1, 2: Kinder des 1. Kreises. Pflanze 3, 4: Kinder des 2.\nJe Kind würfeln: 1, 2: Elternzahl minus 1. 3, 4: gleich. 5, 6: plus 1. Nie unter 1."
+     "typ": "kasten"
     },
     {
-     "typ": "aufgabe",
      "anw": "Zeichne eure Sorte nach Generation 4.",
      "loesung": "",
      "niveau": 2,
      "z": 0,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "bild",
      "src": "data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 56' width='700' height='56' font-family='sans-serif'%3E%3Crect x='4' y='4' width='692' height='48' fill='white' stroke='black' stroke-width='3'/%3E%3C/svg%3E",
      "ratio": 0.08,
      "breite": 60,
@@ -603,23 +602,24 @@
      "rahmen": false,
      "unter": "",
      "bmm": 0,
-     "loesung": ""
+     "loesung": "",
+     "typ": "bild"
     },
     {
-     "typ": "aufgabe",
      "anw": "Schreibe: „Bei unserer Sorte ist … stärker geworden, weil …“",
      "loesung": "Zum Beispiel: Bei unserer Sorte ist der Stängel dicker geworden, weil wir immer die Samen der dicksten Pflanzen ausgesät haben.",
      "niveau": 2,
      "z": 2,
-     "lin": "4"
+     "lin": "4",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Stern-Aufgabe: Alle Bauern bauen nur noch eine einzige Sorte an. Was könnte verloren gehen?",
      "loesung": "Zum Beispiel: Die anderen Eigenschaften. Wenn eine Krankheit kommt, fehlen vielleicht Pflanzen, die sie überstehen.",
      "niveau": 3,
      "z": 2,
-     "lin": "4"
+     "lin": "4",
+     "typ": "aufgabe"
     }
    ]
   }

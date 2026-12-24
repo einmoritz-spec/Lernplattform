@@ -493,13 +493,15 @@
    },
    "bs": [
     {
-     "typ": "bild",
      "src": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 180 230' width='1800' height='2300' stroke='black' stroke-width='.6' stroke-dasharray='4 3'><path d='M15 2V228'/><path d='M45 2V228'/><path d='M75 2V228'/><path d='M105 2V228'/><path d='M135 2V228'/><path d='M165 2V228'/></svg>",
      "ratio": 1.2778,
      "breite": 100,
      "align": "mitte",
      "rahmen": false,
-     "unter": ""
+     "unter": "",
+     "bmm": 0,
+     "loesung": "",
+     "typ": "bild"
     }
    ]
   }

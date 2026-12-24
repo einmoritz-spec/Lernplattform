@@ -591,23 +591,25 @@
    },
    "bs": [
     {
-     "typ": "aufgabe",
      "anw": "Male oder klebe zu jeder Nummer einen Fall.",
      "loesung": "110: Einbruch. 112: Rauch.",
      "niveau": 0,
      "z": 0,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "bild",
      "src": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 360 92' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><g transform='translate(36 0) scale(0.9)'><path d='M6 76V58L20 55L32 38H68L82 55L94 60V76Z'/><path d='M35 44H48V55H27ZM54 44H65L75 55H54Z'/><rect x='42' y='28' width='18' height='9' rx='2' fill='black'/><path d='M36 26L31 21M66 26L71 21M51 22V16'/><circle cx='25' cy='78' r='9' fill='black'/><circle cx='25' cy='78' r='3' fill='white'/><circle cx='75' cy='78' r='9' fill='black'/><circle cx='75' cy='78' r='3' fill='white'/><text x='50' y='66' font-size='9' font-family='sans-serif' font-weight='bold' text-anchor='middle' fill='black' stroke='none'>POLIZEI</text></g><g transform='translate(222 0) scale(0.9)'><rect x='6' y='42' width='56' height='34' rx='0' fill='%23bbb'/><path d='M62 50H82L94 62V76H62Z'/><rect x='68' y='54' width='12' height='9' rx='0' fill='white'/><path d='M8 30H70M8 38H70M16 30V38M28 30V38M40 30V38M52 30V38M64 30V38'/><rect x='74' y='42' width='10' height='7' rx='0' fill='black'/><circle cx='22' cy='78' r='9' fill='black'/><circle cx='22' cy='78' r='3' fill='white'/><circle cx='78' cy='78' r='9' fill='black'/><circle cx='78' cy='78' r='3' fill='white'/></g><text x='22' y='52' font-size='24' font-family='sans-serif' font-weight='bold' text-anchor='middle' fill='black' stroke='none'>110</text><text x='207' y='52' font-size='24' font-family='sans-serif' font-weight='bold' text-anchor='middle' fill='black' stroke='none'>112</text><path d='M180 0V90' stroke-dasharray='5 5'/></svg>",
      "ratio": 0.2556,
      "breite": 100,
      "align": "mitte",
-     "bmm": 180
+     "rahmen": false,
+     "unter": "",
+     "bmm": 180,
+     "loesung": "",
+     "typ": "bild"
     },
     {
-     "typ": "zeichnen",
      "n": 2,
      "h": 145,
      "fb": 0,
@@ -615,7 +617,8 @@
      "grund": "",
      "titel": "",
      "z": 0,
-     "lin": ""
+     "lin": "",
+     "typ": "zeichnen"
     }
    ]
   }

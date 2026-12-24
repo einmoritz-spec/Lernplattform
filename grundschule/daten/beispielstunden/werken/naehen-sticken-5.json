@@ -496,14 +496,13 @@
    },
    "bs": [
     {
-     "typ": "text",
      "text": "So wird jedes Kreuz gestickt. Der obere Stich läuft immer gleich.",
      "align": "links",
      "gr": "normal",
-     "zeilenNr": false
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "bild",
      "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCA3MzAgMTkwJyB3aWR0aD0nNzMwJyBoZWlnaHQ9JzE5MCc+PHJlY3QgeD0nMzAnIHk9JzMwJyB3aWR0aD0nOTAnIGhlaWdodD0nOTAnIGZpbGw9J25vbmUnIHN0cm9rZT0nIzk5OScgc3Ryb2tlLXdpZHRoPScxLjUnLz48Y2lyY2xlIGN4PSczMCcgY3k9JzEyMCcgcj0nMTEnIGZpbGw9J3doaXRlJyBzdHJva2U9JyMyMjInIHN0cm9rZS13aWR0aD0nNCcvPjx0ZXh0IHg9Jzc1JyB5PScxNTUnIGZvbnQtc2l6ZT0nMTknIGZvbnQtd2VpZ2h0PSdib2xkJyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmb250LWZhbWlseT0nc2Fucy1zZXJpZicgZmlsbD0nIzIyMic+MSBob2NoPC90ZXh0Pjx0ZXh0IHg9Jzc1JyB5PScxODAnIGZvbnQtc2l6ZT0nMTcnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZvbnQtZmFtaWx5PSdzYW5zLXNlcmlmJyBmaWxsPScjMjIyJz51bnRlbiBsaW5rczwvdGV4dD48cmVjdCB4PScyMTAnIHk9JzMwJyB3aWR0aD0nOTAnIGhlaWdodD0nOTAnIGZpbGw9J25vbmUnIHN0cm9rZT0nIzk5OScgc3Ryb2tlLXdpZHRoPScxLjUnLz48bGluZSB4MT0nMjEwJyB5MT0nMTIwJyB4Mj0nMzAwJyB5Mj0nMzAnIHN0cm9rZT0nIzIyMicgc3Ryb2tlLXdpZHRoPSc2JyBzdHJva2UtbGluZWNhcD0ncm91bmQnLz48Y2lyY2xlIGN4PSczMDAnIGN5PSczMCcgcj0nMTEnIGZpbGw9J3doaXRlJyBzdHJva2U9JyMyMjInIHN0cm9rZS13aWR0aD0nNCcvPjx0ZXh0IHg9JzI1NScgeT0nMTU1JyBmb250LXNpemU9JzE5JyBmb250LXdlaWdodD0nYm9sZCcgdGV4dC1hbmNob3I9J21pZGRsZScgZm9udC1mYW1pbHk9J3NhbnMtc2VyaWYnIGZpbGw9JyMyMjInPjIgcnVudGVyPC90ZXh0Pjx0ZXh0IHg9JzI1NScgeT0nMTgwJyBmb250LXNpemU9JzE3JyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmb250LWZhbWlseT0nc2Fucy1zZXJpZicgZmlsbD0nIzIyMic+b2JlbiByZWNodHM8L3RleHQ+PHJlY3QgeD0nMzkwJyB5PSczMCcgd2lkdGg9JzkwJyBoZWlnaHQ9JzkwJyBmaWxsPSdub25lJyBzdHJva2U9JyM5OTknIHN0cm9rZS13aWR0aD0nMS41Jy8+PGxpbmUgeDE9JzM5MCcgeTE9JzEyMCcgeDI9JzQ4MCcgeTI9JzMwJyBzdHJva2U9JyMyMjInIHN0cm9rZS13aWR0aD0nNicgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJy8+PGNpcmNsZSBjeD0nNDgwJyBjeT0nMTIwJyByPScxMScgZmlsbD0nd2hpdGUnIHN0cm9rZT0nIzIyMicgc3Ryb2tlLXdpZHRoPSc0Jy8+PHRleHQgeD0nNDM1JyB5PScxNTUnIGZvbnQtc2l6ZT0nMTknIGZvbnQtd2VpZ2h0PSdib2xkJyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmb250LWZhbWlseT0nc2Fucy1zZXJpZicgZmlsbD0nIzIyMic+MyBob2NoPC90ZXh0Pjx0ZXh0IHg9JzQzNScgeT0nMTgwJyBmb250LXNpemU9JzE3JyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmb250LWZhbWlseT0nc2Fucy1zZXJpZicgZmlsbD0nIzIyMic+dW50ZW4gcmVjaHRzPC90ZXh0PjxyZWN0IHg9JzU3MCcgeT0nMzAnIHdpZHRoPSc5MCcgaGVpZ2h0PSc5MCcgZmlsbD0nbm9uZScgc3Ryb2tlPScjOTk5JyBzdHJva2Utd2lkdGg9JzEuNScvPjxsaW5lIHgxPSc1NzAnIHkxPScxMjAnIHgyPSc2NjAnIHkyPSczMCcgc3Ryb2tlPScjMjIyJyBzdHJva2Utd2lkdGg9JzYnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcvPjxsaW5lIHgxPSc2NjAnIHkxPScxMjAnIHgyPSc1NzAnIHkyPSczMCcgc3Ryb2tlPScjMjIyJyBzdHJva2Utd2lkdGg9JzYnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcvPjxjaXJjbGUgY3g9JzU3MCcgY3k9JzMwJyByPScxMScgZmlsbD0nd2hpdGUnIHN0cm9rZT0nIzIyMicgc3Ryb2tlLXdpZHRoPSc0Jy8+PHRleHQgeD0nNjE1JyB5PScxNTUnIGZvbnQtc2l6ZT0nMTknIGZvbnQtd2VpZ2h0PSdib2xkJyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmb250LWZhbWlseT0nc2Fucy1zZXJpZicgZmlsbD0nIzIyMic+NCBydW50ZXI8L3RleHQ+PHRleHQgeD0nNjE1JyB5PScxODAnIGZvbnQtc2l6ZT0nMTcnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZvbnQtZmFtaWx5PSdzYW5zLXNlcmlmJyBmaWxsPScjMjIyJz5vYmVuIGxpbmtzPC90ZXh0Pjwvc3ZnPg==",
      "ratio": 0.2603,
      "breite": 100,
@@ -511,18 +510,18 @@
      "rahmen": false,
      "unter": "",
      "bmm": 0,
-     "loesung": ""
+     "loesung": "",
+     "typ": "bild"
     },
     {
-     "typ": "aufgabe",
      "anw": "Male deinen Buchstaben in ein Feld. Male jedes Kreuz als ein ausgemaltes Kästchen. Das zweite Feld ist zum Ändern.",
      "loesung": "Eigener Buchstabe. Jedes Kästchen ist ein Kreuz.",
      "niveau": 0,
      "z": 0,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "bild",
      "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCA0ODAgMzAwJyB3aWR0aD0nNDgwJyBoZWlnaHQ9JzMwMCc+PGxpbmUgeDE9JzEwJyB5MT0nMTAnIHgyPScxMCcgeTI9JzI5MCcgc3Ryb2tlPScjODg4JyBzdHJva2Utd2lkdGg9JzEuMicvPjxsaW5lIHgxPSc1MCcgeTE9JzEwJyB4Mj0nNTAnIHkyPScyOTAnIHN0cm9rZT0nIzg4OCcgc3Ryb2tlLXdpZHRoPScxLjInLz48bGluZSB4MT0nOTAnIHkxPScxMCcgeDI9JzkwJyB5Mj0nMjkwJyBzdHJva2U9JyM4ODgnIHN0cm9rZS13aWR0aD0nMS4yJy8+PGxpbmUgeDE9JzEzMCcgeTE9JzEwJyB4Mj0nMTMwJyB5Mj0nMjkwJyBzdHJva2U9JyM4ODgnIHN0cm9rZS13aWR0aD0nMS4yJy8+PGxpbmUgeDE9JzE3MCcgeTE9JzEwJyB4Mj0nMTcwJyB5Mj0nMjkwJyBzdHJva2U9JyM4ODgnIHN0cm9rZS13aWR0aD0nMS4yJy8+PGxpbmUgeDE9JzIxMCcgeTE9JzEwJyB4Mj0nMjEwJyB5Mj0nMjkwJyBzdHJva2U9JyM4ODgnIHN0cm9rZS13aWR0aD0nMS4yJy8+PGxpbmUgeDE9JzEwJyB5MT0nMTAnIHgyPScyMTAnIHkyPScxMCcgc3Ryb2tlPScjODg4JyBzdHJva2Utd2lkdGg9JzEuMicvPjxsaW5lIHgxPScxMCcgeTE9JzUwJyB4Mj0nMjEwJyB5Mj0nNTAnIHN0cm9rZT0nIzg4OCcgc3Ryb2tlLXdpZHRoPScxLjInLz48bGluZSB4MT0nMTAnIHkxPSc5MCcgeDI9JzIxMCcgeTI9JzkwJyBzdHJva2U9JyM4ODgnIHN0cm9rZS13aWR0aD0nMS4yJy8+PGxpbmUgeDE9JzEwJyB5MT0nMTMwJyB4Mj0nMjEwJyB5Mj0nMTMwJyBzdHJva2U9JyM4ODgnIHN0cm9rZS13aWR0aD0nMS4yJy8+PGxpbmUgeDE9JzEwJyB5MT0nMTcwJyB4Mj0nMjEwJyB5Mj0nMTcwJyBzdHJva2U9JyM4ODgnIHN0cm9rZS13aWR0aD0nMS4yJy8+PGxpbmUgeDE9JzEwJyB5MT0nMjEwJyB4Mj0nMjEwJyB5Mj0nMjEwJyBzdHJva2U9JyM4ODgnIHN0cm9rZS13aWR0aD0nMS4yJy8+PGxpbmUgeDE9JzEwJyB5MT0nMjUwJyB4Mj0nMjEwJyB5Mj0nMjUwJyBzdHJva2U9JyM4ODgnIHN0cm9rZS13aWR0aD0nMS4yJy8+PGxpbmUgeDE9JzEwJyB5MT0nMjkwJyB4Mj0nMjEwJyB5Mj0nMjkwJyBzdHJva2U9JyM4ODgnIHN0cm9rZS13aWR0aD0nMS4yJy8+PGxpbmUgeDE9JzI3MCcgeTE9JzEwJyB4Mj0nMjcwJyB5Mj0nMjkwJyBzdHJva2U9JyM4ODgnIHN0cm9rZS13aWR0aD0nMS4yJy8+PGxpbmUgeDE9JzMxMCcgeTE9JzEwJyB4Mj0nMzEwJyB5Mj0nMjkwJyBzdHJva2U9JyM4ODgnIHN0cm9rZS13aWR0aD0nMS4yJy8+PGxpbmUgeDE9JzM1MCcgeTE9JzEwJyB4Mj0nMzUwJyB5Mj0nMjkwJyBzdHJva2U9JyM4ODgnIHN0cm9rZS13aWR0aD0nMS4yJy8+PGxpbmUgeDE9JzM5MCcgeTE9JzEwJyB4Mj0nMzkwJyB5Mj0nMjkwJyBzdHJva2U9JyM4ODgnIHN0cm9rZS13aWR0aD0nMS4yJy8+PGxpbmUgeDE9JzQzMCcgeTE9JzEwJyB4Mj0nNDMwJyB5Mj0nMjkwJyBzdHJva2U9JyM4ODgnIHN0cm9rZS13aWR0aD0nMS4yJy8+PGxpbmUgeDE9JzQ3MCcgeTE9JzEwJyB4Mj0nNDcwJyB5Mj0nMjkwJyBzdHJva2U9JyM4ODgnIHN0cm9rZS13aWR0aD0nMS4yJy8+PGxpbmUgeDE9JzI3MCcgeTE9JzEwJyB4Mj0nNDcwJyB5Mj0nMTAnIHN0cm9rZT0nIzg4OCcgc3Ryb2tlLXdpZHRoPScxLjInLz48bGluZSB4MT0nMjcwJyB5MT0nNTAnIHgyPSc0NzAnIHkyPSc1MCcgc3Ryb2tlPScjODg4JyBzdHJva2Utd2lkdGg9JzEuMicvPjxsaW5lIHgxPScyNzAnIHkxPSc5MCcgeDI9JzQ3MCcgeTI9JzkwJyBzdHJva2U9JyM4ODgnIHN0cm9rZS13aWR0aD0nMS4yJy8+PGxpbmUgeDE9JzI3MCcgeTE9JzEzMCcgeDI9JzQ3MCcgeTI9JzEzMCcgc3Ryb2tlPScjODg4JyBzdHJva2Utd2lkdGg9JzEuMicvPjxsaW5lIHgxPScyNzAnIHkxPScxNzAnIHgyPSc0NzAnIHkyPScxNzAnIHN0cm9rZT0nIzg4OCcgc3Ryb2tlLXdpZHRoPScxLjInLz48bGluZSB4MT0nMjcwJyB5MT0nMjEwJyB4Mj0nNDcwJyB5Mj0nMjEwJyBzdHJva2U9JyM4ODgnIHN0cm9rZS13aWR0aD0nMS4yJy8+PGxpbmUgeDE9JzI3MCcgeTE9JzI1MCcgeDI9JzQ3MCcgeTI9JzI1MCcgc3Ryb2tlPScjODg4JyBzdHJva2Utd2lkdGg9JzEuMicvPjxsaW5lIHgxPScyNzAnIHkxPScyOTAnIHgyPSc0NzAnIHkyPScyOTAnIHN0cm9rZT0nIzg4OCcgc3Ryb2tlLXdpZHRoPScxLjInLz48L3N2Zz4=",
      "ratio": 0.625,
      "breite": 72,
@@ -530,29 +529,29 @@
      "rahmen": false,
      "unter": "",
      "bmm": 0,
-     "loesung": ""
+     "loesung": "",
+     "typ": "bild"
     },
     {
-     "typ": "aufgabe",
      "anw": "Zähle deine Kreuze. Ein Kreuz braucht auf Stoff etwa 3 cm Faden, auf Karton etwa 5 cm. Reicht ein Faden von 60 cm? Rechne.",
      "loesung": "Stoff, z. B.: 16 · 3 cm = 48 cm, der Faden reicht (bis 20 Kreuze).\nKarton, L: 11 · 5 cm = 55 cm, es reicht knapp (bis 12 Kreuze).",
      "niveau": 0,
      "z": 4,
-     "lin": "k5"
+     "lin": "k5",
+     "typ": "aufgabe"
     },
     {
      "typ": "umbruch"
     },
     {
-     "typ": "aufgabe",
      "anw": "Zum Abschauen: drei Buchstaben aus geraden Strichen.",
      "loesung": "L: 11 Kreuze, I: 7 Kreuze, T: 11 Kreuze.",
      "niveau": 1,
      "z": 0,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "bild",
      "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCA1NTAgMjYyJyB3aWR0aD0nNTUwJyBoZWlnaHQ9JzI2Mic+PGxpbmUgeDE9JzEwJyB5MT0nMTAnIHgyPScxMCcgeTI9JzIyMCcgc3Ryb2tlPScjODg4JyBzdHJva2Utd2lkdGg9JzEuMicvPjxsaW5lIHgxPSc0MCcgeTE9JzEwJyB4Mj0nNDAnIHkyPScyMjAnIHN0cm9rZT0nIzg4OCcgc3Ryb2tlLXdpZHRoPScxLjInLz48bGluZSB4MT0nNzAnIHkxPScxMCcgeDI9JzcwJyB5Mj0nMjIwJyBzdHJva2U9JyM4ODgnIHN0cm9rZS13aWR0aD0nMS4yJy8+PGxpbmUgeDE9JzEwMCcgeTE9JzEwJyB4Mj0nMTAwJyB5Mj0nMjIwJyBzdHJva2U9JyM4ODgnIHN0cm9rZS13aWR0aD0nMS4yJy8+PGxpbmUgeDE9JzEzMCcgeTE9JzEwJyB4Mj0nMTMwJyB5Mj0nMjIwJyBzdHJva2U9JyM4ODgnIHN0cm9rZS13aWR0aD0nMS4yJy8+PGxpbmUgeDE9JzE2MCcgeTE9JzEwJyB4Mj0nMTYwJyB5Mj0nMjIwJyBzdHJva2U9JyM4ODgnIHN0cm9rZS13aWR0aD0nMS4yJy8+PGxpbmUgeDE9JzEwJyB5MT0nMTAnIHgyPScxNjAnIHkyPScxMCcgc3Ryb2tlPScjODg4JyBzdHJva2Utd2lkdGg9JzEuMicvPjxsaW5lIHgxPScxMCcgeTE9JzQwJyB4Mj0nMTYwJyB5Mj0nNDAnIHN0cm9rZT0nIzg4OCcgc3Ryb2tlLXdpZHRoPScxLjInLz48bGluZSB4MT0nMTAnIHkxPSc3MCcgeDI9JzE2MCcgeTI9JzcwJyBzdHJva2U9JyM4ODgnIHN0cm9rZS13aWR0aD0nMS4yJy8+PGxpbmUgeDE9JzEwJyB5MT0nMTAwJyB4Mj0nMTYwJyB5Mj0nMTAwJyBzdHJva2U9JyM4ODgnIHN0cm9rZS13aWR0aD0nMS4yJy8+PGxpbmUgeDE9JzEwJyB5MT0nMTMwJyB4Mj0nMTYwJyB5Mj0nMTMwJyBzdHJva2U9JyM4ODgnIHN0cm9rZS13aWR0aD0nMS4yJy8+PGxpbmUgeDE9JzEwJyB5MT0nMTYwJyB4Mj0nMTYwJyB5Mj0nMTYwJyBzdHJva2U9JyM4ODgnIHN0cm9rZS13aWR0aD0nMS4yJy8+PGxpbmUgeDE9JzEwJyB5MT0nMTkwJyB4Mj0nMTYwJyB5Mj0nMTkwJyBzdHJva2U9JyM4ODgnIHN0cm9rZS13aWR0aD0nMS4yJy8+PGxpbmUgeDE9JzEwJyB5MT0nMjIwJyB4Mj0nMTYwJyB5Mj0nMjIwJyBzdHJva2U9JyM4ODgnIHN0cm9rZS13aWR0aD0nMS4yJy8+PHBhdGggZD0nTTEzIDM3TDM3IDEzTTM3IDM3TDEzIDEzJyBzdHJva2U9JyMyMjInIHN0cm9rZS13aWR0aD0nNCcgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJyBmaWxsPSdub25lJy8+PHBhdGggZD0nTTEzIDY3TDM3IDQzTTM3IDY3TDEzIDQzJyBzdHJva2U9JyMyMjInIHN0cm9rZS13aWR0aD0nNCcgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJyBmaWxsPSdub25lJy8+PHBhdGggZD0nTTEzIDk3TDM3IDczTTM3IDk3TDEzIDczJyBzdHJva2U9JyMyMjInIHN0cm9rZS13aWR0aD0nNCcgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJyBmaWxsPSdub25lJy8+PHBhdGggZD0nTTEzIDEyN0wzNyAxMDNNMzcgMTI3TDEzIDEwMycgc3Ryb2tlPScjMjIyJyBzdHJva2Utd2lkdGg9JzQnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcgZmlsbD0nbm9uZScvPjxwYXRoIGQ9J00xMyAxNTdMMzcgMTMzTTM3IDE1N0wxMyAxMzMnIHN0cm9rZT0nIzIyMicgc3Ryb2tlLXdpZHRoPSc0JyBzdHJva2UtbGluZWNhcD0ncm91bmQnIGZpbGw9J25vbmUnLz48cGF0aCBkPSdNMTMgMTg3TDM3IDE2M00zNyAxODdMMTMgMTYzJyBzdHJva2U9JyMyMjInIHN0cm9rZS13aWR0aD0nNCcgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJyBmaWxsPSdub25lJy8+PHBhdGggZD0nTTEzIDIxN0wzNyAxOTNNMzcgMjE3TDEzIDE5Mycgc3Ryb2tlPScjMjIyJyBzdHJva2Utd2lkdGg9JzQnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcgZmlsbD0nbm9uZScvPjxwYXRoIGQ9J000MyAyMTdMNjcgMTkzTTY3IDIxN0w0MyAxOTMnIHN0cm9rZT0nIzIyMicgc3Ryb2tlLXdpZHRoPSc0JyBzdHJva2UtbGluZWNhcD0ncm91bmQnIGZpbGw9J25vbmUnLz48cGF0aCBkPSdNNzMgMjE3TDk3IDE5M005NyAyMTdMNzMgMTkzJyBzdHJva2U9JyMyMjInIHN0cm9rZS13aWR0aD0nNCcgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJyBmaWxsPSdub25lJy8+PHBhdGggZD0nTTEwMyAyMTdMMTI3IDE5M00xMjcgMjE3TDEwMyAxOTMnIHN0cm9rZT0nIzIyMicgc3Ryb2tlLXdpZHRoPSc0JyBzdHJva2UtbGluZWNhcD0ncm91bmQnIGZpbGw9J25vbmUnLz48cGF0aCBkPSdNMTMzIDIxN0wxNTcgMTkzTTE1NyAyMTdMMTMzIDE5Mycgc3Ryb2tlPScjMjIyJyBzdHJva2Utd2lkdGg9JzQnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcgZmlsbD0nbm9uZScvPjx0ZXh0IHg9Jzg1JyB5PScyNTAnIGZvbnQtc2l6ZT0nMjInIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZvbnQtZmFtaWx5PSdzYW5zLXNlcmlmJyBmaWxsPScjMjIyJz4xMSBLcmV1emU8L3RleHQ+PGxpbmUgeDE9JzIwMCcgeTE9JzEwJyB4Mj0nMjAwJyB5Mj0nMjIwJyBzdHJva2U9JyM4ODgnIHN0cm9rZS13aWR0aD0nMS4yJy8+PGxpbmUgeDE9JzIzMCcgeTE9JzEwJyB4Mj0nMjMwJyB5Mj0nMjIwJyBzdHJva2U9JyM4ODgnIHN0cm9rZS13aWR0aD0nMS4yJy8+PGxpbmUgeDE9JzI2MCcgeTE9JzEwJyB4Mj0nMjYwJyB5Mj0nMjIwJyBzdHJva2U9JyM4ODgnIHN0cm9rZS13aWR0aD0nMS4yJy8+PGxpbmUgeDE9JzI5MCcgeTE9JzEwJyB4Mj0nMjkwJyB5Mj0nMjIwJyBzdHJva2U9JyM4ODgnIHN0cm9rZS13aWR0aD0nMS4yJy8+PGxpbmUgeDE9JzMyMCcgeTE9JzEwJyB4Mj0nMzIwJyB5Mj0nMjIwJyBzdHJva2U9JyM4ODgnIHN0cm9rZS13aWR0aD0nMS4yJy8+PGxpbmUgeDE9JzM1MCcgeTE9JzEwJyB4Mj0nMzUwJyB5Mj0nMjIwJyBzdHJva2U9JyM4ODgnIHN0cm9rZS13aWR0aD0nMS4yJy8+PGxpbmUgeDE9JzIwMCcgeTE9JzEwJyB4Mj0nMzUwJyB5Mj0nMTAnIHN0cm9rZT0nIzg4OCcgc3Ryb2tlLXdpZHRoPScxLjInLz48bGluZSB4MT0nMjAwJyB5MT0nNDAnIHgyPSczNTAnIHkyPSc0MCcgc3Ryb2tlPScjODg4JyBzdHJva2Utd2lkdGg9JzEuMicvPjxsaW5lIHgxPScyMDAnIHkxPSc3MCcgeDI9JzM1MCcgeTI9JzcwJyBzdHJva2U9JyM4ODgnIHN0cm9rZS13aWR0aD0nMS4yJy8+PGxpbmUgeDE9JzIwMCcgeTE9JzEwMCcgeDI9JzM1MCcgeTI9JzEwMCcgc3Ryb2tlPScjODg4JyBzdHJva2Utd2lkdGg9JzEuMicvPjxsaW5lIHgxPScyMDAnIHkxPScxMzAnIHgyPSczNTAnIHkyPScxMzAnIHN0cm9rZT0nIzg4OCcgc3Ryb2tlLXdpZHRoPScxLjInLz48bGluZSB4MT0nMjAwJyB5MT0nMTYwJyB4Mj0nMzUwJyB5Mj0nMTYwJyBzdHJva2U9JyM4ODgnIHN0cm9rZS13aWR0aD0nMS4yJy8+PGxpbmUgeDE9JzIwMCcgeTE9JzE5MCcgeDI9JzM1MCcgeTI9JzE5MCcgc3Ryb2tlPScjODg4JyBzdHJva2Utd2lkdGg9JzEuMicvPjxsaW5lIHgxPScyMDAnIHkxPScyMjAnIHgyPSczNTAnIHkyPScyMjAnIHN0cm9rZT0nIzg4OCcgc3Ryb2tlLXdpZHRoPScxLjInLz48cGF0aCBkPSdNMjYzIDM3TDI4NyAxM00yODcgMzdMMjYzIDEzJyBzdHJva2U9JyMyMjInIHN0cm9rZS13aWR0aD0nNCcgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJyBmaWxsPSdub25lJy8+PHBhdGggZD0nTTI2MyA2N0wyODcgNDNNMjg3IDY3TDI2MyA0Mycgc3Ryb2tlPScjMjIyJyBzdHJva2Utd2lkdGg9JzQnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcgZmlsbD0nbm9uZScvPjxwYXRoIGQ9J00yNjMgOTdMMjg3IDczTTI4NyA5N0wyNjMgNzMnIHN0cm9rZT0nIzIyMicgc3Ryb2tlLXdpZHRoPSc0JyBzdHJva2UtbGluZWNhcD0ncm91bmQnIGZpbGw9J25vbmUnLz48cGF0aCBkPSdNMjYzIDEyN0wyODcgMTAzTTI4NyAxMjdMMjYzIDEwMycgc3Ryb2tlPScjMjIyJyBzdHJva2Utd2lkdGg9JzQnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcgZmlsbD0nbm9uZScvPjxwYXRoIGQ9J00yNjMgMTU3TDI4NyAxMzNNMjg3IDE1N0wyNjMgMTMzJyBzdHJva2U9JyMyMjInIHN0cm9rZS13aWR0aD0nNCcgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJyBmaWxsPSdub25lJy8+PHBhdGggZD0nTTI2MyAxODdMMjg3IDE2M00yODcgMTg3TDI2MyAxNjMnIHN0cm9rZT0nIzIyMicgc3Ryb2tlLXdpZHRoPSc0JyBzdHJva2UtbGluZWNhcD0ncm91bmQnIGZpbGw9J25vbmUnLz48cGF0aCBkPSdNMjYzIDIxN0wyODcgMTkzTTI4NyAyMTdMMjYzIDE5Mycgc3Ryb2tlPScjMjIyJyBzdHJva2Utd2lkdGg9JzQnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcgZmlsbD0nbm9uZScvPjx0ZXh0IHg9JzI3NScgeT0nMjUwJyBmb250LXNpemU9JzIyJyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmb250LWZhbWlseT0nc2Fucy1zZXJpZicgZmlsbD0nIzIyMic+NyBLcmV1emU8L3RleHQ+PGxpbmUgeDE9JzM5MCcgeTE9JzEwJyB4Mj0nMzkwJyB5Mj0nMjIwJyBzdHJva2U9JyM4ODgnIHN0cm9rZS13aWR0aD0nMS4yJy8+PGxpbmUgeDE9JzQyMCcgeTE9JzEwJyB4Mj0nNDIwJyB5Mj0nMjIwJyBzdHJva2U9JyM4ODgnIHN0cm9rZS13aWR0aD0nMS4yJy8+PGxpbmUgeDE9JzQ1MCcgeTE9JzEwJyB4Mj0nNDUwJyB5Mj0nMjIwJyBzdHJva2U9JyM4ODgnIHN0cm9rZS13aWR0aD0nMS4yJy8+PGxpbmUgeDE9JzQ4MCcgeTE9JzEwJyB4Mj0nNDgwJyB5Mj0nMjIwJyBzdHJva2U9JyM4ODgnIHN0cm9rZS13aWR0aD0nMS4yJy8+PGxpbmUgeDE9JzUxMCcgeTE9JzEwJyB4Mj0nNTEwJyB5Mj0nMjIwJyBzdHJva2U9JyM4ODgnIHN0cm9rZS13aWR0aD0nMS4yJy8+PGxpbmUgeDE9JzU0MCcgeTE9JzEwJyB4Mj0nNTQwJyB5Mj0nMjIwJyBzdHJva2U9JyM4ODgnIHN0cm9rZS13aWR0aD0nMS4yJy8+PGxpbmUgeDE9JzM5MCcgeTE9JzEwJyB4Mj0nNTQwJyB5Mj0nMTAnIHN0cm9rZT0nIzg4OCcgc3Ryb2tlLXdpZHRoPScxLjInLz48bGluZSB4MT0nMzkwJyB5MT0nNDAnIHgyPSc1NDAnIHkyPSc0MCcgc3Ryb2tlPScjODg4JyBzdHJva2Utd2lkdGg9JzEuMicvPjxsaW5lIHgxPSczOTAnIHkxPSc3MCcgeDI9JzU0MCcgeTI9JzcwJyBzdHJva2U9JyM4ODgnIHN0cm9rZS13aWR0aD0nMS4yJy8+PGxpbmUgeDE9JzM5MCcgeTE9JzEwMCcgeDI9JzU0MCcgeTI9JzEwMCcgc3Ryb2tlPScjODg4JyBzdHJva2Utd2lkdGg9JzEuMicvPjxsaW5lIHgxPSczOTAnIHkxPScxMzAnIHgyPSc1NDAnIHkyPScxMzAnIHN0cm9rZT0nIzg4OCcgc3Ryb2tlLXdpZHRoPScxLjInLz48bGluZSB4MT0nMzkwJyB5MT0nMTYwJyB4Mj0nNTQwJyB5Mj0nMTYwJyBzdHJva2U9JyM4ODgnIHN0cm9rZS13aWR0aD0nMS4yJy8+PGxpbmUgeDE9JzM5MCcgeTE9JzE5MCcgeDI9JzU0MCcgeTI9JzE5MCcgc3Ryb2tlPScjODg4JyBzdHJva2Utd2lkdGg9JzEuMicvPjxsaW5lIHgxPSczOTAnIHkxPScyMjAnIHgyPSc1NDAnIHkyPScyMjAnIHN0cm9rZT0nIzg4OCcgc3Ryb2tlLXdpZHRoPScxLjInLz48cGF0aCBkPSdNMzkzIDM3TDQxNyAxM000MTcgMzdMMzkzIDEzJyBzdHJva2U9JyMyMjInIHN0cm9rZS13aWR0aD0nNCcgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJyBmaWxsPSdub25lJy8+PHBhdGggZD0nTTQyMyAzN0w0NDcgMTNNNDQ3IDM3TDQyMyAxMycgc3Ryb2tlPScjMjIyJyBzdHJva2Utd2lkdGg9JzQnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcgZmlsbD0nbm9uZScvPjxwYXRoIGQ9J000NTMgMzdMNDc3IDEzTTQ3NyAzN0w0NTMgMTMnIHN0cm9rZT0nIzIyMicgc3Ryb2tlLXdpZHRoPSc0JyBzdHJva2UtbGluZWNhcD0ncm91bmQnIGZpbGw9J25vbmUnLz48cGF0aCBkPSdNNDgzIDM3TDUwNyAxM001MDcgMzdMNDgzIDEzJyBzdHJva2U9JyMyMjInIHN0cm9rZS13aWR0aD0nNCcgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJyBmaWxsPSdub25lJy8+PHBhdGggZD0nTTUxMyAzN0w1MzcgMTNNNTM3IDM3TDUxMyAxMycgc3Ryb2tlPScjMjIyJyBzdHJva2Utd2lkdGg9JzQnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcgZmlsbD0nbm9uZScvPjxwYXRoIGQ9J000NTMgNjdMNDc3IDQzTTQ3NyA2N0w0NTMgNDMnIHN0cm9rZT0nIzIyMicgc3Ryb2tlLXdpZHRoPSc0JyBzdHJva2UtbGluZWNhcD0ncm91bmQnIGZpbGw9J25vbmUnLz48cGF0aCBkPSdNNDUzIDk3TDQ3NyA3M000NzcgOTdMNDUzIDczJyBzdHJva2U9JyMyMjInIHN0cm9rZS13aWR0aD0nNCcgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJyBmaWxsPSdub25lJy8+PHBhdGggZD0nTTQ1MyAxMjdMNDc3IDEwM000NzcgMTI3TDQ1MyAxMDMnIHN0cm9rZT0nIzIyMicgc3Ryb2tlLXdpZHRoPSc0JyBzdHJva2UtbGluZWNhcD0ncm91bmQnIGZpbGw9J25vbmUnLz48cGF0aCBkPSdNNDUzIDE1N0w0NzcgMTMzTTQ3NyAxNTdMNDUzIDEzMycgc3Ryb2tlPScjMjIyJyBzdHJva2Utd2lkdGg9JzQnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcgZmlsbD0nbm9uZScvPjxwYXRoIGQ9J000NTMgMTg3TDQ3NyAxNjNNNDc3IDE4N0w0NTMgMTYzJyBzdHJva2U9JyMyMjInIHN0cm9rZS13aWR0aD0nNCcgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJyBmaWxsPSdub25lJy8+PHBhdGggZD0nTTQ1MyAyMTdMNDc3IDE5M000NzcgMjE3TDQ1MyAxOTMnIHN0cm9rZT0nIzIyMicgc3Ryb2tlLXdpZHRoPSc0JyBzdHJva2UtbGluZWNhcD0ncm91bmQnIGZpbGw9J25vbmUnLz48dGV4dCB4PSc0NjUnIHk9JzI1MCcgZm9udC1zaXplPScyMicgdGV4dC1hbmNob3I9J21pZGRsZScgZm9udC1mYW1pbHk9J3NhbnMtc2VyaWYnIGZpbGw9JyMyMjInPjExIEtyZXV6ZTwvdGV4dD48L3N2Zz4=",
      "ratio": 0.4764,
      "breite": 92,
@@ -560,18 +559,18 @@
      "rahmen": false,
      "unter": "",
      "bmm": 0,
-     "loesung": ""
+     "loesung": "",
+     "typ": "bild"
     },
     {
-     "typ": "aufgabe",
      "anw": "Prüfe mit deinem Partnerkind und kreuze an.",
      "loesung": "",
      "niveau": 0,
      "z": 0,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Prüfpunkt",
@@ -599,23 +598,32 @@
      "kopf": true,
      "zh": 11,
      "kh": 0,
+     "align": "links",
      "breiten": "eigen",
-     "spB": "110,28,0"
+     "spB": "110,28,0",
+     "ganz": false,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "aufgabe",
      "anw": "Entwirf für unten einen Rand, der sich wiederholt. Male ihn und sticke ihn in einer zweiten Farbe.",
      "loesung": "Ein Muster aus zum Beispiel drei Kästchen, das immer wiederkehrt.",
      "niveau": 3,
      "z": 0,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "zeichnen",
      "n": 1,
      "h": 28,
+     "fb": 0,
      "rahmen": "voll",
-     "grund": "karo"
+     "grund": "karo",
+     "titel": "",
+     "z": 0,
+     "lin": "",
+     "typ": "zeichnen"
     }
    ]
   }

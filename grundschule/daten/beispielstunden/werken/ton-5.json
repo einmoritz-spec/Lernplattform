@@ -17,8 +17,6 @@
    },
    "bs": [
     {
-     "typ": "tabelle",
-     "anw": "Vermute. Dann schau nach 1 und nach 8 Minuten.",
      "zellen": [
       [
        "Scherbe",
@@ -42,18 +40,19 @@
      "zl": 3,
      "sp": 4,
      "kopf": true,
-     "kopfSp": true,
      "zh": 18,
      "kh": 9,
      "align": "links",
      "breiten": "eigen",
      "spB": "32, 0, 0, 0",
+     "ganz": false,
      "linien": "alle",
-     "farbe": "grau"
+     "farbe": "grau",
+     "typ": "tabelle",
+     "anw": "Vermute. Dann schau nach 1 und nach 8 Minuten.",
+     "kopfSp": true
     },
     {
-     "typ": "tabelle",
-     "anw": "Die gleiche Tonkugel: Trage die Gewichte ein und rechne.",
      "zellen": [
       [
        "frisch",
@@ -73,24 +72,28 @@
      "kh": 8,
      "align": "links",
      "breiten": "gleich",
+     "spB": "",
+     "ganz": false,
      "linien": "alle",
-     "farbe": "grau"
+     "farbe": "grau",
+     "typ": "tabelle",
+     "anw": "Die gleiche Tonkugel: Trage die Gewichte ein und rechne."
     },
     {
-     "typ": "aufgabe",
      "anw": "Wohin ist das Gewicht verschwunden?",
      "loesung": "Das Wasser ist verdunstet.",
      "niveau": 1,
      "z": 1,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Warum zerfällt die eine Scherbe und die andere nicht?",
      "loesung": "Die getrocknete wurde nicht gebrannt. Das Wasser kommt wieder zwischen die Tonteilchen und sie lösen sich. Im Ofen sind die Teilchen zusammengeschmolzen.",
      "niveau": 2,
      "z": 3,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   },

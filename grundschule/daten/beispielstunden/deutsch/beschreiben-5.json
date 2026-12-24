@@ -736,35 +736,35 @@
    },
    "bs": [
     {
-     "typ": "kasten",
      "titel": "So geht es",
      "text": "Schreib in der Gegenwart. Beschreibe nur, was man sieht.\nErst das Ganze, dann die Einzelheiten.",
      "stil": "tipp",
-     "align": "links"
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "aufgabe",
      "anw": "Schreibe vier Sätze über deine geheime Figur. Die Nummer schreibst du nicht auf. Nutze die Wortkarten.\nFrau Winter ist … Ihre Haare sind … Sie trägt … Bei ihr ist …",
+     "loesung": "Zum Beispiel: Sie ist groß. Sie trägt eine Brille.",
+     "niveau": 1,
      "z": 7,
      "lin": "3",
-     "loesung": "Zum Beispiel: Sie ist groß. Sie trägt eine Brille.",
-     "niveau": 1
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Nach dem Umziehen: Unterstreiche in deinem Zettel jeden Satz, der noch stimmt. Streiche, was nicht mehr stimmt.",
+     "loesung": "Mantel und Gepäck ändern sich.",
+     "niveau": 2,
      "z": 0,
      "lin": "3",
-     "loesung": "Mantel und Gepäck ändern sich.",
-     "niveau": 2
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Schreibe einen neuen Satz über etwas, das sich nicht schnell ändert.",
+     "loesung": "Zum Beispiel: Sie hat Locken.",
+     "niveau": 2,
      "z": 3,
      "lin": "3",
-     "loesung": "Zum Beispiel: Sie hat Locken.",
-     "niveau": 2
+     "typ": "aufgabe"
     }
    ]
   },
@@ -779,35 +779,35 @@
    },
    "bs": [
     {
-     "typ": "kasten",
      "titel": "So geht es",
      "text": "Schreib in der Gegenwart und ohne Meinung.\nZuerst der Gesamteindruck, dann von oben nach unten.",
      "stil": "tipp",
-     "align": "links"
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "aufgabe",
      "anw": "Gesamteindruck: Schreibe einen Satz über Frau Winter im Ganzen.",
+     "loesung": "Zum Beispiel: Frau Winter ist eine große Frau mit kurzen Haaren.",
+     "niveau": 2,
      "z": 2,
      "lin": "3",
-     "loesung": "Zum Beispiel: Frau Winter ist eine große Frau mit kurzen Haaren.",
-     "niveau": 2
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Einzelheiten von oben nach unten: Haare, Gesicht, Mantel, Gepäck. Verwende einen Vergleich mit „wie“.",
+     "loesung": "Zum Beispiel: Ihre Brille ist rund wie zwei Ringe.",
+     "niveau": 3,
      "z": 6,
      "lin": "3",
-     "loesung": "Zum Beispiel: Ihre Brille ist rund wie zwei Ringe.",
-     "niveau": 3
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Nach dem Umziehen: Streiche alles, was nicht mehr stimmt. Schreibe darunter, welches Merkmal jetzt am meisten hilft und warum.",
+     "loesung": "Zum Beispiel: Die Brille hilft, weil sie auch in einem anderen Mantel zu sehen ist.",
+     "niveau": 3,
      "z": 3,
      "lin": "3",
-     "loesung": "Zum Beispiel: Die Brille hilft, weil sie auch in einem anderen Mantel zu sehen ist.",
-     "niveau": 3
+     "typ": "aufgabe"
     }
    ]
   }

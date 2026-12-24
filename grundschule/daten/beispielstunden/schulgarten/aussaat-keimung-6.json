@@ -512,8 +512,6 @@
    },
    "bs": [
     {
-     "typ": "tabelle",
-     "anw": "Das sagt die Tüte. Trage die Zahlen ein.",
      "zellen": [
       [
        "Abstand",
@@ -527,37 +525,62 @@
      "zl": 2,
      "sp": 2,
      "kopf": false,
-     "breiten": "gleich",
      "zh": 15,
-     "align": "mitte"
+     "kh": 0,
+     "align": "mitte",
+     "breiten": "gleich",
+     "spB": "",
+     "ganz": false,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "anw": "Das sagt die Tüte. Trage die Zahlen ein."
     },
     {
-     "typ": "aufgabe",
      "anw": "So stelle ich mir die Reihen vor. Male.",
-     "z": 0
+     "loesung": "",
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "zeichnen",
      "n": 2,
      "h": 38,
-     "titel": "Saatband\nGestreut"
+     "fb": 0,
+     "rahmen": "voll",
+     "grund": "",
+     "titel": "Saatband\nGestreut",
+     "z": 0,
+     "lin": "",
+     "typ": "zeichnen"
     },
     {
-     "typ": "aufgabe",
      "anw": "Warum braucht jeder Samen Platz?",
      "loesung": "Dann hat jedes Radieschen Platz und Wasser.",
-     "z": 2
+     "niveau": 0,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Nach 3 Wochen: Male, wie die Reihen wirklich aussehen.",
-     "z": 0
+     "loesung": "",
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "zeichnen",
      "n": 2,
      "h": 38,
-     "titel": "Saatband\nGestreut"
+     "fb": 0,
+     "rahmen": "voll",
+     "grund": "",
+     "titel": "Saatband\nGestreut",
+     "z": 0,
+     "lin": "",
+     "typ": "zeichnen"
     }
    ]
   }

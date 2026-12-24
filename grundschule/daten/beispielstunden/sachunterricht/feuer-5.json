@@ -684,14 +684,14 @@
    },
    "bs": [
     {
-     "typ": "aufgabe",
      "anw": "Vermute vorher und schreibe nachher auf, was passiert ist. Wähle: ja, schwer oder nein.",
+     "loesung": "Kieselstein nein, Schraube nein, Holzklotz schwer, Holzspan ja, Zeitung ja, Baumwollfaden ja.",
+     "niveau": 0,
      "z": 0,
      "lin": "",
-     "loesung": "Kieselstein nein, Schraube nein, Holzklotz schwer, Holzspan ja, Zeitung ja, Baumwollfaden ja."
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Probe",
@@ -734,45 +734,51 @@
      "kopf": true,
      "zh": 11,
      "kh": 8,
+     "align": "links",
      "breiten": "gleich",
+     "spB": "",
+     "ganz": true,
      "linien": "alle",
      "farbe": "grau",
-     "ganz": true
+     "typ": "tabelle"
     },
     {
-     "typ": "aufgabe",
      "anw": "Span und Klotz sind aus Holz. Warum brennt beim Streichholz nur der Span? Schreibe mit „weil“.",
+     "loesung": "Der Span brennt, weil er dünn ist. Ein Streichholz macht ihn schnell heiß genug.",
+     "niveau": 0,
      "z": 4,
      "lin": "3",
-     "loesung": "Der Span brennt, weil er dünn ist. Ein Streichholz macht ihn schnell heiß genug."
+     "typ": "aufgabe"
     },
     {
      "typ": "umbruch"
     },
     {
-     "typ": "aufgabe",
      "anw": "Zeichne dein Lagerfeuer. Beschrifte: Steine, dünnes Holz, dickes Holz, Wasser.",
+     "loesung": "Steinring, dünnes Holz innen unten, dickes Holz außen, Wassereimer daneben.",
+     "niveau": 0,
      "z": 0,
      "lin": "",
-     "loesung": "Steinring, dünnes Holz innen unten, dickes Holz außen, Wassereimer daneben."
+     "typ": "aufgabe"
     },
     {
-     "typ": "zeichnen",
      "n": 1,
      "h": 110,
+     "fb": 0,
      "rahmen": "voll",
      "grund": "",
      "titel": "",
      "z": 0,
-     "lin": ""
+     "lin": "",
+     "typ": "zeichnen"
     },
     {
-     "typ": "aufgabe",
      "anw": "Warum zündet man ein Lagerfeuer nicht mit einem dicken Scheit an?",
+     "loesung": "Ein Streichholz gibt zu wenig Wärme. Erst das dünne Holz brennt und macht so viel Wärme, dass auch das dicke Holz anfängt.",
      "niveau": 3,
      "z": 5,
      "lin": "3",
-     "loesung": "Ein Streichholz gibt zu wenig Wärme. Erst das dünne Holz brennt und macht so viel Wärme, dass auch das dicke Holz anfängt."
+     "typ": "aufgabe"
     }
    ]
   }

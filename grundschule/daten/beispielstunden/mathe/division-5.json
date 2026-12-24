@@ -640,11 +640,11 @@
    },
    "bs": [
     {
-     "typ": "familie",
-     "z": 1,
      "anw": "Schreibe zu jedem Dreieck alle Aufgaben auf.",
      "op": "mal",
      "modus": "schreiben",
+     "max": "100",
+     "n": 2,
      "items": [
       [
        3,
@@ -657,36 +657,36 @@
        16
       ]
      ],
-     "n": 2,
-     "max": "100",
+     "typ": "familie",
+     "z": 1,
      "niveau": 1
     },
     {
-     "typ": "aufgabe",
      "anw": "Welche Malaufgabe hilft bei 30 : 5 und bei 18 : 2? Schreibe beide dazu.",
      "loesung": "6 · 5 = 30 und 9 · 2 = 18",
      "niveau": 2,
      "z": 1,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "zeichnen",
-     "titel": "Male ein Punktebild und schreibe seine Aufgaben auf.",
      "n": 1,
      "h": 42,
      "fb": 0,
      "rahmen": "voll",
      "grund": "punkte",
+     "titel": "Male ein Punktebild und schreibe seine Aufgaben auf.",
      "z": 2,
-     "lin": "2"
+     "lin": "2",
+     "typ": "zeichnen"
     },
     {
-     "typ": "aufgabe",
      "anw": "Für Schnelle: Zu 16, 4 und 4 gibt es nur zwei Aufgaben. Warum?",
      "loesung": "4 · 4 und 16 : 4. Zweimal dieselbe Zahl, das Feld gedreht sieht gleich aus.",
      "niveau": 3,
      "z": 1,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   }

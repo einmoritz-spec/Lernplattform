@@ -722,6 +722,8 @@
      "align": "mitte",
      "rahmen": false,
      "unter": "",
+     "bmm": 0,
+     "loesung": "",
      "typ": "bild",
      "bilder": [
       {

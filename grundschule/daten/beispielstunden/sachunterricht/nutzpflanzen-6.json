@@ -656,14 +656,14 @@
    },
    "bs": [
     {
-     "typ": "aufgabe",
      "anw": "Male links die Plantage. Male rechts die Streuobstwiese mit einem Tier.",
+     "loesung": "links kleine Bäume in Reihen, rechts große Bäume, Wiese und ein Tier",
+     "niveau": 0,
      "z": 0,
      "lin": "",
-     "loesung": "links kleine Bäume in Reihen, rechts große Bäume, Wiese und ein Tier"
+     "typ": "aufgabe"
     },
     {
-     "typ": "zeichnen",
      "n": 2,
      "h": 68,
      "fb": 0,
@@ -671,22 +671,24 @@
      "grund": "",
      "titel": "Plantage\nStreuobstwiese",
      "z": 0,
-     "lin": ""
+     "lin": "",
+     "typ": "zeichnen"
     },
     {
-     "typ": "aufgabe",
      "anw": "Schreibe: Auf der Streuobstwiese wohnt … Er findet dort …\n(Kauz, Specht, Igel, Höhle, totes Holz, hohes Gras)",
+     "loesung": "Zum Beispiel: Auf der Streuobstwiese wohnt der Kauz. Er findet dort eine Höhle.",
+     "niveau": 0,
      "z": 2,
      "lin": "2",
-     "loesung": "Zum Beispiel: Auf der Streuobstwiese wohnt der Kauz. Er findet dort eine Höhle."
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Die Plantage erntet man schneller. Warum schützt man trotzdem die Wiese? Schreibe einen Satz mit „weil“.",
+     "loesung": "Zum Beispiel: Man schützt die Wiese, weil dort viele Tiere ein Zuhause finden.",
      "niveau": 3,
      "z": 2,
      "lin": "2",
-     "loesung": "Zum Beispiel: Man schützt die Wiese, weil dort viele Tiere ein Zuhause finden."
+     "typ": "aufgabe"
     }
    ]
   }

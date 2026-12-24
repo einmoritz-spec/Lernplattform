@@ -586,13 +586,13 @@
    "bs": [
     {
      "anw": "Male eine giftige Pflanze.",
-     "sym": [
-      "malen"
-     ],
      "loesung": "",
      "niveau": 0,
      "z": 0,
      "lin": "",
+     "sym": [
+      "malen"
+     ],
      "typ": "aufgabe"
     },
     {

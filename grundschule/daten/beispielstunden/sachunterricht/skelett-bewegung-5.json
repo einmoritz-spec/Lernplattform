@@ -632,15 +632,14 @@
    },
    "bs": [
     {
-     "typ": "aufgabe",
      "anw": "Teste sechs Stellen. Kreuze an, was geht.",
      "loesung": "",
      "niveau": 1,
      "z": 0,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Stelle",
@@ -695,46 +694,54 @@
      "zl": 7,
      "sp": 5,
      "kopf": true,
-     "kh": 14,
      "zh": 11,
+     "kh": 14,
+     "align": "links",
      "breiten": "eigen",
      "spB": "38, 26, 24, 34, 0",
+     "ganz": false,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
      "kopfSp": true
     },
     {
-     "typ": "aufgabe",
      "anw": "Warum kann ein Arm aus der Schulter kreisen, das Knie aber nicht? Erkläre mit der Form.",
      "loesung": "In der Schulter sitzt ein runder Kopf in einer Pfanne, das lässt viele Richtungen zu. Das Knie arbeitet fast wie ein Scharnier.",
      "niveau": 2,
      "z": 3,
-     "lin": "3"
+     "lin": "3",
+     "typ": "aufgabe"
     },
     {
      "typ": "umbruch"
     },
     {
-     "typ": "zeichnen",
-     "titel": "Plane einen Roboterarm, der einen Becher zum Mund führt. Schreibe an jede Stelle das Gelenk.",
-     "h": 110,
      "n": 1,
+     "h": 110,
+     "fb": 0,
+     "rahmen": "voll",
+     "grund": "",
+     "titel": "Plane einen Roboterarm, der einen Becher zum Mund führt. Schreibe an jede Stelle das Gelenk.",
      "z": 0,
-     "rahmen": "voll"
+     "lin": "",
+     "typ": "zeichnen"
     },
     {
-     "typ": "aufgabe",
      "anw": "Warum passen deine Gelenke? Hier passt ein …gelenk, weil …",
      "loesung": "Zum Beispiel: Oben ein Kugelgelenk, weil der Arm in viele Richtungen muss. In der Mitte ein Scharniergelenk, weil er nur beugen muss. Am Ende ein Drehgelenk zum Kippen.",
      "niveau": 2,
      "z": 5,
-     "lin": "3"
+     "lin": "3",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Was ginge nicht mehr, wenn oben ein Scharniergelenk wäre?",
      "loesung": "Zum Beispiel: Der Arm könnte den Becher nicht zur Seite holen.",
      "niveau": 3,
      "z": 2,
-     "lin": "3"
+     "lin": "3",
+     "typ": "aufgabe"
     }
    ]
   }

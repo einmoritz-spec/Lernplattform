@@ -666,15 +666,14 @@
    },
    "bs": [
     {
-     "typ": "aufgabe",
      "anw": "Messt euren Gegenstand. Schreibt die Zahlen in die Tabelle und teilt durch 10.",
      "loesung": "Die Werte hängen vom Gegenstand ab.",
      "niveau": 0,
      "z": 0,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "",
@@ -695,7 +694,6 @@
      "zl": 3,
      "sp": 3,
      "kopf": true,
-     "kopfSp": true,
      "zh": 10,
      "kh": 7,
      "align": "links",
@@ -703,18 +701,19 @@
      "spB": "",
      "ganz": true,
      "linien": "alle",
-     "farbe": "grau"
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": true
     },
     {
-     "typ": "aufgabe",
      "anw": "Zeichne im Maßstab 1 : 10. Ein Kästchen ist 1 cm lang. Schreibe den Namen nicht dazu.",
      "loesung": "",
      "niveau": 0,
      "z": 0,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "zeichnen",
      "n": 1,
      "h": 110,
      "fb": 0,
@@ -722,21 +721,21 @@
      "grund": "cm",
      "titel": "",
      "z": 0,
-     "lin": ""
+     "lin": "",
+     "typ": "zeichnen"
     },
     {
      "typ": "umbruch"
     },
     {
-     "typ": "aufgabe",
      "anw": "Zeichne den Radiergummi im Maßstab 2 : 1. Zeichne dann ein zweites kleines Ding im Maßstab 2 : 1 oder die Büroklammer im Maßstab 5 : 1.",
      "loesung": "Beispiel: Radiergummi 4 cm mal 2 cm wird 8 cm mal 4 cm. Büroklammer 3 cm lang wird 15 cm lang.",
      "niveau": 0,
      "z": 0,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "zeichnen",
      "n": 1,
      "h": 100,
      "fb": 0,
@@ -744,18 +743,18 @@
      "grund": "cm",
      "titel": "",
      "z": 0,
-     "lin": ""
+     "lin": "",
+     "typ": "zeichnen"
     },
     {
-     "typ": "aufgabe",
      "anw": "Karte 1 : 25 000. Fülle die Tabelle aus.",
      "loesung": "2 cm = 500 m, 4 cm = 1 km, 6 cm = 1 km 500 m, 10 cm = 2 km 500 m",
      "niveau": 0,
      "z": 0,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "auf der Karte",
@@ -777,7 +776,6 @@
      "zl": 2,
      "sp": 6,
      "kopf": true,
-     "kopfSp": true,
      "zh": 11,
      "kh": 8,
      "align": "mitte",
@@ -785,7 +783,9 @@
      "spB": "",
      "ganz": true,
      "linien": "alle",
-     "farbe": "grau"
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": true
     }
    ]
   }

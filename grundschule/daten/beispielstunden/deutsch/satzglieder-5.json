@@ -506,15 +506,14 @@
    },
    "bs": [
     {
-     "typ": "aufgabe",
      "anw": "Kreise in jedem Satz die Teile des Prädikats ein. Zeichne die Klammer. Trage die Teile in die Tabelle ein.",
      "loesung": "",
      "niveau": 0,
      "z": 0,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Satz",
@@ -556,18 +555,22 @@
      "sp": 3,
      "kopf": true,
      "zh": 16,
+     "kh": 0,
+     "align": "links",
      "breiten": "eigen",
      "spB": "100,35,0",
+     "ganz": false,
      "linien": "alle",
-     "farbe": "grau"
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "aufgabe",
      "anw": "Ein Satz hat keine Klammer. Erkläre, warum.",
      "loesung": "„schläft“ ist das ganze Prädikat, es braucht keinen zweiten Teil.",
      "niveau": 3,
      "z": 3,
-     "lin": "4"
+     "lin": "4",
+     "typ": "aufgabe"
     }
    ]
   }

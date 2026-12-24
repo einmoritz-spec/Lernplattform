@@ -829,14 +829,14 @@
    },
    "bs": [
     {
-     "typ": "aufgabe",
      "anw": "Schreibe deine Lexikonkarte. Nimm eigene Wörter.",
      "loesung": "Zum Beispiel: Der Igel. Er frisst Käfer. Er schläft im Winter. Mein Tierbuch, Seite 24.",
+     "niveau": 0,
      "z": 0,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Stichwort",
@@ -862,27 +862,35 @@
      "zl": 5,
      "sp": 2,
      "kopf": false,
-     "kopfSp": true,
+     "zh": 20,
+     "kh": 0,
      "align": "links",
      "breiten": "eigen",
      "spB": "40,0",
+     "ganz": false,
+     "linien": "alle",
      "farbe": "grau",
-     "zh": 20,
-     "linien": "alle"
+     "typ": "tabelle",
+     "kopfSp": true
     },
     {
-     "typ": "aufgabe",
      "anw": "Male dazu ein kleines Bild.",
      "loesung": "Ein eigenes Bild zum Stichwort.",
+     "niveau": 0,
      "z": 0,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "zeichnen",
      "n": 1,
      "h": 62,
+     "fb": 0,
      "rahmen": "voll",
-     "titel": ""
+     "grund": "",
+     "titel": "",
+     "z": 0,
+     "lin": "",
+     "typ": "zeichnen"
     }
    ]
   }

@@ -625,15 +625,14 @@
    },
    "bs": [
     {
-     "typ": "aufgabe",
      "anw": "Mein Anliegen: Ich möchte … Schreibe einen Satz.",
-     "z": 2,
+     "loesung": "Zum Beispiel: Ich möchte eine Ausleihkiste für die Pause.",
      "niveau": 0,
+     "z": 2,
      "lin": "4",
-     "loesung": "Zum Beispiel: Ich möchte eine Ausleihkiste für die Pause."
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Frage",
@@ -665,25 +664,29 @@
      "kopf": true,
      "zh": 15,
      "kh": 0,
+     "align": "links",
      "breiten": "eigen",
      "spB": "68, 0",
+     "ganz": false,
      "linien": "alle",
-     "farbe": "grau"
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "aufgabe",
      "anw": "Schreibe deine drei besten Gründe auf drei Streifen. Auf jeden Streifen kommt ein Grund.",
-     "z": 0,
+     "loesung": "",
      "niveau": 1,
-     "loesung": ""
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Für Profis: Was könnte jemand dagegen sagen? Schreibe einen Einwand und deine Antwort.",
-     "z": 3,
+     "loesung": "Zum Beispiel: Einwand: Die Bälle gehen verloren. Antwort: Zwei Kinder zählen sie nach jeder Pause.",
      "niveau": 3,
+     "z": 3,
      "lin": "4",
-     "loesung": "Zum Beispiel: Einwand: Die Bälle gehen verloren. Antwort: Zwei Kinder zählen sie nach jeder Pause."
+     "typ": "aufgabe"
     }
    ]
   },
@@ -698,14 +701,13 @@
    },
    "bs": [
     {
-     "typ": "kasten",
      "titel": "So geht es",
      "text": "Schreibe in jedes Feld nur **Stichwörter**. Unterstreiche ein Wort, das du betonst. Setze **|** für eine Pause.",
      "stil": "tipp",
-     "align": "links"
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Teil der Rede",
@@ -737,18 +739,21 @@
      "kopf": true,
      "zh": 25,
      "kh": 0,
+     "align": "links",
      "breiten": "eigen",
      "spB": "56, 0",
+     "ganz": false,
      "linien": "alle",
-     "farbe": "grau"
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "aufgabe",
      "anw": "Für Profis: Nenne vor deinem stärksten Grund den Einwand und antworte darauf.",
-     "z": 2,
+     "loesung": "Zum Beispiel: Vielleicht sagt ihr: Bälle gehen verloren. Dann zählen zwei Kinder sie nach.",
      "niveau": 3,
+     "z": 2,
      "lin": "4",
-     "loesung": "Zum Beispiel: Vielleicht sagt ihr: Bälle gehen verloren. Dann zählen zwei Kinder sie nach."
+     "typ": "aufgabe"
     }
    ]
   }

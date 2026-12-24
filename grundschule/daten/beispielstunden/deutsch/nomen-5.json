@@ -769,15 +769,14 @@
    },
    "bs": [
     {
-     "typ": "aufgabe",
      "anw": "Schreibe in jede Zeile Begleiter und Nomen. Unterstreiche, was sich ändert.",
      "loesung": "",
      "niveau": 0,
      "z": 0,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Frage und Fall",
@@ -814,26 +813,30 @@
      "sp": 4,
      "kopf": true,
      "zh": 14,
+     "kh": 0,
+     "align": "links",
      "breiten": "eigen",
      "spB": "52,42,42,0",
+     "ganz": false,
      "linien": "alle",
-     "farbe": "grau"
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "aufgabe",
      "anw": "Schreibe dieselben vier Formen für „der Bär“ oder „der Löwe“.",
      "loesung": "der Bär, des Bären, dem Bären, den Bären",
      "niveau": 3,
      "z": 2,
-     "lin": "4"
+     "lin": "4",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Schreibe zwei Sätze aus dem Würfelspiel auf. Schreibe die Frage dazu.",
      "loesung": "z. B. Ich sehe den Hund. Wen?",
      "niveau": 0,
      "z": 3,
-     "lin": "4"
+     "lin": "4",
+     "typ": "aufgabe"
     }
    ]
   },
@@ -848,19 +851,18 @@
    },
    "bs": [
     {
-     "typ": "aufgabe",
      "anw": "Wähle ein Nomen. Schreibe zu jeder Frage einen Satz. Schneide die Streifen aus und verbinde sie an der rechten Seite mit einer Klammer. Lass dort Platz.",
-     "sym": [
-      "schreiben",
-      "schneiden"
-     ],
      "loesung": "z. B. Der Hund rennt. Die Leine des Hundes reißt. Ich helfe dem Hund. Ich sehe den Hund.",
      "niveau": 0,
      "z": 0,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe",
+     "sym": [
+      "schreiben",
+      "schneiden"
+     ]
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Wer? Was?",
@@ -883,10 +885,14 @@
      "sp": 2,
      "kopf": false,
      "zh": 34,
+     "kh": 0,
+     "align": "links",
      "breiten": "eigen",
      "spB": "34,0",
+     "ganz": false,
      "linien": "alle",
-     "farbe": "grau"
+     "farbe": "grau",
+     "typ": "tabelle"
     }
    ]
   }

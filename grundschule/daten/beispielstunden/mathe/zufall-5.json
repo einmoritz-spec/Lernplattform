@@ -598,7 +598,6 @@
    },
    "bs": [
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "unmöglich",
@@ -623,31 +622,32 @@
      "spB": "",
      "ganz": true,
      "linien": "alle",
-     "farbe": "grau"
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "aufgabe",
      "anw": "Male oder schreibe in jedes Feld etwas Eigenes.",
      "loesung": "Zum Beispiel: Ein Elefant wohnt in meinem Ranzen. Ich sehe heute einen Regenbogen. Ich höre heute ein Auto. Nach heute kommt morgen.",
      "niveau": 1,
      "z": 0,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Ist „selten“ dasselbe wie „unmöglich“? Schreibe einen Satz.",
      "loesung": "Nein. Selten kann passieren. Unmöglich passiert nie.",
      "niveau": 2,
      "z": 1,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Für Schnelle: Was ist wahrscheinlicher? Schreibe zwei deiner Sätze mit „wahrscheinlicher als“.",
      "loesung": "Zum Beispiel: Ein Auto hören ist wahrscheinlicher als einen Regenbogen sehen.",
      "niveau": 3,
      "z": 1,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   }

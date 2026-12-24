@@ -607,15 +607,14 @@
    },
    "bs": [
     {
-     "typ": "aufgabe",
      "anw": "Fülle die Tabelle aus. Rechne vom Kleinen zum Großen.",
      "loesung": "Zentimeterkästchen: 100, einhundert. Quadrat: 10 000, zehntausend. Streifen: 100 000, einhunderttausend. Wand: 1 000 000, eine Million.",
      "niveau": 0,
      "z": 0,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Das Stück",
@@ -653,18 +652,18 @@
      "spB": "62,50,0",
      "ganz": true,
      "linien": "alle",
-     "farbe": "grau"
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "aufgabe",
      "anw": "Schreibe die vier Zahlen in die Stellenwerttafel.",
      "loesung": "100: eine 1 bei H. 10 000: eine 1 bei ZT. 100 000: eine 1 bei HT. 1 000 000: eine 1 bei M, sonst Nullen.",
      "niveau": 0,
      "z": 0,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "M",
@@ -722,15 +721,16 @@
      "spB": "",
      "ganz": true,
      "linien": "alle",
-     "farbe": "grau"
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "aufgabe",
      "anw": "Von 10 000 zu 100 000 und von 100 000 zu 1 000 000 kommt jeweils eine Stelle dazu. Warum? Begründe in einem Satz.",
      "loesung": "Weil immer zehn gleiche Teile zum nächstgrößeren gebündelt werden.",
      "niveau": 0,
      "z": 2,
-     "lin": "4"
+     "lin": "4",
+     "typ": "aufgabe"
     }
    ]
   }

@@ -638,14 +638,15 @@
      "zl": 6,
      "sp": 2,
      "kopf": true,
-     "kopfSp": true,
      "zh": 14,
      "kh": 9,
      "align": "links",
      "breiten": "eigen",
      "spB": "38,0",
+     "ganz": false,
      "linien": "alle",
      "farbe": "grau",
+     "kopfSp": true,
      "typ": "tabelle"
     },
     {

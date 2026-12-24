@@ -550,15 +550,14 @@
    },
    "bs": [
     {
-     "typ": "aufgabe",
      "anw": "Spielt fünf Runden. Einmal würfeln, beide Figuren ziehen, dann die Rundenkarten aufdecken.",
      "loesung": "",
      "niveau": 0,
      "z": 0,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "1",
@@ -620,20 +619,24 @@
      "sp": 9,
      "kopf": false,
      "zh": 15,
+     "kh": 0,
      "align": "mitte",
      "breiten": "gleich",
-     "ganz": true
+     "spB": "",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "aufgabe",
      "anw": "Schreibe jede Runde auf.",
      "loesung": "",
      "niveau": 0,
      "z": 0,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Runde",
@@ -696,17 +699,22 @@
      "sp": 6,
      "kopf": true,
      "zh": 11,
+     "kh": 0,
      "align": "mitte",
      "breiten": "gleich",
-     "ganz": true
+     "spB": "",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "aufgabe",
      "anw": "Wie viele Felder liegt Lina am Ende vor Bo?",
      "loesung": "9 Felder, in jeder Gruppe gleich: Start 3 Felder Vorsprung, dazu Lina +3 und Bo −3.",
      "niveau": 0,
      "z": 2,
-     "lin": "4"
+     "lin": "4",
+     "typ": "aufgabe"
     }
    ]
   },
@@ -723,31 +731,34 @@
    },
    "bs": [
     {
-     "typ": "kasten",
      "titel": "Der Satz vom Anfang",
      "text": "Wer sich anstrengt, verdient viel.",
-     "stil": "rahmen"
+     "stil": "rahmen",
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "aufgabe",
      "anw": "Schreibe den Satz neu. Nenne zwei Gründe.",
      "loesung": "Zum Beispiel: Anstrengung hilft, aber wer krank ist oder wenig Geld zu Hause hat, hat es schwerer.",
      "niveau": 1,
      "z": 6,
-     "lin": "4"
+     "lin": "4",
+     "typ": "aufgabe"
     },
     {
-     "typ": "text",
      "text": "Hilfe: Anstrengung hilft, aber … Außerdem kommt es darauf an, ob … und welche Regeln …",
-     "gr": "normal"
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "aufgabe",
      "anw": "Erfinde eine neue Regel. Wem hilft sie und wer bezahlt sie?",
      "loesung": "Zum Beispiel: Schulbücher werden bezahlt. Sie hilft Kindern mit wenig Geld, bezahlt wird sie aus Steuern.",
      "niveau": 3,
      "z": 7,
-     "lin": "4"
+     "lin": "4",
+     "typ": "aufgabe"
     }
    ]
   }

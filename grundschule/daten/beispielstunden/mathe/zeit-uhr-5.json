@@ -678,13 +678,15 @@
    },
    "bs": [
     {
-     "typ": "uhr",
      "anw": "Zeichne beide Zeiger ein.",
-     "modus": "zeichnen",
+     "n": 3,
      "genau": "viertel",
+     "modus": "zeichnen",
      "text": "wort",
      "sprech": "",
      "satz": true,
+     "groesse": 42,
+     "typ": "uhr",
      "items": [
       [
        10,
@@ -699,18 +701,18 @@
        45
       ]
      ],
-     "n": 3,
-     "groesse": 42,
      "niveau": 1
     },
     {
-     "typ": "uhr",
      "anw": "Jetzt mit viertel und dreiviertel. Zeichne die Zeiger.",
-     "modus": "zeichnen",
+     "n": 3,
      "genau": "viertel",
+     "modus": "zeichnen",
      "text": "wort",
      "sprech": "regional",
      "satz": true,
+     "groesse": 42,
+     "typ": "uhr",
      "items": [
       [
        10,
@@ -725,25 +727,23 @@
        15
       ]
      ],
-     "n": 3,
-     "groesse": 42,
      "niveau": 2
     },
     {
-     "typ": "aufgabe",
      "anw": "Die Uhr zeigt 8.15 Uhr. Schreibe beide Namen auf.",
      "loesung": "Viertel nach acht. Viertel neun.",
      "niveau": 2,
      "z": 1,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Warum heißt es „viertel neun“, obwohl es noch nicht neun ist?",
      "loesung": "Von der Stunde bis neun Uhr ist erst ein Viertel vorbei.",
      "niveau": 3,
      "z": 2,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   }

@@ -646,13 +646,13 @@
    },
    "bs": [
     {
-     "typ": "abschreiben",
      "anw": "Schreibe die Sätze ab, so wie immer.",
      "wahl": "eigen",
      "text": "Mein Vater hat vier Vögel.\nEin Vogel sitzt auf dem Baum.\nDer Napf ist voll Futter.",
      "lin": "2",
      "schritte": false,
-     "wafarb": false
+     "wafarb": false,
+     "typ": "abschreiben"
     }
    ]
   },
@@ -667,19 +667,20 @@
    },
    "bs": [
     {
-     "typ": "kasten",
      "titel": "Meine vier Schritte",
      "text": "1. Lesen und merken\n2. Stolperstelle anschauen\n3. Verdeckt schreiben\n4. Vergleichen",
-     "stil": "merk"
+     "stil": "merk",
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "abschreiben",
      "anw": "Schreibe die Sätze ab. Nutze deine vier Schritte.",
      "wahl": "eigen",
      "text": "Ein Vogel singt am Morgen.\nVier Kinder hören ihm zu.\nDer Garten ist voll Blumen.",
      "lin": "2",
      "schritte": false,
-     "wafarb": false
+     "wafarb": false,
+     "typ": "abschreiben"
     }
    ]
   },
@@ -694,32 +695,41 @@
    },
    "bs": [
     {
-     "typ": "aufgabe",
      "anw": "Schreibe oder male, wie du jeden Schritt machst.",
+     "loesung": "",
      "niveau": 0,
-     "z": 0
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "zeichnen",
      "n": 2,
      "h": 50,
+     "fb": 0,
+     "rahmen": "voll",
+     "grund": "",
      "titel": "1. Lesen und merken\n2. Stolperstelle anschauen",
-     "rahmen": "voll",
      "z": 1,
-     "lin": "2"
+     "lin": "2",
+     "typ": "zeichnen"
     },
     {
-     "typ": "zeichnen",
      "n": 2,
      "h": 50,
-     "titel": "3. Verdeckt schreiben\n4. Vergleichen",
+     "fb": 0,
      "rahmen": "voll",
+     "grund": "",
+     "titel": "3. Verdeckt schreiben\n4. Vergleichen",
      "z": 1,
-     "lin": "2"
+     "lin": "2",
+     "typ": "zeichnen"
     },
     {
-     "typ": "text",
-     "text": "So lerne ich am liebsten: ☐ Dose   ☐ Laufen   ☐ Tauchen"
+     "text": "So lerne ich am liebsten: ☐ Dose   ☐ Laufen   ☐ Tauchen",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
     }
    ]
   }

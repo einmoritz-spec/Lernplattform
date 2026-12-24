@@ -687,7 +687,13 @@
      "sp": 3,
      "kopf": false,
      "zh": 10,
+     "kh": 0,
      "align": "mitte",
+     "breiten": "gleich",
+     "spB": "",
+     "ganz": false,
+     "linien": "alle",
+     "farbe": "grau",
      "typ": "tabelle"
     },
     {
@@ -716,10 +722,15 @@
      "zl": 3,
      "sp": 2,
      "kopf": false,
-     "kopfSp": true,
      "zh": 22,
+     "kh": 0,
+     "align": "links",
      "breiten": "eigen",
      "spB": "45,0",
+     "ganz": false,
+     "linien": "alle",
+     "farbe": "grau",
+     "kopfSp": true,
      "typ": "tabelle"
     },
     {
@@ -756,6 +767,12 @@
      "kopf": true,
      "zh": 10,
      "kh": 7,
+     "align": "links",
+     "breiten": "gleich",
+     "spB": "",
+     "ganz": false,
+     "linien": "alle",
+     "farbe": "grau",
      "typ": "tabelle"
     },
     {
@@ -780,7 +797,9 @@
     {
      "n": 2,
      "h": 75,
+     "fb": 0,
      "rahmen": "voll",
+     "grund": "",
      "titel": "vereinzelt\nnicht vereinzelt",
      "z": 1,
      "lin": "4",

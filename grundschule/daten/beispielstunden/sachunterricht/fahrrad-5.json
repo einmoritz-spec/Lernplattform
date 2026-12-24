@@ -577,11 +577,13 @@
    },
    "bs": [
     {
-     "typ": "text",
-     "text": "**Beobachtende:** Kreuze an, was du gesehen hast. **Ich:** Kreise am Ende meinen Stand ein."
+     "text": "**Beobachtende:** Kreuze an, was du gesehen hast. **Ich:** Kreise am Ende meinen Stand ein.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Schritt",
@@ -653,25 +655,31 @@
      "zl": 11,
      "sp": 4,
      "kopf": true,
+     "zh": 9,
+     "kh": 0,
+     "align": "links",
      "breiten": "eigen",
      "spB": "80,19,19,0",
-     "zh": 9
+     "ganz": false,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "aufgabe",
      "anw": "Schreibe auf: Wie biegst du an der Stelle auf dem Foto links ab? Begründe.",
      "loesung": "Zum Beispiel: Ich biege indirekt ab, weil viele Autos fahren und ich mich noch nicht sicher fühle.",
+     "niveau": 1,
      "z": 3,
      "lin": "4",
-     "niveau": 1
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Wann würdest du anders entscheiden? Nenne eine Bedingung.",
      "loesung": "Zum Beispiel: Ist kaum Verkehr und habe ich freie Sicht, biege ich direkt ab.",
+     "niveau": 3,
      "z": 2,
      "lin": "4",
-     "niveau": 3
+     "typ": "aufgabe"
     }
    ]
   }

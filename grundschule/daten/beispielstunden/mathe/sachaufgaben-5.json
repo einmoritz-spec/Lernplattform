@@ -661,23 +661,22 @@
    },
    "bs": [
     {
-     "typ": "aufgabe",
      "anw": "Schreibe eine Überschrift.",
      "loesung": "",
      "niveau": 0,
      "z": 1,
-     "lin": "2"
+     "lin": "2",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Male, was passiert.",
      "loesung": "",
      "niveau": 0,
      "z": 0,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "zeichnen",
      "n": 1,
      "h": 32,
      "fb": 0,
@@ -685,23 +684,24 @@
      "grund": "",
      "titel": "",
      "z": 0,
-     "lin": ""
+     "lin": "",
+     "typ": "zeichnen"
     },
     {
-     "typ": "aufgabe",
      "anw": "Schreibe deine Geschichte.",
      "loesung": "",
      "niveau": 0,
      "z": 4,
-     "lin": "2"
+     "lin": "2",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Schreibe deine Frage. Die Rechnung kommt auf die Rückseite.",
      "loesung": "",
      "niveau": 0,
      "z": 1,
-     "lin": "2"
+     "lin": "2",
+     "typ": "aufgabe"
     }
    ]
   }

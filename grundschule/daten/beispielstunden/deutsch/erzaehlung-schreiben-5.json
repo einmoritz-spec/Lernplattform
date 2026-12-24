@@ -603,13 +603,13 @@
    },
    "bs": [
     {
-     "typ": "aufgabe",
      "anw": "Lege die Bilder in die richtige Reihenfolge.",
-     "sym": [],
      "loesung": "Holen, heimziehen, schmücken, Geschenke",
      "niveau": 0,
      "z": 0,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe",
+     "sym": []
     },
     {
      "anw": "",
@@ -648,11 +648,11 @@
      ]
     },
     {
-     "typ": "text",
      "text": "Abbildungen: Christian Junklewitz, Zebrafanclub (Klett 2025)",
      "align": "links",
      "gr": "klein",
-     "zeilenNr": false
+     "zeilenNr": false,
+     "typ": "text"
     }
    ]
   },
@@ -667,58 +667,59 @@
    },
    "bs": [
     {
-     "typ": "aufgabe",
      "anw": "Lege die Bilder vor dich. Finde zuletzt eine Überschrift.",
      "loesung": "z. B. Ein Baum für uns",
      "niveau": 0,
      "z": 1,
-     "lin": "2"
+     "lin": "2",
+     "typ": "aufgabe"
     },
     {
-     "typ": "kasten",
      "titel": "Wörter",
      "text": "Schlitten, Baum, Kugeln, Geschenke, ging, sägte, zog, trug, schmückte, rief, freute sich",
-     "stil": "rahmen"
+     "stil": "rahmen",
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "aufgabe",
      "anw": "Bild 1: Schreibe einen Satz oder mehr.",
      "loesung": "z. B. Papa und Lea gingen in den Wald.",
      "niveau": 0,
      "z": 2,
-     "lin": "2"
+     "lin": "2",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Bild 2:",
      "loesung": "z. B. Sie zogen den Baum heim.",
      "niveau": 0,
      "z": 2,
-     "lin": "2"
+     "lin": "2",
+     "typ": "aufgabe"
     },
     {
      "typ": "umbruch"
     },
     {
-     "typ": "aufgabe",
      "anw": "Bild 3:",
      "loesung": "z. B. Sie schmückten den Baum.",
      "niveau": 0,
      "z": 2,
-     "lin": "2"
+     "lin": "2",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Bild 4:",
      "loesung": "z. B. „Geschenke!“, rief Lea.",
      "niveau": 0,
      "z": 2,
-     "lin": "2"
+     "lin": "2",
+     "typ": "aufgabe"
     },
     {
-     "typ": "selbst",
      "text": "So gut habe ich erzählt:",
-     "art": "smileys"
+     "art": "smileys",
+     "typ": "selbst"
     }
    ]
   },
@@ -733,20 +734,20 @@
    },
    "bs": [
     {
-     "typ": "aufgabe",
      "anw": "Finde zuletzt eine Überschrift. Sie darf das Ende nicht verraten.",
      "loesung": "z. B. Wer war am Fenster?",
      "niveau": 0,
      "z": 1,
-     "lin": "2"
+     "lin": "2",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Schreibe deine Geschichte zu den vier Bildern. Erzähle auch, was dazwischen passiert. Lass eine Figur sprechen. Reicht der Platz nicht, schreibe hinten weiter.",
      "loesung": "Eigene Geschichte mit wörtlicher Rede",
      "niveau": 0,
      "z": 8,
-     "lin": "2"
+     "lin": "2",
+     "typ": "aufgabe"
     }
    ]
   }

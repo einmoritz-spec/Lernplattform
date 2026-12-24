@@ -626,15 +626,14 @@
    },
    "bs": [
     {
-     "typ": "aufgabe",
      "anw": "Schreibe jede Zahl, die du hörst, in die Stellenwerttafel. Trage in leere Stellen eine 0 ein. Schreibe sie dann noch einmal als Zahl.",
      "loesung": "",
      "niveau": 0,
      "z": 0,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Gehört",
@@ -683,10 +682,10 @@
      "spB": "22,0,0,0,0,0,0",
      "ganz": true,
      "linien": "alle",
-     "farbe": "grau"
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "1.",
@@ -709,23 +708,24 @@
      "spB": "",
      "ganz": true,
      "linien": "alle",
-     "farbe": "grau"
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "aufgabe",
      "anw": "Nimm die Karten 4, 2, 0, 0, 0, 0. Schreibe möglichst viele verschiedene sechsstellige Zahlen auf. Lies sie deinem Partnerkind vor. Hast du alle? Dann nummeriere sie von groß (1) nach klein.",
      "loesung": "420 000, 402 000, 400 200, 400 020, 400 002, 240 000, 204 000, 200 400, 200 040, 200 004",
      "niveau": 0,
      "z": 4,
-     "lin": "4"
+     "lin": "4",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Unser Lesetipp für große Zahlen:",
      "loesung": "Zum Beispiel: Höre auf das Wort tausend. Links davon stehen die Tausender, rechts davon immer genau drei Stellen.",
      "niveau": 0,
      "z": 2,
-     "lin": "4"
+     "lin": "4",
+     "typ": "aufgabe"
     }
    ]
   },
@@ -740,15 +740,14 @@
    },
    "bs": [
     {
-     "typ": "aufgabe",
      "anw": "Schreibe jede Zahl, die du hörst, in die Stellenwerttafel. Trage in leere Stellen eine 0 ein. Schreibe sie dann noch einmal als Zahl.",
      "loesung": "",
      "niveau": 0,
      "z": 0,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Gehört",
@@ -789,10 +788,10 @@
      "spB": "22,0,0,0,0",
      "ganz": true,
      "linien": "alle",
-     "farbe": "grau"
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "1.",
@@ -815,23 +814,24 @@
      "spB": "",
      "ganz": true,
      "linien": "alle",
-     "farbe": "grau"
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "aufgabe",
      "anw": "Nimm die Karten 4, 2, 0, 0. Schreibe möglichst viele verschiedene vierstellige Zahlen auf. Lies sie deinem Partnerkind vor.",
      "loesung": "4 200, 4 020, 4 002, 2 400, 2 040, 2 004",
      "niveau": 0,
      "z": 3,
-     "lin": "4"
+     "lin": "4",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Unser Lesetipp für große Zahlen:",
      "loesung": "Zum Beispiel: Höre auf das Wort tausend. Links davon stehen die Tausender, rechts davon immer genau drei Stellen.",
      "niveau": 0,
      "z": 2,
-     "lin": "4"
+     "lin": "4",
+     "typ": "aufgabe"
     }
    ]
   }

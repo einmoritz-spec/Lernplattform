@@ -566,31 +566,33 @@
    },
    "bs": [
     {
-     "typ": "aufgabe",
      "anw": "Schneide den Stängel auf. Zeichne den Querschnitt und den Längsschnitt.",
+     "loesung": "Farbige Punkte im Querschnitt, farbige Streifen im Längsschnitt.",
+     "niveau": 0,
      "z": 0,
      "lin": "",
-     "loesung": "Farbige Punkte im Querschnitt, farbige Streifen im Längsschnitt."
+     "typ": "aufgabe"
     },
     {
-     "typ": "zeichnen",
      "n": 2,
      "h": 55,
+     "fb": 0,
      "rahmen": "voll",
      "grund": "",
      "titel": "Querschnitt\nLängsschnitt",
      "z": 0,
-     "lin": ""
+     "lin": "",
+     "typ": "zeichnen"
     },
     {
-     "typ": "aufgabe",
      "anw": "Vermute zuerst. Lies dann an den Gläsern von gestern ab, wie viel Wasser fehlt.",
+     "loesung": "Mit Blättern fehlt mehr Wasser.",
+     "niveau": 0,
      "z": 0,
      "lin": "",
-     "loesung": "Mit Blättern fehlt mehr Wasser."
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Zweig",
@@ -613,30 +615,34 @@
      "kopf": true,
      "zh": 14,
      "kh": 14,
+     "align": "links",
      "breiten": "gleich",
+     "spB": "",
+     "ganz": true,
      "linien": "alle",
      "farbe": "grau",
-     "ganz": true
+     "typ": "tabelle"
     },
     {
-     "typ": "aufgabe",
      "anw": "Was siehst du in den Tüten?",
+     "loesung": "In der Tüte mit Blättern sind Tropfen.",
+     "niveau": 0,
      "z": 2,
      "lin": "3",
-     "loesung": "In der Tüte mit Blättern sind Tropfen."
+     "typ": "aufgabe"
     },
     {
      "typ": "umbruch"
     },
     {
-     "typ": "aufgabe",
      "anw": "Schreibe an die Zahlen: Wurzelhaare, Leitungsbahnen, Spaltöffnungen, Luft. Zeichne mit Pfeilen den Weg des Wassers.",
+     "loesung": "1 Wurzelhaare, 2 Leitungsbahnen, 3 Spaltöffnungen, 4 Luft.",
+     "niveau": 0,
      "z": 0,
      "lin": "",
-     "loesung": "1 Wurzelhaare, 2 Leitungsbahnen, 3 Spaltöffnungen, 4 Luft."
+     "typ": "aufgabe"
     },
     {
-     "typ": "bild",
      "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9Jy0xMCAwIDIyMiAxODgnIHdpZHRoPSc4ODgnIGhlaWdodD0nNzUyJyBmaWxsPSdub25lJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzEuNScgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJyBzdHJva2UtbGluZWpvaW49J3JvdW5kJyBmb250LWZhbWlseT0nc2Fucy1zZXJpZic+PHBhdGggZD0nTTEwIDExOGgxODAnIHN0cm9rZS13aWR0aD0nMicvPjxwYXRoIGQ9J00xNCAxMjRoOE00MCAxMzJoOE0xNjAgMTI2aDhNMTgwIDE0MGg4TTI0IDE1MGg4TTE3MCAxNTJoOCcgLz48cGF0aCBkPSdNOTcgMTE4djE4YzAgOC04IDE0LTIyIDIyTTk3IDEzNmMwIDEwIDIgMTggNCAzME05NyAxMzBjMTAgOCAyMiAxMiAzNCAxNCcgc3Ryb2tlLXdpZHRoPSczJy8+PHBhdGggZD0nTTc2IDE1NmwtNSAzTTc2IDE1Nmw1IDQnLz48cGF0aCBkPSdNODIgMTUxbC01IDNNODIgMTUxbDUgNCcvPjxwYXRoIGQ9J003MiAxNjBsLTUgM003MiAxNjBsNSA0Jy8+PHBhdGggZD0nTTk5IDE1MmwtNSAzTTk5IDE1Mmw1IDQnLz48cGF0aCBkPSdNMTAwIDE2MGwtNSAzTTEwMCAxNjBsNSA0Jy8+PHBhdGggZD0nTTEwMCAxNDZsLTUgM00xMDAgMTQ2bDUgNCcvPjxwYXRoIGQ9J00xMTggMTQybC01IDNNMTE4IDE0Mmw1IDQnLz48cGF0aCBkPSdNMTI1IDE0M2wtNSAzTTEyNSAxNDNsNSA0Jy8+PHBhdGggZD0nTTExMSAxMzhsLTUgM00xMTEgMTM4bDUgNCcvPjxwYXRoIGQ9J005MiAxMThWMzRNMTAyIDExOFYzNCcgc3Ryb2tlLXdpZHRoPScyJy8+PHBhdGggZD0nTTkyIDgwQzcwIDU2IDQ2IDYwIDM2IDc0YzIwIDE4IDQyIDE4IDU2IDZ6Jy8+PHBhdGggZD0nTTkyIDgwTDQ4IDc0Jy8+PHBhdGggZD0nTTEwMiA2MmMyMi0yNCA0Ni0yMCA1Ni02LTIwIDE4LTQyIDE4LTU2IDZ6Jy8+PHBhdGggZD0nTTEwMiA2Mmw0NC02Jy8+PGNpcmNsZSBjeD0nOTcnIGN5PScyNCcgcj0nOScvPjxjaXJjbGUgY3g9Jzk3JyBjeT0nMTAnIHI9JzcnLz48Y2lyY2xlIGN4PScxMTAnIGN5PScxOCcgcj0nNycvPjxjaXJjbGUgY3g9Jzg0JyBjeT0nMTgnIHI9JzcnLz48cmVjdCB4PSctOCcgeT0nMTY2JyB3aWR0aD0nNjgnIGhlaWdodD0nMTgnIGZpbGw9J3doaXRlJy8+PHRleHQgeD0nLTQnIHk9JzE3OScgZm9udC1zaXplPScxMCcgZmlsbD0nYmxhY2snIHN0cm9rZT0nbm9uZSc+MTwvdGV4dD48cGF0aCBkPSdNNjAgMTY3TDc1IDE1OCcgc3Ryb2tlLWRhc2hhcnJheT0nMyAzJy8+PHJlY3QgeD0nMTM4JyB5PSc5Nicgd2lkdGg9JzcyJyBoZWlnaHQ9JzE4JyBmaWxsPSd3aGl0ZScvPjx0ZXh0IHg9JzE0MicgeT0nMTA5JyBmb250LXNpemU9JzEwJyBmaWxsPSdibGFjaycgc3Ryb2tlPSdub25lJz4yPC90ZXh0PjxwYXRoIGQ9J00xMzggMTA1LjBMMTAyIDEwMCcgc3Ryb2tlLWRhc2hhcnJheT0nMyAzJy8+PHJlY3QgeD0nLTgnIHk9JzI4JyB3aWR0aD0nNjgnIGhlaWdodD0nMTgnIGZpbGw9J3doaXRlJy8+PHRleHQgeD0nLTQnIHk9JzQxJyBmb250LXNpemU9JzEwJyBmaWxsPSdibGFjaycgc3Ryb2tlPSdub25lJz4zPC90ZXh0PjxwYXRoIGQ9J00yNi4wIDQ2TDQ1IDY4JyBzdHJva2UtZGFzaGFycmF5PSczIDMnLz48cmVjdCB4PScxNDAnIHk9JzInIHdpZHRoPSc3MCcgaGVpZ2h0PScxOCcgZmlsbD0nd2hpdGUnLz48dGV4dCB4PScxNDQnIHk9JzE1JyBmb250LXNpemU9JzEwJyBmaWxsPSdibGFjaycgc3Ryb2tlPSdub25lJz40PC90ZXh0PjxwYXRoIGQ9J00xNjkuMCAyMEwxNTAgNDAnIHN0cm9rZS1kYXNoYXJyYXk9JzMgMycvPjwvc3ZnPg==",
      "ratio": 1.043,
      "breite": 90,
@@ -645,6 +651,7 @@
      "unter": "",
      "bmm": 150,
      "loesung": "",
+     "typ": "bild",
      "bilder": [
       {
        "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9Jy0xMCAwIDIyMiAxODgnIHdpZHRoPSc4ODgnIGhlaWdodD0nNzUyJyBmaWxsPSdub25lJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzEuNScgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJyBzdHJva2UtbGluZWpvaW49J3JvdW5kJyBmb250LWZhbWlseT0nc2Fucy1zZXJpZic+PHBhdGggZD0nTTEwIDExOGgxODAnIHN0cm9rZS13aWR0aD0nMicvPjxwYXRoIGQ9J00xNCAxMjRoOE00MCAxMzJoOE0xNjAgMTI2aDhNMTgwIDE0MGg4TTI0IDE1MGg4TTE3MCAxNTJoOCcgLz48cGF0aCBkPSdNOTcgMTE4djE4YzAgOC04IDE0LTIyIDIyTTk3IDEzNmMwIDEwIDIgMTggNCAzME05NyAxMzBjMTAgOCAyMiAxMiAzNCAxNCcgc3Ryb2tlLXdpZHRoPSczJy8+PHBhdGggZD0nTTc2IDE1NmwtNSAzTTc2IDE1Nmw1IDQnLz48cGF0aCBkPSdNODIgMTUxbC01IDNNODIgMTUxbDUgNCcvPjxwYXRoIGQ9J003MiAxNjBsLTUgM003MiAxNjBsNSA0Jy8+PHBhdGggZD0nTTk5IDE1MmwtNSAzTTk5IDE1Mmw1IDQnLz48cGF0aCBkPSdNMTAwIDE2MGwtNSAzTTEwMCAxNjBsNSA0Jy8+PHBhdGggZD0nTTEwMCAxNDZsLTUgM00xMDAgMTQ2bDUgNCcvPjxwYXRoIGQ9J00xMTggMTQybC01IDNNMTE4IDE0Mmw1IDQnLz48cGF0aCBkPSdNMTI1IDE0M2wtNSAzTTEyNSAxNDNsNSA0Jy8+PHBhdGggZD0nTTExMSAxMzhsLTUgM00xMTEgMTM4bDUgNCcvPjxwYXRoIGQ9J005MiAxMThWMzRNMTAyIDExOFYzNCcgc3Ryb2tlLXdpZHRoPScyJy8+PHBhdGggZD0nTTkyIDgwQzcwIDU2IDQ2IDYwIDM2IDc0YzIwIDE4IDQyIDE4IDU2IDZ6Jy8+PHBhdGggZD0nTTkyIDgwTDQ4IDc0Jy8+PHBhdGggZD0nTTEwMiA2MmMyMi0yNCA0Ni0yMCA1Ni02LTIwIDE4LTQyIDE4LTU2IDZ6Jy8+PHBhdGggZD0nTTEwMiA2Mmw0NC02Jy8+PGNpcmNsZSBjeD0nOTcnIGN5PScyNCcgcj0nOScvPjxjaXJjbGUgY3g9Jzk3JyBjeT0nMTAnIHI9JzcnLz48Y2lyY2xlIGN4PScxMTAnIGN5PScxOCcgcj0nNycvPjxjaXJjbGUgY3g9Jzg0JyBjeT0nMTgnIHI9JzcnLz48cmVjdCB4PSctOCcgeT0nMTY2JyB3aWR0aD0nNjgnIGhlaWdodD0nMTgnIGZpbGw9J3doaXRlJy8+PHRleHQgeD0nLTQnIHk9JzE3OScgZm9udC1zaXplPScxMCcgZmlsbD0nYmxhY2snIHN0cm9rZT0nbm9uZSc+MTwvdGV4dD48cGF0aCBkPSdNNjAgMTY3TDc1IDE1OCcgc3Ryb2tlLWRhc2hhcnJheT0nMyAzJy8+PHRleHQgeD0nNicgeT0nMTc5JyBmb250LXNpemU9JzYuNCcgZmlsbD0ncmVkJyBzdHJva2U9J25vbmUnPld1cnplbGhhYXJlPC90ZXh0PjxyZWN0IHg9JzEzOCcgeT0nOTYnIHdpZHRoPSc3MicgaGVpZ2h0PScxOCcgZmlsbD0nd2hpdGUnLz48dGV4dCB4PScxNDInIHk9JzEwOScgZm9udC1zaXplPScxMCcgZmlsbD0nYmxhY2snIHN0cm9rZT0nbm9uZSc+MjwvdGV4dD48cGF0aCBkPSdNMTM4IDEwNS4wTDEwMiAxMDAnIHN0cm9rZS1kYXNoYXJyYXk9JzMgMycvPjx0ZXh0IHg9JzE1MCcgeT0nMTA5JyBmb250LXNpemU9JzYuNCcgZmlsbD0ncmVkJyBzdHJva2U9J25vbmUnPkxlaXR1bmdzYmFobmVuPC90ZXh0PjxyZWN0IHg9Jy04JyB5PScyOCcgd2lkdGg9JzY4JyBoZWlnaHQ9JzE4JyBmaWxsPSd3aGl0ZScvPjx0ZXh0IHg9Jy00JyB5PSc0MScgZm9udC1zaXplPScxMCcgZmlsbD0nYmxhY2snIHN0cm9rZT0nbm9uZSc+MzwvdGV4dD48cGF0aCBkPSdNMjYuMCA0Nkw0NSA2OCcgc3Ryb2tlLWRhc2hhcnJheT0nMyAzJy8+PHRleHQgeD0nNicgeT0nNDEnIGZvbnQtc2l6ZT0nNi40JyBmaWxsPSdyZWQnIHN0cm9rZT0nbm9uZSc+U3BhbHTDtmZmbnVuZ2VuPC90ZXh0PjxyZWN0IHg9JzE0MCcgeT0nMicgd2lkdGg9JzcwJyBoZWlnaHQ9JzE4JyBmaWxsPSd3aGl0ZScvPjx0ZXh0IHg9JzE0NCcgeT0nMTUnIGZvbnQtc2l6ZT0nMTAnIGZpbGw9J2JsYWNrJyBzdHJva2U9J25vbmUnPjQ8L3RleHQ+PHBhdGggZD0nTTE2OS4wIDIwTDE1MCA0MCcgc3Ryb2tlLWRhc2hhcnJheT0nMyAzJy8+PHRleHQgeD0nMTUyJyB5PScxNScgZm9udC1zaXplPSc2LjQnIGZpbGw9J3JlZCcgc3Ryb2tlPSdub25lJz5MdWZ0PC90ZXh0PjxnIHN0cm9rZT0ncmVkJyBzdHJva2Utd2lkdGg9JzIuNSc+PHBhdGggZD0nTTcyIDE3MEw5MCAxNDJNOTAgMTQybC03IDNNOTAgMTQybDEgOE05NyAxMTJWNDhNOTcgNDhsLTQgN005NyA0OGw0IDdNMTA4IDU2TDE0MCA1ME0xNDAgNTBsLTgtM00xNDAgNTBsLTYgNU0xNDggNTBsMTItMThNMTYwIDMybC04IDNNMTYwIDMybDAgOScvPjwvZz48L3N2Zz4=",
@@ -653,12 +660,12 @@
      ]
     },
     {
-     "typ": "aufgabe",
      "anw": "Bei Trockenheit macht die Pflanze ihre Spaltöffnungen enger. Was spart sie? Was bekommt sie dann weniger?",
+     "loesung": "Sie spart Wasser. Sie bekommt weniger Kohlenstoffdioxid und kann weniger Fotosynthese machen.",
      "niveau": 3,
      "z": 3,
      "lin": "3",
-     "loesung": "Sie spart Wasser. Sie bekommt weniger Kohlenstoffdioxid und kann weniger Fotosynthese machen."
+     "typ": "aufgabe"
     }
    ]
   }

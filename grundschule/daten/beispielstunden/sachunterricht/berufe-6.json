@@ -581,6 +581,7 @@
      "align": "links",
      "breiten": "eigen",
      "spB": "0,16,16,38",
+     "ganz": false,
      "linien": "alle",
      "farbe": "grau",
      "typ": "tabelle"

@@ -662,10 +662,15 @@
      "zl": 3,
      "sp": 2,
      "kopf": false,
-     "kopfSp": true,
      "zh": 18,
+     "kh": 0,
+     "align": "links",
      "breiten": "eigen",
      "spB": "40,0",
+     "ganz": false,
+     "linien": "alle",
+     "farbe": "grau",
+     "kopfSp": true,
      "typ": "tabelle"
     },
     {
@@ -700,6 +705,12 @@
      "kopf": true,
      "zh": 22,
      "kh": 7,
+     "align": "links",
+     "breiten": "gleich",
+     "spB": "",
+     "ganz": false,
+     "linien": "alle",
+     "farbe": "grau",
      "typ": "tabelle"
     }
    ]

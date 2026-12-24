@@ -526,8 +526,6 @@
      "anw": "Setze zuerst die Kästchen für das Ergebnis, dann rechne. Male jede Null im Ergebnis farbig an. Rechne die Probe mit Mal auf das freie Karo.",
      "aufbau": "zufall",
      "op": ":",
-     "eigenAn": true,
-     "eigSchr": "2432 : 8\n8760 : 4\n3120 : 6",
      "n": 3,
      "stellen": 4,
      "summanden": 2,
@@ -535,6 +533,8 @@
      "mitRest": false,
      "frage": false,
      "fz": 2,
+     "eigenAn": true,
+     "eigSchr": "2432 : 8\n8760 : 4\n3120 : 6",
      "typ": "schriftlich",
      "niveau": 1,
      "items": [
@@ -565,8 +565,6 @@
      "anw": "Sage vorher, wo die Null steht. Rechne dann.",
      "aufbau": "zufall",
      "op": ":",
-     "eigenAn": true,
-     "eigSchr": "2842 : 7\n12246 : 6\n4860 : 9",
      "n": 3,
      "stellen": 4,
      "summanden": 2,
@@ -574,6 +572,8 @@
      "mitRest": false,
      "frage": false,
      "fz": 2,
+     "eigenAn": true,
+     "eigSchr": "2842 : 7\n12246 : 6\n4860 : 9",
      "typ": "schriftlich",
      "niveau": 2,
      "items": [
@@ -604,8 +604,6 @@
      "anw": "Hier sind es zwei Nullen.",
      "aufbau": "zufall",
      "op": ":",
-     "eigenAn": true,
-     "eigSchr": "6018 : 6\n40030 : 5",
      "n": 2,
      "stellen": 4,
      "summanden": 2,
@@ -613,6 +611,8 @@
      "mitRest": false,
      "frage": false,
      "fz": 2,
+     "eigenAn": true,
+     "eigSchr": "6018 : 6\n40030 : 5",
      "typ": "schriftlich",
      "niveau": 3,
      "items": [
@@ -633,12 +633,12 @@
      ]
     },
     {
-     "typ": "aufgabe",
      "anw": "Baue eine eigene Aufgabe mit Null im Ergebnis. Denke rückwärts: Ergebnis mal Teiler.",
      "loesung": "Zum Beispiel 405 · 6 = 2 430, also 2 430 : 6 = 405.",
      "niveau": 0,
      "z": 4,
-     "lin": "k5"
+     "lin": "k5",
+     "typ": "aufgabe"
     }
    ]
   }

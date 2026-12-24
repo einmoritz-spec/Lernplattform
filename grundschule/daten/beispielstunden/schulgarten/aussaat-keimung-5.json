@@ -588,18 +588,25 @@
    },
    "bs": [
     {
-     "typ": "aufgabe",
      "anw": "Zeichne einen Keimling. Beschrifte Keimblatt, Laubblatt und Stängel.",
-     "z": 0
+     "loesung": "",
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "zeichnen",
      "n": 1,
-     "h": 55
+     "h": 55,
+     "fb": 0,
+     "rahmen": "voll",
+     "grund": "",
+     "titel": "",
+     "z": 0,
+     "lin": "",
+     "typ": "zeichnen"
     },
     {
-     "typ": "tabelle",
-     "anw": "In welcher Reihenfolge geht der Umzug? Schreibe 1 bis 6 in die erste Spalte.",
      "zellen": [
       [
        "Nr.",
@@ -633,26 +640,34 @@
      "zl": 7,
      "sp": 2,
      "kopf": true,
+     "zh": 9,
+     "kh": 9,
+     "align": "links",
      "breiten": "eigen",
      "spB": "18,0",
-     "zh": 9,
-     "kh": 9
+     "ganz": false,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "anw": "In welcher Reihenfolge geht der Umzug? Schreibe 1 bis 6 in die erste Spalte."
     },
     {
-     "typ": "aufgabe",
      "anw": "Warum fasst du am Keimblatt an und nicht am Stängel?",
      "loesung": "Fehlt ein Keimblatt, hat die Pflanze noch andere Blätter. Ein geknickter Stängel bedeutet ihren Tod.",
-     "z": 2
+     "niveau": 0,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Warum bekommen die Keimlinge eigene Töpfe?",
      "loesung": "Sie haben mehr Platz und bekommen mit der neuen Erde mehr Mineralstoffe.",
-     "z": 2
+     "niveau": 0,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
-     "anw": "Vergleiche. Trage heute die Startwerte ein und in 14 Tagen die neuen.",
      "zellen": [
       [
        "",
@@ -693,23 +708,32 @@
      "zl": 7,
      "sp": 3,
      "kopf": true,
-     "kopfSp": true,
      "zh": 10,
      "kh": 9,
-     "ganz": true
+     "align": "links",
+     "breiten": "gleich",
+     "spB": "",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "anw": "Vergleiche. Trage heute die Startwerte ein und in 14 Tagen die neuen.",
+     "kopfSp": true
     },
     {
-     "typ": "aufgabe",
      "anw": "Begründe deine Vermutung. Was muss bei beiden Töpfen gleich sein?",
      "loesung": "Die einzelne Pflanze, weil sie mehr Platz hat. Gleich sein müssen Topf, Erde, Wasser, Fensterplatz und Alter.",
+     "niveau": 3,
      "z": 3,
-     "niveau": 3
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "kasten",
      "titel": "So geht es bis ins Beet",
+     "text": "Hell stellen und feucht halten.\nVor dem Auspflanzen draußen abhärten: ohne Frost und ohne pralle Sonne.\nTomaten erst ab dem 15. Mai ins Beet, etwas tiefer als im Topf.",
      "stil": "tipp",
-     "text": "Hell stellen und feucht halten.\nVor dem Auspflanzen draußen abhärten: ohne Frost und ohne pralle Sonne.\nTomaten erst ab dem 15. Mai ins Beet, etwas tiefer als im Topf."
+     "align": "links",
+     "typ": "kasten"
     }
    ]
   }

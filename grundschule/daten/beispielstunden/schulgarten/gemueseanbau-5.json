@@ -605,8 +605,6 @@
    },
    "bs": [
     {
-     "typ": "tabelle",
-     "anw": "Prüfe das Nachbarbeet. Kreuze an.",
      "zellen": [
       [
        "Das prüfen wir",
@@ -637,14 +635,18 @@
      "zl": 5,
      "sp": 3,
      "kopf": true,
+     "zh": 12,
+     "kh": 9,
+     "align": "links",
      "breiten": "eigen",
      "spB": "0,20,20",
-     "zh": 12,
-     "kh": 9
+     "ganz": false,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "anw": "Prüfe das Nachbarbeet. Kreuze an."
     },
     {
-     "typ": "tabelle",
-     "anw": "Nummeriere die Schritte von 1 bis 5.",
      "zellen": [
       [
        "Nr.",
@@ -674,16 +676,24 @@
      "zl": 6,
      "sp": 2,
      "kopf": true,
+     "zh": 10,
+     "kh": 9,
+     "align": "links",
      "breiten": "eigen",
      "spB": "18,0",
-     "zh": 10,
-     "kh": 9
+     "ganz": false,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "anw": "Nummeriere die Schritte von 1 bis 5."
     },
     {
-     "typ": "aufgabe",
      "anw": "Warum treten wir nicht ins Beet?",
      "loesung": "Dann wird die Erde fest. Das ist schlecht für die Pflanzen.",
-     "z": 2
+     "niveau": 0,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   }

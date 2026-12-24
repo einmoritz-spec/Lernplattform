@@ -581,15 +581,14 @@
    },
    "bs": [
     {
-     "typ": "aufgabe",
      "anw": "Kreuze bei jeder Station an: gut oder schlecht.",
      "loesung": "",
      "niveau": 0,
      "z": 0,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Station",
@@ -637,18 +636,18 @@
      "spB": "",
      "ganz": true,
      "linien": "alle",
-     "farbe": "grau"
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "aufgabe",
      "anw": "Wem schadet es, wem hilft es? Schreibe: Tier, Baum, Busch oder mir.",
      "loesung": "",
      "niveau": 0,
      "z": 0,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Station",
@@ -689,7 +688,8 @@
      "spB": "30, 0",
      "ganz": true,
      "linien": "alle",
-     "farbe": "grau"
+     "farbe": "grau",
+     "typ": "tabelle"
     }
    ]
   },
@@ -704,15 +704,14 @@
    },
    "bs": [
     {
-     "typ": "aufgabe",
      "anw": "Male zu jeder Regel ein Bild. Sage deinem Partner den Grund.",
      "loesung": "",
      "niveau": 1,
      "z": 0,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Bild",
@@ -745,7 +744,8 @@
      "spB": "55, 0",
      "ganz": true,
      "linien": "alle",
-     "farbe": "grau"
+     "farbe": "grau",
+     "typ": "tabelle"
     }
    ]
   },
@@ -760,15 +760,14 @@
    },
    "bs": [
     {
-     "typ": "aufgabe",
      "anw": "Schreibe vier Regeln mit weil. Male ein Bild dazu.",
      "loesung": "",
      "niveau": 2,
      "z": 0,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Bild",
@@ -802,15 +801,16 @@
      "ganz": true,
      "linien": "alle",
      "farbe": "grau",
+     "typ": "tabelle",
      "senk": "oben"
     },
     {
-     "typ": "aufgabe",
      "anw": "Oma will einen ganzen Eimer Brombeeren für Marmelade. Geht das? Begründe.",
      "loesung": "Nein. Im Wald darf man für sich nur kleine Mengen sammeln. Ein Eimer ist zu viel. Auch die Tiere brauchen die Beeren.",
      "niveau": 3,
      "z": 3,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   }

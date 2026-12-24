@@ -17,14 +17,13 @@
    },
    "bs": [
     {
-     "typ": "text",
      "text": "Spalte 2 füllst du beim Streichen aus. Die anderen Spalten prüfst du an den trockenen Streifen.",
      "align": "links",
      "gr": "normal",
-     "zeilenNr": false
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Streifen",
@@ -78,37 +77,40 @@
      "zl": 6,
      "sp": 6,
      "kopf": true,
-     "kopfSp": true,
      "zh": 13,
      "kh": 14,
      "align": "links",
      "breiten": "gleich",
+     "spB": "",
+     "ganz": false,
      "linien": "alle",
-     "farbe": "grau"
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": true
     },
     {
-     "typ": "aufgabe",
      "anw": "Für die Spielzeugkiste oder den Bilderrahmen empfehle ich …, weil …",
      "loesung": "Zum Beispiel Lack für die Kiste, weil er eine Schicht bildet und sich abwischen lässt. Zum Beispiel Öl für den Rahmen, weil man die Maserung gut sieht.",
      "niveau": 1,
      "z": 2,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Ein Nachteil meiner Wahl ist …",
      "loesung": "Zum Beispiel: Der Lack fühlt sich nicht mehr wie Holz an. Oder: Öl und Wachs muss man öfter erneuern.",
      "niveau": 2,
      "z": 1,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Warum reicht für die Gartenbank kein Anstrich allein?",
      "loesung": "Draußen hält keine Behandlung für immer. Man muss sie erneuern, und das Holz muss trocken bleiben oder schnell wieder trocknen.",
      "niveau": 3,
      "z": 2,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   }

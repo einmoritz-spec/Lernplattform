@@ -623,7 +623,6 @@
      "typ": "tabelle"
     },
     {
-     "typ": "zeichnen",
      "n": 3,
      "h": 35,
      "fb": 0,
@@ -631,7 +630,8 @@
      "grund": "",
      "titel": "Stirnseite 1\nStirnseite 2\nStirnseite 3",
      "z": 0,
-     "lin": ""
+     "lin": "",
+     "typ": "zeichnen"
     }
    ]
   }

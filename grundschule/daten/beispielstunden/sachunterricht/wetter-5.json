@@ -582,22 +582,21 @@
    },
    "bs": [
     {
-     "typ": "aufgabe",
      "anw": "Herr Brr sagt: „Brr, heute friert es! Von wegen, die Erde wird wärmer!“ Schreibe deine erste Antwort.",
      "loesung": "",
      "niveau": 1,
      "z": 2,
-     "lin": "4"
+     "lin": "4",
+     "typ": "aufgabe"
     },
     {
-     "typ": "text",
      "text": "Mitteltemperatur in Deutschland (Deutscher Wetterdienst)",
      "align": "links",
      "gr": "normal",
-     "zeilenNr": false
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "bild",
      "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAxNzAgMTAwJyB3aWR0aD0nNjgwJyBoZWlnaHQ9JzQwMCcgZm9udC1mYW1pbHk9J0FuZGlrYSwgQXJpYWwsIHNhbnMtc2VyaWYnIGZvbnQtc2l6ZT0nNS41JyBzdHJva2U9J25vbmUnIGZpbGw9JyMyMjInPjxwYXRoIGQ9J00yMCA4MkgxNjYnIHN0cm9rZT0nI2JiYicgc3Ryb2tlLXdpZHRoPScuMycgZmlsbD0nbm9uZScvPjx0ZXh0IHg9JzE3JyB5PSc4NCcgdGV4dC1hbmNob3I9J2VuZCc+MDwvdGV4dD48cGF0aCBkPSdNMjAgNzBIMTY2JyBzdHJva2U9JyNiYmInIHN0cm9rZS13aWR0aD0nLjMnIGZpbGw9J25vbmUnLz48dGV4dCB4PScxNycgeT0nNzInIHRleHQtYW5jaG9yPSdlbmQnPjI8L3RleHQ+PHBhdGggZD0nTTIwIDU4SDE2Nicgc3Ryb2tlPScjYmJiJyBzdHJva2Utd2lkdGg9Jy4zJyBmaWxsPSdub25lJy8+PHRleHQgeD0nMTcnIHk9JzYwJyB0ZXh0LWFuY2hvcj0nZW5kJz40PC90ZXh0PjxwYXRoIGQ9J00yMCA0NkgxNjYnIHN0cm9rZT0nI2JiYicgc3Ryb2tlLXdpZHRoPScuMycgZmlsbD0nbm9uZScvPjx0ZXh0IHg9JzE3JyB5PSc0OCcgdGV4dC1hbmNob3I9J2VuZCc+NjwvdGV4dD48cGF0aCBkPSdNMjAgMzRIMTY2JyBzdHJva2U9JyNiYmInIHN0cm9rZS13aWR0aD0nLjMnIGZpbGw9J25vbmUnLz48dGV4dCB4PScxNycgeT0nMzYnIHRleHQtYW5jaG9yPSdlbmQnPjg8L3RleHQ+PHBhdGggZD0nTTIwIDIySDE2Nicgc3Ryb2tlPScjYmJiJyBzdHJva2Utd2lkdGg9Jy4zJyBmaWxsPSdub25lJy8+PHRleHQgeD0nMTcnIHk9JzI0JyB0ZXh0LWFuY2hvcj0nZW5kJz4xMDwvdGV4dD48cGF0aCBkPSdNMjAgMTBIMTY2JyBzdHJva2U9JyNiYmInIHN0cm9rZS13aWR0aD0nLjMnIGZpbGw9J25vbmUnLz48dGV4dCB4PScxNycgeT0nMTInIHRleHQtYW5jaG9yPSdlbmQnPjEyPC90ZXh0Pjx0ZXh0IHg9JzMnIHk9JzYnPsKwQzwvdGV4dD48cGF0aCBkPSdNMjAgOFY4MkgxNjYnIHN0cm9rZT0nIzIyMicgc3Ryb2tlLXdpZHRoPScuOCcgZmlsbD0nbm9uZScvPjxyZWN0IHg9JzM0JyB5PSczMi44MDAwMDAwMDAwMDAwMDQnIHdpZHRoPScyNCcgaGVpZ2h0PSc0OS4xOTk5OTk5OTk5OTk5OTYnIGZpbGw9JyM5YmI3ZDQnIHN0cm9rZT0nIzIyMicgc3Ryb2tlLXdpZHRoPScuNicvPjx0ZXh0IHg9JzQ2JyB5PSczMC44MDAwMDAwMDAwMDAwMDQnIHRleHQtYW5jaG9yPSdtaWRkbGUnIGZvbnQtc2l6ZT0nNi41Jz44LDI8L3RleHQ+PHRleHQgeD0nNDYnIHk9JzkwJyB0ZXh0LWFuY2hvcj0nbWlkZGxlJz4xOTYxIGJpcyAxOTkwPC90ZXh0Pjx0ZXh0IHg9JzQ2JyB5PSc5NycgdGV4dC1hbmNob3I9J21pZGRsZSc+MzAgSmFocmU8L3RleHQ+PHJlY3QgeD0nODAnIHk9JzI2LjE5OTk5OTk5OTk5OTk5Nicgd2lkdGg9JzI0JyBoZWlnaHQ9JzU1LjgwMDAwMDAwMDAwMDAwNCcgZmlsbD0nIzVmODZhZCcgc3Ryb2tlPScjMjIyJyBzdHJva2Utd2lkdGg9Jy42Jy8+PHRleHQgeD0nOTInIHk9JzI0LjE5OTk5OTk5OTk5OTk5NicgdGV4dC1hbmNob3I9J21pZGRsZScgZm9udC1zaXplPSc2LjUnPjksMzwvdGV4dD48dGV4dCB4PSc5MicgeT0nOTAnIHRleHQtYW5jaG9yPSdtaWRkbGUnPjE5OTEgYmlzIDIwMjA8L3RleHQ+PHRleHQgeD0nOTInIHk9Jzk3JyB0ZXh0LWFuY2hvcj0nbWlkZGxlJz4zMCBKYWhyZTwvdGV4dD48cmVjdCB4PScxMzInIHk9JzIxLjQwMDAwMDAwMDAwMDAwNicgd2lkdGg9JzI0JyBoZWlnaHQ9JzYwLjU5OTk5OTk5OTk5OTk5NCcgZmlsbD0nI2ZmZmZmZicgc3Ryb2tlPScjMjIyJyBzdHJva2Utd2lkdGg9Jy42JyBzdHJva2UtZGFzaGFycmF5PScyIDEuNScvPjx0ZXh0IHg9JzE0NCcgeT0nMTkuNDAwMDAwMDAwMDAwMDA2JyB0ZXh0LWFuY2hvcj0nbWlkZGxlJyBmb250LXNpemU9JzYuNSc+MTAsMTwvdGV4dD48dGV4dCB4PScxNDQnIHk9JzkwJyB0ZXh0LWFuY2hvcj0nbWlkZGxlJz4yMDI1PC90ZXh0Pjx0ZXh0IHg9JzE0NCcgeT0nOTcnIHRleHQtYW5jaG9yPSdtaWRkbGUnPm51ciAxIEphaHI8L3RleHQ+PC9zdmc+",
      "ratio": 0.5882,
      "breite": 80,
@@ -605,31 +604,32 @@
      "rahmen": false,
      "unter": "",
      "bmm": 112,
-     "loesung": ""
+     "loesung": "",
+     "typ": "bild"
     },
     {
-     "typ": "aufgabe",
      "anw": "Was steht unten und was links? Lies die Werte der beiden 30-Jahre-Säulen ab. Wie groß ist der Unterschied?",
      "loesung": "Unten die Zeiträume, links die Temperatur in Grad. 8,2 und 9,3 Grad, Unterschied 1,1 Grad.",
      "niveau": 2,
      "z": 2,
-     "lin": "4"
+     "lin": "4",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Die Säule für 2025 ist gestrichelt. Warum zählt sie anders?",
      "loesung": "Sie zeigt nur ein Jahr. Klima ist der Durchschnitt aus vielen Jahren.",
      "niveau": 2,
      "z": 2,
-     "lin": "4"
+     "lin": "4",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Antworte Herrn Brr mit „weil“. Nenne auch etwas, das du für das Klima tun kannst, und warum es hilft.",
      "loesung": "Zum Beispiel: Ein kalter Tag beweist nichts, weil er nur Wetter ist. Das Klima ist der Durchschnitt aus 30 Jahren, und der ist gestiegen. Ich lüfte kurz, dann wird weniger geheizt.",
      "niveau": 3,
      "z": 3,
-     "lin": "4"
+     "lin": "4",
+     "typ": "aufgabe"
     }
    ]
   }

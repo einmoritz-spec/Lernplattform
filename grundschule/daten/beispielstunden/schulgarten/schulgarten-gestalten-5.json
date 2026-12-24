@@ -686,15 +686,14 @@
    },
    "bs": [
     {
-     "typ": "aufgabe",
      "anw": "Kreise das gute Beet ein.",
      "loesung": "Das untere Beet. Dort kommen beide Hände bis zur Mitte.",
      "niveau": 0,
      "z": 0,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "bild",
      "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCA2MDAgMzkwJyBmaWxsPSdub25lJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzMnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcgc3Ryb2tlLWxpbmVqb2luPSdyb3VuZCc+PHJlY3QgeD0nOTAnIHk9JzE1MCcgd2lkdGg9JzQyMCcgaGVpZ2h0PScyNCcgZmlsbD0nI2RkZCcvPjxnIHN0cm9rZS13aWR0aD0nNic+PHBhdGggZD0nTTM4IDE1MEg4NEw1NiAxMjBMODIgODInLz48cGF0aCBkPSdNODAgOTBMMTgwIDE0MCcvPjwvZz48Y2lyY2xlIGN4PSc5MCcgY3k9JzU4JyByPScyMCcgZmlsbD0nd2hpdGUnLz48Y2lyY2xlIGN4PSc5OCcgY3k9JzU0JyByPSczJyBmaWxsPSdibGFjaycvPjxnIHN0cm9rZS13aWR0aD0nNic+PHBhdGggZD0nTTU2MiAxNTBINTE2TDU0NCAxMjBMNTE4IDgyJy8+PHBhdGggZD0nTTUyMCA5MEw0MjAgMTQwJy8+PC9nPjxjaXJjbGUgY3g9JzUxMCcgY3k9JzU4JyByPScyMCcgZmlsbD0nd2hpdGUnLz48Y2lyY2xlIGN4PSc1MDInIGN5PSc1NCcgcj0nMycgZmlsbD0nYmxhY2snLz48Y2lyY2xlIGN4PSczMDAnIGN5PScxNTgnIHI9JzEwJyBmaWxsPScjOTk5Jy8+PHBhdGggZD0nTTMwMCAxNDhxLTE0LTgtMTAtMjJNMzAwIDE0OHExNC04IDEwLTIyJy8+PHJlY3QgeD0nMjAwJyB5PSczNDUnIHdpZHRoPScyMDAnIGhlaWdodD0nMjQnIGZpbGw9JyNkZGQnLz48ZyBzdHJva2Utd2lkdGg9JzYnPjxwYXRoIGQ9J00xNDggMzQ1SDE5NEwxNjYgMzE1TDE5MiAyNzcnLz48cGF0aCBkPSdNMTkwIDI4NUwyOTAgMzM1Jy8+PC9nPjxjaXJjbGUgY3g9JzIwMCcgY3k9JzI1Mycgcj0nMjAnIGZpbGw9J3doaXRlJy8+PGNpcmNsZSBjeD0nMjA4JyBjeT0nMjQ5JyByPSczJyBmaWxsPSdibGFjaycvPjxnIHN0cm9rZS13aWR0aD0nNic+PHBhdGggZD0nTTQ1MiAzNDVINDA2TDQzNCAzMTVMNDA4IDI3NycvPjxwYXRoIGQ9J000MTAgMjg1TDMxMCAzMzUnLz48L2c+PGNpcmNsZSBjeD0nNDAwJyBjeT0nMjUzJyByPScyMCcgZmlsbD0nd2hpdGUnLz48Y2lyY2xlIGN4PSczOTInIGN5PScyNDknIHI9JzMnIGZpbGw9J2JsYWNrJy8+PGNpcmNsZSBjeD0nMzAwJyBjeT0nMzUzJyByPScxMCcgZmlsbD0nIzk5OScvPjxwYXRoIGQ9J00zMDAgMzQzcS0xNC04LTEwLTIyTTMwMCAzNDNxMTQtOCAxMC0yMicvPjxwYXRoIGQ9J00xMCAyMDBINTkwJyBzdHJva2U9JyM5OTknIHN0cm9rZS1kYXNoYXJyYXk9JzggMTAnLz48L3N2Zz4=",
      "ratio": 0.65,
      "breite": 84,
@@ -703,6 +702,7 @@
      "unter": "",
      "bmm": 0,
      "loesung": "",
+     "typ": "bild",
      "bilder": [
       {
        "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCA2MDAgMzkwJyBmaWxsPSdub25lJyBzdHJva2U9J2JsYWNrJyBzdHJva2Utd2lkdGg9JzMnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcgc3Ryb2tlLWxpbmVqb2luPSdyb3VuZCc+PHJlY3QgeD0nOTAnIHk9JzE1MCcgd2lkdGg9JzQyMCcgaGVpZ2h0PScyNCcgZmlsbD0nI2RkZCcvPjxnIHN0cm9rZS13aWR0aD0nNic+PHBhdGggZD0nTTM4IDE1MEg4NEw1NiAxMjBMODIgODInLz48cGF0aCBkPSdNODAgOTBMMTgwIDE0MCcvPjwvZz48Y2lyY2xlIGN4PSc5MCcgY3k9JzU4JyByPScyMCcgZmlsbD0nd2hpdGUnLz48Y2lyY2xlIGN4PSc5OCcgY3k9JzU0JyByPSczJyBmaWxsPSdibGFjaycvPjxnIHN0cm9rZS13aWR0aD0nNic+PHBhdGggZD0nTTU2MiAxNTBINTE2TDU0NCAxMjBMNTE4IDgyJy8+PHBhdGggZD0nTTUyMCA5MEw0MjAgMTQwJy8+PC9nPjxjaXJjbGUgY3g9JzUxMCcgY3k9JzU4JyByPScyMCcgZmlsbD0nd2hpdGUnLz48Y2lyY2xlIGN4PSc1MDInIGN5PSc1NCcgcj0nMycgZmlsbD0nYmxhY2snLz48Y2lyY2xlIGN4PSczMDAnIGN5PScxNTgnIHI9JzEwJyBmaWxsPScjOTk5Jy8+PHBhdGggZD0nTTMwMCAxNDhxLTE0LTgtMTAtMjJNMzAwIDE0OHExNC04IDEwLTIyJy8+PHJlY3QgeD0nMjAwJyB5PSczNDUnIHdpZHRoPScyMDAnIGhlaWdodD0nMjQnIGZpbGw9JyNkZGQnLz48ZyBzdHJva2Utd2lkdGg9JzYnPjxwYXRoIGQ9J00xNDggMzQ1SDE5NEwxNjYgMzE1TDE5MiAyNzcnLz48cGF0aCBkPSdNMTkwIDI4NUwyOTAgMzM1Jy8+PC9nPjxjaXJjbGUgY3g9JzIwMCcgY3k9JzI1Mycgcj0nMjAnIGZpbGw9J3doaXRlJy8+PGNpcmNsZSBjeD0nMjA4JyBjeT0nMjQ5JyByPSczJyBmaWxsPSdibGFjaycvPjxnIHN0cm9rZS13aWR0aD0nNic+PHBhdGggZD0nTTQ1MiAzNDVINDA2TDQzNCAzMTVMNDA4IDI3NycvPjxwYXRoIGQ9J000MTAgMjg1TDMxMCAzMzUnLz48L2c+PGNpcmNsZSBjeD0nNDAwJyBjeT0nMjUzJyByPScyMCcgZmlsbD0nd2hpdGUnLz48Y2lyY2xlIGN4PSczOTInIGN5PScyNDknIHI9JzMnIGZpbGw9J2JsYWNrJy8+PGNpcmNsZSBjeD0nMzAwJyBjeT0nMzUzJyByPScxMCcgZmlsbD0nIzk5OScvPjxwYXRoIGQ9J00zMDAgMzQzcS0xNC04LTEwLTIyTTMwMCAzNDNxMTQtOCAxMC0yMicvPjxwYXRoIGQ9J00xMCAyMDBINTkwJyBzdHJva2U9JyM5OTknIHN0cm9rZS1kYXNoYXJyYXk9JzggMTAnLz48cmVjdCB4PScxMTAnIHk9JzIxMicgd2lkdGg9JzM4MCcgaGVpZ2h0PScxNzAnIHJ4PSc1MCcgc3Ryb2tlPScjYzAwJyBzdHJva2Utd2lkdGg9JzYnLz48L3N2Zz4=",
@@ -711,21 +711,23 @@
      ]
     },
     {
-     "typ": "aufgabe",
      "anw": "Male dein Beet mit Weg.",
      "loesung": "",
      "niveau": 0,
      "z": 0,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "zeichnen",
-     "titel": "",
      "n": 1,
      "h": 85,
+     "fb": 0,
      "rahmen": "voll",
+     "grund": "",
+     "titel": "",
      "z": 0,
-     "lin": ""
+     "lin": "",
+     "typ": "zeichnen"
     }
    ]
   }

@@ -549,11 +549,11 @@
    },
    "bs": [
     {
-     "typ": "text",
      "text": "Meine Fracht: ______________",
      "align": "links",
      "gr": "normal",
-     "zeilenNr": false
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
      "anw": "Was darf nicht passieren? Kreise ein.",
@@ -564,14 +564,13 @@
      "typ": "aufgabe"
     },
     {
-     "typ": "text",
      "text": "rollen   /   rutschen   /   kippen",
      "align": "mitte",
      "gr": "gross",
-     "zeilenNr": false
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "zeichnen",
      "n": 1,
      "h": 100,
      "fb": 0,
@@ -579,7 +578,8 @@
      "grund": "",
      "titel": "So soll mein Aufbau aussehen.",
      "z": 0,
-     "lin": ""
+     "lin": "",
+     "typ": "zeichnen"
     },
     {
      "anw": "Schreibe nach der Testfahrt: Unser Fahrzeug bringt …, darum hat es …",

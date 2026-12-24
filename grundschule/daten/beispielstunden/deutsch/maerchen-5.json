@@ -557,13 +557,14 @@
    },
    "bs": [
     {
-     "typ": "aufgabe",
      "anw": "Schreibe in jedes Feld **eine** Idee in Stichworten.\nSchneide die Felder aus. Lege sie in eine Reihenfolge.",
+     "loesung": "",
      "niveau": 0,
-     "z": 0
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "1 Held oder Heldin",
@@ -590,8 +591,15 @@
      "sp": 2,
      "kopf": false,
      "zh": 38,
-     "senk": "oben",
-     "ganz": true
+     "kh": 0,
+     "align": "links",
+     "breiten": "gleich",
+     "spB": "",
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "senk": "oben"
     }
    ]
   }

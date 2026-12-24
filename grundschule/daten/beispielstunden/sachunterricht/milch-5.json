@@ -708,30 +708,33 @@
    },
    "bs": [
     {
-     "typ": "aufgabe",
      "anw": "Male deinen Becher. Male hinein, was du genommen hast.",
      "loesung": "",
      "niveau": 0,
      "z": 0,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "zeichnen",
      "n": 1,
      "h": 52,
+     "fb": 0,
      "rahmen": "voll",
-     "titel": ""
+     "grund": "",
+     "titel": "",
+     "z": 0,
+     "lin": "",
+     "typ": "zeichnen"
     },
     {
-     "typ": "aufgabe",
      "anw": "Male die Zuckerwürfel.",
      "loesung": "6 und 4 Würfel",
      "niveau": 0,
      "z": 0,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Becher",
@@ -749,27 +752,32 @@
      "zl": 3,
      "sp": 2,
      "kopf": true,
-     "kh": 0,
      "zh": 17,
+     "kh": 0,
+     "align": "links",
      "breiten": "eigen",
      "spB": "55, 0",
+     "ganz": false,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
      "kopfSp": true
     },
     {
-     "typ": "aufgabe",
      "anw": "Gib deinem Becher einen Namen.",
      "loesung": "",
      "niveau": 0,
      "z": 1,
-     "lin": "2"
+     "lin": "2",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Zucker dazu? Schreibe oder erzähle, warum.",
      "loesung": "Zum Beispiel: Nein, das Obst ist süß.",
      "niveau": 0,
      "z": 2,
-     "lin": "2"
+     "lin": "2",
+     "typ": "aufgabe"
     }
    ]
   }

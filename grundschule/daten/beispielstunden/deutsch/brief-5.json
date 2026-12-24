@@ -780,10 +780,13 @@
    },
    "bs": [
     {
-     "typ": "postblatt",
+     "anw": "Schreibt zu zweit eure E-Mail an die Person, die ihr gewählt habt.\nBetreff als Schlagwort, Anrede, zwei Absätze, Gruß, Vorname.",
+     "sym": [
+      "schreiben"
+     ],
      "art": "mail",
      "pruefen": true,
-     "anw": "Schreibt zu zweit eure E-Mail an die Person, die ihr gewählt habt.\nBetreff als Schlagwort, Anrede, zwei Absätze, Gruß, Vorname."
+     "typ": "postblatt"
     }
    ]
   }

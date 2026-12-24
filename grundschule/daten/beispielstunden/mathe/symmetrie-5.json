@@ -455,15 +455,14 @@
    },
    "bs": [
     {
-     "typ": "aufgabe",
      "anw": "Welches Bild zeigt ein Spiegelbild: A oder B? Kreuze an und prüfe mit dem Spiegel.",
      "loesung": "B ist das Spiegelbild. Bei A wurde die Fahne nur verschoben, sie zeigt in dieselbe Richtung.",
      "niveau": 1,
      "z": 1,
-     "lin": "3"
+     "lin": "3",
+     "typ": "aufgabe"
     },
     {
-     "typ": "bild",
      "src": "data:image/svg+xml;utf8,<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 528 328\" font-family=\"sans-serif\" font-size=\"24\" text-anchor=\"middle\"><path d=\"M24 24v280M64 24v280M104 24v280M144 24v280M184 24v280M224 24v280M264 24v280M304 24v280M344 24v280M384 24v280M424 24v280M464 24v280M504 24v280M24 24h480M24 64h480M24 104h480M24 144h480M24 184h480M24 224h480M24 264h480M24 304h480\" stroke=\"silver\" stroke-width=\"1.5\" fill=\"none\"/><path d=\"M264 4V324\" stroke=\"darkred\" stroke-width=\"5\" stroke-dasharray=\"14 9\"/><path d=\"M104 264L104 64L224 64L224 144L104 144Z\" fill=\"silver\" fill-opacity=\"0.6\" stroke=\"black\" stroke-width=\"3.5\"/><path d=\"M344 264L344 64L464 64L464 144L344 144Z\" fill=\"silver\" fill-opacity=\"0.6\" stroke=\"black\" stroke-width=\"3.5\"/><text x=\"48.0\" y=\"72.0\" font-size=\"30\" font-weight=\"bold\">A</text></svg>",
      "ratio": 0.6212,
      "breite": 100,
@@ -471,10 +470,10 @@
      "rahmen": false,
      "unter": "",
      "bmm": 79,
-     "loesung": ""
+     "loesung": "",
+     "typ": "bild"
     },
     {
-     "typ": "bild",
      "src": "data:image/svg+xml;utf8,<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 528 328\" font-family=\"sans-serif\" font-size=\"24\" text-anchor=\"middle\"><path d=\"M24 24v280M64 24v280M104 24v280M144 24v280M184 24v280M224 24v280M264 24v280M304 24v280M344 24v280M384 24v280M424 24v280M464 24v280M504 24v280M24 24h480M24 64h480M24 104h480M24 144h480M24 184h480M24 224h480M24 264h480M24 304h480\" stroke=\"silver\" stroke-width=\"1.5\" fill=\"none\"/><path d=\"M264 4V324\" stroke=\"darkred\" stroke-width=\"5\" stroke-dasharray=\"14 9\"/><path d=\"M104 264L104 64L224 64L224 144L104 144Z\" fill=\"silver\" fill-opacity=\"0.6\" stroke=\"black\" stroke-width=\"3.5\"/><path d=\"M424 264L424 64L304 64L304 144L424 144Z\" fill=\"silver\" fill-opacity=\"0.6\" stroke=\"black\" stroke-width=\"3.5\"/><text x=\"48.0\" y=\"72.0\" font-size=\"30\" font-weight=\"bold\">B</text></svg>",
      "ratio": 0.6212,
      "breite": 100,
@@ -482,18 +481,18 @@
      "rahmen": false,
      "unter": "",
      "bmm": 79,
-     "loesung": ""
+     "loesung": "",
+     "typ": "bild"
     },
     {
-     "typ": "aufgabe",
      "anw": "Spiegelt zu zweit die Figur an der Achse, Punkt für Punkt. Ein Kind zählt, ein Kind setzt den Punkt. Wechselt ab.",
      "loesung": "",
      "niveau": 1,
      "z": 0,
-     "lin": "3"
+     "lin": "3",
+     "typ": "aufgabe"
     },
     {
-     "typ": "bild",
      "src": "data:image/svg+xml;utf8,<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 608 368\" font-family=\"sans-serif\" font-size=\"24\" text-anchor=\"middle\"><path d=\"M24 24v320M64 24v320M104 24v320M144 24v320M184 24v320M224 24v320M264 24v320M304 24v320M344 24v320M384 24v320M424 24v320M464 24v320M504 24v320M544 24v320M584 24v320M24 24h560M24 64h560M24 104h560M24 144h560M24 184h560M24 224h560M24 264h560M24 304h560M24 344h560\" stroke=\"silver\" stroke-width=\"1.5\" fill=\"none\"/><path d=\"M304 4V364\" stroke=\"darkred\" stroke-width=\"5\" stroke-dasharray=\"14 9\"/><path d=\"M104 64L224 104L184 224L264 304L64 264Z\" fill=\"silver\" fill-opacity=\"0.6\" stroke=\"black\" stroke-width=\"3.5\"/><circle cx=\"104\" cy=\"64\" r=\"6\"/><text x=\"94\" y=\"52\">A</text><circle cx=\"224\" cy=\"104\" r=\"6\"/><text x=\"236\" y=\"93\">B</text><circle cx=\"184\" cy=\"224\" r=\"6\"/><text x=\"206\" y=\"232\">C</text><circle cx=\"264\" cy=\"304\" r=\"6\"/><text x=\"278\" y=\"329\">D</text><circle cx=\"64\" cy=\"264\" r=\"6\"/><text x=\"46\" y=\"285\">E</text></svg>",
      "ratio": 0.6053,
      "breite": 100,
@@ -502,6 +501,7 @@
      "unter": "",
      "bmm": 122,
      "loesung": "",
+     "typ": "bild",
      "bilder": [
       {
        "src": "data:image/svg+xml;utf8,<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 608 368\" font-family=\"sans-serif\" font-size=\"24\" text-anchor=\"middle\"><path d=\"M24 24v320M64 24v320M104 24v320M144 24v320M184 24v320M224 24v320M264 24v320M304 24v320M344 24v320M384 24v320M424 24v320M464 24v320M504 24v320M544 24v320M584 24v320M24 24h560M24 64h560M24 104h560M24 144h560M24 184h560M24 224h560M24 264h560M24 304h560M24 344h560\" stroke=\"silver\" stroke-width=\"1.5\" fill=\"none\"/><path d=\"M304 4V364\" stroke=\"darkred\" stroke-width=\"5\" stroke-dasharray=\"14 9\"/><path d=\"M104 64L224 104L184 224L264 304L64 264Z\" fill=\"silver\" fill-opacity=\"0.6\" stroke=\"black\" stroke-width=\"3.5\"/><circle cx=\"104\" cy=\"64\" r=\"6\"/><text x=\"94\" y=\"52\">A</text><circle cx=\"224\" cy=\"104\" r=\"6\"/><text x=\"236\" y=\"93\">B</text><circle cx=\"184\" cy=\"224\" r=\"6\"/><text x=\"206\" y=\"232\">C</text><circle cx=\"264\" cy=\"304\" r=\"6\"/><text x=\"278\" y=\"329\">D</text><circle cx=\"64\" cy=\"264\" r=\"6\"/><text x=\"46\" y=\"285\">E</text><path d=\"M504 64L384 104L424 224L344 304L544 264Z\" fill=\"mistyrose\" fill-opacity=\"0.6\" stroke=\"black\" stroke-width=\"3.5\"/><circle cx=\"504\" cy=\"64\" r=\"6\"/><text x=\"514\" y=\"52\">A′</text><circle cx=\"384\" cy=\"104\" r=\"6\"/><text x=\"372\" y=\"93\">B′</text><circle cx=\"424\" cy=\"224\" r=\"6\"/><text x=\"402\" y=\"232\">C′</text><circle cx=\"344\" cy=\"304\" r=\"6\"/><text x=\"330\" y=\"329\">D′</text><circle cx=\"544\" cy=\"264\" r=\"6\"/><text x=\"562\" y=\"285\">E′</text></svg>",
@@ -522,15 +522,14 @@
    },
    "bs": [
     {
-     "typ": "aufgabe",
      "anw": "Spiegle das Haus. Zähle für jeden Eckpunkt die Kästchen bis zur Achse.",
      "loesung": "",
      "niveau": 1,
      "z": 0,
-     "lin": "3"
+     "lin": "3",
+     "typ": "aufgabe"
     },
     {
-     "typ": "bild",
      "src": "data:image/svg+xml;utf8,<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 608 368\" font-family=\"sans-serif\" font-size=\"24\" text-anchor=\"middle\"><path d=\"M24 24v320M64 24v320M104 24v320M144 24v320M184 24v320M224 24v320M264 24v320M304 24v320M344 24v320M384 24v320M424 24v320M464 24v320M504 24v320M544 24v320M584 24v320M24 24h560M24 64h560M24 104h560M24 144h560M24 184h560M24 224h560M24 264h560M24 304h560M24 344h560\" stroke=\"silver\" stroke-width=\"1.5\" fill=\"none\"/><path d=\"M304 4V364\" stroke=\"darkred\" stroke-width=\"5\" stroke-dasharray=\"14 9\"/><path d=\"M104 144L144 64L264 144L264 304L104 304Z\" fill=\"silver\" fill-opacity=\"0.6\" stroke=\"black\" stroke-width=\"3.5\"/><circle cx=\"104\" cy=\"144\" r=\"6\"/><text x=\"85\" y=\"141\">A</text><circle cx=\"144\" cy=\"64\" r=\"6\"/><text x=\"144\" y=\"50\">B</text><circle cx=\"264\" cy=\"144\" r=\"6\"/><text x=\"283\" y=\"141\">C</text><circle cx=\"264\" cy=\"304\" r=\"6\"/><text x=\"277\" y=\"330\">D</text><circle cx=\"104\" cy=\"304\" r=\"6\"/><text x=\"91\" y=\"330\">E</text></svg>",
      "ratio": 0.6053,
      "breite": 100,
@@ -539,6 +538,7 @@
      "unter": "",
      "bmm": 122,
      "loesung": "",
+     "typ": "bild",
      "bilder": [
       {
        "src": "data:image/svg+xml;utf8,<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 608 368\" font-family=\"sans-serif\" font-size=\"24\" text-anchor=\"middle\"><path d=\"M24 24v320M64 24v320M104 24v320M144 24v320M184 24v320M224 24v320M264 24v320M304 24v320M344 24v320M384 24v320M424 24v320M464 24v320M504 24v320M544 24v320M584 24v320M24 24h560M24 64h560M24 104h560M24 144h560M24 184h560M24 224h560M24 264h560M24 304h560M24 344h560\" stroke=\"silver\" stroke-width=\"1.5\" fill=\"none\"/><path d=\"M304 4V364\" stroke=\"darkred\" stroke-width=\"5\" stroke-dasharray=\"14 9\"/><path d=\"M104 144L144 64L264 144L264 304L104 304Z\" fill=\"silver\" fill-opacity=\"0.6\" stroke=\"black\" stroke-width=\"3.5\"/><circle cx=\"104\" cy=\"144\" r=\"6\"/><text x=\"85\" y=\"141\">A</text><circle cx=\"144\" cy=\"64\" r=\"6\"/><text x=\"144\" y=\"50\">B</text><circle cx=\"264\" cy=\"144\" r=\"6\"/><text x=\"283\" y=\"141\">C</text><circle cx=\"264\" cy=\"304\" r=\"6\"/><text x=\"277\" y=\"330\">D</text><circle cx=\"104\" cy=\"304\" r=\"6\"/><text x=\"91\" y=\"330\">E</text><path d=\"M504 144L464 64L344 144L344 304L504 304Z\" fill=\"mistyrose\" fill-opacity=\"0.6\" stroke=\"black\" stroke-width=\"3.5\"/><circle cx=\"504\" cy=\"144\" r=\"6\"/><text x=\"523\" y=\"141\">A′</text><circle cx=\"464\" cy=\"64\" r=\"6\"/><text x=\"464\" y=\"50\">B′</text><circle cx=\"344\" cy=\"144\" r=\"6\"/><text x=\"325\" y=\"141\">C′</text><circle cx=\"344\" cy=\"304\" r=\"6\"/><text x=\"331\" y=\"330\">D′</text><circle cx=\"504\" cy=\"304\" r=\"6\"/><text x=\"517\" y=\"330\">E′</text></svg>",
@@ -547,15 +547,14 @@
      ]
     },
     {
-     "typ": "aufgabe",
      "anw": "Spiegle auch den Becher.",
      "loesung": "",
      "niveau": 2,
      "z": 0,
-     "lin": "3"
+     "lin": "3",
+     "typ": "aufgabe"
     },
     {
-     "typ": "bild",
      "src": "data:image/svg+xml;utf8,<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 608 368\" font-family=\"sans-serif\" font-size=\"24\" text-anchor=\"middle\"><path d=\"M24 24v320M64 24v320M104 24v320M144 24v320M184 24v320M224 24v320M264 24v320M304 24v320M344 24v320M384 24v320M424 24v320M464 24v320M504 24v320M544 24v320M584 24v320M24 24h560M24 64h560M24 104h560M24 144h560M24 184h560M24 224h560M24 264h560M24 304h560M24 344h560\" stroke=\"silver\" stroke-width=\"1.5\" fill=\"none\"/><path d=\"M304 4V364\" stroke=\"darkred\" stroke-width=\"5\" stroke-dasharray=\"14 9\"/><path d=\"M104 64L264 104L224 224L224 304L144 304Z\" fill=\"silver\" fill-opacity=\"0.6\" stroke=\"black\" stroke-width=\"3.5\"/><circle cx=\"104\" cy=\"64\" r=\"6\"/><text x=\"92\" y=\"54\">A</text><circle cx=\"264\" cy=\"104\" r=\"6\"/><text x=\"277\" y=\"94\">B</text><circle cx=\"224\" cy=\"224\" r=\"6\"/><text x=\"242\" y=\"245\">C</text><circle cx=\"224\" cy=\"304\" r=\"6\"/><text x=\"230\" y=\"333\">D</text><circle cx=\"144\" cy=\"304\" r=\"6\"/><text x=\"135\" y=\"332\">E</text></svg>",
      "ratio": 0.6053,
      "breite": 100,
@@ -564,6 +563,7 @@
      "unter": "",
      "bmm": 122,
      "loesung": "",
+     "typ": "bild",
      "bilder": [
       {
        "src": "data:image/svg+xml;utf8,<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 608 368\" font-family=\"sans-serif\" font-size=\"24\" text-anchor=\"middle\"><path d=\"M24 24v320M64 24v320M104 24v320M144 24v320M184 24v320M224 24v320M264 24v320M304 24v320M344 24v320M384 24v320M424 24v320M464 24v320M504 24v320M544 24v320M584 24v320M24 24h560M24 64h560M24 104h560M24 144h560M24 184h560M24 224h560M24 264h560M24 304h560M24 344h560\" stroke=\"silver\" stroke-width=\"1.5\" fill=\"none\"/><path d=\"M304 4V364\" stroke=\"darkred\" stroke-width=\"5\" stroke-dasharray=\"14 9\"/><path d=\"M104 64L264 104L224 224L224 304L144 304Z\" fill=\"silver\" fill-opacity=\"0.6\" stroke=\"black\" stroke-width=\"3.5\"/><circle cx=\"104\" cy=\"64\" r=\"6\"/><text x=\"92\" y=\"54\">A</text><circle cx=\"264\" cy=\"104\" r=\"6\"/><text x=\"277\" y=\"94\">B</text><circle cx=\"224\" cy=\"224\" r=\"6\"/><text x=\"242\" y=\"245\">C</text><circle cx=\"224\" cy=\"304\" r=\"6\"/><text x=\"230\" y=\"333\">D</text><circle cx=\"144\" cy=\"304\" r=\"6\"/><text x=\"135\" y=\"332\">E</text><path d=\"M504 64L344 104L384 224L384 304L464 304Z\" fill=\"mistyrose\" fill-opacity=\"0.6\" stroke=\"black\" stroke-width=\"3.5\"/><circle cx=\"504\" cy=\"64\" r=\"6\"/><text x=\"516\" y=\"54\">A′</text><circle cx=\"344\" cy=\"104\" r=\"6\"/><text x=\"331\" y=\"94\">B′</text><circle cx=\"384\" cy=\"224\" r=\"6\"/><text x=\"366\" y=\"245\">C′</text><circle cx=\"384\" cy=\"304\" r=\"6\"/><text x=\"378\" y=\"333\">D′</text><circle cx=\"464\" cy=\"304\" r=\"6\"/><text x=\"473\" y=\"332\">E′</text></svg>",
@@ -584,15 +584,14 @@
    },
    "bs": [
     {
-     "typ": "aufgabe",
      "anw": "Spiegle an der waagerechten Achse.",
      "loesung": "",
      "niveau": 2,
      "z": 0,
-     "lin": "3"
+     "lin": "3",
+     "typ": "aufgabe"
     },
     {
-     "typ": "bild",
      "src": "data:image/svg+xml;utf8,<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 608 448\" font-family=\"sans-serif\" font-size=\"24\" text-anchor=\"middle\"><path d=\"M24 24v400M64 24v400M104 24v400M144 24v400M184 24v400M224 24v400M264 24v400M304 24v400M344 24v400M384 24v400M424 24v400M464 24v400M504 24v400M544 24v400M584 24v400M24 24h560M24 64h560M24 104h560M24 144h560M24 184h560M24 224h560M24 264h560M24 304h560M24 344h560M24 384h560M24 424h560\" stroke=\"silver\" stroke-width=\"1.5\" fill=\"none\"/><path d=\"M4 224H604\" stroke=\"darkred\" stroke-width=\"5\" stroke-dasharray=\"14 9\"/><path d=\"M64 64L224 64L144 144L264 184L64 184Z\" fill=\"silver\" fill-opacity=\"0.6\" stroke=\"black\" stroke-width=\"3.5\"/></svg>",
      "ratio": 0.7368,
      "breite": 100,
@@ -601,6 +600,7 @@
      "unter": "",
      "bmm": 76,
      "loesung": "",
+     "typ": "bild",
      "bilder": [
       {
        "src": "data:image/svg+xml;utf8,<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 608 448\" font-family=\"sans-serif\" font-size=\"24\" text-anchor=\"middle\"><path d=\"M24 24v400M64 24v400M104 24v400M144 24v400M184 24v400M224 24v400M264 24v400M304 24v400M344 24v400M384 24v400M424 24v400M464 24v400M504 24v400M544 24v400M584 24v400M24 24h560M24 64h560M24 104h560M24 144h560M24 184h560M24 224h560M24 264h560M24 304h560M24 344h560M24 384h560M24 424h560\" stroke=\"silver\" stroke-width=\"1.5\" fill=\"none\"/><path d=\"M4 224H604\" stroke=\"darkred\" stroke-width=\"5\" stroke-dasharray=\"14 9\"/><path d=\"M64 64L224 64L144 144L264 184L64 184Z\" fill=\"silver\" fill-opacity=\"0.6\" stroke=\"black\" stroke-width=\"3.5\"/><path d=\"M64 384L224 384L144 304L264 264L64 264Z\" fill=\"mistyrose\" fill-opacity=\"0.6\" stroke=\"black\" stroke-width=\"3.5\"/></svg>",
@@ -609,15 +609,14 @@
      ]
     },
     {
-     "typ": "aufgabe",
      "anw": "Spiegle zuerst an der senkrechten, dann das neue Bild an der waagerechten Achse. Sage vorher, wie das dritte Bild liegt.",
      "loesung": "",
      "niveau": 3,
      "z": 0,
-     "lin": "3"
+     "lin": "3",
+     "typ": "aufgabe"
     },
     {
-     "typ": "bild",
      "src": "data:image/svg+xml;utf8,<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 608 528\" font-family=\"sans-serif\" font-size=\"24\" text-anchor=\"middle\"><path d=\"M24 24v480M64 24v480M104 24v480M144 24v480M184 24v480M224 24v480M264 24v480M304 24v480M344 24v480M384 24v480M424 24v480M464 24v480M504 24v480M544 24v480M584 24v480M24 24h560M24 64h560M24 104h560M24 144h560M24 184h560M24 224h560M24 264h560M24 304h560M24 344h560M24 384h560M24 424h560M24 464h560M24 504h560\" stroke=\"silver\" stroke-width=\"1.5\" fill=\"none\"/><path d=\"M304 4V524\" stroke=\"darkred\" stroke-width=\"5\" stroke-dasharray=\"14 9\"/><path d=\"M4 264H604\" stroke=\"darkred\" stroke-width=\"5\" stroke-dasharray=\"14 9\"/><path d=\"M104 64L224 64L224 104L144 104L144 144L184 144L184 184L144 184L144 224L104 224Z\" fill=\"silver\" fill-opacity=\"0.6\" stroke=\"black\" stroke-width=\"3.5\"/></svg>",
      "ratio": 0.8684,
      "breite": 100,
@@ -626,6 +625,7 @@
      "unter": "",
      "bmm": 76,
      "loesung": "",
+     "typ": "bild",
      "bilder": [
       {
        "src": "data:image/svg+xml;utf8,<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 608 528\" font-family=\"sans-serif\" font-size=\"24\" text-anchor=\"middle\"><path d=\"M24 24v480M64 24v480M104 24v480M144 24v480M184 24v480M224 24v480M264 24v480M304 24v480M344 24v480M384 24v480M424 24v480M464 24v480M504 24v480M544 24v480M584 24v480M24 24h560M24 64h560M24 104h560M24 144h560M24 184h560M24 224h560M24 264h560M24 304h560M24 344h560M24 384h560M24 424h560M24 464h560M24 504h560\" stroke=\"silver\" stroke-width=\"1.5\" fill=\"none\"/><path d=\"M304 4V524\" stroke=\"darkred\" stroke-width=\"5\" stroke-dasharray=\"14 9\"/><path d=\"M4 264H604\" stroke=\"darkred\" stroke-width=\"5\" stroke-dasharray=\"14 9\"/><path d=\"M104 64L224 64L224 104L144 104L144 144L184 144L184 184L144 184L144 224L104 224Z\" fill=\"silver\" fill-opacity=\"0.6\" stroke=\"black\" stroke-width=\"3.5\"/><path d=\"M504 64L384 64L384 104L464 104L464 144L424 144L424 184L464 184L464 224L504 224Z\" fill=\"mistyrose\" fill-opacity=\"0.6\" stroke=\"black\" stroke-width=\"3.5\"/><path d=\"M504 464L384 464L384 424L464 424L464 384L424 384L424 344L464 344L464 304L504 304Z\" fill=\"lightblue\" fill-opacity=\"0.6\" stroke=\"black\" stroke-width=\"3.5\"/></svg>",
@@ -634,12 +634,12 @@
      ]
     },
     {
-     "typ": "aufgabe",
      "anw": "Was passiert, wenn du zuerst an der waagerechten Achse spiegelst? Vermute und begründe.",
      "loesung": "Am Ende liegt dasselbe Bild unten rechts. Das Endbild ist wie um eine halbe Drehung versetzt, die Ecken laufen in derselben Richtung wie beim Original.",
      "niveau": 3,
      "z": 2,
-     "lin": "3"
+     "lin": "3",
+     "typ": "aufgabe"
     }
    ]
   },
@@ -654,15 +654,14 @@
    },
    "bs": [
     {
-     "typ": "aufgabe",
      "anw": "Zeichne dein eigenes Spiegelrätsel: links eine Figur mit 4 oder 5 Eckpunkten, rechts das Spiegelbild. Baue genau einen falschen Punkt ein.",
      "loesung": "",
      "niveau": 2,
      "z": 0,
-     "lin": "3"
+     "lin": "3",
+     "typ": "aufgabe"
     },
     {
-     "typ": "bild",
      "src": "data:image/svg+xml;utf8,<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 608 368\" font-family=\"sans-serif\" font-size=\"24\" text-anchor=\"middle\"><path d=\"M24 24v320M64 24v320M104 24v320M144 24v320M184 24v320M224 24v320M264 24v320M304 24v320M344 24v320M384 24v320M424 24v320M464 24v320M504 24v320M544 24v320M584 24v320M24 24h560M24 64h560M24 104h560M24 144h560M24 184h560M24 224h560M24 264h560M24 304h560M24 344h560\" stroke=\"silver\" stroke-width=\"1.5\" fill=\"none\"/><path d=\"M304 4V364\" stroke=\"darkred\" stroke-width=\"5\" stroke-dasharray=\"14 9\"/></svg>",
      "ratio": 0.6053,
      "breite": 100,
@@ -670,15 +669,16 @@
      "rahmen": false,
      "unter": "",
      "bmm": 122,
-     "loesung": ""
+     "loesung": "",
+     "typ": "bild"
     },
     {
-     "typ": "aufgabe",
      "anw": "Tauscht die Blätter. Kreise beim Partnerkind den falschen Punkt ein und schreibe auf, wie du ihn gefunden hast.",
      "loesung": "Der falsche Punkt ist nicht gleich weit von der Achse wie sein Ausgangspunkt oder liegt nicht in derselben Kästchenreihe.",
      "niveau": 2,
      "z": 3,
-     "lin": "3"
+     "lin": "3",
+     "typ": "aufgabe"
     }
    ]
   }

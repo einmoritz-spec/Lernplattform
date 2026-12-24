@@ -620,9 +620,11 @@
      "sp": 4,
      "kopf": false,
      "zh": 0,
+     "kh": 0,
      "align": "links",
      "breiten": "eigen",
      "spB": "0,18,0,18",
+     "ganz": false,
      "linien": "alle",
      "farbe": "grau",
      "typ": "tabelle"

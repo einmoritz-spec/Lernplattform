@@ -646,8 +646,13 @@
      "sp": 2,
      "kopf": false,
      "zh": 10,
+     "kh": 0,
+     "align": "links",
      "breiten": "eigen",
      "spB": "15,0",
+     "ganz": false,
+     "linien": "alle",
+     "farbe": "grau",
      "typ": "tabelle"
     },
     {
@@ -707,8 +712,12 @@
      "kopf": true,
      "zh": 12,
      "kh": 7,
+     "align": "links",
      "breiten": "eigen",
      "spB": "48,0,0",
+     "ganz": false,
+     "linien": "alle",
+     "farbe": "grau",
      "typ": "tabelle"
     },
     {
@@ -721,19 +730,21 @@
     },
     {
      "anw": "Zeichne, wie unser Baum in drei Jahren aussehen könnte.",
-     "sym": [
-      "malen"
-     ],
      "loesung": "",
      "niveau": 0,
      "z": 0,
      "lin": "",
+     "sym": [
+      "malen"
+     ],
      "typ": "aufgabe"
     },
     {
      "n": 1,
      "h": 55,
+     "fb": 0,
      "rahmen": "voll",
+     "grund": "",
      "titel": "",
      "z": 0,
      "lin": "3",

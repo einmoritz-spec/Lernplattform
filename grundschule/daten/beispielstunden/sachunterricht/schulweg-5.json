@@ -496,15 +496,14 @@
    },
    "bs": [
     {
-     "typ": "aufgabe",
      "anw": "Der Bus kommt. Wo wartest du? Mache ein Kreuz.",
      "loesung": "Im Gehweg, mindestens 1 Meter hinter dem Bordstein, nicht an der schrägen Ecke",
+     "niveau": 1,
      "z": 0,
      "lin": "",
-     "niveau": 1
+     "typ": "aufgabe"
     },
     {
-     "typ": "bild",
      "src": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 400' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Crect x='2' y='2' width='596' height='396' rx='6'/%3E%3Cpath d='M2 196 H90 L140 236 H470 L520 196 H598' stroke-width='6'/%3E%3Cpath d='M10 92 H590' stroke-dasharray='22 18' stroke-width='2'/%3E%3Cg transform='rotate%287 295 198%29'%3E%3Crect x='165' y='163' width='260' height='70' rx='12' fill='white'/%3E%3Cpath d='M395 169 V227 M190 163 V233'/%3E%3Cpath d='M350 233 h28 M235 233 h28' stroke-width='8'/%3E%3C/g%3E%3Ctext x='282' y='204' fill='black' stroke='none' font-family='sans-serif' font-size='17'%3EBus%3C/text%3E%3Ctext x='14' y='30' fill='black' stroke='none' font-family='sans-serif' font-size='17'%3EStra%C3%9Fe%3C/text%3E%3Ctext x='14' y='386' fill='black' stroke='none' font-family='sans-serif' font-size='17'%3EGehweg%3C/text%3E%3Cpath d='M520 290 v-60 M520 232 l30 0 0 24 -30 0'/%3E%3Ctext x='535' y='249' fill='black' stroke='none' font-family='sans-serif' font-size='17' text-anchor='middle'%3EH%3C/text%3E%3Ctext x='14' y='224' fill='black' stroke='none' font-family='sans-serif' font-size='17'%3EBordstein%3C/text%3E%3C/svg%3E",
      "ratio": 0.6667,
      "breite": 100,
@@ -512,15 +511,16 @@
      "rahmen": false,
      "unter": "",
      "bmm": 0,
-     "loesung": ""
+     "loesung": "",
+     "typ": "bild"
     },
     {
-     "typ": "aufgabe",
      "anw": "Male ein Auto, das du vom Gehweg aus nicht siehst.",
      "loesung": "Auf der Straße hinter dem Bus, im Bild oberhalb vom Bus",
+     "niveau": 2,
      "z": 0,
      "lin": "",
-     "niveau": 2
+     "typ": "aufgabe"
     }
    ]
   }

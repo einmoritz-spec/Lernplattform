@@ -527,15 +527,14 @@
    },
    "bs": [
     {
-     "typ": "aufgabe",
      "anw": "Lege mit 6 Plättchen Zahlen. Teile sie durch 3 und durch 9. Schreibe „ja“ oder „nein“.",
      "loesung": "Alle gehen durch 3, keine durch 9.",
      "niveau": 0,
      "z": 0,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Zahl",
@@ -573,18 +572,18 @@
      "spB": "",
      "ganz": true,
      "linien": "alle",
-     "farbe": "grau"
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "aufgabe",
      "anw": "Jetzt mit 9 Plättchen und mit 7 Plättchen.",
      "loesung": "9 Plättchen: immer beides ja. 7 Plättchen: immer beides nein.",
      "niveau": 0,
      "z": 0,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Plättchen",
@@ -627,15 +626,16 @@
      "spB": "",
      "ganz": true,
      "linien": "alle",
-     "farbe": "grau"
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "aufgabe",
      "anw": "Schreibt eure Regel auf: Eine Zahl geht durch 3 (durch 9), wenn …",
      "loesung": "… ihre Ziffern zusammen durch 3 (durch 9) teilbar sind.",
      "niveau": 0,
      "z": 3,
-     "lin": "4"
+     "lin": "4",
+     "typ": "aufgabe"
     }
    ]
   },
@@ -650,15 +650,14 @@
    },
    "bs": [
     {
-     "typ": "aufgabe",
      "anw": "Das ist 234. Färbe in jeder Platte und jeder Stange Neunerpäckchen. Wie viele Würfel bleiben weiß?",
      "loesung": "2 + 3 + 4 = 9 Würfel bleiben weiß.",
      "niveau": 0,
      "z": 1,
-     "lin": "4"
+     "lin": "4",
+     "typ": "aufgabe"
     },
     {
-     "typ": "bild",
      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 520 205' width='520' height='205' font-family='sans-serif'%3E%3Cpath d='M5 5h16v16h-16zM5 21h16v16h-16zM5 37h16v16h-16zM5 53h16v16h-16zM5 69h16v16h-16zM5 85h16v16h-16zM5 101h16v16h-16zM5 117h16v16h-16zM5 133h16v16h-16zM5 149h16v16h-16zM21 5h16v16h-16zM21 21h16v16h-16zM21 37h16v16h-16zM21 53h16v16h-16zM21 69h16v16h-16zM21 85h16v16h-16zM21 101h16v16h-16zM21 117h16v16h-16zM21 133h16v16h-16zM21 149h16v16h-16zM37 5h16v16h-16zM37 21h16v16h-16zM37 37h16v16h-16zM37 53h16v16h-16zM37 69h16v16h-16zM37 85h16v16h-16zM37 101h16v16h-16zM37 117h16v16h-16zM37 133h16v16h-16zM37 149h16v16h-16zM53 5h16v16h-16zM53 21h16v16h-16zM53 37h16v16h-16zM53 53h16v16h-16zM53 69h16v16h-16zM53 85h16v16h-16zM53 101h16v16h-16zM53 117h16v16h-16zM53 133h16v16h-16zM53 149h16v16h-16zM69 5h16v16h-16zM69 21h16v16h-16zM69 37h16v16h-16zM69 53h16v16h-16zM69 69h16v16h-16zM69 85h16v16h-16zM69 101h16v16h-16zM69 117h16v16h-16zM69 133h16v16h-16zM69 149h16v16h-16zM85 5h16v16h-16zM85 21h16v16h-16zM85 37h16v16h-16zM85 53h16v16h-16zM85 69h16v16h-16zM85 85h16v16h-16zM85 101h16v16h-16zM85 117h16v16h-16zM85 133h16v16h-16zM85 149h16v16h-16zM101 5h16v16h-16zM101 21h16v16h-16zM101 37h16v16h-16zM101 53h16v16h-16zM101 69h16v16h-16zM101 85h16v16h-16zM101 101h16v16h-16zM101 117h16v16h-16zM101 133h16v16h-16zM101 149h16v16h-16zM117 5h16v16h-16zM117 21h16v16h-16zM117 37h16v16h-16zM117 53h16v16h-16zM117 69h16v16h-16zM117 85h16v16h-16zM117 101h16v16h-16zM117 117h16v16h-16zM117 133h16v16h-16zM117 149h16v16h-16zM133 5h16v16h-16zM133 21h16v16h-16zM133 37h16v16h-16zM133 53h16v16h-16zM133 69h16v16h-16zM133 85h16v16h-16zM133 101h16v16h-16zM133 117h16v16h-16zM133 133h16v16h-16zM133 149h16v16h-16zM149 5h16v16h-16zM149 21h16v16h-16zM149 37h16v16h-16zM149 53h16v16h-16zM149 69h16v16h-16zM149 85h16v16h-16zM149 101h16v16h-16zM149 117h16v16h-16zM149 133h16v16h-16zM149 149h16v16h-16z' fill='white' stroke='%23555'/%3E%3Cpath d='M185 5h16v16h-16zM185 21h16v16h-16zM185 37h16v16h-16zM185 53h16v16h-16zM185 69h16v16h-16zM185 85h16v16h-16zM185 101h16v16h-16zM185 117h16v16h-16zM185 133h16v16h-16zM185 149h16v16h-16zM201 5h16v16h-16zM201 21h16v16h-16zM201 37h16v16h-16zM201 53h16v16h-16zM201 69h16v16h-16zM201 85h16v16h-16zM201 101h16v16h-16zM201 117h16v16h-16zM201 133h16v16h-16zM201 149h16v16h-16zM217 5h16v16h-16zM217 21h16v16h-16zM217 37h16v16h-16zM217 53h16v16h-16zM217 69h16v16h-16zM217 85h16v16h-16zM217 101h16v16h-16zM217 117h16v16h-16zM217 133h16v16h-16zM217 149h16v16h-16zM233 5h16v16h-16zM233 21h16v16h-16zM233 37h16v16h-16zM233 53h16v16h-16zM233 69h16v16h-16zM233 85h16v16h-16zM233 101h16v16h-16zM233 117h16v16h-16zM233 133h16v16h-16zM233 149h16v16h-16zM249 5h16v16h-16zM249 21h16v16h-16zM249 37h16v16h-16zM249 53h16v16h-16zM249 69h16v16h-16zM249 85h16v16h-16zM249 101h16v16h-16zM249 117h16v16h-16zM249 133h16v16h-16zM249 149h16v16h-16zM265 5h16v16h-16zM265 21h16v16h-16zM265 37h16v16h-16zM265 53h16v16h-16zM265 69h16v16h-16zM265 85h16v16h-16zM265 101h16v16h-16zM265 117h16v16h-16zM265 133h16v16h-16zM265 149h16v16h-16zM281 5h16v16h-16zM281 21h16v16h-16zM281 37h16v16h-16zM281 53h16v16h-16zM281 69h16v16h-16zM281 85h16v16h-16zM281 101h16v16h-16zM281 117h16v16h-16zM281 133h16v16h-16zM281 149h16v16h-16zM297 5h16v16h-16zM297 21h16v16h-16zM297 37h16v16h-16zM297 53h16v16h-16zM297 69h16v16h-16zM297 85h16v16h-16zM297 101h16v16h-16zM297 117h16v16h-16zM297 133h16v16h-16zM297 149h16v16h-16zM313 5h16v16h-16zM313 21h16v16h-16zM313 37h16v16h-16zM313 53h16v16h-16zM313 69h16v16h-16zM313 85h16v16h-16zM313 101h16v16h-16zM313 117h16v16h-16zM313 133h16v16h-16zM313 149h16v16h-16zM329 5h16v16h-16zM329 21h16v16h-16zM329 37h16v16h-16zM329 53h16v16h-16zM329 69h16v16h-16zM329 85h16v16h-16zM329 101h16v16h-16zM329 117h16v16h-16zM329 133h16v16h-16zM329 149h16v16h-16z' fill='white' stroke='%23555'/%3E%3Cpath d='M365 5h16v16h-16zM365 21h16v16h-16zM365 37h16v16h-16zM365 53h16v16h-16zM365 69h16v16h-16zM365 85h16v16h-16zM365 101h16v16h-16zM365 117h16v16h-16zM365 133h16v16h-16zM365 149h16v16h-16z' fill='white' stroke='%23555'/%3E%3Cpath d='M395 5h16v16h-16zM395 21h16v16h-16zM395 37h16v16h-16zM395 53h16v16h-16zM395 69h16v16h-16zM395 85h16v16h-16zM395 101h16v16h-16zM395 117h16v16h-16zM395 133h16v16h-16zM395 149h16v16h-16z' fill='white' stroke='%23555'/%3E%3Cpath d='M425 5h16v16h-16zM425 21h16v16h-16zM425 37h16v16h-16zM425 53h16v16h-16zM425 69h16v16h-16zM425 85h16v16h-16zM425 101h16v16h-16zM425 117h16v16h-16zM425 133h16v16h-16zM425 149h16v16h-16z' fill='white' stroke='%23555'/%3E%3Cpath d='M465 5h16v16h-16z' fill='white' stroke='%23555'/%3E%3Cpath d='M465 29h16v16h-16z' fill='white' stroke='%23555'/%3E%3Cpath d='M465 53h16v16h-16z' fill='white' stroke='%23555'/%3E%3Cpath d='M465 77h16v16h-16z' fill='white' stroke='%23555'/%3E%3Ctext x='85' y='195' font-size='20' text-anchor='middle'%3E100%3C/text%3E%3Ctext x='265' y='195' font-size='20' text-anchor='middle'%3E100%3C/text%3E%3Ctext x='403' y='195' font-size='20' text-anchor='middle'%3E10 10 10%3C/text%3E%3Ctext x='473' y='195' font-size='20' text-anchor='middle'%3E1 1 1 1%3C/text%3E%3C/svg%3E",
      "ratio": 0.3942,
      "breite": 100,
@@ -667,6 +666,7 @@
      "unter": "",
      "bmm": 0,
      "loesung": "",
+     "typ": "bild",
      "bilder": [
       {
        "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 520 205' width='520' height='205' font-family='sans-serif'%3E%3Cpath d='M5 5h16v16h-16zM5 21h16v16h-16zM5 37h16v16h-16zM5 53h16v16h-16zM5 69h16v16h-16zM5 85h16v16h-16zM5 101h16v16h-16zM5 117h16v16h-16zM5 133h16v16h-16zM5 149h16v16h-16zM21 5h16v16h-16zM21 21h16v16h-16zM21 37h16v16h-16zM21 53h16v16h-16zM21 69h16v16h-16zM21 85h16v16h-16zM21 101h16v16h-16zM21 117h16v16h-16zM21 133h16v16h-16zM21 149h16v16h-16zM37 5h16v16h-16zM37 21h16v16h-16zM37 37h16v16h-16zM37 53h16v16h-16zM37 69h16v16h-16zM37 85h16v16h-16zM37 101h16v16h-16zM37 117h16v16h-16zM37 133h16v16h-16zM37 149h16v16h-16zM53 5h16v16h-16zM53 21h16v16h-16zM53 37h16v16h-16zM53 53h16v16h-16zM53 69h16v16h-16zM53 85h16v16h-16zM53 101h16v16h-16zM53 117h16v16h-16zM53 133h16v16h-16zM53 149h16v16h-16zM69 5h16v16h-16zM69 21h16v16h-16zM69 37h16v16h-16zM69 53h16v16h-16zM69 69h16v16h-16zM69 85h16v16h-16zM69 101h16v16h-16zM69 117h16v16h-16zM69 133h16v16h-16zM69 149h16v16h-16zM85 5h16v16h-16zM85 21h16v16h-16zM85 37h16v16h-16zM85 53h16v16h-16zM85 69h16v16h-16zM85 85h16v16h-16zM85 101h16v16h-16zM85 117h16v16h-16zM85 133h16v16h-16zM85 149h16v16h-16zM101 5h16v16h-16zM101 21h16v16h-16zM101 37h16v16h-16zM101 53h16v16h-16zM101 69h16v16h-16zM101 85h16v16h-16zM101 101h16v16h-16zM101 117h16v16h-16zM101 133h16v16h-16zM101 149h16v16h-16zM117 5h16v16h-16zM117 21h16v16h-16zM117 37h16v16h-16zM117 53h16v16h-16zM117 69h16v16h-16zM117 85h16v16h-16zM117 101h16v16h-16zM117 117h16v16h-16zM117 133h16v16h-16zM117 149h16v16h-16zM133 5h16v16h-16zM133 21h16v16h-16zM133 37h16v16h-16zM133 53h16v16h-16zM133 69h16v16h-16zM133 85h16v16h-16zM133 101h16v16h-16zM133 117h16v16h-16zM133 133h16v16h-16zM133 149h16v16h-16zM149 5h16v16h-16zM149 21h16v16h-16zM149 37h16v16h-16zM149 53h16v16h-16zM149 69h16v16h-16zM149 85h16v16h-16zM149 101h16v16h-16zM149 117h16v16h-16zM149 133h16v16h-16zM149 149h16v16h-16z' fill='white' stroke='%23555'/%3E%3Cpath d='M185 5h16v16h-16zM185 21h16v16h-16zM185 37h16v16h-16zM185 53h16v16h-16zM185 69h16v16h-16zM185 85h16v16h-16zM185 101h16v16h-16zM185 117h16v16h-16zM185 133h16v16h-16zM185 149h16v16h-16zM201 5h16v16h-16zM201 21h16v16h-16zM201 37h16v16h-16zM201 53h16v16h-16zM201 69h16v16h-16zM201 85h16v16h-16zM201 101h16v16h-16zM201 117h16v16h-16zM201 133h16v16h-16zM201 149h16v16h-16zM217 5h16v16h-16zM217 21h16v16h-16zM217 37h16v16h-16zM217 53h16v16h-16zM217 69h16v16h-16zM217 85h16v16h-16zM217 101h16v16h-16zM217 117h16v16h-16zM217 133h16v16h-16zM217 149h16v16h-16zM233 5h16v16h-16zM233 21h16v16h-16zM233 37h16v16h-16zM233 53h16v16h-16zM233 69h16v16h-16zM233 85h16v16h-16zM233 101h16v16h-16zM233 117h16v16h-16zM233 133h16v16h-16zM233 149h16v16h-16zM249 5h16v16h-16zM249 21h16v16h-16zM249 37h16v16h-16zM249 53h16v16h-16zM249 69h16v16h-16zM249 85h16v16h-16zM249 101h16v16h-16zM249 117h16v16h-16zM249 133h16v16h-16zM249 149h16v16h-16zM265 5h16v16h-16zM265 21h16v16h-16zM265 37h16v16h-16zM265 53h16v16h-16zM265 69h16v16h-16zM265 85h16v16h-16zM265 101h16v16h-16zM265 117h16v16h-16zM265 133h16v16h-16zM265 149h16v16h-16zM281 5h16v16h-16zM281 21h16v16h-16zM281 37h16v16h-16zM281 53h16v16h-16zM281 69h16v16h-16zM281 85h16v16h-16zM281 101h16v16h-16zM281 117h16v16h-16zM281 133h16v16h-16zM281 149h16v16h-16zM297 5h16v16h-16zM297 21h16v16h-16zM297 37h16v16h-16zM297 53h16v16h-16zM297 69h16v16h-16zM297 85h16v16h-16zM297 101h16v16h-16zM297 117h16v16h-16zM297 133h16v16h-16zM297 149h16v16h-16zM313 5h16v16h-16zM313 21h16v16h-16zM313 37h16v16h-16zM313 53h16v16h-16zM313 69h16v16h-16zM313 85h16v16h-16zM313 101h16v16h-16zM313 117h16v16h-16zM313 133h16v16h-16zM313 149h16v16h-16zM329 5h16v16h-16zM329 21h16v16h-16zM329 37h16v16h-16zM329 53h16v16h-16zM329 69h16v16h-16zM329 85h16v16h-16zM329 101h16v16h-16zM329 117h16v16h-16zM329 133h16v16h-16zM329 149h16v16h-16z' fill='white' stroke='%23555'/%3E%3Cpath d='M365 5h16v16h-16zM365 21h16v16h-16zM365 37h16v16h-16zM365 53h16v16h-16zM365 69h16v16h-16zM365 85h16v16h-16zM365 101h16v16h-16zM365 117h16v16h-16zM365 133h16v16h-16zM365 149h16v16h-16z' fill='white' stroke='%23555'/%3E%3Cpath d='M395 5h16v16h-16zM395 21h16v16h-16zM395 37h16v16h-16zM395 53h16v16h-16zM395 69h16v16h-16zM395 85h16v16h-16zM395 101h16v16h-16zM395 117h16v16h-16zM395 133h16v16h-16zM395 149h16v16h-16z' fill='white' stroke='%23555'/%3E%3Cpath d='M425 5h16v16h-16zM425 21h16v16h-16zM425 37h16v16h-16zM425 53h16v16h-16zM425 69h16v16h-16zM425 85h16v16h-16zM425 101h16v16h-16zM425 117h16v16h-16zM425 133h16v16h-16zM425 149h16v16h-16z' fill='white' stroke='%23555'/%3E%3Cpath d='M465 5h16v16h-16z' fill='white' stroke='%23555'/%3E%3Cpath d='M465 29h16v16h-16z' fill='white' stroke='%23555'/%3E%3Cpath d='M465 53h16v16h-16z' fill='white' stroke='%23555'/%3E%3Cpath d='M465 77h16v16h-16z' fill='white' stroke='%23555'/%3E%3Crect x='5' y='5' width='144' height='16' fill='%239cf' stroke='black' stroke-width='2'/%3E%3Crect x='5' y='21' width='144' height='16' fill='%23fc9' stroke='black' stroke-width='2'/%3E%3Crect x='5' y='37' width='144' height='16' fill='%239cf' stroke='black' stroke-width='2'/%3E%3Crect x='5' y='53' width='144' height='16' fill='%23fc9' stroke='black' stroke-width='2'/%3E%3Crect x='5' y='69' width='144' height='16' fill='%239cf' stroke='black' stroke-width='2'/%3E%3Crect x='5' y='85' width='144' height='16' fill='%23fc9' stroke='black' stroke-width='2'/%3E%3Crect x='5' y='101' width='144' height='16' fill='%239cf' stroke='black' stroke-width='2'/%3E%3Crect x='5' y='117' width='144' height='16' fill='%23fc9' stroke='black' stroke-width='2'/%3E%3Crect x='5' y='133' width='144' height='16' fill='%239cf' stroke='black' stroke-width='2'/%3E%3Crect x='5' y='149' width='144' height='16' fill='%23fc9' stroke='black' stroke-width='2'/%3E%3Crect x='149' y='5' width='16' height='144' fill='%23c9f' stroke='black' stroke-width='2'/%3E%3Crect x='185' y='5' width='144' height='16' fill='%239cf' stroke='black' stroke-width='2'/%3E%3Crect x='185' y='21' width='144' height='16' fill='%23fc9' stroke='black' stroke-width='2'/%3E%3Crect x='185' y='37' width='144' height='16' fill='%239cf' stroke='black' stroke-width='2'/%3E%3Crect x='185' y='53' width='144' height='16' fill='%23fc9' stroke='black' stroke-width='2'/%3E%3Crect x='185' y='69' width='144' height='16' fill='%239cf' stroke='black' stroke-width='2'/%3E%3Crect x='185' y='85' width='144' height='16' fill='%23fc9' stroke='black' stroke-width='2'/%3E%3Crect x='185' y='101' width='144' height='16' fill='%239cf' stroke='black' stroke-width='2'/%3E%3Crect x='185' y='117' width='144' height='16' fill='%23fc9' stroke='black' stroke-width='2'/%3E%3Crect x='185' y='133' width='144' height='16' fill='%239cf' stroke='black' stroke-width='2'/%3E%3Crect x='185' y='149' width='144' height='16' fill='%23fc9' stroke='black' stroke-width='2'/%3E%3Crect x='329' y='5' width='16' height='144' fill='%23c9f' stroke='black' stroke-width='2'/%3E%3Crect x='365' y='5' width='16' height='144' fill='%239cf' stroke='black' stroke-width='2'/%3E%3Crect x='395' y='5' width='16' height='144' fill='%239cf' stroke='black' stroke-width='2'/%3E%3Crect x='425' y='5' width='16' height='144' fill='%239cf' stroke='black' stroke-width='2'/%3E%3Ctext x='85' y='195' font-size='20' text-anchor='middle'%3E100%3C/text%3E%3Ctext x='265' y='195' font-size='20' text-anchor='middle'%3E100%3C/text%3E%3Ctext x='403' y='195' font-size='20' text-anchor='middle'%3E10 10 10%3C/text%3E%3Ctext x='473' y='195' font-size='20' text-anchor='middle'%3E1 1 1 1%3C/text%3E%3C/svg%3E",
@@ -675,28 +675,28 @@
      ]
     },
     {
-     "typ": "aufgabe",
      "anw": "Warum bleibt aus jeder Hunderterplatte genau 1 Würfel übrig?",
      "loesung": "100 sind 11 Neunerpäckchen (99) und 1.",
      "niveau": 0,
      "z": 2,
-     "lin": "4"
+     "lin": "4",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Ohne zu teilen: Gehen 471, 27 369 und 5 002 durch 3? Durch 9?",
      "loesung": "471: 3 ja, 9 nein. 27 369: beide ja. 5 002: beide nein.",
      "niveau": 0,
      "z": 3,
-     "lin": "4"
+     "lin": "4",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Welche Ziffer fehlt, damit 35▢4 durch 9 geht? Erfinde dann selbst ein Schloss.",
      "loesung": "6",
      "niveau": 0,
      "z": 2,
-     "lin": "4"
+     "lin": "4",
+     "typ": "aufgabe"
     }
    ]
   }

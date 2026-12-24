@@ -561,31 +561,33 @@
    },
    "bs": [
     {
-     "typ": "aufgabe",
      "anw": "Schreibt drei Pfeiler in die Brücke.",
      "loesung": "Zum Beispiel: zuhören, helfen, ehrlich sein.",
      "niveau": 0,
      "z": 0,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "bild",
      "src": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 320 142' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><path d='M4 40H316M4 56H316'/><path d='M4 40Q22 34 30 40M290 40Q300 34 316 40'/><path d='M30 40V56'/><path d='M60 40V56'/><path d='M90 40V56'/><path d='M120 40V56'/><path d='M150 40V56'/><path d='M180 40V56'/><path d='M210 40V56'/><path d='M240 40V56'/><path d='M270 40V56'/><rect x='30' y='56' width='62' height='74' rx='3' fill='white'/><rect x='129' y='56' width='62' height='74' rx='3' fill='white'/><rect x='228' y='56' width='62' height='74' rx='3' fill='white'/><text x='61' y='70' font-size='9' font-family='sans-serif' font-weight='bold' text-anchor='middle' fill='black' stroke='none'>Pfeiler 1</text><text x='160' y='70' font-size='9' font-family='sans-serif' font-weight='bold' text-anchor='middle' fill='black' stroke='none'>Pfeiler 2</text><text x='259' y='70' font-size='9' font-family='sans-serif' font-weight='bold' text-anchor='middle' fill='black' stroke='none'>Pfeiler 3</text><path d='M2 136q10-5 20 0t20 0t20 0t20 0t20 0t20 0t20 0t20 0t20 0t20 0t20 0t20 0t20 0t20 0t20 0t20 0' stroke-width='1.5'/></svg>",
      "ratio": 0.444,
      "breite": 100,
      "align": "mitte",
-     "bmm": 180
+     "rahmen": false,
+     "unter": "",
+     "bmm": 180,
+     "loesung": "",
+     "typ": "bild"
     },
     {
-     "typ": "aufgabe",
      "anw": "Prüft drei Belastungskarten.",
      "loesung": "Verschiedene Urteile sind richtig, wenn sie begründet sind.",
      "niveau": 0,
      "z": 0,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Was ist passiert?",
@@ -612,9 +614,14 @@
      "sp": 3,
      "kopf": true,
      "zh": 24,
+     "kh": 0,
+     "align": "links",
      "breiten": "eigen",
      "spB": "40,45,0",
-     "ganz": true
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     }
    ]
   }

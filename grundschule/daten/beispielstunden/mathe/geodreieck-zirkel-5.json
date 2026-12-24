@@ -504,15 +504,14 @@
    },
    "bs": [
     {
-     "typ": "aufgabe",
      "anw": "Welche Linienpaare sind parallel? Prüfe mit den Abstandslinien. Schreibe die Buchstaben auf.",
      "loesung": "A und C sind parallel. B nicht: Der Abstand ändert sich.",
      "niveau": 0,
      "z": 1,
-     "lin": "4"
+     "lin": "4",
+     "typ": "aufgabe"
     },
     {
-     "typ": "bild",
      "src": "data:image/svg+xml;utf8,<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 170 68\"><line x1=\"11.47\" y1=\"17.68\" x2=\"54.69\" y2=\"33.41\" stroke=\"black\" stroke-width=\"0.6\"/><line x1=\"5.31\" y1=\"34.59\" x2=\"48.53\" y2=\"50.32\" stroke=\"black\" stroke-width=\"0.6\"/><line x1=\"62.63\" y1=\"29.98\" x2=\"107.63\" y2=\"20.41\" stroke=\"black\" stroke-width=\"0.6\"/><line x1=\"66.88\" y1=\"49.53\" x2=\"110.87\" y2=\"36.08\" stroke=\"black\" stroke-width=\"0.6\"/><line x1=\"122.66\" y1=\"48.54\" x2=\"149.05\" y2=\"10.86\" stroke=\"black\" stroke-width=\"0.6\"/><line x1=\"134.95\" y1=\"57.14\" x2=\"161.34\" y2=\"19.46\" stroke=\"black\" stroke-width=\"0.6\"/><text x=\"30\" y=\"66\" font-family=\"sans-serif\" font-size=\"6\" text-anchor=\"middle\">A</text><text x=\"87\" y=\"66\" font-family=\"sans-serif\" font-size=\"6\" text-anchor=\"middle\">B</text><text x=\"142\" y=\"66\" font-family=\"sans-serif\" font-size=\"6\" text-anchor=\"middle\">C</text></svg>",
      "ratio": 0.4,
      "breite": 100,
@@ -521,6 +520,7 @@
      "unter": "",
      "bmm": 170,
      "loesung": "",
+     "typ": "bild",
      "bilder": [
       {
        "src": "data:image/svg+xml;utf8,<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 170 68\"><line x1=\"11.47\" y1=\"17.68\" x2=\"54.69\" y2=\"33.41\" stroke=\"black\" stroke-width=\"0.6\"/><line x1=\"5.31\" y1=\"34.59\" x2=\"48.53\" y2=\"50.32\" stroke=\"black\" stroke-width=\"0.6\"/><line x1=\"62.63\" y1=\"29.98\" x2=\"107.63\" y2=\"20.41\" stroke=\"black\" stroke-width=\"0.6\"/><line x1=\"66.88\" y1=\"49.53\" x2=\"110.87\" y2=\"36.08\" stroke=\"black\" stroke-width=\"0.6\"/><line x1=\"122.66\" y1=\"48.54\" x2=\"149.05\" y2=\"10.86\" stroke=\"black\" stroke-width=\"0.6\"/><line x1=\"134.95\" y1=\"57.14\" x2=\"161.34\" y2=\"19.46\" stroke=\"black\" stroke-width=\"0.6\"/><text x=\"30\" y=\"66\" font-family=\"sans-serif\" font-size=\"6\" text-anchor=\"middle\">A</text><text x=\"87\" y=\"66\" font-family=\"sans-serif\" font-size=\"6\" text-anchor=\"middle\">B</text><text x=\"142\" y=\"66\" font-family=\"sans-serif\" font-size=\"6\" text-anchor=\"middle\">C</text><text x=\"30\" y=\"6\" font-family=\"sans-serif\" font-size=\"5.5\" text-anchor=\"middle\" fill=\"red\">parallel</text><text x=\"87\" y=\"6\" font-family=\"sans-serif\" font-size=\"5.5\" text-anchor=\"middle\" fill=\"red\">nicht parallel</text><text x=\"142\" y=\"6\" font-family=\"sans-serif\" font-size=\"5.5\" text-anchor=\"middle\" fill=\"red\">parallel</text></svg>",
@@ -529,12 +529,17 @@
      ]
     },
     {
-     "typ": "ueberschrift",
-     "text": "Bauauftrag: Plant eure Stadt"
+     "text": "Bauauftrag: Plant eure Stadt",
+     "stufe": "1",
+     "align": "links",
+     "typ": "ueberschrift"
     },
     {
-     "typ": "text",
-     "text": "1. Zeichne die Hauptstraße schräg über ein weißes Blatt (quer).\n2. Nordstraße: parallel zur Hauptstraße, 2 cm Abstand.\n3. Südstraße: parallel zur Hauptstraße, 3 cm Abstand, auf der anderen Seite.\n4. Zwei Querstraßen, beide senkrecht zur Hauptstraße, 8 cm voneinander entfernt. Sie laufen durch alle drei Straßen.\n5. Male zwischen Hauptstraße, Südstraße und den Querstraßen den Marktplatz an."
+     "text": "1. Zeichne die Hauptstraße schräg über ein weißes Blatt (quer).\n2. Nordstraße: parallel zur Hauptstraße, 2 cm Abstand.\n3. Südstraße: parallel zur Hauptstraße, 3 cm Abstand, auf der anderen Seite.\n4. Zwei Querstraßen, beide senkrecht zur Hauptstraße, 8 cm voneinander entfernt. Sie laufen durch alle drei Straßen.\n5. Male zwischen Hauptstraße, Südstraße und den Querstraßen den Marktplatz an.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
     }
    ]
   },
@@ -549,15 +554,14 @@
    },
    "bs": [
     {
-     "typ": "aufgabe",
      "anw": "Prüfe den Plan deines Partners. Miss jeden Abstand an zwei Stellen.",
      "loesung": "",
      "niveau": 0,
      "z": 0,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Straße",
@@ -612,22 +616,24 @@
      "zl": 7,
      "sp": 5,
      "kopf": true,
-     "kopfSp": true,
      "zh": 11,
      "kh": 0,
      "align": "links",
      "breiten": "eigen",
      "spB": "45,30,30,30,0",
+     "ganz": false,
      "linien": "alle",
-     "farbe": "grau"
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": true
     },
     {
-     "typ": "aufgabe",
      "anw": "Die beiden Querstraßen sind zueinander parallel oder nicht? Schreibe auf und begründe.",
      "loesung": "Sie sind parallel: Beide stehen senkrecht zur Hauptstraße, also haben sie dieselbe Richtung. Ihr Abstand ist überall 8 cm.",
      "niveau": 0,
      "z": 3,
-     "lin": "4"
+     "lin": "4",
+     "typ": "aufgabe"
     }
    ]
   },
@@ -642,15 +648,14 @@
    },
    "bs": [
     {
-     "typ": "aufgabe",
      "anw": "Entwirf im Feld eine Kreuzung. Zeichne zwei parallele Straßen und zwei andere parallele Straßen, die schräg dazu laufen. Kein Winkel darf ein rechter sein.",
      "loesung": "Die vier Kreuzungspunkte bilden ein Parallelogramm ohne rechten Winkel.",
      "niveau": 3,
      "z": 0,
-     "lin": "4"
+     "lin": "4",
+     "typ": "aufgabe"
     },
     {
-     "typ": "zeichnen",
      "n": 1,
      "h": 150,
      "fb": 0,
@@ -658,15 +663,16 @@
      "grund": "",
      "titel": "",
      "z": 0,
-     "lin": ""
+     "lin": "",
+     "typ": "zeichnen"
     },
     {
-     "typ": "aufgabe",
      "anw": "Färbe das Viereck in der Mitte. Wie heißt es? Miss die gegenüberliegenden Seiten und vergleiche.",
      "loesung": "Parallelogramm. Gegenüberliegende Seiten sind gleich lang.",
      "niveau": 3,
      "z": 3,
-     "lin": "4"
+     "lin": "4",
+     "typ": "aufgabe"
     }
    ]
   }

@@ -671,15 +671,14 @@
    },
    "bs": [
     {
-     "typ": "aufgabe",
      "anw": "Probiere. Kreuze an, wie es schmeckt.",
      "loesung": "",
      "niveau": 0,
      "z": 0,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Probe",
@@ -738,20 +737,21 @@
      "align": "mitte",
      "breiten": "eigen",
      "spB": "40,0,0,0,0,0",
+     "ganz": false,
      "linien": "alle",
      "farbe": "gruen",
+     "typ": "tabelle",
      "kopfSp": true
     },
     {
-     "typ": "aufgabe",
      "anw": "Trinke mit Nase zu. Lass dann los. Schreibe in beide Spalten ein Wort.",
      "loesung": "",
      "niveau": 0,
      "z": 0,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Tee",
@@ -782,17 +782,19 @@
      "align": "links",
      "breiten": "eigen",
      "spB": "22,0,0",
+     "ganz": false,
      "linien": "alle",
      "farbe": "gruen",
+     "typ": "tabelle",
      "kopfSp": true
     },
     {
-     "typ": "aufgabe",
      "anw": "Schreibe den Satz zu Ende: Mit offener Nase …",
      "loesung": "… schmecke ich mehr.",
      "niveau": 0,
      "z": 2,
-     "lin": "2"
+     "lin": "2",
+     "typ": "aufgabe"
     }
    ]
   }

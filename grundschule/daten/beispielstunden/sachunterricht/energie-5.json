@@ -575,14 +575,14 @@
    },
    "bs": [
     {
-     "typ": "aufgabe",
      "anw": "Schreibe zu jeder Station deine Kette. Kreuze an, ob du Wärme gefühlt hast.\nWörter: Muskel, Spannung, Höhe, Bewegung, Strom, Licht, Wärme",
+     "loesung": "A Muskel, Bewegung, Wärme. B Muskel, Bewegung, Strom, Licht, Wärme. C Muskel, Spannung, Bewegung, Wärme. D Muskel, Höhe, Bewegung, Wärme.",
+     "niveau": 0,
      "z": 0,
      "lin": "",
-     "loesung": "A Muskel, Bewegung, Wärme. B Muskel, Bewegung, Strom, Licht, Wärme. C Muskel, Spannung, Bewegung, Wärme. D Muskel, Höhe, Bewegung, Wärme."
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Station",
@@ -620,22 +620,24 @@
      "spB": "32, 0, 34",
      "ganz": true,
      "linien": "alle",
-     "farbe": "grau"
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "aufgabe",
      "anw": "Die Batterie ist leer. Schreibe auf, wohin ihre Energie gegangen ist. Benutze das Wort „weg“ nicht.",
+     "loesung": "Zum Beispiel: Die Energie ist jetzt Licht und Wärme im Raum.",
+     "niveau": 0,
      "z": 3,
      "lin": "3",
-     "loesung": "Zum Beispiel: Die Energie ist jetzt Licht und Wärme im Raum."
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Warum bekommst du die Wärme nicht wieder in die Batterie zurück?",
+     "loesung": "Sie ist im Raum verteilt. Man kann sie nicht einsammeln.",
      "niveau": 3,
      "z": 2,
      "lin": "3",
-     "loesung": "Sie ist im Raum verteilt. Man kann sie nicht einsammeln."
+     "typ": "aufgabe"
     }
    ]
   }

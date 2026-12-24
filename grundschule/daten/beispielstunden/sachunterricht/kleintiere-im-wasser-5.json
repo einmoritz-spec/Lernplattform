@@ -701,15 +701,14 @@
    },
    "bs": [
     {
-     "typ": "aufgabe",
      "anw": "Vergleiche jedes Tier auf deinen Fotos mit den Merkmalen. Finde den Namen.",
      "loesung": "",
      "niveau": 1,
      "z": 0,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Name",
@@ -777,14 +776,15 @@
      "spB": "56, 0, 24",
      "ganz": false,
      "linien": "alle",
-     "farbe": "grau"
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "kasten",
      "titel": "Die Farben",
+     "text": "**grün:** wenig belastet, **gelb:** mäßig bis kritisch belastet, **rot:** stark verschmutzt.\n**sagt wenig:** Diese Tiere leben in sauberem und in schmutzigerem Wasser.",
      "stil": "info",
      "align": "links",
-     "text": "**grün:** wenig belastet, **gelb:** mäßig bis kritisch belastet, **rot:** stark verschmutzt.\n**sagt wenig:** Diese Tiere leben in sauberem und in schmutzigerem Wasser."
+     "typ": "kasten"
     }
    ]
   },
@@ -799,15 +799,14 @@
    },
    "bs": [
     {
-     "typ": "aufgabe",
      "anw": "Zähle deine Funde. Trage Tier und Zahl ein. Male für jedes Tier ein Kästchen aus.",
      "loesung": "",
      "niveau": 1,
      "z": 0,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Tier",
@@ -890,23 +889,24 @@
      "spB": "50, 16, 11, 11, 11, 11, 11, 11, 11, 11, 11, 11",
      "ganz": false,
      "linien": "alle",
-     "farbe": "grau"
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "aufgabe",
      "anw": "Welche Farbe hat der Bach? Kreise ein:   grün   gelb   rot   unklar.\nBegründe mit mindestens zwei Tierarten oder sage, warum das nicht geht.",
      "loesung": "Zum Beispiel Bach A: grün. Dort leben Uferbold und Masken-Köcherfliege, die sauberes Wasser brauchen.",
      "niveau": 2,
      "z": 4,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Wie sicher ist euer Urteil? Was müsste man noch prüfen?",
      "loesung": "Nicht ganz sicher: Es ist nur eine Probe von einer Stelle und einem Tag. Man sollte an anderen Stellen und später noch einmal suchen.",
      "niveau": 3,
      "z": 4,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   },
@@ -921,7 +921,6 @@
    },
    "bs": [
     {
-     "typ": "bild",
      "src": "data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1000 700' width='1000' height='700' font-family='sans-serif'%3E%3Crect width='1000' height='700' fill='white'/%3E%3Cpath d='M70 60 C200 130 160 230 330 270 S520 290 560 400 S620 560 930 640' fill='none' stroke='%234a90c2' stroke-width='22' stroke-linecap='round'/%3E%3Cpath d='M130 190 l30 -60 l30 60 z M160 190 v20' fill='%239bc49b' stroke='black' stroke-width='2'/%3E%3Cpath d='M200 60 l30 -60 l30 60 z M230 60 v20' fill='%239bc49b' stroke='black' stroke-width='2'/%3E%3Cpath d='M260 160 l30 -60 l30 60 z M290 160 v20' fill='%239bc49b' stroke='black' stroke-width='2'/%3E%3Cpath d='M70 260 l30 -60 l30 60 z M100 260 v20' fill='%239bc49b' stroke='black' stroke-width='2'/%3E%3Cpath d='M330 100 l30 -60 l30 60 z M360 100 v20' fill='%239bc49b' stroke='black' stroke-width='2'/%3E%3Cpath d='M640 200 h60 v40 h-60 z M632 200 l38 -34 l38 34' fill='none' stroke='black' stroke-width='3'/%3E%3Cpath d='M730 230 h60 v40 h-60 z M722 230 l38 -34 l38 34' fill='none' stroke='black' stroke-width='3'/%3E%3Cpath d='M640 300 h60 v40 h-60 z M632 300 l38 -34 l38 34' fill='none' stroke='black' stroke-width='3'/%3E%3Cpath d='M820 290 h60 v40 h-60 z M812 290 l38 -34 l38 34' fill='none' stroke='black' stroke-width='3'/%3E%3Cpath d='M660 345 C640 420 640 460 612 496' fill='none' stroke='black' stroke-width='6' stroke-dasharray='14 8'/%3E%3Cpath d='M270 420 h190 v120 h-190 z' fill='%23eee6b8' stroke='black' stroke-width='2'/%3E%3Cpath d='M370 440 q30 -36 60 0 z' fill='%238a6a42' stroke='black' stroke-width='2'/%3E%3Ccircle cx='720' cy='580' r='27' fill='white' stroke='black' stroke-width='5'/%3E%3Ctext x='710' y='591' font-size='32' font-weight='bold'%3EC%3C/text%3E%3Ctext x='30' y='40' font-size='28' font-weight='normal'%3EQuelle im Wald%3C/text%3E%3Ctext x='650' y='150' font-size='28' font-weight='normal'%3EDorf%3C/text%3E%3Ctext x='270' y='575' font-size='28' font-weight='normal'%3EWiese mit Misthaufen%3C/text%3E%3Ctext x='690' y='420' font-size='28' font-weight='normal'%3ERohr aus dem Dorf%3C/text%3E%3Ctext x='780' y='685' font-size='26' font-weight='normal'%3Eweiter zum Fluss%3C/text%3E%3Ctext x='760' y='590' font-size='26' font-weight='normal'%3EProbe%3C/text%3E%3C/svg%3E",
      "ratio": 0.7,
      "breite": 78,
@@ -929,31 +928,32 @@
      "rahmen": false,
      "unter": "",
      "bmm": 0,
-     "loesung": ""
+     "loesung": "",
+     "typ": "bild"
     },
     {
-     "typ": "aufgabe",
      "anw": "Bach C ist stark belastet. Markiere im Plan zwei Stellen, von denen etwas ins Wasser kommen könnte.",
      "loesung": "",
      "niveau": 1,
      "z": 0,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Schreibe zu jeder Stelle: Was könnte hineinkommen? Wie könnte man das prüfen?",
      "loesung": "Rohr: Abwasser. Am Rohr und kurz davor und danach Tiere suchen. Misthaufen: Mist oder Jauche bei Regen. Nach Regen nachsehen, ob etwas zum Bach läuft.",
      "niveau": 2,
      "z": 4,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Warum darf man niemanden beschuldigen, bevor man geprüft hat?",
      "loesung": "Der Plan zeigt nur mögliche Quellen. Er beweist nicht, woher die Belastung wirklich kommt.",
      "niveau": 3,
      "z": 2,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   }

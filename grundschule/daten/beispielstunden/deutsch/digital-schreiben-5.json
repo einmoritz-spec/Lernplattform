@@ -732,42 +732,42 @@
    },
    "bs": [
     {
-     "typ": "kasten",
      "titel": "Übungsentwurf",
      "text": "Dieser Zettel ersetzt nicht das Einwilligungsblatt der Schule.\nWer nichts sagt, hat nicht Ja gesagt.",
      "stil": "tipp",
-     "align": "links"
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "aufgabe",
      "anw": "Was soll veröffentlicht werden? Schreibe den Titel deines Textes und wo er erscheinen soll (zum Beispiel: Klassenseite auf der Schulwebsite).",
+     "loesung": "Zum Beispiel: Die Geschichte „Der Regenwurm Rudi“ auf der Klassenseite der Schulwebsite.",
+     "niveau": 1,
      "z": 2,
      "lin": "4",
-     "loesung": "Zum Beispiel: Die Geschichte „Der Regenwurm Rudi“ auf der Klassenseite der Schulwebsite.",
-     "niveau": 1
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Unter welchem Namen? Kreuze an.\n☐ Vorname   ☐ voller Name   ☐ Fantasiename\n☐ ohne Namen   ☐ gar nicht veröffentlichen",
+     "loesung": "Jede Wahl ist richtig. Sie muss nicht begründet werden.",
+     "niveau": 1,
      "z": 0,
      "lin": "",
-     "loesung": "Jede Wahl ist richtig. Sie muss nicht begründet werden.",
-     "niveau": 1
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Schreibe an deine Eltern in zwei bis drei Sätzen: Worum geht es? Was passiert, wenn sie nichts ankreuzen? Können sie später Nein sagen?",
+     "loesung": "Zum Beispiel: Mein Text soll auf die Klassenseite. Ohne euer Ja wird er nicht veröffentlicht. Ihr könnt später widerrufen.",
+     "niveau": 2,
      "z": 4,
      "lin": "4",
-     "loesung": "Zum Beispiel: Mein Text soll auf die Klassenseite. Ohne euer Ja wird er nicht veröffentlicht. Ihr könnt später widerrufen.",
-     "niveau": 2
+     "typ": "aufgabe"
     },
     {
-     "typ": "kasten",
      "titel": "Das sagen die Eltern",
      "text": "☐ Ja    ☐ Nein\nUnterschrift Eltern: ______________________\nMein Ja (Kind): ☐ Ja    ☐ Nein",
      "stil": "tipp",
-     "align": "links"
+     "align": "links",
+     "typ": "kasten"
     }
    ]
   },
@@ -782,20 +782,20 @@
    },
    "bs": [
     {
-     "typ": "aufgabe",
      "anw": "Schreibe drei Regeln für unsere Klassenseite. Begründe jede Regel mit „weil“.",
+     "loesung": "Zum Beispiel: Wir veröffentlichen einen Text erst, wenn die Verfasserin und die Eltern Ja gesagt haben, weil der Text ihnen gehört.\nNamen und Fotos erscheinen nur mit Erlaubnis, weil sonst Fremde sie sehen.\nFremde Texte und Bilder nehmen wir nur mit Erlaubnis, weil jemand anderes sie gemacht hat.",
+     "niveau": 3,
      "z": 9,
      "lin": "4",
-     "loesung": "Zum Beispiel: Wir veröffentlichen einen Text erst, wenn die Verfasserin und die Eltern Ja gesagt haben, weil der Text ihnen gehört.\nNamen und Fotos erscheinen nur mit Erlaubnis, weil sonst Fremde sie sehen.\nFremde Texte und Bilder nehmen wir nur mit Erlaubnis, weil jemand anderes sie gemacht hat.",
-     "niveau": 3
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Du findest ein Bild aus einem Comic toll. Was tust du stattdessen? Schreibe einen Satz.",
+     "loesung": "Zum Beispiel: Ich zeichne eine eigene Figur.",
+     "niveau": 2,
      "z": 2,
      "lin": "4",
-     "loesung": "Zum Beispiel: Ich zeichne eine eigene Figur.",
-     "niveau": 2
+     "typ": "aufgabe"
     }
    ]
   }

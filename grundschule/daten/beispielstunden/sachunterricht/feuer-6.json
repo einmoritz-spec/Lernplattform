@@ -499,14 +499,14 @@
    },
    "bs": [
     {
-     "typ": "aufgabe",
      "anw": "Klebe die Punkte.",
+     "loesung": "Schlafzimmer, Kinderzimmer, Flur.",
+     "niveau": 0,
      "z": 0,
      "lin": "",
-     "loesung": "Schlafzimmer, Kinderzimmer, Flur."
+     "typ": "aufgabe"
     },
     {
-     "typ": "bild",
      "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAyMDAgMTUwJyB3aWR0aD0nODAwJyBoZWlnaHQ9JzYwMCcgZmlsbD0nbm9uZScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPScxLjQnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcgc3Ryb2tlLWxpbmVqb2luPSdyb3VuZCc+PHBhdGggZD0nTTUgNTJMMTAwIDZsOTUgNDYnLz48cGF0aCBkPSdNMTAgNTBoMTgwdjk2SDEweicvPjxwYXRoIGQ9J00xMCA5OGgxODBNNzAgNTB2NDhNMTMwIDUwdjQ4TTEwMCA5OHY0OCcvPjxwYXRoIGQ9J00yMCA5MnYtMThNMjAgODRoMzR2OE01NCA4NHYtNCcvPjxwYXRoIGQ9J00yMyA4MGg5djRoLTl6Jy8+PHBhdGggZD0nTTc2IDkydi0xOE03NiA4NGgzNHY4TTExMCA4NHYtNCcvPjxwYXRoIGQ9J003OSA4MGg5djRoLTl6Jy8+PGNpcmNsZSBjeD0nMTE4JyBjeT0nOTEnIHI9JzUnLz48Y2lyY2xlIGN4PSc5OScgY3k9JzcyJyByPSc1Jy8+PGNpcmNsZSBjeD0nOTUnIGN5PSc2Nycgcj0nMi4yJy8+PGNpcmNsZSBjeD0nMTAzJyBjeT0nNjcnIHI9JzIuMicvPjxwYXRoIGQ9J00xNDAgNzZoNDB2NmMwIDYtNCAxMC0xMCAxMGgtMjBjLTYgMC0xMC00LTEwLTEweiBNMTQ0IDkydjRNMTc2IDkydjQgTTE3MiA3NnYtMTJoLTgnLz48cGF0aCBkPSdNMTUwIDcwcS00LTQgMC04TTE1OCA3MHEtNC00IDAtOCcvPjxwYXRoIGQ9J00yNiAxNDZ2LTI0aDQwdjI0TTI2IDEyOGg0MCcvPjxwYXRoIGQ9J00zNiAxMjJ2LTEwaDIydjEwTTM2IDExNmgtNE01OCAxMTZoNCcvPjxwYXRoIGQ9J000MiAxMDhxLTQtNSAwLTlNNTIgMTA4cS00LTUgMC05Jy8+PGNpcmNsZSBjeD0nMzYnIGN5PScxMzcnIHI9JzMnLz48Y2lyY2xlIGN4PSc1NicgY3k9JzEzNycgcj0nMycvPjxwYXRoIGQ9J00xMTIgMTQ2di0zNmgyMnYzNk0xMjkgMTI5aDEnLz48cGF0aCBkPSdNMTQ1IDE0NmgxMHYtOWgxMHYtOWgxMHYtOWgxMicvPjwvc3ZnPg==",
      "ratio": 0.75,
      "breite": 100,
@@ -515,6 +515,7 @@
      "unter": "",
      "bmm": 150,
      "loesung": "",
+     "typ": "bild",
      "bilder": [
       {
        "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAyMDAgMTUwJyB3aWR0aD0nODAwJyBoZWlnaHQ9JzYwMCcgZmlsbD0nbm9uZScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPScxLjQnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcgc3Ryb2tlLWxpbmVqb2luPSdyb3VuZCc+PHBhdGggZD0nTTUgNTJMMTAwIDZsOTUgNDYnLz48cGF0aCBkPSdNMTAgNTBoMTgwdjk2SDEweicvPjxwYXRoIGQ9J00xMCA5OGgxODBNNzAgNTB2NDhNMTMwIDUwdjQ4TTEwMCA5OHY0OCcvPjxwYXRoIGQ9J00yMCA5MnYtMThNMjAgODRoMzR2OE01NCA4NHYtNCcvPjxwYXRoIGQ9J00yMyA4MGg5djRoLTl6Jy8+PHBhdGggZD0nTTc2IDkydi0xOE03NiA4NGgzNHY4TTExMCA4NHYtNCcvPjxwYXRoIGQ9J003OSA4MGg5djRoLTl6Jy8+PGNpcmNsZSBjeD0nMTE4JyBjeT0nOTEnIHI9JzUnLz48Y2lyY2xlIGN4PSc5OScgY3k9JzcyJyByPSc1Jy8+PGNpcmNsZSBjeD0nOTUnIGN5PSc2Nycgcj0nMi4yJy8+PGNpcmNsZSBjeD0nMTAzJyBjeT0nNjcnIHI9JzIuMicvPjxwYXRoIGQ9J00xNDAgNzZoNDB2NmMwIDYtNCAxMC0xMCAxMGgtMjBjLTYgMC0xMC00LTEwLTEweiBNMTQ0IDkydjRNMTc2IDkydjQgTTE3MiA3NnYtMTJoLTgnLz48cGF0aCBkPSdNMTUwIDcwcS00LTQgMC04TTE1OCA3MHEtNC00IDAtOCcvPjxwYXRoIGQ9J00yNiAxNDZ2LTI0aDQwdjI0TTI2IDEyOGg0MCcvPjxwYXRoIGQ9J00zNiAxMjJ2LTEwaDIydjEwTTM2IDExNmgtNE01OCAxMTZoNCcvPjxwYXRoIGQ9J000MiAxMDhxLTQtNSAwLTlNNTIgMTA4cS00LTUgMC05Jy8+PGNpcmNsZSBjeD0nMzYnIGN5PScxMzcnIHI9JzMnLz48Y2lyY2xlIGN4PSc1NicgY3k9JzEzNycgcj0nMycvPjxwYXRoIGQ9J00xMTIgMTQ2di0zNmgyMnYzNk0xMjkgMTI5aDEnLz48cGF0aCBkPSdNMTQ1IDE0NmgxMHYtOWgxMHYtOWgxMHYtOWgxMicvPjxjaXJjbGUgY3g9JzQwJyBjeT0nNTYnIHI9JzUnIGZpbGw9J3JlZCcgc3Ryb2tlPSdyZWQnLz48Y2lyY2xlIGN4PScxMDAnIGN5PSc1Nicgcj0nNScgZmlsbD0ncmVkJyBzdHJva2U9J3JlZCcvPjxjaXJjbGUgY3g9JzE1MCcgY3k9JzEwNScgcj0nNScgZmlsbD0ncmVkJyBzdHJva2U9J3JlZCcvPjwvc3ZnPg==",
@@ -523,20 +524,23 @@
      ]
     },
     {
-     "typ": "aufgabe",
      "anw": "Male: Was tust du beim Piep?",
+     "loesung": "",
+     "niveau": 0,
      "z": 0,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "zeichnen",
      "n": 1,
      "h": 65,
+     "fb": 0,
      "rahmen": "voll",
      "grund": "",
      "titel": "",
      "z": 0,
-     "lin": ""
+     "lin": "",
+     "typ": "zeichnen"
     }
    ]
   }

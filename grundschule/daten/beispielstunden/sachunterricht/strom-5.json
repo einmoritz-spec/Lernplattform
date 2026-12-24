@@ -582,22 +582,21 @@
    },
    "bs": [
     {
-     "typ": "text",
      "text": "Geht eine Lampe kaputt, bleibt die andere an. Zeichne die Leitungen. Kein Draht darf direkt von Pol zu Pol.",
      "align": "links",
      "gr": "normal",
-     "zeilenNr": false
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "aufgabe",
      "anw": "Zeichne alle Leitungen von der Batterie zu den Lämpchen.",
      "loesung": "",
      "niveau": 2,
      "z": 0,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "bild",
      "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAxNzAgOTgnIHdpZHRoPSc2ODAnIGhlaWdodD0nMzkyJyBmb250LWZhbWlseT0nQW5kaWthLCBBcmlhbCwgc2Fucy1zZXJpZicgZm9udC1zaXplPSc2JyBmaWxsPSdub25lJyBzdHJva2U9JyMyMjInIHN0cm9rZS13aWR0aD0nLjcnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCc+PHBhdGggZD0nTTEyIDI0TDg1IDRsNzMgMjAnIC8+PHBhdGggZD0nTTEyIDI0aDE0NnY0MEgxMnpNODUgMjR2NDAnLz48dGV4dCB4PScxNicgeT0nMzInIGZpbGw9JyMyMjInIHN0cm9rZT0nbm9uZSc+S8O8Y2hlPC90ZXh0Pjx0ZXh0IHg9JzE1NCcgeT0nMzInIGZpbGw9JyMyMjInIHN0cm9rZT0nbm9uZScgdGV4dC1hbmNob3I9J2VuZCc+S2luZGVyemltbWVyPC90ZXh0PjxjaXJjbGUgY3g9JzQ4JyBjeT0nNDAnIHI9JzYnIGZpbGw9JyNmZmYnLz48cGF0aCBkPSdNNDMuOCAzNS44bDguNCA4LjRNNDMuOCA0NC4ybDguNC04LjQnLz48Y2lyY2xlIGN4PScxMjInIGN5PSc0MCcgcj0nNicgZmlsbD0nI2ZmZicvPjxwYXRoIGQ9J00xMTcuOCAzNS44bDguNCA4LjRNMTE3LjggNDQuMmw4LjQtOC40Jy8+PHBhdGggZD0nTTgyIDc1djEzJyAvPjxwYXRoIGQ9J004OCA3OHY3JyBzdHJva2Utd2lkdGg9JzIuMicvPjx0ZXh0IHg9Jzg1JyB5PSc5NScgZmlsbD0nIzIyMicgc3Ryb2tlPSdub25lJyB0ZXh0LWFuY2hvcj0nbWlkZGxlJz5CYXR0ZXJpZTwvdGV4dD48L3N2Zz4=",
      "ratio": 0.5765,
      "breite": 90,
@@ -606,6 +605,7 @@
      "unter": "",
      "bmm": 150,
      "loesung": "",
+     "typ": "bild",
      "bilder": [
       {
        "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAxNzAgOTgnIHdpZHRoPSc2ODAnIGhlaWdodD0nMzkyJyBmb250LWZhbWlseT0nQW5kaWthLCBBcmlhbCwgc2Fucy1zZXJpZicgZm9udC1zaXplPSc2JyBmaWxsPSdub25lJyBzdHJva2U9JyMyMjInIHN0cm9rZS13aWR0aD0nLjcnIHN0cm9rZS1saW5lY2FwPSdyb3VuZCc+PHBhdGggZD0nTTEyIDI0TDg1IDRsNzMgMjAnIC8+PHBhdGggZD0nTTEyIDI0aDE0NnY0MEgxMnpNODUgMjR2NDAnLz48dGV4dCB4PScxNicgeT0nMzInIGZpbGw9JyMyMjInIHN0cm9rZT0nbm9uZSc+S8O8Y2hlPC90ZXh0Pjx0ZXh0IHg9JzE1NCcgeT0nMzInIGZpbGw9JyMyMjInIHN0cm9rZT0nbm9uZScgdGV4dC1hbmNob3I9J2VuZCc+S2luZGVyemltbWVyPC90ZXh0PjxjaXJjbGUgY3g9JzQ4JyBjeT0nNDAnIHI9JzYnIGZpbGw9JyNmZmYnLz48cGF0aCBkPSdNNDMuOCAzNS44bDguNCA4LjRNNDMuOCA0NC4ybDguNC04LjQnLz48Y2lyY2xlIGN4PScxMjInIGN5PSc0MCcgcj0nNicgZmlsbD0nI2ZmZicvPjxwYXRoIGQ9J00xMTcuOCAzNS44bDguNCA4LjRNMTE3LjggNDQuMmw4LjQtOC40Jy8+PHBhdGggZD0nTTgyIDc1djEzJyAvPjxwYXRoIGQ9J004OCA3OHY3JyBzdHJva2Utd2lkdGg9JzIuMicvPjx0ZXh0IHg9Jzg1JyB5PSc5NScgZmlsbD0nIzIyMicgc3Ryb2tlPSdub25lJyB0ZXh0LWFuY2hvcj0nbWlkZGxlJz5CYXR0ZXJpZTwvdGV4dD48ZyBzdHJva2U9JyNjMDM5MmInIHN0cm9rZS13aWR0aD0nMSc+PHBhdGggZD0nTTgyIDgxSDI4VjQwaDE0Jy8+PHBhdGggZD0nTTI4IDU4aDgwVjQwaDgnLz48cGF0aCBkPSdNNTQgNDBoMTh2MzBoODInLz48cGF0aCBkPSdNMTI4IDQwaDI2djMwJy8+PHBhdGggZD0nTTE1NCA3MHYxMUg4OCcvPjwvZz48ZyBmaWxsPScjYzAzOTJiJyBzdHJva2U9J25vbmUnPjxjaXJjbGUgY3g9JzI4JyBjeT0nNTgnIHI9JzEuNCcvPjxjaXJjbGUgY3g9JzE1NCcgY3k9JzcwJyByPScxLjQnLz48L2c+PC9zdmc+",
@@ -614,15 +614,14 @@
      ]
     },
     {
-     "typ": "aufgabe",
      "anw": "Baue und drehe ein Lämpchen heraus. Trage ein.",
      "loesung": "Reihe: aus, schwach. Parallel: an, hell.",
      "niveau": 1,
      "z": 0,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Aufbau",
@@ -650,15 +649,16 @@
      "spB": "32, 70, 0",
      "ganz": false,
      "linien": "alle",
-     "farbe": "grau"
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "aufgabe",
      "anw": "Welcher Aufbau erfüllt den Auftrag? Begründe.",
      "loesung": "Der Aufbau mit eigenen Wegen: Jedes Lämpchen hat seinen eigenen Weg. Dreht man eins heraus, bleibt der andere Weg geschlossen.",
      "niveau": 3,
      "z": 3,
-     "lin": "4"
+     "lin": "4",
+     "typ": "aufgabe"
     }
    ]
   }

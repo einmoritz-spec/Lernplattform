@@ -509,49 +509,51 @@
    },
    "bs": [
     {
-     "typ": "beschriften",
      "anw": "Beschrifte: Eierstock, Eileiter, Gebärmutter, Scheide.",
      "bildart": "eigen",
-     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAyMDAgMTUwJyB3aWR0aD0nNjAwJyBoZWlnaHQ9JzQ1MCcgZmlsbD0nbm9uZScgc3Ryb2tlPScjMjIyJyBzdHJva2Utd2lkdGg9JzInIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcgc3Ryb2tlLWxpbmVqb2luPSdyb3VuZCc+PHBhdGggZD0nTTc0IDQwQzgwIDMyIDEyMCAzMiAxMjYgNDBDMTMwIDYyIDExOCA4NCAxMDggOThMMTA4IDEzOE03NCA0MEM3MCA2MiA4MiA4NCA5MiA5OEw5MiAxMzgnLz48cGF0aCBkPSdNODIgNDZDODggNDIgMTEyIDQyIDExOCA0NkMxMTggNjIgMTA4IDgwIDEwMSA5NEw5OSA5NEM5MiA4MCA4MiA2MiA4MiA0NlonIGZpbGw9JyNlOGU4ZTgnLz48cGF0aCBkPSdNNzYgNDBDNjIgMjYgNDQgMjYgMzQgMzhDMzAgNDIgMjggNDggMzAgNTJNNzggNDZDNjYgMzYgNTAgMzYgNDIgNDQnLz48cGF0aCBkPSdNMTI0IDQwQzEzOCAyNiAxNTYgMjYgMTY2IDM4QzE3MCA0MiAxNzIgNDggMTcwIDUyTTEyMiA0NkMxMzQgMzYgMTUwIDM2IDE1OCA0NCcvPjxlbGxpcHNlIGN4PSczNCcgY3k9JzY4JyByeD0nMTUnIHJ5PScxMScvPjxlbGxpcHNlIGN4PScxNjYnIGN5PSc2OCcgcng9JzE1JyByeT0nMTEnLz48Y2lyY2xlIGN4PSczMCcgY3k9JzY2JyByPSczJy8+PGNpcmNsZSBjeD0nMzknIGN5PSc3MScgcj0nMicvPjxjaXJjbGUgY3g9JzE3MCcgY3k9JzcwJyByPSczJy8+PGNpcmNsZSBjeD0nMTYxJyBjeT0nNjUnIHI9JzInLz48cGF0aCBkPSdNNDggNzBMNzcgNjZNMTUyIDcwTDEyMyA2Nicgc3Ryb2tlLWRhc2hhcnJheT0nMyAzJyBzdHJva2Utd2lkdGg9JzEuMicvPjwvc3ZnPg==",
-     "ratio": 1.3333,
-     "breite": 60,
-     "modus": "leer",
      "pkte": "Eierstock | 17 | 45\nEileiter | 25 | 20\nGebärmutter | 50 | 34\nScheide | 50 | 82",
+     "modus": "leer",
+     "ratio": 1.3333,
+     "typ": "beschriften",
+     "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAyMDAgMTUwJyB3aWR0aD0nNjAwJyBoZWlnaHQ9JzQ1MCcgZmlsbD0nbm9uZScgc3Ryb2tlPScjMjIyJyBzdHJva2Utd2lkdGg9JzInIHN0cm9rZS1saW5lY2FwPSdyb3VuZCcgc3Ryb2tlLWxpbmVqb2luPSdyb3VuZCc+PHBhdGggZD0nTTc0IDQwQzgwIDMyIDEyMCAzMiAxMjYgNDBDMTMwIDYyIDExOCA4NCAxMDggOThMMTA4IDEzOE03NCA0MEM3MCA2MiA4MiA4NCA5MiA5OEw5MiAxMzgnLz48cGF0aCBkPSdNODIgNDZDODggNDIgMTEyIDQyIDExOCA0NkMxMTggNjIgMTA4IDgwIDEwMSA5NEw5OSA5NEM5MiA4MCA4MiA2MiA4MiA0NlonIGZpbGw9JyNlOGU4ZTgnLz48cGF0aCBkPSdNNzYgNDBDNjIgMjYgNDQgMjYgMzQgMzhDMzAgNDIgMjggNDggMzAgNTJNNzggNDZDNjYgMzYgNTAgMzYgNDIgNDQnLz48cGF0aCBkPSdNMTI0IDQwQzEzOCAyNiAxNTYgMjYgMTY2IDM4QzE3MCA0MiAxNzIgNDggMTcwIDUyTTEyMiA0NkMxMzQgMzYgMTUwIDM2IDE1OCA0NCcvPjxlbGxpcHNlIGN4PSczNCcgY3k9JzY4JyByeD0nMTUnIHJ5PScxMScvPjxlbGxpcHNlIGN4PScxNjYnIGN5PSc2OCcgcng9JzE1JyByeT0nMTEnLz48Y2lyY2xlIGN4PSczMCcgY3k9JzY2JyByPSczJy8+PGNpcmNsZSBjeD0nMzknIGN5PSc3MScgcj0nMicvPjxjaXJjbGUgY3g9JzE3MCcgY3k9JzcwJyByPSczJy8+PGNpcmNsZSBjeD0nMTYxJyBjeT0nNjUnIHI9JzInLz48cGF0aCBkPSdNNDggNzBMNzcgNjZNMTUyIDcwTDEyMyA2Nicgc3Ryb2tlLWRhc2hhcnJheT0nMyAzJyBzdHJva2Utd2lkdGg9JzEuMicvPjwvc3ZnPg==",
+     "breite": 60,
      "lin": "4"
     },
     {
-     "typ": "kreislauf",
      "anw": "Trage die Stationen in den Kreis ein. Beginne bei der Blutung.",
      "vorlage": "eigen",
-     "eigenSt": "Blutung, Schleimhaut wächst, Eizelle reift, Eisprung, 1 Tag befruchtbar, nicht befruchtet",
-     "anzahl": "6",
      "modus": "beschriften",
      "wortspeicher": true,
      "mitte": true,
-     "titelText": "Zyklus",
-     "lin": "4"
+     "farbig": true,
+     "farbe": "salbei",
+     "mix": [],
+     "lin": "4",
+     "typ": "kreislauf",
+     "eigenSt": "Blutung, Schleimhaut wächst, Eizelle reift, Eisprung, 1 Tag befruchtbar, nicht befruchtet",
+     "anzahl": "6",
+     "titelText": "Zyklus"
     },
     {
-     "typ": "aufgabe",
      "anw": "Neles Regel begann am 3. März. Ein Zyklus dauert meist 25 bis 32 Tage. Zwischen welchen Tagen beginnt die nächste?",
      "loesung": "Zwischen dem 28. März und dem 4. April.",
      "niveau": 2,
      "z": 2,
-     "lin": "4"
+     "lin": "4",
+     "typ": "aufgabe"
     },
     {
      "typ": "umbruch"
     },
     {
-     "typ": "aufgabe",
      "anw": "Stimmt das: „Jeder Zyklus dauert genau 28 Tage“? Rechne die Abstände in der Tabelle aus und begründe. Der Februar hat hier 28 Tage.",
      "loesung": "Nein. Jule: 28 und 28 Tage. Amira: 28, 31 und 25 Tage. Die Abstände sind verschieden.",
      "niveau": 3,
      "z": 0,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Name",
@@ -572,31 +574,38 @@
      "zl": 3,
      "sp": 3,
      "kopf": true,
-     "kh": 8,
      "zh": 12,
+     "kh": 8,
+     "align": "links",
      "breiten": "eigen",
-     "spB": "20, 0, 40"
+     "spB": "20, 0, 40",
+     "ganz": false,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "linien",
      "z": 2,
-     "lin": "4"
+     "lin": "4",
+     "modus": "leer",
+     "text": "",
+     "typ": "linien"
     },
     {
-     "typ": "aufgabe",
      "anw": "Die Regel beginnt in der Schule. Schreibe einen Tipp: Wen fragst du? Wo gibt es eine Binde?",
      "loesung": "Ich sage es leise einer Vertrauensperson. Binden gibt es zum Beispiel im Sekretariat.",
      "niveau": 1,
      "z": 3,
-     "lin": "4"
+     "lin": "4",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Ein Kind aus Klasse 3 fragt: „Ist die Blutung eine Verletzung?“ Erkläre ihm, was wirklich passiert. Benutze die Wörter Gebärmutter, Schleimhaut und Eizelle.",
      "loesung": "Nein. In der Gebärmutter wächst eine Schleimhaut. Wird keine Eizelle befruchtet, braucht man sie nicht. Sie geht als Blutung ab und wächst neu.",
      "niveau": 2,
      "z": 6,
-     "lin": "4"
+     "lin": "4",
+     "typ": "aufgabe"
     }
    ]
   }

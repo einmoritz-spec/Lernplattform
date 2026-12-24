@@ -558,24 +558,25 @@
    },
    "bs": [
     {
-     "typ": "bild",
      "src": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 420' fill='none' stroke='black' stroke-width='2' stroke-linejoin='round' stroke-linecap='round'%3E%3Cpath d='M10 400H590' stroke-width='4'/%3E%3Crect x='70' y='370' width='30' height='15' rx='4' fill='%23ddd'/%3E%3Crect x='100' y='370' width='30' height='15' rx='4' fill='%23ddd'/%3E%3Crect x='130' y='370' width='30' height='15' rx='4' fill='%23ddd'/%3E%3Crect x='160' y='370' width='30' height='15' rx='4' fill='%23ddd'/%3E%3Crect x='190' y='370' width='30' height='15' rx='4' fill='%23ddd'/%3E%3Crect x='220' y='370' width='30' height='15' rx='4' fill='%23ddd'/%3E%3Crect x='250' y='370' width='30' height='15' rx='4' fill='%23ddd'/%3E%3Crect x='280' y='370' width='30' height='15' rx='4' fill='%23ddd'/%3E%3Crect x='310' y='370' width='30' height='15' rx='4' fill='%23ddd'/%3E%3Crect x='340' y='370' width='30' height='15' rx='4' fill='%23ddd'/%3E%3Crect x='370' y='370' width='30' height='15' rx='4' fill='%23ddd'/%3E%3Crect x='400' y='370' width='30' height='15' rx='4' fill='%23ddd'/%3E%3Crect x='430' y='370' width='30' height='15' rx='4' fill='%23ddd'/%3E%3Crect x='460' y='370' width='30' height='15' rx='4' fill='%23ddd'/%3E%3Crect x='490' y='370' width='30' height='15' rx='4' fill='%23ddd'/%3E%3Crect x='84' y='385' width='30' height='15' rx='4' fill='%23ddd'/%3E%3Crect x='114' y='385' width='30' height='15' rx='4' fill='%23ddd'/%3E%3Crect x='144' y='385' width='30' height='15' rx='4' fill='%23ddd'/%3E%3Crect x='174' y='385' width='30' height='15' rx='4' fill='%23ddd'/%3E%3Crect x='204' y='385' width='30' height='15' rx='4' fill='%23ddd'/%3E%3Crect x='234' y='385' width='30' height='15' rx='4' fill='%23ddd'/%3E%3Crect x='264' y='385' width='30' height='15' rx='4' fill='%23ddd'/%3E%3Crect x='294' y='385' width='30' height='15' rx='4' fill='%23ddd'/%3E%3Crect x='324' y='385' width='30' height='15' rx='4' fill='%23ddd'/%3E%3Crect x='354' y='385' width='30' height='15' rx='4' fill='%23ddd'/%3E%3Crect x='384' y='385' width='30' height='15' rx='4' fill='%23ddd'/%3E%3Crect x='414' y='385' width='30' height='15' rx='4' fill='%23ddd'/%3E%3Crect x='444' y='385' width='30' height='15' rx='4' fill='%23ddd'/%3E%3Crect x='474' y='385' width='30' height='15' rx='4' fill='%23ddd'/%3E%3Crect x='504' y='385' width='30' height='15' rx='4' fill='%23ddd'/%3E%3Cpath d='M80 370V200H520V370' fill='%23fff' stroke-width='4'/%3E%3Cpath d='M80 200V370' stroke-width='8'/%3E%3Cpath d='M190 200V370' stroke-width='8'/%3E%3Cpath d='M300 200V370' stroke-width='8'/%3E%3Cpath d='M410 200V370' stroke-width='8'/%3E%3Cpath d='M520 200V370' stroke-width='8'/%3E%3Cpath d='M80 285H190M410 285H520M80 200H520M80 370H520' stroke-width='8'/%3E%3Cpath d='M80 285L190 200M80 370L190 285M410 200L520 285M410 285L520 370' stroke-width='6'/%3E%3Cpath d='M205 370V250q45-35 90 0v120z' fill='%23ddd'/%3E%3Cpath d='M250 232V370M215 255V365M232 245V365M268 245V365M285 255V365'/%3E%3Crect x='330' y='225' width='60' height='55' fill='%23fff'/%3E%3Cpath d='M360 225v55M330 252h60'/%3E%3Cpath d='M338 232l14 14-8 5 12 16' stroke-width='3'/%3E%3Cpath d='M55 205L300 55L545 205z' fill='%23eee' stroke-width='5'/%3E%3Cpath d='M259 80H341' stroke-width='1.5'/%3E%3Cpath d='M218 105H382' stroke-width='1.5'/%3E%3Cpath d='M178 130H422' stroke-width='1.5'/%3E%3Cpath d='M137 155H463' stroke-width='1.5'/%3E%3Cpath d='M96 180H504' stroke-width='1.5'/%3E%3Cpath d='M360 130l38 6-8 30-34-10 6-10z' fill='%23333'/%3E%3Crect x='215' y='196' width='74' height='30' fill='%23fff' stroke-width='3'/%3E%3Ctext x='252' y='218' font-size='20' text-anchor='middle' fill='%23000' stroke='none' font-family='sans-serif'%3E1804%3C/text%3E%3Cpath d='M535 400q-8-30 2-45q4 20 8 8q4 25-4 37M555 400q0-25 14-35q-2 20 6 14q-4 14-12 21'/%3E%3C/svg%3E",
      "ratio": 0.7,
      "breite": 82,
      "align": "mitte",
      "rahmen": false,
-     "unter": "Eine erfundene Scheune am Anger"
+     "unter": "Eine erfundene Scheune am Anger",
+     "bmm": 0,
+     "loesung": "",
+     "typ": "bild"
     },
     {
-     "typ": "aufgabe",
      "anw": "Untersuche das Bild. Schreibe in die Tabelle.",
      "loesung": "",
+     "niveau": 0,
      "z": 0,
      "lin": "",
-     "niveau": 0
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "alt",
@@ -596,23 +597,31 @@
      "zl": 3,
      "sp": 3,
      "kopf": true,
-     "zh": 14
+     "zh": 14,
+     "kh": 0,
+     "align": "links",
+     "breiten": "gleich",
+     "spB": "",
+     "ganz": false,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "aufgabe",
      "anw": "Im Balken steht eine Jahreszahl. Wie alt ist die Scheune heute? Rechne.",
      "loesung": "Heutiges Jahr minus 1804, zum Beispiel: 2027 − 1804 = 223 Jahre",
+     "niveau": 1,
      "z": 1,
      "lin": "4",
-     "niveau": 1
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Welche Art von Denkmal könnte es sein? Begründe.",
      "loesung": "Ein Baudenkmal: ein altes Bauwerk, wenn man es als erhaltenswert ansieht.",
+     "niveau": 3,
      "z": 2,
      "lin": "4",
-     "niveau": 3
+     "typ": "aufgabe"
     }
    ]
   },
@@ -627,40 +636,47 @@
    },
    "bs": [
     {
-     "typ": "aufgabe",
      "anw": "Unsere neue Nutzung (mindestens zwei Personen hilft sie):",
      "loesung": "Zum Beispiel: unten Backstube für Frau Ali, oben Treffpunkt für Emre",
+     "niveau": 0,
      "z": 1,
      "lin": "4",
-     "niveau": 0
+     "typ": "aufgabe"
     },
     {
-     "typ": "zeichnen",
-     "h": 95
+     "n": 1,
+     "h": 95,
+     "fb": 0,
+     "rahmen": "voll",
+     "grund": "",
+     "titel": "",
+     "z": 0,
+     "lin": "",
+     "typ": "zeichnen"
     },
     {
-     "typ": "aufgabe",
      "anw": "Zeichne oben eine Skizze. Beschrifte zwei alte Teile, die sichtbar bleiben.",
      "loesung": "Zum Beispiel: Balken mit Jahreszahl, Steinsockel",
+     "niveau": 1,
      "z": 1,
      "lin": "4",
-     "niveau": 1
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Ein Problem, das bleibt:",
      "loesung": "Zum Beispiel: Das neue Dach kostet viel Geld.",
+     "niveau": 2,
      "z": 2,
      "lin": "4",
-     "niveau": 2
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Euer Kompromiss und warum er sich lohnt:",
      "loesung": "Zum Beispiel: Die Bäckerin zahlt Miete, die Kinder dürfen den Raum oben nachmittags nutzen.",
+     "niveau": 3,
      "z": 3,
      "lin": "4",
-     "niveau": 3
+     "typ": "aufgabe"
     }
    ]
   }

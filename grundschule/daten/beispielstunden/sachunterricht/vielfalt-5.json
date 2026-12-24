@@ -649,15 +649,14 @@
    },
    "bs": [
     {
-     "typ": "aufgabe",
      "anw": "Schreibt jede Stelle auf und kreuzt an, was stört.",
      "loesung": "Zum Beispiel: Hofausgang, Stufe, nein.",
      "niveau": 0,
      "z": 0,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Stelle auf dem Weg",
@@ -729,9 +728,13 @@
      "kopf": true,
      "zh": 22,
      "kh": 22,
+     "align": "links",
      "breiten": "eigen",
      "spB": "0,18,26,18,30,26",
-     "ganz": true
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     }
    ]
   }

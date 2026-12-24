@@ -502,15 +502,14 @@
    },
    "bs": [
     {
-     "typ": "aufgabe",
      "anw": "Vermute vorher: Wie weit kommt der Staub? Kreuze an.",
      "loesung": "",
      "niveau": 0,
      "z": 0,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Ich vermute:",
@@ -530,19 +529,23 @@
      "kopf": true,
      "zh": 11,
      "kh": 0,
+     "align": "links",
      "breiten": "eigen",
-     "spB": "45,0,0,0"
+     "spB": "45,0,0,0",
+     "ganz": false,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "aufgabe",
      "anw": "Schaut nach dem Schleifen auf die Streifen und wischt mit dem Finger. Schreibt auf, was ihr seht.",
      "loesung": "Zum Beispiel: daneben viel, bei 10 cm wenig, bei 30 cm nichts oder kaum etwas. Das Ergebnis hängt vom Schleifen ab.",
      "niveau": 0,
      "z": 0,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Abstand",
@@ -566,19 +569,23 @@
      "kopf": true,
      "zh": 11,
      "kh": 0,
+     "align": "links",
      "breiten": "eigen",
-     "spB": "30,0"
+     "spB": "30,0",
+     "ganz": false,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "aufgabe",
      "anw": "Was darf man wegräumen mit was? Trage ein: pusten, grobe Stücke, feiner Staub, Papier ausklopfen, Späne, Staub fegen.",
      "loesung": "Handfeger: grobe Stücke, Späne. Staubsauger: feiner Staub. Verboten: pusten, fegen (Staub), Papier ausklopfen.",
      "niveau": 0,
      "z": 0,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Hand oder Handfeger",
@@ -606,51 +613,62 @@
      "kopf": true,
      "zh": 11,
      "kh": 0,
+     "align": "links",
      "breiten": "eigen",
-     "spB": "0,0,0"
+     "spB": "0,0,0",
+     "ganz": false,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
      "typ": "umbruch"
     },
     {
-     "typ": "aufgabe",
      "anw": "Mein Aufräumplan: Male vier Schritte in die richtige Reihenfolge.",
      "loesung": "1 grobe Stücke und Späne aufsammeln, 2 Staub saugen, 3 Werkbank feucht abwischen, 4 Hände waschen.",
      "niveau": 0,
      "z": 0,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "zeichnen",
      "n": 2,
      "h": 55,
+     "fb": 0,
      "rahmen": "voll",
+     "grund": "",
      "titel": "1\n2",
-     "fb": 0
+     "z": 0,
+     "lin": "",
+     "typ": "zeichnen"
     },
     {
-     "typ": "zeichnen",
      "n": 2,
      "h": 55,
+     "fb": 0,
      "rahmen": "voll",
+     "grund": "",
      "titel": "3\n4",
-     "fb": 0
+     "z": 0,
+     "lin": "",
+     "typ": "zeichnen"
     },
     {
-     "typ": "aufgabe",
      "anw": "Warum spart genaues Sägen schon Staub? Begründe.",
      "loesung": "Wer genau sägt, muss weniger schleifen. Beim Schleifen entsteht feiner Staub.",
      "niveau": 3,
      "z": 3,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Das nehme ich mir für die nächste Werkstunde vor:",
      "loesung": "Zum Beispiel: Ich sauge den Staub auf und puste nie.",
      "niveau": 0,
      "z": 2,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   }

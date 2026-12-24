@@ -521,15 +521,14 @@
    },
    "bs": [
     {
-     "typ": "aufgabe",
      "anw": "Tippt kurz an die Batterie und schaut beim Auslaufen. Notiert, wie die Scheibe dreht und wo der Streifen wegfliegt.",
      "loesung": "Beim Tauschen der Kabel dreht die Scheibe andersherum. Der Wind kommt jetzt auf der anderen Seite heraus: vorher vorn, nachher hinten (oder umgekehrt).",
      "niveau": 0,
      "z": 0,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Anschlüsse",
@@ -552,37 +551,45 @@
      "kopf": true,
      "zh": 10,
      "kh": 0,
+     "align": "links",
      "breiten": "eigen",
-     "spB": "36,62,0"
+     "spB": "36,62,0",
+     "ganz": false,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "aufgabe",
      "anw": "Plant euren Schutz: Zeichnet Motor, Flügel und Schutz von der Seite. Markiert, wo der Stab nicht hineinkommen darf.",
      "loesung": "Schutz vorn und an den Seiten, Lücken schmaler als der Stab, Abstand zu den Flügeln.",
      "niveau": 0,
      "z": 0,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "zeichnen",
      "n": 1,
      "h": 110,
+     "fb": 0,
      "rahmen": "voll",
-     "grund": "punkte"
+     "grund": "punkte",
+     "titel": "",
+     "z": 0,
+     "lin": "",
+     "typ": "zeichnen"
     },
     {
      "typ": "umbruch"
     },
     {
-     "typ": "aufgabe",
      "anw": "Prüft euren Ventilator. Kreuzt an.",
      "loesung": "",
      "niveau": 0,
      "z": 0,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Prüfpunkt",
@@ -620,38 +627,48 @@
      "kopf": true,
      "zh": 8,
      "kh": 0,
+     "align": "links",
      "breiten": "eigen",
-     "spB": "110,28,0"
+     "spB": "110,28,0",
+     "ganz": false,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "aufgabe",
      "anw": "Das haben wir geändert und warum:",
      "loesung": "Zum Beispiel: Kabel getauscht, weil er nach hinten geblasen hat. Streifen enger geklebt, weil der Stab durchpasste.",
      "niveau": 0,
      "z": 3,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Biegt die Flügel andersherum, die Kabel bleiben. Vermutet zuerst, wohin er bläst, und begründet.",
      "loesung": "Der Wind kommt nun aus der anderen Richtung, weil die schrägen Flügel die Luft andersherum schieben.",
      "niveau": 3,
      "z": 3,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Zeichnet euren fertigen Ventilator und beschriftet Motor, Welle, Flügelrad und Schutz.",
      "loesung": "Flügelrad sitzt direkt auf der Welle des Motors, der Schutz umgibt die Flügel.",
      "niveau": 0,
      "z": 0,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "zeichnen",
      "n": 1,
      "h": 50,
-     "rahmen": "voll"
+     "fb": 0,
+     "rahmen": "voll",
+     "grund": "",
+     "titel": "",
+     "z": 0,
+     "lin": "",
+     "typ": "zeichnen"
     }
    ]
   }

@@ -684,19 +684,20 @@
    },
    "bs": [
     {
-     "typ": "ueberschrift",
      "text": "Versuch 1: Die Höhe",
-     "stufe": 2
+     "stufe": 2,
+     "align": "links",
+     "typ": "ueberschrift"
     },
     {
-     "typ": "aufgabe",
      "anw": "Fotografiert die Figur dreimal. Sucht für jede Höhe ein Wirkungswort.",
      "loesung": "Zum Beispiel: von unten mächtig, auf Augenhöhe normal, von oben klein.",
+     "niveau": 0,
      "z": 0,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Höhe",
@@ -718,27 +719,32 @@
      "zl": 4,
      "sp": 2,
      "kopf": true,
-     "kopfSp": true,
+     "zh": 19,
+     "kh": 0,
      "align": "links",
      "breiten": "eigen",
-     "farbe": "grau",
      "spB": "55,0",
-     "zh": 19
+     "ganz": false,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": true
     },
     {
-     "typ": "ueberschrift",
      "text": "Versuch 2: Der Ausschnitt",
-     "stufe": 2
+     "stufe": 2,
+     "align": "links",
+     "typ": "ueberschrift"
     },
     {
-     "typ": "aufgabe",
      "anw": "Fotografiert Totale, Halbtotale und Detail. Was erfährt man?",
      "loesung": "Totale: wo es spielt. Halbtotale: was die Figur macht. Detail: ein Gefühl, zum Beispiel an der zitternden Hand.",
+     "niveau": 0,
      "z": 0,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Ausschnitt",
@@ -764,30 +770,35 @@
      "zl": 4,
      "sp": 3,
      "kopf": true,
-     "kopfSp": true,
+     "zh": 19,
+     "kh": 0,
      "align": "links",
      "breiten": "eigen",
-     "farbe": "grau",
      "spB": "38,0,45",
-     "zh": 19
+     "ganz": false,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": true
     },
     {
      "typ": "umbruch"
     },
     {
-     "typ": "ueberschrift",
      "text": "Drehplan: Etwas fehlt im Ranzen",
-     "stufe": 2
+     "stufe": 2,
+     "align": "links",
+     "typ": "ueberschrift"
     },
     {
-     "typ": "aufgabe",
      "anw": "Plant genau drei Bilder. Entscheidet für jedes Ausschnitt, Höhe und Geräusch.",
      "loesung": "Zum Beispiel: 1. Totale, Augenhöhe, Reißverschluss. 2. Detail der Hand im Ranzen, von oben, Rascheln. 3. Halbtotale von oben, „Oh nein!“",
+     "niveau": 0,
      "z": 0,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "",
@@ -823,26 +834,35 @@
      "zl": 5,
      "sp": 4,
      "kopf": true,
-     "kopfSp": true,
+     "zh": 18,
+     "kh": 0,
      "align": "links",
      "breiten": "eigen",
-     "farbe": "grau",
      "spB": "34,0,0,0",
-     "zh": 18
+     "ganz": false,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": true
     },
     {
-     "typ": "aufgabe",
      "anw": "Zeichnet jedes Bild so, wie man es in der Kamera sieht.",
      "loesung": "Die drei Skizzen passen zu den Angaben in der Tabelle.",
+     "niveau": 0,
      "z": 0,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "zeichnen",
      "n": 3,
      "h": 68,
+     "fb": 0,
      "rahmen": "voll",
-     "titel": "Bild 1\nBild 2\nBild 3"
+     "grund": "",
+     "titel": "Bild 1\nBild 2\nBild 3",
+     "z": 0,
+     "lin": "",
+     "typ": "zeichnen"
     }
    ]
   }

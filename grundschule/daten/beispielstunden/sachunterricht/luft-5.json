@@ -626,9 +626,11 @@
      "sp": 3,
      "kopf": true,
      "zh": 12,
+     "kh": 0,
      "align": "links",
      "breiten": "eigen",
      "spB": "0,30,30",
+     "ganz": false,
      "linien": "alle",
      "farbe": "grau",
      "typ": "tabelle"

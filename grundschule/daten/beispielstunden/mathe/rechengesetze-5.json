@@ -443,22 +443,21 @@
    },
    "bs": [
     {
-     "typ": "kasten",
      "titel": "Verabredung",
      "text": "1. Klammern zuerst.\n2. Punktrechnung (· und :) vor Strichrechnung (+ und −).\n3. Sonst von links nach rechts.",
      "stil": "merk",
-     "align": "links"
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "aufgabe",
      "anw": "Bilde aus den drei Würfelzahlen einen Term, der möglichst nah an 24 liegt. Nimm jede Zahl genau einmal. Du darfst + − · : und Klammern benutzen.",
      "loesung": "Mit 2, 3, 4 trifft zum Beispiel 2 · 3 · 4 = 24. Auch nah: 4 · (2 + 3) = 20.",
      "niveau": 1,
      "z": 0,
-     "lin": "4"
+     "lin": "4",
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Würfel",
@@ -518,16 +517,18 @@
      "align": "links",
      "breiten": "eigen",
      "spB": "25,70,22,28,0",
+     "ganz": false,
      "linien": "alle",
-     "farbe": "grau"
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "aufgabe",
      "anw": "Rechne 30 − 4 · 5. Erfinde eine Rechengeschichte dazu und schreibe sie auf.",
      "loesung": "30 − 4 · 5 = 10, z. B.: Lena hat 30 € und kauft 4 Hefte zu je 5 €. Sie behält 10 €.",
      "niveau": 2,
      "z": 3,
-     "lin": "4"
+     "lin": "4",
+     "typ": "aufgabe"
     }
    ]
   },
@@ -542,22 +543,21 @@
    },
    "bs": [
     {
-     "typ": "kasten",
      "titel": "Hilfe",
      "text": "Du hast zwei Würfelzahlen und die feste Zahl 4.\nBenutze nur ein Mal (·) und ein Plus (+). Klammern dürfen dazu.",
      "stil": "tipp",
-     "align": "links"
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "aufgabe",
      "anw": "Bilde Terme mit zwei Würfelzahlen und der 4, die möglichst nah an 24 liegen. Schreibe auf, was du zuerst rechnest.",
      "loesung": "Beispiel: 3 + 5 · 4 = 23, zuerst 5 · 4. (3 + 5) · 4 = 32, zuerst die Klammer.",
      "niveau": 1,
      "z": 0,
-     "lin": "4"
+     "lin": "4",
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Würfel",
@@ -617,16 +617,18 @@
      "align": "links",
      "breiten": "eigen",
      "spB": "25,60,40,22,0",
+     "ganz": false,
      "linien": "alle",
-     "farbe": "grau"
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "aufgabe",
      "anw": "Rechne 30 − 4 · 5 und erfinde eine Geschichte dazu.",
      "loesung": "30 − 4 · 5 = 10, z. B.: Lena hat 30 € und kauft 4 Hefte zu je 5 €. Sie behält 10 €.",
      "niveau": 2,
      "z": 3,
-     "lin": "4"
+     "lin": "4",
+     "typ": "aufgabe"
     }
    ]
   },
@@ -641,15 +643,14 @@
    },
    "bs": [
     {
-     "typ": "aufgabe",
      "anw": "Nimm vier Vieren. Finde mit + − · : und Klammern zu jeder Zahl von 0 bis 9 einen Term.",
      "loesung": "Zum Beispiel: 0 = 4 + 4 − 4 − 4; 1 = (4 + 4) : (4 + 4); 2 = 4 : 4 + 4 : 4; 3 = (4 + 4 + 4) : 4; 4 = 4 + (4 − 4) · 4; 5 = (4 · 4 + 4) : 4; 6 = (4 + 4) : 4 + 4; 7 = 4 + 4 − 4 : 4; 8 = 4 + 4 + 4 − 4; 9 = 4 + 4 + 4 : 4.",
      "niveau": 3,
      "z": 0,
-     "lin": "4"
+     "lin": "4",
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Ergebnis",
@@ -704,16 +705,18 @@
      "align": "links",
      "breiten": "eigen",
      "spB": "25,0",
+     "ganz": false,
      "linien": "alle",
-     "farbe": "grau"
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "aufgabe",
      "anw": "Wähle zwei Terme mit Klammern. Kannst du eine Klammer weglassen, ohne dass sich das Ergebnis ändert? Begründe.",
      "loesung": "Eine Klammer ist überflüssig, wenn Punkt vor Strich oder links nach rechts dieselbe Reihenfolge ergibt, zum Beispiel (4 : 4) + (4 : 4).",
      "niveau": 3,
      "z": 3,
-     "lin": "4"
+     "lin": "4",
+     "typ": "aufgabe"
     }
    ]
   }

@@ -585,29 +585,57 @@
    },
    "bs": [
     {
-     "typ": "aufgabe",
      "anw": "Setze ä oder äu ein. Der Verwandte hilft dir.\nSchreibe dann zwei Paare auf die Linien.",
+     "loesung": "",
      "niveau": 1,
-     "z": 0
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "lueckentext",
      "anw": "",
      "text": "der Wald, die W[ä]lder · der Gast, die G[ä]ste\nder Kamm, die K[ä]mme · die Laus, die L[äu]se",
      "speicher": false,
-     "laenge": "gleich"
+     "laenge": "gleich",
+     "reihe": [
+      0,
+      3,
+      1,
+      2
+     ],
+     "extra": false,
+     "extraAnz": 3,
+     "extraText": "",
+     "gsgl": "",
+     "lzahl": 4,
+     "typ": "lueckentext"
     },
     {
-     "typ": "linien",
      "z": 4,
-     "lin": "2"
+     "lin": "2",
+     "modus": "leer",
+     "text": "",
+     "typ": "linien"
     },
     {
-     "typ": "lueckentext",
      "anw": "ä oder e? äu oder eu? Frag nach dem Verwandten.",
      "text": "die F[e]lder · die H[ä]lse\ndie Str[äu]ße · die L[eu]te\nder Fr[eu]nd · er l[äu]ft",
      "speicher": false,
      "laenge": "gleich",
+     "reihe": [
+      2,
+      1,
+      0,
+      5,
+      4,
+      3
+     ],
+     "extra": false,
+     "extraAnz": 3,
+     "extraText": "",
+     "gsgl": "",
+     "lzahl": 4,
+     "typ": "lueckentext",
      "niveau": 2
     }
    ]

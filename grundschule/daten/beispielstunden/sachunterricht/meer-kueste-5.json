@@ -526,15 +526,14 @@
    },
    "bs": [
     {
-     "typ": "aufgabe",
      "anw": "Schüttet das Meer durch euer Netz und schüttelt 10-mal. Zählt, was im Netz bleibt.",
      "loesung": "",
      "niveau": 1,
      "z": 0,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Im Meer sind",
@@ -571,18 +570,18 @@
      "spB": "72, 33, 33, 33",
      "ganz": false,
      "linien": "alle",
-     "farbe": "grau"
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "aufgabe",
      "anw": "Was habt ihr an Netz 3 verändert? Zeichne es und schreibe ein Stichwort dazu.",
      "loesung": "",
      "niveau": 2,
      "z": 0,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "bild",
      "src": "data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 700 150' width='700' height='150' font-family='sans-serif'%3E%3Crect x='4' y='4' width='692' height='142' fill='white' stroke='black' stroke-width='3'/%3E%3C/svg%3E",
      "ratio": 0.2143,
      "breite": 90,
@@ -590,23 +589,24 @@
      "rahmen": false,
      "unter": "",
      "bmm": 0,
-     "loesung": ""
+     "loesung": "",
+     "typ": "bild"
     },
     {
-     "typ": "aufgabe",
      "anw": "Schreibe: „Mit unserem Netz sind … gerettet, aber …“",
      "loesung": "Zum Beispiel: die Jungfische gerettet, aber der Schweinswal bleibt noch im Netz.",
      "niveau": 2,
      "z": 3,
-     "lin": "3"
+     "lin": "3",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Stern-Aufgabe: Warum rettet eine größere Masche den Schweinswal nicht? Schlage eine Regel vor.",
      "loesung": "Zum Beispiel: Er ist viel größer als jedes Loch. Regel: Wo viele Schweinswale sind, stellt man keine Stellnetze auf.",
      "niveau": 3,
      "z": 3,
-     "lin": "3"
+     "lin": "3",
+     "typ": "aufgabe"
     }
    ]
   }

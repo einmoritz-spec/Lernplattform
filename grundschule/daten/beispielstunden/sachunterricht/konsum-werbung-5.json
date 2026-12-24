@@ -701,15 +701,14 @@
    },
    "bs": [
     {
-     "typ": "aufgabe",
      "anw": "Verteilt 20 Münzen. Schreibt Zahl und Grund auf.",
      "loesung": "Jede Verteilung mit Gründen ist richtig. Die Summe muss 20 sein.",
      "niveau": 0,
      "z": 0,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Wer?",
@@ -741,20 +740,24 @@
      "sp": 3,
      "kopf": true,
      "zh": 12,
+     "kh": 0,
+     "align": "links",
      "breiten": "eigen",
      "spB": "45,35,0",
-     "ganz": true
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "aufgabe",
      "anw": "Jetzt kennt ihr den Fall. Verteilt noch einmal.",
      "loesung": "Die Familie bekommt mehr, eine andere Rolle weniger, die Summe bleibt 20.",
      "niveau": 0,
      "z": 0,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Wer?",
@@ -786,17 +789,22 @@
      "sp": 3,
      "kopf": true,
      "zh": 11,
+     "kh": 0,
+     "align": "links",
      "breiten": "eigen",
      "spB": "45,35,0",
-     "ganz": true
+     "ganz": true,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "aufgabe",
      "anw": "Der Laden verlangt 1,25 Euro. Bekommt die Familie jetzt mehr? Erkläre.",
      "loesung": "Nicht von selbst. Die 5 neuen Münzen gehen zuerst an den Laden. Nur eine Abmachung oder Regel bringt sie zur Familie.",
      "niveau": 3,
      "z": 3,
-     "lin": "4"
+     "lin": "4",
+     "typ": "aufgabe"
     }
    ]
   },
@@ -813,15 +821,14 @@
    },
    "bs": [
     {
-     "typ": "aufgabe",
      "anw": "Fülle die zwei Spalten zu Tafel B aus.",
      "loesung": "Versprochen: fester Preis, keine Kinderarbeit. Offen: Wer prüft? Wie viel kommt an?",
      "niveau": 1,
      "z": 0,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Das verspricht das Zeichen",
@@ -840,21 +847,29 @@
      "sp": 2,
      "kopf": true,
      "zh": 44,
+     "kh": 10,
+     "align": "links",
+     "breiten": "gleich",
+     "spB": "",
      "ganz": true,
-     "kh": 10
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "aufgabe",
      "anw": "Schreibe eine Empfehlung mit zwei Gründen.",
      "loesung": "Zum Beispiel: Ich empfehle Tafel B, weil ein fester Preis den Familien hilft. Ich würde trotzdem fragen, wer das prüft.",
      "niveau": 3,
      "z": 7,
-     "lin": "4"
+     "lin": "4",
+     "typ": "aufgabe"
     },
     {
-     "typ": "text",
      "text": "Hilfe: Ich empfehle …, weil … Außerdem … Kommt darauf an, ob …",
-     "gr": "normal"
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
     }
    ]
   }

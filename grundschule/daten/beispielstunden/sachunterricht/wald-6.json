@@ -622,15 +622,14 @@
    },
    "bs": [
     {
-     "typ": "aufgabe",
      "anw": "Untersuche beide Äste. Kreise in jedem Feld das passende Wort ein.",
      "loesung": "",
      "niveau": 1,
      "z": 0,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Probe",
@@ -673,15 +672,16 @@
      "spB": "60, 0, 0",
      "ganz": true,
      "linien": "alle",
-     "farbe": "grau"
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "aufgabe",
      "anw": "Was ist am morschen Ast anders? Vermute, warum.",
      "loesung": "Er ist oft weicher und hat Löcher oder Pilze. Vermutung: Pilze und Tiere bauen das Holz ab.",
      "niveau": 2,
      "z": 3,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   },
@@ -696,15 +696,14 @@
    },
    "bs": [
     {
-     "typ": "aufgabe",
      "anw": "Lies die Tierkarten. Kreuze an: Was bekommt das Lebewesen vom Baum?",
      "loesung": "",
      "niveau": 1,
      "z": 0,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Lebewesen",
@@ -747,15 +746,16 @@
      "spB": "70, 0, 0",
      "ganz": true,
      "linien": "alle",
-     "farbe": "grau"
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "aufgabe",
      "anw": "Der Specht zieht aus. Warum ist das gut für andere Tiere?",
      "loesung": "Die Höhle bleibt. Eulen und Fledermäuse ziehen als Nachmieter ein, denn sie bauen selbst keine.",
      "niveau": 3,
      "z": 4,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   },
@@ -770,34 +770,34 @@
    },
    "bs": [
     {
-     "typ": "aufgabe",
      "anw": "Ordne zuerst die Bildkarten. Schreibe in jedes Feld, wie es dem Baum geht. Zeichne ihn und schreibe, wer dort lebt.",
      "loesung": "",
      "niveau": 1,
      "z": 0,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "zeichnen",
+     "n": 2,
+     "h": 52,
+     "fb": 0,
+     "rahmen": "voll",
+     "grund": "",
      "titel": "1:\n2:",
-     "n": 2,
-     "h": 52,
-     "fb": 0,
-     "rahmen": "voll",
-     "grund": "",
      "z": 3,
-     "lin": "3"
+     "lin": "3",
+     "typ": "zeichnen"
     },
     {
-     "typ": "zeichnen",
-     "titel": "3:\n4:",
      "n": 2,
      "h": 52,
      "fb": 0,
      "rahmen": "voll",
      "grund": "",
+     "titel": "3:\n4:",
      "z": 3,
-     "lin": "3"
+     "lin": "3",
+     "typ": "zeichnen"
     }
    ]
   }

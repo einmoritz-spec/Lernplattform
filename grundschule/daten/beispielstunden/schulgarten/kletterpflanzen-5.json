@@ -594,32 +594,33 @@
    },
    "bs": [
     {
-     "typ": "aufgabe",
      "anw": "Zeichne die Ranke vorher und nachher.",
      "loesung": "",
      "niveau": 0,
      "z": 0,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "zeichnen",
-     "titel": "vorher\nnachher",
      "n": 2,
      "h": 68,
+     "fb": 0,
      "rahmen": "voll",
+     "grund": "",
+     "titel": "vorher\nnachher",
      "z": 0,
-     "lin": ""
+     "lin": "",
+     "typ": "zeichnen"
     },
     {
-     "typ": "aufgabe",
      "anw": "So sieht man die Bohne von oben. Kreise A oder B ein.",
      "loesung": "A ist richtig. Die Bohne dreht sich links herum.",
      "niveau": 0,
      "z": 0,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "bild",
      "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCA1ODAgMjUwJyBmb250LWZhbWlseT0nc2Fucy1zZXJpZicgZm9udC1zaXplPScxOCcgZmlsbD0nbm9uZScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSc1JyBzdHJva2UtbGluZWNhcD0ncm91bmQnPjxnIHRyYW5zZm9ybT0ndHJhbnNsYXRlKDAsMCknPjxjaXJjbGUgY3g9JzEyMCcgY3k9JzEyMCcgcj0nMTYnIGZpbGw9J2JsYWNrJy8+PHBhdGggZD0nTTEyMCA0MEE4MCA4MCAwIDEgMCAyMDAgMTIwJy8+PHBhdGggZD0nTTE4NSAxMzhMMjAwIDExOEwyMTUgMTM4Jy8+PC9nPjxnIHRyYW5zZm9ybT0ndHJhbnNsYXRlKDM0MCwwKSc+PGNpcmNsZSBjeD0nMTIwJyBjeT0nMTIwJyByPScxNicgZmlsbD0nYmxhY2snLz48cGF0aCBkPSdNMTIwIDQwQTgwIDgwIDAgMSAxIDQwIDEyMCcvPjxwYXRoIGQ9J00yNSAxMzhMNDAgMTE4TDU1IDEzOCcvPjwvZz48ZyBmaWxsPSdibGFjaycgc3Ryb2tlPSdub25lJz48dGV4dCB4PScxMjAnIHk9JzIzNicgdGV4dC1hbmNob3I9J21pZGRsZSc+QTwvdGV4dD48dGV4dCB4PSc0NjAnIHk9JzIzNicgdGV4dC1hbmNob3I9J21pZGRsZSc+QjwvdGV4dD48L2c+PC9zdmc+",
      "ratio": 0.43103448275862066,
      "breite": 74,
@@ -628,6 +629,7 @@
      "unter": "",
      "bmm": 0,
      "loesung": "",
+     "typ": "bild",
      "bilder": [
       {
        "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCA1ODAgMjUwJyBmb250LWZhbWlseT0nc2Fucy1zZXJpZicgZm9udC1zaXplPScxOCcgZmlsbD0nbm9uZScgc3Ryb2tlPSdibGFjaycgc3Ryb2tlLXdpZHRoPSc1JyBzdHJva2UtbGluZWNhcD0ncm91bmQnPjxnIHRyYW5zZm9ybT0ndHJhbnNsYXRlKDAsMCknPjxjaXJjbGUgY3g9JzEyMCcgY3k9JzEyMCcgcj0nMTYnIGZpbGw9J2JsYWNrJy8+PHBhdGggZD0nTTEyMCA0MEE4MCA4MCAwIDEgMCAyMDAgMTIwJy8+PHBhdGggZD0nTTE4NSAxMzhMMjAwIDExOEwyMTUgMTM4Jy8+PC9nPjxnIHRyYW5zZm9ybT0ndHJhbnNsYXRlKDM0MCwwKSc+PGNpcmNsZSBjeD0nMTIwJyBjeT0nMTIwJyByPScxNicgZmlsbD0nYmxhY2snLz48cGF0aCBkPSdNMTIwIDQwQTgwIDgwIDAgMSAxIDQwIDEyMCcvPjxwYXRoIGQ9J00yNSAxMzhMNDAgMTE4TDU1IDEzOCcvPjwvZz48ZyBmaWxsPSdibGFjaycgc3Ryb2tlPSdub25lJz48dGV4dCB4PScxMjAnIHk9JzIzNicgdGV4dC1hbmNob3I9J21pZGRsZSc+QTwvdGV4dD48dGV4dCB4PSc0NjAnIHk9JzIzNicgdGV4dC1hbmNob3I9J21pZGRsZSc+QjwvdGV4dD48L2c+PGNpcmNsZSBjeD0nMTIwJyBjeT0nMTIwJyByPScxMDAnIHN0cm9rZT0nI2MwMCcgc3Ryb2tlLXdpZHRoPSc1Jy8+PC9zdmc+",
@@ -636,12 +638,12 @@
      ]
     },
     {
-     "typ": "aufgabe",
      "anw": "Schreibe den Satz zu Ende: Die Pflanze bewegt sich …",
      "loesung": "… langsam, um Halt zu finden.",
      "niveau": 0,
      "z": 2,
-     "lin": "2"
+     "lin": "2",
+     "typ": "aufgabe"
     }
    ]
   }

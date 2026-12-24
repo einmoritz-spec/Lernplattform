@@ -567,28 +567,31 @@
    },
    "bs": [
     {
-     "typ": "zeichnen",
-     "titel": "Male dein Schild.",
      "n": 1,
      "h": 85,
+     "fb": 0,
+     "rahmen": "voll",
+     "grund": "",
+     "titel": "Male dein Schild.",
      "z": 0,
-     "lin": ""
+     "lin": "",
+     "typ": "zeichnen"
     },
     {
-     "typ": "aufgabe",
      "anw": "Schreibe weiter: Schauen statt füttern, weil …",
      "loesung": "dem Brot wichtige Stoffe fehlen.",
      "niveau": 2,
      "z": 3,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Oma sagt: „Die Enten haben doch Hunger!“ Was antwortest du ihr?",
      "loesung": "Sie finden eigenes Futter. Brot tut ihnen nicht gut.",
      "niveau": 3,
      "z": 2,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   }

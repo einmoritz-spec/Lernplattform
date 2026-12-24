@@ -473,11 +473,13 @@
    },
    "bs": [
     {
-     "typ": "text",
-     "text": "**Regel:** 1 m in echt = 1 cm auf dem Plan. Miss **entlang** die lange Seite, dann **hinein**."
+     "text": "**Regel:** 1 m in echt = 1 cm auf dem Plan. Miss **entlang** die lange Seite, dann **hinein**.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "",
@@ -519,44 +521,60 @@
      "sp": 3,
      "kopf": true,
      "zh": 10,
+     "kh": 0,
+     "align": "links",
      "breiten": "eigen",
-     "spB": "0,40,40"
+     "spB": "0,40,40",
+     "ganz": false,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "aufgabe",
      "anw": "Zeichne das Feld und die Hütchen. 1 m wird 1 cm. Zeichne darunter die Maßstabsleiste.",
      "loesung": "Rechteck 12 cm mal 8 cm; Hütchen an den gemessenen Stellen; Leiste 5 cm = 5 m",
+     "niveau": 1,
      "z": 0,
      "lin": "",
-     "niveau": 1
+     "typ": "aufgabe"
     },
     {
-     "typ": "zeichnen",
+     "n": 1,
      "h": 102,
      "fb": 150,
-     "grund": "cm"
-    },
-    {
-     "typ": "aufgabe",
-     "anw": "Schreibe den Satz zu Ende: Ein kleinerer Plan zeigt das Feld kleiner, aber …",
-     "loesung": "… das Feld draußen bleibt gleich groß.",
-     "z": 2,
-     "lin": "3",
-     "niveau": 2
-    },
-    {
-     "typ": "aufgabe",
-     "anw": "Zeichne das Feld noch einmal: 1 m wird 5 mm. Wie lang und breit wird es?",
-     "loesung": "6 cm lang und 4 cm breit",
+     "rahmen": "voll",
+     "grund": "cm",
+     "titel": "",
      "z": 0,
      "lin": "",
-     "niveau": 3
+     "typ": "zeichnen"
     },
     {
-     "typ": "zeichnen",
+     "anw": "Schreibe den Satz zu Ende: Ein kleinerer Plan zeigt das Feld kleiner, aber …",
+     "loesung": "… das Feld draußen bleibt gleich groß.",
+     "niveau": 2,
+     "z": 2,
+     "lin": "3",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Zeichne das Feld noch einmal: 1 m wird 5 mm. Wie lang und breit wird es?",
+     "loesung": "6 cm lang und 4 cm breit",
+     "niveau": 3,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "n": 1,
      "h": 55,
      "fb": 90,
-     "grund": "cm"
+     "rahmen": "voll",
+     "grund": "cm",
+     "titel": "",
+     "z": 0,
+     "lin": "",
+     "typ": "zeichnen"
     }
    ]
   }

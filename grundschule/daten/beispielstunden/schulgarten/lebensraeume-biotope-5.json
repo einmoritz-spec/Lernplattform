@@ -713,15 +713,14 @@
    },
    "bs": [
     {
-     "typ": "aufgabe",
      "anw": "Vermute: 1 ist die wärmste Stelle. Miss dann und schreibe die Grad auf.",
      "loesung": "",
      "niveau": 0,
      "z": 0,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Messstelle",
@@ -752,20 +751,21 @@
      "align": "links",
      "breiten": "eigen",
      "spB": "62,0,0",
+     "ganz": false,
      "linien": "alle",
      "farbe": "grau",
+     "typ": "tabelle",
      "kopfSp": true
     },
     {
-     "typ": "aufgabe",
      "anw": "Fühle und schaue genau. Schreibe auf, wie die Blätter sind.",
      "loesung": "",
      "niveau": 0,
      "z": 0,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Pflanze",
@@ -796,44 +796,46 @@
      "align": "links",
      "breiten": "eigen",
      "spB": "45,0",
+     "ganz": false,
      "linien": "alle",
      "farbe": "grau",
+     "typ": "tabelle",
      "kopfSp": true
     },
     {
-     "typ": "aufgabe",
      "anw": "Stern: Welches Merkmal hilft beim Wassersparen? Erkläre an einer Pflanze.",
      "loesung": "Der Mauerpfeffer hat kleine, dicke Blätter. Darin bleibt Wasser länger, und weniger Fläche gibt Wasser ab.",
      "niveau": 0,
      "z": 3,
-     "lin": "3"
+     "lin": "3",
+     "typ": "aufgabe"
     },
     {
      "typ": "umbruch"
     },
     {
-     "typ": "aufgabe",
      "anw": "Was ist nach einer Stunde in der Sonne mit dem Salatblatt passiert? Und mit dem Blatt der Hauswurz?",
      "loesung": "Das Salatblatt ist schlapp und welk. Das Hauswurzblatt ist noch fest.",
      "niveau": 0,
      "z": 3,
-     "lin": "3"
+     "lin": "3",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Vergleiche Garten A und Garten B. Warum bietet B den Tieren mehr? Nenne zwei Gründe.",
      "loesung": "In B gibt es viele verschiedene Blüten als Nahrung. Zwischen den Pflanzen und Steinen findet man Verstecke. In A sind fast nur Kiesel.",
      "niveau": 0,
      "z": 4,
-     "lin": "3"
+     "lin": "3",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Stern: Was würdest du an unserer Schule an einer heißen, sonnigen Stelle anlegen? Begründe.",
      "loesung": "Zum Beispiel: ein Schotterbeet mit heimischen Pflanzen, weil dort Spezialisten wohnen können.",
      "niveau": 0,
      "z": 3,
-     "lin": "3"
+     "lin": "3",
+     "typ": "aufgabe"
     }
    ]
   }

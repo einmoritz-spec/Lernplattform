@@ -628,15 +628,14 @@
    },
    "bs": [
     {
-     "typ": "aufgabe",
      "anw": "Schätze zuerst, miss dann. Schreibe den Umfang in cm in die Tabelle.",
      "loesung": "Die Werte hängen von den Gegenständen ab.",
      "niveau": 0,
      "z": 0,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Station",
@@ -679,23 +678,24 @@
      "spB": "",
      "ganz": true,
      "linien": "alle",
-     "farbe": "grau"
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "aufgabe",
      "anw": "Schreibe eine Rechnung für ein Rechteck auf: Seite + Seite + Seite + Seite.",
      "loesung": "Zum Beispiel: 12 cm + 32 cm + 12 cm + 32 cm = 88 cm",
      "niveau": 1,
      "z": 4,
-     "lin": "k5"
+     "lin": "k5",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Oft ergeben Schnur und Summe nicht genau dieselbe Zahl. Woran kann das liegen?",
      "loesung": "Die Schnur liegt nicht überall genau an, und beim Ablesen wird gerundet.",
      "niveau": 3,
      "z": 3,
-     "lin": "3"
+     "lin": "3",
+     "typ": "aufgabe"
     }
    ]
   },
@@ -710,15 +710,14 @@
    },
    "bs": [
     {
-     "typ": "aufgabe",
      "anw": "Zähle die Kästchenlängen am Rand. Schreibe die Zahl auf den Strich.",
      "loesung": "",
      "niveau": 1,
      "z": 0,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "bild",
      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 660 190' width='660' height='190' font-family='sans-serif'%3E%3Ctext x='0' y='56' font-size='26' font-weight='bold'%3EA%3C/text%3E%3Cpath fill='%23ddd' stroke='%23888' d='M30 30h36v36h-36zM30 66h36v36h-36zM66 30h36v36h-36zM66 66h36v36h-36zM102 30h36v36h-36zM102 66h36v36h-36zM138 30h36v36h-36zM138 66h36v36h-36zM174 30h36v36h-36zM174 66h36v36h-36z'/%3E%3Cpath d='M30 102h36M30 66v36M174 30h36M210 30v36M102 102h36M30 30h36M30 30v36M138 102h36M66 102h36M102 30h36M138 30h36M66 30h36M174 102h36M210 66v36' stroke='black' stroke-width='5' stroke-linecap='round' fill='none'/%3E%3Cpath d='M40 170h100' stroke='black' stroke-width='2'/%3E%3Ctext x='260' y='56' font-size='26' font-weight='bold'%3EB%3C/text%3E%3Cpath fill='%23ddd' stroke='%23888' d='M290 30h36v36h-36zM290 66h36v36h-36zM290 102h36v36h-36zM326 102h36v36h-36zM362 102h36v36h-36z'/%3E%3Cpath d='M290 66v36M326 66v36M290 138h36M290 102v36M326 102h36M326 138h36M362 102h36M362 138h36M398 102v36M290 30h36M290 30v36M326 30v36' stroke='black' stroke-width='5' stroke-linecap='round' fill='none'/%3E%3Cpath d='M300 170h100' stroke='black' stroke-width='2'/%3E%3Ctext x='480' y='56' font-size='26' font-weight='bold'%3EC%3C/text%3E%3Cpath fill='%23ddd' stroke='%23888' d='M510 66h36v36h-36zM546 30h36v36h-36zM546 66h36v36h-36zM546 102h36v36h-36zM582 66h36v36h-36z'/%3E%3Cpath d='M510 66h36M510 102h36M510 66v36M546 138h36M546 102v36M582 102v36M582 66h36M582 102h36M618 66v36M546 30h36M546 30v36M582 30v36' stroke='black' stroke-width='5' stroke-linecap='round' fill='none'/%3E%3Cpath d='M520 170h100' stroke='black' stroke-width='2'/%3E%3C/svg%3E",
      "ratio": 0.2879,
      "breite": 82,
@@ -727,6 +726,7 @@
      "unter": "",
      "bmm": 0,
      "loesung": "",
+     "typ": "bild",
      "bilder": [
       {
        "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 660 190' width='660' height='190' font-family='sans-serif'%3E%3Ctext x='0' y='56' font-size='26' font-weight='bold'%3EA%3C/text%3E%3Cpath fill='%23ddd' stroke='%23888' d='M30 30h36v36h-36zM30 66h36v36h-36zM66 30h36v36h-36zM66 66h36v36h-36zM102 30h36v36h-36zM102 66h36v36h-36zM138 30h36v36h-36zM138 66h36v36h-36zM174 30h36v36h-36zM174 66h36v36h-36z'/%3E%3Cpath d='M30 102h36M30 66v36M174 30h36M210 30v36M102 102h36M30 30h36M30 30v36M138 102h36M66 102h36M102 30h36M138 30h36M66 30h36M174 102h36M210 66v36' stroke='black' stroke-width='5' stroke-linecap='round' fill='none'/%3E%3Cpath d='M40 170h100' stroke='black' stroke-width='2'/%3E%3Ctext x='90' y='164' font-size='30' text-anchor='middle'%3E14%3C/text%3E%3Ctext x='260' y='56' font-size='26' font-weight='bold'%3EB%3C/text%3E%3Cpath fill='%23ddd' stroke='%23888' d='M290 30h36v36h-36zM290 66h36v36h-36zM290 102h36v36h-36zM326 102h36v36h-36zM362 102h36v36h-36z'/%3E%3Cpath d='M290 66v36M326 66v36M290 138h36M290 102v36M326 102h36M326 138h36M362 102h36M362 138h36M398 102v36M290 30h36M290 30v36M326 30v36' stroke='black' stroke-width='5' stroke-linecap='round' fill='none'/%3E%3Cpath d='M300 170h100' stroke='black' stroke-width='2'/%3E%3Ctext x='350' y='164' font-size='30' text-anchor='middle'%3E12%3C/text%3E%3Ctext x='480' y='56' font-size='26' font-weight='bold'%3EC%3C/text%3E%3Cpath fill='%23ddd' stroke='%23888' d='M510 66h36v36h-36zM546 30h36v36h-36zM546 66h36v36h-36zM546 102h36v36h-36zM582 66h36v36h-36z'/%3E%3Cpath d='M510 66h36M510 102h36M510 66v36M546 138h36M546 102v36M582 102v36M582 66h36M582 102h36M618 66v36M546 30h36M546 30v36M582 30v36' stroke='black' stroke-width='5' stroke-linecap='round' fill='none'/%3E%3Cpath d='M520 170h100' stroke='black' stroke-width='2'/%3E%3Ctext x='570' y='164' font-size='30' text-anchor='middle'%3E12%3C/text%3E%3C/svg%3E",
@@ -735,15 +735,14 @@
      ]
     },
     {
-     "typ": "aufgabe",
      "anw": "In E fehlt ein Eckkästchen. Tom sagt: „Jetzt ist der Rand kürzer.“ Zähle beide und erkläre, ob Tom recht hat.",
      "loesung": "Nein, beide Male 14.",
      "niveau": 2,
      "z": 2,
-     "lin": "3"
+     "lin": "3",
+     "typ": "aufgabe"
     },
     {
-     "typ": "bild",
      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 520 190' width='520' height='190' font-family='sans-serif'%3E%3Ctext x='0' y='56' font-size='26' font-weight='bold'%3ED%3C/text%3E%3Cpath fill='%23ddd' stroke='%23888' d='M30 30h36v36h-36zM30 66h36v36h-36zM30 102h36v36h-36zM66 30h36v36h-36zM66 66h36v36h-36zM66 102h36v36h-36zM102 30h36v36h-36zM102 66h36v36h-36zM102 102h36v36h-36zM138 30h36v36h-36zM138 66h36v36h-36zM138 102h36v36h-36z'/%3E%3Cpath d='M30 66v36M66 138h36M30 30h36M30 30v36M174 66v36M102 30h36M138 30h36M174 30v36M30 138h36M30 102v36M102 138h36M66 30h36M138 138h36M174 102v36' stroke='black' stroke-width='5' stroke-linecap='round' fill='none'/%3E%3Cpath d='M40 170h100' stroke='black' stroke-width='2'/%3E%3Ctext x='300' y='56' font-size='26' font-weight='bold'%3EE%3C/text%3E%3Cpath fill='%23ddd' stroke='%23888' d='M330 30h36v36h-36zM330 66h36v36h-36zM330 102h36v36h-36zM366 30h36v36h-36zM366 66h36v36h-36zM366 102h36v36h-36zM402 30h36v36h-36zM402 66h36v36h-36zM402 102h36v36h-36zM438 66h36v36h-36zM438 102h36v36h-36z'/%3E%3Cpath d='M330 66v36M366 138h36M330 30h36M330 30v36M438 66h36M474 66v36M402 30h36M438 30v36M330 138h36M330 102v36M402 138h36M366 30h36M438 138h36M474 102v36' stroke='black' stroke-width='5' stroke-linecap='round' fill='none'/%3E%3Crect x='438' y='30' width='36' height='36' fill='none' stroke='black' stroke-width='2' stroke-dasharray='6 5'/%3E%3Cpath d='M340 170h100' stroke='black' stroke-width='2'/%3E%3C/svg%3E",
      "ratio": 0.3654,
      "breite": 66,
@@ -752,6 +751,7 @@
      "unter": "",
      "bmm": 0,
      "loesung": "",
+     "typ": "bild",
      "bilder": [
       {
        "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 520 190' width='520' height='190' font-family='sans-serif'%3E%3Ctext x='0' y='56' font-size='26' font-weight='bold'%3ED%3C/text%3E%3Cpath fill='%23ddd' stroke='%23888' d='M30 30h36v36h-36zM30 66h36v36h-36zM30 102h36v36h-36zM66 30h36v36h-36zM66 66h36v36h-36zM66 102h36v36h-36zM102 30h36v36h-36zM102 66h36v36h-36zM102 102h36v36h-36zM138 30h36v36h-36zM138 66h36v36h-36zM138 102h36v36h-36z'/%3E%3Cpath d='M30 66v36M66 138h36M30 30h36M30 30v36M174 66v36M102 30h36M138 30h36M174 30v36M30 138h36M30 102v36M102 138h36M66 30h36M138 138h36M174 102v36' stroke='black' stroke-width='5' stroke-linecap='round' fill='none'/%3E%3Cpath d='M40 170h100' stroke='black' stroke-width='2'/%3E%3Ctext x='90' y='164' font-size='30' text-anchor='middle'%3E14%3C/text%3E%3Ctext x='300' y='56' font-size='26' font-weight='bold'%3EE%3C/text%3E%3Cpath fill='%23ddd' stroke='%23888' d='M330 30h36v36h-36zM330 66h36v36h-36zM330 102h36v36h-36zM366 30h36v36h-36zM366 66h36v36h-36zM366 102h36v36h-36zM402 30h36v36h-36zM402 66h36v36h-36zM402 102h36v36h-36zM438 66h36v36h-36zM438 102h36v36h-36z'/%3E%3Cpath d='M330 66v36M366 138h36M330 30h36M330 30v36M438 66h36M474 66v36M402 30h36M438 30v36M330 138h36M330 102v36M402 138h36M366 30h36M438 138h36M474 102v36' stroke='black' stroke-width='5' stroke-linecap='round' fill='none'/%3E%3Crect x='438' y='30' width='36' height='36' fill='none' stroke='black' stroke-width='2' stroke-dasharray='6 5'/%3E%3Cpath d='M340 170h100' stroke='black' stroke-width='2'/%3E%3Ctext x='390' y='164' font-size='30' text-anchor='middle'%3E14%3C/text%3E%3C/svg%3E",
@@ -760,15 +760,14 @@
      ]
     },
     {
-     "typ": "aufgabe",
      "anw": "Streiche in F ein Kästchen am Rand durch, sodass der Rand länger wird. Schreibe die neue Zahl auf den Strich.",
      "loesung": "",
      "niveau": 3,
      "z": 0,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "bild",
      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 220 190' width='220' height='190' font-family='sans-serif'%3E%3Ctext x='0' y='56' font-size='26' font-weight='bold'%3EF%3C/text%3E%3Cpath fill='%23ddd' stroke='%23888' d='M30 30h36v36h-36zM30 66h36v36h-36zM30 102h36v36h-36zM66 30h36v36h-36zM66 66h36v36h-36zM66 102h36v36h-36zM102 30h36v36h-36zM102 66h36v36h-36zM102 102h36v36h-36zM138 30h36v36h-36zM138 66h36v36h-36zM138 102h36v36h-36z'/%3E%3Cpath d='M30 66v36M66 138h36M30 30h36M30 30v36M174 66v36M102 30h36M138 30h36M174 30v36M30 138h36M30 102v36M102 138h36M66 30h36M138 138h36M174 102v36' stroke='black' stroke-width='5' stroke-linecap='round' fill='none'/%3E%3Cpath d='M40 170h100' stroke='black' stroke-width='2'/%3E%3C/svg%3E",
      "ratio": 0.8636,
      "breite": 28,
@@ -777,6 +776,7 @@
      "unter": "",
      "bmm": 0,
      "loesung": "",
+     "typ": "bild",
      "bilder": [
       {
        "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 220 190' width='220' height='190' font-family='sans-serif'%3E%3Ctext x='0' y='56' font-size='26' font-weight='bold'%3EF%3C/text%3E%3Cpath fill='%23ddd' stroke='%23888' d='M30 30h36v36h-36zM30 66h36v36h-36zM30 102h36v36h-36zM66 30h36v36h-36zM66 66h36v36h-36zM66 102h36v36h-36zM102 30h36v36h-36zM102 66h36v36h-36zM102 102h36v36h-36zM138 30h36v36h-36zM138 66h36v36h-36zM138 102h36v36h-36z'/%3E%3Cpath d='M30 66v36M66 138h36M30 30h36M30 30v36M174 66v36M102 30h36M138 30h36M174 30v36M30 138h36M30 102v36M102 138h36M66 30h36M138 138h36M174 102v36' stroke='black' stroke-width='5' stroke-linecap='round' fill='none'/%3E%3Cpath d='M40 170h100' stroke='black' stroke-width='2'/%3E%3Ctext x='90' y='164' font-size='30' text-anchor='middle'%3E16%3C/text%3E%3C/svg%3E",

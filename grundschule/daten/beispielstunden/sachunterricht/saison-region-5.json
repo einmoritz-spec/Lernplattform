@@ -544,19 +544,21 @@
    },
    "bs": [
     {
-     "typ": "text",
-     "text": "Treibhausgase (umgerechnet in CO₂) für 1 kg Frucht bis zur Supermarktkasse. Die Zahlen sind von 2019 und Durchschnittswerte. 1 cm Streifen = 100 g."
+     "text": "Treibhausgase (umgerechnet in CO₂) für 1 kg Frucht bis zur Supermarktkasse. Die Zahlen sind von 2019 und Durchschnittswerte. 1 cm Streifen = 100 g.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "aufgabe",
      "anw": "Trage die Länge der Streifen ein. Kreise den längsten ein.",
      "loesung": "",
      "niveau": 1,
      "z": 0,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Lebensmittel",
@@ -592,35 +594,40 @@
      "zl": 6,
      "sp": 3,
      "kopf": true,
-     "kh": 8,
      "zh": 10,
+     "kh": 8,
+     "align": "links",
      "breiten": "eigen",
      "spB": "0, 30, 40",
+     "ganz": false,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
      "kopfSp": true
     },
     {
-     "typ": "aufgabe",
      "anw": "Wie oft passt der Schiffsstreifen der Ananas in den Flugstreifen? Rechne.",
      "loesung": "151 : 6 ist etwa 25. Etwa 25-mal.",
      "niveau": 3,
      "z": 2,
-     "lin": "k5"
+     "lin": "k5",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Der Apfel aus Neuseeland reist viel weiter als eine Ananas aus Costa Rica. Warum ist sein Streifen trotzdem viel kürzer als der Streifen der Flugananas?",
      "loesung": "Er kommt mit dem Schiff. Ein Flugzeug stößt viel mehr Treibhausgase aus.",
      "niveau": 2,
      "z": 3,
-     "lin": "4"
+     "lin": "4",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Deine Einkaufsregel mit einer Zahl. Was zeigt die Zahl nicht?",
      "loesung": "Kauf keine geflogene Ananas: 15 100 g statt 600 g. Die Zahl zeigt nicht den Wasserverbrauch und nicht die Arbeit.",
      "niveau": 2,
      "z": 5,
-     "lin": "4"
+     "lin": "4",
+     "typ": "aufgabe"
     }
    ]
   }
