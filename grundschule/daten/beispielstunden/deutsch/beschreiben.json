@@ -470,7 +470,7 @@
    "s": {
     "titel": "Im Fundbüro",
     "groesse": 15,
-    "lin": "4",
+    "lin": "3",
     "klasse": "3"
    },
    "bs": [
@@ -488,7 +488,7 @@
      "loesung": "A, B, C, D und E sind blau. Das Wort „schön“ hilft beim Suchen nicht.",
      "niveau": 1,
      "z": 1,
-     "lin": "4",
+     "lin": "3",
      "typ": "aufgabe"
     },
     {
@@ -496,7 +496,7 @@
      "loesung": "Form (rund oder eckig), Farbe, Muster (Streifen oder Punkte), Tasche (rund oder eckig), Anhänger (Stern oder Herz)",
      "niveau": 2,
      "z": 3,
-     "lin": "4",
+     "lin": "3",
      "typ": "aufgabe"
     }
    ]
@@ -507,7 +507,7 @@
    "s": {
     "titel": "Meine Suchmeldung",
     "groesse": 15,
-    "lin": "4",
+    "lin": "3",
     "klasse": "3"
    },
    "bs": [
@@ -522,8 +522,8 @@
      "anw": "Wähle heimlich einen Rucksack vom Blatt „Im Fundbüro“. Beschreibe ihn genau: erst im Ganzen, dann die Einzelheiten.",
      "loesung": "Beispiel zu C: Gesucht wird ein blauer Rucksack. Oben ist er rund. Er hat weiße Punkte. Vorne sitzt eine eckige Tasche. An der Seite hängt ein Stern.",
      "niveau": 2,
-     "z": 8,
-     "lin": "4",
+     "z": 6,
+     "lin": "3",
      "typ": "aufgabe"
     },
     {
@@ -537,8 +537,8 @@
      "anw": "Beschreibe dein eigenes Federmäppchen so, dass man es unter vielen findet. Nenne auch das Material und wie es sich anfühlt.",
      "loesung": "Zum Beispiel: Mein Federmäppchen ist rechteckig und grün. Es ist aus Stoff und fühlt sich rau an. Am Reißverschluss hängt ein roter Ring.",
      "niveau": 3,
-     "z": 4,
-     "lin": "4",
+     "z": 3,
+     "lin": "3",
      "typ": "aufgabe"
     }
    ]

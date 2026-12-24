@@ -564,7 +564,7 @@
    "name": "Unsere Zahlen im Diagramm",
    "s": {
     "titel": "Unsere Schule in Zahlen",
-    "groesse": 13,
+    "groesse": 14,
     "lin": "k5",
     "klasse": "3"
    },
@@ -589,26 +589,27 @@
      "zl": 2,
      "sp": 5,
      "kopf": true,
-     "zh": 10,
+     "zh": 11,
      "align": "mitte",
      "breiten": "gleich",
      "linien": "alle",
      "farbe": "grau",
-     "typ": "tabelle"
+     "typ": "tabelle",
+     "anw": "Tragt eure vier Zahlen ein."
     },
     {
      "anw": "Ein Kästchen nach oben steht für … Dinge. Schreibe die Zahl auf und zeichne das Säulendiagramm.",
      "loesung": "Zum Beispiel: Kinder 5 (oder 10), Stühle 10, Garderobenhaken 2.",
      "niveau": 0,
      "z": 1,
-     "lin": "",
+     "lin": "3",
      "typ": "aufgabe"
     },
     {
      "anw": "",
      "art": "karo",
      "breite": 18,
-     "hoehe": 16,
+     "hoehe": 13,
      "achse": "keine",
      "k": "10",
      "modus": "spiegeln",
@@ -624,7 +625,7 @@
      "loesung": "Die größte Zahl passt aufs Blatt und die Säulen sind gut zu unterscheiden.",
      "niveau": 0,
      "z": 1,
-     "lin": "",
+     "lin": "3",
      "typ": "aufgabe"
     }
    ]

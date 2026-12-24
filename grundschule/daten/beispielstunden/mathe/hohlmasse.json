@@ -585,7 +585,7 @@
      "zl": 5,
      "sp": 3,
      "kopf": true,
-     "zh": 9,
+     "zh": 11,
      "align": "links",
      "breiten": "gleich",
      "linien": "alle",
@@ -614,7 +614,7 @@
      "anw": "Ein Messbecher wird nach oben immer weiter. Ist er bei halber Höhe auch halb voll? Begründe.",
      "loesung": "Nein. Unten ist er schmaler, dort passt weniger hinein. Bis zur halben Höhe ist weniger als die Hälfte drin.",
      "niveau": 3,
-     "z": 2,
+     "z": 3,
      "lin": "",
      "typ": "aufgabe"
     }

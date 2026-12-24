@@ -436,7 +436,7 @@
     {
      "src": "bilder/sachunterricht/haustiere/meerschweinchen.webp",
      "ratio": 0.7297,
-     "breite": 45,
+     "breite": 40,
      "align": "mitte",
      "rahmen": false,
      "unter": "",
@@ -450,7 +450,7 @@
      "typ": "ueberschrift"
     },
     {
-     "text": "Das Meerschweinchen gehört zu den Nagetieren. Seine Heimat ist Südamerika. Dort halten Menschen es schon seit vielen Hundert Jahren, und wilde Verwandte leben dort noch immer draußen. Zu uns kam es vor fast 500 Jahren.",
+     "text": "Das Meerschweinchen gehört zu den Nagetieren. Seine Heimat ist Südamerika. Dort halten Menschen es schon seit vielen Hundert Jahren. Wilde Verwandte leben dort noch immer draußen. Zu uns kam es vor fast 500 Jahren.",
      "align": "links",
      "gr": "normal",
      "zeilenNr": false,
@@ -578,7 +578,7 @@
      "anw": ""
     },
     {
-     "anw": "Ein Weibchen wird Anfang Januar trächtig. Wann etwa kommen die Jungen? Warum geht das auch im Winter? Schreibe beide Fundorte dazu.",
+     "anw": "Ein Weibchen ist seit Anfang Januar trächtig, also mit Jungen im Bauch. Wann etwa kommen die Jungen? Warum geht das auch im Winter? Schreibe beide Fundorte dazu.",
      "loesung": "Etwa Anfang März (Tabelle). Junge gibt es das ganze Jahr über (Wie kommen die Jungen zur Welt?).",
      "niveau": 3,
      "z": 2,

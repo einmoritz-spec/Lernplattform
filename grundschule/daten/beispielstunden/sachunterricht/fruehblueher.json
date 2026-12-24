@@ -470,13 +470,6 @@
    },
    "bs": [
     {
-     "text": "Hier ist eine Zwiebel. Sie ist durchgeschnitten.",
-     "align": "links",
-     "gr": "normal",
-     "zeilenNr": false,
-     "typ": "text"
-    },
-    {
      "anw": "Schreibe die Wörter an die Linien.",
      "bildart": "eigen",
      "pkte": "Knospe | 50 | 58\nSchale | 27 | 62\nWurzel | 50 | 91",
@@ -498,9 +491,20 @@
      "anw": "Male eine eigene Zwiebel. Male den Vorrat rot an.",
      "loesung": "Die dicken Schalen sind rot.",
      "niveau": 2,
-     "z": 4,
-     "lin": "0",
+     "z": 0,
+     "lin": "",
      "typ": "aufgabe"
+    },
+    {
+     "anw": "",
+     "n": 1,
+     "h": 36,
+     "rahmen": "voll",
+     "grund": "",
+     "titel": "",
+     "z": 0,
+     "lin": "",
+     "typ": "zeichnen"
     }
    ]
   },
@@ -515,24 +519,10 @@
    },
    "bs": [
     {
-     "anw": "Kreuze an. Warum blüht die Blume so früh?",
-     "text": "Was hilft der Blume?\n- Sie hat warme Blätter.\n+ Sie hat Vorrat in der Zwiebel.\n- Sie hat lange Beine.",
-     "nebeneinander": false,
-     "typ": "auswahl"
-    },
-    {
-     "anw": "Sage deinem Nachbarkind: Was wird aus der alten Zwiebel?",
-     "loesung": "Sie wird klein. Eine neue Zwiebel wächst.",
-     "niveau": 3,
-     "z": 0,
-     "lin": "",
-     "typ": "aufgabe"
-    },
-    {
      "zellen": [
       [
        "Tag",
-       "So sieht meine Zwiebel aus"
+       "So sieht sie aus"
       ],
       [
        "1",
@@ -550,12 +540,27 @@
      "zl": 4,
      "sp": 2,
      "kopf": true,
-     "zh": 32,
+     "zh": 30,
      "align": "links",
      "breiten": "inhalt",
      "linien": "alle",
      "farbe": "gruen",
-     "typ": "tabelle"
+     "typ": "tabelle",
+     "anw": "Male deine Zwiebel im Glas."
+    },
+    {
+     "anw": "Kreuze an.",
+     "text": "Warum blüht die Blume so früh?\n- Sie hat warme Blätter.\n+ Sie hat Vorrat in der Zwiebel.\n- Sie hat lange Beine.",
+     "nebeneinander": false,
+     "typ": "auswahl"
+    },
+    {
+     "anw": "Sage deinem Nachbarkind: Was wird aus der alten Zwiebel?",
+     "loesung": "Sie wird klein. Eine neue Zwiebel wächst.",
+     "niveau": 3,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   }

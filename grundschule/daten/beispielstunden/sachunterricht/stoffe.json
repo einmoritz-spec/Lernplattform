@@ -530,9 +530,17 @@
    },
    "bs": [
     {
-     "text": "Kreise jedes Ding in der Farbe seines Materials ein.\nHolz braun · Metall grau · Glas blau\nPapier gelb · Wolle rot",
+     "anw": "Woraus ist das? Kreise farbig ein.",
+     "loesung": "",
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "text": "Holz braun · Metall grau · Glas blau\nPapier gelb · Wolle rot",
      "align": "links",
-     "gr": "gross",
+     "gr": "normal",
      "zeilenNr": false,
      "typ": "text"
     },

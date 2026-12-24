@@ -636,13 +636,13 @@
    "s": {
     "titel": "Forscherblatt: ie, i oder ih?",
     "groesse": 15,
-    "lin": "4",
+    "lin": "3",
     "klasse": "3"
    },
    "bs": [
     {
      "anw": "Meine Vermutung: Wie wird ein langes i am häufigsten geschrieben: ie, i oder ih?",
-     "loesung": "Eine Vermutung darf auch falsch sein. Unsere Bücher zeigen: meistens ie.",
+     "loesung": "Zum Beispiel: ie.",
      "niveau": 1,
      "z": 1,
      "lin": "",
@@ -678,7 +678,7 @@
      "zl": 4,
      "sp": 4,
      "kopf": true,
-     "zh": 22,
+     "zh": 15,
      "align": "links",
      "breiten": "gleich",
      "linien": "alle",
@@ -688,17 +688,17 @@
     },
     {
      "anw": "Schreibe auf: So schreibe ich ein langes i meistens. Diese Wörter merke ich mir.",
-     "loesung": "Meistens schreibe ich ie. Merken muss ich zum Beispiel mir, dir, wir, Tiger, ihm und ihr.",
+     "loesung": "Meistens schreibe ich ie. Ich merke mir: mir, dir, wir, Tiger, ihm, ihr.",
      "niveau": 2,
-     "z": 3,
+     "z": 2,
      "lin": "",
      "typ": "aufgabe"
     },
     {
      "anw": "Für Forscher: Warum steht in „sieht“ ein h? Kannst du das h in „ihm“ genauso erklären?",
-     "loesung": "„sieht“ kommt von „se-hen“, dort trennt das h die Silben. Bei „ihm“ geht das nicht, das Wort merkt man sich.",
+     "loesung": "„sieht“ kommt von „sehen“: se-hen. Das h in „ihm“ muss ich mir merken.",
      "niveau": 3,
-     "z": 3,
+     "z": 2,
      "lin": "",
      "typ": "aufgabe"
     }

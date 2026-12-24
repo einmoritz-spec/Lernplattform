@@ -717,6 +717,13 @@
      "typ": "ueberschrift"
     },
     {
+     "text": "Zeichne deinen Wolf so, wie du ihn dir vorstellst.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
      "zellen": [
       [
        ""

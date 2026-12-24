@@ -514,7 +514,7 @@
    "s": {
     "titel": "Frachtzettel der Tierspedition",
     "groesse": 14,
-    "lin": "k7",
+    "lin": "4",
     "klasse": "4"
    },
    "bs": [
@@ -579,15 +579,15 @@
      "loesung": "1200 kg + 1400 kg + 200 kg = 2800 kg",
      "niveau": 2,
      "z": 5,
-     "lin": "",
+     "lin": "k5",
      "typ": "aufgabe"
     },
     {
      "anw": "Wie viele Fahrten braucht man mindestens? Begründe.",
      "loesung": "Wir brauchen mindestens 3 Fahrten, weil 2 Fahrten nur 2000 kg schaffen und die Tiere 2800 kg wiegen.",
      "niveau": 2,
-     "z": 6,
-     "lin": "",
+     "z": 4,
+     "lin": "4",
      "typ": "aufgabe"
     }
    ]
@@ -598,7 +598,7 @@
    "s": {
     "titel": "Sonderfracht und Chefsache",
     "groesse": 14,
-    "lin": "k7",
+    "lin": "4",
     "klasse": "4"
    },
    "bs": [
@@ -607,7 +607,7 @@
      "loesung": "3 t 500 kg. Das ist mehr als 1 t, und ein Nashorn kann man nicht aufteilen.",
      "niveau": 1,
      "z": 3,
-     "lin": "",
+     "lin": "4",
      "typ": "aufgabe"
     },
     {
@@ -615,7 +615,7 @@
      "loesung": "6 t. 10 Kühe, denn 10 · 600 kg = 6000 kg.",
      "niveau": 1,
      "z": 3,
-     "lin": "",
+     "lin": "k5",
      "typ": "aufgabe"
     },
     {
@@ -623,7 +623,7 @@
      "loesung": "Ja. 5 · 600 kg = 3000 kg, das Nashorn wiegt 3500 kg.",
      "niveau": 2,
      "z": 3,
-     "lin": "",
+     "lin": "k5",
      "typ": "aufgabe"
     },
     {
@@ -638,15 +638,15 @@
      "loesung": "3 Fuhren: jedes Mal 1 Kuh, 1 Schwein und 2 Hunde, genau 1 t.",
      "niveau": 3,
      "z": 5,
-     "lin": "",
+     "lin": "k5",
      "typ": "aufgabe"
     },
     {
      "anw": "Chefsache: 4 Kühe und 1 Schwein. Der Chef sagt: „Das sind unter 3 t, also reichen 3 Fuhren.“ Stimmt das? Erkläre.",
      "loesung": "Nein. Zwei Kühe wiegen 1200 kg und passen nie zusammen. Man braucht 4 Fuhren.",
      "niveau": 3,
-     "z": 4,
-     "lin": "",
+     "z": 3,
+     "lin": "4",
      "typ": "aufgabe"
     }
    ]

@@ -679,21 +679,22 @@
        ],
        "sicht": []
       }
-     ]
+     ],
+     "sk": 1.45
     },
     {
      "anw": "Kreise den größten Deckstein ein. Welche Zahl steht dann in der Mitte?",
-     "loesung": "Der größte Deckstein ist 23. Dann steht die 8 in der Mitte.",
+     "loesung": "Bei 23 steht die 8 in der Mitte.",
      "niveau": 0,
-     "z": 2,
+     "z": 1,
      "lin": "",
      "typ": "aufgabe"
     },
     {
      "anw": "Warum ist das so? Schreibe oder male.",
-     "loesung": "Die Zahl in der Mitte steckt zweimal im Deckstein. Darum macht die große Zahl in der Mitte den Deckstein groß.",
+     "loesung": "Die Mitte steckt zweimal im Deckstein. Also muss dort die große Zahl hin.",
      "niveau": 0,
-     "z": 3,
+     "z": 2,
      "lin": "",
      "typ": "aufgabe"
     },
@@ -794,18 +795,19 @@
         "0,2"
        ]
       }
-     ]
+     ],
+     "sk": 1.2
     },
     {
-     "anw": "Was passiert mit dem Deckstein? Erkläre.",
-     "loesung": "Der Deckstein wird immer um 2 größer, weil die Mitte zweimal darin steckt.",
+     "anw": "Was passiert mit dem Deckstein? Warum?",
+     "loesung": "Er wird immer um 2 größer. Die Mitte steckt zweimal darin.",
      "niveau": 1,
      "z": 2,
      "lin": "",
      "typ": "aufgabe"
     },
     {
-     "anw": "Lege 12, 31 und 25 so, dass der Deckstein am größten wird. Vermute erst, dann rechne.",
+     "anw": "Mache den Deckstein mit 12, 31 und 25 möglichst groß.",
      "aufbau": "umordnen",
      "stufen": 3,
      "max": 100,
@@ -836,10 +838,11 @@
        ],
        "sicht": []
       }
-     ]
+     ],
+     "sk": 1.15
     },
     {
-     "anw": "Vier Stufen: Lege 1, 2, 3 und 4 unten so, dass der Deckstein am größten wird.",
+     "anw": "Vier Stufen: Lege 1, 2, 3, 4 für den größten Deckstein.",
      "aufbau": "umordnen",
      "stufen": 4,
      "max": 30,
@@ -876,7 +879,8 @@
        ],
        "sicht": []
       }
-     ]
+     ],
+     "sk": 1.2
     },
     {
      "anw": "Welche Zahlen hast du nach innen gelegt? Warum?",

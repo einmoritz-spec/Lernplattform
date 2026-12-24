@@ -660,7 +660,7 @@
      "zl": 5,
      "sp": 4,
      "kopf": true,
-     "zh": 9,
+     "zh": 12,
      "align": "links",
      "breiten": "gleich",
      "linien": "alle",
@@ -729,13 +729,14 @@
      "zl": 4,
      "sp": 1,
      "kopf": false,
-     "zh": 22,
+     "zh": 25,
      "align": "links",
      "breiten": "gleich",
      "linien": "alle",
      "farbe": "grau",
      "typ": "tabelle",
-     "anw": ""
+     "anw": "",
+     "senk": "oben"
     },
     {
      "text": "**Jetzt prüft ein anderes Paar.**",

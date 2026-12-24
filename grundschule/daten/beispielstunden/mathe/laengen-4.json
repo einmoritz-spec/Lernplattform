@@ -546,7 +546,7 @@
    "s": {
     "titel": "Wie weit ist 1 Kilometer?",
     "groesse": 14,
-    "lin": "k5",
+    "lin": "4",
     "klasse": "4"
    },
    "bs": [
@@ -600,7 +600,7 @@
      "zl": 4,
      "sp": 3,
      "kopf": true,
-     "zh": 9,
+     "zh": 10,
      "align": "mitte",
      "breiten": "gleich",
      "linien": "alle",
@@ -656,7 +656,7 @@
      "zl": 6,
      "sp": 4,
      "kopf": true,
-     "zh": 9,
+     "zh": 10,
      "align": "mitte",
      "breiten": "gleich",
      "linien": "alle",
@@ -664,27 +664,27 @@
      "typ": "tabelle"
     },
     {
-     "anw": "Für 1 km brauche ich etwa wie viele Minuten?",
+     "anw": "Wie viele Minuten brauchst du etwa für 1 km? Rechne.",
      "loesung": "Zum Beispiel: 800 Sekunden sind 13 Minuten 20 Sekunden, also etwa 13 Minuten.",
      "niveau": 1,
      "z": 2,
-     "lin": "",
+     "lin": "k5",
      "typ": "aufgabe"
     },
     {
-     "anw": "Zum Sportplatz sind es 650 m, von dort zum Park noch 700 m. Wie weit ist der ganze Weg? Schreibe in m und in km mit Komma.",
+     "anw": "650 m bis zum Sportplatz, noch 700 m bis zum Park. Wie viele km?",
      "loesung": "650 m + 700 m = 1350 m = 1,35 km",
      "niveau": 2,
      "z": 2,
-     "lin": "",
+     "lin": "k5",
      "typ": "aufgabe"
     },
     {
-     "anw": "Warum ist der 1-km-Streifen auf dem Plan kürzer als dein Fußweg zum Ziel?",
+     "anw": "Warum ist dein Weg länger als der 1-km-Streifen auf dem Plan?",
      "loesung": "Der Streifen geht gerade, der Weg macht Kurven und Umwege um Häuser.",
      "niveau": 3,
      "z": 2,
-     "lin": "",
+     "lin": "4",
      "typ": "aufgabe"
     }
    ]

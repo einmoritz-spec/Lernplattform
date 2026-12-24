@@ -656,7 +656,7 @@
    },
    "bs": [
     {
-     "anw": "Unsere vier Prüfpunkte",
+     "anw": "Schreibt unsere vier Prüfpunkte auf.",
      "loesung": "gefunden · Zeit · erklärt · Werbung",
      "niveau": 0,
      "z": 3,
@@ -699,15 +699,16 @@
      "zl": 5,
      "sp": 4,
      "kopf": true,
-     "zh": 19,
+     "zh": 17,
      "align": "links",
      "breiten": "gleich",
      "linien": "alle",
      "farbe": "grau",
-     "typ": "tabelle"
+     "typ": "tabelle",
+     "anw": "Testet jeden Fall mit allen drei Werkzeugen. Schreibt auf, was ihr findet."
     },
     {
-     "anw": "Unsere Empfehlung: Wenn du …, nimm …, weil …",
+     "anw": "Schreibt eine Empfehlung: Wenn du …, nimm …, weil …",
      "loesung": "Wenn du die Grundform brauchst, nimm das Wörterbuch, weil dort „ritt“ zu „reiten“ führt.",
      "niveau": 0,
      "z": 3,
@@ -715,7 +716,7 @@
      "typ": "aufgabe"
     },
     {
-     "anw": "Erfinde eine Falle für die Prüfung und erkläre, warum sie nicht anschlägt.",
+     "anw": "Erfindet eine Falle für die Rechtschreibprüfung. Erklärt, warum sie nichts anstreicht.",
      "loesung": "Ich sehe das Mehr. Beide Wörter gibt es, darum markiert die Prüfung nichts.",
      "niveau": 3,
      "z": 2,

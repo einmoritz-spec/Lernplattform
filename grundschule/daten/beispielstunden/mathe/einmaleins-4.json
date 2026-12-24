@@ -544,7 +544,7 @@
    "s": {
     "titel": "Um eins ärmer",
     "groesse": 15,
-    "lin": "4",
+    "lin": "3",
     "klasse": "3"
    },
    "bs": [
@@ -553,7 +553,7 @@
       [
        "Quadrat",
        "Ergebnis",
-       "Nachbaraufgabe",
+       "Nachbar",
        "Ergebnis",
        "Unterschied"
       ],
@@ -603,7 +603,7 @@
      "zl": 7,
      "sp": 5,
      "kopf": true,
-     "zh": 9,
+     "zh": 11,
      "align": "mitte",
      "breiten": "gleich",
      "linien": "alle",
@@ -613,7 +613,7 @@
     },
     {
      "anw": "Warum bleibt ein Plättchen übrig? Erkläre am Bild.",
-     "loesung": "Die Reihe ist so lang wie das Quadrat. Die neue Seite ist um eins kürzer, weil die Reihe weg ist. Ein Plättchen passt nicht.",
+     "loesung": "Die Reihe ist so lang wie das Quadrat. Die neue Seite ist um eins kürzer. Ein Plättchen passt nicht.",
      "niveau": 0,
      "z": 3,
      "lin": "",
@@ -623,7 +623,7 @@
      "anw": "Gilt das auch bei 20 · 20? Erkläre, ohne auszurechnen.",
      "loesung": "Ja. 20 Plättchen ziehen um, es passen nur 19. 19 · 21 ist um 1 kleiner als 20 · 20.",
      "niveau": 0,
-     "z": 3,
+     "z": 2,
      "lin": "",
      "typ": "aufgabe"
     },
@@ -631,28 +631,33 @@
      "anw": "Für Forscher: Nimm bei 6 · 6 zwei Reihen weg. Lege sie als zwei Spalten an. Wie viele bleiben übrig und warum?",
      "loesung": "Es entsteht 4 · 8 = 32. 4 bleiben übrig: Jede der 2 Reihen ist um 2 länger als die neue Seite.",
      "niveau": 3,
-     "z": 3,
+     "z": 2,
      "lin": "",
      "typ": "aufgabe"
     },
     {
      "zellen": [
       [
-       "",
-       "",
-       ""
+       "1"
+      ],
+      [
+       "2"
+      ],
+      [
+       "3"
       ]
      ],
-     "zl": 1,
-     "sp": 3,
+     "zl": 3,
+     "sp": 1,
      "kopf": false,
-     "zh": 240,
+     "zh": 76,
      "align": "links",
      "breiten": "gleich",
      "linien": "alle",
      "farbe": "grau",
      "typ": "tabelle",
-     "anw": "Zeichne deinen Beweis als Comic. Bild 1: das Quadrat. Bild 2: Die Reihe zieht um. Bild 3: Eins bleibt übrig."
+     "anw": "Zeichne deinen Beweis als Comic. Bild 1: das Quadrat. Bild 2: Die Reihe zieht um. Bild 3: Eins bleibt übrig.",
+     "senk": "oben"
     }
    ]
   }

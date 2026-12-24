@@ -531,7 +531,7 @@
    "s": {
     "titel": "Leseheft 1: Tom und das Boot",
     "groesse": 14,
-    "lin": "4",
+    "lin": "3",
     "klasse": "3"
    },
    "bs": [
@@ -546,7 +546,7 @@
      "anw": "Meine Frage dazu:",
      "loesung": "Was malt Tom?",
      "niveau": 0,
-     "z": 2,
+     "z": 1,
      "lin": "",
      "typ": "aufgabe"
     },
@@ -565,7 +565,7 @@
      "anw": "Meine Frage dazu:",
      "loesung": "Welche Farbe hat das Boot?",
      "niveau": 0,
-     "z": 2,
+     "z": 1,
      "lin": "",
      "typ": "aufgabe"
     },
@@ -584,7 +584,7 @@
      "anw": "Meine Frage dazu:",
      "loesung": "Was ruft Tom?",
      "niveau": 0,
-     "z": 2,
+     "z": 1,
      "lin": "",
      "typ": "aufgabe"
     },
@@ -603,7 +603,7 @@
    "s": {
     "titel": "Leseheft 2: Linas Schal",
     "groesse": 14,
-    "lin": "4",
+    "lin": "3",
     "klasse": "3"
    },
    "bs": [
@@ -618,7 +618,7 @@
      "anw": "Meine Frage dazu:",
      "loesung": "Was sucht Lina?",
      "niveau": 0,
-     "z": 2,
+     "z": 1,
      "lin": "",
      "typ": "aufgabe"
     },
@@ -637,7 +637,7 @@
      "anw": "Meine Frage dazu:",
      "loesung": "Wo liegt der Schal?",
      "niveau": 0,
-     "z": 2,
+     "z": 1,
      "lin": "",
      "typ": "aufgabe"
     },
@@ -656,7 +656,7 @@
      "anw": "Meine Frage dazu:",
      "loesung": "Wer schläft unter dem Sofa?",
      "niveau": 0,
-     "z": 2,
+     "z": 1,
      "lin": "",
      "typ": "aufgabe"
     },

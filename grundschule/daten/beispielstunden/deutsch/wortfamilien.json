@@ -282,7 +282,7 @@
      },
      {
       "n": "Erweitert",
-      "t": "Lösen alle drei Aufgaben und schreiben zu einem gebauten Wort einen Satz."
+      "t": "Lösen alle vier Aufgaben. In Aufgabe 4 schreiben sie zu einem gebauten Wort einen Satz."
      }
     ]
    },
@@ -640,8 +640,8 @@
      "niveau": 1
     },
     {
-     "anw": "Welches Wort gehört nicht dazu? Streiche es und schreibe, warum: lesen, Leser, Lesebuch, Leiter",
-     "loesung": "Leiter. Anderer Stamm, hat nichts mit Lesen zu tun.",
+     "anw": "Streiche das Wort, das nicht passt: lesen, Leser, Lesebuch, Leiter. Schreibe, warum.",
+     "loesung": "Leiter passt nicht. Sie hat nichts mit Lesen zu tun.",
      "niveau": 2,
      "z": 2,
      "lin": "",
@@ -654,7 +654,7 @@
      "stamm": "fahren, spielen",
      "hinten": "",
      "loesung": "abfahren, mitfahren, vorfahren, abspielen, mitspielen, vorspielen",
-     "zeilen": 3,
+     "zeilen": 2,
      "lin": "",
      "paare": "der Mut = mutig\ndas Glück = glücklich\nder Tag = täglich",
      "sp": 2,
@@ -662,6 +662,14 @@
      "wafarb": true,
      "typ": "wortbausteine",
      "niveau": 3
+    },
+    {
+     "anw": "Schreibe einen Satz mit einem neuen Wort.",
+     "loesung": "Zum Beispiel: Ich darf heute mitfahren.",
+     "niveau": 3,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   }

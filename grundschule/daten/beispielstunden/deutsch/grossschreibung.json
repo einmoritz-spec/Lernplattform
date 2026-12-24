@@ -559,18 +559,19 @@
      "zl": 4,
      "sp": 4,
      "kopf": true,
-     "zh": 18,
+     "zh": 17,
      "align": "links",
-     "breiten": "gleich",
+     "breiten": "inhalt",
      "linien": "alle",
      "farbe": "grau",
-     "typ": "tabelle"
+     "typ": "tabelle",
+     "anw": "Baue Treppen. Setze bei 2 ein Wort davor, bei 3 zwei Wörter."
     },
     {
      "anw": "Ergänze den Merksatz: Ein Wort schreibe ich groß, wenn …",
      "loesung": "… große, großer, großes oder großen davor passt und zu diesem Wort gehört, zum Beispiel die große Angst.",
      "niveau": 1,
-     "z": 3,
+     "z": 2,
      "lin": "",
      "typ": "aufgabe"
     },
@@ -578,7 +579,7 @@
      "anw": "Setze große vor rund in „Der Ball ist rund.“ Passt das? Was folgt daraus?",
      "loesung": "Nein. „Der Ball ist große rund“ geht nicht. Darum schreibe ich rund klein.",
      "niveau": 2,
-     "z": 3,
+     "z": 2,
      "lin": "",
      "typ": "aufgabe"
     }

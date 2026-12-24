@@ -441,7 +441,7 @@
    "s": {
     "titel": "Erzählt und aufgeschrieben",
     "groesse": 14,
-    "lin": "4",
+    "lin": "3",
     "klasse": "3"
    },
    "bs": [
@@ -454,14 +454,13 @@
     },
     {
      "anw": "Verbinde, was zusammengehört.",
-     "text": "ich habe gespielt = ich spielte\nich habe gelacht = ich lachte\nich habe gemalt = ich malte\nich bin gelaufen = ich lief\nich bin gekommen = ich kam\nich habe gesehen = ich sah",
+     "text": "ich habe gespielt = ich spielte\nich habe gelacht = ich lachte\nich bin gelaufen = ich lief\nich bin gekommen = ich kam\nich habe gesehen = ich sah",
      "reihe": [
-      3,
-      0,
-      5,
-      1,
       2,
-      4
+      0,
+      4,
+      1,
+      3
      ],
      "typ": "zuordnen",
      "niveau": 1
@@ -481,7 +480,7 @@
      "anw": "Schreibe im Präteritum auf, was dein Partnerkind erzählt hat.",
      "loesung": "Zum Beispiel: Ben spielte Fußball.",
      "niveau": 3,
-     "z": 2,
+     "z": 1,
      "lin": "",
      "typ": "aufgabe"
     }

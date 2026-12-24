@@ -282,7 +282,7 @@
      3
     ],
     "lehrer": "Sagt: „Die Geschichte ist in der Vergangenheit erzählt. Schreib nach dem Satz „Mama kam heim.“ weiter.“\nSorgt für Ruhe, liest mit und fragt leise: „Welchen Knoten machst du gerade?“, „Was denkt Amira jetzt?“\nSagt nach 20 Minuten an: „Noch fünf Minuten. Prüft jetzt den gelben Faden.“",
-    "kinder": "Schreiben ihren Schluss unter Aufgabe 2 und auf Seite 2.\nHaken im Fadenplan ab, was schon erzählt ist.\nSchnelle geben dem Schluss eine Überschrift und lesen ihn sich flüsternd vor.",
+    "kinder": "Schreiben ihren Schluss bei Aufgabe 2 auf Seite 2.\nHaken im Fadenplan ab, was schon erzählt ist.\nSchnelle geben dem Schluss eine Überschrift und lesen ihn sich flüsternd vor.",
     "medien": [
      {
       "typ": "blatt",
@@ -652,8 +652,8 @@
    "name": "Krümel ist weg",
    "s": {
     "titel": "Krümel ist weg",
-    "groesse": 13,
-    "lin": "4",
+    "groesse": 15,
+    "lin": "3",
     "klasse": "3"
    },
    "bs": [
@@ -698,7 +698,7 @@
      "zl": 5,
      "sp": 2,
      "kopf": true,
-     "zh": 13,
+     "zh": 14,
      "align": "links",
      "breiten": "gleich",
      "linien": "alle",
@@ -707,19 +707,15 @@
      "senk": "oben"
     },
     {
+     "typ": "umbruch"
+    },
+    {
      "anw": "**Mein Schluss:** Schreibe weiter. Knote alle drei Fäden fest. Beginne nach dem Satz „Mama kam heim.“",
      "loesung": "Beispiel: Amira kniete sich zu Milo. „Weißt du, wo Krümel ist?“, fragte sie leise. Milo zeigte auf den Rucksack. „Ich wollte mit ihm wandern gehen“, flüsterte er. Dort knabberte Krümel Haferflocken. Dann erzählte Amira Mama alles. Sie war erleichtert.",
      "niveau": 0,
-     "z": 7,
-     "lin": "4",
+     "z": 13,
+     "lin": "3",
      "typ": "aufgabe"
-    },
-    {
-     "z": 19,
-     "lin": "4",
-     "modus": "leer",
-     "text": "",
-     "typ": "linien"
     },
     {
      "zellen": [
@@ -747,7 +743,7 @@
      "zl": 4,
      "sp": 3,
      "kopf": true,
-     "zh": 8,
+     "zh": 11,
      "align": "links",
      "breiten": "inhalt",
      "linien": "alle",

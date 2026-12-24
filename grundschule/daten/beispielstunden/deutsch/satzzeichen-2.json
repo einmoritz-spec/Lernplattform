@@ -728,7 +728,7 @@
    "s": {
     "titel": "Mein Küchenzettel",
     "groesse": 15,
-    "lin": "4",
+    "lin": "3",
     "klasse": "3"
    },
    "bs": [
@@ -736,7 +736,7 @@
      "anw": "Schreibe eure Zutaten als Satz. Beginne so: Für unseren Quark brauchen wir …",
      "loesung": "Zum Beispiel: Für unseren Quark brauchen wir Quark, Milch, eine Banane, Zimt und Haferflocken.",
      "niveau": 1,
-     "z": 3,
+     "z": 2,
      "lin": "",
      "typ": "aufgabe"
     },
@@ -770,7 +770,7 @@
      "zl": 4,
      "sp": 2,
      "kopf": false,
-     "zh": 12,
+     "zh": 11,
      "align": "links",
      "breiten": "gleich",
      "linien": "alle",
@@ -782,7 +782,7 @@
      "anw": "Schreibe die Sätze ab und setze die Kommas.\nMila wäscht schält und schneidet die Birne.\nIn die Schüssel kommen Quark Milch Banane und Zimt.",
      "loesung": "Mila wäscht, schält und schneidet die Birne.\nIn die Schüssel kommen Quark, Milch, Banane und Zimt.",
      "niveau": 2,
-     "z": 4,
+     "z": 3,
      "lin": "",
      "typ": "aufgabe"
     },
@@ -790,7 +790,7 @@
      "anw": "Schreibe einen Satz über deinen Quark mit „aber“ oder „sondern“. Setze das Komma.",
      "loesung": "Zum Beispiel: Ich mag Birne, aber keine Mandarine.",
      "niveau": 3,
-     "z": 2,
+     "z": 1,
      "lin": "",
      "typ": "aufgabe"
     }

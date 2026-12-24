@@ -635,9 +635,34 @@
    },
    "bs": [
     {
-     "src": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 710' width='600' height='710' fill='none' stroke='%231e2633' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Crect x='4' y='4' width='290' height='330' rx='14'/%3E%3Crect x='306' y='4' width='290' height='330' rx='14'/%3E%3Cg transform='translate(40,18) scale(1.0)'%3E%3Cpath d='M8 40V16q0-6 5-6t5 6v14V8q0-6 5-6t5 6v22V12q0-6 5-6t5 6v24l4-8q4-6 9-3t2 9l-9 18q-5 10-18 10T12 52z'/%3E%3C/g%3E%3Ctext x='180' y='58' font-family='sans-serif' font-size='30' text-anchor='middle' fill='%23111' stroke='none'%3Etrocken%3C/text%3E%3Cpath d='M352 20q-18 24-18 34a18 18 0 0 0 36 0q0-10-18-34z' fill='%23cfe8f8'/%3E%3Cg transform='translate(382,18) scale(1.0)'%3E%3Cpath d='M8 40V16q0-6 5-6t5 6v14V8q0-6 5-6t5 6v22V12q0-6 5-6t5 6v24l4-8q4-6 9-3t2 9l-9 18q-5 10-18 10T12 52z'/%3E%3C/g%3E%3Ctext x='515' y='58' font-family='sans-serif' font-size='30' text-anchor='middle' fill='%23111' stroke='none'%3Enass%3C/text%3E%3Cpath d='M4 92h290M306 92h290'/%3E%3Ctext x='300' y='390' font-family='sans-serif' font-size='34' text-anchor='middle' fill='%23111' stroke='none'%3EMeine Kugel%3C/text%3E%3Crect x='4' y='410' width='592' height='140' rx='14'/%3E%3Crect x='4' y='566' width='592' height='140' rx='14'/%3E%3Ccircle cx='80' cy='488' r='38' fill='%23f4e3c3'/%3E%3Cpath d='M108 462q20-20 34-24M104 450l20 4M130 420q14 8 16 22'/%3E%3Ctext x='230' y='492' font-family='sans-serif' font-size='30' text-anchor='middle' fill='%23111' stroke='none'%3Ezupfen%3C/text%3E%3Ccircle cx='440' cy='480' r='22'/%3E%3Ccircle cx='432' cy='474' r='2' fill='black'/%3E%3Ccircle cx='448' cy='474' r='2' fill='black'/%3E%3Cpath d='M430 487q10 10 20 0'/%3E%3Ccircle cx='530' cy='480' r='22'/%3E%3Ccircle cx='522' cy='474' r='2' fill='black'/%3E%3Ccircle cx='538' cy='474' r='2' fill='black'/%3E%3Cpath d='M520 490h20'/%3E%3Ccircle cx='70' cy='636' r='34' fill='%23f4e3c3'/%3E%3Cpath d='M20 676h180M118 636h50l-14-10m14 10l-14 10'/%3E%3Ctext x='260' y='648' font-family='sans-serif' font-size='30' text-anchor='middle' fill='%23111' stroke='none'%3Erollen%3C/text%3E%3Ccircle cx='440' cy='636' r='22'/%3E%3Ccircle cx='432' cy='630' r='2' fill='black'/%3E%3Ccircle cx='448' cy='630' r='2' fill='black'/%3E%3Cpath d='M430 643q10 10 20 0'/%3E%3Ccircle cx='530' cy='636' r='22'/%3E%3Ccircle cx='522' cy='630' r='2' fill='black'/%3E%3Ccircle cx='538' cy='630' r='2' fill='black'/%3E%3Cpath d='M520 646h20'/%3E%3C/svg%3E",
-     "ratio": 1.183,
-     "breite": 100,
+     "anw": "Male deine zwei Flocken.",
+     "loesung": "",
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "src": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 340' width='600' height='340' fill='none' stroke='%231e2633' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><rect x='4' y='4' width='290' height='330' rx='14'/><rect x='306' y='4' width='290' height='330' rx='14'/><g transform='translate(40,18) scale(1.0)'><path d='M8 40V16q0-6 5-6t5 6v14V8q0-6 5-6t5 6v22V12q0-6 5-6t5 6v24l4-8q4-6 9-3t2 9l-9 18q-5 10-18 10T12 52z'/></g><text x='180' y='58' font-family='sans-serif' font-size='30' text-anchor='middle' fill='%23111' stroke='none'>trocken</text><path d='M352 20q-18 24-18 34a18 18 0 0 0 36 0q0-10-18-34z' fill='%23cfe8f8'/><g transform='translate(382,18) scale(1.0)'><path d='M8 40V16q0-6 5-6t5 6v14V8q0-6 5-6t5 6v22V12q0-6 5-6t5 6v24l4-8q4-6 9-3t2 9l-9 18q-5 10-18 10T12 52z'/></g><text x='515' y='58' font-family='sans-serif' font-size='30' text-anchor='middle' fill='%23111' stroke='none'>nass</text><path d='M4 92h290M306 92h290'/><rect x='4' y='410' width='592' height='140' rx='14'/><rect x='4' y='566' width='592' height='140' rx='14'/><circle cx='80' cy='488' r='38' fill='%23f4e3c3'/><path d='M108 462q20-20 34-24M104 450l20 4M130 420q14 8 16 22'/><text x='230' y='492' font-family='sans-serif' font-size='30' text-anchor='middle' fill='%23111' stroke='none'>zupfen</text><circle cx='440' cy='480' r='22'/><circle cx='432' cy='474' r='2' fill='black'/><circle cx='448' cy='474' r='2' fill='black'/><path d='M430 487q10 10 20 0'/><circle cx='530' cy='480' r='22'/><circle cx='522' cy='474' r='2' fill='black'/><circle cx='538' cy='474' r='2' fill='black'/><path d='M520 490h20'/><circle cx='70' cy='636' r='34' fill='%23f4e3c3'/><path d='M20 676h180M118 636h50l-14-10m14 10l-14 10'/><text x='260' y='648' font-family='sans-serif' font-size='30' text-anchor='middle' fill='%23111' stroke='none'>rollen</text><circle cx='440' cy='636' r='22'/><circle cx='432' cy='630' r='2' fill='black'/><circle cx='448' cy='630' r='2' fill='black'/><path d='M430 643q10 10 20 0'/><circle cx='530' cy='636' r='22'/><circle cx='522' cy='630' r='2' fill='black'/><circle cx='538' cy='630' r='2' fill='black'/><path d='M520 646h20'/></svg>",
+     "ratio": 0.5666666666666667,
+     "breite": 92,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "typ": "bild"
+    },
+    {
+     "anw": "Ist deine Kugel fertig? Kreise ein.",
+     "loesung": "",
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "src": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 404 600 306' width='600' height='306' fill='none' stroke='%231e2633' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><rect x='4' y='4' width='290' height='330' rx='14'/><rect x='306' y='4' width='290' height='330' rx='14'/><g transform='translate(40,18) scale(1.0)'><path d='M8 40V16q0-6 5-6t5 6v14V8q0-6 5-6t5 6v22V12q0-6 5-6t5 6v24l4-8q4-6 9-3t2 9l-9 18q-5 10-18 10T12 52z'/></g><text x='180' y='58' font-family='sans-serif' font-size='30' text-anchor='middle' fill='%23111' stroke='none'>trocken</text><path d='M352 20q-18 24-18 34a18 18 0 0 0 36 0q0-10-18-34z' fill='%23cfe8f8'/><g transform='translate(382,18) scale(1.0)'><path d='M8 40V16q0-6 5-6t5 6v14V8q0-6 5-6t5 6v22V12q0-6 5-6t5 6v24l4-8q4-6 9-3t2 9l-9 18q-5 10-18 10T12 52z'/></g><text x='515' y='58' font-family='sans-serif' font-size='30' text-anchor='middle' fill='%23111' stroke='none'>nass</text><path d='M4 92h290M306 92h290'/><rect x='4' y='410' width='592' height='140' rx='14'/><rect x='4' y='566' width='592' height='140' rx='14'/><circle cx='80' cy='488' r='38' fill='%23f4e3c3'/><path d='M108 462q20-20 34-24M104 450l20 4M130 420q14 8 16 22'/><text x='230' y='492' font-family='sans-serif' font-size='30' text-anchor='middle' fill='%23111' stroke='none'>zupfen</text><circle cx='440' cy='480' r='22'/><circle cx='432' cy='474' r='2' fill='black'/><circle cx='448' cy='474' r='2' fill='black'/><path d='M430 487q10 10 20 0'/><circle cx='530' cy='480' r='22'/><circle cx='522' cy='474' r='2' fill='black'/><circle cx='538' cy='474' r='2' fill='black'/><path d='M520 490h20'/><circle cx='70' cy='636' r='34' fill='%23f4e3c3'/><path d='M20 676h180M118 636h50l-14-10m14 10l-14 10'/><text x='260' y='648' font-family='sans-serif' font-size='30' text-anchor='middle' fill='%23111' stroke='none'>rollen</text><circle cx='440' cy='636' r='22'/><circle cx='432' cy='630' r='2' fill='black'/><circle cx='448' cy='630' r='2' fill='black'/><path d='M430 643q10 10 20 0'/><circle cx='530' cy='636' r='22'/><circle cx='522' cy='630' r='2' fill='black'/><circle cx='538' cy='630' r='2' fill='black'/><path d='M520 646h20'/></svg>",
+     "ratio": 0.51,
+     "breite": 92,
      "align": "mitte",
      "rahmen": false,
      "unter": "",

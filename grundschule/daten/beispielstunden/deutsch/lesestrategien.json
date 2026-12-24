@@ -616,7 +616,7 @@
      "anw": "Warum entstehen die Tröpfchen erst hoch oben? Zeile:",
      "loesung": "Dort ist die Luft kühler und kann nicht so viel Wasserdampf halten.",
      "niveau": 2,
-     "z": 1,
+     "z": 2,
      "lin": "",
      "typ": "aufgabe"
     },
@@ -624,7 +624,7 @@
      "anw": "Warum fallen die Tröpfchen nicht sofort aus der Wolke? Zeile:",
      "loesung": "Sie sind so klein, dass sie schweben. Erst größere sind zu schwer.",
      "niveau": 2,
-     "z": 1,
+     "z": 2,
      "lin": "",
      "typ": "aufgabe"
     },
@@ -648,7 +648,7 @@
      "anw": "Stelle selbst eine Frage, die der Text beantwortet. Dein Partnerkind sucht die Zeile.",
      "loesung": "Eigene Frage.",
      "niveau": 3,
-     "z": 1,
+     "z": 2,
      "lin": "",
      "typ": "aufgabe"
     }
@@ -670,7 +670,22 @@
        "Abschnitt",
        "Schlüsselwörter",
        "Unser Satz"
-      ],
+      ]
+     ],
+     "zl": 1,
+     "sp": 3,
+     "kopf": true,
+     "zh": 0,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "anw": "Schreibt nach jedem Abschnitt auf.",
+     "senk": "oben"
+    },
+    {
+     "zellen": [
       [
        "2",
        "[Wasserdampf, Tröpfchen]",
@@ -687,16 +702,15 @@
        "[Das Wasser versickert oder fließt ins Meer.]"
       ]
      ],
-     "zl": 4,
+     "zl": 3,
      "sp": 3,
-     "kopf": true,
+     "kopf": false,
      "zh": 46,
      "align": "links",
      "breiten": "gleich",
      "linien": "alle",
      "farbe": "grau",
      "typ": "tabelle",
-     "anw": "Schreibt nach jedem Abschnitt auf.",
      "senk": "oben"
     },
     {

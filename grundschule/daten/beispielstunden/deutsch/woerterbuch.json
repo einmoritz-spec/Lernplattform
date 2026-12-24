@@ -666,12 +666,13 @@
      "zl": 8,
      "sp": 3,
      "kopf": true,
-     "zh": 10,
+     "zh": 11,
      "align": "links",
      "breiten": "gleich",
      "linien": "alle",
      "farbe": "grau",
-     "typ": "tabelle"
+     "typ": "tabelle",
+     "anw": "Schreibe auf, was du suchst, und die Seitenzahl."
     }
    ]
   },

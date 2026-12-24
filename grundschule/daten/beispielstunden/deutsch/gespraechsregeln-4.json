@@ -569,7 +569,7 @@
    "name": "Beobachtungsbogen Klassenrat",
    "s": {
     "titel": "Beobachtungsbogen Klassenrat",
-    "groesse": 13,
+    "groesse": 14,
     "lin": "4",
     "klasse": "4"
    },
@@ -615,7 +615,7 @@
      "kopf": true,
      "zh": 13,
      "align": "links",
-     "breiten": "gleich",
+     "breiten": "inhalt",
      "linien": "alle",
      "farbe": "grau",
      "typ": "tabelle"
@@ -624,7 +624,7 @@
      "anw": "Nur Protokoll: Unsere Vorschläge",
      "loesung": "Zum Beispiel: Jede Klasse hat einen Tag. Wer schießt, wechselt nach fünf Schüssen.",
      "niveau": 0,
-     "z": 4,
+     "z": 3,
      "lin": "",
      "typ": "aufgabe"
     },

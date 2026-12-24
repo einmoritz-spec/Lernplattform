@@ -621,6 +621,13 @@
    },
    "bs": [
     {
+     "text": "Wiege jedes Ding. Schreibe Zahl und Stück auf.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
      "zellen": [
       [
        "Ding",
@@ -662,7 +669,7 @@
      "zl": 6,
      "sp": 4,
      "kopf": true,
-     "zh": 10,
+     "zh": 13,
      "align": "links",
      "breiten": "gleich",
      "linien": "alle",
@@ -682,16 +689,16 @@
      "anw": "Schreibe einen Satz: Der Apfel wiegt …",
      "loesung": "Beispiel: Der Apfel wiegt 38 Würfel.",
      "niveau": 2,
-     "z": 2,
+     "z": 1,
      "lin": "",
      "typ": "aufgabe"
     },
     {
-     "anw": "Apfel und Schere zusammen: Rechne. Dann prüfe.",
-     "loesung": "Beide Zahlen zusammenzählen, dann beide Dinge in eine Schale legen und wiegen.",
+     "anw": "Wie viele Würfel wiegen Apfel und Schere zusammen? Rechne, dann wiege nach.",
+     "loesung": "Zum Beispiel: 38 + 17 = 55 Würfel",
      "niveau": 3,
-     "z": 2,
-     "lin": "",
+     "z": 3,
+     "lin": "k7",
      "typ": "aufgabe"
     }
    ]

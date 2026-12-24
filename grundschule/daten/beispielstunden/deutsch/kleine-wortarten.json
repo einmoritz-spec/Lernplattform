@@ -513,7 +513,7 @@
     {
      "anw": "Setze ein: den, dem, die, der oder das.",
      "text": "Die Katze springt auf [den] Tisch.\nJetzt sitzt die Katze auf [dem] Tisch.\nPapa stellt die Tasche in [die] Ecke.\nNun steht die Tasche in [der] Ecke.\nDer Hund läuft unter [das] Sofa.\nDort liegt er unter [dem] Sofa.",
-     "speicher": true,
+     "speicher": false,
      "laenge": "gleich",
      "reihe": [
       2,
@@ -536,7 +536,7 @@
      "anw": "Ich lege das Buch auf dem Tisch. Schreibe richtig und erkläre.",
      "loesung": "Ich lege das Buch auf den Tisch. Es kommt an einen neuen Platz. Ich frage Wohin?, darum heißt es den.",
      "niveau": 2,
-     "z": 2,
+     "z": 3,
      "lin": "",
      "typ": "aufgabe"
     },
@@ -562,7 +562,7 @@
      "anw": "Warum heißt es einmal den und einmal dem?",
      "loesung": "Erst kommt er in den Garten (Wohin?). Dann ist er schon drin und bleibt dort (Wo?).",
      "niveau": 3,
-     "z": 1,
+     "z": 2,
      "lin": "",
      "typ": "aufgabe"
     }
@@ -581,7 +581,7 @@
     {
      "src": "bilder/deutsch/bwgs/haus-schnitt.webp",
      "ratio": 1.1,
-     "breite": 50,
+     "breite": 52,
      "align": "mitte",
      "rahmen": false,
      "unter": "Bild: Duden – Basiswissen Grundschule Deutsch",
@@ -591,7 +591,7 @@
      "anw": "Wo ist jemand im Haus? Schreibe drei Sätze mit Wo, zum Beispiel: Der Hund sitzt neben …",
      "loesung": "Zum Beispiel: Der Hund sitzt neben der Frau. Jemand schläft unter dem Dach. Der Mann sitzt in dem Sessel.",
      "niveau": 2,
-     "z": 2,
+     "z": 3,
      "lin": "",
      "typ": "aufgabe"
     },

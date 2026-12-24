@@ -494,7 +494,8 @@
      "breiten": "gleich",
      "linien": "alle",
      "farbe": "grau",
-     "typ": "tabelle"
+     "typ": "tabelle",
+     "anw": "Trage Rufe aus anderen Sprachen ein. Du darfst auch malen."
     },
     {
      "anw": "Welcher Ruf gefällt dir am besten? Schreibe ihn so, wie er klingt.",

@@ -529,12 +529,19 @@
    },
    "bs": [
     {
-     "anw": "Kreise ein.",
-     "loesung": "",
+     "anw": "Was macht das Tier im Winter? Kreise ein.",
+     "loesung": "Igel: Mond. Eichhörnchen: Nuss. Fuchs: Auge.",
      "niveau": 1,
      "z": 0,
      "lin": "",
      "typ": "aufgabe"
+    },
+    {
+     "text": "Mond: schläft · Nuss: ruht · Auge: ist wach",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
      "src": "bilder/schulgarten/fibel/igel.webp",
@@ -548,7 +555,7 @@
     {
      "src": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 360 110' fill='white' stroke='black' stroke-width='3'><circle cx='55' cy='55' r='50' stroke-width='2' stroke='%23999'/><g transform='translate(20 20) scale(.7)' stroke-width='4'><path d='M55 12A38 38 0 1 0 55 88A30 38 0 0 1 55 12Z' fill='%23888'/><path d='M62 30h18l-18 20h18' fill='none' stroke-width='6'/><path d='M82 58h14l-14 16h14' fill='none' stroke-width='5'/></g><circle cx='180' cy='55' r='50' stroke-width='2' stroke='%23999'/><g transform='translate(145 20) scale(.7)' stroke-width='4'><ellipse cx='50' cy='62' rx='26' ry='32' fill='%23c98b4a'/><path d='M20 46C22 22 78 22 80 46Q50 56 20 46Z' fill='%23855a2b'/><path d='M50 26V12' stroke-width='6'/><path d='M36 66q8 8 16 0M58 66q6 6 12 0' fill='none'/></g><circle cx='305' cy='55' r='50' stroke-width='2' stroke='%23999'/><g transform='translate(270 20) scale(.7)' stroke-width='4'><path d='M6 50Q50 8 94 50Q50 92 6 50Z'/><circle cx='50' cy='50' r='19' fill='%23888'/><circle cx='50' cy='50' r='8' fill='black'/></g></svg>",
      "ratio": 0.3056,
-     "breite": 52,
+     "breite": 39,
      "align": "mitte",
      "rahmen": false,
      "unter": "",
@@ -566,7 +573,7 @@
     {
      "src": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 360 110' fill='white' stroke='black' stroke-width='3'><circle cx='55' cy='55' r='50' stroke-width='2' stroke='%23999'/><g transform='translate(20 20) scale(.7)' stroke-width='4'><path d='M55 12A38 38 0 1 0 55 88A30 38 0 0 1 55 12Z' fill='%23888'/><path d='M62 30h18l-18 20h18' fill='none' stroke-width='6'/><path d='M82 58h14l-14 16h14' fill='none' stroke-width='5'/></g><circle cx='180' cy='55' r='50' stroke-width='2' stroke='%23999'/><g transform='translate(145 20) scale(.7)' stroke-width='4'><ellipse cx='50' cy='62' rx='26' ry='32' fill='%23c98b4a'/><path d='M20 46C22 22 78 22 80 46Q50 56 20 46Z' fill='%23855a2b'/><path d='M50 26V12' stroke-width='6'/><path d='M36 66q8 8 16 0M58 66q6 6 12 0' fill='none'/></g><circle cx='305' cy='55' r='50' stroke-width='2' stroke='%23999'/><g transform='translate(270 20) scale(.7)' stroke-width='4'><path d='M6 50Q50 8 94 50Q50 92 6 50Z'/><circle cx='50' cy='50' r='19' fill='%23888'/><circle cx='50' cy='50' r='8' fill='black'/></g></svg>",
      "ratio": 0.3056,
-     "breite": 52,
+     "breite": 39,
      "align": "mitte",
      "rahmen": false,
      "unter": "",
@@ -584,14 +591,14 @@
     {
      "src": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 360 110' fill='white' stroke='black' stroke-width='3'><circle cx='55' cy='55' r='50' stroke-width='2' stroke='%23999'/><g transform='translate(20 20) scale(.7)' stroke-width='4'><path d='M55 12A38 38 0 1 0 55 88A30 38 0 0 1 55 12Z' fill='%23888'/><path d='M62 30h18l-18 20h18' fill='none' stroke-width='6'/><path d='M82 58h14l-14 16h14' fill='none' stroke-width='5'/></g><circle cx='180' cy='55' r='50' stroke-width='2' stroke='%23999'/><g transform='translate(145 20) scale(.7)' stroke-width='4'><ellipse cx='50' cy='62' rx='26' ry='32' fill='%23c98b4a'/><path d='M20 46C22 22 78 22 80 46Q50 56 20 46Z' fill='%23855a2b'/><path d='M50 26V12' stroke-width='6'/><path d='M36 66q8 8 16 0M58 66q6 6 12 0' fill='none'/></g><circle cx='305' cy='55' r='50' stroke-width='2' stroke='%23999'/><g transform='translate(270 20) scale(.7)' stroke-width='4'><path d='M6 50Q50 8 94 50Q50 92 6 50Z'/><circle cx='50' cy='50' r='19' fill='%23888'/><circle cx='50' cy='50' r='8' fill='black'/></g></svg>",
      "ratio": 0.3056,
-     "breite": 52,
+     "breite": 39,
      "align": "mitte",
      "rahmen": false,
      "unter": "",
      "typ": "bild"
     },
     {
-     "anw": "Male.",
+     "anw": "Male: Wo ist der Igel im Winter?",
      "loesung": "",
      "niveau": 2,
      "z": 0,

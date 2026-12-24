@@ -577,7 +577,7 @@
    "name": "Posten und Laufkarte",
    "s": {
     "titel": "Unser Orientierungslauf",
-    "groesse": 13,
+    "groesse": 14,
     "lin": "4",
     "klasse": "4"
    },
@@ -607,7 +607,7 @@
      "zl": 3,
      "sp": 2,
      "kopf": false,
-     "zh": 18,
+     "zh": 15,
      "align": "links",
      "breiten": "gleich",
      "linien": "alle",
@@ -619,7 +619,7 @@
      "typ": "abstand"
     },
     {
-     "text": "**Testlauf:** Die andere Gruppe hat den Posten gefunden:  ☐ sofort   ☐ nach Suchen   ☐ nicht\nWoran lag es?  ☐ Karte ungenau   ☐ Karte falsch gelesen\nSo verbessern wir unsere Beschreibung:",
+     "text": "**Testlauf:** Die andere Gruppe hat den Posten gefunden:\n☐ sofort   ☐ nach Suchen   ☐ nicht\nWoran lag es?  ☐ Karte ungenau   ☐ Karte falsch gelesen\nSo verbessern wir unsere Beschreibung:",
      "align": "links",
      "gr": "normal",
      "zeilenNr": false,
@@ -703,7 +703,7 @@
      "zl": 6,
      "sp": 7,
      "kopf": true,
-     "zh": 11,
+     "zh": 10,
      "align": "links",
      "breiten": "gleich",
      "linien": "alle",

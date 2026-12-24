@@ -654,7 +654,14 @@
    },
    "bs": [
     {
-     "z": 24,
+     "text": "**Schreibt groß** für ein Kind aus Klasse 1. In jede Zeile kommt nur ein kurzer Satz.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "z": 22,
      "lin": "4",
      "modus": "leer",
      "text": "",

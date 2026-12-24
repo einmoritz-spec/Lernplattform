@@ -238,7 +238,7 @@
      3,
      4
     ],
-    "lehrer": "Sammelt an der Tafel: „Was kann die Sonne? Was kann der Wind? Was kann das Wasser?“ Setzt Kreuze ins Tafelbild.\nStellt die drei Eckenschilder auf und liest fünf Draußen-Sätze vor: „Wer hat hier etwas getan? Geh in die Ecke.“\nFragt in jeder Runde ein Kind: „Woran merkst du das?“\nSetzt alle wieder: „Male in das große Feld, wo du Sonne, Wind oder Wasser draußen am Werk gesehen hast.“",
+    "lehrer": "Sammelt an der Tafel: „Was kann die Sonne? Was kann der Wind? Was kann das Wasser?“ Setzt Kreuze ins Tafelbild.\nStellt die drei Eckenschilder auf und liest fünf Draußen-Sätze vor: „Wer hat hier etwas getan? Geh in die Ecke.“\nFragt in jeder Runde ein Kind: „Woran merkst du das?“\nSetzt alle wieder: „Male in das Feld unten, wo du Sonne, Wind oder Wasser draußen am Werk gesehen hast.“",
     "kinder": "Nennen ihre Beobachtungen: „Die Sonne macht warm“, „Der Wind schiebt den Ball“.\nGehen bei jedem Satz in eine Ecke und erklären mit einem Wort oder einem Satz.\nMalen im Feld unten auf dem Blatt ein eigenes Beispiel.",
     "medien": [
      {
@@ -526,14 +526,59 @@
    },
    "bs": [
     {
-     "src": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1000 1250' width='1000' height='1250' fill='none' stroke='%23222' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cg%3E%3Cpath d='M10 10H990'/%3E%3Cpath d='M10 180H990'/%3E%3Cpath d='M10 370H990'/%3E%3Cpath d='M10 560H990'/%3E%3Cpath d='M10 750H990'/%3E%3Cpath d='M10 10V750'/%3E%3Cpath d='M250 10V750'/%3E%3Cpath d='M500 10V750'/%3E%3Cpath d='M750 10V750'/%3E%3Cpath d='M990 10V750'/%3E%3Cpath d='M420 95a45 45 0 1 1-20-37'/%3E%3Cpath d='M383 43l22 14-20 18'/%3E%3Crect x='630' y='67' width='50' height='56'/%3E%3Cpath d='M560 95H620M600 77L620 95L600 113'/%3E%3Cpath d='M861 95V35a14 14 0 0 1 28 0V95a28 28 0 1 1-28 0Z'/%3E%3Ccircle cx='875' cy='118' r='15' fill='%23c0392b'/%3E%3Cpath d='M875 110V55' stroke='%23c0392b' stroke-width='9'/%3E%3Ccircle cx='130' cy='275' r='38' fill='%23f4d03f'/%3E%3Cpath d='M130 227L130 207'/%3E%3Cpath d='M130 323L130 343'/%3E%3Cpath d='M178 275L198 275'/%3E%3Cpath d='M82 275L62 275'/%3E%3Cpath d='M164 309L178 323'/%3E%3Cpath d='M96 309L82 323'/%3E%3Cpath d='M164 241L178 227'/%3E%3Cpath d='M96 241L82 227'/%3E%3Cpath d='M50 440H150c35 0 35-45 0-35M50 470H175c35 0 35 45 0 35M50 500H125'/%3E%3Cpath d='M130 595C105 635 85 660 85 680a45 40 0 0 0 90 0C175 660 155 635 130 595Z' fill='%23aed6f1'/%3E%3Ccircle cx='375' cy='275' r='42' stroke='%23999'/%3E%3Ccircle cx='625' cy='275' r='42' stroke='%23999'/%3E%3Ccircle cx='875' cy='275' r='42' stroke='%23999'/%3E%3Ccircle cx='375' cy='465' r='42' stroke='%23999'/%3E%3Ccircle cx='625' cy='465' r='42' stroke='%23999'/%3E%3Ccircle cx='875' cy='465' r='42' stroke='%23999'/%3E%3Ccircle cx='375' cy='655' r='42' stroke='%23999'/%3E%3Ccircle cx='625' cy='655' r='42' stroke='%23999'/%3E%3Ccircle cx='875' cy='655' r='42' stroke='%23999'/%3E%3Crect x='10' y='800' width='980' height='440' rx='30' stroke-dasharray='14 12'/%3E%3Ccircle cx='80' cy='870' r='30'/%3E%3Cpath d='M62 868q18-24 36 0q-18 24-36 0'/%3E%3Ccircle cx='80' cy='868' r='6' fill='%23222'/%3E%3C/g%3E%3C/svg%3E",
-     "ratio": 1.25,
+     "anw": "Male die Kreise aus.",
+     "loesung": "",
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "",
+       "dreht",
+       "schiebt",
+       "wärmt"
+      ]
+     ],
+     "zl": 1,
+     "sp": 4,
+     "kopf": true,
+     "zh": 0,
+     "align": "mitte",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "gelb",
+     "typ": "tabelle"
+    },
+    {
+     "src": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1000 760' width='1000' height='760' fill='none' stroke='%23222' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cg%3E%3Cpath d='M10 10H990'/%3E%3Cpath d='M10 180H990'/%3E%3Cpath d='M10 370H990'/%3E%3Cpath d='M10 560H990'/%3E%3Cpath d='M10 750H990'/%3E%3Cpath d='M10 10V750'/%3E%3Cpath d='M250 10V750'/%3E%3Cpath d='M500 10V750'/%3E%3Cpath d='M750 10V750'/%3E%3Cpath d='M990 10V750'/%3E%3Cpath d='M420 95a45 45 0 1 1-20-37'/%3E%3Cpath d='M383 43l22 14-20 18'/%3E%3Crect x='630' y='67' width='50' height='56'/%3E%3Cpath d='M560 95H620M600 77L620 95L600 113'/%3E%3Cpath d='M861 95V35a14 14 0 0 1 28 0V95a28 28 0 1 1-28 0Z'/%3E%3Ccircle cx='875' cy='118' r='15' fill='%23c0392b'/%3E%3Cpath d='M875 110V55' stroke='%23c0392b' stroke-width='9'/%3E%3Ccircle cx='130' cy='275' r='38' fill='%23f4d03f'/%3E%3Cpath d='M130 227L130 207'/%3E%3Cpath d='M130 323L130 343'/%3E%3Cpath d='M178 275L198 275'/%3E%3Cpath d='M82 275L62 275'/%3E%3Cpath d='M164 309L178 323'/%3E%3Cpath d='M96 309L82 323'/%3E%3Cpath d='M164 241L178 227'/%3E%3Cpath d='M96 241L82 227'/%3E%3Cpath d='M50 440H150c35 0 35-45 0-35M50 470H175c35 0 35 45 0 35M50 500H125'/%3E%3Cpath d='M130 595C105 635 85 660 85 680a45 40 0 0 0 90 0C175 660 155 635 130 595Z' fill='%23aed6f1'/%3E%3Ccircle cx='375' cy='275' r='42' stroke='%23999'/%3E%3Ccircle cx='625' cy='275' r='42' stroke='%23999'/%3E%3Ccircle cx='875' cy='275' r='42' stroke='%23999'/%3E%3Ccircle cx='375' cy='465' r='42' stroke='%23999'/%3E%3Ccircle cx='625' cy='465' r='42' stroke='%23999'/%3E%3Ccircle cx='875' cy='465' r='42' stroke='%23999'/%3E%3Ccircle cx='375' cy='655' r='42' stroke='%23999'/%3E%3Ccircle cx='625' cy='655' r='42' stroke='%23999'/%3E%3Ccircle cx='875' cy='655' r='42' stroke='%23999'/%3E%3C/g%3E%3C/svg%3E",
+     "ratio": 0.76,
      "breite": 100,
      "align": "mitte",
      "rahmen": false,
      "unter": "",
-     "anw": "",
      "typ": "bild"
+    },
+    {
+     "anw": "Male: Wer tut draußen etwas?",
+     "loesung": "",
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "",
+     "n": 1,
+     "h": 40,
+     "rahmen": "strich",
+     "grund": "",
+     "titel": "",
+     "z": 0,
+     "lin": "",
+     "typ": "zeichnen"
     }
    ]
   }

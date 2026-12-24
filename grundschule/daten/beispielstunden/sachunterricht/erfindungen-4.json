@@ -625,7 +625,7 @@
    },
    "bs": [
     {
-     "text": "**1. Unser Ärger.** Kreuzt einen an.",
+     "text": "**Unser Ärger.** Kreuzt einen an.",
      "align": "links",
      "gr": "normal",
      "zeilenNr": false,
@@ -665,7 +665,7 @@
      "typ": "tabelle"
     },
     {
-     "text": "**2. So sieht unser Helfer aus.** Oben der ganze Helfer, unten das wichtigste Teil groß.",
+     "text": "**So sieht unser Helfer aus.** Oben der ganze Helfer, unten das wichtigste Teil groß.",
      "align": "links",
      "gr": "normal",
      "zeilenNr": false,
@@ -683,7 +683,7 @@
      "zl": 2,
      "sp": 1,
      "kopf": false,
-     "zh": 40,
+     "zh": 48,
      "align": "links",
      "breiten": "gleich",
      "linien": "alle",
@@ -691,7 +691,7 @@
      "typ": "tabelle"
     },
     {
-     "text": "**3. Das holen wir.**",
+     "text": "**Das holen wir.**",
      "align": "links",
      "gr": "normal",
      "zeilenNr": false,
@@ -724,7 +724,7 @@
      "typ": "umbruch"
     },
     {
-     "text": "**4. Der Test.** Lest eure Prüfkarte.",
+     "text": "**Der Test.** Lest eure Prüfkarte.",
      "align": "links",
      "gr": "normal",
      "zeilenNr": false,
@@ -738,11 +738,11 @@
       ],
       [
        "Test 1",
-       "☐ ja     ☐ nein"
+       "☐ ja   ·   ☐ nein"
       ],
       [
        "Test 2",
-       "☐ ja     ☐ nein"
+       "☐ ja   ·   ☐ nein"
       ]
      ],
      "zl": 3,
@@ -795,7 +795,7 @@
      "zl": 3,
      "sp": 2,
      "kopf": false,
-     "zh": 12,
+     "zh": 15,
      "align": "links",
      "breiten": "inhalt",
      "linien": "alle",

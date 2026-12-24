@@ -555,7 +555,7 @@
    "s": {
     "titel": "Unser Testprotokoll",
     "groesse": 15,
-    "lin": "4",
+    "lin": "3",
     "klasse": "3"
    },
    "bs": [
@@ -626,7 +626,7 @@
      "anw": "Am meisten half …, weil das Testkind dann …",
      "loesung": "Zum Beispiel: Am meisten half das große Datum, weil das Testkind dann wusste, wann der Tausch ist.",
      "niveau": 1,
-     "z": 3,
+     "z": 2,
      "lin": "",
      "typ": "aufgabe"
     },
@@ -634,7 +634,7 @@
      "anw": "Schreibe eine Regel, die für jeden Aushang gilt.",
      "loesung": "Zum Beispiel: Das Wichtigste steht groß in einer eigenen Zeile.",
      "niveau": 3,
-     "z": 3,
+     "z": 2,
      "lin": "",
      "typ": "aufgabe"
     }

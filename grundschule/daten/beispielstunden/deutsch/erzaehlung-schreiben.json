@@ -707,7 +707,7 @@
    "name": "Meine Geschichte",
    "s": {
     "titel": "Meine Geschichte",
-    "groesse": 13,
+    "groesse": 14,
     "lin": "4",
     "klasse": "4"
    },
@@ -734,14 +734,14 @@
      "typ": "text"
     },
     {
-     "z": 18,
+     "z": 16,
      "lin": "4",
      "modus": "leer",
      "text": "",
      "typ": "linien"
     },
     {
-     "z": 28,
+     "z": 26,
      "lin": "4",
      "modus": "leer",
      "text": "",
@@ -803,7 +803,7 @@
      "zl": 6,
      "sp": 3,
      "kopf": true,
-     "zh": 9,
+     "zh": 11,
      "align": "links",
      "breiten": "inhalt",
      "linien": "alle",

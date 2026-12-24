@@ -575,7 +575,7 @@
    "s": {
     "titel": "Prüfbogen A: Wörter, Sätze, Zeilen",
     "groesse": 15,
-    "lin": "4",
+    "lin": "3",
     "klasse": "3"
    },
    "bs": [
@@ -642,7 +642,7 @@
    "s": {
     "titel": "Prüfbogen B: Wiederholung, Bilder, Aufgaben",
     "groesse": 14,
-    "lin": "4",
+    "lin": "3",
     "klasse": "3"
    },
    "bs": [
@@ -730,7 +730,7 @@
      "anw": "Stolperstellen auf Bogen A und B zusammen: ………… Unsere Kiste und ein Grund:",
      "loesung": "Beispiel: 1 Stolperstelle. Schon allein, weil die Sätze kurz sind und „Nein, kein Ball“ wiederkommt.",
      "niveau": 0,
-     "z": 3,
+     "z": 2,
      "lin": "",
      "typ": "aufgabe"
     },
@@ -749,7 +749,7 @@
    "s": {
     "titel": "Zwei Texte über Bo",
     "groesse": 15,
-    "lin": "4",
+    "lin": "3",
     "klasse": "3"
    },
    "bs": [

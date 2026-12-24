@@ -733,7 +733,20 @@
        "Das legen wir",
        "Das sagen wir",
        "Fachwort"
-      ],
+      ]
+     ],
+     "zl": 1,
+     "sp": 4,
+     "kopf": true,
+     "zh": 0,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "zellen": [
       [
        "1",
        "",
@@ -765,10 +778,10 @@
        ""
       ]
      ],
-     "zl": 6,
+     "zl": 5,
      "sp": 4,
-     "kopf": true,
-     "zh": 26,
+     "kopf": false,
+     "zh": 28,
      "align": "links",
      "breiten": "gleich",
      "linien": "alle",
@@ -796,7 +809,7 @@
      "zl": 1,
      "sp": 5,
      "kopf": false,
-     "zh": 34,
+     "zh": 38,
      "align": "links",
      "breiten": "gleich",
      "linien": "alle",

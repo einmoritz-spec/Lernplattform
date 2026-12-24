@@ -576,7 +576,7 @@
      "zl": 4,
      "sp": 3,
      "kopf": true,
-     "zh": 11,
+     "zh": 15,
      "align": "links",
      "breiten": "inhalt",
      "linien": "alle",
@@ -594,7 +594,7 @@
     {
      "src": "data:image/svg+xml;charset=utf-8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 402 182' width='402' height='182'><path stroke='%23aaa' d='M1 1v180M21 1v180M41 1v180M61 1v180M81 1v180M101 1v180M121 1v180M141 1v180M161 1v180M181 1v180M201 1v180M221 1v180M241 1v180M261 1v180M281 1v180M301 1v180M321 1v180M341 1v180M361 1v180M381 1v180M401 1v180M1 1h400M1 21h400M1 41h400M1 61h400M1 81h400M1 101h400M1 121h400M1 141h400M1 161h400M1 181h400'/></svg>",
      "ratio": 0.453,
-     "breite": 72,
+     "breite": 68,
      "align": "mitte",
      "rahmen": false,
      "unter": "",
@@ -610,7 +610,7 @@
     {
      "src": "data:image/svg+xml;charset=utf-8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 402 182' width='402' height='182'><path stroke='%23aaa' d='M1 1v180M21 1v180M41 1v180M61 1v180M81 1v180M101 1v180M121 1v180M141 1v180M161 1v180M181 1v180M201 1v180M221 1v180M241 1v180M261 1v180M281 1v180M301 1v180M321 1v180M341 1v180M361 1v180M381 1v180M401 1v180M1 1h400M1 21h400M1 41h400M1 61h400M1 81h400M1 101h400M1 121h400M1 141h400M1 161h400M1 181h400'/></svg>",
      "ratio": 0.453,
-     "breite": 72,
+     "breite": 68,
      "align": "mitte",
      "rahmen": false,
      "unter": "",

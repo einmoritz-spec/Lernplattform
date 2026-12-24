@@ -598,17 +598,17 @@
     {
      "src": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 180' width='400' height='180' fill='none' stroke='black' stroke-width='2.5' stroke-linecap='round'><ellipse cx='200' cy='100' rx='190' ry='70'/><ellipse cx='60' cy='90' rx='18' ry='10'/><circle cx='77' cy='77' r='7'/><path d='M83 75 l9 2 l-9 3'/><ellipse cx='120' cy='120' rx='18' ry='10'/><circle cx='137' cy='107' r='7'/><path d='M143 105 l9 2 l-9 3'/><ellipse cx='130' cy='70' rx='18' ry='10'/><circle cx='147' cy='57' r='7'/><path d='M153 55 l9 2 l-9 3'/><ellipse cx='190' cy='100' rx='18' ry='10'/><circle cx='207' cy='87' r='7'/><path d='M213 85 l9 2 l-9 3'/><ellipse cx='230' cy='135' rx='18' ry='10'/><circle cx='247' cy='122' r='7'/><path d='M253 120 l9 2 l-9 3'/><path d='M282 140 q4 -40 0 -80'/><ellipse cx='282' cy='56' rx='4' ry='12' fill='black'/><path d='M296 140 q4 -40 0 -80'/><ellipse cx='296' cy='56' rx='4' ry='12' fill='black'/><path d='M310 140 q4 -40 0 -80'/><ellipse cx='310' cy='56' rx='4' ry='12' fill='black'/><path d='M324 140 q4 -40 0 -80'/><ellipse cx='324' cy='56' rx='4' ry='12' fill='black'/><path d='M338 140 q4 -40 0 -80'/><ellipse cx='338' cy='56' rx='4' ry='12' fill='black'/><path d='M352 140 q4 -40 0 -80'/><ellipse cx='352' cy='56' rx='4' ry='12' fill='black'/><path d='M270 140 q50 20 95 -10'/></svg>",
      "ratio": 0.45,
-     "breite": 70,
+     "breite": 48,
      "align": "mitte",
      "rahmen": false,
      "unter": "",
      "typ": "bild"
     },
     {
-     "anw": "Eine Frage zum Rechnen:",
+     "anw": "Schreibe eine Frage zum Rechnen:",
      "loesung": "Wie viele Enten sind im Schilf?",
      "niveau": 1,
-     "z": 1,
+     "z": 2,
      "lin": "",
      "typ": "aufgabe"
     },
@@ -616,7 +616,7 @@
      "anw": "Eine Frage zum Nachsehen:",
      "loesung": "Wie viele Kolben hat das Schilf?",
      "niveau": 1,
-     "z": 1,
+     "z": 2,
      "lin": "",
      "typ": "aufgabe"
     },
@@ -624,7 +624,7 @@
      "anw": "Eine Frage, die keiner weiß:",
      "loesung": "Wie alt ist die kleinste Ente?",
      "niveau": 2,
-     "z": 1,
+     "z": 2,
      "lin": "",
      "typ": "aufgabe"
     },

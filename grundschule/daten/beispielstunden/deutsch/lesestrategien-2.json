@@ -544,7 +544,7 @@
    "s": {
     "titel": "Tiertexte kurz (zum Zerschneiden)",
     "groesse": 15,
-    "lin": "4",
+    "lin": "3",
     "klasse": "3"
    },
    "bs": [
@@ -623,14 +623,14 @@
    "s": {
     "titel": "Tiertexte lang (zum Zerschneiden)",
     "groesse": 14,
-    "lin": "4",
+    "lin": "3",
     "klasse": "3"
    },
    "bs": [
     {
      "src": "bilder/schulgarten/fibel/igel.webp",
      "ratio": 0.627,
-     "breite": 22,
+     "breite": 16,
      "align": "mitte",
      "rahmen": false,
      "unter": "",
@@ -654,7 +654,7 @@
     {
      "src": "bilder/sachunterricht/wald/eichhoernchen.webp",
      "ratio": 0.941,
-     "breite": 18,
+     "breite": 14,
      "align": "mitte",
      "rahmen": false,
      "unter": "",
@@ -681,7 +681,7 @@
     {
      "src": "bilder/schulgarten/fibel/grasfrosch.webp",
      "ratio": 0.728,
-     "breite": 20,
+     "breite": 15,
      "align": "mitte",
      "rahmen": false,
      "unter": "",
@@ -705,7 +705,7 @@
     {
      "src": "bilder/sachunterricht/wald/rotfuchs.webp",
      "ratio": 0.639,
-     "breite": 24,
+     "breite": 18,
      "align": "mitte",
      "rahmen": false,
      "unter": "",

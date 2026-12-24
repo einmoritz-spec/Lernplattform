@@ -488,9 +488,9 @@
      "nummern": true,
      "zeigeNiveau": true,
      "zeilen": 2,
-     "titel": "Die Ausrede",
+     "titel": "",
      "eigenText": "Am Montag legt Lena einen Zettel auf Pauls Tisch. „Am Samstag werde ich zehn. Komm um drei!“ Paul liest den Zettel zweimal. Er freut sich. Dann denkt er an die anderen. Jonas hat Lena im letzten Jahr ein großes Spiel geschenkt. Mira will ihr Kopfhörer kaufen.\n\nZu Hause fragt Paul seine Mutter nach Geld. Sie schaut lange in ihre Geldbörse. „Diese Woche geht es nicht“, sagt sie leise. „Erst am Monatsende wieder.“ Paul nickt. Er fragt nicht noch einmal.\n\nAm Mittwoch steht Lena neben ihm am Zaun. „Du kommst doch am Samstag?“, fragt sie. Paul schaut auf seine Schuhe. „Geht nicht“, sagt er. „Wir fahren zu meiner Oma.“ Lena wird still. „Schade“, sagt sie. „Ich hätte dich gern dabeigehabt.“ Dann geht sie weg.\n\nAm Abend liegt Paul wach. Seine Oma wohnt nur zwei Häuser weiter.",
-     "eigenFragen": "★ Was sagt Paul am Mittwoch zu Lena? = Er sagt, dass er nicht kommen kann, weil sie zur Oma fahren.\n★★ Warum sagt Paul nicht die Wahrheit? Schreibe auch eine Zeilennummer dazu. = Er hat kein Geld für ein Geschenk und schämt sich (zum Beispiel Zeile 6: Die Mutter sagt, dass es diese Woche nicht geht).\n★★★ Woran merkst du, dass Paul seine Ausrede nicht egal ist? = Er liegt am Abend wach und denkt daran. (Dass die Oma nah wohnt, zeigt: Die Ausrede stimmt nicht.)",
+     "eigenFragen": "★ Was sagt Paul am Mittwoch zu Lena? = Er sagt, dass er nicht kommen kann, weil sie zur Oma fahren.\n★★ Warum sagt Paul nicht die Wahrheit? Schreibe auch eine Zeilennummer dazu. = Er hat kein Geld für ein Geschenk und schämt sich (Zeile 6).\n★★★ Woran merkst du, dass Paul seine Ausrede nicht egal ist? = Er liegt am Abend wach und denkt daran. (Dass die Oma nah wohnt, zeigt: Die Ausrede stimmt nicht.)",
      "typ": "lesetext"
     }
    ]
@@ -509,7 +509,7 @@
      "anw": "Hättest du das auch gemacht? Antworte mit „weil“.",
      "loesung": "Zum Beispiel: Ich hätte Lena die Wahrheit gesagt, weil Freunde das verstehen.",
      "niveau": 0,
-     "z": 2,
+     "z": 3,
      "lin": "",
      "typ": "aufgabe"
     },
@@ -517,7 +517,7 @@
      "anw": "Schreibe als Paul am Abend in dein Tagebuch. Beginne mit „Heute habe ich …“",
      "loesung": "Heute habe ich Lena angelogen. Ich habe gesagt, dass wir zur Oma fahren. Dabei habe ich nur kein Geld für ein Geschenk. Ich schäme mich.",
      "niveau": 1,
-     "z": 4,
+     "z": 6,
      "lin": "",
      "typ": "aufgabe"
     },
@@ -525,7 +525,7 @@
      "anw": "Könnte das wirklich passieren? Nenne zwei Stellen, die dafür sprechen.",
      "loesung": "Zum Beispiel: eine Einladung zum Geburtstag und die Mutter, die gerade kein Geld hat.",
      "niveau": 2,
-     "z": 2,
+     "z": 3,
      "lin": "",
      "typ": "aufgabe"
     },
@@ -533,7 +533,7 @@
      "anw": "Schreibe, was Lena denkt, als Paul absagt. Achte darauf, was sie weiß und was nicht.",
      "loesung": "Zum Beispiel: Vielleicht will er nicht mit mir feiern. Lena weiß nichts von dem fehlenden Geld.",
      "niveau": 3,
-     "z": 2,
+     "z": 4,
      "lin": "",
      "typ": "aufgabe"
     }

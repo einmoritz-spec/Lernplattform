@@ -516,7 +516,7 @@
    },
    "bs": [
     {
-     "anw": "Rechne erst die leichtere Aufgabe. Springe am Rechenstrich.",
+     "anw": "Rechne erst leichter. Springe am Rechenstrich.",
      "modus": "leer",
      "op": "+",
      "bis": "100",
@@ -541,7 +541,7 @@
      ]
     },
     {
-     "anw": "Noch weiter. Springe erst zu weit und dann zurück.",
+     "anw": "Springe erst zu weit und dann zurück.",
      "modus": "leer",
      "op": "+",
      "bis": "100",
@@ -560,7 +560,7 @@
      ]
     },
     {
-     "anw": "Jetzt minus. Springe zu weit zurück. Wie kommst du zum Ergebnis?",
+     "anw": "Jetzt minus. Springe zu weit zurück. Was dann?",
      "modus": "leer",
      "op": "−",
      "bis": "100",
@@ -579,8 +579,8 @@
      ]
     },
     {
-     "anw": "Warum musst du bei 38 + 19 am Ende 1 wegnehmen?",
-     "loesung": "Ich bin 20 gesprungen, es sollten aber nur 19 sein.",
+     "anw": "Warum nimmst du bei 38 + 19 am Ende 1 weg? Ergänze: Ich bin … gesprungen, nicht …",
+     "loesung": "20, nicht 19",
      "niveau": 0,
      "z": 1,
      "lin": "",

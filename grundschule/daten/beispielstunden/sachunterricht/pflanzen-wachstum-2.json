@@ -529,9 +529,9 @@
    },
    "bs": [
     {
-     "text": "Male in jeden Becher, was darin ist. Kreuze an.",
+     "text": "Male oder klebe in die Becher.\nDenkblase: Was glaubst du? Kreuze an.\nAuge: Was siehst du? Kreuze an.",
      "align": "links",
-     "gr": "gross",
+     "gr": "normal",
      "zeilenNr": false,
      "typ": "text"
     },
@@ -545,7 +545,7 @@
      "typ": "bild"
     },
     {
-     "text": "✂ Zum Aufkleben in deine Becher:",
+     "text": "✂ Diese Bilder kannst du aufkleben:",
      "align": "links",
      "gr": "normal",
      "zeilenNr": false,

@@ -568,6 +568,13 @@
      "typ": "text"
     },
     {
+     "text": "**Leim:** klebrige Masse · **gluh:** glühend · **quinquilieren:** singen, trillern",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
      "titel": "Merke",
      "text": "Ein **Vers** ist eine Zeile. Eine **Strophe** ist ein Abschnitt aus mehreren Versen.",
      "stil": "merk",
@@ -592,9 +599,9 @@
     },
     {
      "anw": "Wie ist die Stimmung? Schreibe eine Stelle auf, die es zeigt.",
-     "loesung": "Erst gefährlich und gespannt: „Die Krallen scharf“. Dann fröhlich: „lustig pfeifen“.",
+     "loesung": "Zum Beispiel fröhlich: „lustig pfeifen“.",
      "niveau": 2,
-     "z": 2,
+     "z": 1,
      "lin": "",
      "typ": "aufgabe"
     }
@@ -621,6 +628,13 @@
      "text": "Frühling lässt sein blaues Band\nWieder flattern durch die Lüfte;\nSüße, wohlbekannte Düfte\nStreifen ahnungsvoll das Land.\nVeilchen träumen schon,\nWollen balde kommen.\n– Horch, von fern ein leiser Harfenton!\nFrühling, ja du bist’s!\nDich hab ich vernommen!\n\nEduard Mörike (1804–1875)",
      "align": "links",
      "gr": "riesig",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "text": "**ahnungsvoll:** als ob sie schon etwas wissen · **balde:** bald · **vernommen:** gehört",
+     "align": "links",
+     "gr": "normal",
      "zeilenNr": false,
      "typ": "text"
     },

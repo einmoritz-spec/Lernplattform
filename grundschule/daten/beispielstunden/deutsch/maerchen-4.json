@@ -592,7 +592,7 @@
     "titel": "Meine Richtigstellung",
     "klasse": "4",
     "lin": "4",
-    "groesse": 13
+    "groesse": 14
    },
    "bs": [
     {
@@ -633,7 +633,7 @@
      "anw": "Schreibe „So war es wirklich: …“ aus der Sicht deiner Figur. Nenne mindestens eine Stelle (Nummer) und sage am Ende, was du gerecht oder ungerecht findest. Prüfe dann: Ich-Sicht, Stelle, „weil“.",
      "loesung": "",
      "niveau": 1,
-     "z": 8,
+     "z": 7,
      "lin": "4",
      "typ": "aufgabe"
     },

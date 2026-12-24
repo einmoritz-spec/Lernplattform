@@ -498,7 +498,7 @@
    "s": {
     "titel": "Wo wohnt welches s?",
     "groesse": 15,
-    "lin": "4",
+    "lin": "3",
     "klasse": "3"
    },
    "bs": [
@@ -552,7 +552,7 @@
      "anw": "Was fällt dir auf? Schreibe zu jeder Spalte, welches s steht.",
      "loesung": "Nach kurzem Selbstlaut steht ss. Nach langem Selbstlaut oder Zwielaut steht ß, wenn es zischt, und s, wenn es summt.",
      "niveau": 2,
-     "z": 4,
+     "z": 3,
      "lin": "",
      "typ": "aufgabe"
     },
@@ -560,7 +560,7 @@
      "anw": "Finde zu jeder Spalte ein eigenes Wort und schreibe es auf.",
      "loesung": "Zum Beispiel: Messer, Fuß, Hase.",
      "niveau": 3,
-     "z": 4,
+     "z": 2,
      "lin": "",
      "typ": "aufgabe"
     }
@@ -572,7 +572,7 @@
    "s": {
     "titel": "Garten-Sätze",
     "groesse": 15,
-    "lin": "4",
+    "lin": "3",
     "klasse": "3"
    },
    "bs": [

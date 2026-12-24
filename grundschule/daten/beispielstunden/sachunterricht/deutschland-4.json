@@ -497,7 +497,7 @@
     {
      "src": "data:image/svg+xml;utf8,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 250\" fill=\"none\" stroke=\"%23222\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"%3E%3Cg transform=\"translate%280 0%29\"%3E%3Crect x=\"4\" y=\"4\" width=\"192\" height=\"242\" rx=\"8\" fill=\"%23fff\"/%3E%3Ccircle cx=\"55\" cy=\"105\" r=\"8\"/%3E%3Cpath d=\"M55 113v28M55 141l-10 22M55 141l10 22\"/%3E%3Cpath d=\"M55 122l-14 -14M55 122l14 -14\"/%3E%3Ccircle cx=\"145\" cy=\"105\" r=\"8\"/%3E%3Cpath d=\"M145 113v28M145 141l-10 22M145 141l10 22\"/%3E%3Cpath d=\"M145 122l-14 -14M145 122l14 -14\"/%3E%3Cpath d=\"M41 91V55M159 91V55\"/%3E%3Crect x=\"13\" y=\"55\" width=\"28\" height=\"9\" fill=\"%23222\"/%3E%3Crect x=\"13\" y=\"64\" width=\"28\" height=\"9\" fill=\"%23c22\"/%3E%3Crect x=\"13\" y=\"73\" width=\"28\" height=\"9\" fill=\"%23e8b400\"/%3E%3Crect x=\"159\" y=\"55\" width=\"28\" height=\"9\" fill=\"%23222\"/%3E%3Crect x=\"159\" y=\"64\" width=\"28\" height=\"9\" fill=\"%23c22\"/%3E%3Crect x=\"159\" y=\"73\" width=\"28\" height=\"9\" fill=\"%23e8b400\"/%3E%3Cpath d=\"M100 22v18M100 52v18M76 46h18M106 46h18M84 30l10 10M106 52l10 10M116 30l-10 10M94 52 84 62M15 180h170\"/%3E%3Crect x=\"80\" y=\"200\" width=\"40\" height=\"38\"/%3E%3C/g%3E%3Cg transform=\"translate%28200 0%29\"%3E%3Crect x=\"4\" y=\"4\" width=\"192\" height=\"242\" rx=\"8\" fill=\"%23fff\"/%3E%3Cpath d=\"M80 60h40v130H80zM80 92h40M80 125h40M80 158h40M100 60v32M90 92v33M110 125v33M100 158v32\"/%3E%3Ccircle cx=\"40\" cy=\"115\" r=\"8\"/%3E%3Cpath d=\"M40 123v28M40 151l-10 22M40 151l10 22\"/%3E%3Cpath d=\"M40 132l-14 -14M40 132l14 -14\"/%3E%3Ccircle cx=\"160\" cy=\"115\" r=\"8\"/%3E%3Cpath d=\"M160 123v28M160 151l-10 22M160 151l10 22\"/%3E%3Cpath d=\"M160 132l-14 -14M160 132l14 -14\"/%3E%3Crect x=\"80\" y=\"200\" width=\"40\" height=\"38\"/%3E%3C/g%3E%3Cg transform=\"translate%28400 0%29\"%3E%3Crect x=\"4\" y=\"4\" width=\"192\" height=\"242\" rx=\"8\" fill=\"%23fff\"/%3E%3Cpath d=\"M80 60h40v35H80zM80 165h40v25H80zM100 60v35M100 165v25\"/%3E%3Ccircle cx=\"45\" cy=\"105\" r=\"8\"/%3E%3Cpath d=\"M45 113v28M45 141l-10 22M45 141l10 22\"/%3E%3Cpath d=\"M45 122l-14 -14M45 122l14 -14\"/%3E%3Ccircle cx=\"100\" cy=\"108\" r=\"8\"/%3E%3Cpath d=\"M100 116v28M100 144l-10 22M100 144l10 22\"/%3E%3Cpath d=\"M100 125l-14 -14M100 125l14 -14\"/%3E%3Ccircle cx=\"155\" cy=\"105\" r=\"8\"/%3E%3Cpath d=\"M155 113v28M155 141l-10 22M155 141l10 22\"/%3E%3Cpath d=\"M155 122l-14 -14M155 122l14 -14\"/%3E%3Crect x=\"80\" y=\"200\" width=\"40\" height=\"38\"/%3E%3C/g%3E%3C/svg%3E",
      "ratio": 0.417,
-     "breite": 68,
+     "breite": 82,
      "align": "mitte",
      "rahmen": false,
      "unter": "",
@@ -507,7 +507,7 @@
      "anw": "Festkarte: Schreibe zu Ende. Wir feiern, weil Deutschland wieder …",
      "loesung": "… ein Land ist.",
      "niveau": 1,
-     "z": 2,
+     "z": 1,
      "lin": "",
      "typ": "aufgabe"
     },
@@ -530,7 +530,7 @@
     {
      "src": "data:image/svg+xml;utf8,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 280 200\" fill=\"none\" stroke=\"%23222\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"%3E%3Cpath d=\"M20 10v180\"/%3E%3Cpath d=\"M20 14h240v144H20zM20 62h240M20 110h240\"/%3E%3C/svg%3E",
      "ratio": 0.714,
-     "breite": 14,
+     "breite": 21,
      "align": "mitte",
      "rahmen": false,
      "unter": "",

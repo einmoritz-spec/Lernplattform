@@ -665,7 +665,8 @@
      "linien": "alle",
      "farbe": "grau",
      "typ": "tabelle",
-     "kopfSp": true
+     "kopfSp": true,
+     "anw": "Zeichne zu jedem Schritt Bild und Pfeil. Schreibe „Falte …“."
     }
    ]
   }

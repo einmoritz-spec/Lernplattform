@@ -646,6 +646,14 @@
      ]
     },
     {
+     "anw": "Jana ist 3,4 m gesprungen, Ben 3 m 25 cm. Wer ist weiter gesprungen, und um wie viele Zentimeter?",
+     "loesung": "Jana: 340 cm, Ben: 325 cm. Jana ist 15 cm weiter gesprungen.",
+     "niveau": 2,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
      "anw": "Lea sagt: „¾ m ist 15 cm länger als ½ m.“ Stimmt das? Begründe.",
      "loesung": "Nein. ¾ m sind 75 cm, ½ m sind 50 cm. Der Unterschied ist 25 cm. 15 ist richtig bei Stunden, nicht bei Metern.",
      "niveau": 3,
@@ -657,14 +665,6 @@
      "anw": "Tim rechnet 3,48 m + 4,3 m = 7,51 m. Finde den Fehler und rechne richtig.",
      "loesung": "Tim hat 48 und 3 addiert. 3 sind aber 3 Dezimeter, also 30 cm. 348 cm + 430 cm = 778 cm = 7,78 m.",
      "niveau": 3,
-     "z": 3,
-     "lin": "",
-     "typ": "aufgabe"
-    },
-    {
-     "anw": "Jana ist 3,4 m gesprungen, Ben 3 m 25 cm. Wer ist weiter gesprungen, und um wie viele Zentimeter?",
-     "loesung": "Jana: 340 cm, Ben: 325 cm. Jana ist 15 cm weiter gesprungen.",
-     "niveau": 2,
      "z": 3,
      "lin": "",
      "typ": "aufgabe"

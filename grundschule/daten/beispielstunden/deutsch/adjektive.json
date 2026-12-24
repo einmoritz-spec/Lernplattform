@@ -621,7 +621,7 @@
    "s": {
     "titel": "Vergleichs-Forscher",
     "groesse": 15,
-    "lin": "4",
+    "lin": "3",
     "klasse": "3"
    },
    "bs": [
@@ -636,7 +636,7 @@
      "anw": "Station 1: Legt drei Stifte nebeneinander. Vergleicht: Wie lang?",
      "loesung": "Der rote Stift ist so lang wie … Er ist länger als … Der blaue ist am längsten.",
      "niveau": 0,
-     "z": 3,
+     "z": 2,
      "lin": "",
      "typ": "aufgabe"
     },
@@ -644,7 +644,7 @@
      "anw": "Station 2: Springt aus dem Stand. Vergleicht: Wie weit?",
      "loesung": "Mia springt so weit wie … Ben springt weiter als … Ali springt am weitesten.",
      "niveau": 0,
-     "z": 3,
+     "z": 2,
      "lin": "",
      "typ": "aufgabe"
     },
@@ -652,7 +652,7 @@
      "anw": "Station 3: Hebt die Taschen. Vergleicht: Wie schwer?",
      "loesung": "Tasche A ist schwerer als B. Tasche C ist am schwersten.",
      "niveau": 0,
-     "z": 3,
+     "z": 2,
      "lin": "",
      "typ": "aufgabe"
     },
@@ -660,7 +660,7 @@
      "anw": "Station 4: Baut Becher zu Türmen. Vergleicht: Wie hoch?",
      "loesung": "Turm A ist so hoch wie … Turm B ist höher als A. Turm C ist am höchsten.",
      "niveau": 0,
-     "z": 3,
+     "z": 2,
      "lin": "",
      "typ": "aufgabe"
     },
@@ -668,7 +668,7 @@
      "anw": "Eigene Frage: Was vergleicht ihr noch?",
      "loesung": "Zum Beispiel: Wessen Radiergummi ist kleiner? Meiner ist kleiner als deiner.",
      "niveau": 3,
-     "z": 3,
+     "z": 2,
      "lin": "",
      "typ": "aufgabe"
     }
@@ -680,46 +680,56 @@
    "s": {
     "titel": "Steigern und vergleichen",
     "groesse": 15,
-    "lin": "4",
+    "lin": "3",
     "klasse": "3"
    },
    "bs": [
     {
      "anw": "Ergänze die Steigerungstreppe.",
-     "modus": "tabelle",
-     "n": 4,
-     "items": [
+     "niveau": 1,
+     "loesung": "",
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Grundform",
+       "Vergleichsstufe",
+       "Höchststufe"
+      ],
       [
        "lang",
-       "länger",
-       "längsten",
-       0
+       "[länger]",
+       "[am längsten]"
       ],
       [
        "weit",
-       "weiter",
-       "weitesten",
-       0
+       "[weiter]",
+       "[am weitesten]"
       ],
       [
        "schwer",
-       "schwerer",
-       "schwersten",
-       0
+       "[schwerer]",
+       "[am schwersten]"
       ],
       [
        "hoch",
-       "höher",
-       "höchsten",
-       0
+       "[höher]",
+       "[am höchsten]"
       ]
      ],
-     "gemischt": false,
-     "wafarb": true,
-     "typ": "steigern",
-     "niveau": 1,
-     "eigenAn": true,
-     "eigenST": "lang\nweit\nschwer\nhoch"
+     "zl": 5,
+     "sp": 3,
+     "kopf": true,
+     "zh": 11,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "senk": "mitte",
+     "typ": "tabelle"
     },
     {
      "anw": "Setze „wie“ oder „als“ ein.",
@@ -742,7 +752,7 @@
     {
      "anw": "Hier sind drei Fehler. Streiche durch und verbessere.",
      "text": "Mein Turm ist höher {wie|als} deiner.\nLina ist so schnell {als|wie} Tom.\nHeute schmeckt der Apfel {guter|besser} als gestern.",
-     "anzahl": true,
+     "anzahl": false,
      "typ": "fehlertext",
      "niveau": 2
     },

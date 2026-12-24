@@ -732,7 +732,7 @@
    },
    "bs": [
     {
-     "anw": "Deine Zeitleiste geht von links nach rechts. Schreibe zu jedem Alter ein Wort, das du weißt.",
+     "anw": "Male oder schreibe zu jedem Alter.",
      "loesung": "",
      "niveau": 0,
      "z": 0,
@@ -742,35 +742,26 @@
     {
      "zellen": [
       [
-       "0",
-       "1",
-       "2",
-       "3",
-       "4",
-       "5",
-       "6",
-       "7"
-      ],
-      [
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       "",
-       ""
+       "**0**",
+       "**1**",
+       "**2**",
+       "**3**",
+       "**4**",
+       "**5**",
+       "**6**",
+       "**7**"
       ]
      ],
-     "zl": 2,
+     "zl": 1,
      "sp": 8,
-     "kopf": true,
-     "zh": 44,
+     "kopf": false,
+     "zh": 85,
      "align": "mitte",
      "breiten": "gleich",
      "linien": "alle",
      "farbe": "grau",
-     "typ": "tabelle"
+     "typ": "tabelle",
+     "senk": "oben"
     },
     {
      "anw": "Frag zu Hause: Was war dein erstes Wort? Schreibe oder male es.",

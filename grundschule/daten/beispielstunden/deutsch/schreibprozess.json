@@ -640,8 +640,8 @@
     {
      "zellen": [
       [
-       "Mein Plan",
-       "Stichwörter"
+       "Plan",
+       "Meine Stichwörter: nur wenige Wörter, noch keine Sätze"
       ],
       [
        "**Wo?** und **Wann?**",
@@ -661,7 +661,7 @@
      "kopf": true,
      "zh": 15,
      "align": "links",
-     "breiten": "gleich",
+     "breiten": "inhalt",
      "linien": "alle",
      "farbe": "grau",
      "senk": "oben",
@@ -682,7 +682,7 @@
      "typ": "text"
     },
     {
-     "z": 11,
+     "z": 12,
      "lin": "4",
      "modus": "leer",
      "text": "",

@@ -562,7 +562,7 @@
    "name": "Schichten und Tricks",
    "s": {
     "titel": "Schichten und Tricks",
-    "groesse": 13,
+    "groesse": 14,
     "lin": "4",
     "klasse": "4"
    },
@@ -612,7 +612,7 @@
      "anw": "Warum kommt immer dasselbe heraus?",
      "loesung": "Es sind immer dieselben Würfel. Nur die Schichten sind anders geschnitten.",
      "niveau": 0,
-     "z": 3,
+     "z": 2,
      "lin": "",
      "typ": "aufgabe"
     },
@@ -620,23 +620,23 @@
      "anw": "Vermute und rechne: (20 − 8) − 5 und 20 − (8 − 5). Dann (32 : 4) : 2 und 32 : (4 : 2). Darfst du die Klammern hier versetzen?",
      "loesung": "7 und 17, 4 und 16. Nein, beim Minus und beim Geteilt ändert sich das Ergebnis.",
      "niveau": 0,
-     "z": 5,
-     "lin": "",
+     "z": 6,
+     "lin": "k5",
      "typ": "aufgabe"
     },
     {
      "anw": "Rechne geschickt und setze die Klammern: 2 · 38 · 5 und 25 · 7 · 4.",
      "loesung": "(2 · 5) · 38 = 380 und (25 · 4) · 7 = 700.",
      "niveau": 0,
-     "z": 3,
-     "lin": "",
+     "z": 4,
+     "lin": "k5",
      "typ": "aufgabe"
     },
     {
      "anw": "Meine Trickaufgabe: Woran erkenne ich das günstige Paar?",
      "loesung": "Zum Beispiel: Zwei Zahlen ergeben malgenommen 10 oder 100.",
      "niveau": 0,
-     "z": 3,
+     "z": 2,
      "lin": "",
      "typ": "aufgabe"
     }

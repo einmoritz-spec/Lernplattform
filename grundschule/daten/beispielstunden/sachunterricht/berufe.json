@@ -484,66 +484,84 @@
       [
        "Abendessen kochen",
        "[Papa]",
-       "Z  K  M"
+       "Z · K · M"
       ],
       [
        "Einkaufen",
        "[Papa]",
-       "Z  K  M"
+       "Z · K · M"
       ],
       [
        "Wäsche aufhängen",
        "[Mama]",
-       "Z  K  M"
+       "Z · K · M"
       ],
       [
        "Tisch decken",
        "[Lena]",
-       "Z  K  M"
+       "Z · K · M"
       ],
       [
        "Blumen gießen",
        "[Lena]",
-       "Z  K  M"
+       "Z · K · M"
       ],
       [
        "Schuhe aufräumen",
        "[Ben]",
-       "Z  K  M"
+       "Z · K · M"
       ],
       [
        "★ Bad putzen",
        "[Mama]",
-       "Z  K  M"
+       "Z · K · M"
       ],
       [
        "★ Ben aus der Kita holen",
        "[Papa]",
-       "Z  K  M"
+       "Z · K · M"
       ]
      ],
      "zl": 9,
      "sp": 3,
      "kopf": true,
-     "zh": 6,
+     "zh": 11,
      "align": "links",
      "breiten": "gleich",
      "linien": "alle",
      "farbe": "grau",
-     "typ": "tabelle"
+     "typ": "tabelle",
+     "anw": "Schreibt den Namen. Kreist Z, K oder M ein."
     },
     {
-     "text": "**Zählt die Aufgaben:** Mama …   Papa …   Lena …   Ben …",
-     "align": "links",
-     "gr": "normal",
-     "zeilenNr": false,
-     "typ": "text"
+     "zellen": [
+      [
+       "Mama",
+       "[3]",
+       "Papa",
+       "[3]",
+       "Lena",
+       "[2]",
+       "Ben",
+       "[1]"
+      ]
+     ],
+     "zl": 1,
+     "sp": 8,
+     "kopf": false,
+     "zh": 10,
+     "align": "mitte",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "anw": "Zählt die Aufgaben."
     },
     {
-     "anw": "Mama kommt heute erst um 19 Uhr. Was ändert ihr? Schreibe einen Satz.",
-     "loesung": "Zum Beispiel: Papa übernimmt Mamas Aufgaben am Abend, weil er ab 13 Uhr zu Hause ist.",
+     "anw": "Mama kommt erst um 19 Uhr. Was ändert ihr?",
+     "loesung": "Papa macht Mamas Aufgaben.",
      "niveau": 3,
-     "z": 2,
+     "z": 1,
      "lin": "",
      "typ": "aufgabe"
     }
