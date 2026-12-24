@@ -16,8 +16,19 @@ const NAMEN = [...Object.keys(FUNKTIONEN), ...Object.keys(KONSTANTEN), ...VARIAB
 const HOCH = { '⁰': '0', '¹': '1', '²': '2', '³': '3', '⁴': '4', '⁵': '5', '⁶': '6', '⁷': '7', '⁸': '8', '⁹': '9', '⁻': '-' };
 const BRUCHZEICHEN = { '½': '(1/2)', '⅓': '(1/3)', '⅔': '(2/3)', '¼': '(1/4)', '¾': '(3/4)', '⅕': '(1/5)', '⅛': '(1/8)' };
 
-export function normalisieren(roh) {
+// Schreibweisen von Zahlen: „12 000“, „1.234.567“, „1.234,5“, „12’000“ und gemischte Zahlen „1 1/2“, „1½“
+export function zahlenGlaetten(roh) {
   return String(roh)
+    .replace(/[\u00a0\u2009\u202f]/g, ' ')
+    .replace(/(^|[^\d.,])(\d{1,3}(?:[ '’]\d{3})+)(?![\d'’])/g, (_, v, z) => v + z.replace(/[ '’]/g, ''))
+    .replace(/(^|[^\d.,])(\d{1,3}(?:\.\d{3}){2,})(?![\d.])/g, (_, v, z) => v + z.replace(/\./g, ''))
+    .replace(/(^|[^\d.,])(\d{1,3}(?:\.\d{3})+)(?=,\d)/g, (_, v, z) => v + z.replace(/\./g, ''))
+    .replace(/(^|[^\d.,/^])(\d+)\s*([½⅓⅔¼¾⅕⅛])/g, (_, v, g, b) => `${v}(${g}+${BRUCHZEICHEN[b]})`)
+    .replace(/(^|[^\d.,/^\s]|[^\d.,/^)\s]\s+)(\d+) +(\d+) *\/ *(\d+)(?![\d.,])/g, (_, v, g, z, n) => `${v}(${g}+${z}/${n})`);
+}
+
+export function normalisieren(roh) {
+  return zahlenGlaetten(roh)
     .replace(/[⁰¹²³⁴⁵⁶⁷⁸⁹⁻]+/g, (m) => '^(' + [...m].map((c) => HOCH[c]).join('') + ')')
     .replace(/[½⅓⅔¼¾⅕⅛]/g, (c) => BRUCHZEICHEN[c])
     .replace(/√/g, 'sqrt')
@@ -90,6 +101,7 @@ function zerlegen(roh) {
     fertig.push(t);
     const n = out[k + 1];
     if (!n) return;
+    if (t.t === 'zahl' && n.t === 'zahl') throw new Error('Zwischen zwei Zahlen fehlt ein Rechenzeichen.');
     const endet = t.t === 'zahl' || t.t === 'var' || t.t === 'konst' || t.o === ')';
     const beginnt = n.t === 'zahl' || n.t === 'var' || n.t === 'konst' || n.t === 'fn' || n.o === '(';
     if (endet && beginnt) fertig.push({ t: 'op', o: '*', still: true });

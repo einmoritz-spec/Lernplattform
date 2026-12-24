@@ -8,7 +8,9 @@ const WIN = ['\\alpha', '\\beta', '\\gamma'];
 const WIN_Z = ['α', 'β', 'γ'];
 const rad = (d) => (d * Math.PI) / 180;
 const grad = (r) => (r * 180) / Math.PI;
-const S = (x) => dezTex(x, 2);
+// kleine Werte mit mehr Stellen, sonst stünde dort 0
+const stellen = (x) => (x !== 0 && Math.abs(x) < 1 ? 4 : 2);
+const S = (x) => dezTex(x, stellen(x));
 const SIN = (w) => `\\sin(${S(w)}^\\circ)`;
 const COS = (w) => `\\cos(${S(w)}^\\circ)`;
 const TOL = 1e-9;
@@ -40,7 +42,7 @@ export function loese(s0, w0) {
   const summe = (m) => {
     const [i, j] = [0, 1, 2].filter((k) => k !== m);
     w[m] = 180 - w[i] - w[j];
-    schritte.push({ titel: `Winkelsumme: ${WIN_Z[m]}`, text: 'Die Winkel im Dreieck ergeben zusammen 180°.', tex: `${WIN[m]} = 180^\\circ - ${WIN[i]} - ${WIN[j]} = 180^\\circ - ${S(w[i])}^\\circ - ${S(w[j])}^\\circ = ${S(w[m])}^\\circ` });
+    schritte.push({ titel: `Winkelsumme: ${WIN_Z[m]}`, text: 'Die Winkel im Dreieck ergeben zusammen 180°.', tex: `\\begin{aligned}${WIN[m]} &= 180^\\circ - ${WIN[i]} - ${WIN[j]}\\\\ &= 180^\\circ - ${S(w[i])}^\\circ - ${S(w[j])}^\\circ = ${S(w[m])}^\\circ\\end{aligned}` });
   };
   const sinSeite = (m, k) => { // Seite m aus Seite k über den Sinussatz
     const [x, y] = [SEITE[m], SEITE[k]];
@@ -93,7 +95,7 @@ export function loese(s0, w0) {
     ww[l] = wl;
     sc.push({ ...kopf, text: gueltig.length > 1 ? `Der Sinus hat zwei passende Winkel: ${dezText(w1)}° und ${dezText(180 - w1)}°. Beide ergeben ein Dreieck – das ist der mehrdeutige Fall (Lösung ${idx + 1} von 2).` : undefined, tex: `${kopf.tex.slice(0, -'\\end{aligned}'.length)}\\\\ ${WIN[l]} ${gueltig.length > 1 ? (idx ? `= 180^\\circ - ${S(w1)}^\\circ` : '') : ''} \\approx ${S(wl)}^\\circ\\end{aligned}` });
     ww[m] = 180 - ww[k] - ww[l];
-    sc.push({ titel: `Winkelsumme: ${WIN_Z[m]}`, text: 'Die Winkel im Dreieck ergeben zusammen 180°.', tex: `${WIN[m]} = 180^\\circ - ${S(ww[k])}^\\circ - ${S(ww[l])}^\\circ = ${S(ww[m])}^\\circ` });
+    sc.push({ titel: `Winkelsumme: ${WIN_Z[m]}`, text: 'Die Winkel im Dreieck ergeben zusammen 180°.', tex: `\\begin{aligned}${WIN[m]} &= 180^\\circ - ${S(ww[k])}^\\circ - ${S(ww[l])}^\\circ\\\\ &= ${S(ww[m])}^\\circ\\end{aligned}` });
     ss[m] = (ss[k] * Math.sin(rad(ww[m]))) / Math.sin(rad(ww[k]));
     sc.push({ titel: `Sinussatz: Seite ${SEITE[m]}`, tex: `${SEITE[m]} = ${SEITE[k]} \\cdot \\frac{\\sin${WIN[m]}}{\\sin${WIN[k]}} = ${S(ss[k])} \\cdot \\frac{${SIN(ww[m])}}{${SIN(ww[k])}} \\approx ${S(ss[m])}` });
     return { s: ss, w: ww, schritte: sc, gegeben };
@@ -142,7 +144,7 @@ function skizze(s, w, gegeben) {
   }
   const kante = (U, V, name, idx) => {
     const M = [(U[0] + V[0]) / 2, (U[1] + V[1]) / 2], aus = norm([M[0] - Z[0], M[1] - Z[1]]);
-    return `<text x="${M[0] + aus[0] * 22}" y="${M[1] + aus[1] * 22 + 4}" text-anchor="middle" class="sl" fill="${farbe(gegeben[0][idx])}">${name} = ${dezText(s[idx], 2)}</text>`;
+    return `<text x="${M[0] + aus[0] * 22}" y="${M[1] + aus[1] * 22 + 4}" text-anchor="middle" class="sl" fill="${farbe(gegeben[0][idx])}">${name} = ${dezText(s[idx], stellen(s[idx]))}</text>`;
   };
   svg += kante(B, C, 'a', 0) + kante(A, C, 'b', 1) + kante(A, B, 'c', 2);
   return `<svg viewBox="0 0 ${Wd} ${Hd}" class="rw-skizze" role="img" aria-label="Skizze des Dreiecks">${svg}</svg>`;
@@ -176,10 +178,11 @@ export function dreieckWerkzeug(huelle, { speicher, sichern }) {
   const feld = (art, i) => felder.find((f) => f.dataset.art === art && +f.dataset.i === i);
   const fuelle = () => { felder.forEach((f) => { f.value = z[f.dataset.art][+f.dataset.i]; }); wahl = 0; rechne(); };
   const rechne = () => {
+    sichern();
     let fehlerFeld = false;
     const lesen = (art) => z[art].map((t, i) => {
       if (!String(t).trim()) { feld(art, i).classList.remove('fehler'); return null; }
-      const b = lies(t); const v = b && b.wert;
+      const b = lies(String(t).replace(/°/g, '')); const v = b && b.wert;
       feld(art, i).classList.toggle('fehler', !(v > 0)); if (!(v > 0)) fehlerFeld = true;
       return v > 0 ? v : null;
     });
@@ -193,10 +196,9 @@ export function dreieckWerkzeug(huelle, { speicher, sichern }) {
     const zelle = (n, wert, einheit, ist) => `<div class="rw-wert ${ist ? 'gegeben' : ''}"><span>${n}</span><b>${wert}${einheit}</b><i>${ist ? 'gegeben' : 'berechnet'}</i></div>`;
     weg.innerHTML = `${r.loesungen.length > 1 ? `<div class="segment rw-wahl">${r.loesungen.map((_, i) => `<button data-l="${i}" class="${i === wahl ? 'aktiv' : ''}">Lösung ${i + 1}</button>`).join('')}</div><p class="rw-hinweis rw-mehr">Zwei Dreiecke passen zu diesen Angaben (Seite-Seite-Winkel mit der kürzeren Seite gegenüber dem Winkel).</p>` : ''}
       <div class="rw-bild">${skizze(L.s, L.w, L.gegeben)}</div>
-      <div class="rw-werte">${SEITE.map((n, i) => zelle(n, dezText(L.s[i], 2), '', L.gegeben[0][i])).join('')}${WIN_Z.map((n, i) => zelle(n, dezText(L.w[i], 2), '°', L.gegeben[1][i])).join('')}</div>
-      <div class="rw-kenn"><div><span>Umfang</span><b>u = ${dezText(k.umfang, 2)}</b></div><div><span>Flächeninhalt</span><b>A = ${dezText(k.flaeche, 2)}</b></div><div><span>Art</span><b>${k.art}</b></div></div>
+      <div class="rw-werte">${SEITE.map((n, i) => zelle(n, dezText(L.s[i], stellen(L.s[i])), '', L.gegeben[0][i])).join('')}${WIN_Z.map((n, i) => zelle(n, dezText(L.w[i], 2), '°', L.gegeben[1][i])).join('')}</div>
+      <div class="rw-kenn"><div><span>Umfang</span><b>u = ${dezText(k.umfang, stellen(k.umfang))}</b></div><div><span>Flächeninhalt</span><b>A = ${dezText(k.flaeche, stellen(k.flaeche))}</b></div><div><span>Art</span><b>${k.art}</b></div></div>
       ${schritteHtml(L.schritte)}`;
-    sichern();
   };
   felder.forEach((f) => f.addEventListener('input', () => { z[f.dataset.art][+f.dataset.i] = f.value; wahl = 0; rechne(); }));
   weg.addEventListener('click', (e) => { const b = e.target.closest('[data-l]'); if (b) { wahl = +b.dataset.l; rechne(); } });

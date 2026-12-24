@@ -6,10 +6,16 @@ import { feld } from './eingabe.js';
 import { formel, mitFormeln } from './formel.js';
 import { icon } from './icons.js';
 
+// Länge des sichtbaren Textes ohne Formeln und Bilder (lange Antworten stehen am Handy untereinander)
+const textLaenge = (t) => String(t).replace(/\\\(.*?\\\)/g, '').replace(/<(svg|style)[\s\S]*?<\/\1>/g, '').replace(/<[^>]*>/g, '').trim().length;
+
+// „y-Achse“ nicht am Bindestrich umbrechen
+const zusammen = (t) => String(t).replace(/(^|[\s(„])([a-zA-Z])-(?=[A-ZÄÖÜa-zäöü]{3})/g, '$1$2\u2011');
+
 export function baueEingabe(s, ein, li) {
   const e = s.eingabe;
   if (e.art === 'auswahl') {
-    ein.innerHTML = `<div class="auswahl">${e.optionen.map((o) => `<button class="option" data-opt="${o.id}">${mitFormeln(o.text)}</button>`).join('')}</div>`;
+    ein.innerHTML = `<div class="auswahl${e.optionen.some((o) => textLaenge(o.text) > 26) ? ' lang' : ''}">${e.optionen.map((o) => `<button class="option" data-opt="${o.id}">${mitFormeln(zusammen(o.text))}</button>`).join('')}</div>`;
     return () => null;
   }
   if (e.art === 'felder') {
@@ -106,11 +112,19 @@ export function baueEingabe(s, ein, li) {
       const b = ev.target.closest('[data-r]');
       if (!b || !li.classList.contains('aktiv')) return;
       wahl[b.dataset.r] = b.dataset.v;
+      b.closest('.reihe').classList.remove('fehlt');
       box.querySelectorAll(`[data-r="${b.dataset.r}"]`).forEach((x) => x.classList.toggle('gewaehlt', x === b));
     });
     ein.append(box);
     return () => {
-      if (Object.keys(wahl).length < e.reihen.length) return null;
+      if (Object.keys(wahl).length < e.reihen.length) {
+        // zeigen, wo noch eine Antwort fehlt
+        const zeilen = [...box.querySelectorAll('.reihe')], offen = zeilen.filter((_, i) => !(i in wahl));
+        zeilen.forEach((z) => z.classList.remove('fehlt')); void box.offsetWidth;
+        offen.forEach((z) => z.classList.add('fehlt'));
+        offen[0].scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+        return null;
+      }
       return { ...wahl };
     };
   }
@@ -282,7 +296,7 @@ function ziehEingabe(e, ein, li) {
     if (!gewaehlt || ev.target.closest('.zieh-karte') || !li.classList.contains('aktiv')) return;
     const k = gewaehlt; waehle(null); ablegen(k, ev.clientX, ev.clientY);
   });
-  if (e.einrasten) window.addEventListener('resize', ordne);
+  if (e.einrasten) { const beiGroesse = () => (box.isConnected ? ordne() : window.removeEventListener('resize', beiGroesse)); window.addEventListener('resize', beiGroesse); }
   li._markiere = (falsche = []) => box.querySelectorAll('.zieh-karte').forEach((k) => k.classList.toggle('falsch', falsche.includes(k.dataset.karte)));
   return () => {
     if (Object.keys(wahl).length < e.karten.length) { ablage.classList.remove('wackeln'); void ablage.offsetWidth; ablage.classList.add('wackeln'); return null; }

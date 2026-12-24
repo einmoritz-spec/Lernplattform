@@ -18,9 +18,10 @@ export function dezimal(z, n) {
   let rest = Math.abs(z), ganz = Math.floor(rest / n);
   rest %= n;
   const ziffern = [], seen = new Map();
-  while (rest && !seen.has(rest) && ziffern.length < 60) { seen.set(rest, ziffern.length); rest *= 10; ziffern.push(Math.floor(rest / n)); rest %= n; }
+  while (rest && !seen.has(rest) && ziffern.length < 100) { seen.set(rest, ziffern.length); rest *= 10; ziffern.push(Math.floor(rest / n)); rest %= n; }
   if (!rest) return `${vz}${ganz}${ziffern.length ? `{,}${ziffern.join('')}` : ''}`;
   const i = seen.get(rest);
+  if (i === undefined) return `${vz}${ganz}{,}${ziffern.slice(0, 30).join('')}\\dots`;
   return `${vz}${ganz}{,}${ziffern.slice(0, i).join('')}\\overline{${ziffern.slice(i).join('')}}`;
 }
 
@@ -91,8 +92,9 @@ export function bruchWerkzeug(huelle, { speicher, sichern }) {
   </section>`;
   const q = (s) => huelle.querySelector(s), weg = q('#bWeg');
   const ids = ['z1', 'n1', 'z2', 'n2'];
-  const ganz = (t) => (/^\s*-?\d{1,9}\s*$/.test(t) ? parseInt(t, 10) : null);
+  const ganz = (t) => (/^\s*[-−]?\d{1,7}\s*$/.test(t) ? parseInt(t.replace('−', '-'), 10) : null);
   const aus = () => {
+    sichern();
     q('#bOp').querySelectorAll('button').forEach((b) => b.classList.toggle('aktiv', b.dataset.o === zu.op));
     q('#bZweit').style.display = q('#bOpZ').style.display = zu.op === 'kuerzen' ? 'none' : '';
     q('#bOpZ').textContent = OPS.find(([k]) => k === zu.op)[1];
@@ -105,7 +107,7 @@ export function bruchWerkzeug(huelle, { speicher, sichern }) {
     }
     const zweit = zu.op !== 'kuerzen';
     const gebraucht = zweit ? ids : ['z1', 'n1'];
-    if (gebraucht.some((k) => w[k] == null)) { weg.innerHTML = '<p class="rw-leer">Bitte ganze Zahlen eingeben.</p>'; return; }
+    if (gebraucht.some((k) => w[k] == null)) { weg.innerHTML = '<p class="rw-leer">Bitte ganze Zahlen mit höchstens 7 Ziffern eingeben.</p>'; return; }
     if (w.n1 === 0 || (zweit && w.n2 === 0)) { weg.innerHTML = '<p class="rw-leer">Ein Nenner darf nicht 0 sein.</p>'; return; }
     const r = rechne(w.z1, w.n1, w.z2 ?? 0, w.n2 ?? 1, zu.op);
     if (r.fehler) { weg.innerHTML = `<p class="rw-leer">${r.fehler}</p>`; return; }
@@ -113,7 +115,6 @@ export function bruchWerkzeug(huelle, { speicher, sichern }) {
     if (r.gem) zeilen.push(`= ${r.gem}`);
     zeilen.push(`= ${r.dez}`);
     weg.innerHTML = `${ergebnisHtml('eindeutig', 'Ergebnis', `\\begin{gathered}${zeilen.join('\\\\')}\\end{gathered}`)}${schritteHtml(r.schritte)}`;
-    sichern();
   };
   const fuelle = () => { ids.forEach((k) => { q(`#b${k}`).value = zu[k]; }); aus(); };
   ids.forEach((k) => q(`#b${k}`).addEventListener('input', (e) => { zu[k] = e.target.value; aus(); }));

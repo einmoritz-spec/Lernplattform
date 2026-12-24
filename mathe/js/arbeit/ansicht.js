@@ -46,6 +46,7 @@ export function arbeitAnsicht(host, b, ktx, { code, laufend }) {
       <span class="arb-timer" id="arbTimer"></span>
       <button class="knopf haupt" id="arbAbgeben">${icon('check')}Abgeben</button>
     </header>
+    <p class="arb-zeit-um" id="arbZeitUm" role="status" hidden>Die Zeit ist um. Deine Antworten sind gespeichert. Du kannst jetzt abgeben.</p>
     <div class="arb-rumpf">
       <nav class="arb-seite" id="arbSeite">
         ${b.aufgaben.map((a, i) => `<div class="arb-sz"><a href="#arb${i}" data-i="${i}"><i class="punkt"></i><span><b><span class="lang">Aufgabe </span>${i + 1}</b><small>${TYPEN[a.typ] || ''}</small></span><em>${a.pt} P</em></a>${i === 0 ? '<button class="arb-zu" id="arbZu" aria-label="Seitenleiste einklappen">‹</button>' : ''}</div>`).join('')}
@@ -99,18 +100,29 @@ export function arbeitAnsicht(host, b, ktx, { code, laufend }) {
       const rueck = d.querySelector('.arb-rueck');
       if (pr) {
         lesen();
-        const r = bewerteTeil(t, antworten[k]);
         geprueft[k] = true; sichern();
-        d.classList.toggle('richtig', r.voll); d.classList.toggle('falsch', !r.voll);
-        rueck.innerHTML = r.voll ? `${icon('check')}Richtig` : antworten[k] == null ? 'Noch keine Antwort.' : r.p > 0 ? `${pText(r.p)} von ${pText(t.p)}` : `${icon('close')}Noch nicht richtig`;
+        zeigePruefung(k);
       } else rueck.innerHTML = `<span class="arb-loesung">${mitFormeln(s.loesung || '')}</span>`;
     }
   });
+
+  // Ergebnis von „Prüfen“ anzeigen (auch nach dem Neuladen)
+  function zeigePruefung(k) {
+    const { d, t } = teilEls[k];
+    const r = bewerteTeil(t, antworten[k]);
+    d.classList.toggle('richtig', r.voll); d.classList.toggle('falsch', !r.voll && antworten[k] != null);
+    d.querySelector('.arb-rueck').innerHTML = r.voll ? `${icon('check')}Richtig` : antworten[k] == null ? 'Noch keine Antwort.' : r.p > 0 ? `${pText(r.p)} von ${pText(t.p)}` : `${icon('close')}Noch nicht richtig`;
+  }
 
   let speicherTimer = 0;
   const lesen = () => {
     for (const [k, { s, ein }] of Object.entries(teilEls)) {
       const w = leseTeil(s.eingabe, ein);
+      // Antwort geändert: die alte Rückmeldung passt nicht mehr
+      if (geprueft[k] && JSON.stringify(w) !== JSON.stringify(antworten[k] ?? null)) {
+        delete geprueft[k];
+        const d = teilEls[k].d; d.classList.remove('richtig', 'falsch'); d.querySelector('.arb-rueck').innerHTML = '';
+      }
       if (w == null) delete antworten[k]; else antworten[k] = w;
     }
     fortschritt();
@@ -125,8 +137,12 @@ export function arbeitAnsicht(host, b, ktx, { code, laufend }) {
     });
   };
   liste.addEventListener('input', lesen);
-  liste.addEventListener('click', (e) => { if (e.target.closest('.reihe-knoepfe button')) setTimeout(lesen, 0); });
+  liste.addEventListener('click', (e) => { if (e.target.closest('.reihe-knoepfe button, [data-m]')) setTimeout(lesen, 0); });
   fortschritt();
+  if (uebung) for (const k of Object.keys(geprueft)) if (teilEls[k]) zeigePruefung(k);
+  // Seite wird geschlossen oder in den Hintergrund gelegt: sofort speichern
+  const gleich = (e) => { if ((e.type === 'pagehide' || document.visibilityState === 'hidden') && speicher.arbeiten.laufend === laufend) sichern(); };
+  addEventListener('pagehide', gleich); document.addEventListener('visibilitychange', gleich);
 
   // Seitenleiste einklappen
   const rumpf = host.querySelector('.arb-rumpf');
@@ -148,17 +164,22 @@ export function arbeitAnsicht(host, b, ktx, { code, laufend }) {
   });
 
   // Hilfsmittel: Taschenrechner sperren
-  const sperre = () => { document.body.dataset.rechnerSperre = b.h === 'ohne' ? '1' : ''; };
-  const sperreTeilA = (e) => { document.body.dataset.rechnerSperre = b.h === 'ohne' || (b.h === 'teilA' && e.target.closest('#arb0')) ? '1' : ''; };
-  sperre();
+  const setzeSperre = (an) => {
+    if (an) { document.body.dataset.rechnerSperre = ''; document.querySelector('#knopfRechner.aktiv')?.click(); } // offenen Rechner schließen
+    document.body.dataset.rechnerSperre = an ? '1' : '';
+  };
+  const sperreTeilA = (e) => setzeSperre(!!e.target.closest('#arb0'));
+  setzeSperre(b.h === 'ohne');
   if (b.h === 'teilA') liste.addEventListener('focusin', sperreTeilA);
 
   // Timer
   const timer = host.querySelector('#arbTimer');
+  const zeitUm = host.querySelector('#arbZeitUm');
   const tick = () => {
     const s = Math.floor((Date.now() - laufend.start) / 1000);
     if (uebung) timer.textContent = mmss(s);
-    else { const rest = b.d * 60 - s; timer.textContent = mmss(rest); timer.classList.toggle('knapp', rest < 300 && rest >= 0); timer.classList.toggle('vorbei', rest < 0); }
+    else { const rest = b.d * 60 - s; timer.textContent = mmss(rest); timer.classList.toggle('knapp', rest < 300 && rest >= 0); timer.classList.toggle('vorbei', rest < 0); zeitUm.hidden = rest > 0; if (rest < -3600) timer.textContent = 'Zeit um'; }
+    timer.title = uebung ? 'Deine Zeit' : s < b.d * 60 ? 'Restzeit' : 'Zeit seit dem Ende';
   };
   tick();
   const iv = setInterval(tick, 1000);
@@ -170,7 +191,7 @@ export function arbeitAnsicht(host, b, ktx, { code, laufend }) {
     lesen();
     const offen = b.aufgaben.reduce((n, a, i) => n + a.teile.filter((_, j) => antworten[`${i}:${j}`] == null).length, 0);
     if (!sicher && offen) {
-      knopf.classList.add('warn'); knopf.innerHTML = `${offen} ${offen === 1 ? 'Teil' : 'Teile'} offen – wirklich abgeben?`;
+      knopf.classList.add('warn'); knopf.innerHTML = `${offen} offen. Abgeben?`; knopf.title = `${offen} ${offen === 1 ? 'Teil ist' : 'Teile sind'} noch ohne Antwort. Noch einmal tippen zum Abgeben.`;
       sicher = setTimeout(() => { sicher = 0; knopf.classList.remove('warn'); knopf.innerHTML = `${icon('check')}Abgeben`; }, 4000);
       return;
     }
@@ -178,12 +199,12 @@ export function arbeitAnsicht(host, b, ktx, { code, laufend }) {
     const erg = bewerte(b, antworten);
     const eid = neueEid();
     const th = {};
-    for (const x of erg.aufgaben) for (const t of [].concat(x.thema || [])) { const z = (th[t] ||= [0, 0]); z[0] += x.p; z[1] += x.max; }
+    for (const x of erg.aufgaben) for (const t of x.teile) if (t.thema) { const z = (th[t.thema] ||= [0, 0]); z[0] += t.p; z[1] += t.max; }
     merkeArbeit(speicher, erg);
     inVerlauf({ eid, art: 'arbeit', zeit: laufend.start, ende: Date.now(), code, antworten: JSON.parse(JSON.stringify(antworten)), p: erg.p, max: erg.max, prozent: erg.prozent, dauer: Math.round((Date.now() - laufend.start) / 1000), themen: b.themen, th, d: b.d, modus: b.m });
     delete speicher.arbeiten.laufend; sichern();
-    location.hash = `#/arbeit/ergebnis/${eid}`;
+    location.replace(`#/arbeit/ergebnis/${eid}`); // „Zurück“ soll die Arbeit nicht neu starten
   };
 
-  return () => { clearInterval(iv); removeEventListener('resize', setzeAl); beob.disconnect(); clearTimeout(speicherTimer); sichern(); document.body.dataset.rechnerSperre = ''; };
+  return () => { clearInterval(iv); removeEventListener('resize', setzeAl); removeEventListener('pagehide', gleich); document.removeEventListener('visibilitychange', gleich); beob.disconnect(); clearTimeout(speicherTimer); sichern(); document.body.dataset.rechnerSperre = ''; };
 }

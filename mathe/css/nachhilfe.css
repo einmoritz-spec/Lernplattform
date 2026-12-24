@@ -19,3 +19,9 @@
 .nh-zahl { padding: 0 6px; font-size: 13px; font-weight: 650; color: var(--grau); font-variant-numeric: tabular-nums; }
 .nh-bild { margin-top: 12px; display: flex; justify-content: center; }
 .nh-bild svg, .nh-bild img { max-width: min(100%, 460px); height: auto; }
+/* schmale Handys: Titel auf zwei Zeilen statt nach wenigen Buchstaben abzureißen */
+@media (max-width: 420px) {
+  .ueben.nachhilfe .ul-titel { min-width: 0; }
+  .ueben.nachhilfe .ul-titel h1 { white-space: normal; font-size: 13px; line-height: 1.2; hyphens: auto; overflow-wrap: anywhere; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; }
+  .ueben.nachhilfe .nh-h-nr { min-width: 0; height: auto; padding: 0 5px; margin-right: 5px; font-size: 12px; }
+}

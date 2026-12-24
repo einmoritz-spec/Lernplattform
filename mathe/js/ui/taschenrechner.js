@@ -2,6 +2,7 @@
 // Eingabe wird als Formel angezeigt (MATH), Brüche über eine eigene Taste mit Platzhaltern
 
 import { einlesen, auswerten, anzeige, eingabeTex, RechenFehler } from '../core/rechenwerk.js';
+import { Bruch } from '../core/bruch.js';
 
 const VAR = ['A', 'B', 'C', 'D', 'E', 'F', 'M', 'x', 'y'];
 const WINKEL = ['deg', 'rad', 'gra'];
@@ -97,6 +98,12 @@ export function taschenrechner({ speicher, sichern, werkzeuge = [] }) {
   };
   const fehlerZeigen = (m) => { erg.classList.add('fehler'); erg.classList.remove('vorschau'); erg.textContent = m; };
 
+  // Rückmeldung nach STO und M+: welcher Wert steht jetzt im Speicher?
+  const speicherZeigen = (name, v) => {
+    erg.classList.remove('fehler', 'vorschau');
+    erg.innerHTML = `<span class="tr-haupt">${katex(`${name} = ${anzeige(v, { bruch: zustand.bruch }).tex}`)}</span>`;
+  };
+
   const statusZeichnen = () => {
     const teile = [];
     if (zustand.shift) teile.push('<b class="s">SHIFT</b>');
@@ -124,6 +131,7 @@ export function taschenrechner({ speicher, sichern, werkzeuge = [] }) {
       zustand.nachErgebnis = false;
       auswahl(ein.value.length);
     }
+    zustand.verlaufPos = -1;
     const a = ein.selectionStart ?? ein.value.length, b = ein.selectionEnd ?? a;
     ein.value = ein.value.slice(0, a) + text + ein.value.slice(b);
     const platz = text.indexOf('□');
@@ -139,7 +147,7 @@ export function taschenrechner({ speicher, sichern, werkzeuge = [] }) {
   };
 
   const gleich = () => {
-    const text = ein.value.trim();
+    const text = ein.value.trim().replace(/=+$/, ''); // "2+3=" aus der Zwischenablage
     if (!text) return;
     if (text.includes('□')) { fehlerZeigen('Nicht alle Felder sind ausgefüllt'); return; }
     try {
@@ -147,7 +155,7 @@ export function taschenrechner({ speicher, sichern, werkzeuge = [] }) {
       z.ans = wertAus(r);
       const mitPi = /π/.test(text);
       const a = anzeige(r, { bruch: true, mitPi });
-      z.verlauf.unshift({ a: text, e: a.text, t: a.tex });
+      z.verlauf.unshift({ a: text, e: a.text, t: a.tex, w: z.ans });
       if (z.verlauf.length > 50) z.verlauf.length = 50;
       Object.assign(zustand, { nachErgebnis: true, letzt: { r, mitPi }, verlaufPos: -1 });
       formelZeichnen();
@@ -170,6 +178,7 @@ export function taschenrechner({ speicher, sichern, werkzeuge = [] }) {
   const schrittLinks = (t, a) => { const m = NAME_VOR_CURSOR.exec(t.slice(0, a)); return a - (m ? m[0].length : 1); };
 
   const springe = (richtung) => {
+    zustand.verlaufPos = -1;
     const t = ein.value, a = ein.selectionStart ?? 0, b = ein.selectionEnd ?? a;
     if (zustand.nachErgebnis) { zustand.nachErgebnis = false; setzeCursor(t.length); formelZeichnen(); return; }
     if (richtung > 0) setzeCursor(b >= t.length ? t.length : schrittRechts(t, b));
@@ -200,7 +209,11 @@ export function taschenrechner({ speicher, sichern, werkzeuge = [] }) {
   const vertikal = (richtung) => {
     let t = ein.value;
     const a = ein.selectionStart ?? t.length;
-    if (!zustand.nachErgebnis && t.trim()) {
+    // eine unveränderte Zeile aus dem Verlauf: weiter blättern statt den Cursor zu bewegen
+    const blaettert = zustand.verlaufPos >= 0 && z.verlauf[zustand.verlaufPos]?.a === t;
+    // gerade gerechnet: die oberste Zeile im Verlauf ist schon zu sehen
+    if (zustand.nachErgebnis && z.verlauf[0]?.a === t) zustand.verlaufPos = 0;
+    if (!zustand.nachErgebnis && !blaettert && t.trim()) {
       for (const f of struktur(t, a)) {
         const ziel = (richtung < 0 ? OBEN : UNTEN)[f.name.replace(/\($/, '')]?.[f.idx];
         if (ziel === undefined || !f.grenzen[ziel]) continue;
@@ -239,11 +252,14 @@ export function taschenrechner({ speicher, sichern, werkzeuge = [] }) {
       case 'mplus': {
         const minus = zustand.shift; zustand.shift = false;
         let r;
-        try { r = ein.value.trim() && !zustand.nachErgebnis ? auswerten(einlesen(ein.value), umgebung(), z.winkel) : z.ans; } catch { r = null; }
+        try { r = ein.value.trim() && !zustand.nachErgebnis ? auswerten(einlesen(ein.value), umgebung(), z.winkel) : z.ans; }
+        catch (e) { fehlerZeigen(e instanceof RechenFehler ? e.message : 'Syntaxfehler'); break; }
         if (!r) { fehlerZeigen('Noch kein Ergebnis'); break; }
-        const m = z.vars.M ?? { f: 0, b: null };
-        z.vars.M = { f: m.f + (minus ? -r.f : r.f), b: null };
-        sichern(); break;
+        // wie gerechnet: M + Wert bzw. M − Wert, Brüche bleiben dabei genau
+        const m = z.vars.M ?? { f: 0, b: { z: 0, n: 1 } };
+        const summe = auswerten(einlesen(minus ? 'M-Ans' : 'M+Ans'), { M: m, Ans: wertAus(r) }, z.winkel);
+        z.vars.M = wertAus(summe);
+        sichern(); speicherZeigen('M', z.vars.M); break;
       }
       case 'del': {
         if (zustand.nachErgebnis) { zustand.nachErgebnis = false; auswahl(ein.value.length); }
@@ -282,7 +298,7 @@ export function taschenrechner({ speicher, sichern, werkzeuge = [] }) {
     if (b.dataset.v2) { vertikal(b.dataset.v2 === 'hoch' ? -1 : 1); statusZeichnen(); return; }
     druecke(TASTEN[+b.dataset.i]);
   });
-  huelle.addEventListener('pointerdown', (e) => { if (e.target.closest('.tr-taste, .tr-vars button')) e.preventDefault(); });
+  huelle.addEventListener('pointerdown', (e) => { if (e.target.closest('.tr-taste, .tr-vars button, .tr-status .chip')) e.preventDefault(); });
   // Klick in die Formel: Cursor an die angeklickte Stelle (auch in Zähler und Nenner)
   let mess = null;
   const positionAn = (cx, cy) => {
@@ -331,7 +347,7 @@ export function taschenrechner({ speicher, sichern, werkzeuge = [] }) {
     const b = e.target.closest('[data-v]');
     if (!b) return;
     const v = b.dataset.v;
-    if (zustand.ausstehend === 'sto') { z.vars[v] = wertAus(z.ans); sichern(); }
+    if (zustand.ausstehend === 'sto') { z.vars[v] = wertAus(z.ans); sichern(); speicherZeigen(v, z.vars[v]); }
     else einfuegen(v);
     zustand.alpha = false; zustand.ausstehend = null;
     varsZeichnen(); statusZeichnen();
@@ -357,6 +373,15 @@ export function taschenrechner({ speicher, sichern, werkzeuge = [] }) {
   huelle.addEventListener('keydown', (e) => e.stopPropagation());
 
   // ----- Verlauf -----
+  // Ein altes Ergebnis übernehmen: die Rechnung selbst, solange sie heute noch dasselbe ergibt.
+  // Hängt sie an Ans, einem Speicher oder dem Zufall, kommt der damalige Wert in die Eingabe.
+  const alsEingabe = (v) => {
+    if (!v.w || !/Ans|zufall|(?<![A-Za-z])[A-FMxy](?![a-z])/.test(v.a)) return `(${v.a})`;
+    const { f, b } = v.w;
+    if (b) return `(${new Bruch(b.z, b.n).ganz ? b.z : `${b.z}÷${b.n}`})`;
+    const [m, e] = String(f).split('e');
+    return `(${m.replace('.', ',')}${e ? `×10^${Number(e)}` : ''})`;
+  };
   const verlaufZeichnen = () => {
     verlaufBox.innerHTML = `<div class="tr-vl-kopf"><b>Verlauf</b><button id="trVlLeer" ${z.verlauf.length ? '' : 'disabled'}>Leeren</button><button id="trVlZu">Zurück</button></div>
       <div class="tr-vl-liste">${z.verlauf.length ? z.verlauf.map((v, i) => `<div class="tr-vl-eintrag"><button data-a="${i}" class="tr-vl-a">${katex(eingabeTex(v.a) || v.a)}</button><button data-e="${i}" class="tr-vl-e">${katex(`= ${v.t || v.e}`)}</button></div>`).join('') : '<p class="tr-vl-leer">Noch nichts gerechnet.</p>'}</div>`;
@@ -367,7 +392,7 @@ export function taschenrechner({ speicher, sichern, werkzeuge = [] }) {
     if (e.target.closest('#trVlZu')) { verlaufBox.hidden = true; return; }
     if (e.target.closest('#trVlLeer')) { z.verlauf = []; sichern(); verlaufZeichnen(); return; }
     if (a) { ein.value = z.verlauf[+a.dataset.a].a; zustand.nachErgebnis = false; verlaufBox.hidden = true; auswahl(ein.value.length); vorschau(); }
-    if (r) { verlaufBox.hidden = true; einfuegen(`(${z.verlauf[+r.dataset.e].a})`); }
+    if (r) { verlaufBox.hidden = true; einfuegen(alsEingabe(z.verlauf[+r.dataset.e])); }
   });
 
   // ----- Öffnen, Schließen, Verschieben -----
@@ -376,7 +401,8 @@ export function taschenrechner({ speicher, sichern, werkzeuge = [] }) {
     if (handy()) { huelle.style.left = huelle.style.top = ''; return; }
     const b = huelle.getBoundingClientRect();
     const x = Math.min(Math.max(0, z.x ?? 0), Math.max(0, innerWidth - b.width));
-    const y = Math.min(Math.max(0, z.y ?? 0), Math.max(0, innerHeight - 48));
+    // der Rechner bleibt ganz im Fenster, sonst fehlen unten die Zifferntasten
+    const y = Math.min(Math.max(0, z.y ?? 0), Math.max(0, innerHeight - b.height - 6));
     huelle.style.left = `${x}px`; huelle.style.top = `${y}px`;
   };
   const platzieren = () => {
@@ -401,6 +427,8 @@ export function taschenrechner({ speicher, sichern, werkzeuge = [] }) {
     begrenzen();
     z.x = parseFloat(huelle.style.left); z.y = parseFloat(huelle.style.top);
   });
+  // wächst der Rechner (Speicherzeile, Werkzeug), rückt er nach oben
+  if (window.ResizeObserver) new ResizeObserver(() => { if (!huelle.hidden && !ziehen) begrenzen(); }).observe(huelle);
   const ziehEnde = () => { if (ziehen) { ziehen = null; huelle.classList.remove('zieht'); sichern(); } };
   q('#trKopf').addEventListener('pointerup', ziehEnde);
   q('#trKopf').addEventListener('pointercancel', ziehEnde);
@@ -466,6 +494,13 @@ export function taschenrechner({ speicher, sichern, werkzeuge = [] }) {
   };
   q('#trZu').onclick = schliessen;
   const umschalten = () => (huelle.hidden ? oeffnen() : schliessen());
+  // Esc (und damit auch „Zurück“ am Handy) schließt zuerst den Rechner, nicht die Seite dahinter
+  window.addEventListener('keydown', (e) => {
+    if (e.key !== 'Escape' || huelle.hidden || e.target.closest?.('input, textarea')) return;
+    if (['suche', 'werkzeugMenue', 'klasseWahl'].some((id) => document.getElementById(id)?.hidden === false)) return;
+    e.preventDefault(); e.stopImmediatePropagation();
+    if (!wzMenue.hidden) wzZu(); else if (!verlaufBox.hidden) verlaufBox.hidden = true; else schliessen();
+  }, true);
 
   statusZeichnen();
   return { oeffnen, schliessen, umschalten, mitWerkzeug, istOffen: () => !huelle.hidden };

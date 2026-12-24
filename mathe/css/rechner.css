@@ -182,3 +182,25 @@
 .tr-wz-box .rw-kopf:not(:has(> :not(h1))) { display: none; }
 .tr-wz-box .rw-kopf { justify-content: flex-start; }
 .tr-wz-box .rw-regeln, .tr-wz-box .rw-kenn4 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+
+/* ---------- Rechner-Seiten: Handy und Touch ---------- */
+/* Lange Rechnungen lassen sich schieben, der Balken zeigt es an */
+.rw-tex { overflow-y: hidden; scrollbar-width: thin; scrollbar-color: #cbd5e1 transparent; }
+.rw-ergebnis .katex-display { overflow-x: auto; overflow-y: hidden; padding: 2px 0; }
+.rw-kenn b { overflow-wrap: anywhere; }
+.rw-kenn .katex { white-space: nowrap; }
+@media (max-width: 480px) {
+  .rw-tex { font-size: 15px; }
+  .rw-schritte p { margin-left: 0; }
+  /* LGS: eine Gleichung soll in eine Zeile passen */
+  .rw-gleichungen .rw-zeile { gap: 3px; flex-wrap: nowrap; }
+  .rw-gleichungen .rw-zeile input { width: 100%; min-width: 0; max-width: 52px; flex: 1 1 0; }
+  .rw-gleichungen .rw-nr { width: 18px; flex: none; }
+  .rw-gleichungen .rw-op { padding: 0; }
+}
+@media (pointer: coarse) {
+  .rw .rw-chip { height: 40px; }
+  .rw .rw-ast .symbol { width: 40px; height: 40px; }
+  .rw .rw-aeste-kopf, .rw .rw-ast { grid-template-columns: 14px 1fr 1fr 40px; }
+  .zufall-menue button { min-height: 42px; align-items: center; }
+}

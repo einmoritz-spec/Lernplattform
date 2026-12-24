@@ -86,3 +86,49 @@ for (const [art, erz] of Object.entries(ERZ)) {
 for (const [t, soll] of [['|x - 5| = |5 - x|', '\\mathbb{R}'], ['|x| = x', '\\left[0'], ['|x - 2| = 2 - x', '2\\right]'], ['|2x + 4| = -2x - 4', '-2\\right]']]) { const res = loeseGleichung(einlesen(t)); pruef(res.art === 'unendlich' && res.tex.includes(soll), `Intervall ${t} → ${res.tex}`); }
 console.log(`Löser Phase 3: ${n} Prüfungen – ${fehler ? fehler + ' Fehler' : 'alles richtig'}`);
 if (fehler) process.exitCode = 1;
+
+// ---------- Fälle aus der Durchsicht: feste Aufgaben mit bekannter Lösung ----------
+{
+  const { loese } = await import('../js/werkzeuge/loeser/index.js');
+  const L = (eingabe, extra = {}) => loese({ eingabe, grund: 'R', methodeG: 'passend', methodeT: 'vereinfachen', winkel: 'bogen', bereich: 'intervall', ...extra });
+  const n0 = n, f0 = fehler;
+  const hat = (e, stueck, extra) => { let t; try { t = L(e, extra).tex; } catch (x) { t = x.message; } pruef(t.replace(/\s/g, '').includes(stueck.replace(/\s/g, '')), `${e} → ${t} (erwartet ${stueck})`); };
+  const werte = (e, soll, extra) => { let w; try { w = L(e, extra).loesungen.map((x) => x.wert); } catch (x) { w = [NaN]; } pruef(w.length === soll.length && w.every((x, i) => Math.abs(x - soll[i]) < 1e-3), `${e} → ${w} (erwartet ${soll})`); };
+  // ganze Bereiche als Lösung
+  hat('sqrt(x^2)=x', '[0;\\,\\infty');
+  hat('sqrt((x-1)^2)=x-1', '[1;\\,\\infty');
+  hat('|x+1|+|x-1|=2', '[-1;\\,1\\right]');
+  hat('2ln(x)=ln(x^2)', ']0;\\,\\infty');
+  hat('1^x=1', '\\mathbb{R}');
+  // Zahlen ohne Variable
+  werte('log_2(16)=x', [4]);
+  werte('x=sqrt(16)', [4]);
+  werte('|-2|x=4', [2]);
+  werte('sqrt(2)x=4', [2 * Math.SQRT2]);
+  werte('log_x(8)=3', [2]);
+  werte('3ln(x-3)-2=-2', [4]);
+  // Winkel
+  werte('sin(pi*x)=0', [0, 1, 2, 3, 4, 5, 6]);
+  werte('sin(x)=cos(x)', [Math.PI / 4, 5 * Math.PI / 4]);
+  werte('sin(x)*cos(x)=0', [0, Math.PI / 2, Math.PI, 3 * Math.PI / 2]);
+  werte('2sin(x)^2+3cos(x)=0', [2 * Math.PI / 3, 4 * Math.PI / 3]);
+  werte('sin(x)=sin(2x)', [0, Math.PI / 3, Math.PI, 5 * Math.PI / 3]);
+  werte('x=cos(x)', [0.739085]);
+  werte('x+sin(x)=1', [0.982788], { winkel: 'grad' });
+  hat('sin(x)^2+cos(x)^2=1', '\\mathbb{R}');
+  // Ungleichungen
+  hat('sin(x)>0,5', ']30^\\circ;\\,150^\\circ\\right[', { winkel: 'grad' });
+  pruef(!L('sin(x)>0,5', { winkel: 'grad' }).tex.includes('infty'), 'Winkelungleichung bleibt in einer Runde');
+  hat('sin(x)>0', ']0;\\,\\pi\\right[', { bereich: 'alle' });
+  hat('tan(x)>0', ']0;\\,\\frac{\\pi}{2}\\right[');
+  hat('|x|<=x', '[0;\\,\\infty');
+  hat('|x-2|<=2-x', ']-\\infty;\\,2\\right]');
+  hat('|x+1|+|x-1|<=2', '[-1;\\,1\\right]');
+  hat('x^(1/2)<=2', '[0;\\,4\\right]');
+  // Terme
+  hat('sqrt(x^2)', '\\left|x\\right|');
+  hat('|-5|+3', '8');
+  hat('ln(e^3)', '3');
+  console.log(`Feste Fälle: ${n - n0} Prüfungen, ${fehler - f0} Fehler`);
+  if (fehler > f0) process.exitCode = 1;
+}

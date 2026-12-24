@@ -1,26 +1,76 @@
 // Gemeinsame Bausteine der Rechner-Werkzeuge (Eingabe lesen, Zahlen setzen, Rechenweg anzeigen)
 
-import { Bruch } from '../core/bruch.js';
+import { Bruch, kgV } from '../core/bruch.js';
+import { loesePolynom } from '../core/loesen.js';
 import { formel, mitFormeln } from '../ui/formel.js';
 
 // "3", "-1,5", "2/3", "-4/6", "30%" → Bruch (leer = 0, ungültig = null)
-export function lies(t) {
-  let s = String(t).trim().replace(/\s/g, '').replace('−', '-').replace(',', '.');
+// Ungültig sind auch ein Nenner 0 und Zahlen ab einer Billion (dann wäre nicht mehr exakt zu rechnen).
+// tausender: "1.000" gilt als tausend (sonst nur, wenn eindeutig: "1.000.000" oder "1.000,5")
+export function lies(t, { tausender = false } = {}) {
+  let s = String(t).trim().replace(/\s/g, '').replace(/−/g, '-');
+  s = s.replace(/(^|\/)([+-]?[1-9]\d{0,2}(?:\.\d{3})+)(?=(,\d*)?%?($|\/))/g, (m, v, zahl, komma) => (tausender || komma || zahl.indexOf('.') !== zahl.lastIndexOf('.') ? v + zahl.replace(/\./g, '') : m));
+  s = s.replace(/,/g, '.');
   if (!s || s === '+') return new Bruch(0);
   if (s === '-') return new Bruch(-1);
   let teiler = 1;
   if (s.endsWith('%')) { s = s.slice(0, -1); teiler = 100; }
-  const m = /^([+-]?\d*\.?\d+)(?:\/(\d*\.?\d+))?$/.exec(s);
+  const m = /^([+-]?(?:\d+\.?\d*|\.\d+))(?:\/([+-]?(?:\d+\.?\d*|\.\d+)))?$/.exec(s);
   if (!m) return null;
-  let z = Bruch.ausDezimal(parseFloat(m[1]));
-  if (m[2]) z = z.div(Bruch.ausDezimal(parseFloat(m[2])));
+  const za = parseFloat(m[1]), ne = m[2] === undefined ? 1 : parseFloat(m[2]);
+  if (!(Math.abs(za) < 1e12 && Math.abs(ne) < 1e12)) return null;
+  const n = Bruch.ausDezimal(ne);
+  if (n.null) return null;
+  const z = Bruch.ausDezimal(za).div(n);
   return teiler === 1 ? z : z.div(new Bruch(teiler));
 }
 
-// Dezimalzahl, deutsch gesetzt (für TeX bzw. Text), mit fester Stellenzahl
+// Text für HTML und für Attribute entschärfen
+export const esc = (t) => String(t).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+
+// Schreibweise „f(x) = …“ oder „y = …“ vor einem Funktionsterm weglassen
+export const ohneKopf = (t) => String(t).replace(/^\s*(?:[a-zA-Z]'*\s*\(\s*x\s*\)|y)\s*=/, '');
+
+// Alle reellen Nullstellen eines Polynoms. Exakt, wenn es mit Schulverfahren geht,
+// sonst genähert. Findet auch doppelte Nullstellen und solche weit außen.
+export function reelleNullstellen(p) {
+  if (p.grad < 1) return [];
+  const nenner = p.k.reduce((m, c) => kgV(m, c.n), 1);
+  // bei sehr großen Zahlen würde die Teilersuche den Browser blockieren
+  if (p.k.every((c) => Math.abs((c.z * nenner) / c.n) <= 1e7)) {
+    const r = loesePolynom(p);
+    if (r.exakt) return r.loesungen;
+  }
+  return numerisch(p.k.map((c) => c.wert)).map((x) => ({ wert: x, rational: false, text: () => String(+x.toFixed(4)).replace('.', ',').replace('-', '−'), tex: () => `\\approx ${dezTex(x, 4)}` }));
+}
+
+// Zwischen den Nullstellen der Ableitung ist das Polynom monoton: dort wird halbiert
+function numerisch(k) {
+  const n = k.length - 1;
+  if (n < 1) return [];
+  if (n === 1) return [-k[0] / k[1]];
+  const wert = (x) => k.reduce((s, c, i) => s + c * x ** i, 0);
+  const rausch = (x) => 1e-11 * k.reduce((s, c, i) => s + Math.abs(c * x ** i), 0);
+  const R = 1 + Math.max(...k.slice(0, n).map((c) => Math.abs(c / k[n])));
+  const stellen = [-R, ...numerisch(k.slice(1).map((c, i) => c * (i + 1))), R];
+  const art = stellen.map((x) => { const y = wert(x); return Math.abs(y) <= rausch(x) ? 0 : Math.sign(y); });
+  const r = [];
+  for (let i = 0; i < stellen.length; i++) {
+    if (art[i] === 0) r.push(stellen[i]);
+    if (i + 1 < stellen.length && art[i] * art[i + 1] < 0) {
+      let lo = stellen[i], hi = stellen[i + 1];
+      for (let j = 0; j < 100; j++) { const m = (lo + hi) / 2; if (Math.sign(wert(m)) === art[i]) lo = m; else hi = m; }
+      r.push((lo + hi) / 2);
+    }
+  }
+  return r.filter((x, i) => i === 0 || x - r[i - 1] > 1e-7);
+}
+
+// Dezimalzahl, deutsch gesetzt (für TeX bzw. Text), mit höchstens st Stellen
 export const dezTex = (x, st = 2) => {
   const r = Math.round(x * 10 ** st) / 10 ** st;
-  return (Object.is(r, -0) ? 0 : r).toFixed(st).replace(/\.?0+$/, '').replace('.', '{,}');
+  const t = (Object.is(r, -0) ? 0 : r).toFixed(st);
+  return (t.includes('.') ? t.replace(/\.?0+$/, '') : t).replace('.', '{,}');
 };
 export const dezText = (x, st = 2) => dezTex(x, st).replace('{,}', ',').replace('-', '−');
 
@@ -38,7 +88,7 @@ export const kl = (b) => (b.vz < 0 ? `(${b.tex()})` : b.tex());
 // Ganzzahl-Wurzel: √(z) = k·√m mit quadratfreiem m
 export function wurzelZerlegen(z) {
   let k = 1, m = z;
-  for (let i = 2; i * i <= m; i++) while (m % (i * i) === 0) { m /= i * i; k *= i; }
+  for (let i = 2; i <= 1e6 && i * i <= m; i++) while (m % (i * i) === 0) { m /= i * i; k *= i; }
   return { k, m };
 }
 
@@ -61,7 +111,7 @@ export function grafikSvg(f, { x0, x1, punkte = [], flaeche = null, W = 560, H =
   const ys = Array.from({ length: n + 1 }, (_, i) => f(x0 + ((x1 - x0) * i) / n)).filter(Number.isFinite);
   let y0 = Math.min(0, ...ys, ...punkte.map((p) => p.y)), y1 = Math.max(0, ...ys, ...punkte.map((p) => p.y));
   // extreme Ausreißer abfangen
-  const grenze = 4 * (Math.max(...punkte.map((p) => Math.abs(p.y)), 1));
+  const grenze = punkte.length ? 4 * Math.max(...punkte.map((p) => Math.abs(p.y)), 1) : Infinity;
   y0 = Math.max(y0, -grenze * 3); y1 = Math.min(y1, grenze * 3);
   const pad = (y1 - y0 || 2) * 0.12; y0 -= pad; y1 += pad;
   const X = (x) => rand + ((x - x0) / (x1 - x0)) * (W - 2 * rand), Y = (y) => H - rand - ((y - y0) / (y1 - y0)) * (H - 2 * rand);

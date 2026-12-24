@@ -290,5 +290,43 @@ body[data-rechner-sperre="1"] #knopfRechner { opacity: .4; }
   .arb-konfig .arb-karte-gross > .arb-themen { grid-column: 1; grid-row: 3 / 5; max-height: calc(100vh - 250px); overflow-y: auto; scrollbar-width: thin; }
   .arb-konfig .arb-karte-gross > .arb-reihen { grid-column: 2; grid-row: 1 / 4; grid-template-columns: 1fr; position: sticky; top: calc(var(--kh, 60px) + 16px); }
   .arb-konfig .arb-karte-gross > #arbBauen { grid-column: 2; grid-row: 4; align-self: end; }
+  .arb-konfig .arb-karte-gross > #arbHinweis { grid-column: 2; grid-row: 5; }
 }
 .arb-gruppe summary small { white-space: nowrap; }
+
+/* Angefangene Arbeit, Hinweise, Zeitablauf */
+.arb-laufend { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; background: #fff7ed; border: 1px solid #fed7aa; border-radius: 14px; padding: 12px 14px; margin-bottom: 12px; }
+.arb-laufend > span { flex: 1 1 240px; display: flex; flex-direction: column; line-height: 1.35; }
+.arb-laufend small { color: #7c2d12; font-size: 13px; }
+.arb-hinweis { margin: 0; color: var(--grau); font-size: 13.5px; text-align: center; }
+.arb-hinweis[hidden] { display: none; }
+.arb-hinweis.warn { text-align: left; background: #fff7ed; border: 1px solid #fed7aa; color: #7c2d12; border-radius: 12px; padding: 10px 14px; margin-bottom: 12px; }
+.arb-zeit-um { margin: 0; padding: 9px 24px; background: #fff1f2; border-bottom: 1px solid #fecdd3; color: #9f1239; font-weight: 650; font-size: 14px; }
+.arb-zeit-um[hidden] { display: none; }
+.arb-vreihen { margin: 2px 0 4px; color: var(--text); }
+.arb-vergleich > div { min-width: 0; overflow-x: auto; }
+.arb-vekt { display: inline-block; white-space: nowrap; }
+.arb-tab { margin: 4px 0 0; }
+.arb-ergebnis .arb-vbild { max-width: 560px; }
+@media (pointer: coarse) {
+  .arb-vwerk button { width: 40px; height: 40px; }
+  .arb-unter button { padding: 10px 14px; }
+}
+/* Druck: eine Aufgabe darf über zwei Seiten laufen, eine Teilaufgabe nicht */
+.dr-aufgabe { break-inside: auto; }
+.dr-aufgabe > header, .dr-aufgabe > p, .dr-aufgabe > .arb-tex { break-after: avoid; break-inside: avoid; }
+.dr-bild, .dr-teil { break-inside: avoid; }
+.dr-platz { margin: 6px 0 0 26px; border: 1px solid #cbd5e1; border-radius: 0; background-image: linear-gradient(#dbe2ea 1px, transparent 1px), linear-gradient(90deg, #dbe2ea 1px, transparent 1px); background-size: 5mm 5mm; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+.dr-platz + .dr-felder, .dr-platz + .dr-tab { margin-top: 10px; }
+@media screen and (max-width: 640px) {
+  .dr-blatt { padding: 16px 14px; }
+  .dr-name { flex-direction: column; gap: 10px; }
+  .dr-reihen > div { flex-wrap: wrap; gap: 4px 16px; }
+}
+.arb-vkarte > header { flex-wrap: wrap; row-gap: 4px; }
+.arb-vkarte > header b, .arb-p { white-space: nowrap; }
+@media (max-width: 420px) { .arb-lauf .arb-leiste h1 { visibility: hidden; font-size: 0; } }
+.arb-vergleich { overflow-wrap: anywhere; }
+.arb-profil2 .arb-profil { align-content: start; }
+.arb-tab { overflow-wrap: normal; }
+.arb-tab th, .arb-tab td { padding: 4px 8px; min-width: 40px; }

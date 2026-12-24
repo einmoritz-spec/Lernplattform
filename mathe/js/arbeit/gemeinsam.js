@@ -59,7 +59,7 @@ export function reihen(frage, zeilen, optionen, { p, afb = 2, loesung = '', tipp
 }
 export const WF = [{ id: 'w', text: 'wahr' }, { id: 'f', text: 'falsch' }];
 export function wahrfalsch(frage, aussagen, { afb = 2, loesung } = {}) {
-  const l = loesung ?? aussagen.map((a, i) => `${i + 1}. ${a.wahr ? 'wahr' : 'falsch'}${a.grund ? ` – ${a.grund}` : ''}`).join('<br>');
+  const l = loesung ?? aussagen.map((a, i) => `${i + 1}. ${a.wahr ? 'wahr' : 'falsch'}${a.grund ? `: ${a.grund}` : ''}`).join('<br>');
   return reihen(frage, aussagen.map((a, i) => ({ label: `${i + 1}. ${a.text}`, soll: a.wahr ? 'w' : 'f' })), WF, { afb, loesung: l });
 }
 // Zahlenschritt mit eigener Prüfung (mehrere richtige Antworten möglich); felder[].soll ist eine Musterlösung

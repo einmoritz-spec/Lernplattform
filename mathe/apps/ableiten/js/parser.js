@@ -13,6 +13,11 @@ const SUPERSCRIPTS = { '⁰': '0', '¹': '1', '²': '2', '³': '3', '⁴': '4', 
 
 function normalize(raw) {
   return String(raw)
+    .replace(/^\s*(?:y|[a-z]\s*\(\s*x\s*\))\s*=/i, '')     // „f(x) =“ oder „y =“ davor ist erlaubt
+    .replace(/\*\*/g, '^')
+    .replace(/[:÷]/g, '/')
+    .replace(/√/g, 'sqrt')
+    .replace(/⁻([⁰¹²³⁴⁵⁶⁷⁸⁹]+)/g, (_, m) => '^(-' + [...m].map((c) => SUPERSCRIPTS[c]).join('') + ')')
     .replace(/[⁰¹²³⁴⁵⁶⁷⁸⁹]+/g, (m) => '^' + [...m].map((c) => SUPERSCRIPTS[c]).join(''))
     .replace(/,/g, '.')
     .replace(/[·×]/g, '*')
@@ -26,7 +31,7 @@ function splitIdentifier(id) {
   let rest = id.toLowerCase();
   while (rest.length) {
     const name = NAMES.find((n) => rest.startsWith(n));
-    if (!name) throw new Error(`Unbekannt: „${id}“`);
+    if (!name) throw new Error(`„${id}“ kenne ich nicht. Die Variable heißt x.`);
     parts.push(name);
     rest = rest.slice(name.length);
   }
@@ -59,7 +64,7 @@ export function tokenizeRaw(raw) {
       continue;
     }
     if ('+-*/^()'.includes(ch)) { tokens.push({ type: 'OP', value: ch, text: ch }); i++; continue; }
-    throw new Error(`Ungültiges Zeichen „${ch}“`);
+    throw new Error(ch === '|' ? 'Für den Betrag tippe abs(x).' : `Ungültiges Zeichen „${ch}“`);
   }
   return tokens;
 }
@@ -72,6 +77,10 @@ function withImplicitMultiplication(tokens) {
     if (!next) return;
     const endsFactor = cur.type === 'NUM' || cur.type === 'VAR' || (cur.type === 'OP' && cur.value === ')');
     const startsFactor = next.type === 'VAR' || next.type === 'FUNC' || next.type === 'NUM' || (next.type === 'OP' && next.value === '(');
+    // „3 4“ oder „x2“ ist fast immer ein Tippfehler, nicht Malrechnen
+    if (next.type === 'NUM' && !next.constant && (cur.type === 'VAR' || (cur.type === 'NUM' && !cur.constant))) {
+      throw new Error(cur.type === 'VAR' ? 'Nach x fehlt ein Zeichen. Für x² tippe x^2.' : 'Zwischen zwei Zahlen fehlt ein Rechenzeichen.');
+    }
     if (endsFactor && startsFactor) out.push({ type: 'OP', value: '*' });
   });
   return out;
@@ -119,7 +128,7 @@ export function compile(raw) {
     if (t.type === 'FUNC') {
       pos++;
       const fn = FUNCTIONS[t.value];
-      if (!isOp('(')) throw new Error(`Nach „${t.value}“ fehlt „(“`);
+      if (!isOp('(')) throw new Error(`Nach ${t.value} fehlt eine Klammer, zum Beispiel ${t.value}(x).`);
       pos++;
       const arg = expression();
       if (!isOp(')')) throw new Error(`„)“ fehlt bei ${t.value}(…)`);
@@ -156,7 +165,7 @@ function prettyTokens(t) {
         i += 2;
       } else out += num(tok);
     } else if (tok.type === 'VAR') out += '<i>x</i>';
-    else if (tok.type === 'FUNC') out += `<span class="fn">${tok.value}</span>`;
+    else if (tok.type === 'FUNC') out += `<span class="fn">${tok.value === 'sqrt' ? '√' : tok.value}</span>`;
     else if (tok.value === '^') {
       const n = t[i + 1];
       if (n?.value === '(') {

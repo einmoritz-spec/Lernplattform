@@ -6,7 +6,7 @@ import { Zahl } from './zahl.js';
 import { Polynom, alsPolynom } from './polynom.js';
 import { loesePolynom } from './loesen.js';
 import { auswerten, variablen } from './ausdruck.js';
-import { derivative, secondDerivative, findRoots } from './numerik.js';
+import { derivative, secondDerivative, findRoots, stetigBei, hatLuecke } from './numerik.js';
 
 const dez = (x, n = 2) => {
   const r = Math.abs(x) < 0.5 * 10 ** -n ? 0 : +x.toFixed(n);
@@ -90,6 +90,7 @@ export class Kurve {
     }
     const d = Math.max(0.01, (ber.xMax - ber.xMin) * 0.002);
     for (const x of findRoots(this.fp, ber.xMin, ber.xMax, 1200)) {
+      if (!stetigBei(this.f, x)) continue;   // Polstelle, kein Extrempunkt
       const l = this.fp(x - d), r = this.fp(x + d);
       if (l > 0 && r < 0) liste.push(punkt(x, this.f(x), { art: 'HP' }));
       else if (l < 0 && r > 0) liste.push(punkt(x, this.f(x), { art: 'TP' }));
@@ -115,14 +116,27 @@ export class Kurve {
     }
     const d = Math.max(0.02, (ber.xMax - ber.xMin) * 0.004);
     for (const x of findRoots(this.fpp, ber.xMin, ber.xMax, 1200)) {
+      // Knick oder Polstelle: kein Wendepunkt
+      const h = 2e-3 * Math.max(1, Math.abs(x)), sprung = Math.abs(this.fp(x + h) - this.fp(x - h));
+      if (!stetigBei(this.f, x) || !(sprung < Math.max(0.05, 0.05 * Math.abs(this.fp(x))))) continue;
       const l = this.fpp(x - d), r = this.fpp(x + d);
       if (Math.abs(l) > 1e-3 && Math.abs(r) > 1e-3 && l * r < 0) liste.push(punkt(x, this.f(x), { art: Math.abs(this.fp(x)) < 1e-6 ? 'SP' : 'WP', m: this.fp(x) }));
     }
     return liste;
   }
 
+  // Hat der Graph bei x0 eine Tangente? (definiert, ohne Knick, nicht senkrecht)
+  glattBei(x0) {
+    if (this.poly) return true;
+    if (!stetigBei(this.f, x0)) return false;
+    const h = 1e-6 * Math.max(1, Math.abs(x0)), y = this.f(x0);
+    const l = (y - this.f(x0 - h)) / h, r = (this.f(x0 + h) - y) / h;
+    return Math.abs(l - r) < 1e-3 * (1 + Math.abs(l) + Math.abs(r)) && Math.abs(l) < 1e5;
+  }
+
   // Tangente an der Stelle x0: y = m·x + n
   tangente(x0) {
+    if (!this.glattBei(x0)) return { fehlt: true, x0, y0: this.f(x0), tex: `\\text{keine Tangente bei } x = ${dez(x0)}` };
     const xb = Math.abs(x0 * 100 - Math.round(x0 * 100)) < 1e-9 ? Bruch.ausDezimal(+x0.toFixed(2)) : null;
     if (this.poly && xb) {
       const m = this.poly.ableitung().wertExakt(xb), y0 = this.poly.wertExakt(xb);
@@ -135,7 +149,8 @@ export class Kurve {
 
   normale(x0) {
     const t = this.tangente(x0);
-    if (Math.abs(t.m) < 1e-12) return { senkrecht: true, x0, y0: t.y0, tex: `x = ${dez(x0)}` };
+    if (t.fehlt) return { ...t, tex: `\\text{keine Normale bei } x = ${dez(x0)}` };
+    if (Math.abs(t.m) < 1e-9) return { senkrecht: true, x0, y0: t.y0, tex: `x = ${dez(x0)}` };
     if (this.poly && t.exakt) {
       const xb = Bruch.ausDezimal(+x0.toFixed(2));
       const mT = this.poly.ableitung().wertExakt(xb);
@@ -155,23 +170,30 @@ export class Kurve {
       const w = F.wertExakt(Bruch.ausDezimal(+b.toFixed(2))).sub(F.wertExakt(Bruch.ausDezimal(+a.toFixed(2))));
       return { wert: w.wert, tex: w.ganz || w.n <= 1000 ? w.tex() : `\\approx ${dez(w.wert, 3)}`, exakt: true };
     }
+    const lo = Math.min(a, b), hi = Math.max(a, b);
+    if (!this.poly && hatLuecke(this.f, lo, hi)) return { wert: NaN, tex: '', exakt: false, fehlt: true };
     const n = 2000, h = (b - a) / n;
-    let s = this.f(a) + this.f(b);
-    for (let i = 1; i < n; i++) s += (i % 2 ? 4 : 2) * this.f(a + i * h);
+    // Randwerte bei behebbaren Lücken knapp daneben nehmen
+    const rand = (x, d) => (Number.isFinite(this.f(x)) ? this.f(x) : this.f(x + d * 1e-12));
+    let s = rand(a, h) + rand(b, -h);
+    for (let i = 1; i < n; i++) s += (i % 2 ? 4 : 2) * rand(a + i * h, h);
     const w = (s * h) / 3;
     return { wert: w, tex: `\\approx ${dez(w, 3)}`, exakt: false };
   }
 }
 
+// y = m·x + n; krumme Werte als Dezimalzahl
 function geradeTex(m, n) {
-  const zahl = (v) => (v instanceof Bruch ? v : null);
-  const M = zahl(m), N = zahl(n);
-  const mTex = M ? (M.eq(1) ? '' : M.eq(-1) ? '-' : M.tex()) : dez(m);
-  const nW = N ? N.wert : n;
-  const mW = M ? M.wert : m;
-  if (Math.abs(mW) < 1e-12) return `y = ${N ? N.tex() : dez(n)}`;
-  const nTex = Math.abs(nW) < 1e-12 ? '' : `${nW < 0 ? ' - ' : ' + '}${N ? N.abs().tex() : dez(Math.abs(n))}`;
-  return `y = ${mTex}x${nTex}`;
+  const exakt = m instanceof Bruch && n instanceof Bruch && m.n <= 100 && n.n <= 100;
+  const mW = m instanceof Bruch ? m.wert : m, nW = n instanceof Bruch ? n.wert : n;
+  const gl = m instanceof Bruch && n instanceof Bruch ? '=' : '\\approx';
+  const zahl = (v, w) => (exakt ? v.tex() : dez(w));
+  if (Math.abs(mW) < 1e-9) return `y ${gl} ${zahl(n, nW)}`;
+  let mTex = exakt ? m.tex() : dez(mW);
+  if (mTex === '1') mTex = ''; else if (mTex === '-1') mTex = '-';
+  let nTex = exakt ? n.abs().tex() : dez(Math.abs(nW));
+  nTex = nTex === '0' ? '' : `${nW < 0 ? ' - ' : ' + '}${nTex}`;
+  return `y ${gl} ${mTex}x${nTex}`;
 }
 
 // Schnittpunkte zweier Kurven

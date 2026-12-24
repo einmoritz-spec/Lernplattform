@@ -27,6 +27,21 @@ export function normalisieren(s) {
     .replace(/,/g, '.');
 }
 
+// Buchstabenfolgen ohne Malzeichen trennen: "xy" = x·y, "2πx", "πsin(30)".
+// Ein Funktionsname gilt nur direkt vor der Klammer (bei Wurzeln auch ohne).
+function namen(folge, danach) {
+  const teile = [];
+  for (let i = 0; i < folge.length;) {
+    const rest = folge.slice(i);
+    const wurzelName = ['sqrt', 'cbrt'].find((n) => rest.startsWith(n));
+    const funktionsName = danach === '(' && (FUNKTIONEN.has(rest) || ['ggT', 'kgV', 'nCr', 'nPr'].includes(rest));
+    const n = funktionsName ? rest : wurzelName || (rest.startsWith('Ans') ? 'Ans' : rest.startsWith('pi') ? 'pi' : rest[0]);
+    teile.push(n);
+    i += n.length;
+  }
+  return teile;
+}
+
 function zerlegen(s) {
   const tok = [];
   const re = /(\d+\.?\d*|\.\d+)|([□‸])|([A-Za-z_]+)|([+\-*\/^!%(),;=°])|(.)/g;
@@ -34,7 +49,7 @@ function zerlegen(s) {
   while ((m = re.exec(s))) {
     if (m[1] !== undefined) tok.push({ t: 'zahl', z: m[1] });
     else if (m[2] !== undefined) tok.push({ t: 'name', n: m[2] });
-    else if (m[3] !== undefined) tok.push({ t: 'name', n: m[3] });
+    else if (m[3] !== undefined) for (const n of namen(m[3], s[re.lastIndex])) tok.push({ t: 'name', n });
     else if (m[4] !== undefined) tok.push({ t: 'op', o: m[4] === ',' ? ';' : m[4] });
     else throw fehler('Syntaxfehler');
   }
@@ -73,7 +88,11 @@ export function einlesen(text) {
     let a = vorzeichen();
     for (;;) {
       if (ist('*') || ist('/')) { const o = tok[p++].o; a = { t: 'bin', o, a, b: vorzeichen() }; }
-      else if (beginntOperand()) a = { t: 'bin', o: '*', a, b: potenz(), still: true }; // 2π, 3(4+1), 2sin(30)
+      else if (beginntOperand()) {
+        // zwei Zahlen direkt hintereinander ("2,5,3") sind ein Tippfehler, kein Malnehmen
+        if (tok[p].t === 'zahl' && tok[p - 1].t === 'zahl') throw fehler('Syntaxfehler');
+        a = { t: 'bin', o: '*', a, b: potenz(), still: true }; // 2π, 3(4+1), 2sin(30)
+      }
       else break;
     }
     return a;
@@ -217,7 +236,12 @@ function ausw(k, env, ctx) {
       return typeof v === 'number' ? wert(v) : wert(v.f, v.b ? new Bruch(v.b.z, v.b.n) : null);
     }
     case 'neg': { const a = ausw(k.a, env, ctx); return wert(-a.f, a.b ? a.b.neg() : null); }
-    case 'grad': { const a = ausw(k.a, env, ctx); return w === 'rad' ? wert((a.f * Math.PI) / 180) : a; }
+    case 'grad': {
+      // Gradzahl in das eingestellte Winkelmaß umrechnen
+      const a = ausw(k.a, env, ctx);
+      if (w === 'rad') return wert((a.f * Math.PI) / 180);
+      return w === 'gra' ? wert((a.f * 10) / 9, exakt(a, wert(0, new Bruch(10, 9)), (x, y) => x.mul(y))) : a;
+    }
     case 'fak': {
       const a = ausw(k.a, env, ctx);
       const n = ganzArg(a, 'x!');
@@ -441,7 +465,8 @@ export function zahlText(v) {
     return { m: String(Number(m)), e: parseInt(e, 10) };
   }
   let s = Number(v.toPrecision(10)).toString();
-  if (s.includes('e')) s = Number(v.toPrecision(10)).toFixed(10).replace(/0+$/, '').replace(/\.$/, '');
+  // sehr kleine Zahlen ausschreiben, ohne Stellen zu verlieren
+  if (s.includes('e')) s = v.toFixed(Math.min(20, 9 - Math.floor(Math.log10(a)))).replace(/0+$/, '').replace(/\.$/, '');
   return s;
 }
 
@@ -463,7 +488,7 @@ function wurzelForm(v) {
   for (let q = 1; q <= 24; q++) {
     const p = v2 * q * q;
     const pr = Math.round(p);
-    if (pr < 1 || pr > 20000 || Math.abs(p - pr) > 1e-8 * Math.max(1, p)) continue;
+    if (pr < 1 || pr > 20000 || Math.abs(p - pr) > 1e-11 * Math.max(1, p)) continue;
     // pr = a²·m
     let a = 1, m = pr;
     for (let i = 2; i * i <= m; i++) while (m % (i * i) === 0) { m /= i * i; a *= i; }
