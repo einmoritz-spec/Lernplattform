@@ -711,7 +711,7 @@ function lineaturGroesse(art, fam, fallback) {
    Nur aus einer festen Liste von Elementen und Merkmalen neu aufgebaut (Blätter kommen auch von anderen, kein fremder Code);
    ist etwas anderes darin, bleibt es ein gewöhnliches Bild. Ersetzt werden nur Arial, Andika, sans-serif und fehlende Angaben:
    Wer eine andere Schrift nennt (Georgia auf einem Zifferblatt, Helvetica auf einem Plakat), meint sie und behält sie. */
-const SVGB_EL = new Set("svg g path line rect text tspan circle ellipse polygon polyline defs use title desc".split(" "));
+const SVGB_EL = new Set("svg g path line rect text tspan circle ellipse polygon polyline defs use image title desc".split(" "));
 const SVGB_AT = new Set("viewBox transform d x y x1 x2 y1 y2 dx dy cx cy r rx ry points width height id href fill fill-opacity fill-rule stroke stroke-width stroke-opacity stroke-linecap stroke-linejoin stroke-miterlimit stroke-dasharray stroke-dashoffset opacity font-size text-anchor preserveAspectRatio".split(" "));
 const SVGB_WEG = new Set("xmlns xmlns:xlink version class role aria-label aria-hidden font-family font-weight font-style xml:space".split(" "));
 const svgbCache = new Map(); let svgbNr = 0;
@@ -746,6 +746,7 @@ function svgbLesen(src, fam) {
       if (SVGB_WEG.has(name)) continue;
       if (!SVGB_AT.has(name) || /url\(|javascript:/i.test(v)) nein();
       if (e === el && ["viewBox", "width", "height", "x", "y", "preserveAspectRatio"].includes(name)) continue;
+      if (name === "href" && n === "image") { if (!/^data:image\/(png|jpe?g|webp);base64,[\w+/=\s]+$/i.test(v)) nein(); at += ` href="${v.replace(/\s+/g, "")}"`; continue; }   // eingebettetes Foto
       if (name === "href") { if (v[0] !== "#") nein(); at += ` href="#\u0001${x(v.slice(1))}"`; continue; }
       if (name === "id") { at += ` id="\u0001${x(v)}"`; continue; }
       if (name === "font-size" && (n === "text" || n === "tspan")) continue;

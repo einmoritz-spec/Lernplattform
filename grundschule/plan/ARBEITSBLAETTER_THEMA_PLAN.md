@@ -37,6 +37,13 @@ Server im Repo-Ordner: `python3 -m http.server 8765`. Dann `node tools/beispiels
 8. **Gut gestaltet**: eine Seite, zu 65 bis 95 % gefüllt, ruhig, klare Reihenfolge. Nur wenn es der Sache dient, zwei Seiten.
 9. **Sicher**: Bei Versuchen, Werkzeug, Lebensmitteln und Garten steht der nötige Hinweis auf dem Blatt.
 
-**Lieber kein Blatt als ein schwaches.** Passt zu einem Thema in einer Klasse kein sinnvolles Blatt (weil Sprechen, Spielen oder Bauen der Kern ist), bleibt die Lücke mit Begründung in der Liste unten.
+**Lieber kein Blatt als ein schwaches.** Passt zu einem Thema in einer Klasse kein sinnvolles Blatt (weil Sprechen, Spielen oder Bauen der Kern ist), bleibt die Lücke mit Begründung im Abschnitt „Stand“.
 
 Nicht verwenden: geheimschrift, buchstabensalat, umrisse, suchsel, scheinwirklich, eigen, kreuzwort in Klasse 1 und die gesperrten `modus`-Werte aus `bausteine.md`.
+
+## Stand (24.12.2026)
+- 348 Blätter in 174 Themen. Damit gibt es zu jedem der 208 Themen für jede seiner Klassen mindestens ein Blatt mit Differenzierung. Weggelassen wurde nichts.
+- Jedes Blatt wurde nach dem Bauen von jemand anderem gelöst und am Bild geprüft; rund 130 wurden dabei verbessert.
+- Nicht im Unterricht erprobt. Versuche (Ballon, Hebel, Filzprobe, Reißprobe, Saatversuch) sind nur auf dem Papier geprüft.
+- In Originalgröße (100 %) drucken: Geodreieck und Zirkel 4, Pläne und Karten 3, Messen und Anreißen 2, Falten und Falzen 4, Bienenfreundlich 4.
+- `pruefen` merkt nicht: Bild vor der falschen Aufgabe, abgeschnittene Bildteile, winzige oder überlaufende Lösungen, fehlende Kreuze in der Lösung. Das sieht man nur am Bild.
