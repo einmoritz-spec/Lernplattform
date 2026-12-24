@@ -28,7 +28,7 @@ function make(f, recent, data){
     const task = pick(f.aufgaben), w = pick(pool), key = task + ':' + w.en;
     if(recent.includes(key)) continue;
     const base = { word: { en: w.en, de: w.de }, info: `${w.en} = ${w.de} · Thema: ${w.themeTitle}`, key };
-    if(task === 'deen') return { ...base, type: 'type', question: `${w.de} – auf Englisch:`, answers: [...new Set([w, ...data.filter(x => x.de === w.de)].flatMap(x => enAlts(x.en)))], badge: 'Deutsch → Englisch' };
+    if(task === 'deen') return { ...base, type: 'type', question: `${w.de}${w.hint ? ` (${w.hint})` : ''} – auf Englisch:`, answers: [...new Set([w, ...data.filter(x => x.de === w.de)].flatMap(x => enAlts(x.en)))], badge: 'Deutsch → Englisch' };
     if(task === 'ende'){
       const others = shuffle(pool.filter(x => x.de !== w.de)).slice(0, 3).map(x => firstDe(x.de));
       const opts = shuffle([firstDe(w.de), ...others]);

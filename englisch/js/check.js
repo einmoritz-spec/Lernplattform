@@ -17,7 +17,7 @@ export const SPELLING = {
 // Gleichwertige Wörter (britisch/amerikanisch, umgangssprachlich) zählen als gleich
 const SYNONYM = {
   movie:'film', movies:'films', grandma:'grandmother', granny:'grandmother', grandpa:'grandfather', grandad:'grandfather', granddad:'grandfather',
-  mom:'mum', bicycle:'bike', bicycles:'bikes', mobile:'phone', cellphone:'phone', apartment:'flat', apartments:'flats', soccer:'football',
+  mom:'mum', bicycle:'bike', bicycles:'bikes', mobile:'phone', cellphone:'phone', cellphones:'phones', mobiles:'phones', racquet:'racket', around:'round', apartment:'flat', apartments:'flats', soccer:'football',
   vacation:'holiday', vacations:'holidays', candy:'sweets', elevator:'lift', trash:'rubbish', garbage:'rubbish', kids:'children', kid:'child'
 };
 
@@ -112,7 +112,7 @@ export function norm(s){
     .replace(/(\d)\.(?=\d)/g, '$1·')
     .replace(/[.,!?;:()…–—]/g, ' ').replace(/·/g, '.').replace(/\s+/g, ' ').trim();
   t = numTokens(t.split(' ')).map(x => canon(x.k)).join(' ');
-  return t.replace(/\b(mobile|cell) phone\b/g, 'phone');
+  return t.replace(/\b(?:mobile|cell) phone(s?)\b/g, 'phone$1').replace(/\bcyber attack/g, 'cyberattack');
 }
 
 // ------------------------------------------------------------------ Kurzformen 's und 'd

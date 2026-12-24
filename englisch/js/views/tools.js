@@ -1,9 +1,9 @@
 // Werkzeuge aus der Kopfzeile: Wortliste, Karteikarten, Fortschritt
-import { dateLocale, trText } from '../i18n.js';
+import { dateLocale } from '../i18n.js';
 import { el, esc, icon, shuffle, tts, toast } from '../util.js';
 import { manifest, entries, load, href, entryByKey } from '../data.js';
 import { store } from '../store.js';
-import { renderSidebar, renderRail } from '../shell.js';
+import { renderSidebar, renderRail, fragen } from '../shell.js';
 import { translate } from '../dictionary.js';
 import { pageHead, sidebarFor } from './common.js';
 import { renderSet } from '../ex/index.js';
@@ -58,7 +58,7 @@ export function wordListView(main){
           ${dots(store.box(w.en), w.en)}
           <button class="wl-del" data-del="${esc(w.en)}" data-tip="Entfernen">${icon('x')}</button></li>`;
       }).join('')}</ul>`
-      : `<p class="empty">Noch leer. Klicke in einem englischen Text mit der rechten Maustaste auf ein Wort oder halte es gedrückt.</p>`;
+      : `<p class="empty">Noch leer. ${matchMedia('(pointer:coarse)').matches ? 'Halte in einem englischen Text ein Wort gedrückt – es landet dann hier.' : 'Klicke in einem englischen Text mit der rechten Maustaste auf ein Wort – es landet dann hier.'}</p>`;
   };
   draw();
   const en = card.querySelector('[data-en]'), de = card.querySelector('[data-de]');
@@ -78,7 +78,7 @@ export function wordListView(main){
     const r = e.target.closest('[data-reveal]'); if(r){ r.classList.toggle('hid') ? offen.delete(r.dataset.reveal) : offen.add(r.dataset.reveal); }
     if(e.target.closest('[data-hide]')){ hide = !hide; offen.clear(); draw(); }
     if(e.target.closest('[data-dir]')){ store.set('wlDir', deFirst() ? 'en' : 'de'); offen.clear(); draw(); }
-    if(e.target.closest('[data-clear]') && store.words().length && confirm(trText('Wirklich alle Wörter löschen?'))){ store.clearWords(); draw(); }
+    if(e.target.closest('[data-clear]') && store.words().length) fragen('Wirklich alle Wörter löschen?', 'Löschen').then(ja => { if(ja){ store.clearWords(); draw(); } });
     if(e.target.closest('[data-csv]')){
       const rows = [['Englisch', 'Deutsch', 'Simple Past', 'Past Participle'], ...store.words().map(w => [w.en, w.de, w.forms?.past || '', w.forms?.pp || ''])];
       const csv = rows.map(r => r.map(x => `"${String(x).replace(/"/g, '""')}"`).join(';')).join('\n');
@@ -206,7 +206,7 @@ export async function flashcardsView(main, unitPath){
   if(!words) words = store.words();
   main.innerHTML = pageHead({ title, meta });
   if(!words.length){
-    main.append(el(`<section class="card"><p class="empty">Deine Wortliste ist noch leer. Sammle Wörter per Rechtsklick oder übe einen <a href="#/wortschatz/themen">Themenwortschatz</a>.</p></section>`));
+    main.append(el(`<section class="card"><p class="empty">Deine Wortliste ist noch leer. Halte in einem Text ein Wort gedrückt (am Computer: Rechtsklick) oder übe einen <a href="#/wortschatz/themen">Themenwortschatz</a>.</p></section>`));
     return;
   }
   let reverse = !unitPath && store.settings().wlDir === 'de';
@@ -326,6 +326,6 @@ export function mistakesView(entry, main){
   // über den Router neu zeichnen, damit Zurück-Knopf und Zähler stimmen
   const neu = () => { window.dispatchEvent(new HashChangeEvent('hashchange')); window.scrollTo(0, 0); };
   bar.querySelector('[data-next]').onclick = neu;
-  bar.querySelector('[data-clear]').onclick = () => { if(confirm(trText('Alle gemerkten Fehler löschen?'))){ store.clearMistakes(); neu(); } };
+  bar.querySelector('[data-clear]').onclick = () => { fragen('Alle gemerkten Fehler löschen?', 'Löschen').then(ja => { if(ja){ store.clearMistakes(); neu(); } }); };
   main.append(bar);
 }

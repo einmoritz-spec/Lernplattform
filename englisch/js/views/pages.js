@@ -1,5 +1,5 @@
 // Seiten für Übungssammlungen, Vokabeln, Texte, Schreibaufgaben und die Verbliste
-import { $, el, esc, icon, paragraphs, words, tts, toast, shuffle, gapHint } from '../util.js';
+import { $, el, esc, icon, paragraphs, words, tts, toast, shuffle, gapHint, tabellen } from '../util.js';
 import { load, href } from '../data.js';
 import { store } from '../store.js';
 import { vocabTest } from '../ex/vocabtest.js';
@@ -274,7 +274,7 @@ export async function openView(entry, main){
       <section class="card"><div class="ex-head"><h3>Checkliste</h3><span class="score"></span></div>
         <ul class="checklist">${data.checklist.map((c, i) => `<li><input type="checkbox" id="c${i}"><label for="c${i}">${esc(c)}</label></li>`).join('')}</ul></section>
     </div></div>`);
-  main.append(g);
+  tabellen(g); main.append(g);
   const count = ta => { const n = (ta.value.match(/[A-Za-zÄÖÜäöüß0-9'’-]+/g) || []).length; ta.nextElementSibling.textContent = `${n} Wörter`; };
   g.querySelectorAll('textarea').forEach(ta => { count(ta); ta.addEventListener('input', () => { store.setDraft(+ta.dataset.k ? `${entry.key}/${ta.dataset.k}` : entry.key, ta.value); count(ta); }); });
   g.querySelectorAll('textarea').forEach(ta => { const k = +ta.dataset.k, key = k ? `${entry.key}/${k}` : entry.key;
@@ -305,7 +305,7 @@ export async function guideView(entry, main){
   const html = await load(entry.file);
   sidebarFor(entry, null);
   main.innerHTML = pageHead({ title: entry.title.replace(/\u00ad/g, ''), meta: metaLine(entry) });
-  main.append(el(`<article class="card explain">${html}</article>`));
+  main.append(tabellen(el(`<article class="card explain">${html}</article>`)));
 }
 
 // ------------------------------------------------------------------ Liste aller unregelmäßigen Verben

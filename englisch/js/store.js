@@ -12,7 +12,13 @@ const obj = (k, v = read(k, {})) => Object.assign(Object.create(null), v && type
 const wordList = () => [].concat(read('words', []) || []).filter(w => w && typeof w.en === 'string').map(w => ({ ...w, de: String(w.de ?? '') }));
 const KEYS = ['progress', 'totals', 'words', 'leitner', 'settings', 'last', 'speed', 'drafts', 'dict', 'mistakes', 'manual', 'texts', 'blitz'];
 
-let progress = obj('progress');
+// Zahlen aus dem Speicher (auch aus geladenen Sicherungen) sind wirklich Zahlen – sie landen in Balken und Tabellen
+const zahl = (v, d = 0) => { const n = Number(v); return Number.isFinite(n) ? n : d; };
+const stand = () => { const o = obj('progress'); for(const k in o){ const r = o[k]; if(!r || typeof r !== 'object'){ delete o[k]; continue; }
+  o[k] = { ...r, ...(r.best == null ? {} : { best: zahl(r.best) }), ...(r.total == null ? {} : { total: zahl(r.total) }) }; } return o; };
+const runden = l => (Array.isArray(l) ? l : []).filter(x => x && typeof x === 'object').map(x => ({ ...x, t: zahl(x.t), ok: zahl(x.ok), bad: zahl(x.bad), streak: zahl(x.streak) }));
+
+let progress = stand();
 let totals = obj('totals');
 let manual = obj('manual');   // selbst abgehakte Einträge/Runden: key → true
 const covers = id => { if(manual[id]) return true; for(const k in manual) if(id.startsWith(k + '/')) return true; return false; };
@@ -80,16 +86,16 @@ export const store = {
   addDict(en, de){ const d = obj('dict'); d[en] = de; write('dict', d); },
 
   // ---------- Karteikarten (Leitner-Fächer 1–5)
-  box: en => obj('leitner')[en] || 1,
+  box: en => Math.min(5, Math.max(1, Math.round(zahl(obj('leitner')[en], 1)))),
   setBox(en, b){ const l = obj('leitner'); l[en] = b; write('leitner', l); },
 
   // ---------- Blitzrunden-Statistik: je Runde Zeitpunkt, richtig, falsch, längste Serie
-  blitzRuns: k => obj('blitz')[k] || [],
-  blitzAll: () => obj('blitz'),
+  blitzRuns: k => runden(obj('blitz')[k]),
+  blitzAll: () => { const b = obj('blitz'); for(const k in b) b[k] = runden(b[k]); return b; },
   addBlitzRun(k, run){ const b = obj('blitz'); (b[k] = b[k] || []).push({ t: Date.now(), ...run }); b[k] = b[k].slice(-200); write('blitz', b); },
 
   // ---------- Blitzrunden-Rekorde
-  best: k => obj('speed')[k] || 0,
+  best: k => zahl(obj('speed')[k]),
   setBest(k, v){ const s = obj('speed'); if(v > (s[k] || 0)){ s[k] = v; write('speed', s); return true; } return false; },
 
   // ---------- Entwürfe (Schreibaufgaben)
@@ -97,7 +103,8 @@ export const store = {
   setDraft(k, v){ const d = obj('drafts'); d[k] = v; write('drafts', d); },
 
   // ---------- Einstellungen
-  settings: () => read('settings', { rate: 1, voice: '', sideCollapsed: false, levels: {} }),
+  settings(){ const s = read('settings', null); if(!s || typeof s !== 'object') return { rate: 1, voice: '', sideCollapsed: false, levels: {} };
+    if(s.rate != null) s.rate = zahl(s.rate, 1); if(s.klasse != null) s.klasse = zahl(s.klasse, 0) || undefined; return s; },
   set(key, value){ const s = this.settings(); s[key] = value; write('settings', s); },
 
   // ---------- Zuletzt geöffnet
@@ -114,7 +121,7 @@ export const store = {
     KEYS.forEach(k => { if(o[k] != null) write(k, o[k]); });
     this.reload();
   },
-  reload(){ progress = obj('progress'); totals = obj('totals'); manual = obj('manual'); emit(); },
+  reload(){ progress = stand(); totals = obj('totals'); manual = obj('manual'); emit(); },
   // alles, was Lernstand ist; Wortliste, Karteikarten, Texte und Einstellungen bleiben
   resetProgress(){
     progress = obj('progress', {}); manual = obj('manual', {});

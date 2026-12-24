@@ -330,6 +330,7 @@ function openSettings(){
         <select data-klasse><option value="">keine Auswahl</option>${[5, 6, 7, 8, 9, 10, 11, 12].map(k => `<option value="${k}" ${k === s.klasse ? 'selected' : ''}>Klasse ${k}</option>`).join('')}</select></div>
       <div class="setting"><label>Stimme</label>
         <select data-voice><option value="">automatisch (beste Stimme)</option>${voices.map(v => `<option value="${esc(v.name)}" ${v.name === s.voice ? 'selected' : ''}>${esc(v.name.replace(/^Microsoft /, '').replace(/ - English.*$/, ''))} · ${esc(v.lang)}${tts.isNatural(v) ? ' · natürlich' : ''}</option>`).join('')}</select></div>
+      ${!voices.length ? `<p class="instruction" style="margin:-6px 0 10px;font-size:13px">Auf diesem Gerät gibt es keine englische Stimme. Vorlesen und Diktate brauchen eine – sie lässt sich in den Einstellungen des Geräts laden (Sprachausgabe, Englisch).</p>` : ''}
       ${voices.length && !tts.isNatural(voices[0]) ? `<p class="instruction" style="margin:-6px 0 10px;font-size:13px">Auf diesem Gerät gibt es nur einfache Stimmen. Natürlicher klingt es in Microsoft Edge oder mit einer „Premium“-Stimme (Mac/iPhone: Einstellungen › Bedienungshilfen › Gesprochene Inhalte › Stimmen › Englisch).</p>` : ''}
       <div class="setting"><label>Sprechtempo</label>
         <span><input type="range" min="0.6" max="1.2" step="0.05" value="${s.rate || 1}" data-rate> <button class="btn ghost small" data-test>${icon('speaker')} Test</button></span></div>
@@ -340,7 +341,7 @@ function openSettings(){
         <button class="btn ghost small" data-sichern>${icon('down')} Sichern &amp; Laden</button></div>
       <div class="setting"><label>Auf anderes Gerät<small>Stand per QR-Code oder Link übertragen</small></label>
         <button class="btn ghost small" data-transfer>${icon('up')} Übertragen</button></div>
-      <div class="setting"><label>Fortschritt zurücksetzen<small>Wortliste und Karteikarten bleiben erhalten</small></label>
+      <div class="setting"><label>Fortschritt zurücksetzen<small>Wortliste, Karteikarten und Texte bleiben erhalten</small></label>
         <button class="btn ghost small" data-reset>${icon('trash')} Zurücksetzen</button></div>
       <div class="setting"><label>Tastenkürzel</label>
         <small style="text-align:right;color:var(--muted);line-height:1.7">←/→ Unterbereich · ↑/↓ Seitenleiste · Strg+←/→ Bereich<br>F Suche · H Kopfzeile aus/ein · &lt; Seitenleiste ein/aus · Esc zurück · Rechtsklick oder langes Drücken auf ein Wort = Übersetzung + Wortliste</small></div>
@@ -351,7 +352,7 @@ function openSettings(){
     if(e.target.closest('[data-sichern]')){ closeOverlay(); window.LernplattformSicherung?.oeffnen({ akzent: '#ffc845', akzentText: '#1b1f27', flaeche: '#f4f2ec', nurFach: true }); }
     if(e.target.closest('[data-transfer]')) openTransfer();
     if(e.target.closest('[data-teilen]')){ closeOverlay(); window.LernplattformTeilen?.oeffnen({ akzent: '#ffc845', akzentText: '#1b1f27', flaeche: '#f4f2ec' }); }
-    if(e.target.closest('[data-reset]')) fragen('Wirklich den gesamten Fortschritt löschen?', 'Löschen', 'Abbrechen')
+    if(e.target.closest('[data-reset]')) fragen('Fortschritt, Häkchen, Fehlerliste, Tagesmix und Blitzrunden wirklich löschen? Wortliste, Karteikarten und Texte bleiben.', 'Löschen', 'Abbrechen')
       .then(ja => { if(ja){ store.resetProgress(); toast('Fortschritt zurückgesetzt'); } });
   });
   // Sprache wechseln: neu laden, damit Inhalte und Oberfläche einheitlich in der neuen Sprache kommen
@@ -371,7 +372,7 @@ async function openTransfer(){
     <div class="dialog-body pad">
       ${qr ? `<div class="qr-box">${qr}</div><p class="instruction" style="text-align:center;margin:8px 0 14px">Mit der Handykamera scannen</p>` : ''}
       <div class="transfer-link"><input class="field" readonly value="${esc(link)}"><button class="btn small" data-copy>Link kopieren</button>${navigator.share ? '<button class="btn ghost small" data-share>Teilen</button>' : ''}</div>
-      <p class="instruction" style="margin:12px 0 0;font-size:13px">Fortschritt, Wortliste, Karteikarten und Fehlerliste werden auf dem anderen Gerät zusammengeführt, nichts wird überschrieben.${qr && !qrFull ? ' Der QR-Code enthält alles außer der Fehlerliste – die kommt nur per Link mit.' : ''}${!qr ? ' Für einen QR-Code ist der Stand zu groß – schick dir den Link.' : ''}</p>
+      <p class="instruction" style="margin:12px 0 0;font-size:13px">Fortschritt, Wortliste, Karteikarten und Fehlerliste werden auf dem anderen Gerät zusammengeführt, nichts wird überschrieben.${qr && !qrFull ? ' Der QR-Code enthält alles außer Fehlerliste und Blitzrunden – die kommen nur per Link mit.' : ''}${!qr ? ' Für einen QR-Code ist der Stand zu groß – schick dir den Link.' : ''}</p>
     </div></div>`);
   box.addEventListener('click', async e => {
     if(e.target.closest('[data-close]')) closeOverlay();
@@ -408,7 +409,10 @@ function placePopover(pop, rect){
   pop.hidden = false;
   const x = Math.min(window.scrollX + rect.left, window.scrollX + document.documentElement.clientWidth - pop.offsetWidth - 12);
   pop.style.left = Math.max(8, x) + 'px';
-  pop.style.top = (window.scrollY + rect.bottom + 6) + 'px';
+  // unten kein Platz (auch wegen der Reiterleiste am Handy): über dem Wort zeigen
+  const leiste = $('#tabs').getBoundingClientRect(), unten = leiste.top > innerHeight / 2 && leiste.height ? leiste.top : innerHeight;
+  const oben = rect.bottom + 6 + pop.offsetHeight > unten - 6 && rect.top - pop.offsetHeight - 6 > 0;
+  pop.style.top = (window.scrollY + (oben ? rect.top - pop.offsetHeight - 6 : rect.bottom + 6)) + 'px';
 }
 
 // Übersetzung klein und grau in Klammern hinter das Wort setzen – nur in Lesetext (Aufgabenstellungen,
@@ -612,6 +616,7 @@ export function initShell(){
     timer = setTimeout(() => { if(Date.now() - lastPress < 800) return; if(lookupAt(start.x, start.y)){ lastPress = Date.now(); window.getSelection()?.removeAllRanges(); } }, 550);
   }, { passive: true });
   document.addEventListener('touchmove', e => { const t = e.touches[0]; if(start && Math.hypot(t.clientX - start.x, t.clientY - start.y) > 10) clearTimeout(timer); }, { passive: true });
+  document.addEventListener('touchcancel', () => clearTimeout(timer));
   document.addEventListener('touchend', e => { clearTimeout(timer); if(Date.now() - lastPress < 800) e.preventDefault(); });
 }
 let lastPress = 0;

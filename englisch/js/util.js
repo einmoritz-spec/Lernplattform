@@ -228,3 +228,19 @@ export function gapHint(w, word){
   const same = String(w.en).split(/\s*[/;]\s*/).map(n).includes(n(word));
   return same ? de : `${de}; Form anpassen`;
 }
+
+// Tabellen mit mehreren Spalten und längeren Texten bekommen die Klasse „stapel“: am Handy stehen die Spalten
+// untereinander, die Spaltenüberschrift klein davor. Kurze Tabellen (Verbformen) bleiben Tabellen.
+export function tabellen(root){
+  root.querySelectorAll('table').forEach(t => {
+    const kopf = [...(t.querySelector('tr')?.children || [])], zeilen = [...t.querySelectorAll('tr')].slice(1);
+    if(kopf.length < 3 || !kopf.every(c => c.tagName === 'TH') || t.querySelector('[colspan], [rowspan]')) return;
+    const lang = zeilen.filter(z => [...z.children].reduce((n, c) => n + c.textContent.trim().length, 0) > 60).length;
+    if(lang < zeilen.length / 2) return;
+    // ohne <thead> trotzdem als Kopf behandeln
+    if(!t.tHead){ const h = document.createElement('thead'); h.append(kopf[0].parentElement); t.prepend(h); }
+    t.classList.add('stapel');
+    zeilen.forEach(z => [...z.children].forEach((c, i) => { if(i && kopf[i]?.textContent.trim()) c.dataset.l = kopf[i].textContent.trim(); }));
+  });
+  return root;
+}

@@ -1,5 +1,5 @@
 // Grammatikthema: Erklärung, Lückentexte, Übungssätze (4 Stufen), Multiple Choice
-import { $, el, esc, icon } from '../util.js';
+import { $, el, esc, icon, tabellen } from '../util.js';
 import { load, href } from '../data.js';
 import { store } from '../store.js';
 import { renderSet } from '../ex/index.js';
@@ -96,6 +96,7 @@ export async function topicView(entry, mode, level, main){
     }
     // Tabellenköpfe für schmale Bildschirme beschriften
     main.querySelectorAll('.explain table').forEach(t => { const r = t.rows[0]; if(r && r.querySelector('th') && !t.tHead){ const h = t.createTHead(); h.append(r); } });
+    tabellen(main);
     return;
   }
   if(mode === 'uebungen'){

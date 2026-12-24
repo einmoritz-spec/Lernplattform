@@ -28,7 +28,7 @@ function vokAufgabe(w, tag){
   const alts = w.en.replace(/\([^)]*\)/g, ' ').split(/\s*[\/;,]\s*/).map(x => x.replace(/\s+/g, ' ').trim()).filter(Boolean)
     .flatMap(x => [x, x.replace(/^to /, '')]);
   if(alts.some(x => x.toLowerCase() === w.de.toLowerCase())) return null;   // „Hobby → hobby“ wäre geschenkt
-  return { sentence: `${w.de} → ___`, answers: [w.en, ...alts], ...tag, vocab: true };
+  return { sentence: `${w.de}${w.hint ? ` (${w.hint})` : ''} → ___`, answers: [w.en, ...alts], ...tag, vocab: true };
 }
 // gleiche deutsche Bedeutung in mehreren Wörtern („sich kümmern um“): jede Lösung zählt
 function zusammen(list){

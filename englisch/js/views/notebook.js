@@ -1,7 +1,7 @@
 // Schreibheft (eigene Texte), Korrekturansicht (für die Lehrkraft) und Rückmeldung (zurück beim Schüler)
-import { dateLocale, trText } from '../i18n.js';
+import { dateLocale } from '../i18n.js';
 import { el, esc, icon, toast } from '../util.js';
-import { renderSidebar } from '../shell.js';
+import { renderSidebar, fragen } from '../shell.js';
 import { store } from '../store.js';
 import { pageHead } from './common.js';
 import { notebook, ruleLabel, ruleLink } from '../write/notebook.js';
@@ -97,7 +97,7 @@ export function notebookEntryView(main, id){
   h1.before(el(`<a class="lp-back" href="#/schreibheft"><svg viewBox="0 0 24 24"><path d="M15 18l-6-6 6-6"/></svg><span>Schreibheft</span></a>`));
   h1.after(el(`<div class="meta nb-meta"><span class="nb-state st-${k}">${label}</span><span>${esc(sourceOf(e))}</span>${e.href ? `<span>·</span><a href="${esc(e.href)}">zur Aufgabe</a>` : ''}</div>`));
   main.querySelector('.page-head').append(el(`<button class="icon-btn plain nb-del" data-del data-tip="Text löschen">${icon('trash')}</button>`));
-  main.querySelector('[data-del]').addEventListener('click', () => { if(window.confirm(trText('Diesen Text aus dem Schreibheft löschen?'))){ notebook.remove(e.id); location.hash = '#/schreibheft'; } });
+  main.querySelector('[data-del]').addEventListener('click', () => { fragen('Diesen Text aus dem Schreibheft löschen?', 'Löschen').then(ja => { if(ja){ notebook.remove(e.id); location.hash = '#/schreibheft'; } }); });
 
   const fb = e.feedback[e.feedback.length - 1];
   const wrap = el(`<div class="nb-entry${fb ? ' has-fb' : ''}"><div class="nb-left"></div><aside class="nb-right"></aside></div>`);

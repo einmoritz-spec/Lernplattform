@@ -2,7 +2,7 @@
 // Aufruf:  node tools/check_pruefen.mjs
 import { readFileSync, readdirSync } from 'node:fs';
 // check.js hat keine Importe; so lädt Node sie ohne package.json
-const { same, numTokens } = await import('data:text/javascript,' + encodeURIComponent(readFileSync(new URL('../js/check.js', import.meta.url), 'utf8')));
+const { norm, same, numTokens } = await import('data:text/javascript,' + encodeURIComponent(readFileSync(new URL('../js/check.js', import.meta.url), 'utf8')));
 
 // [Eingabe, Lösung] – muss richtig sein
 const RICHTIG = [
@@ -91,6 +91,9 @@ function walk(o, wo){
     const r = String(o.options[o.correctIndex]), bare = s => String(s).toLowerCase().replace(/[-,]/g, '');
     o.options.forEach((x, i) => {
       if(i === o.correctIndex || bare(x) === bare(r)) return;
+      // dieselben Wörter, nur andere Satzzeichen, Kurzform oder Reihenfolge: genau das wird dort gefragt
+      const woerter = s => norm(s).split(' ').sort().join(' ');
+      if(woerter(x) === woerter(r)) return;
       optionen++;
       if(same(String(x), [r])) melde(`${wo}: falsche Option „${x}“ gilt als „${r}“`);
     });

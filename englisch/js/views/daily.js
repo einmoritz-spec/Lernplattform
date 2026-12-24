@@ -1,6 +1,6 @@
 // Tagesmix: jeden Tag eine feste Mischung aus offenen Fehlern, Grammatik und Vokabeln der eigenen Klasse
 import { dateLocale } from '../i18n.js';
-import { el, esc, icon } from '../util.js';
+import { el, esc, icon, gapHint } from '../util.js';
 import { load, entries, entryByKey, href } from '../data.js';
 import { renderRail, klassenWahl } from '../shell.js';
 import { store } from '../store.js';
@@ -85,7 +85,7 @@ export async function dailyView(entry, main){
     const words = udata.flatMap(u => u.words).filter(w => w.example);
     const low = Math.min(...words.map(w => store.box(w.en)));
     const vocab = pick(words.filter(w => store.box(w.en) <= low + 1), 6, rnd).map(w => ({
-      sentence: w.example.replace(/\[.*?\]/, `___ (${w.de.split(/[,/]/)[0].trim()})`), answers: [w.example.match(/\[(.*?)\]/)[1]], _en: w.en, _de: w.de
+      sentence: w.example.replace(/\[.*?\]/, `___ (${gapHint(w, w.example.match(/\[(.*?)\]/)[1])})`), answers: [w.example.match(/\[(.*?)\]/)[1]], _en: w.en, _de: w.de
     }));
     tdata = tdata0;
     mix = { d, klasse, gram: sentences.slice(0, 8), mc: mcs.slice(0, 6).map(it => ({ ...shuffleOptions(it), _src: it._src })), vocab, retry: [], antworten: [] };
@@ -149,7 +149,7 @@ export async function dailyView(entry, main){
         const ins = [...c.querySelectorAll('input.blank')], qs = [...c.querySelectorAll('.mc-q')];
         const voll = ins.every(x => x.value.trim()) && qs.every(q => q.querySelector('.opt.sel'));
         const r = store.result(id);
-        if(voll && r?.total && r.best / r.total >= 0.8 && !store.isDone(id)) store.markDone(id);
+        if(voll && !c.querySelector('.result.seen') && r?.total && r.best / r.total >= 0.8 && !store.isDone(id)) store.markDone(id);
       });
     });
   });
