@@ -5,7 +5,7 @@ klassen: 3, 4
 kurz: Biber als Baumeister, Fischotter, Bisam und Nutria im Vergleich, Wasserspitzmaus, Wasserfledermaus, Robben und Schweinswal.
 lehrplan: lsa-s34-vielfalt, he-s-natur, th26-s-4, th15-s-6, pr-nawi-tb4, pr-nawi-tb5, pr-geo-tb2, pr-ls-nawi34
 bild: sachunterricht/tpw/saeugetiere/biber-b.webp
-buch: tpw 56–63 | gwf 60–61 | rpbwbib 1 | shseeh 1 | spsaeu 1 | nabubib 1 | bfncast 1 | nabuunio 1 | bfnbisam 2–3 | bfnlutra 1 | nabufled 1 | bfnfled 1 | nabuschw 1 | bfnphoc 1 | nprobben 3–4, 11–12, 15–16, 3–6
+buch: tpw 56–63 | gwf 60–61 | rpbwbib 1 | shseeh 1 | spsaeu 1 | nabubib 1 | bfncast 1 | nabuunio 1 | bfnbisam 2–3 | bfnlutra 1 | nabufled 1 | bfnfled 1 | nabuschw 1 | bfnphoc 1 | nprobben 1–4, 9–10, 13–14
 schlagworte: Biber, Biberburg, Damm, Kelle, Fischotter, Bisam, Bisamratte, Nutria, Sumpfbiber, Wasserspitzmaus, Wasserfledermaus, Schermaus, Wanderratte, Iltis, Seehund, Kegelrobbe, Schweinswal, Nagetier, eingeschleppte Art, Fell
 feld: wasser
 ---
@@ -92,16 +92,16 @@ Mehr zu Meer, Watt und Küste im Thema [Meer und Küste](#/thema/sachunterricht/
 
 **Echoortung beim Schweinswal:** Wie alle Zahnwale erzeugt er hochfrequente Klicklaute, die über ein Fettorgan am Kopf, die **Melone**, ins Wasser abgegeben werden. Die Echos nimmt er über den Unterkiefer auf. So findet er auch in trübem Wasser und bei Nacht seine Beute. [[nabuschw 1]]
 
-**Bestände und Gefahren:** Der Schweinswal ist die einzige Walart, die in den deutschen Meeresgebieten regelmäßig Junge zur Welt bringt. Die Rote Liste führt ihn als **stark gefährdet** (Stand 2020); die Population der zentralen Ostsee ist vom Aussterben bedroht. Die größte Gefahr ist der **Beifang** in Stell- und Treibnetzen, in denen die Tiere ersticken; dazu kommen Unterwasserlärm, Schadstoffe und die Überfischung seiner Beutefische. [[bfnphoc 1]] Robben wurden früher stark bejagt; die Jagd auf Seehunde ist in Deutschland seit Mitte der 1970er-Jahre eingestellt. Heute belasten sie Störungen an den Liegeplätzen, verschmutztes Wasser, Seuchen und herrenlose Netzreste. [[nprobben 3–4, 11–12, 15–16]]
+**Bestände und Gefahren:** Der Schweinswal ist die einzige Walart, die in den deutschen Meeresgebieten regelmäßig Junge zur Welt bringt. Die Rote Liste führt ihn als **stark gefährdet** (Stand 2020); die Population der zentralen Ostsee ist vom Aussterben bedroht. Die größte Gefahr ist der **Beifang** in Stell- und Treibnetzen, in denen die Tiere ersticken; dazu kommen Unterwasserlärm, Schadstoffe und die Überfischung seiner Beutefische. [[bfnphoc 1]] Robben wurden früher stark bejagt; die Jagd auf Seehunde ist in Deutschland seit Mitte der 1970er-Jahre eingestellt. Heute belasten sie Störungen an den Liegeplätzen, verschmutztes Wasser, Seuchen und herrenlose Netzreste. [[nprobben 1–2, 9–10, 13–14]]
 
 Beim Fund eines jungen Seehundes am Strand: unbedingt großen Abstand halten, das Tier auf keinen Fall anfassen, Hunde fernhalten und Seehundjäger, Seehundstation oder Polizei benachrichtigen. [[shseeh 1]]
 
 ### Anpassungen ans Wasser
 Die Anpassungen betreffen vor allem Wärmeschutz, Tauchen, Sinne und Fortbewegung.
 
-- **Wärmeschutz:** Robben und Wale besitzen eine dicke Fettschicht, den **Blubber**, die im kalten Wasser isoliert. [[nprobben 3–4]] Der Biber ist durch dichtes, wasserabweisendes Fell und seinen gedrungenen Körper geschützt. [[nabubib 1]]
-- **Tauchen:** Robben speichern Sauerstoff im Muskel an das Eiweiß **Myoglobin** und versorgen beim Tauchen nur Gehirn, Herz und arbeitende Muskeln gut mit Blut, um Sauerstoff zu sparen. [[nprobben 3–4]]
-- **Sinne:** Robben spüren mit ihren Barthaaren Druck- und Strömungsänderungen und so auch die Bewegungen von Fischen. [[nprobben 3–6]]
+- **Wärmeschutz:** Robben und Wale besitzen eine dicke Fettschicht, den **Blubber**, die im kalten Wasser isoliert. [[nprobben 1–2]] Der Biber ist durch dichtes, wasserabweisendes Fell und seinen gedrungenen Körper geschützt. [[nabubib 1]]
+- **Tauchen:** Robben speichern Sauerstoff im Muskel an das Eiweiß **Myoglobin** und versorgen beim Tauchen nur Gehirn, Herz und arbeitende Muskeln gut mit Blut, um Sauerstoff zu sparen. [[nprobben 1–2]]
+- **Sinne:** Robben spüren mit ihren Barthaaren Druck- und Strömungsänderungen und so auch die Bewegungen von Fischen. [[nprobben 1–4]]
 
 Angepasst sind die Tiere so: Schwimmhäute an den Hinterfüßen (Biber, Bisam, Nutria), Schwimmhäute zwischen den Zehen (Fischotter), Schwimmborsten (Wasserspitzmaus), zu Flossen umgeformte Gliedmaßen (Seehund), stromlinienförmiger Körper (Schweinswal), Schwanz als Kelle (Biber). [[tpw 56–63]]
 
