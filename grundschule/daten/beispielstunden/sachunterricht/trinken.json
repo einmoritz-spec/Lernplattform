@@ -531,7 +531,7 @@
    "name": "Forscherbogen: Zitronenglas",
    "s": {
     "titel": "Schmeckst du den Zucker?",
-    "groesse": 14,
+    "groesse": 15,
     "lin": "3",
     "klasse": "3"
    },
@@ -562,7 +562,7 @@
    "name": "So viele Zuckerwürfel",
    "s": {
     "titel": "So viele Zuckerwürfel",
-    "groesse": 13,
+    "groesse": 15,
     "lin": "3",
     "klasse": "3"
    },
@@ -572,7 +572,7 @@
      "sym": [
       "malen"
      ],
-     "liste": "Leitungswasser = 0\nLimonade = 9\nEistee = 6\nApfelsaft = 12\nSaftschorle 1 : 3 = 3",
+     "liste": "Leitungswasser = 0\nLimonade = 9\nEistee = 6\nApfelsaft = 12\nApfelschorle 1 : 3 = 3",
      "wuerfel": 3,
      "angabe": true,
      "typ": "zucker"

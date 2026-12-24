@@ -624,7 +624,7 @@
    "name": "Mein Versprechen",
    "s": {
     "titel": "Mein Versprechen für das Kind",
-    "groesse": 15,
+    "groesse": 16,
     "lin": "2",
     "klasse": "2"
    },
@@ -637,7 +637,7 @@
      "typ": "text"
     },
     {
-     "anw": "Damit du … hast, …",
+     "anw": "Schreibe dein Versprechen: Damit du … hast, …",
      "loesung": "… Wasser hast, drehen wir den Hahn zu.",
      "niveau": 0,
      "z": 3,

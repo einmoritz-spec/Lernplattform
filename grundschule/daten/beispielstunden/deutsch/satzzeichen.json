@@ -561,7 +561,7 @@
      "anw": "Was steht direkt vor und nach dem Gesprochenen?",
      "loesung": "Vor dem Gesprochenen steht „ unten, danach “ oben. Frage- und Ausrufezeichen bleiben davor.",
      "niveau": 1,
-     "z": 2,
+     "z": 4,
      "lin": "",
      "typ": "aufgabe"
     },
@@ -569,7 +569,7 @@
      "anw": "Vergleiche den ersten und den zweiten Satz: Wo steht der Doppelpunkt, wo das Komma?",
      "loesung": "Steht der Begleitsatz vorne, folgt ein Doppelpunkt. Steht er hinten, folgt nach dem Redezeichen ein Komma.",
      "niveau": 2,
-     "z": 3,
+     "z": 4,
      "lin": "",
      "typ": "aufgabe"
     }
@@ -646,7 +646,8 @@
        ],
        "vorn": false
       }
-     ]
+     ],
+     "sh": 9
     },
     {
      "anw": "Stelle den Begleitsatz in Satz 2 nach hinten. Schreibe neu.",
@@ -684,7 +685,7 @@
      "typ": "kasten"
     },
     {
-     "anw": "Zwei Kinder finden eine Katze. Zeichne. Was sagt ein Kind, was denkt das andere?",
+     "anw": "Zwei Kinder finden eine Katze. Zeichne sie. Schreibe in die Blasen: Was sagt ein Kind? Was denkt das andere?",
      "modus": "blasen",
      "n": 2,
      "erzaehl": "Am Morgen steht Lisa auf.\nDraußen regnet es.\nLisa nimmt ihren Schirm.\nPlötzlich scheint die Sonne!",
@@ -694,7 +695,7 @@
      "anw": "Schreibe das Gespräch als Text. Setze die Zeichen der wörtlichen Rede. (Mindestens 3 Sätze)",
      "loesung": "Zum Beispiel: Mia ruft: „Schau mal, eine Katze!“ „Ist sie allein?“, fragt Ben. Mia sagt: „Wir holen Mama.“",
      "niveau": 1,
-     "z": 4,
+     "z": 5,
      "lin": "",
      "typ": "aufgabe"
     },
@@ -702,7 +703,7 @@
      "anw": "Schreibe noch einen Satz mit dem Begleitsatz in der Mitte.",
      "loesung": "„Wenn du still bist“, flüstert Mia, „kommt sie näher.“",
      "niveau": 3,
-     "z": 2,
+     "z": 3,
      "lin": "",
      "typ": "aufgabe"
     }

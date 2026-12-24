@@ -560,7 +560,7 @@
    "name": "Führerschein Teil 1: Abc und Einzahl",
    "s": {
     "titel": "Führerschein Teil 1",
-    "groesse": 13,
+    "groesse": 15,
     "lin": "3",
     "klasse": "3"
    },
@@ -666,12 +666,13 @@
      "zl": 8,
      "sp": 3,
      "kopf": true,
-     "zh": 10,
+     "zh": 11,
      "align": "links",
      "breiten": "gleich",
      "linien": "alle",
      "farbe": "grau",
-     "typ": "tabelle"
+     "typ": "tabelle",
+     "anw": "Schreibe auf, was du suchst, und die Seitenzahl."
     }
    ]
   },
@@ -680,7 +681,7 @@
    "name": "Führerschein Teil 2: Grundform und zerlegen",
    "s": {
     "titel": "Führerschein Teil 2",
-    "groesse": 13,
+    "groesse": 15,
     "lin": "3",
     "klasse": "3"
    },
@@ -791,7 +792,7 @@
    "name": "Profistation",
    "s": {
     "titel": "Profistation",
-    "groesse": 13,
+    "groesse": 15,
     "lin": "3",
     "klasse": "3"
    },

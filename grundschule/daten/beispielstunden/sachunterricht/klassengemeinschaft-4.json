@@ -613,7 +613,7 @@
    "name": "Dienste-Werkstatt",
    "s": {
     "titel": "Unsere Dienste-Werkstatt",
-    "groesse": 13,
+    "groesse": 14,
     "lin": "4",
     "klasse": "4"
    },
@@ -655,12 +655,13 @@
      "zl": 3,
      "sp": 6,
      "kopf": true,
-     "zh": 15,
+     "zh": 18,
      "align": "links",
-     "breiten": "inhalt",
+     "breiten": "eigen",
      "linien": "alle",
      "farbe": "grau",
-     "typ": "tabelle"
+     "typ": "tabelle",
+     "spB": "34, 30, 30, 30, 17, 0"
     },
     {
      "anw": "**Übergabezettel:** Schreibe die Schritte für einen Dienst mit Nummern auf. Wörter: zuerst, dann, danach, zum Schluss, holen, wischen, prüfen, wegräumen.",

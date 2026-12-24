@@ -787,14 +787,14 @@
    "name": "Ohne sie geht es nicht",
    "s": {
     "titel": "Ohne sie geht es nicht",
-    "groesse": 13,
+    "groesse": 14,
     "lin": "4",
     "klasse": "4"
    },
    "bs": [
     {
-     "anw": "Folgenkette: Streiche einen Menschen ohne Lohn. Was passiert dann?",
-     "loesung": "Zum Beispiel: Ohne Trainerin kein Training, dann kein Spiel, schließlich weniger Treffen.",
+     "anw": "Folgenkette: Ein Mensch, der ohne Lohn hilft, fällt weg. Was passiert dann?",
+     "loesung": "",
      "niveau": 0,
      "z": 0,
      "lin": "",
@@ -809,10 +809,10 @@
        "Schließlich"
       ],
       [
-       "",
-       "",
-       "",
-       ""
+       "[Trainerin]",
+       "[kein Training]",
+       "[kein Spiel]",
+       "[weniger Treffen]"
       ]
      ],
      "zl": 2,

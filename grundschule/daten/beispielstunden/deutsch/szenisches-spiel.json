@@ -595,7 +595,7 @@
    "name": "Meine Figur",
    "s": {
     "titel": "Meine Figur",
-    "groesse": 15,
+    "groesse": 16,
     "lin": "2",
     "klasse": "2"
    },
@@ -632,7 +632,7 @@
      "zl": 1,
      "sp": 1,
      "kopf": false,
-     "zh": 26,
+     "zh": 34,
      "align": "links",
      "breiten": "gleich",
      "linien": "alle",

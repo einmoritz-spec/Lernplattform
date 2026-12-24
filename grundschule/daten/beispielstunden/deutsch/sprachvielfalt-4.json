@@ -655,20 +655,20 @@
    "name": "Meine Memory-Karten",
    "s": {
     "titel": "Meine Memory-Karten",
-    "groesse": 15,
+    "groesse": 16,
     "lin": "2",
     "klasse": "2"
    },
    "bs": [
     {
-     "text": "Male auf beide Karten eines Paares dasselbe Bild. Schreibe ein Wort dazu. Schneide aus.",
+     "text": "Male auf zwei Karten das gleiche Bild. Schreibe auf jede Karte das Wort. Schneide dann aus.",
      "align": "links",
      "gr": "normal",
      "zeilenNr": false,
      "typ": "text"
     },
     {
-     "text": "Punkte: Deutsch blau, Englisch rot, Türkisch grün, andere Sprache gelb.",
+     "text": "Male auf jede Karte einen Punkt: Deutsch blau, Englisch rot, Türkisch grün, andere Sprache gelb.",
      "align": "links",
      "gr": "normal",
      "zeilenNr": false,

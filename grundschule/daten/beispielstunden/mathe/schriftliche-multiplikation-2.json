@@ -549,7 +549,7 @@
    "name": "Streifenvorlage zum Ausfüllen",
    "s": {
     "titel": "Meine Malmaschine",
-    "groesse": 13,
+    "groesse": 14,
     "klasse": "4",
     "lin": "4"
    },
@@ -577,7 +577,7 @@
    "name": "Fertige Streifen (Hilfe und Lösung)",
    "s": {
     "titel": "Fertige Streifen",
-    "groesse": 13,
+    "groesse": 14,
     "kopf": {
      "name": false,
      "datum": false,
@@ -611,33 +611,33 @@
    "name": "Malmaschine: rechnen und erklären",
    "s": {
     "titel": "So rechnet die Malmaschine",
-    "groesse": 13,
+    "groesse": 14,
     "lin": "4",
     "klasse": "4"
    },
    "bs": [
     {
-     "anw": "★ Lege die Streifen nebeneinander und lies schräg ab: 4 · 36, 3 · 42 und 6 · 34.",
+     "anw": "Lege die Streifen nebeneinander und lies schräg ab: 4 · 36, 3 · 42 und 6 · 34.",
      "loesung": "4 · 36 = 144, 3 · 42 = 126, 6 · 34 = 204",
-     "niveau": 0,
-     "z": 1,
-     "lin": "",
+     "niveau": 1,
+     "z": 4,
+     "lin": "k5",
      "typ": "aufgabe"
     },
     {
-     "anw": "★★ Rechne ebenso: 4 · 278, 6 · 507 und 7 · 465.",
+     "anw": "Rechne ebenso: 4 · 278, 6 · 507 und 7 · 465.",
      "loesung": "4 · 278 = 1112, 6 · 507 = 3042, 7 · 465 = 3255",
-     "niveau": 0,
-     "z": 1,
-     "lin": "",
+     "niveau": 2,
+     "z": 4,
+     "lin": "k5",
      "typ": "aufgabe"
     },
     {
-     "anw": "★★★ 23 · 478: Lies die Zeile 2 (Zehner) und die Zeile 3 (Einer) ab. Prüfe mit dem Malkreuz.",
+     "anw": "23 · 478: Lies die Zeile 2 (Zehner) und die Zeile 3 (Einer) ab. Prüfe mit dem Malkreuz.",
      "loesung": "20 · 478 = 9560, 3 · 478 = 1434, zusammen 10 994",
-     "niveau": 0,
-     "z": 3,
-     "lin": "",
+     "niveau": 3,
+     "z": 6,
+     "lin": "k5",
      "typ": "aufgabe"
     },
     {
@@ -688,7 +688,7 @@
      "anw": "Schreibe eine Anleitung für die Parallelklasse: So bedienst du die Malmaschine.",
      "loesung": "1. Lege neben den Mal-Streifen die Streifen der großen Zahl. 2. Suche die Zeile der kleinen Zahl. 3. Addiere schräg von rechts nach links. 4. Ab 10 wandert ein Übertrag nach links.",
      "niveau": 0,
-     "z": 12,
+     "z": 10,
      "lin": "",
      "typ": "aufgabe"
     },
@@ -696,15 +696,15 @@
      "anw": "Gib deine Anleitung einem anderen Kind. Es rechnet 3 · 265 genau nach deinen Schritten. Ergebnis:",
      "loesung": "795",
      "niveau": 0,
-     "z": 4,
+     "z": 2,
      "lin": "",
      "typ": "aufgabe"
     },
     {
-     "anw": "★★ Wann nimmst du lieber die Streifen, wann das Kopfrechnen? Gib ein Beispiel.",
+     "anw": "Wann nimmst du lieber die Streifen, wann das Kopfrechnen? Gib ein Beispiel.",
      "loesung": "Zum Beispiel: 3 · 200 rechne ich im Kopf, 7 · 465 mit den Streifen.",
-     "niveau": 0,
-     "z": 5,
+     "niveau": 2,
+     "z": 4,
      "lin": "",
      "typ": "aufgabe"
     }

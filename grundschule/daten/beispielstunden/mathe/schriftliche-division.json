@@ -571,7 +571,7 @@
    "name": "Verteilprotokoll",
    "s": {
     "titel": "Geld gerecht verteilen",
-    "groesse": 13,
+    "groesse": 14,
     "lin": "k5",
     "klasse": "4"
    },
@@ -695,8 +695,8 @@
      "anw": "Was macht ihr, wenn an einer Stelle etwas übrig bleibt?",
      "loesung": "Was übrig ist, wechseln wir in die nächstkleinere Stelle und verteilen weiter.",
      "niveau": 0,
-     "z": 4,
-     "lin": "",
+     "z": 3,
+     "lin": "4",
      "typ": "aufgabe"
     }
    ]
@@ -706,7 +706,7 @@
    "name": "Timo und Aiko",
    "s": {
     "titel": "Timo und Aiko teilen 852 durch 3",
-    "groesse": 13,
+    "groesse": 14,
     "lin": "k5",
     "klasse": "4"
    },
@@ -732,8 +732,8 @@
      "anw": "Was rechnet Aiko statt 600 : 3 = 200? Warum geht das auch?",
      "loesung": "Sie fragt: Wie oft passt die 3 in die 8? 2-mal, denn 6 : 3 = 2. Die 2 steht bei den Hundertern, also 200.",
      "niveau": 1,
-     "z": 3,
-     "lin": "",
+     "z": 2,
+     "lin": "4",
      "typ": "aufgabe"
     },
     {
@@ -741,14 +741,14 @@
      "loesung": "Gleich: Beide teilen zuerst die Hunderter, dann die Zehner, dann die Einer und bekommen 284. Verschieden: Timo schreibt ganze Zahlen und rechnet am Ende plus. Aiko schreibt einzelne Ziffern.",
      "niveau": 2,
      "z": 4,
-     "lin": "",
+     "lin": "4",
      "typ": "aufgabe"
     },
     {
      "anw": "Timo könnte 852 auch anders zerlegen, Aiko nicht. Finde eine andere Zerlegung für Timo.",
      "loesung": "Zum Beispiel 750 : 3 = 250 und 102 : 3 = 34, zusammen 284.",
      "niveau": 3,
-     "z": 3,
+     "z": 2,
      "lin": "",
      "typ": "aufgabe"
     }
@@ -759,7 +759,7 @@
    "name": "Schriftlich dividieren",
    "s": {
     "titel": "Schriftlich dividieren",
-    "groesse": 13,
+    "groesse": 14,
     "lin": "k5",
     "klasse": "4"
    },
@@ -880,15 +880,15 @@
      "anw": "Marvin rechnet 2 358 : 3 = 6 186. Überschlage, finde seinen Fehler und gib ihm einen Tipp.",
      "loesung": "Überschlag: 2 400 : 3 = 800. Richtig ist 786. Marvin hat in die 23 die 3 nur 6-mal genommen, der Rest 5 ist größer als 3. Tipp: Der Rest muss immer kleiner als der Divisor sein.",
      "niveau": 3,
-     "z": 3,
-     "lin": "",
+     "z": 5,
+     "lin": "4",
      "typ": "aufgabe"
     },
     {
      "anw": "Erfinde eine eigene Geteiltaufgabe mit einer Null im Ergebnis. Rechne sie schriftlich.",
      "loesung": "Zum Beispiel 824 : 4 = 206",
      "niveau": 2,
-     "z": 14,
+     "z": 12,
      "lin": "",
      "typ": "aufgabe"
     }

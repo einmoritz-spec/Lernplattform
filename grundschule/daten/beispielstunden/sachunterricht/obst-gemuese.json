@@ -685,7 +685,7 @@
    "name": "Forscherblatt: Zwei Möhren",
    "s": {
     "titel": "Mein Möhren-Test",
-    "groesse": 16,
+    "groesse": 18,
     "lin": "1",
     "klasse": "1"
    },
@@ -759,7 +759,7 @@
      "zl": 1,
      "sp": 1,
      "kopf": false,
-     "zh": 45,
+     "zh": 60,
      "align": "links",
      "breiten": "gleich",
      "linien": "alle",
@@ -767,8 +767,8 @@
      "typ": "tabelle"
     },
     {
-     "anw": "Möhre B ist …",
-     "loesung": "zum Beispiel: süß und hart",
+     "anw": "Schreibe: Wie ist Möhre B?",
+     "loesung": "Zum Beispiel: süß und hart.",
      "niveau": 3,
      "z": 1,
      "lin": "",

@@ -662,7 +662,7 @@
      "zl": 5,
      "sp": 4,
      "kopf": true,
-     "zh": 13,
+     "zh": 17,
      "align": "mitte",
      "breiten": "gleich",
      "linien": "alle",
@@ -714,7 +714,8 @@
       52,
       70,
       45
-     ]
+     ],
+     "sk": 1.25
     },
     {
      "anw": "Trage die Zahlen in die Stellenwerttafel ein.",
@@ -731,7 +732,8 @@
       28,
       82,
       40
-     ]
+     ],
+     "sk": 1.25
     },
     {
      "anw": "Setze <, > oder = ein.",
@@ -765,7 +767,7 @@
      "anw": "Die Zahl hat 5 Zehner. Sie hat 3 Einer weniger als Zehner. Wie heißt sie?",
      "loesung": "52, denn 2 Einer sind 3 weniger als 5.",
      "niveau": 3,
-     "z": 2,
+     "z": 1,
      "lin": "",
      "typ": "aufgabe"
     }

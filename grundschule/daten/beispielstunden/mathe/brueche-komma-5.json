@@ -620,8 +620,8 @@
    "name": "Preisschilder und das Komma",
    "s": {
     "titel": "Das Komma beim Geld",
-    "groesse": 14,
-    "lin": "4",
+    "groesse": 15,
+    "lin": "3",
     "klasse": "3"
    },
    "bs": [
@@ -680,7 +680,7 @@
      "zl": 7,
      "sp": 5,
      "kopf": true,
-     "zh": 9,
+     "zh": 11,
      "align": "mitte",
      "breiten": "gleich",
      "linien": "alle",

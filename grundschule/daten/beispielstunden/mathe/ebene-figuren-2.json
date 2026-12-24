@@ -507,7 +507,7 @@
    },
    "bs": [
     {
-     "anw": "Immer zwei Figuren sind gleich, nur gedreht. Male sie mit derselben Farbe aus.",
+     "anw": "Immer zwei Figuren sind gleich, nur gedreht. Male jedes Paar in einer Farbe aus.",
      "loesung": "A und D, B und E, C und F",
      "niveau": 0,
      "z": 0,
@@ -517,15 +517,15 @@
     {
      "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2MDAgMzAwIj48cG9seWdvbiBwb2ludHM9IjMwLDk0LjUgMTI5LDk0LjUgNzkuNSw0NSIgZmlsbD0iI2ZmZiIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjIuNSIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjx0ZXh0IHg9IjYiIHk9IjYxIiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiIgZm9udC1zaXplPSIyMCIgZmlsbD0iIzIyMiIgZm9udC13ZWlnaHQ9ImJvbGQiPkE8L3RleHQ+PHBvbHlnb24gcG9pbnRzPSIyMzAsMTA1IDMwMCwxMDUgMzcwLDM1IDMwMCwzNSIgZmlsbD0iI2ZmZiIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjIuNSIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjx0ZXh0IHg9IjIwNiIgeT0iNTEiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIiBmb250LXNpemU9IjIwIiBmaWxsPSIjMjIyIiBmb250LXdlaWdodD0iYm9sZCI+QjwvdGV4dD48cG9seWdvbiBwb2ludHM9IjUxOS41LDI1IDU2OSw3NC41IDUxOS41LDEyNCA0NzAsNzQuNSIgZmlsbD0iI2ZmZiIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjIuNSIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjx0ZXh0IHg9IjQ0NiIgeT0iNDEiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIiBmb250LXNpemU9IjIwIiBmaWxsPSIjMjIyIiBmb250LXdlaWdodD0iYm9sZCI+QzwvdGV4dD48cG9seWdvbiBwb2ludHM9IjYwLDE2MCA2MCwyNTkgMTA5LjUsMjA5LjUiIGZpbGw9IiNmZmYiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIyLjUiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48dGV4dCB4PSIzNiIgeT0iMTc2IiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiIgZm9udC1zaXplPSIyMCIgZmlsbD0iIzIyMiIgZm9udC13ZWlnaHQ9ImJvbGQiPkQ8L3RleHQ+PHBvbHlnb24gcG9pbnRzPSIyNTAsMTU1IDI1MCwyMjUgMzIwLDI5NSAzMjAsMjI1IiBmaWxsPSIjZmZmIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMi41IiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHRleHQgeD0iMjI2IiB5PSIxNzEiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIiBmb250LXNpemU9IjIwIiBmaWxsPSIjMjIyIiBmb250LXdlaWdodD0iYm9sZCI+RTwvdGV4dD48cG9seWdvbiBwb2ludHM9IjQ4MCwxODUgNTUwLDE4NSA1NTAsMjU1IDQ4MCwyNTUiIGZpbGw9IiNmZmYiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIyLjUiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48dGV4dCB4PSI0NTYiIHk9IjIwMSIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMjAiIGZpbGw9IiMyMjIiIGZvbnQtd2VpZ2h0PSJib2xkIj5GPC90ZXh0Pjwvc3ZnPg==",
      "ratio": 0.5,
-     "breite": 68,
+     "breite": 56,
      "align": "mitte",
      "rahmen": false,
      "unter": "",
      "typ": "bild"
     },
     {
-     "anw": "Zeichne in die Figuren A, B und C mit dem Lineal je einen Strich: So siehst du die zwei Dreiecke.",
-     "loesung": "Jeder Strich teilt in zwei gleiche Dreiecke.",
+     "anw": "Zeichne in A, B und C je einen Strich mit dem Lineal. Du siehst zwei Dreiecke.",
+     "loesung": "Bei A von der Spitze zur Mitte unten, bei B und C von Ecke zu Ecke.",
      "niveau": 0,
      "z": 0,
      "lin": "",
@@ -535,7 +535,7 @@
      "zellen": [
       [
        "Figur",
-       "So viele Ecken",
+       "Ecken",
        "Dreieck oder Viereck?"
       ],
       [
@@ -557,7 +557,7 @@
      "zl": 4,
      "sp": 3,
      "kopf": true,
-     "zh": 9,
+     "zh": 14,
      "align": "mitte",
      "breiten": "gleich",
      "linien": "alle",
@@ -566,9 +566,9 @@
      "kopfSp": true
     },
     {
-     "anw": "★ Diese Figur ist aus zwei anderen Dreiecken gelegt. Zeichne den Strich ein. Wie viele Ecken hat sie?",
+     "anw": "Zwei andere Dreiecke bilden diese Figur. Zeichne den Strich ein. Wie viele Ecken hat sie?",
      "loesung": "Strich von links nach rechts. 4 Ecken, ein Viereck.",
-     "niveau": 0,
+     "niveau": 3,
      "z": 0,
      "lin": "",
      "typ": "aufgabe"
@@ -576,7 +576,7 @@
     {
      "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNjAgMTY1Ij48cG9seWdvbiBwb2ludHM9IjQwLDg1LjE3NDM2MzMxNDEyODk3IDE2OC42MjM5Mzg4NTY4ODE2LDggMjE0LjkyODU1Njg0NTM1OTAzLDg1LjE3NDM2MzMxNDEyODk3IDE2OC42MjM5Mzg4NTY4ODE2LDE2Mi4zNDg3MjY2MjgyNTc5NCIgZmlsbD0iI2ZmZiIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjIuNSIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjwvc3ZnPg==",
      "ratio": 0.6346,
-     "breite": 27,
+     "breite": 21,
      "align": "mitte",
      "rahmen": false,
      "unter": "",

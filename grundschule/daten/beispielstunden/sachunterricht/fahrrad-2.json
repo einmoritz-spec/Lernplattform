@@ -586,8 +586,8 @@
    "name": "Prüfbericht",
    "s": {
     "titel": "Prüfbericht der Fahrrad-Prüfstelle",
-    "groesse": 13,
-    "lin": "4",
+    "groesse": 15,
+    "lin": "3",
     "klasse": "3"
    },
    "bs": [
@@ -664,7 +664,7 @@
      "zl": 10,
      "sp": 4,
      "kopf": true,
-     "zh": 15,
+     "zh": 14,
      "align": "links",
      "breiten": "inhalt",
      "linien": "alle",
@@ -676,7 +676,7 @@
      "anw": "Das muss repariert werden (Rad und Bauteil):",
      "loesung": "Beispiel: Rad A: Klingel und weißer Rückstrahler vorn. Rad B: eine Bremse und die Speichenstrahler.",
      "niveau": 0,
-     "z": 3,
+     "z": 2,
      "lin": "",
      "typ": "aufgabe"
     }
@@ -687,8 +687,8 @@
    "name": "Mein Prüfurteil",
    "s": {
     "titel": "Mein Prüfurteil",
-    "groesse": 13,
-    "lin": "4",
+    "groesse": 15,
+    "lin": "3",
     "klasse": "3"
    },
    "bs": [
@@ -732,7 +732,7 @@
      "anw": "Ein Mangel, den ich gesehen habe, und die Gefahr. Am Rad fehlt …, darum …",
      "loesung": "Beispiel: Am Rad A fehlt die Klingel, darum kann ich andere nicht warnen.",
      "niveau": 1,
-     "z": 3,
+     "z": 2,
      "lin": "",
      "typ": "aufgabe"
     },
@@ -740,7 +740,7 @@
      "anw": "Noch ein Mangel und seine Gefahr:",
      "loesung": "Beispiel: Am Rad C ist das Rücklicht kaputt, darum sieht man mich von hinten im Dunkeln schlecht.",
      "niveau": 2,
-     "z": 3,
+     "z": 2,
      "lin": "",
      "typ": "aufgabe"
     },
@@ -748,7 +748,7 @@
      "anw": "Welcher Mangel muss zuerst repariert werden? Begründe.",
      "loesung": "Beispiel: Zuerst die Bremse, weil ich sonst nicht rechtzeitig anhalten kann.",
      "niveau": 0,
-     "z": 3,
+     "z": 2,
      "lin": "",
      "typ": "aufgabe"
     },
@@ -756,7 +756,7 @@
      "anw": "Warum leuchtet ein Rad vorn weiß und hinten rot? Überlege.",
      "loesung": "Beispiel: So sehen die anderen, ob das Rad auf sie zukommt oder von ihnen wegfährt.",
      "niveau": 3,
-     "z": 3,
+     "z": 2,
      "lin": "",
      "typ": "aufgabe"
     }

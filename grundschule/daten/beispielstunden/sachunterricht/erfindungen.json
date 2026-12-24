@@ -514,7 +514,7 @@
     "id": "k4",
     "name": "Lösungen zur Zeitschnur (Jahr 2027)",
     "art": "text",
-    "text": "Jahr der Erfindung, Alter (gerundet), Abstand von „heute“\nRad: 4. Jahrtausend v. Chr., über 5 000 Jahre, etwa 5 m\nBuchdruck: um 1450, 580 Jahre, 58 cm\nDampfmaschine: 1769, 260 Jahre, 26 cm\nLaufmaschine: 1817, 210 Jahre, 21 cm\nTelefon: um 1860, 170 Jahre, 17 cm\nAuto: 1886, 140 Jahre, 14 cm\nComputer: 1941, 90 Jahre, 9 cm\nSmartphone: 1994, 30 Jahre, 3 cm\n\nBlatt „Unser Platz“, Aufgabe 3 (Abstand zum Buchdruck)\nDampfmaschine 32 cm, Laufmaschine 37 cm, Telefon 41 cm, Auto 44 cm, Computer 49 cm, Smartphone 55 cm\n\nBlatt „Die Lupe“, Aufgabe 3\nAuto 1886 minus Laufmaschine 1817 = 69 Jahre"
+    "text": "Jahr der Erfindung, Alter (gerundet), Abstand von „heute“\nRad: 4. Jahrtausend v. Chr., über 5 000 Jahre, etwa 5 m\nBuchdruck: um 1450, 580 Jahre, 58 cm\nDampfmaschine: 1769, 260 Jahre, 26 cm\nLaufmaschine: 1817, 210 Jahre, 21 cm\nTelefon: um 1860, 170 Jahre, 17 cm\nAuto: 1886, 140 Jahre, 14 cm\nComputer: 1941, 90 Jahre, 9 cm\nSmartphone: 1994, 30 Jahre, 3 cm\n\nBlatt „Unser Platz“, Aufgabe 3 (Abstand zum Buchdruck)\nDampfmaschine 32 cm, Laufmaschine 37 cm, Telefon 41 cm, Auto 44 cm, Computer 49 cm, Smartphone 55 cm\n\nBlatt „Die Lupe“, Aufgabe 2\nAuto 1886 minus Laufmaschine 1817 = 69 Jahre"
    }
   ],
   "reserve": {
@@ -584,7 +584,7 @@
    "name": "Unser Platz auf der Zeitschnur",
    "s": {
     "titel": "Unser Platz auf der Zeitschnur",
-    "groesse": 13,
+    "groesse": 14,
     "lin": "4",
     "klasse": "4"
    },
@@ -597,10 +597,10 @@
      "typ": "kasten"
     },
     {
-     "anw": "Unsere Erfindung: Wie viele Jahre ist sie her? Rechne 2027 minus Jahr. Runde auf Zehner.",
+     "anw": "Unsere Erfindung: Wie viele Jahre ist sie her? Rechnet 2027 minus Jahr. Rundet auf Zehner.",
      "loesung": "Beispiel Auto: 2027 − 1886 = 141, gerundet 140 Jahre.",
      "niveau": 1,
-     "z": 1,
+     "z": 2,
      "lin": "",
      "typ": "aufgabe"
     },
@@ -616,12 +616,12 @@
      "anw": "Wie viele Zentimeter liegen zwischen eurer Karte und dem Buchdruck (58 cm)?",
      "loesung": "Auto: 58 cm − 14 cm = 44 cm, also 440 Jahre.",
      "niveau": 2,
-     "z": 1,
+     "z": 2,
      "lin": "",
      "typ": "aufgabe"
     },
     {
-     "anw": "Ein Vorteil (denkt an Arbeit, Wege, Nachrichten):",
+     "anw": "Nennt einen Vorteil. Denkt an Arbeit, Wege, Nachrichten.",
      "loesung": "Auto: Menschen kommen leichter und schneller an andere Orte.",
      "niveau": 1,
      "z": 2,
@@ -629,7 +629,7 @@
      "typ": "aufgabe"
     },
     {
-     "anw": "Ein Nachteil (denkt an Energie, Umwelt, Berufe):",
+     "anw": "Nennt einen Nachteil. Denkt an Energie, Umwelt, Berufe.",
      "loesung": "Auto: Es braucht viel Energie und kann die Umwelt belasten.",
      "niveau": 2,
      "z": 2,
@@ -651,7 +651,7 @@
    "name": "Die Lupe",
    "s": {
     "titel": "Die Lupe: die letzten Jahrhunderte",
-    "groesse": 13,
+    "groesse": 14,
     "lin": "4",
     "klasse": "4"
    },
@@ -670,18 +670,18 @@
      "lin": "4"
     },
     {
-     "anw": "Wo läge das Rad auf dieser Leiste? Erkläre.",
-     "loesung": "Gar nicht auf dem Blatt. Es ist über 5 000 Jahre alt und läge weit links von 1450.",
-     "niveau": 3,
-     "z": 3,
-     "lin": "",
-     "typ": "aufgabe"
-    },
-    {
      "anw": "Wie viele Jahre liegen zwischen Laufmaschine und Auto? Schreibe deine Rechnung auf.",
      "loesung": "1886 − 1817 = 69 Jahre",
      "niveau": 2,
-     "z": 2,
+     "z": 6,
+     "lin": "k5",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Wo läge das Rad auf dieser Leiste? Erkläre.",
+     "loesung": "Gar nicht auf dem Blatt. Es ist über 5 000 Jahre alt und läge weit links von 1450.",
+     "niveau": 3,
+     "z": 4,
      "lin": "",
      "typ": "aufgabe"
     }

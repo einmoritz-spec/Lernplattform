@@ -219,7 +219,7 @@
     "teile": [
      {
       "n": "Basis",
-      "t": "Beginnen mit Aussage und Frage, sprechen mit dem Partnerkind nach und nutzen Merkkasten und kleine Zeichenkarten. Aufgabe 3 reicht."
+      "t": "Beginnen mit Aussage und Frage, sprechen mit dem Partnerkind nach und nutzen Merkkasten und kleine Zeichenkarten. Aufgabe 2 reicht."
      },
      {
       "n": "Erweitert",
@@ -485,7 +485,7 @@
    "name": "Wie sagst du das?",
    "s": {
     "titel": "Wie sagst du das?",
-    "groesse": 14,
+    "groesse": 15,
     "lin": "3",
     "klasse": "3"
    },
@@ -542,18 +542,18 @@
      "eigenSatz": "Ich habe einen Hund.\nMagst du Kakao?\nGib mir bitte den Stift.\nWie schön der Schnee glitzert!\nWo wohnt deine Oma?\nBen kocht heute Suppe.\nHör mir sofort zu!\nWas für ein riesiger Turm!"
     },
     {
-     "anw": "Welche Satzart hat „Hör mir sofort zu!“? Begründe.",
-     "loesung": "Aufforderungssatz, denn jemand soll etwas tun.",
-     "niveau": 2,
-     "z": 2,
-     "lin": "",
-     "typ": "aufgabe"
-    },
-    {
      "anw": "Schreibe eine Frage an dein Nachbarkind.",
      "loesung": "Zum Beispiel: Was spielst du gern?",
      "niveau": 1,
      "z": 1,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Welche Satzart hat „Hör mir sofort zu!“? Begründe.",
+     "loesung": "Aufforderungssatz, denn jemand soll etwas tun.",
+     "niveau": 2,
+     "z": 2,
      "lin": "",
      "typ": "aufgabe"
     },
@@ -572,7 +572,7 @@
    "name": "Oje, die Schale!",
    "s": {
     "titel": "Oje, die Schale!",
-    "groesse": 14,
+    "groesse": 15,
     "lin": "3",
     "klasse": "3"
    },

@@ -455,7 +455,7 @@
    "name": "Das Eichhörnchen",
    "s": {
     "titel": "Das Eichhörnchen",
-    "groesse": 13,
+    "groesse": 15,
     "klasse": "3",
     "lin": "3"
    },
@@ -608,17 +608,17 @@
      "loesung": "",
      "niveau": 0,
      "z": 2,
-     "lin": "4",
+     "lin": "3",
      "typ": "aufgabe"
     }
    ]
   },
   {
    "id": "b2",
-   "name": "Das Eichhörnchen ★",
+   "name": "Das Eichhörnchen ★★★",
    "s": {
-    "titel": "Das Eichhörnchen ★",
-    "groesse": 13,
+    "titel": "Das Eichhörnchen ★★★",
+    "groesse": 15,
     "klasse": "3",
     "lin": "3"
    },
@@ -632,7 +632,7 @@
      "typ": "aufgabe"
     },
     {
-     "text": "Das Eichhörnchen ist ein geschickter Kletterkünstler. (6)\nMit seinen scharfen Krallen findet es (12)\nauch an glatten Baumstämmen Halt. (17)\nSein buschiger Schwanz ist ein Steuerruder: (23)\nBeim Springen von Ast zu Ast (29)\nhilft er, das Gleichgewicht zu halten. (35)\nIm Spätsommer und Herbst beginnt (40)\ndie eifrige Vorratssammlung. (43)\nHaselnüsse, Eicheln und Bucheckern (47)\nwerden einzeln im Waldboden versteckt. (52)\nSpäter sucht das Tier seine Verstecke wieder, (59)\ndoch nicht jedes findet es. (64)\nSo pflanzt es ganz nebenbei (69)\nneue Sträucher und junge Bäume. (74)\nIm Winter hält es keinen Winterschlaf, (80)\nsondern eine Winterruhe. (83)\nDabei wacht es immer wieder auf, (89)\num Nahrung zu holen. (93)\nSeine kugelförmigen Nester nennt man Kobel. (99)\nSie sind mit Moos und Blättern (105)\ngemütlich ausgepolstert. (107)\nAn kalten Wintertagen rollt sich (112)\ndas Eichhörnchen darin zusammen (116)\nund benutzt den buschigen Schwanz (121)\nwie eine wärmende Bettdecke. (125)\nManchmal besitzt ein Tier (129)\nmehrere Kobel gleichzeitig, (132)\ndamit es bei Gefahr (136)\nschnell umziehen kann. (139)\nAuf dem Speisezettel stehen außerdem (144)\nKnospen, Pilze, Früchte und Samen. (149)\nFichtenzapfen werden geschickt zerlegt, (153)\nbis nur noch die Spindel übrig bleibt. (160)\nWer solche abgenagten Zapfen findet, (165)\nweiß, dass hier gefrühstückt wurde. (170)",
+     "text": "Das Eichhörnchen ist ein geschickter Kletterkünstler. (6)\nMit seinen scharfen Krallen findet es auch an glatten Baumstämmen Halt. (17)\nSein buschiger Schwanz ist ein Steuerruder: Beim Springen von Ast zu Ast (29)\nhilft er, das Gleichgewicht zu halten. Im Spätsommer und Herbst beginnt (40)\ndie eifrige Vorratssammlung. Haselnüsse, Eicheln und Bucheckern (47)\nwerden einzeln im Waldboden versteckt. (52)\nSpäter sucht das Tier seine Verstecke wieder, (59)\ndoch nicht jedes findet es. So pflanzt es ganz nebenbei (69)\nneue Sträucher und junge Bäume. Im Winter hält es keinen Winterschlaf, (80)\nsondern eine Winterruhe. Dabei wacht es immer wieder auf, (89)\num Nahrung zu holen. Seine kugelförmigen Nester nennt man Kobel. (99)\nSie sind mit Moos und Blättern gemütlich ausgepolstert. (107)\nAn kalten Wintertagen rollt sich das Eichhörnchen darin zusammen (116)\nund benutzt den buschigen Schwanz wie eine wärmende Bettdecke. (125)\nManchmal besitzt ein Tier mehrere Kobel gleichzeitig, (132)\ndamit es bei Gefahr schnell umziehen kann. (139)\nAuf dem Speisezettel stehen außerdem Knospen, Pilze, Früchte und Samen. (149)\nFichtenzapfen werden geschickt zerlegt, (153)\nbis nur noch die Spindel übrig bleibt. (160)\nWer solche abgenagten Zapfen findet, (165)\nweiß, dass hier gefrühstückt wurde. (170)",
      "align": "links",
      "gr": "normal",
      "zeilenNr": false,
@@ -779,7 +779,7 @@
      "loesung": "",
      "niveau": 0,
      "z": 2,
-     "lin": "4",
+     "lin": "3",
      "typ": "aufgabe"
     }
    ]

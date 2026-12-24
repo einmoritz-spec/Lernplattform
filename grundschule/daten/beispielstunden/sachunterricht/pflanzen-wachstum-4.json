@@ -622,12 +622,14 @@
      "zl": 8,
      "sp": 4,
      "kopf": true,
-     "zh": 8,
+     "zh": 10,
      "align": "links",
-     "breiten": "inhalt",
+     "breiten": "eigen",
      "linien": "alle",
      "farbe": "grau",
-     "typ": "tabelle"
+     "typ": "tabelle",
+     "kh": 10,
+     "spB": "18, 56, 52, 0"
     },
     {
      "text": "Vom Zählen zum Säen",
@@ -639,16 +641,16 @@
      "anw": "Die Probe zeigt: 7 von 10 Samen keimen. Du willst 28 Pflanzen. Wie viele Samen säst du?",
      "loesung": "10 Samen ergeben 7 Pflanzen. 28 sind 4 mal 7. Also 4 mal 10 Samen, das sind 40 Samen.",
      "niveau": 1,
-     "z": 3,
-     "lin": "",
+     "z": 4,
+     "lin": "k5",
      "typ": "aufgabe"
     },
     {
      "anw": "Eine Probe zeigt 6 von 10. Du willst 30 Pflanzen. Wie viele Samen säst du?",
      "loesung": "30 sind 5 mal 6. Also 5 mal 10 Samen, das sind 50 Samen.",
      "niveau": 2,
-     "z": 3,
-     "lin": "",
+     "z": 4,
+     "lin": "k5",
      "typ": "aufgabe"
     },
     {

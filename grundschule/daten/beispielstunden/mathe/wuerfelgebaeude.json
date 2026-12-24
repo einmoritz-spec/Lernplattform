@@ -441,7 +441,7 @@
    "name": "Baublatt: Nach Plan bauen",
    "s": {
     "titel": "Nach Plan bauen",
-    "groesse": 14,
+    "groesse": 15,
     "lin": "3",
     "klasse": "3"
    },
@@ -656,7 +656,7 @@
    "name": "Bauplanblatt",
    "s": {
     "titel": "Schreibe den Bauplan",
-    "groesse": 14,
+    "groesse": 15,
     "lin": "3",
     "klasse": "3"
    },
@@ -871,7 +871,7 @@
    "name": "Forscherblatt: Zwei Pläne",
    "s": {
     "titel": "Welche Pläne passen?",
-    "groesse": 14,
+    "groesse": 15,
     "lin": "3",
     "klasse": "3"
    },

@@ -477,7 +477,7 @@
     },
     {
      "titel": "Legeplan",
-     "text": "Lege deine Türme so auf den Tisch, dass man sofort sieht, ob einer fehlt. Der graue Balken ist unten.",
+     "text": "Lege deine Türme auf den Tisch. Man soll sofort sehen, ob einer fehlt. Der graue Balken ist unten.",
      "stil": "idee",
      "align": "links",
      "typ": "kasten"
@@ -489,7 +489,7 @@
    "name": "Forscherblatt: Alle Türme",
    "s": {
     "titel": "Alle Türme",
-    "groesse": 15,
+    "groesse": 16,
     "lin": "2",
     "klasse": "2"
    },
@@ -537,7 +537,7 @@
      "typ": "aufgabe"
     },
     {
-     "anw": "Wie viele Türme aus 4 Würfeln gibt es? Erkläre ohne alle zu bauen.",
+     "anw": "Wie viele Türme aus 4 Würfeln gibt es? Erkläre, ohne alle zu bauen.",
      "loesung": "16. Auf jeden der 8 Türme kommt oben entweder Rot oder Blau: 8 und 8 sind 16.",
      "niveau": 3,
      "z": 2,

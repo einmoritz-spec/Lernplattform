@@ -486,8 +486,8 @@
    "name": "Waffelstand: Preistabelle",
    "s": {
     "titel": "Am Waffelstand",
-    "groesse": 14,
-    "lin": "4",
+    "groesse": 15,
+    "lin": "3",
     "klasse": "3"
    },
    "bs": [
@@ -567,13 +567,14 @@
      "kopf": false,
      "zh": 13,
      "align": "mitte",
-     "breiten": "gleich",
+     "breiten": "eigen",
      "linien": "alle",
      "farbe": "grau",
      "typ": "tabelle",
-     "anw": "Jetzt geht es mit Zusammenzählen.",
+     "anw": "Fülle die Tabelle. Zähle zusammen.",
      "niveau": 2,
-     "kopfSp": true
+     "kopfSp": true,
+     "spB": "38,0,0,0,0,0"
     },
     {
      "anw": "Wie kommst du von 6 Waffeln zu 9 Waffeln? Und beim Preis?",
@@ -598,8 +599,8 @@
    "name": "Weiterrechnen",
    "s": {
     "titel": "Weiterrechnen",
-    "groesse": 14,
-    "lin": "4",
+    "groesse": 15,
+    "lin": "3",
     "klasse": "3"
    },
    "bs": [
@@ -623,13 +624,13 @@
      "zl": 2,
      "sp": 5,
      "kopf": false,
-     "zh": 11,
+     "zh": 13,
      "align": "mitte",
      "breiten": "gleich",
      "linien": "alle",
      "farbe": "grau",
      "typ": "tabelle",
-     "anw": "Limostand: 2 Becher kosten 3 €.",
+     "anw": "Limostand: 2 Becher kosten 3 €. Fülle die Tabelle.",
      "niveau": 1,
      "kopfSp": true
     },
@@ -653,13 +654,13 @@
      "zl": 2,
      "sp": 5,
      "kopf": false,
-     "zh": 11,
+     "zh": 13,
      "align": "mitte",
      "breiten": "gleich",
      "linien": "alle",
      "farbe": "grau",
      "typ": "tabelle",
-     "anw": "Eintritt: 4 Karten kosten 10 €. Nutze Halbieren.",
+     "anw": "Eintritt: 4 Karten kosten 10 €. Fülle die Tabelle. Halbiere zuerst.",
      "niveau": 2,
      "kopfSp": true
     },

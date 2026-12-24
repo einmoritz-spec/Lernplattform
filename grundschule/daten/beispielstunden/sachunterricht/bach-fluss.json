@@ -539,7 +539,7 @@
    "name": "Flusskarten: Vier Abschnitte",
    "s": {
     "titel": "Flusskarten: Von der Quelle bis zur Mündung",
-    "groesse": 14,
+    "groesse": 15,
     "klasse": "3",
     "lin": "3"
    },
@@ -560,7 +560,7 @@
    "name": "Von der Quelle bis zum Meer",
    "s": {
     "titel": "Von der Quelle bis zum Meer",
-    "groesse": 13,
+    "groesse": 14,
     "lin": "4",
     "klasse": "3"
    },

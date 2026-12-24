@@ -570,7 +570,7 @@
    "name": "Kinderzimmer für Wildbienen",
    "s": {
     "titel": "Kinderzimmer für Wildbienen",
-    "groesse": 15,
+    "groesse": 16,
     "klasse": "2",
     "lin": "2"
    },
@@ -605,7 +605,7 @@
      "zl": 4,
      "sp": 2,
      "kopf": false,
-     "zh": 13,
+     "zh": 15,
      "align": "links",
      "breiten": "inhalt",
      "linien": "alle",
@@ -629,34 +629,36 @@
       ],
       [
        "hohles Stück Schilf",
-       "[x]",
-       ""
+       "☐[x]",
+       "☐"
       ],
       [
        "gesplittertes Stück",
-       "",
-       "[x]"
+       "☐",
+       "☐[x]"
       ],
       [
        "weicher grüner Stängel",
-       "",
-       "[x]"
+       "☐",
+       "☐[x]"
       ],
       [
        "hohles Stück Bambus",
-       "[x]",
-       ""
+       "☐[x]",
+       "☐"
       ]
      ],
      "zl": 5,
      "sp": 3,
      "kopf": true,
-     "zh": 13,
+     "zh": 15,
      "align": "links",
      "breiten": "inhalt",
      "linien": "alle",
      "farbe": "grau",
-     "typ": "tabelle"
+     "typ": "tabelle",
+     "kh": 9,
+     "senk": "mitte"
     },
     {
      "typ": "umbruch"
@@ -703,12 +705,13 @@
      "zl": 5,
      "sp": 2,
      "kopf": true,
-     "zh": 12,
+     "zh": 15,
      "align": "links",
      "breiten": "gleich",
      "linien": "alle",
      "farbe": "grau",
-     "typ": "tabelle"
+     "typ": "tabelle",
+     "kh": 9
     },
     {
      "anw": "Male deine Brutzelle. Zeige Pollen, Ei und Wand.",
@@ -727,7 +730,7 @@
      "zl": 1,
      "sp": 1,
      "kopf": false,
-     "zh": 40,
+     "zh": 65,
      "align": "links",
      "breiten": "gleich",
      "linien": "alle",

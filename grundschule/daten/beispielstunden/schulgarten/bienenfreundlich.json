@@ -550,7 +550,7 @@
    "name": "Blühkalender",
    "s": {
     "titel": "Unser Blühkalender",
-    "groesse": 13,
+    "groesse": 15,
     "lin": "3",
     "klasse": "3"
    },
@@ -630,7 +630,7 @@
     },
     {
      "titel": "Pflanzen für das neue Beet",
-     "text": "Klee: Mai bis September\nTaubnessel: April bis Juni\nLavendel: Juli bis September\nSonnenblume: Juli bis September\nKapuzinerkresse: Juli bis Oktober\nAster: August bis November",
+     "text": "Klee: Mai bis September · Taubnessel: April bis Juni\nLavendel: Juli bis September · Sonnenblume: Juli bis September\nKapuzinerkresse: Juli bis Oktober · Aster: August bis November",
      "stil": "info",
      "align": "links",
      "typ": "kasten"
@@ -703,7 +703,7 @@
      "zl": 5,
      "sp": 9,
      "kopf": true,
-     "zh": 9,
+     "zh": 11,
      "align": "mitte",
      "breiten": "inhalt",
      "linien": "alle",
@@ -718,13 +718,13 @@
    "name": "Bienen-Profis",
    "s": {
     "titel": "Bienen-Profis",
-    "groesse": 13,
+    "groesse": 15,
     "lin": "3",
     "klasse": "3"
    },
    "bs": [
     {
-     "anw": "Setze ein.",
+     "anw": "Setze die Wörter ein.",
      "text": "Die Biene sammelt [Nektar] und Pollen. Dabei bleiben Pollen an ihr hängen und wandern zur nächsten [Blüte]. Nur so tragen Apfelbäume [Früchte]. Deshalb soll im Garten von März bis [Oktober] etwas blühen.",
      "speicher": true,
      "laenge": "gleich",
@@ -759,7 +759,7 @@
     },
     {
      "anw": "Oma möchte eine Dahlie mit ganz vielen Blütenblättern. Was rätst du ihr? Begründe.",
-     "loesung": "Eine ungefüllte oder halbgefüllte Dahlie wählen. Nur solche Sorten eignen sich für Bienen.",
+     "loesung": "Eine ungefüllte Dahlie wählen. Gefüllte Dahlien eignen sich nicht für Bienen.",
      "niveau": 3,
      "z": 3,
      "lin": "",

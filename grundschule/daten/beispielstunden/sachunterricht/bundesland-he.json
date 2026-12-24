@@ -401,7 +401,7 @@
    "name": "Städte in Hessen",
    "s": {
     "titel": "Städte in Hessen",
-    "groesse": 13,
+    "groesse": 14,
     "klasse": "3",
     "lin": "3"
    },
@@ -435,8 +435,8 @@
      "typ": "lueckentext"
     },
     {
-     "anw": "Ben sagt: „Frankfurt ist am größten. Also ist es die Landeshauptstadt.“ Stimmt das? Erkläre.",
-     "loesung": "Nein. Hauptstadt ist Wiesbaden.",
+     "anw": "Ben sagt: „Frankfurt ist am größten. Also ist es die Landeshauptstadt.“ Stimmt das? Schreibe einen Satz.",
+     "loesung": "Nein, die Hauptstadt ist Wiesbaden.",
      "niveau": 2,
      "z": 1,
      "lin": "3",

@@ -175,7 +175,7 @@
      2
     ],
     "lehrer": "Bildet 12 Paare und lässt je zwei Paare die Rasseln tauschen.\nHörprobe für alle, etwa 4 Minuten: Ein Prüfer nach dem anderen schüttelt an der Tür, die Klasse sitzt mit geschlossenen Augen an der Fensterseite und hebt die Hand, wenn sie etwas hört.\nStellt danach die Prüftische auf: Schale für die Schüttelprobe, Stift, Karte.\nGeht herum: „Was hast du ausprobiert? Zeig es mir.“",
-    "kinder": "Jeder Prüfer schüttelt an der Tür und kreist oder kreuzt den Daumen nach den gehobenen Händen.\nSchütteln dann zehnmal über der Schale und prüfen, ob etwas herausfällt.\nHalten die Rassel mit einer Hand und schütteln.\nKreuzen an und schreiben den Tipp.",
+    "kinder": "Jeder Prüfer schüttelt an der Tür und kreist den Daumen ein oder kreuzt an, je nach Prüfkarte.\nSchütteln dann zehnmal über der Schale und prüfen, ob etwas herausfällt.\nHalten die Rassel mit einer Hand und schütteln.\nKreuzen an und schreiben den Tipp.",
     "medien": [
      {
       "typ": "blatt",
@@ -454,7 +454,7 @@
    "name": "Prüfkarte",
    "s": {
     "titel": "Prüfstelle: die Rassel",
-    "groesse": 15,
+    "groesse": 16,
     "lin": "2",
     "klasse": "2"
    },
@@ -470,9 +470,9 @@
      "zellen": [
       [
        "Prüffrage",
-       "hoch ↑",
-       "quer →",
-       "runter ↓"
+       "ja",
+       "fast",
+       "noch nicht"
       ],
       [
        "Bleibt sie zu? (10-mal schütteln)",
@@ -501,7 +501,8 @@
      "breiten": "inhalt",
      "linien": "alle",
      "farbe": "grau",
-     "typ": "tabelle"
+     "typ": "tabelle",
+     "anw": "Prüfe die Rassel. Kreuze an."
     },
     {
      "anw": "Unser Tipp: Bitte …",
@@ -533,6 +534,13 @@
    "bs": [
     {
      "text": "Rassel von: …………………   Geprüft von: …………………",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "text": "Kreise einen Daumen ein: hoch heißt **ja**, quer heißt **fast**, runter heißt **noch nicht**.",
      "align": "links",
      "gr": "normal",
      "zeilenNr": false,
@@ -587,14 +595,7 @@
      "typ": "bild"
     },
     {
-     "text": "Kreise einen Daumen ein: hoch heißt **ja**, quer heißt **fast**, runter heißt **noch nicht**.",
-     "align": "links",
-     "gr": "normal",
-     "zeilenNr": false,
-     "typ": "text"
-    },
-    {
-     "anw": "Male: Hier muss noch etwas fest werden.",
+     "anw": "Male, wo noch etwas fest werden muss.",
      "loesung": "Zum Beispiel: ein Bild der Rassel mit einem Kreis um den Deckel.",
      "niveau": 0,
      "z": 0,

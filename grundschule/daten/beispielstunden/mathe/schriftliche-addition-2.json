@@ -612,7 +612,7 @@
    "id": "b1",
    "name": "Legefeld und Forscherzettel",
    "s": {
-    "groesse": 14,
+    "groesse": 15,
     "klasse": "3",
     "lin": "3",
     "kopf": {
@@ -719,7 +719,7 @@
    "id": "b2",
    "name": "Familienblatt",
    "s": {
-    "groesse": 14,
+    "groesse": 15,
     "klasse": "3",
     "lin": "3",
     "kopf": {
@@ -736,8 +736,8 @@
      "anw": "Unser Treffer:",
      "loesung": "zum Beispiel 321 + 679 = 1000",
      "niveau": 0,
-     "z": 1,
-     "lin": "4",
+     "z": 2,
+     "lin": "k5",
      "typ": "aufgabe"
     },
     {
@@ -836,7 +836,7 @@
      "zl": 15,
      "sp": 4,
      "kopf": false,
-     "zh": 10,
+     "zh": 11,
      "align": "mitte",
      "breiten": "gleich",
      "linien": "alle",
@@ -850,7 +850,7 @@
      "loesung": "10, 9 und 9",
      "niveau": 0,
      "z": 1,
-     "lin": "4",
+     "lin": "3",
      "typ": "aufgabe"
     }
    ]

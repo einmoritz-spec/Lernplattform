@@ -593,7 +593,7 @@
    "name": "Zählt die Reihenfolge?",
    "s": {
     "titel": "Zählt die Reihenfolge?",
-    "groesse": 13,
+    "groesse": 14,
     "lin": "4",
     "klasse": "4"
    },
@@ -663,8 +663,8 @@
      "anw": "Beim Zahlenschloss darf nun jede Ziffer auch doppelt vorkommen. Finde alle Zahlen und ordne sie.",
      "loesung": "11, 12, 13, 14, 21, 22, 23, 24, 31, 32, 33, 34, 41, 42, 43, 44: 16 Zahlen",
      "niveau": 3,
-     "z": 4,
-     "lin": "",
+     "z": 8,
+     "lin": "k5",
      "typ": "aufgabe"
     }
    ]

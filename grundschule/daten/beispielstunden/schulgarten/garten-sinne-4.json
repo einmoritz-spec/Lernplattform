@@ -563,7 +563,7 @@
    "name": "Pflanzplan",
    "s": {
     "titel": "Unser Duftbeet für Herrn Krause",
-    "groesse": 13,
+    "groesse": 14,
     "lin": "4",
     "klasse": "4"
    },
@@ -622,13 +622,14 @@
      "linien": "alle",
      "farbe": "grau",
      "typ": "tabelle",
-     "kopfSp": true
+     "kopfSp": true,
+     "anw": "Plant das Beet: Welche Pflanze kommt an welchen Platz?"
     },
     {
      "anw": "Schreibt eine Führung für Herrn Krause. Nennt links und rechts, Duft und Gefühl.",
      "loesung": "Ganz links fühlen Sie den niedrigen Zitronen-Thymian. Rechts daneben wächst der raue Salbei. In der Mitte duftet die Zitronenmelisse. Weiter rechts riechen Sie den Lavendel. Ganz rechts fühlen Sie die schmalen, festen Blätter des Rosmarins.",
      "niveau": 0,
-     "z": 9,
+     "z": 8,
      "lin": "",
      "typ": "aufgabe"
     },

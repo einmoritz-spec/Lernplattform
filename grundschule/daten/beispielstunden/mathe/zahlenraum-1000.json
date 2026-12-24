@@ -573,7 +573,7 @@
    "name": "Zahlenkärtchen zum Ausschneiden",
    "s": {
     "titel": "Zahlenkärtchen",
-    "groesse": 13,
+    "groesse": 15,
     "kopf": {
      "name": true,
      "datum": false,
@@ -608,7 +608,7 @@
    "name": "Forscherblatt: Genau 7 Teile",
    "s": {
     "titel": "Genau 7 Teile",
-    "groesse": 13,
+    "groesse": 15,
     "lin": "3",
     "klasse": "3"
    },
@@ -649,7 +649,7 @@
      "zl": 2,
      "sp": 9,
      "kopf": true,
-     "zh": 9,
+     "zh": 11,
      "align": "mitte",
      "breiten": "inhalt",
      "linien": "alle",
@@ -661,8 +661,8 @@
      "anw": "Zähle deine Treppe. Wie viele Zahlen sind es zusammen?",
      "loesung": "1 + 2 + 3 + 4 + 5 + 6 + 7 + 8 = 36 Zahlen",
      "niveau": 1,
-     "z": 1,
-     "lin": "",
+     "z": 2,
+     "lin": "k5",
      "typ": "aufgabe"
     },
     {
@@ -695,7 +695,7 @@
    "name": "Boden: Überschriften 7 H bis 0 H",
    "s": {
     "titel": "Überschriften für die Treppe",
-    "groesse": 13,
+    "groesse": 15,
     "kopf": {
      "name": false,
      "datum": false,

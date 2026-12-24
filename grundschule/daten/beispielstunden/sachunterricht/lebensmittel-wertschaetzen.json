@@ -641,8 +641,8 @@
    "name": "Welches Datum steht drauf?",
    "s": {
     "titel": "Welches Datum steht drauf?",
-    "groesse": 14,
-    "lin": "4",
+    "groesse": 15,
+    "lin": "3",
     "klasse": "3"
    },
    "bs": [
@@ -688,7 +688,7 @@
      "eigenSpalten": "Mindestens haltbar bis, Zu verbrauchen bis, kein Datum",
      "eigenItems": "",
      "typ": "gruppen",
-     "lin": "4"
+     "lin": "3"
     },
     {
      "anw": "Setze die Wörter in den Merksatz ein.",
@@ -723,11 +723,18 @@
    "name": "Prüfbogen: Ist das noch gut?",
    "s": {
     "titel": "Ist das noch gut?",
-    "groesse": 14,
-    "lin": "4",
+    "groesse": 15,
+    "lin": "3",
     "klasse": "3"
    },
    "bs": [
+    {
+     "text": "Prüfe Joghurt und Knäckebrot. Trage nach jedem Schritt ein.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
     {
      "zellen": [
       [

@@ -581,8 +581,8 @@
    "s": {
     "titel": "Forscherliste: Mein Leben",
     "klasse": "3",
-    "lin": "4",
-    "groesse": 13
+    "lin": "3",
+    "groesse": 15
    },
    "bs": [
     {
@@ -653,20 +653,22 @@
      "zl": 9,
      "sp": 4,
      "kopf": true,
-     "zh": 11,
+     "zh": 12,
      "align": "links",
-     "breiten": "inhalt",
+     "breiten": "eigen",
      "linien": "alle",
      "farbe": "grau",
      "typ": "tabelle",
-     "kopfSp": false
+     "kopfSp": false,
+     "kh": 9,
+     "spB": "12, 0, 24, 52"
     },
     {
      "anw": "Meine Forscherfrage zu einem leeren Jahr:",
      "loesung": "Beispiel: Wann habe ich mein erstes Wort gesagt, und welches war es?",
      "niveau": 0,
      "z": 2,
-     "lin": "4",
+     "lin": "3",
      "typ": "aufgabe"
     },
     {
@@ -674,7 +676,7 @@
      "loesung": "Von 1990 bis 2026 sind es 37 Felder. 37 mal 10 cm sind 370 cm, also 3 m 70 cm.",
      "niveau": 2,
      "z": 2,
-     "lin": "4",
+     "lin": "3",
      "typ": "aufgabe"
     }
    ]

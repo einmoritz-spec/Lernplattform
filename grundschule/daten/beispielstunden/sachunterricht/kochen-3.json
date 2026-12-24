@@ -586,19 +586,34 @@
    "name": "Mein Bilderrezept",
    "s": {
     "titel": "Mein Joghurt-Rezept",
-    "groesse": 15,
+    "groesse": 18,
     "klasse": "1",
     "lin": "1"
    },
    "bs": [
     {
-     "src": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1000 830' width='1000' height='830' fill='none' stroke='%23222' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cg%3E%3Crect x='15' y='30' width='186' height='186' stroke-width='3'/%3E%3Ccircle cx='108' cy='245' r='8' fill='%23222' stroke='none'/%3E%3Crect x='211' y='30' width='186' height='186' stroke-width='3'/%3E%3Ccircle cx='293' cy='245' r='8' fill='%23222' stroke='none'/%3E%3Ccircle cx='315' cy='245' r='8' fill='%23222' stroke='none'/%3E%3Crect x='407' y='30' width='186' height='186' stroke-width='3'/%3E%3Ccircle cx='478' cy='245' r='8' fill='%23222' stroke='none'/%3E%3Ccircle cx='500' cy='245' r='8' fill='%23222' stroke='none'/%3E%3Ccircle cx='522' cy='245' r='8' fill='%23222' stroke='none'/%3E%3Crect x='603' y='30' width='186' height='186' stroke-width='3'/%3E%3Ccircle cx='663' cy='245' r='8' fill='%23222' stroke='none'/%3E%3Ccircle cx='685' cy='245' r='8' fill='%23222' stroke='none'/%3E%3Ccircle cx='707' cy='245' r='8' fill='%23222' stroke='none'/%3E%3Ccircle cx='729' cy='245' r='8' fill='%23222' stroke='none'/%3E%3Crect x='799' y='30' width='186' height='186' stroke-width='3'/%3E%3Ccircle cx='848' cy='245' r='8' fill='%23222' stroke='none'/%3E%3Ccircle cx='870' cy='245' r='8' fill='%23222' stroke='none'/%3E%3Ccircle cx='892' cy='245' r='8' fill='%23222' stroke='none'/%3E%3Ccircle cx='914' cy='245' r='8' fill='%23222' stroke='none'/%3E%3Ccircle cx='936' cy='245' r='8' fill='%23222' stroke='none'/%3E%3Cpath d='M10 320H990' stroke-dasharray='18 14' stroke-width='3'/%3E%3Cpath d='M20 300l26 26M46 300l-26 26' stroke-width='3'/%3E%3Crect x='110' y='380' width='186' height='186' stroke-dasharray='10 8' stroke-width='3'/%3E%3Cg transform='translate(113 383) scale(.9)'%3E%3Cpath d='M30 100h140q-8 75-70 75t-70-75z'/%3E%3Cpath d='M110 110L150 30'/%3E%3Cellipse cx='154' cy='24' rx='12' ry='18'/%3E%3Cpath d='M60 122q25 18 55 0'/%3E%3C/g%3E%3Crect x='407' y='380' width='186' height='186' stroke-dasharray='10 8' stroke-width='3'/%3E%3Cg transform='translate(410 383) scale(.9)'%3E%3Ccircle cx='78' cy='115' r='55'/%3E%3Ccircle cx='78' cy='115' r='30'/%3E%3Crect x='110' y='45' width='75' height='45' rx='10'/%3E%3Cpath d='M118 58h58M118 72h58'/%3E%3Ccircle cx='148' cy='118' r='7'/%3E%3Ccircle cx='165' cy='138' r='10'/%3E%3Ccircle cx='143' cy='148' r='5'/%3E%3C/g%3E%3Crect x='704' y='380' width='186' height='186' stroke-dasharray='10 8' stroke-width='3'/%3E%3Cg transform='translate(707 383) scale(.9)'%3E%3Cpath d='M100 25q-14 22 0 26q14-4 0-26'/%3E%3Cpath d='M55 45q-10 16 0 19q10-3 0-19M145 45q-10 16 0 19q10-3 0-19'/%3E%3Cpath d='M30 170V120q0-14 11-14t11 14V95q0-10 10-10t10 10v40l18-20q10-8 16 0l-20 45q-8 20-28 20zM170 170V120q0-14-11-14t-11 14V95q0-10-10-10t-10 10v40l-18-20q-10-8-16 0l20 45q8 20 28 20z'/%3E%3C/g%3E%3Crect x='258' y='620' width='186' height='186' stroke-dasharray='10 8' stroke-width='3'/%3E%3Cg transform='translate(261 623) scale(.9)'%3E%3Ccircle cx='100' cy='90' r='65'/%3E%3Ccircle cx='78' cy='72' r='5' fill='%23222'/%3E%3Ccircle cx='122' cy='72' r='5' fill='%23222'/%3E%3Cpath d='M75 112q25 25 50 0'/%3E%3Cpath d='M118 118l55 55'/%3E%3Cellipse cx='112' cy='114' rx='16' ry='9' transform='rotate(45 112 114)'/%3E%3C/g%3E%3Crect x='556' y='620' width='186' height='186' stroke-dasharray='10 8' stroke-width='3'/%3E%3Cg transform='translate(559 623) scale(.9)'%3E%3Cpath d='M30 100h140l-18 70H48z'/%3E%3Cpath d='M55 100q0-60 45-60t45 60'/%3E%3Cpath d='M55 92q20-40 55-48q-5 30-55 48'/%3E%3Crect x='118' y='62' width='28' height='36'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E",
-     "ratio": 0.83,
-     "breite": 100,
+     "anw": "Schneide die Bilder aus.",
+     "loesung": "",
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Klebe sie in die richtige Reihenfolge.",
+     "loesung": "",
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "src": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1000 1170' width='1000' height='1170' fill='none' stroke='%23222' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><rect x='80' y='6' width='240' height='240' stroke-width='3'/><circle cx='200' cy='274' r='9' fill='%23222' stroke='none'/><rect x='380' y='6' width='240' height='240' stroke-width='3'/><circle cx='487' cy='274' r='9' fill='%23222' stroke='none'/><circle cx='513' cy='274' r='9' fill='%23222' stroke='none'/><rect x='680' y='6' width='240' height='240' stroke-width='3'/><circle cx='774' cy='274' r='9' fill='%23222' stroke='none'/><circle cx='800' cy='274' r='9' fill='%23222' stroke='none'/><circle cx='826' cy='274' r='9' fill='%23222' stroke='none'/><rect x='230' y='310' width='240' height='240' stroke-width='3'/><circle cx='311' cy='578' r='9' fill='%23222' stroke='none'/><circle cx='337' cy='578' r='9' fill='%23222' stroke='none'/><circle cx='363' cy='578' r='9' fill='%23222' stroke='none'/><circle cx='389' cy='578' r='9' fill='%23222' stroke='none'/><rect x='530' y='310' width='240' height='240' stroke-width='3'/><circle cx='598' cy='578' r='9' fill='%23222' stroke='none'/><circle cx='624' cy='578' r='9' fill='%23222' stroke='none'/><circle cx='650' cy='578' r='9' fill='%23222' stroke='none'/><circle cx='676' cy='578' r='9' fill='%23222' stroke='none'/><circle cx='702' cy='578' r='9' fill='%23222' stroke='none'/><path d='M10 620H990' stroke-dasharray='18 14' stroke-width='3'/><path d='M20 600l26 26M46 600l-26 26' stroke-width='3'/><rect x='80' y='660' width='240' height='240' stroke-dasharray='10 8' stroke-width='3'/><g transform='translate(84,664) scale(1.16)'><path d='M30 100h140q-8 75-70 75t-70-75z'/><path d='M110 110L150 30'/><ellipse cx='154' cy='24' rx='12' ry='18'/><path d='M60 122q25 18 55 0'/></g><rect x='380' y='660' width='240' height='240' stroke-dasharray='10 8' stroke-width='3'/><g transform='translate(384,664) scale(1.16)'><circle cx='78' cy='115' r='55'/><circle cx='78' cy='115' r='30'/><rect x='110' y='45' width='75' height='45' rx='10'/><path d='M118 58h58M118 72h58'/><circle cx='148' cy='118' r='7'/><circle cx='165' cy='138' r='10'/><circle cx='143' cy='148' r='5'/></g><rect x='680' y='660' width='240' height='240' stroke-dasharray='10 8' stroke-width='3'/><g transform='translate(684,664) scale(1.16)'><g stroke-width='1.8'><g transform='translate(14,62) scale(2)' fill='%23fff'><path d='M24 52l-9-16c-2-5 4-7 7-2l4 6V16c0-5 6-5 6 0v14-18c0-5 6-5 6 0v18-15c0-5 6-5 6 0v17-11c0-5 6-5 6 0v18c0 10-6 15-12 15H30z'/></g><g transform='translate(186,62) scale(-2,2)' fill='%23fff'><path d='M24 52l-9-16c-2-5 4-7 7-2l4 6V16c0-5 6-5 6 0v14-18c0-5 6-5 6 0v18-15c0-5 6-5 6 0v17-11c0-5 6-5 6 0v18c0 10-6 15-12 15H30z'/></g></g><g fill='%23d6ebf7'><path d='M100 18q-18 28 0 32q18-4 0-32M55 32q-12 20 0 23q12-3 0-23M145 32q-12 20 0 23q12-3 0-23'/></g></g><rect x='230' y='920' width='240' height='240' stroke-dasharray='10 8' stroke-width='3'/><g transform='translate(234,924) scale(1.16)'><circle cx='100' cy='90' r='65'/><circle cx='78' cy='72' r='5' fill='%23222'/><circle cx='122' cy='72' r='5' fill='%23222'/><path d='M75 112q25 25 50 0'/><path d='M118 118l55 55'/><ellipse cx='112' cy='114' rx='16' ry='9' transform='rotate(45 112 114)'/></g><rect x='530' y='920' width='240' height='240' stroke-dasharray='10 8' stroke-width='3'/><g transform='translate(534,924) scale(1.16)'><path d='M30 100h140l-18 70H48z'/><path d='M55 100q0-60 45-60t45 60'/><path d='M55 92q20-40 55-48q-5 30-55 48'/><rect x='118' y='62' width='28' height='36'/></g></svg>",
+     "ratio": 1.17,
+     "breite": 90,
      "align": "mitte",
      "rahmen": false,
      "unter": "",
-     "anw": "",
      "typ": "bild"
     }
    ]

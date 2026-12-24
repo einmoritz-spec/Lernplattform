@@ -604,7 +604,7 @@
    "name": "Forscherbogen: Was passiert im Waldboden?",
    "s": {
     "titel": "Was passiert im Waldboden?",
-    "groesse": 13,
+    "groesse": 14,
     "lin": "4",
     "klasse": "4"
    },
@@ -633,7 +633,7 @@
      "zl": 2,
      "sp": 3,
      "kopf": true,
-     "zh": 16,
+     "zh": 18,
      "align": "links",
      "breiten": "gleich",
      "linien": "alle",
@@ -644,7 +644,7 @@
      "anw": "Findet ihr eine Zwischenstufe? Beschreibt sie und sagt, wohin sie gehört.",
      "loesung": "zum Beispiel: kleine Löcher am Rand, sie gehört zwischen 1 und 2.",
      "niveau": 3,
-     "z": 1,
+     "z": 2,
      "lin": "",
      "typ": "aufgabe"
     },
@@ -743,7 +743,7 @@
    "name": "Der Kreislauf im Wald",
    "s": {
     "titel": "Der Kreislauf im Wald",
-    "groesse": 13,
+    "groesse": 14,
     "lin": "4",
     "klasse": "4"
    },

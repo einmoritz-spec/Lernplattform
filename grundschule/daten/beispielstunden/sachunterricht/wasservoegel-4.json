@@ -602,7 +602,7 @@
    "name": "Meine Jahresuhr",
    "s": {
     "titel": "Wer ist wann da?",
-    "groesse": 13,
+    "groesse": 14,
     "lin": "4",
     "klasse": "4"
    },
@@ -694,7 +694,7 @@
    "name": "Prüffälle",
    "s": {
     "titel": "Prüffälle vom See",
-    "groesse": 13,
+    "groesse": 14,
     "lin": "4",
     "klasse": "4"
    },

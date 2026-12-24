@@ -694,7 +694,7 @@
    "name": "Unser Interviewbogen",
    "s": {
     "titel": "Unser Interviewbogen",
-    "groesse": 13,
+    "groesse": 15,
     "lin": "3",
     "klasse": "3"
    },
@@ -703,7 +703,7 @@
      "anw": "Schreibe die beiden Fragen deiner Gruppe auf.",
      "loesung": "Zum Beispiel: Woher kommt Ihr Mehl? Wann beginnt Ihr Arbeitstag?",
      "niveau": 0,
-     "z": 4,
+     "z": 3,
      "lin": "",
      "typ": "aufgabe"
     },
@@ -711,7 +711,7 @@
      "anw": "Notiere zu jeder Antwort Stichworte.",
      "loesung": "Zum Beispiel: Mühle in der Nähe, Säcke. Um drei Uhr, frisch zum Frühstück.",
      "niveau": 0,
-     "z": 8,
+     "z": 5,
      "lin": "",
      "typ": "aufgabe"
     },
@@ -724,8 +724,15 @@
      "typ": "aufgabe"
     },
     {
-     "h": 22,
-     "typ": "abstand"
+     "n": 1,
+     "h": 55,
+     "fb": 0,
+     "rahmen": "voll",
+     "grund": "",
+     "titel": "",
+     "z": 0,
+     "lin": "",
+     "typ": "zeichnen"
     },
     {
      "typ": "umbruch"
@@ -776,7 +783,7 @@
      "anw": "Beurteile eine Arbeit: Sie verlangt … . Sie ist anstrengend, weil … .",
      "loesung": "Zum Beispiel: Die Bäckerin muss genau abwiegen und früh aufstehen. Anstrengend sind das Stehen und die Hitze.",
      "niveau": 3,
-     "z": 6,
+     "z": 3,
      "lin": "",
      "typ": "aufgabe"
     },
@@ -784,7 +791,7 @@
      "anw": "Vergleiche mit eurer ersten Kette: Was fehlte oder war anders?",
      "loesung": "Zum Beispiel: Die Fahrten haben gefehlt.",
      "niveau": 0,
-     "z": 4,
+     "z": 2,
      "lin": "",
      "typ": "aufgabe"
     }

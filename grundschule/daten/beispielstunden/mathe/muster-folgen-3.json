@@ -531,7 +531,7 @@
    "name": "Sprünge auf der Tafel",
    "s": {
     "titel": "Sprünge auf der Tafel",
-    "groesse": 15,
+    "groesse": 16,
     "klasse": "2",
     "lin": "2"
    },
@@ -613,7 +613,7 @@
      ]
     },
     {
-     "anw": "Bei + 9 geht es eine Zeile … und ein Feld …",
+     "anw": "Ergänze: Bei + 9 geht es eine Zeile … und ein Feld …",
      "loesung": "runter, zurück",
      "niveau": 0,
      "z": 1,
@@ -621,7 +621,7 @@
      "typ": "aufgabe"
     },
     {
-     "anw": "Bei + 11 geht es eine Zeile … und ein Feld …",
+     "anw": "Ergänze: Bei + 11 geht es eine Zeile … und ein Feld …",
      "loesung": "runter, vor",
      "niveau": 0,
      "z": 1,
@@ -629,7 +629,7 @@
      "typ": "aufgabe"
     },
     {
-     "anw": "Stern: Wo landest du von 81 mit + 9?",
+     "anw": "Wo landest du von 81 mit + 9?",
      "loesung": "auf 90, am anderen Ende der Zeile",
      "niveau": 3,
      "z": 1,
@@ -643,13 +643,13 @@
    "name": "Sprungrätsel",
    "s": {
     "titel": "Sprungrätsel",
-    "groesse": 15,
+    "groesse": 16,
     "klasse": "2",
     "lin": "2"
    },
    "bs": [
     {
-     "text": "Färbt vier Zahlen. Das andere Paar färbt die nächsten vier.",
+     "text": "Lest eure Geheimkarte. Färbt vier Zahlen. Das andere Paar färbt die nächsten vier.",
      "align": "links",
      "gr": "normal",
      "zeilenNr": false,

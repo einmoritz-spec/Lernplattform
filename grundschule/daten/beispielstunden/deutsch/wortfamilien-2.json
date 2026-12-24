@@ -573,8 +573,8 @@
    "name": "Würfelwörter A",
    "s": {
     "titel": "Würfelwörter: drei Vorsilben",
-    "groesse": 14,
-    "lin": "4",
+    "groesse": 15,
+    "lin": "3",
     "klasse": "3"
    },
    "bs": [
@@ -661,10 +661,10 @@
      "typ": "tabelle"
     },
     {
-     "anw": "Lexikon der Wörter, die es (noch) nicht gibt: Schreibe dein erfundenes Wort, was es bedeutet, und zeichne es daneben.",
+     "anw": "Lexikon der Wörter, die es (noch) nicht gibt: Schreibe dein erfundenes Wort, was es bedeutet, und male ein kleines Bild dazu.",
      "loesung": "Beispiel: zerkommen (Verb): so ankommen, dass alle Sachen durcheinander sind. „Ich zerkomme oft, wenn ich renne.“",
      "niveau": 0,
-     "z": 4,
+     "z": 3,
      "lin": "",
      "typ": "aufgabe"
     }
@@ -676,7 +676,7 @@
    "s": {
     "titel": "Würfelwörter: fünf Vorsilben",
     "groesse": 14,
-    "lin": "4",
+    "lin": "3",
     "klasse": "3"
    },
    "bs": [
@@ -759,7 +759,7 @@
      "zl": 5,
      "sp": 3,
      "kopf": true,
-     "zh": 17,
+     "zh": 14,
      "align": "links",
      "breiten": "gleich",
      "linien": "alle",
@@ -775,10 +775,10 @@
      "typ": "aufgabe"
     },
     {
-     "anw": "Lexikon der Wörter, die es (noch) nicht gibt: Schreibe dein erfundenes Wort, was es bedeutet, und zeichne es daneben.",
+     "anw": "Lexikon der Wörter, die es (noch) nicht gibt: Schreibe dein erfundenes Wort, was es bedeutet, und male ein kleines Bild dazu.",
      "loesung": "Beispiel: zerkommen (Verb): so ankommen, dass alle Sachen durcheinander sind. „Ich zerkomme oft, wenn ich renne.“",
      "niveau": 0,
-     "z": 4,
+     "z": 3,
      "lin": "",
      "typ": "aufgabe"
     }

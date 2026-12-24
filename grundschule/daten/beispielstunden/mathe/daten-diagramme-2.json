@@ -597,7 +597,7 @@
    "name": "Das Plakat unter der Lupe",
    "s": {
     "titel": "Haushoch gewonnen?",
-    "groesse": 13,
+    "groesse": 14,
     "lin": "4",
     "klasse": "4"
    },
@@ -657,7 +657,7 @@
    "name": "Agentur-Bogen",
    "s": {
     "titel": "Unsere Werbeagentur",
-    "groesse": 13,
+    "groesse": 14,
     "lin": "4",
     "klasse": "4"
    },
@@ -698,7 +698,7 @@
      "typ": "bild"
     },
     {
-     "anw": "Unsere Werbe-Schlagzeile:",
+     "anw": "Schreibt eure Werbe-Schlagzeile.",
      "loesung": "Beispiel Karte A: Apfelsaft haut Kirschsaft um!",
      "niveau": 0,
      "z": 3,
@@ -706,7 +706,7 @@
      "typ": "aufgabe"
     },
     {
-     "anw": "Unser Trick (diesen Teil nach hinten falten):",
+     "anw": "Schreibt euren Trick auf. Faltet diesen Teil dann nach hinten.",
      "loesung": "Beispiel: Unsere Achse beginnt erst bei 19.",
      "niveau": 0,
      "z": 3,

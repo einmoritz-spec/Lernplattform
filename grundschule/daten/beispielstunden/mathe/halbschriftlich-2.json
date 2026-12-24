@@ -464,7 +464,7 @@
    "name": "Befundbogen",
    "s": {
     "titel": "Befund: Patient Tarek",
-    "groesse": 13,
+    "groesse": 14,
     "lin": "4",
     "klasse": "4"
    },
@@ -493,8 +493,14 @@
      "typ": "aufgabe"
     },
     {
-     "h": 130,
-     "typ": "abstand"
+     "n": 1,
+     "h": 135,
+     "rahmen": "strich",
+     "grund": "",
+     "titel": "",
+     "z": 0,
+     "lin": "",
+     "typ": "zeichnen"
     },
     {
      "typ": "umbruch"
@@ -530,17 +536,17 @@
    "name": "Patientenfelder (Basis)",
    "s": {
     "titel": "Patientenfelder",
-    "groesse": 13,
+    "groesse": 14,
     "lin": "4",
     "klasse": "4"
    },
    "bs": [
     {
-     "anw": "Übungsfeld 12 · 13: Schreibe in jedes der vier Teile die Malaufgabe. Rechne alles zusammen.",
-     "loesung": "",
+     "anw": "Übungsfeld 12 · 13: Schreibe die Malaufgaben zu den vier Teilen auf. Rechne alles zusammen.",
+     "loesung": "10 · 10 = 100, 10 · 3 = 30, 2 · 10 = 20, 2 · 3 = 6, zusammen 156.",
      "niveau": 0,
-     "z": 0,
-     "lin": "",
+     "z": 4,
+     "lin": "k5",
      "typ": "aufgabe"
     },
     {
@@ -551,14 +557,6 @@
      "rahmen": false,
      "unter": "",
      "typ": "bild"
-    },
-    {
-     "anw": "Zusammen:",
-     "loesung": "10 · 10 = 100, 10 · 3 = 30, 2 · 10 = 20, 2 · 3 = 6, zusammen 156.",
-     "niveau": 0,
-     "z": 1,
-     "lin": "4",
-     "typ": "aufgabe"
     },
     {
      "anw": "Tareks Feld 14 · 23: Schneidet es aus. Zerschneidet es dann an den zwei dicken Linien.",

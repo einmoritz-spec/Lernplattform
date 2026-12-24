@@ -873,8 +873,8 @@
    "name": "Gerichtsbogen",
    "s": {
     "titel": "Gerichtsbogen: Wer darf bleiben?",
-    "groesse": 13,
-    "lin": "4",
+    "groesse": 15,
+    "lin": "3",
     "klasse": "3"
    },
    "bs": [
@@ -938,7 +938,7 @@
      "anw": "Mein Urteil: Ein Wort allein reicht für die … nicht. Sie nützt, weil … Sie stört, weil …",
      "loesung": "Beispiel: Für die Wespe reicht ein Wort nicht. Sie nützt, weil sie Insekten jagt. Sie stört, weil sie an unseren Kuchen will.",
      "niveau": 0,
-     "z": 4,
+     "z": 3,
      "lin": "",
      "typ": "aufgabe"
     },
@@ -946,7 +946,7 @@
      "anw": "Meine Gartenregel:",
      "loesung": "Beispiel: Wir decken das Essen ab und spritzen kein Gift.",
      "niveau": 0,
-     "z": 3,
+     "z": 2,
      "lin": "",
      "typ": "aufgabe"
     }

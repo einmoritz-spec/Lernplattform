@@ -518,21 +518,21 @@
    "name": "Expertenkarten",
    "s": {
     "titel": "Fachleute für die Tomate",
-    "groesse": 13,
-    "lin": "4",
+    "groesse": 14,
+    "lin": "3",
     "klasse": "3"
    },
    "bs": [
     {
      "titel": "Karte Klima · Dein Zeichen: Wärmflasche",
-     "text": "Tomaten brauchen Wärme.\nBei uns im Freien sind sie etwa von Mitte Juli bis in den Herbst reif.\nIm Winter brauchen sie hier ein warmes Gewächshaus. Das **Heizen** belastet das Klima.\nCO₂ ist ein Gas. Zu viel davon erwärmt die Erde.\n**1 Kilogramm Tomaten** aus dem geheizten Gewächshaus: **fast 3 Kilogramm CO₂**.\nAus Deutschland zur richtigen Jahreszeit: nur etwa **300 Gramm**.",
+     "text": "Tomaten brauchen Wärme. Bei uns im Freien sind sie etwa von Mitte Juli bis in den Herbst reif.\nIm Winter brauchen sie hier ein warmes Gewächshaus. Das **Heizen** belastet das Klima. CO₂ ist ein Gas. Zu viel davon erwärmt die Erde.\n**1 Kilogramm Tomaten** aus dem geheizten Gewächshaus: **fast 3 Kilogramm CO₂**.\nAus Deutschland zur richtigen Jahreszeit: nur etwa **300 Gramm**.",
      "stil": "rahmen",
      "align": "links",
      "typ": "kasten"
     },
     {
      "titel": "★ Profistreifen Klima",
-     "text": "Vergleiche Gewächshaus und Freiland.\nBio-Tomaten aus dem geheizten Gewächshaus sind fürs Klima kaum besser. Warum reicht „bio“ allein nicht?\nMit Sonne oder Wind geheizt, ist ein Gewächshaus fast so gut wie Freiland.",
+     "text": "Vergleiche Gewächshaus und Freiland. Bio-Tomaten aus dem geheizten Gewächshaus sind fürs Klima kaum besser. Warum reicht „bio“ allein nicht?\nMit Sonne oder Wind geheizt, ist ein Gewächshaus fast so gut wie Freiland.",
      "stil": "tipp",
      "align": "links",
      "typ": "kasten"
@@ -543,14 +543,14 @@
     },
     {
      "titel": "Karte Wasser · Dein Zeichen: Wasserflasche",
-     "text": "Tomaten brauchen viel Wasser.\nFür **1 Kilogramm Tomaten** sind es im Durchschnitt **88 Liter**. Das sind fast 9 volle Zehn-Liter-Eimer.\nViele Tomaten kommen aus den Niederlanden und aus Spanien.\nIn der Gegend **Almería** in Spanien ist es trocken. Das Wasser tief im Boden ist dort stark gesunken.\nGewächshäuser und Folien bedecken dort so viel Platz wie etwa 50 000 Fußballfelder. Man sagt: **Plastikmeer**.",
+     "text": "Tomaten brauchen viel Wasser. Für **1 Kilogramm Tomaten** sind es im Durchschnitt **88 Liter**. Das sind fast 9 volle Zehn-Liter-Eimer.\nViele Tomaten kommen aus den Niederlanden und aus Spanien.\nIn der Gegend **Almería** in Spanien ist es trocken. Das Wasser tief im Boden ist dort stark gesunken.\nGewächshäuser und Folien bedecken dort so viel Platz wie etwa 50 000 Fußballfelder. Man sagt: **Plastikmeer**.",
      "stil": "rahmen",
      "align": "links",
      "typ": "kasten"
     },
     {
      "titel": "★ Profistreifen Wasser",
-     "text": "Du wohnst in Almería. Dein Wasser kommt aus der Tiefe und wird immer weniger.\nWas würdest du den Menschen sagen, die im Winter Tomaten kaufen?",
+     "text": "Du wohnst in Almería. Dein Wasser kommt aus der Tiefe und wird immer weniger. Was würdest du den Menschen sagen, die im Winter Tomaten kaufen?",
      "stil": "tipp",
      "align": "links",
      "typ": "kasten"

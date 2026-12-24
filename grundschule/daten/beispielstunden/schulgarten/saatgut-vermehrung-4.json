@@ -596,7 +596,7 @@
    "name": "Mein Bohnenzettel",
    "s": {
     "titel": "Mein Bohnenzettel",
-    "groesse": 15,
+    "groesse": 16,
     "lin": "2",
     "klasse": "2"
    },
@@ -624,12 +624,14 @@
      "zl": 2,
      "sp": 3,
      "kopf": true,
-     "zh": 14,
+     "zh": 16,
      "align": "mitte",
      "breiten": "gleich",
      "linien": "alle",
      "farbe": "gruen",
-     "typ": "tabelle"
+     "typ": "tabelle",
+     "anw": "Zählt eure Bohnen. Tragt die Zahl ein.",
+     "kh": 10
     },
     {
      "anw": "Aus 1 Bohne wurden … Bohnen.",
@@ -640,7 +642,7 @@
      "typ": "aufgabe"
     },
     {
-     "anw": "Welche Bohne hebst du auf? Kreuze an.",
+     "anw": "Deine Saatbohne: Kreuze an.",
      "text": "Welche Bohne ist gut zum Aufheben?\n+ Sie ist heil und prall.\n- Sie hat ein Loch.\n- Sie ist noch weich.\nWo lagern wir sie?\n+ kühl und trocken\n- auf der Heizung\n- im nassen Glas",
      "nebeneinander": true,
      "typ": "auswahl"
@@ -679,10 +681,10 @@
      "typ": "aufgabe"
     },
     {
-     "anw": "Wie viele Kinder können je 5 Bohnen säen?",
+     "anw": "Jedes Kind sät 5 Bohnen. Für wie viele Kinder reichen deine Bohnen?",
      "loesung": "Bei 47 Bohnen: 9 Kinder, 2 Bohnen bleiben übrig.",
      "niveau": 3,
-     "z": 1,
+     "z": 2,
      "lin": "",
      "typ": "aufgabe"
     }

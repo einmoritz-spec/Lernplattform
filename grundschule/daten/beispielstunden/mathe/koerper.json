@@ -442,7 +442,7 @@
    },
    "bs": [
     {
-     "text": "Zähle an deinen Körpern und umfahre die Flächen auf einem Blatt Papier. Trage ein.",
+     "text": "Zähle an den Körpern. Umfahre die Flächen auf Papier.",
      "align": "links",
      "gr": "normal",
      "zeilenNr": false,
@@ -480,7 +480,7 @@
      "zl": 5,
      "sp": 3,
      "kopf": true,
-     "zh": 13,
+     "zh": 14,
      "align": "mitte",
      "breiten": "gleich",
      "linien": "alle",

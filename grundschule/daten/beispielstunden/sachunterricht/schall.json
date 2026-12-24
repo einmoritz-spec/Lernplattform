@@ -583,7 +583,7 @@
    "name": "Forscherkarte Klangstationen",
    "s": {
     "titel": "Was passiert, wenn etwas klingt?",
-    "groesse": 15,
+    "groesse": 16,
     "lin": "2",
     "klasse": "2"
    },
@@ -632,7 +632,8 @@
      "linien": "alle",
      "farbe": "grau",
      "typ": "tabelle",
-     "senk": "mitte"
+     "senk": "mitte",
+     "kh": 9
     },
     {
      "anw": "Was ist an allen Stationen gleich? Schreibe.",

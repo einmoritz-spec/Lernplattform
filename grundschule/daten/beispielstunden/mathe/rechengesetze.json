@@ -496,7 +496,7 @@
    "name": "Forscherblatt: Tilo prüfen",
    "s": {
     "titel": "Hat Tilo recht?",
-    "groesse": 15,
+    "groesse": 16,
     "lin": "2",
     "klasse": "2"
    },
@@ -514,16 +514,16 @@
      "anw": "Oben liegt Tilos Streifen. Unten ist er umgedreht. Schreibe zu beiden die Plusaufgabe.",
      "loesung": "5 + 3 = 8 und 3 + 5 = 8",
      "niveau": 0,
-     "z": 1,
-     "lin": "",
+     "z": 2,
+     "lin": "k7",
      "typ": "aufgabe"
     },
     {
      "anw": "Lege einen eigenen Streifen. Dreh ihn um. Schreibe beide Aufgaben.",
      "loesung": "zum Beispiel 6 + 2 = 8 und 2 + 6 = 8",
      "niveau": 0,
-     "z": 1,
-     "lin": "",
+     "z": 2,
+     "lin": "k7",
      "typ": "aufgabe"
     },
     {
@@ -549,7 +549,7 @@
    "name": "Geschickt tauschen",
    "s": {
     "titel": "Geschickt tauschen",
-    "groesse": 15,
+    "groesse": 16,
     "lin": "2",
     "klasse": "2"
    },

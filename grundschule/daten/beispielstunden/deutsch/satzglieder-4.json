@@ -507,11 +507,11 @@
     "titel": "Unsere Satztreppe",
     "klasse": "2",
     "lin": "2",
-    "groesse": 15
+    "groesse": 16
    },
    "bs": [
     {
-     "anw": "Stufe 1: Wer macht was?",
+     "anw": "Schreibe deine Treppe. Stufe 1: Wer macht was?",
      "loesung": "Oma lacht.",
      "niveau": 0,
      "z": 1,
@@ -543,7 +543,7 @@
      "typ": "aufgabe"
     },
     {
-     "anw": "Extra: Überraschungsstufe",
+     "anw": "Extra: Erfinde eine Überraschungsstufe.",
      "loesung": "Am Morgen lacht Oma im Bad vor Freude mit einem Frosch auf dem Kopf.",
      "niveau": 3,
      "z": 2,

@@ -544,11 +544,18 @@
    "name": "Fundschalter",
    "s": {
     "titel": "Fundschalter",
-    "groesse": 13,
-    "lin": "4",
+    "groesse": 14,
+    "lin": "3",
     "klasse": "3"
    },
    "bs": [
+    {
+     "text": "Fülle am Schalter deinen Fundzettel aus.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
     {
      "zellen": [
       [
@@ -575,12 +582,13 @@
      "zl": 5,
      "sp": 2,
      "kopf": true,
-     "zh": 16,
+     "zh": 13,
      "align": "links",
      "breiten": "gleich",
      "linien": "alle",
      "farbe": "grau",
-     "typ": "tabelle"
+     "typ": "tabelle",
+     "anw": ""
     },
     {
      "anw": "Setze sein, seine, ihr, ihre oder Ihr ein.",
@@ -607,7 +615,7 @@
      "anw": "Schreibe die Sätze fertig.\na) Mir ist warm mit … Handschuhen. (ich)\nb) Ist das dein Schal? Ja, das ist …\nc) Ist das Ihre Brille? Ja, das ist …",
      "loesung": "a) Mir ist warm mit meinen Handschuhen.\nb) Ja, das ist meiner.\nc) Ja, das ist meine.",
      "niveau": 3,
-     "z": 4,
+     "z": 3,
      "lin": "",
      "typ": "aufgabe"
     }

@@ -587,7 +587,7 @@
    "name": "Tropfentest",
    "s": {
     "titel": "Was schützt unser Holz?",
-    "groesse": 13,
+    "groesse": 14,
     "lin": "4",
     "klasse": "4"
    },
@@ -595,10 +595,10 @@
     {
      "src": "bilder/werken/oberflaechen.svg",
      "ratio": 0.6667,
-     "breite": 46,
+     "breite": 38,
      "align": "mitte",
      "rahmen": false,
-     "unter": "Lasur ist eine weitere Beschichtung. Heute testest du Öl, Wachs und Lack.",
+     "unter": "Lasur gibt es auch. Heute testest du Öl, Wachs und Lack.",
      "typ": "bild"
     },
     {
@@ -649,11 +649,12 @@
      "breiten": "gleich",
      "linien": "alle",
      "farbe": "grau",
-     "typ": "tabelle"
+     "typ": "tabelle",
+     "kh": 9
     },
     {
      "anw": "Auf welchen Brettchen blieb der Tropfen stehen?",
-     "loesung": "Auf den Brettchen B, C und D (bei B kann er nach einer Weile einziehen).",
+     "loesung": "Auf B, C und D (bei B kann er später einziehen).",
      "niveau": 1,
      "z": 1,
      "lin": "",
@@ -682,7 +683,7 @@
    "name": "So wachse ich",
    "s": {
     "titel": "So wachse ich mein Brettchen",
-    "groesse": 13,
+    "groesse": 14,
     "lin": "4",
     "klasse": "4"
    },
@@ -728,12 +729,14 @@
      "zl": 3,
      "sp": 3,
      "kopf": true,
-     "zh": 9,
+     "zh": 11,
      "align": "links",
      "breiten": "gleich",
      "linien": "alle",
      "farbe": "grau",
-     "typ": "tabelle"
+     "typ": "tabelle",
+     "anw": "Teste deine zwei Hälften und trage ein.",
+     "kh": 9
     },
     {
      "anw": "Die Schicht schützt das Holz, weil …",
@@ -745,9 +748,9 @@
     },
     {
      "anw": "Ein Kochlöffel, eine Gartenbank, ein Holzspielzeug: Wähle einen Gegenstand. Welche Oberfläche passt? Warum?",
-     "loesung": "Zum Beispiel: Die Gartenbank braucht eine Schicht, die Regen abhält. Beim Kochlöffel und beim Spielzeug darf nichts Ungeeignetes in den Mund gelangen, man liest die Angaben auf der Dose.",
+     "loesung": "Zum Beispiel: Die Gartenbank braucht eine Schicht, die Regen abhält. Bei Kochlöffel und Spielzeug darf nichts Ungeeignetes in den Mund gelangen, man liest die Angaben auf der Dose.",
      "niveau": 3,
-     "z": 2,
+     "z": 3,
      "lin": "",
      "typ": "aufgabe"
     },

@@ -527,22 +527,22 @@
    "name": "Mein Armmodell",
    "s": {
     "titel": "Mein Armmodell",
-    "groesse": 13,
-    "lin": "4",
+    "groesse": 15,
+    "lin": "3",
     "klasse": "3"
    },
    "bs": [
     {
      "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NDAgNDAwIiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiI+CjxyZWN0IHg9IjE5MCIgeT0iMjAiIHdpZHRoPSI1NiIgaGVpZ2h0PSIzMDAiIHJ4PSIyOCIgZmlsbD0iI2U5ZDNhNyIgc3Ryb2tlPSIjNmI1NjM0IiBzdHJva2Utd2lkdGg9IjMiLz4KPGc+PHJlY3QgeD0iMTUwIiB5PSIyNjQiIHdpZHRoPSIzMzAiIGhlaWdodD0iNTIiIHJ4PSIyNiIgZmlsbD0iI2RmYzE4NyIgc3Ryb2tlPSIjNmI1NjM0IiBzdHJva2Utd2lkdGg9IjMiLz48L2c+CjxjaXJjbGUgY3g9IjIxOCIgY3k9IjI5MCIgcj0iMTMiIGZpbGw9IiM4YThhOGEiIHN0cm9rZT0iIzMzMyIgc3Ryb2tlLXdpZHRoPSIzIi8+CjxjaXJjbGUgY3g9IjIxOCIgY3k9IjI5MCIgcj0iNCIgZmlsbD0iIzMzMyIvPgo8cGF0aCBkPSJNMjM2IDYwIFEzMDAgMTcwIDMzMCAyNzIiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSI3IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4KPHBhdGggZD0iTTIwMCA2MCBRMTEwIDE5MCAxNjYgMjgwIiBmaWxsPSJub25lIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iNyIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtZGFzaGFycmF5PSIxNiA5Ii8+CjxjaXJjbGUgY3g9IjIzNiIgY3k9IjYwIiByPSI4IiBmaWxsPSIjMjIyIi8+PGNpcmNsZSBjeD0iMzMwIiBjeT0iMjcyIiByPSI4IiBmaWxsPSIjMjIyIi8+PGNpcmNsZSBjeD0iMjAwIiBjeT0iNjAiIHI9IjgiIGZpbGw9IiMyMjIiLz48Y2lyY2xlIGN4PSIxNjYiIGN5PSIyODAiIHI9IjgiIGZpbGw9IiMyMjIiLz4KPGcgZm9udC1zaXplPSIyNSIgZmlsbD0iIzExMSI+Cjx0ZXh0IHg9IjMzMCIgeT0iMTIwIj5TY2hudXIgQTwvdGV4dD48cGF0aCBkPSJNMzI2IDExNiBMMjkyIDE1OCIgc3Ryb2tlPSIjNTU1IiBzdHJva2Utd2lkdGg9IjIiLz4KPHRleHQgeD0iMzAiIHk9IjEzMCI+U2NobnVyIEI8L3RleHQ+PHBhdGggZD0iTTExMCAxMzggTDE1MCAxNjUiIHN0cm9rZT0iIzU1NSIgc3Ryb2tlLXdpZHRoPSIyIi8+Cjx0ZXh0IHg9IjMwMCIgeT0iNTYiPk9iZXJhcm0gKFBhcHBlKTwvdGV4dD48cGF0aCBkPSJNMjk2IDUwIEwyNDggNjYiIHN0cm9rZT0iIzU1NSIgc3Ryb2tlLXdpZHRoPSIyIi8+Cjx0ZXh0IHg9IjM4OCIgeT0iMjUwIj5VbnRlcmFybSAoUGFwcGUpPC90ZXh0PjxwYXRoIGQ9Ik00MjAgMjU2IEw0MTAgMjY2IiBzdHJva2U9IiM1NTUiIHN0cm9rZS13aWR0aD0iMiIvPgo8dGV4dCB4PSIyNDAiIHk9IjM3MCI+S2xhbW1lciA9IEdlbGVuazwvdGV4dD48cGF0aCBkPSJNMjUwIDM0OCBMMjI0IDMwMyIgc3Ryb2tlPSIjNTU1IiBzdHJva2Utd2lkdGg9IjIiLz4KPC9nPjxwYXRoIGQ9Ik0yMzYgNjAgTDI2MiAxMCBNMjAwIDYwIEwxNzQgMTAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSI3IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48ZyBmb250LXNpemU9IjIyIiBmaWxsPSIjMTExIj48dGV4dCB4PSIyNzQiIHk9IjIwIj5oaWVyIHppZWhlbjwvdGV4dD48dGV4dCB4PSI1MCIgeT0iMjAiPmhpZXIgemllaGVuPC90ZXh0PjwvZz48L3N2Zz4=",
      "ratio": 0.625,
-     "breite": 72,
+     "breite": 66,
      "align": "mitte",
      "rahmen": false,
      "unter": "",
      "typ": "bild"
     },
     {
-     "text": "**So baust du:** Verbinde die Streifen mit der Klammer. Knote Schnur A vor der Klammer an, Schnur B dahinter. Fädle beide oben durch den Oberarm. Lege das Modell flach auf den Tisch.",
+     "text": "**So baust du:** Verbinde die Streifen mit der Klammer. Knote Schnur A vor der Klammer an, Schnur B dahinter. Fädle beide oben durch den Oberarm. Lege das Modell flach auf den Tisch. Probiere aus und schreibe in die Tabelle.",
      "align": "links",
      "gr": "normal",
      "zeilenNr": false,
@@ -600,8 +600,8 @@
    "name": "Beuger und Strecker",
    "s": {
     "titel": "Beuger und Strecker",
-    "groesse": 13,
-    "lin": "4",
+    "groesse": 15,
+    "lin": "3",
     "klasse": "3"
    },
    "bs": [

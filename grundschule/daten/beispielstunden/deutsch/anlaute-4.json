@@ -751,8 +751,8 @@
    "name": "Prüft euer Bild",
    "s": {
     "titel": "Prüft euer Anlautbild",
-    "groesse": 13,
-    "lin": "4",
+    "groesse": 15,
+    "lin": "3",
     "klasse": "3"
    },
    "bs": [
@@ -762,6 +762,14 @@
      "stil": "merk",
      "align": "links",
      "typ": "kasten"
+    },
+    {
+     "anw": "Prüft eure Wörter. Schreibt bei jeder Frage Ja oder Nein.",
+     "loesung": "",
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
      "zellen": [
@@ -793,7 +801,7 @@
      "zl": 4,
      "sp": 4,
      "kopf": true,
-     "zh": 16,
+     "zh": 12,
      "align": "links",
      "breiten": "gleich",
      "linien": "alle",
@@ -802,7 +810,7 @@
     },
     {
      "anw": "Mein Buchstabe und mein Siegerwort. Es gewinnt, weil …",
-     "loesung": "Beispiel: Dose. Man hört d, danach kommt gleich ein o, und alle nennen es Dose. Bei Drache folgt ein r.",
+     "loesung": "Zum Beispiel: Dose. Gleich nach dem d kommt ein o, und alle sagen Dose.",
      "niveau": 0,
      "z": 2,
      "lin": "",
@@ -810,15 +818,15 @@
     },
     {
      "anw": "Sprich dein Siegerwort in einer anderen Sprache, die du kennst. Beginnt es dort mit demselben Laut?",
-     "loesung": "Beispiel: Dose heißt auf Englisch can. Das Wort beginnt mit k, nicht mit d.",
+     "loesung": "Zum Beispiel: Englisch „can“. Es beginnt mit k.",
      "niveau": 3,
-     "z": 2,
+     "z": 1,
      "lin": "",
      "typ": "aufgabe"
     },
     {
      "anw": "Stolperbuchstabe: Wähle V, X, Y oder Qu. Suche ein Bild. Was ist schwierig?",
-     "loesung": "Beispiel: V. Bei Vogel klingt es wie f, bei Vase wie w. Ein Bild reicht nicht.",
+     "loesung": "Zum Beispiel V: Bei Vogel klingt es wie f, bei Vase wie w.",
      "niveau": 3,
      "z": 2,
      "lin": "",

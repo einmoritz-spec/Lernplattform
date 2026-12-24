@@ -590,7 +590,7 @@
    "name": "Dachwasser",
    "s": {
     "titel": "Dachwasser für den Garten",
-    "groesse": 13,
+    "groesse": 14,
     "lin": "4",
     "klasse": "4"
    },
@@ -651,7 +651,7 @@
      "zl": 6,
      "sp": 4,
      "kopf": true,
-     "zh": 9,
+     "zh": 10,
      "align": "links",
      "breiten": "gleich",
      "linien": "alle",
@@ -670,16 +670,16 @@
      "anw": "Profi: Unser Dach hat 8 m². Die Tonne ist leer und fasst 200 Liter. Im Monat fallen nacheinander 5 mm, 12 mm, 3 mm und 10 mm Regen, niemand gießt. Passt alles in die Tonne?",
      "loesung": "5 + 12 + 3 + 10 = 30 mm. 30 mal 8 = 240 Liter. Nein, 40 Liter laufen über.",
      "niveau": 3,
-     "z": 2,
-     "lin": "",
+     "z": 4,
+     "lin": "k5",
      "typ": "aufgabe"
     },
     {
      "anw": "Profi: Danach ist die Tonne voll. Wir gießen 6 Mal je 3 Kannen. Reicht das Wasser ohne neuen Regen?",
      "loesung": "6 mal 3 = 18 Kannen = 180 Liter. Ja, 20 Liter bleiben übrig.",
      "niveau": 3,
-     "z": 2,
-     "lin": "",
+     "z": 4,
+     "lin": "k5",
      "typ": "aufgabe"
     }
    ]

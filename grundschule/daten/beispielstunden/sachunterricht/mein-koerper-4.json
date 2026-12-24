@@ -720,7 +720,7 @@
    "name": "Grenzen im Klassenchat",
    "s": {
     "titel": "Grenzen im Klassenchat",
-    "groesse": 13,
+    "groesse": 14,
     "lin": "4",
     "klasse": "4"
    },
@@ -734,17 +734,10 @@
     },
     {
      "anw": "Kreuze die Antworten an, die Ali helfen.",
-     "loesung": "",
-     "niveau": 1,
-     "z": 0,
-     "lin": "",
-     "typ": "aufgabe"
-    },
-    {
-     "anw": "",
-     "text": "Welche Antworten helfen Ali?\n+ Tom, lösch das bitte. Ali hat nicht Ja gesagt.\n- Tom, du bist so blöd!\n+ Ali, ich bin auf deiner Seite. Wir sagen es einem Erwachsenen.\n- Ich schick das gleich weiter.",
+     "text": "+ Tom, lösch das bitte. Ali hat nicht Ja gesagt.\n- Tom, du bist so blöd!\n+ Ali, ich bin auf deiner Seite. Wir sagen es einem Erwachsenen.\n- Ich schick das gleich weiter.",
      "nebeneinander": false,
-     "typ": "auswahl"
+     "typ": "auswahl",
+     "niveau": 1
     },
     {
      "anw": "Begründe eine der Antworten.",
@@ -801,11 +794,13 @@
      "kopf": true,
      "zh": 26,
      "align": "links",
-     "breiten": "gleich",
+     "breiten": "eigen",
      "linien": "alle",
      "farbe": "grau",
      "typ": "tabelle",
-     "kopfSp": true
+     "kopfSp": true,
+     "kh": 10,
+     "spB": "50, 0"
     },
     {
      "anw": "Warum liegt die Schuld nicht bei dem Kind auf dem Foto?",

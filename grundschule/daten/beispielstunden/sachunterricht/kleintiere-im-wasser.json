@@ -609,7 +609,7 @@
     {
      "src": "bilder/sachunterricht/tpw/wirbellose/wasserspinne.webp",
      "ratio": 1.164,
-     "breite": 22,
+     "breite": 28,
      "align": "mitte",
      "rahmen": false,
      "unter": "",
@@ -631,7 +631,7 @@
     {
      "src": "bilder/schulgarten/teich/eintagsfliegenlarven.webp",
      "ratio": 2.18,
-     "breite": 12,
+     "breite": 16,
      "align": "mitte",
      "rahmen": false,
      "unter": "",
@@ -687,7 +687,7 @@
      "zl": 5,
      "sp": 3,
      "kopf": true,
-     "zh": 12,
+     "zh": 13,
      "align": "links",
      "breiten": "inhalt",
      "linien": "alle",
@@ -706,7 +706,7 @@
      "anw": "Die Larve der Eintagsfliege bleibt unten. Warum kann sie das? Schreibe: Sie kann unten bleiben, weil …",
      "loesung": "Sie kann unten bleiben, weil sie mit Kiemenblättchen unter Wasser atmet.",
      "niveau": 1,
-     "z": 1,
+     "z": 2,
      "lin": "4",
      "typ": "aufgabe"
     },
@@ -714,7 +714,7 @@
      "anw": "Vergleiche Stabwanze und Gelbrandkäfer. Was ist gleich? Was ist verschieden?",
      "loesung": "Gleich: Beide holen Luft von oben. Verschieden: Die Stabwanze nimmt ein Atemrohr, der Käfer hängt sich mit dem Hinterende an die Oberfläche.",
      "niveau": 2,
-     "z": 2,
+     "z": 4,
      "lin": "4",
      "typ": "aufgabe"
     },

@@ -555,7 +555,7 @@
    "name": "Humor",
    "s": {
     "titel": "Humor",
-    "groesse": 13,
+    "groesse": 14,
     "lin": "3",
     "klasse": "3"
    },
@@ -564,6 +564,13 @@
      "text": "Es sitzt ein Vogel auf dem Leim,\nEr flattert sehr und kann nicht heim.\nEin schwarzer Kater schleicht herzu,\nDie Krallen scharf, die Augen gluh.\nAm Baum hinauf und immer höher\nKommt er dem armen Vogel näher.\n\nDer Vogel denkt: Weil das so ist\nUnd weil mich doch der Kater frisst,\nSo will ich keine Zeit verlieren,\nWill noch ein wenig quinquilieren\nUnd lustig pfeifen wie zuvor.\nDer Vogel, scheint mir, hat Humor.\n\nWilhelm Busch (1832–1908)",
      "align": "links",
      "gr": "gross",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "text": "**Leim:** klebrige Masse · **gluh:** glühend · **quinquilieren:** singen, trillern",
+     "align": "links",
+     "gr": "normal",
      "zeilenNr": false,
      "typ": "text"
     },
@@ -592,9 +599,9 @@
     },
     {
      "anw": "Wie ist die Stimmung? Schreibe eine Stelle auf, die es zeigt.",
-     "loesung": "Erst gefährlich und gespannt: „Die Krallen scharf“. Dann fröhlich: „lustig pfeifen“.",
+     "loesung": "Zum Beispiel fröhlich: „lustig pfeifen“.",
      "niveau": 2,
-     "z": 2,
+     "z": 1,
      "lin": "",
      "typ": "aufgabe"
     }
@@ -605,7 +612,7 @@
    "name": "Er ist’s",
    "s": {
     "titel": "Er ist’s",
-    "groesse": 13,
+    "groesse": 15,
     "lin": "3",
     "klasse": "3"
    },
@@ -625,6 +632,13 @@
      "typ": "text"
     },
     {
+     "text": "**ahnungsvoll:** als ob sie schon etwas wissen · **balde:** bald · **vernommen:** gehört",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
      "anw": "Welche Stimmung hat dieses Gedicht? Wo ändert sie sich?",
      "loesung": "froh und gespannt, am Ende jubelnd ab „Horch“",
      "niveau": 2,
@@ -639,7 +653,7 @@
    "name": "Rückmeldung zum Vortrag",
    "s": {
     "titel": "Rückmeldung zum Vortrag",
-    "groesse": 13,
+    "groesse": 15,
     "lin": "3",
     "klasse": "3"
    },
@@ -652,7 +666,8 @@
      "spalten": 12,
      "typ": "bewertung",
      "text": "macht Pausen\nbetont wichtige Wörter\nspricht leise und laut passend\nspricht nicht zu schnell\nman spürt die Stimmung\nist gut zu verstehen",
-     "titelAn": false
+     "titelAn": false,
+     "gr": "normal"
     },
     {
      "anw": "Mir hat gefallen, dass du … Schreibe den Satz zu Ende und begründe.",

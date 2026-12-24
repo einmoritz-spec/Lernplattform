@@ -452,7 +452,7 @@
    "name": "Silbenhäuser",
    "s": {
     "titel": "Silbenhäuser",
-    "groesse": 15,
+    "groesse": 16,
     "lin": "2",
     "klasse": "2"
    },
@@ -474,7 +474,7 @@
    "name": "Häuser für Profis",
    "s": {
     "titel": "Häuser für Profis",
-    "groesse": 15,
+    "groesse": 16,
     "lin": "2",
     "klasse": "2"
    },

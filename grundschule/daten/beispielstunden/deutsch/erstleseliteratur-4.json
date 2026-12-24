@@ -518,7 +518,7 @@
    "name": "Übersetzerblatt Basis",
    "s": {
     "titel": "Übersetze für Anfänger: Teil 1",
-    "groesse": 13,
+    "groesse": 14,
     "lin": "4",
     "klasse": "4"
    },
@@ -595,7 +595,7 @@
    "name": "Übersetzerblatt Erweitert",
    "s": {
     "titel": "Übersetze für Anfänger: ganze Geschichte",
-    "groesse": 13,
+    "groesse": 14,
     "lin": "4",
     "klasse": "4"
    },
@@ -654,7 +654,14 @@
    },
    "bs": [
     {
-     "z": 24,
+     "text": "**Schreibt groß** für ein Kind aus Klasse 1. In jede Zeile kommt nur ein kurzer Satz.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "z": 22,
      "lin": "4",
      "modus": "leer",
      "text": "",

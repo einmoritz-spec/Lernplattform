@@ -661,8 +661,8 @@
    "name": "Museumsschild",
    "s": {
     "titel": "Zuckermuseum: unser Ausstellungsstück",
-    "groesse": 14,
-    "lin": "4",
+    "groesse": 15,
+    "lin": "3",
     "klasse": "3"
    },
    "bs": [
@@ -692,13 +692,14 @@
      "zl": 5,
      "sp": 2,
      "kopf": false,
-     "zh": 22,
+     "zh": 18,
      "align": "links",
      "breiten": "gleich",
      "linien": "alle",
      "farbe": "grau",
      "typ": "tabelle",
-     "kopfSp": true
+     "kopfSp": true,
+     "anw": "Schreibt die Angaben zu eurem Getränk auf."
     },
     {
      "anw": "Unser Satz für die Besucher: In dieser Flasche stecken …",
@@ -723,8 +724,8 @@
    "name": "Mein Museumsrundgang",
    "s": {
     "titel": "Mein Museumsrundgang",
-    "groesse": 14,
-    "lin": "4",
+    "groesse": 15,
+    "lin": "3",
     "klasse": "3"
    },
    "bs": [

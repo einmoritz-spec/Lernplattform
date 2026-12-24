@@ -472,7 +472,7 @@
    "name": "Mein Ding",
    "s": {
     "titel": "Mein Ding",
-    "groesse": 15,
+    "groesse": 16,
     "lin": "2",
     "klasse": "2"
    },
@@ -531,12 +531,22 @@
      "typ": "kasten"
     },
     {
-     "anw": "Für Schnelle: Male dein Ding und schreibe ein besonders schönes Wort dazu.",
-     "loesung": "Zum Beispiel: ein gemalter Zapfen mit dem Wort „knisterbraun“.",
+     "anw": "Für Schnelle: Schreibe ein besonders schönes Wort. Male dein Ding dazu.",
+     "loesung": "Zum Beispiel: knisterbraun",
      "niveau": 3,
      "z": 1,
      "lin": "2",
      "typ": "aufgabe"
+    },
+    {
+     "n": 1,
+     "h": 22,
+     "rahmen": "strich",
+     "grund": "",
+     "titel": "",
+     "z": 0,
+     "lin": "",
+     "typ": "zeichnen"
     }
    ]
   },
@@ -545,7 +555,7 @@
    "name": "Mein Rondell",
    "s": {
     "titel": "Mein Rondell",
-    "groesse": 15,
+    "groesse": 16,
     "lin": "2",
     "klasse": "2"
    },

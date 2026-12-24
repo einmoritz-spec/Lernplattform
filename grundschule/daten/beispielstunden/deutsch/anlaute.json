@@ -578,13 +578,13 @@
    "name": "Anlaut finden",
    "s": {
     "titel": "Womit fängt es an?",
-    "groesse": 16,
+    "groesse": 18,
     "lin": "1",
     "klasse": "1"
    },
    "bs": [
     {
-     "anw": "Sprich das Bild. Schreibe den ersten Buchstaben.",
+     "anw": "Sprich das Wort zum Bild. Schreibe den ersten Buchstaben.",
      "woerter": "Mama, Oma, Sofa, Nase, Limo",
      "modus": "anlaut",
      "gr": 40,
@@ -592,7 +592,7 @@
      "laute": "M, O, A, S, L, F, N, R, W"
     },
     {
-     "anw": "Male ein Ding mit M und eins mit S.",
+     "anw": "Male ein Ding mit M. Male eins mit S.",
      "loesung": "Zum Beispiel: M wie Mond. S wie Seife.",
      "niveau": 2,
      "z": 0,
@@ -632,7 +632,7 @@
    "name": "Laute legen",
    "s": {
     "titel": "Laute legen",
-    "groesse": 16,
+    "groesse": 18,
     "klasse": "1",
     "lin": "1"
    },

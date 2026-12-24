@@ -454,7 +454,7 @@
    "name": "Forscherblatt: Schau hinein",
    "s": {
     "titel": "Schau hinein!",
-    "groesse": 14,
+    "groesse": 15,
     "lin": "3",
     "klasse": "3"
    },
@@ -504,11 +504,13 @@
      "kopf": true,
      "zh": 40,
      "align": "mitte",
-     "breiten": "gleich",
+     "breiten": "eigen",
      "linien": "alle",
      "farbe": "rot",
      "typ": "tabelle",
-     "kopfSp": true
+     "kopfSp": true,
+     "spB": "36, 56, 34, 0",
+     "kh": 14
     }
    ]
   },
@@ -517,8 +519,8 @@
    "name": "Sortiere die Früchte",
    "s": {
     "titel": "Sortiere die Früchte",
-    "groesse": 14,
-    "lin": "4",
+    "groesse": 15,
+    "lin": "3",
     "klasse": "3"
    },
    "bs": [
@@ -556,7 +558,7 @@
      "eigenSpalten": "Beere, Sammelsteinfrucht, Sammelnussfrucht",
      "eigenItems": "Heidelbeere = 1\nStachelbeere = 1\nGurke = 1\nKürbis = 1\nBrombeere = 2\nWalderdbeere = 3",
      "typ": "gruppen",
-     "lin": "4"
+     "lin": "3"
     },
     {
      "anw": "Die Erdbeere ist keine Beere, weil …",

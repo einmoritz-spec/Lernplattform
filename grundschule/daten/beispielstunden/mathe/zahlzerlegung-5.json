@@ -584,7 +584,7 @@
    "name": "Forscherblatt Drei Dosen",
    "s": {
     "titel": "10 Murmeln, 3 Dosen",
-    "groesse": 13,
+    "groesse": 14,
     "lin": "k5",
     "klasse": "4"
    },
@@ -621,11 +621,12 @@
      "kopf": true,
      "zh": 10,
      "align": "mitte",
-     "breiten": "gleich",
+     "breiten": "eigen",
      "linien": "alle",
      "farbe": "grau",
      "typ": "tabelle",
-     "kopfSp": true
+     "kopfSp": true,
+     "spB": "40, 0, 0, 0, 0, 0"
     },
     {
      "anw": "10 Murmeln, nach der roten Dose geordnet: Wie viele Fälle gibt es je Zeile?",
@@ -681,8 +682,8 @@
      "anw": "Warum bist du sicher, dass keine Möglichkeit fehlt und keine doppelt ist?",
      "loesung": "Ich ordne nach der roten Dose. Für jede rote Zahl teilt sich der Rest auf Gelb und Blau: 11 + 10 + 9 + … + 1 = 66.",
      "niveau": 2,
-     "z": 8,
-     "lin": "",
+     "z": 4,
+     "lin": "4",
      "typ": "aufgabe"
     },
     {

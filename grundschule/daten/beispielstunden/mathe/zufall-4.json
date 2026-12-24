@@ -487,7 +487,7 @@
    "name": "Trick-Test",
    "s": {
     "titel": "Hilft dein Trick?",
-    "groesse": 15,
+    "groesse": 16,
     "lin": "2",
     "klasse": "2"
    },
@@ -548,7 +548,7 @@
      "zl": 7,
      "sp": 3,
      "kopf": true,
-     "zh": 11,
+     "zh": 14,
      "align": "links",
      "breiten": "gleich",
      "linien": "alle",
@@ -559,7 +559,7 @@
      "anw": "Lena sagt: „Die 6 kommt fast nie.“ Stimmt das? Schreibe ihr.",
      "loesung": "Liebe Lena, das stimmt nicht. Die 6 kommt ungefähr so oft wie die anderen.",
      "niveau": 2,
-     "z": 4,
+     "z": 3,
      "lin": "",
      "typ": "aufgabe"
     }
@@ -584,7 +584,7 @@
      "typ": "aufgabe"
     },
     {
-     "text": "Würfle 30-mal. Ein Strich bei Sechs oder bei keine Sechs.",
+     "text": "Würfle 30-mal. Mache einen Strich bei „Sechs“ oder bei „keine Sechs“.",
      "align": "links",
      "gr": "normal",
      "zeilenNr": false,
@@ -611,7 +611,7 @@
      "zl": 3,
      "sp": 3,
      "kopf": true,
-     "zh": 32,
+     "zh": 24,
      "align": "links",
      "breiten": "gleich",
      "linien": "alle",
@@ -619,7 +619,7 @@
      "typ": "tabelle"
     },
     {
-     "anw": "Schreibe Lena: Die 6 …",
+     "anw": "Lena sagt: „Die 6 kommt fast nie.“ Schreibe ihr: Die 6 …",
      "loesung": "Liebe Lena, die 6 kommt auch. Bei uns kam sie 5-mal.",
      "niveau": 1,
      "z": 3,

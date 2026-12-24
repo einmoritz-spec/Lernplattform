@@ -465,8 +465,8 @@
    "name": "Ermittlungsbericht",
    "s": {
     "titel": "Ermittlungsbericht: Die wellige Karte",
-    "groesse": 13,
-    "lin": "4",
+    "groesse": 15,
+    "lin": "3",
     "klasse": "3"
    },
    "bs": [
@@ -502,12 +502,26 @@
      "typ": "aufgabe"
     },
     {
+     "typ": "umbruch"
+    },
+    {
      "anw": "Für Experten: Du klebst Papier auf eine neue Klappkarte. Wie legst du die Laufrichtung von Karton und Papier? Zeichne eine Karte mit Falz und Pfeilen und schreibe einen Satz.",
      "loesung": "Beide Pfeile zeigen in die gleiche Richtung, und zwar entlang der Falzlinie, so wie beim Buch parallel zum Rücken.",
      "niveau": 3,
-     "z": 4,
+     "z": 2,
      "lin": "",
      "typ": "aufgabe"
+    },
+    {
+     "n": 1,
+     "h": 150,
+     "fb": 0,
+     "rahmen": "voll",
+     "grund": "",
+     "titel": "",
+     "z": 0,
+     "lin": "",
+     "typ": "zeichnen"
     }
    ]
   }

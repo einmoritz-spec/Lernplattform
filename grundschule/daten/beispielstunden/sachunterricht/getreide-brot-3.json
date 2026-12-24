@@ -693,7 +693,7 @@
    "name": "Mein Korn-Reisepass",
    "s": {
     "titel": "Mein Korn-Reisepass",
-    "groesse": 15,
+    "groesse": 16,
     "lin": "2",
     "klasse": "2"
    },
@@ -775,7 +775,7 @@
      "anw": "Mein Satz für den Welttisch: In … isst man oft … . Das ist aus … .",
      "loesung": "In Mexiko isst man oft Tortillas. Das ist aus Mais.",
      "niveau": 2,
-     "z": 4,
+     "z": 3,
      "lin": "",
      "typ": "aufgabe"
     },
@@ -808,12 +808,13 @@
      "zl": 3,
      "sp": 3,
      "kopf": true,
-     "zh": 10,
+     "zh": 15,
      "align": "links",
      "breiten": "inhalt",
      "linien": "alle",
      "farbe": "grau",
-     "typ": "tabelle"
+     "typ": "tabelle",
+     "kh": 9
     },
     {
      "anw": "Zu welchem Korn gehören Schwarzbrot und Graupen?",
@@ -824,16 +825,12 @@
      "typ": "aufgabe"
     },
     {
-     "anw": "Male deine Lieblingsspeise aus Getreide. Aus welchem Korn ist sie?",
+     "anw": "Male deine Lieblingsspeise aus Getreide. Schreibe das Korn dazu.",
      "loesung": "",
      "niveau": 0,
-     "z": 0,
-     "lin": "",
+     "z": 5,
+     "lin": "0",
      "typ": "aufgabe"
-    },
-    {
-     "h": 30,
-     "typ": "abstand"
     }
    ]
   }

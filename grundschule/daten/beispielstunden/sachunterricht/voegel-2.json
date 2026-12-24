@@ -579,7 +579,7 @@
    "name": "Fensterkarte",
    "s": {
     "titel": "Fensterkarte: Gefahr für Vögel?",
-    "groesse": 13,
+    "groesse": 14,
     "lin": "4",
     "klasse": "4"
    },
@@ -658,7 +658,7 @@
      "anw": "Zeichne euer rotes Fenster. Wo kommen die Streifen hin?",
      "loesung": "Streifen über die ganze Scheibe, höchstens eine Handbreit Abstand.",
      "niveau": 2,
-     "z": 3,
+     "z": 4,
      "lin": "0",
      "typ": "aufgabe"
     },

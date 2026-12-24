@@ -401,8 +401,8 @@
    "name": "Ist das Passwort stark?",
    "s": {
     "titel": "Ist das Passwort stark?",
-    "groesse": 14,
-    "lin": "4",
+    "groesse": 15,
+    "lin": "3",
     "klasse": "3"
    },
    "bs": [
@@ -505,8 +505,8 @@
    "name": "Mein Merksatz-Passwort",
    "s": {
     "titel": "Mein Merksatz-Passwort",
-    "groesse": 14,
-    "lin": "4",
+    "groesse": 15,
+    "lin": "3",
     "klasse": "3"
    },
    "bs": [

@@ -707,7 +707,7 @@
    "name": "Mein Geräte-Führerschein",
    "s": {
     "titel": "Mein Geräte-Führerschein",
-    "groesse": 16,
+    "groesse": 18,
     "lin": "1",
     "klasse": "1"
    },
@@ -720,7 +720,7 @@
      "typ": "kasten"
     },
     {
-     "anw": "Ein Punkt für jedes Gerät, das du sicher getragen hast.",
+     "anw": "Gerät sicher getragen? Male einen Punkt.",
      "sym": [],
      "satz": "gartengeraete",
      "modus": "beschriften",
@@ -865,7 +865,7 @@
      "linien": "alle",
      "farbe": "grau",
      "typ": "tabelle",
-     "anw": "Dein Stempel"
+     "anw": "Hier kommt dein Stempel."
     }
    ]
   }

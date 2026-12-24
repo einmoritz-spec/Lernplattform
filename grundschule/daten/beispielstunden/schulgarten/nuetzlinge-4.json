@@ -593,13 +593,13 @@
    "name": "Forscherblatt",
    "s": {
     "titel": "Wen erwischt welche Methode?",
-    "groesse": 13,
+    "groesse": 14,
     "lin": "4",
     "klasse": "4"
    },
    "bs": [
     {
-     "anw": "Unsere Methode: …  Wir vermuten, dass wir … finden.",
+     "anw": "Schreibt auf: Unsere Methode … Wir vermuten, dass wir … finden.",
      "loesung": "Beispiel: Nachschauen. Wir vermuten, dass wir Asseln und Spinnen finden.",
      "niveau": 0,
      "z": 1,
@@ -647,7 +647,9 @@
      "breiten": "gleich",
      "linien": "alle",
      "farbe": "grau",
-     "typ": "tabelle"
+     "typ": "tabelle",
+     "anw": "Tragt eure Funde oben ein. Vergleicht unten alle Methoden.",
+     "kh": 8
     },
     {
      "zellen": [
@@ -696,7 +698,8 @@
      "linien": "alle",
      "farbe": "grau",
      "typ": "tabelle",
-     "kopfSp": true
+     "kopfSp": true,
+     "kh": 8
     },
     {
      "anw": "Mit nur einer Methode hätten wir … übersehen, weil …",

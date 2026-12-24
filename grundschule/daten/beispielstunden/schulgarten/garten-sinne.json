@@ -524,13 +524,21 @@
    "name": "Forscherblatt: Nasenforscher",
    "s": {
     "titel": "Nasenforscher",
-    "groesse": 16,
+    "groesse": 18,
     "lin": "1",
     "klasse": "1"
    },
    "bs": [
     {
-     "text": "Rieche. Kreise ein: kleiner Punkt oder großer Punkt.",
+     "anw": "Rieche und kreise ein.",
+     "loesung": "",
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "text": "Kleiner Punkt: wenig Duft. Großer Punkt: viel Duft.",
      "align": "links",
      "gr": "normal",
      "zeilenNr": false,
@@ -576,11 +584,22 @@
     },
     {
      "anw": "Male deine liebste Duftpflanze.",
-     "loesung": "Eigene Wahl",
+     "loesung": "",
      "niveau": 1,
-     "z": 7,
-     "lin": "0",
+     "z": 0,
+     "lin": "",
      "typ": "aufgabe"
+    },
+    {
+     "anw": "",
+     "n": 1,
+     "h": 45,
+     "rahmen": "voll",
+     "grund": "",
+     "titel": "",
+     "z": 0,
+     "lin": "",
+     "typ": "zeichnen"
     },
     {
      "anw": "Schreibe ein Duftwort dazu.",

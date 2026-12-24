@@ -494,7 +494,7 @@
    "name": "Idas Abschied: sagen und denken",
    "s": {
     "titel": "Idas Abschied",
-    "groesse": 13,
+    "groesse": 15,
     "lin": "3",
     "klasse": "3"
    },
@@ -534,24 +534,24 @@
       ],
       [
        "„Das ist was für Babys.“",
-       "[5]",
+       "[6]",
        "[Ich will nicht weinen.]"
       ],
       [
        "Sie kickt Steine und dreht sich nicht um.",
-       "[6 und 7]",
+       "[7 bis 9]",
        "[Ich bin so traurig.]"
       ],
       [
        "„Ist mir doch egal.“",
-       "[10]",
+       "[13]",
        "[Ich vermisse Lena.]"
       ]
      ],
      "zl": 4,
      "sp": 3,
      "kopf": true,
-     "zh": 26,
+     "zh": 18,
      "align": "links",
      "breiten": "inhalt",
      "linien": "alle",
@@ -563,7 +563,7 @@
      "anw": "Was denkt Lena, als Ida geht? Schreibe einen Satz in der Ich-Form.",
      "loesung": "Zum Beispiel: Ich glaube, ich bin ihr ganz egal.",
      "niveau": 2,
-     "z": 4,
+     "z": 2,
      "lin": "",
      "typ": "aufgabe"
     },
@@ -571,7 +571,7 @@
      "anw": "Stell dir vor, Lena sieht im Auto Idas Faust. Was denkt sie jetzt? Was ist anders als vorher?",
      "loesung": "Zum Beispiel: Vorher dachte ich, ich bin ihr egal. Jetzt weiß ich, dass sie traurig ist.",
      "niveau": 3,
-     "z": 5,
+     "z": 4,
      "lin": "",
      "typ": "aufgabe"
     }

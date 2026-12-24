@@ -551,8 +551,8 @@
    "name": "Forscherbogen: Die Biene im Versuch",
    "s": {
     "titel": "Die Biene im Versuch",
-    "groesse": 14,
-    "lin": "4",
+    "groesse": 15,
+    "lin": "3",
     "klasse": "3"
    },
    "bs": [
@@ -632,8 +632,8 @@
    "name": "So wandert der Pollen",
    "s": {
     "titel": "So wandert der Pollen",
-    "groesse": 14,
-    "lin": "4",
+    "groesse": 15,
+    "lin": "3",
     "klasse": "3"
    },
    "bs": [

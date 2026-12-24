@@ -671,20 +671,27 @@
      "anw": "Hake ab, was im Wagen ist."
     },
     {
-     "anw": "Male: Das wollte ich an der Kasse haben.",
-     "loesung": "Zum Beispiel: ein Riegel oder Sticker.",
-     "niveau": 0,
-     "z": 2,
-     "lin": "0",
-     "typ": "aufgabe"
-    },
-    {
-     "anw": "Baue die Kasse um. Male, was dort liegen soll.",
-     "loesung": "Zum Beispiel: Äpfel, ein Buch zum Anschauen oder gar nichts.",
-     "niveau": 0,
-     "z": 3,
-     "lin": "0",
-     "typ": "aufgabe"
+     "zellen": [
+      [
+       "Das wollte ich haben",
+       "Meine neue Kasse"
+      ],
+      [
+       "",
+       ""
+      ]
+     ],
+     "zl": 2,
+     "sp": 2,
+     "kopf": true,
+     "zh": 42,
+     "kh": 9,
+     "align": "mitte",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "anw": "Male links, was du haben wolltest. Male rechts deine neue Kasse."
     },
     {
      "anw": "Warum ist deine Kasse besser?",

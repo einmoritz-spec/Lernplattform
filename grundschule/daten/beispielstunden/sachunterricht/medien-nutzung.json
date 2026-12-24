@@ -502,7 +502,7 @@
    "name": "Linas Nachmittag",
    "s": {
     "titel": "Linas Nachmittag",
-    "groesse": 15,
+    "groesse": 16,
     "lin": "2",
     "klasse": "2"
    },
@@ -573,12 +573,13 @@
      "zl": 9,
      "sp": 3,
      "kopf": true,
-     "zh": 8,
+     "zh": 9.5,
      "align": "links",
      "breiten": "inhalt",
      "linien": "alle",
      "farbe": "grau",
-     "typ": "tabelle"
+     "typ": "tabelle",
+     "kh": 9
     },
     {
      "anw": "Wie viele Minuten sind es zusammen? Wie viele zu viel?",
@@ -590,7 +591,7 @@
     },
     {
      "anw": "Wo hält Lina eine Regel nicht ein?",
-     "loesung": "Beim Essen, um 19 Uhr vor dem Schlafen und bei 90 Minuten.",
+     "loesung": "Beim Essen, um 19 Uhr und bei 90 Minuten.",
      "niveau": 2,
      "z": 1,
      "lin": "",
@@ -603,7 +604,7 @@
    "name": "Linas neuer Nachmittag",
    "s": {
     "titel": "Linas neuer Nachmittag",
-    "groesse": 15,
+    "groesse": 16,
     "lin": "2",
     "klasse": "2"
    },
@@ -617,7 +618,7 @@
     },
     {
      "anw": "Plane neu. Denke an die drei Regeln.",
-     "loesung": "Ein Beispiel steht in der Tabelle: zusammen 60 Minuten.",
+     "loesung": "",
      "niveau": 1,
      "z": 0,
      "lin": "",
@@ -669,12 +670,13 @@
      "zl": 8,
      "sp": 3,
      "kopf": true,
-     "zh": 12,
+     "zh": 13,
      "align": "links",
      "breiten": "inhalt",
      "linien": "alle",
      "farbe": "grau",
-     "typ": "tabelle"
+     "typ": "tabelle",
+     "kh": 9
     },
     {
      "anw": "Was kann Lina abends ohne Bildschirm tun?",

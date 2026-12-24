@@ -617,7 +617,7 @@
    "name": "Vom Beet zum Öl",
    "s": {
     "titel": "Vom Beet zum Öl",
-    "groesse": 13,
+    "groesse": 14,
     "lin": "4",
     "klasse": "4"
    },
@@ -657,16 +657,16 @@
      "anw": "Wie viel Öl gibt es höchstens aus 10 kg Kernen? Rechne.",
      "loesung": "10 kg sind 2-mal 5 kg. Es gibt höchstens 2 Liter Öl.",
      "niveau": 1,
-     "z": 2,
-     "lin": "",
+     "z": 3,
+     "lin": "k5",
      "typ": "aufgabe"
     },
     {
      "anw": "Profis: Wie viele Kilogramm Kerne braucht man mindestens für einen halben Liter Öl?",
      "loesung": "Man braucht mindestens 2 kg 500 g.",
      "niveau": 3,
-     "z": 2,
-     "lin": "",
+     "z": 3,
+     "lin": "k5",
      "typ": "aufgabe"
     }
    ]

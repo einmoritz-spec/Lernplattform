@@ -562,7 +562,7 @@
    "name": "Wer bekommt den Brief?",
    "s": {
     "titel": "Wer bekommt den Brief?",
-    "groesse": 13,
+    "groesse": 15,
     "lin": "3",
     "klasse": "3"
    },
@@ -600,14 +600,14 @@
    "name": "Mein Brief",
    "s": {
     "titel": "Mein Brief",
-    "groesse": 13,
+    "groesse": 14,
     "lin": "3",
     "klasse": "3"
    },
    "bs": [
     {
-     "titel": "Satzanfänge",
-     "text": "Ich schreibe dir, weil … · Ich wünsche mir … · Ich möchte dir erzählen, dass … · Kannst du …? · Können Sie …?",
+     "titel": "Wortspeicher und Satzanfänge",
+     "text": "Anrede: Liebe … · Lieber … · Sehr geehrte …\nGruß: Liebe Grüße · Mit freundlichen Grüßen\nIch schreibe dir, weil … · Ich wünsche mir … · Kannst du …? · Können Sie …?",
      "stil": "tipp",
      "align": "links",
      "typ": "kasten"
@@ -617,7 +617,7 @@
      "art": "brief",
      "thema": "",
      "wort": "HERBST",
-     "zeilen": 6,
+     "zeilen": 4,
      "hilfen": true,
      "lupe": [
       "ueberschrift",
@@ -628,13 +628,13 @@
       "gross",
       "gelesen"
      ],
-     "wortspeicher": "Liebe, Lieber, Sehr geehrte, Liebe Grüße, Mit freundlichen Grüßen, Antwort",
+     "wortspeicher": "",
      "typ": "schreibplan",
-     "lin": "4"
+     "lin": "3"
     },
     {
      "titel": "Prüfe deinen Brief",
-     "text": "☐ Ort und Datum stehen oben rechts.\n☐ Nach der Anrede steht ein Komma, dann geht es klein weiter.\n☐ Meine Anrede (du oder Sie) passt zur Person.\n☐ Nach dem Gruß steht kein Komma, darunter mein Name.",
+     "text": "☐ Ort und Datum oben rechts   ☐ Komma nach der Anrede, dann klein weiter\n☐ du oder Sie passt zur Person   ☐ Gruß ohne Komma, darunter mein Name",
      "stil": "strich",
      "align": "links",
      "typ": "kasten"
@@ -646,7 +646,7 @@
    "name": "Der Umschlag",
    "s": {
     "titel": "Der Umschlag",
-    "groesse": 13,
+    "groesse": 15,
     "lin": "3",
     "klasse": "3"
    },

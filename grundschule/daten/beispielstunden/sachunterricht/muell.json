@@ -590,7 +590,7 @@
    "name": "Sortierblatt",
    "s": {
     "titel": "Wohin gehört das?",
-    "groesse": 15,
+    "groesse": 16,
     "lin": "2",
     "klasse": "2"
    },
@@ -654,7 +654,7 @@
    "name": "Knifflige Fälle und meine Idee",
    "s": {
     "titel": "Meine Idee und knifflige Fälle",
-    "groesse": 15,
+    "groesse": 16,
     "lin": "2",
     "klasse": "2"
    },

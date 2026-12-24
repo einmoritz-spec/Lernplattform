@@ -417,7 +417,7 @@
    "name": "Forscherbogen: Wo bleibt das Eis?",
    "s": {
     "titel": "Wo bleibt das Eis?",
-    "groesse": 13,
+    "groesse": 14,
     "lin": "4",
     "klasse": "4"
    },
@@ -431,7 +431,8 @@
       "vermutung",
       "material",
       "durchfuehrung",
-      "beobachtung"
+      "beobachtung",
+      "ergebnis"
      ],
      "hilfen": true,
      "wortspeicher": false,
@@ -447,7 +448,7 @@
    "name": "Fische im Winter",
    "s": {
     "titel": "Fische im Winter",
-    "groesse": 13,
+    "groesse": 14,
     "lin": "4",
     "klasse": "4"
    },

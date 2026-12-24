@@ -580,8 +580,8 @@
    "name": "Fragebogen",
    "s": {
     "titel": "Unser Fragebogen zum Schulgarten",
-    "groesse": 13,
-    "lin": "4",
+    "groesse": 15,
+    "lin": "3",
     "klasse": "3"
    },
    "bs": [
@@ -623,12 +623,14 @@
      "zl": 5,
      "sp": 3,
      "kopf": true,
-     "zh": 10,
+     "zh": 12,
      "align": "links",
-     "breiten": "inhalt",
+     "breiten": "eigen",
      "linien": "alle",
      "farbe": "grau",
-     "typ": "tabelle"
+     "typ": "tabelle",
+     "spB": "0, 30, 30",
+     "kh": 9
     },
     {
      "text": "**Offene Fragen:** Schreibe Stichworte.",
@@ -663,12 +665,14 @@
      "zl": 5,
      "sp": 2,
      "kopf": true,
-     "zh": 16,
+     "zh": 18,
      "align": "links",
-     "breiten": "gleich",
+     "breiten": "eigen",
      "linien": "alle",
      "farbe": "grau",
-     "typ": "tabelle"
+     "typ": "tabelle",
+     "spB": "72, 0",
+     "kh": 9
     },
     {
      "anw": "Passt ein Wunsch nicht zu dem, was möglich ist? Schreibe einen Satz.",

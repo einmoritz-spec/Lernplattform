@@ -703,7 +703,7 @@
    "name": "Forscherbogen: Wiese oder Rasen?",
    "s": {
     "titel": "Wiese oder Rasen?",
-    "groesse": 15,
+    "groesse": 16,
     "lin": "2",
     "klasse": "2"
    },
@@ -758,22 +758,30 @@
      "linien": "alle",
      "farbe": "grau",
      "typ": "tabelle",
-     "kopfSp": true
+     "kopfSp": true,
+     "kh": 9
     },
     {
      "anw": "Male eine Pflanze von der Wiese ganz genau.",
-     "loesung": "Eigene Zeichnung mit Blüte, Stängel und Blatt.",
+     "loesung": "",
      "niveau": 1,
      "z": 0,
      "lin": "",
      "typ": "aufgabe"
     },
     {
-     "h": 38,
-     "typ": "abstand"
+     "n": 1,
+     "h": 45,
+     "fb": 0,
+     "rahmen": "voll",
+     "grund": "",
+     "titel": "",
+     "z": 0,
+     "lin": "",
+     "typ": "zeichnen"
     },
     {
-     "anw": "Schreibe zu einem Teil den Namen dazu.",
+     "anw": "Schreibe zu einem Teil deiner Pflanze den Namen.",
      "loesung": "zum Beispiel: Blüte, Blatt, Stängel",
      "niveau": 2,
      "z": 1,
@@ -787,7 +795,7 @@
    "name": "Die Wiese als Zuhause",
    "s": {
     "titel": "Die Wiese als Zuhause",
-    "groesse": 15,
+    "groesse": 16,
     "lin": "2",
     "klasse": "2"
    },

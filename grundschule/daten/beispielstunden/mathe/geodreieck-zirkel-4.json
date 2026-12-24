@@ -550,13 +550,13 @@
    "name": "Geheimnisse der Zeichenuhr",
    "s": {
     "titel": "Geheimnisse der Zeichenuhr",
-    "groesse": 15,
+    "groesse": 16,
     "lin": "2",
     "klasse": "2"
    },
    "bs": [
     {
-     "anw": "Starte bei der 12. Verbinde mit dem Lineal.",
+     "anw": "Starte bei der 12. Verbinde mit dem Lineal. Fülle dann die Tabelle aus.",
      "loesung": "",
      "niveau": 0,
      "z": 0,
@@ -566,7 +566,7 @@
     {
      "src": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 410 390'><text x='100' y='13' font-size='13' font-family='sans-serif' font-weight='bold' text-anchor='middle'>A: immer 4 weiter</text><circle cx='100' cy='105' r='70' fill='none' stroke='gray'/><path stroke='black' stroke-width='5' stroke-linecap='round' d='M135 44h0M161 70h0M170 105h0M161 140h0M135 166h0M100 175h0M65 166h0M39 140h0M30 105h0M39 70h0M65 44h0M100 35h0'/><g font-family='sans-serif' font-size='10' text-anchor='middle'><text x='140' y='38'>1</text><text x='170' y='68'>2</text><text x='181' y='108'>3</text><text x='170' y='149'>4</text><text x='140' y='179'>5</text><text x='100' y='190'>6</text><text x='60' y='179'>7</text><text x='30' y='149'>8</text><text x='19' y='109'>9</text><text x='30' y='68'>10</text><text x='59' y='38'>11</text><text x='100' y='28'>12</text></g><text x='310' y='13' font-size='13' font-family='sans-serif' font-weight='bold' text-anchor='middle'>B: immer 3 weiter</text><circle cx='310' cy='105' r='70' fill='none' stroke='gray'/><path stroke='black' stroke-width='5' stroke-linecap='round' d='M345 44h0M371 70h0M380 105h0M371 140h0M345 166h0M310 175h0M275 166h0M249 140h0M240 105h0M249 70h0M275 44h0M310 35h0'/><g font-family='sans-serif' font-size='10' text-anchor='middle'><text x='350' y='38'>1</text><text x='380' y='68'>2</text><text x='391' y='108'>3</text><text x='380' y='149'>4</text><text x='350' y='179'>5</text><text x='310' y='190'>6</text><text x='270' y='179'>7</text><text x='240' y='149'>8</text><text x='229' y='109'>9</text><text x='240' y='68'>10</text><text x='269' y='38'>11</text><text x='310' y='28'>12</text></g><text x='100' y='213' font-size='13' font-family='sans-serif' font-weight='bold' text-anchor='middle'>C: immer 2 weiter</text><circle cx='100' cy='305' r='70' fill='none' stroke='gray'/><path stroke='black' stroke-width='5' stroke-linecap='round' d='M135 244h0M161 270h0M170 305h0M161 340h0M135 366h0M100 375h0M65 366h0M39 340h0M30 305h0M39 270h0M65 244h0M100 235h0'/><g font-family='sans-serif' font-size='10' text-anchor='middle'><text x='140' y='238'>1</text><text x='170' y='268'>2</text><text x='181' y='308'>3</text><text x='170' y='349'>4</text><text x='140' y='379'>5</text><text x='100' y='390'>6</text><text x='60' y='379'>7</text><text x='30' y='349'>8</text><text x='19' y='308'>9</text><text x='30' y='268'>10</text><text x='59' y='238'>11</text><text x='100' y='228'>12</text></g><text x='310' y='213' font-size='13' font-family='sans-serif' font-weight='bold' text-anchor='middle'>D: immer 5 weiter</text><circle cx='310' cy='305' r='70' fill='none' stroke='gray'/><path stroke='black' stroke-width='5' stroke-linecap='round' d='M345 244h0M371 270h0M380 305h0M371 340h0M345 366h0M310 375h0M275 366h0M249 340h0M240 305h0M249 270h0M275 244h0M310 235h0'/><g font-family='sans-serif' font-size='10' text-anchor='middle'><text x='350' y='238'>1</text><text x='380' y='268'>2</text><text x='391' y='308'>3</text><text x='380' y='349'>4</text><text x='350' y='379'>5</text><text x='310' y='390'>6</text><text x='270' y='379'>7</text><text x='240' y='349'>8</text><text x='229' y='308'>9</text><text x='240' y='268'>10</text><text x='269' y='238'>11</text><text x='310' y='228'>12</text></g></svg>",
      "ratio": 0.951,
-     "breite": 90,
+     "breite": 74,
      "align": "mitte",
      "rahmen": false,
      "unter": "",
@@ -608,7 +608,7 @@
      "zl": 5,
      "sp": 4,
      "kopf": true,
-     "zh": 9,
+     "zh": 15,
      "align": "mitte",
      "breiten": "gleich",
      "linien": "alle",

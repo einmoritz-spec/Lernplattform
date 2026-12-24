@@ -603,7 +603,7 @@
    "name": "Bestellzettel",
    "s": {
     "titel": "Bestellzettel für das Wichtelzimmer",
-    "groesse": 15,
+    "groesse": 16,
     "lin": "2",
     "klasse": "2"
    },
@@ -621,13 +621,6 @@
      "typ": "messen",
      "eigenAn": true,
      "eigMess": "6, 9, 12"
-    },
-    {
-     "text": "**Runde 1**",
-     "align": "links",
-     "gr": "normal",
-     "zeilenNr": false,
-     "typ": "text"
     },
     {
      "zellen": [
@@ -651,33 +644,6 @@
        "5",
        "",
        ""
-      ]
-     ],
-     "zl": 3,
-     "sp": 5,
-     "kopf": true,
-     "zh": 12,
-     "align": "links",
-     "breiten": "inhalt",
-     "linien": "alle",
-     "farbe": "grau",
-     "typ": "tabelle"
-    },
-    {
-     "text": "**Runde 2: Ihr bestellt selbst.** Lang: 5 bis 12 cm.",
-     "align": "links",
-     "gr": "normal",
-     "zeilenNr": false,
-     "typ": "text"
-    },
-    {
-     "zellen": [
-      [
-       "Was?",
-       "lang (cm)",
-       "breit (cm)",
-       "gemessen",
-       "passt?"
       ],
       [
        "Tischplatte",
@@ -694,15 +660,18 @@
        ""
       ]
      ],
-     "zl": 3,
+     "zl": 5,
      "sp": 5,
      "kopf": true,
-     "zh": 12,
+     "zh": 15,
      "align": "links",
      "breiten": "inhalt",
      "linien": "alle",
      "farbe": "grau",
-     "typ": "tabelle"
+     "typ": "tabelle",
+     "kh": 9,
+     "ganz": true,
+     "anw": "Runde 1: Teppich und Matratze. Runde 2: Ihr bestellt selbst. Lang: 5 bis 12 cm."
     },
     {
      "text": "**Für Profis:** Wählt auch die Breite. Zeichnet das Teil und schreibt beide Maße dazu.",

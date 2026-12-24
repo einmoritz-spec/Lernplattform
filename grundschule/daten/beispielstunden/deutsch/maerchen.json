@@ -593,7 +593,7 @@
    "name": "Rumpelstilzchen: Was passiert wann?",
    "s": {
     "titel": "Rumpelstilzchen",
-    "groesse": 15,
+    "groesse": 16,
     "lin": "2",
     "klasse": "2"
    },
@@ -620,6 +620,16 @@
      "stil": "tipp",
      "align": "links",
      "typ": "kasten"
+    },
+    {
+     "n": 1,
+     "h": 55,
+     "rahmen": "voll",
+     "grund": "",
+     "titel": "Male die Stelle, die du gern erzählst.",
+     "z": 0,
+     "lin": "",
+     "typ": "zeichnen"
     }
    ]
   },
@@ -628,7 +638,7 @@
    "name": "Märchenzeichen finden",
    "s": {
     "titel": "Märchenzeichen finden",
-    "groesse": 15,
+    "groesse": 16,
     "lin": "2",
     "klasse": "2"
    },
@@ -665,7 +675,7 @@
      "typ": "aufgabe"
     },
     {
-     "anw": "Welche Aufgabe ist schwer?",
+     "anw": "Was ist im Märchen schwer zu schaffen?",
      "loesung": "Stroh zu Gold spinnen, den Namen finden",
      "niveau": 0,
      "z": 1,
@@ -687,7 +697,7 @@
    "name": "Märchen oder nicht?",
    "s": {
     "titel": "Märchen oder nicht?",
-    "groesse": 15,
+    "groesse": 16,
     "lin": "2",
     "klasse": "2"
    },

@@ -545,8 +545,8 @@
    "name": "Die Schnecke an der Mauer",
    "s": {
     "titel": "Die Schnecke an der Mauer",
-    "groesse": 13,
-    "lin": "k5",
+    "groesse": 15,
+    "lin": "3",
     "klasse": "3"
    },
    "bs": [
@@ -559,7 +559,7 @@
     },
     {
      "anw": "Meine Vermutung: Am wievielten Tag kommt sie oben an?",
-     "loesung": "Die Vermutung ist frei, häufig „am 8. Tag“.",
+     "loesung": "Frei, zum Beispiel: am 8. Tag.",
      "niveau": 1,
      "z": 1,
      "lin": "",
@@ -576,7 +576,7 @@
     {
      "src": "data:image/svg+xml;charset=utf-8,<svg xmlns='http://www.w3.org/2000/svg' width='506' height='270' viewBox='0 0 506 270' font-family='Arial, sans-serif' fill='%231d2733'><line x1='70' y1='222' x2='486' y2='222' stroke='%23c3cad3' stroke-width='1'/><text x='60' y='227' font-size='15' text-anchor='end'>0 m</text><line x1='70' y1='196' x2='486' y2='196' stroke='%23c3cad3' stroke-width='1'/><text x='60' y='201' font-size='15' text-anchor='end'>1 m</text><line x1='70' y1='170' x2='486' y2='170' stroke='%23c3cad3' stroke-width='1'/><text x='60' y='175' font-size='15' text-anchor='end'>2 m</text><line x1='70' y1='144' x2='486' y2='144' stroke='%23c3cad3' stroke-width='1'/><text x='60' y='149' font-size='15' text-anchor='end'>3 m</text><line x1='70' y1='118' x2='486' y2='118' stroke='%23c3cad3' stroke-width='1'/><text x='60' y='123' font-size='15' text-anchor='end'>4 m</text><line x1='70' y1='92' x2='486' y2='92' stroke='%23c3cad3' stroke-width='1'/><text x='60' y='97' font-size='15' text-anchor='end'>5 m</text><line x1='70' y1='66' x2='486' y2='66' stroke='%23c3cad3' stroke-width='1'/><text x='60' y='71' font-size='15' text-anchor='end'>6 m</text><line x1='70' y1='40' x2='486' y2='40' stroke='%23c3cad3' stroke-width='1'/><text x='60' y='45' font-size='15' text-anchor='end'>7 m</text><line x1='70' y1='14' x2='486' y2='14' stroke='%23c3cad3' stroke-width='1'/><text x='60' y='19' font-size='15' text-anchor='end'>8 m</text><line x1='70' y1='14' x2='486' y2='14' stroke='%23b4442f' stroke-width='4'/><line x1='70' y1='14' x2='70' y2='222' stroke='%23e1e5ea' stroke-width='1'/><line x1='122' y1='14' x2='122' y2='222' stroke='%23e1e5ea' stroke-width='1'/><line x1='174' y1='14' x2='174' y2='222' stroke='%23e1e5ea' stroke-width='1'/><line x1='226' y1='14' x2='226' y2='222' stroke='%23e1e5ea' stroke-width='1'/><line x1='278' y1='14' x2='278' y2='222' stroke='%23e1e5ea' stroke-width='1'/><line x1='330' y1='14' x2='330' y2='222' stroke='%23e1e5ea' stroke-width='1'/><line x1='382' y1='14' x2='382' y2='222' stroke='%23e1e5ea' stroke-width='1'/><line x1='434' y1='14' x2='434' y2='222' stroke='%23e1e5ea' stroke-width='1'/><line x1='486' y1='14' x2='486' y2='222' stroke='%23e1e5ea' stroke-width='1'/><text x='96.0' y='244' font-size='15' text-anchor='middle'>1</text><text x='148.0' y='244' font-size='15' text-anchor='middle'>2</text><text x='200.0' y='244' font-size='15' text-anchor='middle'>3</text><text x='252.0' y='244' font-size='15' text-anchor='middle'>4</text><text x='304.0' y='244' font-size='15' text-anchor='middle'>5</text><text x='356.0' y='244' font-size='15' text-anchor='middle'>6</text><text x='408.0' y='244' font-size='15' text-anchor='middle'>7</text><text x='460.0' y='244' font-size='15' text-anchor='middle'>8</text><text x='278.0' y='264' font-size='15' font-weight='bold' text-anchor='middle'>Tag</text><line x1='76' y1='222' x2='96.0' y2='144' stroke='%231d6fb8' stroke-width='3' /><polygon points='96.0,144.0 98.2,154.8 88.9,152.4' fill='%231d6fb8'/><line x1='96.0' y1='144' x2='118' y2='196' stroke='%238a5a2b' stroke-width='3' stroke-dasharray='6 4'/><polygon points='118.0,196.0 109.7,188.7 118.5,185.0' fill='%238a5a2b'/></svg>",
      "ratio": 0.5336,
-     "breite": 100,
+     "breite": 82,
      "align": "mitte",
      "rahmen": false,
      "unter": "",
@@ -605,14 +605,14 @@
    "name": "Schnecken und Frösche",
    "s": {
     "titel": "Schnecken und Frösche",
-    "groesse": 13,
-    "lin": "k5",
+    "groesse": 15,
+    "lin": "3",
     "klasse": "3"
    },
    "bs": [
     {
      "anw": "Eine Mauer ist 6 Meter hoch. Die Schnecke kriecht am Tag 3 Meter hoch und rutscht in der Nacht 2 Meter zurück. Zeichne die Skizze weiter. Wann ist sie oben?",
-     "loesung": "Am 4. Tag. Sie startet bei 3 m und kriecht 3 m hoch.",
+     "loesung": "Am 4. Tag. Am Morgen ist sie bei 3 m und kriecht 3 m hoch.",
      "niveau": 1,
      "z": 1,
      "lin": "",
@@ -621,7 +621,7 @@
     {
      "src": "data:image/svg+xml;charset=utf-8,<svg xmlns='http://www.w3.org/2000/svg' width='390' height='218' viewBox='0 0 390 218' font-family='Arial, sans-serif' fill='%231d2733'><line x1='70' y1='170' x2='370' y2='170' stroke='%23c3cad3' stroke-width='1'/><text x='60' y='175' font-size='15' text-anchor='end'>0 m</text><line x1='70' y1='144' x2='370' y2='144' stroke='%23c3cad3' stroke-width='1'/><text x='60' y='149' font-size='15' text-anchor='end'>1 m</text><line x1='70' y1='118' x2='370' y2='118' stroke='%23c3cad3' stroke-width='1'/><text x='60' y='123' font-size='15' text-anchor='end'>2 m</text><line x1='70' y1='92' x2='370' y2='92' stroke='%23c3cad3' stroke-width='1'/><text x='60' y='97' font-size='15' text-anchor='end'>3 m</text><line x1='70' y1='66' x2='370' y2='66' stroke='%23c3cad3' stroke-width='1'/><text x='60' y='71' font-size='15' text-anchor='end'>4 m</text><line x1='70' y1='40' x2='370' y2='40' stroke='%23c3cad3' stroke-width='1'/><text x='60' y='45' font-size='15' text-anchor='end'>5 m</text><line x1='70' y1='14' x2='370' y2='14' stroke='%23c3cad3' stroke-width='1'/><text x='60' y='19' font-size='15' text-anchor='end'>6 m</text><line x1='70' y1='14' x2='370' y2='14' stroke='%23b4442f' stroke-width='4'/><line x1='70' y1='14' x2='70' y2='170' stroke='%23e1e5ea' stroke-width='1'/><line x1='130' y1='14' x2='130' y2='170' stroke='%23e1e5ea' stroke-width='1'/><line x1='190' y1='14' x2='190' y2='170' stroke='%23e1e5ea' stroke-width='1'/><line x1='250' y1='14' x2='250' y2='170' stroke='%23e1e5ea' stroke-width='1'/><line x1='310' y1='14' x2='310' y2='170' stroke='%23e1e5ea' stroke-width='1'/><line x1='370' y1='14' x2='370' y2='170' stroke='%23e1e5ea' stroke-width='1'/><text x='100.0' y='192' font-size='15' text-anchor='middle'>1</text><text x='160.0' y='192' font-size='15' text-anchor='middle'>2</text><text x='220.0' y='192' font-size='15' text-anchor='middle'>3</text><text x='280.0' y='192' font-size='15' text-anchor='middle'>4</text><text x='340.0' y='192' font-size='15' text-anchor='middle'>5</text><text x='220.0' y='212' font-size='15' font-weight='bold' text-anchor='middle'>Tag</text><line x1='76' y1='170' x2='100.0' y2='92' stroke='%231d6fb8' stroke-width='3' /><polygon points='100.0,92.0 101.7,102.9 92.5,100.1' fill='%231d6fb8'/><line x1='100.0' y1='92' x2='126' y2='144' stroke='%238a5a2b' stroke-width='3' stroke-dasharray='6 4'/><polygon points='126.0,144.0 117.3,137.3 125.8,133.0' fill='%238a5a2b'/></svg>",
      "ratio": 0.559,
-     "breite": 50,
+     "breite": 54,
      "align": "mitte",
      "rahmen": false,
      "unter": "",
@@ -645,10 +645,10 @@
      "typ": "bild"
     },
     {
-     "anw": "Erfinde eine eigene Geschichte mit Hochklettern und Zurückrutschen. Schreibe eine Frage und löse sie.",
-     "loesung": "Zum Beispiel: Ein Käfer klettert am Tag 5 m und rutscht in der Nacht 2 m zurück. Die Wand ist 11 m hoch. Er ist am 3. Tag oben.",
+     "anw": "Erfinde hinten eine Klettergeschichte mit Frage. Löse sie.",
+     "loesung": "Beispiel: Käfer, Wand 11 m, tags 5 m hoch, nachts 2 m zurück: oben am 3. Tag.",
      "niveau": 3,
-     "z": 6,
+     "z": 0,
      "lin": "",
      "typ": "aufgabe"
     }

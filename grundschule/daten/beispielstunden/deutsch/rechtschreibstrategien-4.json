@@ -788,7 +788,7 @@
    "name": "Mein Fehlerprofil",
    "s": {
     "titel": "Dein Fehler verrät dir, was du üben solltest",
-    "groesse": 13,
+    "groesse": 14,
     "lin": "4",
     "klasse": "4"
    },
@@ -861,7 +861,7 @@
      "zl": 11,
      "sp": 3,
      "kopf": true,
-     "zh": 11,
+     "zh": 13,
      "align": "links",
      "breiten": "gleich",
      "linien": "alle",
@@ -873,7 +873,7 @@
     },
     {
      "text": "Mein Säulenbild: ein Kästchen je Wort, von unten ausmalen",
-     "stufe": "1",
+     "stufe": "2",
      "align": "links",
      "typ": "ueberschrift"
     },

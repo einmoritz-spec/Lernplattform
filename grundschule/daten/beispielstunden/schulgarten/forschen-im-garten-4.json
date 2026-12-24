@@ -657,8 +657,8 @@
    "name": "Unser Bestimmungsweg",
    "s": {
     "titel": "Unser Bestimmungsweg",
-    "groesse": 13,
-    "lin": "4",
+    "groesse": 15,
+    "lin": "3",
     "klasse": "3"
    },
    "bs": [
@@ -723,19 +723,23 @@
      "zl": 8,
      "sp": 4,
      "kopf": true,
-     "zh": 9,
+     "zh": 22,
      "align": "links",
      "breiten": "inhalt",
      "linien": "alle",
      "farbe": "gruen",
      "typ": "tabelle",
-     "kopfSp": true
+     "kopfSp": true,
+     "kh": 10
+    },
+    {
+     "typ": "umbruch"
     },
     {
      "anw": "Welche Frage habt ihr nach dem Test verbessert? Schreibe vorher und nachher.",
      "loesung": "Vorher: Ist der Rand gezackt? Nachher: Hat der Rand tiefe, spitze Zacken?",
      "niveau": 0,
-     "z": 2,
+     "z": 3,
      "lin": "",
      "typ": "aufgabe"
     },
@@ -743,7 +747,7 @@
      "anw": "Warum ist „Ist die Pflanze groß?“ keine gute Frage?",
      "loesung": "Jeder versteht „groß“ anders, deshalb antwortet nicht jeder gleich.",
      "niveau": 0,
-     "z": 2,
+     "z": 3,
      "lin": "",
      "typ": "aufgabe"
     },
@@ -751,7 +755,7 @@
      "anw": "★★★ Baue Rosmarin ein. Welche neue Frage brauchst du und an welcher Stelle?",
      "loesung": "Beim Ja-Weg von Frage 5, noch vor Frage 6: „Ist das Blatt schmal wie eine Nadel?“ Ja: Rosmarin. Nein: weiter zu Frage 6.",
      "niveau": 0,
-     "z": 2,
+     "z": 4,
      "lin": "",
      "typ": "aufgabe"
     }

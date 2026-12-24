@@ -575,7 +575,7 @@
    "name": "Mein Museumsschild",
    "s": {
     "titel": "Mein Museumsschild",
-    "groesse": 14,
+    "groesse": 15,
     "lin": "3",
     "klasse": "3"
    },
@@ -660,7 +660,7 @@
    "name": "Rückmeldekarten: Zwei Sterne und ein Wunsch",
    "s": {
     "titel": "Zwei Sterne und ein Wunsch",
-    "groesse": 14,
+    "groesse": 15,
     "klasse": "3",
     "lin": "3"
    },

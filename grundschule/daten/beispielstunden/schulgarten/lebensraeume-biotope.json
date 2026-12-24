@@ -596,8 +596,8 @@
    "name": "Forscherblatt: Wer wohnt im toten Holz?",
    "s": {
     "titel": "Wer wohnt im toten Holz?",
-    "groesse": 13,
-    "lin": "4",
+    "groesse": 15,
+    "lin": "3",
     "klasse": "3"
    },
    "bs": [
@@ -644,7 +644,7 @@
      "zl": 6,
      "sp": 3,
      "kopf": true,
-     "zh": 11,
+     "zh": 9,
      "align": "mitte",
      "breiten": "inhalt",
      "linien": "alle",
@@ -655,7 +655,7 @@
      "anw": "Male deinen Fund.",
      "loesung": "Zum Beispiel Löcher im Holz, ein Pilz, eine Spinne oder ein Käfer",
      "niveau": 1,
-     "z": 6,
+     "z": 5,
      "lin": "0",
      "typ": "aufgabe"
     },
@@ -671,7 +671,7 @@
      "anw": "Warum können Tiere gut in altem Holz leben? Vermute.",
      "loesung": "Zum Beispiel: Sie finden dort ein Versteck, eine Wohnung oder einen Platz zum Brüten.",
      "niveau": 3,
-     "z": 3,
+     "z": 2,
      "lin": "",
      "typ": "aufgabe"
     }
@@ -682,14 +682,14 @@
    "name": "Unsere Bauregeln",
    "s": {
     "titel": "Unsere Bauregeln",
-    "groesse": 13,
-    "lin": "4",
+    "groesse": 14,
+    "lin": "3",
     "klasse": "3"
    },
    "bs": [
     {
      "titel": "So bauen wir",
-     "text": "1. Der Haufen steht am Rand des Gartens.\n2. Unten dicke Äste, oben Reisig. Nichts darf rollen.\n3. Höchstens 1 Meter hoch.\n4. Nur Erwachsene sägen und schneiden.",
+     "text": "Der Haufen steht am Rand des Gartens. Unten dicke Äste, oben Reisig.\nNichts darf rollen. Höchstens 1 Meter hoch. Nur Erwachsene sägen und schneiden.",
      "stil": "merk",
      "align": "links",
      "typ": "kasten"
@@ -722,7 +722,7 @@
      "rahmen": true,
      "name": true,
      "typ": "bildwort",
-     "lin": "4",
+     "lin": "3",
      "mix": [
       0.9581911201875177,
       0.006413200773216388,
@@ -810,7 +810,7 @@
      "rahmen": true,
      "name": true,
      "typ": "bildwort",
-     "lin": "4",
+     "lin": "3",
      "mix": [
       0.3006119277879382,
       0.9840881673131304,
@@ -871,7 +871,7 @@
      }
     },
     {
-     "anw": "Setze ein.",
+     "anw": "Setze die Wörter ein.",
      "text": "Totes Holz ist kein [Abfall]. Es ist ein [Zuhause] für Pilze und viele [Tiere].",
      "speicher": true,
      "laenge": "gleich",
@@ -888,7 +888,7 @@
      "typ": "lueckentext"
     },
     {
-     "anw": "Schreibe einen Satz für euer Schild. Bitte Besucher, den Haufen in Ruhe zu lassen.",
+     "anw": "Schreibe einen Satz für euer Schild. Was sollen Besucher tun?",
      "loesung": "Zum Beispiel: Hier wohnt jemand. Bitte nichts wegräumen.",
      "niveau": 3,
      "z": 1,

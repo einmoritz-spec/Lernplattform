@@ -397,7 +397,7 @@
    "name": "Hält es oder nicht?",
    "s": {
     "titel": "Hält es oder nicht?",
-    "groesse": 15,
+    "groesse": 18,
     "lin": "1",
     "klasse": "1"
    },
@@ -405,7 +405,7 @@
     {
      "src": "bilder/sachunterricht/klette-klettverschluss.svg",
      "ratio": 0.6666666666666666,
-     "breite": 50,
+     "breite": 45,
      "align": "mitte",
      "rahmen": false,
      "unter": "",
@@ -455,18 +455,18 @@
      "zl": 6,
      "sp": 3,
      "kopf": true,
-     "zh": 10,
+     "zh": 12,
      "align": "mitte",
-     "breiten": "inhalt",
+     "breiten": "gleich",
      "linien": "alle",
      "farbe": "grau",
      "typ": "tabelle",
      "kopfSp": true
     },
     {
-     "anw": "Male.",
+     "anw": "Male die Haken und die Schlaufen.",
      "n": 2,
-     "h": 50,
+     "h": 42,
      "rahmen": "voll",
      "grund": "",
      "titel": "Haken\nSchlaufen",

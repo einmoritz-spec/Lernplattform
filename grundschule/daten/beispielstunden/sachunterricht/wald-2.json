@@ -571,7 +571,7 @@
    "name": "Revierplan",
    "s": {
     "titel": "Unser Revier",
-    "groesse": 14,
+    "groesse": 15,
     "format": "quer",
     "klasse": "3",
     "lin": "3"
@@ -627,8 +627,8 @@
    "name": "Revierbuch",
    "s": {
     "titel": "Mein Revierbuch",
-    "groesse": 13,
-    "lin": "4",
+    "groesse": 15,
+    "lin": "3",
     "klasse": "3"
    },
    "bs": [
@@ -714,9 +714,9 @@
     },
     {
      "anw": "Meine Försterregel. Wir pflanzen neu, weil …",
-     "loesung": "Zum Beispiel: Wir fällen nur so viele alte Bäume, wie nachwachsen, und pflanzen neu, weil ein Baum sehr lange braucht.",
+     "loesung": "Zum Beispiel: Wir pflanzen neu, weil ein Baum sehr lange braucht.",
      "niveau": 1,
-     "z": 3,
+     "z": 2,
      "lin": "",
      "typ": "aufgabe"
     },
@@ -724,7 +724,7 @@
      "anw": "Du fällst in jeder Runde 4 Bäume und pflanzt nur 2. Was passiert? Rechne oder erkläre.",
      "loesung": "Der Wald wird kleiner: 10, dann 8, dann 6 Bäume. In Runde 4 gibt es nur noch 2 alte.",
      "niveau": 2,
-     "z": 3,
+     "z": 2,
      "lin": "",
      "typ": "aufgabe"
     }

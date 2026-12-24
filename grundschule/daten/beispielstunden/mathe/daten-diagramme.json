@@ -545,13 +545,13 @@
    "name": "Unsere Umfrage",
    "s": {
     "titel": "Unsere Umfrage",
-    "groesse": 15,
+    "groesse": 16,
     "lin": "2",
     "klasse": "2"
    },
    "bs": [
     {
-     "anw": "Unsere Frage: Was spielst du in der Pause am liebsten? Mache für jeden Klebezettel einen Strich. Bündle immer 5 Striche.",
+     "anw": "Mache für jeden Zettel einen Strich. Bündle immer 5.",
      "loesung": "",
      "niveau": 0,
      "z": 0,
@@ -589,7 +589,7 @@
      "zl": 5,
      "sp": 3,
      "kopf": true,
-     "zh": 8,
+     "zh": 12,
      "align": "links",
      "breiten": "gleich",
      "linien": "alle",
@@ -598,7 +598,7 @@
      "kopfSp": true
     },
     {
-     "anw": "Säulendiagramm: Male für jedes Kind ein Kästchen an. Beginne unten an der dicken Grundlinie. Schreibe die Anzahl über jede Säule.",
+     "anw": "Male für jedes Kind ein Kästchen an. Beginne unten.",
      "loesung": "",
      "niveau": 1,
      "z": 0,
@@ -608,14 +608,14 @@
     {
      "src": "data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 418 291' width='418' height='291'%3E%3Cg font-family='Arial' fill='%231f2933'%3E%3Cpath d='M68 6H112V261H68ZM68 244h44M68 227h44M68 210h44M68 193h44M68 176h44M68 159h44M68 142h44M68 125h44M68 108h44M68 91h44M68 74h44M68 57h44M68 40h44M68 23h44M160 6H204V261H160ZM160 244h44M160 227h44M160 210h44M160 193h44M160 176h44M160 159h44M160 142h44M160 125h44M160 108h44M160 91h44M160 74h44M160 57h44M160 40h44M160 23h44M252 6H296V261H252ZM252 244h44M252 227h44M252 210h44M252 193h44M252 176h44M252 159h44M252 142h44M252 125h44M252 108h44M252 91h44M252 74h44M252 57h44M252 40h44M252 23h44M344 6H388V261H344ZM344 244h44M344 227h44M344 210h44M344 193h44M344 176h44M344 159h44M344 142h44M344 125h44M344 108h44M344 91h44M344 74h44M344 57h44M344 40h44M344 23h44' fill='none' stroke='%238a96a3'/%3E%3Ctext x='90' y='283' font-size='13' text-anchor='middle'%3EFangen%3C/text%3E%3Ctext x='182' y='283' font-size='13' text-anchor='middle'%3ESeilspringen%3C/text%3E%3Ctext x='274' y='283' font-size='13' text-anchor='middle'%3EBall spielen%3C/text%3E%3Ctext x='366' y='283' font-size='13' text-anchor='middle'%3EKlettern%3C/text%3E%3Ctext x='32' y='265' font-size='11' text-anchor='end'%3E0%3C/text%3E%3Ctext x='32' y='248' font-size='11' text-anchor='end'%3E1%3C/text%3E%3Ctext x='32' y='231' font-size='11' text-anchor='end'%3E2%3C/text%3E%3Ctext x='32' y='214' font-size='11' text-anchor='end'%3E3%3C/text%3E%3Ctext x='32' y='197' font-size='11' text-anchor='end'%3E4%3C/text%3E%3Ctext x='32' y='180' font-size='11' text-anchor='end'%3E5%3C/text%3E%3Ctext x='32' y='163' font-size='11' text-anchor='end'%3E6%3C/text%3E%3Ctext x='32' y='146' font-size='11' text-anchor='end'%3E7%3C/text%3E%3Ctext x='32' y='129' font-size='11' text-anchor='end'%3E8%3C/text%3E%3Ctext x='32' y='112' font-size='11' text-anchor='end'%3E9%3C/text%3E%3Ctext x='32' y='95' font-size='11' text-anchor='end'%3E10%3C/text%3E%3Ctext x='32' y='78' font-size='11' text-anchor='end'%3E11%3C/text%3E%3Ctext x='32' y='61' font-size='11' text-anchor='end'%3E12%3C/text%3E%3Ctext x='32' y='44' font-size='11' text-anchor='end'%3E13%3C/text%3E%3Ctext x='32' y='27' font-size='11' text-anchor='end'%3E14%3C/text%3E%3Ctext x='32' y='10' font-size='11' text-anchor='end'%3E15%3C/text%3E%3Cpath d='M40 176H405M40 91H405M40 6H405' stroke='%231f2933' stroke-dasharray='5 4'/%3E%3Cpath d='M40 4V261H405' fill='none' stroke='%231f2933' stroke-width='3'/%3E%3C/g%3E%3C/svg%3E",
      "ratio": 0.6962,
-     "breite": 52,
+     "breite": 58,
      "align": "mitte",
      "rahmen": false,
      "unter": "",
      "typ": "bild"
     },
     {
-     "anw": "Prüfe: Alle Säulen beginnen an der Grundlinie, ein Kind ist ein Kästchen. Schreibe dann zwei Sätze mit „mehr“ oder „weniger“.",
+     "anw": "Prüfe: Beginnen alle Säulen unten? Ist ein Kind ein Kästchen? Schreibe zwei Sätze mit „mehr“ oder „weniger“.",
      "loesung": "Zum Beispiel: Für Fangen sind es 3 Kinder mehr als für Klettern. Für Seilspringen sind es weniger Kinder als für Ball spielen.",
      "niveau": 2,
      "z": 2,
@@ -671,16 +671,16 @@
      "anw": "Wie viele Kinder mehr haben „Fangen“ als „Klettern“ gewählt?",
      "loesung": "9 − 3 = 6 Kinder",
      "niveau": 0,
-     "z": 1,
-     "lin": "",
+     "z": 2,
+     "lin": "k7",
      "typ": "aufgabe"
     },
     {
      "anw": "Wie viele Kinder sind es zusammen?",
      "loesung": "9 + 4 + 7 + 3 = 23 Kinder",
      "niveau": 0,
-     "z": 1,
-     "lin": "",
+     "z": 2,
+     "lin": "k7",
      "typ": "aufgabe"
     },
     {

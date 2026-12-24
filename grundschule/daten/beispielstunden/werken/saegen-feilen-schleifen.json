@@ -538,8 +538,8 @@
    "name": "Spurendetektive und Arbeitsplan",
    "s": {
     "titel": "Spurendetektive",
-    "groesse": 13,
-    "lin": "4",
+    "groesse": 15,
+    "lin": "3",
     "klasse": "3"
    },
    "bs": [
@@ -584,8 +584,8 @@
    "name": "Prüfkarte zum Handschmeichler",
    "s": {
     "titel": "Mein Handschmeichler",
-    "groesse": 13,
-    "lin": "4",
+    "groesse": 15,
+    "lin": "3",
     "klasse": "3"
    },
    "bs": [

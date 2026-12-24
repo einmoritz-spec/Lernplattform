@@ -568,7 +568,7 @@
    "name": "Rampengutachten",
    "s": {
     "titel": "Unser Rampengutachten",
-    "groesse": 13,
+    "groesse": 14,
     "lin": "4",
     "klasse": "4"
    },
@@ -650,7 +650,7 @@
      "anw": "Für Profis: Zeichne oder beschreibe eine Rampe mit Kehre, die flach ist und bis zum Strich passt.",
      "loesung": "Zwei Stücke zu 50 cm nebeneinander, dazwischen ein Podest auf halber Höhe (7,5 cm). Der Weg ist 100 cm lang.",
      "niveau": 3,
-     "z": 5,
+     "z": 3,
      "lin": "",
      "typ": "aufgabe"
     }

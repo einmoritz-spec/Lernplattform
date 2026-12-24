@@ -524,7 +524,7 @@
    "name": "Prüfbogen",
    "s": {
     "titel": "Ranzen-TÜV: Prüfbogen",
-    "groesse": 13,
+    "groesse": 14,
     "lin": "4",
     "klasse": "4"
    },
@@ -562,7 +562,7 @@
      "zl": 5,
      "sp": 2,
      "kopf": true,
-     "zh": 7,
+     "zh": 9,
      "align": "links",
      "breiten": "gleich",
      "linien": "alle",
@@ -722,24 +722,24 @@
      "anw": "Wie viel darf Kims Ranzen höchstens wiegen? Gib Gramm an.",
      "loesung": "34 kg durch 10 sind 3 kg 400 g, also 3400 g.",
      "niveau": 1,
-     "z": 1,
-     "lin": "",
+     "z": 2,
+     "lin": "k5",
      "typ": "aufgabe"
     },
     {
      "anw": "Wie viel wiegt alles zusammen?",
      "loesung": "1200 + 300 + 400 + 600 + 700 + 600 + 500 + 400 = 4700 g",
      "niveau": 2,
-     "z": 2,
-     "lin": "",
+     "z": 3,
+     "lin": "k5",
      "typ": "aufgabe"
     },
     {
      "anw": "Lass Atlas und Album weg. Wie viel Gramm sind noch zu viel?",
      "loesung": "4700 g − 900 g = 3800 g. Das sind 400 g zu viel.",
      "niveau": 2,
-     "z": 2,
-     "lin": "",
+     "z": 3,
+     "lin": "k5",
      "typ": "aufgabe"
     },
     {

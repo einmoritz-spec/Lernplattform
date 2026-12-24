@@ -472,7 +472,7 @@
    "s": {
     "titel": "Der Zaubertrick mit der 9",
     "groesse": 13,
-    "lin": "k5",
+    "lin": "4",
     "klasse": "4"
    },
    "bs": [
@@ -538,18 +538,19 @@
      "zl": 8,
      "sp": 4,
      "kopf": true,
-     "zh": 8,
+     "zh": 10,
      "align": "mitte",
      "breiten": "gleich",
      "linien": "alle",
      "farbe": "grau",
-     "typ": "tabelle"
+     "typ": "tabelle",
+     "kh": 11
     },
     {
      "anw": "Ordne deine Zeilen nach dem Unterschied. Welche Regel findest du?",
      "loesung": "Das Ergebnis ist immer 9 mal der Unterschied der Ziffern.",
      "niveau": 2,
-     "z": 4,
+     "z": 2,
      "lin": "",
      "typ": "aufgabe"
     },
@@ -557,15 +558,15 @@
      "anw": "Beweisbild: Zeichne 31 − 13 mit Stangen und Würfeln. Streiche gleiche Teile. Wo ist die 9?",
      "loesung": "1 Stange und 1 Würfel sind gleich. Übrig: 2 Stangen links, 2 Würfel rechts. Jede Stange ist 9 mehr: 18.",
      "niveau": 2,
-     "z": 7,
-     "lin": "",
+     "z": 5,
+     "lin": "k5",
      "typ": "aufgabe"
     },
     {
      "anw": "Forscherfrage: Was kommt heraus, wenn du Zahl und Umkehrzahl addierst? Warum?",
      "loesung": "Immer 11 mal die Summe der Ziffern, weil jede Ziffer einmal Zehner und einmal Einer ist: 73 + 37 = 110 = 11 · 10.",
      "niveau": 3,
-     "z": 4,
+     "z": 2,
      "lin": "",
      "typ": "aufgabe"
     }

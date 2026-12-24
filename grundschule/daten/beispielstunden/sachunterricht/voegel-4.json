@@ -232,7 +232,7 @@
      "Schreibe die Federn an die Striche und zeige sie am großen Vogel.",
      "Allein, dann mit dem Nachbarkind",
      "Wortspeicher auf dem Blatt",
-     "Fertig, wenn drei Federn stehen und Aufgabe 2 gelöst ist.",
+     "Fertig, wenn drei Federn stehen und Aufgabe 3 gelöst ist.",
      "Vergleicht am großen Vogel.",
      "Beschriftetes Vogelbild"
     ]
@@ -596,34 +596,61 @@
    "name": "Forscherbogen Federn",
    "s": {
     "titel": "Forscherbogen: Was kann die Feder?",
-    "groesse": 15,
+    "groesse": 16,
     "lin": "2",
     "klasse": "2"
    },
    "bs": [
     {
-     "text": "Kreuze an, was passiert.",
+     "zellen": [
+      [
+       "Deckfeder nass",
+       "☐[x] Tropfen rollt ab",
+       "☐ zieht ein"
+      ],
+      [
+       "Daune pusten",
+       "☐[x] wackelt leicht",
+       "☐ bleibt steif"
+      ],
+      [
+       "Feder wedeln",
+       "☐[x] Papier fliegt",
+       "☐ liegt still"
+      ],
+      [
+       "Fahne streichen",
+       "☐[x] geht zu",
+       "☐ bleibt offen"
+      ],
+      [
+       "Kälte",
+       "☐[x] Daunen wärmen",
+       "☐ gleich"
+      ]
+     ],
+     "zl": 5,
+     "sp": 3,
+     "kopf": false,
+     "kopfSp": true,
+     "zh": 8,
      "align": "links",
-     "gr": "normal",
-     "zeilenNr": false,
-     "typ": "text"
-    },
-    {
-     "text": "**Deckfeder nass:**  ☐ Tropfen rollt ab  ☐ zieht ein\n**Daune pusten:**  ☐ wackelt leicht  ☐ bleibt steif\n**Feder wedeln:**  ☐ Papier fliegt  ☐ liegt still\n**Fahne streichen:**  ☐ geht zu  ☐ bleibt offen\n**Kälte:**  ☐ Daunen wärmen  ☐ gleich",
-     "align": "links",
-     "gr": "normal",
-     "zeilenNr": false,
-     "typ": "text"
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "anw": "Probiere aus. Kreuze an, was passiert.",
+     "senk": "mitte"
     },
     {
      "anw": "Welche Feder sitzt hier? Schreibe an die Striche.",
      "bildart": "eigen",
-     "pkte": "Deckfeder | 61 | 40\nSchwungfeder | 33 | 55\nSteuerfeder | 20 | 71",
+     "pkte": "Deckfeder | 61 | 40\nSchwungfeder | 33 | 55\nSteuerfeder | 26 | 74",
      "modus": "wort",
      "ratio": 1.5,
      "typ": "beschriften",
      "src": "bilder/sachunterricht/vogel.svg",
-     "breite": 100,
+     "breite": 90,
      "lin": "2"
     },
     {

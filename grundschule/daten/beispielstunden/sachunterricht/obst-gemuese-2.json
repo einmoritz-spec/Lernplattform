@@ -608,11 +608,18 @@
    "name": "Forscherprotokoll Apfel",
    "s": {
     "titel": "Forscherprotokoll: Der braune Apfel",
-    "groesse": 13,
-    "lin": "4",
+    "groesse": 14,
+    "lin": "3",
     "klasse": "3"
    },
    "bs": [
+    {
+     "text": "Kreise ein, wie das Stück aussieht.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
     {
      "zellen": [
       [
@@ -649,19 +656,20 @@
      "zl": 6,
      "sp": 3,
      "kopf": true,
-     "zh": 17,
+     "zh": 13,
      "align": "mitte",
      "breiten": "inhalt",
      "linien": "alle",
      "farbe": "grau",
      "typ": "tabelle",
-     "kopfSp": true
+     "kopfSp": true,
+     "kh": 9
     },
     {
      "anw": "Der Apfel wird braun, weil …",
      "loesung": "… beim Schneiden Zellen kaputtgehen und Stoffe im Apfel auf den Sauerstoff der Luft treffen.",
      "niveau": 1,
-     "z": 4,
+     "z": 3,
      "lin": "",
      "typ": "aufgabe"
     },
@@ -669,7 +677,7 @@
      "anw": "Warum blieb ein Stück heller als ein anderes? Denke an Zitronensaft, Luft und Sorte.",
      "loesung": "Zum Beispiel: Zitronensaft bremst. Die Folie hält Luft ab. Manche Sorten werden nur sehr langsam braun.",
      "niveau": 2,
-     "z": 4,
+     "z": 3,
      "lin": "",
      "typ": "aufgabe"
     },
@@ -687,7 +695,7 @@
     {
      "src": "bilder/sachunterricht/obst-gemuese/apfel-innen.webp",
      "ratio": 0.75,
-     "breite": 68,
+     "breite": 64,
      "align": "mitte",
      "rahmen": false,
      "unter": "",
@@ -710,7 +718,7 @@
      "zl": 1,
      "sp": 1,
      "kopf": false,
-     "zh": 70,
+     "zh": 55,
      "align": "mitte",
      "breiten": "gleich",
      "linien": "alle",
@@ -721,7 +729,7 @@
      "anw": "Mein Tipp für die Brotdose (schreibe oder zeichne):",
      "loesung": "Zum Beispiel: Träufle ein bisschen Zitronensaft auf die Schnittfläche.",
      "niveau": 0,
-     "z": 3,
+     "z": 2,
      "lin": "",
      "typ": "aufgabe"
     }

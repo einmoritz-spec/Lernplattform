@@ -474,7 +474,7 @@
    "name": "Lenk-Prüfbericht",
    "s": {
     "titel": "Unser Lenk-Prüfbericht",
-    "groesse": 13,
+    "groesse": 14,
     "lin": "4",
     "klasse": "4"
    },
@@ -591,7 +591,7 @@
      "typ": "aufgabe"
     },
     {
-     "z": 14,
+     "z": 24,
      "lin": "k5",
      "modus": "leer",
      "text": "",

@@ -11,13 +11,13 @@
    "name": "Teddys Regen-Test",
    "s": {
     "titel": "Teddys Regen-Test",
-    "groesse": 15,
+    "groesse": 16,
     "lin": "2",
     "klasse": "2"
    },
    "bs": [
     {
-     "text": "10 Tropfen auf den Stoff. Zähle bis 20. Ist das Papier darunter trocken oder nass?",
+     "text": "10 Tropfen auf den Stoff. Zähle bis 20. Ist das Papier darunter trocken oder nass? Kreuze an.",
      "align": "links",
      "gr": "normal",
      "zeilenNr": false,

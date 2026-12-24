@@ -564,7 +564,7 @@
    "name": "Unsere Zahlen im Diagramm",
    "s": {
     "titel": "Unsere Schule in Zahlen",
-    "groesse": 13,
+    "groesse": 14,
     "lin": "k5",
     "klasse": "3"
    },
@@ -572,7 +572,7 @@
     {
      "zellen": [
       [
-       "Was haben wir gezählt?",
+       "Gezählt",
        "",
        "",
        "",
@@ -589,19 +589,20 @@
      "zl": 2,
      "sp": 5,
      "kopf": true,
-     "zh": 10,
+     "zh": 11,
      "align": "mitte",
      "breiten": "gleich",
      "linien": "alle",
      "farbe": "grau",
-     "typ": "tabelle"
+     "typ": "tabelle",
+     "anw": "Tragt eure vier Zahlen ein."
     },
     {
-     "anw": "Ein Kästchen nach oben steht für … Dinge. Schreibe die Zahl auf und zeichne das Säulendiagramm.",
-     "loesung": "Zum Beispiel: Kinder 5 (oder 10), Stühle 10, Garderobenhaken 2.",
+     "anw": "Ein Kästchen steht für … Dinge, weil … Schreibt das auf und zeichnet die Säulen.",
+     "loesung": "Zum Beispiel: Kinder 5 (oder 10), Stühle 10, Garderobenhaken 2. Darum: Die größte Zahl passt aufs Blatt und die Säulen sind gut zu unterscheiden.",
      "niveau": 0,
-     "z": 1,
-     "lin": "",
+     "z": 2,
+     "lin": "3",
      "typ": "aufgabe"
     },
     {
@@ -618,14 +619,6 @@
      "typ": "punktfeld",
      "motivName": "",
      "figur": []
-    },
-    {
-     "anw": "Darum haben wir diese Einteilung gewählt:",
-     "loesung": "Die größte Zahl passt aufs Blatt und die Säulen sind gut zu unterscheiden.",
-     "niveau": 0,
-     "z": 1,
-     "lin": "",
-     "typ": "aufgabe"
     }
    ]
   }

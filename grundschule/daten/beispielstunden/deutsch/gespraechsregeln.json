@@ -537,7 +537,7 @@
    "name": "Meine Sätze für das Gespräch",
    "s": {
     "titel": "Die Pausenkiste: Was kommt hinein?",
-    "groesse": 14,
+    "groesse": 15,
     "lin": "3",
     "klasse": "3"
    },
@@ -580,7 +580,7 @@
    "name": "Beobachtungsbogen",
    "s": {
     "titel": "Beobachtungsbogen: Wer knüpft an?",
-    "groesse": 13,
+    "groesse": 14,
     "lin": "3",
     "klasse": "3"
    },
@@ -632,7 +632,7 @@
      "zl": 4,
      "sp": 5,
      "kopf": true,
-     "zh": 14,
+     "zh": 12,
      "align": "links",
      "breiten": "gleich",
      "linien": "alle",
@@ -679,7 +679,7 @@
      "zl": 4,
      "sp": 5,
      "kopf": true,
-     "zh": 14,
+     "zh": 12,
      "align": "links",
      "breiten": "gleich",
      "linien": "alle",

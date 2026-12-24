@@ -781,7 +781,7 @@
    "name": "Ermittlerbogen",
    "s": {
     "titel": "Ermittlerbogen: Die Akte vom Mühlteich",
-    "groesse": 13,
+    "groesse": 14,
     "lin": "4",
     "klasse": "4"
    },
@@ -803,7 +803,7 @@
       [
        "1 Schwimmbild",
        "[Bisam]",
-       "[Biber: nur der Kopf; Nutria: auch der Schwanz]"
+       "[Biber: nur Kopf; Nutria: auch Schwanz]"
       ],
       [
        "2 Schwanz",
@@ -829,7 +829,7 @@
      "zl": 6,
      "sp": 3,
      "kopf": true,
-     "zh": 17,
+     "zh": 14,
      "align": "links",
      "breiten": "inhalt",
      "linien": "alle",
@@ -839,8 +839,16 @@
     },
     {
      "anw": "Wer wohnt in der Höhle? Begründe mit zwei Indizien.",
-     "loesung": "Der Bisam, weil man beim Schwimmen den ganzen Rücken sah (1) und der Schwanz seitlich zusammengedrückt war (2). Auch der Eingang unter Wasser passt (3).",
+     "loesung": "Der Bisam: Beim Schwimmen sah man den ganzen Rücken (1), und der Schwanz war seitlich zusammengedrückt (2).",
      "niveau": 1,
+     "z": 4,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Warum beweisen die Schneckenschalen allein nichts?",
+     "loesung": "Sie können von der Wasserspitzmaus stammen oder vom Bisam, der im Winter auch Schnecken frisst.",
+     "niveau": 2,
      "z": 3,
      "lin": "",
      "typ": "aufgabe"
@@ -849,15 +857,7 @@
      "anw": "Wer war außerdem am Ufer? Woran erkennst du das?",
      "loesung": "Der Fischotter: Er frisst große Fische an Land, und die Spur zeigt einen spitz zulaufenden Schwanz.",
      "niveau": 3,
-     "z": 2,
-     "lin": "",
-     "typ": "aufgabe"
-    },
-    {
-     "anw": "Warum beweisen die Schneckenschalen allein nichts?",
-     "loesung": "Sie können von der Wasserspitzmaus stammen oder vom Bisam, der im Winter auch Schnecken frisst.",
-     "niveau": 2,
-     "z": 2,
+     "z": 3,
      "lin": "",
      "typ": "aufgabe"
     }

@@ -461,7 +461,7 @@
    "name": "Forscherblatt: Komma-Forscher",
    "s": {
     "titel": "Komma-Forscher",
-    "groesse": 13,
+    "groesse": 14,
     "lin": "4",
     "klasse": "4"
    },
@@ -560,7 +560,7 @@
    "name": "Weiterdenken",
    "s": {
     "titel": "Weiterdenken",
-    "groesse": 13,
+    "groesse": 14,
     "lin": "4",
     "klasse": "4"
    },
@@ -646,6 +646,14 @@
      ]
     },
     {
+     "anw": "Jana ist 3,4 m gesprungen, Ben 3 m 25 cm. Wer ist weiter gesprungen, und um wie viele Zentimeter?",
+     "loesung": "Jana: 340 cm, Ben: 325 cm. Jana ist 15 cm weiter gesprungen.",
+     "niveau": 2,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
      "anw": "Lea sagt: „¾ m ist 15 cm länger als ½ m.“ Stimmt das? Begründe.",
      "loesung": "Nein. ¾ m sind 75 cm, ½ m sind 50 cm. Der Unterschied ist 25 cm. 15 ist richtig bei Stunden, nicht bei Metern.",
      "niveau": 3,
@@ -660,14 +668,6 @@
      "z": 3,
      "lin": "",
      "typ": "aufgabe"
-    },
-    {
-     "anw": "Jana ist 3,4 m gesprungen, Ben 3 m 25 cm. Wer ist weiter gesprungen, und um wie viele Zentimeter?",
-     "loesung": "Jana: 340 cm, Ben: 325 cm. Jana ist 15 cm weiter gesprungen.",
-     "niveau": 2,
-     "z": 3,
-     "lin": "",
-     "typ": "aufgabe"
     }
    ]
   },
@@ -676,7 +676,7 @@
    "name": "Tickets: Was ist länger?",
    "s": {
     "titel": "Tickets",
-    "groesse": 13,
+    "groesse": 14,
     "kopf": {
      "name": false,
      "datum": false,

@@ -554,7 +554,7 @@
    "name": "Im Getreidekorn",
    "s": {
     "titel": "Im Getreidekorn",
-    "groesse": 13,
+    "groesse": 14,
     "lin": "4",
     "klasse": "4"
    },
@@ -571,7 +571,7 @@
     },
     {
      "anw": "Was steckt vor allem darin? Verbinde.",
-     "text": "Schale = Ballaststoffe, Mineralstoffe und Vitamine\nMehlkörper = Stärke\nKeimling = Fett",
+     "text": "Schale = Ballaststoffe und Mineralstoffe\nMehlkörper = Stärke\nKeimling = Eiweiß, Fett und Vitamine",
      "reihe": [
       1,
       2,
@@ -610,7 +610,7 @@
    "name": "Testbogen: Drei Brote",
    "s": {
     "titel": "Ich teste drei Brote",
-    "groesse": 13,
+    "groesse": 14,
     "lin": "4",
     "klasse": "4"
    },
@@ -690,7 +690,7 @@
    "name": "Vollkorn oder nur dunkel?",
    "s": {
     "titel": "Vollkorn oder nur dunkel?",
-    "groesse": 13,
+    "groesse": 14,
     "lin": "4",
     "klasse": "4"
    },
@@ -735,7 +735,7 @@
      "zl": 4,
      "sp": 3,
      "kopf": true,
-     "zh": 8,
+     "zh": 10,
      "align": "links",
      "breiten": "gleich",
      "linien": "alle",

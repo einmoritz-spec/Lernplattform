@@ -542,7 +542,7 @@
    "bs": [
     {
      "titel": "So geht jeder Schritt",
-     "text": "Ecke genau anlegen, festhalten, mit dem **Falzbein** flach und mehrmals über den Knick streichen.\nGestrichelte Linie: Hier entsteht eine **Talfalte**.",
+     "text": "Lege die Ecke genau an. Halte sie fest.\nStreiche oft mit dem **Falzbein** über den Knick.\nGestrichelte Linie: Hier entsteht eine **Talfalte**.",
      "stil": "tipp",
      "align": "links",
      "typ": "kasten"
@@ -614,7 +614,7 @@
    "name": "Prüfkarte zum Schatzbecher",
    "s": {
     "titel": "Mein Knick und mein Becher",
-    "groesse": 15,
+    "groesse": 16,
     "lin": "2",
     "klasse": "2"
    },

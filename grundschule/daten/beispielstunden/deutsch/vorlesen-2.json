@@ -540,7 +540,7 @@
    "name": "Lesezeichen für Lesepaten",
    "s": {
     "titel": "Mein Lesezeichen",
-    "groesse": 13,
+    "groesse": 14,
     "lin": "4",
     "klasse": "4"
    },
@@ -548,22 +548,22 @@
     {
      "zellen": [
       [
-       "Lesepate: Bild zeigen. Aufschauen. Warten."
+       "**Lesepate:** Bild zeigen. Aufschauen. Warten."
       ],
       [
-       "Vorher: Was glaubst du, …?"
+       "**Vorher:** Was glaubst du, …?"
       ],
       [
        "[Was glaubst du, wem der Stiefel gehört?]"
       ],
       [
-       "Mittendrin, Seite …: Wie fühlt sich …?"
+       "**Mittendrin, Seite …:** Wie fühlt sich …?"
       ],
       [
        "[Wie fühlt sich Timo jetzt?]"
       ],
       [
-       "Nachher: Wie könnte …?"
+       "**Nachher:** Wie könnte …?"
       ],
       [
        "[Wie könnte es weitergehen?]"
@@ -592,22 +592,22 @@
     {
      "zellen": [
       [
-       "Lesepate: Bild zeigen. Aufschauen. Warten."
+       "**Lesepate:** Bild zeigen. Aufschauen. Warten."
       ],
       [
-       "Vorher: Was glaubst du, …?"
+       "**Vorher:** Was glaubst du, …?"
       ],
       [
        "[Was glaubst du, wem der Stiefel gehört?]"
       ],
       [
-       "Mittendrin, Seite …: Wie fühlt sich …?"
+       "**Mittendrin, Seite …:** Wie fühlt sich …?"
       ],
       [
        "[Wie fühlt sich Timo jetzt?]"
       ],
       [
-       "Nachher: Wie könnte …?"
+       "**Nachher:** Wie könnte …?"
       ],
       [
        "[Wie könnte es weitergehen?]"

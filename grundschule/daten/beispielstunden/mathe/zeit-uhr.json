@@ -438,8 +438,8 @@
    "name": "Unser Zooausflug",
    "s": {
     "titel": "Unser Zooausflug",
-    "groesse": 14,
-    "lin": "k7",
+    "groesse": 15,
+    "lin": "3",
     "klasse": "3"
    },
    "bs": [
@@ -525,7 +525,7 @@
      "anw": "Vergleiche, wie lange Busfahrt und Rückfahrt dauern. Was fällt dir auf?",
      "loesung": "Beide Fahrten dauern gleich lang: 35 Minuten.",
      "niveau": 0,
-     "z": 4,
+     "z": 2,
      "lin": "",
      "typ": "aufgabe"
     }
@@ -536,8 +536,8 @@
    "name": "Weiterdenken",
    "s": {
     "titel": "Weiterdenken",
-    "groesse": 14,
-    "lin": "k7",
+    "groesse": 15,
+    "lin": "3",
     "klasse": "3"
    },
    "bs": [
@@ -579,7 +579,7 @@
      "anw": "Mia rechnet: Von 9.50 Uhr bis 10.10 Uhr sind es 1010 − 950 = 60 Minuten. Stimmt das? Begründe.",
      "loesung": "Nein. Von 9.50 Uhr bis 10 Uhr sind es 10 Minuten, dann noch 10 Minuten. Es sind 20 Minuten. Eine Stunde hat 60 Minuten, nicht 100.",
      "niveau": 2,
-     "z": 5,
+     "z": 3,
      "lin": "",
      "typ": "aufgabe"
     },
@@ -587,8 +587,8 @@
      "anw": "Die Führung dauert 1 h 35 min. Sie endet um 12.15 Uhr. Wann beginnt sie?",
      "loesung": "Von 12.15 Uhr eine Stunde zurück ist 11.15 Uhr, dann 35 Minuten zurück. Die Führung beginnt um 10.40 Uhr.",
      "niveau": 3,
-     "z": 5,
-     "lin": "",
+     "z": 6,
+     "lin": "k5",
      "typ": "aufgabe"
     }
    ]
@@ -598,7 +598,7 @@
    "name": "Exit-Ticket",
    "s": {
     "titel": "Exit-Ticket",
-    "groesse": 14,
+    "groesse": 15,
     "kopf": {
      "name": false,
      "datum": false,

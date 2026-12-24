@@ -1003,7 +1003,7 @@
    "name": "Immer 12",
    "s": {
     "titel": "Immer 12",
-    "groesse": 15,
+    "groesse": 16,
     "klasse": "2",
     "lin": "2"
    },
@@ -1128,8 +1128,8 @@
      "anw": "Finde alle Aufgaben mit 14. Keine Zahl ist größer als 10.",
      "loesung": "4 + 10, 5 + 9, 6 + 8, 7 + 7, 8 + 6, 9 + 5, 10 + 4",
      "niveau": 3,
-     "z": 2,
-     "lin": "2",
+     "z": 6,
+     "lin": "k7",
      "typ": "aufgabe"
     }
    ]

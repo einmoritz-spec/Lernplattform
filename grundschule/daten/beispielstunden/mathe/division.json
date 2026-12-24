@@ -603,13 +603,13 @@
    "name": "Die Reste untersuchen",
    "s": {
     "titel": "Die Reste untersuchen",
-    "groesse": 13,
+    "groesse": 14,
     "lin": "3",
     "klasse": "3"
    },
    "bs": [
     {
-     "text": "Legt die Plättchen in Vierergruppen. Tragt ein.",
+     "text": "Legt die Plättchen erst in Vierergruppen, dann in **Fünfergruppen**. Tragt ein.",
      "align": "links",
      "gr": "normal",
      "zeilenNr": false,
@@ -669,20 +669,13 @@
      "zl": 8,
      "sp": 4,
      "kopf": true,
-     "zh": 7,
+     "zh": 8,
      "align": "mitte",
      "breiten": "gleich",
      "linien": "alle",
      "farbe": "grau",
      "typ": "tabelle",
      "kopfSp": true
-    },
-    {
-     "text": "Legt die Plättchen jetzt in **Fünfergruppen**.",
-     "align": "links",
-     "gr": "normal",
-     "zeilenNr": false,
-     "typ": "text"
     },
     {
      "zellen": [
@@ -732,7 +725,7 @@
      "zl": 7,
      "sp": 4,
      "kopf": true,
-     "zh": 7,
+     "zh": 8,
      "align": "mitte",
      "breiten": "gleich",
      "linien": "alle",
@@ -763,7 +756,7 @@
    "name": "Teilen mit Rest",
    "s": {
     "titel": "Teilen mit Rest",
-    "groesse": 14,
+    "groesse": 15,
     "lin": "3",
     "klasse": "3"
    },
@@ -837,7 +830,7 @@
      "loesung": "4 · 3 = 12 und 12 + 2 = 14",
      "niveau": 2,
      "z": 1,
-     "lin": "",
+     "lin": "k5",
      "typ": "aufgabe"
     },
     {

@@ -548,15 +548,15 @@
    "name": "Planungsunterlagen: Namensaufsteller",
    "s": {
     "titel": "Mein Namensaufsteller: die Planungsunterlagen",
-    "groesse": 14,
-    "lin": "4",
+    "groesse": 15,
+    "lin": "3",
     "klasse": "3"
    },
    "bs": [
     {
      "src": "data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 460 170' width='460' height='170'%3E%3Cpolygon points='60,150 130,30 200,150' fill='%23f4d999' stroke='%231e2633' stroke-width='3' stroke-linejoin='round'/%3E%3Cpolygon points='130,30 330,30 400,150 200,150' fill='%23fff7dd' stroke='%231e2633' stroke-width='3' stroke-linejoin='round'/%3E%3Cline x1='200' y1='150' x2='130' y2='30' stroke='%231e2633' stroke-width='3' stroke-linecap='round' /%3E%3Crect x='218' y='72' width='148' height='38' rx='4' fill='%23ffffff' stroke='%23d1492e' stroke-width='2.5' /%3E%3Ctext x='292' y='98' text-anchor='middle' font-family='Arial,sans-serif' font-size='26' fill='%231e2633' font-weight='bold'%3EMia%3C/text%3E%3Cline x1='40' y1='152' x2='420' y2='152' stroke='%239aa3b2' stroke-width='3' stroke-linecap='round' /%3E%3C/svg%3E",
      "ratio": 0.3696,
-     "breite": 40,
+     "breite": 34,
      "align": "mitte",
      "rahmen": false,
      "unter": "",
@@ -622,11 +622,11 @@
      "typ": "aufgabe"
     },
     {
-     "anw": "Jede Seite soll 10 cm breit sein. Wie lang muss der Streifen dann sein?",
+     "anw": "Jede Seite soll 10 cm breit sein. Rechne: Wie lang muss der Streifen dann sein?",
      "loesung": "3 · 100 mm + 20 mm = 320 mm",
      "niveau": 3,
-     "z": 1,
-     "lin": "",
+     "z": 2,
+     "lin": "k5",
      "typ": "aufgabe"
     }
    ]
@@ -636,8 +636,8 @@
    "name": "Mein Arbeitsablaufplan",
    "s": {
     "titel": "Mein Arbeitsablaufplan",
-    "groesse": 14,
-    "lin": "4",
+    "groesse": 15,
+    "lin": "3",
     "klasse": "3"
    },
    "bs": [
@@ -708,12 +708,13 @@
      "zl": 9,
      "sp": 4,
      "kopf": true,
-     "zh": 13,
+     "zh": 11,
      "align": "links",
      "breiten": "inhalt",
      "linien": "alle",
      "farbe": "grau",
-     "typ": "tabelle"
+     "typ": "tabelle",
+     "kh": 9
     },
     {
      "anw": "Warum prüfst du den Anriss, bevor du schneidest?",

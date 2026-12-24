@@ -624,7 +624,7 @@
    "name": "Vorhersage- und Messblatt",
    "s": {
     "titel": "Erst wiegen, dann wetten",
-    "groesse": 13,
+    "groesse": 14,
     "lin": "4",
     "klasse": "4"
    },
@@ -639,8 +639,8 @@
      "zellen": [
       [
        "Dose",
-       "1. Tipp ohne Anfassen",
-       "Gramm oder leichter / schwerer als die Wasserdose",
+       "1. Tipp",
+       "Gramm oder leichter, schwerer",
        "2. Tipp",
        "Ergebnis"
       ],
@@ -787,7 +787,7 @@
      "zl": 3,
      "sp": 4,
      "kopf": true,
-     "zh": 12,
+     "zh": 16,
      "align": "links",
      "breiten": "gleich",
      "linien": "alle",
@@ -799,7 +799,7 @@
      "anw": "Erkläre mit unserer Regel: Warum bleibt das Ei im Salzwasser oben?",
      "loesung": "Gleich viel Salzwasser ist schwerer als Leitungswasser. Das Ei ist jetzt leichter als gleich viel Flüssigkeit.",
      "niveau": 2,
-     "z": 6,
+     "z": 4,
      "lin": "",
      "typ": "aufgabe"
     },
@@ -807,7 +807,7 @@
      "anw": "Warum schwimmt man im Meer leichter? Warum sinkt ein Schiff aus Stahl nicht?",
      "loesung": "Meerwasser ist salzig und darum dichter. Ein Stahlschiff ist hohl: Mit der Luft darin ist es leichter als gleich viel Wasser.",
      "niveau": 3,
-     "z": 9,
+     "z": 5,
      "lin": "",
      "typ": "aufgabe"
     },

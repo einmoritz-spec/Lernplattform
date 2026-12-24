@@ -521,13 +521,13 @@
    "name": "Reiseheft Thüringen",
    "s": {
     "titel": "Reiseheft Thüringen",
-    "groesse": 13,
+    "groesse": 14,
     "klasse": "4",
     "lin": "4"
    },
    "bs": [
     {
-     "anw": "Suche im Atlas: Eisenach, Hainich und Weimar. Schreibe die Namen zu den Nummern.",
+     "anw": "Suche im Atlas: Eisenach, Hainich und Weimar. Schreibe die Namen zu den Nummern. Fülle dann die Tabelle aus.",
      "bildart": "eigen",
      "pkte": "Eisenach | 23 | 49\nHainich | 28 | 41\nWeimar | 52 | 47.5",
      "modus": "nummern",
@@ -567,7 +567,7 @@
      "zl": 5,
      "sp": 3,
      "kopf": true,
-     "zh": 22,
+     "zh": 20,
      "align": "links",
      "breiten": "inhalt",
      "linien": "alle",

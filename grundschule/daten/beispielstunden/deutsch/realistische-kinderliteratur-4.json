@@ -335,7 +335,7 @@
      "14 Minuten",
      "Lest euch eure Enden vor und sagt „glaube ich“ oder „zu leicht“ mit Grund.",
      "Zu zweit, später mit neuem Partner",
-     "Satzanfänge im Kasten",
+     "Satzanfänge bei Aufgabe 3",
      "Fertig, wenn du zwei Enden gehört und eine Rückmeldung aufgeschrieben hast.",
      "Zeigt die Stelle, die ihr meint.",
      "Eine Rückmeldung auf dem Blatt"
@@ -550,8 +550,8 @@
    "name": "Drei Enden für Mats",
    "s": {
     "titel": "Drei Enden für Mats",
-    "groesse": 14,
-    "lin": "4",
+    "groesse": 15,
+    "lin": "3",
     "klasse": "3"
    },
    "bs": [
@@ -598,31 +598,25 @@
      "zl": 4,
      "sp": 3,
      "kopf": true,
-     "zh": 16,
+     "zh": 13,
      "align": "links",
      "breiten": "gleich",
      "linien": "alle",
      "farbe": "grau",
      "typ": "tabelle",
-     "kopfSp": true
+     "kopfSp": true,
+     "anw": "Glaubst du den Schluss? Trage ein und nenne eine Stelle."
     },
     {
-     "anw": "★ Führe deinen Lieblingsschluss mit zwei Sätzen weiter. ★★ Schreibe einen eigenen Schluss. ★★★ Lass Mama erst einen Einwand sagen, den dein Schluss beantwortet.",
+     "anw": "Wähle deine Aufgabe und schreibe.\n★ Führe deinen Lieblingsschluss mit zwei Sätzen weiter.\n★★ Schreibe einen eigenen Schluss.\n★★★ Lass Mama erst einen Einwand sagen. Dein Schluss antwortet darauf.",
      "loesung": "Zum Beispiel: Mama sagt: „Und wenn Frau Yilmaz wieder gesund ist?“ Mats fragt Frau Yilmaz. Sie sagt: „Dann gehen wir sonntags zusammen.“",
      "niveau": 0,
-     "z": 9,
+     "z": 6,
      "lin": "",
      "typ": "aufgabe"
     },
     {
-     "titel": "Testlesen",
-     "text": "Das glaube ich dir, weil …\nDas ist mir zu leicht, weil …",
-     "stil": "tipp",
-     "align": "links",
-     "typ": "kasten"
-    },
-    {
-     "anw": "Rückmeldung beim Testlesen:",
+     "anw": "Rückmeldung beim Testlesen:\n„Das glaube ich dir, weil …“\n„Das ist mir zu leicht, weil …“",
      "loesung": "Zum Beispiel: Das glaube ich dir, weil Mama nicht einfach Ja sagt.",
      "niveau": 0,
      "z": 2,

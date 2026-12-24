@@ -640,8 +640,8 @@
    "name": "Wiesenprotokoll",
    "s": {
     "titel": "Wiesenprotokoll: Sechs Beine oder acht?",
-    "groesse": 13,
-    "lin": "4",
+    "groesse": 15,
+    "lin": "3",
     "klasse": "3"
    },
    "bs": [
@@ -681,15 +681,20 @@
      "zl": 5,
      "sp": 4,
      "kopf": true,
-     "zh": 8,
+     "zh": 44,
      "align": "mitte",
      "breiten": "gleich",
      "linien": "alle",
      "farbe": "grau",
-     "typ": "tabelle"
+     "typ": "tabelle",
+     "anw": "Zähle die Beine. Mache für jedes Tier einen Strich.",
+     "kh": 14
     },
     {
-     "text": "Säulendiagramm der Klasse. Ein Kästchen ist … Tiere wert.",
+     "typ": "umbruch"
+    },
+    {
+     "text": "Ein Kästchen ist … Tiere wert.",
      "align": "links",
      "gr": "normal",
      "zeilenNr": false,
@@ -755,24 +760,25 @@
      "zl": 9,
      "sp": 4,
      "kopf": false,
-     "zh": 6.5,
+     "zh": 11,
      "align": "mitte",
      "breiten": "gleich",
      "linien": "alle",
      "farbe": "grau",
-     "typ": "tabelle"
+     "typ": "tabelle",
+     "anw": "Male die Säulen mit den Zahlen der Klasse."
     },
     {
      "anw": "Ist die Spinne ein Insekt? Begründe.",
      "loesung": "Nein. Die Spinne hat acht Beine und zwei Körperabschnitte. Insekten haben sechs Beine und drei Körperabschnitte.",
      "niveau": 2,
-     "z": 2,
+     "z": 3,
      "lin": "",
      "typ": "aufgabe"
     },
     {
      "anw": "Warum passt die Assel weder zu den Insekten noch zu den Spinnen?",
-     "loesung": "Die Assel hat mehr als acht Beine, nämlich 14. Insekten haben sechs, Spinnen acht Beine.",
+     "loesung": "Die Assel hat 14 Beine. Insekten haben sechs, Spinnen acht.",
      "niveau": 3,
      "z": 2,
      "lin": "",

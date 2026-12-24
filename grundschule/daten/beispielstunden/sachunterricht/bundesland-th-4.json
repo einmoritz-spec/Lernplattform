@@ -486,7 +486,7 @@
    },
    "bs": [
     {
-     "text": "Norden ist oben ↑   Klebe die Nachbarn an ihren Platz. Male das Herz grün.",
+     "text": "Norden ist oben. Klebe die Nachbarn an ihren Platz. Male das Herz grün.",
      "align": "links",
      "gr": "normal",
      "zeilenNr": false,
@@ -572,7 +572,7 @@
      "kopf": false,
      "zh": 11,
      "align": "mitte",
-     "breiten": "gleich",
+     "breiten": "inhalt",
      "linien": "alle",
      "farbe": "grau",
      "typ": "tabelle"

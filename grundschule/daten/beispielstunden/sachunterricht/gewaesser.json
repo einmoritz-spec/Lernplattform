@@ -205,7 +205,7 @@
      },
      {
       "n": "Erweitert",
-      "t": "Trägt ganze Beobachtungen ein, löst Aufgabe 3 zur steileren Rinne und begründet die Vermutung."
+      "t": "Trägt ganze Beobachtungen ein, löst Aufgabe 4 zur steileren Rinne und begründet die Vermutung."
      }
     ]
    },
@@ -374,7 +374,7 @@
     2,
     3
    ],
-   "lehrer": "Lässt alle zuerst Aufgabe 3 vom Forscherbogen vorlesen: „Was vermutet ihr?“\nLegt die Rinne höher und lässt noch einmal gleichmäßig gießen.\nFragt: „Was bedeutet das für ein Tier in einem Gebirgsbach?“",
+   "lehrer": "Lässt alle zuerst Aufgabe 4 vom Forscherbogen vorlesen: „Was vermutet ihr?“\nLegt die Rinne höher und lässt noch einmal gleichmäßig gießen.\nFragt: „Was bedeutet das für ein Tier in einem Gebirgsbach?“",
    "kinder": "Vermuten, beobachten und vergleichen: „Jetzt geht alles schneller.“\nFolgern: „Dort muss man sich noch besser festhalten oder stärker schwimmen.“",
    "medien": [
     {
@@ -467,8 +467,8 @@
    "name": "Forscherbogen: Steht es oder fließt es?",
    "s": {
     "titel": "Steht es oder fließt es?",
-    "groesse": 14,
-    "lin": "4",
+    "groesse": 15,
+    "lin": "3",
     "klasse": "3"
    },
    "bs": [
@@ -506,7 +506,7 @@
      "eigenSpalten": "stehend, fließend",
      "eigenItems": "Teich = 1\nBach = 2\nSee = 1\nFluss = 2\nTümpel = 1\nWeiher = 1",
      "typ": "gruppen",
-     "lin": "4"
+     "lin": "3"
     },
     {
      "anw": "Vermute: Was passiert mit dem Korken in der Rinne?",
@@ -542,13 +542,14 @@
      "zl": 4,
      "sp": 3,
      "kopf": true,
-     "zh": 14,
+     "zh": 13,
      "align": "links",
      "breiten": "gleich",
      "linien": "alle",
      "farbe": "grau",
      "typ": "tabelle",
-     "kopfSp": true
+     "kopfSp": true,
+     "anw": "Probiert es aus. Schreibt auf, was passiert."
     },
     {
      "anw": "Wie verändert sich das Ergebnis, wenn die Rinne steiler liegt? Begründe.",
@@ -565,8 +566,8 @@
    "name": "Leben in stehendem und fließendem Wasser",
    "s": {
     "titel": "Leben im Wasser",
-    "groesse": 14,
-    "lin": "4",
+    "groesse": 15,
+    "lin": "3",
     "klasse": "3"
    },
    "bs": [

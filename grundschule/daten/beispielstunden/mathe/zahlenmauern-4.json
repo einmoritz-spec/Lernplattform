@@ -544,7 +544,7 @@
    "name": "Forscherblatt: Alle Gitter zur 20",
    "s": {
     "titel": "Alle Gitter zur 20",
-    "groesse": 13,
+    "groesse": 14,
     "lin": "4",
     "klasse": "4"
    },
@@ -670,7 +670,7 @@
    "name": "Forscherbericht",
    "s": {
     "titel": "Unser Forscherbericht",
-    "groesse": 13,
+    "groesse": 14,
     "lin": "4",
     "klasse": "4"
    },
@@ -687,23 +687,23 @@
      "anw": "Warum ist die Mitte bei Start 0 die halbe Zielzahl? Zeichne Tüten und erkläre.",
      "loesung": "In der Mitte liegen eine rote und eine blaue Tüte. Im Ziel liegen zwei rote und zwei blaue. Das Ziel ist also zweimal die Mitte.",
      "niveau": 0,
-     "z": 6,
-     "lin": "",
+     "z": 8,
+     "lin": "k5",
      "typ": "aufgabe"
     },
     {
      "anw": "Zielzahl 100: Sage Mittelzahl und Diagonale voraus. Prüfe mit einem eigenen Gitter.",
      "loesung": "Mittelzahl 50, Diagonale 150. Zum Beispiel + 20 und + 30: 0, 20, 40 / 30, 50, 70 / 60, 80, 100.",
      "niveau": 0,
-     "z": 6,
-     "lin": "",
+     "z": 8,
+     "lin": "k5",
      "typ": "aufgabe"
     },
     {
      "anw": "Kann die Zielzahl 21 herauskommen, wenn der Start 0 ist? Und wenn der Start 1 ist? Begründe.",
      "loesung": "Mit Start 0 nicht: Jede Pluszahl kommt zweimal dazu, das gibt immer eine gerade Zahl. Mit Start 1 geht es, zum Beispiel + 4 und + 6.",
      "niveau": 3,
-     "z": 5,
+     "z": 4,
      "lin": "",
      "typ": "aufgabe"
     }

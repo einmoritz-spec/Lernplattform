@@ -440,7 +440,7 @@
    "bs": [
     {
      "anw": "Was vermutest du? Kreuze an.",
-     "loesung": "Das Blatt wird sauber.",
+     "loesung": "",
      "niveau": 0,
      "z": 0,
      "lin": "",
@@ -455,13 +455,13 @@
       ],
       [
        "Blatt",
-       "",
+       "[x]",
        ""
       ],
       [
        "Folie",
        "",
-       ""
+       "[x]"
       ]
      ],
      "zl": 3,
@@ -478,7 +478,7 @@
     {
      "anw": "Zeichne nach dem Versuch: Wo ist der Tropfen? Wo ist das Mehl?",
      "n": 2,
-     "h": 48,
+     "h": 58,
      "rahmen": "voll",
      "grund": "",
      "titel": "Blatt\nFolie",

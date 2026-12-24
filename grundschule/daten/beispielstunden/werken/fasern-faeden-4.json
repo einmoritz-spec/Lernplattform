@@ -631,7 +631,7 @@
    "name": "Reparaturbogen",
    "s": {
     "titel": "Reparaturbogen: Loch im Sack",
-    "groesse": 13,
+    "groesse": 14,
     "lin": "4",
     "klasse": "4"
    },
@@ -702,7 +702,7 @@
     {
      "src": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 182 182' fill='none' stroke='%231e2633' stroke-width='3' stroke-linejoin='round' stroke-linecap='round'><rect x='1' y='1' width='180' height='180' stroke-width='2'/><path d='M31 1v180M1 31h180' stroke-width='1'/><path d='M61 1v180M1 61h180' stroke-width='1'/><path d='M91 1v180M1 91h180' stroke-width='1'/><path d='M121 1v180M1 121h180' stroke-width='1'/><path d='M151 1v180M1 151h180' stroke-width='1'/></svg>",
      "ratio": 1,
-     "breite": 26,
+     "breite": 35,
      "align": "mitte",
      "rahmen": false,
      "unter": "",
@@ -712,7 +712,7 @@
      "typ": "umbruch"
     },
     {
-     "text": "**Prüfe deinen Flicken.** Ein anderes Kind prüft mit. Kreuzt an.",
+     "text": "**Prüfe deinen Flicken** mit einem anderen Kind. Kreuze an.",
      "align": "links",
      "gr": "normal",
      "zeilenNr": false,
@@ -749,18 +749,19 @@
      "zl": 5,
      "sp": 3,
      "kopf": true,
-     "zh": 8,
+     "zh": 10,
      "align": "links",
      "breiten": "inhalt",
      "linien": "alle",
      "farbe": "grau",
-     "typ": "tabelle"
+     "typ": "tabelle",
+     "kh": 9
     },
     {
      "anw": "Stopfen ist kleines Weben, weil …",
      "loesung": "Beispiel: … ich zuerst Längsfäden als Kette spanne und dann den Schuss abwechselnd darüber und darunter führe.",
      "niveau": 0,
-     "z": 2,
+     "z": 3,
      "lin": "",
      "typ": "aufgabe"
     },

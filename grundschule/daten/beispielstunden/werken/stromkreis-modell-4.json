@@ -482,7 +482,7 @@
    "name": "Forscherblatt Taschenlampe",
    "s": {
     "titel": "In der Taschenlampe",
-    "groesse": 15,
+    "groesse": 16,
     "lin": "2",
     "klasse": "2"
    },
@@ -530,12 +530,14 @@
      "zl": 5,
      "sp": 2,
      "kopf": true,
-     "zh": 10,
+     "zh": 15,
      "align": "links",
-     "breiten": "gleich",
+     "breiten": "eigen",
      "linien": "alle",
      "farbe": "grau",
-     "typ": "tabelle"
+     "typ": "tabelle",
+     "kh": 9,
+     "spB": "25, 0"
     },
     {
      "anw": "Verbinde: Wer macht was?",
@@ -577,12 +579,14 @@
      "zl": 4,
      "sp": 3,
      "kopf": true,
-     "zh": 10,
+     "zh": 15,
      "align": "links",
      "breiten": "gleich",
      "linien": "alle",
      "farbe": "grau",
-     "typ": "tabelle"
+     "typ": "tabelle",
+     "kh": 14,
+     "anw": "Vermute zuerst. Dann probiere es aus."
     },
     {
      "anw": "Ergänze: Ohne … bleibt die Lampe dunkel, weil …",

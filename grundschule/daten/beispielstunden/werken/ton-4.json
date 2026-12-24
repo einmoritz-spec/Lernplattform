@@ -542,8 +542,8 @@
    "name": "Aufbau-Protokoll",
    "s": {
     "titel": "Wurst auf Wurst: Mein Protokoll",
-    "groesse": 13,
-    "lin": "4",
+    "groesse": 15,
+    "lin": "3",
     "klasse": "3"
    },
    "bs": [
@@ -556,13 +556,15 @@
      "typ": "aufgabe"
     },
     {
-     "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%20660%20330%22%20width=%22660%22%20height=%22330%22%20font-family=%22Arial,%20sans-serif%22%3E%3Crect%20x=%224%22%20y=%224%22%20width=%22652%22%20height=%22322%22%20rx=%228%22%20fill=%22%23fff%22%20stroke=%22%23888%22%20stroke-width=%222%22/%3E%3Ctext%20x=%2220%22%20y=%2232%22%20font-size=%2220%22%20text-anchor=%22start%22%20fill=%22%23222%22%20font-weight=%22bold%22%3EMeine%20Skizze:%20So%20soll%20mein%20Becher%20aussehen.%3C/text%3E%3C/svg%3E",
-     "ratio": 0.5,
-     "breite": 100,
-     "align": "mitte",
-     "rahmen": false,
-     "unter": "",
-     "typ": "bild"
+     "n": 1,
+     "h": 62,
+     "fb": 0,
+     "rahmen": "voll",
+     "grund": "",
+     "titel": "Meine Skizze: So soll mein Becher aussehen.",
+     "z": 0,
+     "lin": "",
+     "typ": "zeichnen"
     },
     {
      "anw": "Schwundstreifen: Deine Ritzlinie ist genau 100 mm lang.",
@@ -598,13 +600,14 @@
      "zl": 5,
      "sp": 2,
      "kopf": true,
-     "zh": 10,
+     "zh": 11,
      "align": "links",
      "breiten": "inhalt",
      "linien": "alle",
      "farbe": "grau",
      "typ": "tabelle",
-     "kopfSp": true
+     "kopfSp": true,
+     "kh": 9
     },
     {
      "anw": "Nach dem Nachmessen: Warum ist die Linie jetzt anders?",

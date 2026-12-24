@@ -128,8 +128,8 @@
      1,
      3
     ],
-    "lehrer": "Legt drei Wortkarten mit Lücke in die Mitte: „Br_f“, „T_ger“, „_m“, daneben die Kärtchen ie, i und ih.\nLiest vor: „Brief, Tiger, ihm.“ Fragt: „Was ist in allen drei Wörtern gleich zu hören?“\nLässt die Lücken füllen und fragt: „Ein Laut, drei Schreibungen. Welche kommt wohl am häufigsten vor?“\nTeilt das Forscherblatt aus: „Kreuzt heimlich an, was ihr vermutet. Am Ende prüfen wir das an unseren Büchern.“",
-    "kinder": "Lauschen und sagen: „Überall ein langes i.“\nLegen die Kärtchen in die Lücken und lesen die Wörter.\nVermuten: „ie, weil ich das oft sehe.“\nKreuzen auf dem Blatt ihre Vermutung an.",
+    "lehrer": "Legt drei Wortkarten mit Lücke in die Mitte: „Br_f“, „T_ger“, „_m“, daneben die Kärtchen ie, i und ih.\nLiest vor: „Brief, Tiger, ihm.“ Fragt: „Was ist in allen drei Wörtern gleich zu hören?“\nLässt die Lücken füllen und fragt: „Ein Laut, drei Schreibungen. Welche kommt wohl am häufigsten vor?“\nTeilt das Forscherblatt aus: „Schreibt heimlich auf, was ihr vermutet. Am Ende prüfen wir das an unseren Büchern.“",
+    "kinder": "Lauschen und sagen: „Überall ein langes i.“\nLegen die Kärtchen in die Lücken und lesen die Wörter.\nVermuten: „ie, weil ich das oft sehe.“\nSchreiben ihre Vermutung auf das Blatt.",
     "medien": [
      {
       "typ": "blatt",
@@ -635,14 +635,14 @@
    "name": "Forscherblatt langes i",
    "s": {
     "titel": "Forscherblatt: ie, i oder ih?",
-    "groesse": 13,
-    "lin": "4",
+    "groesse": 15,
+    "lin": "3",
     "klasse": "3"
    },
    "bs": [
     {
      "anw": "Meine Vermutung: Wie wird ein langes i am häufigsten geschrieben: ie, i oder ih?",
-     "loesung": "Eine Vermutung darf auch falsch sein. Unsere Bücher zeigen: meistens ie.",
+     "loesung": "Zum Beispiel: ie.",
      "niveau": 1,
      "z": 1,
      "lin": "",
@@ -678,7 +678,7 @@
      "zl": 4,
      "sp": 4,
      "kopf": true,
-     "zh": 22,
+     "zh": 15,
      "align": "links",
      "breiten": "gleich",
      "linien": "alle",
@@ -688,17 +688,17 @@
     },
     {
      "anw": "Schreibe auf: So schreibe ich ein langes i meistens. Diese Wörter merke ich mir.",
-     "loesung": "Meistens schreibe ich ie. Merken muss ich zum Beispiel mir, dir, wir, Tiger, ihm und ihr.",
+     "loesung": "Meistens schreibe ich ie. Ich merke mir: mir, dir, wir, Tiger, ihm, ihr.",
      "niveau": 2,
-     "z": 3,
+     "z": 2,
      "lin": "",
      "typ": "aufgabe"
     },
     {
      "anw": "Für Forscher: Warum steht in „sieht“ ein h? Kannst du das h in „ihm“ genauso erklären?",
-     "loesung": "„sieht“ kommt von „se-hen“, dort trennt das h die Silben. Bei „ihm“ geht das nicht, das Wort merkt man sich.",
+     "loesung": "„sieht“ kommt von „sehen“: se-hen. Das h in „ihm“ muss ich mir merken.",
      "niveau": 3,
-     "z": 3,
+     "z": 2,
      "lin": "",
      "typ": "aufgabe"
     }

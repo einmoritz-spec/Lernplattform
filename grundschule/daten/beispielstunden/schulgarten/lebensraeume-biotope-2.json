@@ -572,7 +572,7 @@
    "name": "Rasen gegen Wildnis",
    "s": {
     "titel": "Rasen gegen Wildnis",
-    "groesse": 13,
+    "groesse": 14,
     "lin": "4",
     "klasse": "4"
    },
@@ -672,7 +672,7 @@
      "zl": 1,
      "sp": 1,
      "kopf": false,
-     "zh": 38,
+     "zh": 28,
      "align": "links",
      "breiten": "gleich",
      "linien": "alle",

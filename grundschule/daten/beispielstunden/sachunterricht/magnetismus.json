@@ -476,7 +476,7 @@
    "name": "Forscherbogen: Was zieht ein Magnet an?",
    "s": {
     "titel": "Was zieht ein Magnet an?",
-    "groesse": 15,
+    "groesse": 16,
     "lin": "2",
     "klasse": "2"
    },
@@ -507,7 +507,7 @@
    "name": "Münzen am Magneten",
    "s": {
     "titel": "Münzen am Magneten",
-    "groesse": 15,
+    "groesse": 16,
     "lin": "2",
     "klasse": "2"
    },
@@ -548,13 +548,14 @@
      "zl": 5,
      "sp": 4,
      "kopf": true,
-     "zh": 8,
+     "zh": 12,
      "align": "links",
      "breiten": "gleich",
      "linien": "alle",
      "farbe": "grau",
      "typ": "tabelle",
-     "anw": "Prüfe mit dem Magneten und kreuze an."
+     "anw": "Prüfe mit dem Magneten und kreuze an.",
+     "kh": 9
     },
     {
      "anw": "Male oder schreibe ein Ding, das der Magnet anzieht.",
@@ -568,7 +569,7 @@
      "anw": "Kim sagt: „Der Magnet zieht alle Metalle an.“ Stimmt das?",
      "loesung": "Nein, Alufolie nicht.",
      "niveau": 2,
-     "z": 1,
+     "z": 2,
      "lin": "",
      "typ": "aufgabe"
     },

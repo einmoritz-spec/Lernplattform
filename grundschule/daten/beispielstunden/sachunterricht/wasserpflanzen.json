@@ -493,7 +493,7 @@
    "name": "Pflanzen am Teich",
    "s": {
     "titel": "Pflanzen am Teich",
-    "groesse": 13,
+    "groesse": 15,
     "lin": "3",
     "klasse": "3"
    },
@@ -568,7 +568,7 @@
    "name": "Sternaufgaben zum Teich",
    "s": {
     "titel": "Sternaufgaben zum Teich",
-    "groesse": 14,
+    "groesse": 15,
     "lin": "3",
     "klasse": "3"
    },

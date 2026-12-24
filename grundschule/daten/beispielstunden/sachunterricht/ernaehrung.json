@@ -489,7 +489,7 @@
    "name": "Frühstücksbausteine",
    "s": {
     "titel": "Die vier Frühstücksbausteine",
-    "groesse": 15,
+    "groesse": 16,
     "lin": "2",
     "klasse": "2"
    },
@@ -555,7 +555,7 @@
     },
     {
      "anw": "Mein kleiner Schritt. Schreibe oder male: Morgen probiere ich …",
-     "loesung": "Eigene Antwort, zum Beispiel: Morgen probiere ich Gurke zum Brot.",
+     "loesung": "Zum Beispiel: Gurke zum Brot.",
      "niveau": 0,
      "z": 1,
      "lin": "",
@@ -568,7 +568,7 @@
    "name": "Brotdosen-Check",
    "s": {
     "titel": "Brotdosen-Check",
-    "groesse": 15,
+    "groesse": 16,
     "lin": "2",
     "klasse": "2"
    },

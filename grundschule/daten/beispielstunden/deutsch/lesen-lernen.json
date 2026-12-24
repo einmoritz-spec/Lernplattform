@@ -584,7 +584,7 @@
    "name": "Silben lesen",
    "s": {
     "titel": "Silben lesen",
-    "groesse": 16,
+    "groesse": 18,
     "lin": "1",
     "klasse": "1"
    },
@@ -615,22 +615,40 @@
    "name": "Sätze lesen",
    "s": {
     "titel": "Sätze lesen",
-    "groesse": 16,
+    "groesse": 18,
     "lin": "1",
     "klasse": "1"
    },
    "bs": [
     {
      "anw": "Lies den Satz. Male.",
-     "modus": "malen",
-     "n": 4,
-     "items": [
-      "Lola ist nass.",
-      "Oma isst Salami.",
-      "Mimi ist am Ast.",
-      "Toni malt Lama Lola."
+     "loesung": "",
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Lola ist nass.",
+       "Oma isst Salami."
+      ],
+      [
+       "Mimi ist am Ast.",
+       "Toni malt Lama Lola."
+      ]
      ],
-     "typ": "lesemal"
+     "zl": 2,
+     "sp": 2,
+     "kopf": false,
+     "zh": 95,
+     "align": "mitte",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "senk": "oben"
     }
    ]
   }

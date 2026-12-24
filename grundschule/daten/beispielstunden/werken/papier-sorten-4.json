@@ -648,7 +648,7 @@
    "name": "Testbericht Schulpapier",
    "s": {
     "titel": "Weiß oder grau? Unser Testbericht",
-    "groesse": 13,
+    "groesse": 14,
     "lin": "4",
     "klasse": "4"
    },
@@ -663,7 +663,7 @@
     },
     {
      "anw": "Testet beide Papiere gleich und tragt ein, was ihr seht.",
-     "loesung": "eigene Beobachtungen",
+     "loesung": "",
      "niveau": 0,
      "z": 0,
      "lin": "",
@@ -705,12 +705,13 @@
      "breiten": "gleich",
      "linien": "alle",
      "farbe": "grau",
-     "typ": "tabelle"
+     "typ": "tabelle",
+     "kh": 9
     },
     {
-     "anw": "★ Streitgespräch: Welches Argument war das stärkste? Womit wurde es belegt?",
+     "anw": "Streitgespräch: Welches Argument war das stärkste? Womit wurde es belegt?",
      "loesung": "Argument mit Testwert oder Infokarte",
-     "niveau": 0,
+     "niveau": 1,
      "z": 2,
      "lin": "",
      "typ": "aufgabe"
@@ -724,9 +725,9 @@
      "typ": "aufgabe"
     },
     {
-     "anw": "★★ Was spricht dagegen, und was habt ihr noch nicht geprüft?",
+     "anw": "Was spricht dagegen, und was habt ihr noch nicht geprüft?",
      "loesung": "zum Beispiel: Preis, Kopierer, Haltbarkeit",
-     "niveau": 0,
+     "niveau": 2,
      "z": 2,
      "lin": "",
      "typ": "aufgabe"

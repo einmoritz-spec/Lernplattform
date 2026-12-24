@@ -504,7 +504,7 @@
    "name": "Forscherblatt: Der Trick der Römer",
    "s": {
     "titel": "Der Trick der Römer",
-    "groesse": 13,
+    "groesse": 15,
     "lin": "3",
     "klasse": "3"
    },
@@ -583,7 +583,7 @@
    "name": "Übungsblatt: Römische Zahlen mit Sternen",
    "s": {
     "titel": "Römische Zahlen mit Sternen",
-    "groesse": 14,
+    "groesse": 15,
     "lin": "3",
     "klasse": "3"
    },
@@ -660,7 +660,7 @@
      "anw": "Auf manchen Uhren steht IIII. Wie müsste es nach der Regel heißen?",
      "loesung": "Nach der Regel heißt es IV. IIII ist auf Uhren aber üblich.",
      "niveau": 3,
-     "z": 2,
+     "z": 3,
      "lin": "",
      "typ": "aufgabe"
     },
@@ -668,7 +668,7 @@
      "anw": "Ein Kind schreibt für 99 die Zahl IC. Was ist falsch? Schreibe richtig.",
      "loesung": "I darf nur vor V und X stehen. Richtig ist XCIX.",
      "niveau": 3,
-     "z": 2,
+     "z": 3,
      "lin": "",
      "typ": "aufgabe"
     }

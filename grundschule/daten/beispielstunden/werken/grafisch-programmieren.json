@@ -541,7 +541,7 @@
    "name": "Planungsblatt: Mein Nachtlicht",
    "s": {
     "titel": "Mein Nachtlicht",
-    "groesse": 13,
+    "groesse": 14,
     "lin": "4",
     "klasse": "4"
    },
@@ -592,18 +592,20 @@
      "zl": 4,
      "sp": 2,
      "kopf": true,
-     "zh": 12,
+     "zh": 13,
      "align": "links",
      "breiten": "inhalt",
      "linien": "alle",
      "farbe": "grau",
-     "typ": "tabelle"
+     "typ": "tabelle",
+     "anw": "Ergänze in der Tabelle, welcher Teil das macht.",
+     "kh": 10
     },
     {
      "anw": "Warum prüft das Programm immer wieder? Erkläre.",
      "loesung": "Es wird später dunkel oder wieder hell. Deshalb muss das Programm neu messen.",
      "niveau": 2,
-     "z": 2,
+     "z": 3,
      "lin": "",
      "typ": "aufgabe"
     }

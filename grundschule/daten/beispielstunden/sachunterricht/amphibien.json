@@ -572,7 +572,7 @@
    "name": "Vom Laich zum Frosch (Blatt A)",
    "s": {
     "titel": "Vom Laich zum Frosch (A)",
-    "groesse": 13,
+    "groesse": 15,
     "lin": "3",
     "klasse": "3"
    },
@@ -626,12 +626,13 @@
      "zl": 7,
      "sp": 2,
      "kopf": true,
-     "zh": 9,
+     "zh": 11,
      "align": "links",
      "breiten": "inhalt",
      "linien": "alle",
      "farbe": "grau",
-     "typ": "tabelle"
+     "typ": "tabelle",
+     "kh": 9
     },
     {
      "titel": "Wortspeicher",
@@ -674,13 +675,14 @@
      "zl": 4,
      "sp": 3,
      "kopf": true,
-     "zh": 8,
+     "zh": 11,
      "align": "links",
      "breiten": "gleich",
      "linien": "alle",
      "farbe": "grau",
      "typ": "tabelle",
-     "kopfSp": true
+     "kopfSp": true,
+     "kh": 9
     }
    ]
   },
@@ -689,14 +691,14 @@
    "name": "Vom Laich zum Frosch (Blatt B)",
    "s": {
     "titel": "Vom Laich zum Frosch (B)",
-    "groesse": 13,
+    "groesse": 14,
     "lin": "3",
     "klasse": "3"
    },
    "bs": [
     {
      "titel": "So wird aus dem Laich ein Frosch",
-     "text": "Kaulquappen haben Kiemen und einen Schwanz. Sie leben im Wasser. Zuerst wachsen die Hinterbeine, dann die Vorderbeine. Der Jungfrosch atmet mit der Lunge und geht an Land.",
+     "text": "Kaulquappen haben Kiemen und einen Schwanz und leben im Wasser. Erst wachsen die Hinterbeine, dann die Vorderbeine. Der Jungfrosch atmet mit der Lunge und geht an Land.",
      "stil": "info",
      "align": "links",
      "typ": "kasten"
@@ -755,13 +757,14 @@
      "zl": 4,
      "sp": 3,
      "kopf": true,
-     "zh": 8,
+     "zh": 9,
      "align": "links",
      "breiten": "gleich",
      "linien": "alle",
      "farbe": "grau",
      "typ": "tabelle",
-     "kopfSp": true
+     "kopfSp": true,
+     "kh": 0
     },
     {
      "anw": "Warum braucht der Grasfrosch Wasser und Land? Begründe.",

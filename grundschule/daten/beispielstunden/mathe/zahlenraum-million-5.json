@@ -497,7 +497,7 @@
    "name": "Redaktionsbogen",
    "s": {
     "titel": "Redaktionsbogen",
-    "groesse": 13,
+    "groesse": 15,
     "klasse": "3",
     "lin": "3"
    },
@@ -523,7 +523,7 @@
      "anw": "„Rund 300“, auf Hunderter gerundet. Male den Bereich an. Kleinste und größte Zahl?",
      "loesung": "Kleinste Zahl 250, größte Zahl 349",
      "niveau": 2,
-     "z": 1,
+     "z": 2,
      "lin": "3",
      "typ": "aufgabe"
     },
@@ -540,7 +540,7 @@
      "anw": "Und „rund 300“, wenn auf Zehner gerundet wurde?",
      "loesung": "295 bis 304",
      "niveau": 3,
-     "z": 1,
+     "z": 2,
      "lin": "3",
      "typ": "aufgabe"
     },
@@ -548,9 +548,12 @@
      "anw": "Warum ist das ein Unterschied?",
      "loesung": "Beim Hunderter passen mehr Zahlen dazu.",
      "niveau": 3,
-     "z": 1,
+     "z": 3,
      "lin": "3",
      "typ": "aufgabe"
+    },
+    {
+     "typ": "umbruch"
     },
     {
      "text": "**Genau oder ungefähr?** Trage ein und schreibe einen Grund.",
@@ -600,7 +603,7 @@
      "zl": 7,
      "sp": 3,
      "kopf": true,
-     "zh": 7,
+     "zh": 30,
      "align": "links",
      "breiten": "gleich",
      "linien": "alle",
@@ -614,7 +617,7 @@
    "name": "Unsere Meldung",
    "s": {
     "titel": "Unsere Meldung",
-    "groesse": 14,
+    "groesse": 15,
     "klasse": "3",
     "lin": "3"
    },
@@ -672,7 +675,7 @@
      "zl": 6,
      "sp": 2,
      "kopf": true,
-     "zh": 9,
+     "zh": 11,
      "align": "links",
      "breiten": "gleich",
      "linien": "alle",

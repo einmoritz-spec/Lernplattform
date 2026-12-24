@@ -619,7 +619,7 @@
    "name": "Forscherblatt: Ich zerlege die 7",
    "s": {
     "titel": "Ich zerlege die 7",
-    "groesse": 16,
+    "groesse": 18,
     "klasse": "1",
     "lin": "1"
    },
@@ -694,8 +694,8 @@
      "anw": "Lege die 7 in drei Teile. Schreibe.",
      "loesung": "7 = 3 + 2 + 2\n7 = 4 + 2 + 1",
      "niveau": 3,
-     "z": 2,
-     "lin": "1",
+     "z": 4,
+     "lin": "k7",
      "typ": "aufgabe"
     }
    ]
@@ -705,7 +705,7 @@
    "name": "Zerlegungshäuser",
    "s": {
     "titel": "Zerlegungshäuser",
-    "groesse": 16,
+    "groesse": 18,
     "klasse": "1",
     "lin": "1"
    },
@@ -869,8 +869,8 @@
      "anw": "Wie viele Stockwerke? Schreibe die drei Zahlen.",
      "loesung": "6, 9, 11",
      "niveau": 1,
-     "z": 1,
-     "lin": "1",
+     "z": 3,
+     "lin": "k7",
      "typ": "aufgabe"
     },
     {

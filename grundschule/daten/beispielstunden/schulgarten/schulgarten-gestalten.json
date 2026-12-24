@@ -568,7 +568,7 @@
    "name": "Unser Gartenplan",
    "s": {
     "titel": "Unser Gartenplan",
-    "groesse": 13,
+    "groesse": 14,
     "lin": "4",
     "klasse": "4"
    },
@@ -626,7 +626,7 @@
    "name": "Plan prüfen",
    "s": {
     "titel": "Plan prüfen",
-    "groesse": 13,
+    "groesse": 14,
     "lin": "4",
     "klasse": "4"
    },

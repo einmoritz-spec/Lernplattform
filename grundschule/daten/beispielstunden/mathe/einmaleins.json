@@ -540,7 +540,7 @@
    "name": "Leicht hilft schwer",
    "s": {
     "titel": "Leicht hilft schwer",
-    "groesse": 15,
+    "groesse": 16,
     "lin": "2",
     "klasse": "2"
    },
@@ -582,7 +582,7 @@
      "senk": "oben"
     },
     {
-     "anw": "Warum legst du bei 6 Vierern eine Gruppe dazu, bei 9 Vierern aber eine weg?",
+     "anw": "Bei 6 Vierern legst du eine Gruppe dazu. Bei 9 Vierern nimmst du eine weg. Warum?",
      "loesung": "6 ist eine Gruppe mehr als 5. 9 ist eine Gruppe weniger als 10.",
      "niveau": 0,
      "z": 2,

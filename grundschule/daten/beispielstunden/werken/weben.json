@@ -528,7 +528,7 @@
    "s": {
     "titel": "Mein Webplan",
     "groesse": 14,
-    "lin": "4",
+    "lin": "3",
     "klasse": "3"
    },
    "bs": [
@@ -661,8 +661,8 @@
    "name": "Prüfkarte: Mein Gewebe",
    "s": {
     "titel": "Mein Gewebe",
-    "groesse": 14,
-    "lin": "4",
+    "groesse": 15,
+    "lin": "3",
     "klasse": "3"
    },
    "bs": [

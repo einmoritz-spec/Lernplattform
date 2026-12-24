@@ -576,7 +576,7 @@
    "name": "Leo im Radio",
    "s": {
     "titel": "Leo im Radio",
-    "groesse": 16,
+    "groesse": 18,
     "klasse": "1",
     "lin": "1"
    },
@@ -605,7 +605,7 @@
      "zl": 1,
      "sp": 1,
      "kopf": false,
-     "zh": 85,
+     "zh": 125,
      "align": "links",
      "breiten": "gleich",
      "linien": "alle",
@@ -619,7 +619,7 @@
    "name": "Leo im Radio ★",
    "s": {
     "titel": "Leo im Radio ★",
-    "groesse": 16,
+    "groesse": 18,
     "klasse": "1",
     "lin": "1"
    },
@@ -648,7 +648,7 @@
      "zl": 1,
      "sp": 1,
      "kopf": false,
-     "zh": 60,
+     "zh": 92,
      "align": "links",
      "breiten": "gleich",
      "linien": "alle",

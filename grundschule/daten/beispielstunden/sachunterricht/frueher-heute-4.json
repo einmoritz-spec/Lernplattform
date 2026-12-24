@@ -585,8 +585,8 @@
    "name": "Spurenbogen",
    "s": {
     "titel": "Spurenbogen: Dorthin, wo der Fotograf stand",
-    "groesse": 13,
-    "lin": "4",
+    "groesse": 15,
+    "lin": "3",
     "klasse": "3"
    },
    "bs": [
@@ -661,16 +661,16 @@
      "anw": "★ Wähle eine Veränderung. Ich sehe …  Ich vermute …",
      "loesung": "Beispiel: Ich sehe, dass dort heute ein Parkplatz ist. Ich vermute, dass man mehr Platz für Autos brauchte.",
      "niveau": 0,
-     "z": 7,
-     "lin": "4",
+     "z": 4,
+     "lin": "3",
      "typ": "aufgabe"
     },
     {
      "anw": "Meine Frage, die das Foto nicht beantwortet:",
      "loesung": "Beispiel: Wann wurde der Parkplatz gebaut?",
      "niveau": 0,
-     "z": 4,
-     "lin": "4",
+     "z": 3,
+     "lin": "3",
      "typ": "aufgabe"
     },
     {
@@ -678,15 +678,15 @@
      "loesung": "Beispiel: Eine ältere Nachbarin, die Ortschronik oder das Gemeindearchiv.",
      "niveau": 0,
      "z": 2,
-     "lin": "4",
+     "lin": "3",
      "typ": "aufgabe"
     },
     {
      "anw": "★★ Nenne einen zweiten Weg. Was kann er wissen, was der erste nicht weiß?",
      "loesung": "Beispiel: In der Chronik steht das Baujahr. Die Nachbarin weiß, wie es sich dort anfühlte.",
      "niveau": 0,
-     "z": 6,
-     "lin": "4",
+     "z": 3,
+     "lin": "3",
      "typ": "aufgabe"
     }
    ]

@@ -682,7 +682,7 @@
    "name": "Anruf wegen der Anzeige",
    "s": {
     "titel": "Anruf wegen der Anzeige",
-    "groesse": 13,
+    "groesse": 14,
     "lin": "3",
     "klasse": "3"
    },
@@ -732,10 +732,11 @@
      "breiten": "gleich",
      "linien": "alle",
      "farbe": "grau",
-     "typ": "tabelle"
+     "typ": "tabelle",
+     "kh": 10
     },
     {
-     "anw": "Unterstreiche in der Anzeige, was verdächtig ist. Schreibe das Warum dazu.",
+     "anw": "Unterstreiche in der Anzeige, was verdächtig ist. Schreibe dazu, warum.",
      "loesung": "6 Wochen: zu jung. Parkplatz: kein Besuch, keine Mutter. Überraschung: niemand hat geplant. Schnell: Druck.",
      "niveau": 0,
      "z": 3,
@@ -743,10 +744,13 @@
      "typ": "aufgabe"
     },
     {
+     "typ": "umbruch"
+    },
+    {
      "anw": "Schreibe die Anzeige so um, wie ein guter Anbieter sie schreiben würde.",
      "loesung": "Junge Hunde, über 8 Wochen alt. Besucht uns, lernt die Mutter kennen. Wir möchten euch kennenlernen.",
      "niveau": 3,
-     "z": 7,
+     "z": 5,
      "lin": "3",
      "typ": "aufgabe"
     },
@@ -754,7 +758,7 @@
      "anw": "Unsere fünf Prüffragen:",
      "loesung": "Mutter sehen? Wie alt? Vorher besuchen? Geimpft und gechippt? Was wollt ihr über uns wissen?",
      "niveau": 0,
-     "z": 10,
+     "z": 6,
      "lin": "3",
      "typ": "aufgabe"
     },

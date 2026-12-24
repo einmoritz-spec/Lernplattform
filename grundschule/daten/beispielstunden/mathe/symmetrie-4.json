@@ -531,7 +531,7 @@
    "name": "Bauanleitung",
    "s": {
     "titel": "Die Burg mit den acht Türmen",
-    "groesse": 13,
+    "groesse": 14,
     "kopf": {
      "name": true,
      "datum": false,
@@ -615,7 +615,7 @@
      "typ": "bild"
     },
     {
-     "anw": "Zeichne dann vier Spiegelachsen farbig ein. Prüfe mit dem Spiegel.",
+     "anw": "Zeichne dann mindestens vier Spiegelachsen farbig ein. Prüfe mit dem Spiegel.",
      "loesung": "Senkrecht, waagerecht und die zwei schrägen Linien durch die Mitte.",
      "niveau": 1,
      "z": 0,

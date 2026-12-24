@@ -590,7 +590,7 @@
     "titel": "Mein Tag",
     "klasse": "1",
     "lin": "1",
-    "groesse": 15
+    "groesse": 18
    },
    "bs": [
     {
@@ -598,7 +598,7 @@
      "n": 4,
      "genau": "stunde",
      "modus": "zeichnen",
-     "text": "digital",
+     "text": "wort",
      "sprech": "",
      "satz": false,
      "groesse": 38,
@@ -622,7 +622,8 @@
        3,
        0
       ]
-     ]
+     ],
+     "lang": true
     },
     {
      "anw": "Male, was du um diese Zeit machst.",
@@ -646,7 +647,7 @@
      "zl": 2,
      "sp": 2,
      "kopf": false,
-     "zh": 40,
+     "zh": 68,
      "align": "mitte",
      "breiten": "gleich",
      "linien": "alle",

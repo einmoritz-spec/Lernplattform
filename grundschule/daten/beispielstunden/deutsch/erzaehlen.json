@@ -592,7 +592,7 @@
    "name": "Erzählkarten: Figuren, Orte, Dinge",
    "s": {
     "titel": "Erzählkarten zum Ausschneiden",
-    "groesse": 15,
+    "groesse": 16,
     "kopf": {
      "name": false,
      "datum": false,
@@ -634,6 +634,14 @@
      "typ": "bild"
     },
     {
+     "anw": "Male in jedes Feld ein Bild.",
+     "loesung": "",
+     "niveau": 1,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
      "zellen": [
       [
        "Teil der Maus",
@@ -655,7 +663,7 @@
      "zl": 4,
      "sp": 2,
      "kopf": true,
-     "zh": 27,
+     "zh": 24,
      "align": "links",
      "breiten": "inhalt",
      "linien": "alle",
@@ -663,18 +671,10 @@
      "typ": "tabelle"
     },
     {
-     "anw": "Male in jedes Feld ein Bild.",
-     "loesung": "Ein Beispiel steht in der Tabelle.",
-     "niveau": 1,
-     "z": 0,
-     "lin": "",
-     "typ": "aufgabe"
-    },
-    {
      "anw": "Schreibe Stichwörter zu deinen Bildern.",
      "loesung": "Zum Beispiel: Fuchs, Haus. Plötzlich: Schlüssel weg. Ende: gefunden.",
      "niveau": 2,
-     "z": 1,
+     "z": 2,
      "lin": "",
      "typ": "aufgabe"
     },
@@ -693,7 +693,7 @@
    "name": "Zuhörerkarte",
    "s": {
     "titel": "Meine Zuhörerkarte",
-    "groesse": 15,
+    "groesse": 16,
     "lin": "2",
     "klasse": "2"
    },

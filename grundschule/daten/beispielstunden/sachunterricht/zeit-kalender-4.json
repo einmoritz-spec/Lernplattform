@@ -655,7 +655,7 @@
    "name": "Zeitstrahl: hell mit und ohne Sommerzeit",
    "s": {
     "titel": "Wann ist es hell?",
-    "groesse": 13,
+    "groesse": 14,
     "lin": "4",
     "klasse": "4"
    },
@@ -673,7 +673,7 @@
      "anw": "Was ändert sich durch die Sommerzeit? Was bleibt gleich?",
      "loesung": "Die Uhrzeiten verschieben sich um eine Stunde. Wie lange es hell ist, bleibt gleich.",
      "niveau": 0,
-     "z": 2,
+     "z": 3,
      "lin": "",
      "typ": "aufgabe"
     },
@@ -681,7 +681,7 @@
      "anw": "Ist es im Dezember mit Sommerzeit um 8 Uhr schon hell?",
      "loesung": "Nein. Die Sonne geht erst um 9 Uhr auf.",
      "niveau": 0,
-     "z": 1,
+     "z": 2,
      "lin": "",
      "typ": "aufgabe"
     }
@@ -692,7 +692,7 @@
    "name": "Meine Meinung zur Zeitumstellung",
    "s": {
     "titel": "Meine Meinung zur Zeitumstellung",
-    "groesse": 13,
+    "groesse": 14,
     "lin": "4",
     "klasse": "4"
    },

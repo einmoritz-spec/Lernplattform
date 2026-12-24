@@ -565,7 +565,7 @@
    "name": "Flechtkarte: So wird dein Zopf",
    "s": {
     "titel": "So flechtest du",
-    "groesse": 15,
+    "groesse": 16,
     "klasse": "2",
     "lin": "2"
    },
@@ -666,7 +666,7 @@
      "typ": "lueckentext"
     },
     {
-     "anw": "Flechtforscher: Wo liegen die Farben nach jedem Schritt? Trage ein.",
+     "anw": "Flechtforscher: Wo liegen die Farben? Male die Felder an.",
      "loesung": "Nach 6 Schritten liegen die Farben wieder wie am Anfang.",
      "niveau": 3,
      "z": 0,

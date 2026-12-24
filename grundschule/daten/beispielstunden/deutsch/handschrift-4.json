@@ -491,8 +491,8 @@
    },
    "bs": [
     {
-     "text": "1. Telefonnotiz (nur einmal hören)",
-     "stufe": "1",
+     "text": "Telefonnotiz (nur einmal hören)",
+     "stufe": "2",
      "align": "links",
      "typ": "ueberschrift"
     },
@@ -514,16 +514,17 @@
      "zl": 3,
      "sp": 2,
      "kopf": false,
-     "zh": 14,
+     "zh": 12,
      "align": "links",
      "breiten": "inhalt",
      "linien": "alle",
      "farbe": "grau",
-     "typ": "tabelle"
+     "typ": "tabelle",
+     "anw": "Schreibe beim Zuhören Stichwörter auf."
     },
     {
-     "text": "2. Probestreifen: klein, mittel, groß",
-     "stufe": "1",
+     "text": "Probestreifen: klein, mittel, groß",
+     "stufe": "2",
      "align": "links",
      "typ": "ueberschrift"
     },
@@ -545,16 +546,17 @@
      "zl": 3,
      "sp": 2,
      "kopf": false,
-     "zh": 11,
+     "zh": 13,
      "align": "links",
      "breiten": "inhalt",
      "linien": "alle",
      "farbe": "grau",
-     "typ": "tabelle"
+     "typ": "tabelle",
+     "anw": "Schreibe ein Probewort in drei Größen. Kreise die beste ein."
     },
     {
-     "text": "3. Nach dem Lesertest",
-     "stufe": "1",
+     "text": "Nach dem Lesertest",
+     "stufe": "2",
      "align": "links",
      "typ": "ueberschrift"
     },

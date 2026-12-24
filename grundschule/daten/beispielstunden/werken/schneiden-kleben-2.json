@@ -647,7 +647,7 @@
    "name": "Unser Klebe-Protokoll",
    "s": {
     "titel": "Unser Klebe-Protokoll",
-    "groesse": 13,
+    "groesse": 14,
     "lin": "3",
     "klasse": "3"
    },
@@ -660,10 +660,11 @@
      "typ": "text"
     },
     {
-     "text": "Vermute: Welchen Kleber nimmst du?",
-     "stufe": "3",
+     "text": "**Vermute: Welchen Kleber nimmst du?**",
      "align": "links",
-     "typ": "ueberschrift"
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
      "zellen": [
@@ -702,16 +703,11 @@
      "linien": "alle",
      "farbe": "grau",
      "typ": "tabelle",
-     "kopfSp": true
+     "kopfSp": true,
+     "kh": 8
     },
     {
-     "text": "Schnabelprobe: Kreise ein, wie gut der Kleber hält.",
-     "stufe": "3",
-     "align": "links",
-     "typ": "ueberschrift"
-    },
-    {
-     "text": "Wir prüfen Paar (einkreisen):   **A**  ·  **B**  ·  **C**  ·  **D**",
+     "text": "**Schnabelprobe** mit Paar  **A** · **B** · **C** · **D**  (einkreisen). Kreise ein, wie gut der Kleber hält.",
      "align": "links",
      "gr": "normal",
      "zeilenNr": false,
@@ -748,13 +744,14 @@
      "zl": 5,
      "sp": 3,
      "kopf": true,
-     "zh": 10,
+     "zh": 9,
      "align": "mitte",
      "breiten": "gleich",
      "linien": "alle",
      "farbe": "grau",
      "typ": "tabelle",
-     "kopfSp": true
+     "kopfSp": true,
+     "kh": 8
     },
     {
      "anw": "Euer Rat: Für … nehmen wir …, weil …",
@@ -765,7 +762,7 @@
      "typ": "aufgabe"
     },
     {
-     "anw": "Warum wird Papier wellig, wenn du viel flüssigen Kleber nimmst? Was rätst du?",
+     "anw": "Warum wird Papier von viel flüssigem Kleber wellig? Was rätst du?",
      "loesung": "Flüssiger Kleber bringt Feuchtigkeit ins Papier, darum wellt es sich. Sparsam auftragen oder den Klebestift nehmen.",
      "niveau": 2,
      "z": 2,

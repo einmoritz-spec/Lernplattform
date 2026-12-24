@@ -636,7 +636,7 @@
    "name": "Vom Samen zum Samen",
    "s": {
     "titel": "Vom Samen zum Samen",
-    "groesse": 15,
+    "groesse": 16,
     "lin": "2",
     "klasse": "2"
    },
@@ -654,7 +654,7 @@
      "typ": "kreislauf"
     },
     {
-     "anw": "Was kommt zuerst aus dem Samen? Schreibe das Wort.",
+     "anw": "Welcher Teil wächst zuerst aus der Bohne? Schreibe das Wort.",
      "loesung": "die Wurzel",
      "niveau": 1,
      "z": 1,
@@ -693,7 +693,7 @@
    "name": "Mein Bohnentagebuch",
    "s": {
     "titel": "Mein Bohnentagebuch",
-    "groesse": 15,
+    "groesse": 16,
     "lin": "2",
     "klasse": "2"
    },

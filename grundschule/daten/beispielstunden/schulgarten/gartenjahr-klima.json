@@ -546,7 +546,7 @@
    "name": "Unsere Garten-Jahresuhr",
    "s": {
     "titel": "Unsere Garten-Jahresuhr",
-    "groesse": 15,
+    "groesse": 16,
     "lin": "2",
     "klasse": "2"
    },
@@ -618,7 +618,7 @@
    "name": "Unser Gartentagebuch",
    "s": {
     "titel": "Unser Gartentagebuch",
-    "groesse": 15,
+    "groesse": 16,
     "lin": "2",
     "klasse": "2"
    },
@@ -671,12 +671,14 @@
      "zl": 7,
      "sp": 3,
      "kopf": true,
-     "zh": 26,
+     "zh": 29,
      "align": "mitte",
-     "breiten": "gleich",
+     "breiten": "eigen",
      "linien": "alle",
      "farbe": "gruen",
-     "typ": "tabelle"
+     "typ": "tabelle",
+     "kh": 14,
+     "spB": "32, 0, 55"
     }
    ]
   }

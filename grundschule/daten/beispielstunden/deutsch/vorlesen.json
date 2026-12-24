@@ -535,7 +535,7 @@
    "name": "Lesetheater: Der Apfel unter dem Baum",
    "s": {
     "titel": "Der Apfel unter dem Baum",
-    "groesse": 15,
+    "groesse": 16,
     "lin": "2",
     "klasse": "2"
    },
@@ -602,13 +602,13 @@
      "zl": 14,
      "sp": 2,
      "kopf": true,
-     "zh": 13,
+     "zh": 15,
      "align": "links",
      "breiten": "inhalt",
      "linien": "alle",
      "farbe": "grau",
      "typ": "tabelle",
-     "anw": "Übe deine Rolle. Markiere Pausen und Betonung."
+     "anw": "Übe deine Rolle. Mache | für Pausen. Unterstreiche wichtige Wörter."
     }
    ]
   },
@@ -617,7 +617,7 @@
    "name": "Übepass und Rückmeldung",
    "s": {
     "titel": "Mein Übepass",
-    "groesse": 15,
+    "groesse": 16,
     "lin": "2",
     "klasse": "2"
    },
@@ -648,23 +648,23 @@
      "zl": 5,
      "sp": 2,
      "kopf": true,
-     "zh": 10,
+     "zh": 13,
      "align": "links",
      "breiten": "inhalt",
      "linien": "alle",
      "farbe": "grau",
      "typ": "tabelle",
-     "anw": "Male den Haken in das Feld, wenn du fertig bist."
+     "anw": "Mache einen Haken, wenn du fertig bist."
     },
     {
      "zellen": [
       [
-       "Das hast du gemacht",
+       "Rückmeldung",
        "ja",
        "noch nicht"
       ],
       [
-       "Ich konnte alles gut verstehen.",
+       "Ich konnte dich gut verstehen.",
        "",
        ""
       ],
@@ -682,13 +682,13 @@
      "zl": 4,
      "sp": 3,
      "kopf": true,
-     "zh": 10,
+     "zh": 13,
      "align": "links",
      "breiten": "inhalt",
      "linien": "alle",
      "farbe": "grau",
      "typ": "tabelle",
-     "anw": "Rückmeldung: Mein Partnerkind kreuzt an."
+     "anw": "Dein Partnerkind kreuzt an."
     },
     {
      "anw": "Schreibe auf: Das war gut. Das übe ich noch.",

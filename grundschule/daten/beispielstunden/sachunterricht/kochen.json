@@ -627,7 +627,7 @@
    "name": "Richtig Hände waschen",
    "s": {
     "titel": "Startklar?",
-    "groesse": 14,
+    "groesse": 15,
     "lin": "3",
     "klasse": "3"
    },
@@ -731,7 +731,7 @@
    "name": "Rezept Knabbergemüse",
    "s": {
     "titel": "Unser Knabbergemüse",
-    "groesse": 14,
+    "groesse": 15,
     "klasse": "3",
     "lin": "3"
    },
@@ -752,7 +752,7 @@
    "name": "Rezept Schnittlauchquark",
    "s": {
     "titel": "Unser Schnittlauchquark",
-    "groesse": 14,
+    "groesse": 15,
     "klasse": "3",
     "lin": "3"
    },

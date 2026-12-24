@@ -492,7 +492,7 @@
    "name": "Welches Tier passt?",
    "s": {
     "titel": "Welches Tier passt?",
-    "groesse": 13,
+    "groesse": 14,
     "lin": "4",
     "klasse": "4"
    },
@@ -625,7 +625,7 @@
    "name": "Unsere Empfehlung",
    "s": {
     "titel": "Unsere Empfehlung",
-    "groesse": 13,
+    "groesse": 14,
     "lin": "4",
     "klasse": "4"
    },

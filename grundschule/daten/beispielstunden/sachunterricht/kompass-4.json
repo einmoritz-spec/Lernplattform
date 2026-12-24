@@ -595,7 +595,7 @@
    "name": "Schatzweg-Rolle",
    "s": {
     "titel": "Unsere Schatzweg-Rolle",
-    "groesse": 15,
+    "groesse": 16,
     "lin": "2",
     "klasse": "2"
    },
@@ -632,12 +632,13 @@
      "zl": 2,
      "sp": 4,
      "kopf": true,
-     "zh": 26,
+     "zh": 32,
      "align": "mitte",
      "breiten": "gleich",
      "linien": "alle",
      "farbe": "grau",
-     "typ": "tabelle"
+     "typ": "tabelle",
+     "kh": 9
     },
     {
      "anw": "Feld 1: Wo geht es los? Starte an …",
@@ -665,7 +666,7 @@
     },
     {
      "anw": "Feld 4: Die Schachtel ist bei …",
-     "loesung": "Beispiel: Die Schachtel ist bei dem dicken Stamm.",
+     "loesung": "Beispiel: Die Schachtel ist beim dicken Stamm.",
      "niveau": 0,
      "z": 1,
      "lin": "2",
@@ -682,7 +683,7 @@
      "typ": "ueberschrift"
     },
     {
-     "anw": "Feld 5:",
+     "anw": "Feld 5: Wie geht der Weg weiter?",
      "loesung": "Beispiel: Geh vorbei an der Bank.",
      "niveau": 3,
      "z": 1,
@@ -690,7 +691,7 @@
      "typ": "aufgabe"
     },
     {
-     "anw": "Feld 6:",
+     "anw": "Feld 6: Und dann?",
      "loesung": "Beispiel: Geh 3 Schritte zum Regenrohr.",
      "niveau": 3,
      "z": 1,

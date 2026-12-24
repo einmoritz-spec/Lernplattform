@@ -494,7 +494,7 @@
    "name": "Forscherblatt: unser Schrittzähler",
    "s": {
     "titel": "Unser Schrittzähler im Test",
-    "groesse": 13,
+    "groesse": 14,
     "lin": "3",
     "klasse": "3"
    },
@@ -546,12 +546,13 @@
      "zl": 4,
      "sp": 4,
      "kopf": true,
-     "zh": 10,
+     "zh": 11,
      "align": "links",
      "breiten": "gleich",
      "linien": "alle",
      "farbe": "grau",
-     "typ": "tabelle"
+     "typ": "tabelle",
+     "kh": 9
     },
     {
      "anw": "Wir ändern nur eine Sache. Welche und warum? (Wir ändern …, weil …)",
@@ -594,18 +595,19 @@
      "zl": 4,
      "sp": 3,
      "kopf": true,
-     "zh": 10,
+     "zh": 11,
      "align": "links",
      "breiten": "gleich",
      "linien": "alle",
      "farbe": "grau",
-     "typ": "tabelle"
+     "typ": "tabelle",
+     "kh": 9
     },
     {
-     "anw": "Stern: Was zählt das Gerät wirklich? Erkläre.",
-     "loesung": "Es zählt, wie oft es geschüttelt wird, nicht die Schritte.",
+     "anw": "Was zählt das Gerät wirklich?",
+     "loesung": "Es zählt jedes Schütteln, nicht die Schritte.",
      "niveau": 3,
-     "z": 2,
+     "z": 1,
      "lin": "",
      "typ": "aufgabe"
     }

@@ -576,7 +576,7 @@
    "name": "Nomen-Detektive",
    "s": {
     "titel": "Nomen-Detektive",
-    "groesse": 15,
+    "groesse": 16,
     "lin": "2",
     "klasse": "2"
    },
@@ -698,52 +698,48 @@
     },
     {
      "anw": "Schreibe die Mehrzahl auf.",
-     "modus": "mehrzahl",
-     "n": 6,
-     "items": [
+     "loesung": "",
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       "Einzahl",
+       "Mehrzahl",
+       "Einzahl",
+       "Mehrzahl"
+      ],
       [
        "der Apfel",
-       "die Äpfel",
-       0
+       "[die Äpfel]",
+       "das Haus",
+       "[die Häuser]"
       ],
       [
        "der Ball",
-       "die Bälle",
-       0
+       "[die Bälle]",
+       "das Nest",
+       "[die Nester]"
       ],
       [
        "die Feder",
-       "die Federn",
-       0
-      ],
-      [
-       "das Haus",
-       "die Häuser",
-       0
-      ],
-      [
-       "das Nest",
-       "die Nester",
-       0
-      ],
-      [
+       "[die Federn]",
        "der Baum",
-       "die Bäume",
-       0
+       "[die Bäume]"
       ]
      ],
-     "nf": 2,
-     "ns": 6,
-     "fzahl": "sg",
-     "fart": "b",
-     "gsgf": "",
-     "gsgs": "gsg:alle",
-     "fvorg": true,
-     "ffrage": true,
-     "wafarb": true,
-     "typ": "nomen",
-     "eigenAn": true,
-     "eigenMZ": "der Apfel, die Äpfel\nder Ball, die Bälle\ndie Feder, die Federn\ndas Haus, die Häuser\ndas Nest, die Nester\nder Baum, die Bäume"
+     "zl": 4,
+     "sp": 4,
+     "kopf": true,
+     "zh": 16,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     }
    ]
   },
@@ -752,7 +748,7 @@
    "name": "Nomen-Profis",
    "s": {
     "titel": "Nomen-Profis",
-    "groesse": 15,
+    "groesse": 16,
     "lin": "2",
     "klasse": "2"
    },

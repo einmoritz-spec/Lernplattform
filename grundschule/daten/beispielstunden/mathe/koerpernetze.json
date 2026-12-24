@@ -559,8 +559,8 @@
    "name": "Forscherblatt: Unsere Würfelnetze",
    "s": {
     "titel": "Unsere Würfelnetze",
-    "groesse": 13,
-    "lin": "k7",
+    "groesse": 15,
+    "lin": "3",
     "klasse": "3"
    },
    "bs": [
@@ -584,7 +584,7 @@
      "loesung": "Höchstens 11 (gedrehte zählen nur einmal).",
      "niveau": 0,
      "z": 1,
-     "lin": "",
+     "lin": "3",
      "typ": "aufgabe"
     },
     {
@@ -601,8 +601,8 @@
    "name": "Würfelnetz oder nicht?",
    "s": {
     "titel": "Würfelnetz oder nicht?",
-    "groesse": 13,
-    "lin": "k7",
+    "groesse": 15,
+    "lin": "3",
     "klasse": "3"
    },
    "bs": [

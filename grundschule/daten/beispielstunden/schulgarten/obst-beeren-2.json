@@ -606,7 +606,7 @@
    "name": "Baumschul-Katalog",
    "s": {
     "titel": "Baumschul-Katalog",
-    "groesse": 13,
+    "groesse": 14,
     "lin": "4",
     "klasse": "4"
    },
@@ -752,20 +752,13 @@
    "name": "Bestellzettel",
    "s": {
     "titel": "Unser Bestellzettel",
-    "groesse": 13,
+    "groesse": 14,
     "lin": "4",
     "klasse": "4"
    },
    "bs": [
     {
      "text": "**Auftrag Nummer:** ........   **Kundschaft:** ...............................................",
-     "align": "links",
-     "gr": "normal",
-     "zeilenNr": false,
-     "typ": "text"
-    },
-    {
-     "text": "**Unsere Empfehlung**",
      "align": "links",
      "gr": "normal",
      "zeilenNr": false,
@@ -794,7 +787,8 @@
      "breiten": "gleich",
      "linien": "alle",
      "farbe": "grau",
-     "typ": "tabelle"
+     "typ": "tabelle",
+     "anw": "Lest euren Auftrag und den Katalog. Tragt eure Empfehlung ein."
     },
     {
      "anw": "Wir empfehlen das, weil …",
@@ -851,7 +845,7 @@
    "name": "Auftragskarten",
    "s": {
     "titel": "Auftragskarten (zum Zerschneiden)",
-    "groesse": 13,
+    "groesse": 14,
     "lin": "4",
     "klasse": "4"
    },

@@ -575,7 +575,7 @@
    "name": "Pauls Entwurf",
    "s": {
     "titel": "Pauls Entwurf",
-    "groesse": 13,
+    "groesse": 14,
     "lin": "4",
     "klasse": "4"
    },
@@ -625,7 +625,7 @@
    "name": "Mein Plan und mein Entwurf",
    "s": {
     "titel": "Mein Plan und mein Entwurf",
-    "groesse": 13,
+    "groesse": 14,
     "lin": "4",
     "klasse": "4"
    },
@@ -640,8 +640,8 @@
     {
      "zellen": [
       [
-       "Mein Plan",
-       "Stichwörter"
+       "Plan",
+       "Meine Stichwörter: nur wenige Wörter, noch keine Sätze"
       ],
       [
        "**Wo?** und **Wann?**",
@@ -661,7 +661,7 @@
      "kopf": true,
      "zh": 15,
      "align": "links",
-     "breiten": "gleich",
+     "breiten": "inhalt",
      "linien": "alle",
      "farbe": "grau",
      "senk": "oben",
@@ -682,7 +682,7 @@
      "typ": "text"
     },
     {
-     "z": 11,
+     "z": 12,
      "lin": "4",
      "modus": "leer",
      "text": "",
@@ -695,7 +695,7 @@
    "name": "Unsere Schreibkonferenz",
    "s": {
     "titel": "Unsere Schreibkonferenz",
-    "groesse": 13,
+    "groesse": 14,
     "lin": "4",
     "klasse": "4"
    },

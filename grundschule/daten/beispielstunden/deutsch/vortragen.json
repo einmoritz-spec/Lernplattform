@@ -567,7 +567,7 @@
    "name": "Meine Stichwortkarten",
    "s": {
     "titel": "Meine Stichwortkarten",
-    "groesse": 14,
+    "groesse": 15,
     "lin": "3",
     "klasse": "3"
    },
@@ -578,6 +578,14 @@
      "stil": "tipp",
      "align": "links",
      "typ": "kasten"
+    },
+    {
+     "anw": "Schreibe Stichwörter auf jede Karte. Schneide die Karten aus.",
+     "loesung": "",
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
      "woerter": "Anfang: Mein Thema\nTeil 1: Das mache ich\nTeil 2: Das mag ich\nSchluss: Mein Tipp",
@@ -601,25 +609,57 @@
    "name": "So war dein Vortrag",
    "s": {
     "titel": "So war dein Vortrag",
-    "groesse": 13,
+    "groesse": 15,
     "lin": "3",
     "klasse": "3"
    },
    "bs": [
     {
-     "thema": "eigen",
-     "form": "check",
-     "punkte": false,
-     "name": false,
-     "spalten": 12,
-     "typ": "bewertung",
-     "text": "Blick | Du hast die Zuhörer angeschaut.\nStimme | Du hast laut und deutlich gesprochen.\nSätze | Du hast in ganzen Sätzen gesprochen.\nAufbau | Es gab einen Anfang und einen Schluss."
+     "text": "Höre zu und kreuze an, was geklappt hat.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
+     "zellen": [
+      [
+       "Darauf achte ich",
+       "ja"
+      ],
+      [
+       "Blick: Du hast die Zuhörer angeschaut.",
+       ""
+      ],
+      [
+       "Stimme: Du hast laut und deutlich gesprochen.",
+       ""
+      ],
+      [
+       "Sätze: Du hast in ganzen Sätzen gesprochen.",
+       ""
+      ],
+      [
+       "Aufbau: Es gab einen Anfang und einen Schluss.",
+       ""
+      ]
+     ],
+     "zl": 5,
+     "sp": 2,
+     "kopf": true,
+     "zh": 9,
+     "align": "links",
+     "breiten": "inhalt",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "anw": ""
     },
     {
      "anw": "Schreibe eine Frage auf, die du danach stellst.",
      "loesung": "Zum Beispiel: Wie oft machst du das?",
      "niveau": 1,
-     "z": 2,
+     "z": 1,
      "lin": "",
      "typ": "aufgabe"
     },
@@ -643,7 +683,7 @@
      "anw": "Wenn du dein Blatt zurückhast: Das mache ich beim nächsten Vortrag:",
      "loesung": "Zum Beispiel: Ich schaue nach jeder Karte hoch.",
      "niveau": 0,
-     "z": 3,
+     "z": 2,
      "lin": "",
      "typ": "aufgabe"
     }

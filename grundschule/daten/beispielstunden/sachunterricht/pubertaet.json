@@ -531,12 +531,8 @@
      "anw": "Bei wem passiert das? Kreuze an.",
      "vorlage": "eigen",
      "modus": "tabelle",
-     "n": 10,
+     "n": 8,
      "items": [
-      [
-       "Man wächst.",
-       2
-      ],
       [
        "Die Brust wächst.",
        0
@@ -566,10 +562,6 @@
        1
       ],
       [
-       "Hüfte und Po werden runder.",
-       0
-      ],
-      [
        "Der Schweiß riecht.",
        2
       ]
@@ -583,7 +575,7 @@
      "anw": "Tom ist 11 und merkt noch nichts. Lina ist 10 und wächst schon schnell. Ist das normal? Erkläre.",
      "loesung": "Ja. Die Pubertät beginnt bei jedem Kind zu einer anderen Zeit, bei manchen früher und bei anderen später.",
      "niveau": 2,
-     "z": 2,
+     "z": 3,
      "lin": "",
      "typ": "aufgabe"
     },
@@ -591,7 +583,7 @@
      "anw": "Jemand fühlt sich unsicher und fragt sich: Ist bei mir alles normal? Was kann helfen?",
      "loesung": "Mit einer vertrauten Person sprechen, eine Frage in die Box werfen oder die Nummer gegen Kummer anrufen.",
      "niveau": 3,
-     "z": 2,
+     "z": 3,
      "lin": "",
      "typ": "aufgabe"
     }
@@ -602,7 +594,7 @@
    "name": "Meine Frage",
    "s": {
     "titel": "Meine Frage für die Box",
-    "groesse": 13,
+    "groesse": 14,
     "lin": "4",
     "kopf": {
      "name": false,

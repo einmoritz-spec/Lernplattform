@@ -508,14 +508,14 @@
    "name": "Meine Hörkarte",
    "s": {
     "titel": "Meine Hörkarte",
-    "groesse": 15,
+    "groesse": 18,
     "lin": "1",
     "klasse": "1"
    },
    "bs": [
     {
      "anw": "Male, **wo** du etwas hörst.",
-     "loesung": "Jede Karte ist anders.",
+     "loesung": "",
      "niveau": 0,
      "z": 0,
      "lin": "",
@@ -535,7 +535,7 @@
     },
     {
      "anw": "Diese Bilder helfen. Kreise ein, was du gehört hast.",
-     "loesung": "Je nach Ort.",
+     "loesung": "",
      "niveau": 1,
      "z": 0,
      "lin": "",
@@ -555,7 +555,7 @@
     },
     {
      "anw": "Was kam zuerst, dann, zuletzt? Male.",
-     "loesung": "Eigene Folge.",
+     "loesung": "Jede Karte ist anders.",
      "niveau": 3,
      "z": 0,
      "lin": "",

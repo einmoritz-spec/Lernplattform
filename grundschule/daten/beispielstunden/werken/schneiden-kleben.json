@@ -493,7 +493,7 @@
    "name": "Meine Schneidestraßen",
    "s": {
     "titel": "Meine Schneidestraßen",
-    "groesse": 16,
+    "groesse": 18,
     "klasse": "1",
     "lin": "1"
    },
@@ -521,7 +521,7 @@
    "name": "Schlange für die rechte Hand",
    "s": {
     "titel": "Meine Schlange (rechte Hand)",
-    "groesse": 15,
+    "groesse": 18,
     "klasse": "1",
     "lin": "1"
    },
@@ -568,7 +568,7 @@
    "name": "Schlange für die linke Hand",
    "s": {
     "titel": "Meine Schlange (linke Hand)",
-    "groesse": 15,
+    "groesse": 18,
     "klasse": "1",
     "lin": "1"
    },

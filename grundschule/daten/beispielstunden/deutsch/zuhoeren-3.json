@@ -490,13 +490,13 @@
    "name": "Zimmerplan mit Kärtchen",
    "s": {
     "titel": "Mein Zimmer",
-    "groesse": 15,
+    "groesse": 16,
     "lin": "2",
     "klasse": "2"
    },
    "bs": [
     {
-     "anw": "Höre genau. Lege die Bilder an ihren Platz.",
+     "anw": "Schneide unten die Bilder aus. Höre genau und lege jedes an seinen Platz.",
      "loesung": "Die Lösung ist das Zimmer des Partnerkinds.",
      "niveau": 0,
      "z": 0,
@@ -518,7 +518,7 @@
      "breite": 100,
      "align": "mitte",
      "rahmen": false,
-     "unter": "Hier abschneiden: Katze, Ball, Buch, Schuh, Teddy, Tasse",
+     "unter": "",
      "typ": "bild"
     }
    ]

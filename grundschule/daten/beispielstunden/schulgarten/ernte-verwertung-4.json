@@ -601,8 +601,8 @@
    "name": "Unser Winterlager",
    "s": {
     "titel": "Unser Winterlager",
-    "groesse": 13,
-    "lin": "4",
+    "groesse": 15,
+    "lin": "3",
     "klasse": "3"
    },
    "bs": [
@@ -610,7 +610,7 @@
      "anw": "Vermutung: Was ist den drei Funden passiert?",
      "loesung": "Beispiel: Kartoffel zu hell, Möhre zu warm und trocken, Zwiebel feucht oder verletzt.",
      "niveau": 0,
-     "z": 1,
+     "z": 2,
      "lin": "",
      "typ": "aufgabe"
     },
@@ -625,23 +625,34 @@
        "",
        "",
        ""
+      ],
+      [
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       ""
       ]
      ],
-     "zl": 2,
+     "zl": 4,
      "sp": 3,
      "kopf": true,
-     "zh": 14,
+     "zh": 18,
      "align": "links",
      "breiten": "gleich",
      "linien": "alle",
      "farbe": "grau",
-     "typ": "tabelle"
+     "typ": "tabelle",
+     "kh": 10
     },
     {
      "anw": "Lagerprobe: Welcher Becher wird wohl am schlechtesten aussehen? A heil, B angeschnitten, C gewaschen. Ich vermute … , weil …",
      "loesung": "Beispiel: Ich vermute B, weil die verletzte Stelle leicht fault. Ob es so kommt, zeigt die Kontrolle.",
      "niveau": 0,
-     "z": 2,
+     "z": 3,
      "lin": "",
      "typ": "aufgabe"
     },
@@ -671,12 +682,16 @@
      "zl": 4,
      "sp": 3,
      "kopf": true,
-     "zh": 9,
+     "zh": 16,
      "align": "links",
      "breiten": "gleich",
      "linien": "alle",
      "farbe": "grau",
-     "typ": "tabelle"
+     "typ": "tabelle",
+     "kh": 10
+    },
+    {
+     "typ": "umbruch"
     },
     {
      "zellen": [
@@ -694,23 +709,34 @@
        "",
        "",
        ""
+      ],
+      [
+       "",
+       "",
+       ""
+      ],
+      [
+       "",
+       "",
+       ""
       ]
      ],
-     "zl": 3,
+     "zl": 5,
      "sp": 3,
      "kopf": true,
-     "zh": 8,
+     "zh": 16,
      "align": "links",
      "breiten": "gleich",
      "linien": "alle",
      "farbe": "grau",
-     "typ": "tabelle"
+     "typ": "tabelle",
+     "kh": 10
     },
     {
      "anw": "Ins Lager kommt nur, was heil und ungewaschen ist, weil …",
      "loesung": "… kleine Verletzungen leicht faulen und ein faules Stück die anderen anstecken kann.",
      "niveau": 2,
-     "z": 1,
+     "z": 3,
      "lin": "",
      "typ": "aufgabe"
     },
@@ -718,7 +744,7 @@
      "anw": "Für Messprofis: Welcher Ort (A, B oder C) ist am besten für euer Gemüse? Nenne die Temperatur und ob es dunkel ist.",
      "loesung": "Beispiel: Ort B, weil es dort am kühlsten, aber frostfrei ist und kein Licht hineinfällt.",
      "niveau": 3,
-     "z": 1,
+     "z": 4,
      "lin": "",
      "typ": "aufgabe"
     }

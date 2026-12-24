@@ -571,7 +571,7 @@
    "name": "Prüfbogen Verpflegungsausschuss",
    "s": {
     "titel": "Prüfbogen: Welches Gericht wünschen wir uns?",
-    "groesse": 13,
+    "groesse": 14,
     "lin": "4",
     "klasse": "4"
    },
@@ -628,7 +628,7 @@
      "typ": "tabelle"
     },
     {
-     "anw": "Zielkonflikt: Ein Gericht ist zwar gut bei einer Frage, aber schlecht bei einer anderen. Schreibe den Satz.",
+     "anw": "Zielkonflikt: Wo ist ein Gericht bei einer Frage gut, aber bei einer anderen schlecht? Schreibe einen Satz mit „zwar … aber“.",
      "loesung": "Beispiel: Der Milchreis schmeckt zwar vielen, aber die Erdbeeren passen nicht in den Januar.",
      "niveau": 2,
      "z": 2,
@@ -654,7 +654,7 @@
      "typ": "ueberschrift"
     },
     {
-     "anw": "Unser Wunsch: Wir wünschen uns … Gründe: erstens …, zweitens …, drittens …",
+     "anw": "Schreibt euren Wunsch auf: Wir wünschen uns … Gründe: erstens …, zweitens …, drittens …",
      "loesung": "Beispiel: Wir wünschen uns Linsenbolognese. Erstens ist sie pflanzlich, zweitens passt sie in den Januar, drittens macht sie satt.",
      "niveau": 1,
      "z": 7,
@@ -662,7 +662,7 @@
      "typ": "aufgabe"
     },
     {
-     "anw": "Meine Gegenstimme (nur wenn du anders gestimmt hast):",
+     "anw": "Hast du anders gestimmt? Dann schreibe deine Gegenstimme auf.",
      "loesung": "Beispiel: Ich hätte lieber die Suppe, weil darin mehr Gemüse ist.",
      "niveau": 0,
      "z": 4,
@@ -670,7 +670,7 @@
      "typ": "aufgabe"
     },
     {
-     "anw": "Unsere Fragen an die Küche:",
+     "anw": "Schreibt eure Fragen an die Küche auf.",
      "loesung": "Beispiel: Wie oft gibt es Linsen? Was bleibt am häufigsten übrig?",
      "niveau": 0,
      "z": 4,

@@ -542,7 +542,7 @@
    "name": "Fragebogen für unseren Gast",
    "s": {
     "titel": "Wir fragen nach: Wie war es früher bei uns?",
-    "groesse": 13,
+    "groesse": 14,
     "lin": "4",
     "klasse": "4"
    },
@@ -599,21 +599,38 @@
      "zl": 4,
      "sp": 2,
      "kopf": true,
-     "zh": 13,
+     "zh": 11,
      "align": "links",
      "breiten": "inhalt",
      "linien": "alle",
      "farbe": "grau",
      "typ": "tabelle",
-     "kopfSp": true
+     "kopfSp": true,
+     "kh": 8
     },
     {
      "anw": "Male, was der Gast erzählt hat. Schreibe ein Wort dazu.",
-     "loesung": "Beispiel: ein kleiner Laden mit Theke, darunter „Bäcker“",
+     "loesung": "",
      "niveau": 1,
-     "z": 2,
-     "lin": "0",
+     "z": 0,
+     "lin": "",
      "typ": "aufgabe"
+    },
+    {
+     "zellen": [
+      [
+       ""
+      ]
+     ],
+     "zl": 1,
+     "sp": 1,
+     "kopf": false,
+     "zh": 30,
+     "align": "mitte",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
      "anw": "Vergleiche eine Aussage mit Bild, Plan oder Chronik. Passt es, passt es nicht, oder sieht man es nicht?",

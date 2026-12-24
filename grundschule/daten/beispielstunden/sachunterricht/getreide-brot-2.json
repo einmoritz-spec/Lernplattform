@@ -689,13 +689,13 @@
    "name": "Korn und Flocke",
    "s": {
     "titel": "Korn und Flocke",
-    "groesse": 16,
+    "groesse": 18,
     "lin": "1",
     "klasse": "1"
    },
    "bs": [
     {
-     "anw": "Klebe auf.",
+     "anw": "Klebe Korn und Flocke auf.",
      "loesung": "",
      "niveau": 0,
      "z": 0,
@@ -703,25 +703,15 @@
      "typ": "aufgabe"
     },
     {
-     "zellen": [
-      [
-       "Korn",
-       "Flocke"
-      ],
-      [
-       "",
-       ""
-      ]
-     ],
-     "zl": 2,
-     "sp": 2,
-     "kopf": true,
-     "zh": 42,
-     "align": "mitte",
-     "breiten": "gleich",
-     "linien": "alle",
-     "farbe": "grau",
-     "typ": "tabelle"
+     "anw": "",
+     "n": 2,
+     "h": 58,
+     "rahmen": "voll",
+     "grund": "",
+     "titel": "Korn\nFlocke",
+     "z": 0,
+     "lin": "",
+     "typ": "zeichnen"
     },
     {
      "anw": "Male dein Müsli.",
@@ -732,20 +722,15 @@
      "typ": "aufgabe"
     },
     {
-     "zellen": [
-      [
-       ""
-      ]
-     ],
-     "zl": 1,
-     "sp": 1,
-     "kopf": false,
-     "zh": 95,
-     "align": "mitte",
-     "breiten": "gleich",
-     "linien": "alle",
-     "farbe": "grau",
-     "typ": "tabelle"
+     "anw": "",
+     "n": 1,
+     "h": 115,
+     "rahmen": "voll",
+     "grund": "",
+     "titel": "",
+     "z": 0,
+     "lin": "",
+     "typ": "zeichnen"
     }
    ]
   }

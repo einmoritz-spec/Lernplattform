@@ -618,7 +618,7 @@
     "titel": "Unser Packplan fürs Zeltlager",
     "klasse": "4",
     "lin": "4",
-    "groesse": 13
+    "groesse": 14
    },
    "bs": [
     {
@@ -673,13 +673,15 @@
      "zl": 5,
      "sp": 4,
      "kopf": true,
-     "zh": 10,
+     "zh": 14,
      "align": "links",
-     "breiten": "inhalt",
+     "breiten": "eigen",
      "linien": "alle",
      "farbe": "grau",
      "typ": "tabelle",
-     "kopfSp": true
+     "kopfSp": true,
+     "kh": 12,
+     "spB": "34, 30, 34, 0"
     },
     {
      "anw": "Plant die Milch für 6 Kinder. Jedes Kind bekommt jeden Morgen 200 ml. Die Kühltasche hält nur am Freitag kalt.",
@@ -719,27 +721,31 @@
      "zl": 4,
      "sp": 4,
      "kopf": true,
-     "zh": 13,
+     "zh": 17,
      "align": "links",
      "breiten": "inhalt",
      "linien": "alle",
      "farbe": "grau",
      "typ": "tabelle",
-     "kopfSp": true
+     "kopfSp": true,
+     "kh": 12
+    },
+    {
+     "typ": "umbruch"
     },
     {
      "anw": "Wie viele Milliliter Milch braucht ihr für alle drei Frühstücke? Wie viele Päckchen mit 200 ml wären das?",
      "loesung": "6 · 200 ml = 1200 ml an einem Morgen. 3 · 1200 ml = 3600 ml. 3600 ml : 200 ml = 18 Päckchen.",
      "niveau": 2,
-     "z": 2,
-     "lin": "4",
+     "z": 6,
+     "lin": "k5",
      "typ": "aufgabe"
     },
     {
      "anw": "Erkläre den Unterschied zwischen pasteurisierter und ultrahocherhitzter Milch. Warum darf nur eine davon ungekühlt ins Zelt?",
      "loesung": "Pasteurisierte Milch wird nur kurz auf 72 bis 75 °C erhitzt, ultrahocherhitzte auf mindestens 135 bis 150 °C. Das tötet Keime ab. Nur die verschlossene H-Milch hält ungekühlt.",
      "niveau": 3,
-     "z": 3,
+     "z": 5,
      "lin": "4",
      "typ": "aufgabe"
     },

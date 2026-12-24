@@ -619,7 +619,7 @@
    "name": "Spielfeld und Rätselkarte",
    "s": {
     "titel": "Kein Platz mehr!",
-    "groesse": 14,
+    "groesse": 15,
     "lin": "3",
     "klasse": "3"
    },
@@ -715,7 +715,8 @@
      "breiten": "gleich",
      "linien": "alle",
      "farbe": "grau",
-     "typ": "tabelle"
+     "typ": "tabelle",
+     "anw": "Auf Karton: Zeichne sechs Fünferlinge und schneide sie aus. Auf Papier: Das ist euer Spielfeld."
     },
     {
      "typ": "umbruch"

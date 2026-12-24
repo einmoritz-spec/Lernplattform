@@ -618,7 +618,7 @@
    "name": "Forscherblatt: Auffüllen",
    "s": {
     "titel": "Wie viele fehlen noch?",
-    "groesse": 13,
+    "groesse": 15,
     "lin": "3",
     "klasse": "3"
    },
@@ -645,8 +645,8 @@
      "anw": "Schreibe deine Sprünge auf. Wie viel hast du insgesamt ergänzt?",
      "loesung": "283 + 3 = 286, 286 + 40 = 326, 326 + 200 = 526. Insgesamt 3 + 40 + 200 = 243.",
      "niveau": 0,
-     "z": 3,
-     "lin": "",
+     "z": 4,
+     "lin": "k5",
      "typ": "aufgabe"
     },
     {
@@ -693,7 +693,7 @@
    "name": "Übungsblatt: Auffüllen mit Sternen",
    "s": {
     "titel": "Auffüllen mit Sternen",
-    "groesse": 13,
+    "groesse": 15,
     "lin": "3",
     "klasse": "3"
    },

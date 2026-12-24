@@ -536,7 +536,7 @@
    "name": "Meine Filztasche planen",
    "s": {
     "titel": "Meine Tasche ohne Naht",
-    "groesse": 13,
+    "groesse": 14,
     "lin": "4",
     "klasse": "4"
    },
@@ -650,8 +650,8 @@
      "anw": "Mit Klappe: Länge der Tasche plus 6 cm, dann rechnen wie oben.",
      "loesung": "Beispiel: 15 + 6 = 21 cm. 21 : 3 = 7, 7 mal 4 = 28 cm.",
      "niveau": 3,
-     "z": 1,
-     "lin": "",
+     "z": 2,
+     "lin": "k5",
      "typ": "aufgabe"
     },
     {
@@ -661,7 +661,7 @@
      "anw": "Skizziere deine Schablone und schreibe beide Maße an die Seiten.",
      "loesung": "",
      "niveau": 0,
-     "z": 20,
+     "z": 27,
      "lin": "k5",
      "typ": "aufgabe"
     },

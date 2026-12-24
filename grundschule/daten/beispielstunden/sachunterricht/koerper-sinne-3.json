@@ -598,8 +598,8 @@
    "name": "Forscherheft Punktschrift",
    "s": {
     "titel": "Lesen mit den Fingerspitzen",
-    "groesse": 13,
-    "lin": "4",
+    "groesse": 15,
+    "lin": "3",
     "klasse": "3"
    },
    "bs": [
@@ -633,7 +633,8 @@
      "align": "mitte",
      "rahmen": false,
      "unter": "",
-     "typ": "bild"
+     "typ": "bild",
+     "loesung": "Lösung: BUS"
     },
     {
      "text": "**Name:** Schreibe deinen Vornamen: Male die Punkte aus und schreibe den Buchstaben darunter.",
@@ -682,12 +683,13 @@
      "zl": 3,
      "sp": 3,
      "kopf": true,
-     "zh": 10,
+     "zh": 12,
      "align": "links",
      "breiten": "gleich",
      "linien": "alle",
      "farbe": "grau",
-     "typ": "tabelle"
+     "typ": "tabelle",
+     "kh": 9
     },
     {
      "anw": "Warum braucht echte Blindenschrift viel Übung?",
@@ -725,12 +727,13 @@
      "zl": 3,
      "sp": 3,
      "kopf": true,
-     "zh": 16,
+     "zh": 22,
      "align": "links",
      "breiten": "gleich",
      "linien": "alle",
      "farbe": "grau",
-     "typ": "tabelle"
+     "typ": "tabelle",
+     "kh": 9
     },
     {
      "anw": "Für Profis: Wem hilft euer Vorschlag nicht? Begründe.",

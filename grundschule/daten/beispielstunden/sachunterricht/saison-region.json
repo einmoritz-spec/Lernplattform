@@ -425,13 +425,13 @@
    "name": "Obstkalender",
    "s": {
     "titel": "Wann gibt es Obst von hier?",
-    "groesse": 13,
+    "groesse": 14,
     "lin": "4",
     "klasse": "4"
    },
    "bs": [
     {
-     "text": "Großer Punkt: viel Obst von hier. Kleiner Punkt: wenig Obst von hier.",
+     "text": "Großer Punkt: großes Angebot an Obst von hier. Kleiner Punkt: kleines.",
      "align": "links",
      "gr": "normal",
      "zeilenNr": false,
@@ -493,7 +493,7 @@
    "name": "Unser Obstsalat",
    "s": {
     "titel": "Unser Obstsalat",
-    "groesse": 13,
+    "groesse": 14,
     "lin": "4",
     "klasse": "4"
    },

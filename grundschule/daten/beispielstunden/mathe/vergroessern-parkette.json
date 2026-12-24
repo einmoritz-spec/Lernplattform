@@ -490,7 +490,7 @@
    "name": "Doppelt so lange Seiten",
    "s": {
     "titel": "Doppelt so lange Seiten",
-    "groesse": 13,
+    "groesse": 14,
     "lin": "k5",
     "klasse": "4"
    },
@@ -595,8 +595,8 @@
      "anw": "Vergleiche die beiden Zeilen. Schreibe einen Satz.",
      "loesung": "Jede Seite ist doppelt so lang.",
      "niveau": 2,
-     "z": 2,
-     "lin": "",
+     "z": 3,
+     "lin": "4",
      "typ": "aufgabe"
     }
    ]
@@ -606,7 +606,7 @@
    "name": "Wie viele Winkel passen hinein?",
    "s": {
     "titel": "Wie viele Winkel passen hinein?",
-    "groesse": 13,
+    "groesse": 14,
     "lin": "k5",
     "klasse": "4"
    },
@@ -632,8 +632,8 @@
      "anw": "Wie viele kleine Winkel passen hinein? Schreibe: Die Fläche ist … mal so groß, weil …",
      "loesung": "4 kleine Winkel passen hinein. Die Fläche ist viermal so groß, weil aus jedem Kästchen vier Kästchen werden.",
      "niveau": 2,
-     "z": 2,
-     "lin": "",
+     "z": 3,
+     "lin": "4",
      "typ": "aufgabe"
     },
     {
@@ -651,7 +651,7 @@
    "name": "Weiterforschen",
    "s": {
     "titel": "Weiterforschen",
-    "groesse": 13,
+    "groesse": 14,
     "lin": "k5",
     "klasse": "4"
    },

@@ -537,8 +537,8 @@
    "name": "Befundzettel",
    "s": {
     "titel": "Befundzettel aus der Wörterklinik",
-    "groesse": 13,
-    "lin": "4",
+    "groesse": 15,
+    "lin": "3",
     "klasse": "3"
    },
    "bs": [
@@ -614,8 +614,8 @@
    "name": "Oberarzt-Fälle",
    "s": {
     "titel": "Oberarzt-Fälle",
-    "groesse": 13,
-    "lin": "4",
+    "groesse": 15,
+    "lin": "3",
     "klasse": "3"
    },
    "bs": [

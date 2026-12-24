@@ -643,7 +643,7 @@
    "name": "Die Wiese in Sonnenfeld: drei Pläne",
    "s": {
     "titel": "Die Wiese in Sonnenfeld",
-    "groesse": 13,
+    "groesse": 14,
     "lin": "4",
     "klasse": "4"
    },
@@ -713,7 +713,9 @@
      "breiten": "gleich",
      "linien": "alle",
      "farbe": "grau",
-     "typ": "tabelle"
+     "typ": "tabelle",
+     "anw": "Schreibt zu jedem Plan etwas Gutes und ein Problem auf.",
+     "kh": 9
     },
     {
      "anw": "Was wollt ihr noch wissen?",
@@ -730,7 +732,7 @@
    "name": "Unsere Entscheidung",
    "s": {
     "titel": "Unsere Entscheidung",
-    "groesse": 13,
+    "groesse": 14,
     "lin": "4",
     "klasse": "4"
    },

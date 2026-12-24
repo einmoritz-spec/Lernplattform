@@ -693,7 +693,7 @@
    "name": "Mein Zauberwasser",
    "s": {
     "titel": "Mein Zauberwasser",
-    "groesse": 16,
+    "groesse": 18,
     "lin": "1",
     "klasse": "1"
    },
@@ -747,7 +747,7 @@
    "name": "Zwei Kannen im Vergleich",
    "s": {
     "titel": "Zwei Kannen ★",
-    "groesse": 15,
+    "groesse": 18,
     "lin": "1",
     "klasse": "1"
    },
@@ -780,7 +780,7 @@
     {
      "src": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 660 230'%3E%3Cpath fill='none' stroke='%23000' stroke-width='3' d='M30 50 H220 L220 190 Q220 220 190 220 H60 Q30 220 30 190 Z'/%3E%3Cpath fill='none' stroke='%23000' stroke-width='3' d='M220 90 C290 90 290 130 220 150'/%3E%3Cpath fill='none' stroke='%23000' stroke-width='3' d='M370 50 H560 L560 190 Q560 220 530 220 H400 Q370 220 370 190 Z'/%3E%3Cpath fill='none' stroke='%23000' stroke-width='3' d='M560 90 C630 90 630 130 560 150'/%3E%3Ctext x='125' y='35' font-family='sans-serif' font-size='30' text-anchor='middle' font-weight='bold' fill='%23000'%3EKanne A%3C/text%3E%3Ctext x='465' y='35' font-family='sans-serif' font-size='30' text-anchor='middle' font-weight='bold' fill='%23000'%3EKanne B%3C/text%3E%3C/svg%3E",
      "ratio": 0.348,
-     "breite": 100,
+     "breite": 82,
      "align": "mitte",
      "rahmen": false,
      "unter": "",
@@ -795,12 +795,10 @@
      "typ": "aufgabe"
     },
     {
-     "anw": "Mir schmeckt Kanne … besser, weil …",
-     "loesung": "Zum Beispiel: Mir schmeckt Kanne A besser, weil sie frischer riecht.",
-     "niveau": 0,
-     "z": 2,
-     "lin": "1",
-     "typ": "aufgabe"
+     "anw": "Kreuze an. Sag, warum.",
+     "text": "Welche Kanne schmeckt dir besser?\n- Kanne A\n- Kanne B",
+     "nebeneinander": true,
+     "typ": "auswahl"
     }
    ]
   }
