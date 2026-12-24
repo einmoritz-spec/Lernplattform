@@ -177,7 +177,9 @@ def quelle(m):
         tip = f"{name}\nöffnet die Webseite ({dom})" if dom else name
         return f'<a class="quelle web" href="#" data-buch="{art}|{erste}" data-tip="{html.escape(tip)}">{LINK_SVG}</a>'
     pdf = w.get("pdf", "")
-    if pdf.startswith("http"):
+    if w.get("kopie"):   # mit Code im Leser auf der Seite, sonst als Online-PDF
+        ziel = f"öffnet das PDF auf S. {erste}"
+    elif pdf.startswith("http"):
         ziel = "öffnet das Online-PDF"
     elif pdf or w.get("drive"):
         ziel = f"öffnet das PDF auf S. {erste}"

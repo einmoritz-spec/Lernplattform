@@ -29347,7 +29347,8 @@
     "apa": {
       "org": "Bundesinstitut für Öffentliche Gesundheit",
       "url": "https://shop.bioeg.de/pdf/20411800.pdf"
-    }
+    },
+    "kopie": "buecher/bzga-gesund-und-munter-18-zaehne.pdf"
   },
   {
     "id": "bzgm22",
@@ -29365,7 +29366,8 @@
     "apa": {
       "org": "Bundesinstitut für Öffentliche Gesundheit",
       "url": "https://shop.bioeg.de/pdf/20412200.pdf"
-    }
+    },
+    "kopie": "buecher/bzga-gesund-und-munter-22-sinne.pdf"
   },
   {
     "id": "bzgm29",
@@ -29383,7 +29385,8 @@
     "apa": {
       "org": "Bundesinstitut für Öffentliche Gesundheit",
       "url": "https://shop.bioeg.de/pdf/20412900.pdf"
-    }
+    },
+    "kopie": "buecher/bioeg-gesund-und-munter-29-dem-leben-auf-der-spur.pdf"
   },
   {
     "id": "iabc25",
@@ -29401,7 +29404,8 @@
     "apa": {
       "org": "Internet-ABC e. V.",
       "url": "https://www.internet-abc.de/fileadmin/user_upload/categories/for_kids/20250818-Lernmodul-Handbuch-E-Book.pdf"
-    }
+    },
+    "kopie": "buecher/internet-abc-2025-lernmodul-handbuch.pdf"
   },
   {
     "id": "wag14",
@@ -29420,7 +29424,7 @@
       "org": "kassel university press",
       "url": "https://www.pedocs.de/volltexte/2024/30654/pdf/Wagener_2014_Kreatives_Schreiben.pdf"
     },
-    "web": true
+    "kopie": "buecher/wagener-2014-kreatives-schreiben-im-religionsunterricht.pdf"
   },
   {
     "id": "iqshld",
@@ -29439,7 +29443,7 @@
       "org": "Ministerium für Bildung, Wissenschaft und Kultur des Landes Schleswig-Holstein",
       "url": "https://fachportal.lernnetz.de/files/Fachanforderungen%20und%20Leitf%C3%A4den/Grundschule_Primarstufe/Leitf%C3%A4den%20barrierearm/Leitfaden_Deutsch_GS_barrierearm.pdf"
     },
-    "web": true
+    "kopie": "buecher/iqsh-2018-leitfaden-deutsch-primarstufe.pdf"
   },
   {
     "id": "bzgred",
@@ -29458,7 +29462,75 @@
       "org": "Bundesinstitut für Öffentliche Gesundheit (BIÖG)",
       "url": "https://shop.bioeg.de/pdf/13660300.pdf"
     },
-    "web": true
+    "seitenkarte": {
+      "4": 3,
+      "5": 3,
+      "6": 4,
+      "7": 4,
+      "8": 5,
+      "9": 5,
+      "10": 6,
+      "11": 6,
+      "12": 7,
+      "13": 7,
+      "14": 8,
+      "15": 8,
+      "16": 9,
+      "17": 9,
+      "18": 10,
+      "19": 10,
+      "20": 11,
+      "21": 11,
+      "22": 12,
+      "23": 12,
+      "24": 13,
+      "25": 13,
+      "26": 14,
+      "27": 14,
+      "28": 15,
+      "29": 15,
+      "30": 16,
+      "31": 16,
+      "32": 17,
+      "33": 17,
+      "34": 18,
+      "35": 18,
+      "36": 19,
+      "37": 19,
+      "38": 20,
+      "39": 20,
+      "40": 21,
+      "41": 21,
+      "42": 22,
+      "43": 22,
+      "44": 23,
+      "45": 23,
+      "46": 24,
+      "47": 24,
+      "48": 25,
+      "49": 25,
+      "50": 26,
+      "51": 26,
+      "52": 27,
+      "53": 27,
+      "54": 28,
+      "55": 28,
+      "56": 29,
+      "57": 29,
+      "58": 30,
+      "59": 30,
+      "60": 31,
+      "61": 31,
+      "62": 32,
+      "63": 32,
+      "64": 33,
+      "65": 33,
+      "66": 34,
+      "67": 34,
+      "68": 35,
+      "69": 35
+    },
+    "kopie": "buecher/bioeg-2025-lass-uns-drueber-reden.pdf"
   },
   {
     "id": "strk25",
@@ -29496,7 +29568,7 @@
       "org": "Bayerische Landesanstalt für Wald und Forstwirtschaft",
       "url": "https://www.lwf.bayern.de/mam/cms04/biodiversitaet/dateien/a89_papier_ist_nicht_gleich_papier.pdf"
     },
-    "web": true
+    "kopie": "buecher/zollner-croll-2012-papier-ist-nicht-gleich-papier.pdf"
   },
   {
     "id": "pwwolle",
@@ -30470,6 +30542,7 @@
     "fach": "deutsch",
     "seiten": 10,
     "versatz": 0,
+    "kopieVersatz": 2,
     "drive": "",
     "pdf": "https://www.uni-potsdam.de/fileadmin/projects/inklusion/PDFs/ZEIF-Blog/Gerlach_2016_Erzaehlfaehigkeit.pdf",
     "apa": {
@@ -30480,7 +30553,7 @@
       "zusatz": "ZEIF-Beitrag Nr. 4; abgerufen am 23.12.2026",
       "url": "https://www.uni-potsdam.de/fileadmin/projects/inklusion/PDFs/ZEIF-Blog/Gerlach_2016_Erzaehlfaehigkeit.pdf"
     },
-    "web": true
+    "kopie": "buecher/gerlach-2016-erzaehlfaehigkeit-im-grundschulalter.pdf"
   },
   {
     "id": "ohlh11",

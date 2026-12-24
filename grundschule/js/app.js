@@ -1194,7 +1194,8 @@ async function buchOeffne(id, ref, el, pdfSeite) {
   const w = buchFinde(werk); if (!w) return;
   if (nurMitCode(w) && !window.Hefte?.frei()) return;
   ref = ref || "";
-  const b = teil ? { ...w, ...w.teile[+teil] } : buchTeil(w, ref);
+  const kopie = w.kopie && window.Hefte?.frei();   // geschützte Kopie einer Online-Quelle; hat sie zusätzliche Titelseiten, gilt kopieVersatz
+  const b = teil ? { ...w, ...w.teile[+teil] } : kopie ? { ...w, versatz: w.kopieVersatz ?? w.versatz } : buchTeil(w, ref);
   if (!pdfSeite && (id === "lkbm" || ref.includes(":")) && Z.mat?.[ref]) { matBlatt(ref); return; }
   // Seiten des Bereichs („S. 32–34“) in PDF-Seiten umrechnen; Material-Nummern bleiben einzeln
   // der Link trägt nur die erste Seite, der Bereich steht im Linktext („S. 32–33“)
@@ -1206,6 +1207,8 @@ async function buchOeffne(id, ref, el, pdfSeite) {
   const o = { seiten, titel: b.titel, angabe: ref && !b.ohneZitat ? (b.material?.[ref] != null ? ref : "S. " + bereich) : "", schluessel: "buch:" + werk + (w.teile ? "#" + (teil || w.teile.findIndex(t => t.pdf === b.pdf)) : ""), el, zitat: b.ohneZitat ? false : zitat };
   const datei = await pdfHole("buch", id);
   if (datei) { pdfZeigen({ ...o, datei }); return; }
+  /* Kopie einer Online-Quelle im geschützten Repo (kopie: "buecher/…"): mit Code im Leser, sonst wie bisher online */
+  if (kopie) { pdfZeigen({ ...o, url: b.kopie }); return; }
   if (b.web) { window.open(b.pdf, "_blank", "noopener"); return; }
   if (b.pdf && !/^https?:/.test(b.pdf)) { pdfZeigen({ ...o, url: b.pdf }); return; }
   if (b.pdf) { window.open(b.pdf + "#page=" + seiten[0], "_blank"); return; }
