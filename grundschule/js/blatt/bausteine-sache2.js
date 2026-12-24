@@ -601,8 +601,11 @@ const WSYM = {
 };
 const WNAME = { sonne: "sonnig", wolke: "bewölkt", regen: "Regen", schnee: "Schnee", wind: "windig" };
 const BEOB = {
-  wetter: { name: "Wetter", rows: 7, hoehe: 11 }, pflanze: { name: "Pflanze (Wachstum)", rows: 6, hoehe: 22 }, muell: { name: "Mülltagebuch", rows: 7, hoehe: 15 }, frei: { name: "Eigene Spalten", rows: 7, hoehe: 10 },
+  wetter: { name: "Wetter", rows: 7, hoehe: 11 }, pflanze: { name: "Pflanze (Wachstum)", rows: 6, hoehe: 22 }, muell: { name: "Mülltagebuch", rows: 7, hoehe: 16 }, frei: { name: "Eigene Spalten", rows: 7, hoehe: 10 },
 };
+/* Tonnenfarben wie im Thema Müll (je nach Ort etwas anders); Glas kommt in den Container */
+const TONNE = { "Gelbe Tonne": "#f2c230", Papier: "#3f78b5", Glas: "#7fb08a", Biotonne: "#8a5a34", "Restmüll": "#5d656d" };
+const tonne = (x, y, h, f) => { const b = h * .7; return S.pfad(`M${r2(x - b * .42)} ${r2(y + h * .24)}L${r2(x - b * .32)} ${r2(y + h)}L${r2(x + b * .32)} ${r2(y + h)}L${r2(x + b * .42)} ${r2(y + h * .24)}Z`, { fill: f, d: .35 }) + S.rect(x - b * .52, y + h * .08, b * 1.04, h * .16, { fill: f, d: .35, rx: .5 }) + S.rect(x - b * .16, y - h * .04, b * .32, h * .12, { fill: "#fff", d: .3, rx: .4 }); };
 const BEOB_ANW = { wetter: "Beobachte und trage ein.", muell: "Mache für jedes Teil, das du wegwirfst, einen Strich." };
 baustein("beobachtung", {
   name: "Beobachtungsbogen", kat: "sache", such: "beobachtung wetter müll mülltagebuch tabelle tagebuch pflanze wachstum messen tage woche protokoll",
@@ -621,17 +624,21 @@ baustein("beobachtung", {
     else if (art === "pflanze") { const dw = Math.min(26, c.w * .18), hw = Math.min(24, c.w * .16), zw = Math.min(46, c.w * .3); cols = [["Datum", dw, "frei"], ["Höhe in cm", hw, "frei"], ["Zeichnung", zw, "frei"], ["Das sehe ich", c.w - dw - hw - zw, "frei"]]; }
     else if (art === "muell") { const tg = Math.max(12, Math.min(26, c.w * .13)), mw = (c.w - tg) / 5; cols = [["Tag", tg, "tag"], ...["Gelbe Tonne", "Papier", "Glas", "Biotonne", "Restmüll"].map(t => [t, mw, "frei"])]; }
     else { const sp = String(d.eigenSp || "").split(",").map(s => s.trim()).filter(Boolean); const k = Math.max(2, sp.length); cols = (sp.length ? sp : ["Datum", "Beobachtung"]).map((s, i) => [s, (c.w) / k, "frei"]); }
-    const kh = art === "wetter" ? 13 : 10; let x = 0;
+    const kh = art === "wetter" ? 13 : art === "muell" ? 21 : 10, ky = art === "muell" ? 16 : kh / 2; let x = 0;
     const xs = cols.map(cc => { const a = x; x += cc[1]; return a; });
     cols.forEach(([nm, w, ar], i) => {
       svg += S.rect(xs[i], 0, w, kh, kopfS);
       if (ar === "sym") svg += WSYM[nm](xs[i] + w / 2, kh / 2, Math.min(w * .95, 9), FARBE.tinte) ;
-      else { const z = umbrechen(nm, w - 2, os), ks = { ...os, size: Math.min(os.size, ...z.map(t => (w - 1.6) / txtBreite(t, { ...os, size: 1 }))) }; z.forEach((t, j) => svg += txt(xs[i] + w / 2, kh / 2 + K(c) * .33 - (z.length - 1) * K(c) * .45 + j * K(c) * .9, t, ks)); }
+      else { if (TONNE[nm] && art === "muell") svg += tonne(xs[i] + w / 2, 2, 9, TONNE[nm]); const z = umbrechen(nm, w - 2, os), ks = { ...os, size: Math.min(os.size, ...z.map(t => (w - 1.6) / txtBreite(t, { ...os, size: 1 }))) }; z.forEach((t, j) => svg += txt(xs[i] + w / 2, ky + K(c) * .33 - (z.length - 1) * K(c) * .45 + j * K(c) * .9, t, ks)); }
     });
     y = kh; const WT = ["Mo", "Di", "Mi", "Do", "Fr", "Sa", "So"];
     for (let r = 0; r < n; r++) {
       cols.forEach(([nm, w, ar], i) => { svg += S.rect(xs[i], y, w, zh, { d: .3 }); if (ar === "tag" && d.tage !== "frei") svg += txt(xs[i] + 2, y + zh * .65, WT[r % 7], { ...o, size: c.size * .9, farbe: G }); });
       y += zh;
+    }
+    if (art === "muell") {
+      cols.forEach(([, w], k) => { svg += S.rect(xs[k], y, w, 12, { d: .3, fill: "#eef1f4" }); });
+      svg += txt(xs[0] + cols[0][1] / 2, y + 6 + K(c) * .33, "Summe", { ...os, size: Math.min(os.size, (cols[0][1] - 1.6) / txtBreite("Summe", { ...os, size: 1 })) }); y += 12;
     }
     return { h: y, svg, br: [] };
   },

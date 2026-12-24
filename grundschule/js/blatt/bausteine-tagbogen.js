@@ -31,7 +31,7 @@ baustein("tagbogen", {
   render(d, c) {
     const o = { fam: c.fam, size: c.size }, W = c.w, fz = c.size * PT, klein = W < 120, rs = klein ? 2 : 3;
     /* Datum und Schreibfeld stehen über dem höchsten Punkt; der Maßstab lässt zwischen zwei Bögen genug Platz dafür */
-    const tag = b => klein ? b.kurz : b.datum, kl = Math.min(c.size * .8, (W * (klein ? .26 : .42)) / txtBreite(tag(BOEGEN[1]), { fam: c.fam, size: 1 })), bw = Math.min(W * (klein ? .3 : .4), Math.max(txtBreite("Frühling und Herbst", o) + 6, 40)), bh = klein ? fz * 1.4 + 1.5 : fz * 1.4 + 3,
+    const tag = b => klein ? b.kurz : b.datum, kl = Math.min(c.size * .8, (W * (klein ? .26 : .42)) / txtBreite(tag(BOEGEN[1]), { fam: c.fam, size: 1 })), bw = W * (klein ? .3 : .34), bh = klein ? fz * 1.4 + 1.5 : fz * 1.4 + 3,
       auf = rs + 1.2 + bh + 1.2 + kl * PT + 1.5, grad = Math.max(W * .45 / 70, (auf + rs) / BOEGEN[0].dekl), boden = (62.5 * grad) + auf + 2, X = az => (az - 40) / 280 * W, Y = h => boden - h * grad, yh = boden + 6;
     let svg = S.rect(0, 0, W, boden, { fill: "#f3f8fd", farbe: "none" }) + S.rect(0, boden, W, 12, { fill: "#eaf2e2", farbe: "none" }) + S.linie(0, boden, W, boden, { d: .5 });
     for (const b of BOEGEN) {
@@ -47,7 +47,8 @@ baustein("tagbogen", {
     }
     const br = [y];
     if (d.fragen !== false) {
-      const art = d.lin && LINEATUR[d.lin] ? d.lin : c.lin;
+      /* Thema ab Klasse 3: nicht die Vierlinien-Lineatur aus Klasse 1 und 2 */
+      const art = d.lin && LINEATUR[d.lin] ? d.lin : c.lin === "1" || c.lin === "2" ? "3" : c.lin;
       y += 4;
       FRAGEN.forEach((f, i) => {
         const s = AB.satzSprache(f, { ...o, w: W, x0: 0, y0: y }, c); svg += s.svg; y += s.h + 1;
