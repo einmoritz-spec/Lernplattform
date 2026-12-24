@@ -9,14 +9,14 @@ export function sort(set, ctx){
   let assign, order, sel = null, checked = false;
   const card = makeCard({ id: ctx.id, title: ctx.title ?? set.title, anchor: ctx.anchor, rule: ctx.rule,
     check(){
-      let c = 0;
+      let c = 0; const falsch = [];
       card.body.querySelectorAll('.sort-cat .tok').forEach(t => {
         const i = +t.dataset.i, ok = set.items[i].cat === assign[i];
         t.classList.add(ok ? 'ok' : 'bad');
-        if(ok) c++;
+        if(ok) c++; else falsch.push({ i, q: set.items[i].text, e: set.categories[assign[i]], r: set.categories[set.items[i].cat] });
       });
       checked = true;
-      return { correct: c, total: set.items.length };
+      return { correct: c, total: set.items.length, falsch };
     },
     solve(){ set.items.forEach((it, i) => assign[i] = it.cat); sel = null; draw(); card.body.querySelectorAll('.sort-cat .tok').forEach(t => t.classList.add('ok')); },
     reset: start

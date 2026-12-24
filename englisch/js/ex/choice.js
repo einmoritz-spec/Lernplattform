@@ -100,14 +100,14 @@ export function mc(set0, ctx){
   const set = ctx.keepOrder || ctx.fest ? set0 : { ...set0, items: set0.items.map(shuffleOptions) };
   const card = makeCard({ id: ctx.id, title: ctx.title ?? set.title, anchor: ctx.anchor, rule: ctx.rule,
     check(){
-      let c = 0;
+      let c = 0; const falsch = [];
       card.body.querySelectorAll('.mc-q').forEach((q, i) => {
         const g = q.querySelector('.opts'), picked = chosen(g) >= 0, ok = mark(g, set.items[i].correctIndex);
         state(q, ok, picked);
-        if(ok) c++;
+        if(ok) c++; else if(picked){ const it = set.items[i]; falsch.push({ i, q: it.question, e: it.options[chosen(g)], r: it.options[it.correctIndex] }); }
         if(picked && !card.revealed){ if(!ctx.keepOrder) note(ctx, 'm', set0.items[i], ok); ctx.onItem?.(set0.items[i], ok); }
       });
-      return { correct: c, total: set.items.length };
+      return { correct: c, total: set.items.length, falsch };
     },
     reset: () => clear(card.body)
   });
@@ -122,9 +122,9 @@ export function mc(set0, ctx){
 export function truefalse(set, ctx){
   const card = makeCard({ id: ctx.id, title: ctx.title ?? set.title, anchor: ctx.anchor,
     check(){
-      let c = 0;
-      card.body.querySelectorAll('.tf').forEach((row, i) => { const g = row.querySelector('.opts'), picked = chosen(g) >= 0, ok = mark(g, set.items[i].true ? 0 : 1); state(row, ok, picked); if(ok) c++; });
-      return { correct: c, total: set.items.length };
+      let c = 0; const falsch = [];
+      card.body.querySelectorAll('.tf').forEach((row, i) => { const g = row.querySelector('.opts'), picked = chosen(g) >= 0, ok = mark(g, set.items[i].true ? 0 : 1); state(row, ok, picked); if(ok) c++; else if(picked) falsch.push({ i, q: set.items[i].statement, e: chosen(g) ? 'falsch' : 'richtig', r: set.items[i].true ? 'richtig' : 'falsch' }); });
+      return { correct: c, total: set.items.length, falsch };
     },
     reset: () => clear(card.body)
   });
@@ -143,15 +143,16 @@ export function mcreason(set0, ctx){
   }) };
   const card = makeCard({ id: ctx.id, title: ctx.title ?? set.title, anchor: ctx.anchor,
     check(){
-      let c = 0;
+      let c = 0; const falsch = [];
       card.body.querySelectorAll('.mc-q').forEach((q, i) => {
         const it = set.items[i];
         const [g1, g2] = q.querySelectorAll('.opts');
         const a = mark(g1, it.correctIndex), b = mark(g2, it.correctReasonIndex);
         state(q, a && b, chosen(g1) >= 0 || chosen(g2) >= 0);
         if(a && b) c++;
+        else if(chosen(g1) >= 0 || chosen(g2) >= 0) falsch.push({ i, q: it.question, e: `${it.options[chosen(g1)] ?? '–'} (${it.reasons[chosen(g2)] ?? '–'})`, r: `${it.options[it.correctIndex]} (${it.reasons[it.correctReasonIndex]})` });
       });
-      return { correct: c, total: set.items.length };
+      return { correct: c, total: set.items.length, falsch };
     },
     reset: () => clear(card.body)
   });

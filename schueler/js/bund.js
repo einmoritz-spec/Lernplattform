@@ -91,7 +91,7 @@ export async function neuerSchueler({ name, klasse, faecher }) {
 }
 export async function einladen(raum) {
   const k = S.bund.s.find((x) => x.id === raum), code = neuerCode(12), e = await ausCode(code), geraet = neueId(), tok = neueId();
-  const paket = b64u(await verpacken(e.schl, 'e:' + e.id, { geraet, tok, schl: k.schl, von: S.bund.name }));
+  const paket = b64u(await verpacken(e.schl, 'e:' + e.id, { geraet, tok, schl: k.schl, von: S.bund.name, faecher: k.faecher }));
   const los = async () => gerufen('POST', `/l/${S.id}/raum/${raum}/einladung`, { tok: S.tok, json: { id: e.id, geraet, tok: await sha(tok), paket } });
   let r = await los();
   // nach einem halben Jahr Ruhe hat der Server den Raum gelöscht: neu anlegen, Name und Stunden stehen im Bund

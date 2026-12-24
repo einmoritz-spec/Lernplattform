@@ -11,7 +11,8 @@ function sentenceHtml(sentence, width, item){
     : '')).join('');
 }
 
-function checker(card, getAlts, onItem){
+// frage(i): Aufgabentext für die Meldung an den Lehrer
+function checker(card, getAlts, onItem, frage){
   const inputs = () => [...card.body.querySelectorAll('input.blank')];
   return {
     check(){
@@ -27,8 +28,12 @@ function checker(card, getAlts, onItem){
         const filled = inputs().some(inp => inp.dataset.i === i && inp.value.trim());
         if(filled || ok) onItem(+i, ok);
       });
-      const vals = [...groups.values()];
-      return { correct: vals.filter(Boolean).length, total: vals.length };
+      const vals = [...groups.values()], falsch = [];
+      groups.forEach((ok, i) => {
+        const felder = inputs().filter(inp => inp.dataset.i === i);
+        if(!ok && felder.some(inp => inp.value.trim())) falsch.push({ i, q: frage(+i), e: felder.map(inp => inp.value.trim() || '–').join(' / '), r: felder.map(inp => getAlts(+i, +inp.dataset.b)[0]).join(' / ') });
+      });
+      return { correct: vals.filter(Boolean).length, total: vals.length, falsch };
     },
     solve(){
       inputs().forEach(inp => {
@@ -67,7 +72,7 @@ export function sentences(set, ctx){
   const width = inputWidth(items.filter(it => !ganzerSatz(it)).flatMap(it => blanksOf(it).map(a => a[0])));
   card.body.innerHTML = `<div class="items ${ctx.single ? 'single' : ''}">${items.map((it, i) =>
     `<div class="item"${vokAttr(it)}><div>${sentenceHtml(it.sentence, ganzerSatz(it) ? '36ch' : width, i)}${themaTag(it, ctx)}</div></div>`).join('')}</div>`;
-  Object.assign(handlers, checker(card, (i, b) => blanksOf(items[i])[b] || [], (i, ok) => { note(ctx, 's', items[i], ok); ctx.onItem?.(items[i], ok); }));
+  Object.assign(handlers, checker(card, (i, b) => blanksOf(items[i])[b] || [], (i, ok) => { note(ctx, 's', items[i], ok); ctx.onItem?.(items[i], ok); }, i => items[i].sentence));
   return card.el;
 }
 
@@ -104,6 +109,8 @@ export function gaptext(set, ctx){
   card.body.innerHTML = `${set.words ? `<div class="wordbank">${shuffle(set.words).map(w => `<button type="button" class="chip">${esc(w)}</button>`).join('')}</div>` : ''}
     <div class="gaptext">${html}</div>`;
   if(set.words) wordbank(card);
-  Object.assign(handlers, checker(card, i => set.blanks[i] || []));
+  Object.assign(handlers, checker(card, i => set.blanks[i] || [], null, umfeld));
+  // Lückentext: die Lücke mit ein paar Wörtern davor und danach
+  function umfeld(i){ const vor = parts[i].split(/\s+/).slice(-9).join(' '), nach = (parts[i + 1] || '').split(/\s+/).slice(0, 7).join(' '); return `… ${vor}___${nach} …`; }
   return card.el;
 }

@@ -46,7 +46,7 @@ const tempo = f => f * (store.settings().rate || 1);
 export function dictation(set, ctx){
   const card = makeCard({ id: ctx.id, title: ctx.title ?? set.title, anchor: ctx.anchor,
     check(){
-      let c = 0;
+      let c = 0; const falsch = [];
       card.body.querySelectorAll('.free').forEach((row, i) => {
         const target = set.items[i].text, field = row.querySelector('textarea'), given = field.value;
         // Kommas hört man beim Vorlesen nicht – sie zählen nicht als Fehler (die Lösung zeigt sie trotzdem)
@@ -55,9 +55,9 @@ export function dictation(set, ctx){
         if(!ok && !empty){ row.querySelector('.diff').innerHTML = wordDiff(res); row.querySelector('.diff').hidden = false; }
         else if(ok && tidy(given) !== tidy(target)){ row.querySelector('.diff').textContent = target; row.querySelector('.diff').hidden = false; }
         else row.querySelector('.diff').hidden = true;
-        if(ok) c++;
+        if(ok) c++; else if(!empty) falsch.push({ i, q: 'Diktat', e: given, r: target });
       });
-      return { correct: c, total: set.items.length };
+      return { correct: c, total: set.items.length, falsch };
     },
     solve(){ card.body.querySelectorAll('.free').forEach((row, i) => { const d = row.querySelector('.diff'); d.textContent = set.items[i].text; d.hidden = false; }); },
     reset(){ card.body.querySelectorAll('.free').forEach(row => { const f = row.querySelector('textarea'); f.value = ''; f.className = 'blank wide'; f.style.height = ''; row.querySelector('.diff').hidden = true; }); }
@@ -110,6 +110,7 @@ export function minpairs(set, ctx){
       // nur der erste Tipp zählt – sonst wäre nach einem Fehlversuch die andere Antwort sicher richtig
       row.querySelectorAll('[data-g]').forEach(b => { b.disabled = true; });
       g.classList.add(ok ? 'ok' : 'bad');
+      card.melden.antwort({ ok, q: `Hörtest: ${p.a} oder ${p.b}`, e: p[g.dataset.g], r: p[row.dataset.pick] });
       if(ok){ done.add(+row.dataset.i); row.classList.add('won'); card.body.querySelector('.mp-count').textContent = `${done.size} / ${set.pairs.length} Paare erkannt`; card.result(done.size, set.pairs.length); if(done.size === set.pairs.length) toast('Alle Paare richtig erkannt!'); }
       setTimeout(() => { row.querySelector('.quiz').innerHTML = `<button class="btn small ghost" data-test>${icon('speaker')} ${row.classList.contains('won') ? 'Nochmal testen' : 'Hörtest'}</button>`; }, ok ? 700 : 1200);
     }

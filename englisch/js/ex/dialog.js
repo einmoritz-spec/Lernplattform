@@ -38,7 +38,7 @@ export function dialog(set0, ctx){
     if(playing) tts.stop();
     set.lines = set0.lines.map(l => l.options ? shuffleOptions(l) : l);   // Antworten neu mischen
     shown = 0; missed = new Set(); wrong = {}; busy = false; finished = false;
-    res.textContent = ''; res.className = 'result';
+    res.textContent = ''; res.className = 'result'; card.melden.neu();
     advance(true);
   }
   // bis zur nächsten eigenen Antwort aufdecken
@@ -80,7 +80,9 @@ export function dialog(set0, ctx){
     const s = e.target.closest('[data-say]'); if(s){ tts.speak([said(set.lines[+s.dataset.say])]); return; }
     const b = e.target.closest('.c-opt'); if(!b || b.disabled || busy) return;
     const k = +b.dataset.o, l = set.lines[shown];
-    if(k === l.correctIndex){ shown++; advance(false); }
+    if(k === l.correctIndex){
+      card.melden.antwort({ ok: !missed.has(shown), q: set.lines[shown - 1]?.text || set.situation || '', e: l.options[wrong[shown]?.[0]], r: l.options[k] });
+      shown++; advance(false); }
     else {
       missed.add(shown); (wrong[shown] = wrong[shown] || []).push(k);
       b.classList.add('bad', 'shake'); b.disabled = true;

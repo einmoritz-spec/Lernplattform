@@ -24,7 +24,7 @@ export function match(set, ctx){
   function start(){
     const ids = shuffle(set.pairs.map((_, i) => i)), n = Math.ceil(ids.length / (ctx.runden || ids.length || 1)) || 1;
     runden = Array.from({ length: n }, (_, k) => ids.slice(Math.round(k * ids.length / n), Math.round((k + 1) * ids.length / n)));
-    state = { misses: 0, wrong: new Set(), found: 0 };
+    state = { misses: 0, wrong: new Set(), found: 0, erst: {} }; card.melden.neu();
     nr = 0; runde();
   }
   function runde(){
@@ -36,7 +36,7 @@ export function match(set, ctx){
   // „Neu mischen“: nur die laufende Runde von vorn (nach der letzten: alles von vorn)
   function neu(){
     if(runden.length < 2 || state.found === set.pairs.length) return start();
-    state.found -= state.done.length;
+    state.found -= state.done.length; card.melden.neu();
     state.misses = state.missStart; state.wrong = new Set(state.wrongStart);
     runde();
   }
@@ -82,6 +82,8 @@ export function match(set, ctx){
     if(b.dataset.s === 'l') state.selL = state.selL === i ? null : i; else state.selR = state.selR === i ? null : i;
     if(state.selL !== null && state.selR !== null){
       if(state.selL === state.selR){
+        const p = set.pairs[state.selL];
+        card.melden.antwort({ ok: !state.wrong.has(state.selL), q: p.left, e: state.erst[state.selL], r: p.right });
         state.done.push(state.selL); state.selL = state.selR = null; state.found++; draw();
         if(state.done.length === state.left.length && nr < runden.length - 1){
           res.textContent = 'Runde geschafft!'; res.className = 'result good'; weiter.hidden = false;
@@ -94,6 +96,7 @@ export function match(set, ctx){
           res.className = 'result ' + (state.misses ? 'mid' : 'good');
         }
       } else {
+        state.erst[state.selL] ??= set.pairs[state.selR].right;
         state.misses++; state.wrong.add(state.selL); state.wrong.add(state.selR);
         state.flash = { l: state.selL, r: state.selR }; draw();
         state.timer = setTimeout(() => { state.flash = null; state.selL = state.selR = null; draw(); }, 520);
