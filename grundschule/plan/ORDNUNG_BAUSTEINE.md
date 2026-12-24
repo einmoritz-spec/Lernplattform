@@ -90,4 +90,7 @@ Aus dem Planen der Beispielstunden. Voreinstellungen entsprechen dem alten Verha
 - **Bild:** `bmm` = genaue Breite in mm (0 = aus), `loesung` = Text nur auf dem Lösungsblatt, `bilder[0]` = Lösungsbild.
 - **Zeichenfeld (`zeichnen`):** `fb` = Breite je Feld in mm, `grund: "cm"` = Kästchen von 1 cm. Mit `fb: 100, h: 100` ist das Feld genau 10 cm mal 10 cm groß.
 - **Absetzen:** `schnell: false` druckt „Schreibe das Wort dreimal.“ **Brieffehler:** `abschr: false` lässt den zweiten Auftrag weg, `auftrag2` ersetzt ihn. **Bewertung:** `titelAn: false` ohne Überschrift.
+- **Größe zum Schreiben (`sh`, mm, 0 = wie bisher):** `zahlenmauer` Steinhöhe, `zahlenhaus` Stockwerkhöhe, `muster` und `rede` Kästchengröße, `nomen` (Mehrzahl) und `steigern` (Tabelle) Zeilenhöhe.
+- **Bewertung:** `gr: "normal"` druckt in der Schriftgröße des Blatts statt klein. **Uhr:** `lang: true` zeichnet beim Zeigereinzeichnen den langen Zeiger schon ein.
+- **Eigene SVG-Bilder mit Wörtern** erscheinen in der Schrift des Blatts, wenn im Bild Arial, Andika, sans-serif oder keine Schrift steht. Wer eine andere nennt (Georgia, Helvetica), behält sie. Filter, Muster, Skripte oder CSS im Bild: es bleibt ein gewöhnliches Bild (`svgbLesen` in `kern.js`).
 - Eigene Bildplätze in weiteren Bausteinen: `bilderFeld(label, d => Anzahl)` in `bausteine-basis.js`, dazu wahlweise `nachBild(d, i)` am Baustein.

@@ -347,7 +347,7 @@ baustein("nomen", {
   neu: () => ({ anw: NO_ANW.mehrzahl, modus: "mehrzahl", n: 8, items: [] }),
   f: [{ t: "wahl", k: "modus", l: "Aufgabe", o: [["mehrzahl", "Einzahl und Mehrzahl"], ["artikel", "Artikel"], ["zusammen", "Zusammengesetzte Nomen"]], gen: true },
     { t: "wahl", k: "gsg", l: "Wörter", std: "", get o() { return [["", "Zufall"], ...AB.gsgOptionen("nm", "nmMZ")]; }, gen: true, wenn: d => !d.eigenAn && AB.gsgOptionen("nm", "nmMZ").length > 0 },
-    { t: "zahl", k: "n", l: "Anzahl", min: 2, max: 16, gen: true }, { t: "wuerfel" }],
+    { t: "zahl", k: "n", l: "Anzahl", min: 2, max: 16, gen: true }, { t: "zahl", k: "sh", l: "Zeilenhöhe (mm, 0 = passend)", min: 0, max: 25, gruppe: "aussehen", wenn: d => (d.modus || "mehrzahl") === "mehrzahl" }, { t: "wuerfel" }],
   eigen: {
     felder: [{ k: "eigenMZ", l: "Nomen: „Einzahl, Mehrzahl“ (je Zeile)", z: 6, modi: ["mehrzahl"], platzhalter: "Hund, Hunde", beispiel: "Hund, Hunde\nHaus, Häuser\nKind, Kinder\nBlume, Blumen" },
       { k: "eigenART", l: "Nomen mit Artikel (je Zeile)", z: 6, modi: ["artikel"], platzhalter: "der Hund", beispiel: "der Hund\ndie Katze\ndas Haus\ndie Sonne" },
@@ -372,9 +372,9 @@ baustein("nomen", {
     const o = { fam: c.fam, size: c.size }, bh = K(c) * 1.2 + 2.5, it = d.items || [];
     if (d.modus === "artikel") { const tb = AB.kreuzTabelle(c, it.map(([w, a]) => [w, ["der", "die", "das"].indexOf(a)]), ["der", "die", "das"], { zeile: 9 }); return { h: tb.h, svg: tb.svg, br: [] }; }
     if (d.modus === "zusammen") return zellen(c, it, 80, ([a, b, ar]) => { const t = `${a} + ${b} =`; return { svg: txt(0, bh / 2 + K(c) * .35, t, o) + kasten(txtBreite(t, o) + 3, 0, 46, bh, `${ar} ${a}${b.toLowerCase()}`, c, { max: c.size * .9 }), h: bh }; }, 6, 3);
-    const cw = c.w / 2, hh = K(c) * 1.2 + 3; let svg = S.rect(0, 0, cw, hh, { fill: "#eef1f4", d: .35 }) + S.rect(cw, 0, cw, hh, { fill: "#eef1f4", d: .35 }) + txt(3, hh * .7, "Einzahl", { ...o, b: true, size: c.size * .85 }) + txt(cw + 3, hh * .7, "Mehrzahl", { ...o, b: true, size: c.size * .85 });
+    const cw = c.w / 2, hh = Math.max(+d.sh || 0, K(c) * 1.2 + 3), ty = hh / 2 + (K(c) * 1.2 + 3) * .2; let svg = S.rect(0, 0, cw, hh, { fill: "#eef1f4", d: .35 }) + S.rect(cw, 0, cw, hh, { fill: "#eef1f4", d: .35 }) + txt(3, ty, "Einzahl", { ...o, b: true, size: c.size * .85 }) + txt(cw + 3, ty, "Mehrzahl", { ...o, b: true, size: c.size * .85 });
     it.forEach(([e, m, rev], i) => { const y = hh + i * hh; svg += S.rect(0, y, cw, hh, { d: .3 }) + S.rect(cw, y, cw, hh, { d: .3 });
-      svg += rev ? (c.loes ? txt(3, y + hh * .7, e, { ...o, farbe: L }) : "") + txt(cw + 3, y + hh * .7, m, o) : txt(3, y + hh * .7, e, o) + (c.loes ? txt(cw + 3, y + hh * .7, m, { ...o, farbe: L }) : ""); });
+      svg += rev ? (c.loes ? txt(3, y + ty, e, { ...o, farbe: L }) : "") + txt(cw + 3, y + ty, m, o) : txt(3, y + ty, e, o) + (c.loes ? txt(cw + 3, y + ty, m, { ...o, farbe: L }) : ""); });
     return { h: hh * (it.length + 1), svg, br: it.map((_, i) => hh * (i + 2)) };
   },
 });
@@ -401,7 +401,7 @@ baustein("steigern", {
   neu: () => ({ anw: SG_ANW.tabelle, modus: "tabelle", n: 6, items: [], gemischt: false }),
   f: [{ t: "wahl", k: "modus", l: "Aufgabe", o: [["tabelle", "Steigerung"], ["gegensatz", "Gegensätze"]], gen: true }, { t: "an", k: "gemischt", l: "Auch andere Formen vorgeben", gen: true, wenn: d => d.modus === "tabelle" },
     { t: "wahl", k: "gsg", l: "Adjektive", std: "", get o() { return [["", "Zufall"], ...AB.gsgOptionen("st")]; }, gen: true, wenn: d => d.modus === "tabelle" && !d.eigenAn && AB.gsgOptionen("st").length > 0 },
-    { t: "zahl", k: "n", l: "Anzahl", min: 2, max: 14, gen: true }, { t: "wuerfel" }],
+    { t: "zahl", k: "n", l: "Anzahl", min: 2, max: 14, gen: true }, { t: "zahl", k: "sh", l: "Zeilenhöhe (mm, 0 = passend)", min: 0, max: 25, gruppe: "aussehen", wenn: d => (d.modus || "tabelle") === "tabelle" }, { t: "wuerfel" }],
   eigen: {
     felder: [{ k: "eigenST", l: "Adjektive (je Zeile eins, Formen werden ergänzt)", z: 7, modi: ["tabelle"], platzhalter: "schnell", beispiel: "schnell\ngroß\nalt\nkalt" },
       { k: "eigenGG", l: "Gegensätze: „groß, klein“ (je Zeile)", z: 7, modi: ["gegensatz"], platzhalter: "groß, klein", beispiel: "groß, klein\nalt, jung\nhell, dunkel" }],
@@ -423,8 +423,8 @@ baustein("steigern", {
   render(d, c) {
     const o = { fam: c.fam, size: c.size }, it = d.items || [], bh = K(c) * 1.2 + 2.5;
     if (d.modus === "gegensatz") return zellen(c, it, 78, ([a, b, rev]) => { const sh = rev ? b : a, ant = rev ? a : b, tw = txtBreite(sh, o); return { svg: txt(0, bh / 2 + K(c) * .35, sh, { ...o, b: true }) + txt(tw + 3, bh / 2 + K(c) * .35, "↔", o) + kasten(tw + 11, 0, 34, bh, ant, c), h: bh }; }, 6, 3);
-    const cw = c.w / 3, hh = K(c) * 1.2 + 3, hd = ["Grundform", "Vergleichsstufe", "Höchststufe"]; let svg = ""; hd.forEach((h, i) => svg += S.rect(i * cw, 0, cw, hh, { fill: "#eef1f4", d: .35 }) + txt(3 + i * cw, hh * .7, h, { ...o, b: true, size: c.size * .85 }));
-    it.forEach((r, i) => { const y = hh + i * hh; [r[0], r[1], "am " + r[2]].forEach((w, q) => { const vis = q === 0 || r[3] === q; svg += S.rect(q * cw, y, cw, hh, { d: .3 }) + (vis ? txt(q * cw + 3, y + hh * .7, w, o) : c.loes ? txt(q * cw + 3, y + hh * .7, w, { ...o, farbe: L }) : ""); }); });
+    const cw = c.w / 3, hh = Math.max(+d.sh || 0, K(c) * 1.2 + 3), ty = hh / 2 + (K(c) * 1.2 + 3) * .2, hd = ["Grundform", "Vergleichsstufe", "Höchststufe"]; let svg = ""; hd.forEach((h, i) => svg += S.rect(i * cw, 0, cw, hh, { fill: "#eef1f4", d: .35 }) + txt(3 + i * cw, ty, h, { ...o, b: true, size: c.size * .85 }));
+    it.forEach((r, i) => { const y = hh + i * hh; [r[0], r[1], "am " + r[2]].forEach((w, q) => { const vis = q === 0 || r[3] === q; svg += S.rect(q * cw, y, cw, hh, { d: .3 }) + (vis ? txt(q * cw + 3, y + ty, w, o) : c.loes ? txt(q * cw + 3, y + ty, w, { ...o, farbe: L }) : ""); }); });
     return { h: hh * (it.length + 1), svg, br: it.map((_, i) => hh * (i + 2)) };
   },
 });

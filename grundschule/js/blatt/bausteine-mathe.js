@@ -537,7 +537,7 @@ baustein("zahlenmauer", {
     { t: "wahl", k: "schritt", l: "Um wie viel?", o: [["1", "1"], ["2", "2"], ["5", "5"], ["10", "10"]], gen: true, wenn: d => d.aufbau === "entdecken" },
     { t: "zahl", k: "ziel", l: "Deckstein", min: 3, max: 10000, gen: true, wenn: d => d.aufbau === "ziel" },
     { t: "zahl", k: "stufen", l: "Stufen", min: 2, max: 6, gen: true }, { t: "zahl", k: "max", l: "Zahlen bis", min: 10, max: 10000, step: 10, gen: true, wenn: d => d.aufbau !== "ziel" },
-    { t: "zahl", k: "n", l: "Anzahl", min: 1, max: 12, gen: true }, ...AB.FRAGE_FELDER(), { t: "wuerfel" }],
+    { t: "zahl", k: "n", l: "Anzahl", min: 1, max: 12, gen: true }, { t: "zahl", k: "sh", l: "Steinhöhe (mm, 0 = passend)", min: 0, max: 25, gruppe: "aussehen" }, ...AB.FRAGE_FELDER(), { t: "wuerfel" }],
   selbst: MAUER_SELBST,
   gen: mauerGen,
   warnung: d => d.aufbau === "entdecken" || d.aufbau === "umordnen" ? RAUM_WARN(d) : "",
@@ -559,7 +559,7 @@ baustein("zahlenmauer", {
   render(d, c) {
     if (!d.items) mauerGen(d);
     const st = d.stufen, stellen = String(d.max).length;
-    const bw = Math.max(11, stellen * 3.4 + 4) * Math.max(.8, c.size / 15), bh = bw * .62, mw = st * bw, gap = 8;
+    const bw0 = Math.max(11, stellen * 3.4 + 4) * Math.max(.8, c.size / 15), bw = +d.sh > 0 ? Math.min(c.w / st, Math.max(bw0, +d.sh / .62)) : bw0, bh = +d.sh > 0 ? +d.sh : bw * .62, mw = st * bw, gap = 8;
     const R = raster(d.items.length, c.w, mw, gap), mh = st * bh;
     const gy = AB.zeilenAbstand(c, d, R.zeilen, mh, gap);
     let svg = "";
@@ -705,14 +705,14 @@ baustein("zahlenhaus", {
   neu: () => ({ anw: "Fülle die Zahlenhäuser aus.", dach: 10, n: 3, stockwerke: 5, modus: "gemischt" }),
   anw: "Fülle die Zahlenhäuser aus.",
   f: [{ t: "selbst" }, { t: "zahl", k: "dach", l: "Dachzahl (0 = gemischt)", min: 0, max: 1000000, gen: true, wenn: d => !d.eigen }, { t: "zahl", k: "stockwerke", l: "Stockwerke", min: 2, max: 12, gen: true },
-    { t: "wahl", k: "modus", l: "Gegeben", o: [["links", "Links"], ["gemischt", "Gemischt"], ["dach", "Nur Dach"], ["geordnet", "Geordnet"]], gen: true }, { t: "zahl", k: "n", l: "Anzahl", min: 1, max: 12, gen: true }, ...AB.FRAGE_FELDER(), { t: "wuerfel" }],
+    { t: "wahl", k: "modus", l: "Gegeben", o: [["links", "Links"], ["gemischt", "Gemischt"], ["dach", "Nur Dach"], ["geordnet", "Geordnet"]], gen: true }, { t: "zahl", k: "n", l: "Anzahl", min: 1, max: 12, gen: true }, { t: "zahl", k: "sh", l: "Höhe der Stockwerke (mm, 0 = passend)", min: 0, max: 20, gruppe: "aussehen" }, ...AB.FRAGE_FELDER(), { t: "wuerfel" }],
   selbst: ZHAUS_SELBST,
   teil: { modus: ["links", "gemischt", "dach"] }, // Gegeben je Aufgabe (nur beim Zeichnen; „Geordnet“ ist ein Muster)
   gen: hausGen,
   render(d, c) {
     if (!d.items) hausGen(d);
     const groesste = d.eigen ? Math.max(20, ...d.items.flatMap(it => it?.eig ? [...Object.values(it.eig), ...(it.los || [])] : [])) : d.dach || 20;
-    const cw = Math.max(11, String(groesste).length * 3.4 + 4), hw = 2 * cw, zh = 8, dachH = 12, gap = 8;
+    const zh = +d.sh > 0 ? Math.max(6, +d.sh) : 8, cw = Math.min((c.w - 4) / 2, Math.max(11, String(groesste).length * 3.4 + 4) * Math.max(1, zh / 8)), hw = 2 * cw, dachH = 12, gap = 8;
     const hh = dachH + d.stockwerke * zh, R = raster(d.items.length, c.w, hw, gap);
     const gy = AB.zeilenAbstand(c, d, R.zeilen, hh, gap);
     const fs = Math.min(c.size, 5.4 / PT);
@@ -1080,14 +1080,14 @@ const zeitText = (h, m, art, o = {}) => {
   return m < 30 ? `${minWort(m)} nach ${st}` : `${minWort(60 - m)} vor ${nx}`;
 };
 const zeitSatz = (h, m, d) => `Es ist ${zeitText(h, m, d.text, { halb: d.sprech === "halb", regional: d.sprech === "regional" })}.`;
-function uhrSvg(cx, cy, r, h, m, zeiger, farbe, c) {
+function uhrSvg(cx, cy, r, h, m, zeiger, farbe, c, farbeLang) {   // farbeLang: langer Zeiger vorgegeben, auch ohne zeiger
   let s = S.kreis(cx, cy, r, { d: .5 });
   for (let i = 0; i < 60; i++) { const a = i * Math.PI / 30, gross = i % 5 === 0; s += S.linie(cx + Math.sin(a) * r * (gross ? .84 : .91), cy - Math.cos(a) * r * (gross ? .84 : .91), cx + Math.sin(a) * r * .97, cy - Math.cos(a) * r * .97, { d: gross ? .4 : .2 }); }
   for (let i = 1; i <= 12; i++) { const a = i * Math.PI / 6; s += txt(cx + Math.sin(a) * r * .68, cy - Math.cos(a) * r * .68 + r * .09, String(i), { fam: c.fam, size: r * .25 / PT, anchor: "mitte" }); }
-  if (zeiger) {
+  if (zeiger || farbeLang) {
     const am = m * Math.PI / 30, ah = ((h % 12) + m / 60) * Math.PI / 6;
-    s += `<line x1="${r2(cx)}" y1="${r2(cy)}" x2="${r2(cx + Math.sin(ah) * r * .5)}" y2="${r2(cy - Math.cos(ah) * r * .5)}" stroke="${farbe}" stroke-width="${r2(r * .065)}" stroke-linecap="round"/>`;
-    s += `<line x1="${r2(cx)}" y1="${r2(cy)}" x2="${r2(cx + Math.sin(am) * r * .78)}" y2="${r2(cy - Math.cos(am) * r * .78)}" stroke="${farbe}" stroke-width="${r2(r * .04)}" stroke-linecap="round"/>`;
+    if (zeiger) s += `<line x1="${r2(cx)}" y1="${r2(cy)}" x2="${r2(cx + Math.sin(ah) * r * .5)}" y2="${r2(cy - Math.cos(ah) * r * .5)}" stroke="${farbe}" stroke-width="${r2(r * .065)}" stroke-linecap="round"/>`;
+    s += `<line x1="${r2(cx)}" y1="${r2(cy)}" x2="${r2(cx + Math.sin(am) * r * .78)}" y2="${r2(cy - Math.cos(am) * r * .78)}" stroke="${farbeLang || farbe}" stroke-width="${r2(r * .04)}" stroke-linecap="round"/>`;
   }
   return s + S.kreis(cx, cy, r * .045, { fill: FARBE.linie, farbe: "none" });
 }
@@ -1108,6 +1108,7 @@ baustein("uhr", {
     { t: "wahl", k: "text", l: "Uhrzeit als", o: [["wort", "Worte"], ["digital", "Ziffern"]], wenn: d => d.modus !== "spanne" },
     { t: "wahl", k: "sprech", l: "Sprechweise", o: [["", "zwanzig nach"], ["halb", "zehn vor halb"], ["regional", "viertel / dreiviertel"]], std: "", wenn: d => d.text !== "digital" && d.modus !== "spanne" && !["stunde", "halb"].includes(d.genau) },
     { t: "an", k: "satz", l: "Als ganzer Satz („Es ist …“)", standard: true },
+    { t: "an", k: "lang", l: "Langer Zeiger ist schon da", gruppe: "hilfen", wenn: d => d.modus === "zeichnen" },
     { t: "zahl", k: "groesse", l: "Größe (mm)", min: 20, max: 80, step: 2 },
     { t: "an", k: "folge", l: "Zeitfolge (gleicher Abstand)", gen: true, wenn: d => d.modus !== "spanne" }, { t: "wahl", k: "abstand", l: "Abstand", o: [["5", "5 min"], ["15", "15 min"], ["30", "30 min"], ["60", "1 h"], ["90", "1½ h"]], std: "15", gen: true, wenn: d => d.folge && d.modus !== "spanne" },
     { t: "zahl", k: "n", l: "Anzahl", min: 1, max: 16, gen: true }, { t: "wuerfel" }],
@@ -1156,7 +1157,7 @@ baustein("uhr", {
     let svg = "";
     d.items.forEach(([h, m], i) => {
       const p = R.pos(i), cx = p.x + R.zw / 2, cy = p.z * (hh + gap) + r, x0 = cx - W / 2;
-      svg += uhrSvg(cx, cy, r, h, m, zeig || c.loes, zeig ? FARBE.linie : L, c);
+      svg += uhrSvg(cx, cy, r, h, m, zeig || c.loes, zeig ? FARBE.linie : L, c, !zeig && d.lang ? FARBE.linie : "");
       const ly = cy + r + 8;
       if (zeig) {
         const vor = satz0 ? "Es ist" : "", wv = vor ? txtBreite(vor, { fam: c.fam, size: fs }) + 1.5 : 0;
