@@ -13,7 +13,7 @@ feld: wasser
 ### Was sind Fische?
 **Fische** ist eine Sammelbezeichnung für alle Wirbeltiere, die ursprünglich im Wasser leben, wechselwarm sind, sich mit Flossen fortbewegen und in den allermeisten Fällen mit Kiemen atmen. Kopf, Rumpf und Schwanz bilden einen einheitlichen, meist stromlinienförmigen Körper. Früher galten die Fische als eine einzige Klasse der Wirbeltiere; heute unterscheidet man vier Klassen: **Inger** (Schleimaale), **Neunaugen**, **Knorpelfische** und **Knochenfische**. Weltweit kennt man etwa 33.000 Arten, in Deutschland leben knapp 200. Fische sind die ältesten Wirbeltiere; ihre Entwicklung begann vor rund 500 Millionen Jahren. [[nabufisch 1]]
 
-Das Buch stellt **44 Fischarten** vor: Lachse und Forellen, Karpfenfische, Barsche, weitere Süßwasserfische und Meeresfische. Diese Seite sammelt das Querschnittswissen: wie Fische atmen, was sie brauchen, wie sie überwintern, was sie fressen, wie sie sich fortpflanzen, wohin sie wandern und welche Arten in welchem Gewässer zu Hause sind. Wo Fische und ihr Lebensraum zusammengehören, verweisen die Themen [Bach und Fluss](#/thema/sachunterricht/bach-fluss), [Teich und See](#/thema/sachunterricht/teich-see) und [Meer und Küste](#/thema/sachunterricht/meer-kueste). [[tpw 130–151]]
+Der Naturführer „Tiere und Pflanzen am Wasser“ stellt **44 Fischarten** vor: Lachse und Forellen, Karpfenfische, Barsche, weitere Süßwasserfische und Meeresfische. Diese Seite sammelt das Querschnittswissen: wie Fische atmen, was sie brauchen, wie sie überwintern, was sie fressen, wie sie sich fortpflanzen, wohin sie wandern und welche Arten in welchem Gewässer zu Hause sind. Wo Fische und ihr Lebensraum zusammengehören, verweisen die Themen [Bach und Fluss](#/thema/sachunterricht/bach-fluss), [Teich und See](#/thema/sachunterricht/teich-see) und [Meer und Küste](#/thema/sachunterricht/meer-kueste). [[tpw 130–151]]
 
 ### Körperbau und Atmung
 **Atmen mit Kiemen:** Fische holen den lebensnotwendigen Sauerstoff mit ihren Atmungsorganen, den **Kiemen**, aus dem Wasser. [[tpw 9]]
@@ -69,7 +69,7 @@ Daraus ergibt sich:
 - Der **Karpfen** hört unter 8 °C auf zu fressen und verfällt in Winterstarre. [[gwf 74–75]]
 
 ### Friedfisch und Raubfisch
-Das Buch bezeichnet als **Raubfische** [[art Aal]], [[art Hecht]], [[art Wels]], [[art Flussbarsch]] und [[art Zander]]; als räuberisch gelten außerdem der [[art Atlantischer Lachs|Lachs]], der [[art Seeskorpion]] und der [[art Steinbutt]]. Weitere Arten werden erst mit dem Alter zu Räubern. [[tpw 130–151]]
+Als **Raubfische** gelten [[art Aal]], [[art Hecht]], [[art Wels]], [[art Flussbarsch]] und [[art Zander]]; als räuberisch gelten außerdem der [[art Atlantischer Lachs|Lachs]], der [[art Seeskorpion]] und der [[art Steinbutt]]. Weitere Arten werden erst mit dem Alter zu Räubern. [[tpw 130–151]]
 
 | Typ | Beispiele und was sie fressen | Buchseiten |
 |---|---|---|
@@ -81,7 +81,7 @@ Das Buch bezeichnet als **Raubfische** [[art Aal]], [[art Hecht]], [[art Wels]],
 | **Planktonfresser** | [[art Hering]] filtert Plankton mit reusenartigen Kiemen; [[art Tobiasfisch]] filtert Plankton | S. 144, 148 |
 | **Überwiegend vegetarisch** | [[art Rotfeder]]: einzige einheimische Art, die sich überwiegend vegetarisch ernährt | S. 136–137 |
 
-Die Bezeichnung **Friedfisch** kommt im Buch nicht vor. Friedfische sind pflanzen- und kleintierfressende Fische, zum Beispiel der Karpfen – im Gegensatz zu den Raubfischen. [[spfried 1]]
+**Friedfische** sind pflanzen- und kleintierfressende Fische, zum Beispiel der Karpfen – im Gegensatz zu den Raubfischen. [[spfried 1]]
 
 Das Gleichgewicht im See beschreibt das Thema [Lebensraum Gewässer](#/thema/sachunterricht/gewaesser): Kleinfische wie Brachse und Rotauge sind Beute von Hecht, Zander, Wels und Fischadler. [[gwf 83]]
 
@@ -123,7 +123,7 @@ Belege zur Tabelle: [[tpw 25]]
 
 Dazu die Quellregion: Dort leben meist noch keine Fische, weil Quellwasser oft sehr sauerstoffarm ist. [[tpw 24]]
 
-**Seen:** Auch Seetypen haben Leitfische: In Forellen- und Saiblingsseen sind es Bach- und Seeforellen sowie Seesaiblinge, in Brachsenseen Brachse, Güster und andere Karpfenfische, in Hecht-Schleien-Seen Schleie und Hecht, in trüben, nährstoffreichen Zanderseen der Zander (Buchbeispiele Neusiedler See und Balaton liegen nicht in Deutschland); in Felchenseen die Felchen (Buchbeispiel Bodensee; in der norddeutschen Tiefebene „Maränenseen“). Stauseen im Mittel- und Unterlauf haben dichte Karpfenfisch-Bestände. [[tpw 19–21]] Als Talsperren-Beispiel zeigt das Buch die Bleilochtalsperre in Thüringen. Genaueres im Thema [Teich und See](#/thema/sachunterricht/teich-see). [[tpw 21]]
+**Seen:** Auch Seetypen haben Leitfische: In Forellen- und Saiblingsseen sind es Bach- und Seeforellen sowie Seesaiblinge, in Brachsenseen Brachse, Güster und andere Karpfenfische, in Hecht-Schleien-Seen Schleie und Hecht, in trüben, nährstoffreichen Zanderseen der Zander (Beispiele: Neusiedler See und Balaton liegen nicht in Deutschland); in Felchenseen die Felchen (Beispiel: Bodensee; in der norddeutschen Tiefebene „Maränenseen“). Stauseen im Mittel- und Unterlauf haben dichte Karpfenfisch-Bestände. [[tpw 19–21]] Als Talsperren-Beispiel zeigt das Buch die Bleilochtalsperre in Thüringen. Genaueres im Thema [Teich und See](#/thema/sachunterricht/teich-see). [[tpw 21]]
 
 ### Süßwasser- und Meeresfische
 - **Süßwasser:** Lachse und Forellen, Karpfenfische, Barsche und weitere (Hecht, Aal, Wels, Stichlinge, Groppe, Bachschmerle). [[tpw 130–143]]
@@ -246,6 +246,6 @@ Beide Arten mit Steckbriefen (Arten-Browser) nebeneinanderlegen: Wie lebt jede, 
 - die Aquakultur: Zucht von Fischen in Teichen; die meisten Forellen und Karpfen aus Deutschland stammen daraus [[gwf 81]]
 
 ## Bücher und Medien
-- Das Buch (tpw) enthält Porträts aller Fischarten.
+- Das Buch „Tiere und Pflanzen am Wasser“ enthält Porträts aller Fischarten.
 - Thema [Lebensraum Gewässer](#/thema/sachunterricht/gewaesser): Gewässertypen und Gleichgewicht.
 - Angelvereine und Fischereiverbände der Länder (Fischereischein-Prüfung) für Besuche. [[gwf 59]]

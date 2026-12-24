@@ -7,6 +7,7 @@
   "use strict";
   const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
   const SVG = {
+    lupe: `<svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>`,
     dok: '<svg viewBox="0 0 24 24"><path d="M14 3H6.5A1.5 1.5 0 0 0 5 4.5v15A1.5 1.5 0 0 0 6.5 21h11a1.5 1.5 0 0 0 1.5-1.5V8z"/><path d="M14 3v5h5M8.5 13h7M8.5 16.5h5"/></svg>',
     form: '<svg viewBox="0 0 24 24"><path d="M14 3H6.5A1.5 1.5 0 0 0 5 4.5v15A1.5 1.5 0 0 0 6.5 21h11a1.5 1.5 0 0 0 1.5-1.5V8z"/><path d="M14 3v5h5"/><path d="M8 17l1-3 5.5-5.5 2 2L11 16z"/></svg>',
     word: '<svg viewBox="0 0 24 24"><path d="M14 3H6.5A1.5 1.5 0 0 0 5 4.5v15A1.5 1.5 0 0 0 6.5 21h11a1.5 1.5 0 0 0 1.5-1.5V8z"/><path d="M14 3v5h5M8 12l1.3 5 1.7-4 1.7 4L14 12"/></svg>',
@@ -47,7 +48,7 @@
     /* Ratgeber aus der Zeitschriftensammlung (nur mit Code geladen) stehen beim Vorbereitungsdienst */
     const rat = (window.Portal?.hefte() || []).filter(h => h.reihe === "bp" && /referendar/i.test(h.titel));
     const ratZeile = h => `<div class="rf-zeile"><a class="rf-z" href="#/zeitschriften/${esc(h.id)}"><span class="rf-i">${SVG.dok}</span><span class="rf-t"><b>${esc(h.titel)}</b><small>bildung+ · ${esc(h.jahr)}</small></span></a></div>`;
-    haupt.innerHTML = `<div class="seite rf-seite">${kats.map(k => {
+    haupt.innerHTML = `<div class="seite rf-seite"><label class="rf-such">${SVG.lupe}<input type="search" enterkeyhint="search" autocomplete="off" spellcheck="false" aria-label="Unterlagen filtern" placeholder="Unterlagen filtern"></label><p class="rf-leer" hidden>Keine Unterlage gefunden.</p>${kats.map(k => {
       const es = inKat(k.id), gr = gruppen(k.id); const rz = k.id === "vd" ? rat : [];
       if (!es.length && !gr.length && !rz.length) return "";
       const hinweis = D.hinweise?.[k.id], links = D.links?.[k.id] || [];
@@ -55,6 +56,26 @@
         ${hinweis || links.length ? `<p class="rf-hinweis">${esc(hinweis || "")}${links.map(l => ` <a href="${esc(l.url)}" target="_blank" rel="noopener">${SVG.link}${esc(l.text)}</a>`).join("")}</p>` : ""}
         <div class="rf-liste">${rz.map(ratZeile).join("")}${es.map(zeile).join("")}${gr.map(gruppeHtml).join("")}</div></section>`;
     }).join("")}</div>`;
+    const feld = haupt.querySelector(".rf-such input");
+    feld.oninput = () => filtern(haupt, feld.value);
+  }
+
+  /* Alle Wörter müssen im Titel oder im Namen des Bereichs stehen; der Name einer Karte mit Chips zählt für alle ihre Chips */
+  const glatt = s => s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/ß/g, "ss");
+  function filtern(haupt, q) {
+    const w = glatt(q).split(/\s+/).filter(Boolean), passt = t => { t = glatt(t); return w.every(x => t.includes(x)); };
+    let alle = 0;
+    haupt.querySelectorAll(".rf-kat").forEach(s => {
+      let n = 0; const kat = s.querySelector("h2").textContent + " ";
+      s.querySelectorAll(".rf-zeile").forEach(z => {
+        const name = z.querySelector("b").textContent, chips = [...z.querySelectorAll(".rf-chips a")];
+        chips.forEach(c => { c.hidden = !passt(kat + name + " " + c.textContent); });
+        const k = chips.length ? chips.filter(c => !c.hidden).length : +passt(kat + name);
+        z.hidden = !k; n += k;
+      });
+      s.hidden = !n; s.querySelector(".n").textContent = n; alle += n;
+    });
+    haupt.querySelector(".rf-leer").hidden = !!alle;
   }
 
   window.Referendariat = { zeige, laden };

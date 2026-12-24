@@ -24,7 +24,7 @@ Eine **Ranke** sucht zunächst mit kreisenden Bewegungen. Die Stütze erkennt si
 Bei den **Windepflanzen** kreist die Sprossspitze, weil sie ungleichmäßig in die Länge wächst, bis sie eine passende, nicht zu dicke Stütze findet; an ihr windet sich der Spross dann schraubig empor. Die meisten Arten sind **Linkswinder**, zum Beispiel Stangenbohne, Ackerwinde, Prunkwinde und Blauregen: Von oben betrachtet drehen sie sich gegen den Uhrzeigersinn. Hopfen und windende Geißblätter sind dagegen **Rechtswinder**. Nur wenige Arten wie der Windenknöterich können die Drehrichtung wechseln. [[uniulm 1]]
 
 ### Strategien und Beispiele [[lkb 110]]
-Tab. 20 im Buch ordnet Arten nach ihrer Strategie. Kletterhilfe: G = Gerüst/Pergola, Se = Seil/Draht, St = Stange, Z = Zaun, Pf = andere Pflanzen; Status: W = Wildpflanze, N = Nutzpflanze, Z = Zierpflanze.
+Die Tabelle ordnet Arten nach ihrer Strategie. Kletterhilfe: G = Gerüst/Pergola, Se = Seil/Draht, St = Stange, Z = Zaun, Pf = andere Pflanzen; Status: W = Wildpflanze, N = Nutzpflanze, Z = Zierpflanze.
 
 | Strategie | Art | Höhe (m, maximal) | Kletterhilfe | Status |
 |---|---|---|---|---|
@@ -69,8 +69,8 @@ Tab. 20 im Buch ordnet Arten nach ihrer Strategie. Kletterhilfe: G = Gerüst/Per
 Gurke, Kürbis, Flaschenkürbis, Luffa, Passionsblume und Weinrebe klettern genau genommen mit Ranken, nicht durch Winden: die Weinrebe mit Sprossranken, die Kürbisgewächse mit Blattranken [[splbr 1]], die Passionsblume mit Seitensprossranken [[lkb 108]].
 
 ### Kletterorgane auf den Fotos
-Das Buch zeigt Beispiele für Kletterstrategien:
-- **Sprossranken:** freie Seitensprossranke und fixierte Seitensprossranke mit Umkehrpunkt (Passionsblume). Das Buch führt hier auch Hopfen (krautig) und Blauregen (verholzt) auf [[lkb 108]]; beide klettern jedoch, indem der ganze Spross windet. [[uniulm 1]]
+Beispiele für Kletterstrategien:
+- **Sprossranken:** freie Seitensprossranke und fixierte Seitensprossranke mit Umkehrpunkt (Passionsblume). Im Handbuch „Schulgärten anlegen, pflegen, nutzen“ stehen hier auch Hopfen (krautig) und Blauregen (verholzt) auf [[lkb 108]]; beide klettern jedoch, indem der ganze Spross windet. [[uniulm 1]]
 - **Blattstielranke** (Waldrebe).
 - **Haftwurzeln:** krautiger und verholzter Spross (Efeu), Kletterhortensie.
 - **Haftscheiben** (Jungfernrebe).

@@ -20,7 +20,7 @@ Ein häufiger Ablauf: Alle freuen sich auf die erste Ernte und rennen los. Am En
 ### Der richtige Zeitpunkt [[lkb 47]]
 - Gemüse und Obst erntet man am besten **direkt vor dem Verzehr oder der Zubereitung**. Durch Lagerung werden die Produkte unansehnlich und verlieren Qualität. Der **Vitamin-C-Gehalt** von Kohlrabi sinkt z. B. im Licht und in warmer Umgebung recht schnell (Versuch Mat. 5.4).
 - Im Schulgarten wird meist nur einmal pro Woche gearbeitet. Den Erntetermin zu treffen ist für Anfänger nicht einfach. Wartet man eine weitere Woche, kann der Termin schon überschritten sein: **Der Salat schießt, die Zucchini sind riesig und geschmacklos, die Radieschen pelzig und geplatzt.**
-- Das Buch empfiehlt, **Blatt- und Sprossgemüse lieber etwas früher** zu ernten. Ein **Anbaukalender** mit der Dauer der Kulturen hilft bei der Orientierung (siehe Gemüse anbauen).
+- **Blatt- und Sprossgemüse lieber etwas früher** ernten. Ein **Anbaukalender** mit der Dauer der Kulturen hilft bei der Orientierung (siehe Gemüse anbauen).
 
 ### Wurzel- und Sprossgemüse
 Gemeint sind Rettich, Radieschen, Sellerie, Karotten u. a. [[lkb 47]]

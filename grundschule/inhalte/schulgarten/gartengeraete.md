@@ -54,7 +54,7 @@ Der Gebrauch der Geräte wird mit den Kindern erarbeitet und geübt. Geräte mü
 ### Sicherheit im Garten [[lkb 22]]
 Die wichtigsten Gefahrenquellen sind **offene Wasserflächen**, **giftige Pflanzen** und der **unsachgemäße Umgang mit Geräten**. Besondere Gefahren entstehen, weil die Kinder oft unter beengten Bedingungen in Gruppen zusammenarbeiten; hier ist ein besonderes Gefahrenbewusstsein der Lehrperson gefordert.
 - **Kleidung:** stabile Schuhe und robuste Kleidung; Flipflops und sehr leichte Kleidung gehören nicht in den Garten.
-- Werkzeuge müssen so benutzt, befördert oder abgelegt werden, dass sie weder den Benutzer noch andere verletzen können. Beispiel aus dem Buch: Eine liegen gelassene Harke, auf die jemand tritt, schlägt mit dem Stiel an den Kopf.
+- Werkzeuge müssen so benutzt, befördert oder abgelegt werden, dass sie weder den Benutzer noch andere verletzen können. Beispiel: Eine liegen gelassene Harke, auf die jemand tritt, schlägt mit dem Stiel an den Kopf.
 - Bei Unfällen in Gartenberufen stehen Handgeräte wie Gartenschere, Messer, Hammer und Spaten an der Spitze.
 - Die **Schulgartenordnung** soll auf den sicheren Umgang verweisen. Zur Feststellung von Gefahren sind regelmäßig Gefährdungsbeurteilungen durchzuführen; über bekannte Gefahren werden die Betroffenen durch Sicherheitsunterweisungen regelmäßig informiert (Hinweise: „Richtlinien zur Sicherheit im Unterricht“ der KMK, „Handbuch der Arbeitssicherheit“ der Gartenbau-Berufsgenossenschaft).
 - Elektrische Anlagen, Kabel und Elektrowerkzeuge müssen laut Arbeitsschutzgesetz (ArbSchG) und Unfallverhütungsvorschrift (BGV A3) regelmäßig überprüft werden. [[lkb 22]] Die frühere BGV A3 heißt heute **DGUV Vorschrift 3**. [[dguv3 12]]

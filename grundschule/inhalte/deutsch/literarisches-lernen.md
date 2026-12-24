@@ -6,7 +6,7 @@ klassen: 1, 2, 3, 4
 kurz: Was Kinder an Literatur lernen – Ziele, die elf Aspekte nach Spinner, neun Bezugspunkte, literarische Kompetenz und ästhetische Erfahrung.
 lehrplan: lsa-d12-erschliessen, lsa-d34-erschliessen, he-d-rezipieren, he-d-lesarten, th26-d-textwissen, th10-d-6, kmk-d-tm1, kmk-d-tm3
 bild: deutsch/literarisches-lernen.svg
-buch: spin06ll 6–16 | abraham08 13–24 | duncker99 9–17 | zabka24 1–6 | zabka22 38–41, 65–70 | spin10 236–237
+buch: spin06ll 6–16 | abraham08 13–24 | duncker99 9–17 | zabka24 1–6 | zabka22 38–41, 65–70 | spin10 191, 195, 199, 201, 236–237
 schlagworte: literarisches Lernen, elf Aspekte, Spinner, literarische Kompetenz, Lesekompetenz, poetische Kompetenz, Vorstellungsbildung, Perspektivenübernahme, Fiktionalität, Symbol, Metapher, Gattung, Intertextualität, implizites Lernen, ästhetische Erfahrung, Alterität, Anschlusskommunikation, Erziehung zur Literatur, Erziehung durch Literatur, Bezugspunkte, Zabka, Textauswahl, Klafki, Phasenmodell, Kreft, Fritzsche, Waldmann, Lernziel
 ---
 ## Sachinfo
@@ -117,6 +117,19 @@ Alle drei Felder werden angelegt, bevor das Lesenlernen beginnt; am meisten gilt
 
 ## Bilder
 ![Literarisches Lernen](deutsch/literarisches-lernen.svg)
+
+## Unterrichtsideen
+- **Was bedeutet der Wald?** (Kl. 2–4) Die Kinder sammeln, was ihnen zu „Wald“ einfällt, und überlegen dann, was der Wald für Rotkäppchen oder für Hänsel und Gretel bedeutet. So merken sie, dass ein Wort in einer Geschichte zusätzliche Bedeutung bekommt. [[spin06ll 11]]
+- **Vom Film zum Text** (Kl. 3–4) An einem Filmausschnitt deuten die Kinder Mimik, Gestik, Kleidung und Sprechweise: Was geht in der Figur vor? Danach untersuchen sie eine Textstelle auf dieselbe Weise. [[spin06ll 14]]
+- **Typische Beispiele vergleichen** (Kl. 2–4) Die Kinder lernen typische Märchen oder Fabeln kennen und vergleichen weitere Texte damit, statt Merkmale auswendig zu lernen. [[spin06ll 13]]
+- **Eine Geschichte aus der Sicht einer Figur erzählen** (Kl. 2–4) Das erzählende Kind hält die Figur als selbst gebastelte Pappfigur in der Hand. [[spin10 199]]
+
+## Differenzierung
+- **Hilfen:** Kinder, die sich mit einem selbstständig geführten Lesetagebuch überfordert fühlen, brauchen ermunternde und konstruktive Unterstützung der Lehrkraft. [[spin10 195]]
+- **Fördern:** Vorlesen ist besonders für Kinder wichtig, denen das eigene Lesen schwerfällt: Sie erleben Literatur ohne die Hürde des Entzifferns. [[spin10 195]]
+- **Fordern:** Anspruchsvoller als das einfache Nacherzählen ist das Erzählen aus der Sicht einer Figur. [[spin10 199]]
+- **Auswahl:** Die Kinder wählen aus einer Bücherliste. Wer dasselbe Buch gewählt hat, bildet eine Gruppe und stellt es der Klasse vor. [[spin10 201]]
+- **Mehrsprachigkeit:** Beim Nacherzählen eignen sich Kinder mit Deutsch als Zweitsprache neue Wörter im Zusammenhang der Geschichte an. [[spin10 199]]
 
 ## Wortschatz
 ### Grundbegriffe

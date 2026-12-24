@@ -61,7 +61,7 @@ Manche Pflanzen besitzen **Speicherorgane** wie Zwiebeln oder Knollen, mit denen
 Die meisten Frühblüher wie Tulpen, Narzissen oder Traubenhyazinthen lassen sich vermehren: Nach der Blüte, wenn die Blätter gelblich oder welk sind, werden die Pflanzen ausgegraben. Man findet große **Ersatzzwiebeln** und kleine **Brutzwiebeln**. Am besten pflanzt man sie gleich wieder in verbesserte, mit Kompost versetzte und gedüngte Erde, oder hebt sie bis zum Herbst auf. Aus kleinen Brutzwiebeln werden meist erst nach mehr als 3 Jahren wieder große blühende Pflanzen. Nur Tulpen aus Brut- oder Tochterzwiebeln haben die gleichen Eigenschaften wie die Mutterpflanze, aus Samen entstehen sehr unterschiedlich blühende Pflanzen.
 
 ### Auswahl für den Schulgarten
-Die Tabellen nennen für den Schulgarten besonders geeignete Arten und Sorten. Verwendung: S = Schnittblume, D = Duftpflanze, T = Tastpflanze, Tr = zum Trocknen; Monate in römischen Ziffern. Rosen und Zwergsträucher, die ebenfalls für Rabatten geeignet sind, behandelt das Buch hier nicht. [[lkb 111]] Manche Zierpflanzen sind giftig: Akelei und Rittersporn in der Staudentabelle [[lkb 114]], sehr giftig sind zum Beispiel Eisenhut, Roter Fingerhut und Maiglöckchen. [[gaf 24–25]]
+Die Tabellen nennen für den Schulgarten besonders geeignete Arten und Sorten. Verwendung: S = Schnittblume, D = Duftpflanze, T = Tastpflanze, Tr = zum Trocknen; Monate in römischen Ziffern. Rosen und Zwergsträucher, die ebenfalls für Rabatten geeignet sind, stehen nicht in den Tabellen. [[lkb 111]] Manche Zierpflanzen sind giftig: Akelei und Rittersporn in der Staudentabelle [[lkb 114]], sehr giftig sind zum Beispiel Eisenhut, Roter Fingerhut und Maiglöckchen. [[gaf 24–25]]
 
 **Einjährige Sommerblumen** [[lkb 112]]
 

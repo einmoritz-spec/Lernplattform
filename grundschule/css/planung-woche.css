@@ -48,7 +48,7 @@
 .pw-s.plan{background:color-mix(in srgb,var(--f) 12%,var(--karte));border-left:3px solid var(--f)}
 .pw-s.plan:hover{background:color-mix(in srgb,var(--f) 18%,var(--karte))}
 .pw-s.plan b{font-size:13.5px;font-weight:800;line-height:1.22;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
-.pw-s.plan small{font-size:11.5px;font-weight:700;color:color-mix(in srgb,var(--f) 75%,var(--grau));white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.pw-s.plan small{font-size:11.5px;font-weight:700;color:color-mix(in srgb,var(--f) 62%,var(--tinte));white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .pw-s.vorbei{opacity:.78}
 .pw-s.laeuft{box-shadow:0 0 0 2px var(--akzent)}
 .pw-jetzt{position:absolute;right:7px;top:7px;font-size:10.5px;font-weight:800;color:#fff;background:var(--akzent);border-radius:999px;padding:1px 7px}
@@ -61,7 +61,7 @@
 .pw-s.plan:hover .pw-mehr{opacity:1}
 .pw-mehr:hover{background:color-mix(in srgb,var(--f) 18%,var(--karte));color:var(--tinte)}
 .pw-s.offen{border:1.5px dashed color-mix(in srgb,var(--f) 40%,var(--linie));background:var(--karte);cursor:pointer;padding-right:10px}
-.pw-s.offen .pw-fach{font-size:12.5px;font-weight:800;color:color-mix(in srgb,var(--f) 70%,var(--grau))}
+.pw-s.offen .pw-fach{font-size:12.5px;font-weight:800;color:color-mix(in srgb,var(--f) 70%,var(--tinte))}
 .pw-plan{display:flex;flex-direction:column;font-size:12.5px;font-weight:800;color:var(--akzent);opacity:0;transition:opacity .15s}
 .pw-plan svg{display:none}
 .pw-plan small{font-size:11px;color:var(--grau);font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
@@ -278,10 +278,14 @@ body.ph-auf{overflow:hidden}
   .pw-kopf{gap:8px}
   .pw-wn{margin-left:0;flex:1;justify-content:flex-end}
   .pw-wn span{display:none}
-  .pw-rechts{width:100%;margin:0}
-  .pw-rechts .pl-knopf{flex:1;justify-content:center;padding:0 8px}
-  .pw-rechts .pw-alle span,.pw-rechts #pwNeuE span{display:none}
-  .pw-rechts .pw-alle,.pw-rechts #pwNeuE{flex:none;width:46px;padding:0}
+  /* oben Neue Stunde und Teilen, darunter die drei anderen beschriftet */
+  .pw-rechts{width:100%;margin:0;flex-wrap:wrap}
+  .pw-rechts .pl-knopf{flex:1 1 0;min-width:0;justify-content:center;padding:0 4px;white-space:nowrap}
+  .pw-rechts #pwNeu{order:-2;flex-basis:calc(100% - 60px)}
+  .pw-rechts #pwTeilen{order:-1}
+  .pw-rechts #pwTeilen::after{left:auto;right:0;transform:none}
+  .pw-rechts .pl-knopf:not(#pwNeu){font-size:12.5px}
+  .pw-rechts .pl-knopf:not(#pwNeu) svg{display:none}
   .pw-hk{display:flex;gap:4px}
   .pw-hk button{flex:1;border:0;background:var(--karte);box-shadow:0 1px 2px rgba(30,38,51,.08);border-radius:11px;padding:7px 0;font:800 14px Nunito,sans-serif;color:var(--grau);display:flex;flex-direction:column;align-items:center;cursor:pointer}
   .pw-hk button small{font-size:11px;font-weight:700;color:var(--hell)}

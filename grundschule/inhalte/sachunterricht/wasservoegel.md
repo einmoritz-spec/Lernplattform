@@ -10,7 +10,7 @@ schlagworte: Wasservögel, Ente, Gründeln, Tauchen, Schwan, Gans, Schnabel, Sei
 feld: wasser
 ---
 ## Sachinfo
-Als **Wasservögel** bezeichnet man umgangssprachlich im engeren Sinn Vögel mit Schwimmfüßen, im weiteren Sinn auch andere Vögel, die im oder am Wasser leben. [[spwasv 1]] Verwandtschaftlich gehören sie zu ganz verschiedenen Gruppen, etwa Entenvögel, Reiher, Rallen, Möwen oder Singvögel, wie die Übersicht zeigt. Das Buch stellt **98 Arten** vor, vom Höckerschwan bis zur Rohrammer. Allgemeines über Vögel (Federn, Körperbau, Vogelschutz im Garten) steht im Thema [Vögel](#/thema/sachunterricht/voegel). Hier geht es um das, was Vögel am Wasser besonders macht. Alles Folgende ist aus den Artporträts zusammengetragen. Die Steckbriefe aller Arten stehen unten im Arten-Browser. [[tpw 64–119]]
+Als **Wasservögel** bezeichnet man umgangssprachlich im engeren Sinn Vögel mit Schwimmfüßen, im weiteren Sinn auch andere Vögel, die im oder am Wasser leben. [[spwasv 1]] Verwandtschaftlich gehören sie zu ganz verschiedenen Gruppen, etwa Entenvögel, Reiher, Rallen, Möwen oder Singvögel, wie die Übersicht zeigt. Der Naturführer „Tiere und Pflanzen am Wasser“ stellt **98 Arten** vor, vom Höckerschwan bis zur Rohrammer. Allgemeines über Vögel (Federn, Körperbau, Vogelschutz im Garten) steht im Thema [Vögel](#/thema/sachunterricht/voegel). Hier geht es um das, was Vögel am Wasser besonders macht. Alles Folgende ist aus den Artporträts zusammengetragen. Die Steckbriefe aller Arten stehen unten im Arten-Browser. [[tpw 64–119]]
 
 ### Die Gruppen im Überblick
 | Gruppe | Beispiele | Besonderes | Buchseiten |
@@ -73,7 +73,7 @@ Vögel sind gleichwarm und müssen ihre Körpertemperatur von 38 bis 42 °C auch
 
 - Beim [[art Kormoran]] ist das Gefieder **nicht wasserabweisend**. Er muss es nach jedem Tauchgang trocknen und breitet dazu die Flügel aus. [[tpw 80–81]]
 - Gänse, Enten und Wasseramseln fetten dagegen ihr Gefieder mit dem Sekret der **Bürzeldrüse** ein. Reiher haben nur eine verkümmerte Bürzeldrüse; sie pudern ihr Gefieder mit dem Pulver ständig nachwachsender **Puderdunen**. [[gwf 67]]
-- Die Eiderente polstert ihr Nest mit Daunen. Das Buch erwähnt, dass der Mensch diese Daunen als Füllung für Federbetten und Jacken nutzt. [[tpw 74–75]]
+- Die Eiderente polstert ihr Nest mit Daunen. Der Mensch nutzt diese Daunen als Füllung für Federbetten und Jacken. [[tpw 74–75]]
 - Viele Arten haben ein **Prachtkleid** und ein unscheinbareres **Schlichtkleid**. Bei der [[art Stockente]] hat das Männchen im Prachtkleid einen metallisch grünen Kopf mit weißem Halsring, das Weibchen ist bräunlich. [[tpw 68–69]]
 
 ### Zugvögel, Wintergäste und Jahresvögel
@@ -172,12 +172,12 @@ Mit dem Fernglas an einem Dorfteich oder Stadtpark Wasservögel beobachten: Wer 
 ## Unterrichtsideen
 - **Vogelsteckbrief aus dem Arten-Browser:** Jedes Kind wählt eine Art und gestaltet eine Karte.
 - **Sortieren nach Verhalten:** Bilder von Gründelenten, Tauchenten, Stoßtauchern und Stochern in vier Gruppen legen.
-- **Beobachtungsgang am Teich:** Strichliste (Fernglas), Vergleich im Jahreslauf (Zugvögel kommen und gehen, siehe Tipp im Buch). [[tpw 48]]
+- **Beobachtungsgang am Teich:** Strichliste (Fernglas), Vergleich im Jahreslauf (Zugvögel kommen und gehen). [[tpw 48]]
 - **Fotografieren ohne zu stören:** Dorfteiche und Stadtparks bieten gute Möglichkeiten, Enten, Schwäne, Gänse, Bläss- und Teichhühner zu fotografieren; Serien über das Jahr. [[tpw 51]]
 - **Schilf erkunden:** Wer wohnt im Schilf? Nester, Rufe, Pfahlstellung nachspielen.
 - **Zugrouten auf der Karte:** Weißstorch, Kranich, Küstenseeschwalbe und Fischadler (12 500 km, 40 000 km) nachvollziehen.
 - **Brutröhren im Modell:** Eine Röhre in einem Sandkasten bauen und Länge messen (50–90 cm Eisvogel, 60–70 cm Uferschwalbe).
-- **Vogelstimmen:** Rufe im Buch lautmalerisch nachsprechen („kloo-kloo“, „zii“, „küpp, küpp“).
+- **Vogelstimmen:** Rufe lautmalerisch nachsprechen („kloo-kloo“, „zii“, „küpp, küpp“).
 
 ## Spiele und Methoden
 - **Schnabel-Quiz:** Wer hat welchen Schnabel und welches Futter? Karten zuordnen.
@@ -236,6 +236,6 @@ Mit dem Fernglas an einem Dorfteich oder Stadtpark Wasservögel beobachten: Wer 
 - der Pinguintanz: auffällige Balz der Haubentaucher [[tpw 78–79]]
 
 ## Bücher und Medien
-- Das Buch (tpw) enthält Fotos und Porträts aller Arten.
+- Das Buch „Tiere und Pflanzen am Wasser“ enthält Fotos und Porträts aller Arten.
 - Thema [Vögel](#/thema/sachunterricht/voegel): Körperbau, Federn und Vogelschutz im Garten.
 - Fernglas mit 8–10-facher Vergrößerung für Beobachtungsgänge. [[tpw 51]]

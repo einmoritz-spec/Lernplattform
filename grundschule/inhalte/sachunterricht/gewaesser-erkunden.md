@@ -10,10 +10,10 @@ schlagworte: Exkursion, Packliste, Kescher, Becherlupe, Tümpeln, Fernglas, Beob
 feld: wasser
 ---
 ## Sachinfo
-Dieses Thema ist die Werkzeugkiste für Ausflüge ans Wasser: Was muss mit, wie verhält man sich, wie fängt man Kleintiere schonend und wie beobachtet man Tiere und Pflanzen? Die Tiere und Pflanzen selbst stehen in den anderen Themen des Feldes „Am und im Wasser“. Das Buch richtet sich an Naturfreunde im Allgemeinen, nicht an Schulklassen; Aufsicht und Hygiene ergänzt die Seite nur dort, wo das Buch schweigt (mit Kennzeichnung). [[tpw 46–53]]
+Dieses Thema ist die Werkzeugkiste für Ausflüge ans Wasser: Was muss mit, wie verhält man sich, wie fängt man Kleintiere schonend und wie beobachtet man Tiere und Pflanzen? Die Tiere und Pflanzen selbst stehen in den anderen Themen des Feldes „Am und im Wasser“. [[tpw 46–53]]
 
 ### Packliste
-Das Buch nennt diese Ausrüstung: [[tpw 46]]
+Diese Ausrüstung hilft am Wasser: [[tpw 46]]
 - **Zum Entdecken:** Lupe mit 7–10-facher Vergrößerung oder Becherlupe · Kescher · feines Tee- oder Haushaltssieb · flache Schale oder Eimer für Wassertiere · durchsichtiger Fangbehälter (z. B. Marmeladenglas) · kleine Tüten oder Döschen für Fundstücke · Fernglas · Bestimmungsbuch · Taschenmesser, Pinzette und Pinsel [[tpw 46]]
 - **Zum Festhalten:** Notizblock und Bleistift · Handy oder Kamera [[tpw 46]]
 - **Für den Körper:** passende Kleidung und Schuhe (Wasserschuhe, Stiefel) · Handtuch und Badesachen · Sonnenschutz und Sonnenbrille · Verpflegung · wasserfeste Sitzunterlage [[tpw 46]]
@@ -68,12 +68,12 @@ Alle heimischen Amphibien (Frösche, Kröten, Salamander, Lurche) und alle Libel
 - **Besonders geschützt** (nicht entnehmen, nicht beschädigen) sind unter anderem die heimischen Schwertlilien, Weiße Seerose, Gelbe Teichrose, Seekanne, Wassernuss, Krebsschere, Wasserfeder, Fieberklee, Sumpf-Herzblatt und Schwimmfarn; die Wasser-Lobelie ist zusätzlich **streng geschützt**. [[bartgw 1]] [[bnatsg44 1]]
 
 ### Fernglas
-Ein Fernglas mit **8–10-facher Vergrößerung** ist das ideale Hilfsmittel, um scheue und geschützte Tiere aus großer Entfernung zu beobachten; in der Dämmerung sollte es lichtstark sein. [[tpw 51]] Das Buch nennt diese Beobachtungen:
+Ein Fernglas mit **8–10-facher Vergrößerung** ist das ideale Hilfsmittel, um scheue und geschützte Tiere aus großer Entfernung zu beobachten; in der Dämmerung sollte es lichtstark sein. [[tpw 51]] Gut beobachten lassen sich:
 - **Teiche und Seen:** Schwäne, Blässhühner, Graureiher, Enten und Möwen beim Fressen; [[art Haubentaucher]], [[art Zwergtaucher]], [[art Kormoran]] und [[art Gänsesäger]] tauchen immer wieder nach kleinen Fischen.
 - **Bäche und Flüsse:** mit Glück [[art Wasseramsel]] oder [[art Eisvogel]].
 - **Wattenmeer:** Watvögel und andere Küstenvögel. Auf Helgoland sind [[art Basstölpel]], Dreizehenmöwen und [[art Trottellumme]] zu sehen, an der Ostsee zum Beispiel auf Fehmarn gute Vogelbeobachtungsorte.
 - **Spektive** (Fernrohre mit 20–60-facher Vergrößerung) sind an Küsten und großen Seen wie dem Bodensee sinnvoll, um sehr weit entfernte Wasservögel zu bestimmen. [[tpw 51]]
-- **Amphibien:** Gras-, See- und Teichfrösche sind zur Laichzeit interessant; im Fernglas sieht man die **Schallblasen** der rufenden Männchen (nach dem Artporträt S. 126 hat der Grasfrosch allerdings keine Schallblasen – Widerspruch im Buch). [[tpw 51]]
+- **Amphibien:** Gras-, See- und Teichfrösche sind zur Laichzeit interessant; im Fernglas sieht man die **Schallblasen** der rufenden Männchen (beim Grasfrosch ist die Quelle widersprüchlich: Nach dem Artporträt S. 126 hat er keine Schallblasen). [[tpw 51]]
 - **Insekten:** Libellen und Schmetterlinge; viele Libellen fliegen immer wieder denselben Halm oder Zweig an. [[tpw 51]]
 
 ### Notizbuch, Zeichnen und Handy
@@ -104,7 +104,7 @@ Ein Strandspaziergang an Nord- oder Ostsee wird schnell zur Forschungsreise, vor
 - **Steine:** Donnerkeile (versteinerte Schalenreste ausgestorbener Tintenfische, Belemniten), Bernstein, Hühnergötter (Feuersteine mit Löchern). [[tpw 53]]
 
 ### Bestimmen mit den Zeichnungen der Umschlagklappen
-Das Buch hat auf den Klappen beschriftete Zeichnungen mit den wichtigsten Fachausdrücken. Bei den Bildern lässt sich jede Zeichnung auf eine Fassung ohne Wörter zum Beschriften umschalten; beide stehen auch unter „Bild einfügen“ im Arbeitsblatt-Editor.
+Bei den Bildern stehen beschriftete Zeichnungen mit den wichtigsten Fachausdrücken. Dort lässt sich jede Zeichnung auf eine Fassung ohne Wörter zum Beschriften umschalten; beide stehen auch unter „Bild einfügen“ im Arbeitsblatt-Editor.
 - **Aufbau einer Pflanze:** Blüte, Kelch, Stängel, Narbe, Griffel, Kronblatt, Staubblatt, Fruchtknoten, Kelchblatt, Staubbeutel, Staubfaden, Blattrand, Blattnerven, Blatt, Wurzel (in dieser Reihenfolge von oben nach unten). [[tpw 320–326]]
 - **Sprossaufbau:** aufsteigend, niederliegend, mit Ausläufern, Grundrosette, aufrecht verzweigt. [[tpw 320–326]]
 - **Blütenkrone:** glockig, Lippenblüte, Schmetterlingsblüte, Rachenblüte. [[tpw 320–326]]
@@ -164,7 +164,7 @@ Mit einem kleinen Spaten ein Loch graben und die Schichten betrachten: helle Sch
 - **Naturforscherheft:** über Wochen oder ein Schuljahr Beobachtungsseiten am selben Gewässer führen. [[tpw 48]]
 - **Klappen-Bilder beschriften:** Aufbau einer Pflanze, Vogel, Insekt, Schnecke mit den Fachwörtern beschriften. [[tpw 320–323]]
 - **Blütenfarben-Jagd und Insektenbesuch** (Fernglas). [[tpw 49]]
-- **Müllsammelaktion** am Ufer mit Beutel (das Buch nennt den Müllbeutel zum Einsammeln von Müll am Gewässer). [[tpw 50]]
+- **Müllsammelaktion** am Ufer mit Beutel (ein Müllbeutel gehört zur Ausrüstung). [[tpw 50]]
 - **Strandfunde-Ausstellung** nach einer Küstenfahrt: sortieren, benennen, ausstellen. [[tpw 53]]
 
 ## Spiele und Methoden

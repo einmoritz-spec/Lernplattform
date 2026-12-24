@@ -74,7 +74,7 @@ Tab. 13 nennt einheimische Arten nach Wuchsform: (Unter-)Wasserpflanzen (W), Sch
 | Bachbungen-Ehrenpreis | F, Su | 5–10 | eher am Rand fließender Gewässer, eiförmige, glänzende Blätter, kleine blaue Blüten, bis 30 cm |
 | Fieberklee | F, Su | 5–6 | Ausläufer, dreizählige Blätter (Klee), weiße, gefranste Blüten, bis 30 cm |
 
-Das Buch nennt in der Tabelle außerdem das Veränderliche Pfeilkraut (*Sagittaria latifolia*) und den Kalmus (*Acorus calamus*). [[lkb 83]] Beide sind in Deutschland gebietsfremd, der Kalmus stammt aus Asien [[bfn731 26, 547]]; sie passen nicht zur Forderung nach ausschließlich einheimischen Arten [[lkb 82]] und sind hier weggelassen.
+Im Handbuch „Schulgärten anlegen, pflegen, nutzen“ stehen außerdem das Veränderliche Pfeilkraut (*Sagittaria latifolia*) und der Kalmus (*Acorus calamus*). [[lkb 83]] Beide sind in Deutschland gebietsfremd, der Kalmus stammt aus Asien [[bfn731 26, 547]]; sie passen nicht zur Forderung nach ausschließlich einheimischen Arten [[lkb 82]] und sind hier weggelassen.
 
 ### Pflege des Teichs [[lkb 82]]
 - Solange die Pflanzen klein sind, wachsen im neuen Teich zuerst **Algen**: Das Wasser wird grün (einzellige Grünalgen), Steine überziehen sich braun (Kieselalgen), Algenwatten (fädige Grünalgen) treiben an der Oberfläche. Das ist **völlig normal**, denn bei Licht und viel Mineralstoffen vermehren sich Algen zunächst kräftig.

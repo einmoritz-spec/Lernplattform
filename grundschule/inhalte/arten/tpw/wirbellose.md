@@ -1193,7 +1193,7 @@ Lebt: in Seen, Flüssen und Baggerseen, auf sandigen und schlammigen Böden
 Frisst: Plankton und organische Abfallstoffe, die sie aus dem Wasser filtert
 Herkunft: stammt aus Ostasien, kam in den 1980er-Jahren nach Deutschland und breitet sich stark aus; seit 2003 im Bodensee
 Erkennen: Schale sehr stark gerippt · Neubürger aus Ostasien
-Mehr: Das Buch nennt sie Neubürger aus Ostasien.
+Mehr: Sie ist ein Neubürger aus Ostasien.
 :::
 
 :::steckbrief Miesmuschel [[tpw 184–185]]
