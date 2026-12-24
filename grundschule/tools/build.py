@@ -1400,6 +1400,8 @@ def main():
     # Bilderindex für den Bildbrowser (Galerie, Bild einfügen) gleich mit erneuern
     import bildindex
     bildindex.main()
+    import bildquellen   # Quellen der App-Bilder für die Zeile unten auf dem Arbeitsblatt
+    bildquellen.main()
     return 1 if FEHLER else 0
 
 

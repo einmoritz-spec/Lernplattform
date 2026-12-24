@@ -641,6 +641,8 @@
   function schliessen(behalten) {
     window.HeftMaterial?.zu();
     const st = offen; if (!st) return; offen = null;
+    /* zuletzt gelesene Stelle: Vorschlag, wenn danach ein Ausschnitt aufs Arbeitsblatt kommt (js/blatt/quelle-fragen.js) */
+    try { const z = st.zitat && st.zitat(aktuelleSeite(st)); if (z?.k) localStorage.setItem("gsp.leserZuletzt", JSON.stringify({ t: [z.k.wer.replace(" et al.", " u. a."), z.k.jahr].filter(Boolean).join(" "), s: z.seite, z: Date.now() })); } catch { }
     if (st.verlauf && !behalten && history.state?.pdl) { zurueckIgnorieren++; history.back(); }
     window.removeEventListener("keydown", st.taste, true); st.aufraeumen?.();
     st.beobachter?.forEach(b => b.disconnect()); st.ro?.disconnect(); clearTimeout(st.planT);

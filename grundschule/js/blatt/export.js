@@ -369,11 +369,14 @@ AB.exportWord = async (doc, art) => {
 
     setzeFormat(s.format);
     const teile = [];
-    const props = () => ({ page: { size: { width: TW(AB.masse({ papier: s.papier }).W), height: TW(AB.masse({ papier: s.papier }).H), orientation: quer ? D.PageOrientation.LANDSCAPE : D.PageOrientation.PORTRAIT }, margin: { top: TW(m), bottom: TW(m), left: TW(m), right: TW(m), gutter: TW(heft) } } });
+    /* Bildquellen: Word bricht Seiten selbst um, deshalb stehen alle Quellen des Blatts in der Fußzeile jeder Seite */
+    const quellen = AB.bq.zeile(Lx.seiten.flatMap(p => AB.bq.seite(doc, p).qs));
+    const fuss = () => quellen ? { footers: { default: new D.Footer({ children: [new D.Paragraph({ spacing: { before: 0, after: 0 }, children: [new D.TextRun({ text: quellen, font: "Andika", size: 11, color: hex(FARBE.grau) })] })] }) } } : {};
+    const props = () => ({ page: { size: { width: TW(AB.masse({ papier: s.papier }).W), height: TW(AB.masse({ papier: s.papier }).H), orientation: quer ? D.PageOrientation.LANDSCAPE : D.PageOrientation.PORTRAIT }, margin: { top: TW(m), bottom: TW(m), left: TW(m), right: TW(m), gutter: TW(heft), ...(quellen ? { footer: TW(Math.min(5, m * .6)) } : {}) } } });
     for (const z of zeilen) {
       if (z.umbruch) {
         const f = z.b?.fmt;
-        if ((f === "hoch" || f === "quer") && (f === "quer") !== quer) { teile.push({ properties: props(), children: kinder.splice(0) }); setzeFormat(f); }
+        if ((f === "hoch" || f === "quer") && (f === "quer") !== quer) { teile.push({ properties: props(), ...fuss(), children: kinder.splice(0) }); setzeFormat(f); }
         else kinder.push(new D.Paragraph({ children: [new D.PageBreak()] }));
         continue;
       }
@@ -392,7 +395,7 @@ AB.exportWord = async (doc, art) => {
       kinder.push(W.leer(4));
     }
     if (freiVor.has("_ende")) kinder.push(await freiAbsatz(freiVor.get("_ende")));
-    teile.push({ properties: props(), children: kinder });
+    teile.push({ properties: props(), ...fuss(), children: kinder });
     return teile;
   }
 

@@ -7,10 +7,10 @@ const setzeOhne = an => { try { an ? localStorage.setItem(KEY, "1") : localStora
 const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text) e.textContent = text; return e; };
 const MUELL = '<svg viewBox="0 0 24 24"><path d="M4 7h16M9 7V4.5h6V7M6.5 7l1 12.5h9l1-12.5M10 10.5v5.5M14 10.5v5.5"/></svg>';
 
-/* Liefert true bei Zustimmung. merkbar: mit Haken „Nicht mehr fragen“ (nur für Löschen, das sich zurückholen lässt). */
-function frage({ titel, text = "", ja = "Löschen", merkbar = false, icon = ja === "Löschen" }) {
+/* Liefert true bei Zustimmung. nein: eigene Beschriftung des zweiten Knopfs – dann heißt false „zweiter Knopf“ und null „geschlossen“. merkbar: mit Haken „Nicht mehr fragen“ (nur für Löschen, das sich zurückholen lässt). */
+function frage({ titel, text = "", ja = "Löschen", merkbar = false, icon = ja === "Löschen", nein: neinText = "" }) {
   if (merkbar && ohne()) return Promise.resolve(true);
-  if (document.querySelector(".ab-frage")) return Promise.resolve(false);
+  if (document.querySelector(".ab-frage")) return Promise.resolve(neinText ? null : false);
   return new Promise(fertig => {
     const vorher = document.activeElement;
     const bg = el("div", "ab-frage"), box = el("div", "ab-frage-box");
@@ -20,18 +20,18 @@ function frage({ titel, text = "", ja = "Löschen", merkbar = false, icon = ja =
     if (text) box.append(el("p", "", text));
     let haken = null;
     if (merkbar) { const l = el("label", "ab-frage-merk"); haken = el("input"); haken.type = "checkbox"; l.append(haken, el("span", "", "Nicht mehr fragen")); box.append(l); }
-    const reihe = el("div", "ab-frage-knoepfe"), nein = el("button", "nein", "Abbrechen"), ok = el("button", "ja", ja);
+    const reihe = el("div", "ab-frage-knoepfe"), nein = el("button", "nein", neinText || "Abbrechen"), ok = el("button", "ja", ja);
     nein.type = ok.type = "button"; reihe.append(nein, ok); box.append(reihe); bg.append(box); document.body.append(bg);
     const zu = wert => {
       if (wert && haken?.checked) setzeOhne(true);
       removeEventListener("keydown", taste, true); removeEventListener("hashchange", weg); bg.remove();
       vorher?.focus?.({ preventScroll: true }); fertig(wert);
     };
-    const weg = () => zu(false);
+    const zuOhne = neinText ? null : false, weg = () => zu(zuOhne);
     /* Solange das Fenster offen ist, kommen keine Tasten beim Editor an */
     const taste = e => {
       e.stopImmediatePropagation();
-      if (e.key === "Escape") { e.preventDefault(); zu(false); return; }
+      if (e.key === "Escape") { e.preventDefault(); zu(zuOhne); return; }
       if (e.key === "Tab") {
         const ziele = [...box.querySelectorAll("input, button")], i = ziele.indexOf(document.activeElement);
         e.preventDefault(); ziele[(i + (e.shiftKey ? -1 : 1) + ziele.length) % ziele.length].focus();
@@ -42,7 +42,7 @@ function frage({ titel, text = "", ja = "Löschen", merkbar = false, icon = ja =
     };
     addEventListener("keydown", taste, true); addEventListener("hashchange", weg);
     nein.onclick = () => zu(false); ok.onclick = () => zu(true);
-    bg.onpointerdown = e => { if (e.target === bg) { e.preventDefault(); zu(false); } };
+    bg.onpointerdown = e => { if (e.target === bg) { e.preventDefault(); zu(zuOhne); } };
     bg.onclick = e => e.stopPropagation();
     ok.focus();
   });
