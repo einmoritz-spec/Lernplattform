@@ -583,11 +583,13 @@
    },
    "bs": [
     {
-     "typ": "text",
-     "text": "**Unser Posten** (Gruppe: ........)"
+     "text": "**Unser Posten** (Gruppe: ........)",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Unser Posten liegt in Planquadrat",
@@ -609,33 +611,39 @@
      "align": "links",
      "breiten": "gleich",
      "linien": "alle",
-     "farbe": "grau"
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "abstand",
-     "h": 6
+     "h": 6,
+     "typ": "abstand"
     },
     {
-     "typ": "text",
-     "text": "**Testlauf:** Die andere Gruppe hat den Posten gefunden:  ☐ sofort   ☐ nach Suchen   ☐ nicht\nWoran lag es?  ☐ Karte ungenau   ☐ Karte falsch gelesen\nSo verbessern wir unsere Beschreibung:"
+     "text": "**Testlauf:** Die andere Gruppe hat den Posten gefunden:  ☐ sofort   ☐ nach Suchen   ☐ nicht\nWoran lag es?  ☐ Karte ungenau   ☐ Karte falsch gelesen\nSo verbessern wir unsere Beschreibung:",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "linien",
      "z": 3,
      "lin": "4",
      "modus": "leer",
-     "text": ""
+     "text": "",
+     "typ": "linien"
     },
     {
-     "typ": "abstand",
-     "h": 5
+     "h": 5,
+     "typ": "abstand"
     },
     {
-     "typ": "text",
-     "text": "**Für Plan-Profis:** Zeichnet hier euren Plan aus Schrittmaßen (ein Kästchen sind 10 Schritte)."
+     "text": "**Für Plan-Profis:** Zeichnet hier euren Plan aus Schrittmaßen (ein Kästchen sind 10 Schritte).",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "",
@@ -699,17 +707,20 @@
      "align": "links",
      "breiten": "gleich",
      "linien": "alle",
-     "farbe": "grau"
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
      "typ": "umbruch"
     },
     {
-     "typ": "text",
-     "text": "**Laufkarte für Klasse 2:** Dreht den Plan so, wie der Schulhof vor euch liegt. Holt an jedem Posten den Stempel."
+     "text": "**Laufkarte für Klasse 2:** Dreht den Plan so, wie der Schulhof vor euch liegt. Holt an jedem Posten den Stempel.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Posten",
@@ -761,7 +772,8 @@
      "align": "links",
      "breiten": "inhalt",
      "linien": "alle",
-     "farbe": "grau"
+     "farbe": "grau",
+     "typ": "tabelle"
     }
    ]
   }

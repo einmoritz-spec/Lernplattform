@@ -555,26 +555,26 @@
    },
    "bs": [
     {
-     "typ": "text",
      "text": "**1** Das Wasser auf der Erde ist ständig unterwegs. Wenn die Sonne scheint, erwärmt sie das Wasser in Meeren, Seen und Flüssen. Auch auf dem Boden und auf Pflanzen liegt Wasser. Ein Teil davon verdunstet: Es wird zu unsichtbarem Wasserdampf und steigt mit der warmen Luft nach oben.\n**2** Hoch oben ist die Luft kühler. Sie kann dort nicht mehr so viel Wasserdampf halten. Deshalb wird ein Teil davon wieder flüssig, er kondensiert. Dabei entstehen winzige Wassertröpfchen. Sie sind so klein, dass sie in der Luft schweben. Sehr viele Tröpfchen zusammen sehen wir als Wolke. Der Wind treibt die Wolken oft weit über das Land.\n**3** In der Wolke stoßen Tröpfchen zusammen und werden größer. Irgendwann sind sie zu schwer zum Schweben. Dann fallen sie als Regen auf die Erde. Ist die Luft sehr kalt, entstehen in der Wolke kleine Eiskristalle. Sie fallen als Schnee.\n**4** Ein Teil des Regens versickert im Boden. Das Wasser dringt durch Erde, Sand und Kies, bis eine dichte Schicht es aufhält. Dort sammelt es sich als Grundwasser. Aus Grundwasser wird viel Trinkwasser gewonnen. Ein anderer Teil des Regens fließt in Bäche und Flüsse und schließlich wieder ins Meer. Weil der Weg immer wieder von vorn beginnt, spricht man vom Wasserkreislauf.",
      "align": "links",
      "gr": "normal",
-     "zeilenNr": true
+     "zeilenNr": true,
+     "typ": "text"
     },
     {
-     "typ": "aufgabe",
      "anw": "Wenn noch Zeit ist: Zeichne hier den Weg des Wassers mit Pfeilen. Schreibe an jeden Pfeil ein Wort aus dem Text.",
      "loesung": "",
      "niveau": 0,
      "z": 0,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "linien",
      "z": 8,
      "lin": "0",
      "modus": "leer",
-     "text": ""
+     "text": "",
+     "typ": "linien"
     }
    ]
   },
@@ -589,68 +589,68 @@
    },
    "bs": [
     {
-     "typ": "aufgabe",
      "anw": "Was geschieht mit einem Teil des Wassers, wenn die Sonne es erwärmt? Zeile:",
      "loesung": "Es verdunstet und wird zu Wasserdampf.",
      "niveau": 1,
      "z": 1,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Woraus besteht eine Wolke? Zeile:",
      "loesung": "Aus sehr vielen winzigen Wassertröpfchen.",
      "niveau": 1,
      "z": 1,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Was fällt aus der Wolke, wenn die Luft sehr kalt ist? Zeile:",
      "loesung": "Schnee.",
      "niveau": 1,
      "z": 1,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Warum entstehen die Tröpfchen erst hoch oben? Zeile:",
      "loesung": "Dort ist die Luft kühler und kann nicht so viel Wasserdampf halten.",
      "niveau": 2,
      "z": 1,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Warum fallen die Tröpfchen nicht sofort aus der Wolke? Zeile:",
      "loesung": "Sie sind so klein, dass sie schweben. Erst größere sind zu schwer.",
      "niveau": 2,
      "z": 1,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Warum heißt der Weg des Wassers Kreislauf? Zeile:",
      "loesung": "Weil er immer wieder von vorn beginnt.",
      "niveau": 2,
      "z": 1,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Warum darf man kein Öl und kein Gift auf den Boden kippen? Begründe mit dem Text. Zeile:",
      "loesung": "Es kann versickern und ins Grundwasser gelangen, aus dem Trinkwasser gewonnen wird.",
      "niveau": 3,
      "z": 2,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Stelle selbst eine Frage, die der Text beantwortet. Dein Partnerkind sucht die Zeile.",
      "loesung": "Eigene Frage.",
      "niveau": 3,
      "z": 1,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   },
@@ -665,8 +665,6 @@
    },
    "bs": [
     {
-     "typ": "tabelle",
-     "anw": "Schreibt nach jedem Abschnitt auf.",
      "zellen": [
       [
        "Abschnitt",
@@ -694,18 +692,20 @@
      "kopf": true,
      "zh": 46,
      "align": "links",
-     "senk": "oben",
      "breiten": "gleich",
      "linien": "alle",
-     "farbe": "grau"
+     "farbe": "grau",
+     "typ": "tabelle",
+     "anw": "Schreibt nach jedem Abschnitt auf.",
+     "senk": "oben"
     },
     {
-     "typ": "aufgabe",
      "anw": "Am schwersten fiel uns diese Aufgabe, weil …",
      "loesung": "Zum Beispiel: Zusammenfassen, weil viel im Abschnitt stand.",
      "niveau": 0,
      "z": 3,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   }

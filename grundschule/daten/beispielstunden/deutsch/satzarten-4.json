@@ -670,20 +670,21 @@
    },
    "bs": [
     {
-     "typ": "kasten",
      "titel": "Satzarten",
      "text": "Aussage .   Frage ?   Aufforderung . oder !   Ausruf !",
-     "stil": "merk"
+     "stil": "merk",
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "aufgabe",
      "anw": "Setze das Satzschlusszeichen und bestimme die Satzart.",
+     "loesung": "",
+     "niveau": 0,
      "z": 0,
      "lin": "4",
-     "loesung": ""
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Satz",
@@ -725,18 +726,21 @@
      "sp": 3,
      "kopf": true,
      "zh": 11,
+     "align": "links",
      "breiten": "inhalt",
-     "linien": "alle"
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "aufgabe",
      "anw": "Befragt andere. Schreibt ihre Sätze auf.",
+     "loesung": "",
+     "niveau": 0,
      "z": 0,
      "lin": "4",
-     "loesung": ""
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Wen haben wir gefragt?",
@@ -773,40 +777,46 @@
      "sp": 3,
      "kopf": true,
      "zh": 15,
+     "align": "links",
      "breiten": "inhalt",
-     "linien": "alle"
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
      "typ": "umbruch"
     },
     {
-     "typ": "aufgabe",
      "anw": "Unsere Bitte:",
+     "loesung": "die Tür schließen",
+     "niveau": 0,
      "z": 1,
      "lin": "4",
-     "loesung": "die Tür schließen"
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "So sagen wir es zu Person 1:",
+     "loesung": "Zur Freundin: Machst du mal die Tür zu?",
+     "niveau": 0,
      "z": 3,
      "lin": "4",
-     "loesung": "Zur Freundin: Machst du mal die Tür zu?"
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "So sagen wir es zu Person 2:",
+     "loesung": "Zur Schulleiterin: Könnten Sie bitte die Tür schließen?",
+     "niveau": 0,
      "z": 3,
      "lin": "4",
-     "loesung": "Zur Schulleiterin: Könnten Sie bitte die Tür schließen?"
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Erfinde ein Missverständnis: Jemand hört nur die Satzart. Wie sagst du es besser?",
+     "loesung": "„Kannst du mir den Stift geben?“ „Ja.“ Er gibt ihn nicht. Besser: „Gib mir bitte den Stift.“",
+     "niveau": 3,
      "z": 6,
      "lin": "4",
-     "loesung": "„Kannst du mir den Stift geben?“ „Ja.“ Er gibt ihn nicht. Besser: „Gib mir bitte den Stift.“",
-     "niveau": 3
+     "typ": "aufgabe"
     },
     {
      "anw": "**Zum Schluss:** Schreibe eine Aussage, die eigentlich eine Bitte ist. Woran merkt man, was gemeint ist?",

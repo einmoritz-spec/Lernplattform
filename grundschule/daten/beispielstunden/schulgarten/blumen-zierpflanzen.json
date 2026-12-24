@@ -822,18 +822,20 @@
      "typ": "tabelle"
     },
     {
-     "typ": "aufgabe",
      "anw": "Warum passt euer Beet so? Begründet mit zwei Blumen.",
+     "loesung": "Zum Beispiel: Das Schneeglöckchen blüht schon im März. Die Sonnenblume steht hinten, weil sie hoch wird.",
+     "niveau": 0,
      "z": 2,
      "lin": "4",
-     "loesung": "Zum Beispiel: Das Schneeglöckchen blüht schon im März. Die Sonnenblume steht hinten, weil sie hoch wird."
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Prüfgruppe: Schreibt eine Stärke und einen Tipp.",
+     "loesung": "Zum Beispiel: Jeden Monat blühen zwei. Tipp: Die niedrige Blume nach vorne.",
+     "niveau": 0,
      "z": 2,
      "lin": "4",
-     "loesung": "Zum Beispiel: Jeden Monat blühen zwei. Tipp: Die niedrige Blume nach vorne."
+     "typ": "aufgabe"
     }
    ]
   },
@@ -855,12 +857,12 @@
      "modus": "leben",
      "n": 6,
      "items": [
-      "Sonnenblume",
-      "Wald-Vergissmeinnicht",
-      "Gewöhnliche Pfingstrose",
-      "Kornblume",
       "Kleines Schneeglöckchen",
-      "Woll-Ziest"
+      "Gewöhnliche Pfingstrose",
+      "Wald-Vergissmeinnicht",
+      "Kornblume",
+      "Woll-Ziest",
+      "Sonnenblume"
      ],
      "fest": true,
      "speicher": true,
@@ -869,47 +871,63 @@
      "loesText": true,
      "typ": "blumen",
      "mix": [
-      0.10754120567652592,
-      0.13495908915192434,
-      0.1704188136290109,
-      0.9842924033885697,
-      0.15928177005826227,
-      0.05439588337471024,
-      0.1895482027150206,
-      0.7677116400337777,
-      0.1336839470415777,
-      0.3751584606570896,
-      0.2640235125345386,
-      0.12403827961533453,
-      0.1106098441794039,
-      0.45213285814688087,
-      0.7237136449866591,
-      0.45480628006416235,
-      0.752873892960459,
-      0.7100240672624679,
-      0.5446223054394086,
-      0.4043914495245615,
-      0.8257640348748493,
-      0.45944176054523944,
-      0.9383643645185875,
-      0.7758623597233774,
-      0.5266348505020129,
-      0.6156770056543752,
-      0.9097599435046252,
-      0.23780881354286776,
-      0.819094792801471,
-      0.027347751018985456
+      0.4887165913846031,
+      0.0716207806319411,
+      0.44036284258144665,
+      0.717431573305246,
+      0.5422439756210502,
+      0.528965831179695,
+      0.9081155935627663,
+      0.3784350462841477,
+      0.23528156928454447,
+      0.13360350681475675,
+      0.7798149545902779,
+      0.20207430882226263,
+      0.3893237139815867,
+      0.3351999224756015,
+      0.9402817874290369,
+      0.8445178621252313,
+      0.6425783075454828,
+      0.9724440034965172,
+      0.8610037310748091,
+      0.37609315864226356,
+      0.2273319277602186,
+      0.17763856302373604,
+      0.381087640347595,
+      0.974578071084505,
+      0.7337767520069158,
+      0.8552338638575879,
+      0.6498938878918381,
+      0.42707610100290627,
+      0.47712040673259504,
+      0.053413733577266975
      ],
      "_items": [
-      "Sonnenblume",
-      "Wald-Vergissmeinnicht",
-      "Gewöhnliche Pfingstrose",
-      "Kornblume",
       "Kleines Schneeglöckchen",
-      "Woll-Ziest"
+      "Gewöhnliche Pfingstrose",
+      "Wald-Vergissmeinnicht",
+      "Kornblume",
+      "Woll-Ziest",
+      "Sonnenblume"
      ],
      "_n": 6,
-     "_sig": "[[\"Sonnenblume\",\"Wald-Vergissmeinnicht\",\"Gewöhnliche Pfingstrose\",\"Kornblume\",\"Kleines Schneeglöckchen\",\"Woll-Ziest\"],\"leben\",6,true]"
+     "_sig": "[[\"Kleines Schneeglöckchen\",\"Gewöhnliche Pfingstrose\",\"Wald-Vergissmeinnicht\",\"Kornblume\",\"Woll-Ziest\",\"Sonnenblume\"],\"leben\",6,true]",
+     "perm": [
+      4,
+      0,
+      2,
+      1,
+      5,
+      3
+     ],
+     "perm2": [
+      1,
+      2,
+      0,
+      5,
+      3,
+      4
+     ]
     },
     {
      "anw": "Welche Blumen in eurem Beet müsst ihr jedes Jahr neu säen? Schreibe sie auf.",

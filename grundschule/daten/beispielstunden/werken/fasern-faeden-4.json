@@ -637,14 +637,13 @@
    },
    "bs": [
     {
-     "typ": "text",
      "text": "**Zwei Stoffe, zwei Baupläne.** Ziehe sacht an jedem Stoff. Schau dann mit der Lupe.",
      "align": "links",
      "gr": "normal",
-     "zeilenNr": false
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Stoff",
@@ -672,54 +671,54 @@
      "align": "links",
      "breiten": "inhalt",
      "linien": "alle",
-     "farbe": "grau"
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "bild",
      "src": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 240 170' fill='none' stroke='%231e2633' stroke-width='3' stroke-linejoin='round' stroke-linecap='round'><path d='M36 44h164v14H36zM36 72h164v14H36zM36 100h164v14H36zM36 128h164v14H36z' fill='%235b7fa6' stroke='none'/><path d='M50 28h16v132h-16zM80 28h16v132h-16zM110 28h16v132h-16zM140 28h16v132h-16zM170 28h16v132h-16z' fill='%23e6c48f' stroke-width='1.5'/><path d='M50 44h16v14h-16zM110 44h16v14h-16zM170 44h16v14h-16zM80 72h16v14h-16zM140 72h16v14h-16zM50 100h16v14h-16zM110 100h16v14h-16zM170 100h16v14h-16zM80 128h16v14h-16zM140 128h16v14h-16z' fill='%235b7fa6' stroke-width='1.5'/><g fill='%231e2633' stroke='none' font-size='20'><text x='112' y='20'>A</text><text x='12' y='108'>B</text></g></svg>",
      "ratio": 0.7083333333333334,
      "breite": 38,
      "align": "mitte",
      "rahmen": false,
-     "unter": ""
+     "unter": "",
+     "typ": "bild"
     },
     {
-     "typ": "aufgabe",
      "anw": "Welche Fäden sind A, welche sind B? Schreibe Kette und Schuss.",
      "loesung": "A: Kette (Längsfäden). B: Schuss (Querfäden).",
      "niveau": 0,
      "z": 2,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "**Für Profis:** Die Längsfäden sind hell, die Querfäden dunkel. Male im Gitter, welches Muster entsteht.",
      "loesung": "Ein Schachbrett: Helle und dunkle Kästchen wechseln in jeder Reihe und in jeder Spalte.",
      "niveau": 3,
      "z": 0,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "bild",
      "src": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 182 182' fill='none' stroke='%231e2633' stroke-width='3' stroke-linejoin='round' stroke-linecap='round'><rect x='1' y='1' width='180' height='180' stroke-width='2'/><path d='M31 1v180M1 31h180' stroke-width='1'/><path d='M61 1v180M1 61h180' stroke-width='1'/><path d='M91 1v180M1 91h180' stroke-width='1'/><path d='M121 1v180M1 121h180' stroke-width='1'/><path d='M151 1v180M1 151h180' stroke-width='1'/></svg>",
      "ratio": 1,
      "breite": 26,
      "align": "mitte",
      "rahmen": false,
-     "unter": ""
+     "unter": "",
+     "typ": "bild"
     },
     {
      "typ": "umbruch"
     },
     {
-     "typ": "text",
      "text": "**Prüfe deinen Flicken.** Ein anderes Kind prüft mit. Kreuzt an.",
      "align": "links",
      "gr": "normal",
-     "zeilenNr": false
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Prüfpunkt",
@@ -754,28 +753,29 @@
      "align": "links",
      "breiten": "inhalt",
      "linien": "alle",
-     "farbe": "grau"
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "aufgabe",
      "anw": "Stopfen ist kleines Weben, weil …",
      "loesung": "Beispiel: … ich zuerst Längsfäden als Kette spanne und dann den Schuss abwechselnd darüber und darunter führe.",
      "niveau": 0,
      "z": 2,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Die Jeans hat ein Loch am Knie. Flicken oder nicht? Entscheide und nenne zwei Gründe.",
      "loesung": "Beispiel: Ich flicke sie, weil es meine Lieblingshose ist und weil ich so keinen neuen Stoff brauche. Auch eine andere Entscheidung mit Gründen ist richtig.",
      "niveau": 0,
      "z": 4,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "selbst",
      "text": "So gut gelingt mir das Stopfen:",
-     "art": "smileys"
+     "art": "smileys",
+     "typ": "selbst"
     }
    ]
   }

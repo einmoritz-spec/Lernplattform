@@ -130,6 +130,8 @@ html.gs-dunkel .pl-summe.ab{background:#4a4128;color:#f4d98a}
   .pl-druck table{width:100%;border-collapse:collapse}
   .pl-druck th{background:#e8f0fd;text-align:left;font-size:9pt}
   .pl-druck th,.pl-druck td{border:.6pt solid #b9c2d0;padding:4pt 5pt;vertical-align:top}
+  .pl-druck .pl-d-verlauf{table-layout:fixed}.pl-druck .pl-d-verlauf td,.pl-druck .pl-d-verlauf th{hyphens:auto;overflow-wrap:break-word;padding:3pt 4pt}
+  .pl-druck .pl-d-verlauf small{hyphens:manual}
   .pl-druck tr{break-inside:avoid}
   .pl-druck .seite-link,.pl-druck .quelle{display:none}
 }

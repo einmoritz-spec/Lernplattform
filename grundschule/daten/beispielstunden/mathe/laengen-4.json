@@ -551,7 +551,6 @@
    },
    "bs": [
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Mein 1-km-Tipp: So weit ist es bis",
@@ -564,14 +563,18 @@
      "zh": 10,
      "align": "links",
      "breiten": "gleich",
-     "linien": "alle"
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "text",
-     "text": "**Mein 100-m-Gang** (50 m hin und 50 m zurück)"
+     "text": "**Mein 100-m-Gang** (50 m hin und 50 m zurück)",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "",
@@ -600,14 +603,18 @@
      "zh": 9,
      "align": "mitte",
      "breiten": "gleich",
-     "linien": "alle"
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "text",
-     "text": "**Von 100 m zu 1 km:** 1 Minute hat 60 Sekunden."
+     "text": "**Von 100 m zu 1 km:** 1 Minute hat 60 Sekunden.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Stücke zu 100 m",
@@ -652,31 +659,33 @@
      "zh": 9,
      "align": "mitte",
      "breiten": "gleich",
-     "linien": "alle"
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "aufgabe",
      "anw": "Für 1 km brauche ich etwa wie viele Minuten?",
      "loesung": "Zum Beispiel: 800 Sekunden sind 13 Minuten 20 Sekunden, also etwa 13 Minuten.",
      "niveau": 1,
      "z": 2,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Zum Sportplatz sind es 650 m, von dort zum Park noch 700 m. Wie weit ist der ganze Weg? Schreibe in m und in km mit Komma.",
      "loesung": "650 m + 700 m = 1350 m = 1,35 km",
      "niveau": 2,
      "z": 2,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Warum ist der 1-km-Streifen auf dem Plan kürzer als dein Fußweg zum Ziel?",
      "loesung": "Der Streifen geht gerade, der Weg macht Kurven und Umwege um Häuser.",
      "niveau": 3,
      "z": 2,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   }

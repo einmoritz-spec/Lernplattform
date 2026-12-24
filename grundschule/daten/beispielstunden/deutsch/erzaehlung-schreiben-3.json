@@ -586,10 +586,13 @@
    },
    "bs": [
     {
-     "typ": "bild",
      "src": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1010 1240' width='1010' height='1240' fill='none' stroke='%23222' stroke-width='5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M10 10 H340 V1225 H10 Z' stroke-width='4'/%3E%3Ccircle cx='175' cy='48' r='17' fill='%23222'/%3E%3Cpath d='M35 1080 H315 M35 1180 H315' stroke='%23888' stroke-width='3'/%3E%3Cpath d='M340 10 H670 V1225 H340 Z' stroke-width='4'/%3E%3Ccircle cx='475' cy='48' r='17' fill='%23222'/%3E%3Ccircle cx='535' cy='48' r='17' fill='%23222'/%3E%3Cpath d='M365 1080 H645 M365 1180 H645' stroke='%23888' stroke-width='3'/%3E%3Cg transform='translate(378 450) scale(1.05)'%3E%3Cpath d='M30 120 L150 95 L165 185 L45 215 Z' fill='%23d5dbdb'/%3E%3Cpath d='M150 95 C175 110 185 160 165 185'/%3E%3Cpath d='M30 120 C10 140 20 200 45 215 C65 195 55 135 30 120 Z' fill='%23aab7b8'/%3E%3Cpath d='M60 105 C85 40 150 40 148 96'/%3E%3Cpath d='M20 222 C-10 250 40 268 90 258 C150 272 200 250 180 230 C150 208 120 232 90 222 C60 212 40 208 20 222 Z' fill='%23aed6f1'/%3E%3Cg transform='translate(200 240) scale(1)'%3E%3Cpath d='M0 16 C-12 12 -14 -2 0 -4 C14 -2 12 12 0 16 Z' fill='%23777'/%3E%3Ccircle cx='-15' cy='-8' r='5' fill='%23777'/%3E%3Ccircle cx='-5' cy='-17' r='5' fill='%23777'/%3E%3Ccircle cx='7' cy='-16' r='5' fill='%23777'/%3E%3Ccircle cx='16' cy='-6' r='5' fill='%23777'/%3E%3C/g%3E%3Cg transform='translate(232 215) scale(1)'%3E%3Cpath d='M0 16 C-12 12 -14 -2 0 -4 C14 -2 12 12 0 16 Z' fill='%23777'/%3E%3Ccircle cx='-15' cy='-8' r='5' fill='%23777'/%3E%3Ccircle cx='-5' cy='-17' r='5' fill='%23777'/%3E%3Ccircle cx='7' cy='-16' r='5' fill='%23777'/%3E%3Ccircle cx='16' cy='-6' r='5' fill='%23777'/%3E%3C/g%3E%3Cg transform='translate(225 170) scale(1)'%3E%3Cpath d='M0 16 C-12 12 -14 -2 0 -4 C14 -2 12 12 0 16 Z' fill='%23777'/%3E%3Ccircle cx='-15' cy='-8' r='5' fill='%23777'/%3E%3Ccircle cx='-5' cy='-17' r='5' fill='%23777'/%3E%3Ccircle cx='7' cy='-16' r='5' fill='%23777'/%3E%3Ccircle cx='16' cy='-6' r='5' fill='%23777'/%3E%3C/g%3E%3Cg transform='translate(258 148) scale(1)'%3E%3Cpath d='M0 16 C-12 12 -14 -2 0 -4 C14 -2 12 12 0 16 Z' fill='%23777'/%3E%3Ccircle cx='-15' cy='-8' r='5' fill='%23777'/%3E%3Ccircle cx='-5' cy='-17' r='5' fill='%23777'/%3E%3Ccircle cx='7' cy='-16' r='5' fill='%23777'/%3E%3Ccircle cx='16' cy='-6' r='5' fill='%23777'/%3E%3C/g%3E%3C/g%3E%3Cpath d='M670 10 H1000 V1225 H670 Z' stroke-width='4'/%3E%3Ccircle cx='775' cy='48' r='17' fill='%23222'/%3E%3Ccircle cx='835' cy='48' r='17' fill='%23222'/%3E%3Ccircle cx='895' cy='48' r='17' fill='%23222'/%3E%3Cpath d='M695 1080 H975 M695 1180 H975' stroke='%23888' stroke-width='3'/%3E%3Cpath d='M340 10 V1240 M670 10 V1240' stroke-dasharray='14 14' stroke='%23666'/%3E%3C/svg%3E",
      "ratio": 1.228,
-     "breite": 100
+     "breite": 100,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "typ": "bild"
     }
    ]
   }

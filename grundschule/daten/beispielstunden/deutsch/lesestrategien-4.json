@@ -525,14 +525,13 @@
    },
    "bs": [
     {
-     "typ": "text",
      "text": "Lies Satz für Satz. Lege auf jede Stolperstelle ein Steinchen.",
      "align": "links",
      "gr": "normal",
-     "zeilenNr": false
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Stein",
@@ -566,21 +565,21 @@
      "zl": 7,
      "sp": 2,
      "kopf": true,
+     "zh": 13,
      "align": "links",
      "breiten": "inhalt",
      "linien": "alle",
      "farbe": "grau",
-     "zh": 13
+     "typ": "tabelle"
     },
     {
-     "typ": "text",
      "text": "Schreibe zwei Stolperwörter auf. Kreise die Hilfe ein, die geklappt hat.",
      "align": "links",
      "gr": "normal",
-     "zeilenNr": false
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Mein Stolperwort",
@@ -598,18 +597,19 @@
      "zl": 3,
      "sp": 2,
      "kopf": true,
+     "zh": 14,
      "align": "links",
      "breiten": "gleich",
      "linien": "alle",
      "farbe": "grau",
-     "zh": 14
+     "typ": "tabelle"
     },
     {
-     "typ": "kasten",
      "titel": "Neuer Absatz: Lies mit deinem Lesezeichen",
      "text": "Im Win·ter hält das Eich·hörn·chen Win·ter·ru·he. Es schläft viel. Ab und zu wacht es auf und sucht sei·ne Ver·ste·cke. Da·bei hilft ihm sein Ge·ruchs·sinn. Man·che Nüs·se fin·det es nicht wie·der. Dar·aus kön·nen neu·e Ha·sel·sträu·cher wach·sen.",
      "stil": "tipp",
-     "align": "links"
+     "align": "links",
+     "typ": "kasten"
     }
    ]
   },
@@ -624,14 +624,13 @@
    },
    "bs": [
     {
-     "typ": "text",
      "text": "Lies Satz für Satz. Lege auf jede Stolperstelle ein Steinchen.",
      "align": "links",
      "gr": "normal",
-     "zeilenNr": false
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Stein",
@@ -665,21 +664,21 @@
      "zl": 7,
      "sp": 2,
      "kopf": true,
+     "zh": 11,
      "align": "links",
      "breiten": "inhalt",
      "linien": "alle",
      "farbe": "grau",
-     "zh": 11
+     "typ": "tabelle"
     },
     {
-     "typ": "text",
      "text": "Schreibe zwei Stolperwörter auf. Kreise die Hilfe ein, die geklappt hat.",
      "align": "links",
      "gr": "normal",
-     "zeilenNr": false
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Mein Stolperwort",
@@ -697,26 +696,27 @@
      "zl": 3,
      "sp": 2,
      "kopf": true,
+     "zh": 12,
      "align": "links",
      "breiten": "gleich",
      "linien": "alle",
      "farbe": "grau",
-     "zh": 12
+     "typ": "tabelle"
     },
     {
-     "typ": "aufgabe",
      "anw": "Was ist ein Kobel? Erkläre mit den Sätzen. Prüfe im Wörterbuch.",
      "loesung": "Ein Kobel ist das Nest eines Eichhörnchens.",
      "niveau": 3,
      "z": 1,
-     "lin": "2"
+     "lin": "2",
+     "typ": "aufgabe"
     },
     {
-     "typ": "kasten",
      "titel": "Neuer Absatz: Lies mit deinem Lesezeichen",
      "text": "Im Winter hält das Eichhörnchen Winterruhe. Es schläft viel. Ab und zu wacht es auf und sucht seine Verstecke. Dabei hilft ihm sein Geruchssinn. Manche Nüsse findet es nicht wieder. Daraus können neue Haselsträucher wachsen.",
      "stil": "tipp",
-     "align": "links"
+     "align": "links",
+     "typ": "kasten"
     }
    ]
   }

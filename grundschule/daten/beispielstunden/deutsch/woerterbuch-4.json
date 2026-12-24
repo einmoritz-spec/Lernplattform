@@ -656,19 +656,14 @@
    },
    "bs": [
     {
-     "typ": "aufgabe",
      "anw": "Unsere vier Prüfpunkte",
+     "loesung": "gefunden · Zeit · erklärt · Werbung",
+     "niveau": 0,
      "z": 3,
      "lin": "4",
-     "loesung": "gefunden · Zeit · erklärt · Werbung"
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
-     "zl": 5,
-     "sp": 4,
-     "kopf": true,
-     "breiten": "gleich",
-     "zh": 19,
      "zellen": [
       [
        "Testfall",
@@ -700,22 +695,32 @@
        "",
        ""
       ]
-     ]
+     ],
+     "zl": 5,
+     "sp": 4,
+     "kopf": true,
+     "zh": 19,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "aufgabe",
      "anw": "Unsere Empfehlung: Wenn du …, nimm …, weil …",
+     "loesung": "Wenn du die Grundform brauchst, nimm das Wörterbuch, weil dort „ritt“ zu „reiten“ führt.",
+     "niveau": 0,
      "z": 3,
      "lin": "4",
-     "loesung": "Wenn du die Grundform brauchst, nimm das Wörterbuch, weil dort „ritt“ zu „reiten“ führt."
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Erfinde eine Falle für die Prüfung und erkläre, warum sie nicht anschlägt.",
+     "loesung": "Ich sehe das Mehr. Beide Wörter gibt es, darum markiert die Prüfung nichts.",
      "niveau": 3,
      "z": 2,
      "lin": "4",
-     "loesung": "Ich sehe das Mehr. Beide Wörter gibt es, darum markiert die Prüfung nichts."
+     "typ": "aufgabe"
     }
    ]
   }

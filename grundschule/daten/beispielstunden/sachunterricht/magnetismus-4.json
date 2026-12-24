@@ -571,12 +571,12 @@
    "bs": [
     {
      "src": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 360 240' width='360' height='240' fill='none' stroke='%23222' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><rect x='20' y='150' width='110' height='60' rx='6'/><text x='75' y='186' text-anchor='middle' font-family='sans-serif' font-size='15' fill='%23222' stroke='none'>4,5 V</text><path d='M50 150 v-24 M100 150 v-24'/><path d='M120 62 h200 l14 8 l-14 8 h-200 z M120 54 v32' /><path d='M150 52 q10 18 0 36' stroke='%23c0392b'/><path d='M166 52 q10 18 0 36' stroke='%23c0392b'/><path d='M182 52 q10 18 0 36' stroke='%23c0392b'/><path d='M198 52 q10 18 0 36' stroke='%23c0392b'/><path d='M214 52 q10 18 0 36' stroke='%23c0392b'/><path d='M230 52 q10 18 0 36' stroke='%23c0392b'/><path d='M246 52 q10 18 0 36' stroke='%23c0392b'/><path d='M262 52 q10 18 0 36' stroke='%23c0392b'/><path d='M278 52 q10 18 0 36' stroke='%23c0392b'/><path d='M50 126 V64 Q70 40 150 52'/><path d='M278 88 q30 40 40 92 h-62'/><circle cx='210' cy='180' r='5' fill='%23222'/><circle cx='256' cy='180' r='5' fill='%23222'/><path d='M210 180 L250 158'/><path d='M205 180 H150 V126 H100'/><text x='250' y='36' text-anchor='middle' font-family='sans-serif' font-size='15' fill='%23222' stroke='none'>Eisennagel mit Spule</text><text x='236' y='214' text-anchor='middle' font-family='sans-serif' font-size='15' fill='%23222' stroke='none'>Taster (offen)</text><text x='75' y='232' text-anchor='middle' font-family='sans-serif' font-size='15' fill='%23222' stroke='none'>Flachbatterie</text></svg>",
+     "ratio": 0.6666666666666666,
      "breite": 52,
      "align": "mitte",
      "rahmen": false,
      "unter": "Bauplan: Der Taster schließt den Stromkreis.",
-     "typ": "bild",
-     "ratio": 0.6666666666666666
+     "typ": "bild"
     },
     {
      "anw": "Vermutung: Was passiert mit der Kraft, wenn ihr öfter wickelt?",
@@ -620,12 +620,12 @@
      "zl": 4,
      "sp": 5,
      "kopf": true,
-     "kopfSp": true,
      "zh": 9,
      "align": "mitte",
      "breiten": "gleich",
      "linien": "alle",
      "farbe": "grau",
+     "kopfSp": true,
      "typ": "tabelle"
     },
     {

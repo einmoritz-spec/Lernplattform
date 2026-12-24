@@ -596,18 +596,21 @@
    },
    "bs": [
     {
-     "typ": "kasten",
      "titel": "Stellen aus dem Märchen (nacherzählt)",
      "text": "1  „Sie versprach alles und dachte: Er kann keines Menschen Geselle sein.“\n2  Der König: „Was du versprochen hast, das musst du auch halten.“\n3  Der König: „Wer dir geholfen hat, als du in der Not warst, den sollst du hernach nicht verachten.“\n4  Der Frosch: Er sage es ihrem Vater, wenn sie ihn nicht schlafen lässt.\n5  Sie warf ihn mit aller Kraft an die Wand, und er war ein Königssohn.",
-     "stil": "rahmen"
+     "stil": "rahmen",
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "aufgabe",
      "anw": "Du bist der Frosch, die Königstochter, der König oder der eiserne Heinrich. Kreise deine Figur ein.",
-     "z": 0
+     "loesung": "",
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Frosch",
@@ -619,23 +622,28 @@
      "zl": 1,
      "sp": 4,
      "kopf": false,
+     "zh": 10,
      "align": "mitte",
-     "zh": 10
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "aufgabe",
      "anw": "Schreibe „So war es wirklich: …“ aus der Sicht deiner Figur. Nenne mindestens eine Stelle (Nummer) und sage am Ende, was du gerecht oder ungerecht findest. Prüfe dann: Ich-Sicht, Stelle, „weil“.",
+     "loesung": "",
+     "niveau": 1,
      "z": 8,
      "lin": "4",
-     "niveau": 1
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Zusatz: Schreibe, was eine andere Figur dagegen sagen würde, und antworte darauf.",
+     "loesung": "Zum Beispiel: Die Königstochter sagt, sie habe aus Not versprochen. Der Frosch antwortet, ohne sein Versprechen hätte er nicht geholfen (Stelle 1).",
+     "niveau": 3,
      "z": 3,
      "lin": "4",
-     "niveau": 3,
-     "loesung": "Zum Beispiel: Die Königstochter sagt, sie habe aus Not versprochen. Der Frosch antwortet, ohne sein Versprechen hätte er nicht geholfen (Stelle 1)."
+     "typ": "aufgabe"
     }
    ]
   }

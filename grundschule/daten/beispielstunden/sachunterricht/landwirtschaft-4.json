@@ -593,40 +593,54 @@
    },
    "bs": [
     {
-     "typ": "text",
-     "text": "Schneide die große Scheibe aus. Male in jedes Feld eine Arbeit auf dem Feld. Drehe dabei das Blatt."
+     "text": "Schneide die große Scheibe aus. Male in jedes Feld eine Arbeit auf dem Feld. Drehe dabei das Blatt.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "bild",
      "src": "data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 600' width='600' height='600' font-family='sans-serif' text-anchor='middle'%3E%3Ccircle cx='300' cy='300' r='295' fill='none' stroke='%231e2633' stroke-width='3'/%3E%3Ccircle cx='300' cy='300' r='118' fill='none' stroke='%231e2633' stroke-width='1.5' stroke-dasharray='7 7'/%3E%3Cpath d='M383.4 216.6L508.6 91.4' fill='none' stroke='%231e2633' stroke-width='3'/%3E%3Cpath d='M383.4 383.4L508.6 508.6' fill='none' stroke='%231e2633' stroke-width='3'/%3E%3Cpath d='M216.6 383.4L91.4 508.6' fill='none' stroke='%231e2633' stroke-width='3'/%3E%3Cpath d='M216.6 216.6L91.4 91.4' fill='none' stroke='%231e2633' stroke-width='3'/%3E%3Cg transform='rotate(0 300 300)' fill='%231e2633'%3E%3Ctext x='300' y='50' font-size='30' font-weight='bold'%3EWinter%3C/text%3E%3Ctext x='300' y='74' font-size='16'%3EDezember %C2%B7 Januar %C2%B7 Februar%3C/text%3E%3C/g%3E%3Cg transform='rotate(90 300 300)' fill='%231e2633'%3E%3Ctext x='300' y='50' font-size='30' font-weight='bold'%3EFr%C3%BChling%3C/text%3E%3Ctext x='300' y='74' font-size='16'%3EM%C3%A4rz %C2%B7 April %C2%B7 Mai%3C/text%3E%3C/g%3E%3Cg transform='rotate(180 300 300)' fill='%231e2633'%3E%3Ctext x='300' y='50' font-size='30' font-weight='bold'%3ESommer%3C/text%3E%3Ctext x='300' y='74' font-size='16'%3EJuni %C2%B7 Juli %C2%B7 August%3C/text%3E%3C/g%3E%3Cg transform='rotate(270 300 300)' fill='%231e2633'%3E%3Ctext x='300' y='50' font-size='30' font-weight='bold'%3EHerbst%3C/text%3E%3Ctext x='300' y='74' font-size='16'%3ESeptember %C2%B7 Oktober %C2%B7 November%3C/text%3E%3C/g%3E%3Cpath d='M290 300h20M300 290v20' stroke='%231e2633' stroke-width='2'/%3E%3C/svg%3E",
      "ratio": 1,
      "breite": 100,
-     "align": "mitte"
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "typ": "bild"
     },
     {
      "typ": "umbruch"
     },
     {
-     "typ": "text",
-     "text": "Schneide die kleine Scheibe mit dem Pfeil aus. Male zwei Arbeiten, die man jeden Tag macht."
+     "text": "Schneide die kleine Scheibe mit dem Pfeil aus. Male zwei Arbeiten, die man jeden Tag macht.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "bild",
      "src": "data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 300' width='600' height='300' font-family='sans-serif' text-anchor='middle'%3E%3Cpath d='M270 62L300 14L330 62' fill='none' stroke='%231e2633' stroke-width='3' stroke-linejoin='round'/%3E%3Ccircle cx='300' cy='175' r='117' fill='none' stroke='%231e2633' stroke-width='3'/%3E%3Cg fill='%231e2633'%3E%3Ctext x='300' y='88' font-size='18'%3Ejetzt%3C/text%3E%3Ctext x='300' y='128' font-size='28' font-weight='bold'%3EJeden Tag%3C/text%3E%3C/g%3E%3Cpath d='M300 195v95' fill='none' stroke='%231e2633' stroke-width='1.5'/%3E%3Cpath d='M290 170h20M300 160v20' stroke='%231e2633' stroke-width='2'/%3E%3C/svg%3E",
      "ratio": 0.5,
      "breite": 100,
-     "align": "mitte"
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "typ": "bild"
     },
     {
-     "typ": "text",
-     "text": "Lege die kleine Scheibe auf die große. Stecke die Klammer durch beide Kreuze. Halte die kleine Scheibe fest und drehe die große."
+     "text": "Lege die kleine Scheibe auf die große. Stecke die Klammer durch beide Kreuze. Halte die kleine Scheibe fest und drehe die große.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "aufgabe",
      "anw": "Warum wird der Winterweizen schon im Herbst gesät?",
      "loesung": "Er braucht Frost. Nur dann bildet er im nächsten Jahr Blüten und Körner.",
      "niveau": 3,
-     "z": 3
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   }

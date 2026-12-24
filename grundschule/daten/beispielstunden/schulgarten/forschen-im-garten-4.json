@@ -663,13 +663,13 @@
    },
    "bs": [
     {
-     "typ": "kasten",
      "titel": "So sind gute Fragen",
      "text": "Man kann nur Ja oder Nein antworten. Jeder antwortet gleich. Man sieht, fühlt oder zählt die Antwort an der Pflanze.",
-     "stil": "tipp"
+     "stil": "tipp",
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Nr.",
@@ -723,30 +723,37 @@
      "zl": 8,
      "sp": 4,
      "kopf": true,
-     "kopfSp": true,
      "zh": 9,
      "align": "links",
      "breiten": "inhalt",
      "linien": "alle",
-     "farbe": "gruen"
+     "farbe": "gruen",
+     "typ": "tabelle",
+     "kopfSp": true
     },
     {
-     "typ": "aufgabe",
      "anw": "Welche Frage habt ihr nach dem Test verbessert? Schreibe vorher und nachher.",
      "loesung": "Vorher: Ist der Rand gezackt? Nachher: Hat der Rand tiefe, spitze Zacken?",
-     "z": 2
+     "niveau": 0,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Warum ist „Ist die Pflanze groß?“ keine gute Frage?",
      "loesung": "Jeder versteht „groß“ anders, deshalb antwortet nicht jeder gleich.",
-     "z": 2
+     "niveau": 0,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "★★★ Baue Rosmarin ein. Welche neue Frage brauchst du und an welcher Stelle?",
      "loesung": "Beim Ja-Weg von Frage 5, noch vor Frage 6: „Ist das Blatt schmal wie eine Nadel?“ Ja: Rosmarin. Nein: weiter zu Frage 6.",
-     "z": 2
+     "niveau": 0,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   }

@@ -914,12 +914,12 @@
      "niveau": 2
     },
     {
-     "typ": "aufgabe",
      "anw": "Ordne von leicht nach schwer: 1500 g, 2 kg, 250 g, 1 kg 50 g.",
      "loesung": "250 g, 1 kg 50 g, 1500 g, 2 kg",
      "niveau": 2,
      "z": 2,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
      "anw": "Ein leerer Rucksack wiegt 650 g. Hinein kommt ein Buch mit 400 g. Ist der Rucksack jetzt schwerer als 1 kg? Rechne und erkläre.",

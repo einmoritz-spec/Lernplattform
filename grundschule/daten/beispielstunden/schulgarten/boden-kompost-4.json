@@ -662,11 +662,13 @@
    },
    "bs": [
     {
-     "typ": "text",
-     "text": "**Frage 1:** Was passiert bei Platzregen? Vermute zuerst, dann gießt."
+     "text": "**Frage 1:** Was passiert bei Platzregen? Vermute zuerst, dann gießt.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Kiste",
@@ -696,15 +698,22 @@
      "zl": 4,
      "sp": 4,
      "kopf": true,
-     "kopfSp": true,
-     "zh": 12
-    },
-    {
-     "typ": "text",
-     "text": "**Frage 2:** Zwei Kisten standen drei Tage in der Sonne. Wo ist die Erde noch feucht?"
-    },
-    {
+     "zh": 12,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
      "typ": "tabelle",
+     "kopfSp": true
+    },
+    {
+     "text": "**Frage 2:** Zwei Kisten standen drei Tage in der Sonne. Wo ist die Erde noch feucht?",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
      "zellen": [
       [
        "Kiste",
@@ -725,29 +734,37 @@
      "zl": 3,
      "sp": 3,
      "kopf": true,
-     "kopfSp": true,
-     "zh": 11
+     "zh": 11,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": true
     },
     {
-     "typ": "aufgabe",
      "anw": "Schreibe eure Regel für das Beet auf. Nutze das Wort „weil“.",
      "loesung": "Wir decken das Beet zu, weil dann weniger Erde wegspritzt und die Erde länger feucht bleibt.",
      "niveau": 1,
-     "z": 2
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Was wollt ihr in einer Woche auf beiden Beethälften prüfen?",
      "loesung": "Wo die Erde noch feucht ist und wo sich eine Kruste gebildet hat.",
      "niveau": 2,
-     "z": 2
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Herr Brandt will Holzhäcksel zwischen seinen Salat streuen. Was rätst du ihm? Warum?",
      "loesung": "Besser nicht: Holzhäcksel holen beim Verrotten Stickstoff aus dem Boden. Dünn Grasschnitt ist besser.",
      "niveau": 3,
-     "z": 3
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   }

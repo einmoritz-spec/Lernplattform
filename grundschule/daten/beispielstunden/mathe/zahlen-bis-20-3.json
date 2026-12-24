@@ -652,11 +652,13 @@
    },
    "bs": [
     {
-     "typ": "text",
-     "text": "**Teil 1: Diese Karten waren schwer.**"
+     "text": "**Teil 1: Diese Karten waren schwer.**",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Zahl und Art",
@@ -687,19 +689,27 @@
      "zl": 5,
      "sp": 3,
      "kopf": true,
-     "zh": 18
+     "zh": 18,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "text",
-     "text": "**Teil 2: Unsere Spielregel**"
+     "text": "**Teil 2: Unsere Spielregel**",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "aufgabe",
      "anw": "Schreibt drei Sätze für ein Kind aus der Klasse 1.",
      "loesung": "Mischt und verteilt alle Karten.\nFrage nach einer Zahl. Passt eine Karte, bekommst du sie.\nVier gleiche Zahlen legst du ab.",
-     "z": 4,
      "niveau": 0,
-     "lin": "2"
+     "z": 4,
+     "lin": "2",
+     "typ": "aufgabe"
     }
    ]
   }

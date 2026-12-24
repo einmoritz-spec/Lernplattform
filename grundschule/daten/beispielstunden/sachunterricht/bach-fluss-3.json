@@ -548,16 +548,21 @@
    },
    "bs": [
     {
-     "typ": "bild",
      "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20400%20440%22%20fill%3D%22none%22%20stroke%3D%22%23333%22%20stroke-width%3D%223%22%20stroke-linecap%3D%22round%22%3E%0A%3Crect%20x%3D%224%22%20y%3D%224%22%20width%3D%22392%22%20height%3D%22206%22%20rx%3D%2210%22/%3E%3Cpath%20d%3D%22M10%2050%20C90%2055%20120%2090%20190%20105%20S320%20160%20390%20170%22/%3E%3Cpath%20d%3D%22M10%20110%20C90%20112%20120%20150%20190%20165%20S300%20200%20360%20204%22/%3E%3Cellipse%20cx%3D%2260%22%20cy%3D%22140%22%20rx%3D%2222%22%20ry%3D%2213%22/%3E%3Cellipse%20cx%3D%22250%22%20cy%3D%22115%22%20rx%3D%2218%22%20ry%3D%2211%22/%3E%3Cpath%20d%3D%22M290%2040%20l30%20-26%20l30%2026%20M305%2040%20l15%20-14%20l15%2014%22%20stroke-width%3D%222%22/%3E%0A%3Crect%20x%3D%224%22%20y%3D%22228%22%20width%3D%22392%22%20height%3D%22206%22%20rx%3D%2210%22/%3E%3Cellipse%20cx%3D%22200%22%20cy%3D%22335%22%20rx%3D%22160%22%20ry%3D%2275%22/%3E%3Cpath%20d%3D%22M52%20320%20v-50%20M66%20310%20v-58%20M80%20300%20v-40%20M338%20318%20v-52%20M352%20330%20v-44%22/%3E%3Cellipse%20cx%3D%2266%22%20cy%3D%22252%22%20rx%3D%224%22%20ry%3D%2210%22%20fill%3D%22%23333%22/%3E%3Cellipse%20cx%3D%22338%22%20cy%3D%22264%22%20rx%3D%224%22%20ry%3D%2210%22%20fill%3D%22%23333%22/%3E%3C/svg%3E",
      "ratio": 1.1,
-     "breite": 100
+     "breite": 100,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "typ": "bild"
     },
     {
-     "typ": "aufgabe",
      "anw": "Male dein Floß. Pfeil oder Punkt?",
      "loesung": "Oben im Bach: Floß und Pfeil bergab. Unten im Teich: Floß und Punkt.",
-     "z": 0
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   }

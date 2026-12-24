@@ -585,26 +585,30 @@
    },
    "bs": [
     {
-     "typ": "aufgabe",
      "anw": "Unsere Behauptung (A bis F):",
      "loesung": "eine der sechs Behauptungen",
-     "z": 2
+     "niveau": 0,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Unsere Annahmen. Wir schreiben auch, warum sie sinnvoll sind.",
      "loesung": "zum Beispiel: 10 Stunden Schlaf je Nacht, ich bin 10 Jahre alt.",
-     "z": 4
+     "niveau": 0,
+     "z": 4,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Wir rechnen alles in dieselbe Einheit um. Notiere jeden Schritt.",
      "loesung": "Beispiel: 10 · 365 = 3650 Stunden im Jahr, in 10 Jahren 36 500 Stunden.",
+     "niveau": 0,
      "z": 8,
-     "lin": "k5"
+     "lin": "k5",
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Unser Urteil",
@@ -623,29 +627,38 @@
      "sp": 4,
      "kopf": true,
      "zh": 9,
-     "align": "mitte"
+     "align": "mitte",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
      "typ": "umbruch"
     },
     {
-     "typ": "aufgabe",
      "anw": "Was hat die Prüfgruppe angemerkt? Was ändern wir, was bleibt?",
      "loesung": "eigene Antwort mit einem Grund",
-     "z": 5
+     "niveau": 0,
+     "z": 5,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Entwurf für meine Fragenkarte: „Kann das stimmen?“",
      "loesung": "eigene Frage und Rechnung",
-     "z": 4
+     "niveau": 0,
+     "z": 4,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Meine Lösung zur eigenen Frage. Rechne Schritt für Schritt.",
      "loesung": "eigene Rechnung mit Urteil",
+     "niveau": 0,
      "z": 10,
-     "lin": "k5"
+     "lin": "k5",
+     "typ": "aufgabe"
     }
    ]
   }

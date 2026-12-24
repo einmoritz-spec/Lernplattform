@@ -678,10 +678,11 @@
      "kopfSp": true
     },
     {
-     "typ": "text",
      "text": "Legt die Plättchen jetzt in **Fünfergruppen**.",
      "align": "links",
-     "gr": "normal"
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
      "zellen": [
@@ -740,20 +741,20 @@
      "kopfSp": true
     },
     {
-     "typ": "aufgabe",
      "anw": "Welche Reste gibt es? Warum ist dann Schluss?",
      "loesung": "Vierer: 0 bis 3. Fünfer: 0 bis 4. Dann ist eine Gruppe voll.",
      "niveau": 2,
      "z": 1,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Welche Reste gibt es beim Teilen durch 7? Sagt es voraus.",
      "loesung": "0, 1, 2, 3, 4, 5 und 6",
      "niveau": 3,
      "z": 1,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   },

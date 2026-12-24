@@ -601,14 +601,13 @@
    },
    "bs": [
     {
-     "typ": "text",
      "text": "Sand, Salz, Kiesel und Büroklammern liegen durcheinander. Plant die Schritte, dann trennt und hakt ab.",
      "align": "links",
      "gr": "normal",
-     "zeilenNr": false
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Schritt",
@@ -667,23 +666,24 @@
      "align": "links",
      "breiten": "inhalt",
      "linien": "alle",
-     "farbe": "grau"
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "aufgabe",
      "anw": "Vermutung: Wo ist das Salz, wenn man es nicht mehr sieht?",
      "loesung": "Es ist im Wasser gelöst. Verdunstet das Wasser, bleibt es zurück.",
      "niveau": 0,
      "z": 2,
-     "lin": "3"
+     "lin": "3",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Nach einigen Tagen sehe ich in der Schale:",
      "loesung": "Weiße Salzkristalle. Das Wasser ist verdunstet.",
      "niveau": 0,
      "z": 2,
-     "lin": "3"
+     "lin": "3",
+     "typ": "aufgabe"
     }
    ]
   }

@@ -533,19 +533,19 @@
      "typ": "tabelle"
     },
     {
-     "typ": "text",
      "text": "**Zählt die Aufgaben:** Mama …   Papa …   Lena …   Ben …",
      "align": "links",
      "gr": "normal",
-     "zeilenNr": false
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "aufgabe",
      "anw": "Mama kommt heute erst um 19 Uhr. Was ändert ihr? Schreibe einen Satz.",
      "loesung": "Zum Beispiel: Papa übernimmt Mamas Aufgaben am Abend, weil er ab 13 Uhr zu Hause ist.",
      "niveau": 3,
      "z": 2,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   }

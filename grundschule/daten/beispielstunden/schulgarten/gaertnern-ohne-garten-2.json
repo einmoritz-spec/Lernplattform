@@ -806,9 +806,9 @@
      "typ": "aufgabe"
     },
     {
-     "typ": "selbst",
      "text": "So gut kann ich ein Gefäß ausmessen:",
-     "art": "smileys"
+     "art": "smileys",
+     "typ": "selbst"
     }
    ]
   }

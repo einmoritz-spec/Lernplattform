@@ -587,11 +587,11 @@
      "typ": "brieffehler"
     },
     {
-     "typ": "linien",
      "z": 8,
      "lin": "3",
      "modus": "leer",
-     "text": ""
+     "text": "",
+     "typ": "linien"
     }
    ]
   },

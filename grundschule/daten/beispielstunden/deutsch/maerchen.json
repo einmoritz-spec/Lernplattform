@@ -641,12 +641,12 @@
      "typ": "kasten"
     },
     {
-     "typ": "aufgabe",
      "anw": "So fängt das Märchen an:",
      "loesung": "Es war einmal ein Müller.",
      "niveau": 0,
      "z": 1,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
      "anw": "Wo kommt die Zahl 3 vor?",

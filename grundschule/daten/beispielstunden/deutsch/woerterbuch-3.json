@@ -557,30 +557,30 @@
    },
    "bs": [
     {
-     "typ": "aufgabe",
      "anw": "Male dein Ding.",
+     "loesung": "",
+     "niveau": 0,
      "z": 0,
-     "loesung": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
-     "zl": 1,
-     "sp": 1,
-     "kopf": false,
-     "zh": 40,
      "zellen": [
       [
        ""
       ]
-     ]
+     ],
+     "zl": 1,
+     "sp": 1,
+     "kopf": false,
+     "zh": 40,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "tabelle",
-     "zl": 2,
-     "sp": 2,
-     "kopf": false,
-     "breiten": "gleich",
-     "zh": 14,
      "zellen": [
       [
        "Aa",
@@ -590,36 +590,46 @@
        "★★★",
        ""
       ]
-     ]
+     ],
+     "zl": 2,
+     "sp": 2,
+     "kopf": false,
+     "zh": 14,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
+     "art": "linie",
      "typ": "linie"
     },
     {
-     "typ": "aufgabe",
      "anw": "Fertig? Male noch ein Ding.",
+     "loesung": "",
+     "niveau": 0,
      "z": 0,
-     "loesung": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
-     "zl": 1,
-     "sp": 1,
-     "kopf": false,
-     "zh": 40,
      "zellen": [
       [
        ""
       ]
-     ]
+     ],
+     "zl": 1,
+     "sp": 1,
+     "kopf": false,
+     "zh": 40,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "tabelle",
-     "zl": 2,
-     "sp": 2,
-     "kopf": false,
-     "breiten": "gleich",
-     "zh": 14,
      "zellen": [
       [
        "Aa",
@@ -629,7 +639,16 @@
        "★★★",
        ""
       ]
-     ]
+     ],
+     "zl": 2,
+     "sp": 2,
+     "kopf": false,
+     "zh": 14,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     }
    ]
   }

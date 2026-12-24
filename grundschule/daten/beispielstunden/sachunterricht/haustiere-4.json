@@ -688,17 +688,20 @@
    },
    "bs": [
     {
-     "typ": "kasten",
      "titel": "Anzeige",
      "text": "Goldige Welpen, erst 6 Wochen alt! Nur 150 Euro. Übergabe auf dem Parkplatz. Super als Überraschung zu Weihnachten. Schnell melden, sonst sind sie weg!",
-     "stil": "rahmen"
+     "stil": "rahmen",
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "text",
-     "text": "**Meine Fragen am Telefon**"
+     "text": "**Meine Fragen am Telefon**",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Anbieter",
@@ -725,34 +728,40 @@
      "sp": 3,
      "kopf": true,
      "zh": 32,
-     "breiten": "gleich"
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "aufgabe",
      "anw": "Unterstreiche in der Anzeige, was verdächtig ist. Schreibe das Warum dazu.",
      "loesung": "6 Wochen: zu jung. Parkplatz: kein Besuch, keine Mutter. Überraschung: niemand hat geplant. Schnell: Druck.",
+     "niveau": 0,
      "z": 3,
-     "lin": "3"
+     "lin": "3",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Schreibe die Anzeige so um, wie ein guter Anbieter sie schreiben würde.",
-     "niveau": 3,
      "loesung": "Junge Hunde, über 8 Wochen alt. Besucht uns, lernt die Mutter kennen. Wir möchten euch kennenlernen.",
+     "niveau": 3,
      "z": 7,
-     "lin": "3"
+     "lin": "3",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Unsere fünf Prüffragen:",
      "loesung": "Mutter sehen? Wie alt? Vorher besuchen? Geimpft und gechippt? Was wollt ihr über uns wissen?",
+     "niveau": 0,
      "z": 10,
-     "lin": "3"
+     "lin": "3",
+     "typ": "aufgabe"
     },
     {
-     "typ": "selbst",
      "text": "So sicher kann ich einen Anbieter prüfen:",
-     "art": "smileys"
+     "art": "smileys",
+     "typ": "selbst"
     }
    ]
   }

@@ -713,14 +713,13 @@
    },
    "bs": [
     {
-     "typ": "kasten",
      "titel": "Meine Regel",
      "text": "Spitzen **nach unten**.",
      "stil": "merk",
-     "align": "links"
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "bildwort",
      "anw": "Ein Punkt für jedes Gerät, das du sicher getragen hast.",
      "sym": [],
      "satz": "gartengeraete",
@@ -734,11 +733,105 @@
       "spaten",
       "grabegabel"
      ],
+     "fest": false,
+     "artikel": false,
      "speicher": false,
-     "spalten": "3",
+     "luecken": "vokale",
+     "kart": "paare",
      "gr": 30,
+     "gross": "normal",
+     "spalten": "3",
+     "anordnung": "oben",
+     "lage": "unter",
+     "zeilen": 1,
+     "wahlen": 3,
+     "wortPos": "unten",
+     "rahmen": true,
+     "name": false,
+     "typ": "bildwort",
      "lin": "0",
-     "name": false
+     "mix": [
+      0.06273688871818428,
+      0.5831652675041988,
+      0.16639560864870961,
+      0.3494044551705825,
+      0.6021402266750432,
+      0.19798951150714372,
+      0.6603949734583828,
+      0.9299266970941164,
+      0.5714265144695297,
+      0.10868405100998091,
+      0.5700153397752357,
+      0.5459206422524762,
+      0.7382515795228142,
+      0.4175477251262678,
+      0.7539634852052457,
+      0.14903527405526062,
+      0.269878608790892,
+      0.5817519996690164,
+      0.16857640552503383,
+      0.03806427373776955,
+      0.5034898978765747,
+      0.2031400862752999,
+      0.2831525106439815,
+      0.6482613418011034,
+      0.7928376093699434,
+      0.9288466018986644,
+      0.06515897500305501,
+      0.726345160350332,
+      0.04923695150628582,
+      0.535176136063206,
+      0.0006114407349437911,
+      0.6490490788530209,
+      0.2617982517623766,
+      0.9111212291806589,
+      0.05856407153992149,
+      0.22942836253544197,
+      0.0848328485706833,
+      0.4611305930640154,
+      0.7694613278347529,
+      0.08830881941767987
+     ],
+     "abl": {
+      "pflanzschaufel": [
+       "sauzahn",
+       "gartenschere",
+       "schaufel"
+      ],
+      "harke": [
+       "buegelhacke",
+       "astschere",
+       "gartenschere"
+      ],
+      "giesskanne": [
+       "handrechen",
+       "harke",
+       "spaten"
+      ],
+      "handrechen": [
+       "kleiner-krail",
+       "schaufel",
+       "grubber"
+      ],
+      "spaten": [
+       "handrechen",
+       "baumsaege",
+       "gartenschere"
+      ],
+      "grabegabel": [
+       "mistgabel",
+       "pflanzschnur",
+       "sauzahn"
+      ]
+     },
+     "pos": {
+      "pflanzschaufel": 0.3123746716959035,
+      "harke": 0.7073839197585067,
+      "giesskanne": 0.7644184161762871,
+      "handrechen": 0.31959381519853614,
+      "spaten": 0.9615680933968915,
+      "grabegabel": 0.8646533254482082
+     }
     },
     {
      "zellen": [
@@ -758,8 +851,6 @@
      "anw": "Male: So liegt die Harke sicher."
     },
     {
-     "typ": "tabelle",
-     "anw": "Dein Stempel",
      "zellen": [
       [
        ""
@@ -772,7 +863,9 @@
      "align": "links",
      "breiten": "gleich",
      "linien": "alle",
-     "farbe": "grau"
+     "farbe": "grau",
+     "typ": "tabelle",
+     "anw": "Dein Stempel"
     }
    ]
   }

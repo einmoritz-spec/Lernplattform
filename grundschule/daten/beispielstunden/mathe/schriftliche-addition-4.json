@@ -611,12 +611,14 @@
    },
    "bs": [
     {
-     "typ": "aufgabe",
      "anw": "Tippe zuerst. Drehe und lege dann. Die letzten zwei Zeilen sind für eigene Aufgaben.",
-     "z": 0
+     "loesung": "",
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Aufgabe",
@@ -690,20 +692,26 @@
      "kopf": true,
      "zh": 9,
      "align": "mitte",
-     "breiten": "gleich"
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "aufgabe",
      "anw": "Warum dreht das linke Rad manchmal mit?",
      "loesung": "Zehn Einer sind ein Zehner. Darum geht das linke Rad eins weiter.",
-     "z": 2
+     "niveau": 0,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Mit drei Rädern: Was zeigt dein Werk bei 99 + 1 und bei 98 + 5?",
      "loesung": "99 + 1 = 100 und 98 + 5 = 103",
      "niveau": 3,
-     "z": 1
+     "z": 1,
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   }

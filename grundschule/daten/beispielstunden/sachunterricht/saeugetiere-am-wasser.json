@@ -564,7 +564,6 @@
      "typ": "forscherbogen"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Wasserstand an der Burg",
@@ -580,8 +579,13 @@
      "zl": 2,
      "sp": 3,
      "kopf": true,
-     "kopfSp": true,
-     "zh": 12
+     "zh": 12,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": true
     }
    ]
   },

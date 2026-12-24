@@ -466,17 +466,21 @@
    },
    "bs": [
     {
-     "typ": "aufgabe",
      "anw": "Mein Buch heißt:",
      "loesung": "Die kleine Hexe (Beispiel)",
-     "z": 1
+     "niveau": 0,
+     "z": 1,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "text",
-     "text": "Kreuze an. Mein Buch ist …"
+     "text": "Kreuze an. Mein Buch ist …",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "zum Lachen",
@@ -497,27 +501,35 @@
      "sp": 5,
      "kopf": true,
      "zh": 12,
-     "align": "mitte"
+     "align": "mitte",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "aufgabe",
      "anw": "Für alle, die … mögen.",
      "loesung": "Für alle, die Zaubern und Abenteuer mögen.",
-     "z": 2
+     "niveau": 0,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Am besten ist, wie … (Verrate das Ende nicht!)",
      "loesung": "Am besten ist, wie die Hexe den Besen reitet.",
+     "niveau": 2,
      "z": 2,
-     "niveau": 2
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Nichts für alle, die …, weil …",
      "loesung": "Nichts für alle, die keine Hexen mögen, weil es oft um Zauberei geht.",
+     "niveau": 3,
      "z": 2,
-     "niveau": 3
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   }

@@ -631,7 +631,6 @@
    },
    "bs": [
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Uhrzeit",
@@ -667,37 +666,45 @@
      "zl": 6,
      "sp": 3,
      "kopf": true,
-     "kopfSp": true,
-     "zh": 10
+     "zh": 10,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": true
     },
     {
-     "typ": "aufgabe",
      "anw": "Was hat der Schatten von 8 bis 11 Uhr gemacht?",
      "loesung": "Er ist kürzer geworden und hat sich gedreht.",
+     "niveau": 0,
      "z": 2,
-     "lin": "3"
+     "lin": "3",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Wo liegt die Schattenspitze um 12 Uhr? Sage es voraus.",
      "loesung": "Weiter in dieselbe Richtung gedreht und noch etwas kürzer als um 11 Uhr.",
+     "niveau": 0,
      "z": 2,
-     "lin": "3"
+     "lin": "3",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Warum wandert der Schatten?",
      "loesung": "Die Erde dreht sich. Deshalb sieht es so aus, als wandere die Sonne, und der Schatten wandert mit.",
      "niveau": 3,
      "z": 3,
-     "lin": "3"
+     "lin": "3",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Wann zeigt deine Sonnenuhr nichts an?",
      "loesung": "Bei Wolken und in der Nacht.",
+     "niveau": 0,
      "z": 2,
-     "lin": "3"
+     "lin": "3",
+     "typ": "aufgabe"
     }
    ]
   }

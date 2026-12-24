@@ -573,22 +573,23 @@
    },
    "bs": [
     {
-     "typ": "aufgabe",
      "anw": "Umrande links den steilen und rechts den flachen Lichtfleck. Abstand immer 5 cm!",
      "loesung": "",
      "niveau": 0,
      "z": 0,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "bild",
      "src": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 174 110' width='696' height='440' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Ctext x='41' y='6' font-family='sans-serif' font-size='6' text-anchor='middle' fill='black' stroke='none'%3Esteil von oben%3C/text%3E%3Cpath d='M1 9v100' stroke='%23888' stroke-width='0.35'/%3E%3Cpath d='M11 9v100' stroke='%23888' stroke-width='0.35'/%3E%3Cpath d='M21 9v100' stroke='%23888' stroke-width='0.35'/%3E%3Cpath d='M31 9v100' stroke='%23888' stroke-width='0.35'/%3E%3Cpath d='M41 9v100' stroke='%23888' stroke-width='0.35'/%3E%3Cpath d='M51 9v100' stroke='%23888' stroke-width='0.35'/%3E%3Cpath d='M61 9v100' stroke='%23888' stroke-width='0.35'/%3E%3Cpath d='M71 9v100' stroke='%23888' stroke-width='0.35'/%3E%3Cpath d='M81 9v100' stroke='%23888' stroke-width='0.35'/%3E%3Cpath d='M1 9h80' stroke='%23888' stroke-width='0.35'/%3E%3Cpath d='M1 19h80' stroke='%23888' stroke-width='0.35'/%3E%3Cpath d='M1 29h80' stroke='%23888' stroke-width='0.35'/%3E%3Cpath d='M1 39h80' stroke='%23888' stroke-width='0.35'/%3E%3Cpath d='M1 49h80' stroke='%23888' stroke-width='0.35'/%3E%3Cpath d='M1 59h80' stroke='%23888' stroke-width='0.35'/%3E%3Cpath d='M1 69h80' stroke='%23888' stroke-width='0.35'/%3E%3Cpath d='M1 79h80' stroke='%23888' stroke-width='0.35'/%3E%3Cpath d='M1 89h80' stroke='%23888' stroke-width='0.35'/%3E%3Cpath d='M1 99h80' stroke='%23888' stroke-width='0.35'/%3E%3Cpath d='M1 109h80' stroke='%23888' stroke-width='0.35'/%3E%3Ctext x='133' y='6' font-family='sans-serif' font-size='6' text-anchor='middle' fill='black' stroke='none'%3Eflach und schr%C3%A4g%3C/text%3E%3Cpath d='M93 9v100' stroke='%23888' stroke-width='0.35'/%3E%3Cpath d='M103 9v100' stroke='%23888' stroke-width='0.35'/%3E%3Cpath d='M113 9v100' stroke='%23888' stroke-width='0.35'/%3E%3Cpath d='M123 9v100' stroke='%23888' stroke-width='0.35'/%3E%3Cpath d='M133 9v100' stroke='%23888' stroke-width='0.35'/%3E%3Cpath d='M143 9v100' stroke='%23888' stroke-width='0.35'/%3E%3Cpath d='M153 9v100' stroke='%23888' stroke-width='0.35'/%3E%3Cpath d='M163 9v100' stroke='%23888' stroke-width='0.35'/%3E%3Cpath d='M173 9v100' stroke='%23888' stroke-width='0.35'/%3E%3Cpath d='M93 9h80' stroke='%23888' stroke-width='0.35'/%3E%3Cpath d='M93 19h80' stroke='%23888' stroke-width='0.35'/%3E%3Cpath d='M93 29h80' stroke='%23888' stroke-width='0.35'/%3E%3Cpath d='M93 39h80' stroke='%23888' stroke-width='0.35'/%3E%3Cpath d='M93 49h80' stroke='%23888' stroke-width='0.35'/%3E%3Cpath d='M93 59h80' stroke='%23888' stroke-width='0.35'/%3E%3Cpath d='M93 69h80' stroke='%23888' stroke-width='0.35'/%3E%3Cpath d='M93 79h80' stroke='%23888' stroke-width='0.35'/%3E%3Cpath d='M93 89h80' stroke='%23888' stroke-width='0.35'/%3E%3Cpath d='M93 99h80' stroke='%23888' stroke-width='0.35'/%3E%3Cpath d='M93 109h80' stroke='%23888' stroke-width='0.35'/%3E%3C/svg%3E",
      "ratio": 0.632,
      "breite": 100,
-     "align": "mitte"
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "typ": "bild"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "",
@@ -610,42 +611,55 @@
      "sp": 3,
      "kopf": true,
      "zh": 9,
+     "align": "links",
      "breiten": "gleich",
      "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
      "kopfSp": true
     },
     {
-     "typ": "lueckentext",
      "anw": "Setze ein: mehr, weniger.",
      "text": "Beim flachen Licht verteilt sich dasselbe Licht auf [mehr] Kästchen. Jedes einzelne Kästchen bekommt darum [weniger] Licht.",
-     "speicher": true
+     "speicher": true,
+     "laenge": "gleich",
+     "reihe": [
+      0,
+      1
+     ],
+     "extra": false,
+     "extraAnz": 3,
+     "extraText": "",
+     "gsgl": "",
+     "lzahl": 4,
+     "typ": "lueckentext"
     },
     {
      "typ": "umbruch"
     },
     {
-     "typ": "aufgabe",
      "anw": "Welcher Fleck passt zum Winter bei uns? Begründe.",
      "loesung": "Der flache. Im Winter steht die Sonne tief, das Licht verteilt sich auf mehr Fläche.",
      "niveau": 1,
      "z": 4,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Mia sagt: „Im Winter ist die Sonne weiter weg.“ Warum passt das nicht zu Australien?",
      "loesung": "Wenn die ganze Erde weiter weg wäre, müsste auch Australien Winter haben. Dort ist aber Sommer.",
      "niveau": 2,
      "z": 5,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Zeichne zwei Erdkugeln mit schiefer Achse und die Sonne dazwischen: Sommer und Winter bei uns.",
      "loesung": "Sommer: Die obere Hälfte neigt sich zur Sonne. Winter: Sie neigt sich von der Sonne weg. Beide Achsen zeigen in dieselbe Richtung.",
      "niveau": 3,
      "z": 8,
-     "lin": "0"
+     "lin": "0",
+     "typ": "aufgabe"
     }
    ]
   }

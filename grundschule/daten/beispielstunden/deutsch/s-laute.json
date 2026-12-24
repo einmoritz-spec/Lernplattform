@@ -557,12 +557,12 @@
      "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Finde zu jeder Spalte ein eigenes Wort und schreibe es auf.",
      "loesung": "Zum Beispiel: Messer, Fuß, Hase.",
      "niveau": 3,
      "z": 4,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   },
@@ -648,12 +648,12 @@
      "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Schreibe einen eigenen Satz mit einem ss-Wort und einem ß-Wort.",
      "loesung": "Zum Beispiel: Wir essen süße Kirschen.",
      "niveau": 2,
      "z": 3,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   }

@@ -532,14 +532,14 @@
    },
    "bs": [
     {
-     "typ": "aufgabe",
      "anw": "Vorher: Gib jedem Weg in der Spalte „Vermutung“ eine Zahl von 1 bis 4. 1 heißt: Hier wird das Band am längsten.",
-     "z": 0,
      "loesung": "",
-     "id": "b1b1"
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Untergrund",
@@ -586,39 +586,48 @@
      "sp": 6,
      "kopf": true,
      "zh": 10,
-     "id": "b1b2"
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "aufgabe",
      "anw": "Wie lang ist euer Band ohne Ziehen? Schreibe die Zahl mit cm auf.",
+     "loesung": "je nach Band, zum Beispiel 8 cm",
+     "niveau": 0,
      "z": 1,
-     "loesung": "je nach Band, zum Beispiel 8 cm"
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Was muss bei jeder Messung gleich bleiben?",
+     "loesung": "Karton, Bücher, Band, langsames Ziehen und Ablesen beim Fahren.",
+     "niveau": 0,
      "z": 3,
-     "loesung": "Karton, Bücher, Band, langsames Ziehen und Ablesen beim Fahren."
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Nach dem Messen: Was stimmt mit deiner Vermutung überein, was nicht?",
+     "loesung": "Je nach Vermutung und Messung.",
+     "niveau": 0,
      "z": 3,
-     "loesung": "Je nach Vermutung und Messung."
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "umbruch",
-     "id": "b1b3"
+     "typ": "umbruch"
     },
     {
-     "typ": "aufgabe",
      "anw": "Säulenbild: Male für jeden mittleren Wert von unten so viele Kästchen an, wie es Zentimeter sind.",
-     "z": 0,
      "loesung": "",
-     "id": "b1b4"
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "cm",
@@ -736,23 +745,28 @@
      "zl": 16,
      "sp": 5,
      "kopf": true,
+     "zh": 0,
+     "align": "links",
      "breiten": "gleich",
-     "id": "b1b5"
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "aufgabe",
      "anw": "Schreibe weiter: Das Rad mit Achse war besser als die Rollen, weil …",
-     "z": 3,
      "loesung": "… das Rad mit der Last mitfährt und niemand Rollen nach vorn tragen muss.",
-     "id": "b1b6"
+     "niveau": 0,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Stern: Wo ist es gut, wenn es reibt? Nenne ein Beispiel und erkläre.",
-     "z": 2,
      "loesung": "Zum Beispiel beim Fahrrad in der Kurve: Ohne Reibung rutscht es weg.",
      "niveau": 3,
-     "id": "b1b7"
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   }

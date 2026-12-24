@@ -794,18 +794,13 @@
    },
    "bs": [
     {
-     "typ": "kasten",
      "titel": "Sortierhilfe",
+     "text": "V Verlängern: Hund, weil Hunde\nA Ableiten: Bäume, weil Baum\nZ Zerlegen: ent + decken, Fahr + rad\nM Merken: Vogel, Vater, Obst\n? passt nirgends: nachfragen oder nachschlagen",
      "stil": "tipp",
-     "text": "V Verlängern: Hund, weil Hunde\nA Ableiten: Bäume, weil Baum\nZ Zerlegen: ent + decken, Fahr + rad\nM Merken: Vogel, Vater, Obst\n? passt nirgends: nachfragen oder nachschlagen"
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "tabelle",
-     "zl": 11,
-     "sp": 3,
-     "kopf": true,
-     "breiten": "gleich",
-     "zh": 11,
      "zellen": [
       [
        "So hatte ich es",
@@ -862,22 +857,27 @@
        "",
        ""
       ]
-     ]
+     ],
+     "zl": 11,
+     "sp": 3,
+     "kopf": true,
+     "zh": 11,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
      "typ": "umbruch"
     },
     {
-     "typ": "ueberschrift",
-     "text": "Mein Säulenbild: ein Kästchen je Wort, von unten ausmalen"
+     "text": "Mein Säulenbild: ein Kästchen je Wort, von unten ausmalen",
+     "stufe": "1",
+     "align": "links",
+     "typ": "ueberschrift"
     },
     {
-     "typ": "tabelle",
-     "zl": 11,
-     "sp": 5,
-     "kopf": false,
-     "breiten": "gleich",
-     "zh": 7,
      "zellen": [
       [
        "",
@@ -956,22 +956,26 @@
        "Merken",
        "?"
       ]
-     ]
+     ],
+     "zl": 11,
+     "sp": 5,
+     "kopf": false,
+     "zh": 7,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "aufgabe",
      "anw": "Meine höchste Säule ist … Darum übe ich …",
+     "loesung": "Verlängern, also suche ich zu jedem Wort das Beweiswort.",
+     "niveau": 0,
      "z": 2,
      "lin": "4",
-     "loesung": "Verlängern, also suche ich zu jedem Wort das Beweiswort."
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
-     "zl": 5,
-     "sp": 3,
-     "kopf": true,
-     "breiten": "gleich",
-     "zh": 11,
      "zellen": [
       [
        "Tag",
@@ -998,14 +1002,24 @@
        "Eigendiktat mit 5 Wörtern",
        ""
       ]
-     ]
+     ],
+     "zl": 5,
+     "sp": 3,
+     "kopf": true,
+     "zh": 11,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "aufgabe",
      "anw": "Mein Lernpartner ist …",
+     "loesung": "Name des Lernpartners",
+     "niveau": 0,
      "z": 1,
      "lin": "4",
-     "loesung": "Name des Lernpartners"
+     "typ": "aufgabe"
     }
    ]
   }

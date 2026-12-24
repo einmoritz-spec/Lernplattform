@@ -621,14 +621,14 @@
    },
    "bs": [
     {
-     "typ": "aufgabe",
      "anw": "Male beim Hören deine Linie. Markiere: leise, schneller, Knall.",
+     "loesung": "",
+     "niveau": 0,
      "z": 0,
      "lin": "4",
-     "loesung": ""
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Anfang",
@@ -640,20 +640,22 @@
      "sp": 3,
      "kopf": false,
      "zh": 100,
-     "senk": "oben",
+     "align": "mitte",
      "breiten": "gleich",
      "linien": "alle",
-     "align": "mitte"
+     "farbe": "grau",
+     "typ": "tabelle",
+     "senk": "oben"
     },
     {
-     "typ": "aufgabe",
      "anw": "Sammle Wörter zu jedem Teil.",
+     "loesung": "",
+     "niveau": 0,
      "z": 0,
      "lin": "4",
-     "loesung": ""
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "leise",
@@ -665,47 +667,54 @@
      "sp": 3,
      "kopf": false,
      "zh": 85,
-     "senk": "oben",
+     "align": "mitte",
      "breiten": "gleich",
      "linien": "alle",
-     "align": "mitte"
+     "farbe": "grau",
+     "typ": "tabelle",
+     "senk": "oben"
     },
     {
      "typ": "umbruch"
     },
     {
-     "typ": "aufgabe",
      "anw": "Schreibe deine Szene. Überschrift:",
+     "loesung": "",
+     "niveau": 0,
      "z": 1,
      "lin": "4",
-     "loesung": ""
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Teil 1: Noch ist es leise.",
+     "loesung": "Lina tappte durch den dunklen Gang der alten Höhle. Irgendwo tropfte Wasser.",
+     "niveau": 0,
      "z": 3,
      "lin": "4",
-     "loesung": "Lina tappte durch den dunklen Gang der alten Höhle. Irgendwo tropfte Wasser."
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Teil 2: Es wird schneller.",
+     "loesung": "Da! Schritte. Noch mehr Schritte. Lina lief los. Die Trolle liefen hinterher.",
+     "niveau": 0,
      "z": 4,
      "lin": "4",
-     "loesung": "Da! Schritte. Noch mehr Schritte. Lina lief los. Die Trolle liefen hinterher."
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Teil 3: Jetzt kracht es.",
+     "loesung": "Der Fels wackelte. Rumms! Die Tür fiel zu. Geschafft.",
+     "niveau": 0,
      "z": 3,
      "lin": "4",
-     "loesung": "Der Fels wackelte. Rumms! Die Tür fiel zu. Geschafft."
+     "typ": "aufgabe"
     },
     {
-     "typ": "kasten",
      "titel": "Überarbeiten",
      "text": "Wo wird es schneller? Mach die Sätze kurz.\nPasst ein stärkeres Verb als „ging“?",
-     "stil": "tipp"
+     "stil": "tipp",
+     "align": "links",
+     "typ": "kasten"
     }
    ]
   }

@@ -750,13 +750,13 @@
    },
    "bs": [
     {
-     "typ": "text",
      "text": "1 Kästchen = 5 m mal 5 m. Färbt: Spielrasen grün, Wiese Hälfte A gelb, Hälfte B blau.",
      "align": "links",
-     "gr": "normal"
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "",
@@ -797,24 +797,25 @@
      "zh": 18,
      "align": "mitte",
      "breiten": "gleich",
-     "linien": "alle"
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "aufgabe",
      "anw": "Wie viele Kästchen sind Spielrasen, Hälfte A und Hälfte B? Wie viele Quadratmeter hat jede Hälfte?",
      "loesung": "Zum Beispiel: Spielrasen 8 Kästchen, Hälfte A 8 und Hälfte B 8 Kästchen. 1 Kästchen hat 25 m², eine Hälfte 200 m².",
      "niveau": 1,
      "z": 2,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "ueberschrift",
      "text": "Jahresstreifen: M = mähen, H = Heu abräumen",
      "stufe": "2",
-     "align": "links"
+     "align": "links",
+     "typ": "ueberschrift"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "",
@@ -868,23 +869,25 @@
      "zh": 10,
      "align": "mitte",
      "breiten": "inhalt",
-     "linien": "alle"
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "aufgabe",
      "anw": "Was blüht in Hälfte B, wenn ihr A mäht? Erklärt, wo Insekten Nahrung finden.",
      "loesung": "In der Hälfte, die nicht gerade gemäht wurde, stehen noch Blüten.",
      "niveau": 2,
      "z": 2,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Warum ist im ersten Sommer noch wenig zu sehen?",
      "loesung": "Der Boden muss erst magerer werden. Das kann mehr als 10 Jahre dauern.",
      "niveau": 3,
      "z": 2,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   },
@@ -899,40 +902,42 @@
    },
    "bs": [
     {
-     "typ": "text",
      "text": "Liebe Schulleitung,",
      "align": "links",
-     "gr": "normal"
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "aufgabe",
      "anw": "Wir empfehlen für die Wiese …",
      "loesung": "Wir empfehlen, die Wiese in zwei Hälften nacheinander zu mähen und das Heu wegzubringen.",
      "niveau": 1,
      "z": 3,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Das hilft den Tieren, weil …",
      "loesung": "In der nicht gemähten Hälfte finden Insekten weiter Nahrung.",
      "niveau": 1,
      "z": 3,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Bitte haben Sie Geduld, weil …",
      "loesung": "Der Boden muss erst magerer werden, das kann mehr als 10 Jahre dauern.",
      "niveau": 3,
      "z": 4,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "text",
      "text": "Viele Grüße von der Klasse",
      "align": "links",
-     "gr": "normal"
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
     }
    ]
   }

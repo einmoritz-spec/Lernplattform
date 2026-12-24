@@ -531,11 +531,13 @@
    },
    "bs": [
     {
-     "typ": "text",
-     "text": "Male dein Tier und seinen Trick."
+     "text": "Male dein Tier und seinen Trick.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        ""
@@ -544,22 +546,28 @@
      "zl": 1,
      "sp": 1,
      "kopf": false,
-     "zh": 95
+     "zh": 95,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "aufgabe",
      "anw": "Ich bleibe im Bach, weil ich …",
      "loesung": "… klebe, mich festhalte, schwer bin, flach bin oder mich verstecke.",
+     "niveau": 0,
      "z": 2,
-     "lin": "2"
+     "lin": "2",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Warum ist dein Platz im Bach gut? Denk an das Wasser.",
-     "niveau": 3,
      "loesung": "Zum Beispiel: Unten am Stein fließt das Wasser langsamer. Darum drückt es dort weniger.",
+     "niveau": 3,
      "z": 2,
-     "lin": "2"
+     "lin": "2",
+     "typ": "aufgabe"
     }
    ]
   }

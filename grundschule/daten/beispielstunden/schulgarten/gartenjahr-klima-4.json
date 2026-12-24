@@ -563,11 +563,13 @@
    },
    "bs": [
     {
-     "typ": "text",
-     "text": "**Tabelle:** Kreuze vor dem Versuch an, was du vermutest. Trage später ein, was du siehst."
+     "text": "**Tabelle:** Kreuze vor dem Versuch an, was du vermutest. Trage später ein, was du siehst.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Blatt von",
@@ -615,22 +617,23 @@
      "zl": 6,
      "sp": 5,
      "kopf": true,
-     "kopfSp": true,
      "zh": 12,
      "align": "mitte",
      "breiten": "gleich",
      "linien": "alle",
-     "farbe": "grau"
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": true
     },
     {
-     "typ": "aufgabe",
      "anw": "Mein Grund: Ich glaube das, weil …",
      "loesung": "Beispiel: Ich glaube das, weil Thymian auch draußen wächst.",
+     "niveau": 0,
      "z": 2,
-     "lin": "4"
+     "lin": "4",
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "11. Mai",
@@ -651,52 +654,59 @@
      "sp": 5,
      "kopf": true,
      "zh": 0,
-     "align": "mitte"
+     "align": "mitte",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "aufgabe",
      "anw": "Heute ist der 20. April. Der April hat 30 Tage. Wie viele Tage sind es bis zur Kalten Sophie am 15. Mai? Rechne.",
      "loesung": "10 Tage im April + 15 Tage im Mai = 25 Tage",
+     "niveau": 0,
      "z": 3,
-     "lin": "4"
+     "lin": "4",
+     "typ": "aufgabe"
     },
     {
      "typ": "umbruch"
     },
     {
-     "typ": "aufgabe",
      "anw": "Welche Pflanzen dürfen sofort raus, welche erst ab Mitte Mai?",
      "loesung": "Sofort raus: Thymian, Salbei. Erst ab Mitte Mai: Basilikum, Tomate, Bohne.",
+     "niveau": 0,
      "z": 4,
-     "lin": "4"
+     "lin": "4",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Es wird Frost gemeldet. Die jungen Tomaten stehen schon draußen. Was tust du?",
      "loesung": "Zum Beispiel: Töpfe ins Haus holen. Pflanzen im Beet mit Vlies oder einem Eimer abdecken.",
+     "niveau": 0,
      "z": 4,
-     "lin": "4"
+     "lin": "4",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Was zeigt unser Versuch nicht? Denke an die Kälte im Gefrierfach und an eine echte Nacht im Mai.",
      "loesung": "Das Gefrierfach ist viel kälter als ein leichter Nachtfrost. Wir wissen nicht, ab welcher Kälte die Blätter Schaden nehmen. Wir haben nur Blätter geprüft, keine ganzen Pflanzen.",
      "niveau": 3,
      "z": 5,
-     "lin": "4"
+     "lin": "4",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Unser Garten liegt höher und kühler als ein Garten im warmen Tal. Was heißt das für das Pflanzen?",
      "loesung": "Im kühleren Garten wartet man eher länger und schaut auf das Wetter und auf Zeichen wie die Baumblüte.",
      "niveau": 3,
      "z": 4,
-     "lin": "4"
+     "lin": "4",
+     "typ": "aufgabe"
     },
     {
-     "typ": "selbst",
      "text": "So gut kann ich begründen, wann etwas ins Beet darf:",
-     "art": "smileys"
+     "art": "smileys",
+     "typ": "selbst"
     }
    ]
   }

@@ -615,39 +615,48 @@
    },
    "bs": [
     {
-     "typ": "bild",
      "src": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 395 185' width='395' height='185'%3E%3Crect x='30' y='50' width='320' height='40' fill='white' stroke='black' stroke-width='2.5'/%3E%3Ccircle cx='50' cy='70' r='6' fill='none' stroke='black' stroke-width='2'/%3E%3Cline x1='50' y1='56' x2='50' y2='84' stroke='black' stroke-width='0.8' stroke-dasharray='5 3'/%3E%3Ccircle cx='190' cy='70' r='6' fill='none' stroke='black' stroke-width='2'/%3E%3Cline x1='190' y1='56' x2='190' y2='84' stroke='black' stroke-width='0.8' stroke-dasharray='5 3'/%3E%3Ccircle cx='330' cy='70' r='6' fill='none' stroke='black' stroke-width='2'/%3E%3Cline x1='330' y1='56' x2='330' y2='84' stroke='black' stroke-width='0.8' stroke-dasharray='5 3'/%3E%3Cline x1='30' y1='30' x2='350' y2='30' stroke='black'/%3E%3Cline x1='30' y1='24' x2='30' y2='36' stroke='black'/%3E%3Cline x1='350' y1='24' x2='350' y2='36' stroke='black'/%3E%3Ctext x='190.0' y='25' font-size='13' text-anchor='middle' font-family='sans-serif'%3E160%3C/text%3E%3Cline x1='30' y1='112' x2='50' y2='112' stroke='black'/%3E%3Cline x1='30' y1='106' x2='30' y2='118' stroke='black'/%3E%3Cline x1='50' y1='106' x2='50' y2='118' stroke='black'/%3E%3Ctext x='40.0' y='107' font-size='13' text-anchor='middle' font-family='sans-serif'%3E10%3C/text%3E%3Cline x1='30' y1='134' x2='190' y2='134' stroke='black'/%3E%3Cline x1='30' y1='128' x2='30' y2='140' stroke='black'/%3E%3Cline x1='190' y1='128' x2='190' y2='140' stroke='black'/%3E%3Ctext x='110.0' y='129' font-size='13' text-anchor='middle' font-family='sans-serif'%3E80%3C/text%3E%3Cline x1='30' y1='156' x2='330' y2='156' stroke='black'/%3E%3Cline x1='30' y1='150' x2='30' y2='162' stroke='black'/%3E%3Cline x1='330' y1='150' x2='330' y2='162' stroke='black'/%3E%3Ctext x='180.0' y='151' font-size='13' text-anchor='middle' font-family='sans-serif'%3E150%3C/text%3E%3Cline x1='362' y1='50' x2='362' y2='90' stroke='black'/%3E%3Cline x1='356' y1='50' x2='368' y2='50' stroke='black'/%3E%3Cline x1='356' y1='90' x2='368' y2='90' stroke='black'/%3E%3Ctext x='370' y='75' font-size='13' font-family='sans-serif'%3E20%3C/text%3E%3Ctext x='30' y='178' font-size='12' font-family='sans-serif'%3EMa%C3%9Fe in mm. Die Kreise sind die Lochmitten.%3C/text%3E%3C/svg%3E",
      "ratio": 0.46835443037974683,
      "breite": 90,
-     "unter": "Skizze eines Streifens. Alle Streifen sind gleich."
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "Skizze eines Streifens. Alle Streifen sind gleich.",
+     "typ": "bild"
     },
     {
-     "typ": "aufgabe",
      "anw": "Lies die Skizze. Wie lang und wie breit ist ein Streifen? Wie weit ist jede Lochmitte vom linken Ende entfernt?",
      "loesung": "160 mm lang, 20 mm breit. Lochmitten bei 10 mm, 80 mm und 150 mm.",
-     "z": 2
+     "niveau": 0,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Ordne die Schritte. Schreibe die Buchstaben in der richtigen Reihenfolge.\nA Löcher stanzen\nB Streifen ausschneiden\nC Streifen und Lochmitten anreißen\nD Zange erproben\nE mit Klammern verbinden",
      "loesung": "C, B, A, E, D",
-     "z": 1
+     "niveau": 0,
+     "z": 1,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Welchen Klebstoff habt ihr für den Karton gewählt? Begründe.",
      "loesung": "Weißleim, denn er hält Karton auf Karton. Er wird dünn mit dem Pinsel aufgetragen und gepresst.",
-     "z": 2
+     "niveau": 0,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
      "typ": "umbruch"
     },
     {
-     "typ": "ueberschrift",
-     "text": "Prüfen und nachbessern"
+     "text": "Prüfen und nachbessern",
+     "stufe": "1",
+     "align": "links",
+     "typ": "ueberschrift"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Prüfpunkt",
@@ -677,32 +686,42 @@
      ],
      "zl": 5,
      "sp": 3,
+     "kopf": true,
+     "zh": 8,
+     "align": "links",
      "breiten": "inhalt",
-     "zh": 8
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "aufgabe",
      "anw": "Fehlerprotokoll: Schreibe einen Satz mit „Es klemmte, weil …“ und einen mit „Ich habe …“.",
      "loesung": "Beispiel: Es klemmte, weil eine Klammer zu fest saß. Ich habe die Arme der Klammer etwas gelockert.",
-     "z": 3
+     "niveau": 0,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Du baust zwei Streifen mehr an. Vermute: Wie viel länger wird die Zange? Was wird schlechter?",
      "loesung": "Ganz ausgefahren etwa 13 cm länger. Sie wackelt mehr und die Spitzen hängen leichter durch.",
+     "niveau": 3,
      "z": 3,
-     "niveau": 3
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Schreibe einen Tipp für das nächste Paar, das diese Zange baut.",
      "loesung": "Beispiel: Reißt alle Lochmitten auf dem ganzen Brett an, bevor ihr schneidet.",
-     "z": 3
+     "niveau": 0,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "selbst",
      "text": "So genau habe ich gearbeitet:",
-     "art": "sterne"
+     "art": "sterne",
+     "typ": "selbst"
     }
    ]
   }

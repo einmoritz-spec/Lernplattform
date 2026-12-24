@@ -594,77 +594,89 @@
    },
    "bs": [
     {
-     "typ": "kasten",
      "titel": "Die alte Fabel",
      "text": "Auf einem Ast saß ein Rabe. Im Schnabel hielt er ein großes Stück Käse. Ein Fuchs roch den Käse und blieb unter dem Baum stehen. „Guten Morgen, Herr Rabe“, rief er. „Wie glänzen deine Federn! Wenn deine Stimme so herrlich ist wie dein Kleid, dann bist du der König aller Vögel. Sing mir doch ein Lied!“ Der Rabe wollte zeigen, wie schön er singen konnte, und riss den Schnabel auf. „Kra!“ Da fiel der Käse ins Gras. Der Fuchs schnappte ihn sich und lief davon. Im Laufen rief er noch: „Eine Stimme hast du. Nur der Verstand, der fehlt dir.“",
-     "stil": "rahmen"
+     "stil": "rahmen",
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "aufgabe",
      "anw": "Die Lehre der alten Fabel in einem Satz:",
      "loesung": "Zum Beispiel: Trau niemandem, der dich nur lobt, um etwas zu bekommen.",
      "niveau": 0,
-     "z": 2
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Bei Lessing trägt der Rabe keinen Käse, sondern vergiftetes Fleisch. Der Fuchs bekommt es. Wer ist jetzt der Dumme und was lernt man nun?",
      "loesung": "Zum Beispiel: Der Fuchs bekommt das Gift. Wer durch Schmeicheln stiehlt, kann sich selbst schaden.",
      "niveau": 0,
-     "z": 3
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "ueberschrift",
      "text": "Meine Weiche",
-     "stufe": "2"
+     "stufe": "2",
+     "align": "links",
+     "typ": "ueberschrift"
     },
     {
-     "typ": "text",
      "text": "Kreise eine Weiche ein: **A** Der Rabe durchschaut die Schmeichelei. **B** Der Fuchs meint sein Lob ernst. **C** Eine Krähe mischt sich ein.",
-     "gr": "normal"
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "aufgabe",
      "anw": "Mein Plan in Stichwörtern: Was passiert? Was lernt man?",
      "loesung": "Zum Beispiel (A): Rabe merkt den Trick, hält den Käse fest; Fuchs geht leer aus; erst sichern, dann singen.",
      "niveau": 0,
-     "z": 3
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
      "typ": "umbruch"
     },
     {
-     "typ": "kasten",
      "titel": "★ Satzanfänge",
      "text": "Doch diesmal … / „Mein lieber Fuchs“, dachte der Rabe, … / Als der Fuchs das hörte, …",
-     "stil": "tipp"
+     "stil": "tipp",
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "aufgabe",
      "anw": "★ Schreibe den neuen Schluss ab der Stelle, an der sich etwas ändert. ★★★ Schreibe die ganze Fabel aus der neuen Ausgangslage.",
      "loesung": "Zum Beispiel (A): Doch der Rabe klemmte den Käse fest unter seine Kralle. „Ich singe erst, wenn du gegangen bist“, sagte er.",
      "niveau": 0,
-     "z": 11
+     "z": 11,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Die neue Lehre (★★★ als Sprichwort):",
      "loesung": "Zum Beispiel: Erst sichern, dann singen.",
      "niveau": 0,
-     "z": 1
+     "z": 1,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "kasten",
      "titel": "Prüffragen für die Konferenz",
      "text": "1. Sind Rabe und Fuchs noch zu erkennen?\n2. Folgt die neue Lehre wirklich aus dem, was passiert?",
-     "stil": "merk"
+     "stil": "merk",
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "aufgabe",
      "anw": "Das ändere ich nach der Konferenz:",
      "loesung": "Zum Beispiel: Der Fuchs soll am Ende etwas sagen, das zeigt, wie er sich ärgert.",
      "niveau": 0,
-     "z": 2
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   }

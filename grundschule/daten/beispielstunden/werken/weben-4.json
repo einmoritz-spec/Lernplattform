@@ -495,13 +495,14 @@
    },
    "bs": [
     {
-     "typ": "aufgabe",
      "anw": "Klebe einen Faden von oben nach unten und einen von der Seite auf.",
      "loesung": "",
-     "z": 0
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "von oben nach unten",
@@ -515,30 +516,36 @@
      "zl": 2,
      "sp": 2,
      "kopf": true,
+     "zh": 17,
+     "align": "links",
      "breiten": "gleich",
-     "zh": 17
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "auswahl",
      "anw": "Schau mit der Lupe. Kreuze an.",
+     "text": "Der Faden aus Jute ist …\n- eine Schlinge.\n+ fast gerade.\nDer Faden aus dem Pulli ist …\n+ wellig.\n- ganz gerade.\nJute ist …\n+ gewebt.\n- gestrickt.\nDer Pulli ist …\n- gewebt.\n+ gestrickt.",
      "nebeneinander": true,
-     "text": "Der Faden aus Jute ist …\n- eine Schlinge.\n+ fast gerade.\nDer Faden aus dem Pulli ist …\n+ wellig.\n- ganz gerade.\nJute ist …\n+ gewebt.\n- gestrickt.\nDer Pulli ist …\n- gewebt.\n+ gestrickt."
+     "typ": "auswahl"
     },
     {
-     "typ": "aufgabe",
      "anw": "Gewebter Stoff hat Fäden, die …",
      "loesung": "sich kreuzen.",
+     "niveau": 2,
      "z": 1,
-     "niveau": 2
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Male, wie die Fäden in der Jute liegen.",
      "loesung": "",
-     "z": 0
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        ""
@@ -547,7 +554,12 @@
      "zl": 1,
      "sp": 1,
      "kopf": false,
-     "zh": 28
+     "zh": 28,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     }
    ]
   }

@@ -584,14 +584,13 @@
    },
    "bs": [
     {
-     "typ": "kasten",
      "titel": "So geht es",
      "text": "Ecke = Knetkugel · Kante = Halm\nErst den Schein ausfüllen, dann holen, dann bauen. Stimmt etwas nicht, ändert die Zahl mit Buntstift.",
      "stil": "tipp",
-     "align": "links"
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Körper",
@@ -632,36 +631,37 @@
      "zl": 5,
      "sp": 5,
      "kopf": true,
-     "kopfSp": true,
      "zh": 12,
      "align": "mitte",
      "breiten": "gleich",
      "linien": "alle",
-     "farbe": "grau"
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": true
     },
     {
-     "typ": "aufgabe",
      "anw": "Das mussten wir beim Bauen ändern:",
      "loesung": "Beispiel: Beim Quader fehlten uns 2 Halme zu 6 cm.",
      "niveau": 0,
      "z": 1,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Schau dein Gerüst an. Schreibe einen Satz über seine Kanten.",
      "loesung": "Beispiele: Beim Würfel sind alle 12 Kanten gleich lang. Beim Quader sind immer 4 Kanten gleich lang.",
      "niveau": 1,
      "z": 2,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Schreibe auch zu einem zweiten Körper einen Satz.",
      "loesung": "Beispiel: Bei unserer Pyramide treffen sich 4 Kanten in der Spitze.",
      "niveau": 2,
      "z": 2,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   }

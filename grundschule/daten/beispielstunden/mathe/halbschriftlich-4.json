@@ -473,41 +473,41 @@
    },
    "bs": [
     {
-     "typ": "kasten",
      "titel": "So geht es",
      "text": "Kreise deinen Buchstaben ein, A oder B. Dein Partnerkind darf nicht fragen. Schreibe so, dass es alles nachrechnen kann.",
      "stil": "tipp",
-     "align": "links"
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "kasten",
      "titel": "Meine Post",
      "text": "**A:** 38 + 25\n**B:** 63 − 27",
      "stil": "rahmen",
-     "align": "mitte"
+     "align": "mitte",
+     "typ": "kasten"
     },
     {
-     "typ": "aufgabe",
      "anw": "Mein Rechenweg:",
      "loesung": "A zum Beispiel: 38 + 20 = 58, 58 + 5 = 63. B zum Beispiel: 63 − 20 = 43, 43 − 7 = 36.",
      "niveau": 0,
      "z": 6,
-     "lin": "k7"
+     "lin": "k7",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Zweiter Weg (für Schnelle):",
      "loesung": "A zum Beispiel: 40 + 25 = 65, 65 − 2 = 63. B zum Beispiel: 63 − 30 = 33, 33 + 3 = 36.",
      "niveau": 2,
      "z": 4,
-     "lin": "k7"
+     "lin": "k7",
+     "typ": "aufgabe"
     },
     {
-     "typ": "kasten",
      "titel": "Für mein Partnerkind",
      "text": "Rechne jede Zeile nach.\n**✓** Das verstehe ich.\n**?** Hier muss ich raten.\nSetze die Zeichen an den Rand.",
      "stil": "info",
-     "align": "links"
+     "align": "links",
+     "typ": "kasten"
     }
    ]
   },
@@ -522,49 +522,49 @@
    },
    "bs": [
     {
-     "typ": "kasten",
      "titel": "So geht es",
      "text": "Kreise deinen Buchstaben ein, A oder B. Dein Partnerkind darf nicht fragen. Schreibe so, dass es alles nachrechnen kann.",
      "stil": "tipp",
-     "align": "links"
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "kasten",
      "titel": "Meine Post",
      "text": "**A:** 38 + 25\n**B:** 63 − 27",
      "stil": "rahmen",
-     "align": "mitte"
+     "align": "mitte",
+     "typ": "kasten"
     },
     {
-     "typ": "aufgabe",
      "anw": "Zuerst:",
      "loesung": "A: 38 + 20 = 58. B: 63 − 20 = 43.",
      "niveau": 0,
      "z": 3,
-     "lin": "k7"
+     "lin": "k7",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Dann:",
      "loesung": "A: 58 + 5 = 63. B: 43 − 7 = 36.",
      "niveau": 0,
      "z": 4,
-     "lin": "k7"
+     "lin": "k7",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Am Ende habe ich:",
      "loesung": "A: 63. B: 36.",
      "niveau": 0,
      "z": 2,
-     "lin": "k7"
+     "lin": "k7",
+     "typ": "aufgabe"
     },
     {
-     "typ": "kasten",
      "titel": "Für mein Partnerkind",
      "text": "Rechne jede Zeile nach.\n**✓** Das verstehe ich.\n**?** Hier muss ich raten.\nSetze die Zeichen an den Rand.",
      "stil": "info",
-     "align": "links"
+     "align": "links",
+     "typ": "kasten"
     }
    ]
   }

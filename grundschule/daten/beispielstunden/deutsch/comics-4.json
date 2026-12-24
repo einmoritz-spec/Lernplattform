@@ -556,25 +556,33 @@
    },
    "bs": [
     {
-     "typ": "text",
-     "text": "In jedem Feld änderst du **nur eine Sache**. Male in Feld 1, 2 und 4 nur das Zeichen dazu. In Feld 3 zeichnest du die Figur selbst, aber nach vorn geneigt. Feld 5 ist für Schnelle."
+     "text": "In jedem Feld änderst du **nur eine Sache**. Male in Feld 1, 2 und 4 nur das Zeichen dazu. In Feld 3 zeichnest du die Figur selbst, aber nach vorn geneigt. Feld 5 ist für Schnelle.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "bild",
      "src": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 720 780' width='720' height='780'><rect x='3' y='3' width='354' height='254' fill='none' stroke='%23555' stroke-width='2'/><text x='14' y='28' font-family='sans-serif' font-size='19'>1  Linien</text><g transform='translate(100,70) scale(1.9)'><circle fill='none' stroke='%23222' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' cx='56' cy='18' r='8'/><path fill='none' stroke='%23222' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' d='M53 26 L46 50 M51 33 L65 42 L74 33 M51 33 L37 39 L30 50 M46 50 L62 60 L60 76 M46 50 L35 64 L20 66'/></g><path stroke='%23222' stroke-width='3' d='M20 222 H340'/><rect x='363' y='3' width='354' height='254' fill='none' stroke='%23555' stroke-width='2'/><text x='374' y='28' font-family='sans-serif' font-size='19'>2  Staubwolken</text><g transform='translate(460,70) scale(1.9)'><circle fill='none' stroke='%23222' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' cx='56' cy='18' r='8'/><path fill='none' stroke='%23222' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' d='M53 26 L46 50 M51 33 L65 42 L74 33 M51 33 L37 39 L30 50 M46 50 L62 60 L60 76 M46 50 L35 64 L20 66'/></g><path stroke='%23222' stroke-width='3' d='M380 222 H700'/><rect x='3' y='263' width='354' height='254' fill='none' stroke='%23555' stroke-width='2'/><text x='14' y='288' font-family='sans-serif' font-size='19'>3  schr%C3%A4ger K%C3%B6rper</text><path stroke='%23222' stroke-width='3' d='M20 482 H340'/><rect x='363' y='263' width='354' height='254' fill='none' stroke='%23555' stroke-width='2'/><text x='374' y='288' font-family='sans-serif' font-size='19'>4  Ger%C3%A4uschwort</text><g transform='translate(460,330) scale(1.9)'><circle fill='none' stroke='%23222' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' cx='56' cy='18' r='8'/><path fill='none' stroke='%23222' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' d='M53 26 L46 50 M51 33 L65 42 L74 33 M51 33 L37 39 L30 50 M46 50 L62 60 L60 76 M46 50 L35 64 L20 66'/></g><path stroke='%23222' stroke-width='3' d='M380 482 H700'/><rect x='3' y='523' width='714' height='254' fill='none' stroke='%23555' stroke-width='2'/><text x='14' y='548' font-family='sans-serif' font-size='19'>5  Mein neues Zeichen (f%C3%BCr Schnelle)</text><g transform='translate(280,590) scale(1.9)'><circle fill='none' stroke='%23222' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' cx='56' cy='18' r='8'/><path fill='none' stroke='%23222' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' d='M53 26 L46 50 M51 33 L65 42 L74 33 M51 33 L37 39 L30 50 M46 50 L62 60 L60 76 M46 50 L35 64 L20 66'/></g><path stroke='%23222' stroke-width='3' d='M20 742 H700'/></svg>",
      "ratio": 1.0833,
-     "breite": 100
+     "breite": 100,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "typ": "bild"
     },
     {
      "typ": "umbruch"
     },
     {
-     "typ": "aufgabe",
      "anw": "**Punkte verteilen:** Welches Feld wirkt am schnellsten? Das schnellste bekommt 4 Punkte, dann 3, 2 und 1. Zählt in der Gruppe zusammen.",
-     "z": 0
+     "loesung": "",
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Zeichen",
@@ -620,27 +628,38 @@
      "zl": 5,
      "sp": 6,
      "kopf": true,
-     "kopfSp": true,
      "zh": 10,
-     "breiten": "inhalt"
+     "align": "links",
+     "breiten": "inhalt",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": true
     },
     {
-     "typ": "aufgabe",
      "anw": "Am schnellsten wirkt bei uns …, weil …",
      "loesung": "Zum Beispiel: die Linien, weil sie zeigen, wo die Figur eben noch war.",
-     "z": 3
+     "niveau": 0,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "**Zeichne:** eine Vollbremsung oder einen Zusammenstoß. Nimm dafür eure zwei stärksten Zeichen. ★★★ Oder erfinde ein Zeichen für „ganz langsam“ oder „unsichtbar schnell“.",
      "loesung": "Zum Beispiel: Körper nach hinten, Staub vor den Füßen, QUIETSCH.",
-     "z": 0
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "bild",
      "src": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 720 440' width='720' height='440'><rect x='3' y='3' width='714' height='434' fill='none' stroke='%23555' stroke-width='2'/><path stroke='%23222' stroke-width='3' d='M20 395 H700'/></svg>",
      "ratio": 0.6111,
-     "breite": 100
+     "breite": 100,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "typ": "bild"
     }
    ]
   }

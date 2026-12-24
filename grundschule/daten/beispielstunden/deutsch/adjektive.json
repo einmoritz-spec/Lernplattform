@@ -722,11 +722,22 @@
      "eigenST": "lang\nweit\nschwer\nhoch"
     },
     {
-     "typ": "lueckentext",
      "anw": "Setze „wie“ oder „als“ ein.",
      "text": "Der Baum ist höher [als] das Haus.\nIda ist so alt [wie] Tim.\nDer Stein ist schwerer [als] die Feder.",
-     "niveau": 1,
-     "speicher": false
+     "speicher": false,
+     "laenge": "gleich",
+     "reihe": [
+      0,
+      2,
+      1
+     ],
+     "extra": false,
+     "extraAnz": 3,
+     "extraText": "",
+     "gsgl": "",
+     "lzahl": 4,
+     "typ": "lueckentext",
+     "niveau": 1
     },
     {
      "anw": "Hier sind drei Fehler. Streiche durch und verbessere.",

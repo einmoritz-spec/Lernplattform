@@ -599,15 +599,14 @@
    },
    "bs": [
     {
-     "typ": "aufgabe",
      "anw": "Unsere Methode: …  Wir vermuten, dass wir … finden.",
      "loesung": "Beispiel: Nachschauen. Wir vermuten, dass wir Asseln und Spinnen finden.",
      "niveau": 0,
      "z": 1,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Tier",
@@ -647,10 +646,10 @@
      "align": "links",
      "breiten": "gleich",
      "linien": "alle",
-     "farbe": "grau"
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Funde",
@@ -691,36 +690,37 @@
      "zl": 5,
      "sp": 5,
      "kopf": true,
-     "kopfSp": true,
      "zh": 9,
      "align": "links",
      "breiten": "gleich",
      "linien": "alle",
-     "farbe": "grau"
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": true
     },
     {
-     "typ": "aufgabe",
      "anw": "Mit nur einer Methode hätten wir … übersehen, weil …",
      "loesung": "Beispiel: … Asseln übersehen, weil sie unter Töpfen leben und nicht in den Kescher kommen.",
      "niveau": 2,
      "z": 2,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Unser Schutzvorschlag: … bleibt, weil …",
      "loesung": "Beispiel: Die Ecke mit den Töpfen bleibt, weil dort Asseln und Spinnen ein Versteck finden.",
      "niveau": 0,
      "z": 2,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Für Forscher: Plant eine zweite, faire Messung. Was bleibt gleich?",
      "loesung": "Beispiel: gleicher Ort, gleiche Uhrzeit, gleiche Dauer, gleiche Methode. Das Wetter wird notiert.",
      "niveau": 3,
      "z": 2,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   }

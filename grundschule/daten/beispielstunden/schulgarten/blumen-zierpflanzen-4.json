@@ -641,55 +641,55 @@
    },
    "bs": [
     {
-     "typ": "text",
      "text": "Jedes Kind liest **eine** Lebensgeschichte vor und erzählt sie den anderen.",
      "align": "links",
      "gr": "normal",
-     "zeilenNr": false
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "kasten",
      "titel": "Ringelblume: einjährig (★)",
      "text": "Mich sät man im **Frühling** ins Beet. Noch im selben Jahr blühe ich orange oder gelb, bis in den Oktober. Dann reifen meine Samen, und ich **sterbe ab**. Oft streue ich die Samen selbst aus. Aus ihnen wachsen im nächsten Jahr neue Ringelblumen.",
      "stil": "info",
-     "align": "links"
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "kasten",
      "titel": "Bart-Nelke: zweijährig (★★)",
      "text": "Mich sät man im **Sommer**. Im ersten Jahr mache ich nur Blätter dicht am Boden, eine **Rosette**. So überstehe ich den Winter. Erst im **zweiten Jahr** blühe ich rot, von Juni bis August. Dann reifen meine Samen, und ich sterbe ab.",
      "stil": "info",
-     "align": "links"
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "kasten",
      "titel": "Pfingstrose: Staude (★)",
      "text": "Ich bin eine **Staude** und bleibe viele Jahre am selben Platz. Im Mai und Juni blühe ich rot. Im Winter lebe ich **im Boden** weiter. Im Frühjahr treibe ich wieder aus. Man muss mich nicht neu säen.",
      "stil": "info",
-     "align": "links"
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "aufgabe",
      "anw": "Die Ringelblume stirbt ab. Warum steht trotzdem im nächsten Jahr wieder eine im Beet?",
      "loesung": "Sie hat ihre Samen selbst ausgestreut. Daraus wächst eine neue Pflanze.",
      "niveau": 0,
      "z": 2,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Plane: Du willst **ab Jahr 2** in jedem Sommer blühende Bart-Nelken. Was tust du in den Jahren 1, 2 und 3?",
      "loesung": "Jahr 1 im Sommer säen. Jahr 2 und 3 wieder säen. Ab Jahr 2 blüht jeden Sommer die Saat vom Vorjahr.",
      "niveau": 3,
      "z": 3,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "kasten",
      "titel": "Wörter für dein Klappbuch",
      "text": "säen · Rosette · blühen · Samen reifen · stirbt ab · treibt aus · einjährig · zweijährig · Staude",
      "stil": "tipp",
-     "align": "links"
+     "align": "links",
+     "typ": "kasten"
     }
    ]
   }

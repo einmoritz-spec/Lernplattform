@@ -512,7 +512,6 @@
    },
    "bs": [
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Person",
@@ -578,15 +577,16 @@
      "align": "links",
      "breiten": "inhalt",
      "linien": "alle",
-     "farbe": "grau"
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "aufgabe",
      "anw": "★★ Durchsage für den Lautsprecherwagen: Der Bach steigt. Was ist los? Was sollen die Leute tun?",
      "loesung": "Achtung! Der Bach tritt über die Ufer. Gehen Sie nach oben, nicht in den Keller. Hören Sie Radio.",
      "niveau": 0,
      "z": 4,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   }

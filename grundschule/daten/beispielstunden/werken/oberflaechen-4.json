@@ -612,15 +612,14 @@
    },
    "bs": [
     {
-     "typ": "aufgabe",
      "anw": "Fühlt und schaut. Kreist ein.",
      "loesung": "",
      "niveau": 0,
      "z": 0,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Wo ist das Holz?",
@@ -659,30 +658,31 @@
      "breiten": "inhalt",
      "linien": "alle",
      "farbe": "grau",
+     "typ": "tabelle",
      "kopfSp": false
     },
     {
-     "typ": "kasten",
      "titel": "Ampel",
      "text": "grün: glatt und Schutz heil\ngelb: kleine Stellen ohne Schutz\nrot: grau, rau oder viel Schutz ab",
      "stil": "tipp",
-     "align": "links"
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "aufgabe",
      "anw": "Unsere Frage an den Hausmeister:",
      "loesung": "Beispiel: Womit streichen Sie die Bank?",
      "niveau": 0,
      "z": 2,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Diese Stelle braucht Hilfe, weil …",
      "loesung": "Beispiel: Die Bank braucht Hilfe, weil die Farbe ab ist.",
      "niveau": 0,
      "z": 2,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   }

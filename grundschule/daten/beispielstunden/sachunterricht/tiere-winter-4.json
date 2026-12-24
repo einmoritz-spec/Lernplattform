@@ -642,13 +642,13 @@
    },
    "bs": [
     {
-     "typ": "text",
      "text": "Mein Ort: …   Jede Runde kostet 10 Punkte. Extra-Karten kosten mehr.",
      "align": "links",
-     "gr": "normal"
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Runde (10 Tage)",
@@ -757,53 +757,54 @@
      "sp": 4,
      "kopf": true,
      "zh": 10,
+     "align": "links",
      "breiten": "inhalt",
      "linien": "alle",
      "farbe": "grau",
-     "align": "links"
+     "typ": "tabelle"
     },
     {
      "typ": "umbruch"
     },
     {
-     "typ": "aufgabe",
      "anw": "Am Ende: Wie viele Punkte hat dein Igel? Hat er den Winter geschafft?",
      "loesung": "Ruhiger Garten: 30 Punkte, geschafft. Waldweg und aufgeräumter Garten: Der Vorrat ist vor dem Ende leer.",
      "niveau": 0,
      "z": 3,
-     "lin": "4"
+     "lin": "4",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Wie viele Tage wach hält ein Igel mit 200 Punkten aus? Rechne.",
      "loesung": "200 − 15 × 10 = 50. 50 : 10 = 5 Tage wach.",
      "niveau": 1,
      "z": 4,
-     "lin": "4"
+     "lin": "4",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Welche Störungen können Menschen verhindern, welche nicht? Begründe.",
      "loesung": "Verhinderbar: Hund (Leine, Weg) und Laub wegräumen (liegen lassen). Nicht verhinderbar: warme Tage, denn das Wetter macht niemand.",
      "niveau": 0,
      "z": 5,
-     "lin": "4"
+     "lin": "4",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Wie viele Punkte braucht ein Igel am Start, damit er acht Tage wach übersteht?",
      "loesung": "150 + 8 × 10 = 230 Punkte",
      "niveau": 3,
      "z": 3,
-     "lin": "4"
+     "lin": "4",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Was lässt unser Spiel weg? Nenne zwei Dinge.",
      "loesung": "Beispiele: Nicht jede Störung dauert gleich lang. Echte Igel haben unterschiedlich viel Fett. Krankheiten und Kälte fehlen.",
      "niveau": 3,
      "z": 4,
-     "lin": "4"
+     "lin": "4",
+     "typ": "aufgabe"
     }
    ]
   }

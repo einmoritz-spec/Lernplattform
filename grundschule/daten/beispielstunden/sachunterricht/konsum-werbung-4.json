@@ -641,8 +641,6 @@
    },
    "bs": [
     {
-     "typ": "tabelle",
-     "anw": "Hake ab, was im Wagen ist.",
      "zellen": [
       [
        "Mein Zettel",
@@ -668,49 +666,51 @@
      "align": "links",
      "breiten": "gleich",
      "linien": "alle",
-     "farbe": "grau"
+     "farbe": "grau",
+     "typ": "tabelle",
+     "anw": "Hake ab, was im Wagen ist."
     },
     {
-     "typ": "aufgabe",
      "anw": "Male: Das wollte ich an der Kasse haben.",
      "loesung": "Zum Beispiel: ein Riegel oder Sticker.",
      "niveau": 0,
      "z": 2,
-     "lin": "0"
+     "lin": "0",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Baue die Kasse um. Male, was dort liegen soll.",
      "loesung": "Zum Beispiel: Äpfel, ein Buch zum Anschauen oder gar nichts.",
      "niveau": 0,
      "z": 3,
-     "lin": "0"
+     "lin": "0",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Warum ist deine Kasse besser?",
      "loesung": "Zum Beispiel: Beim Warten will ich nicht so viel Süßes.",
      "niveau": 2,
      "z": 1,
-     "lin": "2"
+     "lin": "2",
+     "typ": "aufgabe"
     },
     {
-     "typ": "linie",
-     "art": "schere"
+     "art": "schere",
+     "typ": "linie"
     },
     {
-     "typ": "kasten",
      "titel": "",
      "text": "**Meine Stoppsatz-Karte.** An der Kasse sage ich mir:",
      "stil": "rahmen",
-     "align": "links"
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "linien",
      "z": 1,
      "lin": "2",
      "modus": "leer",
-     "text": ""
+     "text": "",
+     "typ": "linien"
     }
    ]
   }

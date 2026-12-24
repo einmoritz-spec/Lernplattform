@@ -565,13 +565,14 @@
    },
    "bs": [
     {
-     "typ": "aufgabe",
      "anw": "T = Termin, V = Vorsatz, M = Vermutung. Schreibe alle Verbteile auf und trage den Buchstaben ein.",
      "loesung": "",
-     "z": 0
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Satz",
@@ -642,15 +643,20 @@
      "zl": 13,
      "sp": 3,
      "kopf": true,
+     "zh": 11,
+     "align": "links",
      "breiten": "inhalt",
-     "zh": 11
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "aufgabe",
      "anw": "Für Schnelle: Schreibe je einen eigenen Satz für T, V und M.",
      "loesung": "Zum Beispiel: Am Montag kommt der Fotograf. Ich werde pünktlich sein. Er wird wohl lachen.",
      "niveau": 3,
-     "z": 3
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   },
@@ -665,16 +671,20 @@
    },
    "bs": [
     {
-     "typ": "aufgabe",
      "anw": "Schreibe deinem späteren Ich: einen Termin, einen Vorsatz, eine Vermutung.",
      "loesung": "Zum Beispiel: Liebes Ich, im Juni fahre ich ins Schullandheim. Ich werde öfter lesen. Vielleicht wirst du größer sein.",
-     "z": 18
+     "niveau": 0,
+     "z": 18,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Prüfe: Unterstreiche alle Verbteile.",
      "loesung": "",
-     "z": 0
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   }

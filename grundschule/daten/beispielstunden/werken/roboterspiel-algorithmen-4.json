@@ -583,21 +583,20 @@
    },
    "bs": [
     {
-     "typ": "text",
      "text": "**Regel:** 10 Steine. Abwechselnd 1 oder 2 nehmen. Wer den letzten nimmt, gewinnt.",
      "align": "links",
      "gr": "normal",
-     "zeilenNr": false
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "text",
      "text": "**Forschen:** Du bist dran. Kannst du sicher gewinnen? Schreibe ja oder nein.",
      "align": "links",
      "gr": "normal",
-     "zeilenNr": false
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Steine",
@@ -632,52 +631,52 @@
      "breiten": "inhalt",
      "linien": "alle",
      "farbe": "grau",
+     "typ": "tabelle",
      "kopfSp": true
     },
     {
-     "typ": "aufgabe",
      "anw": "Bei diesen Zahlen verliere ich, wenn ich dran bin und der andere gut spielt:",
      "loesung": "3, 6, 9. Das sind die Zahlen der Dreierreihe.",
      "niveau": 0,
      "z": 1,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "text",
      "text": "**Programm:** Fülle ① bis ④ so aus, dass der Computer immer gewinnt. Er beginnt.",
      "align": "links",
      "gr": "normal",
-     "zeilenNr": false
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "bild",
      "src": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 405' fill='none' stroke='%231e2633' stroke-width='2' stroke-linejoin='round' stroke-linecap='round'%3E%3Cellipse cx='200' cy='20' rx='55' ry='17'/%3E%3Cpath d='M110 58h180v30H110zM110 108h180v30H110zM200 158l105 30-105 30-105-30zM20 238h150v30H20zM230 238h150v30H230zM200 290l105 30-105 30-105-30z'/%3E%3Cellipse cx='200' cy='385' rx='65' ry='17'/%3E%3Cpath d='M200 37v21M200 88v20M200 138v20M95 188v50M305 188v50M95 268v8h105v14M305 268v8H200M200 350v18M95 320H8V123h102'/%3E%3Cpath d='M196 51l4 7 4-7M196 101l4 7 4-7M196 151l4 7 4-7M91 231l4 7 4-7M301 231l4 7 4-7M196 283l4 7 4-7M196 361l4 7 4-7M103 119l7 4-7 4'/%3E%3Cg fill='%231e2633' stroke='none' font-size='14' text-anchor='middle'%3E%3Ctext x='200' y='25'%3EStart%3C/text%3E%3Ctext x='200' y='78'%3E① Nimm ___ Stein(e)%3C/text%3E%3Ctext x='200' y='128'%3EDer Gegner nimmt%3C/text%3E%3Ctext x='200' y='193'%3E② Nimmt er ___ ?%3C/text%3E%3Ctext x='95' y='258'%3E③ Nimm ___%3C/text%3E%3Ctext x='305' y='258'%3E④ Nimm ___%3C/text%3E%3Ctext x='200' y='325'%3ENoch Steine da?%3C/text%3E%3Ctext x='200' y='390'%3EGewonnen%3C/text%3E%3Ctext x='75' y='182'%3Eja%3C/text%3E%3Ctext x='325' y='182'%3Enein%3C/text%3E%3Ctext x='75' y='312'%3Eja%3C/text%3E%3Ctext x='222' y='363'%3Enein%3C/text%3E%3C/g%3E%3C/svg%3E",
      "ratio": 1.0125,
      "breite": 62,
      "align": "mitte",
      "rahmen": false,
-     "unter": ""
+     "unter": "",
+     "typ": "bild"
     },
     {
-     "typ": "aufgabe",
      "anw": "Schreibe deine Einträge für ① bis ④ auf.",
      "loesung": "① 1 Stein. ② Nimmt er 1? ③ ja: Nimm 2. ④ nein: Nimm 1.",
      "niveau": 0,
      "z": 2,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
      "typ": "umbruch"
     },
     {
-     "typ": "text",
      "text": "**Turnierprotokoll:** Ein fremdes Kind führt nur aus, was auf deiner Karte steht.",
      "align": "links",
      "gr": "normal",
-     "zeilenNr": false
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Spiel",
@@ -713,31 +712,32 @@
      "breiten": "inhalt",
      "linien": "alle",
      "farbe": "grau",
+     "typ": "tabelle",
      "kopfSp": true
     },
     {
-     "typ": "aufgabe",
      "anw": "Das habe ich an meiner Karte geändert:",
      "loesung": "Beispiel: Bei ③ stand 1. Jetzt steht dort 2, damit immer 3 Steine zusammen verschwinden.",
      "niveau": 0,
      "z": 2,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Warum gewinnt die Karte immer? Erkläre mit der Zahl 3.",
      "loesung": "Nach dem ersten Zug liegen 9 Steine. Gegner und Computer nehmen zusammen immer 3. So bleiben 6, dann 3, dann 0, und den letzten Stein nimmt der Computer.",
      "niveau": 0,
      "z": 3,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "**Für Profis:** Jetzt darf man 1, 2 oder 3 Steine nehmen. Finde die Verlustzahlen und schreibe ein neues Programm für 10 Steine.",
      "loesung": "Verlustzahlen: 4 und 8. Programm: Nimm am Anfang 2 Steine. Wiederhole, bis kein Stein mehr da ist: Der Gegner nimmt. Nimm 4 minus seine Zahl.",
      "niveau": 3,
      "z": 5,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   }

@@ -700,11 +700,13 @@
    },
    "bs": [
     {
-     "typ": "text",
-     "text": "Schreibt in jedes Feld: **folgt** oder **bleibt**. Erst vermuten, dann prüfen."
+     "text": "Schreibt in jedes Feld: **folgt** oder **bleibt**. Erst vermuten, dann prüfen.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Prüfding",
@@ -754,15 +756,16 @@
      "align": "links",
      "breiten": "gleich",
      "linien": "alle",
-     "farbe": "grau"
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "aufgabe",
      "anw": "Das hat uns überrascht:",
      "loesung": "Zum Beispiel: Durch das dünne Blech folgt Pino nicht.",
+     "niveau": 0,
      "z": 3,
      "lin": "3",
-     "niveau": 0
+     "typ": "aufgabe"
     }
    ]
   }

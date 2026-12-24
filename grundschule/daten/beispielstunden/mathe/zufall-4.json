@@ -493,19 +493,21 @@
    },
    "bs": [
     {
-     "typ": "aufgabe",
      "anw": "Unser Trick:",
      "loesung": "Zum Beispiel: Pusten.",
      "niveau": 0,
      "z": 1,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "text",
-     "text": "Würfle 30-mal. Mache für jeden Wurf einen Strich."
+     "text": "Würfle 30-mal. Mache für jeden Wurf einen Strich.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Zahl",
@@ -547,18 +549,19 @@
      "sp": 3,
      "kopf": true,
      "zh": 11,
+     "align": "links",
      "breiten": "gleich",
      "linien": "alle",
-     "align": "links",
-     "farbe": "grau"
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "aufgabe",
      "anw": "Lena sagt: „Die 6 kommt fast nie.“ Stimmt das? Schreibe ihr.",
      "loesung": "Liebe Lena, das stimmt nicht. Die 6 kommt ungefähr so oft wie die anderen.",
      "niveau": 2,
      "z": 4,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   },
@@ -573,19 +576,21 @@
    },
    "bs": [
     {
-     "typ": "aufgabe",
      "anw": "Unser Trick:",
      "loesung": "Zum Beispiel: Augen zu.",
      "niveau": 0,
      "z": 1,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "text",
-     "text": "Würfle 30-mal. Ein Strich bei Sechs oder bei keine Sechs."
+     "text": "Würfle 30-mal. Ein Strich bei Sechs oder bei keine Sechs.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Wurf",
@@ -607,18 +612,19 @@
      "sp": 3,
      "kopf": true,
      "zh": 32,
+     "align": "links",
      "breiten": "gleich",
      "linien": "alle",
-     "align": "links",
-     "farbe": "grau"
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "aufgabe",
      "anw": "Schreibe Lena: Die 6 …",
      "loesung": "Liebe Lena, die 6 kommt auch. Bei uns kam sie 5-mal.",
      "niveau": 1,
      "z": 3,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   }

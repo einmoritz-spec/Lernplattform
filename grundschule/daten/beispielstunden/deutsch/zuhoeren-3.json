@@ -496,30 +496,30 @@
    },
    "bs": [
     {
-     "typ": "aufgabe",
      "anw": "Höre genau. Lege die Bilder an ihren Platz.",
      "loesung": "Die Lösung ist das Zimmer des Partnerkinds.",
      "niveau": 0,
      "z": 0,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "bild",
      "src": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 520' width='600' height='520'><rect x='3' y='3' width='594' height='514' stroke='black' stroke-width='3' fill='white'/><path d='M5 240H595M5 495H595' stroke='black' stroke-width='10' fill='none'/><path d='M35 65V240M275 100V240' stroke='black' stroke-width='10' fill='none'/><rect x='35' y='100' width='240' height='38' stroke='black' stroke-width='3' fill='white'/><rect x='45' y='70' width='60' height='30' stroke='black' stroke-width='3' fill='white'/><rect x='430' y='30' width='140' height='210' stroke='black' stroke-width='3' fill='white'/><path d='M430 100H570M430 170H570' stroke='black' stroke-width='10' fill='none'/><rect x='45' y='350' width='250' height='24' stroke='black' stroke-width='3' fill='white'/><path d='M62 374V495M278 374V495' stroke='black' stroke-width='10' fill='none'/><path d='M390 290V495M500 390V495M390 390H505' stroke='black' stroke-width='10' fill='none'/><text x='40' y='50' font-family='Arial' font-size='28'>links</text><text x='415' y='50' font-family='Arial' font-size='28' text-anchor='end'>rechts</text></svg>",
      "ratio": 0.867,
      "breite": 100,
      "align": "mitte",
      "rahmen": false,
-     "unter": ""
+     "unter": "",
+     "typ": "bild"
     },
     {
-     "typ": "bild",
      "src": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 120' width='600' height='120'><rect x='1' y='1' width='98' height='118' fill='white' stroke='black' stroke-width='1' stroke-dasharray='5 4'/><g transform='translate(8 6) scale(.84)'><circle cx='50' cy='62' r='28' stroke='black' stroke-width='4' fill='white'/><path d='M27 47L25 18L45 36M55 36L75 18L73 47' stroke='black' stroke-width='4' fill='white'/><circle cx='40' cy='58' r='4'/><circle cx='60' cy='58' r='4'/><path d='M42 75h16' stroke='black' stroke-width='3'/></g><text x='50' y='110' font-family='Arial' font-size='17' text-anchor='middle'>Katze</text><rect x='101' y='1' width='98' height='118' fill='white' stroke='black' stroke-width='1' stroke-dasharray='5 4'/><g transform='translate(108 6) scale(.84)'><circle cx='50' cy='50' r='38' stroke='black' stroke-width='4' fill='white'/><path d='M12 50H88M50 12Q25 50 50 88Q75 50 50 12' stroke='black' stroke-width='4' fill='none'/></g><text x='150' y='110' font-family='Arial' font-size='17' text-anchor='middle'>Ball</text><rect x='201' y='1' width='98' height='118' fill='white' stroke='black' stroke-width='1' stroke-dasharray='5 4'/><g transform='translate(208 6) scale(.84)'><rect x='22' y='15' width='56' height='70' stroke='black' stroke-width='4' fill='white'/><path d='M34 15V85' stroke='black' stroke-width='5'/></g><text x='250' y='110' font-family='Arial' font-size='17' text-anchor='middle'>Buch</text><rect x='301' y='1' width='98' height='118' fill='white' stroke='black' stroke-width='1' stroke-dasharray='5 4'/><g transform='translate(308 6) scale(.84)'><path d='M15 35H45L52 55Q85 58 88 75H15Z' stroke='black' stroke-width='4' fill='white'/></g><text x='350' y='110' font-family='Arial' font-size='17' text-anchor='middle'>Schuh</text><rect x='401' y='1' width='98' height='118' fill='white' stroke='black' stroke-width='1' stroke-dasharray='5 4'/><g transform='translate(408 6) scale(.84)'><circle cx='30' cy='22' r='11' stroke='black' stroke-width='4' fill='white'/><circle cx='70' cy='22' r='11' stroke='black' stroke-width='4' fill='white'/><circle cx='50' cy='38' r='22' stroke='black' stroke-width='4' fill='white'/><ellipse cx='50' cy='76' rx='26' ry='22' stroke='black' stroke-width='4' fill='white'/><circle cx='42' cy='36' r='3'/><circle cx='58' cy='36' r='3'/></g><text x='450' y='110' font-family='Arial' font-size='17' text-anchor='middle'>Teddy</text><rect x='501' y='1' width='98' height='118' fill='white' stroke='black' stroke-width='1' stroke-dasharray='5 4'/><g transform='translate(508 6) scale(.84)'><path d='M22 30H68V78H22Z' stroke='black' stroke-width='4' fill='white'/><path d='M68 40q22 2 18 17t-18 12' stroke='black' stroke-width='5' fill='none'/></g><text x='550' y='110' font-family='Arial' font-size='17' text-anchor='middle'>Tasse</text></svg>",
      "ratio": 0.2,
      "breite": 100,
      "align": "mitte",
      "rahmen": false,
-     "unter": "Hier abschneiden: Katze, Ball, Buch, Schuh, Teddy, Tasse"
+     "unter": "Hier abschneiden: Katze, Ball, Buch, Schuh, Teddy, Tasse",
+     "typ": "bild"
     }
    ]
   }

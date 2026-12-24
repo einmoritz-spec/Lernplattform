@@ -699,15 +699,14 @@
    },
    "bs": [
     {
-     "typ": "aufgabe",
      "anw": "Klebe an jedem Tisch das Kornbild ein. Male ein Gesicht: So schmeckt es mir.",
+     "loesung": "",
      "niveau": 0,
      "z": 0,
-     "loesung": "",
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Korn",
@@ -747,18 +746,18 @@
      "align": "links",
      "breiten": "gleich",
      "linien": "alle",
-     "farbe": "grau"
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "aufgabe",
      "anw": "Verbinde Speise und Korn.",
+     "loesung": "",
      "niveau": 1,
      "z": 0,
-     "loesung": "",
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "zuordnen",
      "anw": "",
      "text": "Tortilla = Mais\nPorridge = Hafer\nNudeln = Weizen\nMilchreis = Reis",
      "reihe": [
@@ -766,29 +765,29 @@
       0,
       3,
       1
-     ]
+     ],
+     "typ": "zuordnen"
     },
     {
      "typ": "umbruch"
     },
     {
-     "typ": "aufgabe",
      "anw": "Mein Satz für den Welttisch: In … isst man oft … . Das ist aus … .",
+     "loesung": "In Mexiko isst man oft Tortillas. Das ist aus Mais.",
      "niveau": 2,
      "z": 4,
-     "loesung": "In Mexiko isst man oft Tortillas. Das ist aus Mais.",
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Lies auf den Packungen, was drin ist. Schreibe das Korn auf.",
+     "loesung": "",
      "niveau": 3,
      "z": 0,
-     "loesung": "",
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Packung",
@@ -813,27 +812,28 @@
      "align": "links",
      "breiten": "inhalt",
      "linien": "alle",
-     "farbe": "grau"
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "aufgabe",
      "anw": "Zu welchem Korn gehören Schwarzbrot und Graupen?",
+     "loesung": "Schwarzbrot: Roggen. Graupen: Gerste.",
      "niveau": 3,
      "z": 2,
-     "loesung": "Schwarzbrot: Roggen. Graupen: Gerste.",
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Male deine Lieblingsspeise aus Getreide. Aus welchem Korn ist sie?",
+     "loesung": "",
      "niveau": 0,
      "z": 0,
-     "loesung": "",
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "abstand",
-     "h": 30
+     "h": 30,
+     "typ": "abstand"
     }
    ]
   }

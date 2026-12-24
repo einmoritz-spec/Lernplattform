@@ -568,17 +568,17 @@
    },
    "bs": [
     {
-     "typ": "daten",
      "anw": "Zeichne ein Säulendiagramm. Die Zahlen stammen von 48 Kindern der erfundenen Kastanienschule.",
      "modus": "diagramm",
-     "eigenAn": true,
-     "eigDaten": "zu Fuß 18\nFahrrad 9\nBus 6\nAuto 15",
-     "eigFrage": "Wie bist du heute gekommen?",
-     "eigWer": "Kinder",
      "thema": "weg",
      "kategorien": 4,
      "max": 20,
      "fragen": false,
+     "typ": "daten",
+     "eigenAn": true,
+     "eigDaten": "zu Fuß 18\nFahrrad 9\nBus 6\nAuto 15",
+     "eigFrage": "Wie bist du heute gekommen?",
+     "eigWer": "Kinder",
      "kat": [
       "zu Fuß",
       "Fahrrad",
@@ -593,28 +593,28 @@
      ]
     },
     {
-     "typ": "aufgabe",
      "anw": "Wie viele Kinder kommen nicht mit dem Auto? Rechne.",
      "loesung": "48 − 15 = 33 Kinder.",
      "niveau": 1,
      "z": 1,
-     "lin": "4"
+     "lin": "4",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Nenne zwei Gründe, warum Eltern ein Kind mit dem Auto bringen.",
      "loesung": "Zum Beispiel: weiter Weg, früher Arbeitsbeginn, Regen, schweres Gepäck.",
      "niveau": 2,
      "z": 2,
-     "lin": "4"
+     "lin": "4",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Stell dir vor, 6 Kinder aus der Auto-Gruppe gehen mit dem Laufbus. Wie viele fahren dann noch Auto?",
      "loesung": "15 − 6 = 9 Kinder. Dann gehen 24 Kinder zu Fuß.",
      "niveau": 3,
      "z": 1,
-     "lin": "4"
+     "lin": "4",
+     "typ": "aufgabe"
     }
    ]
   },
@@ -629,25 +629,23 @@
    },
    "bs": [
     {
-     "typ": "bild",
      "src": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 260' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><g stroke-width='2'><path d='M70 60H180L245 120H320L355 180M180 60L245 25H320M225 101L150 185'/><text x='250' y='48' font-family='sans-serif' font-size='12' font-weight='bold' text-anchor='middle' fill='black' stroke='none'>3 min</text><text x='160' y='150' font-family='sans-serif' font-size='12' font-weight='bold' text-anchor='middle' fill='black' stroke='none'>4 min</text><rect x='59' y='49' width='22' height='22' fill='white'/><text x='70' y='65' font-family='sans-serif' font-size='13' font-weight='bold' text-anchor='middle' fill='black' stroke='none'>1</text><text x='70' y='22' font-family='sans-serif' font-size='12' font-weight='bold' text-anchor='middle' fill='black' stroke='none'>Brunnen</text><text x='70' y='37' font-family='sans-serif' font-size='10' font-weight='normal' text-anchor='middle' fill='black' stroke='none'>Platz neben dem Gehweg</text><rect x='169' y='49' width='22' height='22' fill='white'/><text x='180' y='65' font-family='sans-serif' font-size='13' font-weight='bold' text-anchor='middle' fill='black' stroke='none'>2</text><text x='145' y='90' font-family='sans-serif' font-size='12' font-weight='bold' text-anchor='middle' fill='black' stroke='none'>Spielplatz</text><text x='145' y='105' font-family='sans-serif' font-size='10' font-weight='normal' text-anchor='middle' fill='black' stroke='none'>Bank hinter dem Zaun</text><rect x='309' y='14' width='22' height='22' fill='white'/><text x='320' y='30' font-family='sans-serif' font-size='13' font-weight='bold' text-anchor='middle' fill='black' stroke='none'>3</text><text x='320' y='53' font-family='sans-serif' font-size='12' font-weight='bold' text-anchor='middle' fill='black' stroke='none'>Kreuzung</text><text x='320' y='68' font-family='sans-serif' font-size='10' font-weight='normal' text-anchor='middle' fill='black' stroke='none'>schmaler Rand, viel Verkehr</text><rect x='139' y='174' width='22' height='22' fill='white'/><text x='150' y='190' font-family='sans-serif' font-size='13' font-weight='bold' text-anchor='middle' fill='black' stroke='none'>4</text><text x='150' y='213' font-family='sans-serif' font-size='12' font-weight='bold' text-anchor='middle' fill='black' stroke='none'>Tankstelle</text><text x='150' y='228' font-family='sans-serif' font-size='10' font-weight='normal' text-anchor='middle' fill='black' stroke='none'>Autos fahren ein und aus</text><rect x='257' y='109' width='22' height='22' fill='white'/><text x='268' y='125' font-family='sans-serif' font-size='13' font-weight='bold' text-anchor='middle' fill='black' stroke='none'>5</text><text x='268' y='148' font-family='sans-serif' font-size='12' font-weight='bold' text-anchor='middle' fill='black' stroke='none'>Post</text><text x='268' y='163' font-family='sans-serif' font-size='10' font-weight='normal' text-anchor='middle' fill='black' stroke='none'>sehr breiter Gehweg</text><rect x='325' y='180' width='65' height='30' fill='white'/><text x='357' y='200' font-family='sans-serif' font-size='13' font-weight='bold' text-anchor='middle' fill='black' stroke='none'>Schule</text><text x='125' y='52' font-family='sans-serif' font-size='12' font-weight='bold' text-anchor='middle' fill='black' stroke='none'>8 min</text><text x='238' y='88' font-family='sans-serif' font-size='12' font-weight='bold' text-anchor='middle' fill='black' stroke='none'>10 min</text><text x='362' y='145' font-family='sans-serif' font-size='12' font-weight='bold' text-anchor='middle' fill='black' stroke='none'>7 min</text><text x='8' y='250' font-family='sans-serif' font-size='12' font-weight='normal' text-anchor='start' fill='black' stroke='none'>Zahlen an den Linien: Gehzeit zu Fuß.</text></g></svg>",
      "ratio": 0.65,
      "breite": 100,
      "align": "mitte",
      "rahmen": true,
-     "unter": ""
+     "unter": "",
+     "typ": "bild"
     },
     {
-     "typ": "aufgabe",
      "anw": "Wählt drei sichere Haltestellen und begründet, welche zwei Orte nicht passen.",
      "loesung": "Brunnen, Spielplatz, Post. Die Kreuzung ist zu eng, an der Tankstelle fahren Autos ein und aus.",
      "niveau": 1,
      "z": 3,
-     "lin": "4"
+     "lin": "4",
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
-     "anw": "Tragt eure Haltestellen ein. Ankunft an der Schule ist 7:45 Uhr. Rechnet rückwärts.",
      "zellen": [
       [
        "Haltestelle",
@@ -682,39 +680,41 @@
      "align": "links",
      "breiten": "gleich",
      "linien": "alle",
-     "farbe": "grau"
+     "farbe": "grau",
+     "typ": "tabelle",
+     "anw": "Tragt eure Haltestellen ein. Ankunft an der Schule ist 7:45 Uhr. Rechnet rückwärts."
     },
     {
-     "typ": "aufgabe",
      "anw": "Schreibt vier Regeln für euren Bus.",
      "loesung": "Zum Beispiel: Vorn und hinten geht je ein Erwachsener. Wir warten höchstens 1 Minute. Das Handy bleibt in der Tasche. Im Winter tragen wir Reflektoren.",
      "niveau": 0,
      "z": 5,
-     "lin": "4"
+     "lin": "4",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Elternhaltestelle am Sportplatz: 6 Minuten zu Fuß bis zur Post. Wann gehen die Kinder dort los? Rechne.",
      "loesung": "7:38 Uhr − 6 Minuten = 7:32 Uhr.",
      "niveau": 3,
      "z": 2,
-     "lin": "4"
+     "lin": "4",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Prüft: Rechnet vom Brunnen vorwärts. Wann seid ihr an der Schule?",
      "loesung": "7:20 Uhr + 8 + 10 + 7 Minuten = 7:45 Uhr.",
      "niveau": 2,
      "z": 2,
-     "lin": "4"
+     "lin": "4",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Schreibt an die Eltern: Warum lohnt sich der Laufbus? Antwortet auch auf den Satz „Dafür habe ich keine Zeit“.",
      "loesung": "Zum Beispiel: Vor dem Tor wird es übersichtlicher und wir üben, selbst zu gehen. Wenn sich die Eltern abwechseln, begleitet jedes Elternteil nur ab und zu.",
      "niveau": 0,
      "z": 7,
-     "lin": "4"
+     "lin": "4",
+     "typ": "aufgabe"
     }
    ]
   }

@@ -457,9 +457,11 @@
    },
    "bs": [
     {
-     "typ": "text",
      "text": "von Christian Morgenstern\n\n\nZwei Tannenwurzeln groß und alt\nunterhalten sich im Wald.\n\nWas droben in den Wipfeln rauscht,\ndas wird hier unten ausgetauscht.\n\nEin altes Eichhorn sitzt dabei\nund strickt wohl Strümpfe für die zwei.\n\nDie eine sagt: knig. Die andre sagt: knag.\nDas ist genug für einen Tag.",
-     "gr": "riesig"
+     "align": "links",
+     "gr": "riesig",
+     "zeilenNr": false,
+     "typ": "text"
     }
    ]
   }

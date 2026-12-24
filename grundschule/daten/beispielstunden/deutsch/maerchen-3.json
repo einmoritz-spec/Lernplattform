@@ -670,12 +670,14 @@
    },
    "bs": [
     {
-     "typ": "aufgabe",
      "anw": "Höre jedem Kind genau zu. Mache ein Häkchen, wenn das Wort vorkommt. Kommt etwas Neues dazu, schreibe es unten auf.",
-     "z": 0
+     "loesung": "",
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Kommt vor?",
@@ -769,47 +771,59 @@
      "zl": 11,
      "sp": 6,
      "kopf": true,
+     "zh": 12,
+     "align": "links",
      "breiten": "inhalt",
-     "zh": 12
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "aufgabe",
      "anw": "Neu dazugekommen oder verändert:",
+     "loesung": "",
+     "niveau": 0,
      "z": 4,
-     "lin": "3"
+     "lin": "3",
+     "typ": "aufgabe"
     },
     {
      "typ": "umbruch"
     },
     {
-     "typ": "ueberschrift",
-     "text": "Dornröschen, zweimal erzählt"
+     "text": "Dornröschen, zweimal erzählt",
+     "stufe": "1",
+     "align": "links",
+     "typ": "ueberschrift"
     },
     {
-     "typ": "kasten",
      "titel": "So erzählen die Brüder Grimm den Anfang",
      "text": "Ein König und eine Königin bekamen nach langem Warten eine Tochter. Der König lud zu einem großen Fest ein. Im Reich lebten dreizehn weise Frauen. Weil er nur zwölf goldene Teller hatte, lud er eine nicht ein. Die Frauen schenkten dem Kind gute Gaben. Da trat die dreizehnte herein und rief: „Im fünfzehnten Jahr soll sich die Königstochter an einer Spindel stechen und tot umfallen.“ Die zwölfte konnte den Spruch nur mildern: nicht tot, sondern hundert Jahre Schlaf.",
-     "stil": "rahmen"
+     "stil": "rahmen",
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "kasten",
      "titel": "So erzählt Charles Perrault 1697 den Anfang",
      "text": "Ein König und eine Königin bekamen nach langem Warten eine Tochter. Zum Fest luden sie sieben Feen als Patinnen ein. Jede bekam ein goldenes Besteck. Eine alte Fee hatte niemand eingeladen, weil sie seit über fünfzig Jahren ihren Turm nicht verlassen hatte. Sie kam trotzdem und sagte: „Die Prinzessin wird sich mit einer Spindel in die Hand stechen und sterben.“ Eine junge Fee hatte sich hinter einem Wandteppich versteckt. Sie milderte den Spruch: nicht Tod, sondern hundert Jahre Schlaf.",
-     "stil": "rahmen"
+     "stil": "rahmen",
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "aufgabe",
      "anw": "Unterstreicht zu zweit in beiden Texten, was gleich ist. Kreist ein, was anders ist.",
+     "loesung": "",
+     "niveau": 1,
      "z": 0,
-     "niveau": 1
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Schreibt einen Unterschied auf. Nennt, was in beiden Texten passiert.",
+     "loesung": "Zum Beispiel: Bei den Grimms sind es dreizehn weise Frauen, bei Perrault Feen. In beiden kommt ein Spruch mit einer Spindel vor.",
+     "niveau": 2,
      "z": 3,
      "lin": "3",
-     "niveau": 2,
-     "loesung": "Zum Beispiel: Bei den Grimms sind es dreizehn weise Frauen, bei Perrault Feen. In beiden kommt ein Spruch mit einer Spindel vor."
+     "typ": "aufgabe"
     }
    ]
   }

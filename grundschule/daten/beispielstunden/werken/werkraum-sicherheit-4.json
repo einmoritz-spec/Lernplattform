@@ -584,48 +584,52 @@
    },
    "bs": [
     {
-     "typ": "ueberschrift",
      "text": "In der Expertengruppe",
      "stufe": "2",
-     "id": "b1b1"
+     "align": "links",
+     "typ": "ueberschrift"
     },
     {
-     "typ": "aufgabe",
      "anw": "Unsere Regel:",
+     "loesung": "",
+     "niveau": 0,
      "z": 1,
-     "loesung": "",
-     "id": "b1b2"
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Das kann ohne die Regel passieren:",
-     "z": 2,
      "loesung": "",
-     "id": "b1b3"
+     "niveau": 0,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "So schützt die Regel:",
-     "z": 2,
      "loesung": "Die Regel schützt davor, dass …",
-     "id": "b1b4"
-    },
-    {
-     "typ": "aufgabe",
-     "anw": "So zeigen wir es ohne Gefahr:",
+     "niveau": 0,
      "z": 2,
-     "loesung": "",
-     "id": "b1b5"
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
+     "anw": "So zeigen wir es ohne Gefahr:",
+     "loesung": "",
+     "niveau": 0,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
      "anw": "Mein Warum-Schild: Male ein Zeichen und schreibe einen Satz mit „damit“.",
-     "z": 0,
      "loesung": "",
-     "id": "b1b6"
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        ""
@@ -635,20 +639,22 @@
      "sp": 1,
      "kopf": false,
      "zh": 40,
-     "id": "b1b7"
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "umbruch",
-     "id": "b1b8"
+     "typ": "umbruch"
     },
     {
-     "typ": "ueberschrift",
      "text": "In der Stammgruppe",
      "stufe": "2",
-     "id": "b1b9"
+     "align": "links",
+     "typ": "ueberschrift"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Regel",
@@ -675,43 +681,49 @@
      "sp": 2,
      "kopf": true,
      "zh": 14,
+     "align": "links",
      "breiten": "inhalt",
-     "id": "b1b10"
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "ueberschrift",
      "text": "Neue Fälle",
      "stufe": "2",
-     "id": "b1b11"
+     "align": "links",
+     "typ": "ueberschrift"
     },
     {
-     "typ": "aufgabe",
      "anw": "Jonas trägt am Basteltisch einen langen Schal. Was sagst du ihm und warum?",
-     "z": 2,
      "loesung": "Schal ablegen: Er kann in den Klebstoff hängen, etwas mitreißen oder sich verfangen.",
-     "id": "b1b12"
+     "niveau": 0,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Mila hat eine lange Kette um und will beim Bohren an der Tischbohrmaschine zuschauen. Und jetzt?",
-     "z": 2,
      "loesung": "Kette ablegen und Abstand halten: Sie kann sich in der Bohrspindel verfangen.",
-     "id": "b1b13"
-    },
-    {
-     "typ": "aufgabe",
-     "anw": "Im Regal liegt eine Säge mit wackligem Griff. Was tust du?",
+     "niveau": 0,
      "z": 2,
-     "loesung": "Nicht benutzen, sofort der Lehrkraft melden. Sonst verletzt sich das nächste Kind.",
-     "id": "b1b14"
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
+     "anw": "Im Regal liegt eine Säge mit wackligem Griff. Was tust du?",
+     "loesung": "Nicht benutzen, sofort der Lehrkraft melden. Sonst verletzt sich das nächste Kind.",
+     "niveau": 0,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
      "anw": "Stern: Suche in der Aushang-Ordnung eine Regel, deren Grund nicht dabei steht. Erkläre ihn selbst.",
-     "z": 3,
      "loesung": "Zum Beispiel: Nicht rennen, weil jemand ein spitzes Werkzeug trägt.",
      "niveau": 3,
-     "id": "b1b15"
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   }

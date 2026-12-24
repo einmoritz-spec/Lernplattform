@@ -780,7 +780,7 @@
     const basis = new URL(".", location.href).href;
     const name = titel || (d.querySelector("h1")?.textContent || "Planung").trim();
     f.srcdoc = `<!DOCTYPE html><html lang="de"><head><meta charset="utf-8"><base href="${esc(basis)}"><title>${esc(name)}</title>
-      <link rel="stylesheet" href="css/app.css"><link rel="stylesheet" href="css/planung.css"><link rel="stylesheet" href="css/planung-gus.css"><style>.pk-vorher-l{list-style:none;padding:0}.pk-vorher-l b{display:inline-block;min-width:34mm}.pl-auf dl{display:grid;grid-template-columns:34mm 1fr;margin:1mm 0 4mm}.pl-auf dt{font-weight:700}.pl-auf dd{margin:0}</style>
+      <link rel="stylesheet" href="css/app.css"><link rel="stylesheet" href="css/planung.css"><link rel="stylesheet" href="css/planung-gus.css"><style>.pk-vorher-l{list-style:none;padding:0}.pk-vorher-l li{display:grid;grid-template-columns:34mm 1fr}.pl-auf dl{display:grid;grid-template-columns:34mm 1fr;margin:1mm 0 4mm}.pl-auf dt{font-weight:700}.pl-auf dd{margin:0}</style>
       <style>/* Seitenrand 0: dann druckt der Browser keine Kopf-/Fußzeile (Titel, Adresse, Seitenzahl, Datum). Den Rand halten oben/unten wiederholte Abstandszeilen, seitlich ein Innenabstand. */
       @page{size:A4 ${hoch ? "portrait" : "landscape"};margin:0}html,body{background:#fff!important;margin:0}
       table.pl-rand{width:100%;border-collapse:collapse;border-spacing:0}
@@ -797,7 +797,11 @@
     };
     document.body.append(f);
   }
-  const verlaufTabelle = p => { const A = window.PlanungVerlauf.artikulation(p), br = s => esc(s).replace(/\n/g, "<br>"), ges = A.gewichte.reduce((a, b) => a + b, 0);
+  /* hoch (A4 hoch): Sozialform und Methode in einer Spalte wie im Editor, sonst bleibt für Lehrkraft und Kinder zu wenig Platz */
+  const verlaufTabelle = (p, hoch) => { const A = window.PlanungVerlauf.artikulation(p), im = A.schluessel.indexOf("methode"), is = A.schluessel.indexOf("sozial");
+    if (hoch && im > 0) { A.kopf[is] += " / " + A.kopf[im]; A.gewichte[is] = 1.9; A.zeilen.forEach(r => { r[is] = [r[is], r[im]].filter(Boolean).join("\n"); }); for (const l of [A.kopf, A.schluessel, A.gewichte, ...A.zeilen]) l.splice(im, 1); }
+    if (hoch) A.gewichte[0] = 1.25;
+    const br = s => esc(s).replace(/\n/g, "<br>"), ges = A.gewichte.reduce((a, b) => a + b, 0);
     return `<table class="pl-d-verlauf"><colgroup>${A.gewichte.map(g => `<col style="width:${(g / ges * 100).toFixed(1)}%">`).join("")}</colgroup><thead><tr>${A.kopf.map(k => `<th>${esc(k)}</th>`).join("")}</tr></thead><tbody>
       ${A.zeilen.map(r => `<tr>${r.map((v, i) => { const k = A.schluessel[i]; if (k === "zeit") { const [u, m] = v.split("\n"); return `<td>${esc(u)}<br><small>${esc(m)}</small></td>`; } if (k === "phase") { const [ph, ...tz] = v.split("\n"); return `<td><b>${esc(ph)}</b>${tz.length ? `<br><small>${esc(tz.join(" "))}</small>` : ""}</td>`; } return `<td>${br(v)}</td>`; }).join("")}</tr>`).join("")}</tbody></table>${A.legende ? `<div class="pl-d-legende">${esc(A.legende)}</div>` : ""}`; };
   /* Verlaufsplan als PDF: nur Kopf und Tabelle, A4 quer */
@@ -820,7 +824,7 @@
       </div>
       ${kasten("Lernvoraussetzungen", window.LernVoraussetzungen ? window.LernVoraussetzungen.uebersicht(p, esc) : p.lernvoraussetzungen ? absaetze(p.lernvoraussetzungen) : "")}
       ${kasten("Sachanalyse", sachThema + (p.sachanalyse ? absaetze(p.sachanalyse) : ""))}
-      <section class="pl-u-k"><h2>Verlauf</h2>${verlaufTabelle(p)}</section>
+      <section class="pl-u-k"><h2>Verlauf</h2>${verlaufTabelle(p, true)}</section>
       ${kasten("Material", alleMedien(p).length || p.material ? `<p>${[...new Set(alleMedien(p).map(m => m.name))].map(esc).join(" · ")}${p.material ? (alleMedien(p).length ? "<br>" : "") + esc(p.material).replace(/\n/g, "<br>") : ""}</p>` : "")}
       ${kasten("Vorher erledigen", window.PlanKarten.vorherListe(p))}
       ${kasten("Arbeitsaufträge", window.PlanungVerlauf.auftraegeHtml(p))}

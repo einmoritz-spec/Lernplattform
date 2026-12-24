@@ -654,19 +654,22 @@
    },
    "bs": [
     {
-     "typ": "aufgabe",
      "anw": "Meine erste Wahl (bleibt geheim): weiß oder grau? Ich meine, weil …",
      "loesung": "eigene Meinung",
-     "z": 2
+     "niveau": 0,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Testet beide Papiere gleich und tragt ein, was ihr seht.",
      "loesung": "eigene Beobachtungen",
-     "z": 0
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Test",
@@ -697,26 +700,36 @@
      "zl": 5,
      "sp": 3,
      "kopf": true,
+     "zh": 11,
+     "align": "links",
      "breiten": "gleich",
-     "zh": 11
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "aufgabe",
      "anw": "★ Streitgespräch: Welches Argument war das stärkste? Womit wurde es belegt?",
      "loesung": "Argument mit Testwert oder Infokarte",
-     "z": 2
+     "niveau": 0,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Deine Empfehlung an die Schulleitung: Für Arbeitsblätter nehmen wir …, für Urkunden …, weil …",
      "loesung": "Arbeitsblätter: Recyclingpapier, weil es lesbar ist und Holz, Wasser, Energie spart.",
-     "z": 3
+     "niveau": 0,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "★★ Was spricht dagegen, und was habt ihr noch nicht geprüft?",
      "loesung": "zum Beispiel: Preis, Kopierer, Haltbarkeit",
-     "z": 2
+     "niveau": 0,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   }

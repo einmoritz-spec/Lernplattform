@@ -594,19 +594,21 @@
    },
    "bs": [
     {
-     "typ": "aufgabe",
      "anw": "Meine erste Meinung: Ein tiefer Teich mit Goldfischen für alle Tiere. Gute Idee? Warum?",
      "loesung": "Freie Meinung, zum Beispiel: Nein, weil Fische nicht zu allen Tieren passen.",
      "niveau": 0,
      "z": 2,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "text",
-     "text": "**Unser Gutachten:** Schreibt Stichwörter. Die Zeilen mit ★ sind für die Büros mit fünf Arten."
+     "text": "**Unser Gutachten:** Schreibt Stichwörter. Die Zeilen mit ★ sind für die Büros mit fünf Arten.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Art",
@@ -642,28 +644,29 @@
      "zl": 6,
      "sp": 3,
      "kopf": true,
-     "kopfSp": true,
      "zh": 15,
      "align": "links",
      "breiten": "gleich",
      "linien": "alle",
-     "farbe": "grau"
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": true
     },
     {
-     "typ": "aufgabe",
      "anw": "Konferenz: Welche Art geht bei uns leer aus oder hat es schwer? Was ändern wir?",
      "loesung": "Zum Beispiel: Die Unke fand keine Pfütze. Wir zeichnen eine Fahrspur voll Wasser dazu.",
      "niveau": 0,
      "z": 2,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Schreibe an Herrn Sommer: Was wird aus den Goldfischen und warum? Was baut ihr stattdessen? Satzanfänge: Wir raten ab, weil … · Die … braucht … · Stattdessen planen wir …",
      "loesung": "Zum Beispiel: Lieber Herr Sommer, wir setzen keine Goldfische ein. Der Bergmolch lebt nahe Gewässern ohne Fische. Die Unke braucht Pfützen, die Kreuzkröte flaches, sonniges Wasser. Darum bauen wir verschiedene kleine Gewässer.",
      "niveau": 0,
      "z": 5,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   }

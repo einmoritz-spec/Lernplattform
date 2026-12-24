@@ -44,6 +44,8 @@ function docxText(b) {
         for (const k of ["vorher", "karten"]) if ((p[k] || []).length !== (b.plan[k] || []).length) f.push(`${k}: ${(p[k] || []).length} statt ${(b.plan[k] || []).length}`);
         const kid = new Set((p.karten || []).map(y => y.id)), tot = p.phasen.flatMap(y => y.medien || []).filter(m => m.typ === "karten" && !kid.has(m.ref)); if (tot.length) f.push("Karten im Verlauf fehlen: " + tot.map(m => m.name));
         b.plan.phasen.forEach((y, i) => { if ((y.teile || []).length !== (p.phasen[i]?.teile || []).length) f.push("Gruppen fehlen in: " + y.phase); if ((y.auftrag || []).filter(Boolean).length !== (p.phasen[i]?.auftrag || []).filter(Boolean).length) f.push("Arbeitsauftrag fehlt in: " + y.phase); });
+        if (b.plan.reserve && (p.reserve?.phase !== b.plan.reserve.phase || p.reserve?.min !== b.plan.reserve.min || p.reserve?.lehrer !== b.plan.reserve.lehrer)) f.push("Didaktische Reserve unvollständig");
+        for (const [k, y] of Object.entries(b.plan.dida || {})) if (p.dida?.[k] !== y) f.push("Didaktische Überlegung fehlt: " + k);
         for (const k of ["notizen", "material", "ziel"]) if (b.plan[k] && !p[k]) f.push(k + " leer");
         if (!p.spalten?.kommentar) f.push("Kommentarspalte ausgeblendet");
         if (r.fehlt.length) f.push("Blatt im Verlauf fehlt: " + r.fehlt);

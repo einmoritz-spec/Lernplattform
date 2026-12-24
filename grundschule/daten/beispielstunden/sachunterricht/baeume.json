@@ -731,7 +731,47 @@
       0.584260167230008,
       0.07814783232315137,
       0.012287486598141162
-     ]
+     ],
+     "abl": {
+      "sachunterricht/baeume/ahorn-blatt": [
+       "sachunterricht/baeume/eiche-blatt",
+       "sachunterricht/baeume/haselnuss-blatt",
+       "sachunterricht/baeume/birke-blatt"
+      ],
+      "sachunterricht/baeume/fichte-blatt": [
+       "sachunterricht/baeume/ahorn-blatt",
+       "sachunterricht/baeume/kirsche-blatt",
+       "sachunterricht/baeume/buche-blatt"
+      ],
+      "sachunterricht/baeume/eiche-blatt": [
+       "sachunterricht/baeume/haselnuss-blatt",
+       "sachunterricht/baeume/fichte-blatt",
+       "sachunterricht/baeume/kirsche-blatt"
+      ],
+      "sachunterricht/baeume/birke-blatt": [
+       "sachunterricht/baeume/haselnuss-blatt",
+       "sachunterricht/baeume/kiefer-blatt",
+       "sachunterricht/baeume/linde-blatt"
+      ],
+      "sachunterricht/baeume/kiefer-blatt": [
+       "sachunterricht/baeume/linde-blatt",
+       "sachunterricht/baeume/haselnuss-blatt",
+       "sachunterricht/baeume/kirsche-blatt"
+      ],
+      "sachunterricht/baeume/buche-blatt": [
+       "sachunterricht/baeume/hainbuche-blatt",
+       "sachunterricht/baeume/birke-blatt",
+       "sachunterricht/baeume/laerche-blatt"
+      ]
+     },
+     "pos": {
+      "sachunterricht/baeume/ahorn-blatt": 0.2071686196532896,
+      "sachunterricht/baeume/fichte-blatt": 0.7599269810350489,
+      "sachunterricht/baeume/eiche-blatt": 0.01704710194362835,
+      "sachunterricht/baeume/birke-blatt": 0.3209349679029633,
+      "sachunterricht/baeume/kiefer-blatt": 0.502412460418639,
+      "sachunterricht/baeume/buche-blatt": 0.7256563809585513
+     }
     },
     {
      "anw": "Welche zwei Bäume sind Nadelbäume?",

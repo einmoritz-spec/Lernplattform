@@ -665,7 +665,41 @@
       0.7369177112229767,
       0.3225724008827823,
       0.7683082947263798
-     ]
+     ],
+     "abl": {
+      "schulgarten/fibel/marienkaefer": [
+       "schulgarten/fibel/ameise",
+       "schulgarten/fibel/maulwurf",
+       "schulgarten/fibel/spinne"
+      ],
+      "schulgarten/fibel/florfliege": [
+       "schulgarten/fibel/tagpfauenauge",
+       "schulgarten/fibel/ameise",
+       "schulgarten/fibel/gartenschlaefer"
+      ],
+      "schulgarten/fibel/schwebfliege": [
+       "schulgarten/fibel/ohrwurm",
+       "schulgarten/fibel/kleiner-fuchs",
+       "schulgarten/fibel/regenwurm"
+      ],
+      "schulgarten/fibel/schlupfwespe": [
+       "schulgarten/fibel/ohrwurm",
+       "schulgarten/fibel/eichhoernchen",
+       "schulgarten/fibel/springschwanz"
+      ],
+      "schulgarten/fibel/ohrwurm": [
+       "schulgarten/fibel/feldmaus",
+       "schulgarten/fibel/hauhechel-blaeuling",
+       "schulgarten/fibel/florfliege"
+      ]
+     },
+     "pos": {
+      "schulgarten/fibel/marienkaefer": 0.8080108101467042,
+      "schulgarten/fibel/florfliege": 0.29772717748302613,
+      "schulgarten/fibel/schwebfliege": 0.8320486796749532,
+      "schulgarten/fibel/schlupfwespe": 0.4776902548586107,
+      "schulgarten/fibel/ohrwurm": 0.3724357472306373
+     }
     },
     {
      "anw": "Setze ein.",

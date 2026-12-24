@@ -668,11 +668,13 @@
    },
    "bs": [
     {
-     "typ": "text",
-     "text": "Unser Klassenfest: **60 €** für **24 Kinder**. Jedes Kind bekommt zu essen und etwa einen halben Liter zu trinken, zusammen **12 Liter**."
+     "text": "Unser Klassenfest: **60 €** für **24 Kinder**. Jedes Kind bekommt zu essen und etwa einen halben Liter zu trinken, zusammen **12 Liter**.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Nr.",
@@ -753,16 +755,20 @@
      "zl": 15,
      "sp": 3,
      "kopf": true,
+     "zh": 0,
+     "align": "links",
      "breiten": "inhalt",
-     "zh": 0
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "ueberschrift",
      "text": "Erst allein: Schreibe die Nummern in eine Spalte",
-     "stufe": "3"
+     "stufe": "3",
+     "align": "links",
+     "typ": "ueberschrift"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Das brauchen wir",
@@ -778,18 +784,23 @@
      "zl": 2,
      "sp": 3,
      "kopf": true,
-     "zh": 18
+     "zh": 18,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
      "typ": "umbruch"
     },
     {
-     "typ": "ueberschrift",
      "text": "Unser Einkaufsplan",
-     "stufe": "2"
+     "stufe": "2",
+     "align": "links",
+     "typ": "ueberschrift"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Posten",
@@ -873,22 +884,29 @@
      "zl": 13,
      "sp": 4,
      "kopf": true,
-     "kopfSp": true,
-     "zh": 13
+     "zh": 13,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": true
     },
     {
-     "typ": "aufgabe",
      "anw": "Darauf verzichten wir, und das ist der Grund:",
      "loesung": "Beispiel: Wir verzichten auf das Deko-Set, weil es viel kostet und Girlanden aus Krepppapier auch schön sind.",
+     "niveau": 0,
      "z": 3,
-     "niveau": 0
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Mit dem Rest machen wir das:",
      "loesung": "Beispiel: Wir geben ihn zurück in die Klassenkasse.",
+     "niveau": 0,
      "z": 2,
-     "niveau": 0
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   }

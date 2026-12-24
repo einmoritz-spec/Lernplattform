@@ -694,13 +694,14 @@
      "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Zeichne deinen Steckling im Töpfchen. Beschrifte den Blattknoten.",
+     "loesung": "",
+     "niveau": 0,
      "z": 0,
-     "loesung": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        ""
@@ -709,7 +710,12 @@
      "zl": 1,
      "sp": 1,
      "kopf": false,
-     "zh": 38
+     "zh": 38,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     }
    ]
   },
@@ -756,7 +762,6 @@
      "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        ""
@@ -765,7 +770,12 @@
      "zl": 1,
      "sp": 1,
      "kopf": false,
-     "zh": 40
+     "zh": 40,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     }
    ]
   },

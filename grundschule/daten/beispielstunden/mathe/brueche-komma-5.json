@@ -626,7 +626,6 @@
    },
    "bs": [
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Betrag",
@@ -685,29 +684,34 @@
      "align": "mitte",
      "breiten": "gleich",
      "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
      "anw": "Lege mit Münzen. Trage die Stellen ein und schreibe den Betrag mit Komma. Die letzten zwei Zeilen sind zum Weiterdenken.",
      "niveau": 1
     },
     {
-     "typ": "aufgabe",
      "anw": "Tilo sagt: „3,05 € und 3,5 € sind dasselbe.“ Stimmt das? Erkläre mit den Stellen.",
      "loesung": "Nein. 3,05 € sind 3 € und 5 ct. 3,5 € sind 3,50 €, also 3 € und 50 ct.",
      "niveau": 1,
-     "z": 2
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Warum braucht 3,05 € die Null?",
      "loesung": "Die Null zeigt, dass es keine 10-Cent-Münze gibt. Ohne sie stünde die 5 an der 10-Cent-Stelle.",
      "niveau": 2,
-     "z": 2
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Ordne von klein nach groß: 0,9 €, 9,00 €, 0,09 €, 0,90 €. Welche zwei sind gleich viel? Begründe.",
      "loesung": "0,09 €, dann 0,9 € und 0,90 € (gleich viel), dann 9,00 €. 0,9 € und 0,90 € haben beide 9 Stück 10-Cent-Münzen.",
      "niveau": 3,
-     "z": 2
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   }

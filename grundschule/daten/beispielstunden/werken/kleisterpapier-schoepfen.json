@@ -704,21 +704,21 @@
    },
    "bs": [
     {
-     "typ": "aufgabe",
      "anw": "So denke ich. So war es.",
      "loesung": "",
      "niveau": 0,
      "z": 0,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "bild",
      "src": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='-3 -3 606 606' fill='none' stroke='black' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'><path d='M0 0v600'/><path d='M200 0v600'/><path d='M400 0v600'/><path d='M600 0v600'/><path d='M0 0h600'/><path d='M0 80h600'/><path d='M0 210h600'/><path d='M0 340h600'/><path d='M0 470h600'/><path d='M0 600h600'/><g transform='translate(68 8) scale(1)' stroke-width='2.60'></g><g transform='translate(268 8) scale(1)' stroke-width='2.60'><path d='M16 40c-10 0-12-14-2-17c-2-11 14-15 20-8c10-7 24 1 18 11c10 3 8 16-3 15c-4 8-18 8-22 2c-4 3-10 2-11-3z'/><circle cx='16' cy='50' r='4'/><circle cx='9' cy='59' r='2.5'/></g><g transform='translate(468 8) scale(1)' stroke-width='2.60'><path d='M4 32q28-30 56 0q-28 30-56 0z'/><circle cx='32' cy='32' r='8'/></g><g transform='translate(52 83) scale(1.5)' stroke-width='1.73'><path d='M8 16h48v12H8zM12 28v22M20 28v22M28 28v22M36 28v22M44 28v22M52 28v22'/></g><g transform='translate(52 213) scale(1.5)' stroke-width='1.73'><path d='M24 58V14a7 7 0 0 1 14 0v24l12 4c5 2 6 5 5 9l-2 7M24 38l-8 6c-3 3-1 6 2 9l6 5'/></g><g transform='translate(52 343) scale(1.5)' stroke-width='1.73'><ellipse cx='32' cy='14' rx='16' ry='6'/><path d='M16 14l2 38c4 8 24 8 28 0l2-38M24 28l4 2M36 40l4 2M26 46l3 1'/></g><g transform='translate(52 473) scale(1.5)' stroke-width='1.73'><rect x='8' y='18' width='48' height='30' rx='9'/><circle cx='20' cy='28' r='3'/><circle cx='34' cy='38' r='4'/><circle cx='44' cy='27' r='2.5'/><circle cx='22' cy='41' r='2'/></g><text x='100' y='205' font-family='Arial' font-size='22' text-anchor='middle' fill='black' stroke='none'>Kamm</text><text x='100' y='335' font-family='Arial' font-size='22' text-anchor='middle' fill='black' stroke='none'>Finger</text><text x='100' y='465' font-family='Arial' font-size='22' text-anchor='middle' fill='black' stroke='none'>Korken</text><text x='100' y='595' font-family='Arial' font-size='22' text-anchor='middle' fill='black' stroke='none'>Schwamm</text><g transform='translate(70 8) scale(1)' stroke-width='2.60'><path d='M12 52l8-2 32-32-6-6-32 32zM40 18l6 6'/></g></svg>",
      "ratio": 1,
      "breite": 92,
      "align": "mitte",
      "rahmen": false,
-     "unter": ""
+     "unter": "",
+     "typ": "bild"
     }
    ]
   },
@@ -733,29 +733,29 @@
    },
    "bs": [
     {
-     "typ": "aufgabe",
      "anw": "Was kommt zuerst? Schreibe 1 bis 5.",
      "loesung": "",
      "niveau": 0,
      "z": 0,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "bild",
      "src": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 -3 604 156' fill='none' stroke='black' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'><rect x='4' y='0' width='112' height='150' rx='8'/><g transform='translate(28 14) scale(1)' stroke-width='2.60'><path d='M6 46h52M12 46l8-14h32l-8 14'/><circle cx='20' cy='14' r='6'/><path d='M20 3v2M31 14h-2M9 14h2M28 6l-2 2M12 6l2 2M44 24q-4-4 0-8t0-8M52 24q-4-4 0-8t0-8'/></g><circle cx='60' cy='115' r='18'/><rect x='124' y='0' width='112' height='150' rx='8'/><g transform='translate(148 14) scale(1)' stroke-width='2.60'><path d='M10 10h38v44H10zM48 20h8v30a4 4 0 0 1-8 4M16 18h26M16 26h12M16 32h12M16 38h12M16 44h26M32 26h10v12H32z'/></g><circle cx='180' cy='115' r='18'/><rect x='244' y='0' width='112' height='150' rx='8'/><g transform='translate(268 14) scale(1)' stroke-width='2.60'><path d='M8 14h24a8 8 0 0 1 8 8v4M32 14V8M26 8h12M40 30v4M36 34v3M44 34v3M10 46c8-8 16-6 22-2h12c4 0 4 6 0 6H32M10 56l14-2h22l12-8'/></g><circle cx='300' cy='115' r='18'/><rect x='364' y='0' width='112' height='150' rx='8'/><g transform='translate(388 14) scale(1)' stroke-width='2.60'><path d='M6 30h34v26H6z'/><path d='M22 34l18-22M40 12l10-8 8 8-8 10M20 36c-6 2-8 8-6 14 8 0 14-4 14-12z'/></g><circle cx='420' cy='115' r='18'/><rect x='484' y='0' width='112' height='150' rx='8'/><g transform='translate(508 14) scale(1)' stroke-width='2.60'><path d='M8 8h48v48H8z'/><path d='M14 20q6-7 12 0t12 0 12 0M14 32q6-7 12 0t12 0 12 0M14 44q6-7 12 0t12 0 12 0'/></g><circle cx='540' cy='115' r='18'/></svg>",
      "ratio": 0.26,
      "breite": 100,
      "align": "mitte",
      "rahmen": false,
-     "unter": ""
+     "unter": "",
+     "typ": "bild"
     },
     {
-     "typ": "aufgabe",
      "anw": "Zeichne dein Muster.",
      "loesung": "",
      "niveau": 1,
      "z": 0,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
      "zellen": [
@@ -774,26 +774,26 @@
      "typ": "tabelle"
     },
     {
-     "typ": "aufgabe",
      "anw": "Für Schnelle: Wie geht es weiter?",
      "loesung": "",
      "niveau": 3,
      "z": 0,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "bild",
      "src": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 -3 602 116' fill='none' stroke='black' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'><rect x='3' y='0' width='94' height='110' rx='6'/><rect x='103' y='0' width='94' height='110' rx='6'/><rect x='203' y='0' width='94' height='110' rx='6'/><rect x='303' y='0' width='94' height='110' rx='6'/><rect x='403' y='0' width='94' height='110' rx='6'/><rect x='503' y='0' width='94' height='110' rx='6'/><g transform='translate(18 8) scale(1)' stroke-width='2.60'><path d='M8 16h48v12H8zM12 28v22M20 28v22M28 28v22M36 28v22M44 28v22M52 28v22'/></g><g transform='translate(118 8) scale(1)' stroke-width='2.60'><ellipse cx='32' cy='14' rx='16' ry='6'/><path d='M16 14l2 38c4 8 24 8 28 0l2-38M24 28l4 2M36 40l4 2M26 46l3 1'/></g><g transform='translate(218 8) scale(1)' stroke-width='2.60'><path d='M8 16h48v12H8zM12 28v22M20 28v22M28 28v22M36 28v22M44 28v22M52 28v22'/></g><g transform='translate(318 8) scale(1)' stroke-width='2.60'><ellipse cx='32' cy='14' rx='16' ry='6'/><path d='M16 14l2 38c4 8 24 8 28 0l2-38M24 28l4 2M36 40l4 2M26 46l3 1'/></g></svg>",
      "ratio": 0.19,
      "breite": 100,
      "align": "mitte",
      "rahmen": false,
-     "unter": ""
+     "unter": "",
+     "typ": "bild"
     },
     {
-     "typ": "selbst",
      "text": "So gefällt mir mein Papier:",
-     "art": "smileys"
+     "art": "smileys",
+     "typ": "selbst"
     }
    ]
   }

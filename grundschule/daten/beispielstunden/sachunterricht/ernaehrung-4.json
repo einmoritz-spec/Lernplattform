@@ -619,12 +619,12 @@
      "zl": 6,
      "sp": 3,
      "kopf": true,
-     "kopfSp": true,
      "zh": 17,
      "align": "links",
      "breiten": "gleich",
      "linien": "alle",
      "farbe": "grau",
+     "kopfSp": true,
      "typ": "tabelle"
     },
     {

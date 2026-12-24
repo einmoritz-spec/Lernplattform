@@ -604,65 +604,64 @@
    },
    "bs": [
     {
-     "typ": "text",
      "text": "**Alphabetkarte** (schwarz = Punkt). Die Plätze heißen links 1, 2, 3 und rechts 4, 5, 6.",
      "align": "links",
      "gr": "normal",
-     "zeilenNr": false
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "bild",
      "src": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 490 168' font-family='sans-serif'><g font-size='19' font-weight='bold'><text x='3' y='31'>A</text><text x='57' y='31'>B</text><text x='111' y='31'>C</text><text x='165' y='31'>D</text><text x='219' y='31'>E</text><text x='273' y='31'>F</text><text x='327' y='31'>G</text><text x='381' y='31'>H</text><text x='435' y='31'>I</text><text x='3' y='87'>J</text><text x='57' y='87'>K</text><text x='111' y='87'>L</text><text x='165' y='87'>M</text><text x='219' y='87'>N</text><text x='273' y='87'>O</text><text x='327' y='87'>P</text><text x='381' y='87'>Q</text><text x='435' y='87'>R</text><text x='3' y='143'>S</text><text x='57' y='143'>T</text><text x='111' y='143'>U</text><text x='165' y='143'>V</text><text x='219' y='143'>W</text><text x='273' y='143'>X</text><text x='327' y='143'>Y</text><text x='381' y='143'>Z</text></g><path d='M31 14h0M85 14h0M85 25h0M139 14h0M150 14h0M193 14h0M204 14h0M204 25h0M247 14h0M258 25h0M301 14h0M301 25h0M312 14h0M355 14h0M355 25h0M366 14h0M366 25h0M409 14h0M409 25h0M420 25h0M463 25h0M474 14h0M31 81h0M42 70h0M42 81h0M85 70h0M85 92h0M139 70h0M139 81h0M139 92h0M193 70h0M193 92h0M204 70h0M247 70h0M247 92h0M258 70h0M258 81h0M301 70h0M301 92h0M312 81h0M355 70h0M355 81h0M355 92h0M366 70h0M409 70h0M409 81h0M409 92h0M420 70h0M420 81h0M463 70h0M463 81h0M463 92h0M474 81h0M31 137h0M31 148h0M42 126h0M85 137h0M85 148h0M96 126h0M96 137h0M139 126h0M139 148h0M150 148h0M193 126h0M193 137h0M193 148h0M204 148h0M247 137h0M258 126h0M258 137h0M258 148h0M301 126h0M301 148h0M312 126h0M312 148h0M355 126h0M355 148h0M366 126h0M366 137h0M366 148h0M409 126h0M409 148h0M420 137h0M420 148h0' stroke='black' stroke-width='8' stroke-linecap='round'/><path d='M31 25h0M31 36h0M42 14h0M42 25h0M42 36h0M85 36h0M96 14h0M96 25h0M96 36h0M139 25h0M139 36h0M150 25h0M150 36h0M193 25h0M193 36h0M204 36h0M247 25h0M247 36h0M258 14h0M258 36h0M301 36h0M312 25h0M312 36h0M355 36h0M366 36h0M409 36h0M420 14h0M420 36h0M463 14h0M463 36h0M474 25h0M474 36h0M31 70h0M31 92h0M42 92h0M85 81h0M96 70h0M96 81h0M96 92h0M150 70h0M150 81h0M150 92h0M193 81h0M204 81h0M204 92h0M247 81h0M258 92h0M301 81h0M312 70h0M312 92h0M366 81h0M366 92h0M420 92h0M474 70h0M474 92h0M31 126h0M42 137h0M42 148h0M85 126h0M96 148h0M139 137h0M150 126h0M150 137h0M204 126h0M204 137h0M247 126h0M247 148h0M301 137h0M312 137h0M355 137h0M409 137h0M420 126h0' stroke='gainsboro' stroke-width='5' stroke-linecap='round'/></svg>",
      "ratio": 0.343,
      "breite": 100,
      "align": "mitte",
      "rahmen": false,
-     "unter": ""
+     "unter": "",
+     "typ": "bild"
     },
     {
-     "typ": "text",
      "text": "**Wort:** Welches Wort steht hier? Schreibe in die Kästchen.",
      "align": "links",
      "gr": "normal",
-     "zeilenNr": false
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "bild",
      "src": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 180 96' font-family='sans-serif'><path d='M4 2h44v52h-44zM10 62h32v30h-32zM64 2h44v52h-44zM70 62h32v30h-32zM124 2h44v52h-44zM130 62h32v30h-32z' fill='none' stroke='black'/><path d='M19 14h0M19 28h0M79 14h0M79 42h0M93 42h0M139 28h0M139 42h0M153 14h0' stroke='black' stroke-width='10' stroke-linecap='round'/><path d='M19 42h0M33 14h0M33 28h0M33 42h0M79 28h0M93 14h0M93 28h0M139 14h0M153 28h0M153 42h0' stroke='gainsboro' stroke-width='6' stroke-linecap='round'/></svg>",
      "ratio": 0.533,
      "breite": 38,
      "align": "mitte",
      "rahmen": false,
-     "unter": ""
+     "unter": "",
+     "typ": "bild"
     },
     {
-     "typ": "text",
      "text": "**Name:** Schreibe deinen Vornamen: Male die Punkte aus und schreibe den Buchstaben darunter.",
      "align": "links",
      "gr": "normal",
-     "zeilenNr": false
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "bild",
      "src": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 360 96' font-family='sans-serif'><path d='M4 2h44v52h-44zM10 62h32v30h-32zM64 2h44v52h-44zM70 62h32v30h-32zM124 2h44v52h-44zM130 62h32v30h-32zM184 2h44v52h-44zM190 62h32v30h-32zM244 2h44v52h-44zM250 62h32v30h-32zM304 2h44v52h-44zM310 62h32v30h-32z' fill='none' stroke='black'/><path d='M18 12h0M18 28h0M18 44h0M34 12h0M34 28h0M34 44h0M78 12h0M78 28h0M78 44h0M94 12h0M94 28h0M94 44h0M138 12h0M138 28h0M138 44h0M154 12h0M154 28h0M154 44h0M198 12h0M198 28h0M198 44h0M214 12h0M214 28h0M214 44h0M258 12h0M258 28h0M258 44h0M274 12h0M274 28h0M274 44h0M318 12h0M318 28h0M318 44h0M334 12h0M334 28h0M334 44h0' stroke='gray' stroke-width='12' stroke-linecap='round'/><path d='M18 12h0M18 28h0M18 44h0M34 12h0M34 28h0M34 44h0M78 12h0M78 28h0M78 44h0M94 12h0M94 28h0M94 44h0M138 12h0M138 28h0M138 44h0M154 12h0M154 28h0M154 44h0M198 12h0M198 28h0M198 44h0M214 12h0M214 28h0M214 44h0M258 12h0M258 28h0M258 44h0M274 12h0M274 28h0M274 44h0M318 12h0M318 28h0M318 44h0M334 12h0M334 28h0M334 44h0' stroke='white' stroke-width='10' stroke-linecap='round'/></svg>",
      "ratio": 0.267,
      "breite": 85,
      "align": "mitte",
      "rahmen": false,
-     "unter": ""
+     "unter": "",
+     "typ": "bild"
     },
     {
      "typ": "umbruch"
     },
     {
-     "typ": "text",
      "text": "**Tastprobe:** Wie viele Punkte hast du richtig gezählt?",
      "align": "links",
      "gr": "normal",
-     "zeilenNr": false
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Karte",
@@ -687,25 +686,25 @@
      "align": "links",
      "breiten": "gleich",
      "linien": "alle",
-     "farbe": "grau"
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "aufgabe",
      "anw": "Warum braucht echte Blindenschrift viel Übung?",
      "loesung": "Beispiel: Die Punkte sind sehr klein und liegen eng. Viele Zeichen sehen ähnlich aus, zum Beispiel E und I.",
      "niveau": 0,
      "z": 3,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "text",
      "text": "**Rundgang:** Schreibt zwei Orte auf.",
      "align": "links",
      "gr": "normal",
-     "zeilenNr": false
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Ort",
@@ -730,15 +729,16 @@
      "align": "links",
      "breiten": "gleich",
      "linien": "alle",
-     "farbe": "grau"
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "aufgabe",
      "anw": "Für Profis: Wem hilft euer Vorschlag nicht? Begründe.",
      "loesung": "Beispiel: Ein Tonsignal hilft nicht, wenn jemand schlecht hört. Dann braucht es zusätzlich ein Licht.",
      "niveau": 3,
      "z": 2,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   }

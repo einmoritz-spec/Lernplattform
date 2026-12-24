@@ -542,18 +542,21 @@
    },
    "bs": [
     {
-     "typ": "kasten",
      "titel": "Unsere Probe",
      "text": "Aus 20 cm wurden beim Filzen 15 cm. Für je 3 cm Tasche braucht die Schablone 4 cm.",
-     "stil": "info"
+     "stil": "info",
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "aufgabe",
      "anw": "Miss deinen Gegenstand. Beispiel: 14 cm lang, 6 cm breit, 3 cm dick.",
-     "z": 0
+     "loesung": "",
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Gegenstand",
@@ -577,15 +580,22 @@
      "zl": 3,
      "sp": 4,
      "kopf": true,
-     "zh": 10
+     "zh": 10,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "aufgabe",
      "anw": "Berechne die Schablone. Länge: 1 cm dazu. Breite: Dicke dazu. Runde auf eine Dreierzahl auf.",
-     "z": 0
+     "loesung": "",
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Maß",
@@ -621,46 +631,60 @@
      "zl": 5,
      "sp": 4,
      "kopf": true,
-     "zh": 10
+     "zh": 10,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "aufgabe",
-     "niveau": 1,
      "anw": "Fertige Schablone S (16 mal 12 cm) oder L (20 mal 12 cm)? Rechne zurück: geteilt durch 4, mal 3. So lang und breit wird die Tasche innen:",
      "loesung": "S: 12 cm lang, 9 cm breit. L: 15 cm lang, 9 cm breit.",
-     "z": 1
+     "niveau": 1,
+     "z": 1,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
-     "niveau": 3,
      "anw": "Mit Klappe: Länge der Tasche plus 6 cm, dann rechnen wie oben.",
      "loesung": "Beispiel: 15 + 6 = 21 cm. 21 : 3 = 7, 7 mal 4 = 28 cm.",
-     "z": 1
+     "niveau": 3,
+     "z": 1,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
      "typ": "umbruch"
     },
     {
-     "typ": "aufgabe",
      "anw": "Skizziere deine Schablone und schreibe beide Maße an die Seiten.",
+     "loesung": "",
+     "niveau": 0,
      "z": 20,
-     "lin": "k5"
+     "lin": "k5",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Passprobe. Kreise ein: Meine Tasche ist: zu eng / passt / zu weit.",
-     "z": 0
+     "loesung": "",
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Was würdest du beim nächsten Mal an der Schablone ändern? Begründe.",
      "loesung": "Zum Beispiel: Die Tasche war zu eng. Ich mache die Schablone 4 cm breiter, weil der Gegenstand dick ist.",
-     "z": 4
+     "niveau": 0,
+     "z": 4,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "selbst",
      "text": "So gut ist meine Tasche gelungen:",
-     "art": "sterne"
+     "art": "sterne",
+     "typ": "selbst"
     }
    ]
   }

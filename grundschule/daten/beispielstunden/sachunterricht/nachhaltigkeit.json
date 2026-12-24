@@ -670,8 +670,11 @@
      "typ": "kasten"
     },
     {
-     "typ": "text",
-     "text": "**Unsere Brille:** ☐ Umwelt  ☐ Wirtschaft  ☐ Menschen heute  ☐ Menschen später"
+     "text": "**Unsere Brille:** ☐ Umwelt  ☐ Wirtschaft  ☐ Menschen heute  ☐ Menschen später",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
      "text": "Unsere Prüfung",

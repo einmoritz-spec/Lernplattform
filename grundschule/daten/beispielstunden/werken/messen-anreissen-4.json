@@ -609,28 +609,27 @@
    },
    "bs": [
     {
-     "typ": "messen",
      "anw": "Finde die Null. Miss die Striche.",
      "modus": "messen",
      "genau": "cm",
      "n": 3,
-     "eigenAn": true,
-     "eigMess": "6, 9, 12",
      "items": [
       60,
       90,
       120
-     ]
+     ],
+     "typ": "messen",
+     "eigenAn": true,
+     "eigMess": "6, 9, 12"
     },
     {
-     "typ": "text",
      "text": "**Runde 1**",
      "align": "links",
      "gr": "normal",
-     "zeilenNr": false
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Was?",
@@ -661,17 +660,17 @@
      "align": "links",
      "breiten": "inhalt",
      "linien": "alle",
-     "farbe": "grau"
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "text",
      "text": "**Runde 2: Ihr bestellt selbst.** Lang: 5 bis 12 cm.",
      "align": "links",
      "gr": "normal",
-     "zeilenNr": false
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Was?",
@@ -702,17 +701,17 @@
      "align": "links",
      "breiten": "inhalt",
      "linien": "alle",
-     "farbe": "grau"
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "text",
      "text": "**Für Profis:** Wählt auch die Breite. Zeichnet das Teil und schreibt beide Maße dazu.",
      "align": "links",
      "gr": "normal",
-     "zeilenNr": false
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        ""
@@ -725,7 +724,8 @@
      "align": "links",
      "breiten": "gleich",
      "linien": "alle",
-     "farbe": "grau"
+     "farbe": "grau",
+     "typ": "tabelle"
     }
    ]
   }

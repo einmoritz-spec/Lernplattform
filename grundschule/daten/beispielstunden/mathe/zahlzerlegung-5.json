@@ -590,15 +590,14 @@
    },
    "bs": [
     {
-     "typ": "aufgabe",
      "anw": "Lege kleine Fälle und trage die Anzahl der Möglichkeiten ein.",
      "loesung": "",
+     "niveau": 1,
      "z": 0,
      "lin": "",
-     "niveau": 1
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Murmeln",
@@ -625,18 +624,18 @@
      "breiten": "gleich",
      "linien": "alle",
      "farbe": "grau",
+     "typ": "tabelle",
      "kopfSp": true
     },
     {
-     "typ": "aufgabe",
      "anw": "10 Murmeln, nach der roten Dose geordnet: Wie viele Fälle gibt es je Zeile?",
      "loesung": "",
+     "niveau": 2,
      "z": 0,
      "lin": "",
-     "niveau": 2
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Rot",
@@ -675,31 +674,32 @@
      "breiten": "gleich",
      "linien": "alle",
      "farbe": "grau",
+     "typ": "tabelle",
      "kopfSp": true
     },
     {
-     "typ": "aufgabe",
      "anw": "Warum bist du sicher, dass keine Möglichkeit fehlt und keine doppelt ist?",
      "loesung": "Ich ordne nach der roten Dose. Für jede rote Zahl teilt sich der Rest auf Gelb und Blau: 11 + 10 + 9 + … + 1 = 66.",
+     "niveau": 2,
      "z": 8,
      "lin": "",
-     "niveau": 2
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Sage voraus: Wie viele Möglichkeiten gibt es bei 12 Murmeln? Schreibe die Rechnung.",
      "loesung": "13 + 12 + 11 + … + 1 = 91",
+     "niveau": 2,
      "z": 6,
      "lin": "",
-     "niveau": 2
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Keine Dose darf leer sein. Wie viele Möglichkeiten gibt es bei 10 Murmeln?",
      "loesung": "36. Lege zuerst in jede Dose 1 Murmel. 7 bleiben übrig: 8 + 7 + … + 1 = 36.",
+     "niveau": 3,
      "z": 6,
      "lin": "",
-     "niveau": 3
+     "typ": "aufgabe"
     }
    ]
   }

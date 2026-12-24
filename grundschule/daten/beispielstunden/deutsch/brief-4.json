@@ -752,31 +752,34 @@
    },
    "bs": [
     {
-     "typ": "kasten",
      "titel": "Daran denkt dein Gast",
+     "text": "Was ist los? · An welchem Tag?\nUm wie viel Uhr? · Wo genau?\nWas bringe ich mit?",
      "stil": "info",
-     "text": "Was ist los? · An welchem Tag?\nUm wie viel Uhr? · Wo genau?\nWas bringe ich mit?"
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "aufgabe",
      "anw": "Schreibe deine Einladung. Beginne mit der Anrede.",
+     "loesung": "Liebe Ela, komm zu unserer Spielestunde. Sie ist am Freitag von 10 bis 11 Uhr in Raum 3. Bring ein Spiel und Hausschuhe mit. Viele Grüße von Tom",
+     "niveau": 0,
      "z": 5,
      "lin": "2",
-     "loesung": "Liebe Ela, komm zu unserer Spielestunde. Sie ist am Freitag von 10 bis 11 Uhr in Raum 3. Bring ein Spiel und Hausschuhe mit. Viele Grüße von Tom"
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Bitte um Antwort bis zu einem Tag.",
+     "loesung": "Bitte antworte mir bis Montag.",
      "niveau": 3,
      "z": 1,
      "lin": "2",
-     "loesung": "Bitte antworte mir bis Montag."
+     "typ": "aufgabe"
     },
     {
-     "typ": "kasten",
      "titel": "Absagekarte",
+     "text": "Schreibe auf die Rückseite: Was soll dein Gast schreiben, wenn er nicht kommen kann?",
      "stil": "strich",
-     "text": "Schreibe auf die Rückseite: Was soll dein Gast schreiben, wenn er nicht kommen kann?"
+     "align": "links",
+     "typ": "kasten"
     }
    ]
   },
@@ -791,18 +794,13 @@
    },
    "bs": [
     {
-     "typ": "kasten",
      "titel": "So kannst du beginnen",
+     "text": "Liebe … , oder Lieber … ,",
      "stil": "tipp",
-     "text": "Liebe … , oder Lieber … ,"
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "tabelle",
-     "zl": 6,
-     "sp": 2,
-     "kopf": false,
-     "breiten": "gleich",
-     "zh": 17,
      "zellen": [
       [
        "Liebe/Lieber",
@@ -828,20 +826,31 @@
        "Bring bitte",
        "mit."
       ]
-     ]
+     ],
+     "zl": 6,
+     "sp": 2,
+     "kopf": false,
+     "zh": 17,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "kasten",
      "titel": "Zum Schluss",
+     "text": "Viele Grüße von …",
      "stil": "tipp",
-     "text": "Viele Grüße von …"
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "aufgabe",
      "anw": "Schreibe den Gruß und deinen Namen.",
+     "loesung": "Viele Grüße von Ela",
+     "niveau": 0,
      "z": 2,
      "lin": "2",
-     "loesung": "Viele Grüße von Ela"
+     "typ": "aufgabe"
     }
    ]
   }

@@ -695,15 +695,14 @@
    },
    "bs": [
     {
-     "typ": "aufgabe",
      "anw": "Klebe auf.",
+     "loesung": "",
      "niveau": 0,
      "z": 0,
-     "loesung": "",
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Korn",
@@ -721,18 +720,18 @@
      "align": "mitte",
      "breiten": "gleich",
      "linien": "alle",
-     "farbe": "grau"
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "aufgabe",
      "anw": "Male dein Müsli.",
+     "loesung": "",
      "niveau": 0,
      "z": 0,
-     "loesung": "",
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        ""
@@ -745,7 +744,8 @@
      "align": "mitte",
      "breiten": "gleich",
      "linien": "alle",
-     "farbe": "grau"
+     "farbe": "grau",
+     "typ": "tabelle"
     }
    ]
   }

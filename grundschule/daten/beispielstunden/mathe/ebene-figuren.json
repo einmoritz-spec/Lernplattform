@@ -817,7 +817,9 @@
      "motiv": "",
      "stufe": "mittel",
      "typ": "punktfeld",
-     "niveau": 2
+     "niveau": 2,
+     "motivName": "",
+     "figur": []
     }
    ]
   }

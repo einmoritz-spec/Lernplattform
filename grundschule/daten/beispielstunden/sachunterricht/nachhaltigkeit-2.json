@@ -722,11 +722,13 @@
    },
    "bs": [
     {
-     "typ": "text",
-     "text": "**Team:** ………   ☺ Das hilft schon.   ! Das fehlt."
+     "text": "**Team:** ………   ☺ Das hilft schon.   ! Das fehlt.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Ort",
@@ -771,7 +773,8 @@
      "align": "links",
      "breiten": "gleich",
      "linien": "alle",
-     "farbe": "grau"
+     "farbe": "grau",
+     "typ": "tabelle"
     }
    ]
   }

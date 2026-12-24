@@ -658,22 +658,20 @@
    },
    "bs": [
     {
-     "typ": "auswahl",
      "anw": "Kreuze an, was bei euch besser ging.",
      "text": "Erde lockern\n+ Handgrubber\n- Pflanzschaufel\nLoch für die Zwiebel\n+ Pflanzholz\n- Handgrubber\nErde glatt ziehen\n+ Handrechen\n- Pflanzschaufel",
-     "nebeneinander": true
+     "nebeneinander": true,
+     "typ": "auswahl"
     },
     {
-     "typ": "aufgabe",
      "anw": "Für Profis: Warum ging das andere Gerät schlechter?",
      "loesung": "Beispiel: Die Pflanzschaufel hat ein glattes Blatt, sie zerkrümelt die feste Erde schlecht.",
      "niveau": 3,
      "z": 3,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
-     "anw": "Male das Gerät, das am besten lockert.",
      "zellen": [
       [
        ""
@@ -686,7 +684,9 @@
      "align": "links",
      "breiten": "gleich",
      "linien": "alle",
-     "farbe": "grau"
+     "farbe": "grau",
+     "typ": "tabelle",
+     "anw": "Male das Gerät, das am besten lockert."
     }
    ]
   }

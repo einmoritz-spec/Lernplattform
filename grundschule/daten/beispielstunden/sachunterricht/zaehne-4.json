@@ -565,23 +565,22 @@
    },
    "bs": [
     {
-     "typ": "aufgabe",
      "anw": "Vor dem Zählen: Welche Spalte wird bei eurer Klasse am höchsten? Warum glaubt ihr das?",
      "loesung": "Offene Vermutung mit Grund.",
      "niveau": 1,
      "z": 3,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Unser Jahrgang ist Klasse … . Zählt aus. Prüft: Sind alle Anzahlen zusammen so viele wie die Zettel?",
      "loesung": "Die Anzahlen ergeben zusammen die Zahl der Zettel.",
      "niveau": 1,
      "z": 0,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Zähne",
@@ -616,29 +615,29 @@
      "breiten": "gleich",
      "linien": "alle",
      "farbe": "grau",
+     "typ": "tabelle",
      "kopfSp": true
     },
     {
-     "typ": "aufgabe",
      "anw": "Schaut auf die Anzahlen: Welche Spalte ist am höchsten? Was ist der kleinste und der größte Wert?",
      "loesung": "Hängt von euren Zetteln ab.",
      "niveau": 2,
      "z": 2,
-     "lin": "4"
+     "lin": "4",
+     "typ": "aufgabe"
     },
     {
      "typ": "umbruch"
     },
     {
-     "typ": "aufgabe",
      "anw": "Male das Säulendiagramm: ein Kästchen für jedes Kind.",
      "loesung": "So viele Kästchen je Spalte wie in der Zeile „Anzahl“.",
      "niveau": 1,
      "z": 0,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Kinder",
@@ -785,15 +784,16 @@
      "breiten": "gleich",
      "linien": "alle",
      "farbe": "grau",
+     "typ": "tabelle",
      "kopfSp": true
     },
     {
-     "typ": "aufgabe",
      "anw": "Passen eure Daten und die der anderen Klassen zu dem Satz „Der Zahnwechsel beginnt mit etwa 6 Jahren“? Was kann die Umfrage nicht zeigen?",
      "loesung": "Beispiel: Viele Erstklässler haben schon Zähne verloren, das passt. Wann genau es bei jedem anfing, zeigt die Umfrage nicht.",
      "niveau": 3,
      "z": 4,
-     "lin": "4"
+     "lin": "4",
+     "typ": "aufgabe"
     }
    ]
   },
@@ -808,52 +808,52 @@
    },
    "bs": [
     {
-     "typ": "text",
      "text": "Hallo, neues Schulkind! Bei dir wackelt bald etwas. Hier erklären wir dir, warum.",
      "align": "links",
      "gr": "normal",
-     "zeilenNr": false
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "bild",
      "src": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%20200%20160%27%20fill%3D%27none%27%20stroke%3D%27%231f2533%27%20stroke-width%3D%271.6%27%20stroke-linecap%3D%27round%27%20stroke-linejoin%3D%27round%27%3E%3Cpath%20d%3D%27M58%2030Q68%2018%2080%2027Q92%2018%20102%2030Q108%2048%2098%2062H62Q52%2048%2058%2030Z%27%2F%3E%3Cpath%20d%3D%27M64%2062L66%2076L73%2066L80%2073L87%2066L94%2076L96%2062%27%2F%3E%3Cpath%20stroke-dasharray%3D%275%204%27%20d%3D%27M20%2062H140%27%2F%3E%3Cpath%20d%3D%27M62%2092Q70%2082%2080%2089Q90%2082%2098%2092Q104%20108%2094%20122L90%20144Q85%20152%2083%20142L80%20126L77%20142Q75%20152%2070%20144L66%20122Q56%20108%2062%2092Z%27%2F%3E%3Cpath%20d%3D%27M108%2036H185M58%2072H10M106%20108H185%27%2F%3E%3C%2Fsvg%3E",
      "ratio": 0.8,
      "breite": 60,
      "align": "mitte",
      "rahmen": false,
-     "unter": "gestrichelt: Zahnfleisch"
+     "unter": "gestrichelt: Zahnfleisch",
+     "typ": "bild"
     },
     {
-     "typ": "aufgabe",
      "anw": "Schreibe an die drei Linien: Krone, Wurzel, bleibender Zahn.",
      "loesung": "Oben: Krone des Milchzahns. Mitte: seine Wurzel. Unten: bleibender Zahn.",
      "niveau": 1,
      "z": 0,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Erkläre: Warum fällt ein Milchzahn aus?",
      "loesung": "Zähne wachsen nicht mit. Die Wurzel des Milchzahns löst sich auf, und der bleibende Zahn rückt nach.",
      "niveau": 2,
      "z": 2,
-     "lin": "4"
+     "lin": "4",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Warum soll man auch Milchzähne gut pflegen?",
      "loesung": "Sie halten den Platz für die bleibenden Zähne frei.",
      "niveau": 2,
      "z": 2,
-     "lin": "4"
+     "lin": "4",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Das haben wir an unserer Schule herausgefunden:",
      "loesung": "Beispiel: In den höheren Klassen haben die Kinder meist mehr Zähne verloren. Nicht bei allen gleich viele.",
      "niveau": 3,
      "z": 2,
-     "lin": "4"
+     "lin": "4",
+     "typ": "aufgabe"
     }
    ]
   }

@@ -661,15 +661,20 @@
    },
    "bs": [
     {
-     "typ": "text",
-     "text": "Male auf beide Karten eines Paares dasselbe Bild. Schreibe ein Wort dazu. Schneide aus."
+     "text": "Male auf beide Karten eines Paares dasselbe Bild. Schreibe ein Wort dazu. Schneide aus.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "text",
-     "text": "Punkte: Deutsch blau, Englisch rot, Türkisch grün, andere Sprache gelb."
+     "text": "Punkte: Deutsch blau, Englisch rot, Türkisch grün, andere Sprache gelb.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Deutsch",
@@ -688,8 +693,12 @@
      "sp": 2,
      "kopf": false,
      "zh": 64,
-     "senk": "oben",
-     "align": "mitte"
+     "align": "mitte",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "senk": "oben"
     }
    ]
   }

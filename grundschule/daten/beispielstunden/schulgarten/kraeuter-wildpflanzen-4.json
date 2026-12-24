@@ -609,14 +609,13 @@
    },
    "bs": [
     {
-     "typ": "text",
      "text": "Oben und im **Süden** ist es trocken und warm. Unten und im **Norden** bleibt es feuchter und kühler. **Frisch** heißt: immer ein bisschen feucht.",
      "align": "links",
      "gr": "normal",
-     "zeilenNr": false
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Platz",
@@ -652,28 +651,29 @@
      "zl": 6,
      "sp": 3,
      "kopf": true,
-     "kopfSp": true,
      "zh": 14,
      "align": "links",
      "breiten": "inhalt",
      "linien": "alle",
-     "farbe": "grau"
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": true
     },
     {
-     "typ": "aufgabe",
      "anw": "Begründe für **ein** Kraut: Ich setze … an diesen Platz, weil …",
      "loesung": "Ich setze den Rosmarin nach oben in den Süden, weil er es sonnig und eher trocken mag.",
      "niveau": 1,
      "z": 2,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Bauplan für die echte Spirale (2,50 m breit, 70 cm hoch): Was kommt von innen und unten nach oben? Wohin kommt der Teich? Wie liegt die Spirale zur Sonne?",
      "loesung": "Schotter, darüber Sand, dann Erde mit Kompost. Der Teich liegt am Fuß. Die Mauern sollen lange Sonne bekommen: sonniger, windgeschützter Platz, Mittelmeerkräuter im Süden.",
      "niveau": 3,
      "z": 5,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   }

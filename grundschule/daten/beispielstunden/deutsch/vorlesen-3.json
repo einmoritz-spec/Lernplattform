@@ -582,19 +582,21 @@
    },
    "bs": [
     {
-     "typ": "silben",
      "anw": "Lies dreimal. Male jedes Mal einen Kreis aus.",
      "text": "Leo Löwe liegt. ○○○\nLeo Löwe lacht. ○○○\nLeo ruft: Los! ○○○",
      "art": "boegen",
-     "gr": "riesig"
+     "gr": "riesig",
+     "typ": "silben"
     },
     {
-     "typ": "aufgabe",
      "anw": "Male Leo.",
-     "z": 0
+     "loesung": "",
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        ""
@@ -603,7 +605,12 @@
      "zl": 1,
      "sp": 1,
      "kopf": false,
-     "zh": 85
+     "zh": 85,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     }
    ]
   },
@@ -618,19 +625,21 @@
    },
    "bs": [
     {
-     "typ": "silben",
      "anw": "Lies dreimal. Male jedes Mal einen Kreis aus.",
      "text": "Leo Löwe liegt im Gras. ○○○\nDie Sonne lacht so warm. ○○○\nDa ruft die Maus: Los! ○○○\nLeo läuft leise los. ○○○",
      "art": "boegen",
-     "gr": "riesig"
+     "gr": "riesig",
+     "typ": "silben"
     },
     {
-     "typ": "aufgabe",
      "anw": "Lege aus den Karten eine neue Zeile. Lies sie. Male dazu.",
-     "z": 0
+     "loesung": "",
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        ""
@@ -639,7 +648,12 @@
      "zl": 1,
      "sp": 1,
      "kopf": false,
-     "zh": 60
+     "zh": 60,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     }
    ]
   }

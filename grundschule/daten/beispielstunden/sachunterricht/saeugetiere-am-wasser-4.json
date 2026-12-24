@@ -688,29 +688,30 @@
    },
    "bs": [
     {
-     "typ": "bild",
      "src": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1000 480' width='1000' height='480' fill='none' stroke='%23222' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'%3E%3Crect x='5' y='5' width='990' height='470' rx='40' stroke-width='10'/%3E%3Cpath d='M40 430q40-30 80 0t80 0t80 0t80 0' stroke-width='5'/%3E%3C/svg%3E",
      "ratio": 0.48,
      "breite": 100,
      "align": "mitte",
      "rahmen": false,
      "unter": "",
+     "typ": "bild",
      "anw": "Male in das Schild."
     },
     {
-     "typ": "aufgabe",
      "anw": "Schreibe zwei Regeln unter dein Schild.",
      "loesung": "Bleib weit weg. Nimm den Hund an die Leine.",
+     "niveau": 0,
      "z": 2,
-     "lin": "2"
+     "lin": "2",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Warum? Begründe eine Regel mit weil.",
      "loesung": "Bleib weit weg, weil das Junge auf seine Mutter wartet.",
      "niveau": 3,
      "z": 2,
-     "lin": "2"
+     "lin": "2",
+     "typ": "aufgabe"
     }
    ]
   }

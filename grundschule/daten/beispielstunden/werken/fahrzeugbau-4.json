@@ -480,22 +480,23 @@
    },
    "bs": [
     {
-     "typ": "aufgabe",
      "anw": "Male beide Drehpunkte rot und die Verbindungsstange blau. Schreibe in die Tabelle, was die Buchstaben zeigen.",
-     "z": 0,
      "loesung": "",
-     "id": "b1b1"
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "bild",
      "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI0MDAiIGhlaWdodD0iMjQ1IiB2aWV3Qm94PSIwIDAgNDAwIDI0NSIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiPjxyZWN0IHg9IjQwIiB5PSIyMCIgd2lkdGg9IjMyMCIgaGVpZ2h0PSIyMTAiIGZpbGw9IiNmNWY1ZjUiIHN0cm9rZT0iIzAwMCIgc3Ryb2tlLXdpZHRoPSIyIi8+PHJlY3QgeD0iNzQiIHk9IjM1IiB3aWR0aD0iMzIiIGhlaWdodD0iOTYiIHJ4PSIxMCIgZmlsbD0iI2ZmZiIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjMiLz48bGluZSB4MT0iOTAiIHkxPSI4MyIgeDI9IjkwIiB5Mj0iMTYzIiBzdHJva2U9IiMwMDAiIHN0cm9rZS13aWR0aD0iOSIvPjxjaXJjbGUgY3g9IjkwIiBjeT0iODMiIHI9IjkiIGZpbGw9IiNmZmYiIHN0cm9rZT0iIzAwMCIgc3Ryb2tlLXdpZHRoPSIzIi8+PGNpcmNsZSBjeD0iOTAiIGN5PSIxNjMiIHI9IjYiIGZpbGw9IiNmZmYiIHN0cm9rZT0iIzAwMCIgc3Ryb2tlLXdpZHRoPSIzIi8+PHJlY3QgeD0iMjk0IiB5PSIzNSIgd2lkdGg9IjMyIiBoZWlnaHQ9Ijk2IiByeD0iMTAiIGZpbGw9IiNmZmYiIHN0cm9rZT0iIzAwMCIgc3Ryb2tlLXdpZHRoPSIzIi8+PGxpbmUgeDE9IjMxMCIgeTE9IjgzIiB4Mj0iMzEwIiB5Mj0iMTYzIiBzdHJva2U9IiMwMDAiIHN0cm9rZS13aWR0aD0iOSIvPjxjaXJjbGUgY3g9IjMxMCIgY3k9IjgzIiByPSI5IiBmaWxsPSIjZmZmIiBzdHJva2U9IiMwMDAiIHN0cm9rZS13aWR0aD0iMyIvPjxjaXJjbGUgY3g9IjMxMCIgY3k9IjE2MyIgcj0iNiIgZmlsbD0iI2ZmZiIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjMiLz48bGluZSB4MT0iOTAiIHkxPSIxNjMiIHgyPSIzMTAiIHkyPSIxNjMiIHN0cm9rZT0iIzAwMCIgc3Ryb2tlLXdpZHRoPSI0Ii8+PHRleHQgeD0iMjAwIiB5PSI1NSIgZm9udC1zaXplPSIxOCIgdGV4dC1hbmNob3I9Im1pZGRsZSI+dm9ybjwvdGV4dD48bGluZSB4MT0iMTYwIiB5MT0iOTUiIHgyPSIxMDAiIHkyPSI4NSIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjEiLz48Y2lyY2xlIGN4PSIxNjAiIGN5PSI5NSIgcj0iMTMiIGZpbGw9IiNmZmYiIHN0cm9rZT0iIzAwMCIvPjx0ZXh0IHg9IjE2MCIgeT0iMTAxIiBmb250LXNpemU9IjE3IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5BPC90ZXh0PjxsaW5lIHgxPSIyMDAiIHkxPSIxOTUiIHgyPSIyMDAiIHkyPSIxNjYiIHN0cm9rZT0iIzAwMCIgc3Ryb2tlLXdpZHRoPSIxIi8+PGNpcmNsZSBjeD0iMjAwIiBjeT0iMTk1IiByPSIxMyIgZmlsbD0iI2ZmZiIgc3Ryb2tlPSIjMDAwIi8+PHRleHQgeD0iMjAwIiB5PSIyMDEiIGZvbnQtc2l6ZT0iMTciIHRleHQtYW5jaG9yPSJtaWRkbGUiPkI8L3RleHQ+PGxpbmUgeDE9IjM3MiIgeTE9IjQ1IiB4Mj0iMzI2IiB5Mj0iNTUiIHN0cm9rZT0iIzAwMCIgc3Ryb2tlLXdpZHRoPSIxIi8+PGNpcmNsZSBjeD0iMzcyIiBjeT0iNDUiIHI9IjEzIiBmaWxsPSIjZmZmIiBzdHJva2U9IiMwMDAiLz48dGV4dCB4PSIzNzIiIHk9IjUxIiBmb250LXNpemU9IjE3IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5DPC90ZXh0Pjwvc3ZnPg==",
      "ratio": 0.613,
      "breite": 62,
+     "align": "mitte",
+     "rahmen": false,
      "unter": "",
-     "id": "b1b2"
+     "typ": "bild"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Buchstabe",
@@ -518,10 +519,13 @@
      "sp": 2,
      "kopf": true,
      "zh": 8,
-     "id": "b1b3"
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Vergleiche",
@@ -548,43 +552,50 @@
      "sp": 3,
      "kopf": true,
      "zh": 10,
+     "align": "links",
      "breiten": "inhalt",
-     "id": "b1b4"
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "aufgabe",
      "anw": "Urteil: Welche Lenkung nimmst du für ein Auto? Begründe.",
-     "z": 3,
      "loesung": "Die Achsschenkellenkung: Die Räder brauchen wenig Platz und stoßen nicht an die Karosserie.",
-     "id": "b1b5"
-    },
-    {
-     "typ": "aufgabe",
-     "anw": "Welche Lenkung nimmst du für einen Handwagen? Begründe.",
+     "niveau": 0,
      "z": 3,
-     "loesung": "Den Drehschemel: Er ist einfach gebaut mit wenigen Teilen und lenkt stark ein.",
-     "id": "b1b6"
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
+     "anw": "Welche Lenkung nimmst du für einen Handwagen? Begründe.",
+     "loesung": "Den Drehschemel: Er ist einfach gebaut mit wenigen Teilen und lenkt stark ein.",
+     "niveau": 0,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
      "anw": "Stern: Zeichne oder beschreibe, wie ein Lenkhebel deine Stange bewegt.",
-     "z": 2,
      "loesung": "Der Hebel dreht sich auf der Grundplatte und ist mit der Stange verbunden.",
      "niveau": 3,
-     "id": "b1b7"
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Für Schnelle: Zeichne deine Lenkung von oben. Beschrifte Drehpunkte und Stange.",
-     "z": 0,
      "loesung": "",
-     "id": "b1b8"
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "linien",
      "z": 14,
      "lin": "k5",
-     "id": "b1b9"
+     "modus": "leer",
+     "text": "",
+     "typ": "linien"
     }
    ]
   }

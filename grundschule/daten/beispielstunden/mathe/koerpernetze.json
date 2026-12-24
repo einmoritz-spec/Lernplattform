@@ -575,7 +575,9 @@
      "figurArt": "motiv",
      "motiv": "",
      "stufe": "mittel",
-     "typ": "punktfeld"
+     "typ": "punktfeld",
+     "motivName": "",
+     "figur": []
     },
     {
      "anw": "So viele verschiedene Würfelnetze haben wir gefunden:",

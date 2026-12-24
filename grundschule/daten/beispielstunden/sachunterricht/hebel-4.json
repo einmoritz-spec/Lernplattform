@@ -503,15 +503,14 @@
    },
    "bs": [
     {
-     "typ": "aufgabe",
      "anw": "Welche Seite geht runter? Kreuze an, dann prüfe.",
      "loesung": "a) gerade, b) links, c) rechts.",
      "niveau": 0,
      "z": 0,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "",
@@ -549,20 +548,22 @@
      "zl": 4,
      "sp": 6,
      "kopf": true,
+     "zh": 10,
      "align": "mitte",
      "breiten": "inhalt",
-     "zh": 10
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "aufgabe",
      "anw": "Wohin muss die rechte Scheibe, damit die Wippe gerade bleibt?",
      "loesung": "a) Platz 4, b) Platz 1.",
      "niveau": 0,
      "z": 0,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "",
@@ -586,20 +587,22 @@
      "zl": 3,
      "sp": 4,
      "kopf": true,
+     "zh": 10,
      "align": "mitte",
      "breiten": "inhalt",
-     "zh": 10
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "aufgabe",
      "anw": "Schnelle: Links liegen 2 auf Platz 3. Finde rechts zwei Lösungen. Nicht 2 auf Platz 3!",
      "loesung": "Zum Beispiel: 3 auf Platz 2. Oder 1 auf Platz 4 und 1 auf Platz 2. Auch 6 auf Platz 1 geht.",
      "niveau": 3,
      "z": 0,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "4",
@@ -627,12 +630,14 @@
      "zl": 2,
      "sp": 9,
      "kopf": true,
+     "zh": 14,
      "align": "mitte",
      "breiten": "gleich",
-     "zh": 14
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "4",
@@ -660,23 +665,25 @@
      "zl": 2,
      "sp": 9,
      "kopf": true,
+     "zh": 14,
      "align": "mitte",
      "breiten": "gleich",
-     "zh": 14
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
      "typ": "umbruch"
     },
     {
-     "typ": "aufgabe",
      "anw": "Unser Rätsel: Zeichne die Scheiben als Kreise in die Wippe.",
      "loesung": "Eigenes Rätsel.",
      "niveau": 0,
      "z": 0,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "4",
@@ -704,25 +711,28 @@
      "zl": 2,
      "sp": 9,
      "kopf": true,
+     "zh": 30,
      "align": "mitte",
      "breiten": "gleich",
-     "zh": 30
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "aufgabe",
      "anw": "Unsere Frage an die Nachbarn:",
      "loesung": "Zum Beispiel: Welche Seite geht runter?",
      "niveau": 0,
      "z": 3,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Das kleine Kind gewinnt, wenn …",
      "loesung": "… es weit genug von der Mitte weg sitzt.",
      "niveau": 0,
      "z": 3,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   }

@@ -643,13 +643,14 @@
    },
    "bs": [
     {
-     "typ": "aufgabe",
      "anw": "Frage 1: Was magst du in der Pause am liebsten? Mache Striche und zähle.",
      "loesung": "Eigene Ergebnisse.",
-     "z": 0
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Antwort",
@@ -680,16 +681,22 @@
      "zl": 5,
      "sp": 3,
      "kopf": true,
-     "zh": 8
+     "zh": 8,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "aufgabe",
      "anw": "Unsere zweite Frage und ihre zwei Antworten:",
      "loesung": "Zum Beispiel: Magst du Obst lieber ganz oder in Stücken?",
-     "z": 1
+     "niveau": 0,
+     "z": 1,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Antwort",
@@ -710,16 +717,22 @@
      "zl": 3,
      "sp": 3,
      "kopf": true,
-     "zh": 8
+     "zh": 8,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "aufgabe",
      "anw": "Saisonkalender: Kommt die Sorte im Monat der Probewoche aus der Region?",
      "loesung": "Je nach Monat. Im Januar: Äpfel ja, Birnen wenig, Erdbeeren nein.",
-     "z": 0
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Sorte",
@@ -750,19 +763,25 @@
      "zl": 5,
      "sp": 3,
      "kopf": true,
-     "zh": 8
+     "zh": 8,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
      "typ": "umbruch"
     },
     {
-     "typ": "aufgabe",
      "anw": "Male zu Frage 1 für jede Antwort ein Kästchen. So entsteht ein Säulendiagramm.",
      "loesung": "Die Säulen sind so hoch wie die Anzahlen.",
-     "z": 0
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "12",
@@ -860,20 +879,27 @@
      "sp": 5,
      "kopf": false,
      "zh": 5,
-     "align": "mitte"
+     "align": "mitte",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "aufgabe",
      "anw": "Unser Antrag: Drei Sorten, die Form, eine Zahl aus der Umfrage, die Saison und ein Gesundheitsgrund.",
      "loesung": "Zum Beispiel: Wir wünschen Äpfel, Möhren und Birnen in Stücken. 7 von 12 wählten den Apfel. Er hat im Winter Saison. Obst liefert Vitamine.",
-     "z": 5
+     "niveau": 0,
+     "z": 5,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "War unsere Umfrage fair? Wen haben wir nicht gefragt?",
      "loesung": "Zum Beispiel: Wir haben nur eine Klasse befragt, keine Erwachsenen.",
+     "niveau": 3,
      "z": 2,
-     "niveau": 3
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   }

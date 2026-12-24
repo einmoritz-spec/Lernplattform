@@ -700,12 +700,12 @@
      "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Für Schnelle: Schreibe eine Rechnung mit einem Fehler für ein anderes Kind.",
      "loesung": "Eigene Aufgabe, zum Beispiel 356 + 271 = 527. Richtig ist 627.",
      "niveau": 3,
      "z": 4,
-     "lin": "k7"
+     "lin": "k7",
+     "typ": "aufgabe"
     }
    ]
   },

@@ -793,15 +793,14 @@
    },
    "bs": [
     {
-     "typ": "aufgabe",
      "anw": "Folgenkette: Streiche einen Menschen ohne Lohn. Was passiert dann?",
      "loesung": "Zum Beispiel: Ohne Trainerin kein Training, dann kein Spiel, schließlich weniger Treffen.",
      "niveau": 0,
      "z": 0,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Ohne …",
@@ -823,23 +822,24 @@
      "align": "links",
      "breiten": "gleich",
      "linien": "alle",
-     "farbe": "grau"
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "aufgabe",
      "anw": "Im Jahr 2022: freiwillige Feuerwehren gut 1 000 000 Mitglieder, Berufsfeuerwehren knapp 36 000. Wie viele mehr sind es? Wie viel Mal so viele ungefähr? Tipp: 36 000 · 10 = …",
      "loesung": "1 000 000 − 36 000 = 964 000. 36 000 · 28 ≈ 1 000 000, also ungefähr 28-mal so viele.",
      "niveau": 0,
      "z": 5,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Sollte man fürs Helfen Geld bekommen? Ich meine …, weil … Jemand könnte dagegen sagen … Darauf antworte ich …",
      "loesung": "Beispiel: Ich meine, nur die Kosten sollte man zurückbekommen, weil man freiwillig hilft. Dagegen spricht, dass es viel Zeit kostet. Darauf antworte ich, dass Lohn daraus einen Beruf machen würde.",
      "niveau": 0,
      "z": 6,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   }

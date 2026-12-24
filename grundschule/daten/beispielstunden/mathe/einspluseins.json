@@ -600,10 +600,22 @@
      ]
     },
     {
-     "typ": "paeckchen",
      "anw": "Rechne ohne Bild.",
-     "art": "plus20",
      "aufbau": "zufall",
+     "art": "plus20",
+     "n": 4,
+     "sp": 2,
+     "form": "linie",
+     "reihe": 0,
+     "eigene": "3 + 4\n12 − 5\n6 · 7\n{8} + 5 = 13",
+     "op": "+",
+     "muster": "erster",
+     "bis": "20",
+     "schritt": "1",
+     "pk": 3,
+     "frage": false,
+     "fz": 2,
+     "typ": "paeckchen",
      "items": [
       {
        "t": "7 + 7 = {}",
@@ -630,8 +642,6 @@
        ]
       }
      ],
-     "sp": 2,
-     "n": 4,
      "niveau": 3
     }
    ]

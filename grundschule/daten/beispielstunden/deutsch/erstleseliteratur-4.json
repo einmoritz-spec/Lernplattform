@@ -524,14 +524,13 @@
    },
    "bs": [
     {
-     "typ": "text",
      "text": "1. Nachdem der tollpatschige Ritterlehrling Kuno seine Rüstungshandschuhe verlegt hatte, begab er sich missmutig auf die Suche.\n2. Er durchwühlte die riesige Waffenkammer, wobei ihm ein verbeulter Ritterhelm auf den Fuß krachte.\n3. Schließlich erblickte er die Handschuhe, die sein verschmitzter Hund Brutus in der Hundehütte versteckt hatte.",
      "align": "links",
      "gr": "normal",
-     "zeilenNr": false
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Schwer",
@@ -571,22 +570,23 @@
      "align": "links",
      "breiten": "inhalt",
      "linien": "alle",
-     "farbe": "grau"
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "kasten",
      "titel": "So übersetzt ihr",
      "text": "**Durchgang 1:** Alles passiert jetzt. **Durchgang 2:** In jeden Satz nur eine Sache. **Durchgang 3:** Keine Wortungetüme. **Zum Schluss:** ein Ausruf oder Geräusch.",
      "stil": "tipp",
-     "align": "links"
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "aufgabe",
      "anw": "Eure Fassung, jeder Satz in eine neue Zeile:",
      "loesung": "Kuno will ein Ritter sein.\nAber seine Handschuhe sind weg!\nKuno ist sauer.\nEr sucht in der Kammer.\nKlonk! Ein Helm fällt auf seinen Fuß.\nDa sind die Handschuhe!\nSie liegen bei Brutus in der Hütte.",
      "niveau": 0,
      "z": 8,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   },
@@ -601,45 +601,45 @@
    },
    "bs": [
     {
-     "typ": "text",
      "text": "1. Nachdem der tollpatschige Ritterlehrling Kuno seine Rüstungshandschuhe verlegt hatte, begab er sich missmutig auf die Suche.\n2. Er durchwühlte die riesige Waffenkammer, wobei ihm ein verbeulter Ritterhelm auf den Fuß krachte.\n3. Schließlich erblickte er die Handschuhe, die sein verschmitzter Hund Brutus in der Hundehütte versteckt hatte.\n4. Als Kuno hineinkroch, um sie zurückzuholen, blieb er mitsamt seinem Brustpanzer im schmalen Eingang stecken.\n5. Brutus, der dieses Schauspiel außerordentlich vergnüglich fand, schleckte ihm ausgiebig die Ohren ab.\n6. Erst nachdem die Burgköchin kräftig an seinen Beinen gezogen hatte, war der arme Lehrling wieder befreit.",
      "align": "links",
      "gr": "normal",
-     "zeilenNr": false
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "kasten",
      "titel": "So übersetzt ihr",
      "text": "**Durchgang 1:** Alles passiert jetzt. **Durchgang 2:** In jeden Satz nur eine Sache. **Durchgang 3:** Keine Wortungetüme. **Zum Schluss:** ein Ausruf oder Geräusch. Baut außerdem eine Zeile ein, die **dreimal** wiederkommt und jedes Mal stärker wird.",
      "stil": "tipp",
-     "align": "links"
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "aufgabe",
      "anw": "Sätze 1 bis 3 in leichtem Deutsch:",
      "loesung": "Kuno will ein Ritter sein.\nAber seine Handschuhe sind weg!\nKuno ist sauer.\nEr sucht in der Kammer.\nKlonk! Ein Helm fällt auf seinen Fuß.\nDa sind die Handschuhe!\nSie liegen bei Brutus in der Hütte.",
      "niveau": 0,
      "z": 8,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
      "typ": "umbruch"
     },
     {
-     "typ": "aufgabe",
      "anw": "Sätze 4 bis 6 mit der wiederkehrenden Zeile:",
      "loesung": "Kuno kriecht in die Hütte.\nKuno steckt fest.\nKuno zieht. Nichts.\nBrutus leckt seine Ohren. Schlabber!\nKuno zieht und zieht. Nichts.\nDie Köchin zieht an seinen Beinen.\nKuno zieht, zieht, zieht. Plopp!\nKuno ist frei.",
      "niveau": 0,
      "z": 10,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Warum hilft die wiederkehrende Zeile einem Anfänger?",
      "loesung": "Er erkennt sie wieder und kann sie schneller lesen. Die Steigerung macht neugierig.",
      "niveau": 0,
      "z": 3,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   },
@@ -654,11 +654,11 @@
    },
    "bs": [
     {
-     "typ": "linien",
      "z": 24,
      "lin": "4",
      "modus": "leer",
-     "text": ""
+     "text": "",
+     "typ": "linien"
     }
    ]
   }

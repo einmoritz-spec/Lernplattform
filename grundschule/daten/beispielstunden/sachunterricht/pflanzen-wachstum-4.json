@@ -569,7 +569,6 @@
    },
    "bs": [
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Probe",
@@ -626,37 +625,39 @@
      "zh": 8,
      "align": "links",
      "breiten": "inhalt",
-     "linien": "alle"
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "ueberschrift",
      "text": "Vom Zählen zum Säen",
      "stufe": "2",
-     "align": "links"
+     "align": "links",
+     "typ": "ueberschrift"
     },
     {
-     "typ": "aufgabe",
      "anw": "Die Probe zeigt: 7 von 10 Samen keimen. Du willst 28 Pflanzen. Wie viele Samen säst du?",
      "loesung": "10 Samen ergeben 7 Pflanzen. 28 sind 4 mal 7. Also 4 mal 10 Samen, das sind 40 Samen.",
      "niveau": 1,
      "z": 3,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Eine Probe zeigt 6 von 10. Du willst 30 Pflanzen. Wie viele Samen säst du?",
      "loesung": "30 sind 5 mal 6. Also 5 mal 10 Samen, das sind 50 Samen.",
      "niveau": 2,
      "z": 3,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Die Probe zeigt 7 von 10. Du willst 30 Pflanzen. Wie viele Zehnerpäckchen Samen nimmst du? Erkläre.",
      "loesung": "4 Päckchen ergeben etwa 28 Pflanzen, das reicht nicht. Man nimmt 5 Päckchen, also 50 Samen, und erwartet etwa 35 Pflanzen.",
      "niveau": 3,
      "z": 4,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   }

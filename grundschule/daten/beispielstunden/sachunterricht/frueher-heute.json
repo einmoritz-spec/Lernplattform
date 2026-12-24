@@ -525,7 +525,6 @@
      "typ": "lesetext"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Schule früher",
@@ -555,7 +554,8 @@
      "align": "links",
      "breiten": "gleich",
      "linien": "alle",
-     "farbe": "grau"
+     "farbe": "grau",
+     "typ": "tabelle"
     }
    ]
   },

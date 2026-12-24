@@ -628,32 +628,31 @@
    },
    "bs": [
     {
-     "typ": "aufgabe",
      "anw": "Jedes Kästchen ist 1 ml. Färbe in jedem Feld so viele Kästchen, wie Frucht in 100 ml steckt.",
+     "loesung": "",
      "niveau": 1,
      "z": 0,
-     "loesung": "",
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "bild",
      "src": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20640%20610%22%20fill%3D%22none%22%20stroke%3D%22%23000%22%20stroke-width%3D%222.5%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Ctext%20x%3D%2220%22%20y%3D%2230%22%20font-family%3D%22sans-serif%22%20font-size%3D%2224%22%20fill%3D%22%23000%22%20stroke%3D%22none%22%3EPackung%20A%20%28100%20ml%29%3C/text%3E%3Cpath%20stroke-width%3D%221%22%20d%3D%22M20%2040v240M20%2040h240M44%2040v240M20%2064h240M68%2040v240M20%2088h240M92%2040v240M20%20112h240M116%2040v240M20%20136h240M140%2040v240M20%20160h240M164%2040v240M20%20184h240M188%2040v240M20%20208h240M212%2040v240M20%20232h240M236%2040v240M20%20256h240M260%2040v240M20%20280h240%22/%3E%3Ctext%20x%3D%22340%22%20y%3D%2230%22%20font-family%3D%22sans-serif%22%20font-size%3D%2224%22%20fill%3D%22%23000%22%20stroke%3D%22none%22%3EPackung%20B%20%28100%20ml%29%3C/text%3E%3Cpath%20stroke-width%3D%221%22%20d%3D%22M340%2040v240M340%2040h240M364%2040v240M340%2064h240M388%2040v240M340%2088h240M412%2040v240M340%20112h240M436%2040v240M340%20136h240M460%2040v240M340%20160h240M484%2040v240M340%20184h240M508%2040v240M340%20208h240M532%2040v240M340%20232h240M556%2040v240M340%20256h240M580%2040v240M340%20280h240%22/%3E%3Ctext%20x%3D%2220%22%20y%3D%22330%22%20font-family%3D%22sans-serif%22%20font-size%3D%2224%22%20fill%3D%22%23000%22%20stroke%3D%22none%22%3EPackung%20C%20%28100%20ml%29%3C/text%3E%3Cpath%20stroke-width%3D%221%22%20d%3D%22M20%20340v240M20%20340h240M44%20340v240M20%20364h240M68%20340v240M20%20388h240M92%20340v240M20%20412h240M116%20340v240M20%20436h240M140%20340v240M20%20460h240M164%20340v240M20%20484h240M188%20340v240M20%20508h240M212%20340v240M20%20532h240M236%20340v240M20%20556h240M260%20340v240M20%20580h240%22/%3E%3Ctext%20x%3D%22340%22%20y%3D%22330%22%20font-family%3D%22sans-serif%22%20font-size%3D%2224%22%20fill%3D%22%23000%22%20stroke%3D%22none%22%3EPackung%20D%20%28100%20ml%29%3C/text%3E%3Cpath%20stroke-width%3D%221%22%20d%3D%22M340%20340v240M340%20340h240M364%20340v240M340%20364h240M388%20340v240M340%20388h240M412%20340v240M340%20412h240M436%20340v240M340%20436h240M460%20340v240M340%20460h240M484%20340v240M340%20484h240M508%20340v240M340%20508h240M532%20340v240M340%20532h240M556%20340v240M340%20556h240M580%20340v240M340%20580h240%22/%3E%3C/svg%3E",
      "ratio": 0.953,
      "breite": 75,
      "align": "mitte",
      "rahmen": false,
-     "unter": ""
+     "unter": "",
+     "typ": "bild"
     },
     {
-     "typ": "aufgabe",
      "anw": "Trage ein, was du auf der Rückseite findest.",
+     "loesung": "",
      "niveau": 2,
      "z": 0,
-     "loesung": "",
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Packung",
@@ -693,42 +692,43 @@
      "align": "links",
      "breiten": "inhalt",
      "linien": "alle",
-     "farbe": "grau"
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
      "typ": "umbruch"
     },
     {
-     "typ": "aufgabe",
      "anw": "Du trinkst ein Glas mit 200 ml. Wie viel Fruchtsaft steckt bei jeder Packung darin?",
+     "loesung": "A 200 ml, B 100 ml, C 12 ml, D 0 ml.",
      "niveau": 3,
      "z": 5,
-     "loesung": "A 200 ml, B 100 ml, C 12 ml, D 0 ml.",
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "„Ohne Zuckerzusatz“: Ist in Packung A kein Zucker? Begründe.",
+     "loesung": "Doch. Es ist der Fruchtzucker aus den Orangen, 9 g in 100 ml.",
      "niveau": 3,
      "z": 3,
-     "loesung": "Doch. Es ist der Fruchtzucker aus den Orangen, 9 g in 100 ml.",
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Du mischst 1 Teil Saft aus Packung A mit 3 Teilen Wasser. Wie viel Saft ist in einem Glas mit 200 ml?",
+     "loesung": "50 ml Saft und 150 ml Wasser.",
      "niveau": 2,
      "z": 4,
-     "loesung": "50 ml Saft und 150 ml Wasser.",
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Schreibe auf, woran du beim nächsten Einkauf den Fruchtanteil prüfst.",
+     "loesung": "Ich lese auf der Rückseite den Namen des Getränks und den Fruchtgehalt.",
      "niveau": 1,
      "z": 4,
-     "loesung": "Ich lese auf der Rückseite den Namen des Getränks und den Fruchtgehalt.",
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   },
@@ -743,15 +743,14 @@
    },
    "bs": [
     {
-     "typ": "aufgabe",
      "anw": "Zeichnet ein Etikett zu eurer Packung. Die Orange ist so groß, wie viel Frucht wirklich drin ist.",
+     "loesung": "",
      "niveau": 0,
      "z": 0,
-     "loesung": "",
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Name des Getränks",
@@ -774,27 +773,28 @@
      "breiten": "gleich",
      "linien": "alle",
      "farbe": "grau",
+     "typ": "tabelle",
      "kopfSp": true
     },
     {
-     "typ": "aufgabe",
      "anw": "Unsere Zeichnung:",
+     "loesung": "",
      "niveau": 0,
      "z": 0,
-     "loesung": "",
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "abstand",
-     "h": 105
+     "h": 105,
+     "typ": "abstand"
     },
     {
-     "typ": "aufgabe",
      "anw": "Ein Satz, der nicht täuscht:",
+     "loesung": "Zum Beispiel für Packung D: Sprudel mit Orangengeschmack, ohne Saft.",
      "niveau": 2,
      "z": 3,
-     "loesung": "Zum Beispiel für Packung D: Sprudel mit Orangengeschmack, ohne Saft.",
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   }

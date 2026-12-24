@@ -506,7 +506,6 @@
    },
    "bs": [
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Zeichen",
@@ -538,33 +537,33 @@
      "align": "links",
      "breiten": "gleich",
      "linien": "alle",
-     "farbe": "grau"
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "text",
      "text": "1. ○ ● ▲      2. ● ▲ ● ▲      3. △ ▲ ★ ◆\n4. ◆ ★ ◆ ■      5. ■ □ ● ○      6. □ △ ★ ◆ ■",
      "align": "links",
      "gr": "gross",
-     "zeilenNr": false
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "aufgabe",
      "anw": "Entziffert die Wörter:",
      "loesung": "1. OMA 2. MAMA 3. NASE 4. ESEL 5. LIMO 6. INSEL",
      "niveau": 0,
      "z": 2,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Ich vermute: Liste A / Liste B lese ich schneller, weil …",
      "loesung": "Beispiel: Liste A, weil ich diese Wörter schon oft gesehen habe.",
      "niveau": 0,
      "z": 2,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Durchgang",
@@ -598,22 +597,23 @@
      "align": "links",
      "breiten": "gleich",
      "linien": "alle",
-     "farbe": "grau"
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "aufgabe",
      "anw": "Liste A heißt: bekannte Wörter. Liste B heißt: neue Wörter. Erkläre den Unterschied deiner Zeiten:",
      "loesung": "Beispiel: Bekannte Wörter erkenne ich auf einen Blick. Neue Wörter muss ich Stück für Stück erlesen.",
      "niveau": 0,
      "z": 3,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "kasten",
      "titel": "Extra: Liste C",
      "text": "Schreib 10 Wörter spiegelverkehrt oder gEmIsChT auf einen Zettel. Vermute zuerst: Wird sie schneller oder langsamer als Liste A? Dann lass stoppen.",
      "stil": "tipp",
-     "align": "links"
+     "align": "links",
+     "typ": "kasten"
     }
    ]
   }

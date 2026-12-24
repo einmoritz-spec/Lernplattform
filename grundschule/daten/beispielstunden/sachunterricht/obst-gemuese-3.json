@@ -713,10 +713,10 @@
    },
    "bs": [
     {
-     "typ": "ordnen",
      "anw": "In welcher Reihenfolge passiert es? Nummeriere von 1 bis 7.",
      "geschichte": "eigen",
      "text": "Eine Maschine erntet die Möhren und schneidet das Grün ab.\nDie Möhren fallen in einen Anhänger.\nIn der Fabrik kommen sie auf ein Fließband.\nDie Möhren werden gewaschen.\nFörderbänder bringen die Möhren weiter.\nDie Möhren werden nach Größe sortiert.\nDie Möhren werden verpackt.",
+     "typ": "ordnen",
      "mix": [
       "Die Möhren werden gewaschen.",
       "Eine Maschine erntet die Möhren und schneidet das Grün ab.",
@@ -725,31 +725,42 @@
       "Die Möhren werden verpackt.",
       "In der Fabrik kommen sie auf ein Fließband.",
       "Förderbänder bringen die Möhren weiter."
+     ],
+     "reihe": [
+      3,
+      2,
+      4,
+      6,
+      1,
+      0,
+      5
      ]
     },
     {
-     "typ": "aufgabe",
      "anw": "Schreibe den Satz zu deinem Schritt.",
      "loesung": "Zum Beispiel: Dann werden die Möhren gewaschen.",
+     "niveau": 0,
      "z": 1,
-     "lin": "2"
+     "lin": "2",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Welcher Schritt kann beim Hofladen wegfallen? Warum?",
      "loesung": "Das Verpacken. Im Hofladen kauft man die Möhren oft lose.",
+     "niveau": 3,
      "z": 2,
      "lin": "2",
-     "niveau": 3
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Male, womit ihr euer Geräusch macht.",
      "loesung": "Eigene Zeichnung.",
-     "z": 0
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        ""
@@ -758,7 +769,12 @@
      "zl": 1,
      "sp": 1,
      "kopf": false,
-     "zh": 24
+     "zh": 24,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     }
    ]
   }

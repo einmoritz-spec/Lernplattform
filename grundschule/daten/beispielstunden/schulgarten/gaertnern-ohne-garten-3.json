@@ -561,12 +561,14 @@
    },
    "bs": [
     {
-     "typ": "aufgabe",
      "anw": "Zeichne deine Kartoffel mit allen Trieben.",
-     "z": 0
+     "loesung": "",
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        ""
@@ -575,15 +577,22 @@
      "zl": 1,
      "sp": 1,
      "kopf": false,
-     "zh": 75
+     "zh": 75,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "aufgabe",
      "anw": "Was passiert nacheinander? Schreibe 1 bis 5.",
-     "z": 0
+     "loesung": "",
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Noch einmal Erde nachfüllen.",
@@ -609,41 +618,50 @@
      "zl": 5,
      "sp": 2,
      "kopf": false,
+     "zh": 10,
+     "align": "links",
      "breiten": "inhalt",
-     "zh": 10
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
      "typ": "umbruch"
     },
     {
-     "typ": "bild",
      "src": "bilder/schulgarten/ohnegarten/kartoffel-eimer.webp",
      "ratio": 0.3,
-     "breite": 100
+     "breite": 100,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "typ": "bild"
     },
     {
-     "typ": "aufgabe",
      "anw": "Warum füllen wir Erde nach? Schreibe mit weil.",
+     "loesung": "Wir füllen Erde nach, weil so mehr Kartoffeln wachsen und sie im Dunkeln bleiben.",
+     "niveau": 0,
      "z": 3,
      "lin": "2",
-     "loesung": "Wir füllen Erde nach, weil so mehr Kartoffeln wachsen und sie im Dunkeln bleiben."
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "In welcher Woche können wir ernten? Es dauert etwa 90 Tage.",
+     "loesung": "13 · 7 = 91 Tage. In der 13. Woche.",
      "niveau": 3,
      "z": 3,
      "lin": "2",
-     "loesung": "13 · 7 = 91 Tage. In der 13. Woche."
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "So sieht mein Eimer in drei Wochen aus. Male.",
+     "loesung": "",
+     "niveau": 0,
      "z": 0,
-     "loesung": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        ""
@@ -652,7 +670,12 @@
      "zl": 1,
      "sp": 1,
      "kopf": false,
-     "zh": 30
+     "zh": 30,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     }
    ]
   }

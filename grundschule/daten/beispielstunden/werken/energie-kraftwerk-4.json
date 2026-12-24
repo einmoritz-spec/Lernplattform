@@ -596,19 +596,20 @@
    },
    "bs": [
     {
-     "typ": "auswahl",
      "anw": "Was hast du gesehen? Kreuze an.",
+     "text": "Das Rad dreht sich, weil …\n+ Wasser auf die Löffel fällt.\n- die Büroklammer zieht.\nSchneller dreht es sich, wenn ich …\n- von ganz nah gieße.\n+ von weit oben gieße.\nDie Büroklammer steigt, weil …\n- sie im Wasser schwimmt.\n+ sich der Faden um den Spieß wickelt.",
      "nebeneinander": true,
-     "text": "Das Rad dreht sich, weil …\n+ Wasser auf die Löffel fällt.\n- die Büroklammer zieht.\nSchneller dreht es sich, wenn ich …\n- von ganz nah gieße.\n+ von weit oben gieße.\nDie Büroklammer steigt, weil …\n- sie im Wasser schwimmt.\n+ sich der Faden um den Spieß wickelt."
+     "typ": "auswahl"
     },
     {
-     "typ": "aufgabe",
      "anw": "Male dein Rad. Zeige mit einem Pfeil, wie es sich dreht.",
      "loesung": "Pfeil in Drehrichtung",
-     "z": 0
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        ""
@@ -617,19 +618,28 @@
      "zl": 1,
      "sp": 1,
      "kopf": false,
-     "zh": 50
+     "zh": 50,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "aufgabe",
      "anw": "★ Was kann außer Wasser ein Rad drehen? Schreibe Wörter.",
      "loesung": "Wind, die Hand, ein Motor",
-     "z": 1
+     "niveau": 0,
+     "z": 1,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "★★ Wie viele Klammern hebt euer Rad mit einem Becher? Schreibe einen Satz.",
      "loesung": "Unser Rad hebt 3 Klammern.",
-     "z": 1
+     "niveau": 0,
+     "z": 1,
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   }

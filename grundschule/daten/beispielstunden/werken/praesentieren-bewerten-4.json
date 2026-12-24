@@ -460,11 +460,13 @@
    },
    "bs": [
     {
-     "typ": "text",
-     "text": "Rassel von: …………………   Geprüft von: …………………"
+     "text": "Rassel von: …………………   Geprüft von: …………………",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Prüffrage",
@@ -495,20 +497,27 @@
      "sp": 4,
      "kopf": true,
      "zh": 18,
-     "breiten": "inhalt"
+     "align": "links",
+     "breiten": "inhalt",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "aufgabe",
      "anw": "Unser Tipp: Bitte …",
      "loesung": "Zum Beispiel: Bitte klebe den Deckel fester.",
-     "z": 2
+     "niveau": 0,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Für Schnelle: Meine vierte Frage. So probiere ich sie aus:",
      "loesung": "Zum Beispiel: Geht sie beim Rollen kaputt? Ich rolle sie einmal über den Tisch.",
      "niveau": 3,
-     "z": 2
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   },
@@ -523,54 +532,76 @@
    },
    "bs": [
     {
-     "typ": "text",
-     "text": "Rassel von: …………………   Geprüft von: …………………"
+     "text": "Rassel von: …………………   Geprüft von: …………………",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "text",
      "text": "**1. Bleibt sie zu?** Schüttle 10-mal.",
-     "gr": "gross"
+     "align": "links",
+     "gr": "gross",
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "bild",
      "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20560%20100%22%20width%3D%22560%22%20height%3D%22100%22%20font-family%3D%22Arial%2Csans-serif%22%3E%3Cg%20transform%3D%22translate%2890%2C50%29%22%3E%3Ccircle%20r%3D%2246%22%20fill%3D%22%23fff%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%223%22/%3E%3Cg%20transform%3D%22rotate%280%29%22%3E%3Cpath%20d%3D%22M-6%20-4%20L-2%20-26%20C0%20-35%2012%20-33%2011%20-23%20L9%20-6%20L22%20-6%20C29%20-6%2029%203%2023%204%20C29%206%2028%2014%2022%2015%20C27%2018%2025%2025%2019%2025%20C22%2030%2018%2033%2012%2033%20L-6%2033%20Z%22%20fill%3D%22%23ffd9a8%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222.5%22%20stroke-linejoin%3D%22round%22/%3E%3Crect%20x%3D%22-22%22%20y%3D%22-4%22%20width%3D%2214%22%20height%3D%2237%22%20rx%3D%223%22%20fill%3D%22%23ffd9a8%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222.5%22%20stroke-linejoin%3D%22round%22/%3E%3Cpath%20d%3D%22M9%204%20L23%204%20M9%2015%20L22%2015%20M9%2025%20L19%2025%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20fill%3D%22none%22/%3E%3C/g%3E%3C/g%3E%3Cg%20transform%3D%22translate%28280%2C50%29%22%3E%3Ccircle%20r%3D%2246%22%20fill%3D%22%23fff%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%223%22/%3E%3Cg%20transform%3D%22rotate%2890%29%22%3E%3Cpath%20d%3D%22M-6%20-4%20L-2%20-26%20C0%20-35%2012%20-33%2011%20-23%20L9%20-6%20L22%20-6%20C29%20-6%2029%203%2023%204%20C29%206%2028%2014%2022%2015%20C27%2018%2025%2025%2019%2025%20C22%2030%2018%2033%2012%2033%20L-6%2033%20Z%22%20fill%3D%22%23ffd9a8%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222.5%22%20stroke-linejoin%3D%22round%22/%3E%3Crect%20x%3D%22-22%22%20y%3D%22-4%22%20width%3D%2214%22%20height%3D%2237%22%20rx%3D%223%22%20fill%3D%22%23ffd9a8%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222.5%22%20stroke-linejoin%3D%22round%22/%3E%3Cpath%20d%3D%22M9%204%20L23%204%20M9%2015%20L22%2015%20M9%2025%20L19%2025%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20fill%3D%22none%22/%3E%3C/g%3E%3C/g%3E%3Cg%20transform%3D%22translate%28470%2C50%29%22%3E%3Ccircle%20r%3D%2246%22%20fill%3D%22%23fff%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%223%22/%3E%3Cg%20transform%3D%22rotate%28180%29%22%3E%3Cpath%20d%3D%22M-6%20-4%20L-2%20-26%20C0%20-35%2012%20-33%2011%20-23%20L9%20-6%20L22%20-6%20C29%20-6%2029%203%2023%204%20C29%206%2028%2014%2022%2015%20C27%2018%2025%2025%2019%2025%20C22%2030%2018%2033%2012%2033%20L-6%2033%20Z%22%20fill%3D%22%23ffd9a8%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222.5%22%20stroke-linejoin%3D%22round%22/%3E%3Crect%20x%3D%22-22%22%20y%3D%22-4%22%20width%3D%2214%22%20height%3D%2237%22%20rx%3D%223%22%20fill%3D%22%23ffd9a8%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222.5%22%20stroke-linejoin%3D%22round%22/%3E%3Cpath%20d%3D%22M9%204%20L23%204%20M9%2015%20L22%2015%20M9%2025%20L19%2025%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20fill%3D%22none%22/%3E%3C/g%3E%3C/g%3E%3C/svg%3E",
      "ratio": 0.18,
-     "breite": 70
+     "breite": 70,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "typ": "bild"
     },
     {
-     "typ": "text",
      "text": "**2. Hört man sie an der Tür?**",
-     "gr": "gross"
+     "align": "links",
+     "gr": "gross",
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "bild",
      "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20560%20100%22%20width%3D%22560%22%20height%3D%22100%22%20font-family%3D%22Arial%2Csans-serif%22%3E%3Cg%20transform%3D%22translate%2890%2C50%29%22%3E%3Ccircle%20r%3D%2246%22%20fill%3D%22%23fff%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%223%22/%3E%3Cg%20transform%3D%22rotate%280%29%22%3E%3Cpath%20d%3D%22M-6%20-4%20L-2%20-26%20C0%20-35%2012%20-33%2011%20-23%20L9%20-6%20L22%20-6%20C29%20-6%2029%203%2023%204%20C29%206%2028%2014%2022%2015%20C27%2018%2025%2025%2019%2025%20C22%2030%2018%2033%2012%2033%20L-6%2033%20Z%22%20fill%3D%22%23ffd9a8%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222.5%22%20stroke-linejoin%3D%22round%22/%3E%3Crect%20x%3D%22-22%22%20y%3D%22-4%22%20width%3D%2214%22%20height%3D%2237%22%20rx%3D%223%22%20fill%3D%22%23ffd9a8%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222.5%22%20stroke-linejoin%3D%22round%22/%3E%3Cpath%20d%3D%22M9%204%20L23%204%20M9%2015%20L22%2015%20M9%2025%20L19%2025%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20fill%3D%22none%22/%3E%3C/g%3E%3C/g%3E%3Cg%20transform%3D%22translate%28280%2C50%29%22%3E%3Ccircle%20r%3D%2246%22%20fill%3D%22%23fff%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%223%22/%3E%3Cg%20transform%3D%22rotate%2890%29%22%3E%3Cpath%20d%3D%22M-6%20-4%20L-2%20-26%20C0%20-35%2012%20-33%2011%20-23%20L9%20-6%20L22%20-6%20C29%20-6%2029%203%2023%204%20C29%206%2028%2014%2022%2015%20C27%2018%2025%2025%2019%2025%20C22%2030%2018%2033%2012%2033%20L-6%2033%20Z%22%20fill%3D%22%23ffd9a8%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222.5%22%20stroke-linejoin%3D%22round%22/%3E%3Crect%20x%3D%22-22%22%20y%3D%22-4%22%20width%3D%2214%22%20height%3D%2237%22%20rx%3D%223%22%20fill%3D%22%23ffd9a8%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222.5%22%20stroke-linejoin%3D%22round%22/%3E%3Cpath%20d%3D%22M9%204%20L23%204%20M9%2015%20L22%2015%20M9%2025%20L19%2025%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20fill%3D%22none%22/%3E%3C/g%3E%3C/g%3E%3Cg%20transform%3D%22translate%28470%2C50%29%22%3E%3Ccircle%20r%3D%2246%22%20fill%3D%22%23fff%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%223%22/%3E%3Cg%20transform%3D%22rotate%28180%29%22%3E%3Cpath%20d%3D%22M-6%20-4%20L-2%20-26%20C0%20-35%2012%20-33%2011%20-23%20L9%20-6%20L22%20-6%20C29%20-6%2029%203%2023%204%20C29%206%2028%2014%2022%2015%20C27%2018%2025%2025%2019%2025%20C22%2030%2018%2033%2012%2033%20L-6%2033%20Z%22%20fill%3D%22%23ffd9a8%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222.5%22%20stroke-linejoin%3D%22round%22/%3E%3Crect%20x%3D%22-22%22%20y%3D%22-4%22%20width%3D%2214%22%20height%3D%2237%22%20rx%3D%223%22%20fill%3D%22%23ffd9a8%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222.5%22%20stroke-linejoin%3D%22round%22/%3E%3Cpath%20d%3D%22M9%204%20L23%204%20M9%2015%20L22%2015%20M9%2025%20L19%2025%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20fill%3D%22none%22/%3E%3C/g%3E%3C/g%3E%3C/svg%3E",
      "ratio": 0.18,
-     "breite": 70
+     "breite": 70,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "typ": "bild"
     },
     {
-     "typ": "text",
      "text": "**3. Liegt sie gut in der Hand?**",
-     "gr": "gross"
+     "align": "links",
+     "gr": "gross",
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "bild",
      "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20560%20100%22%20width%3D%22560%22%20height%3D%22100%22%20font-family%3D%22Arial%2Csans-serif%22%3E%3Cg%20transform%3D%22translate%2890%2C50%29%22%3E%3Ccircle%20r%3D%2246%22%20fill%3D%22%23fff%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%223%22/%3E%3Cg%20transform%3D%22rotate%280%29%22%3E%3Cpath%20d%3D%22M-6%20-4%20L-2%20-26%20C0%20-35%2012%20-33%2011%20-23%20L9%20-6%20L22%20-6%20C29%20-6%2029%203%2023%204%20C29%206%2028%2014%2022%2015%20C27%2018%2025%2025%2019%2025%20C22%2030%2018%2033%2012%2033%20L-6%2033%20Z%22%20fill%3D%22%23ffd9a8%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222.5%22%20stroke-linejoin%3D%22round%22/%3E%3Crect%20x%3D%22-22%22%20y%3D%22-4%22%20width%3D%2214%22%20height%3D%2237%22%20rx%3D%223%22%20fill%3D%22%23ffd9a8%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222.5%22%20stroke-linejoin%3D%22round%22/%3E%3Cpath%20d%3D%22M9%204%20L23%204%20M9%2015%20L22%2015%20M9%2025%20L19%2025%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20fill%3D%22none%22/%3E%3C/g%3E%3C/g%3E%3Cg%20transform%3D%22translate%28280%2C50%29%22%3E%3Ccircle%20r%3D%2246%22%20fill%3D%22%23fff%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%223%22/%3E%3Cg%20transform%3D%22rotate%2890%29%22%3E%3Cpath%20d%3D%22M-6%20-4%20L-2%20-26%20C0%20-35%2012%20-33%2011%20-23%20L9%20-6%20L22%20-6%20C29%20-6%2029%203%2023%204%20C29%206%2028%2014%2022%2015%20C27%2018%2025%2025%2019%2025%20C22%2030%2018%2033%2012%2033%20L-6%2033%20Z%22%20fill%3D%22%23ffd9a8%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222.5%22%20stroke-linejoin%3D%22round%22/%3E%3Crect%20x%3D%22-22%22%20y%3D%22-4%22%20width%3D%2214%22%20height%3D%2237%22%20rx%3D%223%22%20fill%3D%22%23ffd9a8%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222.5%22%20stroke-linejoin%3D%22round%22/%3E%3Cpath%20d%3D%22M9%204%20L23%204%20M9%2015%20L22%2015%20M9%2025%20L19%2025%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20fill%3D%22none%22/%3E%3C/g%3E%3C/g%3E%3Cg%20transform%3D%22translate%28470%2C50%29%22%3E%3Ccircle%20r%3D%2246%22%20fill%3D%22%23fff%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%223%22/%3E%3Cg%20transform%3D%22rotate%28180%29%22%3E%3Cpath%20d%3D%22M-6%20-4%20L-2%20-26%20C0%20-35%2012%20-33%2011%20-23%20L9%20-6%20L22%20-6%20C29%20-6%2029%203%2023%204%20C29%206%2028%2014%2022%2015%20C27%2018%2025%2025%2019%2025%20C22%2030%2018%2033%2012%2033%20L-6%2033%20Z%22%20fill%3D%22%23ffd9a8%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222.5%22%20stroke-linejoin%3D%22round%22/%3E%3Crect%20x%3D%22-22%22%20y%3D%22-4%22%20width%3D%2214%22%20height%3D%2237%22%20rx%3D%223%22%20fill%3D%22%23ffd9a8%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222.5%22%20stroke-linejoin%3D%22round%22/%3E%3Cpath%20d%3D%22M9%204%20L23%204%20M9%2015%20L22%2015%20M9%2025%20L19%2025%22%20stroke%3D%22%231e2633%22%20stroke-width%3D%222%22%20fill%3D%22none%22/%3E%3C/g%3E%3C/g%3E%3C/svg%3E",
      "ratio": 0.18,
-     "breite": 70
+     "breite": 70,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "typ": "bild"
     },
     {
-     "typ": "text",
-     "text": "Kreise einen Daumen ein: hoch heißt **ja**, quer heißt **fast**, runter heißt **noch nicht**."
+     "text": "Kreise einen Daumen ein: hoch heißt **ja**, quer heißt **fast**, runter heißt **noch nicht**.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "aufgabe",
      "anw": "Male: Hier muss noch etwas fest werden.",
      "loesung": "Zum Beispiel: ein Bild der Rassel mit einem Kreis um den Deckel.",
-     "z": 0
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        ""
@@ -579,7 +610,12 @@
      "zl": 1,
      "sp": 1,
      "kopf": false,
-     "zh": 40
+     "zh": 40,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     }
    ]
   }

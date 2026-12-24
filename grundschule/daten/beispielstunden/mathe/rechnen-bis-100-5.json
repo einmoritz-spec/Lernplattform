@@ -477,15 +477,14 @@
    },
    "bs": [
     {
-     "typ": "aufgabe",
      "anw": "Rechne: Zahl minus Umkehrzahl. Schreibe den Unterschied der beiden Ziffern dazu. Ergänze drei eigene Zahlen.",
      "loesung": "",
+     "niveau": 1,
      "z": 0,
      "lin": "",
-     "niveau": 1
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Zahl",
@@ -543,31 +542,32 @@
      "align": "mitte",
      "breiten": "gleich",
      "linien": "alle",
-     "farbe": "grau"
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "aufgabe",
      "anw": "Ordne deine Zeilen nach dem Unterschied. Welche Regel findest du?",
      "loesung": "Das Ergebnis ist immer 9 mal der Unterschied der Ziffern.",
+     "niveau": 2,
      "z": 4,
      "lin": "",
-     "niveau": 2
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Beweisbild: Zeichne 31 − 13 mit Stangen und Würfeln. Streiche gleiche Teile. Wo ist die 9?",
      "loesung": "1 Stange und 1 Würfel sind gleich. Übrig: 2 Stangen links, 2 Würfel rechts. Jede Stange ist 9 mehr: 18.",
+     "niveau": 2,
      "z": 7,
      "lin": "",
-     "niveau": 2
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Forscherfrage: Was kommt heraus, wenn du Zahl und Umkehrzahl addierst? Warum?",
      "loesung": "Immer 11 mal die Summe der Ziffern, weil jede Ziffer einmal Zehner und einmal Einer ist: 73 + 37 = 110 = 11 · 10.",
+     "niveau": 3,
      "z": 4,
      "lin": "",
-     "niveau": 3
+     "typ": "aufgabe"
     }
    ]
   }

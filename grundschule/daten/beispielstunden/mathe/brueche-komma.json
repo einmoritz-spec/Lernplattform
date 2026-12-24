@@ -662,12 +662,12 @@
      "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Jana ist 3,4 m gesprungen, Ben 3 m 25 cm. Wer ist weiter gesprungen, und um wie viele Zentimeter?",
      "loesung": "Jana: 340 cm, Ben: 325 cm. Jana ist 15 cm weiter gesprungen.",
      "niveau": 2,
      "z": 3,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   },

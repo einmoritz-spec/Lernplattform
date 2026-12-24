@@ -592,7 +592,6 @@
    },
    "bs": [
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Zuerst",
@@ -604,10 +603,13 @@
      "sp": 3,
      "kopf": true,
      "zh": 0,
-     "align": "mitte"
+     "align": "mitte",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "",
@@ -618,29 +620,36 @@
      "zl": 1,
      "sp": 3,
      "kopf": false,
-     "zh": 48
+     "zh": 48,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "aufgabe",
      "anw": "Male in jedes Feld, wie es aussah. Schreibe dann dazu.",
+     "loesung": "Zuerst war hier Land mit Häusern. Dann wurde Kohle geholt. Heute ist dort ein See.",
+     "niveau": 0,
      "z": 3,
      "lin": "2",
-     "loesung": "Zuerst war hier Land mit Häusern. Dann wurde Kohle geholt. Heute ist dort ein See."
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Ich wünsche mir am See … , weil …",
+     "loesung": "Ich wünsche mir am See einen Weg, weil man dort spazieren kann.",
+     "niveau": 0,
      "z": 2,
      "lin": "2",
-     "loesung": "Ich wünsche mir am See einen Weg, weil man dort spazieren kann."
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Wer freut sich über den See, wer verlor etwas?",
+     "loesung": "Badende freuen sich. Dorfleute verloren Häuser.",
      "niveau": 3,
      "z": 1,
      "lin": "2",
-     "loesung": "Badende freuen sich. Dorfleute verloren Häuser."
+     "typ": "aufgabe"
     }
    ]
   }

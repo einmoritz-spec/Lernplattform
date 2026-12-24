@@ -597,7 +597,6 @@
    },
    "bs": [
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Schachtel",
@@ -645,36 +644,37 @@
      "zl": 6,
      "sp": 5,
      "kopf": true,
-     "kopfSp": true,
      "zh": 13,
      "align": "mitte",
      "breiten": "gleich",
      "linien": "alle",
-     "farbe": "grau"
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": true
     },
     {
-     "typ": "aufgabe",
      "anw": "Ordne nach dem Rechnen: Welche Schachtel hat Platz 1, 2, 3 und 4? Welche hat dich getäuscht?",
      "loesung": "Platz 1: B, Platz 2: C, Platz 3: D, Platz 4: A.",
      "niveau": 0,
      "z": 2,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Baue zwei verschiedene Quader aus 36 Würfeln. Schreibe: lang · breit · hoch.",
      "loesung": "Zum Beispiel 2 · 3 · 6 und 3 · 3 · 4.",
      "niveau": 1,
      "z": 3,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Finde möglichst alle Quader aus 36 Würfeln. Welcher braucht am wenigsten Karton?",
      "loesung": "1·1·36, 1·2·18, 1·3·12, 1·4·9, 1·6·6, 2·2·9, 2·3·6, 3·3·4. Am wenigsten Karton braucht 3·3·4 mit 66 Kästchen.",
      "niveau": 3,
      "z": 5,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   }

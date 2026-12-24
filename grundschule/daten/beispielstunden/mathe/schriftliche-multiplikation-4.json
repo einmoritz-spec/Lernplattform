@@ -401,14 +401,20 @@
    },
    "bs": [
     {
-     "typ": "text",
-     "text": "Schneide jedes Feld anders durch."
+     "text": "Schneide jedes Feld anders durch.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "bild",
      "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA1NjAgNzg0IiB3aWR0aD0iNTYwIiBoZWlnaHQ9Ijc4NCIgZm9udC1mYW1pbHk9IkFyaWFsLCBzYW5zLXNlcmlmIj48ZGVmcz48ZyBpZD0iZiI+PHJlY3Qgd2lkdGg9IjI0MCIgaGVpZ2h0PSIxNjgiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzU1NSIgc3Ryb2tlLXdpZHRoPSIxLjUiIHN0cm9rZS1kYXNoYXJyYXk9IjcgNSIvPjxwYXRoIGQ9Ik00OCA2VjE2MiIgc3Ryb2tlPSIjY2NjIi8+PHBhdGggZD0iTTg0IDZWMTYyIiBzdHJva2U9IiNjY2MiLz48cGF0aCBkPSJNMTIwIDZWMTYyIiBzdHJva2U9IiNjY2MiLz48cGF0aCBkPSJNMTU2IDZWMTYyIiBzdHJva2U9IiNjY2MiLz48cGF0aCBkPSJNMTkyIDZWMTYyIiBzdHJva2U9IiNjY2MiLz48cGF0aCBkPSJNNiA0OEgyMzQiIHN0cm9rZT0iI2NjYyIvPjxwYXRoIGQ9Ik02IDg0SDIzNCIgc3Ryb2tlPSIjY2NjIi8+PHBhdGggZD0iTTYgMTIwSDIzNCIgc3Ryb2tlPSIjY2NjIi8+PHBhdHRlcm4gaWQ9InAiIHg9IjEyIiB5PSIxMiIgd2lkdGg9IjM2IiBoZWlnaHQ9IjM2IiBwYXR0ZXJuVW5pdHM9InVzZXJTcGFjZU9uVXNlIj48Y2lyY2xlIGN4PSIxOC4wIiBjeT0iMTguMCIgcj0iMTAuMSIgZmlsbD0iIzQ0NCIvPjwvcGF0dGVybj48cmVjdCB4PSIxMiIgeT0iMTIiIHdpZHRoPSIyMTYiIGhlaWdodD0iMTQ0IiBmaWxsPSJ1cmwoI3ApIi8+PC9nPjwvZGVmcz48dXNlIGhyZWY9IiNmIiB4PSIyMCIgeT0iMTAiLz48dXNlIGhyZWY9IiNmIiB4PSIzMDAiIHk9IjEwIi8+PHVzZSBocmVmPSIjZiIgeD0iMjAiIHk9IjIwNiIvPjx1c2UgaHJlZj0iI2YiIHg9IjMwMCIgeT0iMjA2Ii8+PHVzZSBocmVmPSIjZiIgeD0iMjAiIHk9IjQwMiIvPjx1c2UgaHJlZj0iI2YiIHg9IjMwMCIgeT0iNDAyIi8+PHVzZSBocmVmPSIjZiIgeD0iMjAiIHk9IjU5OCIvPjx1c2UgaHJlZj0iI2YiIHg9IjMwMCIgeT0iNTk4Ii8+PC9zdmc+",
      "ratio": 1.4,
-     "breite": 85
+     "breite": 85,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "typ": "bild"
     }
    ]
   },
@@ -423,14 +429,20 @@
    },
    "bs": [
     {
-     "typ": "text",
-     "text": "Schneide jedes Feld anders durch."
+     "text": "Schneide jedes Feld anders durch.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "bild",
      "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0ODAgNTUyIiB3aWR0aD0iNDgwIiBoZWlnaHQ9IjU1MiIgZm9udC1mYW1pbHk9IkFyaWFsLCBzYW5zLXNlcmlmIj48ZGVmcz48ZyBpZD0iZiI+PHJlY3Qgd2lkdGg9IjIwMCIgaGVpZ2h0PSIxNTYiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzU1NSIgc3Ryb2tlLXdpZHRoPSIxLjUiIHN0cm9rZS1kYXNoYXJyYXk9IjcgNSIvPjxwYXRoIGQ9Ik01NiA2VjE1MCIgc3Ryb2tlPSIjY2NjIi8+PHBhdGggZD0iTTEwMCA2VjE1MCIgc3Ryb2tlPSIjY2NjIi8+PHBhdGggZD0iTTE0NCA2VjE1MCIgc3Ryb2tlPSIjY2NjIi8+PHBhdGggZD0iTTYgNTZIMTk0IiBzdHJva2U9IiNjY2MiLz48cGF0aCBkPSJNNiAxMDBIMTk0IiBzdHJva2U9IiNjY2MiLz48cGF0dGVybiBpZD0icCIgeD0iMTIiIHk9IjEyIiB3aWR0aD0iNDQiIGhlaWdodD0iNDQiIHBhdHRlcm5Vbml0cz0idXNlclNwYWNlT25Vc2UiPjxjaXJjbGUgY3g9IjIyLjAiIGN5PSIyMi4wIiByPSIxMi4zIiBmaWxsPSIjNDQ0Ii8+PC9wYXR0ZXJuPjxyZWN0IHg9IjEyIiB5PSIxMiIgd2lkdGg9IjE3NiIgaGVpZ2h0PSIxMzIiIGZpbGw9InVybCgjcCkiLz48L2c+PC9kZWZzPjx1c2UgaHJlZj0iI2YiIHg9IjIwIiB5PSIxMCIvPjx1c2UgaHJlZj0iI2YiIHg9IjI2MCIgeT0iMTAiLz48dXNlIGhyZWY9IiNmIiB4PSIyMCIgeT0iMTk0Ii8+PHVzZSBocmVmPSIjZiIgeD0iMjYwIiB5PSIxOTQiLz48dXNlIGhyZWY9IiNmIiB4PSIyMCIgeT0iMzc4Ii8+PHVzZSBocmVmPSIjZiIgeD0iMjYwIiB5PSIzNzgiLz48L3N2Zz4=",
      "ratio": 1.15,
-     "breite": 85
+     "breite": 85,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "typ": "bild"
     }
    ]
   },
@@ -445,14 +457,20 @@
    },
    "bs": [
     {
-     "typ": "text",
-     "text": "Schneide einmal quer und einmal längs."
+     "text": "Schneide einmal quer und einmal längs.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "bild",
      "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMzYgNTEyIiB3aWR0aD0iMzM2IiBoZWlnaHQ9IjUxMiIgZm9udC1mYW1pbHk9IkFyaWFsLCBzYW5zLXNlcmlmIj48ZGVmcz48ZyBpZD0iZiI+PHJlY3Qgd2lkdGg9IjI5NiIgaGVpZ2h0PSIyMjgiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzU1NSIgc3Ryb2tlLXdpZHRoPSIxLjUiIHN0cm9rZS1kYXNoYXJyYXk9IjcgNSIvPjxwYXRoIGQ9Ik00NiA2VjIyMiIgc3Ryb2tlPSIjY2NjIi8+PHBhdGggZD0iTTgwIDZWMjIyIiBzdHJva2U9IiNjY2MiLz48cGF0aCBkPSJNMTE0IDZWMjIyIiBzdHJva2U9IiNjY2MiLz48cGF0aCBkPSJNMTQ4IDZWMjIyIiBzdHJva2U9IiNjY2MiLz48cGF0aCBkPSJNMTgyIDZWMjIyIiBzdHJva2U9IiNjY2MiLz48cGF0aCBkPSJNMjE2IDZWMjIyIiBzdHJva2U9IiNjY2MiLz48cGF0aCBkPSJNMjUwIDZWMjIyIiBzdHJva2U9IiNjY2MiLz48cGF0aCBkPSJNNiA0NkgyOTAiIHN0cm9rZT0iI2NjYyIvPjxwYXRoIGQ9Ik02IDgwSDI5MCIgc3Ryb2tlPSIjY2NjIi8+PHBhdGggZD0iTTYgMTE0SDI5MCIgc3Ryb2tlPSIjY2NjIi8+PHBhdGggZD0iTTYgMTQ4SDI5MCIgc3Ryb2tlPSIjY2NjIi8+PHBhdGggZD0iTTYgMTgySDI5MCIgc3Ryb2tlPSIjY2NjIi8+PHBhdHRlcm4gaWQ9InAiIHg9IjEyIiB5PSIxMiIgd2lkdGg9IjM0IiBoZWlnaHQ9IjM0IiBwYXR0ZXJuVW5pdHM9InVzZXJTcGFjZU9uVXNlIj48Y2lyY2xlIGN4PSIxNy4wIiBjeT0iMTcuMCIgcj0iOS41IiBmaWxsPSIjNDQ0Ii8+PC9wYXR0ZXJuPjxyZWN0IHg9IjEyIiB5PSIxMiIgd2lkdGg9IjI3MiIgaGVpZ2h0PSIyMDQiIGZpbGw9InVybCgjcCkiLz48L2c+PC9kZWZzPjx1c2UgaHJlZj0iI2YiIHg9IjIwIiB5PSIxMCIvPjx1c2UgaHJlZj0iI2YiIHg9IjIwIiB5PSIyNjYiLz48L3N2Zz4=",
      "ratio": 1.5238,
-     "breite": 75
+     "breite": 75,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "typ": "bild"
     }
    ]
   }

@@ -694,21 +694,21 @@
    },
    "bs": [
     {
-     "typ": "aufgabe",
      "anw": "Male, was du entdeckst.",
      "loesung": "",
      "niveau": 0,
      "z": 0,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "bild",
      "src": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 500 492' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><rect x='1' y='2' width='118' height='122' stroke-width='1'/><rect x='119' y='2' width='190' height='122' stroke-width='1'/><rect x='309' y='2' width='190' height='122' stroke-width='1'/><g transform='translate(24,20)'><path d='M22 34c-9-18 14-30 24-16 8 12-4 18-6 24-2 8-8 14-15 9M28 30c2-7 11-6 11 2'/></g><text x='60' y='114' font-family='sans-serif' font-size='17' text-anchor='middle' fill='black' stroke='none'>Ohr</text><rect x='1' y='124' width='118' height='122' stroke-width='1'/><rect x='119' y='124' width='190' height='122' stroke-width='1'/><rect x='309' y='124' width='190' height='122' stroke-width='1'/><g transform='translate(24,142)'><path d='M36 12c0 18-16 26-12 34 3 6 8 2 12 6 4-4 9 0 12-6'/></g><text x='60' y='236' font-family='sans-serif' font-size='17' text-anchor='middle' fill='black' stroke='none'>Nase</text><rect x='1' y='246' width='118' height='122' stroke-width='1'/><rect x='119' y='246' width='190' height='122' stroke-width='1'/><rect x='309' y='246' width='190' height='122' stroke-width='1'/><g transform='translate(24,264)'><path d='M24 52l-9-16c-2-5 4-7 7-2l4 6V16c0-5 6-5 6 0v14-18c0-5 6-5 6 0v18-15c0-5 6-5 6 0v17-11c0-5 6-5 6 0v18c0 10-6 15-12 15H30z'/></g><text x='60' y='358' font-family='sans-serif' font-size='17' text-anchor='middle' fill='black' stroke='none'>Hand</text><rect x='1' y='368' width='118' height='122' stroke-width='1'/><rect x='119' y='368' width='190' height='122' stroke-width='1'/><rect x='309' y='368' width='190' height='122' stroke-width='1'/><g transform='translate(24,386)'><path d='M8 34c14-20 42-20 56 0-14 20-42 20-56 0z'/><circle cx='36' cy='34' r='8'/><circle cx='36' cy='34' r='2' fill='black'/></g><text x='60' y='480' font-family='sans-serif' font-size='17' text-anchor='middle' fill='black' stroke='none'>Auge</text></svg>",
      "ratio": 0.984,
      "breite": 100,
      "align": "mitte",
      "rahmen": false,
-     "unter": ""
+     "unter": "",
+     "typ": "bild"
     }
    ]
   },

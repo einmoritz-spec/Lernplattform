@@ -760,6 +760,10 @@
      "sp": 1,
      "kopf": false,
      "zh": 45,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
      "typ": "tabelle"
     },
     {

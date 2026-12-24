@@ -757,13 +757,13 @@
    },
    "bs": [
     {
-     "typ": "kasten",
-     "stil": "merk",
      "titel": "Die vier Prüffragen",
-     "text": "1. Höre ich am Anfang genau den Laut meines Buchstabens?\n2. Selbstlaut: Klingt er lang?\n3. Mitlaut: Kommt danach gleich ein Selbstlaut?\n4. Nennt jedes Kind das Bild mit demselben Wort?"
+     "text": "1. Höre ich am Anfang genau den Laut meines Buchstabens?\n2. Selbstlaut: Klingt er lang?\n3. Mitlaut: Kommt danach gleich ein Selbstlaut?\n4. Nennt jedes Kind das Bild mit demselben Wort?",
+     "stil": "merk",
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Mein Wort",
@@ -794,27 +794,35 @@
      "sp": 4,
      "kopf": true,
      "zh": 16,
-     "breiten": "gleich"
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "aufgabe",
      "anw": "Mein Buchstabe und mein Siegerwort. Es gewinnt, weil …",
+     "loesung": "Beispiel: Dose. Man hört d, danach kommt gleich ein o, und alle nennen es Dose. Bei Drache folgt ein r.",
+     "niveau": 0,
      "z": 2,
-     "loesung": "Beispiel: Dose. Man hört d, danach kommt gleich ein o, und alle nennen es Dose. Bei Drache folgt ein r."
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Sprich dein Siegerwort in einer anderen Sprache, die du kennst. Beginnt es dort mit demselben Laut?",
-     "z": 2,
+     "loesung": "Beispiel: Dose heißt auf Englisch can. Das Wort beginnt mit k, nicht mit d.",
      "niveau": 3,
-     "loesung": "Beispiel: Dose heißt auf Englisch can. Das Wort beginnt mit k, nicht mit d."
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Stolperbuchstabe: Wähle V, X, Y oder Qu. Suche ein Bild. Was ist schwierig?",
-     "z": 2,
+     "loesung": "Beispiel: V. Bei Vogel klingt es wie f, bei Vase wie w. Ein Bild reicht nicht.",
      "niveau": 3,
-     "loesung": "Beispiel: V. Bei Vogel klingt es wie f, bei Vase wie w. Ein Bild reicht nicht."
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   }

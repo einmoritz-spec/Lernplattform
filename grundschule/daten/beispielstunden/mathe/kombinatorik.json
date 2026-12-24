@@ -495,54 +495,54 @@
    },
    "bs": [
     {
-     "typ": "aufgabe",
      "anw": "Türme aus 2 Würfeln: Male alle. Gleiche zählen nicht.",
      "loesung": "",
      "niveau": 1,
      "z": 0,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "bild",
      "src": "data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 660 86' width='660' height='86'%3E%3Crect x='36.0' y='40' width='38' height='38' fill='%23fff' stroke='%23222' stroke-width='2'/%3E%3Crect x='36.0' y='2' width='38' height='38' fill='%23fff' stroke='%23222' stroke-width='2'/%3E%3Crect x='31.0' y='78' width='48' height='6' fill='%238a96a3'/%3E%3Crect x='146.0' y='40' width='38' height='38' fill='%23fff' stroke='%23222' stroke-width='2'/%3E%3Crect x='146.0' y='2' width='38' height='38' fill='%23fff' stroke='%23222' stroke-width='2'/%3E%3Crect x='141.0' y='78' width='48' height='6' fill='%238a96a3'/%3E%3Crect x='256.0' y='40' width='38' height='38' fill='%23fff' stroke='%23222' stroke-width='2'/%3E%3Crect x='256.0' y='2' width='38' height='38' fill='%23fff' stroke='%23222' stroke-width='2'/%3E%3Crect x='251.0' y='78' width='48' height='6' fill='%238a96a3'/%3E%3Crect x='366.0' y='40' width='38' height='38' fill='%23fff' stroke='%23222' stroke-width='2'/%3E%3Crect x='366.0' y='2' width='38' height='38' fill='%23fff' stroke='%23222' stroke-width='2'/%3E%3Crect x='361.0' y='78' width='48' height='6' fill='%238a96a3'/%3E%3Crect x='476.0' y='40' width='38' height='38' fill='%23fff' stroke='%23222' stroke-width='2'/%3E%3Crect x='476.0' y='2' width='38' height='38' fill='%23fff' stroke='%23222' stroke-width='2'/%3E%3Crect x='471.0' y='78' width='48' height='6' fill='%238a96a3'/%3E%3Crect x='586.0' y='40' width='38' height='38' fill='%23fff' stroke='%23222' stroke-width='2'/%3E%3Crect x='586.0' y='2' width='38' height='38' fill='%23fff' stroke='%23222' stroke-width='2'/%3E%3Crect x='581.0' y='78' width='48' height='6' fill='%238a96a3'/%3E%3C/svg%3E",
      "ratio": 0.1303,
      "breite": 100,
      "align": "mitte",
      "rahmen": false,
-     "unter": ""
+     "unter": "",
+     "typ": "bild"
     },
     {
-     "typ": "aufgabe",
      "anw": "Türme aus 3 Würfeln: Male eure Türme geordnet hinein.",
      "loesung": "",
      "niveau": 2,
      "z": 0,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "bild",
      "src": "data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 660 118' width='660' height='118'%3E%3Crect x='15.0' y='74' width='36' height='36' fill='%23fff' stroke='%23222' stroke-width='2'/%3E%3Crect x='15.0' y='38' width='36' height='36' fill='%23fff' stroke='%23222' stroke-width='2'/%3E%3Crect x='15.0' y='2' width='36' height='36' fill='%23fff' stroke='%23222' stroke-width='2'/%3E%3Crect x='10.0' y='110' width='46' height='6' fill='%238a96a3'/%3E%3Crect x='81.0' y='74' width='36' height='36' fill='%23fff' stroke='%23222' stroke-width='2'/%3E%3Crect x='81.0' y='38' width='36' height='36' fill='%23fff' stroke='%23222' stroke-width='2'/%3E%3Crect x='81.0' y='2' width='36' height='36' fill='%23fff' stroke='%23222' stroke-width='2'/%3E%3Crect x='76.0' y='110' width='46' height='6' fill='%238a96a3'/%3E%3Crect x='147.0' y='74' width='36' height='36' fill='%23fff' stroke='%23222' stroke-width='2'/%3E%3Crect x='147.0' y='38' width='36' height='36' fill='%23fff' stroke='%23222' stroke-width='2'/%3E%3Crect x='147.0' y='2' width='36' height='36' fill='%23fff' stroke='%23222' stroke-width='2'/%3E%3Crect x='142.0' y='110' width='46' height='6' fill='%238a96a3'/%3E%3Crect x='213.0' y='74' width='36' height='36' fill='%23fff' stroke='%23222' stroke-width='2'/%3E%3Crect x='213.0' y='38' width='36' height='36' fill='%23fff' stroke='%23222' stroke-width='2'/%3E%3Crect x='213.0' y='2' width='36' height='36' fill='%23fff' stroke='%23222' stroke-width='2'/%3E%3Crect x='208.0' y='110' width='46' height='6' fill='%238a96a3'/%3E%3Crect x='279.0' y='74' width='36' height='36' fill='%23fff' stroke='%23222' stroke-width='2'/%3E%3Crect x='279.0' y='38' width='36' height='36' fill='%23fff' stroke='%23222' stroke-width='2'/%3E%3Crect x='279.0' y='2' width='36' height='36' fill='%23fff' stroke='%23222' stroke-width='2'/%3E%3Crect x='274.0' y='110' width='46' height='6' fill='%238a96a3'/%3E%3Crect x='345.0' y='74' width='36' height='36' fill='%23fff' stroke='%23222' stroke-width='2'/%3E%3Crect x='345.0' y='38' width='36' height='36' fill='%23fff' stroke='%23222' stroke-width='2'/%3E%3Crect x='345.0' y='2' width='36' height='36' fill='%23fff' stroke='%23222' stroke-width='2'/%3E%3Crect x='340.0' y='110' width='46' height='6' fill='%238a96a3'/%3E%3Crect x='411.0' y='74' width='36' height='36' fill='%23fff' stroke='%23222' stroke-width='2'/%3E%3Crect x='411.0' y='38' width='36' height='36' fill='%23fff' stroke='%23222' stroke-width='2'/%3E%3Crect x='411.0' y='2' width='36' height='36' fill='%23fff' stroke='%23222' stroke-width='2'/%3E%3Crect x='406.0' y='110' width='46' height='6' fill='%238a96a3'/%3E%3Crect x='477.0' y='74' width='36' height='36' fill='%23fff' stroke='%23222' stroke-width='2'/%3E%3Crect x='477.0' y='38' width='36' height='36' fill='%23fff' stroke='%23222' stroke-width='2'/%3E%3Crect x='477.0' y='2' width='36' height='36' fill='%23fff' stroke='%23222' stroke-width='2'/%3E%3Crect x='472.0' y='110' width='46' height='6' fill='%238a96a3'/%3E%3Crect x='543.0' y='74' width='36' height='36' fill='%23fff' stroke='%23222' stroke-width='2'/%3E%3Crect x='543.0' y='38' width='36' height='36' fill='%23fff' stroke='%23222' stroke-width='2'/%3E%3Crect x='543.0' y='2' width='36' height='36' fill='%23fff' stroke='%23222' stroke-width='2'/%3E%3Crect x='538.0' y='110' width='46' height='6' fill='%238a96a3'/%3E%3Crect x='609.0' y='74' width='36' height='36' fill='%23fff' stroke='%23222' stroke-width='2'/%3E%3Crect x='609.0' y='38' width='36' height='36' fill='%23fff' stroke='%23222' stroke-width='2'/%3E%3Crect x='609.0' y='2' width='36' height='36' fill='%23fff' stroke='%23222' stroke-width='2'/%3E%3Crect x='604.0' y='110' width='46' height='6' fill='%238a96a3'/%3E%3C/svg%3E",
      "ratio": 0.1788,
      "breite": 100,
      "align": "mitte",
      "rahmen": false,
-     "unter": ""
+     "unter": "",
+     "typ": "bild"
     },
     {
-     "typ": "aufgabe",
      "anw": "Woher weißt du, dass kein Turm fehlt? Schreibe auf.",
      "loesung": "Unten liegt entweder Rot oder Blau. Zu jedem unteren Würfel gibt es 4 Türme, denn darüber passen die 4 Türme aus 2 Würfeln. 4 und 4 sind 8.",
      "niveau": 2,
      "z": 3,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Wie viele Türme aus 4 Würfeln gibt es? Erkläre ohne alle zu bauen.",
      "loesung": "16. Auf jeden der 8 Türme kommt oben entweder Rot oder Blau: 8 und 8 sind 16.",
      "niveau": 3,
      "z": 2,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   }

@@ -665,73 +665,85 @@
    },
    "bs": [
     {
-     "typ": "text",
      "text": "**Forscherfrage:** Schützt Zahnpasta die Eierschale vor Essig?",
      "align": "links",
      "gr": "normal",
-     "zeilenNr": false
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "auswahl",
      "anw": "Meine Vermutung: Was passiert im Essig?",
      "text": "Kreuze an.\n- An beiden Hälften gibt es gleich viele Bläschen.\n+ An der Hälfte mit Zahnpasta gibt es weniger Bläschen.\n- Es passiert gar nichts.",
-     "nebeneinander": false
+     "nebeneinander": false,
+     "typ": "auswahl"
     },
     {
-     "typ": "lueckentext",
      "anw": "Der Weg zum Loch",
      "text": "Auf dem Zahn liegt [Belag]. Darin leben [Bakterien]. Sie machen aus [Zucker] eine [Säure]. Die Säure greift den [Zahnschmelz] an.",
      "speicher": true,
-     "laenge": "gleich"
+     "laenge": "gleich",
+     "reihe": [
+      3,
+      0,
+      1,
+      2,
+      4
+     ],
+     "extra": false,
+     "extraAnz": 3,
+     "extraText": "",
+     "gsgl": "",
+     "lzahl": 4,
+     "typ": "lueckentext"
     },
     {
-     "typ": "aufgabe",
      "anw": "Zeichne die Bläschen in beide Hälften.",
      "loesung": "Meist links weniger Bläschen als rechts.",
      "niveau": 1,
      "z": 0,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "bild",
      "src": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%20200%20100%27%20fill%3D%27none%27%20stroke%3D%27%231f2533%27%20stroke-width%3D%271.4%27%3E%3Cpath%20d%3D%27M100%206C132%206%20148%2040%20148%2060C148%2082%20128%2096%20100%2096C72%2096%2052%2082%2052%2060C52%2040%2068%206%20100%206Z%27%2F%3E%3Cpath%20stroke-dasharray%3D%274%203%27%20d%3D%27M100%206V96%27%2F%3E%3C%2Fsvg%3E",
      "ratio": 0.5,
      "breite": 70,
      "align": "mitte",
      "rahmen": false,
-     "unter": "linke Hälfte: mit Zahnpasta, rechte Hälfte: ohne Zahnpasta"
+     "unter": "linke Hälfte: mit Zahnpasta, rechte Hälfte: ohne Zahnpasta",
+     "typ": "bild"
     },
     {
-     "typ": "aufgabe",
      "anw": "Das habe ich gesehen:",
      "loesung": "Beispiel: An der Hälfte ohne Zahnpasta stiegen mehr Bläschen auf.",
      "niveau": 0,
      "z": 2,
-     "lin": "4"
+     "lin": "4",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Was ist beim Ei anders als beim Zahn?",
      "loesung": "Beispiel: Die Eierschale ist kein Zahnschmelz und auf ihr sitzt kein Belag mit Bakterien.",
      "niveau": 2,
      "z": 7,
-     "lin": "4"
+     "lin": "4",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Warum braucht der Versuch eine Hälfte ohne Zahnpasta? Was möchtest du als Nächstes prüfen?",
      "loesung": "Nur so sieht man den Unterschied. Nächste Frage zum Beispiel: Schützt auch eine andere Creme?",
      "niveau": 3,
      "z": 8,
-     "lin": "4"
+     "lin": "4",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Meine Zahnregel mit „weil“:",
      "loesung": "Beispiel: Ich putze abends, weil Bakterien im Belag aus Zucker Säure machen.",
      "niveau": 0,
      "z": 7,
-     "lin": "4"
+     "lin": "4",
+     "typ": "aufgabe"
     }
    ]
   }

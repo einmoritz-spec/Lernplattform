@@ -630,30 +630,36 @@
    },
    "bs": [
     {
-     "typ": "text",
-     "text": "Liebes Kind, das noch nicht geboren ist:"
+     "text": "Liebes Kind, das noch nicht geboren ist:",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "aufgabe",
      "anw": "Damit du … hast, …",
      "loesung": "… Wasser hast, drehen wir den Hahn zu.",
+     "niveau": 0,
      "z": 3,
-     "lin": "2"
+     "lin": "2",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Erkläre: … braucht …, weil …",
-     "niveau": 3,
      "loesung": "Fische brauchen ein sauberes Meer, weil sie darin leben.",
+     "niveau": 3,
      "z": 3,
-     "lin": "2"
+     "lin": "2",
+     "typ": "aufgabe"
     },
     {
-     "typ": "text",
-     "text": "Male, was das Kind einmal sehen soll."
+     "text": "Male, was das Kind einmal sehen soll.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        ""
@@ -662,7 +668,12 @@
      "zl": 1,
      "sp": 1,
      "kopf": false,
-     "zh": 55
+     "zh": 55,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     }
    ]
   }

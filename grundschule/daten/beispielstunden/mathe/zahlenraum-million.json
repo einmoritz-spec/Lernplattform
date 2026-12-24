@@ -579,12 +579,12 @@
      "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Erkläre: Wie findest du den Platz einer großen Zahl?",
      "loesung": "Ich bilde immer wieder die Mitte zwischen zwei Zahlen, bis die gesuchte Zahl ganz nah ist.",
      "niveau": 0,
      "z": 3,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
      "anw": "Für Schnelle: 795 000 liegt zwischen 600 000 und 800 000. Geht es schneller als mit der Mitte?",

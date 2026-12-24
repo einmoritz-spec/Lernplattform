@@ -725,54 +725,54 @@
    },
    "bs": [
     {
-     "typ": "kasten",
      "titel": "Der Chat (erfunden)",
      "text": "Klassengruppe 4b (erfunden)\nTom: [Foto: Ali mit verschmiertem Eis im Gesicht]\nTom: HAHA, schaut euch Ali an. Weiterleiten!\nMia: lol\nJo: Voll eklig\nAli ist auch in der Gruppe und liest mit.",
-     "stil": "rahmen"
+     "stil": "rahmen",
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "aufgabe",
      "anw": "Kreuze die Antworten an, die Ali helfen.",
+     "loesung": "",
      "niveau": 1,
      "z": 0,
-     "loesung": "",
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "auswahl",
      "anw": "",
      "text": "Welche Antworten helfen Ali?\n+ Tom, lösch das bitte. Ali hat nicht Ja gesagt.\n- Tom, du bist so blöd!\n+ Ali, ich bin auf deiner Seite. Wir sagen es einem Erwachsenen.\n- Ich schick das gleich weiter.",
-     "nebeneinander": false
+     "nebeneinander": false,
+     "typ": "auswahl"
     },
     {
-     "typ": "aufgabe",
      "anw": "Begründe eine der Antworten.",
+     "loesung": "Zum Beispiel: Sie stoppt das Weiterschicken, ohne jemanden zu beleidigen.",
      "niveau": 1,
      "z": 3,
-     "loesung": "Zum Beispiel: Sie stoppt das Weiterschicken, ohne jemanden zu beleidigen.",
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Schreibe Tom eine Nachricht. Sie sagt klar Stopp und stellt ihn nicht bloß.",
+     "loesung": "Zum Beispiel: Tom, bitte lösch das Foto. Ali hat nicht Ja gesagt. Ich finde es nicht okay, es weiterzuschicken.",
      "niveau": 3,
      "z": 4,
-     "loesung": "Zum Beispiel: Tom, bitte lösch das Foto. Ali hat nicht Ja gesagt. Ich finde es nicht okay, es weiterzuschicken.",
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
      "typ": "umbruch"
     },
     {
-     "typ": "aufgabe",
      "anw": "Mein Notfallweg: Was tue ich, wenn ein Bild von mir ohne mein Ja im Chat landet?",
+     "loesung": "",
      "niveau": 0,
      "z": 0,
-     "loesung": "",
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Schritt",
@@ -803,21 +803,23 @@
      "breiten": "gleich",
      "linien": "alle",
      "farbe": "grau",
+     "typ": "tabelle",
      "kopfSp": true
     },
     {
-     "typ": "aufgabe",
      "anw": "Warum liegt die Schuld nicht bei dem Kind auf dem Foto?",
+     "loesung": "Weil das Kind nicht zugestimmt hat. Verantwortlich ist, wer das Foto ohne Ja schickt oder weiterleitet.",
      "niveau": 2,
      "z": 4,
-     "loesung": "Weil das Kind nicht zugestimmt hat. Verantwortlich ist, wer das Foto ohne Ja schickt oder weiterleitet.",
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "text",
      "text": "Kostenlose Beratung: Nummer gegen Kummer 116 111.",
      "align": "mitte",
-     "gr": "normal"
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
     }
    ]
   }

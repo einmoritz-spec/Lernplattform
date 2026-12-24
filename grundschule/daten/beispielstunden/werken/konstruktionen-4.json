@@ -547,17 +547,20 @@
    },
    "bs": [
     {
-     "typ": "kasten",
      "titel": "Auftrag",
      "text": "Überspannt **30 cm**. Die Brücke trägt **1 kg** und gibt höchstens **5 mm** nach. Budget: **90 Taler**.",
-     "stil": "info"
+     "stil": "info",
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "text",
-     "text": "**Unser Plan:** Skizziert die Brücke von der Seite."
+     "text": "**Unser Plan:** Skizziert die Brücke von der Seite.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        ""
@@ -566,14 +569,21 @@
      "zl": 1,
      "sp": 1,
      "kopf": false,
-     "zh": 60
+     "zh": 60,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "text",
-     "text": "**Rechnung:** Zuerst die Grundform, dann eure Brücke."
+     "text": "**Rechnung:** Zuerst die Grundform, dann eure Brücke.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Teil (Preis)",
@@ -609,19 +619,25 @@
      "zl": 5,
      "sp": 4,
      "kopf": true,
-     "kopfSp": true,
      "zh": 11,
-     "breiten": "inhalt"
+     "align": "links",
+     "breiten": "inhalt",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": true
     },
     {
      "typ": "umbruch"
     },
     {
-     "typ": "text",
-     "text": "**Testprotokoll**"
+     "text": "**Testprotokoll**",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Messung",
@@ -657,27 +673,37 @@
      "zl": 6,
      "sp": 3,
      "kopf": true,
-     "kopfSp": true,
-     "zh": 11
+     "zh": 11,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": true
     },
     {
-     "typ": "aufgabe",
      "anw": "Beispiel: Ohne Last 150 mm, mit Last 136 mm. Wie groß ist die Durchbiegung? Trägt die Brücke den Auftrag?",
      "loesung": "150 mm minus 136 mm = 14 mm. Das sind mehr als 5 mm, die Brücke muss verstärkt werden.",
-     "z": 2
+     "niveau": 0,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Unser Urteil: Am besten ist die Brücke der Gruppe …, weil …",
      "loesung": "Zum Beispiel: … weil sie höchstens 5 mm nachgibt und dabei am wenigsten kostet.",
-     "z": 3
+     "niveau": 0,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Für Schnelle: Nehmt ein Teil weg und messt noch einmal. War es nötig? Wie viel habt ihr gespart?",
      "loesung": "Zum Beispiel: Ohne eine kurze Strebe und zwei Schrauben sparen wir 5 Taler. Bleibt es bei höchstens 5 mm, war das Teil nicht nötig.",
      "niveau": 3,
-     "z": 3
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   },
@@ -692,27 +718,38 @@
    },
    "bs": [
     {
-     "typ": "text",
-     "text": "Baut zuerst die Grundform. Die langen Streifen **überlappen** in der Mitte und bekommen **zwei** Schrauben."
+     "text": "Baut zuerst die Grundform. Die langen Streifen **überlappen** in der Mitte und bekommen **zwei** Schrauben.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "bild",
      "src": "data:image/svg+xml;charset=utf-8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 245' width='600' height='245' font-family='Arial,sans-serif'><rect x='80' y='30' width='22' height='160' fill='%23ffe2a8' stroke='%231e2633' stroke-width='2'/><rect x='289' y='30' width='22' height='160' fill='%23ffe2a8' stroke='%231e2633' stroke-width='2'/><rect x='498' y='30' width='22' height='160' fill='%23ffe2a8' stroke='%231e2633' stroke-width='2'/><rect x='40' y='40' width='290' height='22' fill='%23cfe0ff' stroke='%231e2633' stroke-width='2'/><rect x='270' y='40' width='290' height='22' fill='%23e8efff' fill-opacity='0.7' stroke='%231e2633' stroke-width='2'/><rect x='40' y='160' width='290' height='22' fill='%23cfe0ff' stroke='%231e2633' stroke-width='2'/><rect x='270' y='160' width='290' height='22' fill='%23e8efff' fill-opacity='0.7' stroke='%231e2633' stroke-width='2'/><circle cx='276' cy='51' r='7' fill='%231e2633'/><circle cx='324' cy='51' r='7' fill='%231e2633'/><circle cx='276' cy='171' r='7' fill='%231e2633'/><circle cx='324' cy='171' r='7' fill='%231e2633'/><circle cx='91' cy='51' r='7' fill='%231e2633'/><circle cx='91' cy='171' r='7' fill='%231e2633'/><circle cx='300' cy='51' r='7' fill='%231e2633'/><circle cx='300' cy='171' r='7' fill='%231e2633'/><circle cx='509' cy='51' r='7' fill='%231e2633'/><circle cx='509' cy='171' r='7' fill='%231e2633'/><text x='300' y='230' text-anchor='middle' font-size='22' fill='%231e2633'>Grundform von oben: 4 lange, 3 kurze Streifen, 10 Schrauben</text></svg>",
      "ratio": 0.41,
-     "breite": 85
+     "breite": 85,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "typ": "bild"
     },
     {
-     "typ": "text",
-     "text": "**Plant die Versteifung:** Zeichnet Streben und einen oberen Träger ein."
+     "text": "**Plant die Versteifung:** Zeichnet Streben und einen oberen Träger ein.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "bild",
      "src": "data:image/svg+xml;charset=utf-8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 230' width='600' height='230' font-family='Arial,sans-serif'><rect x='40' y='160' width='520' height='14' fill='%23cfe0ff' stroke='%231e2633' stroke-width='2'/><rect x='0' y='174' width='90' height='40' fill='%23d5d9e0'/><rect x='510' y='174' width='90' height='40' fill='%23d5d9e0'/><text x='300' y='24' text-anchor='middle' font-size='20' fill='%231e2633'>Seitenansicht: Wo kommen deine Streben hin?</text></svg>",
      "ratio": 0.38,
-     "breite": 85
+     "breite": 85,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "typ": "bild"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "zusätzlich",
@@ -730,7 +767,12 @@
      "zl": 2,
      "sp": 4,
      "kopf": true,
-     "zh": 14
+     "zh": 14,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     }
    ]
   }

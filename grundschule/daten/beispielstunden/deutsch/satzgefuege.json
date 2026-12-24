@@ -559,12 +559,12 @@
      "niveau": 2
     },
     {
-     "typ": "aufgabe",
      "anw": "Jona schreibt: Ich friere weil ich habe keine Jacke. Schreibe den Satz richtig auf und erkläre in einem Satz, was du geändert hast.",
      "loesung": "Ich friere, weil ich keine Jacke habe. Vor weil kommt ein Komma und habe rückt ans Ende.",
      "niveau": 2,
      "z": 3,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
      "anw": "Stelle den Nebensatz an den Anfang: Ich ziehe eine Jacke an, weil mir kalt ist. Schreibe den Satz auf. Wo steht jetzt das Verb ziehe?",

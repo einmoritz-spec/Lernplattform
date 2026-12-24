@@ -685,27 +685,29 @@
    },
    "bs": [
     {
-     "typ": "kasten",
      "titel": "Fassung 1",
      "text": "Nach kurzem Selbstlaut kommt immer ein doppelter Mitlaut.",
-     "stil": "rahmen"
+     "stil": "rahmen",
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "aufgabe",
      "anw": "Finde Gegenbeispiele: Der Selbstlaut klingt kurz, aber der Mitlaut steht nur einmal oder die Mitlaute sind verschieden.",
+     "loesung": "zum Beispiel: mit, was, Wolke, Herz, Nest, Tisch, Apfel",
+     "niveau": 0,
      "z": 4,
      "lin": "4",
-     "loesung": "zum Beispiel: mit, was, Wolke, Herz, Nest, Tisch, Apfel"
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Prüfe Fassung 2: Verdoppelt wird, wenn nach dem kurzen Selbstlaut nur ein Mitlaut kommt.",
+     "loesung": "",
+     "niveau": 0,
      "z": 0,
      "lin": "4",
-     "loesung": ""
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Wort",
@@ -752,28 +754,32 @@
      "sp": 3,
      "kopf": true,
      "zh": 11,
+     "align": "links",
      "breiten": "gleich",
-     "linien": "alle"
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
      "typ": "umbruch"
     },
     {
-     "typ": "aufgabe",
      "anw": "Unsere Fassung 3: Wann wird ein Mitlaut verdoppelt?",
+     "loesung": "Betonte Silbe, kurzer Selbstlaut, im Stamm nur ein Mitlaut. Statt kk ck, statt zz tz. sch, ch, pf nie doppelt. Merken: an, in, mit, man, bis, was.",
+     "niveau": 0,
      "z": 7,
      "lin": "4",
-     "loesung": "Betonte Silbe, kurzer Selbstlaut, im Stamm nur ein Mitlaut. Statt kk ck, statt zz tz. sch, ch, pf nie doppelt. Merken: an, in, mit, man, bis, was."
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Prüfe die Lückenwörter mit Fassung 3.",
+     "loesung": "",
+     "niveau": 0,
      "z": 0,
      "lin": "4",
-     "loesung": ""
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Lückenwort",
@@ -810,18 +816,21 @@
      "sp": 3,
      "kopf": true,
      "zh": 11,
+     "align": "links",
      "breiten": "gleich",
-     "linien": "alle"
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "aufgabe",
      "anw": "Prüfe drei eigene Wörter aus deinem Heft.",
+     "loesung": "",
+     "niveau": 0,
      "z": 0,
      "lin": "4",
-     "loesung": ""
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Mein eigenes Wort",
@@ -848,8 +857,11 @@
      "sp": 3,
      "kopf": true,
      "zh": 13,
+     "align": "links",
      "breiten": "gleich",
-     "linien": "alle"
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     }
    ]
   }

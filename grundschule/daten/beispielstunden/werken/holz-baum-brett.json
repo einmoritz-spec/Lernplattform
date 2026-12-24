@@ -730,11 +730,12 @@
      "typ": "zuordnen"
     },
     {
-     "typ": "aufgabe",
      "anw": "Eine Treppenstufe wird jeden Tag betreten. Nimmst du Buche oder Linde? Begründe mit eurer Probe.",
      "loesung": "Buche, weil der Nagel in Buche am wenigsten tief eindrang. Sie ist härter und bekommt nicht so leicht Dellen.",
      "niveau": 2,
-     "z": 2
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
      "anw": "Du baust einen Stiel für eine Hacke. Welches Holz nimmst du? Begründe.",
@@ -745,11 +746,12 @@
      "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Für Schnelle: Such im Klassenraum ein Ding aus Holz. Soll sein Holz hart sein? Begründe.",
      "loesung": "Eigene Lösung, zum Beispiel: Tischplatte, ja, weil man darauf schreibt und Dinge abstellt.",
      "niveau": 3,
-     "z": 2
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
      "text": "So gut kann ich Hartholz und Weichholz unterscheiden:",

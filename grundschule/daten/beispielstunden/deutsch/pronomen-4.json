@@ -502,32 +502,40 @@
    },
    "bs": [
     {
-     "typ": "kasten",
      "titel": "So sieht ein Rätsel aus",
      "text": "Sie ist aus Metall. Sie passt in die Hand. Sie schneidet. (die Schere)",
-     "stil": "tipp"
+     "stil": "tipp",
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "aufgabe",
      "anw": "Schreibe drei Sätze. Jeder beginnt mit Er, Sie oder Es.",
+     "loesung": "",
+     "niveau": 0,
      "z": 3,
-     "lin": "2"
+     "lin": "2",
+     "typ": "aufgabe"
     },
     {
+     "art": "linie",
      "typ": "linie"
     },
     {
-     "typ": "text",
      "text": "Falte hier. Klappe den unteren Teil nach hinten.",
-     "gr": "klein"
+     "align": "links",
+     "gr": "klein",
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "aufgabe",
      "anw": "Male hier dein Ding.",
-     "z": 0
+     "loesung": "",
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        ""
@@ -536,13 +544,20 @@
      "zl": 1,
      "sp": 1,
      "kopf": false,
-     "zh": 40
+     "zh": 40,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "aufgabe",
      "anw": "Schreibe die Lösung: der, die oder das und den Namen.",
+     "loesung": "",
+     "niveau": 0,
      "z": 1,
-     "lin": "2"
+     "lin": "2",
+     "typ": "aufgabe"
     }
    ]
   }

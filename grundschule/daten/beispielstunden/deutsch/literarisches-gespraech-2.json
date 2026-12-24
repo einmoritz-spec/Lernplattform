@@ -544,10 +544,11 @@
    },
    "bs": [
     {
-     "typ": "text",
      "text": "von Hugo Ball\n\njolifanto bambla ô falli bambla\ngrossiga m’pfa habla horem\négiga goramen\nhigo bloiko russula huju\nhollaka hollala\nanlogo bung\nblago bung\nblago bung\nbosso fataka\nü üü ü\nschampa wulla wussa ólobo\nhej tatta gôrem\neschige zunbada\nwulubu ssubudu uluwu ssubudu\ntumba ba-umf\nkusagauma\nba-umf",
      "align": "mitte",
-     "gr": "riesig"
+     "gr": "riesig",
+     "zeilenNr": false,
+     "typ": "text"
     }
    ]
   }

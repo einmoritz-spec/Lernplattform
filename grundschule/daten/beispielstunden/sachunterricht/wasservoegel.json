@@ -607,7 +607,29 @@
       0.8245703403367199,
       0.7247780658004115,
       0.23809988408697624
-     ]
+     ],
+     "abl": {
+      "voegel/stockente-a": [
+       "voegel/graureiher",
+       "voegel/reiherente",
+       "voegel/zwergtaucher"
+      ],
+      "voegel/reiherente": [
+       "voegel/rohrammer-a",
+       "voegel/hoeckerschwan",
+       "voegel/blaesshuhn"
+      ],
+      "voegel/haubentaucher": [
+       "voegel/graureiher",
+       "voegel/fischadler",
+       "voegel/blaesshuhn"
+      ]
+     },
+     "pos": {
+      "voegel/stockente-a": 0.979145065125731,
+      "voegel/reiherente": 0.5766911065093075,
+      "voegel/haubentaucher": 0.9336926067325352
+     }
     },
     {
      "titel": "Lies und schreibe die Namen in die Tabelle",

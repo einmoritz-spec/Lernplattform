@@ -658,7 +658,6 @@
    },
    "bs": [
     {
-     "typ": "bildergeschichte",
      "anw": "Welche sind Bienen? Schau dir die sechs Tiere an.",
      "modus": "schreiben",
      "anzahl": 6,
@@ -691,14 +690,23 @@
        "ratio": 0.72
       }
      ],
-     "wortspeicher": ""
+     "wortspeicher": "",
+     "typ": "bildergeschichte",
+     "reihe": [
+      2,
+      0,
+      5,
+      1,
+      4,
+      3
+     ]
     },
     {
-     "typ": "text",
      "text": "Trage am Ende zu jeder Bildnummer den Namen und **ja** oder **nein** ein.",
      "align": "links",
      "gr": "normal",
-     "zeilenNr": false
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
      "zellen": [

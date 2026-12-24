@@ -474,33 +474,39 @@
    },
    "bs": [
     {
-     "typ": "text",
-     "text": "Lege das **Haus** mit allen 7 Teilen aus."
+     "text": "Lege das **Haus** mit allen 7 Teilen aus.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "bild",
      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 720 596' width='720' height='596'%3E%3Cpolygon points='360,15 77,298 360,298' fill='%23e6e6e6' stroke='%23555' stroke-width='3'/%3E%3Cpolygon points='643,298 360,15 360,298' fill='%23e6e6e6' stroke='%23555' stroke-width='3'/%3E%3Cpolygon points='360,439 219,581 501,581' fill='%23e6e6e6' stroke='%23555' stroke-width='3'/%3E%3Cpolygon points='219,581 360,439 219,439' fill='%23e6e6e6' stroke='%23555' stroke-width='3'/%3E%3Cpolygon points='501,581 360,439 360,298 501,439' fill='%23e6e6e6' stroke='%23555' stroke-width='3'/%3E%3Cpolygon points='360,298 501,439 501,298' fill='%23e6e6e6' stroke='%23555' stroke-width='3'/%3E%3Cpolygon points='219,439 360,439 360,298 219,298' fill='%23e6e6e6' stroke='%23555' stroke-width='3'/%3E%3Cpath d='M360,15L77,298M77,298L219,298M596,251L643,298M549,204L596,251M549,204L407,62M360,15L407,62M501,298L643,298M219,581L501,581M219,581L219,298M501,581L501,298' stroke='%23111' stroke-width='6' stroke-linecap='round'/%3E%3C/svg%3E",
      "ratio": 0.8273,
      "breite": 100,
      "align": "mitte",
      "rahmen": false,
-     "unter": ""
+     "unter": "",
+     "typ": "bild"
     },
     {
      "typ": "umbruch"
     },
     {
-     "typ": "text",
-     "text": "Lege den **Schwan** mit allen 7 Teilen aus."
+     "text": "Lege den **Schwan** mit allen 7 Teilen aus.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "bild",
      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 720 730' width='720' height='730'%3E%3Cpolygon points='210,115 310,215 410,115 310,15' fill='%23e6e6e6' stroke='%23555' stroke-width='3'/%3E%3Cpolygon points='110,215 310,215 210,115' fill='%23e6e6e6' stroke='%23555' stroke-width='3'/%3E%3Cpolygon points='110,215 110,415 310,215' fill='%23e6e6e6' stroke='%23555' stroke-width='3'/%3E%3Cpolygon points='210,715 610,715 410,515' fill='%23e6e6e6' stroke='%23555' stroke-width='3'/%3E%3Cpolygon points='110,615 110,415 210,315 210,515' fill='%23e6e6e6' stroke='%23555' stroke-width='3'/%3E%3Cpolygon points='210,315 210,715 410,515' fill='%23e6e6e6' stroke='%23555' stroke-width='3'/%3E%3Cpolygon points='210,715 210,515 110,615' fill='%23e6e6e6' stroke='%23555' stroke-width='3'/%3E%3Cpath d='M410,115L210,315M410,115L310,15M310,15L110,215M110,215L110,615M210,715L610,715M610,715L210,315M110,615L210,715' stroke='%23111' stroke-width='6' stroke-linecap='round'/%3E%3C/svg%3E",
      "ratio": 1.0139,
      "breite": 100,
      "align": "mitte",
      "rahmen": false,
-     "unter": ""
+     "unter": "",
+     "typ": "bild"
     }
    ]
   },
@@ -515,33 +521,39 @@
    },
    "bs": [
     {
-     "typ": "text",
-     "text": "Lege das **Haus** mit allen 7 Teilen aus."
+     "text": "Lege das **Haus** mit allen 7 Teilen aus.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "bild",
      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 720 596' width='720' height='596'%3E%3Cpolygon points='360,15 77,298 360,298' fill='%23e6e6e6' stroke='%23e6e6e6' stroke-width='2'/%3E%3Cpolygon points='643,298 360,15 360,298' fill='%23e6e6e6' stroke='%23e6e6e6' stroke-width='2'/%3E%3Cpolygon points='360,439 219,581 501,581' fill='%23e6e6e6' stroke='%23e6e6e6' stroke-width='2'/%3E%3Cpolygon points='219,581 360,439 219,439' fill='%23e6e6e6' stroke='%23e6e6e6' stroke-width='2'/%3E%3Cpolygon points='501,581 360,439 360,298 501,439' fill='%23e6e6e6' stroke='%23e6e6e6' stroke-width='2'/%3E%3Cpolygon points='360,298 501,439 501,298' fill='%23e6e6e6' stroke='%23e6e6e6' stroke-width='2'/%3E%3Cpolygon points='219,439 360,439 360,298 219,298' fill='%23e6e6e6' stroke='%23e6e6e6' stroke-width='2'/%3E%3Cpath d='M360,15L77,298M77,298L219,298M596,251L643,298M549,204L596,251M549,204L407,62M360,15L407,62M501,298L643,298M219,581L501,581M219,581L219,298M501,581L501,298' stroke='%23111' stroke-width='6' stroke-linecap='round'/%3E%3C/svg%3E",
      "ratio": 0.8273,
      "breite": 100,
      "align": "mitte",
      "rahmen": false,
-     "unter": ""
+     "unter": "",
+     "typ": "bild"
     },
     {
      "typ": "umbruch"
     },
     {
-     "typ": "text",
-     "text": "Lege den **Schwan** mit allen 7 Teilen aus."
+     "text": "Lege den **Schwan** mit allen 7 Teilen aus.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "bild",
      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 720 730' width='720' height='730'%3E%3Cpolygon points='210,115 310,215 410,115 310,15' fill='%23e6e6e6' stroke='%23e6e6e6' stroke-width='2'/%3E%3Cpolygon points='110,215 310,215 210,115' fill='%23e6e6e6' stroke='%23e6e6e6' stroke-width='2'/%3E%3Cpolygon points='110,215 110,415 310,215' fill='%23e6e6e6' stroke='%23e6e6e6' stroke-width='2'/%3E%3Cpolygon points='210,715 610,715 410,515' fill='%23e6e6e6' stroke='%23e6e6e6' stroke-width='2'/%3E%3Cpolygon points='110,615 110,415 210,315 210,515' fill='%23e6e6e6' stroke='%23e6e6e6' stroke-width='2'/%3E%3Cpolygon points='210,315 210,715 410,515' fill='%23e6e6e6' stroke='%23e6e6e6' stroke-width='2'/%3E%3Cpolygon points='210,715 210,515 110,615' fill='%23e6e6e6' stroke='%23e6e6e6' stroke-width='2'/%3E%3Cpath d='M410,115L210,315M410,115L310,15M310,15L110,215M110,215L110,615M210,715L610,715M610,715L210,315M110,615L210,715' stroke='%23111' stroke-width='6' stroke-linecap='round'/%3E%3C/svg%3E",
      "ratio": 1.0139,
      "breite": 100,
      "align": "mitte",
      "rahmen": false,
-     "unter": ""
+     "unter": "",
+     "typ": "bild"
     }
    ]
   },
@@ -556,17 +568,20 @@
    },
    "bs": [
     {
-     "typ": "text",
-     "text": "Auf Karton drucken, an den Linien zerschneiden."
+     "text": "Auf Karton drucken, an den Linien zerschneiden.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "bild",
      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 720 830' width='720' height='830'%3E%3Cpolygon points='560,5 160,5 360,205' fill='%23e6e6e6' stroke='%23555' stroke-width='3'/%3E%3Cpolygon points='160,5 160,405 360,205' fill='%23e6e6e6' stroke='%23555' stroke-width='3'/%3E%3Cpolygon points='160,405 360,405 260,305' fill='%23e6e6e6' stroke='%23555' stroke-width='3'/%3E%3Cpolygon points='260,305 360,405 460,305 360,205' fill='%23e6e6e6' stroke='%23555' stroke-width='3'/%3E%3Cpolygon points='460,305 460,105 360,205' fill='%23e6e6e6' stroke='%23555' stroke-width='3'/%3E%3Cpolygon points='560,405 560,205 360,405' fill='%23e6e6e6' stroke='%23555' stroke-width='3'/%3E%3Cpolygon points='460,305 460,105 560,5 560,205' fill='%23e6e6e6' stroke='%23555' stroke-width='3'/%3E%3Cpath d='M560,5L160,5M160,5L160,405M160,405L560,405M560,405L560,5' stroke='%23111' stroke-width='6' stroke-linecap='round'/%3E%3Cpolygon points='560,425 160,425 360,625' fill='%23e6e6e6' stroke='%23555' stroke-width='3'/%3E%3Cpolygon points='160,425 160,825 360,625' fill='%23e6e6e6' stroke='%23555' stroke-width='3'/%3E%3Cpolygon points='160,825 360,825 260,725' fill='%23e6e6e6' stroke='%23555' stroke-width='3'/%3E%3Cpolygon points='260,725 360,825 460,725 360,625' fill='%23e6e6e6' stroke='%23555' stroke-width='3'/%3E%3Cpolygon points='460,725 460,525 360,625' fill='%23e6e6e6' stroke='%23555' stroke-width='3'/%3E%3Cpolygon points='560,825 560,625 360,825' fill='%23e6e6e6' stroke='%23555' stroke-width='3'/%3E%3Cpolygon points='460,725 460,525 560,425 560,625' fill='%23e6e6e6' stroke='%23555' stroke-width='3'/%3E%3Cpath d='M560,425L160,425M160,425L160,825M160,825L560,825M560,825L560,425' stroke='%23111' stroke-width='6' stroke-linecap='round'/%3E%3C/svg%3E",
      "ratio": 1.1528,
      "breite": 100,
      "align": "mitte",
      "rahmen": false,
-     "unter": ""
+     "unter": "",
+     "typ": "bild"
     }
    ]
   }

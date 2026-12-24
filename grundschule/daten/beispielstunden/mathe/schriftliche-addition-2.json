@@ -626,8 +626,6 @@
    },
    "bs": [
     {
-     "typ": "tabelle",
-     "anw": "Legt hier eure Karten. Jede Karte nur einmal.",
      "zellen": [
       [
        "",
@@ -663,16 +661,16 @@
      "zl": 5,
      "sp": 4,
      "kopf": true,
-     "kopfSp": true,
      "zh": 25,
      "align": "mitte",
      "breiten": "gleich",
      "linien": "alle",
-     "farbe": "grau"
+     "farbe": "grau",
+     "typ": "tabelle",
+     "anw": "Legt hier eure Karten. Jede Karte nur einmal.",
+     "kopfSp": true
     },
     {
-     "typ": "tabelle",
-     "anw": "Schreibt jeden Versuch auf.",
      "zellen": [
       [
        "Unsere Rechnung",
@@ -706,12 +704,14 @@
      "zl": 7,
      "sp": 2,
      "kopf": true,
-     "kopfSp": false,
      "zh": 11,
      "align": "mitte",
      "breiten": "gleich",
      "linien": "alle",
-     "farbe": "grau"
+     "farbe": "grau",
+     "typ": "tabelle",
+     "anw": "Schreibt jeden Versuch auf.",
+     "kopfSp": false
     }
    ]
   },
@@ -733,16 +733,14 @@
    },
    "bs": [
     {
-     "typ": "aufgabe",
      "anw": "Unser Treffer:",
      "loesung": "zum Beispiel 321 + 679 = 1000",
      "niveau": 0,
      "z": 1,
-     "lin": "4"
+     "lin": "4",
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
-     "anw": "Schreibt drei Verwandte auf.",
      "zellen": [
       [
        "Verwandte 1",
@@ -838,20 +836,22 @@
      "zl": 15,
      "sp": 4,
      "kopf": false,
-     "kopfSp": true,
      "zh": 10,
      "align": "mitte",
      "breiten": "gleich",
      "linien": "alle",
-     "farbe": "grau"
+     "farbe": "grau",
+     "typ": "tabelle",
+     "anw": "Schreibt drei Verwandte auf.",
+     "kopfSp": true
     },
     {
-     "typ": "aufgabe",
      "anw": "Am Treffer ergeben die Einer … , die Zehner … und die Hunderter … .",
      "loesung": "10, 9 und 9",
      "niveau": 0,
      "z": 1,
-     "lin": "4"
+     "lin": "4",
+     "typ": "aufgabe"
     }
    ]
   }

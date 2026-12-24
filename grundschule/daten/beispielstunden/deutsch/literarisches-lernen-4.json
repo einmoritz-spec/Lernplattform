@@ -500,29 +500,32 @@
    },
    "bs": [
     {
-     "typ": "lesetext",
      "anw": "Lies die Geschichte. Die Zahlen am Rand helfen dir beim Belegen.",
      "text": "eigen",
-     "titel": "Idas Abschied",
-     "eigenText": "Morgen zieht Ida weg. Am Nachmittag treffen sich Ida und Lena zum letzten Mal an der Mauer.\n\nLena hält die Hände hinter dem Rücken. „Ich hab was für dich“, sagt sie. Es ist ein Armband aus blauem und gelbem Garn. Sie hat drei Abende daran geknüpft.\n\nIda schaut nur kurz hin. „Das ist was für Babys“, sagt sie.\n\nLena wird rot. Ida kickt einen Stein gegen die Mauer. Noch einen. Dann nimmt sie das Armband, stopft es in die Jackentasche und geht. Sie dreht sich nicht um.\n\nLena bleibt stehen, bis Ida um die Ecke ist.\n\nAm nächsten Morgen sitzt Ida im Auto. Das Haus wird kleiner. Mama fragt: „Alles gut?“\n\n„Ist mir doch egal“, sagt Ida und schaut aus dem Fenster. In ihrer Faust hält sie das Armband so fest, dass die Fingernägel in die Haut drücken.",
-     "eigenFragen": "★ Welcher Satz zeigt, dass Ida das Armband nicht egal ist? Schreibe ihn auf. = In ihrer Faust hält sie das Armband so fest, dass die Fingernägel in die Haut drücken.",
-     "nummern": true,
      "niveaus": [
       "1"
      ],
+     "nummern": true,
+     "zeigeNiveau": true,
      "zeilen": 4,
+     "titel": "Idas Abschied",
+     "eigenText": "Morgen zieht Ida weg. Am Nachmittag treffen sich Ida und Lena zum letzten Mal an der Mauer.\n\nLena hält die Hände hinter dem Rücken. „Ich hab was für dich“, sagt sie. Es ist ein Armband aus blauem und gelbem Garn. Sie hat drei Abende daran geknüpft.\n\nIda schaut nur kurz hin. „Das ist was für Babys“, sagt sie.\n\nLena wird rot. Ida kickt einen Stein gegen die Mauer. Noch einen. Dann nimmt sie das Armband, stopft es in die Jackentasche und geht. Sie dreht sich nicht um.\n\nLena bleibt stehen, bis Ida um die Ecke ist.\n\nAm nächsten Morgen sitzt Ida im Auto. Das Haus wird kleiner. Mama fragt: „Alles gut?“\n\n„Ist mir doch egal“, sagt Ida und schaut aus dem Fenster. In ihrer Faust hält sie das Armband so fest, dass die Fingernägel in die Haut drücken.",
+     "eigenFragen": "★ Welcher Satz zeigt, dass Ida das Armband nicht egal ist? Schreibe ihn auf. = In ihrer Faust hält sie das Armband so fest, dass die Fingernägel in die Haut drücken.",
+     "typ": "lesetext",
      "lin": "3"
     },
     {
      "typ": "umbruch"
     },
     {
-     "typ": "aufgabe",
      "anw": "Schreibe die Zeile auf und was Ida dabei denkt oder fühlt.",
-     "z": 0
+     "loesung": "",
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Ida sagt oder tut",
@@ -549,22 +552,28 @@
      "sp": 3,
      "kopf": true,
      "zh": 26,
+     "align": "links",
      "breiten": "inhalt",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
      "senk": "mitte"
     },
     {
-     "typ": "aufgabe",
      "anw": "Was denkt Lena, als Ida geht? Schreibe einen Satz in der Ich-Form.",
-     "z": 4,
+     "loesung": "Zum Beispiel: Ich glaube, ich bin ihr ganz egal.",
      "niveau": 2,
-     "loesung": "Zum Beispiel: Ich glaube, ich bin ihr ganz egal."
+     "z": 4,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Stell dir vor, Lena sieht im Auto Idas Faust. Was denkt sie jetzt? Was ist anders als vorher?",
-     "z": 5,
+     "loesung": "Zum Beispiel: Vorher dachte ich, ich bin ihr egal. Jetzt weiß ich, dass sie traurig ist.",
      "niveau": 3,
-     "loesung": "Zum Beispiel: Vorher dachte ich, ich bin ihr egal. Jetzt weiß ich, dass sie traurig ist."
+     "z": 5,
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   }

@@ -183,7 +183,7 @@
 .pl-rumpf.nav-zu{grid-template-columns:minmax(0,1fr)}
 .pl-rumpf.nav-zu .pl-nav{display:none}
 .pl-nav{position:sticky;top:calc(var(--kopf-h,100px) + 12px);display:flex;flex-direction:column;gap:1px;margin-left:-10px}
-.pl-nav a{display:flex;align-items:center;gap:9px;padding:7px 10px;border-radius:10px;font-weight:700;font-size:14px;color:#3b4250;text-decoration:none}
+.pl-nav a{display:flex;align-items:center;gap:9px;padding:7px 10px;border-radius:10px;font-weight:700;font-size:14px;color:color-mix(in srgb,var(--tinte) 82%,transparent);text-decoration:none}
 .pl-nav a:hover{background:color-mix(in srgb,var(--flaeche) 70%,transparent)}
 .pl-nav a.an{background:var(--karte);box-shadow:var(--schatten);color:var(--akzent)}
 .pl-nav a:first-of-type{padding-right:34px}

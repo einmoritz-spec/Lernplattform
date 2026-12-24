@@ -596,13 +596,14 @@
    },
    "bs": [
     {
-     "typ": "aufgabe",
      "anw": "Schau auf eure Fäden. Kreuze beim nächsten Ort und beim fernsten Ort an.",
      "loesung": "Je nach Schulort. Vergleiche mit den Fäden eurer Gruppe.",
-     "z": 0
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Ort",
@@ -643,22 +644,28 @@
      "zl": 7,
      "sp": 3,
      "kopf": true,
-     "zh": 8
+     "zh": 8,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "aufgabe",
      "anw": "Vergleiche zwei Orte. Schreibe: … ist näher an unserer Schule als … .",
      "loesung": "Ein richtiger Satz passt zu den Fäden der Gruppe.",
+     "niveau": 0,
      "z": 2,
-     "lin": "2"
+     "lin": "2",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Ordne alle sechs Orte. Beginne mit dem nächsten.",
      "loesung": "Die Reihenfolge entspricht den Fadenlängen.",
+     "niveau": 3,
      "z": 3,
      "lin": "2",
-     "niveau": 3
+     "typ": "aufgabe"
     }
    ]
   }

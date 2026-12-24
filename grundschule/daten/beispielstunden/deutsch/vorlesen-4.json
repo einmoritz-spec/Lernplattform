@@ -461,22 +461,24 @@
    },
    "bs": [
     {
-     "typ": "silben",
      "anw": "Lies viermal mit deinem Partnerkind.",
      "text": "Im Wald wohnt ein Eichhörnchen. (5)\nEs hat ein rotes Fell (10)\nund einen langen Schwanz. (14)\nDer Schwanz hilft beim Balancieren. (19)\nMit den Krallen hält es sich (25)\ngut an der Rinde fest. (30)\nIm Herbst sammelt es Nüsse (35)\nund vergräbt sie im Boden. (40)\nManche findet es nicht wieder. (45)\nDaraus kann ein Baum wachsen. (50)\nIm Winter schläft es viel (55)\nin seinem runden Nest. (59)\nDas Nest heißt Kobel. (63)\nEr sitzt hoch oben im Baum. (69)\nDort ist es warm und trocken. (75)\nAm Morgen klettert es hinaus. (80)\nEs schaut nach links und rechts. (86)\nDann springt es zum Ast (91)\nund sucht sich sein Futter. (96)\nGern frisst es auch Beeren. (101)",
      "art": "farbig",
-     "gr": "normal"
+     "gr": "normal",
+     "typ": "silben"
     },
     {
      "typ": "umbruch"
     },
     {
-     "typ": "aufgabe",
      "anw": "Meine Lesekurve: Kreuze an, wie viele Wörter du in 1 Minute richtig gelesen hast. Verbinde die Kreuze.",
-     "z": 0
+     "loesung": "",
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Wörter",
@@ -595,13 +597,19 @@
      "sp": 6,
      "kopf": true,
      "zh": 5,
-     "align": "mitte"
+     "align": "mitte",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "aufgabe",
      "anw": "Mein Übungsziel für die nächsten Wochen:",
+     "loesung": "",
+     "niveau": 0,
      "z": 2,
-     "lin": "4"
+     "lin": "4",
+     "typ": "aufgabe"
     }
    ]
   },
@@ -616,25 +624,32 @@
    },
    "bs": [
     {
-     "typ": "aufgabe",
      "anw": "Lies viermal mit deinem Partnerkind. Setze danach bei drei Wörtern einen Betonungsstrich darunter.",
-     "z": 0
+     "loesung": "",
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "text",
      "text": "Das Eichhörnchen ist ein geschickter Kletterkünstler. (6)\nMit seinen scharfen Krallen findet es (12)\nauch an glatten Baumstämmen Halt. (17)\nSein buschiger Schwanz ist ein Steuerruder: (23)\nBeim Springen von Ast zu Ast (29)\nhilft er, das Gleichgewicht zu halten. (35)\nIm Spätsommer und Herbst beginnt (40)\ndie eifrige Vorratssammlung. (43)\nHaselnüsse, Eicheln und Bucheckern (47)\nwerden einzeln im Waldboden versteckt. (52)\nSpäter sucht das Tier seine Verstecke wieder, (59)\ndoch nicht jedes findet es. (64)\nSo pflanzt es ganz nebenbei (69)\nneue Sträucher und junge Bäume. (74)\nIm Winter hält es keinen Winterschlaf, (80)\nsondern eine Winterruhe. (83)\nDabei wacht es immer wieder auf, (89)\num Nahrung zu holen. (93)\nSeine kugelförmigen Nester nennt man Kobel. (99)\nSie sind mit Moos und Blättern (105)\ngemütlich ausgepolstert. (107)\nAn kalten Wintertagen rollt sich (112)\ndas Eichhörnchen darin zusammen (116)\nund benutzt den buschigen Schwanz (121)\nwie eine wärmende Bettdecke. (125)\nManchmal besitzt ein Tier (129)\nmehrere Kobel gleichzeitig, (132)\ndamit es bei Gefahr (136)\nschnell umziehen kann. (139)\nAuf dem Speisezettel stehen außerdem (144)\nKnospen, Pilze, Früchte und Samen. (149)\nFichtenzapfen werden geschickt zerlegt, (153)\nbis nur noch die Spindel übrig bleibt. (160)\nWer solche abgenagten Zapfen findet, (165)\nweiß, dass hier gefrühstückt wurde. (170)",
-     "gr": "normal"
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
      "typ": "umbruch"
     },
     {
-     "typ": "aufgabe",
      "anw": "Meine Lesekurve: Kreuze an, wie viele Wörter du in 1 Minute richtig gelesen hast. Verbinde die Kreuze.",
-     "z": 0
+     "loesung": "",
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Wörter",
@@ -753,13 +768,19 @@
      "sp": 6,
      "kopf": true,
      "zh": 5,
-     "align": "mitte"
+     "align": "mitte",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "aufgabe",
      "anw": "Mein Übungsziel für die nächsten Wochen:",
+     "loesung": "",
+     "niveau": 0,
      "z": 2,
-     "lin": "4"
+     "lin": "4",
+     "typ": "aufgabe"
     }
    ]
   }

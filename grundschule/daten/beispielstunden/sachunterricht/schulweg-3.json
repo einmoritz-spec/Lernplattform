@@ -546,17 +546,15 @@
    },
    "bs": [
     {
-     "typ": "bild",
      "src": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 360' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><g stroke-width='2'><path d='M5 118C20 140 35 150 70 150H395M5 160C20 182 35 192 70 192H395'/><text x='282' y='176' font-family='sans-serif' font-size='13' font-weight='normal' text-anchor='middle' fill='black' stroke='none'>Lindenstraße</text><rect x='14' y='255' width='68' height='34'/><text x='48' y='277' font-family='sans-serif' font-size='12' font-weight='normal' text-anchor='middle' fill='black' stroke='none'>Mias Haus</text><rect x='315' y='28' width='70' height='40'/><text x='350' y='53' font-family='sans-serif' font-size='14' font-weight='bold' text-anchor='middle' fill='black' stroke='none'>Schule</text><path d='M40 255V85H315' stroke-dasharray='9 5'/><path d='M65 255V235H190V100H315 ' stroke-width='3'/><path d='M82 275H330V68' stroke-dasharray='2 5' stroke-width='4'/><path d='M172 150v42M180 150v42M188 150v42M196 150v42M204 150v42'/><rect x='320' y='140' width='8' height='22' fill='black'/><rect x='332' y='140' width='8' height='0'/><rect x='10' y='180' width='26' height='13' transform='rotate(28 23 186)'/><rect x='46' y='195' width='28' height='14'/><rect x='80' y='195' width='28' height='14'/><rect x='138' y='194' width='34' height='18' fill='gray'/><path d='M330 235h40M355 228l15 7-15 7'/><text x='50' y='75' font-family='sans-serif' font-size='12' font-weight='bold' text-anchor='middle' fill='black' stroke='none'>Weg A</text><text x='235' y='115' font-family='sans-serif' font-size='12' font-weight='bold' text-anchor='middle' fill='black' stroke='none'>Weg B</text><text x='365' y='108' font-family='sans-serif' font-size='12' font-weight='bold' text-anchor='middle' fill='black' stroke='none'>Weg C</text><circle cx='19' cy='160' r='11' fill='white' stroke-width='2'/><text x='19' y='164' font-family='sans-serif' font-size='13' font-weight='bold' text-anchor='middle' fill='black' stroke='none'>1</text><circle cx='95' cy='224' r='11' fill='white' stroke-width='2'/><text x='95' y='228' font-family='sans-serif' font-size='13' font-weight='bold' text-anchor='middle' fill='black' stroke='none'>2</text><circle cx='218' cy='171' r='11' fill='white' stroke-width='2'/><text x='218' y='175' font-family='sans-serif' font-size='13' font-weight='bold' text-anchor='middle' fill='black' stroke='none'>3</text><circle cx='155' cy='224' r='11' fill='white' stroke-width='2'/><text x='155' y='228' font-family='sans-serif' font-size='13' font-weight='bold' text-anchor='middle' fill='black' stroke='none'>4</text><circle cx='308' cy='128' r='11' fill='white' stroke-width='2'/><text x='308' y='132' font-family='sans-serif' font-size='13' font-weight='bold' text-anchor='middle' fill='black' stroke='none'>5</text><circle cx='355' cy='214' r='11' fill='white' stroke-width='2'/><text x='355' y='218' font-family='sans-serif' font-size='13' font-weight='bold' text-anchor='middle' fill='black' stroke='none'>6</text><path d='M5 305H395'/><text x='8' y='322' font-family='sans-serif' font-size='12' font-weight='normal' text-anchor='start' fill='black' stroke='none'>gestrichelt: Weg A, 300 m</text><text x='8' y='338' font-family='sans-serif' font-size='12' font-weight='normal' text-anchor='start' fill='black' stroke='none'>durchgezogen: Weg B, 420 m</text><text x='8' y='354' font-family='sans-serif' font-size='12' font-weight='normal' text-anchor='start' fill='black' stroke='none'>gepunktet: Weg C, 500 m</text><text x='230' y='322' font-family='sans-serif' font-size='12' font-weight='normal' text-anchor='start' fill='black' stroke='none'>Die Zahlen: Dort schau nach</text><text x='230' y='338' font-family='sans-serif' font-size='12' font-weight='normal' text-anchor='start' fill='black' stroke='none'>auf den Beobachtungskarten.</text></g></svg>",
      "ratio": 0.9,
      "breite": 100,
      "align": "mitte",
      "rahmen": true,
-     "unter": ""
+     "unter": "",
+     "typ": "bild"
     },
     {
-     "typ": "tabelle",
-     "anw": "Zeichne an jede Zahl ein Zeichen. Fülle dann die Tabelle aus.",
      "zellen": [
       [
        "Weg",
@@ -590,42 +588,43 @@
      "align": "links",
      "breiten": "gleich",
      "linien": "alle",
-     "farbe": "grau"
+     "farbe": "grau",
+     "typ": "tabelle",
+     "anw": "Zeichne an jede Zahl ein Zeichen. Fülle dann die Tabelle aus."
     },
     {
-     "typ": "aufgabe",
      "anw": "Schreibe unsere Prüffragen für jeden Weg auf.",
      "loesung": "Wo gehe ich über die Straße? Kann ich weit sehen? Steht etwas im Weg? Gibt es Ausfahrten?",
      "niveau": 1,
      "z": 4,
-     "lin": "4"
+     "lin": "4",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Der Fall: Die Ampel an Weg C ist heute aus. Welchen Weg soll Mia nehmen? Schreibe die Begründung für ihre Eltern.",
      "loesung": "Zum Beispiel Weg B: Der Zebrastreifen ist ein Übergang. Vor dem Lieferwagen bleibt Mia stehen, schaut vorbei und geht erst, wenn das Auto hält. Weg C ohne Ampel nur mit einem Erwachsenen.",
      "niveau": 3,
      "z": 6,
-     "lin": "4"
+     "lin": "4",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Unser Tipp für die neuen Kinder:",
      "loesung": "Zum Beispiel: Nimm den Weg mit der Ampel, auch wenn er länger ist.",
      "niveau": 1,
      "z": 3,
-     "lin": "4"
+     "lin": "4",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Erfinde ein Zeichen für eine Gefahrenstelle. Male es.",
      "loesung": "Zum Beispiel ein Auge mit einem Strich für schlechte Sicht.",
      "niveau": 0,
      "z": 0,
-     "lin": "0"
+     "lin": "0",
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        ""
@@ -638,7 +637,8 @@
      "align": "links",
      "breiten": "gleich",
      "linien": "alle",
-     "farbe": "grau"
+     "farbe": "grau",
+     "typ": "tabelle"
     }
    ]
   }

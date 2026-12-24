@@ -575,7 +575,6 @@
    },
    "bs": [
     {
-     "typ": "zuordnen",
      "anw": "Verbinde, was zusammengehört.",
      "text": "Gießen = mit Brause zwischen die Pflanzen\nJäten = nur ziehen, was du sicher kennst\nHacken = flach und weg vom Stängel\nBeste Gießzeit = früh am Morgen",
      "reihe": [
@@ -583,25 +582,29 @@
       0,
       3,
       1
-     ]
+     ],
+     "typ": "zuordnen"
     },
     {
-     "typ": "richtigfalsch",
      "anw": "Kreuze an: richtig oder falsch?",
-     "text": "Ich gieße von hoch oben. = f\nDie Blätter sollen trocken bleiben. = r\nIch ziehe jede kleine Pflanze raus. = f\nBeim Hacken schone ich die Wurzeln. = r\nGießen am Abend gefällt den Schnecken. = r"
+     "text": "Ich gieße von hoch oben. = f\nDie Blätter sollen trocken bleiben. = r\nIch ziehe jede kleine Pflanze raus. = f\nBeim Hacken schone ich die Wurzeln. = r\nGießen am Abend gefällt den Schnecken. = r",
+     "typ": "richtigfalsch"
     },
     {
-     "typ": "aufgabe",
      "anw": "Meine Regel für das Beet: Ich …, damit …",
      "loesung": "Ich gieße unten, damit die Blätter trocken bleiben.",
-     "z": 2
+     "niveau": 0,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Wie tief war die Erde nass? Schreibe eine Regel zur Menge.",
      "loesung": "Nur oben war die Erde nass. Ich gieße mehr, damit das Wasser zu den Wurzeln kommt.",
+     "niveau": 3,
      "z": 2,
-     "niveau": 3
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   }

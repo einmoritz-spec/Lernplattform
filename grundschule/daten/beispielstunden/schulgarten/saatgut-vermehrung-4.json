@@ -602,11 +602,13 @@
    },
    "bs": [
     {
-     "typ": "text",
-     "text": "**Ich schätze:** So viele Bohnen sind in unserer Pflanze: ........"
+     "text": "**Ich schätze:** So viele Bohnen sind in unserer Pflanze: ........",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Zehner",
@@ -626,54 +628,63 @@
      "align": "mitte",
      "breiten": "gleich",
      "linien": "alle",
-     "farbe": "gruen"
+     "farbe": "gruen",
+     "typ": "tabelle"
     },
     {
-     "typ": "aufgabe",
      "anw": "Aus 1 Bohne wurden … Bohnen.",
      "loesung": "Beispiel: Aus 1 Bohne wurden 47 Bohnen.",
-     "z": 2
+     "niveau": 0,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "auswahl",
      "anw": "Welche Bohne hebst du auf? Kreuze an.",
      "text": "Welche Bohne ist gut zum Aufheben?\n+ Sie ist heil und prall.\n- Sie hat ein Loch.\n- Sie ist noch weich.\nWo lagern wir sie?\n+ kühl und trocken\n- auf der Heizung\n- im nassen Glas",
-     "nebeneinander": true
+     "nebeneinander": true,
+     "typ": "auswahl"
     },
     {
-     "typ": "aufgabe",
      "anw": "Warum nimmst du keine Bohne in den Mund?",
      "loesung": "Rohe Bohnen sind giftig.",
-     "z": 2
+     "niveau": 0,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
      "typ": "umbruch"
     },
     {
-     "typ": "kreislauf",
      "anw": "Schreibe die Stationen der Bohne in die Kästchen.",
      "vorlage": "eigen",
-     "eigenSt": "Bohne säen, junge Pflanze, Blüte, Hülse, viele Bohnen",
      "modus": "beschriften",
      "wortspeicher": true,
      "mitte": true,
-     "titelText": "Leben der Bohne",
      "farbig": true,
-     "farbe": "salbei"
+     "farbe": "salbei",
+     "mix": [],
+     "lin": "2",
+     "typ": "kreislauf",
+     "eigenSt": "Bohne säen, junge Pflanze, Blüte, Hülse, viele Bohnen",
+     "titelText": "Leben der Bohne"
     },
     {
-     "typ": "aufgabe",
      "anw": "Male deine Bohne im Glas. Schreibe das Erntejahr dazu.",
      "loesung": "Glas mit Bohne und Etikett mit Sorte, Jahr und Anzahl",
+     "niveau": 0,
      "z": 9,
-     "lin": "0"
+     "lin": "0",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Wie viele Kinder können je 5 Bohnen säen?",
      "loesung": "Bei 47 Bohnen: 9 Kinder, 2 Bohnen bleiben übrig.",
+     "niveau": 3,
      "z": 1,
-     "niveau": 3
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   }

@@ -661,25 +661,29 @@
    },
    "bs": [
     {
-     "typ": "bild",
      "src": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1000 780' width='1000' height='780' font-family='sans-serif' fill='none' stroke='%23222' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M20 60V74' stroke-width='3'/%3E%3Ctext x='20' y='50' font-size='22' fill='%23222' stroke='none' text-anchor='middle'%3E0%3C/text%3E%3Cpath d='M60 60V74' stroke-width='3'/%3E%3Cpath d='M100 60V74' stroke-width='3'/%3E%3Ctext x='100' y='50' font-size='22' fill='%23222' stroke='none' text-anchor='middle'%3E2%3C/text%3E%3Cpath d='M140 60V74' stroke-width='3'/%3E%3Cpath d='M180 60V74' stroke-width='3'/%3E%3Ctext x='180' y='50' font-size='22' fill='%23222' stroke='none' text-anchor='middle'%3E4%3C/text%3E%3Cpath d='M220 60V74' stroke-width='3'/%3E%3Cpath d='M260 60V74' stroke-width='3'/%3E%3Ctext x='260' y='50' font-size='22' fill='%23222' stroke='none' text-anchor='middle'%3E6%3C/text%3E%3Cpath d='M300 60V74' stroke-width='3'/%3E%3Cpath d='M340 60V74' stroke-width='3'/%3E%3Ctext x='340' y='50' font-size='22' fill='%23222' stroke='none' text-anchor='middle'%3E8%3C/text%3E%3Cpath d='M380 60V74' stroke-width='3'/%3E%3Cpath d='M420 60V74' stroke-width='3'/%3E%3Ctext x='420' y='50' font-size='22' fill='%23222' stroke='none' text-anchor='middle'%3E10%3C/text%3E%3Cpath d='M460 60V74' stroke-width='3'/%3E%3Cpath d='M500 60V74' stroke-width='3'/%3E%3Ctext x='500' y='50' font-size='22' fill='%23222' stroke='none' text-anchor='middle'%3E12%3C/text%3E%3Cpath d='M540 60V74' stroke-width='3'/%3E%3Cpath d='M580 60V74' stroke-width='3'/%3E%3Ctext x='580' y='50' font-size='22' fill='%23222' stroke='none' text-anchor='middle'%3E14%3C/text%3E%3Cpath d='M620 60V74' stroke-width='3'/%3E%3Cpath d='M660 60V74' stroke-width='3'/%3E%3Ctext x='660' y='50' font-size='22' fill='%23222' stroke='none' text-anchor='middle'%3E16%3C/text%3E%3Cpath d='M700 60V74' stroke-width='3'/%3E%3Cpath d='M740 60V74' stroke-width='3'/%3E%3Ctext x='740' y='50' font-size='22' fill='%23222' stroke='none' text-anchor='middle'%3E18%3C/text%3E%3Cpath d='M780 60V74' stroke-width='3'/%3E%3Cpath d='M820 60V74' stroke-width='3'/%3E%3Ctext x='820' y='50' font-size='22' fill='%23222' stroke='none' text-anchor='middle'%3E20%3C/text%3E%3Cpath d='M860 60V74' stroke-width='3'/%3E%3Cpath d='M900 60V74' stroke-width='3'/%3E%3Ctext x='900' y='50' font-size='22' fill='%23222' stroke='none' text-anchor='middle'%3E22%3C/text%3E%3Cpath d='M940 60V74' stroke-width='3'/%3E%3Cpath d='M980 60V74' stroke-width='3'/%3E%3Ctext x='980' y='50' font-size='22' fill='%23222' stroke='none' text-anchor='middle'%3E24%3C/text%3E%3Cpath d='M20 74H980'/%3E%3Cpath d='M340 74V540' stroke-dasharray='10 10' stroke-width='3'/%3E%3Ctext x='348' y='100' font-size='22' fill='%23222' stroke='none'%3ESchulbeginn 8 Uhr%3C/text%3E%3Ctext x='20' y='136' font-size='26' fill='%23222' stroke='none'%3EDezember, Winterzeit%3C/text%3E%3Crect x='20' y='150' width='960' height='60'/%3E%3Ctext x='20' y='246' font-size='26' fill='%23222' stroke='none'%3EDezember, Sommerzeit%3C/text%3E%3Crect x='20' y='260' width='960' height='60'/%3E%3Ctext x='20' y='356' font-size='26' fill='%23222' stroke='none'%3EJuni, Winterzeit%3C/text%3E%3Crect x='20' y='370' width='960' height='60'/%3E%3Ctext x='20' y='466' font-size='26' fill='%23222' stroke='none'%3EJuni, Sommerzeit%3C/text%3E%3Crect x='20' y='480' width='960' height='60'/%3E%3Cpath d='M20 575H980' stroke-dasharray='16 12' stroke-width='3'/%3E%3Ctext x='20' y='610' font-size='24' fill='%23222' stroke='none'%3EZum Ausschneiden und Verschieben:%3C/text%3E%3Crect x='20' y='630' width='320' height='56' fill='%23f9e79f'/%3E%3Ctext x='180' y='667' font-size='26' fill='%23222' stroke='none' text-anchor='middle'%3EDezember: 8 Stunden%3C/text%3E%3Crect x='20' y='705' width='640' height='56' fill='%23f9e79f'/%3E%3Ctext x='340' y='742' font-size='26' fill='%23222' stroke='none' text-anchor='middle'%3EJuni: 16 Stunden hell%3C/text%3E%3C/svg%3E",
      "ratio": 0.78,
      "breite": 100,
      "align": "mitte",
      "rahmen": false,
-     "unter": ""
+     "unter": "",
+     "typ": "bild"
     },
     {
-     "typ": "aufgabe",
      "anw": "Was ändert sich durch die Sommerzeit? Was bleibt gleich?",
      "loesung": "Die Uhrzeiten verschieben sich um eine Stunde. Wie lange es hell ist, bleibt gleich.",
-     "z": 2
+     "niveau": 0,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Ist es im Dezember mit Sommerzeit um 8 Uhr schon hell?",
      "loesung": "Nein. Die Sonne geht erst um 9 Uhr auf.",
-     "z": 1
+     "niveau": 0,
+     "z": 1,
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   },
@@ -694,29 +698,34 @@
    },
    "bs": [
     {
-     "typ": "aufgabe",
      "anw": "Meine erste Wahl: behalten, immer Sommerzeit oder immer Winterzeit?",
      "loesung": "eigene Wahl",
-     "z": 1
+     "niveau": 0,
+     "z": 1,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "auswahl",
      "anw": "Tatsache oder Meinung? Kreuze an.",
+     "text": "1. Im März stellt man die Uhr eine Stunde vor.\n+ Tatsache\n- Meinung\n2. Lange helle Abende sind das Schönste.\n- Tatsache\n+ Meinung\n3. Das EU-Parlament stimmte 2019 für die Abschaffung.\n+ Tatsache\n- Meinung\n4. Die Umstellung ist lästig.\n- Tatsache\n+ Meinung\n5. Durch die Umstellung scheint die Sonne nicht länger.\n+ Tatsache\n- Meinung\n6. Dunkle Morgen sind schlimmer als dunkle Abende.\n- Tatsache\n+ Meinung",
      "nebeneinander": true,
-     "text": "1. Im März stellt man die Uhr eine Stunde vor.\n+ Tatsache\n- Meinung\n2. Lange helle Abende sind das Schönste.\n- Tatsache\n+ Meinung\n3. Das EU-Parlament stimmte 2019 für die Abschaffung.\n+ Tatsache\n- Meinung\n4. Die Umstellung ist lästig.\n- Tatsache\n+ Meinung\n5. Durch die Umstellung scheint die Sonne nicht länger.\n+ Tatsache\n- Meinung\n6. Dunkle Morgen sind schlimmer als dunkle Abende.\n- Tatsache\n+ Meinung"
+     "typ": "auswahl"
     },
     {
-     "typ": "aufgabe",
      "anw": "Meine zweite Wahl und mein Grund:",
      "loesung": "Zum Beispiel: Ich bin für die Umstellung, weil wir lange Sommerabende und hellere Wintermorgen haben.",
-     "z": 3
+     "niveau": 0,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Was verliert man bei deiner Wahl?",
      "loesung": "Zum Beispiel: Man muss zweimal im Jahr umstellen.",
      "niveau": 3,
-     "z": 2
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   }

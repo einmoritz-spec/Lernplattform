@@ -712,12 +712,12 @@
      ]
     },
     {
-     "typ": "aufgabe",
      "anw": "Schreibe einen eigenen Satz mit vier Satzgliedern. Stelle ihn zweimal um.",
      "loesung": "Zum Beispiel: Ben liest am Abend im Bett. Am Abend liest Ben im Bett. Im Bett liest Ben am Abend.",
      "niveau": 3,
      "z": 5,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   },

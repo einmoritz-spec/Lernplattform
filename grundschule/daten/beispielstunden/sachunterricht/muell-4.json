@@ -570,52 +570,52 @@
    },
    "bs": [
     {
-     "typ": "aufgabe",
      "anw": "Unsere Skizze: Zeichne dein Werkstück und schreibe Material und Zweck dazu.",
      "loesung": "Freie Skizze mit Beschriftung, zum Beispiel: Stiftebox aus einer Dose für unseren Stifteplatz.",
      "niveau": 0,
      "z": 5,
-     "lin": "0"
+     "lin": "0",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Wer braucht das Ding? Wofür?",
      "loesung": "Zum Beispiel: Unsere Klasse, für die Stifte am Zeichentisch.",
      "niveau": 1,
      "z": 2,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Wie lange hält es wohl? Was könnte kaputtgehen?",
      "loesung": "Zum Beispiel: Ein paar Monate. Das Papier kann sich lösen.",
      "niveau": 2,
      "z": 2,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Was mussten wir neu dazunehmen?",
      "loesung": "Zum Beispiel: Kleber, Klebeband, Band.",
      "niveau": 1,
      "z": 2,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Kann man es später trennen? Wohin kämen die Teile?",
      "loesung": "Zum Beispiel: Dose in die Gelbe Tonne, Papier in die Blaue Tonne. Der Kleber macht das Trennen schwer.",
      "niveau": 2,
      "z": 2,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Das will ich nächstes Mal nicht kaufen, weil …",
      "loesung": "Zum Beispiel: Eine neue Trinkflasche aus Plastik, weil ich meine Flasche wieder füllen kann.",
      "niveau": 0,
      "z": 2,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   }

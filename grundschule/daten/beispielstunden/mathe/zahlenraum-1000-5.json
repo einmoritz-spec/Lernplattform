@@ -478,14 +478,13 @@
    },
    "bs": [
     {
-     "typ": "text",
      "text": "Start ist immer **352**. Verschiebe genau ein Plättchen.",
      "align": "links",
      "gr": "normal",
-     "zeilenNr": false
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Von … nach …",
@@ -533,52 +532,53 @@
      "zl": 7,
      "sp": 4,
      "kopf": true,
-     "kopfSp": true,
      "zh": 9,
      "align": "mitte",
      "breiten": "gleich",
      "linien": "alle",
-     "farbe": "grau"
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": true
     },
     {
-     "typ": "aufgabe",
      "anw": "Warum sind es bei H nach Z immer 90?",
      "loesung": "Aus 100 wird 10. Von 10 Zehnern bleibt einer, 9 Zehner fehlen. Das sind 90.",
      "niveau": 1,
      "z": 2,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Sage voraus, dann prüfe: In 4527 wandert ein Plättchen von T nach Z.",
      "loesung": "Die Zahl wird um 990 kleiner: 3537.",
      "niveau": 2,
      "z": 1,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "In 32415 wandert ein Plättchen von E nach ZT. Wie ändert sich die Zahl?",
      "loesung": "Sie wird um 9999 größer: 42414.",
      "niveau": 2,
      "z": 1,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Die Zahl ist um 99 kleiner. Finde einen Weg mit einem und einen mit zwei Plättchen.",
      "loesung": "Ein Plättchen von H nach E. Oder eines von H nach Z und eines von Z nach E.",
      "niveau": 3,
      "z": 2,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Meine Erklärkarte: So geht mein Zaubertrick und darum klappt er.",
      "loesung": "Beispiel: Sage mir den Unterschied. 90 heißt: zwischen H und Z. Jedes Plättchen zählt so viel wie seine Spalte.",
      "niveau": 0,
      "z": 3,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   }

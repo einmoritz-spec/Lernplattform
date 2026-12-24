@@ -639,11 +639,19 @@
      "typ": "kasten"
     },
     {
-     "typ": "ordnen",
      "anw": "So kommt das Öl vom Beet in die Flasche. Nummeriere die Sätze.",
      "geschichte": "eigen",
      "text": "Die Samen werden im Beet gesät.\nDie Pflanze wächst und blüht.\nDie Samen werden reif.\nDie reifen Samen werden geerntet.\nDie Samen werden gepresst.\nDas Öl kommt in die Flasche.",
-     "niveau": 2
+     "typ": "ordnen",
+     "niveau": 2,
+     "reihe": [
+      1,
+      5,
+      0,
+      2,
+      4,
+      3
+     ]
     },
     {
      "anw": "Wie viel Öl gibt es höchstens aus 10 kg Kernen? Rechne.",

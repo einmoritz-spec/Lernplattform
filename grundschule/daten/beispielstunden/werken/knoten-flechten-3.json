@@ -542,14 +542,14 @@
    },
    "bs": [
     {
-     "typ": "aufgabe",
      "anw": "Vermutet: Welche Schnur trägt am meisten? Gebt Platz 1 bis 4.",
-     "z": 0,
      "loesung": "",
-     "id": "b1b1"
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Schnur",
@@ -586,53 +586,60 @@
      "sp": 4,
      "kopf": true,
      "zh": 12,
-     "id": "b1b2"
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "kasten",
      "titel": "Fairer Versuch",
      "text": "Gleiches Papier, gleiche Breite, gleiche Länge, gleicher Knoten an beiden Enden. Eine Scheibe nach der anderen einlegen, bis es reißt. Die Scheibe, bei der es reißt, zählt mit.",
      "stil": "tipp",
-     "id": "b1b3"
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "aufgabe",
      "anw": "Vergleicht: Was trug mehr, ein Streifen oder drei zusammen?",
-     "z": 2,
      "loesung": "Drei Streifen zusammen trugen mehr als ein einzelner.",
-     "id": "b1b4"
+     "niveau": 0,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Waren eure zwei Durchgänge gleich? Woran kann ein Unterschied liegen?",
-     "z": 3,
      "loesung": "Meist nicht genau gleich: Knoten, ein kleiner Riss, ein ruckartig eingelegtes Stück, ungleich breit geschnitten.",
-     "id": "b1b5"
-    },
-    {
-     "typ": "aufgabe",
-     "anw": "Empfehlung für eine Tragschlaufe: Wir nehmen …, weil …",
+     "niveau": 0,
      "z": 3,
-     "loesung": "Zum Beispiel: den Zopf, weil er viel trägt und die Streifen zusammenhält. Die Wahl muss zu den eigenen Zahlen passen.",
-     "id": "b1b6"
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
+     "anw": "Empfehlung für eine Tragschlaufe: Wir nehmen …, weil …",
+     "loesung": "Zum Beispiel: den Zopf, weil er viel trägt und die Streifen zusammenhält. Die Wahl muss zu den eigenen Zahlen passen.",
+     "niveau": 0,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
      "anw": "Stern: Trägt fest geflochten mehr als locker geflochten? Schreibt euren Versuchsplan: Was bleibt gleich, was ändert ihr, was zählt ihr?",
-     "z": 4,
      "loesung": "Gleich: Papier, Breite, Länge, Knoten, Stücke. Geändert: nur, wie fest geflochten wird. Gezählt: Stücke bis zum Riss.",
      "niveau": 3,
-     "id": "b1b7"
+     "z": 4,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Konferenz: Tragt von jeder Gruppe die höhere Zahl ein. Kreist in jeder Zeile die größte Zahl ein.",
-     "z": 0,
      "loesung": "",
-     "id": "b1b8"
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Gruppe",
@@ -688,14 +695,19 @@
      "sp": 5,
      "kopf": true,
      "zh": 10,
-     "id": "b1b9"
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "aufgabe",
      "anw": "Weiterdenken: Würdet ihr eure stärkste Schnur als Rucksackgurt nehmen? Was müsstet ihr vorher noch prüfen?",
-     "z": 4,
      "loesung": "Zum Beispiel: Nein, Papier ist dafür zu schwach und reißt nass. Prüfen müsste man ein anderes Material, Nässe, Reiben und oftes Ziehen.",
-     "id": "b1b10"
+     "niveau": 0,
+     "z": 4,
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   }

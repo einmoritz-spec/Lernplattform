@@ -658,41 +658,52 @@
    },
    "bs": [
     {
-     "typ": "bild",
      "src": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%221200%22%20height%3D%22760%22%20viewBox%3D%220%200%201200%20760%22%20font-family%3D%22Arial%22%20stroke%3D%22%23222%22%20fill%3D%22none%22%20stroke-width%3D%224%22%20stroke-linecap%3D%22round%22%3E%3Crect%20x%3D%224%22%20y%3D%224%22%20width%3D%221192%22%20height%3D%22752%22%20stroke%3D%22%23999%22/%3E%3Cpath%20d%3D%22M600%204V756M4%20380H1196%22%20stroke%3D%22%23999%22/%3E%3Cpath%20d%3D%22M300%20250Q214%20225%20116%20172%22%20stroke%3D%22%23777%22%20stroke-width%3D%222%22/%3E%3Cpath%20d%3D%22M300%20250Q217%20214%20128%20149%22%20stroke%3D%22%23777%22%20stroke-width%3D%222%22/%3E%3Cpath%20d%3D%22M300%20250Q223%20204%20142%20127%22%20stroke%3D%22%23777%22%20stroke-width%3D%222%22/%3E%3Cpath%20d%3D%22M300%20250Q230%20194%20159%20108%22%20stroke%3D%22%23777%22%20stroke-width%3D%222%22/%3E%3Cpath%20d%3D%22M300%20250Q237%20185%20179%2091%22%20stroke%3D%22%23777%22%20stroke-width%3D%222%22/%3E%3Cpath%20d%3D%22M300%20250Q246%20178%20201%2076%22%20stroke%3D%22%23777%22%20stroke-width%3D%222%22/%3E%3Cpath%20d%3D%22M300%20250Q256%20171%20224%2065%22%20stroke%3D%22%23777%22%20stroke-width%3D%222%22/%3E%3Cpath%20d%3D%22M300%20250Q267%20166%20249%2057%22%20stroke%3D%22%23777%22%20stroke-width%3D%222%22/%3E%3Cpath%20d%3D%22M300%20250Q278%20163%20274%2052%22%20stroke%3D%22%23777%22%20stroke-width%3D%222%22/%3E%3Cpath%20d%3D%22M300%20250Q289%20161%20300%2050%22%20stroke%3D%22%23777%22%20stroke-width%3D%222%22/%3E%3Cpath%20d%3D%22M300%20250Q301%20160%20326%2052%22%20stroke%3D%22%23777%22%20stroke-width%3D%222%22/%3E%3Cpath%20d%3D%22M300%20250Q313%20161%20351%2057%22%20stroke%3D%22%23777%22%20stroke-width%3D%222%22/%3E%3Cpath%20d%3D%22M300%20250Q324%20163%20376%2065%22%20stroke%3D%22%23777%22%20stroke-width%3D%222%22/%3E%3Cpath%20d%3D%22M300%20250Q335%20167%20399%2076%22%20stroke%3D%22%23777%22%20stroke-width%3D%222%22/%3E%3Cpath%20d%3D%22M300%20250Q345%20172%20421%2091%22%20stroke%3D%22%23777%22%20stroke-width%3D%222%22/%3E%3Cpath%20d%3D%22M300%20250Q355%20179%20441%20108%22%20stroke%3D%22%23777%22%20stroke-width%3D%222%22/%3E%3Cpath%20d%3D%22M300%20250Q364%20187%20458%20127%22%20stroke%3D%22%23777%22%20stroke-width%3D%222%22/%3E%3Cpath%20d%3D%22M300%20250Q372%20195%20472%20149%22%20stroke%3D%22%23777%22%20stroke-width%3D%222%22/%3E%3Cpath%20d%3D%22M300%20250Q378%20205%20484%20172%22%20stroke%3D%22%23777%22%20stroke-width%3D%222%22/%3E%3Cellipse%20cx%3D%22300%22%20cy%3D%22272%22%20rx%3D%2214%22%20ry%3D%2230%22%20fill%3D%22%237a5a30%22/%3E%3Ctext%20x%3D%22300%22%20y%3D%22350%22%20font-size%3D%2238%22%20text-anchor%3D%22middle%22%20fill%3D%22%23222%22%20stroke%3D%22none%22%3EWollgras%3C/text%3E%3Cellipse%20cx%3D%22760%22%20cy%3D%22230%22%20rx%3D%2255%22%20ry%3D%2234%22%20fill%3D%22%23c9a36a%22%20transform%3D%22rotate%28-20%20760%20230%29%22/%3E%3Cpath%20d%3D%22M805%20213L1021%20109q23%20-11%2021%2019t-23%2011%22/%3E%3Cpath%20d%3D%22M725%20215l-6%20-34%22%20stroke-width%3D%222%22/%3E%3Cpath%20d%3D%22M737%20213l-6%20-34%22%20stroke-width%3D%222%22/%3E%3Cpath%20d%3D%22M749%20211l-6%20-34%22%20stroke-width%3D%222%22/%3E%3Cpath%20d%3D%22M761%20209l-6%20-34%22%20stroke-width%3D%222%22/%3E%3Cpath%20d%3D%22M773%20207l-6%20-34%22%20stroke-width%3D%222%22/%3E%3Cpath%20d%3D%22M785%20205l-6%20-34%22%20stroke-width%3D%222%22/%3E%3Cpath%20d%3D%22M797%20203l-6%20-34%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%22900%22%20y%3D%22350%22%20font-size%3D%2238%22%20text-anchor%3D%22middle%22%20fill%3D%22%23222%22%20stroke%3D%22none%22%3EBach-Nelkenwurz%3C/text%3E%3Cpath%20d%3D%22M300%20600L183%20543%22%20stroke%3D%22%23777%22%20stroke-width%3D%222%22/%3E%3Cpath%20d%3D%22M300%20600L194%20525%22%20stroke%3D%22%23777%22%20stroke-width%3D%222%22/%3E%3Cpath%20d%3D%22M300%20600L207%20509%22%20stroke%3D%22%23777%22%20stroke-width%3D%222%22/%3E%3Cpath%20d%3D%22M300%20600L222%20496%22%20stroke%3D%22%23777%22%20stroke-width%3D%222%22/%3E%3Cpath%20d%3D%22M300%20600L240%20485%22%20stroke%3D%22%23777%22%20stroke-width%3D%222%22/%3E%3Cpath%20d%3D%22M300%20600L259%20477%22%20stroke%3D%22%23777%22%20stroke-width%3D%222%22/%3E%3Cpath%20d%3D%22M300%20600L279%20472%22%20stroke%3D%22%23777%22%20stroke-width%3D%222%22/%3E%3Cpath%20d%3D%22M300%20600L300%20470%22%20stroke%3D%22%23777%22%20stroke-width%3D%222%22/%3E%3Cpath%20d%3D%22M300%20600L321%20472%22%20stroke%3D%22%23777%22%20stroke-width%3D%222%22/%3E%3Cpath%20d%3D%22M300%20600L341%20477%22%20stroke%3D%22%23777%22%20stroke-width%3D%222%22/%3E%3Cpath%20d%3D%22M300%20600L360%20485%22%20stroke%3D%22%23777%22%20stroke-width%3D%222%22/%3E%3Cpath%20d%3D%22M300%20600L378%20496%22%20stroke%3D%22%23777%22%20stroke-width%3D%222%22/%3E%3Cpath%20d%3D%22M300%20600L393%20509%22%20stroke%3D%22%23777%22%20stroke-width%3D%222%22/%3E%3Cpath%20d%3D%22M300%20600L406%20525%22%20stroke%3D%22%23777%22%20stroke-width%3D%222%22/%3E%3Cpath%20d%3D%22M300%20600L417%20543%22%20stroke%3D%22%23777%22%20stroke-width%3D%222%22/%3E%3Cellipse%20cx%3D%22300%22%20cy%3D%22632%22%20rx%3D%229%22%20ry%3D%2236%22%20fill%3D%22%237a5a30%22/%3E%3Ctext%20x%3D%22300%22%20y%3D%22725%22%20font-size%3D%2238%22%20text-anchor%3D%22middle%22%20fill%3D%22%23222%22%20stroke%3D%22none%22%3ERohrkolben%3C/text%3E%3Cpath%20d%3D%22M840%20510Q900%20470%20960%20510Q975%20580%20900%20610Q825%20580%20840%20510Z%22%20fill%3D%22%238a7458%22/%3E%3Cpath%20d%3D%22M845%20520Q760%20510%20735%20450Q800%20470%20860%20497M955%20520Q1040%20510%201065%20450Q1000%20470%20940%20497M850%20580Q800%20600%20790%20660Q840%20630%20875%20604M950%20580Q1000%20600%201010%20660Q960%20630%20925%20604%22%20fill%3D%22%238a7458%22/%3E%3Cpath%20d%3D%22M640%20668Q900%20640%201150%20668%22%20stroke%3D%22%23997755%22/%3E%3Ctext%20x%3D%22900%22%20y%3D%22725%22%20font-size%3D%2238%22%20text-anchor%3D%22middle%22%20fill%3D%22%23222%22%20stroke%3D%22none%22%3EWassernuss%3C/text%3E%3C/svg%3E",
-     "breite": 100,
      "ratio": 0.633,
-     "unter": "So sehen die Früchte stark vergrößert aus (gezeichnet)."
+     "breite": 100,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "So sehen die Früchte stark vergrößert aus (gezeichnet).",
+     "typ": "bild"
     },
     {
-     "typ": "zuordnen",
      "anw": "Verbinde: Wie reist die Frucht?",
-     "text": "Wollgras und Rohrkolben = fliegen mit dem Wind\nBach-Nelkenwurz = hängt im Fell\nWassernuss = hält sich am Grund fest"
+     "text": "Wollgras und Rohrkolben = fliegen mit dem Wind\nBach-Nelkenwurz = hängt im Fell\nWassernuss = hält sich am Grund fest",
+     "reihe": [
+      1,
+      2,
+      0
+     ],
+     "typ": "zuordnen"
     },
     {
-     "typ": "aufgabe",
      "anw": "Was hat die Frucht? Schreibe: Haare, Häkchen oder Hörner. Wollgras, Nelkenwurz, Wassernuss.",
+     "loesung": "Wollgras: Haare. Nelkenwurz: Häkchen. Wassernuss: Hörner.",
+     "niveau": 0,
      "z": 2,
      "lin": "2",
-     "loesung": "Wollgras: Haare. Nelkenwurz: Häkchen. Wassernuss: Hörner."
+     "typ": "aufgabe"
     },
     {
      "typ": "umbruch"
     },
     {
-     "typ": "aufgabe",
      "anw": "Zeichne deine Frucht. Kreise ein: fliegen, mitreisen, festhalten.",
+     "loesung": "",
+     "niveau": 0,
      "z": 8,
-     "lin": "0"
+     "lin": "0",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Teste deine Frucht und kreuze an.",
+     "loesung": "",
+     "niveau": 0,
      "z": 0,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Station",
@@ -718,21 +729,28 @@
      "zl": 4,
      "sp": 3,
      "kopf": true,
-     "zh": 11
+     "zh": 11,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "aufgabe",
      "anw": "Das habe ich verändert:",
+     "loesung": "Beispiel: längere Häkchen",
+     "niveau": 0,
      "z": 2,
      "lin": "2",
-     "loesung": "Beispiel: längere Häkchen"
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Schreibe: Meine Frucht kann …, weil …",
+     "loesung": "Beispiel: Meine Frucht kann mitreisen, weil sie Häkchen hat.",
+     "niveau": 0,
      "z": 2,
      "lin": "2",
-     "loesung": "Beispiel: Meine Frucht kann mitreisen, weil sie Häkchen hat."
+     "typ": "aufgabe"
     }
    ]
   }

@@ -648,13 +648,14 @@
    },
    "bs": [
     {
-     "typ": "aufgabe",
      "anw": "1657 wünschte sich Comenius neben jeder Schule einen Garten. Wozu wohl? Vermute.",
      "loesung": "Zum Beispiel zum Ausruhen, zum Lernen oder zum Essen.",
-     "z": 2
+     "niveau": 0,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Unsere Frage an den Gast",
@@ -676,10 +677,14 @@
      "zl": 4,
      "sp": 2,
      "kopf": true,
-     "zh": 14
+     "zh": 14,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Zeit",
@@ -713,22 +718,29 @@
      "zl": 7,
      "sp": 2,
      "kopf": true,
-     "kopfSp": true,
-     "zh": 8
+     "zh": 8,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": true
     },
     {
-     "typ": "aufgabe",
      "anw": "Was soll unser Schulgarten morgen bieten? Schreibe mit „weil“.",
-     "niveau": 1,
      "loesung": "Beispiel: Unser Garten soll Gemüse liefern und eine wilde Ecke haben, weil wir ernten und Tiere schützen wollen.",
-     "z": 2
+     "niveau": 1,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Wo passt die Erzählung zu einer Zeitkarte? Wo klingt sie anders?",
      "loesung": "Je nach Gespräch, zum Beispiel: Auch unser Gast erzählt von Ernte. Von den Noten steht auf keiner Karte etwas.",
      "niveau": 3,
-     "z": 2
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   }

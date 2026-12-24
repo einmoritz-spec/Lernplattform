@@ -619,14 +619,13 @@
    },
    "bs": [
     {
-     "typ": "text",
      "text": "**Unsere zwei Dienste.** Mühe: 1 = leicht, 2 = mittel, 3 = anstrengend.",
      "align": "links",
      "gr": "normal",
-     "zeilenNr": false
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Dienst",
@@ -660,31 +659,32 @@
      "align": "links",
      "breiten": "inhalt",
      "linien": "alle",
-     "farbe": "grau"
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "aufgabe",
      "anw": "**Übergabezettel:** Schreibe die Schritte für einen Dienst mit Nummern auf. Wörter: zuerst, dann, danach, zum Schluss, holen, wischen, prüfen, wegräumen.",
      "loesung": "Beispiel Gießdienst: 1. Zuerst die Kanne füllen. 2. Dann die Erde mit dem Finger prüfen. 3. Danach nur trockene Töpfe gießen. 4. Zum Schluss die Kanne wegräumen.",
      "niveau": 1,
      "z": 4,
-     "lin": "4"
+     "lin": "4",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "**Ausgleich:** Zähle die Wochenminuten aller Dienste an der Tafel zusammen. Jeden Dienst machen 2 Kinder. Wer hat viel zu tun, wer wenig? Mache einen Vorschlag.",
      "loesung": "Beispiel: Fegen dauert 50 Minuten, Kalender nur 10 Minuten. Nach der Hälfte der drei Wochen tauschen beide Paare.",
      "niveau": 3,
      "z": 4,
-     "lin": "4"
+     "lin": "4",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "**Für die Konferenz:** Welches Verfahren findest du gerecht? Begründe mit einem Prüfstein.",
      "loesung": "Beispiel: Wunsch mit Los, weil Wünsche zählen und bei Gedränge alle die gleiche Chance haben.",
      "niveau": 0,
      "z": 2,
-     "lin": "4"
+     "lin": "4",
+     "typ": "aufgabe"
     }
    ]
   }

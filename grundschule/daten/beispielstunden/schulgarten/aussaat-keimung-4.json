@@ -546,11 +546,13 @@
    },
    "bs": [
     {
-     "typ": "text",
-     "text": "**Fest: 5. Juli (Woche 18). Heute: 1. März (Woche 0).** Woche 0 = 1. März, 2 = 15. März, 4 = 29. März, 6 = 12. April, 8 = 26. April, 10 = 10. Mai, 18 = 5. Juli."
+     "text": "**Fest: 5. Juli (Woche 18). Heute: 1. März (Woche 0).** Woche 0 = 1. März, 2 = 15. März, 4 = 29. März, 6 = 12. April, 8 = 26. April, 10 = 10. Mai, 18 = 5. Juli.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Gemüse",
@@ -619,48 +621,55 @@
      "zl": 7,
      "sp": 7,
      "kopf": true,
-     "kopfSp": true,
      "zh": 10,
      "align": "mitte",
      "breiten": "inhalt",
      "linien": "alle",
-     "farbe": "gruen"
+     "farbe": "gruen",
+     "typ": "tabelle",
+     "kopfSp": true
     },
     {
-     "typ": "kasten",
      "titel": "So rechnest du",
      "text": "Wochen = Tage : 7. Späteste Aussaatwoche = 18 − Wochen. Tomate und Kürbis vertragen keinen Frost. Sie dürfen erst ab dem 15. Mai nach draußen (Woche 11).",
-     "stil": "tipp"
+     "stil": "tipp",
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "aufgabe",
      "anw": "Erkläre, wie du den spätesten Termin für Kohlrabi gefunden hast.",
      "loesung": "84 Tage sind 12 Wochen. Ich zähle vom Fest 12 Wochen zurück: 18 − 12 = 6. Woche 6 ist der 12. April.",
-     "z": 2
+     "niveau": 0,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Warum säen wir nicht alle Radieschen schon am 1. März?",
      "loesung": "Nach 8 Wochen, Ende April, wären sie reif, also lange vor dem Fest.",
-     "z": 2
+     "niveau": 0,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Plane zwei Radieschen-Saaten oder die Tomate: Säen, Abhärten, Auspflanzen mit Wochen.",
      "loesung": "Zwei Saaten in Woche 9 und 10. Oder Tomate: säen in Woche 0 oder 1, abhärten ab Woche 7, auspflanzen ab Woche 11.",
+     "niveau": 3,
      "z": 2,
-     "niveau": 3
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
      "typ": "umbruch"
     },
     {
-     "typ": "ueberschrift",
      "text": "Unsere echte Samentüte",
-     "stufe": "2"
+     "stufe": "2",
+     "align": "links",
+     "typ": "ueberschrift"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Gemüse auf unserer Tüte",
@@ -688,21 +697,24 @@
      "align": "mitte",
      "breiten": "gleich",
      "linien": "alle",
-     "farbe": "gruen"
+     "farbe": "gruen",
+     "typ": "tabelle"
     },
     {
-     "typ": "aufgabe",
      "anw": "Diese drei Gemüse soll unsere Klasse säen, weil …",
      "loesung": "Beispiel: Radieschen, Pflücksalat und Zuckererbsen, weil die Zeit reicht und wir sie direkt draußen säen können.",
-     "z": 5
+     "niveau": 0,
+     "z": 5,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "ueberschrift",
      "text": "Unsere Sätermine",
-     "stufe": "2"
+     "stufe": "2",
+     "align": "links",
+     "typ": "ueberschrift"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Gemüse",
@@ -732,7 +744,8 @@
      "align": "mitte",
      "breiten": "gleich",
      "linien": "alle",
-     "farbe": "gruen"
+     "farbe": "gruen",
+     "typ": "tabelle"
     }
    ]
   }

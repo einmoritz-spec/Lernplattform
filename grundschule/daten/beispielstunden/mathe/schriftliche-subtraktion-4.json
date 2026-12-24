@@ -436,8 +436,6 @@
    },
    "bs": [
     {
-     "typ": "tabelle",
-     "anw": "Runde 1: Schreibe jeden Zug auf. Die erste Zeile ist ein Beispiel.",
      "zellen": [
       [
        "Ich hatte",
@@ -527,15 +525,18 @@
      "zl": 14,
      "sp": 4,
      "kopf": true,
+     "zh": 9,
      "align": "mitte",
-     "zh": 9
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "anw": "Runde 1: Schreibe jeden Zug auf. Die erste Zeile ist ein Beispiel."
     },
     {
      "typ": "umbruch"
     },
     {
-     "typ": "tabelle",
-     "anw": "Runde 2",
      "zellen": [
       [
        "Ich hatte",
@@ -619,20 +620,29 @@
      "zl": 13,
      "sp": 4,
      "kopf": true,
+     "zh": 9,
      "align": "mitte",
-     "zh": 9
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "anw": "Runde 2"
     },
     {
-     "typ": "aufgabe",
      "anw": "Woran siehst du vorher, ob du zur Bank musst?",
      "loesung": "Ich schaue auf die Einer. Habe ich weniger Einer, als ich wegnehmen muss, dann tausche ich.",
-     "z": 2
+     "niveau": 0,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "41 − 6: Mia rechnet 6 minus 1 und schreibt 45. Was sagst du ihr?",
      "loesung": "Du hast nur 1 Einer. Tausche eine Stange. 11 minus 6 sind 5. Also 35.",
-     "z": 2
+     "niveau": 0,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   }

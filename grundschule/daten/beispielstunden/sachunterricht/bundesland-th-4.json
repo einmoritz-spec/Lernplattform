@@ -486,13 +486,13 @@
    },
    "bs": [
     {
-     "typ": "text",
      "text": "Norden ist oben ↑   Klebe die Nachbarn an ihren Platz. Male das Herz grün.",
      "align": "links",
-     "gr": "normal"
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "[Niedersachsen]",
@@ -516,37 +516,48 @@
      "zh": 16,
      "align": "mitte",
      "breiten": "gleich",
-     "linien": "alle"
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "lueckentext",
      "anw": "Setze die Wörter ein.",
      "text": "Thüringen hat [fünf] Nachbarländer.\nEs liegt in der [Mitte] von Deutschland und hat viele [Wälder].",
      "speicher": true,
-     "laenge": "gleich"
+     "laenge": "gleich",
+     "reihe": [
+      2,
+      1,
+      0
+     ],
+     "extra": false,
+     "extraAnz": 3,
+     "extraText": "",
+     "gsgl": "",
+     "lzahl": 4,
+     "typ": "lueckentext"
     },
     {
-     "typ": "aufgabe",
      "anw": "Wer wohnt links vom Herz und wer rechts? Schreibe.",
      "loesung": "Links wohnt Hessen, rechts wohnt Sachsen.",
      "niveau": 1,
      "z": 1,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Welches Land liegt im Süden? Und welche zwei im Norden?",
      "loesung": "Im Süden liegt Bayern. Im Norden liegen Niedersachsen und Sachsen-Anhalt.",
      "niveau": 3,
      "z": 2,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "linie",
-     "art": "schere"
+     "art": "schere",
+     "typ": "linie"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Bayern",
@@ -562,7 +573,9 @@
      "zh": 11,
      "align": "mitte",
      "breiten": "gleich",
-     "linien": "alle"
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     }
    ]
   }

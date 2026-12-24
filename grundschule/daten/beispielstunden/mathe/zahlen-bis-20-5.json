@@ -641,19 +641,21 @@
    },
    "bs": [
     {
-     "typ": "aufgabe",
      "anw": "Mein Tipp: Ohne Zählen erkenne ich Anzahlen bis …",
      "loesung": "zum Beispiel 6",
-     "z": 1,
      "niveau": 0,
-     "lin": "4"
+     "z": 1,
+     "lin": "4",
+     "typ": "aufgabe"
     },
     {
-     "typ": "text",
-     "text": "**Treffer-Liste:** Für jedes richtige Nennen ein Strich. Höchstens 3."
+     "text": "**Treffer-Liste:** Für jedes richtige Nennen ein Strich. Höchstens 3.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Anzahl",
@@ -689,15 +691,22 @@
      "zl": 3,
      "sp": 8,
      "kopf": true,
-     "kopfSp": true,
-     "zh": 14
-    },
-    {
-     "typ": "text",
-     "text": "**Unser Diagramm:** Je Spalte links blau (ungeordnet), rechts rot (geordnet)."
-    },
-    {
+     "zh": 14,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
      "typ": "tabelle",
+     "kopfSp": true
+    },
+    {
+     "text": "**Unser Diagramm:** Je Spalte links blau (ungeordnet), rechts rot (geordnet).",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
      "zellen": [
       [
        "Treffer",
@@ -743,16 +752,21 @@
      "zl": 4,
      "sp": 8,
      "kopf": true,
-     "kopfSp": true,
-     "zh": 18
+     "zh": 18,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": true
     },
     {
-     "typ": "aufgabe",
      "anw": "Vergleiche blau und rot. Schreibe einen Satz.",
      "loesung": "Beispiel: Ungeordnet gibt das Auge ab etwa 7 auf. Geordnet sehe ich auch 16, weil ich 10, 5 und 1 sehe.",
-     "z": 3,
      "niveau": 0,
-     "lin": "4"
+     "z": 3,
+     "lin": "4",
+     "typ": "aufgabe"
     }
    ]
   }

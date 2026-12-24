@@ -477,30 +477,36 @@
    },
    "bs": [
     {
-     "typ": "text",
-     "text": "**Großes Gebäude** (an den gestrichelten Linien ausschneiden)"
+     "text": "**Großes Gebäude** (an den gestrichelten Linien ausschneiden)",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "bild",
      "src": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 280'><rect x='4' y='4' width='188' height='130' fill='none' stroke='gray' stroke-dasharray='5 4'/><text x='14' y='30' font-family='sans-serif' font-size='20' font-weight='bold'>A</text><rect x='68' y='90' width='30' height='30' fill='%239fc2e8' stroke='black' stroke-width='1.4'/><rect x='68' y='60' width='30' height='30' fill='%239fc2e8' stroke='black' stroke-width='1.4'/><rect x='98' y='90' width='30' height='30' fill='%239fc2e8' stroke='black' stroke-width='1.4'/><rect x='98' y='60' width='30' height='30' fill='%239fc2e8' stroke='black' stroke-width='1.4'/><rect x='98' y='30' width='30' height='30' fill='%239fc2e8' stroke='black' stroke-width='1.4'/><path d='M24 120H172' stroke='black' stroke-width='4'/><rect x='204' y='4' width='188' height='130' fill='none' stroke='gray' stroke-dasharray='5 4'/><text x='214' y='30' font-family='sans-serif' font-size='20' font-weight='bold'>B</text><rect x='253' y='90' width='30' height='30' fill='%239fc2e8' stroke='black' stroke-width='1.4'/><rect x='283' y='90' width='30' height='30' fill='%239fc2e8' stroke='black' stroke-width='1.4'/><rect x='283' y='60' width='30' height='30' fill='%239fc2e8' stroke='black' stroke-width='1.4'/><rect x='313' y='90' width='30' height='30' fill='%239fc2e8' stroke='black' stroke-width='1.4'/><rect x='313' y='60' width='30' height='30' fill='%239fc2e8' stroke='black' stroke-width='1.4'/><rect x='313' y='30' width='30' height='30' fill='%239fc2e8' stroke='black' stroke-width='1.4'/><path d='M224 120H372' stroke='black' stroke-width='4'/><rect x='4' y='144' width='188' height='130' fill='none' stroke='gray' stroke-dasharray='5 4'/><text x='14' y='170' font-family='sans-serif' font-size='20' font-weight='bold'>C</text><rect x='68' y='230' width='30' height='30' fill='%239fc2e8' stroke='black' stroke-width='1.4'/><rect x='68' y='200' width='30' height='30' fill='%239fc2e8' stroke='black' stroke-width='1.4'/><rect x='68' y='170' width='30' height='30' fill='%239fc2e8' stroke='black' stroke-width='1.4'/><rect x='98' y='230' width='30' height='30' fill='%239fc2e8' stroke='black' stroke-width='1.4'/><rect x='98' y='200' width='30' height='30' fill='%239fc2e8' stroke='black' stroke-width='1.4'/><path d='M24 260H172' stroke='black' stroke-width='4'/><rect x='204' y='144' width='188' height='130' fill='none' stroke='gray' stroke-dasharray='5 4'/><text x='214' y='170' font-family='sans-serif' font-size='20' font-weight='bold'>D</text><rect x='253' y='230' width='30' height='30' fill='%239fc2e8' stroke='black' stroke-width='1.4'/><rect x='253' y='200' width='30' height='30' fill='%239fc2e8' stroke='black' stroke-width='1.4'/><rect x='253' y='170' width='30' height='30' fill='%239fc2e8' stroke='black' stroke-width='1.4'/><rect x='283' y='230' width='30' height='30' fill='%239fc2e8' stroke='black' stroke-width='1.4'/><rect x='283' y='200' width='30' height='30' fill='%239fc2e8' stroke='black' stroke-width='1.4'/><rect x='313' y='230' width='30' height='30' fill='%239fc2e8' stroke='black' stroke-width='1.4'/><path d='M224 260H372' stroke='black' stroke-width='4'/></svg>",
      "ratio": 0.7,
      "breite": 75,
      "align": "mitte",
      "rahmen": false,
-     "unter": ""
+     "unter": "",
+     "typ": "bild"
     },
     {
-     "typ": "text",
-     "text": "**Kleines Gebäude**"
+     "text": "**Kleines Gebäude**",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "bild",
      "src": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 280'><rect x='4' y='4' width='188' height='130' fill='none' stroke='gray' stroke-dasharray='5 4'/><text x='14' y='30' font-family='sans-serif' font-size='20' font-weight='bold'>E</text><rect x='53' y='90' width='30' height='30' fill='%239fc2e8' stroke='black' stroke-width='1.4'/><rect x='53' y='60' width='30' height='30' fill='%239fc2e8' stroke='black' stroke-width='1.4'/><rect x='83' y='90' width='30' height='30' fill='%239fc2e8' stroke='black' stroke-width='1.4'/><rect x='113' y='90' width='30' height='30' fill='%239fc2e8' stroke='black' stroke-width='1.4'/><path d='M24 120H172' stroke='black' stroke-width='4'/><rect x='204' y='4' width='188' height='130' fill='none' stroke='gray' stroke-dasharray='5 4'/><text x='214' y='30' font-family='sans-serif' font-size='20' font-weight='bold'>F</text><rect x='268' y='90' width='30' height='30' fill='%239fc2e8' stroke='black' stroke-width='1.4'/><rect x='268' y='60' width='30' height='30' fill='%239fc2e8' stroke='black' stroke-width='1.4'/><rect x='298' y='90' width='30' height='30' fill='%239fc2e8' stroke='black' stroke-width='1.4'/><path d='M224 120H372' stroke='black' stroke-width='4'/><rect x='4' y='144' width='188' height='130' fill='none' stroke='gray' stroke-dasharray='5 4'/><text x='14' y='170' font-family='sans-serif' font-size='20' font-weight='bold'>G</text><rect x='53' y='230' width='30' height='30' fill='%239fc2e8' stroke='black' stroke-width='1.4'/><rect x='83' y='230' width='30' height='30' fill='%239fc2e8' stroke='black' stroke-width='1.4'/><rect x='113' y='230' width='30' height='30' fill='%239fc2e8' stroke='black' stroke-width='1.4'/><rect x='113' y='200' width='30' height='30' fill='%239fc2e8' stroke='black' stroke-width='1.4'/><path d='M24 260H172' stroke='black' stroke-width='4'/><rect x='204' y='144' width='188' height='130' fill='none' stroke='gray' stroke-dasharray='5 4'/><text x='214' y='170' font-family='sans-serif' font-size='20' font-weight='bold'>H</text><rect x='268' y='230' width='30' height='30' fill='%239fc2e8' stroke='black' stroke-width='1.4'/><rect x='298' y='230' width='30' height='30' fill='%239fc2e8' stroke='black' stroke-width='1.4'/><rect x='298' y='200' width='30' height='30' fill='%239fc2e8' stroke='black' stroke-width='1.4'/><path d='M224 260H372' stroke='black' stroke-width='4'/></svg>",
      "ratio": 0.7,
      "breite": 75,
      "align": "mitte",
      "rahmen": false,
-     "unter": ""
+     "unter": "",
+     "typ": "bild"
     }
    ]
   },
@@ -515,25 +521,28 @@
    },
    "bs": [
     {
-     "typ": "text",
-     "text": "Male dein Haus. Höchstens 4 hoch und 4 breit.\nDie dicke Linie ist der Tisch.\nSchneide die Bilder aus. Schreibe hinten: V, H, L oder R."
+     "text": "Male dein Haus. Höchstens 4 hoch und 4 breit.\nDie dicke Linie ist der Tisch.\nSchneide die Bilder aus. Schreibe hinten: V, H, L oder R.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "bild",
      "src": "data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='496' height='272' viewBox='0 0 124 68' font-family='Arial, sans-serif'%3E%3Ctext x='30' y='8' font-size='4.5' text-anchor='middle'%3EAnsicht 1%3C/text%3E%3Cpath d='M4 11h13v13h-13zM4 24h13v13h-13zM4 37h13v13h-13zM4 50h13v13h-13zM17 11h13v13h-13zM17 24h13v13h-13zM17 37h13v13h-13zM17 50h13v13h-13zM30 11h13v13h-13zM30 24h13v13h-13zM30 37h13v13h-13zM30 50h13v13h-13zM43 11h13v13h-13zM43 24h13v13h-13zM43 37h13v13h-13zM43 50h13v13h-13z' fill='none' stroke='%2389a' stroke-width='.35'/%3E%3Cpath d='M4 63h52' stroke='%23222' stroke-width='1.2'/%3E%3Ctext x='94' y='8' font-size='4.5' text-anchor='middle'%3EAnsicht 2%3C/text%3E%3Cpath d='M68 11h13v13h-13zM68 24h13v13h-13zM68 37h13v13h-13zM68 50h13v13h-13zM81 11h13v13h-13zM81 24h13v13h-13zM81 37h13v13h-13zM81 50h13v13h-13zM94 11h13v13h-13zM94 24h13v13h-13zM94 37h13v13h-13zM94 50h13v13h-13zM107 11h13v13h-13zM107 24h13v13h-13zM107 37h13v13h-13zM107 50h13v13h-13z' fill='none' stroke='%2389a' stroke-width='.35'/%3E%3Cpath d='M68 63h52' stroke='%23222' stroke-width='1.2'/%3E%3C/svg%3E",
      "ratio": 0.5484,
      "breite": 100,
      "align": "mitte",
      "rahmen": false,
-     "unter": ""
+     "unter": "",
+     "typ": "bild"
     },
     {
-     "typ": "aufgabe",
      "anw": "Für Schnelle: Von welcher Seite sieht man den höchsten Turm links?",
      "loesung": "Das hängt vom eigenen Haus ab. Prüfe in der Hocke.",
      "niveau": 3,
      "z": 2,
-     "lin": "2"
+     "lin": "2",
+     "typ": "aufgabe"
     }
    ]
   }

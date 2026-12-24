@@ -596,12 +596,12 @@
      "typ": "lueckentext"
     },
     {
-     "typ": "aufgabe",
      "anw": "Helles Mehl kommt nur aus dem Mehlkörper. Was fehlt darin?",
+     "loesung": "Es fehlen Schale und Keimling. Damit fehlen viele Ballaststoffe, Vitamine, Mineralstoffe und Fett.",
      "niveau": 3,
      "z": 2,
-     "loesung": "Es fehlen Schale und Keimling. Damit fehlen viele Ballaststoffe, Vitamine, Mineralstoffe und Fett.",
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   },

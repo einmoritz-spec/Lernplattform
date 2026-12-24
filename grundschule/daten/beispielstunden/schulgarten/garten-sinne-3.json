@@ -556,14 +556,13 @@
    },
    "bs": [
     {
-     "typ": "text",
      "text": "Du sitzt in der Mitte. Oben ist **vorne**. Dahin schaust du.",
      "align": "links",
      "gr": "normal",
-     "zeilenNr": false
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "",
@@ -588,22 +587,23 @@
      "align": "mitte",
      "breiten": "gleich",
      "linien": "alle",
-     "farbe": "grau"
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "kasten",
      "titel": "Kreise ein",
      "text": "**grün:** Das macht die Natur.\n**rot:** Das machen Menschen oder Technik.",
      "stil": "tipp",
-     "align": "links"
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "aufgabe",
      "anw": "Am liebsten habe ich gehört:",
      "loesung": "Zum Beispiel: die Vögel.",
      "niveau": 0,
      "z": 1,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   },
@@ -618,14 +618,13 @@
    },
    "bs": [
     {
-     "typ": "text",
      "text": "Malt in jedes Kästchen ein Zeichen. **Groß** heißt laut, **klein** heißt leise.",
      "align": "links",
      "gr": "normal",
-     "zeilenNr": false
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "1",
@@ -640,19 +639,20 @@
      "sp": 2,
      "kopf": false,
      "zh": 40,
-     "senk": "oben",
      "align": "links",
      "breiten": "gleich",
      "linien": "alle",
-     "farbe": "grau"
+     "farbe": "grau",
+     "typ": "tabelle",
+     "senk": "oben"
     },
     {
-     "typ": "aufgabe",
      "anw": "Unser Zeichen für Anfang und Ende:",
      "loesung": "zum Beispiel: Hand heben, Hand senken",
      "niveau": 0,
      "z": 2,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   }

@@ -627,10 +627,13 @@
    },
    "bs": [
     {
-     "typ": "bild",
      "src": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1000 1105' width='1000' height='1105' fill='none' stroke='%23222' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cg transform='translate(170 55) scale(1)'%3E%3Ccircle cx='0' cy='0' r='32'/%3E%3Ccircle cx='-11' cy='-8' r='4' fill='%23222'/%3E%3Ccircle cx='11' cy='-8' r='4' fill='%23222'/%3E%3Cpath d='M-14 10 Q0 24 14 10'/%3E%3C/g%3E%3Cg transform='translate(500 55) scale(1)'%3E%3Ccircle cx='6' cy='-30' r='9'/%3E%3Cpath d='M2 -20 L-6 8 M-2 -10 L-22 -4 M0 -12 L20 -2 M-6 8 L14 18 L10 38 M-6 8 L-16 22 L-34 24'/%3E%3C/g%3E%3Cg transform='translate(830 55) scale(1)'%3E%3Cpath d='M-34 0 L0 -32 L34 0 M-25 -6 V30 H25 V-6'/%3E%3C/g%3E%3Cpath d='M5 110 h330 v330 h-330 Z' stroke-dasharray='14 12' stroke='%23555'/%3E%3Cpath d='M335 110 h330 v330 h-330 Z' stroke-dasharray='14 12' stroke='%23555'/%3E%3Cpath d='M665 110 h330 v330 h-330 Z' stroke-dasharray='14 12' stroke='%23555'/%3E%3Cpath d='M5 440 h330 v330 h-330 Z' stroke-dasharray='14 12' stroke='%23555'/%3E%3Cpath d='M335 440 h330 v330 h-330 Z' stroke-dasharray='14 12' stroke='%23555'/%3E%3Cpath d='M665 440 h330 v330 h-330 Z' stroke-dasharray='14 12' stroke='%23555'/%3E%3Cpath d='M5 770 h330 v330 h-330 Z' stroke-dasharray='14 12' stroke='%23555'/%3E%3Cpath d='M335 770 h330 v330 h-330 Z' stroke-dasharray='14 12' stroke='%23555'/%3E%3Cpath d='M665 770 h330 v330 h-330 Z' stroke-dasharray='14 12' stroke='%23555'/%3E%3Cg transform='translate(34 135) scale(1.6)'%3E%3Ccircle cx='45' cy='45' r='20' fill='%23a0704a'/%3E%3Ccircle cx='125' cy='45' r='20' fill='%23a0704a'/%3E%3Ccircle cx='85' cy='90' r='50' fill='%23c8956a'/%3E%3Ccircle cx='68' cy='78' r='6' fill='%23222'/%3E%3Ccircle cx='102' cy='78' r='6' fill='%23222'/%3E%3Ccircle cx='85' cy='100' r='9' fill='%23222'/%3E%3Cpath d='M85 109 Q75 122 65 115 M85 109 Q95 122 105 115'/%3E%3C/g%3E%3Cg transform='translate(364 135) scale(1.6)'%3E%3Cpath d='M20 85 H150 L135 135 H35 Z' fill='%23d6eaf8'/%3E%3Ccircle cx='50' cy='66' r='14'/%3E%3Ccircle cx='75' cy='55' r='9'/%3E%3Ccircle cx='100' cy='68' r='13'/%3E%3Ccircle cx='125' cy='52' r='7'/%3E%3Cpath d='M42 135 L35 150 M128 135 L135 150'/%3E%3C/g%3E%3Cg transform='translate(694 135) scale(1.6)'%3E%3Cpath d='M15 45 H150 C160 45 162 55 162 65 V120 H15 Z' fill='%23f4d03f'/%3E%3Cpath d='M28 58 H55 V85 H28 Z M65 58 H92 V85 H65 Z M102 58 H129 V85 H102 Z' fill='%23fff'/%3E%3Ccircle cx='45' cy='122' r='16' fill='%23555'/%3E%3Ccircle cx='132' cy='122' r='16' fill='%23555'/%3E%3C/g%3E%3C/svg%3E",
      "ratio": 1.105,
-     "breite": 100
+     "breite": 100,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "typ": "bild"
     }
    ]
   }

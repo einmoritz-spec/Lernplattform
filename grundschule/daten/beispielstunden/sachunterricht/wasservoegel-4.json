@@ -608,19 +608,22 @@
    },
    "bs": [
     {
-     "typ": "aufgabe",
      "anw": "Dein Reisetyp und dein Vogel. Schreibe in zwei Sätzen, was ihn besonders macht.",
      "loesung": "Zum Beispiel: Der Singschwan ist ein Wintergast. Er kommt aus dem Norden und bleibt im Winter.",
-     "z": 3
+     "niveau": 0,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Trage ein: ja, wenn der Vogel in dieser Jahreszeit bei uns ist.",
      "loesung": "",
-     "z": 0
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Vogel",
@@ -661,20 +664,28 @@
      "zl": 5,
      "sp": 5,
      "kopf": true,
-     "zh": 11
+     "zh": 11,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "aufgabe",
      "anw": "Schreibe: Am Wasser ist auch im Winter jemand da, weil …",
      "loesung": "Wintergäste wie der Singschwan kommen, Jahresvögel wie die Bartmeise bleiben.",
-     "z": 3
+     "niveau": 0,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Vergleiche zwei Reisetypen. Was ist gleich, was ist anders?",
      "loesung": "Zum Beispiel: Weißstorch und Singschwan ziehen. Der Storch geht im Winter weg, der Schwan kommt im Winter.",
+     "niveau": 3,
      "z": 3,
-     "niveau": 3
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   },
@@ -689,39 +700,51 @@
    },
    "bs": [
     {
-     "typ": "text",
-     "text": "Antworte mit **sicher**, **möglich** oder **nein** und begründe."
+     "text": "Antworte mit **sicher**, **möglich** oder **nein** und begründe.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "aufgabe",
      "anw": "Im Januar sieht Lea Schwäne. Sind es dieselben Vögel wie im Juli?",
      "loesung": "möglich: Höckerschwäne können bleiben, Singschwäne sind nur Wintergäste.",
-     "z": 3
+     "niveau": 0,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Paul sagt: „Die Knutts aus dem Wattenmeer bleiben den ganzen Sommer bei uns.“",
      "loesung": "nein: Knutts sind Durchzügler und rasten nur kurz.",
-     "z": 2
+     "niveau": 0,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Im Winter ist der Teich zugefroren. Mia sagt: „Der Haubentaucher ist nach Afrika geflogen.“",
      "loesung": "nein: Er weicht auf eisfreie Seen und ans Meer aus.",
-     "z": 2
+     "niveau": 0,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Im April sieht Tom eine Uferschwalbe. Sie war im Winter woanders.",
      "loesung": "sicher: Uferschwalben sind nur von April bis September bei uns.",
-     "z": 2
+     "niveau": 0,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Küstenseeschwalbe 40 000 km im Jahr, Fischadler 12 500 km beim Hinflug: Darf man die Zahlen vergleichen?",
      "loesung": "Nicht direkt: Ein ganzes Jahr und nur ein Hinflug sind verschiedene Zeiträume.",
+     "niveau": 3,
      "z": 3,
-     "niveau": 3
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   }

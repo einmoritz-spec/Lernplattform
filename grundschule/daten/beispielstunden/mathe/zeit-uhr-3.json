@@ -594,15 +594,17 @@
    },
    "bs": [
     {
-     "typ": "uhr",
      "anw": "Zeichne den kurzen Zeiger.",
+     "n": 4,
+     "genau": "stunde",
      "modus": "zeichnen",
+     "text": "digital",
+     "sprech": "",
+     "satz": false,
+     "groesse": 38,
+     "typ": "uhr",
      "eigenAn": true,
      "eigUhr": "7:00\n8:00\n12:00\n3:00",
-     "genau": "stunde",
-     "text": "digital",
-     "n": 4,
-     "groesse": 38,
      "items": [
       [
        7,
@@ -620,16 +622,17 @@
        3,
        0
       ]
-     ],
-     "satz": false
+     ]
     },
     {
-     "typ": "aufgabe",
      "anw": "Male, was du um diese Zeit machst.",
-     "z": 0
+     "loesung": "",
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "7 Uhr",
@@ -645,6 +648,10 @@
      "kopf": false,
      "zh": 40,
      "align": "mitte",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
      "senk": "oben"
     }
    ]

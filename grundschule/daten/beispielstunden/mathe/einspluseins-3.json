@@ -1009,10 +1009,22 @@
    },
    "bs": [
     {
-     "typ": "paeckchen",
      "anw": "Lege und rechne. Drehe immer ein Plättchen um.",
-     "art": "plus20",
      "aufbau": "zufall",
+     "art": "plus20",
+     "n": 4,
+     "sp": 2,
+     "form": "linie",
+     "reihe": 0,
+     "eigene": "3 + 4\n12 − 5\n6 · 7\n{8} + 5 = 13",
+     "op": "+",
+     "muster": "erster",
+     "bis": "20",
+     "schritt": "1",
+     "pk": 3,
+     "frage": false,
+     "fz": 2,
+     "typ": "paeckchen",
      "items": [
       {
        "t": "6 + 6 = {}",
@@ -1039,23 +1051,33 @@
        ]
       }
      ],
-     "sp": 2,
-     "n": 4,
      "niveau": 1
     },
     {
-     "typ": "aufgabe",
      "anw": "Warum kommt immer 12 heraus? Schreibe oder male.",
      "loesung": "Eine Zahl wird um 1 größer, die andere um 1 kleiner.",
      "niveau": 2,
      "z": 2,
-     "lin": "2"
+     "lin": "2",
+     "typ": "aufgabe"
     },
     {
-     "typ": "paeckchen",
      "anw": "Mache eine Aufgabe mit 10 daraus.",
-     "art": "plus20",
      "aufbau": "zufall",
+     "art": "plus20",
+     "n": 6,
+     "sp": 2,
+     "form": "linie",
+     "reihe": 0,
+     "eigene": "3 + 4\n12 − 5\n6 · 7\n{8} + 5 = 13",
+     "op": "+",
+     "muster": "erster",
+     "bis": "20",
+     "schritt": "1",
+     "pk": 3,
+     "frage": false,
+     "fz": 2,
+     "typ": "paeckchen",
      "items": [
       {
        "t": "9 + 5 = 10 + {} = {}",
@@ -1100,17 +1122,15 @@
        ]
       }
      ],
-     "sp": 2,
-     "n": 6,
      "niveau": 2
     },
     {
-     "typ": "aufgabe",
      "anw": "Finde alle Aufgaben mit 14. Keine Zahl ist größer als 10.",
      "loesung": "4 + 10, 5 + 9, 6 + 8, 7 + 7, 8 + 6, 9 + 5, 10 + 4",
      "niveau": 3,
      "z": 2,
-     "lin": "2"
+     "lin": "2",
+     "typ": "aufgabe"
     }
    ]
   }

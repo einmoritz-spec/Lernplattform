@@ -540,13 +540,13 @@
    },
    "bs": [
     {
-     "typ": "kasten",
      "titel": "Unser Beobachtungsleitfaden",
      "text": "Was **liegt**? (Träger) Was **steht**? (Ständer) Was läuft **schräg**? (Strebe) Die Streben malst du **rot** nach.",
-     "stil": "tipp"
+     "stil": "tipp",
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Fundstelle 1:"
@@ -562,17 +562,24 @@
      "sp": 1,
      "kopf": false,
      "zh": 62,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
      "senk": "oben"
     },
     {
      "typ": "umbruch"
     },
     {
-     "typ": "text",
-     "text": "**Nachbauen und drücken:** Kreuze an."
+     "text": "**Nachbauen und drücken:** Kreuze an.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Aus Pappstreifen gebaut",
@@ -598,24 +605,30 @@
      "zl": 4,
      "sp": 3,
      "kopf": true,
+     "zh": 11,
+     "align": "links",
      "breiten": "inhalt",
-     "zh": 11
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "aufgabe",
      "anw": "Unsere Fundstelle: Ohne die Strebe würde …",
      "loesung": "… das Viereck zur schiefen Form kippen, weil sich die Ecken drehen können.",
-     "z": 3
+     "niveau": 0,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Für Schnelle: Wo hast du ein Viereck ohne Strebe gesehen? Zeichne es, male deine Strebe blau und begründe.",
      "loesung": "Zum Beispiel ein Gestell ohne schräges Teil. Eine Strebe von Ecke zu Ecke teilt es in zwei Dreiecke.",
      "niveau": 3,
-     "z": 2
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        ""
@@ -624,7 +637,12 @@
      "zl": 1,
      "sp": 1,
      "kopf": false,
-     "zh": 55
+     "zh": 55,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     }
    ]
   },
@@ -639,17 +657,22 @@
    },
    "bs": [
     {
-     "typ": "text",
-     "text": "Schau das Bauwerk an. Male die **schrägen Teile rot** in den Umriss. Sieht es anders aus, zeichne Linien dazu."
+     "text": "Schau das Bauwerk an. Male die **schrägen Teile rot** in den Umriss. Sieht es anders aus, zeichne Linien dazu.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "bild",
      "src": "data:image/svg+xml;charset=utf-8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 245' width='600' height='245' font-family='Arial,sans-serif'><g stroke='%238a93a3' stroke-width='6' fill='none'><rect x='20' y='70' width='180' height='120'/><line x1='0' y1='200' x2='220' y2='200'/></g><text x='110' y='232' text-anchor='middle' font-size='22' fill='%231e2633'>Tor oder Zaunfeld</text><g stroke='%238a93a3' stroke-width='6' fill='none'><rect x='260' y='20' width='90' height='180'/><line x1='260' y1='80' x2='350' y2='80'/><line x1='260' y1='140' x2='350' y2='140'/></g><text x='305' y='232' text-anchor='middle' font-size='22' fill='%231e2633'>Mast, Gerüst</text><g stroke='%238a93a3' stroke-width='6' fill='none'><rect x='400' y='80' width='180' height='120'/><line x1='490' y1='80' x2='490' y2='200'/></g><text x='490' y='232' text-anchor='middle' font-size='22' fill='%231e2633'>Unterstand</text></svg>",
      "ratio": 0.41,
-     "breite": 100
+     "breite": 100,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "typ": "bild"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Fundstelle",
@@ -671,13 +694,20 @@
      "zl": 4,
      "sp": 2,
      "kopf": true,
-     "zh": 14
+     "zh": 14,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "aufgabe",
      "anw": "Die Strebe macht das Bauwerk …",
      "loesung": "… fest.",
-     "z": 2
+     "niveau": 0,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   }

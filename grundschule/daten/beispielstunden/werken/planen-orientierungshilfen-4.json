@@ -560,34 +560,36 @@
    },
    "bs": [
     {
-     "typ": "kasten",
      "titel": "Auftrag",
      "text": "Baut eine Stütze aus Wellpappe. Ein Buch steht darin schräg und bleibt 30 Sekunden stehen. Grundplatte höchstens 200 mm mal 150 mm. Kein Kleber, nur stecken und falten.",
      "stil": "info",
-     "id": "b1b1"
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "aufgabe",
      "anw": "Skizze mit allen Maßen in mm. Sternchen: zeichnet Vorder- und Seitenansicht.",
-     "z": 0,
      "loesung": "",
-     "id": "b1b2"
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "linien",
      "z": 14,
      "lin": "k5",
-     "id": "b1b3"
+     "modus": "leer",
+     "text": "",
+     "typ": "linien"
     },
     {
-     "typ": "aufgabe",
      "anw": "Stückliste",
-     "z": 0,
      "loesung": "",
-     "id": "b1b4"
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Nr.",
@@ -629,22 +631,24 @@
      "sp": 5,
      "kopf": true,
      "zh": 10,
+     "align": "links",
      "breiten": "inhalt",
-     "id": "b1b5"
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "umbruch",
-     "id": "b1b6"
+     "typ": "umbruch"
     },
     {
-     "typ": "aufgabe",
      "anw": "Arbeitsschritte (Sternchen: auch das Werkzeug je Schritt)",
-     "z": 0,
      "loesung": "",
-     "id": "b1b7"
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Nr.",
@@ -696,18 +700,21 @@
      "sp": 3,
      "kopf": true,
      "zh": 12,
+     "align": "links",
      "breiten": "inhalt",
-     "id": "b1b8"
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "aufgabe",
      "anw": "Fragezeichen vom Nachbau-Büro",
-     "z": 0,
      "loesung": "",
-     "id": "b1b9"
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Bei welchem Schritt oder Maß?",
@@ -734,14 +741,19 @@
      "sp": 3,
      "kopf": true,
      "zh": 14,
-     "id": "b1b10"
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "aufgabe",
      "anw": "Lag es am Plan oder an der Ausführung? Begründet an einem Beispiel.",
-     "z": 3,
      "loesung": "Am Plan, wenn eine Angabe fehlt oder zweideutig ist. An der Ausführung, wenn die Angabe klar war, aber anders geschnitten oder gesteckt wurde.",
-     "id": "b1b11"
+     "niveau": 0,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   }

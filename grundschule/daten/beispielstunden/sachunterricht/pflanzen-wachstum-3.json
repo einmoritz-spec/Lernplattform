@@ -569,13 +569,12 @@
    },
    "bs": [
     {
-     "typ": "ueberschrift",
      "text": "1. Der Docht-Test",
      "stufe": "2",
-     "align": "links"
+     "align": "links",
+     "typ": "ueberschrift"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Streifen",
@@ -609,30 +608,32 @@
      "zh": 0,
      "align": "links",
      "breiten": "inhalt",
-     "linien": "alle"
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "aufgabe",
      "anw": "Unser Docht ist … Wir nehmen ihn, weil …",
      "loesung": "Zum Beispiel: Unser Docht ist der Fensterputzlappen. Er zieht das Wasser am höchsten.",
      "niveau": 0,
      "z": 1,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "ueberschrift",
      "text": "2. Unser Bauplan",
      "stufe": "2",
-     "align": "links"
+     "align": "links",
+     "typ": "ueberschrift"
     },
     {
-     "typ": "text",
      "text": "Zeichnet links den Topf mit Docht, rechts den ohne Docht. Schreibt dazu: Topf, Glas, Docht, Erde, Wasser.",
      "align": "links",
-     "gr": "normal"
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "",
@@ -645,27 +646,28 @@
      "zh": 40,
      "align": "links",
      "breiten": "gleich",
-     "linien": "alle"
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "aufgabe",
      "anw": "Was ist bei beiden Töpfen gleich? Was ist anders?",
      "loesung": "Gleich: Topf, Erde, Pflanze, Platz, Wasser oben und im Glas. Anders: nur der Docht.",
      "niveau": 0,
      "z": 2,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
      "typ": "umbruch"
     },
     {
-     "typ": "ueberschrift",
      "text": "3. Vorhersage und Messung",
      "stufe": "2",
-     "align": "links"
+     "align": "links",
+     "typ": "ueberschrift"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "",
@@ -699,31 +701,33 @@
      "zh": 14,
      "align": "links",
      "breiten": "inhalt",
-     "linien": "alle"
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "aufgabe",
      "anw": "Unsere Vorhersage für Montag:",
      "loesung": "Zum Beispiel: Die Erde im Docht-Topf bleibt feucht. Der Vergleichstopf ist trocken.",
      "niveau": 0,
      "z": 2,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Übungsglas: Am Anfang waren 300 ml darin. Wie viel wurde verbraucht? Lies ab und rechne.",
      "loesung": "Zum Beispiel: Noch 210 ml. 300 ml minus 210 ml sind 90 ml.",
      "niveau": 1,
      "z": 1,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Ferienaufgabe: So viel wird in 3 Tagen verbraucht wie beim Übungsglas. Ihr seid 9 Tage weg. Reichen 300 ml?",
      "loesung": "Bei 90 ml in 3 Tagen sind es in 9 Tagen 270 ml. Das reicht. Bei mehr als 100 ml in 3 Tagen reicht es nicht.",
      "niveau": 3,
      "z": 3,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   }

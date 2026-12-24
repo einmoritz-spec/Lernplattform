@@ -699,11 +699,13 @@
    },
    "bs": [
     {
-     "typ": "text",
-     "text": "Wer hat es dir verraten? Kreuze an."
+     "text": "Wer hat es dir verraten? Kreuze an.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Runde",
@@ -733,22 +735,28 @@
      "zl": 4,
      "sp": 4,
      "kopf": true,
-     "kopfSp": true,
      "zh": 14,
      "align": "mitte",
-     "breiten": "gleich"
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": true
     },
     {
-     "typ": "kasten",
-     "stil": "rahmen",
      "titel": "Mein Räuberhauptmann",
-     "text": " \n \n \n \n \n \n \n \n \n \n "
+     "text": " \n \n \n \n \n \n \n \n \n \n ",
+     "stil": "rahmen",
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "aufgabe",
      "anw": "Deine Oma sieht nicht gut. Womit zeigst du ihr die Geschichte? Warum?",
+     "loesung": "Mit dem Hörspiel, weil sie nur zuhören muss.",
+     "niveau": 0,
      "z": 2,
-     "loesung": "Mit dem Hörspiel, weil sie nur zuhören muss."
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   }

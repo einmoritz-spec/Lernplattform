@@ -625,14 +625,13 @@
    },
    "bs": [
     {
-     "typ": "text",
      "text": "**1. Unser Ärger.** Kreuzt einen an.",
      "align": "links",
      "gr": "normal",
-     "zeilenNr": false
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "☐",
@@ -662,17 +661,17 @@
      "align": "links",
      "breiten": "inhalt",
      "linien": "alle",
-     "farbe": "grau"
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "text",
      "text": "**2. So sieht unser Helfer aus.** Oben der ganze Helfer, unten das wichtigste Teil groß.",
      "align": "links",
      "gr": "normal",
-     "zeilenNr": false
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        " "
@@ -688,17 +687,17 @@
      "align": "links",
      "breiten": "gleich",
      "linien": "alle",
-     "farbe": "grau"
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "text",
      "text": "**3. Das holen wir.**",
      "align": "links",
      "gr": "normal",
-     "zeilenNr": false
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "☐ Karton",
@@ -718,20 +717,20 @@
      "align": "links",
      "breiten": "gleich",
      "linien": "innen",
-     "farbe": "grau"
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
      "typ": "umbruch"
     },
     {
-     "typ": "text",
      "text": "**4. Der Test.** Lest eure Prüfkarte.",
      "align": "links",
      "gr": "normal",
-     "zeilenNr": false
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "",
@@ -753,30 +752,32 @@
      "align": "links",
      "breiten": "inhalt",
      "linien": "alle",
-     "farbe": "grau"
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "aufgabe",
      "anw": "Das haben wir geändert:",
      "loesung": "Beispiel: Wir haben den Boden breiter gemacht.",
      "niveau": 0,
      "z": 2,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Ein Nachteil ist … Das zeichnen oder schreiben wir für die nächste Version:",
      "loesung": "Beispiel: Der Halter braucht jetzt viel Platz. Er soll einen schmalen, schweren Fuß bekommen.",
      "niveau": 3,
      "z": 3,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "ueberschrift",
-     "text": "Erfinderausweis"
+     "text": "Erfinderausweis",
+     "stufe": "1",
+     "align": "links",
+     "typ": "ueberschrift"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Unser Helfer heißt:",
@@ -798,7 +799,8 @@
      "align": "links",
      "breiten": "inhalt",
      "linien": "alle",
-     "farbe": "grau"
+     "farbe": "grau",
+     "typ": "tabelle"
     }
    ]
   }

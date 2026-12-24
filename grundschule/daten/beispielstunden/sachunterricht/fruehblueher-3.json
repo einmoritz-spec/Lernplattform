@@ -621,12 +621,14 @@
    },
    "bs": [
     {
-     "typ": "aufgabe",
      "anw": "Schau mit der Lupe auf die Schnittflächen. Zeichne, was du siehst.",
-     "z": 0
+     "loesung": "",
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Küchenzwiebel",
@@ -639,16 +641,22 @@
      "sp": 4,
      "kopf": false,
      "zh": 32,
-     "senk": "oben",
-     "align": "mitte"
-    },
-    {
-     "typ": "aufgabe",
-     "anw": "Vergleicht in der Gruppe und füllt die Tabelle aus.",
-     "z": 0
-    },
-    {
+     "align": "mitte",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
      "typ": "tabelle",
+     "senk": "oben"
+    },
+    {
+     "anw": "Vergleicht in der Gruppe und füllt die Tabelle aus.",
+     "loesung": "",
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
      "zellen": [
       [
        "Merkmal",
@@ -678,16 +686,23 @@
      "zl": 4,
      "sp": 4,
      "kopf": true,
-     "kopfSp": true,
-     "zh": 10
-    },
-    {
-     "typ": "aufgabe",
-     "anw": "Baut euren Schlüssel. Schreibt eure zwei Fragen und die Namen auf.",
-     "z": 0
-    },
-    {
+     "zh": 10,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
      "typ": "tabelle",
+     "kopfSp": true
+    },
+    {
+     "anw": "Baut euren Schlüssel. Schreibt eure zwei Fragen und die Namen auf.",
+     "loesung": "",
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
      "zellen": [
       [
        "Unsere Ja-Nein-Frage",
@@ -709,21 +724,27 @@
      "sp": 3,
      "kopf": true,
      "zh": 16,
-     "breiten": "inhalt"
+     "align": "links",
+     "breiten": "inhalt",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "aufgabe",
-     "niveau": 1,
      "anw": "Schreibe für den Krokus den Weg durch den Schlüssel auf.",
+     "loesung": "Zum Beispiel: Frage 1 nein, Frage 2 nein: Knolle.",
+     "niveau": 1,
      "z": 1,
-     "loesung": "Zum Beispiel: Frage 1 nein, Frage 2 nein: Knolle."
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
-     "niveau": 3,
      "anw": "Ingwer und Kartoffel speichern auch. Warum sind sie keine Frühblüher?",
+     "loesung": "Sie treiben bei uns nicht schon im zeitigen Frühjahr aus und blühen dann.",
+     "niveau": 3,
      "z": 2,
-     "loesung": "Sie treiben bei uns nicht schon im zeitigen Frühjahr aus und blühen dann."
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   }

@@ -180,8 +180,8 @@
   const RESERVE = "Didaktische Reserve";
   function artikulation(p) {
     const sp = spalten(p), [lk, ki] = BESCHRIFTUNG[sp.beschriftung] || BESCHRIFTUNG.kurz, { uhr, tzText } = L();
-    const sps = [["zeit", "Zeit", 1], ["phase", "Phase", 1.45], ["lehrer", lk, 3], ["kinder", ki, 3], ["sozial", "Sozialform", 1.35],
-      sp.methode && ["methode", "Methode", 1.55], sp.medien && ["medien", "Medien / Material", 1.75], sp.kommentar && ["kommentar", koName(), 2.4], sp.kommentarAp && ["kommentarAp", "Allgemeinpädagogischer Kommentar", 2.4]].filter(Boolean);
+    const sps = [["zeit", "Zeit", 1], ["phase", "Phase", 1.6], ["lehrer", lk, 3.9], ["kinder", ki, 3.7], ["sozial", "Sozialform", 1.3],
+      sp.methode && ["methode", "Methode", 1.4], sp.medien && ["medien", "Medien / Material", 1.7], sp.kommentar && ["kommentar", koName(), 2.2], sp.kommentarAp && ["kommentarAp", "Allgemeinpädagogischer Kommentar", 2.4]].filter(Boolean);
     let z = 0;
     const zeilen = [...p.phasen, ...(p.reserve ? [p.reserve] : [])].map(x => {
       const von = z, res = x === p.reserve; if (!res) z += +x.min || 0;

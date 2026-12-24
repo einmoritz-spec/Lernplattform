@@ -627,18 +627,19 @@
    },
    "bs": [
     {
-     "typ": "kasten",
      "titel": "Spickzettel",
      "text": "1 kg = 1000 g · 1 l = 1000 ml · EL = Esslöffel · Rechne jede Zutat mit derselben Zahl.",
-     "stil": "tipp"
+     "stil": "tipp",
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "ueberschrift",
      "text": "1. Umrechnen",
-     "stufe": "3"
+     "stufe": "3",
+     "align": "links",
+     "typ": "ueberschrift"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Zutat",
@@ -674,22 +675,29 @@
      "zl": 5,
      "sp": 4,
      "kopf": true,
-     "kopfSp": true,
-     "zh": 9
+     "zh": 9,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": true
     },
     {
-     "typ": "aufgabe",
      "anw": "Einkauf für 24: Quark gibt es in Bechern zu 500 g, Milch in Packungen zu 1 l. Was kaufst du? Was bleibt übrig?",
      "loesung": "3 Becher Quark, nichts bleibt übrig. 1 l Milch, 400 ml bleiben übrig.",
-     "z": 2
+     "niveau": 0,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "ueberschrift",
      "text": "2. Unsere Gruppenportion für 4",
-     "stufe": "3"
+     "stufe": "3",
+     "align": "links",
+     "typ": "ueberschrift"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Zutat",
@@ -716,15 +724,21 @@
      "zl": 3,
      "sp": 5,
      "kopf": true,
-     "kopfSp": true,
-     "zh": 9
+     "zh": 9,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": true
     },
     {
-     "typ": "aufgabe",
      "anw": "Ihr seid 30: Rechne alle vier Zutaten um und erkläre deinen Weg.",
      "loesung": "30 = 28 + 2. 28 ist 7-mal 4, 2 ist die Hälfte von 4, also 7,5-mal: 1875 g Quark, 750 ml Milch, 1500 g Obst, 7½ EL Honig.",
      "niveau": 3,
-     "z": 4
+     "z": 4,
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   }

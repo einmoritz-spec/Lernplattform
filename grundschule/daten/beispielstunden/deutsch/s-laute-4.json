@@ -598,11 +598,13 @@
    },
    "bs": [
     {
-     "typ": "text",
-     "text": "Schau dir ein Haus an. Merke dir das Wort. Geh an deinen Platz und schreibe es zur Hausnummer. Dann geh zurück und vergleiche."
+     "text": "Schau dir ein Haus an. Merke dir das Wort. Geh an deinen Platz und schreibe es zur Hausnummer. Dann geh zurück und vergleiche.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Nr.",
@@ -665,22 +667,27 @@
      "sp": 6,
      "kopf": true,
      "zh": 14,
+     "align": "mitte",
      "breiten": "inhalt",
-     "align": "mitte"
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "aufgabe",
      "anw": "Schreibe einen Unsinnsatz mit zwei ß-Wörtern.",
      "loesung": "Ein großer Fuß geht auf der Straße.",
+     "niveau": 2,
      "z": 2,
-     "niveau": 2
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Schreibe noch einen mit drei ß-Wörtern.",
      "loesung": "Ein süßer Kloß hat draußen Spaß.",
+     "niveau": 3,
      "z": 2,
-     "niveau": 3
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   }

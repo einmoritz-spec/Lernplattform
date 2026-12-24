@@ -587,12 +587,14 @@
    },
    "bs": [
     {
-     "typ": "aufgabe",
      "anw": "Füllt den Plan zusammen aus. Jedes Kind schreibt ihn auf sein Blatt. Nur Stichwörter. Ihr erzählt in der Vergangenheit.",
-     "z": 0
+     "loesung": "",
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Planfeld",
@@ -630,36 +632,46 @@
      "zl": 8,
      "sp": 2,
      "kopf": true,
+     "zh": 22,
+     "align": "links",
      "breiten": "gleich",
-     "zh": 22
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "aufgabe",
      "anw": "Mein Teil ist (ankreuzen): Anfang ○  Mitte ○  Schluss ○",
-     "z": 0
+     "loesung": "",
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
      "typ": "umbruch"
     },
     {
-     "typ": "aufgabe",
      "anw": "Schreibe deinen Teil. Schau dabei nur auf den Plan.",
+     "loesung": "",
+     "niveau": 1,
      "z": 10,
      "lin": "3",
-     "niveau": 1
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Zusatz für die Mitte: Baue eine Überraschung ein, die der Schluss auflösen kann.",
+     "loesung": "",
+     "niveau": 3,
      "z": 3,
      "lin": "3",
-     "niveau": 3
+     "typ": "aufgabe"
     },
     {
-     "typ": "kasten",
      "titel": "Nahtstellen prüfen",
      "text": "○ Heißt die Figur überall gleich?\n○ Spielt es am selben Ort?\n○ Steht alles in der Vergangenheit?\n○ Passt der erste Satz zum letzten Satz davor?",
-     "stil": "tipp"
+     "stil": "tipp",
+     "align": "links",
+     "typ": "kasten"
     }
    ]
   }

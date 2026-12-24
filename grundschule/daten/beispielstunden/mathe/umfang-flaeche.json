@@ -504,7 +504,9 @@
      "figurArt": "motiv",
      "motiv": "",
      "stufe": "mittel",
-     "typ": "punktfeld"
+     "typ": "punktfeld",
+     "motivName": "",
+     "figur": []
     },
     {
      "text": "Trage jedes Gehege ein.",
@@ -595,7 +597,9 @@
      "figurArt": "motiv",
      "motiv": "",
      "stufe": "mittel",
-     "typ": "punktfeld"
+     "typ": "punktfeld",
+     "motivName": "",
+     "figur": []
     },
     {
      "anw": "Du hast 16 Stäbchen. Welches Rechteck bietet am meisten Platz? Probiere und begründe.",

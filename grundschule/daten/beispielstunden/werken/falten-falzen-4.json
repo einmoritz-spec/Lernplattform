@@ -540,11 +540,13 @@
    },
    "bs": [
     {
-     "typ": "text",
-     "text": "**Reißprobe:** Ist der Riss **glatt** oder **fransig**?"
+     "text": "**Reißprobe:** Ist der Riss **glatt** oder **fransig**?",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Papier",
@@ -565,15 +567,22 @@
      "zl": 3,
      "sp": 3,
      "kopf": true,
-     "kopfSp": true,
-     "zh": 12
-    },
-    {
-     "typ": "text",
-     "text": "**Feuchtprobe:** Zeichne dein Quadrat mit der Rolle. Male einen Pfeil längs der Rolle."
-    },
-    {
+     "zh": 12,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
      "typ": "tabelle",
+     "kopfSp": true
+    },
+    {
+     "text": "**Feuchtprobe:** Zeichne dein Quadrat mit der Rolle. Male einen Pfeil längs der Rolle.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
+    },
+    {
      "zellen": [
       [
        ""
@@ -582,14 +591,21 @@
      "zl": 1,
      "sp": 1,
      "kopf": false,
-     "zh": 40
+     "zh": 40,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "text",
-     "text": "**Falzprobe:** Fahre mit dem Finger über jede Kante."
+     "text": "**Falzprobe:** Fahre mit dem Finger über jede Kante.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Falz",
@@ -615,27 +631,47 @@
      "zl": 5,
      "sp": 2,
      "kopf": true,
-     "kopfSp": true,
-     "zh": 14
+     "zh": 14,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": true
     },
     {
      "typ": "umbruch"
     },
     {
-     "typ": "lueckentext",
      "anw": "**Merke:** Setze die Wörter ein.",
      "text": "Die Fasern im Papier liegen meist in einer [Richtung]. Sie heißt [Laufrichtung]. Längs dazu reißt Papier [glatt], quer dazu [fransig]. Längs dazu lässt es sich [leichter] falzen. Die Rolle der Feuchtprobe liegt [längs] zur Laufrichtung.",
-     "speicher": true
+     "speicher": true,
+     "laenge": "gleich",
+     "reihe": [
+      1,
+      2,
+      4,
+      5,
+      0,
+      3
+     ],
+     "extra": false,
+     "extraAnz": 3,
+     "extraText": "",
+     "gsgl": "",
+     "lzahl": 4,
+     "typ": "lueckentext"
     },
     {
-     "typ": "bild",
      "src": "data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 520 260' width='520' height='260' font-family='Arial,sans-serif'%3E%3Crect x='60' y='30' width='420' height='180' fill='%23fff' stroke='%231e2633' stroke-width='3'/%3E%3Cline x1='60' y1='120' x2='480' y2='120' stroke='%231e2633' stroke-width='2' stroke-dasharray='12 8'/%3E%3Ctext x='270' y='112' text-anchor='middle' font-size='20' fill='%231e2633'%3EFalte in der Mitte%3C/text%3E%3Cline x1='160' y1='70' x2='380' y2='70' stroke='%232d6cdf' stroke-width='4'/%3E%3Cpolygon points='380,60 405,70 380,80' fill='%232d6cdf'/%3E%3Ctext x='270' y='55' text-anchor='middle' font-size='20' fill='%232d6cdf'%3ELaufrichtung%3C/text%3E%3Ctext x='270' y='180' text-anchor='middle' font-size='22' fill='%231e2633'%3EName%3C/text%3E%3Ctext x='270' y='245' text-anchor='middle' font-size='24' fill='%231e2633'%3E21 cm%3C/text%3E%3Ctext x='30' y='125' text-anchor='middle' font-size='24' fill='%231e2633' transform='rotate(-90 30 125)'%3E15 cm%3C/text%3E%3Ctext x='505' y='75' text-anchor='middle' font-size='17' fill='%231e2633' transform='rotate(90 505 75)'%3E7,5 cm%3C/text%3E%3Ctext x='505' y='165' text-anchor='middle' font-size='17' fill='%231e2633' transform='rotate(90 505 165)'%3E7,5 cm%3C/text%3E%3C/svg%3E",
      "ratio": 0.5,
      "breite": 80,
-     "unter": "So wird dein Tischaufsteller"
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "So wird dein Tischaufsteller",
+     "typ": "bild"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Prüfe deinen Aufsteller",
@@ -661,21 +697,28 @@
      "zl": 4,
      "sp": 3,
      "kopf": true,
+     "zh": 10,
+     "align": "links",
      "breiten": "inhalt",
-     "zh": 10
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "aufgabe",
      "anw": "Meine Falte läuft mit den Fasern, weil …",
      "loesung": "… sich der Karton so leichter falzen lässt und die Kante glatter wird.",
-     "z": 2
+     "niveau": 0,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Für Schnelle: Bestimme die Laufrichtung eines Verpackungskartons. Welche Probe nimmst du? Warum?",
      "loesung": "Zum Beispiel die Biegeprobe an einem quadratischen Stück: Karton ist zum Reißen zu fest und rollt sich nur langsam.",
      "niveau": 3,
-     "z": 3
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   }

@@ -556,21 +556,23 @@
    },
    "bs": [
     {
-     "typ": "text",
      "text": "Mats bleibt vor dem Zaun stehen. Dahinter wedelt Bella, die alte Hündin von Frau Yilmaz. „Na, ihr zwei“, sagt Frau Yilmaz. Sie sitzt auf der Treppe, ihr linkes Bein steckt in einem dicken Verband.\n\nZu Hause legt Mats einen Zettel auf den Küchentisch: Gründe für einen Hund. Es sind sieben. Mama liest alle sieben. Dann reibt sie sich die Augen. „Wir haben zwei Zimmer“, sagt sie, „und ich komme erst um sechs. Wer geht mittags mit dem Hund raus?“ „Ich!“ „Du bist bis drei in der Schule. So lange kann ein Hund nicht allein bleiben.“ Mats faltet den Zettel ganz klein und steckt ihn in die Hosentasche.\n\nAm Abend hört er durch die Wand, wie Mama telefoniert. „Er wünscht es sich so sehr. Aber ich weiß nicht, wie das gehen soll.“\n\nAm nächsten Tag steht er wieder am Zaun. Bella legt den Kopf auf seine Schuhe. Frau Yilmaz seufzt: „Sie muss dringend laufen. Ich kann im Moment nicht.“ Mats greift in seine Hosentasche. Dort steckt noch der Zettel.",
-     "gr": "normal"
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "kasten",
      "titel": "Drei Enden",
      "text": "**A** In der Nacht findet Mats im Hof einen glitzernden Stein. Er wünscht sich einen Hund. Am Morgen sitzt ein kleiner Hund vor seinem Bett, und niemand wundert sich.\n**B** Mama gewinnt im Lotto. Eine Woche später ziehen sie in ein Haus mit Garten. Mama hört auf zu arbeiten, und Mats darf sich drei Hunde aussuchen.\n**C** Mats fragt Frau Yilmaz, ob er Bella nachmittags ausführen darf. Mama ruft bei ihr an und sagt Ja. Ein eigener Hund ist das nicht. Aber um halb vier wartet Bella schon am Zaun.",
-     "stil": "rahmen"
+     "stil": "rahmen",
+     "align": "links",
+     "typ": "kasten"
     },
     {
      "typ": "umbruch"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Schluss",
@@ -596,28 +598,36 @@
      "zl": 4,
      "sp": 3,
      "kopf": true,
-     "kopfSp": true,
-     "zh": 16
+     "zh": 16,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": true
     },
     {
-     "typ": "aufgabe",
      "anw": "★ Führe deinen Lieblingsschluss mit zwei Sätzen weiter. ★★ Schreibe einen eigenen Schluss. ★★★ Lass Mama erst einen Einwand sagen, den dein Schluss beantwortet.",
      "loesung": "Zum Beispiel: Mama sagt: „Und wenn Frau Yilmaz wieder gesund ist?“ Mats fragt Frau Yilmaz. Sie sagt: „Dann gehen wir sonntags zusammen.“",
      "niveau": 0,
-     "z": 9
+     "z": 9,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "kasten",
      "titel": "Testlesen",
      "text": "Das glaube ich dir, weil …\nDas ist mir zu leicht, weil …",
-     "stil": "tipp"
+     "stil": "tipp",
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "aufgabe",
      "anw": "Rückmeldung beim Testlesen:",
      "loesung": "Zum Beispiel: Das glaube ich dir, weil Mama nicht einfach Ja sagt.",
      "niveau": 0,
-     "z": 2
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   }

@@ -625,7 +625,6 @@
    },
    "bs": [
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "",
@@ -715,17 +714,20 @@
      "align": "mitte",
      "breiten": "gleich",
      "linien": "alle",
-     "farbe": "grau"
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
      "typ": "umbruch"
     },
     {
-     "typ": "text",
-     "text": "**Unsere Rätsellücke:** Lege zwei Teile nebeneinander. Umfahre nur den Außenrand.\nSchreibe die zwei Buchstaben auf die Rückseite. Dann tauscht."
+     "text": "**Unsere Rätsellücke:** Lege zwei Teile nebeneinander. Umfahre nur den Außenrand.\nSchreibe die zwei Buchstaben auf die Rückseite. Dann tauscht.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "",
@@ -795,7 +797,8 @@
      "align": "mitte",
      "breiten": "gleich",
      "linien": "alle",
-     "farbe": "grau"
+     "farbe": "grau",
+     "typ": "tabelle"
     }
    ]
   }

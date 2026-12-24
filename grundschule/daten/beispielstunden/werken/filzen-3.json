@@ -574,28 +574,34 @@
    },
    "bs": [
     {
-     "typ": "bild",
      "src": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 182 162' width='182' height='162'%3E%3Crect x='11' y='1' width='160' height='160' fill='none' stroke='%23222' stroke-width='0.8' stroke-dasharray='5 3'/%3E%3Ctext x='91' y='78' font-family='sans-serif' font-size='9' text-anchor='middle' fill='%23888'%3EHier liegt deine Wolle.%3C/text%3E%3Ctext x='91' y='92' font-family='sans-serif' font-size='9' text-anchor='middle' fill='%23888'%3EJede Seite ist 16 cm lang.%3C/text%3E%3C/svg%3E",
      "ratio": 0.8901,
-     "breite": 100
+     "breite": 100,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "typ": "bild"
     },
     {
      "typ": "umbruch"
     },
     {
-     "typ": "aufgabe",
      "anw": "Male das Motiv, das du auf deinen Filz legen willst.",
      "loesung": "Eine eigene große Form.",
+     "niveau": 0,
      "z": 2,
-     "lin": "0"
+     "lin": "0",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Miss deinen Filz. Schreibe die Zahlen auf.",
-     "z": 0
+     "loesung": "",
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Seite",
@@ -631,33 +637,48 @@
      "zl": 5,
      "sp": 4,
      "kopf": true,
-     "zh": 10
+     "zh": 10,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "lueckentext",
      "anw": "Mein Satz:",
      "text": "Mein Filz ist jetzt [3] cm kleiner.",
-     "speicher": false
+     "speicher": false,
+     "laenge": "gleich",
+     "reihe": [
+      0
+     ],
+     "extra": false,
+     "extraAnz": 3,
+     "extraText": "",
+     "gsgl": "",
+     "lzahl": 4,
+     "typ": "lueckentext"
     },
     {
-     "typ": "aufgabe",
-     "niveau": 3,
      "anw": "Schätze vor dem Filzen: Wie viele Zentimeter ist eine Seite am Ende lang?",
+     "loesung": "",
+     "niveau": 3,
      "z": 1,
-     "lin": "2"
+     "lin": "2",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
-     "niveau": 3,
      "anw": "Miss auch die anderen zwei Seiten. Warum ist der Filz kleiner? Ich vermute:",
      "loesung": "Zum Beispiel: Die Fasern haben sich verhakt und enger zusammengezogen.",
+     "niveau": 3,
      "z": 2,
-     "lin": "2"
+     "lin": "2",
+     "typ": "aufgabe"
     },
     {
-     "typ": "selbst",
      "text": "So gut ist mein Teppich gelungen:",
-     "art": "smileys"
+     "art": "smileys",
+     "typ": "selbst"
     }
    ]
   }

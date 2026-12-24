@@ -502,14 +502,13 @@
    },
    "bs": [
     {
-     "typ": "kasten",
      "titel": "So spreche ich bei 761 − 283",
      "text": "Einer: 1 minus 3 geht nicht. Ich tausche 1 Zehner in 10 Einer. 11 minus 3 gleich 8.\nZehner: 5 minus 8 geht nicht. Ich tausche 1 Hunderter in 10 Zehner. 15 minus 8 gleich 7.\nHunderter: 6 minus 2 gleich 4. Ergebnis: 478.",
-     "stil": "merk"
+     "stil": "merk",
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "tabelle",
-     "anw": "Rechne 652 − 178. Streiche oben durch und schreibe die neuen Zahlen darüber. Ebenso 934 − 567.",
      "zellen": [
       [
        "Stelle",
@@ -565,21 +564,29 @@
      "zl": 5,
      "sp": 8,
      "kopf": true,
+     "zh": 8,
      "align": "mitte",
-     "zh": 8
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "anw": "Rechne 652 − 178. Streiche oben durch und schreibe die neuen Zahlen darüber. Ebenso 934 − 567."
     },
     {
-     "typ": "aufgabe",
      "anw": "Lege 652 − 178 mit Material. Warum ist die Aufgabe nach dem Tauschen noch dieselbe?",
      "loesung": "Ich tausche nur um. 1 Zehner sind 10 Einer. Die obere Zahl bleibt gleich groß.",
-     "z": 3
+     "niveau": 0,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Für Schnelle: Rechne 903 − 456 und erkläre die Stelle mit der 0.",
      "loesung": "447. Bei den Zehnern liegt nichts: erst 1 Hunderter in 10 Zehner tauschen, dann 1 Zehner in 10 Einer.",
+     "niveau": 3,
      "z": 3,
-     "niveau": 3
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   },
@@ -594,15 +601,24 @@
    },
    "bs": [
     {
-     "typ": "kasten",
      "titel": "So spreche ich bei 761 − 283",
      "text": "Einer: 3 plus wie viel gleich 11? 8. Ich schreibe 8 und übertrage 1.\nZehner: 9 plus wie viel gleich 16? 7. Ich schreibe 7 und übertrage 1.\nHunderter: 3 plus wie viel gleich 7? 4. Ergebnis: 478.",
-     "stil": "merk"
+     "stil": "merk",
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "schriftlich",
      "anw": "Rechne mit deinem Verfahren. Sprich dabei leise mit.",
+     "aufbau": "zufall",
      "op": "−",
+     "n": 2,
+     "stellen": 3,
+     "summanden": 2,
+     "zweistellig": false,
+     "mitRest": false,
+     "frage": false,
+     "fz": 2,
+     "typ": "schriftlich",
      "items": [
       {
        "zs": [
@@ -619,21 +635,23 @@
      ],
      "eigenAn": true,
      "eigSchr": "652 − 178\n934 − 567",
-     "n": 2,
      "plusZ": 1
     },
     {
-     "typ": "aufgabe",
      "anw": "Zeige 652 − 178 am Rechenstrich. Was bedeutet die kleine Übertrags-Eins?",
      "loesung": "Die Eins entsteht, wenn ich über den nächsten Zehner oder Hunderter springe. Sie zählt an der nächsten Stelle zur unteren Zahl dazu.",
-     "z": 3
+     "niveau": 0,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Für Schnelle: Rechne 903 − 456 und erkläre die Stelle mit der 0.",
      "loesung": "447. Von 6 bis 13 sind es 7. Bei den Zehnern heißt es dann 6 plus wie viel gleich 10? 4.",
+     "niveau": 3,
      "z": 3,
-     "niveau": 3
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   },
@@ -648,14 +666,13 @@
    },
    "bs": [
     {
-     "typ": "kasten",
      "titel": "So spreche ich bei 761 − 283",
      "text": "Einer: 3 bis 1 geht nicht. Ich gebe oben 10 Einer und unten 1 Zehner dazu. 3 plus 8 gleich 11.\nZehner: 9 bis 6 geht nicht. Ich gebe oben 10 Zehner und unten 1 Hunderter dazu. 9 plus 7 gleich 16.\nHunderter: 3 plus 4 gleich 7. Ergebnis: 478.",
-     "stil": "merk"
+     "stil": "merk",
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "tabelle",
-     "anw": "Rechne 652 − 178. Trage ein, was du oben und unten dazugibst. Ebenso 934 − 567.",
      "zellen": [
       [
        "Stelle",
@@ -721,21 +738,29 @@
      "zl": 6,
      "sp": 8,
      "kopf": true,
+     "zh": 8,
      "align": "mitte",
-     "zh": 8
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "anw": "Rechne 652 − 178. Trage ein, was du oben und unten dazugibst. Ebenso 934 − 567."
     },
     {
-     "typ": "aufgabe",
      "anw": "Rechne 94 − 48 und (94 + 10) − (48 + 10). Lege beides. Warum darfst du beide Zahlen verändern?",
      "loesung": "Beide Male 46. Werden beide Zahlen um gleich viel größer, bleibt der Unterschied gleich.",
-     "z": 3
+     "niveau": 0,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Für Schnelle: Rechne 903 − 456 und erkläre die Stelle mit der 0.",
      "loesung": "447. Du gibst bei den Zehnern oben 10 Zehner und unten 1 Hunderter dazu. Die 0 ist dann 10 Zehner.",
+     "niveau": 3,
      "z": 3,
-     "niveau": 3
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   }

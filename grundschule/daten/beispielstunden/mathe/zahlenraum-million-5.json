@@ -503,64 +503,63 @@
    },
    "bs": [
     {
-     "typ": "aufgabe",
      "anw": "„Rund 40“, auf Zehner gerundet. Male alle passenden Zahlen an.",
      "loesung": "35 bis 44",
      "niveau": 1,
      "z": 0,
-     "lin": "3"
+     "lin": "3",
+     "typ": "aufgabe"
     },
     {
-     "typ": "bild",
      "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NDAgNzAiPjxsaW5lIHgxPSIyMCIgeTE9IjMwIiB4Mj0iNjIwIiB5Mj0iMzAiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIyIi8+PGxpbmUgeDE9IjIwLjAiIHkxPSIyMCIgeDI9IjIwLjAiIHkyPSI0MCIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjIiLz48dGV4dCB4PSIyMC4wIiB5PSI2MCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTciIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiMyMjIiPjMwPC90ZXh0PjxsaW5lIHgxPSI1MC4wIiB5MT0iMjQiIHgyPSI1MC4wIiB5Mj0iMzYiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIxIi8+PGxpbmUgeDE9IjgwLjAiIHkxPSIyNCIgeDI9IjgwLjAiIHkyPSIzNiIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjEiLz48bGluZSB4MT0iMTEwLjAiIHkxPSIyNCIgeDI9IjExMC4wIiB5Mj0iMzYiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIxIi8+PGxpbmUgeDE9IjE0MC4wIiB5MT0iMjQiIHgyPSIxNDAuMCIgeTI9IjM2IiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMSIvPjxsaW5lIHgxPSIxNzAuMCIgeTE9IjIwIiB4Mj0iMTcwLjAiIHkyPSI0MCIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjIiLz48dGV4dCB4PSIxNzAuMCIgeT0iNjAiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIiBmb250LXNpemU9IjE3IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjMjIyIj4zNTwvdGV4dD48bGluZSB4MT0iMjAwLjAiIHkxPSIyNCIgeDI9IjIwMC4wIiB5Mj0iMzYiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIxIi8+PGxpbmUgeDE9IjIzMC4wIiB5MT0iMjQiIHgyPSIyMzAuMCIgeTI9IjM2IiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMSIvPjxsaW5lIHgxPSIyNjAuMCIgeTE9IjI0IiB4Mj0iMjYwLjAiIHkyPSIzNiIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjEiLz48bGluZSB4MT0iMjkwLjAiIHkxPSIyNCIgeDI9IjI5MC4wIiB5Mj0iMzYiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIxIi8+PGxpbmUgeDE9IjMyMC4wIiB5MT0iMjAiIHgyPSIzMjAuMCIgeTI9IjQwIiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMiIvPjx0ZXh0IHg9IjMyMC4wIiB5PSI2MCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTciIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiMyMjIiPjQwPC90ZXh0PjxsaW5lIHgxPSIzNTAuMCIgeTE9IjI0IiB4Mj0iMzUwLjAiIHkyPSIzNiIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjEiLz48bGluZSB4MT0iMzgwLjAiIHkxPSIyNCIgeDI9IjM4MC4wIiB5Mj0iMzYiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIxIi8+PGxpbmUgeDE9IjQxMC4wIiB5MT0iMjQiIHgyPSI0MTAuMCIgeTI9IjM2IiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMSIvPjxsaW5lIHgxPSI0NDAuMCIgeTE9IjI0IiB4Mj0iNDQwLjAiIHkyPSIzNiIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjEiLz48bGluZSB4MT0iNDcwLjAiIHkxPSIyMCIgeDI9IjQ3MC4wIiB5Mj0iNDAiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIyIi8+PHRleHQgeD0iNDcwLjAiIHk9IjYwIiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiIgZm9udC1zaXplPSIxNyIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzIyMiI+NDU8L3RleHQ+PGxpbmUgeDE9IjUwMC4wIiB5MT0iMjQiIHgyPSI1MDAuMCIgeTI9IjM2IiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMSIvPjxsaW5lIHgxPSI1MzAuMCIgeTE9IjI0IiB4Mj0iNTMwLjAiIHkyPSIzNiIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjEiLz48bGluZSB4MT0iNTYwLjAiIHkxPSIyNCIgeDI9IjU2MC4wIiB5Mj0iMzYiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIxIi8+PGxpbmUgeDE9IjU5MC4wIiB5MT0iMjQiIHgyPSI1OTAuMCIgeTI9IjM2IiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMSIvPjxsaW5lIHgxPSI2MjAuMCIgeTE9IjIwIiB4Mj0iNjIwLjAiIHkyPSI0MCIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjIiLz48dGV4dCB4PSI2MjAuMCIgeT0iNjAiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIiBmb250LXNpemU9IjE3IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjMjIyIj41MDwvdGV4dD48L3N2Zz4=",
      "ratio": 0.11,
      "breite": 100,
      "align": "mitte",
      "rahmen": false,
-     "unter": ""
+     "unter": "",
+     "typ": "bild"
     },
     {
-     "typ": "aufgabe",
      "anw": "„Rund 300“, auf Hunderter gerundet. Male den Bereich an. Kleinste und größte Zahl?",
      "loesung": "Kleinste Zahl 250, größte Zahl 349",
      "niveau": 2,
      "z": 1,
-     "lin": "3"
+     "lin": "3",
+     "typ": "aufgabe"
     },
     {
-     "typ": "bild",
      "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NDAgNzAiPjxsaW5lIHgxPSIyMCIgeTE9IjMwIiB4Mj0iNjIwIiB5Mj0iMzAiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIyIi8+PGxpbmUgeDE9IjIwLjAiIHkxPSIyMCIgeDI9IjIwLjAiIHkyPSI0MCIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjIiLz48dGV4dCB4PSIyMC4wIiB5PSI2MCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTciIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiMyMjIiPjIwMDwvdGV4dD48bGluZSB4MT0iNTAuMCIgeTE9IjI0IiB4Mj0iNTAuMCIgeTI9IjM2IiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMSIvPjxsaW5lIHgxPSI4MC4wIiB5MT0iMjQiIHgyPSI4MC4wIiB5Mj0iMzYiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIxIi8+PGxpbmUgeDE9IjExMC4wIiB5MT0iMjQiIHgyPSIxMTAuMCIgeTI9IjM2IiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMSIvPjxsaW5lIHgxPSIxNDAuMCIgeTE9IjI0IiB4Mj0iMTQwLjAiIHkyPSIzNiIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjEiLz48bGluZSB4MT0iMTcwLjAiIHkxPSIyMCIgeDI9IjE3MC4wIiB5Mj0iNDAiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIyIi8+PHRleHQgeD0iMTcwLjAiIHk9IjYwIiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiIgZm9udC1zaXplPSIxNyIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzIyMiI+MjUwPC90ZXh0PjxsaW5lIHgxPSIyMDAuMCIgeTE9IjI0IiB4Mj0iMjAwLjAiIHkyPSIzNiIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjEiLz48bGluZSB4MT0iMjMwLjAiIHkxPSIyNCIgeDI9IjIzMC4wIiB5Mj0iMzYiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIxIi8+PGxpbmUgeDE9IjI2MC4wIiB5MT0iMjQiIHgyPSIyNjAuMCIgeTI9IjM2IiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMSIvPjxsaW5lIHgxPSIyOTAuMCIgeTE9IjI0IiB4Mj0iMjkwLjAiIHkyPSIzNiIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjEiLz48bGluZSB4MT0iMzIwLjAiIHkxPSIyMCIgeDI9IjMyMC4wIiB5Mj0iNDAiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIyIi8+PHRleHQgeD0iMzIwLjAiIHk9IjYwIiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiIgZm9udC1zaXplPSIxNyIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzIyMiI+MzAwPC90ZXh0PjxsaW5lIHgxPSIzNTAuMCIgeTE9IjI0IiB4Mj0iMzUwLjAiIHkyPSIzNiIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjEiLz48bGluZSB4MT0iMzgwLjAiIHkxPSIyNCIgeDI9IjM4MC4wIiB5Mj0iMzYiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIxIi8+PGxpbmUgeDE9IjQxMC4wIiB5MT0iMjQiIHgyPSI0MTAuMCIgeTI9IjM2IiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMSIvPjxsaW5lIHgxPSI0NDAuMCIgeTE9IjI0IiB4Mj0iNDQwLjAiIHkyPSIzNiIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjEiLz48bGluZSB4MT0iNDcwLjAiIHkxPSIyMCIgeDI9IjQ3MC4wIiB5Mj0iNDAiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIyIi8+PHRleHQgeD0iNDcwLjAiIHk9IjYwIiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiIgZm9udC1zaXplPSIxNyIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzIyMiI+MzUwPC90ZXh0PjxsaW5lIHgxPSI1MDAuMCIgeTE9IjI0IiB4Mj0iNTAwLjAiIHkyPSIzNiIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjEiLz48bGluZSB4MT0iNTMwLjAiIHkxPSIyNCIgeDI9IjUzMC4wIiB5Mj0iMzYiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIxIi8+PGxpbmUgeDE9IjU2MC4wIiB5MT0iMjQiIHgyPSI1NjAuMCIgeTI9IjM2IiBzdHJva2U9IiMyMjIiIHN0cm9rZS13aWR0aD0iMSIvPjxsaW5lIHgxPSI1OTAuMCIgeTE9IjI0IiB4Mj0iNTkwLjAiIHkyPSIzNiIgc3Ryb2tlPSIjMjIyIiBzdHJva2Utd2lkdGg9IjEiLz48bGluZSB4MT0iNjIwLjAiIHkxPSIyMCIgeDI9IjYyMC4wIiB5Mj0iNDAiIHN0cm9rZT0iIzIyMiIgc3Ryb2tlLXdpZHRoPSIyIi8+PHRleHQgeD0iNjIwLjAiIHk9IjYwIiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiIgZm9udC1zaXplPSIxNyIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzIyMiI+NDAwPC90ZXh0Pjwvc3ZnPg==",
      "ratio": 0.11,
      "breite": 100,
      "align": "mitte",
      "rahmen": false,
-     "unter": ""
+     "unter": "",
+     "typ": "bild"
     },
     {
-     "typ": "aufgabe",
      "anw": "Und „rund 300“, wenn auf Zehner gerundet wurde?",
      "loesung": "295 bis 304",
      "niveau": 3,
      "z": 1,
-     "lin": "3"
+     "lin": "3",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Warum ist das ein Unterschied?",
      "loesung": "Beim Hunderter passen mehr Zahlen dazu.",
      "niveau": 3,
      "z": 1,
-     "lin": "3"
+     "lin": "3",
+     "typ": "aufgabe"
     },
     {
-     "typ": "text",
      "text": "**Genau oder ungefähr?** Trage ein und schreibe einen Grund.",
      "align": "links",
      "gr": "normal",
-     "zeilenNr": false
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Meldung",
@@ -605,7 +604,8 @@
      "align": "links",
      "breiten": "gleich",
      "linien": "alle",
-     "farbe": "grau"
+     "farbe": "grau",
+     "typ": "tabelle"
     }
    ]
   },
@@ -620,30 +620,29 @@
    },
    "bs": [
     {
-     "typ": "aufgabe",
      "anw": "Schreibe eine Überschrift mit dem Wort „rund“.",
      "loesung": "Zum Beispiel: Rund 500 Laufrunden beim Sponsorenlauf!",
      "niveau": 1,
      "z": 1,
-     "lin": "3"
+     "lin": "3",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Schreibe zwei oder drei Sätze dazu.",
      "loesung": "Zum Beispiel: Beim Sponsorenlauf waren alle mit dabei. Zusammen schafften sie rund 500 Runden.",
      "niveau": 2,
      "z": 3,
-     "lin": "3"
+     "lin": "3",
+     "typ": "aufgabe"
     },
     {
-     "typ": "text",
      "text": "**Faktenkasten**",
      "align": "links",
      "gr": "gross",
-     "zeilenNr": false
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Angabe",
@@ -677,15 +676,16 @@
      "align": "links",
      "breiten": "gleich",
      "linien": "alle",
-     "farbe": "grau"
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "aufgabe",
      "anw": "Geprüft vom Nachbarpaar. Stimmt alles? Was habt ihr geändert?",
      "loesung": "Eigene Antwort",
      "niveau": 2,
      "z": 1,
-     "lin": "3"
+     "lin": "3",
+     "typ": "aufgabe"
     }
    ]
   }

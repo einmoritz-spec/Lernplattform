@@ -539,32 +539,31 @@
    },
    "bs": [
     {
-     "typ": "aufgabe",
      "anw": "Male die Tasten für deinen Namen an.",
      "loesung": "",
      "niveau": 0,
      "z": 0,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "bild",
      "src": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1200 390' width='1200' height='390'><rect x='10' y='10' width='84' height='84' rx='10' fill='white' stroke='black' stroke-width='3'/><text x='52.0' y='66' font-family='Arial' font-size='38' text-anchor='middle'>Q</text><rect x='102' y='10' width='84' height='84' rx='10' fill='white' stroke='black' stroke-width='3'/><text x='144.0' y='66' font-family='Arial' font-size='38' text-anchor='middle'>W</text><rect x='194' y='10' width='84' height='84' rx='10' fill='white' stroke='black' stroke-width='3'/><text x='236.0' y='66' font-family='Arial' font-size='38' text-anchor='middle'>E</text><rect x='286' y='10' width='84' height='84' rx='10' fill='white' stroke='black' stroke-width='3'/><text x='328.0' y='66' font-family='Arial' font-size='38' text-anchor='middle'>R</text><rect x='378' y='10' width='84' height='84' rx='10' fill='white' stroke='black' stroke-width='3'/><text x='420.0' y='66' font-family='Arial' font-size='38' text-anchor='middle'>T</text><rect x='470' y='10' width='84' height='84' rx='10' fill='white' stroke='black' stroke-width='3'/><text x='512.0' y='66' font-family='Arial' font-size='38' text-anchor='middle'>Z</text><rect x='562' y='10' width='84' height='84' rx='10' fill='white' stroke='black' stroke-width='3'/><text x='604.0' y='66' font-family='Arial' font-size='38' text-anchor='middle'>U</text><rect x='654' y='10' width='84' height='84' rx='10' fill='white' stroke='black' stroke-width='3'/><text x='696.0' y='66' font-family='Arial' font-size='38' text-anchor='middle'>I</text><rect x='746' y='10' width='84' height='84' rx='10' fill='white' stroke='black' stroke-width='3'/><text x='788.0' y='66' font-family='Arial' font-size='38' text-anchor='middle'>O</text><rect x='838' y='10' width='84' height='84' rx='10' fill='white' stroke='black' stroke-width='3'/><text x='880.0' y='66' font-family='Arial' font-size='38' text-anchor='middle'>P</text><rect x='930' y='10' width='84' height='84' rx='10' fill='white' stroke='black' stroke-width='3'/><text x='972.0' y='66' font-family='Arial' font-size='38' text-anchor='middle'>Ü</text><rect x='1022' y='10' width='168' height='84' rx='10' fill='white' stroke='black' stroke-width='3'/><text x='1106.0' y='66' font-family='Arial' font-size='34' text-anchor='middle'>← weg</text><rect x='34' y='104' width='84' height='84' rx='10' fill='white' stroke='black' stroke-width='3'/><text x='76.0' y='160' font-family='Arial' font-size='38' text-anchor='middle'>A</text><rect x='126' y='104' width='84' height='84' rx='10' fill='white' stroke='black' stroke-width='3'/><text x='168.0' y='160' font-family='Arial' font-size='38' text-anchor='middle'>S</text><rect x='218' y='104' width='84' height='84' rx='10' fill='white' stroke='black' stroke-width='3'/><text x='260.0' y='160' font-family='Arial' font-size='38' text-anchor='middle'>D</text><rect x='310' y='104' width='84' height='84' rx='10' fill='white' stroke='black' stroke-width='3'/><text x='352.0' y='160' font-family='Arial' font-size='38' text-anchor='middle'>F</text><rect x='402' y='104' width='84' height='84' rx='10' fill='white' stroke='black' stroke-width='3'/><text x='444.0' y='160' font-family='Arial' font-size='38' text-anchor='middle'>G</text><rect x='494' y='104' width='84' height='84' rx='10' fill='white' stroke='black' stroke-width='3'/><text x='536.0' y='160' font-family='Arial' font-size='38' text-anchor='middle'>H</text><rect x='586' y='104' width='84' height='84' rx='10' fill='white' stroke='black' stroke-width='3'/><text x='628.0' y='160' font-family='Arial' font-size='38' text-anchor='middle'>J</text><rect x='678' y='104' width='84' height='84' rx='10' fill='white' stroke='black' stroke-width='3'/><text x='720.0' y='160' font-family='Arial' font-size='38' text-anchor='middle'>K</text><rect x='770' y='104' width='84' height='84' rx='10' fill='white' stroke='black' stroke-width='3'/><text x='812.0' y='160' font-family='Arial' font-size='38' text-anchor='middle'>L</text><rect x='862' y='104' width='84' height='84' rx='10' fill='white' stroke='black' stroke-width='3'/><text x='904.0' y='160' font-family='Arial' font-size='38' text-anchor='middle'>Ö</text><rect x='954' y='104' width='84' height='84' rx='10' fill='white' stroke='black' stroke-width='3'/><text x='996.0' y='160' font-family='Arial' font-size='38' text-anchor='middle'>Ä</text><rect x='1046' y='104' width='84' height='84' rx='10' fill='white' stroke='black' stroke-width='3'/><text x='1088.0' y='160' font-family='Arial' font-size='38' text-anchor='middle'>ß</text><rect x='10' y='198' width='110' height='84' rx='10' fill='white' stroke='black' stroke-width='3'/><text x='65.0' y='254' font-family='Arial' font-size='38' text-anchor='middle'>⇧</text><rect x='128' y='198' width='84' height='84' rx='10' fill='white' stroke='black' stroke-width='3'/><text x='170.0' y='254' font-family='Arial' font-size='38' text-anchor='middle'>Y</text><rect x='220' y='198' width='84' height='84' rx='10' fill='white' stroke='black' stroke-width='3'/><text x='262.0' y='254' font-family='Arial' font-size='38' text-anchor='middle'>X</text><rect x='312' y='198' width='84' height='84' rx='10' fill='white' stroke='black' stroke-width='3'/><text x='354.0' y='254' font-family='Arial' font-size='38' text-anchor='middle'>C</text><rect x='404' y='198' width='84' height='84' rx='10' fill='white' stroke='black' stroke-width='3'/><text x='446.0' y='254' font-family='Arial' font-size='38' text-anchor='middle'>V</text><rect x='496' y='198' width='84' height='84' rx='10' fill='white' stroke='black' stroke-width='3'/><text x='538.0' y='254' font-family='Arial' font-size='38' text-anchor='middle'>B</text><rect x='588' y='198' width='84' height='84' rx='10' fill='white' stroke='black' stroke-width='3'/><text x='630.0' y='254' font-family='Arial' font-size='38' text-anchor='middle'>N</text><rect x='680' y='198' width='84' height='84' rx='10' fill='white' stroke='black' stroke-width='3'/><text x='722.0' y='254' font-family='Arial' font-size='38' text-anchor='middle'>M</text><rect x='772' y='198' width='200' height='84' rx='10' fill='white' stroke='black' stroke-width='3'/><text x='872.0' y='254' font-family='Arial' font-size='38' text-anchor='middle'>⇧</text><rect x='230' y='292' width='560' height='84' rx='10' fill='white' stroke='black' stroke-width='3'/><text x='510.0' y='348' font-family='Arial' font-size='38' text-anchor='middle'> </text></svg>",
      "ratio": 0.325,
      "breite": 100,
      "align": "mitte",
      "rahmen": false,
-     "unter": ""
+     "unter": "",
+     "typ": "bild"
     },
     {
-     "typ": "aufgabe",
      "anw": "Schreibe deinen Namen. Ein Buchstabe in jedes Kästchen.",
      "loesung": "Zum Beispiel: M I A",
      "niveau": 0,
      "z": 0,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "",
@@ -586,34 +585,34 @@
      "align": "mitte",
      "breiten": "gleich",
      "linien": "alle",
-     "farbe": "grau"
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "aufgabe",
      "anw": "Male die Taste zum Löschen rot an.",
      "loesung": "Rot wird die Taste „← weg“ oben rechts.",
      "niveau": 0,
      "z": 0,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Für Schnelle: Kreise die große Taste für den Abstand ein.",
      "loesung": "Eingekreist wird die lange Taste unten, die Leertaste.",
      "niveau": 2,
      "z": 0,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Male hier etwas, das du gern magst.",
      "loesung": "Jedes Kind malt sein eigenes Bild.",
      "niveau": 0,
      "z": 0,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        ""
@@ -626,7 +625,8 @@
      "align": "mitte",
      "breiten": "gleich",
      "linien": "alle",
-     "farbe": "grau"
+     "farbe": "grau",
+     "typ": "tabelle"
     }
    ]
   }

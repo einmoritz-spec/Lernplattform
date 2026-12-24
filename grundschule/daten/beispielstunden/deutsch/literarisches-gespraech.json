@@ -558,41 +558,41 @@
    },
    "bs": [
     {
-     "typ": "aufgabe",
      "anw": "Worüber haben wir gesprochen?",
      "loesung": "Zum Beispiel: über den Zettel und darüber, warum das Kind eine Kastanie dazulegt.",
      "niveau": 1,
      "z": 3,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Schreibe eine Deutung zu „Nicht diese“ auf. Was spricht im Text dafür, was dagegen?",
      "loesung": "Zum Beispiel: Gemeint ist die Kastanie. Dafür: Das Kind hat sie selbst hineingelegt. Dagegen: Auf dem Zettel steht nichts von Kastanien.",
      "niveau": 2,
      "z": 5,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Schreibe eine ganz andere Deutung auf. Was spricht dafür?",
      "loesung": "Zum Beispiel: Gemeint ist die Jacke. Jemand hat eine andere Jacke gesucht.",
      "niveau": 2,
      "z": 4,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Welche Frage bleibt offen? Warum kann man sie nicht sicher beantworten?",
      "loesung": "Zum Beispiel: Wer hat den Zettel geschrieben? Der Text nennt keinen Namen.",
      "niveau": 3,
      "z": 3,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "selbst",
      "text": "So gut habe ich an andere angeknüpft:",
-     "art": "smileys"
+     "art": "smileys",
+     "typ": "selbst"
     }
    ]
   }

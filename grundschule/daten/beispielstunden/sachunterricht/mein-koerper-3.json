@@ -551,39 +551,40 @@
    },
    "bs": [
     {
-     "typ": "auswahl",
      "anw": "Kreuze an.",
      "text": "Ein Gewitter-Geheimnis macht …\n- Vorfreude\n+ Angst oder Bauchweh\nEin Gewitter-Geheimnis darf ich …\n+ weitersagen\n- niemandem sagen",
-     "nebeneinander": true
+     "nebeneinander": true,
+     "typ": "auswahl"
     },
     {
-     "typ": "kasten",
      "titel": "Mein Satz",
      "text": "Ich habe ein blödes Geheimnis. Ich brauche dich.",
      "stil": "rahmen",
-     "align": "mitte"
+     "align": "mitte",
+     "typ": "kasten"
     },
     {
-     "typ": "aufgabe",
      "anw": "Diese zwei Menschen können mir helfen:",
+     "loesung": "",
      "niveau": 0,
      "z": 2,
-     "loesung": "",
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "text",
      "text": "Nummer gegen Kummer: **116 111**. Sie kostet nichts.",
      "align": "mitte",
-     "gr": "gross"
+     "gr": "gross",
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "aufgabe",
      "anw": "Hilfe holen ist kein Petzen, weil …",
+     "loesung": "Zum Beispiel: … ich damit jemanden schützen will und nicht ärgern.",
      "niveau": 3,
      "z": 3,
-     "loesung": "Zum Beispiel: … ich damit jemanden schützen will und nicht ärgern.",
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   }

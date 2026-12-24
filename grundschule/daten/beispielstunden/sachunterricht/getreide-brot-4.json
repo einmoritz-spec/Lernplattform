@@ -700,46 +700,45 @@
    },
    "bs": [
     {
-     "typ": "aufgabe",
      "anw": "Schreibe die beiden Fragen deiner Gruppe auf.",
+     "loesung": "Zum Beispiel: Woher kommt Ihr Mehl? Wann beginnt Ihr Arbeitstag?",
      "niveau": 0,
      "z": 4,
-     "loesung": "Zum Beispiel: Woher kommt Ihr Mehl? Wann beginnt Ihr Arbeitstag?",
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Notiere zu jeder Antwort Stichworte.",
+     "loesung": "Zum Beispiel: Mühle in der Nähe, Säcke. Um drei Uhr, frisch zum Frühstück.",
      "niveau": 0,
      "z": 8,
-     "loesung": "Zum Beispiel: Mühle in der Nähe, Säcke. Um drei Uhr, frisch zum Frühstück.",
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Male oder schreibe, was dich am meisten überrascht hat.",
+     "loesung": "",
      "niveau": 1,
      "z": 0,
-     "loesung": "",
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "abstand",
-     "h": 22
+     "h": 22,
+     "typ": "abstand"
     },
     {
      "typ": "umbruch"
     },
     {
-     "typ": "aufgabe",
      "anw": "Unsere Station für die Wandzeitung",
+     "loesung": "",
      "niveau": 0,
      "z": 0,
-     "loesung": "",
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Station",
@@ -770,23 +769,24 @@
      "breiten": "gleich",
      "linien": "alle",
      "farbe": "grau",
+     "typ": "tabelle",
      "kopfSp": true
     },
     {
-     "typ": "aufgabe",
      "anw": "Beurteile eine Arbeit: Sie verlangt … . Sie ist anstrengend, weil … .",
+     "loesung": "Zum Beispiel: Die Bäckerin muss genau abwiegen und früh aufstehen. Anstrengend sind das Stehen und die Hitze.",
      "niveau": 3,
      "z": 6,
-     "loesung": "Zum Beispiel: Die Bäckerin muss genau abwiegen und früh aufstehen. Anstrengend sind das Stehen und die Hitze.",
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Vergleiche mit eurer ersten Kette: Was fehlte oder war anders?",
+     "loesung": "Zum Beispiel: Die Fahrten haben gefehlt.",
      "niveau": 0,
      "z": 4,
-     "loesung": "Zum Beispiel: Die Fahrten haben gefehlt.",
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   }

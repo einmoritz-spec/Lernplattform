@@ -593,12 +593,14 @@
    },
    "bs": [
     {
-     "typ": "aufgabe",
      "anw": "Skizziere deinen ersten Vorschlag für das Beet.",
-     "z": 0
+     "loesung": "",
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        ""
@@ -607,15 +609,22 @@
      "zl": 1,
      "sp": 1,
      "kopf": false,
-     "zh": 30
+     "zh": 30,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "aufgabe",
      "anw": "Teste im Sitzen. Schreibe: geht, schwer oder nicht. Nenne ein Wort dazu.",
-     "z": 0
+     "loesung": "",
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Beet",
@@ -641,16 +650,22 @@
      "zl": 4,
      "sp": 3,
      "kopf": true,
+     "zh": 9,
+     "align": "links",
      "breiten": "inhalt",
-     "zh": 9
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "aufgabe",
      "anw": "Miss im Sitzen und folgere.",
-     "z": 0
+     "loesung": "",
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Maß",
@@ -676,32 +691,40 @@
      "zl": 5,
      "sp": 2,
      "kopf": true,
+     "zh": 9,
+     "align": "links",
      "breiten": "inhalt",
-     "zh": 9
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
      "typ": "umbruch"
     },
     {
-     "typ": "kasten",
      "titel": "Zwei Beete",
+     "text": "**Tischbeet:** von allen Seiten unterfahrbar, wenig Erde. Gut für Salat, Kresse, Spinat, Radieschen.\n**Rollibeet (T- oder Trichterform):** unterfahrbar, in der Mitte tiefe Erde. Am Rand Flachwurzler, in der Mitte Möhren und Tomaten.\nHochbeete trocknen je nach Bauart schneller aus.",
      "stil": "info",
-     "text": "**Tischbeet:** von allen Seiten unterfahrbar, wenig Erde. Gut für Salat, Kresse, Spinat, Radieschen.\n**Rollibeet (T- oder Trichterform):** unterfahrbar, in der Mitte tiefe Erde. Am Rand Flachwurzler, in der Mitte Möhren und Tomaten.\nHochbeete trocknen je nach Bauart schneller aus."
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "aufgabe",
      "anw": "Welche Form nehmen wir? Begründe.",
+     "loesung": "Rollibeet, weil man darunterfahren kann und in der Mitte auch Möhren wachsen.",
+     "niveau": 0,
      "z": 2,
      "lin": "4",
-     "loesung": "Rollibeet, weil man darunterfahren kann und in der Mitte auch Möhren wachsen."
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Beet 75 cm mal 100 cm. Jedes Feld ist 25 cm groß. Plane. Pro Feld: Radieschen oder Möhren 16, Spinat 9, Salat 4, Tomate 1. Möhren und Tomate brauchen tiefe Erde.",
-     "z": 0
+     "loesung": "",
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "",
@@ -727,23 +750,30 @@
      "zl": 4,
      "sp": 3,
      "kopf": false,
-     "zh": 11
+     "zh": 11,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "aufgabe",
      "anw": "Rechne: Wie viele Pflanzen sind es?",
+     "loesung": "Zum Beispiel 6 · 16 = 96, 4 · 4 = 16, 2 · 9 = 18, zusammen 130.",
+     "niveau": 0,
      "z": 3,
      "lin": "4",
-     "loesung": "Zum Beispiel 6 · 16 = 96, 4 · 4 = 16, 2 · 9 = 18, zusammen 130."
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Für Schnelle: Zeichne einen Querschnitt, der unterfahrbar ist und in dem Möhren wachsen.",
+     "loesung": "",
      "niveau": 3,
-     "z": 0
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        ""
@@ -752,7 +782,12 @@
      "zl": 1,
      "sp": 1,
      "kopf": false,
-     "zh": 28
+     "zh": 28,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     }
    ]
   }

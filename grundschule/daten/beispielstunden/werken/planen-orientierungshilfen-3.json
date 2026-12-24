@@ -518,26 +518,29 @@
    },
    "bs": [
     {
-     "typ": "aufgabe",
      "anw": "Schau den Fangbecher an. Schreibe die Anzahl ins Kästchen. Streiche durch, was du nicht brauchst.",
-     "z": 0,
      "loesung": "Becher 1, Perle 1, Schnur 1, Schere 1, Prickelnadel 1, Unterlage 1. Durchgestrichen: Klebestift, Pinsel, Buntpapier.",
-     "id": "b1b1"
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "bild",
      "src": "data:image/svg+xml;charset=utf-8,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2MDAiIGhlaWdodD0iNjAwIiB2aWV3Qm94PSIwIDAgNjAwIDYwMCIgZm9udC1mYW1pbHk9InNhbnMtc2VyaWYiPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDAsMCkiPjxyZWN0IHg9IjYiIHk9IjYiIHdpZHRoPSIxODgiIGhlaWdodD0iMTg4IiByeD0iMTAiIGZpbGw9IiNmZmYiIHN0cm9rZT0iIzk5OSIgc3Ryb2tlLXdpZHRoPSIyIi8+PGcgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjMiPjxwYXRoIGQ9Ik03MCAzMCBMMTMwIDMwIEwxMTggMTEwIEw4MiAxMTAgWiIvPjwvZz48dGV4dCB4PSIxMDAiIHk9IjE0OCIgZm9udC1zaXplPSIyMiIgdGV4dC1hbmNob3I9Im1pZGRsZSI+QmVjaGVyPC90ZXh0Pjx0ZXh0IHg9IjMwIiB5PSIxODAiIGZvbnQtc2l6ZT0iMjAiPkFuemFobDo8L3RleHQ+PHJlY3QgeD0iMTEyIiB5PSIxNTgiIHdpZHRoPSI0OCIgaGVpZ2h0PSIzMCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjIiLz48L2c+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMjAwLDApIj48cmVjdCB4PSI2IiB5PSI2IiB3aWR0aD0iMTg4IiBoZWlnaHQ9IjE4OCIgcng9IjEwIiBmaWxsPSIjZmZmIiBzdHJva2U9IiM5OTkiIHN0cm9rZS13aWR0aD0iMiIvPjxnIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzAwMCIgc3Ryb2tlLXdpZHRoPSIzIj48Y2lyY2xlIGN4PSIxMDAiIGN5PSI3MCIgcj0iMzAiLz48Y2lyY2xlIGN4PSIxMDAiIGN5PSI3MCIgcj0iNyIvPjwvZz48dGV4dCB4PSIxMDAiIHk9IjE0OCIgZm9udC1zaXplPSIyMiIgdGV4dC1hbmNob3I9Im1pZGRsZSI+UGVybGU8L3RleHQ+PHRleHQgeD0iMzAiIHk9IjE4MCIgZm9udC1zaXplPSIyMCI+QW56YWhsOjwvdGV4dD48cmVjdCB4PSIxMTIiIHk9IjE1OCIgd2lkdGg9IjQ4IiBoZWlnaHQ9IjMwIiBmaWxsPSJub25lIiBzdHJva2U9IiMwMDAiIHN0cm9rZS13aWR0aD0iMiIvPjwvZz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSg0MDAsMCkiPjxyZWN0IHg9IjYiIHk9IjYiIHdpZHRoPSIxODgiIGhlaWdodD0iMTg4IiByeD0iMTAiIGZpbGw9IiNmZmYiIHN0cm9rZT0iIzk5OSIgc3Ryb2tlLXdpZHRoPSIyIi8+PGcgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjMiPjxwYXRoIGQ9Ik00MCA5MCBDNjAgMjAgOTAgMTMwIDExMCA2MCBTMTUwIDQwIDE2MCA4MCIgLz48L2c+PHRleHQgeD0iMTAwIiB5PSIxNDgiIGZvbnQtc2l6ZT0iMjIiIHRleHQtYW5jaG9yPSJtaWRkbGUiPlNjaG51cjwvdGV4dD48dGV4dCB4PSIzMCIgeT0iMTgwIiBmb250LXNpemU9IjIwIj5BbnphaGw6PC90ZXh0PjxyZWN0IHg9IjExMiIgeT0iMTU4IiB3aWR0aD0iNDgiIGhlaWdodD0iMzAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzAwMCIgc3Ryb2tlLXdpZHRoPSIyIi8+PC9nPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDAsMjAwKSI+PHJlY3QgeD0iNiIgeT0iNiIgd2lkdGg9IjE4OCIgaGVpZ2h0PSIxODgiIHJ4PSIxMCIgZmlsbD0iI2ZmZiIgc3Ryb2tlPSIjOTk5IiBzdHJva2Utd2lkdGg9IjIiLz48ZyBmaWxsPSJub25lIiBzdHJva2U9IiMwMDAiIHN0cm9rZS13aWR0aD0iMyI+PGNpcmNsZSBjeD0iNjUiIGN5PSI1MCIgcj0iMTQiLz48Y2lyY2xlIGN4PSI2NSIgY3k9Ijk1IiByPSIxNCIvPjxwYXRoIGQ9Ik03NyA1NyBMMTYwIDkyIE03NyA4OCBMMTYwIDUzIi8+PC9nPjx0ZXh0IHg9IjEwMCIgeT0iMTQ4IiBmb250LXNpemU9IjIyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5TY2hlcmU8L3RleHQ+PHRleHQgeD0iMzAiIHk9IjE4MCIgZm9udC1zaXplPSIyMCI+QW56YWhsOjwvdGV4dD48cmVjdCB4PSIxMTIiIHk9IjE1OCIgd2lkdGg9IjQ4IiBoZWlnaHQ9IjMwIiBmaWxsPSJub25lIiBzdHJva2U9IiMwMDAiIHN0cm9rZS13aWR0aD0iMiIvPjwvZz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgyMDAsMjAwKSI+PHJlY3QgeD0iNiIgeT0iNiIgd2lkdGg9IjE4OCIgaGVpZ2h0PSIxODgiIHJ4PSIxMCIgZmlsbD0iI2ZmZiIgc3Ryb2tlPSIjOTk5IiBzdHJva2Utd2lkdGg9IjIiLz48ZyBmaWxsPSJub25lIiBzdHJva2U9IiMwMDAiIHN0cm9rZS13aWR0aD0iMyI+PHJlY3QgeD0iNDUiIHk9IjU4IiB3aWR0aD0iNTUiIGhlaWdodD0iMjQiIHJ4PSIxMCIvPjxwYXRoIGQ9Ik0xMDAgNzAgTDE2NSA3MCIvPjwvZz48dGV4dCB4PSIxMDAiIHk9IjE0OCIgZm9udC1zaXplPSIyMiIgdGV4dC1hbmNob3I9Im1pZGRsZSI+UHJpY2tlbG5hZGVsPC90ZXh0Pjx0ZXh0IHg9IjMwIiB5PSIxODAiIGZvbnQtc2l6ZT0iMjAiPkFuemFobDo8L3RleHQ+PHJlY3QgeD0iMTEyIiB5PSIxNTgiIHdpZHRoPSI0OCIgaGVpZ2h0PSIzMCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjIiLz48L2c+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoNDAwLDIwMCkiPjxyZWN0IHg9IjYiIHk9IjYiIHdpZHRoPSIxODgiIGhlaWdodD0iMTg4IiByeD0iMTAiIGZpbGw9IiNmZmYiIHN0cm9rZT0iIzk5OSIgc3Ryb2tlLXdpZHRoPSIyIi8+PGcgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjMiPjxwYXRoIGQ9Ik01MCA0NSBMMTcwIDQ1IEwxNDUgMTA1IEwyNSAxMDUgWiIvPjxwYXRoIGQ9Ik0yNSAxMDUgTDI1IDExNSBMMTQ1IDExNSBMMTcwIDU1Ii8+PC9nPjx0ZXh0IHg9IjEwMCIgeT0iMTQ4IiBmb250LXNpemU9IjIyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5VbnRlcmxhZ2U8L3RleHQ+PHRleHQgeD0iMzAiIHk9IjE4MCIgZm9udC1zaXplPSIyMCI+QW56YWhsOjwvdGV4dD48cmVjdCB4PSIxMTIiIHk9IjE1OCIgd2lkdGg9IjQ4IiBoZWlnaHQ9IjMwIiBmaWxsPSJub25lIiBzdHJva2U9IiMwMDAiIHN0cm9rZS13aWR0aD0iMiIvPjwvZz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgwLDQwMCkiPjxyZWN0IHg9IjYiIHk9IjYiIHdpZHRoPSIxODgiIGhlaWdodD0iMTg4IiByeD0iMTAiIGZpbGw9IiNmZmYiIHN0cm9rZT0iIzk5OSIgc3Ryb2tlLXdpZHRoPSIyIi8+PGcgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjMiPjxyZWN0IHg9Ijc1IiB5PSI0NSIgd2lkdGg9IjUwIiBoZWlnaHQ9IjY4IiByeD0iNiIvPjxyZWN0IHg9IjgwIiB5PSIyNSIgd2lkdGg9IjQwIiBoZWlnaHQ9IjIwIi8+PC9nPjx0ZXh0IHg9IjEwMCIgeT0iMTQ4IiBmb250LXNpemU9IjIyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj5LbGViZXN0aWZ0PC90ZXh0Pjx0ZXh0IHg9IjMwIiB5PSIxODAiIGZvbnQtc2l6ZT0iMjAiPkFuemFobDo8L3RleHQ+PHJlY3QgeD0iMTEyIiB5PSIxNTgiIHdpZHRoPSI0OCIgaGVpZ2h0PSIzMCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjIiLz48L2c+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMjAwLDQwMCkiPjxyZWN0IHg9IjYiIHk9IjYiIHdpZHRoPSIxODgiIGhlaWdodD0iMTg4IiByeD0iMTAiIGZpbGw9IiNmZmYiIHN0cm9rZT0iIzk5OSIgc3Ryb2tlLXdpZHRoPSIyIi8+PGcgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjMiPjxwYXRoIGQ9Ik00MCAxMDUgTDEyMCA1NSIvPjxwYXRoIGQ9Ik0xMTggNjIgTDExMiA1MCBMMTUwIDI1IEwxNTggNDAgWiIvPjwvZz48dGV4dCB4PSIxMDAiIHk9IjE0OCIgZm9udC1zaXplPSIyMiIgdGV4dC1hbmNob3I9Im1pZGRsZSI+UGluc2VsPC90ZXh0Pjx0ZXh0IHg9IjMwIiB5PSIxODAiIGZvbnQtc2l6ZT0iMjAiPkFuemFobDo8L3RleHQ+PHJlY3QgeD0iMTEyIiB5PSIxNTgiIHdpZHRoPSI0OCIgaGVpZ2h0PSIzMCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjIiLz48L2c+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoNDAwLDQwMCkiPjxyZWN0IHg9IjYiIHk9IjYiIHdpZHRoPSIxODgiIGhlaWdodD0iMTg4IiByeD0iMTAiIGZpbGw9IiNmZmYiIHN0cm9rZT0iIzk5OSIgc3Ryb2tlLXdpZHRoPSIyIi8+PGcgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjMiPjxyZWN0IHg9IjYwIiB5PSIyOCIgd2lkdGg9IjcwIiBoZWlnaHQ9Ijg1Ii8+PHJlY3QgeD0iNzUiIHk9IjQwIiB3aWR0aD0iNzAiIGhlaWdodD0iODUiLz48L2c+PHRleHQgeD0iMTAwIiB5PSIxNDgiIGZvbnQtc2l6ZT0iMjIiIHRleHQtYW5jaG9yPSJtaWRkbGUiPkJ1bnRwYXBpZXI8L3RleHQ+PHRleHQgeD0iMzAiIHk9IjE4MCIgZm9udC1zaXplPSIyMCI+QW56YWhsOjwvdGV4dD48cmVjdCB4PSIxMTIiIHk9IjE1OCIgd2lkdGg9IjQ4IiBoZWlnaHQ9IjMwIiBmaWxsPSJub25lIiBzdHJva2U9IiMwMDAiIHN0cm9rZS13aWR0aD0iMiIvPjwvZz48L3N2Zz4=",
      "ratio": 1,
      "breite": 82,
+     "align": "mitte",
+     "rahmen": false,
      "unter": "",
-     "id": "b1b2"
+     "typ": "bild"
     },
     {
-     "typ": "aufgabe",
      "anw": "Das habe ich nachgekauft:",
-     "z": 1,
      "loesung": "",
-     "id": "b1b3"
+     "niveau": 0,
+     "z": 1,
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   },
@@ -552,14 +555,14 @@
    },
    "bs": [
     {
-     "typ": "aufgabe",
      "anw": "Schau den Fangbecher genau an. Was steckt darin? Das ist Material.",
-     "z": 0,
      "loesung": "",
-     "id": "b2b1"
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Material",
@@ -582,17 +585,21 @@
      "sp": 2,
      "kopf": true,
      "zh": 9,
-     "id": "b2b2"
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "aufgabe",
      "anw": "Womit hat man gebaut? Das ist Werkzeug und Hilfsmittel.",
-     "z": 0,
      "loesung": "",
-     "id": "b2b3"
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Werkzeug und Hilfsmittel",
@@ -615,28 +622,35 @@
      "sp": 2,
      "kopf": true,
      "zh": 9,
-     "id": "b2b4"
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "aufgabe",
      "anw": "Miss die Schnur vom Becherboden bis zur Perle.",
-     "z": 1,
      "loesung": "Ungefähr 34 cm, je nach Original.",
-     "id": "b2b5"
-    },
-    {
-     "typ": "aufgabe",
-     "anw": "Die Schnur im Laden ist 40 cm lang. Warum ist sie länger?",
-     "z": 2,
-     "loesung": "Die beiden Knoten brauchen auch Schnur.",
-     "id": "b2b6"
-    },
-    {
-     "typ": "aufgabe",
-     "anw": "Das habe ich nachgekauft:",
+     "niveau": 0,
      "z": 1,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Die Schnur im Laden ist 40 cm lang. Warum ist sie länger?",
+     "loesung": "Die beiden Knoten brauchen auch Schnur.",
+     "niveau": 0,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Das habe ich nachgekauft:",
      "loesung": "",
-     "id": "b2b7"
+     "niveau": 0,
+     "z": 1,
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   }

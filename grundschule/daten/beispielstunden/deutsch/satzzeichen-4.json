@@ -479,34 +479,43 @@
    },
    "bs": [
     {
-     "typ": "markieren",
      "anw": "Mache einen Strich, wo der Punkt hingehört.",
      "text": "Opa malt ein [Bild] mit Kreide schreibt er an die Tafel",
-     "art": "trennen"
+     "art": "trennen",
+     "liste": false,
+     "gsgm": "",
+     "mkmodus": "haupt",
+     "mzahl": 4,
+     "typ": "markieren"
     },
     {
-     "typ": "aufgabe",
      "anw": "Schreibe die zwei Sätze mit Punkt und großem Anfang auf.",
+     "loesung": "Opa malt ein Bild. Mit Kreide schreibt er an die Tafel.",
+     "niveau": 0,
      "z": 2,
-     "loesung": "Opa malt ein Bild. Mit Kreide schreibt er an die Tafel."
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Schreibe drei eigene Sätze mit Punkt. Ideen: Garten, Ball, Kuchen.",
+     "loesung": "",
+     "niveau": 0,
      "z": 3,
-     "loesung": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Erfinde selbst einen Holzwegsatz. Dein Partner sucht den Punkt.",
-     "z": 2,
+     "loesung": "Zum Beispiel: Ida kauft Brot mit Papa fährt sie nach Hause.",
      "niveau": 3,
-     "loesung": "Zum Beispiel: Ida kauft Brot mit Papa fährt sie nach Hause."
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "selbst",
      "text": "Ich finde das Satzende:",
-     "art": "smileys"
+     "art": "smileys",
+     "typ": "selbst"
     }
    ]
   }

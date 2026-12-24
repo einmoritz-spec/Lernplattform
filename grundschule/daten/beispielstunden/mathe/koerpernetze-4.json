@@ -554,29 +554,37 @@
    },
    "bs": [
     {
-     "typ": "aufgabe",
      "anw": "Welche Formen werden eine Kiste? Kreise den Buchstaben ein. Male bei diesen Formen den Boden an.",
      "loesung": "A und C werden eine Kiste. Boden bei A: das Quadrat rechts unten. Boden bei C: das Quadrat in der Mitte.",
-     "z": 0
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "bild",
      "src": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 200' width='600' height='200'%3E%3Ctext x='10' y='22' font-size='24' font-family='sans-serif'%3EA%3C/text%3E%3Crect x='10' y='34' width='40' height='40' fill='none' stroke='black' stroke-width='2'/%3E%3Crect x='10' y='74' width='40' height='40' fill='none' stroke='black' stroke-width='2'/%3E%3Crect x='10' y='114' width='40' height='40' fill='none' stroke='black' stroke-width='2'/%3E%3Crect x='10' y='154' width='40' height='40' fill='none' stroke='black' stroke-width='2'/%3E%3Crect x='50' y='154' width='40' height='40' fill='none' stroke='black' stroke-width='2'/%3E%3Ctext x='160' y='22' font-size='24' font-family='sans-serif'%3EB%3C/text%3E%3Crect x='160' y='34' width='40' height='40' fill='none' stroke='black' stroke-width='2'/%3E%3Crect x='200' y='34' width='40' height='40' fill='none' stroke='black' stroke-width='2'/%3E%3Crect x='160' y='74' width='40' height='40' fill='none' stroke='black' stroke-width='2'/%3E%3Crect x='200' y='74' width='40' height='40' fill='none' stroke='black' stroke-width='2'/%3E%3Crect x='160' y='114' width='40' height='40' fill='none' stroke='black' stroke-width='2'/%3E%3Ctext x='300' y='22' font-size='24' font-family='sans-serif'%3EC%3C/text%3E%3Crect x='340' y='34' width='40' height='40' fill='none' stroke='black' stroke-width='2'/%3E%3Crect x='300' y='74' width='40' height='40' fill='none' stroke='black' stroke-width='2'/%3E%3Crect x='340' y='74' width='40' height='40' fill='none' stroke='black' stroke-width='2'/%3E%3Crect x='380' y='74' width='40' height='40' fill='none' stroke='black' stroke-width='2'/%3E%3Crect x='340' y='114' width='40' height='40' fill='none' stroke='black' stroke-width='2'/%3E%3Ctext x='460' y='22' font-size='24' font-family='sans-serif'%3ED%3C/text%3E%3Crect x='460' y='34' width='40' height='40' fill='none' stroke='black' stroke-width='2'/%3E%3Crect x='540' y='34' width='40' height='40' fill='none' stroke='black' stroke-width='2'/%3E%3Crect x='460' y='74' width='40' height='40' fill='none' stroke='black' stroke-width='2'/%3E%3Crect x='500' y='74' width='40' height='40' fill='none' stroke='black' stroke-width='2'/%3E%3Crect x='540' y='74' width='40' height='40' fill='none' stroke='black' stroke-width='2'/%3E%3C/svg%3E",
      "ratio": 0.3333,
-     "breite": 90
+     "breite": 90,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "typ": "bild"
     },
     {
-     "typ": "aufgabe",
      "anw": "Zeichne eine eigene Form, die eine Kiste wird. Male den Boden an. Ein Quadrat ist 2 Kästchen breit.",
      "loesung": "zum Beispiel vier Quadrate in einer Reihe und eines an der Seite",
+     "niveau": 0,
      "z": 9,
-     "lin": "k5"
+     "lin": "k5",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Warum wird aus B keine Kiste?",
      "loesung": "Beim Klappen liegen zwei Quadrate übereinander.",
-     "z": 2
+     "niveau": 0,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   }

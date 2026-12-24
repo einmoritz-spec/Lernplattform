@@ -634,20 +634,21 @@
    },
    "bs": [
     {
-     "typ": "kasten",
      "titel": "Aus „Rotkäppchen“ (Brüder Grimm)",
      "text": "Wie nun Rotkäppchen in den Wald kam, begegnete ihm der Wolf. Rotkäppchen aber wusste nicht, was das für ein böses Tier war, und fürchtete sich nicht vor ihm. „Guten Tag, Rotkäppchen“, sprach er. „Schönen Dank, Wolf.“ „Wo hinaus so früh, Rotkäppchen?“ „Zur Großmutter.“",
-     "stil": "rahmen"
+     "stil": "rahmen",
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "aufgabe",
      "anw": "Meine Ausgabe ist A, B oder C (kreise ein). ★ Fülle zuerst „Größe“ und „Farbe“ aus. ★★ Fülle alle Zeilen aus. In der Stammgruppe kommen die anderen Spalten dazu.",
      "loesung": "",
      "niveau": 0,
-     "z": 0
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "So sieht der Wolf aus",
@@ -689,28 +690,33 @@
      "zl": 6,
      "sp": 4,
      "kopf": true,
-     "kopfSp": true,
      "zh": 18,
+     "align": "links",
      "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": true,
      "senk": "mitte"
     },
     {
-     "typ": "aufgabe",
      "anw": "★★★ Was zeigt ein Bild, das nicht im Text steht, oder was widerspricht ihm?",
      "loesung": "Zum Beispiel: Im Text steht nicht, wie groß der Wolf ist. Das Bild zeigt ihn doppelt so groß wie Rotkäppchen.",
      "niveau": 0,
-     "z": 2
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
      "typ": "umbruch"
     },
     {
-     "typ": "ueberschrift",
      "text": "Mein Wolf, bevor ich die Bücher sah",
-     "stufe": "2"
+     "stufe": "2",
+     "align": "links",
+     "typ": "ueberschrift"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        ""
@@ -719,42 +725,52 @@
      "zl": 1,
      "sp": 1,
      "kopf": false,
-     "zh": 56
+     "zh": 56,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "ueberschrift",
      "text": "Unsere Empfehlungen",
-     "stufe": "2"
+     "stufe": "2",
+     "align": "links",
+     "typ": "ueberschrift"
     },
     {
-     "typ": "aufgabe",
      "anw": "Für ein ängstliches Kind von fünf Jahren empfehlen wir Ausgabe …, weil …",
      "loesung": "Zum Beispiel: … Ausgabe B, weil der Wolf klein ist und nicht die Zähne zeigt.",
      "niveau": 0,
-     "z": 3
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Für eine vierte Klasse empfehlen wir Ausgabe …, weil …",
      "loesung": "Zum Beispiel: … Ausgabe C, weil man erst beim genauen Hinsehen merkt, wie gefährlich der Wolf ist.",
      "niveau": 0,
-     "z": 3
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "abstand",
-     "h": 8
+     "h": 8,
+     "typ": "abstand"
     },
     {
-     "typ": "ueberschrift",
      "text": "Ganz am Schluss",
-     "stufe": "2"
+     "stufe": "2",
+     "align": "links",
+     "typ": "ueberschrift"
     },
     {
-     "typ": "aufgabe",
      "anw": "Bilder verändern ein Märchen, weil …",
      "loesung": "Zum Beispiel: … sie entscheiden, wie groß, wie nah und wie gefährlich eine Figur wirkt.",
      "niveau": 0,
-     "z": 4
+     "z": 4,
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   }

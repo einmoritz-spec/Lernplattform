@@ -692,19 +692,22 @@
    },
    "bs": [
     {
-     "typ": "aufgabe",
      "anw": "Stimmt „Kauft mehr Honig, rettet die Bienen!“? Begründe mit zwei Belegkarten. Nenne ihre Nummern.",
      "loesung": "Eher nicht. Bedroht sind vor allem die Wildbienen (Karte 2). Ihnen fehlen Blüten (Karte 7). Honig kaufen schafft keine Blüten.",
-     "z": 3
+     "niveau": 0,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Geländegang: Zeichne den Schulhof. Markiere offenen Sand (S), Blüten (B) und Totholz (T).",
      "loesung": "Eigene Skizze mit Zeichen.",
-     "z": 0
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        ""
@@ -713,20 +716,28 @@
      "zl": 1,
      "sp": 1,
      "kopf": false,
-     "zh": 55
+     "zh": 55,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "aufgabe",
      "anw": "Unser Antrag an die Schulleitung: Wir wünschen uns zwei Maßnahmen für Wildbienen, weil …",
      "loesung": "Zum Beispiel: eine Blumenecke am Zaun, weil Blüten fehlen. Die Sandstelle frei lassen, weil viele Wildbienen in der Erde nisten.",
-     "z": 5
+     "niveau": 0,
+     "z": 5,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Welche Frage können die Karten nicht beantworten? Schreibe eine Forscherfrage.",
      "loesung": "Zum Beispiel: Welche Wildbienen leben auf unserem Schulhof?",
+     "niveau": 3,
      "z": 2,
-     "niveau": 3
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   }

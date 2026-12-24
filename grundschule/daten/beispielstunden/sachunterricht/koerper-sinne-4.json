@@ -621,46 +621,45 @@
    },
    "bs": [
     {
-     "typ": "aufgabe",
      "anw": "Unsere Frage:",
      "loesung": "Beispiel: Hilft die Nase beim Erkennen von Lebensmitteln?",
      "niveau": 0,
      "z": 1,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Nur das ändern wir:",
      "loesung": "die Nase: offen oder zugehalten",
      "niveau": 0,
      "z": 1,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Das bleibt gleich:",
      "loesung": "Beispiel: Augen zu, gleich große Würfel, Wasser dazwischen, niemand verrät etwas.",
      "niveau": 0,
      "z": 2,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "So läuft eine Probe ab:",
      "loesung": "Beispiel: Nase zu oder offen, Würfel in den Mund, kauen, raten, eintragen, Wasser trinken.",
      "niveau": 0,
      "z": 2,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "text",
      "text": "**Mein Test** (das Protokollkind schreibt)",
      "align": "links",
      "gr": "normal",
-     "zeilenNr": false
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Probe",
@@ -724,20 +723,20 @@
      "align": "links",
      "breiten": "gleich",
      "linien": "alle",
-     "farbe": "grau"
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
      "typ": "umbruch"
     },
     {
-     "typ": "text",
      "text": "**Klassenergebnis:** Wie oft wurde richtig geraten? (höchstens 24)",
      "align": "links",
      "gr": "normal",
-     "zeilenNr": false
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "",
@@ -771,17 +770,17 @@
      "align": "links",
      "breiten": "gleich",
      "linien": "alle",
-     "farbe": "grau"
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "text",
      "text": "Male für 2 richtige Antworten 1 Kästchen an, für 1 ein halbes.",
      "align": "links",
      "gr": "normal",
-     "zeilenNr": false
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "richtig",
@@ -934,23 +933,24 @@
      "align": "mitte",
      "breiten": "gleich",
      "linien": "alle",
-     "farbe": "grau"
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "aufgabe",
      "anw": "Wir wissen jetzt:",
      "loesung": "Beispiel: In unserem Test half die Nase beim Erkennen.",
      "niveau": 0,
      "z": 2,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Für Profis: Das hat gestört, und so ändern wir es:",
      "loesung": "Beispiel: Die harte Möhre hat man gefühlt. Beim nächsten Mal reiben wir alles fein.",
      "niveau": 3,
      "z": 2,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   }

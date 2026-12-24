@@ -593,12 +593,14 @@
    },
    "bs": [
     {
-     "typ": "aufgabe",
      "anw": "Geh von Plakat zu Plakat. Trage in Stichworten ein.",
-     "z": 0
+     "loesung": "",
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Ort",
@@ -628,35 +630,45 @@
      "zl": 4,
      "sp": 4,
      "kopf": true,
-     "kopfSp": true,
-     "zh": 16
+     "zh": 16,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": true
     },
     {
-     "typ": "aufgabe",
      "anw": "Vergleiche die drei Zeilen. Schreibe eine Regel: Wo die gute Zeit …, hilft …",
+     "loesung": "Wo die gute Zeit zum Wachsen kurz ist, hilft ein gespeicherter Vorrat, sie sofort zu nutzen.",
+     "niveau": 0,
      "z": 3,
-     "loesung": "Wo die gute Zeit zum Wachsen kurz ist, hilft ein gespeicherter Vorrat, sie sofort zu nutzen."
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
-     "niveau": 1,
      "anw": "Warum sind einjährige Pflanzen keine Frühblüher? Ein Satz.",
+     "loesung": "Sie müssen erst aus Samen wachsen und brauchen dafür zu lange.",
+     "niveau": 1,
      "z": 2,
-     "loesung": "Sie müssen erst aus Samen wachsen und brauchen dafür zu lange."
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
-     "niveau": 2,
      "anw": "Was könnte ein sehr milder Winter ändern? Begründe.",
+     "loesung": "Die ersten Frühblüher könnten schon im Januar blühen, weil Wärme und Sonne früher kommen.",
+     "niveau": 2,
      "z": 3,
-     "loesung": "Die ersten Frühblüher könnten schon im Januar blühen, weil Wärme und Sonne früher kommen."
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
-     "niveau": 3,
      "anw": "An einem erfundenen Ort ist es das ganze Jahr warm, feucht und hell. Lohnt sich ein Vorrat für einen Frühstart? Begründe.",
+     "loesung": "Kaum, denn keine Zeit ist knapp. Ein Vorrat könnte aber helfen, schneller zu wachsen als die Nachbarn.",
+     "niveau": 3,
      "z": 3,
-     "loesung": "Kaum, denn keine Zeit ist knapp. Ein Vorrat könnte aber helfen, schneller zu wachsen als die Nachbarn."
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   }

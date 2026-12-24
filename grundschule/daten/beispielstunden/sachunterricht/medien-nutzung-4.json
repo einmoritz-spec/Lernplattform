@@ -621,40 +621,59 @@
    },
    "bs": [
     {
-     "typ": "aufgabe",
      "anw": "Schreibt eure Nummer und eine Überschrift.",
-     "z": 1
+     "loesung": "",
+     "niveau": 0,
+     "z": 1,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Schreibt drei Sätze zu eurem Foto.",
-     "z": 6
+     "loesung": "",
+     "niveau": 0,
+     "z": 6,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "kasten",
      "titel": "Hier nach hinten knicken",
      "text": "Alles darunter lesen die anderen nicht. Legt euer Foto auf dem Tablet neben das Blatt.",
-     "stil": "strich"
+     "stil": "strich",
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "aufgabe",
      "anw": "Unsere Absicht war:",
-     "z": 1
+     "loesung": "",
+     "niveau": 0,
+     "z": 1,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Das zeigt unser Ausschnitt:",
-     "z": 2
+     "loesung": "",
+     "niveau": 0,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Das haben wir weggelassen:",
-     "z": 2
+     "loesung": "",
+     "niveau": 0,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Dieses Wort verrät uns:",
-     "z": 1
+     "loesung": "",
+     "niveau": 0,
+     "z": 1,
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   },
@@ -669,12 +688,14 @@
    },
    "bs": [
     {
-     "typ": "aufgabe",
      "anw": "Lies jede Meldung. Absicht: I (informieren), U (unterhalten) oder W (werben). Die Zeile deiner Redaktion bleibt leer.",
-     "z": 0
+     "loesung": "",
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Nr.",
@@ -723,20 +744,27 @@
      "sp": 4,
      "kopf": true,
      "zh": 10,
-     "breiten": "inhalt"
+     "align": "links",
+     "breiten": "inhalt",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "aufgabe",
      "anw": "Unsere Prüfliste: Schreibe drei Fragen, die ein Leser stellen kann.",
+     "loesung": "Wer sagt das? Was sehe ich nicht? Was will es von mir?",
+     "niveau": 0,
      "z": 3,
-     "loesung": "Wer sagt das? Was sehe ich nicht? Was will es von mir?"
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
-     "niveau": 3,
      "anw": "Schreibe zum Foto eine möglichst faire Meldung in zwei Sätzen. Warum wählt auch sie etwas aus?",
+     "loesung": "Im Flur liegen Papierkugeln neben einem umgekippten Korb. Der übrige Flur ist aufgeräumt. Auch sie wählt aus, denn sie sagt nicht alles, zum Beispiel nicht, wie es dazu kam.",
+     "niveau": 3,
      "z": 4,
-     "loesung": "Im Flur liegen Papierkugeln neben einem umgekippten Korb. Der übrige Flur ist aufgeräumt. Auch sie wählt aus, denn sie sagt nicht alles, zum Beispiel nicht, wie es dazu kam."
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   }

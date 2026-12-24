@@ -581,13 +581,13 @@
    },
    "bs": [
     {
-     "typ": "text",
      "text": "**Start:** oben 1, vorn 2, rechts 3. Stelle den Würfel vor jedem Kippen wieder so hin.",
      "align": "links",
-     "gr": "normal"
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "gekippt nach",
@@ -642,31 +642,32 @@
      "align": "links",
      "breiten": "inhalt",
      "linien": "alle",
-     "farbe": "grau"
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "aufgabe",
      "anw": "Beim Kippen nach rechts oder links bleibt eine Zahl vorn. Was bleibt beim Kippen nach vorn oder hinten liegen?",
      "loesung": "Die Zahl rechts bleibt rechts und die Zahl links bleibt links.",
      "niveau": 1,
      "z": 2,
-     "lin": "4"
+     "lin": "4",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Zeichne deine Kippbahn: ein Startfeld und Pfeile. Die Lösung sagst du erst nach dem Tausch.",
      "loesung": "Eigene Bahn. Prüfen durch Kippen.",
      "niveau": 2,
      "z": 9,
-     "lin": "k5"
+     "lin": "k5",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Für Profis: Zeichne zwei Wege zum selben Feld, bei denen verschiedene Zahlen oben liegen.",
      "loesung": "Beispiel: rechts, vorn: oben 5. vorn, rechts: oben 4.",
      "niveau": 3,
      "z": 6,
-     "lin": "k5"
+     "lin": "k5",
+     "typ": "aufgabe"
     }
    ]
   }

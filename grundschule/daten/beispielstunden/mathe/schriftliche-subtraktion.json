@@ -631,7 +631,11 @@
      "beschr": 1,
      "anzahl": 0,
      "modus": "leer",
-     "typ": "zahlenstrahl"
+     "typ": "zahlenstrahl",
+     "frageText": "Was fällt dir auf?",
+     "marken": [
+      526
+     ]
     },
     {
      "h": 8,

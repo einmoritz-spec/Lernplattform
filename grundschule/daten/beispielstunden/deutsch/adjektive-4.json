@@ -674,44 +674,53 @@
    },
    "bs": [
     {
-     "typ": "markieren",
      "anw": "Kreise nur die Wiewörter ein.",
      "text": "[saftig], Kern, [rot], beißen, [knackig], Schale, [mehlig], essen, [sauer], Stiel, [süß], [gelb]",
      "art": "kreis",
-     "liste": true
+     "liste": true,
+     "gsgm": "",
+     "mkmodus": "haupt",
+     "mzahl": 4,
+     "typ": "markieren"
     },
     {
-     "typ": "kasten",
      "titel": "Wiewort-Probe",
      "text": "Der Apfel ist saftig. Also: der saftige Apfel",
-     "stil": "tipp"
+     "stil": "tipp",
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "aufgabe",
      "anw": "Schreibe zwei Angebote mit je einem Wiewort. So: der saure Apfel",
      "loesung": "Zum Beispiel: der süße Apfel, der mehlige Apfel",
      "niveau": 1,
-     "z": 2
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Schreibe ein Angebot mit zwei Wiewörtern vor „Apfel“.",
      "loesung": "Zum Beispiel: der saure grüne Apfel",
      "niveau": 2,
-     "z": 1
+     "z": 1,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Sage es besser als „gut“. Schreibe ein Angebot.",
      "loesung": "Zum Beispiel: der köstliche rote Apfel",
      "niveau": 3,
-     "z": 1
+     "z": 1,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Kreise in deinen Angeboten alle Wiewörter ein. Fangen sie klein an?",
      "loesung": "",
-     "z": 0
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   }

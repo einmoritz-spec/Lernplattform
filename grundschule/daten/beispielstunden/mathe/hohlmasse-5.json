@@ -524,11 +524,13 @@
    },
    "bs": [
     {
-     "typ": "text",
-     "text": "**A** 1 Liter sind 1000 ml. Ein Glas fasst 250 ml. Fülle die Lücken."
+     "text": "**A** 1 Liter sind 1000 ml. Ein Glas fasst 250 ml. Fülle die Lücken.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Gläser",
@@ -549,17 +551,20 @@
      "sp": 5,
      "kopf": true,
      "zh": 8,
-     "breiten": "gleich",
      "align": "links",
+     "breiten": "gleich",
      "linien": "alle",
-     "farbe": "grau"
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "text",
-     "text": "**B** Rechnet das Rezept hoch. Schreibt Liter und Milliliter."
+     "text": "**B** Rechnet das Rezept hoch. Schreibt Liter und Milliliter.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Zutat",
@@ -591,17 +596,20 @@
      "sp": 3,
      "kopf": true,
      "zh": 8,
-     "breiten": "inhalt",
      "align": "links",
+     "breiten": "inhalt",
      "linien": "alle",
-     "farbe": "grau"
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "text",
-     "text": "**C** Einkaufszettel: Saft gibt es in 1-l-Packungen."
+     "text": "**C** Einkaufszettel: Saft gibt es in 1-l-Packungen.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Saft",
@@ -623,26 +631,27 @@
      "sp": 3,
      "kopf": true,
      "zh": 8,
-     "breiten": "gleich",
      "align": "links",
+     "breiten": "gleich",
      "linien": "alle",
-     "farbe": "grau"
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "aufgabe",
-     "niveau": 1,
      "anw": "Reicht ein 5-l-Topf für 6 l Punsch? Begründe.",
+     "loesung": "Nein, 6 l sind 1 l mehr als 5 l.",
+     "niveau": 1,
      "z": 2,
      "lin": "3",
-     "loesung": "Nein, 6 l sind 1 l mehr als 5 l."
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
-     "niveau": 3,
      "anw": "30 Gäste bekommen Gläser mit 200 ml. Braucht ihr mehr Punsch als für 24 Kinder? Rechne.",
+     "loesung": "5 Gläser sind 1 l, 30 Gläser sind 6 l: gleich viel.",
+     "niveau": 3,
      "z": 2,
      "lin": "3",
-     "loesung": "5 Gläser sind 1 l, 30 Gläser sind 6 l: gleich viel."
+     "typ": "aufgabe"
     }
    ]
   }

@@ -522,12 +522,12 @@
      "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Schreibe selbst einen Satz, bei dem man nicht weiß, wer mit er gemeint ist. Verbessere ihn.",
      "loesung": "Zum Beispiel: Ben ruft Ali, als er losläuft. Klar: Ben ruft Ali, als Ali losläuft.",
      "niveau": 3,
      "z": 3,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   }

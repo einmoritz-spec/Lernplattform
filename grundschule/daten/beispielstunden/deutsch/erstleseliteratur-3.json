@@ -580,14 +580,13 @@
    },
    "bs": [
     {
-     "typ": "text",
      "text": "Buch: ………………………………   Seiten: …………",
      "align": "links",
      "gr": "normal",
-     "zeilenNr": false
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Prüffrage",
@@ -617,22 +616,23 @@
      "align": "links",
      "breiten": "gleich",
      "linien": "alle",
-     "farbe": "grau"
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "aufgabe",
      "anw": "Schreibt eine Zeile ab, die gut oder schlecht endet. Warum?",
      "loesung": "Beispiel aus Text B: „schließlich bemerkte, dass er auf“ endet schlecht, denn „auf dem Ball“ gehört zusammen.",
      "niveau": 0,
      "z": 3,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "kasten",
      "titel": "Am Ende",
      "text": "Unsere Stolperstellen (ja) auf Bogen A: …………\n**Kistenregel** (unsere Klassenregel): 0 oder 1 Stolperstelle: schon allein. 2 oder 3: für Lesefüchse. 4 oder 5: mit Vorleser.",
      "stil": "tipp",
-     "align": "links"
+     "align": "links",
+     "typ": "kasten"
     }
    ]
   },
@@ -647,14 +647,13 @@
    },
    "bs": [
     {
-     "typ": "text",
      "text": "Buch: ………………………………   Seiten: …………",
      "align": "links",
      "gr": "normal",
-     "zeilenNr": false
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Prüffrage",
@@ -679,17 +678,17 @@
      "align": "links",
      "breiten": "gleich",
      "linien": "alle",
-     "farbe": "grau"
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "text",
      "text": "**Extra:** Hat das Buch Aufgaben? Dann kreuzt an. ☐ Es hat keine Aufgaben.",
      "align": "links",
      "gr": "normal",
-     "zeilenNr": false
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Aufgaben im Buch",
@@ -724,22 +723,23 @@
      "align": "links",
      "breiten": "inhalt",
      "linien": "alle",
-     "farbe": "grau"
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "aufgabe",
      "anw": "Stolperstellen auf Bogen A und B zusammen: ………… Unsere Kiste und ein Grund:",
      "loesung": "Beispiel: 1 Stolperstelle. Schon allein, weil die Sätze kurz sind und „Nein, kein Ball“ wiederkommt.",
      "niveau": 0,
      "z": 3,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "kasten",
      "titel": "Kistenregel",
      "text": "Unsere Klassenregel: 0 oder 1 Stolperstelle: schon allein. 2 oder 3: für Lesefüchse. 4 oder 5: mit Vorleser.",
      "stil": "tipp",
-     "align": "links"
+     "align": "links",
+     "typ": "kasten"
     }
    ]
   },
@@ -754,30 +754,30 @@
    },
    "bs": [
     {
-     "typ": "ueberschrift",
      "text": "Text A",
      "stufe": "2",
-     "align": "links"
+     "align": "links",
+     "typ": "ueberschrift"
     },
     {
-     "typ": "text",
      "text": "Pia hat einen Hund.\nDer Hund heißt Bo.\nBo sucht den Ball.\nIst der Ball im Korb?\nNein, kein Ball.\nIst der Ball im Bett?\nNein, kein Ball.\nWuff! Da ist er!\nBo sitzt auf dem Ball.",
      "align": "links",
      "gr": "gross",
-     "zeilenNr": false
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "ueberschrift",
      "text": "Text B",
      "stufe": "2",
-     "align": "links"
+     "align": "links",
+     "typ": "ueberschrift"
     },
     {
-     "typ": "text",
      "text": "Nachdem Pias kleiner Hundewelpe\nBo seinen Lieblingsquietscheball\nverloren hatte, suchte er ihn\naufgeregt im Wohnzimmer, in dem\nüberall die noch nicht ausgepackten\nUmzugskartons herumstanden, bis er\nschließlich bemerkte, dass er auf\ndem Ball gesessen hatte.",
      "align": "links",
      "gr": "gross",
-     "zeilenNr": false
+     "zeilenNr": false,
+     "typ": "text"
     }
    ]
   }

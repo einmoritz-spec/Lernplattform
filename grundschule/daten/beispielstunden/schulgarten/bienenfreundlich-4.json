@@ -576,12 +576,14 @@
    },
    "bs": [
     {
-     "typ": "aufgabe",
      "anw": "Was passiert zuerst? Schreibe 1, 2, 3, 4.",
-     "z": 0
+     "loesung": "",
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Die Biene legt ein Ei darauf.",
@@ -603,16 +605,22 @@
      "zl": 4,
      "sp": 2,
      "kopf": false,
+     "zh": 13,
+     "align": "links",
      "breiten": "inhalt",
-     "zh": 13
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "aufgabe",
      "anw": "Passt der Stängel in die Dose? Kreuze an.",
-     "z": 0
+     "loesung": "",
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Stängel",
@@ -643,27 +651,33 @@
      "zl": 5,
      "sp": 3,
      "kopf": true,
+     "zh": 13,
+     "align": "links",
      "breiten": "inhalt",
-     "zh": 13
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
      "typ": "umbruch"
     },
     {
-     "typ": "aufgabe",
      "anw": "Unser Schild: Warum pflanzen wir im Sandkübel nichts?",
+     "loesung": "Viele Wildbienen graben im Boden. Sie brauchen freie, sonnige Stellen.",
      "niveau": 3,
      "z": 3,
      "lin": "2",
-     "loesung": "Viele Wildbienen graben im Boden. Sie brauchen freie, sonnige Stellen."
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Wir schauen jede Woche. Wie viele Halme sind zu?",
-     "z": 0
+     "loesung": "",
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Datum",
@@ -689,15 +703,22 @@
      "zl": 5,
      "sp": 2,
      "kopf": true,
-     "zh": 12
+     "zh": 12,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "aufgabe",
      "anw": "Male deine Brutzelle. Zeige Pollen, Ei und Wand.",
-     "z": 0
+     "loesung": "",
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        ""
@@ -706,7 +727,12 @@
      "zl": 1,
      "sp": 1,
      "kopf": false,
-     "zh": 40
+     "zh": 40,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     }
    ]
   }

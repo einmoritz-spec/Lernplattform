@@ -511,44 +511,44 @@
    },
    "bs": [
     {
-     "typ": "aufgabe",
      "anw": "Stufe 1: Wer macht was?",
-     "z": 1,
-     "lin": "2",
      "loesung": "Oma lacht.",
-     "niveau": 0
-    },
-    {
-     "typ": "aufgabe",
-     "anw": "Stufe 2: Wann?",
+     "niveau": 0,
      "z": 1,
      "lin": "2",
+     "typ": "aufgabe"
+    },
+    {
+     "anw": "Stufe 2: Wann?",
      "loesung": "Am Morgen lacht Oma.",
-     "niveau": 0
+     "niveau": 0,
+     "z": 1,
+     "lin": "2",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Stufe 3: Wo?",
-     "z": 2,
-     "lin": "2",
      "loesung": "Am Morgen lacht Oma im Bad.",
-     "niveau": 0
+     "niveau": 0,
+     "z": 2,
+     "lin": "2",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Stufe 4: Warum?",
+     "loesung": "Am Morgen lacht Oma im Bad vor Freude.",
+     "niveau": 0,
      "z": 2,
      "lin": "2",
-     "loesung": "Am Morgen lacht Oma im Bad vor Freude.",
-     "niveau": 0
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Extra: Überraschungsstufe",
+     "loesung": "Am Morgen lacht Oma im Bad vor Freude mit einem Frosch auf dem Kopf.",
+     "niveau": 3,
      "z": 2,
      "lin": "2",
-     "loesung": "Am Morgen lacht Oma im Bad vor Freude mit einem Frosch auf dem Kopf.",
-     "niveau": 3
+     "typ": "aufgabe"
     }
    ]
   }

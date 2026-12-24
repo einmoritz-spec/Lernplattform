@@ -436,11 +436,13 @@
    },
    "bs": [
     {
-     "typ": "text",
-     "text": "**A** Kreise gelb ein: jede zweite Zahl. Kreise blau ein: jede dritte Zahl."
+     "text": "**A** Kreise gelb ein: jede zweite Zahl. Kreise blau ein: jede dritte Zahl.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "1",
@@ -483,36 +485,37 @@
      "sp": 10,
      "kopf": false,
      "zh": 10,
-     "breiten": "gleich",
      "align": "mitte",
+     "breiten": "gleich",
      "linien": "alle",
-     "farbe": "grau"
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "aufgabe",
-     "niveau": 1,
      "anw": "Wo sind beide Farben? Schreibe die Zahlen auf.",
+     "loesung": "6, 12, 18, 24, 30",
+     "niveau": 1,
      "z": 1,
      "lin": "2",
-     "loesung": "6, 12, 18, 24, 30"
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
-     "niveau": 2,
      "anw": "Nach 30 geht es weiter. Wann klingt es das nächste Mal doppelt?",
+     "loesung": "bei 36",
+     "niveau": 2,
      "z": 1,
      "lin": "2",
-     "loesung": "bei 36"
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "B: Wähle 2 und 5 oder 3 und 4. Tippe zuerst: Bei welcher Zahl klingen beide zum ersten Mal? Dann kreise unten gelb und blau ein.",
+     "loesung": "2 und 5: bei 10. 3 und 4: bei 12.",
+     "niveau": 0,
      "z": 1,
      "lin": "2",
-     "loesung": "2 und 5: bei 10. 3 und 4: bei 12."
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "1",
@@ -555,18 +558,19 @@
      "sp": 10,
      "kopf": false,
      "zh": 10,
-     "breiten": "gleich",
      "align": "mitte",
+     "breiten": "gleich",
      "linien": "alle",
-     "farbe": "grau"
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "aufgabe",
-     "niveau": 3,
      "anw": "Finde zwei Reihen, die sich zum ersten Mal bei 20 treffen.",
+     "loesung": "4 und 5 (auch 4 und 10)",
+     "niveau": 3,
      "z": 1,
      "lin": "2",
-     "loesung": "4 und 5 (auch 4 und 10)"
+     "typ": "aufgabe"
     }
    ]
   }

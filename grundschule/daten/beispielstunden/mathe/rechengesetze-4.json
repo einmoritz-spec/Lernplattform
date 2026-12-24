@@ -568,13 +568,14 @@
    },
    "bs": [
     {
-     "typ": "aufgabe",
      "anw": "Quader 4 lang, 3 breit, 5 hoch. Schreibe zu jeder Richtung die Rechnung mit Klammern.",
      "loesung": "",
-     "z": 0
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Blick auf die Schichten",
@@ -601,31 +602,43 @@
      "sp": 3,
      "kopf": true,
      "zh": 10,
-     "align": "mitte"
+     "align": "mitte",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "aufgabe",
      "anw": "Warum kommt immer dasselbe heraus?",
      "loesung": "Es sind immer dieselben Würfel. Nur die Schichten sind anders geschnitten.",
-     "z": 3
+     "niveau": 0,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Vermute und rechne: (20 − 8) − 5 und 20 − (8 − 5). Dann (32 : 4) : 2 und 32 : (4 : 2). Darfst du die Klammern hier versetzen?",
      "loesung": "7 und 17, 4 und 16. Nein, beim Minus und beim Geteilt ändert sich das Ergebnis.",
-     "z": 5
+     "niveau": 0,
+     "z": 5,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Rechne geschickt und setze die Klammern: 2 · 38 · 5 und 25 · 7 · 4.",
      "loesung": "(2 · 5) · 38 = 380 und (25 · 4) · 7 = 700.",
-     "z": 3
+     "niveau": 0,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Meine Trickaufgabe: Woran erkenne ich das günstige Paar?",
      "loesung": "Zum Beispiel: Zwei Zahlen ergeben malgenommen 10 oder 100.",
-     "z": 3
+     "niveau": 0,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   }

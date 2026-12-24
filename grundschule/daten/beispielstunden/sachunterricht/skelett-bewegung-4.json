@@ -665,22 +665,29 @@
    },
    "bs": [
     {
-     "typ": "aufgabe",
      "anw": "Male deine Knochen. Links vorher, rechts nachher.",
-     "z": 0
+     "loesung": "",
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "bild",
      "src": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 360 370'%3E%3Cg transform='translate%2820 0%29' fill='none' stroke='%23222' stroke-width='2.5' stroke-linejoin='round' stroke-linecap='round'%3E%3Ccircle cx='75' cy='42' r='30'/%3E%3Cpath d='M63 71v10L40 88L18 180a9 9 0 0 0 17 6L52 120L50 200L46 330a12 10 0 0 0 24 0L73 215h4L80 330a12 10 0 0 0 24 0L100 200L98 120L115 186a9 9 0 0 0 17-6L110 88L87 81V71'/%3E%3C/g%3E%3Cg transform='translate%28190 0%29' fill='none' stroke='%23222' stroke-width='2.5' stroke-linejoin='round' stroke-linecap='round'%3E%3Ccircle cx='75' cy='42' r='30'/%3E%3Cpath d='M63 71v10L40 88L18 180a9 9 0 0 0 17 6L52 120L50 200L46 330a12 10 0 0 0 24 0L73 215h4L80 330a12 10 0 0 0 24 0L100 200L98 120L115 186a9 9 0 0 0 17-6L110 88L87 81V71'/%3E%3C/g%3E%3Ctext x='95' y='364' font-size='18' font-family='sans-serif' text-anchor='middle'%3EVorher%3C/text%3E%3Ctext x='265' y='364' font-size='18' font-family='sans-serif' text-anchor='middle'%3ENachher%3C/text%3E%3C/svg%3E",
      "ratio": 1.03,
-     "breite": 88
+     "breite": 88,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "typ": "bild"
     },
     {
-     "typ": "aufgabe",
      "anw": "Neu weiß ich …",
+     "loesung": "Zum Beispiel: Die Wirbelsäule hat viele Knochen.",
+     "niveau": 0,
      "z": 2,
      "lin": "2",
-     "loesung": "Zum Beispiel: Die Wirbelsäule hat viele Knochen."
+     "typ": "aufgabe"
     }
    ]
   }

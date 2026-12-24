@@ -622,23 +622,22 @@
    },
    "bs": [
     {
-     "typ": "aufgabe",
      "anw": "Der Fall: Warum riecht das Müsli von Mats so seltsam? Nenne zwei Gründe.",
-     "z": 2,
-     "niveau": 0,
      "loesung": "Die Milch war angebrochen und stand die ganze Nacht warm. Frischmilch verdirbt leicht und gehört in den Kühlschrank.",
-     "lin": "4"
-    },
-    {
-     "typ": "aufgabe",
-     "anw": "Forscht mit den Packungskarten und füllt die Tabelle aus.",
-     "z": 0,
      "niveau": 0,
-     "loesung": "",
-     "lin": "4"
+     "z": 2,
+     "lin": "4",
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
+     "anw": "Forscht mit den Packungskarten und füllt die Tabelle aus.",
+     "loesung": "",
+     "niveau": 0,
+     "z": 0,
+     "lin": "4",
+     "typ": "aufgabe"
+    },
+    {
      "zellen": [
       [
        "Packung",
@@ -675,19 +674,22 @@
      "sp": 4,
      "kopf": true,
      "zh": 10,
+     "align": "links",
      "breiten": "inhalt",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
      "kopfSp": true
     },
     {
-     "typ": "aufgabe",
      "anw": "Plant die Milch für 6 Kinder. Jedes Kind bekommt jeden Morgen 200 ml. Die Kühltasche hält nur am Freitag kalt.",
-     "z": 0,
-     "niveau": 0,
      "loesung": "",
-     "lin": "4"
+     "niveau": 0,
+     "z": 0,
+     "lin": "4",
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Frühstück",
@@ -718,35 +720,38 @@
      "sp": 4,
      "kopf": true,
      "zh": 13,
+     "align": "links",
      "breiten": "inhalt",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
      "kopfSp": true
     },
     {
-     "typ": "aufgabe",
      "anw": "Wie viele Milliliter Milch braucht ihr für alle drei Frühstücke? Wie viele Päckchen mit 200 ml wären das?",
-     "z": 2,
-     "niveau": 2,
      "loesung": "6 · 200 ml = 1200 ml an einem Morgen. 3 · 1200 ml = 3600 ml. 3600 ml : 200 ml = 18 Päckchen.",
-     "lin": "4"
+     "niveau": 2,
+     "z": 2,
+     "lin": "4",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Erkläre den Unterschied zwischen pasteurisierter und ultrahocherhitzter Milch. Warum darf nur eine davon ungekühlt ins Zelt?",
-     "z": 3,
-     "niveau": 3,
      "loesung": "Pasteurisierte Milch wird nur kurz auf 72 bis 75 °C erhitzt, ultrahocherhitzte auf mindestens 135 bis 150 °C. Das tötet Keime ab. Nur die verschlossene H-Milch hält ungekühlt.",
-     "lin": "4"
+     "niveau": 3,
+     "z": 3,
+     "lin": "4",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Prüfkonferenz: Prüft den Packplan eines anderen Teams.",
-     "z": 0,
-     "niveau": 0,
      "loesung": "",
-     "lin": "4"
+     "niveau": 0,
+     "z": 0,
+     "lin": "4",
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Prüffrage",
@@ -783,15 +788,19 @@
      "sp": 4,
      "kopf": true,
      "zh": 11,
-     "breiten": "inhalt"
+     "align": "links",
+     "breiten": "inhalt",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "aufgabe",
      "anw": "Schreibe drei Regeln für die Milch in eurer Küche zu Hause auf.",
-     "z": 4,
-     "niveau": 0,
      "loesung": "Zum Beispiel: Milch in den Kühlschrank. Geöffnete Packungen verschließen und bald verbrauchen. Nach Ablauf des Datums eine gekühlte, verschlossene Packung erst mit Nase und Zunge prüfen.",
-     "lin": "4"
+     "niveau": 0,
+     "z": 4,
+     "lin": "4",
+     "typ": "aufgabe"
     }
    ]
   }

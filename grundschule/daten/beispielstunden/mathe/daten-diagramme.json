@@ -635,12 +635,12 @@
    },
    "bs": [
     {
-     "typ": "aufgabe",
      "anw": "So hat die Klasse 2b geantwortet. Schau dir das Diagramm genau an.",
      "loesung": "Fangen 9, Seilspringen 4, Ball spielen 7, Klettern 3",
      "niveau": 0,
      "z": 0,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
      "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%20-10%20420%20260%22%20width%3D%22420%22%20height%3D%22260%22%3E%3Cg%20font-family%3D%22Arial%2C%20sans-serif%22%20fill%3D%22%231f2933%22%3E%3Cline%20x1%3D%2240%22%20y1%3D%22212%22%20x2%3D%22410%22%20y2%3D%22212%22%20stroke%3D%22%23b9c2cc%22%20stroke-width%3D%221%22/%3E%3Ctext%20x%3D%2232%22%20y%3D%22217%22%20font-size%3D%2214%22%20text-anchor%3D%22end%22%3E0%3C/text%3E%3Cline%20x1%3D%2240%22%20y1%3D%22191%22%20x2%3D%22410%22%20y2%3D%22191%22%20stroke%3D%22%23b9c2cc%22%20stroke-width%3D%221%22/%3E%3Ctext%20x%3D%2232%22%20y%3D%22196%22%20font-size%3D%2214%22%20text-anchor%3D%22end%22%3E1%3C/text%3E%3Cline%20x1%3D%2240%22%20y1%3D%22170%22%20x2%3D%22410%22%20y2%3D%22170%22%20stroke%3D%22%23b9c2cc%22%20stroke-width%3D%221%22/%3E%3Ctext%20x%3D%2232%22%20y%3D%22175%22%20font-size%3D%2214%22%20text-anchor%3D%22end%22%3E2%3C/text%3E%3Cline%20x1%3D%2240%22%20y1%3D%22149%22%20x2%3D%22410%22%20y2%3D%22149%22%20stroke%3D%22%23b9c2cc%22%20stroke-width%3D%221%22/%3E%3Ctext%20x%3D%2232%22%20y%3D%22154%22%20font-size%3D%2214%22%20text-anchor%3D%22end%22%3E3%3C/text%3E%3Cline%20x1%3D%2240%22%20y1%3D%22128%22%20x2%3D%22410%22%20y2%3D%22128%22%20stroke%3D%22%23b9c2cc%22%20stroke-width%3D%221%22/%3E%3Ctext%20x%3D%2232%22%20y%3D%22133%22%20font-size%3D%2214%22%20text-anchor%3D%22end%22%3E4%3C/text%3E%3Cline%20x1%3D%2240%22%20y1%3D%22107%22%20x2%3D%22410%22%20y2%3D%22107%22%20stroke%3D%22%23b9c2cc%22%20stroke-width%3D%221%22/%3E%3Ctext%20x%3D%2232%22%20y%3D%22112%22%20font-size%3D%2214%22%20text-anchor%3D%22end%22%3E5%3C/text%3E%3Cline%20x1%3D%2240%22%20y1%3D%2286%22%20x2%3D%22410%22%20y2%3D%2286%22%20stroke%3D%22%23b9c2cc%22%20stroke-width%3D%221%22/%3E%3Ctext%20x%3D%2232%22%20y%3D%2291%22%20font-size%3D%2214%22%20text-anchor%3D%22end%22%3E6%3C/text%3E%3Cline%20x1%3D%2240%22%20y1%3D%2265%22%20x2%3D%22410%22%20y2%3D%2265%22%20stroke%3D%22%23b9c2cc%22%20stroke-width%3D%221%22/%3E%3Ctext%20x%3D%2232%22%20y%3D%2270%22%20font-size%3D%2214%22%20text-anchor%3D%22end%22%3E7%3C/text%3E%3Cline%20x1%3D%2240%22%20y1%3D%2244%22%20x2%3D%22410%22%20y2%3D%2244%22%20stroke%3D%22%23b9c2cc%22%20stroke-width%3D%221%22/%3E%3Ctext%20x%3D%2232%22%20y%3D%2249%22%20font-size%3D%2214%22%20text-anchor%3D%22end%22%3E8%3C/text%3E%3Cline%20x1%3D%2240%22%20y1%3D%2223%22%20x2%3D%22410%22%20y2%3D%2223%22%20stroke%3D%22%23b9c2cc%22%20stroke-width%3D%221%22/%3E%3Ctext%20x%3D%2232%22%20y%3D%2228%22%20font-size%3D%2214%22%20text-anchor%3D%22end%22%3E9%3C/text%3E%3Cline%20x1%3D%2240%22%20y1%3D%222%22%20x2%3D%22410%22%20y2%3D%222%22%20stroke%3D%22%23b9c2cc%22%20stroke-width%3D%221%22/%3E%3Ctext%20x%3D%2232%22%20y%3D%227%22%20font-size%3D%2214%22%20text-anchor%3D%22end%22%3E10%3C/text%3E%3Crect%20x%3D%2262%22%20y%3D%2223%22%20width%3D%2244%22%20height%3D%22189%22%20fill%3D%22%23cfe0f7%22%20stroke%3D%22%232d6cdf%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%2284%22%20y%3D%22238%22%20font-size%3D%2215%22%20text-anchor%3D%22middle%22%3EFangen%3C/text%3E%3Crect%20x%3D%22152%22%20y%3D%22128%22%20width%3D%2244%22%20height%3D%2284%22%20fill%3D%22%23cfe0f7%22%20stroke%3D%22%232d6cdf%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%22174%22%20y%3D%22238%22%20font-size%3D%2215%22%20text-anchor%3D%22middle%22%3ESeilspringen%3C/text%3E%3Crect%20x%3D%22242%22%20y%3D%2265%22%20width%3D%2244%22%20height%3D%22147%22%20fill%3D%22%23cfe0f7%22%20stroke%3D%22%232d6cdf%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%22264%22%20y%3D%22238%22%20font-size%3D%2215%22%20text-anchor%3D%22middle%22%3EBall%20spielen%3C/text%3E%3Crect%20x%3D%22332%22%20y%3D%22149%22%20width%3D%2244%22%20height%3D%2263%22%20fill%3D%22%23cfe0f7%22%20stroke%3D%22%232d6cdf%22%20stroke-width%3D%222%22/%3E%3Ctext%20x%3D%22354%22%20y%3D%22238%22%20font-size%3D%2215%22%20text-anchor%3D%22middle%22%3EKlettern%3C/text%3E%3Cpath%20d%3D%22M40%200V212H410%22%20fill%3D%22none%22%20stroke%3D%22%231f2933%22%20stroke-width%3D%222.5%22/%3E%3C/g%3E%3C/svg%3E",
@@ -652,36 +652,36 @@
      "typ": "bild"
     },
     {
-     "typ": "aufgabe",
      "anw": "Wie viele Kinder haben „Klettern“ gewählt?",
      "loesung": "3 Kinder",
      "niveau": 1,
      "z": 1,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Was wurde am häufigsten genannt?",
      "loesung": "Fangen",
      "niveau": 0,
      "z": 1,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Wie viele Kinder mehr haben „Fangen“ als „Klettern“ gewählt?",
      "loesung": "9 − 3 = 6 Kinder",
      "niveau": 0,
      "z": 1,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Wie viele Kinder sind es zusammen?",
      "loesung": "9 + 4 + 7 + 3 = 23 Kinder",
      "niveau": 0,
      "z": 1,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
      "anw": "Stimmt das? Kreuze an. Denke daran: Manches kann man am Diagramm gar nicht sehen.",
@@ -691,12 +691,12 @@
      "niveau": 3
     },
     {
-     "typ": "aufgabe",
      "anw": "Schreibe zwei eigene Fragen zum Diagramm. Dein Nachbarkind beantwortet sie.",
      "loesung": "Zum Beispiel: Wie viele Kinder mehr wählen Ball spielen als Klettern? (4)",
      "niveau": 3,
      "z": 4,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   }

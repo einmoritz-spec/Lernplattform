@@ -502,9 +502,9 @@
      "n": 4,
      "items": [
       "Waldrebe",
-      "Kletterrose",
       "Jungfernrebe",
-      "Kletterhortensie"
+      "Kletterhortensie",
+      "Kletterrose"
      ],
      "fest": true,
      "pro": 2,
@@ -515,12 +515,24 @@
      "typ": "klettern",
      "_items": [
       "Waldrebe",
-      "Kletterrose",
       "Jungfernrebe",
-      "Kletterhortensie"
+      "Kletterhortensie",
+      "Kletterrose"
      ],
      "_n": 4,
-     "_sig": "[[\"Waldrebe\",\"Kletterrose\",\"Jungfernrebe\",\"Kletterhortensie\"],\"bild\",4,true]"
+     "_sig": "[[\"Waldrebe\",\"Jungfernrebe\",\"Kletterhortensie\",\"Kletterrose\"],\"bild\",4,true]",
+     "perm": [
+      0,
+      3,
+      2,
+      1
+     ],
+     "perm2": [
+      3,
+      0,
+      1,
+      2
+     ]
     }
    ]
   },

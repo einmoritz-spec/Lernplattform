@@ -539,20 +539,20 @@
    },
    "bs": [
     {
-     "typ": "aufgabe",
      "anw": "Unsere Wahl: Welche zwei Schweife macht ihr und warum?",
-     "z": 3,
      "loesung": "Zum Beispiel: zwei Dreier-Zöpfe, weil wir sie sicher können und sie breit und fest sind.",
-     "id": "b1b0"
+     "niveau": 0,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "ueberschrift",
      "text": "Zugprobe",
      "stufe": "2",
-     "id": "b1b1"
+     "align": "links",
+     "typ": "ueberschrift"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Schweif",
@@ -583,75 +583,85 @@
      "sp": 4,
      "kopf": true,
      "zh": 10,
-     "id": "b1b2"
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "aufgabe",
      "anw": "Welcher Knoten hält die Schweife im Ball fest? Warum kann er nicht herausrutschen?",
-     "z": 2,
      "loesung": "Ein Überhandknoten um alle Schweife. Er sitzt im Tuch unter der Schnur und ist dicker als die enge Stelle.",
-     "id": "b1b3"
+     "niveau": 0,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "bild",
      "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%20660%20330%22%20width=%22660%22%20height=%22330%22%20font-family=%22Arial,%20sans-serif%22%3E%3Crect%20x=%224%22%20y=%224%22%20width=%22652%22%20height=%22322%22%20rx=%228%22%20fill=%22%23fff%22%20stroke=%22%23888%22%20stroke-width=%222%22/%3E%3Ctext%20x=%2220%22%20y=%2232%22%20font-size=%2220%22%20text-anchor=%22start%22%20fill=%22%23222%22%20font-weight=%22bold%22%3EUnser%20Ball:%20Zeichnet%20und%20beschriftet%20Knoten,%20Tuch%20und%20Schn%C3%BCre.%3C/text%3E%3C/svg%3E",
      "ratio": 0.5,
      "breite": 85,
      "align": "mitte",
      "rahmen": false,
-     "unter": ""
+     "unter": "",
+     "typ": "bild"
     },
     {
-     "typ": "umbruch",
-     "id": "b1b4"
+     "typ": "umbruch"
     },
     {
-     "typ": "ueberschrift",
      "text": "Regelkarte",
      "stufe": "2",
-     "id": "b1b5"
+     "align": "links",
+     "typ": "ueberschrift"
     },
     {
-     "typ": "aufgabe",
      "anw": "Name unseres Spiels:",
+     "loesung": "",
+     "niveau": 0,
      "z": 1,
-     "loesung": "",
-     "id": "b1b6"
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Das brauchen wir:",
-     "z": 2,
      "loesung": "",
-     "id": "b1b7"
+     "niveau": 0,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "So wird gespielt:",
+     "loesung": "",
+     "niveau": 0,
      "z": 5,
-     "loesung": "",
-     "id": "b1b8"
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "So gibt es Punkte:",
-     "z": 3,
      "loesung": "",
-     "id": "b1b9"
+     "niveau": 0,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Unsere Sicherheitsregel:",
-     "z": 2,
      "loesung": "Zum Beispiel: Wir werfen nur, wenn das andere Kind schaut. Nicht auf den Kopf.",
-     "id": "b1b10"
+     "niveau": 0,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Nach dem Tausch: Das sagten die anderen. Das ändern wir.",
-     "z": 3,
      "loesung": "",
-     "id": "b1b11"
+     "niveau": 0,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   }

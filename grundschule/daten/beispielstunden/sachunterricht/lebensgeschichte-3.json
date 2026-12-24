@@ -586,13 +586,14 @@
    },
    "bs": [
     {
-     "typ": "aufgabe",
      "anw": "Sammle Ereignisse. Schreibe in die letzte Spalte: ich selbst, erzählt, Foto oder Ding.",
+     "loesung": "Beispiel Toni: 2019 laufen gelernt, erzählt. 2024 Schulanfang, ich selbst.",
+     "niveau": 0,
      "z": 0,
-     "loesung": "Beispiel Toni: 2019 laufen gelernt, erzählt. 2024 Schulanfang, ich selbst."
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Nr.",
@@ -651,24 +652,30 @@
      ],
      "zl": 9,
      "sp": 4,
-     "kopfSp": false,
+     "kopf": true,
+     "zh": 11,
+     "align": "links",
      "breiten": "inhalt",
-     "zh": 11
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": false
     },
     {
-     "typ": "aufgabe",
      "anw": "Meine Forscherfrage zu einem leeren Jahr:",
+     "loesung": "Beispiel: Wann habe ich mein erstes Wort gesagt, und welches war es?",
+     "niveau": 0,
      "z": 2,
      "lin": "4",
-     "loesung": "Beispiel: Wann habe ich mein erstes Wort gesagt, und welches war es?"
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Für Profis: Tonis Mutter ist 1990 geboren. Wie viele Jahresfelder braucht ihr Band bis 2026, und wie lang ist es?",
+     "loesung": "Von 1990 bis 2026 sind es 37 Felder. 37 mal 10 cm sind 370 cm, also 3 m 70 cm.",
      "niveau": 2,
      "z": 2,
      "lin": "4",
-     "loesung": "Von 1990 bis 2026 sind es 37 Felder. 37 mal 10 cm sind 370 cm, also 3 m 70 cm."
+     "typ": "aufgabe"
     }
    ]
   }

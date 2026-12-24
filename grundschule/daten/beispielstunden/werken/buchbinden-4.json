@@ -526,7 +526,6 @@
    },
    "bs": [
     {
-     "typ": "bildergeschichte",
      "anw": "Was kommt zuerst? Schreibe 1 bis 6 in die Kreise.",
      "modus": "ordnen",
      "anzahl": 6,
@@ -559,6 +558,8 @@
        "ratio": 0.773
       }
      ],
+     "wortspeicher": "",
+     "typ": "bildergeschichte",
      "reihe": [
       3,
       0,
@@ -569,8 +570,11 @@
      ]
     },
     {
-     "typ": "text",
-     "text": "Hake beim Arbeiten ab:\n☐ 1   ☐ 2   ☐ 3   ☐ 4   ☐ 5   ☐ 6"
+     "text": "Hake beim Arbeiten ab:\n☐ 1   ☐ 2   ☐ 3   ☐ 4   ☐ 5   ☐ 6",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
     }
    ]
   }

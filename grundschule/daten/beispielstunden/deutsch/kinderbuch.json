@@ -561,12 +561,12 @@
      "typ": "steckbrief"
     },
     {
-     "typ": "aufgabe",
      "anw": "Für Profis: Verlag, Illustration und Orte der Geschichte",
      "loesung": "Je nach Buch. Verlag und Illustration stehen vorn oder hinten im Buch.",
      "niveau": 3,
      "z": 3,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   },

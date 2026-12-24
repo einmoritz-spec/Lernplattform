@@ -707,17 +707,13 @@
    },
    "bs": [
     {
-     "typ": "text",
-     "text": "Rechne immer **30 : 4**. Antworte so, wie es zur Sache passt."
+     "text": "Rechne immer **30 : 4**. Antworte so, wie es zur Sache passt.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "tabelle",
-     "sp": 3,
-     "zl": 5,
-     "kopf": true,
-     "kopfSp": false,
-     "breiten": "inhalt",
-     "zh": 24,
      "zellen": [
       [
        "Frage",
@@ -744,20 +740,33 @@
        "[Jede zahlt 7,50 €.]",
        "[auch den Rest teilen]"
       ]
-     ]
+     ],
+     "zl": 5,
+     "sp": 3,
+     "kopf": true,
+     "zh": 24,
+     "align": "links",
+     "breiten": "inhalt",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": false
     },
     {
-     "typ": "aufgabe",
      "anw": "Prüfe die Rechnung mit Mal und Plus.",
      "loesung": "7 · 4 + 2 = 30",
-     "z": 2
+     "niveau": 0,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Finde statt 30 eine Zahl, bei der A und B dieselbe Antwort haben. Erkläre.",
      "loesung": "Zum Beispiel 32: 32 : 4 = 8. Es bleibt kein Rest, also 8 Zimmer und 8 volle Packungen.",
      "niveau": 3,
-     "z": 4
+     "z": 4,
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   }

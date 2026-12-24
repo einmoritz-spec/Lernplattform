@@ -602,38 +602,45 @@
    },
    "bs": [
     {
-     "typ": "text",
-     "text": "Kreuze an, was passiert."
+     "text": "Kreuze an, was passiert.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "text",
-     "text": "**Deckfeder nass:**  ☐ Tropfen rollt ab  ☐ zieht ein\n**Daune pusten:**  ☐ wackelt leicht  ☐ bleibt steif\n**Feder wedeln:**  ☐ Papier fliegt  ☐ liegt still\n**Fahne streichen:**  ☐ geht zu  ☐ bleibt offen\n**Kälte:**  ☐ Daunen wärmen  ☐ gleich"
+     "text": "**Deckfeder nass:**  ☐ Tropfen rollt ab  ☐ zieht ein\n**Daune pusten:**  ☐ wackelt leicht  ☐ bleibt steif\n**Feder wedeln:**  ☐ Papier fliegt  ☐ liegt still\n**Fahne streichen:**  ☐ geht zu  ☐ bleibt offen\n**Kälte:**  ☐ Daunen wärmen  ☐ gleich",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "beschriften",
      "anw": "Welche Feder sitzt hier? Schreibe an die Striche.",
      "bildart": "eigen",
-     "src": "bilder/sachunterricht/vogel.svg",
      "pkte": "Deckfeder | 61 | 40\nSchwungfeder | 33 | 55\nSteuerfeder | 20 | 71",
      "modus": "wort",
      "ratio": 1.5,
-     "breite": 100
+     "typ": "beschriften",
+     "src": "bilder/sachunterricht/vogel.svg",
+     "breite": 100,
+     "lin": "2"
     },
     {
-     "typ": "aufgabe",
      "anw": "Die Daune sieht man nicht. Wo sitzt sie und was tut sie?",
      "loesung": "Unter den anderen Federn. Sie hält warm.",
      "niveau": 0,
      "z": 1,
-     "lin": "2"
+     "lin": "2",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Schreibe zu einer Feder, was du beobachtet hast.",
      "loesung": "Die Daune bewegt sich schon beim Pusten.",
      "niveau": 2,
      "z": 1,
-     "lin": "2"
+     "lin": "2",
+     "typ": "aufgabe"
     }
    ]
   }

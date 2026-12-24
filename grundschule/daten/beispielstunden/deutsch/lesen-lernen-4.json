@@ -536,62 +536,64 @@
    },
    "bs": [
     {
-     "typ": "silben",
      "anw": "Seite 1: Lies in Silben.",
      "text": "Tom malt ein Boot.",
      "art": "farbig",
-     "gr": "riesig"
+     "gr": "riesig",
+     "typ": "silben"
     },
     {
-     "typ": "aufgabe",
      "anw": "Meine Frage dazu:",
      "loesung": "Was malt Tom?",
      "niveau": 0,
      "z": 2,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
+     "art": "linie",
      "typ": "linie"
     },
     {
-     "typ": "silben",
      "anw": "Seite 2: Lies in Silben.",
      "text": "Das Boot ist rot.",
      "art": "farbig",
-     "gr": "riesig"
+     "gr": "riesig",
+     "typ": "silben"
     },
     {
-     "typ": "aufgabe",
      "anw": "Meine Frage dazu:",
      "loesung": "Welche Farbe hat das Boot?",
      "niveau": 0,
      "z": 2,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
+     "art": "linie",
      "typ": "linie"
     },
     {
-     "typ": "silben",
      "anw": "Seite 3: Lies in Silben.",
      "text": "Tom ruft: A|hoi!",
      "art": "farbig",
-     "gr": "riesig"
+     "gr": "riesig",
+     "typ": "silben"
     },
     {
-     "typ": "aufgabe",
      "anw": "Meine Frage dazu:",
      "loesung": "Was ruft Tom?",
      "niveau": 0,
      "z": 2,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "kasten",
      "titel": "Fertig?",
      "text": "Schneidet an den Linien, legt die Seiten übereinander und heftet sie zusammen.",
      "stil": "tipp",
-     "align": "links"
+     "align": "links",
+     "typ": "kasten"
     }
    ]
   },
@@ -606,62 +608,64 @@
    },
    "bs": [
     {
-     "typ": "silben",
      "anw": "Seite 1: Lies in Silben.",
      "text": "Li|na sucht ih|ren Schal.",
      "art": "farbig",
-     "gr": "riesig"
+     "gr": "riesig",
+     "typ": "silben"
     },
     {
-     "typ": "aufgabe",
      "anw": "Meine Frage dazu:",
      "loesung": "Was sucht Lina?",
      "niveau": 0,
      "z": 2,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
+     "art": "linie",
      "typ": "linie"
     },
     {
-     "typ": "silben",
      "anw": "Seite 2: Lies in Silben.",
      "text": "Er liegt un|ter dem So|fa.",
      "art": "farbig",
-     "gr": "riesig"
+     "gr": "riesig",
+     "typ": "silben"
     },
     {
-     "typ": "aufgabe",
      "anw": "Meine Frage dazu:",
      "loesung": "Wo liegt der Schal?",
      "niveau": 0,
      "z": 2,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
+     "art": "linie",
      "typ": "linie"
     },
     {
-     "typ": "silben",
      "anw": "Seite 3: Lies in Silben.",
      "text": "Dort schläft auch der Ka|ter.",
      "art": "farbig",
-     "gr": "riesig"
+     "gr": "riesig",
+     "typ": "silben"
     },
     {
-     "typ": "aufgabe",
      "anw": "Meine Frage dazu:",
      "loesung": "Wer schläft unter dem Sofa?",
      "niveau": 0,
      "z": 2,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "kasten",
      "titel": "Fertig?",
      "text": "Für welches Kind ist Heft 1, für welches Heft 2? Entscheidet und heftet.",
      "stil": "tipp",
-     "align": "links"
+     "align": "links",
+     "typ": "kasten"
     }
    ]
   }

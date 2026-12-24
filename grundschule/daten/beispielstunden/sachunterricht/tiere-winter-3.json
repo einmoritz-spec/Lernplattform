@@ -577,15 +577,14 @@
    },
    "bs": [
     {
-     "typ": "aufgabe",
      "anw": "Gleich bei allen Mäusen ist:",
      "loesung": "Gläschen, Wassermenge, Starttemperatur, Platz und Zeit",
      "niveau": 0,
      "z": 3,
-     "lin": "4"
+     "lin": "4",
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Maus",
@@ -634,32 +633,32 @@
      "sp": 5,
      "kopf": true,
      "zh": 14,
+     "align": "links",
      "breiten": "inhalt",
      "linien": "alle",
      "farbe": "grau",
-     "align": "links"
+     "typ": "tabelle"
     },
     {
-     "typ": "aufgabe",
      "anw": "Rechne: Start minus Nach dem Frieren ist der Unterschied. Beispiel: 40 − 28 = 12",
      "loesung": "Die Werte hängen von der Messung ab.",
      "niveau": 0,
      "z": 3,
-     "lin": "4"
+     "lin": "4",
+     "typ": "aufgabe"
     },
     {
      "typ": "umbruch"
     },
     {
-     "typ": "aufgabe",
      "anw": "Male die Säulen. Ein Kästchen steht für 2 Grad.",
      "loesung": "Die nackte Maus hat die höchste Säule.",
      "niveau": 0,
      "z": 1,
-     "lin": "0"
+     "lin": "0",
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Grad kälter",
@@ -770,26 +769,27 @@
      "sp": 6,
      "kopf": true,
      "zh": 8,
+     "align": "links",
      "breiten": "gleich",
      "linien": "alle",
      "farbe": "grau",
-     "align": "links"
+     "typ": "tabelle"
     },
     {
-     "typ": "aufgabe",
      "anw": "Am wärmsten blieb die Maus mit …, weil … Luft …",
      "loesung": "Beispiel: Am wärmsten blieb die Maus mit Watte, weil die Watte viel Luft festhält. So geht die Wärme langsamer weg.",
      "niveau": 0,
      "z": 4,
-     "lin": "4"
+     "lin": "4",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "★★ Die nasse Maus wurde …, weil … Darum brauchen Tiere …",
      "loesung": "Beispiel: Sie wurde viel kälter, weil Wasser die Luft verdrängt. Darum brauchen Tiere Deckhaar oder Deckfedern, die innen alles trocken halten.",
      "niveau": 0,
      "z": 4,
-     "lin": "4"
+     "lin": "4",
+     "typ": "aufgabe"
     }
    ]
   }

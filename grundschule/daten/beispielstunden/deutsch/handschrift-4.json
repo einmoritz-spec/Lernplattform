@@ -491,16 +491,12 @@
    },
    "bs": [
     {
-     "typ": "ueberschrift",
-     "text": "1. Telefonnotiz (nur einmal hören)"
+     "text": "1. Telefonnotiz (nur einmal hören)",
+     "stufe": "1",
+     "align": "links",
+     "typ": "ueberschrift"
     },
     {
-     "typ": "tabelle",
-     "zl": 3,
-     "sp": 2,
-     "kopf": false,
-     "breiten": "inhalt",
-     "zh": 14,
      "zellen": [
       [
        "Wo?",
@@ -514,19 +510,24 @@
        "Was mitbringen?",
        ""
       ]
-     ]
-    },
-    {
-     "typ": "ueberschrift",
-     "text": "2. Probestreifen: klein, mittel, groß"
-    },
-    {
-     "typ": "tabelle",
+     ],
      "zl": 3,
      "sp": 2,
      "kopf": false,
+     "zh": 14,
+     "align": "links",
      "breiten": "inhalt",
-     "zh": 11,
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
+    },
+    {
+     "text": "2. Probestreifen: klein, mittel, groß",
+     "stufe": "1",
+     "align": "links",
+     "typ": "ueberschrift"
+    },
+    {
      "zellen": [
       [
        "klein",
@@ -540,33 +541,46 @@
        "groß",
        ""
       ]
-     ]
+     ],
+     "zl": 3,
+     "sp": 2,
+     "kopf": false,
+     "zh": 11,
+     "align": "links",
+     "breiten": "inhalt",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "ueberschrift",
-     "text": "3. Nach dem Lesertest"
+     "text": "3. Nach dem Lesertest",
+     "stufe": "1",
+     "align": "links",
+     "typ": "ueberschrift"
     },
     {
-     "typ": "aufgabe",
      "anw": "An dieser Stelle hat mein Partnerkind gestockt. Ich schreibe sie noch einmal.",
+     "loesung": "Trinkflasche",
+     "niveau": 0,
      "z": 2,
      "lin": "4",
-     "loesung": "Trinkflasche"
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Meine Regel: Wenn ich schnell schreibe, achte ich auf …",
+     "loesung": "Abstände zwischen den Wörtern.",
+     "niveau": 0,
      "z": 2,
      "lin": "4",
-     "loesung": "Abstände zwischen den Wörtern."
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Für Schilder: Ich schreibe …, weil …",
+     "loesung": "große Buchstaben, weil man sie von weit weg lesen muss.",
      "niveau": 3,
      "z": 2,
      "lin": "4",
-     "loesung": "große Buchstaben, weil man sie von weit weg lesen muss."
+     "typ": "aufgabe"
     }
    ]
   }

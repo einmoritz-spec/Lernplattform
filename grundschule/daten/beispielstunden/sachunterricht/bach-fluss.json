@@ -700,10 +700,11 @@
      "typ": "aufgabe"
     },
     {
-     "typ": "kasten",
      "titel": "Gut zu wissen",
+     "text": "Die Bachforelle braucht kühles Wasser mit viel Sauerstoff. Der Karpfen kommt auch mit weniger Sauerstoff aus.",
      "stil": "info",
-     "text": "Die Bachforelle braucht kühles Wasser mit viel Sauerstoff. Der Karpfen kommt auch mit weniger Sauerstoff aus."
+     "align": "links",
+     "typ": "kasten"
     },
     {
      "anw": "Warum geht es einer Bachforelle im Unterlauf schlecht?",

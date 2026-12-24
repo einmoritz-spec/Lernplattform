@@ -469,11 +469,13 @@
    },
    "bs": [
     {
-     "typ": "text",
-     "text": "Unser Ast hat die Nummer …………"
+     "text": "Unser Ast hat die Nummer …………",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Unsere Striche:"
@@ -484,10 +486,13 @@
      "kopf": false,
      "zh": 22,
      "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
      "senk": "oben"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Meine Blüte, groß gezeichnet:"
@@ -498,32 +503,39 @@
      "kopf": false,
      "zh": 52,
      "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
      "senk": "oben"
     },
     {
-     "typ": "aufgabe",
      "anw": "Schreibe den Satz: An unserem Ast sind … Blüten.",
      "loesung": "Beispiel: An unserem Ast sind 23 Blüten.",
+     "niveau": 0,
      "z": 2,
-     "lin": "2"
+     "lin": "2",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Zähle an einem zweiten Ast. Wo scheint mehr Sonne? Schreibe beide Zahlen.",
      "loesung": "Beispiel: Sonne 23 Blüten, Schatten 15 Blüten.",
      "niveau": 3,
      "z": 2,
-     "lin": "2"
+     "lin": "2",
+     "typ": "aufgabe"
     },
     {
      "typ": "umbruch"
     },
     {
-     "typ": "text",
-     "text": "**Im Juni**   Datum: ……………………"
+     "text": "**Im Juni**   Datum: ……………………",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "So sieht unser Ast aus:"
@@ -534,21 +546,28 @@
      "kopf": false,
      "zh": 40,
      "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
      "senk": "oben"
     },
     {
-     "typ": "aufgabe",
      "anw": "Wie viele kleine Früchte zählst du?",
      "loesung": "Die Zahl vom eigenen Ast",
+     "niveau": 0,
      "z": 2,
-     "lin": "2"
+     "lin": "2",
+     "typ": "aufgabe"
     },
     {
-     "typ": "text",
-     "text": "**Im September**   Datum: ……………………"
+     "text": "**Im September**   Datum: ……………………",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "So sieht unser Ast aus:"
@@ -559,14 +578,19 @@
      "kopf": false,
      "zh": 40,
      "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
      "senk": "oben"
     },
     {
-     "typ": "aufgabe",
      "anw": "Wie viele Früchte hängen noch da? Stimmt eure Wette?",
      "loesung": "Die Zahl vom eigenen Ast und ja oder nein",
+     "niveau": 0,
      "z": 3,
-     "lin": "2"
+     "lin": "2",
+     "typ": "aufgabe"
     }
    ]
   }

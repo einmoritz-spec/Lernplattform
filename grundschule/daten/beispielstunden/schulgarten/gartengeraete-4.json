@@ -656,15 +656,14 @@
    },
    "bs": [
     {
-     "typ": "aufgabe",
      "anw": "Unsere Szene: Gefährlich ist, dass …",
      "loesung": "Beispiel: … die offene Schere mit der Spitze zum anderen Kind zeigt.",
      "niveau": 0,
      "z": 1,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Unser Feld einkreisen",
@@ -685,39 +684,39 @@
      "zl": 3,
      "sp": 3,
      "kopf": true,
-     "kopfSp": true,
      "zh": 9,
      "align": "mitte",
      "breiten": "gleich",
      "linien": "alle",
-     "farbe": "grau"
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": true
     },
     {
-     "typ": "aufgabe",
      "anw": "Unsere Regel: … weil …",
      "loesung": "Beispiel: Wir reichen die Schere geschlossen, weil die Spitze verletzen kann.",
      "niveau": 0,
      "z": 2,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Wenn es doch passiert, dann …",
      "loesung": "… bleiben wir ruhig und holen sofort einen Erwachsenen. Bei Kontakt mit Haut oder Augen spülen wir mit viel Wasser.",
      "niveau": 0,
      "z": 2,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Regel prüfen: Kann man sie befolgen? Kann man sehen, ob sie befolgt wird?",
      "loesung": "Beispiel: Ja. Man sieht, ob die Schere zu ist.",
      "niveau": 2,
      "z": 1,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Plan für Planer",
@@ -738,20 +737,21 @@
      "zl": 3,
      "sp": 3,
      "kopf": true,
-     "kopfSp": true,
      "zh": 9,
      "align": "links",
      "breiten": "gleich",
      "linien": "alle",
-     "farbe": "grau"
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": true
     },
     {
-     "typ": "aufgabe",
      "anw": "Für Planer: Schreibe auf, warum euer Wechsel das Beet entlastet.",
      "loesung": "Beispiel: Nur halb so viele Kinder stehen am Beet, A gräbt, B setzt Kompost um.",
      "niveau": 3,
      "z": 1,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   }

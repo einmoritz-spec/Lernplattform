@@ -568,12 +568,14 @@
    },
    "bs": [
     {
-     "typ": "aufgabe",
      "anw": "Trage jede Ziffer sofort ein. Überschlage, addiere und berechne den Abstand zu 20 000. (Basis: Zahlen nur in H, Z, E, Ziel 2000)",
-     "z": 0
+     "loesung": "",
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Proberunde",
@@ -635,13 +637,15 @@
      "zl": 7,
      "sp": 6,
      "kopf": true,
-     "kopfSp": true,
      "zh": 8,
      "align": "mitte",
-     "breiten": "inhalt"
+     "breiten": "inhalt",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": true
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Runde 1",
@@ -703,13 +707,15 @@
      "zl": 7,
      "sp": 6,
      "kopf": true,
-     "kopfSp": true,
      "zh": 8,
      "align": "mitte",
-     "breiten": "inhalt"
+     "breiten": "inhalt",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": true
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Runde 2",
@@ -771,13 +777,15 @@
      "zl": 7,
      "sp": 6,
      "kopf": true,
-     "kopfSp": true,
      "zh": 8,
      "align": "mitte",
-     "breiten": "inhalt"
+     "breiten": "inhalt",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": true
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Runde 3 mit Regel",
@@ -839,29 +847,37 @@
      "zl": 7,
      "sp": 6,
      "kopf": true,
-     "kopfSp": true,
      "zh": 8,
      "align": "mitte",
-     "breiten": "inhalt"
+     "breiten": "inhalt",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": true
     },
     {
-     "typ": "aufgabe",
      "anw": "Unsere drei Tipps. Schreibt zu jedem Tipp ein „weil“.",
      "loesung": "zum Beispiel: Die Tausender zusammen sollen etwa 18 oder 19 ergeben, weil die anderen Stellen noch etwa 1500 dazugeben. Kleine Ziffern gehören früh an die Einer. Der letzte große Wurf braucht ein freies Feld.",
-     "z": 6
+     "niveau": 0,
+     "z": 6,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Strategierat: Unser Abstand bei Wurffolge A und bei Wurffolge B.",
      "loesung": "eigene Werte; beste Abstände 1 (A) und 2 (B)",
-     "z": 2
+     "niveau": 0,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Für Forscher: Verteilt die 12 Ziffern einer eigenen Runde so, dass der Abstand möglichst klein wird. Wie geht ihr vor?",
      "loesung": "Erst die Tausender so wählen, dass sie etwa 18 oder 19 ergeben, dann Hunderter, Zehner, Einer nachstellen.",
      "niveau": 3,
-     "z": 4
+     "z": 4,
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   }

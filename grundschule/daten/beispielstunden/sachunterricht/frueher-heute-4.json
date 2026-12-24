@@ -591,7 +591,6 @@
    },
    "bs": [
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Unsere Gruppe",
@@ -608,21 +607,21 @@
      "sp": 3,
      "kopf": true,
      "zh": 18,
+     "align": "links",
      "breiten": "gleich",
      "linien": "alle",
      "farbe": "grau",
-     "align": "links"
+     "typ": "tabelle"
     },
     {
-     "typ": "aufgabe",
      "anw": "Stellt euch so, dass die zwei Zeichen wieder wie auf dem alten Foto liegen. Zeichnet euren Standpunkt: Wo sind die zwei Zeichen, wo steht ihr?",
      "loesung": "Skizze mit Standpunkt (x) und den zwei Zeichen, je nach Ort verschieden.",
      "niveau": 0,
      "z": 7,
-     "lin": "0"
+     "lin": "0",
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "geblieben",
@@ -649,45 +648,46 @@
      "sp": 3,
      "kopf": true,
      "zh": 22,
+     "align": "links",
      "breiten": "gleich",
      "linien": "alle",
      "farbe": "gruen",
-     "align": "links"
+     "typ": "tabelle"
     },
     {
      "typ": "umbruch"
     },
     {
-     "typ": "aufgabe",
      "anw": "★ Wähle eine Veränderung. Ich sehe …  Ich vermute …",
      "loesung": "Beispiel: Ich sehe, dass dort heute ein Parkplatz ist. Ich vermute, dass man mehr Platz für Autos brauchte.",
      "niveau": 0,
      "z": 7,
-     "lin": "4"
+     "lin": "4",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Meine Frage, die das Foto nicht beantwortet:",
      "loesung": "Beispiel: Wann wurde der Parkplatz gebaut?",
      "niveau": 0,
      "z": 4,
-     "lin": "4"
+     "lin": "4",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Diese Person oder Stelle könnte es wissen:",
      "loesung": "Beispiel: Eine ältere Nachbarin, die Ortschronik oder das Gemeindearchiv.",
      "niveau": 0,
      "z": 2,
-     "lin": "4"
+     "lin": "4",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "★★ Nenne einen zweiten Weg. Was kann er wissen, was der erste nicht weiß?",
      "loesung": "Beispiel: In der Chronik steht das Baujahr. Die Nachbarin weiß, wie es sich dort anfühlte.",
      "niveau": 0,
      "z": 6,
-     "lin": "4"
+     "lin": "4",
+     "typ": "aufgabe"
     }
    ]
   }

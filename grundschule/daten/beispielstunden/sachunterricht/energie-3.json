@@ -526,13 +526,13 @@
    },
    "bs": [
     {
-     "anw": "",
      "src": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1000 1250' width='1000' height='1250' fill='none' stroke='%23222' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cg%3E%3Cpath d='M10 10H990'/%3E%3Cpath d='M10 180H990'/%3E%3Cpath d='M10 370H990'/%3E%3Cpath d='M10 560H990'/%3E%3Cpath d='M10 750H990'/%3E%3Cpath d='M10 10V750'/%3E%3Cpath d='M250 10V750'/%3E%3Cpath d='M500 10V750'/%3E%3Cpath d='M750 10V750'/%3E%3Cpath d='M990 10V750'/%3E%3Cpath d='M420 95a45 45 0 1 1-20-37'/%3E%3Cpath d='M383 43l22 14-20 18'/%3E%3Crect x='630' y='67' width='50' height='56'/%3E%3Cpath d='M560 95H620M600 77L620 95L600 113'/%3E%3Cpath d='M861 95V35a14 14 0 0 1 28 0V95a28 28 0 1 1-28 0Z'/%3E%3Ccircle cx='875' cy='118' r='15' fill='%23c0392b'/%3E%3Cpath d='M875 110V55' stroke='%23c0392b' stroke-width='9'/%3E%3Ccircle cx='130' cy='275' r='38' fill='%23f4d03f'/%3E%3Cpath d='M130 227L130 207'/%3E%3Cpath d='M130 323L130 343'/%3E%3Cpath d='M178 275L198 275'/%3E%3Cpath d='M82 275L62 275'/%3E%3Cpath d='M164 309L178 323'/%3E%3Cpath d='M96 309L82 323'/%3E%3Cpath d='M164 241L178 227'/%3E%3Cpath d='M96 241L82 227'/%3E%3Cpath d='M50 440H150c35 0 35-45 0-35M50 470H175c35 0 35 45 0 35M50 500H125'/%3E%3Cpath d='M130 595C105 635 85 660 85 680a45 40 0 0 0 90 0C175 660 155 635 130 595Z' fill='%23aed6f1'/%3E%3Ccircle cx='375' cy='275' r='42' stroke='%23999'/%3E%3Ccircle cx='625' cy='275' r='42' stroke='%23999'/%3E%3Ccircle cx='875' cy='275' r='42' stroke='%23999'/%3E%3Ccircle cx='375' cy='465' r='42' stroke='%23999'/%3E%3Ccircle cx='625' cy='465' r='42' stroke='%23999'/%3E%3Ccircle cx='875' cy='465' r='42' stroke='%23999'/%3E%3Ccircle cx='375' cy='655' r='42' stroke='%23999'/%3E%3Ccircle cx='625' cy='655' r='42' stroke='%23999'/%3E%3Ccircle cx='875' cy='655' r='42' stroke='%23999'/%3E%3Crect x='10' y='800' width='980' height='440' rx='30' stroke-dasharray='14 12'/%3E%3Ccircle cx='80' cy='870' r='30'/%3E%3Cpath d='M62 868q18-24 36 0q-18 24-36 0'/%3E%3Ccircle cx='80' cy='868' r='6' fill='%23222'/%3E%3C/g%3E%3C/svg%3E",
      "ratio": 1.25,
      "breite": 100,
      "align": "mitte",
      "rahmen": false,
      "unter": "",
+     "anw": "",
      "typ": "bild"
     }
    ]

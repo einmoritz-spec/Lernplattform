@@ -646,7 +646,6 @@
    },
    "bs": [
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Fundort",
@@ -685,16 +684,18 @@
      "zh": 8,
      "align": "mitte",
      "breiten": "gleich",
-     "linien": "alle"
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "text",
      "text": "Säulendiagramm der Klasse. Ein Kästchen ist … Tiere wert.",
      "align": "links",
-     "gr": "normal"
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "8",
@@ -757,23 +758,25 @@
      "zh": 6.5,
      "align": "mitte",
      "breiten": "gleich",
-     "linien": "alle"
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "aufgabe",
      "anw": "Ist die Spinne ein Insekt? Begründe.",
      "loesung": "Nein. Die Spinne hat acht Beine und zwei Körperabschnitte. Insekten haben sechs Beine und drei Körperabschnitte.",
      "niveau": 2,
      "z": 2,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Warum passt die Assel weder zu den Insekten noch zu den Spinnen?",
      "loesung": "Die Assel hat mehr als acht Beine, nämlich 14. Insekten haben sechs, Spinnen acht Beine.",
      "niveau": 3,
      "z": 2,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   }

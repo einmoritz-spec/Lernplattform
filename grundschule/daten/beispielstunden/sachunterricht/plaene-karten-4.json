@@ -588,15 +588,14 @@
    },
    "bs": [
     {
-     "typ": "aufgabe",
      "anw": "Zeichne deine Berg-Karte von oben in das Feld. Male sie aus. Schreibe H an die höchste und T an eine tiefe Stelle. Schreibe daneben deine Legende: Farbe und Höhe.",
      "loesung": "Ringe ineinander. Grün außen (0 bis 2 cm), dann gelb, hellbraun, dunkelbraun innen (6 bis 8 cm).",
      "niveau": 1,
      "z": 0,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        ""
@@ -609,31 +608,32 @@
      "align": "links",
      "breiten": "gleich",
      "linien": "alle",
-     "farbe": "grau"
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "aufgabe",
      "anw": "Woran siehst du auf einer Farbkarte, wo der Berg steil ist?",
      "loesung": "Die Farbstreifen sind dort schmal und liegen dicht zusammen.",
      "niveau": 2,
      "z": 2,
-     "lin": "4"
+     "lin": "4",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Warum kann eine grüne Fläche auf der Karte ein Acker oder eine Stadt sein?",
      "loesung": "Grün zeigt nur, dass das Land tief liegt, nicht, was dort wächst oder steht.",
      "niveau": 2,
      "z": 2,
-     "lin": "4"
+     "lin": "4",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Suche im Atlas ein grünes Gebiet, in dem eine große Stadt liegt. Schreibe die Stadt auf und erkläre.",
      "loesung": "Zum Beispiel Leipzig oder Berlin: Die Stadt liegt im Tiefland. Grün zeigt nur die Höhe, nicht die Häuser.",
      "niveau": 3,
      "z": 2,
-     "lin": "4"
+     "lin": "4",
+     "typ": "aufgabe"
     }
    ]
   },
@@ -648,29 +648,29 @@
    },
    "bs": [
     {
-     "typ": "aufgabe",
      "anw": "Male den Berg an: außen grün (tief), in der Mitte gelb, innen braun (hoch).",
      "loesung": "Außen grün, Mitte gelb, innen braun.",
      "niveau": 1,
      "z": 0,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "bild",
      "src": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%20100%20100%27%20fill%3D%27none%27%20stroke%3D%27%231f2533%27%20stroke-width%3D%271.6%27%20stroke-linecap%3D%27round%27%20stroke-linejoin%3D%27round%27%3E%3Cpath%20d%3D%27M8%2052C6%2025%2028%208%2052%2012C74%2015%2094%2030%2092%2052C92%2078%2066%2094%2042%2090C20%2086%2010%2074%208%2052Z%27%2F%3E%3Cpath%20d%3D%27M22%2052C22%2034%2036%2024%2052%2026C68%2027%2080%2036%2084%2048C84%2062%2066%2074%2046%2072C30%2070%2022%2064%2022%2052Z%27%2F%3E%3Cpath%20d%3D%27M52%2046C55%2038%2068%2036%2076%2042C80%2048%2076%2056%2066%2058C57%2059%2050%2054%2052%2046Z%27%2F%3E%3C%2Fsvg%3E",
      "ratio": 1,
      "breite": 95,
      "align": "mitte",
      "rahmen": false,
-     "unter": ""
+     "unter": "",
+     "typ": "bild"
     },
     {
-     "typ": "aufgabe",
      "anw": "Schreibe H an die höchste Stelle und T an eine tiefe Stelle. Kreise die steile Seite ein.",
      "loesung": "H innen, T außen. Steil ist die rechte Seite, dort liegen die Linien dicht zusammen.",
      "niveau": 1,
      "z": 0,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   }

@@ -673,61 +673,60 @@
    },
    "bs": [
     {
-     "typ": "aufgabe",
      "anw": "Lies den ganzen Text. Unterstreiche je Abschnitt höchstens drei Schlüsselwörter.",
      "loesung": "1 Knospen. 2 Blüte, Pollen. 3 Bienen, Bestäubung. 4 Befruchtung. 5 Fruchtfleisch, Kerne.",
      "niveau": 0,
      "z": 0,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "text",
      "text": "**1** Im Winter ist der Apfelbaum kahl. An seinen Zweigen sitzen aber schon Knospen. Feste Schuppen schützen sie vor der Kälte. Darin stecken winzige, noch gefaltete Blätter und Blüten.",
      "align": "links",
      "gr": "gross",
-     "zeilenNr": false
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "text",
      "text": "**2** Im Frühling wird es warm. Die Knospen brechen auf. Im April oder Mai blüht der Baum weiß und rosa. Jede Apfelblüte hat fünf Blütenblätter. In der Mitte sitzen die Staubblätter mit dem Pollen und der Stempel mit der Narbe.",
      "align": "links",
      "gr": "gross",
-     "zeilenNr": false
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "text",
      "text": "**3** Bienen suchen in den Blüten Nektar und Pollen. Dabei bleiben Pollenkörner an ihrem Haarkleid hängen. In der nächsten Blüte streifen sie Körner an der Narbe ab. Das heißt Bestäubung. Die meisten Apfelbäume brauchen dafür Pollen von einer anderen Apfelsorte.",
      "align": "links",
      "gr": "gross",
-     "zeilenNr": false
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "text",
      "text": "**4** Vom Pollenkorn wächst ein feiner Schlauch bis zu den Samenanlagen. Dort findet die Befruchtung statt. Die Blütenblätter fallen ab. Der Blütenboden unter der Blüte wird langsam dicker. Im Juni wirft der Baum manche kleinen Äpfel wieder ab.",
      "align": "links",
      "gr": "gross",
-     "zeilenNr": false
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "text",
      "text": "**5** Den Sommer über wachsen die übrigen Äpfel. Aus dem verdickten Blütenboden wird das Fruchtfleisch. Innen entsteht das Kerngehäuse mit den Samen, den Kernen. Je nach Sorte sind die Äpfel zwischen Spätsommer und Herbst reif.",
      "align": "links",
      "gr": "gross",
-     "zeilenNr": false
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
      "typ": "umbruch"
     },
     {
-     "typ": "aufgabe",
      "anw": "Drehplan: Gib jedem Feld eine Teilüberschrift. Plane, was ihr legt und was ihr sagt. Höchstens zwei eigene Sätze je Feld.",
      "loesung": "Zum Beispiel: 1 Knospen im Winter, 2 Der Baum blüht, 3 Bienenbesuch, 4 Aus Blüte wird Frucht, 5 Reife Äpfel.",
      "niveau": 0,
      "z": 0,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Feld: Teilüberschrift",
@@ -773,18 +772,18 @@
      "align": "links",
      "breiten": "gleich",
      "linien": "alle",
-     "farbe": "grau"
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "aufgabe",
      "anw": "Nach dem Zuschauen: Zeichne den Ablauf im Film der anderen Gruppe aus dem Gedächtnis.",
      "loesung": "Knospe, Blüte, Biene, junger Apfel, reifer Apfel.",
      "niveau": 0,
      "z": 0,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "1",
@@ -799,10 +798,11 @@
      "kopf": false,
      "zh": 34,
      "align": "links",
-     "senk": "oben",
      "breiten": "gleich",
      "linien": "alle",
-     "farbe": "grau"
+     "farbe": "grau",
+     "typ": "tabelle",
+     "senk": "oben"
     }
    ]
   }

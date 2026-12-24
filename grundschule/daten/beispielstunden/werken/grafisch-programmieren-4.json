@@ -531,46 +531,46 @@
    },
    "bs": [
     {
-     "typ": "aufgabe",
      "anw": "Male in Bild 1 und Bild 2 dieselbe Figur. Eine Kleinigkeit ist anders.",
      "loesung": "",
      "niveau": 0,
      "z": 0,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "bild",
      "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%20660%20310%22%20width=%22660%22%20height=%22310%22%20font-family=%22Arial,%20sans-serif%22%3E%3Ctext%20x=%22155.0%22%20y=%2230%22%20font-size=%2222%22%20text-anchor=%22middle%22%20fill=%22%23222%22%20font-weight=%22bold%22%3EBild%201%3C/text%3E%3Cpath%20d=%22M30%2040h250M30%2040v250M30%2090h250M80%2040v250M30%20140h250M130%2040v250M30%20190h250M180%2040v250M30%20240h250M230%2040v250M30%20290h250M280%2040v250%22%20stroke=%22%23333%22%20stroke-width=%222%22%20fill=%22none%22/%3E%3Ctext%20x=%22505.0%22%20y=%2230%22%20font-size=%2222%22%20text-anchor=%22middle%22%20fill=%22%23222%22%20font-weight=%22bold%22%3EBild%202%3C/text%3E%3Cpath%20d=%22M380%2040h250M380%2040v250M380%2090h250M430%2040v250M380%20140h250M480%2040v250M380%20190h250M530%2040v250M380%20240h250M580%2040v250M380%20290h250M630%2040v250%22%20stroke=%22%23333%22%20stroke-width=%222%22%20fill=%22none%22/%3E%3C/svg%3E",
      "ratio": 0.47,
      "breite": 100,
      "align": "mitte",
      "rahmen": false,
-     "unter": ""
+     "unter": "",
+     "typ": "bild"
     },
     {
-     "typ": "aufgabe",
      "anw": "Warum hört der Film nicht auf?",
      "loesung": "Die Bilder liegen in „dauerhaft“. Das wiederholt sie immer wieder.",
      "niveau": 0,
      "z": 2,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Für Schnelle: Male noch zwei Bilder.",
      "loesung": "",
      "niveau": 0,
      "z": 0,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "bild",
      "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%20660%20230%22%20width=%22660%22%20height=%22230%22%20font-family=%22Arial,%20sans-serif%22%3E%3Ctext%20x=%22120.0%22%20y=%2230%22%20font-size=%2222%22%20text-anchor=%22middle%22%20fill=%22%23222%22%20font-weight=%22bold%22%3E%E2%98%85%E2%98%85%20Bild%203%3C/text%3E%3Cpath%20d=%22M30%2040h180M30%2040v180M30%2076h180M66%2040v180M30%20112h180M102%2040v180M30%20148h180M138%2040v180M30%20184h180M174%2040v180M30%20220h180M210%2040v180%22%20stroke=%22%23333%22%20stroke-width=%222%22%20fill=%22none%22/%3E%3Ctext%20x=%22470.0%22%20y=%2230%22%20font-size=%2222%22%20text-anchor=%22middle%22%20fill=%22%23222%22%20font-weight=%22bold%22%3E%E2%98%85%E2%98%85%20Bild%204%3C/text%3E%3Cpath%20d=%22M380%2040h180M380%2040v180M380%2076h180M416%2040v180M380%20112h180M452%2040v180M380%20148h180M488%2040v180M380%20184h180M524%2040v180M380%20220h180M560%2040v180%22%20stroke=%22%23333%22%20stroke-width=%222%22%20fill=%22none%22/%3E%3C/svg%3E",
      "ratio": 0.348,
      "breite": 100,
      "align": "mitte",
      "rahmen": false,
-     "unter": ""
+     "unter": "",
+     "typ": "bild"
     }
    ]
   }

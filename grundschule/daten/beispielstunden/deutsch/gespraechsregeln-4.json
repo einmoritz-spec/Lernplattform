@@ -575,13 +575,14 @@
    },
    "bs": [
     {
-     "typ": "aufgabe",
      "anw": "Außenkreis: Du beobachtest nur eine Zeile. Mache für jeden Treffer einen Strich.",
      "loesung": "",
-     "z": 0
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Darauf achte ich",
@@ -612,7 +613,12 @@
      "zl": 5,
      "sp": 3,
      "kopf": true,
-     "zh": 13
+     "zh": 13,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
      "anw": "Nur Protokoll: Unsere Vorschläge",
@@ -623,22 +629,28 @@
      "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Ich gebe dir noch einen Tipp:",
      "loesung": "Zum Beispiel: Fasse vor der Abstimmung noch einmal zusammen.",
-     "z": 2
+     "niveau": 0,
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Unsere Abmachung: Wir machen ab, dass …",
      "loesung": "Zum Beispiel: … jede Gruppe an einem festen Tag an die Torwand darf.",
-     "z": 3
+     "niveau": 0,
+     "z": 3,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Wir prüfen die Abmachung am:",
      "loesung": "Zum Beispiel: Freitag in einer Woche.",
-     "z": 1
+     "niveau": 0,
+     "z": 1,
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   }

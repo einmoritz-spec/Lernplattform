@@ -681,42 +681,45 @@
    },
    "bs": [
     {
-     "typ": "aufgabe",
      "anw": "Jetzt gibt es auch Tomate. Zeichne an jeden Aufstrich alle Äste für das Gemüse.",
      "loesung": "",
      "niveau": 1,
      "z": 0,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "bild",
      "src": "data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 660 310' width='660' height='310'%3E%3Crect x='255.0' y='6' width='150' height='34' rx='6' fill='white' stroke='black' stroke-width='2'/%3E%3Ctext x='330' y='29.3' font-family='sans-serif' font-size='18' text-anchor='middle'%3Ehelles Brot%3C/text%3E%3Cline x1='330' y1='40' x2='110' y2='90' stroke='black' stroke-width='2'/%3E%3Crect x='35.0' y='90' width='150' height='34' rx='6' fill='white' stroke='black' stroke-width='2'/%3E%3Ctext x='110' y='113.3' font-family='sans-serif' font-size='18' text-anchor='middle'%3EFrischk%C3%A4se%3C/text%3E%3Cline x1='330' y1='40' x2='330' y2='90' stroke='black' stroke-width='2'/%3E%3Crect x='255.0' y='90' width='150' height='34' rx='6' fill='white' stroke='black' stroke-width='2'/%3E%3Ctext x='330' y='113.3' font-family='sans-serif' font-size='18' text-anchor='middle'%3EButter%3C/text%3E%3Cline x1='330' y1='40' x2='550' y2='90' stroke='black' stroke-width='2'/%3E%3Crect x='475.0' y='90' width='150' height='34' rx='6' fill='white' stroke='black' stroke-width='2'/%3E%3Ctext x='550' y='113.3' font-family='sans-serif' font-size='18' text-anchor='middle'%3EKr%C3%A4uterquark%3C/text%3E%3C/svg%3E",
      "ratio": 0.47,
-     "breite": 100
+     "breite": 100,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "typ": "bild"
     },
     {
-     "typ": "aufgabe",
      "anw": "Für das dunkle Brot sieht der Baum genauso aus. Wie viele Sorten sind es zusammen? Rechne.",
      "loesung": "Je Aufstrich 3 Äste: G, P, T. 2 · 3 · 3 = 18 Sorten.",
      "niveau": 1,
      "z": 2,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Ohne Tomate: Was bringt mehr Sorten, Vollkornbrot als drittes Brot oder Hummus als vierter Aufstrich? Rechne beides und begründe.",
      "loesung": "Brot: 3 · 3 · 2 = 18. Aufstrich: 2 · 4 · 2 = 16. Das Brot bringt 6 neue Enden, der Aufstrich nur 4.",
      "niveau": 2,
      "z": 4,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Erfinde ein Buffet mit genau 24 Sorten. Schreibe die Rechnung auf.",
      "loesung": "Zum Beispiel 2 Brote, 4 Aufstriche, 3 Gemüse: 2 · 4 · 3 = 24.",
      "niveau": 3,
      "z": 3,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   }

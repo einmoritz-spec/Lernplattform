@@ -648,14 +648,13 @@
    },
    "bs": [
     {
-     "typ": "text",
      "text": "Unser Film soll Klasse 2 zeigen: Nichts saugt, die Luft drückt. Plant hier zuerst.",
      "align": "links",
      "gr": "normal",
-     "zeilenNr": false
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Szene",
@@ -686,27 +685,28 @@
      "zl": 5,
      "sp": 3,
      "kopf": true,
-     "kopfSp": true,
      "zh": 30,
      "align": "links",
      "breiten": "gleich",
      "linien": "alle",
-     "farbe": "grau"
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": true
     },
     {
-     "typ": "kasten",
      "titel": "Vor dem Filmen prüfen",
      "text": "☐ Höchstens eine Minute   ☐ Nur Hände im Bild   ☐ Dicke und dünne Pfeile   ☐ Das Wort „saugt“ richtiggestellt",
      "stil": "rahmen",
-     "align": "links"
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "aufgabe",
      "anw": "Schreibt zusammen: Es sieht aus, als würde etwas saugen. In Wahrheit …",
      "loesung": "Zum Beispiel: In Wahrheit drückt die Außenluft stärker als die wenige Luft innen. Sie schiebt das Wasser, den Saugnapf oder den Kolben.",
      "niveau": 0,
      "z": 2,
-     "lin": "5"
+     "lin": "5",
+     "typ": "aufgabe"
     }
    ]
   }

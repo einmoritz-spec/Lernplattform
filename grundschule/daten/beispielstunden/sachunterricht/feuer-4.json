@@ -560,15 +560,14 @@
    },
    "bs": [
     {
-     "typ": "aufgabe",
      "anw": "Bringe die Schritte in die richtige Reihenfolge.",
      "loesung": "",
      "niveau": 0,
      "z": 0,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Nr.",
@@ -599,51 +598,55 @@
      "sp": 2,
      "kopf": true,
      "zh": 10,
+     "align": "links",
      "breiten": "inhalt",
-     "linien": "alle"
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "aufgabe",
      "anw": "Kreise im Bild drei Gefahren ein.",
      "loesung": "",
      "niveau": 0,
      "z": 0,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "bild",
      "src": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 240 150' width='960' height='600' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M8 118H232M24 118v26M216 118v26'/%3E%3Cpath d='M58 118l10-16h92l-10 16z'/%3E%3Ctext x='88' y='114' font-family='sans-serif' font-size='11' text-anchor='middle' fill='black' stroke='none'%3EZEITUNG%3C/text%3E%3Cpath d='M114 108V66h18v42z' fill='white'/%3E%3Cpath d='M123 64c-10.8-1.8-12.6-14.4-5.4-23.4c0.9 6.3 4.5 7.2 5.4 5.4c-1.8-9 1.8-14.4 6.3-18c-0.9 10.8 9.9 15.3 8.1 25.2c-0.9 7.2-7.2 10.8-14.4 10.8z'/%3E%3Cpath d='M134 6h70M136 6q14 26-2 56t6 46M158 6q16 30-2 60t6 34M182 6q12 34 0 62t4 34M204 6v100'/%3E%3Cpath d='M20 118v-14h36v14M20 104l-4-16h36l4 16'/%3E%3Cpath d='M26 104l8-22M36 104l6-24M46 104l12-20'/%3E%3Ccircle cx='34' cy='82' r='3' fill='black'/%3E%3Ccircle cx='42' cy='80' r='3' fill='black'/%3E%3Ccircle cx='58' cy='84' r='3' fill='black'/%3E%3C/svg%3E",
      "ratio": 0.625,
      "breite": 60,
      "align": "mitte",
-     "rahmen": true
+     "rahmen": true,
+     "unter": "",
+     "typ": "bild"
     },
     {
-     "typ": "aufgabe",
      "anw": "Was ist gefährlich?",
      "loesung": "Vorhang an der Flamme, Kerze auf Zeitung, offene Schachtel.",
      "niveau": 0,
      "z": 2,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
      "typ": "umbruch"
     },
     {
-     "typ": "aufgabe",
      "anw": "Male ein sicheres Lagerfeuer: Steine rundherum, Holz in der Mitte, ein Eimer Wasser.",
      "loesung": "Holz in der Mitte, ein Ring aus Steinen, daneben ein Eimer Wasser.",
      "niveau": 0,
      "z": 10,
-     "lin": "0"
+     "lin": "0",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Warum halte ich das Holz waagrecht und nicht nach unten?",
      "loesung": "Nach unten läuft die Flamme schnell zu den Fingern hoch.",
      "niveau": 2,
      "z": 3,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   }

@@ -530,11 +530,13 @@
    },
    "bs": [
     {
-     "typ": "text",
-     "text": "Passt die Maus durch das Tor, holt sie den Käse."
+     "text": "Passt die Maus durch das Tor, holt sie den Käse.",
+     "align": "links",
+     "gr": "normal",
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Schreibe: weg oder noch da",
@@ -555,30 +557,37 @@
      "zl": 3,
      "sp": 3,
      "kopf": true,
-     "kopfSp": true,
      "zh": 12,
-     "breiten": "inhalt"
+     "align": "links",
+     "breiten": "inhalt",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": true
     },
     {
-     "typ": "aufgabe",
      "anw": "Welches Tor verrät es? Schreibe auf, warum.",
      "loesung": "Das kleine Tor. Der Käse ist nur weg, wenn die kleine Maus da war.",
      "niveau": 1,
-     "z": 2
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Mein Rätsel: Was war es? Was ist klein, was ist groß? Welches Tor baue ich?",
      "loesung": "Beispiel: ein kleiner oder ein großer Stein. Mein Tor ist so groß, dass nur der kleine Stein passt.",
      "niveau": 2,
-     "z": 2
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Drei Mäuse: klein, mittel, groß. Drei Tore. Wie findest du es mit zwei Versuchen heraus?",
      "loesung": "Zuerst das mittlere Tor. Käse noch da: die große Maus. Käse weg: dann das kleine Tor. Weg heißt klein, noch da heißt mittel.",
      "niveau": 3,
-     "z": 2
+     "z": 2,
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   }

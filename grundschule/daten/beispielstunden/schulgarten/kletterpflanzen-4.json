@@ -599,19 +599,22 @@
    },
    "bs": [
     {
-     "typ": "aufgabe",
      "anw": "Was muss an beiden Kartons gleich sein? Schreibe auf.",
+     "loesung": "Karton, Papier, Wassermenge, Startwärme, Sonne, Messzeiten. Verschieden sind nur die Blätter.",
+     "niveau": 0,
      "z": 2,
      "lin": "4",
-     "loesung": "Karton, Papier, Wassermenge, Startwärme, Sonne, Messzeiten. Verschieden sind nur die Blätter."
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Messprotokoll: Schreibe die Temperaturen in °C auf.",
-     "z": 0
+     "loesung": "",
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Minute",
@@ -647,29 +650,42 @@
      "zl": 5,
      "sp": 4,
      "kopf": true,
-     "zh": 7
+     "zh": 7,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "aufgabe",
      "anw": "Zeichne zwei Linien: mit Blättern grün, ohne rot. Ein Kästchen ist 1 Grad. Beschrifte die Striche in Viererschritten.",
-     "z": 0
+     "loesung": "",
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "bild",
      "src": "data:image/svg+xml;charset=utf-8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 365' width='600' height='365' font-family='sans-serif' font-size='14'><path d='M60 20h520M60 35h520M60 50h520M60 65h520M60 80h520M60 95h520M60 110h520M60 125h520M60 140h520M60 155h520M60 170h520M60 185h520M60 200h520M60 215h520M60 230h520M60 245h520M60 260h520M60 275h520M60 290h520M60 305h520M60 320h520M146 20v300M233 20v300M320 20v300M406 20v300M493 20v300M580 20v300' stroke='%23cfd6de' fill='none'/><path d='M60 20v300h520M14 320h34M14 260h34M14 200h34M14 140h34M14 80h34M14 20h34' stroke='%23222' stroke-width='1.5' fill='none'/><text x='60' y='338' text-anchor='middle'>0</text><text x='233' y='338' text-anchor='middle'>10</text><text x='406' y='338' text-anchor='middle'>20</text><text x='580' y='338' text-anchor='middle'>30</text><text x='320' y='358' text-anchor='middle'>Zeit in Minuten</text><text x='4' y='14'>°C</text></svg>",
      "ratio": 0.61,
-     "breite": 82
+     "breite": 82,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "typ": "bild"
     },
     {
      "typ": "umbruch"
     },
     {
-     "typ": "aufgabe",
      "anw": "Welche Pflanze kann ohne Gerüst klettern? Vergleiche.",
-     "z": 0
+     "loesung": "",
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Pflanze",
@@ -700,37 +716,44 @@
      "zl": 5,
      "sp": 3,
      "kopf": true,
+     "zh": 8,
+     "align": "links",
      "breiten": "inhalt",
-     "zh": 8
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "aufgabe",
      "anw": "Der größte Unterschied war bei Minute … mit … Grad.",
+     "loesung": "Je nach eigener Messung.",
+     "niveau": 0,
      "z": 1,
      "lin": "4",
-     "loesung": "Je nach eigener Messung."
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Empfehle eine Pflanze für unsere Wand ohne Gerüst. Nenne einen Vorteil und ein Bedenken.",
+     "loesung": "Zum Beispiel Jungfernrebe: Sie haftet selbst. Bedenken: Sie wird bis 10 Meter hoch.",
+     "niveau": 0,
      "z": 4,
      "lin": "4",
-     "loesung": "Zum Beispiel Jungfernrebe: Sie haftet selbst. Bedenken: Sie wird bis 10 Meter hoch."
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Für Schnelle: Was zeigt unser Kartonversuch nicht?",
+     "loesung": "Zum Beispiel: ob eine echte Hauswand im Winter auch wärmer bleibt.",
      "niveau": 3,
      "z": 2,
      "lin": "4",
-     "loesung": "Zum Beispiel: ob eine echte Hauswand im Winter auch wärmer bleibt."
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Unser verbesserter Satz: Bewuchs kann …",
+     "loesung": "Zum Beispiel: Bewuchs kann in der Sonne die Erwärmung bremsen.",
+     "niveau": 0,
      "z": 2,
      "lin": "4",
-     "loesung": "Zum Beispiel: Bewuchs kann in der Sonne die Erwärmung bremsen."
+     "typ": "aufgabe"
     }
    ]
   }

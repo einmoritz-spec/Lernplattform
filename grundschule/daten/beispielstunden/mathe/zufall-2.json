@@ -697,23 +697,13 @@
    },
    "bs": [
     {
-     "typ": "text",
      "text": "Besucht drei Stände. Seht euch die Felder an und beschreibt die Chancen mit den Wörtern **sicher**, **wahrscheinlich**, **möglich** oder **unmöglich**. Tippt auf eine Farbe und dreht fünfmal. Prüft dann die Bestellung an den Feldern.",
      "align": "links",
      "gr": "normal",
-     "zeilenNr": false
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "tabelle",
-     "sp": 4,
-     "zl": 4,
-     "kopf": true,
-     "kopfSp": true,
-     "zh": 38,
-     "breiten": "gleich",
-     "linien": "alle",
-     "align": "links",
-     "farbe": "grau",
      "zellen": [
       [
        "Stand",
@@ -739,7 +729,17 @@
        "",
        ""
       ]
-     ]
+     ],
+     "zl": 4,
+     "sp": 4,
+     "kopf": true,
+     "zh": 38,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle",
+     "kopfSp": true
     }
    ]
   }

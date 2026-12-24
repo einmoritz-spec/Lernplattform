@@ -570,7 +570,6 @@
    },
    "bs": [
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Was haben wir gezählt?",
@@ -593,18 +592,19 @@
      "zh": 10,
      "align": "mitte",
      "breiten": "gleich",
-     "linien": "alle"
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "aufgabe",
      "anw": "Ein Kästchen nach oben steht für … Dinge. Schreibe die Zahl auf und zeichne das Säulendiagramm.",
      "loesung": "Zum Beispiel: Kinder 5 (oder 10), Stühle 10, Garderobenhaken 2.",
      "niveau": 0,
      "z": 1,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "punktfeld",
      "anw": "",
      "art": "karo",
      "breite": 18,
@@ -613,15 +613,19 @@
      "k": "10",
      "modus": "spiegeln",
      "figurArt": "motiv",
-     "motiv": ""
+     "motiv": "",
+     "stufe": "mittel",
+     "typ": "punktfeld",
+     "motivName": "",
+     "figur": []
     },
     {
-     "typ": "aufgabe",
      "anw": "Darum haben wir diese Einteilung gewählt:",
      "loesung": "Die größte Zahl passt aufs Blatt und die Säulen sind gut zu unterscheiden.",
      "niveau": 0,
      "z": 1,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   }

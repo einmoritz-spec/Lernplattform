@@ -621,7 +621,6 @@
    },
    "bs": [
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "Ding",
@@ -668,31 +667,32 @@
      "breiten": "gleich",
      "linien": "alle",
      "farbe": "grau",
+     "typ": "tabelle",
      "kopfSp": true
     },
     {
-     "typ": "aufgabe",
      "anw": "Lina hat 9 gesagt, Tom 31. Was fehlt bei beiden?",
      "loesung": "Das Wort dahinter: womit sie gewogen haben.",
+     "niveau": 1,
      "z": 2,
      "lin": "",
-     "niveau": 1
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Schreibe einen Satz: Der Apfel wiegt …",
      "loesung": "Beispiel: Der Apfel wiegt 38 Würfel.",
+     "niveau": 2,
      "z": 2,
      "lin": "",
-     "niveau": 2
+     "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Apfel und Schere zusammen: Rechne. Dann prüfe.",
      "loesung": "Beide Zahlen zusammenzählen, dann beide Dinge in eine Schale legen und wiegen.",
+     "niveau": 3,
      "z": 2,
      "lin": "",
-     "niveau": 3
+     "typ": "aufgabe"
     }
    ]
   }

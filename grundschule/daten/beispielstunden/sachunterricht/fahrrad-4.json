@@ -539,25 +539,31 @@
    },
    "bs": [
     {
-     "typ": "aufgabe",
      "anw": "Male dazu: Was bringt dein Treten zum Hinterrad?",
-     "z": 0
+     "loesung": "",
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "bild",
      "src": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 330'%3E%3Cg stroke='%23222' fill='none' stroke-linecap='round' stroke-linejoin='round' stroke-width='5'%3E%3Ccircle cx='130' cy='215' r='105'/%3E%3Ccircle cx='470' cy='215' r='105'/%3E%3Cpath d='M130 215L270 222L232 95L130 215M232 95L405 98M270 222L415 125M405 98L470 215M232 95L224 68M405 98L392 58L425 52'/%3E%3Cpath d='M198 66H254' stroke-width='11'/%3E%3C/g%3E%3Cg fill='%23222'%3E%3Ccircle cx='130' cy='215' r='6'/%3E%3Ccircle cx='470' cy='215' r='6'/%3E%3Ccircle cx='270' cy='222' r='6'/%3E%3C/g%3E%3C/svg%3E",
      "ratio": 0.55,
-     "breite": 100
+     "breite": 100,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "typ": "bild"
     },
     {
-     "typ": "aufgabe",
      "anw": "Prüfe am Rad. Verbessere in Rot. Was ist neu?",
+     "loesung": "Die Pedale drehen das vordere Zahnrad. Die Kette geht nach hinten und dreht das Hinterrad.",
+     "niveau": 0,
      "z": 3,
      "lin": "2",
-     "loesung": "Die Pedale drehen das vordere Zahnrad. Die Kette geht nach hinten und dreht das Hinterrad."
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
      "zellen": [
       [
        "⭐⭐ Ich drehe die Pedale 1 Mal.",
@@ -572,7 +578,13 @@
      ],
      "zl": 2,
      "sp": 3,
-     "breiten": "gleich"
+     "kopf": true,
+     "zh": 0,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     }
    ]
   },
@@ -587,22 +599,29 @@
    },
    "bs": [
     {
-     "typ": "aufgabe",
      "anw": "Klebe die Zahnräder auf die Kreise. Setze das Pedal an. Lege die Kette mit dem Faden.",
-     "z": 0
+     "loesung": "",
+     "niveau": 0,
+     "z": 0,
+     "lin": "",
+     "typ": "aufgabe"
     },
     {
-     "typ": "bild",
      "src": "data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 330'%3E%3Cg stroke='%23222' fill='none' stroke-linecap='round' stroke-linejoin='round' stroke-width='5'%3E%3Ccircle cx='130' cy='215' r='105'/%3E%3Ccircle cx='470' cy='215' r='105'/%3E%3Cpath d='M130 215L270 222L232 95L130 215M232 95L405 98M270 222L415 125M405 98L470 215M232 95L224 68M405 98L392 58L425 52'/%3E%3Cpath d='M198 66H254' stroke-width='11'/%3E%3C/g%3E%3Cg fill='%23222'%3E%3Ccircle cx='130' cy='215' r='6'/%3E%3Ccircle cx='470' cy='215' r='6'/%3E%3Ccircle cx='270' cy='222' r='6'/%3E%3C/g%3E%3Cg stroke='%23777' fill='none' stroke-width='2.5' stroke-dasharray='7 6'%3E%3Ccircle cx='270' cy='222' r='46'/%3E%3Ccircle cx='130' cy='215' r='22'/%3E%3C/g%3E%3C/svg%3E",
      "ratio": 0.55,
-     "breite": 100
+     "breite": 100,
+     "align": "mitte",
+     "rahmen": false,
+     "unter": "",
+     "typ": "bild"
     },
     {
-     "typ": "aufgabe",
      "anw": "Prüfe am Rad. Verbessere in Rot. Was ist neu?",
+     "loesung": "Die Pedale drehen das vordere Zahnrad. Die Kette geht nach hinten und dreht das Hinterrad.",
+     "niveau": 0,
      "z": 3,
      "lin": "2",
-     "loesung": "Die Pedale drehen das vordere Zahnrad. Die Kette geht nach hinten und dreht das Hinterrad."
+     "typ": "aufgabe"
     }
    ]
   }

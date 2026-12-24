@@ -663,12 +663,12 @@
      "zl": 5,
      "sp": 6,
      "kopf": true,
-     "kopfSp": true,
      "zh": 12,
      "align": "links",
      "breiten": "inhalt",
      "linien": "alle",
      "farbe": "grau",
+     "kopfSp": true,
      "typ": "tabelle"
     },
     {
@@ -692,12 +692,12 @@
      "zl": 2,
      "sp": 2,
      "kopf": false,
-     "kopfSp": false,
      "zh": 30,
      "align": "links",
      "breiten": "gleich",
      "linien": "alle",
      "farbe": "grau",
+     "kopfSp": false,
      "typ": "tabelle"
     },
     {
@@ -742,12 +742,12 @@
      "zl": 2,
      "sp": 3,
      "kopf": true,
-     "kopfSp": true,
      "zh": 14,
      "align": "links",
      "breiten": "gleich",
      "linien": "alle",
      "farbe": "grau",
+     "kopfSp": true,
      "typ": "tabelle"
     },
     {

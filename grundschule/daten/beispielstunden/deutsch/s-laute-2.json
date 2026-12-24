@@ -731,12 +731,12 @@
      "typ": "aufgabe"
     },
     {
-     "typ": "aufgabe",
      "anw": "Schreibe zu eurer Familie einen Satz, in dem ß und ss vorkommen.",
      "loesung": "Zum Beispiel: Ich gieße die Blumen, gestern goss Ben sie.",
      "niveau": 2,
      "z": 3,
-     "lin": ""
+     "lin": "",
+     "typ": "aufgabe"
     }
    ]
   }

@@ -486,19 +486,14 @@
    },
    "bs": [
     {
-     "typ": "aufgabe",
      "anw": "Zuerst krumm sitzen: Schreibe: Im Winter schlafen Igel.",
+     "loesung": "Im Winter schlafen Igel.",
+     "niveau": 0,
      "z": 1,
      "lin": "2",
-     "loesung": "Im Winter schlafen Igel."
+     "typ": "aufgabe"
     },
     {
-     "typ": "tabelle",
-     "zl": 7,
-     "sp": 3,
-     "kopf": true,
-     "breiten": "gleich",
-     "zh": 11,
      "zellen": [
       [
        "So habe ich geschrieben",
@@ -535,35 +530,48 @@
        "",
        "leicht · schwer"
       ]
-     ]
+     ],
+     "zl": 7,
+     "sp": 3,
+     "kopf": true,
+     "zh": 11,
+     "align": "links",
+     "breiten": "gleich",
+     "linien": "alle",
+     "farbe": "grau",
+     "typ": "tabelle"
     },
     {
-     "typ": "kasten",
      "titel": "So richte ich meinen Platz ein",
+     "text": "Kreuze an:\nHeft   ☐ gerade   ☐ schräg\nStift   ☐ dünn   ☐ dick   ☐ Dreikant   ☐ Füller\n☐ Meine Füße stehen am Boden.",
      "stil": "info",
-     "text": "Kreuze an:\nHeft   ☐ gerade   ☐ schräg\nStift   ☐ dünn   ☐ dick   ☐ Dreikant   ☐ Füller\n☐ Meine Füße stehen am Boden."
+     "align": "links",
+     "typ": "kasten"
     },
     {
-     "typ": "text",
      "text": "Am Ende an deinem Platz: Schreibe den Satz noch einmal.",
      "align": "links",
      "gr": "normal",
-     "zeilenNr": false
+     "zeilenNr": false,
+     "typ": "text"
     },
     {
-     "typ": "linien",
      "z": 1,
      "lin": "2",
      "modus": "leer",
-     "text": ""
+     "text": "",
+     "typ": "linien"
     },
     {
      "typ": "umbruch"
     },
     {
-     "typ": "linienwahl",
      "anw": "Station Linien: Schreibe das Wort auf jeder Linie.",
-     "satz": "Igel"
+     "sym": [
+      "schreiben"
+     ],
+     "satz": "Igel",
+     "typ": "linienwahl"
     }
    ]
   }
