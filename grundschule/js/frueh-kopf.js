@@ -1,3 +1,6 @@
+/* Seitenrichtlinie: Skripte nur aus eigenen Dateien (blob: siehe ladeSkript in js/app.js; Google: Kalender-Anmeldung, js/gkal.js).
+   Wird hier gesetzt statt fest in index.html, denn dort würde sie das Vorausladen der Skripte abschalten (Start doppelt so langsam). */
+(()=>{const m=document.createElement("meta");m.httpEquiv="Content-Security-Policy";m.content="script-src 'self' app: blob: 'wasm-unsafe-eval' https://accounts.google.com/gsi/; object-src 'none'; base-uri 'self'";document.head.prepend(m)})();
 /* Sofort beim Start, vor dem ersten Bild (im Kopf der Seite geladen) */
 /* Desktop-Ansicht am Handy */
 try{if(localStorage.getItem("gsp.desktop")==="1"&&!/^#\/arbeitsblatt/.test(location.hash))document.querySelector('meta[name="viewport"]').content="width=1280"}catch(e){}

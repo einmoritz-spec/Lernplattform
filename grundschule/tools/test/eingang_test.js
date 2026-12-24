@@ -93,6 +93,11 @@ pruefe("Kein Arbeitsblatt wird abgewiesen", [null, 1, [], {}, { s: {} }, { bs: {
       const [p] = await planungen(h), zs = await h.evaluate(() => JSON.parse(localStorage.getItem("gsp.zettel")));
       pruefe("Sicherung: Hin und zurück ohne Verlust", p?.titel === STUNDE.titel && p.phasen[0].medien.length === 2 && zs[0].t === z.t, [p, zs]);
     },
+    async "Seitenrichtlinie"() {
+      const c = await br.newContext({ serviceWorkers: "block" }), g = await c.newPage(); await g.goto(BASIS + "#/"); await g.waitForFunction(() => window.LernplattformSicherung);
+      const lief = await g.evaluate(async () => { document.body.insertAdjacentHTML("beforeend", `<img src="data:," onerror="window.LIEF=1">`); await new Promise(r => setTimeout(r, 400)); return window.LIEF || 0; });
+      pruefe("Nur Skripte aus eigenen Dateien laufen", !lief, lief); await c.close();
+    },
   };
   await Promise.all(Object.entries(wege).map(([name, f]) => f().catch(e => pruefe(name, false, String(e).slice(0, 300)))));
   pruefe("Keine Skriptfehler, nichts von der Seitenrichtlinie geblockt", !fehler.length, [...new Set(fehler)].slice(0, 5));

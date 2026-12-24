@@ -123,7 +123,7 @@ async function teilenUndKarten(br) {
   await p.evaluate(() => { const d = T.doc(), svg = "data:image/svg+xml," + encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 40 40"><circle cx="20" cy="20" r="15" fill="red"/></svg>'); d.bs.push({ ...AB.B.bild.neu(), id: "eigenbild", typ: "bild", src: svg, ratio: 1, breite: 20 }); ABEditor.neuZeichnen?.();
     window.LernplattformTeilen = { ...(window.LernplattformTeilen || {}), werkzeug: async o => { window.LINK = await o.link("blatt"); } }; });
   await p.locator('[data-band="export"]').first().click(); await p.locator('[data-ex="teilen"]').first().click(); await p.waitForFunction(() => window.LINK);
-  const link = await p.evaluate(() => window.LINK), q = await seite(br); await q.goto(link); await q.waitForSelector(".ab-seite [data-bq]", { state: "attached" }); await q.w(600);
+  const link = await p.evaluate(() => window.LINK), q = await seite(br); await q.goto(link); await q.click(".ab-frage .ja"); await q.waitForSelector(".ab-seite [data-bq]", { state: "attached" }); await q.w(600);
   const geteilt = await q.evaluate(() => [...document.querySelectorAll(".ab-seite [data-bq] text")].map(t => t.textContent.trim()).join(" "));
   ok("Geteilt: Quelle dabei", geteilt === "Bild: Mein Buch 2020, S. 7", geteilt); ok("Geteilt: eigene Zeichnung bleibt eigene", !await q.locator(".ab-bqfehlt").count());
   await q.close();
