@@ -6,8 +6,8 @@ kurz: Das grüne Herz Deutschlands: Landkreise, Städte, Flüsse, Thüringer Wal
 laender: th
 lehrplan: th26-s-15, th26-s-17, th15-s-18, pr-geo-tb3, pr-geo-tb4, pr-geo-dah4
 bild: sachunterricht/bundesland-th.svg
-buch: thheu21 1 | thjb23 1, 30 | thwap 1 | lpsth26 24 | unmpl 1 | unwar 1 | unerf 1 | thkre19 1 | bauko 1 | mvtku 1 | unlau 1 | thstatk 1 | thstatg 1 | thfluss 1 | rpmit 1, 19 | thhnz 1 | thtals 1 | kydenk 1 | thmh26 1 | bpbth22 1 | bpbbuch 1 | buchwvb 1 | thbrat 1 | mvpth 1 | adaerde18 224–225 | schubert18 150 | thbev25 1 | thgeol 2, 3 | thverf 1, 17, 18, 19, 24, 27, 28 | dsstadt 1 | ubathb 1 | bfnkyff 1 | bfnrhoen 1 | bfnthb 1 | bfnbuche 1 | dwdtm9120 1 | dwdjahr25 6
-schlagworte: Thüringen, Erfurt, Jena, Weimar, Gera, Gotha, Eisenach, Wartburg, Saale, Werra, Unstrut, Ilm, Thüringer Wald, Rennsteig, Großer Beerberg, Hainich, Kyffhäuser, grünes Herz, Landkreise
+buch: thheu21 1 | thjb23 1, 30 | thwap 1 | lpsth26 24 | unmpl 1 | unwar 1 | unerf 1 | thkre19 1 | bauko 1 | mvtku 1 | unlau 1 | thstatk 1 | thstatg 1 | thfluss 1 | rpmit 1, 19 | thhnz 1 | thtals 1 | kydenk 1 | thmh26 1 | bpbth22 1 | bpbbuch 1 | buchwvb 1 | thbrat 1 | mvpth 1 | adaerde18 224–225 | schubert18 150 | thbev25 1 | thgeol 2, 3 | thverf 1, 17, 18, 19, 24, 27, 28 | dsstadt 1 | ubathb 1 | bfnkyff 1 | bfnrhoen 1 | bfnthb 1 | bfnbuche 1 | dwdtm9120 1 | dwdjahr25 6 | wbsaenger 1 | eissomm 1 | wezwieb 1 | ruvogel 1 | efkraem 1
+schlagworte: Thüringen, Erfurt, Jena, Weimar, Gera, Gotha, Eisenach, Wartburg, Saale, Werra, Unstrut, Ilm, Thüringer Wald, Rennsteig, Großer Beerberg, Hainich, Kyffhäuser, grünes Herz, Landkreise, Sage, Sängerkrieg, Sommergewinn, Zwiebelmarkt, Vogelschießen, Krämerbrückenfest, Brauch
 ---
 ## Sachinfo
 ### Thüringen im Überblick
@@ -45,6 +45,15 @@ Im Mittel der Jahre 1991 bis 2020 betrug die Jahresmitteltemperatur an der Wette
 - **Sonneberg:** Deutsches Spielzeugmuseum [[mvtku 1]]
 - **Lauscha:** mundgeblasener Christbaumschmuck aus Glas, seit 2021 immaterielles Kulturerbe [[unlau 1]]
 - **Typisch thüringisch:** Thüringer Klöße [[mvpth 1]] und Rostbratwurst, die schon 1404 erwähnt wird [[thbrat 1]]
+
+### Sagen
+Neben der Barbarossasage vom Kyffhäuser ist der **Sängerkrieg auf der Wartburg** eine bekannte Thüringer Sage: Am Hof des Landgrafen Hermann I. treffen historische und erfundene Personen zu einem Sängerwettstreit zusammen. Überliefert ist der Stoff in Sammlungen mittelhochdeutscher **Sangspruchgedichte**, die im 13. Jahrhundert gewachsen sind. Moritz von Schwind stellte ihn 1855 in einem Fresko im Sängersaal der Wartburg dar, und Richard Wagner lehnte sich für seine Oper „Tannhäuser“ nur sehr lose an ihn an. [[wbsaenger 1]]
+
+### Feste und Bräuche
+- **Eisenacher Sommergewinn:** ein Frühlingsfest mit Festumzug, an dem sich mehrere Generationen beteiligen; er wurde 2016 in das Bundesweite Verzeichnis des **Immateriellen Kulturerbes** aufgenommen. [[eissomm 1]]
+- **Weimarer Zwiebelmarkt:** 1653 erstmals als „Viehe- und Zippelmarckt“ erwähnt. Bekannt ist er für die **Zwiebelrispen**, die Bauern aus Heldrungen wickeln. In der DDR war er zeitweise auf einen Tag verkürzt, seit 1990 dauert er wieder drei Tage. [[wezwieb 1]]
+- **Rudolstädter Vogelschießen:** Volksfest, das 1722 begann. Schützenvereine pflegen dabei das Armbrustschießen auf einen Holzvogel. [[ruvogel 1]]
+- **Krämerbrückenfest in Erfurt:** 1975 als Volksfest rund um die Krämerbrücke entstanden, um die verfallene Altstadt zu beleben. Gefeiert wird drei Tage lang Mitte Juni. [[efkraem 1]]
 
 ### Wirtschaft
 Nach 1990 wurden die Staatsbetriebe privatisiert. Als unrentabel geltende Produktionszweige gingen nieder, es kam zu Massenentlassungen, zugleich entstanden in Teilen des Landes wettbewerbsfähige Betriebe. Die Arbeitslosenquote erreichte 1997 mit knapp 19 % ihren höchsten Stand und sank bis 2018 auf 5,5 %. [[bpbth22 1]]
